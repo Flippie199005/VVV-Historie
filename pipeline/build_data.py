@@ -411,6 +411,30 @@ if os.path.exists('knvb_najaar1954.json'):
                   'n': f"VVV - {_w['o']}" if _w['h'] else f"{_w['o']} - VVV", 'gf': _w['gf'], 'ga': _w['ga'],
                   'a': None, 'tr': _KN.get('trainer', ''), 'src': {'m': 'knvb_najaar1954'}, 'note': '', 'lu': [], 'ev': None,
                   'rd': _w['rd'], 'competitie': _KN['competitie'], 'bronnen': _KN['bronnen'] + ([_w['extra_bron']] if _w.get('extra_bron') else [])})
+        _kr = M[-1]
+        if _w.get('goals'):   # krantenverslag: doelpunten [minuut, VVV?, naam, f?], opstelling [naam, basis, wissel?], kaarten
+            _ev, _st = [], [0, 0]
+            for _g in _w['goals']:
+                _v = _g[1] == 1
+                _st[0 if _v == bool(_w['h']) else 1] += 1
+                _e = {'m': _g[0], 's': list(_st), 'v': 1 if _v else 0}
+                if len(_g) > 3 and _g[3]: _e['f'] = _g[3]
+                if _v and _e.get('f') != 'ed': _e['i'] = pid(_g[2])
+                else: _e['p'] = _g[2]
+                _ev.append(_e)
+            assert _st == ([_w['gf'], _w['ga']] if _w['h'] else [_w['ga'], _w['gf']]), _w['d']
+            _kr['ev'] = _ev
+        if _w.get('lu'):
+            _kr['lu'] = []
+            for _l in _w['lu']:
+                _g = sum(1 for _x in _w.get('goals', []) if _x[1] == 1 and _x[2] == _l[0] and (len(_x) < 4 or _x[3] != 'ed'))
+                _row = [pid(_l[0]), _l[1], _g, 0, 0, _l[2] if len(_l) > 2 else '']
+                while len(_row) > 2 and not _row[-1]: _row.pop()
+                _kr['lu'].append(_row)
+            if _w.get('lu_bron'): _kr['src']['lu'] = _w['lu_bron']
+        for _k in ('ht', 'rf', 'cd', 'note'):
+            if _w.get(_k): _kr[_k] = _w[_k]
+        if _w.get('extra_bron2'): _kr['bronnen'] = _kr['bronnen'] + [_w['extra_bron2']]
     _ZB = _KN.get('zilveren_bal')
     for _w in (_ZB or {}).get('wedstrijden', []):
         _ev, _st = [], [0, 0]

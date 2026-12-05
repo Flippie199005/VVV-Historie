@@ -14,7 +14,85 @@
    "o": "RBC Roosendaal",
    "gf": 1,
    "ga": 2,
-   "extra_bron": "krantenknipsel 'V.V.V. veroverde Zilveren Bal' (aug 1954, aangeleverd door Dave): competitie begint 5 sep bij RBC, 12 sep Limburgia–VVV"
+   "extra_bron": "krantenknipsel 'V.V.V. veroverde Zilveren Bal' (aug 1954, aangeleverd door Dave): competitie begint 5 sep bij RBC, 12 sep Limburgia–VVV",
+   "ht": "2-0",
+   "rf": "Verkerk",
+   "goals": [
+    [
+     "1",
+     0,
+     "Bruynicks"
+    ],
+    [
+     "30",
+     0,
+     "Vermunt"
+    ],
+    [
+     "80",
+     1,
+     "Jacques Gubbels"
+    ]
+   ],
+   "lu": [
+    [
+     "Sef Tilmans",
+     1
+    ],
+    [
+     "Jeu Lommen",
+     1
+    ],
+    [
+     "Harrie Steegh",
+     1
+    ],
+    [
+     "Willy Heger",
+     1
+    ],
+    [
+     "Jan Klaassens",
+     1
+    ],
+    [
+     "Gijs Nass",
+     1
+    ],
+    [
+     "Piet Gubbels",
+     1
+    ],
+    [
+     "Janus van Rooij",
+     1,
+     "U46"
+    ],
+    [
+     "Jan Schatorjé",
+     1
+    ],
+    [
+     "Jacques Gubbels",
+     1
+    ],
+    [
+     "Hay Nijholt",
+     0,
+     "I46"
+    ]
+   ],
+   "cd": [
+    {
+     "m": "70",
+     "v": 0,
+     "k": "r",
+     "p": "Knodel"
+    }
+   ],
+   "lu_bron": "krantenverslag 'Twee man naar de kleedkamer – V.V.V. incasseerde in Roosendaal de eerste nederlaag tegen R.B.C.' (Zondag 5 september 1954, aangeleverd door Dave): tien VVV-spelers genoemd, de elfde niet. 'W. Heger' (in de verdediging) = Willy Heger; H. Nijholt viel in de rust in voor de geblesseerde Van Rooij.",
+   "note": "Competitiestart in motregen op een glad veld; RBC speelde met rugnummers. Al in de eerste minuut 1-0: een zwakke bal van Lommen en getreuzel van W. Heger, linksbinnen Bruynicks scoorde. Na een half uur 2-0 door rechtsbinnen Vermunt uit een doelworsteling. Piet Gubbels speelde weer mee. Van Rooij kreeg een trap van linksback Van Loon en werd in de rust vervangen door H. Nijholt. Scheidsrechter Verkerk (veel kritiek op zijn leiding) stuurde RBC-rechtshalf Knodel van het veld toen die Schatorjé natrapte (minuut niet genoemd, geschat), en later ook de RBC-grensrechter die protesteerde tegen de 2-1. Jac. Gubbels maakte tien minuten voor tijd 2-1 op aangeven van Schatorjé. Vermunt schoot daarna nog tegen de binnenkant van de paal. RBC-keeper: Van Osta.",
+   "extra_bron2": "krantenverslag 'Twee man naar de kleedkamer' (Roosendaal, 5 september 1954; bestand MMCC02_211167058_mpeg21_p00004.txt, aangeleverd door Dave)"
   },
   {
    "d": "1954-09-12",
