@@ -97,6 +97,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/speler/huub-vercoulen');ok(nw.document.querySelector('.portrait .bron'),'portret met bron');
   // tegenstander met logo
   await go(nw,'#/club/RKC%20Waalwijk');ok(nw.document.querySelector('h1 img.badge'),'RKC Waalwijk met logo');
+  await go(nw,'#/club/RBC%20Roosendaal');ok((nw.document.querySelector('h1 img.badge')||{}).src?.includes('rbc-roosendaal.png'),'RBC Roosendaal met logo');
   await go(nw,'#/club/Jong%20PSV');const jp=nw.document.querySelector('h1 img.badge');ok(jp&&/psv/i.test(jp.src),'Jong PSV krijgt PSV-logo');
   await go(nw,'#/tegenstanders');ok(nw.document.querySelectorAll('#of-res img.badge').length>=30,'tegenstanderslijst toont clublogo\'s: '+nw.document.querySelectorAll('#of-res img.badge').length);
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelectorAll('table.stand img.badge').length>=10,'stand 1976-1977 toont clublogo\'s');
