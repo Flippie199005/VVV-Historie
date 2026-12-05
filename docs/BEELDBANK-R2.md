@@ -5,7 +5,7 @@ Het register met beschrijvingen en koppelingen blijft in deze repository
 (`pipeline/beelden/catalogus.json`, zie `BEELDEN.md`).
 
 ```
-R2-bucket vvv-historie-originelen  (PRIVÉ)
+R2-bucket vvv-historie-orginelen  (PRIVÉ)
   inbox/            hier zet je nieuwe beelden neer (+ optioneel foto.txt met uitleg)
   originelen/       volwaardige originelen, ongewijzigd, per beeld-ID
 R2-bucket vvv-historie-beelden     (PUBLIEK via eigen domein)
@@ -14,7 +14,7 @@ R2-bucket vvv-historie-beelden     (PUBLIEK via eigen domein)
 ```
 
 ## Zo werkt het aanleveren
-1. Sleep foto's of scans in de map `inbox/` van de bucket `vvv-historie-originelen`
+1. Sleep foto's of scans in de map `inbox/` van de bucket `vvv-historie-orginelen`
    (via het Cloudflare-dashboard, of voor grote aantallen met Cyberduck of rclone).
    Weet je wat erop staat? Zet er een tekstbestand naast met dezelfde naam:
    `1975 selectie.jpg` + `1975 selectie.txt` ("Selectie 1975-76, staand v.l.n.r. …").
@@ -33,13 +33,13 @@ Originelen zijn nooit publiek. De site toont alleen de webversies.
 ### 1. Cloudflare
 1. Maak een (gratis) account op cloudflare.com en activeer **R2** (er wordt om een
    betaalmethode gevraagd, maar binnen de gratis laag betaal je niets).
-2. Maak twee buckets: `vvv-historie-originelen` en `vvv-historie-beelden`.
-3. Maak in `vvv-historie-originelen` een map `inbox`.
+2. Maak twee buckets: `vvv-historie-orginelen` en `vvv-historie-beelden`.
+3. Maak in `vvv-historie-orginelen` een map `inbox`.
 4. **Publiek adres voor `vvv-historie-beelden`:** koppel een eigen (sub)domein, bijv.
    `beelden.<jouwdomein>.nl` (bucket → Settings → Public access → Custom Domains).
    Het domein moet in hetzelfde Cloudflare-account staan. Het gratis `r2.dev`-adres is
    alleen bedoeld om te testen en wordt bij veel verkeer afgeremd.
-   Laat `vvv-historie-originelen` privé.
+   Laat `vvv-historie-orginelen` privé.
 5. R2 → **Manage API tokens** → Create API token, rechten *Object Read & Write*,
    beperkt tot de twee buckets. Noteer: Account ID, Access Key ID, Secret Access Key.
 

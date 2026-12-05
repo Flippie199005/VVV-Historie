@@ -2,6 +2,6 @@
  "_uitleg": "Waar beelden met opslag=r2 staan. web_basis_url = publiek adres van de WEB-bucket (eigen domein, niet r2.dev). Zie docs/BEELDBANK-R2.md.",
  "web_basis_url": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev",
  "bucket_web": "vvv-historie-beelden",
- "bucket_originelen": "vvv-historie-originelen",
+ "bucket_originelen": "vvv-historie-orginelen",
  "_let_op": "r2.dev is een testadres (afgeremd bij veel verkeer). Vervang door een eigen domein voordat de site live gaat; de beeld-ID's en koppelingen blijven gelijk."
 }
