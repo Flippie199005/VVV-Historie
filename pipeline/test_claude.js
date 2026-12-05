@@ -120,6 +120,9 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/wedstrijd/2023-06-03');const sides=[...nw.document.querySelectorAll('.mh .side')].map(x=>[...x.querySelectorAll('.pd')].map(d=>d.classList.contains('ok')?'+':'-').join(''));
   ok(sides[0]==='--++'&&sides[1]==='----','bolletjes Almere (thuis) / VVV: '+sides.join(' / '));
   await go(nw,'#/wedstrijd/1992-02-26');ok(!nw.document.querySelector('.pd'),'geen bolletjes zonder bekend verloop');
+  await go(nw,'#/wedstrijd/1992-10-28');ok([...nw.document.querySelectorAll('.mh img.badge')].some(i=>/ajax-1991-2025/.test(i.src)),'Ajax 1992-10-28: logo 1991-2025');
+  await go(nw,'#/wedstrijd/1989-05-13');ok([...nw.document.querySelectorAll('.mh img.badge')].some(i=>/logos\/ajax\.svg/.test(i.src)),'Ajax 1989-05-13: klassiek logo');
+  await go(nw,'#/club/Ajax');ok(/logos\/ajax\.svg/.test(nw.document.querySelector('h1 img.badge').src),'clubpagina Ajax: huidig (klassiek) logo');
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs
