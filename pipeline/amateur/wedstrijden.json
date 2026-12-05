@@ -2915,7 +2915,7 @@
    "tp": "A",
    "c": "B",
    "h": 0,
-   "o": "Palemig (nw.)",
+   "o": "Palemig",
    "d": "1938-04-18",
    "gf": 3,
    "ga": 2,
@@ -2923,9 +2923,91 @@
     {
      "naam": "Voetbalarchieven.nl – KNVB-beker 1937-1938",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1937-1938/"
+    },
+    {
+     "naam": "Venlosche Courant",
+     "datum": "1938-04-19",
+     "rubriek": "V.V.V. in de volgende bekerronde – Palemig in eigen huis geklopt",
+     "bestanden": [
+      "1796512889189_image.png",
+      "1796512897701_image.png"
+     ],
+     "aangeleverd_door": "Dave"
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "rd": "3e ronde",
+   "ht": "1-2",
+   "rf": "Schieveen",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "10",
+     "p": "Jan Heger",
+     "notitie": "\"na 10 minuten\", na een goede dribbel"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "m": "30",
+     "p": "linksbinnen Palemig",
+     "notitie": "\"tot 15 minuten voor rust\" score blank; uit een scrimmage"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "m": "40",
+     "p": "Jans",
+     "notitie": "\"pl.m. 5 minuten te spelen\" voor rust; kopbal Schreurs naar Jan Heger, die direct doorgaf"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ],
+     "m": "55",
+     "p": "linksbinnen Palemig",
+     "notitie": "in de eerste 10 minuten na rust; kopbal uit een driemaal overgenomen vrije trap (keeper VVV liep meer dan vier passen)"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      3
+     ],
+     "m": "75",
+     "p": "Jan Heger",
+     "notitie": "\"na een half uur spelen\" in de tweede helft; Grosveld – Bouten – Jans – Heger"
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "Jan Heger",
+     "Jans (\"den Barend\")",
+     "Jan Hofstede",
+     "Bouten",
+     "Holthuijzen",
+     "Schreurs",
+     "Grosveld",
+     "Simons",
+     "keeper Johan Niessen"
+    ],
+    "Palemig": [
+     "linksbinnen (maakte beide doelpunten)"
+    ]
+   },
+   "note": "Bekerduel bij Palemig (rood-wit, nummer 2 van de 2e klasse C), op een klein en hobbelig veld, tijdens een sneeuwstorm. Scheidsrechter Schieveen keurde drie doelpunten van VVV af: twee van Jan Hofstede (de tweede, na combinatie met Jans, volgens de krant ten onrechte) en een van Bouten voor rust (buitenspel). Bouten raakte in de eerste helft geblesseerd na een botsing tussen keeper en back. VVV plaatste zich voor de volgende ronde, thuis tegen Staatsmijn Maurits."
   },
   {
    "seizoen": "1937-1938",
