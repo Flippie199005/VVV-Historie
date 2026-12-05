@@ -5,7 +5,7 @@
 const {JSDOM}=require('jsdom');const fs=require('fs');const path=require('path');
 const ROOT=path.resolve(__dirname,'..');
 const rd=f=>fs.readFileSync(path.join(ROOT,f),'utf8');
-const files={'data.json':rd('site/data.json'),'beelden.json':rd('site/beelden.json'),'version.json':rd('site/version.json'),'media.json':rd('site/media.json')};
+const files={'clublogos.json':rd('site/clublogos.json'),'data.json':rd('site/data.json'),'beelden.json':rd('site/beelden.json'),'version.json':rd('site/version.json'),'media.json':rd('site/media.json')};
 const fetchStub=u=>{const k=Object.keys(files).find(f=>u.includes(f));if(!k)return Promise.resolve({ok:false,json:()=>Promise.resolve(null),text:()=>Promise.resolve('')});
   return Promise.resolve({ok:true,text:()=>Promise.resolve(files[k]),json:()=>Promise.resolve(JSON.parse(files[k]))})};
 let fails=0,checks=0;const ok=(c,msg)=>{checks++;if(!c){fails++;console.log('  FOUT:',msg)}};
@@ -98,6 +98,9 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   // tegenstander met logo
   await go(nw,'#/club/RKC%20Waalwijk');ok(nw.document.querySelector('h1 img.badge'),'RKC Waalwijk met logo');
   await go(nw,'#/club/Jong%20PSV');const jp=nw.document.querySelector('h1 img.badge');ok(jp&&/psv/i.test(jp.src),'Jong PSV krijgt PSV-logo');
+  await go(nw,'#/tegenstanders');ok(nw.document.querySelectorAll('#of-res img.badge').length>=30,'tegenstanderslijst toont clublogo\'s: '+nw.document.querySelectorAll('#of-res img.badge').length);
+  await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelectorAll('table.stand img.badge').length>=10,'stand 1976-1977 toont clublogo\'s');
+  await go(nw,'#/beeldbank');ok(![...nw.document.querySelectorAll('#bf-res img')].some(i=>/logos\//.test(i.src)&&!/vvv/.test(i.src)),'geen tegenstanderlogo\'s in de beeldbank');
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs

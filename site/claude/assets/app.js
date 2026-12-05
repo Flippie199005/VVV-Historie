@@ -72,10 +72,12 @@ function gallery(list,title='Foto’s'){if(!list.length)return '';return `<secti
 
 /* ---------- clublogo's ---------- */
 const LALIAS={'AZ Alkmaar':'AZ','AFC Ajax':'Ajax','Heerenveen':'SC Heerenveen','Sc Heerenveen':'SC Heerenveen','sc Heerenveen':'SC Heerenveen','Cambuur Leeuwarden':'SC Cambuur','SC Cambuur-Leeuwarden':'SC Cambuur','Stormvogels Telstar':'Telstar','PSV 2':'PSV'};
-let LOGOSEASON='';/* seizoen waarvoor logo's gekozen worden (clublogo per periode, beelden.json) */
+let LOGOSEASON='',CLOGO={};/* clublogo's: site/clublogos.json {club:{standaard,periodes:[{bestand,van,tot}]}}; logo van het seizoen waar mogelijk */
 function logoOf(n,sn){sn=sn||LOGOSEASON;const ck=/^(VVV|FC VVV|VVV-Venlo)$/.test(n)?'VVV-Venlo':n;const base=ck.replace(/^Jong /,'').replace(/ 2$/,'');
   const keys=[ck,LALIAS[ck],base,LALIAS[base]].filter(Boolean);
-  if(sn&&BB.clublogo)for(const k of keys){const per=(BB.clublogo[k]||[]).find(x=>(!x.van||x.van<=sn)&&(!x.tot||sn<=x.tot));if(per&&BMAP[per.beeld])return bsrc(BMAP[per.beeld].bestand)}
+  for(const k of keys){const c=CLOGO[k];if(!c)continue;
+    const per=sn&&(c.periodes||[]).find(x=>(!x.van||x.van<=sn)&&(!x.tot||sn<=x.tot));
+    const f=(per&&per.bestand)||c.standaard;if(f)return bsrc(f)}
   for(const k of keys){const b=beeldenVan('club',k).find(x=>x.soort==='logo');if(b)return bsrc(b.bestand)}return ''}
 const BSKIP=new Set(['fc','sc','sv','vv','rksv','afc','bvc','rkc','jong','de','sbv','rkvv','acv','hfc','hvv','tsv','vfl','vfb','tus','ssv','fsv','kfc','kvc','asc','avv']);
 const lum=h=>{const c=h.replace('#','');const v=[0,2,4].map(i=>parseInt(c.length===3?c[i/2]+c[i/2]:c.slice(i,i+2),16)/255).map(x=>x<=.03928?x/12.92:((x+.055)/1.055)**2.4);return .2126*v[0]+.7152*v[1]+.0722*v[2]};
@@ -378,7 +380,7 @@ function pBeeldbank(){
   const items=BB.beelden;const SOORT=[...new Set(items.map(b=>b.soort))].sort();
   const seasons=[...new Set(items.flatMap(b=>beeldMeta(b).ss))].sort().reverse();
   const persons=[...new Set(items.flatMap(b=>beeldMeta(b).ps))].filter(i=>PERS[i]).sort((a,b)=>PERS[a].n.localeCompare(PERS[b].n));
-  return head('Beeldbank',`${items.length} beelden: portretten, teamfoto's, wedstrijdfoto's en clublogo's. Bij elk beeld staat de bron.`)+`<section class="sec wrap">${filterBlock('bf',{key:'bf',label:'Beelden filteren',items,lim:60,
+  return head('Beeldbank',`${items.length} beelden: portretten, teamfoto's en wedstrijdfoto's. Bij elk beeld staat de bron.`)+`<section class="sec wrap">${filterBlock('bf',{key:'bf',label:'Beelden filteren',items,lim:60,
     preds:{soort:(b,v)=>b.soort===v,s:(b,v)=>beeldMeta(b).ss.includes(v),p:(b,v)=>beeldMeta(b).ps.includes(v),q:(b,v)=>beeldMeta(b).txt.includes(v.trim().toLowerCase())},
     facets:[{key:'soort',label:'Soort',opts:()=>[['','Alle soorten'],...SOORT.map(s=>[s,s,b=>b.soort===s])]},{key:'s',label:'Seizoen',opts:()=>[['','Alle seizoenen'],...seasons.map(s=>[s,s,b=>beeldMeta(b).ss.includes(s)])]},{key:'p',label:'Persoon',opts:()=>[['','Alle personen'],...persons.map(i=>[i,PERS[i].n,b=>beeldMeta(b).ps.includes(i)])]}],
     search:{label:'Zoek in bijschrift of bron',ph:'bijv. beker of Cruijff'},
@@ -445,7 +447,8 @@ window.addEventListener('hashchange',route);
   try{
     let v='';try{v=(await (await fetch('../version.json',{cache:'no-store'})).json()).v||''}catch(e){}
     const q=v?'?v='+v:'';
-    const [d,bb]=await Promise.all([fetch('../data.json'+q).then(r=>r.json()),fetch('../beelden.json'+q).then(r=>r.ok?r.json():null).catch(()=>null)]);
+    const [d,bb,cl]=await Promise.all([fetch('../data.json'+q).then(r=>r.json()),fetch('../beelden.json'+q).then(r=>r.ok?r.json():null).catch(()=>null),fetch('../clublogos.json'+q).then(r=>r.ok?r.json():null).catch(()=>null)]);
+    if(cl)CLOGO=cl;
     if(bb){BB=bb;for(const b of BB.beelden)BMAP[b.id]=b}
     unpack(d);prep(d);buildIds();
     const g=$('#gen');if(g&&d.generated)g.textContent='Gegevens bijgewerkt tot en met '+fds(d.generated)+'.';
