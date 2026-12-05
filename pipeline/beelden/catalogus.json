@@ -1664,6 +1664,24 @@
      "hoofd": true
     }
    ]
+  },
+  {
+   "id": "b0116",
+   "opslag": "r2",
+   "bestand": "web/b0116.jpg",
+   "thumb": "thumb/b0116.jpg",
+   "origineel": "originelen/b0116.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "Beker VVV 1959.jpg",
+   "toegevoegd": "2026-12-05",
+   "sha256": "1b42584b5c13b1c6ac7ad464f78eed2d70957e22de5081c4aba31f295ec0a82c",
+   "formaat": {
+    "breed": 4352,
+    "hoog": 5395
+   },
+   "koppelingen": [],
+   "bijschrift": "speler Gijs Nass op de schouders van Jan klaassens en ?? en link staat Jo van dalen. 1959 in den haag de knvbbeker omhoog houdend na de winst"
   }
  ]
 }
