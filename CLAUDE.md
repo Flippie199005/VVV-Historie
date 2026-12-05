@@ -6,7 +6,9 @@ ChatGPT/Codex; dat pas je niet aan, behalve als Dave daar uitdrukkelijk om vraag
 
 ## Jouw mappen
 - `pipeline/` – bronbestanden en bouwscripts (`build.py`, `build_data.py`, tests)
-- `site/data.json`, `site/version.json` – altijd gegenereerd, nooit met de hand
+- `site/data.json`, `site/version.json`, `site/stats.json` – altijd gegenereerd (`build_data.py`,
+  `build_stats.py`), nooit met de hand
+- `docs/ONDERZOEK.md` – onderzoeksagenda; status bijhouden
 - beeldendatabank: `pipeline/beelden/catalogus.json` → `site/beelden.json` en `site/media.json`
   (zie `docs/BEELDEN.md`), bestanden in `site/foto/` en `site/logos/` (zie `docs/MEDIA.md`)
 - `pipeline/personen_ids.tsv` – vaste persoons-ID's: alleen aanvullen, nooit wijzigen
@@ -33,7 +35,6 @@ tweede bron ze noemt. Haal dan `status` weg en draai `build_beelden.py`.
 - Geen links naar historie.vvv-venlo.nl in data of media.
 
 ## Gepland
-De statistieken die nu in `site/index.html` berekend worden (jubilea, mijlpalen, weetjes,
-records, reeksen, totalen per speler) verhuizen naar de pipeline. Die schrijft ze dan als
-kant-en-klare velden in `site/data.json` (of een apart `site/stats.json`), zodat het ontwerp
-alleen nog toont.
+Debuut/afscheid/eerste doelpunt, trainers, scheidsrechters en tijdlijn staan al in
+`site/stats.json`. Nog te verhuizen uit `site/index.html`: jubilea, mijlpalen, weetjes,
+reeksen en minuten.

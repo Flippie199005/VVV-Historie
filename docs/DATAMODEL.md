@@ -22,7 +22,7 @@ Algemene afspraken
 | `fmt` | getal | formaatversie van dit bestand (nu 2) |
 | `types` | object | wedstrijdtypes, zie *Wedstrijdtype* |
 | `levels` | object seizoen → tekst | competitieniveau, bijv. `"1955-1956": "Hoofdklasse A"` |
-| `labels` | object seizoen → tekst | bijzonderheid van het seizoen: `Kampioen`, `Promotie`, `Degradatie`, `Bekerwinnaar` |
+| `labels` | object seizoen → tekst | bijzonderheid van het seizoen: `Kampioen`, `Promotie`, `Degradatie`, `Bekerwinnaar`, `Periodetitel`; meerdere gescheiden door `|` (bijv. `"Promotie|Periodetitel"`) |
 | `players` | lijst | alle spelers, zie *Speler* |
 | `staff` | lijst | trainers, voorzitters, bestuur, zie *Clubmens* |
 | `matches` | lijst | alle gespeelde wedstrijden, zie *Wedstrijd* |
@@ -67,7 +67,7 @@ Algemene afspraken
 | `o` | `"Ajax"` | tegenstander |
 | `gf`, `ga` | `3`, `2` | doelpunten VVV, doelpunten tegenstander (eindstand) |
 | `ht` | `"1-1"` | ruststand (thuis-uit) |
-| `k` | `1` | clubnaam van VVV op dat moment: ontbreekt = "VVV-Venlo", 1 = "VVV", 2 = "FC VVV" |
+| `k` | `1` | hoe de **bron** VVV bij deze wedstrijd noemt: ontbreekt = "VVV-Venlo", 1 = "VVV", 2 = "FC VVV". Wisselt per wedstrijd; **niet** gebruiken als clubnaamgeschiedenis (zie `clubnamen`, gepland) |
 | `n` | `"VVV - BVV"` | volledige wedstrijdnaam als die afwijkt van het standaardpatroon |
 | `s` | `"1960-1961"` | seizoen, alleen als het afwijkt van wat de datum zegt |
 | `rd` | `"1e ronde"` | ronde (beker, play-offs) |
@@ -150,6 +150,32 @@ Elk item: `{ "src": pad, "thumb": pad, "caption": tekst, "date": datum }` (alles
 De `caption` bevat de fotobron en moet altijd zichtbaar getoond worden.
 Foto-bestanden: `foto/<slug>.jpg` (groot) en `foto/<slug>_t.jpg` (thumbnail).
 
-## Nog niet in de data (gepland, nu berekend in index.html)
-Jubilea, mijlpalen, weetjes, records, reeksen en totalen per speler. Tot die als velden
-worden geleverd, rekent `index.html` ze zelf uit; zie `AGENTS.md`.
+## Statistieken `site/stats.json` (gegenereerd door `pipeline/build_stats.py`)
+Alles over **officiële duels** (C, B, P, E). Een object met `zeker: false` betekent dat er rond die
+datum een officieel duel zonder opstelling is; toon dan bijv. "volgens bekende opstellingen".
+
+| Veld | Inhoud |
+|---|---|
+| `dekking` | aantallen officiële duels en hoeveel daarvan geen opstelling, trainer of scheidsrechter hebben |
+| `spelers[persoon-id]` | `naam`, `wedstrijden`, `basis`, `invaller`, `goals`, `seizoenen`, `debuut`, `afscheid` (niet voor de huidige selectie), `eerste_doelpunt` (met `minuut` als bekend) |
+| `trainers[]` | `naam`, `id` (persoon-id als bekend), `wedstrijden`, `W`, `G`, `V`, `voor`, `tegen`, `winst_pct`, `per_type` (zelfde velden per wedstrijdtype), `seizoenen`, `eerste`, `laatste` |
+| `scheidsrechters[]` | `naam`, `wedstrijden`, `W`, `G`, `V` (vanuit VVV), `voor`, `tegen`, `thuis`, `uit`, `eerste`, `laatste` |
+| `tijdlijn[]` | `{d, soort, tekst, w?}`; soort: `begin`, `niveau`, `promotie`, `degradatie`, `prijs`, `europa`, `record` |
+
+Een wedstrijdverwijzing (`debuut`, `eerste`, enz.) is `{w: wedstrijd-ID, d: datum, naam, uitslag, c}`.
+
+Nog in `index.html` berekend en later naar deze file: jubilea, mijlpalen, weetjes, reeksen, minuten.
+
+## Gepland (velden bestaan nog niet; zie `docs/ONDERZOEK.md`)
+Deze velden zijn afgesproken maar nog leeg. Het ontwerp mag er rekening mee houden, maar
+moet werken zolang ze ontbreken.
+
+| Veld | Waar | Inhoud |
+|---|---|---|
+| `st` | wedstrijd | stadion-ID |
+| `stadions` | top-level | `{id: {naam, plaats, geopend, gesloten, namen: [{naam, van, tot}]}}` (De Kraal, De Koel met sponsornamen, uitstadions) |
+| `clubnamen` | top-level | `[{naam, van, tot}]`: officiële naam van VVV door de jaren |
+| `seizoensinfo` | top-level | `{seizoen: {shirtsponsor, kledingmerk, logo: beeld-ID, tenue: beeld-ID}}` |
+| `van`, `naar` | speler | lijst `[{seizoen, club, soort: "transfer"/"huur"/"jeugd"/"einde loopbaan"}]` |
+| logo per seizoen | `beelden.json` | beeld met `soort: logo`, gekoppeld aan seizoen(en) met `rol: "clublogo"` |
+

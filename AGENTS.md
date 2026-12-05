@@ -32,6 +32,11 @@ elkaar breken.
 4. Gebruik vaste ID's in URL's: het veld `id` van een persoon (bijv. `#/speler/huub-vercoulen`)
    en de wedstrijd-ID (datum). Niet de index in `players`; die kan verschuiven.
 
+## Kant-en-klare statistieken
+`site/stats.json` bevat debuut, afscheid en eerste doelpunt per speler, resultaten per trainer,
+scheidsrechters en een tijdlijn (zie `docs/DATAMODEL.md`). Gebruik die in plaats van zelf te rekenen.
+Toon bij `zeker: false` een voorbehoud ("volgens bekende opstellingen").
+
 ## Overgangssituatie (nu)
 De huidige `site/index.html` rekent nog zelf: functies als `unpack`, `prep`, `milestones`,
 `factPool`, `streak`, `aggP`, `records` en `palmares` berekenen statistieken in de browser.

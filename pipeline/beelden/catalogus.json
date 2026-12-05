@@ -996,6 +996,61 @@
      "type": "seizoen",
      "id": "1970-1971",
      "hoofd": true
+    },
+    {
+     "type": "persoon",
+     "id": "jan-verbong",
+     "positie": "staand, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-schuurs",
+     "positie": "staand, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-vercoulen",
+     "positie": "staand, 4e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jacques-hermans",
+     "positie": "staand, 5e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "wiel-smets",
+     "positie": "staand, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "mat-teeuwen",
+     "positie": "staand, 7e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "joop-hendricks",
+     "positie": "staand, 8e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "wim-janssen",
+     "positie": "gehurkt, 1e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "harrie-heijnen",
+     "positie": "gehurkt, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "harald-stoter",
+     "positie": "gehurkt, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-schroemges",
+     "positie": "gehurkt, 5e van links"
     }
    ]
   },
@@ -1011,6 +1066,76 @@
      "type": "seizoen",
      "id": "1971-1972",
      "hoofd": true
+    },
+    {
+     "type": "persoon",
+     "id": "josef-gesell",
+     "positie": "staand, 1e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-schuurs",
+     "positie": "staand, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "sjef-blatter",
+     "positie": "staand, 4e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "andre-orval",
+     "positie": "staand, 5e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jacques-hermans",
+     "positie": "staand, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-vercoulen",
+     "positie": "staand, 7e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "don-burhenne",
+     "positie": "staand, 8e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "hay-van-dreumel",
+     "positie": "staand, 10e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "joop-de-klerk",
+     "positie": "zittend, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-verbong",
+     "positie": "zittend, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-schroemges",
+     "positie": "zittend, 4e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "harrie-heijnen",
+     "positie": "zittend, 5e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "ves-jacobs",
+     "positie": "zittend, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "wim-janssen",
+     "positie": "zittend, 7e van links"
     }
    ]
   },
@@ -1101,6 +1226,121 @@
      "type": "seizoen",
      "id": "1981-1982",
      "hoofd": true
+    },
+    {
+     "type": "persoon",
+     "id": "sef-vergoossen",
+     "positie": "achter, 1e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "mario-verlijsdonk",
+     "positie": "achter, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "ge-de-renett",
+     "positie": "achter, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "tom-tullemans",
+     "positie": "achter, 4e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jos-strijkers",
+     "positie": "achter, 5e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "henk-janssen",
+     "positie": "achter, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "mat-bours",
+     "positie": "achter, 7e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "theo-janssen",
+     "positie": "midden, 1e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "izac-nunumete",
+     "positie": "midden, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "heinz-mostert",
+     "positie": "midden, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "hans-billekens",
+     "positie": "midden, 4e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jo-levels",
+     "positie": "midden, 5e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "bert-riether",
+     "positie": "midden, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-nijssen",
+     "positie": "midden, 7e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "wiel-teeuwen",
+     "positie": "midden, 8e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jos-luhukay",
+     "positie": "voor, 1e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "peter-ressel",
+     "positie": "voor, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jos-rutten",
+     "positie": "voor, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "glenn-goulding",
+     "positie": "voor, 4e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "ger-van-rosmalen",
+     "positie": "voor, 5e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "hans-mewiss",
+     "positie": "voor, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "willy-bothmer",
+     "positie": "voor, 7e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "hans-coort",
+     "positie": "voor, 8e van links"
     }
    ]
   },
@@ -1116,6 +1356,96 @@
      "type": "seizoen",
      "id": "1980-1981",
      "hoofd": true
+    },
+    {
+     "type": "persoon",
+     "id": "hans-coort",
+     "positie": "staand, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "ger-van-rosmalen",
+     "positie": "staand, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "harrie-schreurs",
+     "positie": "staand, 4e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "heinz-mostert",
+     "positie": "staand, 5e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "tom-tullemans",
+     "positie": "staand, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jos-strijkers",
+     "positie": "staand, 7e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "hans-billekens",
+     "positie": "staand, 8e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "henk-janssen",
+     "positie": "staand, 9e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-nijssen",
+     "positie": "staand, 10e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "mario-verlijsdonk",
+     "positie": "staand, 11e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "stanley-bish",
+     "positie": "zittend, 1e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "mat-bours",
+     "positie": "zittend, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "willy-bothmer",
+     "positie": "zittend, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-van-aken",
+     "positie": "zittend, 4e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-morsing",
+     "positie": "zittend, 5e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "stefan-kurcinac",
+     "positie": "zittend, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "izac-nunumete",
+     "positie": "zittend, 7e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "klaus-zedler",
+     "positie": "zittend, 8e van links"
     }
    ]
   },

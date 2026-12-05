@@ -41,13 +41,13 @@ geldt voetbal.com, voor de rest het clubverslag; noem het verschil in de samenva
 7. `mp.txt`: gemiste/gestopte strafschoppen.
 
 ## 4. Bouwen en testen
-`python3 build.py && python3 build_data.py && python3 build_beelden.py` en daarna `node test.js` (geen "fail"/"Error").
+`python3 build.py && python3 build_data.py && python3 build_stats.py && python3 build_beelden.py` en daarna `node test.js` (geen "fail"/"Error").
 Controleer de nieuwe wedstrijd in site/data.json (uitslag, ev, lu, a, rf) en de stand.
 
 ## 5. Publiceren
 1. `python3 ../scripts/check.py` vanuit `pipeline/` (of `python3 scripts/check.py` vanuit de root): geen FOUT.
 2. Commit alleen de gewijzigde bronbestanden in `pipeline/` plus `site/data.json` en
-   `site/version.json` (en `personen_ids.tsv`, `site/beelden.json`, `site/media.json` als die
+   `site/version.json`, `site/stats.json` (en `personen_ids.tsv`, `site/beelden.json`, `site/media.json` als die
    veranderd zijn), met als bericht `Update na <tegenstander> (<datum>)` en de
    afwijkingen tussen bronnen in de beschrijving.
 3. Push naar `main`. GitHub Pages publiceert de site automatisch.

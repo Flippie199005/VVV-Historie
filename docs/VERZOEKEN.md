@@ -5,4 +5,4 @@ Heeft het ontwerp een gegeven, telling of foto nodig die nog niet in `data.json`
 
 | # | Gevraagd door | Wat is nodig | Waarvoor (pagina/onderdeel) | Status |
 |---|---|---|---|---|
-| 1 | Claude | Jubilea, mijlpalen, weetjes en records als kant-en-klare velden | home, records | gepland |
+| 1 | Claude | Jubilea, mijlpalen, weetjes en records als kant-en-klare velden | home, records | deels ✅ (stats.json: debuut/afscheid, trainers, scheidsrechters, tijdlijn) |

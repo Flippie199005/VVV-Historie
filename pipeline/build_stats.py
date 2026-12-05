@@ -1,0 +1,204 @@
+"""Kant-en-klare statistieken voor de site: site/stats.json
+
+Leest site/data.json (draai eerst build_data.py) en berekent:
+  spelers       debuut, afscheid, eerste doelpunt en totalen per persoon (officiële duels)
+  trainers      resultaten per trainer
+  scheidsrechters  hoeveel VVV-wedstrijden elke scheidsrechter floot, met resultaten
+  tijdlijn      mijlpalen in de clubgeschiedenis, afgeleid uit de uitslagen en seizoenen
+
+Telregels (zie CLAUDE.md): officieel = competitie (C), KNVB-beker (B), play-offs/nacompetitie (P)
+en Europees (E, Intertoto). Oefenduels (V) en niet-meegetelde duels (X) tellen nergens mee.
+Draaien vanuit pipeline/:  python3 build_stats.py
+"""
+import json, os, collections
+from datetime import date
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SITE = os.path.join(HERE, '..', 'site')
+OFFICIEEL = set('CBPE')
+NAAM_VVV = {0: 'VVV-Venlo', 1: 'VVV', 2: 'FC VVV'}
+
+
+def seizoen_van(m):
+    if m.get('s'): return m['s']
+    y, mo = int(m['d'][:4]), int(m['d'][5:7])
+    return f'{y}-{y + 1}' if mo >= 7 else f'{y - 1}-{y}'
+
+
+def wedstrijd_ids(matches):
+    seen = collections.Counter(); out = []
+    for m in matches:
+        seen[m['d']] += 1
+        out.append(m['d'] if seen[m['d']] == 1 else f"{m['d']}-{seen[m['d']]}")
+    return out
+
+
+def uitslag(m):
+    return 'W' if m['gf'] > m['ga'] else ('V' if m['gf'] < m['ga'] else 'G')
+
+
+def wedstrijd_naam(m, ploeg=None):
+    vvv = ploeg or NAAM_VVV[m.get('k', 0)]
+    if m.get('n'): return m['n']
+    return f"{vvv} - {m['o']}" if m['h'] else f"{m['o']} - {vvv}"
+
+
+def stand(m):
+    return f"{m['gf']}-{m['ga']}" if m['h'] else f"{m['ga']}-{m['gf']}"
+
+
+def ref(m, wid):
+    return {'w': wid, 'd': m['d'], 'naam': wedstrijd_naam(m), 'uitslag': stand(m), 'c': m['c']}
+
+
+def leeg_resultaat():
+    return {'wedstrijden': 0, 'W': 0, 'G': 0, 'V': 0, 'voor': 0, 'tegen': 0}
+
+
+def tel(r, m):
+    r['wedstrijden'] += 1; r[uitslag(m)] += 1; r['voor'] += m['gf']; r['tegen'] += m['ga']
+
+
+def main():
+    d = json.load(open(os.path.join(SITE, 'data.json'), encoding='utf-8'))
+    P, M = d['players'], d['matches']
+    wids = wedstrijd_ids(M)
+    off = [(i, m) for i, m in enumerate(M) if m['c'] in OFFICIEEL]
+    zonder_lu = [m['d'] for _, m in off if not m.get('lu')]
+    huidig = {p['i'] for p in d['squad']['p']}
+
+    def gat_rond(datum, richting):
+        """Is er binnen een jaar voor (richting -1) of na (+1) deze datum een officieel duel zonder opstelling?"""
+        y = int(datum[:4])
+        grens = f'{y + richting:04d}{datum[4:]}'
+        if richting < 0:
+            return any(grens <= z < datum for z in zonder_lu)
+        return any(datum < z <= grens for z in zonder_lu)
+
+    # ---------- spelers ----------
+    per = collections.defaultdict(lambda: {'wedstrijden': 0, 'basis': 0, 'invaller': 0, 'goals': 0,
+                                           'seizoenen': set(), 'eerste': None, 'laatste': None, 'goal1': None})
+    for i, m in off:
+        for l in m.get('lu', []):
+            pi = l[0]; basis = (l[1] if len(l) > 1 else 0) == 1
+            goals = l[2] if len(l) > 2 else 0
+            s = per[pi]
+            s['wedstrijden'] += 1; s['basis' if basis else 'invaller'] += 1; s['goals'] += goals
+            s['seizoenen'].add(seizoen_van(m))
+            if s['eerste'] is None: s['eerste'] = i
+            s['laatste'] = i
+            if goals and s['goal1'] is None: s['goal1'] = i
+    spelers = {}
+    for pi, s in per.items():
+        p = P[pi]
+        e, la = M[s['eerste']], M[s['laatste']]
+        rec = {'naam': p['n'], 'wedstrijden': s['wedstrijden'], 'basis': s['basis'], 'invaller': s['invaller'],
+               'goals': s['goals'], 'seizoenen': sorted(s['seizoenen']),
+               'debuut': ref(e, wids[s['eerste']]) | {'zeker': not gat_rond(e['d'], -1)}}
+        if pi not in huidig:
+            rec['afscheid'] = ref(la, wids[s['laatste']]) | {'zeker': not gat_rond(la['d'], +1)}
+        if s['goal1'] is not None:
+            g = M[s['goal1']]
+            eg = {'w': wids[s['goal1']], 'd': g['d'], 'naam': wedstrijd_naam(g), 'uitslag': stand(g), 'c': g['c']}
+            mins = [e2['m'] for e2 in g.get('ev', []) if e2.get('i') == pi and e2.get('v') == 1 and e2.get('m')]
+            if mins: eg['minuut'] = mins[0]
+            eg['zeker'] = not gat_rond(g['d'], -1)
+            rec['eerste_doelpunt'] = eg
+        spelers[p['id']] = rec
+
+    # ---------- trainers ----------
+    staff_id = {s['n']: s['id'] for s in d['staff']}
+    tr = collections.defaultdict(lambda: {'totaal': leeg_resultaat(), 'per_type': collections.defaultdict(leeg_resultaat),
+                                          'seizoenen': set(), 'eerste': None, 'laatste': None})
+    zonder_trainer = 0
+    for i, m in off:
+        n = m.get('tr')
+        if not n: zonder_trainer += 1; continue
+        t = tr[n]; tel(t['totaal'], m); tel(t['per_type'][m['c']], m)
+        t['seizoenen'].add(seizoen_van(m))
+        if t['eerste'] is None: t['eerste'] = i
+        t['laatste'] = i
+    trainers = []
+    for n, t in tr.items():
+        tot = t['totaal']
+        trainers.append({'naam': n, 'id': staff_id.get(n), **tot,
+                         'winst_pct': round(100 * tot['W'] / tot['wedstrijden'], 1),
+                         'per_type': dict(sorted(t['per_type'].items())),
+                         'seizoenen': sorted(t['seizoenen']),
+                         'eerste': ref(M[t['eerste']], wids[t['eerste']]),
+                         'laatste': ref(M[t['laatste']], wids[t['laatste']])})
+    trainers.sort(key=lambda x: (-x['wedstrijden'], x['naam']))
+
+    # ---------- scheidsrechters ----------
+    sr = collections.defaultdict(lambda: {'totaal': leeg_resultaat(), 'thuis': 0, 'uit': 0, 'eerste': None, 'laatste': None})
+    zonder_sr = 0
+    for i, m in off:
+        n = m.get('rf')
+        if not n: zonder_sr += 1; continue
+        r = sr[n]; tel(r['totaal'], m); r['thuis' if m['h'] else 'uit'] += 1
+        if r['eerste'] is None: r['eerste'] = i
+        r['laatste'] = i
+    scheidsrechters = sorted(({'naam': n, **r['totaal'], 'thuis': r['thuis'], 'uit': r['uit'],
+                               'eerste': ref(M[r['eerste']], wids[r['eerste']]),
+                               'laatste': ref(M[r['laatste']], wids[r['laatste']])} for n, r in sr.items()),
+                             key=lambda x: (-x['wedstrijden'], x['naam']))
+
+    # ---------- tijdlijn ----------
+    tl = []
+    def ev(datum, soort, tekst, w=None):
+        x = {'d': datum, 'soort': soort, 'tekst': tekst}
+        if w: x['w'] = w
+        tl.append(x)
+    i0, m0 = off[0]
+    ev(m0['d'], 'begin', f"Eerste officiële wedstrijd in het overzicht: {wedstrijd_naam(m0)} {stand(m0)}", wids[i0])
+    # Clubnaamwijzigingen komen NIET uit het veld k: dat geeft alleen weer hoe de bron de naam
+    # bij die wedstrijd schreef (wisselt per wedstrijd). Zie docs/ONDERZOEK.md.
+    # seizoenen: niveau en labels
+    per_seizoen = collections.defaultdict(list)
+    for i, m in off: per_seizoen[seizoen_van(m)].append(i)
+    vorig_niveau = None
+    for s in sorted(per_seizoen):
+        idx = per_seizoen[s]; eerste, laatste = M[idx[0]], M[idx[-1]]
+        niv = d['levels'].get(s)
+        if niv and niv != vorig_niveau and vorig_niveau is not None:
+            ev(eerste['d'], 'niveau', f"Seizoen {s}: VVV speelt in de {niv}", wids[idx[0]])
+        vorig_niveau = niv or vorig_niveau
+        for lab in (d['labels'].get(s) or '').split('|'):
+            if not lab: continue
+            if lab == 'Bekerwinnaar':
+                fin = [j for j in idx if M[j]['c'] == 'B' and (M[j].get('rd') or '').lower() == 'finale' and M[j]['gf'] > M[j]['ga']]
+                j = fin[0] if fin else idx[-1]
+                ev(M[j]['d'], 'prijs', f"VVV wint de KNVB-beker: {wedstrijd_naam(M[j])} {stand(M[j])}", wids[j])
+            elif lab == 'Kampioen':
+                ev(laatste['d'], 'prijs', f"Kampioen van de {niv or 'competitie'} ({s})", wids[idx[-1]])
+            elif lab == 'Periodetitel':
+                ev(laatste['d'], 'prijs', f"Periodetitel in seizoen {s}")
+            elif lab == 'Promotie':
+                ev(laatste['d'], 'promotie', f"Promotie aan het eind van seizoen {s}")
+            elif lab == 'Degradatie':
+                ev(laatste['d'], 'degradatie', f"Degradatie aan het eind van seizoen {s}")
+    eur = [(i, m) for i, m in off if m['c'] == 'E']
+    if eur:
+        i, m = eur[0]; ev(m['d'], 'europa', f"Eerste Europese wedstrijd: {wedstrijd_naam(m)} {stand(m)}", wids[i])
+    grootste_w = max(off, key=lambda x: (x[1]['gf'] - x[1]['ga'], x[1]['gf']))
+    grootste_v = max(off, key=lambda x: (x[1]['ga'] - x[1]['gf'], x[1]['ga']))
+    publiek = max((x for x in off if x[1].get('a')), key=lambda x: x[1]['a'])
+    for (i, m), soort, t in [(grootste_w, 'record', 'Grootste overwinning'), (grootste_v, 'record', 'Grootste nederlaag'),
+                             (publiek, 'record', f"Meeste publiek ({publiek[1]['a']:,} toeschouwers)".replace(',', '.'))]:
+        ev(m['d'], soort, f"{t}: {wedstrijd_naam(m)} {stand(m)}", wids[i])
+    tl.sort(key=lambda x: x['d'])
+
+    out = {'fmt': 1, 'generated': d['generated'],
+           'uitleg': 'Officiële duels = competitie, KNVB-beker, play-offs/nacompetitie en Europees. '
+                     'zeker=false: rond deze datum ontbreekt van een officieel duel de opstelling.',
+           'dekking': {'officieel': len(off), 'zonder_opstelling': len(zonder_lu),
+                       'zonder_trainer': zonder_trainer, 'zonder_scheidsrechter': zonder_sr},
+           'spelers': dict(sorted(spelers.items())), 'trainers': trainers,
+           'scheidsrechters': scheidsrechters, 'tijdlijn': tl}
+    json.dump(out, open(os.path.join(SITE, 'stats.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    print(f"stats: {len(spelers)} spelers, {len(trainers)} trainers, {len(scheidsrechters)} scheidsrechters, "
+          f"{len(tl)} tijdlijnmomenten; officieel {len(off)}, zonder opstelling {len(zonder_lu)}")
+
+
+if __name__ == '__main__':
+    main()
