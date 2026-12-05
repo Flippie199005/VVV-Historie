@@ -18,7 +18,7 @@ NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag'}
 
 SOORTEN = {'portret', 'teamfoto', 'wedstrijdfoto', 'poster', 'logo', 'krantenknipsel',
            'document', 'programmaboekje', 'stadion', 'video', 'overig'}
-TYPES = {'persoon', 'wedstrijd', 'seizoen', 'club'}
+TYPES = ('persoon', 'wedstrijd', 'seizoen', 'club')   # vaste volgorde: uitvoer moet reproduceerbaar zijn
 
 
 def wedstrijd_ids(matches):

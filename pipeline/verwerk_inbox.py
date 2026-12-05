@@ -105,7 +105,7 @@ def main():
                       CacheControl='public, max-age=31536000, immutable')
         rec = {'id': bid, 'opslag': 'r2', 'bestand': f'web/{bid}.jpg', 'thumb': f'thumb/{bid}.jpg',
                'origineel': f'originelen/{bid}{ext.lower()}', 'soort': 'overig',
-               'status': 'te_beschrijven', 'aangeleverd_als': os.path.basename(key),
+               'status': 'te_beschrijven', 'aangeleverd_als': key[len('inbox/'):],   # incl. mappen (seizoen/wedstrijd)
                'toegevoegd': date.today().isoformat(), 'sha256': sha,
                'formaat': {'breed': img.width, 'hoog': img.height}, 'koppelingen': []}
         d = exif_datum(img)
