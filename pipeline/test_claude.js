@@ -155,6 +155,11 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/seizoen/1954-1955/knvb-najaar/selectie');ok(nw.document.querySelectorAll('.sq').length>=10,'KNVB najaar: selectie '+nw.document.querySelectorAll('.sq').length);
   await go(nw,'#/wedstrijd/1954-09-12');ok(/Sportclub Venlo/.test(txt(nw,'.mh')),'1954-09-12 blijft het NBVB-duel (vaste ID)');
   await go(nw,'#/wedstrijd/1954-09-12-2');ok(/Limburgia/.test(txt(nw,'.mh')),'1954-09-12-2 = Limburgia - VVV');
+  // puntensysteem onder de stand
+  await go(nw,'#/seizoen/1976-1977');ok(/Tweepuntensysteem/.test(txt(nw,'#main')),'1976-1977: tweepuntensysteem vermeld');
+  await go(nw,'#/seizoen/1994-1995');ok(/Tweepuntensysteem/.test(txt(nw,'#main')),'1994-1995: tweepuntensysteem vermeld');
+  await go(nw,'#/seizoen/1995-1996');ok(!/Tweepuntensysteem/.test(txt(nw,'#main')),'1995-1996: geen tweepuntensysteem');
+  await go(nw,'#/seizoen/1954-1955/nbvb');ok(/Tweepuntensysteem/.test(txt(nw,'#main')),'NBVB 1954: tweepuntensysteem vermeld');
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs
