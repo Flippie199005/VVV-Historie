@@ -229,6 +229,8 @@ def main():
                 ev(laatste['d'], 'promotie', f"Promotie aan het eind van seizoen {s}")
             elif lab == 'Degradatie':
                 ev(laatste['d'], 'degradatie', f"Degradatie aan het eind van seizoen {s}")
+    for i, m in enumerate(M):   # prijzen uit losse toernooien (veld prijs), bijv. Zilveren Bal 1954
+        if m.get('prijs'): ev(m['d'], 'prijs', f"VVV wint de {m['prijs']}: {wedstrijd_naam(m)} {stand(m)}", wids[i])
     eur = [(i, m) for i, m in offB if m['c'] == 'E']
     if eur:
         i, m = eur[0]; ev(m['d'], 'europa', f"Eerste Europese wedstrijd: {wedstrijd_naam(m)} {stand(m)}", wids[i])

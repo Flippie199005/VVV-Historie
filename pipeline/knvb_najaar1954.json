@@ -13,7 +13,8 @@
    "h": 0,
    "o": "RBC Roosendaal",
    "gf": 1,
-   "ga": 2
+   "ga": 2,
+   "extra_bron": "krantenknipsel 'V.V.V. veroverde Zilveren Bal' (aug 1954, aangeleverd door Dave): competitie begint 5 sep bij RBC, 12 sep Limburgia–VVV"
   },
   {
    "d": "1954-09-12",
@@ -21,7 +22,8 @@
    "h": 0,
    "o": "Limburgia",
    "gf": 1,
-   "ga": 3
+   "ga": 3,
+   "extra_bron": "krantenknipsel 'V.V.V. veroverde Zilveren Bal' (aug 1954, aangeleverd door Dave): competitie begint 5 sep bij RBC, 12 sep Limburgia–VVV"
   },
   {
    "d": "1954-09-19",
@@ -327,6 +329,115 @@
     2,
     0
    ]
+  ]
+ },
+ "zilveren_bal": {
+  "_uitleg": "Zilveren Bal 1954 (zomertoernooi in Rotterdam, georganiseerd met het Rotterdamse Studentencorps). Eerste prijs in de VVV-geschiedenis. Bronnen: nl.wikipedia (VVV in het seizoen 1954/55) + twee krantenknipsels (aangeleverd door Dave). Telt als oefenduel (V).",
+  "competitie": "Zilveren Bal 1954",
+  "wedstrijden": [
+   {
+    "d": "1954-08-15",
+    "rd": "Voorronde",
+    "h": 0,
+    "o": "SC Enschede",
+    "gf": 2,
+    "ga": 0,
+    "goals": [],
+    "een_bron": true,
+    "note": "Alleen bekend uit Wikipedia; doelpuntenmakers (volgens de topscorerslijst Schatorjé en Van Rooij) niet per wedstrijd bekend."
+   },
+   {
+    "d": "1954-08-22",
+    "rd": "Kwartfinale",
+    "h": 1,
+    "o": "DOS",
+    "gf": 2,
+    "ga": 1,
+    "goals": [
+     [
+      "1",
+      1,
+      "Jan Schatorjé"
+     ],
+     [
+      "10",
+      0,
+      "Bogert"
+     ],
+     [
+      "57",
+      1,
+      "Wiel Heger"
+     ]
+    ],
+    "note": "DOS speelde met de volledige kampioensploeg. Schatorjé scoorde vrijwel direct na de aftrap; Bogert maakte 1-1 na 10 minuten; Heger II (Wiel Heger) maakte 2-1 na 12 minuten in de tweede helft (minuten afgeleid uit het krantenverslag)."
+   },
+   {
+    "d": "1954-08-22",
+    "rd": "Halve finale",
+    "h": 1,
+    "o": "Feyenoord",
+    "gf": 1,
+    "ga": 1,
+    "pen": [
+     2,
+     1
+    ],
+    "goals": [
+     [
+      "",
+      1,
+      "Jan Schatorjé"
+     ],
+     [
+      "",
+      0,
+      "Van Meerdijk"
+     ]
+    ],
+    "note": "Henk de Meulemeester verving Nijholt. Feyenoord maakte de gelijkmaker in de slotminuten uit een vrije schop. Bij de strafschoppen stopte Tilmans er twee en Feyenoord-keeper Bijl één; de stand in de strafschoppenserie (2-1 voor VVV) komt van Wikipedia."
+   },
+   {
+    "d": "1954-08-29",
+    "rd": "Finale",
+    "h": 0,
+    "o": "Xerxes",
+    "gf": 3,
+    "ga": 1,
+    "ht": "1-0",
+    "a": 16000,
+    "rf": "Karel van der Meer",
+    "stadion": "Sparta-stadion Het Kasteel, Rotterdam",
+    "prijs": "Zilveren Bal",
+    "goals": [
+     [
+      "23",
+      0,
+      "Coen Rijshouwer"
+     ],
+     [
+      "",
+      1,
+      "Janus van Rooij"
+     ],
+     [
+      "",
+      1,
+      "Janus van Rooij"
+     ],
+     [
+      "",
+      1,
+      "Jacques Gubbels"
+     ]
+    ],
+    "note": "Ruim 16.000 toeschouwers in het Sparta-kasteel, onder wie burgemeester Van Walsum en KNVB-voorzitter H. Hopster. Corners 14-1 en 7-2 voor VVV. Aanvoerder Gijs Nass kreeg de Zilveren Bal uit handen van Bok de Korver; alle spelers kregen een zilveren asbak en VVV de gouden medaille. VVV-doelpunten in de tweede helft (Van Rooij 1-1 en 2-1, Jac. Gubbels 3-1); minuten niet bekend."
+   }
+  ],
+  "bronnen": [
+   "nl.wikipedia.org – VVV in het seizoen 1954/55",
+   "krantenknipsel 'V.V.V. in finale om zilveren bal' (aug 1954, aangeleverd door Dave)",
+   "krantenknipsel 'V.V.V. veroverde Zilveren Bal' (aug 1954, aangeleverd door Dave)"
   ]
  }
 }
