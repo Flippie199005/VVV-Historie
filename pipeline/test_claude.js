@@ -21,10 +21,14 @@ function loadNew(hash){
   w.eval(rd('site/claude/assets/logic.js')+'\n'+rd('site/claude/assets/app.js')+'\n;window.__n={get D(){return D},get P(){return P},get M(){return M},get O(){return O},get S(){return S},records,palmares,milestones,factPool,nextMatch,homeCalc,oldToNew,fixLinks,route,squadFor,MID:()=>MID,PERS:()=>PERS};');
   return {w,errs};
 }
+// De huidige site kent tp "A" (amateur) niet en zou amateurduels als officieel tellen. Voor een eerlijke
+// vergelijking van de rekenregels krijgt hij daarom de data zonder amateurduels (de nieuwe site telt die apart).
+const DPRO=(()=>{const d=JSON.parse(files['data.json']);d.matches=d.matches.filter(m=>m.tp!=='A');return JSON.stringify(d)})();
+const fetchOld=u=>u.includes('data.json')?Promise.resolve({ok:true,text:()=>Promise.resolve(DPRO),json:()=>Promise.resolve(JSON.parse(DPRO))}):fetchStub(u);
 function loadOld(){
   const html=rd('site/index.html');
   const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://x.test/VVV-Historie/#home'});
-  const w=dom.window;w.scrollTo=()=>{};w.fetch=fetchStub;
+  const w=dom.window;w.scrollTo=()=>{};w.fetch=fetchOld;
   let script=html.match(/<script>\n\{\n([\s\S]*?)\n\}\n<\/script>/)[1];
   script='{\n'+script+'\n;window.__o={get P(){return P},get M(){return M},get O(){return O},get S(){return S},records,palmares,milestones,factPool,nextMatch,home,seizoen,selectie,wedstrijd,squadFor,route};\n}';
   w.eval(script);return {w};
@@ -38,6 +42,8 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   ok(n&&o,'beide sites geladen');
   const NCR='<span class="cross" title="overleden"><span aria-hidden="true"> †</span><span class="sr"> (overleden)</span></span>',OCR='<span class="cross" title="overleden"> †</span>';
   const conv=h=>n.fixLinks(h).split(NCR).join(OCR); // alleen weergave van het kruisje verschilt
+  // de oude site heeft data zonder amateurduels gekregen: zijn #wedstrijd-<index> eerst omzetten naar de index in de volledige data
+  const convOld=h=>conv(String(h).replace(/(href|data-href)="#wedstrijd-(\d+)"/g,(a,attr,i)=>{const om=o.M[+i];const nm=n.M.find(x=>x.d===om.d&&x.o===om.o);return `${attr}="#wedstrijd-${nm.id}"`}));
 
   console.log('1. Pagina\'s renderen');
   const routes=['#/','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/2026-2027','#/seizoen/2026-2027/selectie','#/seizoen/1958-1959','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1965-08-15-2','#/personen','#/personen/staf','#/personen/bestuur','#/speler/huub-vercoulen','#/speler/rob-baan','#/speler/jo-van-daalen','#/tegenstanders','#/club/RKC%20Waalwijk','#/club/Jong%20PSV','#/records','#/records/eredivisie','#/palmares','#/beeldbank','#/bestaat-niet'];
@@ -47,7 +53,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   console.log('2. Oude links worden omgeleid');
   const red={'#seizoen-1976':'#/seizoen/1976-1977','#selectie-1976':'#/seizoen/1976-1977/selectie','#palmares':'#/palmares','#records':'#/records','#records-eredivisie':'#/records/eredivisie','#home':'#/'};
   for(const [a,b] of Object.entries(red))ok(n.oldToNew(a)===b,`${a} → ${n.oldToNew(a)} (verwacht ${b})`);
-  const m100=o.M[100];ok(n.oldToNew('#wedstrijd-100')==='#/wedstrijd/'+n.M[100].wid&&n.M[100].d===m100.d,'#wedstrijd-100 wijst naar dezelfde wedstrijd');
+  const FULL=JSON.parse(files['data.json']).matches;ok(n.oldToNew('#wedstrijd-100')==='#/wedstrijd/'+n.M[100].wid&&n.M[100].d===FULL[100].d,'#wedstrijd-100 wijst naar dezelfde wedstrijd (index in data.json)');
   ok(n.oldToNew('#speler-10')==='#/speler/'+o.P[10].id,'#speler-10');
   ok(n.oldToNew('#club-5')==='#/club/'+encodeURIComponent(o.O[5].o),'#club-5');
   await go(nw,'#seizoen-1976');await sleep(20);ok(nw.location.hash==='#/seizoen/1976-1977','hash #seizoen-1976 wordt in de browser omgezet, nu: '+nw.location.hash);
@@ -56,7 +62,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   const sameP=o.P.every((p,i)=>{const q=n.P[i];return ['apps','st','inv','min','minK','g','y','r'].every(k=>p[k]===q[k])&&(p.first&&p.first.d)===(q.first&&q.first.d)});ok(sameP,'spelerstotalen (prep) gelijk');
   ok(JSON.stringify(Object.values(o.S).map(s=>[s.s,s.n,s.W,s.G,s.V,s.gf,s.ga]))===JSON.stringify(Object.values(n.S).map(s=>[s.s,s.n,s.W,s.G,s.V,s.gf,s.ga])),'seizoenstotalen gelijk');
   ok(JSON.stringify(o.O.map(x=>[x.o,x.n,x.W,x.G,x.V]))===JSON.stringify(n.O.map(x=>[x.o,x.n,x.W,x.G,x.V])),'tegenstanders gelijk');
-  for(const a of ['','eredivisie','eerstedivisie','tweededivisie'])same(conv(o.records(a)),conv(n.records(a)),'records '+(a||'alle niveaus'));
+  for(const a of ['','eredivisie','eerstedivisie','tweededivisie'])same(convOld(o.records(a)),conv(n.records(a)),'records '+(a||'alle niveaus'));
   const tx=h=>{const d=new JSDOM('<div>'+h+'</div>').window.document;d.querySelectorAll('.sr').forEach(e=>e.remove());return norm(d.body.textContent)}; // schermlezertekst telt niet mee
   ok(tx(o.palmares())===tx(n.palmares()),'palmares (tekst) gelijk');
   ok(tx(conv(o.factPool().map(f=>f.join(' ')).join('|')))===tx(n.factPool().map(f=>f.join(' ')).join('|')),'weetjes-pool gelijk');
@@ -129,7 +135,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   nw.document.querySelector('[data-ssort="n"]').click();ok(/^A/.test(firstP()),'sorteren op naam: '+firstP());
   nw.document.querySelector('[data-ssort="a"]').click();ok(firstP()===p0,'terug op duels: '+firstP());
   // 1954-1955 in twee delen
-  await go(nw,'#/seizoen/1954-1955');ok(nw.document.querySelectorAll('.deelkeuze a').length===2&&/KNVB/.test(txt(nw,'.deelkeuze a[aria-current]')),'1954-1955: keuze NBVB/KNVB, standaard KNVB');
+  await go(nw,'#/seizoen/1954-1955');ok(nw.document.querySelectorAll('.deelkeuze a').length===3&&/na de fusie/.test(txt(nw,'.deelkeuze a[aria-current]')),'1954-1955: keuze NBVB/KNVB, standaard KNVB na de fusie');
   const knvbN=nw.document.querySelectorAll('#sf-res tbody tr').length;
   await go(nw,'#/seizoen/1954-1955/nbvb');ok(/NBVB/.test(txt(nw,'.deelkeuze a[aria-current]'))&&/Sportclub Venlo '54/.test(txt(nw,'.hero .sub')),'NBVB gekozen: '+txt(nw,'.hero .sub').slice(0,80));
   const nb=nw.document.querySelectorAll('#sf-res tbody tr').length;ok(nb===12&&knvbN===28,'wedstrijden NBVB 12 / KNVB 28: '+nb+' / '+knvbN);
@@ -137,6 +143,17 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/seizoen/1954-1955/nbvb/selectie');ok(nw.document.querySelectorAll('.sq').length===20,'NBVB-selectie 20 spelers: '+nw.document.querySelectorAll('.sq').length);
   await go(nw,'#/seizoen/1954-1955/knvb/selectie');ok(nw.document.querySelectorAll('.sq').length===18,'KNVB-selectie 18 spelers');
   await go(nw,'#/seizoen/1954-1955/selectie');ok(/KNVB/.test(txt(nw,'.deelkeuze a[aria-current]'))&&nw.document.querySelectorAll('.sq').length===18,'oude selectie-link → KNVB-selectie');
+  // amateurduels (tp A) tellen apart
+  ok(n.M.filter(m=>m.am).length>=100&&n.M.filter(m=>m.am).every(m=>!m.cnt&&m.d<'1954-08-01'),'amateurduels (vóór 1954) zichtbaar maar cnt=false');
+  await go(nw,'#/');ok(/van 1954-1955 tot nu/.test(txt(nw,'#main')),'home: betaald voetbal vanaf 1954-1955: '+(txt(nw,'#main').match(/officiële wedstrijden van [^ ]+/)||[''])[0]);
+  // 1954-1955 in drie delen (data: seizoen_delen met fase)
+  await go(nw,'#/seizoen/1954-1955');ok(nw.document.querySelectorAll('.deelkeuze a').length===3,'1954-1955: drie tabjes: '+[...nw.document.querySelectorAll('.deelkeuze a b')].map(b=>b.textContent).join(' | '));
+  await go(nw,'#/seizoen/1954-1955/knvb-najaar');ok(/KNVB \(najaar 1954\)/.test(txt(nw,'.deelkeuze a[aria-current]'))&&nw.document.querySelectorAll('#sf-res tbody tr').length===13,'KNVB najaar: 9 competitieduels + 4 Zilveren Bal: '+nw.document.querySelectorAll('#sf-res tbody tr').length);
+  ok(/2-0-7/.test(txt(nw,'.hero .kpis'))&&/12e/.test(txt(nw,'.hero .kpis'))&&/Stand bij het afbreken/.test(txt(nw,'#main')),'KNVB najaar: 2-0-7, 12e, stand bij het afbreken: '+txt(nw,'.hero .kpis'));
+  ok(/Doelpuntenmakers/.test(txt(nw,'#main')),'KNVB najaar: doelpuntenmakers (totaal)');
+  await go(nw,'#/seizoen/1954-1955/knvb-najaar/selectie');ok(nw.document.querySelectorAll('.sq').length>=10,'KNVB najaar: selectie '+nw.document.querySelectorAll('.sq').length);
+  await go(nw,'#/wedstrijd/1954-09-12');ok(/Sportclub Venlo/.test(txt(nw,'.mh')),'1954-09-12 blijft het NBVB-duel (vaste ID)');
+  await go(nw,'#/wedstrijd/1954-09-12-2');ok(/Limburgia/.test(txt(nw,'.mh')),'1954-09-12-2 = Limburgia - VVV');
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs

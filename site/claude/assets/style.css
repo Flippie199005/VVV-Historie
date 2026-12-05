@@ -348,3 +348,4 @@ dialog#viewer .close{position:sticky;float:right;top:0;background:#111;color:#ff
 .deelkeuze a:hover:not([aria-current]){background:rgba(0,0,0,.08)}
 :root[data-theme=donker] .deelkeuze a[aria-current]{background:var(--geel);color:#111;border-color:var(--geel)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=licht]) .deelkeuze a[aria-current]{background:var(--geel);color:#111;border-color:var(--geel)}}
+.mt tr.am td,.mt tr.am a{color:var(--fr)}
