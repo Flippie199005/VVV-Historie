@@ -409,7 +409,7 @@ if os.path.exists('knvb_najaar1954.json'):
         # amateurcompetitie (KNVB vóór de fusie): telt als amateurduel (tp A), niet als betaald voetbal (besluit Dave 05-12-2026)
         M.append({'d': _w['d'], 's': '1954-1955', 'c': 'C', 'tp': 'A', 'h': _w['h'], 'o': _w['o'],
                   'n': f"VVV - {_w['o']}" if _w['h'] else f"{_w['o']} - VVV", 'gf': _w['gf'], 'ga': _w['ga'],
-                  'a': None, 'tr': '', 'src': {'m': 'knvb_najaar1954'}, 'note': '', 'lu': [], 'ev': None,
+                  'a': None, 'tr': _KN.get('trainer', ''), 'src': {'m': 'knvb_najaar1954'}, 'note': '', 'lu': [], 'ev': None,
                   'rd': _w['rd'], 'competitie': _KN['competitie'], 'bronnen': _KN['bronnen'] + ([_w['extra_bron']] if _w.get('extra_bron') else [])})
     _ZB = _KN.get('zilveren_bal')
     for _w in (_ZB or {}).get('wedstrijden', []):
@@ -541,6 +541,15 @@ TX = {
 for rec in STAFF:
     x = TX.get(rec['n'])
     if x and (rec['f'] == 'T' or set(x) <= {'b', 'by', 'bnote', 'dd', 'gp', 'dp', 'src'}): rec.update(x)
+if not any(r['n'] == 'Toon van Beek' for r in STAFF):   # trainer VVV 1948-1954 (amateurtijd), opgave Dave
+    STAFF.append({'n': 'Toon van Beek', 'b': '1914-08-03', 'gp': "'s-Hertogenbosch", 'dd': '1987-11-13', 'dp': "'s-Hertogenbosch", 'f': 'T', 'l': 'Nederland',
+                  's': [f'{y}-{y + 1}' for y in range(1948, 1954)], 'u': '',
+                  'src': [('opgave Dave', ''), ('nl.wikipedia – Toon van Beek (levensdata)', '')],
+                  'notitie': 'Trainer van VVV van 1948 tot 1954 (amateurtijd); opgevolgd door Arend Koolen.'})
+if not any(r['n'] == 'Arend Koolen' for r in STAFF):   # trainer VVV (amateurs) tot nov 1954, daarna tweede elftal (opgave Dave)
+    STAFF.append({'n': 'Arend Koolen', 'b': '1917-05-25', 'gp': 'Strijp (Eindhoven)', 'dd': '1996-05-08', 'dp': 'Eindhoven', 'f': 'T', 'l': 'Nederland', 's': ['1954-1955'], 'u': '',
+                  'src': [('opgave Dave', ''), ('nl.wikipedia – Arend Koolen (levensdata)', '')],
+                  'notitie': 'Trainer van VVV in de amateurcompetitie tot november 1954; daarna trainer van het tweede elftal. Speelde ook één duel in het najaar van 1954.'})
 if not any(r['n'] == 'Marinus Dijkhuizen' for r in STAFF):
     STAFF.append({'n': 'Marinus Dijkhuizen', 'dd': '', 'f': 'T', 's': ['2026-2027'], 'u': '', **TX['Marinus Dijkhuizen']})
 for n, u in [('H. van Strien', 'Strien/H./01-01-1900'), ('Ch. Theunissen', 'Theunissen/Ch./01-01-1900')]:
@@ -950,11 +959,14 @@ _d['fmt'] = 2
 _AM = 'amateur/wedstrijden.json'
 if os.path.exists(_AM):
     _am = []
-    for _w in json.load(open(_AM, encoding='utf-8'))['wedstrijden']:
+    _AMJ = json.load(open(_AM, encoding='utf-8'))
+    for _w in _AMJ['wedstrijden']:
         if _w.get('status') not in ('één bron', 'bevestigd'): continue
         if not _w.get('d'): continue
         _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'rd', 'plaats', 'competitie') if _w.get(k) not in (None, '')}
         _r['o'] = clubnaam(_r['o'], _w.get('seizoen'))
+        _trn = _AMJ.get('trainers', {}).get(_w.get('seizoen', ''))
+        if _trn: _r['tr'] = _trn
         if _w.get('seizoen'): _r['s'] = _w['seizoen']
         _r['tp'] = 'A'
         _r['c'] = _w.get('c') or 'O'
@@ -1058,7 +1070,7 @@ if os.path.exists('sportclub_venlo54.json'):
          'van': min(m['d'] for m in _ms_sv), 'tot': max(m['d'] for m in _ms_sv), 'trainer': _SV['trainer'],
          'stand': {'src': ', '.join(_SV['stand']['bronnen']), 'notitie': _SV['stand']['notitie'], 'rows': _rows},
          'wedstrijden': [_WID[id(m)] for m in _ms_sv], 'selectie': _selectie(_ms_sv)},
-        {'deel': 'KNVB-najaar', 'fase': 'najaar 1954 (afgebroken)', 'amateur': True, 'ploeg': 'VVV', 'bond': 'KNVB', 'competitie': _KN['competitie'],
+        {'deel': 'KNVB-najaar', 'fase': 'najaar 1954 (afgebroken)', 'amateur': True, 'ploeg': 'VVV', 'bond': 'KNVB', 'competitie': _KN['competitie'], 'trainer': _KN.get('trainer'),
          'van': min(m['d'] for m in _ms_kn if m['c'] == 'C'), 'tot': max(m['d'] for m in _ms_kn),
          'stand': {'src': ', '.join(_KN['stand']['bronnen']), 'rows': _rijen(_KN['stand']['rijen'], 'VVV')},
          'notitie': 'Geen opstellingen per wedstrijd bekend; doelpuntenmakers alleen als totaal.',

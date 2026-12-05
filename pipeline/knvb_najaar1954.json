@@ -1,5 +1,5 @@
 {
- "_uitleg": "VVV in de KNVB-competitie Eerste Klasse C, najaar 1954. De competitie begon 4-9-1954 en werd in november 1954 afgebroken toen NBVB en KNVB fuseerden (RSSSF). Uitslagen: nl.wikipedia (VVV in het seizoen 1954/55); controle: RSSSF-eindstand (VVV 9-2-0-7, 13-24) en Transfermarkt (9 duels). Geen opstellingen per wedstrijd bekend; trainer onbekend.",
+ "_uitleg": "VVV in de KNVB-competitie Eerste Klasse C, najaar 1954. De competitie begon 4-9-1954 en werd in november 1954 afgebroken toen NBVB en KNVB fuseerden (RSSSF). Uitslagen: nl.wikipedia (VVV in het seizoen 1954/55); controle: RSSSF-eindstand (VVV 9-2-0-7, 13-24) en Transfermarkt (9 duels). Geen opstellingen per wedstrijd bekend; trainer Arend Koolen (opgave Dave).",
  "competitie": "Eerste Klasse C (KNVB, afgebroken in november 1954)",
  "bronnen": [
   "nl.wikipedia.org – VVV in het seizoen 1954/55",
@@ -440,5 +440,7 @@
    "krantenknipsel 'V.V.V. veroverde Zilveren Bal' (aug 1954, aangeleverd door Dave)"
   ],
   "soort": "toernooi"
- }
+ },
+ "trainer": "Arend Koolen",
+ "trainer_bron": "opgave Dave: trainer van VVV (amateurs) in 1954 tot november, daarna trainer van het tweede elftal"
 }

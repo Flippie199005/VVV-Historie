@@ -3965,5 +3965,14 @@
    ],
    "status": "datum ontbreekt"
   }
- ]
+ ],
+ "trainers": {
+  "_uitleg": "Trainer per seizoen in de amateurtijd (opgave Dave; levensdata via nl.wikipedia).",
+  "1948-1949": "Toon van Beek",
+  "1949-1950": "Toon van Beek",
+  "1950-1951": "Toon van Beek",
+  "1951-1952": "Toon van Beek",
+  "1952-1953": "Toon van Beek",
+  "1953-1954": "Toon van Beek"
+ }
 }
