@@ -3307,7 +3307,7 @@
    "tp": "A",
    "c": "B",
    "h": 0,
-   "o": "Helmondia (nw.)",
+   "o": "Helmondia",
    "d": "1938-05-15",
    "gf": 3,
    "ga": 6,
@@ -3315,9 +3315,126 @@
     {
      "naam": "Voetbalarchieven.nl – KNVB-beker 1937-1938",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1937-1938/"
+    },
+    {
+     "naam": "Venlosche Courant",
+     "datum": "1938-05-16",
+     "rubriek": "Om den K.N.V.B.-beker – Helmondia–V.V.V. 6–3",
+     "bestanden": [
+      "MMGAVL01_000015165_mpeg21_p003.txt"
+     ],
+     "aangeleverd_door": "Dave"
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "rd": "5e ronde",
+   "ht": "4-2",
+   "rf": "Pijnenborg (Den Bosch)",
+   "plaats": "Helmond",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "10",
+     "notitie": "maker niet genoemd; minuut geschat"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "m": "20",
+     "notitie": "\"na 20 minuten spelens\" 2-0 achter; maker niet genoemd"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ],
+     "m": "25",
+     "p": "J. van der Reek",
+     "notitie": "hattrick \"in 5 minuten\"; minuten geschat"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ],
+     "m": "27",
+     "p": "J. van der Reek"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "m": "30",
+     "p": "J. van der Reek"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      2
+     ],
+     "m": "44",
+     "p": "J. van der Reek",
+     "notitie": "\"vlak voor rust\""
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      3
+     ],
+     "m": "50",
+     "p": "Holthuysen",
+     "notitie": "\"na 5 minuten spelens\" na rust, uit een corner van Bouten"
+    },
+    {
+     "v": 0,
+     "s": [
+      5,
+      3
+     ],
+     "m": "70",
+     "p": "Verschuren",
+     "notitie": "na zo'n 20 minuten VVV-druk; minuut geschat"
+    },
+    {
+     "v": 0,
+     "s": [
+      6,
+      3
+     ],
+     "m": "88",
+     "p": "J. van der Reek",
+     "notitie": "\"in de laatste minuten\""
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "Jan Heger",
+     "Jan Hofstede",
+     "Bouten",
+     "Holthuysen",
+     "Jans (viel uit)",
+     "Simons (daarna in de voorhoede)"
+    ],
+    "Helmondia": [
+     "J. van der Reek (linksbinnen, 5 doelpunten)",
+     "Verschuren",
+     "rechtsback Sleegers"
+    ]
+   },
+   "note": "Uitduel bij Helmondia ('de roode duivels'). Bij 0-2 stopte rechtsback Sleegers een schot van Jan Heger met twee handen; scheidsrechter Pijnenborg gaf geen strafschop. VVV ging daarna te mooi spelen en J. van der Reek scoorde binnen vijf minuten drie keer. Na rust miste VVV zo'n tien kansen, vooral Jan Hofstede. Jans viel uit; Simons ging in de voorhoede spelen. Helmondia plaatste zich voor de kwartfinale tegen DFC; VVV was uitgeschakeld."
   },
   {
    "seizoen": "1938-1939",
