@@ -771,6 +771,7 @@ _K = {'VVV-Venlo': 0, 'VVV': 1, 'FC VVV': 2}
 for i, m in enumerate(_d['matches']):
     assert m.pop('id') == i
     if m.get('s') == _so(m['d']): del m['s']
+    if m['d'] < '1954-08-01': m['tp'] = 'A'   # amateurtijd (voor het betaald voetbal); ontbreekt = betaald voetbal
     parts = m['n'].split(' - ')
     if len(parts) == 2:
         k = parts[0 if m.get('h') else 1]; o2 = parts[1 if m.get('h') else 0]

@@ -27,7 +27,9 @@ tweede bron ze noemt. Haal dan `status` weg en draai `build_beelden.py`.
   - KNVB-beker telt mee; Intertoto 1961 en 1978 telt als officieel Europees;
   - PSV 2 = Jong PSV;
   - wie in een seizoen voor VVV speelde, hoort bij de selectie van dat seizoen;
-  - persoonlijke jubilea alleen voor mensen die nu bij de club zijn (huidige selectie en staf).
+  - persoonlijke jubilea alleen voor mensen die nu bij de club zijn (huidige selectie en staf);
+  - amateurtijd (vóór 1954, veld `tp: "A"`) telt apart: bij spelers een eigen blok plus een
+    gecombineerd totaal; jubilea, mijlpalen, records, trainers en scheidsrechters alleen betaald voetbal.
 - Verandert `data.json`? Werk altijd eerst `docs/DATAMODEL.md` bij. Een nieuw veld erbij is
   toegestaan zonder meer; verdwijnt of verandert de betekenis van een veld, verhoog dan `fmt`
   en meld het in de commit.

@@ -37,6 +37,8 @@ elkaar breken.
 `site/stats.json` bevat debuut, afscheid en eerste doelpunt per speler, resultaten per trainer,
 scheidsrechters en een tijdlijn (zie `docs/DATAMODEL.md`). Gebruik die in plaats van zelf te rekenen.
 Toon bij `zeker: false` een voorbehoud ("volgens bekende opstellingen").
+Amateurtijd (vóór 1954) en betaald voetbal staan bij spelers apart (`amateur`, `betaald`) met een
+gecombineerd `totaal`; laat de bezoeker kunnen schakelen. Standaard: betaald voetbal.
 
 ## Overgangssituatie (nu)
 De huidige `site/index.html` rekent nog zelf: functies als `unpack`, `prep`, `milestones`,

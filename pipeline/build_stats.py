@@ -33,6 +33,14 @@ def wedstrijd_ids(matches):
     return out
 
 
+GRENS_BETAALD = '1954-08-01'   # start betaald voetbal; de negen duels van najaar 1954 volgen nog (Dave)
+
+
+def tijdperk(m):
+    """'A' = amateurtijd (voor het betaald voetbal), 'B' = betaald voetbal. Veld tp in data.json wint."""
+    return m.get('tp') or ('A' if m['d'] < GRENS_BETAALD else 'B')
+
+
 def uitslag(m):
     return 'W' if m['gf'] > m['ga'] else ('V' if m['gf'] < m['ga'] else 'G')
 
@@ -64,6 +72,8 @@ def main():
     P, M = d['players'], d['matches']
     wids = wedstrijd_ids(M)
     off = [(i, m) for i, m in enumerate(M) if m['c'] in OFFICIEEL]
+    # trainers, scheidsrechters en records: alleen betaald voetbal (amateurtijd telt apart, alleen bij spelers)
+    offB = [(i, m) for i, m in off if tijdperk(m) == 'B']
     zonder_lu = [m['d'] for _, m in off if not m.get('lu')]
     huidig = {p['i'] for p in d['squad']['p']}
 
@@ -76,34 +86,53 @@ def main():
         return any(datum < z <= grens for z in zonder_lu)
 
     # ---------- spelers ----------
-    per = collections.defaultdict(lambda: {'wedstrijden': 0, 'basis': 0, 'invaller': 0, 'goals': 0,
-                                           'seizoenen': set(), 'eerste': None, 'laatste': None, 'goal1': None})
-    for i, m in off:
-        for l in m.get('lu', []):
-            pi = l[0]; basis = (l[1] if len(l) > 1 else 0) == 1
+    # Per tijdperk apart (betaald voetbal / amateurtijd) en gecombineerd (totaal).
+    def blok(rijen):
+        """rijen: lijst (wedstrijd-index, lu-regel) van één speler, chronologisch."""
+        s = {'wedstrijden': 0, 'basis': 0, 'invaller': 0, 'goals': 0, 'seizoenen': set(), 'goal1': None}
+        for i, l in rijen:
+            basis = (l[1] if len(l) > 1 else 0) == 1
             goals = l[2] if len(l) > 2 else 0
-            s = per[pi]
             s['wedstrijden'] += 1; s['basis' if basis else 'invaller'] += 1; s['goals'] += goals
-            s['seizoenen'].add(seizoen_van(m))
-            if s['eerste'] is None: s['eerste'] = i
-            s['laatste'] = i
+            s['seizoenen'].add(seizoen_van(M[i]))
             if goals and s['goal1'] is None: s['goal1'] = i
-    spelers = {}
-    for pi, s in per.items():
-        p = P[pi]
-        e, la = M[s['eerste']], M[s['laatste']]
-        rec = {'naam': p['n'], 'wedstrijden': s['wedstrijden'], 'basis': s['basis'], 'invaller': s['invaller'],
+        return s
+
+    def uitwerken(pi, rijen, met_afscheid):
+        s = blok(rijen)
+        ie, il = rijen[0][0], rijen[-1][0]
+        rec = {'wedstrijden': s['wedstrijden'], 'basis': s['basis'], 'invaller': s['invaller'],
                'goals': s['goals'], 'seizoenen': sorted(s['seizoenen']),
-               'debuut': ref(e, wids[s['eerste']]) | {'zeker': not gat_rond(e['d'], -1)}}
-        if pi not in huidig:
-            rec['afscheid'] = ref(la, wids[s['laatste']]) | {'zeker': not gat_rond(la['d'], +1)}
+               'debuut': ref(M[ie], wids[ie]) | {'zeker': not gat_rond(M[ie]['d'], -1)}}
+        if met_afscheid:
+            rec['afscheid'] = ref(M[il], wids[il]) | {'zeker': not gat_rond(M[il]['d'], +1)}
         if s['goal1'] is not None:
             g = M[s['goal1']]
-            eg = {'w': wids[s['goal1']], 'd': g['d'], 'naam': wedstrijd_naam(g), 'uitslag': stand(g), 'c': g['c']}
+            eg = ref(g, wids[s['goal1']])
             mins = [e2['m'] for e2 in g.get('ev', []) if e2.get('i') == pi and e2.get('v') == 1 and e2.get('m')]
             if mins: eg['minuut'] = mins[0]
             eg['zeker'] = not gat_rond(g['d'], -1)
             rec['eerste_doelpunt'] = eg
+        return rec
+
+    per = collections.defaultdict(lambda: collections.defaultdict(list))   # speler -> tijdperk -> [(i, lu)]
+    for i, m in off:
+        for l in m.get('lu', []):
+            per[l[0]][tijdperk(m)].append((i, l))
+    spelers = {}
+    for pi, tp in per.items():
+        p = P[pi]; huidig_speler = pi in huidig
+        rec = {'naam': p['n']}
+        for code, sleutel in (('B', 'betaald'), ('A', 'amateur')):
+            if tp.get(code):
+                # afscheid in het betaald voetbal alleen als de speler niet meer bij de selectie hoort;
+                # in de amateurtijd is er altijd een laatste duel
+                rec[sleutel] = uitwerken(pi, tp[code], met_afscheid=(code == 'A' or not huidig_speler))
+        alles = sorted(tp.get('A', []) + tp.get('B', []), key=lambda x: x[0])
+        if tp.get('A') and tp.get('B'):
+            rec['totaal'] = uitwerken(pi, alles, met_afscheid=not huidig_speler)
+        else:
+            rec['totaal'] = rec['betaald'] if tp.get('B') else rec['amateur']
         spelers[p['id']] = rec
 
     # ---------- trainers ----------
@@ -111,7 +140,7 @@ def main():
     tr = collections.defaultdict(lambda: {'totaal': leeg_resultaat(), 'per_type': collections.defaultdict(leeg_resultaat),
                                           'seizoenen': set(), 'eerste': None, 'laatste': None})
     zonder_trainer = 0
-    for i, m in off:
+    for i, m in offB:
         n = m.get('tr')
         if not n: zonder_trainer += 1; continue
         t = tr[n]; tel(t['totaal'], m); tel(t['per_type'][m['c']], m)
@@ -132,7 +161,7 @@ def main():
     # ---------- scheidsrechters ----------
     sr = collections.defaultdict(lambda: {'totaal': leeg_resultaat(), 'thuis': 0, 'uit': 0, 'eerste': None, 'laatste': None})
     zonder_sr = 0
-    for i, m in off:
+    for i, m in offB:
         n = m.get('rf')
         if not n: zonder_sr += 1; continue
         r = sr[n]; tel(r['totaal'], m); r['thuis' if m['h'] else 'uit'] += 1
@@ -149,8 +178,8 @@ def main():
         x = {'d': datum, 'soort': soort, 'tekst': tekst}
         if w: x['w'] = w
         tl.append(x)
-    i0, m0 = off[0]
-    ev(m0['d'], 'begin', f"Eerste officiële wedstrijd in het overzicht: {wedstrijd_naam(m0)} {stand(m0)}", wids[i0])
+    i0, m0 = offB[0]
+    ev(m0['d'], 'begin', f"Eerste wedstrijd in het betaald voetbal (in het overzicht): {wedstrijd_naam(m0)} {stand(m0)}", wids[i0])
     # Clubnamen uit data.json/clubnamen (onderzocht), NIET uit het veld k (schrijfwijze per wedstrijd).
     for c in d.get('clubnamen', []):
         if c['van'] < m0['d'][:len(c['van'])] and c['van'][:4] < '1954':
@@ -184,21 +213,22 @@ def main():
                 ev(laatste['d'], 'promotie', f"Promotie aan het eind van seizoen {s}")
             elif lab == 'Degradatie':
                 ev(laatste['d'], 'degradatie', f"Degradatie aan het eind van seizoen {s}")
-    eur = [(i, m) for i, m in off if m['c'] == 'E']
+    eur = [(i, m) for i, m in offB if m['c'] == 'E']
     if eur:
         i, m = eur[0]; ev(m['d'], 'europa', f"Eerste Europese wedstrijd: {wedstrijd_naam(m)} {stand(m)}", wids[i])
-    grootste_w = max(off, key=lambda x: (x[1]['gf'] - x[1]['ga'], x[1]['gf']))
-    grootste_v = max(off, key=lambda x: (x[1]['ga'] - x[1]['gf'], x[1]['ga']))
-    publiek = max((x for x in off if x[1].get('a')), key=lambda x: x[1]['a'])
+    grootste_w = max(offB, key=lambda x: (x[1]['gf'] - x[1]['ga'], x[1]['gf']))
+    grootste_v = max(offB, key=lambda x: (x[1]['ga'] - x[1]['gf'], x[1]['ga']))
+    publiek = max((x for x in offB if x[1].get('a')), key=lambda x: x[1]['a'])
     for (i, m), soort, t in [(grootste_w, 'record', 'Grootste overwinning'), (grootste_v, 'record', 'Grootste nederlaag'),
                              (publiek, 'record', f"Meeste publiek ({publiek[1]['a']:,} toeschouwers)".replace(',', '.'))]:
         ev(m['d'], soort, f"{t}: {wedstrijd_naam(m)} {stand(m)}", wids[i])
     tl.sort(key=lambda x: x['d'].ljust(10, '0'))
 
-    out = {'fmt': 1, 'generated': d['generated'],
+    out = {'fmt': 2, 'generated': d['generated'],
            'uitleg': 'Officiële duels = competitie, KNVB-beker, play-offs/nacompetitie en Europees. '
                      'zeker=false: rond deze datum ontbreekt van een officieel duel de opstelling.',
-           'dekking': {'officieel': len(off), 'zonder_opstelling': len(zonder_lu),
+           'grens_betaald_voetbal': GRENS_BETAALD,
+           'dekking': {'officieel': len(off), 'officieel_betaald': len(offB), 'officieel_amateur': len(off) - len(offB), 'zonder_opstelling': len(zonder_lu),
                        'zonder_trainer': zonder_trainer, 'zonder_scheidsrechter': zonder_sr},
            'spelers': dict(sorted(spelers.items())), 'trainers': trainers,
            'scheidsrechters': scheidsrechters, 'tijdlijn': tl}

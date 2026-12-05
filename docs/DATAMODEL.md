@@ -64,6 +64,7 @@ Algemene afspraken
 |---|---|---|
 | `d` | `"1954-11-28"` | datum |
 | `c` | `"C"` | wedstrijdtype |
+| `tp` | `"A"` | tijdperk: `A` = amateurtijd (vóór het betaald voetbal, 1903–1954). Ontbreekt = betaald voetbal |
 | `h` | `1` / `0` | 1 = VVV speelt thuis, 0 = uit |
 | `o` | `"Ajax"` | tegenstander |
 | `gf`, `ga` | `3`, `2` | doelpunten VVV, doelpunten tegenstander (eindstand) |
@@ -151,14 +152,17 @@ Elk item: `{ "src": pad, "thumb": pad, "caption": tekst, "date": datum }` (alles
 De `caption` bevat de fotobron en moet altijd zichtbaar getoond worden.
 Foto-bestanden: `foto/<slug>.jpg` (groot) en `foto/<slug>_t.jpg` (thumbnail).
 
-## Statistieken `site/stats.json` (gegenereerd door `pipeline/build_stats.py`)
-Alles over **officiële duels** (C, B, P, E). Een object met `zeker: false` betekent dat er rond die
+## Statistieken `site/stats.json` (fmt 2, gegenereerd door `pipeline/build_stats.py`)
+Alles over **officiële duels** (C, B, P, E). Amateurtijd en betaald voetbal worden **apart**
+geteld; alleen bij spelers is er daarnaast een gecombineerd totaal. Trainers, scheidsrechters,
+records en jubilea gaan alleen over betaald voetbal. Een object met `zeker: false` betekent dat er rond die
 datum een officieel duel zonder opstelling is; toon dan bijv. "volgens bekende opstellingen".
 
 | Veld | Inhoud |
 |---|---|
-| `dekking` | aantallen officiële duels en hoeveel daarvan geen opstelling, trainer of scheidsrechter hebben |
-| `spelers[persoon-id]` | `naam`, `wedstrijden`, `basis`, `invaller`, `goals`, `seizoenen`, `debuut`, `afscheid` (niet voor de huidige selectie), `eerste_doelpunt` (met `minuut` als bekend) |
+| `dekking` | aantallen officiële duels (ook per tijdperk) en hoeveel daarvan geen opstelling, trainer of scheidsrechter hebben |
+| `spelers[persoon-id]` | `naam` + per tijdperk een blok: `betaald`, `amateur` (alleen als van toepassing) en altijd `totaal` (beide gecombineerd). Elk blok: `wedstrijden`, `basis`, `invaller`, `goals`, `seizoenen`, `debuut`, `afscheid` (bij betaald/totaal niet voor de huidige selectie), `eerste_doelpunt` (met `minuut` als bekend) |
+| `grens_betaald_voetbal` | datum vanaf wanneer een duel als betaald voetbal telt (als `tp` ontbreekt) |
 | `trainers[]` | `naam`, `id` (persoon-id als bekend), `wedstrijden`, `W`, `G`, `V`, `voor`, `tegen`, `winst_pct`, `per_type` (zelfde velden per wedstrijdtype), `seizoenen`, `eerste`, `laatste` |
 | `scheidsrechters[]` | `naam`, `wedstrijden`, `W`, `G`, `V` (vanuit VVV), `voor`, `tegen`, `thuis`, `uit`, `eerste`, `laatste` |
 | `tijdlijn[]` | `{d, soort, tekst, w?, zeker?, notitie?}`; soort: `begin`, `naam`, `niveau`, `promotie`, `degradatie`, `prijs`, `europa`, `record`. `d` kan ook alleen een jaartal zijn |
