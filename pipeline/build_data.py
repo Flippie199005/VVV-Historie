@@ -541,6 +541,11 @@ TX = {
 for rec in STAFF:
     x = TX.get(rec['n'])
     if x and (rec['f'] == 'T' or set(x) <= {'b', 'by', 'bnote', 'dd', 'gp', 'dp', 'src'}): rec.update(x)
+if not any(r['n'] == 'Tom Davis' for r in STAFF):   # trainer VVV juli 1947 - begin 1948 (amateurtijd), opgave Dave / nl.wikipedia
+    STAFF.append({'n': 'Tom Davis', 'b': '1911-02-03', 'gp': 'Dublin', 'dd': '1987-09-09', 'dp': 'Londen', 'f': 'T', 'l': 'Ierland',
+                  's': ['1947-1948'], 'u': '', 'src': [('opgave Dave', ''), ('nl.wikipedia – Tom Davis', 'https://nl.wikipedia.org/wiki/Tom_Davis')],
+                  'notitie': 'Ierse oud-international; trainer van VVV vanaf juli 1947 en via de club ook trainer bij Hoensbroek en Sevenum. '
+                             'Na een half jaar kreeg hij van het Venlose gemeentebestuur geen vestigingsvergunning en keerde hij terug naar Engeland.'})
 if not any(r['n'] == 'Toon van Beek' for r in STAFF):   # trainer VVV 1948-1954 (amateurtijd), opgave Dave
     STAFF.append({'n': 'Toon van Beek', 'b': '1914-08-03', 'gp': "'s-Hertogenbosch", 'dd': '1987-11-13', 'dp': "'s-Hertogenbosch", 'f': 'T', 'l': 'Nederland',
                   's': [f'{y}-{y + 1}' for y in range(1948, 1954)], 'u': '',

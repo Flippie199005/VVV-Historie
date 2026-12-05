@@ -3967,12 +3967,14 @@
   }
  ],
  "trainers": {
-  "_uitleg": "Trainer per seizoen in de amateurtijd (opgave Dave; levensdata via nl.wikipedia).",
+  "1947-1948": "Tom Davis",
   "1948-1949": "Toon van Beek",
   "1949-1950": "Toon van Beek",
   "1950-1951": "Toon van Beek",
   "1951-1952": "Toon van Beek",
   "1952-1953": "Toon van Beek",
-  "1953-1954": "Toon van Beek"
+  "1953-1954": "Toon van Beek",
+  "_notitie_1947-1948": "Tom Davis vanaf juli 1947, ongeveer een half jaar (geen vestigingsvergunning van de gemeente Venlo); opvolger in die tussentijd onbekend.",
+  "_uitleg": "Trainer per seizoen in de amateurtijd (opgave Dave; levensdata via nl.wikipedia)."
  }
 }
