@@ -120,6 +120,14 @@ const penTag=m=>m.pen?` <span class="ns" title="na strafschoppen ${penSc(m)}${pe
 function prepMetAmateur(d){const all=d.matches;prep({...d,matches:all.filter(m=>m.tp!=='A')});
   for(const m of all){if(m.tp!=='A')continue;m.cnt=false;m.fr=false;m.am=true;m.res=m.gf==null?'':m.gf>m.ga?'W':m.gf<m.ga?'V':'G';m.y=+m.d.slice(0,4);m.md=m.d.slice(5);m.opp=m.n.split(' - ')[m.h?1:0]}
   D.matches=all;M=all;M.forEach((m,i)=>m.id=i)}
+/* speelminuten bij een rode kaart (of tweede geel): mins() uit logic.js zet die op onbekend. Is de minuut van de
+   kaart bekend (m.cd), dan telt die als laatste speelminuut; de totalen per speler (prep) worden bijgewerkt.
+   aggP (records) rekent later met l.mn en neemt dit vanzelf mee. KMC = lijst van correcties (voor de test). */
+const KMC=[];
+function kaartMinuten(){for(const m of M){if(!m.cnt||!(m.lu||[]).length||!(m.cd||[]).length)continue;
+  for(const c of m.cd){if(!c.v||c.i==null||!(c.k==='r'||c.k==='yr'))continue;const cm=parseInt(c.m);if(!cm)continue;
+    const l=m.lu.find(x=>x[0]===c.i);if(!l||l.mn!=null||l.inM==null||/U/.test(String(l[5]||'')))continue;
+    l.mn=Math.max(0,Math.min(cm,m.len||90)-l.inM);l.uitKaart=cm;const p=P[l[0]];p.min+=l.mn;p.minK++;KMC.push({i:l[0],mn:l.mn,d:m.d})}}}
 const wgvA=ms=>{const t={n:0,W:0,G:0,V:0,gf:0,ga:0};for(const m of ms){if(!m.am||!m.res)continue;t.n++;t[m.res]++;t.gf+=m.gf;t.ga+=m.ga}return t};
 const soortTxt=m=>m.am&&m.competitie?m.competitie:tname(m);
 /* ---------- filters (dynamisch, met aantallen) ---------- */
@@ -315,7 +323,7 @@ function pWedstrijd(wid){
   const pcards=l=>{const cs=cardBy[l[0]];if(cs&&cs.length)return cs.map(c=>`${cardIco(c.k)}<span class="sr">${cardTxt(c.k)}</span><span class="cmin">${c.m?esc(c.m)+"'":''}</span>`).join('');return `${l[3]?`<i class="card ${l[3]>1?'yr':'y'}" aria-hidden="true"></i><span class="sr">${l[3]>1?'twee keer geel':'geel'}</span>`:''}${l[4]?'<i class="card r" aria-hidden="true"></i><span class="sr">rood</span>':''}`};
   const balls=l=>l[2]?`<span class="balls"><span aria-hidden="true">${'⚽'.repeat(Math.min(l[2],5))}${l[2]>5?'+':''}</span><span class="sr">${l[2]} doelpunt${l[2]>1?'en':''}</span></span>`:'';
   const subTxt=l=>{const r=String(l[5]||'');const a=r.match(/I(\d+[+\d]*)/),b=r.match(/U(\d+[+\d]*)/);return `${a?`<span class="swap in">▲ in ${a[1]}'</span>`:''}${b?`<span class="swap out">▼ uit ${b[1]}'</span>`:''}`};
-  const prow=l=>`<tr><td>${plink(P[l[0]])} ${balls(l)} ${pcards(l)}</td><td class="small">${subTxt(l)}</td><td class="n">${l.mn!=null?l.mn+"'":''}</td></tr>`;
+  const prow=l=>`<tr><td>${plink(P[l[0]])} ${balls(l)} ${pcards(l)}</td><td class="small">${subTxt(l)}${l.uitKaart?`<span class="swap out">▼ veld uit ${l.uitKaart}'</span>`:''}</td><td class="n">${l.mn!=null?l.mn+"'":''}</td></tr>`;
   const st=(m.lu||[]).filter(l=>l[1]),bn=(m.lu||[]).filter(l=>!l[1]);
   const lutab=(t,ls)=>`<h3>${t}</h3><div class="scroll"><table class="lu"><thead><tr><th scope="col">Speler</th><th scope="col">Wissel</th><th scope="col" class="n">Minuten</th></tr></thead><tbody>${ls.map(prow).join('')}</tbody></table></div>`;
   const lu=(m.lu||[]).length?`${lutab('Basis',st)}${bn.length?lutab('Invallers',bn):''}`:`<p class="muted">${m.fr?'Van oefenwedstrijden zijn geen opstellingen ingevoerd.':'Opstelling onbekend.'}</p>`;
@@ -402,7 +410,7 @@ function playerSections(p){
   return `<section class="sec grid2"><div><h2>Carrière per seizoen</h2><div class="scroll"><table><thead><tr><th scope="col">Seizoen</th><th scope="col" class="hide-s"><span class="sr">Grafiek</span></th><th scope="col" class="n">Duels</th><th scope="col" class="n">Basis</th><th scope="col" class="n">In</th><th scope="col" class="n">Min.</th><th scope="col" class="n">Goals</th><th scope="col" class="n">Geel</th><th scope="col" class="n">Rood</th></tr></thead><tbody>${rows.map(r=>`<tr><td class="nw"><a href="${U.season(r.s)}">${esc(r.s)}</a></td><td class="hide-s"><div class="bar" style="width:${Math.round(r.a*100/mx)}%"></div></td><td class="n">${r.a}</td><td class="n">${r.st}</td><td class="n">${r.inv||''}</td><td class="n">${r.minK?minf(r):''}</td><td class="n">${r.g||''}</td><td class="n">${r.y||''}</td><td class="n">${r.r||''}</td></tr>`).join('')}</tbody></table></div></div>
   <div><h2>Doelpunten</h2>${p.gm.length?`<ul class="list">${p.gm.map(([m,g])=>`<li><span class="yr">${m.y}</span><span>${mlink(m)}<br><span class="muted small">${fds(m.d)}</span></span><span class="r">${g>1?`<span class="tag">${g}×</span> `:''}<span class="score">${sc(m)}</span></span></li>`).join('')}</ul>`:'<p class="muted">Geen doelpunten in officiële wedstrijden.</p>'}</div></section>
   ${vr.length?`<section class="sec"><h2>Per tegenstander</h2><details${vr.length<=12?' open':''}><summary>Toon ${vr.length} tegenstanders</summary><div class="scroll"><table><thead><tr><th scope="col">Tegenstander</th><th scope="col" class="n">Duels</th><th scope="col" class="n">W-G-V</th><th scope="col" class="n">Goals</th><th scope="col" class="hide-s">Laatste keer</th></tr></thead><tbody>${vr.map(o=>`<tr><td><span class="clubcell">${badge(o.o)}${clink(o.o)}</span></td><td class="n">${o.n}</td><td class="n">${o.W}-${o.G}-${o.V}</td><td class="n">${o.g||''}</td><td class="hide-s small">${mlink(o.last,fds(o.last.d))}</td></tr>`).join('')}</tbody></table></div></details></section>`:''}
-  ${games.length?`<section class="sec"><h2>Alle officiële wedstrijden</h2><details><summary>Toon ${games.length} wedstrijden</summary><p class="small muted">Nieuwste eerst. Bij een rode kaart of een wissel zonder minuut is het aantal minuten onbekend.</p><div class="scroll"><table><thead><tr><th scope="col">Datum</th><th scope="col">Wedstrijd</th><th scope="col" class="n">Uitslag</th><th scope="col">Rol</th><th scope="col" class="n">Min.</th><th scope="col" class="n">Goals</th><th scope="col" class="hide-s">Kaart</th></tr></thead><tbody>${games.map(([m,l])=>`<tr data-href="${U.match(m)}"><td class="small nw">${fds(m.d)}</td><td>${mlink(m)}</td><td class="n score">${sc(m)}</td><td class="small">${rol(l)}</td><td class="n">${l.mn??''}</td><td class="n">${l[2]||''}</td><td class="hide-s">${l[3]>=2?'<i class="card yr"></i><span class="sr">twee keer geel</span>':l[4]?'<i class="card r"></i><span class="sr">rood</span>':l[3]?'<i class="card y"></i><span class="sr">geel</span>':''}</td></tr>`).join('')}</tbody></table></div></details></section>`:''}`;
+  ${games.length?`<section class="sec"><h2>Alle officiële wedstrijden</h2><details><summary>Toon ${games.length} wedstrijden</summary><p class="small muted">Nieuwste eerst. Bij een rode kaart zonder bekende minuut of een wissel zonder minuut is het aantal minuten onbekend.</p><div class="scroll"><table><thead><tr><th scope="col">Datum</th><th scope="col">Wedstrijd</th><th scope="col" class="n">Uitslag</th><th scope="col">Rol</th><th scope="col" class="n">Min.</th><th scope="col" class="n">Goals</th><th scope="col" class="hide-s">Kaart</th></tr></thead><tbody>${games.map(([m,l])=>`<tr data-href="${U.match(m)}"><td class="small nw">${fds(m.d)}</td><td>${mlink(m)}</td><td class="n score">${sc(m)}</td><td class="small">${rol(l)}</td><td class="n">${l.mn??''}</td><td class="n">${l[2]||''}</td><td class="hide-s">${l[3]>=2?'<i class="card yr"></i><span class="sr">twee keer geel</span>':l[4]?'<i class="card r"></i><span class="sr">rood</span>':l[3]?'<i class="card y"></i><span class="sr">geel</span>':''}</td></tr>`).join('')}</tbody></table></div></details></section>`:''}`;
 }
 function trainerSections(t){
   const n=t.ms.length;if(!n)return '';
@@ -532,7 +540,7 @@ window.addEventListener('hashchange',route);
     const [d,bb,cl]=await Promise.all([fetch('../data.json'+q).then(r=>r.json()),fetch('../beelden.json'+q).then(r=>r.ok?r.json():null).catch(()=>null),fetch('../clublogos.json'+q).then(r=>r.ok?r.json():null).catch(()=>null)]);
     if(cl)CLOGO=cl;
     if(bb){BB=bb;for(const b of BB.beelden)BMAP[b.id]=b}
-    unpack(d);prepMetAmateur(d);buildIds();
+    unpack(d);prepMetAmateur(d);kaartMinuten();buildIds();
     const g=$('#gen');if(g&&d.generated)g.textContent='Gegevens bijgewerkt tot en met '+fds(d.generated)+'.';
     route();
   }catch(err){console.error(err);$('#main').innerHTML='<div class="wrap loading">De gegevens konden niet worden geladen. Probeer het later opnieuw.</div>'}

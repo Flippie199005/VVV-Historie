@@ -18,7 +18,7 @@ function loadNew(hash){
   const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://x.test/VVV-Historie/claude/'+(hash||'')});
   const w=dom.window;w.scrollTo=()=>{};w.fetch=fetchStub;w.HTMLDialogElement&&(w.HTMLDialogElement.prototype.showModal=function(){this.open=true});
   const errs=[];w.addEventListener('error',e=>errs.push(e.message));
-  w.eval(rd('site/claude/assets/logic.js')+'\n'+rd('site/claude/assets/app.js')+'\n;window.__n={get D(){return D},get P(){return P},get M(){return M},get O(){return O},get S(){return S},records,palmares,milestones,factPool,nextMatch,homeCalc,oldToNew,fixLinks,route,squadFor,MID:()=>MID,PERS:()=>PERS};');
+  w.eval(rd('site/claude/assets/logic.js')+'\n'+rd('site/claude/assets/app.js')+'\n;window.__n={get D(){return D},get P(){return P},get M(){return M},get O(){return O},get S(){return S},records,palmares,milestones,factPool,nextMatch,homeCalc,oldToNew,fixLinks,route,squadFor,MID:()=>MID,PERS:()=>PERS,KMC:()=>KMC};');
   return {w,errs};
 }
 // De huidige site kent tp "A" (amateur) niet en zou amateurduels als officieel tellen. Voor een eerlijke
@@ -59,10 +59,18 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#seizoen-1976');await sleep(20);ok(nw.location.hash==='#/seizoen/1976-1977','hash #seizoen-1976 wordt in de browser omgezet, nu: '+nw.location.hash);
 
   console.log('3. Berekeningen gelijk aan de huidige site');
-  const sameP=o.P.every((p,i)=>{const q=n.P[i];return ['apps','st','inv','min','minK','g','y','r'].every(k=>p[k]===q[k])&&(p.first&&p.first.d)===(q.first&&q.first.d)});ok(sameP,'spelerstotalen (prep) gelijk');
+  // minuten: de nieuwe site telt bij rood/tweede geel de minuut van de kaart (KMC); verder gelijk aan de huidige site
+  const kc={};for(const c of n.KMC()){kc[c.i]=kc[c.i]||{min:0,k:0};kc[c.i].min+=c.mn;kc[c.i].k++}
+  const badP=o.P.map((p,i)=>{const q=n.P[i],c=kc[i]||{min:0,k:0};const okk=['apps','st','inv','g','y','r'].every(k=>p[k]===q[k])&&p.min+c.min===q.min&&p.minK+c.k===q.minK&&(p.first&&p.first.d)===(q.first&&q.first.d);return okk?null:p.n}).filter(Boolean);
+  ok(!badP.length,'spelerstotalen (prep) gelijk, op de kaartminuten na: '+badP.slice(0,5));
+  ok(n.KMC().length>0,'kaartminuten gebruikt: '+n.KMC().length+' duels');
+  const roox=n.P.find(p=>p.n==='John Roox');const rm=n.M.find(m=>m.d==='1994-12-10'&&m.cnt);const rl=rm&&rm.lu.find(l=>l[0]===roox.i);ok(rl&&rl.mn===65,'John Roox 10-12-1994: rood in de 65e → 65 minuten ('+(rl&&rl.mn)+')');
   ok(JSON.stringify(Object.values(o.S).map(s=>[s.s,s.n,s.W,s.G,s.V,s.gf,s.ga]))===JSON.stringify(Object.values(n.S).map(s=>[s.s,s.n,s.W,s.G,s.V,s.gf,s.ga])),'seizoenstotalen gelijk');
   ok(JSON.stringify(o.O.map(x=>[x.o,x.n,x.W,x.G,x.V]))===JSON.stringify(n.O.map(x=>[x.o,x.n,x.W,x.G,x.V])),'tegenstanders gelijk');
-  for(const a of ['','eredivisie','eerstedivisie','tweededivisie'])same(convOld(o.records(a)),conv(n.records(a)),'records '+(a||'alle niveaus'));
+  // records zonder de kaartminuten (KMC) moeten exact gelijk zijn aan de huidige site; met = alleen de minuten anders
+  const zonderKaartmin=f=>{const ls=n.KMC().map(c=>{const m=n.M.find(x=>x.d===c.d&&x.cnt&&(x.lu||[]).some(l=>l[0]===c.i));const l=m.lu.find(l=>l[0]===c.i);const v=l.mn;l.mn=null;const p=n.P[c.i];p.min-=v;p.minK--;return [l,v,p]});try{return f()}finally{for(const [l,v,p] of ls){l.mn=v;p.min+=v;p.minK++}}};
+  ok(/43\.895/.test(n.records('')),'records: minuten John Roox inclusief rode kaart (43.895)');
+  for(const a of ['','eredivisie','eerstedivisie','tweededivisie'])same(convOld(o.records(a)),conv(zonderKaartmin(()=>n.records(a))),'records '+(a||'alle niveaus')+' (zonder kaartminuten gelijk)');
   const tx=h=>{const d=new JSDOM('<div>'+h+'</div>').window.document;d.querySelectorAll('.sr').forEach(e=>e.remove());return norm(d.body.textContent)}; // schermlezertekst telt niet mee
   ok(tx(o.palmares())===tx(n.palmares()),'palmares (tekst) gelijk');
   ok(tx(conv(o.factPool().map(f=>f.join(' ')).join('|')))===tx(n.factPool().map(f=>f.join(' ')).join('|')),'weetjes-pool gelijk');
