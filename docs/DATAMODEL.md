@@ -154,8 +154,10 @@ Bron: `pipeline/strafschoppen.json`.
   `squads.srcs[seizoen]` geeft een afwijkende bron.
 
 ## Stand `tables[seizoen]`
-`{ "src": bron, "rows": [ [plaats, club, gespeeld, W, G, V, voor, tegen, punten, isVVV] ] }`
-`punten` is tekst: in de tweepuntentijd staat er soms `"39:13"` (punten:verliespunten).
+`{ "src": bron, "rows": [ [plaats, club, gespeeld, W, G, V, voor, tegen, punten, isVVV, verliespunten?] ] }`
+`punten` is tekst met alleen het aantal punten (bijv. `"39"`), in alle seizoenen. In de tweepuntentijd (t/m 1994-95)
+staat op plek 10 het aantal verliespunten als getal (2 × gespeeld − punten); oude bronnen schreven `39:13`.
+Na 1994-95 ontbreekt plek 10.
 
 ## Programma `fixtures[]`
 `{ "d": datum, "t": "18:45", "h": 1, "o": tegenstander, "n": wedstrijdnaam, "c": type, "note": tekst }`

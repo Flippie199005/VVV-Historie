@@ -1095,6 +1095,21 @@ if os.path.exists('sportclub_venlo54.json'):
          'wedstrijden': [_WID[id(m)] for m in _ms_vvv], 'selectie': _selectie(_ms_vvv)}]
     _d['seizoen_delen'][_sz0] = [x for x in _d['seizoen_delen'][_sz0] if x]
     print('seizoensdelen:', {k: [x['deel'] + ':' + str(len(x['selectie'])) for x in v] for k, v in _d['seizoen_delen'].items()})
+# ---------- standen: punten altijd als los getal; verliespunten apart (tweepuntentijd t/m 1994-95) ----------
+# Bronnen schrijven in de tweepuntentijd soms "39:13" (punten:verliespunten). Kolom 8 wordt overal alleen
+# de punten (tekst, zoals al bij de andere seizoenen); kolom 10 = verliespunten (getal) tot en met 1994-95.
+def _punten(rows, seizoen):
+    for _r in rows:
+        _p = str(_r[8]).split(':')[0].strip()
+        _r[8] = _p
+        if seizoen <= '1994-1995' and _p.isdigit() and isinstance(_r[2], int):
+            _vp = 2 * _r[2] - int(_p)
+            while len(_r) < 11: _r.append(None)
+            _r[10] = _vp
+for _s0, _t0 in _d['tables'].items(): _punten(_t0['rows'], _s0)
+for _s0, _delen in _d.get('seizoen_delen', {}).items():
+    for _dl in _delen:
+        if isinstance(_dl.get('stand'), dict): _punten(_dl['stand']['rows'], _s0)
 _s = json.dumps(_d, ensure_ascii=False, separators=(',', ':'))
 open('site/data.json', 'w', encoding='utf-8').write(_s)
 import hashlib
