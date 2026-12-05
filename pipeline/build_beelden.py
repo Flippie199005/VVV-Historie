@@ -47,6 +47,7 @@ def main():
     ids = set(); files = set()
     index = {t: collections.defaultdict(list) for t in TYPES}
     hoofd = {t: {} for t in TYPES}
+    clublogo = {}   # seizoen -> beeld-ID van het VVV-logo in dat seizoen
     publiek = []
     te_doen = 0
     for b in cat['beelden']:
@@ -78,6 +79,10 @@ def main():
             if not ok:
                 errors.append(f'{bid}: koppeling {t}:{i} bestaat niet'); continue
             index[t][i].append(bid)
+            if k.get('rol') == 'clublogo':
+                if t != 'seizoen': errors.append(f'{bid}: rol clublogo kan alleen aan een seizoen')
+                elif i in clublogo: errors.append(f'{bid}: seizoen {i} heeft al clublogo {clublogo[i]}')
+                else: clublogo[i] = bid
             if k.get('hoofd'):
                 if i in hoofd[t]: errors.append(f'{bid}: {t}:{i} heeft al hoofdbeeld {hoofd[t][i][0]}')
                 hoofd[t][i] = (bid, k)
@@ -97,7 +102,8 @@ def main():
     B = {b['id']: b for b in pub}
     out = {'fmt': 1, 'beelden': pub,
            'index': {t: dict(sorted(v.items())) for t, v in index.items()},
-           'hoofd': {t: {i: h[0] for i, h in v.items()} for t, v in hoofd.items()}}
+           'hoofd': {t: {i: h[0] for i, h in v.items()} for t, v in hoofd.items()},
+           'clublogo': dict(sorted(clublogo.items()))}
     json.dump(out, open(os.path.join(SITE, 'beelden.json'), 'w', encoding='utf-8'),
               ensure_ascii=False, separators=(',', ':'))
 

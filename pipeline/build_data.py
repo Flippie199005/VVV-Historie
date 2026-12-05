@@ -724,7 +724,19 @@ with open(_REG, 'w', encoding='utf-8') as _f:
     for _nm, _id in sorted(_reg.items(), key=lambda x: x[1]):
         _f.write(f'{_id}\t{_nm}\n')
 
+# ---------- clubnamen (clubnamen.json, onderzocht met minstens twee bronnen) ----------
+CLUBNAMEN = []
+if os.path.exists('clubnamen.json'):
+    def _grens(v):   # jaartal zonder datum: geldt vanaf het seizoen dat in dat jaar begint
+        return None if v is None else (v if len(v) == 10 else f'{v}-07-01')
+    for _c in json.load(open('clubnamen.json', encoding='utf-8'))['namen']:
+        _v, _t = _grens(_c['van']), _grens(_c.get('tot'))
+        _c = dict(_c)
+        _c['seizoenen'] = [s for s in sorted(LEVEL) if _v <= f'{s[:4]}-07-01' and (_t is None or f'{s[:4]}-07-01' < _t)]
+        CLUBNAMEN.append(_c)
+
 out = {
+    'clubnamen': CLUBNAMEN,
     'squads': {'src': 'ESPN', 'srcs': SQSRC, 'cur': '2026-2027', 's': SQUADS},
     'squad': {'s': '2026-2027', 'src': 'ESPN, 1 december 2026', 'p': SQUAD},
     'generated': date.today().isoformat(),

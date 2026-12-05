@@ -151,8 +151,15 @@ def main():
         tl.append(x)
     i0, m0 = off[0]
     ev(m0['d'], 'begin', f"Eerste officiële wedstrijd in het overzicht: {wedstrijd_naam(m0)} {stand(m0)}", wids[i0])
-    # Clubnaamwijzigingen komen NIET uit het veld k: dat geeft alleen weer hoe de bron de naam
-    # bij die wedstrijd schreef (wisselt per wedstrijd). Zie docs/ONDERZOEK.md.
+    # Clubnamen uit data.json/clubnamen (onderzocht), NIET uit het veld k (schrijfwijze per wedstrijd).
+    for c in d.get('clubnamen', []):
+        if c['van'] < m0['d'][:len(c['van'])] and c['van'][:4] < '1954':
+            ev(c['van'], 'naam', f"Oprichting als {c['volledig']} ({c['naam']})")
+        elif c['van'][:4] >= '1954' and c['naam'] != 'VVV' or c['van'][:4] == '1985':
+            x = {'d': c['van'], 'soort': 'naam', 'tekst': f"Naam wordt {c['naam']}" + (f" ({c['volledig']})" if c['volledig'] != c['naam'] else '')}
+            if c.get('zeker') is False: x['zeker'] = False
+            if c.get('datum_notitie'): x['notitie'] = c['datum_notitie']
+            tl.append(x)
     # seizoenen: niveau en labels
     per_seizoen = collections.defaultdict(list)
     for i, m in off: per_seizoen[seizoen_van(m)].append(i)
@@ -186,7 +193,7 @@ def main():
     for (i, m), soort, t in [(grootste_w, 'record', 'Grootste overwinning'), (grootste_v, 'record', 'Grootste nederlaag'),
                              (publiek, 'record', f"Meeste publiek ({publiek[1]['a']:,} toeschouwers)".replace(',', '.'))]:
         ev(m['d'], soort, f"{t}: {wedstrijd_naam(m)} {stand(m)}", wids[i])
-    tl.sort(key=lambda x: x['d'])
+    tl.sort(key=lambda x: x['d'].ljust(10, '0'))
 
     out = {'fmt': 1, 'generated': d['generated'],
            'uitleg': 'Officiële duels = competitie, KNVB-beker, play-offs/nacompetitie en Europees. '

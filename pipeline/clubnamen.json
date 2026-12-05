@@ -1,0 +1,53 @@
+{
+ "_uitleg": "Officiële namen van (de profclub) VVV door de jaren. van/tot: JJJJ of JJJJ-MM-DD, zo precies als twee bronnen bevestigen. datum_notitie: een preciezere datum die maar één bron noemt. Het veld k in data.json (schrijfwijze per wedstrijd) is hiervoor NIET gebruikt.",
+ "namen": [
+  {
+   "naam": "VVV",
+   "volledig": "Venlosche Voetbal Vereniging",
+   "van": "1903-02-07",
+   "tot": "1954",
+   "bronnen": ["vi.nl – Historie VVV Venlo", "nl.wikipedia.org – VVV-Venlo", "historiesite VVV-Venlo – door de jaren heen", "worldfootball.net (oprichting 07/02/1903)"],
+   "notitie": "Ontstaan uit De Gouden Leeuw (eind 19e eeuw), tussendoor o.a. Valuas; op 7 februari 1903 officieel VVV. In 1909 sluiten THOR en VITOS zich aan."
+  },
+  {
+   "naam": "SC VVV '03",
+   "volledig": "Sportclub VVV '03",
+   "van": "1954",
+   "tot": "1954",
+   "bronnen": ["nl.wikipedia.org – VVV-Venlo", "venlonaren.net – 112 jaar VVV deel 2"],
+   "notitie": "Naam bij de start van het betaald voetbal na de fusie met een Venlose beroepsclub; volgens beide bronnen al snel weer VVV. Exacte datum van terugkeer onbekend.",
+   "zeker": false
+  },
+  {
+   "naam": "VVV",
+   "volledig": "Venlosche Voetbal Vereniging",
+   "van": "1954",
+   "tot": "1966-07-01",
+   "bronnen": ["nl.wikipedia.org – VVV-Venlo", "venlonaren.net – 112 jaar VVV deel 2", "vi.nl – Historie VVV Venlo"]
+  },
+  {
+   "naam": "FC VVV",
+   "volledig": "Football Club VVV",
+   "van": "1966-07-01",
+   "tot": "1985",
+   "bronnen": ["nl.wikipedia.org – VVV-Venlo (1966–1985)", "venlonaren.net (afgesplitst 1 juli 1966; tussen 1985 en 2003 weer VVV)", "historiesite VVV-Venlo – door de jaren heen (splitsing 1966)", "vi.nl (FC weggelaten midden jaren tachtig)"],
+   "notitie": "Splitsing in profclub FC VVV en amateurclub VVV '03. voetbalarchieven.nl noemt 1986 als einde van de naam FC VVV; de andere bronnen en de wedstrijdnamen op de historiesite (laatste 'FC VVV' op 27 mei 1985) wijzen op 1985.",
+   "datum_notitie": "1 juli 1966 volgens venlonaren.net"
+  },
+  {
+   "naam": "VVV",
+   "volledig": "Venlosche Voetbal Vereniging",
+   "van": "1985",
+   "tot": "2003",
+   "bronnen": ["nl.wikipedia.org – VVV-Venlo (1985–2003)", "venlonaren.net – 112 jaar VVV deel 2"]
+  },
+  {
+   "naam": "VVV-Venlo",
+   "volledig": "Venlose Voetbal Vereniging Venlo",
+   "van": "2003",
+   "tot": null,
+   "bronnen": ["nl.wikipedia.org – VVV-Venlo", "historiesite VVV-Venlo – door de jaren heen", "vi.nl – Historie VVV Venlo", "venlonaren.net – informatie VVV-Venlo"],
+   "datum_notitie": "1 januari 2003 volgens venlonaren.net; de historiesite noemt VVV tot het eind van seizoen 2002-03"
+  }
+ ]
+}

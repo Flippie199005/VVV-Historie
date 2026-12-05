@@ -19,6 +19,7 @@ Algemene afspraken
 | Veld | Type | Betekenis |
 |---|---|---|
 | `generated` | datum | datum van de laatste export |
+| `clubnamen` | lijst | officiële namen van VVV door de jaren: `{naam, volledig, van, tot, seizoenen, bronnen, notitie?, datum_notitie?, zeker?}`. `seizoenen` = seizoenen die onder die naam begonnen. Gebruik dit (niet `k`) voor de clubnaam bij een seizoen of wedstrijd |
 | `fmt` | getal | formaatversie van dit bestand (nu 2) |
 | `types` | object | wedstrijdtypes, zie *Wedstrijdtype* |
 | `levels` | object seizoen → tekst | competitieniveau, bijv. `"1955-1956": "Hoofdklasse A"` |
@@ -160,7 +161,7 @@ datum een officieel duel zonder opstelling is; toon dan bijv. "volgens bekende o
 | `spelers[persoon-id]` | `naam`, `wedstrijden`, `basis`, `invaller`, `goals`, `seizoenen`, `debuut`, `afscheid` (niet voor de huidige selectie), `eerste_doelpunt` (met `minuut` als bekend) |
 | `trainers[]` | `naam`, `id` (persoon-id als bekend), `wedstrijden`, `W`, `G`, `V`, `voor`, `tegen`, `winst_pct`, `per_type` (zelfde velden per wedstrijdtype), `seizoenen`, `eerste`, `laatste` |
 | `scheidsrechters[]` | `naam`, `wedstrijden`, `W`, `G`, `V` (vanuit VVV), `voor`, `tegen`, `thuis`, `uit`, `eerste`, `laatste` |
-| `tijdlijn[]` | `{d, soort, tekst, w?}`; soort: `begin`, `niveau`, `promotie`, `degradatie`, `prijs`, `europa`, `record` |
+| `tijdlijn[]` | `{d, soort, tekst, w?, zeker?, notitie?}`; soort: `begin`, `naam`, `niveau`, `promotie`, `degradatie`, `prijs`, `europa`, `record`. `d` kan ook alleen een jaartal zijn |
 
 Een wedstrijdverwijzing (`debuut`, `eerste`, enz.) is `{w: wedstrijd-ID, d: datum, naam, uitslag, c}`.
 
@@ -174,8 +175,7 @@ moet werken zolang ze ontbreken.
 |---|---|---|
 | `st` | wedstrijd | stadion-ID |
 | `stadions` | top-level | `{id: {naam, plaats, geopend, gesloten, namen: [{naam, van, tot}]}}` (De Kraal, De Koel met sponsornamen, uitstadions) |
-| `clubnamen` | top-level | `[{naam, van, tot}]`: officiële naam van VVV door de jaren |
 | `seizoensinfo` | top-level | `{seizoen: {shirtsponsor, kledingmerk, logo: beeld-ID, tenue: beeld-ID}}` |
 | `van`, `naar` | speler | lijst `[{seizoen, club, soort: "transfer"/"huur"/"jeugd"/"einde loopbaan"}]` |
-| logo per seizoen | `beelden.json` | beeld met `soort: logo`, gekoppeld aan seizoen(en) met `rol: "clublogo"` |
+| logo per seizoen | `beelden.json` → `clublogo` | `{seizoen: beeld-ID}`; vullen zodra de logobestanden er zijn. Bij een wedstrijd: logo van het seizoen van die wedstrijd |
 

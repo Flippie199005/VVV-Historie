@@ -70,6 +70,7 @@ publiceert de site niet.
 | `id` | persoon: ID uit `personen_ids.tsv` (bijv. `huub-vercoulen`); wedstrijd: datum, een tweede wedstrijd op dezelfde dag `datum-2`; seizoen: `1975-1976`; club: naam zoals in `data.json` |
 | `hoofd` | `true` = dit is het hoofdbeeld voor dit onderwerp (max. één per onderwerp) |
 | `positie` | waar de persoon staat, bijv. `staand, 3e van links` |
+| `rol` | `clublogo`: dit beeld is het VVV-logo van dat seizoen (alleen bij type `seizoen`, max. één per seizoen). Uitvoer: `clublogo` in `beelden.json` |
 | `bijschrift`, `thumb` | afwijkend bijschrift of uitsnede voor dit onderwerp |
 
 ## Uitvoer `site/beelden.json`
