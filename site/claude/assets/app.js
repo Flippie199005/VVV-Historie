@@ -201,6 +201,11 @@ function pWedstrijden(){return head('Wedstrijden',`Alle ${nf(M.length)} wedstrij
 const mnum=x=>{const a=String(x||'').match(/(\d+)(?:\+(\d+))?/);return a?+a[1]+(a[2]?+a[2]/100:0):999};
 const cardTxt=k=>k==='r'?'rode kaart':k==='yr'?'tweede gele kaart (rood)':'gele kaart';
 const cardIco=k=>`<i class="card ${k==='r'?'r':k==='yr'?'yr':'y'}" aria-hidden="true"></i>`;
+/* stadion (data.json: m.st → stadions[id] = {naam, plaats, namen:[{naam,van,tot}]}); naam die gold op de wedstrijddatum.
+   van/tot mogen een jaar, maand of datum zijn. Ontbreekt st, dan wordt de regel weggelaten (onbekend). */
+const inPer=(d,van,tot)=>(!van||d.slice(0,String(van).length)>=String(van))&&(!tot||d.slice(0,String(tot).length)<=String(tot));
+function stadionOp(m){const x=m.st&&D.stadions&&D.stadions[m.st];if(!x)return '';const nm=(x.namen||[]).find(n=>inPer(m.d,n.van,n.tot));
+  return esc((nm&&nm.naam)||x.naam||m.st)+(x.plaats?', '+esc(x.plaats):'')}
 function pWedstrijd(wid){
   const m=MID[wid];if(!m)return notFound();const id=m.id;
   if(!m.cnt&&(m.lu||[]).length&&m.len==null)mins(m); // minuten ook tonen bij oefenduels (prep slaat ze over; telt nergens mee)
@@ -243,6 +248,7 @@ function pWedstrijd(wid){
   const lu=(m.lu||[]).length?`${lutab('Basis',st)}${bn.length?lutab('Invallers',bn):''}`:`<p class="muted">${m.fr?'Van oefenwedstrijden zijn geen opstellingen ingevoerd.':'Opstelling onbekend.'}</p>`;
   /* info */
   const info=[['Datum',fd(m.d)+(m.t?' · '+esc(m.t):'')],['Seizoen',`<a href="${U.season(m.s)}">${esc(m.s)}</a>`],['Soort',esc(tname(m))+(D.levels[m.s]&&m.c==='C'?' · '+esc(D.levels[m.s]):'')]];
+  const sd=stadionOp(m);if(sd)info.push(['Stadion',sd]);
   if(m.a)info.push(['Toeschouwers',nf(m.a)]);if(m.tr)info.push(['Trainer VVV',tlink(m.tr)]);if(m.rf)info.push(['Scheidsrechter',esc(m.rf)]);
   const prev=M[id-1],next=M[id+1];const h2h=OBY[m.o];const earlier=h2h?h2h.ms.filter(x=>x.d<m.d).slice(-5).reverse():[];
   return `<section class="hero match${m.fr?' isfr':''}"><div class="wrap">

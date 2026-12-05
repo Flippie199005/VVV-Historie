@@ -18,7 +18,7 @@ function loadNew(hash){
   const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://x.test/VVV-Historie/claude/'+(hash||'')});
   const w=dom.window;w.scrollTo=()=>{};w.fetch=fetchStub;w.HTMLDialogElement&&(w.HTMLDialogElement.prototype.showModal=function(){this.open=true});
   const errs=[];w.addEventListener('error',e=>errs.push(e.message));
-  w.eval(rd('site/claude/assets/logic.js')+'\n'+rd('site/claude/assets/app.js')+'\n;window.__n={get P(){return P},get M(){return M},get O(){return O},get S(){return S},records,palmares,milestones,factPool,nextMatch,homeCalc,oldToNew,fixLinks,route,squadFor,MID:()=>MID,PERS:()=>PERS};');
+  w.eval(rd('site/claude/assets/logic.js')+'\n'+rd('site/claude/assets/app.js')+'\n;window.__n={get D(){return D},get P(){return P},get M(){return M},get O(){return O},get S(){return S},records,palmares,milestones,factPool,nextMatch,homeCalc,oldToNew,fixLinks,route,squadFor,MID:()=>MID,PERS:()=>PERS};');
   return {w,errs};
 }
 function loadOld(){
@@ -101,6 +101,12 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/tegenstanders');ok(nw.document.querySelectorAll('#of-res img.badge').length>=30,'tegenstanderslijst toont clublogo\'s: '+nw.document.querySelectorAll('#of-res img.badge').length);
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelectorAll('table.stand img.badge').length>=10,'stand 1976-1977 toont clublogo\'s');
   await go(nw,'#/beeldbank');ok(![...nw.document.querySelectorAll('#bf-res img')].some(i=>/logos\//.test(i.src)&&!/vvv/.test(i.src)),'geen tegenstanderlogo\'s in de beeldbank');
+  // stadion: alleen tonen als bekend, met de naam die op de datum gold (test met voorbeelddata)
+  await go(nw,'#/wedstrijd/1976-08-07');ok(!/Stadion/.test(txt(nw,'dl.info')),'geen stadionregel zonder st');
+  const MI=n.MID();n.D.stadions={koel:{naam:'De Koel',plaats:'Venlo',namen:[{naam:'De Koel',van:'1972',tot:'2006-06-30'},{naam:'Seacon Stadion – De Koel',van:'2006-07-01'}]}};MI['1976-08-07'].st='koel';if(MI['2026-11-14'])MI['2026-11-14'].st='koel';
+  await go(nw,'#/wedstrijd/1976-08-07');ok(/Stadion ?De Koel, Venlo/.test(txt(nw,'dl.info')),'stadionregel 1976: '+txt(nw,'dl.info'));
+  if(n.MID()['2026-11-14']){await go(nw,'#/wedstrijd/2026-11-14');ok(/Stadion ?Seacon Stadion – De Koel, Venlo/.test(txt(nw,'dl.info')),'stadionnaam per periode: '+txt(nw,'dl.info'))}
+  delete n.D.stadions;delete MI['1976-08-07'].st;if(MI['2026-11-14'])delete MI['2026-11-14'].st;
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs
