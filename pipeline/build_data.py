@@ -792,7 +792,9 @@ if os.path.exists(_AM):
     _am = []
     for _w in json.load(open(_AM, encoding='utf-8'))['wedstrijden']:
         if _w.get('status') not in ('één bron', 'bevestigd'): continue
-        _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'plaats') if _w.get(k) not in (None, '')}
+        if not _w.get('d'): continue
+        _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'rd', 'plaats', 'competitie') if _w.get(k) not in (None, '')}
+        if _w.get('seizoen'): _r['s'] = _w['seizoen']
         _r['tp'] = 'A'
         _r['c'] = _w.get('c') or 'O'
         if _w.get('ev'): _r['ev'] = [{k: v for k, v in e.items() if k != 'notitie'} for e in _w['ev']]

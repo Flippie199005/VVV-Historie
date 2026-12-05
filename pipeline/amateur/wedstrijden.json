@@ -1,5 +1,5 @@
 {
- "_uitleg": "Brondata amateurtijd (voor het betaald voetbal, tp=A). Zelfde veldnamen als matches in data.json (zie docs/DATAMODEL.md); ev-stand als [thuis, uit]. status: 'één bron' = nog niet naar de site (regel: twee onafhankelijke bronnen), 'bevestigd' = gaat mee in de export. Spelers alleen met naam opnemen als de bron ze noemt; initialen staan in 'genoemd'.",
+ "_uitleg": "Brondata amateurtijd (voor het betaald voetbal, tp=A). Zelfde veldnamen als matches in data.json (zie docs/DATAMODEL.md); ev-stand als [thuis, uit]. status: 'één bron' = nog niet naar de site (regel: twee onafhankelijke bronnen), 'bevestigd' = gaat mee in de export. Spelers alleen met naam opnemen als de bron ze noemt; initialen staan in 'genoemd'. Status 'datum ontbreekt' = uitslag bekend maar nog geen datum; gaat pas mee als d is ingevuld.",
  "wedstrijden": [
   {
    "d": "1905-12-24",
@@ -15,25 +15,1420 @@
    "ht": "1-1",
    "rf": "L. v. B.",
    "ev": [
-    {"v": 1, "s": [0, 1], "notitie": "uit een uitval van VVV, maker niet genoemd"},
-    {"v": 0, "s": [1, 1], "p": "S.", "f": "pen", "notitie": "hands van een VVV-back"},
-    {"v": 1, "s": [1, 2], "notitie": "na rust; keeper Wilhelmina het zicht ontnomen door eigen halfbacks"},
-    {"v": 1, "s": [1, 3], "p": "linkshalf Wilhelmina", "f": "ed"}
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "uit een uitval van VVV, maker niet genoemd"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "S.",
+     "f": "pen",
+     "notitie": "hands van een VVV-back"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "notitie": "na rust; keeper Wilhelmina het zicht ontnomen door eigen halfbacks"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      3
+     ],
+     "p": "linkshalf Wilhelmina",
+     "f": "ed"
+    }
    ],
    "mp": [
-    {"v": 0, "k": "s", "p": "S.", "notitie": "eerste strafschop Wilhelmina, door de VVV-keeper gestopt"}
+    {
+     "v": 0,
+     "k": "s",
+     "p": "S.",
+     "notitie": "eerste strafschop Wilhelmina, door de VVV-keeper gestopt"
+    }
    ],
    "genoemd": {
-    "VVV": ["keeper (naam niet genoemd)", "oud-THOR-speler in de achterhoede, met de achterhoede 'de besten'"],
-    "Wilhelmina": ["keeper M. (oud-doelverdediger)", "rechtsbinnen J.", "S. (nam beide strafschoppen)", "linksbinnen N.", "middenvoor B."]
+    "VVV": [
+     "keeper (naam niet genoemd)",
+     "oud-THOR-speler in de achterhoede, met de achterhoede 'de besten'"
+    ],
+    "Wilhelmina": [
+     "keeper M. (oud-doelverdediger)",
+     "rechtsbinnen J.",
+     "S. (nam beide strafschoppen)",
+     "linksbinnen N.",
+     "middenvoor B."
+    ]
    },
    "note": "VVV versterkt met enkele oud-leden van THOR (Venlo); veel publiek, zeer mooi weer.",
    "bronnen": [
-    {"naam": "Limburger Koerier", "datum": "1905-12-29", "rubriek": "Sport – Voetbalmatch (Roermond)",
-     "bestanden": ["Limburgse_Koerier_29-12-1905_Deel_1.jpg", "Limburgse_Koerier_29-12-1905_Deel_2.jpg"],
-     "aangeleverd_door": "Dave"}
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1905-12-29",
+     "rubriek": "Sport – Voetbalmatch (Roermond)",
+     "bestanden": [
+      "Limburgse_Koerier_29-12-1905_Deel_1.jpg",
+      "Limburgse_Koerier_29-12-1905_Deel_2.jpg"
+     ],
+     "aangeleverd_door": "Dave"
+    }
    ],
    "status": "één bron"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "PSV",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "PSV",
+   "gf": 1,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "EVV Eindhoven",
+   "gf": 2,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "EVV Eindhoven",
+   "gf": 0,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse E 1950-1951, speelronde 21"
+    }
+   ],
+   "d": "1951-04-08",
+   "rd": "21e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Limburgia",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Limburgia",
+   "gf": 4,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Sittardia",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Sittardia",
+   "gf": 3,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "MVV Maastricht",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "MVV Maastricht",
+   "gf": 2,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Maurits",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Maurits",
+   "gf": 2,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Bleijerheide",
+   "gf": 1,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Bleijerheide",
+   "gf": 1,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Brabantia",
+   "gf": 1,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Brabantia",
+   "gf": 2,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse E 1950-1951, speelronde 17"
+    }
+   ],
+   "d": "1951-02-25",
+   "rd": "17e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "VV Chevremont",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse E 1950-1951, speelronde 18"
+    }
+   ],
+   "d": "1951-03-04",
+   "rd": "18e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "VV Chevremont",
+   "gf": 2,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse E 1950-1951, speelronde 7"
+    }
+   ],
+   "d": "1950-10-29",
+   "rd": "7e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Emma (Treebeek)",
+   "gf": 3,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Emma (Treebeek)",
+   "gf": 2,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmondia",
+   "gf": 6,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1950-1951",
+   "competitie": "1e Klasse E",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmondia",
+   "gf": 4,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1950/1951 (kruistabel 1e Klasse E)",
+     "url": "https://rsssf.org/tablesn/ned1951.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Hermes DVS",
+   "gf": 1,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse D 1951-1952, speelronde 25"
+    }
+   ],
+   "d": "1952-04-27",
+   "rd": "25e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Hermes DVS",
+   "gf": 1,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Sparta",
+   "gf": 3,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Sparta",
+   "gf": 0,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "PSV",
+   "gf": 0,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse D 1951-1952, speelronde 19"
+    }
+   ],
+   "d": "1952-02-10",
+   "rd": "19e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "PSV",
+   "gf": 2,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse D 1951-1952, speelronde 6"
+    }
+   ],
+   "d": "1951-10-07",
+   "rd": "6e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Limburgia",
+   "gf": 0,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Limburgia",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Emma (Dordrecht)",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Emma (Dordrecht)",
+   "gf": 2,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Xerxes",
+   "gf": 0,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Xerxes",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "NOAD",
+   "gf": 0,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "NOAD",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "NEC",
+   "gf": 3,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse D 1951-1952, speelronde 23"
+    }
+   ],
+   "d": "1952-05-11",
+   "rd": "23e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "NEC",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "HBS",
+   "gf": 5,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "HBS",
+   "gf": 1,
+   "ga": 5,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Maurits",
+   "gf": 0,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Maurits",
+   "gf": 5,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse D 1951-1952, speelronde 26"
+    }
+   ],
+   "d": "1952-05-04",
+   "rd": "26e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Brabantia",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Brabantia",
+   "gf": 2,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "LONGA",
+   "gf": 1,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "LONGA",
+   "gf": 2,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse D 1951-1952, speelronde 16"
+    }
+   ],
+   "d": "1952-01-06",
+   "rd": "16e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "VV Chevremont",
+   "gf": 4,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse D 1951-1952, speelronde 1"
+    }
+   ],
+   "d": "1951-09-02",
+   "rd": "1e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1951-1952",
+   "competitie": "1e Klasse D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "VV Chevremont",
+   "gf": 4,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1951/1952 (kruistabel 1e Klasse D)",
+     "url": "https://rsssf.org/tablesn/ned1952.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse D 1951-1952, speelronde 14"
+    }
+   ],
+   "d": "1951-12-16",
+   "rd": "14e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Sparta",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Sparta",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Willem II",
+   "gf": 0,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse C 1952-1953, speelronde 13"
+    }
+   ],
+   "d": "1953-01-04",
+   "rd": "13e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Willem II",
+   "gf": 0,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "BVV",
+   "gf": 2,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "BVV",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Excelsior",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Excelsior",
+   "gf": 1,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "MVV Maastricht",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "MVV Maastricht",
+   "gf": 2,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse C 1952-1953, speelronde 12"
+    }
+   ],
+   "d": "1952-12-21",
+   "rd": "12e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Emma (Dordrecht)",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Emma (Dordrecht)",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse C 1952-1953, speelronde 10"
+    }
+   ],
+   "d": "1952-11-30",
+   "rd": "10e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "SVV",
+   "gf": 2,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "SVV",
+   "gf": 2,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Sittardia",
+   "gf": 0,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Sittardia",
+   "gf": 0,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "LONGA",
+   "gf": 1,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "LONGA",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse C 1952-1953, speelronde 21"
+    }
+   ],
+   "d": "1953-04-26",
+   "rd": "21e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Brabantia",
+   "gf": 3,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Brabantia",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Juliana",
+   "gf": 0,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse C 1952-1953, speelronde 4"
+    }
+   ],
+   "d": "1952-10-05",
+   "rd": "4e speelronde",
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Juliana",
+   "gf": 1,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "HBS",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "HBS",
+   "gf": 4,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Theole",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1952-1953",
+   "competitie": "1e Klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Theole",
+   "gf": 2,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1952/1953 (kruistabel 1e Klasse C)",
+     "url": "https://rsssf.org/tablesn/ned1953.html"
+    }
+   ],
+   "status": "datum ontbreekt"
   }
  ]
 }

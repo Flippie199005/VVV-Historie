@@ -69,6 +69,7 @@ Algemene afspraken
 | `bronnen` | `["Limburger Koerier 1905-12-29"]` | bronnen van een amateurduel |
 | `een_bron` | `true` | gebaseerd op één bron (toegestaan voor de amateurtijd); toon bijv. "bron: één krantenverslag" |
 | `plaats` | `"Roermond"` | speelplaats, als bekend |
+| `competitie` | `"1e Klasse C"` | competitie/afdeling in de amateurtijd |
 | `h` | `1` / `0` | 1 = VVV speelt thuis, 0 = uit |
 | `o` | `"Ajax"` | tegenstander |
 | `gf`, `ga` | `3`, `2` | doelpunten VVV, doelpunten tegenstander (eindstand) |

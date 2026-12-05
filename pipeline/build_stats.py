@@ -74,16 +74,19 @@ def main():
     off = [(i, m) for i, m in enumerate(M) if m['c'] in OFFICIEEL]
     # trainers, scheidsrechters en records: alleen betaald voetbal (amateurtijd telt apart, alleen bij spelers)
     offB = [(i, m) for i, m in off if tijdperk(m) == 'B']
-    zonder_lu = [m['d'] for _, m in off if not m.get('lu')]
+    zonder_lu = [m['d'] for _, m in offB if not m.get('lu')]          # betaald voetbal
+    zonder_lu_A = [m['d'] for _, m in off if tijdperk(m) == 'A' and not m.get('lu')]
     huidig = {p['i'] for p in d['squad']['p']}
 
     def gat_rond(datum, richting):
-        """Is er binnen een jaar voor (richting -1) of na (+1) deze datum een officieel duel zonder opstelling?"""
+        """Is er binnen een jaar voor (richting -1) of na (+1) deze datum een officieel duel zonder opstelling
+        (in hetzelfde tijdperk)?"""
+        lijst = zonder_lu_A if datum < GRENS_BETAALD else zonder_lu
         y = int(datum[:4])
         grens = f'{y + richting:04d}{datum[4:]}'
         if richting < 0:
-            return any(grens <= z < datum for z in zonder_lu)
-        return any(datum < z <= grens for z in zonder_lu)
+            return any(grens <= z < datum for z in lijst)
+        return any(datum < z <= grens for z in lijst)
 
     # ---------- spelers ----------
     # Per tijdperk apart (betaald voetbal / amateurtijd) en gecombineerd (totaal).
@@ -228,7 +231,7 @@ def main():
            'uitleg': 'Officiële duels = competitie, KNVB-beker, play-offs/nacompetitie en Europees. '
                      'zeker=false: rond deze datum ontbreekt van een officieel duel de opstelling.',
            'grens_betaald_voetbal': GRENS_BETAALD,
-           'dekking': {'officieel': len(off), 'officieel_betaald': len(offB), 'officieel_amateur': len(off) - len(offB), 'zonder_opstelling': len(zonder_lu),
+           'dekking': {'officieel': len(off), 'officieel_betaald': len(offB), 'officieel_amateur': len(off) - len(offB), 'zonder_opstelling': len(zonder_lu), 'zonder_opstelling_amateur': len(zonder_lu_A),
                        'zonder_trainer': zonder_trainer, 'zonder_scheidsrechter': zonder_sr},
            'spelers': dict(sorted(spelers.items())), 'trainers': trainers,
            'scheidsrechters': scheidsrechters, 'tijdlijn': tl}
