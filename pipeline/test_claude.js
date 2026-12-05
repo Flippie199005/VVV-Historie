@@ -1,0 +1,107 @@
+// Test voor de nieuwe frontend in site/claude/.
+// 1. Alle pagina's renderen zonder fouten.
+// 2. De uitkomsten zijn gelijk aan de huidige site (site/index.html) op vaste steekproeven.
+// Gebruik (vanuit de repo-root):  node pipeline/test_claude.js
+const {JSDOM}=require('jsdom');const fs=require('fs');const path=require('path');
+const ROOT=path.resolve(__dirname,'..');
+const rd=f=>fs.readFileSync(path.join(ROOT,f),'utf8');
+const files={'data.json':rd('site/data.json'),'beelden.json':rd('site/beelden.json'),'version.json':rd('site/version.json'),'media.json':rd('site/media.json')};
+const fetchStub=u=>{const k=Object.keys(files).find(f=>u.includes(f));if(!k)return Promise.resolve({ok:false,json:()=>Promise.resolve(null),text:()=>Promise.resolve('')});
+  return Promise.resolve({ok:true,text:()=>Promise.resolve(files[k]),json:()=>Promise.resolve(JSON.parse(files[k]))})};
+let fails=0,checks=0;const ok=(c,msg)=>{checks++;if(!c){fails++;console.log('  FOUT:',msg)}};
+const same=(a,b,msg)=>{a=String(a);b=String(b);if(a===b)return ok(true,msg);let i=0;while(a[i]===b[i])i++;ok(false,msg+'\n     oud:   …'+a.slice(Math.max(0,i-90),i+70)+'\n     nieuw: …'+b.slice(Math.max(0,i-90),i+70))};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const norm=s=>String(s).replace(/\(overleden\)/g,'').replace(/\s+/g,' ').trim();
+
+function loadNew(hash){
+  const html=rd('site/claude/index.html');
+  const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://x.test/VVV-Historie/claude/'+(hash||'')});
+  const w=dom.window;w.scrollTo=()=>{};w.fetch=fetchStub;w.HTMLDialogElement&&(w.HTMLDialogElement.prototype.showModal=function(){this.open=true});
+  const errs=[];w.addEventListener('error',e=>errs.push(e.message));
+  w.eval(rd('site/claude/assets/logic.js')+'\n'+rd('site/claude/assets/app.js')+'\n;window.__n={get P(){return P},get M(){return M},get O(){return O},get S(){return S},records,palmares,milestones,factPool,nextMatch,homeCalc,oldToNew,fixLinks,route,squadFor,MID:()=>MID,PERS:()=>PERS};');
+  return {w,errs};
+}
+function loadOld(){
+  const html=rd('site/index.html');
+  const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://x.test/VVV-Historie/#home'});
+  const w=dom.window;w.scrollTo=()=>{};w.fetch=fetchStub;
+  let script=html.match(/<script>\n\{\n([\s\S]*?)\n\}\n<\/script>/)[1];
+  script='{\n'+script+'\n;window.__o={get P(){return P},get M(){return M},get O(){return O},get S(){return S},records,palmares,milestones,factPool,nextMatch,home,seizoen,selectie,wedstrijd,squadFor,route};\n}';
+  w.eval(script);return {w};
+}
+const go=async(w,h)=>{w.location.hash=h;w.dispatchEvent(new w.HashChangeEvent('hashchange'));await sleep(5)};
+const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textContent):''};
+
+(async()=>{
+  const N=loadNew('#/');const O=loadOld();await sleep(1500);
+  const nw=N.w,ow=O.w,n=nw.__n,o=ow.__o;
+  ok(n&&o,'beide sites geladen');
+  const NCR='<span class="cross" title="overleden"><span aria-hidden="true"> †</span><span class="sr"> (overleden)</span></span>',OCR='<span class="cross" title="overleden"> †</span>';
+  const conv=h=>n.fixLinks(h).split(NCR).join(OCR); // alleen weergave van het kruisje verschilt
+
+  console.log('1. Pagina\'s renderen');
+  const routes=['#/','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/2026-2027','#/seizoen/2026-2027/selectie','#/seizoen/1958-1959','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1965-08-15-2','#/personen','#/personen/staf','#/personen/bestuur','#/speler/huub-vercoulen','#/speler/rob-baan','#/speler/jo-van-daalen','#/tegenstanders','#/club/RKC%20Waalwijk','#/club/Jong%20PSV','#/records','#/records/eredivisie','#/palmares','#/beeldbank','#/bestaat-niet'];
+  for(const r of routes){await go(nw,r);const t=txt(nw,'#main');ok(t.length>40&&!/undefined|NaN|\[object/.test(t),r+' geeft lege of foute inhoud: '+t.slice(0,120));console.log('  ',r,t.length,'|',t.slice(0,90))}
+  ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));
+
+  console.log('2. Oude links worden omgeleid');
+  const red={'#seizoen-1976':'#/seizoen/1976-1977','#selectie-1976':'#/seizoen/1976-1977/selectie','#palmares':'#/palmares','#records':'#/records','#records-eredivisie':'#/records/eredivisie','#home':'#/'};
+  for(const [a,b] of Object.entries(red))ok(n.oldToNew(a)===b,`${a} → ${n.oldToNew(a)} (verwacht ${b})`);
+  const m100=o.M[100];ok(n.oldToNew('#wedstrijd-100')==='#/wedstrijd/'+n.M[100].wid&&n.M[100].d===m100.d,'#wedstrijd-100 wijst naar dezelfde wedstrijd');
+  ok(n.oldToNew('#speler-10')==='#/speler/'+o.P[10].id,'#speler-10');
+  ok(n.oldToNew('#club-5')==='#/club/'+encodeURIComponent(o.O[5].o),'#club-5');
+  await go(nw,'#seizoen-1976');await sleep(20);ok(nw.location.hash==='#/seizoen/1976-1977','hash #seizoen-1976 wordt in de browser omgezet, nu: '+nw.location.hash);
+
+  console.log('3. Berekeningen gelijk aan de huidige site');
+  const sameP=o.P.every((p,i)=>{const q=n.P[i];return ['apps','st','inv','min','minK','g','y','r'].every(k=>p[k]===q[k])&&(p.first&&p.first.d)===(q.first&&q.first.d)});ok(sameP,'spelerstotalen (prep) gelijk');
+  ok(JSON.stringify(Object.values(o.S).map(s=>[s.s,s.n,s.W,s.G,s.V,s.gf,s.ga]))===JSON.stringify(Object.values(n.S).map(s=>[s.s,s.n,s.W,s.G,s.V,s.gf,s.ga])),'seizoenstotalen gelijk');
+  ok(JSON.stringify(o.O.map(x=>[x.o,x.n,x.W,x.G,x.V]))===JSON.stringify(n.O.map(x=>[x.o,x.n,x.W,x.G,x.V])),'tegenstanders gelijk');
+  for(const a of ['','eredivisie','eerstedivisie','tweededivisie'])same(conv(o.records(a)),conv(n.records(a)),'records '+(a||'alle niveaus'));
+  const tx=h=>{const d=new JSDOM('<div>'+h+'</div>').window.document;d.querySelectorAll('.sr').forEach(e=>e.remove());return norm(d.body.textContent)}; // schermlezertekst telt niet mee
+  ok(tx(o.palmares())===tx(n.palmares()),'palmares (tekst) gelijk');
+  ok(tx(conv(o.factPool().map(f=>f.join(' ')).join('|')))===tx(n.factPool().map(f=>f.join(' ')).join('|')),'weetjes-pool gelijk');
+  const msO=o.milestones(),msN=n.milestones();ok(tx(msO.items.map(i=>i.tag+i.txt).join('|'))===tx(msN.items.map(i=>i.tag+i.txt).join('|')),'mijlpalen gelijk');
+  same(tx(o.nextMatch()),tx(n.nextMatch()),'volgende wedstrijd + weetjes gelijk');
+  // home: jubilea en weetjes van de week
+  ow.location.hash='#home';o.route();const oj=[...ow.document.querySelectorAll('.panel')].find(p=>/Aankomende jubilea/.test(p.textContent));
+  await go(nw,'#/');const nj=[...nw.document.querySelectorAll('.panel')].find(p=>/Komende jubilea/.test(p.textContent));
+  const lis=p=>p?[...p.querySelectorAll('li')].map(l=>{l=l.cloneNode(true);l.querySelectorAll('.sr').forEach(e=>e.remove());return norm(l.textContent).replace(/wedstr\./g,'duels')}):['?'];ok(JSON.stringify(lis(oj))===JSON.stringify(lis(nj)),'jubilea gelijk: '+lis(oj).length+' vs '+lis(nj).length);
+  const of=[...ow.document.querySelectorAll('.fact')].map(x=>norm(x.textContent)),nf_=[...nw.document.querySelectorAll('.fact')].map(x=>norm(x.textContent));ok(JSON.stringify(of)===JSON.stringify(nf_),'weetjes van de week gelijk');
+  const ow8=[...ow.document.querySelectorAll('.panel')].find(p=>/Deze week in de historie/.test(p.textContent)),nw8=[...nw.document.querySelectorAll('.panel')].find(p=>/Deze week in de historie/.test(p.textContent));
+  same(lis(ow8).map(s=>s.replace(/ /g,'')).join('|'),lis(nw8).map(s=>s.replace(/ /g,'')).join('|'),'deze week + jarig gelijk');
+
+  console.log('4. Steekproeven');
+  // seizoen 1976-1977
+  ow.location.hash='#seizoen-1976';o.route();await go(nw,'#/seizoen/1976-1977');
+  const kO=[...ow.document.querySelectorAll('.hero .kpi b')].map(b=>b.textContent),kN=[...nw.document.querySelectorAll('.hero .kpi b')].map(b=>b.textContent);ok(JSON.stringify(kO)===JSON.stringify(kN),'kerncijfers 1976-1977: '+kO+' / '+kN);
+  const venray=n.M.find(m=>m.s==='1976-1977'&&/Venray/.test(m.o)&&m.lu);ok(venray,'Venray 1976-1977 met opstelling gevonden');
+  if(venray){await go(nw,'#/wedstrijd/'+venray.wid);const om=o.M.find(m=>m.d===venray.d&&m.o===venray.o);ow.location.hash='#wedstrijd-'+om.id;o.route();
+    const oNames=[...ow.document.querySelectorAll('.lineup .plist li')].map(li=>norm(li.querySelector('.pn a').textContent)+(venray.cnt?'|'+norm((li.querySelector('.pm .muted')||{}).textContent||''):''));
+    const nNames=[...nw.document.querySelectorAll('table.lu tbody tr')].map(tr=>norm(tr.querySelector('td a').textContent)+(venray.cnt?'|'+norm(tr.querySelector('td.n').textContent):''));
+    ok([...nw.document.querySelectorAll('table.lu td.n')].some(td=>/\d+'/.test(td.textContent)),'opstelling Venray toont minuten');
+    ok(JSON.stringify(oNames)===JSON.stringify(nNames),'opstelling Venray gelijk ('+nNames.length+' spelers)');console.log('   Venray',venray.d,nNames.join(', '))}
+  await go(nw,'#/wedstrijd/1976-08-07');const bar=nw.document.querySelector('.mk.mp');ok(bar&&/gemist/.test(bar.textContent)&&/strafschop (gemist|gestopt)/.test(bar.getAttribute('data-tip')),'tijdbalk Barcelona: gemiste strafschop');
+  ok(nw.document.querySelectorAll('.gal figure').length>=1,'wedstrijd Barcelona toont gekoppelde beelden');
+  ok(!/Toeschouwers[^]*Bijzonderheden[^]*toeschouwers/i.test(txt(nw,'.note')),'toeschouwers niet in bijzonderheden');
+  // 2026-2027
+  ow.location.hash='#selectie-2026';o.route();await go(nw,'#/seizoen/2026-2027/selectie');
+  const lines=d=>[...d.querySelectorAll('.sqh')].map(h=>norm(h.textContent).replace(/^Vertrokken \(\d+\)$/,'Vertrokken'));same(JSON.stringify(lines(ow.document)),JSON.stringify(lines(nw.document)),'selectie 2026-2027 per linie: '+lines(nw.document).join(', '));
+  ok(nw.document.querySelectorAll('.sq-nr').length>0,'rugnummers op selectiekaarten');
+  await go(nw,'#/seizoen/2026-2027');ok(/Tussenstand na speelronde/.test(txt(nw,'#main')),'tussenstand 2026-2027');ok(nw.document.querySelector('table.stand tr.me'),'VVV gemarkeerd in stand');
+  ok(nw.document.querySelector('.teamfoto .bron'),'teamfoto met bron op seizoenspagina');
+  // palmares
+  await go(nw,'#/palmares');ok(nw.document.querySelectorAll('.palm .hero .kpi').length===4,'palmares: 4 tellers');ok(/weg naar de beker/i.test(txt(nw,'#main'))&&/vóór 1954/.test(txt(nw,'#main')),'palmares: weg naar de beker + amateurtijd');
+  // speler met galerij
+  const withGal=Object.entries(JSON.parse(files['beelden.json']).index.persoon).find(([k,v])=>v.length>1);
+  if(withGal){await go(nw,'#/speler/'+withGal[0]);ok(nw.document.querySelector('.portrait img')&&nw.document.querySelectorAll('.gal figure').length===withGal[1].length-1,'speler '+withGal[0]+': portret + galerij ('+(withGal[1].length-1)+')')}
+  await go(nw,'#/speler/huub-vercoulen');ok(nw.document.querySelector('.portrait .bron'),'portret met bron');
+  // tegenstander met logo
+  await go(nw,'#/club/RKC%20Waalwijk');ok(nw.document.querySelector('h1 img.badge'),'RKC Waalwijk met logo');
+  await go(nw,'#/club/Jong%20PSV');const jp=nw.document.querySelector('h1 img.badge');ok(jp&&/psv/i.test(jp.src),'Jong PSV krijgt PSV-logo');
+  // geen links naar de oude historiesite
+  for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
+  // oefenduelen in grijs
+  await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
+  ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));
+  console.log(`\n${checks-fails}/${checks} controles geslaagd`);process.exit(fails?1:0);
+})().catch(e=>{console.error(e);process.exit(1)});

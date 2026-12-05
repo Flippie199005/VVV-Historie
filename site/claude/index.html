@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historie VVV-Venlo</title>
+<meta name="description" content="Alle wedstrijden, seizoenen, spelers, records en beelden uit de geschiedenis van VVV-Venlo.">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="../logos/vvv-venlo.svg">
+<link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem('vvv-thema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Naar de inhoud</a>
+<header class="top">
+ <div class="wrap topbar">
+  <a class="brand" href="#/"><img src="../logos/vvv-venlo.svg" alt="" width="34" height="34"><span>Historie <b>VVV-Venlo</b></span></a>
+  <nav class="mainnav" aria-label="Hoofdmenu">
+   <a href="#/" data-nav="home">Home</a>
+   <a href="#/seizoenen" data-nav="seizoenen">Seizoenen</a>
+   <a href="#/wedstrijden" data-nav="wedstrijden">Wedstrijden</a>
+   <a href="#/personen" data-nav="personen">Spelers en clubmensen</a>
+   <a href="#/tegenstanders" data-nav="tegenstanders">Tegenstanders</a>
+   <a href="#/records" data-nav="records">Records en palmares</a>
+   <a href="#/beeldbank" data-nav="beeldbank">Beeldbank</a>
+  </nav>
+  <button class="themebtn" id="themebtn" type="button" aria-label="Kleurmodus wisselen"><span aria-hidden="true">◐</span><span class="tl" id="themelabel">Automatisch</span></button>
+ </div>
+</header>
+<main id="main" tabindex="-1"><div class="wrap loading">Gegevens laden…</div></main>
+<footer class="foot">
+ <div class="wrap">
+  <p><b>Bronnen.</b> VVV-Venlo clubarchief, gecontroleerd en aangevuld met <a href="https://www.transfermarkt.nl/vvv-venlo/startseite/verein/1426">Transfermarkt</a> en <a href="https://www.voetbal.com/teams/te2122/vvv-venlo/">voetbal.com</a>. Gegevens worden alleen opgenomen als twee onafhankelijke bronnen ze bevestigen.</p>
+  <p>Oefenduels staan bij de wedstrijden en seizoenen (in grijs), maar tellen niet mee in statistieken, records, mijlpalen en jubilea. De KNVB-beker telt wel mee; de Intertoto (1961 en 1978) telt als officieel Europees duel. Speelminuten zijn berekend uit de wisseltijden (90 of 120 minuten, zonder blessuretijd); een * betekent dat niet van elk duel de minuten bekend zijn. Ontbreekt een gegeven, dan is het onbekend.</p>
+  <p class="muted" id="gen"></p>
+ </div>
+</footer>
+<nav class="tabbar" aria-label="Snelmenu">
+ <a href="#/" data-nav="home"><span aria-hidden="true">⌂</span>Home</a>
+ <a href="#/seizoenen" data-nav="seizoenen"><span aria-hidden="true">▦</span>Seizoenen</a>
+ <a href="#/wedstrijden" data-nav="wedstrijden"><span aria-hidden="true">⚽</span>Duels</a>
+ <a href="#/personen" data-nav="personen"><span aria-hidden="true">☺</span>Personen</a>
+ <button type="button" id="morebtn" aria-expanded="false" aria-controls="moremenu"><span aria-hidden="true">☰</span>Meer</button>
+</nav>
+<div class="moremenu" id="moremenu" hidden>
+ <a href="#/tegenstanders" data-nav="tegenstanders">Tegenstanders</a>
+ <a href="#/records" data-nav="records">Records</a>
+ <a href="#/palmares" data-nav="palmares">Palmares</a>
+ <a href="#/beeldbank" data-nav="beeldbank">Beeldbank</a>
+</div>
+<dialog id="viewer" aria-label="Beeld"><button type="button" class="close" id="viewerclose" aria-label="Sluiten">✕</button><div id="viewerbody"></div></dialog>
+<script src="assets/logic.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
