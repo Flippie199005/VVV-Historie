@@ -397,6 +397,9 @@ if os.path.exists('sportclub_venlo54.json'):
                 'stadion': _w['stadion'], 'bronnen': _SV['bronnen']}
         for _k in ('ht', 'rf', 'rd'):
             if _w.get(_k): _rec[_k] = _w[_k]
+        if _w.get('t'): _rec['t'] = _w['t']
+        if _w.get('lu_bron'): _rec['src']['lu'] = _w['lu_bron']
+        if _w.get('extra_bron'): _rec['bronnen'] = _rec['bronnen'] + [_w['extra_bron']]
         M.append(_rec)
     print("Sportclub Venlo '54:", len(_SV['wedstrijden']), 'wedstrijden')
 M.sort(key=lambda m: (m['d'], m['n']))

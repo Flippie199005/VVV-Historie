@@ -188,7 +188,14 @@ def main():
         if w: x['w'] = w
         tl.append(x)
     i0, m0 = offB[0]
-    ev(m0['d'], 'begin', f"Eerste wedstrijd in het betaald voetbal (in het overzicht): {wedstrijd_naam(m0)} {stand(m0)}", wids[i0])
+    # eerste profwedstrijd (ook als het een oefenduel was): 14-08-1954 Alkmaar '54 - Sportclub Venlo '54
+    prof = next(((i, m) for i, m in enumerate(M) if m['d'] >= GRENS_BETAALD and m['c'] != 'X'), None)
+    if prof and prof[1]['c'] not in OFFICIEEL:
+        ip, mp_ = prof
+        x = {'d': mp_['d'], 'soort': 'begin', 'w': wids[ip],
+             'tekst': f"Eerste profwedstrijd in Nederland: {wedstrijd_naam(mp_)} {stand(mp_)} (oefenduel onder de NBVB" + (f", aanvang {mp_['t']}" if mp_.get('t') else '') + ')'}
+        tl.append(x)
+    ev(m0['d'], 'begin', f"Eerste officiële duel in het betaald voetbal: {wedstrijd_naam(m0)} {stand(m0)}", wids[i0])
     # Clubnamen uit data.json/clubnamen (onderzocht), NIET uit het veld k (schrijfwijze per wedstrijd).
     for c in d.get('clubnamen', []):
         if c['van'] < m0['d'][:len(c['van'])] and c['van'][:4] < '1954':
