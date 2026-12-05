@@ -2852,7 +2852,7 @@
    "tp": "A",
    "c": "B",
    "h": 1,
-   "o": "Heerlen (oud)",
+   "o": "Heerlen Sport",
    "d": "1938-04-10",
    "gf": 2,
    "ga": 0,
@@ -2860,9 +2860,50 @@
     {
      "naam": "Voetbalarchieven.nl – KNVB-beker 1937-1938",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1937-1938/"
+    },
+    {
+     "naam": "Krantenverslag \"Om den K.N.V.B. beker – V.V.V.–Heerlen Sport 2–0\" (Venlose krant, titel en datum nog onbekend)",
+     "bestanden": [
+      "1796512464245_image.png",
+      "1796512468065_image.png"
+     ],
+     "aangeleverd_door": "Dave"
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "rd": "2e ronde",
+   "plaats": "Venlo",
+   "ht": "1-0",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Jans",
+     "notitie": "na ongeveer een half uur, uit een voorzet van Bouten"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Holthuysen",
+     "notitie": "vijf minuten voor het einde, op ietwat gelukkige wijze"
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "Jans",
+     "Bouten",
+     "Heger (ging linksbuiten spelen)",
+     "Holthuysen",
+     "keeper Niessen"
+    ]
+   },
+   "note": "Gespeeld aan De Kraal. Matige publieke belangstelling, harde schuine wind. Jans scoorde na ongeveer een half uur uit een voorzet van Bouten; Holthuysen maakte vijf minuten voor tijd 2-0. Een doelpunt van Bouten (voorzet Heger) werd afgekeurd wegens buitenspel van Heger, op aanwijzing van de Heerlense grensrechter. De krant noemt het een van de slechtste wedstrijden van het seizoen aan De Kraal en is zeer kritisch over de scheidsrechter. VVV plaatste zich voor de derde ronde."
   },
   {
    "seizoen": "1937-1938",
