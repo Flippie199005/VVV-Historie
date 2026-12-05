@@ -2873,7 +2873,7 @@
     }
    ],
    "status": "bevestigd",
-   "rd": "2e ronde",
+   "rd": "1e ronde",
    "plaats": "Venlo",
    "ht": "1-0",
    "ev": [
@@ -2907,7 +2907,7 @@
      "keeper Niessen"
     ]
    },
-   "note": "Gespeeld aan De Kraal. Matige publieke belangstelling, harde schuine wind. Jans scoorde na ongeveer een half uur uit een voorzet van Bouten; Holthuysen maakte vijf minuten voor tijd 2-0. Een doelpunt van Bouten (voorzet Heger) werd afgekeurd wegens buitenspel van Heger, op aanwijzing van de Heerlense grensrechter. De krant noemt het een van de slechtste wedstrijden van het seizoen aan De Kraal en is zeer kritisch over de scheidsrechter. VVV plaatste zich voor de derde ronde."
+   "note": "Gespeeld aan De Kraal. Matige publieke belangstelling, harde schuine wind. Jans scoorde na ongeveer een half uur uit een voorzet van Bouten; Holthuysen maakte vijf minuten voor tijd 2-0. Een doelpunt van Bouten (voorzet Heger) werd afgekeurd wegens buitenspel van Heger, op aanwijzing van de Heerlense grensrechter. De krant noemt het een van de slechtste wedstrijden van het seizoen aan De Kraal en is zeer kritisch over de scheidsrechter. De krant schrijft dat VVV zich \"voor de derde ronde\" plaatste; volgens voetbalarchieven.nl (vijf duels, ronde 5 gehaald) en de Venlosche Courant van 02-05-1938 (Maurits = derde ronde) was dit de 1e ronde."
   },
   {
    "seizoen": "1937-1938",
@@ -2936,7 +2936,7 @@
     }
    ],
    "status": "bevestigd",
-   "rd": "3e ronde",
+   "rd": "2e ronde",
    "ht": "1-2",
    "rf": "Schieveen",
    "ev": [
@@ -3015,7 +3015,7 @@
    "tp": "A",
    "c": "B",
    "h": 1,
-   "o": "Maurits",
+   "o": "Staatsmijn Maurits",
    "d": "1938-05-01",
    "gf": 6,
    "ga": 2,
@@ -3023,9 +3023,119 @@
     {
      "naam": "Voetbalarchieven.nl – KNVB-beker 1937-1938",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1937-1938/"
+    },
+    {
+     "naam": "Venlosche Courant",
+     "datum": "1938-05-02",
+     "rubriek": "Om den K.N.V.B.-beker – V.V.V.–Maurits 6–2",
+     "bestanden": [
+      "MMGAVL01_000015138_mpeg21_p007_image.jpg"
+     ],
+     "aangeleverd_door": "Dave"
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "rd": "3e ronde",
+   "ht": "3-2",
+   "rf": "Ebbekink",
+   "plaats": "Venlo",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "10",
+     "p": "Jans",
+     "notitie": "\"reeds na tien minuten\", hard schot"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "20",
+     "p": "Jan Heger",
+     "notitie": "schitterend schot; minuut niet genoemd, geschat"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "m": "25",
+     "p": "rechtsbinnen Maurits",
+     "notitie": "Niessen had zijn doel verlaten; minuut geschat"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "m": "30",
+     "p": "Jan Heger",
+     "notitie": "\"reeds vijf minuten daarna\", fraai schot"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "m": "40",
+     "p": "",
+     "notitie": "fout in de VVV-verdediging; minuut geschat, voor rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      2
+     ],
+     "m": "60",
+     "p": "Hofstede",
+     "notitie": "na een tweede hoekschop; minuut geschat"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      2
+     ],
+     "m": "75",
+     "p": "Jans",
+     "notitie": "\"een kwartier voor het einde\", voorzet Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      6,
+      2
+     ],
+     "m": "90",
+     "p": "Hofstede",
+     "notitie": "\"in de laatste minuut\", alleen voor de keeper"
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "Jans",
+     "Jan Heger",
+     "Hofstede (midvoor)",
+     "Bouten",
+     "Holthuysen",
+     "Simons (verdediging)",
+     "keeper Niessen"
+    ],
+    "Staatsmijn Maurits": [
+     "rechtsbinnen"
+    ]
+   },
+   "note": "Gespeeld aan De Kraal op 1 mei bij 'Kerstmis-weer' en een harde wind dwars over het veld; matige belangstelling. VVV speelde in de bekende opstelling met Hofstede als midvoor. Volgens de krant was de 6-2 geflatteerd: Maurits (in het wit) was niet veel zwakker maar schoot slecht; keeper Niessen hield VVV in de tweede helft overeind."
   },
   {
    "seizoen": "1937-1938",
