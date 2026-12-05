@@ -7,9 +7,9 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | | aantal |
 |---|---|
 | officiële duels (betaald voetbal) | 2814 |
-| zonder toeschouwers | 120 |
-| zonder scheidsrechter | 248 |
-| zonder compleet scoreverloop | 188 |
+| zonder toeschouwers | 52 |
+| zonder scheidsrechter | 95 |
+| zonder compleet scoreverloop | 40 |
 | zonder ruststand | 306 |
 | zonder kaarten-gegevens | 1317 |
 
@@ -26,6 +26,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 8 |
 | Spelers zonder positie | 70 |
+| Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 29 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -165,3 +166,37 @@ Spelers met minstens één officieel duel in het betaald voetbal. Aanvullen in p
 - Wim Verhoeven
 - Wolfgang Anderheggen
 - Yannick Leliendal
+
+## Scoreverloop voetbalarchieven.nl wijkt af van de opstelling (29)
+
+Het scoreverloop is niet overgenomen omdat de VVV-doelpuntenmakers niet kloppen met de doelpunten in de opstelling. Uitzoeken welke bron gelijk heeft (Delpher).
+
+- 1955-04-17 AGOVV Apeldoorn: voetbalarchieven 0-1 Gubbels, 1-1 Gabriel, 1-2 Schatorjé, 1-3 Nass
+- 1955-05-22 Be Quick: voetbalarchieven 0-1 Smit, 0-2, 0-3, 0-4 en 0-5 Koopal, 1-5 Rozema, 1-6 Nass, 1-7 Smit
+- 1955-09-18 Fortuna '54: voetbalarchieven 0-1 Coy Koopal, 1-1 Henk Angenent, 1-2 Coy Koopal, 1-3 Herman Teeuwen, 2-3 Wim Huis
+- 1955-10-30 NOAD: voetbalarchieven 1-0 Jan Schattorjé, 2-0 Herman Teeuwen, 3-0, 4-0 en 5-0 Jan Schattorjé
+- 1956-03-18 FC Eindhoven: voetbalarchieven 0-1 Jozef Theuws
+- 1956-04-22 NOAD: voetbalarchieven 0-1 Herman Teeuwen, 0-2 Coy Koopal, 0-3 Hans Sleven, 0-4 Hans Sleven, 0-5 Herman Teeuwen, 0-6 Gijs Nass
+- 1957-01-13 Sparta Rotterdam: voetbalarchieven 0-1 Hans Sleven, 1-1 Ad Verhoeven
+- 1957-05-19 NAC Breda: voetbalarchieven 0-1 Pierre Janse, 1-1 Lambrechts, 2-1 en 3-1 Leo Canjels
+- 1957-12-26 Tiglieja: voetbalarchieven 1-0 Dahmen, 1-1, 1-2 en 1-3 Ludwig Zorgvliet, 2-3 Huub Peters, 2-4 en 2-5 Jozef Theuws, 2-6 en 2-7 Hans Sleven, 2-8 en 2-9 Faas Wilkes, 2-10 Jan Seelen, 2-11 Gijs Nass
+- 1962-04-29 Vitesse: voetbalarchieven 1-0 Joop Ruiter, 2-0 Jan Seelen, 2-1 Victor Janssen
+- 1963-08-25 Telstar: voetbalarchieven 1-0 Jan Allart, 1-1 (pen) Jan van den Heuvel
+- 1964-01-05 Enschedese Boys: voetbalarchieven 0-1 Henk Leusink, 0-2 Bennie van Stuivenberg, 0-3 en 0-4 Henk Leusink, 1-4 Arie de Oude
+- 1964-02-16 Sittardia: voetbalarchieven 0-1 en 0-2 Arie de Oude, 1-2 Frans Guns
+- 1964-05-03 SC Veendam: voetbalarchieven 1-0, 2-0 en 3-0 Arie de Oude, 4-0 en 5-0 Bennie Slaats, 5-1 Hemmo Kerkhof
+- 1964-11-08 SC Veendam: voetbalarchieven 1-0 Gerrit Uittenbosch, 2-0 Henk Nienhuis, 3-0 Johan Beuvink, 3-1 Dick Schenkel, 4-1 Henk Nienhuis, 5-1 Bé Kuiper, 5-2 (pen) Frans de Bruin
+- 1968-03-03 Heracles Almelo: voetbalarchieven 1-0 Frans Derix, 2-0 Loek Huibers, 3-0 Sef Horsels, 4-0 Don Burhenne, 5-0 Loek Huibers, 6-0 Sef Horsels, 6-1 Herman Morsink, 7-1 Don Burhenne
+- 1969-05-27 AGOVV Apeldoorn: voetbalarchieven 1-0 Jan Evers, 1-1 Piet Kooiman (pen), 2-1 en 3-1 Herman Tiesselink, 3-2 Wim Weijs, 4-2 Sjaak Wentink
+- 1969-10-05 FC Wageningen: voetbalarchieven 1-0 en 2-0 Cas Janssens, 2-1 Peter Thonen, 3-1 Ton van de Weerd, 4-1 Hans Posthumus, 5-1 Cas Janssens
+- 1970-03-15 Baronie: voetbalarchieven 0-1 (e.d.), 1-1 Cees Heijboer, 2-1 Henk van Ierssel (pen)
+- 1970-08-23 RBC Roosendaal: voetbalarchieven 0-1 Jac Weeres, 1-1 Pierre van Hal (pen), 2-1 Fred Gillissen, 2-2 Don Burhenne, 3-2 Bennie Redèl
+- 1973-03-18 PEC Zwolle: voetbalarchieven 1-0 Gerrit Kramer, 1-1 Ben Schubert (pen), 2-1 Joop Hendricks,
+- 1974-02-10 FC Dordrecht: voetbalarchieven 1-0 en 2-0 Dick Dubbeld, 2-1 Lorenz Hilkes, 3-1 Ger Naaktgeboren, 3-2 Mikan Jovanovic, 3-3 Joop de Klerk
+- 1974-03-03 PEC Zwolle: voetbalarchieven 0-1 Lorenz Hilkes (pen), 1-1 Herman Heskamp, 1-2 Lorenz Hilkes, 2-2 Herman Heskamp, 2-3 Gerrit van Tilburg, 3-3 Klaas Drost
+- 1974-08-21 FC Volendam: voetbalarchieven 0-1 Piet Pala, 0-2 Huub Vercoulen, 1-2 Hein Kwakman, 2-2 Jack Jonk, 3-2 Jan Karsten
+- 1975-04-06 FC Dordrecht: voetbalarchieven 1-0 en 2-0 Joop de Klerk, 3-0 Mikan Jovanovic, 4-0 Albert van der Weide, 5-0 (e.d.)
+- 1976-01-04 SVV: voetbalarchieven 1-0 Rinus Steenbergen, 1-1 Huub Schuurs
+- 1977-12-17 Go Ahead Eagles: voetbalarchieven 1-0 Cees van Kooten, 1-1 Huib Janssen, 2-1 Jan Groeneweg
+- 1978-03-04 PSV: voetbalarchieven 1-0 Gerrie Deijkers, 1-1 (e.d)
+- 1980-03-30 SC Veendam: voetbalarchieven 1-0 Jan Korte, 1-1 Henk Janssen, 2-1 Jurrie Koolhof, 2-2 Henk Janssen

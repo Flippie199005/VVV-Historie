@@ -1,0 +1,3895 @@
+{
+"_uitleg": "Wedstrijdrijen van VVV uit de competitie- en bekerpagina's van voetbalarchieven.nl (1954-55 t/m 2025-26), alleen voor duels waar in data.json toeschouwers, scheidsrechter of scoreverloop ontbraken (opgehaald 06-12-2026). Vorm: [pagina, datum dd/mm/jjjj, thuis, uit, uitslag, (scheidsrechter), (toeschouwers), scoreverloop]; 7 velden = zonder scheidsrechter, 6 = beker (laatste veld opmerking/verloop). Gebruikt door build_data.py: toeschouwers en scheidsrechter vullen ontbrekende velden (besluit Dave 06-12-2026: één bron volstaat hier); het scoreverloop alleen als de VVV-doelpuntenmakers kloppen met de opstelling.",
+"bron": "https://www.voetbalarchieven.nl/competitie/",
+"rijen": [
+[
+"1e-klasse-d-1954-1955",
+"28/11/1954",
+"Ajax",
+"VVV",
+"2-3",
+"20.000",
+"0-1 Van den Hurk (pen), 1-1 Van der Wel, 2-1 Burgers, 2-2 Nass, 2-3 Schatorjé"
+],
+[
+"1e-klasse-d-1954-1955",
+"05/12/1954",
+"VVV",
+"BVV",
+"4-0",
+"4.700",
+"1-0 en 2-0 Nass, 3-0 Koopal, 4-0 Akkermans"
+],
+[
+"1e-klasse-d-1954-1955",
+"12/12/1954",
+"Xerxes",
+"VVV",
+"2-2",
+"1.500",
+"0-1 Akkermans, 0-2 Van den Hurk (pen), 1-2 Verhoeven, 2-2 Van Bommel"
+],
+[
+"1e-klasse-d-1954-1955",
+"19/12/1954",
+"VVV",
+"AGOVV",
+"4-0",
+"6.500",
+"1-0 Koopal, 2-0 Akkermans, 3-0 en 4-0 Koopal"
+],
+[
+"1e-klasse-d-1954-1955",
+"02/01/1955",
+"VVV",
+"RBC",
+"3-0",
+"5.500",
+"1-0 Koopal, 2-0 Sijbers, 3-0 Klaassens"
+],
+[
+"1e-klasse-d-1954-1955",
+"09/01/1955",
+"VVV",
+"HVC",
+"0-0",
+"8.200",
+""
+],
+[
+"1e-klasse-d-1954-1955",
+"30/01/1955",
+"VSV",
+"VVV",
+"0-2",
+"7.000",
+"0-1 en 0-2 Schencke"
+],
+[
+"1e-klasse-d-1954-1955",
+"06/02/1955",
+"VVV",
+"De Graafschap",
+"3-2",
+"5.800",
+"1-0 Koopal, 2-0 Akkermans, 2-1 Faber, 2-2 Epi Jansen, 3-2 Teeuwen"
+],
+[
+"1e-klasse-d-1954-1955",
+"06/03/1955",
+"VVV",
+"Ajax",
+"0-0",
+"9.000",
+""
+],
+[
+"1e-klasse-d-1954-1955",
+"13/03/1955",
+"DFC",
+"VVV",
+"0-0",
+"3.500",
+""
+],
+[
+"1e-klasse-d-1954-1955",
+"27/03/1955",
+"VVV",
+"Xerxes",
+"2-0",
+"4.000",
+"1-0 Koopal, 2-0 Valk (e.d.)"
+],
+[
+"1e-klasse-d-1954-1955",
+"09/04/1955",
+"De Volewijckers",
+"VVV",
+"0-1",
+"6.000",
+"0-1 Schencke"
+],
+[
+"1e-klasse-d-1954-1955",
+"11/04/1955",
+"VVV",
+"De Volewijckers",
+"2-0",
+"6.200",
+"1-0 en 2-0 Sijbers"
+],
+[
+"1e-klasse-d-1954-1955",
+"17/04/1955",
+"AGOVV",
+"VVV",
+"1-3",
+"8.000",
+"0-1 Gubbels, 1-1 Gabriel, 1-2 Schatorjé, 1-3 Nass"
+],
+[
+"1e-klasse-d-1954-1955",
+"24/04/1955",
+"VVV",
+"DFC",
+"1-2",
+"4.800",
+"0-1 Van Es, 0-2 Versteeg, 1-2 Sijbers"
+],
+[
+"1e-klasse-d-1954-1955",
+"08/05/1955",
+"RBC",
+"VVV",
+"1-3",
+"6.500",
+"1-0 Bruijninckx, 1-1 Koopal, 1-2 en 1-3 Sijbers"
+],
+[
+"1e-klasse-d-1954-1955",
+"15/05/1955",
+"HVC",
+"VVV",
+"1-1",
+"6.000",
+"0-1 Koopal, 1-1 Van der Horst"
+],
+[
+"1e-klasse-d-1954-1955",
+"21/05/1955",
+"VVV",
+"Be Quick (Gr.)",
+"2-0",
+"4.000",
+"1-0 Klaassens, 2-0 Schencke"
+],
+[
+"1e-klasse-d-1954-1955",
+"22/05/1955",
+"Be Quick (Gr.)",
+"VVV",
+"1-7",
+"4.000",
+"0-1 Smit, 0-2, 0-3, 0-4 en 0-5 Koopal, 1-5 Rozema, 1-6 Nass, 1-7 Smit"
+],
+[
+"1e-klasse-d-1954-1955",
+"28/05/1955",
+"VVV",
+"SC Enschede",
+"1-1",
+"5.000",
+"0-1 G. Moddejonge, 1-1 Sijbers"
+],
+[
+"1e-klasse-d-1954-1955",
+"30/05/1955",
+"SC Enschede",
+"VVV",
+"2-2",
+"6.500",
+"0-1 Lamberts, 0-2 Koopal, 1-2 G. Moddejonge, 2-2 Voges"
+],
+[
+"1e-klasse-d-1954-1955",
+"05/06/1955",
+"VVV",
+"VSV",
+"2-0",
+"5.000",
+"1-0 Koopal, 2-0 Klaassens"
+],
+[
+"1e-klasse-d-1954-1955",
+"08/06/1955",
+"BVV",
+"VVV",
+"2-1",
+"",
+"1-0 Kerssens, 1-1 Klaassens, 2-1 Klerks"
+],
+[
+"1e-klasse-d-1954-1955",
+"12/06/1955",
+"De Graafschap",
+"VVV",
+"1-0",
+"12.000",
+"1-0 Epi Jansen"
+],
+[
+"1e-klasse-d-1954-1955",
+"22/06/1955",
+"Eindhoven",
+"VVV",
+"3-1",
+"25.000",
+"1-0 Van Kemenade, 1-1 Klaassens, 2-1 Vlemmix, 3-1 Snoek"
+],
+[
+"1e-klasse-d-1954-1955",
+"26/06/1955",
+"VVV",
+"Eindhoven",
+"4-0",
+"1.000",
+"1-0 Nass, 2-0 Akkermans, 3-0 Koopal, 4-1 Akkermans"
+],
+[
+"hoofdklasse-a-1955-1956",
+"28/08/1955",
+"VVV",
+"DOS",
+"3-2",
+"Ausum",
+"6.000",
+"1-0 Coy Koopal, 2-0 Jan Schattorjé, 2-1 Cor Luiten, 3-1 Coy Koopal, 3-2 Dirk Lammers (pen) 3-2"
+],
+[
+"hoofdklasse-a-1955-1956",
+"04/09/1955",
+"Limburgia",
+"VVV",
+"2-1",
+"v. Gelder",
+"4.000",
+"0-1 Jan Schatorjé, 1-1 Loek Feijen, 2-1 Hendrik Moonen"
+],
+[
+"hoofdklasse-a-1955-1956",
+"11/09/1955",
+"VVV",
+"Roda Sport",
+"3-1",
+"van Leeuwen",
+"5.000",
+"0-1 Frans Rutten, 1-1 en 2-1 Herman Teeuwen, 3-1 Jan Schattorjé"
+],
+[
+"hoofdklasse-a-1955-1956",
+"18/09/1955",
+"Fortuna '54",
+"VVV",
+"2-3",
+"Horn",
+"18.000",
+"0-1 Coy Koopal, 1-1 Henk Angenent, 1-2 Coy Koopal, 1-3 Herman Teeuwen, 2-3 Wim Huis"
+],
+[
+"hoofdklasse-a-1955-1956",
+"25/09/1955",
+"VVV",
+"Eindhoven",
+"1-0",
+"J. Bronkhorst",
+"1.200",
+"1-0 Jan Schattorjé"
+],
+[
+"hoofdklasse-a-1955-1956",
+"02/10/1955",
+"Excelsior",
+"VVV",
+"2-1",
+"van Doorn",
+"7.000",
+"0-1 Herman Teeuwen, 1-1 Lo Dörr, 2-1 Nol Braams"
+],
+[
+"hoofdklasse-a-1955-1956",
+"09/10/1955",
+"VVV",
+"ADO",
+"0-1",
+"Schipper",
+"7.500",
+"0-1 Lex Rijnvis"
+],
+[
+"hoofdklasse-a-1955-1956",
+"23/10/1955",
+"Ajax",
+"VVV",
+"1-3",
+"v. d. Meer",
+"14.000",
+"1-0 Loek den Edel, 1-1 en 1-2 Coy Koopal, 1-3 Herman Teeuwen"
+],
+[
+"hoofdklasse-a-1955-1956",
+"30/10/1955",
+"VVV",
+"NOAD",
+"5-0",
+"Florin",
+"6.000",
+"1-0 Jan Schattorjé, 2-0 Herman Teeuwen, 3-0, 4-0 en 5-0 Jan Schattorjé"
+],
+[
+"hoofdklasse-a-1955-1956",
+"13/11/1955",
+"HVC",
+"VVV",
+"0-2",
+"Tuinenburg",
+"8.000",
+"0-1 Coy Koopal, 0-2 Jozef Theuws"
+],
+[
+"hoofdklasse-a-1955-1956",
+"20/11/1955",
+"VVV",
+"Rigtersbleek",
+"4-2",
+"Formanoy",
+"3.500",
+"1-0 Herman Teeuwen, 1-1 Wim Bleijenberg, 2-1 Herman Teeuwen, 2-2 Gerrit Trooster, 3-2 Herman Teeuwen, 4-2 Coy Koopal"
+],
+[
+"hoofdklasse-a-1955-1956",
+"27/11/1955",
+"EBOH",
+"VVV",
+"3-0",
+"Martens",
+"1.500",
+"1-0 Jan Confurius, 2-0 Luijten, 3-0 Luijten"
+],
+[
+"hoofdklasse-a-1955-1956",
+"04/12/1955",
+"VVV",
+"Vitesse",
+"5-1",
+"Horn",
+"5.000",
+"1-0 Herman Teeuwen, 2-0 Jan Klaassens, 3-0 Jan Schattorjé, 4-0 Coy Koopal, 4-1 Henk van Zon, 5-1 Coy Koopal"
+],
+[
+"hoofdklasse-a-1955-1956",
+"11/12/1955",
+"Sparta",
+"VVV",
+"0-0",
+"v. d. Meer",
+"22.000",
+""
+],
+[
+"hoofdklasse-a-1955-1956",
+"18/12/1955",
+"VVV",
+"NAC",
+"0-0",
+"Ausum",
+"9.000",
+""
+],
+[
+"hoofdklasse-a-1955-1956",
+"26/12/1955",
+"VVV",
+"Stormvogels",
+"0-1",
+"v. Leeuwen",
+"5.500",
+"0-1 Toon de Boer"
+],
+[
+"hoofdklasse-a-1955-1956",
+"15/01/1956",
+"DOS",
+"VVV",
+"1-0",
+"Schipper",
+"8.000",
+"1-0 Henk Temming (pen)"
+],
+[
+"hoofdklasse-a-1955-1956",
+"22/01/1956",
+"VVV",
+"Limburgia",
+"1-0",
+"v. d. Meer",
+"5.500",
+"1-0 Gijs Nass"
+],
+[
+"hoofdklasse-a-1955-1956",
+"29/01/1956",
+"Roda Sport",
+"VVV",
+"2-1",
+"van Gelder",
+"4.000",
+"1-0 Toon Ederveen, 1-1 Coy Koopal (pen), 2-1 Herman Weber (pen)"
+],
+[
+"hoofdklasse-a-1955-1956",
+"05/02/1956",
+"VVV",
+"Fortuna ’54",
+"2-2",
+"Horn",
+"3.500",
+"0-1 Jo Dingena, 1-1 Jan Klaassens, 1-2 Bram Appel, 2-2 Jan Schattorjé"
+],
+[
+"hoofdklasse-a-1955-1956",
+"18/03/1956",
+"Eindhoven",
+"VVV",
+"0-1",
+"Ausum",
+"13.000",
+"0-1 Jozef Theuws"
+],
+[
+"hoofdklasse-a-1955-1956",
+"25/03/1956",
+"VVV",
+"Excelsior",
+"3-3",
+"Formanoy",
+"18.000",
+"0-1 Louis Corpeleijn, 1-1 Coy Koopal (pen), 1-2 Nol Braams, 2-2 Hay Lamberts, 2-3 Nol Braams, 3-3 Jan Klaassens"
+],
+[
+"hoofdklasse-a-1955-1956",
+"02/04/1956",
+"ADO",
+"VVV",
+"0-0",
+"Roodenburg",
+"11.000",
+""
+],
+[
+"hoofdklasse-a-1955-1956",
+"15/04/1956",
+"VVV",
+"Ajax",
+"1-0",
+"Martens",
+"10.000",
+"1-0 Coy Koopal"
+],
+[
+"hoofdklasse-a-1955-1956",
+"22/04/1956",
+"NOAD",
+"VVV",
+"0-6",
+"Formanoy",
+"8.000",
+"0-1 Herman Teeuwen, 0-2 Coy Koopal, 0-3 Hans Sleven, 0-4 Hans Sleven, 0-5 Herman Teeuwen, 0-6 Gijs Nass"
+],
+[
+"hoofdklasse-a-1955-1956",
+"25/04/1956",
+"VVV",
+"HVC",
+"2-0",
+"Jelders",
+"6.500",
+"1-0 Coy Koopal, 2-0 Jan Schattorjé"
+],
+[
+"hoofdklasse-a-1955-1956",
+"29/04/1956",
+"Rigtersbleek",
+"VVV",
+"1-2",
+"Heeneman",
+"1.600",
+"0-1 Coy Koopal, 0-2 Hans Sleven, 1-2 Wolter Kelder"
+],
+[
+"hoofdklasse-a-1955-1956",
+"06/05/1956",
+"BVC Amsterdam",
+"VVV",
+"1-0",
+"",
+"12.000",
+"1-0 Peet Geel"
+],
+[
+"hoofdklasse-a-1955-1956",
+"13/05/1956",
+"VVV",
+"EBOH",
+"2-0",
+"v. Gelder",
+"6.500",
+"1-0 Coy Koopal, 2-0 Hans Sleven"
+],
+[
+"hoofdklasse-a-1955-1956",
+"19/05/1956",
+"Vitesse",
+"VVV",
+"0-0",
+"",
+"7.500",
+""
+],
+[
+"hoofdklasse-a-1955-1956",
+"21/05/1956",
+"VVV",
+"Sparta",
+"0-1",
+"",
+"13.000",
+"0-1 Ad Verhoeven"
+],
+[
+"hoofdklasse-a-1955-1956",
+"27/05/1956",
+"NAC",
+"VVV",
+"3-1",
+"",
+"12.000",
+"1-0 Louis Overbeeke, 1-1 Hans Sleven, 2-1 en 3-1 Leo Canjels"
+],
+[
+"hoofdklasse-a-1955-1956",
+"03/06/1956",
+"Stormvogels",
+"VVV",
+"2-2",
+"",
+"9.000",
+"0-1 Herman Teeuwen, 0-2 Hans Sleven, 1-2 Gouke van der Meer, 2-2 Jan Luppens"
+],
+[
+"hoofdklasse-a-1955-1956",
+"10/06/1956",
+"VVV",
+"BVC Amsterdam",
+"0-0",
+"",
+"9.000",
+""
+],
+[
+"eredivisie-1956-1957",
+"28/10/1956",
+"VVV",
+"Willem II",
+"3-1",
+"van Leeuwen",
+"9.000",
+"1-0 Herman Teeuwen, 2-0 Hay Lamberts, 3-0 Faas Wilkes, 3-1 Nico van Elderen"
+],
+[
+"eredivisie-1956-1957",
+"11/11/1956",
+"BVV",
+"VVV",
+"1-4",
+"Schipper",
+"4.500",
+"0-1 Herman Teeuwen, 1-1 Max van Beurden, 1-2 en 1-3 Leo Snijders, 1-4 Herman Teeuwen"
+],
+[
+"eredivisie-1956-1957",
+"25/11/1956",
+"PSV",
+"VVV",
+"0-1",
+"Horn",
+"8.000",
+"0-1 Willy Heger"
+],
+[
+"eredivisie-1956-1957",
+"02/12/1956",
+"VVV",
+"Fortuna ’54",
+"2-3",
+"Roomer",
+"11.000",
+"0-1 Wim Huis, 1-1 en 2-1 Herman Teeuwen, 2-2 Bram Appel, 2-3 André Ravestijn"
+],
+[
+"eredivisie-1956-1957",
+"09/12/1956",
+"BVC Amsterdam",
+"VVV",
+"4-1",
+"v. Leeuwen",
+"15.000",
+"0-1 Faas Wilkes, 1-1 en 2-1 Jos Vonhoff, 3-1 Aad Baselaar, 4-1 Han Tolmeijer"
+],
+[
+"eredivisie-1956-1957",
+"30/12/1956",
+"NOAD",
+"VVV",
+"1-2",
+"Ausum",
+"7.000",
+"1-0 Jan Meijer, 1-1 Leo Snijders, 1-2 Gijs Nass"
+],
+[
+"eredivisie-1956-1957",
+"06/01/1957",
+"VVV",
+"NAC",
+"1-0",
+"la Croix",
+"7.000",
+"1-0 Jozef Theuws"
+],
+[
+"eredivisie-1956-1957",
+"13/01/1957",
+"Sparta",
+"VVV",
+"1-1",
+"Aalbrecht",
+"17.000",
+"0-1 Hans Sleven, 1-1 Ad Verhoeven"
+],
+[
+"eredivisie-1956-1957",
+"20/01/1957",
+"GVAV",
+"VVV",
+"0-1",
+"Martens",
+"13.000",
+"0-1 Faas Wilkes"
+],
+[
+"eredivisie-1956-1957",
+"27/01/1957",
+"VVV",
+"Eindhoven",
+"2-1",
+"Schipper",
+"6.000",
+"0-1 Wim Verhoeven, 1-1 Gijs Nass, 2-1 Herman Teeuwen"
+],
+[
+"eredivisie-1956-1957",
+"10/02/1957",
+"VVV",
+"Rapid JC",
+"2-1",
+"Horn",
+"10.000",
+"1-0 en 2-0 Hans Sleven, 2-1 Johan Adang"
+],
+[
+"eredivisie-1956-1957",
+"17/02/1957",
+"Elinkwijk",
+"VVV",
+"2-2",
+"van Gelder",
+"7.000",
+"0-1 Hay Lamberts, 1-1 Evert-Jan Vonk, 1-2 Herman Teeuwen, 2-2 Bertus van Beek"
+],
+[
+"eredivisie-1956-1957",
+"24/02/1957",
+"VVV",
+"Feijenoord",
+"2-2",
+"la Croix",
+"14.000",
+"1-0 Hay Lamberts, 1-1 Cor van der Gijp, 1-2 Coen Moulijn, 2-2 Hay Lamberts"
+],
+[
+"eredivisie-1956-1957",
+"10/03/1957",
+"Willem II",
+"VVV",
+"6-3",
+"Horn",
+"10.000",
+"0-1 Faas Wilkes, 1-1 Jan Brooijmans, 2-1 Coy Koopal, 2-2 Jozef Theuws, 3-2 (pen) en 4-2 Gerrit de Wit, 5-2 Piet de Jong, 5-3 Herman Teeuwen, 6-3 Jan Brooijmans"
+],
+[
+"eredivisie-1956-1957",
+"17/03/1957",
+"VVV",
+"BVV",
+"3-1",
+"Schipper",
+"2.500",
+"1-0 Hay Lamberts, 2-0 Herman Teeuwen, 3-0 Hans Sleven, 3-1 Wim Heijmans"
+],
+[
+"eredivisie-1956-1957",
+"31/03/1957",
+"VVV",
+"PSV",
+"1-5",
+"Ausum",
+"11.000",
+"0-1, 0-2 en 0-3 Coen Dillen, 1-3 Hans Sleven, 1-4 Piet Fransen, 1-5 Theo Buenen"
+],
+[
+"eredivisie-1956-1957",
+"07/04/1957",
+"Fortuna ’54",
+"VVV",
+"3-1",
+"J. Bronkhorst",
+"20.000",
+"1-0 Bart Carlier, 2-0 Bram Appel, 3-0 Henk Angenent, 3-1 Faas Wilkes"
+],
+[
+"eredivisie-1956-1957",
+"14/04/1957",
+"VVV",
+"BVC Amsterdam",
+"3-2",
+"Martens",
+"6.000",
+"1-0 Hay Lamberts, 1-1 Han Tolmeijer (pen), 1-2 Loek Feijen, 2-2 Hay Lamberts, 3-2 Herman Teeuwen"
+],
+[
+"eredivisie-1956-1957",
+"15/05/1957",
+"VVV",
+"NOAD",
+"2-1",
+"Hugens",
+"1.500",
+"0-1 Jan Meijer, 1-1 Jan Klaassens, 2-1 Faas Wilkes"
+],
+[
+"eredivisie-1956-1957",
+"19/05/1957",
+"NAC",
+"VVV",
+"3-1",
+"v, Gelder",
+"8.000",
+"0-1 Pierre Janse, 1-1 Lambrechts, 2-1 en 3-1 Leo Canjels"
+],
+[
+"eredivisie-1956-1957",
+"02/06/1957",
+"VVV",
+"Sparta",
+"2-1",
+"la Croix",
+"2.000",
+"1-0 Leo Snijders, 1-1 Tonnie van Ede, 2-1 Frans de Bruin"
+],
+[
+"knvb-beker-1956-1957",
+"19/08/1956",
+"VVV",
+"SC Irene (V)",
+"1-0",
+"1-0 Leo Snijders"
+],
+[
+"knvb-beker-1956-1957",
+"16/09/1956",
+"VVV",
+"TOP (III)",
+"3-1",
+"1-0 Herman Teeuwen, 1-1 (e.d.), 2-1 Jozef Theuws, 3-1 Hans Sleven"
+],
+[
+"knvb-beker-1956-1957",
+"01/01/1957",
+"Oldenzaal (III)",
+"VVV",
+"0-4",
+"0-1 Frans de Bruin, 0-2 Faas Wilkes, 0-3 en 0-4 Jozef Theuws (sr: Van Leeuwen / ts: 6.000)"
+],
+[
+"knvb-beker-1956-1957",
+"03/03/1957",
+"VVV",
+"ZFC (III)",
+"6-1",
+"1-0 (pen) en 2-0 Faas Wilkes, 2-1 Lou de Graaf, 3-1 en 4-1 Hans Sleven, 5-1 Faas Wilkes, 6-1 Hans Sleven (sr: Roodenburg / ts: 1.000)"
+],
+[
+"knvb-beker-1956-1957",
+"08/05/1957",
+"VVV",
+"Feijenoord",
+"1-6",
+"0-1 Cor van der Gijp, 1-1 Hay Lamberts, 1-2, 1-3, 1-4 en 1-5 Toon Meerman, 1-6 Cor van der Gijp (gespeeld in Rotterdam) (ts: 11.000)"
+],
+[
+"eredivisie-1957-1958",
+"25/08/1957",
+"VVV",
+"Blauw-Wit",
+"2-0",
+"Roomer",
+"9.000",
+"1-0 Faas Wilkes, 2-0 Hans Sleven"
+],
+[
+"eredivisie-1957-1958",
+"15/09/1957",
+"SC Enschede",
+"VVV",
+"3-0",
+"J. Bronkhorst",
+"8.000",
+"1-0 Abe Lenstra, 2-0 en 3-0 Sepp Seemann"
+],
+[
+"eredivisie-1957-1958",
+"22/09/1957",
+"VVV",
+"PSV",
+"4-1",
+"Ausum",
+"9.000",
+"1-0 en 2-0 Willy Erkens, 3-0 Faas Wilkes, 4-0 Jan Seelen, 4-1 Piet Fransen"
+],
+[
+"eredivisie-1957-1958",
+"06/10/1957",
+"VVV",
+"Elinkwijk",
+"3-2",
+"Roomer",
+"8.500",
+"0-1 Michel Kruin, 1-1 en 2-1 Sveinung Aarnseth, 2-2 Bertus van Beek, 3-2 Sveinung Aarnseth"
+],
+[
+"eredivisie-1957-1958",
+"13/10/1957",
+"Rapid JC",
+"VVV",
+"2-1",
+"De Boer",
+"13.000",
+"1-0 Noud van Melis, 1-1 Willy Erkens, 2-1 Giel Haenen"
+],
+[
+"eredivisie-1957-1958",
+"20/10/1957",
+"NOAD",
+"VVV",
+"2-1",
+"Tuinenburg",
+"4.500",
+"0-1 Jan Seelen, 1-1 Frits Louer, 2-1 Jan Meijer"
+],
+[
+"eredivisie-1957-1958",
+"27/10/1957",
+"VVV",
+"Feijenoord",
+"4-0",
+"Veldhuizen",
+"12.500",
+"1-0 Jan Seelen, 2-0 (pen), 3-0 en 4-0 Faas Wilkes"
+],
+[
+"eredivisie-1957-1958",
+"03/11/1957",
+"Fortuna '54",
+"VVV",
+"2-2",
+"J. Bronkhorst",
+"16.000",
+"1-0 Jean Munsters, 1-1 Karl-Heinz Spikofski, 1-2 Jan Seelen, 2-2 Bob Jongen"
+],
+[
+"eredivisie-1957-1958",
+"24/11/1957",
+"BVV",
+"VVV",
+"3-3",
+"Horn",
+"10.150",
+"1-0 Jos Berkelmans, 2-0 Max van Beurden, 2-1 Herman Teeuwen, 2-2 Leo Snijders, 3-2 Mari van Bergen, 3-3 Herman Teeuwen"
+],
+[
+"eredivisie-1957-1958",
+"01/12/1957",
+"VVV",
+"NAC",
+"3-3",
+"Ausum",
+"7.000",
+"0-1 Louis Overbeeke, 0-2 Leo Canjels, 1-2 Willy Erkens, 2-2 Karl-Heinz Spikofski, 2-3 Leo Canjels, 3-3 Karl-Heinz Spikofski"
+],
+[
+"eredivisie-1957-1958",
+"08/12/1957",
+"GVAV",
+"VVV",
+"1-3",
+"Aalbrecht",
+"12.000",
+"0-1 Herman Teeuwen, 0-2 Jozef Theuws, 0-3 Willy Erkens, 1-3 Rikkert La Crois"
+],
+[
+"eredivisie-1957-1958",
+"22/12/1957",
+"Sparta",
+"VVV",
+"1-2",
+"Van Leeuwen",
+"20.000",
+"1-0 Tinus Bosselaar (pen), 1-1 en 1-2 Faas Wilkes"
+],
+[
+"eredivisie-1957-1958",
+"12/01/1958",
+"VVV",
+"ADO",
+"2-0",
+"J. Bronkhorst",
+"12.000",
+"1-0 Faas Wilkes, 2-0 Willy Erkens"
+],
+[
+"eredivisie-1957-1958",
+"19/01/1958",
+"MVV",
+"VVV",
+"0-1",
+"Van Male",
+"8.000",
+"0-1 Jozef Theuws"
+],
+[
+"eredivisie-1957-1958",
+"02/02/1958",
+"VVV",
+"SC Enschede",
+"3-1",
+"Beltman",
+"15.000",
+"1-0 Herman Teeuwen, 1-1 Sepp Seemann, 2-1 en 3-1 (pen) Faas Wilkes"
+],
+[
+"eredivisie-1957-1958",
+"09/02/1958",
+"PSV",
+"VVV",
+"3-0",
+"Martens",
+"19.000",
+"1-0 en 2-0 Trevor Ford, 3-0 Theo Buenen"
+],
+[
+"eredivisie-1957-1958",
+"16/02/1958",
+"Blauw-Wit",
+"VVV",
+"4-1",
+"Martens",
+"15.000",
+"1-0 (e.d.), 2-0 Herman Koers, 2-1 Faas Wilkes, 3-1 Herman Koers, 4-1 Aad van der Zant"
+],
+[
+"eredivisie-1957-1958",
+"16/03/1958",
+"Elinkwijk",
+"VVV",
+"2-2",
+"Roomer",
+"13.000",
+"1-0 Freddy Mees, 1-1 Hans Sleven, 1-2 Herman Teeuwen, 2-2 Reinier Kreijermaat (pen)"
+],
+[
+"eredivisie-1957-1958",
+"23/03/1958",
+"VVV",
+"Ajax",
+"1-1 **",
+"Schipper",
+"9.000",
+"1-0 Faas Wilkes, 1-1 Piet Ouderland"
+],
+[
+"eredivisie-1957-1958",
+"30/03/1958",
+"VVV",
+"Rapid JC",
+"4-1",
+"Ausum",
+"10.000",
+"0-1 Mat Loo, 1-1 Hans Sleven, 2-1 Faas Wilkes, 3-1 Herman Teeuwen, 4-1 Hans Sleven"
+],
+[
+"eredivisie-1957-1958",
+"07/04/1958",
+"VVV",
+"NOAD",
+"2-2",
+"Lacroix",
+"7.000",
+"0-1 Tini van Osch, 0-2 Jan Meijer, 1-2 Hans Sleven, 2-2 Karl-Heinz Spikofski"
+],
+[
+"eredivisie-1957-1958",
+"20/04/1958",
+"Feijenoord",
+"VVV",
+"1-3",
+"Van Leeuwen",
+"40.000",
+"1-0 Cor van der Gijp, 1-1 Herman Teeuwen, 1-2 Jan Seelen, 1-3 Karl-Heinz Spikofski"
+],
+[
+"eredivisie-1957-1958",
+"27/04/1958",
+"VVV",
+"Fortuna '54",
+"0-1",
+"Roomer",
+"7.500",
+"0-1 Bob Jongen"
+],
+[
+"eredivisie-1957-1958",
+"11/05/1958",
+"BVC Amsterdam",
+"VVV",
+"6-1",
+"Martens",
+"30.000",
+"1-0 Cees Kick, 2-0 Jos Vonhof, 3-0 Dick Schenkel, 3-1 Herman Teeuwen, 4-1 en 5-1 Jos Vonhof, 6-1 Han Tolmeijer (pen)"
+],
+[
+"eredivisie-1957-1958",
+"15/05/1958",
+"VVV",
+"BVV",
+"6-0",
+"J. Bronkhorst",
+"2.000",
+"1-0 Faas Wilkes, 2-0 (e.d.), 3-0 Jan Klaassens, 4-0 Hans Sleven, 5-0 Faas Wilkes, 6-0 Jan Klaassens"
+],
+[
+"eredivisie-1957-1958",
+"18/05/1958",
+"NAC",
+"VVV",
+"4-1",
+"Ausum",
+"4.000",
+"0-1 Jan Seelen, 1-1 Hein van Gastel, 2-1 Louis Overbeeke, 3-1 en 4-1 Leo Canjels"
+],
+[
+"eredivisie-1957-1958",
+"26/05/1958",
+"VVV",
+"GVAV",
+"2-3",
+"Florin",
+"3.000",
+"1-0 Herman Teeuwen, 1-1 Bé Kuiper, 2-1 Hans Sleven, 2-2 en 2-3 Rikkert La Crois"
+],
+[
+"eredivisie-1957-1958",
+"01/06/1958",
+"DOS",
+"VVV",
+"6-1",
+"Horn",
+"10.000",
+"1-0 en 2-0 Tonny van der Linden, 3-0 Gerrit Krommert, 3-1 Faas Wilkes, 4-1 Cor Luiten, 5-1 en 6-1 Tonny van der Linden"
+],
+[
+"knvb-beker-1957-1958",
+"26/12/1957",
+"Tiglieja (V)",
+"VVV",
+"2-11",
+"1-0 Dahmen, 1-1, 1-2 en 1-3 Ludwig Zorgvliet, 2-3 Huub Peters, 2-4 en 2-5 Jozef Theuws, 2-6 en 2-7 Hans Sleven, 2-8 en 2-9 Faas Wilkes, 2-10 Jan Seelen, 2-11 Gijs Nass"
+],
+[
+"knvb-beker-1957-1958",
+"30/04/1958",
+"Helmondia'55 (II)",
+"VVV",
+"2-0",
+"1-0 Harrie Duda, 2-0 Frans Stallen (ts: 3.000)"
+],
+[
+"eredivisie-1958-1959",
+"07/09/1958",
+"VVV",
+"Sparta",
+"3-3",
+"Veldhuizen",
+"16.000",
+"0-1 Tonny van Ede, 0-2 Tinus Bosselaar, 1-2 Hans Sleven, 2-2 Ludwig Zorgvliet, 2-3 Wim van der Gijp, 3-3 Gijs Nass"
+],
+[
+"eredivisie-1958-1959",
+"14/09/1958",
+"Fortuna'54",
+"VVV",
+"3-1",
+"Horn",
+"3.000",
+"1-0 Raymond Morand, 2-0 Bob Jongen, 3-0 André Ravestijn, 3-1 Hans Sleven"
+],
+[
+"eredivisie-1958-1959",
+"21/09/1958",
+"VVV",
+"Elinkwijk",
+"4-1",
+"J. Bronkhorst",
+"6.000",
+"1-0 en 2-0 Karl-Heinz Spikofski, 2-1 Michel Kruin, 3-1 Herman Teeuwen, 4-1 Karl-Heinz Spikofski"
+],
+[
+"eredivisie-1958-1959",
+"05/10/1958",
+"Willem II",
+"VVV",
+"0-3",
+"Van Male",
+"9.000",
+"0-1 Willy Erkens, 0-2 Hans Sleven, 0-3 Herman Teeuwen"
+],
+[
+"eredivisie-1958-1959",
+"19/10/1958",
+"PSV",
+"VVV",
+"0-1",
+"La Croix",
+"15.000",
+"0-1 Hans Sleven"
+],
+[
+"eredivisie-1958-1959",
+"26/10/1958",
+"SHS",
+"VVV",
+"1-2",
+"Van Leeuwen",
+"23.000",
+"1-0 Jan Huntink, 1-1 Hans Sleven, 1-2 Hans Sleven"
+],
+[
+"eredivisie-1958-1959",
+"30/11/1958",
+"Blauw-Wit",
+"VVV",
+"5-2",
+"Tuinenburg",
+"30.000",
+"0-1 Hans Sleven, 1-1 Arie van den Berg, 1-2 Karl-Heinz Spikofski, 2-2 Bram Haverkamp, 3-2 Arie van den Berg, 4-2 Erwin Sparendam, 5-2 Jan Dahrs"
+],
+[
+"eredivisie-1958-1959",
+"21/12/1958",
+"VVV",
+"Rapid JC",
+"1-1",
+"La Croix",
+"9.000",
+"1-0 Karl-Heinz Spikofski, 1-1 Hennie Hollink"
+],
+[
+"eredivisie-1958-1959",
+"26/12/1958",
+"NAC",
+"VVV",
+"2-2",
+"J. Bronkhorst",
+"11.000",
+"1-0 Leo Canjels, 2-0 (e.d.), 2-1 Karl-Heinz Spikofski, 2-2 Hans Sleven"
+],
+[
+"eredivisie-1958-1959",
+"28/12/1958",
+"VVV",
+"NAC",
+"2-3",
+"Martens",
+"6.500",
+"0-1 Louis Overbeeke, 0-2 Hein van Gastel, 1-2 Jan Klaassens, 1-3 Leo Canjels (pen), 2-3 Harrie Steegh"
+],
+[
+"eredivisie-1958-1959",
+"04/01/1959",
+"ADO",
+"VVV",
+"5-1",
+"Boogaerts",
+"17.000",
+"1-0 en 2-0 Mick Clavan, 2-1 Jan Schatorjé, 3-1 en 4-1 Carol Schuurman, 5-1 Mick Clavan"
+],
+[
+"eredivisie-1958-1959",
+"25/01/1959",
+"VVV",
+"DWS/A",
+"6-2",
+"Schipper",
+"5.000",
+"1-0 Jan Klaassens, 2-0 Hans Sleven, 3-0 Herman Teeuwen, 4-0 Hans Sleven (pen), 5-0 Jan Klaassens, 6-0 Hans Sleven, 6-1 Dick Schenkel, 6-2 Arie de Oude"
+],
+[
+"eredivisie-1958-1959",
+"01/02/1959",
+"Sparta",
+"VVV",
+"2-1",
+"Florin",
+"22.000",
+"0-1 Herman Teeuwen, 1-1 Joop Daniëls, 2-1 Tonny van Ede"
+],
+[
+"eredivisie-1958-1959",
+"22/02/1959",
+"VVV",
+"Fortuna'54",
+"1-1",
+"J. Bronkhorst",
+"3.500",
+"0-1 André Ravestijn (pen)), 1-1 Herman Teeuwen"
+],
+[
+"eredivisie-1958-1959",
+"01/03/1959",
+"Elinkwijk",
+"VVV",
+"1-1",
+"La Croix",
+"13.000",
+"0-1 Jan Klaassens, 1-1 Michel Kruin"
+],
+[
+"eredivisie-1958-1959",
+"08/03/1959",
+"VVV",
+"Willem II",
+"5-2",
+"Cohen",
+"7.500",
+"1-0 Hans Sleven, 2-0 Herman Teeuwen, 3-0 Jan Schatorjé, 3-1 Jan Brooijmans, 4-1 Karl-Heinz Spikofski, 4-2 Gerrit de Wit (pen), 5-2 Hans Sleven"
+],
+[
+"eredivisie-1958-1959",
+"22/03/1959",
+"VVV",
+"PSV",
+"1-2",
+"Aalbrecht",
+"6.500",
+"0-1 Coen Dillen, 1-1 Herman Teeuwen, 1-2 Coen Dillen"
+],
+[
+"eredivisie-1958-1959",
+"30/03/1959",
+"VVV",
+"SHS",
+"4-1",
+"Boogaerts",
+"3.000",
+"1-0 Karl-Heinz Spikofski, 2-0 en 3-0 Herman Teeuwen, 3-1 Jan van Geen, 4-1 Gijs Nass"
+],
+[
+"eredivisie-1958-1959",
+"05/04/1959",
+"MVV",
+"VVV",
+"6-2",
+"J. Bronkhorst",
+"6.000",
+"1-0 Gerard Bergholtz, 2-0 André Maas, 3-0 Piet Rondagh, 4-0 André Maas, 4-1 Hans Sleven, 5-1 Gerard Bergholtz, 6-1 Piet Rondagh, 6-2 Ludwig Zorgvliet"
+],
+[
+"eredivisie-1958-1959",
+"12/04/1959",
+"VVV",
+"Feijenoord",
+"4-2",
+"Martens",
+"7.500",
+"1-0 en 2-0 Herman Teeuwen, 2-1 Cor van der Gijp, 3-1 Herman Teeuwen, 3-2 Coen Moulijn, 4-2 Jan Klaassens"
+],
+[
+"eredivisie-1958-1959",
+"30/04/1959",
+"NOAD",
+"VVV",
+"2-3",
+"Van Leeuwen",
+"3.500",
+"1-0 Tini van Osch, 1-1 Herman Teeuwen, 2-1 Jan Meijer, 2-2 Jan Schatorjé, 2-3 Hans Sleven"
+],
+[
+"eredivisie-1958-1959",
+"03/05/1959",
+"VVV",
+"Blauw-Wit",
+"6-2",
+"Schipper",
+"2.000",
+"1-0 Hans Sleven, 2-0 Jan Klaassens, 3-0 Jan Schatorjé, 3-1 Bram Haverkamp, 3-2 Rob Uytermerk, 4-2 Karl-Heinz Spikofski, 5-2 Hans Sleven, 6-2 Karl-Heinz Spikofski"
+],
+[
+"eredivisie-1958-1959",
+"18/05/1959",
+"DOS",
+"VVV",
+"1-1",
+"Jelders",
+"5.000",
+"1-0 Wim Visser, 1-1 Hans Sleven"
+],
+[
+"eredivisie-1958-1959",
+"24/05/1959",
+"VVV",
+"NOAD",
+"5-4",
+"Martens",
+"2.000",
+"1-0 Hans Sleven, 2-0 Herman Teeuwen, 2-1 en 2-2 Jan Meijer, 3-2 en 4-2 Hans Sleven, 4-3 Jan Meijer, 5-3 Hans Sleven, 5-4 Frits Louer"
+],
+[
+"eredivisie-1958-1959",
+"31/05/1959",
+"Rapid JC",
+"VVV",
+"2-1",
+"Roomer",
+"2.500",
+"0-1 Herman Teeuwen, 1-1 en 2-1 Wiel Smeets"
+],
+[
+"knvb-beker-1958-1959",
+"01/01/1959",
+"Tiglieja (V)",
+"VVV",
+"2-14",
+"0-1 Karl-Heinz Spikofski, 0-2 Willy Erkens, 0-3 Hans Sleven, 0-3 Herman Teeuwen, 0-5 Hans Sleven, 0-6 Jan Schatorjé, 0-7 Karl-Heinz Spikofski, 0-8 Willy Erkens, 0-9 Jan Schatorjé, 0-10 Karl-Heinz Spikofski, 1-10 Jacques Dielen, 1-11 Karl-Heinz Spikofski, 1-12 en 1-13 Herman Teeuwen, 1-14 Jan Klaassens, 2-14 Leo Damen"
+],
+[
+"knvb-beker-1958-1959",
+"18/04/1959",
+"VVV",
+"Wittenhorst (V)",
+"6-1",
+"1-0 Jan Schatorjé, 2-0 Jan Schatorjé, 2-1 A. Fuchs, 3-1 Hans Sleven, 4-1 Karl- Heinz Spikofski, 5-1 Hans Sleven (pen), 6-1 Jan Schatorjé"
+],
+[
+"knvb-beker-1958-1959",
+"10/05/1959",
+"VVV",
+"OSS'20 (V)",
+"3-0",
+"1-0 Jan Schatorjé, 2-0 Frans de Bruin, 3-0 Herman Teeuwen (ts: 400)"
+],
+[
+"knvb-beker-1958-1959",
+"28/05/1959",
+"VVV",
+"Enschedese Boys (III)",
+"7-1",
+"1-0, 2-0 en 3-0 Herman Teeuwen, 3-1 Pierre Kerkhoffs, 4-1 Hans Sleven, 5-1 Jan Klaassens, 6-1 Herman Teeuwen, 7-1 Jan Klaassens (sr: J. Bronkhorst / ts: 1.000)"
+],
+[
+"knvb-beker-1958-1959",
+"06/06/1959",
+"VVV",
+"Zwartemeer (III)",
+"5-1",
+"1-0 en 2-0 Hans Sleven, 3-0 Jan Schatorjé, 3-1 Job Drent, 4-1 Herman Teeuwen, 5-1 Jan Schatorjé (sr: Schings / ts: 1.500)"
+],
+[
+"knvb-beker-1958-1959",
+"10/06/1959",
+"VVV",
+"Rapid JC",
+"1-0",
+"1-0 Herman Teeuwen (gespeeld in Nijmegen) (sr: Roomer / ts: 12.000)"
+],
+[
+"eredivisie-1959-1960",
+"30/08/1959",
+"Sparta",
+"VVV",
+"6-0",
+"Aalbrecht",
+"20.000",
+"1-0 Tinus Bosselaar, 2-0 Joop Daniëls, 3-0 Tinus Bosselaar, 4-0 en 5-0 Joop Daniëls, 6-0 Piet de Vries"
+],
+[
+"eredivisie-1959-1960",
+"06/09/1959",
+"VVV",
+"Feijenoord",
+"1-1",
+"Martens",
+"10.000",
+"1-0 Cor de Meulemeester, 1-1 Cor van der Gijp (pen)"
+],
+[
+"eredivisie-1959-1960",
+"13/09/1959",
+"Blauw-Wit",
+"VVV",
+"2-0",
+"Van Leeuwen",
+"8.000",
+"1-0 Dries Mul, 2-0 Jan van Doesselaar"
+],
+[
+"eredivisie-1959-1960",
+"20/09/1959",
+"VVV",
+"Rapid JC",
+"1-1",
+"Van Male",
+"8.000",
+"0-1 Wiel Smeets, 1-1 Cor de Meulemeester"
+],
+[
+"eredivisie-1959-1960",
+"27/09/1959",
+"Volendam",
+"VVV",
+"1-2",
+"Roodenburg",
+"12.000",
+"0-1 Harrie Heijnen, 1-1 Harmen Veerman, 1-2 Hans Sleven"
+],
+[
+"eredivisie-1959-1960",
+"11/10/1959",
+"VVV",
+"ADO",
+"3-1",
+"Roomer",
+"7.000",
+"0-1 Lex Rijnvis, 1-1 Herman Teeuwen, 2-1 (e.d.), 3-1 Jan Schatorjé"
+],
+[
+"eredivisie-1959-1960",
+"08/11/1959",
+"VVV",
+"NAC",
+"1-1",
+"Florin",
+"8.000",
+"1-0 Cor de Meulemeester, 1-1 Frans Bouwmeester"
+],
+[
+"eredivisie-1959-1960",
+"15/11/1959",
+"PSV",
+"VVV",
+"4-1",
+"Boogaerts",
+"15.000",
+"0-1 Jan Schatorjé, 1-1 (e.d.), 2-1 Coen Dillen, 3-1 Trevor Ford, 4-1 Jan van den Heuvel"
+],
+[
+"eredivisie-1959-1960",
+"22/11/1959",
+"VVV",
+"MVV",
+"4-1",
+"J. Bronkhorst",
+"7.500",
+"0-1 Chris Coenen, 1-1 Hans Sleven, 2-1 Cor de Meulemeester, 3-1 Frans de Bruin, 4-1 Cor de Meulemeester"
+],
+[
+"eredivisie-1959-1960",
+"29/11/1959",
+"Willem II",
+"VVV",
+"0-2",
+"Van Male",
+"8.500",
+"0-1 Willy Erkens, 0-2 Hans Sleven"
+],
+[
+"eredivisie-1959-1960",
+"20/12/1959",
+"VVV",
+"Sittardia",
+"3-2",
+"Martens",
+"6.500",
+"1-0 Jan Schatorjé, 2-0 en 3-0 Hans Sleven, 3-1 en 3-2 Johan Adang"
+],
+[
+"eredivisie-1959-1960",
+"31/01/1960",
+"Rapid JC",
+"VVV",
+"2-1",
+"Roomer",
+"7.000",
+"1-0 Hubert Hanneman, 1-1 Harrie Heijnen, 2-1 Hub Lenz"
+],
+[
+"eredivisie-1959-1960",
+"14/02/1960",
+"VVV",
+"Volendam",
+"4-2",
+"Van Male",
+"6.500",
+"1-0, 2-0 en 3-0 Cor de Meulemeester, 3-1 Dick Tol, 3-2 Ben Steur, 4-2 Willy Erkens"
+],
+[
+"eredivisie-1959-1960",
+"21/02/1960",
+"ADO",
+"VVV",
+"1-4",
+"H.C. vd Berg",
+"14.000",
+"1-0 Mick Clavan, 1-1 Jan Schatorjé, 1-2 en 1-3 Cor de Meulemeester, 1-4 Harrie Heijnen"
+],
+[
+"eredivisie-1959-1960",
+"06/03/1960",
+"VVV",
+"Elinkwijk",
+"2-2",
+"Van Leeuwen",
+"8.000",
+"0-1 Ben Zweers, 0-2 Michel Kruin, 1-2 Jan Schatorjé, 2-2 Herman Teeuwen"
+],
+[
+"eredivisie-1959-1960",
+"13/03/1960",
+"Fortuna '54",
+"VVV",
+"4-1",
+"Roomer",
+"10.000",
+"1-0 Bram Appel, 1-1 Graham Edwards, 2-1 Spitz Kohn, 3-1 Henk Angenent, 4-1 Faas Wilkes"
+],
+[
+"eredivisie-1959-1960",
+"27/03/1960",
+"NAC",
+"VVV",
+"4-1",
+"Beltman",
+"10.000",
+"1-0 en 2-0 Hein van Gastel, 3-0 Jacques Visschers, 3-1 Hans Sleven, 4-1 Jacques Visschers"
+],
+[
+"eredivisie-1959-1960",
+"10/04/1960",
+"VVV",
+"PSV",
+"1-1",
+"La Croix",
+"6.500",
+"0-1 Piet van der Kuil, 1-1 Herman Teeuwen"
+],
+[
+"eredivisie-1959-1960",
+"18/04/1960",
+"MVV",
+"VVV",
+"1-2",
+"J. Bronkhorst",
+"8.000",
+"1-0 Albert Ummels, 1-1 Hans Sleven, 1-2 Jozef Theuws"
+],
+[
+"eredivisie-1959-1960",
+"01/05/1960",
+"VVV",
+"Willem II",
+"2-2",
+"Roodenburg",
+"4.500",
+"0-1 en 0-2 Piet Timmermans, 1-2 en 2-2 Herman Teeuwen"
+],
+[
+"eredivisie-1959-1960",
+"15/05/1960",
+"VVV",
+"DOS",
+"3-2",
+"Arkenbout",
+"4.000",
+"1-0 Cor de Meulemeester, 2-0 Hans Sleven, 2-1 Sjaak Brokx, 2-2 Tonny van der Linden, 3-2 Cor de Meulemeester"
+],
+[
+"eredivisie-1960-1961",
+"25/09/1960",
+"SC Enschede",
+"VVV",
+"0-1",
+"La Croix",
+"10.000",
+"0-1 Graham Edwards"
+],
+[
+"eredivisie-1960-1961",
+"09/10/1960",
+"VVV",
+"Alkmaar'54",
+"1-3",
+"Aalbrecht",
+"7.000",
+"1-0 Frans de Bruin, 1-1 Piet Buis, 1-2 en 1-3 Tibor Lőrincz"
+],
+[
+"eredivisie-1960-1961",
+"16/10/1960",
+"ADO",
+"VVV",
+"0-2",
+"Van Leeuwen",
+"18.000",
+"0-1 Jan Schatorjé, 0-2 Herman Teeuwen"
+],
+[
+"eredivisie-1960-1961",
+"23/10/1960",
+"VVV",
+"Sparta",
+"1-1",
+"Horn",
+"7.500",
+"0-1 Joop Daniëls, 1-1 Cor de Meulemeester"
+],
+[
+"eredivisie-1960-1961",
+"13/11/1960",
+"VVV",
+"DWS/A",
+"2-0",
+"Van de Veer",
+"5.000",
+"1-0 en 2-0 Cor de Meulemeester"
+],
+[
+"eredivisie-1960-1961",
+"20/11/1960",
+"DOS",
+"VVV",
+"4-1",
+"Beltman",
+"6.500",
+"1-0 Martin Ockhuijsen, 2-0 Tonny van der Linden, 3-0 Bert Theunissen, 3-1 Herman Teeuwen, 4-1 János Hanek"
+],
+[
+"eredivisie-1960-1961",
+"27/11/1960",
+"VVV",
+"NOAD",
+"8-1",
+"Van Male",
+"2.500",
+"1-0 Herman Teeuwen, 2-0 Cor de Meulemeester, 2-1 Nico de Bruijn, 3-1 Cor de Meulemeester, 4-1 Jan Schatorjé, 5-1 Herman Teeuwen, 6-1 Cor de Meulemeester, 7-1 Harrie Heijnen, 8-1 Ton van den Hurk"
+],
+[
+"eredivisie-1960-1961",
+"11/12/1960",
+"MVV",
+"VVV",
+"0-3",
+"Bronkhorst",
+"9.000",
+"0-1 Herman Teeuwen, 0-2 Cor de Meulemeester, 0-3 Herman Teeuwen"
+],
+[
+"eredivisie-1960-1961",
+"18/12/1960",
+"VVV",
+"Rapid JC",
+"2-4",
+"Roomer",
+"7.000",
+"1-0 Herman Teeuwen, 1-1 Hub Lenz, 1-2 Mat Loo, 1-3 Hubert Hanneman, 2-3 Herman Teeuwen, 2-4 Wiel Smeets (pen)"
+],
+[
+"eredivisie-1960-1961",
+"26/12/1960",
+"VVV",
+"NAC",
+"6-1",
+"Van Leeuwen",
+"5.000",
+"0-1 Hein van Gastel, 1-1 en 2-1 Herman Teeuwen, 3-1 en 4-1 Jan Schatorjé, 5-1 Herman Teeuwen, 6-1 Frans de Bruin"
+],
+[
+"eredivisie-1960-1961",
+"08/01/1961",
+"Feijenoord",
+"VVV",
+"3-3",
+"Martens",
+"36.000",
+"0-1 Herman Teeuwen, 1-1 Henk Schouten, 2-1 Cor van der Gijp, 2-2 Hans Sleven, 3-2 Coen Moulijn, 3-3 Hans Sleven"
+],
+[
+"eredivisie-1960-1961",
+"15/01/1961",
+"VVV",
+"Ajax",
+"2-0",
+"Beltman",
+"11.000",
+"1-0 en 2-0 Hans Sleven"
+],
+[
+"eredivisie-1960-1961",
+"05/02/1961",
+"Elinkwijk",
+"VVV",
+"0-2",
+"Van Ravens",
+"6.400",
+"0-1 Hans Sleven, 0-2 Jan Schatorjé"
+],
+[
+"eredivisie-1960-1961",
+"19/02/1961",
+"VVV",
+"Willem II",
+"1-2",
+"Boogaerts",
+"7.500",
+"1-0 Frans de Bruin, 1-1 Gerrit de Wit, 1-2 Georg Lambert"
+],
+[
+"eredivisie-1960-1961",
+"26/02/1961",
+"Fortuna'54",
+"VVV",
+"0-3",
+"Roomer",
+"10.000",
+"0-1 Herman Teeuwen, 0-2 Cor de Meulemeester, 0-3 Harrie Heijnen"
+],
+[
+"eredivisie-1960-1961",
+"12/03/1961",
+"Alkmaar'54",
+"VVV",
+"2-4",
+"Horn",
+"8.000",
+"0-1 Herman Teeuwen, 0-2 Harrie Heijnen, 0-3 (e.d.), 1-3 Siem Tijm, 1-4 Harrie Heijnen, 2-4 Cor Blaauw"
+],
+[
+"eredivisie-1960-1961",
+"19/03/1961",
+"VVV",
+"ADO",
+"5-0",
+"Roomer",
+"5.000",
+"1-0 en 2-0 Cor de Meulemeester, 3-0 Harrie Heijnen, 1-0 Ton van den Hurk, 5-0 Cor de Meulemeester"
+],
+[
+"eredivisie-1960-1961",
+"01/04/1961",
+"VVV",
+"PSV",
+"1-1",
+"Van Leeuwen",
+"7.500",
+"0-1 Piet Kruiver, 1-1 Cor de Meulemeester"
+],
+[
+"eredivisie-1960-1961",
+"16/04/1961",
+"DWS/A",
+"VVV",
+"1-3",
+"Roomer",
+"11.000",
+"0-1 Cor de Meulemeester, 0-2 Herman Teeuwen, 1-2 Theo van Doorneveld, 1-3 Cor de Meulemeester"
+],
+[
+"eredivisie-1960-1961",
+"23/04/1961",
+"VVV",
+"DOS",
+"0-3",
+"Arkenbout",
+"6.000",
+"0-1 János Hanek (pun), 0-2 Bert Theunissen, 0-3 Tonny van der Linden"
+],
+[
+"eredivisie-1960-1961",
+"07/05/1961",
+"NOAD",
+"VVV",
+"1-5",
+"Roodenburg",
+"1.000",
+"0-1 Cor de Meulemeester, 1-1 Frits Louer, 1-2 Hans Sleven, 1-3 Cor de Meulemeester, 1-4 Harrie Heijnen, 1-5 Cor de Meulemeester"
+],
+[
+"eredivisie-1960-1961",
+"20/05/1961",
+"VVV",
+"MVV",
+"6-2",
+"Van de Veer",
+"3.000",
+"0-1 Frans Rutten, 1-1 Cor de Meulemeester, 2-1 Willy Erkens, 3-1 Jan Schatorjé, 3-2 Frans Rutten (pen), 4-2 Hans Sleven, 5-2 Willy Erkens, 6-2 Cor de Meulemeester"
+],
+[
+"eredivisie-1960-1961",
+"28/05/1961",
+"NAC",
+"VVV",
+"2-0",
+"La Croix",
+"5.000",
+"1-0 Leo Canjels, 2-0 Daan Schrijvers"
+],
+[
+"eredivisie-1960-1961",
+"04/06/1961",
+"VVV",
+"Feijenoord",
+"2-2",
+"Beltman",
+"7.500",
+"1-0 Cor de Meulemeester, 1-1 en 1-2 (pen) Coen Moulijn, 2-2 Willy Erkens"
+],
+[
+"knvb-beker-1960-1961",
+"14/08/1960",
+"De Valk (III)",
+"VVV",
+"0-4",
+"0-1 Jan Schatorjé, 0-2 Bennie Slaats, 0-3 en 0-4 Cor de Meulemeester (sr: Van Oostrum / ts: 1.000)"
+],
+[
+"knvb-beker-1960-1961",
+"18/09/1960",
+"VVV",
+"Sittardia (II)",
+"1-1",
+"1-0 Herman Teeuwen, 1-1 Gerard Gruisen (sr: Arkenbout / ts: 1.500)"
+],
+[
+"knvb-beker-1960-1961",
+"01/01/1961",
+"Fortuna‘54",
+"VVV Q",
+"1-3",
+"0-1 Hans Sleven, 0-2 Herman Teeuwen, 1-2 Spitz Kohn, 1-3 Jan Schatorjé (sr: Bronkhorst / ts: 2.000)"
+],
+[
+"knvb-beker-1960-1961",
+"29/04/1961",
+"VVV",
+"Roda Sport (III)",
+"3-0",
+"1-0 Cor de Meulemeester, 2-0 Hans Sleven, 3-0 Ton van den Hurk (pen) (ts; 500)"
+],
+[
+"knvb-beker-1960-1961",
+"01/06/1961",
+"HVC (II)",
+"VVV",
+"3-2 nv",
+"1-0 Cees Houtveen, 1-1 Hans Sleven, 1-2 Jan Schatorjé, 2-2 Henk Wery - in de verlenging: 3-2 Henk Wery (sr: Van Leeuwen / ts: 6.100)"
+],
+[
+"knvb-beker-1961-1962",
+"28/04/1962",
+"Vitesse (II)",
+"VVV",
+"2-1",
+"Godding",
+"3.500",
+"1-0 Joop Ruiter, 2-0 Jan Seelen, 2-1 Victor Janssen"
+],
+[
+"eerste-divisie-1962-1963",
+"26/08/1962",
+"Excelsior",
+"VVV",
+"0-6",
+"Arkenbout",
+"4.000",
+"0-1 Jac Verheijden, 0-2 (e.d.), 0-3 Jan van den Heuvel, 0-4 Willie Heesakkers, 0-5 (e.d.), 0-6 Jac Verheijden"
+],
+[
+"eerste-divisie-1962-1963",
+"02/09/1962",
+"VVV",
+"Go Ahead",
+"2-2",
+"La Croix",
+"5.000",
+"0-1 Joop Butter, 1-1 André Orval, 2-1 Jan van den Heuvel, 2-2 Joop Butter"
+],
+[
+"eerste-divisie-1962-1963",
+"09/09/1962",
+"VVV",
+"Fortuna Vl.",
+"1-0",
+"Gennissen",
+"4.000",
+"1-0 Jac Verheijden"
+],
+[
+"eerste-divisie-1962-1963",
+"16/09/1962",
+"DHC",
+"VVV",
+"0-0",
+"Loskamp",
+"7.000",
+""
+],
+[
+"eerste-divisie-1962-1963",
+"23/09/1962",
+"VVV",
+"SHS",
+"1-1",
+"Van de Veer",
+"4.000",
+"0-1 Henk de Visser, 1-1 Jan van den Heuvel"
+],
+[
+"eerste-divisie-1962-1963",
+"30/09/1962",
+"RBC",
+"VVV",
+"5-1",
+"Van Male",
+"6.000",
+"1-0 René van den Boom, 1-1 Jan van den Heuvel, 2-1 René van den Boom, 3-1 Cor van Zandvliet, 4-1 Adri Roks, 5-1 René van den Boom"
+],
+[
+"eerste-divisie-1962-1963",
+"07/10/1962",
+"VVV",
+"Veendam",
+"3-3",
+"Bijleveld",
+"4.000",
+"0-1 Jan Hoekema, 0-2 Jan Kuiper, 1-2 Hans Sleven, 1-3 Jan Hoekema, 2-3 Jan van den Heuvel, 3-3 Hans Sleven"
+],
+[
+"eerste-divisie-1962-1963",
+"21/10/1962",
+"Roda JC",
+"VVV",
+"1-1",
+"Boogaerts",
+"2.000",
+"1-0 Joseph Büttchen, 1-1 Hans Sleven"
+],
+[
+"eerste-divisie-1962-1963",
+"28/10/1962",
+"VVV",
+"Enschedese Boys",
+"3-4",
+"Tientjes",
+"3.500",
+"1-0 Hans Sleven, 1-1 Abe Lenstra, 1-2 Egbert ter Mors, 1-3 Abe Lenstra, 2-3 Jan van den Heuvel, 2-4 Egbert ter Mors, 3-4 Jan van den Heuvel (pen)"
+],
+[
+"eerste-divisie-1962-1963",
+"04/11/1962",
+"DWS",
+"VVV",
+"5-0",
+"C.J. vd Berg",
+"5.000",
+"1-0 Jos Vonhof, 2-0 Riny van Woerden, 3-0 Huub Lenz, 4-0 Jos Vonhof, 5-0 Riny van Woerden"
+],
+[
+"eerste-divisie-1962-1963",
+"18/11/1962",
+"VVV",
+"Velox",
+"1-2",
+"C.J. vd Berg",
+"2.500",
+"0-1 Ben Sneijder, 1-1 Jan van den Heuvel, 1-2 Frans Geurtsen"
+],
+[
+"eerste-divisie-1962-1963",
+"25/11/1962",
+"Elinkwijk",
+"VVV",
+"4-2",
+"Snoek",
+"5.000",
+"0-1 Hans Sleven, 1-1 en 2-1 Jan de Jongh, 2-2 Hans Sleven, 3-2 en 4-2 Henny van Egdom"
+],
+[
+"eerste-divisie-1962-1963",
+"02/12/1962",
+"VVV",
+"Limburgia",
+"4-2",
+"Arkenbout",
+"1.250",
+"1-0 Jan van den Heuvel, 2-0 Willie Heesakkers, 3-0 Hans Sleven, 3-1 Loek den Edel, 3-2 Hub Bisschops, 4-2 Jan van den Heuvel"
+],
+[
+"eerste-divisie-1962-1963",
+"23/12/1962",
+"VVV",
+"Sittardia",
+"2-0",
+"Aalbrecht",
+"2.000",
+"1-0 (pen) en 2-0 Jan van den Heuvel"
+],
+[
+"eerste-divisie-1962-1963",
+"26/12/1962",
+"Eindhoven",
+"VVV",
+"1-1",
+"Schalks",
+"4.000",
+"1-0 Frans Tebak, 1-1 Hans Sleven"
+],
+[
+"eerste-divisie-1962-1963",
+"17/03/1963",
+"VVV",
+"Excelsior",
+"1-3",
+"Tientjes",
+"5.000",
+"0-1 Rinus Brand, 1-1 Jan van den Heuvel, 1-2 en 1-3 Piet Slui"
+],
+[
+"eerste-divisie-1962-1963",
+"24/03/1963",
+"Go Ahead",
+"VVV",
+"2-0",
+"Schalks",
+"10.000",
+"1-0 Gerrit Niehaus, 2-0 Joop Butter"
+],
+[
+"eerste-divisie-1962-1963",
+"07/04/1963",
+"Fortuna Vl.",
+"VVV",
+"2-2",
+"Voermans",
+"6.000",
+"0-1 Hans Sleven, 1-1 Jan Bouman, 1-2 Hans Sleven, 2-2 Lajos Tamás (pen)"
+],
+[
+"eerste-divisie-1962-1963",
+"13/04/1963",
+"VVV",
+"DHC",
+"1-1",
+"Nieuwenhoff",
+"2.500",
+"0-1 Willem van Buuren, 1-1 Jan Schatorjé"
+],
+[
+"eerste-divisie-1962-1963",
+"21/04/1963",
+"SHS",
+"VVV",
+"2-0",
+"H.C. vd Berg",
+"6.000",
+"1-0 Jan de Kleijn, 2-0 Theo Valkenhoff"
+],
+[
+"eerste-divisie-1962-1963",
+"28/04/1963",
+"VVV",
+"RBC",
+"1-1",
+"Bijleveld",
+"2.500",
+"1-0 Jan van den Heuvel, 1-1 Kees Vermunt"
+],
+[
+"eerste-divisie-1962-1963",
+"05/05/1963",
+"Veendam",
+"VVV",
+"1-2",
+"Regtop",
+"2.000",
+"0-1 en 0-2 Hans Sleven, 1-2 Jan Hoekema"
+],
+[
+"eerste-divisie-1962-1963",
+"12/05/1963",
+"VVV",
+"Roda JC",
+"0-3",
+"Arkenbout",
+"2.000",
+"0-1 Amkreutz, 0-2 Toon Ederveen, 0-3 Matthieu van Mouche"
+],
+[
+"eerste-divisie-1962-1963",
+"19/05/1963",
+"Enschedese Boys",
+"VVV",
+"6-0",
+"Groenewoud",
+"2.500",
+"1-0 en 2-0 Henk Leusink, 3-0 Willem de Vries, 4-0 Henk Leusink, 5-0 Egbert ter Mors (pen), 6-0 Henk Leusink"
+],
+[
+"eerste-divisie-1962-1963",
+"23/05/1963",
+"VVV",
+"DWS",
+"0-1",
+"Van de Veer",
+"3.500",
+"0-1 Arie de Oude"
+],
+[
+"eerste-divisie-1962-1963",
+"26/05/1963",
+"Velox",
+"VVV",
+"1-0",
+"Godding",
+"2.500",
+"1-0 Leen Morelissen"
+],
+[
+"eerste-divisie-1962-1963",
+"01/06/1963",
+"VVV",
+"Elinkwijk",
+"2-1",
+"Janssen",
+"2.500",
+"0-1 Jan de Jongh, 1-1 Jan van den Heuvel, 2-1 Hans Sleven"
+],
+[
+"eerste-divisie-1962-1963",
+"03/06/1963",
+"Limburgia",
+"VVV",
+"5-0",
+"H.C. vd Berg",
+"2.000",
+"1-0 Gène Gerards, 2-0 Karel Muyres, 3-0 en 4-0 Gène Gerards, 5-0 Jan Vrancken"
+],
+[
+"eerste-divisie-1962-1963",
+"09/06/1963",
+"VVV",
+"Eindhoven",
+"2-1",
+"Mondeel",
+"2.500",
+"0-1 Thieu Houben, 1-1 Harrie Steegh, 2-1 Hans Sleven"
+],
+[
+"eerste-divisie-1962-1963",
+"16/06/1963",
+"Sittardia",
+"VVV",
+"3-1",
+"Van Ravens",
+"1.500",
+"0-1 Hans Sleven, 1-1 Cor de Meulemeester, 2-1 en 3-1 Leo Wesolek"
+],
+[
+"knvb-beker-1962-1963",
+"30/04/1963",
+"VVV (II)",
+"RBC (II)",
+"3-0",
+"Bom",
+"2.500",
+"1-0 en 2-0 Hans Sleven, 3-0 Jan van den Heuvel"
+],
+[
+"eerste-divisie-1963-1964",
+"25/08/1963",
+"VVV",
+"Telstar",
+"1-1",
+"Gennissen",
+"9.000",
+"1-0 Jan Allart, 1-1 (pen) Jan van den Heuvel"
+],
+[
+"eerste-divisie-1963-1964",
+"01/09/1963",
+"Enschedese Boys",
+"VVV",
+"8-0",
+"Godding",
+"6.000",
+"1-0 en 2-0 Henk Leusink, 3-0 Gerrit Nijsink, 4-0 Henk Leusink, 5-0 Koen Weijdijk, 6-0 en 7-0 Henk Leusink, 8-0 Bennie van Raalte"
+],
+[
+"eerste-divisie-1963-1964",
+"08/09/1963",
+"VVV",
+"RBC",
+"1-2",
+"H.C. vd Berg",
+"8.000",
+"0-1 Gerard Désar, 0-2 Kees Vermunt, 1-2 Dick Schenkel"
+],
+[
+"eerste-divisie-1963-1964",
+"15/09/1963",
+"SHS",
+"VVV",
+"2-1",
+"Roomer",
+"10.000",
+"1-0 Piet van der Maas, 2-0 Henk de Visser, 2-1 Arie de Oude"
+],
+[
+"eerste-divisie-1963-1964",
+"22/09/1963",
+"VVV",
+"Sittardia",
+"1-1",
+"Arkenbout",
+"8.500",
+"1-0 Arie de Oude, 1-1 Jan Wolfs"
+],
+[
+"eerste-divisie-1963-1964",
+"06/10/1963",
+"BVV",
+"VVV",
+"1-1",
+"Van Ravens",
+"5.000",
+"0-1 Dick Schenkel, 1-1 Pierre van Dalsen"
+],
+[
+"eerste-divisie-1963-1964",
+"13/10/1963",
+"VVV",
+"Excelsior",
+"1-1",
+"Nieuwenhoff",
+"5.000",
+"0-1 Piet Slui, 1-1 Frans de Bruin"
+],
+[
+"eerste-divisie-1963-1964",
+"27/10/1963",
+"Fortuna (Vl.)",
+"VVV",
+"0-1",
+"Tientjes",
+"5.000",
+"0-1 Arie de Oude"
+],
+[
+"eerste-divisie-1963-1964",
+"03/11/1963",
+"VVV",
+"De Volewijckers",
+"2-2",
+"Schalks",
+"7.500",
+"1-0 Arie de Oude, 1-1 en 1-2 Piet Boogaard, 2-2 Arie de Oude"
+],
+[
+"eerste-divisie-1963-1964",
+"10/11/1963",
+"DHC",
+"VVV",
+"1-1",
+"Regtop",
+"3.000",
+"1-0 Wienus Schook, 1-1 Arie de Oude"
+],
+[
+"eerste-divisie-1963-1964",
+"24/11/1963",
+"VVV",
+"Eindhoven",
+"0-0",
+"Van Ravens",
+"7.000",
+""
+],
+[
+"eerste-divisie-1963-1964",
+"01/12/1963",
+"Veendam",
+"VVV",
+"4-0",
+"Godding",
+"2.700",
+"1-0 en 2-0 Bé Kuiper, 3-0 Paul Amara, 4-0 Bé Kuiper"
+],
+[
+"eerste-divisie-1963-1964",
+"08/12/1963",
+"Elinkwijk",
+"VVV",
+"5-1",
+"Bijleveld",
+"7.000",
+"1-0 en 2-0 Jan de Kleijn, 3-0 Chris Geutjes, 4-0 Jan de Kleijn, 4-1 Dick Schenkel, 5-1 Bert van Straalen"
+],
+[
+"eerste-divisie-1963-1964",
+"15/12/1963",
+"VVV",
+"Velox",
+"0-4",
+"Arkenbout",
+"3.000",
+"0-1 Ben Aarts, 0-2 Hassie Agterberg, 0-3 en 0-4 Willem van Hanegem"
+],
+[
+"eerste-divisie-1963-1964",
+"22/12/1963",
+"Willem II",
+"VVV",
+"3-2",
+"Dorpmans",
+"3.000",
+"0-1 Frans de Bruin, 0-2 Dick Schenkel (pen), 1-2 Nico van Elderen, 2-2 (pen) Frits Louer, 3-2 Jan Brooijmans"
+],
+[
+"eerste-divisie-1963-1964",
+"05/01/1964",
+"VVV",
+"Enschedese Boys",
+"1-4",
+"Nieuwenhoff",
+"3.500",
+"0-1 Henk Leusink, 0-2 Bennie van Stuivenberg, 0-3 en 0-4 Henk Leusink, 1-4 Arie de Oude"
+],
+[
+"eerste-divisie-1963-1964",
+"12/01/1964",
+"Telstar",
+"VVV",
+"0-0",
+"Regtop",
+"3.500",
+""
+],
+[
+"eerste-divisie-1963-1964",
+"19/01/1964",
+"RBC",
+"VVV",
+"0-0",
+"Elsinga",
+"3.000",
+""
+],
+[
+"eerste-divisie-1963-1964",
+"02/02/1964",
+"VVV",
+"SHS",
+"0-1",
+"Bijleveld",
+"3.500",
+"0-1 Leen de Visser"
+],
+[
+"eerste-divisie-1963-1964",
+"16/02/1964",
+"Sittardia",
+"VVV",
+"1-2",
+"C.J. vd Berg",
+"8.000",
+"0-1 en 0-2 Arie de Oude, 1-2 Frans Guns"
+],
+[
+"eerste-divisie-1963-1964",
+"01/03/1964",
+"VVV",
+"BVV",
+"3-0",
+"Boogaerts",
+"6.000",
+"1-0 Frans de Bruin, 2-0 Arie de Oude, 3-0 Frans Derix"
+],
+[
+"eerste-divisie-1963-1964",
+"15/03/1964",
+"Excelsior",
+"VVV",
+"0-2",
+"Van Gemert",
+"3.000",
+"0-1 en 0-2 Arie de Oude"
+],
+[
+"eerste-divisie-1963-1964",
+"30/03/1964",
+"VVV",
+"Fortuna (Vl.)",
+"1-0",
+"Snoek",
+"6.000",
+"1-0 Dick Schenkel"
+],
+[
+"eerste-divisie-1963-1964",
+"05/04/1964",
+"De Volewijckers",
+"VVV",
+"2-1",
+"Regtop",
+"5.000",
+"0-1 Dick Schenkel, 1-1 Frits Kick, 2-1 Wout Schaft"
+],
+[
+"eerste-divisie-1963-1964",
+"19/04/1964",
+"VVV",
+"DHC",
+"0-1",
+"Dorpmans",
+"2.500",
+"0-1 Carol Schuurman"
+],
+[
+"eerste-divisie-1963-1964",
+"26/04/1964",
+"Eindhoven",
+"VVV",
+"10-1",
+"Bom",
+"4.000",
+"1-0 en 2-0 Toon Verhoeven, 3-0 Ad Vermeer, 3-1 Harrie Steegh, 4-1 Thieu Soers, 5-1 Toon Verhoeven, 6-1 Ad Vermeer, 7-1 Cor Bex, 8-1 Toon Verhoeven, 9-1 Hendrik Schalks, 10-1 Nico van Diessen"
+],
+[
+"eerste-divisie-1963-1964",
+"03/05/1964",
+"VVV",
+"Veendam",
+"5-1",
+"Arkenbout",
+"2.000",
+"1-0, 2-0 en 3-0 Arie de Oude, 4-0 en 5-0 Bennie Slaats, 5-1 Hemmo Kerkhof"
+],
+[
+"eerste-divisie-1963-1964",
+"07/05/1964",
+"VVV",
+"Elinkwijk",
+"6-2",
+"Nieuwenhoff",
+"4.000",
+"1-0 Bennie Slaats, 2-0 Arie de Oude, 2-1 Tonnie Nieuwenhuys, 3-1 Frans Derix, 4-1 Bennie Slaats, 4-2 Tonnie Nieuwenhuys, 5-2 Bennie Slaats, 6-2 Frans de Bruin"
+],
+[
+"eerste-divisie-1963-1964",
+"10/05/1964",
+"Velox",
+"VVV",
+"3-0",
+"Van Gemert",
+"1.000",
+"1-0 Freddy de Klein, 2-0 Willem van Hanegem, 3-0 Louis Lit"
+],
+[
+"eerste-divisie-1963-1964",
+"18/05/1964",
+"VVV",
+"Willem II",
+"3-6",
+"Voermans",
+"1.500",
+"1-0 (pen) Jan van den Heuvel, 1-1 Frits Louer, 2-1 Arie de Oude, 2-2 Wim van Esch, 2-3 en 2-4 Willy Senders, 2-5 Frie Nouwens, 3-5 Bennie Slaats, 3-6 Frie Nouwens"
+],
+[
+"knvb-beker-1963-1964",
+"29/09/1963",
+"Baronie (III)",
+"VVV (II)wns",
+"0-0 nv",
+"Boogaerts",
+"2.500",
+""
+],
+[
+"knvb-beker-1963-1964",
+"17/11/1963",
+"VVV (II)",
+"ADO",
+"0-1",
+"Roomer",
+"5.000",
+"0-1 Henk Houwaart"
+],
+[
+"eerste-divisie-1964-1965",
+"20/09/1964",
+"RBC",
+"VVV",
+"1-1",
+"De Lugt",
+"4.000",
+"0-1 Bennie Slaats, 1-1 Piet Bruijninckx"
+],
+[
+"eerste-divisie-1964-1965",
+"27/09/1964",
+"VVV",
+"Willem II",
+"0-2",
+"Bus",
+"7.500",
+"0-1 Willy Senders, 0-2 Frie Nouwens"
+],
+[
+"eerste-divisie-1964-1965",
+"11/10/1964",
+"VVV",
+"Eindhoven",
+"4-1",
+"Van der Veer",
+"7.000",
+"1-0 Dick Schenkel, 1-1 Thieu Soers, 2-1 Jan Verbong, 3-1 Bennie Slaats, 4-1 Dick Schenkel"
+],
+[
+"eerste-divisie-1964-1965",
+"18/10/1964",
+"Alkmaar",
+"VVV",
+"4-0",
+"Bom",
+"8.000",
+"1-0, 2-0 en 3-0 Paul Amara, 4-0 Piet Buis"
+],
+[
+"eerste-divisie-1964-1965",
+"01/11/1964",
+"VVV",
+"De Volewijckers",
+"0-2",
+"Voermans",
+"7.500",
+"0-1 en 0-2 Piet Boogaard"
+],
+[
+"eerste-divisie-1964-1965",
+"08/11/1964",
+"Veendam",
+"VVV",
+"5-2",
+"Elsinga",
+"3.500",
+"1-0 Gerrit Uittenbosch, 2-0 Henk Nienhuis, 3-0 Johan Beuvink, 3-1 Dick Schenkel, 4-1 Henk Nienhuis, 5-1 Bé Kuiper, 5-2 (pen) Frans de Bruin"
+],
+[
+"eerste-divisie-1964-1965",
+"15/11/1964",
+"VVV",
+"Excelsior",
+"2-1",
+"Groenewoud",
+"3.000",
+"1-0 Jan Klaassens, 1-1 Piet Slui, 2-1 Cor de Meulemeester"
+],
+[
+"eerste-divisie-1964-1965",
+"22/11/1964",
+"DHC",
+"VVV",
+"0-2",
+"Snoek",
+"3.500",
+"0-1 en 0-2 Frans Derix"
+],
+[
+"eerste-divisie-1964-1965",
+"29/11/1964",
+"VVV",
+"Enschedese Boys",
+"4-3",
+"Nieuwenhoff",
+"5.000",
+"1-0 Cor de Meulemeester, 1-1 Henk Leusink, 2-1 en 3-1 Cor de Meulemeester, 3-2 Herman Buma, 4-3 Frans Derix, 4-3 Hans Roordink"
+],
+[
+"eerste-divisie-1964-1965",
+"20/12/1964",
+"VVV",
+"Holland Sport",
+"3-1",
+"Snoek",
+"6.000",
+"1-0 Cor de Meulemeester, 1-1 Henk de Visser, 2-1 Frans de Bruin, 3-1 André Orval"
+],
+[
+"eerste-divisie-1964-1965",
+"03/01/1965",
+"VVV",
+"Blauw Wit",
+"0-0",
+"C.J. vd Berg",
+"8.000",
+""
+],
+[
+"eerste-divisie-1964-1965",
+"10/01/1965",
+"Velox",
+"VVV",
+"5-2",
+"Van Oostrom",
+"3.000",
+"1-0 Willem van Hanegem, 2-0 Joop van Maurik, 3-0 Willem van Hanegem, 3-1 Frans Derix, 4-1 en 5-1 Wim Adelaar, 5-2 Jan Verbong"
+],
+[
+"eerste-divisie-1964-1965",
+"17/01/1965",
+"VVV",
+"Elinkwijk",
+"0-0",
+"Snoek",
+"5.000",
+""
+],
+[
+"eerste-divisie-1964-1965",
+"24/01/1965",
+"NEC",
+"VVV",
+"3-3",
+"C. J. vd Berg",
+"6.000",
+"1-0 (pen) Theo van Doorneveld, 2-0 Ben Zweers, 3-0 Ben Werts, 3-1 (pen) Dick Schenkel, 3-2 en 3-3 Frans Derix"
+],
+[
+"eerste-divisie-1964-1965",
+"31/01/1965",
+"Volendam",
+"VVV",
+"4-4",
+"Godding",
+"6.000",
+"0-1 Frans Derix, 1-1 Dick Tol, 2-1 Jannie Schilder, 2-2 Jan van der Meij, 2-3 Jan Verbong, 2-4 Jan Verbong, 3-4 Jannie Schilder, 4-4 Dick Tol"
+],
+[
+"eerste-divisie-1964-1965",
+"07/02/1965",
+"VVV",
+"RBC",
+"3-0",
+"Verbeek",
+"7.000",
+"1-0 Dick Schenkel, 2-0 Jan Verbong, 3-0 Dick Schenkel"
+],
+[
+"eerste-divisie-1964-1965",
+"14/02/1965",
+"Willem II",
+"VVV",
+"0-0",
+"Voermans",
+"4.000",
+""
+],
+[
+"eerste-divisie-1964-1965",
+"21/02/1965",
+"Eindhoven",
+"VVV",
+"2-1",
+"Brouwer",
+"10.000",
+"0-1 Harrie Steegh, 1-4 Wim Brouns, 2-1 Joop Oomens"
+],
+[
+"eerste-divisie-1964-1965",
+"07/03/1965",
+"VVV",
+"Alkmaar",
+"1-3",
+"Bus",
+"5.000",
+"0-1 Wim Visser, 0-2 en 0-3 Piet Buis, 1-3 Jan Verbong"
+],
+[
+"eerste-divisie-1964-1965",
+"21/03/1965",
+"De Volewijckers",
+"VVV",
+"1-1",
+"Muis",
+"2.000",
+"0-1 André Orval, 1-1 Wout Schaft"
+],
+[
+"eerste-divisie-1964-1965",
+"28/03/1965",
+"VVV",
+"Veendam",
+"0-2",
+"Snoek",
+"4.000",
+"0-1 Jan Boelens, 0-2 Piet van Dam"
+],
+[
+"eerste-divisie-1964-1965",
+"04/04/1965",
+"Excelsior",
+"VVV",
+"0-0",
+"Regtop",
+"2.000",
+""
+],
+[
+"eerste-divisie-1964-1965",
+"11/04/1965",
+"VVV",
+"DHC",
+"1-0",
+"Nieuwenhoff",
+"2.500",
+"1-0 Dick Schenkel"
+],
+[
+"eerste-divisie-1964-1965",
+"17/04/1965",
+"Enschedese Boys",
+"VVV",
+"1-1",
+"Brink",
+"500",
+"1-0 Hans Roordink, 1-1 Frans Derix"
+],
+[
+"eerste-divisie-1964-1965",
+"25/04/1965",
+"VVV",
+"Volendam",
+"2-2",
+"Boogaerts",
+"1.500",
+"0-1 Wim Kras, 1-1 en 2-1 Frans Derix, 2-2 Dick Sier"
+],
+[
+"eerste-divisie-1964-1965",
+"02/05/1965",
+"Holland Sport",
+"VVV",
+"0-2",
+"Snoek",
+"5.000",
+"0-1 Cor de Meulemeester, 0-2 Jan Verbong"
+],
+[
+"knvb-beker-1964-1965",
+"04/10/1964",
+"Zwolsche Boys (III)",
+"VVV (II)",
+"0-2",
+"Barmentlo",
+"2.500",
+"0-1 Frans Derix, 0-2 Frans de Bruin"
+],
+[
+"knvb-beker-1964-1965",
+"06/12/1964",
+"VVV (II)",
+"Roda JC (III)",
+"1-2",
+"Brouwer jr.",
+"4.000",
+"0-1 Piet Verbunt, 0-2 Herbert Kriescher, 1-2 Cor de Meulemeester"
+],
+[
+"eerste-divisie-1965-1966",
+"26/09/1965",
+"Volendam",
+"VVV",
+"3-1",
+"Tientjes",
+"5.000",
+"1-0 Dick Tol, 2-0 Dick Sier, 2-1 André Orval, 3-1 Johan Pelk"
+],
+[
+"tweede-divisie-1966-1967",
+"23/04/1967",
+"VVV",
+"Zwolsche Boys",
+"5-1",
+"Tientjes",
+"3.000",
+"1-0 Jan Verbong, 2-0 (e.d.), 2-1 Henk Ras, 3-1 Frans Derix, 4-1 Jan Klaassens, 5-1 Frans Derix"
+],
+[
+"eerste-divisie-1967-1968",
+"17/09/1967",
+"VVV",
+"FC Den Bosch",
+"0-2",
+"Van Ravens",
+"3.000",
+"0-1 Ben Tinus, 0-2 Jan Hoefs"
+],
+[
+"eerste-divisie-1967-1968",
+"03/03/1968",
+"VVV",
+"Heracles",
+"7-1",
+"Elsinga",
+"3.000",
+"1-0 Frans Derix, 2-0 Loek Huibers, 3-0 Sef Horsels, 4-0 Don Burhenne, 5-0 Loek Huibers, 6-0 Sef Horsels, 6-1 Herman Morsink, 7-1 Don Burhenne"
+],
+[
+"eerste-divisie-1967-1968",
+"23/05/1968",
+"Velox",
+"VVV",
+"0-3",
+"Klopper",
+"200",
+"0-1 Ton van Elst, 0-2 (pen) Sef Horsels, 0-3 (e.d.)"
+],
+[
+"eerste-divisie-1967-1968",
+"03/06/1968",
+"VVV",
+"AZ'67",
+"1-3",
+"Vervoort",
+"2.000",
+"0-1 Siem Tijm, 0-2 Gerard Vredenburg, 0-3 Piet Ouderland, 1-3 Frans Derix"
+],
+[
+"tweede-divisie-1968-1969",
+"01/12/1968",
+"ZFC",
+"FC VVV",
+"4-1",
+"Weerink",
+"1.500",
+"1-0 Abe van den Ban, 1-1 Don Burhenne, 2-1 Jan Beelen, 3-1 Jan Brouwer (pen), 4-1 (e.d.)"
+],
+[
+"tweede-divisie-1968-1969",
+"26/05/1969",
+"AGOVV",
+"FC VVV",
+"4-2",
+"Van Asselt",
+"500",
+"1-0 Jan Evers, 1-1 Piet Kooiman (pen), 2-1 en 3-1 Herman Tiesselink, 3-2 Wim Weijs, 4-2 Sjaak Wentink"
+],
+[
+"tweede-divisie-1969-1970",
+"05/10/1969",
+"Wageningen",
+"FC VVV",
+"5-1",
+"Batelaan",
+"2.000",
+"1-0 en 2-0 Cas Janssens, 2-1 Peter Thonen, 3-1 Ton van de Weerd, 4-1 Hans Posthumus, 5-1 Cas Janssens"
+],
+[
+"tweede-divisie-1969-1970",
+"15/03/1970",
+"Baronie",
+"FC VVV",
+"2-1",
+"Berrevoets",
+"1.000",
+"0-1 (e.d.), 1-1 Cees Heijboer, 2-1 Henk van Ierssel (pen)"
+],
+[
+"tweede-divisie-1970-1971",
+"23/08/1970",
+"RBC",
+"FC VVV",
+"3-2",
+"Mulders",
+"3.000",
+"0-1 Jac Weeres, 1-1 Pierre van Hal (pen), 2-1 Fred Gillissen, 2-2 Don Burhenne, 3-2 Bennie Redèl"
+],
+[
+"tweede-divisie-1970-1971",
+"12/04/1971",
+"FC VVV",
+"RCH",
+"4-3",
+"Elsinga",
+"2.500",
+"1-0 Harry Heijnen, 2-0 (e.d.), 3-0 Harry Heijnen, 3-1 Ton Verschoor, 4-1 Ves Jacobs, 4-2 en 4-3 (pen) Ton Smit"
+],
+[
+"eerste-divisie-1971-1972",
+"19/09/1971",
+"DFC",
+"FC VVV",
+"1-1",
+"Van Eijk",
+"2.000",
+"1-0 Hennie Wijs, 1-1 (e.d.)"
+],
+[
+"eerste-divisie-1971-1972",
+"19/12/1971",
+"FC VVV",
+"Willem II",
+"3-1",
+"Schuurman",
+"3.000",
+"1-0 Sjef Blatter, 1-1 Louis de Puyt, 2-1 Wim Verhoeven, 3-1 Harry Heijnen"
+],
+[
+"eerste-divisie-1971-1972",
+"03/04/1972",
+"FC VVV",
+"DFC",
+"1-1",
+"Klopper",
+"3.500",
+"0-1 Ton Vorstenbos, 1-1 Jan Verbong"
+],
+[
+"eerste-divisie-1971-1972",
+"11/06/1972",
+"De Graafschap",
+"FC VVV",
+"1-3",
+"Elsinga",
+"3.000",
+"1-0 Wim Meijers, 1-1 Harry Heijnen, 1-2 Joop de Klerk, 1-3 Piet Pala"
+],
+[
+"eerste-divisie-1972-1973",
+"04/03/1973",
+"FC VVV",
+"SC Cambuur",
+"1-2",
+"Berrevoets",
+"1.400",
+"1-0 Piet Pala, 1-1 en 1-2 Johan Zuidema"
+],
+[
+"eerste-divisie-1972-1973",
+"18/03/1973",
+"FC VVV",
+"PEC Zwolle",
+"2-1",
+"Van Eijk",
+"1.500",
+"1-0 Gerrit Kramer, 1-1 Ben Schubert (pen), 2-1 Joop Hendricks,"
+],
+[
+"eerste-divisie-1973-1974",
+"03/11/1973",
+"Volendam",
+"FC VVV",
+"1-1",
+"Gans",
+"3.500",
+"1-0 Kees Kok, 1-1 Joop de Klerk"
+],
+[
+"eerste-divisie-1973-1974",
+"06/01/1974",
+"Heerenveen",
+"FC VVV",
+"2-0",
+"De Vos",
+"4.500",
+"1-0 Nikola Golijanin, 2-0 Jan Smid"
+],
+[
+"eerste-divisie-1973-1974",
+"03/02/1974",
+"FC Den Bosch",
+"FC VVV",
+"1-1",
+"Vermeij",
+"2.500",
+"1-0 Ad Graaumans (pen), 1-1 Mikan Jovanovic"
+],
+[
+"eerste-divisie-1973-1974",
+"10/02/1974",
+"FC Dordrecht",
+"FC VVV",
+"3-3",
+"Gans",
+"3.000",
+"1-0 en 2-0 Dick Dubbeld, 2-1 Lorenz Hilkes, 3-1 Ger Naaktgeboren, 3-2 Mikan Jovanovic, 3-3 Joop de Klerk"
+],
+[
+"eerste-divisie-1973-1974",
+"03/03/1974",
+"PEC Zwolle",
+"FC VVV",
+"3-3",
+"Gans",
+"6.000",
+"0-1 Lorenz Hilkes (pen), 1-1 Herman Heskamp, 1-2 Lorenz Hilkes, 2-2 Herman Heskamp, 2-3 Gerrit van Tilburg, 3-3 Klaas Drost"
+],
+[
+"eerste-divisie-1973-1974",
+"14/04/1974",
+"Excelsior",
+"FC VVV",
+"2-0",
+"Beukman",
+"4.000",
+"1-0 (e.d.), 2-0 Bertram Tabbernee"
+],
+[
+"eerste-divisie-1974-1975",
+"21/08/1974",
+"Volendam",
+"FC VVV",
+"3-2",
+"Weerink",
+"5.000",
+"0-1 Piet Pala, 0-2 Huub Vercoulen, 1-2 Hein Kwakman, 2-2 Jack Jonk, 3-2 Jan Karsten"
+],
+[
+"eerste-divisie-1974-1975",
+"16/03/1975",
+"FC VVV",
+"Heerenveen",
+"2-1",
+"Booij",
+"5.500",
+"1-0 (e.d.), 1-1 Dirk Visser, 2-1 Cees Jansen"
+],
+[
+"eerste-divisie-1974-1975",
+"29/03/1975",
+"FC VVV",
+"NEC",
+"1-1",
+"Beukman",
+"10.000",
+"1-0 (e.d.), 1-1 Herman Gerdsen"
+],
+[
+"eerste-divisie-1974-1975",
+"06/04/1975",
+"FC VVV",
+"FC Dordrecht",
+"5-0",
+"Gans",
+"5.500",
+"1-0 en 2-0 Joop de Klerk, 3-0 Mikan Jovanovic, 4-0 Albert van der Weide, 5-0 (e.d.)"
+],
+[
+"eerste-divisie-1975-1976",
+"04/01/1976",
+"SVV",
+"FC VVV",
+"1-1",
+"Beukman",
+"2.000",
+"1-0 Rinus Steenbergen, 1-1 Huub Schuurs"
+],
+[
+"knvb-beker-1975-1976",
+"06/09/1975",
+"SC Cambuur",
+"FC VVV ***",
+"2-2",
+""
+],
+[
+"eredivisie-1976-1977",
+"16/01/1977",
+"FC VVV",
+"NEC",
+"1-1",
+"Wellinga",
+"13.500",
+"0-1 Eugène Marijnissen, 1-1 (e.d.)"
+],
+[
+"eredivisie-1977-1978",
+"17/09/1977",
+"Sparta",
+"FC VVV",
+"2-1",
+"Weerink",
+"7.000",
+"1-0 Ray Clarke (pen), 1-1 Piet Pala, 2-1 Ton Marijt"
+],
+[
+"eredivisie-1977-1978",
+"04/12/1977",
+"Feyenoord",
+"FC VVV",
+"6-0",
+"Jonker",
+"15.300",
+"1-0 Willi Kreuz, 2-0 Nico Jansen, 3-0 Aad Mansveld, 4-0 René Notten, 5-0 (e.d.), 6-0 Aad Mansveld"
+],
+[
+"eredivisie-1977-1978",
+"17/12/1977",
+"Go Ahead Eagles",
+"FC VVV",
+"2-1",
+"Van Ettekoven",
+"5.000",
+"1-0 Cees van Kooten, 1-1 Huib Janssen, 2-1 Jan Groeneweg"
+],
+[
+"eredivisie-1977-1978",
+"04/03/1978",
+"PSV",
+"FC VVV",
+"1-1",
+"Van Dijken",
+"21.000",
+"1-0 Gerrie Deijkers, 1-1 (e.d)"
+],
+[
+"eerste-divisie-1979-1980",
+"19/08/1979",
+"FC VVV",
+"FC Vlaardingen",
+"1-1",
+"Van der Laar",
+"4.200",
+"1-0 Piet Pala, 1-1 (e.d.)"
+],
+[
+"eerste-divisie-1979-1980",
+"09/03/1980",
+"FC VVV",
+"Eindhoven",
+"3-2",
+"Mulder",
+"2.300",
+"1-0 (e.d.), 1-1 Martin Pepels, 2-1 Ger van Rosmalen, 2-2 Jo Mulkens, 3-2 Henk Janssen"
+],
+[
+"eerste-divisie-1979-1980",
+"30/03/1980",
+"SC Veendam",
+"FC VVV",
+"2-2",
+"Van der Veen",
+"2.000",
+"1-0 Jan Korte, 1-1 Henk Janssen, 2-1 Jurrie Koolhof, 2-2 Henk Janssen"
+],
+[
+"eerste-divisie-1980-1981",
+"30/08/1980",
+"SC Veendam",
+"FC VVV",
+"4-0",
+"Blankenstein",
+"2.500",
+"1-0 Jan Korte, 2-0 Rinus Brinkman, 3-0 en 4-0 Jan Korte"
+],
+[
+"eerste-divisie-1980-1981",
+"02/05/1981",
+"FC VVV",
+"SC Heracles",
+"3-2",
+"De Munnik",
+"2.500",
+"0-1 Cees van Ierssel, 1-1 (e.d.), 2-1 Louis Burhenne, 2-2 Hans Bossink, 3-2 Mario Verlijsdonk"
+],
+[
+"eerste-divisie-1980-1981",
+"31/05/1981",
+"FC VVV",
+"FC Vlaardingen",
+"6-2",
+"De Hond",
+"1.600",
+"0-1 Mark Wotte, 1-1 Willy Bothmer, 2-1 Louis Burhenne, 2-2 Henk den Arend, 3-2 Willy Bothmer, 4-2 Peter Ressel, 5-2 en 6-2 Ger van Rosmalen"
+],
+[
+"knvb-beker-1980-1981",
+"15/11/1980",
+"SC Amersfoort (II)",
+"FC VVV (II) ***",
+"2-2",
+""
+],
+[
+"eerste-divisie-1981-1982",
+"15/08/1981",
+"FC VVV",
+"Excelsior",
+"4-2",
+"Oetelmans",
+"5.200",
+"1-0 Peter Ressel, 1-1 Frans Struis, 1-2 Graeme Rutjes, 2-2 (e.d.), 3-2 Mario Verlijsdonk, 4-2 Bert Riether"
+],
+[
+"eerste-divisie-1983-1984",
+"12/05/1984",
+"FC VVV",
+"SC Heracles",
+"3-1",
+"Bannet",
+"2.100",
+"1-0 Remy Reijnierse (pen), 2-0 Frank Verbeek, 3-0 Frans Nijssen, 3-1 Harrie Heine"
+],
+[
+"eerste-divisie-1984-1985",
+"02/02/1985",
+"FC VVV",
+"FC Wageningen",
+"2-4",
+"Bakker",
+"3.500",
+"1-0 Henk Janssen, 2-0 Mario Verlijsdonk, 2-1 Evert Radstaat, 2-2 Bert Gozems (pen), 2-3 Peter Gardien, 2-4 Bert Gozems"
+],
+[
+"eredivisie-1986-1987",
+"12/05/1987",
+"FC Den Haag",
+"VVV",
+"1-1",
+"De Munnik",
+"4.700",
+"1-0 Tony Morley, 1-1 Chris Burhenne"
+],
+[
+"knvb-beker-1988-1989",
+"01/10/1988",
+"DOVO",
+"VVV",
+"3-5",
+""
+],
+[
+"eerste-divisie-1989-1990",
+"15/10/1989",
+"Eindhoven",
+"VVV",
+"2-0",
+"Blom",
+"1.500",
+"1-0 Peter Coumans, 2-0 Marc Scheepers"
+],
+[
+"eerste-divisie-1990-1991",
+"18/08/1990",
+"Eindhoven",
+"VVV",
+"0-3",
+"Van Riel",
+"2.300",
+"0-1 en 0-2 Jay Driessen, 0-3 Niels Gerestein"
+],
+[
+"eerste-divisie-1990-1991",
+"30/04/1991",
+"VVV",
+"FC Zwolle",
+"5-0",
+"Merks",
+"1.600",
+"1-0 en 2-0 Jeroen Boere, 3-0 Jos van Aerts, 4-0 Stefan Venetiaan, 5-0 Jay Driessen"
+],
+[
+"eredivisie-1991-1992",
+"03/05/1992",
+"VVV",
+"FC Den Haag",
+"2-1",
+"Schuurmans",
+"0",
+"1-0 Tijani Babangida, 2-0 Erwin Vanderbroeck, 2-1 Ton Pattinama"
+],
+[
+"eerste-divisie-1992-1993",
+"05/02/1993",
+"VVV",
+"BVO Emmen",
+"6-0",
+"Van Beek",
+"2.870",
+"1-0 en 2-0 Maurice Graef (pen), 3-0 Geert Braem, 4-0 Jay Driessen, 5-0 Juno Verberne, 6-0 Werner Smits"
+],
+[
+"eredivisie-1993-1994",
+"28/08/1993",
+"VVV",
+"FC Volendam",
+"2-0",
+"Schuurmans",
+"4.000",
+"1-0 Maurice Graef (pen), 2-0 Geert Braem"
+],
+[
+"eredivisie-1993-1994",
+"11/09/1993",
+"sc Heerenveen",
+"VVV",
+"1-0",
+"Luijten",
+"12.000",
+"1-0 Piet Keur"
+],
+[
+"eredivisie-1993-1994",
+"16/10/1993",
+"VVV",
+"MVV",
+"1-7",
+"Luinge",
+"6.680",
+"0-1 Richard Roelofsen, 0-2 Maurice Hofman, 0-3 Richard Roelofsen, 0-4 en 0-5 Hans Visser, 0-6 Roberto Lanckohr, 1-6 Louis Laros, 1-7 Hans Visser"
+],
+[
+"eredivisie-1993-1994",
+"13/11/1993",
+"VVV",
+"Willem II",
+"0-0",
+"Sterk",
+"5.650",
+""
+],
+[
+"eredivisie-1993-1994",
+"19/11/1993",
+"VVV",
+"FC Utrecht",
+"1-1",
+"Uilenberg",
+"4.270",
+"0-1 Jean-Paul de Jong, 1-1 Jay Driessen"
+],
+[
+"eredivisie-1993-1994",
+"18/12/1993",
+"VVV",
+"FC Twente",
+"0-0",
+"De Graaf",
+"4.560",
+""
+],
+[
+"eredivisie-1993-1994",
+"21/01/1994",
+"VVV",
+"NAC",
+"1-1",
+"Temmink",
+"6.220",
+"0-1 Pierre van Hooijdonk, 1-1 Roger Polman"
+],
+[
+"eredivisie-1993-1994",
+"05/02/1994",
+"VVV",
+"FC Groningen",
+"1-3",
+"H. van Dijk",
+"4.550",
+"0-1 en 0-2 (pen) Jos Roossien, 1-2 Maurice Graef, 1-3 Michael Reiziger"
+],
+[
+"eredivisie-1993-1994",
+"19/02/1994",
+"Go Ahead Eagles",
+"VVV",
+"2-0",
+"Luijten",
+"5.000",
+"1-0 Gijs Steinmann, 2-0 Toine Rorije"
+],
+[
+"eredivisie-1993-1994",
+"05/03/1994",
+"Willem II",
+"VVV",
+"3-0",
+"Elburg",
+"6.040",
+"1-0 Marc van Hintum (pen), 2-0 Marc Latupeirissa, 3-0 Earnie Stewart"
+],
+[
+"eredivisie-1993-1994",
+"19/03/1994",
+"MVV",
+"VVV",
+"0-0",
+"Uilenberg",
+"5.700",
+""
+],
+[
+"eredivisie-1993-1994",
+"26/03/1994",
+"VVV",
+"Sparta",
+"1-4",
+"Zuidema",
+"4.780",
+"0-1 Arjan van der Laan, 0-2 Winston Bogarde, 0-3 Nico Jalink, 1-3 Maurice Graef, 1-4 Dennis de Nooijer"
+],
+[
+"eredivisie-1993-1994",
+"23/04/1994",
+"VVV",
+"Roda JC",
+"2-2",
+"Van Vliet",
+"5.940",
+"1-0 Pieter van Leenders, 1-1 Barry van Galen, 2-1 Gène Hanssen, 2-2 Mark Luijpers"
+],
+[
+"knvb-beker-1993-1994",
+"09/10/1993",
+"VVV Venlo",
+"Geldrop",
+"5-3",
+""
+],
+[
+"knvb-beker-2000-2001",
+"21/09/2000",
+"SV TOP",
+"VVV Venlo ***",
+"0-0",
+""
+],
+[
+"knvb-beker-2000-2001",
+"31/10/2000",
+"VVV Venlo",
+"TOP Oss",
+"3-2",
+""
+],
+[
+"knvb-beker-2000-2001",
+"27/01/2001",
+"VVV Venlo",
+"SC Heerenveen",
+"0-1",
+""
+],
+[
+"knvb-beker-2001-2002",
+"25/10/2001",
+"FC Den Bosch",
+"VVV Venlo",
+"4-3",
+""
+],
+[
+"knvb-beker-2002-2003",
+"11/10/2002",
+"VVV Venlo",
+"FC Eindhoven",
+"1-0",
+""
+],
+[
+"knvb-beker-2002-2003",
+"03/12/2002",
+"VVV Venlo",
+"AGOVV",
+"1-2",
+""
+],
+[
+"knvb-beker-2003-2004",
+"23/09/2003",
+"Excelsior",
+"VVV Venlo",
+"2-0",
+""
+],
+[
+"eerste-divisie-2004-2005",
+"01/09/2004",
+"VVV-Venlo",
+"Haarlem",
+"1-1",
+"Koopman",
+"4.020",
+"0-1 Arturo ten Heuvel, 1-1 John van Loenhout"
+],
+[
+"knvb-beker-2004-2005",
+"07/08/2004",
+"Rijnsburgse Boys",
+"VVV Venlo",
+"1-2",
+""
+],
+[
+"knvb-beker-2004-2005",
+"21/09/2004",
+"VVV Venlo",
+"Feyenoord 2",
+"0-2",
+""
+],
+[
+"eerste-divisie-2005-2006",
+"13/02/2006",
+"VVV-Venlo",
+"FC Zwolle",
+"1-0",
+"Van Hulten",
+"3.350",
+"1-0 Dirk-Jan Derksen"
+],
+[
+"knvb-beker-2005-2006",
+"09/08/2005",
+"OJC Rosmalen",
+"VVV Venlo",
+"0-6",
+""
+],
+[
+"knvb-beker-2005-2006",
+"20/09/2005",
+"Excelsior Maassluis",
+"VVV Venlo",
+"1-4",
+""
+],
+[
+"knvb-beker-2006-2007",
+"19/09/2006",
+"De Graafschap",
+"VVV Venlo",
+"3-1",
+""
+],
+[
+"knvb-beker-2007-2008",
+"26/09/2007",
+"Excelsior",
+"VVV Venlo",
+"3-2",
+""
+],
+[
+"eredivisie-2010-2011",
+"19/01/2011",
+"VVV-Venlo",
+"FC Utrecht",
+"1-2",
+"Haverkort",
+"7.500",
+"0-1 Frank Demouge, 1-1 Ken Leemans, 1-2 Atilla Yildirim"
+],
+[
+"eredivisie-2019-2020",
+"19/01/2020",
+"VVV-Venlo",
+"PSV",
+"1-1",
+"7.059",
+"Makkelie",
+"1-0 Opoku (pen), 1-1 Dumfries"
+],
+[
+"eredivisie-2019-2020",
+"25/01/2020",
+"RKC Waalwijk",
+"VVV-Venlo",
+"1-2",
+"6.103",
+"Vd Graaf",
+"1-0 Hansson, 1-1 Opoku, 1-2 Darfalu"
+],
+[
+"eredivisie-2019-2020",
+"02/02/2020",
+"VVV-Venlo",
+"FC Utrecht",
+"1-1",
+"6.265",
+"Higler",
+"1-0 Darfalou (pen), 1-1 Gustafson (pen)"
+],
+[
+"eredivisie-2019-2020",
+"08/02/2020",
+"sc Heerenveen",
+"VVV-Venlo",
+"1-1",
+"16.400",
+"Martens",
+"0-1 Opoku (pen), 1-1 Floranus"
+],
+[
+"eredivisie-2019-2020",
+"14/02/2020",
+"VVV-Venlo",
+"Heracles Almelo",
+"1-0",
+"6.594",
+"Oostrom",
+"1-0 Post"
+],
+[
+"eredivisie-2019-2020",
+"22/02/2020",
+"FC Groningen",
+"VVV-Venlo",
+"0-1",
+"16.734",
+"Kuipers",
+"0-1 Darfalou"
+],
+[
+"eredivisie-2019-2020",
+"29/02/2020",
+"VVV-Venlo",
+"Fortuna Sittard",
+"0-0",
+"7.115",
+"Makkelie",
+""
+],
+[
+"eredivisie-2019-2020",
+"07/03/2020",
+"FC Emmen",
+"VVV-Venlo",
+"3-0",
+"8.100",
+"Mulder",
+"1-0 Laursen, 2-0 Kolar, 3-0 Laursen"
+],
+[
+"eredivisie-2019-2020",
+"15/03/2020",
+"VVV-Venlo",
+"AZ",
+"",
+"",
+"",
+"Niet gespeeld"
+],
+[
+"eredivisie-2019-2020",
+"21/03/2020",
+"PEC Zwolle",
+"VVV-Venlo",
+"",
+"",
+"",
+"Niet gespeeld"
+],
+[
+"eredivisie-2019-2020",
+"04/04/2020",
+"VVV-Venlo",
+"Willem II",
+"",
+"",
+"",
+"Niet gespeeld"
+],
+[
+"eredivisie-2019-2020",
+"11/04/2020",
+"Feyenoord",
+"VVV-Venlo",
+"",
+"",
+"",
+"Niet gespeeld"
+],
+[
+"eredivisie-2019-2020",
+"23/04/2020",
+"FC Twente",
+"VVV-Venlo",
+"",
+"",
+"",
+"Niet gespeeld"
+],
+[
+"eredivisie-2019-2020",
+"26/04/2020",
+"VVV-Venlo",
+"ADO Den Haag",
+"",
+"",
+"",
+"Niet gespeeld"
+],
+[
+"eredivisie-2019-2020",
+"03/05/2020",
+"Ajax",
+"VVV-Venlo",
+"",
+"",
+"",
+"Niet gespeeld"
+],
+[
+"eredivisie-2019-2020",
+"10/05/2020",
+"VVV-Venlo",
+"Sparta Rotterdam",
+"",
+"",
+"",
+"Niet gespeeld"
+],
+[
+"knvb-beker-2020-2021",
+"06/10/2020",
+"HHC Hardenberg (III) **",
+"GVVV (III)",
+"3-2",
+"Ris",
+"1-0 Hemmink, 2-0 Van der Leij, 2-1 Ties (pen), 2-2 Ten Teije, 3-2 Hemmink"
+],
+[
+"knvb-beker-2020-2021",
+"27/10/2020",
+"VVV-Venlo",
+"FC Den Bosch (II)",
+"4-2",
+"Gerrets",
+"0-1 Postema, 1-1 Giakoumakis, 2-1 Arias, 3-1 Giakoumakis (pen), 3-2 Postema, 4-2 Pachonik"
+],
+[
+"knvb-beker-2020-2021",
+"16/12/2020",
+"Almere City FC (II)",
+"VVV-Venlo",
+"1-4",
+"Nijhuis",
+"1-0 Gelmi (e.d.), 1-1 Van Crooy, 1-2 Arias, 1-3 Linthorst, 1-4 Arias"
+],
+[
+"knvb-beker-2020-2021",
+"21/01/2021",
+"VVV-Venlo",
+"Go Ahead Eagles (II)",
+"1-0",
+"Martens",
+"1-0 Bastiaans"
+],
+[
+"knvb-beker-2020-2021",
+"17/02/2021",
+"NEC (II)",
+"VVV-Venlo **",
+"1-2",
+"Manschot",
+"0-1 Giakoumakis,1-1 Janga, 1-2 Shabani"
+],
+[
+"knvb-beker-2020-2021",
+"02/03/2021",
+"Vitesse",
+"VVV-Venlo",
+"2-0",
+"Lindhout",
+"1-0 Broja, 2-0 Tannane"
+],
+[
+"knvb-beker-2021-2022",
+"21/09/2021",
+"GVVV **",
+"VVOG",
+"3-1"
+],
+[
+"knvb-beker-2021-2022",
+"26/10/2021",
+"NAC Breda ***",
+"VVV-Venlo",
+"1-1"
+],
+[
+"knvb-beker-2021-2022",
+"27/10/2021",
+"GVVV",
+"Sparta Rotterdam",
+"0-2"
+],
+[
+"knvb-beker-2025-2026",
+"23/09/2025",
+"RBC",
+"GVVV",
+"0-1",
+"",
+"",
+""
+],
+[
+"knvb-beker-2025-2026",
+"28/10/2025",
+"GVVV",
+"De Graafschap",
+"4-2",
+"",
+"",
+""
+],
+[
+"knvb-beker-2025-2026",
+"28/10/2025",
+"VVV-Venlo",
+"sc Heerenveen",
+"0-3",
+"",
+"",
+""
+],
+[
+"knvb-beker-2025-2026",
+"16/12/2025",
+"PSV",
+"GVVV",
+"3-0",
+"",
+"",
+""
+]
+]
+}

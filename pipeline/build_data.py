@@ -1004,6 +1004,90 @@ for i, m in enumerate(_d['matches']):
         if 'i' in e and _d['players'][e['i']]['n'] == e.get('p'): del e['p']
 _d['fmt'] = 2
 
+# ---------- voetbalarchieven.nl: ontbrekende toeschouwers, scheidsrechters en scoreverlopen (profperiode) ----------
+# Toeschouwers en scheidsrechter: één bron volstaat (besluit Dave 06-12-2026). Scoreverloop: alleen als de
+# VVV-doelpuntenmakers per speler kloppen met de doelpunten in de opstelling (tweede bron).
+_VPF = 'voetbalarchieven_prof.json'
+if os.path.exists(_VPF):
+    import unicodedata as _ud, difflib as _dl
+    def _asc(s): return _ud.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower().strip()
+    def _verloop(txt, thuis_vvv):
+        if not txt or not re.search(r'\d+-\d+', txt): return None
+        txt = re.sub(r'\((?:sr|ts)[^)]*\)', '', txt).replace('(e.d)', '(e.d.)').strip().rstrip(',')
+        ev, prev = [], (0, 0)
+        for part in re.split(r',\s*(?=\d+-\d+)', txt.replace('. ', ', ')):
+            mm = re.match(r'((?:\d+-\d+(?:\s*\(pen\))?(?:,\s*|\s+en\s+))*\d+-\d+)\s*(.*)$', part.strip().rstrip(','))
+            if not mm: return None
+            naam, f = mm.group(2).strip(), None
+            pens = re.findall(r'(\d+-\d+)\s*\(pen\)', mm.group(1))
+            if '(pen)' in naam: f = 'pen'; naam = naam.replace('(pen)', '').strip()
+            if '(e.d.)' in naam: f = 'ed'; naam = naam.replace('(e.d.)', '').strip()
+            if naam.lower() in ('onbekend', '?'): naam = ''
+            for st in re.findall(r'\d+-\d+', mm.group(1)):
+                a, b = map(int, st.split('-'))
+                if (a, b) == (prev[0] + 1, prev[1]): kant = 0
+                elif (a, b) == (prev[0], prev[1] + 1): kant = 1
+                else: return None
+                e = {'v': 1 if (kant == 0) == thuis_vvv else 0, 's': [a, b]}
+                ff = 'pen' if st in pens else f
+                if ff: e['f'] = ff
+                if naam and ff != 'ed': e['p'] = naam
+                elif naam: e['p_ed'] = naam
+                ev.append(e); prev = (a, b)
+        return ev
+    _vrows = []
+    for _r in json.load(open(_VPF, encoding='utf-8'))['rijen']:
+        _rest = _r[5:]
+        _ref = _att = None
+        if len(_r) == 8: _ref, _att, _vl = _rest
+        elif len(_r) == 7: _att, _vl = _rest
+        else: _vl = _rest[-1] if _rest else ''
+        _vrows.append({'d': date(*map(int, reversed(_r[1].split('/')))), 'h': _r[2], 'u': _r[4].replace(' ', ''), 'ref': _ref, 'att': _att, 'vl': _vl})
+    _scheids = collections.defaultdict(lambda: collections.defaultdict(list))   # achternaam -> naam -> jaren
+    for _m in _d['matches']:
+        if _m.get('rf'): _scheids[_asc(_m['rf']).split()[-1]][_m['rf']].append(int(_m['d'][:4]))
+    def _scheidsnaam(n, jaar):
+        n = re.sub(r'([A-Z]\.)\s+(?=[A-Z]\.)', r'\1', n.strip()).replace('v. ', 'van ')
+        sur = _asc(n).split()[-1] if n else ''
+        kand = {k: v for k, v in _scheids.get(sur, {}).items() if any(abs(j - jaar) <= 4 for j in v)}
+        if len(kand) == 1: return next(iter(kand))
+        return n
+    _nvp = collections.Counter(); _vp_afwijk = []
+    for _m in _d['matches']:
+        if _m.get('tp') == 'A' or _m['c'] in 'VX' or _m['d'] < '1954-08': continue
+        _need_ev = len(_m.get('ev') or []) < _m['gf'] + _m['ga']
+        if _m.get('a') and _m.get('rf') and not _need_ev: continue
+        _md = date.fromisoformat(_m['d'])
+        _sc = f"{_m['gf']}-{_m['ga']}" if _m['h'] else f"{_m['ga']}-{_m['gf']}"
+        _x = next((x for x in _vrows if abs((x['d'] - _md).days) <= 1 and ('VVV' in x['h']) == bool(_m['h']) and x['u'].startswith(_sc)), None)
+        if not _x: continue
+        _m.setdefault('src', {})
+        if not _m.get('a') and _x['att'] and re.fullmatch(r'[\d.]+', _x['att']):
+            _m['a'] = int(_x['att'].replace('.', '')); _m['src']['a'] = 'voetbalarchieven'; _nvp['toeschouwers'] += 1
+        if not _m.get('rf') and _x['ref'] and _x['ref'] not in ('-', '?'):
+            _m['rf'] = _scheidsnaam(_x['ref'], _md.year); _m['src']['rf'] = 'voetbalarchieven'; _nvp['scheidsrechters'] += 1
+        if _need_ev and _m.get('lu'):
+            _ev = _verloop(_x['vl'], bool(_m['h']))
+            if not _ev or len(_ev) != _m['gf'] + _m['ga']: continue
+            _lug = {l[0]: (l[2] if len(l) > 2 else 0) for l in _m['lu']}
+            _ok = True; _gebruikt = collections.Counter()
+            for e in _ev:
+                if e['v'] != 1 or e.get('f') == 'ed': continue
+                _n = _asc(e.get('p', ''))
+                _sur = _n.split()[-1] if _n else ''
+                _hits = [i for i in _lug if _sur and _dl.SequenceMatcher(None, _asc(_d['players'][i]['n']).split()[-1], _sur).ratio() >= 0.8]
+                if len(_hits) != 1: _ok = False; break
+                e['i'] = _hits[0]; _gebruikt[_hits[0]] += 1
+            if _ok and all(_gebruikt[i] == g for i, g in _lug.items()) and sum(_gebruikt.values()) == sum(_lug.values()):
+                for e in _ev:
+                    if 'i' in e: e.pop('p', None)
+                    if 'p_ed' in e: e['p'] = e.pop('p_ed')
+                _m['ev'] = _ev; _m['src']['ev'] = 'voetbalarchieven+opstelling'; _nvp['scoreverlopen'] += 1
+            else:
+                _vp_afwijk.append(f"{_m['d']} {_m['o']}: voetbalarchieven {_x['vl']}")
+    print('voetbalarchieven aangevuld:', dict(_nvp), '| scoreverloop wijkt af van opstelling:', len(_vp_afwijk))
+    open('voetbalarchieven_afwijkingen.txt', 'w', encoding='utf-8').write('\n'.join(_vp_afwijk) + '\n')
+
 # ---------- amateurtijd (pipeline/amateur/wedstrijden.json) ----------
 # Voor de amateurtijd is één bron voldoende (afspraak met Dave); zulke duels krijgen een_bron=true.
 _AM = 'amateur/wedstrijden.json'

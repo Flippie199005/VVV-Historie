@@ -86,6 +86,12 @@ r = [f"- {p['n']}" for p in sorted(P, key=lambda p: p['n']) if not p.get('pos')
      and any(l[0] == i for i, p2 in [(P.index(p), p)] for m in offB for l in m.get('lu', []))]
 secties.append(('Spelers zonder positie', 'Spelers met minstens één officieel duel in het betaald voetbal. Aanvullen in pipeline/pos_fix.txt.', r))
 
+_vaf = os.path.join(HIER, 'voetbalarchieven_afwijkingen.txt')
+if os.path.exists(_vaf):
+    r = ['- ' + x for x in open(_vaf, encoding='utf-8').read().splitlines() if x.strip()]
+    secties.append(('Scoreverloop voetbalarchieven.nl wijkt af van de opstelling',
+                    'Het scoreverloop is niet overgenomen omdat de VVV-doelpuntenmakers niet kloppen met de doelpunten in de opstelling. Uitzoeken welke bron gelijk heeft (Delpher).', r))
+
 tellers = {
     'officiële duels (betaald voetbal)': len(offB),
     'zonder toeschouwers': len(zonder(lambda m: m.get('a'))),

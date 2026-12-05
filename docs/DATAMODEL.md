@@ -97,7 +97,7 @@ Algemene afspraken
 | `prijs` | tekst | gewonnen prijs bij deze wedstrijd buiten de gewone competities, bijv. `"Zilveren Bal"` (finale 29-08-1954); komt als `prijs` in de tijdlijn |
 | `stadion` | tekst | stadion en plaats, bijv. `"Sportpark De Berckt, Baarlo"` (voorlopig alleen bij Sportclub Venlo '54) |
 | `competitie` | tekst | naam van de competitie als die afwijkt van het type, bijv. `"NBVB"` of `"1e Klasse C"` |
-| `src` | object | per veld de bron: `TM` Transfermarkt, `VB` voetbal.com, `TM+VB` beide, `site` clubarchief |
+| `src` | object | per veld de bron: `TM` Transfermarkt, `VB` voetbal.com, `TM+VB` beide, `site` clubarchief, `voetbalarchieven` voetbalarchieven.nl (bij `a` en `rf`: aangevuld waar het veld ontbrak; bij `ev`: `voetbalarchieven+opstelling` = scoreverloop van voetbalarchieven.nl, doelpuntenmakers gecontroleerd tegen de opstelling, zonder minuten) |
 
 ### Opstelling `lu`
 Lijst van regels `[speler, basis, goals, geel, rood, wisselminuut]`.
