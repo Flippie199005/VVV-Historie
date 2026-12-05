@@ -424,12 +424,13 @@ if os.path.exists('knvb_najaar1954.json'):
         if _ev: assert _st == ([_w['gf'], _w['ga']] if _w['h'] else [_w['ga'], _w['gf']]), _w['d']
         _rec = {'d': _w['d'], 's': '1954-1955', 'c': 'V', 'h': _w['h'], 'o': _w['o'],
                 'n': f"VVV - {_w['o']}" if _w['h'] else f"{_w['o']} - VVV", 'gf': _w['gf'], 'ga': _w['ga'],
-                'a': _w.get('a'), 'tr': '', 'src': {'m': 'zilveren_bal_1954'}, 'note': _w.get('note', ''), 'lu': [], 'ev': _ev or None,
+                'a': _w.get('a'), 'tr': '', 'src': {'m': 'zilveren_bal_1954'}, 'note': _w.get('note', ''), 'lu': [[pid(_n), 1] + ([sum(1 for _g in _w['goals'] if _g[1] == 1 and _g[2] == _n)] if any(_g[1] == 1 and _g[2] == _n for _g in _w['goals']) else []) for _n in _w.get('lu', [])], 'ev': _ev or None,
                 'rd': _w['rd'], 'competitie': _ZB['competitie'], 'bronnen': _ZB['bronnen'][:1] if _w.get('een_bron') else _ZB['bronnen']}
         _rec['soort'] = _ZB.get('soort', 'toernooi'); _rec['toernooi'] = 'Zilveren Bal'
         for _k in ('ht', 'rf', 'stadion', 'prijs', 'pen'):
             if _w.get(_k): _rec[_k] = _w[_k]
         if _w.get('een_bron'): _rec['een_bron'] = True
+        if _w.get('lu_bron'): _rec['src']['lu'] = _w['lu_bron']
         M.append(_rec)
     print('KNVB najaar 1954:', len(_KN['wedstrijden']), 'wedstrijden; Zilveren Bal:', len((_ZB or {}).get('wedstrijden', [])))
 # zelfde dag: het duel van Sportclub Venlo '54 (ploeg) eerst, zodat vaste wedstrijd-ID's (datum, tweede duel datum-2)
