@@ -548,9 +548,9 @@ if not any(r['n'] == 'Tom Davis' for r in STAFF):   # trainer VVV juli 1947 - be
                              'Na een half jaar kreeg hij van het Venlose gemeentebestuur geen vestigingsvergunning en keerde hij terug naar Engeland.'})
 if not any(r['n'] == 'Toon van Beek' for r in STAFF):   # trainer VVV 1948-1954 (amateurtijd), opgave Dave
     STAFF.append({'n': 'Toon van Beek', 'b': '1914-08-03', 'gp': "'s-Hertogenbosch", 'dd': '1987-11-13', 'dp': "'s-Hertogenbosch", 'f': 'T', 'l': 'Nederland',
-                  's': [f'{y}-{y + 1}' for y in range(1948, 1954)], 'u': '',
+                  's': [f'{y}-{y + 1}' for y in range(1947, 1954)], 'u': '',
                   'src': [('opgave Dave', ''), ('nl.wikipedia – Toon van Beek (levensdata)', '')],
-                  'notitie': 'Trainer van VVV van 1948 tot 1954 (amateurtijd); opgevolgd door Arend Koolen.'})
+                  'notitie': 'Trainer van VVV van 1948 tot 1954 (amateurtijd); opgevolgd door Arend Koolen. Nam vermoedelijk begin 1948 het stokje over van Tom Davis (nog niet bevestigd).'})
 if not any(r['n'] == 'Arend Koolen' for r in STAFF):   # trainer VVV (amateurs) tot nov 1954, daarna tweede elftal (opgave Dave)
     STAFF.append({'n': 'Arend Koolen', 'b': '1917-05-25', 'gp': 'Strijp (Eindhoven)', 'dd': '1996-05-08', 'dp': 'Eindhoven', 'f': 'T', 'l': 'Nederland', 's': ['1954-1955'], 'u': '',
                   'src': [('opgave Dave', ''), ('nl.wikipedia – Arend Koolen (levensdata)', '')],
@@ -971,6 +971,7 @@ if os.path.exists(_AM):
         _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'rd', 'plaats', 'competitie') if _w.get(k) not in (None, '')}
         _r['o'] = clubnaam(_r['o'], _w.get('seizoen'))
         _trn = _AMJ.get('trainers', {}).get(_w.get('seizoen', ''))
+        if _w.get('seizoen') == '1947-1948' and _w.get('d', '') >= '1948-01-01': _trn = 'Toon van Beek'   # vermoedelijk opvolger van Davis
         if _trn: _r['tr'] = _trn
         if _w.get('seizoen'): _r['s'] = _w['seizoen']
         _r['tp'] = 'A'
