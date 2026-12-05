@@ -39,6 +39,7 @@ scheidsrechters en een tijdlijn (zie `docs/DATAMODEL.md`). Gebruik die in plaats
 Toon bij `zeker: false` een voorbehoud ("volgens bekende opstellingen").
 Amateurtijd (vóór 1954) en betaald voetbal staan bij spelers apart (`amateur`, `betaald`) met een
 gecombineerd `totaal`; laat de bezoeker kunnen schakelen. Standaard: betaald voetbal.
+Amateurduels met `een_bron: true` tonen met de vermelding van de bron (veld `bronnen`).
 
 ## Overgangssituatie (nu)
 De huidige `site/index.html` rekent nog zelf: functies als `unpack`, `prep`, `milestones`,

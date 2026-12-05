@@ -784,6 +784,29 @@ for i, m in enumerate(_d['matches']):
     for e in m.get('ev', []):
         if 'i' in e and _d['players'][e['i']]['n'] == e.get('p'): del e['p']
 _d['fmt'] = 2
+
+# ---------- amateurtijd (pipeline/amateur/wedstrijden.json) ----------
+# Voor de amateurtijd is één bron voldoende (afspraak met Dave); zulke duels krijgen een_bron=true.
+_AM = 'amateur/wedstrijden.json'
+if os.path.exists(_AM):
+    _am = []
+    for _w in json.load(open(_AM, encoding='utf-8'))['wedstrijden']:
+        if _w.get('status') not in ('één bron', 'bevestigd'): continue
+        _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'plaats') if _w.get(k) not in (None, '')}
+        _r['tp'] = 'A'
+        _r['c'] = _w.get('c') or 'O'
+        if _w.get('ev'): _r['ev'] = [{k: v for k, v in e.items() if k != 'notitie'} for e in _w['ev']]
+        if _w.get('mp'): _r['mp'] = [{k: v for k, v in e.items() if k != 'notitie'} for e in _w['mp']]
+        _notes = [x for x in (_w.get('note'), _w.get('datum_notitie'), _w.get('c_notitie')) if x]
+        if _notes: _r['note'] = ' '.join(_notes)
+        _r['bronnen'] = [f"{b['naam']} {b.get('datum', '')}".strip() for b in _w.get('bronnen', [])]
+        if len(_r['bronnen']) < 2: _r['een_bron'] = True
+        _r['src'] = {}
+        _am.append(_r)
+    if _am:
+        _d['types'].setdefault('O', 'Type onbekend')
+        _d['matches'] = sorted(_am, key=lambda m: m['d']) + _d['matches']
+        print('amateurduels:', len(_am))
 _s = json.dumps(_d, ensure_ascii=False, separators=(',', ':'))
 open('site/data.json', 'w', encoding='utf-8').write(_s)
 import hashlib

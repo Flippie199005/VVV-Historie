@@ -44,6 +44,7 @@ Algemene afspraken
 | `E` | Europees (Intertoto 1961, 1978) | ja |
 | `V` | Oefenduel | **nee** (wel tonen) |
 | `X` | Niet meegeteld (bijv. gestaakt/geannuleerd) | **nee** |
+| `O` | Type onbekend (vooral amateurtijd: bron zegt niet of het competitie of vriendschappelijk was) | **nee** |
 
 ## Speler (`players[i]`)
 
@@ -65,6 +66,9 @@ Algemene afspraken
 | `d` | `"1954-11-28"` | datum |
 | `c` | `"C"` | wedstrijdtype |
 | `tp` | `"A"` | tijdperk: `A` = amateurtijd (vóór het betaald voetbal, 1903–1954). Ontbreekt = betaald voetbal |
+| `bronnen` | `["Limburger Koerier 1905-12-29"]` | bronnen van een amateurduel |
+| `een_bron` | `true` | gebaseerd op één bron (toegestaan voor de amateurtijd); toon bijv. "bron: één krantenverslag" |
+| `plaats` | `"Roermond"` | speelplaats, als bekend |
 | `h` | `1` / `0` | 1 = VVV speelt thuis, 0 = uit |
 | `o` | `"Ajax"` | tegenstander |
 | `gf`, `ga` | `3`, `2` | doelpunten VVV, doelpunten tegenstander (eindstand) |
@@ -103,7 +107,7 @@ Voorbeeld: `[4, 1, 1]` = speler 4, basis, 1 doelpunt.
 `{"m": "17", "v": 1, "s": [1, 0], "i": 2, "p": "naam", "f": "pen"}`
 - `m` minuut (tekst, ook `"45+2"`), `v` 1 = doelpunt VVV, 0 = tegenstander
 - `s` stand na dit doelpunt als `[thuis, uit]`
-- `i` speler-index (alleen VVV), `p` naam (tegenstander, of als die afwijkt), `f` `"pen"` strafschop, `"ed"` eigen doelpunt
+- `i` speler-index (alleen VVV), `p` naam (tegenstander, of als die afwijkt; in de amateurtijd soms alleen een initiaal of omschrijving), `f` `"pen"` strafschop, `"ed"` eigen doelpunt
 
 ### Kaarten `cd`
 `{"m": "35", "p": "De la Cruz", "v": 0, "k": "y"}` — `k`: `y` geel, `yr` tweede geel, `r` rood.

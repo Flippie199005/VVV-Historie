@@ -21,7 +21,9 @@ tweede bron ze noemt. Haal dan `status` weg en draai `build_beelden.py`.
 
 ## Werkwijze
 - Bijwerken na een wedstrijd: volg `docs/UPDATE.md`. Dat is de enige updateprocedure.
-- Gegevens alleen opnemen als twee onafhankelijke bronnen ze bevestigen.
+- Gegevens alleen opnemen als twee onafhankelijke bronnen ze bevestigen. Uitzondering: voor de
+  amateurtijd (vóór 1954) is één bron genoeg; zulke duels krijgen `een_bron: true`. Brondata:
+  `pipeline/amateur/wedstrijden.json`.
 - Telregels:
   - oefenduels (`V`) worden getoond maar tellen niet mee voor jubilea/mijlpalen/records;
   - KNVB-beker telt mee; Intertoto 1961 en 1978 telt als officieel Europees;
