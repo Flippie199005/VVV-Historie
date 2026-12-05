@@ -31,6 +31,7 @@ Algemene afspraken
 | `squads` | object | selecties per seizoen |
 | `squad` | object | huidige selectie (met rugnummers) |
 | `tables` | object seizoen → stand | eindstand/actuele stand per seizoen |
+| `seizoen_delen` | object seizoen → lijst | seizoenen waarin twee clubs/bonden na elkaar speelden (alleen 1954-1955: deel `NBVB` = Sportclub Venlo '54, deel `KNVB` = VVV). Per deel: `deel`, `ploeg`, `bond`, `competitie`, `van`, `tot`, `trainer`?, `notitie`?, `stand` (zelfde vorm als `tables[s]`, of de tekst `"tables"` = gebruik `tables[s]`), `wedstrijden` (wedstrijd-ID's), `selectie` (`{i, id, naam, pos, officieel, oefen, goals}`). Bedoeld voor een keuze NBVB/KNVB bij dat seizoen; wedstrijden van een deel zijn ook te herkennen aan `ploeg` |
 | `clubaliassen` | object andere schrijfwijze → clubnaam | bijv. `"AFC Ajax": "Ajax"`. Alle clubnamen in `matches`, `tables`, `fixtures` en `clubs` zijn al gelijkgetrokken (bron: `pipeline/club_aliassen.json`), dus een clubnaam in een stand is altijd dezelfde als bij de wedstrijden. Dit veld is alleen nodig om zoekopdrachten op een oude schrijfwijze te laten werken |
 | `clubs` | object clubnaam → info | land en status van tegenstanders |
 | `ccol` | object clubnaam → [kleur1, kleur2] | clubkleuren (hex) voor badges |

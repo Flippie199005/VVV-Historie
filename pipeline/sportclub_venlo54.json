@@ -376,7 +376,8 @@
      0,
      "I46"
     ]
-   ]
+   ],
+   "note": "Eerste Fortuna-doelpunt: Wikipedia Jo Dingena, RSSSF Henk Angenent."
   },
   {
    "d": "1954-10-02",
@@ -767,7 +768,7 @@
     [
      "35",
      1,
-     "Gerrit Akkermans"
+     "Hay Lamberts"
     ],
     [
      "79",
@@ -816,10 +817,11 @@
     [
      "Gerrit Akkermans",
      1,
-     2
+     1
     ],
     [
      "Hay Lamberts",
+     1,
      1
     ],
     [
@@ -839,7 +841,8 @@
      0,
      "I46"
     ]
-   ]
+   ],
+   "note": "Tweede Venlo-doelpunt (35') volgens RSSSF en venlonaren.net van Hay Lamberts; Wikipedia geeft het aan Gerrit Akkermans."
   },
   {
    "d": "1954-11-07",
@@ -923,7 +926,8 @@
      "Harry Kleijntjes",
      1
     ]
-   ]
+   ],
+   "note": "Eerste Venlo-doelpunt (50', strafschop): Wikipedia en venlonaren.net Gerrit Akkermans, RSSSF Ton van den Hurk."
   },
   {
    "d": "1954-11-14",
@@ -1014,7 +1018,7 @@
    "ht": "0-2",
    "a": 12000,
    "stadion": "Stadion Feijenoord, Rotterdam",
-   "note": "Thuiswedstrijd van Sportclub Venlo '54, gespeeld in De Kuip in Rotterdam (BVC Rotterdam kreeg voor het eerst toestemming om daar te spelen). RSSSF en venlonaren.net noteren hem als Rotterdam – Venlo.",
+   "note": "Thuiswedstrijd van Sportclub Venlo '54, gespeeld in De Kuip in Rotterdam (BVC Rotterdam kreeg voor het eerst toestemming om daar te spelen). Wikipedia en de RSSSF-kruistabel noteren Venlo als thuisploeg; de RSSSF-uitslagenlijst (21 nov) en venlonaren.net noteren Rotterdam – Venlo.",
    "goals": [
     [
      "1",
@@ -1112,5 +1116,116 @@
    "n": "Jo van den Wildenberg",
    "b": null
   }
- ]
+ ],
+ "stand": {
+  "competitie": "NBVB 1954 (afgebroken na 11 speelronden)",
+  "bronnen": [
+   "voetbalarchieven.nl – NBVB 1954 (afgebroken competitie)",
+   "venlonaren.net – Statistieken VVV-Venlo seizoen 1954-55"
+  ],
+  "notitie": "RSSSF wijkt af bij Fortuna '54 (28-20), Rapid '54 (3-5-3) en Utrecht (30-30); venlonaren.net noemt Amsterdam 27-13 (met 16 tegen klopt het totaal: 229-229).",
+  "rijen": [
+   [
+    1,
+    "Fortuna '54",
+    11,
+    7,
+    3,
+    1,
+    30,
+    21
+   ],
+   [
+    2,
+    "BVC Amsterdam",
+    10,
+    6,
+    2,
+    2,
+    27,
+    16
+   ],
+   [
+    3,
+    "Alkmaar '54",
+    10,
+    4,
+    4,
+    2,
+    21,
+    18
+   ],
+   [
+    4,
+    "BVC Rotterdam",
+    11,
+    4,
+    4,
+    3,
+    23,
+    17
+   ],
+   [
+    5,
+    "Rapid '54",
+    11,
+    4,
+    3,
+    4,
+    27,
+    28
+   ],
+   [
+    6,
+    "De Graafschap",
+    11,
+    3,
+    5,
+    3,
+    24,
+    30
+   ],
+   [
+    7,
+    "Sportclub Venlo '54",
+    11,
+    1,
+    7,
+    3,
+    16,
+    19
+   ],
+   [
+    8,
+    "BVC Den Haag",
+    11,
+    4,
+    1,
+    6,
+    16,
+    23
+   ],
+   [
+    9,
+    "BVC Utrecht",
+    10,
+    3,
+    1,
+    6,
+    31,
+    32
+   ],
+   [
+    10,
+    "Twentse Profs",
+    10,
+    1,
+    2,
+    7,
+    14,
+    25
+   ]
+  ]
+ },
+ "bond": "NBVB"
 }

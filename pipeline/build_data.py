@@ -983,6 +983,42 @@ for _m in _d['matches']:
     if _m['gf'] + _m['ga'] == 0 and _m['c'] == 'V' and not _ev and not _m.get('lu'): continue  # oefenduel zonder gegevens
     _m['ht'] = f'{_ht[0]}-{_ht[1]}'; _m.setdefault('src', {})['ht'] = 'berekend'; _nht += 1
 print('ruststanden berekend:', _nht)
+# ---------- seizoensdelen (één seizoen, twee clubs: 1954-55 NBVB/KNVB) ----------
+# Een seizoen met seizoen_delen heeft per deel een eigen club, bond, competitie, selectie en stand.
+def _sz(m):
+    if m.get('s'): return m['s']
+    y, mo = int(m['d'][:4]), int(m['d'][5:7]); return f'{y}-{y+1}' if mo >= 7 else f'{y-1}-{y}'
+def _selectie(ms):
+    sel = {}
+    for m in ms:
+        off = m['c'] in 'CBPE'
+        for l in m.get('lu', []):
+            r = sel.setdefault(l[0], {'i': l[0], 'id': _d['players'][l[0]]['id'], 'naam': _d['players'][l[0]]['n'],
+                                      'pos': _d['players'][l[0]].get('pos', ''), 'officieel': 0, 'oefen': 0, 'goals': 0})
+            if off: r['officieel'] += 1; r['goals'] += l[2] if len(l) > 2 else 0
+            else: r['oefen'] += 1
+    return sorted(sel.values(), key=lambda r: ({'K': 0, 'V': 1, 'M': 2, 'A': 3}.get(r['pos'], 4), -r['officieel'], r['naam']))
+_d['seizoen_delen'] = {}
+if os.path.exists('sportclub_venlo54.json'):
+    _SV = json.load(open('sportclub_venlo54.json', encoding='utf-8'))
+    _sz0 = '1954-1955'
+    _ms_sv = [m for m in _d['matches'] if m.get('ploeg') == _SV['ploeg']]
+    _ms_vvv = [m for m in _d['matches'] if not m.get('ploeg') and _sz(m) == _sz0]
+    _rows = []
+    for _r in _SV['stand']['rijen']:
+        _pt = 2 * _r[3] + _r[4]
+        _rows.append([str(_r[0]), clubnaam(_r[1], _sz0), _r[2], _r[3], _r[4], _r[5], _r[6], _r[7], f'{_pt}:{2 * _r[2] - _pt}', 1 if _r[1] == _SV['ploeg'] else 0])
+    _off_vvv = [m['d'] for m in _ms_vvv if m['c'] in 'CBPE']
+    _d['seizoen_delen'][_sz0] = [
+        {'deel': 'NBVB', 'ploeg': _SV['ploeg'], 'bond': 'NBVB', 'competitie': _SV['stand']['competitie'],
+         'van': min(m['d'] for m in _ms_sv), 'tot': max(m['d'] for m in _ms_sv), 'trainer': _SV['trainer'],
+         'stand': {'src': ', '.join(_SV['stand']['bronnen']), 'notitie': _SV['stand']['notitie'], 'rows': _rows},
+         'wedstrijden': [m['d'] for m in _ms_sv], 'selectie': _selectie(_ms_sv)},
+        {'deel': 'KNVB', 'ploeg': 'VVV', 'bond': 'KNVB', 'competitie': _d['levels'].get(_sz0, ''),
+         'van': min(_off_vvv), 'tot': max(_off_vvv), 'stand': 'tables',
+         'notitie': "Na de fusie van NBVB en KNVB (25-11-1954) en van Sportclub Venlo '54 met VVV (26-11-1954). De KNVB-duels van VVV uit september-november 1954 ontbreken nog.",
+         'wedstrijden': [m['d'] for m in _ms_vvv], 'selectie': _selectie(_ms_vvv)}]
+    print('seizoensdelen:', {k: [x['deel'] + ':' + str(len(x['selectie'])) for x in v] for k, v in _d['seizoen_delen'].items()})
 _s = json.dumps(_d, ensure_ascii=False, separators=(',', ':'))
 open('site/data.json', 'w', encoding='utf-8').write(_s)
 import hashlib
