@@ -172,6 +172,9 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   // selectieregel zonder id: op naam gekoppeld
   await go(nw,'#/seizoen/1954-1955/knvb-najaar/selectie');const ak=[...nw.document.querySelectorAll('a.sq')].find(a=>/Arend Koolen/.test(a.textContent));ok(ak&&ak.getAttribute('href')==='#/speler/arend-koolen'&&/twijfelachtig/.test(ak.textContent),'Arend Koolen klikbaar in selectie KNVB-najaar, met notitie');
   await go(nw,'#/speler/arend-koolen');ok(/Trainer/.test(txt(nw,'#main'))&&/1954-1955/.test(txt(nw,'#main .sec'))&&/amateurcompetitie/.test(txt(nw,'#main')),'persoonspagina Arend Koolen: trainer 1954-1955 met notitie');
+  // amateurstanden (tables[s].amateur, competitie), ook seizoenen zonder wedstrijden
+  await go(nw,'#/seizoen/1922-1923');ok(/Amateurtijd · 2e klasse Zuid B/.test(txt(nw,'.hero'))&&/1e ?van 10 in de 2e klasse Zuid B/.test(txt(nw,'.hero .kpis'))&&/Eindstand 2e klasse Zuid B/.test(txt(nw,'#main'))&&/Amateurcompetitie: telt niet mee/.test(txt(nw,'#main')),'1922-1923: amateurstand met competitie en plek: '+txt(nw,'.hero').slice(0,120));
+  await go(nw,'#/seizoenen');const r25=[...nw.document.querySelectorAll('tbody tr')].find(tr=>/^1925-1926/.test(tr.textContent.trim()));ok(r25&&/2e klasse B/.test(r25.textContent)&&/amateur/.test(r25.textContent),'overzicht: 1925-1926 met competitie en label amateur');
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs
