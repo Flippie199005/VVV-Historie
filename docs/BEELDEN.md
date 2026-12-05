@@ -70,7 +70,7 @@ publiceert de site niet.
 | `id` | persoon: ID uit `personen_ids.tsv` (bijv. `huub-vercoulen`); wedstrijd: datum, een tweede wedstrijd op dezelfde dag `datum-2`; seizoen: `1975-1976`; club: naam zoals in `data.json` |
 | `hoofd` | `true` = dit is het hoofdbeeld voor dit onderwerp (max. één per onderwerp) |
 | `positie` | waar de persoon staat, bijv. `staand, 3e van links` |
-| `rol` | `clublogo`: dit beeld is het logo van die club (ook VVV-Venlo) in een periode. Alleen bij type `club`, met `van` en optioneel `tot` als seizoen (`"1966-1967"`; zonder `tot` = tot nu). Periodes van één club mogen niet overlappen. Uitvoer: `clublogo` in `beelden.json` |
+| `rol` | `clublogo`: dit beeld is het VVV-logo in een periode. Alleen bij type `club` met id `VVV-Venlo`, met `van` en optioneel `tot` als seizoen (`"1966-1967"`; zonder `tot` = tot nu). Periodes mogen niet overlappen. Uitvoer: `site/clublogos.json` |
 | `bijschrift`, `thumb` | afwijkend bijschrift of uitsnede voor dit onderwerp |
 | `van`, `tot` | bij `rol: clublogo`: eerste en laatste seizoen van dat logo |
 
@@ -78,6 +78,12 @@ Voorbeeld logo per periode:
 ```json
 {"type": "club", "id": "VVV-Venlo", "rol": "clublogo", "van": "1966-1967", "tot": "1984-1985"}
 ```
+
+## Logo's van tegenstanders
+Die horen **niet** in de beeldbank: het zijn sitebestanden. Ze staan in `site/logos/` en worden
+beschreven in `pipeline/clublogos.json` (per club `{bestand, van?, tot?}`). De beeldbank bevat
+alleen logo's van VVV zelf. `build_beelden.py` maakt van beide samen `site/clublogos.json`:
+`{club: {standaard: pad, periodes: [{bestand, van, tot, beeld?}]}}`.
 
 ## Uitvoer `site/beelden.json`
 

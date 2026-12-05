@@ -29,6 +29,7 @@ site/            de website zoals hij gepubliceerd wordt (GitHub Pages)
   stats.json     kant-en-klare statistieken: debuut/afscheid, trainers, scheidsrechters, tijdlijn (Claude, gegenereerd)
   beelden.json   beeldendatabank: alle beelden met koppelingen (Claude, gegenereerd)
   media.json     hoofdbeeld per onderwerp, oud formaat (Claude, gegenereerd)
+  clublogos.json logo per club, ook per periode (Claude, gegenereerd)
   foto/          spelers- en selectiefoto's, webformaat (Claude)
   logos/         clublogo's (Claude)
 docs/            datamodel, updateprocedure, beeldendatabank, beeldbank op R2

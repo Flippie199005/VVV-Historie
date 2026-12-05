@@ -68,7 +68,8 @@ def main():
     b_org, b_web = os.environ['R2_BUCKET_ORIGINELEN'], os.environ['R2_BUCKET_WEB']
     cat = json.load(open(CAT, encoding='utf-8'))
     bekend = {b['sha256']: b for b in cat['beelden'] if b.get('sha256')}
-    nr = max(int(b['id'][1:]) for b in cat['beelden']) if cat['beelden'] else 0
+    # nooit een ID hergebruiken, ook niet van verwijderde records
+    nr = max([int(b['id'][1:]) for b in cat['beelden']] + [cat.get('_hoogste_id_ooit', 0)])
 
     objs = []
     for page in s3.get_paginator('list_objects_v2').paginate(Bucket=b_org, Prefix='inbox/'):
@@ -114,6 +115,7 @@ def main():
             rec['bijschrift'] = s3.get_object(Bucket=b_org, Key=teksten[stam])['Body'].read().decode('utf-8', 'replace').strip()
             s3.delete_object(Bucket=b_org, Key=teksten[stam])
         cat['beelden'].append(rec); bekend[sha] = rec; nieuw += 1
+        cat['_hoogste_id_ooit'] = nr
         s3.delete_object(Bucket=b_org, Key=key)
         # na elk beeld opslaan, zodat een afgebroken run niets kwijtraakt
         json.dump(cat, open(CAT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

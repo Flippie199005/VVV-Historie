@@ -14,7 +14,8 @@ elkaar breken.
   worden bij de volgende update overschreven en breken de controle tussen bronnen.
 - `site/beelden.json`, `site/media.json`, `site/foto/`, `site/logos/` – de beeldendatabank is van
   Claude (zie `docs/BEELDEN.md`). Gebruik `beelden.json` om per speler, wedstrijd, seizoen of
-  club alle beelden te tonen (galerij), en `hoofd` voor de hoofdfoto.
+  club alle beelden te tonen (galerij), en `hoofd` voor de hoofdfoto. Clublogo's (ook per periode)
+  staan in `site/clublogos.json`.
   Wil je een andere uitsnede of extra foto? Zet het in `docs/VERZOEKEN.md`.
 - `pipeline/`, `scripts/`, `.github/`, `docs/DATAMODEL.md`, `docs/UPDATE.md`.
 

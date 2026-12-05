@@ -1,0 +1,190 @@
+{
+ "_uitleg": "Logo's van tegenstanders (sitebestanden, geen onderdeel van de beeldbank). Per club een lijst met periodes: {bestand, van?, tot?} met van/tot als seizoen JJJJ-JJJJ; zonder van/tot = altijd/standaard. VVV-Venlo-logo's staan in de beeldbank (rol clublogo).",
+ "clubs": {
+  "Vitesse": [
+   {
+    "bestand": "logos/vitesse.svg"
+   }
+  ],
+  "MVV Maastricht": [
+   {
+    "bestand": "logos/mvv-maastricht.svg"
+   }
+  ],
+  "Roda JC Kerkrade": [
+   {
+    "bestand": "logos/roda-jc-kerkrade.svg"
+   }
+  ],
+  "Helmond Sport": [
+   {
+    "bestand": "logos/helmond-sport.svg"
+   }
+  ],
+  "NAC Breda": [
+   {
+    "bestand": "logos/nac-breda.svg"
+   }
+  ],
+  "RKC Waalwijk": [
+   {
+    "bestand": "logos/rkc-waalwijk.svg"
+   }
+  ],
+  "TOP Oss": [
+   {
+    "bestand": "logos/top-oss.svg"
+   }
+  ],
+  "Almere City FC": [
+   {
+    "bestand": "logos/almere-city-fc.svg"
+   }
+  ],
+  "De Graafschap": [
+   {
+    "bestand": "logos/de-graafschap.svg"
+   }
+  ],
+  "FC Den Bosch": [
+   {
+    "bestand": "logos/fc-den-bosch.svg"
+   }
+  ],
+  "FC Dordrecht": [
+   {
+    "bestand": "logos/fc-dordrecht.svg"
+   }
+  ],
+  "FC Eindhoven": [
+   {
+    "bestand": "logos/fc-eindhoven.svg"
+   }
+  ],
+  "FC Volendam": [
+   {
+    "bestand": "logos/fc-volendam.svg"
+   }
+  ],
+  "FC Emmen": [
+   {
+    "bestand": "logos/fc-emmen.svg"
+   }
+  ],
+  "Heracles Almelo": [
+   {
+    "bestand": "logos/heracles-almelo.svg"
+   }
+  ],
+  "Feyenoord": [
+   {
+    "bestand": "logos/feyenoord.svg"
+   }
+  ],
+  "PEC Zwolle": [
+   {
+    "bestand": "logos/pec-zwolle.svg"
+   }
+  ],
+  "Excelsior": [
+   {
+    "bestand": "logos/excelsior.svg"
+   }
+  ],
+  "AZ": [
+   {
+    "bestand": "logos/az.svg"
+   }
+  ],
+  "FC Groningen": [
+   {
+    "bestand": "logos/fc-groningen.svg"
+   }
+  ],
+  "Fortuna Sittard": [
+   {
+    "bestand": "logos/fortuna-sittard.svg"
+   }
+  ],
+  "Go Ahead Eagles": [
+   {
+    "bestand": "logos/go-ahead-eagles.svg"
+   }
+  ],
+  "NEC": [
+   {
+    "bestand": "logos/nec.svg"
+   }
+  ],
+  "PSV": [
+   {
+    "bestand": "logos/psv.svg"
+   }
+  ],
+  "SC Cambuur": [
+   {
+    "bestand": "logos/sc-cambuur.svg"
+   }
+  ],
+  "Sparta Rotterdam": [
+   {
+    "bestand": "logos/sparta-rotterdam.svg"
+   }
+  ],
+  "Telstar": [
+   {
+    "bestand": "logos/telstar.svg"
+   }
+  ],
+  "SC Heerenveen": [
+   {
+    "bestand": "logos/sc-heerenveen.svg"
+   }
+  ],
+  "Willem II": [
+   {
+    "bestand": "logos/willem-ii.svg"
+   }
+  ],
+  "ADO Den Haag": [
+   {
+    "bestand": "logos/ado-den-haag.svg"
+   }
+  ],
+  "Ajax": [
+   {
+    "bestand": "logos/ajax.svg"
+   }
+  ],
+  "FC Utrecht": [
+   {
+    "bestand": "logos/fc-utrecht.svg"
+   }
+  ],
+  "FC Twente": [
+   {
+    "bestand": "logos/fc-twente.svg"
+   }
+  ],
+  "Borussia Mönchengladbach": [
+   {
+    "bestand": "logos/borussia-monchengladbach.png"
+   }
+  ],
+  "Borussia Mönchengladbach U23": [
+   {
+    "bestand": "logos/borussia-monchengladbach.png"
+   }
+  ],
+  "FC Barcelona": [
+   {
+    "bestand": "logos/fc-barcelona.png"
+   }
+  ],
+  "1. FC Köln": [
+   {
+    "bestand": "logos/1-fc-koln.png"
+   }
+  ]
+ }
+}

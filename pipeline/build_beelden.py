@@ -14,6 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, '..', 'site')
 CAT = os.path.join(HERE, 'beelden', 'catalogus.json')
 OPSLAG = os.path.join(HERE, 'beelden', 'opslag.json')
+CLUBLOGOS = os.path.join(HERE, 'clublogos.json')
 NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag'}
 
 SOORTEN = {'portret', 'teamfoto', 'wedstrijdfoto', 'poster', 'logo', 'krantenknipsel',
@@ -44,6 +45,7 @@ def main():
     clubs = set(data['clubs']) | {m['o'] for m in data['matches']} | {'VVV-Venlo'}
 
     errors = []
+    cl = json.load(open(CLUBLOGOS, encoding='utf-8')) if os.path.exists(CLUBLOGOS) else {'clubs': {}}
     ids = set(); files = set()
     index = {t: collections.defaultdict(list) for t in TYPES}
     hoofd = {t: {} for t in TYPES}
@@ -55,6 +57,8 @@ def main():
         if not re.fullmatch(r'b\d{4,}', bid): errors.append(f'{bid}: id moet b0001-vorm hebben')
         if bid in ids: errors.append(f'{bid}: dubbele id')
         ids.add(bid)
+        if b.get('soort') == 'logo' and not any(k.get('id') == 'VVV-Venlo' for k in b.get('koppelingen', [])):
+            errors.append(f'{bid}: logo van een tegenstander hoort in pipeline/clublogos.json, niet in de beeldbank')
         if b.get('status') == 'te_beschrijven':
             te_doen += 1; continue          # nog niet beschreven: niet controleren, niet publiceren
         publiek.append(b)
@@ -86,15 +90,22 @@ def main():
                 elif not van or not re.fullmatch(r'\d{4}-\d{4}', van) or (tot and not re.fullmatch(r'\d{4}-\d{4}', tot)):
                     errors.append(f'{bid}: clublogo {i} heeft van/tot nodig als seizoen JJJJ-JJJJ (tot mag leeg = tot nu)')
                 else:
-                    clublogo.setdefault(i, []).append({'beeld': bid, 'van': van, 'tot': tot})
+                    clublogo.setdefault(i, []).append({'beeld': bid, 'bestand': b.get('bestand'), 'van': van, 'tot': tot, '_r2': b.get('opslag') == 'r2'})
             if k.get('hoofd'):
                 if i in hoofd[t]: errors.append(f'{bid}: {t}:{i} heeft al hoofdbeeld {hoofd[t][i][0]}')
                 hoofd[t][i] = (bid, k)
+    # logo's van tegenstanders (sitebestanden)
+    for club, lijst in cl['clubs'].items():
+        if club not in clubs: errors.append(f'clublogos.json: club {club} komt niet voor in data.json')
+        for e in lijst:
+            if not os.path.exists(os.path.join(SITE, e['bestand'])): errors.append(f"clublogos.json: {e['bestand']} bestaat niet")
+            if e.get('van') or e.get('tot'):
+                clublogo.setdefault(club, []).append({'bestand': e['bestand'], 'van': e.get('van'), 'tot': e.get('tot')})
     for club, lijst in clublogo.items():
-        lijst.sort(key=lambda x: x['van'])
+        lijst.sort(key=lambda x: x['van'] or '')
         for a_, b_ in zip(lijst, lijst[1:]):
             if not a_['tot'] or a_['tot'] >= b_['van']:
-                errors.append(f"clublogo {club}: periodes van {a_['beeld']} en {b_['beeld']} overlappen")
+                errors.append(f"clublogo {club}: periodes van {a_.get('beeld') or a_['bestand']} en {b_.get('beeld') or b_['bestand']} overlappen")
     if errors:
         print('\n'.join('FOUT: ' + e for e in errors)); sys.exit(1)
 
@@ -112,7 +123,7 @@ def main():
     out = {'fmt': 1, 'beelden': pub,
            'index': {t: dict(sorted(v.items())) for t, v in index.items()},
            'hoofd': {t: {i: h[0] for i, h in v.items()} for t, v in hoofd.items()},
-           'clublogo': dict(sorted(clublogo.items()))}
+           }
     json.dump(out, open(os.path.join(SITE, 'beelden.json'), 'w', encoding='utf-8'),
               ensure_ascii=False, separators=(',', ':'))
 
@@ -126,10 +137,24 @@ def main():
         return it
     wd = dict(zip(wids, (m['d'] for m in data['matches'])))
     media = {'_uitleg': cat.get('_media_uitleg', ''),
-             'clubs': {c: {'logo': B[h[0]]['bestand']} for c, h in hoofd['club'].items()},
+             'clubs': {c: {'logo': B[h[0]]['bestand']} for c, h in hoofd['club'].items()}
+                      | {c: {'logo': l[0]['bestand']} for c, l in cl['clubs'].items()
+                         if any(not e.get('van') and not e.get('tot') for e in l)},
              'persons': {personen[p]: [item(b)] for p, b in hoofd['persoon'].items()},
              'matches': {wd[w]: [item(b)] for w, b in hoofd['wedstrijd'].items()},
              'seasons': {s: [item(b)] for s, b in hoofd['seizoen'].items()}}
+    # site/clublogos.json: per club het standaardlogo en eventuele periodes (VVV uit de beeldbank)
+    logos = {}
+    for c, h in hoofd['club'].items():
+        logos.setdefault(c, {})['standaard'] = B[h[0]]['bestand']
+    for c, l in cl['clubs'].items():
+        std = [e['bestand'] for e in l if not e.get('van') and not e.get('tot')]
+        if std: logos.setdefault(c, {})['standaard'] = std[0]
+    for c, l in clublogo.items():
+        logos.setdefault(c, {})['periodes'] = [
+            {k: (f"{r2_url}/{v}" if k == 'bestand' and e.get('_r2') else v) for k, v in e.items() if v and k != '_r2'} for e in l]
+    json.dump(dict(sorted(logos.items())), open(os.path.join(SITE, 'clublogos.json'), 'w', encoding='utf-8'),
+              ensure_ascii=False, separators=(',', ':'))
     json.dump(media, open(os.path.join(SITE, 'media.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     n = collections.Counter(b['soort'] for b in pub)
     print(f"beelden: {len(pub)} gepubliceerd, {te_doen} nog te beschrijven {dict(n)}; koppelingen: " +
