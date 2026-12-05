@@ -23,6 +23,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Beeldendatabank controleren en vergelijken met de site
+        run: |
+          cd pipeline && python3 build_beelden.py && cd ..
+          git diff --exit-code site/beelden.json site/media.json || (echo "FOUT: catalogus.json gewijzigd zonder build_beelden.py te draaien" && exit 1)
       - name: Data en media controleren
         run: python3 scripts/check.py
 

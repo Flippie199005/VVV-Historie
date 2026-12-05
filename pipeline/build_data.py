@@ -690,6 +690,40 @@ if os.path.exists('own_squads.txt'):
         SQUADS.setdefault(sn, []).append({'i': _i, 'nr': nr, 'pos': ps or plist[_i].get('pos', ''), 'k': 1 if (ps or plist[_i].get('pos')) == 'K' else 0})
 SQUADS['2026-2027'] = SQUAD
 print('selecties ESPN:', {k: len(v) for k, v in SQUADS.items()})
+
+# ---------- vaste persoons-ID's (personen_ids.tsv) ----------
+# Een persoon (speler en/of clubmens) krijgt eenmalig een leesbare, vaste ID (slug van de naam).
+# Het register wordt alleen aangevuld, nooit hernummerd: de beeldendatabank en URL's verwijzen hiernaar.
+import unicodedata as _ud
+def _slug(s):
+    s = _ud.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+_REG = 'personen_ids.tsv'
+_reg = {}          # naam -> id
+_used = set()
+if os.path.exists(_REG):
+    for _line in open(_REG, encoding='utf-8'):
+        if _line.startswith('#') or not _line.strip(): continue
+        _id, _nm = _line.rstrip('\n').split('\t')[:2]
+        _reg[_nm] = _id; _used.add(_id)
+def _person_id(name, bd=''):
+    if name in _reg: return _reg[name]
+    base = _slug(name) or 'persoon'
+    cand = base if base not in _used else f"{base}-{(bd or '')[:4]}".rstrip('-')
+    n = 2
+    while cand in _used: cand = f'{base}-{n}'; n += 1
+    _reg[name] = cand; _used.add(cand)
+    return cand
+_live = set()
+for _p in plist:
+    _p['id'] = _person_id(_p['n'], _p.get('b', '')); _live.add(_p['id'])
+for _s in STAFF:
+    _s['id'] = _person_id(_s['n'], _s.get('b', '')); _live.add(_s['id'])
+with open(_REG, 'w', encoding='utf-8') as _f:
+    _f.write('# id\tnaam  (alleen aanvullen, nooit een bestaande id wijzigen of hergebruiken)\n')
+    for _nm, _id in sorted(_reg.items(), key=lambda x: x[1]):
+        _f.write(f'{_id}\t{_nm}\n')
+
 out = {
     'squads': {'src': 'ESPN', 'srcs': SQSRC, 'cur': '2026-2027', 's': SQUADS},
     'squad': {'s': '2026-2027', 'src': 'ESPN, 1 december 2026', 'p': SQUAD},

@@ -12,7 +12,7 @@ Alleen **webversies**: alles wat de site echt toont.
 Regels
 - JPEG kwaliteit ~82, progressief; **max. 1 MB per bestand** (`scripts/check.py` waarschuwt).
 - Bestandsnamen: kleine letters, koppeltekens, geen spaties of accenten (`huub-vercoulen.jpg`).
-- Elke foto staat in `site/media.json` met een `caption` die de bron noemt
+- Elk beeld staat in de beeldendatabank met een `bron`
   (bijv. "Foto: VVV-Venlo", "Foto: Voetbal International").
 
 ## Wat **niet** in de repository staat
@@ -30,5 +30,6 @@ naamsvermelding in de caption.
 ## Nieuwe foto toevoegen
 1. Origineel in de originelenmap zetten.
 2. Webversie + thumbnail maken volgens de maten hierboven in `site/foto/`.
-3. Regel toevoegen in `site/media.json`.
+3. Record toevoegen in `pipeline/beelden/catalogus.json` en `python3 build_beelden.py` draaien
+   (zie `BEELDEN.md`). `site/media.json` wordt daarbij automatisch gemaakt.
 4. Committen; de site toont hem na de volgende publicatie.

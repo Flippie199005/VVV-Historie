@@ -7,9 +7,12 @@ Algemene afspraken
 - Datums: `JJJJ-MM-DD`. Seizoenen: `"JJJJ-JJJJ"`, een seizoen loopt van juli t/m juni.
 - **Lege velden worden weggelaten** om het bestand klein te houden. Ontbreekt een veld, dan
   is het *onbekend* (niet 0, niet "nee"). Uitzondering: `lu`-regels, zie onder.
-- Spelers worden overal aangeduid met hun **index** in `players` (`i`). Die index is stabiel
-  en is het ID om in URL's te gebruiken.
-- Wedstrijden zijn gesorteerd op datum; hun ID is de index in `matches`.
+- Binnen `data.json` verwijzen opstellingen en doelpunten naar spelers met hun **index** in
+  `players` (`i`). Die index kan verschuiven als er een oude wedstrijd met een nieuwe speler
+  bijkomt. Gebruik daarom in URL's en koppelingen het vaste veld **`id`** van de persoon
+  (bijv. `huub-vercoulen`); dat verandert nooit.
+- Wedstrijden zijn gesorteerd op datum. Vaste wedstrijd-ID: de datum; een tweede wedstrijd
+  op dezelfde dag krijgt `-2` (bijv. `1965-08-15-2`).
 
 ## Top-level
 
@@ -45,6 +48,7 @@ Algemene afspraken
 
 | Veld | Voorbeeld | Betekenis |
 |---|---|---|
+| `id` | `"frans-swinkels"` | vaste persoons-ID (dezelfde als bij `staff` als iemand ook clubmens was) |
 | `n` | `"Frans Swinkels"` | naam |
 | `b` | `"1931-11-02"` | geboortedatum (`""` = onbekend) |
 | `pos` | `"K"` | positie: `K` keeper, `V` verdediger, `M` middenvelder, `A` aanvaller |
@@ -109,6 +113,7 @@ Voorbeeld: `[4, 1, 1]` = speler 4, basis, 1 doelpunt.
 
 | Veld | Betekenis |
 |---|---|
+| `id` | vaste persoons-ID |
 | `n` | naam |
 | `f` | functie: `T` trainer, `Z` voorzitter, `B` bestuur & management |
 | `s` | lijst seizoenen in functie |
@@ -135,7 +140,11 @@ Voorbeeld: `[4, 1, 1]` = speler 4, basis, 1 doelpunt.
 ## Clubs
 `clubs[naam] = [land, status, notitie?]` — status `b` betaald voetbal, `o` opgeheven/amateur, `?` onbekend.
 
-## Media `site/media.json`
+## Beelden `site/beelden.json`
+Alle foto's, posters, logo's en video's met hun koppelingen aan personen, wedstrijden,
+seizoenen en clubs. Zie `docs/BEELDEN.md`.
+
+## Media `site/media.json` (oud formaat, blijft bestaan voor de huidige pagina)
 `{ "persons": {naam: [item]}, "matches": {datum: [item]}, "seasons": {seizoen: [item]}, "clubs": {naam: {"logo": pad}} }`
 Elk item: `{ "src": pad, "thumb": pad, "caption": tekst, "date": datum }` (alles behalve `src` optioneel).
 De `caption` bevat de fotobron en moet altijd zichtbaar getoond worden.

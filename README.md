@@ -8,7 +8,7 @@ Gemaakt in opdracht van VVV-Venlo.
 
 | Wie | Verantwoordelijk voor | Mappen / bestanden |
 |---|---|---|
-| **Claude** | onderzoek, brondata, telregels, berekeningen, foto's verzamelen | `pipeline/`, `site/data.json`, `site/version.json`, `site/media.json`, `site/foto/`, `site/logos/`, `docs/` |
+| **Claude** | onderzoek, brondata, telregels, berekeningen, beeldendatabank | `pipeline/`, `site/data.json`, `site/version.json`, `site/beelden.json`, `site/media.json`, `site/foto/`, `site/logos/`, `docs/` |
 | **ChatGPT / Codex** | indeling, ontwerp, navigatie, weergave | `site/index.html` en nieuwe bestanden onder `site/assets/` |
 | **Dave** | eindredactie, keuzes, contact met de club | alles |
 
@@ -19,13 +19,15 @@ De precieze regels staan in [`AGENTS.md`](AGENTS.md) (voor ChatGPT/Codex) en
 ## Structuur
 
 ```
-pipeline/        bronbestanden + scripts die site/data.json bouwen (Claude)
+pipeline/        bronbestanden + scripts die site/data.json en site/beelden.json bouwen (Claude)
+  beelden/catalogus.json   de beeldendatabank
 site/            de website zoals hij gepubliceerd wordt (GitHub Pages)
   index.html     de pagina (ChatGPT)
   assets/        css/js/afbeeldingen van het ontwerp (ChatGPT)
   data.json      alle data, gegenereerd door de pipeline (Claude, nooit met de hand)
   version.json   versie van data.json (Claude)
-  media.json     welke foto/logo bij welke speler, wedstrijd of club hoort (Claude)
+  beelden.json   beeldendatabank: alle beelden met koppelingen (Claude, gegenereerd)
+  media.json     hoofdbeeld per onderwerp, oud formaat (Claude, gegenereerd)
   foto/          spelers- en selectiefoto's, webformaat (Claude)
   logos/         clublogo's (Claude)
 docs/            datamodel, updateprocedure, fotobeleid

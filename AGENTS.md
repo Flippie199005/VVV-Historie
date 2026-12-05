@@ -12,7 +12,9 @@ elkaar breken.
 ## Wat je nooit aanpast
 - `site/data.json`, `site/version.json` – gegenereerd door `pipeline/`. Handmatige wijzigingen
   worden bij de volgende update overschreven en breken de controle tussen bronnen.
-- `site/media.json`, `site/foto/`, `site/logos/` – fotobeheer is van Claude (zie `docs/MEDIA.md`).
+- `site/beelden.json`, `site/media.json`, `site/foto/`, `site/logos/` – de beeldendatabank is van
+  Claude (zie `docs/BEELDEN.md`). Gebruik `beelden.json` om per speler, wedstrijd, seizoen of
+  club alle beelden te tonen (galerij), en `hoofd` voor de hoofdfoto.
   Wil je een andere uitsnede of extra foto? Zet het in `docs/VERZOEKEN.md`.
 - `pipeline/`, `scripts/`, `.github/`, `docs/DATAMODEL.md`, `docs/UPDATE.md`.
 
@@ -27,8 +29,8 @@ elkaar breken.
    en Claude voegt het toe aan de pipeline.
 3. `null`, een ontbrekend veld of een lege lijst betekent **onbekend**, niet nul.
    Toon dan "onbekend" of laat het weg; toon nooit 0.
-4. Gebruik vaste ID's (index in `players`, datum van een wedstrijd) in URL's, zodat links
-   blijven werken als de data groeit.
+4. Gebruik vaste ID's in URL's: het veld `id` van een persoon (bijv. `#/speler/huub-vercoulen`)
+   en de wedstrijd-ID (datum). Niet de index in `players`; die kan verschuiven.
 
 ## Overgangssituatie (nu)
 De huidige `site/index.html` rekent nog zelf: functies als `unpack`, `prep`, `milestones`,

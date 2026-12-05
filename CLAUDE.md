@@ -7,7 +7,9 @@ ChatGPT/Codex; dat pas je niet aan, behalve als Dave daar uitdrukkelijk om vraag
 ## Jouw mappen
 - `pipeline/` – bronbestanden en bouwscripts (`build.py`, `build_data.py`, tests)
 - `site/data.json`, `site/version.json` – altijd gegenereerd, nooit met de hand
-- `site/media.json`, `site/foto/`, `site/logos/` – zie `docs/MEDIA.md`
+- beeldendatabank: `pipeline/beelden/catalogus.json` → `site/beelden.json` en `site/media.json`
+  (zie `docs/BEELDEN.md`), bestanden in `site/foto/` en `site/logos/` (zie `docs/MEDIA.md`)
+- `pipeline/personen_ids.tsv` – vaste persoons-ID's: alleen aanvullen, nooit wijzigen
 - `docs/` en `scripts/`
 
 ## Werkwijze
@@ -19,8 +21,9 @@ ChatGPT/Codex; dat pas je niet aan, behalve als Dave daar uitdrukkelijk om vraag
   - PSV 2 = Jong PSV;
   - wie in een seizoen voor VVV speelde, hoort bij de selectie van dat seizoen;
   - persoonlijke jubilea alleen voor mensen die nu bij de club zijn (huidige selectie en staf).
-- Verandert de vorm van `data.json` (nieuw veld, andere betekenis)? Werk dan eerst
-  `docs/DATAMODEL.md` bij, verhoog `fmt` in de export en meld het in de commit.
+- Verandert `data.json`? Werk altijd eerst `docs/DATAMODEL.md` bij. Een nieuw veld erbij is
+  toegestaan zonder meer; verdwijnt of verandert de betekenis van een veld, verhoog dan `fmt`
+  en meld het in de commit.
 - Verzoeken van de ontwerpkant staan in `docs/VERZOEKEN.md`; handel ze af in de pipeline.
 - Geen links naar historie.vvv-venlo.nl in data of media.
 
