@@ -2907,7 +2907,15 @@
      "keeper Niessen"
     ]
    },
-   "note": "Gespeeld aan De Kraal. Matige publieke belangstelling, harde schuine wind. Jans scoorde na ongeveer een half uur uit een voorzet van Bouten; Holthuysen maakte vijf minuten voor tijd 2-0. Een doelpunt van Bouten (voorzet Heger) werd afgekeurd wegens buitenspel van Heger, op aanwijzing van de Heerlense grensrechter. De krant noemt het een van de slechtste wedstrijden van het seizoen aan De Kraal en is zeer kritisch over de scheidsrechter. De krant schrijft dat VVV zich \"voor de derde ronde\" plaatste; volgens voetbalarchieven.nl (vijf duels, ronde 5 gehaald) en de Venlosche Courant van 02-05-1938 (Maurits = derde ronde) was dit de 1e ronde."
+   "note": "Gespeeld aan De Kraal. Matige publieke belangstelling, harde schuine wind. Jans scoorde na ongeveer een half uur uit een voorzet van Bouten; Holthuysen maakte vijf minuten voor tijd 2-0. Een doelpunt van Bouten (voorzet Heger) werd afgekeurd wegens buitenspel van Heger, op aanwijzing van de Heerlense grensrechter. De krant noemt het een van de slechtste wedstrijden van het seizoen aan De Kraal en is zeer kritisch over de scheidsrechter. De krant schrijft dat VVV zich \"voor de derde ronde\" plaatste; volgens voetbalarchieven.nl (vijf duels, ronde 5 gehaald) en de Venlosche Courant van 02-05-1938 (Maurits = derde ronde) was dit de 1e ronde.",
+   "spelers": [
+    "Johan Niessen",
+    "Jans",
+    "Bouten",
+    "Jan Heger",
+    "Holthuysen"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag noemt (wissels bestonden nog niet, dus zij speelden de hele wedstrijd of vielen uit); opstelling onvolledig. Voornamen onbekend tenzij genoemd."
   },
   {
    "seizoen": "1937-1938",
@@ -3007,7 +3015,19 @@
      "linksbinnen (maakte beide doelpunten)"
     ]
    },
-   "note": "Bekerduel bij Palemig (rood-wit, nummer 2 van de 2e klasse C), op een klein en hobbelig veld, tijdens een sneeuwstorm. Scheidsrechter Schieveen keurde drie doelpunten van VVV af: twee van Jan Hofstede (de tweede, na combinatie met Jans, volgens de krant ten onrechte) en een van Bouten voor rust (buitenspel). Bouten raakte in de eerste helft geblesseerd na een botsing tussen keeper en back. VVV plaatste zich voor de volgende ronde, thuis tegen Staatsmijn Maurits."
+   "note": "Bekerduel bij Palemig (rood-wit, nummer 2 van de 2e klasse C), op een klein en hobbelig veld, tijdens een sneeuwstorm. Scheidsrechter Schieveen keurde drie doelpunten van VVV af: twee van Jan Hofstede (de tweede, na combinatie met Jans, volgens de krant ten onrechte) en een van Bouten voor rust (buitenspel). Bouten raakte in de eerste helft geblesseerd na een botsing tussen keeper en back. VVV plaatste zich voor de volgende ronde, thuis tegen Staatsmijn Maurits.",
+   "spelers": [
+    "Johan Niessen",
+    "Simons",
+    "Schreurs",
+    "Grosveld",
+    "Jan Heger",
+    "Jans",
+    "Jan Hofstede",
+    "Bouten",
+    "Holthuysen"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag noemt (wissels bestonden nog niet, dus zij speelden de hele wedstrijd of vielen uit); opstelling onvolledig. Voornamen onbekend tenzij genoemd."
   },
   {
    "seizoen": "1937-1938",
@@ -3097,7 +3117,7 @@
       2
      ],
      "m": "60",
-     "p": "Hofstede",
+     "p": "Jan Hofstede",
      "notitie": "na een tweede hoekschop; minuut geschat"
     },
     {
@@ -3117,7 +3137,7 @@
       2
      ],
      "m": "90",
-     "p": "Hofstede",
+     "p": "Jan Hofstede",
      "notitie": "\"in de laatste minuut\", alleen voor de keeper"
     }
    ],
@@ -3135,7 +3155,17 @@
      "rechtsbinnen"
     ]
    },
-   "note": "Gespeeld aan De Kraal op 1 mei bij 'Kerstmis-weer' en een harde wind dwars over het veld; matige belangstelling. VVV speelde in de bekende opstelling met Hofstede als midvoor. Volgens de krant was de 6-2 geflatteerd: Maurits (in het wit) was niet veel zwakker maar schoot slecht; keeper Niessen hield VVV in de tweede helft overeind."
+   "note": "Gespeeld aan De Kraal op 1 mei bij 'Kerstmis-weer' en een harde wind dwars over het veld; matige belangstelling. VVV speelde in de bekende opstelling met Hofstede als midvoor. Volgens de krant was de 6-2 geflatteerd: Maurits (in het wit) was niet veel zwakker maar schoot slecht; keeper Niessen hield VVV in de tweede helft overeind.",
+   "spelers": [
+    "Johan Niessen",
+    "Simons",
+    "Jans",
+    "Jan Heger",
+    "Jan Hofstede",
+    "Bouten",
+    "Holthuysen"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag noemt (wissels bestonden nog niet, dus zij speelden de hele wedstrijd of vielen uit); opstelling onvolledig. Voornamen onbekend tenzij genoemd."
   },
   {
    "seizoen": "1937-1938",
@@ -3226,7 +3256,7 @@
       4
      ],
      "m": "48",
-     "p": "Hofstede",
+     "p": "Jan Hofstede",
      "notitie": "kopbal uit voorzet Holthuysen; minuut geschat"
     },
     {
@@ -3266,7 +3296,7 @@
       7
      ],
      "m": "75",
-     "p": "Hofstede",
+     "p": "Jan Hofstede",
      "notitie": "keeper liet schot Holthuysen los; minuut geschat"
     },
     {
@@ -3299,7 +3329,20 @@
      "A. Lemstra volgens de krant veruit de beste speler (vermoedelijk Abe Lenstra)"
     ]
    },
-   "note": "Uitduel bij eersteklasser Heerenveen (blauw-wit). VVV speelde in de gewone opstelling; aanvoerder Holthuysen won de toss. Correcte scheidsrechter Koehoorn uit Leeuwarden; het 1-3 van Jan Heger was een halve meter achter de lijn voordat de keeper hem eruit sloeg. Protest van grensrechter Berbers en Holthuysen tegen het 2-3 (hands) hielp niet. Sportief publiek. Corners voor rust 8-1 voor VVV."
+   "note": "Uitduel bij eersteklasser Heerenveen (blauw-wit). VVV speelde in de gewone opstelling; aanvoerder Holthuysen won de toss. Correcte scheidsrechter Koehoorn uit Leeuwarden; het 1-3 van Jan Heger was een halve meter achter de lijn voordat de keeper hem eruit sloeg. Protest van grensrechter Berbers en Holthuysen tegen het 2-3 (hands) hielp niet. Sportief publiek. Corners voor rust 8-1 voor VVV.",
+   "spelers": [
+    "Johan Niessen",
+    "Simons",
+    "v.d. Horst",
+    "Schreurs",
+    "Grosveld",
+    "Jan Heger",
+    "Jans",
+    "Jan Hofstede",
+    "Bouten",
+    "Holthuysen"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag noemt (wissels bestonden nog niet, dus zij speelden de hele wedstrijd of vielen uit); opstelling onvolledig. Voornamen onbekend tenzij genoemd."
   },
   {
    "seizoen": "1937-1938",
@@ -3434,7 +3477,16 @@
      "rechtsback Sleegers"
     ]
    },
-   "note": "Uitduel bij Helmondia ('de roode duivels'). Bij 0-2 stopte rechtsback Sleegers een schot van Jan Heger met twee handen; scheidsrechter Pijnenborg gaf geen strafschop. VVV ging daarna te mooi spelen en J. van der Reek scoorde binnen vijf minuten drie keer. Na rust miste VVV zo'n tien kansen, vooral Jan Hofstede. Jans viel uit; Simons ging in de voorhoede spelen. Helmondia plaatste zich voor de kwartfinale tegen DFC; VVV was uitgeschakeld."
+   "note": "Uitduel bij Helmondia ('de roode duivels'). Bij 0-2 stopte rechtsback Sleegers een schot van Jan Heger met twee handen; scheidsrechter Pijnenborg gaf geen strafschop. VVV ging daarna te mooi spelen en J. van der Reek scoorde binnen vijf minuten drie keer. Na rust miste VVV zo'n tien kansen, vooral Jan Hofstede. Jans viel uit; Simons ging in de voorhoede spelen. Helmondia plaatste zich voor de kwartfinale tegen DFC; VVV was uitgeschakeld.",
+   "spelers": [
+    "Simons",
+    "Jan Heger",
+    "Jans",
+    "Jan Hofstede",
+    "Bouten",
+    "Holthuysen"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag noemt (wissels bestonden nog niet, dus zij speelden de hele wedstrijd of vielen uit); opstelling onvolledig. Voornamen onbekend tenzij genoemd."
   },
   {
    "seizoen": "1938-1939",

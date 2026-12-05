@@ -877,6 +877,12 @@ if os.path.exists('own_squads.txt'):
 SQUADS['2026-2027'] = SQUAD
 print('selecties ESPN:', {k: len(v) for k, v in SQUADS.items()})
 
+# ---------- spelers uit krantenverslagen in de amateurtijd (amateur/wedstrijden.json, veld spelers) ----------
+# Vooraf registreren, zodat ze een vaste persoons-ID krijgen; de opstelling zelf wordt in het amateurblok gemaakt.
+if os.path.exists('amateur/wedstrijden.json'):
+    for _w in json.load(open('amateur/wedstrijden.json', encoding='utf-8'))['wedstrijden']:
+        if _w.get('status') in ('één bron', 'bevestigd') and _w.get('d'):
+            for _n in _w.get('spelers', []): pid(_n)
 # ---------- vaste persoons-ID's (personen_ids.tsv) ----------
 # Een persoon (speler en/of clubmens) krijgt eenmalig een leesbare, vaste ID (slug van de naam).
 # Het register wordt alleen aangevuld, nooit hernummerd: de beeldendatabank en URL's verwijzen hiernaar.
@@ -1106,12 +1112,20 @@ if os.path.exists(_AM):
         _r['tp'] = 'A'
         _r['c'] = _w.get('c') or 'O'
         if _w.get('ev'): _r['ev'] = [{k: v for k, v in e.items() if k != 'notitie'} for e in _w['ev']]
+        if _w.get('spelers'):
+            _goals = collections.Counter(e.get('p') for e in _w.get('ev', []) if e.get('v') == 1 and e.get('f') != 'ed')
+            _r['lu'] = [[players[_n], 1, _goals.get(_n, 0)] for _n in _w['spelers']]
+            for _l in _r['lu']:
+                while len(_l) > 2 and not _l[-1]: _l.pop()
+            for e in _r.get('ev', []):
+                if e.get('v') == 1 and e.get('f') != 'ed' and e.get('p') in _w['spelers']: e['i'] = players[e.pop('p')]
+            _r.setdefault('src', {})['lu'] = 'krantenverslag (onvolledig)'
         if _w.get('mp'): _r['mp'] = [{k: v for k, v in e.items() if k != 'notitie'} for e in _w['mp']]
         _notes = [x for x in (_w.get('note'), _w.get('datum_notitie'), _w.get('c_notitie')) if x]
         if _notes: _r['note'] = ' '.join(_notes)
         _r['bronnen'] = [f"{b['naam']} {b.get('datum', '')}".strip() for b in _w.get('bronnen', [])]
         if len(_r['bronnen']) < 2: _r['een_bron'] = True
-        _r['src'] = {}
+        _r.setdefault('src', {})
         _am.append(_r)
     if _am:
         _d['types'].setdefault('O', 'Type onbekend')

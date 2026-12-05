@@ -102,6 +102,7 @@ Algemene afspraken
 ### Opstelling `lu`
 Lijst van regels `[speler, basis, goals, geel, rood, wisselminuut]`.
 Ontbrekende staartwaarden zijn 0 (de regel wordt ingekort).
+In de amateurtijd kan `lu` onvolledig zijn: alleen de spelers die een krantenverslag noemt (`src.lu = "krantenverslag (onvolledig)"`, brondata `spelers` in `pipeline/amateur/wedstrijden.json`). Zulke spelers staan soms alleen met achternaam in `players` (voornaam onbekend).
 
 | Positie | Betekenis |
 |---|---|
