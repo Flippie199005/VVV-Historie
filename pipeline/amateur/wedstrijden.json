@@ -137,7 +137,7 @@
    "tp": "A",
    "c": "C",
    "h": 1,
-   "o": "EVV Eindhoven",
+   "o": "FC Eindhoven",
    "gf": 2,
    "ga": 3,
    "bronnen": [
@@ -159,7 +159,7 @@
    "tp": "A",
    "c": "C",
    "h": 0,
-   "o": "EVV Eindhoven",
+   "o": "FC Eindhoven",
    "gf": 0,
    "ga": 0,
    "bronnen": [
@@ -601,7 +601,7 @@
    "tp": "A",
    "c": "C",
    "h": 1,
-   "o": "Sparta",
+   "o": "Sparta Rotterdam",
    "gf": 3,
    "ga": 0,
    "bronnen": [
@@ -623,7 +623,7 @@
    "tp": "A",
    "c": "C",
    "h": 0,
-   "o": "Sparta",
+   "o": "Sparta Rotterdam",
    "gf": 0,
    "ga": 1,
    "bronnen": [
@@ -1119,7 +1119,7 @@
    "tp": "A",
    "c": "C",
    "h": 1,
-   "o": "Sparta",
+   "o": "Sparta Rotterdam",
    "gf": 1,
    "ga": 2,
    "bronnen": [
@@ -1141,7 +1141,7 @@
    "tp": "A",
    "c": "C",
    "h": 0,
-   "o": "Sparta",
+   "o": "Sparta Rotterdam",
    "gf": 1,
    "ga": 2,
    "bronnen": [
@@ -1747,7 +1747,7 @@
    "tp": "A",
    "c": "C",
    "h": 0,
-   "o": "Sparta",
+   "o": "Sparta Rotterdam",
    "gf": 3,
    "ga": 2,
    "bronnen": [
@@ -2029,7 +2029,7 @@
    "tp": "A",
    "c": "C",
    "h": 1,
-   "o": "Sparta",
+   "o": "Sparta Rotterdam",
    "gf": 1,
    "ga": 0,
    "bronnen": [
@@ -2249,7 +2249,7 @@
    "tp": "A",
    "c": "C",
    "h": 1,
-   "o": "RBC",
+   "o": "RBC Roosendaal",
    "gf": 2,
    "ga": 1,
    "bronnen": [
@@ -2480,7 +2480,7 @@
    "tp": "A",
    "c": "C",
    "h": 0,
-   "o": "RBC",
+   "o": "RBC Roosendaal",
    "gf": 1,
    "ga": 2,
    "bronnen": [

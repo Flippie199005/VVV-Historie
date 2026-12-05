@@ -31,6 +31,7 @@ Algemene afspraken
 | `squads` | object | selecties per seizoen |
 | `squad` | object | huidige selectie (met rugnummers) |
 | `tables` | object seizoen → stand | eindstand/actuele stand per seizoen |
+| `clubaliassen` | object andere schrijfwijze → clubnaam | bijv. `"AFC Ajax": "Ajax"`. Alle clubnamen in `matches`, `tables`, `fixtures` en `clubs` zijn al gelijkgetrokken (bron: `pipeline/club_aliassen.json`), dus een clubnaam in een stand is altijd dezelfde als bij de wedstrijden. Dit veld is alleen nodig om zoekopdrachten op een oude schrijfwijze te laten werken |
 | `clubs` | object clubnaam → info | land en status van tegenstanders |
 | `ccol` | object clubnaam → [kleur1, kleur2] | clubkleuren (hex) voor badges |
 

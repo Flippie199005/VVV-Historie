@@ -801,6 +801,39 @@ def _cl(x):
     if isinstance(x, dict): return {k: _cl(v) for k, v in x.items() if v not in (None, '', [], {})}
     if isinstance(x, list): return [_cl(v) for v in x]
     return x
+# ---------- één naam per club (club_aliassen.json) ----------
+_CA = json.load(open('club_aliassen.json', encoding='utf-8'))
+def _seiz(dd):
+    y, mo = int(dd[:4]), int(dd[5:7]); return f'{y}-{y+1}' if mo >= 7 else f'{y-1}-{y}'
+def clubnaam(n, seizoen=None):
+    """Vaste clubnaam; seizoen (JJJJ-JJJJ) voor namen die alleen in een bepaalde periode iets anders betekenen."""
+    n = _CA['overal'].get(n, n)
+    if seizoen:
+        for _r in _CA['per_seizoen']:
+            if n == _r['naam'] and seizoen <= _r['tm'] and seizoen >= _r.get('van', '0000'): return _r['wordt']
+    return _CA['overal'].get(n, n)
+_nca = collections.Counter()
+for _m in _d['matches']:
+    _o = clubnaam(_m['o'], _m.get('s') or _seiz(_m['d']))
+    if _o != _m['o']:
+        _nca['wedstrijden'] += 1
+        if _m.get('n'): _m['n'] = _m['n'].replace(_m['o'], _o)
+        _m['o'] = _o
+for _s, _t in _d['tables'].items():
+    for _row in _t['rows']:
+        _n = clubnaam(_row[1], _s)
+        if _n != _row[1] and _row[1] not in ('VVV', 'FC VVV', 'VVV-Venlo'): _row[1] = _n; _nca['standen'] += 1
+for _f in _d['fixtures']:
+    _n = clubnaam(_f['o'], _seiz(_f['d']))
+    if _n != _f['o']:
+        if _f.get('n'): _f['n'] = _f['n'].replace(_f['o'], _n)
+        _f['o'] = _n; _nca['programma'] += 1
+for _k in list(_d['clubs']):
+    _n = clubnaam(_k)
+    if _n != _k:
+        _v = _d['clubs'].pop(_k); _d['clubs'].setdefault(_n, _v); _nca['clubs'] += 1
+_d['clubaliassen'] = dict(sorted(_CA['overal'].items()))
+print('clubnamen gelijkgetrokken:', dict(_nca))
 _d['matches'] = [_cl(m) for m in _d['matches']]
 json.dump(_d['matches'], open('/tmp/precompact.json','w'), ensure_ascii=False)
 # compact (uitgepakt in index.html: unpack())
@@ -833,6 +866,7 @@ if os.path.exists(_AM):
         if _w.get('status') not in ('één bron', 'bevestigd'): continue
         if not _w.get('d'): continue
         _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'rd', 'plaats', 'competitie') if _w.get(k) not in (None, '')}
+        _r['o'] = clubnaam(_r['o'], _w.get('seizoen'))
         if _w.get('seizoen'): _r['s'] = _w['seizoen']
         _r['tp'] = 'A'
         _r['c'] = _w.get('c') or 'O'
