@@ -622,6 +622,7 @@ if os.path.exists('match_fix.json'):
         _f = _mf.get(_m['d'] + '|' + _m['o'])
         if not _f: continue
         for k, v in _f.items():
+            if k.startswith('_'): continue   # toelichting/bron, niet exporteren
             if k == 'lu':
                 v = [[pid(e[0])] + e[1:] for e in v]
             if k == 'src_lu':

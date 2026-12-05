@@ -1127,5 +1127,63 @@
    }
   ],
   "note": "De aftrap werd ongeveer drie kwartier uitgesteld nadat Vitesse-supporters vuurwerk hadden afgestoken en het stadion vol rook stond. In blessuretijd werd een doelpunt van Jeredy Hilterman afgekeurd wegens buitenspel. 259 VVV-supporters reisden mee. Alex Schalk scoorde twee keer bij zijn rentree."
+ },
+ "2023-05-30|Almere City FC": {
+  "cd": [
+   {
+    "m": "70",
+    "v": 0,
+    "k": "r",
+    "p": "Danny Post"
+   },
+   {
+    "m": "79",
+    "v": 1,
+    "k": "y",
+    "pn": "Kees de Boer"
+   },
+   {
+    "m": "86",
+    "v": 0,
+    "k": "y",
+    "p": "Marcelencio Esajas"
+   },
+   {
+    "m": "90+1",
+    "v": 1,
+    "k": "y",
+    "pn": "Mitchell van Rooijen"
+   },
+   {
+    "m": "90+5",
+    "v": 0,
+    "k": "y",
+    "p": "Hamdi Akujobi"
+   }
+  ],
+  "_bron": "namen tegenstander: ESPN-verslag (commentary 669398); minuten en kaarten kwamen al overeen met de bestaande data; ESPN-totalen Almere 2× geel, 1× rood"
+ },
+ "2023-06-03|Almere City FC": {
+  "ev": [
+   {
+    "m": "50",
+    "p": "Lance Duijvestijn",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "62",
+    "pn": "Soulyman Allouch",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1
+   }
+  ],
+  "_bron": "ESPN (gameId 669400) en Sports Mole; Allouch-doelpunt staat ook al in de opstelling"
  }
 }
