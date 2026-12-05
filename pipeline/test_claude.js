@@ -144,12 +144,13 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/seizoen/1954-1955/knvb/selectie');ok(nw.document.querySelectorAll('.sq').length===18,'KNVB-selectie 18 spelers');
   await go(nw,'#/seizoen/1954-1955/selectie');ok(/KNVB/.test(txt(nw,'.deelkeuze a[aria-current]'))&&nw.document.querySelectorAll('.sq').length===18,'oude selectie-link → KNVB-selectie');
   // amateurduels (tp A) tellen apart
-  ok(n.M.filter(m=>m.am).length>=100&&n.M.filter(m=>m.am).every(m=>!m.cnt&&m.d<'1954-08-01'),'amateurduels (vóór 1954) zichtbaar maar cnt=false');
+  ok(n.M.filter(m=>m.am).length>=100&&n.M.filter(m=>m.am).every(m=>!m.cnt&&m.d<'1954-11-26'),'amateurduels (tot de fusie van 1954) zichtbaar maar cnt=false');
+  ok(n.M.filter(m=>m.am&&m.s==='1954-1955').length===9,'de 9 KNVB-duels najaar 1954 tellen als amateur');
   await go(nw,'#/');ok(/van 1954-1955 tot nu/.test(txt(nw,'#main')),'home: betaald voetbal vanaf 1954-1955: '+(txt(nw,'#main').match(/officiële wedstrijden van [^ ]+/)||[''])[0]);
   // 1954-1955 in drie delen (data: seizoen_delen met fase)
   await go(nw,'#/seizoen/1954-1955');ok(nw.document.querySelectorAll('.deelkeuze a').length===3,'1954-1955: drie tabjes: '+[...nw.document.querySelectorAll('.deelkeuze a b')].map(b=>b.textContent).join(' | '));
   await go(nw,'#/seizoen/1954-1955/knvb-najaar');ok(/KNVB \(najaar 1954\)/.test(txt(nw,'.deelkeuze a[aria-current]'))&&nw.document.querySelectorAll('#sf-res tbody tr').length===13,'KNVB najaar: 9 competitieduels + 4 Zilveren Bal: '+nw.document.querySelectorAll('#sf-res tbody tr').length);
-  ok(/2-0-7/.test(txt(nw,'.hero .kpis'))&&/12e/.test(txt(nw,'.hero .kpis'))&&/Stand bij het afbreken/.test(txt(nw,'#main')),'KNVB najaar: 2-0-7, 12e, stand bij het afbreken: '+txt(nw,'.hero .kpis'));
+  ok(/amateurduels/.test(txt(nw,'.hero .kpis'))&&/2-0-7/.test(txt(nw,'.hero .kpis'))&&/12e/.test(txt(nw,'.hero .kpis'))&&/Stand bij het afbreken/.test(txt(nw,'#main')),'KNVB najaar (amateurs): 2-0-7, 12e, stand bij het afbreken: '+txt(nw,'.hero .kpis'));
   ok(/Doelpuntenmakers/.test(txt(nw,'#main')),'KNVB najaar: doelpuntenmakers (totaal)');
   await go(nw,'#/seizoen/1954-1955/knvb-najaar/selectie');ok(nw.document.querySelectorAll('.sq').length>=10,'KNVB najaar: selectie '+nw.document.querySelectorAll('.sq').length);
   await go(nw,'#/wedstrijd/1954-09-12');ok(/Sportclub Venlo/.test(txt(nw,'.mh')),'1954-09-12 blijft het NBVB-duel (vaste ID)');

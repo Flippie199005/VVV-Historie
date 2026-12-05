@@ -406,7 +406,8 @@ if os.path.exists('sportclub_venlo54.json'):
 if os.path.exists('knvb_najaar1954.json'):
     _KN = json.load(open('knvb_najaar1954.json', encoding='utf-8'))
     for _w in _KN['wedstrijden']:
-        M.append({'d': _w['d'], 's': '1954-1955', 'c': 'C', 'h': _w['h'], 'o': _w['o'],
+        # amateurcompetitie (KNVB vóór de fusie): telt als amateurduel (tp A), niet als betaald voetbal (besluit Dave 05-12-2026)
+        M.append({'d': _w['d'], 's': '1954-1955', 'c': 'C', 'tp': 'A', 'h': _w['h'], 'o': _w['o'],
                   'n': f"VVV - {_w['o']}" if _w['h'] else f"{_w['o']} - VVV", 'gf': _w['gf'], 'ga': _w['ga'],
                   'a': None, 'tr': '', 'src': {'m': 'knvb_najaar1954'}, 'note': '', 'lu': [], 'ev': None,
                   'rd': _w['rd'], 'competitie': _KN['competitie'], 'bronnen': _KN['bronnen'] + ([_w['extra_bron']] if _w.get('extra_bron') else [])})
@@ -1056,7 +1057,7 @@ if os.path.exists('sportclub_venlo54.json'):
          'van': min(m['d'] for m in _ms_sv), 'tot': max(m['d'] for m in _ms_sv), 'trainer': _SV['trainer'],
          'stand': {'src': ', '.join(_SV['stand']['bronnen']), 'notitie': _SV['stand']['notitie'], 'rows': _rows},
          'wedstrijden': [_WID[id(m)] for m in _ms_sv], 'selectie': _selectie(_ms_sv)},
-        {'deel': 'KNVB-najaar', 'fase': 'najaar 1954 (afgebroken)', 'ploeg': 'VVV', 'bond': 'KNVB', 'competitie': _KN['competitie'],
+        {'deel': 'KNVB-najaar', 'fase': 'najaar 1954 (afgebroken)', 'amateur': True, 'ploeg': 'VVV', 'bond': 'KNVB', 'competitie': _KN['competitie'],
          'van': min(m['d'] for m in _ms_kn if m['c'] == 'C'), 'tot': max(m['d'] for m in _ms_kn),
          'stand': {'src': ', '.join(_KN['stand']['bronnen']), 'rows': _rijen(_KN['stand']['rijen'], 'VVV')},
          'notitie': 'Geen opstellingen per wedstrijd bekend; doelpuntenmakers alleen als totaal.',

@@ -31,7 +31,7 @@ Algemene afspraken
 | `squads` | object | selecties per seizoen |
 | `squad` | object | huidige selectie (met rugnummers) |
 | `tables` | object seizoen → stand | eindstand/actuele stand per seizoen |
-| `seizoen_delen` | object seizoen → lijst | seizoenen met meerdere delen (alleen 1954-1955, drie delen: `NBVB` = Sportclub Venlo '54 en `KNVB-najaar` = VVV in de afgebroken KNVB-competitie, beide `fase: "najaar 1954 (afgebroken)"`; daarna `KNVB` = VVV `fase: "na de fusie"`). Per deel: `deel`, `fase`, `ploeg`, `bond`, `competitie`, `van`, `tot`, `trainer`?, `notitie`?, `doelpuntenmakers`? (`{naam: goals}` als per wedstrijd onbekend), `selectie_bron`?, `stand` (zelfde vorm als `tables[s]`, of de tekst `"tables"` = gebruik `tables[s]`), `wedstrijden` (wedstrijd-ID's), `selectie` (`{i?, id?, naam, pos?, officieel, oefen?, goals}`; zonder `i`/`id` als de speler verder nergens in de data staat). Bedoeld voor een keuze NBVB/KNVB bij dat seizoen; wedstrijden van een deel zijn ook te herkennen aan `ploeg` |
+| `seizoen_delen` | object seizoen → lijst | seizoenen met meerdere delen (alleen 1954-1955, drie delen: `NBVB` = Sportclub Venlo '54 en `KNVB-najaar` = VVV in de afgebroken KNVB-competitie (amateurs: `amateur: true`, de duels hebben `tp: "A"`), beide `fase: "najaar 1954 (afgebroken)"`; daarna `KNVB` = VVV `fase: "na de fusie"`). Per deel: `deel`, `fase`, `ploeg`, `bond`, `competitie`, `van`, `tot`, `trainer`?, `notitie`?, `doelpuntenmakers`? (`{naam: goals}` als per wedstrijd onbekend), `selectie_bron`?, `stand` (zelfde vorm als `tables[s]`, of de tekst `"tables"` = gebruik `tables[s]`), `wedstrijden` (wedstrijd-ID's), `selectie` (`{i?, id?, naam, pos?, officieel, oefen?, goals}`; zonder `i`/`id` als de speler verder nergens in de data staat). Bedoeld voor een keuze NBVB/KNVB bij dat seizoen; wedstrijden van een deel zijn ook te herkennen aan `ploeg` |
 | `clubaliassen` | object andere schrijfwijze → clubnaam | bijv. `"AFC Ajax": "Ajax"`. Alle clubnamen in `matches`, `tables`, `fixtures` en `clubs` zijn al gelijkgetrokken (bron: `pipeline/club_aliassen.json`), dus een clubnaam in een stand is altijd dezelfde als bij de wedstrijden. Dit veld is alleen nodig om zoekopdrachten op een oude schrijfwijze te laten werken |
 | `clubs` | object clubnaam → info | land en status van tegenstanders |
 | `ccol` | object clubnaam → [kleur1, kleur2] | clubkleuren (hex) voor badges |
@@ -67,7 +67,7 @@ Algemene afspraken
 |---|---|---|
 | `d` | `"1954-11-28"` | datum |
 | `c` | `"C"` | wedstrijdtype |
-| `tp` | `"A"` | tijdperk: `A` = amateurtijd (vóór het betaald voetbal, 1903–1954). Ontbreekt = betaald voetbal |
+| `tp` | `"A"` | tijdperk: `A` = amateurtijd (vóór het betaald voetbal, 1903–1954, plus de 9 duels van VVV in de afgebroken KNVB-amateurcompetitie najaar 1954). Ontbreekt = betaald voetbal |
 | `bronnen` | `["Limburger Koerier 1905-12-29"]` | bronnen van een amateurduel |
 | `een_bron` | `true` | gebaseerd op één bron (toegestaan voor de amateurtijd); toon bijv. "bron: één krantenverslag" |
 | `plaats` | `"Roermond"` | speelplaats, als bekend |
