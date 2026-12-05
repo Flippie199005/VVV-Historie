@@ -110,6 +110,9 @@ function matchTable(ms,o={}){
 /* strafschoppenserie (m.pen = [VVV, tegenstander]); uitslag gf/ga blijft de stand na 90/120 min */
 const penSc=m=>m.pen?(m.h?m.pen[0]+'-'+m.pen[1]:m.pen[1]+'-'+m.pen[0]):'';
 const penWin=m=>m.pen?m.pen[0]>m.pen[1]:null;
+/* bolletjes per ploeg (groen = benut, rood = gemist), alleen als het verloop (pv) bekend is */
+const penDots=(m,vvvSide)=>{if(!m.pv)return '';const L=(vvvSide?m.pv.vvv:m.pv.tegen)||[];if(!L.length)return '';
+  return `<div class="pdots" role="img" aria-label="Strafschoppen: ${L.map(x=>(x.p?x.p+' ':'')+(x.r?'benut':'gemist')).join(', ')}">${L.map(x=>`<span class="pd ${x.r?'ok':'mis'}" title="${esc((x.p?x.p+': ':'')+(x.r?'benut':(x.hoe||'gemist')))}"></span>`).join('')}</div>`};
 const penTag=m=>m.pen?` <span class="ns" title="na strafschoppen ${penSc(m)}${penWin(m)?', VVV wint de serie':', VVV verliest de serie'}">n.s. ${penSc(m)}</span>`:'';
 /* ---------- filters (dynamisch, met aantallen) ---------- */
 function filterBlock(id,cfg){REG[id]=cfg;if(!FS[id]||FS[id]._k!==cfg.key)FS[id]={_k:cfg.key,_lim:cfg.lim||300,...(cfg.init||{})};const st=FS[id];
@@ -270,9 +273,9 @@ function pWedstrijd(wid){
   return `<section class="hero match${m.fr?' isfr':''}"><div class="wrap">
    <p class="crumb"><a href="${U.season(m.s)}">${esc(m.s)}</a> · ${esc(tname(m))} · ${fd(m.d)}</p>
    <h1 tabindex="-1" class="sr">${esc(m.n)} ${m.gf==null?'':sc(m)}</h1>
-   <div class="mh"><div class="side">${badge(home,'xl')}<div class="tn">${m.h?esc(home):clink(home)}</div>${scorers('home')}</div>
-    <div class="mid">${ht?`<div class="ht">rust ${ht}</div>`:''}<div class="big" aria-hidden="true">${m.gf==null?'–':sc(m)}</div>${m.pen?`<div class="pens">strafschoppen ${penSc(m)}</div>`:''}${m.res?`<div class="rl ${m.res}">${m.res==='W'?'VVV wint':m.res==='V'?'VVV verliest':m.pen?(penWin(m)?'VVV wint na strafschoppen':'VVV verliest na strafschoppen'):'gelijkspel'}</div>${m.pen&&m.res!=='G'?`<div class="rl k">serie ${penWin(m)?'gewonnen':'verloren'}</div>`:''}`:''}${m.fr?'<div class="rl fr">oefenduel · telt niet mee</div>':''}</div>
-    <div class="side">${badge(away,'xl')}<div class="tn">${m.h?clink(away):esc(away)}</div>${scorers('away')}</div></div>
+   <div class="mh"><div class="side">${badge(m.h?home:m.o,'xl')}${penDots(m,!!m.h)}<div class="tn">${m.h?esc(home):clink(home)}</div>${scorers('home')}</div>
+    <div class="mid">${ht?`<div class="ht">rust ${ht}</div>`:''}${m.pen?`<div class="ht pens">(strafschoppen ${penSc(m)})</div>`:''}<div class="big" aria-hidden="true">${m.gf==null?'–':sc(m)}</div>${m.res?`<div class="rl ${m.res}">${m.res==='W'?'VVV wint':m.res==='V'?'VVV verliest':m.pen?(penWin(m)?'VVV wint na strafschoppen':'VVV verliest na strafschoppen'):'gelijkspel'}</div>${m.pen&&m.res!=='G'?`<div class="rl k">serie ${penWin(m)?'gewonnen':'verloren'}</div>`:''}`:''}${m.fr?'<div class="rl fr">oefenduel · telt niet mee</div>':''}</div>
+    <div class="side">${badge(m.h?m.o:away,'xl')}${penDots(m,!m.h)}<div class="tn">${m.h?clink(away):esc(away)}</div>${scorers('away')}</div></div>
    ${track}</div></section>
   <div class="wrap"><section class="sec grid2">
    <div><h2>Scoreverloop</h2>${timeline}${penSerie(m,home,away)}<h2>Opstelling VVV</h2>${lu}</div>

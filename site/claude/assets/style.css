@@ -332,7 +332,10 @@ dialog#viewer .close{position:sticky;float:right;top:0;background:#111;color:#ff
 @media (max-width:420px){.list.dated li{grid-template-columns:minmax(0,1fr) auto}.list.dated li>:first-child{grid-column:1/-1;margin-bottom:-6px}}
 /* strafschoppen */
 .ns{display:inline-block;font:600 12px var(--body);color:var(--muted);margin-left:4px;white-space:nowrap}
-.mh .pens{font-family:var(--head);font-size:20px;font-weight:700;margin-top:2px}
+.mh .ht.pens{margin-top:0}
 .rl.k{background:transparent;color:var(--hero-fg);border:1px solid currentColor;margin-left:4px}
 .pk{font-size:13px;font-weight:600;white-space:nowrap}.pk.ok{color:var(--win)}.pk.mis{color:var(--loss)}
 .tl.pen .t-m{font-size:16px}
+.pdots{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin:2px 0}
+.pd{width:14px;height:14px;border-radius:50%;border:2px solid #111;display:inline-block}
+.pd.ok{background:#1f9d4c}.pd.mis{background:#d40000}

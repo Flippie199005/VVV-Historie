@@ -8,7 +8,9 @@
 <meta name="theme-color" content="#111111">
 <link rel="icon" href="../logos/vvv-venlo.svg">
 <link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css">
+<!-- BUILD verhogen bij elke wijziging in assets/, zodat browsers geen oude versie gebruiken -->
+<script>var BUILD="2026-12-05-3";document.write('<link rel="stylesheet" href="assets/style.css?b='+BUILD+'">')</script>
+<noscript><link rel="stylesheet" href="assets/style.css"></noscript>
 <script>try{var t=localStorage.getItem('vvv-thema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
@@ -50,7 +52,6 @@
  <a href="#/beeldbank" data-nav="beeldbank">Beeldbank</a>
 </div>
 <dialog id="viewer" aria-label="Beeld"><button type="button" class="close" id="viewerclose" aria-label="Sluiten">✕</button><div id="viewerbody"></div></dialog>
-<script src="assets/logic.js"></script>
-<script src="assets/app.js"></script>
+<script>document.write('<script src="assets/logic.js?b='+BUILD+'"><\/script><script src="assets/app.js?b='+BUILD+'"><\/script>')</script>
 </body>
 </html>

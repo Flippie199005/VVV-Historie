@@ -115,6 +115,10 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/wedstrijd/2008-05-04');ok(/VVV wint/.test(txt(nw,'.mh'))&&/serie verloren/.test(txt(nw,'.mh'))&&/strafschoppen 8-9/.test(txt(nw,'.mh')),'play-offs 2008: gewonnen, serie verloren: '+txt(nw,'.mh .mid'));
   await go(nw,'#/seizoen/1991-1992');ok(/n\.s\. 4-3/.test(txt(nw,'#sf-res')),'seizoenslijst toont n.s. bij strafschoppen');
   ok(n.M.filter(m=>m.pen).every(m=>m.res!=='W'||m.gf>m.ga),'uitslag gf/ga ongemoeid');
+  await go(nw,'#/wedstrijd/1992-02-26');ok(/rust 1-1 ?\(strafschoppen 3-4\)/.test(txt(nw,'.mh .mid')),'strafschoppen onder ruststand: '+txt(nw,'.mh .mid'));ok(nw.document.querySelectorAll('.mh img.badge').length===2,'Sparta (historische naam) krijgt logo');
+  await go(nw,'#/wedstrijd/2023-06-03');const sides=[...nw.document.querySelectorAll('.mh .side')].map(x=>[...x.querySelectorAll('.pd')].map(d=>d.classList.contains('ok')?'+':'-').join(''));
+  ok(sides[0]==='--++'&&sides[1]==='----','bolletjes Almere (thuis) / VVV: '+sides.join(' / '));
+  await go(nw,'#/wedstrijd/1992-02-26');ok(!nw.document.querySelector('.pd'),'geen bolletjes zonder bekend verloop');
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs
