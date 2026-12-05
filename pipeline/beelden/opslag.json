@@ -1,0 +1,6 @@
+{
+ "_uitleg": "Waar beelden met opslag=r2 staan. web_basis_url = publiek adres van de WEB-bucket (eigen domein, niet r2.dev). Zie docs/BEELDBANK-R2.md.",
+ "web_basis_url": "",
+ "bucket_web": "vvv-historie-beelden",
+ "bucket_originelen": "vvv-historie-originelen"
+}

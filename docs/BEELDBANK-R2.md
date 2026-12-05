@@ -1,0 +1,66 @@
+# Beeldbank op Cloudflare R2
+
+De beelden zelf (originelen in volle kwaliteit + webversies) staan op Cloudflare R2.
+Het register met beschrijvingen en koppelingen blijft in deze repository
+(`pipeline/beelden/catalogus.json`, zie `BEELDEN.md`).
+
+```
+R2-bucket vvv-historie-originelen  (PRIVÉ)
+  inbox/            hier zet je nieuwe beelden neer (+ optioneel foto.txt met uitleg)
+  originelen/       volwaardige originelen, ongewijzigd, per beeld-ID
+R2-bucket vvv-historie-beelden     (PUBLIEK via eigen domein)
+  web/              webversie, max. 2000 px
+  thumb/            thumbnail, max. 480 px
+```
+
+## Zo werkt het aanleveren
+1. Sleep foto's of scans in de map `inbox/` van de bucket `vvv-historie-originelen`
+   (via het Cloudflare-dashboard, of voor grote aantallen met Cyberduck of rclone).
+   Weet je wat erop staat? Zet er een tekstbestand naast met dezelfde naam:
+   `1975 selectie.jpg` + `1975 selectie.txt` ("Selectie 1975-76, staand v.l.n.r. …").
+2. Elke nacht (of direct via Actions → "Beelden-inbox verwerken" → Run workflow) gebeurt automatisch:
+   - dubbele beelden worden herkend en overgeslagen;
+   - het origineel gaat ongewijzigd naar `originelen/`;
+   - web- en thumbversie worden gemaakt in de publieke bucket;
+   - er komt een record in de catalogus met status `te_beschrijven`.
+3. Claude beschrijft het beeld (soort, datum, bron, bijschrift) en legt de koppelingen aan
+   spelers, wedstrijden, seizoenen en clubs. Pas dan verschijnt het op de site.
+
+Originelen zijn nooit publiek. De site toont alleen de webversies.
+
+## Eenmalig instellen (Dave)
+
+### 1. Cloudflare
+1. Maak een (gratis) account op cloudflare.com en activeer **R2** (er wordt om een
+   betaalmethode gevraagd, maar binnen de gratis laag betaal je niets).
+2. Maak twee buckets: `vvv-historie-originelen` en `vvv-historie-beelden`.
+3. Maak in `vvv-historie-originelen` een map `inbox`.
+4. **Publiek adres voor `vvv-historie-beelden`:** koppel een eigen (sub)domein, bijv.
+   `beelden.<jouwdomein>.nl` (bucket → Settings → Public access → Custom Domains).
+   Het domein moet in hetzelfde Cloudflare-account staan. Het gratis `r2.dev`-adres is
+   alleen bedoeld om te testen en wordt bij veel verkeer afgeremd.
+   Laat `vvv-historie-originelen` privé.
+5. R2 → **Manage API tokens** → Create API token, rechten *Object Read & Write*,
+   beperkt tot de twee buckets. Noteer: Account ID, Access Key ID, Secret Access Key.
+
+### 2. GitHub
+Repository → Settings → Secrets and variables → Actions → **New repository secret**:
+- `R2_ACCOUNT_ID`
+- `R2_ACCESS_KEY_ID`
+- `R2_SECRET_ACCESS_KEY`
+
+Andere bucketnamen gekozen? Zet ze dan onder **Variables** als `R2_BUCKET_ORIGINELEN` en `R2_BUCKET_WEB`.
+
+### 3. Doorgeven aan Claude
+Het publieke adres uit stap 1.4. Claude zet dat in `pipeline/beelden/opslag.json`
+(`web_basis_url`). Daarna kan de eerste foto in de inbox.
+
+## Kosten
+Binnen de gratis laag van R2 (10 GB opslag per maand, ruim voldoende lees- en schrijfacties,
+geen kosten voor dataverkeer naar bezoekers) betaal je niets. Daarboven kost opslag
+ongeveer $0,015 per GB per maand: 100 GB originelen is zo'n $1,35 per maand.
+
+## Bestaande beelden
+De 193 beelden die nu in `site/foto/` en `site/logos/` staan, blijven voorlopig in de
+repository (samen ±20 MB). Ze kunnen later met één script naar R2 verhuizen; de
+koppelingen veranderen daarbij niet.

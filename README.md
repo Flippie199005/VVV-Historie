@@ -30,7 +30,7 @@ site/            de website zoals hij gepubliceerd wordt (GitHub Pages)
   media.json     hoofdbeeld per onderwerp, oud formaat (Claude, gegenereerd)
   foto/          spelers- en selectiefoto's, webformaat (Claude)
   logos/         clublogo's (Claude)
-docs/            datamodel, updateprocedure, fotobeleid
+docs/            datamodel, updateprocedure, beeldendatabank, beeldbank op R2
 scripts/check.py controles die bij elke push draaien
 ```
 

@@ -13,6 +13,8 @@ import json, os, re, sys, collections
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, '..', 'site')
 CAT = os.path.join(HERE, 'beelden', 'catalogus.json')
+OPSLAG = os.path.join(HERE, 'beelden', 'opslag.json')
+NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag'}
 
 SOORTEN = {'portret', 'teamfoto', 'wedstrijdfoto', 'poster', 'logo', 'krantenknipsel',
            'document', 'programmaboekje', 'stadion', 'video', 'overig'}
@@ -31,6 +33,8 @@ def wedstrijd_ids(matches):
 def main():
     data = json.load(open(os.path.join(SITE, 'data.json'), encoding='utf-8'))
     cat = json.load(open(CAT, encoding='utf-8'))
+    opslag = json.load(open(OPSLAG, encoding='utf-8')) if os.path.exists(OPSLAG) else {}
+    r2_url = (opslag.get('web_basis_url') or '').rstrip('/')
     personen = {}
     for p in data['players']: personen[p['id']] = p['n']
     for s in data['staff']: personen.setdefault(s['id'], s['n'])
@@ -43,11 +47,18 @@ def main():
     ids = set(); files = set()
     index = {t: collections.defaultdict(list) for t in TYPES}
     hoofd = {t: {} for t in TYPES}
+    publiek = []
+    te_doen = 0
     for b in cat['beelden']:
         bid = b.get('id', '?')
         if not re.fullmatch(r'b\d{4,}', bid): errors.append(f'{bid}: id moet b0001-vorm hebben')
         if bid in ids: errors.append(f'{bid}: dubbele id')
         ids.add(bid)
+        if b.get('status') == 'te_beschrijven':
+            te_doen += 1; continue          # nog niet beschreven: niet controleren, niet publiceren
+        publiek.append(b)
+        r2 = b.get('opslag') == 'r2'
+        if r2 and not r2_url: errors.append(f'{bid}: staat op R2 maar web_basis_url in opslag.json is leeg')
         if b.get('soort') not in SOORTEN: errors.append(f"{bid}: onbekende soort {b.get('soort')}")
         if b.get('soort') == 'video':
             if not b.get('url'): errors.append(f'{bid}: video zonder url')
@@ -55,10 +66,11 @@ def main():
             for k in ('bestand', 'thumb'):
                 f = b.get(k)
                 if k == 'bestand' and not f: errors.append(f'{bid}: geen bestand')
-                if f and not os.path.exists(os.path.join(SITE, f)): errors.append(f'{bid}: bestand {f} bestaat niet')
+                if f and not r2 and not os.path.exists(os.path.join(SITE, f)): errors.append(f'{bid}: bestand {f} bestaat niet')
             if b.get('bestand') in files: errors.append(f"{bid}: bestand {b['bestand']} staat al in een ander record")
             files.add(b.get('bestand'))
         if not b.get('bron'): errors.append(f'{bid}: bron ontbreekt')
+        if not b.get('koppelingen'): errors.append(f'{bid}: geen koppelingen')
         for k in b.get('koppelingen', []):
             t, i = k.get('type'), k.get('id')
             ok = (t == 'persoon' and i in personen) or (t == 'wedstrijd' and i in wset) or \
@@ -72,8 +84,18 @@ def main():
     if errors:
         print('\n'.join('FOUT: ' + e for e in errors)); sys.exit(1)
 
-    B = {b['id']: b for b in cat['beelden']}
-    out = {'fmt': 1, 'beelden': cat['beelden'],
+    def url(b, k):
+        v = b.get(k)
+        if v and b.get('opslag') == 'r2': return f'{r2_url}/{v}'
+        return v
+    pub = []
+    for b in publiek:
+        x = {k: v for k, v in b.items() if k not in NIET_PUBLICEREN}
+        for k in ('bestand', 'thumb'):
+            if x.get(k): x[k] = url(b, k)
+        pub.append(x)
+    B = {b['id']: b for b in pub}
+    out = {'fmt': 1, 'beelden': pub,
            'index': {t: dict(sorted(v.items())) for t, v in index.items()},
            'hoofd': {t: {i: h[0] for i, h in v.items()} for t, v in hoofd.items()}}
     json.dump(out, open(os.path.join(SITE, 'beelden.json'), 'w', encoding='utf-8'),
@@ -94,8 +116,8 @@ def main():
              'matches': {wd[w]: [item(b)] for w, b in hoofd['wedstrijd'].items()},
              'seasons': {s: [item(b)] for s, b in hoofd['seizoen'].items()}}
     json.dump(media, open(os.path.join(SITE, 'media.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    n = collections.Counter(b['soort'] for b in cat['beelden'])
-    print(f"beelden: {len(cat['beelden'])} {dict(n)}; koppelingen: " +
+    n = collections.Counter(b['soort'] for b in pub)
+    print(f"beelden: {len(pub)} gepubliceerd, {te_doen} nog te beschrijven {dict(n)}; koppelingen: " +
           ', '.join(f'{t} {sum(len(v) for v in index[t].values())}' for t in sorted(TYPES)))
 
 

@@ -12,6 +12,11 @@ ChatGPT/Codex; dat pas je niet aan, behalve als Dave daar uitdrukkelijk om vraag
 - `pipeline/personen_ids.tsv` – vaste persoons-ID's: alleen aanvullen, nooit wijzigen
 - `docs/` en `scripts/`
 
+## Beelden uit de inbox
+Records met `status: te_beschrijven` komen uit de R2-inbox (`docs/BEELDBANK-R2.md`). Vul soort,
+datum, bron, bijschrift en koppelingen in; koppel personen alleen als een bijschrift, poster of
+tweede bron ze noemt. Haal dan `status` weg en draai `build_beelden.py`.
+
 ## Werkwijze
 - Bijwerken na een wedstrijd: volg `docs/UPDATE.md`. Dat is de enige updateprocedure.
 - Gegevens alleen opnemen als twee onafhankelijke bronnen ze bevestigen.

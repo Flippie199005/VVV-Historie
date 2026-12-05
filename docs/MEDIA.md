@@ -16,8 +16,8 @@ Regels
   (bijv. "Foto: VVV-Venlo", "Foto: Voetbal International").
 
 ## Wat **niet** in de repository staat
-- Originele scans en hoge-resolutiebestanden. Bewaar die buiten Git
-  (bijv. OneDrive/Google Drive-map "VVV historie – originelen"), met dezelfde bestandsnaam.
+- Originele scans en hoge-resolutiebestanden, en alle nieuwe beelden: die gaan via de
+  R2-inbox naar Cloudflare R2 (zie `BEELDBANK-R2.md`).
   Git houdt elke versie van een bestand voor altijd bij; grote originelen maken de
   repository traag en GitHub raadt aan onder 1 GB te blijven en blokkeert bestanden boven 100 MB.
 
@@ -28,7 +28,8 @@ Foto's van andere bronnen alleen met vrije licentie (bijv. Wikimedia Commons) en
 naamsvermelding in de caption.
 
 ## Nieuwe foto toevoegen
-1. Origineel in de originelenmap zetten.
+Via de R2-inbox, zie `BEELDBANK-R2.md`. Alleen als R2 nog niet is ingesteld:
+1. Origineel buiten Git bewaren.
 2. Webversie + thumbnail maken volgens de maten hierboven in `site/foto/`.
 3. Record toevoegen in `pipeline/beelden/catalogus.json` en `python3 build_beelden.py` draaien
    (zie `BEELDEN.md`). `site/media.json` wordt daarbij automatisch gemaakt.

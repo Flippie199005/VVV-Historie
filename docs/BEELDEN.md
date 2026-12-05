@@ -8,11 +8,14 @@ de aftrap hoort bij de wedstrijd én bij de aanvoerders.
 
 ```
 pipeline/beelden/catalogus.json   de database (bron, door Claude bijgehouden)
+pipeline/beelden/opslag.json      waar de R2-beelden publiek staan (web_basis_url)
+pipeline/verwerk_inbox.py         nieuwe beelden uit de R2-inbox verwerken (GitHub Action)
 pipeline/personen_ids.tsv         vaste ID per persoon (speler/clubmens)
 pipeline/build_beelden.py         controleert de database en maakt de uitvoer
 site/beelden.json                 uitvoer voor de site (beelden + indexen)
 site/media.json                   uitvoer in het oude formaat (één hoofdbeeld per onderwerp)
-site/foto/, site/logos/           de bestanden zelf (webformaat, zie MEDIA.md)
+site/foto/, site/logos/           bestaande beelden in de repo (webformaat, zie MEDIA.md)
+Cloudflare R2                     nieuwe beelden: originelen (privé) + web/thumb (publiek), zie BEELDBANK-R2.md
 ```
 
 De database is een tekstbestand en geen SQL-server. Daardoor laat Git per wijziging precies
@@ -46,6 +49,9 @@ publiceert de site niet.
 | Veld | Verplicht | Betekenis |
 |---|---|---|
 | `id` | ja | `b0001`, `b0002`, … oplopend; nooit hergebruiken |
+| `opslag` | nee | `r2` = bestand staat op Cloudflare R2 (`bestand`/`thumb` zijn dan sleutels als `web/b0201.jpg`); weggelaten = in `site/` |
+| `status` | nee | `te_beschrijven` = net uit de inbox, nog niet gecontroleerd; wordt niet gepubliceerd |
+| `datum_exif`, `formaat`, `sha256`, `aangeleverd_als`, `toegevoegd` | automatisch | ingevuld door de inbox-verwerking; `sha256` voorkomt dubbele beelden |
 | `bestand` | ja (behalve video) | pad binnen `site/` |
 | `thumb` | nee | kleine versie |
 | `url` | bij video | bijv. YouTube-link |
@@ -85,6 +91,9 @@ Het ontwerp zoekt via `index` alle beelden van een onderwerp op en gebruikt `hoo
 de grote foto. Personen in `data.json` hebben hiervoor een vast veld `id`.
 
 ## Beeld toevoegen
-1. Webversie en thumb in `site/foto/` zetten (zie `MEDIA.md`), origineel buiten Git bewaren.
-2. Record met het volgende vrije `id` toevoegen aan `pipeline/beelden/catalogus.json`.
-3. `cd pipeline && python3 build_beelden.py`. Meldt het geen FOUT, dan committen.
+Normaal: via de R2-inbox (zie `BEELDBANK-R2.md`). Daarna in de catalogus bij het record met
+`status: te_beschrijven` de soort, datum, bron, bijschrift en koppelingen invullen, `status`
+weghalen en `cd pipeline && python3 build_beelden.py` draaien. Geen FOUT? Committen.
+
+Personen op een foto alleen koppelen als een bijschrift, poster of tweede bron ze noemt.
+Herkennen op het oog is niet genoeg; zet een vermoeden hooguit in het bijschrift.
