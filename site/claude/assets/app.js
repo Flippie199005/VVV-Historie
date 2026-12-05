@@ -165,13 +165,44 @@ function pHome(){
 const allSeasons=()=>[...new Set([...Object.keys(S),...Object.keys((D.squads&&D.squads.s)||{}),...Object.keys(D.tables||{})])].sort();
 function pSeizoenen(){
   const ks=allSeasons().reverse();
-  return head('Seizoenen',`${ks.length} seizoenen sinds de invoering van het betaald voetbal. Kies een seizoen voor de stand, alle wedstrijden en de selectie.`)+`<section class="sec wrap"><div class="scroll"><table><thead><tr><th scope="col">Seizoen</th><th scope="col">Niveau</th><th scope="col" class="n">Plek</th><th scope="col" class="hide-s"></th><th scope="col" class="n">W-G-V</th><th scope="col" class="n hide-s">Doelsaldo</th><th scope="col" class="hide-s">Trainer(s)</th></tr></thead><tbody>${ks.map(k=>{const s=S[k];const p=tpos(k);return `<tr data-href="${U.season(k)}"><td class="nw"><a href="${U.season(k)}">${esc(k)}</a></td><td class="small">${esc((s&&s.lv)||D.levels[k]||'')}</td><td class="n">${p?`<b>${p.p}</b><span class="muted small">/${p.n}</span>`:''}</td><td class="hide-s">${labTags((s&&s.lab)||D.labels[k])}</td><td class="n">${s&&s.n?`${s.W}-${s.G}-${s.V}`:''}</td><td class="n hide-s">${s&&s.n?`${s.gf}-${s.ga}`:''}</td><td class="small hide-s">${s?trainersOf(s.ms).map(esc).join(', '):''}</td></tr>`}).join('')}</tbody></table></div></section>`;
+  return head('Seizoenen',`${ks.length} seizoenen sinds de invoering van het betaald voetbal. Kies een seizoen voor de stand, alle wedstrijden en de selectie.`)+`<section class="sec wrap"><div class="scroll"><table><thead><tr><th scope="col">Seizoen</th><th scope="col">Niveau</th><th scope="col" class="n">Plek</th><th scope="col" class="hide-s"></th><th scope="col" class="n">W-G-V</th><th scope="col" class="n hide-s">Doelsaldo</th><th scope="col" class="hide-s">Trainer(s)</th></tr></thead><tbody>${ks.map(k=>{const s=S[k];const p=tpos(k);return `<tr data-href="${U.season(k)}"><td class="nw"><a href="${U.season(k)}">${esc(k)}</a>${delenVan(k)?` <span class="tag k">${delenVan(k).map(x=>esc(x.bond)).join(' + ')}</span>`:''}</td><td class="small">${esc((s&&s.lv)||D.levels[k]||'')}</td><td class="n">${p?`<b>${p.p}</b><span class="muted small">/${p.n}</span>`:''}</td><td class="hide-s">${labTags((s&&s.lab)||D.labels[k])}</td><td class="n">${s&&s.n?`${s.W}-${s.G}-${s.V}`:''}</td><td class="n hide-s">${s&&s.n?`${s.gf}-${s.ga}`:''}</td><td class="small hide-s">${s?trainersOf(s.ms).map(esc).join(', '):''}</td></tr>`}).join('')}</tbody></table></div></section>`;
 }
 function seasonTop(s){const g=new Map();for(const m of s.ms){for(const l of m.lu||[])if(l[2])g.set(l[0],(g.get(l[0])||0)+l[2]);if(!(m.lu||[]).length&&m.ev)for(const e of m.ev)if(e.v&&e.i!=null&&e.f!=='ed')g.set(e.i,(g.get(e.i)||0)+1)}const t=[...g].sort((a,b)=>b[1]-a[1])[0];return t?{p:P[t[0]],g:t[1]}:null}
 function standTable(sn){const t=(D.tables||{})[sn];if(!t)return '';const cur=sn===CURS()&&tpos(sn)&&tpos(sn).cur;const rnd=Math.max(...t.rows.map(r=>+r[2]||0));
   return `<section class="sec"><h2>${cur?`Tussenstand na speelronde ${rnd}`:'Eindstand'} ${esc(D.levels[sn]||'')}</h2><div class="scroll"><table class="stand"><thead><tr><th scope="col" class="n">#</th><th scope="col">Club</th><th scope="col" class="n">Gs</th><th scope="col" class="n">W</th><th scope="col" class="n">G</th><th scope="col" class="n">V</th><th scope="col" class="n hide-s">Doelsaldo</th><th scope="col" class="n">Ptn</th></tr></thead><tbody>${t.rows.map(r=>`<tr${r[9]?' class="me"':''}><td class="n">${esc(r[0]||'–')}</td><td><span class="clubcell">${badge(r[1])}${r[9]?`<b>${esc(r[1])}</b>`:OBY[r[1]]?clink(r[1]):esc(r[1])}</span></td><td class="n">${r[2]}</td><td class="n">${r[3]}</td><td class="n">${r[4]}</td><td class="n">${r[5]}</td><td class="n hide-s">${r[6]}-${r[7]}</td><td class="n"><b>${esc(r[8])}</b></td></tr>`).join('')}</tbody></table></div>${t.src?`<p class="small muted">Stand: ${esc(t.src)}</p>`:''}</section>`}
 function teamFoto(sn){const tf=beeldenVan('seizoen',sn);const main=tf.find(b=>b.soort==='teamfoto')||tf[0];if(!main)return '';
   return `<section class="sec">${fig(main,'teamfoto')}</section>`}
+/* ---------- seizoen in delen (seizoen_delen: alleen 1954-1955, NBVB = Sportclub Venlo '54, KNVB = VVV) ---------- */
+const delenVan=sn=>{const d=(D.seizoen_delen||{})[sn];return d&&d.length?d:null};
+const DEFDEEL='KNVB';/* standaardkeuze: het deel van VVV zelf */
+const Ud=(sn,dk,tab)=>'#/seizoen/'+sn+'/'+dk.toLowerCase()+(tab?'/'+tab:'');
+const maandJ=d=>d?MON[+d.slice(5,7)-1]+' '+d.slice(0,4):'';
+function pSeizoenDeel(sn,dk,tab){
+  const dl=delenVan(sn);const x=dl.find(y=>y.deel===dk)||dl.find(y=>y.deel===DEFDEEL)||dl[0];dk=x.deel;
+  const ids=new Set(x.wedstrijden||[]);const all=M.filter(m=>m.s===sn&&ids.has(m.wid));const off=all.filter(m=>m.cnt);
+  const t=wgv(off),c=wgv(off.filter(m=>m.c==='C'));const top=seasonTop({ms:off});
+  const stand=x.stand==='tables'?(D.tables||{})[sn]:x.stand;const me=stand&&stand.rows&&stand.rows.find(r=>r[9]);
+  const coaches=x.trainer?[x.trainer]:trainersOf(off);const s=S[sn]||{};
+  const ks=allSeasons(),i=ks.indexOf(sn);
+  const navL=k=>tab?U.sel(k):U.season(k);
+  const nav=`<p class="seanav">${i>0?`<a href="${navL(ks[i-1])}" rel="prev">← ${ks[i-1]}</a>`:'<span></span>'}${i<ks.length-1?`<a href="${navL(ks[i+1])}" rel="next">${ks[i+1]} →</a>`:''}</p>`;
+  const k=[kpi(t.n,'officiële duels'),kpi(`${t.W}-${t.G}-${t.V}`,`W-G-V · competitie ${c.W}-${c.G}-${c.V}`),kpi(`${t.gf}-${t.ga}`,'doelsaldo')];
+  if(me)k.push(kpi(`${me[0]}e`,`van ${stand.rows.length} in de ${x.stand==="tables"?esc(s.lv||x.competitie):esc(x.bond)}`));
+  if(top&&top.g)k.push(kpi(top.g,`${esc(top.p.n)}, clubtopscorer`));
+  const keuze=`<div class="deelkeuze" role="group" aria-label="Kies een deel van het seizoen">${dl.map(y=>`<a href="${Ud(sn,y.deel,tab)}"${y.deel===dk?' aria-current="page"':''}><b>${esc(y.bond)}</b><span>${esc(y.ploeg)} · ${maandJ(y.van)} – ${maandJ(y.tot)}</span></a>`).join('')}</div>`;
+  const sub=`${esc(x.ploeg)} · ${esc(x.bond)} · ${esc(x.competitie)} · ${fds(x.van)} – ${fds(x.tot)}${coaches.length?' · Trainer'+(coaches.length>1?'s':'')+': '+coaches.map(tlink).join(', '):''}`;
+  let body='';
+  if(tab==='selectie')body=deelSelectie(x);
+  else body=`${stand?standBlock(stand,x.stand==='tables'?'Eindstand '+esc(s.lv||x.competitie):'Eindstand '+esc(x.competitie)):''}<section class="sec"><h2>Wedstrijden ${esc(x.bond)}</h2>${all.length?matchFilter('sf',all,{key:'s'+sn+dk,tr:1,lim:1000}):'<p class="muted">Geen wedstrijden.</p>'}</section>${seasonPlayers({ms:off})}${gallery(beeldenVan('seizoen',sn).filter(b=>b.soort!=='teamfoto'),'Beelden uit dit seizoen')}`;
+  return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/seizoenen">Seizoenen</a></p><h1 tabindex="-1">Seizoen ${esc(sn)}</h1><p class="labels">${labTags(s.lab||D.labels[sn])}</p>${keuze}<p class="sub">${sub}</p>${x.notitie?`<p class="small">${esc(x.notitie)}</p>`:''}<div class="kpis">${k.join('')}</div>${nav}</div></section>
+  <div class="wrap">${teamFoto(sn)}${tabs([[Ud(sn,dk,''),'Wedstrijden en stand',''],[Ud(sn,dk,'selectie'),'Selectie','selectie']],tab||'')}${body}</div>`;
+}
+function standBlock(t,title){return `<section class="sec"><h2>${title}</h2><div class="scroll"><table class="stand"><thead><tr><th scope="col" class="n">#</th><th scope="col">Club</th><th scope="col" class="n">Gs</th><th scope="col" class="n">W</th><th scope="col" class="n">G</th><th scope="col" class="n">V</th><th scope="col" class="n hide-s">Doelsaldo</th><th scope="col" class="n">Ptn</th></tr></thead><tbody>${t.rows.map(r=>`<tr${r[9]?' class="me"':''}><td class="n">${esc(r[0]||'–')}</td><td><span class="clubcell">${badge(r[1])}${r[9]?`<b>${esc(r[1])}</b>`:OBY[r[1]]?clink(r[1]):esc(r[1])}</span></td><td class="n">${r[2]}</td><td class="n">${r[3]}</td><td class="n">${r[4]}</td><td class="n">${r[5]}</td><td class="n hide-s">${r[6]}-${r[7]}</td><td class="n"><b>${esc(r[8])}</b></td></tr>`).join('')}</tbody></table></div>${t.src?`<p class="small muted">Stand: ${esc(t.src)}</p>`:''}${t.notitie?`<p class="small muted">${esc(t.notitie)}</p>`:''}</section>`}
+function deelSelectie(x){const rows=x.selectie||[];
+  const card=r=>{const p=P[r.i];const id=(p&&p.id)||r.id;const f=beeldenVan('persoon',id)[0];const n=(p&&p.n)||r.naam;
+    return `<a class="sq" href="${U.person(id)}"><span class="sq-img">${f?`<img loading="lazy" src="${esc(bsrc(f.thumb||f.bestand))}" alt="">`:`<span class="sq-ph" aria-hidden="true">${esc(n.split(' ').filter(w=>!TV.has(w.toLowerCase())).map(w=>w[0]).join('').slice(0,3))}</span>`}</span><b>${esc(n)}${p&&p.dd!=null?' †':''}</b><small>${r.officieel?`${r.officieel} officiële duel${r.officieel>1?'s':''}`:'geen officieel duel'}${r.goals?` · ${r.goals} goal${r.goals>1?'s':''}`:''}${r.oefen?` · ${r.oefen} oefenduel${r.oefen>1?'s':''}`:''}</small></a>`};
+  const lines=[['K','Keepers'],['V','Verdedigers'],['M','Middenvelders'],['A','Aanvallers'],['','Positie onbekend']].map(([k,l])=>{const r=rows.filter(y=>(y.pos||'')===k);return r.length?`<h3 class="sqh">${l} <small class="muted">(${r.length})</small></h3><div class="sqgrid">${r.map(card).join('')}</div>`:''}).join('');
+  return `<section class="sec"><h2>Selectie ${esc(x.ploeg)} (${esc(x.bond)})</h2><p class="small muted">Alle spelers die in dit deel van het seizoen voor ${esc(x.ploeg)} speelden. ${rows.length} spelers.</p>${lines}</section>`}
 function pSeizoen(sn,tab){
   if(!allSeasons().includes(sn))return notFound();
   const s=S[sn]||{s:sn,lv:D.levels[sn]||'',lab:D.labels[sn]||'',n:0,W:0,G:0,V:0,gf:0,ga:0,cW:0,cG:0,cV:0,att:[],ms:[]};
@@ -432,7 +463,7 @@ function route(){
   switch(v||''){
     case '':html=pHome();break;
     case 'seizoenen':html=pSeizoenen();break;
-    case 'seizoen':LOGOSEASON=a;html=pSeizoen(a,b);break;
+    case 'seizoen':{LOGOSEASON=a;const dl=delenVan(a);const dk=dl&&b&&dl.find(x=>x.deel.toLowerCase()===b.toLowerCase());html=dl?pSeizoenDeel(a,dk?dk.deel:null,dk?parts[3]:b):pSeizoen(a,b);break}
     case 'wedstrijden':html=pWedstrijden();break;
     case 'wedstrijd':LOGOSEASON=MID[a]?MID[a].s:'';html=pWedstrijd(a);break;
     case 'personen':html=pPersonen(a);break;

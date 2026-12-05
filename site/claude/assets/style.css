@@ -339,3 +339,12 @@ dialog#viewer .close{position:sticky;float:right;top:0;background:#111;color:#ff
 .pdots{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin:2px 0}
 .pd{width:14px;height:14px;border-radius:50%;border:2px solid #111;display:inline-block}
 .pd.ok{background:#1f9d4c}.pd.mis{background:#d40000}
+/* keuze tussen delen van een seizoen (1954-1955: NBVB / KNVB) */
+.deelkeuze{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}
+.deelkeuze a{display:flex;flex-direction:column;text-decoration:none;border:2px solid var(--hero-fg);border-radius:8px;padding:7px 14px;min-width:190px;color:var(--hero-fg)}
+.deelkeuze a b{font-family:var(--head);font-size:22px;line-height:1.1}
+.deelkeuze a span{font-size:13px}
+.deelkeuze a[aria-current]{background:#111;color:var(--geel);border-color:#111}
+.deelkeuze a:hover:not([aria-current]){background:rgba(0,0,0,.08)}
+:root[data-theme=donker] .deelkeuze a[aria-current]{background:var(--geel);color:#111;border-color:var(--geel)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=licht]) .deelkeuze a[aria-current]{background:var(--geel);color:#111;border-color:var(--geel)}}

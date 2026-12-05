@@ -128,6 +128,15 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   nw.document.querySelector('[data-ssort="g"]').click();ok(firstP()!=='Stefan Kurcinac','omgekeerd sorteren op goals');
   nw.document.querySelector('[data-ssort="n"]').click();ok(/^A/.test(firstP()),'sorteren op naam: '+firstP());
   nw.document.querySelector('[data-ssort="a"]').click();ok(firstP()===p0,'terug op duels: '+firstP());
+  // 1954-1955 in twee delen
+  await go(nw,'#/seizoen/1954-1955');ok(nw.document.querySelectorAll('.deelkeuze a').length===2&&/KNVB/.test(txt(nw,'.deelkeuze a[aria-current]')),'1954-1955: keuze NBVB/KNVB, standaard KNVB');
+  const knvbN=nw.document.querySelectorAll('#sf-res tbody tr').length;
+  await go(nw,'#/seizoen/1954-1955/nbvb');ok(/NBVB/.test(txt(nw,'.deelkeuze a[aria-current]'))&&/Sportclub Venlo '54/.test(txt(nw,'.hero .sub')),'NBVB gekozen: '+txt(nw,'.hero .sub').slice(0,80));
+  const nb=nw.document.querySelectorAll('#sf-res tbody tr').length;ok(nb===12&&knvbN===28,'wedstrijden NBVB 12 / KNVB 28: '+nb+' / '+knvbN);
+  ok(/Fortuna '54/.test(txt(nw,'table.stand'))&&nw.document.querySelector('table.stand tr.me'),'NBVB-stand met Sportclub Venlo gemarkeerd');
+  await go(nw,'#/seizoen/1954-1955/nbvb/selectie');ok(nw.document.querySelectorAll('.sq').length===20,'NBVB-selectie 20 spelers: '+nw.document.querySelectorAll('.sq').length);
+  await go(nw,'#/seizoen/1954-1955/knvb/selectie');ok(nw.document.querySelectorAll('.sq').length===18,'KNVB-selectie 18 spelers');
+  await go(nw,'#/seizoen/1954-1955/selectie');ok(/KNVB/.test(txt(nw,'.deelkeuze a[aria-current]'))&&nw.document.querySelectorAll('.sq').length===18,'oude selectie-link → KNVB-selectie');
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs
