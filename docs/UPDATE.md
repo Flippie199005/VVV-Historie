@@ -39,6 +39,11 @@ geldt voetbal.com, voor de rest het clubverslag; noem het verschil in de samenva
 5. `standings_vb.txt`: vervang het blok `#2026-2027` door de actuele stand van voetbal.com.
 6. `match_fix.json` (sleutel "datum|tegenstander"): strafschop (`"f":"pen"` in ev), bijzonderheden in "note".
 7. `mp.txt`: gemiste/gestopte strafschoppen.
+8. `cards_raw.txt` (één regel, tokens met spatie ertussen): voeg `JJMMDD:` toe met per kaart `minuut[p+extra]` +
+   `y`/`z`/`r` (geel/geel-rood/rood) voor VVV gevolgd door de achternaam, hoofdletter `Y`/`Z`/`R` zonder naam voor de
+   tegenstander, bijv. `261204:38yBlok,63yOdriss,23Y,40Y`. Zonder deze stap hebben de kaarten geen minuut en staan ze
+   niet in de tijdbalk.
+9. `kaarten_tegenstander.txt`: per kaart van de tegenstander `JJJJ-MM-DD¦minuut¦y|yr|r¦naam` (minuut met `+`, bijv. `90+3`).
 
 ## 4. Bouwen en testen
 `python3 build.py && python3 build_data.py && python3 build_stats.py && python3 build_beelden.py && python3 build_controle.py` en daarna `node test.js` (geen "fail"/"Error").
