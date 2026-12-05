@@ -455,6 +455,7 @@ for line in open('club.txt', encoding='utf-8').read().splitlines():
     STAFF.append(rec)
 # aanvullingen trainers uit andere bronnen (Wikipedia, NOS, VI, FC Update, VRT, clubsites)
 TX = {
+ 'Pico Tjen Tjauw Min': dict(gp='Bandung (Indonesië)', src=[('opgave Dave (opdrachtgever)', '')]),
  'Marinus Dijkhuizen': dict(b='1972-01-04', gp="'s-Gravenzande", l='Nederland', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Marinus_Dijkhuizen')]),
  'Willy Kment': dict(gp='Wenen', dp='Wenen', bnote='Geboortedatum onzeker: de historiesite noemt 1914, Wikipedia-versies noemen 15 oktober 1914 of 17 september 1915.', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Wilhelm_Kment')]),
  'Ivo Rossen': dict(l='Nederland', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Ivo_Rossen')]),
@@ -475,7 +476,7 @@ TX = {
 }
 for rec in STAFF:
     x = TX.get(rec['n'])
-    if x and (rec['f'] == 'T' or set(x) <= {'b', 'by', 'bnote', 'dd'}): rec.update(x)
+    if x and (rec['f'] == 'T' or set(x) <= {'b', 'by', 'bnote', 'dd', 'gp', 'dp', 'src'}): rec.update(x)
 if not any(r['n'] == 'Marinus Dijkhuizen' for r in STAFF):
     STAFF.append({'n': 'Marinus Dijkhuizen', 'dd': '', 'f': 'T', 's': ['2026-2027'], 'u': '', **TX['Marinus Dijkhuizen']})
 for n, u in [('H. van Strien', 'Strien/H./01-01-1900'), ('Ch. Theunissen', 'Theunissen/Ch./01-01-1900')]:
@@ -535,6 +536,23 @@ if os.path.exists('cards_raw.txt'):
             cd.append(e)
         m['cd'] = cd; hit += 1
     print('kaarten met minuut gekoppeld aan', hit, 'wedstrijden; VVV-namen niet gevonden:', miss)
+# ---------- namen bij kaarten van de tegenstander (kaarten_tegenstander.txt) ----------
+# Regels: datum¦minuut¦soort (y/yr/r)¦naam, verzameld uit de wedstrijdverslagen van voetbal.com.
+# Een naam wordt alleen gezet als minuut én soort precies één kaart van de tegenstander in de data raken
+# (de kaarten zelf kwamen al uit een andere bron; minuut + soort is de controle).
+if os.path.exists('kaarten_tegenstander.txt'):
+    _KT = collections.defaultdict(list)
+    for _l in open('kaarten_tegenstander.txt', encoding='utf-8').read().splitlines():
+        if not _l or _l.startswith('#'): continue
+        _f = _l.split('¦'); _KT[_f[0]].append((_f[1], _f[2], _f[3]))
+    _nkt = _nkt_mis = 0
+    for _m in M:
+        for _e in _m.get('cd') or []:
+            if _e['v'] != 0 or _e.get('p'): continue
+            _c = [x for x in _KT.get(_m['d'], []) if x[0] == _e['m'] and x[1] == _e['k']]
+            if len(_c) == 1: _e['p'] = _c[0][2]; _nkt += 1
+            else: _nkt_mis += 1
+    print('kaarten tegenstander met naam:', _nkt, 'zonder:', _nkt_mis)
 # ---------- clubnamen gelijktrekken (vooral oefenduels) ----------
 ONAME = {'Barcelona': 'FC Barcelona', 
     'Borusia Mönchengladbach O23': 'Borussia Mönchengladbach U23', 'Borussia Mönchengladbach O23': 'Borussia Mönchengladbach U23',
