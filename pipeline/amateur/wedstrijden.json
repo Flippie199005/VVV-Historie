@@ -2242,6 +2242,1728 @@
    "status": "bevestigd",
    "d": "1954-05-23",
    "rd": "26e speelronde"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "RBC",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1949-09-11"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Kerkrade",
+   "gf": 1,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1949-09-18"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Brabantia",
+   "gf": 4,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1949-09-25"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Limburgia",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1949-10-02"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "MVV Maastricht",
+   "gf": 0,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1949-10-09"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "PSV",
+   "gf": 0,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1949-10-16"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmondia",
+   "gf": 3,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1949-10-30"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "NOAD",
+   "gf": 3,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1949-11-13"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Sittardsche Boys",
+   "gf": 3,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1949-11-27"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmondia",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1949-12-18"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Kerkrade",
+   "gf": 8,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1950-01-08"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "RBC",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1950-01-15"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "PSV",
+   "gf": 0,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1950-02-26"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "MVV Maastricht",
+   "gf": 3,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1950-03-05"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Brabantia",
+   "gf": 2,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1950-03-12"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Limburgia",
+   "gf": 0,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1950-03-19"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "NOAD",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1950-04-02"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Sittardsche Boys",
+   "gf": 3,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1949/50 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1950.html"
+    },
+    {
+     "naam": "worldfootball.net – 1e Klasse Zuid I 1949-1950"
+    }
+   ],
+   "status": "bevestigd",
+   "d": "1950-04-23"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "BVV",
+   "gf": 0,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "BVV",
+   "gf": 0,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Limburgia",
+   "gf": 0,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Limburgia",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Willem II",
+   "gf": 1,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Willem II",
+   "gf": 0,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "NAC Breda",
+   "gf": 1,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "NAC Breda",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "MVV Maastricht",
+   "gf": 0,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "MVV Maastricht",
+   "gf": 0,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "TSC",
+   "gf": 0,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "TSC",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Brabantia",
+   "gf": 5,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Brabantia",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Juliana",
+   "gf": 2,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Juliana",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmond",
+   "gf": 3,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmond",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "De Spechten",
+   "gf": 3,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1948-1949",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "De Spechten",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1948/49 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1949.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "PSV",
+   "gf": 0,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "PSV",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "NAC Breda",
+   "gf": 2,
+   "ga": 6,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "NAC Breda",
+   "gf": 2,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Emma (Treebeek)",
+   "gf": 0,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Emma (Treebeek)",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "MVV Maastricht",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "MVV Maastricht",
+   "gf": 2,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "NOAD",
+   "gf": 0,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "NOAD",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Limburgia",
+   "gf": 0,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Limburgia",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Bleijerheide",
+   "gf": 3,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Bleijerheide",
+   "gf": 4,
+   "ga": 5,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Brabantia",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Brabantia",
+   "gf": 0,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmondia",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmondia",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Vlissingen",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1947-1948",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Vlissingen",
+   "gf": 7,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1947/48 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1948.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "BVV",
+   "gf": 0,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "BVV",
+   "gf": 0,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "NOAD",
+   "gf": 3,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "NOAD",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Willem II",
+   "gf": 2,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Willem II",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "NAC Breda",
+   "gf": 3,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "NAC Breda",
+   "gf": 1,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "LONGA",
+   "gf": 1,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "LONGA",
+   "gf": 0,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmond",
+   "gf": 3,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmond",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Vlissingen",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Vlissingen",
+   "gf": 2,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Baronie-DNL",
+   "gf": 7,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Baronie-DNL",
+   "gf": 4,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmondia",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmondia",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "RKTVV",
+   "gf": 3,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1946-1947",
+   "competitie": "1e Klasse Zuid I",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "RKTVV",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1946/47 (kruistabel 1e Klasse Zuid I)",
+     "url": "https://rsssf.org/tablesn/ned1947.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Limburgia",
+   "gf": 1,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Limburgia",
+   "gf": 4,
+   "ga": 7,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "MVV Maastricht",
+   "gf": 3,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "MVV Maastricht",
+   "gf": 3,
+   "ga": 8,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Maurits",
+   "gf": 4,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Maurits",
+   "gf": 3,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Juliana",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Juliana",
+   "gf": 2,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Brabantia",
+   "gf": 2,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt",
+   "note": "VVV–Brabantia (thuis) staat leeg in de RSSSF-kruistabel; VVV speelde 19 duels"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Emma (Treebeek)",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Emma (Treebeek)",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "PSV",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "PSV",
+   "gf": 4,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Bleijerheide",
+   "gf": 3,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Bleijerheide",
+   "gf": 4,
+   "ga": 6,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "De Spechten",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "De Spechten",
+   "gf": 1,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Roermond",
+   "gf": 0,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1945-1946",
+   "competitie": "1e Klasse Zuid II",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Roermond",
+   "gf": 3,
+   "ga": 5,
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1945/46 (kruistabel 1e Klasse Zuid II)",
+     "url": "https://rsssf.org/tablesn/ned1946.html"
+    }
+   ],
+   "status": "datum ontbreekt"
   }
  ]
 }
