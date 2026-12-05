@@ -109,6 +109,12 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   delete n.D.stadions;delete MI['1976-08-07'].st;if(MI['2026-11-14'])delete MI['2026-11-14'].st;
   await go(nw,'#/wedstrijd/1982-08-04');const al=[...nw.document.querySelectorAll('a')].find(a=>/^Alle duels tegen PSV$/.test(a.textContent));ok(al&&al.getAttribute('href')==='#/club/PSV','link Alle duels tegen PSV');
   ok(nw.document.querySelector('ul.list.dated li'),'vorige ontmoetingen met eigen datumkolom');
+  // strafschoppenseries
+  await go(nw,'#/wedstrijd/2023-06-03');ok(/strafschoppen 2-0/.test(txt(nw,'.mh'))&&/VVV verliest na strafschoppen/.test(txt(nw,'.mh')),'Almere 2023: strafschoppen 2-0 (thuis-uit) + verlies: '+txt(nw,'.mh .mid'));
+  ok(nw.document.querySelectorAll('ol.tl.pen .pk').length===8&&/Nick Venema/.test(txt(nw,'ol.tl.pen'))&&/gestopt/.test(txt(nw,'ol.tl.pen')),'Almere 2023: verloop serie met 8 nemers');
+  await go(nw,'#/wedstrijd/2008-05-04');ok(/VVV wint/.test(txt(nw,'.mh'))&&/serie verloren/.test(txt(nw,'.mh'))&&/strafschoppen 8-9/.test(txt(nw,'.mh')),'play-offs 2008: gewonnen, serie verloren: '+txt(nw,'.mh .mid'));
+  await go(nw,'#/seizoen/1991-1992');ok(/n\.s\. 4-3/.test(txt(nw,'#sf-res')),'seizoenslijst toont n.s. bij strafschoppen');
+  ok(n.M.filter(m=>m.pen).every(m=>m.res!=='W'||m.gf>m.ga),'uitslag gf/ga ongemoeid');
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs

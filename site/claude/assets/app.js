@@ -104,9 +104,13 @@ function summary(ms){const t=wgv(ms);const fr=ms.filter(m=>m.fr).length;
 function matchTable(ms,o={}){
   if(!ms.length)return '<p class="empty">Geen wedstrijden met deze keuze.</p>';
   const lim=o.lim||ms.length;
-  return `<div class="scroll"><table class="mt"><thead><tr><th scope="col">Datum</th><th scope="col">Wedstrijd</th><th scope="col" class="n">Uitslag</th><th scope="col"><span class="sr">Resultaat</span></th><th scope="col" class="hide-s">Soort</th>${o.tr?'<th scope="col" class="hide-s">Trainer</th>':''}<th scope="col" class="n hide-s">Publiek</th></tr></thead><tbody>${ms.slice(0,lim).map(m=>`<tr class="${m.fr?'fr':''}${m.c==='X'?' xx':''}" data-href="${U.match(m)}"><td class="nw">${fds(m.d)}</td><td><span class="clubcell">${badge(m.o,'',m.s)}${mlink(m)}</span>${m.c==='X'?' <span class="tag k">telt niet mee</span>':''}</td><td class="n score">${m.gf==null?'–':sc(m)}</td><td>${m.res?resPill(m):''}</td><td class="hide-s small">${esc(tname(m))}</td>${o.tr?`<td class="hide-s small">${m.tr?esc(m.tr):''}</td>`:''}<td class="n hide-s">${m.a?nf(m.a):''}</td></tr>`).join('')}</tbody></table></div>${ms.length>lim?`<p><button type="button" class="btn" data-more="${o.more}">Toon alle ${nf(ms.length)} wedstrijden</button></p>`:''}`;
+  return `<div class="scroll"><table class="mt"><thead><tr><th scope="col">Datum</th><th scope="col">Wedstrijd</th><th scope="col" class="n">Uitslag</th><th scope="col"><span class="sr">Resultaat</span></th><th scope="col" class="hide-s">Soort</th>${o.tr?'<th scope="col" class="hide-s">Trainer</th>':''}<th scope="col" class="n hide-s">Publiek</th></tr></thead><tbody>${ms.slice(0,lim).map(m=>`<tr class="${m.fr?'fr':''}${m.c==='X'?' xx':''}" data-href="${U.match(m)}"><td class="nw">${fds(m.d)}</td><td><span class="clubcell">${badge(m.o,'',m.s)}${mlink(m)}</span>${m.c==='X'?' <span class="tag k">telt niet mee</span>':''}</td><td class="n score">${m.gf==null?'–':sc(m)}${penTag(m)}</td><td>${m.res?resPill(m):''}</td><td class="hide-s small">${esc(tname(m))}</td>${o.tr?`<td class="hide-s small">${m.tr?esc(m.tr):''}</td>`:''}<td class="n hide-s">${m.a?nf(m.a):''}</td></tr>`).join('')}</tbody></table></div>${ms.length>lim?`<p><button type="button" class="btn" data-more="${o.more}">Toon alle ${nf(ms.length)} wedstrijden</button></p>`:''}`;
 }
 
+/* strafschoppenserie (m.pen = [VVV, tegenstander]); uitslag gf/ga blijft de stand na 90/120 min */
+const penSc=m=>m.pen?(m.h?m.pen[0]+'-'+m.pen[1]:m.pen[1]+'-'+m.pen[0]):'';
+const penWin=m=>m.pen?m.pen[0]>m.pen[1]:null;
+const penTag=m=>m.pen?` <span class="ns" title="na strafschoppen ${penSc(m)}${penWin(m)?', VVV wint de serie':', VVV verliest de serie'}">n.s. ${penSc(m)}</span>`:'';
 /* ---------- filters (dynamisch, met aantallen) ---------- */
 function filterBlock(id,cfg){REG[id]=cfg;if(!FS[id]||FS[id]._k!==cfg.key)FS[id]={_k:cfg.key,_lim:cfg.lim||300,...(cfg.init||{})};const st=FS[id];
   return `<form class="filters" id="${id}" role="search" aria-label="${esc(cfg.label||'Filters')}" onsubmit="return false">${cfg.facets.map(f=>`<label>${f.label}<select data-f="${id}" data-k="${f.key}" id="${id}-${f.key}"></select></label>`).join('')}${cfg.search?`<label class="grow">${cfg.search.label}<input type="search" data-f="${id}" data-k="q" value="${esc(st.q||'')}" placeholder="${esc(cfg.search.ph)}" autocomplete="off"></label>`:''}</form><div id="${id}-res"></div>`}
@@ -206,6 +210,18 @@ const cardIco=k=>`<i class="card ${k==='r'?'r':k==='yr'?'yr':'y'}" aria-hidden="
 const inPer=(d,van,tot)=>(!van||d.slice(0,String(van).length)>=String(van))&&(!tot||d.slice(0,String(tot).length)<=String(tot));
 function stadionOp(m){const x=m.st&&D.stadions&&D.stadions[m.st];if(!x)return '';const nm=(x.namen||[]).find(n=>inPer(m.d,n.van,n.tot));
   return esc((nm&&nm.naam)||x.naam||m.st)+(x.plaats?', '+esc(x.plaats):'')}
+function penSerie(m,home,away){if(!m.pen)return '';const pv=m.pv;
+  const res=`<p>${penWin(m)?'VVV wint':'VVV verliest'} de strafschoppenserie: <b class="ts">${esc(home)} ${penSc(m)} ${esc(away)}</b>.${m.res&&m.res!=='G'?' De wedstrijd zelf eindigde '+sc(m)+'; de serie volgde op de tweede wedstrijd van het tweeluik.':''}</p>`;
+  if(!pv)return `<h2>Strafschoppen</h2>${res}<p class="small muted">Nemers en volgorde onbekend.</p>`;
+  const who=x=>{const l=(m.lu||[]).find(l=>P[l[0]].n===x.p);return l?plink(P[l[0]]):esc(x.p)};
+  const uit=x=>x.r?'<span class="pk ok"><span aria-hidden="true">✓</span> benut</span>':`<span class="pk mis"><span aria-hidden="true">✕</span> ${esc(x.hoe||'gemist')}</span>`;
+  const V=pv.vvv||[],T=pv.tegen||[];const hS=m.h?V:T,aS=m.h?T:V;const hV=!!m.h;
+  let rows=[];
+  if(pv.begin){const first=pv.begin==='vvv'?V:T,second=pv.begin==='vvv'?T:V;const fV=pv.begin==='vvv';let a=0,b=0;
+    for(let i=0;i<Math.max(first.length,second.length);i++){for(const [list,isV] of [[first,fV],[second,!fV]]){const x=list[i];if(!x)continue;if(x.r){if(isV)a++;else b++}
+      const sv=hV?[a,b]:[b,a];const side=(isV===hV)?'home':'away';const c=`${who(x)} ${uit(x)}`;rows.push(`<li class="${side}${isV?' vvv':''}"><span class="t-m">${sv[0]}-${sv[1]}</span><span class="t-h">${side==='home'?c:''}</span><span class="t-a">${side==='away'?c:''}</span></li>`)}}}
+  else for(let i=0;i<Math.max(hS.length,aS.length);i++){const h=hS[i],a=aS[i];rows.push(`<li><span class="t-m">${i+1}</span><span class="t-h">${h?who(h)+' '+uit(h):''}</span><span class="t-a">${a?who(a)+' '+uit(a):''}</span></li>`)}
+  return `<h2>Strafschoppenserie</h2>${res}<ol class="tl pen" aria-label="Strafschoppenserie">${rows.join('')}</ol>${pv.begin?'':'<p class="small muted">Volgorde tussen de ploegen onbekend; per ploeg in volgorde van nemen.</p>'}`}
 function pWedstrijd(wid){
   const m=MID[wid];if(!m)return notFound();const id=m.id;
   if(!m.cnt&&(m.lu||[]).length&&m.len==null)mins(m); // minuten ook tonen bij oefenduels (prep slaat ze over; telt nergens mee)
@@ -255,11 +271,11 @@ function pWedstrijd(wid){
    <p class="crumb"><a href="${U.season(m.s)}">${esc(m.s)}</a> · ${esc(tname(m))} · ${fd(m.d)}</p>
    <h1 tabindex="-1" class="sr">${esc(m.n)} ${m.gf==null?'':sc(m)}</h1>
    <div class="mh"><div class="side">${badge(home,'xl')}<div class="tn">${m.h?esc(home):clink(home)}</div>${scorers('home')}</div>
-    <div class="mid">${ht?`<div class="ht">rust ${ht}</div>`:''}<div class="big" aria-hidden="true">${m.gf==null?'–':sc(m)}</div>${m.res?`<div class="rl ${m.res}">${m.res==='W'?'VVV wint':m.res==='V'?'VVV verliest':'gelijkspel'}</div>`:''}${m.fr?'<div class="rl fr">oefenduel · telt niet mee</div>':''}</div>
+    <div class="mid">${ht?`<div class="ht">rust ${ht}</div>`:''}<div class="big" aria-hidden="true">${m.gf==null?'–':sc(m)}</div>${m.pen?`<div class="pens">strafschoppen ${penSc(m)}</div>`:''}${m.res?`<div class="rl ${m.res}">${m.res==='W'?'VVV wint':m.res==='V'?'VVV verliest':m.pen?(penWin(m)?'VVV wint na strafschoppen':'VVV verliest na strafschoppen'):'gelijkspel'}</div>${m.pen&&m.res!=='G'?`<div class="rl k">serie ${penWin(m)?'gewonnen':'verloren'}</div>`:''}`:''}${m.fr?'<div class="rl fr">oefenduel · telt niet mee</div>':''}</div>
     <div class="side">${badge(away,'xl')}<div class="tn">${m.h?clink(away):esc(away)}</div>${scorers('away')}</div></div>
    ${track}</div></section>
   <div class="wrap"><section class="sec grid2">
-   <div><h2>Scoreverloop</h2>${timeline}<h2>Opstelling VVV</h2>${lu}</div>
+   <div><h2>Scoreverloop</h2>${timeline}${penSerie(m,home,away)}<h2>Opstelling VVV</h2>${lu}</div>
    <div><div class="panel"><h2 class="sr">Gegevens</h2><dl class="info">${info.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>
     ${m.note?`<div class="panel note"><h2>Bijzonderheden</h2><p>${esc(m.note)}</p></div>`:''}
     ${h2h?`<div class="panel"><h2>VVV tegen ${esc(m.o)}</h2><p>${h2h.n} officiële duels: ${h2h.W} gewonnen, ${h2h.G} gelijk, ${h2h.V} verloren (${h2h.gf}-${h2h.ga}). <a href="${U.club(m.o)}">Alle duels tegen ${esc(m.o)}</a></p>${earlier.length?`<h3>Vorige ontmoetingen</h3><ul class="list dated">${earlier.map(x=>`<li><span class="small nw">${fds(x.d)}</span><span>${mlink(x)}</span><span class="r"><span class="score">${sc(x)}</span> ${resPill(x)}</span></li>`).join('')}</ul>`:''}</div>`:''}
