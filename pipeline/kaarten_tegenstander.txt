@@ -1,0 +1,1239 @@
+# Kaarten van tegenstanders met naam: datum¦minuut¦soort (y = geel, yr = geel-rood, r = rood)¦naam
+# Bron: wedstrijdverslagen voetbal.com (opstellingen), opgehaald 5-12-2026 via Chrome. Lege minuut = minuut niet vermeld.
+# build_data.py zet een naam alleen als minuut en soort precies één kaart van de tegenstander in de data raken.
+2007-08-18¦73¦y¦Grétar Steinsson
+2007-08-25¦49¦y¦Sigourney Bandjar
+2007-08-25¦57¦y¦Sieme Zijm
+2007-09-02¦31¦y¦Jan-Paul Saeijs
+2007-09-02¦70¦y¦Cheick Tioté
+2007-09-02¦83¦y¦Boldiszar Bödör
+2007-09-21¦77¦yr¦Ronnie Stam
+2007-09-21¦78¦y¦Gertjan Tamerus
+2007-10-05¦67¦y¦Erik Pieters
+2007-10-05¦82¦y¦Robin Nelisse
+2007-10-20¦86¦y¦Carlos Salcido
+2007-10-27¦15¦y¦Afonso Alves
+2007-10-27¦24¦y¦Gianni Zuiverloon
+2007-11-10¦33¦y¦Wouter Gudde
+2007-11-10¦60¦y¦Olaf Lindenbergh
+2007-11-10¦90¦r¦Cees Toet
+2007-11-24¦10¦y¦Kwame Quansah
+2007-11-24¦46¦y¦Remon de Vries
+2007-11-24¦73¦y¦Srđan Lakić
+2007-12-09¦40¦y¦Giovanni van Bronckhorst
+2007-12-09¦46¦y¦Nuri Şahin
+2007-12-09¦58¦y¦André Bahia
+2007-12-15¦90¦yr¦Rob Wielaert
+2007-12-26¦65¦y¦Jonas Olsson
+2007-12-30¦44¦y¦Gabri
+2007-12-30¦48¦y¦Klaas-Jan Huntelaar
+2007-12-30¦86¦yr¦George Ogăraru
+2008-01-12¦60¦y¦Tim Gilissen
+2008-01-12¦63¦y¦Rob Penders
+2008-01-23¦16¦y¦Geert-Arend Roorda
+2008-01-23¦19¦y¦Michael Dingsdag
+2008-01-27¦22¦y¦Emmanuel Boakye
+2008-01-27¦69¦y¦Martin Christensen
+2008-02-10¦19¦y¦Ibrahim Kargbo
+2008-02-10¦52¦y¦Arjan Swinkels
+2008-02-17¦16¦r¦Tim Cornelisse
+2008-02-17¦18¦y¦Leroy George
+2008-02-17¦40¦y¦Hans Somers
+2008-02-17¦53¦y¦Randy Wolters
+2008-02-17¦66¦y¦Kees van Buuren
+2008-02-24¦74¦y¦Gibril Sankoh
+2008-02-29¦1¦y¦Civard Sprockel
+2008-02-29¦32¦y¦Haim Megrelishveli
+2008-03-11¦27¦y¦Jeroen Heubach
+2008-03-23¦86¦y¦Bas Sibum
+2008-03-23¦89¦y¦Krisztián Vadócz
+2008-03-29¦51¦r¦Geert den Ouden
+2008-03-29¦62¦y¦Mitchell Piqué
+2008-03-29¦66¦y¦Ronald Graafland
+2008-03-29¦90¦y¦Ard van Peppen
+2008-04-06¦26¦y¦Ryan Donk
+2008-04-06¦54¦y¦Mounir El Hamdaoui
+2008-04-06¦62¦y¦Héctor Moreno
+2008-04-06¦79¦y¦Kew Jaliens
+2008-04-13¦32¦y¦Dieter Van Tornhout
+2008-04-13¦69¦y¦Marcel Meeuwis
+2008-04-20¦71¦y¦Cerezo Fung a Wing
+2008-05-01¦¦y¦Daryl Janmaat
+2008-05-01¦¦y¦Wesley Verhoek
+2008-05-04¦¦y¦Chris Kum
+2008-05-04¦¦y¦Hans van de Haar
+2008-05-04¦¦y¦Pascal Bosschaart
+2008-05-04¦¦y¦Wesley Verhoek
+2008-05-07¦¦y¦Levi Schwiebbe
+2008-05-07¦¦y¦Richard Knopper
+2008-08-08¦¦y¦Ceriel Oosthout
+2008-08-08¦¦y¦Said Bakkati
+2008-08-15¦¦y¦Erik Wegh
+2008-08-15¦¦y¦Ruud ter Heide
+2008-08-15¦¦y¦Sandor van der Heide
+2008-08-22¦85¦yr¦Kévin Diaz
+2008-08-22¦¦y¦Jens van Son
+2008-08-22¦¦y¦Mario Verheyen
+2008-08-22¦¦y¦Prince Asubonteng
+2008-08-29¦¦y¦Dennis van der Wal
+2008-08-29¦¦y¦Derk Boerrigter
+2008-08-29¦¦y¦Eltjo Gnodde
+2008-08-29¦¦y¦Esteban Giglio
+2008-08-29¦¦y¦Radek Görner
+2008-09-05¦¦y¦Charlison Benschop
+2008-09-05¦¦y¦Hans Mulder
+2008-09-05¦¦y¦Wouter Gudde
+2008-09-12¦¦y¦Alper Göbel
+2008-09-12¦¦y¦Samuel Scheimann
+2008-09-12¦¦y¦Stanley Aborah
+2008-09-15¦29¦yr¦Dirk Schoofs
+2008-09-15¦¦y¦Regilio Jacobs
+2008-09-24¦105¦y¦Jack Tuyp
+2008-09-24¦10¦y¦Dominique van Dijk
+2008-09-24¦113¦y¦Kelvin Maynard
+2008-09-24¦7¦y¦Paul de Lange
+2008-09-24¦90¦r¦Aaron Meijers
+2008-09-24¦97¦y¦Cecilio Lopes
+2008-10-03¦¦y¦Benny Kerstens
+2008-10-03¦¦y¦Frits Paap
+2008-10-03¦¦y¦John Schot
+2008-10-10¦¦y¦Benjamin van den Broek
+2008-10-17¦¦y¦Anthony Correia
+2008-10-17¦¦y¦Richard van Heulen
+2008-10-17¦¦y¦Touvarno Pinas
+2008-10-24¦¦y¦Angelo Cijntje
+2008-10-24¦¦y¦Kassim Bizimana
+2008-10-24¦¦y¦Michiel Hemmen
+2008-10-31¦¦y¦Arnoud van Toor
+2008-10-31¦¦y¦Dennis Hollart
+2008-10-31¦¦y¦Reginald Faria
+2008-10-31¦¦y¦Renee Troost
+2008-11-07¦¦y¦Jeremy Bokila
+2008-11-07¦¦y¦Nacer Chadli
+2008-11-15¦¦y¦Geoffrey Verweij
+2008-11-15¦¦y¦Kiran Bechan
+2008-11-15¦¦y¦Mark Bevaart
+2008-11-21¦¦y¦Bruno Andrade
+2008-11-21¦¦y¦Marc Höcher
+2008-11-28¦¦y¦Abdülkerim Öcal
+2008-11-28¦¦y¦Angelo Simone
+2008-11-28¦¦y¦Cédric Olondo
+2008-11-28¦¦y¦Nico Vanek
+2008-11-28¦¦y¦Žarko Grabovač
+2008-12-04¦¦y¦Alpha Bah
+2008-12-04¦¦y¦Brenny Evers
+2008-12-04¦¦y¦Guven Cavus
+2008-12-12¦¦y¦Dave Bus
+2008-12-12¦¦y¦Robbert Maruanaya
+2008-12-19¦¦y¦Michel van Guldener
+2008-12-19¦¦y¦René van Dieren
+2009-01-16¦¦y¦Gregory Nelson
+2009-01-23¦¦y¦Anthony Correia
+2009-01-23¦¦y¦Joona Toivio
+2009-01-23¦¦y¦Nicandro Breeveld
+2009-01-30¦87¦r¦Kevin van Assouw
+2009-01-30¦¦y¦Dickson Agyeman
+2009-02-13¦¦y¦Ale de Boer
+2009-02-13¦¦y¦Michael Jansen
+2009-02-13¦¦y¦Ruud ter Heide
+2009-02-20¦¦y¦Charles Kazlauskas
+2009-02-20¦¦y¦Dave Zafarin
+2009-02-20¦¦y¦Dirk Schoofs
+2009-02-20¦¦y¦Geoffrey Galatà
+2009-02-27¦50¦yr¦Guy Ramos
+2009-02-27¦¦y¦Marcel van der Sloot
+2009-03-13¦¦y¦Daniel Guijo-Velasco
+2009-03-13¦¦y¦Mart van de Gevel
+2009-03-20¦¦y¦Ramon Voorn
+2009-03-27¦¦y¦Gunter Thiebaut
+2009-03-27¦¦y¦Robert van Boxel
+2009-04-03¦¦y¦Ferne Snoyl
+2009-04-03¦¦y¦Frank van Mosselveld
+2009-04-03¦¦y¦Jurgen Wevers
+2009-04-03¦¦y¦Wouter Gudde
+2009-04-10¦45¦r¦Mohamed El Makrini
+2009-04-10¦¦y¦Stef Wijlaars
+2009-04-17¦¦y¦Mark Bevaart
+2009-04-17¦¦y¦Roy Stroeve
+2009-04-17¦¦y¦Sieme Zijm
+2009-04-24¦¦y¦Laurens ten Heuvel
+2009-04-24¦¦y¦Rachid el Yaakoubi
+2009-05-01¦¦y¦Ché Jenner
+2009-05-01¦¦y¦Jeremy Bokila
+2009-05-08¦85¦y¦Género Zeefuik
+2009-08-02¦28¦y¦Ibrahim Afellay
+2009-08-09¦62¦yr¦Karim Soltani
+2009-08-09¦81¦y¦Chris Kum
+2009-08-09¦85¦yr¦Ricky van den Bergh
+2009-08-09¦88¦y¦Timothy Derijck
+2009-08-16¦40¦y¦Tim Cornelisse
+2009-08-16¦83¦y¦Nana Asare
+2009-08-16¦90¦y¦Jacob Lensky
+2009-08-29¦23¦y¦Mitchell Burgzorg
+2009-08-29¦41¦y¦Mostapha El Kabir
+2009-09-13¦57¦y¦Everton
+2009-09-13¦64¦y¦Darl Douglas
+2009-09-20¦16¦y¦Vurnon Anita
+2009-09-20¦39¦y¦Maarten Stekelenburg
+2009-09-20¦78¦y¦Luis Suárez
+2009-09-23¦¦y¦Danny Buijs
+2009-09-23¦¦y¦Kai van Hese
+2009-09-23¦¦y¦Karim Soltani
+2009-10-04¦78¦y¦Christian Grindheim
+2009-10-18¦3¦y¦Anouar Hadouir
+2009-10-18¦72¦y¦Pa-Modou Kah
+2009-10-24¦39¦y¦André Bahia
+2009-10-24¦87¦y¦Leroy Fer
+2009-10-24¦90¦y¦Stefan Babović
+2009-10-27¦¦y¦Donovan Slijngard
+2009-10-27¦¦y¦Erik Falkenburg
+2009-10-30¦11¦y¦Robbert Schilder
+2009-10-30¦17¦r¦Robbert Schilder
+2009-10-30¦74¦y¦Edwin de Graaf
+2009-10-30¦83¦r¦Tim Gilissen
+2009-10-30¦90¦y¦Jelle ten Rouwelaar
+2009-11-07¦76¦y¦Rogier Molhoek
+2009-11-07¦79¦y¦Dalibor Stevanović
+2009-11-22¦12¦y¦Anthony Bentem
+2009-11-22¦22¦y¦Tim Bakens
+2009-11-28¦74¦y¦David Mendes da Silva
+2009-11-28¦78¦y¦Mousa Dembélé
+2009-12-04¦52¦y¦Leo Veloso
+2009-12-04¦90¦y¦Junior Livramento
+2009-12-12¦18¦y¦Frank van Mosselveld
+2009-12-12¦41¦y¦Shkodran Metaj
+2009-12-12¦54¦y¦Kemy Agustien
+2009-12-12¦88¦y¦Dustley Mulder
+2009-12-12¦88¦y¦Hans Mulder
+2009-12-18¦31¦y¦Kwame Quansah
+2009-12-18¦50¦y¦Mark Looms
+2010-01-24¦87¦y¦Diego Biseswar
+2010-01-30¦14¦y¦Ferne Snoyl
+2010-01-30¦90¦y¦Tim Gilissen
+2010-02-02¦4¦y¦Christian Grindheim
+2010-02-02¦73¦y¦Michal Papadopulos
+2010-02-07¦42¦y¦Calvin Jong-a-Pin
+2010-02-07¦72¦y¦Civard Sprockel
+2010-02-07¦76¦y¦Wiljan Pluim
+2010-02-07¦81¦y¦Dalibor Stevanović
+2010-02-14¦10¦y¦Nathan Rutjes
+2010-02-14¦17¦y¦Milano Koenders
+2010-02-14¦52¦r¦Donovan Slijngard
+2010-02-20¦37¦y¦Simon Poulsen
+2010-02-27¦18¦r¦Daan van Dinter
+2010-02-27¦56¦y¦Frank Demouge
+2010-03-07¦37¦y¦Mike Zonneveld
+2010-03-13¦59¦y¦Mark van der Maarel
+2010-03-21¦56¦y¦Chris Kum
+2010-03-21¦83¦y¦Pascal Bosschaart
+2010-03-28¦30¦y¦Orlando Engelaar
+2010-03-28¦38¦y¦Ola Toivonen
+2010-03-28¦82¦y¦Nordin Amrabat
+2010-04-03¦72¦y¦Cheick Tioté
+2010-04-14¦49¦y¦Ruud Vormer
+2010-04-14¦58¦y¦Marcel de Jong
+2010-05-02¦90¦y¦Dustley Mulder
+2010-08-14¦13¦y¦Mark Looms
+2010-08-14¦29¦y¦Glynor Plet
+2010-08-14¦52¦y¦Marko Vejinović
+2010-08-22¦45¦y¦Ramon Leeuwin
+2010-08-22¦76¦y¦Ahmed Ammi
+2010-08-28¦18¦y¦Rob Penders
+2010-09-11¦41¦y¦Nacer Chadli
+2010-09-11¦88¦y¦Dwight Tiendalli
+2010-09-19¦63¦y¦Nana Asare
+2010-09-19¦80¦y¦Mihai Neşu
+2010-09-26¦16¦y¦Jan-Paul Saeijs
+2010-09-26¦45¦y¦Rogier Meijer
+2010-09-26¦64¦r¦Vito Wormgoor
+2010-09-26¦74¦y¦Yuri Rose
+2010-09-26¦84¦y¦Muslu Nalbantoğlu
+2010-09-26¦84¦y¦Steve De Ridder
+2010-10-16¦28¦y¦Niklas Moisander
+2010-10-16¦60¦y¦Pontus Wernbloom
+2010-10-27¦54¦y¦Tim de Cler
+2010-10-27¦58¦y¦Luc Castaignos
+2010-10-30¦44¦y¦Gonzalo
+2010-10-30¦52¦y¦Tim Sparv
+2010-10-30¦62¦y¦Danny Holla
+2010-11-05¦23¦r¦Arjan Swinkels
+2010-11-05¦89¦y¦Denis Halilović
+2010-11-14¦44¦y¦Davy Pröpper
+2010-11-14¦77¦y¦Alexander Büttner
+2010-11-28¦72¦y¦Urby Emanuelson
+2010-11-28¦82¦y¦Mounir El Hamdaoui
+2010-11-28¦85¦y¦Miralem Sulejmani
+2010-12-10¦77¦y¦Samuel Armenteros
+2010-12-10¦88¦y¦Andrej Rendla
+2010-12-14¦86¦y¦Arnaud Djoum
+2011-01-19¦80¦y¦Michael Silberbauer
+2011-01-23¦44¦y¦Marcus Berg
+2011-01-23¦51¦y¦Stanislav Manolev
+2011-01-29¦12¦y¦Rasmus Elm
+2011-02-05¦19¦y¦Leonardo
+2011-02-05¦45¦y¦Fouad Idabdelhay
+2011-02-12¦42¦y¦Wesley Verhoek
+2011-02-25¦20¦y¦Miquel Nelom
+2011-02-25¦64¦y¦Andrea Fileccia
+2011-03-05¦44¦y¦Marco van Ginkel
+2011-03-13¦20¦y¦Roberto Rosales
+2011-03-13¦38¦y¦Bart Buysse
+2011-04-03¦81¦y¦Maikel Kieftenbeld
+2011-04-09¦39¦y¦Bas Sibum
+2011-04-09¦45¦y¦Mark Otten
+2011-04-09¦7¦y¦Leroy George
+2011-04-23¦28¦y¦Oussama Assaidi
+2011-04-23¦55¦y¦Daryl Janmaat
+2011-04-23¦68¦y¦Viktor Elm
+2011-05-15¦66¦y¦Vito Wormgoor
+2011-05-29¦45¦y¦Diederik Boer
+2011-05-29¦90¦y¦Eric Botteghin
+2011-08-06¦4¦y¦Alje Schut
+2011-08-21¦81¦y¦Jan Vertonghen
+2011-09-11¦57¦y¦Dries Mertens
+2011-09-11¦90¦y¦Stanislav Manolev
+2011-09-17¦65¦y¦Ramon Zomer
+2011-09-24¦22¦y¦Chris Kum
+2011-09-24¦69¦y¦John Verhoek
+2011-10-02¦54¦y¦Dirk Marcellis
+2011-10-28¦55¦y¦Eric Botteghin
+2011-11-04¦58¦y¦Samuel Scheimann
+2011-11-20¦40¦y¦Maikel Kieftenbeld
+2011-11-26¦43¦y¦Ted van de Pavert
+2011-11-26¦45¦y¦Rogier Meijer
+2011-12-11¦43¦r¦Paweł Kieszek
+2011-12-11¦51¦y¦Sanharib Malki
+2011-12-17¦53¦r¦Bram Nuytinck
+2011-12-17¦65¦y¦John Goossens
+2012-01-22¦17¦y¦Mats van Huijgevoort
+2012-01-22¦45¦y¦Erwin Mulder
+2012-01-29¦59¦y¦Mitchell Schet
+2012-02-04¦22¦y¦Joost Broerse
+2012-02-11¦34¦y¦Tim Sparv
+2012-02-11¦43¦y¦Maikel Kieftenbeld
+2012-02-11¦45¦y¦Johan Kappelhof
+2012-02-11¦78¦y¦Virgil van Dijk
+2012-02-25¦72¦y¦Darl Douglas
+2012-02-25¦81¦y¦Kwame Quansah
+2012-02-25¦84¦y¦Tim Breukers
+2012-03-03¦84¦y¦Robbert Schilder
+2012-03-17¦45¦y¦Navarone Foor
+2012-03-17¦67¦y¦Kevin Conboy
+2012-03-17¦90¦y¦Nick van der Velden
+2012-04-12¦47¦y¦Anthony Annan
+2012-04-12¦56¦y¦Nicky Hofs
+2012-04-15¦31¦y¦Nana Asare
+2012-04-15¦85¦y¦Jan Wuytens
+2012-04-22¦23¦y¦Niklas Moisander
+2012-04-28¦69¦yr¦Kenneth Omeruo
+2012-04-28¦90¦y¦Ali Boussaboun
+2012-04-28¦90¦y¦Lex Immers
+2012-05-17¦34¦y¦Juanito Sequeira
+2012-05-20¦42¦y¦Charles Kazlauskas
+2012-05-20¦73¦y¦Daniel Guijo-Velasco
+2012-05-20¦82¦y¦Sebastian Stachnik
+2012-08-18¦58¦y¦Dave Bulthuis
+2012-08-25¦56¦y¦Vito Wormgoor
+2012-09-15¦52¦y¦Navarone Foor
+2012-09-15¦90¦y¦Leroy George
+2012-09-22¦45¦y¦Robert Braber
+2012-09-25¦98¦y¦Jarchinio Antonia
+2012-10-06¦28¦y¦Krisztián Németh
+2012-10-06¦3¦y¦Davy De Beule
+2012-10-06¦75¦y¦Martijn Monteyne
+2012-10-21¦51¦y¦John Goossens
+2012-10-21¦84¦y¦Graziano Pellè
+2012-10-27¦12¦y¦Elson Hooi
+2012-10-27¦19¦y¦Jens Janse
+2012-10-27¦81¦y¦Anouar Hadouir
+2012-11-10¦39¦y¦Niek Vossebelt
+2012-11-10¦55¦y¦Philipp Haastrup
+2012-11-10¦60¦y¦Ricardo Ippel
+2012-11-24¦65¦y¦Sven Kums
+2012-11-24¦82¦y¦Jukka Raitala
+2012-11-24¦86¦y¦Lukáš Mareček
+2012-11-30¦45¦y¦Bram van Polen
+2012-12-09¦86¦y¦Gaël Kakuta
+2012-12-15¦19¦y¦Luciano
+2012-12-15¦55¦y¦Paco van Moorsel
+2012-12-15¦7¦r¦Leandro Bacuna
+2012-12-15¦89¦y¦Género Zeefuik
+2012-12-23¦67¦r¦Danilo
+2013-01-19¦13¦y¦Jelle ten Rouwelaar
+2013-01-19¦61¦y¦Jens Janse
+2013-01-25¦41¦y¦Esteban Alvarado
+2013-02-09¦72¦y¦Filip Đuričić
+2013-02-09¦80¦y¦Chris Kum
+2013-02-15¦38¦y¦Erik Falkenburg
+2013-02-15¦65¦r¦Nathaniël Will
+2013-02-15¦74¦y¦Ryan Koolwijk
+2013-02-23¦59¦y¦Michael Lamey
+2013-03-02¦35¦y¦Oscar Hiljemark
+2013-03-09¦13¦y¦Ricardo Ippel
+2013-03-09¦77¦y¦Danny Guijt
+2013-03-16¦42¦y¦Kwame Quansah
+2013-03-16¦65¦y¦Christian Dorda
+2013-04-05¦59¦y¦Stefan de Vrij
+2013-04-21¦33¦y¦Willem Janssen
+2013-05-05¦62¦y¦Michael de Leeuw
+2013-05-19¦51¦y¦Nick Marsman
+2013-05-19¦74¦y¦Freek Heerkens
+2013-05-19¦76¦y¦Xandro Schenk
+2013-08-02¦59¦y¦Paul Beekmans
+2013-08-02¦85¦y¦Jens van Son
+2013-08-09¦45¦y¦Ruud Boymans
+2013-08-09¦46¦y¦Freek Heerkens
+2013-08-09¦65¦y¦Dries Wuytens
+2013-08-09¦66¦y¦Virgil Misidjan
+2013-08-17¦23¦y¦Pieter Langedijk
+2013-08-23¦89¦y¦Juanito Sequeira
+2013-09-07¦31¦y¦Paul Gladon
+2013-09-13¦27¦y¦Tim Bakens
+2013-09-13¦73¦y¦Gregor Breinburg
+2013-09-29¦39¦y¦Franco Zennaro
+2013-10-04¦70¦y¦Jason Oost
+2013-10-04¦90¦y¦Sven Nieuwpoort
+2013-10-04¦9¦y¦Lars Nieuwpoort
+2013-10-12¦21¦y¦Luuk Hultermans
+2013-10-12¦64¦y¦Wesley Deenen
+2013-10-12¦90¦y¦Dennis Janssen
+2013-10-21¦68¦y¦Eyong Enoh
+2013-10-21¦77¦y¦Bas Kuipers
+2013-11-03¦70¦y¦Stanislav Manolev
+2013-11-16¦33¦y¦Daan Blij
+2013-11-16¦46¦r¦Kevin van Diermen
+2013-11-16¦81¦y¦Jeff Stans
+2013-11-22¦40¦y¦Andrew Marveggio
+2013-11-22¦54¦y¦Oger Klos
+2013-11-30¦64¦y¦Tim Verhoeven
+2013-11-30¦88¦y¦Kay Thomassen
+2013-12-07¦37¦y¦Barry Maguire
+2013-12-07¦90¦y¦Erik Quekel
+2013-12-07¦90¦y¦Jordy Thomassen
+2013-12-15¦61¦y¦Nathan Rutjes
+2013-12-15¦90¦r¦Marco Ospitalieri
+2013-12-20¦60¦y¦Steef Nieuwendaal
+2013-12-20¦78¦y¦Johan Voskamp
+2014-01-17¦42¦y¦Gillian Justiana
+2014-01-17¦56¦y¦Ferry de Regt
+2014-01-17¦62¦y¦Mark Janssen
+2014-01-17¦72¦y¦Serhat Koç
+2014-01-17¦84¦y¦Gregory Lammers
+2014-01-24¦21¦y¦Norair Aslanyan
+2014-01-24¦41¦y¦Bruno Andrade
+2014-01-31¦13¦y¦Vinnie Vermeer
+2014-01-31¦69¦yr¦Norichio Nieveld
+2014-02-14¦76¦y¦Mustapha Yahaya
+2014-03-02¦57¦y¦Paul Kok
+2014-03-09¦84¦y¦Kürşad Sürmeli
+2014-03-14¦45¦y¦Rihairo Meulens
+2014-03-14¦83¦y¦Matthew Steenvoorden
+2014-03-21¦35¦y¦Luuk Koopmans
+2014-03-21¦61¦y¦Lorenzo Piqué
+2014-03-21¦84¦y¦Marcel van der Sloot
+2014-03-29¦32¦y¦Soufian Echcharaf
+2014-04-04¦32¦y¦Shkodran Metaj
+2014-04-04¦38¦y¦Said Bakkati
+2014-04-04¦40¦y¦Yannick de Wit
+2014-04-11¦56¦y¦Sjoerd Linssen
+2014-04-18¦82¦y¦Sven Nieuwpoort
+2014-04-21¦34¦y¦Dennis Dengering
+2014-04-25¦21¦y¦Levi Schwiebbe
+2014-04-25¦41¦y¦Raoul Esseboom
+2014-04-25¦81¦y¦Ludcinio Marengo
+2014-05-08¦14¦y¦Robin Gosens
+2014-05-08¦36¦y¦Jeffry Fortes
+2014-05-08¦45¦y¦Ilias Haddad
+2014-05-08¦58¦y¦Giovanni Korte
+2014-05-08¦87¦y¦Javier Vet
+2014-08-08¦48¦y¦Mustapha Yahaya
+2014-08-08¦63¦y¦Lars Bleker
+2014-08-22¦16¦y¦Robin Pröpper
+2014-08-22¦76¦y¦Nathaniël Will
+2014-08-25¦43¦y¦Lorenzo Piqué
+2014-08-29¦32¦y¦Marcel Seip
+2014-09-12¦39¦y¦Stef Peeters
+2014-09-19¦48¦y¦Fabian Serrarens
+2014-09-19¦73¦y¦Sander Keller
+2014-09-26¦10¦y¦Chiró N'Toko
+2014-10-03¦77¦y¦Lars Hutten
+2014-10-19¦33¦y¦Steef Nieuwendaal
+2014-10-19¦47¦yr¦Daniël Breedijk
+2014-10-19¦83¦yr¦Michel Breuer
+2014-10-19¦87¦y¦Roy Kortsmit
+2014-10-25¦42¦y¦Maxim Deckers
+2014-10-25¦72¦y¦Malcolm Esajas
+2014-10-25¦81¦y¦Simon van Zeelst
+2014-11-03¦52¦y¦Hjörtur Hermannsson
+2014-11-03¦75¦y¦Abel Tamata
+2014-11-09¦50¦y¦Kevin Conboy
+2014-11-09¦74¦y¦Gregor Breinburg
+2014-11-21¦4¦y¦Erik Schouten
+2014-11-21¦65¦y¦Guyon Philips
+2014-11-28¦71¦y¦Anmar Al Mubaraki
+2014-11-28¦7¦y¦Cor Varkevisser
+2014-11-28¦89¦y¦Frank Korpershoek
+2014-12-07¦24¦y¦Ard van Peppen
+2014-12-07¦60¦y¦Henk Dijkhuizen
+2014-12-07¦76¦y¦Guy Ramos
+2014-12-13¦80¦y¦Steven Edwards
+2014-12-21¦59¦y¦Jordi Baur
+2015-01-19¦78¦y¦Lars Bleker
+2015-01-25¦55¦y¦Nick Kuipers
+2015-02-09¦31¦y¦Dennis Janssen
+2015-02-09¦69¦y¦Jochem Jansen
+2015-02-09¦78¦y¦Dean van der Sluys
+2015-02-13¦77¦y¦Sander Keller
+2015-02-17¦41¦y¦Vincent Vermeij
+2015-02-17¦5¦y¦Edwin Linssen
+2015-02-17¦90¦y¦Lion Kaak
+2015-02-20¦76¦y¦Ard van Peppen
+2015-02-20¦89¦y¦Frank Demouge
+2015-02-27¦4¦y¦Mehmet Dingil
+2015-03-06¦10¦y¦Kevin van Essen
+2015-03-13¦84¦y¦Damian van Bruggen
+2015-03-16¦52¦y¦Maarten Boddaert
+2015-03-21¦33¦y¦Gavin Vlijter
+2015-03-21¦80¦y¦Jordie Briels
+2015-04-03¦30¦y¦Olivier Rommens
+2015-04-03¦57¦y¦Aleksandar Boljević
+2015-04-03¦89¦y¦Andrija Luković
+2015-04-06¦67¦y¦Collin Seedorf
+2015-04-10¦89¦y¦Roald van Hout
+2015-04-17¦42¦y¦Mounir El Allouchi
+2015-04-17¦66¦y¦Gillian Justiana
+2015-04-17¦78¦y¦Maiky Fecunda
+2015-04-17¦78¦y¦Marc Koot
+2015-04-24¦39¦y¦Kenny Teijsse
+2015-04-24¦45¦y¦Hüseyin Doğan
+2015-04-24¦74¦y¦Pieter Nys
+2015-05-01¦64¦y¦Soufian Akouili
+2015-05-08¦32¦y¦Navarone Foor
+2015-05-08¦66¦y¦Rens van Eijden
+2015-05-08¦86¦y¦Tom Daemen
+2015-05-11¦41¦y¦Rick Stuy van den Herik
+2015-05-11¦68¦y¦Dennis Janssen
+2015-05-11¦90¦yr¦Paul Kok
+2015-05-15¦25¦y¦Jordi Balk
+2015-05-15¦7¦y¦Jochem Jansen
+2015-05-22¦21¦y¦Joeri de Kamps
+2015-05-25¦20¦y¦Rémy Amieux
+2015-05-25¦33¦y¦Ruben Ligeon
+2015-08-07¦18¦y¦Sven Braken
+2015-08-07¦24¦y¦Agil Etemadi
+2015-08-07¦37¦y¦Paul Quasten
+2015-08-14¦60¦y¦Alvin Fortes
+2015-08-14¦66¦y¦Istvan Bakx
+2015-09-11¦51¦y¦Jerry van Wolfgang
+2015-09-11¦62¦y¦Chris David
+2015-09-27¦37¦y¦Gillian Justiana
+2015-09-27¦63¦r¦Steven Edwards
+2015-09-27¦87¦y¦Kevin Visser
+2015-10-02¦29¦y¦Joeri de Kamps
+2015-10-30¦68¦y¦Damil Dankerlui
+2015-11-06¦77¦y¦Mark Engberink
+2015-11-20¦22¦y¦Tibeau Swinnen
+2015-12-04¦43¦y¦Youri Loen
+2015-12-04¦5¦y¦Ferry de Regt
+2015-12-04¦71¦y¦Roel Janssen
+2015-12-11¦77¦y¦Kürşad Sürmeli
+2015-12-18¦30¦y¦Derre Kwee
+2015-12-18¦56¦yr¦Tim Siekman
+2016-01-15¦20¦r¦Kaj Ramsteijn
+2016-01-15¦25¦y¦Gaston Salasiwa
+2016-01-15¦45¦y¦Pablo Rosario
+2016-01-15¦6¦y¦Travis Brent
+2016-01-18¦65¦y¦Dennis Janssen
+2016-01-18¦67¦y¦Paul Kok
+2016-01-18¦79¦y¦Jeffrey Ket
+2016-01-22¦53¦y¦Menno Koch
+2016-01-22¦85¦y¦Kenneth Paal
+2016-01-29¦51¦y¦Ties Evers
+2016-01-29¦78¦y¦Gyliano van Velzen
+2016-02-07¦3¦y¦Mart Dijkstra
+2016-02-07¦53¦y¦Paco van Moorsel
+2016-02-07¦56¦y¦Loris Brogno
+2016-02-07¦62¦y¦Rick Ketting
+2016-02-12¦24¦y¦Robin van der Meer
+2016-02-12¦69¦y¦Teije ten Den
+2016-02-12¦82¦y¦Sander Duits
+2016-02-15¦84¦y¦Glenn Bijl
+2016-02-26¦38¦y¦Kevin van Diermen
+2016-02-26¦70¦y¦Luis Pedro
+2016-02-26¦90¦y¦Ronnie Stam
+2016-03-04¦74¦r¦Crescendo van Berkel
+2016-03-04¦74¦y¦Fabian Serrarens
+2016-03-04¦75¦y¦Anthony Correia
+2016-03-11¦49¦r¦Damian van Bruggen
+2016-03-14¦43¦y¦Steef Nieuwendaal
+2016-03-14¦68¦y¦Nando Wormgoor
+2016-03-18¦16¦y¦Gervane Kastaneer
+2016-03-18¦61¦y¦Jari Vandeputte
+2016-04-08¦56¦y¦Ricardo Ippel
+2016-04-08¦80¦y¦Pieter Nys
+2016-04-15¦62¦y¦Dennis Dengering
+2016-04-22¦53¦y¦Tom Overtoom
+2016-04-29¦60¦y¦Daniël van Straaten
+2016-05-13¦23¦y¦Teije ten Den
+2016-05-13¦51¦y¦Leon de Kogel
+2016-05-16¦86¦y¦Leon de Kogel
+2016-08-05¦13¦y¦Marvin Peersman
+2016-08-05¦69¦y¦Matthew Steenvoorden
+2016-08-05¦90¦y¦Erik Bakker
+2016-08-19¦34¦y¦Dennis Janssen
+2016-08-19¦8¦y¦Ayrton Statie
+2016-08-22¦48¦y¦Pablo Rosario
+2016-08-26¦40¦y¦Dean Koolhof
+2016-08-26¦83¦y¦Mark Diemers
+2016-08-26¦85¦y¦Lion Kaak
+2016-08-26¦90¦y¦Nathaniël Will
+2016-09-09¦20¦y¦Joey Veerman
+2016-09-09¦88¦y¦Hobie Verhulst
+2016-09-09¦90¦y¦Daniel van Son
+2016-09-20¦54¦y¦Robbie Haemhouts
+2016-09-20¦79¦y¦Thomas Agyepong
+2016-09-23¦62¦y¦Sylla Sow
+2016-09-30¦34¦y¦Migiel Zeller
+2016-09-30¦44¦y¦Boy van de Beek
+2016-10-14¦29¦y¦Marco Ospitalieri
+2016-10-14¦38¦y¦Aziz Khalouta
+2016-10-14¦77¦y¦Okan Kurt
+2016-10-14¦77¦y¦Roald van Hout
+2016-10-21¦30¦y¦Arda Havar
+2016-10-21¦37¦y¦Niek Vossebelt
+2016-10-21¦90¦r¦Jonas Heymans
+2016-10-31¦62¦y¦Heiko Westermann
+2016-10-31¦71¦y¦Vaclav Černý
+2016-11-04¦22¦y¦Alessio Da Cruz
+2016-11-04¦52¦y¦Joris Kramer
+2016-11-04¦60¦y¦Sai van Wermeskerken
+2016-11-04¦90¦y¦Bradley de Nooijer
+2016-11-25¦78¦y¦Yener Arıca
+2016-11-28¦23¦y¦Pieter Langedijk
+2016-11-28¦39¦y¦Steef Nieuwendaal
+2016-12-02¦17¦r¦Wesley Zonneveld
+2016-12-02¦42¦y¦Orhan Džepar
+2016-12-02¦61¦y¦Fabian Serrarens
+2016-12-09¦78¦y¦Kai Huisman
+2016-12-16¦42¦y¦Jinty Caenepeel
+2016-12-16¦45¦r¦Fries Deschilder
+2016-12-16¦45¦y¦Maxime Gunst
+2016-12-16¦45¦y¦Rai Vloet
+2017-01-22¦35¦y¦Nick Kuipers
+2017-01-22¦41¦y¦Ricardo Ippel
+2017-01-22¦90¦y¦Luís Pedro
+2017-01-27¦48¦y¦Boban Lazić
+2017-01-27¦79¦y¦Fatih Kamacı
+2017-02-03¦66¦y¦Youssef el Jebli
+2017-02-03¦76¦y¦Kevin van Diermen
+2017-02-06¦50¦y¦Dante Rigo
+2017-02-06¦86¦y¦Matthias Verreth
+2017-02-10¦49¦y¦Gillian Justiana
+2017-02-17¦81¦yr¦Paul Kok
+2017-02-17¦89¦y¦Jack Tuyp
+2017-02-24¦68¦y¦Freek Thoone
+2017-03-06¦50¦y¦Maarten Peijnenburg
+2017-03-10¦32¦yr¦Kamen Hadzhiev
+2017-03-13¦27¦y¦Jeremy Fernandes
+2017-03-13¦81¦y¦Bart Biemans
+2017-03-31¦53¦y¦Bart Meijers
+2017-03-31¦66¦y¦Cyriel Dessers
+2017-03-31¦9¦y¦Robbie Haemhouts
+2017-04-07¦41¦y¦Rick ten Voorde
+2017-04-07¦63¦y¦Lars Nieuwpoort
+2017-04-14¦39¦y¦Fred Benson
+2017-04-14¦45¦y¦Steef Nieuwendaal
+2017-04-17¦67¦y¦Gersom Klok
+2017-04-21¦60¦yr¦Dario Van Den Buijs
+2017-04-21¦60¦y¦Fries Deschilder
+2017-04-28¦42¦y¦David Neres
+2017-04-28¦49¦yr¦Deyovaisio Zeefuik
+2017-08-12¦84¦yr¦Jeff Chabot
+2017-08-19¦43¦y¦Jelle van der Heyden
+2017-08-19¦83¦y¦Stefan Thesker
+2017-08-27¦17¦y¦Matthijs de Ligt
+2017-09-10¦2¦y¦Kasper Larsen
+2017-09-10¦68¦y¦Django Warmerdam
+2017-09-17¦21¦y¦Matt Miazga
+2017-09-17¦88¦y¦Maikel van der Werff
+2017-09-17¦89¦y¦Guram Kashia
+2017-09-17¦90¦y¦Remko Pasveer
+2017-09-17¦90¦y¦Tim Matavž
+2017-09-24¦68¦y¦Dirk Marcellis
+2017-09-30¦16¦y¦Luigi Bruins
+2017-09-30¦51¦y¦Ryan Koolwijk
+2017-09-30¦69¦y¦Jeffry Fortes
+2017-10-15¦39¦y¦Nicolas Isimat-Mirin
+2017-10-15¦4¦y¦Santiago Arias
+2017-10-25¦52¦yr¦Willem Janssen
+2017-10-25¦55¦y¦Sander van de Streek
+2017-10-25¦65¦y¦Cyriel Dessers
+2017-10-25¦78¦y¦Dario Đumić
+2017-10-28¦6¦y¦Robin Pröpper
+2017-11-04¦39¦y¦Giovanni Korte
+2017-11-04¦84¦y¦Rai Vloet
+2017-11-25¦56¦y¦Thom Haye
+2017-11-25¦57¦y¦Bartholomew Ogbeche
+2017-11-25¦64¦y¦Ismail Azzaoui
+2017-11-25¦72¦y¦Fran Sol
+2017-12-03¦54¦y¦Stijn Wuytens
+2017-12-09¦66¦y¦Kik Pierie
+2017-12-13¦30¦y¦Sean Klaiber
+2017-12-13¦79¦y¦Mark van der Maarel
+2017-12-13¦90¦y¦David Jensen
+2017-12-16¦83¦r¦Adil Auassar
+2017-12-24¦38¦y¦Joey Pelupessy
+2017-12-24¦48¦y¦Vincent Vermeij
+2017-12-24¦72¦y¦Robin Pröpper
+2017-12-24¦74¦y¦Wout Droste
+2018-01-27¦67¦y¦Gianluca Nijholt
+2018-01-27¦80¦y¦Pablo Marí
+2018-02-04¦22¦y¦Steven Berghuis
+2018-02-04¦40¦y¦Karim El Ahmadi
+2018-02-04¦57¦y¦Tonny Vilhena
+2018-02-04¦87¦y¦Renato Tapia
+2018-02-07¦71¦y¦Jordy Croux
+2018-02-10¦78¦y¦Iliass Bel Hassani
+2018-02-16¦20¦y¦Mike te Wierik
+2018-02-16¦90¦y¦Deyovaisio Zeefuik
+2018-02-16¦90¦y¦Sergio Padt
+2018-03-04¦35¦y¦Kingsley Ehizibue
+2018-03-04¦67¦y¦Rick Dekker
+2018-03-04¦87¦y¦Youness Mokhtar
+2018-03-10¦59¦y¦Hicham Faik
+2018-03-10¦59¦y¦Milan Massop
+2018-03-10¦84¦y¦Mike van Duinen
+2018-04-01¦41¦y¦Danny Holla
+2018-04-01¦59¦y¦Adam Maher
+2018-04-07¦47¦y¦Sherel Floranus
+2018-04-07¦79¦y¦Sander Fischer
+2018-04-14¦64¦y¦Dave Bulthuis
+2018-04-29¦74¦y¦Tsiy Ndenge
+2018-05-06¦64¦y¦Mark van der Maarel
+2018-05-06¦86¦y¦Mateusz Klich
+2018-08-11¦73¦y¦Fran Sol
+2018-08-11¦90¦y¦Driess Saddiki
+2018-08-18¦90¦y¦André Onana
+2018-08-26¦53¦y¦Willem Janssen
+2018-09-01¦59¦y¦Morten Thorsby
+2018-09-15¦27¦y¦Frank Olijve
+2018-09-15¦37¦y¦Sven Nieuwpoort
+2018-09-22¦34¦y¦Fabian Sporkslede
+2018-09-22¦69¦y¦Gervane Kastaneer
+2018-09-22¦88¦yr¦Arno Verschueren
+2018-09-25¦38¦y¦Jedsel Markes
+2018-09-25¦73¦y¦Sam Kloos
+2018-09-29¦34¦y¦Luigi Bruins
+2018-09-29¦85¦r¦Ali Messaoud
+2018-09-29¦90¦y¦Jurgen Mattheij
+2018-10-21¦1¦y¦Indy Groothuizen
+2018-10-21¦45¦y¦Tom Beugelsdijk
+2018-10-21¦65¦y¦Shaquille Pinas
+2018-10-21¦87¦y¦Aaron Meijers
+2018-10-26¦54¦y¦Stef Gronsveld
+2018-10-26¦68¦y¦Anco Jansen
+2018-10-26¦90¦y¦Hilal Ben Moussa
+2018-11-10¦61¦y¦Jorrit Smeets
+2018-12-09¦73¦y¦Ajdin Hrustić
+2018-12-15¦45¦y¦Jake Clarke-Salter
+2018-12-15¦52¦y¦Martin Ødegaard
+2018-12-15¦90¦y¦Navarone Foor
+2018-12-21¦24¦y¦Zian Flemming
+2018-12-21¦26¦r¦Diederik Boer
+2018-12-21¦45¦y¦Kingsley Ehizibue
+2019-01-19¦80¦r¦Robert Zwinkels
+2019-01-26¦3¦y¦Michael de Leeuw
+2019-01-26¦60¦y¦Anco Jansen
+2019-02-09¦53¦y¦Renato Tapia
+2019-02-16¦48¦y¦Adam Maher
+2019-02-16¦80¦y¦Pantelis Hatzidiakos
+2019-02-22¦55¦y¦Mohammed Osman
+2019-02-22¦6¦y¦Joey Konings
+2019-02-22¦71¦y¦Dario Van Den Buijs
+2019-02-22¦88¦y¦Kristoffer Peterson
+2019-03-03¦55¦y¦Ritsu Dōan
+2019-03-03¦88¦yr¦Ritsu Dōan
+2019-03-09¦45¦y¦Ali Messaoud
+2019-03-09¦53¦y¦Jurgen Mattheij
+2019-03-09¦55¦y¦Lorenzo Burnet
+2019-03-09¦90¦y¦Elías Már Ómarsson
+2019-03-31¦41¦y¦Pelé van Anholt
+2019-03-31¦77¦y¦Mounir El Allouchi
+2019-03-31¦80¦yr¦Mounir El Allouchi
+2019-04-07¦54¦y¦Tyrell Malacia
+2019-04-07¦86¦y¦Jens Toornstra
+2019-04-13¦22¦y¦Rubén Ramírez
+2019-04-13¦84¦y¦Jorrit Smeets
+2019-04-20¦77¦y¦Fabian Serrarens
+2019-08-03¦59¦y¦Etienne Vaessen
+2019-08-03¦74¦y¦Dylan Seys
+2019-08-03¦90¦y¦Melle Meulensteen
+2019-08-09¦26¦y¦Adil Auassar
+2019-08-09¦53¦y¦Lassana Faye
+2019-08-17¦27¦y¦Lisandro Martínez
+2019-08-17¦42¦y¦Donny van de Beek
+2019-08-31¦53¦y¦Erik Falkenburg
+2019-08-31¦81¦y¦Dion Malone
+2019-08-31¦90¦y¦John Goossens
+2019-09-21¦75¦y¦Timon Wellenreuther
+2019-09-28¦54¦y¦Sherel Floranus
+2019-10-26¦89¦y¦Tesfaldet Tekie
+2019-10-30¦120¦y¦Sebastiaan de Jongh
+2019-10-30¦57¦y¦Kjell Knops
+2019-11-03¦63¦y¦Nicolai Jørgensen
+2019-11-09¦5¦y¦Silvester van der Water
+2019-11-09¦74¦y¦Robin Pröpper
+2019-11-24¦33¦y¦Aitor
+2019-12-01¦59¦y¦Jonas Svensson
+2019-12-01¦71¦y¦Teun Koopmeiners
+2019-12-07¦71¦r¦Lorenzo Burnet
+2019-12-07¦88¦y¦Filip Ugrinić
+2019-12-14¦34¦y¦Kenneth Paal
+2019-12-14¦90¦y¦Gustavo Hamer
+2019-12-22¦31¦y¦Matúš Bero
+2019-12-22¦89¦y¦Thomas Buitink
+2020-01-25¦36¦y¦Richard van der Venne
+2020-01-25¦90¦y¦Sylla Sow
+2020-02-08¦85¦y¦Sherel Floranus
+2020-02-14¦5¦y¦Robin Pröpper
+2020-02-14¦76¦y¦Tim Breukers
+2020-02-14¦90¦y¦Jeremy Cijntje
+2020-02-22¦73¦y¦Ahmed El Messaoudi
+2020-02-22¦89¦y¦Mo El Hankouri
+2020-02-29¦27¦y¦Wessel Dammers
+2020-02-29¦64¦y¦Vitalie Damaşcan
+2020-02-29¦85¦y¦Felix Passlack
+2020-09-13¦64¦y¦Michael Chacón
+2020-09-13¦86¦y¦Marko Kolar
+2020-09-18¦90¦y¦Eljero Elia
+2020-09-26¦57¦y¦Sherel Floranus
+2020-10-03¦53¦y¦Milan van Ewijk
+2020-10-17¦41¦r¦Jonas Svensson
+2020-10-17¦78¦y¦Dani de Wit
+2020-10-27¦51¦y¦Rik Mulders
+2020-10-31¦88¦y¦Gabriel Gudmundsson
+2020-11-07¦45¦r¦Adrian Szöke
+2020-11-21¦62¦y¦Pol Llonch
+2020-11-21¦86¦y¦Mike Trésor
+2020-11-28¦90¦r¦Thomas Lam
+2020-11-28¦9¦y¦Yūta Nakayama
+2020-12-05¦52¦y¦Saïd Bakari
+2020-12-05¦59¦y¦Vurnon Anita
+2020-12-05¦69¦y¦Ahmed Touba
+2020-12-16¦72¦y¦Ryan Koolwijk
+2020-12-19¦40¦y¦Luka Ilić
+2020-12-19¦85¦y¦Danilo
+2021-01-10¦52¦y¦Jan-Arie van der Heijden
+2021-01-10¦66¦y¦Sebastian Holmén
+2021-01-13¦44¦y¦Boy Kemper
+2021-01-13¦5¦y¦Shaquille Pinas
+2021-01-13¦67¦y¦Juan Familia-Castillo
+2021-01-17¦17¦y¦Joey Veerman
+2021-01-21¦10¦y¦Frank Ross
+2021-01-21¦57¦y¦Jacob Mulenga
+2021-01-21¦85¦y¦Boyd Lucassen
+2021-01-21¦90¦y¦Giannis-Fivos Botos
+2021-01-24¦43¦y¦Ramiz Zerrouki
+2021-01-24¦77¦y¦Danilo
+2021-01-27¦62¦y¦Armando Broja
+2021-01-30¦25¦y¦Martin Angha
+2021-01-30¦67¦y¦Roel Janssen
+2021-02-20¦23¦y¦Owen Wijndal
+2021-03-02¦63¦y¦Oussama Tannane
+2021-03-09¦65¦y¦Laros Duarte
+2021-03-14¦90¦y¦Mats Seuntjens
+2021-03-21¦51¦y¦Thomas Lam
+2021-04-03¦20¦yr¦Azor Matusiwa
+2021-04-03¦7¦y¦Azor Matusiwa
+2021-04-03¦89¦y¦Alessio Da Cruz
+2021-04-24¦45¦y¦Bryan Smeets
+2021-04-24¦76¦y¦Tom Beugelsdijk
+2021-05-01¦49¦y¦Mats Knoester
+2021-05-08¦28¦y¦Sylla Sow
+2021-05-13¦49¦y¦Lisandro Martínez
+2021-05-13¦54¦r¦Kenneth Taylor
+2021-05-16¦24¦y¦Glenn Bijl
+2021-05-16¦61¦y¦Lucas Bernadou
+2021-08-13¦90¦y¦Stephen Buyl
+2021-08-21¦66¦y¦Lance Duijvestijn
+2021-08-27¦40¦y¦Sem Dirks
+2021-08-27¦87¦y¦Richard Sedláček
+2021-08-27¦90¦y¦Sem Westerveld
+2021-09-05¦56¦y¦Tim Hölscher
+2021-09-05¦59¦y¦Jop van der Avert
+2021-09-05¦89¦y¦Jacky Donkor
+2021-09-10¦90¦y¦Victor van den Bogert
+2021-09-24¦18¦y¦Dean van der Sluys
+2021-09-24¦39¦y¦Mike Havekotte
+2021-10-01¦79¦y¦Dennis Vos
+2021-10-09¦39¦y¦Orhan Džepar
+2021-10-15¦13¦y¦Sven Nieuwpoort
+2021-10-22¦4¦y¦Jeffry Fortes
+2021-10-22¦77¦y¦Jesse Schuurman
+2021-10-26¦49¦y¦Yassine Azzagari
+2021-11-05¦85¦y¦Devyne Rensch
+2021-11-05¦86¦yr¦Devyne Rensch
+2021-11-05¦87¦y¦Jay Gorter
+2021-11-05¦90¦y¦Terrence Douglas
+2021-11-14¦16¦y¦Michael Mulder
+2021-11-19¦67¦y¦Jort van der Sande
+2021-11-19¦82¦y¦Jasper Dahlhaus
+2021-11-26¦90¦y¦Niek Vossebelt
+2021-12-03¦61¦y¦Özgür Aktaş
+2021-12-10¦24¦y¦Ruben Kluivert
+2021-12-17¦55¦y¦Lion Kaak
+2022-01-09¦52¦y¦Ted van de Pavert
+2022-01-09¦65¦y¦Julian Lelieveld
+2022-01-14¦55¦y¦Livano Comenencia
+2022-01-14¦89¦y¦Dante Sealy
+2022-01-21¦38¦y¦Misha Engel
+2022-01-21¦51¦y¦Lewis Schouten
+2022-01-21¦90¦y¦Ricuenio Kewal
+2022-01-30¦47¦y¦Ruggero Mannes
+2022-01-30¦73¦y¦Ersin Zehir
+2022-01-30¦73¦y¦Toine van Huizen
+2022-01-30¦86¦y¦Alessio Miceli
+2022-01-30¦89¦y¦Seydine N’Diaye
+2022-02-13¦45¦y¦Richard Jensen
+2022-02-13¦5¦y¦Amir Absalem
+2022-02-13¦63¦y¦Guus Joppen
+2022-02-25¦84¦y¦Joey Jacobs
+2022-03-04¦40¦y¦Dean James
+2022-03-04¦58¦y¦Boy Deul
+2022-03-11¦64¦y¦Jasper Dahlhaus
+2022-03-14¦20¦y¦Sander Vereijken
+2022-03-14¦23¦yr¦Sander Vereijken
+2022-03-19¦37¦y¦Peter van Ooijen
+2022-04-01¦45¦y¦Tyrese Asante
+2022-04-01¦50¦y¦Xander Severina
+2022-04-15¦82¦y¦Ozan Kökçü
+2022-04-29¦34¦y¦Siebe Horemans
+2022-04-29¦52¦y¦Michael Chacón
+2022-04-29¦90¦y¦Redouan el Yaakoubi
+2022-05-06¦78¦y¦Dylan Timber
+2022-08-05¦31¦y¦Nordin Bakker
+2022-08-05¦43¦y¦Marcelencio Esajas
+2022-08-26¦40¦y¦Toshio Lake
+2022-08-26¦49¦y¦Roshon van Eijma
+2022-08-26¦59¦y¦Lorenzo Piqué
+2022-08-26¦68¦y¦Trevor David
+2022-08-26¦84¦y¦Joshua Sanches
+2022-09-02¦42¦y¦Yuya Ikeshita
+2022-09-02¦45¦y¦Julliani Eersteling
+2022-09-02¦85¦y¦Yannick Leliendal
+2022-09-09¦74¦y¦Rigino Cicilia
+2022-09-16¦40¦y¦Isaac Babadi
+2022-09-23¦54¦y¦Koen Blommestijn
+2022-09-30¦38¦y¦Fabio Di Michele Sanchez
+2022-09-30¦40¦y¦Boyd Lucassen
+2022-10-07¦20¦y¦Teun Bijleveld
+2022-10-07¦50¦y¦Niek Vossebelt
+2022-10-14¦64¦y¦Jop van der Avert
+2022-10-14¦81¦y¦Toine van Huizen
+2022-10-14¦90+2¦y¦Samuele Longo
+2022-10-20¦45+2¦y¦Thom Avontuur
+2022-10-24¦49¦y¦Mateja Milovanović
+2022-10-24¦67¦y¦Silvano Vos
+2022-10-28¦40¦y¦Wouter Goes
+2022-10-28¦82¦y¦Lewis Schouten
+2022-11-04¦48¦y¦Finn van Breemen
+2022-11-04¦90+6¦y¦Thomas Verheydt
+2022-11-11¦52¦y¦Jizz Hornkamp
+2022-11-11¦90+1¦y¦Jesse Bosch
+2022-12-11¦40¦y¦Leroy Labylle
+2022-12-11¦64¦y¦Ruben van Bommel
+2022-12-11¦70¦y¦Lars Schenk
+2022-12-11¦76¦y¦Orhan Džepar
+2022-12-11¦88¦y¦Dailon Livramento
+2022-12-16¦84¦y¦Mawouna Amevor
+2022-12-16¦84¦y¦Ozan Kökçü
+2023-01-06¦24¦y¦Jarno Lion
+2023-01-06¦29¦y¦Flor Van Den Eynden
+2023-01-06¦87¦r¦Arno Van Keilegom
+2023-01-11¦90+2¦y¦Jari Vlak
+2023-01-27¦88¦y¦Xander Severina
+2023-02-03¦25¦y¦Jurre van Aken
+2023-02-03¦59¦y¦Dave Kwakman
+2023-02-03¦87¦y¦Daniël Virginio Deen
+2023-02-10¦29¦y¦Sven Sonnenberg
+2023-02-10¦34¦y¦Ruben Roosken
+2023-02-17¦55¦y¦Abdallah Aberkane
+2023-02-17¦80¦r¦Toine van Huizen
+2023-02-17¦80¦y¦Anouar El Azzouzi
+2023-02-24¦30¦y¦Kay Tejan
+2023-03-03¦21¦y¦Marko Kleinen
+2023-03-03¦63¦y¦Rein Van Helden
+2023-03-10¦66¦y¦Dennis Gyamfi
+2023-03-10¦90+1¦y¦Danny Verbeek
+2023-03-10¦90+2¦y¦Gedion Zelalem
+2023-03-13¦90+3¦y¦Milan Corryn
+2023-03-19¦15¦y¦Jesse Schuurman
+2023-03-31¦22¦y¦Victor Wernersson
+2023-04-09¦90¦y¦Joeri Schroijen
+2023-04-14¦90+2¦y¦Charles-Andreas Brym
+2023-04-21¦69¦y¦Anwar Bensabouh
+2023-04-21¦84¦y¦Cain Seedorf
+2023-04-21¦8¦y¦Anass Najah
+2023-04-28¦13¦y¦Patrickson Delgado
+2023-04-28¦90+2¦y¦Tom de Graaff
+2023-05-05¦83¦y¦Eros Maddy
+2023-05-12¦5¦y¦Lion Kaak
+2023-05-12¦70¦y¦Pim Lukassen
+2023-05-19¦82¦y¦Ivar Jenner
+2023-05-23¦45+2¦y¦Pol Llonch
+2023-05-23¦76¦y¦Matthias Verreth
+2023-05-23¦90+1¦y¦Jeremy Bokila
+2023-05-23¦90+4¦y¦Jizz Hornkamp
+2023-05-27¦10¦y¦Erik Schouten
+2023-05-27¦73¦y¦Freek Heerkens
+2023-05-27¦76¦y¦Leeroy Owusu
+2023-05-30¦70¦r¦Danny Post
+2023-05-30¦86¦y¦Marcelencio Esajas
+2023-05-30¦90+5¦y¦Hamdi Akujobi
+2023-06-03¦109¦y¦Damian van Bruggen
+2023-06-03¦42¦y¦Lance Duijvestijn
+2023-06-03¦55¦y¦Hamdi Akujobi
+2023-06-03¦89¦y¦Théo Barbet
+2023-08-18¦42¦y¦Jari Vlak
+2023-08-18¦45+3¦y¦Maikel Kieftenbeld
+2023-09-01¦39¦y¦Başar Önal
+2023-09-01¦52¦r¦Simon Colyn
+2023-09-01¦80¦y¦Jeffry Fortes
+2023-09-09¦45+2¦y¦Jorginho Soares
+2023-09-09¦45+6¦y¦Robin Polley
+2023-09-09¦81¦y¦Mees Kaandorp
+2023-09-09¦83¦yr¦Mees Kaandorp
+2023-09-15¦81¦y¦Boy Kemper
+2023-09-15¦90+3¦y¦Tom Boere
+2023-09-22¦24¦y¦Yaël Gil y Muiños
+2023-09-22¦68¦y¦Koen Jansen
+2023-09-22¦74¦y¦Mylian Jiménez
+2023-09-22¦89¦y¦Tim van den Heuvel
+2023-10-01¦45+1¦y¦Joseph Amuzu
+2023-10-01¦45+3¦y¦Joeri Schroijen
+2023-10-01¦52¦y¦Håkon Lorentzen
+2023-10-01¦67¦y¦Bram van Vlerken
+2023-10-06¦71¦y¦Nassef Chourak
+2023-10-14¦90¦y¦Wesley Spieringhs
+2023-10-20¦29¦y¦Ilias Boumassaoudi
+2023-10-20¦67¦r¦Gedion Zelalem
+2023-10-20¦78¦y¦Salah-Eddine Oulad M'Hand
+2023-10-27¦90+1¦y¦Dhoraso Moreo Klas
+2023-10-27¦90+5¦y¦Bart van Hintum
+2023-10-31¦32¦y¦Paweł Bochniewicz
+2023-11-03¦60¦y¦Kees Smit
+2023-11-10¦37¦y¦Mawouna Amevor
+2023-11-17¦65¦y¦Jesse Bosch
+2023-11-24¦46¦y¦Léon Bergsma
+2023-11-24¦90+3¦y¦Daniël van Kaam
+2023-11-24¦90+5¦y¦Brett Minnema
+2023-11-24¦90¦y¦Milan Smit
+2023-12-01¦42¦y¦Luciano Valente
+2023-12-01¦56¦y¦Radinio Balker
+2023-12-01¦82¦y¦Romano Postema
+2023-12-01¦85¦y¦Isak Määttä
+2023-12-08¦58¦y¦Abdallah Aberkane
+2023-12-08¦64¦y¦Antef Tsoungui
+2023-12-08¦90+4¦y¦Jop van der Avert
+2023-12-15¦41¦y¦Ilounga Pata
+2023-12-22¦13¦y¦Alex Plat
+2023-12-22¦74¦y¦Devon Koswal
+2024-01-15¦10¦y¦Wessel Kooy
+2024-01-15¦72¦y¦Lynden Edhart
+2024-01-22¦48¦y¦Silvinho Esajas
+2024-01-22¦59¦y¦Daniel Granli
+2024-02-02¦81¦y¦Jevon Simons
+2024-02-10¦82¦y¦Remco Balk
+2024-02-10¦90+2¦y¦Fedde de Jong
+2024-02-16¦83¦y¦Elso Brito
+2024-02-16¦90+3¦y¦Antef Tsoungui
+2024-02-23¦80¦y¦Maarten Swerts
+2024-02-23¦90+3¦yr¦Maarten Swerts
+2024-03-01¦51¦y¦Joeri Schroijen
+2024-03-01¦64¦y¦Michel Ludwig
+2024-03-08¦49¦y¦Robin Schouten
+2024-03-08¦61¦y¦Jeff Hardeveld
+2024-03-08¦80¦y¦Maikel Kieftenbeld
+2024-03-23¦45+1¦y¦Tommy St. Jago
+2024-03-29¦69¦y¦Lars Nieuwpoort
+2024-03-29¦70¦y¦Sven Zitman
+2024-03-29¦78¦y¦Delano Ladan
+2024-04-07¦77¦y¦Matisse Didden
+2024-04-07¦81¦y¦Orhan Džepar
+2024-04-07¦90+3¦y¦Calvin Raatsie
+2024-04-07¦90+7¦y¦Arjen van der Heide
+2024-04-22¦5¦r¦Lewis Schouten
+2024-04-22¦79¦y¦Denso Kasius
+2024-04-22¦90+6¦y¦Ernest Poku
+2024-04-22¦90+7¦y¦Finn Stam
+2024-04-26¦79¦y¦Gedion Zelalem
+2024-05-03¦84¦y¦Alvaro Henry
+2024-05-03¦90+3¦y¦Ar'jany Martha
+2024-05-10¦61¦y¦Mart Remans
+2024-08-10¦19¦y¦Finn de Bruin
+2024-08-10¦35¦y¦Steven van der Sloot
+2024-08-10¦54¦yr¦Steven van der Sloot
+2024-08-10¦90+5¦y¦Juho Kilo
+2024-08-16¦24¦y¦Mathijs Tielemans
+2024-08-16¦26¦y¦Giovanni van Zwam
+2024-08-16¦70¦y¦Miliano Jonathans
+2024-08-25¦89¦y¦Ryan Leijten
+2024-08-30¦30¦y¦Enrik Ostrc
+2024-08-30¦53¦y¦Bryan Van Hove
+2024-09-20¦34¦y¦Jevon Simons
+2024-09-20¦56¦y¦Sven van der Plas
+2024-09-20¦58¦y¦Madi Monamay
+2024-09-27¦79¦y¦Bilal Ould-Chikh
+2024-10-04¦23¦y¦Maikel Kieftenbeld
+2024-10-04¦41¦y¦Thomas Poll
+2024-10-04¦68¦y¦Michael de Leeuw
+2024-10-04¦71¦y¦Mark Diemers
+2024-10-13¦37¦y¦Özgür Aktaş
+2024-10-13¦64¦y¦Camil Mmaee
+2024-10-13¦83¦y¦Wout Coomans
+2024-10-25¦28¦y¦Törles Knöll
+2024-10-25¦36¦y¦Stan Henderikx
+2024-10-25¦73¦y¦Mikuláš Bakaľa
+2024-10-25¦90+2¦y¦Danny Verbeek
+2024-10-29¦90+3¦y¦Ilias Bronkhorst
+2024-11-08¦15¦y¦Lev Lenssen
+2024-11-08¦61¦y¦Billy van Duijl
+2024-11-22¦79¦y¦Mike te Wierik
+2024-12-01¦37¦y¦Ralf Seuntjens
+2024-12-01¦3¦y¦Rowan Besselink
+2024-12-06¦55¦y¦Joshua Zimmerman
+2024-12-06¦87¦y¦Mauresmo Hinoke
+2024-12-06¦90¦y¦Xander Lambrix
+2024-12-13¦21¦y¦Farouq Limouri
+2024-12-13¦86¦r¦Collin Seedorf
+2024-12-21¦81¦y¦Siem de Moes
+2024-12-21¦90+4¦y¦Lance Duijvestijn
+2025-01-12¦25¦y¦Angelos Tsingaras
+2025-01-17¦52¦y¦Youssef el Kachati
+2025-01-17¦72¦y¦Mitch Apau
+2025-01-27¦68¦y¦Emir Bars
+2025-02-09¦10¦y¦Tim Zeegers
+2025-02-09¦53¦y¦Bryan Smeets
+2025-02-22¦29¦y¦Yannick Leliendal
+2025-03-07¦25¦y¦Lucas Jetten
+2025-03-07¦70¦y¦Rida Chahid
+2025-03-14¦86¦y¦Tom Sanne
+2025-03-22¦90+4¦y¦Tibo Persyn
+2025-03-29¦36¦y¦Michael Breij
+2025-03-29¦48¦y¦Orhan Džepar
+2025-03-29¦69¦r¦Brian Koglin
+2025-03-29¦90¦y¦Issam el Maach
+2025-04-04¦19¦y¦Giovanni Korte
+2025-04-13¦16¦y¦Helgi Ingason
+2025-04-13¦49¦r¦Amir Absalem
+2025-04-18¦68¦y¦Mikuláš Bakaľa
+2025-05-02¦37¦y¦Jorginho Soares
+2025-08-08¦89¦y¦Reuven Niemeijer
+2025-08-15¦33¦y¦Isaac Babadi
+2025-08-15¦69¦y¦Eus Waayers
+2025-08-15¦83¦y¦Robin van Duiven
+2025-08-15¦90+5¦y¦Fabian Merién
+2025-08-24¦82¦y¦Joey Müller
+2025-08-31¦25¦y¦Daan Visser
+2025-08-31¦77¦y¦Nicky Souren
+2025-09-13¦18¦y¦Pol Llonch
+2025-09-16¦35¦y¦Xander Lambrix
+2025-09-16¦87¦y¦Mauresmo Hinoke
+2025-09-16¦90+3¦y¦Siriné Doucouré
+2025-09-21¦37¦y¦Finn Dicke
+2025-09-21¦60¦y¦Stan Van Dessel
+2025-09-21¦73¦y¦Ilano Silva Timas
+2025-09-26¦45+1¦y¦Mark Verkuijl
+2025-09-30¦87¦y¦Bohao Wang
+2025-09-30¦88¦y¦Kevin Felida
+2025-09-30¦90+5¦y¦Emian-Johar Semedo
+2025-10-03¦77¦y¦Augustin Drakpe
+2025-10-17¦39¦y¦Djenahro Nunumete
+2025-10-21¦12¦y¦Jaygo van Ommeren
+2025-10-21¦16¦y¦Oualid Agougil
+2025-10-24¦38¦y¦Tyrese Simons
+2025-10-24¦90+5¦y¦Sven Simons
+2025-10-31¦15¦y¦Alexander Büttner
+2025-11-07¦14¦y¦Nick Twisk
+2025-11-07¦21¦y¦Mathijs Menu
+2025-11-07¦86¦y¦Jasper Hartog
+2025-11-24¦54¦y¦Amoah Foah Sam
+2025-11-28¦35¦y¦Luka Reischl
+2025-11-28¦42¦y¦Steven van der Sloot
+2025-12-05¦15¦y¦Roshon van Eijma
+2025-12-05¦82¦y¦Jordi Altena
+2025-12-12¦50¦y¦Thijs van Leeuwen
+2025-12-12¦77¦y¦Zaid el Bakkali
+2025-12-12¦86¦y¦Kevin Felida
+2025-12-12¦90+3¦y¦Luc van Koeverden
+2025-12-19¦90¦y¦Stephano Carrillo
+2026-01-23¦71¦y¦Devin Haen
+2026-01-26¦90+1¦y¦Mitchel Paulissen
+2026-02-02¦26¦y¦Sil van der Wegen
+2026-02-02¦7¦y¦Neal Viereck
+2026-02-07¦24¦y¦Thijs Muller
+2026-02-07¦43¦y¦Sven Blummel
+2026-02-07¦83¦y¦Kevin van Veen
+2026-02-20¦58¦y¦Luciano Slagveer
+2026-02-20¦90+2¦y¦Mitchell van Rooijen
+2026-02-20¦90+6¦y¦Julian Kuijpers
+2026-02-27¦80¦y¦Mylian Jiménez
+2026-03-06¦90¦y¦Roshon van Eijma
+2026-03-13¦12¦y¦Kanou Sy
+2026-03-13¦23¦y¦Wout Coomans
+2026-03-17¦39¦y¦Abdellah Ouazane
+2026-03-17¦78¦y¦Levi Acheampong
+2026-03-17¦89¦y¦Avery Appiah
+2026-04-03¦23¦y¦Rik Mulders
+2026-04-03¦45+3¦y¦Thijs Jansen
+2026-04-06¦17¦y¦Souleymane Sidibe
+2026-04-11¦76¦y¦Jevon Simons
+2026-04-17¦31¦y¦Sem Dekkers
+2026-04-17¦35¦y¦Amir Absalem
+2026-04-24¦58¦y¦Boyd Reith
+2026-08-07¦11¦y¦Chafik Abbas
+2026-08-07¦90+3¦y¦Mike te Wierik
+2026-08-14¦41¦y¦Jan Van Den Bergh
+2026-08-14¦54¦y¦Mohamed Nassoh
+2026-08-14¦67¦y¦Fredrik Oldrup Jensen
+2026-08-23¦11¦y¦Nart Ahmeti
+2026-08-23¦45+1¦y¦Kaya Symons
+2026-08-30¦1¦y¦Bryan Van Hove
+2026-08-30¦80¦y¦Yanis Dede-Lhomme
+2026-08-30¦88¦y¦Alessandro Hojabrpour
+2026-09-04¦61¦y¦Xander Van Der Velde
+2026-09-04¦73¦y¦Tijn Landheer
+2026-09-04¦87¦y¦Tarik Essakkati
+2026-09-04¦88¦y¦Pol Llonch
+2026-09-04¦90+2¦y¦Mauro Lenaerts
+2026-09-11¦11¦y¦Justin Mathieu
+2026-09-11¦50¦y¦Lars Mol
+2026-09-18¦73¦y¦Viggo Plantinga
+2026-09-26¦29¦y¦Mike Kleijn
+2026-10-04¦43¦y¦Dyon Dorenbosch
+2026-10-04¦56¦y¦Marco Tol
+2026-10-04¦83¦y¦Josh Nisbet
+2026-10-04¦90+4¦y¦Mitchel Paulissen
+2026-10-09¦53¦y¦Jano Monserrate
+2026-10-09¦64¦y¦Marvyn Muzungu
+2026-10-09¦76¦r¦Diego Pugno
+2026-10-16¦74¦y¦Jasper Hartog
+2026-10-16¦90+4¦y¦Kevin Toppenberg
+2026-10-16¦90¦y¦Jesper Zwart
+2026-10-24¦58¦y¦Beni Mpanzu
+2026-10-24¦76¦y¦Lorenzo Riccio
+2026-11-06¦25¦y¦Michael Bresser
+2026-11-14¦27¦y¦Vicente Besuijen
+2026-11-14¦56¦y¦Luc Netten
+2026-11-14¦74¦y¦Guus Beaumont
+2026-11-14¦90+6¦y¦Owen Renfrum
+2026-11-20¦61¦y¦Kévin Monzialo
+2026-11-20¦63¦y¦Sebastian Karlsson Grach
+2026-11-20¦68¦y¦Devon De Corte
+2026-12-04¦23¦y¦Youssef Ouallil
+2026-12-04¦40¦y¦Solomon Bonnah
+2026-12-04¦83¦y¦Xiamaro Thenu
+2021-02-17¦116¦y¦Souffian el Karouani
+2021-02-17¦119¦y¦Cas Odenthal
+2021-02-17¦81¦y¦Javier Vet
+2023-01-23¦33¦y¦Jason van Duiven

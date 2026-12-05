@@ -547,11 +547,15 @@ if os.path.exists('kaarten_tegenstander.txt'):
         _f = _l.split('¦'); _KT[_f[0]].append((_f[1], _f[2], _f[3]))
     _nkt = _nkt_mis = 0
     for _m in M:
+        # kaarten met dezelfde minuut en soort zijn onderling gelijk: n kaarten in de data + n namen = koppelen
+        _groep = collections.defaultdict(list)
         for _e in _m.get('cd') or []:
-            if _e['v'] != 0 or _e.get('p'): continue
-            _c = [x for x in _KT.get(_m['d'], []) if x[0] == _e['m'] and x[1] == _e['k']]
-            if len(_c) == 1: _e['p'] = _c[0][2]; _nkt += 1
-            else: _nkt_mis += 1
+            if _e['v'] == 0 and not _e.get('p'): _groep[(_e['m'], _e['k'])].append(_e)
+        for (_mi, _k), _es in _groep.items():
+            _c = sorted(x[2] for x in _KT.get(_m['d'], []) if x[0] == _mi and x[1] == _k)
+            if len(_c) == len(_es):
+                for _e, _n in zip(_es, _c): _e['p'] = _n; _nkt += 1
+            else: _nkt_mis += len(_es)
     print('kaarten tegenstander met naam:', _nkt, 'zonder:', _nkt_mis)
 # ---------- clubnamen gelijktrekken (vooral oefenduels) ----------
 ONAME = {'Barcelona': 'FC Barcelona', 

@@ -114,7 +114,7 @@ Voorbeeld: `[4, 1, 1]` = speler 4, basis, 1 doelpunt.
 - `i` speler-index (alleen VVV; bij `v: 0` met `f: "ed"` is het een eigen doelpunt van die VVV-speler, `src.ed = "afgeleid"` als dat uit opstelling en scoreverloop is afgeleid), `p` naam (tegenstander, of als die afwijkt; in de amateurtijd soms alleen een initiaal of omschrijving), `f` `"pen"` strafschop, `"ed"` eigen doelpunt
 
 ### Kaarten `cd`
-`{"m": "35", "p": "De la Cruz", "v": 0, "k": "y"}` — `k`: `y` geel, `yr` tweede geel, `r` rood.
+`{"m": "35", "p": "De la Cruz", "v": 0, "k": "y"}` — `k`: `y` geel, `yr` tweede geel, `r` rood. Namen bij kaarten van de tegenstander komen sinds 2007 uit `pipeline/kaarten_tegenstander.txt` (voetbal.com), alleen gekoppeld als minuut en soort overeenkomen met de kaart in de data.
 
 ### Strafschoppen `mp`
 `{"m": "66", "v": 1, "k": "m", "i": 132}` — `k`: `m` gemist, `s` gestopt.
