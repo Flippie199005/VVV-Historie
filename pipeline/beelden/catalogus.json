@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 118,
+ "_hoogste_id_ooit": 135,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -1600,6 +1600,312 @@
     "hoog": 900
    },
    "koppelingen": []
+  },
+  {
+   "id": "b0119",
+   "opslag": "r2",
+   "bestand": "web/b0119.jpg",
+   "thumb": "thumb/b0119.jpg",
+   "origineel": "originelen/b0119.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0952.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "6b6ef133972b590264c2282e7a6c9f0f88fb0b0f4ab8e952cd575838d8ce5bc2",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0120",
+   "opslag": "r2",
+   "bestand": "web/b0120.jpg",
+   "thumb": "thumb/b0120.jpg",
+   "origineel": "originelen/b0120.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0953.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "1353143082ac1245b22977055036ba450397a9d231f5a6089f396cdd6f6ed4ab",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0121",
+   "opslag": "r2",
+   "bestand": "web/b0121.jpg",
+   "thumb": "thumb/b0121.jpg",
+   "origineel": "originelen/b0121.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0954.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "6eca6cd08e97ed0e88e0bd7529aeab20792a34cb94f004694bd33d8ce15e6530",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0122",
+   "opslag": "r2",
+   "bestand": "web/b0122.jpg",
+   "thumb": "thumb/b0122.jpg",
+   "origineel": "originelen/b0122.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0955.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "a2608710cf468e9b83f1cadf557f3ef672032c8205f3849c1581585e59deb165",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0123",
+   "opslag": "r2",
+   "bestand": "web/b0123.jpg",
+   "thumb": "thumb/b0123.jpg",
+   "origineel": "originelen/b0123.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0956.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "adabff2ce0114d4f896ef9f0eb0307a97623f2c66026634e347ceea593e23ed7",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0124",
+   "opslag": "r2",
+   "bestand": "web/b0124.jpg",
+   "thumb": "thumb/b0124.jpg",
+   "origineel": "originelen/b0124.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0957.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "78fcfc924a3f98e91298acd1b62d1e852185a37fa44a019ab3c73689162cd3b6",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0125",
+   "opslag": "r2",
+   "bestand": "web/b0125.jpg",
+   "thumb": "thumb/b0125.jpg",
+   "origineel": "originelen/b0125.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0958.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "2af44db1bf4b3168b288cd70eb6a40ad806a76c44e10604596ecb549d0043f18",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0126",
+   "opslag": "r2",
+   "bestand": "web/b0126.jpg",
+   "thumb": "thumb/b0126.jpg",
+   "origineel": "originelen/b0126.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0959.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "9064baac8c6434029746c778241b157f9247c79a4d620fc24632dd0ce19011c9",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0127",
+   "opslag": "r2",
+   "bestand": "web/b0127.jpg",
+   "thumb": "thumb/b0127.jpg",
+   "origineel": "originelen/b0127.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0960.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "188a42855d8fb26608590f450e8bbe84993f239adeaec886efcdc0bc43a11b98",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0128",
+   "opslag": "r2",
+   "bestand": "web/b0128.jpg",
+   "thumb": "thumb/b0128.jpg",
+   "origineel": "originelen/b0128.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0961.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "eee3712dc211d37bddc4ca40d8b9795a72735b260ea1f0fbf679a82a1310702d",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0129",
+   "opslag": "r2",
+   "bestand": "web/b0129.jpg",
+   "thumb": "thumb/b0129.jpg",
+   "origineel": "originelen/b0129.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0962.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "3763bcd29307c132b35c5fe5b7af582a1c11dafcf25b1e01d6948f5188d233ae",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0130",
+   "opslag": "r2",
+   "bestand": "web/b0130.jpg",
+   "thumb": "thumb/b0130.jpg",
+   "origineel": "originelen/b0130.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0963.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "c0f92e340075013abac4ca50ac6eeea8faf7a70023aa7d3b1f70e1a09163986b",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0131",
+   "opslag": "r2",
+   "bestand": "web/b0131.jpg",
+   "thumb": "thumb/b0131.jpg",
+   "origineel": "originelen/b0131.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0964.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "04a3c5067f3f164b362877c665aae4a1d864d6ab4617fbe6005d23b407e33f29",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0132",
+   "opslag": "r2",
+   "bestand": "web/b0132.jpg",
+   "thumb": "thumb/b0132.jpg",
+   "origineel": "originelen/b0132.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0965.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "325a7f48b00c66897e03c0fcff4f3bb51b64846479ce58326e131bdb2587e702",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0133",
+   "opslag": "r2",
+   "bestand": "web/b0133.jpg",
+   "thumb": "thumb/b0133.jpg",
+   "origineel": "originelen/b0133.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0966.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "2a0d50ab1a81ecf880157b96b8b84e6f8a8a7389abc98f9c2ff615a156aeb2cb",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0134",
+   "opslag": "r2",
+   "bestand": "web/b0134.jpg",
+   "thumb": "thumb/b0134.jpg",
+   "origineel": "originelen/b0134.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0967.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "a6c5a2a8a8a7427d9247591c015a0efcdc3f75923dc385f9ecc6346c98d24be5",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0135",
+   "opslag": "r2",
+   "bestand": "web/b0135.jpg",
+   "thumb": "thumb/b0135.jpg",
+   "origineel": "originelen/b0135.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "OneDrive_2026-12-05/59-01-01 Tiglia - VVV 2 -14/DSC_0968.JPG",
+   "toegevoegd": "2026-12-05",
+   "sha256": "faae9541684767c18208b8c8d9172d0be94d299bcba784d6a0716a5ee9b8abde",
+   "formaat": {
+    "breed": 3840,
+    "hoog": 2160
+   },
+   "koppelingen": [],
+   "datum_exif": "2018-04-29"
   }
  ]
 }
