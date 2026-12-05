@@ -177,5 +177,5 @@ moet werken zolang ze ontbreken.
 | `stadions` | top-level | `{id: {naam, plaats, geopend, gesloten, namen: [{naam, van, tot}]}}` (De Kraal, De Koel met sponsornamen, uitstadions) |
 | `seizoensinfo` | top-level | `{seizoen: {shirtsponsor, kledingmerk, logo: beeld-ID, tenue: beeld-ID}}` |
 | `van`, `naar` | speler | lijst `[{seizoen, club, soort: "transfer"/"huur"/"jeugd"/"einde loopbaan"}]` |
-| logo per seizoen | `beelden.json` → `clublogo` | `{seizoen: beeld-ID}`; vullen zodra de logobestanden er zijn. Bij een wedstrijd: logo van het seizoen van die wedstrijd |
+| logo per periode | `beelden.json` → `clublogo` | `{club: [{beeld, van, tot}]}` voor VVV-Venlo én tegenstanders (gesorteerd, geen overlap). Bij een wedstrijd: het logo waarvan `van` ≤ seizoen ≤ `tot`; geen passende periode → het gewone clublogo (`hoofd`) |
 

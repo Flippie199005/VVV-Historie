@@ -47,7 +47,7 @@ def main():
     ids = set(); files = set()
     index = {t: collections.defaultdict(list) for t in TYPES}
     hoofd = {t: {} for t in TYPES}
-    clublogo = {}   # seizoen -> beeld-ID van het VVV-logo in dat seizoen
+    clublogo = {}   # club -> [{beeld, van, tot}] logo's per periode
     publiek = []
     te_doen = 0
     for b in cat['beelden']:
@@ -80,12 +80,21 @@ def main():
                 errors.append(f'{bid}: koppeling {t}:{i} bestaat niet'); continue
             index[t][i].append(bid)
             if k.get('rol') == 'clublogo':
-                if t != 'seizoen': errors.append(f'{bid}: rol clublogo kan alleen aan een seizoen')
-                elif i in clublogo: errors.append(f'{bid}: seizoen {i} heeft al clublogo {clublogo[i]}')
-                else: clublogo[i] = bid
+                # logo van een club (ook VVV-Venlo) voor een reeks seizoenen: van/tot = 'JJJJ-JJJJ'
+                van, tot = k.get('van'), k.get('tot')
+                if t != 'club': errors.append(f'{bid}: rol clublogo hoort bij type club')
+                elif not van or not re.fullmatch(r'\d{4}-\d{4}', van) or (tot and not re.fullmatch(r'\d{4}-\d{4}', tot)):
+                    errors.append(f'{bid}: clublogo {i} heeft van/tot nodig als seizoen JJJJ-JJJJ (tot mag leeg = tot nu)')
+                else:
+                    clublogo.setdefault(i, []).append({'beeld': bid, 'van': van, 'tot': tot})
             if k.get('hoofd'):
                 if i in hoofd[t]: errors.append(f'{bid}: {t}:{i} heeft al hoofdbeeld {hoofd[t][i][0]}')
                 hoofd[t][i] = (bid, k)
+    for club, lijst in clublogo.items():
+        lijst.sort(key=lambda x: x['van'])
+        for a_, b_ in zip(lijst, lijst[1:]):
+            if not a_['tot'] or a_['tot'] >= b_['van']:
+                errors.append(f"clublogo {club}: periodes van {a_['beeld']} en {b_['beeld']} overlappen")
     if errors:
         print('\n'.join('FOUT: ' + e for e in errors)); sys.exit(1)
 
