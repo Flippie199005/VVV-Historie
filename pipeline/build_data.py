@@ -436,6 +436,8 @@ for p in plist:
         if len(alld) > 1: p['dn'] = 'Bronnen verschillen: ' + ', '.join(sorted(alld)); DCONF.append((p['n'], sorted(alld)))
         if not d: p['du'] = 1
 print('deaths', sum(1 for p in plist if 'dd' in p), 'conflicts', DCONF, 'birth', BCONF)
+json.dump({'geboorte': [list(x) for x in BCONF if x[1] and x[2] and x[1] != x[2]], 'overlijden': [list(x) for x in DCONF]},
+          open('controle_bronnen.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 # ---------- clubmensen (historie.vvv-venlo.nl/nl/club) ----------
 STAFF = []
@@ -882,6 +884,51 @@ if os.path.exists(_AM):
         _d['types'].setdefault('O', 'Type onbekend')
         _d['matches'] = sorted(_am, key=lambda m: m['d']) + _d['matches']
         print('amateurduels:', len(_am))
+# ---------- eigen doelpunten van VVV-spelers ----------
+# Staat een doelpunt van de tegenstander op naam van een VVV-speler uit de opstelling, en heeft die speler in
+# de opstelling een doelpunt dat de uitslag te hoog maakt, dan is het een eigen doelpunt: niet meetellen bij
+# de speler, in het scoreverloop f="ed" (eigen doelpunt) met de speler-index.
+_ned = 0
+for _m in _d['matches']:
+    _lu, _ev = _m.get('lu') or [], _m.get('ev') or []
+    if not _lu or len(_ev) != _m['gf'] + _m['ga']: continue
+    _ed_t = sum(1 for e in _ev if e.get('v') == 1 and e.get('f') == 'ed')
+    _over = sum(l[2] for l in _lu if len(l) > 2) - (_m['gf'] - _ed_t)
+    if _over <= 0: continue
+    _kand = []
+    for e in _ev:
+        if e.get('v') != 0 or e.get('f') == 'ed' or not e.get('p'): continue
+        l = next((l for l in _lu if _d['players'][l[0]]['n'] == e['p'] and len(l) > 2 and l[2] > 0), None)
+        if l: _kand.append((e, l))
+    if len(_kand) != _over: continue   # niet eenduidig: blijft op de controlelijst
+    for e, l in _kand:
+        l[2] -= 1; e['f'] = 'ed'; e['i'] = l[0]; del e['p']
+        while len(l) > 2 and not l[-1]: l.pop()
+        _m.setdefault('src', {})['ed'] = 'afgeleid'; _ned += 1
+print('eigen doelpunten VVV-spelers gecorrigeerd:', _ned)
+# ---------- ruststand uit het scoreverloop ----------
+# Alleen als het scoreverloop compleet is (aantal doelpunten = uitslag, elk met minuut) en de laatste
+# stand gelijk is aan de eindstand. Een doelpunt in "45+2" telt voor de eerste helft. src.ht = "berekend".
+def _min(x):
+    try: return int(str(x).split('+')[0])
+    except ValueError: return None
+_nht = 0
+for _m in _d['matches']:
+    if _m.get('ht'): continue
+    _ev = _m.get('ev') or []
+    _eind = [_m['gf'], _m['ga']] if _m['h'] else [_m['ga'], _m['gf']]
+    if _m['gf'] + _m['ga'] == 0:
+        _ht = [0, 0]
+    else:
+        if len(_ev) != _m['gf'] + _m['ga'] or any(_min(e.get('m')) is None or 's' not in e for e in _ev): continue
+        _ev = sorted(_ev, key=lambda e: (_min(e['m']), int(str(e['m']).split('+')[1]) if '+' in str(e['m']) else 0))
+        if list(_ev[-1]['s']) != _eind: continue
+        _eh = [e for e in _ev if _min(e['m']) <= 45]
+        _ht = list(_eh[-1]['s']) if _eh else [0, 0]
+        if len(_eh) != sum(_ht): continue   # volgorde klopt niet met de standen
+    if _m['gf'] + _m['ga'] == 0 and _m['c'] == 'V' and not _ev and not _m.get('lu'): continue  # oefenduel zonder gegevens
+    _m['ht'] = f'{_ht[0]}-{_ht[1]}'; _m.setdefault('src', {})['ht'] = 'berekend'; _nht += 1
+print('ruststanden berekend:', _nht)
 _s = json.dumps(_d, ensure_ascii=False, separators=(',', ':'))
 open('site/data.json', 'w', encoding='utf-8').write(_s)
 import hashlib

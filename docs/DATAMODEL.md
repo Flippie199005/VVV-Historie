@@ -74,7 +74,7 @@ Algemene afspraken
 | `h` | `1` / `0` | 1 = VVV speelt thuis, 0 = uit |
 | `o` | `"Ajax"` | tegenstander |
 | `gf`, `ga` | `3`, `2` | doelpunten VVV, doelpunten tegenstander (eindstand) |
-| `ht` | `"1-1"` | ruststand (thuis-uit) |
+| `ht` | `"1-1"` | ruststand (thuis-uit). Waar geen bron hem geeft, berekend uit een compleet scoreverloop; dan staat `src.ht = "berekend"` |
 | `k` | `1` | hoe de **bron** VVV bij deze wedstrijd noemt: ontbreekt = "VVV-Venlo", 1 = "VVV", 2 = "FC VVV". Wisselt per wedstrijd; **niet** gebruiken als clubnaamgeschiedenis (zie `clubnamen`, gepland) |
 | `n` | `"VVV - BVV"` | volledige wedstrijdnaam als die afwijkt van het standaardpatroon |
 | `s` | `"1960-1961"` | seizoen, alleen als het afwijkt van wat de datum zegt |
@@ -111,7 +111,7 @@ Voorbeeld: `[4, 1, 1]` = speler 4, basis, 1 doelpunt.
 `{"m": "17", "v": 1, "s": [1, 0], "i": 2, "p": "naam", "f": "pen"}`
 - `m` minuut (tekst, ook `"45+2"`), `v` 1 = doelpunt VVV, 0 = tegenstander
 - `s` stand na dit doelpunt als `[thuis, uit]`
-- `i` speler-index (alleen VVV), `p` naam (tegenstander, of als die afwijkt; in de amateurtijd soms alleen een initiaal of omschrijving), `f` `"pen"` strafschop, `"ed"` eigen doelpunt
+- `i` speler-index (alleen VVV; bij `v: 0` met `f: "ed"` is het een eigen doelpunt van die VVV-speler, `src.ed = "afgeleid"` als dat uit opstelling en scoreverloop is afgeleid), `p` naam (tegenstander, of als die afwijkt; in de amateurtijd soms alleen een initiaal of omschrijving), `f` `"pen"` strafschop, `"ed"` eigen doelpunt
 
 ### Kaarten `cd`
 `{"m": "35", "p": "De la Cruz", "v": 0, "k": "y"}` — `k`: `y` geel, `yr` tweede geel, `r` rood.
@@ -180,6 +180,8 @@ datum een officieel duel zonder opstelling is; toon dan bijv. "volgens bekende o
 | `trainers[]` | `naam`, `id` (persoon-id als bekend), `wedstrijden`, `W`, `G`, `V`, `W_ns`/`V_ns` (gelijke duels gewonnen/verloren na strafschoppen; zitten ook in `G`), `voor`, `tegen`, `winst_pct`, `per_type` (zelfde velden per wedstrijdtype), `seizoenen`, `eerste`, `laatste` |
 | `scheidsrechters[]` | `naam`, `wedstrijden`, `W`, `G`, `V`, `W_ns`, `V_ns` (vanuit VVV), `voor`, `tegen`, `thuis`, `uit`, `eerste`, `laatste` |
 | `tijdlijn[]` | `{d, soort, tekst, w?, zeker?, notitie?}`; soort: `begin`, `naam`, `niveau`, `promotie`, `degradatie`, `prijs`, `europa`, `record`. `d` kan ook alleen een jaartal zijn |
+| `doelpunten` | officiële duels betaald voetbal: `met_minuut`, `snelste` (15 snelste VVV-goals), `blessuretijd` (VVV-goals in 90+), `late_beslissers` (laatste goal van de wedstrijd, vanaf de 85e minuut, door VVV: `soort` `winnende goal` of `gelijkmaker`), `per_kwartier` (`{blok: {voor, tegen}}`, alleen duels met compleet scoreverloop), `invallers` (top 25 scorende invallers: `id`, `naam`, `goals`, `invalbeurten`), `rust` (`bij_rust.voor/gelijk/achter` → W/G/V, `achter_bij_rust_gewonnen[]`, `voor_bij_rust_verloren[]` met `rust`). Een goal-item: `{minuut, wedstrijd, id?, naam}` |
+| `tegenstanders[clubnaam]` | per club een blok `betaald` en/of `amateur`: `wedstrijden`, `W`, `G`, `V`, `W_ns`, `V_ns`, `voor`, `tegen`, `thuis`/`uit` (zelfde velden), `per_type`, `eerste`, `laatste`, `grootste_zege`?, `grootste_nederlaag`?, `meeste_publiek`? (met `a`), `topscorers` (VVV-spelers, top 5 uit de opstellingen); plus `land` als bekend |
 
 Een wedstrijdverwijzing (`debuut`, `eerste`, enz.) is `{w: wedstrijd-ID, d: datum, naam, uitslag, c, strafschoppen?}`; `strafschoppen` staat er alleen bij een serie, in dezelfde volgorde als `uitslag` (thuis-uit).
 

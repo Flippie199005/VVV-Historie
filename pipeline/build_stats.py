@@ -233,6 +233,112 @@ def main():
         ev(m['d'], soort, f"{t}: {wedstrijd_naam(m)} {stand(m)}", wids[i])
     tl.sort(key=lambda x: x['d'].ljust(10, '0'))
 
+    # ---------- doelpunten: minuten, invallers, ruststand ----------
+    def mnum(x):
+        """'45+2' -> (45, 2); None als onbekend."""
+        try:
+            b, _, e = str(x).partition('+'); return (int(b), int(e or 0))
+        except ValueError:
+            return None
+    def ht_vvv(m):
+        """ruststand vanuit VVV als (voor, tegen), of None."""
+        if not m.get('ht'): return None
+        h, a = map(int, m['ht'].split('-')); return (h, a) if m['h'] else (a, h)
+    goals_vvv = []   # (minuut-tuple, wedstrijd-index, ev)
+    for i, m in offB:
+        for e in m.get('ev') or []:
+            if e.get('v') == 1 and mnum(e.get('m')): goals_vvv.append((mnum(e['m']), i, e))
+    def goal_ref(t):
+        (mi, pl), i, e = t
+        r = {'minuut': e['m'], 'wedstrijd': ref(M[i], wids[i])}
+        if 'i' in e: r['id'] = P[e['i']]['id']; r['naam'] = P[e['i']]['n']
+        elif e.get('p'): r['naam'] = e['p']
+        if e.get('f') == 'ed': r['eigen_doelpunt_tegenstander'] = True
+        return r
+    snelste = [goal_ref(g) for g in sorted(goals_vvv, key=lambda g: (g[0], M[g[1]]['d']))[:15]]
+    blessuretijd = [goal_ref(g) for g in sorted(goals_vvv, key=lambda g: M[g[1]]['d']) if g[0][0] == 90 and g[0][1] > 0]   # 90+x
+    # late beslissers: doelpunt vanaf de 85e minuut (geen verlenging) dat de laatste goal was en de uitslag veranderde
+    late = []
+    for i, m in offB:
+        ev = [e for e in (m.get('ev') or []) if mnum(e.get('m'))]
+        if not ev or len(ev) != m['gf'] + m['ga']: continue
+        ev = sorted(ev, key=lambda e: mnum(e['m']))
+        e = ev[-1]; mi = mnum(e['m'])
+        if e.get('v') != 1 or not (85 <= mi[0] <= 90): continue
+        if m['gf'] == m['ga'] + 1: soort = 'winnende goal'
+        elif m['gf'] == m['ga']: soort = 'gelijkmaker'
+        else: continue
+        late.append(goal_ref((mi, i, e)) | {'soort': soort})
+    # per kwartier (alleen duels met compleet scoreverloop)
+    blokken = ['1-15', '16-30', '31-45+', '46-60', '61-75', '76-90+', 'verlenging']
+    def blok_van(mi):
+        b = mi[0]
+        if b > 90: return 'verlenging'
+        if b <= 45: return blokken[min(2, (b - 1) // 15)] if b > 0 else blokken[0]
+        return blokken[3 + min(2, (b - 46) // 15)]
+    kw = {b: {'voor': 0, 'tegen': 0} for b in blokken}
+    for i, m in offB:
+        ev = m.get('ev') or []
+        if len(ev) != m['gf'] + m['ga'] or not all(mnum(e.get('m')) for e in ev): continue
+        for e in ev: kw[blok_van(mnum(e['m']))]['voor' if e.get('v') == 1 else 'tegen'] += 1
+    # invallers die scoorden (uit de opstelling: doelpunten van spelers die niet in de basis begonnen)
+    inv = collections.defaultdict(lambda: {'goals': 0, 'invalbeurten': 0})
+    for i, m in offB:
+        for l in m.get('lu', []):
+            if (l[1] if len(l) > 1 else 0) == 0:
+                inv[l[0]]['invalbeurten'] += 1; inv[l[0]]['goals'] += l[2] if len(l) > 2 else 0
+    invallers = sorted(({'id': P[k]['id'], 'naam': P[k]['n'], **v} for k, v in inv.items() if v['goals']),
+                       key=lambda x: (-x['goals'], x['invalbeurten'], x['naam']))[:25]
+    # ruststand en eindstand
+    rust = {'met_ruststand': 0, 'achter_bij_rust_gewonnen': [], 'voor_bij_rust_verloren': [],
+            'achter_bij_rust_gelijk': 0, 'voor_bij_rust_gelijk': 0,
+            'bij_rust': {'voor': {'W': 0, 'G': 0, 'V': 0}, 'gelijk': {'W': 0, 'G': 0, 'V': 0}, 'achter': {'W': 0, 'G': 0, 'V': 0}}}
+    for i, m in offB:
+        hv = ht_vvv(m)
+        if not hv: continue
+        rust['met_ruststand'] += 1
+        st = 'voor' if hv[0] > hv[1] else ('achter' if hv[0] < hv[1] else 'gelijk')
+        u = uitslag(m); rust['bij_rust'][st][u] += 1
+        r = ref(M[i], wids[i]) | {'rust': m['ht']}
+        if st == 'achter' and u == 'W': rust['achter_bij_rust_gewonnen'].append(r)
+        if st == 'voor' and u == 'V': rust['voor_bij_rust_verloren'].append(r)
+        if st == 'achter' and u == 'G': rust['achter_bij_rust_gelijk'] += 1
+        if st == 'voor' and u == 'G': rust['voor_bij_rust_gelijk'] += 1
+    doelpunten = {'uitleg': 'Officiële duels, betaald voetbal. Minuten alleen waar het scoreverloop bekend is; '
+                            'per_kwartier alleen duels met compleet scoreverloop. invallers komt uit de opstellingen.',
+                  'met_minuut': len(goals_vvv), 'snelste': snelste, 'blessuretijd': blessuretijd,
+                  'late_beslissers': late, 'per_kwartier': kw, 'invallers': invallers, 'rust': rust}
+
+    # ---------- tegenstanders ----------
+    def tegen_blok(lijst):
+        r = leeg_resultaat(); thuis, uit = leeg_resultaat(), leeg_resultaat()
+        per_type = collections.defaultdict(int); scorers = collections.Counter(); publiek = None
+        for i, m in lijst:
+            tel(r, m); tel(thuis if m['h'] else uit, m); per_type[m['c']] += 1
+            for l in m.get('lu', []):
+                if len(l) > 2 and l[2]: scorers[l[0]] += l[2]
+            if m.get('a') and (publiek is None or m['a'] > M[publiek]['a']): publiek = i
+        zege = max(lijst, key=lambda x: (x[1]['gf'] - x[1]['ga'], x[1]['gf']))
+        nederlaag = max(lijst, key=lambda x: (x[1]['ga'] - x[1]['gf'], x[1]['ga']))
+        b = {**r, 'thuis': thuis, 'uit': uit, 'per_type': dict(sorted(per_type.items())),
+             'eerste': ref(M[lijst[0][0]], wids[lijst[0][0]]), 'laatste': ref(M[lijst[-1][0]], wids[lijst[-1][0]]),
+             'topscorers': [{'id': P[k]['id'], 'naam': P[k]['n'], 'goals': v} for k, v in
+                            sorted(scorers.items(), key=lambda x: (-x[1], P[x[0]]['n']))[:5]]}
+        if zege[1]['gf'] > zege[1]['ga']: b['grootste_zege'] = ref(M[zege[0]], wids[zege[0]])
+        if nederlaag[1]['ga'] > nederlaag[1]['gf']: b['grootste_nederlaag'] = ref(M[nederlaag[0]], wids[nederlaag[0]])
+        if publiek is not None: b['meeste_publiek'] = ref(M[publiek], wids[publiek]) | {'a': M[publiek]['a']}
+        return b
+    per_club = collections.defaultdict(lambda: {'B': [], 'A': []})
+    for i, m in off: per_club[m['o']][tijdperk(m)].append((i, m))
+    tegenstanders = {}
+    for club, tp in sorted(per_club.items()):
+        rec = {}
+        if tp['B']: rec['betaald'] = tegen_blok(tp['B'])
+        if tp['A']: rec['amateur'] = tegen_blok(tp['A'])
+        land = d.get('clubs', {}).get(club)
+        if land: rec['land'] = land[0]
+        tegenstanders[club] = rec
+
     out = {'fmt': 2, 'generated': d['generated'],
            'uitleg': 'Officiële duels = competitie, KNVB-beker, play-offs/nacompetitie en Europees. '
                      'zeker=false: rond deze datum ontbreekt van een officieel duel de opstelling.',
@@ -240,7 +346,8 @@ def main():
            'dekking': {'officieel': len(off), 'officieel_betaald': len(offB), 'officieel_amateur': len(off) - len(offB), 'zonder_opstelling': len(zonder_lu), 'zonder_opstelling_amateur': len(zonder_lu_A),
                        'zonder_trainer': zonder_trainer, 'zonder_scheidsrechter': zonder_sr},
            'spelers': dict(sorted(spelers.items())), 'trainers': trainers,
-           'scheidsrechters': scheidsrechters, 'tijdlijn': tl}
+           'scheidsrechters': scheidsrechters, 'tijdlijn': tl,
+           'doelpunten': doelpunten, 'tegenstanders': tegenstanders}
     json.dump(out, open(os.path.join(SITE, 'stats.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f"stats: {len(spelers)} spelers, {len(trainers)} trainers, {len(scheidsrechters)} scheidsrechters, "
           f"{len(tl)} tijdlijnmomenten; officieel {len(off)}, zonder opstelling {len(zonder_lu)}")

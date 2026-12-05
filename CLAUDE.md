@@ -9,6 +9,7 @@ ChatGPT/Codex; dat pas je niet aan, behalve als Dave daar uitdrukkelijk om vraag
 - `site/data.json`, `site/version.json`, `site/stats.json` – altijd gegenereerd (`build_data.py`,
   `build_stats.py`), nooit met de hand
 - `docs/ONDERZOEK.md` – onderzoeksagenda; status bijhouden
+- `docs/CONTROLE.md` – gegenereerde controlelijst (`pipeline/build_controle.py`); punten daaruit oplossen in de brondata
 - beeldendatabank: `pipeline/beelden/catalogus.json` → `site/beelden.json` en `site/media.json`
   (zie `docs/BEELDEN.md`), bestanden in `site/foto/` en `site/logos/` (zie `docs/MEDIA.md`)
 - `pipeline/personen_ids.tsv` – vaste persoons-ID's: alleen aanvullen, nooit wijzigen

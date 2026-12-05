@@ -1,0 +1,107 @@
+"""Controlelijst van de data -> docs/CONTROLE.md (gegenereerd, niet met de hand bewerken).
+
+Zoekt tegenstrijdigheden en gaten die met onderzoek opgelost moeten worden. Draait na build_data.py
+(leest site/data.json en pipeline/controle_bronnen.json). Een punt verdwijnt vanzelf als de data klopt.
+"""
+import json, os, re, collections, unicodedata
+
+HIER = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HIER)
+d = json.load(open(os.path.join(ROOT, 'site', 'data.json'), encoding='utf-8'))
+P, M = d['players'], d['matches']
+bron = json.load(open(os.path.join(HIER, 'controle_bronnen.json'), encoding='utf-8'))
+OFF = 'CBPE'
+
+
+def naam(m):
+    vvv = 'VVV'
+    return f"{vvv} - {m['o']}" if m['h'] else f"{m['o']} - {vvv}"
+
+
+def uitslag(m):
+    return f"{m['gf']}-{m['ga']}" if m['h'] else f"{m['ga']}-{m['gf']}"
+
+
+def mn(x):
+    try: return int(str(x).split('+')[0])
+    except (ValueError, TypeError): return None
+
+
+secties = []   # (titel, uitleg, regels)
+
+# 1. geboortedata
+r = [f"- {n}: {a} of {b}" for n, a, b in sorted(bron['geboorte'])]
+secties.append(('Geboortedatum verschilt per bron', 'Eerste datum staat nu in de data; de tweede komt uit een andere bron.', r))
+
+# 2. overlijdensdata
+r = [f"- {n}: {', '.join(ds)}" for n, ds in sorted(bron['overlijden'])]
+secties.append(('Overlijdensdatum verschilt per bron', 'Op de site staat bij deze spelers "Bronnen verschillen".', r))
+
+# 3. mogelijk dubbele spelers (zelfde geboortedatum en achternaam)
+def kaal(s): return re.sub(r'[^a-z]', '', unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode())
+groep = collections.defaultdict(list)
+for p in P:
+    if p.get('b'): groep[(p['b'], kaal(p['n'].split()[-1]))].append(p)
+r = [f"- {' / '.join(p['n'] + ' (' + p['id'] + ')' for p in ps)}, geboren {b}" for (b, _), ps in sorted(groep.items()) if len(ps) > 1]
+secties.append(('Mogelijk dubbele spelers', 'Zelfde geboortedatum en achternaam, maar twee personen in de data.', r))
+
+# 4-7 per wedstrijd
+rust, verloop, opst, basis = [], [], [], []
+for m in M:
+    if m['c'] not in OFF: continue
+    ev = m.get('ev') or []
+    tag = f"{m['d']} {naam(m)} {uitslag(m)}"
+    # scoreverloop compleet en consistent?
+    if ev and len(ev) != m['gf'] + m['ga']:
+        verloop.append(f"- {tag}: {len(ev)} doelpunten in het scoreverloop, uitslag telt {m['gf'] + m['ga']}")
+    elif ev and ev[-1].get('s') and list(sorted(ev, key=lambda e: (mn(e.get('m')) or 0))[-1]['s']) != ([m['gf'], m['ga']] if m['h'] else [m['ga'], m['gf']]):
+        verloop.append(f"- {tag}: laatste stand in het scoreverloop is niet de eindstand")
+    # bekende ruststand tegen scoreverloop
+    if m.get('ht') and m.get('src', {}).get('ht') != 'berekend' and ev and len(ev) == m['gf'] + m['ga'] and all(mn(e.get('m')) for e in ev):
+        eh = [e for e in ev if mn(e['m']) <= 45]
+        h = sum(1 for e in eh if (e.get('v') == 1) == bool(m['h']))
+        if f"{h}-{len(eh) - h}" != m['ht']:
+            rust.append(f"- {tag}: ruststand {m['ht']}, volgens het scoreverloop {h}-{len(eh) - h}")
+    # doelpunten in de opstelling tegen de uitslag (eigen doelpunten van de tegenstander tellen niet bij een speler)
+    lu = m.get('lu') or []
+    if lu:
+        g = sum(l[2] for l in lu if len(l) > 2)
+        ed = sum(1 for e in ev if e.get('v') == 1 and e.get('f') == 'ed')
+        if ev and len(ev) == m['gf'] + m['ga'] and g != m['gf'] - ed:
+            opst.append(f"- {tag}: spelers samen {g} doelpunten, VVV scoorde {m['gf']}" + (f" (waarvan {ed} eigen doelpunt tegenstander)" if ed else ''))
+        nb = sum(1 for l in lu if len(l) > 1 and l[1] == 1)
+        if nb != 11 and m.get('tp') != 'A':
+            basis.append(f"- {tag}: {nb} basisspelers")
+secties.append(('Ruststand klopt niet met het scoreverloop', 'De ruststand komt uit een bron; het scoreverloop zegt iets anders.', rust))
+secties.append(('Scoreverloop onvolledig of tegenstrijdig', 'Officiële duels. Bij deze duels kan geen ruststand berekend worden.', verloop))
+secties.append(('Doelpunten in de opstelling kloppen niet met de uitslag', 'Officiële duels met compleet scoreverloop.', opst))
+secties.append(('Geen 11 basisspelers', 'Officiële duels in het betaald voetbal.', basis))
+
+# 8. gaten
+offB = [m for m in M if m['c'] in OFF and m.get('tp') != 'A']
+zonder = lambda f: [m for m in offB if not f(m)]
+r = [f"- {m['d']} {naam(m)} {uitslag(m)}" for m in zonder(lambda m: m.get('lu'))]
+secties.append(('Officiële duels zonder opstelling', '', r))
+r = [f"- {p['n']}" for p in sorted(P, key=lambda p: p['n']) if not p.get('pos')
+     and any(l[0] == i for i, p2 in [(P.index(p), p)] for m in offB for l in m.get('lu', []))]
+secties.append(('Spelers zonder positie', 'Spelers met minstens één officieel duel in het betaald voetbal. Aanvullen in pipeline/pos_fix.txt.', r))
+
+tellers = {
+    'officiële duels (betaald voetbal)': len(offB),
+    'zonder toeschouwers': len(zonder(lambda m: m.get('a'))),
+    'zonder scheidsrechter': len(zonder(lambda m: m.get('rf'))),
+    'zonder compleet scoreverloop': len(zonder(lambda m: (m['gf'] + m['ga'] == 0) or (m.get('ev') and len(m['ev']) == m['gf'] + m['ga']))),
+    'zonder ruststand': len(zonder(lambda m: m.get('ht'))),
+    'zonder kaarten-gegevens': len(zonder(lambda m: m.get('cd'))),
+}
+
+uit = ['# Controlelijst data', '',
+       '_Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Een punt verdwijnt vanzelf zodra de data klopt._', '',
+       '## Dekking', '', '| | aantal |', '|---|---|'] + [f'| {k} | {v} |' for k, v in tellers.items()] + ['']
+uit += ['## Overzicht', '', '| controle | aantal |', '|---|---|'] + [f'| {t} | {len(r)} |' for t, _, r in secties] + ['']
+for t, u, r in secties:
+    uit += [f'## {t} ({len(r)})', '']
+    if u: uit += [u, '']
+    uit += (r or ['Niets gevonden.']) + ['']
+open(os.path.join(ROOT, 'docs', 'CONTROLE.md'), 'w', encoding='utf-8').write('\n'.join(uit))
+print('controle:', ', '.join(f'{t.lower()}: {len(r)}' for t, _, r in secties))
