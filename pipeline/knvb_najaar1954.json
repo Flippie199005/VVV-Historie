@@ -343,9 +343,20 @@
     "o": "SC Enschede",
     "gf": 2,
     "ga": 0,
-    "goals": [],
-    "een_bron": true,
-    "note": "Alleen bekend uit Wikipedia; doelpuntenmakers (volgens de topscorerslijst Schatorjé en Van Rooij) niet per wedstrijd bekend."
+    "goals": [
+     [
+      "30",
+      1,
+      "Jan Schatorjé"
+     ],
+     [
+      "60",
+      1,
+      "Janus van Rooij"
+     ]
+    ],
+    "note": "SC Enschede–VVV 0-2. VVV speelde voor rust snel en schoot goed; linksbuiten Schatorjé maakte 0-1 voor rust. Kort na de hervatting viel bij Enschede Moddejonge jr. uit (geblesseerd), wat de toch al zwakke voorhoede nog verzwakte; Van Rooij maakte duikend met een kopbal 0-2. Minuten niet genoemd, geschat uit de volgorde van het verslag.",
+    "ht": "0-1"
    },
    {
     "d": "1954-08-22",
@@ -438,7 +449,8 @@
   "bronnen": [
    "nl.wikipedia.org – VVV in het seizoen 1954/55",
    "krantenknipsel 'V.V.V. in finale om zilveren bal' (aug 1954, aangeleverd door Dave)",
-   "krantenknipsel 'V.V.V. veroverde Zilveren Bal' (aug 1954, aangeleverd door Dave)"
+   "krantenknipsel 'V.V.V. veroverde Zilveren Bal' (aug 1954, aangeleverd door Dave)",
+   "krantenknipsel 'Enschede–VVV 0–2' (Zilveren Bal, aug 1954, aangeleverd door Dave)"
   ],
   "soort": "toernooi"
  },
