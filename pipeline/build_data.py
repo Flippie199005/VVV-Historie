@@ -402,6 +402,15 @@ if os.path.exists('sportclub_venlo54.json'):
         if _w.get('extra_bron'): _rec['bronnen'] = _rec['bronnen'] + [_w['extra_bron']]
         M.append(_rec)
     print("Sportclub Venlo '54:", len(_SV['wedstrijden']), 'wedstrijden')
+# ---------- VVV in de KNVB-competitie najaar 1954 (afgebroken; pipeline/knvb_najaar1954.json) ----------
+if os.path.exists('knvb_najaar1954.json'):
+    _KN = json.load(open('knvb_najaar1954.json', encoding='utf-8'))
+    for _w in _KN['wedstrijden']:
+        M.append({'d': _w['d'], 's': '1954-1955', 'c': 'C', 'h': _w['h'], 'o': _w['o'],
+                  'n': f"VVV - {_w['o']}" if _w['h'] else f"{_w['o']} - VVV", 'gf': _w['gf'], 'ga': _w['ga'],
+                  'a': None, 'tr': '', 'src': {'m': 'knvb_najaar1954'}, 'note': '', 'lu': [], 'ev': None,
+                  'rd': _w['rd'], 'competitie': _KN['competitie'], 'bronnen': _KN['bronnen']})
+    print('KNVB najaar 1954:', len(_KN['wedstrijden']), 'wedstrijden')
 M.sort(key=lambda m: (m['d'], m['n']))
 for i, m in enumerate(M): m['id'] = i
 
@@ -1003,21 +1012,39 @@ if os.path.exists('sportclub_venlo54.json'):
     _SV = json.load(open('sportclub_venlo54.json', encoding='utf-8'))
     _sz0 = '1954-1955'
     _ms_sv = [m for m in _d['matches'] if m.get('ploeg') == _SV['ploeg']]
-    _ms_vvv = [m for m in _d['matches'] if not m.get('ploeg') and _sz(m) == _sz0]
+    _KN = json.load(open('knvb_najaar1954.json', encoding='utf-8')) if os.path.exists('knvb_najaar1954.json') else None
+    _kn_d = {w['d'] for w in _KN['wedstrijden']} if _KN else set()
+    _ms_kn = [m for m in _d['matches'] if not m.get('ploeg') and m['d'] in _kn_d and m.get('competitie', '').startswith('Eerste Klasse C')]
+    _ms_vvv = [m for m in _d['matches'] if not m.get('ploeg') and _sz(m) == _sz0 and m not in _ms_kn and m['d'] >= '1954-11-26']
     _rows = []
     for _r in _SV['stand']['rijen']:
         _pt = 2 * _r[3] + _r[4]
         _rows.append([str(_r[0]), clubnaam(_r[1], _sz0), _r[2], _r[3], _r[4], _r[5], _r[6], _r[7], f'{_pt}:{2 * _r[2] - _pt}', 1 if _r[1] == _SV['ploeg'] else 0])
     _off_vvv = [m['d'] for m in _ms_vvv if m['c'] in 'CBPE']
+    def _rijen(rijen, eigen):
+        out = []
+        for _r in rijen:
+            _pt = 2 * _r[3] + _r[4]
+            out.append([str(_r[0]), clubnaam(_r[1], _sz0), _r[2], _r[3], _r[4], _r[5], _r[6], _r[7], f'{_pt}:{2 * _r[2] - _pt}', 1 if _r[1] == eigen else 0])
+        return out
     _d['seizoen_delen'][_sz0] = [
-        {'deel': 'NBVB', 'ploeg': _SV['ploeg'], 'bond': 'NBVB', 'competitie': _SV['stand']['competitie'],
+        {'deel': 'NBVB', 'fase': 'najaar 1954 (afgebroken)', 'ploeg': _SV['ploeg'], 'bond': 'NBVB', 'competitie': _SV['stand']['competitie'],
          'van': min(m['d'] for m in _ms_sv), 'tot': max(m['d'] for m in _ms_sv), 'trainer': _SV['trainer'],
          'stand': {'src': ', '.join(_SV['stand']['bronnen']), 'notitie': _SV['stand']['notitie'], 'rows': _rows},
          'wedstrijden': [m['d'] for m in _ms_sv], 'selectie': _selectie(_ms_sv)},
-        {'deel': 'KNVB', 'ploeg': 'VVV', 'bond': 'KNVB', 'competitie': _d['levels'].get(_sz0, ''),
+        {'deel': 'KNVB-najaar', 'fase': 'najaar 1954 (afgebroken)', 'ploeg': 'VVV', 'bond': 'KNVB', 'competitie': _KN['competitie'],
+         'van': min(m['d'] for m in _ms_kn), 'tot': max(m['d'] for m in _ms_kn),
+         'stand': {'src': ', '.join(_KN['stand']['bronnen']), 'rows': _rijen(_KN['stand']['rijen'], 'VVV')},
+         'notitie': 'Geen opstellingen per wedstrijd bekend; doelpuntenmakers alleen als totaal.',
+         'doelpuntenmakers': {k: v for k, v in _KN['doelpuntenmakers'].items() if not k.startswith('_')},
+         'wedstrijden': [m['d'] for m in _ms_kn], 'selectie_bron': _KN['selectie']['_uitleg'],
+         'selectie': [dict({'naam': _n, 'officieel': _o, 'goals': _g}, **({'i': _pi, 'id': _d['players'][_pi]['id'], 'pos': _d['players'][_pi].get('pos', '')} if _pi is not None else {}))
+                      for _n, _o, _g in _KN['selectie']['spelers'] for _pi in [next((j for j, q in enumerate(_d['players']) if q['n'] == _n or q['n'] == _n.replace(' sr.', '')), None)]]} if _KN else None,
+        {'deel': 'KNVB', 'fase': 'na de fusie', 'ploeg': 'VVV', 'bond': 'KNVB', 'competitie': _d['levels'].get(_sz0, ''),
          'van': min(_off_vvv), 'tot': max(_off_vvv), 'stand': 'tables',
-         'notitie': "Na de fusie van NBVB en KNVB (25-11-1954) en van Sportclub Venlo '54 met VVV (26-11-1954). De KNVB-duels van VVV uit september-november 1954 ontbreken nog.",
+         'notitie': "Na de fusie van NBVB en KNVB (25-11-1954) en van Sportclub Venlo '54 met VVV (26-11-1954): nieuwe competitie vanaf 28-11-1954.",
          'wedstrijden': [m['d'] for m in _ms_vvv], 'selectie': _selectie(_ms_vvv)}]
+    _d['seizoen_delen'][_sz0] = [x for x in _d['seizoen_delen'][_sz0] if x]
     print('seizoensdelen:', {k: [x['deel'] + ':' + str(len(x['selectie'])) for x in v] for k, v in _d['seizoen_delen'].items()})
 _s = json.dumps(_d, ensure_ascii=False, separators=(',', ':'))
 open('site/data.json', 'w', encoding='utf-8').write(_s)

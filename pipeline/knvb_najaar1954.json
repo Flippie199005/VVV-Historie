@@ -1,0 +1,332 @@
+{
+ "_uitleg": "VVV in de KNVB-competitie Eerste Klasse C, najaar 1954. De competitie begon 4-9-1954 en werd in november 1954 afgebroken toen NBVB en KNVB fuseerden (RSSSF). Uitslagen: nl.wikipedia (VVV in het seizoen 1954/55); controle: RSSSF-eindstand (VVV 9-2-0-7, 13-24) en Transfermarkt (9 duels). Geen opstellingen per wedstrijd bekend; trainer onbekend.",
+ "competitie": "Eerste Klasse C (KNVB, afgebroken in november 1954)",
+ "bronnen": [
+  "nl.wikipedia.org – VVV in het seizoen 1954/55",
+  "rsssf.org – B.V.V. 1954/55 (afgebroken stand Eerste Klasse C)",
+  "Transfermarkt (9 duels najaar 1954)"
+ ],
+ "wedstrijden": [
+  {
+   "d": "1954-09-05",
+   "rd": "Speelronde 1",
+   "h": 0,
+   "o": "RBC Roosendaal",
+   "gf": 1,
+   "ga": 2
+  },
+  {
+   "d": "1954-09-12",
+   "rd": "Speelronde 2",
+   "h": 0,
+   "o": "Limburgia",
+   "gf": 1,
+   "ga": 3
+  },
+  {
+   "d": "1954-09-19",
+   "rd": "Speelronde 3",
+   "h": 1,
+   "o": "EBOH",
+   "gf": 2,
+   "ga": 5
+  },
+  {
+   "d": "1954-09-26",
+   "rd": "Speelronde 4",
+   "h": 0,
+   "o": "BVV",
+   "gf": 2,
+   "ga": 4
+  },
+  {
+   "d": "1954-10-03",
+   "rd": "Speelronde 5",
+   "h": 1,
+   "o": "Xerxes",
+   "gf": 1,
+   "ga": 0
+  },
+  {
+   "d": "1954-10-10",
+   "rd": "Speelronde 6",
+   "h": 0,
+   "o": "PSV",
+   "gf": 1,
+   "ga": 2
+  },
+  {
+   "d": "1954-10-31",
+   "rd": "Speelronde 7",
+   "h": 1,
+   "o": "NAC Breda",
+   "gf": 0,
+   "ga": 3
+  },
+  {
+   "d": "1954-11-07",
+   "rd": "Speelronde 8",
+   "h": 1,
+   "o": "Sittardia",
+   "gf": 3,
+   "ga": 2
+  },
+  {
+   "d": "1954-11-14",
+   "rd": "Speelronde 9",
+   "h": 1,
+   "o": "Excelsior",
+   "gf": 2,
+   "ga": 3
+  }
+ ],
+ "doelpuntenmakers": {
+  "_uitleg": "Totaal over de 9 duels volgens nl.wikipedia (per wedstrijd onbekend)",
+  "Coy Koopal": 5,
+  "Jacques Gubbels": 2,
+  "Boy Nijholt": 1,
+  "Hay Brinkman": 1,
+  "Jan Schatorjé": 1,
+  "Hay Nijholt": 1,
+  "Jan Klaassens": 1,
+  "Gijs Nass": 1
+ },
+ "stand": {
+  "competitie": "Eerste Klasse C (KNVB, afgebroken in november 1954)",
+  "bronnen": [
+   "rsssf.org – B.V.V. 1954/55"
+  ],
+  "rijen": [
+   [
+    1,
+    "PSV",
+    9,
+    8,
+    0,
+    1,
+    28,
+    15
+   ],
+   [
+    2,
+    "NAC Breda",
+    9,
+    7,
+    0,
+    2,
+    21,
+    7
+   ],
+   [
+    3,
+    "BVV",
+    9,
+    6,
+    1,
+    2,
+    22,
+    16
+   ],
+   [
+    4,
+    "Willem II",
+    9,
+    5,
+    1,
+    3,
+    18,
+    12
+   ],
+   [
+    5,
+    "RBC Roosendaal",
+    10,
+    5,
+    1,
+    4,
+    21,
+    18
+   ],
+   [
+    6,
+    "Limburgia",
+    10,
+    4,
+    2,
+    4,
+    15,
+    11
+   ],
+   [
+    7,
+    "EBOH",
+    9,
+    4,
+    1,
+    4,
+    22,
+    22
+   ],
+   [
+    8,
+    "Xerxes",
+    9,
+    4,
+    0,
+    5,
+    11,
+    11
+   ],
+   [
+    9,
+    "Sittardia",
+    9,
+    2,
+    3,
+    4,
+    19,
+    23
+   ],
+   [
+    10,
+    "Hermes DVS",
+    9,
+    3,
+    1,
+    5,
+    12,
+    18
+   ],
+   [
+    11,
+    "Excelsior",
+    8,
+    3,
+    0,
+    5,
+    13,
+    21
+   ],
+   [
+    12,
+    "VVV",
+    9,
+    2,
+    0,
+    7,
+    13,
+    24
+   ],
+   [
+    13,
+    "FC Kerkrade",
+    9,
+    1,
+    0,
+    8,
+    13,
+    30
+   ]
+  ]
+ },
+ "selectie": {
+  "_uitleg": "Duels en doelpunten per speler in de 9 KNVB-duels volgens nl.wikipedia (statistiekentabel); let op: samen 103 duels terwijl 9x11 = 99 – de tabel is niet helemaal betrouwbaar.",
+  "spelers": [
+   [
+    "Sef Tilmans",
+    9,
+    0
+   ],
+   [
+    "Jeu Lommen",
+    8,
+    0
+   ],
+   [
+    "Harrie Steegh",
+    9,
+    0
+   ],
+   [
+    "Piet Gubbels",
+    1,
+    0
+   ],
+   [
+    "Willy Heger sr.",
+    9,
+    0
+   ],
+   [
+    "Jan Klaassens",
+    8,
+    1
+   ],
+   [
+    "Gijs Nass",
+    9,
+    1
+   ],
+   [
+    "Hay Brinkman",
+    5,
+    1
+   ],
+   [
+    "Jacques Gubbels",
+    9,
+    2
+   ],
+   [
+    "Wiel Heger",
+    4,
+    0
+   ],
+   [
+    "Arend Koolen",
+    1,
+    0
+   ],
+   [
+    "Coy Koopal",
+    7,
+    5
+   ],
+   [
+    "Henk de Meulemeester",
+    2,
+    0
+   ],
+   [
+    "Boy Nijholt",
+    1,
+    1
+   ],
+   [
+    "Hay Nijholt",
+    5,
+    1
+   ],
+   [
+    "Janus van Rooij",
+    6,
+    0
+   ],
+   [
+    "Jan Schatorjé",
+    7,
+    1
+   ],
+   [
+    "Heini Schreurs",
+    1,
+    0
+   ],
+   [
+    "Nol Verbruggen",
+    2,
+    0
+   ]
+  ]
+ }
+}

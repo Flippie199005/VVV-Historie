@@ -29,7 +29,7 @@ tweede bron ze noemt. Haal dan `status` weg en draai `build_beelden.py`.
   - oefenduels (`V`) worden getoond maar tellen niet mee voor jubilea/mijlpalen/records;
   - KNVB-beker telt mee; Intertoto 1961 en 1978 telt als officieel Europees;
   - PSV 2 = Jong PSV;
-  - de duels van Sportclub Venlo '54 (NBVB, aug–nov 1954, fuseerde 26-11-1954 met VVV) horen bij de VVV-historie en tellen als betaald voetbal (veld `ploeg`); brondata `pipeline/sportclub_venlo54.json`;
+  - de duels van Sportclub Venlo '54 (NBVB, aug–nov 1954, fuseerde 26-11-1954 met VVV) horen bij de VVV-historie en tellen als betaald voetbal (veld `ploeg`); brondata `pipeline/sportclub_venlo54.json`; de afgebroken KNVB-competitie van VVV in najaar 1954 telt ook mee (`pipeline/knvb_najaar1954.json`); seizoen 1954-55 heeft drie delen (`seizoen_delen`);
   - wie in een seizoen voor VVV speelde, hoort bij de selectie van dat seizoen;
   - persoonlijke jubilea alleen voor mensen die nu bij de club zijn (huidige selectie en staf);
   - amateurtijd (vóór 1954, veld `tp: "A"`) telt apart: bij spelers een eigen blok plus een

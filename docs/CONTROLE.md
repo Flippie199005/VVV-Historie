@@ -6,12 +6,12 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 
 | | aantal |
 |---|---|
-| officiële duels (betaald voetbal) | 2814 |
-| zonder toeschouwers | 120 |
-| zonder scheidsrechter | 248 |
-| zonder compleet scoreverloop | 188 |
-| zonder ruststand | 306 |
-| zonder kaarten-gegevens | 2164 |
+| officiële duels (betaald voetbal) | 2823 |
+| zonder toeschouwers | 129 |
+| zonder scheidsrechter | 257 |
+| zonder compleet scoreverloop | 197 |
+| zonder ruststand | 315 |
+| zonder kaarten-gegevens | 2173 |
 
 ## Overzicht
 
@@ -24,7 +24,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Scoreverloop onvolledig of tegenstrijdig | 1 |
 | Doelpunten in de opstelling kloppen niet met de uitslag | 4 |
 | Geen 11 basisspelers | 0 |
-| Officiële duels zonder opstelling | 8 |
+| Officiële duels zonder opstelling | 17 |
 | Spelers zonder positie | 70 |
 
 ## Geboortedatum verschilt per bron (3)
@@ -79,8 +79,17 @@ Officiële duels in het betaald voetbal.
 
 Niets gevonden.
 
-## Officiële duels zonder opstelling (8)
+## Officiële duels zonder opstelling (17)
 
+- 1954-09-05 RBC Roosendaal - VVV 2-1
+- 1954-09-12 Limburgia - VVV 3-1
+- 1954-09-19 VVV - EBOH 2-5
+- 1954-09-26 BVV - VVV 4-2
+- 1954-10-03 VVV - Xerxes 1-0
+- 1954-10-10 PSV - VVV 2-1
+- 1954-10-31 VVV - NAC Breda 0-3
+- 1954-11-07 VVV - Sittardia 3-2
+- 1954-11-14 VVV - Excelsior 2-3
 - 1968-06-23 Racing Club Heemstede - VVV 3-3
 - 1968-06-26 VVV - Racing Club Heemstede 3-4
 - 1978-05-06 VVV - Ferencváros 4-3
