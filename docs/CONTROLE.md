@@ -6,12 +6,12 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 
 | | aantal |
 |---|---|
-| officiële duels (betaald voetbal) | 2803 |
+| officiële duels (betaald voetbal) | 2814 |
 | zonder toeschouwers | 120 |
-| zonder scheidsrechter | 245 |
+| zonder scheidsrechter | 248 |
 | zonder compleet scoreverloop | 188 |
 | zonder ruststand | 306 |
-| zonder kaarten-gegevens | 2153 |
+| zonder kaarten-gegevens | 2164 |
 
 ## Overzicht
 

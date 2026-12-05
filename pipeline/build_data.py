@@ -370,6 +370,35 @@ for m in M:
     for a_, b_ in REN.items():
         if m['o'] == a_: m['o'] = b_
         m['n'] = re.sub(r'(?<![\w])' + re.escape(a_) + r'(?![\w])', b_, m['n'])
+# ---------- Sportclub Venlo '54 (NBVB, aug-nov 1954; fuseerde op 26-11-1954 met VVV) ----------
+if os.path.exists('sportclub_venlo54.json'):
+    _SV = json.load(open('sportclub_venlo54.json', encoding='utf-8'))
+    for _sp in _SV['spelers']:
+        _i = pid(_sp['n'])
+        if _sp.get('b') and not plist[_i].get('b'): plist[_i]['b'] = _sp['b']
+    for _w in _SV['wedstrijden']:
+        _naam = f"{_SV['ploeg']} - {_w['o']}" if _w['h'] else f"{_w['o']} - {_SV['ploeg']}"
+        _ev, _st = [], [0, 0]
+        for _g in sorted(_w['goals'], key=lambda g: int(g[0])):
+            _vvv = _g[1] == 1
+            _st[0 if _vvv == bool(_w['h']) else 1] += 1
+            _e = {'m': _g[0], 's': list(_st), 'v': 1 if _vvv else 0, 'f': _g[3] if len(_g) > 3 else ''}
+            if _vvv and _e['f'] != 'ed': _e['i'] = pid(_g[2])
+            else: _e['p'] = _g[2]
+            _ev.append(_e)
+        _eind = [_w['gf'], _w['ga']] if _w['h'] else [_w['ga'], _w['gf']]
+        assert _st == _eind, (_w['d'], _st, _eind)
+        _lu = [[pid(l[0])] + list(l[1:]) for l in _w['lu']]
+        assert sum(l[2] for l in _lu if len(l) > 2) == _w['gf'] - sum(1 for g in _w['goals'] if g[1] == 1 and len(g) > 3 and g[3] == 'ed'), _w['d']
+        _rec = {'d': _w['d'], 's': '1954-1955', 'c': _w['c'], 'h': _w['h'], 'o': _w['o'], 'n': _naam, 'gf': _w['gf'], 'ga': _w['ga'],
+                'a': _w.get('a'), 'tr': _SV['trainer'], 'src': {'m': 'sportclub_venlo54', 'lu': 'nl.wikipedia (één bron)'},
+                'note': ' '.join(x for x in (_w.get('note'), (_w.get('datum_notitie') or '').capitalize() + ('.' if _w.get('datum_notitie') else '')) if x),
+                'lu': _lu, 'ev': _ev, 'ploeg': _SV['ploeg'], 'competitie': 'NBVB' if _w['c'] == 'C' else 'Oefenduel (NBVB)',
+                'stadion': _w['stadion'], 'bronnen': _SV['bronnen']}
+        for _k in ('ht', 'rf', 'rd'):
+            if _w.get(_k): _rec[_k] = _w[_k]
+        M.append(_rec)
+    print("Sportclub Venlo '54:", len(_SV['wedstrijden']), 'wedstrijden')
 M.sort(key=lambda m: (m['d'], m['n']))
 for i, m in enumerate(M): m['id'] = i
 

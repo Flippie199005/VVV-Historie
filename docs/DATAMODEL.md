@@ -90,6 +90,9 @@ Algemene afspraken
 | `pv` | zie onder | verloop van de strafschoppenserie, alleen als bekend |
 | `raw` | tekst | doelpuntenmakers zoals letterlijk in de oude bron (als er geen `ev` is) |
 | `note` | tekst | bijzonderheid |
+| `ploeg` | tekst | alleen als niet VVV zelf speelde maar een club die in VVV opging: `"Sportclub Venlo '54"` (NBVB, aug–nov 1954, fuseerde 26-11-1954 met VVV). Telt mee als betaald voetbal; `n` bevat dan de wedstrijdnaam met die clubnaam |
+| `stadion` | tekst | stadion en plaats, bijv. `"Sportpark De Berckt, Baarlo"` (voorlopig alleen bij Sportclub Venlo '54) |
+| `competitie` | tekst | naam van de competitie als die afwijkt van het type, bijv. `"NBVB"` of `"1e Klasse C"` |
 | `src` | object | per veld de bron: `TM` Transfermarkt, `VB` voetbal.com, `TM+VB` beide, `site` clubarchief |
 
 ### Opstelling `lu`
