@@ -3151,9 +3151,155 @@
     {
      "naam": "Voetbalarchieven.nl – KNVB-beker 1937-1938",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1937-1938/"
+    },
+    {
+     "naam": "Venlosche Courant",
+     "datum": "1938-05-09",
+     "rubriek": "K.N.V.B.-bekerwedstrijden – V.V.V. bereikt de volgende beker-ronde",
+     "bestanden": [
+      "MMGAVL01_000015150_mpeg21_p006_image.jpg",
+      "MMGAVL01_000015150_mpeg21_p006.txt"
+     ],
+     "aangeleverd_door": "Dave"
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "rd": "4e ronde",
+   "ht": "1-3",
+   "rf": "Koehoorn (Leeuwarden)",
+   "plaats": "Heerenveen",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "m": "10",
+     "p": "linksbinnen Heerenveen",
+     "notitie": "verre pass achter v.d. Horst om; minuut geschat"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "m": "20",
+     "p": "Jans",
+     "notitie": "kopbal Schreurs naar Holthuysen, voorzet; minuut geschat"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "m": "30",
+     "p": "Jans",
+     "notitie": "\"na een half uur spelen\", roller waar de keeper overheen viel"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      3
+     ],
+     "m": "44",
+     "p": "Jan Heger",
+     "notitie": "\"even voor de rust\", schot van zo'n 30 meter"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      3
+     ],
+     "m": "46",
+     "p": "centervoor Heerenveen",
+     "notitie": "direct na de aftrap, volgens de krant met de hand"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      4
+     ],
+     "m": "48",
+     "p": "Hofstede",
+     "notitie": "kopbal uit voorzet Holthuysen; minuut geschat"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      4
+     ],
+     "m": "60",
+     "p": "A. Lemstra",
+     "notitie": "\"na 15 minuten\" in de tweede helft"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      5
+     ],
+     "m": "63",
+     "p": "Holthuysen",
+     "notitie": "kopbal; Grosveld – Jan Heger – Bouten; minuut geschat"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      6
+     ],
+     "m": "70",
+     "p": "Bouten",
+     "notitie": "\"er is dan nog 20 minuten te spelen\""
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      7
+     ],
+     "m": "75",
+     "p": "Hofstede",
+     "notitie": "keeper liet schot Holthuysen los; minuut geschat"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      7
+     ],
+     "m": "85",
+     "p": "Eykenaar",
+     "notitie": "rechtsback; minuut geschat"
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "Holthuysen (aanvoerder)",
+     "Bouten",
+     "v.d. Horst (stopper)",
+     "Jan Heger",
+     "Jans",
+     "Jan Hofstede",
+     "Grosveld",
+     "Schreurs",
+     "Simons",
+     "keeper Niessen",
+     "grensrechter Berbers"
+    ],
+    "Heerenveen": [
+     "opstelling: Withaar; Eykenaar, Hijkema; v.d. Laan, Huizinga, de Jong; S. Heemstra, J. Lemstra, Hoffman, A. Lemstra, Strampel",
+     "A. Lemstra volgens de krant veruit de beste speler (vermoedelijk Abe Lenstra)"
+    ]
+   },
+   "note": "Uitduel bij eersteklasser Heerenveen (blauw-wit). VVV speelde in de gewone opstelling; aanvoerder Holthuysen won de toss. Correcte scheidsrechter Koehoorn uit Leeuwarden; het 1-3 van Jan Heger was een halve meter achter de lijn voordat de keeper hem eruit sloeg. Protest van grensrechter Berbers en Holthuysen tegen het 2-3 (hands) hielp niet. Sportief publiek. Corners voor rust 8-1 voor VVV."
   },
   {
    "seizoen": "1937-1938",
