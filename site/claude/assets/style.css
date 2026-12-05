@@ -327,3 +327,6 @@ dialog#viewer .close{position:sticky;float:right;top:0;background:#111;color:#ff
 .scroll{position:relative}
 .trackwrap{background:var(--surface);color:var(--text);--hero-fg:var(--text);--hero-bg:var(--surface);padding:12px 22px 8px;border-radius:10px;border:1px solid var(--line)}
 .trackwrap .tlegend{color:var(--muted)!important}
+/* lijst met volledige datum vooraan (vorige ontmoetingen) */
+.list.dated li{grid-template-columns:7.2em minmax(0,1fr) auto;gap:12px}
+@media (max-width:420px){.list.dated li{grid-template-columns:minmax(0,1fr) auto}.list.dated li>:first-child{grid-column:1/-1;margin-bottom:-6px}}

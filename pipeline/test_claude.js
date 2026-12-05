@@ -107,6 +107,8 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/wedstrijd/1976-08-07');ok(/Stadion ?De Koel, Venlo/.test(txt(nw,'dl.info')),'stadionregel 1976: '+txt(nw,'dl.info'));
   if(n.MID()['2026-11-14']){await go(nw,'#/wedstrijd/2026-11-14');ok(/Stadion ?Seacon Stadion – De Koel, Venlo/.test(txt(nw,'dl.info')),'stadionnaam per periode: '+txt(nw,'dl.info'))}
   delete n.D.stadions;delete MI['1976-08-07'].st;if(MI['2026-11-14'])delete MI['2026-11-14'].st;
+  await go(nw,'#/wedstrijd/1982-08-04');const al=[...nw.document.querySelectorAll('a')].find(a=>/^Alle duels tegen PSV$/.test(a.textContent));ok(al&&al.getAttribute('href')==='#/club/PSV','link Alle duels tegen PSV');
+  ok(nw.document.querySelector('ul.list.dated li'),'vorige ontmoetingen met eigen datumkolom');
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs

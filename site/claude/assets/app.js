@@ -262,7 +262,7 @@ function pWedstrijd(wid){
    <div><h2>Scoreverloop</h2>${timeline}<h2>Opstelling VVV</h2>${lu}</div>
    <div><div class="panel"><h2 class="sr">Gegevens</h2><dl class="info">${info.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>
     ${m.note?`<div class="panel note"><h2>Bijzonderheden</h2><p>${esc(m.note)}</p></div>`:''}
-    ${h2h?`<div class="panel"><h2>VVV tegen ${esc(m.o)}</h2><p>${h2h.n} officiële duels: ${h2h.W} gewonnen, ${h2h.G} gelijk, ${h2h.V} verloren (${h2h.gf}-${h2h.ga}). ${clink(m.o).replace(esc(m.o),'Alle duels')}</p>${earlier.length?`<ul class="list">${earlier.map(x=>`<li><span class="small nw">${fds(x.d)}</span><span>${mlink(x)}</span><span class="r"><span class="score">${sc(x)}</span> ${resPill(x)}</span></li>`).join('')}</ul>`:''}</div>`:''}
+    ${h2h?`<div class="panel"><h2>VVV tegen ${esc(m.o)}</h2><p>${h2h.n} officiële duels: ${h2h.W} gewonnen, ${h2h.G} gelijk, ${h2h.V} verloren (${h2h.gf}-${h2h.ga}). <a href="${U.club(m.o)}">Alle duels tegen ${esc(m.o)}</a></p>${earlier.length?`<h3>Vorige ontmoetingen</h3><ul class="list dated">${earlier.map(x=>`<li><span class="small nw">${fds(x.d)}</span><span>${mlink(x)}</span><span class="r"><span class="score">${sc(x)}</span> ${resPill(x)}</span></li>`).join('')}</ul>`:''}</div>`:''}
     <p class="seanav">${prev?`<a href="${U.match(prev)}" rel="prev">← ${fds(prev.d)} ${esc(prev.o)}</a>`:'<span></span>'}${next?`<a href="${U.match(next)}" rel="next">${fds(next.d)} ${esc(next.o)} →</a>`:''}</p></div>
   </section>${gallery(beeldenVan('wedstrijd',m.wid),'Beelden van deze wedstrijd')}</div>`;
 }
