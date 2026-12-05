@@ -123,6 +123,11 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/wedstrijd/1992-10-28');ok([...nw.document.querySelectorAll('.mh img.badge')].some(i=>/ajax-1991-2025/.test(i.src)),'Ajax 1992-10-28: logo 1991-2025');
   await go(nw,'#/wedstrijd/1989-05-13');ok([...nw.document.querySelectorAll('.mh img.badge')].some(i=>/logos\/ajax\.svg/.test(i.src)),'Ajax 1989-05-13: klassiek logo');
   await go(nw,'#/club/Ajax');ok(/logos\/ajax\.svg/.test(nw.document.querySelector('h1 img.badge').src),'clubpagina Ajax: huidig (klassiek) logo');
+  await go(nw,'#/seizoen/1976-1977');const firstP=()=>txt(nw,'#spl tbody tr td');const p0=firstP();
+  nw.document.querySelector('[data-ssort="g"]').click();ok(firstP()==='Stefan Kurcinac','sorteren op goals: '+firstP());
+  nw.document.querySelector('[data-ssort="g"]').click();ok(firstP()!=='Stefan Kurcinac','omgekeerd sorteren op goals');
+  nw.document.querySelector('[data-ssort="n"]').click();ok(/^A/.test(firstP()),'sorteren op naam: '+firstP());
+  nw.document.querySelector('[data-ssort="a"]').click();ok(firstP()===p0,'terug op duels: '+firstP());
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs

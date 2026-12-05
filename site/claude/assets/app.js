@@ -192,8 +192,14 @@ function pSeizoen(sn,tab){
 }
 function seasonPlayers(s){const pl=new Map();const off=s.ms;
   for(const m of off){for(const l of m.lu||[]){const r=pl.get(l[0])||{p:P[l[0]],a:0,st:0,min:0,minK:0,g:0,y:0,r:0};r.a++;if(l[1])r.st++;if(l.mn!=null){r.min+=l.mn;r.minK++}r.g+=l[2];r.y+=l[3];r.r+=l[4];pl.set(l[0],r)}if(!(m.lu||[]).length&&m.ev)for(const e of m.ev)if(e.v&&e.i!=null&&e.f!=='ed'){const r=pl.get(e.i)||{p:P[e.i],a:0,st:0,min:0,minK:0,g:0,y:0,r:0};r.g++;pl.set(e.i,r)}}
-  const rows=[...pl.values()].sort((a,b)=>b.a-a.a||b.g-a.g);if(!rows.length)return '';const noLu=off.filter(m=>!(m.lu||[]).length).length;
-  return `<section class="sec"><h2>Spelers in officiële duels</h2>${noLu?`<p class="small muted">Van ${noLu} officiële wedstrijd(en) is de opstelling niet bekend; doelpunten uit het scoreverloop tellen wel mee.</p>`:''}<div class="scroll"><table><thead><tr><th scope="col">Speler</th><th scope="col" class="n">Duels</th><th scope="col" class="n hide-s">Basis</th><th scope="col" class="n hide-s">Minuten</th><th scope="col" class="n">Goals</th><th scope="col" class="n">Geel</th><th scope="col" class="n">Rood</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${plink(r.p)}</td><td class="n">${r.a}</td><td class="n hide-s">${r.st}</td><td class="n hide-s">${r.minK?nf(r.min)+(r.minK<r.a?'*':''):''}</td><td class="n">${r.g||''}</td><td class="n">${r.y||''}</td><td class="n">${r.r||''}</td></tr>`).join('')}</tbody></table></div></section>`}
+  const rows=[...pl.values()];if(!rows.length)return '';const noLu=off.filter(m=>!(m.lu||[]).length).length;SPROWS=rows;
+  return `<section class="sec"><h2>Spelers in officiële duels</h2>${noLu?`<p class="small muted">Van ${noLu} officiële wedstrijd(en) is de opstelling niet bekend; doelpunten uit het scoreverloop tellen wel mee.</p>`:''}<p class="small muted">Sorteer met de kolomkoppen.</p><div id="spl">${spTable()}</div></section>`}
+/* sorteerbare spelerstabel bij een seizoen */
+let SPROWS=[],SPS={k:'a',d:-1};
+function spTable(){const key={n:r=>r.p.n,a:r=>r.a,st:r=>r.st,min:r=>r.min,g:r=>r.g,y:r=>r.y,r:r=>r.r};
+  const rows=[...SPROWS].sort((x,y)=>{const a=key[SPS.k](x),b=key[SPS.k](y);return ((a<b?-1:a>b?1:0)*SPS.d)||(y.a-x.a)||(y.g-x.g)||x.p.n.localeCompare(y.p.n)});
+  const th=(k,l,c='n')=>`<th scope="col" class="${c}" aria-sort="${SPS.k===k?(SPS.d<0?'descending':'ascending'):'none'}"><button type="button" class="sortbtn" data-ssort="${k}">${l}${SPS.k===k?(SPS.d<0?' ↓':' ↑'):''}</button></th>`;
+  return `<div class="scroll"><table><thead><tr>${th('n','Speler','')}${th('a','Duels')}${th('st','Basis','n hide-s')}${th('min','Minuten','n hide-s')}${th('g','Goals')}${th('y','Geel')}${th('r','Rood')}</tr></thead><tbody>${rows.map(r=>`<tr><td>${plink(r.p)}</td><td class="n">${r.a}</td><td class="n hide-s">${r.st}</td><td class="n hide-s">${r.minK?nf(r.min)+(r.minK<r.a?'*':''):''}</td><td class="n">${r.g||''}</td><td class="n">${r.y||''}</td><td class="n">${r.r||''}</td></tr>`).join('')}</tbody></table></div>`}
 function selectieBody(sn){const sq=squadFor(sn);const isCur=sn===(D.squads&&D.squads.cur);
   const card=x=>{const p=P[x.i];if(!p)return '';const f=beeldenVan('persoon',p.id)[0];
     return `<a class="sq${x.gone?' gone':''}" href="${U.person(p.id)}"><span class="sq-img">${f?`<img loading="lazy" src="${esc(bsrc(f.thumb||f.bestand))}" alt="">`:`<span class="sq-ph" aria-hidden="true">${esc(p.n.split(' ').filter(w=>!TV.has(w.toLowerCase())).map(w=>w[0]).join('').slice(0,3))}</span>`}${x.nr?`<span class="sq-nr"><span class="sr">rugnummer </span>${esc(x.nr)}</span>`:''}</span><b>${esc(p.n)}${p.dd!=null?' †':''}</b><small>${x.a?`${x.a} duel${x.a>1?'s':''}${x.g?` · ${x.g} goal${x.g>1?'s':''}`:''}`:(isCur?'nog geen officieel duel':'geen officieel duel dit seizoen')}${x.gone&&isCur?' · vertrokken':''}</small></a>`};
@@ -453,6 +459,7 @@ document.addEventListener('change',e=>{const t=e.target;if(t.tagName==='SELECT'&
 document.addEventListener('click',e=>{
   const t=e.target;
   const more=t.closest('[data-more]');if(more){FS[more.dataset.more]._lim=1e9;runFilter(more.dataset.more);return}
+  const ss=t.closest('[data-ssort]');if(ss){const k=ss.dataset.ssort;SPS.d=SPS.k===k?-SPS.d:(k==='n'?1:-1);SPS.k=k;$('#spl').innerHTML=spTable();const nb=document.querySelector(`[data-ssort="${k}"]`);if(nb)nb.focus();return}
   const so=t.closest('[data-sort]');if(so){const k=so.dataset.sort;PS.d=PS.k===k?-PS.d:(k==='n'||k==='first'?1:-1);PS.k=k;runFilter('pf');const nb=document.querySelector(`[data-sort="${k}"]`);if(nb)nb.focus();return}
   const im=t.closest('[data-beeld]');if(im){openViewer(im.dataset.beeld);return}
   if(t.closest('#viewerclose')){$('#viewer').close();return}
