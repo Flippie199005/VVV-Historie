@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 116,
+ "_hoogste_id_ooit": 118,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -1566,6 +1566,40 @@
    "bijschrift": "Gijs Nass houdt de KNVB-beker omhoog op de schouders van Jan Klaassens en een nog onbekende speler; links staat voorzitter Jo van Daalen. Bekerwinst 1959 (finale VVV – ADO 4-1).",
    "datum": "1959-06-17",
    "bron": "onbekend (nog aan te vullen)"
+  },
+  {
+   "id": "b0117",
+   "opslag": "r2",
+   "bestand": "web/b0117.jpg",
+   "thumb": "thumb/b0117.jpg",
+   "origineel": "originelen/b0117.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "hertogenbosch vvv met andre orval 19 sept 1965.jpg",
+   "toegevoegd": "2026-12-05",
+   "sha256": "76f0564e5ed4bbe63de21fe2d0936df8d204a83a178727e7bf2431ad62755d7b",
+   "formaat": {
+    "breed": 1364,
+    "hoog": 900
+   },
+   "koppelingen": []
+  },
+  {
+   "id": "b0118",
+   "opslag": "r2",
+   "bestand": "web/b0118.jpg",
+   "thumb": "thumb/b0118.jpg",
+   "origineel": "originelen/b0118.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "hertogenbosch vvv met harry steegh 19 sept 1965.jpg",
+   "toegevoegd": "2026-12-05",
+   "sha256": "51550fbcf620b663d72bcd631887c271802c0fb84368b2f014be589148fa6c15",
+   "formaat": {
+    "breed": 1364,
+    "hoog": 900
+   },
+   "koppelingen": []
   }
  ]
 }
