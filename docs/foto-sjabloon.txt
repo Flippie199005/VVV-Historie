@@ -1,0 +1,49 @@
+# ===== SJABLOON BIJ EEN FOTO (VVV-historie) =====
+# Sla dit bestand op met DEZELFDE NAAM als de foto, maar dan .txt:
+#   1959 bekerfinale.jpg  +  1959 bekerfinale.txt
+# Of als map.txt in een map: dan geldt het voor ALLE foto's in die map
+# (een eigen foto.txt gaat daar boven).
+#
+# Regels met # worden overgeslagen. Laat onbekende velden gewoon leeg.
+# Alleen "Bijschrift" is handig om altijd in te vullen; de rest is extra.
+# Claude controleert alles nog voordat een foto online komt.
+
+Soort:
+# teamfoto | portret | wedstrijdfoto | poster | krantenknipsel | programmaboekje | logo | stadion | document | overig
+
+Datum:
+# bijv. 17-06-1959, of 06-1959, of alleen 1959
+
+Seizoen:
+# bijv. 1958-1959 (handig als de datum onbekend is)
+
+Wedstrijd:
+# bijv. 17-06-1959 VVV - ADO (datum is genoeg)
+
+Personen:
+# wie staan erop, gescheiden door komma's: Gijs Nass, Jan Klaassens
+
+Bijschrift:
+# korte beschrijving zoals op de site moet komen
+
+# Bij een teamfoto, per rij (met "v.l.n.r."):
+Staand v.l.n.r.:
+Zittend v.l.n.r.:
+Gehurkt v.l.n.r.:
+
+Plaats:
+# waar is de foto gemaakt, bijv. De Kraal, Venlo
+
+Bron:
+# waar komt de foto vandaan: krant + datum, boek, archief, privécollectie ...
+
+Fotograaf:
+
+Rechten:
+# vrij | toestemming gekregen | onbekend
+
+Publiceren:
+# ja | nee  (nee = wel bewaren in het archief, niet op de site)
+
+Opmerking:
+# alles wat verder handig is om te weten

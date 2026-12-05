@@ -15,7 +15,7 @@ SITE = os.path.join(HERE, '..', 'site')
 CAT = os.path.join(HERE, 'beelden', 'catalogus.json')
 OPSLAG = os.path.join(HERE, 'beelden', 'opslag.json')
 CLUBLOGOS = os.path.join(HERE, 'clublogos.json')
-NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag'}
+NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag', 'aanlevering'}
 
 SOORTEN = {'portret', 'teamfoto', 'wedstrijdfoto', 'poster', 'logo', 'krantenknipsel',
            'document', 'programmaboekje', 'stadion', 'video', 'overig'}

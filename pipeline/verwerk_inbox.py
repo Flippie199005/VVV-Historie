@@ -10,7 +10,9 @@ Per beeld in inbox/:
   - dubbelcheck op inhoud (sha256); een al bekend beeld wordt alleen uit de inbox gehaald
   - origineel ongewijzigd naar originelen/, web- en thumbversie maken en uploaden
   - record toevoegen aan pipeline/beelden/catalogus.json met status "te_beschrijven"
-  - een tekstbestand met dezelfde naam (foto.jpg + foto.txt) wordt het bijschrift
+  - een tekstbestand met dezelfde naam (foto.jpg + foto.txt) geeft de beschrijving: regels
+    'Sleutel: waarde' (zie docs/foto-sjabloon.txt) worden velden, overige tekst wordt het bijschrift
+  - map.txt in een map geldt voor alle beelden in die map; een eigen foto.txt gaat voor
 Daarna beschrijft Claude het beeld en legt de koppelingen.
 
 Omgevingsvariabelen: R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY,
@@ -63,6 +65,42 @@ def verklein(img, maxpx):
     return buf.getvalue(), im.size
 
 
+# ---------- beschrijving uit .txt (docs/foto-sjabloon.txt) ----------
+VELDEN = {'soort': 'soort', 'datum': 'datum', 'seizoen': 'seizoen', 'wedstrijd': 'wedstrijd',
+          'personen': 'personen', 'spelers': 'personen', 'wie': 'personen', 'club': 'club',
+          'bron': 'bron', 'fotograaf': 'fotograaf', 'rechten': 'rechten', 'publiceren': 'publiceren',
+          'bijschrift': 'bijschrift', 'omschrijving': 'bijschrift', 'opmerking': 'opmerking', 'plaats': 'plaats'}
+RIJEN = ('staand', 'zittend', 'gehurkt', 'liggend', 'boven', 'midden', 'onder', 'achter', 'voor', 'v.l.n.r')
+SOORT_OK = {'portret', 'teamfoto', 'wedstrijdfoto', 'poster', 'logo', 'krantenknipsel', 'document',
+            'programmaboekje', 'stadion', 'video', 'overig'}
+
+
+def lees_txt(tekst):
+    """'Sleutel: waarde'-regels -> velden; rijen v.l.n.r. en losse tekst -> bijschrift. # = commentaar."""
+    velden, vrij = {}, []
+    for regel in tekst.replace('\r', '').split('\n'):
+        r = regel.strip()
+        if not r or r.startswith('#'): continue
+        sleutel, dp, waarde = r.partition(':')
+        k = sleutel.strip().lower()
+        if dp and k in VELDEN and waarde.strip():
+            v = waarde.strip()
+            if VELDEN[k] == 'bijschrift': vrij.insert(0, v)
+            else: velden[VELDEN[k]] = v
+        elif dp and k in VELDEN:
+            continue                                  # leeg sjabloonveld
+        else:
+            vrij.append(r)                            # o.a. 'Staand v.l.n.r.: ...' blijft in het bijschrift
+    return velden, '\n'.join(vrij).strip()
+
+
+def toepassen(rec, velden, bijschrift):
+    if velden: rec['aanlevering'] = velden
+    if bijschrift: rec['bijschrift'] = bijschrift
+    s = velden.get('soort', '').lower()
+    if s in SOORT_OK: rec['soort'] = s
+
+
 def main():
     s3 = client()
     b_org, b_web = os.environ['R2_BUCKET_ORIGINELEN'], os.environ['R2_BUCKET_WEB']
@@ -74,7 +112,11 @@ def main():
     objs = []
     for page in s3.get_paginator('list_objects_v2').paginate(Bucket=b_org, Prefix='inbox/'):
         objs += [o['Key'] for o in page.get('Contents', [])]
-    teksten = {os.path.splitext(k)[0]: k for k in objs if k.lower().endswith('.txt')}
+    teksten = {os.path.splitext(k)[0]: k for k in objs if k.lower().endswith('.txt') and os.path.basename(k).lower() != 'map.txt'}
+    mappen = {}
+    for k in objs:
+        if os.path.basename(k).lower() == 'map.txt':
+            mappen[os.path.dirname(k)] = lees_txt(s3.get_object(Bucket=b_org, Key=k)['Body'].read().decode('utf-8', 'replace'))
     nieuw, dubbel, overgeslagen = 0, 0, []
     for key in sorted(objs):
         stam, ext = os.path.splitext(key)
@@ -86,7 +128,8 @@ def main():
         if sha in bekend:
             # zelfde beeld nog eens aangeleverd: een meegeleverd bijschrift alsnog gebruiken
             if stam in teksten:
-                txt = s3.get_object(Bucket=b_org, Key=teksten[stam])['Body'].read().decode('utf-8', 'replace').strip()
+                v2, txt = lees_txt(s3.get_object(Bucket=b_org, Key=teksten[stam])['Body'].read().decode('utf-8', 'replace'))
+                if v2 and not bekend[sha].get('aanlevering'): bekend[sha]['aanlevering'] = v2
                 if txt and not bekend[sha].get('bijschrift'):
                     bekend[sha]['bijschrift'] = txt
                     json.dump(cat, open(CAT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -111,14 +154,22 @@ def main():
                'formaat': {'breed': img.width, 'hoog': img.height}, 'koppelingen': []}
         d = exif_datum(img)
         if d: rec['datum_exif'] = d
+        velden, bijschrift = dict(mappen.get(os.path.dirname(key), ({}, ''))[0]), mappen.get(os.path.dirname(key), ({}, ''))[1]
         if stam in teksten:
-            rec['bijschrift'] = s3.get_object(Bucket=b_org, Key=teksten[stam])['Body'].read().decode('utf-8', 'replace').strip()
+            v2, b2 = lees_txt(s3.get_object(Bucket=b_org, Key=teksten[stam])['Body'].read().decode('utf-8', 'replace'))
+            velden.update(v2); bijschrift = b2 or bijschrift
             s3.delete_object(Bucket=b_org, Key=teksten[stam])
+        toepassen(rec, velden, bijschrift)
         cat['beelden'].append(rec); bekend[sha] = rec; nieuw += 1
         cat['_hoogste_id_ooit'] = nr
         s3.delete_object(Bucket=b_org, Key=key)
         # na elk beeld opslaan, zodat een afgebroken run niets kwijtraakt
         json.dump(cat, open(CAT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    # map.txt opruimen als er in die map geen beelden meer in de inbox staan
+    for m in mappen:
+        rest = [o['Key'] for page in s3.get_paginator('list_objects_v2').paginate(Bucket=b_org, Prefix=m + '/') for o in page.get('Contents', [])
+                if os.path.dirname(o['Key']) == m and os.path.splitext(o['Key'])[1].lower() in BEELD_EXT]
+        if not rest: s3.delete_object(Bucket=b_org, Key=m + '/map.txt')
     print(f'nieuw: {nieuw}, dubbel (al bekend): {dubbel}, overgeslagen: {len(overgeslagen)}')
     for o in overgeslagen: print('  overgeslagen:', o)
     if os.environ.get('GITHUB_OUTPUT'):

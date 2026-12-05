@@ -17,7 +17,11 @@ R2-bucket vvv-historie-beelden     (PUBLIEK via eigen domein)
 1. Sleep foto's of scans in de map `inbox/` van de bucket `vvv-historie-orginelen`
    (via het Cloudflare-dashboard, of voor grote aantallen met Cyberduck of rclone).
    Weet je wat erop staat? Zet er een tekstbestand naast met dezelfde naam:
-   `1975 selectie.jpg` + `1975 selectie.txt` ("Selectie 1975-76, staand v.l.n.r. …").
+   `1975 selectie.jpg` + `1975 selectie.txt`. Gebruik het sjabloon `docs/foto-sjabloon.txt`
+   (regels `Soort:`, `Datum:`, `Seizoen:`, `Wedstrijd:`, `Personen:`, `Bijschrift:`, `Staand v.l.n.r.:`,
+   `Bron:`, `Rechten:`, `Publiceren:` …; lege velden mogen). Een `map.txt` in een map geldt voor alle
+   beelden in die map (bijv. per seizoen); een eigen `foto.txt` gaat daarboven. Losse tekst zonder
+   sleutel wordt het bijschrift. De velden komen in de catalogus onder `aanlevering` (niet gepubliceerd).
 2. Elke nacht (of direct via Actions → "Beelden-inbox verwerken" → Run workflow) gebeurt automatisch:
    - dubbele beelden worden herkend en overgeslagen;
    - het origineel gaat ongewijzigd naar `originelen/`;
