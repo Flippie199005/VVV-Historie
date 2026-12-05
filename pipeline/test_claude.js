@@ -65,6 +65,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   ok(!badP.length,'spelerstotalen (prep) gelijk, op de kaartminuten na: '+badP.slice(0,5));
   ok(n.KMC().length>0,'kaartminuten gebruikt: '+n.KMC().length+' duels');
   const roox=n.P.find(p=>p.n==='John Roox');const rm=n.M.find(m=>m.d==='1994-12-10'&&m.cnt);const rl=rm&&rm.lu.find(l=>l[0]===roox.i);ok(rl&&rl.mn===65,'John Roox 10-12-1994: rood in de 65e → 65 minuten ('+(rl&&rl.mn)+')');
+  await go(nw,'#/wedstrijd/1994-12-10');const rr=[...nw.document.querySelectorAll('table.lu tbody tr')].find(tr=>/John Roox/.test(tr.textContent));ok(rr&&/65'/.test(rr.querySelector('td.n').textContent)&&!/veld uit/.test(rr.textContent),'opstelling: John Roox 65 minuten, zonder tekst veld uit');
   ok(JSON.stringify(Object.values(o.S).map(s=>[s.s,s.n,s.W,s.G,s.V,s.gf,s.ga]))===JSON.stringify(Object.values(n.S).map(s=>[s.s,s.n,s.W,s.G,s.V,s.gf,s.ga])),'seizoenstotalen gelijk');
   ok(JSON.stringify(o.O.map(x=>[x.o,x.n,x.W,x.G,x.V]))===JSON.stringify(n.O.map(x=>[x.o,x.n,x.W,x.G,x.V])),'tegenstanders gelijk');
   // records zonder de kaartminuten (KMC) moeten exact gelijk zijn aan de huidige site; met = alleen de minuten anders

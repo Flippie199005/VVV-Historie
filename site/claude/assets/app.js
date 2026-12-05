@@ -323,7 +323,7 @@ function pWedstrijd(wid){
   const pcards=l=>{const cs=cardBy[l[0]];if(cs&&cs.length)return cs.map(c=>`${cardIco(c.k)}<span class="sr">${cardTxt(c.k)}</span><span class="cmin">${c.m?esc(c.m)+"'":''}</span>`).join('');return `${l[3]?`<i class="card ${l[3]>1?'yr':'y'}" aria-hidden="true"></i><span class="sr">${l[3]>1?'twee keer geel':'geel'}</span>`:''}${l[4]?'<i class="card r" aria-hidden="true"></i><span class="sr">rood</span>':''}`};
   const balls=l=>l[2]?`<span class="balls"><span aria-hidden="true">${'⚽'.repeat(Math.min(l[2],5))}${l[2]>5?'+':''}</span><span class="sr">${l[2]} doelpunt${l[2]>1?'en':''}</span></span>`:'';
   const subTxt=l=>{const r=String(l[5]||'');const a=r.match(/I(\d+[+\d]*)/),b=r.match(/U(\d+[+\d]*)/);return `${a?`<span class="swap in">▲ in ${a[1]}'</span>`:''}${b?`<span class="swap out">▼ uit ${b[1]}'</span>`:''}`};
-  const prow=l=>`<tr><td>${plink(P[l[0]])} ${balls(l)} ${pcards(l)}</td><td class="small">${subTxt(l)}${l.uitKaart?`<span class="swap out">▼ veld uit ${l.uitKaart}'</span>`:''}</td><td class="n">${l.mn!=null?l.mn+"'":''}</td></tr>`;
+  const prow=l=>`<tr><td>${plink(P[l[0]])} ${balls(l)} ${pcards(l)}</td><td class="small">${subTxt(l)}</td><td class="n">${l.mn!=null?l.mn+"'":''}</td></tr>`;
   const st=(m.lu||[]).filter(l=>l[1]),bn=(m.lu||[]).filter(l=>!l[1]);
   const lutab=(t,ls)=>`<h3>${t}</h3><div class="scroll"><table class="lu"><thead><tr><th scope="col">Speler</th><th scope="col">Wissel</th><th scope="col" class="n">Minuten</th></tr></thead><tbody>${ls.map(prow).join('')}</tbody></table></div>`;
   const lu=(m.lu||[]).length?`${lutab('Basis',st)}${bn.length?lutab('Invallers',bn):''}`:`<p class="muted">${m.fr?'Van oefenwedstrijden zijn geen opstellingen ingevoerd.':'Opstelling onbekend.'}</p>`;
