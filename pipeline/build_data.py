@@ -426,6 +426,7 @@ if os.path.exists('knvb_najaar1954.json'):
                 'n': f"VVV - {_w['o']}" if _w['h'] else f"{_w['o']} - VVV", 'gf': _w['gf'], 'ga': _w['ga'],
                 'a': _w.get('a'), 'tr': '', 'src': {'m': 'zilveren_bal_1954'}, 'note': _w.get('note', ''), 'lu': [], 'ev': _ev or None,
                 'rd': _w['rd'], 'competitie': _ZB['competitie'], 'bronnen': _ZB['bronnen'][:1] if _w.get('een_bron') else _ZB['bronnen']}
+        _rec['soort'] = _ZB.get('soort', 'toernooi'); _rec['toernooi'] = 'Zilveren Bal'
         for _k in ('ht', 'rf', 'stadion', 'prijs', 'pen'):
             if _w.get(_k): _rec[_k] = _w[_k]
         if _w.get('een_bron'): _rec['een_bron'] = True

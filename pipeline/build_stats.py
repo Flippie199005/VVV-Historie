@@ -348,6 +348,21 @@ def main():
         if land: rec['land'] = land[0]
         tegenstanders[club] = rec
 
+    # ---------- erelijst: prijzen uit labels per seizoen en uit toernooien (veld prijs) ----------
+    erelijst = []
+    for s in sorted(d['labels']):
+        for lab in (d['labels'][s] or '').split('|'):
+            if lab in ('Kampioen', 'Bekerwinnaar', 'Periodetitel'):
+                x = {'seizoen': s, 'prijs': {'Kampioen': f"Kampioen {d['levels'].get(s, '')}".strip(), 'Bekerwinnaar': 'KNVB-beker', 'Periodetitel': 'Periodetitel'}[lab], 'soort': lab.lower()}
+                if lab == 'Bekerwinnaar':
+                    fin = [j for j in per_seizoen.get(s, []) if M[j]['c'] == 'B' and (M[j].get('rd') or '').lower() == 'finale']
+                    if fin: x['wedstrijd'] = ref(M[fin[0]], wids[fin[0]])
+                erelijst.append(x)
+    for i, m in enumerate(M):
+        if m.get('prijs'):
+            erelijst.append({'seizoen': seizoen_van(m), 'prijs': m['prijs'] + ' ' + m['d'][:4], 'soort': 'toernooi', 'wedstrijd': ref(M[i], wids[i])})
+    erelijst.sort(key=lambda x: x['seizoen'])
+
     out = {'fmt': 2, 'generated': d['generated'],
            'uitleg': 'Officiële duels = competitie, KNVB-beker, play-offs/nacompetitie en Europees. '
                      'zeker=false: rond deze datum ontbreekt van een officieel duel de opstelling.',
@@ -356,7 +371,7 @@ def main():
                        'zonder_trainer': zonder_trainer, 'zonder_scheidsrechter': zonder_sr},
            'spelers': dict(sorted(spelers.items())), 'trainers': trainers,
            'scheidsrechters': scheidsrechters, 'tijdlijn': tl,
-           'doelpunten': doelpunten, 'tegenstanders': tegenstanders}
+           'doelpunten': doelpunten, 'tegenstanders': tegenstanders, 'erelijst': erelijst}
     json.dump(out, open(os.path.join(SITE, 'stats.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f"stats: {len(spelers)} spelers, {len(trainers)} trainers, {len(scheidsrechters)} scheidsrechters, "
           f"{len(tl)} tijdlijnmomenten; officieel {len(off)}, zonder opstelling {len(zonder_lu)}")

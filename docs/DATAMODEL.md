@@ -93,6 +93,7 @@ Algemene afspraken
 | `note` | tekst | bijzonderheid |
 | `ploeg` | tekst | alleen als niet VVV zelf speelde maar een club die in VVV opging: `"Sportclub Venlo '54"` (NBVB, aug–nov 1954, fuseerde 26-11-1954 met VVV). Telt mee als betaald voetbal; `n` bevat dan de wedstrijdnaam met die clubnaam |
 | `t` | `"18:00"` | aanvangstijd, als bekend |
+| `soort`, `toernooi` | tekst | `soort: "toernooi"` bij duels in een echt toernooi buiten de KNVB-competities, met de naam in `toernooi` (bijv. Zilveren Bal 1954). Type blijft `V`: telt niet mee voor officiële statistieken, maar toon het als toernooi, niet als gewoon oefenduel |
 | `prijs` | tekst | gewonnen prijs bij deze wedstrijd buiten de gewone competities, bijv. `"Zilveren Bal"` (finale 29-08-1954); komt als `prijs` in de tijdlijn |
 | `stadion` | tekst | stadion en plaats, bijv. `"Sportpark De Berckt, Baarlo"` (voorlopig alleen bij Sportclub Venlo '54) |
 | `competitie` | tekst | naam van de competitie als die afwijkt van het type, bijv. `"NBVB"` of `"1e Klasse C"` |
@@ -187,6 +188,7 @@ datum een officieel duel zonder opstelling is; toon dan bijv. "volgens bekende o
 | `scheidsrechters[]` | `naam`, `wedstrijden`, `W`, `G`, `V`, `W_ns`, `V_ns` (vanuit VVV), `voor`, `tegen`, `thuis`, `uit`, `eerste`, `laatste` |
 | `tijdlijn[]` | `{d, soort, tekst, w?, zeker?, notitie?}`; soort: `begin`, `naam`, `niveau`, `promotie`, `degradatie`, `prijs`, `europa`, `record`. `d` kan ook alleen een jaartal zijn |
 | `doelpunten` | officiële duels betaald voetbal: `met_minuut`, `snelste` (15 snelste VVV-goals), `blessuretijd` (VVV-goals in 90+), `late_beslissers` (laatste goal van de wedstrijd, vanaf de 85e minuut, door VVV: `soort` `winnende goal` of `gelijkmaker`), `per_kwartier` (`{blok: {voor, tegen}}`, alleen duels met compleet scoreverloop), `invallers` (top 25 scorende invallers: `id`, `naam`, `goals`, `invalbeurten`), `rust` (`bij_rust.voor/gelijk/achter` → W/G/V, `achter_bij_rust_gewonnen[]`, `voor_bij_rust_verloren[]` met `rust`). Een goal-item: `{minuut, wedstrijd, id?, naam}` |
+| `erelijst[]` | `{seizoen, prijs, soort, wedstrijd?}`; soort `kampioen`, `bekerwinnaar`, `periodetitel` (uit `labels`) of `toernooi` (uit het veld `prijs`, bijv. Zilveren Bal 1954) |
 | `tegenstanders[clubnaam]` | per club een blok `betaald` en/of `amateur`: `wedstrijden`, `W`, `G`, `V`, `W_ns`, `V_ns`, `voor`, `tegen`, `thuis`/`uit` (zelfde velden), `per_type`, `eerste`, `laatste`, `grootste_zege`?, `grootste_nederlaag`?, `meeste_publiek`? (met `a`), `topscorers` (VVV-spelers, top 5 uit de opstellingen); plus `land` als bekend |
 
 Een wedstrijdverwijzing (`debuut`, `eerste`, enz.) is `{w: wedstrijd-ID, d: datum, naam, uitslag, c, strafschoppen?}`; `strafschoppen` staat er alleen bij een serie, in dezelfde volgorde als `uitslag` (thuis-uit).

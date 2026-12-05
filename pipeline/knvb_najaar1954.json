@@ -332,7 +332,7 @@
   ]
  },
  "zilveren_bal": {
-  "_uitleg": "Zilveren Bal 1954 (zomertoernooi in Rotterdam, georganiseerd met het Rotterdamse Studentencorps). Eerste prijs in de VVV-geschiedenis. Bronnen: nl.wikipedia (VVV in het seizoen 1954/55) + twee krantenknipsels (aangeleverd door Dave). Telt als oefenduel (V).",
+  "_uitleg": "Zilveren Bal 1954: jaarlijks en destijds prestigieus voetbaltoernooi op het Sparta-kasteel in Rotterdam, georganiseerd met het Rotterdamse Studentencorps (niet door de KNVB). Eerste prijs in de VVV-geschiedenis. Bronnen: nl.wikipedia (VVV in het seizoen 1954/55) + krantenknipsels (aangeleverd door Dave). Type V (telt niet mee voor officiële statistieken en records), met soort 'toernooi'.",
   "competitie": "Zilveren Bal 1954",
   "wedstrijden": [
    {
@@ -438,6 +438,7 @@
    "nl.wikipedia.org – VVV in het seizoen 1954/55",
    "krantenknipsel 'V.V.V. in finale om zilveren bal' (aug 1954, aangeleverd door Dave)",
    "krantenknipsel 'V.V.V. veroverde Zilveren Bal' (aug 1954, aangeleverd door Dave)"
-  ]
+  ],
+  "soort": "toernooi"
  }
 }
