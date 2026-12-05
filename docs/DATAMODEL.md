@@ -158,6 +158,7 @@ Bron: `pipeline/strafschoppen.json`.
 `punten` is tekst met alleen het aantal punten (bijv. `"39"`), in alle seizoenen. In de tweepuntentijd (t/m 1994-95)
 staat op plek 10 het aantal verliespunten als getal (2 × gespeeld − punten); oude bronnen schreven `39:13`.
 Na 1994-95 ontbreekt plek 10.
+Amateurseizoenen 1911-12 t/m 1953-54 (bron voetbalarchieven.nl) hebben daarnaast `competitie` (bijv. `"2e klasse B"`) en `amateur: true`; VVV staat daar als `"VVV"`. Voor 1911-13, 1914-15 en 1922-23 t/m 1943-44 bestaan wel standen maar (nog) geen duels.
 
 ## Programma `fixtures[]`
 `{ "d": datum, "t": "18:45", "h": 1, "o": tegenstander, "n": wedstrijdnaam, "c": type, "note": tekst }`

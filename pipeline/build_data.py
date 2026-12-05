@@ -1033,6 +1033,11 @@ if os.path.exists(_AM):
         _d['types'].setdefault('O', 'Type onbekend')
         _d['matches'] = sorted(_am, key=lambda m: m['d']) + _d['matches']
         print('amateurduels:', len(_am))
+    # eindstanden amateurtijd (voetbalarchieven.nl, via scripts/merge_voetbalarchieven.py)
+    for _s, _st in _AMJ.get('standen', {}).items():
+        if _s in _d['tables']: continue
+        _d['tables'][_s] = {'src': 'voetbalarchieven.nl', 'competitie': _st['competitie'], 'amateur': True,
+                            'rows': [[_r[0], _r[1] if _r[9] else clubnaam(_r[1], _s)] + _r[2:] for _r in _st['rows']]}
 # ---------- eigen doelpunten van VVV-spelers ----------
 # Staat een doelpunt van de tegenstander op naam van een VVV-speler uit de opstelling, en heeft die speler in
 # de opstelling een doelpunt dat de uitslag te hoog maakt, dan is het een eigen doelpunt: niet meetellen bij
