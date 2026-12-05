@@ -622,6 +622,17 @@ if os.path.exists('cards_raw.txt'):
 # Vóór 2007 hebben voetbal.com en Transfermarkt meestal geen kaartminuten (TM: 121.27... = onbekend).
 # Alle kaarten uit de opstelling komen in cd (de site toont dan alleen cd); de minuut alleen als Transfermarkt
 # dezelfde kaart voor dezelfde speler noemt mét minuut.
+_WFK = collections.defaultdict(list)   # voetbal.com (wf.txt kolom 14): kaarten met minuut, per datum
+for _l in open('wf.txt', encoding='utf-8'):
+    _f = _l.rstrip('\n').split('¦')
+    if len(_f) < 15 or not _f[14]: continue
+    _mm = re.match(r'(\d\d)\.(\d\d)\.(\d{4})', _f[3])
+    if not _mm: continue
+    _dd = f'{_mm.group(3)}-{_mm.group(2)}-{_mm.group(1)}'
+    for _k in _f[14].split(';'):
+        _p = _k.split('|')
+        if len(_p) >= 4 and _p[1].strip() and _p[0] == _f[5]:   # alleen kaarten van VVV (kolom 5 = H/A van VVV)
+            _WFK[_dd].append((_p[1].strip().rstrip('.').replace('.+', '+'), {'yellow': 'y', 'yellow-red': 'yr', 'red': 'r'}.get(_p[2], _p[2]), '|'.join(_p[3:])))
 _ntm = _ntm_min = 0
 for m in M:
     if m['c'] in 'VX' or m.get('cd') or not m.get('lu'): continue
@@ -642,9 +653,12 @@ for m in M:
             _tk = {'y': 'gelb', 'yr': 'gelbrot', 'r': 'rot'}[_k]
             _c = next((c for c in _t['cards'] if c['side'] == _vs and c['type'] == _tk and same_person(plist[_i]['n'], c['who'])), None)
             if _c and _c.get('min') and not str(_c['min']).startswith('121'): _mi = str(_c['min']).split('.')[0]
+        if not _mi:
+            _w = next((x for x in _WFK.get(m['d'], []) if x[1] == _k and same_person(plist[_i]['n'], x[2])), None)
+            if _w: _mi = _w[0]
         _cd.append({'m': _mi, 'v': 1, 'k': _k, 'i': _i}); _ntm_min += bool(_mi)
-    m['cd'] = _cd; m.setdefault('src', {})['cd'] = 'opstelling' + ('+TM' if any(x['m'] for x in _cd) else ''); _ntm += 1
-print('oudere duels: kaarten uit opstelling in cd:', _ntm, '| met minuut (Transfermarkt):', _ntm_min)
+    m['cd'] = _cd; m.setdefault('src', {})['cd'] = 'opstelling' + ('+minuut TM/voetbal.com' if any(x['m'] for x in _cd) else ''); _ntm += 1
+print('oudere duels: kaarten uit opstelling in cd:', _ntm, '| met minuut (Transfermarkt/voetbal.com):', _ntm_min)
 # ---------- namen bij kaarten van de tegenstander (kaarten_tegenstander.txt) ----------
 # Regels: datum¦minuut¦soort (y/yr/r)¦naam, verzameld uit de wedstrijdverslagen van voetbal.com.
 # Een naam wordt alleen gezet als minuut én soort precies één kaart van de tegenstander in de data raken
