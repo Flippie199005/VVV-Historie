@@ -160,6 +160,9 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/seizoen/1994-1995');ok(/Tweepuntensysteem/.test(txt(nw,'#main')),'1994-1995: tweepuntensysteem vermeld');
   await go(nw,'#/seizoen/1995-1996');ok(!/Tweepuntensysteem/.test(txt(nw,'#main')),'1995-1996: geen tweepuntensysteem');
   await go(nw,'#/seizoen/1954-1955/nbvb');ok(/Tweepuntensysteem/.test(txt(nw,'#main')),'NBVB 1954: tweepuntensysteem vermeld');
+  // selectieregel zonder id: op naam gekoppeld
+  await go(nw,'#/seizoen/1954-1955/knvb-najaar/selectie');const ak=[...nw.document.querySelectorAll('a.sq')].find(a=>/Arend Koolen/.test(a.textContent));ok(ak&&ak.getAttribute('href')==='#/speler/arend-koolen'&&/twijfelachtig/.test(ak.textContent),'Arend Koolen klikbaar in selectie KNVB-najaar, met notitie');
+  await go(nw,'#/speler/arend-koolen');ok(/Trainer/.test(txt(nw,'#main'))&&/1954-1955/.test(txt(nw,'#main .sec'))&&/amateurcompetitie/.test(txt(nw,'#main')),'persoonspagina Arend Koolen: trainer 1954-1955 met notitie');
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs
