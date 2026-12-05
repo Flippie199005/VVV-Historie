@@ -1,0 +1,86 @@
+"""Controles die bij elke push draaien (en lokaal: python3 scripts/check.py).
+
+FOUT  -> de build faalt
+LET OP -> wordt gemeld, maar blokkeert niet
+"""
+import json, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = os.path.join(ROOT, "site")
+errors, warnings = [], []
+
+def load(name):
+    try:
+        with open(os.path.join(SITE, name), encoding="utf-8") as f:
+            return json.load(f)
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"{name} is geen geldige JSON: {e}")
+        return None
+
+data = load("data.json")
+media = load("media.json")
+version = load("version.json")
+
+if data:
+    for key in ["players", "matches", "staff", "types", "squads", "tables", "fmt"]:
+        if key not in data:
+            errors.append(f"data.json mist veld '{key}'")
+    if data.get("fmt") != 2:
+        warnings.append(f"data.json fmt is {data.get('fmt')}; werk docs/DATAMODEL.md bij als het formaat veranderd is")
+    np = len(data.get("players", []))
+    for mi, m in enumerate(data.get("matches", [])):
+        for l in m.get("lu", []):
+            if not (0 <= l[0] < np):
+                errors.append(f"wedstrijd {mi} ({m.get('d')}): opstelling verwijst naar onbekende speler {l[0]}")
+        if m.get("c") not in data.get("types", {}):
+            errors.append(f"wedstrijd {mi} ({m.get('d')}): onbekend type {m.get('c')}")
+    dates = [m["d"] for m in data.get("matches", [])]
+    if dates != sorted(dates):
+        errors.append("matches zijn niet op datum gesorteerd")
+    if version and data.get("generated") != version.get("generated"):
+        warnings.append("version.json en data.json hebben een verschillende 'generated'-datum")
+
+if media:
+    def paths(x):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if k in ("src", "thumb", "logo") and isinstance(v, str):
+                    yield v
+                else:
+                    yield from paths(v)
+        elif isinstance(x, list):
+            for v in x:
+                yield from paths(v)
+    for p in paths(media):
+        if not p.startswith("http") and not os.path.exists(os.path.join(SITE, p)):
+            errors.append(f"media.json verwijst naar ontbrekend bestand {p}")
+
+for d in ("foto", "logos", "assets"):
+    full = os.path.join(SITE, d)
+    if not os.path.isdir(full):
+        continue
+    for root, _, files in os.walk(full):
+        for fn in files:
+            size = os.path.getsize(os.path.join(root, fn))
+            rel = os.path.relpath(os.path.join(root, fn), SITE)
+            if size > 50 * 1024 * 1024:
+                errors.append(f"{rel} is groter dan 50 MB")
+            elif size > 1024 * 1024:
+                warnings.append(f"{rel} is {size // 1024} KB (richtlijn max. 1 MB, zie docs/MEDIA.md)")
+
+# Afspraak opdrachtgever: geen links naar de oude historiesite
+for root, _, files in os.walk(SITE):
+    for fn in files:
+        if fn.endswith((".html", ".js", ".css", ".json")):
+            p = os.path.join(root, fn)
+            with open(p, encoding="utf-8", errors="ignore") as f:
+                n = len(re.findall(r"https?://historie\.vvv-venlo\.nl", f.read()))
+            if n:
+                warnings.append(f"{os.path.relpath(p, SITE)} bevat {n} link(s) naar historie.vvv-venlo.nl")
+
+for w in warnings:
+    print("LET OP:", w)
+for e in errors:
+    print("FOUT:", e)
+print(f"{len(errors)} fout(en), {len(warnings)} waarschuwing(en)")
+sys.exit(1 if errors else 0)

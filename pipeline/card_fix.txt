@@ -1,0 +1,177 @@
+27056¦A|121.27777777777779|gelb|Yoann de Boer;A|121.27777777777779|gelb|Jeroen van de Kerkhof;A|121.27777777777779|gelb|Shelton Martis;H|59|gelbrot|Tom van Bergen
+48442¦H|121.27777777777779|gelb|Angelo Simone
+48558¦H|121.27777777777779|gelb|Willem Janssen;A|121.27777777777779|gelb|Iwan Axwijk;H|121.27777777777779|gelb|Frank van Kouwen
+48648¦H|121.27777777777779|gelb|Luwamo Garcia;H|121.27777777777779|gelb|Frank van Kouwen
+48786¦A|121.27777777777779|gelb|Willem Janssen;H|121.27777777777779|gelb|Daniël Rijaard;A|121.27777777777779|gelb|Sjors Verdellen
+56136¦H|121.27777777777779|gelb|Wasio Taiwo
+56161¦
+56216¦H|121.27777777777779|gelb|Luizinho;A|121.27777777777779|gelb|Justin Tahapary
+56229¦
+56305¦A|121.27777777777779|gelb|Sergio van Dijk;H|121.27777777777779|gelb|Edwin Linssen;A|121.27777777777779|gelb|Mark Veldmate;H|121.27777777777779|gelb|Sjors Verdellen
+56363¦H|121.27777777777779|gelb|Marc Hogervorst;A|121.27777777777779|gelb|Frank van Kouwen;A|121.27777777777779|gelb|Ahmed Ammi;H|121.27777777777779|gelb|Sander Duits;A|121.27777777777779|gelb|Sjors Verdellen
+56431¦A|121.27777777777779|gelb|Bas Jacobs;A|121.27777777777779|gelb|Karim Soltani;A|121.27777777777779|gelb|Ahmed Ammi;H|121.27777777777779|gelb|Melchior Schoenmakers
+71064¦A|33|gelb|Wouter Gudde;H|46|gelb|Peter Reekers;A|60|gelb|Olaf Lindenbergh;H|67|gelbrot|Samir El Gaaouiri;A|89|rot|Cees Toet
+71074¦H|10|gelb|Kwame Quansah;H|46|gelb|Remon de Vries;A|71|gelb|Adil Auassar;H|73|gelb|Srdjan Lakic;A|79|gelbrot|Rachid Ofrany
+71101¦A|24|gelb|Edwin Linssen;A|33|gelb|Rachid Ofrany;H|39|gelb|Rob Wielaert;A|40|gelb|Ekrem Kahya;A|90+1|gelb|Karim Soltani;H|90+1|rot|Rob Wielaert
+71150¦H|27|gelb|Edwin Linssen;H|32|gelbrot|Peter Reekers
+71222¦H|12|gelb|Peter Reekers;A|27|gelb|Jeroen Heubach;H|34|gelb|Nordin Amrabat
+918794¦H|50|gelb|René van Dieren;H|72|gelb|Michel van Guldener;A|78|gelb|Frank van Kouwen
+925792¦A|7|gelb|Paul de Lange;A|10|gelb|Dominique van Dijk;H|84|gelb|Frank van Kouwen;A|90|rot|Aaron Meijers;A|97|gelb|Cecilio Lopes;H|101|gelb|Quin Kruijsen;A|105|gelb|Jack Tuyp;A|113|gelb|Kelvin Maynard
+957518¦A|16|gelb|Ken Leemans;A|18|gelb|Michael Timisela;H|23|gelb|Mitchell Burgzorg;H|42|gelb|Mostapha El Kabir
+960663¦H|14|gelb|Ferne Snoyl;A|30|gelb|Sjors Verdellen;A|53|gelb|Michael Timisela;A|62|gelb|Achmed Ahahaoui;A|83|gelb|Gonzalo García;H|90+3|gelb|Kurt Elshot
+960712¦A|14|gelb|Patrick Paauwe;H|18|rot|Daan van Dinter;A|31|rot|Sandro Calabro;A|41|gelb|Achmed Ahahaoui;H|56|gelb|Frank Demouge
+960722¦A|29|gelb|Ken Leemans;H|37|gelb|Mike Zonneveld;A|43|gelb|Alex Nkume
+960741¦A|19|gelb|Ferry de Regt;A|55|gelb|Ken Leemans;H|56|gelb|Christian Kum;H|83|gelb|Pascal Bosschaart
+960750¦A|30|gelb|Orlando Engelaar;A|38|gelb|Ola Toivonen;H|65|gelb|Adil Auassar;A|82|gelb|Nordin Amrabat;H|86|gelb|Patrick Paauwe
+960775¦H|49|gelb|Ruud Vormer;A|56|gelb|Sjors Verdellen;H|58|gelb|Marcel de Jong;A|81|gelb|Ferry de Regt
+1039122¦H|22|gelb|Patrick Paauwe;H|37|gelb|Rick Verbeek;A|41|gelb|Nacer Chadli;H|63|gelb|Ken Leemans;H|80|gelb|Jorge Chula;A|87|gelb|Dwight Tiendalli
+1039138¦A|26|gelb|Ruud Boymans;A|31|gelb|Quin Kruijsen;A|32|gelb|Josué;H|63|gelb|Nana Asare;H|80|gelb|Mihai Neşu
+1039157¦A|62|gelb|Michael Timisela
+1039170¦A|40|gelb|Jorge Chula;A|61|gelbrot|Jorge Chula
+1039428¦A|28|gelb|Oussama Assaidi;H|36|gelb|Michael Timisela;A|55|gelb|Daryl Janmaat;A|68|gelb|Viktor Elm;H|71|gelb|Achmed Ahahaoui;H|86|gelb|Ruud Boymans
+1041111¦A|41|gelb|Ken Leemans;A|44|gelbrot|Ken Leemans;A|51|gelb|Alex Nkume;A|84|gelb|Ferry de Regt
+1094589¦A|121.27777777777779|gelb|Gène Hanssen
+1094613¦H|121.27777777777779|gelb|Patrick van Leeuwen;A|121.27777777777779|gelb|Carlos Hasselbaink;A|121.27777777777779|gelb|Harold Derix;A|121.27777777777779|gelb|Werner Smits
+1094646¦A|121.27777777777779|gelb|Werner Smits;A|121.27777777777779|gelb|Erwin Wolter
+1095970¦H|121.27777777777779|gelb|Rob van der Kaay
+1096090¦H|121.27777777777779|gelb|Rob van der Kaay
+1096176¦H|121.27777777777779|gelb|Andrey Zygmantovich;H|121.27777777777779|gelb|Ulrich Wilson;A|121.27777777777779|gelb|Stefan Venetiaan
+1096229¦
+1096961¦A|121.27777777777779|gelb|Wilbert Suvrijn;H|121.27777777777779|gelb|John Roox;H|121.27777777777779|gelb|Marcel Peters
+1097033¦H|121.27777777777779|gelb|Ton Lokhoff;A|121.27777777777779|gelb|Frans Nijssen;A|121.27777777777779|gelb|Jos Rutten;A|90|rot|Danny Hoekman
+1097078¦H|121.27777777777779|gelb|Bert Wiebing;A|121.27777777777779|gelb|René Eijer;H|121.27777777777779|gelb|Marcel van Buuren;A|121.27777777777779|gelb|Bert Verhagen
+1107717¦H|121.27777777777779|gelb|John de Wolf;A|121.27777777777779|gelb|Ger van Rosmalen
+1107871¦
+1124554¦A|27|gelb|Alex Nkume;A|59|gelb|Ferry de Regt
+1124575¦A|32|gelb|Alex Nkume
+1124589¦H|26|gelb|Bryan Linssen;H|28|gelb|Robert Cullen;A|57|gelb|Dries Mertens;H|78|gelb|Alex Nkume;H|83|rot|Marcel Meeuwis;A|90|gelb|Stanislav Manolev
+1124602¦H|22|gelb|Christian Kum;A|48|gelb|Alex Nkume;H|69|gelb|John Verhoek
+1124671¦A|38|gelb|Rogier Molhoek;A|54|gelb|Bryan Linssen
+1124761¦A|73|rot|Maya Yoshida;A|75|gelb|Ferry de Regt
+1152787¦
+1152951¦A|121.27777777777779|gelb|Frank van Kouwen;A|121.27777777777779|gelb|Frank Broers;A|121.27777777777779|gelb|Mohammed Allach
+1153689¦
+1153938¦
+1153941¦
+1153993¦
+1154014¦
+1154163¦
+1154210¦A|121.27777777777779|gelb|Michael van der Heijden;A|121.27777777777779|gelb|Dennis den Turk;H|121.27777777777779|gelb|Boy Seijkens;H|121.27777777777779|gelb|Edwin Linssen;A|121.27777777777779|gelb|Maurice Verberne;H|121.27777777777779|gelb|Sjors Verdellen
+1154230¦
+1154540¦
+1154543¦
+1154560¦
+1154569¦
+1154581¦
+1166385¦
+1166387¦H|121.27777777777779|gelb|Rob Zegers;A|121.27777777777779|gelb|Yunus Altunel;A|121.27777777777779|gelb|Juul Ellerman;A|121.27777777777779|gelb|Dennis van Es
+1172141¦H|121.27777777777779|gelb|Tycho Steegs;A|121.27777777777779|gelb|Erik Stock
+1172148¦A|121.27777777777779|gelb|Dennis van Es;H|121.27777777777779|gelb|Bas Jacobs;A|121.27777777777779|gelb|Nyron Wau;H|121.27777777777779|gelb|Ahmed Ammi
+1172192¦H|121.27777777777779|gelb|René Wessels;H|121.27777777777779|gelb|Gerben Tieltjes;A|121.27777777777779|gelb|John van Loenhout;H|121.27777777777779|gelb|Ruud Berger;A|121.27777777777779|gelb|Ken Leemans
+1172206¦H|121.27777777777779|gelb|Johan Verheyen;A|121.27777777777779|gelb|Marcel Meeuwis;A|121.27777777777779|gelb|Paul Jans;A|121.27777777777779|gelb|Ahmed Ammi;H|121.27777777777779|gelb|Alexandre Bryssinck;A|121.27777777777779|gelb|Gijs Cales;A|26|rot|Gijs Cales
+1172215¦H|121.27777777777779|gelb|Robert Loontjens
+1172340¦A|121.27777777777779|gelb|Roy Grootaert;H|121.27777777777779|gelb|Sander van Huijksloot;A|121.27777777777779|gelb|Nico Leijsten;H|121.27777777777779|gelb|Luciano van Kallen
+1172450¦H|121.27777777777779|gelb|Erik Piket;A|121.27777777777779|gelb|Ken Leemans;H|121.27777777777779|gelb|Jeroen Ketting;A|121.27777777777779|gelb|Edwin Linssen
+1172506¦
+1172532¦A|121.27777777777779|gelb|Nick Hoekstra
+1172589¦A|121.27777777777779|gelb|Boy Seijkens;A|121.27777777777779|gelb|Remco Evers;A|121.27777777777779|gelb|Oswald Snip;H|121.27777777777779|gelb|Orlando Smeekes;A|121.27777777777779|gelb|Ahmed Ammi;H|121.27777777777779|gelb|Barry de Vreede
+1172599¦A|121.27777777777779|gelb|Ralph van Dooren;H|121.27777777777779|gelb|Maurice Graef;A|121.27777777777779|gelb|John Mutsaers;A|121.27777777777779|gelb|Jack Vaessen
+1172660¦H|121.27777777777779|gelb|Ruud Verhappen;H|121.27777777777779|gelb|Oswald Snip
+1172698¦H|121.27777777777779|gelb|Michael Brunswijk;A|121.27777777777779|gelb|Ruud Verhappen;H|121.27777777777779|gelb|Fachry Tuasamu;A|78|rot|Maarten van Elst
+1172702¦H|121.27777777777779|gelb|Oswald Snip;H|121.27777777777779|gelb|Rob Zegers;H|121.27777777777779|gelb|Ruud Kool;A|121.27777777777779|gelb|Dennis Iliohan;A|121.27777777777779|gelb|Gerard Schreuder
+1172731¦A|121.27777777777779|gelb|Boy Seijkens;A|121.27777777777779|gelb|Sjors Verdellen;A|121.27777777777779|gelb|Krist Porte;H|121.27777777777779|gelb|Antoine Wellens
+1172964¦A|121.27777777777779|gelb|Geert den Ouden
+1172993¦A|121.27777777777779|gelb|Kelvin van der Horst;H|121.27777777777779|gelb|Sjors Verdellen;A|121.27777777777779|gelb|Peter Scheppink;H|121.27777777777779|gelb|Sjors Verdellen;A|121.27777777777779|gelb|Kelvin van der Horst
+1173039¦H|121.27777777777779|gelb|Erik Stock
+1173126¦A|121.27777777777779|gelb|Richard Roelofsen;H|121.27777777777779|gelb|Ruud Verhappen;H|121.27777777777779|gelb|Theo Migchelsen
+2195431¦
+2195432¦
+2195651¦H|121.27777777777779|gelb|Lesmond Prinsen;A|121.27777777777779|gelb|Dave Joosten;A|121.27777777777779|gelb|Maurice Rayer;H|121.27777777777779|gelb|Marcel Seip;A|45|rot|Rein Baart
+2195693¦H|121.27777777777779|gelb|Maurice Graef
+2195770¦H|121.27777777777779|gelb|Maurice Rayer;H|121.27777777777779|gelb|Maurice Hofman;H|121.27777777777779|gelb|Werner Smits;A|121.27777777777779|gelb|Volkan Kahraman
+2196469¦
+2196471¦
+2196472¦
+2218219¦
+2218221¦
+2222142¦
+2250361¦A|25|gelb|Niclas Heimann;A|32|gelb|Uche Nwofor;H|72|gelb|Filip Djuricic;A|73|gelb|Robert Cullen;H|80|gelb|Christian Kum
+2266343¦A|121.27777777777779|gelb|Edgar Davids;A|121.27777777777779|gelb|Michel Kreek
+2267680¦A|121.27777777777779|gelb|Juno Verberne;H|121.27777777777779|gelb|Ferdinand Hentenaar;H|121.27777777777779|gelb|Hans Mijnans
+2268755¦
+2271156¦H|121.27777777777779|gelb|Edwin Linssen;H|121.27777777777779|gelb|Maurice Rayer;A|121.27777777777779|gelb|Claus Boekweg;A|121.27777777777779|gelb|Jan Gerver;A|121.27777777777779|gelb|Marco Roelofsen;A|121.27777777777779|gelb|Arjan Bosschaart
+2313704¦H|121.27777777777779|gelbrot|Marco de Haan;A|121.27777777777779|gelb|Bert Spee;H|121.27777777777779|gelb|Marco de Haan;A|121.27777777777779|gelb|Geert Braem
+2323445¦A|23|gelb|Yuki Otsu;A|27|gelb|Oğuzhan Türk;A|55|rot|Leon de Kogel
+2323488¦H|9|gelb|Lars Nieuwpoort;A|34|gelb|Danny Post;H|70|gelb|Jason Oost;A|78|gelb|Jerold Promes;A|82|gelb|Niels Fleuren;H|90+1|gelb|Sven Nieuwpoort;A|90+1|gelb|Pim Balkestein
+2326439¦A|10|gelb|Prince Rajcomar;H|21|gelb|Norair Aslanyan;H|41|gelb|Bruno Andrade;A|63|gelb|Randy Wolters;A|66|gelb|Pim Balkestein
+2462023¦A|12|gelb|Vito van Crooij;A|26|gelb|Randy Wolters;H|50|gelb|Kevin Conboy;A|55|gelb|Niels Fleuren;A|60|gelbrot|Vito van Crooij;H|74|gelb|Gregor Breinburg;A|74|gelb|Melvin Platje
+2462136¦A|44|gelb|Danny Post;A|66|gelb|Vito van Crooij;H|77|gelb|Sander Keller;A|83|gelb|Gianluca Nijholt
+2462203¦H|33|gelb|Gavin Vlijter;A|66|gelb|Niels Fleuren;H|80|gelb|Jordie Briels
+2591383¦H|121.27777777777779|gelb|Jan Korte
+2591570¦A|121.27777777777779|gelb|Izac Nunumete
+2594251¦A|22|gelb|Tibeau Swinnen;H|23|gelb|Gianluca Nijholt;H|82|gelb|Niels Fleuren
+2594298¦H|30|gelb|Derre Kwee;H|38|gelb|Tim Siekman;A|40|gelb|Ralf Seuntjens;H|56|gelbrot|Tim Siekman
+2594323¦A|53|gelb|Menno Koch;A|85|gelb|Kenneth Paal;H|90+2|gelb|Quin Kruijsen;H|90+2|gelb|Johnatan Opoku;H|90+5|gelbrot|Johnatan Opoku
+2594460¦H|52|gelb|Johnatan Opoku;A|53|gelb|Tom Overtoom;H|68|gelb|Mitchel Paulissen
+2611975¦A|121.27777777777779|gelb|Hugo Lenkens;H|121.27777777777779|gelb|Robin van der Laan;H|121.27777777777779|gelb|Eddy Ridderhof;A|121.27777777777779|gelb|John Roox;H|121.27777777777779|gelb|Frank Roosa
+2616971¦H|121.27777777777779|gelb|John Roox;A|121.27777777777779|gelb|Brian Tevreden;A|121.27777777777779|gelb|Richard Plug;H|121.27777777777779|gelb|Maurice Rayer;A|121.27777777777779|gelb|Alami Ahannach
+2619514¦A|121.27777777777779|gelb|Richard Custers;A|121.27777777777779|gelb|John Willems;A|121.27777777777779|gelb|Ronald Borrenbergs;H|54|rot|Jos van Aerts
+2621679¦A|121.27777777777779|gelb|Ahmed Ammi
+2621724¦A|121.27777777777779|gelb|Frank Demouge;A|121.27777777777779|gelb|Lorenzo Rimkus;A|121.27777777777779|gelb|Jordens Peters;H|121.27777777777779|gelb|Frank van Kouwen;H|121.27777777777779|gelb|Leon Kantelberg;H|121.27777777777779|gelb|Rachid Ofrany;A|49|gelbrot|Lorenzo Rimkus
+2622072¦A|121.27777777777779|gelb|Hennie de Romijn;H|121.27777777777779|gelb|Juno Verberne;A|121.27777777777779|gelb|Michel Adam;H|65|rot|John Roox
+2706270¦A|19|gelb|Johnatan Opoku;A|55|gelb|Vito van Crooij
+2706323¦H|29|gelb|Danny Post;H|45+1|gelb|Vito van Crooij;A|49|gelb|Gillian Justiana
+2706395¦A|9|gelb|Robbie Haemhouts;H|26|gelb|Vito van Crooij;H|33|gelb|Moreno Rutten;A|53|gelb|Bart Meijers;A|66|gelb|Cyriel Dessers
+2706415¦A|30|gelb|Vito van Crooij;H|39|gelb|Fred Benson;H|45+2|gelb|Steef Nieuwendaal
+2706434¦A|40|gelb|Vito van Crooij;H|44|gelb|Dario Van den Buijs;H|60|gelb|Fries Deschilder;H|60|gelbrot|Dario Van den Buijs
+2763361¦A|5|gelb|Roel Janssen;A|44|gelb|Nils Röseler;A|86|gelb|Vito van Crooij
+2864997¦A|17|gelb|Matthijs de Ligt;H|17|gelb|Tarik Tissoudali;H|45+1|gelb|Ralf Seuntjens;H|64|gelb|Clint Leemans
+2888331¦H|36|gelb|Moreno Rutten;A|41|gelb|Danny Holla;A|59|gelb|Adam Maher;H|65|gelb|Torino Hunte;H|68|gelb|Danny Post;H|80|gelb|Vito van Crooij
+2950337¦A|33|gelb|Roel Janssen;A|53|gelb|Clint Leemans;A|61|gelb|Vito van Crooij
+3077254¦H|7|gelb|Jerold Promes;H|30|gelb|Nils Röseler;H|53|gelb|Jay-Roy Grot;H|79|gelb|Lars Unnerstall;H|90+1|rot|Peter van Ooijen
+3077277¦H|45+2|gelb|Jake Clarke-Salter;A|45+2|gelb|Christian Kum;H|52|gelb|Martin Ødegaard;A|82|gelb|Patrick Joosten;H|90|gelb|Navarone Foor
+3097393¦H|38|gelb|Jedsel Markes;H|73|gelb|Sam Kloos
+3124133¦A|121.27777777777779|gelb|Ruben Klaver;H|121.27777777777779|gelb|Remco Schol;A|121.27777777777779|gelb|Folkert Velten;H|121.27777777777779|gelb|Winston Bakboord
+3124200¦A|121.27777777777779|gelb|Maurice Rayer;A|121.27777777777779|gelb|Maurice Graef;A|121.27777777777779|gelb|Remco Schol
+3124216¦A|121.27777777777779|gelb|Dennis de Bruin;H|121.27777777777779|gelb|Maurice Graef;A|121.27777777777779|gelb|Purrel Fränkel
+3124303¦A|121.27777777777779|gelb|Mauricio Cabeza;A|121.27777777777779|gelb|Stanley Strobbe;H|65|rot|Michael Evans
+3124336¦H|121.27777777777779|gelb|Marcel Cas;A|121.27777777777779|gelb|Roël Liefden
+3124352¦A|121.27777777777779|gelb|Edgar van der Roer;A|121.27777777777779|gelb|Barry de Vreede;A|121.27777777777779|gelb|Marco Meijer;A|121.27777777777779|gelb|Virgilio Teixeira;H|121.27777777777779|gelb|Remco Schol
+3124373¦A|121.27777777777779|gelb|Dogan Corneille;A|121.27777777777779|gelb|Pol van Boekel;H|121.27777777777779|gelb|Arend Regeer
+3124408¦A|121.27777777777779|gelb|Edward Linskens;H|121.27777777777779|gelb|Dennis van Es;A|121.27777777777779|gelb|Winston Bakboord;A|85|gelbrot|Winston Bakboord
+3216069¦A|53|gelb|Danny Post;H|53|gelb|Erik Falkenburg;A|70|gelbrot|Danny Post;A|72|gelb|Jerome Sinclair;H|81|gelb|Dion Malone;A|85|gelb|Christian Kum;H|90+1|gelb|John Goossens
+3216134¦H|49|gelb|Christian Kum;A|63|gelb|Nicolai Jørgensen;H|68|gelbrot|Christian Kum;H|86|gelb|Danny Post
+3216202¦A|35|gelb|Lee Cattermole;H|36|gelb|Richard van der Venne;A|36|gelb|Thorsten Kirschbaum;A|72|gelb|Danny Post;H|90+3|gelb|Sylla Sow
+3216228¦A|5|gelb|Robin Pröpper;A|76|gelb|Tim Breukers;H|90+3|gelb|Roel Janssen;A|90+6|gelb|Jeremy Cijntje
+3450693¦A|62|gelb|Armando Broja
+3450793¦H|45|gelb|Bryan Smeets;A|56|gelb|Danny Post;A|70|gelb|Vito van Crooij;H|76|gelb|Tom Beugelsdijk;A|77|gelb|Anastasios Donis;A|90|gelb|Zinédine Machach
+3596169¦
+3596287¦H|25|gelb|Tobias Pachonik;A|34|gelb|Siebe Horemans;H|52|gelb|Sven Braken;A|52|gelb|Michael Chacón;A|90|gelb|Redouan El Yaakoubi
+3853063¦H|8|gelb|Anass Najah;H|69|gelb|Anwar Bensabouh;A|74|gelb|Simon Janssen;H|84|gelb|Cain Seedorf;A|88|gelb|Joep Kluskens
+4098226¦H|62|gelb|Roel Janssen;A|90|gelb|Wesley Spieringhs
+4098257¦H|42|gelb|Jari Vlak;A|45+2|gelb|Martijn Berden;H|45+3|gelb|Maikel Kieftenbeld;A|45+3|gelb|Roel Janssen;A|90+5|gelb|Jan de Boer
+4098293¦H|18|gelb|Joep Kluskens;A|39|gelb|Başar Önal;H|51|gelb|Roel Janssen;A|52|rot|Simon Colyn;A|80|gelb|Jeffry Fortes
+4098304¦H|14|gelb|Simon Janssen;H|78|gelb|Richard Sedlacek;A|81|gelb|Boy Kemper;A|90+3|gelb|Tom Boere
+4098317¦H|45+2|gelb|Jorginho Soares;H|45+6|gelb|Robin Polley;A|47|gelb|Roel Janssen;A|61|gelb|Dylan Timber;H|81|gelb|Mees Kaandorp;H|83|gelbrot|Mees Kaandorp
+4098327¦H|24|gelb|Yaël Gil y Muiños;H|68|gelb|Koen Jansen;H|74|gelb|Mylian Jiménez;A|74|gelb|Michalis Kosidis;A|86|gelb|Roel Janssen;H|89|gelb|Tim van den Heuvel
+4098337¦A|32|gelb|Soulyman Allouch;H|37|gelb|Mawouna Amevor;A|63|gelb|Roel Janssen
+4098398¦A|57|gelb|Simon Janssen;H|82|gelb|Remco Balk;H|90+2|gelb|Fedde de Jong
+4098422¦H|77|gelb|Matisse Didden;H|81|gelb|Orhan Džepar;H|90+3|gelb|Calvin Raatsie;H|90+7|gelb|Arjen van der Heide;A|90+7|gelb|Pepijn Doesburg
+4098500¦A|8|gelb|Simon Janssen
+4098526¦A|27|gelb|Rick Ketting;A|73|gelb|Levi Smans;A|74|gelb|Roel Janssen;A|74|gelbrot|Roel Janssen;H|83|gelb|Elso Brito;H|90+3|gelb|Antef Tsoungui
+4098547¦H|40|gelb|Rick Ketting;H|44|rot|Robert Klaasen;H|62|gelb|Levi Smans;A|65|gelb|Jesse Bosch;H|90+1|gelb|Simon Janssen
+4371308¦A|23|gelb|Maikel Kieftenbeld;H|28|gelb|Tim Braem;A|41|gelb|Thomas Poll;H|43|gelb|Jan de Boer;H|45+1|gelb|Simon Janssen;A|68|gelb|Michael de Leeuw;A|71|gelb|Mark Diemers
+4371326¦H|17|gelb|Roel Janssen;H|59|gelb|Lasse Wehmeyer;H|77|gelb|Tim Braem;A|89|gelb|Ryan Leijten;H|90+3|gelb|Simon Janssen
+4371333¦A|34|gelb|Jevon Simons;H|44|gelb|Diego van Zutphen;A|56|gelb|Sven van der Plas;A|58|gelb|Madi Monamay;H|88|gelb|Roel Janssen
+4371341¦A|38|gelb|Simon Janssen
+4371358¦H|35|gelb|Max de Waal;H|50|gelb|Konstantinos Doumtsios
+4371372¦H|79|gelb|Bilal Ould-Chikh;A|87|gelb|Paul Pöpperl;A|90+4|gelb|Lasse Wehmeyer
+4371401¦A|26|gelb|Roel Janssen;H|30|gelb|Enrik Ostrc;A|39|gelb|Simon Janssen;H|53|gelb|Bryan van Hove
+4371420¦H|37|gelb|Özgür Aktaş;H|64|gelb|Camil Mmaee;A|79|gelb|Roel Janssen;H|83|gelb|Wout Coomans;A|90+1|rot|Roel Janssen
+4371438¦H|4|gelb|Gabin Blancquart;H|62|gelb|Roel Janssen;A|79|gelb|Mike te Wierik
+4371439¦A|23|gelb|Thijme Verheijen;A|86|gelb|Paul Pöpperl
+4371453¦H|44|gelb|Gabin Blancquart;A|55|gelb|Joshua Zimmerman;H|79|gelb|Simon Janssen;A|87|gelb|Mauresmo Hinoke;A|90|gelb|Xander Lambrix
+4371474¦H|45|gelb|Roel Janssen;A|81|gelb|Siem de Moes;H|89|gelb|Paul Pöpperl;A|90+4|gelb|Lance Duijvestijn
+4371548¦A|25|gelb|Lucas Jetten;H|67|gelb|Sylian Mokono;A|70|gelb|Rida Chahid
+4642476¦A|33|gelb|Isaac Babadi;A|69|gelb|Eus Waayers;A|83|gelb|Robin van Duiven;A|90+5|gelb|Fabian Merién
+4642501¦A|18|gelb|Pol Llonch

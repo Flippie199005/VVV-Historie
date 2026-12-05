@@ -1,0 +1,41 @@
+# clubkleuren (shirtkleuren, geen logo's): naam|achtergrond|tekst
+ADO Den Haag|#0a7a3d|#ffd200
+AZ|#d4001a|#ffffff
+Ajax|#ffffff|#d2122e
+Blauw Wit|#0b3d91|#ffffff
+De Graafschap|#0b5fa5|#ffffff
+De Volewijckers|#0a7a3d|#ffffff
+Excelsior|#d4001a|#0b0b0b
+FC Den Bosch|#0b5fa5|#ffffff
+FC Dordrecht|#d4001a|#ffffff
+FC Eindhoven|#0b5fa5|#ffffff
+FC Emmen|#d4001a|#ffffff
+FC Groningen|#0a7a3d|#ffffff
+FC Twente|#d4001a|#ffffff
+FC Utrecht|#d4001a|#ffffff
+FC Volendam|#f57f00|#ffffff
+Feyenoord|#d4001a|#ffffff
+Fortuna Sittard|#ffd200|#0a7a3d
+Go Ahead Eagles|#d4001a|#ffd200
+Heracles Almelo|#0b0b0b|#ffffff
+Jong AZ|#d4001a|#ffffff
+Jong Ajax|#ffffff|#d2122e
+Jong FC Twente|#d4001a|#ffffff
+Jong FC Utrecht|#d4001a|#ffffff
+Jong Feyenoord|#d4001a|#ffffff
+Jong PSV|#d4001a|#ffffff
+MVV Maastricht|#d4001a|#ffffff
+NAC Breda|#ffd200|#0b0b0b
+NEC|#0b0b0b|#d4001a
+PEC Zwolle|#0b5fa5|#ffffff
+PSV|#d4001a|#ffffff
+RKC Waalwijk|#ffd200|#0b3d91
+Roda JC Kerkrade|#ffd200|#0b0b0b
+SC Cambuur|#ffd200|#0b5fa5
+SC Heerenveen|#0b5fa5|#ffffff
+SC Veendam|#ffd200|#0b0b0b
+Sparta Rotterdam|#d4001a|#ffffff
+Telstar|#ffffff|#d4001a
+Vitesse|#ffd200|#0b0b0b
+Willem II|#d4001a|#ffffff
+Xerxes|#0b0b0b|#ffffff

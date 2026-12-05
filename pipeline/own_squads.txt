@@ -1,0 +1,33 @@
+# eigen selectielijsten: seizoen|rugnummer|naam|positie   (bron per seizoen in regel '#src seizoen|bron')
+#src 1976-1977|krant (selectieoverzicht met leeftijden)
+1976-1977||Klaus Berkigt|
+1976-1977||Henri Brunenberg|
+1976-1977||Leo Cordang|
+1976-1977||Marinus van Dinter|
+1976-1977||Jacques Hermans|
+1976-1977||Mikan Jovanovic|
+1976-1977||Jos Klingen|
+1976-1977||Joop de Klerk|
+1976-1977||Gerrit Kramer|
+1976-1977||Stefan Kurcinac|
+1976-1977||Piet Pala|
+1976-1977||Ger van Rosmalen|
+1976-1977||Rob van Soest|
+1976-1977||Eddy Sobczak|
+1976-1977||Marty van den Tillaar|
+1976-1977||Jan Verbong|
+1976-1977||Huub Vercoulen|
+1976-1977||Henk Verheezen|
+1976-1977||Jochen Vieten|
+1976-1977||Albert van der Weide|
+1976-1977||H. Wouter|
+1976-1977||T. Hol|
+1976-1977||Harrie Schreurs|
+1976-1977||Rob Monnee|
+1976-1977||Huib Janssen|
+1976-1977||Tom Tullemans|
+1976-1977||Frans Nijssen|
+1976-1977||Henk Janssen|
+1976-1977||Kurt Rettkowski|
+1976-1977||Gerrie de Jonge|
+1976-1977||Hennie Ardesch|

@@ -1,0 +1,1131 @@
+{
+ "1976-08-10|Borussia Mönchengladbach": {
+  "a": 9000,
+  "ev": [
+   {
+    "m": "1",
+    "p": "Del'Haye",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "67",
+    "p": "Bonhof",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "71",
+    "p": "Hannes",
+    "s": [
+     0,
+     3
+    ],
+    "v": 0
+   },
+   {
+    "m": "75",
+    "pn": "Albert van der Weide",
+    "s": [
+     1,
+     3
+    ],
+    "v": 1
+   },
+   {
+    "m": "81",
+    "p": "Del'Haye",
+    "s": [
+     1,
+     4
+    ],
+    "v": 0
+   },
+   {
+    "m": "88",
+    "pn": "Stefan Kurcinac",
+    "s": [
+     2,
+     4
+    ],
+    "v": 1
+   }
+  ],
+  "note": "Teleurstellend duel. Del'Haye scoorde in de eerste minuut tegen een zwak georganiseerde VVV-defensie. Halverwege de tweede helft maakte nieuwe doelman Hennie Ardesch bij zijn eerste belangrijke optreden een fout bij een harde schuiver van Bonhof (0-2); enkele minuten later kopte invaller Hannes 0-3. Van der Weide deed iets terug, Del'Haye maakte de vierde, en Kurcinac verkleinde twee minuten voor tijd tot 2-4. Bron: krantenverslagen.",
+  "tr": "Rob Baan",
+  "rf": "Frans Derks"
+ },
+ "1976-08-07|FC Barcelona": {
+  "a": 20000,
+  "ev": [
+   {
+    "m": "6",
+    "p": "Johan Cruijff",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "49",
+    "p": "Johan Neeskens",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "59",
+    "pn": "Jacques Hermans",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1
+   }
+  ],
+  "cd": [
+   {
+    "m": "35",
+    "p": "De la Cruz",
+    "v": 0,
+    "k": "y"
+   },
+   {
+    "m": "66",
+    "p": "Migueli",
+    "v": 0,
+    "k": "y"
+   }
+  ],
+  "note": "Laatste oefenwedstrijd van Barcelona in Nederland, in een uitverkocht stadion met ongeveer 20.000 toeschouwers (het krantenverslag noemt 17.000). Gerrie de Jonge werd in de rust vervangen door Jan Verbong. In de 66e minuut miste Albert van der Weide een strafschop voor FC VVV. Scheidsrechter Jan Keizer gaf geel aan De la Cruz (kort voor rust) en aan Migueli (na zijn klap aan Mikan Jovanovic bij de strafschop); de kaartminuten zijn daaruit afgeleid. Opstelling Barcelona: Mora; Ramos, Migueli (Albadalejo), Olmo, De la Cruz; Macizo, Neeskens (Artola), Marcial; Rexach, Cruyff, Botella (Clares). Bron: krantenverslagen.",
+  "lu": [
+   [
+    "Eddy Sobczak",
+    1
+   ],
+   [
+    "Huub Vercoulen",
+    1
+   ],
+   [
+    "Jacques Hermans",
+    1,
+    1
+   ],
+   [
+    "Rob Monnee",
+    1
+   ],
+   [
+    "Gerrit Kramer",
+    1
+   ],
+   [
+    "Marinus van Dinter",
+    1
+   ],
+   [
+    "Ger van Rosmalen",
+    1
+   ],
+   [
+    "Albert van der Weide",
+    1
+   ],
+   [
+    "Stefan Kurcinac",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Gerrie de Jonge",
+    1,
+    0,
+    0,
+    0,
+    "U46"
+   ],
+   [
+    "Mikan Jovanovic",
+    1
+   ],
+   [
+    "Joop de Klerk",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ],
+   [
+    "Jan Verbong",
+    0,
+    0,
+    0,
+    0,
+    "I46"
+   ]
+  ],
+  "src_lu": "krant",
+  "tr": "Rob Baan",
+  "rf": "Jan Keizer"
+ },
+ "1976-08-15|Wageningen": {
+  "a": 1500,
+  "ev": [
+   {
+    "m": "12",
+    "p": "Groenendijk",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "35",
+    "p": "Frandsen",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "48",
+    "pn": "Stefan Kurcinac",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1
+   },
+   {
+    "m": "89",
+    "p": "Budding",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "note": "Eerstedivisieclub Wageningen won met 3-1 van eredivisionist FC VVV. Scheidsrechter: Jonker. Toeschouwers: 1.500. Bron: krantenverslag.",
+  "tr": "Rob Baan"
+ },
+ "1976-08-01|Fortuna Düsseldorf": {
+  "a": 5500,
+  "tr": "Rob Baan",
+  "ev": [
+   {
+    "m": "21",
+    "p": "Allofs",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "24",
+    "pn": "Joop de Klerk",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1
+   },
+   {
+    "m": "59",
+    "p": "Hickersberger",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "84",
+    "pn": "Stefan Kurcinac",
+    "s": [
+     2,
+     2
+    ],
+    "v": 1
+   },
+   {
+    "m": "",
+    "pn": "Mikan Jovanovic",
+    "s": [
+     3,
+     2
+    ],
+    "v": 1
+   }
+  ],
+  "note": "Eredivisiedebutant FC VVV won op eigen veld van Bundesligaclub Fortuna Düsseldorf. De Oostenrijkse international Hickersberger gaf Fortuna in de tweede helft de leiding, maar in de laatste zes minuten zorgden de Joegoslaven Kurcinac en Jovanovic voor een tamelijk verrassende 3-2 zege. Scheidsrechter: Berrevoets. De minuut van het winnende doelpunt van Jovanovic staat niet in de verslagen. Bron: krantenverslagen.",
+  "ht": "1-1"
+ },
+ "1976-06-10|Fortuna Sittard": {
+  "lu": [
+   [
+    "Eddy Sobczak",
+    1,
+    0,
+    1
+   ],
+   [
+    "Huub Vercoulen",
+    1,
+    0,
+    0,
+    0,
+    "U70"
+   ],
+   [
+    "Jos Klingen",
+    1
+   ],
+   [
+    "Marinus van Dinter",
+    1
+   ],
+   [
+    "Gerrit Kramer",
+    1
+   ],
+   [
+    "Piet Pala",
+    1
+   ],
+   [
+    "Albert van der Weide",
+    1
+   ],
+   [
+    "Ger van Rosmalen",
+    1
+   ],
+   [
+    "Stefan Kurcinac",
+    1,
+    1
+   ],
+   [
+    "Mikan Jovanovic",
+    1
+   ],
+   [
+    "Marty van den Tillaar",
+    1,
+    0,
+    0,
+    0,
+    "U46"
+   ],
+   [
+    "Jacques Hermans",
+    0,
+    0,
+    0,
+    0,
+    "I70"
+   ],
+   [
+    "Jan Verbong",
+    0,
+    1,
+    0,
+    0,
+    "I46"
+   ]
+  ],
+  "note": "Scheidsrechter: Weerink. Sobczak kreeg geel voor het van achteren ten val brengen van Prauser terwijl het spel dood was. Opstelling Fortuna SC: Van Sintfiet; De Neeling (59. Zuidersma), Ernst (63. Bereklauw), Roemgens en Aben; Titaley, Pfennings en Van Huissteden; Erkens, Prauser en Bohnen. Het krantenverslag noemt 17.300 toeschouwers en de doelpuntminuten 13, 71 en 81. Bron: krantenverslag."
+ },
+ "1976-07-24|Limburgia": {
+  "tr": "Rob Baan",
+  "ev": [
+   {
+    "m": "",
+    "pn": "Joop de Klerk",
+    "v": 1
+   },
+   {
+    "m": "",
+    "pn": "Mikan Jovanovic",
+    "v": 1
+   },
+   {
+    "m": "",
+    "pn": "Marinus van Dinter",
+    "v": 1
+   },
+   {
+    "m": "",
+    "p": "Heemskerk",
+    "v": 0
+   }
+  ],
+  "note": "FC VVV, de nieuwe eredivisieclub, versloeg zondagamateurkampioen Limburgia. Doelpuntenmakers: De Klerk, Jovanovic en Van Dinter (in de krant: Van Dinther) voor VVV, Heemskerk voor Limburgia. Volgorde en minuten van de doelpunten staan niet in het verslag. Bron: krantenverslag. Gespeeld in Sevenum."
+ },
+ "1976-08-04|Tiglieja": {
+  "a": 1500,
+  "tr": "Rob Baan",
+  "ev": [
+   {
+    "m": "27",
+    "pn": "Joop de Klerk",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1
+   },
+   {
+    "m": "39",
+    "pn": "Mikan Jovanovic",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1
+   },
+   {
+    "m": "50",
+    "pn": "Marinus van Dinter",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1
+   },
+   {
+    "m": "60",
+    "p": "Probst",
+    "s": [
+     1,
+     3
+    ],
+    "v": 0
+   },
+   {
+    "m": "65",
+    "pn": "Albert van der Weide",
+    "s": [
+     1,
+     4
+    ],
+    "v": 1
+   }
+  ],
+  "note": "Eredivisienieuweling FC VVV versloeg de amateurclub Tiglieja. Bron: krantenverslagen."
+ },
+ "1977-08-02|1. FC Köln": {
+  "a": 9000,
+  "ht": "0-0",
+  "ev": [
+   {
+    "m": "65",
+    "pn": "Jacques Hermans",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1
+   },
+   {
+    "m": "69",
+    "pn": "Kurt Rettkowski",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1
+   }
+  ],
+  "note": "Scheidsrechter: Wellinga. Toeschouwers: 9.000. Wisseltijden niet bekend.",
+  "tr": "Rob Baan",
+  "lu": [
+   [
+    "Jochen Vieten",
+    1
+   ],
+   [
+    "Peter Franken",
+    1
+   ],
+   [
+    "Rob Monnee",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Kurt Rettkowski",
+    1,
+    1
+   ],
+   [
+    "Ger van Rosmalen",
+    1
+   ],
+   [
+    "Piet Pala",
+    1
+   ],
+   [
+    "André Oostrom",
+    1
+   ],
+   [
+    "Albert van der Weide",
+    1
+   ],
+   [
+    "Stefan Kurcinac",
+    1
+   ],
+   [
+    "Lorenz Hilkes",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Gerrie de Jonge",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Jacques Hermans",
+    0,
+    1,
+    0,
+    0,
+    "I"
+   ],
+   [
+    "Mikan Jovanovic",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ],
+   [
+    "Henk Janssen",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ]
+  ],
+  "src_lu": 1
+ },
+ "1976-08-22|Roda JC Kerkrade": {
+  "a": 17500,
+  "note": "Scheidsrechter: Keizer. Roda JC-verdediger Ziegler kreeg in de 4e minuut een officiële waarschuwing wegens ruw spel.",
+  "ht": "1-1"
+ },
+ "1976-08-29|De Graafschap": {
+  "a": 5000,
+  "note": "Scheidsrechter: Berrevoets.",
+  "ht": "0-0"
+ },
+ "1976-09-01|AZ": {
+  "a": 10000,
+  "note": "Scheidsrechter: De Bruin.",
+  "ht": "0-0",
+  "ev": [
+   {
+    "m": "66",
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Kurt Rettkowski",
+    "f": "pen"
+   }
+  ]
+ },
+ "1976-09-05|Haarlem": {
+  "a": 8000,
+  "note": "Scheidsrechter: Van Ettekoven.",
+  "ht": "0-0"
+ },
+ "1976-09-19|ADO Den Haag": {
+  "a": 3000,
+  "note": "Scheidsrechter: Beukman.",
+  "ht": "1-1"
+ },
+ "1976-09-26|Sparta Rotterdam": {
+  "a": 15000,
+  "note": "Scheidsrechter: Ram.",
+  "ht": "1-1",
+  "ev": [
+   {
+    "m": "25",
+    "p": "Frank Weerdenburg",
+    "v": 0,
+    "s": [
+     0,
+     1
+    ]
+   },
+   {
+    "m": "53",
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Albert van der Weide"
+   },
+   {
+    "m": "90+2",
+    "p": "Arie van Staveren",
+    "v": 0,
+    "s": [
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ "1976-10-03|Ajax": {
+  "a": 8000,
+  "note": "Scheidsrechter: Keizer."
+ },
+ "1976-11-21|ADO Den Haag": {
+  "a": 6000,
+  "note": "Scheidsrechter: Vervoort. Gele kaart voor Aad Kila (FC Den Haag), die Pala provoceerde; Pala sloeg hem en kreeg rood.",
+  "ht": "1-0",
+  "ev": [
+   {
+    "m": "34",
+    "p": "Henk van Leeuwen",
+    "v": 0,
+    "s": [
+     1,
+     0
+    ]
+   },
+   {
+    "m": "55",
+    "p": "Aad Mansveld",
+    "v": 0,
+    "s": [
+     2,
+     0
+    ]
+   },
+   {
+    "m": "69",
+    "p": "Roger Albertsen",
+    "v": 0,
+    "s": [
+     3,
+     0
+    ]
+   }
+  ]
+ },
+ "1976-11-28|Go Ahead Eagles": {
+  "a": 8500,
+  "note": "Scheidsrechter: De Bruin.",
+  "ht": "2-0",
+  "ev": [
+   {
+    "m": "21",
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Dick Advocaat",
+    "f": "pen"
+   },
+   {
+    "m": "36",
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "pn": "Ger van Rosmalen"
+   }
+  ]
+ },
+ "1977-05-08|Feyenoord": {
+  "a": 24000,
+  "ht": "1-0"
+ },
+ "1977-05-15|FC Amsterdam": {
+  "a": 5000,
+  "note": "Hennie Ardesch stond in het doel voor de aan zijn lies geopereerde Jochen Vieten."
+ },
+ "1976-10-07|SV Venray": {
+  "a": 2000,
+  "ev": [
+   {
+    "m": "25",
+    "pn": "Joop de Klerk",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1
+   },
+   {
+    "m": "30",
+    "p": "Zef Keijsers",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "38",
+    "pn": "Mikan Jovanovic",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1
+   },
+   {
+    "m": "40",
+    "pn": "Jos Klingen",
+    "s": [
+     1,
+     3
+    ],
+    "v": 1,
+    "f": "pen"
+   },
+   {
+    "m": "50",
+    "pn": "Stefan Kurcinac",
+    "s": [
+     1,
+     4
+    ],
+    "v": 1
+   },
+   {
+    "m": "70",
+    "pn": "Jan Verbong",
+    "s": [
+     1,
+     5
+    ],
+    "v": 1
+   },
+   {
+    "m": "75",
+    "pn": "Gerrie de Jonge",
+    "s": [
+     1,
+     6
+    ],
+    "v": 1
+   },
+   {
+    "m": "85",
+    "pn": "Rob Monnee",
+    "s": [
+     1,
+     7
+    ],
+    "v": 1
+   }
+  ],
+  "lu": [
+   [
+    "Jochen Vieten",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Huub Vercoulen",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Jacques Hermans",
+    1
+   ],
+   [
+    "Jos Klingen",
+    1,
+    1
+   ],
+   [
+    "Gerrit Kramer",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Jan Verbong",
+    1,
+    1
+   ],
+   [
+    "Piet Pala",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Marinus van Dinter",
+    1
+   ],
+   [
+    "Joop de Klerk",
+    1,
+    1,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Mikan Jovanovic",
+    1,
+    1
+   ],
+   [
+    "Gerrie de Jonge",
+    1,
+    1
+   ],
+   [
+    "Tom Tullemans",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ],
+   [
+    "Rob Monnee",
+    0,
+    1,
+    0,
+    0,
+    "I"
+   ],
+   [
+    "Ger van Rosmalen",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ],
+   [
+    "Stefan Kurcinac",
+    0,
+    1,
+    0,
+    0,
+    "I"
+   ],
+   [
+    "Henri Brunenberg",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ]
+  ],
+  "src_lu": 1,
+  "note": "Vriendschappelijke wedstrijd tegen derdeklasser Venray, in Venray. Wisseltijden niet bekend."
+ },
+ "1977-03-27|Lierse SK": {
+  "a": 2000,
+  "ht": "1-1",
+  "ev": [
+   {
+    "pn": "Stefan Kurcinac",
+    "v": 1
+   },
+   {
+    "pn": "Stefan Kurcinac",
+    "v": 1
+   },
+   {
+    "pn": "Stefan Kurcinac",
+    "v": 1
+   }
+  ],
+  "note": "Kurcinac maakte alle drie de doelpunten van VVV. Volgorde en minuten niet bekend."
+ },
+ "1976-08-25|NEC": {
+  "note": "Scheidsrechter: Weerink."
+ },
+ "1976-09-12|PSV": {
+  "note": "Scheidsrechter: Mulder.",
+  "ht": "1-0"
+ },
+ "1976-10-17|NAC Breda": {
+  "note": "Scheidsrechter: Draaisma. VVV speelde zonder de geblesseerde doelman Eddy Sobczak en de geschorste Albert van der Weide.",
+  "ht": "0-1"
+ },
+ "1976-10-24|FC Eindhoven": {
+  "note": "Scheidsrechter: Corver. Gele kaart voor Savic (Eindhoven)."
+ },
+ "1976-10-31|FC Twente": {
+  "note": "Scheidsrechter: Van Ettekoven.",
+  "ht": "1-0",
+  "ev": [
+   {
+    "m": "33",
+    "p": "Ab Gritter",
+    "v": 0,
+    "s": [
+     1,
+     0
+    ]
+   },
+   {
+    "m": "53",
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Stefan Kurcinac"
+   },
+   {
+    "m": "81",
+    "p": "Kick van der Vall",
+    "v": 0,
+    "s": [
+     2,
+     1
+    ],
+    "f": "pen"
+   },
+   {
+    "m": "86",
+    "p": "Piet Wildschut",
+    "v": 0,
+    "s": [
+     3,
+     1
+    ]
+   }
+  ]
+ },
+ "1976-11-07|FC Utrecht": {
+  "note": "Scheidsrechter: Keizer.",
+  "ht": "0-3"
+ },
+ "1976-11-14|Telstar": {
+  "note": "Scheidsrechter: Van Dijken.",
+  "ht": "1-1"
+ },
+ "1976-12-12|FC Amsterdam": {
+  "note": "Scheidsrechter: Corver.",
+  "ht": "2-1"
+ },
+ "1976-12-19|Feyenoord": {
+  "note": "Scheidsrechter: Mulder.",
+  "ht": "1-0"
+ },
+ "1977-02-06|Haarlem": {
+  "note": "Scheidsrechter: Derks."
+ },
+ "1977-04-24|Telstar": {
+  "note": "Scheidsrechter: Derks. Mikan Jovanovic ontbrak nog altijd."
+ },
+ "1976-07-25|RK DEV": {
+  "note": "Gespeeld in Arcen."
+ },
+ "1977-02-27|ADO Den Haag": {
+  "ht": "2-0",
+  "ev": [
+   {
+    "m": "29",
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Gerrie de Jonge"
+   },
+   {
+    "m": "45",
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "pn": "Mikan Jovanovic"
+   }
+  ]
+ },
+ "1976-12-29|Swift": {
+  "ev": [
+   {
+    "m": "3",
+    "p": "Noud Nelissen",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "pn": "Jan Verbong",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1
+   },
+   {
+    "p": "Wim Schwillens",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "p": "Brouwers",
+    "s": [
+     2,
+     2
+    ],
+    "v": 1,
+    "f": "ed"
+   },
+   {
+    "p": "Bergs",
+    "s": [
+     3,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "p": "Ben Janssen",
+    "s": [
+     4,
+     2
+    ],
+    "v": 0
+   }
+  ],
+  "note": "Gespeeld in Roermond tegen eersteklasser Swift '36."
+ },
+ "1977-01-16|NEC": {
+  "ev": [
+   {
+    "m": "35",
+    "p": "Eugène Marijnissen",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "p": "Hendriks",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "f": "ed"
+   }
+  ],
+  "note": "Marijnissen scoorde ongeveer tien minuten voor rust; de minuut van het eigen doelpunt van Hendriks is niet bekend."
+ },
+ "2026-12-04|Vitesse": {
+  "ev": [
+   {
+    "m": "8",
+    "pn": "Lars de Blok",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "f": "pen"
+   },
+   {
+    "m": "61",
+    "p": "Youssef Ouallil",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "70",
+    "pn": "Alex Schalk",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1
+   },
+   {
+    "m": "76",
+    "pn": "Alex Schalk",
+    "s": [
+     1,
+     3
+    ],
+    "v": 1
+   },
+   {
+    "m": "86",
+    "p": "Jeredy Hilterman",
+    "s": [
+     2,
+     3
+    ],
+    "v": 0
+   }
+  ],
+  "note": "De aftrap werd ongeveer drie kwartier uitgesteld nadat Vitesse-supporters vuurwerk hadden afgestoken en het stadion vol rook stond. In blessuretijd werd een doelpunt van Jeredy Hilterman afgekeurd wegens buitenspel. 259 VVV-supporters reisden mee. Alex Schalk scoorde twee keer bij zijn rentree."
+ }
+}

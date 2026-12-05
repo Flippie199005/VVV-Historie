@@ -1,0 +1,34 @@
+# Foto's en logo's
+
+## Wat staat in de repository
+Alleen **webversies**: alles wat de site echt toont.
+
+| Soort | Map | Grootte |
+|---|---|---|
+| Spelers-/trainersfoto | `site/foto/<naam>.jpg` + `<naam>_t.jpg` | groot max. 1200 px lange zijde, thumb 360×480 |
+| Selectiefoto / poster | `site/foto/selectie-JJJJ-JJJJ.jpg` + `_t.jpg` | groot max. 2000 px, thumb 1100 px breed |
+| Clublogo | `site/logos/<club>.svg` (of `.png`) | SVG bij voorkeur |
+
+Regels
+- JPEG kwaliteit ~82, progressief; **max. 1 MB per bestand** (`scripts/check.py` waarschuwt).
+- Bestandsnamen: kleine letters, koppeltekens, geen spaties of accenten (`huub-vercoulen.jpg`).
+- Elke foto staat in `site/media.json` met een `caption` die de bron noemt
+  (bijv. "Foto: VVV-Venlo", "Foto: Voetbal International").
+
+## Wat **niet** in de repository staat
+- Originele scans en hoge-resolutiebestanden. Bewaar die buiten Git
+  (bijv. OneDrive/Google Drive-map "VVV historie – originelen"), met dezelfde bestandsnaam.
+  Git houdt elke versie van een bestand voor altijd bij; grote originelen maken de
+  repository traag en GitHub raadt aan onder 1 GB te blijven en blokkeert bestanden boven 100 MB.
+
+## Toestemming
+- VVV-Venlo: selectie- en spelersfoto's van de club.
+- Voetbal International: o.a. oude teamposters.
+Foto's van andere bronnen alleen met vrije licentie (bijv. Wikimedia Commons) en met
+naamsvermelding in de caption.
+
+## Nieuwe foto toevoegen
+1. Origineel in de originelenmap zetten.
+2. Webversie + thumbnail maken volgens de maten hierboven in `site/foto/`.
+3. Regel toevoegen in `site/media.json`.
+4. Committen; de site toont hem na de volgende publicatie.

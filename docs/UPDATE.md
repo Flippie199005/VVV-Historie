@@ -1,0 +1,59 @@
+# Bijwerken na een VVV-wedstrijd (enige manier van bijwerken)
+
+`site/data.json` is de enige databron van de site. Alle andere pagina's (stand, weetjes, mijlpalen,
+spelers, records, palmares, volgende wedstrijd) worden in de browser uit data.json berekend.
+Er is geen tweede updatebestand meer.
+
+## 0. Werkmap
+Werk in een clone van deze repository. Alle bronbestanden staan in `pipeline/`;
+`pipeline/site` verwijst naar `../site`, dus de scripts schrijven direct naar de site.
+`pip install openpyxl --break-system-packages` en `cd pipeline && npm i` (jsdom) als ze ontbreken.
+Alle commando's hieronder draaien vanuit `pipeline/`.
+
+## 1. Is er iets nieuws?
+Bepaal de officiële VVV-wedstrijden (competitie, beker, play-offs) die gespeeld zijn na de
+laatste datum in `build.py` (lijst `s2627`, plus de bekerregels eronder).
+Geen nieuwe gespeelde wedstrijd -> stop, publiceer niets.
+Uitgesteld/afgelast -> zet een regel in `fx_override.txt` (oude datum|nieuwe datum|aftrap|deel naam|notitie).
+
+## 2. Gegevens verzamelen — altijd uit minstens twee onafhankelijke bronnen
+- voetbal.com wedstrijdverslag (link staat in `wf.txt`, kolom 11): opstellingen, wissels,
+  kaartminuten, doelpunten, toeschouwers, scheidsrechter. Alleen via Claude in Chrome.
+- Transfermarkt wedstrijdverslag `https://www.transfermarkt.nl/spielbericht/index/spielbericht/<id>`
+  (id = kolom 10 in `tm.txt`): uitslag, rust, toeschouwers, scheidsrechter, plek in de stand. Via Chrome.
+- ESPN (in Chrome: https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/teams/3731/schedule?season=<jaar>
+  en daarna `/summary?event=<id>`): doelpunten, wissels, kaarten, gemiste strafschoppen.
+- Clubverslag vvv-venlo.nl/nieuws (WebFetch): opstelling, wissels, bijzonderheden.
+Zet alleen gegevens in die door twee bronnen bevestigd worden. Wijken bronnen af: voor kaartminuten
+geldt voetbal.com, voor de rest het clubverslag; noem het verschil in de samenvatting.
+
+## 3. Bestanden aanpassen (zie de regels van de vorige wedstrijd als voorbeeld)
+1. `build.py`: voeg ("JJJJ-MM-DD", thuis, uit, "T-U") toe aan `s2627` (V = "VVV-Venlo"). Beker: aparte rows.append zoals Vitesse.
+2. `tm.txt`: vervang de regel van die speelronde (kolom 3 = ronde) door de gespeelde versie:
+   trainer, publiek, "T:U", "Stadion | N toeschouwers Scheidsrechter: Naam",
+   doelpunten `H|min|T:U|naam;A|...`, kaarten `H|min|gelb|naam;A|min|rot|naam`.
+3. `wf.txt`: vul in de regel van die ronde W/D/L (vanuit VVV), "VVV:TEGEN" + ruststand vanuit VVV
+   aan elkaar, en de ruststand (zie de regel van FC Den Bosch als voorbeeld).
+4. `lu_vb.txt`: nieuwe regel `datum¦THUIS¦UIT`, per speler `S~naam~goalminuten~yellow~wisselminuut`
+   (`B~` voor wissels; ongebruikte wissels mogen erbij).
+5. `standings_vb.txt`: vervang het blok `#2026-2027` door de actuele stand van voetbal.com.
+6. `match_fix.json` (sleutel "datum|tegenstander"): strafschop (`"f":"pen"` in ev), bijzonderheden in "note".
+7. `mp.txt`: gemiste/gestopte strafschoppen.
+
+## 4. Bouwen en testen
+`python3 build.py && python3 build_data.py` en daarna `node test.js` (geen "fail"/"Error").
+Controleer de nieuwe wedstrijd in site/data.json (uitslag, ev, lu, a, rf) en de stand.
+
+## 5. Publiceren
+1. `python3 ../scripts/check.py` vanuit `pipeline/` (of `python3 scripts/check.py` vanuit de root): geen FOUT.
+2. Commit alleen de gewijzigde bronbestanden in `pipeline/` plus `site/data.json` en
+   `site/version.json`, met als bericht `Update na <tegenstander> (<datum>)` en de
+   afwijkingen tussen bronnen in de beschrijving.
+3. Push naar `main`. GitHub Pages publiceert de site automatisch.
+Nooit `site/index.html` of `site/assets/` wijzigen in een automatische run (dat is het ontwerp).
+
+### Overgang
+Zolang de site nog niet via GitHub Pages live staat, wordt dezelfde `data.json` en `version.json`
+ook in de bestaande artifact "Historie VVV-Venlo" gezet (publish_files, slug
+6e70c9db-4f19-48fa-a402-5bcfe94b9bc9, mode patch). De repository is altijd de bron;
+de artifact krijgt een kopie. Zodra Pages live is, vervalt deze stap.

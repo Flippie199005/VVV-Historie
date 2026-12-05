@@ -1,0 +1,35 @@
+# datum|tegenstander-zoekterm|minuut|speler|VVV(1/0)|gemist/gestopt  (bron: ESPN wedstrijdverloop)
+2008-02-17|Utrecht|73|Kevin Vandenbergh|0|gemist
+2008-03-29|Excelsior|66|Jason Oost|1|gemist
+2010-09-26|Graafschap|16|Patrick Paauwe|1|gemist
+2011-02-05|NAC|38|Ruud Boymans|1|gemist
+2011-04-23|Heerenveen|56|Dario Vujicevic|1|gemist
+2011-10-22|RKC|90|Robert Braber|0|gemist
+2011-12-11|Roda|65|Mads Junker|0|gemist
+2012-03-31|PSV|70|Ola Toivonen|0|gemist
+2012-12-23|Roda|67|Ricky van Haaren|1|gemist
+2013-01-19|NAC|14|Yuki Otsu|1|gemist
+2015-10-02|NAC|89|Ralf Seuntjens|1|gemist
+2016-08-22|Jong PSV|49|Ralf Seuntjens|1|gemist
+2016-09-23|Jong FC Utrecht|7|Ralf Seuntjens|1|gemist
+2017-04-17|Emmen|56|Clint Leemans|1|gemist
+2017-09-10|Groningen|48|Mimoun Mahi|0|gemist
+2018-04-07|Sparta|41|Clint Leemans|1|gemist
+2018-04-14|Heerenveen|27|Clint Leemans|1|gemist
+2018-04-19|Ajax|9|Lasse Schöne|0|gemist
+2018-10-31|AZ|90+3|Calvin Stengs|0|gestopt
+2019-09-21|Willem II|22|Vangelis Pavlidis|0|gemist
+2019-09-28|Heerenveen|25|Haji Wright|1|gemist
+2020-11-07|Heracles|24|Giorgos Giakoumakis|1|gestopt
+2021-02-14|Utrecht|32|Adam Maher|0|gestopt
+2022-01-21|Jong AZ|27|Fedde de Jong|0|gemist
+2022-01-30|Dordrecht|48|Nick Venema|1|gestopt
+2022-03-19|Emmen|3|Reda Kharchouch|0|gemist
+2023-09-01|Graafschap|10|Alexander Büttner|0|gemist
+2023-12-15|TOP Oss|45+1|Michalis Kosidis|1|gestopt
+2024-01-22|ADO|8|Henk Veerman|0|gemist
+2024-02-02|Jong PSV|65|Mylian Jiménez|0|gestopt
+2024-05-10|MVV|41|Michalis Kosidis|1|gestopt
+2025-10-31|Vitesse|86|Alexander Büttner|0|gemist
+2026-01-26|Roda|16|Anthony van der Hurk|0|gestopt
+1976-08-07|Barcelona|66|Albert van der Weide|1|gemist

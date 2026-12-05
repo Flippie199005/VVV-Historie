@@ -1,0 +1,272 @@
+# bron: ESPN selectiepagina's, opgehaald 1-12-2026. seizoen|rugnummer|naam|positie
+2008-2009||Raymond Van Driel|K
+2008-2009||Kevin Begois|K
+2008-2009||Danny Wintjens|K
+2008-2009||Frank Van Kouwen|V
+2008-2009||Peter Reekers|V
+2008-2009||Micheal Timisela|V
+2008-2009||Sjors Verdellen|V
+2008-2009||Niels Fleuren|V
+2008-2009||Robert Willemse|V
+2008-2009||Ferry de Regt|V
+2008-2009||Mike Mampuya|V
+2008-2009||Ken Leemans|V
+2008-2009||Adil Auassar|M
+2008-2009||Kevin Van Dessel|M
+2008-2009||Leon Franciscus Emanuel Kantelberg|M
+2008-2009||Robert Bohme|M
+2008-2009||Keisuke Honda|M
+2008-2009||Robin Janssen|M
+2008-2009||Maico Gerritsen|M
+2008-2009||Soufiane Dadda|M
+2008-2009||Quin Kruysen|M
+2008-2009||Sebastian Tissen|M
+2008-2009||Samir El Gaaouiri|A
+2008-2009||Sandro Calabro|A
+2008-2009||Marnix Kolder|A
+2008-2009||Ruben Schaken|A
+2008-2009||Rachid Ofrany|A
+2008-2009||Rick Verbeek|A
+2008-2009||Paul Jans|A
+2013-2014|1|Danny Wintjens|K
+2013-2014|12|Niki Mäenpää|K
+2013-2014|19|Harry Ascroft|K
+2013-2014|22|Eric Verstappen|K
+2013-2014||Guus Joppen|V
+2013-2014|3|Jerold Promes|V
+2013-2014|4|Pim Balkestein|V
+2013-2014|5|Niels Fleuren|V
+2013-2014|5|Stan Respen|V
+2013-2014|24|Roy Heesen|V
+2013-2014|31|Shaquille Simmons|V
+2013-2014|32|Dylan Donkers|V
+2013-2014|7|Jules Reimerink|M
+2013-2014|8|Danny Post|M
+2013-2014|11|Vito van Crooij|M
+2013-2014|14|Oguzhan Türk|M
+2013-2014|17|Quin Kruysen|M
+2013-2014|20|Leon de Kogel|M
+2013-2014|21|Aron Gielen|M
+2013-2014|21|Colin van Gool|M
+2013-2014|25|Jeffrey Altheer|M
+2013-2014|29|Selman Sevinc|M
+2013-2014|9|Prince Rajcomar|A
+2013-2014|10|Yuki Otsu|A
+2013-2014|11|Randy Wolters|A
+2013-2014|23|Travis Cooper|A
+2013-2014|27|Dyon Gijzen|A
+2013-2014|28|Bas Hendriks|A
+2013-2014|31|Daan Verlijsdonk|A
+2014-2015|1|Alexandros Tabakis|K
+2014-2015|12|Niki Mäenpää|K
+2014-2015|22|Eric Verstappen|K
+2014-2015|2|Guus Joppen|V
+2014-2015|3|Jerold Promes|V
+2014-2015|4|Pim Balkestein|V
+2014-2015|5|Niels Fleuren|V
+2014-2015|6|Vitalijs Maksimenko|V
+2014-2015|21|Dylan Donkers|V
+2014-2015|23|Ramon Voorn|V
+2014-2015|27|Shaquille Simmons|V
+2014-2015|28|Beau Vilters|V
+2014-2015|8|Danny Post|M
+2014-2015|10|Gianluca Nijholt|M
+2014-2015|14|Selman Sevinc|M
+2014-2015|17|Quin Kruysen|M
+2014-2015|24|Medy Elito|M
+2014-2015|25|Jeffrey Altheer|M
+2014-2015|26|Vito van Crooij|M
+2014-2015|38|Robin Buwalda|M
+2014-2015|7|Abdelaziz Khalouta|A
+2014-2015|9|Melvin Platje|A
+2014-2015|11|Randy Wolters|A
+2014-2015|18|Dyon Gijzen|A
+2014-2015|20|Bas Hendriks|A
+2015-2016|1|Jordy Deckers|K
+2015-2016|16|Delano van Crooij|K
+2015-2016|23|Roy Oomen|K
+2015-2016|2|Moreno Rutten|V
+2015-2016|3|Jerold Promes|V
+2015-2016|5|Niels Fleuren|V
+2015-2016|15|Dylan Donkers|V
+2015-2016|20|Shaquille Simmons|V
+2015-2016|25|Evren Korkmaz|V
+2015-2016|29|Sam Westley|V
+2015-2016|32|Kristiaan Haagen|V
+2015-2016|4|Robin Buwalda|M
+2015-2016|6|Danny Post|M
+2015-2016|7|Vito van Crooij|M
+2015-2016|8|Gianluca Nijholt|M
+2015-2016|10|Johnatan Opoku|M
+2015-2016|14|Selman Sevinc|M
+2015-2016|17|Quin Kruysen|M
+2015-2016|21|Omar Ramadhani|M
+2015-2016|27|Jason Bourdouxhe|M
+2015-2016|31|Mitchell Paulissen|M
+2015-2016|9|Ralf Seuntjens|A
+2015-2016|11|Leandro Resida|A
+2015-2016|18|Dyon Gijzen|A
+2015-2016|19|Torino Hunte|A
+2015-2016|24|Lugman Bezzat|A
+2015-2016|26|Vensan Klicic|A
+2016-2017|1|Maarten De Fockert|K
+2016-2017|16|Delano van Crooij|K
+2016-2017|22|Roy Oomen|K
+2016-2017|30|Sem Custers|K
+2016-2017||Lars Joosten|V
+2016-2017|2|Moreno Rutten|V
+2016-2017|3|Jerold Promes|V
+2016-2017|4|Roel Janssen|V
+2016-2017|5|Cendrino Misidjan|V
+2016-2017|13|Nils Roseler|V
+2016-2017|17|Tristan Dekker|V
+2016-2017|25|Evren Korkmaz|V
+2016-2017|27|Reno Kochanowski|V
+2016-2017|31|Stijn Brinkman|V
+2016-2017|6|Danny Post|M
+2016-2017|7|Vito van Crooij|M
+2016-2017|8|Clint Leemans|M
+2016-2017|10|Johnatan Opoku|M
+2016-2017|14|Tim Receveur|M
+2016-2017|15|Jeffrey Rijkers|M
+2016-2017|21|Rintaro Tashima|M
+2016-2017|29|Roy Gielen|M
+2016-2017|33|Gedion Zelalem|M
+2016-2017|9|Ralf Seuntjens|A
+2016-2017|11|Leandro Resida|A
+2016-2017|18|Jelle van Rijswijk|A
+2016-2017|19|Torino Hunte|A
+2016-2017|20|Joey Sleegers|A
+2016-2017|23|Juul Respen|A
+2016-2017|24|Lugman Bezzat|A
+2016-2017|26|Vincent Bogaerts|A
+2016-2017|32|Jasko Dzurlic|A
+2021-2022|1|Lucas Zima|K
+2021-2022|16|Delano van Crooij|K
+2021-2022|22|Bram Verbong|K
+2021-2022|30|Jens Craenmehr|K
+2021-2022||Jens Jacobs|V
+2021-2022|3|Sem Dirks|V
+2021-2022|4|Tristan Dekker|V
+2021-2022|5|Brian Koglin|V
+2021-2022|12|Stan Van Dijck|V
+2021-2022|15|Simon Janssen|V
+2021-2022|21|Ian Hussein Ngobi|V
+2021-2022|25|Stan Hendrikx|V
+2021-2022||Robert Klaasen|M
+2021-2022||Joep Kluskens|M
+2021-2022|2|Tobias Pachonik|M
+2021-2022|8|Kees de Boer|M
+2021-2022|10|Carl Johansson|M
+2021-2022|17|Richard Sedlacek|M
+2021-2022|18|Rayan El Azrak|M
+2021-2022|20|Mitchell Van Rooijen|M
+2021-2022|24|Joep Munsters|M
+2021-2022|26|Levi Smans|M
+2021-2022|27|Niek Munsters|M
+2021-2022|29|Lars Nabbe|M
+2021-2022|33|Jonas Hubert Theuerzeit|M
+2021-2022|34|Levi Titulaer|M
+2021-2022|7|Nick Venema|A
+2021-2022|9|Sven Braken|A
+2021-2022|11|Joeri Schroyen|A
+2021-2022|14|Wassim Essanoussi|A
+2021-2022|19|Yahcuroo Roemer|A
+2021-2022|23|Ertan Hajdaraj|A
+2021-2022|31|Thijme Verheijen|A
+2022-2023|1|Ennio van der Gouw|K
+2022-2023|22|Tim Schrick|K
+2022-2023|30|Jens Craenmehr|K
+2022-2023|38|Lucas Zima|K
+2022-2023||Diego Van Zutphen|V
+2022-2023|2|Brian Koglin|V
+2022-2023|3|Sem Dirks|V
+2022-2023|4|Rick Ketting|V
+2022-2023|5|Simon Janssen|V
+2022-2023|17|Tristan Dekker|V
+2022-2023|18|Robin Lathouwers|V
+2022-2023|20|Jens Jacobs|V
+2022-2023|25|Stan Hendrikx|V
+2022-2023||Berkan Bartu|M
+2022-2023|6|Mitchell Van Rooijen|M
+2022-2023|7|Carl Johansson|M
+2022-2023|8|Kees de Boer|M
+2022-2023|12|Joep Kluskens|M
+2022-2023|13|Richard Sedlacek|M
+2022-2023|14|Levi Smans|M
+2022-2023|16|Robert Klaasen|M
+2022-2023|23|Daan Huisman|M
+2022-2023|24|Luuk Vosselman|M
+2022-2023|9|Sven Braken|A
+2022-2023|10|Nick Venema|A
+2022-2023|11|Thijme Verheijen|A
+2022-2023|19|Yahcuroo Roemer|A
+2022-2023|21|Kristofer Kristinsson|A
+2022-2023|27|Martijn Berden|A
+2022-2023|29|Özcan Yasar|A
+2022-2023|34|Soulyman Allouch|A
+2023-2024|1|Jan de Boer|K
+2023-2024|22|Tim Schrick|K
+2023-2024|23|Delano van Crooij|K
+2023-2024|30|Jens Craenmehr|K
+2023-2024|2|Robin Lathouwers|V
+2023-2024|3|Roel Janssen|V
+2023-2024|4|Rick Ketting|V
+2023-2024|5|Simon Janssen|V
+2023-2024|15|Stan Hendrikx|V
+2023-2024|19|Sem Dirks|V
+2023-2024|20|Dylan Timber|V
+2023-2024|21|Moreno Rutten|V
+2023-2024|27|Slone Matondo|V
+2023-2024|37|Diego Van Zutphen|V
+2023-2024|8|Elias Sierra|M
+2023-2024|12|Joep Kluskens|M
+2023-2024|13|Richard Sedlacek|M
+2023-2024|14|Levi Smans|M
+2023-2024|16|Robert Klaasen|M
+2023-2024|24|Mohammed Odriss|M
+2023-2024|7|Milan Robberechts|A
+2023-2024|9|Michail Kosidis|A
+2023-2024|11|Thijme Verheijen|A
+2023-2024|17|Martijn Berden|A
+2023-2024|18|Pepijn Doesburg|A
+2023-2024|32|Mohamed Hegi|A
+2023-2024|33|Melano Thier|A
+2023-2024|44|Magnus Kaastrup|A
+2025-2026|1|Trevor Doornbusch|K
+2025-2026|13|Youri Schoonderwaldt|K
+2025-2026|22|Zidane Taylan|K
+2025-2026|29|Emiel Koops|K
+2025-2026|36|Pepijn Vallen|K
+2025-2026|4|Dylan Timber|V
+2025-2026|5|Lars De Blok|V
+2025-2026|14|Thomas Reinders|V
+2025-2026|15|Tijn Joosten|V
+2025-2026|16|Philip Heise|V
+2025-2026|31|Michael Davis|V
+2025-2026|33|Gabin Blancquart|V
+2025-2026|37|Diego Van Zutphen|V
+2025-2026||Kyan Korsten|M
+2025-2026||Roel Van Den Broek|M
+2025-2026|3|Luuk Verheij|M
+2025-2026|6|Joep Kluskens|M
+2025-2026|7|Lasse Wehmeyer|M
+2025-2026|10|Jorn Triep|M
+2025-2026|11|Nassim Ait Mouhou|M
+2025-2026|17|Driess Saddiki|M
+2025-2026|20|Joshua Eijgenraam|M
+2025-2026|23|Yousri Sbai|M
+2025-2026|24|Mohammed Odriss|M
+2025-2026|25|Navarone Foor|M
+2025-2026|35|Yousri El Anbri|M
+2025-2026|42|Raf Vullers|M
+2025-2026|44|Jari Horsten|M
+2025-2026|46|Jay Graef|M
+2025-2026|8|Diego Van Oorschot|A
+2025-2026|9|Dean Zandbergen|A
+2025-2026|18|Bjorn Van Zijl|A
+2025-2026|21|Resley Kessels|A
+2025-2026|26|Naïm Matoug|A
+2025-2026|27|Layee Kromah|A
+2025-2026|45|Thomas Janssen|A
+2025-2026|47|Devy Hendrix|A

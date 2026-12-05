@@ -1,0 +1,146 @@
+# Datamodel `site/data.json` (fmt 2)
+
+Dit is het contract tussen de data (Claude) en het ontwerp (ChatGPT/Codex).
+`data.json` wordt gebouwd door `pipeline/build_data.py`; nooit met de hand bewerken.
+
+Algemene afspraken
+- Datums: `JJJJ-MM-DD`. Seizoenen: `"JJJJ-JJJJ"`, een seizoen loopt van juli t/m juni.
+- **Lege velden worden weggelaten** om het bestand klein te houden. Ontbreekt een veld, dan
+  is het *onbekend* (niet 0, niet "nee"). Uitzondering: `lu`-regels, zie onder.
+- Spelers worden overal aangeduid met hun **index** in `players` (`i`). Die index is stabiel
+  en is het ID om in URL's te gebruiken.
+- Wedstrijden zijn gesorteerd op datum; hun ID is de index in `matches`.
+
+## Top-level
+
+| Veld | Type | Betekenis |
+|---|---|---|
+| `generated` | datum | datum van de laatste export |
+| `fmt` | getal | formaatversie van dit bestand (nu 2) |
+| `types` | object | wedstrijdtypes, zie *Wedstrijdtype* |
+| `levels` | object seizoen → tekst | competitieniveau, bijv. `"1955-1956": "Hoofdklasse A"` |
+| `labels` | object seizoen → tekst | bijzonderheid van het seizoen: `Kampioen`, `Promotie`, `Degradatie`, `Bekerwinnaar` |
+| `players` | lijst | alle spelers, zie *Speler* |
+| `staff` | lijst | trainers, voorzitters, bestuur, zie *Clubmens* |
+| `matches` | lijst | alle gespeelde wedstrijden, zie *Wedstrijd* |
+| `fixtures` | lijst | nog te spelen wedstrijden dit seizoen |
+| `squads` | object | selecties per seizoen |
+| `squad` | object | huidige selectie (met rugnummers) |
+| `tables` | object seizoen → stand | eindstand/actuele stand per seizoen |
+| `clubs` | object clubnaam → info | land en status van tegenstanders |
+| `ccol` | object clubnaam → [kleur1, kleur2] | clubkleuren (hex) voor badges |
+
+## Wedstrijdtype (`c`)
+
+| Code | Betekenis | Telt mee voor jubilea, mijlpalen, records |
+|---|---|---|
+| `C` | Competitie | ja |
+| `B` | KNVB Beker | ja |
+| `P` | Play-offs / nacompetitie | ja |
+| `E` | Europees (Intertoto 1961, 1978) | ja |
+| `V` | Oefenduel | **nee** (wel tonen) |
+| `X` | Niet meegeteld (bijv. gestaakt/geannuleerd) | **nee** |
+
+## Speler (`players[i]`)
+
+| Veld | Voorbeeld | Betekenis |
+|---|---|---|
+| `n` | `"Frans Swinkels"` | naam |
+| `b` | `"1931-11-02"` | geboortedatum (`""` = onbekend) |
+| `pos` | `"K"` | positie: `K` keeper, `V` verdediger, `M` middenvelder, `A` aanvaller |
+| `dd` | `"1994-05-03"` | overlijdensdatum |
+| `ds` | `"historiesite"` | bron van de overlijdensdatum |
+| `dn` | tekst | notitie als bronnen verschillen |
+| `du` | `1` | overlijdensdatum onzeker |
+
+## Wedstrijd (`matches[id]`)
+
+| Veld | Voorbeeld | Betekenis |
+|---|---|---|
+| `d` | `"1954-11-28"` | datum |
+| `c` | `"C"` | wedstrijdtype |
+| `h` | `1` / `0` | 1 = VVV speelt thuis, 0 = uit |
+| `o` | `"Ajax"` | tegenstander |
+| `gf`, `ga` | `3`, `2` | doelpunten VVV, doelpunten tegenstander (eindstand) |
+| `ht` | `"1-1"` | ruststand (thuis-uit) |
+| `k` | `1` | clubnaam van VVV op dat moment: ontbreekt = "VVV-Venlo", 1 = "VVV", 2 = "FC VVV" |
+| `n` | `"VVV - BVV"` | volledige wedstrijdnaam als die afwijkt van het standaardpatroon |
+| `s` | `"1960-1961"` | seizoen, alleen als het afwijkt van wat de datum zegt |
+| `rd` | `"1e ronde"` | ronde (beker, play-offs) |
+| `a` | `22000` | toeschouwers |
+| `tr` | `"Ferdi Silz"` | trainer VVV |
+| `rf` | `"Gert-Jan de Boer"` | scheidsrechter |
+| `lu` | zie onder | opstelling VVV |
+| `ev` | zie onder | doelpunten in volgorde |
+| `cd` | zie onder | kaarten |
+| `mp` | zie onder | gemiste/gestopte strafschoppen |
+| `raw` | tekst | doelpuntenmakers zoals letterlijk in de oude bron (als er geen `ev` is) |
+| `note` | tekst | bijzonderheid |
+| `src` | object | per veld de bron: `TM` Transfermarkt, `VB` voetbal.com, `TM+VB` beide, `site` clubarchief |
+
+### Opstelling `lu`
+Lijst van regels `[speler, basis, goals, geel, rood, wisselminuut]`.
+Ontbrekende staartwaarden zijn 0 (de regel wordt ingekort).
+
+| Positie | Betekenis |
+|---|---|
+| 0 | speler-index in `players` |
+| 1 | 1 = basisspeler, 0 = invaller |
+| 2 | aantal doelpunten |
+| 3 | gele kaarten |
+| 4 | rode kaart |
+| 5 | wisselminuut (bij basisspeler: gewisseld, bij invaller: erin) |
+
+Voorbeeld: `[4, 1, 1]` = speler 4, basis, 1 doelpunt.
+
+### Doelpunten `ev`
+`{"m": "17", "v": 1, "s": [1, 0], "i": 2, "p": "naam", "f": "pen"}`
+- `m` minuut (tekst, ook `"45+2"`), `v` 1 = doelpunt VVV, 0 = tegenstander
+- `s` stand na dit doelpunt als `[thuis, uit]`
+- `i` speler-index (alleen VVV), `p` naam (tegenstander, of als die afwijkt), `f` `"pen"` strafschop, `"ed"` eigen doelpunt
+
+### Kaarten `cd`
+`{"m": "35", "p": "De la Cruz", "v": 0, "k": "y"}` — `k`: `y` geel, `yr` tweede geel, `r` rood.
+
+### Strafschoppen `mp`
+`{"m": "66", "v": 1, "k": "m", "i": 132}` — `k`: `m` gemist, `s` gestopt.
+
+## Clubmens (`staff[]`)
+
+| Veld | Betekenis |
+|---|---|
+| `n` | naam |
+| `f` | functie: `T` trainer, `Z` voorzitter, `B` bestuur & management |
+| `s` | lijst seizoenen in functie |
+| `b`, `dd` | geboorte- en overlijdensdatum |
+| `gp`, `dp` | geboorte- en overlijdensplaats |
+| `l` | land |
+| `fn` | volledige naam |
+| `by`, `bnote` | geboortejaar en notitie als de datum onzeker is |
+| `src` | lijst `[bronnaam, url]` |
+| `u` | interne sleutel (niet tonen, niet als link gebruiken) |
+
+## Selecties
+- `squad`: `{ "s": seizoen, "src": bron, "p": [ {"i": speler, "nr": rugnummer, "pos": positie, "k": 1 als keeper} ] }`
+- `squads.s[seizoen]`: dezelfde lijst per seizoen; `squads.cur` is het huidige seizoen;
+  `squads.srcs[seizoen]` geeft een afwijkende bron.
+
+## Stand `tables[seizoen]`
+`{ "src": bron, "rows": [ [plaats, club, gespeeld, W, G, V, voor, tegen, punten, isVVV] ] }`
+`punten` is tekst: in de tweepuntentijd staat er soms `"39:13"` (punten:verliespunten).
+
+## Programma `fixtures[]`
+`{ "d": datum, "t": "18:45", "h": 1, "o": tegenstander, "n": wedstrijdnaam, "c": type, "note": tekst }`
+
+## Clubs
+`clubs[naam] = [land, status, notitie?]` — status `b` betaald voetbal, `o` opgeheven/amateur, `?` onbekend.
+
+## Media `site/media.json`
+`{ "persons": {naam: [item]}, "matches": {datum: [item]}, "seasons": {seizoen: [item]}, "clubs": {naam: {"logo": pad}} }`
+Elk item: `{ "src": pad, "thumb": pad, "caption": tekst, "date": datum }` (alles behalve `src` optioneel).
+De `caption` bevat de fotobron en moet altijd zichtbaar getoond worden.
+Foto-bestanden: `foto/<slug>.jpg` (groot) en `foto/<slug>_t.jpg` (thumbnail).
+
+## Nog niet in de data (gepland, nu berekend in index.html)
+Jubilea, mijlpalen, weetjes, records, reeksen en totalen per speler. Tot die als velden
+worden geleverd, rekent `index.html` ze zelf uit; zie `AGENTS.md`.

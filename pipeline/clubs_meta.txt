@@ -1,0 +1,124 @@
+# naam|land|status (b=bestaat nog, o=opgeheven/opgegaan in andere club, ?=onbekend)|toelichting
+AEK Athene|Griekenland|b|
+ADO Den Haag|Nederland|b|
+AGOVV Apeldoorn|Nederland|o|betaald voetbal failliet in 2013
+AZ|Nederland|b|
+Achilles '29|Nederland|b|
+Ajax|Nederland|b|
+Alkmaar '54|Nederland|o|opgegaan in AZ '67 (1967)
+Almere City FC|Nederland|b|
+Amsterdam|Nederland|o|BVC Amsterdam, opgegaan in FC Amsterdam (1972)
+BVV|Nederland|o|betaald voetbal opgegaan in FC Den Bosch (1965)
+Baronie|Nederland|b|
+Be Quick|Nederland|b|
+Bennekom|Nederland|b|
+Blauw Geel '38|Nederland|b|
+Blauw Wit|Nederland|o|opgegaan in FC Amsterdam (1972)
+Borussia Neunkirchen|Duitsland|b|
+Caesar|Nederland|b|
+DHC|Nederland|b|
+DOS|Nederland|o|opgegaan in FC Utrecht (1970)
+DOVO|Nederland|b|
+DWS|Nederland|b|als amateurclub
+De Graafschap|Nederland|b|
+De Valk|Nederland|b|
+De Volewijckers|Nederland|b|na fusie in 2013 sinds 2019 weer als ASC De Volewijckers
+EBOH|Nederland|b|
+EDO|Nederland|b|
+EHC|Nederland|b|
+Elinkwijk|Nederland|b|betaald voetbal opgegaan in FC Utrecht (1970), amateurclub bestaat nog
+Enschedese Boys|Nederland|b|
+Excelsior|Nederland|b|
+Excelsior Maassluis|Nederland|b|
+FC Amsterdam|Nederland|o|opgeheven in 1982
+FC Den Bosch|Nederland|b|
+FC Dordrecht|Nederland|b|
+FC Eindhoven|Nederland|b|
+FC Emmen|Nederland|b|
+FC Grenchen|Zwitserland|b|
+FC Groningen|Nederland|b|
+FC Twente|Nederland|b|
+FC Utrecht|Nederland|b|
+FC Vlaardingen|Nederland|o|opgeheven in 1981
+FC Volendam|Nederland|b|
+FC Wageningen|Nederland|o|opgeheven in 1992
+Ferencváros|Hongarije|b|
+Feyenoord|Nederland|b|
+Foggia|Italië|b|
+Fortuna '54|Nederland|o|opgegaan in Fortuna Sittard (1968)
+Fortuna Sittard|Nederland|b|
+Gemert|Nederland|b|
+Go Ahead Eagles|Nederland|b|
+Haarlem|Nederland|o|betaald voetbal failliet in 2010
+Helmond Sport|Nederland|b|
+Heracles Almelo|Nederland|b|
+Hermes DVS|Nederland|b|
+Hilversum|Nederland|?|
+Holland Sport|Nederland|o|opgegaan in FC Den Haag (1971)
+IJsselmeervogels|Nederland|b|
+Jong AZ|Nederland|b|
+Jong Ajax|Nederland|b|
+Jong FC Twente|Nederland|b|
+Jong FC Utrecht|Nederland|b|
+Jong Feyenoord|Nederland|b|
+Jong PSV|Nederland|b|
+Kozakken Boys|Nederland|b|
+Limburgia|Nederland|b|
+MVV Maastricht|Nederland|b|
+NAC Breda|Nederland|b|
+NEC|Nederland|b|
+NOAD|Nederland|o|opgegaan in FC Tilburg (2017)
+OJC Rosmalen|Nederland|b|
+OSS '20|Nederland|b|
+Oldenzaal|Nederland|b|
+Olympique Lyon|Frankrijk|b|
+Oranje Nassau|Nederland|?|
+PEC Zwolle|Nederland|b|
+PSV|Nederland|b|
+Panningen|Nederland|b|
+Quick '20|Nederland|b|
+RBC Roosendaal|Nederland|o|betaald voetbal failliet in 2011
+RCH|Nederland|b|
+RKC Waalwijk|Nederland|b|
+RKSV Groene Ster|Nederland|b|
+Racing Club Heemstede|Nederland|b|
+Rapid JC|Nederland|o|opgegaan in Roda JC (1962)
+Rheden|Nederland|b|
+Rigtersbleek|Nederland|b|
+Rijnsburgse Boys|Nederland|b|
+Roda JC Kerkrade|Nederland|b|
+Roda Sport|Nederland|o|opgegaan in Roda JC (1962)
+Rohda Raalte|Nederland|b|
+SC Amersfoort|Nederland|o|opgeheven in 1982
+SC Cambuur|Nederland|b|
+SC Drente|Nederland|o|opgeheven in 1971
+SC Enschede|Nederland|b|betaald voetbal opgegaan in FC Twente (1965), amateurclub bestaat nog
+SC Genemuiden|Nederland|b|
+SC Gooiland|Nederland|o|opgeheven in 1971
+SC Heerenveen|Nederland|b|
+SC Irene|Nederland|b|
+SC Veendam|Nederland|o|failliet in 2013
+SV Meerssen|Nederland|b|
+SVV|Nederland|o|opgegaan in SVV/Dordrecht'90 (1990)
+Schijndel|Nederland|b|
+Sittardia|Nederland|o|opgegaan in Fortuna Sittard (1968)
+Sparta Rotterdam|Nederland|b|
+Spijkenisse|Nederland|b|
+Standaard|Nederland|?|
+TOP Oss|Nederland|b|
+Telstar|Nederland|b|
+Tiglieja|Nederland|?|
+Tubantia|Nederland|?|
+VCV Zeeland|Nederland|b|nu VC Vlissingen
+VSV|Nederland|b|
+VV Dongen|Nederland|b|
+Velox|Nederland|o|betaald voetbal opgegaan in FC Utrecht (1970)
+Vitesse|Nederland|b|
+Westlandia|Nederland|b|
+Wilhelmina|Nederland|?|
+Willem II|Nederland|b|
+Wittenhorst|Nederland|b|
+Xerxes|Nederland|o|opgegaan in Xerxes/DHC (1967)
+ZFC|Nederland|b|
+Zwolsche Boys|Nederland|o|opgegaan in PEC Zwolle (1971)
+Örgryte IS|Zweden|b|

@@ -1,0 +1,678 @@
+{
+ "_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
+ "clubs": {
+  "VVV-Venlo": {
+   "logo": "logos/vvv-venlo.svg"
+  },
+  "Vitesse": {
+   "logo": "logos/vitesse.svg"
+  },
+  "MVV Maastricht": {
+   "logo": "logos/mvv-maastricht.svg"
+  },
+  "Roda JC Kerkrade": {
+   "logo": "logos/roda-jc-kerkrade.svg"
+  },
+  "Helmond Sport": {
+   "logo": "logos/helmond-sport.svg"
+  },
+  "NAC Breda": {
+   "logo": "logos/nac-breda.svg"
+  },
+  "RKC Waalwijk": {
+   "logo": "logos/rkc-waalwijk.svg"
+  },
+  "TOP Oss": {
+   "logo": "logos/top-oss.svg"
+  },
+  "Almere City FC": {
+   "logo": "logos/almere-city-fc.svg"
+  },
+  "De Graafschap": {
+   "logo": "logos/de-graafschap.svg"
+  },
+  "FC Den Bosch": {
+   "logo": "logos/fc-den-bosch.svg"
+  },
+  "FC Dordrecht": {
+   "logo": "logos/fc-dordrecht.svg"
+  },
+  "FC Eindhoven": {
+   "logo": "logos/fc-eindhoven.svg"
+  },
+  "FC Volendam": {
+   "logo": "logos/fc-volendam.svg"
+  },
+  "FC Emmen": {
+   "logo": "logos/fc-emmen.svg"
+  },
+  "Heracles Almelo": {
+   "logo": "logos/heracles-almelo.svg"
+  },
+  "Feyenoord": {
+   "logo": "logos/feyenoord.svg"
+  },
+  "PEC Zwolle": {
+   "logo": "logos/pec-zwolle.svg"
+  },
+  "Excelsior": {
+   "logo": "logos/excelsior.svg"
+  },
+  "AZ": {
+   "logo": "logos/az.svg"
+  },
+  "FC Groningen": {
+   "logo": "logos/fc-groningen.svg"
+  },
+  "Fortuna Sittard": {
+   "logo": "logos/fortuna-sittard.svg"
+  },
+  "Go Ahead Eagles": {
+   "logo": "logos/go-ahead-eagles.svg"
+  },
+  "NEC": {
+   "logo": "logos/nec.svg"
+  },
+  "PSV": {
+   "logo": "logos/psv.svg"
+  },
+  "SC Cambuur": {
+   "logo": "logos/sc-cambuur.svg"
+  },
+  "Sparta Rotterdam": {
+   "logo": "logos/sparta-rotterdam.svg"
+  },
+  "Telstar": {
+   "logo": "logos/telstar.svg"
+  },
+  "SC Heerenveen": {
+   "logo": "logos/sc-heerenveen.svg"
+  },
+  "Willem II": {
+   "logo": "logos/willem-ii.svg"
+  },
+  "ADO Den Haag": {
+   "logo": "logos/ado-den-haag.svg"
+  },
+  "Ajax": {
+   "logo": "logos/ajax.svg"
+  },
+  "FC Utrecht": {
+   "logo": "logos/fc-utrecht.svg"
+  },
+  "FC Twente": {
+   "logo": "logos/fc-twente.svg"
+  },
+  "Borussia Mönchengladbach": {
+   "logo": "logos/borussia-monchengladbach.png"
+  },
+  "Borussia Mönchengladbach U23": {
+   "logo": "logos/borussia-monchengladbach.png"
+  },
+  "FC Barcelona": {
+   "logo": "logos/fc-barcelona.png"
+  },
+  "1. FC Köln": {
+   "logo": "logos/1-fc-koln.png"
+  }
+ },
+ "persons": {
+  "Theo Breukers": [
+   {
+    "src": "foto/theo-breukers.jpg",
+    "thumb": "foto/theo-breukers_t.jpg",
+    "caption": "Theo Breukers · foto via Wikipedia (Wikimedia Commons)"
+   }
+  ],
+  "Trevor Doornbusch": [
+   {
+    "src": "foto/trevor-doornbusch.jpg",
+    "thumb": "foto/trevor-doornbusch_t.jpg",
+    "caption": "Trevor Doornbusch · Foto: VVV-Venlo"
+   }
+  ],
+  "Edhy Zuliani": [
+   {
+    "src": "foto/edhy-zuliani.jpg",
+    "thumb": "foto/edhy-zuliani_t.jpg",
+    "caption": "Edhy Zuliani · Foto: VVV-Venlo"
+   }
+  ],
+  "Michael Davis": [
+   {
+    "src": "foto/michael-davis.jpg",
+    "thumb": "foto/michael-davis_t.jpg",
+    "caption": "Michael Davis · Foto: VVV-Venlo"
+   }
+  ],
+  "Gabin Blancquart": [
+   {
+    "src": "foto/gabin-blancquart.jpg",
+    "thumb": "foto/gabin-blancquart_t.jpg",
+    "caption": "Gabin Blancquart · Foto: VVV-Venlo"
+   }
+  ],
+  "Amir Rais": [
+   {
+    "src": "foto/amir-rais.jpg",
+    "thumb": "foto/amir-rais_t.jpg",
+    "caption": "Amir Rais · Foto: VVV-Venlo"
+   }
+  ],
+  "Yousri El Anbri": [
+   {
+    "src": "foto/yousri-el-anbri.jpg",
+    "thumb": "foto/yousri-el-anbri_t.jpg",
+    "caption": "Yousri El Anbri · Foto: VVV-Venlo"
+   }
+  ],
+  "Tristan Schenkhuizen": [
+   {
+    "src": "foto/tristan-schenkhuizen.jpg",
+    "thumb": "foto/tristan-schenkhuizen_t.jpg",
+    "caption": "Tristan Schenkhuizen · Foto: VVV-Venlo"
+   }
+  ],
+  "Devy Hendrikx": [
+   {
+    "src": "foto/devy-hendrikx.jpg",
+    "thumb": "foto/devy-hendrikx_t.jpg",
+    "caption": "Devy Hendrikx · Foto: VVV-Venlo"
+   }
+  ],
+  "Youri Schoonderwaldt": [
+   {
+    "src": "foto/youri-schoonderwaldt.jpg",
+    "thumb": "foto/youri-schoonderwaldt_t.jpg",
+    "caption": "Youri Schoonderwaldt · Foto: VVV-Venlo"
+   }
+  ],
+  "Raf Vullers": [
+   {
+    "src": "foto/raf-vullers.jpg",
+    "thumb": "foto/raf-vullers_t.jpg",
+    "caption": "Raf Vullers · Foto: VVV-Venlo"
+   }
+  ],
+  "Tijn Joosten": [
+   {
+    "src": "foto/tijn-joosten.jpg",
+    "thumb": "foto/tijn-joosten_t.jpg",
+    "caption": "Tijn Joosten · Foto: VVV-Venlo"
+   }
+  ],
+  "Philip Heise": [
+   {
+    "src": "foto/philip-heise.jpg",
+    "thumb": "foto/philip-heise_t.jpg",
+    "caption": "Philip Heise · Foto: VVV-Venlo"
+   }
+  ],
+  "Thomas Janssen": [
+   {
+    "src": "foto/thomas-janssen.jpg",
+    "thumb": "foto/thomas-janssen_t.jpg",
+    "caption": "Thomas Janssen · Foto: VVV-Venlo"
+   }
+  ],
+  "Luis Görlich": [
+   {
+    "src": "foto/luis-gorlich.jpg",
+    "thumb": "foto/luis-gorlich_t.jpg",
+    "caption": "Luis Görlich · Foto: VVV-Venlo"
+   }
+  ],
+  "Zidane Taylan": [
+   {
+    "src": "foto/zidane-taylan.jpg",
+    "thumb": "foto/zidane-taylan_t.jpg",
+    "caption": "Zidane Taylan · Foto: VVV-Venlo"
+   }
+  ],
+  "Mohammed Odriss": [
+   {
+    "src": "foto/mohammed-odriss.jpg",
+    "thumb": "foto/mohammed-odriss_t.jpg",
+    "caption": "Mohammed Odriss · Foto: VVV-Venlo"
+   }
+  ],
+  "Matheos Tsigkas": [
+   {
+    "src": "foto/matheos-tsigkas.jpg",
+    "thumb": "foto/matheos-tsigkas_t.jpg",
+    "caption": "Matheos Tsigkas · Foto: VVV-Venlo"
+   }
+  ],
+  "Alex Schalk": [
+   {
+    "src": "foto/alex-schalk.jpg",
+    "thumb": "foto/alex-schalk_t.jpg",
+    "caption": "Alex Schalk · Foto: VVV-Venlo"
+   }
+  ],
+  "Nassim Ait Mouhou": [
+   {
+    "src": "foto/nassim-ait-mouhou.jpg",
+    "thumb": "foto/nassim-ait-mouhou_t.jpg",
+    "caption": "Nassim Ait Mouhou · Foto: VVV-Venlo"
+   }
+  ],
+  "Éanna Clancy": [
+   {
+    "src": "foto/eanna-clancy.jpg",
+    "thumb": "foto/eanna-clancy_t.jpg",
+    "caption": "Éanna Clancy · Foto: VVV-Venlo"
+   }
+  ],
+  "Lars de Blok": [
+   {
+    "src": "foto/lars-de-blok.jpg",
+    "thumb": "foto/lars-de-blok_t.jpg",
+    "caption": "Lars de Blok · Foto: VVV-Venlo"
+   }
+  ],
+  "Andreas Verstraeten": [
+   {
+    "src": "foto/andreas-verstraeten.jpg",
+    "thumb": "foto/andreas-verstraeten_t.jpg",
+    "caption": "Andreas Verstraeten · Foto: VVV-Venlo"
+   }
+  ],
+  "Ismail Oulad M'Hand": [
+   {
+    "src": "foto/ismail-oulad-m-hand.jpg",
+    "thumb": "foto/ismail-oulad-m-hand_t.jpg",
+    "caption": "Ismail Oulad M'Hand · Foto: VVV-Venlo"
+   }
+  ],
+  "Leon Schmidt": [
+   {
+    "src": "foto/leon-schmidt.jpg",
+    "thumb": "foto/leon-schmidt_t.jpg",
+    "caption": "Leon Schmidt · Foto: VVV-Venlo"
+   }
+  ],
+  "Jay de Graef": [
+   {
+    "src": "foto/jay-de-graef.jpg",
+    "thumb": "foto/jay-de-graef_t.jpg",
+    "caption": "Jay de Graef · Foto: VVV-Venlo"
+   }
+  ],
+  "Dean Zandbergen": [
+   {
+    "src": "foto/dean-zandbergen.jpg",
+    "thumb": "foto/dean-zandbergen_t.jpg",
+    "caption": "Dean Zandbergen · Foto: VVV-Venlo"
+   }
+  ],
+  "Bjorn van Zijl": [
+   {
+    "src": "foto/bjorn-van-zijl.jpg",
+    "thumb": "foto/bjorn-van-zijl_t.jpg",
+    "caption": "Bjorn van Zijl · Foto: VVV-Venlo"
+   }
+  ],
+  "Lasse Wehmeyer": [
+   {
+    "src": "foto/lasse-wehmeyer.jpg",
+    "thumb": "foto/lasse-wehmeyer_t.jpg",
+    "caption": "Lasse Wehmeyer · Foto: VVV-Venlo"
+   }
+  ],
+  "Joshua Eijgenraam": [
+   {
+    "src": "foto/joshua-eijgenraam.jpg",
+    "thumb": "foto/joshua-eijgenraam_t.jpg",
+    "caption": "Joshua Eijgenraam · Foto: VVV-Venlo"
+   }
+  ],
+  "Navarone Foor": [
+   {
+    "src": "foto/navarone-foor.jpg",
+    "thumb": "foto/navarone-foor_t.jpg",
+    "caption": "Navarone Foor · Foto: VVV-Venlo"
+   }
+  ],
+  "Stefan Kurcinac": [
+   {
+    "src": "foto/stefan-kurcinac.jpg",
+    "thumb": "foto/stefan-kurcinac_t.jpg",
+    "caption": "Stefan Kurcinac · Foto: archief VVV-Venlo"
+   }
+  ],
+  "Ger van Rosmalen": [
+   {
+    "src": "foto/ger-van-rosmalen.jpg",
+    "thumb": "foto/ger-van-rosmalen_t.jpg",
+    "caption": "Ger van Rosmalen · Foto: archief VVV-Venlo"
+   }
+  ],
+  "Dick Advocaat": [
+   {
+    "src": "foto/dick-advocaat.jpg",
+    "thumb": "foto/dick-advocaat_t.jpg",
+    "caption": "Dick Advocaat · Foto: archief VVV-Venlo"
+   }
+  ],
+  "Piet Pala": [
+   {
+    "src": "foto/piet-pala.jpg",
+    "thumb": "foto/piet-pala_t.jpg",
+    "caption": "Piet Pala · Foto: archief VVV-Venlo"
+   }
+  ],
+  "Gijs Nass": [
+   {
+    "src": "foto/gijs-nass.jpg",
+    "thumb": "foto/gijs-nass_t.jpg",
+    "caption": "Gijs Nass · Foto: archief VVV-Venlo"
+   }
+  ],
+  "Jan Klaassens": [
+   {
+    "src": "foto/jan-klaassens.jpg",
+    "thumb": "foto/jan-klaassens_t.jpg",
+    "caption": "Jan Klaassens · Foto via Wikimedia Commons"
+   }
+  ],
+  "Herman Teeuwen": [
+   {
+    "src": "foto/herman-teeuwen.jpg",
+    "thumb": "foto/herman-teeuwen_t.jpg",
+    "caption": "Herman Teeuwen · uit ‘Herman, Herman!’ (Gerrit van der Vorst, 2019) · archief VVV-Venlo"
+   }
+  ],
+  "Faas Wilkes": [
+   {
+    "src": "foto/faas-wilkes.jpg",
+    "thumb": "foto/faas-wilkes_t.jpg",
+    "caption": "Faas Wilkes · Foto via Wikimedia Commons"
+   }
+  ],
+  "Willy Kment": [
+   {
+    "src": "foto/willy-kment.jpg",
+    "thumb": "foto/willy-kment_t.jpg",
+    "caption": "Willy Kment · Foto via Wikimedia Commons"
+   }
+  ],
+  "Luuk Verheij": [
+   {
+    "src": "foto/luuk-verheij.jpg",
+    "thumb": "foto/luuk-verheij_t.jpg",
+    "caption": "Luuk Verheij · Foto: VVV-Venlo"
+   }
+  ],
+  "Mikan Jovanovic": [
+   {
+    "src": "foto/mikan-jovanovic.jpg",
+    "thumb": "foto/mikan-jovanovic_t.jpg",
+    "caption": "Mikan Jovanovic (staand, eerste van links)"
+   }
+  ],
+  "Jan de Boer": [
+   {
+    "src": "foto/jan-de-boer.jpg",
+    "thumb": "foto/jan-de-boer_t.jpg",
+    "caption": "Jan de Boer · Foto: VVV-Venlo"
+   }
+  ],
+  "Delano van Crooij": [
+   {
+    "src": "foto/delano-van-crooy.jpg",
+    "thumb": "foto/delano-van-crooy_t.jpg",
+    "caption": "Delano van Crooij · Foto: VVV-Venlo"
+   }
+  ],
+  "Pepijn Doesburg": [
+   {
+    "src": "foto/pepijn-doesburg.jpg",
+    "thumb": "foto/pepijn-doesburg_t.jpg",
+    "caption": "Pepijn Doesburg · Foto: VVV-Venlo"
+   }
+  ],
+  "Levi Smans": [
+   {
+    "src": "foto/levi-smans.jpg",
+    "thumb": "foto/levi-smans_t.jpg",
+    "caption": "Levi Smans · Foto: VVV-Venlo"
+   }
+  ],
+  "Konstantinos Doumtsios": [
+   {
+    "src": "foto/konstantinos-doumtsios.jpg",
+    "thumb": "foto/konstantinos-doumtsios_t.jpg",
+    "caption": "Konstantinos Doumtsios · Foto: VVV-Venlo"
+   }
+  ],
+  "Paul Pöpperl": [
+   {
+    "src": "foto/paul-popperl.jpg",
+    "thumb": "foto/paul-popperl_t.jpg",
+    "caption": "Paul Pöpperl (rechts) bij zijn presentatie · Foto: VVV-Venlo"
+   }
+  ],
+  "Emmanuel Gyamfi": [
+   {
+    "src": "foto/emmanuel-gyamfi.jpg",
+    "thumb": "foto/emmanuel-gyamfi_t.jpg",
+    "caption": "Emmanuel Gyamfi · Foto: VVV-Venlo"
+   }
+  ],
+  "Brian Koglin": [
+   {
+    "src": "foto/brian-koglin.jpg",
+    "thumb": "foto/brian-koglin_t.jpg",
+    "caption": "Brian Koglin · Foto: VVV-Venlo"
+   }
+  ],
+  "Kees de Boer": [
+   {
+    "src": "foto/kees-de-boer.jpg",
+    "thumb": "foto/kees-de-boer_t.jpg",
+    "caption": "Kees de Boer · Foto: VVV-Venlo"
+   }
+  ],
+  "Frans Swinkels": [
+   {
+    "src": "foto/frans-swinkels.jpg",
+    "thumb": "foto/frans-swinkels_t.jpg",
+    "caption": "Frans Swinkels"
+   }
+  ],
+  "Eddy Sobczak": [
+   {
+    "src": "foto/eddy-sobczak.jpg",
+    "thumb": "foto/eddy-sobczak_t.jpg",
+    "caption": "Eddy Sobczak"
+   }
+  ],
+  "Huub Vercoulen": [
+   {
+    "src": "foto/huub-vercoulen.jpg",
+    "thumb": "foto/huub-vercoulen_t.jpg",
+    "caption": "Huub Vercoulen (rechts) en Johan Cruijff voor het oefenduel FC VVV – FC Barcelona (7 augustus 1976)"
+   }
+  ],
+  "Juul Respen": [
+   {
+    "src": "foto/juul-respen.jpg",
+    "thumb": "foto/juul-respen_t.jpg",
+    "caption": "Juul Respen · Foto: VVV-Venlo"
+   }
+  ]
+ },
+ "matches": {
+  "1976-08-07": [
+   {
+    "src": "foto/huub-vercoulen.jpg",
+    "thumb": "foto/huub-vercoulen_t.jpg",
+    "caption": "Johan Cruijff (links) en Huub Vercoulen voor de aftrap"
+   }
+  ]
+ },
+ "seasons": {
+  "2026-2027": [
+   {
+    "src": "foto/selectie-2026-2027.jpg",
+    "thumb": "foto/selectie-2026-2027_t.jpg",
+    "caption": "Selectie VVV-Venlo 2026-2027 in het Seacon Stadion - De Koel · Foto: VVV-Venlo"
+   }
+  ],
+  "1984-1985": [
+   {
+    "src": "foto/selectie-1984-1985.jpg",
+    "thumb": "foto/selectie-1984-1985_t.jpg",
+    "caption": "Selectie FC VVV 1984-1985 · Elftalfoto: Voetbal International"
+   }
+  ],
+  "1985-1986": [
+   {
+    "src": "foto/selectie-1985-1986.jpg",
+    "thumb": "foto/selectie-1985-1986_t.jpg",
+    "caption": "Selectie VVV 1985-1986 · Elftalfoto: Voetbal International"
+   }
+  ],
+  "1986-1987": [
+   {
+    "src": "foto/selectie-1986-1987.jpg",
+    "thumb": "foto/selectie-1986-1987_t.jpg",
+    "caption": "Selectie VVV 1986-1987 · Foto: archief VVV-Venlo"
+   }
+  ],
+  "1987-1988": [
+   {
+    "src": "foto/selectie-1987-1988.jpg",
+    "thumb": "foto/selectie-1987-1988_t.jpg",
+    "caption": "Selectie VVV 1987-1988 · Foto: archief VVV-Venlo"
+   }
+  ],
+  "1988-1989": [
+   {
+    "src": "foto/selectie-1988-1989.jpg",
+    "thumb": "foto/selectie-1988-1989_t.jpg",
+    "caption": "Selectie VVV 1988-1989 · Foto: archief VVV-Venlo"
+   }
+  ],
+  "1989-1990": [
+   {
+    "src": "foto/selectie-1989-1990.jpg",
+    "thumb": "foto/selectie-1989-1990_t.jpg",
+    "caption": "Selectie VVV 1989-1990 · Foto: archief VVV-Venlo"
+   }
+  ],
+  "1994-1995": [
+   {
+    "src": "foto/selectie-1994-1995.jpg",
+    "thumb": "foto/selectie-1994-1995_t.jpg",
+    "caption": "Selectie VVV 1994-1995 · Foto: archief VVV-Venlo"
+   }
+  ],
+  "1955-1956": [
+   {
+    "src": "foto/selectie-1955-1956.jpg",
+    "thumb": "foto/selectie-1955-1956_t.jpg",
+    "caption": "Elftal VVV 1955-1956 · Foto: Anefo / Nationaal Archief (bestanddeel 157-0521)"
+   }
+  ],
+  "1958-1959": [
+   {
+    "src": "foto/selectie-1958-1959.jpg",
+    "thumb": "foto/selectie-1958-1959_t.jpg",
+    "caption": "Elftal VVV 1958-1959 met de gewonnen KNVB beker (finale tegen ADO, 4-1)"
+   }
+  ],
+  "1970-1971": [
+   {
+    "src": "foto/selectie-1970-1971.jpg",
+    "thumb": "foto/selectie-1970-1971_t.jpg",
+    "caption": "FC VVV 1970-1971. Staand v.l.n.r.: J. van Dijk (verzorger), J. Verbong, H. Schuurs, H. Vercoulen, J. Hermans, W. Smets, M. Teeuwen en J. Hendriks. Gehurkt v.l.n.r.: W. Janssen, H. Heynen, H. Stoter, J. Simons, P. Schroemges, A. Burhenne en S. Jacobs"
+   }
+  ],
+  "1971-1972": [
+   {
+    "src": "foto/selectie-1971-1972.jpg",
+    "thumb": "foto/selectie-1971-1972_t.jpg",
+    "caption": "FC VVV 1971-1972. Staand v.l.n.r.: oefenmeester Gesell, verzorger Van Dijk, Schuurs, Blatter, Orval, Hermans, Vercoulen, Burhenne, reserve-doelman Teeuwen en manager Dén Dreumel. Zittend v.l.n.r.: Simons, De Klerk, Verbong, Schroemges, Heijnen, Jacobs en Janssen · Elftalfoto: Voetbal International (Goal)"
+   }
+  ],
+  "1972-1973": [
+   {
+    "src": "foto/selectie-1972-1973.jpg",
+    "thumb": "foto/selectie-1972-1973_t.jpg",
+    "caption": "Selectie FC VVV 1972-1973 op de trappen van De Koel · Foto: archief VVV-Venlo"
+   }
+  ],
+  "1974-1975": [
+   {
+    "src": "foto/selectie-1974-1975.jpg",
+    "thumb": "foto/selectie-1974-1975_t.jpg",
+    "caption": "Selectie VVV 1974-1975 · Foto: archief VVV-Venlo"
+   }
+  ],
+  "1975-1976": [
+   {
+    "src": "foto/selectie-1975-1976.jpg",
+    "thumb": "foto/selectie-1975-1976_t.jpg",
+    "caption": "Selectie VVV 1975-1976 · Foto: archief VVV-Venlo"
+   }
+  ],
+  "1983-1984": [
+   {
+    "src": "foto/selectie-1983-1984.jpg",
+    "thumb": "foto/selectie-1983-1984_t.jpg",
+    "caption": "Selectie FC VVV 1983-1984 · Elftalfoto: Voetbal International"
+   }
+  ],
+  "1982-1983": [
+   {
+    "src": "foto/selectie-1982-1983.jpg",
+    "thumb": "foto/selectie-1982-1983_t.jpg",
+    "caption": "Selectie FC VVV 1982-1983 · Foto: archief VVV-Venlo"
+   }
+  ],
+  "1981-1982": [
+   {
+    "src": "foto/selectie-1981-1982.jpg",
+    "thumb": "foto/selectie-1981-1982_t.jpg",
+    "caption": "FC VVV 1981-1982. Achter v.l.n.r.: Sef Vergoossen (trainer), Mario Verlijsdonk, Gé de Renett, Tom Tullemans, Jos Strijkers, Henk Janssen, Mat Bours, Ton van Veggel (masseur). Midden v.l.n.r.: Theo Janssen (manager), Isaac Nunumete, Heinz Mostert, Hans Billekens, Jo Levels, Bert Riether, Frans Nijssen, Wiel Teeuwen (elftalleider). Voor v.l.n.r.: Jos Luhukay, Peter Ressel, Jos Rutten, Glenn Goulding, Ger van Rosmalen, Hans Mewiss, Wil Bothmer, Hans Coort · Foto: Piet van der Klooster / Voetbal International"
+   }
+  ],
+  "1980-1981": [
+   {
+    "src": "foto/selectie-1980-1981.jpg",
+    "thumb": "foto/selectie-1980-1981_t.jpg",
+    "caption": "FC VVV 1980-1981. Staand v.l.n.r.: Ton van Veggel (masseur), Hans Coort, Ger van Rosmalen, Harrie Schreurs, Heinz Mostert, Tom Tullemans, Jos Strijkers, Hans Billekens, Henk Janssen, Frans Nijssen, Mario Verlijsdonk. Zittend v.l.n.r.: Stanley Bish, Mat Bours, Wil Bothmer, Huub van Aken (manager), Jan Morsing (hoofdtrainer), Stefan Kurcinak, Isaak Nunumete en Klaus Zedler · Foto: Piet van der Klooster / Voetbal International"
+   }
+  ],
+  "1978-1979": [
+   {
+    "src": "foto/selectie-1978-1979.jpg",
+    "thumb": "foto/selectie-1978-1979_t.jpg",
+    "caption": "Selectie FC VVV 1978-1979 · Foto: ANP (archief VVV-Venlo)"
+   }
+  ],
+  "1979-1980": [
+   {
+    "src": "foto/selectie-1979-1980.jpg",
+    "thumb": "foto/selectie-1979-1980_t.jpg",
+    "caption": "Selectie FC VVV 1979-1980 · Foto: archief VVV-Venlo"
+   }
+  ],
+  "2016-2017": [
+   {
+    "src": "foto/selectie-2016-2017.jpg",
+    "thumb": "foto/selectie-2016-2017_t.jpg",
+    "caption": "Selectie VVV-Venlo 2016-2017 in De Koel · Foto: VVV-Venlo"
+   }
+  ],
+  "2019-2020": [
+   {
+    "src": "foto/selectie-2019-2020.jpg",
+    "thumb": "foto/selectie-2019-2020_t.jpg",
+    "caption": "Selectie VVV-Venlo 2019-2020 in De Koel · Foto: VVV-Venlo"
+   }
+  ]
+ }
+}

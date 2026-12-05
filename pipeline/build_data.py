@@ -1,0 +1,743 @@
+"""Build one consistent dataset (data.json) for the VVV history website."""
+import sys, re, json, collections, unicodedata
+from datetime import date, datetime
+import openpyxl
+
+sys.argv = ['x', 'hist_all.txt']
+exec(open('compare.py').read().split("if __name__")[0])
+exec(open('wf3.py').read())
+judge, confirm_att, confirm_sv, WF = setup(H, TM, same_person, surname, parse_sv, norm)
+for a in afw:
+    a['wf'], a['oordeel'] = judge(a)
+
+wb = openpyxl.load_workbook('base_v1.xlsx')
+LEVEL = {r[0]: r[1] for r in wb['Controle per seizoen'].iter_rows(min_row=2, values_only=True) if r[0] and '-' in str(r[0])}
+LEVEL.setdefault('2026-2027', 'Eerste Divisie')
+LABEL = {'1958-1959': 'Bekerwinnaar', '1992-1993': 'Kampioen', '2008-2009': 'Kampioen', '2016-2017': 'Kampioen',
+         '1966-1967': 'Promotie', '2006-2007': 'Promotie'}
+for s in ['1961-1962', '1965-1966', '1967-1968', '1978-1979', '1988-1989', '1991-1992', '1993-1994', '2007-2008', '2012-2013']:
+    LABEL[s] = 'Degradatie'
+PERIODE = ['1975-1976', '1981-1982', '1982-1983', '1983-1984', '1984-1985', '1990-1991', '1994-1995', '2003-2004', '2004-2005', '2013-2014']
+_RANK = {'eredivisie': 4, 'eerste divisie': 3, 'tweede divisie': 2, 'hoofdklasse': 2, '1e klasse': 1}
+def _rk(lv):
+    l = str(lv).lower()
+    return next((v for k, v in _RANK.items() if l.startswith(k)), None)
+_ks = sorted(LEVEL)
+for a, b in zip(_ks, _ks[1:]):
+    ra, rb = _rk(LEVEL[a]), _rk(LEVEL[b])
+    if ra is None or rb is None or ra == rb: continue
+    cur = LABEL.get(a)
+    if rb > ra and cur not in ('Kampioen', 'Promotie'): LABEL[a] = (cur + '|' if cur else '') + 'Promotie'
+    if rb < ra and cur != 'Degradatie': LABEL[a] = 'Degradatie'
+for s in PERIODE:
+    LABEL[s] = (LABEL[s] + '|' if s in LABEL else '') + 'Periodetitel'
+
+TYPE = {'Competitie': 'C', 'KNVB Beker': 'B', 'Play-offs/Nacompetitie': 'P', 'Nacompetitie Europees voetbal': 'E',
+        'Intertoto': 'E', 'Europees voetbal': 'E'}
+TYPENAME = {'V': 'Oefenduel', 'C': 'Competitie', 'B': 'KNVB Beker', 'P': 'Play-offs/nacompetitie', 'E': 'Europees voetbal (Intertoto)', 'X': 'Niet meegeteld'}
+
+# ---------- players ----------
+def fix_link_name(t):
+    t = re.sub(r"(?<=[a-zà-ÿ])(?=(van|de|den|der|te|ter|El|Da|'t)\b)", ' ', t)
+    return re.sub(r'^--\s*', '', t).strip()
+BIRTH = {}
+for line in open('players_bd.txt', encoding='utf-8').read().splitlines():
+    href, names = line.split('~', 1)
+    bd = href.rstrip('/').split('/')[-1]
+    raw = re.sub(r'^--\s*', '', names.split('|')[0]).strip()
+    for nm in {fix_link_name(raw), raw}:
+        if re.match(r'\d{2}-\d{2}-\d{4}$', bd) and not bd.endswith('1900'):
+            dd, mm, yy = bd.split('-'); BIRTH[nm] = f'{yy}-{mm}-{dd}'
+        else:
+            BIRTH.setdefault(nm, None)
+
+players = {}      # name -> id
+plist = []
+PKEY = {}
+def _pkey(n):
+    import unicodedata
+    return re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD', n).encode('ascii', 'ignore').decode().lower())
+def pid(name):
+    name = re.sub(r'\s+', ' ', name).strip()
+    name = {'Gène Hanssen': 'Eugène Hanssen', 'Vito van Crooy': 'Vito van Crooij', 'Delano van Crooy': 'Delano van Crooij', 'Janus van Rooy': 'Janus van Rooij', 'Michel van Grunsven': 'Michael van Grunsven', "Ismaïl Oulad M'hand": "Ismail Oulad M'Hand"}.get(name, name)
+    if name not in players:
+        k0 = _pkey(name)
+        if k0 in PKEY:
+            players[name] = PKEY[k0]; return PKEY[k0]
+        players[name] = len(plist); PKEY[k0] = players[name]
+        bd = BIRTH.get(name)
+        if bd is None:
+            k = next((k for k in BIRTH if BIRTH[k] and same_person(k, name) and norm(k)[0:1] == norm(name)[0:1]), None)
+            bd = BIRTH.get(k) if k else None
+        plist.append({'n': name, 'b': bd})
+    return players[name]
+
+# ---------- verdict lookups ----------
+V = collections.defaultdict(dict)
+for a in afw:
+    V[(a['datum'], a['wedstrijd'])][a['cat']] = a
+tm_by_id = {t['id']: t for t in TM}
+wf_by_date = collections.defaultdict(list)
+for w in WF: wf_by_date[w['date']].append(w)
+
+def tm_for(h):
+    for a in afw:
+        pass
+    c = [t for t in TM if t['date'] == h['date']]
+    return c[0] if c else None
+TM_BY_DATE = collections.defaultdict(list)
+for t in TM:
+    if t['date']: TM_BY_DATE[t['date']].append(t)
+
+def side_score(sc, flip):
+    return (sc[::-1] if flip and sc else sc)
+
+def tm_events(t, vvv_home_site):
+    flip = t['vvv_home'] != vvv_home_site
+    vs = 'H' if t['vvv_home'] else 'A'
+    ev = []
+    for g in t['goals']:
+        mm = re.match(r'^(\d+)(?:\.0)?(\+\d+)?$', str(g['min']))
+        mn = (mm.group(1) + (mm.group(2) or '')) if mm else None
+        sc = side_score(g['score'], flip)
+        ev.append({'m': mn, 'p': g['who'], 'v': 1 if g['side'] == vs else 0, 's': list(sc) if sc else None})
+    return ev
+
+def wf_events(w, vvv_home_site):
+    flip = w['vvv_home'] != vvv_home_site
+    vs = 'H' if w['vvv_home'] else 'A'
+    return [{'m': g['minstr'] if g['min'] is not None else None, 'p': g['who'], 'v': 1 if g['side'] == vs else 0,
+             's': list(side_score(g['score'], flip)) if g['score'] else None} for g in w['goals']]
+
+NOTE_RE = re.compile(r"(Stand na[^.]*\.|[\w\-' ]*wint na[^.]*\.?|[\w\-' ]*verliest na[^.]*\.?|Bijzonderheid:[^|]*|na verlenging[^.]*\.?)", re.I)
+
+def site_events(h):
+    sv = parse_sv(h['sv']) if h['sv'] else None
+    if not sv: return None
+    out = []
+    for g in sv:
+        who = g['who']; fl = ''
+        if re.search(r'\(pen\.?\)|strafschop', who, re.I): fl = 'pen'
+        if re.search(r'eigen doelpunt|\(e\.?d\.?\)', who, re.I): fl = 'ed'
+        who = re.sub(r'\s*\((pen\.?|e\.?d\.?|eigen doelpunt|strafschop|penalty)\)', '', who, flags=re.I).strip()
+        m = f"{g['min']}" + (f"+{g['extra']}" if g['extra'] else '')
+        out.append({'m': m, 'p': who, 's': list(g['score']), 'f': fl})
+    # which side scored: score increase
+    prev = (0, 0)
+    for e in out:
+        s = tuple(e['s'])
+        home_scored = s[0] > prev[0]
+        e['v'] = 1 if (home_scored == h['vvv_home']) else 0
+        prev = s
+    return out
+
+M = []
+corrections = []
+def corr(mid, what):
+    corrections.append([mid, what])
+
+hkey = {}
+for h in H:
+    t, _ = None, None
+    vv = V.get((h['date'], h['fix']), {})
+    rec = {'d': h['date'].isoformat(), 's': h['season'], 'c': TYPE.get(h['type'], 'C'), 'h': 1 if h['vvv_home'] else 0,
+           'o': h['href'].split('/')[-1], 'n': h['fix'], 'gf': None, 'ga': None, 'a': h['tsch'], 'tr': h['trainer'],
+           'src': {}, 'note': ''}
+    if h['score']:
+        rec['gf'], rec['ga'] = (h['score'] if h['vvv_home'] else h['score'][::-1])
+    mid = len(M)
+    # known excluded matches
+    if (h['date'], h['fix']) in {(date(1968, 1, 21), "Achilles '29 - FC VVV")}:
+        rec['c'] = 'X'; rec['note'] = "Stond als competitieduel, maar Achilles '29 speelde niet in de Eerste Divisie 1967-68; telt niet mee"
+    if (h['date'], h['fix']) in {(date(1993, 5, 9), 'SC Heracles - VVV'), (date(2018, 11, 4), 'Feyenoord - VVV-Venlo')}:
+        rec['c'] = 'X'; rec['note'] = 'Gestaakt en later opnieuw (uit)gespeeld; telt niet mee'
+    # TM record
+    tm = None
+    tid = None
+    for cat in vv.values():
+        if cat.get('tm'): tid = cat['tm'].rstrip('/').split('/')[-1]; break
+    if tid: tm = tm_by_id.get(tid)
+    if not tm:
+        c = TM_BY_DATE.get(h['date'], [])
+        tm = c[0] if c else None
+    wf = (wf_by_date.get(h['date']) or [None])[0]
+    # date / home-away corrections
+    a = vv.get('Datum')
+    if a and a['oordeel'].startswith('Transfermarkt klopt') and tm:
+        corr(mid, f"Datum {h['date'].strftime('%d-%m-%Y')} → {tm['date'].strftime('%d-%m-%Y')} (Transfermarkt + voetbal.com)")
+        rec['d'] = tm['date'].isoformat(); rec['src']['d'] = 'TM+VB'
+        wf = (wf_by_date.get(tm['date']) or [wf])[0]
+    a = vv.get('Thuis/uit')
+    if a and a['oordeel'].startswith('Transfermarkt klopt'):
+        rec['h'] = 1 - rec['h']; rec['src']['h'] = 'TM+VB'
+        parts = h['fix'].split(' - '); rec['n'] = f"{parts[1]} - {parts[0]}"
+        corr(mid, 'Thuis/uit omgedraaid (Transfermarkt + voetbal.com)')
+    vh = bool(rec['h'])
+    # attendance
+    a = vv.get('Toeschouwers')
+    if a and a['oordeel'].startswith('Transfermarkt klopt'):
+        rec['a'] = a['tmv']; rec['src']['a'] = 'TM+VB'
+    elif rec['a'] is None and tm and tm['att']:
+        rec['a'] = tm['att']; rec['src']['a'] = 'TM'
+    # score note (penalties / extra time)
+    raw = ' '.join(h['sv'])
+    nm = NOTE_RE.findall(raw)
+    if nm: rec['note'] = (rec['note'] + ' ' + ' '.join(x.strip() for x in nm)).strip()
+    # events
+    ev = None; esrc = None
+    a_sv = vv.get('Scoreverloop'); a_in = vv.get('Scoreverloop (site intern)')
+    tm_ok = tm and tm['goals'] and tm['score'] and len(tm['goals']) == sum(tm['score'])
+    if a_in and a_in['oordeel'].startswith('Gebruik voetbal.com') and wf and wf['goals']:
+        ev = wf_events(wf, vh); esrc = 'VB'; corr(mid, 'Scoreverloop gecorrigeerd volgens voetbal.com')
+    elif a_sv and a_sv['oordeel'].startswith('Transfermarkt klopt') and tm_ok:
+        ev = tm_events(tm, vh); esrc = 'TM+VB'; corr(mid, 'Scoreverloop gecorrigeerd (Transfermarkt + voetbal.com)')
+    else:
+        se = site_events(h)
+        if se and h['score'] and tuple(se[-1]['s']) == tuple(h['score']) and len(se) == sum(h['score']):
+            ev = se; esrc = 'site'
+        elif tm_ok and h['score'] and sum(h['score']) == sum(tm['score']):
+            # TM timeline only when VVV scorers agree with the site's lineup
+            vs = 'H' if tm['vvv_home'] else 'A'
+            tmc = collections.Counter(surname(g['who']) for g in tm['goals'] if g['side'] == vs)
+            sc = collections.Counter()
+            for p in h['players']:
+                if p['goals']: sc[surname(p['name'])] += p['goals']
+            if fuzzy_eq_c(tmc, sc) if 'fuzzy_eq_c' in globals() else None: pass
+            import difflib as _d
+            ok = sum(tmc.values()) == sum(sc.values()) and all(any(k == x or _d.SequenceMatcher(None, k, x).ratio() >= .85 for x in sc) for k in tmc)
+            if ok or not h['players']:
+                ev = tm_events(tm, vh); esrc = 'TM'
+    if ev is not None:
+        for e in ev: e.setdefault('f', '')
+    rec['ev'] = ev; rec['src']['ev'] = esrc
+    if ev is None and raw and raw != '--':
+        rec['raw'] = re.sub(r'\s+', ' ', raw)
+    # lineup
+    lu = []
+    for p in h['players']:
+        sub = p['sub'] if p['sub'] not in ('0', '') else ''
+        lu.append([pid(p['name']), 0 if p['nr'] == 'W' else 1, p['goals'], p['yellow'], p['red'], sub])
+    # goal corrections in lineup (TM+VB agree)
+    a = vv.get('Doelpunten opstelling') or vv.get('Doelpuntenmakers')
+    if a and a['oordeel'].startswith('Transfermarkt klopt') and tm:
+        vs = 'H' if tm['vvv_home'] else 'A'
+        tmc = collections.Counter(g['who'] for g in tm['goals'] if g['side'] == vs)
+        newg = {i: 0 for i in range(len(lu))}
+        okc = True
+        for who, n in tmc.items():
+            j = next((i for i, l in enumerate(lu) if same_person(plist[l[0]]['n'], who)), None)
+            if j is None: okc = False; break
+            newg[j] += n
+        if okc:
+            for i in newg: lu[i][2] = newg[i]
+            rec['src']['lu_g'] = 'TM+VB'; corr(mid, 'Doelpunten in opstelling gecorrigeerd (Transfermarkt + voetbal.com)')
+    a = vv.get('Kaarten')
+    if a and a['oordeel'].startswith('Transfermarkt klopt') and tm:
+        vs = 'H' if tm['vvv_home'] else 'A'
+        tmap = collections.defaultdict(lambda: [0, 0])
+        for c in tm['cards']:
+            if c['side'] != vs: continue
+            if c['type'] == 'gelbrot': tmap[c['who']][0] = 2
+            elif c['type'] == 'gelb': tmap[c['who']][0] += 1
+            else: tmap[c['who']][1] += 1
+        okc = all(any(same_person(plist[l[0]]['n'], k) for l in lu) for k in tmap)
+        if okc:
+            for l in lu:
+                k = next((k for k in tmap if same_person(plist[l[0]]['n'], k)), None)
+                l[3], l[4] = (tmap[k] if k else [0, 0])
+            rec['src']['lu_k'] = 'TM+VB'; corr(mid, 'Kaarten gecorrigeerd (Transfermarkt + voetbal.com)')
+    rec['lu'] = lu
+    # map VVV scorers in events to lineup player ids
+    if rec['ev']:
+        for e in rec['ev']:
+            if e['v'] == 1 and e.get('f') != 'ed':
+                j = next((l[0] for l in lu if same_person(plist[l[0]]['n'], e['p'])), None)
+                if j is not None: e['i'] = j
+    M.append(rec)
+
+# ---------- added matches (tab Toevoegen) ----------
+for r in wb['Toevoegen'].iter_rows(min_row=2, values_only=True):
+    if not r[1]: continue
+    d = r[1].date(); home, away = r[3], r[4]
+    vh = 'VVV' in home
+    gh, ga_ = map(int, r[5].split('-'))
+    opp = away if vh else home
+    canon = {'Almere City FC': 'Almere City FC', 'Racing Club Heemstede': 'Racing Club Heemstede'}.get(opp, opp)
+    rec = {'d': d.isoformat(), 's': r[0], 'c': {'Competitie': 'C', 'KNVB Beker': 'B', 'Play-offs/Nacompetitie': 'P', 'Europees voetbal': 'E'}[r[2]],
+           'h': 1 if vh else 0, 'o': canon, 'n': f'{home} - {away}', 'gf': gh if vh else ga_, 'ga': ga_ if vh else gh,
+           'a': None, 'tr': '', 'src': {'m': 'toegevoegd'}, 'note': ('Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie)' if r[0] == '1977-1978' and r[2] == 'Europees voetbal' else (r[6] or '')), 'lu': [], 'ev': None}
+    t = (TM_BY_DATE.get(d) or [None])[0]
+    if t:
+        rec['a'] = t['att']; rec['src']['a'] = 'TM'
+        rec['tr'] = t['trainer'] or ''
+        if t['goals'] and t['score'] and len(t['goals']) == sum(t['score']):
+            rec['ev'] = tm_events(t, vh); rec['src']['ev'] = 'TM'
+            for e in rec['ev']:
+                e['f'] = ''
+                if e['v'] == 1:
+                    nn = ' '.join(norm(e['p']))
+                    j = next((k for k, p in enumerate(plist) if ' '.join(norm(p['n'])) == nn), None)
+                    if j is not None: e['i'] = j
+    if 'strafschoppen' in (r[6] or ''): pass
+    M.append(rec)
+
+# ---------- lineups from voetbal.com for matches without one ----------
+LUVB = {}
+for line in open('lu_vb.txt', encoding='utf-8').read().splitlines():
+    f = line.split('¦')
+    if len(f) == 3: LUVB[f[0]] = (f[1], f[2])
+def parse_lu(txt):
+    out = []
+    for e in filter(None, txt.split(';;')):
+        q = e.split('~')
+        if len(q) < 5: continue
+        st, nm, g, c, pl = q[:5]
+        pls = [x for x in pl.split(',') if x]
+        if st == 'B' and not pls: continue          # unused substitute
+        goals = len([x for x in g.split(',') if x])
+        y = r = 0
+        for cc in filter(None, c.split(',')):
+            if cc == 'yellow': y += 1
+            elif cc == 'yellow-red': y = 2
+            elif cc == 'red': r += 1
+        sub = ''
+        if st == 'S' and pls: sub = 'U' + pls[0].rstrip('.').replace('.', '')
+        if st == 'B': sub = 'I' + pls[0].rstrip('.').replace('.', '') + ((', U' + pls[1].rstrip('.').replace('.', '')) if len(pls) > 1 else '')
+        out.append([pid(nm), 1 if st == 'S' else 0, goals, y, r, sub])
+    return out
+for m in M:
+    if m['lu'] or m['d'] not in LUVB: continue
+    H_, A_ = LUVB[m['d']]
+    lu = parse_lu(H_ if m['h'] else A_)
+    if len(lu) >= 11:
+        m['lu'] = lu; m['src']['lu'] = 'VB'
+        if m.get('ev'):
+            for e in m['ev']:
+                if e['v'] == 1:
+                    j = next((l[0] for l in lu if same_person(plist[l[0]]['n'], e['p'])), None)
+                    if j is not None: e['i'] = j
+                    else:
+                        e.pop('i', None)
+                        if e['p'] in (A_ if m['h'] else H_): e['f'] = 'ed'   # eigen doelpunt tegenstander
+# player names from different sources: merge obvious duplicates (same normalized name)
+canon = {}
+for i, p in enumerate(plist):
+    k = ' '.join(norm(p['n']))
+    canon.setdefault(k, i)
+remap = {i: canon[' '.join(norm(p['n']))] for i, p in enumerate(plist)}
+for m in M:
+    for l in m['lu']: l[0] = remap[l[0]]
+    for e in m.get('ev') or []:
+        if 'i' in e: e['i'] = remap[e['i']]
+
+# ---------- fixtures (rest of current season, Transfermarkt) ----------
+FX = []
+today = date.today()
+for t in TM:
+    if t['y'] == 2026 and t['date'] and not t['score'] and t['date'] >= date(2026, 11, 27):
+        vh = t['vvv_home']; opp = t['away'] if vh else t['home']
+        FX.append({'d': t['date'].isoformat(), 'h': 1 if vh else 0, 'o': opp, 'n': f"{t['home']} - {t['away']}", 'c': 'C' if re.match(r'^\d+$', t['rnd']) else 'B'})
+ALLO = sorted({m['o'] for m in M}, key=len)
+for f in FX:
+    if f['o'] not in ALLO:
+        k = next((o for o in ALLO if o.startswith(f['o']) or f['o'].startswith(o)), None)
+        if k: f['o'] = k
+    if f['d'] < today.isoformat(): f['af'] = 1
+# verplaatste/afgelaste duels: fx_override.txt  (oude datum|nieuwe datum|aftrap|deel van tegenstandernaam|notitie)
+if os.path.exists('fx_override.txt'):
+    for _l in open('fx_override.txt', encoding='utf-8'):
+        if _l.startswith('#') or not _l.strip(): continue
+        _a, _n, _t, _o, _note = (_l.rstrip('\n').split('|') + ['', '', '', '', ''])[:5]
+        for f in FX:
+            if f['d'] == _a and _o.lower() in f['o'].lower():
+                f['d'] = _n; f.pop('af', None)
+                if _t: f['t'] = _t
+                if _note: f['note'] = _note
+FX.sort(key=lambda x: x['d'])
+
+# ---------- friendlies ----------
+import friendlies as FR
+fs, _ = FR.parse_site()
+for x in FR.parse_wiki():
+    if not any(f['d'] == x['d'] for f in fs): fs.append(x)
+OFF = {m['d'] for m in M}
+for f in fs:
+    if f['d'] in OFF and 'Intertoto' in f['note']: continue   # Intertoto 1978 counted as official (type E)
+    M.append({'d': f['d'], 's': f['s'], 'c': 'V', 'h': f['h'], 'o': f['o'], 'n': f['n'], 'gf': f['gf'], 'ga': f['ga'],
+              'a': None, 'tr': '', 'src': {'m': 'oefen', 'b': f['src']}, 'note': f['note'], 'lu': [], 'ev': None})
+REN = {'PSV 2': 'Jong PSV', 'Feyenoord 2': 'Jong Feyenoord'}
+for m in M:
+    for a_, b_ in REN.items():
+        if m['o'] == a_: m['o'] = b_
+        m['n'] = re.sub(r'(?<![\w])' + re.escape(a_) + r'(?![\w])', b_, m['n'])
+M.sort(key=lambda m: (m['d'], m['n']))
+for i, m in enumerate(M): m['id'] = i
+
+# ---------- overlijdensdata spelers (historiesite) ----------
+import os
+P2N = {}
+for line in open('players_bd.txt', encoding='utf-8').read().splitlines():
+    href, names = line.split('~', 1)
+    P2N[href.replace('/nl/spelers/', '')] = fix_link_name(names.split('|')[0])
+DEATH = {}
+if os.path.exists('deaths.txt'):
+    for line in open('deaths.txt', encoding='utf-8').read().splitlines():
+        if '¦' not in line: continue
+        pth, dt = line.split('¦')
+        if re.match(r'\d{2}-\d{2}-\d{4}$', dt) and pth in P2N:
+            d_, m_, y_ = dt.split('-'); DEATH[P2N[pth]] = f'{y_}-{m_}-{d_}'
+def _iso(x):
+    if not x: return ''
+    if '.' in x: d_, m_, y_ = x.split('.'); return f'{y_}-{m_}-{d_}'
+    return x
+def _toks(n): return set(t for t in norm(n) if len(t) > 2) if isinstance(norm(n), (list, tuple)) else set(re.findall(r'[a-z]{3,}', n.lower()))
+OTHER = []   # (bron, naam, geboren, overleden)
+for line in open('deaths_vb.txt', encoding='utf-8').read().splitlines():
+    f = line.split('¦'); OTHER.append(('voetbal.com', f[0], _iso(f[1]), _iso(f[2])))
+WPB = {}
+for line in open('deaths_wp.txt', encoding='utf-8').read().splitlines():
+    f = line.split('¦')
+    WPB[f[0]] = f[1]
+    if f[2]: OTHER.append(('Wikipedia', f[0], f[1], '' if f[2] == '?' else f[2]))
+for line in open('deaths_wd.txt', encoding='utf-8').read().splitlines():
+    f = line.split('¦'); OTHER.append(('Wikidata', f[0], f[1], f[2]))
+def _surn(n): return re.sub(r'[^a-z]', '', unicodedata.normalize('NFKD', n.split()[-1].lower()).encode('ascii', 'ignore').decode())
+import unicodedata
+for p in plist:
+    if not p['b'] and WPB.get(p['n']): p['b'] = WPB[p['n']]
+BX = {l.split('¦')[0]: l.split('¦')[1] for l in open('births_extra.txt', encoding='utf-8').read().splitlines() if l}
+for p in plist:
+    if not p['b'] and BX.get(p['n']): p['b'] = BX[p['n']]
+DCONF = []
+BCONF = []
+for p in plist:
+    d = DEATH.get(p['n']) or DEATH.get({'Janus van Rooij': 'Janus van Rooy', 'Michael van Grunsven': 'Michel van Grunsven'}.get(p['n'], '')); src = 'historiesite' if d else ''
+    if not d:
+        k = next((k for k in DEATH if same_person(k, p['n']) and BIRTH.get(k) and BIRTH.get(k) == p['b']), None)
+        if k: d = DEATH[k]; src = 'historiesite'
+    cands = [o for o in OTHER if (p['b'] and o[2] == p['b'] and (_surn(o[1]) == _surn(p['n']) or same_person(o[1], p['n']))) or (not p['b'] and o[1] == p['n'])]
+    if not cands:
+        def _fi(n): return re.sub(r'[^a-z]', '', unicodedata.normalize('NFKD', n.lower()).encode('ascii','ignore').decode())[:1]
+        cands = [o for o in OTHER if _surn(o[1]) == _surn(p['n']) and _fi(o[1]) == _fi(p['n']) and (not p['b'] or abs(int(o[2][:4]) - int(p['b'][:4])) <= 1)]
+        if cands and p['b'] and cands[0][2] != p['b']: BCONF.append((p['n'], p['b'], cands[0][2]))
+        if cands and not p['b']: p['b'] = cands[0][2]; BCONF.append((p['n'], None, cands[0][2]))
+    if cands and not p['b'] and cands[0][2]: p['b'] = cands[0][2]; BCONF.append((p['n'], None, cands[0][2]))
+    dates = {o[3] for o in cands if o[3]}
+    if not d and cands:
+        vb = [o for o in cands if o[0] == 'voetbal.com' and o[3]]; wd = [o for o in cands if o[0] == 'Wikidata' and o[3]]
+        wp = [o for o in cands if o[0] == 'Wikipedia' and o[3]]
+        if vb: d, src = vb[0][3], 'voetbal.com'
+        elif wp: d, src = wp[0][3], 'Wikipedia'
+        elif wd: d, src = wd[0][3], 'Wikidata'
+        else: src = cands[0][0]
+    if d or cands:
+        p['dd'] = d or ''; p['ds'] = src
+        alld = ({d} if d else set()) | dates
+        if len(alld) > 1: p['dn'] = 'Bronnen verschillen: ' + ', '.join(sorted(alld)); DCONF.append((p['n'], sorted(alld)))
+        if not d: p['du'] = 1
+print('deaths', sum(1 for p in plist if 'dd' in p), 'conflicts', DCONF, 'birth', BCONF)
+
+# ---------- clubmensen (historie.vvv-venlo.nl/nl/club) ----------
+STAFF = []
+FMAP = {'Trainer': 'T', 'Voorzitter': 'Z', 'Bestuur & Management': 'B'}
+def dmy(x):
+    if not x or x.startswith('00-') or x == '01-01-1900': return ''
+    d_, m_, y_ = x.split('-'); return f'{y_}-{m_}-{d_}'
+for line in open('club.txt', encoding='utf-8').read().splitlines():
+    f = line.split('¦')
+    if len(f) < 7 or not f[1]: continue
+    rec = {'n': f[1], 'b': dmy(f[2]), 'dd': dmy(f[3]), 'f': FMAP.get(f[4], f[4]), 'l': f[5], 's': [x for x in f[6].split(',') if x], 'u': f[0]}
+    if f[1] == 'Jesper Uneken':
+        rec['n'] = 'Peter Uneken'; rec['note'] = 'Op de historiesite staat hij als Jesper Uneken (dat is zijn zoon); geboortedatum en trainersperiode horen bij Peter Uneken.'
+    if f[1] == 'Willy Kment': rec['by'] = '1914'
+    STAFF.append(rec)
+# aanvullingen trainers uit andere bronnen (Wikipedia, NOS, VI, FC Update, VRT, clubsites)
+TX = {
+ 'Marinus Dijkhuizen': dict(b='1972-01-04', gp="'s-Gravenzande", l='Nederland', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Marinus_Dijkhuizen')]),
+ 'Willy Kment': dict(gp='Wenen', dp='Wenen', bnote='Geboortedatum onzeker: de historiesite noemt 1914, Wikipedia-versies noemen 15 oktober 1914 of 17 september 1915.', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Wilhelm_Kment')]),
+ 'Ivo Rossen': dict(l='Nederland', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Ivo_Rossen')]),
+ 'Leo van Veen': dict(dd='2026-07-08', gp='Utrecht', dp='Utrecht', src=[('NOS', 'https://nos.nl/artikel/2622249-mister-fc-utrecht-van-veen-op-80-jarige-leeftijd-overleden'), ('FC Update', 'https://www.fcupdate.nl/voetbalnieuws/2026/07/mister-utrecht-leo-van-veen-op-80-jarige-leeftijd-overleden')]),
+ 'Frans Körver': dict(dd='2024-12-14', gp='Schinnen', src=[('Fortuna Sittard', 'https://fortunasittard.nl/en/news/clubicoon-frans-körver-87-overleden'), ('Wikipedia', 'https://en.wikipedia.org/wiki/Frans_K%C3%B6rver')]),
+ 'Glen de Boeck': dict(dd='2025-12-08', src=[('VRT NWS', 'https://www.vrt.be/vrtnws/nl/2025/12/08/glen-de-boeck-overleden/')]),
+ 'Rob Baan': dict(gp='Rotterdam', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Rob_Baan')]),
+ 'Joop Brand': dict(gp='Dubbeldam', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Joop_Brand')]),
+ 'Sef Vergoossen': dict(gp='Echt', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Sef_Vergoossen')]),
+ 'André Wetzel': dict(gp='Surabaya (Indonesië)', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Andr%C3%A9_Wetzel')]),
+ 'Hennie Spijkerman': dict(gp='Zwolle', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Hennie_Spijkerman')]),
+ 'Jan Reker': dict(gp='Eindhoven', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Jan_Reker')]),
+ 'Jos Luhukay': dict(gp='Venlo', src=[('Sporza', 'https://sporza.be/nl/2021/03/17/vvv-venlo-rekent-voor-behoud-op-jos-luhukay~1615971807751/')]),
+ 'Josef Horesj': dict(b='1923-12-22', dd='1974-08-11'),
+ 'Theo Breukers': dict(b='1929-02-18', gp='Lottum', dp='Utrecht', fn='Theo Marie Jozef Breukers'),
+ 'Jo van Daalen': dict(by='1895', bnote='Geboren in 1895; precieze datum onbekend.'),
+ 'Peter Uneken': dict(src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Peter_Uneken')]),
+}
+for rec in STAFF:
+    x = TX.get(rec['n'])
+    if x and (rec['f'] == 'T' or set(x) <= {'b', 'by', 'bnote', 'dd'}): rec.update(x)
+if not any(r['n'] == 'Marinus Dijkhuizen' for r in STAFF):
+    STAFF.append({'n': 'Marinus Dijkhuizen', 'dd': '', 'f': 'T', 's': ['2026-2027'], 'u': '', **TX['Marinus Dijkhuizen']})
+for n, u in [('H. van Strien', 'Strien/H./01-01-1900'), ('Ch. Theunissen', 'Theunissen/Ch./01-01-1900')]:
+    STAFF.append({'n': n, 'b': '', 'dd': '', 'f': 'B', 'l': '', 's': [], 'u': u})
+
+# ---------- coach dates ----------
+# ---------- eindstanden competitie ----------
+TABLES = {}
+for fn, src in [('standings_vb.txt', 'voetbal.com'), ('standings_wp.txt', 'Wikipedia')]:
+    cur = None
+    for line in open(fn, encoding='utf-8').read().splitlines():
+        if line.startswith('#'):
+            cur = line[1:]; TABLES[cur] = {'src': src, 'rows': []}; continue
+        f = line.split('|')
+        gf, ga = f[6].split(':')
+        pos = f[0].rstrip('.')
+        team = {'FC Utrecht (J)': 'Jong FC Utrecht', 'AZ Alkmaar (J)': 'Jong AZ'}.get(f[1], f[1])
+        isv = 1 if re.match(r'^(FC )?VVV(-Venlo)?$', team) else 0
+        TABLES[cur]['rows'].append([pos if pos != '--' else '', team, int(f[2]), int(f[3]), int(f[4]), int(f[5]), int(gf), int(ga), f[7], isv])
+# ---------- kaarten met minuut (voetbal.com) ----------
+import os, unicodedata
+def _nk(n): return re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD', n).encode('ascii', 'ignore').decode().lower())
+if os.path.exists('cards_raw.txt'):
+    KM = {'y': 'y', 'z': 'yr', 'r': 'r'}
+    CR = {}
+    for tok in open('cards_raw.txt', encoding='utf-8').read().split():
+        d, _, rest = tok.partition(':')
+        dd = ('19' if d[:2] > '50' else '20') + d[:2] + '-' + d[2:4] + '-' + d[4:6]
+        lst = []
+        for c in rest.split(','):
+            mm = re.match(r'^(\d+)(?:p(\d+))?([yzrYZR])(.*)$', c)
+            if not mm: continue
+            mi = mm.group(1) + ('+' + mm.group(2) if mm.group(2) else '')
+            lst.append({'m': mi, 'v': mm.group(3).islower(), 'k': KM[mm.group(3).lower()], 'p': mm.group(4)})
+        if lst: CR[dd] = lst
+    hit = 0; miss = 0
+    for m in M:
+        if m['c'] in 'VX' or m['d'] not in CR: continue
+        lu = m.get('lu', [])
+        last = {}
+        for l in lu:
+            last.setdefault(_nk(plist[l[0]]['n'].split()[-1]), []).append(l[0])
+        crd = {l[0] for l in lu if len(l) > 4 and (l[3] or l[4])}
+        def find(sur):
+            k = {'crooij': 'crooy'}.get(_nk(sur), _nk(sur))
+            L = last.get(k) or [i for kk, v in last.items() for i in v if kk.endswith(k) or _nk(plist[i]['n']).endswith(k) or _nk(plist[i]['n'].split()[0]) == k]
+            L = list(dict.fromkeys(L))
+            if len(L) > 1: L = [i for i in L if i in crd] or L
+            return L[0] if len(L) == 1 else None
+        cd = []
+        for c in CR[m['d']]:
+            e = {'m': c['m'], 'v': 1 if c['v'] else 0, 'k': c['k']}
+            if c['v']:
+                i = find(c['p'])
+                if i is not None: e['i'] = i
+                else: e['p'] = c['p']; miss += 1
+            cd.append(e)
+        m['cd'] = cd; hit += 1
+    print('kaarten met minuut gekoppeld aan', hit, 'wedstrijden; VVV-namen niet gevonden:', miss)
+# ---------- clubnamen gelijktrekken (vooral oefenduels) ----------
+ONAME = {'Barcelona': 'FC Barcelona', 
+    'Borusia Mönchengladbach O23': 'Borussia Mönchengladbach U23', 'Borussia Mönchengladbach O23': 'Borussia Mönchengladbach U23',
+    'Borussia Mönchengladbach 2': 'Borussia Mönchengladbach U23', 'Wuppertaler SV Borussia': 'Wuppertaler SV',
+    'OH Leuven O23': 'OH Leuven U23', 'Schalke 04 O23': 'Schalke 04 U23',
+    'MVV': 'MVV Maastricht', 'NAC': 'NAC Breda', 'Roda JC': 'Roda JC Kerkrade', 'RKC': 'RKC Waalwijk', 'RBC': 'RBC Roosendaal',
+    'AGOVV': 'AGOVV Apeldoorn', 'Go Ahead': 'Go Ahead Eagles', 'TOP': 'TOP Oss', 'RKDEV': 'RK DEV',
+    'Schwarz Weiss Essen': 'Schwarz-Weiss Essen', 'RCH': 'Racing Club Heemstede', ' AEK': 'AEK Athene', 'Westerlo': 'KVC Westerlo', 'FC Viktoria Köln 1904': 'Viktoria Köln',
+}
+for m in M:
+    new = ONAME.get(m['o'])
+    if new:
+        parts = m['n'].split(' - ')
+        if len(parts) == 2:
+            i = 1 if m['h'] else 0
+            if parts[i] == m['o']: parts[i] = new; m['n'] = ' - '.join(parts)
+        m['o'] = new
+for _t in TABLES.values():
+    for _r in _t['rows']:
+        if _r[1] in ONAME: _r[1] = ONAME[_r[1]]
+CLUBS = {}
+for line in open('clubs_meta.txt', encoding='utf-8').read().splitlines():
+    if not line.strip() or line.startswith('#'): continue
+    f = line.split('|')
+    if f[0] in ONAME: continue
+    CLUBS[f[0]] = [f[1], f[2]] + ([f[3]] if len(f) > 3 and f[3] else [])
+CCOL = {}
+for line in open('club_colors.txt', encoding='utf-8').read().splitlines():
+    if line.strip() and not line.startswith('#'):
+        f = line.split('|'); CCOL[f[0]] = [f[1], f[2]]
+# posities (voetbal.com selecties): sleutel achternaam.voorletter
+import unicodedata as _ud
+def _pk(n):
+    w = re.sub(r'[^a-z ]', '', _ud.normalize('NFD', n).encode('ascii', 'ignore').decode().lower()).split()
+    return (w[-1] + '.' + w[0][0]) if w else ''
+POSV = {}
+if os.path.exists('pos_vb.txt'):
+    for tok in open('pos_vb.txt', encoding='utf-8').read().split():
+        k, _, v = tok.rpartition(':'); POSV[k] = v
+npos = 0
+PALIAS = {'Eugène Hanssen': 'hanssen.g', 'Youssef El-Akchaoui': 'akchaoui.y', 'Pesqueira Josué': 'josue.j', 'Gonzalo García': 'gonzalo.g'}
+_sur = collections.defaultdict(set)
+for k, v in POSV.items(): _sur[k.rsplit('.', 1)[0]].add(v[0])
+for p in plist:
+    v = POSV.get(PALIAS.get(p['n'], _pk(p['n'])))
+    if v: p['pos'] = v[0]; npos += 1
+_pf = {l.split('|')[0]: l.split('|')[1].strip() for l in open('pos_fix.txt', encoding='utf-8').read().splitlines() if '|' in l and not l.startswith('#')} if os.path.exists('pos_fix.txt') else {}
+for p in plist:
+    if p['n'] in _pf: p['pos'] = _pf[p['n']]
+print('posities gekoppeld:', npos, 'van', len(plist))
+print('handmatige posities:', len(_pf))
+SQUAD = []
+for line in open('squad.txt', encoding='utf-8').read().splitlines():
+    if line.strip() and not line.startswith('#'):
+        f = line.split('|'); _i = pid(f[1])
+        if not plist[_i].get('b') and BX.get(f[1]): plist[_i]['b'] = BX[f[1]]
+        SQUAD.append({'i': pid(f[1]), 'nr': f[0], 'pos': (f[2:3] or [''])[0], 'k': 1 if f[2:3] == ['K'] else 0})
+
+# ---------- bekerronde per wedstrijd (Transfermarkt, anders voetbal.com) ----------
+def _rnorm(r):
+    r = r.strip()
+    r = re.sub(r'(\d)e Ronde', r'\1e ronde', r).replace('Halve Finale', 'Halve finale')
+    if r.startswith('Groep '): r = 'Groepsfase (groep ' + r[6:] + ')'
+    return r
+_MON = {'jan': 1, 'feb': 2, 'mrt': 3, 'apr': 4, 'mei': 5, 'jun': 6, 'jul': 7, 'aug': 8, 'sep': 9, 'okt': 10, 'nov': 11, 'dec': 12}
+_RD = {}
+if os.path.exists('wf.txt'):
+    for l in open('wf.txt', encoding='utf-8'):
+        f = l.rstrip('\n').split('¦')
+        if len(f) > 4 and 'eker' in f[2]:
+            mm = re.match(r'(\d\d)\.(\d\d)\.(\d{4})', f[3])
+            if mm: _RD[f'{mm.group(3)}-{mm.group(2)}-{mm.group(1)}'] = _rnorm(f[4])
+if os.path.exists('tm.txt'):
+    for l in open('tm.txt', encoding='utf-8'):
+        f = l.rstrip('\n').split('¦')
+        if len(f) < 4: continue
+        mm = re.search(r'(\d+) (\w+)\.? (\d{4})', f[3])
+        if mm and _MON.get(mm.group(2)[:3]): _RD[f'{mm.group(3)}-{_MON[mm.group(2)[:3]]:02d}-{int(mm.group(1)):02d}'] = _rnorm(f[2])
+_nrd = 0
+for _m in M:
+    if _m['c'] == 'B' and _m['d'] in _RD: _m['rd'] = _RD[_m['d']]; _nrd += 1
+print('bekerrondes:', _nrd)
+if os.path.exists('match_fix.json'):
+    _mf = json.load(open('match_fix.json', encoding='utf-8'))
+    _pidx = {p['n']: i for i, p in enumerate(plist)}
+    for _m in M:
+        _f = _mf.get(_m['d'] + '|' + _m['o'])
+        if not _f: continue
+        for k, v in _f.items():
+            if k == 'lu':
+                v = [[pid(e[0])] + e[1:] for e in v]
+            if k == 'src_lu':
+                _m.setdefault('src', {})['lu_k'] = 'krant'; continue
+            if k in ('ev', 'cd'):
+                v = [dict(e) for e in v]
+                for e in v:
+                    if 'pn' in e: e['i'] = _pidx[e.pop('pn')]
+            _m[k] = v
+        _m.setdefault('src', {})['fix'] = 'handmatig'
+    print('wedstrijdaanvullingen:', len(_mf))
+if os.path.exists('mp.txt'):
+    _pix = {p['n']: i for i, p in enumerate(plist)}
+    _nmp = 0
+    for _l in open('mp.txt', encoding='utf-8'):
+        if _l.startswith('#') or not _l.strip(): continue
+        _dt, _o, _mi, _pl, _v, _k = _l.strip().split('|')
+        _D = date.fromisoformat(_dt)
+        for _m in M:
+            try: _md = date.fromisoformat(_m['d'])
+            except Exception: continue
+            if abs((_md - _D).days) <= 1 and _o.lower() in _m['o'].lower():
+                _e = {'m': _mi, 'v': int(_v), 'k': 's' if _k == 'gestopt' else 'm'}
+                if _v == '1' and _pl in _pix: _e['i'] = _pix[_pl]
+                else: _e['p'] = _pl
+                _m.setdefault('mp', []).append(_e); _nmp += 1; break
+    print('gemiste strafschoppen:', _nmp)
+_nref = 0
+for _m in M:
+    if _m.get('rf'): continue
+    try: _dd = date.fromisoformat(_m['d'])
+    except Exception: continue
+    _c = [t for t in TM_BY_DATE.get(_dd, []) if t.get('ref') and t['ref'] != 'open']
+    if len(_c) == 1: _m['rf'] = {'Martin Peréz': 'Martin Pérez'}.get(_c[0]['ref'], _c[0]['ref']); _m.setdefault('src', {})['rf'] = 'TM'; _nref += 1
+print('scheidsrechters TM:', _nref)
+for _m in M:
+    _t = _m.get('note')
+    if isinstance(_t, str) and _t:
+        _r = re.search(r'Scheidsrechter:\s*([^.]+?)\.(\s|$)', _t)
+        if _r and not _m.get('rf'): _m['rf'] = _r.group(1).strip()
+        if _m.get('rf'): _t = re.sub(r'Scheidsrechter:\s*[^.]+?\.(\s|$)', '', _t)
+        if _m.get('a'): _t = re.sub(r'Toeschouwers:\s*[\d.]+\.(\s|$)', '', _t)
+        _t = _t.strip()
+        if _t: _m['note'] = _t
+        else: _m.pop('note', None)
+for _m in M:
+    for _e in (_m.get('ev') or []):
+        if isinstance(_e.get('p'), str): _e['p'] = _e['p'].replace('van Crooy', 'van Crooij')
+    if isinstance(_m.get('note'), str): _m['note'] = _m['note'].replace('van Crooy', 'van Crooij')
+EAL = {'Quin Kruysen': 'Quin Kruijsen', 'Joeri Schroyen': 'Joeri Schroijen', 'Lucas Zima': 'Lukáš Zima', 'Jay Graef': 'Jay de Graef', 'Devy Hendrix': 'Devy Hendrikx', "Ismail M'Hand": "Ismail Oulad M'Hand", 'Michail Kosidis': 'Michalis Kosidis', 'Micheal Timisela': 'Michael Timisela', 'Mitchell Paulissen': 'Mitchel Paulissen', 'Leon Franciscus Emanuel Kantelberg': 'Leon Kantelberg', 'Jonas Hubert Theuerzeit': 'Jonas Theuerzeit'}
+SQUADS = collections.OrderedDict()
+if os.path.exists('espn_squads.txt'):
+    for line in open('espn_squads.txt', encoding='utf-8').read().splitlines():
+        if not line.strip() or line.startswith('#'): continue
+        sn, nr, nm, ps = line.split('|')
+        nm = EAL.get(nm, nm)
+        SQUADS.setdefault(sn, []).append({'i': pid(nm), 'nr': nr, 'pos': ps, 'k': 1 if ps == 'K' else 0})
+SQSRC = {}
+if os.path.exists('own_squads.txt'):
+    for line in open('own_squads.txt', encoding='utf-8').read().splitlines():
+        if line.startswith('#src '):
+            a, b = line[5:].split('|', 1); SQSRC[a] = b; continue
+        if not line.strip() or line.startswith('#'): continue
+        sn, nr, nm, ps = line.split('|')
+        _i = pid(nm)
+        SQUADS.setdefault(sn, []).append({'i': _i, 'nr': nr, 'pos': ps or plist[_i].get('pos', ''), 'k': 1 if (ps or plist[_i].get('pos')) == 'K' else 0})
+SQUADS['2026-2027'] = SQUAD
+print('selecties ESPN:', {k: len(v) for k, v in SQUADS.items()})
+out = {
+    'squads': {'src': 'ESPN', 'srcs': SQSRC, 'cur': '2026-2027', 's': SQUADS},
+    'squad': {'s': '2026-2027', 'src': 'ESPN, 1 december 2026', 'p': SQUAD},
+    'generated': date.today().isoformat(),
+    'levels': LEVEL, 'labels': LABEL, 'types': TYPENAME,
+    'players': plist,
+    'matches': M,
+    'fixtures': FX,
+    'staff': STAFF,
+    'clubs': CLUBS,
+    'ccol': CCOL,
+    'tables': TABLES,
+}
+s = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
+open('site/data.json', 'w', encoding='utf-8').write(s)
+print('matches', len(M), 'players', len(plist), 'with birth', sum(1 for p in plist if p['b']), 'size', len(s))
+print('corrections', len(corrections), collections.Counter(c[1].split(' (')[0].split(' 1')[0].split(' 2')[0] for c in corrections))
+print('events src', collections.Counter(m['src'].get('ev') for m in M), 'att src', collections.Counter(m['src'].get('a') for m in M))
+print('att missing', sum(1 for m in M if not m['a']))
+
+# compact: drop empty values
+_d = json.load(open('site/data.json', encoding='utf-8'))
+def _cl(x):
+    if isinstance(x, dict): return {k: _cl(v) for k, v in x.items() if v not in (None, '', [], {})}
+    if isinstance(x, list): return [_cl(v) for v in x]
+    return x
+_d['matches'] = [_cl(m) for m in _d['matches']]
+json.dump(_d['matches'], open('/tmp/precompact.json','w'), ensure_ascii=False)
+# compact (uitgepakt in index.html: unpack())
+def _so(dd):
+    y, mo = int(dd[:4]), int(dd[5:7]); return f'{y}-{y+1}' if mo >= 7 else f'{y-1}-{y}'
+_K = {'VVV-Venlo': 0, 'VVV': 1, 'FC VVV': 2}
+for i, m in enumerate(_d['matches']):
+    assert m.pop('id') == i
+    if m.get('s') == _so(m['d']): del m['s']
+    parts = m['n'].split(' - ')
+    if len(parts) == 2:
+        k = parts[0 if m.get('h') else 1]; o2 = parts[1 if m.get('h') else 0]
+        if k in _K and o2 == m['o']:
+            del m['n']
+            if _K[k]: m['k'] = _K[k]
+    if 'lu' in m:
+        for l in m['lu']:
+            while len(l) > 2 and not l[-1]: l.pop()
+    for e in m.get('ev', []):
+        if 'i' in e and _d['players'][e['i']]['n'] == e.get('p'): del e['p']
+_d['fmt'] = 2
+_s = json.dumps(_d, ensure_ascii=False, separators=(',', ':'))
+open('site/data.json', 'w', encoding='utf-8').write(_s)
+import hashlib
+json.dump({'v': hashlib.sha1(_s.encode()).hexdigest()[:12], 'generated': _d['generated']}, open('site/version.json', 'w'))
