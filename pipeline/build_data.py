@@ -549,7 +549,7 @@ if not any(r['n'] == 'Toon van Beek' for r in STAFF):   # trainer VVV 1948-1954 
 if not any(r['n'] == 'Arend Koolen' for r in STAFF):   # trainer VVV (amateurs) tot nov 1954, daarna tweede elftal (opgave Dave)
     STAFF.append({'n': 'Arend Koolen', 'b': '1917-05-25', 'gp': 'Strijp (Eindhoven)', 'dd': '1996-05-08', 'dp': 'Eindhoven', 'f': 'T', 'l': 'Nederland', 's': ['1954-1955'], 'u': '',
                   'src': [('opgave Dave', ''), ('nl.wikipedia – Arend Koolen (levensdata)', '')],
-                  'notitie': 'Trainer van VVV in de amateurcompetitie tot november 1954; daarna trainer van het tweede elftal. Speelde ook één duel in het najaar van 1954.'})
+                  'notitie': 'Trainer van VVV in de amateurcompetitie tot november 1954; daarna trainer van het tweede elftal.'})
 if not any(r['n'] == 'Marinus Dijkhuizen' for r in STAFF):
     STAFF.append({'n': 'Marinus Dijkhuizen', 'dd': '', 'f': 'T', 's': ['2026-2027'], 'u': '', **TX['Marinus Dijkhuizen']})
 for n, u in [('H. van Strien', 'Strien/H./01-01-1900'), ('Ch. Theunissen', 'Theunissen/Ch./01-01-1900')]:
@@ -1076,8 +1076,9 @@ if os.path.exists('sportclub_venlo54.json'):
          'notitie': 'Geen opstellingen per wedstrijd bekend; doelpuntenmakers alleen als totaal.',
          'doelpuntenmakers': {k: v for k, v in _KN['doelpuntenmakers'].items() if not k.startswith('_')},
          'wedstrijden': [_WID[id(m)] for m in _ms_kn], 'selectie_bron': _KN['selectie']['_uitleg'],
-         'selectie': [dict({'naam': _n, 'officieel': _o, 'goals': _g}, **({'i': _pi, 'id': _d['players'][_pi]['id'], 'pos': _d['players'][_pi].get('pos', '')} if _pi is not None else {}))
-                      for _n, _o, _g in _KN['selectie']['spelers'] for _pi in [next((j for j, q in enumerate(_d['players']) if q['n'] == _n or q['n'] == _n.replace(' sr.', '')), None)]]} if _KN else None,
+         'selectie': [dict({'naam': _sp[0], 'officieel': _sp[1], 'goals': _sp[2]}, **({'notitie': _sp[3]} if len(_sp) > 3 else {}),
+                           **({'i': _pi, 'id': _d['players'][_pi]['id'], 'pos': _d['players'][_pi].get('pos', '')} if _pi is not None else {}))
+                      for _sp in _KN['selectie']['spelers'] for _pi in [next((j for j, q in enumerate(_d['players']) if q['n'] == _sp[0] or q['n'] == _sp[0].replace(' sr.', '')), None)]]} if _KN else None,
         {'deel': 'KNVB', 'fase': 'na de fusie', 'ploeg': 'VVV', 'bond': 'KNVB', 'competitie': _d['levels'].get(_sz0, ''),
          'van': min(_off_vvv), 'tot': max(_off_vvv), 'stand': 'tables',
          'notitie': "Na de fusie van NBVB en KNVB (25-11-1954) en van Sportclub Venlo '54 met VVV (26-11-1954): nieuwe competitie vanaf 28-11-1954.",
