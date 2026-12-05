@@ -1671,8 +1671,7 @@
    "bestand": "web/b0116.jpg",
    "thumb": "thumb/b0116.jpg",
    "origineel": "originelen/b0116.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "wedstrijdfoto",
    "aangeleverd_als": "Beker VVV 1959.jpg",
    "toegevoegd": "2026-12-05",
    "sha256": "1b42584b5c13b1c6ac7ad464f78eed2d70957e22de5081c4aba31f295ec0a82c",
@@ -1680,8 +1679,30 @@
     "breed": 4352,
     "hoog": 5395
    },
-   "koppelingen": [],
-   "bijschrift": "speler Gijs Nass op de schouders van Jan klaassens en ?? en link staat Jo van dalen. 1959 in den haag de knvbbeker omhoog houdend na de winst"
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1959-06-17",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass",
+     "positie": "op de schouders, met de beker"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens",
+     "positie": "draagt Gijs Nass"
+    }
+   ],
+   "bijschrift": "Gijs Nass houdt de KNVB-beker omhoog op de schouders van Jan Klaassens en een nog onbekende speler; links staat Jo van Dalen. Bekerwinst 1959 (finale VVV – ADO 4-1).",
+   "datum": "1959-06-17",
+   "bron": "onbekend (nog aan te vullen)"
   }
  ]
 }
