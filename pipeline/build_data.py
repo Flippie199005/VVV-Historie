@@ -618,6 +618,33 @@ if os.path.exists('cards_raw.txt'):
             cd.append(e)
         m['cd'] = cd; hit += 1
     print('kaarten met minuut gekoppeld aan', hit, 'wedstrijden; VVV-namen niet gevonden:', miss)
+# ---------- oudere duels: kaartenlijst uit de opstelling, minuut uit Transfermarkt ----------
+# Vóór 2007 hebben voetbal.com en Transfermarkt meestal geen kaartminuten (TM: 121.27... = onbekend).
+# Alle kaarten uit de opstelling komen in cd (de site toont dan alleen cd); de minuut alleen als Transfermarkt
+# dezelfde kaart voor dezelfde speler noemt mét minuut.
+_ntm = _ntm_min = 0
+for m in M:
+    if m['c'] in 'VX' or m.get('cd') or not m.get('lu'): continue
+    _kaarten = []
+    for _l in m['lu']:
+        _geel, _rood = (_l[3] if len(_l) > 3 else 0), (_l[4] if len(_l) > 4 else 0)
+        if _geel >= 2: _kaarten += [(_l[0], 'y'), (_l[0], 'yr')]
+        else:
+            if _geel: _kaarten.append((_l[0], 'y'))
+            if _rood: _kaarten.append((_l[0], 'r'))
+    if not _kaarten: continue
+    _t = next((x for x in TM_BY_DATE.get(date.fromisoformat(m['d']), []) if x.get('cards')), None)
+    _vs = ('H' if _t['vvv_home'] else 'A') if _t else None
+    _cd = []
+    for _i, _k in _kaarten:
+        _mi = ''
+        if _t:
+            _tk = {'y': 'gelb', 'yr': 'gelbrot', 'r': 'rot'}[_k]
+            _c = next((c for c in _t['cards'] if c['side'] == _vs and c['type'] == _tk and same_person(plist[_i]['n'], c['who'])), None)
+            if _c and _c.get('min') and not str(_c['min']).startswith('121'): _mi = str(_c['min']).split('.')[0]
+        _cd.append({'m': _mi, 'v': 1, 'k': _k, 'i': _i}); _ntm_min += bool(_mi)
+    m['cd'] = _cd; m.setdefault('src', {})['cd'] = 'opstelling' + ('+TM' if any(x['m'] for x in _cd) else ''); _ntm += 1
+print('oudere duels: kaarten uit opstelling in cd:', _ntm, '| met minuut (Transfermarkt):', _ntm_min)
 # ---------- namen bij kaarten van de tegenstander (kaarten_tegenstander.txt) ----------
 # Regels: datum¦minuut¦soort (y/yr/r)¦naam, verzameld uit de wedstrijdverslagen van voetbal.com.
 # Een naam wordt alleen gezet als minuut én soort precies één kaart van de tegenstander in de data raken
