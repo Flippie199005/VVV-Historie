@@ -2862,12 +2862,13 @@
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1937-1938/"
     },
     {
-     "naam": "Krantenverslag \"Om den K.N.V.B. beker – V.V.V.–Heerlen Sport 2–0\" (Venlose krant, titel en datum nog onbekend)",
+     "naam": "Venlosche Courant",
      "bestanden": [
       "1796512464245_image.png",
       "1796512468065_image.png"
      ],
-     "aangeleverd_door": "Dave"
+     "aangeleverd_door": "Dave",
+     "rubriek": "Om den K.N.V.B. beker – V.V.V.–Heerlen Sport 2–0"
     }
    ],
    "status": "bevestigd",
@@ -2882,7 +2883,8 @@
       0
      ],
      "p": "Jans",
-     "notitie": "na ongeveer een half uur, uit een voorzet van Bouten"
+     "notitie": "\"na ongeveer een half uur\", uit een voorzet van Bouten",
+     "m": "30"
     },
     {
      "v": 1,
@@ -2891,7 +2893,8 @@
       0
      ],
      "p": "Holthuysen",
-     "notitie": "vijf minuten voor het einde, op ietwat gelukkige wijze"
+     "notitie": "\"vijf minuten voor het einde\"",
+     "m": "85"
     }
    ],
    "genoemd": {
