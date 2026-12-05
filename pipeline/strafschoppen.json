@@ -1,0 +1,25 @@
+{
+ "_uitleg": "Verloop van strafschoppenseries per wedstrijd (sleutel = datum, eventueel met -2). Per ploeg de nemers in volgorde; r = 1 benut, 0 gemist/gestopt; hoe = 'gestopt' of 'naast/over' als bekend. begin = welke ploeg de eerste strafschop nam ('vvv', 'tegen' of null als onbekend). De eindstand zelf komt uit de bijzonderheden (veld pen in data.json); de telling hier moet daarmee kloppen.",
+ "series": {
+  "2023-06-03": {
+   "begin": null,
+   "vvv": [
+    {"p": "Nick Venema", "r": 0, "hoe": "gestopt"},
+    {"p": "Soulyman Allouch", "r": 0, "hoe": "naast/over"},
+    {"p": "Brian Koglin", "r": 0, "hoe": "gestopt"},
+    {"p": "Kees de Boer", "r": 0, "hoe": "gestopt"}
+   ],
+   "tegen": [
+    {"p": "Rajiv van La Parra", "r": 0, "hoe": "gestopt"},
+    {"p": "Ilias Alhaft", "r": 0, "hoe": "gestopt"},
+    {"p": "Lance Duijvestijn", "r": 1},
+    {"p": "Álvaro Peña", "r": 1}
+   ],
+   "bronnen": [
+    {"naam": "ESPN – Almere City v VVV Venlo (penalty shootout)", "url": "https://africa.espn.com/football/match/_/gameId/669400"},
+    {"naam": "NOS – Almere mag dromen van eredivisie na drie gestopte strafschoppen door Bakker", "url": "https://nos.nl/l/2477614"},
+    {"naam": "VI – VVV mist vier (!) strafschoppen: Almere City naar finale play-offs", "url": "https://www.vi.nl/nieuws/vvv-mist-vier--strafschoppen-almere-city-naar-finale-play-offs"}
+   ]
+  }
+ }
+}

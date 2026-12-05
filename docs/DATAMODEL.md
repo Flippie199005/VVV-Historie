@@ -85,6 +85,8 @@ Algemene afspraken
 | `ev` | zie onder | doelpunten in volgorde |
 | `cd` | zie onder | kaarten |
 | `mp` | zie onder | gemiste/gestopte strafschoppen |
+| `pen` | `[VVV, tegenstander]` | strafschoppenserie na de wedstrijd, bijv. `[4, 3]` = VVV wint na strafschoppen. De uitslag `gf`/`ga` blijft de stand na 90/120 minuten (officieel gelijk). Bij een tweeluik (bijv. play-offs 2008) kan de wedstrijd zelf gewonnen zijn en de serie verloren |
+| `pv` | zie onder | verloop van de strafschoppenserie, alleen als bekend |
 | `raw` | tekst | doelpuntenmakers zoals letterlijk in de oude bron (als er geen `ev` is) |
 | `note` | tekst | bijzonderheid |
 | `src` | object | per veld de bron: `TM` Transfermarkt, `VB` voetbal.com, `TM+VB` beide, `site` clubarchief |
@@ -115,6 +117,12 @@ Voorbeeld: `[4, 1, 1]` = speler 4, basis, 1 doelpunt.
 
 ### Strafschoppen `mp`
 `{"m": "66", "v": 1, "k": "m", "i": 132}` — `k`: `m` gemist, `s` gestopt.
+
+### Strafschoppenserie `pv`
+`{"begin": "tegen", "vvv": [{"p": "Nick Venema", "r": 0, "hoe": "gestopt"}, ...], "tegen": [...]}`
+— per ploeg de nemers in volgorde; `r` 1 = benut, 0 = gemist; `hoe` (optioneel) `gestopt` of `naast/over`;
+`begin` = ploeg die de eerste nam (`vvv`, `tegen` of `null` als onbekend). Het aantal benutte klopt altijd met `pen`.
+Bron: `pipeline/strafschoppen.json`.
 
 ## Clubmens (`staff[]`)
 
@@ -168,11 +176,11 @@ datum een officieel duel zonder opstelling is; toon dan bijv. "volgens bekende o
 | `dekking` | aantallen officiële duels (ook per tijdperk) en hoeveel daarvan geen opstelling, trainer of scheidsrechter hebben |
 | `spelers[persoon-id]` | `naam` + per tijdperk een blok: `betaald`, `amateur` (alleen als van toepassing) en altijd `totaal` (beide gecombineerd). Elk blok: `wedstrijden`, `basis`, `invaller`, `goals`, `seizoenen`, `debuut`, `afscheid` (bij betaald/totaal niet voor de huidige selectie), `eerste_doelpunt` (met `minuut` als bekend) |
 | `grens_betaald_voetbal` | datum vanaf wanneer een duel als betaald voetbal telt (als `tp` ontbreekt) |
-| `trainers[]` | `naam`, `id` (persoon-id als bekend), `wedstrijden`, `W`, `G`, `V`, `voor`, `tegen`, `winst_pct`, `per_type` (zelfde velden per wedstrijdtype), `seizoenen`, `eerste`, `laatste` |
-| `scheidsrechters[]` | `naam`, `wedstrijden`, `W`, `G`, `V` (vanuit VVV), `voor`, `tegen`, `thuis`, `uit`, `eerste`, `laatste` |
+| `trainers[]` | `naam`, `id` (persoon-id als bekend), `wedstrijden`, `W`, `G`, `V`, `W_ns`/`V_ns` (gelijke duels gewonnen/verloren na strafschoppen; zitten ook in `G`), `voor`, `tegen`, `winst_pct`, `per_type` (zelfde velden per wedstrijdtype), `seizoenen`, `eerste`, `laatste` |
+| `scheidsrechters[]` | `naam`, `wedstrijden`, `W`, `G`, `V`, `W_ns`, `V_ns` (vanuit VVV), `voor`, `tegen`, `thuis`, `uit`, `eerste`, `laatste` |
 | `tijdlijn[]` | `{d, soort, tekst, w?, zeker?, notitie?}`; soort: `begin`, `naam`, `niveau`, `promotie`, `degradatie`, `prijs`, `europa`, `record`. `d` kan ook alleen een jaartal zijn |
 
-Een wedstrijdverwijzing (`debuut`, `eerste`, enz.) is `{w: wedstrijd-ID, d: datum, naam, uitslag, c}`.
+Een wedstrijdverwijzing (`debuut`, `eerste`, enz.) is `{w: wedstrijd-ID, d: datum, naam, uitslag, c, strafschoppen?}`; `strafschoppen` staat er alleen bij een serie, in dezelfde volgorde als `uitslag` (thuis-uit).
 
 Nog in `index.html` berekend en later naar deze file: jubilea, mijlpalen, weetjes, reeksen, minuten.
 

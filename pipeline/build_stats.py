@@ -56,15 +56,21 @@ def stand(m):
 
 
 def ref(m, wid):
-    return {'w': wid, 'd': m['d'], 'naam': wedstrijd_naam(m), 'uitslag': stand(m), 'c': m['c']}
+    r = {'w': wid, 'd': m['d'], 'naam': wedstrijd_naam(m), 'uitslag': stand(m), 'c': m['c']}
+    if m.get('pen'):   # strafschoppen, in dezelfde volgorde als de uitslag (thuis-uit)
+        a, b = m['pen']; r['strafschoppen'] = f'{a}-{b}' if m['h'] else f'{b}-{a}'
+    return r
 
 
 def leeg_resultaat():
-    return {'wedstrijden': 0, 'W': 0, 'G': 0, 'V': 0, 'voor': 0, 'tegen': 0}
+    return {'wedstrijden': 0, 'W': 0, 'G': 0, 'V': 0, 'W_ns': 0, 'V_ns': 0, 'voor': 0, 'tegen': 0}
 
 
 def tel(r, m):
     r['wedstrijden'] += 1; r[uitslag(m)] += 1; r['voor'] += m['gf']; r['tegen'] += m['ga']
+    # strafschoppen: de wedstrijd blijft officieel gelijk (G); W_ns/V_ns zeggen hoe de serie afliep
+    if m.get('pen') and m['gf'] == m['ga']:
+        r['W_ns' if m['pen'][0] > m['pen'][1] else 'V_ns'] += 1
 
 
 def main():

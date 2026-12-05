@@ -667,6 +667,44 @@ for _m in M:
         _t = _t.strip()
         if _t: _m['note'] = _t
         else: _m.pop('note', None)
+# ---------- strafschoppenseries ----------
+# Bijzonderheden als "VVV wint na strafschoppen (4-3)" worden het veld pen = [VVV, tegenstander].
+# De winnaar staat met naam in de zin; het hoogste getal hoort bij de winnaar, zodat de volgorde in de
+# bron (thuis-uit of winnaar eerst) niet uitmaakt. De zin zelf (met eventuele losse doelpuntmakers die
+# de historiesite ervoor plakte) verdwijnt uit de bijzonderheden.
+_PEN = re.compile(r"(?P<wie>[^.;]*?)\s+wint\s+(?:na\s+(?:strafschoppen|penalty'?s)\s*[:(]?\s*(?P<a>\d+)\s*-\s*(?P<b>\d+)\)?|(?P<a2>\d+)-(?P<b2>\d+)\s+na\s+strafschoppen)\.?")
+_npen = 0
+for _m in M:
+    _t = _m.get('note')
+    if not isinstance(_t, str): continue
+    _r = _PEN.search(_t)
+    if not _r: continue
+    a, b = int(_r.group('a') or _r.group('a2')), int(_r.group('b') or _r.group('b2'))
+    wie = _r.group('wie').strip()
+    vvv_wint = bool(re.search(r'\bVVV(-Venlo)?$', wie))
+    if not vvv_wint and not wie.endswith(_m['o'].split()[0]) and _m['o'].split()[0] not in wie:
+        raise SystemExit(f"strafschoppen: winnaar onduidelijk in {_m['d']}: {_t}")
+    _m['pen'] = [max(a, b), min(a, b)] if vvv_wint else [min(a, b), max(a, b)]
+    rest = (_t[:_r.start()] + _t[_r.end():]).strip(' ;')
+    if rest.startswith('en '):   # "... wint na penalty's (8-9) en speelt de derde wedstrijd thuis."
+        rest = ('VVV' if vvv_wint else _m['o']) + ' ' + rest[3:]
+    rest = re.sub(r'\s+', ' ', rest).strip()
+    if rest: _m['note'] = rest
+    else: _m.pop('note', None)
+    _npen += 1
+print('strafschoppenseries:', _npen)
+_SV = json.load(open('strafschoppen.json', encoding='utf-8'))['series'] if os.path.exists('strafschoppen.json') else {}
+_ids = collections.Counter()
+for _m in M:
+    _ids[_m['d']] += 1
+    _k = _m['d'] if _ids[_m['d']] == 1 else f"{_m['d']}-{_ids[_m['d']]}"
+    if _k not in _SV: continue
+    _s = _SV[_k]
+    if 'pen' not in _m: raise SystemExit(f'strafschoppen.json: {_k} heeft geen strafschoppenserie')
+    _tel = [sum(x['r'] for x in _s['vvv']), sum(x['r'] for x in _s['tegen'])]
+    if _tel != _m['pen']: raise SystemExit(f"strafschoppen.json: {_k} telt {_tel}, bijzonderheden zeggen {_m['pen']}")
+    _m['pv'] = {'begin': _s.get('begin'), 'vvv': _s['vvv'], 'tegen': _s['tegen']}
+    _m.setdefault('src', {})['pv'] = [b.get('url') or b['naam'] for b in _s.get('bronnen', [])]
 for _m in M:
     for _e in (_m.get('ev') or []):
         if isinstance(_e.get('p'), str): _e['p'] = _e['p'].replace('van Crooy', 'van Crooij')
