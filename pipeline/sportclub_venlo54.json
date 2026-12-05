@@ -30,7 +30,7 @@
    "a": 13000,
    "rf": "Cohen",
    "stadion": "Gemeentelijk Sportpark, Alkmaar",
-   "note": "Eerste officiële wedstrijd onder de vlag van de NBVB en daarmee de eerste profwedstrijd in Nederland (vriendschappelijk). Ongeveer 13.000 toeschouwers in een bijna uitverkocht Gemeentelijk Sportpark; Sportclub Venlo '54 speelde in rood-blauw, Alkmaar '54 in rood-wit, beide ploegen met rugnummers. Scheidsrechter: de krant noemt R. Cohen, Wikipedia J. Cohen. Jan van den Heuvel (SV Blerick) speelde mee, maar koos uiteindelijk niet voor Sportclub Venlo. Alkmaar '54 ging in 1967 op in AZ '67 (het huidige AZ).",
+   "note": "Eerste officiële wedstrijd onder de vlag van de NBVB en daarmee de eerste profwedstrijd in Nederland (vriendschappelijk). Ongeveer 13.000 toeschouwers in een bijna uitverkocht Gemeentelijk Sportpark; Sportclub Venlo '54 speelde in rood-blauw, Alkmaar '54 in rood-wit, beide ploegen met rugnummers. Scheidsrechter: de krant noemt R. Cohen, Wikipedia J. Cohen. Jan van den Heuvel (SV Blerick) speelde mee, maar koos uiteindelijk niet voor Sportclub Venlo. Alkmaar '54 ging in 1967 op in AZ '67 (het huidige AZ). Een tweede krantenverslag ('Alkmaar, 15 Aug.') spreekt van ruim 10.000 toeschouwers, noemt scheidsrechter Cohen uit Maastricht met grensrechters Melief en Hoogeveen, en de keeper als W. Swinkels (ex Sportclub Irene). Volgens dat verslag scoorde Smit het 3-0 tien minuten voor het einde (wij houden 85' aan) en kopte Van der Sluis het 2-0 in uit een voorzet van Smit. Uitblinkers bij Venlo volgens die krant: keeper Swinkels, rechtsbuiten Sijbers en linksbuiten Van den Heuvel.",
    "goals": [
     [
      "46",
@@ -131,8 +131,8 @@
     ]
    ],
    "t": "18:00",
-   "lu_bron": "krantenknipsel 'Venlo, 15 Aug.' (aangeleverd door Dave) bevestigt Swinkels, Driessen, Teeuwen, Van den Hurk, Gubbels, Schencke, Sijbers en Van den Heuvel; rest alleen nl.wikipedia",
-   "extra_bron": "krantenknipsel 'Venlo, 15 Aug.' 1954 (aangeleverd door Dave)"
+   "lu_bron": "twee krantenknipsels (aangeleverd door Dave): 'Venlo, 15 Aug.' bevestigt Swinkels, Driessen, Teeuwen, Van den Hurk, Gubbels, Schencke, Sijbers en Van den Heuvel; 'Alkmaar, 15 Aug.' (Eerste openbare match van het profvoetbal) geeft de volledige basiself: Swinkels; Driessen, Theeuwen; v.d. Hurk, Gubbels, ten Berge; Sijbers, Schenke, van Rhee, Snoek, v.d. Heuvel. Wissels alleen nl.wikipedia",
+   "extra_bron": "krantenknipsels 'Venlo, 15 Aug.' en 'Alkmaar, 15 Aug.' 1954 ('Venlo verloor van Alkmaar – Eerste openbare match van het profvoetbal – 10.000 toeschouwers'), aangeleverd door Dave"
   },
   {
    "d": "1954-09-12",
