@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 135,
+ "_hoogste_id_ooit": 136,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -1906,6 +1906,25 @@
    },
    "koppelingen": [],
    "datum_exif": "2018-04-29"
+  },
+  {
+   "id": "b0136",
+   "opslag": "r2",
+   "bestand": "web/b0136.jpg",
+   "thumb": "thumb/b0136.jpg",
+   "origineel": "originelen/b0136.jpg",
+   "soort": "overig",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "Afscheid_van_Gijs_Nass_(1961).jpg",
+   "toegevoegd": "2026-12-05",
+   "sha256": "e8a9104b2742f8f4dbeb804b288b3a7828cef5fb230ef22a7564fad1110f316c",
+   "formaat": {
+    "breed": 1902,
+    "hoog": 1427
+   },
+   "koppelingen": [],
+   "datum_exif": "2014-02-17",
+   "bijschrift": "Afscheid Gijs nass\r\nPico Tjen Tjauw Min deelt de bloemen uit."
   }
  ]
 }
