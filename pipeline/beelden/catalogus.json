@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 136,
+ "_hoogste_id_ooit": 137,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -2182,6 +2182,22 @@
    "bijschrift": "Afscheid van aanvoerder Gijs Nass bij VVV – FC Grenchen (1-0, Intertoto, 22 juli 1961). Pico Tjen Tjauw Min deelt de bloemen uit.",
    "datum": "1961-07-22",
    "bron": "Nationaal Archief, Fotocollectie Anefo – fotograaf Eric Koch (CC0); via Wikimedia Commons (\"Afscheid van Gijs Nass (1961)\")"
+  },
+  {
+   "id": "b0137",
+   "bestand": "foto/joe-julian.jpg",
+   "thumb": "foto/joe-julian_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Joe Julian (Joseph William Julian), trainer van VVV in 1930-31. Portret uit zijn tijd als speler in Engeland.",
+   "bron": "aangeleverd door Dave (oud gedrukt portret; herkomst nog aan te vullen, vermoedelijk via Wikipedia)",
+   "toegevoegd": "2026-12-05",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "joe-julian",
+     "hoofd": true
+    }
+   ]
   }
  ]
 }

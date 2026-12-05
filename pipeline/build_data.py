@@ -541,6 +541,10 @@ TX = {
 for rec in STAFF:
     x = TX.get(rec['n'])
     if x and (rec['f'] == 'T' or set(x) <= {'b', 'by', 'bnote', 'dd', 'gp', 'dp', 'src'}): rec.update(x)
+if not any(r['n'] == 'Joe Julian' for r in STAFF):   # trainer VVV 1930-31 (amateurtijd), opgave Dave / nl.wikipedia
+    STAFF.append({'n': 'Joe Julian', 'b': '1889-04-18', 'gp': 'Boston (Lincolnshire)', 'dd': '1957-11-10', 'dp': 'Edmonton (Londen)', 'f': 'T',
+                  'l': 'Engeland', 's': ['1930-1931'], 'u': '', 'src': [('opgave Dave', ''), ('nl.wikipedia – Joe Julian', '')],
+                  'notitie': 'Volledige naam Joseph William Julian. Engelse trainer van VVV in seizoen 1930-31.'})
 if not any(r['n'] == 'Tom Davis' for r in STAFF):   # trainer VVV juli 1947 - begin 1948 (amateurtijd), opgave Dave / nl.wikipedia
     STAFF.append({'n': 'Tom Davis', 'b': '1911-02-03', 'gp': 'Dublin', 'dd': '1987-09-09', 'dp': 'Londen', 'f': 'T', 'l': 'Ierland',
                   's': ['1947-1948'], 'u': '', 'src': [('opgave Dave', ''), ('nl.wikipedia – Tom Davis', 'https://nl.wikipedia.org/wiki/Tom_Davis')],
