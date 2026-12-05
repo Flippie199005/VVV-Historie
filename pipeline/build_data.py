@@ -544,7 +544,7 @@ for line in open('club.txt', encoding='utf-8').read().splitlines():
     STAFF.append(rec)
 # aanvullingen trainers uit andere bronnen (Wikipedia, NOS, VI, FC Update, VRT, clubsites)
 TX = {
- 'Pico Tjen Tjauw Min': dict(gp='Bandung (Indonesië)', src=[('opgave Dave (opdrachtgever)', '')]),
+ 'Pico Tjen Tjauw Min': dict(gp='Bandung (Indonesië)', src=[('opgave redactie', '')]),
  'Marinus Dijkhuizen': dict(b='1972-01-04', gp="'s-Gravenzande", l='Nederland', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Marinus_Dijkhuizen')]),
  'Willy Kment': dict(gp='Wenen', dp='Wenen', bnote='Geboortedatum onzeker: de historiesite noemt 1914, Wikipedia-versies noemen 15 oktober 1914 of 17 september 1915.', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Wilhelm_Kment')]),
  'Ivo Rossen': dict(l='Nederland', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Ivo_Rossen')]),
@@ -568,21 +568,21 @@ for rec in STAFF:
     if x and (rec['f'] == 'T' or set(x) <= {'b', 'by', 'bnote', 'dd', 'gp', 'dp', 'src'}): rec.update(x)
 if not any(r['n'] == 'Joe Julian' for r in STAFF):   # trainer VVV 1930-31 (amateurtijd), opgave Dave / nl.wikipedia
     STAFF.append({'n': 'Joe Julian', 'b': '1889-04-18', 'gp': 'Boston (Lincolnshire)', 'dd': '1957-11-10', 'dp': 'Edmonton (Londen)', 'f': 'T',
-                  'l': 'Engeland', 's': ['1930-1931'], 'u': '', 'src': [('opgave Dave', ''), ('nl.wikipedia – Joe Julian', '')],
+                  'l': 'Engeland', 's': ['1930-1931'], 'u': '', 'src': [('opgave redactie', ''), ('nl.wikipedia – Joe Julian', '')],
                   'notitie': 'Volledige naam Joseph William Julian. Engelse trainer van VVV in seizoen 1930-31.'})
 if not any(r['n'] == 'Tom Davis' for r in STAFF):   # trainer VVV juli 1947 - begin 1948 (amateurtijd), opgave Dave / nl.wikipedia
     STAFF.append({'n': 'Tom Davis', 'b': '1911-02-03', 'gp': 'Dublin', 'dd': '1987-09-09', 'dp': 'Londen', 'f': 'T', 'l': 'Ierland',
-                  's': ['1947-1948'], 'u': '', 'src': [('opgave Dave', ''), ('nl.wikipedia – Tom Davis', 'https://nl.wikipedia.org/wiki/Tom_Davis')],
+                  's': ['1947-1948'], 'u': '', 'src': [('opgave redactie', ''), ('nl.wikipedia – Tom Davis', 'https://nl.wikipedia.org/wiki/Tom_Davis')],
                   'notitie': 'Ierse oud-international; trainer van VVV vanaf juli 1947 en via de club ook trainer bij Hoensbroek en Sevenum. '
                              'Na een half jaar kreeg hij van het Venlose gemeentebestuur geen vestigingsvergunning en keerde hij terug naar Engeland.'})
 if not any(r['n'] == 'Toon van Beek' for r in STAFF):   # trainer VVV 1948-1954 (amateurtijd), opgave Dave
     STAFF.append({'n': 'Toon van Beek', 'b': '1914-08-03', 'gp': "'s-Hertogenbosch", 'dd': '1987-11-13', 'dp': "'s-Hertogenbosch", 'f': 'T', 'l': 'Nederland',
                   's': [f'{y}-{y + 1}' for y in range(1947, 1954)], 'u': '',
-                  'src': [('opgave Dave', ''), ('nl.wikipedia – Toon van Beek (levensdata)', '')],
+                  'src': [('opgave redactie', ''), ('nl.wikipedia – Toon van Beek (levensdata)', '')],
                   'notitie': 'Trainer van VVV van 1948 tot 1954 (amateurtijd); opgevolgd door Arend Koolen. Nam vermoedelijk begin 1948 het stokje over van Tom Davis (nog niet bevestigd).'})
 if not any(r['n'] == 'Arend Koolen' for r in STAFF):   # trainer VVV (amateurs) tot nov 1954, daarna tweede elftal (opgave Dave)
     STAFF.append({'n': 'Arend Koolen', 'b': '1917-05-25', 'gp': 'Strijp (Eindhoven)', 'dd': '1996-05-08', 'dp': 'Eindhoven', 'f': 'T', 'l': 'Nederland', 's': ['1954-1955'], 'u': '',
-                  'src': [('opgave Dave', ''), ('nl.wikipedia – Arend Koolen (levensdata)', '')],
+                  'src': [('opgave redactie', ''), ('nl.wikipedia – Arend Koolen (levensdata)', '')],
                   'notitie': 'Trainer van VVV in de amateurcompetitie tot november 1954; daarna trainer van het tweede elftal.'})
 if not any(r['n'] == 'Marinus Dijkhuizen' for r in STAFF):
     STAFF.append({'n': 'Marinus Dijkhuizen', 'dd': '', 'f': 'T', 's': ['2026-2027'], 'u': '', **TX['Marinus Dijkhuizen']})

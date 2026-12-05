@@ -4,7 +4,7 @@
  "bronnen": [
   "nl.wikipedia.org – VVV in het seizoen 1954/55",
   "rsssf.org – B.V.V. 1954/55 (afgebroken stand Eerste Klasse C)",
-  "Transfermarkt (9 duels najaar 1954)"
+  "Transfermarkt"
  ],
  "wedstrijden": [
   {
@@ -14,7 +14,7 @@
    "o": "RBC Roosendaal",
    "gf": 1,
    "ga": 2,
-   "extra_bron": "krantenknipsel 'V.V.V. veroverde Zilveren Bal' (aug 1954, aangeleverd door Dave): competitie begint 5 sep bij RBC, 12 sep Limburgia–VVV",
+   "extra_bron": "Krantenknipsel 'V.V.V. veroverde Zilveren Bal' (augustus 1954)",
    "ht": "2-0",
    "rf": "Verkerk",
    "goals": [
@@ -90,9 +90,10 @@
      "p": "Knodel"
     }
    ],
-   "lu_bron": "Venlosche Courant 6 september 1954 ('Twee man naar de kleedkamer'): tien VVV-spelers genoemd, de elfde niet. 'W. Heger' (in de verdediging) = Willy Heger; H. Nijholt viel in de rust in voor de geblesseerde Van Rooij.",
+   "lu_bron": "Venlosche Courant 1954-09-06 (tien spelers genoemd)",
    "note": "Competitiestart in motregen op een glad veld; RBC speelde met rugnummers. Al in de eerste minuut 1-0: een zwakke bal van Lommen en getreuzel van W. Heger, linksbinnen Bruynicks scoorde. Na een half uur 2-0 door rechtsbinnen Vermunt uit een doelworsteling. Piet Gubbels speelde weer mee. Van Rooij kreeg een trap van linksback Van Loon en werd in de rust vervangen door H. Nijholt. Scheidsrechter Verkerk (veel kritiek op zijn leiding) stuurde RBC-rechtshalf Knodel van het veld toen die Schatorjé natrapte (minuut niet genoemd, geschat), en later ook de RBC-grensrechter die protesteerde tegen de 2-1. Jac. Gubbels maakte tien minuten voor tijd 2-1 op aangeven van Schatorjé. Vermunt schoot daarna nog tegen de binnenkant van de paal. RBC-keeper: Van Osta.",
-   "extra_bron2": "Venlosche Courant 1954-09-06 ('Twee man naar de kleedkamer – V.V.V. incasseerde in Roosendaal de eerste nederlaag tegen R.B.C.'; bestand MMCC02_211167058_mpeg21_p00004.txt, aangeleverd door Dave)"
+   "extra_bron2": "Venlosche Courant 1954-09-06",
+   "lu_notitie": "Venlosche Courant 6 september 1954 ('Twee man naar de kleedkamer'): tien VVV-spelers genoemd, de elfde niet. 'W. Heger' (in de verdediging) = Willy Heger; H. Nijholt viel in de rust in voor de geblesseerde Van Rooij."
   },
   {
    "d": "1954-09-12",
@@ -101,7 +102,7 @@
    "o": "Limburgia",
    "gf": 1,
    "ga": 3,
-   "extra_bron": "krantenknipsel 'V.V.V. veroverde Zilveren Bal' (aug 1954, aangeleverd door Dave): competitie begint 5 sep bij RBC, 12 sep Limburgia–VVV"
+   "extra_bron": "Krantenknipsel 'V.V.V. veroverde Zilveren Bal' (augustus 1954)"
   },
   {
    "d": "1954-09-19",
@@ -448,7 +449,8 @@
      "Wiel Heger",
      "Jan Schatorjé"
     ],
-    "lu_bron": "krantenknipsel (aangeleverd door Dave): 'VVV: Tilmans; Lommen en Steegh; Nass, Heger en Klaassens; Nijholt, Gubbels, v. Rooy, Heger en Schatorjé'. Voornamen afgeleid uit de selectie 1954-55: middenlinie-Heger = Willy Heger (Heger I), voorhoede-Heger = Wiel Heger (Heger II, zie DOS-duel); Nijholt = Hay Nijholt, Gubbels = Jacques Gubbels."
+    "lu_bron": "Krantenknipsel 'Enschede–VVV 0–2' (augustus 1954)",
+    "lu_notitie": "krantenknipsel (aangeleverd door Dave): 'VVV: Tilmans; Lommen en Steegh; Nass, Heger en Klaassens; Nijholt, Gubbels, v. Rooy, Heger en Schatorjé'. Voornamen afgeleid uit de selectie 1954-55: middenlinie-Heger = Willy Heger (Heger I), voorhoede-Heger = Wiel Heger (Heger II, zie DOS-duel); Nijholt = Hay Nijholt, Gubbels = Jacques Gubbels."
    },
    {
     "d": "1954-08-22",
@@ -540,12 +542,12 @@
   ],
   "bronnen": [
    "nl.wikipedia.org – VVV in het seizoen 1954/55",
-   "krantenknipsel 'V.V.V. in finale om zilveren bal' (aug 1954, aangeleverd door Dave)",
-   "krantenknipsel 'V.V.V. veroverde Zilveren Bal' (aug 1954, aangeleverd door Dave)",
-   "krantenknipsel 'Enschede–VVV 0–2' (Zilveren Bal, aug 1954, aangeleverd door Dave)"
+   "Krantenknipsel 'V.V.V. in finale om Zilveren Bal' (augustus 1954)",
+   "Krantenknipsel 'V.V.V. veroverde Zilveren Bal' (augustus 1954)",
+   "Krantenknipsel 'Enschede–VVV 0–2' (augustus 1954)"
   ],
   "soort": "toernooi"
  },
  "trainer": "Arend Koolen",
- "trainer_bron": "opgave Dave: trainer van VVV (amateurs) in 1954 tot november, daarna trainer van het tweede elftal"
+ "trainer_bron": "opgave redactie: trainer van VVV (amateurs) in 1954 tot november, daarna trainer van het tweede elftal"
 }

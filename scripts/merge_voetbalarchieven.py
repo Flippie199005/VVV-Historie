@@ -100,7 +100,7 @@ def verloop(txt, thuis_vvv):
     return out
 
 
-bron_va = lambda slug: {'naam': f"Voetbalarchieven.nl – {comp_van(slug) or slug} {seizoen(slug)}", 'url': BASE + slug + '/'}
+bron_va = lambda slug: {'naam': f"voetbalarchieven.nl – {comp_van(slug) or slug} {seizoen(slug)}", 'url': BASE + slug + '/'}
 
 W = AM['wedstrijden']
 gebruikt = set()
