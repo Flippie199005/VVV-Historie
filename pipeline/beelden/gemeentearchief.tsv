@@ -1,24 +1,24 @@
 # Selectie VVV-foto's uit de beeldbank van het Gemeentearchief Venlo (zie docs/GEMEENTEARCHIEF.md).
-# Kolommen: gav_id | media-offset (media-id = gav_id + offset) | datum | wedstrijd (leeg = automatisch, - = geen, anders datum-id) | collectie | bijschrift (tekst van het archief, soms ingekort)
+# Kolommen: gav_id | media-offset (media-id = gav_id + offset) | datum | wedstrijd (leeg = automatisch, - = geen, anders datum-id; S:seizoen = alleen dat seizoen; C = alleen club VVV-Venlo) | collectie | bijschrift (tekst van het archief, soms ingekort)
 # Collectie: D = Dagblad voor Noord-Limburg, negatievencollectie; A = Fotocollectie Algemene; W = Aanwinsten; G = Grote Formaten Collectie; T = Tegelen gemeente Fotocollectie; S = Dia-collectie Gemeentearchief
 172866|860|1958||W|Het voetbalelftal van VVV in het seizoen 1958/1959. Met P. Sleven; H. Teeuwen; A. v. d. Hurk; J. Klaassens; H. Steegh; L. Schatorjé; G. Nass; J. Theuws; K. Spikofski; J. Cordang; H. Lamberts; P. Gubbels en W. Erkens. Reclamefoto (Esso) uit de serie met Nederlandse voetbalelftallen (foto A.N.P.).
-403333|4|1983|-|A|Het stadion De Koel van VVV.
-633371|5||-|A|Veteranen van VVV en de hockeyclub VHC.
-633451|5|1913||A|Het eerste elftal van VVV. Poststempel: 31 mei 1913. Staande van l.n.r.: Van Gasselt, Vullings, De Water, J. Dielen, Math. van Gasselt. Knielend: Ebus, Van Dijck, Buskes. Zittend: Faessen, Leenen, Paes.
-633469|5||-|A|Een voetbalwedstrijd van VVV tegen Heerenveen, vóór de Tweede Wereldoorlog.
+403333|4|1983|S:1982-1983|A|Het stadion De Koel van VVV.
+633371|5||C|A|Veteranen van VVV en de hockeyclub VHC.
+633451|5|1913|S:1912-1913|A|Het eerste elftal van VVV. Poststempel: 31 mei 1913. Staande van l.n.r.: Van Gasselt, Vullings, De Water, J. Dielen, Math. van Gasselt. Knielend: Ebus, Van Dijck, Buskes. Zittend: Faessen, Leenen, Paes.
+633469|5||C|A|Een voetbalwedstrijd van VVV tegen Heerenveen, vóór de Tweede Wereldoorlog.
 633542|5|1943||A|VVV in het seizoen 1943-1944, met Grothauzen, Kliphuis, Gijs Nass, Van Rooij, Heger, Kluitenberg, P. van Ooyen, Van Daalen, Joosten, Th. Kimmel, Heger, Heger, M. Driessen, Van Leersum, Brinkman, Schreurs en Carlier.
-633568|82||-|A|Het dameselftal van VVV.
-634277|5||-|A|VVV met onder meer H. Tax, H. Van Hoorn, Thei Joosten, Sjang Ebus, Van Gasselt, Van Groenendaal, Thei Haanen en Swinkels (Tegelen).
+633568|82||C|A|Het dameselftal van VVV.
+634277|5||C|A|VVV met onder meer H. Tax, H. Van Hoorn, Thei Joosten, Sjang Ebus, Van Gasselt, Van Groenendaal, Thei Haanen en Swinkels (Tegelen).
 634307|30|1977||A|FC VVV in seizoen 1977-1978. Boven v.l.n.r.: masseur Van Veggel, trainer Rob Baan, keeper Jochen Vieten, Jan Verbong, Leo Cordang, Gerrie van Rosmalen, Mikan Jovanovic, Huub Vercoulen, Rob Monnée, Hennie Ardesch, Martin v.d. Tillaard, Jacques Hermans, onb., masseur Jan van Dijk. Beneden: Marinus van Dinter, Joop de Klerk, Piet Pala, Stefan Kurcinac, keeper Eddie Sobczak, Gerrit Kramer, Willy Bothmer, Kurt Rettkowski, Albert van der Weide en Gerrie de Jonge.
-634631|26||-|A|Het jeugdelftal van VVV.
-634679|5|1928|-|A|VVV bij het afscheid van J. Tilmans.
-634710|5||-|A|Voetbalvereniging VVV.
-634725|11||-|A|Voetbalvereniging VVV.
+634631|26||C|A|Het jeugdelftal van VVV.
+634679|5|1928|S:1927-1928|A|VVV bij het afscheid van J. Tilmans.
+634710|5||C|A|Voetbalvereniging VVV.
+634725|11||C|A|Voetbalvereniging VVV.
 650951|20|1957-04-30||T|Wedstrijd tussen het Noord-Limburgs elftal en VVV op het terrein van Sportclub Irene aan de Watertoren (Tegelen), ter gelegenheid van het 50-jarig bestaan van Sportclub Irene.
 888873|16|1946-02-03||D|VVV – Brabantia (1-3) in De Kraal, wegens regen gestaakt. Het elftal van VVV.
 889238|13|1946-02-03|-|D|VVV-steunpilaar J. Heger.
-890041|5|1946|-|D|Spelmoment uit VVV – UVV in De Kraal.
-890087|5|1946|-|D|Elftal van VVV in De Kraal bij VVV – UVV.
+890041|5|1946|C|D|Spelmoment uit VVV – UVV in De Kraal.
+890087|5|1946|C|D|Elftal van VVV in De Kraal bij VVV – UVV.
 940408|5|1946-06-10|-|D|VVV-voorzitter Jo van Daalen begroet Jan Idink, die afscheid neemt als actief voetballer bij VVV, bij De Kraal. Op de achtergrond het klooster Bethanië en rechts café De Kraal.
 940674|42|1946-06-10|-|D|Het elftal van VVV betreedt het veld van De Kraal voor de wedstrijd VVV – Southall.
 940772|20|1946-06-10|-|D|De elftallen van Southall en VVV op het veld van De Kraal.
@@ -33,8 +33,8 @@
 1077593|9|1949-10-02||D|Uit het elftal van VVV bij VVV – Limburgia: Leon Deckers en Bart Carlier.
 1077620|8|1949-10-02||D|Uit het elftal van VVV bij VVV – Limburgia: Nol Verbruggen, Bèr Schreurs en Jan Sampers.
 1077639|7|1949-10-02||D|Uit het elftal van VVV bij VVV – Limburgia: Gijs Nass en Jan Klaassens.
-1097233|9|1949|-|D|Spelmoment uit VVV – Chevremont in De Kraal.
-1134547|7|1946|-|D|Elftalfoto van VVV vóór de wedstrijd tegen Willem II.
+1097233|9|1949|C|D|Spelmoment uit VVV – Chevremont in De Kraal.
+1134547|7|1946|C|D|Elftalfoto van VVV vóór de wedstrijd tegen Willem II.
 1156414|2|1948-03-08|1948-03-07|D|VVV – PSV in De Kraal, met in het doel Herman Teeuwen.
 1156539|2|1948-03-08|1948-03-07|D|VVV – PSV in De Kraal.
 1229599|14|1948-09-19|-|D|Het tweede elftal van VVV in De Kraal. Op de achtergrond het klooster Bethanië.
@@ -43,7 +43,7 @@
 1325182|6|1951-03-18||D|VVV – Sportclub Emma uit Treebeek in De Kraal (3-3). De kopbal van Gijs Nass bracht geen doelpunt op. Rechts van hem 'Goliath' Jan Klaassens met zijn kleine Treebeekse tegenspeler 'David' Pineman.
 1325959|84|1952-05-25|-|D|Het elftal van VVV in De Kraal. Op de achtergrond links het klooster Bethanië en rechts café De Kraal.
 1326053|7|1952-05-25|-|D|Het jeugdelftal van VVV in De Kraal.
-1412351|13|1951|-|D|VVV – PSV in De Kraal.
+1412351|13|1951|C|D|VVV – PSV in De Kraal.
 1423478|6|1951-10-14||D|VVV – Sparta in De Kraal. Op de achtergrond het klooster Bethanië aan de Beckersweg.
 1423563|19|1951-10-21|1951-10-21|D|Tijdens de wedstrijd VVV – NOAD (volgens het archief in De Kraal).
 1423591|5|1951-10-21|1951-10-21|D|Tijdens de wedstrijd VVV – NOAD (volgens het archief in De Kraal).
@@ -62,46 +62,46 @@
 1737970|8|1952-02-10||D|VVV – PSV Eindhoven. Het publiek geniet ondanks de sneeuwbuien.
 1738004|8|1952-02-10||D|VVV – PSV Eindhoven. Het publiek geniet ondanks de sneeuwbuien.
 1738021|8|1952-02-10||D|VVV – PSV Eindhoven.
-2045799|8|1953|-|D|De Gouden Feestweek (50 jaar) van VVV.
-2045822|26|1953|-|D|De Gouden Feestweek (50 jaar) van VVV.
-2045876|12|1953|-|D|De Gouden Feestweek (50 jaar) van VVV.
-2045897|8|1953|-|D|De Gouden Feestweek (50 jaar) van VVV.
-2045920|8|1953|-|D|De Gouden Feestweek (50 jaar) van VVV.
-2046121|8||-|D|Een elftal van VVV.
-2046138|8||-|D|Het elftal van VVV.
-2046155|32|1949|-|D|Het elftal van VVV.
-2046202|12||-|D|Een elftal van VVV.
-2046225|8||-|D|Een elftal van VVV.
-2046242|69||-|D|Een elftal van VVV.
-2046320|11||-|D|Een elftal van VVV.
-2046340|8||-|D|Een elftal van VVV.
-2046392|36||-|D|Een elftal van VVV.
-2046437|8||-|D|Een elftal van VVV.
-2046502|11||-|D|De kassa's van stadion De Kraal.
-2046531|173|1953|-|D|Gouden Feestweek: de bestuursleden van VVV betreden de St. Martinuskerk.
-2046742|42|1953|-|D|Gouden Feestweek: de bestuursleden van VVV verlaten de St. Martinuskerk.
-2046797|73|1953|-|D|Gouden Feestweek: kranslegging op de Venlose begraafplaats.
-2046890|39|1953|-|D|Gouden Feestweek: bloemen op het kerkhof.
-2046972|30|1953|-|D|Gouden Feestweek: foto voor het café van G.J. Klaassens.
-2047011|47|1953|-|D|Receptie tijdens de Gouden Feestweek van VVV.
-2047067|16|1953|-|D|Receptie tijdens de Gouden Feestweek van VVV.
-2047102|8|1953|-|D|Receptie tijdens de Gouden Feestweek van VVV.
-2047574|8|1953|-|D|Bijeenkomst in de Gouden Feestweek van VVV.
-2047599|11|1953|-|D|Bijeenkomst in de Gouden Feestweek van VVV.
-2047627|8|1953|-|D|Bijeenkomst in de Gouden Feestweek van VVV.
-2047656|42|1953|-|D|Toespraak tijdens de Gouden Feestweek in De Kraal. Op de achtergrond links het klooster Bethanië, rechts café De Kraal.
-2047707|15|1953|-|D|Viering van de Gouden Feestweek in De Kraal.
-2047740|8|1953|-|D|Gouden Feestweek: toespraak op het veld van De Kraal.
-2047757|8|1953|-|D|Gouden Feestweek: toespraak op het veld van De Kraal.
-2047824|83|1953|-|D|Gouden Feestweek: toespraak op het veld van De Kraal.
-2050412|10|1920|-|G|Elftalfoto van VVV bij het afscheid van Wielke Dielen, die zich in Zaandam ging vestigen. In het midden, met lauwerkrans, Wielke Dielen.
+2045799|8|1953|S:1952-1953|D|De Gouden Feestweek (50 jaar) van VVV.
+2045822|26|1953|S:1952-1953|D|De Gouden Feestweek (50 jaar) van VVV.
+2045876|12|1953|S:1952-1953|D|De Gouden Feestweek (50 jaar) van VVV.
+2045897|8|1953|S:1952-1953|D|De Gouden Feestweek (50 jaar) van VVV.
+2045920|8|1953|S:1952-1953|D|De Gouden Feestweek (50 jaar) van VVV.
+2046121|8||C|D|Een elftal van VVV.
+2046138|8||C|D|Het elftal van VVV.
+2046155|32|1949|C|D|Het elftal van VVV.
+2046202|12||C|D|Een elftal van VVV.
+2046225|8||C|D|Een elftal van VVV.
+2046242|69||C|D|Een elftal van VVV.
+2046320|11||C|D|Een elftal van VVV.
+2046340|8||C|D|Een elftal van VVV.
+2046392|36||C|D|Een elftal van VVV.
+2046437|8||C|D|Een elftal van VVV.
+2046502|11||C|D|De kassa's van stadion De Kraal.
+2046531|173|1953|S:1952-1953|D|Gouden Feestweek: de bestuursleden van VVV betreden de St. Martinuskerk.
+2046742|42|1953|S:1952-1953|D|Gouden Feestweek: de bestuursleden van VVV verlaten de St. Martinuskerk.
+2046797|73|1953|S:1952-1953|D|Gouden Feestweek: kranslegging op de Venlose begraafplaats.
+2046890|39|1953|S:1952-1953|D|Gouden Feestweek: bloemen op het kerkhof.
+2046972|30|1953|S:1952-1953|D|Gouden Feestweek: foto voor het café van G.J. Klaassens.
+2047011|47|1953|S:1952-1953|D|Receptie tijdens de Gouden Feestweek van VVV.
+2047067|16|1953|S:1952-1953|D|Receptie tijdens de Gouden Feestweek van VVV.
+2047102|8|1953|S:1952-1953|D|Receptie tijdens de Gouden Feestweek van VVV.
+2047574|8|1953|S:1952-1953|D|Bijeenkomst in de Gouden Feestweek van VVV.
+2047599|11|1953|S:1952-1953|D|Bijeenkomst in de Gouden Feestweek van VVV.
+2047627|8|1953|S:1952-1953|D|Bijeenkomst in de Gouden Feestweek van VVV.
+2047656|42|1953|S:1952-1953|D|Toespraak tijdens de Gouden Feestweek in De Kraal. Op de achtergrond links het klooster Bethanië, rechts café De Kraal.
+2047707|15|1953|S:1952-1953|D|Viering van de Gouden Feestweek in De Kraal.
+2047740|8|1953|S:1952-1953|D|Gouden Feestweek: toespraak op het veld van De Kraal.
+2047757|8|1953|S:1952-1953|D|Gouden Feestweek: toespraak op het veld van De Kraal.
+2047824|83|1953|S:1952-1953|D|Gouden Feestweek: toespraak op het veld van De Kraal.
+2050412|10|1920|S:1919-1920|G|Elftalfoto van VVV bij het afscheid van Wielke Dielen, die zich in Zaandam ging vestigen. In het midden, met lauwerkrans, Wielke Dielen.
 2598204|10|1952-10-04|1952-10-05|D|VVV – Juliana in De Kraal.
 2742026|309478|1954-01-16|-|D|Jan Klaassens bekijkt zijn plakboek.
 2789509|9|1954-08-08|-|D|VVV – Borussia in De Kraal.
 2813173|8|1955-01-09|-|D|Elftal van VVV vóór VVV – HVC.
-2824224|2||-|S|Het 25-jarig scheidsrechtersjubileum van Thei Joosten (oud-speler van VVV en VOS). Rechts: dhr. Meulenveld.
+2824224|2||C|S|Het 25-jarig scheidsrechtersjubileum van Thei Joosten (oud-speler van VVV en VOS). Rechts: dhr. Meulenveld.
 2863308|17|1956-01-22||D|VVV – Limburgia in De Kraal.
-2872853|5||-|S|Links café De Kraal en het voormalige voetbalterrein van VVV met dezelfde naam, gezien in de richting van de binnenstad.
+2872853|5||C|S|Links café De Kraal en het voormalige voetbalterrein van VVV met dezelfde naam, gezien in de richting van de binnenstad.
 2874571|2|1957-06-02||D|VVV – Sparta in De Kraal.
 2874586|2|1957-06-02||D|Het publiek bij VVV – Sparta in De Kraal.
 2877502|9|1956-03-11|-|D|Training van het Nederlands elftal in De Kraal. 5e van links: Jan Klaassens. Op de achtergrond café De Kraal.
@@ -188,11 +188,11 @@
 3394588|8|1970-11-22|-|D|De oostzijde van stadion De Kraal. Rechts café De Kraal.
 3394607|12|1970-11-22|-|D|Het doel aan de oostzijde van De Kraal.
 3394630|8|1970-11-22|-|D|Het doel aan de westzijde van De Kraal.
-3414686|21691880|1972|-|D|Het nieuwe stadion De Koel, aangelegd in 1971 door de Stichting Bouw Voetbalstadion Kleine Heide. Eerste wedstrijd zondag 19 maart 1972, FC VVV – SC Cambuur 1-1; officiële opening op 14 december 1974.
-3415003|12|1972|-|D|Het nieuwe stadion De Koel (1972).
-3415026|10|1972|-|D|Het nieuwe stadion De Koel (1972).
+3414686|21691880|1972|1972-03-19|D|Het nieuwe stadion De Koel, aangelegd in 1971 door de Stichting Bouw Voetbalstadion Kleine Heide. Eerste wedstrijd zondag 19 maart 1972, FC VVV – SC Cambuur 1-1; officiële opening op 14 december 1974.
+3415003|12|1972|S:1971-1972|D|Het nieuwe stadion De Koel (1972).
+3415026|10|1972|S:1971-1972|D|Het nieuwe stadion De Koel (1972).
 3430782|8|1970-07-23|-|D|Elftalfoto van VVV in De Kraal.
-3436516|8|1972-01-26|-|D|Keuring van stadion De Koel.
+3436516|8|1972-01-26|S:1971-1972|D|Keuring van stadion De Koel.
 3436638|8|1972-01-26|-|D|Keuring van stadion De Koel.
 3436681|8|1972-01-26|-|D|Keuring van stadion De Koel.
 3460929|8|1971-07-27|-|D|Harry Heinen (oud-speler van VVV) in het tenue van het Nederlands elftal.
@@ -216,8 +216,8 @@
 3678074|8|1974|-|D|Marinus van Dinter van VVV; links Huub Schuurs.
 3685977|18||-|D|Eddy Sobczak, keeper van VVV van 1974 tot 1981.
 3686028|8||-|D|Eddy Sobczak, keeper van VVV van 1974 tot 1981, voor stadion De Koel.
-3711052|10|1975|-|D|'Zwartkijkers' bij een wedstrijd van VVV in De Koel.
-3711128|8|1975|-|D|'Zwartkijkers' bij een wedstrijd van VVV in De Koel.
+3711052|10|1975|C|D|'Zwartkijkers' bij een wedstrijd van VVV in De Koel.
+3711128|8|1975|C|D|'Zwartkijkers' bij een wedstrijd van VVV in De Koel.
 3716877|16|1974-08|-|D|Mikan Jovanovic, spits van VVV.
 3717817|89362|1975|-|D|Huub Vercoulen, Albert van der Weide (midden) en Huub Schuurs (rechts) van VVV voor stadion De Koel.
 3717869|2|1975|-|D|Jan Verbong, voetballer bij VVV van 1964 tot 1977.
@@ -225,7 +225,7 @@
 3810785|2|1975-12|-|D|Mikan Jovanovic (VVV 1973-1980).
 3816130|2|1975-12|-|D|Jo van Daalen, voorzitter van VVV (1955-1959 en 1964-1966).
 3842565|39|1976-03|-|D|In stadion De Koel werd een elektronische klok geplaatst.
-3848636|9|1976|-|D|Het VVV-bestuur verzette zich tegen een tussentijdse wijziging van het competitieschema; bondsbestuurslid Dingeman Stoop en competitieleider Jan Huybregts kwamen naar Venlo voor overleg.
+3848636|9|1976|C|D|Het VVV-bestuur verzette zich tegen een tussentijdse wijziging van het competitieschema; bondsbestuurslid Dingeman Stoop en competitieleider Jan Huybregts kwamen naar Venlo voor overleg.
 3854981|323|1976-06|-|D|Slopende dagen aan het einde van de competitie: masseur Jan van Dijk behandelt middenvelder Piet Pala.
 3855662|8|1976-06|-|D|Rij bij de sigarenzaak van Jan Klaassens voor de voorverkoop van FC VVV – FC Barcelona.
 3956009|2|1976|-|D|Rob Monnée (FC VVV) in De Koel.
@@ -233,8 +233,8 @@
 3971361|8|1976-06|-|D|Jeu Sprengers wordt in 1976 penningmeester van VVV.
 3982614|9|1976-07|-|D|Teamfoto van FC VVV voor het nieuwe seizoen in de Eredivisie. Staand v.l.n.r.: Jan van Dijk (masseur), Ben Engelen (inspiciënt), Huub Vercoulen, Mikan Jovanovic, Jacques Hermans, Albert van der Weide, Eddy Sobczak, Jochen Vieten, Gerrie van Rosmalen, Kurt Rettkowski, Gerrit Kramer, Rob Baan (trainer) en Ton van Veggel (masseur). Gehurkt: Martin van de Tillaar, Jos Klingen, Stevan Kurcinac, Joop de Klerk, Piet Pala, Jan Verbong, Marinus van Dinter en Gerrie de Jonge. Rob Monnée ontbreekt.
 3992191|27|1975-07-01|-|D|'Koelie', de mascotte van FC VVV.
-4010185|10|1976|-|D|Verbouwing van stadion De Koel.
-4010239|8|1976|-|D|Verbouwing van stadion De Koel.
+4010185|10|1976|C|D|Verbouwing van stadion De Koel.
+4010239|8|1976|C|D|Verbouwing van stadion De Koel.
 4033525|19|1976|-|D|Eddy Sobczak van VVV opgenomen in het St. Josephziekenhuis.
 4047601|8|1976-08|-|D|Johan Cruijff en Huub Vercoulen bij de aftrap van de vriendschappelijke wedstrijd FC VVV – FC Barcelona in De Koel. Barcelona kwam voor tachtigduizend gulden; voorzitter dr. Jan Hovers tekende het contract.
 4047739|10|1976-08|-|D|Gerrie van Rosmalen en Johan Cruijff bij de aftrap van FC VVV – FC Barcelona in De Koel.
@@ -257,10 +257,10 @@
 4900049|12|1971-04-01|-|D|Tribunebouw in het nieuwe stadion van VVV.
 4908368|117|1980|-|D|Heinz Mostert (Grevenbroich, 1949) speelde vanaf 1980 drie seizoenen voor FC VVV.
 4908554|8|1980-07-01|-|D|Voorzitter Huub van Aken (links) van VVV en Heinz Mostert.
-5473260|8|1981|-|D|Wethouder Billekens stelt de lichtinstallatie van stadion De Koel in bedrijf.
+5473260|8|1981|C|D|Wethouder Billekens stelt de lichtinstallatie van stadion De Koel in bedrijf.
 5815120|29|1982-02|-|D|Wiel Teeuwen (links), oud-speler en later scout van VVV, met trainer Sef Vergoossen.
 8774331|107|1982-03|-|D|Gerry van Rosmalen, speler van VVV.
 9092170|46|1982-09|-|D|Na negen uur competitievoetbal boekte FC VVV de eerste zege van 1982-83: 3-1 tegen koploper Cambuur.
-9128519|56|1982|-|D|FC VVV – Heerenveen in De Koel. Links: John Taihutu.
-9128633|44|1982|-|D|FC VVV – Heerenveen in De Koel. In het midden John Taihutu van FC VVV.
+9128519|56|1982|1982-12-05|D|FC VVV – Heerenveen in De Koel. Links: John Taihutu.
+9128633|44|1982|1982-12-05|D|FC VVV – Heerenveen in De Koel. In het midden John Taihutu van FC VVV.
 25102685|-589|1989-03-17|-|D|Jeu Sprengers (1938-2008), van 1976 penningmeester en van 1981 tot 1990 voorzitter van FC VVV, later voorzitter van de KNVB.

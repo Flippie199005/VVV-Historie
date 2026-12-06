@@ -56,9 +56,12 @@ out = []; stats = collections.Counter()
 for gid, (media, dt, wh, col, besch) in sorted(rec.items(), key=lambda x: int(x[0])):
     dt = dt or None
     wed = None
+    zs = None; club = False
     if wh == '-': wed = None
+    elif wh == 'C': club = True
+    elif wh.startswith('S:'): zs = wh[2:]
     elif wh: wed = wh
-    elif dt and len(dt) == 10:
+    elif dt and len(dt) == 10 and not zs:
         kand = []
         for delta in (0, -1, 1):
             dd = (date.fromisoformat(dt) + timedelta(days=delta)).isoformat()
@@ -69,7 +72,7 @@ for gid, (media, dt, wh, col, besch) in sorted(rec.items(), key=lambda x: int(x[
     mt = None
     if wed:
         dd = wed[:10]; j = int(wed[11:]) - 1 if len(wed) > 10 else 0; mt = perdag[dd][j]
-    sz = mt.get('s') if mt and mt.get('s') else (seizoen(dt) if dt and len(dt) >= 7 else None)
+    sz = zs or (mt.get('s') if mt and mt.get('s') else (seizoen(mt['d']) if mt else (seizoen(dt) if dt and len(dt) >= 7 else None)))
     if not sz and dt and len(dt) == 4 and gid in ('172866', '634307', '633542', '1056798', '2046155', '890041', '890087', '1134547', '1097233', '1412351', '4171342', '4147817', '3711052', '3711128', '3956009', '4010185', '4010239', '4033525', '3848636', '3677912', '3678032', '3678074', '9128519', '9128633', '4908368', '4328262', '4328413', '4339561'):
         sz = {'172866': '1958-1959', '634307': '1977-1978', '633542': '1943-1944'}.get(gid)
     pers = []
@@ -96,6 +99,7 @@ for gid, (media, dt, wh, col, besch) in sorted(rec.items(), key=lambda x: int(x[
     kop = []
     if wed: kop.append({'type': 'wedstrijd', 'id': wed})
     if sz: kop.append({'type': 'seizoen', 'id': sz})
+    if club or not kop: kop.append({'type': 'club', 'id': 'VVV-Venlo'})
     for p in dict.fromkeys(pers): kop.append({'type': 'persoon', 'id': pid(p)})
     out.append({'gav_id': gid, 'media': media, 'soort': soort, 'datum': dt, 'bijschrift': besch,
                 'bron': f'Gemeentearchief Venlo, {col}', 'koppelingen': kop})

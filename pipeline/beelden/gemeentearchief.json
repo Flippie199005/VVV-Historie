@@ -62,7 +62,12 @@
    "datum": "1983",
    "bijschrift": "Het stadion De Koel van VVV.",
    "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1982-1983"
+    }
+   ]
   },
   {
    "gav_id": "633371",
@@ -71,7 +76,12 @@
    "datum": null,
    "bijschrift": "Veteranen van VVV en de hockeyclub VHC.",
    "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "633451",
@@ -80,7 +90,12 @@
    "datum": "1913",
    "bijschrift": "Het eerste elftal van VVV. Poststempel: 31 mei 1913. Staande van l.n.r.: Van Gasselt, Vullings, De Water, J. Dielen, Math. van Gasselt. Knielend: Ebus, Van Dijck, Buskes. Zittend: Faessen, Leenen, Paes.",
    "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1912-1913"
+    }
+   ]
   },
   {
    "gav_id": "633469",
@@ -89,7 +104,12 @@
    "datum": null,
    "bijschrift": "Een voetbalwedstrijd van VVV tegen Heerenveen, vóór de Tweede Wereldoorlog.",
    "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "633542",
@@ -116,7 +136,12 @@
    "datum": null,
    "bijschrift": "Het dameselftal van VVV.",
    "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "634277",
@@ -125,7 +150,12 @@
    "datum": null,
    "bijschrift": "VVV met onder meer H. Tax, H. Van Hoorn, Thei Joosten, Sjang Ebus, Van Gasselt, Van Groenendaal, Thei Haanen en Swinkels (Tegelen).",
    "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "634307",
@@ -232,7 +262,12 @@
    "datum": null,
    "bijschrift": "Het jeugdelftal van VVV.",
    "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "634679",
@@ -241,7 +276,12 @@
    "datum": "1928",
    "bijschrift": "VVV bij het afscheid van J. Tilmans.",
    "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1927-1928"
+    }
+   ]
   },
   {
    "gav_id": "634710",
@@ -250,7 +290,12 @@
    "datum": null,
    "bijschrift": "Voetbalvereniging VVV.",
    "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "634725",
@@ -259,7 +304,12 @@
    "datum": null,
    "bijschrift": "Voetbalvereniging VVV.",
    "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "650951",
@@ -318,7 +368,12 @@
    "datum": "1946",
    "bijschrift": "Spelmoment uit VVV – UVV in De Kraal.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "890087",
@@ -327,7 +382,12 @@
    "datum": "1946",
    "bijschrift": "Elftal van VVV in De Kraal bij VVV – UVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "940408",
@@ -600,7 +660,12 @@
    "datum": "1949",
    "bijschrift": "Spelmoment uit VVV – Chevremont in De Kraal.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "1134547",
@@ -609,7 +674,12 @@
    "datum": "1946",
    "bijschrift": "Elftalfoto van VVV vóór de wedstrijd tegen Willem II.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "1156414",
@@ -758,7 +828,12 @@
    "datum": "1951",
    "bijschrift": "VVV – PSV in De Kraal.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "1423478",
@@ -1095,7 +1170,12 @@
    "datum": "1953",
    "bijschrift": "De Gouden Feestweek (50 jaar) van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2045822",
@@ -1104,7 +1184,12 @@
    "datum": "1953",
    "bijschrift": "De Gouden Feestweek (50 jaar) van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2045876",
@@ -1113,7 +1198,12 @@
    "datum": "1953",
    "bijschrift": "De Gouden Feestweek (50 jaar) van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2045897",
@@ -1122,7 +1212,12 @@
    "datum": "1953",
    "bijschrift": "De Gouden Feestweek (50 jaar) van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2045920",
@@ -1131,7 +1226,12 @@
    "datum": "1953",
    "bijschrift": "De Gouden Feestweek (50 jaar) van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2046121",
@@ -1140,7 +1240,12 @@
    "datum": null,
    "bijschrift": "Een elftal van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "2046138",
@@ -1149,7 +1254,12 @@
    "datum": null,
    "bijschrift": "Het elftal van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "2046155",
@@ -1158,7 +1268,12 @@
    "datum": "1949",
    "bijschrift": "Het elftal van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "2046202",
@@ -1167,7 +1282,12 @@
    "datum": null,
    "bijschrift": "Een elftal van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "2046225",
@@ -1176,7 +1296,12 @@
    "datum": null,
    "bijschrift": "Een elftal van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "2046242",
@@ -1185,7 +1310,12 @@
    "datum": null,
    "bijschrift": "Een elftal van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "2046320",
@@ -1194,7 +1324,12 @@
    "datum": null,
    "bijschrift": "Een elftal van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "2046340",
@@ -1203,7 +1338,12 @@
    "datum": null,
    "bijschrift": "Een elftal van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "2046392",
@@ -1212,7 +1352,12 @@
    "datum": null,
    "bijschrift": "Een elftal van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "2046437",
@@ -1221,7 +1366,12 @@
    "datum": null,
    "bijschrift": "Een elftal van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "2046502",
@@ -1230,7 +1380,12 @@
    "datum": null,
    "bijschrift": "De kassa's van stadion De Kraal.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "2046531",
@@ -1239,7 +1394,12 @@
    "datum": "1953",
    "bijschrift": "Gouden Feestweek: de bestuursleden van VVV betreden de St. Martinuskerk.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2046742",
@@ -1248,7 +1408,12 @@
    "datum": "1953",
    "bijschrift": "Gouden Feestweek: de bestuursleden van VVV verlaten de St. Martinuskerk.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2046797",
@@ -1257,7 +1422,12 @@
    "datum": "1953",
    "bijschrift": "Gouden Feestweek: kranslegging op de Venlose begraafplaats.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2046890",
@@ -1266,7 +1436,12 @@
    "datum": "1953",
    "bijschrift": "Gouden Feestweek: bloemen op het kerkhof.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2046972",
@@ -1275,7 +1450,12 @@
    "datum": "1953",
    "bijschrift": "Gouden Feestweek: foto voor het café van G.J. Klaassens.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2047011",
@@ -1284,7 +1464,12 @@
    "datum": "1953",
    "bijschrift": "Receptie tijdens de Gouden Feestweek van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2047067",
@@ -1293,7 +1478,12 @@
    "datum": "1953",
    "bijschrift": "Receptie tijdens de Gouden Feestweek van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2047102",
@@ -1302,7 +1492,12 @@
    "datum": "1953",
    "bijschrift": "Receptie tijdens de Gouden Feestweek van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2047574",
@@ -1311,7 +1506,12 @@
    "datum": "1953",
    "bijschrift": "Bijeenkomst in de Gouden Feestweek van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2047599",
@@ -1320,7 +1520,12 @@
    "datum": "1953",
    "bijschrift": "Bijeenkomst in de Gouden Feestweek van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2047627",
@@ -1329,7 +1534,12 @@
    "datum": "1953",
    "bijschrift": "Bijeenkomst in de Gouden Feestweek van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2047656",
@@ -1338,7 +1548,12 @@
    "datum": "1953",
    "bijschrift": "Toespraak tijdens de Gouden Feestweek in De Kraal. Op de achtergrond links het klooster Bethanië, rechts café De Kraal.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2047707",
@@ -1347,7 +1562,12 @@
    "datum": "1953",
    "bijschrift": "Viering van de Gouden Feestweek in De Kraal.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2047740",
@@ -1356,7 +1576,12 @@
    "datum": "1953",
    "bijschrift": "Gouden Feestweek: toespraak op het veld van De Kraal.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2047757",
@@ -1365,7 +1590,12 @@
    "datum": "1953",
    "bijschrift": "Gouden Feestweek: toespraak op het veld van De Kraal.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2047824",
@@ -1374,7 +1604,12 @@
    "datum": "1953",
    "bijschrift": "Gouden Feestweek: toespraak op het veld van De Kraal.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
   },
   {
    "gav_id": "2050412",
@@ -1383,7 +1618,12 @@
    "datum": "1920",
    "bijschrift": "Elftalfoto van VVV bij het afscheid van Wielke Dielen, die zich in Zaandam ging vestigen. In het midden, met lauwerkrans, Wielke Dielen.",
    "bron": "Gemeentearchief Venlo, Grote Formaten Collectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1919-1920"
+    }
+   ]
   },
   {
    "gav_id": "2598204",
@@ -1456,7 +1696,12 @@
    "datum": null,
    "bijschrift": "Het 25-jarig scheidsrechtersjubileum van Thei Joosten (oud-speler van VVV en VOS). Rechts: dhr. Meulenveld.",
    "bron": "Gemeentearchief Venlo, Dia-collectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "2863308",
@@ -1483,7 +1728,12 @@
    "datum": null,
    "bijschrift": "Links café De Kraal en het voormalige voetbalterrein van VVV met dezelfde naam, gezien in de richting van de binnenstad.",
    "bron": "Gemeentearchief Venlo, Dia-collectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "2874571",
@@ -3084,7 +3334,16 @@
    "datum": "1972",
    "bijschrift": "Het nieuwe stadion De Koel, aangelegd in 1971 door de Stichting Bouw Voetbalstadion Kleine Heide. Eerste wedstrijd zondag 19 maart 1972, FC VVV – SC Cambuur 1-1; officiële opening op 14 december 1974.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1972-03-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "1971-1972"
+    }
+   ]
   },
   {
    "gav_id": "3415003",
@@ -3093,7 +3352,12 @@
    "datum": "1972",
    "bijschrift": "Het nieuwe stadion De Koel (1972).",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1971-1972"
+    }
+   ]
   },
   {
    "gav_id": "3415026",
@@ -3102,7 +3366,12 @@
    "datum": "1972",
    "bijschrift": "Het nieuwe stadion De Koel (1972).",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1971-1972"
+    }
+   ]
   },
   {
    "gav_id": "3430782",
@@ -3417,6 +3686,10 @@
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
     {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
+    {
      "type": "persoon",
      "id": "marinus-van-dinter"
     }
@@ -3430,6 +3703,10 @@
    "bijschrift": "Marinus van Dinter van VVV; rechts trainer Rob Baan.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
     {
      "type": "persoon",
      "id": "marinus-van-dinter"
@@ -3449,6 +3726,10 @@
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
     {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
+    {
      "type": "persoon",
      "id": "huub-schuurs"
     },
@@ -3467,6 +3748,10 @@
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
     {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
+    {
      "type": "persoon",
      "id": "eddy-sobczak"
     }
@@ -3481,6 +3766,10 @@
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
     {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
+    {
      "type": "persoon",
      "id": "eddy-sobczak"
     }
@@ -3493,7 +3782,12 @@
    "datum": "1975",
    "bijschrift": "'Zwartkijkers' bij een wedstrijd van VVV in De Koel.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "3711128",
@@ -3502,7 +3796,12 @@
    "datum": "1975",
    "bijschrift": "'Zwartkijkers' bij een wedstrijd van VVV in De Koel.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "3716877",
@@ -3531,6 +3830,10 @@
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
     {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
+    {
      "type": "persoon",
      "id": "huub-vercoulen"
     },
@@ -3552,6 +3855,10 @@
    "bijschrift": "Jan Verbong, voetballer bij VVV van 1964 tot 1977.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
     {
      "type": "persoon",
      "id": "jan-verbong"
@@ -3633,7 +3940,12 @@
    "datum": "1976",
    "bijschrift": "Het VVV-bestuur verzette zich tegen een tussentijdse wijziging van het competitieschema; bondsbestuurslid Dingeman Stoop en competitieleider Jan Huybregts kwamen naar Venlo voor overleg.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "3854981",
@@ -3683,6 +3995,10 @@
    "bijschrift": "Rob Monnée (FC VVV) in De Koel.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
     {
      "type": "persoon",
      "id": "rob-monnee"
@@ -3840,7 +4156,12 @@
    "datum": "1976",
    "bijschrift": "Verbouwing van stadion De Koel.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "4010239",
@@ -3849,7 +4170,12 @@
    "datum": "1976",
    "bijschrift": "Verbouwing van stadion De Koel.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "4033525",
@@ -3859,6 +4185,10 @@
    "bijschrift": "Eddy Sobczak van VVV opgenomen in het St. Josephziekenhuis.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
     {
      "type": "persoon",
      "id": "eddy-sobczak"
@@ -3958,6 +4288,10 @@
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
     {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
+    {
      "type": "persoon",
      "id": "jan-verbong"
     }
@@ -3972,6 +4306,10 @@
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
     {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
+    {
      "type": "persoon",
      "id": "lorenz-hilkes"
     }
@@ -3985,6 +4323,10 @@
    "bijschrift": "Oud-speler Mikan Jovanovic met gezin.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
     {
      "type": "persoon",
      "id": "mikan-jovanovic"
@@ -4032,6 +4374,10 @@
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
     {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
+    {
      "type": "persoon",
      "id": "jan-gerits"
     }
@@ -4046,6 +4392,10 @@
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
     {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
+    {
      "type": "persoon",
      "id": "jan-gerits"
     }
@@ -4059,6 +4409,10 @@
    "bijschrift": "Stanley Bish, van 1978 tot 1981 speler van FC VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
     {
      "type": "persoon",
      "id": "stanley-bish"
@@ -4188,6 +4542,10 @@
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
    "koppelingen": [
     {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
+    {
      "type": "persoon",
      "id": "heinz-mostert"
     }
@@ -4222,7 +4580,12 @@
    "datum": "1981",
    "bijschrift": "Wethouder Billekens stelt de lichtinstallatie van stadion De Koel in bedrijf.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "gav_id": "5815120",
@@ -4281,7 +4644,16 @@
    "datum": "1982",
    "bijschrift": "FC VVV – Heerenveen in De Koel. Links: John Taihutu.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1982-12-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1982-1983"
+    }
+   ]
   },
   {
    "gav_id": "9128633",
@@ -4290,7 +4662,16 @@
    "datum": "1982",
    "bijschrift": "FC VVV – Heerenveen in De Koel. In het midden John Taihutu van FC VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1982-12-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1982-1983"
+    }
+   ]
   },
   {
    "gav_id": "25102685",
