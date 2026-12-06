@@ -67,6 +67,15 @@ def main():
         if b.get('soort') not in SOORTEN: errors.append(f"{bid}: onbekende soort {b.get('soort')}")
         if b.get('soort') in ('video', 'audio'):
             if not b.get('url') and not b.get('bestand'): errors.append(f"{bid}: {b['soort']} zonder url of bestand")
+            fr = b.get('fragment')
+            if fr is not None:
+                v_, t_ = fr.get('van'), fr.get('tot')
+                if not isinstance(v_, (int, float)) or v_ < 0 or (t_ is not None and (not isinstance(t_, (int, float)) or t_ <= v_)):
+                    errors.append(f'{bid}: fragment {fr} ongeldig (van/tot in seconden, tot > van)')
+                elif t_ and b.get('formaat', {}).get('duur_s') and t_ > b['formaat']['duur_s'] + 1:
+                    errors.append(f"{bid}: fragment eindigt na de video ({b['formaat']['duur_s']} s)")
+        elif b.get('fragment'):
+            errors.append(f'{bid}: fragment alleen bij video of audio')
         else:
             for k in ('bestand', 'thumb'):
                 f = b.get(k)
@@ -109,6 +118,20 @@ def main():
     if errors:
         print('\n'.join('FOUT: ' + e for e in errors)); sys.exit(1)
 
+    def afspeel_url(x):
+        """Kant-en-klaar adres om (een fragment van) een video af te spelen.
+        YouTube -> embed-adres met start/end; eigen mp4 op R2 -> media fragment '#t=van,tot'."""
+        fr = x.get('fragment') or {}
+        v_, t_ = int(fr.get('van') or 0), fr.get('tot')
+        m = re.search(r'(?:youtu\.be/|youtube\.com/(?:watch\?(?:.*&)?v=|embed/|shorts/|live/))([A-Za-z0-9_-]{11})', x.get('url') or '')
+        if m:
+            q = [f'start={v_}'] if v_ else []
+            if t_: q.append(f'end={int(round(t_))}')
+            return f'https://www.youtube-nocookie.com/embed/{m.group(1)}' + ('?' + '&'.join(q) if q else '')
+        if fr and x.get('bestand', '').endswith('.mp4'):
+            return x['bestand'] + f'#t={v_}' + (f',{t_:g}' if t_ else '')
+        return None
+
     def url(b, k):
         v = b.get(k)
         if v and b.get('opslag') == 'r2': return f'{r2_url}/{v}'
@@ -120,6 +143,8 @@ def main():
             if x.get(k): x[k] = url(b, k)
         bu = b.get('gav_url') or b.get('na_url') or (b.get('url') if b.get('soort') in ('video', 'audio') else None)
         if bu: x['bron_url'] = bu   # één veld voor 'bekijk het origineel bij de bron'
+        afspeel = afspeel_url(x)
+        if afspeel: x['afspeel_url'] = afspeel
         pub.append(x)
     B = {b['id']: b for b in pub}
     out = {'fmt': 1, 'beelden': pub,

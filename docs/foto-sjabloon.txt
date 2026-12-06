@@ -23,6 +23,9 @@ Wedstrijd:
 Personen:
 # wie staan erop, gescheiden door komma's: Gijs Nass, Jan Klaassens
 
+Fragment:
+# alleen bij een video: welk deel op de site komt, bijv. 1:23-2:10 (het hele bestand blijft bewaard)
+
 Bijschrift:
 # korte beschrijving zoals op de site moet komen
 

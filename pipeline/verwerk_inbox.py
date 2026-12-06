@@ -14,6 +14,7 @@ Per beeld in inbox/:
   - een tekstbestand met dezelfde naam (foto.jpg + foto.txt) geeft de beschrijving: regels
     'Sleutel: waarde' (zie docs/foto-sjabloon.txt) worden velden, overige tekst wordt het bijschrift
   - map.txt in een map geldt voor alle beelden in die map; een eigen foto.txt gaat voor
+  - bij een video geeft 'Fragment: 1:23-2:10' het deel dat de site afspeelt (het hele bestand blijft bewaard)
   - een .zip (bijv. een OneDrive-download van een hele map) wordt eerst uitgepakt in inbox/,
     met behoud van de mappenstructuur; daarna verdwijnt de zip
 Daarna beschrijft Claude het beeld en legt de koppelingen.
@@ -94,7 +95,8 @@ def verklein(img, maxpx):
 VELDEN = {'soort': 'soort', 'datum': 'datum', 'seizoen': 'seizoen', 'wedstrijd': 'wedstrijd',
           'personen': 'personen', 'spelers': 'personen', 'wie': 'personen', 'club': 'club',
           'bron': 'bron', 'fotograaf': 'fotograaf', 'rechten': 'rechten', 'publiceren': 'publiceren',
-          'bijschrift': 'bijschrift', 'omschrijving': 'bijschrift', 'opmerking': 'opmerking', 'plaats': 'plaats'}
+          'bijschrift': 'bijschrift', 'omschrijving': 'bijschrift', 'opmerking': 'opmerking', 'plaats': 'plaats',
+          'fragment': 'fragment', 'van-tot': 'fragment'}
 RIJEN = ('staand', 'zittend', 'gehurkt', 'liggend', 'boven', 'midden', 'onder', 'achter', 'voor', 'v.l.n.r')
 SOORT_OK = {'portret', 'teamfoto', 'wedstrijdfoto', 'poster', 'logo', 'krantenknipsel', 'document',
             'programmaboekje', 'stadion', 'video', 'audio', 'overig'}
@@ -119,8 +121,26 @@ def lees_txt(tekst):
     return velden, '\n'.join(vrij).strip()
 
 
+def tijd(t):
+    """'1:23' / '1:02:03' / '83' -> seconden."""
+    d = [float(x) for x in t.strip().split(':')]
+    return sum(v * 60 ** i for i, v in enumerate(reversed(d)))
+
+
+def lees_fragment(t):
+    """'1:23-2:10' (of '1:23 tot 2:10', of alleen '1:23' = vanaf) -> {'van': 83, 'tot': 130}."""
+    m = re.match(r'^\s*([\d:.]+)\s*(?:-|–|tot)?\s*([\d:.]+)?\s*$', t or '')
+    if not m: return None
+    fr = {'van': round(tijd(m.group(1)), 1)}
+    if m.group(2): fr['tot'] = round(tijd(m.group(2)), 1)
+    return fr
+
+
 def toepassen(rec, velden, bijschrift):
     if velden: rec['aanlevering'] = velden
+    if rec.get('soort') == 'video' and velden.get('fragment'):
+        fr = lees_fragment(velden['fragment'])
+        if fr: rec['fragment'] = fr
     if bijschrift: rec['bijschrift'] = bijschrift
     s = velden.get('soort', '').lower()
     if s in SOORT_OK: rec['soort'] = s
