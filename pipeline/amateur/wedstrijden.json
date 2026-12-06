@@ -2,8 +2,45 @@
  "_uitleg": "Brondata amateurtijd (voor het betaald voetbal, tp=A). Zelfde veldnamen als matches in data.json (zie docs/DATAMODEL.md); ev-stand als [thuis, uit]. status: 'één bron' = nog niet naar de site (regel: twee onafhankelijke bronnen), 'bevestigd' = gaat mee in de export. Spelers alleen met naam opnemen als de bron ze noemt; initialen staan in 'genoemd'. Status 'datum ontbreekt' = uitslag bekend maar nog geen datum; gaat pas mee als d is ingevuld.",
  "wedstrijden": [
   {
+   "seizoen": "1905-1906",
+   "d": "1905-08-20",
+   "tp": "A",
+   "c": null,
+   "c_notitie": "Competitie of vriendschappelijk staat niet in de berichten.",
+   "h": 1,
+   "o": "Wilhelmina (Roermond)",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 1,
+   "note": "Gespeeld op zondag om 5 uur op het terrein van VVV bij De Kraal, tegen R.V.C. Wilhelmina uit Roermond. Volgens de Limburger Koerier hielden beide ploegen zich taai.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1905-08-19",
+     "rubriek": "Aankondiging voetbalmatch V.V.V. – R.V.C. Wilhelmina"
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1905-08-20",
+     "rubriek": "Aankondiging: morgen Zondag te 5 ure bij De Kraal"
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1905-08-23",
+     "rubriek": "Uitslag: V.V.V. won met 3–1"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1905-08-25",
+     "rubriek": "Uitslag voetbalwedstrijd V.V.V. – R.V.C. Wilhelmina 3–1"
+    }
+   ],
+   "datum_notitie": "De Venloosche Courant met datum 20-08-1905 kondigt de wedstrijd aan voor 'morgen Zondag'; 20-08-1905 was een zondag (de krant verscheen de avond ervoor).",
+   "status": "bevestigd"
+  },
+  {
    "d": "1905-12-24",
-   "datum_notitie": "Afgeleid: het verslag (vrijdag 29-12-1905) spreekt van 'Zondag'; de zondag ervoor is 24-12-1905. Te bevestigen.",
+   "datum_notitie": "Afgeleid: de Venloosche Courant van zaterdag 30-12-1905 spreekt van 'Zondagnamiddag jl.', dus zondag 24-12-1905. Gespeeld op een terrein aan Mijnheerkens.",
    "tp": "A",
    "c": null,
    "c_notitie": "Competitie of vriendschappelijk staat niet in het verslag.",
@@ -83,9 +120,136 @@
       "Limburgse_Koerier_29-12-1905_Deel_2.jpg"
      ],
      "aangeleverd_door": "Dave"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1905-12-28",
+     "rubriek": "Roermond – Wilhelmina tegen V.V.V. Venlo"
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1905-12-30",
+     "rubriek": "Wilhelmina speelde tegen V.V.V. te Venlo"
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1905-1906",
+   "d": "1906-04-22",
+   "tp": "A",
+   "c": null,
+   "c_notitie": "Vriendschappelijke ontmoeting met een Duitse club.",
+   "h": 1,
+   "o": "Hochfelder SpV (Duisburg)",
+   "plaats": "Venlo",
+   "gf": 4,
+   "ga": 5,
+   "ht": "0-4",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      3
+     ],
+     "m": "35",
+     "notitie": "\"tien minuten voor rust\""
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      4
+     ],
+     "m": "45",
+     "notitie": "\"vlak voor rust\""
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      5
+     ],
+     "notitie": "de VVV-keeper liet de bal uit zijn handen in het doel glippen"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      5
+     ],
+     "notitie": "via de middenvoor (OCR onduidelijk)"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      5
+     ],
+     "p": "v. Gasselt",
+     "notitie": "na een solo vanaf het midden van het veld"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      5
+     ],
+     "p": "v. Gasselt"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      5
+     ],
+     "p": "Goudt",
+     "notitie": "in de slotminuten"
+    }
+   ],
+   "spelers": [
+    "v. Gasselt",
+    "Faassen",
+    "Goudt"
+   ],
+   "genoemd": {
+    "VVV": [
+     "v. Gasselt (achterhoede, uitblinker, scoorde twee keer)",
+     "Faassen (achterhoede)",
+     "Goudt",
+     "middenvoor en linksbinnen (namen niet genoemd)"
+    ]
+   },
+   "note": "Aangekondigd als wedstrijd tegen de 'Hochfelder Verein'; het verslag noemt de tegenstander H. Sp. V. Duisburg. Gespeeld zondagmiddag om half vier op het terrein bij De Kraal. VVV speelde met enkele invallers en kwam na een 0-4-ruststand en 0-5 terug tot 4-5. De krant vond een gelijkspel verdiend.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1906-04-21",
+     "rubriek": "Aankondiging voetbalmatch Hochfelder Verein – V.V.V."
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1906-04-25",
+     "rubriek": "Voetbalmatch Venlo – H. Sp. V. Duisburg tegen V.V.V."
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
   },
   {
    "seizoen": "1912-1913",
