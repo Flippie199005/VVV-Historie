@@ -6361,6 +6361,10 @@
     {
      "type": "seizoen",
      "id": "1950-1951"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
     }
    ],
    "sha256": "ad35b63fd4a0a5f4c22a8a4e9ea04dfb17f0d87300ee72000cd3a2251c0f614d",
@@ -6457,6 +6461,26 @@
     {
      "type": "seizoen",
      "id": "1952-1953"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    },
+    {
+     "type": "persoon",
+     "id": "pierre-van-rhee"
+    },
+    {
+     "type": "persoon",
+     "id": "jeu-sijbers"
+    },
+    {
+     "type": "persoon",
+     "id": "sef-tilmans"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-gubbels"
     }
    ],
    "sha256": "76af1c205fa579cc2b559569061b0be1f10bdf86b7428ce8984232fba10dc634",
@@ -6934,6 +6958,10 @@
     {
      "type": "seizoen",
      "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "coy-koopal"
     }
    ],
    "sha256": "39e5bd0dda04419001a0ec3d2a3232e4311a4f9f681847c6fb29c704930d3383",
@@ -7393,6 +7421,10 @@
     {
      "type": "seizoen",
      "id": "1956-1957"
+    },
+    {
+     "type": "persoon",
+     "id": "faas-wilkes"
     }
    ],
    "sha256": "577df801d1bbb8a0b99f9a2db22c66793928cdef313ab1ca1bcd4f13746b03d6",
@@ -8496,6 +8528,10 @@
     {
      "type": "seizoen",
      "id": "1959-1960"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
     }
    ],
    "sha256": "4a303ddf3bda7cf05e8012c6b6f1990ab88e99d584d41baf006e7c6ac9217e24",
@@ -8586,6 +8622,10 @@
     {
      "type": "seizoen",
      "id": "1959-1960"
+    },
+    {
+     "type": "persoon",
+     "id": "harrie-heijnen"
     }
    ],
    "sha256": "95c69d2b88708c77e64a0d1ae213ca818258907912d7d6f81cd4de8d65e0cf31",
@@ -8645,6 +8685,10 @@
     {
      "type": "seizoen",
      "id": "1960-1961"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
     }
    ],
    "sha256": "44c6aa80743347a6c97e709a41a0664606b217c87145f78fea379d8e2036d5fe",
@@ -9226,6 +9270,10 @@
     {
      "type": "persoon",
      "id": "wiel-teeuwen"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-schroemges"
     }
    ],
    "sha256": "3cb8fa2d181b9aae03df4f32e1f6d9d24e50606e5050d8d7397e9a5cf97ff478",
@@ -9351,6 +9399,18 @@
     {
      "type": "seizoen",
      "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-schatorje"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-schroemges"
+    },
+    {
+     "type": "persoon",
+     "id": "wiel-teeuwen"
     }
    ],
    "sha256": "ba419e0259b3d6c065e4862e550cd86bdf0671d5da0a699007ac8c4078b6ba8e",
@@ -9386,6 +9446,10 @@
     {
      "type": "persoon",
      "id": "wiel-teeuwen"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-schroemges"
     }
    ],
    "sha256": "175c5e77b6625152fb5f90e69721b68d0464ed7f291bb12a83b5aa215598f2ef",
@@ -9417,6 +9481,10 @@
     {
      "type": "seizoen",
      "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-schroemges"
     }
    ],
    "sha256": "af353f251eef719b78a33b7d2fc466c4573d330da8d7e09416b5617a34f07dd4",
@@ -9448,6 +9516,10 @@
     {
      "type": "seizoen",
      "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-schroemges"
     }
    ],
    "sha256": "de04f53139d9690b3549d1f88777b03299874f98d3a2ab6e604b3f0389ba67c5",
@@ -10825,6 +10897,10 @@
     {
      "type": "seizoen",
      "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "eddy-sobczak"
     }
    ],
    "sha256": "5982f0659926dd8e9e6527d85ee11c767d0a228085695e2a6efc6c91118a9c8e",
@@ -11049,6 +11125,10 @@
     {
      "type": "seizoen",
      "id": "1976-1977"
+    },
+    {
+     "type": "persoon",
+     "id": "dick-advocaat"
     }
    ],
    "sha256": "eb7cce0fe791f8dea46f92c50610dae948122f6bb48c793b210b3ef1b6bf34a4",
@@ -11242,6 +11322,10 @@
     {
      "type": "seizoen",
      "id": "1978-1979"
+    },
+    {
+     "type": "persoon",
+     "id": "eddy-sobczak"
     }
    ],
    "sha256": "2f4986734ad8f3e305692f10d525efbac2c4c3ba498955baa5b6d7b7104d2196",
