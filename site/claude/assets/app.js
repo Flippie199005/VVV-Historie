@@ -63,25 +63,34 @@ function beeldenVan(type,id){const ids=(BB.index[type]||{})[id]||[];const h=((BB
   return list.map(b=>{const k=(b.koppelingen||[]).find(k=>k.type===type&&k.id===id)||{};return {...b,cap:k.bijschrift||b.bijschrift||'',kthumb:k.thumb,pos:k.positie}})}
 /* compat voor logic.js (palmares): oud media-formaat {src,thumb,caption} */
 const MK={persons:'persoon',matches:'wedstrijd',seasons:'seizoen'};
-const mediaFor=(kind,key)=>beeldenVan(MK[kind],key).filter(b=>b.soort!=='video').map(b=>({src:bsrc(b.bestand),thumb:bsrc(b.kthumb||b.thumb||b.bestand),caption:b.cap+(b.bron?' · Bron: '+b.bron:''),date:b.datum}));
+const mediaFor=(kind,key)=>beeldenVan(MK[kind],key).filter(b=>!isMedia(b)).map(b=>({src:bsrc(b.bestand),thumb:bsrc(b.kthumb||b.thumb||b.bestand),caption:b.cap+(b.bron?' · Bron: '+b.bron:''),date:b.datum}));
 const bron=b=>`<span class="bron">Bron: ${esc(b.bron||'onbekend')}${b.fotograaf?' · foto: '+esc(b.fotograaf):''}</span>`;
 const datumTxt=d=>!d?'':d.length===10?fds(d):d.length===7?MON[+d.slice(5)-1]+' '+d.slice(0,4):d;
-/* video's: eigen bestanden (R2: mp4/webm/m4v/mov, ook via url) spelen af in de site; YouTube/Vimeo via hun speler
-   (privacyvriendelijke variant); overige links (bijv. Beeld en Geluid, alleen linken toegestaan) openen extern */
-const VEXT=/\.(mp4|webm|m4v|mov|ogv)(\?|#|$)/i;
-function videoInfo(b){const src=[b.bestand,b.url].find(u=>u&&VEXT.test(u));if(src)return {t:'file',src:bsrc(src)};
-  const u=b.url||'';let m=u.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{11})/);if(m)return {t:'yt',id:m[1],url:u};
-  m=u.match(/vimeo\.com\/(?:video\/)?(\d+)/);if(m)return {t:'vimeo',id:m[1],url:u};
-  const host=(u.match(/^https?:\/\/([^/]+)/)||[])[1]||'';return {t:'link',url:u,host:/beeldengeluid/.test(host)?'Beeld en Geluid':host.replace(/^www\./,'')}}
+/* audio en video (soort 'audio'/'video'): met een eigen bestand (R2) spelen ze op de site (HTML5-speler);
+   YouTube/Vimeo via hun privacyvriendelijke speler; met alleen een url (bijv. De Schatkamer van Beeld en Geluid,
+   'alleen linken') is de tegel een knop die het fragment in een nieuw tabblad opent */
+const VEXT=/\.(mp4|webm|m4v|mov|ogv)(\?|#|$)/i,AEXT=/\.(mp3|m4a|aac|oga|ogg|wav|flac|opus)(\?|#|$)/i;
+const isMedia=b=>b&&(b.soort==='video'||b.soort==='audio');
+const bronNaam=u=>{const h=((u||'').match(/^https?:\/\/([^/]+)/)||[])[1]||'';return /schatkamer\.beeldengeluid/.test(h)?'De Schatkamer':/beeldengeluid/.test(h)?'Beeld en Geluid':/youtu/.test(h)?'YouTube':/vimeo/.test(h)?'Vimeo':h.replace(/^www\./,'')};
+function videoInfo(b){const au=b.soort==='audio';const src=[b.bestand,b.url].find(u=>u&&(au?AEXT:VEXT).test(u))||(au&&b.bestand?b.bestand:null);
+  if(src)return {t:au?'afile':'file',src:bsrc(src)};
+  const u=b.url||'';let m=!au&&u.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{11})/);if(m)return {t:'yt',id:m[1],url:u};
+  m=!au&&u.match(/vimeo\.com\/(?:video\/)?(\d+)/);if(m)return {t:'vimeo',id:m[1],url:u};
+  return {t:'link',url:u,host:bronNaam(u)}}
 const vduur=b=>{const d=(b.formaat&&b.formaat.duur_s)||b.duur_s;if(!d)return b.duur?esc(b.duur):'';const t=Math.round(d);return `${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`};
-function videoTile(b,cls){const v=videoInfo(b);const th=b.thumb||b.poster;
-  return `<figure class="${cls} vfig"><button type="button" class="imgbtn vtile" data-beeld="${esc(b.id)}" aria-label="Video bekijken: ${esc(b.cap||b.bijschrift||'video')}">${th?`<img loading="lazy" src="${esc(bsrc(th))}" alt="">`:''}<span class="vplay" aria-hidden="true">▶</span><span class="vsrc">${v.t==='link'?'video · '+esc(v.host):v.t==='yt'?'video · YouTube':v.t==='vimeo'?'video · Vimeo':'video'}${vduur(b)?' · '+vduur(b):''}</span></button><figcaption>${b.cap?esc(b.cap)+' ':''}${b.datum?`<span class="muted">${datumTxt(b.datum)}</span> `:''}${bron(b)}</figcaption></figure>`}
+const linkTekst=(b,v)=>`${b.soort==='audio'?'Beluister':'Bekijk'} in ${v.host||'de bron'}`;
+function videoTile(b,cls){const v=videoInfo(b);const th=b.thumb||b.poster;const au=b.soort==='audio';const ico=au?'♪':'▶';
+  const cap=`<figcaption>${b.cap?esc(b.cap)+' ':''}${b.datum?`<span class="muted">${datumTxt(b.datum)}</span> `:''}${bron(b)}</figcaption>`;
+  const lab=`${au?'audio':'video'}${vduur(b)?' · '+vduur(b):''}`;
+  if(v.t==='link')return `<figure class="${cls} vfig${au?' afig':''}"><a class="vtile" href="${esc(v.url)}" rel="noopener" target="_blank" aria-label="${esc(linkTekst(b,v))} (opent in een nieuw tabblad): ${esc(b.cap||b.bijschrift||'')}">${th?`<img loading="lazy" src="${esc(bsrc(th))}" alt="">`:''}<span class="vplay" aria-hidden="true">${ico}</span><span class="vsrc">${lab}</span><span class="vgo">${esc(linkTekst(b,v))} ↗</span></a>${cap}</figure>`;
+  return `<figure class="${cls} vfig${au?' afig':''}"><button type="button" class="imgbtn vtile" data-beeld="${esc(b.id)}" aria-label="${au?'Beluister':'Bekijk'}: ${esc(b.cap||b.bijschrift||lab)}">${th?`<img loading="lazy" src="${esc(bsrc(th))}" alt="">`:''}<span class="vplay" aria-hidden="true">${ico}</span><span class="vsrc">${lab}${v.t==='yt'?' · YouTube':v.t==='vimeo'?' · Vimeo':''}</span></button>${cap}</figure>`}
 function videoPlayer(b){const v=videoInfo(b);
+  if(v.t==='afile')return `<div class="aplayer">${b.thumb?`<img src="${esc(bsrc(b.thumb))}" alt="">`:'<span class="vplay big" aria-hidden="true">♪</span>'}<audio controls preload="metadata" src="${esc(v.src)}">Je browser kan dit geluidsfragment niet afspelen. <a href="${esc(v.src)}">Download het fragment</a>.</audio></div>`;
   if(v.t==='file')return `<video class="vplayer" controls preload="metadata" playsinline${b.thumb||b.poster?` poster="${esc(bsrc(b.thumb||b.poster))}"`:''}><source src="${esc(v.src)}"${/\.webm/i.test(v.src)?' type="video/webm"':/\.(mp4|m4v)/i.test(v.src)?' type="video/mp4"':''}>Je browser kan deze video niet afspelen. <a href="${esc(v.src)}">Download de video</a>.</video>`;
   if(v.t==='yt')return `<div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/${v.id}" title="${esc(b.bijschrift||'Video')}" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>`;
   if(v.t==='vimeo')return `<div class="vframe"><iframe src="https://player.vimeo.com/video/${v.id}?dnt=1" title="${esc(b.bijschrift||'Video')}" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`;
-  return `<div class="vext"><span class="vplay big" aria-hidden="true">▶</span><p>Deze beelden zijn te bekijken bij <b>${esc(v.host||'de bron')}</b>.${b.toestemming?` <span class="small">${esc(b.toestemming)}</span>`:''}</p><p><a class="btn" href="${esc(v.url)}" rel="noopener" target="_blank">Bekijk bij ${esc(v.host||'de bron')} ↗</a></p></div>`}
-function fig(b,cls=''){if(b.soort==='video')return videoTile(b,cls);
+  return `<div class="vext"><span class="vplay big" aria-hidden="true">${b.soort==='audio'?'♪':'▶'}</span><p>${b.soort==='audio'?'Dit fragment is te beluisteren':'Deze beelden zijn te bekijken'} bij <b>${esc(v.host||'de bron')}</b>.${b.toestemming?` <span class="small">${esc(b.toestemming)}</span>`:''}</p><p><a class="btn" href="${esc(v.url)}" rel="noopener" target="_blank">${esc(linkTekst(b,v))} ↗</a></p></div>`}
+function fig(b,cls=''){if(isMedia(b))return videoTile(b,cls);
   return `<figure class="${cls}"><button type="button" class="imgbtn" data-beeld="${esc(b.id)}" aria-label="Vergroot: ${esc(b.cap||b.soort)}"><img loading="lazy" src="${esc(bsrc(b.kthumb||b.thumb||b.bestand))}" alt="${esc(b.cap||b.soort)}"></button><figcaption>${b.cap?esc(b.cap)+' ':''}${b.datum?`<span class="muted">${datumTxt(b.datum)}</span> `:''}${bron(b)}</figcaption></figure>`}
 function gallery(list,title='Foto’s'){if(!list.length)return '';return `<section class="sec"><h2>${title}</h2><div class="gal">${list.map(b=>fig(b)).join('')}</div></section>`}
 
@@ -207,7 +216,7 @@ function puntenSys(rows){let a=0,b=0;for(const r of rows||[]){const p=parseInt(r
 const puntenNoot=rows=>puntenSys(rows)===2?'<p class="small ptnoot"><b>Tweepuntensysteem:</b> 2 punten voor een overwinning, 1 voor een gelijkspel.</p>':'';
 function standTable(sn){const t=(D.tables||{})[sn];if(!t)return '';const cur=sn===CURS()&&tpos(sn)&&tpos(sn).cur;const rnd=Math.max(...t.rows.map(r=>+r[2]||0));
   return `<section class="sec"><h2>${cur?`Tussenstand na speelronde ${rnd}`:'Eindstand'} ${esc(D.levels[sn]||t.competitie||'')}</h2><div class="scroll"><table class="stand"><thead><tr><th scope="col" class="n">#</th><th scope="col">Club</th><th scope="col" class="n">Gs</th><th scope="col" class="n">W</th><th scope="col" class="n">G</th><th scope="col" class="n">V</th><th scope="col" class="n hide-s">Doelsaldo</th><th scope="col" class="n">Ptn</th></tr></thead><tbody>${t.rows.map(r=>`<tr${r[9]?' class="me"':''}><td class="n">${esc(r[0]||'–')}</td><td><span class="clubcell">${badge(r[1])}${r[9]?`<b>${esc(r[1])}</b>`:OBY[r[1]]?clink(r[1]):esc(r[1])}</span></td><td class="n">${r[2]}</td><td class="n">${r[3]}</td><td class="n">${r[4]}</td><td class="n">${r[5]}</td><td class="n hide-s">${r[6]}-${r[7]}</td><td class="n"><b>${esc(r[8])}</b></td></tr>`).join('')}</tbody></table></div>${puntenNoot(t.rows)}${t.amateur?'<p class="small muted">Amateurcompetitie: telt niet mee in de statistieken van het betaald voetbal.</p>':''}${t.src?`<p class="small muted">Stand: ${esc(t.src)}</p>`:''}</section>`}
-function teamFoto(sn){const tf=beeldenVan('seizoen',sn);const main=tf.find(b=>b.soort==='teamfoto')||tf.find(b=>b.soort!=='video');if(!main)return '';
+function teamFoto(sn){const tf=beeldenVan('seizoen',sn);const main=tf.find(b=>b.soort==='teamfoto')||tf.find(b=>!isMedia(b));if(!main)return '';
   return `<section class="sec">${fig(main,'teamfoto')}</section>`}
 /* ---------- seizoen in delen (seizoen_delen: alleen 1954-1955, NBVB = Sportclub Venlo '54, KNVB = VVV) ---------- */
 /* persoon zoeken op naam (voor selectieregels zonder i/id): eerst de slug, dan exacte naam; alleen bij één treffer */
@@ -240,7 +249,7 @@ function pSeizoenDeel(sn,dk,tab){
 }
 function standBlock(t,title){return `<section class="sec"><h2>${title}</h2><div class="scroll"><table class="stand"><thead><tr><th scope="col" class="n">#</th><th scope="col">Club</th><th scope="col" class="n">Gs</th><th scope="col" class="n">W</th><th scope="col" class="n">G</th><th scope="col" class="n">V</th><th scope="col" class="n hide-s">Doelsaldo</th><th scope="col" class="n">Ptn</th></tr></thead><tbody>${t.rows.map(r=>`<tr${r[9]?' class="me"':''}><td class="n">${esc(r[0]||'–')}</td><td><span class="clubcell">${badge(r[1])}${r[9]?`<b>${esc(r[1])}</b>`:OBY[r[1]]?clink(r[1]):esc(r[1])}</span></td><td class="n">${r[2]}</td><td class="n">${r[3]}</td><td class="n">${r[4]}</td><td class="n">${r[5]}</td><td class="n hide-s">${r[6]}-${r[7]}</td><td class="n"><b>${esc(r[8])}</b></td></tr>`).join('')}</tbody></table></div>${puntenNoot(t.rows)}${t.src?`<p class="small muted">Stand: ${esc(t.src)}</p>`:''}${t.notitie?`<p class="small muted">${esc(t.notitie)}</p>`:''}</section>`}
 function deelSelectie(x){const rows=x.selectie||[];
-  const card=r=>{const p=r.i!=null?P[r.i]:null;const id=(p&&p.id)||r.id||persoonOpNaam(r.naam);const f=id?beeldenVan('persoon',id).find(b=>b.soort!=='video'):null;const n=(p&&p.n)||r.naam;const tag=id?'a':'div';
+  const card=r=>{const p=r.i!=null?P[r.i]:null;const id=(p&&p.id)||r.id||persoonOpNaam(r.naam);const f=id?beeldenVan('persoon',id).find(b=>!isMedia(b)):null;const n=(p&&p.n)||r.naam;const tag=id?'a':'div';
     return `<${tag} class="sq"${id?` href="${U.person(id)}"`:''}><span class="sq-img">${f?`<img loading="lazy" src="${esc(bsrc(f.thumb||f.bestand))}" alt="">`:`<span class="sq-ph" aria-hidden="true">${esc(n.split(' ').filter(w=>!TV.has(w.toLowerCase())).map(w=>w[0]).join('').slice(0,3))}</span>`}</span><b>${esc(n)}${p&&p.dd!=null?' †':''}</b><small>${r.officieel?`${r.officieel} officiële duel${r.officieel>1?'s':''}`:'geen officieel duel'}${r.goals?` · ${r.goals} goal${r.goals>1?'s':''}`:''}${r.oefen?` · ${r.oefen} oefenduel${r.oefen>1?'s':''}`:''}${r.notitie?`<br><em>${esc(r.notitie)}</em>`:''}</small></${tag}>`};
   const lines=[['K','Keepers'],['V','Verdedigers'],['M','Middenvelders'],['A','Aanvallers'],['','Positie onbekend']].map(([k,l])=>{const r=rows.filter(y=>(y.pos||'')===k);return r.length?`<h3 class="sqh">${l} <small class="muted">(${r.length})</small></h3><div class="sqgrid">${r.map(card).join('')}</div>`:''}).join('');
   return `<section class="sec"><h2>Selectie ${esc(x.ploeg)} (${esc(x.bond)})</h2><p class="small muted">Alle spelers die in dit deel van het seizoen voor ${esc(x.ploeg)} speelden. ${rows.length} spelers.${x.selectie_bron?' '+esc(x.selectie_bron):''}</p>${lines}</section>`}
@@ -274,7 +283,7 @@ function spTable(){const key={n:r=>r.p.n,a:r=>r.a,st:r=>r.st,min:r=>r.min,g:r=>r
   const th=(k,l,c='n')=>`<th scope="col" class="${c}" aria-sort="${SPS.k===k?(SPS.d<0?'descending':'ascending'):'none'}"><button type="button" class="sortbtn" data-ssort="${k}">${l}${SPS.k===k?(SPS.d<0?' ↓':' ↑'):''}</button></th>`;
   return `<div class="scroll"><table><thead><tr>${th('n','Speler','')}${th('a','Duels')}${th('st','Basis','n hide-s')}${th('min','Minuten','n hide-s')}${th('g','Goals')}${th('y','Geel')}${th('r','Rood')}</tr></thead><tbody>${rows.map(r=>`<tr><td>${plink(r.p)}</td><td class="n">${r.a}</td><td class="n hide-s">${r.st}</td><td class="n hide-s">${r.minK?nf(r.min)+(r.minK<r.a?'*':''):''}</td><td class="n">${r.g||''}</td><td class="n">${r.y||''}</td><td class="n">${r.r||''}</td></tr>`).join('')}</tbody></table></div>`}
 function selectieBody(sn){const sq=squadFor(sn);const isCur=sn===(D.squads&&D.squads.cur);
-  const card=x=>{const p=P[x.i];if(!p)return '';const f=beeldenVan('persoon',p.id).find(b=>b.soort!=='video');
+  const card=x=>{const p=P[x.i];if(!p)return '';const f=beeldenVan('persoon',p.id).find(b=>!isMedia(b));
     return `<a class="sq${x.gone?' gone':''}" href="${U.person(p.id)}"><span class="sq-img">${f?`<img loading="lazy" src="${esc(bsrc(f.thumb||f.bestand))}" alt="">`:`<span class="sq-ph" aria-hidden="true">${esc(p.n.split(' ').filter(w=>!TV.has(w.toLowerCase())).map(w=>w[0]).join('').slice(0,3))}</span>`}${x.nr?`<span class="sq-nr"><span class="sr">rugnummer </span>${esc(x.nr)}</span>`:''}</span><b>${esc(p.n)}${p.dd!=null?' †':''}</b><small>${x.a?`${x.a} duel${x.a>1?'s':''}${x.g?` · ${x.g} goal${x.g>1?'s':''}`:''}`:(isCur?'nog geen officieel duel':'geen officieel duel dit seizoen')}${x.gone&&isCur?' · vertrokken':''}</small></a>`};
   const lines=[['K','Keepers'],['V','Verdedigers'],['M','Middenvelders'],['A','Aanvallers'],['','Positie onbekend']].map(([k,l])=>{const r=sq.rows.filter(x=>!x.gone&&((sq.official?x.pos:P[x.i]&&P[x.i].pos)||'')===k);return r.length?`<h3 class="sqh">${l} <small class="muted">(${r.length})</small></h3><div class="sqgrid">${r.map(card).join('')}</div>`:''}).join('');
   const gone=sq.rows.filter(x=>x.gone);
@@ -363,7 +372,7 @@ function pWedstrijd(wid){
     ${m.note?`<div class="panel note"><h2>Bijzonderheden</h2><p>${esc(m.note)}</p></div>`:''}${m.am?bronL:''}
     ${h2h?`<div class="panel"><h2>VVV tegen ${esc(m.o)}</h2><p>${h2h.n} officiële duels: ${h2h.W} gewonnen, ${h2h.G} gelijk, ${h2h.V} verloren (${h2h.gf}-${h2h.ga}). <a href="${U.club(m.o)}">Alle duels tegen ${esc(m.o)}</a></p>${earlier.length?`<h3>Vorige ontmoetingen</h3><ul class="list dated">${earlier.map(x=>`<li><span class="small nw">${fds(x.d)}</span><span>${mlink(x)}</span><span class="r"><span class="score">${sc(x)}</span> ${resPill(x)}</span></li>`).join('')}</ul>`:''}</div>`:''}
     <p class="seanav">${prev?`<a href="${U.match(prev)}" rel="prev">← ${fds(prev.d)} ${esc(prev.o)}</a>`:'<span></span>'}${next?`<a href="${U.match(next)}" rel="next">${fds(next.d)} ${esc(next.o)} →</a>`:''}</p></div>
-  </section>${gallery(beeldenVan('wedstrijd',m.wid),'Beelden van deze wedstrijd')}</div>`;
+  </section>${(()=>{const L=beeldenVan('wedstrijd',m.wid);return gallery(L,L.some(isMedia)?'Beeld en geluid van deze wedstrijd':'Beelden van deze wedstrijd')})()}</div>`;
 }
 
 /* ---------- PERSONEN ---------- */
@@ -399,7 +408,7 @@ function bestuurBody(){
 /* ---------- PERSOON ---------- */
 function pPersoon(id){
   const x=PERS[id];if(!x)return notFound();const p=x.p,t=x.t,st=x.st;const info=(t&&t.info)||st[0]||{};
-  const imgs=beeldenVan('persoon',id);const por=imgs.find(b=>b.soort!=='video');const rest=imgs.filter(b=>b!==por);
+  const imgs=beeldenVan('persoon',id);const por=imgs.find(b=>!isMedia(b));const rest=imgs.filter(b=>b!==por);
   const b=(p&&p.b)||info.b;const by=info.by;
   const dead=(p&&p.dd!=null)||st.some(s=>s.dd);const dd=(p&&p.dd)||(st.find(s=>s.dd)||{}).dd||'';
   const life=[];
@@ -486,7 +495,7 @@ function pBeeldbank(){
   const items=BB.beelden;const SOORT=[...new Set(items.map(b=>b.soort))].sort();
   const seasons=[...new Set(items.flatMap(b=>beeldMeta(b).ss))].sort().reverse();
   const persons=[...new Set(items.flatMap(b=>beeldMeta(b).ps))].filter(i=>PERS[i]).sort((a,b)=>PERS[a].n.localeCompare(PERS[b].n));
-  return head('Beeldbank',`${items.length} beelden: portretten, teamfoto's en wedstrijdfoto's. Bij elk beeld staat de bron.`)+`<section class="sec wrap">${filterBlock('bf',{key:'bf',label:'Beelden filteren',items,lim:60,
+  return head('Beeldbank',`${items.length} beelden en fragmenten: ${['portret','teamfoto','wedstrijdfoto','video','audio'].map(k=>[k,items.filter(b=>b.soort===k).length]).filter(x=>x[1]).map(([k,n])=>`${n} ${({portret:'portretten',teamfoto:"teamfoto's",wedstrijdfoto:"wedstrijdfoto's",video:"video's",audio:'radiofragmenten'})[k]}`).join(', ')}. Bij elk beeld staat de bron.`)+`<section class="sec wrap">${filterBlock('bf',{key:'bf',label:'Beelden filteren',items,lim:60,
     preds:{soort:(b,v)=>b.soort===v,s:(b,v)=>beeldMeta(b).ss.includes(v),p:(b,v)=>beeldMeta(b).ps.includes(v),q:(b,v)=>beeldMeta(b).txt.includes(v.trim().toLowerCase())},
     facets:[{key:'soort',label:'Soort',opts:()=>[['','Alle soorten'],...SOORT.map(s=>[s,s,b=>b.soort===s])]},{key:'s',label:'Seizoen',opts:()=>[['','Alle seizoenen'],...seasons.map(s=>[s,s,b=>beeldMeta(b).ss.includes(s)])]},{key:'p',label:'Persoon',opts:()=>[['','Alle personen'],...persons.map(i=>[i,PERS[i].n,b=>beeldMeta(b).ps.includes(i)])]}],
     search:{label:'Zoek in bijschrift of bron',ph:'bijv. beker of Cruijff'},
@@ -494,7 +503,7 @@ function pBeeldbank(){
 }
 function openViewer(id){const b=BMAP[id];if(!b)return;const dlg=$('#viewer');
   const links=(b.koppelingen||[]).map(k=>k.type==='persoon'&&PERS[k.id]?`<a href="${U.person(k.id)}">${esc(PERS[k.id].n)}</a>${k.positie?` <span class="muted">(${esc(k.positie)})</span>`:''}`:k.type==='wedstrijd'&&MID[k.id]?mlink(MID[k.id],MID[k.id].n+' '+(MID[k.id].gf==null?'':sc(MID[k.id]))):k.type==='seizoen'?`<a href="${U.season(k.id)}">seizoen ${esc(k.id)}</a>`:k.type==='club'?(OBY[k.id]?clink(k.id):esc(k.id)):'').filter(Boolean);
-  $('#viewerbody').innerHTML=`${b.soort==='video'?videoPlayer(b):`<img src="${esc(bsrc(b.bestand))}" alt="${esc(b.bijschrift||b.soort)}">`}<p>${esc(b.bijschrift||'')}</p><p class="small">${b.datum?datumTxt(b.datum)+' · ':''}${esc(b.soort)} · ${bron(b)}</p>${links.length?`<p class="small">Gekoppeld aan: ${links.join(', ')}</p>`:''}`;
+  $('#viewerbody').innerHTML=`${isMedia(b)?videoPlayer(b):`<img src="${esc(bsrc(b.bestand))}" alt="${esc(b.bijschrift||b.soort)}">`}<p>${esc(b.bijschrift||'')}</p><p class="small">${b.datum?datumTxt(b.datum)+' · ':''}${esc(b.soort)} · ${bron(b)}</p>${links.length?`<p class="small">Gekoppeld aan: ${links.join(', ')}</p>`:''}`;
   if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}
 
 

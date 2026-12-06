@@ -389,3 +389,11 @@ dialog#viewer .close{position:sticky;float:right;top:0;background:#111;color:#ff
 .vext .vplay.big{position:static;transform:none;margin:0 auto 14px}
 .vext .btn{background:var(--geel);color:#111;border-color:var(--geel)}
 .vext .small{display:block;color:#ccc;margin-top:6px}
+a.vtile{text-decoration:none;color:#fff}
+.vgo{position:absolute;left:8px;right:8px;top:8px;background:var(--geel);color:#111;font-weight:700;font-size:13px;padding:5px 8px;border-radius:4px;text-align:center}
+.afig .vtile{background:#1d1d1d}
+.afig .vplay{font-size:26px;padding-left:0}
+.aplayer{width:min(560px,86vw);margin:0 auto 10px;text-align:center}
+.aplayer img{max-height:40vh;display:block;margin:0 auto 10px}
+.aplayer audio{width:100%}
+.vtile:not(:has(img)){aspect-ratio:16/9}
