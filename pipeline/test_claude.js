@@ -18,7 +18,7 @@ function loadNew(hash){
   const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://x.test/VVV-Historie/claude/'+(hash||'')});
   const w=dom.window;w.scrollTo=()=>{};w.fetch=fetchStub;w.HTMLDialogElement&&(w.HTMLDialogElement.prototype.showModal=function(){this.open=true});
   const errs=[];w.addEventListener('error',e=>errs.push(e.message));
-  w.eval(rd('site/claude/assets/logic.js')+'\n'+rd('site/claude/assets/app.js')+'\n;window.__n={get D(){return D},get P(){return P},get M(){return M},get O(){return O},get S(){return S},records,palmares,milestones,factPool,nextMatch,homeCalc,oldToNew,fixLinks,route,squadFor,MID:()=>MID,PERS:()=>PERS,KMC:()=>KMC};');
+  w.eval(rd('site/claude/assets/logic.js')+'\n'+rd('site/claude/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},get O(){return O},get S(){return S},records,palmares,milestones,factPool,nextMatch,homeCalc,oldToNew,fixLinks,route,squadFor,MID:()=>MID,PERS:()=>PERS,KMC:()=>KMC};');
   return {w,errs};
 }
 // De huidige site kent tp "A" (amateur) niet en zou amateurduels als officieel tellen. Voor een eerlijke
@@ -183,6 +183,17 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   ok(nw.document.querySelectorAll('.jub article').length===OPR.jubilea.length&&nw.document.querySelectorAll('.jub a[href^="#/wedstrijd/"]').length>=1,'oprichting: jubilea met link naar jubileumwedstrijd');
   await go(nw,'#/vvv');ok(/jaar sinds de oprichting/.test(txt(nw,'#main'))&&/De naam van de club/.test(txt(nw,'#main'))&&nw.document.querySelectorAll('#tl li').length===JSON.parse(files['stats.json']).tijdlijn.length,'clubfeiten: kerncijfers, clubnamen en tijdlijn');
   nw.document.querySelector('[data-tl="prijs"]').click();ok([...nw.document.querySelectorAll('#tl li')].filter(li=>!li.hidden).every(li=>li.dataset.soort==='prijs'),'tijdlijnfilter op prijs');
+  // video's
+  const VID=JSON.parse(files['beelden.json']).beelden.filter(b=>b.soort==='video');
+  if(VID.length){const v=VID[0];const wk=(v.koppelingen||[]).find(k=>k.type==='wedstrijd');
+    if(wk){await go(nw,'#/wedstrijd/'+wk.id);const tile=nw.document.querySelector('.vtile[data-beeld="'+v.id+'"]');ok(tile,'video-tegel bij wedstrijd '+wk.id);
+      tile&&tile.click();const vb=nw.document.querySelector('#viewerbody');ok(/Beeld en Geluid/.test(vb.textContent)?!!vb.querySelector('a.btn[target=_blank]'):!!vb.querySelector('video,iframe'),'video opent in de speler of als link naar de bron');}
+    await go(nw,'#/seizoen/1958-1959');ok(!nw.document.querySelector('.teamfoto .vtile'),'video wordt niet als teamfoto gebruikt');}
+  // speler voor eigen bestand en YouTube (testbeelden, alleen in deze test)
+  const BBt=n.BMAP;BBt.t1={id:'t1',soort:'video',bestand:'https://pub-x.r2.dev/video/test.mp4',bijschrift:'test',bron:'eigen',koppelingen:[]};BBt.t2={id:'t2',soort:'video',url:'https://www.youtube.com/watch?v=dQw4w9WgXcQ',bron:'YouTube',koppelingen:[]};
+  n.openViewer('t1');ok(nw.document.querySelector('#viewerbody video source[src$="test.mp4"]'),'eigen mp4 speelt in de site');
+  n.openViewer('t2');ok(/youtube-nocookie\.com\/embed\/dQw4w9WgXcQ/.test(nw.document.querySelector('#viewerbody').innerHTML),'YouTube via privacyvriendelijke speler');
+  delete BBt.t1;delete BBt.t2;
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs

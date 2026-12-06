@@ -376,3 +376,16 @@ dialog#viewer .close{position:sticky;float:right;top:0;background:#111;color:#ff
 @media (min-width:900px){.mainnav{flex-wrap:nowrap}.mainnav a{font-size:16px;padding:6px 6px;white-space:nowrap}.brand span{font-size:19px}}
 @media (min-width:900px) and (max-width:1060px){.mainnav a{font-size:15px;padding:5px 4px}.brand span{font-size:17px}.topbar{gap:10px}}
 @media (min-width:1300px){.themebtn .tl{display:inline}}
+/* video */
+.vtile{position:relative;display:block;aspect-ratio:4/3;background:#111;overflow:hidden}
+.vtile img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.vplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:var(--geel);color:#111;display:grid;place-items:center;font-size:24px;padding-left:4px;box-shadow:0 0 0 3px #111}
+.vtile:hover .vplay,.vtile:focus-visible .vplay{transform:translate(-50%,-50%) scale(1.08)}
+.vsrc{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.75);color:#fff;font-size:12px;font-weight:600;padding:2px 7px;border-radius:4px}
+.vplayer{display:block;width:min(1000px,90vw);max-height:72vh;background:#000;margin:0 auto 10px;border-radius:6px}
+.vframe{position:relative;width:min(1000px,90vw);aspect-ratio:16/9;margin:0 auto 10px}
+.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:6px}
+.vext{width:min(640px,86vw);background:#111;color:#fff;border-radius:8px;padding:28px 22px 16px;text-align:center;margin:0 auto 10px;position:relative}
+.vext .vplay.big{position:static;transform:none;margin:0 auto 14px}
+.vext .btn{background:var(--geel);color:#111;border-color:var(--geel)}
+.vext .small{display:block;color:#ccc;margin-top:6px}
