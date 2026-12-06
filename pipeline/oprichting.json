@@ -401,7 +401,7 @@
   "Vitos en THOR: volgens de jubileumartikelen sloten ze zich kort na de oprichting aan, maar in 1905-1906 speelden ze nog als eigen clubs (clubnamen.json noemt 1909).",
   "Oprichtingsjaar Limburgse Voetbalbond: 8 maart 1908 (Gazet van Limburg 09-03-1953) of maart 1909 (jubileumartikelen VVV).",
   "Koppeling roepnamen en voorletters van de oprichters (zie koppeling_onzeker), en waarom eerste voorzitter M. van Gasselt niet bij de oprichters staat.",
-  "De gedenkboeken van 1923, 1928 en 1953 bevatten de chronologie en foto's van de eerste elftallen; die staan niet in Delpher."
+  "De gedenkboeken van 1923, 1928 en 1953 bevatten de chronologie, bestuurslijsten en foto's van de eerste elftallen; ze staan niet in Delpher maar liggen in het clubarchief (Dave bekijkt ze)."
  ],
  "bronnen": [
   {
@@ -676,6 +676,617 @@
    "datum": "1933-02-14",
    "titel": "Feest bij V.V.V. (30-jarig bestaan)",
    "urn": "ddd:010349872:mpeg21:a0164"
+  },
+  {
+   "id": "nvc-1928-01-07",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1928-01-07",
+   "titel": "Huldiging oud-aanvoerder Tilmans",
+   "urn": "MMGAVL01:000010006:mpeg21:a0011"
   }
- ]
+ ],
+ "personen_notitie": "Leden, bestuurders en spelers uit de beginjaren en rond de jubilea, met hun rol voor zover de kranten die noemen. Periode = het jaar of de jaren waarin de bron de rol vermeldt, niet per se de volledige ambtstermijn. Namen zoals de bron ze schrijft.",
+ "personen": [
+  {
+   "naam": "M. van Gasselt",
+   "rollen": [
+    {
+     "rol": "eerste voorzitter",
+     "periode": "1903",
+     "bronnen": [
+      "nvc-1928-01-26"
+     ]
+    },
+    {
+     "rol": "speler (halflinie), in 1913 in de jubileumwedstrijd",
+     "periode": "1913",
+     "bronnen": [
+      "nvc-1913-03-26"
+     ]
+    },
+    {
+     "rol": "speler in het eerste NVB-seizoen",
+     "periode": "1911-1912",
+     "bronnen": [
+      "gvl-1953-04-20"
+     ]
+    },
+    {
+     "rol": "onderscheiden als oud-lid",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-27"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Jac. Winters",
+   "rollen": [
+    {
+     "rol": "oprichter (vermoedelijk 'Sjaak Winters')",
+     "periode": "1903",
+     "bronnen": [
+      "dvnl-1953-04-20"
+     ]
+    },
+    {
+     "rol": "eerste secretaris",
+     "periode": "1903",
+     "bronnen": [
+      "nvc-1928-01-26"
+     ]
+    },
+    {
+     "rol": "vicevoorzitter, 25 jaar onafgebroken lid",
+     "periode": "1928",
+     "bronnen": [
+      "nvc-1928-01-26"
+     ]
+    },
+    {
+     "rol": "schreef 'Van Vruuger' in het gedenkboek",
+     "periode": "1923",
+     "bronnen": [
+      "nvc-1923-05-12"
+     ]
+    },
+    {
+     "rol": "lid van verdienste",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-27"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "H. Drost",
+   "rollen": [
+    {
+     "rol": "oprichter ('Harrij Drost')",
+     "periode": "1903",
+     "bronnen": [
+      "dvnl-1953-04-20"
+     ]
+    },
+    {
+     "rol": "eerste penningmeester",
+     "periode": "1903",
+     "bronnen": [
+      "nvc-1928-01-26"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Jac. Drost",
+   "rollen": [
+    {
+     "rol": "speler; brak in Krefeld een been, waarna het voetballen bijna stil kwam te liggen",
+     "periode": "beginjaren",
+     "bronnen": [
+      "nvc-1943-02-06"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "H.C. van Grinsven",
+   "rollen": [
+    {
+     "rol": "voorzitter, onder meer bij de oprichting van de Limburgse Voetbalbond (medeoprichter) en de promotie naar de eerste klasse",
+     "periode": "ca. 1909-1913",
+     "bronnen": [
+      "nvc-1928-02-13",
+      "dvnl-1953-04-20"
+     ]
+    },
+    {
+     "rol": "erevoorzitter",
+     "periode": "1928",
+     "bronnen": [
+      "nvc-1928-02-13"
+     ]
+    },
+    {
+     "rol": "erelid ('oudste erelid'); overleden vóór 1953, kranslegging op zijn graf",
+     "periode": "1943-1953",
+     "bronnen": [
+      "nvc-1943-02-06",
+      "gvl-1953-04-20b"
+     ]
+    },
+    {
+     "rol": "drukker/uitgever van het gedenkboek",
+     "periode": "1923",
+     "bronnen": [
+      "nvc-1923-05-12"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Th. Buskes",
+   "rollen": [
+    {
+     "rol": "secretaris, medeoprichter van de Limburgse Voetbalbond",
+     "periode": "ca. 1909",
+     "bronnen": [
+      "dvnl-1953-04-20"
+     ]
+    },
+    {
+     "rol": "voorzitter; hield de feestrede bij het 25-jarig bestaan",
+     "periode": "1928",
+     "bronnen": [
+      "nvc-1928-01-26",
+      "nvc-1928-02-13"
+     ]
+    },
+    {
+     "rol": "erevoorzitter",
+     "periode": "1943-1953",
+     "bronnen": [
+      "nvc-1943-01-26",
+      "dvnl-1953-04-20"
+     ]
+    },
+    {
+     "rol": "speler in het eerste NVB-seizoen (als 'Th. Bustes')",
+     "periode": "1911-1912",
+     "bronnen": [
+      "gvl-1953-04-20"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Faessen",
+   "rollen": [
+    {
+     "rol": "oudste speler, speelde alle eerste tien jaar; gehuldigd bij het 10-jarig bestaan",
+     "periode": "1903-1913",
+     "bronnen": [
+      "nvc-1913-03-26"
+     ]
+    },
+    {
+     "rol": "speler Noord-Limburg en Limburgs elftal",
+     "periode": "1910-1911",
+     "bronnen": [
+      "dvnl-1953-04-20",
+      "gvl-1953-04-20"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "H. van Gasselt",
+   "rollen": [
+    {
+     "rol": "speler (achter)",
+     "periode": "1913",
+     "bronnen": [
+      "nvc-1913-03-26"
+     ]
+    },
+    {
+     "rol": "commissaris (als Dr. H. van Gasselt)",
+     "periode": "1928",
+     "bronnen": [
+      "nvc-1928-01-26"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Chr. van Gasselt",
+   "rollen": [
+    {
+     "rol": "speler Noord-Limburg en Limburgs elftal",
+     "periode": "1910-1911",
+     "bronnen": [
+      "dvnl-1953-04-20"
+     ]
+    },
+    {
+     "rol": "speler in het eerste NVB-seizoen",
+     "periode": "1911-1912",
+     "bronnen": [
+      "gvl-1953-04-20"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "W. Chr. van Gasselt",
+   "rollen": [
+    {
+     "rol": "beschermheer",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-27"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Karel van der Weyden",
+   "rollen": [
+    {
+     "rol": "caféhouder van De Kraal; gaf VVV een thuis",
+     "periode": "vanaf ca. 1903",
+     "bronnen": [
+      "nvc-1928-02-13",
+      "dvnl-1953-04-18"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "H. Reintjes",
+   "rollen": [
+    {
+     "rol": "voorzitter (als 'de heer Reijntjes')",
+     "periode": "1923",
+     "bronnen": [
+      "nvc-1923-05-07"
+     ]
+    },
+    {
+     "rol": "lid van verdienste",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-27"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Delsing",
+   "rollen": [
+    {
+     "rol": "secretaris; schreef 'Twintig jaren' in het gedenkboek",
+     "periode": "1923",
+     "bronnen": [
+      "nvc-1923-05-12"
+     ]
+    },
+    {
+     "rol": "doelman in de jubileumwedstrijd tegen MVV",
+     "periode": "1923",
+     "bronnen": [
+      "nvc-1923-05-07"
+     ]
+    }
+   ],
+   "notitie": "Of secretaris en doelman dezelfde persoon zijn, staat niet in de bron."
+  },
+  {
+   "naam": "W. Splinter",
+   "rollen": [
+    {
+     "rol": "secretaris",
+     "periode": "1928",
+     "bronnen": [
+      "nvc-1928-01-26"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "J. Tilmans",
+   "rollen": [
+    {
+     "rol": "penningmeester (als J. Tilmanns)",
+     "periode": "1928",
+     "bronnen": [
+      "nvc-1928-01-26"
+     ]
+    },
+    {
+     "rol": "oud-aanvoerder, nam afscheid als speler bij het 25-jarig bestaan",
+     "periode": "1928",
+     "bronnen": [
+      "nvc-1928-01-07",
+      "nvc-1928-02-13"
+     ]
+    },
+    {
+     "rol": "lid van verdienste",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-27"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "J. Ariëns",
+   "rollen": [
+    {
+     "rol": "commissaris",
+     "periode": "1928",
+     "bronnen": [
+      "nvc-1928-01-26"
+     ]
+    },
+    {
+     "rol": "erelid (als Jan Ariaens, eerder lid van verdienste)",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-27"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Spreuwenberg",
+   "rollen": [
+    {
+     "rol": "voorzitter feestcommissie 25-jarig bestaan",
+     "periode": "1928",
+     "bronnen": [
+      "nvc-1928-02-13"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "J.W.A. van Daalen",
+   "rollen": [
+    {
+     "rol": "voorzitter (als J. van Dalen)",
+     "periode": "1943",
+     "bronnen": [
+      "nvc-1943-02-08"
+     ]
+    },
+    {
+     "rol": "voorzitter; benoemd tot erelid",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-20",
+      "dvnl-1953-04-27"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "J. Hermans",
+   "rollen": [
+    {
+     "rol": "vicevoorzitter",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-20"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "J.F.J. Driessen",
+   "rollen": [
+    {
+     "rol": "1e secretaris",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-20"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Th. Haenen",
+   "rollen": [
+    {
+     "rol": "2e secretaris",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-20"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "J.W. Jacobs",
+   "rollen": [
+    {
+     "rol": "1e penningmeester",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-20"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "H. Kuijper",
+   "rollen": [
+    {
+     "rol": "2e penningmeester",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-20"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Jos. Schoenmakers",
+   "rollen": [
+    {
+     "rol": "commissaris",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-20"
+     ]
+    },
+    {
+     "rol": "lid van verdienste",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-27"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "G. van Oijen",
+   "rollen": [
+    {
+     "rol": "commissaris",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-20"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "G. Broekmans",
+   "rollen": [
+    {
+     "rol": "commissaris",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-20"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "W. Boumans",
+   "rollen": [
+    {
+     "rol": "lid van verdienste",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-27"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Th. Kimmel",
+   "rollen": [
+    {
+     "rol": "commissaris supportersvereniging De VVV'er",
+     "periode": "1923",
+     "bronnen": [
+      "nvc-1923-02-09"
+     ]
+    },
+    {
+     "rol": "lid van verdienste",
+     "periode": "1953",
+     "bronnen": [
+      "dvnl-1953-04-27"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "J. Hauzer",
+   "rollen": [
+    {
+     "rol": "voorzitter supportersvereniging De VVV'er (opgericht 6 februari 1923)",
+     "periode": "1923",
+     "bronnen": [
+      "nvc-1923-02-09"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Hub. Hovens",
+   "rollen": [
+    {
+     "rol": "secretaris supportersvereniging De VVV'er",
+     "periode": "1923",
+     "bronnen": [
+      "nvc-1923-02-09"
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "J. de Heer",
+   "rollen": [
+    {
+     "rol": "namens Venlo penningmeester van de nieuw opgerichte Limburgse Voetbalbond",
+     "periode": "1908/1909",
+     "bronnen": [
+      "gvl-1953-03-09"
+     ]
+    }
+   ]
+  }
+ ],
+ "onderscheiden_1953": {
+  "tekst": "Op 25 april 1953 kregen leden die meer dan 25 jaar onafgebroken lid waren, of lang in bestuur of elftal hadden gediend, een onderscheiding.",
+  "namen": [
+   "L. Ament",
+   "W. Boesen",
+   "J. Driessen",
+   "L. van Gasselt",
+   "M. van Gasselt",
+   "Th. van Grinsven",
+   "Th. van Groenendaal",
+   "Th. Haenen",
+   "J. Hermans",
+   "J. Holla",
+   "J. Idink",
+   "L. Kuijper",
+   "W. Knijper",
+   "G. Loeber",
+   "P. Paar",
+   "W. Ruijssenaars",
+   "Jos. Schoenmakers",
+   "L. Simons",
+   "B. Spreuwenberg",
+   "Th. Spreuwenberg",
+   "H. Vallen",
+   "W. Vijgenboom",
+   "A. van Opbergen",
+   "C. Helsper",
+   "Sef Cornet",
+   "K. Paes",
+   "W. Klarenbeek",
+   "J. van der Perre",
+   "P. Raijmakers",
+   "H. Pannemans",
+   "Fr. Paes",
+   "A. Schmitz",
+   "Jac. Deltrap",
+   "J. Polak",
+   "Fr. Stürznickel",
+   "M. Holthuijsen",
+   "J. Alberts"
+  ],
+  "bronnen": [
+   "dvnl-1953-04-27"
+  ]
+ }
 }
