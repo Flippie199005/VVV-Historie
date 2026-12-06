@@ -66,7 +66,7 @@ def main():
         if r2 and not r2_url: errors.append(f'{bid}: staat op R2 maar web_basis_url in opslag.json is leeg')
         if b.get('soort') not in SOORTEN: errors.append(f"{bid}: onbekende soort {b.get('soort')}")
         if b.get('soort') == 'video':
-            if not b.get('url'): errors.append(f'{bid}: video zonder url')
+            if not b.get('url') and not b.get('bestand'): errors.append(f'{bid}: video zonder url of bestand')
         else:
             for k in ('bestand', 'thumb'):
                 f = b.get(k)
