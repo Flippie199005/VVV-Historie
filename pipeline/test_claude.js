@@ -223,6 +223,9 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    const only=n.P.find(p=>p.am&&p.am.a&&!p.apps&&!p.g);await go(nw,'#/speler/'+only.id);ok(/amateurduels bekend/.test(txt(nw,'#main'))&&/Amateurtijd/.test(txt(nw,'#main')),'alleen-amateurspeler heeft eigen pagina: '+only.id);
    await go(nw,'#/personen');ok(/Tijdperk/.test(txt(nw,'#main')),'spelerslijst: filter Tijdperk');
    ok(/Amat\./.test(txt(nw,'#main')),'spelerslijst: kolom Amat.')}
+  // tags uit het beheerscherm: filter en zoeken in de beeldbank
+  {const eerste=Object.values(n.BMAP).find(b=>!b.status);eerste.tags=['testtag-xyz'];delete eerste._m;await go(nw,'#/beeldbank');
+   ok(/Alle tags/.test(txt(nw,'#main')),'beeldbank: filter Tag als er tags zijn');n.openViewer(eerste.id);ok(/testtag-xyz/.test(nw.document.querySelector('#viewerbody').textContent),'viewer toont tags');delete eerste.tags;delete eerste._m}
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs

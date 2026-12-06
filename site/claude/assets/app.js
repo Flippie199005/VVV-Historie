@@ -521,15 +521,16 @@ function pPalmares(){return `<div class="rp palm"><div class="wrap">${tabs([['#/
 function beeldMeta(b){if(b._m)return b._m;const ss=new Set(),ps=new Set();
   for(const k of b.koppelingen||[]){if(k.type==='seizoen')ss.add(k.id);if(k.type==='persoon')ps.add(k.id);if(k.type==='wedstrijd'&&MID[k.id])ss.add(MID[k.id].s)}
   if(!ss.size&&b.datum&&b.datum.length>=7&&b.soort!=='logo'&&b.soort!=='portret')ss.add(seasonOf(b.datum.length===7?b.datum+'-01':b.datum));
-  return b._m={ss:[...ss],ps:[...ps],txt:[b.bijschrift,b.bron,b.fotograaf,...[...ps].map(i=>PERS[i]?PERS[i].n:''),...(b.koppelingen||[]).filter(k=>k.type==='club').map(k=>k.id)].join(' ').toLowerCase()}}
+  return b._m={ss:[...ss],ps:[...ps],txt:[b.bijschrift,b.bron,b.fotograaf,...(b.tags||[]),...[...ps].map(i=>PERS[i]?PERS[i].n:''),...(b.koppelingen||[]).filter(k=>k.type==='club').map(k=>k.id)].join(' ').toLowerCase()}}
 function pBeeldbank(){
   const items=BB.beelden;const SOORT=[...new Set(items.map(b=>b.soort))].sort();
   const seasons=[...new Set(items.flatMap(b=>beeldMeta(b).ss))].sort().reverse();
   const persons=[...new Set(items.flatMap(b=>beeldMeta(b).ps))].filter(i=>PERS[i]).sort((a,b)=>PERS[a].n.localeCompare(PERS[b].n));
+  const tags=[...new Set(items.flatMap(b=>b.tags||[]))].sort((a,b)=>a.localeCompare(b,'nl'));
   return head('Beeldbank',`${items.length} beelden en fragmenten: ${['portret','teamfoto','wedstrijdfoto','video','audio'].map(k=>[k,items.filter(b=>b.soort===k).length]).filter(x=>x[1]).map(([k,n])=>`${n} ${({portret:'portretten',teamfoto:"teamfoto's",wedstrijdfoto:"wedstrijdfoto's",video:"video's",audio:'radiofragmenten'})[k]}`).join(', ')}. Bij elk beeld staat de bron.`)+`<section class="sec wrap">${filterBlock('bf',{key:'bf',label:'Beelden filteren',items,lim:60,
-    preds:{soort:(b,v)=>b.soort===v,s:(b,v)=>beeldMeta(b).ss.includes(v),p:(b,v)=>beeldMeta(b).ps.includes(v),q:(b,v)=>beeldMeta(b).txt.includes(v.trim().toLowerCase())},
-    facets:[{key:'soort',label:'Soort',opts:()=>[['','Alle soorten'],...SOORT.map(s=>[s,s,b=>b.soort===s])]},{key:'s',label:'Seizoen',opts:()=>[['','Alle seizoenen'],...seasons.map(s=>[s,s,b=>beeldMeta(b).ss.includes(s)])]},{key:'p',label:'Persoon',opts:()=>[['','Alle personen'],...persons.map(i=>[i,PERS[i].n,b=>beeldMeta(b).ps.includes(i)])]}],
-    search:{label:'Zoek in bijschrift of bron',ph:'bijv. beker of Cruijff'},
+    preds:{soort:(b,v)=>b.soort===v,s:(b,v)=>beeldMeta(b).ss.includes(v),p:(b,v)=>beeldMeta(b).ps.includes(v),tag:(b,v)=>(b.tags||[]).includes(v),q:(b,v)=>beeldMeta(b).txt.includes(v.trim().toLowerCase())},
+    facets:[{key:'soort',label:'Soort',opts:()=>[['','Alle soorten'],...SOORT.map(s=>[s,s,b=>b.soort===s])]},{key:'s',label:'Seizoen',opts:()=>[['','Alle seizoenen'],...seasons.map(s=>[s,s,b=>beeldMeta(b).ss.includes(s)])]},{key:'p',label:'Persoon',opts:()=>[['','Alle personen'],...persons.map(i=>[i,PERS[i].n,b=>beeldMeta(b).ps.includes(i)])]},...(tags.length?[{key:'tag',label:'Tag',opts:()=>[['','Alle tags'],...tags.map(t=>[t,t,b=>(b.tags||[]).includes(t)])]}]:[])],
+    search:{label:'Zoek in bijschrift, bron of tag',ph:'bijv. beker of Cruijff'},
     render:(rows,lim,id)=>rows.length?`<p class="summary" role="status">${rows.length} beeld${rows.length>1?'en':''}</p><div class="gal bank">${rows.slice(0,lim).map(b=>fig({...b,cap:b.bijschrift||''},'mini')).join('')}</div>${rows.length>lim?`<p><button type="button" class="btn" data-more="${id}">Toon alle ${rows.length} beelden</button></p>`:''}`:'<p class="empty">Geen beelden met deze keuze.</p>'})}</section>`;
 }
 function koppelLinks(b){return (b.koppelingen||[]).map(k=>k.type==='persoon'&&PERS[k.id]?`<a href="${U.person(k.id)}">${esc(PERS[k.id].n)}</a>${k.positie?` <span class="muted">(${esc(k.positie)})</span>`:''}`:k.type==='wedstrijd'&&MID[k.id]?mlink(MID[k.id],MID[k.id].n+' '+(MID[k.id].gf==null?'':sc(MID[k.id]))):k.type==='seizoen'?`<a href="${U.season(k.id)}">seizoen ${esc(k.id)}</a>`:k.type==='club'?(OBY[k.id]?clink(k.id):esc(k.id)):'').filter(Boolean)}
@@ -541,7 +542,7 @@ function viewerStap(d){if(VLIST.length<2)return;VIDX=(VIDX+d+VLIST.length)%VLIST
 function openViewer(id,blader){const b=BMAP[id];if(!b)return;const dlg=$('#viewer');const links=koppelLinks(b);
   if(!blader){VIDX=VLIST.indexOf(id);if(VIDX<0){VLIST=[id];VIDX=0}}
   const nav=VLIST.length>1?`<button type="button" class="vnav prev" id="viewerprev" aria-label="Vorige">‹</button><button type="button" class="vnav next" id="viewernext" aria-label="Volgende">›</button><p class="vteller" aria-live="polite">${VIDX+1} / ${VLIST.length}</p>`:'';
-  $('#viewerbody').innerHTML=`${isMedia(b)?videoPlayer(b):`<img src="${esc(bsrc(b.bestand))}" alt="${esc(b.bijschrift||b.soort)}">`}<p>${esc(b.bijschrift||'')}</p><p class="small">${b.datum?datumTxt(b.datum)+' · ':''}${esc(b.soort)} · ${bron(b)}</p>${links.length?`<p class="small">Gekoppeld aan: ${links.join(', ')}</p>`:''}`;
+  $('#viewerbody').innerHTML=`${isMedia(b)?videoPlayer(b):`<img src="${esc(bsrc(b.bestand))}" alt="${esc(b.bijschrift||b.soort)}">`}<p>${esc(b.bijschrift||'')}</p><p class="small">${b.datum?datumTxt(b.datum)+' · ':''}${esc(b.soort)} · ${bron(b)}</p>${links.length?`<p class="small">Gekoppeld aan: ${links.join(', ')}</p>`:''}${(b.tags||[]).length?`<p class="small">Tags: ${b.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join(' ')}</p>`:''}`;
   $('#viewerbody').insertAdjacentHTML('afterbegin',nav);
   if(!dlg.open){if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}}
 
