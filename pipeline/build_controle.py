@@ -92,6 +92,22 @@ if os.path.exists(_vaf):
     secties.append(('Scoreverloop voetbalarchieven.nl wijkt af van de opstelling',
                     'Het scoreverloop is niet overgenomen omdat de VVV-doelpuntenmakers niet kloppen met de doelpunten in de opstelling. Uitzoeken welke bron gelijk heeft (Delpher).', r))
 
+# ---------- clubmensen ----------
+_vz = collections.defaultdict(list)
+for _st in d['staff']:
+    if _st.get('f') == 'Z':
+        for _x in _st.get('s') or []: _vz[_x].append(_st['n'])
+r = [f"- {k}: {', '.join(v)}" for k, v in sorted(_vz.items()) if len(v) > 1]
+secties.append(('Meerdere voorzitters in één seizoen', 'Kan kloppen bij een wissel halverwege het seizoen; anders staan de seizoenen in pipeline/club.txt verkeerd.', r))
+_alle = sorted({m.get('s') or (f"{int(m['d'][:4])}-{int(m['d'][:4]) + 1}" if int(m['d'][5:7]) >= 7 else f"{int(m['d'][:4]) - 1}-{int(m['d'][:4])}") for m in offB})
+r = [f'- {x}' for x in _alle if x not in _vz]
+secties.append(('Seizoenen zonder voorzitter', 'Betaald voetbal. Aanvullen in pipeline/club.txt.', r))
+_tr = collections.Counter()
+for m in offB:
+    if not m.get('tr'): _tr[m['d'][:4]] += 1
+r = [f'- {j}: {n} duels' for j, n in sorted(_tr.items())]
+secties.append(('Officiële duels zonder trainer', 'Per kalenderjaar.', r))
+
 tellers = {
     'officiële duels (betaald voetbal)': len(offB),
     'zonder toeschouwers': len(zonder(lambda m: m.get('a'))),

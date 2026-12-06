@@ -27,6 +27,9 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Officiële duels zonder opstelling | 8 |
 | Spelers zonder positie | 70 |
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 27 |
+| Meerdere voorzitters in één seizoen | 15 |
+| Seizoenen zonder voorzitter | 15 |
+| Officiële duels zonder trainer | 1 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -202,3 +205,49 @@ Het scoreverloop is niet overgenomen omdat de VVV-doelpuntenmakers niet kloppen 
 - 1977-12-17 Go Ahead Eagles: voetbalarchieven 1-0 Cees van Kooten, 1-1 Huib Janssen, 2-1 Jan Groeneweg
 - 1978-03-04 PSV: voetbalarchieven 1-0 Gerrie Deijkers, 1-1 (e.d)
 - 1980-03-30 SC Veendam: voetbalarchieven 1-0 Jan Korte, 1-1 Henk Janssen, 2-1 Jurrie Koolhof, 2-2 Henk Janssen
+
+## Meerdere voorzitters in één seizoen (15)
+
+Kan kloppen bij een wissel halverwege het seizoen; anders staan de seizoenen in pipeline/club.txt verkeerd.
+
+- 1955-1956: Jo van Daalen, Pico Tjen Tjauw Min
+- 1956-1957: Jo van Daalen, Pico Tjen Tjauw Min
+- 1958-1959: Jo van Daalen, Pico Tjen Tjauw Min
+- 1977-1978: Jan Hovers, Jeu Sprengers
+- 1978-1979: Jan Gerits, Jan Hovers, Jeu Sprengers
+- 1979-1980: Jan Hovers, Jeu Sprengers
+- 1980-1981: Geert Beusker, Jan Gerits, Jeu Sprengers
+- 1981-1982: Jan Gerits, Jeu Sprengers
+- 1982-1983: Jan Gerits, Jeu Sprengers
+- 1987-1988: Jeu Sprengers, Jan Vlaminckx
+- 1988-1989: Jeu Sprengers, Jan Vlaminckx
+- 1989-1990: Jeu Sprengers, Jan Vlaminckx
+- 1997-1998: Gerard Geraeds, Antoine Wintels
+- 2002-2003: Hai Berden, Gerard Geraeds
+- 2003-2004: Hai Berden, Gerard Geraeds
+
+## Seizoenen zonder voorzitter (15)
+
+Betaald voetbal. Aanvullen in pipeline/club.txt.
+
+- 1954-1955
+- 2008-2009
+- 2014-2015
+- 2015-2016
+- 2016-2017
+- 2017-2018
+- 2018-2019
+- 2019-2020
+- 2020-2021
+- 2021-2022
+- 2022-2023
+- 2023-2024
+- 2024-2025
+- 2025-2026
+- 2026-2027
+
+## Officiële duels zonder trainer (1)
+
+Per kalenderjaar.
+
+- 1993: 1 duels

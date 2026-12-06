@@ -1369,6 +1369,41 @@ for _s0, _t0 in _d['tables'].items(): _punten(_t0['rows'], _s0)
 for _s0, _delen in _d.get('seizoen_delen', {}).items():
     for _dl in _delen:
         if isinstance(_dl.get('stand'), dict): _punten(_dl['stand']['rows'], _s0)
+# ---------- trainerseizoenen automatisch aanvullen uit de wedstrijden ----------
+# Staat een trainer bij een officieel duel (veld tr) in een seizoen dat niet in zijn staf-seizoenen staat,
+# dan komt dat seizoen erbij. Zo blijven trainerspagina, seizoenspagina en wedstrijden met elkaar in lijn.
+def _sz_van(m):
+    if m.get('s'): return m['s']
+    _y, _mm = int(m['d'][:4]), int(m['d'][5:7])
+    return f'{_y}-{_y + 1}' if _mm >= 7 else f'{_y - 1}-{_y}'
+_tr_sz = collections.defaultdict(set)
+for _m in _d['matches']:
+    if _m.get('tr') and _m.get('c') in ('C', 'B', 'P', 'E'): _tr_sz[_m['tr']].add(_sz_van(_m))
+_bij = {}
+for _st in _d['staff']:
+    if _st.get('f') == 'T' and _st['n'] in _tr_sz:
+        _nieuw = _tr_sz[_st['n']] - set(_st.get('s') or [])
+        if _nieuw:
+            _st['s'] = sorted(set(_st.get('s') or []) | _nieuw); _bij[_st['n']] = sorted(_nieuw)
+print('trainerseizoenen aangevuld uit wedstrijden:', _bij)
+# ---------- seizoensselecties aanvullen uit de opstellingen ----------
+# Telregel: wie in een seizoen voor VVV speelde, hoort bij de selectie van dat seizoen. Ontbreekt zo iemand
+# in een bestaande selectielijst, dan komt hij erbij met via='opstelling' (kopie; de huidige selectie blijft ongemoeid).
+_lu_sz = collections.defaultdict(list)
+for _m in _d['matches']:
+    if _m.get('c') in ('C', 'B', 'P', 'E') and not _m.get('ploeg'):
+        for _l in _m.get('lu') or []:
+            if _l[0] not in _lu_sz[_sz_van(_m)]: _lu_sz[_sz_van(_m)].append(_l[0])
+_aangevuld = {}
+for _sn, _lst in list(_d['squads']['s'].items()):
+    _in = {x['i'] for x in _lst}
+    _extra = [i for i in _lu_sz.get(_sn, []) if i not in _in]
+    if _extra:
+        _pl = _d['players']
+        _d['squads']['s'][_sn] = list(_lst) + [{'i': i, 'nr': '', 'pos': _pl[i].get('pos', ''), 'k': 1 if _pl[i].get('pos') == 'K' else 0,
+                                                'via': 'opstelling'} for i in _extra]
+        _aangevuld[_sn] = len(_extra)
+print('selecties aangevuld uit opstellingen:', _aangevuld)
 _s = json.dumps(_d, ensure_ascii=False, separators=(',', ':'))
 open('site/data.json', 'w', encoding='utf-8').write(_s)
 import hashlib

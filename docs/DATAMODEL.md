@@ -153,7 +153,9 @@ Bron: `pipeline/strafschoppen.json`.
 ## Selecties
 - `squad`: `{ "s": seizoen, "src": bron, "p": [ {"i": speler, "nr": rugnummer, "pos": positie, "k": 1 als keeper} ] }`
 - `squads.s[seizoen]`: dezelfde lijst per seizoen; `squads.cur` is het huidige seizoen;
-  `squads.srcs[seizoen]` geeft een afwijkende bron.
+  `squads.srcs[seizoen]` geeft een afwijkende bron. Spelers die in dat seizoen een officieel duel speelden maar niet
+  in de bronlijst stonden, worden automatisch toegevoegd met `via: "opstelling"` (telregel: wie speelde, hoort bij de selectie).
+- `staff[].s` van trainers wordt automatisch aangevuld met elk seizoen waarin ze bij een officieel duel als trainer (`tr`) staan.
 
 ## Stand `tables[seizoen]`
 `{ "src": bron, "rows": [ [plaats, club, gespeeld, W, G, V, voor, tegen, punten, isVVV, verliespunten?] ] }`
