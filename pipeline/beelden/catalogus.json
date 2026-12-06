@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 140,
+ "_hoogste_id_ooit": 330,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -2285,6 +2285,3230 @@
    "datum": "1976-08-22",
    "bijschrift": "Filmbeelden van FC VVV – Roda JC (1-2), eredivisie, 22 augustus 1976 in De Koel (ruim 9 minuten). Doelpunten: Dick Nanninga 0-1, Stefan Kurcinac 1-1, Gerard van der Lem 1-2.",
    "bron": "Filmbeelden, herkomst nog aan te vullen"
+  },
+  {
+   "id": "b0141",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101805220245518231",
+   "datum": "2018-02-16",
+   "bijschrift": "Televisiebeelden van VVV - FC Groningen (1-1), 16 februari 2018, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 16 februari 2018 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-02-16",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0142",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130117866631",
+   "datum": "2012-05-02",
+   "bijschrift": "Televisiebeelden van Ajax - VVV (2-0), 2 mei 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 2 mei 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-05-02",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0143",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140120990031",
+   "datum": "2012-10-27",
+   "bijschrift": "Televisiebeelden van VVV - NAC Breda (1-4), 27 oktober 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 27 oktober 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-10-27",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0144",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101805240246627531",
+   "datum": "2018-02-24",
+   "bijschrift": "Televisiebeelden van VVV - Vitesse (2-2), 24 februari 2018, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 24 februari 2018 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-02-24",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0145",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101805210245048931",
+   "datum": "2018-01-27",
+   "bijschrift": "Televisiebeelden van NAC Breda - VVV (0-1), 27 januari 2018, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 27 januari 2018 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-01-27",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0146",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130112130431",
+   "datum": "2011-04-23",
+   "bijschrift": "Televisiebeelden van VVV - SC Heerenveen (2-2), 23 april 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 23 april 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-04-23",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0147",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140122970231",
+   "datum": "2013-01-25",
+   "bijschrift": "Televisiebeelden van VVV - AZ (1-4), 25 januari 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 25 januari 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-01-25",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0148",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140123241531",
+   "datum": "2013-02-15",
+   "bijschrift": "Televisiebeelden van NEC - VVV (1-2), 15 februari 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 15 februari 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-02-15",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0149",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140125900331",
+   "datum": "2013-04-12",
+   "bijschrift": "Televisiebeelden van VVV - PEC Zwolle (0-2), 12 april 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 12 april 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-04-12",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0150",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140125810631",
+   "datum": "2013-04-05",
+   "bijschrift": "Televisiebeelden van Feyenoord - VVV (1-0), 5 april 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 5 april 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-04-05",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0151",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140121460731",
+   "datum": "2012-11-30",
+   "bijschrift": "Televisiebeelden van PEC Zwolle - VVV (0-0), 30 november 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 30 november 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-11-30",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0152",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140119172531",
+   "datum": "2012-08-11",
+   "bijschrift": "Televisiebeelden van Heracles Almelo - VVV (1-1), 11 augustus 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 11 augustus 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-08-11",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0153",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120104214731",
+   "datum": "2009-08-22",
+   "bijschrift": "Televisiebeelden van VVV - FC Groningen (2-2), 22 augustus 2009, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 22 augustus 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-22",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0154",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120103045531",
+   "datum": "2009-09-26",
+   "bijschrift": "Televisiebeelden van FC Twente - VVV (2-1), 26 september 2009, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 26 september 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-09-26",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0155",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140119798431",
+   "datum": "2012-09-22",
+   "bijschrift": "Televisiebeelden van RKC Waalwijk - VVV (1-1), 22 september 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 22 september 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-09-22",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0156",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120107174631",
+   "datum": "2010-08-14",
+   "bijschrift": "Televisiebeelden van VVV - Heracles Almelo (1-0), 14 augustus 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 14 augustus 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-08-14",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0157",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130117194431",
+   "datum": "2012-03-17",
+   "bijschrift": "Televisiebeelden van VVV - NEC (0-2), 17 maart 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 17 maart 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-03-17",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0158",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140119312731",
+   "datum": "2012-08-25",
+   "bijschrift": "Televisiebeelden van VVV - ADO Den Haag (2-4), 25 augustus 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 25 augustus 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-08-25",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0159",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140125736331",
+   "datum": "2013-03-30",
+   "bijschrift": "Televisiebeelden van FC Utrecht - VVV (2-1), 30 maart 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 30 maart 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-03-30",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0160",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130113495731",
+   "datum": "2011-08-06",
+   "bijschrift": "Televisiebeelden van VVV - FC Utrecht (0-0), 6 augustus 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 6 augustus 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-06",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0161",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140119590731",
+   "datum": "2012-09-15",
+   "bijschrift": "Televisiebeelden van VVV - NEC (2-2), 15 september 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 15 september 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-09-15",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0162",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140121182131",
+   "datum": "2012-11-10",
+   "bijschrift": "Televisiebeelden van VVV - Willem II (4-1), 10 november 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 10 november 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-11-10",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0163",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140120526531",
+   "datum": "2012-10-06",
+   "bijschrift": "Televisiebeelden van Roda JC Kerkrade - VVV (3-0), 6 oktober 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 6 oktober 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-10-06",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0164",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120102668931",
+   "datum": "2009-08-29",
+   "bijschrift": "Televisiebeelden van NEC - VVV (1-1), 29 augustus 2009, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 29 augustus 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-29",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0165",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120104170431",
+   "datum": "2009-12-18",
+   "bijschrift": "Televisiebeelden van Heracles Almelo - VVV (1-0), 18 december 2009, in NOS Studio Sport van 19 december 2009.",
+   "bron": "NOS Studio Sport, 19 december 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-12-18",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0166",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120105239631",
+   "datum": "2010-02-27",
+   "bijschrift": "Televisiebeelden van Willem II - VVV (2-1), 27 februari 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 27 februari 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-02-27",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0167",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120105702731",
+   "datum": "2010-04-03",
+   "bijschrift": "Televisiebeelden van VVV - FC Twente (0-2), 3 april 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 3 april 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-04-03",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0168",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130109514231",
+   "datum": "2011-02-05",
+   "bijschrift": "Televisiebeelden van VVV - NAC Breda (3-0), 5 februari 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 5 februari 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-02-05",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0169",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130116660131",
+   "datum": "2012-02-11",
+   "bijschrift": "Televisiebeelden van VVV - FC Groningen (2-0), 11 februari 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 11 februari 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-02-11",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0170",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130116947831",
+   "datum": "2012-03-03",
+   "bijschrift": "Televisiebeelden van VVV - NAC Breda (2-1), 3 maart 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 3 maart 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-03-03",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0171",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140121273231",
+   "datum": "2012-11-17",
+   "bijschrift": "Televisiebeelden van Ajax - VVV (2-0), 17 november 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 17 november 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-11-17",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0172",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120107488631",
+   "datum": "2010-08-28",
+   "bijschrift": "Televisiebeelden van NAC Breda - VVV (2-0), 28 augustus 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 28 augustus 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-08-28",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0173",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120107649031",
+   "datum": "2010-09-11",
+   "bijschrift": "Televisiebeelden van VVV - FC Twente (1-2), 11 september 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 11 september 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-09-11",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0174",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120108218631",
+   "datum": "2010-10-16",
+   "bijschrift": "Televisiebeelden van VVV - AZ (0-1), 16 oktober 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 16 oktober 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-10-16",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0175",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130108392431",
+   "datum": "2010-10-30",
+   "bijschrift": "Televisiebeelden van VVV - FC Groningen (3-5), 30 oktober 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 30 oktober 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-10-30",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0176",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130109628831",
+   "datum": "2011-02-12",
+   "bijschrift": "Televisiebeelden van ADO Den Haag - VVV (3-0), 12 februari 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 12 februari 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-02-12",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0177",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130115968331",
+   "datum": "2011-12-17",
+   "bijschrift": "Televisiebeelden van NEC - VVV (2-0), 17 december 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 17 december 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-12-17",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0178",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130116751331",
+   "datum": "2012-02-18",
+   "bijschrift": "Televisiebeelden van De Graafschap - VVV (1-4), 18 februari 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 18 februari 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-02-18",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0179",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130117439131",
+   "datum": "2012-03-31",
+   "bijschrift": "Televisiebeelden van PSV - VVV (2-0), 31 maart 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 31 maart 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-03-31",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0180",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130117828031",
+   "datum": "2012-04-28",
+   "bijschrift": "Televisiebeelden van VVV - ADO Den Haag (2-1), 28 april 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 28 april 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-04-28",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0181",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140119244931",
+   "datum": "2012-08-18",
+   "bijschrift": "Televisiebeelden van VVV - FC Utrecht (1-3), 18 augustus 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 18 augustus 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-08-18",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0182",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140119393331",
+   "datum": "2012-09-02",
+   "bijschrift": "Televisiebeelden van FC Twente - VVV (1-0), 2 september 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 2 september 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-09-02",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0183",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140121720131",
+   "datum": "2012-12-15",
+   "bijschrift": "Televisiebeelden van FC Groningen - VVV (0-0), 15 december 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 15 december 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-12-15",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0184",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140123064831",
+   "datum": "2013-02-03",
+   "bijschrift": "Televisiebeelden van VVV - Ajax (0-3), 3 februari 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 3 februari 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-02-03",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0185",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140125455431",
+   "datum": "2013-03-09",
+   "bijschrift": "Televisiebeelden van Willem II - VVV (1-0), 9 maart 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 9 maart 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-03-09",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0186",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140125556731",
+   "datum": "2013-03-16",
+   "bijschrift": "Televisiebeelden van VVV - Heracles Almelo (0-2), 16 maart 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 16 maart 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-03-16",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0187",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120103513731",
+   "datum": "2009-10-30",
+   "bijschrift": "Televisiebeelden van VVV - NAC Breda (1-1), 30 oktober 2009, in NOS Studio Sport van 31 oktober 2009.",
+   "bron": "NOS Studio Sport, 31 oktober 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-10-30",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0188",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120103590831",
+   "datum": "2009-11-07",
+   "bijschrift": "Televisiebeelden van Vitesse - VVV (2-0), 7 november 2009, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 7 november 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-11-07",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0189",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120104937431",
+   "datum": "2010-02-07",
+   "bijschrift": "Televisiebeelden van VVV - Vitesse (2-0), 7 februari 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 7 februari 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-02-07",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0190",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130114254731",
+   "datum": "2011-09-17",
+   "bijschrift": "Televisiebeelden van VVV - SC Heerenveen (0-3), 17 september 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 17 september 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-09-17",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0191",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130115597431",
+   "datum": "2011-11-26",
+   "bijschrift": "Televisiebeelden van VVV - De Graafschap (1-2), 26 november 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 26 november 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-11-26",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0192",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120105633931",
+   "datum": "2010-03-28",
+   "bijschrift": "Televisiebeelden van VVV - PSV (2-4), 28 maart 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 28 maart 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-03-28",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0193",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120107892931",
+   "datum": "2010-09-26",
+   "bijschrift": "Televisiebeelden van VVV - De Graafschap (1-0), 26 september 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 26 september 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-09-26",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0194",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120108306931",
+   "datum": "2010-10-23",
+   "bijschrift": "Televisiebeelden van SC Heerenveen - VVV (2-0), 23 oktober 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 23 oktober 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-10-23",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0195",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130108470031",
+   "datum": "2010-11-05",
+   "bijschrift": "Televisiebeelden van Willem II - VVV (1-4), 5 november 2010, in NOS Studio Sport van 6 november 2010.",
+   "bron": "NOS Studio Sport, 6 november 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-11-05",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0196",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130117607631",
+   "datum": "2012-04-12",
+   "bijschrift": "Televisiebeelden van VVV - Vitesse (1-3), 12 april 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 12 april 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-04-12",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0197",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101712200236310531",
+   "datum": "2017-04-14",
+   "bijschrift": "Televisiebeelden van RKC Waalwijk - VVV (1-2), 14 april 2017, in Jeugdjournaal van 15 april 2017.",
+   "bron": "Jeugdjournaal, 15 april 2017 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-04-14",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0198",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120104683531",
+   "datum": "2010-01-24",
+   "bijschrift": "Televisiebeelden van VVV - Feyenoord (1-1), 24 januari 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 24 januari 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-01-24",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0199",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130114176031",
+   "datum": "2011-09-11",
+   "bijschrift": "Televisiebeelden van VVV - PSV (3-3), 11 september 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 11 september 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-09-11",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0200",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130115783231",
+   "datum": "2011-12-11",
+   "bijschrift": "Televisiebeelden van VVV - Roda JC Kerkrade (2-0), 11 december 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 11 december 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-12-11",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0201",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120102277531",
+   "datum": "2009-08-02",
+   "bijschrift": "Televisiebeelden van PSV - VVV (3-3), 2 augustus 2009, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 2 augustus 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-02",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0202",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120103192131",
+   "datum": "2009-10-04",
+   "bijschrift": "Televisiebeelden van SC Heerenveen - VVV (1-1), 4 oktober 2009, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 4 oktober 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-10-04",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0203",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120103428731",
+   "datum": "2009-10-24",
+   "bijschrift": "Televisiebeelden van Feyenoord - VVV (1-0), 24 oktober 2009, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 24 oktober 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-10-24",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0204",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120105047431",
+   "datum": "2010-02-14",
+   "bijschrift": "Televisiebeelden van Sparta Rotterdam - VVV (2-0), 14 februari 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 14 februari 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-02-14",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0205",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120105137731",
+   "datum": "2010-02-20",
+   "bijschrift": "Televisiebeelden van VVV - AZ (3-3), 20 februari 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 20 februari 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-02-20",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0206",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120105785331",
+   "datum": "2010-04-11",
+   "bijschrift": "Televisiebeelden van Ajax - VVV (7-0), 11 april 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 11 april 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-04-11",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0207",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130108358831",
+   "datum": "2010-10-27",
+   "bijschrift": "Televisiebeelden van Feyenoord - VVV (3-0), 27 oktober 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 27 oktober 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-10-27",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0208",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130108733631",
+   "datum": "2010-11-28",
+   "bijschrift": "Televisiebeelden van VVV - Ajax (0-2), 28 november 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 28 november 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-11-28",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0209",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130108888231",
+   "datum": "2010-12-10",
+   "bijschrift": "Televisiebeelden van Heracles Almelo - VVV (2-2), 10 december 2010, in NOS Studio Sport van 11 december 2010.",
+   "bron": "NOS Studio Sport, 11 december 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-12-10",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0210",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130110071031",
+   "datum": "2011-03-05",
+   "bijschrift": "Televisiebeelden van Vitesse - VVV (2-0), 5 maart 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 5 maart 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-03-05",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0211",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130110324831",
+   "datum": "2011-03-19",
+   "bijschrift": "Televisiebeelden van VVV - Willem II (0-0), 19 maart 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 19 maart 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-03-19",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0212",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130111264931",
+   "datum": "2011-04-09",
+   "bijschrift": "Televisiebeelden van VVV - NEC (1-4), 9 april 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 9 april 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-04-09",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0213",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130113877431",
+   "datum": "2011-08-21",
+   "bijschrift": "Televisiebeelden van VVV - Ajax (2-2), 21 augustus 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 21 augustus 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-21",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0214",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130117752331",
+   "datum": "2012-04-22",
+   "bijschrift": "Televisiebeelden van AZ - VVV (2-1), 22 april 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 22 april 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-04-22",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0215",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140119953731",
+   "datum": "2012-09-30",
+   "bijschrift": "Televisiebeelden van VVV - PSV (0-6), 30 september 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 30 september 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-09-30",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0216",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140121367731",
+   "datum": "2012-11-24",
+   "bijschrift": "Televisiebeelden van VVV - SC Heerenveen (1-1), 24 november 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 24 november 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-11-24",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0217",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140123450631",
+   "datum": "2013-03-02",
+   "bijschrift": "Televisiebeelden van PSV - VVV (2-0), 2 maart 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 2 maart 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-03-02",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0218",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608060046962731",
+   "datum": "1988-10-07",
+   "bijschrift": "Televisiebeelden van VVV - MVV (1-1), 7 oktober 1988, in Brandpunt.",
+   "bron": "Brandpunt, 7 oktober 1988 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-10-07",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0219",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120104858831",
+   "datum": "2010-02-02",
+   "bijschrift": "Televisiebeelden van VVV - SC Heerenveen (3-1), 2 februari 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 2 februari 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-02-02",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0220",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130114920431",
+   "datum": "2011-10-16",
+   "bijschrift": "Televisiebeelden van Feyenoord - VVV (4-0), 16 oktober 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 16 oktober 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-10-16",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0221",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120102963231",
+   "datum": "2009-09-20",
+   "bijschrift": "Televisiebeelden van VVV - Ajax (0-4), 20 september 2009, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 20 september 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-09-20",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0222",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120105555031",
+   "datum": "2010-03-21",
+   "bijschrift": "Televisiebeelden van ADO Den Haag - VVV (0-0), 21 maart 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 21 maart 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-03-21",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0223",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120107427231",
+   "datum": "2010-08-22",
+   "bijschrift": "Televisiebeelden van VVV - ADO Den Haag (2-3), 22 augustus 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 22 augustus 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-08-22",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0224",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120107783831",
+   "datum": "2010-09-19",
+   "bijschrift": "Televisiebeelden van FC Utrecht - VVV (3-2), 19 september 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 19 september 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-09-19",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0225",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130109357631",
+   "datum": "2011-01-23",
+   "bijschrift": "Televisiebeelden van VVV - PSV (0-3), 23 januari 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 23 januari 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-01-23",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0226",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130111170531",
+   "datum": "2011-04-03",
+   "bijschrift": "Televisiebeelden van FC Groningen - VVV (3-2), 3 april 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 3 april 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-04-03",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0227",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130113957831",
+   "datum": "2011-08-27",
+   "bijschrift": "Televisiebeelden van FC Twente - VVV (4-1), 27 augustus 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 27 augustus 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-27",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0228",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130116561631",
+   "datum": "2012-02-04",
+   "bijschrift": "Televisiebeelden van Excelsior - VVV (3-1), 4 februari 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 4 februari 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-02-04",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0229",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130116851131",
+   "datum": "2012-02-25",
+   "bijschrift": "Televisiebeelden van VVV - Heracles Almelo (3-1), 25 februari 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 25 februari 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-02-25",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0230",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140122805031",
+   "datum": "2013-01-19",
+   "bijschrift": "Televisiebeelden van NAC Breda - VVV (1-0), 19 januari 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 19 januari 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-01-19",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0231",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140126017431",
+   "datum": "2013-04-21",
+   "bijschrift": "Televisiebeelden van VVV - FC Twente (2-2), 21 april 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 21 april 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-04-21",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0232",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120103885031",
+   "datum": "2009-11-28",
+   "bijschrift": "Televisiebeelden van AZ - VVV (2-0), 28 november 2009, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 28 november 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-11-28",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0233",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130114343931",
+   "datum": "2011-09-24",
+   "bijschrift": "Televisiebeelden van ADO Den Haag - VVV (2-0), 24 september 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 24 september 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-09-24",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0234",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130114495231",
+   "datum": "2011-10-02",
+   "bijschrift": "Televisiebeelden van VVV - AZ (1-3), 2 oktober 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 2 oktober 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-10-02",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0235",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130115027231",
+   "datum": "2011-10-22",
+   "bijschrift": "Televisiebeelden van VVV - RKC Waalwijk (4-1), 22 oktober 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 22 oktober 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-10-22",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0236",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120102337831",
+   "datum": "2009-08-09",
+   "bijschrift": "Televisiebeelden van VVV - ADO Den Haag (2-2), 9 augustus 2009, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 9 augustus 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-09",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0237",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120102406131",
+   "datum": "2009-08-16",
+   "bijschrift": "Televisiebeelden van FC Utrecht - VVV (2-2), 16 augustus 2009, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 16 augustus 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-16",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0238",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120102819331",
+   "datum": "2009-09-13",
+   "bijschrift": "Televisiebeelden van VVV - Heracles Almelo (1-0), 13 september 2009, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 13 september 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-09-13",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0239",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130117353031",
+   "datum": "2012-03-24",
+   "bijschrift": "Televisiebeelden van SC Heerenveen - VVV (4-1), 24 maart 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 24 maart 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-03-24",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0240",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140120831331",
+   "datum": "2012-10-21",
+   "bijschrift": "Televisiebeelden van VVV - Feyenoord (2-3), 21 oktober 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 21 oktober 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-10-21",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0241",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120105469331",
+   "datum": "2010-03-13",
+   "bijschrift": "Televisiebeelden van VVV - FC Utrecht (0-1), 13 maart 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 13 maart 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-03-13",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0242",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130108568031",
+   "datum": "2010-11-14",
+   "bijschrift": "Televisiebeelden van VVV - Vitesse (1-5), 14 november 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 14 november 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-11-14",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0243",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130109433031",
+   "datum": "2011-01-29",
+   "bijschrift": "Televisiebeelden van AZ - VVV (6-1), 29 januari 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 29 januari 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-01-29",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0244",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130109892431",
+   "datum": "2011-02-20",
+   "bijschrift": "Televisiebeelden van Ajax - VVV (1-0), 20 februari 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 20 februari 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-02-20",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0245",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130110237431",
+   "datum": "2011-03-13",
+   "bijschrift": "Televisiebeelden van FC Twente - VVV (2-1), 13 maart 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 13 maart 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-03-13",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0246",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120103805031",
+   "datum": "2009-11-22",
+   "bijschrift": "Televisiebeelden van VVV - Sparta Rotterdam (5-0), 22 november 2009, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 22 november 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-11-22",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0247",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130115513531",
+   "datum": "2011-11-20",
+   "bijschrift": "Televisiebeelden van FC Groningen - VVV (2-1), 20 november 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 20 november 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-11-20",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0248",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120103352531",
+   "datum": "2009-10-18",
+   "bijschrift": "Televisiebeelden van VVV-Venlo - Roda JC (1-1), 18 oktober 2009, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 18 oktober 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-10-18",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0249",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130116470631",
+   "datum": "2012-01-29",
+   "bijschrift": "Televisiebeelden van RKC Waalwijk - VVV (4-0), 29 januari 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 29 januari 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-01-29",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0250",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140121098931",
+   "datum": "2012-11-04",
+   "bijschrift": "Televisiebeelden van AZ - VVV (1-2), 4 november 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 4 november 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-11-04",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0251",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140121871131",
+   "datum": "2012-12-23",
+   "bijschrift": "Televisiebeelden van VVV - Roda JC Kerkrade (2-4), 23 december 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 23 december 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-12-23",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0252",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140123171431",
+   "datum": "2013-02-09",
+   "bijschrift": "Televisiebeelden van SC Heerenveen - VVV (2-2), 9 februari 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 9 februari 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-02-09",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0253",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140123344131",
+   "datum": "2013-02-23",
+   "bijschrift": "Televisiebeelden van VVV - RKC Waalwijk (1-0), 23 februari 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 23 februari 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-02-23",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0254",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120105339931",
+   "datum": "2010-03-07",
+   "bijschrift": "Televisiebeelden van FC Groningen - VVV (1-0), 7 maart 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 7 maart 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-03-07",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0255",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120104815231",
+   "datum": "2010-01-30",
+   "bijschrift": "Televisiebeelden van NAC Breda - VVV (2-0), 30 januari 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 30 januari 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-01-30",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0256",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130116390531",
+   "datum": "2012-01-22",
+   "bijschrift": "Televisiebeelden van VVV - Feyenoord (2-1), 22 januari 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 22 januari 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-01-22",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0257",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130117639531",
+   "datum": "2012-04-15",
+   "bijschrift": "Televisiebeelden van FC Utrecht - VVV (4-2), 15 april 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 15 april 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-04-15",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0258",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140126088631",
+   "datum": "2013-04-27",
+   "bijschrift": "Televisiebeelden van ADO Den Haag - VVV (1-1), 27 april 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 27 april 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-04-27",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0259",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120107991631",
+   "datum": "2010-10-03",
+   "bijschrift": "Televisiebeelden van PSV - VVV (3-0), 3 oktober 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 3 oktober 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-10-03",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0260",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101712200236173631",
+   "datum": "2017-04-14",
+   "bijschrift": "Televisiebeelden van RKC Waalwijk - VVV (1-2), 14 april 2017, in NOS Journaal (13 uur) van 15 april 2017.",
+   "bron": "NOS Journaal (13 uur), 15 april 2017 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-04-14"
+    }
+   ]
+  },
+  {
+   "id": "b0261",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130117081531",
+   "datum": "2012-03-09",
+   "bijschrift": "Televisiebeelden van Roda JC Kerkrade - VVV (3-1), 9 maart 2012, in NOS Sportjournaal.",
+   "bron": "NOS Sportjournaal, 9 maart 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-03-09",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0262",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130109974731",
+   "datum": "2011-02-25",
+   "bijschrift": "Televisiebeelden van VVV - Excelsior (1-0), 25 februari 2011, in NOS Studio Sport van 26 februari 2011.",
+   "bron": "NOS Studio Sport, 26 februari 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-02-25",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0263",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130111352131",
+   "datum": "2011-04-16",
+   "bijschrift": "Televisiebeelden van Roda JC Kerkrade - VVV (5-2), 16 april 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 16 april 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-04-16",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0264",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140121606831",
+   "datum": "2012-12-09",
+   "bijschrift": "Televisiebeelden van VVV - Vitesse (3-1), 9 december 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 9 december 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-12-09",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0265",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120106131831",
+   "datum": "2010-05-02",
+   "bijschrift": "Televisiebeelden van RKC Waalwijk - VVV (1-2), 2 mei 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 2 mei 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-05-02",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0266",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130108921531",
+   "datum": "2010-12-14",
+   "bijschrift": "Televisiebeelden van VVV - Roda JC Kerkrade (0-4), 14 december 2010, in Nieuwsuur.",
+   "bron": "Nieuwsuur, 14 december 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-12-14",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0267",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101712160234659631",
+   "datum": "2017-04-14",
+   "bijschrift": "Televisiebeelden van RKC Waalwijk - VVV (1-2), 14 april 2017, in NOS Journaal (20 uur) van 15 april 2017.",
+   "bron": "NOS Journaal (20 uur), 15 april 2017 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-04-14"
+    }
+   ]
+  },
+  {
+   "id": "b0268",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140126255431",
+   "datum": "2013-05-05",
+   "bijschrift": "Televisiebeelden van VVV - FC Groningen (0-0), 5 mei 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 5 mei 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-05-05",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0269",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130109303931",
+   "datum": "2011-01-19",
+   "bijschrift": "Televisiebeelden van VVV - FC Utrecht (1-2), 19 januari 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 19 januari 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-01-19",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0270",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130112228331",
+   "datum": "2011-05-01",
+   "bijschrift": "Televisiebeelden van VVV - Feyenoord (3-2), 1 mei 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 1 mei 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-05-01",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0271",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130108360831",
+   "datum": "2010-10-27",
+   "bijschrift": "Televisiebeelden van Feyenoord - VVV (3-0), 27 oktober 2010, in NOS Journaal (9 uur) van 28 oktober 2010.",
+   "bron": "NOS Journaal (9 uur), 28 oktober 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-10-27"
+    }
+   ]
+  },
+  {
+   "id": "b0272",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140126352331",
+   "datum": "2013-05-12",
+   "bijschrift": "Televisiebeelden van Vitesse - VVV (0-1), 12 mei 2013, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 12 mei 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-05-12",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0273",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130108641731",
+   "datum": "2010-11-20",
+   "bijschrift": "Televisiebeelden van Excelsior - VVV (1-0), 20 november 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 20 november 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-11-20",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0274",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130117921931",
+   "datum": "2012-05-06",
+   "bijschrift": "Televisiebeelden van VVV - FC Twente (4-2), 6 mei 2012, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 6 mei 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-05-06",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0275",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120105862931",
+   "datum": "2010-04-18",
+   "bijschrift": "Televisiebeelden van VVV - NEC (2-0), 18 april 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 18 april 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-04-18",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0276",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130112526031",
+   "datum": "2011-05-15",
+   "bijschrift": "Televisiebeelden van De Graafschap - VVV (1-0), 15 mei 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 15 mei 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-05-15",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0277",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050039987631",
+   "datum": "1987-04-20",
+   "bijschrift": "Televisiebeelden van Roda JC - VVV (1-1), 20 april 1987, in Sportpanorama van 21 april 1987.",
+   "bron": "Sportpanorama, 21 april 1987 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-04-20",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0278",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101908170260575131",
+   "datum": "2019-08-17",
+   "bijschrift": "Televisiebeelden van VVV - Ajax (1-4), 17 augustus 2019, in NOS Studio Sport Eredivisie.",
+   "bron": "NOS Studio Sport Eredivisie, 17 augustus 2019 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-08-17",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0279",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101910060261728231",
+   "datum": "2019-10-06",
+   "bijschrift": "Televisiebeelden van PSV - VVV (4-1), 6 oktober 2019, in NOS Studio Sport Eredivisie.",
+   "bron": "NOS Studio Sport Eredivisie, 6 oktober 2019 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-10-06",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0280",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101911090262719231",
+   "datum": "2019-11-09",
+   "bijschrift": "Televisiebeelden van Heracles Almelo - VVV (6-1), 9 november 2019, in NOS Studio Sport Eredivisie.",
+   "bron": "NOS Studio Sport Eredivisie, 9 november 2019 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-11-09",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0281",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101908250260691031",
+   "datum": "2019-08-25",
+   "bijschrift": "Televisiebeelden van FC Utrecht - VVV (1-2), 25 augustus 2019, in NOS Studio Sport Eredivisie.",
+   "bron": "NOS Studio Sport Eredivisie, 25 augustus 2019 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-08-25",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0282",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101908310260822631",
+   "datum": "2019-08-31",
+   "bijschrift": "Televisiebeelden van ADO Den Haag - VVV (1-0), 31 augustus 2019, in NOS Studio Sport Eredivisie.",
+   "bron": "NOS Studio Sport Eredivisie, 31 augustus 2019 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-08-31",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0283",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101909210261336931",
+   "datum": "2019-09-21",
+   "bijschrift": "Televisiebeelden van Willem II - VVV (1-0), 21 september 2019, in NOS Studio Sport Eredivisie.",
+   "bron": "NOS Studio Sport Eredivisie, 21 september 2019 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-09-21",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0284",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101910260262244231",
+   "datum": "2019-10-26",
+   "bijschrift": "Televisiebeelden van Fortuna Sittard - VVV (4-1), 26 oktober 2019, in NOS Studio Sport Eredivisie.",
+   "bron": "NOS Studio Sport Eredivisie, 26 oktober 2019 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-10-26",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0285",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101909280261530331",
+   "datum": "2019-09-28",
+   "bijschrift": "Televisiebeelden van VVV - SC Heerenveen (0-3), 28 september 2019, in NOS Studio Sport Eredivisie.",
+   "bron": "NOS Studio Sport Eredivisie, 28 september 2019 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-09-28",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0286",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101911030262563131",
+   "datum": "2019-11-03",
+   "bijschrift": "Televisiebeelden van VVV - Feyenoord (0-3), 3 november 2019, in NOS Studio Sport Eredivisie.",
+   "bron": "NOS Studio Sport Eredivisie, 3 november 2019 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-11-03",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0287",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608060041965531",
+   "datum": "1992-11-28",
+   "bijschrift": "Televisiebeelden van VVV - SC Heracles (3-2), 28 november 1992, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 28 november 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-11-28",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0288",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050039649531",
+   "datum": "1987-12-06",
+   "bijschrift": "Televisiebeelden van VVV - Willem II (1-1), 6 december 1987, in Sportpanorama van 7 december 1987.",
+   "bron": "Sportpanorama, 7 december 1987 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-12-06",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0289",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608060041987831",
+   "datum": "1992-11-21",
+   "bijschrift": "Televisiebeelden van Haarlem - VVV (0-1), 21 november 1992, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 21 november 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-11-21",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0290",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608040029420331",
+   "datum": "1991-11-16",
+   "bijschrift": "Televisiebeelden van VVV - BVV Den Bosch (1-1), 16 november 1991, in Voetbal Plus van 17 november 1991.",
+   "bron": "Voetbal Plus, 17 november 1991 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-11-16",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0291",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608060041989931",
+   "datum": "1993-04-03",
+   "bijschrift": "Televisiebeelden van NEC - VVV (2-1), 3 april 1993, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 3 april 1993 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-04-03",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0292",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040797031",
+   "datum": "1992-12-06",
+   "bijschrift": "Televisiebeelden van RBC - VVV (5-1), 6 december 1992, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 6 december 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-12-06",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0293",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608060041982031",
+   "datum": "1993-02-13",
+   "bijschrift": "Televisiebeelden van SC Heerenveen - VVV (3-2), 13 februari 1993, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 13 februari 1993 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-02-13",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0294",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040793231",
+   "datum": "1993-12-05",
+   "bijschrift": "Televisiebeelden van VVV - Cambuur Leeuwarden (1-0), 5 december 1993, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 5 december 1993 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-12-05",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0295",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608040029435031",
+   "datum": "1993-10-24",
+   "bijschrift": "Televisiebeelden van Sparta - VVV (2-2), 24 oktober 1993, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 24 oktober 1993 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-10-24",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0296",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040603031",
+   "datum": "1993-08-15",
+   "bijschrift": "Televisiebeelden van FC Twente - VVV (3-0), 15 augustus 1993, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 15 augustus 1993 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-08-15",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0297",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040792631",
+   "datum": "1993-12-12",
+   "bijschrift": "Televisiebeelden van RKC - VVV (1-2), 12 december 1993, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 12 december 1993 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-12-12",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0298",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040792831",
+   "datum": "1993-11-19",
+   "bijschrift": "Televisiebeelden van VVV - FC Utrecht (1-1), 19 november 1993, in NOS Studio Sport van 21 november 1993.",
+   "bron": "NOS Studio Sport, 21 november 1993 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-11-19",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0299",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040789631",
+   "datum": "1993-10-03",
+   "bijschrift": "Televisiebeelden van Ajax - VVV (2-0), 3 oktober 1993, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 3 oktober 1993 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-10-03",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0300",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040710231",
+   "datum": "1996-03-09",
+   "bijschrift": "Televisiebeelden van VVV - Cambuur Leeuwarden (4-2), 9 maart 1996, in NOS Studio Sport van 10 maart 1996.",
+   "bron": "NOS Studio Sport, 10 maart 1996 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1996-03-09",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0301",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040702831",
+   "datum": "1993-11-06",
+   "bijschrift": "Televisiebeelden van PSV - VVV (3-2), 6 november 1993, in NOS Studio Sport van 7 november 1993.",
+   "bron": "NOS Studio Sport, 7 november 1993 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-11-06",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0302",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040794331",
+   "datum": "1992-12-13",
+   "bijschrift": "Televisiebeelden van ADO Den Haag - VVV (1-0), 13 december 1992, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 13 december 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-12-13",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0303",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050039803931",
+   "datum": "1986-03-16",
+   "bijschrift": "Televisiebeelden van VVV - FC Den Bosch (3-1), 16 maart 1986, in Brandpunt.",
+   "bron": "Brandpunt, 16 maart 1986 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1986-03-16",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0304",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040596131",
+   "datum": "1993-09-05",
+   "bijschrift": "Televisiebeelden van FC Groningen - VVV (0-3), 5 september 1993, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 5 september 1993 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-09-05",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0305",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040788131",
+   "datum": "1993-05-16",
+   "bijschrift": "Televisiebeelden van VVV - RBC (4-1), 16 mei 1993, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 16 mei 1993 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-05-16",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0306",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608060041105231",
+   "datum": "1994-03-26",
+   "bijschrift": "Televisiebeelden van VVV - Sparta (1-4), 26 maart 1994, in NOS Studio Sport van 27 maart 1994.",
+   "bron": "NOS Studio Sport, 27 maart 1994 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1994-03-26",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0307",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608060041091731",
+   "datum": "1994-02-05",
+   "bijschrift": "Televisiebeelden van VVV - FC Groningen (1-3), 5 februari 1994, in NOS Studio Sport van 6 februari 1994.",
+   "bron": "NOS Studio Sport, 6 februari 1994 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1994-02-05",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0308",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040791431",
+   "datum": "1994-01-30",
+   "bijschrift": "Televisiebeelden van FC Volendam - VVV (1-1), 30 januari 1994, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 30 januari 1994 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1994-01-30",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0309",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608060046894431",
+   "datum": "1985-11-09",
+   "bijschrift": "Televisiebeelden van NEC - VVV (1-0), 9 november 1985, in Brandpunt van 10 november 1985.",
+   "bron": "Brandpunt, 10 november 1985 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1985-11-09",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0310",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040788431",
+   "datum": "1994-03-19",
+   "bijschrift": "Televisiebeelden van MVV - VVV (0-0), 19 maart 1994, in NOS Studio Sport van 20 maart 1994.",
+   "bron": "NOS Studio Sport, 20 maart 1994 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1994-03-19",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0311",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040688131",
+   "datum": "1994-04-04",
+   "bijschrift": "Televisiebeelden van Vitesse - VVV (4-0), 4 april 1994, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 4 april 1994 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1994-04-04",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0312",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040785431",
+   "datum": "1994-04-23",
+   "bijschrift": "Televisiebeelden van VVV - Roda JC (2-2), 23 april 1994, in NOS Studio Sport van 24 april 1994.",
+   "bron": "NOS Studio Sport, 24 april 1994 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1994-04-23",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0313",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040787931",
+   "datum": "1994-05-01",
+   "bijschrift": "Televisiebeelden van Cambuur Leeuwarden - VVV (2-1), 1 mei 1994, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 1 mei 1994 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1994-05-01",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0314",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050039616631",
+   "datum": "1991-11-10",
+   "bijschrift": "Televisiebeelden van VVV - Ajax (0-4), 10 november 1991, in Sport op 1 van 11 november 1991.",
+   "bron": "Sport op 1, 11 november 1991 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-11-10",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0315",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040789031",
+   "datum": "1994-01-16",
+   "bijschrift": "Televisiebeelden van Feyenoord - VVV (5-0), 16 januari 1994, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 16 januari 1994 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1994-01-16",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0316",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040790331",
+   "datum": "1994-02-19",
+   "bijschrift": "Televisiebeelden van Go Ahead Eagles - VVV (2-0), 19 februari 1994, in NOS Studio Sport van 20 februari 1994.",
+   "bron": "NOS Studio Sport, 20 februari 1994 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1994-02-19",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0317",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608040029420431",
+   "datum": "1992-02-15",
+   "bijschrift": "Televisiebeelden van PSV - VVV (4-0), 15 februari 1992, in Voetbal Plus van 16 februari 1992.",
+   "bron": "Voetbal Plus, 16 februari 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-02-15",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0318",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040622631",
+   "datum": "1995-06-10",
+   "bijschrift": "Televisiebeelden van Go Ahead Eagles - VVV (3-2), 10 juni 1995, in NOS Studio Sport van 11 juni 1995.",
+   "bron": "NOS Studio Sport, 11 juni 1995 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1995-06-10",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0319",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120105635331",
+   "datum": "2010-03-28",
+   "bijschrift": "Televisiebeelden van VVV - PSV (2-4), 28 maart 2010, in NOS Studio Voetbal.",
+   "bron": "NOS Studio Voetbal, 28 maart 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-03-28"
+    }
+   ]
+  },
+  {
+   "id": "b0320",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608040029434731",
+   "datum": "1994-03-05",
+   "bijschrift": "Televisiebeelden van Willem II - VVV (3-0), 5 maart 1994, in NOS Studio Sport van 6 maart 1994.",
+   "bron": "NOS Studio Sport, 6 maart 1994 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1994-03-05",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0321",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050039605731",
+   "datum": "1992-01-12",
+   "bijschrift": "Televisiebeelden van Vitesse - VVV (6-1), 12 januari 1992, in Sport op 1 van 13 januari 1992.",
+   "bron": "Sport op 1, 13 januari 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-01-12",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0322",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608050040717231",
+   "datum": "1995-12-10",
+   "bijschrift": "Televisiebeelden van Haarlem - VVV (0-2), 10 december 1995, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 10 december 1995 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1995-12-10",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0323",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120102964931",
+   "datum": "2009-09-20",
+   "bijschrift": "Televisiebeelden van VVV - Ajax (0-4), 20 september 2009, in NOS Studio Voetbal.",
+   "bron": "NOS Studio Voetbal, 20 september 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-09-20"
+    }
+   ]
+  },
+  {
+   "id": "b0324",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120103354231",
+   "datum": "2009-10-18",
+   "bijschrift": "Televisiebeelden van VVV-Venlo - Roda JC (1-1), 18 oktober 2009, in NOS Studio Voetbal.",
+   "bron": "NOS Studio Voetbal, 18 oktober 2009 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-10-18"
+    }
+   ]
+  },
+  {
+   "id": "b0325",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608110095188031",
+   "datum": "2007-12-15",
+   "bijschrift": "Televisiebeelden van FC Twente - VVV (1-1), 15 december 2007, in NOS Studio Voetbal van 16 december 2007.",
+   "bron": "NOS Studio Voetbal, 16 december 2007 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-12-15",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0326",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608040029786731",
+   "datum": "1995-12-23",
+   "bijschrift": "Televisiebeelden van VVV - Telstar (0-0), 23 december 1995, in NOS Studio Sport van 24 december 1995.",
+   "bron": "NOS Studio Sport, 24 december 1995 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1995-12-23",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0327",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608040029898431",
+   "datum": "1995-09-30",
+   "bijschrift": "Televisiebeelden van Emmen - VVV (1-1), 30 september 1995, in NOS Studio Sport van 1 oktober 1995.",
+   "bron": "NOS Studio Sport, 1 oktober 1995 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1995-09-30",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0328",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608060043686931",
+   "datum": "1972-12-10",
+   "bijschrift": "Televisiebeelden van Elinkwijk - VVV (2-0), 10 december 1972, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 10 december 1972 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1972-12-10",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0329",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608120107095831",
+   "datum": "2010-08-07",
+   "bijschrift": "Televisiebeelden van NEC - VVV (1-0), 7 augustus 2010, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 7 augustus 2010 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-08-07",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0330",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130113726831",
+   "datum": "2011-08-13",
+   "bijschrift": "Televisiebeelden van Vitesse - VVV (4-0), 13 augustus 2011, in NOS Studio Sport.",
+   "bron": "NOS Studio Sport, 13 augustus 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-13",
+     "hoofd": true
+    }
+   ]
   }
  ]
 }
