@@ -18,27 +18,33 @@
    "naam": "SC VVV '03",
    "volledig": "Sportclub VVV '03",
    "van": "1954-11-26",
-   "tot": "1955",
+   "tot": "1955-08",
    "bronnen": [
     "nl.wikipedia.org – VVV-Venlo",
     "venlonaren.net – 112 jaar VVV deel 2",
     "de.wikipedia.org – VVV-Venlo (fusie met Sportclub Venlo '54 bij de invoering van het betaald voetbal)",
-    "opgave redactie (fusiedatum 26 november 1954)"
+    "Dagblad voor Noord-Limburg 1954-11-27 (fusievergadering 26 november 1954: 'Sportclub VVV '03')",
+    "Gazet van Limburg 1954-11-29 ('Sportclub VVV 1903')",
+    "De Volkskrant 1955-08-08 (naam wordt weer VVV bij aanneming reorganisatie)",
+    "Limburgsch Dagblad 1955-08-11 (reorganisatie bekrachtigd)"
    ],
-   "notitie": "Fusie met Sportclub Venlo '54. Die club was in 1954 opgericht om betaald voetbal te spelen in de nieuwe bond NBVB (de KNVB was toen nog tegen betaald voetbal), speelde op Sportpark De Berckt in Venlo en speelde op 14 augustus 1954 de eerste betaald-voetbalwedstrijd. Op 25 november 1954 ging de NBVB op in de KNVB; op 26 november 1954 fuseerde Sportclub Venlo '54 met VVV. Volgens de bronnen heette de club daarna kort SC VVV '03 (de.wikipedia: SC VVV-Venlo) en al snel weer VVV; de exacte datum van die terugkeer is onbekend.",
-   "zeker": false,
-   "datum_notitie": "Fusiedatum 26-11-1954 volgens opgave van de redactie; einde van de naam onbekend (hier 1955)."
+   "notitie": "Fusie met Sportclub Venlo '54. Die club was in 1954 opgericht om betaald voetbal te spelen in de nieuwe bond NBVB, speelde op Sportpark De Berckt in Baarlo en speelde op 14 augustus 1954 de eerste betaald-voetbalwedstrijd. Op 25 november 1954 ging de NBVB op in de KNVB; op vrijdag 26 november 1954 stemde de ledenvergadering van VVV (128 voor) in met de combinatie. De afdeling betaald voetbal heette Sportclub VVV '03 en speelde in blauw-wit (de amateurs bleven geel-zwart), beurtelings op De Berckt en aan de Kraal. Na een slepend conflict met de aandeelhouders van Sportclub Venlo '54 werd in augustus 1955 een reorganisatie aangenomen: VVV nam de meerderheid van de aandelen over en de naam werd weer VVV, in de oude geel-zwarte kleuren.",
+   "zeker": true,
+   "datum_notitie": "Naamswijziging terug naar VVV aangenomen op de buitengewone ledenvergadering van woensdag 10 augustus 1955 (De Volkskrant 08-08 en Limburgsch Dagblad 11-08-1955)."
   },
   {
    "naam": "VVV",
    "volledig": "Venlosche Voetbal Vereniging",
-   "van": "1955",
+   "van": "1955-08",
    "tot": "1966-07-01",
    "bronnen": [
     "nl.wikipedia.org – VVV-Venlo",
     "venlonaren.net – 112 jaar VVV deel 2",
-    "vi.nl – Historie VVV Venlo"
-   ]
+    "vi.nl – Historie VVV Venlo",
+    "De Volkskrant 1955-08-08",
+    "Limburgsch Dagblad 1955-08-11"
+   ],
+   "datum_notitie": "Vanaf de reorganisatie van 10 augustus 1955."
   },
   {
    "naam": "FC VVV",

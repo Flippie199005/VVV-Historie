@@ -89,9 +89,9 @@
      "p": "Knodel"
     }
    ],
-   "lu_bron": "Venlosche Courant 1954-09-06 (tien spelers genoemd)",
+   "lu_bron": "Dagblad voor Noord-Limburg 1954-09-06 (tien spelers genoemd)",
    "note": "Competitiestart in motregen op een glad veld; RBC speelde met rugnummers. Al in de eerste minuut 1-0: een zwakke bal van Lommen en getreuzel van W. Heger, linksbinnen Bruynicks scoorde. Na een half uur 2-0 door rechtsbinnen Vermunt uit een doelworsteling. Piet Gubbels speelde weer mee. Van Rooij kreeg een trap van linksback Van Loon en werd in de rust vervangen door H. Nijholt. Scheidsrechter Verkerk (veel kritiek op zijn leiding) stuurde RBC-rechtshalf Knodel van het veld toen die Schatorjé natrapte (minuut niet genoemd, geschat), en later ook de RBC-grensrechter die protesteerde tegen de 2-1. Jac. Gubbels maakte tien minuten voor tijd 2-1 op aangeven van Schatorjé. Vermunt schoot daarna nog tegen de binnenkant van de paal. RBC-keeper: Van Osta.",
-   "extra_bron2": "Venlosche Courant 1954-09-06",
+   "extra_bron2": "Dagblad voor Noord-Limburg 1954-09-06",
    "lu_notitie": "Venlosche Courant 6 september 1954 ('Twee man naar de kleedkamer'): tien VVV-spelers genoemd, de elfde niet. 'W. Heger' (in de verdediging) = Willy Heger; H. Nijholt viel in de rust in voor de geblesseerde Van Rooij."
   },
   {
@@ -177,10 +177,10 @@
      "I66"
     ]
    ],
-   "lu_bron": "Venlosche Courant 1954-09-13; Gijs Nass van de wedstrijdfoto",
+   "lu_bron": "Dagblad voor Noord-Limburg 1954-09-13; Gijs Nass van de wedstrijdfoto",
    "lu_notitie": "De krant noemt Tilmans, Lommen, Steegh, Willy Heger sr., 'de jonge Heger' (Wiel Heger), Klaassens, Jan Schatorjé, A. Nijholt, H. Nijholt (rechtsbuiten) en Jac. Gubbels; Gijs Nass (nummer 6) staat op de wedstrijdfoto. 'A. Nijholt' = Boy Nijholt (volgens nl.wikipedia 1 duel en 1 doelpunt in dit najaar). Schatorjé viel ruim 20 minuten na rust geblesseerd uit voor 'A. de Meulemeester' – hier Henk de Meulemeester, zoals in de selectie en het Feyenoord-duel van de Zilveren Bal.",
    "note": "Tamme wedstrijd tegen een matig spelend Limburgia. Na 10 minuten 0-1: uit een scrimmage na een schot van Schatorjé schoot A. (Boy) Nijholt raak. Na 20 minuten maakte linksbuiten Van Lubeck 1-1 na getreuzel van Lommen; daarna 2-1 door de centervoor van Limburgia. In de tweede helft was Limburgia-keeper Jacobs in uitstekende vorm. Schatorjé moest ruim 20 minuten na rust geblesseerd van het veld (net als Van Rooij enkele weken uitgeschakeld). De 3-1 viel in een periode van VVV-overwicht, toen linksback Steegh over de bal maaide. Minuten van de tweede en derde Limburgia-goal niet genoemd (geschat).",
-   "extra_bron2": "Venlosche Courant 1954-09-13"
+   "extra_bron2": "Dagblad voor Noord-Limburg 1954-09-13"
   },
   {
    "d": "1954-09-19",
@@ -188,7 +188,93 @@
    "h": 1,
    "o": "EBOH",
    "gf": 2,
-   "ga": 5
+   "ga": 5,
+   "ht": "1-2",
+   "a": 3000,
+   "goals": [
+    [
+     "14",
+     1,
+     "Coy Koopal"
+    ],
+    [
+     "16",
+     0,
+     "A. Schoon"
+    ],
+    [
+     "35",
+     0,
+     "A. Schoon"
+    ],
+    [
+     "47",
+     0,
+     "A. Schoon"
+    ],
+    [
+     "60",
+     1,
+     "Jacques Gubbels"
+    ],
+    [
+     "70",
+     0,
+     "Wouters"
+    ],
+    [
+     "80",
+     0,
+     "De Bruyn"
+    ]
+   ],
+   "lu": [
+    [
+     "Sef Tilmans",
+     1
+    ],
+    [
+     "Harrie Steegh",
+     1
+    ],
+    [
+     "Jeu Lommen",
+     1
+    ],
+    [
+     "Willy Heger",
+     1
+    ],
+    [
+     "Jan Klaassens",
+     1
+    ],
+    [
+     "Hay Brinkman",
+     1
+    ],
+    [
+     "Gijs Nass",
+     1
+    ],
+    [
+     "Wiel Heger",
+     1
+    ],
+    [
+     "Coy Koopal",
+     1
+    ],
+    [
+     "Jacques Gubbels",
+     1
+    ]
+   ],
+   "lu_bron": "Dagblad voor Noord-Limburg 1954-09-20 (tien spelers genoemd)",
+   "note": "Volgens de krant de slechtste thuiswedstrijd ooit; 3000 toeschouwers kwamen vooral voor het debuut van Coy Koopal (uit Blerick) als middenvoor, die na 14 minuten scoorde uit een pass van 'de jonge Heger'. EBOH-middenvoor A. Schoon maakte een hattrick. Schatorjé en Van Rooij waren geblesseerd; Brinkman debuteerde als linkshalf. Na het eindsignaal schoot Steegh nog in eigen doel (telde niet). Minuten van 1-2, 2-3 en 2-4 niet genoemd (geschat).",
+   "extra_bronnen": [
+    "Dagblad voor Noord-Limburg 1954-09-20"
+   ]
   },
   {
    "d": "1954-09-26",
@@ -196,7 +282,71 @@
    "h": 0,
    "o": "BVV",
    "gf": 2,
-   "ga": 4
+   "ga": 4,
+   "ht": "2-1",
+   "rf": "Ausum",
+   "goals": [
+    [
+     "25",
+     0,
+     "Engel"
+    ],
+    [
+     "36",
+     0,
+     "Van Overbeek",
+     "pen"
+    ],
+    [
+     "42",
+     1,
+     "Coy Koopal",
+     "pen"
+    ],
+    [
+     "64",
+     1,
+     "Wiel Heger"
+    ],
+    [
+     "79",
+     0,
+     "Van Overbeek"
+    ],
+    [
+     "88",
+     0,
+     "Van Overbeek"
+    ]
+   ],
+   "lu": [
+    [
+     "Harrie Steegh",
+     1
+    ],
+    [
+     "Jan Klaassens",
+     1
+    ],
+    [
+     "Hay Brinkman",
+     1
+    ],
+    [
+     "Wiel Heger",
+     1
+    ],
+    [
+     "Coy Koopal",
+     1
+    ]
+   ],
+   "lu_bron": "Gazet van Limburg en Limburgsch Dagblad 1954-09-27 (vijf spelers genoemd)",
+   "note": "Gespeeld op sportpark De Vliert in Den Bosch, zwaar bespeelbaar glad veld. Strafschop voor BVV na een overtreding van Steegh op Van Beurden; strafschop voor VVV toen Brinkman werd neergehaald. Linksbinnen Heger maakte 2-2 over de uitgelopen keeper Saris. VVV had na rust een groot veldoverwicht maar geen schutter; vierde nederlaag op rij. Minuten volgens het Limburgsch Dagblad (de Gazet van Limburg geeft 23' voor het 1-0).",
+   "extra_bronnen": [
+    "Gazet van Limburg 1954-09-27",
+    "Limburgsch Dagblad 1954-09-27"
+   ]
   },
   {
    "d": "1954-10-03",
@@ -204,7 +354,60 @@
    "h": 1,
    "o": "Xerxes",
    "gf": 1,
-   "ga": 0
+   "ga": 0,
+   "ht": "1-0",
+   "goals": [
+    [
+     "30",
+     1,
+     "Coy Koopal"
+    ]
+   ],
+   "lu": [
+    [
+     "Sef Tilmans",
+     1
+    ],
+    [
+     "Willy Heger",
+     1
+    ],
+    [
+     "Jan Klaassens",
+     1
+    ],
+    [
+     "Gijs Nass",
+     1
+    ],
+    [
+     "Hay Brinkman",
+     1
+    ],
+    [
+     "Janus van Rooij",
+     1
+    ],
+    [
+     "Coy Koopal",
+     1
+    ],
+    [
+     "Jan Schatorjé",
+     1
+    ],
+    [
+     "Jacques Gubbels",
+     1
+    ]
+   ],
+   "lu_bron": "Dagblad voor Noord-Limburg, Gazet van Limburg en Limburgsch Dagblad 1954-10-04 (negen spelers genoemd)",
+   "note": "Eerste zege van het seizoen, aan de Kraal bij zonnig weer. Na handsbal van spil Lebbink gaf Klaassens een through-pass en Koopal schoot raak (de krant spreekt van 'ongeveer de dertigste minuut', het Limburgsch Dagblad van de 35e). Van Rooij en Schatorjé waren terug; Willy Heger blonk uit als spil. Xerxes-linksbuiten Moulijn was de gevaarlijkste man; Nass redde na rust op de doellijn. Volgens het Limburgsch Dagblad werd Brinkman in de tweede helft vervangen (door wie is niet leesbaar).",
+   "extra_bronnen": [
+    "Dagblad voor Noord-Limburg 1954-10-04",
+    "Gazet van Limburg 1954-10-04",
+    "Limburgsch Dagblad 1954-10-04"
+   ]
   },
   {
    "d": "1954-10-10",
@@ -212,7 +415,61 @@
    "h": 0,
    "o": "PSV",
    "gf": 1,
-   "ga": 2
+   "ga": 2,
+   "ht": "1-1",
+   "a": 4000,
+   "goals": [
+    [
+     "1",
+     0,
+     "Dillen"
+    ],
+    [
+     "20",
+     1,
+     "Jan Schatorjé"
+    ],
+    [
+     "85",
+     0,
+     "Dillen"
+    ]
+   ],
+   "lu": [
+    [
+     "Sef Tilmans",
+     1
+    ],
+    [
+     "Jan Klaassens",
+     1
+    ],
+    [
+     "Willy Heger",
+     1
+    ],
+    [
+     "Gijs Nass",
+     1
+    ],
+    [
+     "Hay Brinkman",
+     1
+    ],
+    [
+     "Jan Schatorjé",
+     1
+    ],
+    [
+     "Coy Koopal",
+     1
+    ]
+   ],
+   "lu_bron": "Gazet van Limburg 1954-10-11 (zeven spelers genoemd)",
+   "note": "Ongeveer 4000 toeschouwers in het PSV-sportpark. Rechtsbuiten Dillen scoorde al in de eerste minuut van zo'n twintig meter; Schatorjé maakte na ongeveer twintig minuten gelijk. Klaassens, Heger en Nass beheersten het middenveld; Brinkman was een zwakke schakel. PSV-keeper Steiger keerde een harde kogel van Koopal. Vijf minuten voor tijd won Dillen na een scrimmage een duel met Heger: 2-1.",
+   "extra_bronnen": [
+    "Gazet van Limburg 1954-10-11"
+   ]
   },
   {
    "d": "1954-10-31",
@@ -220,7 +477,53 @@
    "h": 1,
    "o": "NAC Breda",
    "gf": 0,
-   "ga": 3
+   "ga": 3,
+   "ht": "0-1",
+   "goals": [
+    [
+     "17",
+     0,
+     "Canjels"
+    ],
+    [
+     "47",
+     0,
+     "Canjels"
+    ],
+    [
+     "74",
+     0,
+     "Bruyninckx"
+    ]
+   ],
+   "lu": [
+    [
+     "Sef Tilmans",
+     1
+    ],
+    [
+     "Jeu Lommen",
+     1
+    ],
+    [
+     "Willy Heger",
+     1
+    ],
+    [
+     "Jacques Gubbels",
+     1
+    ],
+    [
+     "Coy Koopal",
+     1
+    ]
+   ],
+   "lu_bron": "Gazet van Limburg en Limburgsch Dagblad 1954-11-01 (vijf spelers genoemd)",
+   "note": "Aan de Kraal liep een hard werkend maar onbesuisd VVV vast op een koel berekenend NAC. Canjels scoorde uit een voorzet van Bruyninckx en twee minuten na rust opnieuw toen stopper Heger te lang wachtte; Bruyninckx kopte de 0-3 binnen na een fout van rechtsback Lommen. Minuten volgens de Gazet van Limburg.",
+   "extra_bronnen": [
+    "Gazet van Limburg 1954-11-01",
+    "Limburgsch Dagblad 1954-11-01"
+   ]
   },
   {
    "d": "1954-11-07",
@@ -228,7 +531,84 @@
    "h": 1,
    "o": "Sittardia",
    "gf": 3,
-   "ga": 2
+   "ga": 2,
+   "ht": "1-0",
+   "rf": "Aussems",
+   "goals": [
+    [
+     "18",
+     1,
+     "Coy Koopal"
+    ],
+    [
+     "62",
+     0,
+     "Erkens"
+    ],
+    [
+     "66",
+     0,
+     "Schils"
+    ],
+    [
+     "75",
+     1,
+     "Coy Koopal",
+     "pen"
+    ],
+    [
+     "85",
+     1,
+     "Jan Klaassens"
+    ]
+   ],
+   "lu": [
+    [
+     "Sef Tilmans",
+     1
+    ],
+    [
+     "Jan Klaassens",
+     1
+    ],
+    [
+     "Gijs Nass",
+     1
+    ],
+    [
+     "Nol Verbruggen",
+     1,
+     "U20"
+    ],
+    [
+     "Hay Nijholt",
+     1
+    ],
+    [
+     "Coy Koopal",
+     1
+    ],
+    [
+     "Jan Schatorjé",
+     1
+    ],
+    [
+     "Jacques Gubbels",
+     1
+    ],
+    [
+     "Arend Koolen",
+     0,
+     "I20"
+    ]
+   ],
+   "lu_bron": "Gazet van Limburg en Limburgsch Dagblad 1954-11-08 (spelers genoemd, onvolledig)",
+   "lu_notitie": "Volgens de Gazet van Limburg raakte rechtsbinnen Verbruggen vroeg geblesseerd; Nass nam zijn plaats in en 'trainer Kolen' ging linkshalf spelen. Later schoot Kolen bijna in eigen doel. Dit is het duel dat nl.wikipedia aan Arend Koolen toeschrijft. Wisselminuut niet genoemd (geschat).",
+   "note": "Emotionele Limburgse derby aan de Kraal. Na 18 minuten liet Sittardia-keeper Mol een schot van Schatorjé glippen en Koopal schoot in het lege doel. Na rust binnen vijf minuten 1-2 door Erkens en Schils (kopbal uit een corner). Koopal benutte een strafschop na hands van Dieteren (2-2); Mol raakte geblesseerd aan zijn vinger en uit de volgende corner maakte rechtshalf Jan Klaassens het winnende doelpunt. Een doelpunt van Van den Heuvel (Sittardia) werd afgekeurd wegens hands. Trainer Arend Koolen viel in na de blessure van Verbruggen.",
+   "extra_bronnen": [
+    "Gazet van Limburg 1954-11-08",
+    "Limburgsch Dagblad 1954-11-08"
+   ]
   },
   {
    "d": "1954-11-14",
@@ -236,7 +616,77 @@
    "h": 1,
    "o": "Excelsior",
    "gf": 2,
-   "ga": 3
+   "ga": 3,
+   "ht": "1-2",
+   "rf": "J. Mooren",
+   "goals": [
+    [
+     "15",
+     1,
+     "Coy Koopal"
+    ],
+    [
+     "35",
+     0,
+     "Niessen"
+    ],
+    [
+     "43",
+     0,
+     "Braams"
+    ],
+    [
+     "48",
+     0,
+     "Slavenburg"
+    ],
+    [
+     "70",
+     1,
+     "Gijs Nass"
+    ]
+   ],
+   "lu": [
+    [
+     "Sef Tilmans",
+     1
+    ],
+    [
+     "Jeu Lommen",
+     1
+    ],
+    [
+     "Gijs Nass",
+     1
+    ],
+    [
+     "Janus van Rooij",
+     1
+    ],
+    [
+     "Hay Nijholt",
+     1
+    ],
+    [
+     "Coy Koopal",
+     1
+    ],
+    [
+     "Jan Schatorjé",
+     1
+    ],
+    [
+     "Jacques Gubbels",
+     1
+    ]
+   ],
+   "lu_bron": "Dagblad voor Noord-Limburg en Limburgsch Dagblad 1954-11-15 (acht spelers genoemd)",
+   "note": "Laatste duel van de afgebroken competitie, aan de Kraal. Koopal opende na een kwartier uit een pass van rechtsbuiten Nijholt; daarna 1-1 Niessen, 1-2 Braams (kopbal uit een vrije trap) en kort na rust 1-3 Slavenburg met een verre kogel. Aanvoerder Nass deed na 25 minuten in de tweede helft iets terug uit een voorzet van Schatorjé. Jan Klaassens was geblesseerd; Van Rooij nam zijn plaats in en Lommen speelde rechtsback. De Gazet van Limburg noemt andere makers voor de Excelsior-doelpunten (Braams, Niessen, Niessen); hier volgen we het Dagblad voor Noord-Limburg en het Limburgsch Dagblad. Toeschouwers: 1000 volgens de Gazet, nauwelijks 300 volgens het Limburgsch Dagblad.",
+   "extra_bronnen": [
+    "Dagblad voor Noord-Limburg 1954-11-15",
+    "Gazet van Limburg 1954-11-15",
+    "Limburgsch Dagblad 1954-11-15"
+   ]
   }
  ],
  "doelpuntenmakers": {
@@ -445,7 +895,7 @@
     "Arend Koolen",
     1,
     0,
-    "twijfelachtig: alleen Wikipedia noemt dit duel; Koolen was in deze periode de trainer"
+    "Bevestigd door de Gazet van Limburg (08-11-1954): bij VVV–Sittardia viel 'trainer Kolen' in als linkshalf na de blessure van Verbruggen."
    ],
    [
     "Coy Koopal",
@@ -521,14 +971,14 @@
      "Gijs Nass",
      "Willy Heger",
      "Jan Klaassens",
-     "Hay Nijholt",
+     "Boy Nijholt",
      "Jacques Gubbels",
      "Janus van Rooij",
      "Wiel Heger",
      "Jan Schatorjé"
     ],
     "lu_bron": "Krantenknipsel 'Enschede–VVV 0–2' (augustus 1954)",
-    "lu_notitie": "krantenknipsel (aangeleverd door Dave): 'VVV: Tilmans; Lommen en Steegh; Nass, Heger en Klaassens; Nijholt, Gubbels, v. Rooy, Heger en Schatorjé'. Voornamen afgeleid uit de selectie 1954-55: middenlinie-Heger = Willy Heger (Heger I), voorhoede-Heger = Wiel Heger (Heger II, zie DOS-duel); Nijholt = Hay Nijholt, Gubbels = Jacques Gubbels."
+    "lu_notitie": "krantenknipsel (aangeleverd door Dave): 'VVV: Tilmans; Lommen en Steegh; Nass, Heger en Klaassens; Nijholt, Gubbels, v. Rooy, Heger en Schatorjé'. Voornamen afgeleid uit de selectie 1954-55: middenlinie-Heger = Willy Heger (Heger I), voorhoede-Heger = Wiel Heger (Heger II, zie DOS-duel); Nijholt = Hay Nijholt, Gubbels = Jacques Gubbels. Nijholt = Boy Nijholt: het Dagblad voor Noord-Limburg (23-08-1954) noemt de rechtsbuiten van de Zilveren Bal 'A. Nijholt', dezelfde als in het Limburgia-duel (12-09-1954), naast 'H. Nijholt' (Hay)."
    },
    {
     "d": "1954-08-22",
@@ -554,7 +1004,21 @@
       "Wiel Heger"
      ]
     ],
-    "note": "DOS speelde met de volledige kampioensploeg. Schatorjé scoorde vrijwel direct na de aftrap; Bogert maakte 1-1 na 10 minuten; Heger II (Wiel Heger) maakte 2-1 na 12 minuten in de tweede helft (minuten afgeleid uit het krantenverslag)."
+    "note": "DOS speelde met de volledige kampioensploeg. Schatorjé scoorde vrijwel direct na de aftrap; Bogert maakte 1-1 na 10 minuten; Heger II (Wiel Heger) maakte 2-1 na 12 minuten in de tweede helft (minuten afgeleid uit het krantenverslag).",
+    "lu": [
+     "Sef Tilmans",
+     "Jeu Lommen",
+     "Harrie Steegh",
+     "Gijs Nass",
+     "Willy Heger",
+     "Jan Klaassens",
+     "Boy Nijholt",
+     "Jacques Gubbels",
+     "Janus van Rooij",
+     "Wiel Heger",
+     "Jan Schatorjé"
+    ],
+    "lu_bron": "Dagblad voor Noord-Limburg en Gazet van Limburg 1954-08-23 (Tilmans, Nass, Klaassens, W. Heger, Heger II en Schatorjé genoemd; rest als in de andere toernooiduels)"
    },
    {
     "d": "1954-08-22",
@@ -569,17 +1033,31 @@
     ],
     "goals": [
      [
-      "",
+      "12",
       1,
       "Jan Schatorjé"
      ],
      [
-      "",
+      "85",
       0,
-      "Van Meerdijk"
+      "Van Meerwijk"
      ]
     ],
-    "note": "Henk de Meulemeester verving Nijholt. Feyenoord maakte de gelijkmaker in de slotminuten uit een vrije schop. Bij de strafschoppen stopte Tilmans er twee en Feyenoord-keeper Bijl één; de stand in de strafschoppenserie (2-1 voor VVV) komt van Wikipedia."
+    "note": "Halve finale. Feyenoord speelde compleet; bij VVV verving A. de Meulemeester rechtsbuiten Nijholt. Na 12 minuten bracht De Meulemeester de bal voor, Van Rooij liet hem lopen en Schatorjé schoot raak. Met nog vijf minuten te spelen trok aanvoerder Nass de ploeg terug; uit een vrije trap (tegen Lommen) van Van de Korput kopte Van Meerwijk gelijk. Strafschoppen: Schatorjé en Klaassens scoorden, Nass werd gestopt door Bijl; bij Feyenoord scoorde Van de Korput en stopte Tilmans de strafschoppen van Van der Hoek en Van Hol (2-1).",
+    "lu": [
+     "Sef Tilmans",
+     "Jeu Lommen",
+     "Harrie Steegh",
+     "Gijs Nass",
+     "Willy Heger",
+     "Jan Klaassens",
+     "Henk de Meulemeester",
+     "Jacques Gubbels",
+     "Janus van Rooij",
+     "Wiel Heger",
+     "Jan Schatorjé"
+    ],
+    "lu_bron": "Dagblad voor Noord-Limburg 1954-08-23: 'Rechtsbuiten A. Nijholt vervangen door A. de Meulemeester'; Tilmans, Nass, Lommen, Van Rooij, Schatorjé, Klaassens genoemd"
    },
    {
     "d": "1954-08-29",
@@ -600,29 +1078,44 @@
       "Coen Rijshouwer"
      ],
      [
-      "",
+      "50",
       1,
       "Janus van Rooij"
      ],
      [
-      "",
+      "55",
       1,
       "Janus van Rooij"
      ],
      [
-      "",
+      "75",
       1,
       "Jacques Gubbels"
      ]
     ],
-    "note": "Ruim 16.000 toeschouwers in het Sparta-kasteel, onder wie burgemeester Van Walsum en KNVB-voorzitter H. Hopster. Corners 14-1 en 7-2 voor VVV. Aanvoerder Gijs Nass kreeg de Zilveren Bal uit handen van Bok de Korver; alle spelers kregen een zilveren asbak en VVV de gouden medaille. VVV-doelpunten in de tweede helft (Van Rooij 1-1 en 2-1, Jac. Gubbels 3-1); minuten niet bekend."
+    "note": "Ruim 16.000 toeschouwers in het Sparta-kasteel, onder wie burgemeester Van Walsum en KNVB-voorzitter H. Hopster. Corners 14-1 en 7-2 voor VVV. Aanvoerder Gijs Nass kreeg de Zilveren Bal uit handen van Bok de Korver; alle spelers kregen een zilveren asbak en VVV de gouden medaille. Rijshouwer scoorde na 23 minuten na een misverstand tussen Tilmans en Lommen. Kort na rust maakte Van Rooij 1-1 uit een pass van Klaassens en kort daarna 2-1 uit een scrimmage; na 30 minuten in de tweede helft maakte Jac. Gubbels 3-1 op aangeven van Klaassens. Grensrechters Roomer en Schot. Minuten van Van Rooij geschat.",
+    "lu": [
+     "Sef Tilmans",
+     "Jeu Lommen",
+     "Harrie Steegh",
+     "Gijs Nass",
+     "Willy Heger",
+     "Jan Klaassens",
+     "Boy Nijholt",
+     "Jacques Gubbels",
+     "Janus van Rooij",
+     "Wiel Heger",
+     "Jan Schatorjé"
+    ],
+    "lu_bron": "Dagblad voor Noord-Limburg 1954-08-30 (Tilmans, Lommen, Steegh, Nass, W. Heger, Klaassens, Nijholt, Jac. Gubbels, Van Rooij, Schatorjé genoemd)",
+    "grensrechters": "Roomer en Schot"
    }
   ],
   "bronnen": [
    "nl.wikipedia.org – VVV in het seizoen 1954/55",
-   "Krantenknipsel 'V.V.V. in finale om Zilveren Bal' (augustus 1954)",
-   "Krantenknipsel 'V.V.V. veroverde Zilveren Bal' (augustus 1954)",
-   "Krantenknipsel 'Enschede–VVV 0–2' (augustus 1954)"
+   "Gazet van Limburg 1954-08-23",
+   "Dagblad voor Noord-Limburg 1954-08-23",
+   "Dagblad voor Noord-Limburg 1954-08-30"
   ],
   "soort": "toernooi"
  },

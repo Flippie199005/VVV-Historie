@@ -432,9 +432,10 @@ if os.path.exists('knvb_najaar1954.json'):
                 while len(_row) > 2 and not _row[-1]: _row.pop()
                 _kr['lu'].append(_row)
             if _w.get('lu_bron'): _kr['src']['lu'] = _w['lu_bron']
-        for _k in ('ht', 'rf', 'cd', 'note', 'plaats'):
+        for _k in ('ht', 'rf', 'cd', 'note', 'plaats', 'a'):
             if _w.get(_k): _kr[_k] = _w[_k]
-        if _w.get('extra_bron2'): _kr['bronnen'] = _kr['bronnen'] + [_w['extra_bron2']]
+        for _b in ([_w['extra_bron2']] if _w.get('extra_bron2') else []) + _w.get('extra_bronnen', []):
+            if _b not in _kr['bronnen']: _kr['bronnen'] = _kr['bronnen'] + [_b]
     _ZB = _KN.get('zilveren_bal')
     for _w in (_ZB or {}).get('wedstrijden', []):
         _ev, _st = [], [0, 0]
