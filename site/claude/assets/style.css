@@ -397,3 +397,16 @@ a.vtile{text-decoration:none;color:#fff}
 .aplayer img{max-height:40vh;display:block;margin:0 auto 10px}
 .aplayer audio{width:100%}
 .vtile:not(:has(img)){aspect-ratio:16/9}
+/* media-tegel met twee doelen: details (viewer) en de bron (nieuw tabblad) */
+.vsplit{position:relative}
+.vsplit .vopen{all:unset;position:absolute;inset:0;cursor:pointer;display:block}
+.vsplit .vopen:focus-visible{outline:3px solid #1a73e8;outline-offset:-3px}
+.vsplit .vgo{z-index:2;text-decoration:none}
+.vsplit .vgo:hover{background:#fff}
+.vsplit .vgo:focus-visible{outline:3px solid #1a73e8;outline-offset:2px}
+.koppel{display:block;font-size:12px;margin-top:4px}
+.vgo.vbar{position:static;display:block;border-radius:0;padding:8px 10px;font-size:14px;text-decoration:none;line-height:1.3}
+.vgo.vbar:hover{background:#ffe566}
+.vgo.vbar:focus-visible{outline:3px solid #1a73e8;outline-offset:-3px}
+.gal figure>*{flex-shrink:0}
+.vgo.vbar{flex:none}
