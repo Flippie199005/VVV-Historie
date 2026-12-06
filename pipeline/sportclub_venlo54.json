@@ -133,7 +133,12 @@
    "t": "18:00",
    "lu_bron": "Krantenknipsels 'Venlo, 15 Aug.' en 'Alkmaar, 15 Aug.' (augustus 1954); wissels nl.wikipedia",
    "extra_bron": "Krantenknipsels 'Venlo, 15 Aug.' en 'Alkmaar, 15 Aug.' (augustus 1954)",
-   "lu_notitie": "twee krantenknipsels (aangeleverd door Dave): 'Venlo, 15 Aug.' bevestigt Swinkels, Driessen, Teeuwen, Van den Hurk, Gubbels, Schencke, Sijbers en Van den Heuvel; 'Alkmaar, 15 Aug.' (Eerste openbare match van het profvoetbal) geeft de volledige basiself: Swinkels; Driessen, Theeuwen; v.d. Hurk, Gubbels, ten Berge; Sijbers, Schenke, van Rhee, Snoek, v.d. Heuvel. Wissels alleen nl.wikipedia"
+   "lu_notitie": "twee krantenknipsels (aangeleverd door Dave): 'Venlo, 15 Aug.' bevestigt Swinkels, Driessen, Teeuwen, Van den Hurk, Gubbels, Schencke, Sijbers en Van den Heuvel; 'Alkmaar, 15 Aug.' (Eerste openbare match van het profvoetbal) geeft de volledige basiself: Swinkels; Driessen, Theeuwen; v.d. Hurk, Gubbels, ten Berge; Sijbers, Schenke, van Rhee, Snoek, v.d. Heuvel. Wissels alleen nl.wikipedia",
+   "kranten": [
+    "Dagblad voor Noord-Limburg 1954-08-16",
+    "Gazet van Limburg 1954-08-16"
+   ],
+   "kranten_notitie": "Het Dagblad voor Noord-Limburg spreekt van rond 13.000 toeschouwers; Sportclub Venlo speelde in rood-blauw, Alkmaar in rood-wit, beide ploegen met rugnummers. Uitblinker volgens de krant: keeper Swinkels, die een grote nederlaag voorkwam."
   },
   {
    "d": "1954-09-12",
@@ -205,7 +210,12 @@
      "Jo van den Wildenberg",
      1
     ]
-   ]
+   ],
+   "kranten": [
+    "Gazet van Limburg 1954-09-13",
+    "Limburgsch Dagblad 1954-09-13"
+   ],
+   "kranten_notitie": "De Gazet van Limburg (6000 toeschouwers) noemt scheidsrechter Koster en laat de gelijkmaker 13 minuten voor tijd vallen (77'), na een vrije trap van Welgraven."
   },
   {
    "d": "1954-09-18",
@@ -277,7 +287,11 @@
      "Jo van den Wildenberg",
      1
     ]
-   ]
+   ],
+   "kranten": [
+    "Limburgsch Dagblad 1954-09-20"
+   ],
+   "kranten_notitie": "Volgens het Limburgsch Dagblad maakte middenvoor Bosch acht minuten voor tijd gelijk."
   },
   {
    "d": "1954-09-26",
@@ -378,7 +392,12 @@
      "I46"
     ]
    ],
-   "note": "Eerste Fortuna-doelpunt: Wikipedia Jo Dingena, RSSSF Henk Angenent."
+   "note": "Eerste Fortuna-doelpunt: Wikipedia Jo Dingena, RSSSF Henk Angenent.",
+   "kranten": [
+    "Dagblad voor Noord-Limburg 1954-09-27",
+    "Gazet van Limburg 1954-09-27"
+   ],
+   "kranten_notitie": "Volgens de Gazet van Limburg (ruim 5000 toeschouwers, zeer slecht weer) viel het 0-2 twintig minuten voor rust en het 0-3 in de derde minuut na rust; reservekeeper Faessen verving Swinkels in de rust. Het Dagblad voor Noord-Limburg (6 à 7000 toeschouwers) is kritisch over scheidsrechter Cohen."
   },
   {
    "d": "1954-10-02",
@@ -485,7 +504,11 @@
      "I"
     ]
    ],
-   "datum_notitie": "voetbalarchieven.nl noemt 3 oktober"
+   "datum_notitie": "voetbalarchieven.nl noemt 3 oktober",
+   "kranten": [
+    "Dagblad voor Noord-Limburg 1954-10-04"
+   ],
+   "kranten_notitie": "Het Dagblad voor Noord-Limburg (vijfduizend toeschouwers) laat Van Vliet na ongeveer tien minuten scoren en Ten Berge in de laatste minuut gelijkmaken; de krant is zeer kritisch over scheidsrechter Peijnenburg, die een doelpunt van Akkermans ten onrechte voor buitenspel afkeurde."
   },
   {
    "d": "1954-10-10",
@@ -564,6 +587,9 @@
      0,
      "I"
     ]
+   ],
+   "kranten": [
+    "Dagblad voor Noord-Limburg 1954-10-12"
    ]
   },
   {
@@ -741,7 +767,12 @@
      1,
      1
     ]
-   ]
+   ],
+   "kranten": [
+    "Gazet van Limburg 1954-10-25",
+    "Limburgsch Dagblad 1954-10-25"
+   ],
+   "kranten_notitie": "Akkermans scoorde uit een corner van Sijbers; volgens de Gazet van Limburg (ruim 10.000 toeschouwers) viel de gelijkmaker in de 25e minuut, volgens het Limburgsch Dagblad na een half uur."
   },
   {
    "d": "1954-10-31",
@@ -843,7 +874,10 @@
      "I46"
     ]
    ],
-   "note": "Tweede Venlo-doelpunt (35') volgens RSSSF en venlonaren.net van Hay Lamberts; Wikipedia geeft het aan Gerrit Akkermans."
+   "note": "Tweede Venlo-doelpunt (35') volgens RSSSF en venlonaren.net van Hay Lamberts; Wikipedia geeft het aan Gerrit Akkermans.",
+   "kranten": [
+    "Dagblad voor Noord-Limburg 1954-11-02"
+   ]
   },
   {
    "d": "1954-11-07",
@@ -928,7 +962,10 @@
      1
     ]
    ],
-   "note": "Eerste Venlo-doelpunt (50', strafschop): Wikipedia en venlonaren.net Gerrit Akkermans, RSSSF Ton van den Hurk."
+   "note": "Eerste Venlo-doelpunt (50', strafschop): Wikipedia en venlonaren.net Gerrit Akkermans, RSSSF Ton van den Hurk.",
+   "kranten": [
+    "Gazet van Limburg 1954-11-08"
+   ]
   },
   {
    "d": "1954-11-14",
@@ -1006,6 +1043,10 @@
      0,
      "I46"
     ]
+   ],
+   "kranten": [
+    "Dagblad voor Noord-Limburg 1954-11-15",
+    "Gazet van Limburg 1954-11-15"
    ]
   },
   {

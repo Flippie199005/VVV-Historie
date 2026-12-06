@@ -8,10 +8,10 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 |---|---|
 | officiële duels (betaald voetbal) | 2814 |
 | zonder toeschouwers | 52 |
-| zonder scheidsrechter | 95 |
-| zonder compleet scoreverloop | 40 |
-| zonder ruststand | 306 |
-| zonder kaarten-gegevens | 1317 |
+| zonder scheidsrechter | 80 |
+| zonder compleet scoreverloop | 37 |
+| zonder ruststand | 291 |
+| zonder kaarten-gegevens | 1316 |
 
 ## Overzicht
 
@@ -26,7 +26,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 8 |
 | Spelers zonder positie | 70 |
-| Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 29 |
+| Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 27 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -168,12 +168,10 @@ Spelers met minstens één officieel duel in het betaald voetbal. Aanvullen in p
 - Wolfgang Anderheggen
 - Yannick Leliendal
 
-## Scoreverloop voetbalarchieven.nl wijkt af van de opstelling (29)
+## Scoreverloop voetbalarchieven.nl wijkt af van de opstelling (27)
 
 Het scoreverloop is niet overgenomen omdat de VVV-doelpuntenmakers niet kloppen met de doelpunten in de opstelling. Uitzoeken welke bron gelijk heeft (Delpher).
 
-- 1955-04-17 AGOVV Apeldoorn: voetbalarchieven 0-1 Gubbels, 1-1 Gabriel, 1-2 Schatorjé, 1-3 Nass
-- 1955-05-22 Be Quick: voetbalarchieven 0-1 Smit, 0-2, 0-3, 0-4 en 0-5 Koopal, 1-5 Rozema, 1-6 Nass, 1-7 Smit
 - 1955-09-18 Fortuna '54: voetbalarchieven 0-1 Coy Koopal, 1-1 Henk Angenent, 1-2 Coy Koopal, 1-3 Herman Teeuwen, 2-3 Wim Huis
 - 1955-10-30 NOAD: voetbalarchieven 1-0 Jan Schattorjé, 2-0 Herman Teeuwen, 3-0, 4-0 en 5-0 Jan Schattorjé
 - 1956-03-18 FC Eindhoven: voetbalarchieven 0-1 Jozef Theuws

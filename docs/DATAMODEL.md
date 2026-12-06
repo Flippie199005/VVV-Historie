@@ -68,7 +68,7 @@ Algemene afspraken
 | `d` | `"1954-11-28"` | datum |
 | `c` | `"C"` | wedstrijdtype |
 | `tp` | `"A"` | tijdperk: `A` = amateurtijd (vóór het betaald voetbal, 1903–1954, plus de 9 duels van VVV in de afgebroken KNVB-amateurcompetitie najaar 1954). Ontbreekt = betaald voetbal |
-| `bronnen` | `["Limburger Koerier 1905-12-29"]` | bronnen van een amateurduel |
+| `bronnen` | `["Limburger Koerier 1905-12-29"]` | bronnen van een amateurduel, of krantenverslagen (Delpher) bij een profduel uit 1954-55 |
 | `een_bron` | `true` | gebaseerd op één bron (toegestaan voor de amateurtijd); toon bijv. "bron: één krantenverslag" |
 | `plaats` | `"Roermond"` | speelplaats, als bekend |
 | `competitie` | `"1e Klasse C"` | competitie/afdeling in de amateurtijd |
@@ -97,7 +97,7 @@ Algemene afspraken
 | `prijs` | tekst | gewonnen prijs bij deze wedstrijd buiten de gewone competities, bijv. `"Zilveren Bal"` (finale 29-08-1954); komt als `prijs` in de tijdlijn |
 | `stadion` | tekst | stadion en plaats, bijv. `"Sportpark De Berckt, Baarlo"` (voorlopig alleen bij Sportclub Venlo '54) |
 | `competitie` | tekst | naam van de competitie als die afwijkt van het type, bijv. `"NBVB"` of `"1e Klasse C"` |
-| `src` | object | per veld de bron: `TM` Transfermarkt, `VB` voetbal.com, `TM+VB` beide, `site` clubarchief, `voetbalarchieven` voetbalarchieven.nl (bij `a` en `rf`: aangevuld waar het veld ontbrak; bij `ev`: `voetbalarchieven+opstelling` = scoreverloop van voetbalarchieven.nl, doelpuntenmakers gecontroleerd tegen de opstelling, zonder minuten) |
+| `src` | object | per veld de bron: `TM` Transfermarkt, `VB` voetbal.com, `TM+VB` beide, `site` clubarchief, `voetbalarchieven` voetbalarchieven.nl (bij `a` en `rf`: aangevuld waar het veld ontbrak; bij `ev`: `voetbalarchieven+opstelling` = scoreverloop van voetbalarchieven.nl, doelpuntenmakers gecontroleerd tegen de opstelling, zonder minuten), `kranten` krantenverslag via Delpher (`pipeline/kranten_1954_55.json`; alleen lege velden gevuld) |
 
 ### Opstelling `lu`
 Lijst van regels `[speler, basis, goals, geel, rood, wisselminuut]`.

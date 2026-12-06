@@ -1,0 +1,500 @@
+{
+ "_uitleg": "Krantenverslagen 1954-55 (Delpher: Dagblad voor Noord-Limburg, Gazet van Limburg, Limburgsch Dagblad) voor de duels van Sportclub VVV '03 na de fusie. Sleutel 'datum|tegenstander' zoals in data.json. m = minuut per tussenstand 'thuis-uit' (vult bestaande doelpunten aan), ev = volledig scoreverloop [minuut, VVV?, naam, f] als het ontbrak, wissels = [speler eruit, minuut], gm = gemiste strafschoppen, lu = opstelling als die ontbrak. Toegepast in build_data.py; alleen lege velden worden gevuld.",
+ "wedstrijden": {
+  "1954-11-28|Ajax": {
+   "ht": "2-1",
+   "rf": "Formenoy",
+   "m": {
+    "0-1": "30",
+    "1-1": "40",
+    "2-1": "43",
+    "2-2": "65",
+    "2-3": "80"
+   },
+   "wissels": [
+    [
+     "Willy Heger",
+     "46"
+    ]
+   ],
+   "note": "Eerste duel van Sportclub VVV '03, voor 22.000 toeschouwers in het Ajax-stadion. Na een half uur hands van Geelhuyzen; Van den Hurk benutte de strafschop. In de rust werd Heger vervangen door Driessen. Schatorjé kopte tien minuten voor tijd de winnende 2-3 binnen.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1954-11-29"
+   ]
+  },
+  "1954-12-05|FC Den Bosch": {
+   "ht": "3-0",
+   "m": {
+    "1-0": "14",
+    "2-0": "25",
+    "3-0": "40",
+    "4-0": "47"
+   },
+   "note": "Op De Berckt. Nass scoorde twee keer van zo'n 25 meter. Volgens de Gazet van Limburg ging het 3-0 via het been van BVV-linksback Huibrechts na een mistrap van Koopal (hier, zoals in de andere bronnen, aan Koopal toegekend). Akkermans maakte in de tweede minuut na rust 4-0.",
+   "bronnen": [
+    "Gazet van Limburg 1954-12-06"
+   ]
+  },
+  "1954-12-12|Xerxes": {
+   "ht": "0-2",
+   "rf": "Karel van der Meer",
+   "m": {
+    "0-1": "25",
+    "0-2": "30",
+    "1-2": "46",
+    "2-2": "70"
+   },
+   "note": "Op een spekglad veld in Rotterdam, ongeveer 2500 toeschouwers. Akkermans kopte raak uit een voorzet van Sijbers; Van den Hurk benutte een strafschop na hands van Lebbink. Direct na rust lepelde Verhoeven een vrije trap over het muurtje; na 25 minuten in de tweede helft maakte de rechtsbuiten gelijk. Kort voor tijd werd Gubbels vervangen door Willy Heger.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1954-12-13"
+   ]
+  },
+  "1954-12-19|AGOVV Apeldoorn": {
+   "ht": "0-0",
+   "a": 9000,
+   "m": {
+    "1-0": "62",
+    "2-0": "66",
+    "3-0": "70",
+    "4-0": "78"
+   },
+   "wissels": [
+    [
+     "Jan Schatorjé",
+     "46"
+    ]
+   ],
+   "note": "Na een matte eerste helft kwam VVV pas op dreef toen de kleine Nijholt na rust de geblesseerde Schatorjé verving. Koopal (3) en Akkermans scoorden in de 17e, 21e, 25e en 33e minuut van de tweede helft.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1954-12-20"
+   ]
+  },
+  "1955-01-02|RBC Roosendaal": {
+   "ht": "0-0",
+   "m": {
+    "1-0": "70",
+    "2-0": "75",
+    "3-0": "85"
+   },
+   "note": "Koud weer op De Berckt, 5000 toeschouwers. Een vroeg doelpunt werd afgekeurd. In de 25e minuut van de tweede helft kopte Koopal raak uit een voorzet van Sijbers; kort daarna 2-0 door Sijbers en 3-0 met een kopbal van Jan Klaassens.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-01-03"
+   ]
+  },
+  "1955-01-09|SC Amersfoort": {
+   "rf": "Romer",
+   "gm": [
+    [
+     "51",
+     "Ton van den Hurk",
+     "pen naast"
+    ]
+   ],
+   "note": "Zes minuten na rust kreeg VVV een strafschop (hands van linksback Malestein); Van den Hurk schoot meters naast. De Gazet van Limburg spreekt van ruim 11.000 toeschouwers.",
+   "bronnen": [
+    "Gazet van Limburg 1955-01-10"
+   ]
+  },
+  "1955-01-30|VSV": {
+   "ht": "0-0",
+   "rf": "Van Dooren",
+   "m": {
+    "0-1": "48",
+    "0-2": "75"
+   },
+   "note": "In Velsen. Drie minuten na rust kopte Schencke (als rechtsbinnen) een vrije trap van Gubbels over de uitlopende keeper; een kwartier voor tijd kopte hij uit een voorzet van Smit ook de 0-2. Nass werd drie keer hard aangepakt door linksback Kunst en moest even het veld af.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-01-31"
+   ]
+  },
+  "1955-02-06|De Graafschap": {
+   "ht": "2-1",
+   "m": {
+    "1-0": "17",
+    "2-0": "42",
+    "2-1": "43",
+    "2-2": "64",
+    "3-2": "87"
+   },
+   "wissels": [
+    [
+     "Gijs Nass",
+     "46"
+    ]
+   ],
+   "note": "Aan de Kraal, ruim 6000 toeschouwers (onder wie 500 rekruten). Koopal 1-0, Akkermans kopte 2-0, een minuut later 2-1 door Faber. Na rust werd Nass (geblesseerd) vervangen door Schatorjé; Epi Jansen maakte gelijk. Drie minuten voor tijd kopte linksback Teeuwen uit een corner van Sijbers de winnende 3-2 binnen.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-02-07",
+    "Gazet van Limburg 1955-02-07"
+   ]
+  },
+  "1955-02-27|Fortuna '54": {
+   "ht": "0-1",
+   "rf": "Janssen",
+   "a": 2000,
+   "ev": [
+    [
+     "15",
+     0,
+     "Angenent"
+    ],
+    [
+     "55",
+     0,
+     "Hofman"
+    ],
+    [
+     "57",
+     0,
+     "Notermans"
+    ],
+    [
+     "70",
+     0,
+     "Hofman"
+    ],
+    [
+     "86",
+     1,
+     "Jeu Sijbers"
+    ],
+    [
+     "90",
+     1,
+     "Gerrit Schencke"
+    ]
+   ],
+   "note": "Oefenduel op een besneeuwd De Berckt (zwarte lijnen), een kleine 2000 toeschouwers. Fortuna '54 kwam compleet met keeper Frans de Munck en Cor van der Hart. Het 0-2 viel uit een te snel genomen vrije trap. In de laatste vijf minuten scoorden Sijbers en Schencke (kopbal uit een corner).",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-02-28",
+    "Gazet van Limburg 1955-02-28"
+   ]
+  },
+  "1955-03-06|Ajax": {
+   "rf": "Aussems",
+   "wissels": [
+    [
+     "Jeu Sijbers",
+     "70"
+    ]
+   ],
+   "note": "Op De Berckt; 6 à 7000 toeschouwers volgens het Dagblad voor Noord-Limburg, ruim 10.000 volgens de Gazet van Limburg. Sijbers raakte geblesseerd na botsingen met Geelhuyzen en werd twintig minuten voor tijd vervangen door Koopal.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-03-07",
+    "Gazet van Limburg 1955-03-07"
+   ]
+  },
+  "1955-03-27|Xerxes": {
+   "ht": "0-0",
+   "rf": "De Boer (Hilversum)",
+   "m": {
+    "1-0": "67",
+    "2-0": "69"
+   },
+   "note": "Op een winderig De Berckt, ruim 5000 toeschouwers. Na rust werd Xerxes-keeper Vermeer vervangen door Bout. In de 22e minuut van de tweede helft scoorde Koopal; twee minuten later kopte linksback Valk onder druk van Akkermans en Koopal in eigen doel.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-03-28",
+    "Gazet van Limburg 1955-03-28"
+   ]
+  },
+  "1955-04-09|De Volewijckers": {
+   "ht": "0-0",
+   "m": {
+    "0-1": "56"
+   },
+   "wissels": [
+    [
+     "Coy Koopal",
+     "46"
+    ]
+   ],
+   "note": "Paaszaterdag in het Olympisch Stadion, zonder Klaassens en Nass in de basis. In de rust verving Nass de geblesseerde Koopal; Akkermans ging in de spits. Na ruim tien minuten in de tweede helft kopte Schencke een voorzet van Smit raak.",
+   "bronnen": [
+    "Gazet van Limburg 1955-04-12"
+   ]
+  },
+  "1955-04-11|De Volewijckers": {
+   "rf": "Aussems",
+   "m": {
+    "1-0": "31"
+   },
+   "note": "Paasmaandag aan de Kraal, ongeveer 6000 toeschouwers. In de 31e minuut kwam een voorzet van Jenne Smit langs Akkermans en keeper Hagenaars bij Sijbers, die raak schoot.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-04-12"
+   ]
+  },
+  "1955-04-17|AGOVV Apeldoorn": {
+   "ht": "1-2",
+   "ev": [
+    [
+     "15",
+     1,
+     "Piet Gubbels"
+    ],
+    [
+     "25",
+     0,
+     "Gabriëls"
+    ],
+    [
+     "37",
+     1,
+     "Jan Schatorjé"
+    ],
+    [
+     "62",
+     1,
+     "Hay Lamberts"
+    ]
+   ],
+   "note": "In Apeldoorn. Gubbels opende met een schot van zo'n 40 meter; Gabriëls maakte gelijk (vrije trap over het muurtje volgens de Gazet, strafschop volgens het Limburgsch Dagblad). Schatorjé 1-2 na een actie van Sijbers; Lamberts schoot in de 17e minuut na rust de 1-3 binnen. Een doelpunt van AGOVV werd afgekeurd wegens hands. Minuten volgens de Gazet van Limburg (het Limburgsch Dagblad: 23' en 80'). De opstelling van de historiesite gaf een doelpunt aan Sijbers; beide kranten noemen Gubbels, Schatorjé en Lamberts als makers (voetbalarchieven.nl: Gubbels, Schatorjé, Nass).",
+   "bronnen": [
+    "Gazet van Limburg 1955-04-18",
+    "Limburgsch Dagblad 1955-04-18"
+   ],
+   "lu_doelpunten": {
+    "Piet Gubbels": 1,
+    "Jan Schatorjé": 1,
+    "Hay Lamberts": 1,
+    "Jeu Sijbers": 0
+   }
+  },
+  "1955-04-30|Wiener Sportklub": {
+   "ht": "2-2",
+   "ev": [
+    [
+     "6",
+     0,
+     "Harrie Steegh",
+     "ed"
+    ],
+    [
+     "11",
+     1,
+     "Ton van den Hurk"
+    ],
+    [
+     "30",
+     0,
+     "Szokol"
+    ],
+    [
+     "43",
+     1,
+     "Jeu Sijbers"
+    ]
+   ],
+   "lu": [
+    "Frans Swinkels",
+    "Harrie Steegh",
+    "Ton van den Hurk",
+    "Willy Heger",
+    "Herman Teeuwen",
+    "Gijs Nass",
+    "Hay Lamberts",
+    "Jeu Sijbers",
+    "Coy Koopal",
+    "Jan Schatorjé"
+   ],
+   "note": "Oefenduel op Koninginnedag aan de Kraal tegen Sportklub Wien. In de 6e minuut lobde back Steegh de bal over zijn eigen uitgelopen keeper. Van den Hurk maakte gelijk met een trucje bij een vrije trap (Nass liep over de bal). Een ver schot van linksbinnen Szokol glipte via Swinkels en de lat binnen; kort voor rust lobde Sijbers na een solo over keeper Bardvus. Na rust speelde VVV volgens de krant hartverheffend voetbal. Opstelling: de tien spelers die het verslag noemt.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-05-02"
+   ]
+  },
+  "1955-05-08|RBC Roosendaal": {
+   "ht": "0-0",
+   "m": {
+    "1-0": "51",
+    "1-1": "59",
+    "1-2": "77",
+    "1-3": "81"
+   },
+   "note": "In Roosendaal. Zes minuten na rust scoorde Bruininx (volgens de krant buitenspel). Koopal maakte gelijk uit een afgeslagen vrije trap van Klaassens; Sijbers scoorde de 1-2 uit een pass van Klaassens en de 1-3 uit een vrije trap.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-05-09"
+   ]
+  },
+  "1955-05-15|SC Amersfoort": {
+   "rf": "Lazaroms",
+   "m": {
+    "0-1": "28",
+    "1-1": "33"
+   },
+   "note": "In Amersfoort. Na 28 minuten scoorde Koopal uit een pass van Klaassens; vijf minuten later maakte linksbuiten Van der Horst gelijk na getreuzel van Gubbels. Het elfde gelijke spel van HVC.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-05-16"
+   ]
+  },
+  "1955-05-21|Be Quick": {
+   "rf": "Leo Horn",
+   "m": {
+    "1-0": "25",
+    "2-0": "51"
+   },
+   "note": "Zaterdagavond aan de Kraal, 4000 toeschouwers. Klaassens (als rechtsbinnen) scoorde uit een pass van Sijbers; kort na rust liep Schencke de bal over de lijn nadat keeper Perdok misgreep. Minuten volgens de Gazet van Limburg (het Dagblad voor Noord-Limburg: 30' en 55').",
+   "bronnen": [
+    "Gazet van Limburg 1955-05-23",
+    "Dagblad voor Noord-Limburg 1955-05-23"
+   ]
+  },
+  "1955-05-22|Be Quick": {
+   "rf": "Van Gelder",
+   "ev": [
+    [
+     "15",
+     1,
+     "Jenne Smit"
+    ],
+    [
+     "18",
+     1,
+     "Coy Koopal"
+    ],
+    [
+     "42",
+     1,
+     "Coy Koopal"
+    ],
+    [
+     "50",
+     1,
+     "Coy Koopal"
+    ],
+    [
+     "65",
+     1,
+     "Coy Koopal"
+    ],
+    [
+     "70",
+     0,
+     "Rozema"
+    ],
+    [
+     "80",
+     1,
+     "Gijs Nass"
+    ],
+    [
+     "88",
+     1,
+     "Jenne Smit"
+    ]
+   ],
+   "note": "Een dag na het thuisduel won VVV in Groningen met 1-7. Smit opende na een kwartier, Koopal scoorde vier keer, Nass maakte uit een corner van Sijbers de 1-6 en Smit de 1-7 in de laatste minuten. Een doelpunt van Smit werd afgekeurd na vlagsignaal van de Groningse grensrechter. Alleen de minuten 15 en 'enkele minuten voor rust' worden genoemd; de rest is geschat.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-05-23"
+   ]
+  },
+  "1955-05-28|SC Enschede": {
+   "m": {
+    "0-1": "82",
+    "1-1": "90"
+   },
+   "note": "Op De Berckt. Enschede kwam acht minuten voor tijd voor na een fout van back Teeuwen; met de scheidsrechter al met de fluit aan de lippen maakte Sijbers gelijk uit een kopbal van invaller Akkermans (voor de geblesseerde Gubbels).",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-05-31"
+   ]
+  },
+  "1955-05-30|SC Enschede": {
+   "ht": "0-2",
+   "rf": "Beltman",
+   "m": {
+    "0-1": "35",
+    "0-2": "43",
+    "1-2": "60",
+    "2-2": "80"
+   },
+   "note": "In Enschede. Lamberts scoorde na 35 minuten, Koopal kort voor rust. Na een kwartier in de tweede helft kwam Enschede terug; de gelijkmaker viel uit een omstreden strafschop toen Teeuwen de bal met zijn kin speelde. Koopal werd vervangen door Akkermans; Nass moest even van het veld met een hoofdwond. Minuut van 2-2 geschat.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-05-31"
+   ]
+  },
+  "1955-06-05|VSV": {
+   "rf": "Roomer",
+   "a": 5000,
+   "m": {
+    "1-0": "9",
+    "2-0": "51"
+   },
+   "note": "Koopal scoorde in de 9e minuut langs een kluwen spelers; kort na rust liet keeper Geerlofs een verre knal van Klaassens door zijn handen glippen. Minuten volgens de Gazet van Limburg (het Limburgsch Dagblad: 13' en 55').",
+   "bronnen": [
+    "Gazet van Limburg 1955-06-06",
+    "Limburgsch Dagblad 1955-06-06"
+   ]
+  },
+  "1955-06-12|De Graafschap": {
+   "rf": "Keeweek (Winschoten)",
+   "m": {
+    "1-0": "14"
+   },
+   "note": "Op De Vijverberg in Doetinchem. Na 14 minuten kwam De Graafschap op voorsprong; daarmee gingen de Venlose kampioensillusies voor een groot deel in rook op. Een kwartier voor tijd viel Gubbels uit.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-06-13",
+    "Gazet van Limburg 1955-06-13"
+   ]
+  },
+  "1955-06-22|FC Eindhoven": {
+   "ht": "1-0",
+   "rf": "Bronkhorst",
+   "m": {
+    "1-0": "2",
+    "1-1": "53",
+    "2-1": "57",
+    "3-1": "70"
+   },
+   "cd": [
+    {
+     "m": "71",
+     "v": 1,
+     "k": "r",
+     "i_naam": "Jeu Sijbers"
+    }
+   ],
+   "note": "Woensdagavond, beslissingsduel om het kampioenschap van de 1e klasse D voor 25.000 toeschouwers aan de Aalsterweg. Van Kemenade scoorde na twee minuten; Klaassens maakte acht minuten na rust gelijk, kort daarna 2-1. Twintig minuten voor tijd schoof Vlemmix een snel genomen vrije trap naar Snoek: 3-1. Een minuut later stuurde scheidsrechter Bronkhorst Sijbers van het veld wegens natrappen. Eindhoven werd kampioen.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-06-23",
+    "Limburgsch Dagblad 1955-06-23"
+   ]
+  },
+  "1955-06-26|FC Eindhoven": {
+   "ht": "3-0",
+   "rf": "Krens (Breda)",
+   "a": 1000,
+   "wissels": [
+    [
+     "Hay Lamberts",
+     "46"
+    ]
+   ],
+   "ev": [
+    [
+     "20",
+     1,
+     "Gijs Nass"
+    ],
+    [
+     "29",
+     1,
+     "Gerrit Akkermans"
+    ],
+    [
+     "40",
+     1,
+     "Coy Koopal"
+    ],
+    [
+     "84",
+     1,
+     "Gerrit Akkermans"
+    ]
+   ],
+   "note": "Op De Berckt tegen de kersverse kampioen, ongeveer 1000 toeschouwers. VVV miste Swinkels en Klaassens (geblesseerd) en Sijbers (niet opgesteld na zijn rode kaart); de jonge Van Tankeren keepte en Nijholt speelde rechtsbuiten. Nass scoorde na een dieptepass van Herman van de Mens, Akkermans met een trekbal via de lat, Koopal via de paal en Akkermans in de 39e minuut na rust. In de rust werd Lamberts vervangen door Brueren. Voor de wedstrijd bood voorzitter Jo van Daalen de kampioenen sigaretten aan.",
+   "bronnen": [
+    "Dagblad voor Noord-Limburg 1955-06-27",
+    "Limburgsch Dagblad 1955-06-27",
+    "Gazet van Limburg 1955-06-27"
+   ]
+  }
+ }
+}

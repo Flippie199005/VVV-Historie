@@ -400,6 +400,8 @@ if os.path.exists('sportclub_venlo54.json'):
         if _w.get('t'): _rec['t'] = _w['t']
         if _w.get('lu_bron'): _rec['src']['lu'] = _w['lu_bron']
         if _w.get('extra_bron'): _rec['bronnen'] = _rec['bronnen'] + [_w['extra_bron']]
+        _rec['bronnen'] = _rec['bronnen'] + [b for b in _w.get('kranten', []) if b not in _rec['bronnen']]
+        if _w.get('kranten_notitie'): _rec['note'] = (_rec['note'] + ' ' + _w['kranten_notitie']).strip()
         M.append(_rec)
     print("Sportclub Venlo '54:", len(_SV['wedstrijden']), 'wedstrijden')
 # ---------- VVV in de KNVB-competitie najaar 1954 (afgebroken; pipeline/knvb_najaar1954.json) ----------
@@ -1035,6 +1037,63 @@ for i, m in enumerate(_d['matches']):
     for e in m.get('ev', []):
         if 'i' in e and _d['players'][e['i']]['n'] == e.get('p'): del e['p']
 _d['fmt'] = 2
+
+# ---------- krantenverslagen 1954-55 (kranten_1954_55.json): alleen lege velden vullen ----------
+if os.path.exists('kranten_1954_55.json'):
+    _KR = json.load(open('kranten_1954_55.json', encoding='utf-8'))['wedstrijden']
+    _PN = {p['n']: i for i, p in enumerate(_d['players'])}
+    _nkr = 0
+    for _m in _d['matches']:
+        _w = _KR.get(f"{_m['d']}|{_m['o']}")
+        if not _w: continue
+        _nkr += 1
+        _src = _m.setdefault('src', {})
+        for _k in ('ht', 'rf', 'a'):
+            if _w.get(_k) and not _m.get(_k): _m[_k] = _w[_k]; _src[_k] = 'kranten'
+        for _e in (_m.get('ev') or []):
+            _t = f"{_e['s'][0]}-{_e['s'][1]}"
+            if _t in _w.get('m', {}) and not _e.get('m'): _e['m'] = _w['m'][_t]
+        if _w.get('lu') and not _m.get('lu'):
+            _m['lu'] = [[_PN[_n], 1] for _n in _w['lu']]; _src['lu'] = 'kranten (onvolledig)'
+        if _w.get('ev') and not _m.get('ev'):
+            _ev, _st = [], [0, 0]
+            for _g in _w['ev']:
+                _v = _g[1] == 1
+                _st[0 if _v == bool(_m['h']) else 1] += 1
+                _e = {'m': _g[0], 's': list(_st), 'v': 1 if _v else 0}
+                if len(_g) > 3: _e['f'] = _g[3]
+                if _v and _e.get('f') != 'ed': _e['i'] = _PN[_g[2]]
+                else: _e['p'] = _g[2]
+                _ev.append(_e)
+            assert _st == ([_m['gf'], _m['ga']] if _m['h'] else [_m['ga'], _m['gf']]), _m['d']
+            _m['ev'] = _ev; _src['ev'] = 'kranten'
+            _gc = collections.Counter(_e['i'] for _e in _ev if 'i' in _e)
+            for _l in (_m.get('lu') or []):
+                if _gc.get(_l[0]):
+                    while len(_l) < 3: _l.append(0)
+                    if not _l[2]: _l[2] = _gc[_l[0]]
+        for _naam, _g in _w.get('lu_doelpunten', {}).items():
+            for _l in (_m.get('lu') or []):
+                if _l[0] == _PN[_naam]:
+                    while len(_l) < 3: _l.append(0)
+                    _l[2] = _g
+                    while len(_l) > 2 and not _l[-1]: _l.pop()
+        for _naam, _min in _w.get('wissels', []):
+            _lu = _m.get('lu') or []
+            _uit = [l for l in _lu if l[0] == _PN[_naam] and len(l) > 5 and l[5] == 'U']
+            _in = [l for l in _lu if len(l) > 5 and l[5] == 'I']
+            if len(_uit) == 1:
+                _uit[0][5] = 'U' + _min
+                if len(_in) == 1: _in[0][5] = 'I' + _min
+        if _w.get('cd') and not _m.get('cd'):
+            _m['cd'] = [{k: (v if k != 'i_naam' else None) for k, v in c.items() if k != 'i_naam'} | ({'i': _PN[c['i_naam']]} if 'i_naam' in c else {}) for c in _w['cd']]
+            _src['cd'] = 'kranten'
+        if _w.get('note') and _w['note'] not in (_m.get('note') or ''):
+            _m['note'] = ((_m.get('note') or '') + ' ' + _w['note']).strip()
+        for _b in _w.get('bronnen', []):
+            _m.setdefault('bronnen', [])
+            if _b not in _m['bronnen']: _m['bronnen'].append(_b)
+    print('krantenverslagen 1954-55 toegepast:', _nkr)
 
 # ---------- voetbalarchieven.nl: ontbrekende toeschouwers, scheidsrechters en scoreverlopen (profperiode) ----------
 # Toeschouwers en scheidsrechter: één bron volstaat (besluit Dave 06-12-2026). Scoreverloop: alleen als de
