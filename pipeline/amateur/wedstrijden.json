@@ -6275,7 +6275,7 @@
       1,
       1
      ],
-     "p": "Lommen"
+     "p": "Jeu Lommen"
     },
     {
      "v": 1,
@@ -6288,7 +6288,11 @@
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
-   }
+   },
+   "spelers": [
+    "Jeu Lommen"
+   ],
+   "spelers_notitie": "Doelpuntenmaker 'Lommen' is Jeu Lommen (besluit Dave 06-12-2026; foto Gemeentearchief Venlo 1951 als VVV-speler)."
   },
   {
    "seizoen": "1948-1949",
@@ -6498,12 +6502,16 @@
       3,
       0
      ],
-     "p": "Lommen"
+     "p": "Jeu Lommen"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
-   }
+   },
+   "spelers": [
+    "Jeu Lommen"
+   ],
+   "spelers_notitie": "Doelpuntenmaker 'Lommen' is Jeu Lommen (besluit Dave 06-12-2026; foto Gemeentearchief Venlo 1951 als VVV-speler)."
   },
   {
    "seizoen": "1948-1949",
@@ -6937,12 +6945,16 @@
       1,
       4
      ],
-     "p": "Lommen"
+     "p": "Jeu Lommen"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
-   }
+   },
+   "spelers": [
+    "Jeu Lommen"
+   ],
+   "spelers_notitie": "Doelpuntenmaker 'Lommen' is Jeu Lommen (besluit Dave 06-12-2026; foto Gemeentearchief Venlo 1951 als VVV-speler)."
   },
   {
    "seizoen": "1948-1949",
