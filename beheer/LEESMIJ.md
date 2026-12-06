@@ -22,7 +22,7 @@ de browser.
 |---|---|---|
 | Beelden | `pipeline/beelden/catalogus.json` | Rechtstreeks: soort, datum, bijschrift, bron, fotograaf, toestemming, **tags**, koppelingen (persoon, wedstrijd, seizoen, club, hoofd, positie). Je kunt ook de status `te_beschrijven` weghalen. Er is een bulkactie om een tag of koppeling aan een selectie toe te voegen. |
 | Amateurduels | `pipeline/amateur/wedstrijden.json` | Rechtstreeks: duels wijzigen of toevoegen, met doelpunten (de stand rekent het scherm zelf uit), spelers die de bron noemt, bronnen, status en `een_bron`. |
-| Wedstrijden betaald voetbal | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: deze duels komen uit veel bronbestanden (`build.py`, `tm.txt`, `lu_vb.txt`, …). Twee bronnen zijn verplicht. |
+| Wedstrijden betaald voetbal | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: deze duels komen uit veel bronbestanden (`build.py`, `tm.txt`, `lu_vb.txt`, …). Je bewerkt de algemene gegevens, de doelpunten, de kaarten en de opstelling rij voor rij (minuut, speler, soort, wissels). Je kunt ook een nieuwe wedstrijd invoeren. Het scherm zet alleen de gewijzigde onderdelen in de wachtrij, met een leesbare samenvatting. Twee bronnen zijn verplicht. |
 | Personen | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: gegevens aanvullen of een nieuwe persoon voorstellen. Twee bronnen zijn verplicht. |
 
 `site/data.json`, `site/beelden.json` en de andere sitebestanden past het scherm **nooit** aan.
@@ -51,7 +51,8 @@ verwerkt de datachat de wijzigingen bij de volgende bouw.
    "type": "wedstrijd",
    "doel": "1994-12-10",
    "label": "10-12-1994 VVV - FC Den Haag",
-   "velden": {"a": 6500, "rf": "Naam"},
+   "velden": {"a": 6500, "rf": "Naam", "ev": [{"m": "77", "v": 1, "s": [1, 0], "id": "gerald-sibon"}, {"m": "57", "v": 0, "s": [1, 1], "p": "Marcel Koning"}]},
+   "samenvatting": ["Toeschouwers: 1978 → 6500", "Doelpunt: 33' 1-0 Gerald Sibon → 77' 1-0 Gerald Sibon"],
    "correctie": "vrije tekst (opstelling, doelpunten, kaarten …)",
    "bronnen": [{"naam": "Transfermarkt", "url": "https://…"}, {"naam": "Limburgs Dagblad 12-12-1994"}],
    "door": "Dave",
@@ -64,10 +65,17 @@ verwerkt de datachat de wijzigingen bij de volgende bouw.
 
 - `type`:
   - `wedstrijd`: `doel` is de wedstrijd-ID (datum, of `datum-2` voor de tweede wedstrijd op die dag).
+  - `nieuwe_wedstrijd`: `doel` is de datum; `velden` bevat ook `d`, `c`, `h`, `o`, `gf`, `ga`.
   - `persoon`: `doel` is de persoons-ID.
   - `nieuwe_persoon`: `doel` is een voorgestelde ID (slug van de naam; nog niet in `personen_ids.tsv`).
 - `velden` gebruikt de veldnamen uit `docs/DATAMODEL.md`:
-  - wedstrijd: `a`, `rf`, `tr`, `t`, `ht`, `stadion`, `rd`, `note`
+  - wedstrijd: `a`, `rf`, `tr`, `t`, `ht`, `stadion`, `rd`, `note`. De waarde `null` betekent: veld leegmaken.
+  - `ev`, `cd` en `lu` staan er alleen in als ze gewijzigd zijn, en dan als **complete nieuwe lijst** voor die wedstrijd:
+    - VVV-spelers staan als persoons-ID (`id`) in plaats van speler-index (`i`), want indexen kunnen bij een bouw verschuiven.
+    - `ev`: `m`, `v` (ploeg die het doelpunt krijgt), `s` (stand als [thuis, uit], door het scherm berekend), `id` of `p`, `f` (`pen` of `ed`).
+    - `cd`: `m`, `v`, `k` (`y`, `yr` of `r`), `id` of `p`.
+    - `lu`: `{id, basis, goals, geel, rood, wissel}`. `wissel` heeft dezelfde vorm als positie 5 van `lu`: `U62` = eruit in de 62e, `I62` = erin, `U`/`I` = minuut onbekend.
+  - `samenvatting`: leesbare lijst van wat er veranderd is, bedoeld voor de commit en de controle.
   - persoon: `n`, `fn`, `b`, `gp`, `dd`, `dp`, `pos`, `l`
   - nieuwe persoon: dezelfde velden plus `rol` (`speler`, `trainer`, `voorzitter`, `bestuur` of `overig`)
 - `status`: `nieuw` (door het scherm gezet), en daarna door de datachat `verwerkt` of `afgewezen`, met een korte `reactie`.
