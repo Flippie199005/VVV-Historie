@@ -1004,6 +1004,27 @@ for _s, _t in _d['tables'].items():
     for _row in _t['rows']:
         _n = clubnaam(_row[1], _s)
         if _n != _row[1] and _row[1] not in ('VVV', 'FC VVV', 'VVV-Venlo'): _row[1] = _n; _nca['standen'] += 1
+# naam van VVV zelf per periode (clubnamen.json): standen op de einddatum van het seizoen, wedstrijden op de speeldatum
+def _vvvnaam(dt):
+    for _c in CLUBNAMEN:
+        _v = _c['van'] if len(_c['van']) == 10 else (f"{_c['van']}-01" if len(_c['van']) == 7 else f"{_c['van']}-07-01")
+        _t = _c.get('tot')
+        _t = None if _t is None else (_t if len(_t) == 10 else (f'{_t}-10' if len(_t) == 7 else f'{_t}-07-01'))
+        if _v <= dt and (_t is None or dt < _t): return _c['naam']
+    return None
+_VVVN = ('VVV', 'FC VVV', 'VVV-Venlo', "SC VVV '03")
+for _s, _t in _d['tables'].items():
+    if _t.get('amateur') or _s < '1954-1955': continue
+    _vn = _vvvnaam(f'{_s[5:]}-06-30')
+    for _row in _t['rows']:
+        if _row[9] and _vn and _row[1] in _VVVN and _row[1] != _vn: _row[1] = _vn; _nca['vvv-naam standen'] += 1
+for _m in _d['matches']:
+    if _m.get('ploeg') or _m['d'] < '1954-08-01': continue
+    _vn = _vvvnaam(_m['d']); _pp = _m['n'].split(' - ')
+    if _vn and len(_pp) == 2:
+        _i = 0 if _m.get('h') else 1
+        if _pp[_i] in _VVVN and _pp[_i] != _vn:
+            _pp[_i] = _vn; _m['n'] = ' - '.join(_pp); _nca['vvv-naam wedstrijden'] += 1
 for _f in _d['fixtures']:
     _n = clubnaam(_f['o'], _seiz(_f['d']))
     if _n != _f['o']:
