@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 1258,
+ "_hoogste_id_ooit": 1260,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -27302,6 +27302,42 @@
     "breed": 1920,
     "hoog": 1080,
     "duur_s": 155.0
+   },
+   "koppelingen": []
+  },
+  {
+   "id": "b1259",
+   "opslag": "r2",
+   "bestand": "web/b1259.mp4",
+   "thumb": "thumb/b1259.jpg",
+   "origineel": "originelen/b1259.mp4",
+   "soort": "video",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "1975-76 Promotie/76-02-22 Groningen - VVV 0-2/Groningen - VVV 0-2 75-76.mp4",
+   "toegevoegd": "2026-12-06",
+   "sha256": "356186c22cdb51fe58019b265b6d1fa01b3e69a6a49fa381dc3d39db0b8b4b20",
+   "formaat": {
+    "breed": 640,
+    "hoog": 480,
+    "duur_s": 355.9
+   },
+   "koppelingen": []
+  },
+  {
+   "id": "b1260",
+   "opslag": "r2",
+   "bestand": "web/b1260.mp4",
+   "thumb": "thumb/b1260.jpg",
+   "origineel": "originelen/b1260.mp4",
+   "soort": "video",
+   "status": "te_beschrijven",
+   "aangeleverd_als": "1975-76 Promotie/76-03-21 VVV - Heereveen 1-0/VVV - Heereveen 1-0 75-76.mp4",
+   "toegevoegd": "2026-12-06",
+   "sha256": "7b3fc3efb7e86bf480b62d7b084efd5fd900cda56d17caa2996bf4725e8ee24c",
+   "formaat": {
+    "breed": 640,
+    "hoog": 480,
+    "duur_s": 395.7
    },
    "koppelingen": []
   }
