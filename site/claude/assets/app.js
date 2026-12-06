@@ -64,7 +64,9 @@ function beeldenVan(type,id){const ids=(BB.index[type]||{})[id]||[];const h=((BB
 /* compat voor logic.js (palmares): oud media-formaat {src,thumb,caption} */
 const MK={persons:'persoon',matches:'wedstrijd',seasons:'seizoen'};
 const mediaFor=(kind,key)=>beeldenVan(MK[kind],key).filter(b=>!isMedia(b)).map(b=>({src:bsrc(b.bestand),thumb:bsrc(b.kthumb||b.thumb||b.bestand),caption:b.cap+(b.bron?' · Bron: '+b.bron:''),date:b.datum}));
-const bron=b=>`<span class="bron">Bron: ${esc(b.bron||'onbekend')}${b.fotograaf?' · foto: '+esc(b.fotograaf):''}</span>`;
+/* bronvermelding (verplicht o.a. bij het Gemeentearchief Venlo) + link naar het origineel (bron_url) */
+const origLink=b=>b.bron_url&&!(isMedia(b)&&!b.bestand)?`<a class="orig" href="${esc(b.bron_url)}" rel="noopener" target="_blank">Bekijk origineel bij de bron ↗</a>`:'';
+const bron=b=>`<span class="bron">Bron: ${esc(b.bron||'onbekend')}${b.fotograaf?' · foto: '+esc(b.fotograaf):''}${b.bron_url&&!(isMedia(b)&&!b.bestand)?' · '+origLink(b):''}</span>`;
 const datumTxt=d=>!d?'':d.length===10?fds(d):d.length===7?MON[+d.slice(5)-1]+' '+d.slice(0,4):d;
 /* audio en video (soort 'audio'/'video'): met een eigen bestand (R2) spelen ze op de site (HTML5-speler);
    YouTube/Vimeo via hun privacyvriendelijke speler; met alleen een url (bijv. De Schatkamer van Beeld en Geluid,
@@ -216,7 +218,9 @@ function puntenSys(rows){let a=0,b=0;for(const r of rows||[]){const p=parseInt(r
 const puntenNoot=rows=>puntenSys(rows)===2?'<p class="small ptnoot"><b>Tweepuntensysteem:</b> 2 punten voor een overwinning, 1 voor een gelijkspel.</p>':'';
 function standTable(sn){const t=(D.tables||{})[sn];if(!t)return '';const cur=sn===CURS()&&tpos(sn)&&tpos(sn).cur;const rnd=Math.max(...t.rows.map(r=>+r[2]||0));
   return `<section class="sec"><h2>${cur?`Tussenstand na speelronde ${rnd}`:'Eindstand'} ${esc(D.levels[sn]||t.competitie||'')}</h2><div class="scroll"><table class="stand"><thead><tr><th scope="col" class="n">#</th><th scope="col">Club</th><th scope="col" class="n">Gs</th><th scope="col" class="n">W</th><th scope="col" class="n">G</th><th scope="col" class="n">V</th><th scope="col" class="n hide-s">Doelsaldo</th><th scope="col" class="n">Ptn</th></tr></thead><tbody>${t.rows.map(r=>`<tr${r[9]?' class="me"':''}><td class="n">${esc(r[0]||'–')}</td><td><span class="clubcell">${badge(r[1])}${r[9]?`<b>${esc(r[1])}</b>`:OBY[r[1]]?clink(r[1]):esc(r[1])}</span></td><td class="n">${r[2]}</td><td class="n">${r[3]}</td><td class="n">${r[4]}</td><td class="n">${r[5]}</td><td class="n hide-s">${r[6]}-${r[7]}</td><td class="n"><b>${esc(r[8])}</b></td></tr>`).join('')}</tbody></table></div>${puntenNoot(t.rows)}${t.amateur?'<p class="small muted">Amateurcompetitie: telt niet mee in de statistieken van het betaald voetbal.</p>':''}${t.src?`<p class="small muted">Stand: ${esc(t.src)}</p>`:''}</section>`}
-function teamFoto(sn){const tf=beeldenVan('seizoen',sn);const main=tf.find(b=>b.soort==='teamfoto')||tf.find(b=>!isMedia(b));if(!main)return '';
+/* hoofdfoto van een seizoen: eerste teamfoto (hoofdbeeld eerst), anders het eerste beeld dat geen audio/video is; de rest staat in de galerij */
+const HTF={};function hoofdTeamfoto(sn){if(!(sn in HTF)){const tf=beeldenVan('seizoen',sn);HTF[sn]=tf.find(b=>b.soort==='teamfoto')||tf.find(b=>!isMedia(b))||null}return HTF[sn]}
+function teamFoto(sn){const main=hoofdTeamfoto(sn);if(!main)return '';
   return `<section class="sec">${fig(main,'teamfoto')}</section>`}
 /* ---------- seizoen in delen (seizoen_delen: alleen 1954-1955, NBVB = Sportclub Venlo '54, KNVB = VVV) ---------- */
 /* persoon zoeken op naam (voor selectieregels zonder i/id): eerst de slug, dan exacte naam; alleen bij één treffer */
@@ -243,7 +247,7 @@ function pSeizoenDeel(sn,dk,tab){
   const sub=`${esc(x.ploeg)} · ${esc(x.bond)} · ${esc(x.competitie)} · ${fds(x.van)} – ${fds(x.tot)}${coaches.length?' · Trainer'+(coaches.length>1?'s':'')+': '+coaches.map(tlink).join(', '):''}`;
   let body='';
   if(tab==='selectie')body=deelSelectie(x);
-  else body=`${stand?standBlock(stand,x.stand==='tables'?'Eindstand '+esc(s.lv||x.competitie):(/afgebroken/i.test(x.competitie)?'Stand bij het afbreken · ':'Eindstand ')+esc(x.competitie)):''}<section class="sec"><h2>Wedstrijden ${esc(x.bond)}</h2>${all.length?matchFilter('sf',all,{key:'s'+sn+dk,tr:1,lim:1000}):'<p class="muted">Geen wedstrijden.</p>'}</section>${dpm&&dpm.length?`<section class="sec"><h2>Doelpuntenmakers</h2><p class="small muted">Per wedstrijd onbekend; alleen het totaal over dit deel.</p><ol class="rank">${dpm.map(([n,g])=>`<li>${persoonOpNaam(n)?`<a href="${U.person(persoonOpNaam(n))}">${esc(n)}</a>`:esc(n)} <span class="muted">${g} goal${g>1?'s':''}</span></li>`).join('')}</ol></section>`:''}${seasonPlayers({ms:off})}${gallery(beeldenVan('seizoen',sn).filter(b=>b.soort!=='teamfoto'),'Beelden uit dit seizoen')}`;
+  else body=`${stand?standBlock(stand,x.stand==='tables'?'Eindstand '+esc(s.lv||x.competitie):(/afgebroken/i.test(x.competitie)?'Stand bij het afbreken · ':'Eindstand ')+esc(x.competitie)):''}<section class="sec"><h2>Wedstrijden ${esc(x.bond)}</h2>${all.length?matchFilter('sf',all,{key:'s'+sn+dk,tr:1,lim:1000}):'<p class="muted">Geen wedstrijden.</p>'}</section>${dpm&&dpm.length?`<section class="sec"><h2>Doelpuntenmakers</h2><p class="small muted">Per wedstrijd onbekend; alleen het totaal over dit deel.</p><ol class="rank">${dpm.map(([n,g])=>`<li>${persoonOpNaam(n)?`<a href="${U.person(persoonOpNaam(n))}">${esc(n)}</a>`:esc(n)} <span class="muted">${g} goal${g>1?'s':''}</span></li>`).join('')}</ol></section>`:''}${seasonPlayers({ms:off})}${gallery(beeldenVan('seizoen',sn).filter(b=>b.id!==(hoofdTeamfoto(sn)||{}).id),'Beelden uit dit seizoen')}`;
   return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/seizoenen">Seizoenen</a></p><h1 tabindex="-1">Seizoen ${esc(sn)}</h1><p class="labels">${labTags(s.lab||D.labels[sn])}</p>${keuze}<p class="sub">${sub}</p>${x.notitie?`<p class="small">${esc(x.notitie)}</p>`:''}<div class="kpis">${k.join('')}</div>${nav}</div></section>
   <div class="wrap">${teamFoto(sn)}${tabs([[Ud(sn,dk,''),'Wedstrijden en stand',''],[Ud(sn,dk,'selectie'),'Selectie','selectie']],tab||'')}${body}</div>`;
 }
@@ -268,7 +272,7 @@ function pSeizoen(sn,tab){
   let body='';
   if(tab==='selectie')body=selectieBody(sn);
   else{const all=M.filter(m=>m.s===sn);
-    body=`${standTable(sn)}<section class="sec"><h2>Wedstrijden</h2>${all.length?matchFilter('sf',all,{key:'s'+sn,tr:1,lim:1000}):'<p class="muted">'+(sn>=CURS()?'Nog geen wedstrijden gespeeld.':'Van dit seizoen zijn (nog) geen wedstrijden van VVV ingevoerd; alleen de eindstand.')+'</p>'}</section>${seasonPlayers(s)}${gallery(beeldenVan('seizoen',sn).filter(b=>b.soort!=='teamfoto').slice(0),'Beelden uit dit seizoen')}`}
+    body=`${standTable(sn)}<section class="sec"><h2>Wedstrijden</h2>${all.length?matchFilter('sf',all,{key:'s'+sn,tr:1,lim:1000}):'<p class="muted">'+(sn>=CURS()?'Nog geen wedstrijden gespeeld.':'Van dit seizoen zijn (nog) geen wedstrijden van VVV ingevoerd; alleen de eindstand.')+'</p>'}</section>${seasonPlayers(s)}${gallery(beeldenVan('seizoen',sn).filter(b=>b.id!==(hoofdTeamfoto(sn)||{}).id),'Beelden uit dit seizoen')}`}
   return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/seizoenen">Seizoenen</a></p><h1 tabindex="-1">Seizoen ${esc(sn)}</h1><p class="labels">${labTags(s.lab||D.labels[sn])}</p><p class="sub">${sub}</p><div class="kpis">${k.join('')}</div>${nav}</div></section>
   <div class="wrap">${teamFoto(sn)}${tabs([[U.season(sn),'Wedstrijden en stand',''],[U.sel(sn),'Selectie','selectie']],tab||'')}${body}</div>`;
 }
