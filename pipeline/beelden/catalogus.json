@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 536,
+ "_hoogste_id_ooit": 540,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -11426,6 +11426,131 @@
    "formaat": {
     "breed": 3680,
     "hoog": 2443
+   }
+  },
+  {
+   "id": "b0537",
+   "opslag": "r2",
+   "bestand": "web/b0537.jpg",
+   "thumb": "thumb/b0537.jpg",
+   "origineel": "originelen/b0537.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1954-08-14",
+   "bijschrift": "Voetbal. Eerste profwedstrijd. Alkmaar tegen Venlo (3-0). 1e helft. Aanval Venlo. Doelman Gerard Snabelie (Alkmaar). Rechts Kabel (Alkmaar)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.09/906-6638)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a927c5d4-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a927c5d4-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1954-08-14",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    }
+   ],
+   "sha256": "808792af6e3350f6e69d507cabd3fab0e48ef5f010b48f484363924ce62245ed",
+   "formaat": {
+    "breed": 3247,
+    "hoog": 2531
+   }
+  },
+  {
+   "id": "b0538",
+   "opslag": "r2",
+   "bestand": "web/b0538.jpg",
+   "thumb": "thumb/b0538.jpg",
+   "origineel": "originelen/b0538.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1954-08-14",
+   "bijschrift": "Voetbal. Eerste profwedstrijd. Alkmaar tegen Venlo (3-0). 1e helft. Aanval Venlo. Doelman Gerard Snabelie (Alkmaar).",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.09/906-6639)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a927c69c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a927c69c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1954-08-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    }
+   ],
+   "sha256": "62b45ced922f45ae66eb3325fb8b586510aa0e515f67bd01036fa3d3f9eb0723",
+   "formaat": {
+    "breed": 3262,
+    "hoog": 2516
+   }
+  },
+  {
+   "id": "b0539",
+   "opslag": "r2",
+   "bestand": "web/b0539.jpg",
+   "thumb": "thumb/b0539.jpg",
+   "origineel": "originelen/b0539.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1954-08-14",
+   "bijschrift": "Voetbal. Eerste profwedstrijd. Alkmaar tegen Venlo (3-0). 2e helft. Alkmaar moest van shirt wisselen wegens kleurovereenkomsten (rood) met Venlo",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.09/906-6637)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a927c46c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a927c46c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1954-08-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    }
+   ],
+   "sha256": "10b2b9d92b9825764f1dc18ae19f750404be454c7ee88fc64a56fed44f51aab2",
+   "formaat": {
+    "breed": 3247,
+    "hoog": 2516
+   }
+  },
+  {
+   "id": "b0540",
+   "opslag": "r2",
+   "bestand": "web/b0540.jpg",
+   "thumb": "thumb/b0540.jpg",
+   "origineel": "originelen/b0540.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1954-08-14",
+   "bijschrift": "Voetbal. Eerste profwedstrijd. Alkmaar tegen Venlo (3-0). 1ste helft. Keeper Gerard Snabilie (Alkmaar) redt",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.09/906-6636)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a927c3ae-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a927c3ae-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1954-08-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    }
+   ],
+   "sha256": "192c7b78682b16e20d7fda8132369ce36887a5a39298458a4d2491c359fc11d1",
+   "formaat": {
+    "breed": 3271,
+    "hoog": 2525
    }
   }
  ]
