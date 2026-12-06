@@ -189,6 +189,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
     if(wk){await go(nw,'#/wedstrijd/'+wk.id);const tile=nw.document.querySelector('.vtile[data-beeld="'+v.id+'"]');ok(tile,'video-tegel bij wedstrijd '+wk.id);
       tile&&tile.click();const vb=nw.document.querySelector('#viewerbody');ok(/Beeld en Geluid/.test(vb.textContent)?!!vb.querySelector('a.btn[target=_blank]'):!!vb.querySelector('video,iframe'),'video opent in de speler of als link naar de bron');}
     await go(nw,'#/seizoen/1958-1959');ok(!nw.document.querySelector('.teamfoto .vtile'),'video wordt niet als teamfoto gebruikt');}
+  await go(nw,'#/wedstrijd/1976-08-22');const vt40=nw.document.querySelector('.vtile[data-beeld="b0140"]');if(vt40){ok(/8:49/.test(vt40.textContent),'eigen video: speelduur 8:49 op de tegel');vt40.click();ok(nw.document.querySelector('#viewerbody video source[src$="b0140.mp4"]')&&/thumb\/b0140\.jpg/.test(nw.document.querySelector('#viewerbody video').getAttribute('poster')),'eigen video b0140 speelt in de site met poster')}
   // speler voor eigen bestand en YouTube (testbeelden, alleen in deze test)
   const BBt=n.BMAP;BBt.t1={id:'t1',soort:'video',bestand:'https://pub-x.r2.dev/video/test.mp4',bijschrift:'test',bron:'eigen',koppelingen:[]};BBt.t2={id:'t2',soort:'video',url:'https://www.youtube.com/watch?v=dQw4w9WgXcQ',bron:'YouTube',koppelingen:[]};
   n.openViewer('t1');ok(nw.document.querySelector('#viewerbody video source[src$="test.mp4"]'),'eigen mp4 speelt in de site');
