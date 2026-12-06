@@ -33,6 +33,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Bereikbaarheid testen
+        if: github.event.inputs.droog == '1'
+        run: |
+          for u in 'https://collecties.venlo.nl/detail.php?id=1077520' 'https://collecties.venlo.nl/zoeken/groep=Beelddocumenten/Vrij_zoeken=VVV/endless_scroll=off/aantalpp=1000/weergave=tabel/?nav_id=0-0'; do curl -s -A 'Mozilla/5.0 (VVV-historie)' -o /tmp/p.html -w "%{http_code} %{size_download}\n" "$u"; grep -o 'MediaViewer/[0-9]*' /tmp/p.html | head -2; grep -c 'data-id=' /tmp/p.html; grep -o '<title>[^<]*' /tmp/p.html; done
       - name: Foto's ophalen
         id: run
         run: |
