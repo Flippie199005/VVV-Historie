@@ -66,8 +66,9 @@ def children(base, item):
 
 def bestanden(base, item, pad):
     """(relatief pad, item) voor elk bestand, recursief."""
-    if 'folder' in item:
-        for k in children(base, item):
+    if 'folder' in item or 'bundle' in item:
+        kids = item['children'] if 'children' in item and not item.get('children@odata.nextLink') else children(base, item)
+        for k in kids:
             yield from bestanden(base, k, f"{pad}/{k['name']}" if pad else k['name'])
     elif 'file' in item:
         yield pad, item
@@ -93,8 +94,8 @@ def main():
             fouten.append(f'{PC_BASE} (badger): {e}')
     if not root:
         print('Kon de deellink niet openen. Staat hij op "Iedereen met de koppeling"?'); print('\n'.join(fouten)); return 1
-    print(f"gedeeld item: {root.get('name')} ({'map' if 'folder' in root else 'bestand'}, {root.get('size', 0) / 1e6:.0f} MB) via {base}")
-    if 'folder' in root:
+    print(f"gedeeld item: {root.get('name')} ({'map' if ('folder' in root or 'bundle' in root) else 'bestand'}, {root.get('size', 0) / 1e6:.0f} MB) via {base}")
+    if 'folder' in root or 'bundle' in root:
         lijst = [(f"{root['name']}/{p}", it) for p, it in bestanden(base, root, '')]
     else:
         lijst = [(root['name'], root)]
