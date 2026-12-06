@@ -410,3 +410,9 @@ a.vtile{text-decoration:none;color:#fff}
 .vgo.vbar:focus-visible{outline:3px solid #1a73e8;outline-offset:-3px}
 .gal figure>*{flex-shrink:0}
 .vgo.vbar{flex:none}
+/* beeldbank: kale miniaturen; bron en koppelingen pas in de vergroting */
+.gal.bank figure.mini .bron,.gal.bank figure.mini .muted{display:none}
+.gal.bank figure.mini figcaption{display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:calc(2 * 1.4em + 16px);box-sizing:border-box}
+.gal.bank figure.mini .vgo.vbar{font-size:13px;padding:6px 8px}
+.gal.bank .vtile:not(:has(img)){aspect-ratio:4/3}
+.gal.bank figure.mini figcaption{line-height:1.4;padding:0;margin:8px 10px;height:2.8em;min-height:0}
