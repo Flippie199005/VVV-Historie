@@ -22,6 +22,12 @@ R2-bucket vvv-historie-beelden     (PUBLIEK via eigen domein)
    `Bron:`, `Rechten:`, `Publiceren:` …; lege velden mogen). Een `map.txt` in een map geldt voor alle
    beelden in die map (bijv. per seizoen); een eigen `foto.txt` gaat daarboven. Losse tekst zonder
    sleutel wordt het bijschrift. De velden komen in de catalogus onder `aanlevering` (niet gepubliceerd).
+   **Veel beelden tegelijk (bijv. vanaf OneDrive)?** Download de map in OneDrive (web) met
+   *Downloaden*: je krijgt één zip. Geef die zip de naam van de map (bijv. `1976-77.zip`, want
+   OneDrive noemt hem `OneDrive_1_<datum>.zip`) en sleep hem in `inbox/`. Niet uitpakken: de
+   verwerking pakt de zip zelf uit en houdt de mappenstructuur aan (mapnamen helpen bij het
+   beschrijven). Het dashboard neemt maximaal 100 bestanden per keer, een zip telt als één.
+   Is een zip te groot om te uploaden, download dan per submap.
 2. Elke nacht (of direct via Actions → "Beelden-inbox verwerken" → Run workflow) gebeurt automatisch:
    - dubbele beelden worden herkend en overgeslagen;
    - het origineel gaat ongewijzigd naar `originelen/`;

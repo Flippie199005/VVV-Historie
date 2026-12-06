@@ -14,12 +14,14 @@ Per beeld in inbox/:
   - een tekstbestand met dezelfde naam (foto.jpg + foto.txt) geeft de beschrijving: regels
     'Sleutel: waarde' (zie docs/foto-sjabloon.txt) worden velden, overige tekst wordt het bijschrift
   - map.txt in een map geldt voor alle beelden in die map; een eigen foto.txt gaat voor
+  - een .zip (bijv. een OneDrive-download van een hele map) wordt eerst uitgepakt in inbox/,
+    met behoud van de mappenstructuur; daarna verdwijnt de zip
 Daarna beschrijft Claude het beeld en legt de koppelingen.
 
 Omgevingsvariabelen: R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY,
                      R2_BUCKET_ORIGINELEN, R2_BUCKET_WEB  (R2_ENDPOINT alleen voor tests)
 """
-import hashlib, io, json, os, re, sys
+import hashlib, io, json, os, re, sys, tempfile, zipfile
 from datetime import date
 
 import boto3
@@ -124,9 +126,46 @@ def toepassen(rec, velden, bijschrift):
     if s in SOORT_OK: rec['soort'] = s
 
 
+ZIP_SKIP = {'desktop.ini', 'thumbs.db', '.ds_store'}
+
+
+def pak_zips_uit(s3, b_org):
+    """Elke .zip in inbox/ uitpakken naar inbox/ (mappen blijven behouden) en de zip verwijderen.
+    Staat alles in de zip onder één bovenmap (zoals bij een OneDrive-download), dan wordt die map
+    gebruikt; anders komt de inhoud in een map met de naam van de zip."""
+    zips = [o['Key'] for page in s3.get_paginator('list_objects_v2').paginate(Bucket=b_org, Prefix='inbox/')
+            for o in page.get('Contents', []) if o['Key'].lower().endswith('.zip')]
+    for zk in zips:
+        with tempfile.TemporaryDirectory() as t:
+            lokaal = os.path.join(t, 'in.zip')
+            s3.download_file(b_org, zk, lokaal)
+            try:
+                zf = zipfile.ZipFile(lokaal)
+            except zipfile.BadZipFile:
+                print('  kapotte zip, blijft staan:', zk); continue
+            leden = [z for z in zf.infolist() if not z.is_dir() and '__MACOSX/' not in z.filename
+                     and os.path.basename(z.filename).lower() not in ZIP_SKIP]
+            top = {z.filename.split('/')[0] for z in leden}
+            basis = os.path.dirname(zk)
+            if not (len(top) == 1 and all('/' in z.filename for z in leden)):
+                basis = os.path.join(basis, os.path.splitext(os.path.basename(zk))[0])
+            for z in leden:
+                with zf.open(z) as f, tempfile.TemporaryFile() as buf:
+                    while True:
+                        blok = f.read(1 << 20)
+                        if not blok: break
+                        buf.write(blok)
+                    buf.seek(0)
+                    s3.upload_fileobj(buf, b_org, f'{basis}/{z.filename}')
+            zf.close()
+            print(f'zip uitgepakt: {zk} -> {len(leden)} bestanden in {basis}/')
+            s3.delete_object(Bucket=b_org, Key=zk)
+
+
 def main():
     s3 = client()
     b_org, b_web = os.environ['R2_BUCKET_ORIGINELEN'], os.environ['R2_BUCKET_WEB']
+    pak_zips_uit(s3, b_org)
     cat = json.load(open(CAT, encoding='utf-8'))
     bekend = {b['sha256']: b for b in cat['beelden'] if b.get('sha256')}
     # nooit een ID hergebruiken, ook niet van verwijderde records
