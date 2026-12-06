@@ -1,0 +1,52 @@
+name: Foto's Gemeentearchief Venlo ophalen
+
+# Haalt de geselecteerde VVV-foto's uit de beeldbank van het Gemeentearchief Venlo, zet ze op R2
+# en beschrijft/koppelt ze in pipeline/beelden/catalogus.json. Zie pipeline/gav_fotos.py.
+on:
+  workflow_dispatch:
+    inputs:
+      droog:
+        description: "Alleen tonen, niets opslaan (1 = ja)"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: beelden-inbox
+  cancel-in-progress: false
+
+jobs:
+  gav:
+    runs-on: ubuntu-latest
+    env:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET_ORIGINELEN: ${{ vars.R2_BUCKET_ORIGINELEN || 'vvv-historie-orginelen' }}
+      R2_BUCKET_WEB: ${{ vars.R2_BUCKET_WEB || 'vvv-historie-beelden' }}
+      GAV_DROOG: ${{ github.event.inputs.droog }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Foto's ophalen
+        id: run
+        run: |
+          pip install -q boto3 pillow pillow-heif
+          python3 pipeline/gav_fotos.py
+      - name: Opslaan en publiceren
+        if: steps.run.outputs.nieuw != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd pipeline && python3 build_beelden.py && cd ..
+          git config user.name "gav-fotos"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add pipeline/beelden/catalogus.json site/beelden.json site/media.json
+          git commit -m "Gemeentearchief Venlo: ${{ steps.run.outputs.nieuw }} foto's toegevoegd en gekoppeld"
+          git pull --rebase && git push
+          gh workflow run pages.yml
