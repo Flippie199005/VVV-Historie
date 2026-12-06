@@ -95,7 +95,7 @@ VELDEN = {'soort': 'soort', 'datum': 'datum', 'seizoen': 'seizoen', 'wedstrijd':
           'bijschrift': 'bijschrift', 'omschrijving': 'bijschrift', 'opmerking': 'opmerking', 'plaats': 'plaats'}
 RIJEN = ('staand', 'zittend', 'gehurkt', 'liggend', 'boven', 'midden', 'onder', 'achter', 'voor', 'v.l.n.r')
 SOORT_OK = {'portret', 'teamfoto', 'wedstrijdfoto', 'poster', 'logo', 'krantenknipsel', 'document',
-            'programmaboekje', 'stadion', 'video', 'overig'}
+            'programmaboekje', 'stadion', 'video', 'audio', 'overig'}
 
 
 def lees_txt(tekst):

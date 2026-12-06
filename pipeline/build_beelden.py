@@ -18,7 +18,7 @@ CLUBLOGOS = os.path.join(HERE, 'clublogos.json')
 NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag', 'aanlevering'}
 
 SOORTEN = {'portret', 'teamfoto', 'wedstrijdfoto', 'poster', 'logo', 'krantenknipsel',
-           'document', 'programmaboekje', 'stadion', 'video', 'overig'}
+           'document', 'programmaboekje', 'stadion', 'video', 'audio', 'overig'}
 TYPES = ('persoon', 'wedstrijd', 'seizoen', 'club')   # vaste volgorde: uitvoer moet reproduceerbaar zijn
 
 
@@ -65,8 +65,8 @@ def main():
         r2 = b.get('opslag') == 'r2'
         if r2 and not r2_url: errors.append(f'{bid}: staat op R2 maar web_basis_url in opslag.json is leeg')
         if b.get('soort') not in SOORTEN: errors.append(f"{bid}: onbekende soort {b.get('soort')}")
-        if b.get('soort') == 'video':
-            if not b.get('url') and not b.get('bestand'): errors.append(f'{bid}: video zonder url of bestand')
+        if b.get('soort') in ('video', 'audio'):
+            if not b.get('url') and not b.get('bestand'): errors.append(f"{bid}: {b['soort']} zonder url of bestand")
         else:
             for k in ('bestand', 'thumb'):
                 f = b.get(k)
@@ -140,9 +140,9 @@ def main():
              'clubs': {c: {'logo': B[h[0]]['bestand']} for c, h in hoofd['club'].items()}
                       | {c: {'logo': l[0]['bestand']} for c, l in cl['clubs'].items()
                          if any(not e.get('van') and not e.get('tot') for e in l)},
-             'persons': {personen[p]: [item(b)] for p, b in hoofd['persoon'].items() if B[b[0]].get('bestand') and B[b[0]].get('soort') != 'video'},
-             'matches': {wd[w]: [item(b)] for w, b in hoofd['wedstrijd'].items() if B[b[0]].get('bestand') and B[b[0]].get('soort') != 'video'},
-             'seasons': {s: [item(b)] for s, b in hoofd['seizoen'].items() if B[b[0]].get('bestand') and B[b[0]].get('soort') != 'video'}}   # video's (zonder bestand) alleen in beelden.json
+             'persons': {personen[p]: [item(b)] for p, b in hoofd['persoon'].items() if B[b[0]].get('bestand') and B[b[0]].get('soort') not in ('video', 'audio')},
+             'matches': {wd[w]: [item(b)] for w, b in hoofd['wedstrijd'].items() if B[b[0]].get('bestand') and B[b[0]].get('soort') not in ('video', 'audio')},
+             'seasons': {s: [item(b)] for s, b in hoofd['seizoen'].items() if B[b[0]].get('bestand') and B[b[0]].get('soort') not in ('video', 'audio')}}   # video's (zonder bestand) alleen in beelden.json
     # site/clublogos.json: per club het standaardlogo en eventuele periodes (VVV uit de beeldbank)
     logos = {}
     for c, h in hoofd['club'].items():

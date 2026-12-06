@@ -55,7 +55,7 @@ publiceert de site niet.
 | `bestand` | ja (behalve video) | pad binnen `site/` |
 | `thumb` | nee | kleine versie |
 | `url` | bij video | externe link (YouTube, Beeld en Geluid); een video uit de R2-inbox heeft in plaats daarvan `bestand` = `web/<id>.mp4` (H.264, max. 1280 px), `thumb` = stilstaand beeld en `formaat.duur_s` |
-| `soort` | ja | `portret`, `teamfoto`, `wedstrijdfoto`, `poster`, `logo`, `krantenknipsel`, `document`, `programmaboekje`, `stadion`, `video`, `overig` |
+| `soort` | ja | `portret`, `teamfoto`, `wedstrijdfoto`, `poster`, `logo`, `krantenknipsel`, `document`, `programmaboekje`, `stadion`, `video`, `audio` (radiofragment, altijd met `url`), `overig` |
 | `datum` | nee | `JJJJ`, `JJJJ-MM` of `JJJJ-MM-DD` (zo precies als bekend) |
 | `bijschrift` | nee | tekst onder het beeld |
 | `bron` | ja | herkomst, wordt altijd getoond |

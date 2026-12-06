@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 330,
+ "_hoogste_id_ooit": 380,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -5509,6 +5509,813 @@
      "hoofd": true
     }
    ]
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076863331",
+   "datum": "1991-08-24",
+   "bijschrift": "Radiofragment over SVV / Dordrecht '90 - VVV (6-1), 24 augustus 1991, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 24 augustus 1991 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-08-24"
+    }
+   ],
+   "id": "b0331",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076884531",
+   "datum": "1992-02-08",
+   "bijschrift": "Radiofragment over VVV - SVV / Dordrecht '90 (3-2), 8 februari 1992, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 8 februari 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-02-08"
+    }
+   ],
+   "id": "b0332",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076881731",
+   "datum": "1992-03-14",
+   "bijschrift": "Radiofragment over VVV - De Graafschap (1-2), 14 maart 1992, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 14 maart 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-03-14"
+    }
+   ],
+   "id": "b0333",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076848831",
+   "datum": "1992-01-12",
+   "bijschrift": "Radiofragment over Vitesse - VVV (6-1), 12 januari 1992, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 12 januari 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-01-12"
+    }
+   ],
+   "id": "b0334",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101712250239857131",
+   "datum": "2017-01-22",
+   "bijschrift": "Radiofragment over VVV - MVV Maastricht (2-1), 22 januari 2017, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 22 januari 2017 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-01-22"
+    }
+   ],
+   "id": "b0335",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076848331",
+   "datum": "1992-01-26",
+   "bijschrift": "Radiofragment over Feyenoord - VVV (5-1), 26 januari 1992, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 26 januari 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-01-26"
+    }
+   ],
+   "id": "b0336",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101903030253680331",
+   "datum": "2019-03-03",
+   "bijschrift": "Radiofragment over FC Groningen - VVV (3-2), 3 maart 2019, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 3 maart 2019 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-03-03"
+    }
+   ],
+   "id": "b0337",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076860731",
+   "datum": "1991-09-14",
+   "bijschrift": "Radiofragment over MVV - VVV (1-0), 14 september 1991, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 14 september 1991 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-09-14"
+    }
+   ],
+   "id": "b0338",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076884331",
+   "datum": "1992-02-15",
+   "bijschrift": "Radiofragment over PSV - VVV (4-0), 15 februari 1992, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 15 februari 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-02-15"
+    }
+   ],
+   "id": "b0339",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140121722831",
+   "datum": "2012-12-09",
+   "bijschrift": "Radiofragment over VVV - Vitesse (3-1), 9 december 2012, in Langs de Lijn van 17 december 2012.",
+   "bron": "Langs de Lijn (radio), 17 december 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-12-09"
+    }
+   ],
+   "id": "b0340",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140125873731",
+   "datum": "2013-04-12",
+   "bijschrift": "Radiofragment over VVV - PEC Zwolle (0-2), 12 april 2013, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 12 april 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-04-12"
+    }
+   ],
+   "id": "b0341",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101712270241805031",
+   "datum": "2016-10-27",
+   "bijschrift": "Radiofragment over PEC Zwolle - VVV (2-1), 27 oktober 2016, in Langs de Lijn en Omstreken.",
+   "bron": "Langs de Lijn en Omstreken (radio), 27 oktober 2016 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2016-10-27"
+    }
+   ],
+   "id": "b0342",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608100079846531",
+   "datum": "2003-05-23",
+   "bijschrift": "Radiofragment over VVV - ADO Den Haag (0-3), 23 mei 2003, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 23 mei 2003 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2003-05-23"
+    }
+   ],
+   "id": "b0343",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608100080005031",
+   "datum": "2005-12-20",
+   "bijschrift": "Radiofragment over SC Heerenveen - VVV (2-0), 20 december 2005, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 20 december 2005 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2005-12-20"
+    }
+   ],
+   "id": "b0344",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608100080957331",
+   "datum": "2004-05-22",
+   "bijschrift": "Radiofragment over Vitesse - VVV (5-0), 22 mei 2004, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 22 mei 2004 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2004-05-22"
+    }
+   ],
+   "id": "b0345",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140125719031",
+   "datum": "2013-03-30",
+   "bijschrift": "Radiofragment over FC Utrecht - VVV (2-1), 30 maart 2013, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 30 maart 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-03-30"
+    }
+   ],
+   "id": "b0346",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101805220245922931",
+   "datum": "2018-02-16",
+   "bijschrift": "Radiofragment over VVV - FC Groningen (1-1), 16 februari 2018, in Langs de Lijn en Omstreken.",
+   "bron": "Langs de Lijn en Omstreken (radio), 16 februari 2018 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-02-16"
+    }
+   ],
+   "id": "b0347",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076863431",
+   "datum": "1991-08-21",
+   "bijschrift": "Radiofragment over Willem II - VVV (4-0), 21 augustus 1991, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 21 augustus 1991 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-08-21"
+    }
+   ],
+   "id": "b0348",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140123213331",
+   "datum": "2013-02-15",
+   "bijschrift": "Radiofragment over NEC - VVV (1-2), 15 februari 2013, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 15 februari 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-02-15"
+    }
+   ],
+   "id": "b0349",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076827931",
+   "datum": "1991-06-02",
+   "bijschrift": "Radiofragment over Eindhoven - VVV (1-2), 2 juni 1991, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 2 juni 1991 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-06-02"
+    }
+   ],
+   "id": "b0350",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130117948831",
+   "datum": "2012-05-10",
+   "bijschrift": "Radiofragment over SC Cambuur - VVV (0-0), 10 mei 2012, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 10 mei 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-05-10"
+    }
+   ],
+   "id": "b0351",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608170158473531",
+   "datum": "2015-09-23",
+   "bijschrift": "Radiofragment over AZ - VVV (6-1), 23 september 2015, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 23 september 2015 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2015-09-23"
+    }
+   ],
+   "id": "b0352",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140125788331",
+   "datum": "2013-04-05",
+   "bijschrift": "Radiofragment over Feyenoord - VVV (1-0), 5 april 2013, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 5 april 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-04-05"
+    }
+   ],
+   "id": "b0353",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101712160234766831",
+   "datum": "2017-04-14",
+   "bijschrift": "Radiofragment over RKC Waalwijk - VVV (1-2), 14 april 2017, in Langs de Lijn en Omstreken.",
+   "bron": "Langs de Lijn en Omstreken (radio), 14 april 2017 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-04-14"
+    }
+   ],
+   "id": "b0354",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140122787431",
+   "datum": "2013-01-19",
+   "bijschrift": "Radiofragment over NAC Breda - VVV (1-0), 19 januari 2013, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 19 januari 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-01-19"
+    }
+   ],
+   "id": "b0355",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608150133123331",
+   "datum": "2013-10-31",
+   "bijschrift": "Radiofragment over SC Heerenveen - VVV (1-0), 31 oktober 2013, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 31 oktober 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-10-31"
+    }
+   ],
+   "id": "b0356",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608100079958631",
+   "datum": "2004-11-05",
+   "bijschrift": "Radiofragment over VVV - FC Dordrecht (0-1), 5 november 2004, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 5 november 2004 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2004-11-05"
+    }
+   ],
+   "id": "b0357",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076827731",
+   "datum": "1991-06-09",
+   "bijschrift": "Radiofragment over VVV - NAC (1-0), 9 juni 1991, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 9 juni 1991 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-06-09"
+    }
+   ],
+   "id": "b0358",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076881131",
+   "datum": "1992-03-29",
+   "bijschrift": "Radiofragment over FC Utrecht - VVV (3-1), 29 maart 1992, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 29 maart 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-03-29"
+    }
+   ],
+   "id": "b0359",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140122940731",
+   "datum": "2013-01-25",
+   "bijschrift": "Radiofragment over VVV - AZ (1-4), 25 januari 2013, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 25 januari 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-01-25"
+    }
+   ],
+   "id": "b0360",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608100079838731",
+   "datum": "2003-08-22",
+   "bijschrift": "Radiofragment over Excelsior - VVV (0-1), 22 augustus 2003, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 22 augustus 2003 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2003-08-22"
+    }
+   ],
+   "id": "b0361",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076874531",
+   "datum": "1992-04-12",
+   "bijschrift": "Radiofragment over FC Twente - VVV (2-1), 12 april 1992, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 12 april 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-04-12"
+    }
+   ],
+   "id": "b0362",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608080073014031",
+   "datum": "2004-05-31",
+   "bijschrift": "Radiofragment over VVV - Vitesse (1-1), 31 mei 2004, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 31 mei 2004 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2004-05-31"
+    }
+   ],
+   "id": "b0363",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608100080440331",
+   "datum": "2003-10-10",
+   "bijschrift": "Radiofragment over BV Veendam - VVV-Venlo (3-2), 10 oktober 2003, in 't Hek van de Dam van 12 oktober 2003.",
+   "bron": "'t Hek van de Dam (radio), 12 oktober 2003 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2003-10-10"
+    }
+   ],
+   "id": "b0364",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608100079971531",
+   "datum": "2005-06-09",
+   "bijschrift": "Radiofragment over VVV - RBC Roosendaal (2-1), 9 juni 2005, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 9 juni 2005 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2005-06-09"
+    }
+   ],
+   "id": "b0365",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608100079982031",
+   "datum": "2005-10-26",
+   "bijschrift": "Radiofragment over FC Utrecht - VVV (1-2), 26 oktober 2005, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 26 oktober 2005 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2005-10-26"
+    }
+   ],
+   "id": "b0366",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608100080006831",
+   "datum": "2005-12-02",
+   "bijschrift": "Radiofragment over Cambuur Leeuwarden - VVV-Venlo (1-1), 2 december 2005, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 2 december 2005 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2005-12-02"
+    }
+   ],
+   "id": "b0367",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608150132416931",
+   "datum": "2013-09-07",
+   "bijschrift": "Radiofragment over FC Dordrecht - VVV (5-0), 7 september 2013, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 7 september 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-09-07"
+    }
+   ],
+   "id": "b0368",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130118517431",
+   "datum": "2012-05-02",
+   "bijschrift": "Radiofragment over Ajax - VVV (2-0), 2 mei 2012, in Langs de Lijn van 3 mei 2012.",
+   "bron": "Langs de Lijn (radio), 3 mei 2012 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-05-02"
+    }
+   ],
+   "id": "b0369",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076860231",
+   "datum": "1991-09-28",
+   "bijschrift": "Radiofragment over VVV - FC Groningen (1-2), 28 september 1991, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 28 september 1991 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-09-28"
+    }
+   ],
+   "id": "b0370",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076860931",
+   "datum": "1991-09-08",
+   "bijschrift": "Radiofragment over VVV - Feyenoord (0-1), 8 september 1991, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 8 september 1991 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-09-08"
+    }
+   ],
+   "id": "b0371",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076849031",
+   "datum": "1992-01-05",
+   "bijschrift": "Radiofragment over Rheden - VVV (1-1), 5 januari 1992, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 5 januari 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-01-05"
+    }
+   ],
+   "id": "b0372",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076883931",
+   "datum": "1992-02-26",
+   "bijschrift": "Radiofragment over VVV - Sparta (2-2), 26 februari 1992, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 26 februari 1992 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-02-26"
+    }
+   ],
+   "id": "b0373",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608090076831131",
+   "datum": "1991-05-18",
+   "bijschrift": "Radiofragment over VVV - Eindhoven (1-1), 18 mei 1991, in Langs de Lijn.",
+   "bron": "Langs de Lijn (radio), 18 mei 1991 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-05-18"
+    }
+   ],
+   "id": "b0374",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130112214631",
+   "datum": "2011-05-01",
+   "bijschrift": "Radiofragment over VVV - Feyenoord (3-2), 1 mei 2011, in De Perstribune.",
+   "bron": "De Perstribune (radio), 1 mei 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-05-01"
+    }
+   ],
+   "id": "b0375",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130115768531",
+   "datum": "2011-12-11",
+   "bijschrift": "Radiofragment over VVV - Roda JC Kerkrade (2-0), 11 december 2011, in De Perstribune.",
+   "bron": "De Perstribune (radio), 11 december 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-12-11"
+    }
+   ],
+   "id": "b0376",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608130114477231",
+   "datum": "2011-10-02",
+   "bijschrift": "Radiofragment over VVV - AZ (1-3), 2 oktober 2011, in De Perstribune.",
+   "bron": "De Perstribune (radio), 2 oktober 2011 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-10-02"
+    }
+   ],
+   "id": "b0377",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "audio",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140126001531",
+   "datum": "2013-04-21",
+   "bijschrift": "Radiofragment over VVV - FC Twente (2-2), 21 april 2013, in De Perstribune.",
+   "bron": "De Perstribune (radio), 21 april 2013 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de opname vraagt een licentie van Beeld en Geluid.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-04-21"
+    }
+   ],
+   "id": "b0378",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140120020031",
+   "datum": "1925-04-05",
+   "bijschrift": "Polygoon-bioscoopjournaal: Middelburg – VVV (1-1), promotiecompetitie voor de eerste klasse Zuid, 5 april 1925 in Middelburg. De aanvoerder van VVV houdt een speelgoedpoes als mascotte in zijn armen.",
+   "bron": "Polygoon Hollands Nieuws, weeknummer 25-09 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "notitie": "Beeld en Geluid dateert de aflevering op 27-02-1925; in die periode speelde VVV niet tegen Middelburg. De enige ontmoeting in Middelburg was de promotiewedstrijd van 5 april 1925 (in dezelfde aflevering ook een bloemententoonstelling en boomplantdag, wat bij het voorjaar past).",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1925-04-05",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1924-1925"
+    }
+   ],
+   "id": "b0379",
+   "toegevoegd": "2026-12-06"
+  },
+  {
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/programma/2101608140120019331",
+   "datum": "1924-08",
+   "bijschrift": "Polygoon-bioscoopjournaal: voetbalwedstrijd VVV – Philips, zomer 1924.",
+   "bron": "Polygoon Hollands Nieuws, weeknummer 24-35 (Beeld en Geluid, De Schatkamer)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "notitie": "Beeld en Geluid dateert de aflevering op 29-08-1924. Datum en uitslag van de wedstrijd zijn nog niet gevonden (Delpher gaf geen verslag); daarom alleen aan het seizoen gekoppeld.",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1924-1925"
+    }
+   ],
+   "id": "b0380",
+   "toegevoegd": "2026-12-06"
   }
  ]
 }

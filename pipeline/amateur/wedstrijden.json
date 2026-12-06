@@ -2919,6 +2919,69 @@
    "een_bron": true
   },
   {
+   "seizoen": "1924-1925",
+   "d": "1925-04-05",
+   "tp": "A",
+   "c": "P",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "h": 0,
+   "o": "Middelburg",
+   "plaats": "Middelburg",
+   "gf": 1,
+   "ga": 1,
+   "note": "Promotiecompetitie om een plaats in de Zuidelijke eerste klasse tussen de tweedeklassekampioenen VVV, Middelburg en Roermond en Alliance (nr. 10 van de eerste klasse). De eerste ontmoeting VVV – Middelburg in Venlo (8 maart 1925) werd ongeveer 20 minuten na rust gestaakt wegens hagel en sneeuw. Polygoon filmde de wedstrijd in Middelburg.",
+   "bronnen": [
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1925-04-06",
+     "rubriek": "Promotie-competitie: Middelburg–V.V.V. 1–1"
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1925-04-06",
+     "rubriek": "Promotie: Middelburg–VVV 1–1"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1925-04-06",
+     "rubriek": "Promotie 2e klas afd. IV: Middelburg–V.V.V. 1–1"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1924-1925",
+   "d": "1925-05-03",
+   "tp": "A",
+   "c": "P",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "h": 1,
+   "o": "Middelburg",
+   "plaats": "Venlo",
+   "gf": 1,
+   "ga": 1,
+   "rf": "J. v.d. Dungen",
+   "note": "Promotiecompetitie. Na vier duels stond VVV derde (0 gewonnen, 3 gelijk, 1 verloren, doelsaldo 3-4) achter Alliance en Roermond; Alliance bleef eersteklasser.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1925-05-02",
+     "rubriek": "V.V.V.–Middelburg – voorbeschouwing"
+    },
+    {
+     "naam": "Bredasche Courant",
+     "datum": "1925-05-04",
+     "rubriek": "Promotiewedstrijd 2e klasse: V.V.V.–Middelburg 1–1, met stand"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1925-05-04",
+     "rubriek": "Promotie-competitie Zuiden: V.V.V.–Middelburg 1–1"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
    "seizoen": "1925-1926",
    "competitie": "KNVB-beker",
    "tp": "A",
