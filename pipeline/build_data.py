@@ -1325,6 +1325,57 @@ for _s0, _t0 in _d['tables'].items(): _punten(_t0['rows'], _s0)
 for _s0, _delen in _d.get('seizoen_delen', {}).items():
     for _dl in _delen:
         if isinstance(_dl.get('stand'), dict): _punten(_dl['stand']['rows'], _s0)
+# ---------- nacompetitie (poules) ----------
+# Bron: pipeline/nacompetitie.json (uitslagen per groep, twee bronnen per seizoen). De stand wordt hier
+# berekend (2 punten per zege t/m 1994-95, daarna 3) en de uitslagen van VVV worden gecontroleerd tegen
+# de eigen P-duels. Vorm van de stand gelijk aan tables[s].
+_NC = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'nacompetitie.json'), encoding='utf-8'))
+_d['nacompetitie'] = {}
+_ncfout = []
+for _s, _nc in sorted(_NC.items()):
+    _vn = _vvvnaam(f'{_s[5:]}-06-30') or 'VVV'
+    _nm = lambda t: _vn if t == 'VVV' else clubnaam(t, _s)
+    _pw = 2 if _s <= '1994-1995' else 3
+    _pm = [m for m in _d['matches'] if m.get('c') == 'P' and (m.get('s') or _seiz(m['d'])) == _s]
+    _groepen = []
+    for _g in _nc['groepen']:
+        _u = [[_nm(a), _nm(b), x, y] for a, b, x, y in _g['uitslagen']]
+        _ids = []
+        for a, b, x, y in _g['uitslagen']:
+            if 'VVV' not in (a, b): continue
+            _h = a == 'VVV'; _o = clubnaam(b if _h else a, _s)
+            _gf, _ga = (x, y) if _h else (y, x)
+            _m = [m for m in _pm if bool(m.get('h')) == _h and clubnaam(m['o'], _s) == _o]
+            if len(_m) != 1: _ncfout.append(f'{_s}: geen eigen duel voor {a}-{b}'); continue
+            _m = _m[0]; _ids.append(_m['d'])
+            if (_m['gf'], _m['ga']) != (_gf, _ga): _ncfout.append(f"{_s} {_m['d']}: bron {_gf}-{_ga}, eigen {_m['gf']}-{_m['ga']}")
+        _gr = {'naam': _g['naam'], 'uitslagen': _u, 'wedstrijden': sorted(_ids)}
+        if _g.get('finale'):
+            _gr['finale'] = True
+        else:
+            _t = collections.OrderedDict()
+            for a, b, x, y in _u:
+                for k, gf, ga in ((a, x, y), (b, y, x)):
+                    r = _t.setdefault(k, [0, 0, 0, 0, 0, 0])
+                    r[0] += 1; r[4] += gf; r[5] += ga
+                    r[1 if gf > ga else (2 if gf == ga else 3)] += 1
+            _rij = sorted(_t.items(), key=lambda kv: (-(kv[1][1] * _pw + kv[1][2]), -(kv[1][4] - kv[1][5]), -kv[1][4]))
+            _rows = []
+            for i, (k, r) in enumerate(_rij):
+                _p = r[1] * _pw + r[2]
+                _rows.append([str(i + 1), k, r[0], r[1], r[2], r[3], r[4], r[5], str(_p), 1 if k == _vn else 0,
+                              2 * r[0] - _p if _pw == 2 else None])
+            _gr['stand'] = {'src': 'berekend uit de uitslagen; ' + ', '.join(_nc['bronnen']), 'rows': _rows}
+        _groepen.append(_gr)
+    _alle = sorted(i for g in _groepen for i in g['wedstrijden'])
+    _los = [m['d'] for m in _pm if m['d'] not in _alle]
+    if _los: _ncfout.append(f'{_s}: eigen P-duels niet in nacompetitie: {_los}')
+    _d['nacompetitie'][_s] = {k: v for k, v in {
+        'naam': _nc['naam'], 'opzet': _nc['opzet'], 'punten_winst': _pw, 'groepen': _groepen,
+        'wedstrijden': _alle, 'van': _alle[0] if _alle else None, 'tot': _alle[-1] if _alle else None,
+        'bronnen': _nc['bronnen'], 'notitie': _nc.get('notitie')}.items() if v is not None}
+print('nacompetitie:', {s: [g['naam'] + ':' + str(len(g['wedstrijden'])) for g in v['groepen']] for s, v in _d['nacompetitie'].items()})
+assert not _ncfout, _ncfout
 # ---------- trainerseizoenen automatisch aanvullen uit de wedstrijden ----------
 # Staat een trainer bij een officieel duel (veld tr) in een seizoen dat niet in zijn staf-seizoenen staat,
 # dan komt dat seizoen erbij. Zo blijven trainerspagina, seizoenspagina en wedstrijden met elkaar in lijn.
