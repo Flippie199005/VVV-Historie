@@ -6799,6 +6799,10 @@
     {
      "type": "seizoen",
      "id": "1954-1955"
+    },
+    {
+     "type": "persoon",
+     "id": "gerrit-schencke"
     }
    ],
    "sha256": "67c480032789b39ea444468b3003102e839f9e7e4fa62f4632a713ee7237e880",
@@ -7200,6 +7204,10 @@
     {
      "type": "seizoen",
      "id": "1956-1957"
+    },
+    {
+     "type": "persoon",
+     "id": "faas-wilkes"
     }
    ],
    "sha256": "186eae8470db7b9968ce5cd471339ad0b6e0f1b604f0c15506a305d05d579f33",
@@ -7596,6 +7604,10 @@
     {
      "type": "seizoen",
      "id": "1957-1958"
+    },
+    {
+     "type": "persoon",
+     "id": "faas-wilkes"
     }
    ],
    "sha256": "caad31ca022d6b5b58cb4da392efd4cd394831a6b929c9634349090f71ce2b96",
@@ -7662,6 +7674,10 @@
     {
      "type": "seizoen",
      "id": "1957-1958"
+    },
+    {
+     "type": "persoon",
+     "id": "faas-wilkes"
     }
    ],
    "sha256": "92ce6c307815c46ed7ac1ef606495e61032766a778a81708735283bf6e1bfd1e",
@@ -8067,6 +8083,14 @@
     {
      "type": "seizoen",
      "id": "1958-1959"
+    },
+    {
+     "type": "persoon",
+     "id": "jacky-cordang"
+    },
+    {
+     "type": "persoon",
+     "id": "harrie-steegh"
     }
    ],
    "sha256": "75396ea7c2766016310c3c362cd9042a1574de8a4a86393cfe5ffb37d730904f",
@@ -8295,6 +8319,14 @@
     {
      "type": "seizoen",
      "id": "1958-1959"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
     }
    ],
    "sha256": "eb07255d7b9bcc8d7ed88074ea75b4a22cb0dd01570d5b15df6b7690032499de",
@@ -8326,6 +8358,14 @@
     {
      "type": "seizoen",
      "id": "1958-1959"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
     }
    ],
    "sha256": "9af6528996893da8b931baa3e21619d4af7686f3d3631a5d04fa78823e493d4f",
@@ -8660,6 +8700,10 @@
     {
      "type": "seizoen",
      "id": "1960-1961"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
     }
    ],
    "sha256": "acd13fbb35a7f046b8b0e53d4ac66d6db810a7de776685687e86282adce693a0",
@@ -8691,6 +8735,14 @@
     {
      "type": "seizoen",
      "id": "1960-1961"
+    },
+    {
+     "type": "persoon",
+     "id": "harrie-steegh"
+    },
+    {
+     "type": "persoon",
+     "id": "ton-van-den-hurk"
     }
    ],
    "sha256": "e5acdda8ce2ebb7d3adc4ca53b4496e3e6996a7470097289a274d1ec7c6e4078",
@@ -9016,6 +9068,22 @@
     {
      "type": "persoon",
      "id": "frans-swinkels"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    },
+    {
+     "type": "persoon",
+     "id": "harrie-heijnen"
+    },
+    {
+     "type": "persoon",
+     "id": "cor-de-meulemeester"
+    },
+    {
+     "type": "persoon",
+     "id": "harrij-duda"
     }
    ],
    "sha256": "2bdce96389bde5c8cfb7763afdf29c256e450be71730079b4c571b650dc1ce1f",
@@ -9145,6 +9213,10 @@
     {
      "type": "persoon",
      "id": "arie-de-oude"
+    },
+    {
+     "type": "persoon",
+     "id": "wiel-teeuwen"
     }
    ],
    "sha256": "3cb8fa2d181b9aae03df4f32e1f6d9d24e50606e5050d8d7397e9a5cf97ff478",
@@ -9301,6 +9373,10 @@
     {
      "type": "seizoen",
      "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "wiel-teeuwen"
     }
    ],
    "sha256": "175c5e77b6625152fb5f90e69721b68d0464ed7f291bb12a83b5aa215598f2ef",
@@ -10057,6 +10133,10 @@
     {
      "type": "seizoen",
      "id": "1964-1965"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
     }
    ],
    "sha256": "0c3855229aa9e73394fa9272d807c9d100bf26705b23745df2333ad1cb1503dd",
@@ -10420,6 +10500,10 @@
     {
      "type": "seizoen",
      "id": "1966-1967"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
     }
    ],
    "sha256": "ad4e3b8738db82f3bcddd670aafee1417e20f23a3eb19fa29907e3e46157d362",
