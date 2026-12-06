@@ -140,9 +140,9 @@ def main():
              'clubs': {c: {'logo': B[h[0]]['bestand']} for c, h in hoofd['club'].items()}
                       | {c: {'logo': l[0]['bestand']} for c, l in cl['clubs'].items()
                          if any(not e.get('van') and not e.get('tot') for e in l)},
-             'persons': {personen[p]: [item(b)] for p, b in hoofd['persoon'].items()},
-             'matches': {wd[w]: [item(b)] for w, b in hoofd['wedstrijd'].items()},
-             'seasons': {s: [item(b)] for s, b in hoofd['seizoen'].items()}}
+             'persons': {personen[p]: [item(b)] for p, b in hoofd['persoon'].items() if B[b[0]].get('bestand')},
+             'matches': {wd[w]: [item(b)] for w, b in hoofd['wedstrijd'].items() if B[b[0]].get('bestand')},
+             'seasons': {s: [item(b)] for s, b in hoofd['seizoen'].items() if B[b[0]].get('bestand')}}   # video's (zonder bestand) alleen in beelden.json
     # site/clublogos.json: per club het standaardlogo en eventuele periodes (VVV uit de beeldbank)
     logos = {}
     for c, h in hoofd['club'].items():

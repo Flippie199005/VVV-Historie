@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 138,
+ "_hoogste_id_ooit": 139,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -2232,6 +2232,27 @@
     {
      "type": "seizoen",
      "id": "1954-1955"
+    }
+   ]
+  },
+  {
+   "id": "b0139",
+   "soort": "video",
+   "url": "https://schatkamer.beeldengeluid.nl/serie/2101608030021675031/journaal/aflevering/2101608080062838431?stream=2101610190618792921",
+   "datum": "1958-08-31",
+   "bijschrift": "Journaalbeelden van DWS – FC VVV (0-0), eredivisie, 31 augustus 1958, uitgezonden in het NOS-journaal van 3 september 1958.",
+   "bron": "NOS Journaal, 3 september 1958 (Beeld en Geluid, De Schatkamer; zichtbaar onder de Out of Commerce-regeling)",
+   "toestemming": "Alleen linken: hergebruik van de beelden vraagt een licentie van Beeld en Geluid.",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-08-31",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
     }
    ]
   }
