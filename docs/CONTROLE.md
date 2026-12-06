@@ -22,7 +22,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Mogelijk dubbele spelers | 2 |
 | Ruststand klopt niet met het scoreverloop | 1 |
 | Scoreverloop onvolledig of tegenstrijdig | 1 |
-| Doelpunten in de opstelling kloppen niet met de uitslag | 5 |
+| Doelpunten in de opstelling kloppen niet met de uitslag | 8 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 8 |
 | Spelers zonder positie | 70 |
@@ -66,11 +66,14 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 
 - 1977-01-16 VVV - NEC 1-1: laatste stand in het scoreverloop is niet de eindstand
 
-## Doelpunten in de opstelling kloppen niet met de uitslag (5)
+## Doelpunten in de opstelling kloppen niet met de uitslag (8)
 
 Officiële duels met compleet scoreverloop.
 
 - 1938-05-15 Helmondia - VVV 6-3: spelers samen 1 doelpunten, VVV scoorde 3
+- 1948-09-19 Juliana - VVV 1-2: spelers samen 1 doelpunten, VVV scoorde 2
+- 1948-11-14 VVV - De Spechten 3-0: spelers samen 1 doelpunten, VVV scoorde 3
+- 1949-03-06 De Spechten - VVV 1-4: spelers samen 1 doelpunten, VVV scoorde 4
 - 1985-12-15 Feyenoord - VVV 2-3: spelers samen 2 doelpunten, VVV scoorde 3
 - 1987-06-10 Roda JC Kerkrade - VVV 1-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 2023-04-14 VVV - FC Eindhoven 2-2: spelers samen 1 doelpunten, VVV scoorde 2
