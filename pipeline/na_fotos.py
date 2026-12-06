@@ -20,7 +20,7 @@ sys.path.insert(0, HERE)
 CAT = os.path.join(HERE, 'beelden', 'catalogus.json')
 DATA = os.path.join(HERE, '..', 'site', 'data.json')
 API = 'https://hub3.nationaalarchief.nl/api/photo/v1/search'
-ZOEK = ['VVV', 'VVV-Venlo', 'FC VVV', 'VVV Venlo', 'Venlo voetbal', 'Klaassens', 'De Kraal Venlo', 'De Koel Venlo']
+ZOEK = ['Alkmaar Venlo', 'Sportclub Venlo', 'VVV', 'VVV-Venlo', 'FC VVV', 'VVV Venlo', 'Venlo voetbal', 'Klaassens', 'De Kraal Venlo', 'De Koel Venlo']
 VRIJ = re.compile(r'CC0|Publiek Domein|Rechtenvrij', re.I)
 DROOG = os.environ.get('NA_DROOG') == '1'
 
@@ -100,7 +100,9 @@ def main():
         alg = '; '.join(veld(f, 'nao_trefwoordAlgemeen'))
         rechten = '; '.join(veld(f, 'dcterms_rightsHolder'))
         tekst = f'{besch} {org} {alg}'
-        if not re.search(r'\bVVV\b|VVV-Venlo', tekst): stats['geen VVV'] += 1; continue
+        d0 = datum((veld(f, 'dcterms_date') or [''])[0]) or ''
+        sportclub = '1954-08-01' <= d0 <= '1954-11-30' and re.search(r'\bVenlo\b', besch) and re.search(r'voetbal|profwedstrijd', tekst, re.I)
+        if not sportclub and not re.search(r'\bVVV\b|VVV-Venlo', tekst): stats['geen VVV'] += 1; continue
         if not re.search(r'voetbal|elftal|wedstrijd|keeper|doelman|speler|trainer', tekst, re.I): stats['geen voetbal'] += 1; continue
         if re.search(r'toeris|vreemdelingenverkeer|VVV-kantoor|informatiebureau|VVV te (?!Venlo)|deputatie van de VVV', tekst, re.I): stats['toerisme'] += 1; continue
         if not VRIJ.search(rechten): stats['rechten niet vrij'] += 1; continue
