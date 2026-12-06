@@ -19057,7 +19057,8 @@
     },
     {
      "type": "persoon",
-     "id": "jo-van-daalen"
+     "id": "jo-van-daalen",
+     "hoofd": true
     }
    ]
   },
