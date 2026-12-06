@@ -6670,8 +6670,17 @@
    "toegevoegd": "2026-12-06",
    "koppelingen": [
     {
+     "type": "wedstrijd",
+     "id": "1954-08-29",
+     "hoofd": true
+    },
+    {
      "type": "seizoen",
      "id": "1954-1955"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
     }
    ],
    "sha256": "99b5e3feb5b13a524244122ac6669edb84076a92f938a2ec91a1e5e94f5192bb",
