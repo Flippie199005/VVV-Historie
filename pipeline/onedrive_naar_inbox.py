@@ -14,6 +14,10 @@ Omgevingsvariabelen: ONEDRIVE_LINK, R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_A
 import base64, json, os, sys, tempfile, urllib.parse, urllib.request
 
 SKIP = {'desktop.ini', 'thumbs.db', '.ds_store'}
+FOTO_EXT = {'.jpg', '.jpeg', '.png', '.tif', '.tiff', '.webp', '.heic', '.bmp', '.gif', '.txt'}
+VIDEO_EXT = {'.mp4', '.mov', '.m4v', '.webm', '.avi', '.mkv', '.mpg', '.mpeg', '.wmv', '.vob', '.ifo', '.bup', '.mxf'}
+# ONEDRIVE_ALLEEN: fotos -> inbox/ (worden verwerkt); videos -> archief/ (privé, ongewijzigd; web-
+# fragmenten maakt Claude later per fragment); overig -> archief/ (pdf, docx, ...); alles = alle drie
 UA = {'User-Agent': 'Mozilla/5.0 (VVV-historie)'}
 BASES = ['https://api.onedrive.com/v1.0', 'https://graph.microsoft.com/v1.0']
 # Nieuwe OneDrive-links (1drv.ms/f/c/...) openen alleen met het anonieme 'badger'-token dat de
@@ -96,10 +100,17 @@ def main():
         print('Kon de deellink niet openen. Staat hij op "Iedereen met de koppeling"?'); print('\n'.join(fouten)); return 1
     print(f"gedeeld item: {root.get('name')} ({'map' if ('folder' in root or 'bundle' in root) else 'bestand'}, {root.get('size', 0) / 1e6:.0f} MB) via {base}")
     if 'folder' in root or 'bundle' in root:
-        lijst = [(f"{root['name']}/{p}", it) for p, it in bestanden(base, root, '')]
+        # een bundel ('Items gedeeld op ...') heeft geen zinvolle naam: dan de mappen eronder gebruiken
+        voor = '' if 'bundle' in root else f"{root['name']}/"
+        lijst = [(f"{voor}{p}", it) for p, it in bestanden(base, root, '')]
     else:
         lijst = [(root['name'], root)]
     lijst = [(p, it) for p, it in lijst if os.path.basename(p).lower() not in SKIP]
+    alleen = os.environ.get('ONEDRIVE_ALLEEN') or 'alles'
+    def soort(p):
+        e = os.path.splitext(p)[1].lower()
+        return 'fotos' if e in FOTO_EXT else ('videos' if e in VIDEO_EXT else 'overig')
+    if alleen != 'alles': lijst = [(p, it) for p, it in lijst if soort(p) == alleen]
     print(f'{len(lijst)} bestanden, samen {sum(it.get("size", 0) for _, it in lijst) / 1e6:.0f} MB')
     if droog:
         import collections
@@ -107,7 +118,7 @@ def main():
         for p, it in lijst:
             mb = it.get('size', 0) / 1e6
             per_ext[os.path.splitext(p)[1].lower() or '(geen)'] += mb
-            m = '/'.join(p.split('/')[1:3]) if '/' in p else p
+            m = '/'.join(p.split('/')[:2]) if '/' in p else p
             per_map[os.path.dirname(m) or m][0] += 1; per_map[os.path.dirname(m) or m][1] += mb
         print('per soort (MB):', {k: round(v) for k, v in per_ext.most_common()})
         print('aantal per soort:', dict(collections.Counter(os.path.splitext(p)[1].lower() for p, _ in lijst).most_common()))
@@ -127,6 +138,11 @@ def main():
         else:
             drive = it.get('parentReference', {}).get('driveId')
             urls.append(f"{base}/drives/{drive}/items/{it['id']}/content")
+        doel = f'inbox/{p}' if soort(p) == 'fotos' else f'archief/{p}'
+        try:
+            s3.head_object(Bucket=bucket, Key=doel); print(f'  al aanwezig {doel}'); ok += 1; continue
+        except Exception:  # noqa: BLE001
+            pass
         with tempfile.TemporaryDirectory() as t:
             lokaal = os.path.join(t, 'f')
             for u in filter(None, urls):
@@ -136,7 +152,7 @@ def main():
                     fout = e
             else:
                 mis.append(f'{p}: {fout}'); continue
-            s3.upload_file(lokaal, bucket, f'inbox/{p}')   # boto3 gebruikt zelf multipart bij grote bestanden
+            s3.upload_file(lokaal, bucket, doel)   # boto3 gebruikt zelf multipart bij grote bestanden
             ok += 1; print(f'  ok  {p}  ({n / 1e6:.1f} MB)')
     print(f'klaar: {ok} naar inbox/, {len(mis)} mislukt')
     for m in mis: print('  MISLUKT', m)

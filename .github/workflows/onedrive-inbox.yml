@@ -9,6 +9,10 @@ on:
       link:
         description: "Deellink uit OneDrive (Iedereen met de koppeling kan weergeven)"
         required: true
+      alleen:
+        description: "fotos (naar inbox) | videos (naar archief) | overig (naar archief) | alles"
+        required: false
+        default: "fotos"
       droog:
         description: "Alleen tonen wat erin zit, niets kopiëren (1 = ja)"
         required: false
@@ -33,6 +37,7 @@ jobs:
       R2_BUCKET_ORIGINELEN: ${{ vars.R2_BUCKET_ORIGINELEN || 'vvv-historie-orginelen' }}
       ONEDRIVE_LINK: ${{ github.event.inputs.link }}
       ONEDRIVE_DROOG: ${{ github.event.inputs.droog }}
+      ONEDRIVE_ALLEEN: ${{ github.event.inputs.alleen }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
