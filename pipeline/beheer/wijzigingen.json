@@ -1,0 +1,48 @@
+{
+ "_uitleg": "Wachtrij uit het beheerscherm (beheer/beheer.html). Elke wijziging: id, type (wedstrijd | persoon | nieuwe_persoon), doel (wedstrijd-ID = datum[-2], of persoons-ID), velden (veldnamen zoals in data.json, zie docs/DATAMODEL.md), correctie (vrije tekst), bronnen [{naam, url}], door, op, status (nieuw | verwerkt | afgewezen), reactie. De datachat verwerkt 'nieuw' in de bronbestanden, controleert de telregels en zet status + reactie. Zie beheer/LEESMIJ.md.",
+ "wijzigingen": [
+  {
+   "id": "w0001",
+   "type": "persoon",
+   "doel": "ahmed-musa",
+   "label": "Ahmed Musa",
+   "velden": {
+    "gp": "Jos",
+    "l": "Nigeria"
+   },
+   "bronnen": [
+    {
+     "naam": "Wikipedia"
+    },
+    {
+     "naam": "Transfermarkt"
+    }
+   ],
+   "door": "Dave",
+   "op": "2026-12-06T21:11",
+   "status": "nieuw"
+  },
+  {
+   "id": "w0002",
+   "type": "persoon",
+   "doel": "ahmed-ammi",
+   "label": "Ahmed Ammi",
+   "velden": {
+    "gp": "Temsamane",
+    "dp": "Venlo",
+    "l": "Marokko"
+   },
+   "bronnen": [
+    {
+     "naam": "Wikipedia"
+    },
+    {
+     "naam": "Transfermarkt"
+    }
+   ],
+   "door": "Dave",
+   "op": "2026-12-06T21:12",
+   "status": "nieuw"
+  }
+ ]
+}
