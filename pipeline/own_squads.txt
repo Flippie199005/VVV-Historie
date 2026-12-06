@@ -1,5 +1,5 @@
 # eigen selectielijsten: seizoen|rugnummer|naam|positie   (bron per seizoen in regel '#src seizoen|bron')
-#src 1976-1977|krant (selectieoverzicht met leeftijden)
+#src 1976-1977|krant (selectieoverzicht met leeftijden); rugnummer 37 van Jochen Vieten: foto Nationaal Archief (Anefo) VVV–Ajax 13-03-1977
 1976-1977||Klaus Berkigt|
 1976-1977||Henri Brunenberg|
 1976-1977||Leo Cordang|
@@ -18,7 +18,7 @@
 1976-1977||Jan Verbong|
 1976-1977||Huub Vercoulen|
 1976-1977||Henk Verheezen|
-1976-1977||Jochen Vieten|
+1976-1977|37|Jochen Vieten|K
 1976-1977||Albert van der Weide|
 1976-1977||H. Wouter|
 1976-1977||T. Hol|
