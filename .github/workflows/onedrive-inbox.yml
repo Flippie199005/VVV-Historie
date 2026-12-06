@@ -23,7 +23,8 @@ permissions:
   actions: write
 
 concurrency:
-  group: beelden-inbox
+  # een proefrun wijzigt niets en hoeft niet op de inbox-verwerking te wachten
+  group: ${{ github.event.inputs.droog == '1' && format('onedrive-droog-{0}', github.run_id) || 'beelden-inbox' }}
   cancel-in-progress: false
 
 jobs:
