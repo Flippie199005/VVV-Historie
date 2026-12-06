@@ -60,6 +60,7 @@ publiceert de site niet.
 | `bijschrift` | nee | tekst onder het beeld |
 | `bron` | ja | herkomst, wordt altijd getoond |
 | `fotograaf`, `toestemming`, `origineel` | nee | rechten en waar het origineel buiten Git staat |
+| `na_id`, `na_url` | nee | foto uit de fotocollectie van het Nationaal Archief: bestands-ID (voorkomt dubbelen) en handle-link naar de bron. Opgehaald met `pipeline/na_fotos.py` (workflow "Foto's Nationaal Archief ophalen"); alleen vrije rechten (CC0, publiek domein, rechtenvrij) |
 | `koppelingen` | ja | lijst, zie hieronder |
 
 ### Koppeling
