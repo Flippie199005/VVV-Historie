@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 805,
+ "_hoogste_id_ooit": 806,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -19442,6 +19442,29 @@
      "type": "persoon",
      "id": "sven-braken",
      "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0806",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=PQO0YeUiKuY",
+   "datum": "1976-08-07",
+   "bijschrift": "Kleurenbeelden (1 min. 42) van het oefenduel FC VVV – FC Barcelona (1-2) in De Koel, 7 augustus 1976. FC VVV speelt in het rode shirt met de geblokte baan, Barcelona in blauwgrana.",
+   "bron": "YouTube, kanaal Theo van Rensen (geüpload 7 november 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 101.8
+   },
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-08-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
     }
    ]
   }
