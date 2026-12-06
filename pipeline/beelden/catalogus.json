@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 137,
+ "_hoogste_id_ooit": 138,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -2196,6 +2196,42 @@
      "type": "persoon",
      "id": "joe-julian",
      "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0138",
+   "bestand": "foto/limburgia-vvv-1954.jpg",
+   "thumb": "foto/limburgia-vvv-1954_t.jpg",
+   "soort": "wedstrijdfoto",
+   "bijschrift": "Limburgia – VVV (3-1), KNVB-competitie, 12 september 1954, in Brunssum. Doelman Sef Tilmans vangt de bal; in het midden Harrie Steegh, rechts Gijs Nass (nummer 6). Op de achtergrond de schachttoren van de Staatsmijn Hendrik.",
+   "datum": "1954-09-12",
+   "bron": "Venlosche Courant, 13 september 1954",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1954-09-12-2",
+     "hoofd": true
+    },
+    {
+     "type": "persoon",
+     "id": "sef-tilmans",
+     "positie": "doelman, links"
+    },
+    {
+     "type": "persoon",
+     "id": "harrie-steegh",
+     "positie": "midden"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass",
+     "positie": "nummer 6, rechts"
+    },
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
     }
    ]
   }

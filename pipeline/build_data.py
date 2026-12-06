@@ -420,7 +420,7 @@ if os.path.exists('knvb_najaar1954.json'):
                 _e = {'m': _g[0], 's': list(_st), 'v': 1 if _v else 0}
                 if len(_g) > 3 and _g[3]: _e['f'] = _g[3]
                 if _v and _e.get('f') != 'ed': _e['i'] = pid(_g[2])
-                else: _e['p'] = _g[2]
+                elif _g[2]: _e['p'] = _g[2]
                 _ev.append(_e)
             assert _st == ([_w['gf'], _w['ga']] if _w['h'] else [_w['ga'], _w['gf']]), _w['d']
             _kr['ev'] = _ev
@@ -432,7 +432,7 @@ if os.path.exists('knvb_najaar1954.json'):
                 while len(_row) > 2 and not _row[-1]: _row.pop()
                 _kr['lu'].append(_row)
             if _w.get('lu_bron'): _kr['src']['lu'] = _w['lu_bron']
-        for _k in ('ht', 'rf', 'cd', 'note'):
+        for _k in ('ht', 'rf', 'cd', 'note', 'plaats'):
             if _w.get(_k): _kr[_k] = _w[_k]
         if _w.get('extra_bron2'): _kr['bronnen'] = _kr['bronnen'] + [_w['extra_bron2']]
     _ZB = _KN.get('zilveren_bal')

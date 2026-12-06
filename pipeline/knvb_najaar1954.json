@@ -102,7 +102,87 @@
    "o": "Limburgia",
    "gf": 1,
    "ga": 3,
-   "extra_bron": "Krantenknipsel 'V.V.V. veroverde Zilveren Bal' (augustus 1954)"
+   "extra_bron": "Krantenknipsel 'V.V.V. veroverde Zilveren Bal' (augustus 1954)",
+   "ht": "2-1",
+   "plaats": "Brunssum",
+   "goals": [
+    [
+     "10",
+     1,
+     "Boy Nijholt"
+    ],
+    [
+     "20",
+     0,
+     "Van Lubeck"
+    ],
+    [
+     "25",
+     0,
+     "centervoor Limburgia"
+    ],
+    [
+     "80",
+     0,
+     ""
+    ]
+   ],
+   "lu": [
+    [
+     "Sef Tilmans",
+     1
+    ],
+    [
+     "Jeu Lommen",
+     1
+    ],
+    [
+     "Harrie Steegh",
+     1
+    ],
+    [
+     "Willy Heger",
+     1
+    ],
+    [
+     "Jan Klaassens",
+     1
+    ],
+    [
+     "Gijs Nass",
+     1
+    ],
+    [
+     "Hay Nijholt",
+     1
+    ],
+    [
+     "Boy Nijholt",
+     1
+    ],
+    [
+     "Jacques Gubbels",
+     1
+    ],
+    [
+     "Wiel Heger",
+     1
+    ],
+    [
+     "Jan Schatorjé",
+     1,
+     "U66"
+    ],
+    [
+     "Henk de Meulemeester",
+     0,
+     "I66"
+    ]
+   ],
+   "lu_bron": "Venlosche Courant 1954-09-13; Gijs Nass van de wedstrijdfoto",
+   "lu_notitie": "De krant noemt Tilmans, Lommen, Steegh, Willy Heger sr., 'de jonge Heger' (Wiel Heger), Klaassens, Jan Schatorjé, A. Nijholt, H. Nijholt (rechtsbuiten) en Jac. Gubbels; Gijs Nass (nummer 6) staat op de wedstrijdfoto. 'A. Nijholt' = Boy Nijholt (volgens nl.wikipedia 1 duel en 1 doelpunt in dit najaar). Schatorjé viel ruim 20 minuten na rust geblesseerd uit voor 'A. de Meulemeester' – hier Henk de Meulemeester, zoals in de selectie en het Feyenoord-duel van de Zilveren Bal.",
+   "note": "Tamme wedstrijd tegen een matig spelend Limburgia. Na 10 minuten 0-1: uit een scrimmage na een schot van Schatorjé schoot A. (Boy) Nijholt raak. Na 20 minuten maakte linksbuiten Van Lubeck 1-1 na getreuzel van Lommen; daarna 2-1 door de centervoor van Limburgia. In de tweede helft was Limburgia-keeper Jacobs in uitstekende vorm. Schatorjé moest ruim 20 minuten na rust geblesseerd van het veld (net als Van Rooij enkele weken uitgeschakeld). De 3-1 viel in een periode van VVV-overwicht, toen linksback Steegh over de bal maaide. Minuten van de tweede en derde Limburgia-goal niet genoemd (geschat).",
+   "extra_bron2": "Venlosche Courant 1954-09-13"
   },
   {
    "d": "1954-09-19",
