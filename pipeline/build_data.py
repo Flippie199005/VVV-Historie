@@ -1059,6 +1059,15 @@ for i, m in enumerate(_d['matches']):
         if 'i' in e and _d['players'][e['i']]['n'] == e.get('p'): del e['p']
 _d['fmt'] = 2
 
+# ---------- oprichting en jubilea (pipeline/oprichting.json, Delpher) ----------
+if os.path.exists('oprichting.json'):
+    _opr = json.load(open('oprichting.json', encoding='utf-8'))
+    _opr.pop('_uitleg', None)
+    for _b in _opr.get('bronnen', []):
+        _b['url'] = 'https://resolver.kb.nl/resolve?urn=' + _b['urn']
+    _d['oprichting'] = _opr
+    print('oprichting:', len(_opr.get('oprichters', [])), 'oprichters,', len(_opr.get('jubilea', [])), 'jubilea,', len(_opr.get('bronnen', [])), 'bronnen')
+
 # ---------- krantenverslagen 1954-55 (kranten_1954_55.json): alleen lege velden vullen ----------
 if os.path.exists('kranten_1954_55.json'):
     _KR = json.load(open('kranten_1954_55.json', encoding='utf-8'))['wedstrijden']

@@ -1,0 +1,681 @@
+{
+ "_uitleg": "Brondata voor een pagina/artikel over de oprichting van VVV (7 februari 1903) en de jubilea. Alles komt uit Delpher (krantenartikelen); per onderdeel staan de bron-id's uit 'bronnen'. Teksten zijn eigen samenvattingen, geen overgenomen krantentekst. Gaat als 'oprichting' mee in site/data.json.",
+ "titel": "De oprichting van VVV",
+ "datum": "1903-02-07",
+ "plaats": {
+  "naam": "beugelbaan/kegelbaan bij café Joechem Goud(t)",
+  "adres": "Kaldenkerkerweg, Venlo (later het Oranje Hotel)",
+  "bronnen": [
+   "dvnl-1953-04-20",
+   "gvl-1953-04-20"
+  ]
+ },
+ "samenvatting": "Op zaterdag 7 februari 1903 richtte een groep Venlose jongens van twaalf tot vijftien jaar, veel van hen leerlingen van de HBS, op de beugelbaan bij café Joechem Goud aan de Kaldenkerkerweg de Venlosche Voetbal Vereeniging op. Het eerste bestuur bestond uit M. van Gasselt (voorzitter), Jac. Winters (secretaris) en H. Drost (penningmeester). Voetbal gold toen als een ruw spel voor kwajongens: ouders en omgeving keken er op neer, de doelpalen werden verstopt op het kerkhof en een gebroken been van speler Jac. Drost in Krefeld bracht de club bijna tot stilstand. De jongens vonden een thuis bij caféhouder Karel van der Weyden van De Kraal. De eerste jaren speelde VVV alleen vriendschappelijke wedstrijden; in 1905-06 volgde de eerste competitie in de Brabantsche Voetbalbond.",
+ "eerste_bestuur": [
+  {
+   "functie": "voorzitter",
+   "naam": "M. van Gasselt"
+  },
+  {
+   "functie": "secretaris",
+   "naam": "Jac. Winters"
+  },
+  {
+   "functie": "penningmeester",
+   "naam": "H. Drost"
+  }
+ ],
+ "eerste_bestuur_bronnen": [
+  "nvc-1928-01-26"
+ ],
+ "oprichters": [
+  {
+   "naam": "Theij Breuers",
+   "naam_1953": "Th. Breuers",
+   "woonplaats_1953": "Venlo",
+   "in_leven_1953": true
+  },
+  {
+   "naam": "Louis Dielen",
+   "naam_1953": "L. Dielen",
+   "woonplaats_1953": "Heerlen",
+   "in_leven_1953": true
+  },
+  {
+   "naam": "Harrij Drost",
+   "naam_1953": "H. Drost",
+   "woonplaats_1953": "Venlo",
+   "in_leven_1953": true,
+   "notitie": "eerste penningmeester (als H. Drost)"
+  },
+  {
+   "naam": "Joechem Goud",
+   "naam_1953": "J. Goudt",
+   "woonplaats_1953": "Amsterdam",
+   "in_leven_1953": true,
+   "notitie": "op de beugelbaan van café Goud(t) werd de club opgericht"
+  },
+  {
+   "naam": "Sjaak Truyen",
+   "naam_1953": "J. Truijen of Jc. Truijen",
+   "woonplaats_1953": "Parijs",
+   "in_leven_1953": true,
+   "koppeling_onzeker": true
+  },
+  {
+   "naam": "Toën Haanen",
+   "naam_1953": "A. Haanen",
+   "woonplaats_1953": "Venlo",
+   "in_leven_1953": true
+  },
+  {
+   "naam": "Sjarel Hendrickx",
+   "naam_1953": "Ch. Hendrix",
+   "woonplaats_1953": "Venlo",
+   "in_leven_1953": true
+  },
+  {
+   "naam": "Bér Janssen",
+   "naam_1953": "L. Janssen",
+   "woonplaats_1953": "Venlo",
+   "in_leven_1953": true,
+   "koppeling_onzeker": true
+  },
+  {
+   "naam": "Sef Laemers",
+   "naam_1953": "Jos. Lamers",
+   "woonplaats_1953": "Venlo",
+   "in_leven_1953": true
+  },
+  {
+   "naam": "Louis Lebesque",
+   "naam_1953": "L. Lebesque",
+   "woonplaats_1953": "Venlo",
+   "in_leven_1953": true
+  },
+  {
+   "naam": "Tiesum Lebesque",
+   "naam_1953": "Al. Lebesque",
+   "woonplaats_1953": "Venlo",
+   "in_leven_1953": true,
+   "koppeling_onzeker": true
+  },
+  {
+   "naam": "Sjang Truyen",
+   "naam_1953": "J. Truijen of Jc. Truijen",
+   "woonplaats_1953": "Venlo",
+   "in_leven_1953": true,
+   "koppeling_onzeker": true
+  },
+  {
+   "naam": "Handrie Winters",
+   "naam_1953": "H. Winters",
+   "woonplaats_1953": "Venlo",
+   "in_leven_1953": true
+  },
+  {
+   "naam": "Sjaak Winters",
+   "naam_1953": "J. Winters",
+   "woonplaats_1953": "Venlo",
+   "in_leven_1953": true,
+   "notitie": "vermoedelijk Jac. Winters, de eerste secretaris; in 1928 25 jaar onafgebroken lid en vicevoorzitter"
+  },
+  {
+   "naam": "Louis Engels",
+   "naam_1953": "Mevr. Engels (postuum)",
+   "in_leven_1953": false
+  },
+  {
+   "naam": "Jeu Geominy",
+   "naam_1953": "Mevr. Geominy (postuum)",
+   "in_leven_1953": false
+  },
+  {
+   "naam": "Jep Geominy",
+   "in_leven_1953": false
+  },
+  {
+   "naam": "M. Toebosch",
+   "naam_1953": "M. Toebosch",
+   "in_leven_1953": true,
+   "notitie": "alleen in de lijst van gehuldigde oprichters (Dagblad voor Noord-Limburg 27-04-1953), niet in de lijst van 20-04-1953"
+  }
+ ],
+ "oprichters_notitie": "De roepnamen en woonplaatsen komen uit het Dagblad voor Noord-Limburg van 20-04-1953 (17 namen). Op 25 april 1953 werden de oprichters gehuldigd; die lijst (Dagblad voor Noord-Limburg 27-04-1953) noemt de officiële voorletters en heeft één extra naam: M. Toebosch. Bij de overleden oprichters namen de weduwen de onderscheiding in ontvangst. Waar de koppeling tussen roepnaam en voorletters niet zeker is, staat koppeling_onzeker. Opvallend: de eerste voorzitter M. van Gasselt staat in geen van beide lijsten; in 1953 kreeg een M. van Gasselt wel een onderscheiding als oud-lid.",
+ "oprichters_bronnen": [
+  "dvnl-1953-04-20",
+  "dvnl-1953-04-27"
+ ],
+ "verhaal": [
+  {
+   "kop": "Jongens van de HBS",
+   "tekst": "VVV groeide uit een groepje jeugdige HBS-leerlingen. Volgens een terugblik uit 1953 was de oudste oprichter vijftien en de jongste twaalf jaar oud; een ander artikel spreekt van jongelui van omstreeks veertien die de kegelbanen van café Goudt bezochten. Bij het 25-jarig bestaan in 1928 noemde voorzitter Th. Buskes hen 'echte Venlosche jongens'.",
+   "bronnen": [
+    "nvc-1928-01-21",
+    "nvc-1928-02-13",
+    "dvnl-1953-04-18",
+    "gvl-1953-04-20"
+   ]
+  },
+  {
+   "kop": "Tegen de stroom in",
+   "tekst": "Voetbal was rond 1903 niet populair: het gold als ruw en ordinair en zou leiden tot ongelukken en school- en werkverzuim. Wie zich met de jongens van VVV bemoeide, kreeg volgens oud-voorzitter H.C. van Grinsven alleen spot. Kwamen vaders kijken, dan maakten hun zoons zich uit de voeten om straf te ontlopen. De doelpalen werden met stille hulp van de oude Bierstekers op het kerkhof verstopt, omdat ze nergens anders veilig waren. Toen speler Jac. Drost in Krefeld een been brak, lag het voetballen een tijd bijna helemaal stil.",
+   "bronnen": [
+    "dvnl-1953-04-20",
+    "dvnl-1953-04-18",
+    "nvc-1943-02-06"
+   ]
+  },
+  {
+   "kop": "Een thuis aan De Kraal",
+   "tekst": "Op zoek naar een veld waar ze ongestoord konden spelen, kwamen de jongens terecht bij Karel van der Weyden, de caféhouder van De Kraal. In het begin had hij zijn handen vol aan de HBS'ers, maar VVV werd zijn troetelkind. Voorzitter Buskes droeg in 1928 een Venloos gedicht voor over De Kraal, Karel en zijn huisgenoten Tilly en Marieke. Al in mei 1905 speelde VVV bij café De Kraal; het veld aan De Kraal bleef tot ver na 1954 het thuis van de club.",
+   "bronnen": [
+    "nvc-1928-02-13",
+    "vnb-1905-05-13",
+    "vc-1905-08-20"
+   ]
+  },
+  {
+   "kop": "Eerste naam en buurtclubs",
+   "tekst": "Volgens de Gazet van Limburg (1953) heette de club bij de oprichting eerst 'Broederschool'. Kort na de oprichting zouden de buurtclubjes Vitos en THOR zich bij VVV hebben aangesloten. De kranten van 1905-1906 laten echter zien dat THOR en Vitos toen nog als eigen clubs tegen VVV speelden; in december 1905 speelde VVV wel met enkele oud-leden van THOR.",
+   "bronnen": [
+    "gvl-1953-04-20",
+    "dvnl-1953-04-20",
+    "vc-1905-05-31",
+    "lk-1906-05-02",
+    "lk-1905-12-29"
+   ]
+  },
+  {
+   "kop": "Eerste wedstrijden en competitie",
+   "tekst": "De eerste jaren speelde VVV alleen vriendschappelijke wedstrijden, want er was voor Limburg nog geen bond. De oudste gevonden wedstrijd is VVV – Vitesse (Maastricht) op 14 mei 1905 (0-5). In 1905-06 speelde VVV voor het eerst competitie, in de Brabantsche Voetbalbond, en werd volgens latere terugblikken meteen kampioen van de tweede klasse. De lange reizen en de kosten maakten dat VVV daarna weer een tijd zonder bond speelde; 1907-08 was het moeilijkste jaar, toen goede spelers naar Rhenania Krefeld vertrokken.",
+   "bronnen": [
+    "lk-1905-05-17",
+    "nvc-1943-01-26",
+    "gvl-1953-04-20",
+    "dvnl-1953-04-20"
+   ]
+  },
+  {
+   "kop": "Limburgse Voetbalbond",
+   "tekst": "VVV-voorzitter H.C. van Grinsven en secretaris Th. Buskes waren medeoprichters van de Limburgse Voetbalbond, opgericht in Roermond in hotel Du Lion d'Or. VVV was bij de oprichting vertegenwoordigd; J. de Heer uit Venlo werd penningmeester. In de eerste LVB-competitie werd VVV tweede achter Concordia (Maastricht).",
+   "bronnen": [
+    "gvl-1953-03-09",
+    "dvnl-1953-04-20",
+    "nvc-1943-01-26"
+   ]
+  }
+ ],
+ "tijdlijn": [
+  {
+   "datum": "1903-02-07",
+   "tekst": "Oprichting van VVV op de beugelbaan bij café Joechem Goud, Kaldenkerkerweg.",
+   "bronnen": [
+    "nvc-1928-01-26",
+    "dvnl-1953-04-20"
+   ]
+  },
+  {
+   "datum": "1905-05-14",
+   "tekst": "Oudste gevonden wedstrijd: VVV – Vitesse (Maastricht) 0-5 bij café De Kraal.",
+   "bronnen": [
+    "vnb-1905-05-13",
+    "lk-1905-05-17"
+   ]
+  },
+  {
+   "datum": "1905-05-28",
+   "tekst": "Venlose derby THOR – VVV 5-1 nabij De Kraal.",
+   "bronnen": [
+    "vc-1905-05-31"
+   ]
+  },
+  {
+   "datum": "1905-08-20",
+   "tekst": "VVV – Wilhelmina (Roermond) 3-1, eerste gevonden zege.",
+   "bronnen": [
+    "vc-1905-08-23"
+   ]
+  },
+  {
+   "datum": "1905-1906",
+   "tekst": "Eerste competitie, in de Brabantsche Voetbalbond; kampioen van de tweede klasse.",
+   "bronnen": [
+    "nvc-1943-01-26",
+    "dvnl-1953-04-20"
+   ]
+  },
+  {
+   "datum": "1908 of 1909",
+   "tekst": "Oprichting van de Limburgse Voetbalbond in Roermond, met VVV als een van de oprichters (de bronnen noemen 8 maart 1908 en maart 1909).",
+   "bronnen": [
+    "gvl-1953-03-09",
+    "dvnl-1953-04-20"
+   ]
+  },
+  {
+   "datum": "1911-1912",
+   "tekst": "VVV en MVV als eerste Limburgse clubs naar de NVB (2e klasse B Zuid).",
+   "bronnen": [
+    "dvnl-1953-04-20"
+   ]
+  },
+  {
+   "datum": "1913-03-24",
+   "tekst": "10 jaar VVV: VVV – Excelsior (Brussel) 1-0 op tweede paasdag.",
+   "bronnen": [
+    "nvc-1913-03-26"
+   ]
+  },
+  {
+   "datum": "1913-1914",
+   "tekst": "VVV in de nieuwe eerste klasse Zuid, samen met MVV.",
+   "bronnen": [
+    "dvnl-1953-04-20"
+   ]
+  }
+ ],
+ "jubilea": [
+  {
+   "jaar": 1913,
+   "bestaan": 10,
+   "datum": "1913-03-23/24",
+   "tekst": "Gevierd met Pasen: atletiekwedstrijden voor aspiranten, een veteranenwedstrijd Venlo – Roermond (2-2), een lezing over voetbal in hotel Suisse door Hoefnagels (Kerkrade) en Meijs (Amsterdam), de wedstrijd tegen Excelsior uit Brussel en een feestbal in de Prins van Oranje. Faessen, de oudste speler die alle tien jaar voor VVV had gespeeld, werd gehuldigd.",
+   "wedstrijd": {
+    "d": "1913-03-24",
+    "o": "Excelsior (Brussel)",
+    "uitslag": "1-0"
+   },
+   "bronnen": [
+    "nvc-1913-03-22",
+    "nvc-1913-03-26",
+    "dc-1913-03-20"
+   ]
+  },
+  {
+   "jaar": 1923,
+   "bestaan": 20,
+   "datum": "1923-05-06/13",
+   "tekst": "Feestweek van 6 tot 13 mei, uitgesteld omdat VVV kampioen kon worden. Receptie in hotel Centraal, wedstrijden tegen MVV, Eindhoven en Roermondia, een veteranenwedstrijd en een feestavond in het Concertgebouw. Er verscheen een gedenkboek (gedrukt door H.C. van Grinsven) met onder meer 'Van Vruuger' van oprichter Jac. Winters. Op 6 februari, de vooravond van het jubileum, was de supportersvereniging De VVV'er opgericht.",
+   "wedstrijd": {
+    "d": "1923-05-06",
+    "o": "MVV",
+    "uitslag": "3-2"
+   },
+   "bronnen": [
+    "nvc-1923-02-09",
+    "nvc-1923-05-05",
+    "nvc-1923-05-07",
+    "nvc-1923-05-12",
+    "lk-1923-05-12"
+   ]
+  },
+  {
+   "jaar": 1928,
+   "bestaan": 25,
+   "datum": "1928-02-11/12",
+   "tekst": "Reünie in hotel Germania, receptie in feestzaal National met feestrede van voorzitter Th. Buskes, die de oprichters huldigde en Karel van der Weyden en oud-voorzitter Van Grinsven bedankte. De NVB schonk een voorzittershamer. Oud-aanvoerder Tilmans nam afscheid. Ook nu verscheen een gedenkboek. Jac. Winters vierde tegelijk zijn 25-jarig lidmaatschap.",
+   "wedstrijd": {
+    "d": "1928-02-12",
+    "o": "Wilhelmina ('s-Hertogenbosch)",
+    "uitslag": "0-2"
+   },
+   "bronnen": [
+    "nvc-1928-01-21",
+    "nvc-1928-01-26",
+    "nvc-1928-02-13",
+    "lk-1928-02-14"
+   ]
+  },
+  {
+   "jaar": 1933,
+   "bestaan": 30,
+   "datum": "1933-02-11/12",
+   "tekst": "Feest in intieme kring met een jubileumwedstrijd tegen MVV.",
+   "wedstrijd": {
+    "d": "1933-02-12",
+    "o": "MVV",
+    "uitslag": "2-4"
+   },
+   "bronnen": [
+    "nvc-1933-02-08",
+    "ld-1933-02-13",
+    "lk-1933-02-14"
+   ]
+  },
+  {
+   "jaar": 1938,
+   "bestaan": 35,
+   "datum": "1938-01-29/30",
+   "tekst": "Zevende lustrum met een revue-cabaretavond in De Prins van Oranje en een huldigingswedstrijd tegen Sittard.",
+   "wedstrijd": {
+    "d": "1938-01-30",
+    "o": "Sittard",
+    "uitslag": "6-4"
+   },
+   "bronnen": [
+    "lk-1938-01-25",
+    "nvc-1938-01-31"
+   ]
+  },
+  {
+   "jaar": 1943,
+   "bestaan": 40,
+   "datum": "1943-02-06/07",
+   "tekst": "Reünie van oprichters en oud-leden in het Concertgebouw; tien oprichters kregen een gouden insigne. Op de receptie in De Prins bood de NVB een bondsvlag aan. VVV werd 'op één na de oudste club van Limburg' genoemd, na MVV.",
+   "wedstrijd": {
+    "d": "1943-02-07",
+    "o": "Willem II",
+    "uitslag": "1-1"
+   },
+   "bronnen": [
+    "nvc-1943-01-26",
+    "nvc-1943-02-02",
+    "lk-1943-02-08",
+    "nvc-1943-02-08"
+   ]
+  },
+  {
+   "jaar": 1953,
+   "bestaan": 50,
+   "datum": "1953-04-25/05-03",
+   "tekst": "Niet op 7 februari gevierd omdat die datum in de vastentijd viel. Gouden feestweek van 25 april tot 3 mei: huldiging van de oprichters, H. Missen en kranslegging op het graf van erelid H.C. van Grinsven, ontvangst op het stadhuis, een gedenkboek, de bondsvlag van de KNVB en een receptie met meer dan 1000 bezoekers. Oud-VVV schonk ƒ 3500 voor eigen terreinen. De competitiewedstrijd tegen Sparta (1-2) sloot de week af; op Hemelvaartsdag volgde de jubileumwedstrijd tegen Fortuna Düsseldorf.",
+   "wedstrijd": {
+    "d": "1953-05-14",
+    "o": "Fortuna Düsseldorf",
+    "uitslag": "1-5"
+   },
+   "bronnen": [
+    "dvnl-1953-04-18",
+    "dvnl-1953-04-18b",
+    "gvl-1953-04-20b",
+    "dvnl-1953-04-27",
+    "dvnl-1953-05-15"
+   ]
+  }
+ ],
+ "open_vragen": [
+  "Het oprichtingsbericht zelf: in de kranten van 1903 is niets over de oprichting van VVV gevonden. De datum 7 februari 1903 komt uit terugblikken (1923, 1928, 1943, 1953).",
+  "Concordia: in 1904 speelt in Venlo de club Concordia, die de Venloosche Courant van 21-12-1904 'de V. V. V. Concordia' noemt. Was dat VVV onder een andere naam? De naam V.V.V. staat pas vanaf mei 1905 in de kranten. Het Dagblad voor Noord-Limburg van 10-05-1958 zegt dat de Venlose voetballers zich pas een jaar na 1903 als VVV verenigden.",
+  "Broederschool: de Gazet van Limburg (1953) noemt dat als eerste naam; het Dagblad voor Noord-Limburg (1958) noemt De Broederschool een club van vóór VVV.",
+  "Vitos en THOR: volgens de jubileumartikelen sloten ze zich kort na de oprichting aan, maar in 1905-1906 speelden ze nog als eigen clubs (clubnamen.json noemt 1909).",
+  "Oprichtingsjaar Limburgse Voetbalbond: 8 maart 1908 (Gazet van Limburg 09-03-1953) of maart 1909 (jubileumartikelen VVV).",
+  "Koppeling roepnamen en voorletters van de oprichters (zie koppeling_onzeker), en waarom eerste voorzitter M. van Gasselt niet bij de oprichters staat.",
+  "De gedenkboeken van 1923, 1928 en 1953 bevatten de chronologie en foto's van de eerste elftallen; die staan niet in Delpher."
+ ],
+ "bronnen": [
+  {
+   "id": "vnb-1905-05-13",
+   "krant": "Venloosch Nieuwsblad",
+   "datum": "1905-05-13",
+   "titel": "Aankondiging Vitesse – V.V.V. bij café De Kraal",
+   "urn": "MMGAVL01:000031873:mpeg21:a0011"
+  },
+  {
+   "id": "lk-1905-05-17",
+   "krant": "Limburger Koerier",
+   "datum": "1905-05-17",
+   "titel": "Voetbalmatch Vitesse – V.V.V.",
+   "urn": "MMKB23:001156114:mpeg21:a00017"
+  },
+  {
+   "id": "vc-1905-05-31",
+   "krant": "Venloosche Courant",
+   "datum": "1905-05-31",
+   "titel": "Voetbalmatch T.H.O.R. – V.V.V.",
+   "urn": "MMGAVL01:000004761:mpeg21:a0008"
+  },
+  {
+   "id": "vc-1905-08-20",
+   "krant": "Venloosche Courant",
+   "datum": "1905-08-20",
+   "titel": "V.V.V. speelt op haar terrein bij De Kraal tegen Wilhelmina",
+   "urn": "MMGAVL01:000004875:mpeg21:a0003"
+  },
+  {
+   "id": "vc-1905-08-23",
+   "krant": "Venloosche Courant",
+   "datum": "1905-08-23",
+   "titel": "V.V.V. wint van Wilhelmina",
+   "urn": "MMGAVL01:000004877:mpeg21:a0006"
+  },
+  {
+   "id": "lk-1905-12-29",
+   "krant": "Limburger Koerier",
+   "datum": "1905-12-29",
+   "titel": "Voetbalmatch Wilhelmina – V.V.V.",
+   "urn": "MMKB23:001158200:mpeg21:a00027"
+  },
+  {
+   "id": "lk-1906-05-02",
+   "krant": "Limburger Koerier",
+   "datum": "1906-05-02",
+   "titel": "V.V.V. IIe elftal contra Vitos",
+   "urn": "MMKB23:001148069:mpeg21:a00054"
+  },
+  {
+   "id": "dc-1913-03-20",
+   "krant": "De Courant",
+   "datum": "1913-03-20",
+   "titel": "Een jubileum (V.V.V. tienjarig bestaan)",
+   "urn": "MMKB19:003533067:mpeg21:a00040"
+  },
+  {
+   "id": "nvc-1913-03-22",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1913-03-22",
+   "titel": "Tienjarig bestaan van V.V.V. – programma",
+   "urn": "MMGAVL01:000032357:mpeg21:a0006"
+  },
+  {
+   "id": "nvc-1913-03-26",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1913-03-26",
+   "titel": "Tienjarig bestaan V.V.V. – verslag",
+   "urn": "MMGAVL01:000032361:mpeg21:a0018"
+  },
+  {
+   "id": "nvc-1923-02-09",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1923-02-09",
+   "titel": "Supportersvereniging De V.V.V.er opgericht",
+   "urn": "MMGAVL01:000006464:mpeg21:a0007"
+  },
+  {
+   "id": "nvc-1923-05-05",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1923-05-05",
+   "titel": "Twintigjarig bestaan van V.V.V.",
+   "urn": "MMGAVL01:000006639:mpeg21:a0018"
+  },
+  {
+   "id": "nvc-1923-05-07",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1923-05-07",
+   "titel": "V.V.V.'s jubileum",
+   "urn": "MMGAVL01:000006640:mpeg21:a0017"
+  },
+  {
+   "id": "nvc-1923-05-12",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1923-05-12",
+   "titel": "Gedenkboek V.V.V.",
+   "urn": "MMGAVL01:000006644:mpeg21:a0009"
+  },
+  {
+   "id": "lk-1923-05-12",
+   "krant": "Limburger Koerier",
+   "datum": "1923-05-12",
+   "titel": "Jubileum V.V.V. (gedenkboek en chronologie)",
+   "urn": "ddd:010347048:mpeg21:a0105"
+  },
+  {
+   "id": "nvc-1928-01-21",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1928-01-21",
+   "titel": "Het zilveren jubileum der Venlosche Voetbal Vereeniging",
+   "urn": "MMGAVL01:000010036:mpeg21:a0116"
+  },
+  {
+   "id": "nvc-1928-01-26",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1928-01-26",
+   "titel": "Het jubilé der V.V.V. (oprichting en eerste bestuur)",
+   "urn": "MMGAVL01:000010055:mpeg21:a0007"
+  },
+  {
+   "id": "nvc-1928-02-13",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1928-02-13",
+   "titel": "Het jubileum van V.V.V. (feestrede Buskes)",
+   "urn": "MMGAVL01:000010098:mpeg21:a0027"
+  },
+  {
+   "id": "lk-1928-02-14",
+   "krant": "Limburger Koerier",
+   "datum": "1928-02-14",
+   "titel": "Het 25 jarig bestaan van V.V.V. Venlo",
+   "urn": "ddd:010975332:mpeg21:a0056"
+  },
+  {
+   "id": "nvc-1933-02-08",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1933-02-08",
+   "titel": "De jubileum-wedstrijd V.V.V. – M.V.V.",
+   "urn": "MMGAVL01:000015004:mpeg21:a0016"
+  },
+  {
+   "id": "ld-1933-02-13",
+   "krant": "Limburgsch Dagblad",
+   "datum": "1933-02-13",
+   "titel": "30-jarig bestaan V.V.V. Venlo",
+   "urn": "ddd:010929849:mpeg21:a0148"
+  },
+  {
+   "id": "lk-1938-01-25",
+   "krant": "Limburger Koerier",
+   "datum": "1938-01-25",
+   "titel": "De V.V.V. bestaat 35 jaar",
+   "urn": "ddd:010985845:mpeg21:a0150"
+  },
+  {
+   "id": "nvc-1938-01-31",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1938-01-31",
+   "titel": "V.V.V. 35 jaar",
+   "urn": "MMGAVL01:000014992:mpeg21:a0039"
+  },
+  {
+   "id": "nvc-1943-01-26",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1943-01-26",
+   "titel": "V.V.V. jubileert: op één na Limburgs oudste (I)",
+   "urn": "ddd:010308817:mpeg21:a0044"
+  },
+  {
+   "id": "nvc-1943-02-02",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1943-02-02",
+   "titel": "Het V.V.V. jubileum-feest – programma",
+   "urn": "ddd:010308822:mpeg21:a0025"
+  },
+  {
+   "id": "nvc-1943-02-06",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1943-02-06",
+   "titel": "V.V.V. jubileert (slot): uit de oude doos",
+   "urn": "ddd:010308825:mpeg21:a0028"
+  },
+  {
+   "id": "lk-1943-02-08",
+   "krant": "Limburger Koerier",
+   "datum": "1943-02-08",
+   "titel": "Het veertigjarig jubileum van V.V.V.",
+   "urn": "ddd:010329467:mpeg21:a0061"
+  },
+  {
+   "id": "nvc-1943-02-08",
+   "krant": "Nieuwe Venlosche Courant",
+   "datum": "1943-02-08",
+   "titel": "V.V.V. veertig jaar",
+   "urn": "ddd:010308785:mpeg21:a0030"
+  },
+  {
+   "id": "gvl-1953-03-09",
+   "krant": "Gazet van Limburg",
+   "datum": "1953-03-09",
+   "titel": "Limburgse Voetbal Bond jubileert",
+   "urn": "MMCC01:048001057:mpeg21:a00053"
+  },
+  {
+   "id": "dvnl-1953-04-18",
+   "krant": "Dagblad voor Noord-Limburg",
+   "datum": "1953-04-18",
+   "titel": "50 jaar V.V.V., nimmer een saai bestaan",
+   "urn": "MMCC02:211162015:mpeg21:a00032"
+  },
+  {
+   "id": "dvnl-1953-04-18b",
+   "krant": "Dagblad voor Noord-Limburg",
+   "datum": "1953-04-18",
+   "titel": "Feestweekprogramma",
+   "urn": "MMCC02:211162015:mpeg21:a00037"
+  },
+  {
+   "id": "dvnl-1953-04-20",
+   "krant": "Dagblad voor Noord-Limburg",
+   "datum": "1953-04-20",
+   "titel": "V.V.V. in het goud – pioniers van Noord-Limburgs voetbal",
+   "urn": "MMCC02:211162016:mpeg21:a00072"
+  },
+  {
+   "id": "gvl-1953-04-20",
+   "krant": "Gazet van Limburg",
+   "datum": "1953-04-20",
+   "titel": "Venlose voetbalvereniging is vijftig jaar",
+   "urn": "MMCC01:048002016:mpeg21:a00066"
+  },
+  {
+   "id": "gvl-1953-04-20b",
+   "krant": "Gazet van Limburg",
+   "datum": "1953-04-20",
+   "titel": "Feestweek 25 april – 3 mei",
+   "urn": "MMCC01:048002016:mpeg21:a00067"
+  },
+  {
+   "id": "dvnl-1953-04-27",
+   "krant": "Dagblad voor Noord-Limburg",
+   "datum": "1953-04-27",
+   "titel": "Gouden VVV huldigde verdienstelijke mannen (oprichters gehuldigd)",
+   "urn": "MMCC02:211162022:mpeg21:a00047"
+  },
+  {
+   "id": "dvnl-1953-05-15",
+   "krant": "Dagblad voor Noord-Limburg",
+   "datum": "1953-05-15",
+   "titel": "Sluitstuk van gouden V.V.V.-feest: Fortuna won met 5-1",
+   "urn": "MMCC02:211162037:mpeg21:a00071"
+  },
+  {
+   "id": "dvnl-1958-05-10",
+   "krant": "Dagblad voor Noord-Limburg",
+   "datum": "1958-05-10",
+   "titel": "Terugblik voetbal in Limburg (VVV pas een jaar na 1903)",
+   "urn": "MMCC02:211182034:mpeg21:a00097"
+  },
+  {
+   "id": "vc-1904-12-21",
+   "krant": "Venloosche Courant",
+   "datum": "1904-12-21",
+   "titel": "Willem II komt naar Venlo tegen de V.V.V. Concordia",
+   "urn": "MMGAVL01:000004431:mpeg21:a0006"
+  },
+  {
+   "id": "lk-1933-02-14",
+   "krant": "Limburger Koerier",
+   "datum": "1933-02-14",
+   "titel": "Feest bij V.V.V. (30-jarig bestaan)",
+   "urn": "ddd:010349872:mpeg21:a0164"
+  }
+ ]
+}

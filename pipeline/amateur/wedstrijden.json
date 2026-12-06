@@ -2,6 +2,63 @@
  "_uitleg": "Brondata amateurtijd (voor het betaald voetbal, tp=A). Zelfde veldnamen als matches in data.json (zie docs/DATAMODEL.md); ev-stand als [thuis, uit]. status: 'één bron' = nog niet naar de site (regel: twee onafhankelijke bronnen), 'bevestigd' = gaat mee in de export. Spelers alleen met naam opnemen als de bron ze noemt; initialen staan in 'genoemd'. Status 'datum ontbreekt' = uitslag bekend maar nog geen datum; gaat pas mee als d is ingevuld.",
  "wedstrijden": [
   {
+   "seizoen": "1904-1905",
+   "d": "1905-05-14",
+   "tp": "A",
+   "c": null,
+   "c_notitie": "Vóór 1905-06 speelde VVV alleen vriendschappelijke wedstrijden.",
+   "h": 1,
+   "o": "Vitesse (Maastricht)",
+   "plaats": "Venlo",
+   "gf": 0,
+   "ga": 5,
+   "note": "Gespeeld op zondagmiddag om half vier bij café De Kraal op de heide. Vitesse won volgens de Limburger Koerier glansrijk. Oudste wedstrijd van VVV die tot nu toe in de kranten is gevonden.",
+   "bronnen": [
+    {
+     "naam": "Venloosch Nieuwsblad",
+     "datum": "1905-05-13",
+     "rubriek": "Aankondiging: morgen match Vitesse – V.V.V. bij café De Kraal"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1905-05-17",
+     "rubriek": "Uitslag voetbalmatch Vitesse – V.V.V. 5–0"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1904-1905",
+   "d": "1905-05-28",
+   "tp": "A",
+   "c": null,
+   "c_notitie": "Vóór 1905-06 speelde VVV alleen vriendschappelijke wedstrijden.",
+   "h": 0,
+   "o": "THOR (Venlo)",
+   "plaats": "Venlo",
+   "gf": 1,
+   "ga": 5,
+   "note": "Venlose derby op het terrein nabij De Kraal, met een aantal belangstellenden. THOR wordt eerst genoemd; beide clubs kwamen uit Venlo. De Venloosche Courant van zondag 28-05 kondigt de wedstrijd aan voor 'a.s. Zondag', de verslagen van 30 en 31 mei spreken van 'Zondagmiddag'.",
+   "bronnen": [
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1905-05-28",
+     "rubriek": "Aankondiging T.H.O.R. – V.V.V."
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1905-05-30",
+     "rubriek": "Uitslag F.H.O.R. [THOR] – V.V.V. 5–1"
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1905-05-31",
+     "rubriek": "Uitslag T.H.O.R. – V.V.V. 5–1"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
    "seizoen": "1905-1906",
    "d": "1905-08-20",
    "tp": "A",
@@ -268,6 +325,59 @@
     }
    ],
    "status": "één bron"
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1913-03-24",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Excelsior (Brussel)",
+   "plaats": "Venlo",
+   "gf": 1,
+   "ga": 0,
+   "ht": "1-0",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "30",
+     "p": "Van Gasselt",
+     "notitie": "\"na een half uur spelen\""
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "Faessen (oudste speler, voor aanvang gehuldigd met een krans)",
+     "M. van Gasselt (halflinie)",
+     "H. van Gasselt (achter)",
+     "Grosfeld",
+     "Paes"
+    ]
+   },
+   "note": "Jubileumwedstrijd 10 jaar VVV op tweede paasdag aan De Kraal, tegen de Belgische eersteklasser Excelsior uit Brussel. Naar schatting ruim 1200 toeschouwers. Voor de aftrap huldigde de voorzitter Faessen, de oudste speler die alle jaren voor VVV had gespeeld.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-03-06",
+     "rubriek": "10-jarig bestaan: Excelsior komt op Paasmaandag"
+    },
+    {
+     "naam": "De Courant",
+     "datum": "1913-03-20",
+     "rubriek": "Een jubileum: VVV viert tienjarig bestaan"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-03-26",
+     "rubriek": "Tienjarig bestaan V.V.V. – verslag"
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
   },
   {
    "seizoen": "1913-1914",
@@ -2723,6 +2833,87 @@
    "status": "één bron"
   },
   {
+   "seizoen": "1922-1923",
+   "d": "1923-05-06",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "MVV",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 2,
+   "ht": "2-2",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "2",
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Ramakers"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ],
+     "notitie": "nog vóór rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      2
+     ],
+     "p": "Ramakers"
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "Klarenbeek",
+     "Ramakers",
+     "Delsing (doel)"
+    ]
+   },
+   "note": "Jubileumwedstrijd 20 jaar VVV aan De Kraal, op de eerste dag van de feestweek (6-13 mei 1923). Het feest was van februari naar mei verschoven omdat VVV dat seizoen kampioen kon worden.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1923-05-05",
+     "rubriek": "Twintigjarig bestaan van V.V.V. – programma"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-05-08",
+     "rubriek": "20 jarig bestaan van V.V.V. – programma"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1923-05-07",
+     "rubriek": "V.V.V.'s jubileum – verslag V.V.V. I–M.V.V. I 3–2"
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
    "seizoen": "1925-1926",
    "competitie": "KNVB-beker",
    "tp": "A",
@@ -2851,6 +3042,45 @@
   },
   {
    "seizoen": "1927-1928",
+   "d": "1928-02-12",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Wilhelmina ('s-Hertogenbosch)",
+   "plaats": "Venlo",
+   "gf": 0,
+   "ga": 2,
+   "ht": "0-1",
+   "rf": "de Haart",
+   "genoemd": {
+    "VVV": [
+     "Tilmans (oud-aanvoerder, voor de aftrap gehuldigd bij zijn afscheid, na rust vervangen door Veroliemeulen)",
+     "Holla (doel)",
+     "Maquiné"
+    ]
+   },
+   "note": "Jubileumwedstrijd 25 jaar VVV aan De Kraal, bij onaangenaam weer.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1928-02-13",
+     "rubriek": "Het jubileum van V.V.V. – verslag"
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's-Hertogenbossche Courant",
+     "datum": "1928-02-13",
+     "rubriek": "V.V.V. 25 jaar"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1928-02-14",
+     "rubriek": "Het 25 jarig bestaan van V.V.V. Venlo"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1927-1928",
    "competitie": "KNVB-beker",
    "tp": "A",
    "c": "B",
@@ -2940,6 +3170,37 @@
    "status": "één bron"
   },
   {
+   "seizoen": "1932-1933",
+   "d": "1933-02-12",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "MVV",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 4,
+   "ht": "0-2",
+   "note": "Jubileumwedstrijd 30 jaar VVV aan De Kraal.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1933-02-08",
+     "rubriek": "De jubileum-wedstrijd – aankondiging"
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1933-02-13",
+     "rubriek": "30-jarig bestaan V.V.V. Venlo"
+    },
+    {
+     "naam": "De Limburger",
+     "datum": "1933-02-13",
+     "rubriek": "30-jarig bestaan V.V.V. Venlo"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
    "seizoen": "1935-1936",
    "competitie": "KNVB-beker",
    "tp": "A",
@@ -3009,6 +3270,32 @@
     }
    ],
    "status": "één bron"
+  },
+  {
+   "seizoen": "1937-1938",
+   "d": "1938-01-30",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Sittard",
+   "plaats": "Venlo",
+   "gf": 6,
+   "ga": 4,
+   "note": "Huldigingswedstrijd bij het 35-jarig bestaan (zevende lustrum) van VVV.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-01-29",
+     "rubriek": "Jubileumwedstrijd V.V.V.–Sittard – aankondiging"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-01-31",
+     "rubriek": "Vriendschappelijk V.V.V.–Sittard 6–4"
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
   },
   {
    "seizoen": "1937-1938",
@@ -3669,6 +3956,62 @@
     }
    ],
    "status": "één bron"
+  },
+  {
+   "seizoen": "1942-1943",
+   "d": "1943-02-07",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Willem II",
+   "plaats": "Venlo",
+   "gf": 1,
+   "ga": 1,
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Engel",
+     "notitie": "vóór rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Nas",
+     "notitie": "kopbal uit een voorzet van Holthuyzen"
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "Nas",
+     "Holthuyzen"
+    ]
+   },
+   "note": "Huldigingswedstrijd 40 jaar VVV aan De Kraal, op de dag zelf (7 februari).",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1943-02-08",
+     "rubriek": "Het veertigjarig jubileum van V.V.V."
+    },
+    {
+     "naam": "De Courant Het Nieuws van den Dag",
+     "datum": "1943-02-08",
+     "rubriek": "V.V.V. 40 jaar"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-02-08",
+     "rubriek": "V.V.V.–Willem II 1-1"
+    }
+   ],
+   "status": "bevestigd"
   },
   {
    "seizoen": "1942-1943",
@@ -11931,6 +12274,45 @@
    "src": {
     "ev": "voetbalarchieven.nl"
    }
+  },
+  {
+   "seizoen": "1952-1953",
+   "d": "1953-05-14",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Fortuna Düsseldorf",
+   "plaats": "Venlo",
+   "gf": 1,
+   "ga": 5,
+   "ht": "0-1",
+   "genoemd": {
+    "VVV": [
+     "de Meulemeester (gaf de voorzet bij 1-2)",
+     "Klaassens",
+     "Van Rhee",
+     "Nass"
+    ],
+    "Fortuna Düsseldorf": [
+     "doelman Tureck",
+     "Martin Gremminger (0-1, kopbal)"
+    ]
+   },
+   "note": "Jubileumwedstrijd 50 jaar VVV op Hemelvaartsdag aan De Kraal, als slot van de gouden feestviering. Onder de toeschouwers ruim 1000 Duitsers uit de grensstreek. De OCR van het verslag is slecht leesbaar; alleen ruststand, eindstand en de eerste Duitse doelpuntenmaker zijn zeker.",
+   "bronnen": [
+    {
+     "naam": "Gazet van Limburg",
+     "datum": "1953-03-28",
+     "rubriek": "Fortuna naar de Kraal – aankondiging"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1953-05-15",
+     "rubriek": "Sluitstuk van gouden V.V.V.-feest: Fortuna won met 5-1"
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
   },
   {
    "seizoen": "1952-1953",
