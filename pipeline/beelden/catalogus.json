@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 380,
+ "_hoogste_id_ooit": 536,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -2247,8 +2247,7 @@
    "koppelingen": [
     {
      "type": "wedstrijd",
-     "id": "1958-08-31",
-     "hoofd": true
+     "id": "1958-08-31"
     },
     {
      "type": "seizoen",
@@ -5471,8 +5470,7 @@
    "koppelingen": [
     {
      "type": "wedstrijd",
-     "id": "1972-12-10",
-     "hoofd": true
+     "id": "1972-12-10"
     }
    ]
   },
@@ -6316,6 +6314,4938 @@
    ],
    "id": "b0380",
    "toegevoegd": "2026-12-06"
+  },
+  {
+   "id": "b0381",
+   "opslag": "r2",
+   "bestand": "web/b0381.jpg",
+   "thumb": "thumb/b0381.jpg",
+   "origineel": "originelen/b0381.jpg",
+   "soort": "teamfoto",
+   "datum": "1948-11-28",
+   "bijschrift": "VVV-elftal",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.09/903-1179)",
+   "fotograaf": "Noske, J.D. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a8c06f9c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a8c06f9c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1948-1949"
+    }
+   ],
+   "sha256": "77b4680e6f33712ef5d3c7bd9738600aee8714d470bb71114a036d52ae812be7",
+   "formaat": {
+    "breed": 3201,
+    "hoog": 2522
+   }
+  },
+  {
+   "id": "b0382",
+   "opslag": "r2",
+   "bestand": "web/b0382.jpg",
+   "thumb": "thumb/b0382.jpg",
+   "origineel": "originelen/b0382.jpg",
+   "soort": "teamfoto",
+   "datum": "1950-11-01",
+   "bijschrift": "Voorlopig Nederlands elftal tegen vertegenwoordigend elftal van Engelse Athenian League (einduitslag: 4-2). Jan Klaassens (VVV) en Frans van der Klink (Hermes DVS)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.09/904-2712)",
+   "fotograaf": "Noske, J.D. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a8e17da4-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a8e17da4-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1950-1951"
+    }
+   ],
+   "sha256": "ad35b63fd4a0a5f4c22a8a4e9ea04dfb17f0d87300ee72000cd3a2251c0f614d",
+   "formaat": {
+    "breed": 3193,
+    "hoog": 2539
+   }
+  },
+  {
+   "id": "b0383",
+   "opslag": "r2",
+   "bestand": "web/b0383.jpg",
+   "thumb": "thumb/b0383.jpg",
+   "origineel": "originelen/b0383.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-10-07",
+   "bijschrift": "Voetbal. PSV tegen VVV 0-2. Doelpunt van PSV",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.09/904-7960)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a8f04fbe-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a8f04fbe-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-10-07",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ],
+   "sha256": "c1513feea806c77f0c5d527ada8805ed0d1b3cdaa67cadcdefc30669975e91a6",
+   "formaat": {
+    "breed": 3235,
+    "hoog": 2525
+   }
+  },
+  {
+   "id": "b0384",
+   "opslag": "r2",
+   "bestand": "web/b0384.jpg",
+   "thumb": "thumb/b0384.jpg",
+   "origineel": "originelen/b0384.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-12-02",
+   "bijschrift": "Voetbal. Hermes DVS tegen VVV 3-1. Derde doelpunt door Lex Janse",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Duinen, G.W. van / Anefo (inv. 2.24.01.09/904-8713)",
+   "fotograaf": "Duinen, G.W. van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a8f2a5c0-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a8f2a5c0-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-12-02",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ],
+   "sha256": "530a0c5d5cd526c29eecae39fac2f63dc090aac014ef51458cde770651d49e6e",
+   "formaat": {
+    "breed": 3259,
+    "hoog": 2525
+   }
+  },
+  {
+   "id": "b0385",
+   "opslag": "r2",
+   "bestand": "web/b0385.jpg",
+   "thumb": "thumb/b0385.jpg",
+   "origineel": "originelen/b0385.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1952-10-12",
+   "bijschrift": "Voetbal, BVV , BVV-VVV (uitslag 1-1). De 1-0 voor BVV gescoord door Henk Quaadvliet, verborgen achter de springende Jan Klaassens van VVV V.l.n.r.: van Rhee, Sijbers, keeper Tilmans, Jan Klaassens, Gubbels en Ommen (allen VVV), en van Beurden, Henk Quaadvliet en Stempher (allen BVV), den Bosch 12 oktober 1952.",
+   "bron": "Nationaal Archief, Spaarnestad, fotograaf ANP / RVD of rechtenvrij (inv. 7.000SPABB/18111)",
+   "fotograaf": "ANP / RVD of rechtenvrij",
+   "toestemming": "Publiek Domein",
+   "na_id": "35429da5-e537-a382-e063-6df0900a6686",
+   "na_url": "http://hdl.handle.net/10648/35429da5-e537-a382-e063-6df0900a6686",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1952-10-12",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ],
+   "sha256": "76af1c205fa579cc2b559569061b0be1f10bdf86b7428ce8984232fba10dc634",
+   "formaat": {
+    "breed": 3346,
+    "hoog": 1909
+   }
+  },
+  {
+   "id": "b0386",
+   "opslag": "r2",
+   "bestand": "web/b0386.jpg",
+   "thumb": "thumb/b0386.jpg",
+   "origineel": "originelen/b0386.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1953-11-08",
+   "bijschrift": "Voetbal. VVV tegen Emma 3-3. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Duinen, G.W. van / Anefo (inv. 2.24.01.04/906-0923)",
+   "fotograaf": "Duinen, G.W. van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a916eaa2-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a916eaa2-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1953-11-08",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1953-1954"
+    }
+   ],
+   "sha256": "beec5f1e57e740dc1cb47e3bae9abb3c06cd8e7370f9187815c1afc749b26c08",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3905
+   }
+  },
+  {
+   "id": "b0387",
+   "opslag": "r2",
+   "bestand": "web/b0387.jpg",
+   "thumb": "thumb/b0387.jpg",
+   "origineel": "originelen/b0387.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1953-11-08",
+   "bijschrift": "Voetbal. VVV tegen Emma 3-3. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Duinen, G.W. van / Anefo (inv. 2.24.01.04/906-0922)",
+   "fotograaf": "Duinen, G.W. van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a916e9ee-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a916e9ee-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1953-11-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "1953-1954"
+    }
+   ],
+   "sha256": "de981c8f35ab5c564fe67d8ddfa8ce6e8e1362b4cd296b10a686dfac838eeb4c",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3875
+   }
+  },
+  {
+   "id": "b0388",
+   "opslag": "r2",
+   "bestand": "web/b0388.jpg",
+   "thumb": "thumb/b0388.jpg",
+   "origineel": "originelen/b0388.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1953-11-08",
+   "bijschrift": "Voetbal. VVV tegen Emma 3-3. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Duinen, G.W. van / Anefo (inv. 2.24.01.04/906-0925)",
+   "fotograaf": "Duinen, G.W. van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a916ec14-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a916ec14-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1953-11-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "1953-1954"
+    }
+   ],
+   "sha256": "37642702dcb6d264f92b9744f6a7aa46207f90ed937f626a0d3fcc72a3edb197",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3850
+   }
+  },
+  {
+   "id": "b0389",
+   "opslag": "r2",
+   "bestand": "web/b0389.jpg",
+   "thumb": "thumb/b0389.jpg",
+   "origineel": "originelen/b0389.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1953-11-08",
+   "bijschrift": "Voetbal. VVV tegen Emma 3-3. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Duinen, G.W. van / Anefo (inv. 2.24.01.04/906-0926)",
+   "fotograaf": "Duinen, G.W. van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a916ecd2-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a916ecd2-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1953-11-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "1953-1954"
+    }
+   ],
+   "sha256": "450d070c17660afd4d6e6250836c372068f29ac7c5074751aba9877f2ba206e6",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3850
+   }
+  },
+  {
+   "id": "b0390",
+   "opslag": "r2",
+   "bestand": "web/b0390.jpg",
+   "thumb": "thumb/b0390.jpg",
+   "origineel": "originelen/b0390.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1953-11-08",
+   "bijschrift": "Voetbal. VVV tegen Emma 3-3. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Duinen, G.W. van / Anefo (inv. 2.24.01.04/906-0924)",
+   "fotograaf": "Duinen, G.W. van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a916eb60-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a916eb60-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1953-11-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "1953-1954"
+    }
+   ],
+   "sha256": "eb8fedf6579e2ec53e540c6aa52b8ab279182cca895f895857b05e3272a09ce5",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3900
+   }
+  },
+  {
+   "id": "b0391",
+   "opslag": "r2",
+   "bestand": "web/b0391.jpg",
+   "thumb": "thumb/b0391.jpg",
+   "origineel": "originelen/b0391.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1954-04-11",
+   "bijschrift": "Voetbal. Emma tegen VVV 4-4. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Duinen, G.W. van / Anefo (inv. 2.24.01.09/906-3900)",
+   "fotograaf": "Duinen, G.W. van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a91fbc22-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a91fbc22-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1954-04-11",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1953-1954"
+    }
+   ],
+   "sha256": "24f73a70bde537eed1782aa10044b5489e99424ee19911007267d3187afb8e05",
+   "formaat": {
+    "breed": 3169,
+    "hoog": 2516
+   }
+  },
+  {
+   "id": "b0392",
+   "opslag": "r2",
+   "bestand": "web/b0392.jpg",
+   "thumb": "thumb/b0392.jpg",
+   "origineel": "originelen/b0392.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1954-08-29",
+   "bijschrift": "Bok de Korver overhandigt de Zilveren Bal aan de aanvoerder van VVV, Gijs Nass. De spelers van VVV in de bekende witte badjassen",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Duinen, G.W. van / Anefo (inv. 2.24.01.04/906-6886)",
+   "fotograaf": "Duinen, G.W. van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a928849c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a928849c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    }
+   ],
+   "sha256": "99b5e3feb5b13a524244122ac6669edb84076a92f938a2ec91a1e5e94f5192bb",
+   "formaat": {
+    "breed": 3540,
+    "hoog": 2742
+   }
+  },
+  {
+   "id": "b0393",
+   "opslag": "r2",
+   "bestand": "web/b0393.jpg",
+   "thumb": "thumb/b0393.jpg",
+   "origineel": "originelen/b0393.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1954-11-28",
+   "bijschrift": "Voetbal. Ajax tegen VVV 2-3. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.09/906-8644)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a92d9ed2-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a92d9ed2-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1954-11-28",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    }
+   ],
+   "sha256": "ad2bbddfbe5b86910a67dbbbe214336df29656a3c1dff53f474d1a26428408fc",
+   "formaat": {
+    "breed": 3427,
+    "hoog": 2872
+   }
+  },
+  {
+   "id": "b0394",
+   "opslag": "r2",
+   "bestand": "web/b0394.jpg",
+   "thumb": "thumb/b0394.jpg",
+   "origineel": "originelen/b0394.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1954-11-28",
+   "bijschrift": "Voetbal. Ajax tegen VVV 2-3. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.09/906-8643)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a92d9e14-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a92d9e14-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1954-11-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    }
+   ],
+   "sha256": "c6e7cf363d40eeb685e54fa3e18955bd42a0356852fd289f452336d195f69267",
+   "formaat": {
+    "breed": 3415,
+    "hoog": 2872
+   }
+  },
+  {
+   "id": "b0395",
+   "opslag": "r2",
+   "bestand": "web/b0395.jpg",
+   "thumb": "thumb/b0395.jpg",
+   "origineel": "originelen/b0395.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1955-01-30",
+   "bijschrift": "Voetbal. VSV tegen VVV 0-2. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.09/906-9617)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9303e62-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9303e62-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1955-01-30",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    }
+   ],
+   "sha256": "272fa77a71cb7adf33b4bd0a333c94f5ed4b04522d239f66d7584d8c09d29b2f",
+   "formaat": {
+    "breed": 3442,
+    "hoog": 2893
+   }
+  },
+  {
+   "id": "b0396",
+   "opslag": "r2",
+   "bestand": "web/b0396.jpg",
+   "thumb": "thumb/b0396.jpg",
+   "origineel": "originelen/b0396.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1955-04-09",
+   "bijschrift": "Voetbal. De Volewijckers-VVV 0-1. Goal van VVV via een kopbal van Schencke",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.09/907-0645)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9332028-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9332028-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1955-04-09",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    }
+   ],
+   "sha256": "67c480032789b39ea444468b3003102e839f9e7e4fa62f4632a713ee7237e880",
+   "formaat": {
+    "breed": 3442,
+    "hoog": 2893
+   }
+  },
+  {
+   "id": "b0397",
+   "opslag": "r2",
+   "bestand": "web/b0397.jpg",
+   "thumb": "thumb/b0397.jpg",
+   "origineel": "originelen/b0397.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1955-10-02",
+   "bijschrift": "Voetbal. Excelsior tegen VVV 2-1. Doelpunt VVV",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/907-3609)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a93bf6bc-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a93bf6bc-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1955-10-02",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    }
+   ],
+   "sha256": "11462757c7baa85c83f8e43a21cdd340ff9e1a913f374320e2652e060b6312ff",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3892
+   }
+  },
+  {
+   "id": "b0398",
+   "opslag": "r2",
+   "bestand": "web/b0398.jpg",
+   "thumb": "thumb/b0398.jpg",
+   "origineel": "originelen/b0398.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1955-10-02",
+   "bijschrift": "Voetbal. Excelsior tegen VVV 2-1. Keeper Den Hertog van Excelsior in luchtduel",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/907-3608)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a93bf5fe-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a93bf5fe-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1955-10-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    }
+   ],
+   "sha256": "afdad73c8c0831934059d81ed3476dde372596dee52e6f797609b8ebae230e30",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3887
+   }
+  },
+  {
+   "id": "b0399",
+   "opslag": "r2",
+   "bestand": "web/b0399.jpg",
+   "thumb": "thumb/b0399.jpg",
+   "origineel": "originelen/b0399.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1955-10-23",
+   "bijschrift": "Voetbal. Ajax tegen VVV 1-3. Spelmoment voor het VVV-doel",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/907-4009)",
+   "fotograaf": "Noske, J.D. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a93d809a-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a93d809a-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1955-10-23",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    }
+   ],
+   "sha256": "c3e27af7122b9e5c083155a65646c1c2be74be2562adfa23e93e0bc54d131cd1",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3897
+   }
+  },
+  {
+   "id": "b0400",
+   "opslag": "r2",
+   "bestand": "web/b0400.jpg",
+   "thumb": "thumb/b0400.jpg",
+   "origineel": "originelen/b0400.jpg",
+   "soort": "teamfoto",
+   "datum": "1956-03-01",
+   "bijschrift": "Voetballers (debutanten Nederlands elftal) Coy Koopal (VVV)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.03/907-6187)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a943da62-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a943da62-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    }
+   ],
+   "sha256": "39e5bd0dda04419001a0ec3d2a3232e4311a4f9f681847c6fb29c704930d3383",
+   "formaat": {
+    "breed": 2703,
+    "hoog": 2891
+   }
+  },
+  {
+   "id": "b0401",
+   "opslag": "r2",
+   "bestand": "web/b0401.jpg",
+   "thumb": "thumb/b0401.jpg",
+   "origineel": "originelen/b0401.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-03-17",
+   "bijschrift": "Voetbal. Eindhoven tegen VVV 0-1. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/907-6466)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a944a686-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a944a686-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1956-03-18",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    }
+   ],
+   "sha256": "d6590c3bc1c259122cf85f5764f7a343bc6c96c40085524a0cfc4acb9f73dd8b",
+   "formaat": {
+    "breed": 3561,
+    "hoog": 2740
+   }
+  },
+  {
+   "id": "b0402",
+   "opslag": "r2",
+   "bestand": "web/b0402.jpg",
+   "thumb": "thumb/b0402.jpg",
+   "origineel": "originelen/b0402.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-03-17",
+   "bijschrift": "Voetbal. Eindhoven tegen VVV 0-1. Spelmoment, enige doelpunt (Koopal)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/907-6465)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a944a5be-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a944a5be-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1956-03-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "coy-koopal"
+    }
+   ],
+   "sha256": "28c75ab959743c506a5c24c887d3308634ec5e88a16ae0138972e0dbb6f78bfa",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3832
+   }
+  },
+  {
+   "id": "b0403",
+   "opslag": "r2",
+   "bestand": "web/b0403.jpg",
+   "thumb": "thumb/b0403.jpg",
+   "origineel": "originelen/b0403.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-05-06",
+   "bijschrift": "Voetbal. Amsterdam tegen VVV 1-0. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/907-7455)",
+   "fotograaf": "Noske, J.D. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a947896e-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a947896e-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1956-05-06",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    }
+   ],
+   "sha256": "1ddabeeae027aad8aa1f299e58a0e6764b36ffd8f76e74a4a68acbd1dac8bbd9",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3893
+   }
+  },
+  {
+   "id": "b0404",
+   "opslag": "r2",
+   "bestand": "web/b0404.jpg",
+   "thumb": "thumb/b0404.jpg",
+   "origineel": "originelen/b0404.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-06-10",
+   "bijschrift": "Voetbal. VVV tegen Amsterdam 0-0. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/934-5921)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ad779498-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ad779498-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1956-06-10",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    }
+   ],
+   "sha256": "f7002e43d0af585b8ac70136a51f14fd2dd5d06d7eb9306ffa2734502713b653",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0405",
+   "opslag": "r2",
+   "bestand": "web/b0405.jpg",
+   "thumb": "thumb/b0405.jpg",
+   "origineel": "originelen/b0405.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-06-10",
+   "bijschrift": "Voetbal. VVV tegen Amsterdam 0-0. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/907-8160)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9498d36-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9498d36-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1956-06-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    }
+   ],
+   "sha256": "d6bb3625d34d92f6886682b6a04272352d15f930370a4907d14039cda2b8e290",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0406",
+   "opslag": "r2",
+   "bestand": "web/b0406.jpg",
+   "thumb": "thumb/b0406.jpg",
+   "origineel": "originelen/b0406.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-06-10",
+   "bijschrift": "Voetbal VVV tegen Amsterdam",
+   "bron": "Nationaal Archief, Fotocollectie Rijksvoorlichtingsdienst Eigen, fotograaf Rossem, Wim van / Anefo (inv. 2.24.10.02/156-0312)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aff0f3d6-e874-9c0d-b739-ef64b121cd3b",
+   "na_url": "http://hdl.handle.net/10648/aff0f3d6-e874-9c0d-b739-ef64b121cd3b",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1956-06-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    }
+   ],
+   "sha256": "0fa5f3733ae70ca3801d73b834b46d55284730a1b72eb5c166d12151871ac1f6",
+   "formaat": {
+    "breed": 4457,
+    "hoog": 3214
+   }
+  },
+  {
+   "id": "b0407",
+   "opslag": "r2",
+   "bestand": "web/b0407.jpg",
+   "thumb": "thumb/b0407.jpg",
+   "origineel": "originelen/b0407.jpg",
+   "soort": "teamfoto",
+   "datum": "1956-09-09",
+   "bijschrift": "Voetbalelftallen Eredivisie. VVV",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/907-9893)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a94e8f52-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a94e8f52-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ],
+   "sha256": "2b216e1fd564e9c453162cd0b20ee79f50fce7d81b96b229fbba33ca3037687d",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0408",
+   "opslag": "r2",
+   "bestand": "web/b0408.jpg",
+   "thumb": "thumb/b0408.jpg",
+   "origineel": "originelen/b0408.jpg",
+   "soort": "teamfoto",
+   "datum": "1956-09-09",
+   "bijschrift": "Voetbalelftallen Eredivisie. VVV",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/907-9894)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a94e9010-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a94e9010-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ],
+   "sha256": "eaf09df06b8154d686e2035b937bb1e0a0fe1704a2b426515280b315e9b9f998",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0409",
+   "opslag": "r2",
+   "bestand": "web/b0409.jpg",
+   "thumb": "thumb/b0409.jpg",
+   "origineel": "originelen/b0409.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-09-09",
+   "bijschrift": "Voetbal. Eindhoven tegen VVV 0-2. Faas Wilkes (VVV) in actie",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/907-9900)",
+   "fotograaf": "Noske, J.D. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a94e94a2-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a94e94a2-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1956-09-09",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ],
+   "sha256": "186eae8470db7b9968ce5cd471339ad0b6e0f1b604f0c15506a305d05d579f33",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3912
+   }
+  },
+  {
+   "id": "b0410",
+   "opslag": "r2",
+   "bestand": "web/b0410.jpg",
+   "thumb": "thumb/b0410.jpg",
+   "origineel": "originelen/b0410.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-10-28",
+   "bijschrift": "Voetbal. VVV tegen Willem II 3-0. Penalty door Faas Wilkes",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/908-1080)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a951b92a-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a951b92a-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1956-10-28",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    },
+    {
+     "type": "persoon",
+     "id": "faas-wilkes"
+    }
+   ],
+   "sha256": "7d0ed9c0eb60f51ba4d635ac4f9ad5749399b6080e413530eb96c0c769e8bd85",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3891
+   }
+  },
+  {
+   "id": "b0411",
+   "opslag": "r2",
+   "bestand": "web/b0411.jpg",
+   "thumb": "thumb/b0411.jpg",
+   "origineel": "originelen/b0411.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-11-18",
+   "bijschrift": "Voetbal. VVV tegen Enschede. De wedstrijd werd wegens mist gestaakt bij de stand 1-3",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/908-1549)",
+   "fotograaf": "Behrens, Herbert F. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9531324-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9531324-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ],
+   "sha256": "3a45a799f49a759118c092db9ed8ca37ed5063013a31a30006dbd8bdcbc4b570",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0412",
+   "opslag": "r2",
+   "bestand": "web/b0412.jpg",
+   "thumb": "thumb/b0412.jpg",
+   "origineel": "originelen/b0412.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-11-18",
+   "bijschrift": "Voetbal. VVV tegen Enschede. De wedstrijd werd wegens mist gestaakt bij de stand 1-3",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/908-1548)",
+   "fotograaf": "Behrens, Herbert F. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9531266-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9531266-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ],
+   "sha256": "f87dfa4aae703a41df95601a411b4614444f4233100cdbddb00ecbf51982f761",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0413",
+   "opslag": "r2",
+   "bestand": "web/b0413.jpg",
+   "thumb": "thumb/b0413.jpg",
+   "origineel": "originelen/b0413.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-11-18",
+   "bijschrift": "Voetbal. VVV tegen Enschede. De wedstrijd werd wegens mist gestaakt bij de stand 1-3",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/908-1551)",
+   "fotograaf": "Behrens, Herbert F. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9531496-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9531496-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ],
+   "sha256": "13944ee89f1c164888e7878a34fef6a4656edf7b68e129b53c2edfd434c6fb4b",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0414",
+   "opslag": "r2",
+   "bestand": "web/b0414.jpg",
+   "thumb": "thumb/b0414.jpg",
+   "origineel": "originelen/b0414.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-11-18",
+   "bijschrift": "Voetbal. VVV tegen Enschede. De wedstrijd werd wegens mist gestaakt bij de stand 1-3",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/908-1550)",
+   "fotograaf": "Behrens, Herbert F. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a95313e2-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a95313e2-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ],
+   "sha256": "dc801a718c24d5b23f760e0a28396e2beded36b6c7a07237b50acc0427a8f77b",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0415",
+   "opslag": "r2",
+   "bestand": "web/b0415.jpg",
+   "thumb": "thumb/b0415.jpg",
+   "origineel": "originelen/b0415.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-12-09",
+   "bijschrift": "Voetbal. Amsterdam tegen VVV 4-1. Spelmoment, Wilkes (links)passeert doelman Van Vliet",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/908-1841)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a953ea38-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a953ea38-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1956-12-09",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ],
+   "sha256": "577df801d1bbb8a0b99f9a2db22c66793928cdef313ab1ca1bcd4f13746b03d6",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0416",
+   "opslag": "r2",
+   "bestand": "web/b0416.jpg",
+   "thumb": "thumb/b0416.jpg",
+   "origineel": "originelen/b0416.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-12-26",
+   "bijschrift": "Voetbal. VVV tegen Enschede 0-1. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/908-2105)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a954af2c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a954af2c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1956-12-26",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ],
+   "sha256": "ddebe770368294c40537a3fe2d0c2efb585b3660cdf849c99f7bc50a7434642b",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0417",
+   "opslag": "r2",
+   "bestand": "web/b0417.jpg",
+   "thumb": "thumb/b0417.jpg",
+   "origineel": "originelen/b0417.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-05-05",
+   "bijschrift": "Voetbal. Ajax tegen VVV 1-1",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/908-5533)",
+   "fotograaf": "Noske, J.D. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a95e7124-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a95e7124-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-05-05",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ],
+   "sha256": "5444e5b7400b822a486de9d001dab7fdb45a1a187a2d6233b3483a0dd7884d49",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0418",
+   "opslag": "r2",
+   "bestand": "web/b0418.jpg",
+   "thumb": "thumb/b0418.jpg",
+   "origineel": "originelen/b0418.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-05-05",
+   "bijschrift": "Voetbal. Ajax tegen VVV 1-1",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/908-5532)",
+   "fotograaf": "Noske, J.D. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a95e7066-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a95e7066-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-05-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ],
+   "sha256": "f968e1926212d98302df20af5b791a0c398b70d033a1cc8b2c44489280ed93f6",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0419",
+   "opslag": "r2",
+   "bestand": "web/b0419.jpg",
+   "thumb": "thumb/b0419.jpg",
+   "origineel": "originelen/b0419.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-05-05",
+   "bijschrift": "Voetbal. Ajax tegen VVV 1-1",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/908-5534)",
+   "fotograaf": "Noske, J.D. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a95e71e2-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a95e71e2-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-05-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ],
+   "sha256": "db11cfffbd3d0ef87aac577c3b4dd927cc5b0e7c0d5c8a8e3c1b975ff6121743",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0420",
+   "opslag": "r2",
+   "bestand": "web/b0420.jpg",
+   "thumb": "thumb/b0420.jpg",
+   "origineel": "originelen/b0420.jpg",
+   "soort": "teamfoto",
+   "datum": "1957-08-25",
+   "bijschrift": "Voetbal. VVV tegen Blauw-Wit 2-0. Elftal VVV",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/908-8931)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9684366-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9684366-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-08-25",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    }
+   ],
+   "sha256": "64d8460fc85d66e4ee0f25f3106899128ebc40c5ea8bf4b65677a328dfee6616",
+   "formaat": {
+    "breed": 3582,
+    "hoog": 2766
+   }
+  },
+  {
+   "id": "b0421",
+   "opslag": "r2",
+   "bestand": "web/b0421.jpg",
+   "thumb": "thumb/b0421.jpg",
+   "origineel": "originelen/b0421.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-08-25",
+   "bijschrift": "Voetbal. VVV tegen Blauw Wit 2-0. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/908-8927)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a968406e-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a968406e-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-08-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    }
+   ],
+   "sha256": "d0badd794b41400131b29ac07f77868bbd465b589d2a5300135b3008a6bf9189",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0422",
+   "opslag": "r2",
+   "bestand": "web/b0422.jpg",
+   "thumb": "thumb/b0422.jpg",
+   "origineel": "originelen/b0422.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-08-25",
+   "bijschrift": "Voetbal. VVV tegen Blauw Wit 2-0. Spelmoment. Klokkebrink ( Blauw-Wit ) links Faas Wilkes en Van der Klink ( Blauw-Wit ) rechts",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/908-8929)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a96841f4-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a96841f4-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-08-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    }
+   ],
+   "sha256": "caad31ca022d6b5b58cb4da392efd4cd394831a6b929c9634349090f71ce2b96",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0423",
+   "opslag": "r2",
+   "bestand": "web/b0423.jpg",
+   "thumb": "thumb/b0423.jpg",
+   "origineel": "originelen/b0423.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-08-25",
+   "bijschrift": "Voetbal. VVV tegen Blauw Wit 2-0. Spelmoment met Wilkes",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/908-8928)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a968412c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a968412c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-08-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    },
+    {
+     "type": "persoon",
+     "id": "faas-wilkes"
+    }
+   ],
+   "sha256": "6f5ae9a5a6b92c5fce69f006984b5426bcdfac8add95829bc8d9357e5492e8e6",
+   "formaat": {
+    "breed": 3594,
+    "hoog": 2784
+   }
+  },
+  {
+   "id": "b0424",
+   "opslag": "r2",
+   "bestand": "web/b0424.jpg",
+   "thumb": "thumb/b0424.jpg",
+   "origineel": "originelen/b0424.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-08-25",
+   "bijschrift": "Voetbal. VVV tegen Blauw Wit 2-0. Spelmoment. Herman van Raalte ( Blauw-Wit ) en Faas Wilkes",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/908-8930)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a96842b2-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a96842b2-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-08-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    }
+   ],
+   "sha256": "92ce6c307815c46ed7ac1ef606495e61032766a778a81708735283bf6e1bfd1e",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0425",
+   "opslag": "r2",
+   "bestand": "web/b0425.jpg",
+   "thumb": "thumb/b0425.jpg",
+   "origineel": "originelen/b0425.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-09-20",
+   "bijschrift": "Voetbal. Ajax tegen VVV 2-1. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/908-9919)",
+   "fotograaf": "Noske, J.D. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a96b2608-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a96b2608-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    }
+   ],
+   "sha256": "c7405bd7f54574dce585a385bf682a1c75283cb12535757ec21da489463bbbf6",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3907
+   }
+  },
+  {
+   "id": "b0426",
+   "opslag": "r2",
+   "bestand": "web/b0426.jpg",
+   "thumb": "thumb/b0426.jpg",
+   "origineel": "originelen/b0426.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-09-20",
+   "bijschrift": "Voetbal. Ajax tegen VVV 2-1. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/908-9918)",
+   "fotograaf": "Noske, J.D. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a96b254a-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a96b254a-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    }
+   ],
+   "sha256": "87f6a8a40f97fdd764e7d364a8cbaa40079479801dd5c9d072aa8cc1cb6e5054",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3911
+   }
+  },
+  {
+   "id": "b0427",
+   "opslag": "r2",
+   "bestand": "web/b0427.jpg",
+   "thumb": "thumb/b0427.jpg",
+   "origineel": "originelen/b0427.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1958-02-16",
+   "bijschrift": "Blauw-Wit tegen VVV 4-1",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bilsen, Joop van / Anefo (inv. 2.24.01.04/909-3442)",
+   "fotograaf": "Bilsen, Joop van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9759700-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9759700-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-02-16",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    }
+   ],
+   "sha256": "bb371e6734e58320c87cc2456dcc4b31d3f3cdc925cb74dc07a44525487528b5",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3910
+   }
+  },
+  {
+   "id": "b0428",
+   "opslag": "r2",
+   "bestand": "web/b0428.jpg",
+   "thumb": "thumb/b0428.jpg",
+   "origineel": "originelen/b0428.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1958-02-16",
+   "bijschrift": "v.l.n.r.: Van Raalte , Althof, Goedhart, Roye (Blauw-Wit) Wilkes (VVV), Dahn en Van de Klink (Blauw-Wit)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bilsen, Joop van / Anefo (inv. 2.24.01.04/909-3443)",
+   "fotograaf": "Bilsen, Joop van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a97597be-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a97597be-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-02-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    },
+    {
+     "type": "persoon",
+     "id": "faas-wilkes"
+    }
+   ],
+   "sha256": "ac8681132fda6609cc083978dcaa37c8990817ea8aa5f85f372fa291cd1cfbe1",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0429",
+   "opslag": "r2",
+   "bestand": "web/b0429.jpg",
+   "thumb": "thumb/b0429.jpg",
+   "origineel": "originelen/b0429.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1958-03-23",
+   "bijschrift": "Voetbal. VVV tegen Ajax 1-0. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/909-4244)",
+   "fotograaf": "Behrens, Herbert F. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9780378-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9780378-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-03-23",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    }
+   ],
+   "sha256": "69f85b0495b724a8476c74e4b5ff870115489dc85bfca121ad5f4194cff93d69",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0430",
+   "opslag": "r2",
+   "bestand": "web/b0430.jpg",
+   "thumb": "thumb/b0430.jpg",
+   "origineel": "originelen/b0430.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1958-03-23",
+   "bijschrift": "Voetbal. VVV tegen Ajax 1-0. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/909-4246)",
+   "fotograaf": "Behrens, Herbert F. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9780512-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9780512-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-03-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    }
+   ],
+   "sha256": "54b535cfd832ed531634d1e8e750a0aa7096bc780ecfa25c0767a2128d891820",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0431",
+   "opslag": "r2",
+   "bestand": "web/b0431.jpg",
+   "thumb": "thumb/b0431.jpg",
+   "origineel": "originelen/b0431.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1958-03-23",
+   "bijschrift": "Voetbal. VVV tegen Ajax 1-0. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/909-4245)",
+   "fotograaf": "Behrens, Herbert F. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9780440-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9780440-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-03-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    }
+   ],
+   "sha256": "e4825310bb7cd9aea1855d4a9f7f756664a1844d51ef72ade049f0398f03c96b",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3995
+   }
+  },
+  {
+   "id": "b0432",
+   "opslag": "r2",
+   "bestand": "web/b0432.jpg",
+   "thumb": "thumb/b0432.jpg",
+   "origineel": "originelen/b0432.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1958-04-20",
+   "bijschrift": "Voetbal. Feijenoord-VVV 2-0. Doelpunt Feijenoord",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/909-4934)",
+   "fotograaf": "Behrens, Herbert F. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a97a13de-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a97a13de-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-04-20",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    }
+   ],
+   "sha256": "dc0c15edb8c2444db04c558cffac5f4ef954e193501e75ea8e9849c8862febf4",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0433",
+   "opslag": "r2",
+   "bestand": "web/b0433.jpg",
+   "thumb": "thumb/b0433.jpg",
+   "origineel": "originelen/b0433.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1958-05-11",
+   "bijschrift": "Voetbal. BVC Amsterdam tegen VVV 6-1. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/909-5544)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a97be8d0-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a97be8d0-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-05-11",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    }
+   ],
+   "sha256": "2f9ea810955bf05ea8a13aaedb62386c2119f5b7922f14df5d900f8ce7ab388e",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0434",
+   "opslag": "r2",
+   "bestand": "web/b0434.jpg",
+   "thumb": "thumb/b0434.jpg",
+   "origineel": "originelen/b0434.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1958-05-11",
+   "bijschrift": "Voetbal. BVC Amsterdam tegen VVV 6-1. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/909-5543)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a97be812-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a97be812-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-05-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    }
+   ],
+   "sha256": "2b651a55f70c12c5fdd67b7c5ac13bd58df9a5260bc4d40a99d3de9575a88f71",
+   "formaat": {
+    "breed": 3446,
+    "hoog": 2756
+   }
+  },
+  {
+   "id": "b0435",
+   "opslag": "r2",
+   "bestand": "web/b0435.jpg",
+   "thumb": "thumb/b0435.jpg",
+   "origineel": "originelen/b0435.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1958-08-31",
+   "bijschrift": "Voetbal. DWS/A tegen VVV 0-0. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/909-8125)",
+   "fotograaf": "Noske, J.D. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a983848c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a983848c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-08-31",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    }
+   ],
+   "sha256": "1dfdb50ea6f0c4e50651f4bf88454189abcb07591701abc00728b43a12d15e22",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0436",
+   "opslag": "r2",
+   "bestand": "web/b0436.jpg",
+   "thumb": "thumb/b0436.jpg",
+   "origineel": "originelen/b0436.jpg",
+   "soort": "teamfoto",
+   "datum": "1958-08-31",
+   "bijschrift": "Voetbal. DWS/A tegen VVV 0-0. Elftal VVV",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/909-8143)",
+   "fotograaf": "Noske, J.D. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a98391e8-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a98391e8-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-08-31"
+    },
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    }
+   ],
+   "sha256": "d544fb0aaa02ee069deb53501a0133143015455fc0df141a050c4870705d6a58",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3768
+   }
+  },
+  {
+   "id": "b0437",
+   "opslag": "r2",
+   "bestand": "web/b0437.jpg",
+   "thumb": "thumb/b0437.jpg",
+   "origineel": "originelen/b0437.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1958-11-16",
+   "bijschrift": "Voetbal. Feijenoord tegen VVV 2-0. Spelmoment. Schouten (Feij.), Steegh (VVV) en Cordang (VVV)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/909-9772)",
+   "fotograaf": "Behrens, Herbert F. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9887c30-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9887c30-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-11-16",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    }
+   ],
+   "sha256": "75396ea7c2766016310c3c362cd9042a1574de8a4a86393cfe5ffb37d730904f",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0438",
+   "opslag": "r2",
+   "bestand": "web/b0438.jpg",
+   "thumb": "thumb/b0438.jpg",
+   "origineel": "originelen/b0438.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1958-11-16",
+   "bijschrift": "Voetbal. Feijenoord tegen VVV 2-0. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/909-9771)",
+   "fotograaf": "Behrens, Herbert F. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9887b68-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9887b68-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-11-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    }
+   ],
+   "sha256": "0f195f3a75854172ed8689734e415f865772b86feef2965c10e1c7df25b82253",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0439",
+   "opslag": "r2",
+   "bestand": "web/b0439.jpg",
+   "thumb": "thumb/b0439.jpg",
+   "origineel": "originelen/b0439.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1958-11-30",
+   "bijschrift": "Voetbal. Blauw-Wit tegen VVV 5-2. Spelmoment voor VVV-doel",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/910-0091)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9896a6e-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9896a6e-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-11-30",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    },
+    {
+     "type": "persoon",
+     "id": "jacky-cordang"
+    }
+   ],
+   "sha256": "a4e14282a02a8f5bf8c9f6ec753d57e3a65a47ecc44c2513a7f71b9e813348e0",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3876
+   }
+  },
+  {
+   "id": "b0440",
+   "opslag": "r2",
+   "bestand": "web/b0440.jpg",
+   "thumb": "thumb/b0440.jpg",
+   "origineel": "originelen/b0440.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1958-11-30",
+   "bijschrift": "Voetbal. Blauw-Wit tegen VVV 5-2. Spelmoment [doelpunt van Blauw-Wit]",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/910-0090)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a98969b0-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a98969b0-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-11-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    }
+   ],
+   "sha256": "62f1f7fd7b884eec9697f63f91e4f06a42e6a4f84cee6019998133f1dbf2c787",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0441",
+   "opslag": "r2",
+   "bestand": "web/b0441.jpg",
+   "thumb": "thumb/b0441.jpg",
+   "origineel": "originelen/b0441.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1958-11-30",
+   "bijschrift": "Voetbal. Blauw-Wit tegen VVV 5-2. Spelmoment, Sparendam (Bl.Wit) passeert keeper Cordang",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/910-0092)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9896b22-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9896b22-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1958-11-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    },
+    {
+     "type": "persoon",
+     "id": "jacky-cordang"
+    }
+   ],
+   "sha256": "40d5f910a51622c658ff11d44b1cec7fe8bf5c2a20b268139fd7be3ed5b1bae5",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0442",
+   "opslag": "r2",
+   "bestand": "web/b0442.jpg",
+   "thumb": "thumb/b0442.jpg",
+   "origineel": "originelen/b0442.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1959-02-01",
+   "bijschrift": "Voetbal. Sparta tegen VVV 2-1. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/910-1322)",
+   "fotograaf": "Behrens, Herbert F. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a98d10ce-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a98d10ce-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1959-02-01",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    }
+   ],
+   "sha256": "d4ef3d773d131af73bff2720d59513e47f77278b6f7a219e9b3e586d4c11431b",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0443",
+   "opslag": "r2",
+   "bestand": "web/b0443.jpg",
+   "thumb": "thumb/b0443.jpg",
+   "origineel": "originelen/b0443.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1959-03-15",
+   "bijschrift": "voetbal Ajax tegen VVV 3-0 eerste doelpunt van Ajax",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/910-2162)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a98f8d9a-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a98f8d9a-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1959-03-15",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    }
+   ],
+   "sha256": "9f4d2104bb9d92c15291bac01519c603017d4fe885b0b34a5144ab919f9f9ab2",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3862
+   }
+  },
+  {
+   "id": "b0444",
+   "opslag": "r2",
+   "bestand": "web/b0444.jpg",
+   "thumb": "thumb/b0444.jpg",
+   "origineel": "originelen/b0444.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1959-06-17",
+   "bijschrift": "Finale KNVB beker : ADO tegen VVV 1-4. Gijs Nass, aanvoerder VVV, met de beker op de schouders van supporters en medespelers. Rechts met witte handdoek om de nek Jan Klaassens",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/910-4499)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a996a5a8-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a996a5a8-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1959-06-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    }
+   ],
+   "sha256": "eb07255d7b9bcc8d7ed88074ea75b4a22cb0dd01570d5b15df6b7690032499de",
+   "formaat": {
+    "breed": 4033,
+    "hoog": 5000
+   }
+  },
+  {
+   "id": "b0445",
+   "opslag": "r2",
+   "bestand": "web/b0445.jpg",
+   "thumb": "thumb/b0445.jpg",
+   "origineel": "originelen/b0445.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1959-06-17",
+   "bijschrift": "Finale KNVB beker: ADO tegen VVV 1-4. Gijs Nass, aanvoerder VVV, met de beker op de schouders van supporters en medespelers. Rechts met witte handdoek om de nek Jan Klaassens",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/910-4498)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a996a4ea-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a996a4ea-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1959-06-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    }
+   ],
+   "sha256": "9af6528996893da8b931baa3e21619d4af7686f3d3631a5d04fa78823e493d4f",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 4127
+   }
+  },
+  {
+   "id": "b0446",
+   "opslag": "r2",
+   "bestand": "web/b0446.jpg",
+   "thumb": "thumb/b0446.jpg",
+   "origineel": "originelen/b0446.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1959-06-17",
+   "bijschrift": "Finale KNVB beker: ADO tegen VVV 1-4. ADO spelers wisselen shirt",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/910-4497)",
+   "fotograaf": "Pot, Harry / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a996a42c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a996a42c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1959-06-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    }
+   ],
+   "sha256": "79ee0f934060a3cdaea94648d422ab750d95be0ffbbc8f225c231346e65cc160",
+   "formaat": {
+    "breed": 4011,
+    "hoog": 5000
+   }
+  },
+  {
+   "id": "b0447",
+   "opslag": "r2",
+   "bestand": "web/b0447.jpg",
+   "thumb": "thumb/b0447.jpg",
+   "origineel": "originelen/b0447.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1959-06-17",
+   "bijschrift": "Voetbal. KNVB-beker gewonnen door VVV 1959",
+   "bron": "Nationaal Archief, Collectie nader te bepalen, fotograaf Fotobureau onbekend / Spaarnestad Photo (05887) (inv. 7.000SPABB/19004)",
+   "fotograaf": "Fotobureau onbekend / Spaarnestad Photo (05887)",
+   "toestemming": "Rechtenvrij",
+   "na_id": "35429da5-e82b-a382-e063-6df0900a6686",
+   "na_url": "http://hdl.handle.net/10648/35429da5-e82b-a382-e063-6df0900a6686",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    }
+   ],
+   "sha256": "11f7f6613b07a7be5485113cef1747e2ff76b4563c0aa588951ae552c15b602e",
+   "formaat": {
+    "breed": 2023,
+    "hoog": 3161
+   }
+  },
+  {
+   "id": "b0448",
+   "opslag": "r2",
+   "bestand": "web/b0448.jpg",
+   "thumb": "thumb/b0448.jpg",
+   "origineel": "originelen/b0448.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1959-09-13",
+   "bijschrift": "Voetbal. Blauw-Wit tegen VVV 2-0. Spelmoment, Mul scoort het eerste doelpunt",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/910-6702)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a99d6d52-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a99d6d52-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1959-09-13",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    }
+   ],
+   "sha256": "8f30057923e0831ef0508bc2bca9335f519bfe21ccf2e75f05b2ec30ef0d2015",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3842
+   }
+  },
+  {
+   "id": "b0449",
+   "opslag": "r2",
+   "bestand": "web/b0449.jpg",
+   "thumb": "thumb/b0449.jpg",
+   "origineel": "originelen/b0449.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1959-09-13",
+   "bijschrift": "Voetbal. Blauw-Wit tegen VVV 2-0. Spelmoment, Mul in botsing met keeper Swinkel",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/910-6701)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a99d6c8a-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a99d6c8a-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1959-09-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    }
+   ],
+   "sha256": "4a303ddf3bda7cf05e8012c6b6f1990ab88e99d584d41baf006e7c6ac9217e24",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3865
+   }
+  },
+  {
+   "id": "b0450",
+   "opslag": "r2",
+   "bestand": "web/b0450.jpg",
+   "thumb": "thumb/b0450.jpg",
+   "origineel": "originelen/b0450.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1959-11-01",
+   "bijschrift": "Voetbal. Ajax tegen VVV 5-2. Spelmoment met Henk Groot (Ajax)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/910-7883)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9a11092-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9a11092-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1959-11-01",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    }
+   ],
+   "sha256": "f50602e8459174b9a7af30e914c6c2c5343ef7d2c5c058b3b3a114fc13364e9f",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3820
+   }
+  },
+  {
+   "id": "b0451",
+   "opslag": "r2",
+   "bestand": "web/b0451.jpg",
+   "thumb": "thumb/b0451.jpg",
+   "origineel": "originelen/b0451.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1959-11-01",
+   "bijschrift": "Voetbal. Ajax tegen VVV 5-2. Wim Anderiesen jr. en Co Prins",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/910-7882)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9a10fca-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9a10fca-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1959-11-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    }
+   ],
+   "sha256": "eaa304e079f7b5ea36d082224b236d2af6df0785aeb2f8e4fc1a8f0bb870c3cf",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3810
+   }
+  },
+  {
+   "id": "b0452",
+   "opslag": "r2",
+   "bestand": "web/b0452.jpg",
+   "thumb": "thumb/b0452.jpg",
+   "origineel": "originelen/b0452.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1960-03-15",
+   "bijschrift": "Vertrek van \"Jong Oranje\" naar Sheffield, Staand vlnr. ?, Pier Alma (Leeuwarden), Sjaak Swart (Ajax), Hans Kraay (DOS), Co Prins (Ajax), bondscoach Elek Schwartz (met hoed), Gerrit Borghuis (GVAV), Henk Groot (Ajax), Guus Haak (ADO) en Jan Jongbloed (DSW/A), Geknield vlnr. Harry Heijnen (VVV), H.M. Janssen (Stormvogels), Bennie Muller (AJax), F. de Groot (Hermes DVS) en Jan Renders (PSV)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/911-0960)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9aa31b8-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9aa31b8-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    }
+   ],
+   "sha256": "95c69d2b88708c77e64a0d1ae213ca818258907912d7d6f81cd4de8d65e0cf31",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3736
+   }
+  },
+  {
+   "id": "b0453",
+   "opslag": "r2",
+   "bestand": "web/b0453.jpg",
+   "thumb": "thumb/b0453.jpg",
+   "origineel": "originelen/b0453.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1960-08-21",
+   "bijschrift": "Voetbal. Ajax tegen VVV 2-0, Cees Groot in duel met 2 VVV-ers",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bilsen, Joop van / Anefo (inv. 2.24.01.05/911-5199)",
+   "fotograaf": "Bilsen, Joop van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9b72e68-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9b72e68-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1960-08-21",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    }
+   ],
+   "sha256": "672eca3ca0bf20c766fbb645c95273f42dbd071df93e71971bfb002f9839f8a7",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2358
+   }
+  },
+  {
+   "id": "b0454",
+   "opslag": "r2",
+   "bestand": "web/b0454.jpg",
+   "thumb": "thumb/b0454.jpg",
+   "origineel": "originelen/b0454.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961",
+   "bijschrift": "Gijs Nass (1920) Nederlands voetballer bij VVV Venlo. Speelt als middenvelder. Foto Gijs Nass als scheidsrechter 1961.",
+   "bron": "Nationaal Archief, Spaarnestad, fotograaf Blansjaar, Henk / Spaarnestad Photo (05887) (inv. 7.000SPABB/49702)",
+   "fotograaf": "Blansjaar, Henk / Spaarnestad Photo (05887)",
+   "toestemming": "Spaarnestad Photo / Rechtenvrij",
+   "na_id": "35429da6-559f-a382-e063-6df0900a6686",
+   "na_url": "http://hdl.handle.net/10648/35429da6-559f-a382-e063-6df0900a6686",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    }
+   ],
+   "sha256": "44c6aa80743347a6c97e709a41a0664606b217c87145f78fea379d8e2036d5fe",
+   "formaat": {
+    "breed": 2619,
+    "hoog": 3312
+   }
+  },
+  {
+   "id": "b0455",
+   "opslag": "r2",
+   "bestand": "web/b0455.jpg",
+   "thumb": "thumb/b0455.jpg",
+   "origineel": "originelen/b0455.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-01-08",
+   "bijschrift": "Voetbal. Feijenoord tegen VVV 3-3. Spelmoment, Coen Moulijn in actie",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.03/911-9534)",
+   "fotograaf": "Behrens, Herbert F. / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9c4dc20-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9c4dc20-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-01-08",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    }
+   ],
+   "sha256": "a46e949d7136f0f98ed68fb1aa0728c20a7ebbcab81bea1bd42f2bb75c04d505",
+   "formaat": {
+    "breed": 2591,
+    "hoog": 2624
+   }
+  },
+  {
+   "id": "b0456",
+   "opslag": "r2",
+   "bestand": "web/b0456.jpg",
+   "thumb": "thumb/b0456.jpg",
+   "origineel": "originelen/b0456.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-01-15",
+   "bijschrift": "Voetbal. VVV tegen Ajax 2-0. Spelmoment, doelman Swinkels op de rug van Henk Groot (Ajax)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/911-9791)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9c5a678-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9c5a678-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-01-15",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    }
+   ],
+   "sha256": "acd13fbb35a7f046b8b0e53d4ac66d6db810a7de776685687e86282adce693a0",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3986
+   }
+  },
+  {
+   "id": "b0457",
+   "opslag": "r2",
+   "bestand": "web/b0457.jpg",
+   "thumb": "thumb/b0457.jpg",
+   "origineel": "originelen/b0457.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-01-15",
+   "bijschrift": "Voetbal. VVV tegen Ajax 2-0. Spelmoment, v.l.n.r. Steegh, Henk Groot (Ajax) en Van de Hurk",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/911-9792)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9c5a768-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9c5a768-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-01-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    }
+   ],
+   "sha256": "e5acdda8ce2ebb7d3adc4ca53b4496e3e6996a7470097289a274d1ec7c6e4078",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0458",
+   "opslag": "r2",
+   "bestand": "web/b0458.jpg",
+   "thumb": "thumb/b0458.jpg",
+   "origineel": "originelen/b0458.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-04-16",
+   "bijschrift": "Voetbal. DWS/A tegen VVV 1-3. Spelmoment, keeper Swinkels (VVV) in duel met Amara en Schenkel",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Lindeboom, Henk / Anefo (inv. 2.24.01.03/912-3530)",
+   "fotograaf": "Lindeboom, Henk / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9d14e6a-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9d14e6a-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-04-16",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ],
+   "sha256": "97cb9e525d18c78682f98a80773f12b651879d36e5cca373d15ddd365fc47936",
+   "formaat": {
+    "breed": 368,
+    "hoog": 276
+   }
+  },
+  {
+   "id": "b0459",
+   "opslag": "r2",
+   "bestand": "web/b0459.jpg",
+   "thumb": "thumb/b0459.jpg",
+   "origineel": "originelen/b0459.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-07-23",
+   "bijschrift": "Voetbal. Intertoto. VVV tegen FC Grenchen (Zwitserland) 1-0. Gijs Nass neemt afscheid. Vlnr. Gijs Nass, de aanvoerder van FC Grenchen Sidler en dokter Tjen, de voorzitter van VVV die hem bloemen overhandigd",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.03/912-7621)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9dd3fc2-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9dd3fc2-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-07-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    }
+   ],
+   "sha256": "ebfec11e3256ad3e6325721d93bb00305a0ff2fccc378d95ca6370cd90903f93",
+   "formaat": {
+    "breed": 2563,
+    "hoog": 2712
+   }
+  },
+  {
+   "id": "b0460",
+   "opslag": "r2",
+   "bestand": "web/b0460.jpg",
+   "thumb": "thumb/b0460.jpg",
+   "origineel": "originelen/b0460.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-07-23",
+   "bijschrift": "Voetbal. Intertoto. VVV tegen FC Grenchen (Zwitserland) 1-0. Spelmoment, duel voor het doel",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.03/912-7620)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9dd3f0e-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9dd3f0e-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-07-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    }
+   ],
+   "sha256": "91eb281a0ea868ffb27fe68af2482dec26e5fa0123300614a603122fd9b1c5f0",
+   "formaat": {
+    "breed": 2563,
+    "hoog": 2712
+   }
+  },
+  {
+   "id": "b0461",
+   "opslag": "r2",
+   "bestand": "web/b0461.jpg",
+   "thumb": "thumb/b0461.jpg",
+   "origineel": "originelen/b0461.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-07-23",
+   "bijschrift": "Voetbal. Intertoto. VVV tegen FC Grenchen (Zwitserland) 1-0. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.03/912-7619)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9dd3e50-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9dd3e50-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-07-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    }
+   ],
+   "sha256": "86cd480c5493991f4caad657feacd8f3ccacf63bd1d8f9d08b5d526569de7a49",
+   "formaat": {
+    "breed": 2563,
+    "hoog": 2716
+   }
+  },
+  {
+   "id": "b0462",
+   "opslag": "r2",
+   "bestand": "web/b0462.jpg",
+   "thumb": "thumb/b0462.jpg",
+   "origineel": "originelen/b0462.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-07-23",
+   "bijschrift": "Voetbal. Intertoto. VVV tegen FC Grenchen (Zwitserland) 1-0. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.03/912-7618)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9dd3d88-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9dd3d88-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-07-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    }
+   ],
+   "sha256": "52bdaf9f4c61c576fc190eec672c08be04a46948bb30129588752277a1741741",
+   "formaat": {
+    "breed": 2563,
+    "hoog": 2712
+   }
+  },
+  {
+   "id": "b0463",
+   "opslag": "r2",
+   "bestand": "web/b0463.jpg",
+   "thumb": "thumb/b0463.jpg",
+   "origineel": "originelen/b0463.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-07-23",
+   "bijschrift": "Voetbal. Intertoto. VVV tegen FC Grenchen (Zwitserland) 1-0. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.03/912-7617)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9dd3cc0-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9dd3cc0-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-07-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    }
+   ],
+   "sha256": "42cc15fd229934bb0aeb4bd996892731063a1d080760bec33df3f5e636843476",
+   "formaat": {
+    "breed": 2563,
+    "hoog": 2688
+   }
+  },
+  {
+   "id": "b0464",
+   "opslag": "r2",
+   "bestand": "web/b0464.jpg",
+   "thumb": "thumb/b0464.jpg",
+   "origineel": "originelen/b0464.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-08-27",
+   "bijschrift": "Voetbal. Blauw-Wit tegen VVV 2-1. Spelmoment voor VVV-doel. Een duikende keeper Swinkels",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/912-8699)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9e08678-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9e08678-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-08-27",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ],
+   "sha256": "fd7da904ca6e88ded1dff8a2b973c95aa4a9883e75346739d6e92f4473c28bfd",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3972
+   }
+  },
+  {
+   "id": "b0465",
+   "opslag": "r2",
+   "bestand": "web/b0465.jpg",
+   "thumb": "thumb/b0465.jpg",
+   "origineel": "originelen/b0465.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-08-27",
+   "bijschrift": "Voetbal. Blauw-Wit tegen VVV 2-1. Doelman Swinkels (VVV) duikt over Bleyenburg heen",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/912-8703)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9e0895c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9e0895c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-08-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ],
+   "sha256": "7c4b35f4f5adf080756d8b7eb6c7faae6db9735ba68ce9e29c5f30c940a5a809",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 4093
+   }
+  },
+  {
+   "id": "b0466",
+   "opslag": "r2",
+   "bestand": "web/b0466.jpg",
+   "thumb": "thumb/b0466.jpg",
+   "origineel": "originelen/b0466.jpg",
+   "soort": "teamfoto",
+   "datum": "1961-08-27",
+   "bijschrift": "Voetbal. Blauw-Wit tegen VVV 2-1. Elftal VVV: Swinkels, Van den Hurk, Nass, Lamberts, Orval, Erkens, Heijnen, Sleven, De Meulemeester, Van den Heuvel, Duda",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/912-8701)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9e087ea-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9e087ea-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-08-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "ton-van-den-hurk"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-van-den-heuvel"
+    },
+    {
+     "type": "persoon",
+     "id": "andre-orval"
+    },
+    {
+     "type": "persoon",
+     "id": "willy-erkens"
+    },
+    {
+     "type": "persoon",
+     "id": "hay-lamberts"
+    },
+    {
+     "type": "persoon",
+     "id": "hans-sleven"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ],
+   "sha256": "2bdce96389bde5c8cfb7763afdf29c256e450be71730079b4c571b650dc1ce1f",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3881
+   }
+  },
+  {
+   "id": "b0467",
+   "opslag": "r2",
+   "bestand": "web/b0467.jpg",
+   "thumb": "thumb/b0467.jpg",
+   "origineel": "originelen/b0467.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-08-27",
+   "bijschrift": "Voetbal. Blauw-Wit tegen VVV 2-1. Wim Bleijenberg ((2e van rechts) maakt tweede doelpunt van Blauw-Wit",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/912-8704)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9e08a1a-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9e08a1a-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-08-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ],
+   "sha256": "cc41fd17f3699681e4fac051663eba517097adffdd9eb14d8fae13831efe1f41",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3855
+   }
+  },
+  {
+   "id": "b0468",
+   "opslag": "r2",
+   "bestand": "web/b0468.jpg",
+   "thumb": "thumb/b0468.jpg",
+   "origineel": "originelen/b0468.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-08-27",
+   "bijschrift": "Voetbal. Blauw-Wit tegen VVV 2-1. Jack Mansell nieuwe trainer Blauw-Wit",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/912-8702)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9e088a8-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9e088a8-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-08-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ],
+   "sha256": "1126eb62ceb9b4f3788b7a6d508f9fecb86b709feb1f531d9dabed457d5c5025",
+   "formaat": {
+    "breed": 3969,
+    "hoog": 5000
+   }
+  },
+  {
+   "id": "b0469",
+   "opslag": "r2",
+   "bestand": "web/b0469.jpg",
+   "thumb": "thumb/b0469.jpg",
+   "origineel": "originelen/b0469.jpg",
+   "soort": "teamfoto",
+   "datum": "1961-08-27",
+   "bijschrift": "Voetbal. Blauw-Wit tegen VVV 2-1. Elftal Blauw-Wit. Staand vlnr. Hughes, Conrad, Koers, Petterson, Sparendam, Althoff. Gehurkt vlnr. Van Doesselaar, Koeman, Bleijenberg, Dekker, Clement",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/912-8700)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9e0872c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9e0872c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-08-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ],
+   "sha256": "61137d3ee3cfb253385e10efea082b89fc1d5b7bd4c2195a0e8e14c8945452e5",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3849
+   }
+  },
+  {
+   "id": "b0470",
+   "opslag": "r2",
+   "bestand": "web/b0470.jpg",
+   "thumb": "thumb/b0470.jpg",
+   "origineel": "originelen/b0470.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-10-15",
+   "bijschrift": "Voetbal. DWS/A tegen VVV 1-1. Spelmoment. Luchtduel tussen Arie de Oude (DWS) en Wil Teeuwen (VVV) met rugnummer 4, Frans Schroemgens (VVV)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/913-0533)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9e7910c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9e7910c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-10-15",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "arie-de-oude"
+    }
+   ],
+   "sha256": "3cb8fa2d181b9aae03df4f32e1f6d9d24e50606e5050d8d7397e9a5cf97ff478",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 4056
+   }
+  },
+  {
+   "id": "b0471",
+   "opslag": "r2",
+   "bestand": "web/b0471.jpg",
+   "thumb": "thumb/b0471.jpg",
+   "origineel": "originelen/b0471.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-10-15",
+   "bijschrift": "Voetbal. DWS/A tegen VVV 1-1. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/913-0532)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9e78fd6-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9e78fd6-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-10-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ],
+   "sha256": "9e8be4553f292b53e82829287347af7870bf3f47bce234f37dcb92a436295fe1",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3953
+   }
+  },
+  {
+   "id": "b0472",
+   "opslag": "r2",
+   "bestand": "web/b0472.jpg",
+   "thumb": "thumb/b0472.jpg",
+   "origineel": "originelen/b0472.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-10-15",
+   "bijschrift": "Voetbal. DWS/A tegen VVV 1-1. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/913-0531)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9e78ea0-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9e78ea0-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-10-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ],
+   "sha256": "0c469cf1ae4c45fa1d604e4c85d5224f9a083fd627363c3082456e070d867f61",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3998
+   }
+  },
+  {
+   "id": "b0473",
+   "opslag": "r2",
+   "bestand": "web/b0473.jpg",
+   "thumb": "thumb/b0473.jpg",
+   "origineel": "originelen/b0473.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-10-15",
+   "bijschrift": "Voetbal. DWS/A tegen VVV 1-1. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/913-0530)",
+   "fotograaf": "Rossem, Wim van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9e78d74-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9e78d74-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-10-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ],
+   "sha256": "a615c32a3f0047a277a181b7bd5ad79b9e7eb7abea456ebb17cbc492958f4f85",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3987
+   }
+  },
+  {
+   "id": "b0474",
+   "opslag": "r2",
+   "bestand": "web/b0474.jpg",
+   "thumb": "thumb/b0474.jpg",
+   "origineel": "originelen/b0474.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-11-26",
+   "bijschrift": "Voetbal. Ajax tegen VVV 3-1. Spelmoment, Vln.r Schattorjé (VVV), Henk Groot, keeper Schroemgens (VVV) Piet Keizer en Teeuiwen (VVV)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bilsen, Joop van / Anefo (inv. 2.24.01.04/913-2255)",
+   "fotograaf": "Bilsen, Joop van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9edd99a-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9edd99a-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-11-26",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ],
+   "sha256": "ba419e0259b3d6c065e4862e550cd86bdf0671d5da0a699007ac8c4078b6ba8e",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 4155
+   }
+  },
+  {
+   "id": "b0475",
+   "opslag": "r2",
+   "bestand": "web/b0475.jpg",
+   "thumb": "thumb/b0475.jpg",
+   "origineel": "originelen/b0475.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-11-26",
+   "bijschrift": "Voetbal. Ajax tegen VVV 3-1. Spelmoment, Sjaak Swart (Ajax) maakt tweede doelpunt, naast hem Jan Teeuwen (VVV). VVV-=keeper Piet Schroemgens kikjt de bal na",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bilsen, Joop van / Anefo (inv. 2.24.01.04/913-2254)",
+   "fotograaf": "Bilsen, Joop van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9edd8c8-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9edd8c8-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-11-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ],
+   "sha256": "175c5e77b6625152fb5f90e69721b68d0464ed7f291bb12a83b5aa215598f2ef",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3988
+   }
+  },
+  {
+   "id": "b0476",
+   "opslag": "r2",
+   "bestand": "web/b0476.jpg",
+   "thumb": "thumb/b0476.jpg",
+   "origineel": "originelen/b0476.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-11-26",
+   "bijschrift": "Voetbal. Ajax tegen VVV 3-1. Spelmoment, links Piet Keizer (Ajax). Rechts VVV-keeper Piet Schroemgens",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bilsen, Joop van / Anefo (inv. 2.24.01.04/913-2253)",
+   "fotograaf": "Bilsen, Joop van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9edd800-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9edd800-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-11-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ],
+   "sha256": "af353f251eef719b78a33b7d2fc466c4573d330da8d7e09416b5617a34f07dd4",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3988
+   }
+  },
+  {
+   "id": "b0477",
+   "opslag": "r2",
+   "bestand": "web/b0477.jpg",
+   "thumb": "thumb/b0477.jpg",
+   "origineel": "originelen/b0477.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-11-26",
+   "bijschrift": "Voetbal. Ajax tegen VVV 3-1. Spelmoment, Sjaak Swart (Ajax) heeft gescoord. In het midden Cees Groot. Rechts in achtergrond Piet Keizer. Op de grond VVV-keeper Piet Schroemgens",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bilsen, Joop van / Anefo (inv. 2.24.01.04/913-2252)",
+   "fotograaf": "Bilsen, Joop van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9edd710-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9edd710-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-11-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ],
+   "sha256": "de04f53139d9690b3549d1f88777b03299874f98d3a2ab6e604b3f0389ba67c5",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 4135
+   }
+  },
+  {
+   "id": "b0478",
+   "opslag": "r2",
+   "bestand": "web/b0478.jpg",
+   "thumb": "thumb/b0478.jpg",
+   "origineel": "originelen/b0478.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-12-10",
+   "bijschrift": "Voetbal. Feijenoord tegen VVV 3-0. Spelmoment, Coen Moulijn in actie, liggend VVV-doelman Swinkels",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.04/913-2730)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9ef9834-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9ef9834-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-12-10",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ],
+   "sha256": "256fecceff455808dd0ad4119ef07df2567221d16cb29468a06adbf20e60ed03",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3956
+   }
+  },
+  {
+   "id": "b0479",
+   "opslag": "r2",
+   "bestand": "web/b0479.jpg",
+   "thumb": "thumb/b0479.jpg",
+   "origineel": "originelen/b0479.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-12-10",
+   "bijschrift": "Voetbal. Feijenoord tegen VVV 3-0. Spelmoment, Cor van der Gijp springt over VVV-doelman Swinkels",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.04/913-2731)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9ef9906-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9ef9906-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ],
+   "sha256": "6506708836e35a20f226df8953c7a7a6c4f0ed52f4ca19751915e87c74d15071",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3978
+   }
+  },
+  {
+   "id": "b0480",
+   "opslag": "r2",
+   "bestand": "web/b0480.jpg",
+   "thumb": "thumb/b0480.jpg",
+   "origineel": "originelen/b0480.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-12-10",
+   "bijschrift": "Voetbal. Feijenoord tegen VVV 3-0. Spelmoment voor het VVV-doel. Redding van doelman Swinkels",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.04/913-2729)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9ef976c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9ef976c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ],
+   "sha256": "8f2a1775d53ff98de9735adecabf1fe57940aaa52f90198a556f7b4aed6e3a21",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3945
+   }
+  },
+  {
+   "id": "b0481",
+   "opslag": "r2",
+   "bestand": "web/b0481.jpg",
+   "thumb": "thumb/b0481.jpg",
+   "origineel": "originelen/b0481.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-12-10",
+   "bijschrift": "Voetbal. Feijenoord tegen VVV 3-0. Spelmoment voor het VVV-doel",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.04/913-2725)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9ef93ac-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9ef93ac-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ],
+   "sha256": "4916f5e21a3964b08a9338f6827a844c59b3c66e69187b6552f36137dcf4522a",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 4054
+   }
+  },
+  {
+   "id": "b0482",
+   "opslag": "r2",
+   "bestand": "web/b0482.jpg",
+   "thumb": "thumb/b0482.jpg",
+   "origineel": "originelen/b0482.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-12-10",
+   "bijschrift": "Voetbal. Feijenoord tegen VVV 3-0. Spelmoment voor het VVV-doel",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.04/913-2724)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9ef92da-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9ef92da-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ],
+   "sha256": "98a565343e20791ee1e610457be0866ce70c666eb8b62205fb80ed8713840250",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 4002
+   }
+  },
+  {
+   "id": "b0483",
+   "opslag": "r2",
+   "bestand": "web/b0483.jpg",
+   "thumb": "thumb/b0483.jpg",
+   "origineel": "originelen/b0483.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-12-10",
+   "bijschrift": "Voetbal. Feijenoord tegen VVV 3-0. Spelmoment voor het VVV-doel. Doelman Swinkels grijpt in",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.04/913-2723)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9ef9212-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9ef9212-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ],
+   "sha256": "d287437fdd9a1eab65d22a1907a577046639e4eefa6a16cd53ee922c3902ce68",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 4162
+   }
+  },
+  {
+   "id": "b0484",
+   "opslag": "r2",
+   "bestand": "web/b0484.jpg",
+   "thumb": "thumb/b0484.jpg",
+   "origineel": "originelen/b0484.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-12-10",
+   "bijschrift": "Voetbal. Feijenoord tegen VVV 3-0. Spelmoment voor het VVV-doel. Doelman Swinkels in luchtduel met Cor van der Gijp (Feijenoord)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.04/913-2728)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9ef965e-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9ef965e-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ],
+   "sha256": "629ec466d656331e9fd04893a0b29aa1108b098322d652f67ecd948cf9f0495e",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3931
+   }
+  },
+  {
+   "id": "b0485",
+   "opslag": "r2",
+   "bestand": "web/b0485.jpg",
+   "thumb": "thumb/b0485.jpg",
+   "origineel": "originelen/b0485.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-12-10",
+   "bijschrift": "Voetbal. Feijenoord tegen VVV 3-0. Spelmoment voor het VVV-doel. Cor van der Gijp (Feijenoord)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.04/913-2726)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9ef9474-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9ef9474-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ],
+   "sha256": "35a5f2ca3fc49cfe1c2cd84a75aed29a547e0e137ac3f352a74f73b5c38d0cbe",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3965
+   }
+  },
+  {
+   "id": "b0486",
+   "opslag": "r2",
+   "bestand": "web/b0486.jpg",
+   "thumb": "thumb/b0486.jpg",
+   "origineel": "originelen/b0486.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-12-10",
+   "bijschrift": "Voetbal. Feijenoord tegen VVV 3-0. Spelmoment voor het VVV-doel. Doelman Swinkels heeft de bal voor Cor van der Gijp (Feijenoord)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.04/913-2727)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "a9ef9546-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/a9ef9546-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ],
+   "sha256": "dcdbd094f40c8248f4659238151d27d9436b932fa48f4ec0b12e0371507c6d1e",
+   "formaat": {
+    "breed": 5000,
+    "hoog": 3935
+   }
+  },
+  {
+   "id": "b0487",
+   "opslag": "r2",
+   "bestand": "web/b0487.jpg",
+   "thumb": "thumb/b0487.jpg",
+   "origineel": "originelen/b0487.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1962-05-06",
+   "bijschrift": "VVV tegen Feyenoord 1-0. Moulijn tracht door de verdediging van VVV door te breken",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.05/913-8747)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aa067630-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aa067630-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1962-05-06",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ],
+   "sha256": "f91cbda8587aac6c652a8de07d2c78eb0d117ef4dc35d09e4b4c3fc0f97dc508",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0488",
+   "opslag": "r2",
+   "bestand": "web/b0488.jpg",
+   "thumb": "thumb/b0488.jpg",
+   "origineel": "originelen/b0488.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1962-05-06",
+   "bijschrift": "VVV tegen Feyenoord 1-0 spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.05/913-8749)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aa06787e-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aa06787e-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1962-05-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ],
+   "sha256": "dcb63958e69ba2ca189396d3e4b566608d32256df9736bf6c926a5f324b2a845",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0489",
+   "opslag": "r2",
+   "bestand": "web/b0489.jpg",
+   "thumb": "thumb/b0489.jpg",
+   "origineel": "originelen/b0489.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1962-05-06",
+   "bijschrift": "VVV tegen Feyenoord 1-0 spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.05/913-8748)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aa06775c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aa06775c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1962-05-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ],
+   "sha256": "c3da885a32afab62724ab7634abf2fae3685b46b23f4c530a780d5afd324703f",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0490",
+   "opslag": "r2",
+   "bestand": "web/b0490.jpg",
+   "thumb": "thumb/b0490.jpg",
+   "origineel": "originelen/b0490.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1962-05-06",
+   "bijschrift": "VVV tegen Feyenoord 1-0. Spelers gaan van het veld. Rechts Kraay. Links Kreijermaat?",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.05/913-8750)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aa0679a0-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aa0679a0-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1962-05-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ],
+   "sha256": "9ff08f45ebcf7084d5749570fc56b83171eb0c50cb6b76694c0efb2bfa3e396c",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0491",
+   "opslag": "r2",
+   "bestand": "web/b0491.jpg",
+   "thumb": "thumb/b0491.jpg",
+   "origineel": "originelen/b0491.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1962-05-06",
+   "bijschrift": "Voetbal. VVV tegen Feijenoord 1-0. Fruitmand voor Feijenoord-voetballer Jan Klaassens",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.03/913-8806)",
+   "fotograaf": "Koch, Eric / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aa06b640-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aa06b640-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1962-05-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ],
+   "sha256": "e578354d09c3f811dafca46050d6f84ebc3233fc066ed4811374aaeb66cb1b71",
+   "formaat": {
+    "breed": 2580,
+    "hoog": 2604
+   }
+  },
+  {
+   "id": "b0492",
+   "opslag": "r2",
+   "bestand": "web/b0492.jpg",
+   "thumb": "thumb/b0492.jpg",
+   "origineel": "originelen/b0492.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1964-08-23",
+   "bijschrift": "Blauw-Wit tegen VVV 4-2, spelmomenten",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Gelderen, Hugo van / Anefo (inv. 2.24.01.05/916-7984)",
+   "fotograaf": "Gelderen, Hugo van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aa76462c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aa76462c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1964-08-23",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1964-1965"
+    }
+   ],
+   "sha256": "ca098519c80358b70473babc9ea4d74cd6fcd6547906570427cb14346df0603a",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0493",
+   "opslag": "r2",
+   "bestand": "web/b0493.jpg",
+   "thumb": "thumb/b0493.jpg",
+   "origineel": "originelen/b0493.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1964-08-23",
+   "bijschrift": "Blauw-Wit tegen VVV 4-2, spelmomenten",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Gelderen, Hugo van / Anefo (inv. 2.24.01.05/916-7985)",
+   "fotograaf": "Gelderen, Hugo van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aa7646f4-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aa7646f4-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1964-08-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1964-1965"
+    }
+   ],
+   "sha256": "529137e79f18c180a70d45538cdc91f765927d753446327c39360b9c6b4f11a9",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2314
+   }
+  },
+  {
+   "id": "b0494",
+   "opslag": "r2",
+   "bestand": "web/b0494.jpg",
+   "thumb": "thumb/b0494.jpg",
+   "origineel": "originelen/b0494.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1964-08-23",
+   "bijschrift": "Blauw-Wit tegen VVV 4-2, spelmomenten",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Gelderen, Hugo van / Anefo (inv. 2.24.01.05/916-7983)",
+   "fotograaf": "Gelderen, Hugo van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aa764564-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aa764564-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1964-08-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1964-1965"
+    }
+   ],
+   "sha256": "e654b740ab1124ab5a0a1b75be48c1369e647abcfc25ca5f3d6a07b61e556765",
+   "formaat": {
+    "breed": 3564,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0495",
+   "opslag": "r2",
+   "bestand": "web/b0495.jpg",
+   "thumb": "thumb/b0495.jpg",
+   "origineel": "originelen/b0495.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1964-08-23",
+   "bijschrift": "Blauw-Wit tegen VVV 4-2, spelmomenten",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Gelderen, Hugo van / Anefo (inv. 2.24.01.05/916-7986)",
+   "fotograaf": "Gelderen, Hugo van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aa7647bc-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aa7647bc-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1964-08-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1964-1965"
+    }
+   ],
+   "sha256": "ef10fb0f976f7e8d3d8f2a5e2520e2f2eec14ce99b26b2a07d3f377059c99d3c",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0496",
+   "opslag": "r2",
+   "bestand": "web/b0496.jpg",
+   "thumb": "thumb/b0496.jpg",
+   "origineel": "originelen/b0496.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1964-08-23",
+   "bijschrift": "Blauw-Wit tegen VVV 4-2, spelmomenten",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Gelderen, Hugo van / Anefo (inv. 2.24.01.05/916-7982)",
+   "fotograaf": "Gelderen, Hugo van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aa764460-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aa764460-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1964-08-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1964-1965"
+    }
+   ],
+   "sha256": "6fd0f90199bd897e23779a7218a90e89d52755d3d1e3c6089b54f389e9948d75",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0497",
+   "opslag": "r2",
+   "bestand": "web/b0497.jpg",
+   "thumb": "thumb/b0497.jpg",
+   "origineel": "originelen/b0497.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1964-08-23",
+   "bijschrift": "Blauw-Wit tegen VVV 4-2, spelmomenten",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Gelderen, Hugo van / Anefo (inv. 2.24.01.05/916-7981)",
+   "fotograaf": "Gelderen, Hugo van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aa764398-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aa764398-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1964-08-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1964-1965"
+    }
+   ],
+   "sha256": "6d5b0aa8c55e5b3c180cebcd82902ba113c584ed5742736fe910c0427b53aed6",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0498",
+   "opslag": "r2",
+   "bestand": "web/b0498.jpg",
+   "thumb": "thumb/b0498.jpg",
+   "origineel": "originelen/b0498.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1964-08-23",
+   "bijschrift": "Blauw-Wit tegen VVV 4-2, Marquitos en Jan Klaassens",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Gelderen, Hugo van / Anefo (inv. 2.24.01.05/916-7979)",
+   "fotograaf": "Gelderen, Hugo van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aa7641fe-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aa7641fe-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1964-08-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1964-1965"
+    }
+   ],
+   "sha256": "0c3855229aa9e73394fa9272d807c9d100bf26705b23745df2333ad1cb1503dd",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0499",
+   "opslag": "r2",
+   "bestand": "web/b0499.jpg",
+   "thumb": "thumb/b0499.jpg",
+   "origineel": "originelen/b0499.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1964-08-23",
+   "bijschrift": "Blauw-Wit tegen VVV 4-2, Van der Gijp maakt derde doelpunt",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Gelderen, Hugo van / Anefo (inv. 2.24.01.05/916-7980)",
+   "fotograaf": "Gelderen, Hugo van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aa7642c6-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aa7642c6-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1964-08-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1964-1965"
+    }
+   ],
+   "sha256": "efafa39a574afc74494b5736f7d5b793c5e16c14b3f0f91c04536ee7ca9fbe45",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0500",
+   "opslag": "r2",
+   "bestand": "web/b0500.jpg",
+   "thumb": "thumb/b0500.jpg",
+   "origineel": "originelen/b0500.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1966-03-27",
+   "bijschrift": "Voetbal. Blauw-Wit tegen VVV 2-2. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Steinmeier, Hans / Anefo (inv. 2.24.01.05/918-9658)",
+   "fotograaf": "Steinmeier, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aae223d8-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aae223d8-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1966-03-27",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1965-1966"
+    }
+   ],
+   "sha256": "55755f6141113b0e60656b53529072de6cd86401ef8d8d7becafcb2c288a43ff",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0501",
+   "opslag": "r2",
+   "bestand": "web/b0501.jpg",
+   "thumb": "thumb/b0501.jpg",
+   "origineel": "originelen/b0501.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1966-03-27",
+   "bijschrift": "Voetbal. Blauw-Wit tegen VVV 2-2. Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Steinmeier, Hans / Anefo (inv. 2.24.01.05/918-9660)",
+   "fotograaf": "Steinmeier, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aae225cc-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aae225cc-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1966-03-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "1965-1966"
+    }
+   ],
+   "sha256": "68da4cdb8b07cd0a0780b16d6c660f7e6d2d79c2e6855c4bc8234c789b084ca0",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0502",
+   "opslag": "r2",
+   "bestand": "web/b0502.jpg",
+   "thumb": "thumb/b0502.jpg",
+   "origineel": "originelen/b0502.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1966-03-27",
+   "bijschrift": "Voetbal. Blauw-Wit tegen VVV 2-2. Spelmoment, Marquitos II (Blauw-Wit) wilde na een woordenwisseling met zijn aanvoerder Sparendam het veld verlaten, maar wwordt door ad-interim trainer Kees van Dijke weer het veld ingeduwd",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Steinmeier, Hans / Anefo (inv. 2.24.01.05/918-9659)",
+   "fotograaf": "Steinmeier, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aae224fa-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aae224fa-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1966-03-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "1965-1966"
+    }
+   ],
+   "sha256": "3fb151b63ccaa0b95b66f99aec7100a614821cd995d169b48a543328749dcdb5",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0503",
+   "opslag": "r2",
+   "bestand": "web/b0503.jpg",
+   "thumb": "thumb/b0503.jpg",
+   "origineel": "originelen/b0503.jpg",
+   "soort": "portret",
+   "datum": "1966-05-17",
+   "bijschrift": "De heer Bos (voorzitter FC VVV)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Voets, Jan / Anefo (inv. 2.24.01.03/919-1652)",
+   "fotograaf": "Voets, Jan / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aaeaf008-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aaeaf008-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1965-1966"
+    }
+   ],
+   "sha256": "905c8ea20aa710789bb5ef5487cd66fcc5f83e18b854b93a208134f7ad3a177a",
+   "formaat": {
+    "breed": 2627,
+    "hoog": 2604
+   }
+  },
+  {
+   "id": "b0504",
+   "opslag": "r2",
+   "bestand": "web/b0504.jpg",
+   "thumb": "thumb/b0504.jpg",
+   "origineel": "originelen/b0504.jpg",
+   "soort": "portret",
+   "datum": "1966-05-17",
+   "bijschrift": "De heer Bos (voorzitter FC VVV)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Voets, Jan / Anefo (inv. 2.24.01.03/919-1654)",
+   "fotograaf": "Voets, Jan / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aaeaf1d4-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aaeaf1d4-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1965-1966"
+    }
+   ],
+   "sha256": "4a94120b65bea01aef8e5bf976855bb7e0d7fa3072341ee31808d7cc555cdb78",
+   "formaat": {
+    "breed": 2630,
+    "hoog": 2612
+   }
+  },
+  {
+   "id": "b0505",
+   "opslag": "r2",
+   "bestand": "web/b0505.jpg",
+   "thumb": "thumb/b0505.jpg",
+   "origineel": "originelen/b0505.jpg",
+   "soort": "portret",
+   "datum": "1966-05-17",
+   "bijschrift": "De heer Bos (voorzitter FC VVV)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Voets, Jan / Anefo (inv. 2.24.01.03/919-1653)",
+   "fotograaf": "Voets, Jan / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aaeaf0da-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aaeaf0da-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1965-1966"
+    }
+   ],
+   "sha256": "2efc7bc3559deab2b37ab7ab8558d8a587ff60361330a9adbdc92611ac6ea7c7",
+   "formaat": {
+    "breed": 2621,
+    "hoog": 2612
+   }
+  },
+  {
+   "id": "b0506",
+   "opslag": "r2",
+   "bestand": "web/b0506.jpg",
+   "thumb": "thumb/b0506.jpg",
+   "origineel": "originelen/b0506.jpg",
+   "soort": "teamfoto",
+   "datum": "1967-05-04",
+   "bijschrift": "Haarlem tegen VVV 0-0, elftal VVV",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Merk, Ben / Anefo (inv. 2.24.01.05/920-3016)",
+   "fotograaf": "Merk, Ben / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ab182398-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ab182398-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1967-05-04",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1966-1967"
+    }
+   ],
+   "sha256": "3e64d15ca0daee571e7f75c887cb703a04c8d15e5d475ea4f76cb9503ccfb215",
+   "formaat": {
+    "breed": 3684,
+    "hoog": 2460
+   }
+  },
+  {
+   "id": "b0507",
+   "opslag": "r2",
+   "bestand": "web/b0507.jpg",
+   "thumb": "thumb/b0507.jpg",
+   "origineel": "originelen/b0507.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1967-05-04",
+   "bijschrift": "Haarlem tegen VVV 0-0, spelmomenten",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Merk, Ben / Anefo (inv. 2.24.01.05/920-3017)",
+   "fotograaf": "Merk, Ben / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ab182460-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ab182460-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1967-05-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "1966-1967"
+    }
+   ],
+   "sha256": "d40e07a389a9e45669bba66b75af16737eabd3c01939bdb0116be82653309ff3",
+   "formaat": {
+    "breed": 3675,
+    "hoog": 2403
+   }
+  },
+  {
+   "id": "b0508",
+   "opslag": "r2",
+   "bestand": "web/b0508.jpg",
+   "thumb": "thumb/b0508.jpg",
+   "origineel": "originelen/b0508.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1967-05-04",
+   "bijschrift": "Haarlem tegen VVV 0-0, aanval Haarlem links Hoeben (Haarlem)",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Merk, Ben / Anefo (inv. 2.24.01.05/920-3014)",
+   "fotograaf": "Merk, Ben / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ab18217c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ab18217c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1967-05-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "1966-1967"
+    }
+   ],
+   "sha256": "10bf2b1d4fa51d2888ea9a1a521ab3c167d8276cd7c9a41e08d1376369d64cd7",
+   "formaat": {
+    "breed": 3648,
+    "hoog": 2406
+   }
+  },
+  {
+   "id": "b0509",
+   "opslag": "r2",
+   "bestand": "web/b0509.jpg",
+   "thumb": "thumb/b0509.jpg",
+   "origineel": "originelen/b0509.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1967-05-04",
+   "bijschrift": "Haarlem tegen VVV 0-0, nummer 45 Hoeben (kop), nummer 67 Couperus (kop) beide Haarlem",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Merk, Ben / Anefo (inv. 2.24.01.05/920-3015)",
+   "fotograaf": "Merk, Ben / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ab182280-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ab182280-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1967-05-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "1966-1967"
+    }
+   ],
+   "sha256": "6cd8c79114b93d6af294c5bfdd8f014fbc0cfff8b513d563a2f66ed862659f9f",
+   "formaat": {
+    "breed": 2439,
+    "hoog": 3675
+   }
+  },
+  {
+   "id": "b0510",
+   "opslag": "r2",
+   "bestand": "web/b0510.jpg",
+   "thumb": "thumb/b0510.jpg",
+   "origineel": "originelen/b0510.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1967-06-04",
+   "bijschrift": "Hilversum tegen VVV 0-2, VVV naar eerste divisie, juichend gaan spelers van veld, links Klaassens",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Merk, Ben / Anefo (inv. 2.24.01.05/920-3799)",
+   "fotograaf": "Merk, Ben / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ab1b002c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ab1b002c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1967-06-04",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1966-1967"
+    }
+   ],
+   "sha256": "ad4e3b8738db82f3bcddd670aafee1417e20f23a3eb19fa29907e3e46157d362",
+   "formaat": {
+    "breed": 3682,
+    "hoog": 2428
+   }
+  },
+  {
+   "id": "b0511",
+   "opslag": "r2",
+   "bestand": "web/b0511.jpg",
+   "thumb": "thumb/b0511.jpg",
+   "origineel": "originelen/b0511.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1972-12-10",
+   "bijschrift": "Elinkwijk tegen VVV 2-0, KNVB-beker, spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/926-0896)",
+   "fotograaf": "Peters, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac02dcd0-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac02dcd0-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1972-12-10",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1972-1973"
+    }
+   ],
+   "sha256": "f42ad474d96af4ac728f9eee60f905e1b9f954880569eb077a95f4d6c41ce45b",
+   "formaat": {
+    "breed": 3668,
+    "hoog": 2432
+   }
+  },
+  {
+   "id": "b0512",
+   "opslag": "r2",
+   "bestand": "web/b0512.jpg",
+   "thumb": "thumb/b0512.jpg",
+   "origineel": "originelen/b0512.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1972-12-10",
+   "bijschrift": "Elinkwijk tegen VVV 2-0, KNVB-beker, spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/926-0895)",
+   "fotograaf": "Peters, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac02dbb8-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac02dbb8-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1972-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1972-1973"
+    }
+   ],
+   "sha256": "ddc66656ba968443eb867693a88e2a2a3ee1a7dbca3387411306f8fb49db4d8c",
+   "formaat": {
+    "breed": 3668,
+    "hoog": 2432
+   }
+  },
+  {
+   "id": "b0513",
+   "opslag": "r2",
+   "bestand": "web/b0513.jpg",
+   "thumb": "thumb/b0513.jpg",
+   "origineel": "originelen/b0513.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1972-12-10",
+   "bijschrift": "Elinkwijk tegen VVV 2-0, KNVB-beker, Van der Bosch geblesseerd",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/926-0891)",
+   "fotograaf": "Peters, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac02d64a-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac02d64a-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1972-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1972-1973"
+    }
+   ],
+   "sha256": "c5173d72276e9672c84bc06b1b74bde9a280698445fa93a2c3fca1daa224cc8f",
+   "formaat": {
+    "breed": 3668,
+    "hoog": 2432
+   }
+  },
+  {
+   "id": "b0514",
+   "opslag": "r2",
+   "bestand": "web/b0514.jpg",
+   "thumb": "thumb/b0514.jpg",
+   "origineel": "originelen/b0514.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1972-12-10",
+   "bijschrift": "Elinkwijk tegen VVV 2-0, KNVB-beker, spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/926-0894)",
+   "fotograaf": "Peters, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac02da78-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac02da78-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1972-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1972-1973"
+    }
+   ],
+   "sha256": "3fe55da80eed1f05d982ec66c940765f0f8546ece4c58361cbb4b4a9b3d158c3",
+   "formaat": {
+    "breed": 3668,
+    "hoog": 2432
+   }
+  },
+  {
+   "id": "b0515",
+   "opslag": "r2",
+   "bestand": "web/b0515.jpg",
+   "thumb": "thumb/b0515.jpg",
+   "origineel": "originelen/b0515.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1972-12-10",
+   "bijschrift": "Elinkwijk tegen VVV 2-0, KNVB-beker, spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/926-0893)",
+   "fotograaf": "Peters, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac02d906-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac02d906-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1972-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1972-1973"
+    }
+   ],
+   "sha256": "8c5b54d692fd62f23c06a937bafe10ee722a5558ea5db48e1299b93a6bad3aa8",
+   "formaat": {
+    "breed": 3668,
+    "hoog": 2432
+   }
+  },
+  {
+   "id": "b0516",
+   "opslag": "r2",
+   "bestand": "web/b0516.jpg",
+   "thumb": "thumb/b0516.jpg",
+   "origineel": "originelen/b0516.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1972-12-10",
+   "bijschrift": "Elinkwijk tegen VVV 2-0, KNVB-beker, juichende Elinkwijkers",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/926-0892)",
+   "fotograaf": "Peters, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac02d744-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac02d744-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1972-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1972-1973"
+    }
+   ],
+   "sha256": "1db137c16f2ec07aeed526357fdcc7269e4866b3838d243aff5b1f4c486347a5",
+   "formaat": {
+    "breed": 3668,
+    "hoog": 2432
+   }
+  },
+  {
+   "id": "b0517",
+   "opslag": "r2",
+   "bestand": "web/b0517.jpg",
+   "thumb": "thumb/b0517.jpg",
+   "origineel": "originelen/b0517.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1972-12-10",
+   "bijschrift": "Elinkwijk tegen VVV 2-0, KNVB-beker, speler wordt op brancard veld afgedragen",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/926-0897)",
+   "fotograaf": "Peters, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac02ddd4-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac02ddd4-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1972-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1972-1973"
+    }
+   ],
+   "sha256": "451d1cdd7d93dfceba611e6ad6d70234c3320ac538727bbde156abad5d17922f",
+   "formaat": {
+    "breed": 3668,
+    "hoog": 2432
+   }
+  },
+  {
+   "id": "b0518",
+   "opslag": "r2",
+   "bestand": "web/b0518.jpg",
+   "thumb": "thumb/b0518.jpg",
+   "origineel": "originelen/b0518.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1972-12-10",
+   "bijschrift": "Elinkwijk tegen VVV 2-0, KNVB-beker, Van der Bosch (links) gaat 1-0 scoren",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/926-0890)",
+   "fotograaf": "Peters, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac02d4e2-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac02d4e2-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1972-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1972-1973"
+    }
+   ],
+   "sha256": "7cdd7c781c7655ba236c6d8aeec12b91503684f8c3c72ff2a9ce821303228ceb",
+   "formaat": {
+    "breed": 3668,
+    "hoog": 2432
+   }
+  },
+  {
+   "id": "b0519",
+   "opslag": "r2",
+   "bestand": "web/b0519.jpg",
+   "thumb": "thumb/b0519.jpg",
+   "origineel": "originelen/b0519.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1976-04-24",
+   "bijschrift": "Haarlem tegen FC VVV 1-0, spelmomenten",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Verhoeff, Bert / Anefo (inv. 2.24.01.05/928-5382)",
+   "fotograaf": "Verhoeff, Bert / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac82187e-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac82187e-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-04-24",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "sha256": "a857cb7190ef0394103753e47c2e7eba44f41ac881e6f9e56166a71fb5a46e23",
+   "formaat": {
+    "breed": 3682,
+    "hoog": 2445
+   }
+  },
+  {
+   "id": "b0520",
+   "opslag": "r2",
+   "bestand": "web/b0520.jpg",
+   "thumb": "thumb/b0520.jpg",
+   "origineel": "originelen/b0520.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1976-04-24",
+   "bijschrift": "Haarlem tegen FC VVV 1-0, Kleton scoort langs doelman Sobsczak",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Verhoeff, Bert / Anefo (inv. 2.24.01.05/928-5381)",
+   "fotograaf": "Verhoeff, Bert / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac82175c-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac82175c-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-04-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "sha256": "5982f0659926dd8e9e6527d85ee11c767d0a228085695e2a6efc6c91118a9c8e",
+   "formaat": {
+    "breed": 3682,
+    "hoog": 2445
+   }
+  },
+  {
+   "id": "b0521",
+   "opslag": "r2",
+   "bestand": "web/b0521.jpg",
+   "thumb": "thumb/b0521.jpg",
+   "origineel": "originelen/b0521.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1976-04-24",
+   "bijschrift": "Haarlem tegen FC VVV 1-0, Barry Hughes juicht na afloop",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Verhoeff, Bert / Anefo (inv. 2.24.01.05/928-5380)",
+   "fotograaf": "Verhoeff, Bert / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac821626-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac821626-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-04-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "sha256": "181e8f325800db7d39bbc7fde83bff088aad75667ef87b2150efdebf60a35d3f",
+   "formaat": {
+    "breed": 3682,
+    "hoog": 2445
+   }
+  },
+  {
+   "id": "b0522",
+   "opslag": "r2",
+   "bestand": "web/b0522.jpg",
+   "thumb": "thumb/b0522.jpg",
+   "origineel": "originelen/b0522.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1976-06-05",
+   "bijschrift": "Vitesse tegen VVV 0-0, spelmomenten",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/928-6282)",
+   "fotograaf": "Peters, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac8596ac-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac8596ac-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-05",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "sha256": "ccf0cbc556a91b00c33059021ee3e70b90b0b5484c16b1b74ebf1f145112c1ac",
+   "formaat": {
+    "breed": 3682,
+    "hoog": 2445
+   }
+  },
+  {
+   "id": "b0523",
+   "opslag": "r2",
+   "bestand": "web/b0523.jpg",
+   "thumb": "thumb/b0523.jpg",
+   "origineel": "originelen/b0523.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1976-06-05",
+   "bijschrift": "Vitesse tegen VVV 0-0, Herman Veenendaal (Vitesse) passeert keeper Eddy Sobczak, maar kopt naast",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/928-6281)",
+   "fotograaf": "Peters, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac8595a8-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac8595a8-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "eddy-sobczak"
+    }
+   ],
+   "sha256": "cd6716d535747e8b845a4caf93790c7aaa2f4a389745efc250af9c126799eeab",
+   "formaat": {
+    "breed": 3682,
+    "hoog": 2445
+   }
+  },
+  {
+   "id": "b0524",
+   "opslag": "r2",
+   "bestand": "web/b0524.jpg",
+   "thumb": "thumb/b0524.jpg",
+   "origineel": "originelen/b0524.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1976-10-03",
+   "bijschrift": "Ajax tegen VVV; Hulshof schiet",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bogaerts, Rob / Anefo (inv. 2.24.01.05/928-8128)",
+   "fotograaf": "Bogaerts, Rob / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac8ce6be-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac8ce6be-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-10-03",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    }
+   ],
+   "sha256": "8552ccc02630b9d04a6419cae98fcbbb4055fb0cb5473b7c0a19cc86840922b7",
+   "formaat": {
+    "breed": 3682,
+    "hoog": 2445
+   }
+  },
+  {
+   "id": "b0525",
+   "opslag": "r2",
+   "bestand": "web/b0525.jpg",
+   "thumb": "thumb/b0525.jpg",
+   "origineel": "originelen/b0525.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1976-10-03",
+   "bijschrift": "Ajax tegen VVV; spelmomenten",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bogaerts, Rob / Anefo (inv. 2.24.01.05/928-8129)",
+   "fotograaf": "Bogaerts, Rob / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac8ce7b8-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac8ce7b8-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-10-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    }
+   ],
+   "sha256": "3fbc12ad01aba40a0cd76dd62890374ed187e2051690b072db07cde93e337e79",
+   "formaat": {
+    "breed": 3682,
+    "hoog": 2445
+   }
+  },
+  {
+   "id": "b0526",
+   "opslag": "r2",
+   "bestand": "web/b0526.jpg",
+   "thumb": "thumb/b0526.jpg",
+   "origineel": "originelen/b0526.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1976-12-19",
+   "bijschrift": "Feijenoord tegen FC VVV 1-1; spelmomenten",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/928-9457)",
+   "fotograaf": "Peters, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac925180-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac925180-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-12-19",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    }
+   ],
+   "sha256": "284fac9c4ab1fdc54864971ba9842955b35fcd588227fd1704117488ec28a05c",
+   "formaat": {
+    "breed": 3676,
+    "hoog": 2448
+   }
+  },
+  {
+   "id": "b0527",
+   "opslag": "r2",
+   "bestand": "web/b0527.jpg",
+   "thumb": "thumb/b0527.jpg",
+   "origineel": "originelen/b0527.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1976-12-19",
+   "bijschrift": "Feijenoord tegen FC VVV 1-1; Advocaat (l) en Jansen verlaten het veld",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/928-9456)",
+   "fotograaf": "Peters, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac9250a4-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac9250a4-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-12-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    }
+   ],
+   "sha256": "eb7cce0fe791f8dea46f92c50610dae948122f6bb48c793b210b3ef1b6bf34a4",
+   "formaat": {
+    "breed": 3676,
+    "hoog": 2448
+   }
+  },
+  {
+   "id": "b0528",
+   "opslag": "r2",
+   "bestand": "web/b0528.jpg",
+   "thumb": "thumb/b0528.jpg",
+   "origineel": "originelen/b0528.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1976-12-19",
+   "bijschrift": "Feijenoord tegen FC VVV 1-1; Kreuz kijkt naar reddingsaktie keeper",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/928-9455)",
+   "fotograaf": "Peters, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac924f64-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac924f64-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-12-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    }
+   ],
+   "sha256": "d95be5fdc74b0f4c557350b90813e45adb656d239cb56a68e4efee352765c68e",
+   "formaat": {
+    "breed": 3676,
+    "hoog": 2448
+   }
+  },
+  {
+   "id": "b0529",
+   "opslag": "r2",
+   "bestand": "web/b0529.jpg",
+   "thumb": "thumb/b0529.jpg",
+   "origineel": "originelen/b0529.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1977-03-13",
+   "bijschrift": "Spelmoment",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Verhoeff, Bert / Anefo (inv. 2.24.01.05/929-0687)",
+   "fotograaf": "Verhoeff, Bert / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac97617a-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac97617a-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-03-13",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    }
+   ],
+   "sha256": "2f79c4461993a197e78516c8357f96c6b0eb15b73f9f7b333cbbc3ddf37279bf",
+   "formaat": {
+    "breed": 3700,
+    "hoog": 2457
+   }
+  },
+  {
+   "id": "b0530",
+   "opslag": "r2",
+   "bestand": "web/b0530.jpg",
+   "thumb": "thumb/b0530.jpg",
+   "origineel": "originelen/b0530.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1977-03-13",
+   "bijschrift": "Spelmomenten",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Verhoeff, Bert / Anefo (inv. 2.24.01.05/929-0686)",
+   "fotograaf": "Verhoeff, Bert / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac976030-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac976030-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-03-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    }
+   ],
+   "sha256": "5b6552a59fc8f8759c92e253fd8f1f12f2722efbfe5d4ef71b02cce295406707",
+   "formaat": {
+    "breed": 3700,
+    "hoog": 2442
+   }
+  },
+  {
+   "id": "b0531",
+   "opslag": "r2",
+   "bestand": "web/b0531.jpg",
+   "thumb": "thumb/b0531.jpg",
+   "origineel": "originelen/b0531.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1977-03-13",
+   "bijschrift": "Geels kopt het eerste doelpunt langs keeper Vieten",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Verhoeff, Bert / Anefo (inv. 2.24.01.05/929-0685)",
+   "fotograaf": "Verhoeff, Bert / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "ac975efa-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/ac975efa-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-03-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    },
+    {
+     "type": "persoon",
+     "id": "jochen-vieten"
+    }
+   ],
+   "sha256": "42f38e3eab483e2401e84d6913c999ea6c3c5ec4990fe1a9f2320c4e7123cb07",
+   "formaat": {
+    "breed": 3659,
+    "hoog": 2441
+   }
+  },
+  {
+   "id": "b0532",
+   "opslag": "r2",
+   "bestand": "web/b0532.jpg",
+   "thumb": "thumb/b0532.jpg",
+   "origineel": "originelen/b0532.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1977-10-29",
+   "bijschrift": "Ajax tegen VVV 5-0, Lerby scoort 1-0",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/929-4143)",
+   "fotograaf": "Peters, Hans / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "aca56a72-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/aca56a72-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-10-29",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ],
+   "sha256": "f754b6fc786bd9d31d860126c9d43e074459f6b72967192f538441893c13c7ce",
+   "formaat": {
+    "breed": 3696,
+    "hoog": 2464
+   }
+  },
+  {
+   "id": "b0533",
+   "opslag": "r2",
+   "bestand": "web/b0533.jpg",
+   "thumb": "thumb/b0533.jpg",
+   "origineel": "originelen/b0533.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1978-09-23",
+   "bijschrift": "Ajax tegen VVV 4-0, Clarke in duel met VVV-doelman Soboza",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bogaerts, Rob / Anefo (inv. 2.24.01.05/929-9153)",
+   "fotograaf": "Bogaerts, Rob / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "acbc64ca-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/acbc64ca-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1978-09-23",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1978-1979"
+    }
+   ],
+   "sha256": "2f4986734ad8f3e305692f10d525efbac2c4c3ba498955baa5b6d7b7104d2196",
+   "formaat": {
+    "breed": 3682,
+    "hoog": 2445
+   }
+  },
+  {
+   "id": "b0534",
+   "opslag": "r2",
+   "bestand": "web/b0534.jpg",
+   "thumb": "thumb/b0534.jpg",
+   "origineel": "originelen/b0534.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1978-09-23",
+   "bijschrift": "Ajax tegen VVV 4-0, Clarke kopt, links La Ling",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bogaerts, Rob / Anefo (inv. 2.24.01.05/929-9154)",
+   "fotograaf": "Bogaerts, Rob / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "acbc65ec-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/acbc65ec-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1978-09-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1978-1979"
+    }
+   ],
+   "sha256": "3e20ad2d02cd01021546524ede7c54bb0bb98b61b7749fb5f610a40a8d01efbe",
+   "formaat": {
+    "breed": 3682,
+    "hoog": 2445
+   }
+  },
+  {
+   "id": "b0535",
+   "opslag": "r2",
+   "bestand": "web/b0535.jpg",
+   "thumb": "thumb/b0535.jpg",
+   "origineel": "originelen/b0535.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1979-04-29",
+   "bijschrift": "Volendam tegen VVV 4-0; Jan Plat scoort 2-0",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pereira, Fernando / Anefo (inv. 2.24.01.05/930-2397)",
+   "fotograaf": "Pereira, Fernando / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "acc907f2-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/acc907f2-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1979-04-29",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1978-1979"
+    }
+   ],
+   "sha256": "b2e893463da467bae7b88438d4314775b2f46f8ed713e3e522484ea028273bf4",
+   "formaat": {
+    "breed": 3680,
+    "hoog": 2443
+   }
+  },
+  {
+   "id": "b0536",
+   "opslag": "r2",
+   "bestand": "web/b0536.jpg",
+   "thumb": "thumb/b0536.jpg",
+   "origineel": "originelen/b0536.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1979-05-06",
+   "bijschrift": "Van Deinsen (midden) in de tang tussen twee VVV spelers",
+   "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Dijk, Hans van / Anefo (inv. 2.24.01.05/930-2553)",
+   "fotograaf": "Dijk, Hans van / Anefo",
+   "toestemming": "Nationaal Archief, CC0",
+   "na_id": "acc9a5c2-d0b4-102d-bcf8-003048976d84",
+   "na_url": "http://hdl.handle.net/10648/acc9a5c2-d0b4-102d-bcf8-003048976d84",
+   "toegevoegd": "2026-12-06",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1978-1979"
+    }
+   ],
+   "sha256": "04aab80f531c7cc1accecdae0d59d3b4c631e0f3e7a8480f0fc90851bf5d7503",
+   "formaat": {
+    "breed": 3680,
+    "hoog": 2443
+   }
   }
  ]
 }
