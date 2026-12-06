@@ -628,8 +628,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "mikan-jovanovic",
-     "hoofd": true
+     "id": "mikan-jovanovic"
     }
    ]
   },
@@ -17994,7 +17993,8 @@
     },
     {
      "type": "persoon",
-     "id": "mikan-jovanovic"
+     "id": "mikan-jovanovic",
+     "hoofd": true
     }
    ]
   },

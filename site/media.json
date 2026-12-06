@@ -124,399 +124,458 @@
    {
     "src": "foto/theo-breukers.jpg",
     "thumb": "foto/theo-breukers_t.jpg",
-    "caption": "Theo Breukers · foto via Wikipedia (Wikimedia Commons)"
+    "caption": "Theo Breukers · foto via Wikipedia (Wikimedia Commons)",
+    "bron": "Wikipedia (Wikimedia Commons)"
    }
   ],
   "Trevor Doornbusch": [
    {
     "src": "foto/trevor-doornbusch.jpg",
     "thumb": "foto/trevor-doornbusch_t.jpg",
-    "caption": "Trevor Doornbusch · Foto: VVV-Venlo"
+    "caption": "Trevor Doornbusch · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Edhy Zuliani": [
    {
     "src": "foto/edhy-zuliani.jpg",
     "thumb": "foto/edhy-zuliani_t.jpg",
-    "caption": "Edhy Zuliani · Foto: VVV-Venlo"
+    "caption": "Edhy Zuliani · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Michael Davis": [
    {
     "src": "foto/michael-davis.jpg",
     "thumb": "foto/michael-davis_t.jpg",
-    "caption": "Michael Davis · Foto: VVV-Venlo"
+    "caption": "Michael Davis · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Gabin Blancquart": [
    {
     "src": "foto/gabin-blancquart.jpg",
     "thumb": "foto/gabin-blancquart_t.jpg",
-    "caption": "Gabin Blancquart · Foto: VVV-Venlo"
+    "caption": "Gabin Blancquart · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Amir Rais": [
    {
     "src": "foto/amir-rais.jpg",
     "thumb": "foto/amir-rais_t.jpg",
-    "caption": "Amir Rais · Foto: VVV-Venlo"
+    "caption": "Amir Rais · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Yousri El Anbri": [
    {
     "src": "foto/yousri-el-anbri.jpg",
     "thumb": "foto/yousri-el-anbri_t.jpg",
-    "caption": "Yousri El Anbri · Foto: VVV-Venlo"
+    "caption": "Yousri El Anbri · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Tristan Schenkhuizen": [
    {
     "src": "foto/tristan-schenkhuizen.jpg",
     "thumb": "foto/tristan-schenkhuizen_t.jpg",
-    "caption": "Tristan Schenkhuizen · Foto: VVV-Venlo"
+    "caption": "Tristan Schenkhuizen · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Devy Hendrikx": [
    {
     "src": "foto/devy-hendrikx.jpg",
     "thumb": "foto/devy-hendrikx_t.jpg",
-    "caption": "Devy Hendrikx · Foto: VVV-Venlo"
+    "caption": "Devy Hendrikx · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Youri Schoonderwaldt": [
    {
     "src": "foto/youri-schoonderwaldt.jpg",
     "thumb": "foto/youri-schoonderwaldt_t.jpg",
-    "caption": "Youri Schoonderwaldt · Foto: VVV-Venlo"
+    "caption": "Youri Schoonderwaldt · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Raf Vullers": [
    {
     "src": "foto/raf-vullers.jpg",
     "thumb": "foto/raf-vullers_t.jpg",
-    "caption": "Raf Vullers · Foto: VVV-Venlo"
+    "caption": "Raf Vullers · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Tijn Joosten": [
    {
     "src": "foto/tijn-joosten.jpg",
     "thumb": "foto/tijn-joosten_t.jpg",
-    "caption": "Tijn Joosten · Foto: VVV-Venlo"
+    "caption": "Tijn Joosten · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Philip Heise": [
    {
     "src": "foto/philip-heise.jpg",
     "thumb": "foto/philip-heise_t.jpg",
-    "caption": "Philip Heise · Foto: VVV-Venlo"
+    "caption": "Philip Heise · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Thomas Janssen": [
    {
     "src": "foto/thomas-janssen.jpg",
     "thumb": "foto/thomas-janssen_t.jpg",
-    "caption": "Thomas Janssen · Foto: VVV-Venlo"
+    "caption": "Thomas Janssen · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Luis Görlich": [
    {
     "src": "foto/luis-gorlich.jpg",
     "thumb": "foto/luis-gorlich_t.jpg",
-    "caption": "Luis Görlich · Foto: VVV-Venlo"
+    "caption": "Luis Görlich · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Zidane Taylan": [
    {
     "src": "foto/zidane-taylan.jpg",
     "thumb": "foto/zidane-taylan_t.jpg",
-    "caption": "Zidane Taylan · Foto: VVV-Venlo"
+    "caption": "Zidane Taylan · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Mohammed Odriss": [
    {
     "src": "foto/mohammed-odriss.jpg",
     "thumb": "foto/mohammed-odriss_t.jpg",
-    "caption": "Mohammed Odriss · Foto: VVV-Venlo"
+    "caption": "Mohammed Odriss · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Matheos Tsigkas": [
    {
     "src": "foto/matheos-tsigkas.jpg",
     "thumb": "foto/matheos-tsigkas_t.jpg",
-    "caption": "Matheos Tsigkas · Foto: VVV-Venlo"
+    "caption": "Matheos Tsigkas · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Alex Schalk": [
    {
     "src": "foto/alex-schalk.jpg",
     "thumb": "foto/alex-schalk_t.jpg",
-    "caption": "Alex Schalk · Foto: VVV-Venlo"
+    "caption": "Alex Schalk · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Nassim Ait Mouhou": [
    {
     "src": "foto/nassim-ait-mouhou.jpg",
     "thumb": "foto/nassim-ait-mouhou_t.jpg",
-    "caption": "Nassim Ait Mouhou · Foto: VVV-Venlo"
+    "caption": "Nassim Ait Mouhou · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Éanna Clancy": [
    {
     "src": "foto/eanna-clancy.jpg",
     "thumb": "foto/eanna-clancy_t.jpg",
-    "caption": "Éanna Clancy · Foto: VVV-Venlo"
+    "caption": "Éanna Clancy · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Lars de Blok": [
    {
     "src": "foto/lars-de-blok.jpg",
     "thumb": "foto/lars-de-blok_t.jpg",
-    "caption": "Lars de Blok · Foto: VVV-Venlo"
+    "caption": "Lars de Blok · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Andreas Verstraeten": [
    {
     "src": "foto/andreas-verstraeten.jpg",
     "thumb": "foto/andreas-verstraeten_t.jpg",
-    "caption": "Andreas Verstraeten · Foto: VVV-Venlo"
+    "caption": "Andreas Verstraeten · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Ismail Oulad M'Hand": [
    {
     "src": "foto/ismail-oulad-m-hand.jpg",
     "thumb": "foto/ismail-oulad-m-hand_t.jpg",
-    "caption": "Ismail Oulad M'Hand · Foto: VVV-Venlo"
+    "caption": "Ismail Oulad M'Hand · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Leon Schmidt": [
    {
     "src": "foto/leon-schmidt.jpg",
     "thumb": "foto/leon-schmidt_t.jpg",
-    "caption": "Leon Schmidt · Foto: VVV-Venlo"
+    "caption": "Leon Schmidt · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Jay de Graef": [
    {
     "src": "foto/jay-de-graef.jpg",
     "thumb": "foto/jay-de-graef_t.jpg",
-    "caption": "Jay de Graef · Foto: VVV-Venlo"
+    "caption": "Jay de Graef · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Dean Zandbergen": [
    {
     "src": "foto/dean-zandbergen.jpg",
     "thumb": "foto/dean-zandbergen_t.jpg",
-    "caption": "Dean Zandbergen · Foto: VVV-Venlo"
+    "caption": "Dean Zandbergen · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Bjorn van Zijl": [
    {
     "src": "foto/bjorn-van-zijl.jpg",
     "thumb": "foto/bjorn-van-zijl_t.jpg",
-    "caption": "Bjorn van Zijl · Foto: VVV-Venlo"
+    "caption": "Bjorn van Zijl · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Lasse Wehmeyer": [
    {
     "src": "foto/lasse-wehmeyer.jpg",
     "thumb": "foto/lasse-wehmeyer_t.jpg",
-    "caption": "Lasse Wehmeyer · Foto: VVV-Venlo"
+    "caption": "Lasse Wehmeyer · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Joshua Eijgenraam": [
    {
     "src": "foto/joshua-eijgenraam.jpg",
     "thumb": "foto/joshua-eijgenraam_t.jpg",
-    "caption": "Joshua Eijgenraam · Foto: VVV-Venlo"
+    "caption": "Joshua Eijgenraam · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Navarone Foor": [
    {
     "src": "foto/navarone-foor.jpg",
     "thumb": "foto/navarone-foor_t.jpg",
-    "caption": "Navarone Foor · Foto: VVV-Venlo"
+    "caption": "Navarone Foor · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Stefan Kurcinac": [
    {
     "src": "foto/stefan-kurcinac.jpg",
     "thumb": "foto/stefan-kurcinac_t.jpg",
-    "caption": "Stefan Kurcinac · Foto: archief VVV-Venlo"
+    "caption": "Stefan Kurcinac · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "Ger van Rosmalen": [
    {
     "src": "foto/ger-van-rosmalen.jpg",
     "thumb": "foto/ger-van-rosmalen_t.jpg",
-    "caption": "Ger van Rosmalen · Foto: archief VVV-Venlo"
+    "caption": "Ger van Rosmalen · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "Dick Advocaat": [
    {
     "src": "foto/dick-advocaat.jpg",
     "thumb": "foto/dick-advocaat_t.jpg",
-    "caption": "Dick Advocaat · Foto: archief VVV-Venlo"
+    "caption": "Dick Advocaat · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "Piet Pala": [
    {
     "src": "foto/piet-pala.jpg",
     "thumb": "foto/piet-pala_t.jpg",
-    "caption": "Piet Pala · Foto: archief VVV-Venlo"
+    "caption": "Piet Pala · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "Gijs Nass": [
    {
     "src": "foto/gijs-nass.jpg",
     "thumb": "foto/gijs-nass_t.jpg",
-    "caption": "Gijs Nass · Foto: archief VVV-Venlo"
+    "caption": "Gijs Nass · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "Jan Klaassens": [
    {
     "src": "foto/jan-klaassens.jpg",
     "thumb": "foto/jan-klaassens_t.jpg",
-    "caption": "Jan Klaassens · Foto via Wikimedia Commons"
+    "caption": "Jan Klaassens · Foto via Wikimedia Commons",
+    "bron": "Wikimedia Commons"
    }
   ],
   "Herman Teeuwen": [
    {
     "src": "foto/herman-teeuwen.jpg",
     "thumb": "foto/herman-teeuwen_t.jpg",
-    "caption": "Herman Teeuwen · uit ‘Herman, Herman!’ (Gerrit van der Vorst, 2019) · archief VVV-Venlo"
+    "caption": "Herman Teeuwen · uit ‘Herman, Herman!’ (Gerrit van der Vorst, 2019) · archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "Faas Wilkes": [
    {
     "src": "foto/faas-wilkes.jpg",
     "thumb": "foto/faas-wilkes_t.jpg",
-    "caption": "Faas Wilkes · Foto via Wikimedia Commons"
+    "caption": "Faas Wilkes · Foto via Wikimedia Commons",
+    "bron": "Wikimedia Commons"
    }
   ],
   "Willy Kment": [
    {
     "src": "foto/willy-kment.jpg",
     "thumb": "foto/willy-kment_t.jpg",
-    "caption": "Willy Kment · Foto via Wikimedia Commons"
+    "caption": "Willy Kment · Foto via Wikimedia Commons",
+    "bron": "Wikimedia Commons"
    }
   ],
   "Luuk Verheij": [
    {
     "src": "foto/luuk-verheij.jpg",
     "thumb": "foto/luuk-verheij_t.jpg",
-    "caption": "Luuk Verheij · Foto: VVV-Venlo"
-   }
-  ],
-  "Mikan Jovanovic": [
-   {
-    "src": "foto/mikan-jovanovic.jpg",
-    "thumb": "foto/mikan-jovanovic_t.jpg",
-    "caption": "Mikan Jovanovic (staand, eerste van links)"
+    "caption": "Luuk Verheij · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Jan de Boer": [
    {
     "src": "foto/jan-de-boer.jpg",
     "thumb": "foto/jan-de-boer_t.jpg",
-    "caption": "Jan de Boer · Foto: VVV-Venlo"
+    "caption": "Jan de Boer · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Delano van Crooij": [
    {
     "src": "foto/delano-van-crooy.jpg",
     "thumb": "foto/delano-van-crooy_t.jpg",
-    "caption": "Delano van Crooij · Foto: VVV-Venlo"
+    "caption": "Delano van Crooij · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Pepijn Doesburg": [
    {
     "src": "foto/pepijn-doesburg.jpg",
     "thumb": "foto/pepijn-doesburg_t.jpg",
-    "caption": "Pepijn Doesburg · Foto: VVV-Venlo"
+    "caption": "Pepijn Doesburg · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Levi Smans": [
    {
     "src": "foto/levi-smans.jpg",
     "thumb": "foto/levi-smans_t.jpg",
-    "caption": "Levi Smans · Foto: VVV-Venlo"
+    "caption": "Levi Smans · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Konstantinos Doumtsios": [
    {
     "src": "foto/konstantinos-doumtsios.jpg",
     "thumb": "foto/konstantinos-doumtsios_t.jpg",
-    "caption": "Konstantinos Doumtsios · Foto: VVV-Venlo"
+    "caption": "Konstantinos Doumtsios · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Paul Pöpperl": [
    {
     "src": "foto/paul-popperl.jpg",
     "thumb": "foto/paul-popperl_t.jpg",
-    "caption": "Paul Pöpperl (rechts) bij zijn presentatie · Foto: VVV-Venlo"
+    "caption": "Paul Pöpperl (rechts) bij zijn presentatie · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Emmanuel Gyamfi": [
    {
     "src": "foto/emmanuel-gyamfi.jpg",
     "thumb": "foto/emmanuel-gyamfi_t.jpg",
-    "caption": "Emmanuel Gyamfi · Foto: VVV-Venlo"
+    "caption": "Emmanuel Gyamfi · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Brian Koglin": [
    {
     "src": "foto/brian-koglin.jpg",
     "thumb": "foto/brian-koglin_t.jpg",
-    "caption": "Brian Koglin · Foto: VVV-Venlo"
+    "caption": "Brian Koglin · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Kees de Boer": [
    {
     "src": "foto/kees-de-boer.jpg",
     "thumb": "foto/kees-de-boer_t.jpg",
-    "caption": "Kees de Boer · Foto: VVV-Venlo"
+    "caption": "Kees de Boer · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Frans Swinkels": [
    {
     "src": "foto/frans-swinkels.jpg",
     "thumb": "foto/frans-swinkels_t.jpg",
-    "caption": "Frans Swinkels"
+    "caption": "Frans Swinkels",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "Eddy Sobczak": [
    {
     "src": "foto/eddy-sobczak.jpg",
     "thumb": "foto/eddy-sobczak_t.jpg",
-    "caption": "Eddy Sobczak"
+    "caption": "Eddy Sobczak",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "Huub Vercoulen": [
    {
     "src": "foto/huub-vercoulen.jpg",
     "thumb": "foto/huub-vercoulen_t.jpg",
-    "caption": "Huub Vercoulen (rechts) en Johan Cruijff voor het oefenduel FC VVV – FC Barcelona (7 augustus 1976)"
+    "caption": "Huub Vercoulen (rechts) en Johan Cruijff voor het oefenduel FC VVV – FC Barcelona (7 augustus 1976)",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "Juul Respen": [
    {
     "src": "foto/juul-respen.jpg",
     "thumb": "foto/juul-respen_t.jpg",
-    "caption": "Juul Respen · Foto: VVV-Venlo"
+    "caption": "Juul Respen · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "Joe Julian": [
    {
     "src": "foto/joe-julian.jpg",
     "thumb": "foto/joe-julian_t.jpg",
-    "caption": "Joe Julian (Joseph William Julian), trainer van VVV in 1930-31. Portret uit zijn tijd als speler in Engeland."
+    "caption": "Joe Julian (Joseph William Julian), trainer van VVV in 1930-31. Portret uit zijn tijd als speler in Engeland.",
+    "bron": "oud gedrukt portret (herkomst nog aan te vullen, vermoedelijk via Wikipedia)"
+   }
+  ],
+  "Mikan Jovanovic": [
+   {
+    "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0758.jpg",
+    "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0758.jpg",
+    "caption": "Mikan Jovanovic, spits van VVV.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=3716877"
    }
   ],
   "Jo van Daalen": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0791.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0791.jpg",
-    "caption": "Jo van Daalen (1895-1979), voorzitter van VVV (1955-1959 en 1964-1966)."
+    "caption": "Jo van Daalen (1895-1979), voorzitter van VVV (1955-1959 en 1964-1966).",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=4474121"
    }
   ]
  },
@@ -525,644 +584,822 @@
    {
     "src": "foto/huub-vercoulen.jpg",
     "thumb": "foto/huub-vercoulen_t.jpg",
-    "caption": "Johan Cruijff (links) en Huub Vercoulen voor de aftrap"
+    "caption": "Johan Cruijff (links) en Huub Vercoulen voor de aftrap",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "1959-06-17": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0116.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0116.jpg",
-    "caption": "Gijs Nass houdt de KNVB-beker omhoog op de schouders van Jan Klaassens en een nog onbekende speler; links staat voorzitter Jo van Daalen. Bekerwinst 1959 (finale VVV – ADO 4-1)."
+    "caption": "Gijs Nass houdt de KNVB-beker omhoog op de schouders van Jan Klaassens en een nog onbekende speler; links staat voorzitter Jo van Daalen. Bekerwinst 1959 (finale VVV – ADO 4-1).",
+    "bron": "onbekend (nog aan te vullen)"
    }
   ],
   "1965-09-19": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0117.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0117.jpg",
-    "caption": "André Orval in actie tijdens FC Den Bosch – VVV (2-3), KNVB-beker, 19 september 1965."
+    "caption": "André Orval in actie tijdens FC Den Bosch – VVV (2-3), KNVB-beker, 19 september 1965.",
+    "bron": "onbekend (lijkt een persfoto van Anefo/Nationaal Archief – nog te bevestigen)"
    }
   ],
   "1959-01-01": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0125.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0125.jpg",
-    "caption": "Tiglieja – VVV (2-14), KNVB-beker, 1 januari 1959: still uit oude filmbeelden van de wedstrijd. De ploegen komen het veld op. VVV won dat seizoen de beker."
+    "caption": "Tiglieja – VVV (2-14), KNVB-beker, 1 januari 1959: still uit oude filmbeelden van de wedstrijd. De ploegen komen het veld op. VVV won dat seizoen de beker.",
+    "bron": "filmbeelden van de wedstrijd (herkomst nog onbekend); foto's van de projectie uit een privéverzameling (2018)"
    }
   ],
   "1961-07-22": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0136.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0136.jpg",
-    "caption": "Afscheid van aanvoerder Gijs Nass bij VVV – FC Grenchen (1-0, Intertoto, 22 juli 1961). Pico Tjen Tjauw Min deelt de bloemen uit."
+    "caption": "Afscheid van aanvoerder Gijs Nass bij VVV – FC Grenchen (1-0, Intertoto, 22 juli 1961). Pico Tjen Tjauw Min deelt de bloemen uit.",
+    "bron": "Nationaal Archief, Fotocollectie Anefo – fotograaf Eric Koch (CC0); via Wikimedia Commons (\"Afscheid van Gijs Nass (1961)\")"
    }
   ],
   "1954-09-12": [
    {
     "src": "foto/limburgia-vvv-1954.jpg",
     "thumb": "foto/limburgia-vvv-1954_t.jpg",
-    "caption": "Limburgia – VVV (3-1), KNVB-competitie, 12 september 1954, in Brunssum. Doelman Sef Tilmans vangt de bal; in het midden Harrie Steegh, rechts Gijs Nass (nummer 6). Op de achtergrond de schachttoren van de Staatsmijn Hendrik."
+    "caption": "Limburgia – VVV (3-1), KNVB-competitie, 12 september 1954, in Brunssum. Doelman Sef Tilmans vangt de bal; in het midden Harrie Steegh, rechts Gijs Nass (nummer 6). Op de achtergrond de schachttoren van de Staatsmijn Hendrik.",
+    "bron": "Venlosche Courant, 13 september 1954"
    }
   ],
   "1951-10-07": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0383.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0383.jpg",
-    "caption": "Voetbal. PSV tegen VVV 0-2. Doelpunt van PSV"
+    "caption": "Voetbal. PSV tegen VVV 0-2. Doelpunt van PSV",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.09/904-7960)",
+    "bron_url": "http://hdl.handle.net/10648/a8f04fbe-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1951-12-02": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0384.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0384.jpg",
-    "caption": "Voetbal. Hermes DVS tegen VVV 3-1. Derde doelpunt door Lex Janse"
+    "caption": "Voetbal. Hermes DVS tegen VVV 3-1. Derde doelpunt door Lex Janse",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Duinen, G.W. van / Anefo (inv. 2.24.01.09/904-8713)",
+    "bron_url": "http://hdl.handle.net/10648/a8f2a5c0-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1952-10-12": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0385.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0385.jpg",
-    "caption": "Voetbal, BVV , BVV-VVV (uitslag 1-1). De 1-0 voor BVV gescoord door Henk Quaadvliet, verborgen achter de springende Jan Klaassens van VVV V.l.n.r.: van Rhee, Sijbers, keeper Tilmans, Jan Klaassens, Gubbels en Ommen (allen VVV), en van Beurden, Henk Quaadvliet en Stempher (allen BVV), den Bosch 12 oktober 1952."
+    "caption": "Voetbal, BVV , BVV-VVV (uitslag 1-1). De 1-0 voor BVV gescoord door Henk Quaadvliet, verborgen achter de springende Jan Klaassens van VVV V.l.n.r.: van Rhee, Sijbers, keeper Tilmans, Jan Klaassens, Gubbels en Ommen (allen VVV), en van Beurden, Henk Quaadvliet en Stempher (allen BVV), den Bosch 12 oktober 1952.",
+    "bron": "Nationaal Archief, Spaarnestad, fotograaf ANP / RVD of rechtenvrij (inv. 7.000SPABB/18111)",
+    "bron_url": "http://hdl.handle.net/10648/35429da5-e537-a382-e063-6df0900a6686"
    }
   ],
   "1953-11-08": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0386.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0386.jpg",
-    "caption": "Voetbal. VVV tegen Emma 3-3. Spelmoment"
+    "caption": "Voetbal. VVV tegen Emma 3-3. Spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Duinen, G.W. van / Anefo (inv. 2.24.01.04/906-0923)",
+    "bron_url": "http://hdl.handle.net/10648/a916eaa2-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1954-04-11": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0391.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0391.jpg",
-    "caption": "Voetbal. Emma tegen VVV 4-4. Spelmoment"
+    "caption": "Voetbal. Emma tegen VVV 4-4. Spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Duinen, G.W. van / Anefo (inv. 2.24.01.09/906-3900)",
+    "bron_url": "http://hdl.handle.net/10648/a91fbc22-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1954-08-29": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0392.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0392.jpg",
-    "caption": "Bok de Korver overhandigt de Zilveren Bal aan de aanvoerder van VVV, Gijs Nass. De spelers van VVV in de bekende witte badjassen"
+    "caption": "Bok de Korver overhandigt de Zilveren Bal aan de aanvoerder van VVV, Gijs Nass. De spelers van VVV in de bekende witte badjassen",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Duinen, G.W. van / Anefo (inv. 2.24.01.04/906-6886)",
+    "bron_url": "http://hdl.handle.net/10648/a928849c-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1954-11-28": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0393.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0393.jpg",
-    "caption": "Voetbal. Ajax tegen VVV 2-3. Spelmoment"
+    "caption": "Voetbal. Ajax tegen VVV 2-3. Spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.09/906-8644)",
+    "bron_url": "http://hdl.handle.net/10648/a92d9ed2-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1955-01-30": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0395.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0395.jpg",
-    "caption": "Voetbal. VSV tegen VVV 0-2. Spelmoment"
+    "caption": "Voetbal. VSV tegen VVV 0-2. Spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.09/906-9617)",
+    "bron_url": "http://hdl.handle.net/10648/a9303e62-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1955-04-09": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0396.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0396.jpg",
-    "caption": "Voetbal. De Volewijckers-VVV 0-1. Goal van VVV via een kopbal van Schencke"
+    "caption": "Voetbal. De Volewijckers-VVV 0-1. Goal van VVV via een kopbal van Schencke",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.09/907-0645)",
+    "bron_url": "http://hdl.handle.net/10648/a9332028-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1955-10-02": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0397.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0397.jpg",
-    "caption": "Voetbal. Excelsior tegen VVV 2-1. Doelpunt VVV"
+    "caption": "Voetbal. Excelsior tegen VVV 2-1. Doelpunt VVV",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/907-3609)",
+    "bron_url": "http://hdl.handle.net/10648/a93bf6bc-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1955-10-23": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0399.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0399.jpg",
-    "caption": "Voetbal. Ajax tegen VVV 1-3. Spelmoment voor het VVV-doel"
+    "caption": "Voetbal. Ajax tegen VVV 1-3. Spelmoment voor het VVV-doel",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/907-4009)",
+    "bron_url": "http://hdl.handle.net/10648/a93d809a-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1956-03-18": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0401.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0401.jpg",
-    "caption": "Voetbal. Eindhoven tegen VVV 0-1. Spelmoment"
+    "caption": "Voetbal. Eindhoven tegen VVV 0-1. Spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/907-6466)",
+    "bron_url": "http://hdl.handle.net/10648/a944a686-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1956-05-06": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0403.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0403.jpg",
-    "caption": "Voetbal. Amsterdam tegen VVV 1-0. Spelmoment"
+    "caption": "Voetbal. Amsterdam tegen VVV 1-0. Spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/907-7455)",
+    "bron_url": "http://hdl.handle.net/10648/a947896e-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1956-06-10": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0404.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0404.jpg",
-    "caption": "Voetbal. VVV tegen Amsterdam 0-0. Spelmoment"
+    "caption": "Voetbal. VVV tegen Amsterdam 0-0. Spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/934-5921)",
+    "bron_url": "http://hdl.handle.net/10648/ad779498-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1956-09-09": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0409.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0409.jpg",
-    "caption": "Voetbal. Eindhoven tegen VVV 0-2. Faas Wilkes (VVV) in actie"
+    "caption": "Voetbal. Eindhoven tegen VVV 0-2. Faas Wilkes (VVV) in actie",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/907-9900)",
+    "bron_url": "http://hdl.handle.net/10648/a94e94a2-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1956-10-28": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0410.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0410.jpg",
-    "caption": "Voetbal. VVV tegen Willem II 3-0. Penalty door Faas Wilkes"
+    "caption": "Voetbal. VVV tegen Willem II 3-0. Penalty door Faas Wilkes",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/908-1080)",
+    "bron_url": "http://hdl.handle.net/10648/a951b92a-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1956-12-09": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0415.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0415.jpg",
-    "caption": "Voetbal. Amsterdam tegen VVV 4-1. Spelmoment, Wilkes (links)passeert doelman Van Vliet"
+    "caption": "Voetbal. Amsterdam tegen VVV 4-1. Spelmoment, Wilkes (links)passeert doelman Van Vliet",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/908-1841)",
+    "bron_url": "http://hdl.handle.net/10648/a953ea38-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1956-12-26": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0416.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0416.jpg",
-    "caption": "Voetbal. VVV tegen Enschede 0-1. Spelmoment"
+    "caption": "Voetbal. VVV tegen Enschede 0-1. Spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/908-2105)",
+    "bron_url": "http://hdl.handle.net/10648/a954af2c-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1957-05-05": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0417.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0417.jpg",
-    "caption": "Voetbal. Ajax tegen VVV 1-1"
+    "caption": "Voetbal. Ajax tegen VVV 1-1",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/908-5533)",
+    "bron_url": "http://hdl.handle.net/10648/a95e7124-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1957-08-25": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0420.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0420.jpg",
-    "caption": "Voetbal. VVV tegen Blauw-Wit 2-0. Elftal VVV"
+    "caption": "Voetbal. VVV tegen Blauw-Wit 2-0. Elftal VVV",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/908-8931)",
+    "bron_url": "http://hdl.handle.net/10648/a9684366-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1958-02-16": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0427.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0427.jpg",
-    "caption": "Blauw-Wit tegen VVV 4-1"
+    "caption": "Blauw-Wit tegen VVV 4-1",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bilsen, Joop van / Anefo (inv. 2.24.01.04/909-3442)",
+    "bron_url": "http://hdl.handle.net/10648/a9759700-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1958-03-23": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0429.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0429.jpg",
-    "caption": "Voetbal. VVV tegen Ajax 1-0. Spelmoment"
+    "caption": "Voetbal. VVV tegen Ajax 1-0. Spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/909-4244)",
+    "bron_url": "http://hdl.handle.net/10648/a9780378-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1958-04-20": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0432.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0432.jpg",
-    "caption": "Voetbal. Feijenoord-VVV 2-0. Doelpunt Feijenoord"
+    "caption": "Voetbal. Feijenoord-VVV 2-0. Doelpunt Feijenoord",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/909-4934)",
+    "bron_url": "http://hdl.handle.net/10648/a97a13de-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1958-05-11": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0433.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0433.jpg",
-    "caption": "Voetbal. BVC Amsterdam tegen VVV 6-1. Spelmoment"
+    "caption": "Voetbal. BVC Amsterdam tegen VVV 6-1. Spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/909-5544)",
+    "bron_url": "http://hdl.handle.net/10648/a97be8d0-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1958-08-31": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0435.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0435.jpg",
-    "caption": "Voetbal. DWS/A tegen VVV 0-0. Spelmoment"
+    "caption": "Voetbal. DWS/A tegen VVV 0-0. Spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Noske, J.D. / Anefo (inv. 2.24.01.04/909-8125)",
+    "bron_url": "http://hdl.handle.net/10648/a983848c-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1958-11-16": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0437.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0437.jpg",
-    "caption": "Voetbal. Feijenoord tegen VVV 2-0. Spelmoment. Schouten (Feij.), Steegh (VVV) en Cordang (VVV)"
+    "caption": "Voetbal. Feijenoord tegen VVV 2-0. Spelmoment. Schouten (Feij.), Steegh (VVV) en Cordang (VVV)",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/909-9772)",
+    "bron_url": "http://hdl.handle.net/10648/a9887c30-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1958-11-30": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0439.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0439.jpg",
-    "caption": "Voetbal. Blauw-Wit tegen VVV 5-2. Spelmoment voor VVV-doel"
+    "caption": "Voetbal. Blauw-Wit tegen VVV 5-2. Spelmoment voor VVV-doel",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/910-0091)",
+    "bron_url": "http://hdl.handle.net/10648/a9896a6e-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1959-02-01": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0442.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0442.jpg",
-    "caption": "Voetbal. Sparta tegen VVV 2-1. Spelmoment"
+    "caption": "Voetbal. Sparta tegen VVV 2-1. Spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.04/910-1322)",
+    "bron_url": "http://hdl.handle.net/10648/a98d10ce-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1959-03-15": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0443.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0443.jpg",
-    "caption": "voetbal Ajax tegen VVV 3-0 eerste doelpunt van Ajax"
+    "caption": "voetbal Ajax tegen VVV 3-0 eerste doelpunt van Ajax",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/910-2162)",
+    "bron_url": "http://hdl.handle.net/10648/a98f8d9a-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1959-09-13": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0448.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0448.jpg",
-    "caption": "Voetbal. Blauw-Wit tegen VVV 2-0. Spelmoment, Mul scoort het eerste doelpunt"
+    "caption": "Voetbal. Blauw-Wit tegen VVV 2-0. Spelmoment, Mul scoort het eerste doelpunt",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/910-6702)",
+    "bron_url": "http://hdl.handle.net/10648/a99d6d52-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1959-11-01": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0450.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0450.jpg",
-    "caption": "Voetbal. Ajax tegen VVV 5-2. Spelmoment met Henk Groot (Ajax)"
+    "caption": "Voetbal. Ajax tegen VVV 5-2. Spelmoment met Henk Groot (Ajax)",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/910-7883)",
+    "bron_url": "http://hdl.handle.net/10648/a9a11092-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1960-08-21": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0453.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0453.jpg",
-    "caption": "Voetbal. Ajax tegen VVV 2-0, Cees Groot in duel met 2 VVV-ers"
+    "caption": "Voetbal. Ajax tegen VVV 2-0, Cees Groot in duel met 2 VVV-ers",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bilsen, Joop van / Anefo (inv. 2.24.01.05/911-5199)",
+    "bron_url": "http://hdl.handle.net/10648/a9b72e68-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1961-01-08": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0455.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0455.jpg",
-    "caption": "Voetbal. Feijenoord tegen VVV 3-3. Spelmoment, Coen Moulijn in actie"
+    "caption": "Voetbal. Feijenoord tegen VVV 3-3. Spelmoment, Coen Moulijn in actie",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Behrens, Herbert F. / Anefo (inv. 2.24.01.03/911-9534)",
+    "bron_url": "http://hdl.handle.net/10648/a9c4dc20-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1961-01-15": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0456.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0456.jpg",
-    "caption": "Voetbal. VVV tegen Ajax 2-0. Spelmoment, doelman Swinkels op de rug van Henk Groot (Ajax)"
+    "caption": "Voetbal. VVV tegen Ajax 2-0. Spelmoment, doelman Swinkels op de rug van Henk Groot (Ajax)",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/911-9791)",
+    "bron_url": "http://hdl.handle.net/10648/a9c5a678-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1961-04-16": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0458.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0458.jpg",
-    "caption": "Voetbal. DWS/A tegen VVV 1-3. Spelmoment, keeper Swinkels (VVV) in duel met Amara en Schenkel"
+    "caption": "Voetbal. DWS/A tegen VVV 1-3. Spelmoment, keeper Swinkels (VVV) in duel met Amara en Schenkel",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Lindeboom, Henk / Anefo (inv. 2.24.01.03/912-3530)",
+    "bron_url": "http://hdl.handle.net/10648/a9d14e6a-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1961-08-27": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0464.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0464.jpg",
-    "caption": "Voetbal. Blauw-Wit tegen VVV 2-1. Spelmoment voor VVV-doel. Een duikende keeper Swinkels"
+    "caption": "Voetbal. Blauw-Wit tegen VVV 2-1. Spelmoment voor VVV-doel. Een duikende keeper Swinkels",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/912-8699)",
+    "bron_url": "http://hdl.handle.net/10648/a9e08678-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1961-10-15": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0470.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0470.jpg",
-    "caption": "Voetbal. DWS/A tegen VVV 1-1. Spelmoment. Luchtduel tussen Arie de Oude (DWS) en Wil Teeuwen (VVV) met rugnummer 4, Frans Schroemgens (VVV)"
+    "caption": "Voetbal. DWS/A tegen VVV 1-1. Spelmoment. Luchtduel tussen Arie de Oude (DWS) en Wil Teeuwen (VVV) met rugnummer 4, Frans Schroemgens (VVV)",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.04/913-0533)",
+    "bron_url": "http://hdl.handle.net/10648/a9e7910c-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1961-11-26": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0474.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0474.jpg",
-    "caption": "Voetbal. Ajax tegen VVV 3-1. Spelmoment, Vln.r Schattorjé (VVV), Henk Groot, keeper Schroemgens (VVV) Piet Keizer en Teeuiwen (VVV)"
+    "caption": "Voetbal. Ajax tegen VVV 3-1. Spelmoment, Vln.r Schattorjé (VVV), Henk Groot, keeper Schroemgens (VVV) Piet Keizer en Teeuiwen (VVV)",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bilsen, Joop van / Anefo (inv. 2.24.01.04/913-2255)",
+    "bron_url": "http://hdl.handle.net/10648/a9edd99a-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1961-12-10": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0478.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0478.jpg",
-    "caption": "Voetbal. Feijenoord tegen VVV 3-0. Spelmoment, Coen Moulijn in actie, liggend VVV-doelman Swinkels"
+    "caption": "Voetbal. Feijenoord tegen VVV 3-0. Spelmoment, Coen Moulijn in actie, liggend VVV-doelman Swinkels",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.04/913-2730)",
+    "bron_url": "http://hdl.handle.net/10648/a9ef9834-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1962-05-06": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0487.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0487.jpg",
-    "caption": "VVV tegen Feyenoord 1-0. Moulijn tracht door de verdediging van VVV door te breken"
+    "caption": "VVV tegen Feyenoord 1-0. Moulijn tracht door de verdediging van VVV door te breken",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Koch, Eric / Anefo (inv. 2.24.01.05/913-8747)",
+    "bron_url": "http://hdl.handle.net/10648/aa067630-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1964-08-23": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0492.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0492.jpg",
-    "caption": "Blauw-Wit tegen VVV 4-2, spelmomenten"
+    "caption": "Blauw-Wit tegen VVV 4-2, spelmomenten",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Gelderen, Hugo van / Anefo (inv. 2.24.01.05/916-7984)",
+    "bron_url": "http://hdl.handle.net/10648/aa76462c-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1966-03-27": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0500.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0500.jpg",
-    "caption": "Voetbal. Blauw-Wit tegen VVV 2-2. Spelmoment"
+    "caption": "Voetbal. Blauw-Wit tegen VVV 2-2. Spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Steinmeier, Hans / Anefo (inv. 2.24.01.05/918-9658)",
+    "bron_url": "http://hdl.handle.net/10648/aae223d8-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1967-05-04": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0506.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0506.jpg",
-    "caption": "Haarlem tegen VVV 0-0, elftal VVV"
+    "caption": "Haarlem tegen VVV 0-0, elftal VVV",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Merk, Ben / Anefo (inv. 2.24.01.05/920-3016)",
+    "bron_url": "http://hdl.handle.net/10648/ab182398-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1967-06-04": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0510.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0510.jpg",
-    "caption": "Hilversum tegen VVV 0-2, VVV naar eerste divisie, juichend gaan spelers van veld, links Klaassens"
+    "caption": "Hilversum tegen VVV 0-2, VVV naar eerste divisie, juichend gaan spelers van veld, links Klaassens",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Merk, Ben / Anefo (inv. 2.24.01.05/920-3799)",
+    "bron_url": "http://hdl.handle.net/10648/ab1b002c-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1972-12-10": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0511.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0511.jpg",
-    "caption": "Elinkwijk tegen VVV 2-0, KNVB-beker, spelmoment"
+    "caption": "Elinkwijk tegen VVV 2-0, KNVB-beker, spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/926-0896)",
+    "bron_url": "http://hdl.handle.net/10648/ac02dcd0-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1976-04-24": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0519.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0519.jpg",
-    "caption": "Haarlem tegen FC VVV 1-0, spelmomenten"
+    "caption": "Haarlem tegen FC VVV 1-0, spelmomenten",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Verhoeff, Bert / Anefo (inv. 2.24.01.05/928-5382)",
+    "bron_url": "http://hdl.handle.net/10648/ac82187e-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1976-06-05": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0522.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0522.jpg",
-    "caption": "Vitesse tegen VVV 0-0, spelmomenten"
+    "caption": "Vitesse tegen VVV 0-0, spelmomenten",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/928-6282)",
+    "bron_url": "http://hdl.handle.net/10648/ac8596ac-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1976-10-03": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0524.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0524.jpg",
-    "caption": "Ajax tegen VVV; Hulshof schiet"
+    "caption": "Ajax tegen VVV; Hulshof schiet",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bogaerts, Rob / Anefo (inv. 2.24.01.05/928-8128)",
+    "bron_url": "http://hdl.handle.net/10648/ac8ce6be-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1976-12-19": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0526.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0526.jpg",
-    "caption": "Feijenoord tegen FC VVV 1-1; spelmomenten"
+    "caption": "Feijenoord tegen FC VVV 1-1; spelmomenten",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/928-9457)",
+    "bron_url": "http://hdl.handle.net/10648/ac925180-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1977-03-13": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0529.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0529.jpg",
-    "caption": "Spelmoment"
+    "caption": "Spelmoment",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Verhoeff, Bert / Anefo (inv. 2.24.01.05/929-0687)",
+    "bron_url": "http://hdl.handle.net/10648/ac97617a-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1977-10-29": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0532.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0532.jpg",
-    "caption": "Ajax tegen VVV 5-0, Lerby scoort 1-0"
+    "caption": "Ajax tegen VVV 5-0, Lerby scoort 1-0",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Peters, Hans / Anefo (inv. 2.24.01.05/929-4143)",
+    "bron_url": "http://hdl.handle.net/10648/aca56a72-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1978-09-23": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0533.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0533.jpg",
-    "caption": "Ajax tegen VVV 4-0, Clarke in duel met VVV-doelman Soboza"
+    "caption": "Ajax tegen VVV 4-0, Clarke in duel met VVV-doelman Soboza",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Bogaerts, Rob / Anefo (inv. 2.24.01.05/929-9153)",
+    "bron_url": "http://hdl.handle.net/10648/acbc64ca-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1979-04-29": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0535.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0535.jpg",
-    "caption": "Volendam tegen VVV 4-0; Jan Plat scoort 2-0"
+    "caption": "Volendam tegen VVV 4-0; Jan Plat scoort 2-0",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pereira, Fernando / Anefo (inv. 2.24.01.05/930-2397)",
+    "bron_url": "http://hdl.handle.net/10648/acc907f2-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1954-08-14": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0537.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0537.jpg",
-    "caption": "Voetbal. Eerste profwedstrijd. Alkmaar tegen Venlo (3-0). 1e helft. Aanval Venlo. Doelman Gerard Snabelie (Alkmaar). Rechts Kabel (Alkmaar)"
+    "caption": "Voetbal. Eerste profwedstrijd. Alkmaar tegen Venlo (3-0). 1e helft. Aanval Venlo. Doelman Gerard Snabelie (Alkmaar). Rechts Kabel (Alkmaar)",
+    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Rossem, Wim van / Anefo (inv. 2.24.01.09/906-6638)",
+    "bron_url": "http://hdl.handle.net/10648/a927c5d4-d0b4-102d-bcf8-003048976d84"
    }
   ],
   "1957-04-30": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0554.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0554.jpg",
-    "caption": "Wedstrijd tussen het Noord-Limburgs elftal en VVV op het terrein van Sportclub Irene aan de Watertoren (Tegelen), ter gelegenheid van het 50-jarig bestaan van Sportclub Irene."
+    "caption": "Wedstrijd tussen het Noord-Limburgs elftal en VVV op het terrein van Sportclub Irene aan de Watertoren (Tegelen), ter gelegenheid van het 50-jarig bestaan van Sportclub Irene.",
+    "bron": "Gemeentearchief Venlo, Tegelen gemeente Fotocollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=650951"
    }
   ],
   "1946-02-03": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0555.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0555.jpg",
-    "caption": "VVV – Brabantia (1-3) in De Kraal, wegens regen gestaakt. Het elftal van VVV."
+    "caption": "VVV – Brabantia (1-3) in De Kraal, wegens regen gestaakt. Het elftal van VVV.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=888873"
    }
   ],
   "1947-09-28": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0564.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0564.jpg",
-    "caption": "Het team van VVV bij VVV – NOAD. Rechts op de achtergrond het klooster Bethanië."
+    "caption": "Het team van VVV bij VVV – NOAD. Rechts op de achtergrond het klooster Bethanië.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=1004046"
    }
   ],
   "1949-10-02": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0567.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0567.jpg",
-    "caption": "Elftal van VVV bij VVV – Limburgia in De Kraal. Staande v.l.n.r.: Nol Verbruggen, Bèr Schreurs, Jan Sampers, Gijs Nass, Jan Klaassens, Leon Deckers, Bart Carlier, Tij Kimmel (verzorger); zittend: Willy Heger, Sjraar Brinkman, Jan Holthuysen, Boy Joosten."
+    "caption": "Elftal van VVV bij VVV – Limburgia in De Kraal. Staande v.l.n.r.: Nol Verbruggen, Bèr Schreurs, Jan Sampers, Gijs Nass, Jan Klaassens, Leon Deckers, Bart Carlier, Tij Kimmel (verzorger); zittend: Willy Heger, Sjraar Brinkman, Jan Holthuysen, Boy Joosten.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=1077520"
    }
   ],
   "1948-03-07": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0575.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0575.jpg",
-    "caption": "VVV – PSV in De Kraal, met in het doel Herman Teeuwen."
+    "caption": "VVV – PSV in De Kraal, met in het doel Herman Teeuwen.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=1156414"
    }
   ],
   "1951-01-28": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0579.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0579.jpg",
-    "caption": "VVV – Limburgia in De Kraal."
+    "caption": "VVV – Limburgia in De Kraal.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=1296356"
    }
   ],
   "1951-03-18": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0580.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0580.jpg",
-    "caption": "VVV – Sportclub Emma uit Treebeek in De Kraal (3-3). De kopbal van Gijs Nass bracht geen doelpunt op. Rechts van hem 'Goliath' Jan Klaassens met zijn kleine Treebeekse tegenspeler 'David' Pineman."
+    "caption": "VVV – Sportclub Emma uit Treebeek in De Kraal (3-3). De kopbal van Gijs Nass bracht geen doelpunt op. Rechts van hem 'Goliath' Jan Klaassens met zijn kleine Treebeekse tegenspeler 'David' Pineman.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=1325182"
    }
   ],
   "1951-10-14": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0584.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0584.jpg",
-    "caption": "VVV – Sparta in De Kraal. Op de achtergrond het klooster Bethanië aan de Beckersweg."
+    "caption": "VVV – Sparta in De Kraal. Op de achtergrond het klooster Bethanië aan de Beckersweg.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=1423478"
    }
   ],
   "1951-10-21": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0585.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0585.jpg",
-    "caption": "Tijdens de wedstrijd VVV – NOAD (volgens het archief in De Kraal)."
+    "caption": "Tijdens de wedstrijd VVV – NOAD (volgens het archief in De Kraal).",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=1423563"
    }
   ],
   "1951-10-28": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0590.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0590.jpg",
-    "caption": "VVV – Emma in De Kraal."
+    "caption": "VVV – Emma in De Kraal.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=1436439"
    }
   ],
   "1951-12-09": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0594.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0594.jpg",
-    "caption": "VVV – Maurits in De Kraal."
+    "caption": "VVV – Maurits in De Kraal.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=1733788"
    }
   ],
   "1951-12-23": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0596.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0596.jpg",
-    "caption": "VVV – Brabantia in De Kraal."
+    "caption": "VVV – Brabantia in De Kraal.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=1737587"
    }
   ],
   "1952-02-10": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0597.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0597.jpg",
-    "caption": "VVV – PSV Eindhoven."
+    "caption": "VVV – PSV Eindhoven.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=1737923"
    }
   ],
   "1952-10-05": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0635.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0635.jpg",
-    "caption": "VVV – Juliana in De Kraal."
+    "caption": "VVV – Juliana in De Kraal.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=2598204"
    }
   ],
   "1956-01-22": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0640.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0640.jpg",
-    "caption": "VVV – Limburgia in De Kraal."
+    "caption": "VVV – Limburgia in De Kraal.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=2863308"
    }
   ],
   "1957-06-02": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0642.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0642.jpg",
-    "caption": "VVV – Sparta in De Kraal."
+    "caption": "VVV – Sparta in De Kraal.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=2874571"
    }
   ],
   "1956-09-23": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0657.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0657.jpg",
-    "caption": "Spelmoment uit VVV – MVV."
+    "caption": "Spelmoment uit VVV – MVV.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=2971590"
    }
   ],
   "1956-10-07": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0658.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0658.jpg",
-    "caption": "Spelmoment uit VVV – Elinkwijk in De Kraal."
+    "caption": "Spelmoment uit VVV – Elinkwijk in De Kraal.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=2972130"
    }
   ],
   "1957-02-10": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0664.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0664.jpg",
-    "caption": "Piet Gubbels van VVV voor de wedstrijd VVV – Rapid JC in De Kraal."
+    "caption": "Piet Gubbels van VVV voor de wedstrijd VVV – Rapid JC in De Kraal.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=2974159"
    }
   ],
   "1957-01-27": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0666.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0666.jpg",
-    "caption": "Het elftal van VVV vlak voor VVV – Eindhoven in De Kraal."
+    "caption": "Het elftal van VVV vlak voor VVV – Eindhoven in De Kraal.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=2974267"
    }
   ],
   "1957-02-24": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0667.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0667.jpg",
-    "caption": "VVV – Feyenoord in De Kraal."
+    "caption": "VVV – Feyenoord in De Kraal.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=2974471"
    }
   ],
   "1959-08-23": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0673.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0673.jpg",
-    "caption": "VVV – Sportclub Enschede in De Kraal. Op de achtergrond het klooster Bethanië."
+    "caption": "VVV – Sportclub Enschede in De Kraal. Op de achtergrond het klooster Bethanië.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=3024322"
    }
   ],
   "1959-09-06": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0675.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0675.jpg",
-    "caption": "10.000 toeschouwers hielden de adem in toen Hans Sleven en Kees Kerkum tijdens VVV – Feyenoord in een kopduel gewond raakten. Eddy Pieters Graafland ontfermde zich over de VVV'er, Kreyermaat over zijn aanvoerder. Beide ploegen haalden ongeschonden het einde."
+    "caption": "10.000 toeschouwers hielden de adem in toen Hans Sleven en Kees Kerkum tijdens VVV – Feyenoord in een kopduel gewond raakten. Eddy Pieters Graafland ontfermde zich over de VVV'er, Kreyermaat over zijn aanvoerder. Beide ploegen haalden ongeschonden het einde.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=3024519"
    }
   ],
   "1959-11-08": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0678.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0678.jpg",
-    "caption": "Voor VVV – NAC wordt Gijs Nass in De Kraal gehuldigd voor 600 wedstrijden voor VVV. NAC-aanvoerder Kees Kuys overhandigt hem een surprise."
+    "caption": "Voor VVV – NAC wordt Gijs Nass in De Kraal gehuldigd voor 600 wedstrijden voor VVV. NAC-aanvoerder Kees Kuys overhandigt hem een surprise.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=3057376"
    }
   ],
   "1960-05-15": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0689.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0689.jpg",
-    "caption": "Een fout van DOS-spil Hans Kraay leverde FC VVV in de laatste thuiswedstrijd een 3-2 zege op; Cor de Meulemeester en Hans Sleven scoorden voor 3500 toeschouwers. Actie van Harrie Heijnen en Cor de Meulemeester. VVV eindigde in 1959-60 als zesde in de Eredivisie."
+    "caption": "Een fout van DOS-spil Hans Kraay leverde FC VVV in de laatste thuiswedstrijd een 3-2 zege op; Cor de Meulemeester en Hans Sleven scoorden voor 3500 toeschouwers. Actie van Harrie Heijnen en Cor de Meulemeester. VVV eindigde in 1959-60 als zesde in de Eredivisie.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=3151130"
    }
   ],
   "1960-06-06": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0690.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0690.jpg",
-    "caption": "2000 toeschouwers zagen FC VVV met 2-3 verliezen van het Braziliaanse Cruzeiro. Actie van Jan van den Heuvel en Hans Sleven."
+    "caption": "2000 toeschouwers zagen FC VVV met 2-3 verliezen van het Braziliaanse Cruzeiro. Actie van Jan van den Heuvel en Hans Sleven.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=3172891"
    }
   ],
   "1967-07-29": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0714.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0714.jpg",
-    "caption": "Jan Klaassens neemt afscheid van VVV: in de 50e minuut van de vriendschappelijke wedstrijd tegen PSV stapt hij uit het veld, onder ovationeel applaus van 5000 toeschouwers."
+    "caption": "Jan Klaassens neemt afscheid van VVV: in de 50e minuut van de vriendschappelijke wedstrijd tegen PSV stapt hij uit het veld, onder ovationeel applaus van 5000 toeschouwers.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=3326112"
    }
   ],
   "1969-08-17": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0722.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0722.jpg",
-    "caption": "VVV opende de competitie met 1-0 tegen ZFC. Voor 4000 toeschouwers grendelden Huub Vercoulen en Huub Schuurs het doel af, zodat doelman Teeuwen niet in actie hoefde te komen."
+    "caption": "VVV opende de competitie met 1-0 tegen ZFC. Voor 4000 toeschouwers grendelden Huub Vercoulen en Huub Schuurs het doel af, zodat doelman Teeuwen niet in actie hoefde te komen.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=3358810"
    }
   ],
   "1972-03-19": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0728.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0728.jpg",
-    "caption": "Het nieuwe stadion De Koel, aangelegd in 1971 door de Stichting Bouw Voetbalstadion Kleine Heide. Eerste wedstrijd zondag 19 maart 1972, FC VVV – SC Cambuur 1-1; officiële opening op 14 december 1974."
+    "caption": "Het nieuwe stadion De Koel, aangelegd in 1971 door de Stichting Bouw Voetbalstadion Kleine Heide. Eerste wedstrijd zondag 19 maart 1972, FC VVV – SC Cambuur 1-1; officiële opening op 14 december 1974.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=3414686"
    }
   ],
   "1974-08-04": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0750.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0750.jpg",
-    "caption": "Oefenwedstrijd FC VVV – Leicester City (1-3) in De Koel."
+    "caption": "Oefenwedstrijd FC VVV – Leicester City (1-3) in De Koel.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=3664246"
    }
   ],
   "1977-05-08": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0779.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0779.jpg",
-    "caption": "Vreugde in De Koel nadat FC VVV Feyenoord op 2-0 achterstand had gezet. 20.000 toeschouwers zagen Kurcinac en Pala scoren."
+    "caption": "Vreugde in De Koel nadat FC VVV Feyenoord op 2-0 achterstand had gezet. 20.000 toeschouwers zagen Kurcinac en Pala scoren.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=4108406"
    }
   ],
   "1982-12-05": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0801.jpg",
     "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0801.jpg",
-    "caption": "FC VVV – Heerenveen in De Koel. Links: John Taihutu."
+    "caption": "FC VVV – Heerenveen in De Koel. Links: John Taihutu.",
+    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+    "bron_url": "https://collecties.venlo.nl/detail.php?id=9128519"
    }
   ]
  },
@@ -1171,161 +1408,184 @@
    {
     "src": "foto/selectie-2026-2027.jpg",
     "thumb": "foto/selectie-2026-2027_t.jpg",
-    "caption": "Selectie VVV-Venlo 2026-2027 in het Seacon Stadion - De Koel · Foto: VVV-Venlo"
+    "caption": "Selectie VVV-Venlo 2026-2027 in het Seacon Stadion - De Koel · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "1984-1985": [
    {
     "src": "foto/selectie-1984-1985.jpg",
     "thumb": "foto/selectie-1984-1985_t.jpg",
-    "caption": "Selectie FC VVV 1984-1985 · Elftalfoto: Voetbal International"
+    "caption": "Selectie FC VVV 1984-1985 · Elftalfoto: Voetbal International",
+    "bron": "Voetbal International"
    }
   ],
   "1985-1986": [
    {
     "src": "foto/selectie-1985-1986.jpg",
     "thumb": "foto/selectie-1985-1986_t.jpg",
-    "caption": "Selectie VVV 1985-1986 · Elftalfoto: Voetbal International"
+    "caption": "Selectie VVV 1985-1986 · Elftalfoto: Voetbal International",
+    "bron": "Voetbal International"
    }
   ],
   "1986-1987": [
    {
     "src": "foto/selectie-1986-1987.jpg",
     "thumb": "foto/selectie-1986-1987_t.jpg",
-    "caption": "Selectie VVV 1986-1987 · Foto: archief VVV-Venlo"
+    "caption": "Selectie VVV 1986-1987 · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "1987-1988": [
    {
     "src": "foto/selectie-1987-1988.jpg",
     "thumb": "foto/selectie-1987-1988_t.jpg",
-    "caption": "Selectie VVV 1987-1988 · Foto: archief VVV-Venlo"
+    "caption": "Selectie VVV 1987-1988 · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "1988-1989": [
    {
     "src": "foto/selectie-1988-1989.jpg",
     "thumb": "foto/selectie-1988-1989_t.jpg",
-    "caption": "Selectie VVV 1988-1989 · Foto: archief VVV-Venlo"
+    "caption": "Selectie VVV 1988-1989 · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "1989-1990": [
    {
     "src": "foto/selectie-1989-1990.jpg",
     "thumb": "foto/selectie-1989-1990_t.jpg",
-    "caption": "Selectie VVV 1989-1990 · Foto: archief VVV-Venlo"
+    "caption": "Selectie VVV 1989-1990 · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "1994-1995": [
    {
     "src": "foto/selectie-1994-1995.jpg",
     "thumb": "foto/selectie-1994-1995_t.jpg",
-    "caption": "Selectie VVV 1994-1995 · Foto: archief VVV-Venlo"
+    "caption": "Selectie VVV 1994-1995 · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "1955-1956": [
    {
     "src": "foto/selectie-1955-1956.jpg",
     "thumb": "foto/selectie-1955-1956_t.jpg",
-    "caption": "Elftal VVV 1955-1956 · Foto: Anefo / Nationaal Archief (bestanddeel 157-0521)"
+    "caption": "Elftal VVV 1955-1956 · Foto: Anefo / Nationaal Archief (bestanddeel 157-0521)",
+    "bron": "Anefo / Nationaal Archief (bestanddeel 157-0521)"
    }
   ],
   "1958-1959": [
    {
     "src": "foto/selectie-1958-1959.jpg",
     "thumb": "foto/selectie-1958-1959_t.jpg",
-    "caption": "Elftal VVV 1958-1959 met de gewonnen KNVB beker (finale tegen ADO, 4-1)"
+    "caption": "Elftal VVV 1958-1959 met de gewonnen KNVB beker (finale tegen ADO, 4-1)",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "1970-1971": [
    {
     "src": "foto/selectie-1970-1971.jpg",
     "thumb": "foto/selectie-1970-1971_t.jpg",
-    "caption": "FC VVV 1970-1971. Staand v.l.n.r.: J. van Dijk (verzorger), J. Verbong, H. Schuurs, H. Vercoulen, J. Hermans, W. Smets, M. Teeuwen en J. Hendriks. Gehurkt v.l.n.r.: W. Janssen, H. Heynen, H. Stoter, J. Simons, P. Schroemges, A. Burhenne en S. Jacobs"
+    "caption": "FC VVV 1970-1971. Staand v.l.n.r.: J. van Dijk (verzorger), J. Verbong, H. Schuurs, H. Vercoulen, J. Hermans, W. Smets, M. Teeuwen en J. Hendriks. Gehurkt v.l.n.r.: W. Janssen, H. Heynen, H. Stoter, J. Simons, P. Schroemges, A. Burhenne en S. Jacobs",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "1971-1972": [
    {
     "src": "foto/selectie-1971-1972.jpg",
     "thumb": "foto/selectie-1971-1972_t.jpg",
-    "caption": "FC VVV 1971-1972. Staand v.l.n.r.: oefenmeester Gesell, verzorger Van Dijk, Schuurs, Blatter, Orval, Hermans, Vercoulen, Burhenne, reserve-doelman Teeuwen en manager Dén Dreumel. Zittend v.l.n.r.: Simons, De Klerk, Verbong, Schroemges, Heijnen, Jacobs en Janssen · Elftalfoto: Voetbal International (Goal)"
+    "caption": "FC VVV 1971-1972. Staand v.l.n.r.: oefenmeester Gesell, verzorger Van Dijk, Schuurs, Blatter, Orval, Hermans, Vercoulen, Burhenne, reserve-doelman Teeuwen en manager Dén Dreumel. Zittend v.l.n.r.: Simons, De Klerk, Verbong, Schroemges, Heijnen, Jacobs en Janssen · Elftalfoto: Voetbal International (Goal)",
+    "bron": "Voetbal International (Goal)"
    }
   ],
   "1972-1973": [
    {
     "src": "foto/selectie-1972-1973.jpg",
     "thumb": "foto/selectie-1972-1973_t.jpg",
-    "caption": "Selectie FC VVV 1972-1973 op de trappen van De Koel · Foto: archief VVV-Venlo"
+    "caption": "Selectie FC VVV 1972-1973 op de trappen van De Koel · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "1974-1975": [
    {
     "src": "foto/selectie-1974-1975.jpg",
     "thumb": "foto/selectie-1974-1975_t.jpg",
-    "caption": "Selectie VVV 1974-1975 · Foto: archief VVV-Venlo"
+    "caption": "Selectie VVV 1974-1975 · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "1975-1976": [
    {
     "src": "foto/selectie-1975-1976.jpg",
     "thumb": "foto/selectie-1975-1976_t.jpg",
-    "caption": "Selectie VVV 1975-1976 · Foto: archief VVV-Venlo"
+    "caption": "Selectie VVV 1975-1976 · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "1983-1984": [
    {
     "src": "foto/selectie-1983-1984.jpg",
     "thumb": "foto/selectie-1983-1984_t.jpg",
-    "caption": "Selectie FC VVV 1983-1984 · Elftalfoto: Voetbal International"
+    "caption": "Selectie FC VVV 1983-1984 · Elftalfoto: Voetbal International",
+    "bron": "Voetbal International"
    }
   ],
   "1982-1983": [
    {
     "src": "foto/selectie-1982-1983.jpg",
     "thumb": "foto/selectie-1982-1983_t.jpg",
-    "caption": "Selectie FC VVV 1982-1983 · Foto: archief VVV-Venlo"
+    "caption": "Selectie FC VVV 1982-1983 · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "1981-1982": [
    {
     "src": "foto/selectie-1981-1982.jpg",
     "thumb": "foto/selectie-1981-1982_t.jpg",
-    "caption": "FC VVV 1981-1982. Achter v.l.n.r.: Sef Vergoossen (trainer), Mario Verlijsdonk, Gé de Renett, Tom Tullemans, Jos Strijkers, Henk Janssen, Mat Bours, Ton van Veggel (masseur). Midden v.l.n.r.: Theo Janssen (manager), Isaac Nunumete, Heinz Mostert, Hans Billekens, Jo Levels, Bert Riether, Frans Nijssen, Wiel Teeuwen (elftalleider). Voor v.l.n.r.: Jos Luhukay, Peter Ressel, Jos Rutten, Glenn Goulding, Ger van Rosmalen, Hans Mewiss, Wil Bothmer, Hans Coort · Foto: Piet van der Klooster / Voetbal International"
+    "caption": "FC VVV 1981-1982. Achter v.l.n.r.: Sef Vergoossen (trainer), Mario Verlijsdonk, Gé de Renett, Tom Tullemans, Jos Strijkers, Henk Janssen, Mat Bours, Ton van Veggel (masseur). Midden v.l.n.r.: Theo Janssen (manager), Isaac Nunumete, Heinz Mostert, Hans Billekens, Jo Levels, Bert Riether, Frans Nijssen, Wiel Teeuwen (elftalleider). Voor v.l.n.r.: Jos Luhukay, Peter Ressel, Jos Rutten, Glenn Goulding, Ger van Rosmalen, Hans Mewiss, Wil Bothmer, Hans Coort · Foto: Piet van der Klooster / Voetbal International",
+    "bron": "Piet van der Klooster / Voetbal International"
    }
   ],
   "1980-1981": [
    {
     "src": "foto/selectie-1980-1981.jpg",
     "thumb": "foto/selectie-1980-1981_t.jpg",
-    "caption": "FC VVV 1980-1981. Staand v.l.n.r.: Ton van Veggel (masseur), Hans Coort, Ger van Rosmalen, Harrie Schreurs, Heinz Mostert, Tom Tullemans, Jos Strijkers, Hans Billekens, Henk Janssen, Frans Nijssen, Mario Verlijsdonk. Zittend v.l.n.r.: Stanley Bish, Mat Bours, Wil Bothmer, Huub van Aken (manager), Jan Morsing (hoofdtrainer), Stefan Kurcinak, Isaak Nunumete en Klaus Zedler · Foto: Piet van der Klooster / Voetbal International"
+    "caption": "FC VVV 1980-1981. Staand v.l.n.r.: Ton van Veggel (masseur), Hans Coort, Ger van Rosmalen, Harrie Schreurs, Heinz Mostert, Tom Tullemans, Jos Strijkers, Hans Billekens, Henk Janssen, Frans Nijssen, Mario Verlijsdonk. Zittend v.l.n.r.: Stanley Bish, Mat Bours, Wil Bothmer, Huub van Aken (manager), Jan Morsing (hoofdtrainer), Stefan Kurcinak, Isaak Nunumete en Klaus Zedler · Foto: Piet van der Klooster / Voetbal International",
+    "bron": "Piet van der Klooster / Voetbal International"
    }
   ],
   "1978-1979": [
    {
     "src": "foto/selectie-1978-1979.jpg",
     "thumb": "foto/selectie-1978-1979_t.jpg",
-    "caption": "Selectie FC VVV 1978-1979 · Foto: ANP (archief VVV-Venlo)"
+    "caption": "Selectie FC VVV 1978-1979 · Foto: ANP (archief VVV-Venlo)",
+    "bron": "ANP (archief VVV-Venlo)"
    }
   ],
   "1979-1980": [
    {
     "src": "foto/selectie-1979-1980.jpg",
     "thumb": "foto/selectie-1979-1980_t.jpg",
-    "caption": "Selectie FC VVV 1979-1980 · Foto: archief VVV-Venlo"
+    "caption": "Selectie FC VVV 1979-1980 · Foto: archief VVV-Venlo",
+    "bron": "archief VVV-Venlo"
    }
   ],
   "2016-2017": [
    {
     "src": "foto/selectie-2016-2017.jpg",
     "thumb": "foto/selectie-2016-2017_t.jpg",
-    "caption": "Selectie VVV-Venlo 2016-2017 in De Koel · Foto: VVV-Venlo"
+    "caption": "Selectie VVV-Venlo 2016-2017 in De Koel · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ],
   "2019-2020": [
    {
     "src": "foto/selectie-2019-2020.jpg",
     "thumb": "foto/selectie-2019-2020_t.jpg",
-    "caption": "Selectie VVV-Venlo 2019-2020 in De Koel · Foto: VVV-Venlo"
+    "caption": "Selectie VVV-Venlo 2019-2020 in De Koel · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ]
  }

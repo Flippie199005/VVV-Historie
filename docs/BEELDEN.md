@@ -61,6 +61,7 @@ publiceert de site niet.
 | `bron` | ja | herkomst, wordt altijd getoond |
 | `fotograaf`, `toestemming`, `origineel` | nee | rechten en waar het origineel buiten Git staat |
 | `na_id`, `na_url` | nee | foto uit de fotocollectie van het Nationaal Archief: bestands-ID (voorkomt dubbelen) en handle-link naar de bron. Opgehaald met `pipeline/na_fotos.py` (workflow "Foto's Nationaal Archief ophalen"); alleen vrije rechten (CC0, publiek domein, rechtenvrij) |
+| `bron_url` | (uitvoer) | alleen in `beelden.json` en `media.json`: link naar het origineel bij de bron, afgeleid uit `gav_url`, `na_url` of (video/audio) `url`. Bedoeld voor een knop "Bekijk origineel bij de bron"; bij het Gemeentearchief Venlo staat daar een grotere versie dan op onze site |
 | `gav_id`, `gav_url` | nee | foto uit de beeldbank van het Gemeentearchief Venlo: record-ID en link naar de bron. Selectie in `pipeline/beelden/gemeentearchief.tsv` → `scripts/gemeentearchief_lijst.py` → `gemeentearchief.json`; opgehaald met `pipeline/gav_fotos.py` (workflow "Foto's Gemeentearchief Venlo ophalen"). Gebruik toegestaan voor deze niet-commerciële site met bronvermelding (besluit Dave 06-12-2026) |
 | `koppelingen` | ja | lijst, zie hieronder |
 

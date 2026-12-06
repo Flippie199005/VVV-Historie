@@ -118,6 +118,8 @@ def main():
         x = {k: v for k, v in b.items() if k not in NIET_PUBLICEREN}
         for k in ('bestand', 'thumb'):
             if x.get(k): x[k] = url(b, k)
+        bu = b.get('gav_url') or b.get('na_url') or (b.get('url') if b.get('soort') in ('video', 'audio') else None)
+        if bu: x['bron_url'] = bu   # één veld voor 'bekijk het origineel bij de bron'
         pub.append(x)
     B = {b['id']: b for b in pub}
     out = {'fmt': 1, 'beelden': pub,
@@ -134,6 +136,8 @@ def main():
         if th: it['thumb'] = th
         cap = k.get('bijschrift', b.get('bijschrift'))
         if cap: it['caption'] = cap
+        if b.get('bron'): it['bron'] = b['bron']
+        if b.get('bron_url'): it['bron_url'] = b['bron_url']
         return it
     wd = dict(zip(wids, (m['d'] for m in data['matches'])))
     media = {'_uitleg': cat.get('_media_uitleg', ''),
