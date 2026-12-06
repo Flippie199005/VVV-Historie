@@ -111,6 +111,10 @@ def main():
         e = os.path.splitext(p)[1].lower()
         return 'fotos' if e in FOTO_EXT else ('videos' if e in VIDEO_EXT else 'overig')
     if alleen != 'alles': lijst = [(p, it) for p, it in lijst if soort(p) == alleen]
+    # ONEDRIVE_PAD: alleen deze mappen/bestanden (begin van het pad, meerdere gescheiden door ';');
+    # wat zo gekozen is gaat altijd naar inbox/, ook video's (Dave heeft ze dan uitgezocht)
+    paden = [x.strip().strip('/') for x in (os.environ.get('ONEDRIVE_PAD') or '').split(';') if x.strip()]
+    if paden: lijst = [(p, it) for p, it in lijst if any(p == x or p.startswith(x + '/') for x in paden)]
     print(f'{len(lijst)} bestanden, samen {sum(it.get("size", 0) for _, it in lijst) / 1e6:.0f} MB')
     if droog:
         import collections
@@ -140,7 +144,7 @@ def main():
         else:
             drive = it.get('parentReference', {}).get('driveId')
             urls.append(f"{base}/drives/{drive}/items/{it['id']}/content")
-        doel = f'inbox/{p}' if soort(p) == 'fotos' else f'archief/{p}'
+        doel = f'inbox/{p}' if (paden or soort(p) == 'fotos') else f'archief/{p}'
         try:
             s3.head_object(Bucket=bucket, Key=doel); print(f'  al aanwezig {doel}'); ok += 1; continue
         except Exception:  # noqa: BLE001

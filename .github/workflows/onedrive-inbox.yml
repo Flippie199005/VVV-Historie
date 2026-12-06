@@ -13,6 +13,10 @@ on:
         description: "fotos (naar inbox) | videos (naar archief) | overig (naar archief) | alles"
         required: false
         default: "fotos"
+      pad:
+        description: "Alleen deze map(pen), bijv. '1975-76 Promotie;1925' (gaat naar de inbox, ook video)"
+        required: false
+        default: ""
       droog:
         description: "Alleen tonen wat erin zit, niets kopiëren (1 = ja)"
         required: false
@@ -39,6 +43,7 @@ jobs:
       ONEDRIVE_LINK: ${{ github.event.inputs.link }}
       ONEDRIVE_DROOG: ${{ github.event.inputs.droog }}
       ONEDRIVE_ALLEEN: ${{ github.event.inputs.alleen }}
+      ONEDRIVE_PAD: ${{ github.event.inputs.pad }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
