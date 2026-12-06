@@ -430,3 +430,6 @@ dialog#viewer{min-width:min(760px,96vw)}
 #viewerbody .bron{display:inline;font-size:inherit}
 a.orig{font-weight:600;white-space:nowrap}
 #viewerbody a.orig{display:inline-block;margin-top:2px}
+/* betaald voetbal / amateurtijd / totaal */
+table.split tbody th{text-align:left;font-weight:600}
+table.split tr.tot th,table.split tr.tot td{font-weight:800;border-top:2px solid currentColor}

@@ -212,6 +212,17 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   n.openViewer('t2');ok(/youtube-nocookie\.com\/embed\/dQw4w9WgXcQ/.test(nw.document.querySelector('#viewerbody').innerHTML),'YouTube via privacyvriendelijke speler');
   BBt.t3={id:'t3',soort:'audio',bestand:'https://pub-x.r2.dev/audio/test.mp3',bijschrift:'radio',bron:'eigen',koppelingen:[]};n.openViewer('t3');ok(nw.document.querySelector('#viewerbody audio[src$="test.mp3"]'),'eigen audiobestand speelt in de site');
   delete BBt.t1;delete BBt.t2;delete BBt.t3;
+  // amateurtijd per speler: gelijk aan stats.json (spelers[id].amateur), apart van betaald voetbal
+  {const SP=JSON.parse(files['stats.json']).spelers;const bad=[];let nA=0;
+   for(const p of n.P){const st=SP[p.id]&&SP[p.id].amateur;const a=p.am&&(p.am.a||p.am.g)?p.am:null;if(!st&&!a)continue;nA++;
+     if(!st||!a||st.wedstrijden!==a.a||st.goals!==a.g||st.basis!==a.st||st.invaller!==a.inv||st.seizoenen.join()!==[...a.ss].sort().join())bad.push(p.id)}
+   ok(!bad.length&&nA>0,'amateurtotalen per speler gelijk aan stats.json ('+nA+' spelers): '+bad.slice(0,5));
+   const both=n.P.filter(p=>p.apps&&p.am&&p.am.a);ok(both.every(p=>SP[p.id].betaald.wedstrijden===p.apps),'betaald-blok stats.json = duels betaald voetbal');
+   const nass=n.P.find(p=>p.id==='gijs-nass');await go(nw,'#/speler/gijs-nass');const tb=nw.document.querySelector('table.split');
+   ok(tb&&/Betaald voetbal\s*265/.test(norm(tb.textContent))&&/Amateurtijd\s*7/.test(norm(tb.textContent))&&/Totaal\s*272/.test(norm(tb.textContent)),'Gijs Nass: 265 betaald + 7 amateur = 272 ('+(tb&&norm(tb.textContent)).slice(0,120)+')');
+   const only=n.P.find(p=>p.am&&p.am.a&&!p.apps&&!p.g);await go(nw,'#/speler/'+only.id);ok(/amateurduels bekend/.test(txt(nw,'#main'))&&/Amateurtijd/.test(txt(nw,'#main')),'alleen-amateurspeler heeft eigen pagina: '+only.id);
+   await go(nw,'#/personen');ok(/Tijdperk/.test(txt(nw,'#main')),'spelerslijst: filter Tijdperk');
+   ok(/Amat\./.test(txt(nw,'#main')),'spelerslijst: kolom Amat.')}
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs
