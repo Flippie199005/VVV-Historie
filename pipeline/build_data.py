@@ -531,66 +531,22 @@ print('deaths', sum(1 for p in plist if 'dd' in p), 'conflicts', DCONF, 'birth',
 json.dump({'geboorte': [list(x) for x in BCONF if x[1] and x[2] and x[1] != x[2]], 'overlijden': [list(x) for x in DCONF]},
           open('controle_bronnen.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
-# ---------- clubmensen (historie.vvv-venlo.nl/nl/club) ----------
+# ---------- clubmensen (pipeline/club.txt: alle trainers, voorzitters en bestuur op één plek) ----------
 STAFF = []
 FMAP = {'Trainer': 'T', 'Voorzitter': 'Z', 'Bestuur & Management': 'B'}
-def dmy(x):
-    if not x or x.startswith('00-') or x == '01-01-1900': return ''
-    d_, m_, y_ = x.split('-'); return f'{y_}-{m_}-{d_}'
 for line in open('club.txt', encoding='utf-8').read().splitlines():
+    if not line.strip() or line.startswith('#'): continue
     f = line.split('¦')
-    if len(f) < 7 or not f[1]: continue
-    rec = {'n': f[1], 'b': dmy(f[2]), 'dd': dmy(f[3]), 'f': FMAP.get(f[4], f[4]), 'l': f[5], 's': [x for x in f[6].split(',') if x], 'u': f[0]}
-    if f[1] == 'Jesper Uneken':
-        rec['n'] = 'Peter Uneken'; rec['note'] = 'Op de historiesite staat hij als Jesper Uneken (dat is zijn zoon); geboortedatum en trainersperiode horen bij Peter Uneken.'
-    if f[1] == 'Willy Kment': rec['by'] = '1914'
+    assert len(f) == 14, f'club.txt: verwacht 14 kolommen: {line[:80]}'
+    u, n, fn, geb, gp, ovl, dp, fu, land, sz, bnote, notitie, note, src = f
+    rec = {'n': n, 'b': geb if len(geb) == 10 else '', 'dd': ovl, 'f': FMAP.get(fu, fu), 'l': land,
+           's': [x for x in sz.split(',') if x], 'u': u}
+    if len(geb) == 4: rec['by'] = geb
+    for k, v in (('fn', fn), ('gp', gp), ('dp', dp), ('bnote', bnote), ('notitie', notitie), ('note', note)):
+        if v: rec[k] = v
+    if src:
+        rec['src'] = [tuple((x.split(' | ', 1) + [''])[:2]) for x in src.split(' ;; ')]
     STAFF.append(rec)
-# aanvullingen trainers uit andere bronnen (Wikipedia, NOS, VI, FC Update, VRT, clubsites)
-TX = {
- 'Pico Tjen Tjauw Min': dict(gp='Bandung (Indonesië)', src=[('opgave redactie', '')]),
- 'Marinus Dijkhuizen': dict(b='1972-01-04', gp="'s-Gravenzande", l='Nederland', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Marinus_Dijkhuizen')]),
- 'Willy Kment': dict(gp='Wenen', dp='Wenen', bnote='Geboortedatum onzeker: de historiesite noemt 1914, Wikipedia-versies noemen 15 oktober 1914 of 17 september 1915.', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Wilhelm_Kment')]),
- 'Ivo Rossen': dict(l='Nederland', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Ivo_Rossen')]),
- 'Leo van Veen': dict(dd='2026-07-08', gp='Utrecht', dp='Utrecht', src=[('NOS', 'https://nos.nl/artikel/2622249-mister-fc-utrecht-van-veen-op-80-jarige-leeftijd-overleden'), ('FC Update', 'https://www.fcupdate.nl/voetbalnieuws/2026/07/mister-utrecht-leo-van-veen-op-80-jarige-leeftijd-overleden')]),
- 'Frans Körver': dict(dd='2024-12-14', gp='Schinnen', src=[('Fortuna Sittard', 'https://fortunasittard.nl/en/news/clubicoon-frans-körver-87-overleden'), ('Wikipedia', 'https://en.wikipedia.org/wiki/Frans_K%C3%B6rver')]),
- 'Glen de Boeck': dict(dd='2025-12-08', src=[('VRT NWS', 'https://www.vrt.be/vrtnws/nl/2025/12/08/glen-de-boeck-overleden/')]),
- 'Rob Baan': dict(gp='Rotterdam', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Rob_Baan')]),
- 'Joop Brand': dict(gp='Dubbeldam', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Joop_Brand')]),
- 'Sef Vergoossen': dict(gp='Echt', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Sef_Vergoossen')]),
- 'André Wetzel': dict(gp='Surabaya (Indonesië)', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Andr%C3%A9_Wetzel')]),
- 'Hennie Spijkerman': dict(gp='Zwolle', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Hennie_Spijkerman')]),
- 'Jan Reker': dict(gp='Eindhoven', src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Jan_Reker')]),
- 'Jos Luhukay': dict(gp='Venlo', src=[('Sporza', 'https://sporza.be/nl/2021/03/17/vvv-venlo-rekent-voor-behoud-op-jos-luhukay~1615971807751/')]),
- 'Josef Horesj': dict(b='1923-12-22', dd='1974-08-11'),
- 'Theo Breukers': dict(b='1929-02-18', gp='Lottum', dp='Utrecht', fn='Theo Marie Jozef Breukers'),
- 'Jo van Daalen': dict(by='1895', bnote='Geboren in 1895; precieze datum onbekend.'),
- 'Peter Uneken': dict(src=[('Wikipedia', 'https://en.wikipedia.org/wiki/Peter_Uneken')]),
-}
-for rec in STAFF:
-    x = TX.get(rec['n'])
-    if x and (rec['f'] == 'T' or set(x) <= {'b', 'by', 'bnote', 'dd', 'gp', 'dp', 'src'}): rec.update(x)
-if not any(r['n'] == 'Joe Julian' for r in STAFF):   # trainer VVV 1930-31 (amateurtijd), opgave Dave / nl.wikipedia
-    STAFF.append({'n': 'Joe Julian', 'b': '1889-04-18', 'gp': 'Boston (Lincolnshire)', 'dd': '1957-11-10', 'dp': 'Edmonton (Londen)', 'f': 'T',
-                  'l': 'Engeland', 's': ['1930-1931'], 'u': '', 'src': [('opgave redactie', ''), ('nl.wikipedia – Joe Julian', '')],
-                  'notitie': 'Volledige naam Joseph William Julian. Engelse trainer van VVV in seizoen 1930-31.'})
-if not any(r['n'] == 'Tom Davis' for r in STAFF):   # trainer VVV juli 1947 - begin 1948 (amateurtijd), opgave Dave / nl.wikipedia
-    STAFF.append({'n': 'Tom Davis', 'b': '1911-02-03', 'gp': 'Dublin', 'dd': '1987-09-09', 'dp': 'Londen', 'f': 'T', 'l': 'Ierland',
-                  's': ['1947-1948'], 'u': '', 'src': [('opgave redactie', ''), ('nl.wikipedia – Tom Davis', 'https://nl.wikipedia.org/wiki/Tom_Davis')],
-                  'notitie': 'Ierse oud-international; trainer van VVV vanaf juli 1947 en via de club ook trainer bij Hoensbroek en Sevenum. '
-                             'Na een half jaar kreeg hij van het Venlose gemeentebestuur geen vestigingsvergunning en keerde hij terug naar Engeland.'})
-if not any(r['n'] == 'Toon van Beek' for r in STAFF):   # trainer VVV 1948-1954 (amateurtijd), opgave Dave
-    STAFF.append({'n': 'Toon van Beek', 'b': '1914-08-03', 'gp': "'s-Hertogenbosch", 'dd': '1987-11-13', 'dp': "'s-Hertogenbosch", 'f': 'T', 'l': 'Nederland',
-                  's': [f'{y}-{y + 1}' for y in range(1947, 1954)], 'u': '',
-                  'src': [('opgave redactie', ''), ('nl.wikipedia – Toon van Beek (levensdata)', '')],
-                  'notitie': 'Trainer van VVV van 1948 tot 1954 (amateurtijd); opgevolgd door Arend Koolen. Nam vermoedelijk begin 1948 het stokje over van Tom Davis (nog niet bevestigd).'})
-if not any(r['n'] == 'Arend Koolen' for r in STAFF):   # trainer VVV (amateurs) tot nov 1954, daarna tweede elftal (opgave Dave)
-    STAFF.append({'n': 'Arend Koolen', 'b': '1917-05-25', 'gp': 'Strijp (Eindhoven)', 'dd': '1996-05-08', 'dp': 'Eindhoven', 'f': 'T', 'l': 'Nederland', 's': ['1954-1955'], 'u': '',
-                  'src': [('opgave redactie', ''), ('nl.wikipedia – Arend Koolen (levensdata)', '')],
-                  'notitie': 'Trainer van VVV in de amateurcompetitie tot november 1954; daarna trainer van het tweede elftal.'})
-if not any(r['n'] == 'Marinus Dijkhuizen' for r in STAFF):
-    STAFF.append({'n': 'Marinus Dijkhuizen', 'dd': '', 'f': 'T', 's': ['2026-2027'], 'u': '', **TX['Marinus Dijkhuizen']})
-for n, u in [('H. van Strien', 'Strien/H./01-01-1900'), ('Ch. Theunissen', 'Theunissen/Ch./01-01-1900')]:
-    STAFF.append({'n': n, 'b': '', 'dd': '', 'f': 'B', 'l': '', 's': [], 'u': u})
 
 # ---------- coach dates ----------
 # ---------- eindstanden competitie ----------

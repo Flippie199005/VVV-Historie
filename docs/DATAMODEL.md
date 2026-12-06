@@ -136,6 +136,8 @@ Bron: `pipeline/strafschoppen.json`.
 
 ## Clubmens (`staff[]`)
 
+Bron: `pipeline/club.txt` – alle clubmensen op één plek, één regel per persoon met vaste kolommen (uitleg bovenin het bestand). Niet meer in de bouwcode aanvullen.
+
 | Veld | Betekenis |
 |---|---|
 | `id` | vaste persoons-ID |
