@@ -81,7 +81,7 @@ function videoInfo(b){const au=b.soort==='audio';const src=[b.bestand,b.url].fin
   return {t:'link',url:u,host:bronNaam(u)}}
 const vduur=b=>{const d=(b.formaat&&b.formaat.duur_s)||b.duur_s;if(!d)return b.duur?esc(b.duur):'';const t=Math.round(d);return `${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`};
 const linkTekst=(b,v)=>`${b.soort==='audio'?'Beluister':'Bekijk'} in ${v.host||'de bron'}`;
-function videoTile(b,cls){const v=videoInfo(b);const th=b.thumb||b.poster;const au=b.soort==='audio';const ico=au?'♪':'▶';
+function videoTile(b,cls){const v=videoInfo(b);const th=b.thumb||b.poster||(v.t==='yt'?`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`:'');const au=b.soort==='audio';const ico=au?'♪':'▶';
   const cap=`<figcaption>${b.cap?esc(b.cap)+' ':''}${b.datum?`<span class="muted">${datumTxt(b.datum)}</span> `:''}${bron(b)}</figcaption>`;
   const lab=`${au?'audio':'video'}${vduur(b)?' · '+vduur(b):''}`;
   if(v.t==='link')return `<figure class="${cls} vfig${au?' afig':''}"><button type="button" class="imgbtn vtile" data-beeld="${esc(b.id)}" aria-label="Details en koppelingen: ${esc(b.cap||b.bijschrift||lab)}">${th?`<img loading="lazy" src="${esc(bsrc(th))}" alt="">`:''}<span class="vplay" aria-hidden="true">${ico}</span><span class="vsrc">${lab}</span></button><a class="vgo vbar" href="${esc(v.url)}" rel="noopener" target="_blank" aria-label="${esc(linkTekst(b,v))} (opent in een nieuw tabblad)">${esc(linkTekst(b,v))} ↗</a>${cap}</figure>`;
