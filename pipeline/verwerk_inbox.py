@@ -4,6 +4,7 @@ Opslag (Cloudflare R2, S3-compatibel):
   bucket ORIGINELEN (privé):  inbox/<bestand>            <- hier zet Dave nieuwe beelden neer
                               originelen/<id>.<ext>       volwaardige originelen, ongewijzigd
   bucket WEB (publiek):       web/<id>.jpg               max. 2000 px, voor de site
+                              web/<id>.mp4               video's: H.264, max. 1280 px (ffmpeg)
                               thumb/<id>.jpg             max. 480 px
 
 Per beeld in inbox/:
@@ -31,7 +32,29 @@ except ImportError:
 HERE = os.path.dirname(os.path.abspath(__file__))
 CAT = os.path.join(HERE, 'beelden', 'catalogus.json')
 BEELD_EXT = {'.jpg', '.jpeg', '.png', '.tif', '.tiff', '.webp', '.heic', '.bmp', '.gif'}
+VIDEO_EXT = {'.mp4', '.mov', '.m4v', '.webm', '.avi', '.mkv', '.mpg', '.mpeg', '.wmv'}
 WEB_MAX, THUMB_MAX = 2000, 480
+VIDEO_MAX = 1280   # webversie van een video: H.264, langste zijde max. 1280 px
+
+
+def video_verwerk(raw, ext):
+    """Video -> (webversie mp4, thumbnail jpg, breed, hoog, duur in s) met ffmpeg."""
+    import subprocess, tempfile
+    with tempfile.TemporaryDirectory() as t:
+        src, web, frame = os.path.join(t, 'in' + ext), os.path.join(t, 'web.mp4'), os.path.join(t, 'frame.jpg')
+        open(src, 'wb').write(raw)
+        info = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
+                                          'stream=width,height:format=duration', '-of', 'json', src],
+                                         capture_output=True, check=True).stdout)
+        w, h = info['streams'][0]['width'], info['streams'][0]['height']
+        duur = float(info.get('format', {}).get('duration') or 0)
+        schaal = f"scale='if(gt(iw,ih),min({VIDEO_MAX},iw),-2)':'if(gt(iw,ih),-2,min({VIDEO_MAX},ih))'"
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-vf', schaal, '-c:v', 'libx264', '-preset', 'veryfast',
+                        '-crf', '24', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', web], check=True)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(round(min(duur * 0.1, 10), 2)), '-i', src,
+                        '-frames:v', '1', frame], check=True)
+        thumb, _ = verklein(Image.open(frame), THUMB_MAX)
+        return open(web, 'rb').read(), thumb, w, h, round(duur, 1)
 
 
 def client():
@@ -120,7 +143,8 @@ def main():
     nieuw, dubbel, overgeslagen = 0, 0, []
     for key in sorted(objs):
         stam, ext = os.path.splitext(key)
-        if ext.lower() not in BEELD_EXT:
+        is_video = ext.lower() in VIDEO_EXT
+        if ext.lower() not in BEELD_EXT and not is_video:
             if ext.lower() != '.txt': overgeslagen.append(key)
             continue
         raw = s3.get_object(Bucket=b_org, Key=key)['Body'].read()
@@ -135,24 +159,33 @@ def main():
                     json.dump(cat, open(CAT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
                 s3.delete_object(Bucket=b_org, Key=teksten[stam])
             s3.delete_object(Bucket=b_org, Key=key); dubbel += 1; continue
-        try:
-            img = Image.open(io.BytesIO(raw)); img.load()
-        except Exception as e:  # noqa: BLE001
-            overgeslagen.append(f'{key} ({e})'); continue
+        if is_video:
+            try:
+                web, thumb, vb, vh, duur = video_verwerk(raw, ext.lower())
+            except Exception as e:  # noqa: BLE001
+                overgeslagen.append(f'{key} (video: {e})'); continue
+            img = None
+        else:
+            try:
+                img = Image.open(io.BytesIO(raw)); img.load()
+            except Exception as e:  # noqa: BLE001
+                overgeslagen.append(f'{key} ({e})'); continue
+            web, size = verklein(img, WEB_MAX)
+            thumb, _ = verklein(img, THUMB_MAX)
         nr += 1; bid = f'b{nr:04d}'
-        web, size = verklein(img, WEB_MAX)
-        thumb, _ = verklein(img, THUMB_MAX)
+        webkey = f'web/{bid}.mp4' if is_video else f'web/{bid}.jpg'
         s3.put_object(Bucket=b_org, Key=f'originelen/{bid}{ext.lower()}', Body=raw)
-        s3.put_object(Bucket=b_web, Key=f'web/{bid}.jpg', Body=web, ContentType='image/jpeg',
+        s3.put_object(Bucket=b_web, Key=webkey, Body=web, ContentType='video/mp4' if is_video else 'image/jpeg',
                       CacheControl='public, max-age=31536000, immutable')
         s3.put_object(Bucket=b_web, Key=f'thumb/{bid}.jpg', Body=thumb, ContentType='image/jpeg',
                       CacheControl='public, max-age=31536000, immutable')
-        rec = {'id': bid, 'opslag': 'r2', 'bestand': f'web/{bid}.jpg', 'thumb': f'thumb/{bid}.jpg',
-               'origineel': f'originelen/{bid}{ext.lower()}', 'soort': 'overig',
+        rec = {'id': bid, 'opslag': 'r2', 'bestand': webkey, 'thumb': f'thumb/{bid}.jpg',
+               'origineel': f'originelen/{bid}{ext.lower()}', 'soort': 'video' if is_video else 'overig',
                'status': 'te_beschrijven', 'aangeleverd_als': key[len('inbox/'):],   # incl. mappen (seizoen/wedstrijd)
                'toegevoegd': date.today().isoformat(), 'sha256': sha,
-               'formaat': {'breed': img.width, 'hoog': img.height}, 'koppelingen': []}
-        d = exif_datum(img)
+               'formaat': {'breed': vb, 'hoog': vh, 'duur_s': duur} if is_video else {'breed': img.width, 'hoog': img.height},
+               'koppelingen': []}
+        d = exif_datum(img) if img else None
         if d: rec['datum_exif'] = d
         velden, bijschrift = dict(mappen.get(os.path.dirname(key), ({}, ''))[0]), mappen.get(os.path.dirname(key), ({}, ''))[1]
         if stam in teksten:
@@ -168,7 +201,7 @@ def main():
     # map.txt opruimen als er in die map geen beelden meer in de inbox staan
     for m in mappen:
         rest = [o['Key'] for page in s3.get_paginator('list_objects_v2').paginate(Bucket=b_org, Prefix=m + '/') for o in page.get('Contents', [])
-                if os.path.dirname(o['Key']) == m and os.path.splitext(o['Key'])[1].lower() in BEELD_EXT]
+                if os.path.dirname(o['Key']) == m and os.path.splitext(o['Key'])[1].lower() in BEELD_EXT | VIDEO_EXT]
         if not rest: s3.delete_object(Bucket=b_org, Key=m + '/map.txt')
     print(f'nieuw: {nieuw}, dubbel (al bekend): {dubbel}, overgeslagen: {len(overgeslagen)}')
     for o in overgeslagen: print('  overgeslagen:', o)

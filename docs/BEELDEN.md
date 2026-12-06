@@ -54,7 +54,7 @@ publiceert de site niet.
 | `datum_exif`, `formaat`, `sha256`, `aangeleverd_als`, `toegevoegd` | automatisch | ingevuld door de inbox-verwerking; `sha256` voorkomt dubbele beelden |
 | `bestand` | ja (behalve video) | pad binnen `site/` |
 | `thumb` | nee | kleine versie |
-| `url` | bij video | bijv. YouTube-link |
+| `url` | bij video | externe link (YouTube, Beeld en Geluid); een video uit de R2-inbox heeft in plaats daarvan `bestand` = `web/<id>.mp4` (H.264, max. 1280 px), `thumb` = stilstaand beeld en `formaat.duur_s` |
 | `soort` | ja | `portret`, `teamfoto`, `wedstrijdfoto`, `poster`, `logo`, `krantenknipsel`, `document`, `programmaboekje`, `stadion`, `video`, `overig` |
 | `datum` | nee | `JJJJ`, `JJJJ-MM` of `JJJJ-MM-DD` (zo precies als bekend) |
 | `bijschrift` | nee | tekst onder het beeld |
