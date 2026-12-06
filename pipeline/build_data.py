@@ -17,7 +17,7 @@ LABEL = {'1958-1959': 'Bekerwinnaar', '1992-1993': 'Kampioen', '2008-2009': 'Kam
          '1966-1967': 'Promotie', '2006-2007': 'Promotie'}
 for s in ['1961-1962', '1965-1966', '1967-1968', '1978-1979', '1988-1989', '1991-1992', '1993-1994', '2007-2008', '2012-2013']:
     LABEL[s] = 'Degradatie'
-PERIODE = ['1975-1976', '1981-1982', '1982-1983', '1983-1984', '1984-1985', '1990-1991', '1994-1995', '2003-2004', '2004-2005', '2013-2014']
+PERIODE = ['1975-1976', '1981-1982', '1982-1983', '1983-1984', '1984-1985', '1990-1991', '1994-1995', '2003-2004', '2004-2005', '2013-2014', '2008-2009']   # 2008-09: 2e periode (Wikipedia Eerste Divisie 2008-09; FC Update 10-10-2008 'Tweede periodetitel prooi voor VVV Venlo')
 _RANK = {'eredivisie': 4, 'eerste divisie': 3, 'tweede divisie': 2, 'hoofdklasse': 2, '1e klasse': 1}
 def _rk(lv):
     l = str(lv).lower()
