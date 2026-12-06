@@ -123,6 +123,8 @@ def main():
         print('per soort (MB):', {k: round(v) for k, v in per_ext.most_common()})
         print('aantal per soort:', dict(collections.Counter(os.path.splitext(p)[1].lower() for p, _ in lijst).most_common()))
         for m, (n, mb) in sorted(per_map.items()): print(f'  MAP {m}: {n} bestanden, {mb:.0f} MB')
+        if alleen != 'alles':
+            for p, it in sorted(lijst): print(f'  LIJST {p}|{it.get("size", 0) / 1e6:.1f}')
         for p, it in sorted(lijst, key=lambda x: -x[1].get('size', 0))[:40]: print(f'  GROOT {p}  ({it.get("size", 0) / 1e6:.0f} MB)')
         return 0
 
