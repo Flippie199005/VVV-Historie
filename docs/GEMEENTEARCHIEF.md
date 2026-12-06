@@ -4,10 +4,11 @@ Onderzocht op 06-12-2026. Zoekingang: <https://collecties.venlo.nl/zoeken.php>, 
 (Deventit Atlantis, achter een Cloudflare-controle). Een record opent met
 `https://collecties.venlo.nl/detail.php?id=<id>`. De tweede code is het inventarisnummer van het archief.
 
-**Rechten:** de foto's vallen onder het auteursrecht. Het archief zegt dat je ze kunt bestellen voor persoonlijk
-gebruik, publicaties, tentoonstellingen of internet, en dat je voor commercieel gebruik contact opneemt
-(archief@venlo.nl). Er staan nog **geen** kopieën in R2. Een besluit van Dave is nodig, of toestemming van het
-archief.
+**Rechten:** auteursrechtelijk beschermd; na overleg met de gemeente mogen we ze gebruiken zolang de site niet
+commercieel is en het Gemeentearchief Venlo als bron wordt vermeld (besluit Dave 06-12-2026). Publiek is via IIIF
+alleen een klein formaat beschikbaar (meestal ca. 420 px breed bij de Dagblad-negatieven); grotere bestanden zijn
+te bestellen. Selectie: `pipeline/beelden/gemeentearchief.tsv` (263 foto's) → `scripts/gemeentearchief_lijst.py` →
+`gemeentearchief.json` → workflow "Foto's Gemeentearchief Venlo ophalen" (`pipeline/gav_fotos.py`).
 
 **Omvang:** we hebben gezocht op VVV, voetbal, voetballer, voetbalclub, De Kraal, De Koel, Sportclub, Klaassens en
 Venlose Voetbal. Dat gaf 546 unieke records. Daarvan gaan er 292 over VVV of de clubomgeving; de rest gaat over het

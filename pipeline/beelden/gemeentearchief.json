@@ -1,2 +1,4314 @@
-{"_uitleg": "Selectie uit de beeldbank van het Gemeentearchief Venlo; opgehaald door pipeline/gav_fotos.py. Zie docs/GEMEENTEARCHIEF.md.",
- "beelden": [{"gav_id": "1077520", "media": "1077528", "soort": "teamfoto", "datum": "1949-10-02", "bijschrift": "test", "bron": "Gemeentearchief Venlo", "koppelingen": []}]}
+{
+ "_uitleg": "Gegenereerd uit gemeentearchief.tsv (selectie uit de beeldbank van het Gemeentearchief Venlo, zie docs/GEMEENTEARCHIEF.md); opgehaald door pipeline/gav_fotos.py. Gebruik toegestaan voor deze niet-commerciële site met bronvermelding (besluit Dave 06-12-2026).",
+ "beelden": [
+  {
+   "gav_id": "172866",
+   "media": "173726",
+   "soort": "teamfoto",
+   "datum": "1958",
+   "bijschrift": "Het voetbalelftal van VVV in het seizoen 1958/1959. Met P. Sleven; H. Teeuwen; A. v. d. Hurk; J. Klaassens; H. Steegh; L. Schatorjé; G. Nass; J. Theuws; K. Spikofski; J. Cordang; H. Lamberts; P. Gubbels en W. Erkens. Reclamefoto (Esso) uit de serie met Nederlandse voetbalelftallen (foto A.N.P.).",
+   "bron": "Gemeentearchief Venlo, Aanwinsten vanaf 1984",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-gubbels"
+    },
+    {
+     "type": "persoon",
+     "id": "herman-teeuwen"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    },
+    {
+     "type": "persoon",
+     "id": "hay-lamberts"
+    },
+    {
+     "type": "persoon",
+     "id": "harrie-steegh"
+    },
+    {
+     "type": "persoon",
+     "id": "jacky-cordang"
+    },
+    {
+     "type": "persoon",
+     "id": "jozef-theuws"
+    },
+    {
+     "type": "persoon",
+     "id": "karl-heinz-spikofski"
+    },
+    {
+     "type": "persoon",
+     "id": "willy-erkens"
+    }
+   ]
+  },
+  {
+   "gav_id": "403333",
+   "media": "403337",
+   "soort": "overig",
+   "datum": "1983",
+   "bijschrift": "Het stadion De Koel van VVV.",
+   "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "633371",
+   "media": "633376",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "Veteranen van VVV en de hockeyclub VHC.",
+   "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "633451",
+   "media": "633456",
+   "soort": "teamfoto",
+   "datum": "1913",
+   "bijschrift": "Het eerste elftal van VVV. Poststempel: 31 mei 1913. Staande van l.n.r.: Van Gasselt, Vullings, De Water, J. Dielen, Math. van Gasselt. Knielend: Ebus, Van Dijck, Buskes. Zittend: Faessen, Leenen, Paes.",
+   "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "633469",
+   "media": "633474",
+   "soort": "wedstrijdfoto",
+   "datum": null,
+   "bijschrift": "Een voetbalwedstrijd van VVV tegen Heerenveen, vóór de Tweede Wereldoorlog.",
+   "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "633542",
+   "media": "633547",
+   "soort": "teamfoto",
+   "datum": "1943",
+   "bijschrift": "VVV in het seizoen 1943-1944, met Grothauzen, Kliphuis, Gijs Nass, Van Rooij, Heger, Kluitenberg, P. van Ooyen, Van Daalen, Joosten, Th. Kimmel, Heger, Heger, M. Driessen, Van Leersum, Brinkman, Schreurs en Carlier.",
+   "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1943-1944"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    }
+   ]
+  },
+  {
+   "gav_id": "633568",
+   "media": "633650",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "Het dameselftal van VVV.",
+   "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "634277",
+   "media": "634282",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "VVV met onder meer H. Tax, H. Van Hoorn, Thei Joosten, Sjang Ebus, Van Gasselt, Van Groenendaal, Thei Haanen en Swinkels (Tegelen).",
+   "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "634307",
+   "media": "634337",
+   "soort": "teamfoto",
+   "datum": "1977",
+   "bijschrift": "FC VVV in seizoen 1977-1978. Boven v.l.n.r.: masseur Van Veggel, trainer Rob Baan, keeper Jochen Vieten, Jan Verbong, Leo Cordang, Gerrie van Rosmalen, Mikan Jovanovic, Huub Vercoulen, Rob Monnée, Hennie Ardesch, Martin v.d. Tillaard, Jacques Hermans, onb., masseur Jan van Dijk. Beneden: Marinus van Dinter, Joop de Klerk, Piet Pala, Stefan Kurcinac, keeper Eddie Sobczak, Gerrit Kramer, Willy Bothmer, Kurt Rettkowski, Albert van der Weide en Gerrie de Jonge.",
+   "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-verbong"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-vercoulen"
+    },
+    {
+     "type": "persoon",
+     "id": "jacques-hermans"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-pala"
+    },
+    {
+     "type": "persoon",
+     "id": "joop-de-klerk"
+    },
+    {
+     "type": "persoon",
+     "id": "gerrit-kramer"
+    },
+    {
+     "type": "persoon",
+     "id": "albert-van-der-weide"
+    },
+    {
+     "type": "persoon",
+     "id": "mikan-jovanovic"
+    },
+    {
+     "type": "persoon",
+     "id": "marinus-van-dinter"
+    },
+    {
+     "type": "persoon",
+     "id": "stefan-kurcinac"
+    },
+    {
+     "type": "persoon",
+     "id": "leo-cordang"
+    },
+    {
+     "type": "persoon",
+     "id": "hennie-ardesch"
+    },
+    {
+     "type": "persoon",
+     "id": "kurt-rettkowski"
+    },
+    {
+     "type": "persoon",
+     "id": "rob-monnee"
+    },
+    {
+     "type": "persoon",
+     "id": "gerrie-de-jonge"
+    },
+    {
+     "type": "persoon",
+     "id": "jochen-vieten"
+    },
+    {
+     "type": "persoon",
+     "id": "willy-bothmer"
+    },
+    {
+     "type": "persoon",
+     "id": "rob-baan"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-van-dijk"
+    },
+    {
+     "type": "persoon",
+     "id": "eddy-sobczak"
+    },
+    {
+     "type": "persoon",
+     "id": "ger-van-rosmalen"
+    }
+   ]
+  },
+  {
+   "gav_id": "634631",
+   "media": "634657",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "Het jeugdelftal van VVV.",
+   "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "634679",
+   "media": "634684",
+   "soort": "overig",
+   "datum": "1928",
+   "bijschrift": "VVV bij het afscheid van J. Tilmans.",
+   "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "634710",
+   "media": "634715",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "Voetbalvereniging VVV.",
+   "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "634725",
+   "media": "634736",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "Voetbalvereniging VVV.",
+   "bron": "Gemeentearchief Venlo, Fotocollectie Algemene",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "650951",
+   "media": "650971",
+   "soort": "teamfoto",
+   "datum": "1957-04-30",
+   "bijschrift": "Wedstrijd tussen het Noord-Limburgs elftal en VVV op het terrein van Sportclub Irene aan de Watertoren (Tegelen), ter gelegenheid van het 50-jarig bestaan van Sportclub Irene.",
+   "bron": "Gemeentearchief Venlo, Tegelen gemeente Fotocollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-04-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ]
+  },
+  {
+   "gav_id": "888873",
+   "media": "888889",
+   "soort": "teamfoto",
+   "datum": "1946-02-03",
+   "bijschrift": "VVV – Brabantia (1-3) in De Kraal, wegens regen gestaakt. Het elftal van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1946-02-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "1945-1946"
+    }
+   ]
+  },
+  {
+   "gav_id": "889238",
+   "media": "889251",
+   "soort": "overig",
+   "datum": "1946-02-03",
+   "bijschrift": "VVV-steunpilaar J. Heger.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1945-1946"
+    }
+   ]
+  },
+  {
+   "gav_id": "890041",
+   "media": "890046",
+   "soort": "wedstrijdfoto",
+   "datum": "1946",
+   "bijschrift": "Spelmoment uit VVV – UVV in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "890087",
+   "media": "890092",
+   "soort": "teamfoto",
+   "datum": "1946",
+   "bijschrift": "Elftal van VVV in De Kraal bij VVV – UVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "940408",
+   "media": "940413",
+   "soort": "portret",
+   "datum": "1946-06-10",
+   "bijschrift": "VVV-voorzitter Jo van Daalen begroet Jan Idink, die afscheid neemt als actief voetballer bij VVV, bij De Kraal. Op de achtergrond het klooster Bethanië en rechts café De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1945-1946"
+    },
+    {
+     "type": "persoon",
+     "id": "jo-van-daalen"
+    }
+   ]
+  },
+  {
+   "gav_id": "940674",
+   "media": "940716",
+   "soort": "teamfoto",
+   "datum": "1946-06-10",
+   "bijschrift": "Het elftal van VVV betreedt het veld van De Kraal voor de wedstrijd VVV – Southall.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1945-1946"
+    }
+   ]
+  },
+  {
+   "gav_id": "940772",
+   "media": "940792",
+   "soort": "teamfoto",
+   "datum": "1946-06-10",
+   "bijschrift": "De elftallen van Southall en VVV op het veld van De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1945-1946"
+    }
+   ]
+  },
+  {
+   "gav_id": "941144",
+   "media": "941166",
+   "soort": "wedstrijdfoto",
+   "datum": "1946-06-10",
+   "bijschrift": "Burgemeester Berger verricht de aftrap voor VVV – Southall in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1945-1946"
+    }
+   ]
+  },
+  {
+   "gav_id": "941223",
+   "media": "941238",
+   "soort": "wedstrijdfoto",
+   "datum": "1946-06-10",
+   "bijschrift": "Spelmoment tijdens VVV – Southall in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1945-1946"
+    }
+   ]
+  },
+  {
+   "gav_id": "1004046",
+   "media": "1004059",
+   "soort": "teamfoto",
+   "datum": "1947-09-28",
+   "bijschrift": "Het team van VVV bij VVV – NOAD. Rechts op de achtergrond het klooster Bethanië.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1947-09-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "1947-1948"
+    }
+   ]
+  },
+  {
+   "gav_id": "1004076",
+   "media": "1004083",
+   "soort": "wedstrijdfoto",
+   "datum": "1947-09-28",
+   "bijschrift": "Aftrap van VVV – NOAD.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1947-09-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "1947-1948"
+    }
+   ]
+  },
+  {
+   "gav_id": "1056798",
+   "media": "1056800",
+   "soort": "teamfoto",
+   "datum": "1948-04-11",
+   "bijschrift": "Het elftal van VVV in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1947-1948"
+    }
+   ]
+  },
+  {
+   "gav_id": "1077520",
+   "media": "1077528",
+   "soort": "teamfoto",
+   "datum": "1949-10-02",
+   "bijschrift": "Elftal van VVV bij VVV – Limburgia in De Kraal. Staande v.l.n.r.: Nol Verbruggen, Bèr Schreurs, Jan Sampers, Gijs Nass, Jan Klaassens, Leon Deckers, Bart Carlier, Tij Kimmel (verzorger); zittend: Willy Heger, Sjraar Brinkman, Jan Holthuysen, Boy Joosten.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1949-10-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1949-1950"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    },
+    {
+     "type": "persoon",
+     "id": "willy-heger"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    },
+    {
+     "type": "persoon",
+     "id": "nol-verbruggen"
+    }
+   ]
+  },
+  {
+   "gav_id": "1077548",
+   "media": "1077564",
+   "soort": "teamfoto",
+   "datum": "1949-10-02",
+   "bijschrift": "Uit het elftal van VVV bij VVV – Limburgia: Willy Heger en Sjraar Brinkman.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1949-10-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1949-1950"
+    },
+    {
+     "type": "persoon",
+     "id": "willy-heger"
+    }
+   ]
+  },
+  {
+   "gav_id": "1077575",
+   "media": "1077582",
+   "soort": "teamfoto",
+   "datum": "1949-10-02",
+   "bijschrift": "Uit het elftal van VVV bij VVV – Limburgia: Jan Holthuysen en Boy Joosten.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1949-10-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1949-1950"
+    }
+   ]
+  },
+  {
+   "gav_id": "1077593",
+   "media": "1077602",
+   "soort": "teamfoto",
+   "datum": "1949-10-02",
+   "bijschrift": "Uit het elftal van VVV bij VVV – Limburgia: Leon Deckers en Bart Carlier.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1949-10-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1949-1950"
+    }
+   ]
+  },
+  {
+   "gav_id": "1077620",
+   "media": "1077628",
+   "soort": "teamfoto",
+   "datum": "1949-10-02",
+   "bijschrift": "Uit het elftal van VVV bij VVV – Limburgia: Nol Verbruggen, Bèr Schreurs en Jan Sampers.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1949-10-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1949-1950"
+    },
+    {
+     "type": "persoon",
+     "id": "nol-verbruggen"
+    }
+   ]
+  },
+  {
+   "gav_id": "1077639",
+   "media": "1077646",
+   "soort": "teamfoto",
+   "datum": "1949-10-02",
+   "bijschrift": "Uit het elftal van VVV bij VVV – Limburgia: Gijs Nass en Jan Klaassens.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1949-10-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1949-1950"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    }
+   ]
+  },
+  {
+   "gav_id": "1097233",
+   "media": "1097242",
+   "soort": "wedstrijdfoto",
+   "datum": "1949",
+   "bijschrift": "Spelmoment uit VVV – Chevremont in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "1134547",
+   "media": "1134554",
+   "soort": "teamfoto",
+   "datum": "1946",
+   "bijschrift": "Elftalfoto van VVV vóór de wedstrijd tegen Willem II.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "1156414",
+   "media": "1156416",
+   "soort": "wedstrijdfoto",
+   "datum": "1948-03-08",
+   "bijschrift": "VVV – PSV in De Kraal, met in het doel Herman Teeuwen.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1948-03-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "1947-1948"
+    },
+    {
+     "type": "persoon",
+     "id": "herman-teeuwen"
+    }
+   ]
+  },
+  {
+   "gav_id": "1156539",
+   "media": "1156541",
+   "soort": "wedstrijdfoto",
+   "datum": "1948-03-08",
+   "bijschrift": "VVV – PSV in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1948-03-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "1947-1948"
+    }
+   ]
+  },
+  {
+   "gav_id": "1229599",
+   "media": "1229613",
+   "soort": "teamfoto",
+   "datum": "1948-09-19",
+   "bijschrift": "Het tweede elftal van VVV in De Kraal. Op de achtergrond het klooster Bethanië.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1948-1949"
+    }
+   ]
+  },
+  {
+   "gav_id": "1270254",
+   "media": "1270272",
+   "soort": "overig",
+   "datum": "1950-09-14",
+   "bijschrift": "Café De Kraal, naast de voetbalvelden van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1950-1951"
+    }
+   ]
+  },
+  {
+   "gav_id": "1296356",
+   "media": "1296362",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-01-28",
+   "bijschrift": "VVV – Limburgia in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-01-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "1950-1951"
+    }
+   ]
+  },
+  {
+   "gav_id": "1325182",
+   "media": "1325188",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-03-18",
+   "bijschrift": "VVV – Sportclub Emma uit Treebeek in De Kraal (3-3). De kopbal van Gijs Nass bracht geen doelpunt op. Rechts van hem 'Goliath' Jan Klaassens met zijn kleine Treebeekse tegenspeler 'David' Pineman.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-03-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "1950-1951"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    }
+   ]
+  },
+  {
+   "gav_id": "1325959",
+   "media": "1326043",
+   "soort": "teamfoto",
+   "datum": "1952-05-25",
+   "bijschrift": "Het elftal van VVV in De Kraal. Op de achtergrond links het klooster Bethanië en rechts café De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1326053",
+   "media": "1326060",
+   "soort": "teamfoto",
+   "datum": "1952-05-25",
+   "bijschrift": "Het jeugdelftal van VVV in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1412351",
+   "media": "1412364",
+   "soort": "wedstrijdfoto",
+   "datum": "1951",
+   "bijschrift": "VVV – PSV in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "1423478",
+   "media": "1423484",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-10-14",
+   "bijschrift": "VVV – Sparta in De Kraal. Op de achtergrond het klooster Bethanië aan de Beckersweg.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-10-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1423563",
+   "media": "1423582",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-10-21",
+   "bijschrift": "Tijdens de wedstrijd VVV – NOAD (volgens het archief in De Kraal).",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-10-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1423591",
+   "media": "1423596",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-10-21",
+   "bijschrift": "Tijdens de wedstrijd VVV – NOAD (volgens het archief in De Kraal).",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-10-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1423605",
+   "media": "1423610",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-10-21",
+   "bijschrift": "Tijdens de wedstrijd VVV – NOAD. In het midden: Herman Teeuwen.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-10-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    },
+    {
+     "type": "persoon",
+     "id": "herman-teeuwen"
+    }
+   ]
+  },
+  {
+   "gav_id": "1423619",
+   "media": "1423624",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-10-21",
+   "bijschrift": "Tijdens de wedstrijd VVV – NOAD: Gijs Nass.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-10-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    }
+   ]
+  },
+  {
+   "gav_id": "1423633",
+   "media": "1423638",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-10-21",
+   "bijschrift": "De wedstrijd VVV – NOAD.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-10-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1436439",
+   "media": "1436447",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-10-28",
+   "bijschrift": "VVV – Emma in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-10-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1436478",
+   "media": "1436484",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-10-28",
+   "bijschrift": "VVV – Emma in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-10-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1436728",
+   "media": "1436734",
+   "soort": "overig",
+   "datum": "1951-10-28",
+   "bijschrift": "Jeu Lommen, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1436743",
+   "media": "1436751",
+   "soort": "portret",
+   "datum": "1951-10-28",
+   "bijschrift": "Jan Klaassens, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "1733788",
+   "media": "1733801",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-12-09",
+   "bijschrift": "VVV – Maurits in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-12-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1733810",
+   "media": "1733818",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-12-09",
+   "bijschrift": "VVV – Maurits in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-12-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1737587",
+   "media": "1737599",
+   "soort": "wedstrijdfoto",
+   "datum": "1951-12-23",
+   "bijschrift": "VVV – Brabantia in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1951-12-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1737923",
+   "media": "1737941",
+   "soort": "wedstrijdfoto",
+   "datum": "1952-02-10",
+   "bijschrift": "VVV – PSV Eindhoven.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1952-02-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1737950",
+   "media": "1737958",
+   "soort": "wedstrijdfoto",
+   "datum": "1952-02-10",
+   "bijschrift": "VVV – PSV Eindhoven. Het publiek geniet ondanks de sneeuwbuien.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1952-02-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1737970",
+   "media": "1737978",
+   "soort": "wedstrijdfoto",
+   "datum": "1952-02-10",
+   "bijschrift": "VVV – PSV Eindhoven. Het publiek geniet ondanks de sneeuwbuien.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1952-02-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1738004",
+   "media": "1738012",
+   "soort": "wedstrijdfoto",
+   "datum": "1952-02-10",
+   "bijschrift": "VVV – PSV Eindhoven. Het publiek geniet ondanks de sneeuwbuien.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1952-02-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "1738021",
+   "media": "1738029",
+   "soort": "wedstrijdfoto",
+   "datum": "1952-02-10",
+   "bijschrift": "VVV – PSV Eindhoven.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1952-02-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1951-1952"
+    }
+   ]
+  },
+  {
+   "gav_id": "2045799",
+   "media": "2045807",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "De Gouden Feestweek (50 jaar) van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2045822",
+   "media": "2045848",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "De Gouden Feestweek (50 jaar) van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2045876",
+   "media": "2045888",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "De Gouden Feestweek (50 jaar) van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2045897",
+   "media": "2045905",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "De Gouden Feestweek (50 jaar) van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2045920",
+   "media": "2045928",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "De Gouden Feestweek (50 jaar) van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046121",
+   "media": "2046129",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "Een elftal van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046138",
+   "media": "2046146",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "Het elftal van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046155",
+   "media": "2046187",
+   "soort": "teamfoto",
+   "datum": "1949",
+   "bijschrift": "Het elftal van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046202",
+   "media": "2046214",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "Een elftal van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046225",
+   "media": "2046233",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "Een elftal van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046242",
+   "media": "2046311",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "Een elftal van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046320",
+   "media": "2046331",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "Een elftal van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046340",
+   "media": "2046348",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "Een elftal van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046392",
+   "media": "2046428",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "Een elftal van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046437",
+   "media": "2046445",
+   "soort": "teamfoto",
+   "datum": null,
+   "bijschrift": "Een elftal van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046502",
+   "media": "2046513",
+   "soort": "overig",
+   "datum": null,
+   "bijschrift": "De kassa's van stadion De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046531",
+   "media": "2046704",
+   "soort": "teamfoto",
+   "datum": "1953",
+   "bijschrift": "Gouden Feestweek: de bestuursleden van VVV betreden de St. Martinuskerk.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046742",
+   "media": "2046784",
+   "soort": "teamfoto",
+   "datum": "1953",
+   "bijschrift": "Gouden Feestweek: de bestuursleden van VVV verlaten de St. Martinuskerk.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046797",
+   "media": "2046870",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "Gouden Feestweek: kranslegging op de Venlose begraafplaats.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046890",
+   "media": "2046929",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "Gouden Feestweek: bloemen op het kerkhof.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2046972",
+   "media": "2047002",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "Gouden Feestweek: foto voor het café van G.J. Klaassens.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2047011",
+   "media": "2047058",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "Receptie tijdens de Gouden Feestweek van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2047067",
+   "media": "2047083",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "Receptie tijdens de Gouden Feestweek van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2047102",
+   "media": "2047110",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "Receptie tijdens de Gouden Feestweek van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2047574",
+   "media": "2047582",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "Bijeenkomst in de Gouden Feestweek van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2047599",
+   "media": "2047610",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "Bijeenkomst in de Gouden Feestweek van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2047627",
+   "media": "2047635",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "Bijeenkomst in de Gouden Feestweek van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2047656",
+   "media": "2047698",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "Toespraak tijdens de Gouden Feestweek in De Kraal. Op de achtergrond links het klooster Bethanië, rechts café De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2047707",
+   "media": "2047722",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "Viering van de Gouden Feestweek in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2047740",
+   "media": "2047748",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "Gouden Feestweek: toespraak op het veld van De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2047757",
+   "media": "2047765",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "Gouden Feestweek: toespraak op het veld van De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2047824",
+   "media": "2047907",
+   "soort": "overig",
+   "datum": "1953",
+   "bijschrift": "Gouden Feestweek: toespraak op het veld van De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2050412",
+   "media": "2050422",
+   "soort": "teamfoto",
+   "datum": "1920",
+   "bijschrift": "Elftalfoto van VVV bij het afscheid van Wielke Dielen, die zich in Zaandam ging vestigen. In het midden, met lauwerkrans, Wielke Dielen.",
+   "bron": "Gemeentearchief Venlo, Grote Formaten Collectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2598204",
+   "media": "2598214",
+   "soort": "wedstrijdfoto",
+   "datum": "1952-10-04",
+   "bijschrift": "VVV – Juliana in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1952-10-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1952-1953"
+    }
+   ]
+  },
+  {
+   "gav_id": "2742026",
+   "media": "3051504",
+   "soort": "portret",
+   "datum": "1954-01-16",
+   "bijschrift": "Jan Klaassens bekijkt zijn plakboek.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1953-1954"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "2789509",
+   "media": "2789518",
+   "soort": "wedstrijdfoto",
+   "datum": "1954-08-08",
+   "bijschrift": "VVV – Borussia in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    }
+   ]
+  },
+  {
+   "gav_id": "2813173",
+   "media": "2813181",
+   "soort": "teamfoto",
+   "datum": "1955-01-09",
+   "bijschrift": "Elftal van VVV vóór VVV – HVC.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    }
+   ]
+  },
+  {
+   "gav_id": "2824224",
+   "media": "2824226",
+   "soort": "overig",
+   "datum": null,
+   "bijschrift": "Het 25-jarig scheidsrechtersjubileum van Thei Joosten (oud-speler van VVV en VOS). Rechts: dhr. Meulenveld.",
+   "bron": "Gemeentearchief Venlo, Dia-collectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2863308",
+   "media": "2863325",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-01-22",
+   "bijschrift": "VVV – Limburgia in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1956-01-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    }
+   ]
+  },
+  {
+   "gav_id": "2872853",
+   "media": "2872858",
+   "soort": "overig",
+   "datum": null,
+   "bijschrift": "Links café De Kraal en het voormalige voetbalterrein van VVV met dezelfde naam, gezien in de richting van de binnenstad.",
+   "bron": "Gemeentearchief Venlo, Dia-collectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "2874571",
+   "media": "2874573",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-06-02",
+   "bijschrift": "VVV – Sparta in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-06-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ]
+  },
+  {
+   "gav_id": "2874586",
+   "media": "2874588",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-06-02",
+   "bijschrift": "Het publiek bij VVV – Sparta in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-06-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ]
+  },
+  {
+   "gav_id": "2877502",
+   "media": "2877511",
+   "soort": "portret",
+   "datum": "1956-03-11",
+   "bijschrift": "Training van het Nederlands elftal in De Kraal. 5e van links: Jan Klaassens. Op de achtergrond café De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "2878135",
+   "media": "2878145",
+   "soort": "portret",
+   "datum": "1956-03-13",
+   "bijschrift": "Vertrek van het Nederlands elftal met de bus naar Düsseldorf via de Keulsche Barrière. 2e van links Cor van der Hart, 3e Jan Klaassens, 4e Abe Lenstra.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "2878222",
+   "media": "2878229",
+   "soort": "portret",
+   "datum": "1956-03-13",
+   "bijschrift": "Aankomst van het Nederlands elftal in Düsseldorf; links Abe Lenstra, 2e van rechts Jan Klaassens.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "2880590",
+   "media": "2880597",
+   "soort": "portret",
+   "datum": "1956-03-15",
+   "bijschrift": "Ontvangst van het Nederlands elftal door burgemeester Van Rooy en wethouders; op de voorgrond burgemeester Van Rooy en Jan Klaassens.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "2880610",
+   "media": "2880617",
+   "soort": "portret",
+   "datum": "1956-03-15",
+   "bijschrift": "Ontvangst van het Nederlands elftal door burgemeester Van Rooy en wethouders; op de voorgrond burgemeester Van Rooy en Jan Klaassens.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "2880753",
+   "media": "2880762",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-04-08",
+   "bijschrift": "België – Nederland in Antwerpen. Vanaf rechts: Jan Klaassens en Frans de Munck.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "2880797",
+   "media": "2880804",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-04-08",
+   "bijschrift": "België – Nederland in Antwerpen. In het midden: Jan Klaassens.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "2880817",
+   "media": "2880826",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-04-08",
+   "bijschrift": "België – Nederland in Antwerpen. Staande vanaf links de 2e Frans de Munck, 3e Jan Klaassens, 5e Roel Wiersma.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "2880909",
+   "media": "2880917",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-04-08",
+   "bijschrift": "België – Nederland in Antwerpen. Op de voorgrond midden Jan Klaassens, rechts Cor van der Hart.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "2883417",
+   "media": "2883522",
+   "soort": "wedstrijdfoto",
+   "datum": "1954-12-02",
+   "bijschrift": "Jan Klaassens (Venlo, 4 september 1931 – Baarlo, 12 februari 1983), 57 interlands, 505 wedstrijden voor VVV en 202 voor Feyenoord.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "2942455",
+   "media": "2942466",
+   "soort": "portret",
+   "datum": "1955-12-02",
+   "bijschrift": "Interview met Coy Koopal uit Blerick. Hij speelde bij SV Blerick en begon zijn profcarrière in 1954 bij VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "coy-koopal"
+    }
+   ]
+  },
+  {
+   "gav_id": "2943295",
+   "media": "2943306",
+   "soort": "portret",
+   "datum": "1956-01-06",
+   "bijschrift": "Abe Lenstra bezoekt VVV-speler Jan Klaassens.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "2943319",
+   "media": "2943327",
+   "soort": "portret",
+   "datum": "1956-01-06",
+   "bijschrift": "Abe Lenstra bezoekt VVV-speler Jan Klaassens.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "2971590",
+   "media": "2971596",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-09-23",
+   "bijschrift": "Spelmoment uit VVV – MVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1956-09-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ]
+  },
+  {
+   "gav_id": "2972130",
+   "media": "2972136",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-10-07",
+   "bijschrift": "Spelmoment uit VVV – Elinkwijk in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1956-10-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ]
+  },
+  {
+   "gav_id": "2973078",
+   "media": "2973084",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-11-18",
+   "bijschrift": "Politie begeleidt het verkeer voor, tijdens en na de wedstrijd VVV – Enschede.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ]
+  },
+  {
+   "gav_id": "2973090",
+   "media": "2973096",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-11-18",
+   "bijschrift": "Politie begeleidt het verkeer voor, tijdens en na de wedstrijd VVV – Enschede.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ]
+  },
+  {
+   "gav_id": "2973342",
+   "media": "2973348",
+   "soort": "portret",
+   "datum": "1956-12-12",
+   "bijschrift": "Faas Wilkes keert in 1956 terug naar Nederland en tekent bij VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    },
+    {
+     "type": "persoon",
+     "id": "faas-wilkes"
+    }
+   ]
+  },
+  {
+   "gav_id": "2973366",
+   "media": "2973372",
+   "soort": "portret",
+   "datum": "1956-12-27",
+   "bijschrift": "Het burgerlijk huwelijk van Jan Klaassens en Henny Drenth.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "2973390",
+   "media": "2973396",
+   "soort": "wedstrijdfoto",
+   "datum": "1956-12-26",
+   "bijschrift": "Spelmoment uit VVV – Enschede in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1956-12-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ]
+  },
+  {
+   "gav_id": "2974159",
+   "media": "2974165",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-02-10",
+   "bijschrift": "Piet Gubbels van VVV voor de wedstrijd VVV – Rapid JC in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-02-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-gubbels"
+    }
+   ]
+  },
+  {
+   "gav_id": "2974171",
+   "media": "2974177",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-02-10",
+   "bijschrift": "De wedstrijd VVV – Rapid JC.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-02-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ]
+  },
+  {
+   "gav_id": "2974267",
+   "media": "2974273",
+   "soort": "teamfoto",
+   "datum": "1957-01-07",
+   "bijschrift": "Het elftal van VVV vlak voor VVV – Eindhoven in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-01-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ]
+  },
+  {
+   "gav_id": "2974471",
+   "media": "2974477",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-02-24",
+   "bijschrift": "VVV – Feyenoord in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-02-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ]
+  },
+  {
+   "gav_id": "2974495",
+   "media": "2974501",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-02-24",
+   "bijschrift": "VVV – Feyenoord in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1957-02-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ]
+  },
+  {
+   "gav_id": "2974987",
+   "media": "2974993",
+   "soort": "wedstrijdfoto",
+   "datum": "1957-03-17",
+   "bijschrift": "VVV – BVV in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1956-1957"
+    }
+   ]
+  },
+  {
+   "gav_id": "2998225",
+   "media": "2998233",
+   "soort": "portret",
+   "datum": "1959-05-27",
+   "bijschrift": "Gijs Nass, voetballer bij VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    }
+   ]
+  },
+  {
+   "gav_id": "3011841",
+   "media": "3011849",
+   "soort": "portret",
+   "datum": "1960-10-03",
+   "bijschrift": "Huldiging van Jan Klaassens bij zijn 50e interland voor het Nederlands elftal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "3024270",
+   "media": "3024281",
+   "soort": "portret",
+   "datum": "1959-08-27",
+   "bijschrift": "Cor de Meulemeester, van 1959 tot 1962 midvoor van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    },
+    {
+     "type": "persoon",
+     "id": "cor-de-meulemeester"
+    }
+   ]
+  },
+  {
+   "gav_id": "3024322",
+   "media": "3024331",
+   "soort": "wedstrijdfoto",
+   "datum": "1959-08-23",
+   "bijschrift": "VVV – Sportclub Enschede in De Kraal. Op de achtergrond het klooster Bethanië.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1959-08-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    }
+   ]
+  },
+  {
+   "gav_id": "3024349",
+   "media": "3024357",
+   "soort": "wedstrijdfoto",
+   "datum": "1959-08-23",
+   "bijschrift": "VVV – Sportclub Enschede in De Kraal. Links het klooster Bethanië, rechts het (latere) café-restaurant De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1959-08-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    }
+   ]
+  },
+  {
+   "gav_id": "3024519",
+   "media": "3024528",
+   "soort": "wedstrijdfoto",
+   "datum": "1959-09-06",
+   "bijschrift": "10.000 toeschouwers hielden de adem in toen Hans Sleven en Kees Kerkum tijdens VVV – Feyenoord in een kopduel gewond raakten. Eddy Pieters Graafland ontfermde zich over de VVV'er, Kreyermaat over zijn aanvoerder. Beide ploegen haalden ongeschonden het einde.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1959-09-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    },
+    {
+     "type": "persoon",
+     "id": "hans-sleven"
+    }
+   ]
+  },
+  {
+   "gav_id": "3050530",
+   "media": "3050538",
+   "soort": "wedstrijdfoto",
+   "datum": "1961-07-22",
+   "bijschrift": "Gijs Nass (41) neemt afscheid van VVV. Voor de Intertoto-wedstrijd tegen het Zwitserse Grenchen wordt hij gehuldigd door voorzitter Dr. Tjen.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-07-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    },
+    {
+     "type": "persoon",
+     "id": "pico-tjen-tjauw-min"
+    }
+   ]
+  },
+  {
+   "gav_id": "3050547",
+   "media": "3050556",
+   "soort": "portret",
+   "datum": "1960-02-17",
+   "bijschrift": "Willy Kment, vanaf 1956 trainer van VVV; won met VVV in 1959 de KNVB-beker (4-1 tegen ADO). Vanaf maart 1960 bondscoach van Noorwegen.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    },
+    {
+     "type": "persoon",
+     "id": "willy-kment"
+    }
+   ]
+  },
+  {
+   "gav_id": "3057376",
+   "media": "3057386",
+   "soort": "wedstrijdfoto",
+   "datum": "1959-10-08",
+   "bijschrift": "Voor VVV – NAC wordt Gijs Nass in De Kraal gehuldigd voor 600 wedstrijden voor VVV. NAC-aanvoerder Kees Kuys overhandigt hem een surprise.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1959-11-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    }
+   ]
+  },
+  {
+   "gav_id": "3085439",
+   "media": "3085463",
+   "soort": "overig",
+   "datum": "1960-04-01",
+   "bijschrift": "FC VVV vertrekt op tournee naar Engeland (5 april Blackburn Rovers, 6 april Blackpool). Staand 5e van links Gijs Nass, 6e Jo van Daalen, 3e van rechts voorzitter Pico Tjen Tjauw Min. Zittend 2e van links Jan Schatorjé, 3e Jozef Theuws, 4e Jacky Cordang, rechts Herman Teeuwen.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    },
+    {
+     "type": "persoon",
+     "id": "herman-teeuwen"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-schatorje"
+    },
+    {
+     "type": "persoon",
+     "id": "jacky-cordang"
+    },
+    {
+     "type": "persoon",
+     "id": "jozef-theuws"
+    },
+    {
+     "type": "persoon",
+     "id": "jo-van-daalen"
+    },
+    {
+     "type": "persoon",
+     "id": "pico-tjen-tjauw-min"
+    }
+   ]
+  },
+  {
+   "gav_id": "3122207",
+   "media": "3122217",
+   "soort": "portret",
+   "datum": "1963-05-02",
+   "bijschrift": "Fritz Kleinheuer uit Mönchengladbach, de nieuwe trainer van VVV, in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1962-1963"
+    },
+    {
+     "type": "persoon",
+     "id": "fritz-kleinheuer"
+    }
+   ]
+  },
+  {
+   "gav_id": "3122252",
+   "media": "3122259",
+   "soort": "portret",
+   "datum": "1963-05-02",
+   "bijschrift": "Fritz Kleinheuer uit Mönchengladbach, de nieuwe trainer van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1962-1963"
+    },
+    {
+     "type": "persoon",
+     "id": "fritz-kleinheuer"
+    }
+   ]
+  },
+  {
+   "gav_id": "3128324",
+   "media": "3128336",
+   "soort": "portret",
+   "datum": "1963-07-18",
+   "bijschrift": "Spelers van VVV op de grasmat van De Kraal: Den Ouden en Frontrik. Geheel links Dick Schenkel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1963-1964"
+    },
+    {
+     "type": "persoon",
+     "id": "dick-schenkel"
+    }
+   ]
+  },
+  {
+   "gav_id": "3128477",
+   "media": "3128487",
+   "soort": "portret",
+   "datum": "1963-07-18",
+   "bijschrift": "Spelers van VVV op de grasmat van De Kraal: Den Ouden en Frontrik. Geheel links Dick Schenkel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1963-1964"
+    },
+    {
+     "type": "persoon",
+     "id": "dick-schenkel"
+    }
+   ]
+  },
+  {
+   "gav_id": "3136189",
+   "media": "3136198",
+   "soort": "portret",
+   "datum": "1955-02-06",
+   "bijschrift": "Herman Teeuwen, speler van VVV. Op de achtergrond café De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    },
+    {
+     "type": "persoon",
+     "id": "herman-teeuwen"
+    }
+   ]
+  },
+  {
+   "gav_id": "3136211",
+   "media": "3136219",
+   "soort": "portret",
+   "datum": "1955-02-06",
+   "bijschrift": "Dhr. Smit, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    },
+    {
+     "type": "persoon",
+     "id": "jenne-smit"
+    }
+   ]
+  },
+  {
+   "gav_id": "3136230",
+   "media": "3136238",
+   "soort": "portret",
+   "datum": "1955-02-06",
+   "bijschrift": "Wiel Heger, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    },
+    {
+     "type": "persoon",
+     "id": "wiel-heger"
+    }
+   ]
+  },
+  {
+   "gav_id": "3136249",
+   "media": "3136257",
+   "soort": "portret",
+   "datum": "1955-02-06",
+   "bijschrift": "Gijs Nass, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    }
+   ]
+  },
+  {
+   "gav_id": "3136268",
+   "media": "3136283",
+   "soort": "portret",
+   "datum": "1955-02-06",
+   "bijschrift": "Van den Hurk, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    },
+    {
+     "type": "persoon",
+     "id": "ton-van-den-hurk"
+    }
+   ]
+  },
+  {
+   "gav_id": "3151130",
+   "media": "3151143",
+   "soort": "wedstrijdfoto",
+   "datum": "1960-05-15",
+   "bijschrift": "Een fout van DOS-spil Hans Kraay leverde FC VVV in de laatste thuiswedstrijd een 3-2 zege op; Cor de Meulemeester en Hans Sleven scoorden voor 3500 toeschouwers. Actie van Harrie Heijnen en Cor de Meulemeester. VVV eindigde in 1959-60 als zesde in de Eredivisie.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1960-05-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    },
+    {
+     "type": "persoon",
+     "id": "hans-sleven"
+    },
+    {
+     "type": "persoon",
+     "id": "harrie-heijnen"
+    },
+    {
+     "type": "persoon",
+     "id": "cor-de-meulemeester"
+    }
+   ]
+  },
+  {
+   "gav_id": "3172891",
+   "media": "3172899",
+   "soort": "wedstrijdfoto",
+   "datum": "1960-06-06",
+   "bijschrift": "2000 toeschouwers zagen FC VVV met 2-3 verliezen van het Braziliaanse Cruzeiro. Actie van Jan van den Heuvel en Hans Sleven.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1960-06-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    },
+    {
+     "type": "persoon",
+     "id": "hans-sleven"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-van-den-heuvel"
+    }
+   ]
+  },
+  {
+   "gav_id": "3205327",
+   "media": "3205335",
+   "soort": "portret",
+   "datum": "1957-09-22",
+   "bijschrift": "Ton van den Hurk, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    },
+    {
+     "type": "persoon",
+     "id": "ton-van-den-hurk"
+    }
+   ]
+  },
+  {
+   "gav_id": "3205397",
+   "media": "3205409",
+   "soort": "portret",
+   "datum": "1957-09-22",
+   "bijschrift": "Jan Klaassens, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "3205430",
+   "media": "3205438",
+   "soort": "portret",
+   "datum": "1957-09-22",
+   "bijschrift": "Josef Theuws, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    },
+    {
+     "type": "persoon",
+     "id": "jozef-theuws"
+    }
+   ]
+  },
+  {
+   "gav_id": "3205453",
+   "media": "3205461",
+   "soort": "portret",
+   "datum": "1957-09-22",
+   "bijschrift": "Hay Lamberts, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    },
+    {
+     "type": "persoon",
+     "id": "hay-lamberts"
+    }
+   ]
+  },
+  {
+   "gav_id": "3205477",
+   "media": "3205485",
+   "soort": "portret",
+   "datum": "1957-09-22",
+   "bijschrift": "Jan Seelen, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-seelen"
+    }
+   ]
+  },
+  {
+   "gav_id": "3205496",
+   "media": "3205514",
+   "soort": "portret",
+   "datum": "1957-09-22",
+   "bijschrift": "Frans Swinkels, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ]
+  },
+  {
+   "gav_id": "3205525",
+   "media": "3205538",
+   "soort": "portret",
+   "datum": "1957-09-22",
+   "bijschrift": "Karl-Heinz Spikofski, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    },
+    {
+     "type": "persoon",
+     "id": "karl-heinz-spikofski"
+    }
+   ]
+  },
+  {
+   "gav_id": "3205558",
+   "media": "3205572",
+   "soort": "portret",
+   "datum": "1957-09-22",
+   "bijschrift": "Willy Erkens, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    },
+    {
+     "type": "persoon",
+     "id": "willy-erkens"
+    }
+   ]
+  },
+  {
+   "gav_id": "3205593",
+   "media": "3205601",
+   "soort": "portret",
+   "datum": "1957-09-22",
+   "bijschrift": "Sveinung Aarnseth van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    },
+    {
+     "type": "persoon",
+     "id": "sveinung-aarnseth"
+    }
+   ]
+  },
+  {
+   "gav_id": "3205641",
+   "media": "3205651",
+   "soort": "portret",
+   "datum": "1957-09-22",
+   "bijschrift": "Willy Kment, trainer van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    },
+    {
+     "type": "persoon",
+     "id": "willy-kment"
+    }
+   ]
+  },
+  {
+   "gav_id": "3209790",
+   "media": "3209799",
+   "soort": "overig",
+   "datum": "1957-11-10",
+   "bijschrift": "Derde van links: trainer Elek Schwartz op de tribune van De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1957-1958"
+    }
+   ]
+  },
+  {
+   "gav_id": "3229000",
+   "media": "3229011",
+   "soort": "portret",
+   "datum": "1965-04-23",
+   "bijschrift": "Het huwelijk van VVV-speler Harrie Heijnen met Riet Meurink in de St. Josephkerk (Tegelen).",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1964-1965"
+    },
+    {
+     "type": "persoon",
+     "id": "harrie-heijnen"
+    }
+   ]
+  },
+  {
+   "gav_id": "3253913",
+   "media": "3253922",
+   "soort": "overig",
+   "datum": "1965-08-14",
+   "bijschrift": "VVV in training.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1965-1966"
+    }
+   ]
+  },
+  {
+   "gav_id": "3253976",
+   "media": "3253992",
+   "soort": "overig",
+   "datum": "1965-08-14",
+   "bijschrift": "VVV in training. Links op de achtergrond een deel van café De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1965-1966"
+    }
+   ]
+  },
+  {
+   "gav_id": "3268730",
+   "media": "3277960",
+   "soort": "overig",
+   "datum": "1954-07-01",
+   "bijschrift": "De ingang van De Kraal is met prikkeldraad afgesloten vanwege een juridisch conflict tussen de eigenaren en VVV. Sportclub Venlo '54 wilde het veld huren voor een veel hogere prijs. VVV vocht dat met succes aan, al ging de huur van 1000 naar 3000 gulden.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    }
+   ]
+  },
+  {
+   "gav_id": "3290764",
+   "media": "3290772",
+   "soort": "portret",
+   "datum": "1967-05-03",
+   "bijschrift": "Jan Klaassens in zijn sigarenzaak in Venlo.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1966-1967"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "3290785",
+   "media": "3290804",
+   "soort": "portret",
+   "datum": "1967-05-03",
+   "bijschrift": "Jan Klaassens in zijn sigarenzaak in Venlo.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1966-1967"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "3292572",
+   "media": "3292580",
+   "soort": "portret",
+   "datum": "1967-05-07",
+   "bijschrift": "Huldiging van Jan Klaassens.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1966-1967"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "3292593",
+   "media": "3292612",
+   "soort": "portret",
+   "datum": "1967-05-07",
+   "bijschrift": "Huldiging van Jan Klaassens.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1966-1967"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "3323446",
+   "media": "3323454",
+   "soort": "portret",
+   "datum": "1968-02-24",
+   "bijschrift": "De 36-jarige jubilerende aanvoerder Frans Swinkels kreeg van zijn medespelers een schommelstoel, waarop hij ter plekke plaatsnam, terwijl het publiek 'Slièp oet' zong.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1967-1968"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ]
+  },
+  {
+   "gav_id": "3324751",
+   "media": "3324908",
+   "soort": "portret",
+   "datum": "1968-04-06",
+   "bijschrift": "Dr. P. Tjen bij de receptie voor zijn 25-jarig jubileum als internist in het St. Josephziekenhuis. Dr. Tjen was ook clubarts van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1967-1968"
+    },
+    {
+     "type": "persoon",
+     "id": "pico-tjen-tjauw-min"
+    }
+   ]
+  },
+  {
+   "gav_id": "3324919",
+   "media": "3324927",
+   "soort": "portret",
+   "datum": "1968-04-06",
+   "bijschrift": "Dr. P. Tjen bij de receptie voor zijn 25-jarig jubileum als internist in het St. Josephziekenhuis. Dr. Tjen was ook clubarts van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1967-1968"
+    },
+    {
+     "type": "persoon",
+     "id": "pico-tjen-tjauw-min"
+    }
+   ]
+  },
+  {
+   "gav_id": "3324938",
+   "media": "3324946",
+   "soort": "portret",
+   "datum": "1968-04-06",
+   "bijschrift": "Dr. P. Tjen bij de receptie voor zijn 25-jarig jubileum als internist in het St. Josephziekenhuis. Dr. Tjen was ook clubarts van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1967-1968"
+    },
+    {
+     "type": "persoon",
+     "id": "pico-tjen-tjauw-min"
+    }
+   ]
+  },
+  {
+   "gav_id": "3326112",
+   "media": "3326120",
+   "soort": "wedstrijdfoto",
+   "datum": "1967-07-29",
+   "bijschrift": "Jan Klaassens neemt afscheid van VVV: in de 50e minuut van de vriendschappelijke wedstrijd tegen PSV stapt hij uit het veld, onder ovationeel applaus van 5000 toeschouwers.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1967-07-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "1967-1968"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "3326227",
+   "media": "3326240",
+   "soort": "wedstrijdfoto",
+   "datum": "1967-07-29",
+   "bijschrift": "Afscheid van Jan Klaassens tegen PSV in De Kraal. Bloemen van PSV-aanvoerder Daan Schrijvers.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1967-07-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "1967-1968"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "3326277",
+   "media": "3326306",
+   "soort": "wedstrijdfoto",
+   "datum": "1967-07-29",
+   "bijschrift": "Afscheid van Jan Klaassens tegen PSV in De Kraal. De tot tranen bewogen Klaassens krijgt veel handen toen hij het veld verliet.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1967-07-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "1967-1968"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "3332627",
+   "media": "3332635",
+   "soort": "portret",
+   "datum": "1968-11-29",
+   "bijschrift": "Huwelijk van VVV-speler Jan Verbong in Velden.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1968-1969"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-verbong"
+    }
+   ]
+  },
+  {
+   "gav_id": "3332648",
+   "media": "3332656",
+   "soort": "portret",
+   "datum": "1968-11-29",
+   "bijschrift": "Huwelijk van VVV-speler Jan Verbong in Velden.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1968-1969"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-verbong"
+    }
+   ]
+  },
+  {
+   "gav_id": "3355426",
+   "media": "3355436",
+   "soort": "wedstrijdfoto",
+   "datum": "1954-03-07",
+   "bijschrift": "Nederland – Engeland (amateurs) in De Kuip. Derde van links: Jan Klaassens.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1953-1954"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "3355765",
+   "media": "3355775",
+   "soort": "portret",
+   "datum": "1969-07-30",
+   "bijschrift": "Huwelijk van VVV-speler Don Burhenne in Blerick. Burhenne speelde van 1963 tot 1973 voor VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1969-1970"
+    },
+    {
+     "type": "persoon",
+     "id": "don-burhenne"
+    }
+   ]
+  },
+  {
+   "gav_id": "3356249",
+   "media": "3356261",
+   "soort": "overig",
+   "datum": "1969-06-07",
+   "bijschrift": "VVV-voetballer Harrie Heynen en de Venlose tenor Willy Caron.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1968-1969"
+    }
+   ]
+  },
+  {
+   "gav_id": "3358810",
+   "media": "3358818",
+   "soort": "wedstrijdfoto",
+   "datum": "1969-08-17",
+   "bijschrift": "VVV opende de competitie met 1-0 tegen ZFC. Voor 4000 toeschouwers grendelden Huub Vercoulen en Huub Schuurs het doel af, zodat doelman Teeuwen niet in actie hoefde te komen.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1969-08-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "1969-1970"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-vercoulen"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-schuurs"
+    },
+    {
+     "type": "persoon",
+     "id": "mat-teeuwen"
+    }
+   ]
+  },
+  {
+   "gav_id": "3394535",
+   "media": "3394543",
+   "soort": "portret",
+   "datum": "1970-11-22",
+   "bijschrift": "Huldiging van André Orval van VVV. Op de achtergrond café De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1970-1971"
+    },
+    {
+     "type": "persoon",
+     "id": "andre-orval"
+    }
+   ]
+  },
+  {
+   "gav_id": "3394554",
+   "media": "3394562",
+   "soort": "portret",
+   "datum": "1970-11-22",
+   "bijschrift": "Huldiging van André Orval van VVV. Op de achtergrond het klooster Bethanië.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1970-1971"
+    },
+    {
+     "type": "persoon",
+     "id": "andre-orval"
+    }
+   ]
+  },
+  {
+   "gav_id": "3394588",
+   "media": "3394596",
+   "soort": "overig",
+   "datum": "1970-11-22",
+   "bijschrift": "De oostzijde van stadion De Kraal. Rechts café De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1970-1971"
+    }
+   ]
+  },
+  {
+   "gav_id": "3394607",
+   "media": "3394619",
+   "soort": "overig",
+   "datum": "1970-11-22",
+   "bijschrift": "Het doel aan de oostzijde van De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1970-1971"
+    }
+   ]
+  },
+  {
+   "gav_id": "3394630",
+   "media": "3394638",
+   "soort": "overig",
+   "datum": "1970-11-22",
+   "bijschrift": "Het doel aan de westzijde van De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1970-1971"
+    }
+   ]
+  },
+  {
+   "gav_id": "3414686",
+   "media": "25106566",
+   "soort": "wedstrijdfoto",
+   "datum": "1972",
+   "bijschrift": "Het nieuwe stadion De Koel, aangelegd in 1971 door de Stichting Bouw Voetbalstadion Kleine Heide. Eerste wedstrijd zondag 19 maart 1972, FC VVV – SC Cambuur 1-1; officiële opening op 14 december 1974.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "3415003",
+   "media": "3415015",
+   "soort": "overig",
+   "datum": "1972",
+   "bijschrift": "Het nieuwe stadion De Koel (1972).",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "3415026",
+   "media": "3415036",
+   "soort": "overig",
+   "datum": "1972",
+   "bijschrift": "Het nieuwe stadion De Koel (1972).",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "3430782",
+   "media": "3430790",
+   "soort": "teamfoto",
+   "datum": "1970-07-23",
+   "bijschrift": "Elftalfoto van VVV in De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1970-1971"
+    }
+   ]
+  },
+  {
+   "gav_id": "3436516",
+   "media": "3436524",
+   "soort": "overig",
+   "datum": "1972-01-26",
+   "bijschrift": "Keuring van stadion De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1971-1972"
+    }
+   ]
+  },
+  {
+   "gav_id": "3436638",
+   "media": "3436646",
+   "soort": "overig",
+   "datum": "1972-01-26",
+   "bijschrift": "Keuring van stadion De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1971-1972"
+    }
+   ]
+  },
+  {
+   "gav_id": "3436681",
+   "media": "3436689",
+   "soort": "overig",
+   "datum": "1972-01-26",
+   "bijschrift": "Keuring van stadion De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1971-1972"
+    }
+   ]
+  },
+  {
+   "gav_id": "3460929",
+   "media": "3460937",
+   "soort": "overig",
+   "datum": "1971-07-27",
+   "bijschrift": "Harry Heinen (oud-speler van VVV) in het tenue van het Nederlands elftal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1971-1972"
+    }
+   ]
+  },
+  {
+   "gav_id": "3501362",
+   "media": "3501381",
+   "soort": "portret",
+   "datum": "1973-01",
+   "bijschrift": "Oud-VVV'er Herman Teeuwen, werkzaam als conciërge.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1972-1973"
+    },
+    {
+     "type": "persoon",
+     "id": "herman-teeuwen"
+    }
+   ]
+  },
+  {
+   "gav_id": "3515276",
+   "media": "3515284",
+   "soort": "portret",
+   "datum": "1973-02",
+   "bijschrift": "VVV-trainer Rob Baan, in 1972 aangesteld bij eerstedivisionist FC VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1972-1973"
+    },
+    {
+     "type": "persoon",
+     "id": "rob-baan"
+    }
+   ]
+  },
+  {
+   "gav_id": "3524756",
+   "media": "3524758",
+   "soort": "wedstrijdfoto",
+   "datum": "1973-04-01",
+   "bijschrift": "Prins Jeu I (Jeu Sprengers) van carnavalsvereniging Jocus verricht de aftrap van een wedstrijd van VVV in De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1972-1973"
+    },
+    {
+     "type": "persoon",
+     "id": "jeu-sprengers"
+    }
+   ]
+  },
+  {
+   "gav_id": "3575338",
+   "media": "3575375",
+   "soort": "portret",
+   "datum": "1974-03",
+   "bijschrift": "VVV-speler Jan Verbong in het St. Josephziekenhuis.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1973-1974"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-verbong"
+    }
+   ]
+  },
+  {
+   "gav_id": "3614061",
+   "media": "3614078",
+   "soort": "teamfoto",
+   "datum": "1974-07",
+   "bijschrift": "Elftal van VVV met trainer Rob Baan.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1974-1975"
+    },
+    {
+     "type": "persoon",
+     "id": "rob-baan"
+    }
+   ]
+  },
+  {
+   "gav_id": "3632668",
+   "media": "3632679",
+   "soort": "overig",
+   "datum": "1973-09",
+   "bijschrift": "Het vroegere stadion De Kraal, met de entree.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1973-1974"
+    }
+   ]
+  },
+  {
+   "gav_id": "3632743",
+   "media": "3632751",
+   "soort": "overig",
+   "datum": "1973-09",
+   "bijschrift": "Het vroegere stadion De Kraal, met op de achtergrond café De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1973-1974"
+    }
+   ]
+  },
+  {
+   "gav_id": "3632971",
+   "media": "3632979",
+   "soort": "overig",
+   "datum": "1973-09",
+   "bijschrift": "Het vroegere stadion De Kraal, met de entree.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1973-1974"
+    }
+   ]
+  },
+  {
+   "gav_id": "3633014",
+   "media": "3633022",
+   "soort": "overig",
+   "datum": "1973-09",
+   "bijschrift": "Het vroegere stadion De Kraal.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1973-1974"
+    }
+   ]
+  },
+  {
+   "gav_id": "3633112",
+   "media": "3633120",
+   "soort": "overig",
+   "datum": "1973-09",
+   "bijschrift": "Het vroegere stadion De Kraal, met de hoofdtribune.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1973-1974"
+    }
+   ]
+  },
+  {
+   "gav_id": "3633155",
+   "media": "3633163",
+   "soort": "overig",
+   "datum": "1973-09",
+   "bijschrift": "Het vroegere stadion De Kraal, met een trap naar de staantribunes.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1973-1974"
+    }
+   ]
+  },
+  {
+   "gav_id": "3633342",
+   "media": "3633359",
+   "soort": "overig",
+   "datum": "1973-09",
+   "bijschrift": "Het vroegere stadion De Kraal, de achterkant van de hoofdtribune.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1973-1974"
+    }
+   ]
+  },
+  {
+   "gav_id": "3633395",
+   "media": "3633403",
+   "soort": "overig",
+   "datum": "1973-09",
+   "bijschrift": "Het vroegere stadion De Kraal, gezien vanaf de hoofdtribune.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1973-1974"
+    }
+   ]
+  },
+  {
+   "gav_id": "3642367",
+   "media": "3642375",
+   "soort": "overig",
+   "datum": "1974-04",
+   "bijschrift": "Stadion De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1973-1974"
+    }
+   ]
+  },
+  {
+   "gav_id": "3664246",
+   "media": "3664254",
+   "soort": "wedstrijdfoto",
+   "datum": "1974-08-04",
+   "bijschrift": "Oefenwedstrijd FC VVV – Leicester City (1-3) in De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1974-08-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "1974-1975"
+    }
+   ]
+  },
+  {
+   "gav_id": "3677912",
+   "media": "3677920",
+   "soort": "portret",
+   "datum": "1974",
+   "bijschrift": "Marinus van Dinter, middenvelder van VVV (1974-1977).",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "marinus-van-dinter"
+    }
+   ]
+  },
+  {
+   "gav_id": "3678032",
+   "media": "3678040",
+   "soort": "overig",
+   "datum": "1974",
+   "bijschrift": "Marinus van Dinter van VVV; rechts trainer Rob Baan.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "marinus-van-dinter"
+    },
+    {
+     "type": "persoon",
+     "id": "rob-baan"
+    }
+   ]
+  },
+  {
+   "gav_id": "3678074",
+   "media": "3678082",
+   "soort": "overig",
+   "datum": "1974",
+   "bijschrift": "Marinus van Dinter van VVV; links Huub Schuurs.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "huub-schuurs"
+    },
+    {
+     "type": "persoon",
+     "id": "marinus-van-dinter"
+    }
+   ]
+  },
+  {
+   "gav_id": "3685977",
+   "media": "3685995",
+   "soort": "portret",
+   "datum": null,
+   "bijschrift": "Eddy Sobczak, keeper van VVV van 1974 tot 1981.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "eddy-sobczak"
+    }
+   ]
+  },
+  {
+   "gav_id": "3686028",
+   "media": "3686036",
+   "soort": "portret",
+   "datum": null,
+   "bijschrift": "Eddy Sobczak, keeper van VVV van 1974 tot 1981, voor stadion De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "eddy-sobczak"
+    }
+   ]
+  },
+  {
+   "gav_id": "3711052",
+   "media": "3711062",
+   "soort": "wedstrijdfoto",
+   "datum": "1975",
+   "bijschrift": "'Zwartkijkers' bij een wedstrijd van VVV in De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "3711128",
+   "media": "3711136",
+   "soort": "wedstrijdfoto",
+   "datum": "1975",
+   "bijschrift": "'Zwartkijkers' bij een wedstrijd van VVV in De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "3716877",
+   "media": "3716893",
+   "soort": "portret",
+   "datum": "1974-08",
+   "bijschrift": "Mikan Jovanovic, spits van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1974-1975"
+    },
+    {
+     "type": "persoon",
+     "id": "mikan-jovanovic"
+    }
+   ]
+  },
+  {
+   "gav_id": "3717817",
+   "media": "3807179",
+   "soort": "overig",
+   "datum": "1975",
+   "bijschrift": "Huub Vercoulen, Albert van der Weide (midden) en Huub Schuurs (rechts) van VVV voor stadion De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "huub-vercoulen"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-schuurs"
+    },
+    {
+     "type": "persoon",
+     "id": "albert-van-der-weide"
+    }
+   ]
+  },
+  {
+   "gav_id": "3717869",
+   "media": "3717871",
+   "soort": "portret",
+   "datum": "1975",
+   "bijschrift": "Jan Verbong, voetballer bij VVV van 1964 tot 1977.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "jan-verbong"
+    }
+   ]
+  },
+  {
+   "gav_id": "3810617",
+   "media": "3810619",
+   "soort": "portret",
+   "datum": "1975-12",
+   "bijschrift": "Mikan Jovanovic (VVV 1973-1980).",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "mikan-jovanovic"
+    }
+   ]
+  },
+  {
+   "gav_id": "3810785",
+   "media": "3810787",
+   "soort": "portret",
+   "datum": "1975-12",
+   "bijschrift": "Mikan Jovanovic (VVV 1973-1980).",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "mikan-jovanovic"
+    }
+   ]
+  },
+  {
+   "gav_id": "3816130",
+   "media": "3816132",
+   "soort": "portret",
+   "datum": "1975-12",
+   "bijschrift": "Jo van Daalen, voorzitter van VVV (1955-1959 en 1964-1966).",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "jo-van-daalen"
+    }
+   ]
+  },
+  {
+   "gav_id": "3842565",
+   "media": "3842604",
+   "soort": "overig",
+   "datum": "1976-03",
+   "bijschrift": "In stadion De Koel werd een elektronische klok geplaatst.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ]
+  },
+  {
+   "gav_id": "3848636",
+   "media": "3848645",
+   "soort": "teamfoto",
+   "datum": "1976",
+   "bijschrift": "Het VVV-bestuur verzette zich tegen een tussentijdse wijziging van het competitieschema; bondsbestuurslid Dingeman Stoop en competitieleider Jan Huybregts kwamen naar Venlo voor overleg.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "3854981",
+   "media": "3855304",
+   "soort": "overig",
+   "datum": "1976-06",
+   "bijschrift": "Slopende dagen aan het einde van de competitie: masseur Jan van Dijk behandelt middenvelder Piet Pala.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-pala"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-van-dijk"
+    }
+   ]
+  },
+  {
+   "gav_id": "3855662",
+   "media": "3855670",
+   "soort": "wedstrijdfoto",
+   "datum": "1976-06",
+   "bijschrift": "Rij bij de sigarenzaak van Jan Klaassens voor de voorverkoop van FC VVV – FC Barcelona.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    }
+   ]
+  },
+  {
+   "gav_id": "3956009",
+   "media": "3956011",
+   "soort": "portret",
+   "datum": "1976",
+   "bijschrift": "Rob Monnée (FC VVV) in De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "rob-monnee"
+    }
+   ]
+  },
+  {
+   "gav_id": "3965765",
+   "media": "3965773",
+   "soort": "portret",
+   "datum": "1976-06",
+   "bijschrift": "Daags na het promotiefeest wordt aanvoerder en doelman Eddy Sobczak door de supportersclub uitgeroepen tot speler van het jaar.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "eddy-sobczak"
+    }
+   ]
+  },
+  {
+   "gav_id": "3971361",
+   "media": "3971369",
+   "soort": "portret",
+   "datum": "1976-06",
+   "bijschrift": "Jeu Sprengers wordt in 1976 penningmeester van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "jeu-sprengers"
+    }
+   ]
+  },
+  {
+   "gav_id": "3982614",
+   "media": "3982623",
+   "soort": "teamfoto",
+   "datum": "1976-07",
+   "bijschrift": "Teamfoto van FC VVV voor het nieuwe seizoen in de Eredivisie. Staand v.l.n.r.: Jan van Dijk (masseur), Ben Engelen (inspiciënt), Huub Vercoulen, Mikan Jovanovic, Jacques Hermans, Albert van der Weide, Eddy Sobczak, Jochen Vieten, Gerrie van Rosmalen, Kurt Rettkowski, Gerrit Kramer, Rob Baan (trainer) en Ton van Veggel (masseur). Gehurkt: Martin van de Tillaar, Jos Klingen, Stevan Kurcinac, Joop de Klerk, Piet Pala, Jan Verbong, Marinus van Dinter en Gerrie de Jonge. Rob Monnée ontbreekt.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-verbong"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-vercoulen"
+    },
+    {
+     "type": "persoon",
+     "id": "jacques-hermans"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-pala"
+    },
+    {
+     "type": "persoon",
+     "id": "joop-de-klerk"
+    },
+    {
+     "type": "persoon",
+     "id": "gerrit-kramer"
+    },
+    {
+     "type": "persoon",
+     "id": "albert-van-der-weide"
+    },
+    {
+     "type": "persoon",
+     "id": "mikan-jovanovic"
+    },
+    {
+     "type": "persoon",
+     "id": "eddy-sobczak"
+    },
+    {
+     "type": "persoon",
+     "id": "marinus-van-dinter"
+    },
+    {
+     "type": "persoon",
+     "id": "jos-klingen"
+    },
+    {
+     "type": "persoon",
+     "id": "kurt-rettkowski"
+    },
+    {
+     "type": "persoon",
+     "id": "rob-monnee"
+    },
+    {
+     "type": "persoon",
+     "id": "gerrie-de-jonge"
+    },
+    {
+     "type": "persoon",
+     "id": "jochen-vieten"
+    },
+    {
+     "type": "persoon",
+     "id": "rob-baan"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-van-dijk"
+    },
+    {
+     "type": "persoon",
+     "id": "marty-van-den-tillaar"
+    },
+    {
+     "type": "persoon",
+     "id": "stefan-kurcinac"
+    },
+    {
+     "type": "persoon",
+     "id": "ger-van-rosmalen"
+    }
+   ]
+  },
+  {
+   "gav_id": "3992191",
+   "media": "3992218",
+   "soort": "overig",
+   "datum": "1975-07-01",
+   "bijschrift": "'Koelie', de mascotte van FC VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ]
+  },
+  {
+   "gav_id": "4010185",
+   "media": "4010195",
+   "soort": "overig",
+   "datum": "1976",
+   "bijschrift": "Verbouwing van stadion De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "4010239",
+   "media": "4010247",
+   "soort": "overig",
+   "datum": "1976",
+   "bijschrift": "Verbouwing van stadion De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "4033525",
+   "media": "4033544",
+   "soort": "portret",
+   "datum": "1976",
+   "bijschrift": "Eddy Sobczak van VVV opgenomen in het St. Josephziekenhuis.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "eddy-sobczak"
+    }
+   ]
+  },
+  {
+   "gav_id": "4047601",
+   "media": "4047609",
+   "soort": "wedstrijdfoto",
+   "datum": "1976-08",
+   "bijschrift": "Johan Cruijff en Huub Vercoulen bij de aftrap van de vriendschappelijke wedstrijd FC VVV – FC Barcelona in De Koel. Barcelona kwam voor tachtigduizend gulden; voorzitter dr. Jan Hovers tekende het contract.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-vercoulen"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-hovers"
+    }
+   ]
+  },
+  {
+   "gav_id": "4047739",
+   "media": "4047749",
+   "soort": "wedstrijdfoto",
+   "datum": "1976-08",
+   "bijschrift": "Gerrie van Rosmalen en Johan Cruijff bij de aftrap van FC VVV – FC Barcelona in De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    },
+    {
+     "type": "persoon",
+     "id": "ger-van-rosmalen"
+    }
+   ]
+  },
+  {
+   "gav_id": "4047818",
+   "media": "4047826",
+   "soort": "wedstrijdfoto",
+   "datum": "1976-08",
+   "bijschrift": "Jacques Hermans en Johan Cruijff bij de aftrap van FC VVV – FC Barcelona in De Koel.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    },
+    {
+     "type": "persoon",
+     "id": "jacques-hermans"
+    }
+   ]
+  },
+  {
+   "gav_id": "4108406",
+   "media": "4111211",
+   "soort": "wedstrijdfoto",
+   "datum": "1977-05-08",
+   "bijschrift": "Vreugde in De Koel nadat FC VVV Feyenoord op 2-0 achterstand had gezet. 20.000 toeschouwers zagen Kurcinac en Pala scoren.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-05-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    },
+    {
+     "type": "persoon",
+     "id": "stefan-kurcinac"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-pala"
+    }
+   ]
+  },
+  {
+   "gav_id": "4147817",
+   "media": "4147825",
+   "soort": "portret",
+   "datum": "1978",
+   "bijschrift": "Jan Verbong, buitenspeler van FC VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "jan-verbong"
+    }
+   ]
+  },
+  {
+   "gav_id": "4171342",
+   "media": "4171543",
+   "soort": "wedstrijdfoto",
+   "datum": "1977",
+   "bijschrift": "Lorenz Hilkes, in 1973-74 door Borussia Mönchengladbach verhuurd aan FC VVV, waar hij 14 doelpunten in 21 wedstrijden maakte.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "lorenz-hilkes"
+    }
+   ]
+  },
+  {
+   "gav_id": "4176995",
+   "media": "4177003",
+   "soort": "portret",
+   "datum": "1978",
+   "bijschrift": "Oud-speler Mikan Jovanovic met gezin.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "mikan-jovanovic"
+    }
+   ]
+  },
+  {
+   "gav_id": "4283764",
+   "media": "4283770",
+   "soort": "teamfoto",
+   "datum": "1978-10-03",
+   "bijschrift": "Het bestuur van FC VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1978-1979"
+    }
+   ]
+  },
+  {
+   "gav_id": "4294881",
+   "media": "4294936",
+   "soort": "portret",
+   "datum": "1978-10-09",
+   "bijschrift": "Jan Hovers, oud-voorzitter van FC VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1978-1979"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-hovers"
+    }
+   ]
+  },
+  {
+   "gav_id": "4328262",
+   "media": "4328264",
+   "soort": "portret",
+   "datum": "1978",
+   "bijschrift": "Voorzitter Jan Gerits van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "jan-gerits"
+    }
+   ]
+  },
+  {
+   "gav_id": "4328413",
+   "media": "4328415",
+   "soort": "portret",
+   "datum": "1978",
+   "bijschrift": "Voorzitter Jan Gerits van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "jan-gerits"
+    }
+   ]
+  },
+  {
+   "gav_id": "4339561",
+   "media": "4339567",
+   "soort": "portret",
+   "datum": "1979",
+   "bijschrift": "Stanley Bish, van 1978 tot 1981 speler van FC VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "stanley-bish"
+    }
+   ]
+  },
+  {
+   "gav_id": "4430463",
+   "media": "4430465",
+   "soort": "portret",
+   "datum": "1979-08-10",
+   "bijschrift": "VVV-doelman Jochen Vieten opent een indianendorp in Blerick dat ruim 500 vakantievierders bouwden.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1979-1980"
+    },
+    {
+     "type": "persoon",
+     "id": "jochen-vieten"
+    }
+   ]
+  },
+  {
+   "gav_id": "4430728",
+   "media": "4430730",
+   "soort": "portret",
+   "datum": "1979-08-10",
+   "bijschrift": "VVV-doelman Jochen Vieten opent een indianendorp in Blerick dat ruim 500 vakantievierders bouwden.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1979-1980"
+    },
+    {
+     "type": "persoon",
+     "id": "jochen-vieten"
+    }
+   ]
+  },
+  {
+   "gav_id": "4430892",
+   "media": "4430894",
+   "soort": "teamfoto",
+   "datum": "1979-08-10",
+   "bijschrift": "VVV voetbalteam seizoen 1979-1980.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1979-1980"
+    }
+   ]
+  },
+  {
+   "gav_id": "4474121",
+   "media": "4474127",
+   "soort": "portret",
+   "datum": "1950-12",
+   "bijschrift": "Jo van Daalen (1895-1979), voorzitter van VVV (1955-1959 en 1964-1966).",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1950-1951"
+    },
+    {
+     "type": "persoon",
+     "id": "jo-van-daalen"
+    }
+   ]
+  },
+  {
+   "gav_id": "4896044",
+   "media": "4896063",
+   "soort": "portret",
+   "datum": "1979-08-01",
+   "bijschrift": "Jan Hovers, voorzitter van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1979-1980"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-hovers"
+    }
+   ]
+  },
+  {
+   "gav_id": "4899906",
+   "media": "4899959",
+   "soort": "overig",
+   "datum": "1971-04-01",
+   "bijschrift": "Tribunebouw in het nieuwe stadion van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1970-1971"
+    }
+   ]
+  },
+  {
+   "gav_id": "4900049",
+   "media": "4900061",
+   "soort": "overig",
+   "datum": "1971-04-01",
+   "bijschrift": "Tribunebouw in het nieuwe stadion van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1970-1971"
+    }
+   ]
+  },
+  {
+   "gav_id": "4908368",
+   "media": "4908485",
+   "soort": "portret",
+   "datum": "1980",
+   "bijschrift": "Heinz Mostert (Grevenbroich, 1949) speelde vanaf 1980 drie seizoenen voor FC VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "heinz-mostert"
+    }
+   ]
+  },
+  {
+   "gav_id": "4908554",
+   "media": "4908562",
+   "soort": "overig",
+   "datum": "1980-07-01",
+   "bijschrift": "Voorzitter Huub van Aken (links) van VVV en Heinz Mostert.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1980-1981"
+    },
+    {
+     "type": "persoon",
+     "id": "heinz-mostert"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-van-aken"
+    }
+   ]
+  },
+  {
+   "gav_id": "5473260",
+   "media": "5473268",
+   "soort": "overig",
+   "datum": "1981",
+   "bijschrift": "Wethouder Billekens stelt de lichtinstallatie van stadion De Koel in bedrijf.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "5815120",
+   "media": "5815149",
+   "soort": "portret",
+   "datum": "1982-02",
+   "bijschrift": "Wiel Teeuwen (links), oud-speler en later scout van VVV, met trainer Sef Vergoossen.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1981-1982"
+    },
+    {
+     "type": "persoon",
+     "id": "sef-vergoossen"
+    }
+   ]
+  },
+  {
+   "gav_id": "8774331",
+   "media": "8774438",
+   "soort": "portret",
+   "datum": "1982-03",
+   "bijschrift": "Gerry van Rosmalen, speler van VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1981-1982"
+    },
+    {
+     "type": "persoon",
+     "id": "ger-van-rosmalen"
+    }
+   ]
+  },
+  {
+   "gav_id": "9092170",
+   "media": "9092216",
+   "soort": "overig",
+   "datum": "1982-09",
+   "bijschrift": "Na negen uur competitievoetbal boekte FC VVV de eerste zege van 1982-83: 3-1 tegen koploper Cambuur.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1982-1983"
+    }
+   ]
+  },
+  {
+   "gav_id": "9128519",
+   "media": "9128575",
+   "soort": "wedstrijdfoto",
+   "datum": "1982",
+   "bijschrift": "FC VVV – Heerenveen in De Koel. Links: John Taihutu.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "9128633",
+   "media": "9128677",
+   "soort": "wedstrijdfoto",
+   "datum": "1982",
+   "bijschrift": "FC VVV – Heerenveen in De Koel. In het midden John Taihutu van FC VVV.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": []
+  },
+  {
+   "gav_id": "25102685",
+   "media": "25102096",
+   "soort": "portret",
+   "datum": "1989-03-17",
+   "bijschrift": "Jeu Sprengers (1938-2008), van 1976 penningmeester en van 1981 tot 1990 voorzitter van FC VVV, later voorzitter van de KNVB.",
+   "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1988-1989"
+    },
+    {
+     "type": "persoon",
+     "id": "jeu-sprengers"
+    }
+   ]
+  }
+ ]
+}
