@@ -2263,7 +2263,6 @@
    "thumb": "thumb/b0140.jpg",
    "origineel": "originelen/b0140.mp4",
    "soort": "video",
-   "status": "te_beschrijven",
    "aangeleverd_als": "VVV - Roda 1-2 76-77.mp4",
    "toegevoegd": "2026-12-06",
    "sha256": "3828eee68621b90f8a683ea364582dc6fe0b76589eb77d9f1eb75ab2f0ab538a",
@@ -2272,7 +2271,20 @@
     "hoog": 480,
     "duur_s": 529.3
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-08-22",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    }
+   ],
+   "datum": "1976-08-22",
+   "bijschrift": "Filmbeelden van FC VVV – Roda JC (1-2), eredivisie, 22 augustus 1976 in De Koel (ruim 9 minuten). Doelpunten: Dick Nanninga 0-1, Stefan Kurcinac 1-1, Gerard van der Lem 1-2.",
+   "bron": "Filmbeelden, herkomst nog aan te vullen"
   }
  ]
 }
