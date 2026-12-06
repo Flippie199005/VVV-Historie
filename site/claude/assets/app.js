@@ -265,7 +265,7 @@ function pSeizoenDeel(sn,dk,tab){
   return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/seizoenen">Seizoenen</a></p><h1 tabindex="-1">Seizoen ${esc(sn)}</h1><p class="labels">${labTags(s.lab||D.labels[sn])}</p>${keuze}<p class="sub">${sub}</p>${x.notitie?`<p class="small">${esc(x.notitie)}</p>`:''}<div class="kpis">${k.join('')}</div>${nav}</div></section>
   <div class="wrap">${teamFoto(sn)}${tabs([[Ud(sn,dk,''),'Wedstrijden en stand',''],[Ud(sn,dk,'selectie'),'Selectie','selectie']],tab||'')}${body}</div>`;
 }
-function standBlock(t,title){return `<section class="sec"><h2>${title}</h2><div class="scroll"><table class="stand"><thead><tr><th scope="col" class="n">#</th><th scope="col">Club</th><th scope="col" class="n">Gs</th><th scope="col" class="n">W</th><th scope="col" class="n">G</th><th scope="col" class="n">V</th><th scope="col" class="n hide-s">Doelsaldo</th><th scope="col" class="n">Ptn</th></tr></thead><tbody>${t.rows.map(r=>`<tr${r[9]?' class="me"':''}><td class="n">${esc(r[0]||'–')}</td><td><span class="clubcell">${badge(r[1])}${r[9]?`<b>${esc(r[1])}</b>`:OBY[r[1]]?clink(r[1]):esc(r[1])}</span></td><td class="n">${r[2]}</td><td class="n">${r[3]}</td><td class="n">${r[4]}</td><td class="n">${r[5]}</td><td class="n hide-s">${r[6]}-${r[7]}</td><td class="n"><b>${esc(r[8])}</b></td></tr>`).join('')}</tbody></table></div>${puntenNoot(t.rows)}${t.src?`<p class="small muted">Stand: ${esc(t.src)}</p>`:''}${t.notitie?`<p class="small muted">${esc(t.notitie)}</p>`:''}</section>`}
+function standBlock(t,title,noot){return `<section class="sec"><h2>${title}</h2><div class="scroll"><table class="stand"><thead><tr><th scope="col" class="n">#</th><th scope="col">Club</th><th scope="col" class="n">Gs</th><th scope="col" class="n">W</th><th scope="col" class="n">G</th><th scope="col" class="n">V</th><th scope="col" class="n hide-s">Doelsaldo</th><th scope="col" class="n">Ptn</th></tr></thead><tbody>${t.rows.map(r=>`<tr${r[9]?' class="me"':''}><td class="n">${esc(r[0]||'–')}</td><td><span class="clubcell">${badge(r[1])}${r[9]?`<b>${esc(r[1])}</b>`:OBY[r[1]]?clink(r[1]):esc(r[1])}</span></td><td class="n">${r[2]}</td><td class="n">${r[3]}</td><td class="n">${r[4]}</td><td class="n">${r[5]}</td><td class="n hide-s">${r[6]}-${r[7]}</td><td class="n"><b>${esc(r[8])}</b></td></tr>`).join('')}</tbody></table></div>${noot!=null?noot:puntenNoot(t.rows)}${t.src?`<p class="small muted">Stand: ${esc(t.src)}</p>`:''}${t.notitie?`<p class="small muted">${esc(t.notitie)}</p>`:''}</section>`}
 function deelSelectie(x){const rows=x.selectie||[];
   const card=r=>{const p=r.i!=null?P[r.i]:null;const id=(p&&p.id)||r.id||persoonOpNaam(r.naam);const f=id?beeldenVan('persoon',id).find(b=>!isMedia(b)):null;const n=(p&&p.n)||r.naam;const tag=id?'a':'div';
     return `<${tag} class="sq"${id?` href="${U.person(id)}"`:''}><span class="sq-img">${f?`<img loading="lazy" src="${esc(bsrc(f.thumb||f.bestand))}" alt="">`:`<span class="sq-ph" aria-hidden="true">${esc(n.split(' ').filter(w=>!TV.has(w.toLowerCase())).map(w=>w[0]).join('').slice(0,3))}</span>`}</span><b>${esc(n)}${p&&p.dd!=null?' †':''}</b><small>${r.officieel?`${r.officieel} officiële duel${r.officieel>1?'s':''}`:'geen officieel duel'}${r.goals?` · ${r.goals} goal${r.goals>1?'s':''}`:''}${r.oefen?` · ${r.oefen} oefenduel${r.oefen>1?'s':''}`:''}${r.notitie?`<br><em>${esc(r.notitie)}</em>`:''}</small></${tag}>`};
@@ -276,7 +276,8 @@ function pSeizoen(sn,tab){
   const s=S[sn]||{s:sn,lv:D.levels[sn]||'',lab:D.labels[sn]||'',n:0,W:0,G:0,V:0,gf:0,ga:0,cW:0,cG:0,cV:0,att:[],ms:[]};
   const ks=allSeasons(),i=ks.indexOf(sn);const coaches=trainersOf(s.ms);const top=seasonTop(s);const p=tpos(sn);
   const z=ST.filter(x=>x.f==='Z'&&x.s.includes(sn));
-  const nav=`<p class="seanav">${i>0?`<a href="${tab?U.sel(ks[i-1]):U.season(ks[i-1])}" rel="prev">← ${ks[i-1]}</a>`:'<span></span>'}${i<ks.length-1?`<a href="${tab?U.sel(ks[i+1]):U.season(ks[i+1])}" rel="next">${ks[i+1]} →</a>`:''}</p>`;
+  const NC=(D.nacompetitie||{})[sn];if(tab==='nacompetitie'&&!NC)tab='';const sl=tab==='selectie';
+  const nav=`<p class="seanav">${i>0?`<a href="${sl?U.sel(ks[i-1]):U.season(ks[i-1])}" rel="prev">← ${ks[i-1]}</a>`:'<span></span>'}${i<ks.length-1?`<a href="${sl?U.sel(ks[i+1]):U.season(ks[i+1])}" rel="next">${ks[i+1]} →</a>`:''}</p>`;
   const k=[kpi(s.n,'officiële duels'),kpi(`${s.W}-${s.G}-${s.V}`,`W-G-V · competitie ${s.cW}-${s.cG}-${s.cV}`),kpi(`${s.gf}-${s.ga}`,'doelsaldo')];
   if(p)k.push(kpi(`${p.p}e`,`${sn===CURS()&&p.cur?'nu, ':''}van ${p.n} in de ${esc(lvS(sn))}`));
   if(top&&top.g)k.push(kpi(top.g,`${esc(top.p.n)}, clubtopscorer`));
@@ -285,11 +286,26 @@ function pSeizoen(sn,tab){
   const sub=`${cn?'Clubnaam: '+esc(cn.naam)+' · ':''}${isAmS(sn)?'Amateurtijd · ':''}${esc(lvS(sn))}${coaches.length?' · Trainer'+(coaches.length>1?'s':'')+': '+coaches.map(tlink).join(', '):''}${z.length?' · Voorzitter: '+z.map(slink).join(', '):''}`;
   let body='';
   if(tab==='selectie')body=selectieBody(sn);
-  else{const all=M.filter(m=>m.s===sn);
-    body=`${standTable(sn)}<section class="sec"><h2>Wedstrijden</h2>${all.length?matchFilter('sf',all,{key:'s'+sn,tr:1,lim:1000}):'<p class="muted">'+(sn>=CURS()?'Nog geen wedstrijden gespeeld.':'Van dit seizoen zijn (nog) geen wedstrijden van VVV ingevoerd; alleen de eindstand.')+'</p>'}</section>${seasonPlayers(s)}${gallery(beeldenVan('seizoen',sn).filter(b=>b.id!==(hoofdTeamfoto(sn)||{}).id),'Beelden uit dit seizoen')}`}
+  else if(tab==='nacompetitie')body=nacompBody(sn,NC);
+  else{const ncw=new Set(NC?NC.wedstrijden||[]:[]);const all=M.filter(m=>m.s===sn&&!ncw.has(m.wid));
+    body=`${standTable(sn)}<section class="sec"><h2>Wedstrijden</h2>${NC?`<p class="small muted">De duels van VVV in de ${esc(NC.naam||'nacompetitie').replace(/^N/,'n')} staan onder <a href="${U.season(sn)}/nacompetitie">Nacompetitie</a>.</p>`:''}${all.length?matchFilter('sf',all,{key:'s'+sn,tr:1,lim:1000}):'<p class="muted">'+(sn>=CURS()?'Nog geen wedstrijden gespeeld.':'Van dit seizoen zijn (nog) geen wedstrijden van VVV ingevoerd; alleen de eindstand.')+'</p>'}</section>${seasonPlayers(s)}${gallery(beeldenVan('seizoen',sn).filter(b=>b.id!==(hoofdTeamfoto(sn)||{}).id),'Beelden uit dit seizoen')}`}
   return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/seizoenen">Seizoenen</a></p><h1 tabindex="-1">Seizoen ${esc(sn)}</h1><p class="labels">${labTags(s.lab||D.labels[sn])}</p><p class="sub">${sub}</p><div class="kpis">${k.join('')}</div>${nav}</div></section>
-  <div class="wrap">${teamFoto(sn)}${tabs([[U.season(sn),'Wedstrijden en stand',''],[U.sel(sn),'Selectie','selectie']],tab||'')}${body}</div>`;
+  <div class="wrap">${teamFoto(sn)}${tabs([[U.season(sn),NC?'Competitie':'Wedstrijden en stand',''],...(NC?[[U.season(sn)+'/nacompetitie','Nacompetitie','nacompetitie']]:[]),[U.sel(sn),'Selectie','selectie']],tab||'')}${body}</div>`;
 }
+/* nacompetitie in poulevorm (data.json → nacompetitie[seizoen]): per groep stand en uitslagen, finale alleen uitslagen */
+function nacompBody(sn,NC){const ids=new Set(NC.wedstrijden||[]);const vvvM=M.filter(m=>ids.has(m.wid));
+  const isV=c=>/^(VVV|FC VVV|VVV-Venlo|SC VVV '03)$/.test(c);
+  const noot=NC.punten_winst===2?'<p class="small ptnoot"><b>Tweepuntensysteem:</b> 2 punten voor een overwinning, 1 voor een gelijkspel.</p>':'';
+  const club=c=>`<span class="clubcell">${badge(c)}${isV(c)?`<b>${esc(c)}</b>`:OBY[c]?clink(c):esc(c)}</span>`;
+  const vvvDuel=(g,u)=>{const v=isV(u[0])?0:isV(u[1])?1:-1;if(v<0)return null;const o=u[1-v];return (g.wedstrijden||[]).map(w=>MID[w]).find(m=>m&&m.o===o&&!!m.h===(v===0)&&m.gf===u[2+v]&&m.ga===u[3-v])||null};
+  const groep=g=>{const ux=g.uitslagen||[];
+    const tab=`<div class="scroll"><table class="ncuit"><thead><tr><th scope="col">Thuis</th><th scope="col" class="n">Uitslag</th><th scope="col">Uit</th></tr></thead><tbody>${ux.map(u=>{const m=vvvDuel(g,u);const sc2=`${u[2]}-${u[3]}`;return `<tr${m?` class="me" data-href="${U.match(m)}"`:''}><td>${club(u[0])}</td><td class="n score">${m?mlink(m,sc2):sc2}${m&&m.pen?` <span class="small">(${penSc(m)})</span>`:''}</td><td>${club(u[1])}</td></tr>`}).join('')}</tbody></table></div>`;
+    return g.finale||!g.stand?`<section class="sec"><h2>${esc(g.naam)}</h2>${tab}</section>`:standBlock({...g.stand,rows:g.stand.rows},esc(g.naam),noot).replace(/<\/section>$/,`<h3>Uitslagen</h3>${tab}</section>`)};
+  const per=NC.van&&NC.tot?`${fds(NC.van)} – ${fds(NC.tot)}`:'';
+  return `<section class="sec"><h2>${esc(NC.naam||'Nacompetitie')}</h2>${NC.opzet?`<p>${esc(NC.opzet)}</p>`:''}${per?`<p class="small muted">Gespeeld ${per}.</p>`:''}${NC.notitie?`<p class="small muted">${esc(NC.notitie)}</p>`:''}</section>
+  ${(NC.groepen||[]).map(groep).join('')}
+  ${vvvM.length?`<section class="sec"><h2>Duels van VVV</h2>${matchFilter('sfnc',vvvM,{key:'nc'+sn,lim:100})}</section>`:''}
+  ${(NC.bronnen||[]).length?`<p class="small muted">Bron: ${NC.bronnen.map(esc).join('; ')}. Standen berekend uit de uitslagen.</p>`:''}`}
 function seasonPlayers(s){const pl=new Map();const off=s.ms;
   for(const m of off){for(const l of m.lu||[]){const r=pl.get(l[0])||{p:P[l[0]],a:0,st:0,min:0,minK:0,g:0,y:0,r:0};r.a++;if(l[1])r.st++;if(l.mn!=null){r.min+=l.mn;r.minK++}r.g+=l[2];r.y+=l[3];r.r+=l[4];pl.set(l[0],r)}if(!(m.lu||[]).length&&m.ev)for(const e of m.ev)if(e.v&&e.i!=null&&e.f!=='ed'){const r=pl.get(e.i)||{p:P[e.i],a:0,st:0,min:0,minK:0,g:0,y:0,r:0};r.g++;pl.set(e.i,r)}}
   const rows=[...pl.values()];if(!rows.length)return '';const noLu=off.filter(m=>!(m.lu||[]).length).length;SPROWS=rows;

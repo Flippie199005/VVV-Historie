@@ -226,6 +226,17 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   // tags uit het beheerscherm: filter en zoeken in de beeldbank
   {const eerste=Object.values(n.BMAP).find(b=>!b.status);eerste.tags=['testtag-xyz'];delete eerste._m;await go(nw,'#/beeldbank');
    ok(/Alle tags/.test(txt(nw,'#main')),'beeldbank: filter Tag als er tags zijn');n.openViewer(eerste.id);ok(/testtag-xyz/.test(nw.document.querySelector('#viewerbody').textContent),'viewer toont tags');delete eerste.tags;delete eerste._m}
+  // nacompetitie (verzoek #4): per seizoen tab, per groep stand + uitslagen, VVV-duels gekoppeld
+  {const NCD=JSON.parse(files['data.json']).nacompetitie||{};let goed=0;const bad=[];
+   for(const [sn,nc] of Object.entries(NCD)){await go(nw,'#/seizoen/'+sn+'/nacompetitie');const main=nw.document.querySelector('#main');
+     const tabOk=[...main.querySelectorAll('nav.tabs a')].some(a=>a.textContent==='Nacompetitie'&&a.getAttribute('aria-current')==='page');
+     const ids=nc.groepen.flatMap(g=>g.wedstrijden||[]);const linked=new Set([...main.querySelectorAll('table.ncuit a')].map(a=>a.getAttribute('href').replace('#/wedstrijd/','')));
+     const nst=main.querySelectorAll('table.stand').length,want=nc.groepen.filter(g=>g.stand&&!g.finale).length;
+     if(tabOk&&ids.every(i=>linked.has(i))&&nst===want&&main.querySelectorAll('table.ncuit').length===nc.groepen.length)goed++;else bad.push(sn+` tab:${tabOk} gekoppeld:${[...linked].length}/${ids.length} standen:${nst}/${want}`)}
+   ok(!bad.length&&goed===Object.keys(NCD).length,'nacompetitie: '+goed+' seizoenen met stand, uitslagen en gekoppelde VVV-duels '+bad.join('; '));
+   await go(nw,'#/seizoen/1990-1991');const cm=txt(nw,'#main');ok(/Competitie/.test(cm)&&/staan onder Nacompetitie/.test(cm)&&!nw.document.querySelector('#main a[href="#/wedstrijd/1991-06-09"]'),'competitietab zonder nacompetitieduels, met verwijzing');
+   await go(nw,'#/seizoen/1990-1991/nacompetitie');ok(/Finale/.test(txt(nw,'#main'))&&/Tweepuntensysteem/.test(txt(nw,'#main')),'1990-91: finale en tweepuntennoot');
+   await go(nw,'#/seizoen/1988-1989/nacompetitie');ok(!/Nacompetitie/.test([...nw.document.querySelectorAll('nav.tabs a')].map(a=>a.textContent).join()),'seizoen zonder nacompetitie: geen tab')}
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs
