@@ -10,9 +10,49 @@
     "vi.nl – Historie VVV Venlo",
     "nl.wikipedia.org – VVV-Venlo",
     "historiesite VVV-Venlo – door de jaren heen",
-    "worldfootball.net (oprichting 07/02/1903)"
+    "worldfootball.net (oprichting 07/02/1903)",
+    "Nieuwe Venlosche Courant 1923-02-09 (6 februari = vooravond van het 20-jarig bestaan)",
+    "Nieuwe Venlosche Courant 1928-01-26 ('De vereeniging V.V.V. werd opgericht op 7 Februari 1903')",
+    "Limburger Koerier 1928-02-14 (herdenkingsdag 7 februari)",
+    "Nieuwe Venlosche Courant 1943-01-26 ('7 Februari 1903 brachten enkele initiatiefnemers ...')",
+    "Dagblad voor Noord-Limburg 1953-04-20 (oprichtingsvergadering 7 februari 1903)",
+    "Gazet van Limburg 1953-04-20 (op 7 februari 1903 opgericht)"
    ],
-   "notitie": "Ontstaan uit De Gouden Leeuw (eind 19e eeuw), tussendoor o.a. Valuas; op 7 februari 1903 officieel VVV. In 1909 sluiten THOR en VITOS zich aan."
+   "notitie": "Ontstaan uit De Gouden Leeuw (eind 19e eeuw), tussendoor o.a. Valuas; op 7 februari 1903 officieel VVV. In 1909 sluiten THOR en VITOS zich aan.",
+   "oprichting": {
+    "datum": "1903-02-07",
+    "plaats": "beugelbaan/kegelbaan van café Joechem Goud (later Oranje Hotel), Kaldenkerkerweg, Venlo",
+    "eerste_bestuur": [
+     "M. van Gasselt (voorzitter)",
+     "Jac. Winters (secretaris)",
+     "H. Drost (penningmeester)"
+    ],
+    "oprichters": [
+     "Theij Breuers",
+     "Louis Dielen",
+     "Harrij Drost",
+     "Joechem Goud",
+     "Sjaak Truyen",
+     "Toën Haanen",
+     "Sjarel Hendrickx",
+     "Bér Janssen",
+     "Sef Laemers",
+     "Louis Lebesque",
+     "Tiesum Lebesque",
+     "Sjang Truyen",
+     "Handrie Winters",
+     "Sjaak Winters",
+     "Louis Engels",
+     "Jeu Geominy",
+     "Jep Geominy"
+    ],
+    "bronnen": [
+     "Nieuwe Venlosche Courant 1928-01-26 (datum en eerste bestuur)",
+     "Dagblad voor Noord-Limburg 1953-04-20 (plaats en namen van de oprichters)",
+     "Gazet van Limburg 1953-04-20 (kegelbanen van café Goudt)"
+    ],
+    "notitie": "Geen bericht van de oprichting zelf gevonden in de kranten van 1903 (de Venloosche Courant meldt wel op 09-12-1903 de oprichting van een andere club, 'Venlo vooruit'). De datum komt uit terugblikken bij de jubilea van 1923, 1928, 1943 en 1953; die noemen allemaal 7 februari 1903. Volgens de Nieuwe Venlosche Courant van 21-01-1928 groeide de club uit een groepje jonge HBS'ers. De Gazet van Limburg (1953) noemt als eerste naam 'Broederschool'. Afwijkend: het Dagblad voor Noord-Limburg van 10-05-1958 zegt dat de Venlose voetballers zich pas een jaar na 1903 als VVV verenigden. Open vraag: in 1904 speelt in Venlo een club 'Concordia', die de Venloosche Courant van 21-12-1904 'de V. V. V. „Concordia”' noemt; de naam V.V.V. zelf komt in de kranten voor het eerst voor op 13-05-1905."
+   }
   },
   {
    "naam": "SC VVV '03",

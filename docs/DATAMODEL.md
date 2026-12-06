@@ -19,7 +19,7 @@ Algemene afspraken
 | Veld | Type | Betekenis |
 |---|---|---|
 | `generated` | datum | datum van de laatste export |
-| `clubnamen` | lijst | officiële namen van VVV door de jaren: `{naam, volledig, van, tot, seizoenen, bronnen, notitie?, datum_notitie?, zeker?}`. `seizoenen` = seizoenen die onder die naam begonnen. Gebruik dit (niet `k`) voor de clubnaam bij een seizoen of wedstrijd |
+| `clubnamen` | lijst | officiële namen van VVV door de jaren: `{naam, volledig, van, tot, seizoenen, bronnen, notitie?, datum_notitie?, zeker?, oprichting?}`. `oprichting` (alleen bij de eerste naam) = `{datum, plaats, eerste_bestuur[], oprichters[], bronnen[], notitie}` uit krantenterugblikken (Delpher). `seizoenen` = seizoenen die onder die naam begonnen. Gebruik dit (niet `k`) voor de clubnaam bij een seizoen of wedstrijd |
 | `fmt` | getal | formaatversie van dit bestand (nu 2) |
 | `types` | object | wedstrijdtypes, zie *Wedstrijdtype* |
 | `levels` | object seizoen → tekst | competitieniveau, bijv. `"1955-1956": "Hoofdklasse A"` |
