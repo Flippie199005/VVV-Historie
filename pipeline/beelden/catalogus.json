@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 803,
+ "_hoogste_id_ooit": 805,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -762,8 +762,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "kees-de-boer",
-     "hoofd": true
+     "id": "kees-de-boer"
     }
    ]
   },
@@ -19413,6 +19412,36 @@
     {
      "type": "persoon",
      "id": "jeu-sprengers"
+    }
+   ]
+  },
+  {
+   "id": "b0804",
+   "bestand": "foto/kees-de-boer-portret.jpg",
+   "thumb": "foto/kees-de-boer-portret_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Kees de Boer · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "kees-de-boer",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b0805",
+   "bestand": "foto/sven-braken.jpg",
+   "thumb": "foto/sven-braken_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Sven Braken · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "sven-braken",
+     "hoofd": true
     }
    ]
   }

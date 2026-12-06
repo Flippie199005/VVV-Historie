@@ -512,14 +512,6 @@
     "bron": "VVV-Venlo"
    }
   ],
-  "Kees de Boer": [
-   {
-    "src": "foto/kees-de-boer.jpg",
-    "thumb": "foto/kees-de-boer_t.jpg",
-    "caption": "Kees de Boer · Foto: VVV-Venlo",
-    "bron": "VVV-Venlo"
-   }
-  ],
   "Frans Swinkels": [
    {
     "src": "foto/frans-swinkels.jpg",
@@ -585,6 +577,22 @@
     "caption": "Jo van Daalen (1895-1979), voorzitter van VVV (1955-1959 en 1964-1966).",
     "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
     "bron_url": "https://collecties.venlo.nl/detail.php?id=4474121"
+   }
+  ],
+  "Kees de Boer": [
+   {
+    "src": "foto/kees-de-boer-portret.jpg",
+    "thumb": "foto/kees-de-boer-portret_t.jpg",
+    "caption": "Kees de Boer · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
+   }
+  ],
+  "Sven Braken": [
+   {
+    "src": "foto/sven-braken.jpg",
+    "thumb": "foto/sven-braken_t.jpg",
+    "caption": "Sven Braken · Foto: VVV-Venlo",
+    "bron": "VVV-Venlo"
    }
   ]
  },
