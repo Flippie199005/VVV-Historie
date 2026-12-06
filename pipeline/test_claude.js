@@ -5,7 +5,7 @@
 const {JSDOM}=require('jsdom');const fs=require('fs');const path=require('path');
 const ROOT=path.resolve(__dirname,'..');
 const rd=f=>fs.readFileSync(path.join(ROOT,f),'utf8');
-const files={'clublogos.json':rd('site/clublogos.json'),'data.json':rd('site/data.json'),'beelden.json':rd('site/beelden.json'),'version.json':rd('site/version.json'),'media.json':rd('site/media.json')};
+const files={'stats.json':rd('site/stats.json'),'clublogos.json':rd('site/clublogos.json'),'data.json':rd('site/data.json'),'beelden.json':rd('site/beelden.json'),'version.json':rd('site/version.json'),'media.json':rd('site/media.json')};
 const fetchStub=u=>{const k=Object.keys(files).find(f=>u.includes(f));if(!k)return Promise.resolve({ok:false,json:()=>Promise.resolve(null),text:()=>Promise.resolve('')});
   return Promise.resolve({ok:true,text:()=>Promise.resolve(files[k]),json:()=>Promise.resolve(JSON.parse(files[k]))})};
 let fails=0,checks=0;const ok=(c,msg)=>{checks++;if(!c){fails++;console.log('  FOUT:',msg)}};
@@ -46,7 +46,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   const convOld=h=>conv(String(h).replace(/(href|data-href)="#wedstrijd-(\d+)"/g,(a,attr,i)=>{const om=o.M[+i];const nm=n.M.find(x=>x.d===om.d&&x.o===om.o);return `${attr}="#wedstrijd-${nm.id}"`}));
 
   console.log('1. Pagina\'s renderen');
-  const routes=['#/','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/2026-2027','#/seizoen/2026-2027/selectie','#/seizoen/1958-1959','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1965-08-15-2','#/personen','#/personen/staf','#/personen/bestuur','#/speler/huub-vercoulen','#/speler/rob-baan','#/speler/jo-van-daalen','#/tegenstanders','#/club/RKC%20Waalwijk','#/club/Jong%20PSV','#/records','#/records/eredivisie','#/palmares','#/beeldbank','#/bestaat-niet'];
+  const routes=['#/vvv','#/vvv/oprichting','#/','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/2026-2027','#/seizoen/2026-2027/selectie','#/seizoen/1958-1959','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1965-08-15-2','#/personen','#/personen/staf','#/personen/bestuur','#/speler/huub-vercoulen','#/speler/rob-baan','#/speler/jo-van-daalen','#/tegenstanders','#/club/RKC%20Waalwijk','#/club/Jong%20PSV','#/records','#/records/eredivisie','#/palmares','#/beeldbank','#/bestaat-niet'];
   for(const r of routes){await go(nw,r);const t=txt(nw,'#main');ok(t.length>40&&!/undefined|NaN|\[object/.test(t),r+' geeft lege of foute inhoud: '+t.slice(0,120));console.log('  ',r,t.length,'|',t.slice(0,90))}
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));
 
@@ -175,6 +175,14 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   // amateurstanden (tables[s].amateur, competitie), ook seizoenen zonder wedstrijden
   await go(nw,'#/seizoen/1922-1923');ok(/Amateurtijd · 2e klasse Zuid B/.test(txt(nw,'.hero'))&&/1e ?van 10 in de 2e klasse Zuid B/.test(txt(nw,'.hero .kpis'))&&/Eindstand 2e klasse Zuid B/.test(txt(nw,'#main'))&&/Amateurcompetitie: telt niet mee/.test(txt(nw,'#main')),'1922-1923: amateurstand met competitie en plek: '+txt(nw,'.hero').slice(0,120));
   await go(nw,'#/seizoenen');const r25=[...nw.document.querySelectorAll('tbody tr')].find(tr=>/^1925-1926/.test(tr.textContent.trim()));ok(r25&&/2e klasse B/.test(r25.textContent)&&/amateur/.test(r25.textContent),'overzicht: 1925-1926 met competitie en label amateur');
+  // over VVV
+  await go(nw,'#/vvv/oprichting');const OPR=JSON.parse(files['data.json']).oprichting;
+  ok(/7 feb 1903/.test(txt(nw,'#main'))&&/M\. van Gasselt/.test(txt(nw,'#main'))&&nw.document.querySelectorAll('.verhaal article').length===OPR.verhaal.length,'oprichting: datum, eerste bestuur, verhaal');
+  ok(nw.document.querySelectorAll('#main table tbody tr').length===OPR.oprichters.length,'oprichting: alle oprichters ('+OPR.oprichters.length+')');
+  ok(nw.document.querySelectorAll('.bronlijst li').length===OPR.bronnen.length&&[...nw.document.querySelectorAll('.bronlijst a')].every(a=>/^https:\/\/resolver\.kb\.nl\//.test(a.href)),'oprichting: alle bronnen met Delpher-link');
+  ok(nw.document.querySelectorAll('.jub article').length===OPR.jubilea.length&&nw.document.querySelectorAll('.jub a[href^="#/wedstrijd/"]').length>=1,'oprichting: jubilea met link naar jubileumwedstrijd');
+  await go(nw,'#/vvv');ok(/jaar sinds de oprichting/.test(txt(nw,'#main'))&&/De naam van de club/.test(txt(nw,'#main'))&&nw.document.querySelectorAll('#tl li').length===JSON.parse(files['stats.json']).tijdlijn.length,'clubfeiten: kerncijfers, clubnamen en tijdlijn');
+  nw.document.querySelector('[data-tl="prijs"]').click();ok([...nw.document.querySelectorAll('#tl li')].filter(li=>!li.hidden).every(li=>li.dataset.soort==='prijs'),'tijdlijnfilter op prijs');
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs

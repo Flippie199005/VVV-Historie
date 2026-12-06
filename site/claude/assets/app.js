@@ -4,7 +4,7 @@
  */
 const $=s=>document.querySelector(s);
 let BB={beelden:[],index:{persoon:{},wedstrijd:{},seizoen:{},club:{}},hoofd:{}},BMAP={};
-let MID={},PERS={},OBY={};const REG={},FS={};
+let MID={},PERS={},OBY={},STATS=null;const REG={},FS={};
 
 /* ---------- vaste ID's en URL's ---------- */
 const slug=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
@@ -482,8 +482,52 @@ function openViewer(id){const b=BMAP[id];if(!b)return;const dlg=$('#viewer');
   $('#viewerbody').innerHTML=`<img src="${esc(bsrc(b.bestand))}" alt="${esc(b.bijschrift||b.soort)}"><p>${esc(b.bijschrift||'')}</p><p class="small">${b.datum?datumTxt(b.datum)+' · ':''}${esc(b.soort)} · ${bron(b)}</p>${links.length?`<p class="small">Gekoppeld aan: ${links.join(', ')}</p>`:''}`;
   if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}
 
+
+/* ---------- OVER VVV: oprichting (data.json → oprichting, Delpher) en clubfeiten ---------- */
+const datumVrij=d=>{if(!d)return '';const m=String(d).match(/^(\d{4})-(\d{2})-(\d{2})(?:\/(\d{2}))?$/);if(m)return m[4]?`${+m[3]}–${+m[4]} ${MON[+m[2]-1]} ${m[1]}`:fd(m[1]+'-'+m[2]+'-'+m[3]);if(/^\d{4}-\d{2}$/.test(d))return datumTxt(d);return esc(d)}; /* ook een los jaartal ('1985') blijft staan */
+function bronRefs(ids){const B=(D.oprichting&&D.oprichting.bronnen)||[];const L=(ids||[]).map(id=>B.find(b=>b.id===id)).filter(Boolean);
+  return L.length?`<span class="refs">${L.map(b=>b.url?`<a href="${esc(b.url)}" rel="noopener" target="_blank" title="${esc(b.titel||'')} (Delpher)">${esc(b.krant)} ${fds(b.datum)}</a>`:`${esc(b.krant)} ${fds(b.datum)}`).join(' · ')}</span>`:''}
+const wedOp=(d,o)=>M.find(m=>m.d===d&&(!o||m.o===o||m.opp===o||m.n.includes(o)));
+function pOver(tab){const t=tab==='oprichting'?'oprichting':'feiten';
+  const tb=tabs([['#/vvv','Clubfeiten','feiten'],['#/vvv/oprichting','Oprichting','oprichting']],t);
+  return head('Over VVV',`Venlosche Voetbal Vereniging, opgericht op ${D.oprichting?fd(D.oprichting.datum):'7 februari 1903'} in Venlo.`)+`<div class="wrap">${tb}${t==='oprichting'?oprichtingBody():feitenBody()}</div>`}
+function oprichtingBody(){const o=D.oprichting;if(!o)return '<p class="empty">Geen gegevens over de oprichting.</p>';
+  const opr=o.oprichters||[];
+  return `<section class="sec grid2"><div><h2>${esc(o.titel||'De oprichting van VVV')}</h2><p class="lead">${esc(o.samenvatting||'')}</p></div>
+   <div class="panel"><dl class="info"><dt>Datum</dt><dd>${fd(o.datum)}</dd>${o.plaats?`<dt>Plaats</dt><dd>${esc(o.plaats.naam)}${o.plaats.adres?', '+esc(o.plaats.adres):''} ${bronRefs(o.plaats.bronnen)}</dd>`:''}
+   ${(o.eerste_bestuur||[]).length?`<dt>Eerste bestuur</dt><dd>${o.eerste_bestuur.map(b=>`${esc(b.naam)} <span class="muted">(${esc(b.functie)})</span>`).join('<br>')} ${bronRefs(o.eerste_bestuur_bronnen)}</dd>`:''}</dl></div></section>
+  ${(o.verhaal||[]).length?`<section class="sec"><h2>Het verhaal</h2><div class="verhaal">${o.verhaal.map(v=>`<article><h3>${esc(v.kop)}</h3><p>${esc(v.tekst)}</p>${bronRefs(v.bronnen)}</article>`).join('')}</div></section>`:''}
+  ${opr.length?`<section class="sec"><h2>De oprichters <small class="muted">(${opr.length})</small></h2><div class="scroll"><table><thead><tr><th scope="col">Naam</th><th scope="col" class="hide-s">Naam in 1953</th><th scope="col">Woonplaats 1953</th><th scope="col">In leven in 1953</th><th scope="col" class="hide-s">Toelichting</th></tr></thead><tbody>${opr.map(x=>{const id=!x.koppeling_onzeker&&persoonOpNaam(x.naam);return `<tr><td>${id?`<a href="${U.person(id)}">${esc(x.naam)}</a>`:esc(x.naam)}</td><td class="hide-s small">${esc(x.naam_1953||'')}</td><td class="small">${esc(x.woonplaats_1953||'')}</td><td class="small">${x.in_leven_1953===true?'ja':x.in_leven_1953===false?'nee':'<span class="muted">onbekend</span>'}</td><td class="hide-s small">${esc(x.notitie||'')}</td></tr>`}).join('')}</tbody></table></div>${o.oprichters_notitie?`<p class="small muted">${esc(o.oprichters_notitie)} ${bronRefs(o.oprichters_bronnen)}</p>`:''}</section>`:''}
+  ${(o.tijdlijn||[]).length?`<section class="sec"><h2>Tijdlijn van de beginjaren</h2><ol class="tlijn">${o.tijdlijn.map(x=>`<li><span class="td">${datumVrij(x.datum)}</span><span>${esc(x.tekst)} ${bronRefs(x.bronnen)}</span></li>`).join('')}</ol></section>`:''}
+  ${(o.jubilea||[]).length?`<section class="sec"><h2>Jubilea</h2><div class="jub">${o.jubilea.map(j=>{const w=j.wedstrijd&&wedOp(j.wedstrijd.d,j.wedstrijd.o);return `<article class="panel"><p class="kicker">${j.jaar} · ${j.bestaan} jaar VVV · ${datumVrij(j.datum)}</p><p>${esc(j.tekst)}</p>${j.wedstrijd?`<p class="small">Jubileumwedstrijd: ${w?mlink(w,w.n+(w.gf!=null?' '+sc(w):'')):esc(j.wedstrijd.o+' '+(j.wedstrijd.uitslag||''))}</p>`:''}${bronRefs(j.bronnen)}</article>`}).join('')}</div></section>`:''}
+  ${(o.open_vragen||[]).length?`<section class="sec"><h2>Open vragen</h2><p class="small muted">Wat nog niet zeker is. Weet u meer? Dan horen we het graag.</p><ul class="open">${o.open_vragen.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></section>`:''}
+  ${(o.bronnen||[]).length?`<section class="sec"><h2>Bronnen <small class="muted">(${o.bronnen.length})</small></h2><details><summary>Toon alle krantenartikelen</summary><ul class="bronlijst">${[...o.bronnen].sort((a,b)=>a.datum<b.datum?-1:1).map(b=>`<li><span class="nw small">${fds(b.datum)}</span> <b>${esc(b.krant)}</b> – ${b.url?`<a href="${esc(b.url)}" rel="noopener" target="_blank">${esc(b.titel||'artikel')}</a>`:esc(b.titel||'')}</li>`).join('')}</ul><p class="small muted">De artikelen openen in Delpher (Koninklijke Bibliotheek).</p></details></section>`:''}`}
+function feitenBody(){
+  const off=M.filter(m=>m.cnt);const t=wgv(off);const op=D.oprichting&&D.oprichting.datum||'1903-02-07';const nu=new Date();
+  const jaren=age(op,nu.toISOString().slice(0,10)).y;
+  const lvC={};for(const s of Object.values(S)){if(s.n&&s.lv)lvC[s.lv]=(lvC[s.lv]||0)+1}
+  const top=(f,k)=>[...P].filter(p=>p[k]).sort((a,b)=>b[k]-a[k])[0];
+  const apps=top(0,'apps'),gl=top(0,'g'),mn=[...P].sort((a,b)=>b.min-a.min)[0];
+  const tr=[...T].sort((a,b)=>b.ms.length-a.ms.length)[0];
+  const pub=off.filter(m=>m.a).sort((a,b)=>b.a-a.a)[0];
+  const win=[...off].filter(m=>m.res==='W').sort((a,b)=>(b.gf-b.ga)-(a.gf-a.ga)||b.gf-a.gf)[0];
+  const am=M.filter(m=>m.am),first=M.find(m=>m.gf!=null);
+  const k=[kpi(jaren,'jaar sinds de oprichting'),kpi(Object.values(S).filter(s=>s.n).length,'seizoenen betaald voetbal'),kpi(nf(t.n),'officiële duels betaald voetbal'),kpi(`${nf(t.W)}-${nf(t.G)}-${nf(t.V)}`,'W-G-V'),kpi(nf(t.gf),'doelpunten'),kpi(nf(am.length),'amateurduels (tellen apart)')];
+  const rows=[['Opgericht',`${fd(op)} in Venlo, als Venlosche Voetbal Vereniging · <a href="#/vvv/oprichting">het verhaal</a>`],
+    ['Eerste bekende duel',first?mlink(first,first.n+(first.gf!=null?' '+sc(first):''))+` (${fds(first.d)})`:''],
+    ['Eerste officiële duel betaald voetbal',FIRST?mlink(FIRST,FIRST.n+' '+sc(FIRST))+` (${fds(FIRST.d)})`:''],
+    ['Seizoenen per niveau',Object.entries(lvC).sort((a,b)=>b[1]-a[1]).map(([l,n])=>`${esc(l)}: ${n}`).join(' · ')],
+    ['Meeste officiële duels',apps?`${plink(apps)} (${nf(apps.apps)})`:''],['Topscorer aller tijden',gl?`${plink(gl)} (${nf(gl.g)} goals)`:''],
+    ['Meeste speelminuten',mn&&mn.minK?`${plink(mn)} (${nf(mn.min)})`:''],['Meeste duels als trainer',tr?`${tlink(tr.n)} (${tr.ms.length})`:''],
+    ['Grootste zege',win?mlink(win,win.n+' '+sc(win))+` (${fds(win.d)})`:''],['Publieksrecord',pub?mlink(pub,pub.n)+` · ${nf(pub.a)} toeschouwers (${fds(pub.d)})`:'']].filter(r=>r[1]);
+  const cn=D.clubnamen||[];const TL=(STATS&&STATS.tijdlijn)||[];
+  const SO={naam:'Naam',begin:'Begin',prijs:'Prijs',promotie:'Promotie',degradatie:'Degradatie',niveau:'Niveau',record:'Record',europa:'Europa'};
+  return `<section class="sec"><div class="kpis light">${k.join('')}</div><div class="panel"><dl class="info">${rows.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></div><p class="small muted">Alle cijfers tellen alleen officiële duels in het betaald voetbal (vanaf 1954): competitie, KNVB-beker, nacompetitie en Europees. Meer in <a href="#/records">Records</a> en <a href="#/palmares">Palmares</a>.</p></section>
+  ${cn.length?`<section class="sec"><h2>De naam van de club</h2><div class="scroll"><table><thead><tr><th scope="col">Naam</th><th scope="col">Voluit</th><th scope="col">Periode</th><th scope="col" class="hide-s">Toelichting</th></tr></thead><tbody>${cn.map(c=>`<tr><td><b>${esc(c.naam)}</b></td><td class="small">${esc(c.volledig||'')}</td><td class="small nw">${datumVrij(c.van)} – ${c.tot?datumVrij(c.tot):'nu'}</td><td class="small hide-s">${esc(c.notitie||'')}</td></tr>`).join('')}</tbody></table></div></section>`:''}
+  ${TL.length?`<section class="sec"><h2>Tijdlijn van de club</h2><div class="chips" role="group" aria-label="Filter tijdlijn">${['',...new Set(TL.map(x=>x.soort))].map(x=>`<button type="button" class="chip${x===''?' on':''}" data-tl="${x}" aria-pressed="${x===''}">${x?SO[x]||x:'Alles'}</button>`).join('')}</div><ol class="tlijn" id="tl">${TL.map(x=>{const w=x.w&&MID[x.w];return `<li data-soort="${esc(x.soort)}"><span class="td">${datumVrij(x.d)}</span><span><span class="tag k">${esc(SO[x.soort]||x.soort)}</span> ${w?`<a href="${U.match(w)}">${esc(x.tekst)}</a>`:esc(x.tekst)}</span></li>`}).join('')}</ol></section>`:''}`}
+
 /* ---------- router ---------- */
-const NAVOF={'':'home',seizoenen:'seizoenen',seizoen:'seizoenen',wedstrijden:'wedstrijden',wedstrijd:'wedstrijden',personen:'personen',speler:'personen',tegenstanders:'tegenstanders',club:'tegenstanders',records:'records',palmares:'palmares',beeldbank:'beeldbank'};
+const NAVOF={'':'home',seizoenen:'seizoenen',seizoen:'seizoenen',wedstrijden:'wedstrijden',wedstrijd:'wedstrijden',personen:'personen',speler:'personen',tegenstanders:'tegenstanders',club:'tegenstanders',records:'records',palmares:'palmares',beeldbank:'beeldbank',vvv:'vvv'};
 function route(){
   const raw=location.hash||'#/';
   if(!raw.startsWith('#/')){const n=oldToNew(raw);if(n){location.replace(n);return}}
@@ -502,6 +546,7 @@ function route(){
     case 'records':html=pRecords(a||'');break;
     case 'palmares':html=pPalmares();break;
     case 'beeldbank':html=pBeeldbank();break;
+    case 'vvv':html=pOver(a);break;
     default:html=notFound();
   }
   const main=$('#main');main.innerHTML=fixLinks(html);LOGOSEASON='';
@@ -521,6 +566,7 @@ document.addEventListener('click',e=>{
   const more=t.closest('[data-more]');if(more){FS[more.dataset.more]._lim=1e9;runFilter(more.dataset.more);return}
   const ss=t.closest('[data-ssort]');if(ss){const k=ss.dataset.ssort;SPS.d=SPS.k===k?-SPS.d:(k==='n'?1:-1);SPS.k=k;$('#spl').innerHTML=spTable();const nb=document.querySelector(`[data-ssort="${k}"]`);if(nb)nb.focus();return}
   const so=t.closest('[data-sort]');if(so){const k=so.dataset.sort;PS.d=PS.k===k?-PS.d:(k==='n'||k==='first'?1:-1);PS.k=k;runFilter('pf');const nb=document.querySelector(`[data-sort="${k}"]`);if(nb)nb.focus();return}
+  const tl=t.closest('[data-tl]');if(tl){const v=tl.dataset.tl;document.querySelectorAll('[data-tl]').forEach(b=>{const on=b===tl;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))});document.querySelectorAll('#tl li').forEach(li=>li.hidden=!!v&&li.dataset.soort!==v);return}
   const im=t.closest('[data-beeld]');if(im){openViewer(im.dataset.beeld);return}
   if(t.closest('#viewerclose')){$('#viewer').close();return}
   if(t.id==='viewer'){t.close();return}
@@ -539,7 +585,8 @@ window.addEventListener('hashchange',route);
   try{
     let v='';try{v=(await (await fetch('../version.json',{cache:'no-store'})).json()).v||''}catch(e){}
     const q=v?'?v='+v:'';
-    const [d,bb,cl]=await Promise.all([fetch('../data.json'+q).then(r=>r.json()),fetch('../beelden.json'+q).then(r=>r.ok?r.json():null).catch(()=>null),fetch('../clublogos.json'+q).then(r=>r.ok?r.json():null).catch(()=>null)]);
+    const [d,bb,cl,st]=await Promise.all([fetch('../data.json'+q).then(r=>r.json()),fetch('../beelden.json'+q).then(r=>r.ok?r.json():null).catch(()=>null),fetch('../clublogos.json'+q).then(r=>r.ok?r.json():null).catch(()=>null),fetch('../stats.json'+q).then(r=>r.ok?r.json():null).catch(()=>null)]);
+    if(st)STATS=st;
     if(cl)CLOGO=cl;
     if(bb){BB=bb;for(const b of BB.beelden)BMAP[b.id]=b}
     unpack(d);prepMetAmateur(d);kaartMinuten();buildIds();

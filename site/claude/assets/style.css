@@ -350,3 +350,29 @@ dialog#viewer .close{position:sticky;float:right;top:0;background:#111;color:#ff
 @media (prefers-color-scheme:dark){:root:not([data-theme=licht]) .deelkeuze a[aria-current]{background:var(--geel);color:#111;border-color:var(--geel)}}
 .mt tr.am td,.mt tr.am a{color:var(--fr)}
 .ptnoot{margin-top:8px;padding:6px 10px;border-left:4px solid var(--geel);background:var(--surface)}
+/* over VVV */
+.lead{font-size:18px;line-height:1.6}
+.refs{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.refs a{color:var(--muted)}
+.verhaal{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.verhaal article{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--geel);border-radius:0 0 8px 8px;padding:14px 16px}
+.verhaal h3{margin-top:0}
+.tlijn{list-style:none;margin:0;padding:0;border-left:3px solid var(--geel)}
+.tlijn li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;padding:8px 0 8px 14px;border-bottom:1px solid var(--line)}
+.tlijn li[hidden]{display:none}
+.tlijn .td{font-weight:700;font-size:14px}
+@media (max-width:520px){.tlijn li{grid-template-columns:1fr;gap:2px}}
+.jub{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.jub .panel+.panel{margin-top:0}
+.open li{margin-bottom:8px}
+.bronlijst{list-style:none;padding:0}.bronlijst li{padding:4px 0;border-bottom:1px solid var(--line)}
+.chips button.chip{background:transparent;color:var(--text);cursor:pointer;font:600 14px var(--body)}
+.chips button.chip.on{background:var(--text);color:var(--bg)}
+/* menu met 8 onderdelen: compacter tussen 900 en 1240 px */
+@media (min-width:900px) and (max-width:1240px){.mainnav a{font-size:16px;padding:6px 6px}.themebtn .tl{display:none}.brand span{font-size:19px}}
+@media (max-width:520px){.info{grid-template-columns:1fr;gap:2px}.info dd{margin-bottom:8px}}
+/* menu met 8 onderdelen op één regel tot 1400 px */
+@media (min-width:900px) and (max-width:1400px){.mainnav{flex-wrap:nowrap}.mainnav a{font-size:16px;padding:6px 6px}.themebtn .tl{display:none}.brand span{font-size:19px}}
+@media (min-width:900px){.mainnav{flex-wrap:nowrap}.mainnav a{font-size:16px;padding:6px 6px;white-space:nowrap}.brand span{font-size:19px}}
+@media (min-width:900px) and (max-width:1060px){.mainnav a{font-size:15px;padding:5px 4px}.brand span{font-size:17px}.topbar{gap:10px}}
+@media (min-width:1300px){.themebtn .tl{display:inline}}
