@@ -2,7 +2,7 @@
 
 Leest site/data.json (draai eerst build_data.py) en berekent:
   spelers       debuut, afscheid, eerste doelpunt en totalen per persoon (officiële duels)
-  trainers      resultaten per trainer
+  trainers      resultaten per trainer (betaald voetbal); trainers_amateur: idem voor de amateurtijd (telt nergens mee)
   scheidsrechters  hoeveel VVV-wedstrijden elke scheidsrechter floot, met resultaten
   tijdlijn      mijlpalen in de clubgeschiedenis, afgeleid uit de uitslagen en seizoenen
 
@@ -145,27 +145,32 @@ def main():
         spelers[p['id']] = rec
 
     # ---------- trainers ----------
+    # Betaald voetbal (telt voor records/ranglijst) en amateurtijd apart (eigen lijst, telt nergens mee).
     staff_id = {s['n']: s['id'] for s in d['staff']}
-    tr = collections.defaultdict(lambda: {'totaal': leeg_resultaat(), 'per_type': collections.defaultdict(leeg_resultaat),
-                                          'seizoenen': set(), 'eerste': None, 'laatste': None})
-    zonder_trainer = 0
-    for i, m in offB:
-        n = m.get('tr')
-        if not n: zonder_trainer += 1; continue
-        t = tr[n]; tel(t['totaal'], m); tel(t['per_type'][m['c']], m)
-        t['seizoenen'].add(seizoen_van(m))
-        if t['eerste'] is None: t['eerste'] = i
-        t['laatste'] = i
-    trainers = []
-    for n, t in tr.items():
-        tot = t['totaal']
-        trainers.append({'naam': n, 'id': staff_id.get(n), **tot,
-                         'winst_pct': round(100 * tot['W'] / tot['wedstrijden'], 1),
-                         'per_type': dict(sorted(t['per_type'].items())),
-                         'seizoenen': sorted(t['seizoenen']),
-                         'eerste': ref(M[t['eerste']], wids[t['eerste']]),
-                         'laatste': ref(M[t['laatste']], wids[t['laatste']])})
-    trainers.sort(key=lambda x: (-x['wedstrijden'], x['naam']))
+    def trainer_lijst(duels):
+        tr = collections.defaultdict(lambda: {'totaal': leeg_resultaat(), 'per_type': collections.defaultdict(leeg_resultaat),
+                                              'seizoenen': set(), 'eerste': None, 'laatste': None})
+        zonder = 0
+        for i, m in duels:
+            n = m.get('tr')
+            if not n: zonder += 1; continue
+            t = tr[n]; tel(t['totaal'], m); tel(t['per_type'][m['c']], m)
+            t['seizoenen'].add(seizoen_van(m))
+            if t['eerste'] is None: t['eerste'] = i
+            t['laatste'] = i
+        lijst = []
+        for n, t in tr.items():
+            tot = t['totaal']
+            lijst.append({'naam': n, 'id': staff_id.get(n), **tot,
+                          'winst_pct': round(100 * tot['W'] / tot['wedstrijden'], 1),
+                          'per_type': dict(sorted(t['per_type'].items())),
+                          'seizoenen': sorted(t['seizoenen']),
+                          'eerste': ref(M[t['eerste']], wids[t['eerste']]),
+                          'laatste': ref(M[t['laatste']], wids[t['laatste']])})
+        lijst.sort(key=lambda x: (-x['wedstrijden'], x['naam']))
+        return lijst, zonder
+    trainers, zonder_trainer = trainer_lijst(offB)
+    trainers_amateur, _ = trainer_lijst([(i, m) for i, m in off if tijdperk(m) == 'A'])
 
     # ---------- scheidsrechters ----------
     sr = collections.defaultdict(lambda: {'totaal': leeg_resultaat(), 'thuis': 0, 'uit': 0, 'eerste': None, 'laatste': None})
@@ -369,7 +374,7 @@ def main():
            'grens_betaald_voetbal': GRENS_BETAALD,
            'dekking': {'officieel': len(off), 'officieel_betaald': len(offB), 'officieel_amateur': len(off) - len(offB), 'zonder_opstelling': len(zonder_lu), 'zonder_opstelling_amateur': len(zonder_lu_A),
                        'zonder_trainer': zonder_trainer, 'zonder_scheidsrechter': zonder_sr},
-           'spelers': dict(sorted(spelers.items())), 'trainers': trainers,
+           'spelers': dict(sorted(spelers.items())), 'trainers': trainers, 'trainers_amateur': trainers_amateur,
            'scheidsrechters': scheidsrechters, 'tijdlijn': tl,
            'doelpunten': doelpunten, 'tegenstanders': tegenstanders, 'erelijst': erelijst}
     json.dump(out, open(os.path.join(SITE, 'stats.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

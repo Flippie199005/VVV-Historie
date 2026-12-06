@@ -13159,7 +13159,7 @@
    "bestand": "web/b0592.jpg",
    "thumb": "thumb/b0592.jpg",
    "origineel": "originelen/b0592.jpg",
-   "soort": "overig",
+   "soort": "portret",
    "datum": "1951-10-28",
    "bijschrift": "Jeu Lommen, speler van VVV.",
    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
@@ -13176,6 +13176,11 @@
     {
      "type": "seizoen",
      "id": "1951-1952"
+    },
+    {
+     "type": "persoon",
+     "id": "jeu-lommen",
+     "hoofd": true
     }
    ]
   },
