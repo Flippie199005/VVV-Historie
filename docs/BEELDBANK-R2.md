@@ -27,7 +27,11 @@ R2-bucket vvv-historie-beelden     (PUBLIEK via eigen domein)
    OneDrive noemt hem `OneDrive_1_<datum>.zip`) en sleep hem in `inbox/`. Niet uitpakken: de
    verwerking pakt de zip zelf uit en houdt de mappenstructuur aan (mapnamen helpen bij het
    beschrijven). Het dashboard neemt maximaal 100 bestanden per keer, een zip telt als één.
-   Is een zip te groot om te uploaden, download dan per submap.
+   Het dashboard neemt maximaal 300 MB per bestand. **Groter?** Maak in OneDrive een deellink van de map
+   (of de zip): Delen → "Iedereen met de koppeling kan weergeven" → Link kopiëren. Start dan in GitHub
+   Actions → "OneDrive-link naar inbox" → Run workflow met die link (of geef de link aan Claude). GitHub
+   kopieert alles rechtstreeks van OneDrive naar `inbox/` (mappen blijven behouden) en start daarna de
+   verwerking. Met `droog = 1` zie je eerst alleen wat erin zit. Zet de deellink daarna weer uit.
 2. Elke nacht (of direct via Actions → "Beelden-inbox verwerken" → Run workflow) gebeurt automatisch:
    - dubbele beelden worden herkend en overgeslagen;
    - het origineel gaat ongewijzigd naar `originelen/`;

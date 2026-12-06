@@ -1,0 +1,117 @@
+"""Een gedeelde OneDrive-link (bestand, zip of hele map) rechtstreeks naar de R2-inbox kopiëren.
+
+Bedoeld voor grote aanleveringen: het Cloudflare-dashboard neemt maar 300 MB per bestand, en op
+Daves werklaptop mag geen software (rclone) geïnstalleerd worden. Dave maakt in OneDrive een
+deellink ("Iedereen met de koppeling kan weergeven") en start de workflow
+"OneDrive-link naar inbox" met die link. Dit script draait in GitHub Actions:
+  - map    -> alle bestanden (recursief) naar inbox/<mapnaam>/<submappen>/<bestand>
+  - bestand (ook .zip) -> inbox/<bestandsnaam>  (zips pakt verwerk_inbox.py daarna zelf uit)
+Er wordt niets gewijzigd op OneDrive. Daarna verwerkt de workflow "Beelden-inbox verwerken" alles.
+
+Omgevingsvariabelen: ONEDRIVE_LINK, R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY,
+                     R2_BUCKET_ORIGINELEN, ONEDRIVE_DROOG=1 (alleen tonen)
+"""
+import base64, json, os, sys, tempfile, urllib.parse, urllib.request
+
+SKIP = {'desktop.ini', 'thumbs.db', '.ds_store'}
+UA = {'User-Agent': 'Mozilla/5.0 (VVV-historie)'}
+BASES = ['https://api.onedrive.com/v1.0', 'https://graph.microsoft.com/v1.0']
+
+
+def share_token(link):
+    return 'u!' + base64.urlsafe_b64encode(link.strip().encode()).decode().rstrip('=')
+
+
+def get_json(url):
+    req = urllib.request.Request(url, headers={**UA, 'Accept': 'application/json', 'Prefer': 'redeemSharingLink'})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+def download(url, pad):
+    req = urllib.request.Request(url, headers=UA)
+    n = 0
+    with urllib.request.urlopen(req, timeout=300) as r, open(pad, 'wb') as f:
+        if 'text/html' in (r.headers.get('Content-Type') or ''):
+            raise RuntimeError('kreeg een webpagina in plaats van het bestand')
+        while True:
+            blok = r.read(1 << 22)
+            if not blok: break
+            f.write(blok); n += len(blok)
+    return n
+
+
+def children(base, item):
+    """Alle kinderen van een map (met paginering)."""
+    drive = item.get('parentReference', {}).get('driveId') or item.get('remoteItem', {}).get('parentReference', {}).get('driveId')
+    url = f"{base}/drives/{drive}/items/{item['id']}/children?$top=200"
+    while url:
+        d = get_json(url)
+        yield from d.get('value', [])
+        url = d.get('@odata.nextLink')
+
+
+def bestanden(base, item, pad):
+    """(relatief pad, item) voor elk bestand, recursief."""
+    if 'folder' in item:
+        for k in children(base, item):
+            yield from bestanden(base, k, f"{pad}/{k['name']}" if pad else k['name'])
+    elif 'file' in item:
+        yield pad, item
+
+
+def main():
+    link = os.environ.get('ONEDRIVE_LINK', '').strip()
+    if not link.startswith('http'):
+        print('Geen geldige link opgegeven.'); return 1
+    droog = os.environ.get('ONEDRIVE_DROOG') == '1'
+    tok = share_token(link)
+    root, base, fouten = None, None, []
+    for b in BASES:
+        try:
+            root = get_json(f'{b}/shares/{tok}/driveItem?$expand=children'); base = b; break
+        except Exception as e:  # noqa: BLE001
+            fouten.append(f'{b}: {e}')
+    if not root:
+        print('Kon de deellink niet openen. Staat hij op "Iedereen met de koppeling"?'); print('\n'.join(fouten)); return 1
+    print(f"gedeeld item: {root.get('name')} ({'map' if 'folder' in root else 'bestand'}, {root.get('size', 0) / 1e6:.0f} MB) via {base}")
+    if 'folder' in root:
+        lijst = [(f"{root['name']}/{p}", it) for p, it in bestanden(base, root, '')]
+    else:
+        lijst = [(root['name'], root)]
+    lijst = [(p, it) for p, it in lijst if os.path.basename(p).lower() not in SKIP]
+    print(f'{len(lijst)} bestanden, samen {sum(it.get("size", 0) for _, it in lijst) / 1e6:.0f} MB')
+    if droog:
+        for p, it in lijst[:200]: print(f'  {p}  ({it.get("size", 0) / 1e6:.1f} MB)')
+        return 0
+
+    import boto3
+    s3 = boto3.client('s3', endpoint_url=f"https://{os.environ['R2_ACCOUNT_ID']}.r2.cloudflarestorage.com",
+                      region_name='auto', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'],
+                      aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'])
+    bucket = os.environ['R2_BUCKET_ORIGINELEN']
+    ok, mis = 0, []
+    for p, it in lijst:
+        urls = [it.get('@content.downloadUrl'), it.get('@microsoft.graph.downloadUrl')]
+        if p == root['name']: urls.append(f'{base}/shares/{tok}/driveItem/content')
+        else:
+            drive = it.get('parentReference', {}).get('driveId')
+            urls.append(f"{base}/drives/{drive}/items/{it['id']}/content")
+        with tempfile.TemporaryDirectory() as t:
+            lokaal = os.path.join(t, 'f')
+            for u in filter(None, urls):
+                try:
+                    n = download(u, lokaal); break
+                except Exception as e:  # noqa: BLE001
+                    fout = e
+            else:
+                mis.append(f'{p}: {fout}'); continue
+            s3.upload_file(lokaal, bucket, f'inbox/{p}')   # boto3 gebruikt zelf multipart bij grote bestanden
+            ok += 1; print(f'  ok  {p}  ({n / 1e6:.1f} MB)')
+    print(f'klaar: {ok} naar inbox/, {len(mis)} mislukt')
+    for m in mis: print('  MISLUKT', m)
+    return 0 if ok else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())
