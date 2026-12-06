@@ -416,3 +416,15 @@ a.vtile{text-decoration:none;color:#fff}
 .gal.bank figure.mini .vgo.vbar{font-size:13px;padding:6px 8px}
 .gal.bank .vtile:not(:has(img)){aspect-ratio:4/3}
 .gal.bank figure.mini figcaption{line-height:1.4;padding:0;margin:8px 10px;height:2.8em;min-height:0}
+/* bladeren in de vergroting */
+#viewerbody{position:relative}
+.vnav{position:absolute;top:min(36vh,40%);transform:translateY(-50%);z-index:3;width:46px;height:46px;border-radius:50%;border:2px solid #111;background:var(--geel);color:#111;font:700 30px/1 var(--body);cursor:pointer;display:grid;place-items:center;padding:0 0 4px}
+.vnav.prev{left:4px}.vnav.next{right:4px}
+.vnav:hover{background:#fff}
+.vnav:focus-visible{outline:3px solid #1a73e8;outline-offset:2px}
+.vteller{text-align:center;font-size:13px;color:var(--muted);margin:0 0 6px}
+@media (max-width:520px){.vnav{width:40px;height:40px;font-size:26px}}
+dialog#viewer{min-width:min(760px,96vw)}
+#viewerbody>img{max-width:calc(100% - 110px)}
+@media (max-width:520px){#viewerbody>img{max-width:calc(100% - 20px)}}
+#viewerbody .bron{display:inline;font-size:inherit}

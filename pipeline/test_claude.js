@@ -193,6 +193,14 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
     if(f){f.querySelector('.vtile').click();const vb=nw.document.querySelector('#viewerbody');ok(/Gekoppeld aan:/.test(vb.textContent)&&vb.querySelector('a.btn[target=_blank]'),'beeldbank: klik op tegel opent details met koppelingen en knop naar De Schatkamer')}}
   await go(nw,'#/seizoen/1958-1959');ok(!nw.document.querySelector('.teamfoto .vtile'),'video wordt niet als teamfoto gebruikt');
   await go(nw,'#/beeldbank');ok(/video's/.test(txt(nw,'.hero'))&&/radiofragmenten/.test(txt(nw,'.hero')),'beeldbank noemt video\'s en radiofragmenten');
+  // bladeren in de vergroting
+  await go(nw,'#/beeldbank');const tiles=[...nw.document.querySelectorAll('.gal.bank [data-beeld]')];tiles[0].click();
+  const vt=()=>txt(nw,'#viewer .vteller'),vimg=()=>(nw.document.querySelector('#viewerbody img,#viewerbody .vext,#viewerbody video')||{}).outerHTML||'';
+  const NB=+(txt(nw,'#bf-res .summary').match(/\d+/)||[0])[0];ok(vt()==='1 / '+NB,'vergroting: teller 1 / '+NB+' (alle beelden van de keuze): '+vt());const i1=vimg();
+  nw.document.querySelector('#viewernext').click();ok(vt()==='2 / '+NB&&vimg()!==i1,'volgende: beeld 2');
+  nw.document.dispatchEvent(new nw.KeyboardEvent('keydown',{key:'ArrowLeft',bubbles:true}));ok(vt()==='1 / '+NB&&vimg()===i1,'pijltjestoets links: terug naar beeld 1');
+  nw.document.querySelector('#viewerprev').click();ok(vt()===NB+' / '+NB,'vorige vanaf 1: naar het laatste beeld (ook voorbij de eerste 60)');
+  {const dl=nw.document.querySelector('#viewer');dl.close?dl.close():dl.removeAttribute('open');}
   // speler voor eigen bestand en YouTube (testbeelden, alleen in deze test)
   const BBt=n.BMAP;BBt.t1={id:'t1',soort:'video',bestand:'https://pub-x.r2.dev/video/test.mp4',bijschrift:'test',bron:'eigen',koppelingen:[]};BBt.t2={id:'t2',soort:'video',url:'https://www.youtube.com/watch?v=dQw4w9WgXcQ',bron:'YouTube',koppelingen:[]};
   n.openViewer('t1');ok(nw.document.querySelector('#viewerbody video source[src$="test.mp4"]'),'eigen mp4 speelt in de site');

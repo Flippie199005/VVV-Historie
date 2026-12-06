@@ -160,7 +160,7 @@ function filterBlock(id,cfg){REG[id]=cfg;if(!FS[id]||FS[id]._k!==cfg.key)FS[id]=
 function runFilter(id){const cfg=REG[id],st=FS[id];if(!cfg||!document.getElementById(id))return;
   const pass=(x,ex)=>Object.entries(cfg.preds).every(([k,f])=>k===ex||!st[k]||f(x,st[k]));
   for(const f of cfg.facets)facetFill(id+'-'+f.key,cfg.items,pass,f.key,f.opts(),st[f.key]||'');
-  const rows=cfg.items.filter(x=>pass(x,null));$('#'+id+'-res').innerHTML=fixLinks(cfg.render(rows,st._lim,id));}
+  const rows=cfg.items.filter(x=>pass(x,null));cfg._rows=rows;$('#'+id+'-res').innerHTML=fixLinks(cfg.render(rows,st._lim,id));}
 const qMatch=q=>{q=q.trim().toLowerCase();return m=>m.o.toLowerCase().includes(q)||m.n.toLowerCase().includes(q)||m.d.includes(q)||fds(m.d).toLowerCase().includes(q)||(m.lu||[]).some(l=>P[l[0]].n.toLowerCase().includes(q))||(m.ev||[]).some(e=>(e.p||'').toLowerCase().includes(q))};
 const matchPreds={s:(m,v)=>m.s===v,c:(m,v)=>v==='O'?m.cnt:v==='A'?!!m.am:(m.c===v&&!m.am),h:(m,v)=>String(m.h)===v,r:(m,v)=>m.res===v,o:(m,v)=>m.o===v,tr:(m,v)=>m.tr===v,q:(m,v)=>qMatch(v)(m)};
 const F={
@@ -502,9 +502,17 @@ function pBeeldbank(){
     render:(rows,lim,id)=>rows.length?`<p class="summary" role="status">${rows.length} beeld${rows.length>1?'en':''}</p><div class="gal bank">${rows.slice(0,lim).map(b=>fig({...b,cap:b.bijschrift||''},'mini')).join('')}</div>${rows.length>lim?`<p><button type="button" class="btn" data-more="${id}">Toon alle ${rows.length} beelden</button></p>`:''}`:'<p class="empty">Geen beelden met deze keuze.</p>'})}</section>`;
 }
 function koppelLinks(b){return (b.koppelingen||[]).map(k=>k.type==='persoon'&&PERS[k.id]?`<a href="${U.person(k.id)}">${esc(PERS[k.id].n)}</a>${k.positie?` <span class="muted">(${esc(k.positie)})</span>`:''}`:k.type==='wedstrijd'&&MID[k.id]?mlink(MID[k.id],MID[k.id].n+' '+(MID[k.id].gf==null?'':sc(MID[k.id]))):k.type==='seizoen'?`<a href="${U.season(k.id)}">seizoen ${esc(k.id)}</a>`:k.type==='club'?(OBY[k.id]?clink(k.id):esc(k.id)):'').filter(Boolean)}
-function openViewer(id){const b=BMAP[id];if(!b)return;const dlg=$('#viewer');const links=koppelLinks(b);
+/* bladeren in de vergroting: lijst = de beelden van dezelfde galerij (of van de hele pagina) in schermvolgorde */
+let VLIST=[],VIDX=-1;
+function viewerLijst(el){const box=el.closest('.gal')||$('#main');
+  if(box.classList.contains('bank')&&REG.bf&&REG.bf._rows)return REG.bf._rows.map(b=>b.id); /* beeldbank: alle beelden van de huidige keuze, ook die nog niet getoond zijn */const ids=[];for(const x of box.querySelectorAll('[data-beeld]')){const i=x.dataset.beeld;if(!ids.includes(i))ids.push(i)}return ids}
+function viewerStap(d){if(VLIST.length<2)return;VIDX=(VIDX+d+VLIST.length)%VLIST.length;openViewer(VLIST[VIDX],true);const f=$(d<0?'#viewerprev':'#viewernext');if(f)f.focus()}
+function openViewer(id,blader){const b=BMAP[id];if(!b)return;const dlg=$('#viewer');const links=koppelLinks(b);
+  if(!blader){VIDX=VLIST.indexOf(id);if(VIDX<0){VLIST=[id];VIDX=0}}
+  const nav=VLIST.length>1?`<button type="button" class="vnav prev" id="viewerprev" aria-label="Vorige">‹</button><button type="button" class="vnav next" id="viewernext" aria-label="Volgende">›</button><p class="vteller" aria-live="polite">${VIDX+1} / ${VLIST.length}</p>`:'';
   $('#viewerbody').innerHTML=`${isMedia(b)?videoPlayer(b):`<img src="${esc(bsrc(b.bestand))}" alt="${esc(b.bijschrift||b.soort)}">`}<p>${esc(b.bijschrift||'')}</p><p class="small">${b.datum?datumTxt(b.datum)+' · ':''}${esc(b.soort)} · ${bron(b)}</p>${links.length?`<p class="small">Gekoppeld aan: ${links.join(', ')}</p>`:''}`;
-  if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}
+  $('#viewerbody').insertAdjacentHTML('afterbegin',nav);
+  if(!dlg.open){if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}}
 
 
 /* ---------- OVER VVV: oprichting (data.json → oprichting, Delpher) en clubfeiten ---------- */
@@ -591,13 +599,19 @@ document.addEventListener('click',e=>{
   const ss=t.closest('[data-ssort]');if(ss){const k=ss.dataset.ssort;SPS.d=SPS.k===k?-SPS.d:(k==='n'?1:-1);SPS.k=k;$('#spl').innerHTML=spTable();const nb=document.querySelector(`[data-ssort="${k}"]`);if(nb)nb.focus();return}
   const so=t.closest('[data-sort]');if(so){const k=so.dataset.sort;PS.d=PS.k===k?-PS.d:(k==='n'||k==='first'?1:-1);PS.k=k;runFilter('pf');const nb=document.querySelector(`[data-sort="${k}"]`);if(nb)nb.focus();return}
   const tl=t.closest('[data-tl]');if(tl){const v=tl.dataset.tl;document.querySelectorAll('[data-tl]').forEach(b=>{const on=b===tl;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))});document.querySelectorAll('#tl li').forEach(li=>li.hidden=!!v&&li.dataset.soort!==v);return}
-  const im=t.closest('[data-beeld]');if(im){openViewer(im.dataset.beeld);return}
+  if(t.closest('#viewerprev')){viewerStap(-1);return}
+  if(t.closest('#viewernext')){viewerStap(1);return}
+  const im=t.closest('[data-beeld]');if(im&&!im.closest('#viewer')){VLIST=viewerLijst(im);openViewer(im.dataset.beeld);return}
   if(t.closest('#viewerclose')){$('#viewer').close();return}
   if(t.id==='viewer'){t.close();return}
   if(t.closest('#morebtn')){const m=$('#moremenu');m.hidden=!m.hidden;$('#morebtn').setAttribute('aria-expanded',String(!m.hidden));if(!m.hidden)m.querySelector('a').focus();return}
   const tr=t.closest('tr[data-href]');if(tr&&!t.closest('a,button,summary')&&!window.getSelection().toString()){location.hash=tr.dataset.href}
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMore()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMore();
+  if($('#viewer').open&&(e.key==='ArrowLeft'||e.key==='ArrowRight')&&!(e.target.closest&&e.target.closest('video,audio,iframe'))){e.preventDefault();viewerStap(e.key==='ArrowLeft'?-1:1)}});
+/* vegen op mobiel */
+(()=>{let x0=null,y0=null;const v=$('#viewer');v.addEventListener('touchstart',e=>{if(e.touches.length===1){x0=e.touches[0].clientX;y0=e.touches[0].clientY}},{passive:true});
+  v.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5&&!e.target.closest('video,audio,iframe'))viewerStap(dx<0?1:-1)},{passive:true})})();
 const THEMES=['','licht','donker'],TLAB={'':'Automatisch',licht:'Licht',donker:'Donker'};
 function setTheme(t){const r=document.documentElement;if(t)r.dataset.theme=t;else delete r.dataset.theme;try{t?localStorage.setItem('vvv-thema',t):localStorage.removeItem('vvv-thema')}catch(e){}const l=$('#themelabel');if(l)l.textContent=TLAB[t];$('#themebtn').setAttribute('aria-label','Kleurmodus: '+TLAB[t]+'. Klik om te wisselen.')}
 $('#themebtn').addEventListener('click',()=>{const c=document.documentElement.dataset.theme||'';setTheme(THEMES[(THEMES.indexOf(c)+1)%3])});
