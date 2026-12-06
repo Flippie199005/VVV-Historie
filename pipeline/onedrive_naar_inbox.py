@@ -16,6 +16,19 @@ import base64, json, os, sys, tempfile, urllib.parse, urllib.request
 SKIP = {'desktop.ini', 'thumbs.db', '.ds_store'}
 UA = {'User-Agent': 'Mozilla/5.0 (VVV-historie)'}
 BASES = ['https://api.onedrive.com/v1.0', 'https://graph.microsoft.com/v1.0']
+# Nieuwe OneDrive-links (1drv.ms/f/c/...) openen alleen met het anonieme 'badger'-token dat de
+# OneDrive-website zelf ook gebruikt voor bezoekers zonder account.
+BADGER_APP = '5cbed6ac-a083-4e14-b191-b4ba07653de2'
+PC_BASE = 'https://my.microsoftpersonalcontent.com/_api/v2.0'
+AUTH = {}
+
+
+def badger():
+    req = urllib.request.Request('https://api-badgerp.svc.ms/v1.0/token', method='POST',
+                                 data=json.dumps({'appId': BADGER_APP}).encode(),
+                                 headers={**UA, 'Content-Type': 'application/json'})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)['token']
 
 
 def share_token(link):
@@ -23,13 +36,13 @@ def share_token(link):
 
 
 def get_json(url):
-    req = urllib.request.Request(url, headers={**UA, 'Accept': 'application/json', 'Prefer': 'redeemSharingLink'})
+    req = urllib.request.Request(url, headers={**UA, **AUTH, 'Accept': 'application/json', 'Prefer': 'autoredeem'})
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)
 
 
 def download(url, pad):
-    req = urllib.request.Request(url, headers=UA)
+    req = urllib.request.Request(url, headers={**UA, **(AUTH if PC_BASE in url or 'api.onedrive' in url else {})})
     n = 0
     with urllib.request.urlopen(req, timeout=300) as r, open(pad, 'wb') as f:
         if 'text/html' in (r.headers.get('Content-Type') or ''):
@@ -72,6 +85,12 @@ def main():
             root = get_json(f'{b}/shares/{tok}/driveItem?$expand=children'); base = b; break
         except Exception as e:  # noqa: BLE001
             fouten.append(f'{b}: {e}')
+    if not root:
+        try:
+            AUTH['Authorization'] = 'Badger ' + badger()
+            root = get_json(f'{PC_BASE}/shares/{tok}/driveItem?$expand=children'); base = PC_BASE
+        except Exception as e:  # noqa: BLE001
+            fouten.append(f'{PC_BASE} (badger): {e}')
     if not root:
         print('Kon de deellink niet openen. Staat hij op "Iedereen met de koppeling"?'); print('\n'.join(fouten)); return 1
     print(f"gedeeld item: {root.get('name')} ({'map' if 'folder' in root else 'bestand'}, {root.get('size', 0) / 1e6:.0f} MB) via {base}")
