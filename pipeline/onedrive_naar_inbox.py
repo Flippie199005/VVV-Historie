@@ -102,7 +102,17 @@ def main():
     lijst = [(p, it) for p, it in lijst if os.path.basename(p).lower() not in SKIP]
     print(f'{len(lijst)} bestanden, samen {sum(it.get("size", 0) for _, it in lijst) / 1e6:.0f} MB')
     if droog:
-        for p, it in lijst[:200]: print(f'  {p}  ({it.get("size", 0) / 1e6:.1f} MB)')
+        import collections
+        per_ext, per_map = collections.Counter(), collections.defaultdict(lambda: [0, 0])
+        for p, it in lijst:
+            mb = it.get('size', 0) / 1e6
+            per_ext[os.path.splitext(p)[1].lower() or '(geen)'] += mb
+            m = '/'.join(p.split('/')[1:3]) if '/' in p else p
+            per_map[os.path.dirname(m) or m][0] += 1; per_map[os.path.dirname(m) or m][1] += mb
+        print('per soort (MB):', {k: round(v) for k, v in per_ext.most_common()})
+        print('aantal per soort:', dict(collections.Counter(os.path.splitext(p)[1].lower() for p, _ in lijst).most_common()))
+        for m, (n, mb) in sorted(per_map.items()): print(f'  MAP {m}: {n} bestanden, {mb:.0f} MB')
+        for p, it in sorted(lijst, key=lambda x: -x[1].get('size', 0))[:40]: print(f'  GROOT {p}  ({it.get("size", 0) / 1e6:.0f} MB)')
         return 0
 
     import boto3
