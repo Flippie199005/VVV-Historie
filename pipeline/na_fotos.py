@@ -102,7 +102,7 @@ def main():
         tekst = f'{besch} {org} {alg}'
         if not re.search(r'\bVVV\b|VVV-Venlo', tekst): stats['geen VVV'] += 1; continue
         if not re.search(r'voetbal|elftal|wedstrijd|keeper|doelman|speler|trainer', tekst, re.I): stats['geen voetbal'] += 1; continue
-        if re.search(r'toeris|vreemdelingenverkeer|VVV-kantoor|informatiebureau', tekst, re.I): stats['toerisme'] += 1; continue
+        if re.search(r'toeris|vreemdelingenverkeer|VVV-kantoor|informatiebureau|VVV te (?!Venlo)|deputatie van de VVV', tekst, re.I): stats['toerisme'] += 1; continue
         if not VRIJ.search(rechten): stats['rechten niet vrij'] += 1; continue
         if fid in bekend: stats['al in catalogus'] += 1; continue
         d = datum((veld(f, 'dcterms_date') or [''])[0])
