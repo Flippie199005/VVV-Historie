@@ -45,6 +45,254 @@
    "op": "2026-12-06T21:12",
    "status": "verwerkt",
    "reactie": "Verwerkt in pipeline/personen_extra.json (geboorteplaats, land, overlijdensplaats); staat na de bouw in data.json bij de speler."
+  },
+  {
+   "id": "w0003",
+   "type": "wedstrijd",
+   "doel": "1956-02-26",
+   "label": "26-2-1956 VVV - Noord-Limburgs Elftal",
+   "velden": {
+    "a": 1500,
+    "note": "Een koude sneeuwwedstrijd op de februari zondag",
+    "ev": [
+     {
+      "v": 1,
+      "s": [
+       1,
+       0
+      ],
+      "id": "hans-sleven"
+     },
+     {
+      "v": 1,
+      "s": [
+       2,
+       0
+      ],
+      "id": "hans-sleven"
+     },
+     {
+      "v": 1,
+      "s": [
+       3,
+       0
+      ],
+      "id": "hans-sleven"
+     },
+     {
+      "v": 1,
+      "s": [
+       4,
+       0
+      ],
+      "id": "hans-sleven"
+     },
+     {
+      "v": 1,
+      "s": [
+       5,
+       0
+      ],
+      "id": "hans-sleven"
+     },
+     {
+      "v": 0,
+      "s": [
+       5,
+       1
+      ],
+      "p": "Jan Seelen"
+     },
+     {
+      "v": 1,
+      "s": [
+       6,
+       1
+      ]
+     },
+     {
+      "v": 1,
+      "s": [
+       7,
+       1
+      ]
+     }
+    ]
+   },
+   "samenvatting": [
+    "Bijzonderheid: — → Een koude sneeuwwedstrijd op de februari zondag",
+    "Toeschouwers: — → 1500",
+    "Doelpunt: erbij: 1-0 Hans Sleven",
+    "Doelpunt: erbij: 2-0 Hans Sleven",
+    "Doelpunt: erbij: 3-0 Hans Sleven",
+    "Doelpunt: erbij: 4-0 Hans Sleven",
+    "Doelpunt: erbij: 5-0 Hans Sleven",
+    "Doelpunt: erbij: 5-1 Jan Seelen (tegenstander)",
+    "Doelpunt: erbij: 6-1 onbekend",
+    "Doelpunt: erbij: 7-1 onbekend"
+   ],
+   "bronnen": [
+    {
+     "naam": "boek, Van gijs to mikan"
+    },
+    {
+     "naam": "'"
+    }
+   ],
+   "door": "Dave",
+   "op": "2026-12-07T14:53",
+   "status": "nieuw"
+  },
+  {
+   "id": "w0004",
+   "type": "persoon",
+   "doel": "josef-horesj",
+   "label": "Josef Horesj",
+   "velden": {
+    "gp": "Wenen"
+   },
+   "bronnen": [
+    {
+     "naam": "wikipedia"
+    },
+    {
+     "naam": "-"
+    }
+   ],
+   "door": "Dave",
+   "op": "2026-12-07T15:00",
+   "status": "nieuw"
+  },
+  {
+   "id": "w0005",
+   "type": "wedstrijd",
+   "doel": "1976-08-29",
+   "label": "29-8-1976 De Graafschap - FC VVV",
+   "velden": {
+    "lu": [
+     {
+      "id": "eddy-sobczak",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "huub-vercoulen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U74"
+     },
+     {
+      "id": "rob-monnee",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "kurt-rettkowski",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "gerrit-kramer",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "piet-pala",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "marinus-van-dinter",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "albert-van-der-weide",
+      "basis": 1,
+      "goals": 1,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "stefan-kurcinac",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "mikan-jovanovic",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "ger-van-rosmalen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U64"
+     },
+     {
+      "id": "joop-de-klerk",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I74"
+     },
+     {
+      "id": "gerrie-de-jonge",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I64"
+     }
+    ]
+   },
+   "samenvatting": [
+    "Opstelling: Huub Vercoulen: basis, wissel U → Huub Vercoulen: basis, wissel U74",
+    "Opstelling: Ger van Rosmalen: basis, wissel U → Ger van Rosmalen: basis, wissel U64",
+    "Opstelling: Joop de Klerk: invaller, wissel I → Joop de Klerk: invaller, wissel I74",
+    "Opstelling: Gerrie de Jonge: invaller, wissel I → Gerrie de Jonge: invaller, wissel I64"
+   ],
+   "bronnen": [
+    {
+     "naam": "van gijs tot mikan, boek"
+    },
+    {
+     "naam": "'"
+    }
+   ],
+   "door": "Dave",
+   "op": "2026-12-07T17:11",
+   "status": "nieuw"
   }
  ]
 }
