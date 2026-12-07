@@ -790,5 +790,20 @@
    ],
    "notitie": "Bijschrift: het elftal dat in de eerste wedstrijd na de fusie Ajax in Amsterdam met 2-3 versloeg. Staand: Mon Heger (grensrechter), Jeu Sijbers, Gijs Nass, Willy Heger, Piet Gubbels, Coy Koopal, Jan Schatorjé, Jan Klaassens en trainer Ferdi Silz; gehurkt: Antoon van der Hurk, Frans Swinkels, Herman Teeuwen en Jenne Smit."
   }
+ ],
+ "2008-09-24|FC Volendam": [
+  {
+   "naam": "ESPN",
+   "link": "https://www.espn.nl/voetbal/wedstrijd/_/wedstrijdId/255611/fc-volendam-vvv-venlo",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "gecontroleerd door Dave"
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2008/09",
+   "beoordeling": "Het derde Volendam-doelpunt (97e minuut, verlenging) was van Cecilio Lopes volgens het clubarchief en ESPN; Wikipedia noemt ten onrechte Sheotahul."
+  }
  ]
 }

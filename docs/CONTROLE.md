@@ -31,7 +31,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 56 |
-| Bronnen die afwijken van de site | 242 |
+| Bronnen die afwijken van de site | 241 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -316,7 +316,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (242)
+## Bronnen die afwijken van de site (241)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -500,7 +500,6 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - Excelsior - VVV: voetbal.com: 800 toeschouwers (site: 724)
 - VVV - Heracles Almelo: voetbal.com: 5.860 toeschouwers (site: 6.000)
 - Maccabi Tel Aviv - VVV: Wikipedia – VVV-Venlo in het seizoen 2008/09: uitslag 2-2 (VVV thuis) (site: 2-2)
-- VVV - FC Volendam: Wikipedia – VVV-Venlo in het seizoen 2008/09: doelpunten FC Volendam: Tuijp, Boots, Sheotahul (site: Jack Tuyp, Mathieu Boots, Cecilio Lopes)
 - Haarlem - VVV: Wikipedia – VVV-Venlo in het seizoen 2008/09: doelpunt De Regt in minuut 86 (site: 88)
 - VVV - Telstar: Wikipedia – VVV-Venlo in het seizoen 2008/09: 5.696 toeschouwers (site: 6.000)
 - Almere City FC - VVV: Wikipedia – VVV-Venlo in het seizoen 2008/09: doelpunt El Gaaouiri in minuut 85 (site: 83); basis: Wikipedia noemt De Regt, Fleuren, Verbeek, site Rachid Ofrany, Adil Auassar, Leon Kantelberg
