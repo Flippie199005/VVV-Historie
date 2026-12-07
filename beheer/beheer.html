@@ -107,6 +107,7 @@ function bewaarCfg(onthoud){const s=JSON.stringify(CFG);try{sessionStorage.setIt
 /* ---------- hulpjes ---------- */
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uit=m=>m.gf==null?'':(m.h?`${m.gf}-${m.ga}`:`${m.ga}-${m.gf}`); // uitslag thuis-uit (gf/ga = VVV/tegenstander)
 const slug=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const kloon=o=>JSON.parse(JSON.stringify(o));
 const seizoenVan=d=>{const y=+d.slice(0,4),m=+d.slice(5,7);return m>=7?`${y}-${y+1}`:`${y-1}-${y}`};
@@ -185,7 +186,7 @@ function vulDatalists(){
   let dl=document.getElementById('dls');if(!dl){dl=document.createElement('div');dl.id='dls';document.body.append(dl)}
   const opt=(v,l)=>`<option value="${esc(v)}">${esc(l)}</option>`;
   dl.innerHTML=`<datalist id="dl-persoon">${ST.personen.map(p=>opt(p.id,p.n)).join('')}</datalist>
-  <datalist id="dl-wedstrijd">${ST.wed.slice().reverse().map(w=>opt(w.wid,`${fd(w.m.d)} ${w.n} ${w.m.gf??''}-${w.m.ga??''}`)).join('')}</datalist>
+  <datalist id="dl-wedstrijd">${ST.wed.slice().reverse().map(w=>opt(w.wid,`${fd(w.m.d)} ${w.n} ${uit(w.m)}`)).join('')}</datalist>
   <datalist id="dl-seizoen">${ST.seizoenen.map(s=>opt(s,s)).join('')}</datalist>
   <datalist id="dl-club">${ST.clubs.map(c=>opt(c,c)).join('')}</datalist>
   <datalist id="dl-beeld">${ST.cat.beelden.map(b=>opt(b.id,(b.bijschrift||b.soort).slice(0,70))).join('')}</datalist>
@@ -194,7 +195,7 @@ function vulDatalists(){
 function koppelLabel(k){
   if(!k.id)return {t:'',ok:false};
   if(k.type==='persoon'){const p=ST.persMap[k.id];return p?{t:p.n,ok:true}:{t:'onbekende persoons-ID',ok:false}}
-  if(k.type==='wedstrijd'){const w=ST.wedMap[k.id];return w?{t:`${fd(w.m.d)} ${w.n} ${w.m.gf??''}-${w.m.ga??''}`,ok:true}:{t:'geen wedstrijd met deze ID',ok:false}}
+  if(k.type==='wedstrijd'){const w=ST.wedMap[k.id];return w?{t:`${fd(w.m.d)} ${w.n} ${uit(w.m)}`,ok:true}:{t:'geen wedstrijd met deze ID',ok:false}}
   if(k.type==='seizoen')return ST.seizoenen.includes(k.id)?{t:'seizoen '+k.id,ok:true}:{t:'onbekend seizoen',ok:false};
   if(k.type==='club')return ST.clubs.includes(k.id)?{t:k.id,ok:true}:{t:'club niet in data.json',ok:false};
   return {t:'',ok:false}}
@@ -462,7 +463,7 @@ function tWedstrijden(){werkTellingBij();
   const nieuw=ST.selW==='nieuw';const w=nieuw?null:ST.selW&&ST.wedMap[ST.selW];
   $('#main').innerHTML=`<h2>Wedstrijden betaald voetbal</h2><p class="klein muted" style="max-width:900px">Pas algemene gegevens, doelpunten, kaarten en de opstelling rij voor rij aan, of voer een nieuwe wedstrijd in. Alleen wat je verandert gaat naar de <b>wachtrij</b>; de datachat zet het in de bronbestanden en controleert de telregels. Wat je zelf invoert heeft <b>één bron</b> nodig. Amateurduels (vóór 1954) pas je aan bij <a href="#" data-naar="amateur">Amateurduels</a>.</p>
   <div class="split wed"><div><div class="paneel rij"><div><label for="w-q">Zoek op datum, tegenstander of seizoen</label><input id="w-q" value="${esc(ST.qW||'')}" placeholder="bijv. 1976-1977, Ajax of 12-3-1988"></div><div><label for="w-bf">Bronnen</label><select id="w-bf"><option value="">Alle wedstrijden</option><option value="v"${bf==='v'?' selected':''}>Met verschillen tussen bronnen</option><option value="1"${bf==='1'?' selected':''}>Uitslag nog geen twee bronnen (officieel)</option></select></div><div style="flex:0 0 auto"><button class="btn licht" id="w-nieuw">+ Nieuwe wedstrijd</button></div></div>
-   <div class="lijst"><table><thead><tr><th>Datum</th><th>Wedstrijd</th><th>Uitslag</th><th>Type</th></tr></thead><tbody>${lijst.slice(0,300).map(x=>`<tr class="klik${x.wid===ST.selW?' actief':''}" data-w="${esc(x.wid)}"><td class="klein">${fd(x.m.d)}</td><td>${esc(x.n)}${openstaand('wedstrijd',x.wid).length?' <span class="pill">in wachtrij</span>':''}</td><td>${x.m.gf??''}-${x.m.ga??''}${bcv(x.m)?' <span class="fout" title="verschillen tussen bronnen">≠</span>':''}</td><td class="klein">${esc(x.m.c)}</td></tr>`).join('')}</tbody></table></div><p class="klein muted">${lijst.length>300?`Eerste 300 van ${lijst.length}; zoek verder om te verfijnen.`:lijst.length+' wedstrijden'}</p></div>
+   <div class="lijst"><table><thead><tr><th>Datum</th><th>Wedstrijd</th><th>Uitslag</th><th>Type</th></tr></thead><tbody>${lijst.slice(0,300).map(x=>`<tr class="klik${x.wid===ST.selW?' actief':''}" data-w="${esc(x.wid)}"><td class="klein">${fd(x.m.d)}</td><td>${esc(x.n)}${openstaand('wedstrijd',x.wid).length?' <span class="pill">in wachtrij</span>':''}</td><td>${uit(x.m)}${bcv(x.m)?' <span class="fout" title="verschillen tussen bronnen">≠</span>':''}</td><td class="klein">${esc(x.m.c)}</td></tr>`).join('')}</tbody></table></div><p class="klein muted">${lijst.length>300?`Eerste 300 van ${lijst.length}; zoek verder om te verfijnen.`:lijst.length+' wedstrijden'}</p></div>
   <div>${nieuw||w?wedFormulier(w):'<div class="paneel muted">Kies een wedstrijd of voer een nieuwe in.</div>'}</div></div>`;
   $('#w-q').oninput=e=>{ST.qW=e.target.value;clearTimeout(ST._qt);ST._qt=setTimeout(()=>{tWedstrijden();const i=$('#w-q');i.focus();i.setSelectionRange(i.value.length,i.value.length)},250)};
   document.querySelector('[data-naar]').onclick=e=>{e.preventDefault();ST.tab='amateur';teken()};
@@ -487,7 +488,7 @@ function wedFormulier(x){const nieuw=!x;const m=nieuw?{}:x.m;
   const kop=nieuw?`<h3 style="margin-top:0">Nieuwe wedstrijd</h3>
    <div class="rij"><div class="veld"><label for="wn-d">Datum *</label><input id="wn-d" type="date" value="${esc(w.alg.d||'')}"></div><div class="veld"><label for="wn-c">Type *</label><select id="wn-c">${TYPES.filter(t=>t[0]!=='O').map(([k,l])=>`<option value="${k}"${(w.alg.c||'C')===k?' selected':''}>${l}</option>`).join('')}</select></div><div class="veld"><label for="wn-h">Thuis / uit</label><select id="wn-h"><option value="1"${w.h?' selected':''}>VVV thuis</option><option value="0"${w.h?'':' selected'}>VVV uit</option></select></div></div>
    <div class="rij"><div class="veld" style="flex:2 1 220px"><label for="wn-o">Tegenstander *</label><input id="wn-o" list="dl-club" value="${esc(w.alg.o||'')}"></div><div class="veld"><label for="wn-gf">Goals VVV</label><input id="wn-gf" inputmode="numeric" value="${esc(w.alg.gf??'')}"></div><div class="veld"><label for="wn-ga">Goals tegenstander</label><input id="wn-ga" inputmode="numeric" value="${esc(w.alg.ga??'')}"></div></div>`
-   :`<h3 style="margin-top:0">${esc(x.n)} ${m.gf??''}-${m.ga??''}</h3><p class="klein muted">ID ${esc(x.wid)} · ${fd(m.d)} · seizoen ${esc(x.s)} · type ${esc(m.c)} · VVV ${m.h?'thuis':'uit'}${m.ploeg?' · '+esc(m.ploeg):''}</p>`;
+   :`<h3 style="margin-top:0">${esc(x.n)} ${uit(m)}</h3><p class="klein muted">ID ${esc(x.wid)} · ${fd(m.d)} · seizoen ${esc(x.s)} · type ${esc(m.c)} · VVV ${m.h?'thuis':'uit'}${m.ploeg?' · '+esc(m.ploeg):''}</p>`;
   return `${ploegLijst(sn)}<div class="paneel" id="wform">${kop}
   ${nieuw?'':bronnenKader(m)}
   ${open.length?`<div class="kader">Al in de wachtrij voor deze wedstrijd: ${open.map(o=>esc((o.samenvatting||Object.keys(o.velden||{})).slice(0,3).join('; ')||'correctie')).join(' | ')}</div>`:''}
@@ -608,7 +609,7 @@ function tAmateur(){werkTellingBij();
     <div><label for="a-s">Seizoen</label><select id="a-s"><option value="">Alle</option>${seiz.map(s=>`<option${f.s===s?' selected':''}>${s}</option>`).join('')}</select></div>
     <div><label for="a-st">Status</label><select id="a-st"><option value="">Alle</option>${AMSTATUS.map(s=>`<option${f.status===s?' selected':''}>${s}</option>`).join('')}</select></div>
     <div style="flex:0 0 auto"><button class="btn licht" id="a-nieuw">+ Nieuw duel</button></div></div>
-   <div class="lijst"><table><thead><tr><th>Datum</th><th>Wedstrijd</th><th>Uitslag</th><th>Status</th></tr></thead><tbody>${lijst.map(w=>{const k=w._k||w._nieuw;return `<tr class="klik${k===ST.selA?' actief':''}" data-a="${esc(k)}"><td class="klein">${w.d?fd(w.d):'<span class="fout">geen datum</span>'}</td><td>${esc(w.h?'VVV - '+w.o:w.o+' - VVV')}<br><span class="klein muted">${esc(w.competitie||w.c||'')}</span>${ST.vuilA.has(w._k)||w._nieuw?' <span class="pill">gewijzigd</span>':''}</td><td>${w.gf??''}-${w.ga??''}</td><td class="klein">${esc(w.status||'')}</td></tr>`}).join('')}</tbody></table></div><p class="klein muted">${lijst.length} duels</p></div>
+   <div class="lijst"><table><thead><tr><th>Datum</th><th>Wedstrijd</th><th>Uitslag</th><th>Status</th></tr></thead><tbody>${lijst.map(w=>{const k=w._k||w._nieuw;return `<tr class="klik${k===ST.selA?' actief':''}" data-a="${esc(k)}"><td class="klein">${w.d?fd(w.d):'<span class="fout">geen datum</span>'}</td><td>${esc(w.h?'VVV - '+w.o:w.o+' - VVV')}<br><span class="klein muted">${esc(w.competitie||w.c||'')}</span>${ST.vuilA.has(w._k)||w._nieuw?' <span class="pill">gewijzigd</span>':''}</td><td>${uit(w)}</td><td class="klein">${esc(w.status||'')}</td></tr>`}).join('')}</tbody></table></div><p class="klein muted">${lijst.length} duels</p></div>
   <div>${sel?amFormulier(sel):'<div class="paneel muted">Kies een duel of maak een nieuw duel aan.</div>'}</div></div>`;
   const her=()=>tAmateur();
   $('#a-q').oninput=e=>{f.q=e.target.value;clearTimeout(ST._qt);ST._qt=setTimeout(()=>{her();const i=$('#a-q');i.focus();i.setSelectionRange(i.value.length,i.value.length)},250)};
@@ -618,7 +619,7 @@ function tAmateur(){werkTellingBij();
   if(sel)koppelAmFormulier(sel)}
 function amFormulier(w){
   const ev=w.ev||[];const br=(w.bronnen||[]).map(b=>typeof b==='string'?{naam:b}:b);
-  return `<div class="paneel" id="aform"><h3 style="margin-top:0">${w._nieuw&&!ST.nieuwA.includes(w)?'Nieuw amateurduel':esc(w.h?'VVV - '+w.o:w.o+' - VVV')+' '+(w.gf??'')+'-'+(w.ga??'')}</h3>
+  return `<div class="paneel" id="aform"><h3 style="margin-top:0">${w._nieuw&&!ST.nieuwA.includes(w)?'Nieuw amateurduel':esc(w.h?'VVV - '+w.o:w.o+' - VVV')+' '+uit(w)}</h3>
   <div class="rij"><div class="veld"><label for="af-d">Datum (JJJJ-MM-DD)</label><input id="af-d" value="${esc(w.d||'')}"></div><div class="veld"><label for="af-seizoen">Seizoen</label><input id="af-seizoen" value="${esc(w.seizoen||'')}" placeholder="1937-1938"></div>
    <div class="veld"><label for="af-c">Type</label><select id="af-c"><option value="">onbekend (null)</option>${TYPES.map(([k,l])=>`<option value="${k}"${w.c===k?' selected':''}>${k} · ${l}</option>`).join('')}</select></div></div>
   <div class="rij"><div class="veld"><label for="af-competitie">Competitie</label><input id="af-competitie" value="${esc(w.competitie||'')}" placeholder="1e Klasse C, KNVB-beker"></div><div class="veld"><label for="af-rd">Ronde</label><input id="af-rd" value="${esc(w.rd||'')}"></div></div>
