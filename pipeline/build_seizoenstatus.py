@@ -75,12 +75,16 @@ def tab(rs):
     return out
 
 ok = [r for r in rijen if r['ok']]
-top = sorted([r for r in rijen if not r['ok']], key=lambda r: -r['winst'])
+top = sorted([r for r in rijen if not r['ok'] and not r['amateur']], key=lambda r: -r['winst'])
+top_am = sorted([r for r in rijen if not r['ok'] and r['amateur']], key=lambda r: -r['winst'])
+LOPEND = max(r['s'] for r in rijen)
+top = [r for r in top if r['s'] != LOPEND]   # lopend seizoen wordt wekelijks bijgewerkt
 uit = ['# Seizoensstatus', '',
        '_Gegenereerd door `pipeline/build_seizoenstatus.py` – niet met de hand bewerken._', '',
        'Per seizoen hoe compleet en hoe goed gecontroleerd de wedstrijden zijn. ✔ = gecontroleerd: elk duel heeft de uitslag in minstens twee bronnen buiten het clubarchief, er ontbreken geen competitieduels en er staan geen verschillen open.', '',
        'Winstpunten: ontbrekend competitieduel 5, officieel duel zonder opstelling 3 (amateurtijd 1), uitslag alleen uit het clubarchief 2, uitslag met één bron 1, VVV-doelpunt zonder maker 1 (oefenduel 0,25), ontbrekende toeschouwers/scheidsrechter 0,5 (betaald voetbal).', '',
        f'## Gecontroleerd ({len(ok)})', ''] + ([', '.join(r['s'] for r in ok)] if ok else ['Nog geen.']) + ['',
-       '## Werklijst: meeste winst eerst', ''] + tab(top[:40]) + ['', '## Alle seizoenen', ''] + tab(rijen) + ['']
+       '## Werklijst betaald voetbal (gaat voor), meeste winst eerst', '', f'Het lopende seizoen ({LOPEND}) staat er niet in.', ''] + tab(top) + ['',
+       '## Werklijst amateurtijd, meeste winst eerst', ''] + tab(top_am) + ['', '## Alle seizoenen', ''] + tab(rijen) + ['']
 open(os.path.join(ROOT, 'docs', 'SEIZOENSTATUS.md'), 'w', encoding='utf-8').write('\n'.join(uit))
-print('seizoensstatus:', len(rijen), 'seizoenen,', len(ok), 'gecontroleerd; top:', ', '.join(f"{r['s']} ({r['winst']:g})" for r in top[:5]))
+print('seizoensstatus:', len(rijen), 'seizoenen,', len(ok), 'gecontroleerd; top betaald voetbal:', ', '.join(f"{r['s']} ({r['winst']:g})" for r in top[:5]))
