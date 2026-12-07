@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 1261,
+ "_hoogste_id_ooit": 1350,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -30967,6 +30967,2432 @@
      "type": "persoon",
      "id": "marinus-dijkhuizen",
      "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b1262",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=xix9r4T4m3U",
+   "datum": "2026-12-04",
+   "bijschrift": "Samenvatting (5 min. 58) van Vitesse – VVV-Venlo (2-3), competitie, 4 december 2026. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 4 december 2026)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 358
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-12-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1263",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=uGaXgNrju6c",
+   "datum": "2026-08-23",
+   "bijschrift": "Samenvatting (5 min. 45) van VVV-Venlo – De Graafschap (2-1), competitie, 23 augustus 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 23 augustus 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 345
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-08-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "b1264",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=zekiWaAM0tg",
+   "datum": "2026-09-11",
+   "bijschrift": "Samenvatting (6 min. 00) van VVV-Venlo – TOP Oss (3-1), competitie, 11 september 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 11 september 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-09-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "b1265",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=HE_nPHyQunU",
+   "datum": "2026-08-07",
+   "bijschrift": "Samenvatting (5 min. 58) van VVV-Venlo – Heracles Almelo (3-4), competitie, 7 augustus 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 7 augustus 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 358
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-08-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "b1266",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=713NOdecndE",
+   "datum": "2026-10-24",
+   "bijschrift": "Samenvatting (6 min. 00) van FC Dordrecht – VVV-Venlo (2-4), competitie, 24 oktober 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 24 oktober 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-10-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "b1267",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=hyepA91JfoQ",
+   "datum": "2026-10-31",
+   "bijschrift": "Samenvatting (5 min. 46) van MVV Maastricht – VVV-Venlo (1-2), competitie, 31 oktober 2026. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 31 oktober 2026)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 346
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-10-31"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1268",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=BVKIqDif4gk",
+   "datum": "2026-10-04",
+   "bijschrift": "Samenvatting (5 min. 54) van VVV-Venlo – Roda JC Kerkrade (2-0), competitie, 4 oktober 2026. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 4 oktober 2026)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 354
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-10-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1269",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=gNmE_5HCmrU",
+   "datum": "2026-08-14",
+   "bijschrift": "Samenvatting (5 min. 55) van NAC Breda – VVV-Venlo (0-2), competitie, 14 augustus 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 14 augustus 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 355
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-08-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "b1270",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=BvsoKPMtk5U",
+   "datum": "2026-11-06",
+   "bijschrift": "Samenvatting (6 min. 00) van VVV-Venlo – Jong PSV (1-1), competitie, 6 november 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 6 november 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-11-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "b1271",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=RaGiZLSxkDc",
+   "datum": "2026-10-28",
+   "bijschrift": "Samenvatting (5 min. 56) van VVV-Venlo – Vitesse (0-2), KNVB-beker, 28 oktober 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 28 oktober 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 356
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-10-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "b1272",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=r1wCIBSbhtw",
+   "datum": "2026-10-16",
+   "bijschrift": "Samenvatting (6 min. 00) van VVV-Venlo – Jong AZ (4-4), competitie, 16 oktober 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 16 oktober 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-10-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "b1273",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=UmIni0Q6QNE",
+   "datum": "2026-09-18",
+   "bijschrift": "Samenvatting (5 min. 51) van Jong FC Utrecht – VVV-Venlo (1-3), competitie, 18 september 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 18 september 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 351
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-09-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "b1274",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=md4BlG4w1Tk",
+   "datum": "2026-09-26",
+   "bijschrift": "Samenvatting (5 min. 56) van FC Volendam – VVV-Venlo (3-2), competitie, 26 september 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 26 september 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 356
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-09-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "b1275",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=pv0Z10sP8XU",
+   "datum": "2026-10-09",
+   "bijschrift": "Samenvatting (5 min. 57) van Jong Ajax – VVV-Venlo (0-3), competitie, 9 oktober 2026. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 9 oktober 2026)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 357
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-10-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1276",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=5GMWS4sR6Bw",
+   "datum": "2026-11-20",
+   "bijschrift": "Samenvatting (5 min. 49) van FC Den Bosch – VVV-Venlo (1-0), competitie, 20 november 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 20 november 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 349
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-11-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "b1277",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=xcmclJR13PY",
+   "datum": "2026-09-04",
+   "bijschrift": "Samenvatting (6 min. 00) van Helmond Sport – VVV-Venlo (4-2), competitie, 4 september 2026. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 4 september 2026)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-09-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1278",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=A5HuU7jeHTA",
+   "datum": "2026-11-14",
+   "bijschrift": "Samenvatting (5 min. 51) van VVV-Venlo – FC Eindhoven (1-2), competitie, 14 november 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 14 november 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 351
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-11-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "b1279",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=DvKvsRo5MgE",
+   "datum": "2025-09-21",
+   "bijschrift": "Samenvatting (6 min. 00) van VVV-Venlo – MVV Maastricht (1-0), competitie, 21 september 2025. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 21 september 2025)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-09-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1280",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=w4gSYUOWEGA",
+   "datum": "2026-04-03",
+   "bijschrift": "Samenvatting (5 min. 57) van VVV-Venlo – SC Cambuur (3-0), competitie, 3 april 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 3 april 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 357
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-04-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1281",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=5J8EleESyvk",
+   "datum": "2025-10-28",
+   "bijschrift": "Samenvatting (5 min. 59) van VVV-Venlo – SC Heerenveen (0-3), KNVB-beker, 28 oktober 2025.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 28 oktober 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 359
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-10-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1282",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=h4T_tvDGYoE",
+   "datum": "2025-10-31",
+   "bijschrift": "Samenvatting (5 min. 59) van VVV-Venlo – Vitesse (1-2), competitie, 31 oktober 2025.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 31 oktober 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 359
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-10-31"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1283",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Z9r2t-IHKvc",
+   "datum": "2023-02-03",
+   "bijschrift": "Samenvatting (2 min. 35) van Jong AZ – VVV-Venlo (4-3), competitie, 3 februari 2023.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 3 februari 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 155
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-02-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1284",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6nP1SbUtIk0",
+   "datum": "2026-02-14",
+   "bijschrift": "Samenvatting (5 min. 54) van Vitesse – VVV-Venlo (2-2), competitie, 14 februari 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 14 februari 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 354
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-02-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1285",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=venimYKAIFQ",
+   "datum": "2012-05-02",
+   "bijschrift": "Samenvatting (5 min. 24) van Ajax – VVV-Venlo (2-0), competitie, 2 mei 2012.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 7 mei 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 324
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-05-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b1286",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=pTCM9j-Szig",
+   "datum": "2025-12-19",
+   "bijschrift": "Samenvatting (6 min. 00) van VVV-Venlo – FC Dordrecht (3-1), competitie, 19 december 2025.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 19 december 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-12-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1287",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9kP7ciRyOlg",
+   "datum": "2026-01-16",
+   "bijschrift": "Samenvatting (6 min. 00) van VVV-Venlo – Jong AZ (1-3), competitie, 16 januari 2026. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 16 januari 2026)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-01-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1288",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=K6_xgDG9t1s",
+   "datum": "2026-02-20",
+   "bijschrift": "Samenvatting (5 min. 59) van VVV-Venlo – TOP Oss (1-1), competitie, 20 februari 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 20 februari 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 359
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-02-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1289",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=s5DiUs3GWHs",
+   "datum": "2026-02-27",
+   "bijschrift": "Samenvatting (6 min. 00) van ADO Den Haag – VVV-Venlo (1-0), competitie, 27 februari 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 27 februari 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-02-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1290",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=FSmcd6HzcgQ",
+   "datum": "2025-12-12",
+   "bijschrift": "Samenvatting (5 min. 59) van FC Den Bosch – VVV-Venlo (0-1), competitie, 12 december 2025. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 12 december 2025)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 359
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-12-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1291",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Vj_V06CHqf8",
+   "datum": "2023-03-31",
+   "bijschrift": "Samenvatting (5 min. 04) van VVV-Venlo – NAC Breda (1-3), competitie, 31 maart 2023.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 31 maart 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 304
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-03-31"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1292",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=_SEemBcxanE",
+   "datum": "2025-09-26",
+   "bijschrift": "Samenvatting (5 min. 56) van Jong Ajax – VVV-Venlo (2-4), competitie, 26 september 2025.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 26 september 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 356
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-09-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1293",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=hSEb4E4KBCY",
+   "datum": "2024-04-14",
+   "bijschrift": "Samenvatting (5 min. 55) van VVV-Venlo – FC Groningen (0-1), competitie, 14 april 2024.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 14 april 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 355
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-04-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1294",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=rGCWi7hdZtg",
+   "datum": "2025-10-21",
+   "bijschrift": "Samenvatting (5 min. 57) van VVV-Venlo – Jong FC Utrecht (0-1), competitie, 21 oktober 2025. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 21 oktober 2025)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 357
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-10-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1295",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=qU7F7wCSaZk",
+   "datum": "2025-08-24",
+   "bijschrift": "Samenvatting (5 min. 57) van VVV-Venlo – Roda JC Kerkrade (3-1), competitie, 24 augustus 2025. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 24 augustus 2025)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 357
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-08-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1296",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=cIN5ET3eLCI",
+   "datum": "2021-08-08",
+   "bijschrift": "Samenvatting (5 min. 22) van VVV-Venlo – NAC Breda (2-2), competitie, 8 augustus 2021.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 8 augustus 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 322
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-08-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1297",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Tq2bzu9HmQo",
+   "datum": "2011-08-13",
+   "bijschrift": "Samenvatting (2 min. 51) van Vitesse – VVV-Venlo (4-0), competitie, 13 augustus 2011.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 15 augustus 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 171
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b1298",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=JOM8SjAiqbc",
+   "datum": "2021-05-13",
+   "bijschrift": "Samenvatting (13 min. 46) van Ajax – VVV-Venlo (3-1), competitie, 13 mei 2021.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 13 mei 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 826
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-05-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b1299",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=KStDwOH3M24",
+   "datum": "2025-10-17",
+   "bijschrift": "Samenvatting (5 min. 56) van VVV-Venlo – FC Emmen (4-0), competitie, 17 oktober 2025. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 17 oktober 2025)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 356
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-10-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1300",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=o2IcBF2xKyY",
+   "datum": "2025-10-24",
+   "bijschrift": "Samenvatting (6 min. 00) van FC Eindhoven – VVV-Venlo (0-1), competitie, 24 oktober 2025.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 24 oktober 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-10-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1301",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=uWqTHHnlk5A",
+   "datum": "2023-06-03",
+   "bijschrift": "Samenvatting (11 min. 39) van Almere City FC – VVV-Venlo (1-1), nacompetitie, 3 juni 2023.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 3 juni 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 699
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-06-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1302",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=0HOxP35vSKE",
+   "datum": "2024-03-29",
+   "bijschrift": "Samenvatting (5 min. 54) van VVV-Venlo – TOP Oss (2-0), competitie, 29 maart 2024. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 29 maart 2024)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 354
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-03-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1303",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=D-MjCatnpwk",
+   "datum": "2025-11-24",
+   "bijschrift": "Samenvatting (6 min. 00) van Almere City FC – VVV-Venlo (3-0), competitie, 24 november 2025. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 24 november 2025)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-11-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1304",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=NWXrb7Xoqsg",
+   "datum": "2024-10-13",
+   "bijschrift": "Samenvatting (8 min. 58) van MVV Maastricht – VVV-Venlo (2-0), competitie, 13 oktober 2024.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 13 oktober 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 538
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-10-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1305",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Cgf_3U3oEVA",
+   "datum": "2026-02-07",
+   "bijschrift": "Samenvatting (6 min. 00) van VVV-Venlo – FC Eindhoven (1-0), competitie, 7 februari 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 7 februari 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-02-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1306",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=DVt9jurp31Q",
+   "datum": "2023-05-27",
+   "bijschrift": "Samenvatting (5 min. 13) van Willem II – VVV-Venlo (2-2), nacompetitie, 27 mei 2023.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 27 mei 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 313
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-05-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1307",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=lh9aeXh1Cs0",
+   "datum": "2026-04-17",
+   "bijschrift": "Samenvatting (6 min. 00) van Helmond Sport – VVV-Venlo (2-0), competitie, 17 april 2026. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 17 april 2026)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-04-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1308",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=HlywNUfu2QU",
+   "datum": "2026-03-13",
+   "bijschrift": "Samenvatting (5 min. 47) van MVV Maastricht – VVV-Venlo (2-1), competitie, 13 maart 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 13 maart 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 347
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-03-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1309",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=cgiKc6Y9LTs",
+   "datum": "2025-05-02",
+   "bijschrift": "Samenvatting (5 min. 57) van FC Emmen – VVV-Venlo (2-1), competitie, 2 mei 2025. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 2 mei 2025)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 357
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-05-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1310",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Jmjx7ymB6UM",
+   "datum": "2024-03-15",
+   "bijschrift": "Samenvatting (6 min. 16) van NAC Breda – VVV-Venlo (1-0), competitie, 15 maart 2024. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 15 maart 2024)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 376
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-03-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1311",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=DU0_fFS23rs",
+   "datum": "2025-04-28",
+   "bijschrift": "Samenvatting (9 min. 15) van VVV-Venlo – De Graafschap (3-1), competitie, 28 april 2025. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 28 april 2025)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 555
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-04-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1312",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=BKmgRmigpcc",
+   "datum": "2023-03-13",
+   "bijschrift": "Samenvatting (4 min. 46) van Almere City FC – VVV-Venlo (1-3), competitie, 13 maart 2023. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 13 maart 2023)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 286
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-03-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1313",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=TH4JjJkN8tA",
+   "datum": "2023-11-17",
+   "bijschrift": "Samenvatting (6 min. 03) van VVV-Venlo – Willem II (1-3), competitie, 17 november 2023.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 17 november 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 363
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-11-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1314",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6XzDa_rhTVM",
+   "datum": "2023-10-20",
+   "bijschrift": "Samenvatting (6 min. 08) van FC Den Bosch – VVV-Venlo (1-2), competitie, 20 oktober 2023.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 20 oktober 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 368
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-10-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1315",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=5y7oXjE-6tg",
+   "datum": "2023-04-09",
+   "bijschrift": "Samenvatting (5 min. 05) van Willem II – VVV-Venlo (2-1), competitie, 9 april 2023.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 9 april 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 305
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-04-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1316",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=3Fr9JdynOAw",
+   "datum": "2026-03-06",
+   "bijschrift": "Samenvatting (6 min. 00) van VVV-Venlo – RKC Waalwijk (0-3), competitie, 6 maart 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 6 maart 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-03-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1317",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=fjvhJyJr4XQ",
+   "datum": "2025-08-08",
+   "bijschrift": "Samenvatting (5 min. 50) van De Graafschap – VVV-Venlo (3-2), competitie, 8 augustus 2025. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 8 augustus 2025)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 350
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-08-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1318",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=DbtP5kI2fiQ",
+   "datum": "2023-01-23",
+   "bijschrift": "Samenvatting (5 min. 10) van Jong PSV – VVV-Venlo (1-2), competitie, 23 januari 2023.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 23 januari 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 310
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-01-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1319",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=C7hpMToX7U4",
+   "datum": "2024-12-21",
+   "bijschrift": "Samenvatting (9 min. 51) van VVV-Venlo – Excelsior (1-1), competitie, 21 december 2024. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 21 december 2024)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 591
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-12-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1320",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=WVWusGiEQKY",
+   "datum": "2020-08-26",
+   "bijschrift": "Samenvatting (5 min. 04) van Fortuna Sittard – VVV-Venlo (2-1), oefenduel, 26 augustus 2020.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 26 augustus 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 304
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-08-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b1321",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=LtIbSTQUiS0",
+   "datum": "2025-11-07",
+   "bijschrift": "Samenvatting (6 min. 03) van Jong AZ – VVV-Venlo (0-2), competitie, 7 november 2025.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 7 november 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 363
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-11-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1322",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=CWQvqtfHAsA",
+   "datum": "2017-10-21",
+   "bijschrift": "Samenvatting (1 min. 00) van VVV-Venlo – ADO Den Haag (0-2), competitie, 21 oktober 2017. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 20 oktober 2017)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 60
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-10-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1323",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=rHCLBpOzwHk",
+   "datum": "2023-05-23",
+   "bijschrift": "Samenvatting (4 min. 59) van VVV-Venlo – Willem II (3-2), nacompetitie, 23 mei 2023.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 23 mei 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 299
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-05-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1324",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=nOcdlAx4NXw",
+   "datum": "2025-03-29",
+   "bijschrift": "Samenvatting (10 min. 06) van Roda JC Kerkrade – VVV-Venlo (1-4), competitie, 29 maart 2025. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 29 maart 2025)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 606
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-03-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1325",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=HJEmY0CpjLY",
+   "datum": "2025-01-12",
+   "bijschrift": "Samenvatting (9 min. 09) van Vitesse – VVV-Venlo (1-4), competitie, 12 januari 2025.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 12 januari 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 549
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-01-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1326",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=qsd-g_OqupU",
+   "datum": "2025-09-30",
+   "bijschrift": "Samenvatting (5 min. 58) van VVV-Venlo – FC Den Bosch (0-1), competitie, 30 september 2025. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 30 september 2025)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 358
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-09-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1327",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=A2Hr6uPozS4",
+   "datum": "2025-08-15",
+   "bijschrift": "Samenvatting (5 min. 50) van VVV-Venlo – Jong PSV (0-2), competitie, 15 augustus 2025. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 15 augustus 2025)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 350
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-08-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1328",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=jLpyDRtieuc",
+   "datum": "2011-10-16",
+   "bijschrift": "Samenvatting (5 min. 57) van Feyenoord – VVV-Venlo (4-0), competitie, 16 oktober 2011.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 18 oktober 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 357
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-10-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b1329",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=nrzec6zBwuQ",
+   "datum": "2026-01-26",
+   "bijschrift": "Samenvatting (6 min. 00) van Roda JC Kerkrade – VVV-Venlo (2-2), competitie, 26 januari 2026.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 26 januari 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-01-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1330",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=BIG2w4H6Z_0",
+   "datum": "2012-03-24",
+   "bijschrift": "Samenvatting (4 min. 52) van SC Heerenveen – VVV-Venlo (4-1), competitie, 24 maart 2012.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 26 maart 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 292
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-03-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b1331",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=pGH3O9nXRSY",
+   "datum": "2020-08-14",
+   "bijschrift": "Samenvatting (5 min. 11) van Willem II – VVV-Venlo (2-1), oefenduel, 14 augustus 2020. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 14 augustus 2020)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 311
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-08-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1332",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=b6-FvRfigHY",
+   "datum": "2024-08-16",
+   "bijschrift": "Samenvatting (6 min. 06) van VVV-Venlo – Vitesse (0-1), competitie, 16 augustus 2024. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 16 augustus 2024)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 366
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-08-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1333",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ioKDRigx8fU",
+   "datum": "2024-08-25",
+   "bijschrift": "Samenvatting (6 min. 02) van VVV-Venlo – Roda JC Kerkrade (1-1), competitie, 25 augustus 2024. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 25 augustus 2024)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 362
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-08-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1334",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=2P0UqcwED5I",
+   "datum": "2017-09-21",
+   "bijschrift": "Samenvatting (1 min. 59) van Blauw Geel '38 – VVV-Venlo (0-3), KNVB-beker, 21 september 2017.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 22 september 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 119
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-09-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b1335",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=nhbA1LacwOM",
+   "datum": "2024-09-27",
+   "bijschrift": "Samenvatting (9 min. 35) van FC Volendam – VVV-Venlo (2-4), competitie, 27 september 2024. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 27 september 2024)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 575
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-09-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1336",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=W2NcB6nW4aE",
+   "datum": "2024-11-08",
+   "bijschrift": "Samenvatting (6 min. 18) van VVV-Venlo – Jong AZ (0-1), competitie, 8 november 2024.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 8 november 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 378
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-11-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1337",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=C4z0pCni0EY",
+   "datum": "2024-01-22",
+   "bijschrift": "Samenvatting (6 min. 08) van VVV-Venlo – ADO Den Haag (2-1), competitie, 22 januari 2024.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 22 januari 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 368
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-01-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1338",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=nQmS1M-90qk",
+   "datum": "2024-12-01",
+   "bijschrift": "Samenvatting (8 min. 31) van De Graafschap – VVV-Venlo (3-1), competitie, 1 december 2024. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 1 december 2024)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 511
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-12-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1339",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=fSmx72jKibM",
+   "datum": "2024-11-15",
+   "bijschrift": "Samenvatting (8 min. 17) van Telstar – VVV-Venlo (4-0), competitie, 15 november 2024. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 15 november 2024)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 497
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-11-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b1340",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=-3sddVpOpIE",
+   "datum": "2021-10-26",
+   "bijschrift": "Samenvatting (5 min. 22) van NAC Breda – VVV-Venlo (1-1), KNVB-beker, 26 oktober 2021.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 26 oktober 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 322
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-10-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1341",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=zQSh-LXdPgY",
+   "datum": "2023-02-10",
+   "bijschrift": "Samenvatting (4 min. 35) van VVV-Venlo – Heracles Almelo (3-1), competitie, 10 februari 2023.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 10 februari 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 275
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-02-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1342",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=f6uzQ-6Cfzk",
+   "datum": "2024-01-26",
+   "bijschrift": "Samenvatting (6 min. 14) van De Graafschap – VVV-Venlo (3-0), competitie, 26 januari 2024.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 26 januari 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 374
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-01-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1343",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=c76rf9u8i1k",
+   "datum": "2023-11-03",
+   "bijschrift": "Samenvatting (6 min. 20) van VVV-Venlo – Jong AZ (2-2), competitie, 3 november 2023.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 3 november 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 380
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-11-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1344",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9ic3QovnZp4",
+   "datum": "2023-01-11",
+   "bijschrift": "Samenvatting (3 min. 13) van VVV-Venlo – FC Emmen (2-3), KNVB-beker, 11 januari 2023.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 11 januari 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 193
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-01-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1345",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=F6fuj44soDU",
+   "datum": "2024-02-10",
+   "bijschrift": "Samenvatting (6 min. 11) van SC Cambuur – VVV-Venlo (3-3), competitie, 10 februari 2024.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 10 februari 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 371
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-02-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1346",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Vw0PJecrpFA",
+   "datum": "2025-10-03",
+   "bijschrift": "Samenvatting (5 min. 56) van FC Dordrecht – VVV-Venlo (2-0), competitie, 3 oktober 2025.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 3 oktober 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 356
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-10-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1347",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=yw7i6KqiGvk",
+   "datum": "2012-03-03",
+   "bijschrift": "Samenvatting (6 min. 12) van VVV-Venlo – NAC Breda (2-1), competitie, 3 maart 2012.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 2 april 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 372
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-03-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b1348",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=0JozgPuteII",
+   "datum": "2012-04-22",
+   "bijschrift": "Samenvatting (7 min. 31) van AZ – VVV-Venlo (2-1), competitie, 22 april 2012.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 9 mei 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 451
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-04-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b1349",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=2-ZswQOQymQ",
+   "datum": "2012-03-17",
+   "bijschrift": "Samenvatting (4 min. 32) van VVV-Venlo – NEC (0-2), competitie, 17 maart 2012.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 2 april 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "formaat": {
+    "duur_s": 272
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-03-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b1350",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=5FOVr1GFtho",
+   "datum": "2002-12-13",
+   "bijschrift": "Beelden van ADO Den Haag – VVV (5-1), competitie, 13 december 2002.",
+   "bron": "YouTube, gevonden via fcvideo.nl (video van ADO Den Haag-zijde, geplaatst op 18 januari 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "toegevoegd": "2026-12-07",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2002-12-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2002-2003"
     }
    ]
   }

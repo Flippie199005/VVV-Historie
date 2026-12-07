@@ -143,7 +143,7 @@ def main():
             if x.get(k): x[k] = url(b, k)
         bu = b.get('gav_url') or b.get('na_url') or (b.get('url') if b.get('soort') in ('video', 'audio') else None)
         if bu: x['bron_url'] = bu   # één veld voor 'bekijk het origineel bij de bron'
-        afspeel = afspeel_url(x)
+        afspeel = afspeel_url(x) if x.get('insluitbaar', True) else None   # insluitbaar: false = alleen op YouTube zelf
         if afspeel: x['afspeel_url'] = afspeel
         pub.append(x)
     B = {b['id']: b for b in pub}
