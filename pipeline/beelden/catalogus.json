@@ -18061,8 +18061,7 @@
     },
     {
      "type": "persoon",
-     "id": "mikan-jovanovic",
-     "hoofd": true
+     "id": "mikan-jovanovic"
     }
    ]
   },
@@ -33507,7 +33506,8 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "mikan-jovanovic"
+     "id": "mikan-jovanovic",
+     "hoofd": true
     }
    ]
   },
@@ -33517,7 +33517,7 @@
    "thumb": "foto/vvv-1955-elftal_t.jpg",
    "soort": "teamfoto",
    "datum": "1955",
-   "bijschrift": "Elftalfoto van VVV uit 1955, in het witte shirt met de zwarte V en geringde kousen. Namen staan er niet bij.",
+   "bijschrift": "Elftalfoto van V.V.V. uit 1955 (op de voorkant 'V.V.V.', op de achterkant alleen '1955'), in het witte shirt met de zwarte V en geringde kousen. Namen staan er niet bij.",
    "bron": "foto/kaart uit de collectie van Dave",
    "toegevoegd": "2026-12-07",
    "koppelingen": [

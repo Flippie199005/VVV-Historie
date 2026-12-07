@@ -553,15 +553,6 @@
     "bron_url": "https://collecties.venlo.nl/detail.php?id=1436728"
    }
   ],
-  "Mikan Jovanovic": [
-   {
-    "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0758.jpg",
-    "thumb": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/thumb/b0758.jpg",
-    "caption": "Mikan Jovanovic, spits van VVV.",
-    "bron": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
-    "bron_url": "https://collecties.venlo.nl/detail.php?id=3716877"
-   }
-  ],
   "Jo van Daalen": [
    {
     "src": "https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/b0791.jpg",
@@ -617,6 +608,14 @@
     "thumb": "foto/willy-bothmer-voetbalplaatje_t.jpg",
     "caption": "Willy Bothmer (op het plaatje: Wil Bothmer) in het rood-witte shirt van FC VVV, op een voetbalplaatje (begin jaren tachtig)",
     "bron": "voetbalplaatje \"Willy Bothmer – FC VVV\"; collectie Dave"
+   }
+  ],
+  "Mikan Jovanovic": [
+   {
+    "src": "foto/mikan-jovanovic-voetbalplaatje.jpg",
+    "thumb": "foto/mikan-jovanovic-voetbalplaatje_t.jpg",
+    "caption": "Mikan Jovanovic in het rood-witte shirt van FC VVV, op een voetbalplaatje (tweede helft jaren zeventig)",
+    "bron": "voetbalplaatje \"Mikan Jovanovic – FC VVV\"; collectie Dave"
    }
   ]
  },
