@@ -31,7 +31,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 56 |
-| Bronnen die afwijken van de site | 245 |
+| Bronnen die afwijken van de site | 246 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -316,7 +316,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (245)
+## Bronnen die afwijken van de site (246)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -458,6 +458,7 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - Rohda Raalte: Algemeen Dagblad 1982-10-11: 4-0 in de 83e minuut (site: 84e); 1.400 toeschouwers (site: 1.600)
 - VVV - Rohda Raalte: Leeuwarder Courant 1982-10-11: 4-0 in de 83e minuut (site: 84e); 1.400 toeschouwers (site: 1.600)
 - VVV - PSV: Leeuwarder Courant 1983-01-10: 0-1 door Koolhof in de 9e minuut (site: Poortvliet, 5e); 0-2 door Thoresen in de 16e minuut, terwijl de ruststand 0-1 is en het verslag zelf zegt dat Thoresen kort na rust scoorde (site: 46e)
+- VVV - SVV: Wedstrijdboekje "De Sloef" (VVV – Vitesse, 23-01-1983): gepland op 26 maart 1983 (gespeeld op 3 mei 1983)
 - MVV Maastricht - VVV: Wikipedia – Eerste divisie 1982/83 (nacompetitie)/Wedstrijden: 7.500 toeschouwers (site: 7.000)
 - SC Cambuur - VVV: Wikipedia – Eerste divisie 1982/83 (nacompetitie)/Wedstrijden: 7.500 toeschouwers (site: 7.000)
 - FC Den Bosch - VVV: Limburgsch Dagblad 1983-06-06: wissel De Renett – Nijssen in de 70e minuut (site: 74e); bijna 10.000 toeschouwers (site: 9.500)

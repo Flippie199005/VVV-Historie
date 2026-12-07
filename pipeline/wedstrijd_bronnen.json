@@ -376,6 +376,13 @@
    "delpher": "ddd:011010607:mpeg21:a0177",
    "velden": [],
    "notitie": "speelschema van de extra competitie in de eerste divisie"
+  },
+  {
+   "naam": "Wedstrijdboekje \"De Sloef\" (VVV – Vitesse, 23-01-1983)",
+   "velden": [
+    "datum"
+   ],
+   "notitie": "programma extra competitie: SC Cambuur – VVV op 29/30 januari 1983; VVV speelde mee omdat de eerste divisie een oneven aantal clubs had (SC Amersfoort was weggevallen) en clubs die vrij waren tegen elkaar speelden"
   }
  ],
  "1983-05-03|SVV": [
@@ -406,6 +413,14 @@
    "velden": [
     "uitslag"
    ]
+  },
+  {
+   "naam": "Wedstrijdboekje \"De Sloef\" (VVV – Vitesse, 23-01-1983)",
+   "velden": [],
+   "verschillen": [
+    "gepland op 26 maart 1983 (gespeeld op 3 mei 1983)"
+   ],
+   "notitie": "programma extra competitie: VVV – SVV op 26 maart 1983"
   }
  ],
  "1982-10-09|Rohda Raalte": [
@@ -753,6 +768,15 @@
   {
    "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
    "beoordeling": "1-0 door Richard Knopper volgens clubarchief, Transfermarkt en voetbal.com; Wikipedia noemt Begois."
+  }
+ ],
+ "1983-01-23|Vitesse": [
+  {
+   "naam": "Wedstrijdboekje \"De Sloef\" (VVV – Vitesse, 23-01-1983)",
+   "velden": [
+    "selectie"
+   ],
+   "notitie": "A-selectie FC VVV (p. 9) en het programma van de extra competitie in de eerste divisie"
   }
  ]
 }
