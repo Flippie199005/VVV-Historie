@@ -424,6 +424,262 @@
    "door": "Dave",
    "op": "2026-12-07T17:15",
    "status": "nieuw"
+  },
+  {
+   "id": "w0007",
+   "type": "wedstrijd",
+   "doel": "1976-11-07",
+   "label": "7-11-1976 FC VVV - FC Utrecht",
+   "velden": {
+    "lu": [
+     {
+      "id": "hennie-ardesch",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "huub-vercoulen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U38"
+     },
+     {
+      "id": "jacques-hermans",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "rob-monnee",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "marinus-van-dinter",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "piet-pala",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "kurt-rettkowski",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "albert-van-der-weide",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "stefan-kurcinac",
+      "basis": 1,
+      "goals": 1,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "mikan-jovanovic",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "gerrie-de-jonge",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U78"
+     },
+     {
+      "id": "joop-de-klerk",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I38"
+     },
+     {
+      "id": "jan-verbong",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I78"
+     }
+    ]
+   },
+   "samenvatting": [
+    "Opstelling: Huub Vercoulen: basis, wissel U → Huub Vercoulen: basis, wissel U38",
+    "Opstelling: Gerrie de Jonge: basis, wissel U → Gerrie de Jonge: basis, wissel U78",
+    "Opstelling: Joop de Klerk: invaller, wissel I → Joop de Klerk: invaller, wissel I38",
+    "Opstelling: Jan Verbong: invaller, wissel I → Jan Verbong: invaller, wissel I78"
+   ],
+   "bronnen": [
+    {
+     "naam": "van gijs tot mikan"
+    }
+   ],
+   "door": "Dave",
+   "op": "2026-12-07T17:29",
+   "status": "nieuw"
+  },
+  {
+   "id": "w0008",
+   "type": "wedstrijd",
+   "doel": "1976-11-21",
+   "label": "21-11-1976 FC Den Haag - FC VVV",
+   "velden": {
+    "lu": [
+     {
+      "id": "jochen-vieten",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "marinus-van-dinter",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U72"
+     },
+     {
+      "id": "rob-monnee",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "kurt-rettkowski",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "ger-van-rosmalen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 1,
+      "rood": 0,
+      "wissel": "U76"
+     },
+     {
+      "id": "piet-pala",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 1,
+      "wissel": ""
+     },
+     {
+      "id": "dick-advocaat",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "albert-van-der-weide",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "jan-verbong",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "mikan-jovanovic",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "gerrie-de-jonge",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "henri-brunenberg",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I72"
+     },
+     {
+      "id": "harrie-schreurs",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I76"
+     }
+    ]
+   },
+   "samenvatting": [
+    "Opstelling: Marinus van Dinter: basis, wissel U → Marinus van Dinter: basis, wissel U72",
+    "Opstelling: Ger van Rosmalen: basis, geel 1, wissel U → Ger van Rosmalen: basis, geel 1, wissel U76",
+    "Opstelling: Henri Brunenberg: invaller, wissel I → Henri Brunenberg: invaller, wissel I72",
+    "Opstelling: Harrie Schreurs: invaller, wissel I → Harrie Schreurs: invaller, wissel I76"
+   ],
+   "bronnen": [
+    {
+     "naam": "Van gijs tot mikan"
+    }
+   ],
+   "door": "Dave",
+   "op": "2026-12-07T17:32",
+   "status": "nieuw"
   }
  ]
 }
