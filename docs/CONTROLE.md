@@ -31,7 +31,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 56 |
-| Bronnen die afwijken van de site | 246 |
+| Bronnen die afwijken van de site | 247 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -316,10 +316,11 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (246)
+## Bronnen die afwijken van de site (247)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
+- Ajax - VVV: Krantenknipsel met elftalfoto (krant en datum onbekend, terugblik; foto Nationaal Persbureau): noemt 'Antoon van der Hurk' (site: Ton van den Hurk)
 - VVV - FC Den Bosch: Wikipedia – VVV-Venlo in het seizoen 1954/55: 4.700 toeschouwers (site: 5.000)
 - Xerxes - VVV: Wikipedia – VVV-Venlo in het seizoen 1954/55: doelpunten Xerxes: Verhoeven, Middeldorp (site: Verhoeven, Van Bommel); 1.800 toeschouwers (site: 2.500)
 - VVV - AGOVV Apeldoorn: Wikipedia – VVV-Venlo in het seizoen 1954/55: 8.000 toeschouwers (site: 9.000)
