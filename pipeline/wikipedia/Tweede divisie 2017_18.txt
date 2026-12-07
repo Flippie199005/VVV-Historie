@@ -1,0 +1,641 @@
+# bron: https://nl.wikipedia.org/wiki/Tweede_divisie_2017/18
+{{Infobox voetbal Nederland Tweede divisie
+| Seizoen               = 2017/18
+| Kampioen              = [[VV Katwijk]]
+| Topscorer             = Marciano Mengerink (28)
+| Promotie naar         = Geen promotie mogelijk<ref name="Promotie-/degradatie eerste en tweede divisie">[http://www.knvb.nl/nieuws/amateurvoetbal/uitgelicht/39264/traject-naar-vernieuwing-voetbalpiramide-van-start Traject naar vernieuwing voetbalpiramide van start], KNVB.nl, 2 oktober 2017</ref>
+| Gepromoveerd          = 
+| Gedegradeerd          = [[Achilles '29]]<br />[[ASV De Dijk]]<br />[[FC Lisse]]<br />[[SV TEC]]
+| Aantal clubs          = 18
+| Degradatie naar       = [[Derde divisie (voetbal Nederland)|Derde divisie]]
+| Vorige editie         = Tweede divisie 2016/17
+| Volgende editie       = Tweede divisie 2018/19
+}}
+Het '''seizoen 2017/18''' was het zeventiende seizoen in het bestaan van de Nederlandse '''[[Tweede divisie (voetbal Nederland)|Tweede divisie]]'''. De voetbalcompetitie, georganiseerd door de [[Koninklijke Nederlandse Voetbalbond|KNVB]], is het derde niveau binnen het Nederlandse [[voetbal]], achter de [[Eerste divisie (voetbal Nederland)|Eerste divisie]] en voor de [[Derde divisie (voetbal Nederland)|Derde divisie]].
+
+Op 2 oktober 2017 hebben vertegenwoordigers van amateur- en betaald voetbal tijdens de buitengewone bondsvergadering van de KNVB overeenstemming bereikt over het te volgen traject naar vernieuwing van de voetbalpiramide. Hierin werden afspraken gemaakt omtrent de promotie/degradatie tussen Eerste en Tweede divisie. De afspraak was dat er voor het huidige seizoen geen promotie/degradatie zou plaatsvinden tussen de Eerste en Tweede divisie.<ref name="Promotie-/degradatie eerste en tweede divisie" />.
+De nummers 17 en 18 degradeerden naar de [[Derde divisie (voetbal Nederland)|Derde divisie]] en de nummers 15 en 16 speelden in een nacompetitie om degradatie te voorkomen.
+
+== Ploegen ==
+<div style="font-size:60%; white-space:nowrap;clear:right">
+{{Positiekaart+|Nederland|caption=Tweede Divisie 2017/18|width=400|float=right|places=
+{{Positiekaart~|Nederland|lat=51.77730|lon=5.93263|label=[[Achilles '29]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.36804|lon=4.89058|label=[[Amsterdamsche Football Club|AFC]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.85297|lon=4.53678|label=[[BVV Barendrecht|Barendrecht]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.36804|lon=4.89058|label=[[ASV De Dijk|De Dijk]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.92800|lon=4.25684|label=[[Excelsior Maassluis|Excelsior M]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.02500|lon=5.55500|label=[[GVVV]]}}
+{{Positiekaart~|Nederland|lat=52.57526|lon=6.61519|label=[[HHC Hardenberg|HHC]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.24587|lon=5.37593|label=[[V.V. IJsselmeervogels|VV IJsselmeervogels]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.20167|lon=4.40473|label=[[VV Katwijk|Katwijk]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.363805|lon=4.622933|label=[[Koninklijke HFC|HFC]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.80833|lon=4.90889|label=[[Kozakken Boys|Kozakken B]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.94692|lon=5.51976|label=[[FC Lienden|Lienden]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.25561|lon=4.55236|label=[[FC Lisse|Lisse]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.19073|lon=4.44009|label=[[Rijnsburgse Boys]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.92167|lon=4.48111|label=[[Sparta Rotterdam|Jong Sparta]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.87939|lon=5.41911|label=[[SV TEC]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.77730|lon=5.93263|label=[[De Treffers]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.26238|lon=4.49252|label=[[VVSB]]|position=left}}
+}}
+</div>
+
+{| class="wikitable sortable" 
+! | Ploeg
+!class="unsortable"| Plaats
+!class="unsortable"| Accommodatie
+! | Capaciteit
+! Trainer
+|-
+| [[Achilles '29]]
+| [[Groesbeek]]
+| [[Sportpark De Heikant]]
+| 4.500
+| {{NL-VLAG}} [[Arno Arts (voetballer)|Arno Arts]]
+|-
+| [[Amsterdamsche Football Club|AFC]]
+| [[Amsterdam]]
+| Sportpark Goed Genoeg
+| 2.000
+| {{NL-VLAG}} [[André Wetzel]]
+|-
+| [[BVV Barendrecht]]
+| [[Barendrecht]]
+| Sportpark de Bongerd
+| 3.000
+| {{NL-VLAG}} [[Adrie Poldervaart]]
+|-
+| [[ASV De Dijk]]
+| [[Amsterdam]]
+| Sportpark Schellingwoude
+| 1.500
+| {{NL-VLAG}} Jochem Twisker
+|-
+| [[Excelsior Maassluis]]
+| [[Maassluis]]
+| Sportpark Lavendelstraat
+| 5.000
+| {{NL-VLAG}} Jeroen Rijsdijk
+|-
+| [[GVVV]]
+| [[Veenendaal]]
+| Sportpark Panhuis
+| 4.000
+| {{NL-VLAG}} Niek Oosterlee
+|-
+| [[HHC Hardenberg]]
+| [[Hardenberg (stad)|Hardenberg]]
+| [[De Boshoek|Sportpark De Boshoek]] 
+| 4.500
+| {{NL-VLAG}} Gert-Jan Karsten
+|-
+| [[V.V. IJsselmeervogels|VV IJsselmeervogels]]
+| [[Spakenburg]]
+| [[Sportpark De Westmaat]]
+| 8.000
+| {{NL-VLAG}} [[Willem Leushuis]]
+|-
+| [[VV Katwijk]]
+| [[Katwijk-Noord]]
+| [[Sportpark De Krom]]
+| 6.000
+| {{NL-VLAG}} [[Jack van den Berg]]
+|-
+| [[Koninklijke HFC]]
+| [[Haarlem]]
+| Sportpark Spanjaardslaan
+| 1.500
+| {{NL-VLAG}} [[Ted Verdonkschot]]
+|-
+| [[Kozakken Boys]]
+| [[Werkendam (plaats)|Werkendam]]
+| Sportpark De Zwaaier
+| 5.000
+| {{NL-VLAG}} [[Danny Buijs]]
+|-
+| [[FC Lienden]]
+| [[Lienden (Buren)|Lienden]]
+| Sportpark De Abdijhof
+| 2.400
+| {{NL-VLAG}} Jan Veldhuizen (interim)
+|-
+| [[FC Lisse]]
+| [[Lisse]]
+| Sportpark Ter Specke
+| 7.000
+| {{NL-VLAG}} [[Robbert de Ruiter]]
+|-
+| [[Rijnsburgse Boys]]
+| [[Rijnsburg]]
+| Sportpark Middelmors
+| 6.100
+| {{NL-VLAG}} Pieter Mulders
+|-
+| [[Sparta Rotterdam|Jong Sparta Rotterdam]]
+| [[Rotterdam]]
+| [[Spartastadion Het Kasteel]]
+| 10.599
+| {{NL-VLAG}} Frank van Kempen
+|-
+| [[SV TEC]]
+| [[Tiel]]
+| Sportpark De Lok
+| 2.500
+| {{NL-VLAG}} Frits van der Berk
+|-
+| [[De Treffers]]
+| [[Groesbeek]]
+| [[Sportpark Zuid (Groesbeek)|Sportpark Zuid]]
+| 5.000
+| {{NL-VLAG}} [[Anton Janssen]]
+|-
+| [[VVSB]]
+| [[Noordwijkerhout]]
+| Sportpark de Boekhorst
+| 2.500
+| {{NL-VLAG}} Jack Honsbeek (interim)
+|}
+
+== Ranglijst ==
+<div style="overflow-x: auto;">
+{{#invoke:Sports table|main|style=WDL
+|update=complete
+|source=[https://www.hollandsevelden.nl/competities/2017-2018/landelijk/tweede-divisie/ Hollandse Velden]
+|result1=K2D |result15=DPO |result16=DPO |result17=D3D |result18=D3D
+
+|team_order = KAT, KOZ, HHC, BAR, RIJ, GVV, EXM, VVS, IJS, HFC, JSP, AFC, TRE, LIE, LIS, TEC, DIJ, A29
+
+|win_A29= 5 |draw_A29= 3 |loss_A29=26 |gf_A29=41 |ga_A29=100
+|win_AFC=12 |draw_AFC= 7 |loss_AFC=15 |gf_AFC=45 |ga_AFC= 56
+|win_BAR=18 |draw_BAR= 5 |loss_BAR=11 |gf_BAR=64 |ga_BAR= 57
+|win_DIJ=10 |draw_DIJ= 0 |loss_DIJ=24 |gf_DIJ=50 |ga_DIJ= 85
+|win_EXM=13 |draw_EXM=12 |loss_EXM= 9 |gf_EXM=43 |ga_EXM= 30
+|win_GVV=16 |draw_GVV= 6 |loss_GVV=12 |gf_GVV=54 |ga_GVV= 44
+|win_HHC=18 |draw_HHC= 5 |loss_HHC=11 |gf_HHC=77 |ga_HHC= 56
+|win_HFC=13 |draw_HFC= 9 |loss_HFC=12 |gf_HFC=55 |ga_HFC= 46
+|win_IJS=13 |draw_IJS=10 |loss_IJS=11 |gf_IJS=59 |ga_IJS= 45
+|win_JSP=12 |draw_JSP= 7 |loss_JSP=15 |gf_JSP=72 |ga_JSP= 64
+|win_KAT=23 |draw_KAT= 3 |loss_KAT= 8 |gf_KAT=67 |ga_KAT= 33
+|win_KOZ=21 |draw_KOZ= 7 |loss_KOZ= 6 |gf_KOZ=74 |ga_KOZ= 34
+|win_LIE=12 |draw_LIE= 5 |loss_LIE=17 |gf_LIE=52 |ga_LIE= 67
+|win_LIS=12 |draw_LIS= 4 |loss_LIS=18 |gf_LIS=48 |ga_LIS= 57
+|win_RIJ=17 |draw_RIJ= 5 |loss_RIJ=12 |gf_RIJ=60 |ga_RIJ= 63
+|win_TEC=11 |draw_TEC= 5 |loss_TEC=18 |gf_TEC=53 |ga_TEC= 66
+|win_TRE=11 |draw_TRE= 8 |loss_TRE=15 |gf_TRE=51 |ga_TRE= 55
+|win_VVS=14 |draw_VVS= 9 |loss_VVS=11 |gf_VVS=47 |ga_VVS= 54
+
+|status_KAT=K
+|status_LIS=R
+|status_TEC=R
+|status_DIJ=R
+|status_A29=R
+
+| name_A29 = [[Achilles '29]]
+| name_AFC = [[Amsterdamsche Football Club|AFC]]
+| name_BAR = [[BVV Barendrecht]]
+| name_DIJ = [[ASV De Dijk]]
+| name_EXM = {{nowrap|[[Excelsior Maassluis]]}}
+| name_GVV = [[GVVV]]
+| name_HHC = [[HHC Hardenberg]]
+| name_HFC = [[Koninklijke HFC]]
+| name_IJS = [[V.V. IJsselmeervogels|VV IJsselmeervogels]]
+| name_JSP = [[Sparta Rotterdam|Jong Sparta]]
+| name_KAT = [[VV Katwijk]]
+| name_KOZ = [[Kozakken Boys]]
+| name_LIE = [[FC Lienden]]
+| name_LIS = [[FC Lisse]]
+| name_RIJ = [[Rijnsburgse Boys]]
+| name_TEC = [[SV TEC]]
+| name_TRE = [[De Treffers]]
+| name_VVS = [[VVSB]]
+
+|note_KAT=Winnaar eerste (speelronde 1-12) periodetitel
+|note_KOZ=Winnaar tweede (speelronde 13-23) periodetitel
+|note_AFC=Winnaar derde (speelronde 24-34) periodetitel
+|adjust_points_A29=-6
+|note_A29=Achilles '29 kreeg 1 punt in mindering voor het opstellen van een niet reële begroting.<ref>[https://www.omroepgelderland.nl/nieuws/2303546/KNVB-straft-Achilles-29-met-punt-in-mindering Omroep Gelderland: 1 punt in mindering voor Achilles '29]</ref><br />&nbsp;&nbsp;&nbsp;Achilles '29 kreeg 5 verdere punten in mindering voor diverse financiële problemen rondom de club.<ref>[https://www.omroepgelderland.nl/nieuws/2308945/Achilles-29-krijgt-nog-eens-vijf-punten-in-mindering Omroep Gelderland: 5 punten in mindering voor Achilles '29]</ref>
+
+|class_rules='''Tijdens seizoen''': 1) Meeste punten; 2) Minste verliespunten; 3) Doelpunten verschil; 4) Doelpunten voor; 5) Alfabetische volgorde; '''Einde seizoen''': 1) Meeste punten; 2) Doelpunten verschil; 3) Doelpunten voor; 4) Punten onderlinge duels; 5) Doelpunten verschil onderlinge duels; 6) Gescoorde uitdoelpunten onderlinge duels; 7) Play-off indien relevant voor kampioenschap, degradatie of deelname aan europees toernooi, anders loting; 8) Penaltyserie (alleen na een play-off)<ref name="rules">{{citeer web |url=https://www.knvb.nl/downloads/bestand/11863/reglementen-betaald-voetbal-seizoen-2017-18versie-oktober-2017.pdf |title=Reglementen betaald voetbal seizoen 2017-18 |publisher=KNVB |accessdate=12 oktober 2020 |archiefdatum=25 februari 2018 |archiefurl=https://web.archive.org/web/20180225065034/https://www.knvb.nl/downloads/bestand/11863/reglementen-betaald-voetbal-seizoen-2017-18versie-oktober-2017.pdf |dodeurl=unfit }}</ref>
+|res_col_header=PQR
+|col_K2D=green1 |text_K2D=Kampioen zonder promotie
+|col_DPO=red2   |text_DPO={{nowrap|Play-offs tegen degradatie naar de [[Play-offs Nederlands voetbal 2018#Play-offs om promotie/degradatie Tweede/Derde divisie|Derde divisie]]}}
+|col_D3D=red1   |text_D3D=Degradatie naar de [[Derde divisie 2018/19|Derde divisie]]
+}}</div>
+
+== Uitslagen ==
+<div style="overflow-x: auto; font-size: 90%;">
+{{#invoke:Sports results|main|matches_style=FBR
+|source=[https://www.hollandsevelden.nl/competities/2017-2018/landelijk/tweede-divisie/ Hollandse Velden]
+|solid_cell=grey
+|update=complete
+
+| team_order = A29, AFC, BAR, DIJ, EXM, GVV, HHC, HFC, IJS, JSP, KAT, KOZ, LIE, LIS, RIJ, TEC, TRE, VVS
+
+| name_A29 = [[Achilles '29]]
+| name_AFC = [[Amsterdamsche Football Club|AFC]]
+| name_BAR = [[BVV Barendrecht]]
+| name_DIJ = [[ASV De Dijk]]
+| name_EXM = [[Excelsior Maassluis]]
+| name_GVV = [[GVVV]]
+| name_HHC = [[HHC Hardenberg]]
+| name_HFC = [[Koninklijke HFC]]
+| name_IJS = {{nowrap|[[V.V. IJsselmeervogels|VV IJsselmeervogels]]}}
+| name_JSP = [[Sparta Rotterdam|Jong Sparta]]
+| name_KAT = [[VV Katwijk]]
+| name_KOZ = [[Kozakken Boys]]
+| name_LIE = [[FC Lienden]]
+| name_LIS = [[FC Lisse]]
+| name_RIJ = [[Rijnsburgse Boys]]
+| name_TEC = [[SV TEC]]
+| name_TRE = [[De Treffers]]
+| name_VVS = [[VVSB]]
+
+|match_A29_AFC=2–2
+|match_A29_BAR=1–2
+|match_A29_DIJ=0–5
+|match_A29_EXM=3–0
+|match_A29_GVV=0–1
+|match_A29_HHC=2–4
+|match_A29_HFC=1–4
+|match_A29_IJS=2–2
+|match_A29_JSP=2–4
+|match_A29_KAT=1–4
+|match_A29_KOZ=0–3
+|match_A29_LIE=0–3
+|match_A29_LIS=2–1
+|match_A29_RIJ=1–2
+|match_A29_TEC=0–2
+|match_A29_TRE=2–1
+|match_A29_VVS=2–3
+
+|match_AFC_A29=0–3
+|match_AFC_BAR=3–1
+|match_AFC_DIJ=2–1
+|match_AFC_EXM=1–1
+|match_AFC_GVV=0–4
+|match_AFC_HHC=0–3
+|match_AFC_HFC=2–2
+|match_AFC_IJS=2–0
+|match_AFC_JSP=2–0
+|match_AFC_KAT=2–3
+|match_AFC_KOZ=1–1
+|match_AFC_LIE=0–1
+|match_AFC_LIS=4–2
+|match_AFC_RIJ=1–1
+|match_AFC_TEC=2–0
+|match_AFC_TRE=1–4
+|match_AFC_VVS=0–1
+
+|match_BAR_A29=2–1
+|match_BAR_AFC=3–0
+|match_BAR_DIJ=1–3
+|match_BAR_EXM=2–1
+|match_BAR_GVV=4–2
+|match_BAR_HHC=0–0
+|match_BAR_HFC=1–0
+|match_BAR_IJS=2–2
+|match_BAR_JSP=2–2
+|match_BAR_KAT=1–4
+|match_BAR_KOZ=1–2
+|match_BAR_LIE=3–4
+|match_BAR_LIS=3–0
+|match_BAR_RIJ=1–5
+|match_BAR_TEC=3–2
+|match_BAR_TRE=3–0
+|match_BAR_VVS=1–1
+
+|match_DIJ_A29=6–1
+|match_DIJ_AFC=1–2
+|match_DIJ_BAR=1–3
+|match_DIJ_EXM=1–3
+|match_DIJ_GVV=1–3
+|match_DIJ_HHC=0–5
+|match_DIJ_HFC=1–3
+|match_DIJ_IJS=2–6
+|match_DIJ_JSP=1–0
+|match_DIJ_KAT=0–3
+|match_DIJ_KOZ=0–3
+|match_DIJ_LIE=4–2
+|match_DIJ_LIS=0–3
+|match_DIJ_RIJ=0–3
+|match_DIJ_TEC=2–4
+|match_DIJ_TRE=1–2
+|match_DIJ_VVS=0–1
+
+|match_EXM_A29=3–0
+|match_EXM_AFC=0–1
+|match_EXM_BAR=0–2
+|match_EXM_DIJ=2–1
+|match_EXM_GVV=0–0
+|match_EXM_HHC=4–1
+|match_EXM_HFC=1–1
+|match_EXM_IJS=1–1
+|match_EXM_JSP=1–1
+|match_EXM_KAT=3–0
+|match_EXM_KOZ=1–1
+|match_EXM_LIE=3–0
+|match_EXM_LIS=2–0
+|match_EXM_RIJ=1–1
+|match_EXM_TEC=1–0
+|match_EXM_TRE=1–1
+|match_EXM_VVS=0–0
+
+|match_GVV_A29=4–1
+|match_GVV_AFC=2–3
+|match_GVV_BAR=2–3
+|match_GVV_DIJ=3–0
+|match_GVV_EXM=1–0
+|match_GVV_HHC=2–2
+|match_GVV_HFC=0–1
+|match_GVV_IJS=3–1
+|match_GVV_JSP=2–2
+|match_GVV_KAT=1–0
+|match_GVV_KOZ=2–1
+|match_GVV_LIE=1–1
+|match_GVV_LIS=2–0
+|match_GVV_RIJ=2–1
+|match_GVV_TEC=3–0
+|match_GVV_TRE=0–2
+|match_GVV_VVS=2–0
+
+|match_HHC_A29=6–1
+|match_HHC_AFC=2–0
+|match_HHC_BAR=3–1
+|match_HHC_DIJ=3–1
+|match_HHC_EXM=1–1
+|match_HHC_GVV=2–0
+|match_HHC_HFC=2–1
+|match_HHC_IJS=0–0
+|match_HHC_JSP=4–2
+|match_HHC_KAT=0–1
+|match_HHC_KOZ=4–3
+|match_HHC_LIE=4–0
+|match_HHC_LIS=1–0
+|match_HHC_RIJ=2–3
+|match_HHC_TEC=4–1
+|match_HHC_TRE=1–0
+|match_HHC_VVS=1–2
+
+|match_HFC_A29=2–3
+|match_HFC_AFC=3–1
+|match_HFC_BAR=5–1
+|match_HFC_DIJ=1–2
+|match_HFC_EXM=0–0
+|match_HFC_GVV=0–2
+|match_HFC_HHC=3–4
+|match_HFC_IJS=1–2
+|match_HFC_JSP=4–0
+|match_HFC_KAT=0–1
+|match_HFC_KOZ=1–2
+|match_HFC_LIE=1–0
+|match_HFC_LIS=0–0
+|match_HFC_RIJ=1–1
+|match_HFC_TEC=4–1
+|match_HFC_TRE=1–1
+|match_HFC_VVS=3–0
+
+|match_IJS_A29=4–1
+|match_IJS_AFC=0–1
+|match_IJS_BAR=0–1
+|match_IJS_DIJ=4–3
+|match_IJS_EXM=1–0
+|match_IJS_GVV=1–1
+|match_IJS_HHC=2–0
+|match_IJS_HFC=0–1
+|match_IJS_JSP=1–1
+|match_IJS_KAT=0–1
+|match_IJS_KOZ=1–0
+|match_IJS_LIE=3–1
+|match_IJS_LIS=2–0
+|match_IJS_RIJ=6–1
+|match_IJS_TEC=5–0
+|match_IJS_TRE=1–5
+|match_IJS_VVS=0–2
+
+|match_JSP_A29=2–2
+|match_JSP_AFC=4–3
+|match_JSP_BAR=1–3
+|match_JSP_DIJ=2–3
+|match_JSP_EXM=0–1
+|match_JSP_GVV=4–0
+|match_JSP_HHC=3–0
+|match_JSP_HFC=6–1
+|match_JSP_IJS=3–1
+|match_JSP_KAT=3–2
+|match_JSP_KOZ=2–3
+|match_JSP_LIE=2–2
+|match_JSP_LIS=3–4
+|match_JSP_RIJ=6–0
+|match_JSP_TEC=2–1
+|match_JSP_TRE=5–1
+|match_JSP_VVS=2–2
+
+|match_KAT_A29=3–0
+|match_KAT_AFC=2–2
+|match_KAT_BAR=2–1
+|match_KAT_DIJ=4–0
+|match_KAT_EXM=2–1
+|match_KAT_GVV=2–0
+|match_KAT_HHC=6–1
+|match_KAT_HFC=1–2
+|match_KAT_IJS=1–0
+|match_KAT_JSP=2–1
+|match_KAT_KOZ=0–2
+|match_KAT_LIE=3–2
+|match_KAT_LIS=2–1
+|match_KAT_RIJ=5–0
+|match_KAT_TEC=4–0
+|match_KAT_TRE=0–1
+|match_KAT_VVS=1–1
+
+|match_KOZ_A29=5–2
+|match_KOZ_AFC=1–1
+|match_KOZ_BAR=3–0
+|match_KOZ_DIJ=4–1
+|match_KOZ_EXM=1–0
+|match_KOZ_GVV=2–2
+|match_KOZ_HHC=4–2
+|match_KOZ_HFC=1–2
+|match_KOZ_IJS=1–0
+|match_KOZ_JSP=4–1
+|match_KOZ_KAT=0–0
+|match_KOZ_LIE=2–1
+|match_KOZ_LIS=2–1
+|match_KOZ_RIJ=1–2
+|match_KOZ_TEC=3–1
+|match_KOZ_TRE=5–0
+|match_KOZ_VVS=3–2
+
+|match_LIE_A29=2–0
+|match_LIE_AFC=3–2
+|match_LIE_BAR=0–3
+|match_LIE_DIJ=3–0
+|match_LIE_EXM=0–1
+|match_LIE_GVV=0–3
+|match_LIE_HHC=3–2
+|match_LIE_HFC=1–1
+|match_LIE_IJS=0–3
+|match_LIE_JSP=1–3
+|match_LIE_KAT=1–2
+|match_LIE_KOZ=0–5
+|match_LIE_LIS=3–0
+|match_LIE_RIJ=2–1
+|match_LIE_TEC=0–2
+|match_LIE_TRE=1–0
+|match_LIE_VVS=4–0
+
+|match_LIS_A29=3–0
+|match_LIS_AFC=2–0
+|match_LIS_BAR=0–2
+|match_LIS_DIJ=3–0
+|match_LIS_EXM=2–3
+|match_LIS_GVV=2–0
+|match_LIS_HHC=2–2
+|match_LIS_HFC=1–3
+|match_LIS_IJS=1–3
+|match_LIS_JSP=1–0
+|match_LIS_KAT=1–2
+|match_LIS_KOZ=1–0
+|match_LIS_LIE=2–4
+|match_LIS_RIJ=3–2
+|match_LIS_TEC=3–2
+|match_LIS_TRE=2–1
+|match_LIS_VVS=0–1
+
+|match_RIJ_A29=3–1
+|match_RIJ_AFC=1–0
+|match_RIJ_BAR=3–2
+|match_RIJ_DIJ=2–4
+|match_RIJ_EXM=2–1
+|match_RIJ_GVV=3–2
+|match_RIJ_HHC=1–6
+|match_RIJ_HFC=1–1
+|match_RIJ_IJS=0–0
+|match_RIJ_JSP=3–1
+|match_RIJ_KAT=1–2
+|match_RIJ_KOZ=0–2
+|match_RIJ_LIE=2–0
+|match_RIJ_LIS=2–1
+|match_RIJ_TEC=2–0
+|match_RIJ_TRE=2–0
+|match_RIJ_VVS=2–3
+
+|match_TEC_A29=4–0
+|match_TEC_AFC=2–0
+|match_TEC_BAR=3–4
+|match_TEC_DIJ=2–0
+|match_TEC_EXM=1–1
+|match_TEC_GVV=1–2
+|match_TEC_HHC=2–1
+|match_TEC_HFC=4–1
+|match_TEC_IJS=3–3
+|match_TEC_JSP=2–0
+|match_TEC_KAT=2–0
+|match_TEC_KOZ=1–1
+|match_TEC_LIE=3–1
+|match_TEC_LIS=0–2
+|match_TEC_RIJ=1–3
+|match_TEC_TRE=1–2
+|match_TEC_VVS=2–2
+
+|match_TRE_A29=5–2
+|match_TRE_AFC=0–2
+|match_TRE_BAR=1–2
+|match_TRE_DIJ=1–2
+|match_TRE_EXM=1–2
+|match_TRE_GVV=2–0
+|match_TRE_HHC=1–2
+|match_TRE_HFC=0–0
+|match_TRE_IJS=2–2
+|match_TRE_JSP=3–2
+|match_TRE_KAT=2–0
+|match_TRE_KOZ=1–1
+|match_TRE_LIE=2–2
+|match_TRE_LIS=3–3
+|match_TRE_RIJ=1–3
+|match_TRE_TEC=2–2
+|match_TRE_VVS=0–1
+
+|match_VVS_A29=3–2
+|match_VVS_AFC=0–2
+|match_VVS_BAR=0–0
+|match_VVS_DIJ=1–3
+|match_VVS_EXM=0–3
+|match_VVS_GVV=2–0
+|match_VVS_HHC=4–2
+|match_VVS_HFC=2–1
+|match_VVS_IJS=2–2
+|match_VVS_JSP=0–2
+|match_VVS_KAT=0–2
+|match_VVS_KOZ=0–2
+|match_VVS_LIE=4–4
+|match_VVS_LIS=1–1
+|match_VVS_RIJ=3–1
+|match_VVS_TEC=3–1
+|match_VVS_TRE=0–3
+}}</div>
+
+== Statistieken ==
+=== Topscorers === 
+{| class="wikitable" style="font-size: 90%; text-align: center;"
+! {{afkorting|Pos.|Positie}}
+! style="text-align: left;" | Speler
+! style="text-align: left;" | Team
+! {{Goal}}
+|-
+| style="vertical-align: top;" | 1.
+| style="text-align: left;" | {{NL-VLAG}} [[Marciano Mengerink]]
+| style="text-align: left;" | [[VV Katwijk]]
+| 28
+|-
+| style="vertical-align: top;" | 2.
+| style="text-align: left;" | {{NL-VLAG}} [[Ahmed el Azzouti]]
+| style="text-align: left;" | [[Kozakken Boys]]
+| 27
+|-
+| style="vertical-align: top;" | 3.
+| style="text-align: left;" | {{NL-VLAG}} [[Danny van den Meiracker]]
+| style="text-align: left;" | [[FC Lienden]]
+| 22
+|-
+| style="vertical-align: top;" | 4.
+| style="text-align: left;" | {{TR-VLAG}} [[Halil Dervişoğlu]]
+| style="text-align: left;" | [[Sparta Rotterdam|Jong Sparta]]
+| 21
+|-
+| rowspan="2" style="vertical-align: top;" | 5.
+| style="text-align: left;" | {{CW-VLAG}} [[Raily Ignacio]]
+| style="text-align: left;" | [[Amsterdamsche Football Club|AFC]] (<s>[[Kozakken Boys]]</s>)
+| rowspan="2" | 18
+|-
+| style="text-align: left;" | {{NL-VLAG}} [[Rob van der Leij]]
+| style="text-align: left;" | [[HHC Hardenberg]]
+|-
+| rowspan="2" style="vertical-align: top;" | 7.
+| style="text-align: left;" | {{NL-VLAG}} [[Roy Castien]]
+| style="text-align: left;" | [[Koninklijke HFC]]
+| rowspan="2" | 15
+|-
+| style="text-align: left;" | {{NL-VLAG}} [[Joey Jongman]]
+| style="text-align: left;" | [[BVV Barendrecht]]
+|-
+| rowspan="3" style="vertical-align: top;" | 9.
+| style="text-align: left;" | {{NL-VLAG}} [[Serhat Koç]]
+| style="text-align: left;" | [[SV TEC]]
+| rowspan="3" | 14
+|-
+| style="text-align: left;" | {{NL-VLAG}} [[Ahmad Mendes Moreira]]
+| style="text-align: left;" | [[Kozakken Boys]]
+|-
+| style="text-align: left;" | {{NL-VLAG}} [[Joel Tillema]]
+| style="text-align: left;" | [[Rijnsburgse Boys]]
+|}
+
+== Play-offs om promotie/degradatie Tweede/Derde divisie ==
+{{Zie hoofdartikel|eigen=Zie [[Play-offs Nederlands voetbal 2018#Play-offs om promotie/degradatie Tweede/Derde divisie|Play-offs om promotie/degradatie Tweede/Derde divisie]] voor details over het verloop.}}
+
+{{Appendix}}
+{{Navigatie voetbalseizoenen Nederland Tweede divisie}}
+
+[[Categorie:Tweede divisie voetbal|2017/18]]
+[[Categorie:Nederlands competitievoetbal 2017/18]]

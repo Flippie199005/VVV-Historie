@@ -1,0 +1,433 @@
+# bron: https://nl.wikipedia.org/wiki/Eerste_divisie_1996/97
+{{Infobox voetbal Nederland Eerste divisie
+| Seizoen               = 1996/97
+| Kampioen              = [[MVV Maastricht|MVV]]
+| Topscorer             = {{NL-VLAG|15}} [[Michel van Oostrum]] (25)
+| Gepromoveerd          = [[MVV Maastricht|MVV]]
+| Aantal clubs          = 18
+| Vorige editie         = Eerste divisie 1995/96
+| Volgende editie       = Eerste divisie 1997/98
+}}
+Het '''seizoen 1996/97 van de Nederlandse Eerste divisie''' had [[MVV Maastricht|MVV]] als kampioen. De club uit [[Maastricht]] promoveerde daarmee naar de [[Eredivisie (mannenvoetbal)|Eredivisie]]. Via de nacompetitie wist niemand van de zes Eerste divisionisten te promoveren.
+
+== Reguliere competitie ==
+===Deelnemende teams===
+<div style="font-size:90%; white-space:nowrap;clear:right">
+{{Positiekaart+|Nederland|caption=Eerste divisie 1996/97|width=400|float=right|places=
+{{Positiekaart~|Nederland|lat=52.056082|lon=4.290225|label=[[ADO Den Haag]]|position=top}}
+{{Positiekaart~|Nederland|lat=53.108611|lon=6.864444|label=[[SC Veendam|BV Veendam]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=53.205278|lon=5.814722|label=[[SC Cambuur|Cambuur Leeuwarden]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.802380|lon=4.689867|label=[[FC Dordrecht|Dordrecht '90]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.411667|lon=5.479444|label=[[FC Eindhoven|Eindhoven]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.774722|lon=6.945556|label=[[FC Emmen|Emmen]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.916944|lon=4.520556|label=[[SBV Excelsior|Excelsior]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.701944|lon=5.331667|label=[[FC Den Bosch]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.517222|lon=6.120278|label=[[PEC Zwolle|FC Zwolle]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.260278|lon=6.172500|label=[[Go Ahead Eagles]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.486265|lon=5.680109|label=[[Helmond Sport]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.344753|lon=6.686058|label=[[Heracles Almelo|Heracles '74]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.410278|lon=4.648889|label=[[HFC Haarlem]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=50.857500|lon=5.717778|label=[[MVV Maastricht|MVV]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.541799|lon=4.481690|label=[[RBC (voetbalclub)|RBC]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.455000|lon=4.635000|label=[[Telstar (voetbalclub)|Telstar]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.755057|lon=5.528164|label=[[TOP Oss]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.351944|lon=6.179722|label=[[VVV-Venlo|VVV]]|position=bottom}}
+}}
+</div>
+
+{| class="wikitable sortable"
+! | Club
+!class="unsortable"| Plaats
+!class="unsortable"| Accommodatie
+! | Capaciteit
+! Trainer
+|-
+| [[ADO Den Haag]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Den Haag]]
+| [[Zuiderparkstadion]]
+| 11.000
+| {{NL-VLAG|15}} [[Mark Wotte]]
+|-
+| [[SC Veendam|BV Veendam]]
+| {{NL-vlag|Groningen (provincie)|geenlink}} [[Veendam (plaats)|Veendam]]
+| [[Sportpark De Langeleegte|De Langeleegte]]
+| 13.000
+| {{NL-VLAG|15}} [[Jan Schulting]]
+|-
+| [[SC Cambuur|Cambuur Leeuwarden]]
+| {{NL-vlag|Friesland|geenlink}} [[Leeuwarden (stad)|Leeuwarden]]
+| [[Cambuurstadion]]
+| 13.500
+| {{NL-VLAG|15}} [[Han Berger]]
+|-
+| [[FC Dordrecht|Dordrecht '90]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Dordrecht]]
+| [[Stadion Krommedijk|Krommedijk]]
+| 12.000
+| {{NL-VLAG|15}} [[Robert Verbeek]]
+|-
+| [[FC Eindhoven|Eindhoven]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Eindhoven]]
+| [[Jan Louwers Stadion]]
+| 4.500
+| {{NL-VLAG|15}} [[Rob Jacobs]]<br>{{NL-VLAG|15}} [[Mario Verlijsdonk]] (a.i.)
+|-
+| [[FC Emmen|Emmen]]
+| {{NL-vlag|Drenthe|geenlink}} [[Emmen (Drenthe)|Emmen]]
+| [[Stadion Meerdijk|Meerdijk]]
+| 12.000
+| {{NL-VLAG|15}} [[Azing Griever]]
+|-
+| [[SBV Excelsior|Excelsior]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Rotterdam]]
+| [[Stadion Woudestein|Woudestein]]
+| 11.000
+| {{NL-VLAG|15}} [[Adrie Koster]]
+|-
+| [[FC Den Bosch]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [['s-Hertogenbosch]]
+| [[Stadion De Vliert|De Vliert]]
+| 25.000
+| {{NL-VLAG|15}} [[Kees Zwamborn]]
+|-
+| [[PEC Zwolle|FC Zwolle]]
+| {{NL-vlag|Overijssel|geenlink}} [[Zwolle]]
+| [[Oosterenkstadion]]
+| 15.000
+| {{NL-VLAG|15}} [[Jan Everse]]
+|-
+| [[Go Ahead Eagles]]
+| {{NL-vlag|Overijssel|geenlink}} [[Deventer]]
+| [[De Adelaarshorst]]
+| 8.011
+| {{NL-VLAG|15}} [[Leo van Veen]]
+|-
+| [[Helmond Sport]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Helmond]]
+| [[Stadion De Braak|De Braak]]
+| 4.200
+| {{NL-VLAG|15}} [[Louis Coolen]]
+|-
+| [[Heracles Almelo|Heracles '74]]
+| {{NL-vlag|Overijssel|geenlink}} [[Almelo]]
+| [[Gemeentelijk Sportpark Bornsestraat|Bornsestraat]]
+| 8.000
+| {{NL-VLAG|15}} [[Gerard Marsman]]
+|-
+| [[HFC Haarlem]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Haarlem]]
+| [[Haarlemstadion|Jan Gijzenkade]]
+| 2.250
+| {{NL-VLAG|15}} [[Ben Hendriks (voetballer)|Ben Hendriks]]<br>{{NL-VLAG|15}} [[Henny Lee]] (a.i.)
+|-
+| [[MVV Maastricht|MVV]]
+| {{NL-vlag|Limburg|geenlink}} [[Maastricht]]
+| [[Stadion De Geusselt|De Geusselt]]
+| 11.000
+| {{NL-VLAG|15}} [[Frans Körver]]
+|-
+| [[RBC (voetbalclub)|RBC]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Roosendaal]]
+| [[Sportpark De Luiten|De Luiten]]
+| 5.900
+| {{NL-VLAG|15}} [[Jan Poortvliet]]
+|-
+| [[Telstar (voetbalclub)|Telstar]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Velsen]]-[[IJmuiden]]
+| [[Sportpark Schoonenberg|Schoonenberg]]
+| 18.000
+| {{NL-VLAG|15}} [[Cor Pot]]
+|-
+| [[TOP Oss]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Oss]]
+| [[Frans Heesenstadion|TOP-stadion]]
+| 3.500
+| {{NL-VLAG|15}} [[Adrie Koster]]
+|-
+| [[VVV-Venlo|VVV]]
+| {{NL-vlag|Limburg|geenlink}} [[Venlo (stad)|Venlo]]
+| [[Stadion de Koel|De Koel]]
+| 20.000
+| {{NL-VLAG|15}} [[Henk van Stee]]
+|}
+
+=== Eindstand ===
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+! width="36" |{{afkorting|pos|positie}}
+! align="left" width="130" |club
+! width="31" |{{afkorting|gs|aantal gespeelde wedstrijden}}
+! width="26" |{{afkorting|w|aantal gewonnen wedstrijden}}
+! width="26" |{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+! width="26" |{{afkorting|v|aantal verloren wedstrijden}}
+! width="34" |{{afkorting|pnt|totaal punten}}
+! width="31" |{{afkorting|dv|aantal gemaakte doelpunten}}
+! width="31" |{{afkorting|dt|aantal doelpunten tegen}}
+! width="31" |{{afkorting|ds|doelsaldo}}
+|- style="background:#C0F0C0;"
+| 1. || align="left" | [[MVV Maastricht|MVV]] || 34 || 20 || 10 || 4 || '''70''' || 62 || 30 || 32
+|- style="background:#CCFFCC;"
+| 2. || align="left" | [[SC Cambuur|Cambuur Leeuwarden]] || 34 || 20 || 7 || 7 || '''67''' || 65 || 33 || 32
+|- style="background:#CCFFCC;"
+| 3. || align="left" | [[FC Emmen|Emmen]] || 34 || 18 || 9 || 7 || '''63''' || 58 || 36 || 22
+|- style="background:#CCFFCC;"
+| 4. || align="left" | [[VVV-Venlo|VVV]] || 34 || 16 || 9 || 9 || '''57''' || 55 || 40 || 15
+|- style="background:#CCFFCC;"
+| 5. || align="left" | [[PEC Zwolle|FC Zwolle]] || 34 || 15 || 10 || 9 || '''55''' || 52 || 40 || 12
+|- style="background:#CCFFCC;"
+| 6. || align="left" | [[Go Ahead Eagles]] || 34 || 16 || 7 || 11 || '''55''' || 58 || 48 || 10
+|-
+| 7. || align="left" | [[FC Den Bosch]] || 34 || 16 || 6 || 12 || '''54''' || 55 || 43 || 12
+|- style="background:#CCFFCC;"
+| 8. || align="left" | [[ADO Den Haag]] || 34 || 14 || 10 || 10 || '''52''' || 48 || 48 || 0
+|-
+| 9. || align="left" | [[FC Eindhoven|Eindhoven]] || 34 || 14 || 8 || 12 || '''50''' || 53 || 53 || 0
+|-
+| 10. || align="left" | [[SC Veendam|BV Veendam]] || 34 || 13 || 10 || 11 || '''49''' || 44 || 35 || 9
+|-
+| 11. || align="left" | [[TOP Oss]] || 34 || 13 || 8 || 13 || '''47''' || 46 || 50 || -4
+|-
+| 12. || align="left" | [[FC Dordrecht|Dordrecht '90]] || 34 || 13 || 7 || 14 || '''46''' || 45 || 49 || -4
+|-
+| 13. || align="left" | [[Heracles Almelo|SC Heracles '74]] || 34 || 9 || 10 || 15 || '''37''' || 51 || 50 || 1
+|-
+| 14. || align="left" | [[Helmond Sport]] || 34 || 10 || 6 || 18 || '''36''' || 46 || 64 || -18
+|-
+| 15. || align="left" | [[RBC (voetbalclub)|RBC]] || 34 || 10 || 5 || 19 || '''35''' || 41 || 63 || -22
+|-
+| 16. || align="left" | [[Telstar (voetbalclub)|Telstar]] || 34 || 7 || 7 || 20 || '''28''' || 34 || 68 || -34
+|-
+| 17. || align="left" | [[SBV Excelsior|Excelsior]] || 34 || 6 || 6 || 22 || '''24''' || 37 || 67 || -30
+|-
+| 18. || align="left" | [[HFC Haarlem|Haarlem]] || 34 || 5 || 7 || 22 || '''22''' || 34 || 67 || -33
+|}
+
+====Legenda====
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#C0F0C0;"|
+| <small>Promotie naar de [[Eredivisie 1997/98|Eredivisie]]</small>
+|-
+| style="background:#CCFFCC;"|
+| <small>Nacompetitie voor promotie naar de [[Eredivisie 1997/98|Eredivisie]]</small>
+|}
+
+=== Uitslagen ===
+{| cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width="120" |
+! width="30" |[[ADO Den Haag|ADO]]
+! width="30" |[[SC Cambuur|CAM]]
+! width="30" |[[FC Den Bosch|DBO]]
+! width="30" |[[FC Dordrecht|D90]]
+! width="30" |[[FC Eindhoven|EVV]]
+! width="30" |[[FC Emmen|EMM]]
+! width="30" |[[SBV Excelsior|EXC]]
+! width="30" |[[Go Ahead Eagles|GAE]]
+! width="30" |[[HFC Haarlem|HFC]]
+! width="30" |[[Helmond Sport|HSP]]
+! width="30" |[[Heracles Almelo|HER]]
+! width="30" |[[MVV Maastricht|MVV]]
+! width="30" |[[RBC (voetbalclub)|RBC]]
+! width="30" |[[Telstar (voetbalclub)|TEL]]
+! width="30" |[[TOP Oss|TOP]]
+! width="30" |[[SC Veendam|VEE]]
+! width="30" |[[VVV-Venlo|VVV]]
+! width="30" |[[PEC Zwolle|ZWO]]
+|-
+| align="right" |'''[[ADO Den Haag]]'''||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2
+|-
+| align="right" |'''[[SC Cambuur|Cambuur Leeuwarden]]'''||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 0
+|-
+| align="right" |'''[[FC Den Bosch]]'''||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 1 – 2
+|-
+| align="right" |'''[[FC Dordrecht|Dordrecht '90]]'''||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#BBEBFF"| 4 – 4 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 0 – 0
+|-
+| align="right" |'''[[FC Eindhoven|Eindhoven]]'''||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 5 – 3 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#FFCCCC"| 1 – 2
+|-
+| align="right" |'''[[FC Emmen|Emmen]]'''||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 4 – 1
+|-
+| align="right" |'''[[SBV Excelsior|Excelsior]]'''||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 5 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2
+|-
+| align="right" |'''[[Go Ahead Eagles]]'''||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 1
+|-
+| align="right" |'''[[HFC Haarlem|Haarlem]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 5 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 3 – 4 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#BBEBFF"| 3 – 3
+|-
+| align="right" |'''[[Helmond Sport]]'''||bgcolor="#C0F0D0"| 6 – 3 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#FFCCCC"| 0 – 5 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#BBEBFF"| 0 – 0
+|-
+| align="right" |'''[[Heracles Almelo|SC Heracles '74]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 1
+|-
+| align="right" |'''[[MVV Maastricht|MVV]]'''||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 8 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1
+|-
+| align="right" |'''[[RBC (voetbalclub)|RBC]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 5 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 5 – 4 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 6 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 1
+|-
+| align="right" |'''[[Telstar (voetbalclub)|Telstar]]'''||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#C0F0D0"| 2 – 1
+|-
+| align="right" |'''[[FC Oss|TOP Oss]]'''||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 1
+|-
+| align="right" |'''[[SC Veendam|BV Veendam]]'''||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 2 – 1
+|-
+| align="right" |'''[[VVV-Venlo|VVV]]'''||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1
+|-
+| align="right" |'''[[PEC Zwolle|FC Zwolle]]'''||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 6 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#808080"|
+|}
+
+==Statistieken==
+===Topscorers===
+{| class="wikitable" style="width:40%; font-size:85%;"
+|- valign="top" 
+! align="center" | #
+! align="center" | Naam
+! align="center" | Club
+! align="center" | {{goal}}
+|-
+| 1. || {{NL-VLAG|15}} [[Michel van Oostrum]] || [[FC Emmen|Emmen]] || 25
+|-
+| 2. || {{NL-VLAG|15}} [[Erik Tammer]] || [[Go Ahead Eagles]] || 23
+|-
+| 3. || {{NL-VLAG|15}} [[Jerry Taihuttu]] || [[TOP Oss]] || 17
+|-
+| 4. || {{NL-VLAG|15}} [[Rik Platvoet]] || [[MVV Maastricht|MVV]] || 16
+|-
+| 5. || {{NL-VLAG|15}} [[Jan Bruin (voetballer)|Jan Bruin]] || [[PEC Zwolle|FC Zwolle]] || 14
+|-
+| || {{NL-VLAG|15}} [[Henny Meijer]] || [[SC Veendam|BV Veendam]] || 14
+|-
+| || {{NL-VLAG|15}} [[Folkert Velten]] || [[Heracles Almelo|SC Heracles]] || 14
+|-
+| 8. || {{NL-VLAG|15}} [[Arno Arts (voetballer)|Arno Arts]] || [[SC Cambuur|Cambuur Leeuwarden]] || 13
+|-
+| || {{NL-VLAG|15}} [[Roland Vroomans]] || [[FC Eindhoven|Eindhoven]] || 13
+|-
+| 10. || {{NL-VLAG|15}} [[Marinus Dijkhuizen]] || [[SC Cambuur|Cambuur Leeuwarden]] || 12
+|-
+| || {{NL-VLAG|15}} [[Yvo Joordens]] || [[MVV Maastricht|MVV]] || 12
+|-
+| || {{NL-VLAG|15}} [[Ruud van Nistelrooij]] || [[FC Den Bosch]] || 12
+|}
+
+== Nacompetitie ==
+{{Zie hoofdartikel|Eerste divisie 1996/97 (nacompetitie)/Wedstrijden}}
+
+=== Groep A ===
+{{BeginKolommen}}
+
+==== Eindstand ====
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+! width="36" |{{afkorting|pos|positie}}
+! align="left" width="130" |club
+! width="31" |{{afkorting|gs|aantal gespeelde wedstrijden}}
+! width="26" |{{afkorting|w|aantal gewonnen wedstrijden}}
+! width="26" |{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+! width="26" |{{afkorting|v|aantal verloren wedstrijden}}
+! width="34" |{{afkorting|pnt|totaal punten}}
+! width="31" |{{afkorting|dv|aantal gemaakte doelpunten}}
+! width="31" |{{afkorting|dt|aantal doelpunten tegen}}
+! width="31" |{{afkorting|ds|doelsaldo}}
+|- style="background:#FFFFCC;"
+| 1. || align="left" | [[RKC Waalwijk]] || 6 || 5 || 0 || 1 || '''15''' || 19 || 6 || 13
+|-
+| 2. || align="left" | [[PEC Zwolle|FC Zwolle]] || 6 || 3 || 1 || 2 || '''10''' || 6 || 9 || -3
+|-
+| 3. || align="left" | [[FC Emmen|Emmen]] || 6 || 2 || 1 || 3 || '''7''' || 8 || 10 || -2
+|-
+| 4. || align="left" | [[ADO Den Haag]] || 6 || 0 || 2 || 4 || '''2''' || 3 || 11 || -8
+|}
+
+{{NieuweKolom}}
+
+====Legenda====
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#FFFFCC;"|
+| <small>Geplaatst voor de [[Eredivisie 1997/98|Eredivisie]]</small>
+|}
+
+{{EindeKolommen}}
+
+==== Uitslagen ====
+{| cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width="120" |
+! width="30" |[[ADO Den Haag|ADO]]
+! width="30" |[[FC Emmen|EMM]]
+! width="30" |[[RKC Waalwijk|RKC]]
+! width="30" |[[PEC Zwolle|ZWO]]
+|-
+| align="right" |'''[[ADO Den Haag]]'''||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 2
+|-
+| align="right" |'''[[FC Emmen|Emmen]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 4 – 5 ||bgcolor="#C0F0D0"| 2 – 1
+|-
+| align="right" |'''[[RKC Waalwijk]]'''||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 6 – 0
+|-
+| align="right" |'''[[PEC Zwolle|FC Zwolle]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"|
+|}
+
+=== Groep B ===
+{{BeginKolommen}}
+
+==== Eindstand ====
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+! width="36" |{{afkorting|pos|positie}}
+! align="left" width="130" |club
+! width="31" |{{afkorting|gs|aantal gespeelde wedstrijden}}
+! width="26" |{{afkorting|w|aantal gewonnen wedstrijden}}
+! width="26" |{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+! width="26" |{{afkorting|v|aantal verloren wedstrijden}}
+! width="34" |{{afkorting|pnt|totaal punten}}
+! width="31" |{{afkorting|dv|aantal gemaakte doelpunten}}
+! width="31" |{{afkorting|dt|aantal doelpunten tegen}}
+! width="31" |{{afkorting|ds|doelsaldo}}
+|- style="background:#FFFFCC;"
+| 1. || align="left" | [[N.E.C.]] || 6 || 5 || 0 || 1 || '''15''' || 19 || 5 || 14
+|-
+| 2. || align="left" | [[Go Ahead Eagles]] || 6 || 5 || 0 || 1 || '''15''' || 17 || 5 || 12
+|-
+| 3. || align="left" | [[SC Cambuur|Cambuur Leeuwarden]] || 6 || 2 || 0 || 4 || '''6''' || 8 || 15 || -7
+|-
+| 4. || align="left" | [[VVV-Venlo|VVV]] || 6 || 0 || 0 || 6 || '''0''' || 6 || 22 || -16
+|}
+
+{{NieuweKolom}}
+
+====Legenda====
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#FFFFCC;"|
+| <small>Geplaatst voor de [[Eredivisie 1997/98|Eredivisie]]</small>
+|}
+
+{{EindeKolommen}}
+
+==== Uitslagen ====
+{| cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width="120" |
+! width="30" |[[SC Cambuur|CAM]]
+! width="30" |[[Go Ahead Eagles|GAE]]
+! width="30" |[[N.E.C.|NEC]]
+! width="30" |[[VVV-Venlo|VVV]]
+|-
+| align="right" |'''[[SC Cambuur|Cambuur&nbsp;Leeuwarden]]'''||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#C0F0D0"| 3 – 2
+|-
+| align="right" |'''[[Go Ahead Eagles]]'''||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 5 – 1
+|-
+| align="right" |'''[[N.E.C.]]'''||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 6 – 0
+|-
+| align="right" |'''[[VVV-Venlo|VVV]]'''||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#808080"|
+|}
+
+{{Navigatie Eerste divisie 1996/97}}
+{{Navigatie voetbalseizoenen Nederland Eerste Divisie}}
+{{Appendix|2=
+* [http://www.rsssf.com/tablesn/ned97.html www.rsssf.com]
+{{References}}
+}}
+
+[[Categorie:Eerste divisie voetbal]]
+[[Categorie:Competitievoetbal 1996/97]]

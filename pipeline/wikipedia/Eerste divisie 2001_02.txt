@@ -1,0 +1,304 @@
+# bron: https://nl.wikipedia.org/wiki/Eerste_divisie_2001/02
+{{Infobox voetbal Nederland Eerste divisie
+| Seizoen               = 2001/02
+| Kampioen              = [[PEC Zwolle|FC Zwolle]]
+| Topscorer             = [[Ivan Tsvetkov|Ivan Cvetkov]] (22)
+| Gepromoveerd          = [[PEC Zwolle|FC Zwolle]]<br />[[SBV Excelsior|Excelsior]]<br />[[RBC (voetbalclub)|RBC Roosendaal]]
+| Aantal clubs          = 18
+| Vorige editie         = Eerste divisie 2000/01
+| Volgende editie       = Eerste divisie 2002/03
+}}
+Het '''seizoen 2001/02 van de Nederlandse Eerste Divisie''' had [[PEC Zwolle|FC Zwolle]] als kampioen. Zwolle promoveerde daarmee naar de [[Eredivisie (mannenvoetbal)|Eredivisie]]. Via de nacompetitie wisten ook [[SBV Excelsior|Excelsior]] en [[RBC (voetbalclub)|RBC Roosendaal]] te promoveren.
+
+== Reguliere competitie ==
+=== Eindstand ===
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+! width="36" |{{afkorting|pos|positie}}
+! align="left" width="130" |club
+! width="31" |{{afkorting|gs|aantal gespeelde wedstrijden}}
+! width="26" |{{afkorting|w|aantal gewonnen wedstrijden}}
+! width="26" |{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+! width="26" |{{afkorting|v|aantal verloren wedstrijden}}
+! width="34" |{{afkorting|pnt|totaal punten}}
+! width="31" |{{afkorting|dv|aantal gemaakte doelpunten}}
+! width="31" |{{afkorting|dt|aantal doelpunten tegen}}
+! width="31" |{{afkorting|ds|doelsaldo}}
+|- style="background:#C0F0C0;"
+| 1. || align="left" | [[PEC Zwolle|FC Zwolle]] || 34 || 22 || 7 || 5 || '''73''' || 65 || 36 || 29
+|- style="background:#CCFFCC;"
+| 2. || align="left" | [[SBV Excelsior|Excelsior]] || 34 || 21 || 7 || 6 || '''70''' || 73 || 31 || 42
+|- style="background:#CCFFCC;"
+| 3. || align="left" | [[RBC (voetbalclub)|RBC Roosendaal]] || 34 || 21 || 5 || 8 || '''68''' || 76 || 40 || 36
+|- style="background:#CCFFCC;"
+| 4. || align="left" | [[ADO Den Haag]] || 34 || 18 || 9 || 7 || '''63''' || 53 || 36 || 17
+|- style="background:#CCFFCC;"
+| 5. || align="left" | [[FC Emmen|Emmen]] || 34 || 17 || 8 || 9 || '''59''' || 53 || 43 || 10
+|- style="background:#CCFFCC;"
+| 6. || align="left" | [[FC Volendam]] || 34 || 15 || 8 || 11 || '''53''' || 66 || 48 || 18
+|- style="background:#CCFFCC;"
+| 7. || align="left" | [[SC Cambuur|Cambuur Leeuwarden]] || 34 || 15 || 6 || 13 || '''51''' || 50 || 42 || 8
+|-
+| 8. || align="left" | [[Heracles Almelo]] || 34 || 14 || 6 || 14 || '''48''' || 52 || 51 || 1
+|-
+| 9. || align="left" | [[Telstar (voetbalclub)|Stormvogels Telstar]] || 34 || 12 || 9 || 13 || '''45''' || 55 || 49 || 6
+|-
+| 10. || align="left" | [[FC Dordrecht|Dordrecht '90]] || 34 || 12 || 9 || 13 || '''45''' || 66 || 66 || 0
+|-
+| 11. || align="left" | [[SC Veendam|BV Veendam]] || 34 || 13 || 6 || 15 || '''45''' || 60 || 62 || -2
+|-
+| 12. || align="left" | [[HFC Haarlem|Haarlem]] || 34 || 10 || 8 || 16 || '''38''' || 37 || 46 || -9
+|-
+| 13. || align="left" | [[VVV-Venlo|VVV]] || 34 || 11 || 5 || 18 || '''38''' || 51 || 64 || -13
+|-
+| 14. || align="left" | [[MVV Maastricht|MVV]] || 34 || 10 || 7 || 17 || '''37''' || 49 || 61 || -12
+|-
+| 15. || align="left" | [[Helmond Sport]] || 34 || 8 || 13 || 13 || '''37''' || 34 || 51 || -17
+|-
+| 16. || align="left" | [[Go Ahead Eagles]] || 34 || 9 || 9 || 16 || '''36''' || 48 || 62 || -14
+|-
+| 17. || align="left" | [[FC Eindhoven|Eindhoven]] || 34 || 8 || 7 || 19 || '''31''' || 52 || 77 || -25
+|-
+| 18. || align="left" | [[FC Oss|TOP Oss]] || 34 || 3 || 5 || 26 || '''14''' || 25 || 100 || -75
+|}
+
+===Legenda===
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#C0F0C0;"|
+| <small>Promotie naar de [[Eredivisie 2002/03|Eredivisie]]</small>
+|-
+| style="background:#CCFFCC;"|
+| <small>Nacompetitie voor promotie naar de [[Eredivisie 2002/03|Eredivisie]]</small>
+|}
+
+=== Uitslagen ===
+{| cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width="120" |
+! width="30" |[[ADO Den Haag|ADO]]
+! width="30" |[[SC Cambuur|CAM]]
+! width="30" |[[FC Dordrecht|D90]]
+! width="30" |[[FC Eindhoven|EIN]]
+! width="30" |[[FC Emmen|EMM]]
+! width="30" |[[SBV Excelsior|EXC]]
+! width="30" |[[Go Ahead Eagles|GAE]]
+! width="30" |[[HFC Haarlem|HFC]]
+! width="30" |[[Helmond Sport|HSP]]
+! width="30" |[[Heracles Almelo|HER]]
+! width="30" |[[MVV Maastricht|MVV]]
+! width="30" |[[RBC (voetbalclub)|RBC]]
+! width="30" |[[Telstar (voetbalclub)|TEL]]
+! width="30" |[[FC Oss|TOP]]
+! width="30" |[[SC Veendam|VEE]]
+! width="30" |[[FC Volendam|VOL]]
+! width="30" |[[VVV-Venlo|VVV]]
+! width="30" |[[PEC Zwolle|ZWO]]
+|-
+| align="right" |'''[[ADO Den Haag]]'''||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#BBEBFF"| 1 – 1
+|-
+| align="right" |'''[[SC Cambuur|Cambuur&nbsp;Leeuwarden]]'''||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1
+|-
+| align="right" |'''[[FC Dordrecht|Dordrecht '90]]'''||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 8 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1
+|-
+| align="right" |'''[[FC Eindhoven|Eindhoven]]'''||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 3 – 4 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#C0F0D0"| 6 – 0 ||bgcolor="#C0F0D0"| 4 – 2
+|-
+| align="right" |'''[[FC Emmen|Emmen]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 0 – 0
+|-
+| align="right" |'''[[SBV Excelsior|Excelsior]]'''||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 0
+|-
+| align="right" |'''[[Go Ahead Eagles]]'''||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 6 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 2 – 5 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 0 – 1
+|-
+| align="right" |'''[[HFC Haarlem|Haarlem]]'''||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 1 – 1
+|-
+| align="right" |'''[[Helmond Sport]]'''||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 5 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 5 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 4
+|-
+| align="right" |'''[[Heracles Almelo]]'''||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#FFCCCC"| 3 – 5 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 0 – 1
+|-
+| align="right" |'''[[MVV Maastricht|MVV]]'''||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#FFCCCC"| 1 – 7 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 7 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 1 – 3
+|-
+| align="right" |'''[[RBC (voetbalclub)|RBC Roosendaal]]'''||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 5 – 1
+|-
+| align="right" |'''[[Telstar (voetbalclub)|Stormvogels Telstar]]'''||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 1 – 5 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#FFCCCC"| 1 – 2
+|-
+| align="right" |'''[[FC Oss|TOP Oss]]'''||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 1 – 5 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 1 – 5 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 2 – 3
+|-
+| align="right" |'''[[SC Veendam|BV Veendam]]'''||bgcolor="#FFCCCC"| 3 – 4 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 3 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 6 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 0 – 3
+|-
+| align="right" |'''[[FC Volendam]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#BBEBFF"| 4 – 4 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 6 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 3
+|-
+| align="right" |'''[[VVV-Venlo|VVV]]'''||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 7 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 1 – 6 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 0
+|-
+| align="right" |'''[[PEC Zwolle|FC Zwolle]]'''||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 6 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#808080"|
+|}
+
+===Topscorers===
+{| class="wikitable"font-size:95%;"
+! Pos.
+! Speler
+! Club
+! Goals
+|-
+| 1. || [[Ivan Tsvetkov|Ivan Cvetkov]] || [[SC Veendam|BV Veendam]] || 22
+|-
+| 2. || [[Geert den Ouden]] || [[RBC (voetbalclub)|RBC Roosendaal]] || 20
+|-
+| || [[Bernard Hofstede]] || [[VVV-Venlo|VVV]] || 20
+|-
+| || [[Laurens ten Heuvel]] || [[Telstar (voetbalclub)|Stormvogels Telstar]] || 20
+|-
+| 5. || [[Roy Stroeve]] || [[Heracles Almelo]] || 17
+|-
+| 6. || [[Marco Boogers]] || [[FC Dordrecht|Dordrecht '90]] || 16
+|-
+| || [[Jan Bruin (voetballer)|Jan Bruin]] || [[SC Cambuur|Cambuur Leeuwarden]] || 16
+|-
+| || [[Emiel van Eijkeren]] || [[ADO Den Haag]] || 16
+|-
+|
+|[[Mark de Vries (1975, voetballer)|Mark de Vries]]
+|[[Dordrecht '90]]
+|16
+|-
+| 10. || [[Thomas Buffel]] || [[SBV Excelsior|Excelsior]] || 15
+|-
+| || [[Maurice Buys]] || [[FC Volendam]] || 15
+|-
+| || [[Cecilio Lopes]] || [[SBV Excelsior|Excelsior]] || 15
+|-
+| || [[Wasiu Taiwo]] || [[MVV Maastricht|MVV]] || 15
+|-
+| || [[Henk Vos (voetballer)|Henk Vos]] || [[RBC (voetbalclub)|RBC Roosendaal]] || 15
+|}
+
+== Nacompetitie ==
+{{Zie hoofdartikel|Eerste divisie 2001/02 (nacompetitie)/Wedstrijden}}
+
+=== Groep A ===
+{{BeginKolommen}}
+
+==== Eindstand ====
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+! width="36" |{{afkorting|pos|positie}}
+! align="left" width="130" |club
+! width="31" |{{afkorting|gs|aantal gespeelde wedstrijden}}
+! width="26" |{{afkorting|w|aantal gewonnen wedstrijden}}
+! width="26" |{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+! width="26" |{{afkorting|v|aantal verloren wedstrijden}}
+! width="34" |{{afkorting|pnt|totaal punten}}
+! width="31" |{{afkorting|dv|aantal gemaakte doelpunten}}
+! width="31" |{{afkorting|dt|aantal doelpunten tegen}}
+! width="31" |{{afkorting|ds|doelsaldo}}
+|- style="background:#C0F0C0;"
+| 1. || align="left" | [[RBC (voetbalclub)|RBC Roosendaal]] || 6 || 5 || 1 || 0 || '''16''' || 15 || 5 || 10
+|- style="background:#FF8888;"
+| 2. || align="left" | [[FC Den Bosch]] || 6 || 4 || 0 || 2 || '''12''' || 16 || 9 || 7
+|-
+| 3. || align="left" | [[FC Emmen|Emmen]] || 6 || 1 || 1 || 4 || '''4''' || 10 || 15 || -5
+|-
+| 4. || align="left" | [[SC Cambuur|Cambuur Leeuwarden]] || 6 || 1 || 0 || 5 || '''3''' || 8 || 20 || -12
+|}
+
+{{NieuweKolom}}
+
+====Legenda====
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#C0F0C0;"|
+| <small>Promotie naar de [[Eredivisie 2002/03|Eredivisie]]</small>
+|-
+| style="background:#FF8888;"|
+| <small>Degradatie naar de [[Eerste divisie 2002/03|Eerste Divisie]]</small>
+|}
+
+{{EindeKolommen}}
+
+==== Uitslagen ====
+{| cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width="120" |
+! width="30" |[[FC Den Bosch|DBO]]
+! width="30" |[[SC Cambuur|CAM]]
+! width="30" |[[FC Emmen|EMM]]
+! width="30" |[[RBC (voetbalclub)|RBC]]
+|-
+| align="right" |'''[[FC Den Bosch]]'''||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 4
+|-
+| align="right" |'''[[SC Cambuur|Cambuur&nbsp;Leeuwarden]]'''||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#FFCCCC"| 0 – 3
+|-
+| align="right" |'''[[FC Emmen|Emmen]]'''||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 2
+|-
+| align="right" |'''[[RBC (voetbalclub)|RBC Roosendaal]]'''||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#808080"|
+|}
+
+=== Groep B ===
+{{BeginKolommen}}
+
+==== Eindstand ====
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+! width="36" |{{afkorting|pos|positie}}
+! align="left" width="130" |club
+! width="31" |{{afkorting|gs|aantal gespeelde wedstrijden}}
+! width="26" |{{afkorting|w|aantal gewonnen wedstrijden}}
+! width="26" |{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+! width="26" |{{afkorting|v|aantal verloren wedstrijden}}
+! width="34" |{{afkorting|pnt|totaal punten}}
+! width="31" |{{afkorting|dv|aantal gemaakte doelpunten}}
+! width="31" |{{afkorting|dt|aantal doelpunten tegen}}
+! width="31" |{{afkorting|ds|doelsaldo}}
+|- style="background:#C0F0C0;"
+| 1. || align="left" | [[SBV Excelsior|Excelsior]] || 6 || 3 || 1 || 2 || '''10''' || 10 || 8 || 2
+|-
+| 2. || align="left" | [[FC Volendam]] || 6 || 3 || 0 || 3 || '''9''' || 10 || 14 || -4
+|-
+| 3. || align="left" | [[ADO Den Haag]] || 6 || 2 || 2 || 2 || '''8''' || 13 || 9 || 4
+|- style="background:#FF8888;"
+| 4. || align="left" | [[Sparta Rotterdam|Sparta]] || 6 || 2 || 1 || 3 || '''7''' || 10 || 12 || -2
+|}
+
+{{NieuweKolom}}
+
+====Legenda====
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#C0F0C0;"|
+| <small>Promotie naar de [[Eredivisie 2002/03|Eredivisie]]</small>
+|-
+| style="background:#FF8888;"|
+| <small>Degradatie naar de [[Eerste divisie 2002/03|Eerste divisie]]</small>
+|}
+
+{{EindeKolommen}}
+
+==== Uitslagen ====
+{| cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width="120" |
+! width="30" |[[ADO Den Haag|ADO]]
+! width="30" |[[SBV Excelsior|EXC]]
+! width="30" |[[Sparta Rotterdam|SPA]]
+! width="30" |[[FC Volendam|VOL]]
+|-
+| align="right" |'''[[ADO Den Haag]]'''||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#FFCCCC"| 1 – 2
+|-
+| align="right" |'''[[SBV Excelsior|Excelsior]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 4 – 2
+|-
+| align="right" |'''[[Sparta Rotterdam|Sparta]]'''||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 1 – 3
+|-
+| align="right" |'''[[FC Volendam]]'''||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#808080"|
+|}
+
+{{Navigatie voetbalseizoenen Nederland Eerste Divisie}}
+{{Navigatie Eerste divisie 2001/02}}
+{{Appendix|2=
+* [http://www.rsssf.com/tablesn/ned02.html www.rsssf.com]
+{{References}}
+}}
+
+[[Categorie:Eerste divisie voetbal]]
+[[Categorie:Nederlands competitievoetbal 2001/02]]

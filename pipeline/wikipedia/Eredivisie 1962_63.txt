@@ -1,0 +1,312 @@
+# bron: https://nl.wikipedia.org/wiki/Eredivisie_1962/63
+{{Infobox voetbal Nederland Eredivisie
+| Seizoen               = 1962/63
+| Kampioen              = [[PSV (voetbalclub)|PSV]]
+| Topscorer             = {{NL-VLAG|15}} [[Pierre Kerkhoffs]] (22)
+| Gedegradeerd          = [[De Volewijckers]]<br>[[Willem II (voetbalclub)|Willem II]]
+| Aantal clubs          = 16
+| Europese kwalificatie = [[Europacup I (voetbal)|Europacup I]] 1x, [[Europacup II (voetbal)|Europacup II]] 1x, [[Jaarbeursstedenbeker]] 1x
+| Vorige editie         = Eredivisie 1961/62
+| Volgende editie       = Eredivisie 1963/64
+}}
+Het seizoen '''1962/63 van de [[Nederland]]se [[Eredivisie (mannenvoetbal)|Eredivisie]]''' was het zevende seizoen waarin onder de [[KNVB]]-vlag een professionele Eredivisie werd gevoetbald. Er werd vanaf dit seizoen gestreden door zestien clubs.
+
+In het voorgaande jaar waren [[AFC DWS|DWS/A]], [[VVV-Venlo|VVV]] en [[Rapid JC]] gedegradeerd. Hiervoor in de plaats was [[Heracles Almelo|Heracles]] gekomen.
+
+[[PSV (voetbalclub)|PSV]] werd voor het eerst sinds de oprichting van de Eredivisie landskampioen. [[De Volewijckers]] en bekerwinnaar [[Willem II (voetbalclub)|Willem II]] degradeerden. Pierre Kerkhoffs, speler van PSV, werd met 22 doelpunten topscorer van de Eredivisie.
+
+In de winter kwam de competitie op achterstand wegens de strenge winter. De velden lagen bedekt met sneeuw en er kon pas na maanden winterstop weer gespeeld worden.
+
+==Teams==
+<div style="font-size:90%; white-space:nowrap;clear:right">
+{{Positiekaart+|Nederland|caption=Eredivisie 1962/63|width=400|float=right|places=
+{{Positiekaart~|Nederland|lat=52.056082|lon=4.290225|label=[[ADO Den Haag|ADO]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.366667|lon=4.900000|label=Amsterdam|position=right}}
+{{Positiekaart~|Nederland|lat=52.078333|lon=5.145833|label=[[VV DOS|DOS]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.893603|lon=4.522933|label=[[Feyenoord|Feijenoord]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=50.974406|lon=5.831459|label=[[Fortuna '54]]|position=top}}
+{{Positiekaart~|Nederland|lat=53.226944|lon=6.580278|label=[[GVAV-Rapiditas|GVAV]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.344753|lon=6.686058|label=[[Heracles Almelo|Heracles]]|position=left}}
+{{Positiekaart~|Nederland|lat=50.857500|lon=5.717778|label=[[MVV Maastricht|MVV]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.582473|lon=4.767506|label=[[NAC Breda|NAC]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.441667|lon=5.466944|label=[[PSV (voetbalclub)|PSV]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.919444|lon=4.433333|label=[[Sparta Rotterdam|Sparta]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.206389|lon=6.902500|label=[[Sportclub Enschede|SC Enschede]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.494444|lon=5.066389|label=[[FC Volendam|Volendam]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.542778|lon=5.066944|label=[[Willem II (voetbalclub)|Willem II]]|position=top}}
+}}
+{{Positiekaart+|groot-Amsterdam|caption=Voetbalclubs uit Amsterdam|width=300|float=right|places=
+{{Positiekaart~|groot-Amsterdam|lat=52.344444|lon=4.950000|label=[[AFC Ajax|Ajax]]|position=right}}
+{{Positiekaart~|groot-Amsterdam|lat=52.343419|lon=4.854192|label=[[FC Blauw-Wit Amsterdam|Blauw-Wit]]|position=top}}
+{{Positiekaart~|groot-Amsterdam|lat=52.391667|lon=4.913056|label=[[De Volewijckers]]|position=top}}
+}}
+</div>
+
+{| class="wikitable sortable" 
+! | Club
+!class="unsortable"| Plaats
+!class="unsortable"| Accommodatie
+! | Capaciteit
+! Trainer
+|-
+| [[ADO Den Haag|ADO]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Den Haag]]
+| [[Zuiderparkstadion]]
+| 29.000
+| {{AT-VLAG|15}} [[Ernst Happel]]
+|-
+| [[AFC Ajax|Ajax]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Amsterdam]]
+| [[Stadion De Meer|De Meer]]
+| 29.500
+| {{AT-VLAG|15}} [[Joseph Gruber]]
+|-
+| [[FC Blauw-Wit Amsterdam|Blauw-Wit]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Amsterdam]]
+| [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| 65.000
+| {{EN-VLAG|15}} [[Keith Spurgeon]]
+|-
+| [[De Volewijckers]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Amsterdam]]
+| [[Sportpark Mosveld|Mosveld]]
+| 15.000
+| {{NL-VLAG|15}} [[Piet van Houwelingen]]
+|-
+| [[VV DOS|DOS]]
+| {{NL-vlag|Utrecht|geenlink}} [[Utrecht (stad)|Utrecht]]
+| [[Stadion Galgenwaard|Galgenwaard]]
+| 23.000
+| {{AT-VLAG|15}} [[Willy Kment]]
+|-
+| [[Feyenoord|Feijenoord]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Rotterdam]]
+| [[Stadion Feijenoord]]
+| 65.000
+| {{AT-VLAG|15}} [[Franz Fuchs]]
+|-
+| [[Fortuna '54]]
+| {{NL-vlag|Limburg|geenlink}} [[Geleen]]
+| [[Mauritsstadion]]
+| 27.000
+| {{NL-VLAG|15}} [[Jung Schlangen]]
+|-
+| [[GVAV-Rapiditas|GVAV]]
+| {{NL-vlag|Groningen (provincie)|geenlink}} [[Groningen (stad)|Groningen]]
+| [[Stadion Oosterpark|Oosterpark]]
+| 17.500
+| {{NL-VLAG|15}} [[Tinus van der Pijl]]
+|-
+| [[Heracles Almelo|Heracles]]
+| {{NL-vlag|Overijssel|geenlink}} [[Almelo]]
+| [[Gemeentelijk Sportpark Bornsestraat|Bornsestraat]]
+| 20.000
+| {{NL-VLAG|15}} [[Jaap van der Leck]]
+|-
+| [[MVV Maastricht|MVV]]
+| {{NL-vlag|Limburg|geenlink}} [[Maastricht]]
+| [[Stadion De Geusselt|De Geusselt]]
+| 18.000
+| {{AT-VLAG|15}} [[Viktor Havlicek]]
+|-
+| [[NAC Breda|NAC]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Breda]]
+| [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| 18.000
+| {{NL-VLAG|15}} [[Siem Plooijer]]
+|-
+| [[PSV (voetbalclub)|PSV]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Eindhoven]]
+| [[Philips Stadion]]
+| 17.500
+| {{NL-VLAG|15}} [[Bram Appel]]
+|-
+| [[Sparta Rotterdam|Sparta]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Rotterdam]]
+| [[Spartastadion Het Kasteel|Het Kasteel]]
+| 32.000
+| {{EN-VLAG|15}} [[Denis Neville]]
+|-
+| [[Sportclub Enschede]]
+| {{NL-vlag|Overijssel|geenlink}} [[Enschede]]
+| [[Stadion Het Diekman|Het Diekman]]
+| 22.000
+| {{AT-VLAG|15}} [[Friedrich Donenfeld]]
+|-
+| [[FC Volendam|Volendam]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Volendam]]
+| [[Sportterrein aan de Julianaweg|Julianaweg]]
+| 15.000
+| {{NL-VLAG|15}} [[Piet Dubbelman]]
+|-
+| [[Willem II (voetbalclub)|Willem II]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Tilburg]]
+| [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| 25.000
+| {{AT-VLAG|15}} [[Wudi Müller]]
+|}
+
+== Eindstand ==
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+!width=36|{{afkorting|pos|positie}}
+!align=left width=130|club
+!width=31|{{afkorting|gs|aantal gespeelde wedstrijden}}
+!width=26|{{afkorting|w|aantal gewonnen wedstrijden}}
+!width=26|{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+!width=26|{{afkorting|v|aantal verloren wedstrijden}}
+!width=34|{{afkorting|pnt|totaal punten}}
+!width=31|{{afkorting|dv|aantal gemaakte doelpunten}}
+!width=31|{{afkorting|dt|aantal doelpunten tegen}}
+!width=31|{{afkorting|ds|doelsaldo}}
+|- style="background:#ACE1AF;"
+| 1. ||align=left| [[PSV (voetbalclub)|PSV]] || 30 || 17 || 8 || 5 || '''42''' || 67 || 38 || 29
+|- style="background:#FF7F33;"
+| 2. ||align=left| [[AFC Ajax|Ajax]] || 30 || 17 || 5 || 8 || '''39''' || 73 || 41 || 32
+|- style="background:#FF7F33;"
+| 3. ||align=left| [[Sparta Rotterdam|Sparta]] || 30 || 17 || 5 || 8 || '''39''' || 60 || 38 || 22
+|-
+| 4. ||align=left| [[Feyenoord|Feijenoord]] || 30 || 14 || 9 || 7 || '''37''' || 58 || 40 || 18
+|- style="background:#FF7F33;"
+| 5. ||align=left| [[Sportclub Enschede]] || 30 || 12 || 9 || 9 || '''33''' || 58 || 46 || 12
+|-
+| 6. ||align=left| [[NAC Breda|NAC]] || 30 || 11 || 10 || 9 || '''32''' || 51 || 48 || 3
+|- style="background:#81BEF7;"
+| 7. ||align=left| [[VV DOS|DOS]] || 30 || 13 || 6 || 11 || '''32''' || 37 || 44 || -7
+|-
+| 8. ||align=left| [[GVAV-Rapiditas|GVAV]] || 30 || 12 || 6 || 12 || '''30''' || 52 || 47 || 5
+|-
+| 9. ||align=left| [[MVV Maastricht|MVV]] || 30 || 11 || 7 || 12 || '''29''' || 45 || 49 || -4
+|-
+| 10. ||align=left| [[ADO Den Haag|ADO]] || 30 || 9 || 10 || 11 || '''28''' || 41 || 36 || 5
+|-
+| 11. ||align=left| [[FC Blauw-Wit Amsterdam|Blauw-Wit]] || 30 || 12 || 4 || 14 || '''28''' || 48 || 56 || -8
+|-
+| 12. ||align=left| [[Fortuna '54]] || 30 || 12 || 4 || 14 || '''28''' || 44 || 54 || -10
+|-
+| 13. ||align=left| [[FC Volendam|Volendam]] || 30 || 8 || 11 || 11 || '''27''' || 50 || 53 || -3
+|-
+| 14. ||align=left| [[Heracles Almelo|Heracles]] || 30 || 9 || 8 || 13 || '''26''' || 54 || 62 || -8
+|- style="background:#EEE8AA;"
+| 15. ||align=left| [[Willem II (voetbalclub)|Willem II]] || 30 || 7 || 8 || 15 || '''22''' || 53 || 68 || -15
+|- style="background:#FF8888;"
+| 16. ||align=left| [[De Volewijckers]] || 30 || 2 || 4 || 24 || '''8''' || 31 || 102 || -71
+|}
+
+=== Legenda ===
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#ACE1AF;"|
+| <small>Landskampioen, Voorronde [[Europacup I 1963/64|Europacup I]] en speelt ook [[International Football Cup 1963/64|International Football Cup]] volgend seizoen</small>
+|-
+| style="background:#FF7F33;"|
+| <small>[[International Football Cup 1963/64|International Football Cup]]</small>
+|-
+| style="background:#81BEF7;"|
+| <small>[[Jaarbeursstedenbeker 1963/64|Jaarbeursstedenbeker]]</small>
+|-
+| style="background:#EEE8AA;"|
+| <small>[[KNVB beker 1962/63|KNVB Beker]] winnaar, [[Europacup II 1963/64|Europacup II]] en degradatie naar de [[Eerste divisie 1963/64|Eerste divisie]]</small>
+|-
+| style="background:#FF8888;"|
+| <small>Degradatie naar de [[Eerste divisie 1963/64|Eerste divisie]]</small>
+|}
+
+=== Uitslagen ===
+{{Zie hoofdartikel|Eredivisie 1962/63/Wedstrijden}}
+ 
+{| cellspacing="0" cellpadding="3" style="background-color: #EEEEEE; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width=180|Thuis (beneden) / Uit (rechts)
+! width=35|[[ADO Den Haag|ADO]]
+! width=35|[[AFC Ajax|AJA]]
+! width=35|[[FC Blauw-Wit Amsterdam|BLW]]
+! width=35|[[VV DOS|DOS]]
+! width=35|[[Sportclub Enschede|ENS]]
+! width=35|[[Feyenoord|FEIJ]]
+! width=35|[[Fortuna '54|F54]]
+! width=35|[[GVAV-Rapiditas|GVA]]
+! width=35|[[Heracles Almelo|HER]]
+! width=35|[[MVV Maastricht|MVV]]
+! width=35|[[NAC Breda|NAC]]
+! width=35|[[PSV (voetbalclub)|PSV]]
+! width=35|[[Sparta Rotterdam|SPA]]
+! width=35|[[FC Volendam|VOL]]
+! width=35|[[De Volewijckers|VWK]]
+! width=35|[[Willem II (voetbalclub)|WIL]]
+|-
+|align=right|'''[[ADO Den Haag|ADO]]'''||bgcolor="#999999"| ||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|3 – 4||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|5 – 2||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|5 – 0||bgcolor="#FFCCCC"|2 – 3||bgcolor="#FFCCCC"|1 – 3||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[AFC Ajax|Ajax]]'''||bgcolor="#C0F0D0"|1 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#FFCCCC"|1 – 3||bgcolor="#C0F0D0"|6 – 3||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#FFCCCC"|1 – 3||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#FFCCCC"|1 – 3||bgcolor="#C0F0D0"|6 – 2||bgcolor="#C0F0D0"|7 – 0
+|-
+|align=right|'''[[FC Blauw-Wit Amsterdam|Blauw-Wit]]'''||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|0 – 3||bgcolor="#999999"| ||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|1 – 7||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|5 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|4 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|1 – 3||bgcolor="#FFCCCC"|0 – 5||bgcolor="#C0F0D0"|5 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|2 – 3
+|-
+|align=right|'''[[VV DOS|DOS]]'''||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|0 – 3||bgcolor="#C0F0D0"|1 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|0 – 2||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|1 – 3||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|3 – 2||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|0 – 0
+|-
+|align=right|'''[[Sportclub Enschede]]'''||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|0 – 6||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#999999"| ||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|5 – 2
+|-
+|align=right|'''[[Feyenoord|Feijenoord]]'''||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#999999"| ||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|6 – 2||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|0 – 2||bgcolor="#FFCCCC"|2 – 5||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|3 – 2
+|-
+|align=right|'''[[Fortuna '54]]'''||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|3 – 2||bgcolor="#999999"| ||bgcolor="#C0F0D0"|2 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#FFCCCC"|0 – 2||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|1 – 4
+|-
+|align=right|'''[[GVAV-Rapiditas|GVAV]]'''||bgcolor="#C0F0D0"|3 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|3 – 3||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|4 – 2||bgcolor="#999999"| ||bgcolor="#C0F0D0"|2 – 1||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|6 – 1||bgcolor="#C0F0D0"|2 – 0
+|-
+|align=right|'''[[Heracles Almelo|Heracles]]'''||bgcolor="#FFCCCC"|1 – 2||bgcolor="#FFCCCC"|0 – 2||bgcolor="#C0F0D0"|4 – 3||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|3 – 2||bgcolor="#FFCCCC"|3 – 6||bgcolor="#FFCCCC"|0 – 4||bgcolor="#C0F0D0"|3 – 1||bgcolor="#999999"| ||bgcolor="#C0F0D0"|4 – 1||bgcolor="#C0F0D0"|3 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|7 – 1||bgcolor="#BBEBFF"|3 – 3
+|-
+|align=right|'''[[MVV Maastricht|MVV]]'''||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|4 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#999999"| ||bgcolor="#FFCCCC"|1 – 3||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|4 – 1
+|-
+|align=right|'''[[NAC Breda|NAC]]'''||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#FFCCCC"|0 – 2||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|4 – 2||bgcolor="#999999"| ||bgcolor="#BBEBFF"|3 – 3||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|2 – 2
+|-
+|align=right|'''[[PSV (voetbalclub)|PSV]]'''||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|5 – 2||bgcolor="#FFCCCC"|2 – 5||bgcolor="#C0F0D0"|6 – 0||bgcolor="#FFCCCC"|2 – 3||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|2 – 0||bgcolor="#FFCCCC"|1 – 2||bgcolor="#999999"| ||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|4 – 2||bgcolor="#C0F0D0"|4 – 1||bgcolor="#C0F0D0"|5 – 2
+|-
+|align=right|'''[[Sparta Rotterdam|Sparta]]'''||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|4 – 1||bgcolor="#C0F0D0"|5 – 1||bgcolor="#C0F0D0"|4 – 2||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|3 – 2||bgcolor="#BBEBFF"|5 – 5||bgcolor="#BBEBFF"|0 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|3 – 2||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|2 – 1
+|-
+|align=right|'''[[FC Volendam|Volendam]]'''||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|4 – 5||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|1 – 3||bgcolor="#FFCCCC"|0 – 3||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|2 – 1||bgcolor="#999999"| ||bgcolor="#C0F0D0"|5 – 0||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[De Volewijckers]]'''||bgcolor="#FFCCCC"|0 – 2||bgcolor="#FFCCCC"|0 – 5||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|1 – 4||bgcolor="#FFCCCC"|1 – 4||bgcolor="#FFCCCC"|0 – 3||bgcolor="#FFCCCC"|0 – 5||bgcolor="#FFCCCC"|3 – 4||bgcolor="#FFCCCC"|2 – 3||bgcolor="#C0F0D0"|4 – 1||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|2 – 3||bgcolor="#999999"| ||bgcolor="#FFCCCC"|0 – 4
+|-
+|align=right|'''[[Willem II (voetbalclub)|Willem II]]'''||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|2 – 3||bgcolor="#FFCCCC"|1 – 2||bgcolor="#FFCCCC"|1 – 3||bgcolor="#FFCCCC"|2 – 3||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|2 – 3||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|4 – 2||bgcolor="#FFCCCC"|2 – 3||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|2 – 4||bgcolor="#C0F0D0"|3 – 1||bgcolor="#999999"|
+|}
+
+== Topscorers ==
+{| class="wikitable"
+|- valign=top
+! align=center | #
+! align=center | Naam
+! align=center | Club
+! align=center | {{goal}}
+|-
+| {{0}}1. || {{NL-VLAG|15}} [[Pierre Kerkhoffs]] || [[PSV (voetbalclub)|PSV]] || 22
+|-
+| {{0}}2. || {{HU-VLAG|15}} [[Béla Bodnár]] || [[Sparta Rotterdam|Sparta]] || 21
+|- valign=top
+| rowspan="2"| {{0}}3. || {{NL-VLAG|15}} [[Cees Groot]] || [[AFC Ajax|Ajax]] || 18
+|-
+| {{NL-VLAG|15}} [[Henk Groot]] || [[AFC Ajax|Ajax]] || 18
+|-
+| {{0}}5. || {{NL-VLAG|15}} [[Jacques Visschers]] || [[NAC Breda|NAC]] || 17
+|-
+| {{0}}6. || {{NL-VLAG|15}} [[Henk Bosveld]] || [[Sportclub Enschede]] || 16
+|-
+| {{0}}7. || {{LU-VLAG|15}} [[Spitz Kohn]] || [[Fortuna '54]] || 15
+|-
+| {{0}}8. || {{NL-VLAG|15}} [[Klaas Nuninga]] || [[GVAV-Rapiditas|GVAV]] || 14
+|-
+| rowspan="3" valign="top"| {{0}}9. || {{DE-VLAG|15}} [[Helmut Rahn]] || [[Sportclub Enschede]] || 13
+|-
+| {{NL-VLAG|15}} [[Dick Tol]] || [[FC Volendam|Volendam]] || 13
+|-
+| {{NL-VLAG|15}} [[Piet Kruiver]] || [[Feyenoord|Feijenoord]] || 13
+|}
+
+== Externe links ==
+* [http://www.eredivisie.nl Eredivisie]
+* [http://www.knvb.nl KNVB]
+
+{{Navigatie Eredivisie 1962/63}}
+{{Navigatie voetbal Nederland}}
+{{Navigatie voetbalseizoenen Nederland}}
+
+[[Categorie:Eredivisie (mannenvoetbal)]]
+[[Categorie:Competitievoetbal 1962/63]]

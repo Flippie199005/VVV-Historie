@@ -1,0 +1,1857 @@
+# bron: https://nl.wikipedia.org/wiki/Eerste_divisie_2017/18
+{{Infobox voetbal Nederland Eerste divisie
+| Seizoen               = 2017/18
+| Kampioen              = [[Jong Ajax]]
+| Topscorer             = [[Mart Lieder]] (30)
+| Gepromoveerd          = [[FC Emmen]]<br />[[Fortuna Sittard]]<br />[[BV De Graafschap|De Graafschap]]
+| Aantal clubs          = 20
+| Promotie              = [[Eredivisie (mannenvoetbal)|Eredivisie]]
+| Degradatie naar       = Geen degradatie mogelijk<ref name="Promotie-/degradatie eerste en tweede divisie">[http://www.knvb.nl/nieuws/amateurvoetbal/uitgelicht/39264/traject-naar-vernieuwing-voetbalpiramide-van-start Traject naar vernieuwing voetbalpiramide van start], KNVB.nl, 2 oktober 2017</ref>
+| Vorige editie         = Eerste divisie 2016/17
+| Volgende editie       = Eerste divisie 2018/19
+}}
+Het '''seizoen 2017/18''' van de '''[[Eerste divisie (voetbal Nederland)|Eerste divisie]]''' voetbal, officieel onder de naam ''Jupiler League'', ging van start op 18 augustus 2017. Aan de competitie namen twintig clubs deel.
+
+[[Jong Ajax]] werd kampioen, maar is uitgesloten van promotie. Hierdoor promoveerde de nummer twee, [[Fortuna Sittard]] rechtstreeks naar de [[Eredivisie (mannenvoetbal)|Eredivisie]], terwijl acht andere teams het in een play-off-competitie na afloop van het seizoen tegen elkaar en tegen de nummers 17 en 16 van de Eredivisie opnemen. In het vorige seizoen promoveerde [[VVV-Venlo]] als kampioen en later wist ook [[NAC Breda]] via de play-offs te promoveren. Daarvoor in de plaats kwam [[Go Ahead Eagles]], dat als nummer 18 rechtstreeks degradeerde uit de Eredivisie en [[N.E.C.]], dat in de play-offs verloor van NAC Breda. [[Achilles '29]] degradeerde rechtstreeks naar de [[Tweede divisie (voetbal Nederland)|Tweede divisie]]. Daarvoor in de plaats kwam [[Jong AZ]], dat kampioen werd van de Tweede divisie.
+
+Op 2 oktober 2017 hebben vertegenwoordigers van amateurvoetbal en betaald voetbal tijdens de buitengewone bondsvergadering van de KNVB overeenstemming bereikt over het te volgen traject naar vernieuwing van de voetbalpiramide. Hierin zijn afspraken gemaakt dat er voor het huidige seizoen geen promotie/degradatie plaatsvinden tussen de Eerste en Tweede divisie.<ref name="Promotie-/degradatie eerste en tweede divisie" />
+
+== Teams ==
+{{Positiekaart+|Nederland|width=400|float=right|caption=Locatie teams in '''Eerste divisie 2017/18'''|places=
+{{Positiekaart~|Nederland|lat=52.314787|lon=4.930999|label=<span style="font-size:90%;">[[Jong Ajax]]</span>|position=left}}
+{{Positiekaart~|Nederland|lat=52.37109|lon=5.21811|label=<span style="font-size:90%;">[[Almere City FC|Almere City]]</span>}}
+{{Positiekaart~|Nederland|lat=52.458800|lon=4.842358|label=<span style="font-size:90%;">[[Jong AZ]]</span>|position=top}}
+{{Positiekaart~|Nederland|lat=53.204280|lon=5.799580|label=<span style="font-size:90%;">[[SC Cambuur]]</span>|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.701667|lon=5.329722|label=<span style="font-size:85%;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;[[FC Den Bosch|FC<small>&#160;</small>Den<small>&#160;</small>Bosch]]</span>|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.797610|lon=4.672390|label=<span style="font-size:90%;">[[FC&nbsp;Dordrecht]]</span>|position=left}}
+{{Positiekaart~|Nederland|lat=51.44166|lon=5.46756|label=<span style="font-size:90%;">[[FC&nbsp;Eindhoven]]<br />[[Jong PSV]]</span>|position=left}}
+{{Positiekaart~|Nederland|lat=52.78110|lon=6.90176|label=<span style="font-size:90%;">[[FC&nbsp;Emmen]]</span>|position=left}}
+{{Positiekaart~|Nederland|lat=50.99827|lon=5.86333|label=<span style="font-size:90%;">[[Fortuna Sittard|Fortuna]]</span>|position=right}}
+{{Positiekaart~|Nederland|lat=52.255580|lon=6.161730|label=<span style="font-size:90%;">[[Go Ahead Eagles|Go<small>&#160;</small>Ahead<small>&#160;</small>Eagles]]</span>|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.965530|lon=6.289840|label=<span style="font-size:90%;">[[BV De Graafschap|De Graafschap]]</span>}}
+{{Positiekaart~|Nederland|lat=51.47974|lon=5.65528|label=<span style="font-size:90%;">[[Helmond Sport|Helmond&nbsp;Sport]]</span>|position=right}}
+{{Positiekaart~|Nederland|lat=50.84725|lon=5.69281|label=<span style="font-size:90%;">[[MVV Maastricht|MVV]]</span>|position=left}}
+{{Positiekaart~|Nederland|lat=51.822480|lon=5.837100|label=<span style="font-size:90%;">[[N.E.C.]]</span>|position=top}}
+{{Positiekaart~|Nederland|lat=51.76331|lon=5.51611|label=<span style="font-size:90%;">[[FC Oss]]</span>|position=top}}
+{{Positiekaart~|Nederland|lat=51.686944|lon=5.088611|label=<span style="font-size:90%;">[[RKC Waalwijk|RKC]]</span>|position=left}}
+{{Positiekaart~|Nederland|lat=52.46187|lon=4.60791|label=<span style="font-size:90%;">[[Telstar (voetbalclub)|Telstar]]</span>|position=left}}
+{{Positiekaart~|Nederland|lat=52.078362|lon=5.145917|label=<span style="font-size:90%;">[[Jong FC Utrecht]]</span>|position=right}}
+{{Positiekaart~|Nederland|lat=52.49445|lon=5.07318|label=<span style="font-size:90%;">[[FC&nbsp;Volendam]]</span>|position=right}}
+}}
+
+{| class="wikitable sortable" style="font-size:90%"
+! Club
+! Plaats
+! Stadion
+! Capaciteit
+! Trainer(s)
+! Kledingsponsor
+! Hoofdsponsor
+|-
+| [[Almere City FC]]
+| [[Almere (hoofdbetekenis)|Almere]]
+| [[Yanmar Stadion]]
+| style="text-align:right;" | 3.000
+| {{NL-VLAG}} [[Jack de Gier]]
+| [[Adidas]]
+| [[Main Energie]]
+|-
+| [[SC Cambuur]]
+| [[Leeuwarden (stad)|Leeuwarden]]
+| [[Cambuurstadion]]
+| style="text-align:right;" | 10.250
+| {{NL-VLAG}} [[René Hake]]
+| [[Quick (sportartikelen)|Quick]]
+| [[Bouwgroep Dijkstra Draisma]]
+|-
+| [[FC Den Bosch]]
+| [['s-Hertogenbosch (hoofdbetekenis)|'s-Hertogenbosch]]
+| [[Stadion De Vliert]]
+| style="text-align:right;" | 8.713
+| {{NL-VLAG}} [[Wil Boessen]]
+| [[Masita]]
+| Van der Ven
+|-
+| [[FC Dordrecht]]
+| [[Dordrecht (hoofdbetekenis)|Dordrecht]]
+| [[Riwal Hoogwerkers Stadion]]
+| style="text-align:right;" | 4.235
+| {{NL-VLAG}} [[Gérard de Nooijer]]
+| [[Macron (kleding)|Macron]]
+| [[Riwal Hoogwerkers]]
+|-
+| [[FC Eindhoven]]
+| [[Eindhoven]]
+| [[Jan Louwers Stadion]]
+| style="text-align:right;" | 4.600
+| {{PT-VLAG}} [[David Nascimento]]
+| [[Joma (kleding)|Joma]]
+| [[VDL Groep]]
+|-
+| [[FC Emmen]]
+| [[Emmen (Drenthe)|Emmen]]
+| [[De Oude Meerdijk]]
+| style="text-align:right;" | 8.600
+| {{NL-VLAG}} [[Dick Lukkien]]
+| [[Beltona]]
+| [[Noordlease]]
+|-
+| [[Fortuna Sittard]]
+| [[Sittard]]
+| [[Fortuna Sittard Stadion]]
+| style="text-align:right;" | 10.300
+| {{PT-VLAG}} [[Claudio Braga]] (a.i.)
+| [[Masita]]
+| [[Sparr Finance]]
+|-
+| [[Go Ahead Eagles]]
+| [[Deventer]]
+| [[De Adelaarshorst]]
+| style="text-align:right;" | 10.000
+| {{NL-VLAG}} [[Jan van Staa]]
+| [[Hummel International|Hummel]]
+| [[Thermen Bussloo]]
+|-
+| [[BV De Graafschap|De Graafschap]]
+| [[Doetinchem (stad)|Doetinchem]]
+| [[Stadion De Vijverberg|De Vijverberg]]
+| style="text-align:right;" | 12.600
+| {{NL-VLAG}} [[Henk de Jong (voetbaltrainer)|Henk de Jong]]
+| [[Nike (merk)|Nike]]
+| [[Flexfactory]]
+|-
+| [[Helmond Sport]]
+| [[Helmond]]
+| [[Lavans Stadion]]
+| style="text-align:right;" | 4.174
+| {{NL-VLAG}} [[Roy Hendriksen]]
+| [[Hummel International|Hummel]]
+| [[Vescom]]
+|-
+| [[Jong Ajax]]
+| [[Amsterdam (hoofdbetekenis)|Amsterdam]]
+| [[Sportpark De Toekomst]]
+| style="text-align:right;" | 2.050
+| {{NL-VLAG}} [[Michael Reiziger]]
+| [[Adidas]]
+| [[Ziggo]]
+|-
+| [[Jong AZ]]
+| [[Wijdewormer]]<br />[[Alkmaar (hoofdbetekenis)|Alkmaar]]
+| [[Kalverhoek|AFAS Trainingscomplex]]<br />[[AFAS Stadion]]<ref>[http://www.az.nl/wedstrijden/jong-az Wedstrijdschema Jong AZ]</ref>
+| style="text-align:right;" | 200*<br />17.023
+| {{NL-VLAG}} [[Martin Haar]] en<br />{{NL-VLAG}} [[Denny Landzaat]]
+| [[Under Armour]]
+| [[AFAS Software]]
+|-
+| [[Jong PSV]]
+| [[Eindhoven]]
+| [[De Herdgang]]
+| style="text-align:right;" | 2.500
+| {{NL-VLAG}} [[Dennis Haar]]
+| [[Umbro]]
+| [[energiedirect.nl]]
+|-
+| [[Jong FC Utrecht]]
+| [[Utrecht (stad)|Utrecht]]<br />[[Spakenburg]]
+| [[Stadion Galgenwaard]]<br />[[Sportpark De Westmaat]]
+| style="text-align:right;" | 23.750<br />8.000
+| {{NL-VLAG}} [[Robin Pronk]]
+| [[Hummel International|Hummel]]
+| [[Zorg van de Zaak]]
+|-
+| [[MVV Maastricht]]
+| [[Maastricht]]
+| [[Geusselt (stadion)|Geusselt]]
+| style="text-align:right;" | 10.000
+| {{NL-VLAG}} [[Ron Elsen]]
+| [[Masita]]
+| [[Open Line]]
+|-
+| [[N.E.C.]]
+| [[Nijmegen (hoofdbetekenis)|Nijmegen]]
+| [[Goffertstadion]]
+| style="text-align:right;" | 12.500
+| {{NL-VLAG}} [[Pepijn Lijnders]]
+| [[Legea]]
+| [[Ouwehands Dierenpark]]
+|-
+| [[FC Oss]]
+| [[Oss]]
+| [[Frans Heesenstadion]]
+| style="text-align:right;" | 4.560
+| {{NL-VLAG}} [[Klaas Wels]]
+| [[Erima]]
+| [[Martin Glas]]
+|-
+| [[RKC Waalwijk]]
+| [[Waalwijk (stad)|Waalwijk]]
+| [[Mandemakers Stadion]]
+| style="text-align:right;" | 7.508
+| {{NL-VLAG}} [[Hans de Koning]]
+| [[Stanno]]
+| [[De Mandemakers Groep|Mandemakers Keukens]]
+|-
+| [[Telstar (voetbalclub)|Telstar]]
+| [[Velsen]]
+| [[Rabobank IJmond Stadion]]
+| style="text-align:right;" | 3.060
+| {{NL-VLAG}} [[Mike Snoei]]
+| [[Kelme (bedrijf)|Kelme]]
+| [[pay2d]]
+|-
+| [[FC Volendam]]
+| [[Volendam (hoofdbetekenis)|Volendam]]
+| [[Kras Stadion]]
+| style="text-align:right;" | 7.384
+| {{NL-VLAG}} [[Misha Salden]]
+| [[JAKO|Jako]]
+| [[HSB Bouw|HSB]]
+|}
+''*'' Capaciteit AFAS Trainingscomplex: 200 + staanplaatsen
+
+=== Trainerswijzigingen === 
+{| class="wikitable sortable"
+! class="unsortable" | Club
+! class="unsortable" | Vertrekkende trainer
+! class="unsortable" | Wijze van vertrek
+! Vertrekdatum
+! Positie op ranglijst
+! class="unsortable" | Vervangende trainer
+! Begindatum
+|-
+| SC Cambuur || {{NL-VLAG}} [[Sipke Hulshoff]]<br />{{NL-VLAG}} [[Arne Slot]] || Einde interim-periode || 30 juni 2017 || rowspan=9| ''Voorbereiding'' || {{NL-VLAG}} [[Marinus Dijkhuizen]] || 1 juli 2017
+|-
+| FC Den Bosch || {{NL-VLAG}} [[Wiljan Vloet]] || Einde contract || 30 juni 2017 || {{NL-VLAG}} [[Wil Boessen]] || 1 juli 2017
+|-
+| FC Eindhoven || {{NL-VLAG}} [[Ricardo Moniz]] || Einde contract || 30 juni 2017 || {{NL-VLAG}} [[Wilfred van Leeuwen]] || 5 juli 2017
+|-
+| Go Ahead Eagles || {{NL-VLAG}} [[Robert Maaskant]] || Einde contract || 30 juni 2017 || {{NL-VLAG}} [[Leon Vlemmings]] || 1 juli 2017
+|-
+| Jong Ajax || {{NL-VLAG}} [[Marcel Keizer]] || Naar [[AFC Ajax|Ajax]] || 30 juni 2017 || {{NL-VLAG}} [[Michael Reiziger]] || 1 juli 2017
+|-
+| Jong PSV || {{NL-VLAG}} [[Pascal Jansen]] || Einde contract || 30 juni 2017 || {{NL-VLAG}} [[Dennis Haar]] || 1 juli 2017
+|-
+| N.E.C. || {{NL-VLAG}} [[Ron de Groot]] || Einde interim-periode || 30 juni 2017 || {{NL-VLAG}} [[Adrie Bogers]] || 11 juli 2017 
+|-
+| Telstar || {{NL-VLAG}} [[Michel Vonk]] || Einde contract || 30 juni 2017 || {{NL-VLAG}} [[Mike Snoei]] || 1 juli 2017
+|-
+| FC Volendam || {{NL-VLAG}} [[Berry Smit]]<br />{{NL-VLAG}} [[Johan Steur]] || Einde interim-periode || 30 juni 2017 || {{NL-VLAG}} [[Misha Salden]] || 1 juli 2017
+|-
+| SC Cambuur || {{NL-VLAG}} [[Marinus Dijkhuizen]] || Ontslagen || 28 november 2017 || 17e || {{NL-VLAG}} [[Jan Bruin (voetballer)|Jan Bruin]] (a.i.)<br />{{NL-VLAG}} [[Sipke Hulshoff]] (a.i.) || 28 november 2017
+|-
+| Go Ahead Eagles || {{NL-VLAG}} [[Leon Vlemmings]] || Ontslagen || 3 december 2017 || 14e || {{NL-VLAG}} [[Jan van Staa]] || 5 december 2017
+|-
+| RKC Waalwijk || {{NL-VLAG}} [[Peter van den Berg (voetballer)|Peter van den Berg]] || Ontslagen || 23 december 2017 || 15e || {{NL-VLAG}} [[Hans de Koning]] || 8 januari 2018
+|-
+| N.E.C. || {{NL-VLAG}} [[Adrie Bogers]] || Assistent-trainer || 2 januari 2018 || 2e || {{NL-VLAG}} [[Pepijn Lijnders]] || 2 januari 2018
+|-
+| FC Eindhoven || {{NL-VLAG}} [[Wilfred van Leeuwen]] || Opgestapt || 20 januari 2018 || 11e || {{PT-VLAG}} [[David Nascimento]] || 22 januari 2018
+|-
+| SC Cambuur || {{NL-VLAG}} [[Jan Bruin (voetballer)|Jan Bruin]] (a.i.)<br />{{NL-VLAG}} [[Sipke Hulshoff]] (a.i.) || Opgevolgd || 31 januari 2018 || 11e || {{NL-VLAG}} [[René Hake]] || 31 januari 2018
+|-
+| Fortuna Sittard || {{NG-VLAG}} [[Sunday Oliseh]] || Ontslagen || 14 februari 2018 || 3e || {{PT-VLAG}} [[Claudio Braga]] (a.i.) || 14 februari 2018
+|}
+
+== Ranglijst ==
+{{BeginKolommen}}
+=== Eindstand ===
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #F9F9F9; font-size: 90%; text-align: center; border:1px solid #AAA;"
+!style="width:36px;"|{{afkorting|pos|Positie}}
+!style="width:130px; text-align:left;"|club
+!style="width:31px;"|{{afkorting|gs|Aantal gespeelde wedstrijden}}
+!style="width:26px;"|{{afkorting|w|Aantal gewonnen wedstrijden}}
+!style="width:26px;"|{{afkorting|g|Aantal gelijk gespeelde wedstrijden}}
+!style="width:26px;"|{{afkorting|v|Aantal verloren wedstrijden}}
+!style="width:34px;"|{{afkorting|pnt|Totaal punten}}
+!style="width:31px;"|{{afkorting|dv|Aantal gemaakte doelpunten}}
+!style="width:31px;"|{{afkorting|dt|Aantal doelpunten tegen}}
+!style="width:31px;"|{{afkorting|ds|Doelsaldo}}
+|- style="background:#EEE8AA;" <!-- LET OP, DIT IS EEN BELOFTE ELFTAL, KANS OP PROMOTIE VERVALT-->
+|1. ||style="text-align:left;"| [[Jong Ajax]] * || 38 || 25 || 4 || 9 || '''79''' || 89 || 54 || +35
+|- style="background:#32CD32;"
+|2. ||style="text-align:left;"| [[Fortuna Sittard]] + + || 38 || 24 || 6 || 8 || '''78''' || 81 || 41 || +40
+|- style="background:#CCFFCC;"
+|3. ||style="text-align:left;"| [[N.E.C.]] + || 38 || 22 || 8 || 8 || '''74''' || 82 || 46 || +36
+|- style="background:#CCFFCC;"
+|4. ||style="text-align:left;"| [[BV De Graafschap|De Graafschap]] || 38 || 18 || 11 || 9 || '''65''' || 78 || 47 || +31
+|- <!-- LET OP, DIT IS EEN BELOFTE ELFTAL, KANS OP PROMOTIE VERVALT-->
+|5. ||style="text-align:left;"| [[Jong PSV]] * || 38 || 19 || 7 || 12 || '''64''' || 76 || 54 || +22
+|- style="background:#CCFFCC;"
+|6. ||style="text-align:left;"| [[Telstar (voetbalclub)|Telstar]] || 38 || 16 || 13 || 9 || '''61''' || 66 || 63 || +3
+|- style="background:#CCFFCC;"
+|7. ||style="text-align:left;"| [[FC Emmen]] || 38 || 14 || 16 || 8 || '''58''' || 58 || 50 || +8
+|- style="background:#79BDFF;"
+|8. ||style="text-align:left;"| [[SC Cambuur]] || 38 || 16 || 10 || 12 || '''58''' || 58 || 53 || +5
+|- style="background:#79BDFF;"
+|9. ||style="text-align:left;"| [[Almere City FC]] || 38 || 15 || 7 || 16 || '''52''' || 70 || 76 || –6
+|- style="background:#79BDFF;"
+|10. ||style="text-align:left;"| [[MVV Maastricht]] || 38 || 14 || 8 || 16 || '''50''' || 57 || 56 || +1
+|-
+|11. ||style="text-align:left;"| [[FC Den Bosch]] || 38 || 12 || 11 || 15 || '''47''' || 59 || 55 || +4
+|-
+|12. ||style="text-align:left;"| [[FC Eindhoven]] || 38 || 14 || 5 || 19 || '''47''' || 61 || 83 || –22
+|- style="background:#79BDFF;"
+|13. ||style="text-align:left;"| [[FC Dordrecht]] + || 38 || 14 || 5 || 19 || '''47''' || 57 || 81 || –24
+|-
+|14. ||style="text-align:left;"| [[FC Volendam]] || 38 || 13 || 7 || 18 || '''46''' || 59 || 67 || –8
+|-
+|15. ||style="text-align:left;"| [[FC Oss]] || 38 || 12 || 10 || 16 || '''46''' || 53 || 65 || –12
+|- <!-- LET OP, DIT IS EEN BELOFTE ELFTAL, KANS OP PROMOTIE VERVALT-->
+|16. ||style="text-align:left;"| [[Jong AZ]] * || 38 || 14 || 4 || 20 || '''46''' || 57 || 70 || –13
+|-
+|17. ||style="text-align:left;"| [[Go Ahead Eagles]] || 38 || 9 || 10 || 19 || '''37''' || 48 || 68 || –20
+|-
+|18. ||style="text-align:left;"| [[RKC Waalwijk]] || 38 || 8 || 13 || 17 || '''37''' || 37 || 61 || –24
+|-
+|19. ||style="text-align:left;"| [[Helmond Sport]] || 38 || 9 || 9 || 20 || '''36''' || 50 || 67 || –17
+|- <!-- LET OP, DIT IS EEN BELOFTE ELFTAL, KANS OP PROMOTIE VERVALT-->
+|20. ||style="text-align:left;"| [[Jong FC Utrecht]] * || 38 || 7 || 6 || 25 || '''27''' || 37 || 76 || –39
+|}
+{{NieuweKolom}}
+
+=== Legenda ===
+{| class="wikitable"
+! Kleur
+! Kwalificatie voor
+|-
+| style="background:#EEE8AA;"|
+| <small>Kampioen, maar zonder promotie</small>
+|-
+| style="background:#32CD32;"|
+| <small>Promotie naar de [[Eredivisie 2018/19 (mannenvoetbal)|Eredivisie]]</small>
+|-
+| style="background:#CCFFCC;"|
+| <small>[[Play-offs Nederlands voetbal 2018|Play-offs]] voor promotie naar de [[Eredivisie 2018/19 (mannenvoetbal)|Eredivisie]], 2e ronde</small>
+|-
+| style="background:#79BDFF;"|
+| <small>[[Play-offs Nederlands voetbal 2018|Play-offs]] voor promotie naar de [[Eredivisie 2018/19 (mannenvoetbal)|Eredivisie]], 1e ronde</small>
+|-
+| style="text-align:center;"| +
+| <small>Periodekampioen</small>
+|-
+| style="text-align:center;"| *
+| <small>Uitgesloten van promotie of deelname aan de play-offs</small>
+|}
+{{EindeKolommen}}
+
+== Periodestanden ==
+{{BeginKolommen}}
+==== Eindstand Periode 1 ====
+{| cellspacing="0" cellpadding="3" style="background-color: #F9F9F9; font-size: 90%; text-align: right; border:1px solid #AAA;"
+!style="width:20px;"|{{afkorting|Pos.|Positie}}
+!style="width:150px; text-align:left;"|Club
+!style="width:20px;"|{{afkorting|GS|Aantal gespeelde wedstrijden}}
+!style="width:20px;"|{{afkorting|W|Aantal gewonnen wedstrijden}}
+!style="width:20px;"|{{afkorting|G|Aantal gelijk gespeelde wedstrijden}}
+!style="width:20px;"|{{afkorting|V|Aantal verloren wedstrijden}}
+!style="width:20px;"|{{afkorting|PT|Totaal punten}}
+!style="width:20px;"|{{afkorting|DV|Aantal gemaakte doelpunten}}
+!style="width:20px;"|{{afkorting|DT|Aantal doelpunten tegen}}
+!style="width:20px;"|{{afkorting|DS|Doelsaldo}}
+|-
+|1. ||style="text-align:left;"| [[Jong Ajax]] || 9 || 6 || 2 || 1 || '''20''' || 21 || 10 || +11
+|-
+|2. ||style="text-align:left;"| [[N.E.C.]] + || 9 || 6 || 2 || 1 || '''20''' || 19 || 11 || +8
+|-
+|3. ||style="text-align:left;"| [[Telstar (voetbalclub)|Telstar]] || 9 || 5 || 3 || 1 || '''18''' || 22 || 18 || +4
+|-
+|4. ||style="text-align:left;"| [[Fortuna Sittard]] || 9 || 5 || 2 || 2 || '''17''' || 19 || 9 || +10
+|-
+|5. ||style="text-align:left;"| [[Go Ahead Eagles]] || 9 || 4 || 4 || 1 || '''16''' || 18 || 10 || +8
+|-
+|6. ||style="text-align:left;"| [[FC Den Bosch]] || 9 || 4 || 3 || 2 || '''15''' || 16 || 10 || +6
+|-
+|7. ||style="text-align:left;"| [[BV De Graafschap|De Graafschap]] || 9 || 3 || 5 || 1 || '''14''' || 13 || 7 || +6
+|-
+|8. ||style="text-align:left;"| [[FC Oss]] || 9 || 3 || 4 || 2 || '''13''' || 16 || 19 || –3
+|-
+|9. ||style="text-align:left;"| [[FC Emmen]] || 9 || 2 || 6 || 1 || '''12''' || 12 || 9 || +3
+|-
+|10. ||style="text-align:left;"| [[MVV Maastricht]] || 9 || 3 || 2 || 4 || '''11''' || 13 || 14 || –1
+|-
+|11. ||style="text-align:left;"| [[Jong PSV]] || 9 || 3 || 2 || 4 || '''11''' || 11 || 19 || –8
+|-
+|12. ||style="text-align:left;"| [[FC Eindhoven]] || 9 || 3 || 1 || 5 || '''10''' || 13 || 15 || –2
+|-
+|13. ||style="text-align:left;"| [[SC Cambuur]] || 9 || 2 || 4 || 3 || '''10''' || 10 || 12 || –2
+|-
+|14. ||style="text-align:left;"| [[FC Dordrecht]] || 9 || 2 || 4 || 3 || '''10''' || 13 || 17 || –4
+|-
+|15. ||style="text-align:left;"| [[Jong FC Utrecht]] || 9 || 2 || 3 || 4 || '''9''' || 10 || 15 || –5
+|-
+|16. ||style="text-align:left;"| [[Almere City FC]] || 9 || 2 || 3 || 4 || '''9''' || 12 || 18 || –6
+|-
+|17. ||style="text-align:left;"| [[RKC Waalwijk]] || 9 || 1 || 5 || 3 || '''8''' || 8 || 11 || –3
+|-
+|18. ||style="text-align:left;"| [[Jong AZ]] || 9 || 2 || 1 || 6 || '''7''' || 11 || 19 || –8
+|-
+|19. ||style="text-align:left;"| [[Helmond Sport]] || 9 || 1 || 3 || 5 || '''6''' || 10 || 17 || –7
+|-
+|20. ||style="text-align:left;"| [[FC Volendam]] || 9 || 0 || 3 || 6 || '''3''' || 7 || 14 || –7
+|}
+{{NieuweKolom}}
+==== Eindstand Periode 2 ====
+{| cellspacing="0" cellpadding="3" style="background-color: #F9F9F9; font-size: 90%; text-align: right; border:1px solid #AAA;"
+!style="width:20px;"|{{afkorting|Pos.|Positie}}
+!style="width:150px; text-align:left;"|Club
+!style="width:20px;"|{{afkorting|GS|Aantal gespeelde wedstrijden}}
+!style="width:20px;"|{{afkorting|W|Aantal gewonnen wedstrijden}}
+!style="width:20px;"|{{afkorting|G|Aantal gelijk gespeelde wedstrijden}}
+!style="width:20px;"|{{afkorting|V|Aantal verloren wedstrijden}}
+!style="width:20px;"|{{afkorting|PT|Totaal punten}}
+!style="width:20px;"|{{afkorting|DV|Aantal gemaakte doelpunten}}
+!style="width:20px;"|{{afkorting|DT|Aantal doelpunten tegen}}
+!style="width:20px;"|{{afkorting|DS|Doelsaldo}}
+|-
+|1. ||style="text-align:left;"| [[Fortuna Sittard]] + || 9 || 8 || 0 || 1 || '''24''' || 27 || 9 || +18
+|-
+|2. ||style="text-align:left;"| [[Almere City FC]] || 9 || 6 || 2 || 1 || '''20''' || 25 || 15 || +10
+|-
+|3. ||style="text-align:left;"| [[N.E.C.]] + || 9 || 6 || 1 || 2 || '''19''' || 29 || 13 || +16
+|-
+|4. ||style="text-align:left;"| [[Jong PSV]] || 9 || 5 || 1 || 3 || '''16''' || 21 || 11 || +10
+|-
+|5. ||style="text-align:left;"| [[SC Cambuur]] || 9 || 5 || 1 || 3 || '''16''' || 14 || 13 || +1
+|-
+|6. ||style="text-align:left;"| [[FC Volendam]] || 9 || 5 || 1 || 3 || '''16''' || 15 || 17 || –2
+|-
+|7. ||style="text-align:left;"| [[FC Eindhoven]] || 9 || 5 || 1 || 3 || '''16''' || 14 || 19 || –5
+|-
+|8. ||style="text-align:left;"| [[RKC Waalwijk]] || 9 || 4 || 2 || 3 || '''14''' || 11 || 14 || –3
+|-
+|9. ||style="text-align:left;"| [[Telstar (voetbalclub)|Telstar]] || 9 || 4 || 2 || 3 || '''14''' || 12 || 17 || –5
+|-
+|10. ||style="text-align:left;"| [[Jong Ajax]] || 9 || 4 || 1 || 4 || '''13''' || 21 || 15 || +6
+|-
+|11. ||style="text-align:left;"| [[FC Emmen]] || 9 || 3 || 4 || 2 || '''13''' || 15 || 15 || 0
+|-
+|12. ||style="text-align:left;"| [[FC Den Bosch]] || 9 || 3 || 3 || 3 || '''12''' || 17 || 14 || +3
+|-
+|13. ||style="text-align:left;"| [[Helmond Sport]] || 9 || 3 || 3 || 3 || '''12''' || 11 || 10 || +1
+|-
+|14. ||style="text-align:left;"| [[BV De Graafschap|De Graafschap]] || 9 || 3 || 2 || 4 || '''11''' || 18 || 13 || +5
+|-
+|15. ||style="text-align:left;"| [[MVV Maastricht]] || 9 || 3 || 2 || 4 || '''11''' || 13 || 13 || 0
+|-
+|16. ||style="text-align:left;"| [[FC Oss]] || 9 || 3 || 2 || 4 || '''11''' || 10 || 14 || –4
+|-
+|17. ||style="text-align:left;"| [[FC Dordrecht]] || 9 || 3 || 0 || 6 || '''9''' || 12 || 24 || –12
+|-
+|18. ||style="text-align:left;"| [[Jong AZ]] || 9 || 1 || 0 || 8 || '''3''' || 10 || 23 || –13
+|-
+|19. ||style="text-align:left;"| [[Go Ahead Eagles]] || 9 || 0 || 3 || 6 || '''3''' || 6 || 20 || –14
+|-
+|20. ||style="text-align:left;"| [[Jong FC Utrecht]] || 9 || 0 || 1 || 8 || '''1''' || 6 || 18 || –12
+|}
+{{EindeKolommen}}
+{{BeginKolommen}}
+==== Eindstand Periode 3 ====
+{| cellspacing="0" cellpadding="3" style="background-color: #F9F9F9; font-size: 90%; text-align: right; border:1px solid #AAA;"
+!style="width:20px;"|{{afkorting|Pos.|Positie}}
+!style="width:150px; text-align:left;"|Club
+!style="width:20px;"|{{afkorting|GS|Aantal gespeelde wedstrijden}}
+!style="width:20px;"|{{afkorting|W|Aantal gewonnen wedstrijden}}
+!style="width:20px;"|{{afkorting|G|Aantal gelijk gespeelde wedstrijden}}
+!style="width:20px;"|{{afkorting|V|Aantal verloren wedstrijden}}
+!style="width:20px;"|{{afkorting|PT|Totaal punten}}
+!style="width:20px;"|{{afkorting|DV|Aantal gemaakte doelpunten}}
+!style="width:20px;"|{{afkorting|DT|Aantal doelpunten tegen}}
+!style="width:20px;"|{{afkorting|DS|Doelsaldo}}
+|-
+|1. ||style="text-align:left;"| [[FC Dordrecht]] + || 9 || 7 || 0 || 2 || '''21''' || 16 || 10 || +6
+|-
+|2. ||style="text-align:left;"| [[FC Emmen]] || 9 || 6 || 2 || 1 || '''20''' || 16 || 10 || +6
+|-
+|3. ||style="text-align:left;"| [[Jong Ajax]] || 9 || 6 || 1 || 2 || '''19''' || 21 || 12 || +9
+|-
+|4. ||style="text-align:left;"| [[Telstar (voetbalclub)|Telstar]] || 9 || 5 || 2 || 2 || '''17''' || 25 || 18 || +7
+|-
+|5. ||style="text-align:left;"| [[Jong AZ]] || 9 || 5 || 2 || 2 || '''17''' || 14 || 9 || +5
+|-
+|6. ||style="text-align:left;"| [[BV De Graafschap|De Graafschap]] || 9 || 5 || 1 || 3 || '''16''' || 22 || 12 || +10
+|-
+|7. ||style="text-align:left;"| [[N.E.C.]] + || 9 || 5 || 1 || 3 || '''16''' || 14 || 9 || +5
+|-
+|8. ||style="text-align:left;"| [[FC Volendam]] || 9 || 5 || 1 || 3 || '''16''' || 22 || 19 || +3
+|-
+|9. ||style="text-align:left;"| [[Jong PSV]] || 9 || 4 || 2 || 3 || '''14''' || 15 || 13 || +2
+|-
+|10. ||style="text-align:left;"| [[MVV Maastricht]] || 9 || 4 || 1 || 4 || '''13''' || 16 || 14 || +2
+|-
+|11. ||style="text-align:left;"| [[Helmond Sport]] || 9 || 4 || 0 || 5 || '''12''' || 15 || 15 || 0
+|-
+|12. ||style="text-align:left;"| [[SC Cambuur]] || 9 || 3 || 3 || 3 || '''12''' || 12 || 12 || 0
+|-
+|13. ||style="text-align:left;"| [[FC Den Bosch]] || 9 || 2 || 4 || 3 || '''10''' || 11 || 10 || +1
+|-
+|14. ||style="text-align:left;"| [[FC Oss]] || 9 || 3 || 1 || 5 || '''10''' || 13 || 14 || –1
+|-
+|15. ||style="text-align:left;"| [[Go Ahead Eagles]] || 9 || 3 || 1 || 5 || '''10''' || 11 || 15 || –4
+|-
+|16. ||style="text-align:left;"| [[Fortuna Sittard]] + || 9 || 2 || 3 || 4 || '''9''' || 10 || 13 || –3
+|-
+|17. ||style="text-align:left;"| [[Almere City FC]] || 9 || 3 || 0 || 6 || '''9''' || 13 || 20 || –7
+|-
+|18. ||style="text-align:left;"| [[Jong FC Utrecht]] || 9 || 2 || 1 || 6 || '''7''' || 10 || 23 || –13
+|-
+|19. ||style="text-align:left;"| [[RKC Waalwijk]] || 9 || 1 || 2 || 6 || '''5''' || 9 || 19 || –10
+|-
+|20. ||style="text-align:left;"| [[FC Eindhoven]] || 9 || 1 || 0 || 8 || '''3''' || 9 || 27 || –18
+|}
+{{NieuweKolom}}
+==== Eindstand Periode 4 ====
+{| cellspacing="0" cellpadding="3" style="background-color: #F9F9F9; font-size: 90%; text-align: right; border:1px solid #AAA;"
+!style="width:20px;"|{{afkorting|Pos.|Positie}}
+!style="width:150px; text-align:left;"|Club
+!style="width:20px;"|{{afkorting|GS|Aantal gespeelde wedstrijden}}
+!style="width:20px;"|{{afkorting|W|Aantal gewonnen wedstrijden}}
+!style="width:20px;"|{{afkorting|G|Aantal gelijk gespeelde wedstrijden}}
+!style="width:20px;"|{{afkorting|V|Aantal verloren wedstrijden}}
+!style="width:20px;"|{{afkorting|PT|Totaal punten}}
+!style="width:20px;"|{{afkorting|DV|Aantal gemaakte doelpunten}}
+!style="width:20px;"|{{afkorting|DT|Aantal doelpunten tegen}}
+!style="width:20px;"|{{afkorting|DS|Doelsaldo}}
+|-
+|1. ||style="text-align:left;"| [[Fortuna Sittard]] + || 9 || 8 || 1 || 0 || '''25''' || 18 || 5 || +13
+|-
+|2. ||style="text-align:left;"| [[Jong Ajax]] || 9 || 7 || 0 || 2 || '''21''' || 20 || 14 || +6
+|-
+|3. ||style="text-align:left;"| [[SC Cambuur]] || 9 || 6 || 2 || 1 || '''20''' || 21 || 12 || +9
+|-
+|4. ||style="text-align:left;"| [[BV De Graafschap|De Graafschap]] || 9 || 6 || 2 || 1 || '''20''' || 21 || 13 || +8
+|-
+|5. ||style="text-align:left;"| [[Jong PSV]] || 9 || 6 || 1 || 2 || '''19''' || 25 || 8 || +17
+|-
+|6. ||style="text-align:left;"| [[FC Eindhoven]] || 9 || 5 || 1 || 3 || '''16''' || 22 || 19 || +3
+|-
+|7. ||style="text-align:left;"| [[N.E.C.]] + || 9 || 4 || 3 || 2 || '''15''' || 16 || 11 || +5
+|-
+|8. ||style="text-align:left;"| [[Jong AZ]] || 9 || 4 || 1 || 4 || '''13''' || 17 || 17 || 0
+|-
+|9. ||style="text-align:left;"| [[Almere City FC]] || 9 || 4 || 1 || 4 || '''13''' || 18 || 19 || –1
+|-
+|10. ||style="text-align:left;"| [[MVV Maastricht]] || 9 || 3 || 2 || 4 || '''11''' || 11 || 12 || –1
+|-
+|11. ||style="text-align:left;"| [[FC Volendam]] || 9 || 3 || 1 || 5 || '''10''' || 13 || 14 || –1
+|-
+|12. ||style="text-align:left;"| [[Telstar (voetbalclub)|Telstar]] || 9 || 2 || 4 || 3 || '''10''' || 5 || 8 || –3
+|-
+|13. ||style="text-align:left;"| [[Jong FC Utrecht]] || 9 || 3 || 1 || 5 || '''10''' || 10 || 15 || –5
+|-
+|14. ||style="text-align:left;"| [[RKC Waalwijk]] || 9 || 2 || 4 || 3 || '''10''' || 8 || 13 || –5
+|-
+|15. ||style="text-align:left;"| [[FC Emmen]] || 9 || 2 || 3 || 4 || '''9''' || 12 || 15 || –3
+|-
+|16. ||style="text-align:left;"| [[FC Den Bosch]] || 9 || 3 || 0 || 6 || '''9''' || 13 || 17 || –4
+|-
+|17. ||style="text-align:left;"| [[Go Ahead Eagles]] || 9 || 2 || 1 || 6 || '''7''' || 9 || 18 || –9
+|-
+|18. ||style="text-align:left;"| [[FC Oss]] || 9 || 1 || 3 || 5 || '''6''' || 10 || 18 || –8
+|-
+|19. ||style="text-align:left;"| [[Helmond Sport]] || 9 || 1 || 2 || 6 || '''5''' || 11 || 21 || –10
+|-
+|20. ||style="text-align:left;"| [[FC Dordrecht]] + || 9 || 1 || 1 || 7 || '''4''' || 13 || 24 || –11
+|}
+{{EindeKolommen}}
+
+== Play-offs ==
+{{Zie hoofdartikel|Play-offs Nederlands voetbal 2018}}
+In de play-offs om promotie/degradatie wordt door tien ploegen gespeeld om twee plaatsen in de Eredivisie 2018/19. De play-offs worden gespeeld door de nummers 16 en 17 van de Eredivisie 2017/18, vier periodekampioenen (of vervangend periodekampioenen) van de Eerste divisie 2017/18 en de vier hoogst geplaatste teams zonder periodetitel in de Eerste divisie. De vier laagst geplaatste teams uit de Eerste divisie nemen het in de eerste ronde tegen elkaar op. De beide winnaars gaan door naar de tweede ronde en spelen tegen de nummers 16 en 17 van de Eredivisie, de vier hoogstgeplaatste teams uit de Eerste divisie spelen onderling om plaatsen in de finale. Vanuit deze ronde gaan er vier teams door naar de derde ronde, waar wordt gespeeld om twee plaatsen in de Eredivisie. Als de kampioen een periodetitel heeft gewonnen dan neemt het volgende team van het eindklassement die plaats in.
+
+=== Periodekampioenen ===
+Na elke 9 wedstrijden kan het team met het hoogste aantal punten een periodetitel behalen. De eerste 2 speelrondes (speelronde 1 en 2) tellen niet mee voor een periodetitel.
+
+* Periode 1: [[Jong Ajax]] ([[N.E.C.]] naar de play-offs, omdat het voor Jong Ajax niet is toegestaan om te promoveren)
+* Periode 2: [[Fortuna Sittard]]
+* Periode 3: [[FC Dordrecht]]
+* Periode 4: [[Fortuna Sittard]] (Het play-offticket werd gegeven aan het best geklasseerde team in de reguliere eindrangschikking, omdat het voor Jong Ajax niet is toegestaan om te promoveren en omdat Fortuna Sittard al zeker is van promotie)<ref>[https://web.archive.org/web/20180429092056/https://www.jupilerleague.nl/alles-jupiler-play-offs/ Speelschema play-offs om promotie/degradatie seizoen 2017/18], Jupilerleague.nl</ref>
+
+== Statistieken ==
+=== Positieverloop per club ===
+<div style="overflow-x:auto; white-space:nowrap;">
+{| class="wikitable sortable" style="text-align:center; width: 100%;"
+!rowspan=2 |<small>Club ╲ Speelronde</small>
+!1!!2!!3!!4!!5!!6!!7!!8!!9!!10!!11!!12!!13!!14!!15!!16!!17!!18!!19!!20!!21!!22!!23!!24!!25!!26!!27!!28!!29!!30!!31!!32!!33!!34!!35!!36!!37!!38
+|-
+!<br /> !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !!
+|-
+| style="text-align:left;"|[[Almere City FC]]
+| 16
+| 16
+| 18
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|12
+| 14
+| 16
+| 13
+| 14
+| 15
+| 16
+| 14
+| 15
+| 14
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|10
+| 12
+| style="background:#79BDFF;"|10
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|7
+| style="background:#79BDFF;"|8
+| style="background:#CCFFCC;"|7
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|11
+| 13
+| 12
+| 14
+| 13
+| 11
+| 11
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|9
+|-
+| style="text-align:left;"|[[SC Cambuur]]
+| 15
+| 19
+| style="background:#79BDFF;"|12
+| 13
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|9
+| 14
+| 15
+| 16
+| 15
+| 17
+| 16
+| 17
+| 17
+| 16
+| 13
+| 13
+| 13
+| 13
+| 13
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|11
+| 12
+| 12
+| 13
+| 14
+| 13
+| 13
+| 12
+| 13
+| 12
+| 12
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|8
+|-
+| style="text-align:left;"|[[FC Den Bosch]]
+| 17
+| 17
+| 20
+| style="background:#79BDFF;"|12
+| 15
+| 12
+| style="background:#79BDFF;"|7
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|7
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|9
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|5
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|11
+| 12
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|9
+| 13
+| 13
+| 14
+| 16
+| 11
+|-
+| style="text-align:left;"|[[FC Dordrecht]]
+| 20
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|10
+| 15
+| 14
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|11
+| 13
+| 15
+| 14
+| style="background:#79BDFF;"|11
+| 13
+| 13
+| 15
+| 15
+| 16
+| 15
+| 14
+| 13
+| 13
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|12
+| style="background:#79BDFF;"|12
+| style="background:#79BDFF;"|12
+| style="background:#79BDFF;"|13
+| style="background:#79BDFF;"|13
+|-
+| style="text-align:left;"|[[FC Eindhoven]]
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|11
+| 15
+| 17
+| 13
+| 15
+| 12
+| 16
+| 12
+| 13
+| 14
+| 11
+| style="background:#79BDFF;"|8
+| 12
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|11
+| 12
+| style="background:#79BDFF;"|11
+| 12
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|11
+| 12
+| 12
+| 13
+| 15
+| 15
+| 15
+| 16
+| 17
+| 16
+| 18
+| 17
+| 17
+| 17
+| 16
+| 16
+| 12
+| 12
+|-
+| style="text-align:left;"|[[FC Emmen]]
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|7
+| style="background:#CCFFCC;"|8
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|8
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|5
+| style="background:#79BDFF;"|7
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|8
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|8
+| style="background:#CCFFCC;"|7
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|7
+| style="background:#CCFFCC;"|7
+| style="background:#CCFFCC;"|7
+| style="background:#CCFFCC;"|7
+| style="background:#CCFFCC;"|7
+|-
+| style="text-align:left;"|[[Fortuna Sittard]]
+| style="background:#32CD32;"|'''1'''
+| style="background:#79BDFF;"|9
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|3
+| style="background:#32CD32;"|2
+| style="background:#32CD32;"|2
+| style="background:#32CD32;"|2
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|2
+| style="background:#CCFFCC;"|2
+| style="background:#CCFFCC;"|2
+| style="background:#CCFFCC;"|2
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|'''1'''
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|2
+| style="background:#32CD32;"|2
+| style="background:#32CD32;"|2
+| style="background:#32CD32;"|2
+|-
+| style="text-align:left;"|[[Go Ahead Eagles]]
+| 14
+| 13
+| 14
+| 16
+| 17
+| 17
+| 14
+| 11
+| 11
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|7
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|11
+| 13
+| 14
+| 14
+| 14
+| 14
+| 14
+| 16
+| 15
+| 16
+| 16
+| 16
+| 17
+| 17
+| 17
+| 17
+| 18
+| 18
+| 17
+| 16
+| 16
+| 16
+| 17
+| 17
+| 17
+| 17
+|-
+| style="text-align:left;"|[[BV De Graafschap|De Graafschap]]
+| style="background:#79BDFF;"|8
+| style="background:#CCFFCC;"|4
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|9
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|7
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|8
+| style="background:#CCFFCC;"|7
+| style="background:#79BDFF;"|8
+| style="background:#CCFFCC;"|7
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|7
+| style="background:#CCFFCC;"|7
+| style="background:#CCFFCC;"|7
+| style="background:#CCFFCC;"|7
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+|-
+| style="text-align:left;"|[[Helmond Sport]]
+| style="background:#79BDFF;"|11
+| 14
+| 16
+| 19
+| 20
+| 20
+| 20
+| 20
+| 17
+| 18
+| 19
+| 16
+| 18
+| 18
+| 18
+| 19
+| 19
+| 19
+| 18
+| 18
+| 18
+| 18
+| 19
+| 19
+| 19
+| 19
+| 18
+| 18
+| 16
+| 17
+| 16
+| 18
+| 18
+| 18
+| 18
+| 18
+| 19
+| 19
+|-
+| style="text-align:left;"|[[Jong Ajax]]<!-- LET OP, DIT IS EEN BELOFTE ELFTAL, KANS OP PROMOTIE VERVALT-->
+| 7
+| 2
+| style="background:#EEE8AA;"|'''1'''
+| 2
+| style="background:#EEE8AA;"|'''1'''
+| style="background:#EEE8AA;"|'''1'''
+| style="background:#EEE8AA;"|'''1'''
+| style="background:#EEE8AA;"|'''1'''
+| style="background:#EEE8AA;"|'''1'''
+| style="background:#EEE8AA;"|'''1'''
+| style="background:#EEE8AA;"|'''1'''
+| 2
+| 2
+| 3
+| 3
+| 3
+| 3
+| 3
+| 3
+| 3
+| 3
+| 2
+| style="background:#EEE8AA;"|'''1'''
+| 2
+| style="background:#EEE8AA;"|'''1'''
+| style="background:#EEE8AA;"|'''1'''
+| style="background:#EEE8AA;"|'''1'''
+| 2
+| 2
+| style="background:#EEE8AA;"|'''1'''
+| 2
+| 3
+| 3
+| 2
+| style="background:#EEE8AA;"|'''1'''
+| style="background:#EEE8AA;"|'''1'''
+| style="background:#EEE8AA;"|'''1'''
+| style="background:#EEE8AA;"|'''1'''
+|-
+| style="text-align:left;"|[[Jong AZ]]<!-- LET OP, DIT IS EEN BELOFTE ELFTAL, KANS OP PROMOTIE VERVALT-->
+| 3
+| 3
+| 6
+| 5
+| 10
+| 13
+| 15
+| 12
+| 13
+| 10
+| 12
+| 13
+| 13
+| 15
+| 15
+| 17
+| 17
+| 18
+| 19
+| 19
+| 19
+| 19
+| 18
+| 17
+| 16
+| 16
+| 16
+| 15
+| 15
+| 15
+| 15
+| 15
+| 15
+| 15
+| 15
+| 13
+| 15
+| 16
+|-
+| style="text-align:left;"|[[Jong PSV]]<!-- LET OP, DIT IS EEN BELOFTE ELFTAL, KANS OP PROMOTIE VERVALT-->
+| 12
+| 7
+| 9
+| 7
+| 7
+| 7
+| 11
+| 15
+| 16
+| 14
+| 11
+| 12
+| 9
+| 7
+| 7
+| 8
+| 9
+| 7
+| 5
+| 5
+| 5
+| 5
+| 4
+| 6
+| 5
+| 6
+| 7
+| 7
+| 7
+| 6
+| 6
+| 4
+| 4
+| 4
+| 4
+| 5
+| 5
+| 5
+|-
+| style="text-align:left;"|[[Jong FC Utrecht]]<!-- LET OP, DIT IS EEN BELOFTE ELFTAL, KANS OP PROMOTIE VERVALT-->
+| 19
+| 20
+| 13
+| 14
+| 16
+| 16
+| 17
+| 17
+| 18
+| 17
+| 17
+| 19
+| 19
+| 19
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+|-
+| style="text-align:left;"|[[MVV Maastricht]]
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|8
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|5
+| style="background:#79BDFF;"|7
+| style="background:#79BDFF;"|9
+| 12
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|10
+| 12
+| style="background:#79BDFF;"|10
+| 12
+| 12
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|11
+| 12
+| 12
+| 14
+| 15
+| 14
+| 13
+| 12
+| 12
+| 12
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|10
+|-
+| style="text-align:left;"|[[N.E.C.]]
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#32CD32;"|2
+| style="background:#32CD32;"|2
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|'''1'''
+| style="background:#CCFFCC;"|2
+| style="background:#CCFFCC;"|2
+| style="background:#CCFFCC;"|2
+| style="background:#CCFFCC;"|2
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|2
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|2
+| style="background:#32CD32;"|2
+| style="background:#32CD32;"|2
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|2
+| style="background:#32CD32;"|'''1'''
+| style="background:#CCFFCC;"|2
+| style="background:#CCFFCC;"|2
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|3
+|-
+| style="text-align:left;"|[[FC Oss]]
+| style="background:#CCFFCC;"|2
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|2
+| style="background:#32CD32;"|'''1'''
+| style="background:#32CD32;"|2
+| style="background:#32CD32;"|2
+| style="background:#CCFFCC;"|3
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|5
+| style="background:#79BDFF;"|7
+| style="background:#79BDFF;"|7
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|9
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|7
+| style="background:#CCFFCC;"|7
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|8
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|11
+| 14
+| 14
+| 14
+| 15
+| 14
+| 15
+|-
+| style="text-align:left;"|[[RKC Waalwijk]]
+| 18
+| 18
+| 19
+| 20
+| 19
+| 19
+| 19
+| 18
+| 19
+| 19
+| 18
+| 18
+| 17
+| 16
+| 16
+| 15
+| 16
+| 16
+| 15
+| 14
+| 17
+| 17
+| 17
+| 18
+| 18
+| 18
+| 19
+| 19
+| 19
+| 19
+| 19
+| 19
+| 19
+| 19
+| 19
+| 19
+| 18
+| 18
+|-
+| style="text-align:left;"|[[Telstar (voetbalclub)|Telstar]]
+| 13
+| style="background:#79BDFF;"|12
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|9
+| 13
+| style="background:#79BDFF;"|10
+| style="background:#79BDFF;"|8
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|4
+| style="background:#79BDFF;"|7
+| style="background:#79BDFF;"|7
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|4
+| style="background:#CCFFCC;"|5
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+| style="background:#CCFFCC;"|6
+|-
+| style="text-align:left;"|[[FC Volendam]]
+| style="background:#79BDFF;"|10
+| 15
+| 17
+| 18
+| 18
+| 18
+| 18
+| 19
+| 20
+| 20
+| 20
+| 20
+| 20
+| 20
+| 19
+| 18
+| 18
+| 17
+| 17
+| 17
+| 16
+| 15
+| 14
+| 15
+| 14
+| 14
+| 13
+| 14
+| 14
+| 14
+| 14
+| 13
+| style="background:#79BDFF;"|11
+| style="background:#79BDFF;"|9
+| style="background:#79BDFF;"|10
+| 11
+| 11
+| 14
+|}</div>
+
+=== Topscorers ===
+{| cellspacing="0" cellpadding="3" style="background-color: #F9F9F9; font-size: 90%; text-align: right; border:1px solid #AAA;"
+! style="width:20px;"|{{afkorting|Pos.|Positie}}
+! style="width:170px; text-align:left;"|Speler
+! style="width:120px; text-align:left;"|Club
+! style="width:20px;"|{{Goal}}
+|-
+| 1.
+| style="text-align:left;"|{{NL-VLAG}} [[Mart Lieder]]
+| style="text-align:left;"|[[FC Eindhoven]]
+| 30
+|-
+| 2.
+| style="text-align:left;"|{{US-VLAG}} [[Andrija Novakovich]]
+| style="text-align:left;"|[[Telstar (voetbalclub)|Telstar]]
+| 19
+|-
+| 3.
+| style="text-align:left;"|{{CO-VLAG}} [[Mateo Cassierra]]
+| style="text-align:left;"|[[Jong Ajax]]
+| 18
+|-
+|
+| style="text-align:left;"|{{BE-VLAG}} [[Jonathan Okita]]
+| style="text-align:left;"|[[MVV Maastricht]]
+| 18
+|-
+| 5.
+| style="text-align:left;"|{{NL-VLAG}} [[Cas Peters]]
+| style="text-align:left;"|[[FC Emmen]]
+| 17
+|-
+| 6.
+| style="text-align:left;"|{{NL-VLAG}} [[Sam Hendriks]]
+| style="text-align:left;"|[[Go Ahead Eagles]]
+| 16
+|-
+|
+| style="text-align:left;"|{{NL-VLAG}} [[Daryl van Mieghem]]
+| style="text-align:left;"|[[BV De Graafschap|De Graafschap]]
+| 16
+|-
+|
+| style="text-align:left;"|{{NL-VLAG}} [[Arsenio Valpoort]]
+| style="text-align:left;"|[[Almere City FC]]
+| 16
+|-
+| 9.
+| style="text-align:left;"|{{NL-VLAG}} [[Anass Achahbar]]
+| style="text-align:left;"|[[N.E.C.]]
+| 15
+|-
+|
+| style="text-align:left;"|{{NL-VLAG}} [[Fatih Kamaçi]]
+| style="text-align:left;"|[[FC Oss]]
+| 15
+|-
+|
+| style="text-align:left;"|{{MK-VLAG}} [[Denis Mahmudov]]
+| style="text-align:left;"|[[FC Dordrecht]]
+| 15
+|-
+|
+| style="text-align:left;"|{{PT-VLAG}} [[Lisandro Semedo]]
+| style="text-align:left;"|[[Fortuna Sittard]]
+| 15
+|-
+|
+| style="text-align:left;"|{{NL-VLAG}} [[Enzo Stroo]]
+| style="text-align:left;"|[[FC Volendam]]
+| 15
+|-
+|
+| style="text-align:left;"|{{NL-VLAG}} [[Niek Vossebelt]]
+| style="text-align:left;"|[[FC Den Bosch]]
+| 15
+|}
+
+=== Assists ===
+{| cellspacing="0" cellpadding="3" style="background-color: #F9F9F9; font-size: 90%; text-align: right; border:1px solid #AAA;"
+! style="width:20px;"|{{afkorting|Pos.|Positie}}
+! style="width:170px; text-align:left;"|Speler
+! style="width:120px; text-align:left;"|Club
+! style="width:20px;"|{{Assist}}
+|-
+| 1.
+| style="text-align:left;"|{{NL-VLAG}} [[Arnaut Groeneveld]]
+| style="text-align:left;"|[[N.E.C.]]
+| 16
+|-
+| 2.
+| style="text-align:left;"|{{NL-VLAG}} [[Nick Doodeman]]
+| style="text-align:left;"|[[FC Volendam]]
+| 15
+|-
+|
+| style="text-align:left;"|{{PT-VLAG}} [[Lisandro Semedo]]
+| style="text-align:left;"|[[Fortuna Sittard]]
+| 15
+|-
+| 4.
+| style="text-align:left;"|{{NL-VLAG}} [[Daryl van Mieghem]]
+| style="text-align:left;"|[[BV De Graafschap|De Graafschap]]
+| 14
+|-
+| 5.
+| style="text-align:left;"|{{NL-VLAG}} [[Carel Eiting]]
+| style="text-align:left;"|[[Jong Ajax]]
+| 11
+|-
+|
+| style="text-align:left;"|{{BE-VLAG}} [[Elton Kabangu]]
+| style="text-align:left;"|[[FC Eindhoven]]
+| 11
+|-
+|
+| style="text-align:left;"|{{NL-VLAG}} [[Ferdi Kadıoğlu]]
+| style="text-align:left;"|[[N.E.C.]]
+| 11
+|-
+| 8.
+| style="text-align:left;"|{{NL-VLAG}} [[Mark Diemers]]
+| style="text-align:left;"|[[BV De Graafschap|De Graafschap]]
+| 10
+|-
+|
+| style="text-align:left;"|{{NL-VLAG}} [[Joey Suk]]
+| style="text-align:left;"|[[Go Ahead Eagles]]
+| 10
+|-
+| 10.
+| style="text-align:left;"|{{NL-VLAG}} [[Teun Bijleveld]]
+| style="text-align:left;"|[[Jong Ajax]]
+| 8
+|-
+|
+| style="text-align:left;"|{{CO-VLAG}} [[Mateo Cassierra]]
+| style="text-align:left;"|[[Jong Ajax]]
+| 8
+|-
+|
+| style="text-align:left;"|{{BE-VLAG}} [[Alessandro Ciranni]]
+| style="text-align:left;"|[[MVV Maastricht]]
+| 8
+|-
+|
+| style="text-align:left;"|{{FR-VLAG}} [[Djibril Dianessy]]
+| style="text-align:left;"|[[Fortuna Sittard]]
+| 8
+|-
+|
+| style="text-align:left;"|{{NL-VLAG}} [[Mohamed Hamdaoui]]
+| style="text-align:left;"|[[Telstar (voetbalclub)|Telstar]]
+| 8
+|-
+|
+| style="text-align:left;"|{{BE-VLAG}} [[Jonathan Okita]]
+| style="text-align:left;"|[[MVV Maastricht]]
+| 8
+|-
+|
+| style="text-align:left;"|{{NL-VLAG}} [[Mohammed Osman]]
+| style="text-align:left;"|[[Telstar (voetbalclub)|Telstar]]
+| 8
+|}
+
+=== Aantal goals per speelronde ===
+{| Cellpadding="0" CellSpacing="1" style="font-size:100%; border:1px solid #A0A0A0; padding:1px; text-align:center;"
+|- style="vertical-align:bottom;"
+| {{BalkVerticaal2|20.5|41|#C0FFC0}}
+| {{BalkVerticaal2|12|24|#C0FFC0}}
+| {{BalkVerticaal2|13|26|#C0FFC0}}
+| {{BalkVerticaal2|14.5|29|#C0FFC0}}
+| {{BalkVerticaal2|14|28|#C0FFC0}}
+| {{BalkVerticaal2|14|28|#C0FFC0}}
+| {{BalkVerticaal2|17.5|35|#C0FFC0}}
+| {{BalkVerticaal2|20.5|41|#C0FFC0}}
+| {{BalkVerticaal2|13.5|27|#C0FFC0}}
+| {{BalkVerticaal2|15.5|31|#C0FFC0}}
+| {{BalkVerticaal2|14.5|29|#C0FFC0}}
+| {{BalkVerticaal2|16.5|33|#C0FFC0}}
+| {{BalkVerticaal2|17|34|#C0FFC0}}
+| {{BalkVerticaal2|21.5|43|#C0FFC0}}
+| {{BalkVerticaal2|15|30|#C0FFC0}}
+| {{BalkVerticaal2|16|32|#C0FFC0}}
+| {{BalkVerticaal2|12.5|25|#C0FFC0}}
+| {{BalkVerticaal2|17.5|35|#C0FFC0}}
+| {{BalkVerticaal2|22|44|#C0FFC0}}
+| {{BalkVerticaal2|15.5|31|#C0FFC0}}
+| {{BalkVerticaal2|19.5|39|#C0FFC0}}
+| {{BalkVerticaal2|19|38|#C0FFC0}}
+| {{BalkVerticaal2|16|32|#C0FFC0}}
+| {{BalkVerticaal2|19|38|#C0FFC0}}
+| {{BalkVerticaal2|16|32|#C0FFC0}}
+| {{BalkVerticaal2|12.5|25|#C0FFC0}}
+| {{BalkVerticaal2|16|32|#C0FFC0}}
+| {{BalkVerticaal2|14.5|29|#C0FFC0}}
+| {{BalkVerticaal2|14.5|29|#C0FFC0}}
+| {{BalkVerticaal2|17.5|35|#C0FFC0}}
+| {{BalkVerticaal2|13|26|#C0FFC0}}
+| {{BalkVerticaal2|16.5|33|#C0FFC0}}
+| {{BalkVerticaal2|18|36|#C0FFC0}}
+| {{BalkVerticaal2|16|32|#C0FFC0}}
+| {{BalkVerticaal2|21.5|43|#C0FFC0}}
+| {{BalkVerticaal2|15.5|31|#C0FFC0}}
+| {{BalkVerticaal2|15.5|31|#C0FFC0}}
+| {{BalkVerticaal2|13|26|#C0FFC0}}
+|- style="font-size:80%; text-align:center"
+|1||2||3||4||5||6||7||8||9||10||11||12||13||14||15||16||17||18||19||20||21||22||23||24||25||26||27||28||29||30||31||32||33||34||35||36||37||38||
+|-
+| colspan="38" |
+{| style="margin:0 auto; text-align:left;"
+| style="vertical-align:top;" |
+{| Cellpadding="0" CellSpacing="0" style="font-size:80%; border:1px solid #AAAAAA; text-align:center; width:250px"
+|- style="background:#C0FFC0;"
+| [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
+| Totaal: 1233 doelpunten
+|}
+|}
+|}
+
+=== Gele kaarten ===
+[[Bestand:Yellow card.svg|10px|Gele kaart]]
+{| Cellpadding="0" CellSpacing="1" style="font-size:100%; border:1px solid #A0A0A0; padding:1px; text-align:center;"
+|- style="vertical-align:bottom;"
+| {{BalkVerticaal2|16.5|33|#FFFF00}}
+| {{BalkVerticaal2|17.5|35|#FFFF00}}
+| {{BalkVerticaal2|18.5|37|#FFFF00}}
+| {{BalkVerticaal2|19|38|#FFFF00}}
+| {{BalkVerticaal2|17|34|#FFFF00}}
+| {{BalkVerticaal2|17|34|#FFFF00}}
+| {{BalkVerticaal2|23|46|#FFFF00}}
+| {{BalkVerticaal2|14.5|29|#FFFF00}}
+| {{BalkVerticaal2|13|26|#FFFF00}}
+| {{BalkVerticaal2|11.5|23|#FFFF00}}
+| {{BalkVerticaal2|22|44|#FFFF00}}
+| {{BalkVerticaal2|15|30|#FFFF00}}
+| {{BalkVerticaal2|13|26|#FFFF00}}
+| {{BalkVerticaal2|13|26|#FFFF00}}
+| {{BalkVerticaal2|19.5|39|#FFFF00}}
+| {{BalkVerticaal2|13.5|27|#FFFF00}}
+| {{BalkVerticaal2|11|22|#FFFF00}}
+| {{BalkVerticaal2|17.5|35|#FFFF00}}
+| {{BalkVerticaal2|15|30|#FFFF00}}
+| {{BalkVerticaal2|13|26|#FFFF00}}
+| {{BalkVerticaal2|11|22|#FFFF00}}
+| {{BalkVerticaal2|19|38|#FFFF00}}
+| {{BalkVerticaal2|16|32|#FFFF00}}
+| {{BalkVerticaal2|13.5|27|#FFFF00}}
+| {{BalkVerticaal2|11|22|#FFFF00}}
+| {{BalkVerticaal2|11.5|23|#FFFF00}}
+| {{BalkVerticaal2|15|30|#FFFF00}}
+| {{BalkVerticaal2|12|24|#FFFF00}}
+| {{BalkVerticaal2|13.5|27|#FFFF00}}
+| {{BalkVerticaal2|14.5|29|#FFFF00}}
+| {{BalkVerticaal2|14.5|29|#FFFF00}}
+| {{BalkVerticaal2|13|26|#FFFF00}}
+| {{BalkVerticaal2|18.5|37|#FFFF00}}
+| {{BalkVerticaal2|16|32|#FFFF00}}
+| {{BalkVerticaal2|12|24|#FFFF00}}
+| {{BalkVerticaal2|12.5|25|#FFFF00}}
+| {{BalkVerticaal2|14.5|29|#FFFF00}}
+| {{BalkVerticaal2|12.5|25|#FFFF00}}
+|- style="font-size:80%; text-align:center"
+|1||2||3||4||5||6||7||8||9||10||11||12||13||14||15||16||17||18||19||20||21||22||23||24||25||26||27||28||29||30||31||32||33||34||35||36||37||38||
+|-
+| colspan="38" |
+{| style="margin:0 auto; text-align:left;"
+| style="vertical-align:top;" |
+{| Cellpadding="0" CellSpacing="0" style="font-size:80%; border:1px solid #AAAAAA; text-align:center; width:250px"
+|- style="background:#FFFF00;"
+| [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
+| Totaal: 1141 gele kaarten
+|}
+|}
+|}
+
+=== Rode kaarten ===
+<!--Bij 0 rode kaarten in een speelronde, geen 0 invullen in de 2e kolom. Hierdoor valt in de grafiek de 0 en 1 beter op-->
+[[Bestand:Yellow-red card.svg|15px|Twee gele kaarten in 1 wedstrijd aan dezelfde speler]] / [[Bestand:Red card.svg|10px|Rode kaart]]
+{| Cellpadding="0" CellSpacing="1" style="font-size:100%; border:1px solid #A0A0A0; padding:1px; text-align:center;"
+|- style="vertical-align:bottom;"
+| {{BalkVerticaal2|6|3|#FF0000}}
+| {{BalkVerticaal2|0| |#FF0000}}
+| {{BalkVerticaal2|2|1|#FF0000}}
+| {{BalkVerticaal2|8|4|#FF0000}}
+| {{BalkVerticaal2|0| |#FF0000}}
+| {{BalkVerticaal2|6|3|#FF0000}}
+| {{BalkVerticaal2|2|1|#FF0000}}
+| {{BalkVerticaal2|2|1|#FF0000}}
+| {{BalkVerticaal2|4|2|#FF0000}}
+| {{BalkVerticaal2|2|1|#FF0000}}
+| {{BalkVerticaal2|0| |#FF0000}}
+| {{BalkVerticaal2|2|1|#FF0000}}
+| {{BalkVerticaal2|4|2|#FF0000}}
+| {{BalkVerticaal2|4|2|#FF0000}}
+| {{BalkVerticaal2|0| |#FF0000}}
+| {{BalkVerticaal2|6|3|#FF0000}}
+| {{BalkVerticaal2|8|4|#FF0000}}
+| {{BalkVerticaal2|0| |#FF0000}}
+| {{BalkVerticaal2|2|1|#FF0000}}
+| {{BalkVerticaal2|4|2|#FF0000}}
+| {{BalkVerticaal2|4|2|#FF0000}}
+| {{BalkVerticaal2|6|3|#FF0000}}
+| {{BalkVerticaal2|2|1|#FF0000}}
+| {{BalkVerticaal2|6|3|#FF0000}}
+| {{BalkVerticaal2|6|3|#FF0000}}
+| {{BalkVerticaal2|8|4|#FF0000}}
+| {{BalkVerticaal2|4|2|#FF0000}}
+| {{BalkVerticaal2|4|2|#FF0000}}
+| {{BalkVerticaal2|2|1|#FF0000}}
+| {{BalkVerticaal2|6|3|#FF0000}}
+| {{BalkVerticaal2|0| |#FF0000}}
+| {{BalkVerticaal2|4|2|#FF0000}}
+| {{BalkVerticaal2|2|1|#FF0000}}
+| {{BalkVerticaal2|2|1|#FF0000}}
+| {{BalkVerticaal2|4|2|#FF0000}}
+| {{BalkVerticaal2|4|2|#FF0000}}
+| {{BalkVerticaal2|2|1|#FF0000}}
+| {{BalkVerticaal2|4|2|#FF0000}}
+|- style="font-size:80%; text-align:center"
+|1||2||3||4||5||6||7||8||9||10||11||12||13||14||15||16||17||18||19||20||21||22||23||24||25||26||27||28||29||30||31||32||33||34||35||36||37||38||
+|-
+| colspan="38" |
+{| style="margin:0 auto; text-align:left;"
+| style="vertical-align:top;" |
+{| Cellpadding="0" CellSpacing="0" style="font-size:80%; border:1px solid #AAAAAA; text-align:center; width:250px"
+|- style="background:#FF0000;"
+| [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
+| Totaal: 66 rode kaarten
+|-
+| colspan=2 | Waarvan 28× [[Bestand:Yellow-red card.svg|15px|Twee gele kaarten in 1 wedstrijd aan dezelfde speler]]
+|}
+|}
+|}
+
+=== Uitslagen ===
+<div style="overflow-x:auto; white-space:nowrap;">
+{| cellspacing="0" cellpadding="3" style="background-color: #F9F9F9; font-size: 90%; text-align: center" class="wikitable"
+! style="width:120px;"|Thuis ╲ Uit
+! style="width:30px;"|[[Almere City FC|ALM]]
+! style="width:30px;"|[[SC Cambuur|CAM]]
+! style="width:30px;"|[[FC Den Bosch|BOS]]
+! style="width:30px;"|[[FC Dordrecht|DOR]]
+! style="width:30px;"|[[FC Eindhoven|EIN]]
+! style="width:30px;"|[[FC Emmen|EMM]]
+! style="width:30px;"|[[Fortuna Sittard|FOR]]
+! style="width:30px;"|[[Go Ahead Eagles|GAE]]
+! style="width:30px;"|[[BV De Graafschap|GRA]]
+! style="width:30px;"|[[Helmond Sport|HEL]]
+! style="width:30px;"|[[Jong Ajax|JAJ]]
+! style="width:30px;"|[[Jong AZ|JAZ]]
+! style="width:30px;"|[[Jong PSV|JPS]]
+! style="width:30px;"|[[Jong FC Utrecht|JUT]]
+! style="width:30px;"|[[MVV Maastricht|MVV]]
+! style="width:30px;"|[[N.E.C.|NEC]]
+! style="width:30px;"|[[FC Oss|OSS]]
+! style="width:30px;"|[[RKC Waalwijk|RKC]]
+! style="width:30px;"|[[Telstar (voetbalclub)|TEL]]
+! style="width:30px;"|[[FC Volendam|VOL]]
+|-
+|style="text-align:right;"|'''[[Almere City FC]]'''||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 2 – 0
+|-
+|style="text-align:right;"|'''[[SC Cambuur]]'''||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 2 – 2
+|-
+|style="text-align:right;"|'''[[FC Den Bosch]]'''||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 2 – 5 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 1
+|-
+|style="text-align:right;"|'''[[FC Dordrecht]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 3 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#BBEBFF"| 2 – 2
+|-
+|style="text-align:right;"|'''[[FC Eindhoven]]'''||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 1 – 0
+|-
+|style="text-align:right;"|'''[[FC Emmen]]'''||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#FFCCCC"| 2 – 3
+|-
+|style="text-align:right;"|'''[[Fortuna Sittard]]'''||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 6 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0
+|-
+|style="text-align:right;"|'''[[Go Ahead Eagles]]'''||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1
+|-
+|style="text-align:right;"|'''[[BV De Graafschap|De Graafschap]]'''||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 7 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1
+|-
+|style="text-align:right;"|'''[[Helmond Sport]]'''||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 1 – 4
+|-
+|style="text-align:right;"|'''[[Jong Ajax]]'''||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 0 – 5 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0<ref name="Jong Ajax - N.E.C.">Competitiewedstrijd Jong Ajax – N.E.C. (uitslag: 2 – 0, toeschouwers: 1.749) van 6 april 2018 werd op 8 april 2018 door het bestuur betaald voetbal van de KNVB bekendgemaakt dat deze wedstrijd moest worden overgespeeld. Het overspelen was een gevolg van een administratieve fout van de KNVB betreffende de speelgerechtigdheid van de Jong Ajax-speler Teun Bijleveld. De wedstrijd werd overgespeeld op 16 april 2018. Bron: [https://www.knvb.nl/nieuws/betaald-voetbal/jupiler-league/47614/knvb-onderzoekt-speelgerechtigdheid-speler-jong-ajax-nec Wedstrijd Jong Ajax – N.E.C. naar maandag 16 april], KNVB.nl, 10 april 2018. [https://web.archive.org/web/20210925092203/https://www.knvb.nl/nieuws/betaald-voetbal/jupiler-league/47614/knvb-onderzoekt-speelgerechtigdheid-speler-jong-ajax-nec Gearchiveerd] op 25 september 2021.</ref> ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 7 – 0
+|-
+|style="text-align:right;"|'''[[Jong AZ]]'''||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 2 – 7 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 2
+|-
+|style="text-align:right;"|'''[[Jong PSV]]'''||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 6 – 0<ref name="Jong PSV - Go Ahead Eagles">De wedstrijd werd na 84 minuten gestaakt vanwege aanhoudend onweer. De KNVB heeft besloten om het restant niet meer uit te spelen en heeft ervoor gekozen om de tussenstand als einduitslag aan te merken.</ref> ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 6 – 0 ||bgcolor="#C0F0D0"| 2 – 1
+|-
+|style="text-align:right;"|'''[[Jong FC Utrecht]]'''||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 2 – 1
+|-
+|style="text-align:right;"|'''[[MVV Maastricht]]'''||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 4 – 3 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 1
+|-
+|style="text-align:right;"|'''[[N.E.C.]]'''||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 6 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 3 – 0
+|-
+|style="text-align:right;"|'''[[FC Oss]]'''||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 1 – 6 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 2 – 1<ref name="FC Oss - Jong AZ">Competitiewedstrijd FC Oss – Jong AZ (uitslag: 0 – 2, toeschouwers: 1.250) van 15 september 2017 werd op 9 oktober 2017 door het bestuur betaald voetbal van de KNVB ongeldig verklaard, doordat Jong AZ met drie dispensatiespelers speelden in plaats van de toegestane twee spelers. De wedstrijd werd overgespeeld op 23 oktober 2017. Bron: [https://www.knvb.nl/nieuws/betaald-voetbal/jupiler-league/39427/wedstrijd-fc-oss-jong-az-wordt-overgespeeld FC Oss – Jong AZ wordt overgespeeld], KNVB.nl, 9 oktober 2017. [https://web.archive.org/web/20221213133609/https://www.knvb.nl/nieuws/betaald-voetbal/jupiler-league/39427/wedstrijd-fc-oss-jong-az-wordt-overgespeeld Gearchiveerd] op 13 december 2022.</ref> ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 1 – 0
+|-
+|style="text-align:right;"|'''[[RKC Waalwijk]]'''||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 1 – 3
+|-
+|style="text-align:right;"|'''[[Telstar (voetbalclub)|Telstar]]'''||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 6 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 5 – 2
+|-
+|style="text-align:right;"|'''[[FC Volendam]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 4 – 3 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 3 – 4 ||bgcolor="#808080"|
+|}</div>
+
+=== Toeschouwersaantallen ===
+<div style="overflow-x:auto; white-space:nowrap;">
+{| cellspacing="0" cellpadding="3" style="background-color: #F9F9F9; font-size: 90%; text-align: center" class="wikitable sortable"
+! style="width:200px;"|Thuis ╲ Uit
+! style="width:30px;"|[[Almere City FC|ALM]]
+! style="width:30px;"|[[SC Cambuur|CAM]]
+! style="width:30px;"|[[FC Den Bosch|BOS]]
+! style="width:30px;"|[[FC Dordrecht|DOR]]
+! style="width:30px;"|[[FC Eindhoven|EIN]]
+! style="width:30px;"|[[FC Emmen|EMM]]
+! style="width:30px;"|[[Fortuna Sittard|FOR]]
+! style="width:30px;"|[[Go Ahead Eagles|GAE]]
+! style="width:30px;"|[[BV De Graafschap|GRA]]
+! style="width:30px;"|[[Helmond Sport|HEL]]
+! style="width:30px;"|[[Jong Ajax|JAJ]]
+! style="width:30px;"|[[Jong AZ|JAZ]]
+! style="width:30px;"|[[Jong PSV|JPS]]
+! style="width:30px;"|[[Jong FC Utrecht|JUT]]
+! style="width:30px;"|[[MVV Maastricht|MVV]]
+! style="width:30px;"|[[N.E.C.|NEC]]
+! style="width:30px;"|[[FC Oss|OSS]]
+! style="width:30px;"|[[RKC Waalwijk|RKC]]
+! style="width:30px;"|[[Telstar (voetbalclub)|TEL]]
+! style="width:30px;"|[[FC Volendam|VOL]]
+! style="width:30px;"|Totaal
+! style="width:30px;"|{{afkorting|Gem.|Gemiddelde}}
+|-
+|style="text-align:right;"|'''[[Almere City FC]]'''||style="background:#808080;"| || 1.400 || 1.500 || 1.497 || 1.364 || 2.500 || 2.332 || 1.588 || 1.845 || 1.189 || 2.323 || 1.301 || 2.185 || 1.592 || 1.537 || 1.750 || 1.346 || 1.503 || 1.250 || 2.629 ||style="background:#CCCCCC;"| '''32.631''' ||style="background:#CCCCCC;"| '''1.717'''
+|-
+|style="text-align:right;"|'''[[SC Cambuur]]'''|| 7.036 ||style="background:#808080;"| || 7.044 || 6.912 || 7.796 || 7.476 || 7.094 || 7.954 || 7.277 || 8.233 || 7.334 || 7.083 || 7.245 || 6.732 || 7.476 || 7.262 || 7.072 || 7.355 || 6.769 || 7.283 ||style="background:#CCCCCC;"| '''138.433''' ||style="background:#CCCCCC;"| '''7.286'''
+|-
+|style="text-align:right;"|'''[[FC Den Bosch]]'''|| 2.525 || 2.657 ||style="background:#808080;"| || 2.186 || 2.211 || 2.213 || 3.586 || 3.173 || 2.653 || 2.659 || 3.217 || 2.882 || 2.875 || 2.688 || 2.889 || 3.188 || 3.214 || 2.788 || 2.565 || 2.836 ||style="background:#CCCCCC;"| '''53.005''' ||style="background:#CCCCCC;"| '''2.790'''
+|-
+|style="text-align:right;"|'''[[FC Dordrecht]]'''|| 1.403 || 2.135 || 1.352 ||style="background:#808080;"| || 1.159 || 1.375 || 1.505 || 1.721 || 1.824 || 1.143 || 1.642 || 1.234 || 1.333 || 1.203 || 1.245 || 2.134 || 1.272 || 3.148 || 1.048 || 1.434 ||style="background:#CCCCCC;"| '''29.310''' ||style="background:#CCCCCC;"| '''1.543'''
+|-
+|style="text-align:right;"|'''[[FC Eindhoven]]'''|| 2.509 || 1.335 || 2.263 || 1.936 ||style="background:#808080;"| || 2.216 || 2.230 || 1.843 || 2.480 || 2.419 || 2.913 || 1.986 || 3.356 || 2.346 || 2.265 || 2.487 || 1.962 || 2.036 || 2.408 || 1.987 ||style="background:#CCCCCC;"| '''42.977''' ||style="background:#CCCCCC;"| '''2.262'''
+|-
+|style="text-align:right;"|'''[[FC Emmen]]'''|| 2.517 || 4.018 || 2.408 || 2.661 || 3.540 ||style="background:#808080;"| || 2.267 || 3.045 || 3.889 || 2.850 || 4.766 || 4.213 || 3.043 || 3.329 || 2.163 || 3.788 || 3.369 || 3.019 || 2.359 || 2.875 ||style="background:#CCCCCC;"| '''60.119''' ||style="background:#CCCCCC;"| '''3.164'''
+|-
+|style="text-align:right;"|'''[[Fortuna Sittard]]'''|| 3.162 || 3.520 || 8.214 || 3.165 || 5.266 || 3.604 ||style="background:#808080;"| || 3.186 || 3.642 || 6.012 || 7.143 || 2.822 ||style="background:#98FB98;"| 11.787 || 7.032 || 7.283 || 4.567 || 3.103 || 2.887 || 3.019 || 2.750 ||style="background:#CCCCCC;"| '''92.164''' ||style="background:#CCCCCC;"| '''4.851'''
+|-
+|style="text-align:right;"|'''[[Go Ahead Eagles]]'''|| 7.673 || 7.859 || 6.869 || 7.762 || 5.312 || 4.177 || 7.563 ||style="background:#808080;"| || 9.180 || 7.173 || 8.452 || 7.398 || 4.318 || 6.118 || 7.684 || 8.324 || 4.868 || 6.278 || 6.788 || 7.331 ||style="background:#CCCCCC;"| '''131.127''' ||style="background:#CCCCCC;"| '''6.901'''
+|-
+|style="text-align:right;"|'''[[BV De Graafschap|De Graafschap]]'''|| 7.712 || 8.014 || 8.911 || 8.311 || 8.245 || 7.671 || 9.201 || 9.311 ||style="background:#808080;"| || 7.411 || 9.114 || 7.508 || 8.072 || 7.711 || 8.023 || 11.228 || 8.102 || 8.233 || 8.822 || 7.746 ||style="background:#CCCCCC;"| '''159.346''' ||style="background:#CCCCCC;"| '''8.387'''
+|-
+|style="text-align:right;"|'''[[Helmond Sport]]'''|| 1.176 || 1.163 || 1.476 || 1.731 || 2.891 || 1.331 || 1.031 || 1.993 || 2.047 ||style="background:#808080;"| || 1.911 || 833 || 2.211 || 1.131 || 1.981 || 1.936 || 1.791 || 1.741 || 1.579 || 1.367 ||style="background:#CCCCCC;"| '''31.320''' ||style="background:#CCCCCC;"| '''1.648'''
+|-
+|style="text-align:right;"|'''[[Jong Ajax]]'''|| 1.396 || 485 || 400 || 580 || 408 || 714 || 799 || 700 || 1.103 || 398 ||style="background:#808080;"| || 1.353 || 1.351 || 776 || 1.800 || 1.829<ref name="Jong Ajax - N.E.C." /> || 601 || 703 || 1.750 || 931 ||style="background:#CCCCCC;"| '''18.077''' ||style="background:#CCCCCC;"| '''951'''
+|-
+|style="text-align:right;"|'''[[Jong AZ]]'''|| 300 || 290 || 400 || 400 || 573 || 587 || 445 || 480 || 600 || 713 || 2.471 ||style="background:#808080;"| || 400 || 390 || 270 || 475 || 315 || 500 || 1.647 || 1.366 ||style="background:#CCCCCC;"| '''12.622''' ||style="background:#CCCCCC;"| '''664'''
+|-
+|style="text-align:right;"|'''[[Jong PSV]]'''|| 305 || 321 || 264 || 458 || 803 || 313 || 603 || 544 || 700 || 528 || 2.278 || 468 ||style="background:#808080;"| || 344 || 501 || 1.463 || 700 || 428 || 506 || 298 ||style="background:#CCCCCC;"| '''11.825''' ||style="background:#CCCCCC;"| '''622'''
+|-
+|style="text-align:right;"|'''[[Jong FC Utrecht]]'''|| 511 || 500 || 633 || 406 || 685 || 698 || 2.547 || 566 || 660 || 565 || 404 || 533 ||style="background:#F08080;"| 250 ||style="background:#808080;"| || 692 || 890 || 892 || 378 || 431 || 667 ||style="background:#CCCCCC;"| '''12.908''' ||style="background:#CCCCCC;"| '''679'''
+|-
+|style="text-align:right;"|'''[[MVV Maastricht]]'''|| 4.364 || 4.903 || 4.987 || 4.419 || 5.011 || 4.426 || 8.152 || 4.915 || 4.658 || 4.429 || 4.861 || 4.278 || 5.083 || 4.266 ||style="background:#808080;"| || 4.844 || 5.073 || 4.637 || 4.419 || 4.563 ||style="background:#CCCCCC;"| '''92.288''' ||style="background:#CCCCCC;"| '''4.857'''
+|-
+|style="text-align:right;"|'''[[N.E.C.]]'''|| 9.502 || 9.163 || 9.539 || 9.038 || 8.489 || 9.550 || 10.920 || 10.097 || 11.402 || 9.251 || 11.037 || 10.496 || 8.815 || 8.768 || 9.106 ||style="background:#808080;"| || 8.667 || 9.016 || 10.538 || 9.695 ||style="background:#CCCCCC;"| '''183.089''' ||style="background:#CCCCCC;"| '''9.636'''
+|-
+|style="text-align:right;"|'''[[FC Oss]]'''|| 1.376 || 1.432 || 3.341 || 1.881 || 2.560 || 1.432 || 1.472 || 2.001 || 2.891 || 1.923 || 3.321 || 1.232<ref name="FC Oss - Jong AZ" /> || 1.106 || 1.451 || 1.521 || 2.234 ||style="background:#808080;"| || 2.287 || 2.921 || 1.455 ||style="background:#CCCCCC;"| '''37.837''' ||style="background:#CCCCCC;"| '''1.991'''
+|-
+|style="text-align:right;"|'''[[RKC Waalwijk]]'''|| 2.039 || 1.701 || 2.705 || 2.301 || 1.987 || 1.931 || 2.618 || 2.623 || 1.948 || 2.411 || 3.246 || 2.018 || 2.223 || 1.339 || 1.938 || 1.813 || 2.378 ||style="background:#808080;"| || 1.576 || 1.918 ||style="background:#CCCCCC;"| '''40.713''' ||style="background:#CCCCCC;"| '''2.143'''
+|-
+|style="text-align:right;"|'''[[Telstar (voetbalclub)|Telstar]]'''|| 2.549 || 2.663 || 1.815 || 2.249 || 2.489 || 2.142 || 1.982 || 2.756 || 2.736 || 2.874 || 3.223 || 2.838 || 2.863 || 2.514 || 1.400 || 2.563 || 1.963 || 2.663 ||style="background:#808080;"| || 2.850 ||style="background:#CCCCCC;"| '''47.132''' ||style="background:#CCCCCC;"| '''2.481'''
+|-
+|style="text-align:right;"|'''[[FC Volendam]]'''|| 2.897 || 3.259 || 3.423 || 2.876 || 2.910 || 2.906 || 2.939 || 3.301 || 3.202 || 2.581 || 4.396 || 3.530 || 2.886 || 2.847 || 2.760 || 3.480 || 2.874 || 3.654 || 3.189 ||style="background:#808080;"| ||style="background:#CCCCCC;"| '''59.910''' ||style="background:#CCCCCC;"| '''3.153'''
+|- style="background:#CCCCCC;" class="sortbottom"
+|'''Totaal'''|| '''60.952''' || '''56.818''' || '''67.544''' || '''60.769''' || '''63.699''' || '''57.262''' || '''69.286''' || '''61.797''' || '''64.737''' || '''64.762''' || '''84.052''' || '''64.006''' || '''71.402''' || '''62.577''' || '''62.534''' || '''66.255''' || '''59.562''' || '''63.254''' || '''63.584''' || '''61.981''' || '''1.286.833''' || '''3.386'''
+|}</div>
+
+{{Appendix}}
+{{Navigatie Eerste divisie 2017/18}}
+{{Navigatie voetbalseizoenen Nederland Eerste divisie}}
+
+[[Categorie:Eerste divisie voetbal|2017/18]]
+[[Categorie:Nederlands competitievoetbal 2017/18]]

@@ -1,0 +1,3207 @@
+# bron: https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2018/19
+{{Infobox voetbalclub
+| clubnaam            = VVV-Venlo – seizoen 2018/2019
+| volledigenaam       = {{nowrap|'''V'''enlose '''V'''oetbal '''V'''ereniging '''Venlo'''}}
+| afbeelding          = Flickr - tpower1978 - Training session (2).jpg
+| bijnaam             = ''The Good Old''
+| opgericht           = 7 februari 1903
+| stadion             = Seacon Stadion - De Koel -, vanaf 14 januari 2019: [[Covebo Stadion - De Koel -]]
+| plaatsnaam          = {{NL-vlag|Venlo}}
+| capaciteit          = 8.000
+| begroting           = € 7 miljoen<ref>[https://www.vi.nl/pro/overig/het-geldklassement-van-de-eredivisie-alle-begrotingen-op-een-rij Vi.nl, Het geldklassement van de eredivisie: alle begrotingen op een rij]</ref>
+| voorzitter          = {{NL-VLAG}} [[Ineke Gutterswijk-Luiten]]
+| algemeen directeur  = {{NL-VLAG}} [[Marco Bogers]]
+| technisch directeur = {{NL-VLAG}} [[Stan Valckx]]<br />{{NL-VLAG}} [[Albert van der Weide (voetballer)|Albert van der Weide]]
+| trainer             = {{NL-VLAG}} [[Maurice Steijn]]
+| assistent-trainer   = {{NL-VLAG}} [[Jay Driessen]]<br />{{NL-VLAG}} [[Mark Luijpers]]<br />{{BE-VLAG}} [[Luc Nilis]]
+| topscorer           = {{TG-VLAG}} [[Peniel Mlapa]], 15 goals
+| sponsor             = {{NL-VLAG}} [[Seacon Logistics]]
+| kledingmerk         = {{NL-VLAG}} [[Masita]]
+| competitie          = [[Eredivisie (mannenvoetbal)|Eredivisie]]
+| pattern_la1         = _thinblackborder
+| pattern_b1          = _blackcollar
+| pattern_ra1         = _thinblackborder
+| pattern_so1         = _blackhorizontal
+| leftarm1            = FFFF00
+| body1               = FFFF00
+| rightarm1           = FFFF00
+| shorts1             = 000000
+| socks1              = FFFF00
+| pattern_la2         = _whiteborder
+| pattern_b2          = _whitecollar
+| pattern_ra2         = _whiteborder
+| pattern_so2         = 
+| leftarm2            = FF2020
+| body2               = FF2020
+| rightarm2           = FF2020
+| shorts2             = FF2020
+| socks2              = FF2020
+| geldig              =
+| eindklassering      = 12e
+| vorig_seizoen       = [[VVV-Venlo in het seizoen 2017/18|2017/18]]
+| volg_seizoen        = [[VVV-Venlo in het seizoen 2019/20|2019/20]]
+}}
+Dit artikel geeft een overzicht van '''[[VVV-Venlo]] in het seizoen 2018/2019'''.
+
+==Selectie 2018 - 2019==
+{{Sticky header}}
+{| class="wikitable sticky-header"
+! Nr.
+! Naam
+! Nat.
+! Geb. dat.
+! Contract
+|-
+! style="background:transparent; color:inherit" colspan="5" | Keepers
+|-
+| '''1''' || style="text-align: left;" | [[Lars Unnerstall]] || {{DE}} || 20-07-1990 || gehuurd
+|-
+| '''16''' || style="text-align: left;" | [[Delano van Crooij]] || {{NL}} || 05-06-1991 || 2019
+|-
+| '''22''' || style="text-align: left;" | [[Bram Verbong]] || {{NL}} || 23-12-1999 || amateur
+|-
+| '''42''' || style="text-align: left;" | [[Jens Craenmehr]] || {{NL}} || 30-04-2002 || amateur
+|-
+! style="background:transparent; color:inherit" colspan="5" | Verdedigers
+|-
+| '''2''' || style="text-align: left;" | [[Moreno Rutten]] || {{NL}} || 28-04-1993 || 2019
+|-
+| '''3''' || style="text-align: left;" | [[Jerold Promes]] || {{NL}} || 09-03-1984 || 2019
+|-
+| '''4''' || style="text-align: left;" | [[Roel Janssen (voetballer, 1990)|Roel Janssen]] || {{NL}} || 16-06-1990 || 2020
+|-
+| <s>'''5'''</s> || style="text-align: left;" | <s>[[Leroy Labylle]]</s> || {{BE}} || 11-03-1991 || <s>2019</s>
+|-
+| '''5''' || style="text-align: left;" | [[Joël Roeffen]] || {{NL}} || 04-08-2001 || amateur
+|-
+| '''5''' || style="text-align: left;" | [[Martijn Samson]] || {{NL}} || 29-01-2000 || amateur
+|-
+| '''13''' || style="text-align: left;" | [[Nils Röseler]] || {{DE}} || 10-02-1992 || 2019
+|-
+| '''14''' || style="text-align: left;" | [[Christian Kum]] || {{NL}} || 13-09-1985 || 2019
+|-
+| '''15''' || style="text-align: left;" | [[Josimar Lima]] || {{CV}} || 02-08-1989 || 2019
+|-
+| '''17''' || style="text-align: left;" | [[Tristan Dekker]] || {{NL}} || 27-03-1998 || 2019
+|-
+| '''20''' || style="text-align: left;" | [[Damian van Bruggen]] || {{NL}} || 18-03-1996 || 2020
+|-
+| '''21''' || style="text-align: left;" | [[Axel Borgmann]] || {{DE}} || 08-07-1994 || 2019
+|-
+| '''23''' || style="text-align: left;" | [[Joost Peeters]] || {{NL}} || 12-04-2001 || amateur
+|-
+| '''25''' || style="text-align: left;" | [[Evren Korkmaz]] || {{TR}} || 27-04-1997 || 2019
+|-
+| '''30''' || style="text-align: left;" | [[Stan van Dijck]] || {{NL}} || 07-10-2000 || amateur
+|-
+| '''37''' || style="text-align: left;" | [[Justin Coenen]] || {{DE}} || 26-07-2001 || amateur
+|-
+| '''39''' || style="text-align: left;" | [[Kay van de Vorst]] || {{NL}} || 17-11-2000 || amateur
+|-
+! style="background:transparent; color:inherit" colspan="5" | Middenvelders
+|-
+| '''6''' || style="text-align: left;" | [[Danny Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] || {{NL}} || 07-04-1989 || 2019
+|-
+| <s>'''8'''</s> || style="text-align: left;" | <s>[[Clint Leemans]]</s> || {{NL}} || 15-09-1995 || <s>2019</s>
+|-
+| '''8''' || style="text-align: left;" | [[Peter van Ooijen]] || {{NL}} || 16-02-1992 || 2020
+|-
+| '''10''' || style="text-align: left;" | [[Johnatan Opoku]] || {{NL}} || 18-04-1990 || 2019
+|-
+| '''29''' || style="text-align: left;" | [[Evert Linthorst]] || {{NL}} || 03-03-2000 || amateur
+|-
+| '''31''' || style="text-align: left;" | [[Tino-Sven Sušić]] || {{BA}} || 13-02-1992 || 2019
+|-
+| '''32''' || style="text-align: left;" | [[Paul Wienhoven]] || {{NL}} || 18-02-2000 || amateur
+|-
+| '''33''' || style="text-align: left;" | [[Ramon de Wilde]] || {{NL}} || 12-10-2001 || amateur
+|-
+| '''34''' || style="text-align: left;" | [[Simon Janssen]] || {{NL}} || 25-09-2000 || amateur
+|-
+| '''35''' || style="text-align: left;" | [[Sem Steijn]] || {{NL}} || 12-11-2001 || gehuurd
+|-
+| '''41''' || style="text-align: left;" | [[Joep Munsters]] || {{NL}} || 29-03-2002 || amateur
+|-
+! style="background:transparent; color:inherit" colspan="5" | Aanvallers
+|-
+| <s>'''7'''</s> || style="text-align: left;" | <s>[[Vito van Crooij]]</s> || {{NL}} || 29-01-1996 || <s>2019</s>
+|-
+| '''7''' || style="text-align: left;" | [[Martin Samuelsen]] || {{NO}} || 17-04-1997 || gehuurd
+|-
+| '''9''' || style="text-align: left;" | [[Ralf Seuntjens]] || {{NL}} || 17-04-1989 || 2019
+|-
+| '''11''' || style="text-align: left;" | [[Jay-Roy Grot]] || {{NL}} || 13-03-1998 || gehuurd
+|-
+| '''19''' || style="text-align: left;" | [[Patrick Joosten]] || {{NL}} || 14-04-1996 || gehuurd
+|-
+| '''26''' || style="text-align: left;" | [[Peniel Mlapa]] || {{TG}} || 20-02-1991 || gehuurd
+|-
+| '''33''' || style="text-align: left;" | [[Joop Daniëls (voetballer, 2000)|Joop Daniëls]] || {{NL}} || 14-05-2000 || amateur
+|-
+| '''36''' || style="text-align: left;" | [[Aaron Bastiaans]] || {{NL}} || 04-04-2002 || amateur
+|-
+| '''38''' || style="text-align: left;" | [[Yahcuroo Roemer]] || {{NL}} || 22-07-2001 || amateur
+|-
+| <s>'''40'''</s> || style="text-align: left;" | <s>[[Joshua Geurts]]</s> || {{NL}} || 19-01-2000 || <s>amateur</s>
+|-
+| '''40''' || style="text-align: left;" | [[Sotirios Kokkinis]] || {{GR}} || 11-07-2000 || amateur
+|-
+| '''41''' || style="text-align: left;" | [[Kimbyze-Kimby Januário]] || {{DE}} || 01-01-2000 || amateur
+|}
+
+=== Aangetrokken spelers ===
+{{Sticky header}}
+{| class="wikitable sticky-header sortable" style="font-size: 85%;"
+! Nat.
+! style="width: 140" | Naam
+! style="width: 150" | Van
+! Bijzonderheden
+|-
+! style="background:transparent; color:inherit" colspan="4" | Zomer
+|-
+| {{NL}}
+| [[Aaron Bastiaans]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{DE}}
+| [[Axel Borgmann]]
+| {{LI-VLAG}} [[FC Vaduz]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Damian van Bruggen]]
+| {{NL-VLAG}} [[PSV (voetbalclub)|PSV]]
+| Transfervrij (was al gehuurd)
+|-
+| {{DE}}
+| [[Justin Coenen]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{NL}}
+| [[Joop Daniëls (voetballer, 2000)|Joop Daniëls]]
+| {{NL-VLAG}} [[PSV (voetbalclub)|PSV]]
+| Amateur
+|-
+| {{NL}}
+| [[Joshua Geurts]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{NL}}
+| [[Jay-Roy Grot]]
+| {{EN-VLAG}} [[Leeds United FC|Leeds United]]
+| Gehuurd
+|-
+| {{DE}}
+| [[Kimbyze-Kimby Januário]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{NL}}
+| [[Patrick Joosten]]
+| {{NL-VLAG}} [[FC Utrecht]]
+| Gehuurd
+|-
+| {{GR}}
+| [[Sotirios Kokkinis]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{NL}}
+| [[Christian Kum]]
+| {{NL-VLAG}} [[Roda JC Kerkrade]]
+| Transfervrij
+|-
+| {{TG}}
+| [[Peniel Mlapa]]
+| {{DE-VLAG}} [[Dynamo Dresden]]
+| Gehuurd
+|-
+| {{NL}}
+| [[Peter van Ooijen]]
+| {{NL-VLAG}} [[Heracles Almelo]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Joost Peeters]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{NL}}
+| [[Yahcuroo Roemer]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{NO}}
+| [[Martin Samuelsen]]
+| {{EN-VLAG}} [[West Ham United FC|West Ham United]] (was verhuurd aan {{EN-VLAG}} [[Burton Albion FC|Burton Albion]])
+| Gehuurd
+|-
+| {{NL}}
+| [[Sem Steijn]]
+| {{NL-VLAG}} [[ADO Den Haag]]
+| Gehuurd
+|-
+| {{BA}}
+| [[Tino-Sven Sušić]]
+| {{BE-VLAG}} [[Royal Antwerp FC]]
+| Transfervrij
+|-
+| {{DE}}
+| [[Lars Unnerstall]]
+| {{NL-VLAG}} [[PSV (voetbalclub)|PSV]]
+| Gehuurd
+|-
+| {{NL}}
+| [[Ramon de Wilde]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+! style="background:transparent; color:inherit" colspan="4" | Winter
+|-
+| {{NL}}
+| [[Jens Craenmehr]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{CV}}
+| [[Josimar Lima]]
+| {{FI-VLAG}} [[FC Lahti]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Joep Munsters]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{NL}}
+| [[Joël Roeffen]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|}
+
+=== Vertrokken spelers ===
+{{Sticky header}}
+{| class="wikitable sticky-header sortable" style="font-size: 85%;"
+! Nat.
+! style="width: 140" | Naam
+! style="width: 150" | Naar
+! Bijzonderheden
+|-
+! style="background:transparent; color:inherit" colspan="4" | Zomer
+|-
+| {{NL}}
+| [[Lugman Bezzat]]
+| {{BE-VLAG}} [[Koninklijke Sporting Hasselt|Sporting Hasselt]]
+| Amateur
+|-
+| {{NL}}
+| [[Romeo Castelen]]
+| Gestopt
+| Transfervrij
+|-
+| {{NL}}
+| [[Vito van Crooij]]
+| {{NL-VLAG}} [[PEC Zwolle]]
+| € 650.000,-
+|-
+| {{NL}}
+| [[Sem Custers]]
+| {{NL-VLAG}} [[NAC Breda]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Roy Gielen]]
+| {{NL-VLAG}} [[EVV (Echt)|EVV]]
+| Amateur
+|-
+| {{NL}}
+| [[Moos Hendrix]]
+| {{NL-VLAG}} [[JVC Cuijk]]
+| Amateur
+|-
+| {{NL}}
+| [[Dion van Horne]]
+| {{NL-VLAG}} [[Helmond Sport]]
+| Amateur
+|-
+| {{NL}}
+| [[Torino Hunte]]
+| {{NL-VLAG}} [[Almere City FC|Almere City]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Jens Janse]]
+| {{IT-VLAG}} [[Ellera Calcio|Ellera]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Lars Joosten]]
+| {{NL-VLAG}} [[Wilhelmina '08]]
+| Amateur
+|-
+| {{BE}}
+| [[Leroy Labylle]]
+| {{NL-VLAG}} [[N.E.C.]]
+| Onbekend
+|-
+| {{NL}}
+| [[Clint Leemans]]
+| {{NL-VLAG}} [[PEC Zwolle]]
+| € 350.000,-
+|-
+| {{DK}}
+| [[Emil Riis Jakobsen]]
+| {{DK-VLAG}} [[Randers FC]]
+| Was gehuurd van {{EN-VLAG}} [[Derby County FC|Derby County]]
+|-
+| {{NL}}
+| [[Jeffrey Rijkers]]
+| {{NL-VLAG}} [[EVV (Echt)|EVV]]
+| Amateur
+|-
+| {{DE}}
+| [[Lennart Thy]]
+| {{TR-VLAG}} [[Erzurumspor FK|BB Erzurumspor]]
+| Was gehuurd van {{DE-VLAG}} [[Werder Bremen]]
+|-
+| {{DE}}
+| [[Lars Unnerstall]]
+| {{NL-VLAG}} [[PSV (voetbalclub)|PSV]]
+| Transfervrij
+|-
+! style="background:transparent; color:inherit" colspan="4" | Winter
+|-
+| {{NL}}
+| [[Joshua Geurts]]
+| {{NL-VLAG}} [[SHH]]
+| Amateur
+|-
+| {{NO}}
+| [[Martin Samuelsen]]
+| {{NO-VLAG}} [[FK Haugesund]]
+| Was gehuurd van {{EN-VLAG}} [[West Ham United FC|West Ham United]]
+|}
+
+== Wedstrijden ==
+=== [[Eredivisie (mannenvoetbal)|Eredivisie]] ===
+{{Zie hoofdartikel|Eredivisie 2018/19 (mannenvoetbal)}}
+
+Speelronde 1:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />11 augustus 2018, 18:30
+| thuisploeg           =[[Willem II (voetbalclub)|Willem II]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =0-1
+| stadion              =[[Koning Willem II Stadion]], [[Tilburg]]
+| toeschouwers         =11.800
+| scheidsrechter       =Arbiter: [[Rob Dieperink|Dieperink]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|21}} [[Danny Post|Post]]
+| bijzonderheden       =Primeur: in de 70e minuut wordt voor het eerst in de Eredivisie een doelpunt afgekeurd na het raadplegen van de [[videoscheidsrechter]] (VAR). Volgens videoscheidsrechter [[Kevin Blom]] had doelpuntenmaker [[Fran Sol]] de bal à la [[Diego Maradona|Maradona]] met zijn arm binnen gewerkt. Voor het eerst in de eredivisiehistorie wint VVV een openingsduel buiten Venlo. Competitiedebuut [[Christian Kum]], [[Tino-Sven Sušić]], [[Peter van Ooijen]], [[Martin Samuelsen]] en [[Jay-Roy Grot]] namens VVV.
+| thuisspeler1         =[[Timon Wellenreuther|Wellenreuther]]
+| thuisspeler2         =[[Damil Dankerlui|Dankerlui]]
+| thuisspeler3         =[[Fernando Lewis|Lewis]]
+| thuisspeler4         =[[Freek Heerkens|Heerkens]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Diego Palacios|Palacios]]
+| thuisspeler6         =[[Elmo Lieftink|Lieftink]]
+| thuisspeler7         =[[Daniel Crowley|Crowley]]
+| thuisspeler8         =[[Pol Llonch|Llonch]] {{Wissel uit-in|76}} [[Dries Saddiki|Saddiki]] {{Gele kaart|90|90}})
+| thuisspeler9         =[[Jordy Croux|Croux]]
+| thuisspeler10        =[[Fran Sol|Sol]] {{Gele kaart|73|73}}
+| thuisspeler11        =[[James McGarry|McGarry]] {{Wissel uit-in|63}} [[Dimitris Kolovos|Kolovos]])
+| reservebankthuisploeg=[[Mattijs Branderhorst|Branderhorst]], [[Michael Woud|Woud]], [[Victor van den Bogert|Van den Bogert]], [[Thomas Meißner|Meißner]], [[Atakan Akkaynak|Akkaynak]], [[Robin Lauwers|Lauwers]], [[Kristófer Kristinsson|Kristinsson]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Christian Kum|Kum]] {{Gele kaart|43|43}}
+| uitspeler3         =[[Jerold Promes|Promes]]
+| uitspeler4         =[[Nils Röseler|Röseler]]
+| uitspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]]
+| uitspeler6         =[[Moreno Rutten|Rutten]]
+| uitspeler7         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|45|45}}
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]]
+| uitspeler9         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|74}} [[Jay-Roy Grot|Grot]])
+| uitspeler10        =[[Ralf Seuntjens|Seuntjens]] {{Wissel uit-in|65}} [[Johnatan Opoku|Opoku]])
+| uitspeler11        =[[Martin Samuelsen|Samuelsen]] {{Wissel uit-in|81}} [[Damian van Bruggen|Van Bruggen]])
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Tristan Dekker|Dekker]], [[Evren Korkmaz|Korkmaz]], [[Axel Borgmann|Borgmann]], [[Evert Linthorst|Linthorst]], [[Sem Steijn|S. Steijn]], [[Aaron Bastiaans|Bastiaans]], [[Yahcuroo Roemer|Roemer]]
+}}
+
+Speelronde 2:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />18 augustus 2018, 18:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[AFC Ajax]]
+| ruststand            =0-0
+| eindstand            =0-1
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =8.000
+| scheidsrechter       =Arbiter: [[Kevin Blom|Blom]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|88|pen.}} [[Dušan Tadić|Tadić]]
+| bijzonderheden       =Doelpunt VVV in de 39e minuut afgekeurd na het raadplegen van de [[videoscheidsrechter]] (VAR). Volgens videoscheidsrechter [[Jochem Kamphuis]] had doelpuntenmaker [[Martin Samuelsen]] voorafgaand het shirt van [[Nicolás Tagliafico]] vastgehouden. Ook de winnende strafschop van Ajax werd pas gegeven op advies van de VAR. Competitiedebuut [[Axel Borgmann]] namens VVV.
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Christian Kum|Kum]] {{Wissel uit-in|89}} [[Tristan Dekker|Dekker]])
+| thuisspeler3         =[[Jerold Promes|Promes]]
+| thuisspeler4         =[[Nils Röseler|Röseler]]
+| thuisspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]]
+| thuisspeler6         =[[Moreno Rutten|Rutten]]
+| thuisspeler7         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Peter van Ooijen|Van Ooijen]]
+| thuisspeler9         =[[Martin Samuelsen|Samuelsen]]
+| thuisspeler10        =[[Ralf Seuntjens|Seuntjens]] {{Wissel uit-in|70}} [[Johnatan Opoku|Opoku]])
+| thuisspeler11        =[[Jay-Roy Grot|Grot]] {{Wissel uit-in|74}} [[Axel Borgmann|Borgmann]])
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Damian van Bruggen|Van Bruggen]], [[Evren Korkmaz|Korkmaz]], [[Evert Linthorst|Linthorst]], [[Tino-Sven Sušić|Sušić]], [[Sem Steijn|S. Steijn]], [[Simon Janssen|S. Janssen]], [[Yahcuroo Roemer|Roemer]]
+| uitspeler1         =[[André Onana|Onana]] {{Gele kaart|90|90}}
+| uitspeler2         =[[Noussair Mazraoui|Mazraoui]]
+| uitspeler3         =[[Matthijs de Ligt|De Ligt]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Daley Blind|Blind]] {{Wissel uit-in|82}} [[Donny van de Beek|Van de Beek]])
+| uitspeler5         =[[Nicolás Tagliafico|Tagliafico]]
+| uitspeler6         =[[Lasse Schöne|Schöne]] {{Wissel uit-in|72}} [[Carel Eiting|Eiting]])
+| uitspeler7         =[[Dušan Tadić|Tadić]]
+| uitspeler8         =[[Frenkie de Jong|F. de Jong]]
+| uitspeler9         =[[Hakim Ziyech|Ziyech]]
+| uitspeler10        =[[Klaas-Jan Huntelaar|Huntelaar]]
+| uitspeler11        =[[David Neres|Neres]] {{Wissel uit-in|26}} [[Zakaria Labyad|Labyad]])
+| reservebankuitploeg=[[Kostas Lamprou|Lamprou]], [[Rasmus Nissen Kristensen|Kristensen]], [[Maximilian Wöber|Wöber]], [[Dani de Wit|De Wit]], [[Kaj Sierhuis|Sierhuis]]
+}}
+
+Speelronde 3:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />26 augustus 2018, 14:30
+| thuisploeg           =[[FC Utrecht]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =1-1
+| stadion              =[[Stadion Galgenwaard|Galgenwaard]], [[Utrecht (stad)|Utrecht]]
+| toeschouwers         =15.226
+| scheidsrechter       =Arbiter: [[Danny Makkelie|Makkelie]]
+| doelpuntenthuis      =[[Nicolas Gavory|Gavory]] {{Goal|23}}
+| doelpuntenuit        ={{Goal|47|pen.}} [[Tino-Sven Sušić|Sušić]]
+| bijzonderheden       =
+| thuisspeler1         =[[David Jensen|Jensen]]
+| thuisspeler2         =[[Sean Klaiber|Klaiber]]
+| thuisspeler3         =[[Emil Bergström|Bergström]]
+| thuisspeler4         =[[Willem Janssen (voetballer)|Janssen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|53|53}}
+| thuisspeler5         =[[Leon Guwara|Guwara]]
+| thuisspeler6         =[[Urby Emanuelson|Emanuelson]] {{Wissel uit-in|61}} [[Timo Letschert|Letschert]])
+| thuisspeler7         =[[Simon Gustafson|Gustafson]] {{Wissel uit-in|61}} [[Simon Makienok|Makienok]])
+| thuisspeler8         =[[Nicolas Gavory|Gavory]]
+| thuisspeler9         =[[Othman Boussaid|Boussaid]]
+| thuisspeler10        =[[Sander van de Streek|Van de Streek]]
+| thuisspeler11        =[[Gyrano Kerk|Kerk]] {{Wissel uit-in|79}} [[Cyriel Dessers|Dessers]])
+| reservebankthuisploeg=[[Maarten Paes|Paes]], [[Mark van der Maarel|Van der Maarel]], [[Giovanni Troupée|Troupée]], [[Odysseus Velanas|Velanas]], [[Patrick Joosten|Joosten]], [[Lukas Görtler|Görtler]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Christian Kum|Kum]]
+| uitspeler3         =[[Nils Röseler|Röseler]]
+| uitspeler4         =[[Jerold Promes|Promes]]
+| uitspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]]
+| uitspeler6         =[[Moreno Rutten|Rutten]]
+| uitspeler7         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]] {{Gele kaart|78|78}}
+| uitspeler9         =[[Martin Samuelsen|Samuelsen]] {{Wissel uit-in|65}} [[Peter van Ooijen|Van Ooijen]])
+| uitspeler10        =[[Ralf Seuntjens|Seuntjens]]
+| uitspeler11        =[[Jay-Roy Grot|Grot]] {{Wissel uit-in|46}} [[Johnatan Opoku|Opoku]])
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Tristan Dekker|Dekker]], [[Damian van Bruggen|Van Bruggen]], [[Axel Borgmann|Borgmann]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]], [[Peniel Mlapa|Mlapa]], [[Yahcuroo Roemer|Roemer]]
+}}
+
+Speelronde 4:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />1 september 2018, 18:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[sc Heerenveen]]
+| ruststand            =0-1
+| eindstand            =1-1
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.235
+| scheidsrechter       =Arbiter: [[Allard Lindhout|Lindhout]]
+| doelpuntenthuis      =[[Patrick Joosten|Joosten]] {{Goal|69}}
+| doelpuntenuit        ={{Goal|32}} [[Sam Lammers|Lammers]]
+| bijzonderheden       =200e competitiewedstrijd [[Johnatan Opoku]] in het betaald voetbal. Competitiedebuut [[Patrick Joosten]] namens VVV.
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Moreno Rutten|Rutten]] {{Gele kaart|62|62}} {{Wissel uit-in|88}} [[Christian Kum|Kum]])
+| thuisspeler3         =[[Jerold Promes|Promes]]
+| thuisspeler4         =[[Nils Röseler|Röseler]]
+| thuisspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]]
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| thuisspeler8         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|71}} [[Tino-Sven Sušić|Sušić]])
+| thuisspeler9         =[[Martin Samuelsen|Samuelsen]] {{Wissel uit-in|46}} [[Patrick Joosten|Joosten]])
+| thuisspeler10        =[[Johnatan Opoku|Opoku]]
+| thuisspeler11        =[[Jay-Roy Grot|Grot]]
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Tristan Dekker|Dekker]], [[Damian van Bruggen|Van Bruggen]], [[Axel Borgmann|Borgmann]], [[Peniel Mlapa|Mlapa]]
+| uitspeler1         =[[Warner Hahn|Hahn]]
+| uitspeler2         =[[Sherel Floranus|Floranus]]
+| uitspeler3         =[[Daniel Høegh|Høegh]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Dave Bulthuis|Bulthuis]]
+| uitspeler5         =[[Kik Pierie|Pierie]]
+| uitspeler6         =[[Morten Thorsby|Thorsby]] {{Gele kaart|59|59}}
+| uitspeler7         =[[Yuki Kobayashi|Kobayashi]]
+| uitspeler8         =[[Ben Rienstra|Rienstra]]
+| uitspeler9         =[[Michel Vlap|Vlap]] {{Wissel uit-in|75}} [[Mitchell van Bergen|Van Bergen]])
+| uitspeler10        =[[Sam Lammers|Lammers]]
+| uitspeler11        =[[Arbër Zeneli|Zeneli]] {{Wissel uit-in|88}} [[Jordy Bruijn|Bruijn]])
+| reservebankuitploeg=[[Filip Bednarek|Bednarek]], [[Trevor Doornbusch|Doornbusch]], [[Lucas Woudenberg|Woudenberg]], [[Doke Schmidt|Schmidt]], [[Nicolai Næss|Næss]], [[Pelle van Amersfoort|Van Amersfoort]], [[Rodney Kongolo|Kongolo]], [[Nemanja Mihajlović|Mihajlović]], [[Marco Rojas|Rojas]]
+}}
+
+Speelronde 5:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />15 september 2018, 18:30
+| thuisploeg           =[[BV De Graafschap|De Graafschap]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-2
+| eindstand            =1-2
+| stadion              =[[Stadion De Vijverberg|De Vijverberg]], [[Doetinchem (stad)|Doetinchem]]
+| toeschouwers         =11.702
+| scheidsrechter       =Arbiter: [[Richard Martens|Martens]]
+| doelpuntenthuis      =[[Delano Burgzorg|Burgzorg]] {{Goal|89}}
+| doelpuntenuit        ={{Goal|6}} [[Tino-Sven Sušić|Sušić]]<br />{{Goal|30}} [[Danny Post|Post]]
+| bijzonderheden       =Competitiedebuut [[Peniel Mlapa]] namens VVV.
+| thuisspeler1         =[[Hidde Jurjus|Jurjus]]
+| thuisspeler2         =[[Myenty Abena|Abena]]
+| thuisspeler3         =[[Sven Nieuwpoort|S. Nieuwpoort]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|37|37}}
+| thuisspeler4         =[[Bart Straalman|Straalman]]
+| thuisspeler5         =[[Leeroy Owusu|Owusu]]
+| thuisspeler6         =[[Frank Olijve|Olijve]] {{Gele kaart|26|26}}
+| thuisspeler7         =[[Jordy Tutuarima|Tutuarima]] {{Wissel uit-in|46}} [[Robert Klaasen|Klaasen]])
+| thuisspeler8         =[[Stefan Nijland|Nijland]] {{Wissel uit-in|46}} [[Youssef El Jebli|El Jebli]])
+| thuisspeler9         =[[Daryl van Mieghem|Van Mieghem]]
+| thuisspeler10        =[[Jordy Thomassen|Thomassen]] {{Wissel uit-in|70}} [[Delano Burgzorg|Burgzorg]])
+| thuisspeler11        =[[Fabian Serrarens|Serrarens]]
+| reservebankthuisploeg=[[Agil Etemadi|Etemadi]], [[Jordy Rondeel|Rondeel]], [[Javier Vet|Vet]], [[Erik Bakker|Bakker]], [[Koen Huntelaar|Huntelaar]], [[Kyvon Leidsman|Leidsman]], [[Mohamed Hamdaoui|Hamdaoui]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Moreno Rutten|Rutten]]
+| uitspeler3         =[[Nils Röseler|Röseler]]
+| uitspeler4         =[[Jerold Promes|Promes]]
+| uitspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]]
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler7         =[[Ralf Seuntjens|Seuntjens]] {{Gele kaart|45|45}}
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]] {{Gele kaart|83|83}}
+| uitspeler9         =[[Johnatan Opoku|Opoku]] {{Wissel uit-in|90}} [[Christian Kum|Kum]])
+| uitspeler10        =[[Peniel Mlapa|Mlapa]] {{Wissel uit-in|76}} [[Patrick Joosten|Joosten]])
+| uitspeler11        =[[Jay-Roy Grot|Grot]] {{Wissel uit-in|64}} [[Peter van Ooijen|Van Ooijen]])
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Tristan Dekker|Dekker]], [[Damian van Bruggen|Van Bruggen]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Martin Samuelsen|Samuelsen]]
+}}
+
+Speelronde 6:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />22 september 2018, 19:45
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[NAC Breda]]
+| ruststand            =2-0
+| eindstand            =3-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.167
+| scheidsrechter       =Arbiter: [[Jochem Kamphuis|Kamphuis]]
+| doelpuntenthuis      =[[Johnatan Opoku|Opoku]] {{Goal|22}}<br />[[Tino-Sven Sušić|Sušić]] {{Goal|38|pen.}}<br />[[Jay-Roy Grot|Grot]] {{Goal|53}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Moreno Rutten|Rutten]]
+| thuisspeler3         =[[Jerold Promes|Promes]]
+| thuisspeler4         =[[Nils Röseler|Röseler]]
+| thuisspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]]
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|81}} [[Peter van Ooijen|Van Ooijen]])
+| thuisspeler9         =[[Johnatan Opoku|Opoku]] {{Wissel uit-in|88}} [[Martin Samuelsen|Samuelsen]])
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]]
+| thuisspeler11        =[[Jay-Roy Grot|Grot]] {{Wissel uit-in|76}} [[Patrick Joosten|Joosten]])
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Christian Kum|Kum]], [[Tristan Dekker|Dekker]], [[Damian van Bruggen|Van Bruggen]], [[Axel Borgmann|Borgmann]]
+| uitspeler1         =[[Benjamin van Leer|Van Leer]]
+| uitspeler2         =[[Arno Verschueren|Verschueren]] {{rode kaart|2|37|88}}
+| uitspeler3         =[[Menno Koch|Koch]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Erik Palmer-Brown|Palmer-Brown]]
+| uitspeler5         =[[Fabian Sporkslede|Sporkslede]] {{Gele kaart|34|34}}
+| uitspeler6         =[[Gianluca Nijholt|Nijholt]] {{Wissel uit-in|78}} [[Marwin Reuvers|Reuvers]])
+| uitspeler7         =[[Luka Ilić|Ilić]] {{Wissel uit-in|46}} [[Robert Mühren|Mühren]])
+| uitspeler8         =[[Anouar Kali|Kali]]
+| uitspeler9         =[[Mikhail Rosheuvel|Rosheuvel]]
+| uitspeler10        =[[Mitchell te Vrede|Te Vrede]]
+| uitspeler11        =[[Paolo Fernandes|Fernandes]] {{Wissel uit-in|66}} [[Gervane Kastaneer|Kastaneer]] {{Gele kaart|69|69}})
+| reservebankuitploeg=[[Theo Zwarthoed|Zwarthoed]], [[Karol Niemczycki|Niemczycki]], [[Karol Mets|Mets]], [[Jurich Carolina|Carolina]], [[Greg Leigh|Leigh]], [[Daan Klomp|Klomp]], [[Mounir El Allouchi|El Allouchi]], [[Giovanni Korte|Korte]]
+}}
+
+Speelronde 7:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />29 september 2018, 20:45
+| thuisploeg           =[[SBV Excelsior|Excelsior]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =1-0
+| stadion              =[[Van Donge & De Roo Stadion]], [[Rotterdam]]
+| toeschouwers         =4.106
+| scheidsrechter       =Arbiter: [[Martin Pérez|Pérez]]
+| doelpuntenthuis      =[[Elías Már Ómarsson|Ómarsson]] {{Goal|20}}
+| doelpuntenuit        =
+| bijzonderheden       =[[Ali Messaoud]] kreeg na ingrijpen van de [[videoscheidsrechter]] (VAR) de [[rode kaart]]. Diens charge op [[Axel Borgmann]] bleef aanvankelijk onbestraft. Scheidsrechter [[Martin Pérez]] werd echter gecorrigeerd door videoscheidsrechter [[Christian Mulder]].
+| thuisspeler1         =[[Sonny Stevens|Stevens]]
+| thuisspeler2         =[[Jeffry Fortes|Fortes]]
+| thuisspeler3         =[[Jurgen Mattheij|Mattheij]] {{Gele kaart|90|90}}
+| thuisspeler4         =[[Hervé Matthys|Matthys]]
+| thuisspeler5         =[[Lorenzo Burnet|Burnet]] {{Wissel uit-in|62}} [[Robin van der Meer|Van der Meer]])
+| thuisspeler6         =[[Jerdy Schouten|Schouten]]
+| thuisspeler7         =[[Ali Messaoud|Messaoud]] {{Rode kaart|0|85}})
+| thuisspeler8         =[[Ryan Koolwijk|Koolwijk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler9         =[[Marcus Edwards|Edwards]] {{Wissel uit-in|71}} [[Mounir El Hamdaoui|El Hamdaoui]])
+| thuisspeler10        =[[Elías Már Ómarsson|Ómarsson]]
+| thuisspeler11        =[[Luigi Bruins|Bruins]] {{Gele kaart|34|34}}
+| reservebankthuisploeg=[[Alessandro Damen|Damen]], [[Maarten de Fockert|De Fockert]], [[Thomas Oude Kotte|Oude Kotte]], [[Anouar Hadouir|Hadouir]], [[Doğucan Haspolat|Haspolat]], [[Jinty Caenepeel|Caenepeel]], [[Denis Mahmudov|Mahmudov]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Moreno Rutten|Rutten]]
+| uitspeler3         =[[Nils Röseler|Röseler]]
+| uitspeler4         =[[Jerold Promes|Promes]] {{Wissel uit-in|79}} [[Martin Samuelsen|Samuelsen]])
+| uitspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]] {{Gele kaart|59|59}} {{Wissel uit-in|66}} [[Axel Borgmann|Borgmann]])
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]] {{Gele kaart|33|33}}
+| uitspeler9         =[[Johnatan Opoku|Opoku]]
+| uitspeler10        =[[Peniel Mlapa|Mlapa]] {{Wissel uit-in|38}} [[Patrick Joosten|Joosten]])
+| uitspeler11        =[[Jay-Roy Grot|Grot]]
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Christian Kum|Kum]], [[Tristan Dekker|Dekker]], [[Damian van Bruggen|Van Bruggen]], [[Peter van Ooijen|Van Ooijen]]
+}}
+
+Speelronde 8:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />6 oktober 2018, 19:45
+| thuisploeg           =[[PSV (voetbalclub)|PSV]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =4-0
+| stadion              =[[Philips Stadion]], [[Eindhoven]]
+| toeschouwers         =33.800
+| scheidsrechter       =Arbiter: [[Siemen Mulder|S. Mulder]]
+| doelpuntenthuis      =[[Hirving Lozano|Lozano]] {{Goal|34}}<br />[[Luuk de Jong|De Jong]] {{Goal|64}}<br />[[Érick Gutiérrez|Gutiérrez]] {{Goal|87}}<br />[[Hirving Lozano|Lozano]] {{Goal|90|pen.}}
+| doelpuntenuit        =
+| bijzonderheden       =300e competitiewedstrijd [[Jerold Promes]] in het betaald voetbal. Pas na het bekijken van de VAR-beelden besluit scheidsrechter [[Siemen Mulder]] een vermeende overtreding van [[Christian Kum]] op [[Jorrit Hendrix]] te bestraffen met een penalty voor PSV.
+| thuisspeler1         =[[Jeroen Zoet|Zoet]]
+| thuisspeler2         =[[Denzel Dumfries|Dumfries]]
+| thuisspeler3         =[[Trent Sainsbury|Sainsbury]]
+| thuisspeler4         =[[Nick Viergever|Viergever]]
+| thuisspeler5         =[[José Ángel Tasende|Angeliño]] {{Wissel uit-in|80}} [[Aziz Behich|Behich]])
+| thuisspeler6         =[[Pablo Rosario|Rosario]]
+| thuisspeler7         =[[Gastón Pereiro|Pereiro]] {{Wissel uit-in|70}} [[Érick Gutiérrez|Gutiérrez]])
+| thuisspeler8         =[[Jorrit Hendrix|Hendrix]]
+| thuisspeler9         =[[Hirving Lozano|Lozano]]
+| thuisspeler10        =[[Luuk de Jong|De Jong]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler11        =[[Steven Bergwijn|Bergwijn]] {{Wissel uit-in|90}} [[Donyell Malen|Malen]])
+| reservebankthuisploeg=[[Eloy Room|Room]], [[Dante Rigo|Rigo]], [[Bart Ramselaar|Ramselaar]], [[Mauro Júnior]], [[Michal Sadílek|Sadílek]], [[Cody Gakpo|Gakpo]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Moreno Rutten|Rutten]]
+| uitspeler3         =[[Nils Röseler|Röseler]]
+| uitspeler4         =[[Jerold Promes|Promes]] {{Gele kaart|48|48}} {{Wissel uit-in|56}} [[Roel Janssen (voetballer, 1990)|R. Janssen]])
+| uitspeler5         =[[Christian Kum|Kum]] {{Gele kaart|12|12}} {{Wissel uit-in|90}} [[Damian van Bruggen|Van Bruggen]])
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]]
+| uitspeler9         =[[Johnatan Opoku|Opoku]]
+| uitspeler10        =[[Jay-Roy Grot|Grot]]
+| uitspeler11        =[[Patrick Joosten|Joosten]] {{Wissel uit-in|63}} [[Peniel Mlapa|Mlapa]])
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Tristan Dekker|Dekker]], [[Axel Borgmann|Borgmann]], [[Peter van Ooijen|Van Ooijen]], [[Martin Samuelsen|Samuelsen]]
+}}
+
+Speelronde 9:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />21 oktober 2018, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[ADO Den Haag]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =7.051
+| scheidsrechter       =Arbiter: [[Erwin Blank|Blank]]
+| doelpuntenthuis      =[[Peniel Mlapa|Mlapa]] {{Goal|2|pen.}}<br />[[Jay-Roy Grot|Grot]] {{Goal|85}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Moreno Rutten|Rutten]]
+| thuisspeler3         =[[Jerold Promes|Promes]]
+| thuisspeler4         =[[Nils Röseler|Röseler]]
+| thuisspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]] {{Gele kaart|79|79}}
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]]
+| thuisspeler9         =[[Johnatan Opoku|Opoku]] {{Wissel uit-in|90}} [[Martin Samuelsen|Samuelsen]])
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]] {{Wissel uit-in|68}} [[Jay-Roy Grot|Grot]])
+| thuisspeler11        =[[Patrick Joosten|Joosten]] {{Gele kaart|6|6}} {{Wissel uit-in|76}} [[Peter van Ooijen|Van Ooijen]])
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Christian Kum|Kum]], [[Damian van Bruggen|Van Bruggen]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Evert Linthorst|Linthorst]], [[Sem Steijn|S. Steijn]], [[Yahcuroo Roemer|Roemer]]
+| uitspeler1         =[[Indy Groothuizen|Groothuizen]] {{Gele kaart|1|1}}
+| uitspeler2         =[[Giovanni Troupée|Troupée]]
+| uitspeler3         =[[Tom Beugelsdijk|Beugelsdijk]] {{Gele kaart|45|45}} {{Wissel uit-in|81}} [[John Goossens (voetballer)|Goossens]])
+| uitspeler4         =[[Shaquille Pinas|Pinas]] {{Gele kaart|65|65}}
+| uitspeler5         =[[Aaron Meijers|Meijers]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|86|86}}
+| uitspeler6         =[[Lex Immers|Immers]]
+| uitspeler7         =[[Abdenasser El Khayati|El Khayati]]
+| uitspeler8         =[[Dion Malone|Malone]]
+| uitspeler9         =[[Sheraldo Becker|Becker]]
+| uitspeler10        =[[Tomáš Necid|Necid]] {{Wissel uit-in|68}} [[Erik Falkenburg|Falkenburg]])
+| uitspeler11        =[[Elson Hooi|Hooi]] {{Wissel uit-in|68}} [[Thijmen Goppel|Goppel]])
+| reservebankuitploeg=[[Robert Zwinkels|Zwinkels]], [[Mike Havekotte|Havekotte]], [[Wilfried Kanon|Kanon]], [[Bas Kuipers|B. Kuipers]], [[Nick Kuipers (1992)|N. Kuipers]], [[Robin Polley|Polley]], [[Donny Gorter|Gorter]], [[Melvyn Lorenzen|Lorenzen]]
+}}
+
+Speelronde 10:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />26 oktober 2018, 20:00
+| thuisploeg           =[[FC Emmen]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =1-1
+| stadion              =[[De Oude Meerdijk]], [[Emmen (Drenthe)|Emmen]]
+| toeschouwers         =8.300
+| scheidsrechter       =Arbiter: [[Rob Dieperink|Dieperink]]
+| doelpuntenthuis      =[[Stef Gronsveld|Gronsveld]] {{Goal|65}}
+| doelpuntenuit        ={{Goal|15}} [[Peniel Mlapa|Mlapa]]
+| bijzonderheden       =200e competitiewedstrijd [[Roel Janssen (voetballer, 1990)|Roel Janssen]] in het betaald voetbal. Roel Janssen kreeg na ingrijpen van de [[videoscheidsrechter]] (VAR) de [[rode kaart]]. Diens charge op [[Alexander Bannink]] bleef aanvankelijk onbestraft. Scheidsrechter [[Rob Dieperink]] werd echter gecorrigeerd door videoscheidsrechter [[Sander van der Eijk]].
+| thuisspeler1         =[[Kjell Scherpen|Scherpen]]
+| thuisspeler2         =[[Stef Gronsveld|Gronsveld]] {{Gele kaart|54|54}} {{Wissel uit-in|65}} [[Luciano Slagveer|Slagveer]])
+| thuisspeler3         =[[Keziah Veendorp|Veendorp]]
+| thuisspeler4         =[[Nick Bakker|Bakker]]
+| thuisspeler5         =[[Caner Cavlan|Cavlan]]
+| thuisspeler6         =[[Alexander Bannink|Bannink]] {{Wissel uit-in|23}} [[Reuven Niemeijer|Niemeijer]])
+| thuisspeler7         =[[Michael Chacón|Chacón]]
+| thuisspeler8         =[[Glenn Bijl|Bijl]]
+| thuisspeler9         =[[Anco Jansen|Jansen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|68|68}}
+| thuisspeler10        =[[Jafar Arias|Arias]]
+| thuisspeler11        =[[Hilal Ben Moussa|Ben Moussa]] {{Gele kaart|73|73}}
+| reservebankthuisploeg=[[Peter van der Vlag|Van der Vlag]], [[Dennis Telgenkamp|Telgenkamp]], [[Tim Siekman|Siekman]], [[Easah Suliman|Suliman]], [[Kjelt Engbers|Engbers]], [[Jason Bourdouxhe|Bourdouxhe]], [[Robbert de Vos|De Vos]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Moreno Rutten|Rutten]] {{Gele kaart|26|26}}
+| uitspeler3         =[[Nils Röseler|Röseler]]
+| uitspeler4         =[[Jerold Promes|Promes]]
+| uitspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]] {{Rode kaart|0|19}}
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|34|34}}
+| uitspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|90}} [[Jay-Roy Grot|Grot]])
+| uitspeler9         =[[Johnatan Opoku|Opoku]]
+| uitspeler10        =[[Peniel Mlapa|Mlapa]] {{Wissel uit-in|59}} [[Peter van Ooijen|Van Ooijen]])
+| uitspeler11        =[[Patrick Joosten|Joosten]] {{Wissel uit-in|21}} [[Christian Kum|Kum]])
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Damian van Bruggen|Van Bruggen]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Evert Linthorst|Linthorst]], [[Martin Samuelsen|Samuelsen]]
+}}
+
+Speelronde 11:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />4 november 2018, 16:45
+| thuisploeg           =[[Feyenoord]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =
+| eindstand            =
+| stadion              =[[Stadion Feijenoord|De Kuip]], [[Rotterdam]]
+| toeschouwers         =
+| scheidsrechter       =Arbiter: [[Bas Nijhuis|Nijhuis]]
+| doelpuntenthuis      =
+| doelpuntenuit        =
+| bijzonderheden       =[[Roel Janssen (voetballer, 1990)|R. Janssen]] geschorst (1e wedstrijd). Na 35 seconden spelen viel het stadionlicht uit. De wedstrijd werd een half uur later definitief gestaakt na vergeefse pogingen om dit te herstellen.
+| thuisspeler1         =[[Justin Bijlow|Bijlow]]
+| thuisspeler2         =[[Bart Nieuwkoop|Nieuwkoop]]
+| thuisspeler3         =[[Eric Botteghin|Botteghin]]
+| thuisspeler4         =[[Jan-Arie van der Heijden|Van der Heijden]]
+| thuisspeler5         =[[Tyrell Malacia|Malacia]]
+| thuisspeler6         =[[Jordy Clasie|Clasie]]
+| thuisspeler7         =[[Robin van Persie|Van Persie]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Tonny Vilhena|Vilhena]]
+| thuisspeler9         =[[Steven Berghuis|Berghuis]]
+| thuisspeler10        =[[Nicolai Jørgensen|Jørgensen]]
+| thuisspeler11        =[[Sam Larsson|Larsson]]
+| reservebankthuisploeg=[[Kenneth Vermeer|Vermeer]], [[Joris Delle|Delle]], [[Sven van Beek|Van Beek]], [[Calvin Verdonk|Verdonk]], [[Lutsharel Geertruida|Geertruida]], [[Yassin Ayoub|Ayoub]], [[Renato Tapia|Tapia]], [[Jens Toornstra|Toornstra]], [[Mohamed El Hankouri|El Hankouri]], [[Dylan Vente|Vente]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Moreno Rutten|Rutten]]
+| uitspeler3         =[[Nils Röseler|Röseler]]
+| uitspeler4         =[[Jerold Promes|Promes]]
+| uitspeler5         =[[Axel Borgmann|Borgmann]]
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]]
+| uitspeler9         =[[Johnatan Opoku|Opoku]]
+| uitspeler10        =[[Peniel Mlapa|Mlapa]]
+| uitspeler11        =[[Jay-Roy Grot|Grot]]
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Damian van Bruggen|Van Bruggen]], [[Evren Korkmaz|Korkmaz]], [[Peter van Ooijen|Van Ooijen]], [[Evert Linthorst|Linthorst]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]], [[Martin Samuelsen|Samuelsen]], [[Patrick Joosten|Joosten]]
+}}
+
+Speelronde 12:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />10 november 2018, 20:45
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Fortuna Sittard]]
+| ruststand            =2-1
+| eindstand            =3-2
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =7.534
+| scheidsrechter       =Arbiter: [[Siemen Mulder|S. Mulder]]
+| doelpuntenthuis      =[[Ralf Seuntjens|Seuntjens]] {{Goal|32}}<br />[[Peniel Mlapa|Mlapa]] {{Goal|41}}<br />[[Peniel Mlapa|Mlapa]] {{Goal|48}}
+| doelpuntenuit        ={{Goal|30}} [[Finn Stokkers|Stokkers]]<br />{{Goal|86}} [[André Vidigal|Vidigal]]
+| bijzonderheden       =300e competitiewedstrijd [[Ralf Seuntjens]] in het betaald voetbal. [[Roel Janssen (voetballer, 1990)|R. Janssen]] speelgerechtigd, omdat VVV beroep heeft aangetekend tegen de opgelegde schorsing van 4 wedstrijden waarvan 1 voorwaardelijk.
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Moreno Rutten|Rutten]]
+| thuisspeler3         =[[Jerold Promes|Promes]]
+| thuisspeler4         =[[Nils Röseler|Röseler]]
+| thuisspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]] {{Wissel uit-in|25}} [[Axel Borgmann|Borgmann]])
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|49|49}}
+| thuisspeler7         =[[Ralf Seuntjens|Seuntjens]] {{Gele kaart|39|39}}
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|84}} [[Damian van Bruggen|Van Bruggen]])
+| thuisspeler9         =[[Johnatan Opoku|Opoku]]
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]] {{Wissel uit-in|78}} [[Patrick Joosten|Joosten]])
+| thuisspeler11        =[[Jay-Roy Grot|Grot]]
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Christian Kum|Kum]], [[Evren Korkmaz|Korkmaz]], [[Peter van Ooijen|Van Ooijen]], [[Evert Linthorst|Linthorst]], [[Martin Samuelsen|Samuelsen]]
+| uitspeler1         =[[Alexei Koșelev|Koșelev]]
+| uitspeler2         =[[Alessandro Ciranni|Ciranni]]
+| uitspeler3         =[[Wessel Dammers|Dammers]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Kai Heerings|Heerings]] {{Wissel uit-in|78}} [[Amadou Ciss|Ciss]])
+| uitspeler5         =[[Michael Pinto|Pinto]]
+| uitspeler6         =[[Mark Diemers|Diemers]]
+| uitspeler7         =[[Lars Hutten|Hutten]] {{Wissel uit-in|28}} [[Jorrit Smeets|Smeets]] {{Gele kaart|61|61}})
+| uitspeler8         =[[José Rodríguez (Spaans voetballer)|Rodríguez]]
+| uitspeler9         =[[Lisandro Semedo|Semedo]] {{Wissel uit-in|67}} [[André Vidigal|Vidigal]])
+| uitspeler10        =[[Finn Stokkers|Stokkers]]
+| uitspeler11        =[[Lazaros Lamprou|Lamprou]]
+| reservebankuitploeg=[[Aykut Özer|Özer]], [[Rowen Koot|Koot]], [[Clint Essers|Essers]], [[Branislav Niňaj|Niňaj]], [[Ahmed El Messaoudi|El Messaoudi]], [[Marco Ospitalieri|Ospitalieri]]
+}}
+
+Speelronde 13:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />25 november 2018, 16:45
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[AZ (voetbalclub)|AZ]]
+| ruststand            =1-2
+| eindstand            =2-2
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.217
+| scheidsrechter       =Arbiter: [[Jeroen Manschot|Manschot]]
+| doelpuntenthuis      =[[Peniel Mlapa|Mlapa]] {{Goal|30}}<br />[[Patrick Joosten|Joosten]] {{Goal|90}}
+| doelpuntenuit        ={{Goal|7|pen.}} [[Teun Koopmeiners|Koopmeiners]]<br />{{Goal|15}} [[Oussama Idrissi|Idrissi]]
+| bijzonderheden       =[[Roel Janssen (voetballer, 1990)|R. Janssen]] geschorst (2e wedstrijd). Op advies van [[videoscheidsrechter]] [[Edwin van de Graaf]] besluit scheidsrechter [[Jeroen Manschot]] een vermeende overtreding van [[Jerold Promes]] op [[Albert Guðmundsson]] te bestraffen met een penalty voor AZ. Het doelpunt van [[Patrick Joosten]] wordt aanvankelijk afgekeurd vanwege vermeend [[Buitenspel (voetbal)|buitenspel]]. Pas na het bekijken van de VAR-beelden wordt het doelpunt alsnog goedgekeurd.
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]] {{Gele kaart|79|79}}
+| thuisspeler2         =[[Moreno Rutten|Rutten]]
+| thuisspeler3         =[[Nils Röseler|Röseler]] {{Gele kaart|30|30}}
+| thuisspeler4         =[[Jerold Promes|Promes]] {{Gele kaart|7|7}} {{Wissel uit-in|78}} [[Patrick Joosten|Joosten]])
+| thuisspeler5         =[[Axel Borgmann|Borgmann]] {{Wissel uit-in|86}} [[Christian Kum|Kum]])
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|14}} [[Peter van Ooijen|Van Ooijen]] {{Rode kaart|0|90}})
+| thuisspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]]
+| thuisspeler9         =[[Johnatan Opoku|Opoku]]
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]]
+| thuisspeler11        =[[Jay-Roy Grot|Grot]] {{Gele kaart|53|53}}
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Damian van Bruggen|Van Bruggen]], [[Evren Korkmaz|Korkmaz]], [[Evert Linthorst|Linthorst]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]], [[Martin Samuelsen|Samuelsen]]
+| uitspeler1         =[[Marco Bizot|Bizot]]
+| uitspeler2         =[[Jonas Svensson (voetballer)|Svensson]] {{Wissel uit-in|90}} [[Ricardo van Rhijn|Van Rhijn]])
+| uitspeler3         =[[Pantelis Hatzidiakos|Hatzidiakos]]
+| uitspeler4         =[[Teun Koopmeiners|Koopmeiners]]
+| uitspeler5         =[[Thomas Ouwejan|Ouwejan]]
+| uitspeler6         =[[Fredrik Midtsjø|Midtsjø]]
+| uitspeler7         =[[Guus Til|Til]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler8         =[[Adam Maher|Maher]]
+| uitspeler9         =[[Albert Guðmundsson|Guðmundsson]] {{Wissel uit-in|72}} [[Calvin Stengs|Stengs]])
+| uitspeler10        =[[Mats Seuntjens|Seuntjens]]
+| uitspeler11        =[[Oussama Idrissi|Idrissi]]
+| reservebankuitploeg=[[Jasper Schendelaar|Schendelaar]], [[Léon Bergsma|Bergsma]], [[Mauro Savastano|Savastano]], [[Dorin Rotariu|Rotariu]], [[Ondřej Mihálik|Mihálik]]
+}}
+
+Speelronde 14:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />2 december 2018, 14:30
+| thuisploeg           =[[Heracles Almelo]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =4-1
+| stadion              =[[Polman Stadion]], [[Almelo]]
+| toeschouwers         =10.223
+| scheidsrechter       =Arbiter: [[Jochem Kamphuis|Kamphuis]]
+| doelpuntenthuis      =[[Adrián Dalmau|Dalmau]] {{Goal|3}}<br />[[Lerin Duarte|Duarte]] {{Goal|49}}<br />[[Kristoffer Peterson|Peterson]] {{Goal|55|pen.}}<br />[[Lerin Duarte|Duarte]] {{Goal|69}}
+| doelpuntenuit        ={{Goal|65}} [[Nils Röseler|Röseler]]
+| bijzonderheden       =[[Roel Janssen (voetballer, 1990)|R. Janssen]] geschorst (3e wedstrijd) en [[Peter van Ooijen|Van Ooijen]] geschorst (1e wedstrijd).
+| thuisspeler1         =[[Janis Blaswich|Blaswich]]
+| thuisspeler2         =[[Tim Breukers (voetballer)|Breukers]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Maximilian Rossmann|Rossmann]]
+| thuisspeler4         =[[Dario Van den Buijs|Van den Buijs]]
+| thuisspeler5         =[[Bart van Hintum|Van Hintum]]
+| thuisspeler6         =[[Lerin Duarte|Duarte]]
+| thuisspeler7         =[[Mohammed Osman|Osman]] {{Wissel uit-in|73}} [[Yoëll van Nieff|Van Nieff]])
+| thuisspeler8         =[[Brandley Kuwas|Kuwas]]
+| thuisspeler9         =[[Alexander Merkel|Merkel]]
+| thuisspeler10        =[[Kristoffer Peterson|Peterson]] {{Wissel uit-in|86}} [[Dabney dos Santos Souza|Dos Santos]])
+| thuisspeler11        =[[Adrián Dalmau|Dalmau]] {{Wissel uit-in|83}} [[Joey Konings|Konings]])
+| reservebankthuisploeg=[[Michael Brouwer|Brouwer]], [[Lennart Czyborra|Czyborra]], [[Wout Droste|Droste]], [[Stephen Sama|Sama]], [[Jesper Drost|Drost]], [[Vincent Vermeij|Vermeij]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Moreno Rutten|Rutten]]
+| uitspeler3         =[[Nils Röseler|Röseler]]
+| uitspeler4         =[[Jerold Promes|Promes]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|62}} [[Patrick Joosten|Joosten]])
+| uitspeler5         =[[Axel Borgmann|Borgmann]]
+| uitspeler6         =[[Damian van Bruggen|Van Bruggen]]
+| uitspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]]
+| uitspeler9         =[[Johnatan Opoku|Opoku]] {{Wissel uit-in|75}} [[Martin Samuelsen|Samuelsen]])
+| uitspeler10        =[[Peniel Mlapa|Mlapa]] {{Wissel uit-in|81}} [[Evren Korkmaz|Korkmaz]])
+| uitspeler11        =[[Jay-Roy Grot|Grot]]
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Stan van Dijck|Van Dijck]], [[Evert Linthorst|Linthorst]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]]
+}}
+
+Inhaalwedstrijd (Speelronde 11):
+{{Tabel voetbalwedstrijd
+| datum                =donderdag<br />6 december 2018, 20:00
+| thuisploeg           =[[Feyenoord]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =2-0
+| eindstand            =4-1
+| stadion              =[[Stadion Feijenoord|De Kuip]], [[Rotterdam]]
+| toeschouwers         =40.000
+| scheidsrechter       =Arbiter: [[Dennis Higler|Higler]]
+| doelpuntenthuis      =[[Tonny Vilhena|Vilhena]] {{Goal|28}}<br />[[Robin van Persie|Van Persie]] {{Goal|33}}<br />[[Sam Larsson|Larsson]] {{Goal|55}}<br />[[Sam Larsson|Larsson]] {{Goal|75}}
+| doelpuntenuit        ={{Goal|58}} [[Tino-Sven Sušić|Sušić]]
+| bijzonderheden       =Op oorspronkelijke speeldatum (4 november 2018) gestaakt. [[Peter van Ooijen|Van Ooijen]] geschorst (2e wedstrijd). Competitiedebuut [[Sem Steijn]] en [[Simon Janssen]].
+| thuisspeler1         =[[Justin Bijlow|Bijlow]]
+| thuisspeler2         =[[Jerry St. Juste|St. Juste]]
+| thuisspeler3         =[[Sven van Beek|Van Beek]]
+| thuisspeler4         =[[Jan-Arie van der Heijden|Van der Heijden]]
+| thuisspeler5         =[[Calvin Verdonk|Verdonk]]
+| thuisspeler6         =[[Jordy Clasie|Clasie]]
+| thuisspeler7         =[[Jens Toornstra|Toornstra]]
+| thuisspeler8         =[[Tonny Vilhena|Vilhena]] {{Wissel uit-in|76}} [[Yassin Ayoub|Ayoub]])
+| thuisspeler9         =[[Steven Berghuis|Berghuis]] {{Wissel uit-in|83}} [[Luis Sinisterra|Sinisterra]])
+| thuisspeler10        =[[Robin van Persie|Van Persie]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|69}} [[Dylan Vente|Vente]])
+| thuisspeler11        =[[Sam Larsson|Larsson]]
+| reservebankthuisploeg=[[Kenneth Vermeer|Vermeer]], [[Joris Delle|Delle]], [[Bart Nieuwkoop|Nieuwkoop]], [[Lutsharel Geertruida|Geertruida]], [[Renato Tapia|Tapia]], [[Orkun Kökçü|Kökçü]], [[Mohamed El Hankouri|El Hankouri]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Damian van Bruggen|Van Bruggen]]
+| uitspeler3         =[[Nils Röseler|Röseler]]
+| uitspeler4         =[[Jerold Promes|Promes]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|78}} [[Christian Kum|Kum]])
+| uitspeler5         =[[Axel Borgmann|Borgmann]]
+| uitspeler6         =[[Evert Linthorst|Linthorst]] {{Wissel uit-in|71}} [[Simon Janssen|S. Janssen]])
+| uitspeler7         =[[Moreno Rutten|Rutten]]
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]]
+| uitspeler9         =[[Martin Samuelsen|Samuelsen]]
+| uitspeler10        =[[Peniel Mlapa|Mlapa]] {{Wissel uit-in|82}} [[Sem Steijn|S. Steijn]])
+| uitspeler11        =[[Jay-Roy Grot|Grot]]
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Tristan Dekker|Dekker]], [[Evren Korkmaz|Korkmaz]], [[Johnatan Opoku|Opoku]], [[Aaron Bastiaans|Bastiaans]]
+}}
+
+Speelronde 15:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />9 december 2018, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Groningen]]
+| ruststand            =0-0
+| eindstand            =0-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.668
+| scheidsrechter       =Arbiter: [[Serdar Gözübüyük|Gözübüyük]]
+| doelpuntenthuis      =
+| doelpuntenuit        =
+| bijzonderheden       =[[Jerold Promes]] kreeg in de 43e minuut aanvankelijk de [[rode kaart]] na een charge op [[Ritsu Doan]]. Op aanwijzing van de [[videoscheidsrechter]] (VAR) [[Siemen Mulder]] kwam scheidsrechter [[Serdar Gözübüyük]] echter op dit besluit terug en bestrafte Promes slechts met geel.
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Moreno Rutten|Rutten]]
+| thuisspeler3         =[[Nils Röseler|Röseler]]
+| thuisspeler4         =[[Jerold Promes|Promes]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|43|43}}
+| thuisspeler5         =[[Christian Kum|Kum]] {{Gele kaart|12|12}}
+| thuisspeler6         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|90}} [[Patrick Joosten|Joosten]])
+| thuisspeler7         =[[Evert Linthorst|Linthorst]] {{Wissel uit-in|72}} [[Damian van Bruggen|Van Bruggen]])
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]]
+| thuisspeler9         =[[Johnatan Opoku|Opoku]]
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]] {{Wissel uit-in|76}} [[Ralf Seuntjens|Seuntjens]])
+| thuisspeler11        =[[Jay-Roy Grot|Grot]]
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Tristan Dekker|Dekker]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Danny Post|Post]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]], [[Martin Samuelsen|Samuelsen]]
+| uitspeler1         =[[Sergio Padt|Padt]]
+| uitspeler2         =[[Deyovaisio Zeefuik|Zeefuik]]
+| uitspeler3         =[[Samir Memišević|Memišević]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Julian Chabot|Chabot]]
+| uitspeler5         =[[Tim Handwerker|Handwerker]]
+| uitspeler6         =[[Ritsu Doan|Doan]]
+| uitspeler7         =[[Tom van de Looi|Van de Looi]]
+| uitspeler8         =[[Ludovit Reis|Reis]]
+| uitspeler9         =[[Django Warmerdam|Warmerdam]] {{Wissel uit-in|77}} [[Michael Breij|Breij]])
+| uitspeler10        =[[Ajdin Hrustić|Hrustić]] {{Gele kaart|73|73}} {{Wissel uit-in|89}} [[Ahmad Mendes Moreira|Mendes Moreira]])
+| uitspeler11        =[[Mimoun Mahi|Mahi]] {{Wissel uit-in|84}} [[Mateo Cassierra|Cassierra]])
+| reservebankuitploeg=[[Kevin Begois|Begois]], [[Jan Hoekstra (voetballer)|Hoekstra]], [[Lars Kramer|Kramer]], [[Amir Absalem|Absalem]]
+}}
+
+Speelronde 16:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />15 december 2018, 20:45
+| thuisploeg           =[[SBV Vitesse|Vitesse]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =2-1
+| stadion              =[[GelreDome]], [[Arnhem]]
+| toeschouwers         =13.249
+| scheidsrechter       =Arbiter: [[Christiaan Bax|Bax]]
+| doelpuntenthuis      =[[Martin Ødegaard|Ødegaard]] {{Goal|32}}<br />[[Oussama Darfalou|Darfalou]] {{Goal|80}}
+| doelpuntenuit        ={{Goal|76}} [[Peniel Mlapa|Mlapa]]
+| bijzonderheden       =100e competitiewedstrijd [[Moreno Rutten]] namens VVV.
+| thuisspeler1         =[[Eduardo Carvalho|Eduardo]]
+| thuisspeler2         =[[Vjatsjeslav Karavajev|Karavajev]]
+| thuisspeler3         =[[Danilho Doekhi|Doekhi]]
+| thuisspeler4         =[[Jake Clarke-Salter|Clarke-Salter]] {{Gele kaart|45|45}} {{Wissel uit-in|77}} [[Rasmus Thelander|Thelander]])
+| thuisspeler5         =[[Alexander Büttner|Büttner]]
+| thuisspeler6         =[[Martin Ødegaard|Ødegaard]] {{Gele kaart|52|52}}
+| thuisspeler7         =[[Thulani Serero|Serero]]
+| thuisspeler8         =[[Navarone Foor|Foor]] {{Gele kaart|90|90}}
+| thuisspeler9         =[[Oussama Darfalou|Darfalou]]
+| thuisspeler10        =[[Roy Beerens|Beerens]] {{Wissel uit-in|78}} [[Hilary Gong|Gong]])
+| thuisspeler11        =[[Bryan Linssen|Linssen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| reservebankthuisploeg=[[Remko Pasveer|Pasveer]], [[Khalid Karami|Karami]], [[Maikel van der Werff|Van der Werff]], [[Max Clark|Clark]], [[Thomas Bruns|Bruns]], [[Mukhtar Ali|Ali]], [[Thomas Buitink|Buitink]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Moreno Rutten|Rutten]]
+| uitspeler3         =[[Nils Röseler|Röseler]]
+| uitspeler4         =[[Jerold Promes|Promes]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|72}} [[Patrick Joosten|Joosten]] {{Gele kaart|82|82}})
+| uitspeler5         =[[Christian Kum|Kum]]
+| uitspeler6         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|58}} [[Ralf Seuntjens|Seuntjens]])
+| uitspeler7         =[[Evert Linthorst|Linthorst]] {{Wissel uit-in|78}} [[Damian van Bruggen|Van Bruggen]])
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]]
+| uitspeler9         =[[Johnatan Opoku|Opoku]]
+| uitspeler10        =[[Peniel Mlapa|Mlapa]] {{Gele kaart|45|45}}
+| uitspeler11        =[[Jay-Roy Grot|Grot]]
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Tristan Dekker|Dekker]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Danny Post|Post]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]], [[Martin Samuelsen|Samuelsen]]
+}}
+
+Speelronde 17:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />21 december 2018, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[PEC Zwolle]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =7.235
+| scheidsrechter       =Arbiter: [[Joey Kooij|Kooij]]
+| doelpuntenthuis      =[[Tino-Sven Sušić|Sušić]] {{Goal|28|pen.}}<br />[[Patrick Joosten|Joosten]] {{Goal|66}}
+| doelpuntenuit        =
+| bijzonderheden       =In de 9e minuut kreeg VVV een penalty na een overtreding van [[Bram van Polen]] op [[Patrick Joosten]]. Na ingrijpen van de [[videoscheidsrechter]] (VAR) werd de penalty geannuleerd door scheidsrechter [[Joey Kooij]]. Joosten zou volgens videoscheidsrechter [[Rob Dieperink]] [[Buitenspel (voetbal)|buitenspel]] hebben gestaan.
+| thuisspeler1         =[[Delano van Crooij|D. van Crooij]]
+| thuisspeler2         =[[Moreno Rutten|Rutten]] {{Wissel uit-in|74}} [[Tristan Dekker|Dekker]])
+| thuisspeler3         =[[Nils Röseler|Röseler]] {{Gele kaart|83|83}}
+| thuisspeler4         =[[Jerold Promes|Promes]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Christian Kum|Kum]]
+| thuisspeler6         =[[Evert Linthorst|Linthorst]] {{Gele kaart|30|30}}
+| thuisspeler7         =[[Johnatan Opoku|Opoku]]
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]]
+| thuisspeler9         =[[Patrick Joosten|Joosten]] {{Wissel uit-in|90}} [[Martin Samuelsen|Samuelsen]])
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]]
+| thuisspeler11        =[[Jay-Roy Grot|Grot]]
+| reservebankthuisploeg=[[Bram Verbong|Verbong]], [[Jens Craenmehr|Craenmehr]], [[Damian van Bruggen|Van Bruggen]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Peter van Ooijen|Van Ooijen]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]]
+| uitspeler1         =[[Diederik Boer|Boer]] {{Rode kaart|0|26}}
+| uitspeler2         =[[Kingsley Ehizibue|Ehizibue]] {{Gele kaart|45|45}}
+| uitspeler3         =[[Sepp van den Berg|Van den Berg]]
+| uitspeler4         =[[Bram van Polen|Van Polen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5         =[[Kenneth Paal|Paal]]
+| uitspeler6         =[[Rick Dekker|Dekker]]
+| uitspeler7         =[[Zian Flemming|Flemming]] {{Gele kaart|24|24}} {{Wissel uit-in|67}} [[Stanley Elbers|Elbers]])
+| uitspeler8         =[[Clint Leemans|Leemans]]
+| uitspeler9         =[[Younes Namli|Namli]] {{Wissel uit-in|28}} [[Mickey van der Hart|Van der Hart]])
+| uitspeler10        =[[Mike van Duinen|Van Duinen]]
+| uitspeler11        =[[Vito van Crooij|V. van Crooij]]
+| reservebankuitploeg=[[Dean Bouzanis|Bouzanis]], [[Ruben Ligeon|Ligeon]], [[Thomas van den Belt|Van den Belt]], [[Ouasim Bouy|Bouy]], [[Steff Kaptein|Kaptein]]
+}}
+
+Speelronde 18:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />19 januari 2019, 19:45
+| thuisploeg           =[[ADO Den Haag]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-1
+| eindstand            =2-4
+| stadion              =[[Cars Jeans Stadion]], [[Den Haag]]
+| toeschouwers         =10.181
+| scheidsrechter       =Arbiter: [[Jeroen Manschot|Manschot]]
+| doelpuntenthuis      =[[Sheraldo Becker|Becker]] {{Goal|13}}<br />[[Erik Falkenburg|Falkenburg]] {{Goal|60}}
+| doelpuntenuit        ={{Goal|43}} [[Patrick Joosten|Joosten]]<br />{{Goal|51}} [[Patrick Joosten|Joosten]]<br />{{Goal|83|pen.}} [[Peniel Mlapa|Mlapa]]<br />{{Goal|90}} [[Jay-Roy Grot|Grot]]
+| bijzonderheden       =[[Robert Zwinkels]] kreeg na ingrijpen van de [[videoscheidsrechter]] (VAR) de [[rode kaart]]. Diens charge op [[Peniel Mlapa]] in het strafschopgebied bleef aanvankelijk onbestraft. Scheidsrechter [[Jeroen Manschot]] werd echter gecorrigeerd door videoscheidsrechter [[Martin van den Kerkhof]] en VVV kreeg tevens een strafschop.
+| thuisspeler1         =[[Robert Zwinkels|Zwinkels]] {{Rode kaart|0|80}}
+| thuisspeler2         =[[Giovanni Troupée|Troupée]] {{Wissel uit-in|83}} [[Mike Havekotte|Havekotte]])
+| thuisspeler3         =[[Wilfried Kanon|Kanon]]
+| thuisspeler4         =[[Shaquille Pinas|Pinas]]
+| thuisspeler5         =[[Aaron Meijers|Meijers]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler6         =[[Lex Immers|Immers]]
+| thuisspeler7         =[[Abdenasser El Khayati|El Khayati]]
+| thuisspeler8         =[[Danny Bakker (16 januari 1995)|Bakker]]
+| thuisspeler9         =[[Sheraldo Becker|Becker]]
+| thuisspeler10        =[[Erik Falkenburg|Falkenburg]] {{Wissel uit-in|62}} [[Zhang Yuning (voetballer, 1997)|Zhang]])
+| thuisspeler11        =[[Melvyn Lorenzen|Lorenzen]] {{Wissel uit-in|62}} [[Thijmen Goppel|Goppel]])
+| reservebankthuisploeg=[[Dion Malone|Malone]], [[Nick Kuipers (1992)|N. Kuipers]], [[Donny Gorter|Gorter]], [[John Goossens (voetballer)|Goossens]], [[Tomáš Necid|Necid]], [[Elson Hooi|Hooi]]
+| uitspeler1           =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2           =[[Moreno Rutten|Rutten]]
+| uitspeler3           =[[Jerold Promes|Promes]]
+| uitspeler4           =[[Nils Röseler|Röseler]]
+| uitspeler5           =[[Christian Kum|Kum]] {{Gele kaart|38|38}} {{Wissel uit-in|46}} [[Tristan Dekker|Dekker]])
+| uitspeler6           =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler7           =[[Ralf Seuntjens|Seuntjens]]
+| uitspeler8           =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|75}} [[Evert Linthorst|Linthorst]])
+| uitspeler9           =[[Johnatan Opoku|Opoku]]
+| uitspeler10          =[[Peniel Mlapa|Mlapa]] {{Wissel uit-in|90}} [[Jay-Roy Grot|Grot]])
+| uitspeler11          =[[Patrick Joosten|Joosten]]
+| reservebankuitploeg  =[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Roel Janssen (voetballer, 1990)|R. Janssen]], [[Damian van Bruggen|Van Bruggen]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Peter van Ooijen|Van Ooijen]], [[Sem Steijn|S. Steijn]], [[Martin Samuelsen|Samuelsen]]
+}}
+
+Speelronde 19:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />26 januari 2019, 20:45
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Emmen]]
+| ruststand            =1-1
+| eindstand            =2-3
+| stadion              =[[Covebo Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.145
+| scheidsrechter       =Arbiter: [[Christiaan Bax|Bax]]
+| doelpuntenthuis      =[[Johnatan Opoku|Opoku]] {{Goal|20}}<br />[[Johnatan Opoku|Opoku]] {{Goal|67}}
+| doelpuntenuit        ={{Goal|25}} [[Alexander Bannink|Bannink]]<br />{{Goal|63}} [[Jafar Arias|Arias]]<br />{{Goal|90}} [[Michael Chacón|Chacón]]
+| bijzonderheden       =De eerste goal van [[Johnatan Opoku]] was het 2000e thuisdoelpunt van VVV sinds de invoering van het betaald voetbal.
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Moreno Rutten|Rutten]] {{Gele kaart|39|39}}
+| thuisspeler3         =[[Jerold Promes|Promes]] {{Wissel uit-in|87}} [[Damian van Bruggen|Van Bruggen]])
+| thuisspeler4         =[[Nils Röseler|Röseler]]
+| thuisspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]] {{Wissel uit-in|79}} [[Tristan Dekker|Dekker]])
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|90}} [[Jay-Roy Grot|Grot]])
+| thuisspeler9         =[[Johnatan Opoku|Opoku]]
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]] {{Gele kaart|90|90}}
+| thuisspeler11        =[[Patrick Joosten|Joosten]]
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Christian Kum|Kum]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Peter van Ooijen|Van Ooijen]], [[Evert Linthorst|Linthorst]], [[Martin Samuelsen|Samuelsen]]
+| uitspeler1         =[[Kjell Scherpen|Scherpen]]
+| uitspeler2         =[[Gersom Klok|Klok]]
+| uitspeler3         =[[Keziah Veendorp|Veendorp]]
+| uitspeler4         =[[Nick Bakker|Bakker]]
+| uitspeler5         =[[Caner Cavlan|Cavlan]]
+| uitspeler6         =[[Glenn Bijl|Bijl]]
+| uitspeler7         =[[Michael de Leeuw|De Leeuw]] {{Gele kaart|3|3}} {{Wissel uit-in|87}} [[Nico Neidhart|Neidhart]])
+| uitspeler8         =[[Michael Chacón|Chacón]] {{Gele kaart|60|60}}
+| uitspeler9         =[[Alexander Bannink|Bannink]] {{Wissel uit-in|81}} [[Nicklas Pedersen (voetballer)|Pedersen]])
+| uitspeler10        =[[Jafar Arias|Arias]] {{Wissel uit-in|81}} [[Sven Braken|Braken]])
+| uitspeler11        =[[Anco Jansen|Jansen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| reservebankuitploeg=[[Peter van der Vlag|Van der Vlag]], [[Dennis Telgenkamp|Telgenkamp]], [[Tim Siekman|Siekman]], [[Hilal Ben Moussa|Ben Moussa]], [[Robbert de Vos|De Vos]], [[Reuven Niemeijer|Niemeijer]], [[Luciano Slagveer|Slagveer]]
+}}
+
+Speelronde 20:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />2 februari 2019, 19:45
+| thuisploeg           =[[AFC Ajax]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =6-0
+| stadion              =[[Johan Cruijff ArenA]], [[Amsterdam]]
+| toeschouwers         =52.868
+| scheidsrechter       =Arbiter: [[Allard Lindhout|Lindhout]]
+| doelpuntenthuis      =[[Hakim Ziyech|Ziyech]] {{Goal|35}}<br />[[Kasper Dolberg|Dolberg]] {{Goal|52}}<br />[[Dušan Tadić|Tadić]] {{Goal|60}}<br />[[David Neres|Neres]] {{Goal|85}}<br />[[Klaas-Jan Huntelaar|Huntelaar]] {{Goal|86}}<br />[[Donny van de Beek|Van de Beek]] {{Goal|90}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[André Onana|Onana]]
+| thuisspeler2         =[[Rasmus Nissen Kristensen|Kristensen]]
+| thuisspeler3         =[[Matthijs de Ligt|De Ligt]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4         =[[Daley Blind|Blind]]
+| thuisspeler5         =[[Nicolás Tagliafico|Tagliafico]] {{Wissel uit-in|64}} [[Daley Sinkgraven|Sinkgraven]])
+| thuisspeler6         =[[Lasse Schöne|Schöne]]
+| thuisspeler7         =[[Donny van de Beek|Van de Beek]]
+| thuisspeler8         =[[Frenkie de Jong|F. de Jong]]
+| thuisspeler9         =[[Hakim Ziyech|Ziyech]]
+| thuisspeler10        =[[Kasper Dolberg|Dolberg]] {{Wissel uit-in|82}} [[Klaas-Jan Huntelaar|Huntelaar]])
+| thuisspeler11        =[[Dušan Tadić|Tadić]] {{Wissel uit-in|73}} [[David Neres|Neres]])
+| reservebankthuisploeg=[[Kostas Lamprou|Lamprou]], [[Bruno Varela|Varela]], [[Joël Veltman|Veltman]], [[Perr Schuurs|Schuurs]], [[Zakaria Labyad|Labyad]], [[Dani de Wit|De Wit]], [[Jurgen Ekkelenkamp|Ekkelenkamp]], [[Václav Černý|Černý]]
+| uitspeler1           =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2           =[[Moreno Rutten|Rutten]]
+| uitspeler3           =[[Jerold Promes|Promes]] {{Wissel uit-in|66}} [[Damian van Bruggen|Van Bruggen]])
+| uitspeler4           =[[Nils Röseler|Röseler]]
+| uitspeler5           =[[Roel Janssen (voetballer, 1990)|R. Janssen]]
+| uitspeler6           =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler7           =[[Ralf Seuntjens|Seuntjens]]
+| uitspeler8           =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|90}} [[Evren Korkmaz|Korkmaz]])
+| uitspeler9           =[[Patrick Joosten|Joosten]] {{Wissel uit-in|73}} [[Peter van Ooijen|Van Ooijen]])
+| uitspeler10          =[[Peniel Mlapa|Mlapa]] {{Gele kaart|36|36}}
+| uitspeler11          =[[Jay-Roy Grot|Grot]]
+| reservebankuitploeg  =[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Christian Kum|Kum]], [[Tristan Dekker|Dekker]], [[Axel Borgmann|Borgmann]], [[Evert Linthorst|Linthorst]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]], [[Martin Samuelsen|Samuelsen]]
+}}
+
+Speelronde 21:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />9 februari 2019, 20:45
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Willem II (voetbalclub)|Willem II]]
+| ruststand            =1-0
+| eindstand            =2-1
+| stadion              =[[Covebo Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.134
+| scheidsrechter       =Arbiter: [[Siemen Mulder|S. Mulder]]
+| doelpuntenthuis      =[[Peniel Mlapa|Mlapa]] {{Goal|43}}<br />[[Peniel Mlapa|Mlapa]] {{Goal|77}}
+| doelpuntenuit        ={{Goal|60|pen.}} [[Daniel Crowley|Crowley]]
+| bijzonderheden       =300e competitiewedstrijd [[Christian Kum]] in betaald voetbal.
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Moreno Rutten|Rutten]]
+| thuisspeler3         =[[Jerold Promes|Promes]] {{Gele kaart|44|44}} {{Wissel uit-in|67}} [[Evert Linthorst|Linthorst]] {{Gele kaart|73|73}})
+| thuisspeler4         =[[Nils Röseler|Röseler]]
+| thuisspeler5         =[[Christian Kum|Kum]] {{Gele kaart|33|33}}
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|76}} [[Jay-Roy Grot|Grot]])
+| thuisspeler9         =[[Peter van Ooijen|Van Ooijen]]
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]]
+| thuisspeler11        =[[Patrick Joosten|Joosten]] {{Wissel uit-in|90}} [[Roel Janssen (voetballer, 1990)|R. Janssen]])
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Tristan Dekker|Dekker]], [[Damian van Bruggen|Van Bruggen]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Martin Samuelsen|Samuelsen]]
+| uitspeler1         =[[Timon Wellenreuther|Wellenreuther]]
+| uitspeler2         =[[Damil Dankerlui|Dankerlui]]
+| uitspeler3         =[[Thomas Meißner|Meißner]]
+| uitspeler4         =[[Jordens Peters|Peters]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5         =[[Freek Heerkens|Heerkens]]
+| uitspeler6         =[[Renato Tapia|Tapia]] {{Gele kaart|53|53}}
+| uitspeler7         =[[Daniel Crowley|Crowley]]
+| uitspeler8         =[[Pol Llonch|Llonch]] {{Wissel uit-in|86}} [[James McGarry|McGarry]])
+| uitspeler9         =[[Aras Özbiliz|Özbiliz]] {{Wissel uit-in|58}} [[Vangelis Pavlidis|Pavlidis]])
+| uitspeler10        =[[Alexander Isak|Isak]]
+| uitspeler11        =[[Marios Vrousai|Vrousai]]
+| reservebankuitploeg=[[Michael Woud|Woud]], [[Luuk Brand|Brand]], [[Victor van den Bogert|Van den Bogert]], [[Dries Saddiki|Saddiki]], [[Atakan Akkaynak|Akkaynak]], [[Vurnon Anita|Anita]], [[Kristófer Kristinsson|Kristinsson]]
+}}
+
+Speelronde 22:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />16 februari 2019, 18:30
+| thuisploeg           =[[AZ (voetbalclub)|AZ]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =2-0
+| eindstand            =3-0
+| stadion              =[[AFAS Stadion]], [[Alkmaar]]
+| toeschouwers         =14.675
+| scheidsrechter       =Arbiter: [[Martin van den Kerkhof|Van den Kerkhof]]
+| doelpuntenthuis      =[[Guus Til|Til]] {{Goal|7}}<br />[[Nils Röseler|Röseler]] {{Goal|22|e.d.}}<br />[[Mats Seuntjens|Seuntjens]] {{Goal|61}}
+| doelpuntenuit        =
+| bijzonderheden       =[[Jerold Promes|Promes]] geschorst vanwege 5e [[gele kaart]]. [[Christian Kum|Kum]] geschorst vanwege 5e [[gele kaart]].
+| thuisspeler1         =[[Marco Bizot|Bizot]]
+| thuisspeler2         =[[Jonas Svensson (voetballer)|Svensson]]
+| thuisspeler3         =[[Ron Vlaar|Vlaar]] {{Wissel uit-in|75}} [[Pantelis Hatzidiakos|Hatzidiakos]] {{Gele kaart|80|80}})
+| thuisspeler4         =[[Teun Koopmeiners|Koopmeiners]]
+| thuisspeler5         =[[Thomas Ouwejan|Ouwejan]]
+| thuisspeler6         =[[Fredrik Midtsjø|Midtsjø]]
+| thuisspeler7         =[[Guus Til|Til]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Adam Maher|Maher]] {{Gele kaart|48|48}} {{Wissel uit-in|84}} [[Marko Vejinović|Vejinović]])
+| thuisspeler9         =[[Calvin Stengs|Stengs]]
+| thuisspeler10        =[[Mats Seuntjens|Seuntjens]] {{Wissel uit-in|74}} [[Albert Guðmundsson|Guðmundsson]])
+| thuisspeler11        =[[Oussama Idrissi|Idrissi]]
+| reservebankthuisploeg=[[Piet Velthuizen|Velthuizen]], [[Ricardo van Rhijn|Van Rhijn]], [[Léon Bergsma|Bergsma]], [[Owen Wijndal|Wijndal]], [[Jeremy Helmer|Helmer]], [[Bjørn Johnsen|Johnsen]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Tristan Dekker|Dekker]]
+| uitspeler3         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Nils Röseler|Röseler]]
+| uitspeler5         =[[Moreno Rutten|Rutten]]
+| uitspeler6         =[[Evert Linthorst|Linthorst]]
+| uitspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| uitspeler8         =[[Peter van Ooijen|Van Ooijen]] {{Gele kaart|51|51}} {{Wissel uit-in|75}} [[Damian van Bruggen|Van Bruggen]])
+| uitspeler9         =[[Patrick Joosten|Joosten]]
+| uitspeler10        =[[Peniel Mlapa|Mlapa]]
+| uitspeler11        =[[Jay-Roy Grot|Grot]]
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Roel Janssen (voetballer, 1990)|R. Janssen]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Johnatan Opoku|Opoku]], [[Tino-Sven Sušić|Sušić]], [[Martin Samuelsen|Samuelsen]]
+}}
+
+Speelronde 23:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />22 februari 2019, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Heracles Almelo]]
+| ruststand            =0-0
+| eindstand            =0-1
+| stadion              =[[Covebo Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.534
+| scheidsrechter       =Arbiter: [[Erwin Blank|Blank]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|83|pen.}} [[Mohammed Osman|Osman]]
+| bijzonderheden       =Vanwege ernstige blessure [[Jerold Promes|Promes]] in de 7e minuut werd de wedstrijd door scheidsrechter Blank in de 12e minuut gestaakt. Nadat Promes in een [[ambulance]] van het veld werd gereden, is de wedstrijd twintig minuten later hervat.
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Moreno Rutten|Rutten]] {{Gele kaart|39|39}}
+| thuisspeler3         =[[Nils Röseler|Röseler]] {{Gele kaart|82|82}}
+| thuisspeler4         =[[Jerold Promes|Promes]] {{Wissel uit-in|12}} [[Damian van Bruggen|Van Bruggen]])
+| thuisspeler5         =[[Christian Kum|Kum]]
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|84}} [[Johnatan Opoku|Opoku]])
+| thuisspeler9         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|89}} [[Jay-Roy Grot|Grot]])
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]]
+| thuisspeler11        =[[Patrick Joosten|Joosten]]
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Roel Janssen (voetballer, 1990)|R. Janssen]], [[Tristan Dekker|Dekker]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Evert Linthorst|Linthorst]]
+| uitspeler1         =[[Janis Blaswich|Blaswich]]
+| uitspeler2         =[[Tim Breukers (voetballer)|Breukers]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Maximilian Rossmann|Rossmann]]
+| uitspeler4         =[[Dario Van den Buijs|Van den Buijs]] {{Gele kaart|71|71}}
+| uitspeler5         =[[Lennart Czyborra|Czyborra]]
+| uitspeler6         =[[Mohammed Osman|Osman]] {{Gele kaart|55|55}} {{Wissel uit-in|78}} [[Lerin Duarte|Duarte]])
+| uitspeler7         =[[Jesper Drost|Drost]]
+| uitspeler8         =[[Alexander Merkel|Merkel]]
+| uitspeler9         =[[Brandley Kuwas|Kuwas]]
+| uitspeler10        =[[Joey Konings|Konings]] {{Gele kaart|5|5}} {{Wissel uit-in|45}} [[Dabney dos Santos Souza|Dos Santos]])
+| uitspeler11        =[[Kristoffer Peterson|Peterson]] {{Gele kaart|88|88}}
+| reservebankuitploeg=[[Michael Brouwer|Brouwer]], [[Koen Bucker|Bucker]], [[Bart van Hintum|Van Hintum]], [[Wout Droste|Droste]], [[Mats Knoester|Knoester]], [[Yoëll van Nieff|Van Nieff]], [[Silvester van der Water|Van der Water]]
+}}
+
+Speelronde 24:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />3 maart 2019, 14:30
+| thuisploeg           =[[FC Groningen]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =2-1
+| eindstand            =3-2
+| stadion              =[[Hitachi Capital Mobility Stadion]], [[Groningen (stad)|Groningen]]
+| toeschouwers         =16.757
+| scheidsrechter       =Arbiter: [[Serdar Gözübüyük|Gözübüyük]]
+| doelpuntenthuis      =[[Mimoun Mahi|Mahi]] {{Goal|24|pen.}}<br />[[Mimoun Mahi|Mahi]] {{Goal|41|pen.}}<br />[[Iliass Bel Hassani|Bel Hassani]] {{Goal|64}}
+| doelpuntenuit        ={{Goal|20}} [[Danny Post|Post]]<br />{{Goal|46}} [[Peniel Mlapa|Mlapa]]
+| bijzonderheden       =200e competitiewedstrijd [[Moreno Rutten]] in het betaald voetbal. Moreno Rutten kreeg na ingrijpen van de [[videoscheidsrechter]] (VAR) de [[rode kaart]]. Hij kreeg aanvankelijk slechts een gele kaart voor zijn charge op [[Tim Handwerker]]. Scheidsrechter [[Serdar Gözübüyük]] werd echter gecorrigeerd door videoscheidsrechter [[Laurens Gerrets]].
+| thuisspeler1         =[[Sergio Padt|Padt]]
+| thuisspeler2         =[[Deyovaisio Zeefuik|Zeefuik]]
+| thuisspeler3         =[[Mike te Wierik|Te Wierik]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4         =[[Julian Chabot|Chabot]]
+| thuisspeler5         =[[Tim Handwerker|Handwerker]]
+| thuisspeler6         =[[Ritsu Doan|Doan]] {{rode kaart|2|55|88}}
+| thuisspeler7         =[[Thomas Bruns|Bruns]] {{Wissel uit-in|60}} [[Mohamed El Hankouri|El Hankouri]])
+| thuisspeler8         =[[Ludovit Reis|Reis]]
+| thuisspeler9         =[[Iliass Bel Hassani|Bel Hassani]] {{Wissel uit-in|82}} [[Tom van de Looi|Van de Looi]])
+| thuisspeler10        =[[Kaj Sierhuis|Sierhuis]] {{Wissel uit-in|77}} [[Paul Gladon|Gladon]])
+| thuisspeler11        =[[Mimoun Mahi|Mahi]]
+| reservebankthuisploeg=[[Kevin Begois|Begois]], [[Jan Hoekstra (voetballer)|Hoekstra]], [[Lars Kramer|Kramer]], [[Ko Itakura|Itakura]], [[Amir Absalem|Absalem]], [[Ajdin Hrustić|Hrustić]], [[Jannik Pohl|Pohl]], [[Michael Breij|Breij]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Moreno Rutten|Rutten]] {{Rode kaart|0|35}}
+| uitspeler3         =[[Damian van Bruggen|Van Bruggen]] {{Wissel uit-in|81}} [[Jay-Roy Grot|Grot]])
+| uitspeler4         =[[Nils Röseler|Röseler]]
+| uitspeler5         =[[Christian Kum|Kum]]
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| uitspeler8         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|37}} [[Tristan Dekker|Dekker]])
+| uitspeler9         =[[Patrick Joosten|Joosten]]
+| uitspeler10        =[[Peniel Mlapa|Mlapa]] {{Gele kaart|40|40}}
+| uitspeler11        =[[Johnatan Opoku|Opoku]]
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Roel Janssen (voetballer, 1990)|R. Janssen]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Evert Linthorst|Linthorst]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]]
+}}
+
+Speelronde 25:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />9 maart 2019, 18:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[SBV Excelsior|Excelsior]]
+| ruststand            =1-0
+| eindstand            =1-0
+| stadion              =[[Covebo Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.382
+| scheidsrechter       =Arbiter: [[Kevin Blom|Blom]]
+| doelpuntenthuis      =[[Johnatan Opoku|Opoku]] {{Goal|45}}
+| doelpuntenuit        =
+| bijzonderheden       =[[Moreno Rutten|Rutten]] vanwege directe [[rode kaart]] aanvankelijk drie wedstrijden (waarvan één voorwaardelijk) geschorst, maar na beroepszaak vrijgesproken. 100e competitiewedstrijd [[Johnatan Opoku]] namens VVV.
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Moreno Rutten|Rutten]]
+| thuisspeler3         =[[Damian van Bruggen|Van Bruggen]]
+| thuisspeler4         =[[Nils Röseler|Röseler]]
+| thuisspeler5         =[[Christian Kum|Kum]] {{Gele kaart|57|57}}
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|63|63}}
+| thuisspeler7         =[[Johnatan Opoku|Opoku]] {{Gele kaart|57|57}} {{Wissel uit-in|89}} [[Jay-Roy Grot|Grot]])
+| thuisspeler8         =[[Ralf Seuntjens|Seuntjens]]
+| thuisspeler9         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|72}} [[Evert Linthorst|Linthorst]])
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]]
+| thuisspeler11        =[[Patrick Joosten|Joosten]]
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Roel Janssen (voetballer, 1990)|R. Janssen]], [[Josimar Lima|Lima]], [[Tristan Dekker|Dekker]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]]
+| uitspeler1         =[[Alessandro Damen|Damen]]
+| uitspeler2         =[[Jeffry Fortes|Fortes]]
+| uitspeler3         =[[Jurgen Mattheij|Mattheij]] {{Gele kaart|53|53}}
+| uitspeler4         =[[Thomas Oude Kotte|Oude Kotte]]
+| uitspeler5         =[[Lorenzo Burnet|Burnet]] {{Gele kaart|55|55}} {{Wissel uit-in|86}} [[Mikael Anderson|Anderson]])
+| uitspeler6         =[[Jerdy Schouten|Schouten]]
+| uitspeler7         =[[Ali Messaoud|Messaoud]] {{Gele kaart|45|45}} {{Wissel uit-in|77}} [[Denis Mahmudov|Mahmudov]])
+| uitspeler8         =[[Ryan Koolwijk|Koolwijk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler9         =[[Marcus Edwards|Edwards]]
+| uitspeler10        =[[Mounir El Hamdaoui|El Hamdaoui]] {{Wissel uit-in|74}} [[Elías Már Ómarsson|Ómarsson]] {{Gele kaart|90|90}})
+| uitspeler11        =[[Luigi Bruins|Bruins]]
+| reservebankuitploeg=[[Sonny Stevens|Stevens]], [[Maarten de Fockert|De Fockert]], [[Siebe Horemans|Horemans]], [[Hervé Matthys|Matthys]], [[Desevio Payne|Payne]], [[Anouar Hadouir|Hadouir]], [[Doğucan Haspolat|Haspolat]]
+}}
+
+Speelronde 26:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />17 maart 2019, 12:15
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[PSV (voetbalclub)|PSV]]
+| ruststand            =0-0
+| eindstand            =0-1
+| stadion              =[[Covebo Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =8.000
+| scheidsrechter       =Arbiter: [[Jeroen Manschot|Manschot]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|86}} [[Hirving Lozano|Lozano]]
+| bijzonderheden       =
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Moreno Rutten|Rutten]]
+| thuisspeler3         =[[Nils Röseler|Röseler]]
+| thuisspeler4         =[[Christian Kum|Kum]]
+| thuisspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]] {{Wissel uit-in|87}} [[Jay-Roy Grot|Grot]])
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| thuisspeler8         =[[Johnatan Opoku|Opoku]]
+| thuisspeler9         =[[Peter van Ooijen|Van Ooijen]]
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]]
+| thuisspeler11        =[[Patrick Joosten|Joosten]]
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Josimar Lima|Lima]], [[Tristan Dekker|Dekker]], [[Damian van Bruggen|Van Bruggen]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Evert Linthorst|Linthorst]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]], [[Yahcuroo Roemer|Roemer]]
+| uitspeler1         =[[Jeroen Zoet|Zoet]]
+| uitspeler2         =[[Denzel Dumfries|Dumfries]]
+| uitspeler3         =[[Daniel Schwaab|Schwaab]]
+| uitspeler4         =[[Nick Viergever|Viergever]]
+| uitspeler5         =[[José Ángel Tasende|Angeliño]]
+| uitspeler6         =[[Pablo Rosario|Rosario]]
+| uitspeler7         =[[Mohammed Ihattaren|Ihattaren]] {{Wissel uit-in|46}} [[Donyell Malen|Malen]])
+| uitspeler8         =[[Michal Sadílek|Sadílek]] {{Wissel uit-in|78}} [[Cody Gakpo|Gakpo]])
+| uitspeler9         =[[Hirving Lozano|Lozano]]
+| uitspeler10        =[[Luuk de Jong|De Jong]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler11        =[[Steven Bergwijn|Bergwijn]]
+| reservebankuitploeg=[[Eloy Room|Room]], [[Mike van de Meulenhof|Van de Meuelenhof]], [[Aziz Behich|Behich]], [[Armando Obispo|Obispo]], [[Trent Sainsbury|Sainsbury]], [[Jordan Teze|Teze]], [[Gastón Pereiro|Pereiro]], [[Jorrit Hendrix|Hendrix]], [[Dante Rigo|Rigo]], [[Érick Gutiérrez|Gutiérrez]]
+}}
+
+Speelronde 27:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />31 maart 2019, 12:15
+| thuisploeg           =[[NAC Breda]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =1-1
+| stadion              =[[Rat Verlegh Stadion]], [[Breda]]
+| toeschouwers         =17.946
+| scheidsrechter       =Arbiter: [[Edwin van de Graaf|Van de Graaf]]
+| doelpuntenthuis      =[[Greg Leigh|Leigh]] {{Goal|66}}
+| doelpuntenuit        ={{Goal|14}} [[Peniel Mlapa|Mlapa]]
+| bijzonderheden       =In de 75e minuut kreeg NAC een penalty na een vermeende overtreding van [[Ralf Seuntjens]] op [[Mounir El Allouchi]]. Na ingrijpen van de [[videoscheidsrechter]] (VAR) werd de penalty geannuleerd door scheidsrechter [[Edwin van de Graaf]]. Volgens videoscheidsrechter [[Martin Pérez]] was er sprake van een [[Schwalbe (voetbal)|schwalbe]].
+| thuisspeler1         =[[Benjamin van Leer|Van Leer]]
+| thuisspeler2         =[[Pelé van Anholt|Van Anholt]] {{Gele kaart|41|41}} {{Wissel uit-in|82}} [[Sydney van Hooijdonk|Van Hooijdonk]])
+| thuisspeler3         =[[Menno Koch|Koch]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4         =[[Erik Palmer-Brown|Palmer-Brown]]
+| thuisspeler5         =[[Greg Leigh|Leigh]]
+| thuisspeler6         =[[Mounir El Allouchi|El Allouchi]] {{rode kaart|2|77|80}}
+| thuisspeler7         =[[Ramon Pascal Lundqvist|Lundqvist]]
+| thuisspeler8         =[[Anouar Kali|Kali]]
+| thuisspeler9         =[[Giovanni Korte|Korte]]
+| thuisspeler10        =[[Mitchell te Vrede|Te Vrede]]
+| thuisspeler11        =[[Gervane Kastaneer|Kastaneer]] {{Wissel uit-in|60}} [[Mikhail Rosheuvel|Rosheuvel]])
+| reservebankthuisploeg=[[Theo Zwarthoed|Zwarthoed]], [[Khalid Karami|Karami]], [[Daan Klomp|Klomp]], [[Jethro Mashart|Mashart]], [[Marwin Reuvers|Reuvers]], [[Gianluca Nijholt|Nijholt]], [[Luka Ilić|Ilić]], [[Sullay Kaikai|Kaikai]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Moreno Rutten|Rutten]] {{Gele kaart|73|73}}
+| uitspeler3         =[[Nils Röseler|Röseler]]
+| uitspeler4         =[[Christian Kum|Kum]] {{Gele kaart|45|45}}
+| uitspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]] {{Gele kaart|32|32}}
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler7         =[[Johnatan Opoku|Opoku]]
+| uitspeler8         =[[Ralf Seuntjens|Seuntjens]] {{Wissel uit-in|80}} [[Evert Linthorst|Linthorst]])
+| uitspeler9         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|46}} [[Jay-Roy Grot|Grot]])
+| uitspeler10        =[[Peniel Mlapa|Mlapa]]
+| uitspeler11        =[[Patrick Joosten|Joosten]]
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Josimar Lima|Lima]], [[Tristan Dekker|Dekker]], [[Damian van Bruggen|Van Bruggen]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Tino-Sven Sušić|Sušić]]
+}}
+
+Speelronde 28:
+{{Tabel voetbalwedstrijd
+| datum                =woensdag<br />3 april 2019, 18:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Utrecht]]
+| ruststand            =2-1
+| eindstand            =2-6
+| stadion              =[[Covebo Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.723
+| scheidsrechter       =Arbiter: [[Rob Dieperink|Dieperink]]
+| doelpuntenthuis      =[[Johnatan Opoku|Opoku]] {{Goal|18}}<br />[[Patrick Joosten|Joosten]] {{Goal|41}}
+| doelpuntenuit        ={{Goal|22}} [[Riechedly Bazoer|Bazoer]]<br />{{Goal|53}} [[Riechedly Bazoer|Bazoer]]<br />{{Goal|61|e.d.}} [[Danny Post|Post]]<br />{{Goal|63}} [[Sean Klaiber|Klaiber]]<br />{{Goal|69}} [[Sander van de Streek|Van de Streek]]<br />{{Goal|88}} [[Michiel Kramer|Kramer]]
+| bijzonderheden       =[[Moreno Rutten|Rutten]] geschorst vanwege 5e [[gele kaart]]
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Tristan Dekker|Dekker]]
+| thuisspeler3         =[[Nils Röseler|Röseler]]
+| thuisspeler4         =[[Christian Kum|Kum]]
+| thuisspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]] {{Wissel uit-in|68}} [[Evert Linthorst|Linthorst]])
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| thuisspeler8         =[[Johnatan Opoku|Opoku]] {{Wissel uit-in|79}} [[Tino-Sven Sušić|Sušić]])
+| thuisspeler9         =[[Peter van Ooijen|Van Ooijen]]
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]]
+| thuisspeler11        =[[Patrick Joosten|Joosten]]
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Josimar Lima|Lima]], [[Damian van Bruggen|Van Bruggen]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]], [[Jay-Roy Grot|Grot]], [[Yahcuroo Roemer|Roemer]]
+| uitspeler1         =[[David Jensen|Jensen]]
+| uitspeler2         =[[Sean Klaiber|Klaiber]]
+| uitspeler3         =[[Timo Letschert|Letschert]]
+| uitspeler4         =[[Willem Janssen (voetballer)|Janssen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5         =[[Nicolas Gavory|Gavory]]
+| uitspeler6         =[[Riechedly Bazoer|Bazoer]]
+| uitspeler7         =[[Joris van Overeem|Van Overeem]] {{Wissel uit-in|75}} [[Rico Strieder|Strieder]])
+| uitspeler8         =[[Simon Gustafson|Gustafson]] {{Wissel uit-in|81}} [[Urby Emanuelson|Emanuelson]])
+| uitspeler9         =[[Gyrano Kerk|Kerk]]
+| uitspeler10        =[[Sander van de Streek|Van de Streek]]
+| uitspeler11        =[[Jean-Christophe Bahebeck|Bahebeck]] {{Wissel uit-in|75}} [[Michiel Kramer|Kramer]])
+| reservebankuitploeg=[[Nick Marsman|Marsman]], [[Mark van der Maarel|Van der Maarel]], [[Leon Guwara|Guwara]], [[Othman Boussaid|Boussaid]], [[Lukas Görtler|Görtler]], [[Nick Venema|Venema]]
+}}
+
+Speelronde 29:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />7 april 2019, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Feyenoord]]
+| ruststand            =0-1
+| eindstand            =0-3
+| stadion              =[[Covebo Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =8.000
+| scheidsrechter       =Arbiter: [[Siemen Mulder|S. Mulder]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|24}} [[Sam Larsson|Larsson]]<br />{{Goal|72}} [[Nicolai Jørgensen|Jørgensen]]<br />{{Goal|90}} [[Tyrell Malacia|Malacia]]
+| bijzonderheden       =
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Moreno Rutten|Rutten]]
+| thuisspeler3         =[[Nils Röseler|Röseler]]
+| thuisspeler4         =[[Christian Kum|Kum]] {{Wissel uit-in|46}} [[Damian van Bruggen|Van Bruggen]])
+| thuisspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]]
+| thuisspeler6         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|78}} [[Johnatan Opoku|Opoku]])
+| thuisspeler7         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]]
+| thuisspeler9         =[[Patrick Joosten|Joosten]]
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]]
+| thuisspeler11        =[[Jay-Roy Grot|Grot]] {{Wissel uit-in|68}} [[Ralf Seuntjens|Seuntjens]])
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Josimar Lima|Lima]], [[Tristan Dekker|Dekker]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]], [[Yahcuroo Roemer|Roemer]]
+| uitspeler1         =[[Kenneth Vermeer|Vermeer]]
+| uitspeler2         =[[Cuco Martina|Martina]]
+| uitspeler3         =[[Eric Botteghin|Botteghin]]
+| uitspeler4         =[[Sven van Beek|Van Beek]]
+| uitspeler5         =[[Ridgeciano Haps|Haps]] {{Wissel uit-in|25}} [[Tyrell Malacia|Malacia]] {{Gele kaart|54|54}})
+| uitspeler6         =[[Jordy Clasie|Clasie]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|71}} [[Yassin Ayoub|Ayoub]])
+| uitspeler7         =[[Jens Toornstra|Toornstra]] {{Gele kaart|86|86}}
+| uitspeler8         =[[Tonny Vilhena|Vilhena]] 
+| uitspeler9         =[[Steven Berghuis|Berghuis]]
+| uitspeler10        =[[Nicolai Jørgensen|Jørgensen]] {{Wissel uit-in|83}} [[Dylan Vente|Vente]])
+| uitspeler11        =[[Sam Larsson|Larsson]]
+| reservebankuitploeg=[[Joris Delle|Delle]], [[Ramón ten Hove|Ten Hove]], [[Bart Nieuwkoop|Nieuwkoop]], [[Calvin Verdonk|Verdonk]], [[Jan-Arie van der Heijden|Van der Heijden]], [[Orkun Kökçü|Kökçü]], [[Luis Sinisterra|Sinisterra]]
+}}
+
+Speelronde 30:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />13 april 2019, 20:45
+| thuisploeg           =[[Fortuna Sittard]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =1-1
+| stadion              =[[Fortuna Sittard Stadion]], [[Sittard]]
+| toeschouwers         =9.511
+| scheidsrechter       =Arbiter: [[Christiaan Bax|Bax]]
+| doelpuntenthuis      =[[Andrija Novakovich|Novakovich]] {{Goal|11}}
+| doelpuntenuit        ={{Goal|81}} [[Jay-Roy Grot|Grot]]
+| bijzonderheden       =Doelpunt Fortuna Sittard in de 77e minuut afgekeurd na het raadplegen van de [[videoscheidsrechter]] (VAR). Volgens videoscheidsrechter [[Danny Makkelie]] stond [[Lazaros Lamprou|Lamprou]] daarbij [[Buitenspel (voetbal)|buitenspel]]. Competitiedebuut [[Josimar Lima]] namens VVV.
+| thuisspeler1         =[[Alexei Koșelev|Koșelev]]
+| thuisspeler2         =[[Calvin Mac-Intosch|Mac-Intosch]]
+| thuisspeler3         =[[Rubén Ramírez dos Ramos|Ramírez]] {{Gele kaart|22|22}}
+| thuisspeler4         =[[Kai Heerings|Heerings]]
+| thuisspeler5         =[[Michael Pinto|Pinto]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler6         =[[Ahmed El Messaoudi|El Messaoudi]]
+| thuisspeler7         =[[Andrija Balić|Balić]] 
+| thuisspeler8         =[[Jorrit Smeets|Smeets]] {{Gele kaart|84|84}}
+| thuisspeler9         =[[Lazaros Lamprou|Lamprou]] {{Wissel uit-in|86}} [[Djibril Dianessy|Dianessy]])
+| thuisspeler10        =[[Andrija Novakovich|Novakovich]]
+| thuisspeler11        =[[Mark Diemers|Diemers]]
+| reservebankthuisploeg=[[Rowen Koot|Koot]], [[Ažbe Jug|Jug]], [[Clint Essers|Essers]], [[Alessandro Ciranni|Ciranni]], [[Anthony Syhre|Syhre]], [[Marco Ospitalieri|Ospitalieri]], [[Amadou Ciss|Ciss]], [[Lars Hutten|Hutten]], [[Lisandro Semedo|Semedo]], [[Finn Stokkers|Stokkers]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Moreno Rutten|Rutten]]
+| uitspeler3         =[[Josimar Lima|Lima]] {{Wissel uit-in|80}} [[Damian van Bruggen|Van Bruggen]])
+| uitspeler4         =[[Nils Röseler|Röseler]]
+| uitspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]]
+| uitspeler6         =[[Evert Linthorst|Linthorst]] {{Wissel uit-in|71}} [[Jay-Roy Grot|Grot]])
+| uitspeler7         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|52|52}}
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|63}} [[Ralf Seuntjens|Seuntjens]])
+| uitspeler9         =[[Johnatan Opoku|Opoku]]
+| uitspeler10        =[[Peniel Mlapa|Mlapa]]
+| uitspeler11        =[[Patrick Joosten|Joosten]]
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Christian Kum|Kum]], [[Tristan Dekker|Dekker]], [[Evren Korkmaz|Korkmaz]], [[Peter van Ooijen|Van Ooijen]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]]
+}}
+
+Speelronde 31:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />20 april 2019, 20:45
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[BV De Graafschap|De Graafschap]]
+| ruststand            =1-1
+| eindstand            =4-1
+| stadion              =[[Covebo Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.545
+| scheidsrechter       =Arbiter: [[Serdar Gözübüyük|Gözübüyük]]
+| doelpuntenthuis      =[[Ralf Seuntjens|Seuntjens]] {{Goal|38}}<br />[[Peniel Mlapa|Mlapa]] {{Goal|55}}<br />[[Jay-Roy Grot|Grot]] {{Goal|58}}<br />[[Moreno Rutten|Rutten]] {{Goal|85}}
+| doelpuntenuit        ={{Goal|2}} [[Furdjel Narsingh|Narsingh]]
+| bijzonderheden       =[[Danny Post|Post]] geschorst vanwege 5e [[gele kaart]]. VVV verzekert zich dankzij deze zege van handhaving in de Eredivisie.
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Moreno Rutten|Rutten]]
+| thuisspeler3         =[[Nils Röseler|Röseler]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4         =[[Josimar Lima|Lima]] {{Wissel uit-in|19}} [[Christian Kum|Kum]])
+| thuisspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]]
+| thuisspeler6         =[[Damian van Bruggen|Van Bruggen]] {{Wissel uit-in|31}} [[Ralf Seuntjens|Seuntjens]])
+| thuisspeler7         =[[Peter van Ooijen|Van Ooijen]]
+| thuisspeler8         =[[Evert Linthorst|Linthorst]] {{Wissel uit-in|46}} [[Jay-Roy Grot|Grot]])
+| thuisspeler9         =[[Johnatan Opoku|Opoku]]
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]]
+| thuisspeler11        =[[Patrick Joosten|Joosten]]
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Tristan Dekker|Dekker]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Tino-Sven Sušić|Sušić]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]], [[Yahcuroo Roemer|Roemer]]
+| uitspeler1         =[[Nigel Bertrams|Bertrams]]
+| uitspeler2         =[[Leeroy Owusu|Owusu]]
+| uitspeler3         =[[Bart Straalman|Straalman]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Sven Nieuwpoort|S. Nieuwpoort]]
+| uitspeler5         =[[Jordy Tutuarima|Tutuarima]]
+| uitspeler6         =[[Javier Vet|Vet]] {{Wissel uit-in|72}} [[Fabian Serrarens|Serrarens]] {{Gele kaart|77|77}})
+| uitspeler7         =[[Youssef El Jebli|El Jebli]]
+| uitspeler8         =[[Azor Matusiwa|Matusiwa]]
+| uitspeler9         =[[Furdjel Narsingh|Narsingh]]
+| uitspeler10        =[[Charlison Benschop|Benschop]] {{Wissel uit-in|76}} [[Daryl van Mieghem|Van Mieghem]])
+| uitspeler11        =[[Delano Burgzorg|Burgzorg]] {{Wissel uit-in|59}} [[Nabil Bahoui|Bahoui]])
+| reservebankuitploeg=[[Hidde Jurjus|Jurjus]], [[Jordy Rondeel|Rondeel]], [[Lars Nieuwpoort|L. Nieuwpoort]], [[Ruben Ligeon|Ligeon]], [[Robert Klaasen|Klaasen]], [[Erik Bakker|Bakker]], [[Frank Olijve|Olijve]], [[Stefan Nijland|Nijland]]
+}}
+
+Speelronde 32:
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />23 april 2019, 19:45
+| thuisploeg           =[[sc Heerenveen]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =2-2
+| stadion              =[[Abe Lenstra Stadion]], [[Heerenveen (plaats)|Heerenveen]]
+| toeschouwers         =17.450
+| scheidsrechter       =Arbiter: [[Rob Dieperink|Dieperink]]
+| doelpuntenthuis      =[[Michel Vlap|Vlap]] {{Goal|27}}<br />[[Michel Vlap|Vlap]] {{Goal|75}}
+| doelpuntenuit        ={{Goal|56}} [[Jay-Roy Grot|Grot]]<br />{{Goal|89}} [[Sem Steijn|S. Steijn]]
+| bijzonderheden       =[[Ralf Seuntjens|Seuntjens]] disciplinair geschorst door de club.
+| thuisspeler1         =[[Warner Hahn|Hahn]]
+| thuisspeler2         =[[Doke Schmidt|Schmidt]]
+| thuisspeler3         =[[Daniel Høegh|Høegh]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4         =[[Kik Pierie|Pierie]]
+| thuisspeler5         =[[Lucas Woudenberg|Woudenberg]]
+| thuisspeler6         =[[Ben Rienstra|Rienstra]]
+| thuisspeler7         =[[Yuki Kobayashi|Kobayashi]] {{Wissel uit-in|67}} [[Stijn Schaars|Schaars]])
+| thuisspeler8         =[[Pelle van Amersfoort|Van Amersfoort]] {{Wissel uit-in|67}} [[Morten Thorsby|Thorsby]])
+| thuisspeler9         =[[Mitchell van Bergen|Van Bergen]]
+| thuisspeler10        =[[Sam Lammers|Lammers]]
+| thuisspeler11        =[[Michel Vlap|Vlap]]
+| reservebankthuisploeg=[[Filip Bednarek|Bednarek]], [[Trevor Doornbusch|Doornbusch]], [[Sherel Floranus|Floranus]], [[Andreas Skovgaard|Skovgaard]], [[Ibrahim Drešević|Drešević]], [[Jizz Hornkamp|Hornkamp]], [[Rodney Kongolo|Kongolo]], [[Nemanja Mihajlović|Mihajlović]], [[Dennis Johnsen|Johnsen]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Moreno Rutten|Rutten]]
+| uitspeler3         =[[Nils Röseler|Röseler]]
+| uitspeler4         =[[Christian Kum|Kum]]
+| uitspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]] {{Gele kaart|74|74}}
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler7         =[[Johnatan Opoku|Opoku]] {{Wissel uit-in|65}} [[Tristan Dekker|Dekker]])
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|81}} [[Sem Steijn|S. Steijn]])
+| uitspeler9         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|46}} [[Jay-Roy Grot|Grot]])
+| uitspeler10        =[[Peniel Mlapa|Mlapa]]
+| uitspeler11        =[[Patrick Joosten|Joosten]]
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Damian van Bruggen|Van Bruggen]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Simon Janssen|S. Janssen]], [[Yahcuroo Roemer|Roemer]]
+}}
+
+Speelronde 33:
+{{Tabel voetbalwedstrijd
+| datum                =zondag 12 mei 2019, 14:30
+| thuisploeg           =[[PEC Zwolle]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =2-4
+| stadion              =[[MAC³PARK stadion]], [[Zwolle]]
+| toeschouwers         =13.189
+| scheidsrechter       =Arbiter: [[Sander van der Eijk|Van der Eijk]]
+| doelpuntenthuis      =[[Lennart Thy|Thy]] {{Goal|43}}<br />[[Stanley Elbers|Elbers]] {{Goal|85}}
+| doelpuntenuit        ={{Goal|54}} [[Peniel Mlapa|Mlapa]]<br />{{Goal|57}} [[Peniel Mlapa|Mlapa]]<br />{{Goal|65}} [[Peter van Ooijen|Van Ooijen]]<br />{{Goal|75}} [[Peniel Mlapa|Mlapa]]
+| bijzonderheden       =Oorspronkelijk geprogrammeerd als 34e speelronde in de Eredivisie. De 33e speelronde is echter door de KNVB van 28 april verplaatst naar 15 mei om Ajax vanwege Champions League-verplichtingen lucht te geven in het volle speelschema.
+| thuisspeler1         =[[Diederik Boer|Boer]]
+| thuisspeler2         =[[Darryl Lachman|Lachman]] {{Wissel uit-in|75}} [[Ouasim Bouy|Bouy]])
+| thuisspeler3         =[[Sepp van den Berg|Van den Berg]]
+| thuisspeler4         =[[Yuta Nakayama|Nakayama]]
+| thuisspeler5         =[[Kenneth Paal|Paal]]
+| thuisspeler6         =[[Gustavo Hamer|Hamer]]
+| thuisspeler7         =[[Younes Namli|Namli]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Pelle Clement|Clement]] {{Wissel uit-in|68}} [[Stanley Elbers|Elbers]])
+| thuisspeler9         =[[Vito van Crooij|V. van Crooij]]
+| thuisspeler10        =[[Lennart Thy|Thy]]
+| thuisspeler11        =[[Mike van Duinen|Van Duinen]]
+| reservebankthuisploeg=[[Mickey van der Hart|Van der Hart]], [[Dean Bouzanis|Bouzanis]], [[Dico Koppers|Koppers]], [[Rick Dekker|Dekker]], [[Clint Leemans|Leemans]], [[Denis Genreau|Genreau]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]] {{Gele kaart|85|85}}
+| uitspeler2         =[[Moreno Rutten|Rutten]] {{Wissel uit-in|46}} [[Tristan Dekker|Dekker]])
+| uitspeler3         =[[Nils Röseler|Röseler]]
+| uitspeler4         =[[Christian Kum|Kum]] {{Wissel uit-in|83}} [[Damian van Bruggen|Van Bruggen]])
+| uitspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]]
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler7         =[[Tino-Sven Sušić|Sušić]]
+| uitspeler8         =[[Peter van Ooijen|Van Ooijen]]
+| uitspeler9         =[[Patrick Joosten|Joosten]]
+| uitspeler10        =[[Peniel Mlapa|Mlapa]] {{Wissel uit-in|90}} [[Axel Borgmann|Borgmann]])
+| uitspeler11        =[[Jay-Roy Grot|Grot]]
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Josimar Lima|Lima]], [[Evren Korkmaz|Korkmaz]], [[Johnatan Opoku|Opoku]], [[Evert Linthorst|Linthorst]], [[Sem Steijn|S. Steijn]]
+}}
+
+Speelronde 34:
+{{Tabel voetbalwedstrijd
+| datum                =woensdag 15 mei 2019, 19:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[SBV Vitesse|Vitesse]]
+| ruststand            =0-2
+| eindstand            =1-3
+| stadion              =[[Covebo Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.512
+| scheidsrechter       =Arbiter: [[Allard Lindhout|Lindhout]]
+| doelpuntenthuis      =[[Peter van Ooijen|Van Ooijen]] {{Goal|68}}
+| doelpuntenuit        ={{Goal|23}} [[Vjatsjeslav Karavajev|Karavajev]]<br />{{Goal|39}} [[Martin Ødegaard|Ødegaard]]<br />{{Goal|83}} [[Matúš Bero|Bero]]
+| bijzonderheden       =Oorspronkelijk geprogrammeerd voor de 33e speelronde in de Eredivisie op zondag 28 april 2019. De gehele speelronde is door de KNVB verplaatst om Ajax vanwege Champions League-verplichtingen lucht te geven in het volle speelschema.
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]] {{Wissel uit-in|20}} [[Delano van Crooij|D. van Crooij]])
+| thuisspeler2         =[[Tristan Dekker|Dekker]] {{Wissel uit-in|46}} [[Evert Linthorst|Linthorst]])
+| thuisspeler3         =[[Nils Röseler|Röseler]]
+| thuisspeler4         =[[Damian van Bruggen|Van Bruggen]]
+| thuisspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]]
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Peter van Ooijen|Van Ooijen]]
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|69}} [[Johnatan Opoku|Opoku]])
+| thuisspeler9         =[[Patrick Joosten|Joosten]]
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]]
+| thuisspeler11        =[[Jay-Roy Grot|Grot]]
+| reservebankthuisploeg=[[Bram Verbong|Verbong]], [[Josimar Lima|Lima]], [[Axel Borgmann|Borgmann]], [[Evren Korkmaz|Korkmaz]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]]
+| uitspeler1         =[[Remko Pasveer|Pasveer]]
+| uitspeler2         =[[Vjatsjeslav Karavajev|Karavajev]]
+| uitspeler3         =[[Danilho Doekhi|Doekhi]]
+| uitspeler4         =[[Maikel van der Werff|Van der Werff]]
+| uitspeler5         =[[Max Clark|Clark]]
+| uitspeler6         =[[Martin Ødegaard|Ødegaard]]
+| uitspeler7         =[[Thulani Serero|Serero]]
+| uitspeler8         =[[Navarone Foor|Foor]]
+| uitspeler9         =[[Alexander Büttner|Büttner]] {{Wissel uit-in|68}} [[Matúš Bero|Bero]])
+| uitspeler10        =[[Thomas Buitink|Buitink]] {{Wissel uit-in|46}} [[Tim Matavž|Matavž]])
+| uitspeler11        =[[Bryan Linssen|Linssen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|85}} [[Oussama Darfalou|Darfalou]])
+| reservebankuitploeg=[[Eduardo Carvalho|Eduardo]], [[Rasmus Thelander|Thelander]], [[Jake Clarke-Salter|Clarke-Salter]], [[Mukhtar Ali|Ali]], [[Roy Beerens|Beerens]], [[Richie Musaba|Musaba]], [[Mohammed Dauda|Dauda]]
+}}
+
+=== [[KNVB beker]] ===
+{{Zie hoofdartikel|KNVB beker 2018/19 (mannen)}}
+
+Eerste ronde:
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag 25 september 2018, 19:45
+| thuisploeg           =[[RKVV Westlandia]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =0-3
+| stadion              =Sportpark De Hoge Bomen, [[Naaldwijk]]
+| toeschouwers         =2.250
+| scheidsrechter       =Arbiter: [[Ingmar Oostrom|Oostrom]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|25}} [[Martin Samuelsen|Samuelsen]]<br />{{Goal|56}} [[Martin Samuelsen|Samuelsen]]<br />{{Goal|65}} [[Christian Kum|Kum]]
+| bijzonderheden       =Debuut [[Simon Janssen]], [[Sem Steijn]] en [[Yahcuroo Roemer]] namens VVV in een officiële wedstrijd.
+| thuisspeler1         =[[Edgar Leerdam|Leerdam]]
+| thuisspeler2         =[[Mitchel Jacobs|Jacobs]]
+| thuisspeler3         =[[Nigel Ogidi Nwankwo|Nwankwo]]
+| thuisspeler4         =[[Marko van der Knaap|Van der Knaap]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Nick van Vliet|Van Vliet]]
+| thuisspeler6         =[[Mark van der Zalm|Van der Zalm]] {{Wissel uit-in|71}} [[Desley Bransen|Bransen]])
+| thuisspeler7         =[[Joshua Wadie|Wadie]] {{Wissel uit-in|71}} [[Sam Kloos|Kloos]] {{Gele kaart|77|77}})
+| thuisspeler8         =[[Jedsel Markes|Markes]] {{Gele kaart|39|39}}
+| thuisspeler9         =[[Brandon Tichem|Tichem]]
+| thuisspeler10        =[[Remon van Bochoven|Van Bochoven]] {{Wissel uit-in|67}} [[Yasin Mazlum|Mazlum]])
+| thuisspeler11        =[[Giovalli Serbony|Serbony]]
+| reservebankthuisploeg=[[Rowdy Janssen|Janssen]], [[Christoff Dias de Oliveira|Dias de Oliveira]], [[Kelvin Vissers|Vissers]], [[Adnan Bajić|Bajić]]
+| uitspeler1         =[[Delano van Crooij|D. van Crooij]]
+| uitspeler2         =[[Tristan Dekker|Dekker]]
+| uitspeler3         =[[Damian van Bruggen|Van Bruggen]]
+| uitspeler4         =[[Christian Kum|Kum]]
+| uitspeler5         =[[Axel Borgmann|Borgmann]]
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|81}} [[Sem Steijn|S. Steijn]])
+| uitspeler7         =[[Peter van Ooijen|Van Ooijen]]
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|74}} [[Simon Janssen|S. Janssen]] {{Gele kaart|90|90}})
+| uitspeler9         =[[Patrick Joosten|Joosten]] {{Wissel uit-in|87}} [[Yahcuroo Roemer|Roemer]])
+| uitspeler10        =[[Peniel Mlapa|Mlapa]]
+| uitspeler11        =[[Martin Samuelsen|Samuelsen]]
+| reservebankuitploeg=[[Lars Unnerstall|Unnerstall]], [[Bram Verbong|Verbong]], [[Moreno Rutten|Rutten]], [[Roel Janssen (voetballer, 1990)|R. Janssen]], [[Ralf Seuntjens|Seuntjens]], [[Johnatan Opoku|Opoku]], [[Jay-Roy Grot|Grot]], [[Nils Röseler|Röseler]], [[Evert Linthorst|Linthorst]]
+}}
+
+Tweede ronde:
+{{Tabel voetbalwedstrijd
+| datum                =woensdag 31 oktober 2018, 19:45
+| thuisploeg           =[[AZ (voetbalclub)|AZ]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =2-0
+| stadion              =[[AFAS Stadion]], [[Alkmaar]]
+| toeschouwers         =6.026
+| scheidsrechter       =Arbiter: [[Allard Lindhout|Lindhout]]
+| doelpuntenthuis      =[[Mats Seuntjens|Seuntjens]] {{Goal|46}}<br />[[Oussama Idrissi|Idrissi]] {{Goal|86}}<br />[[Calvin Stengs|Stengs]] {{penmis|90|90}}
+| doelpuntenuit        =
+| bijzonderheden       =[[Roel Janssen (voetballer, 1990)|R. Janssen]] geschorst (1e wedstrijd) vanwege directe [[rode kaart]] in de competitiewedstrijd FC Emmen - VVV.
+| thuisspeler1         =[[Marco Bizot|Bizot]]
+| thuisspeler2         =[[Jonas Svensson (voetballer)|Svensson]]
+| thuisspeler3         =[[Ron Vlaar|Vlaar]]
+| thuisspeler4         =[[Pantelis Hatzidiakos|Hatzidiakos]]
+| thuisspeler5         =[[Thomas Ouwejan|Ouwejan]]
+| thuisspeler6         =[[Fredrik Midtsjø|Midtsjø]]
+| thuisspeler7         =[[Guus Til|Til]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Teun Koopmeiners|Koopmeiners]]
+| thuisspeler9         =[[Albert Guðmundsson|Guðmundsson]] {{Wissel uit-in|82}} [[Ricardo van Rhijn|Van Rhijn]])
+| thuisspeler10        =[[Mats Seuntjens|Seuntjens]] {{Wissel uit-in|85}} [[Ferdy Druijf|Druijf]])
+| thuisspeler11        =[[Oussama Idrissi|Idrissi]] {{Wissel uit-in|89}} [[Calvin Stengs|Stengs]])
+| reservebankthuisploeg=[[Piet Velthuizen|Velthuizen]], [[Owen Wijndal|Wijndal]], [[Léon Bergsma|Bergsma]], [[Adam Maher|Maher]], [[Marko Vejinović|Vejinović]], [[Bjørn Johnsen|Johnsen]], [[Dorin Rotariu|Rotariu]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Moreno Rutten|Rutten]]
+| uitspeler3         =[[Nils Röseler|Röseler]]
+| uitspeler4         =[[Christian Kum|Kum]] {{Wissel uit-in|66}} [[Peniel Mlapa|Mlapa]])
+| uitspeler5         =[[Axel Borgmann|Borgmann]]
+| uitspeler6         =[[Damian van Bruggen|Van Bruggen]]
+| uitspeler7         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler8         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|79}} [[Johnatan Opoku|Opoku]])
+| uitspeler9         =[[Jay-Roy Grot|Grot]]
+| uitspeler10        =[[Patrick Joosten|Joosten]] {{Wissel uit-in|66}} [[Ralf Seuntjens|Seuntjens]])
+| uitspeler11        =[[Martin Samuelsen|Samuelsen]]
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Jerold Promes|Promes]], [[Evren Korkmaz|Korkmaz]], [[Stan van Dijck|Van Dijck]], [[Evert Linthorst|Linthorst]], [[Tino-Sven Sušić|Sušić]], [[Sem Steijn|S. Steijn]], [[Yahcuroo Roemer|Roemer]]
+}}
+
+== Oefenwedstrijden ==
+=== Voorbereiding ===
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag 30 juni 2018, 16:00
+| thuisploeg           =[[SV Blerick]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-2
+| eindstand            =0-10
+| stadion              =Sportpark "'t Saorbrook", [[Blerick]]
+| toeschouwers         =300
+| scheidsrechter       =
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|28}} [[Sem Steijn|S. Steijn]]<br />{{Goal|38}} [[Clint Leemans|Leemans]]<br />{{Goal|57}} [[Simon Janssen|S. Janssen]]<br />{{Goal|58}} [[Peniel Mlapa|Mlapa]]<br />{{Goal|65}} [[Peniel Mlapa|Mlapa]]<br />{{Goal|66}} [[Peniel Mlapa|Mlapa]]<br />{{Goal|73}} [[Moreno Rutten|Rutten]]<br />{{Goal|75}} [[Paul Wienhoven|Wienhoven]]<br />{{Goal|76}} [[Peniel Mlapa|Mlapa]]<br />{{Goal|83}} [[Moreno Rutten|Rutten]]
+| bijzonderheden       =
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]] {{Wissel uit-in|46}} [[Bram Verbong|Verbong]])
+| uitspeler2         =[[Tristan Dekker|Dekker]] {{Wissel uit-in|46}} [[Stan van Dijck|Van Dijck]])
+| uitspeler3         =[[Jerold Promes|Promes]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Nils Röseler|Röseler]])
+| uitspeler4         =[[Evren Korkmaz|Korkmaz]] {{Wissel uit-in|46}} [[Christian Kum|Kum]])
+| uitspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]] {{Wissel uit-in|46}} [[Leroy Labylle|Labylle]])
+| uitspeler6         =[[Evert Linthorst|Linthorst]] {{Wissel uit-in|46}} [[Damian van Bruggen|Van Bruggen]])
+| uitspeler7         =[[Clint Leemans|Leemans]] {{Wissel uit-in|46}} [[Moreno Rutten|Rutten]])
+| uitspeler8         =[[Sem Steijn|S. Steijn]] {{Wissel uit-in|46}} [[Simon Janssen|S. Janssen]])
+| uitspeler9         =[[Vito van Crooij|V. van Crooij]] {{Wissel uit-in|46}} [[Yahcuroo Roemer|Roemer]])
+| uitspeler10        =[[Ralf Seuntjens|Seuntjens]] {{Wissel uit-in|46}} [[Peniel Mlapa|Mlapa]])
+| uitspeler11        =[[Aaron Bastiaans|Bastiaans]] {{Wissel uit-in|46}} [[Paul Wienhoven|Wienhoven]])
+| reservebankuitploeg=
+}}
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag 3 juli 2018, 19:30
+| thuisploeg           =[[Sparta '18]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-4
+| eindstand            =0-7
+| stadion              =Sportpark "'t Spansel", [[Sevenum]]
+| toeschouwers         =750
+| scheidsrechter       =Arbiter: [[Reinold Wiedemeijer|Wiedemeijer]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{penmis|18|18}} [[Vito van Crooij|V. van Crooij]]<br />{{Goal|24}} [[Vito van Crooij|V. van Crooij]]<br />{{Goal|31}} [[Paul Wienhoven|Wienhoven]]<br />{{Goal|33}} [[Jerold Promes|Promes]]<br />{{Goal|45}} [[Ralf Seuntjens|Seuntjens]]<br />{{Goal|53}} [[Evert Linthorst|Linthorst]]<br />{{Goal|62}} [[Aaron Bastiaans|Bastiaans]]<br />{{Goal|89}} [[Evert Linthorst|Linthorst]]
+| bijzonderheden       =Bij Sparta '18 speelt gastspeler [[Royston Drenthe]] na rust een kwartier mee.
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1         =[[Delano van Crooij|D. van Crooij]] {{Wissel uit-in|46}} [[Bram Verbong|Verbong]])
+| uitspeler2         =[[Stan van Dijck|Van Dijck]] {{Wissel uit-in|46}} [[Tristan Dekker|Dekker]])
+| uitspeler3         =[[Jerold Promes|Promes]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Nils Röseler|Röseler]])
+| uitspeler4         =[[Christian Kum|Kum]] {{Wissel uit-in|46}} [[Evren Korkmaz|Korkmaz]])
+| uitspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]] {{Wissel uit-in|46}} [[Leroy Labylle|Labylle]])
+| uitspeler6         =[[Damian van Bruggen|Van Bruggen]] {{Wissel uit-in|46}} [[Evert Linthorst|Linthorst]])
+| uitspeler7         =[[Moreno Rutten|Rutten]] {{Wissel uit-in|46}} [[Clint Leemans|Leemans]])
+| uitspeler8         =[[Justin Coenen|Coenen]] {{Wissel uit-in|46}} [[Sem Steijn|S. Steijn]])
+| uitspeler9         =[[Vito van Crooij|V. van Crooij]] {{Wissel uit-in|46}} [[Yahcuroo Roemer|Roemer]])
+| uitspeler10        =[[Ralf Seuntjens|Seuntjens]] {{Wissel uit-in|46}} [[Peniel Mlapa|Mlapa]])
+| uitspeler11        =[[Paul Wienhoven|Wienhoven]] {{Wissel uit-in|46}} [[Aaron Bastiaans|Bastiaans]])
+| reservebankuitploeg  =
+}}
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag 7 juli 2018, 16:00
+| thuisploeg           =[[VV Veritas]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-4
+| eindstand            =1-7
+| stadion              =Sportpark "Breierein", [[Neeritter]]
+| toeschouwers         =250
+| scheidsrechter       =Arbiter: [[Bert Verstappen|Verstappen]]
+| doelpuntenthuis      =[[Tim Dierkx|Dierx]] {{Goal|26}}
+| doelpuntenuit        ={{Goal|13}} [[Clint Leemans|Leemans]]<br />{{Goal|14}} [[Jay-Roy Grot|Grot]]<br />{{Goal|23}} [[Peniel Mlapa|Mlapa]]<br />{{Goal|30}} [[Jay-Roy Grot|Grot]]<br />{{Goal|41}} [[Clint Leemans|Leemans]]<br />{{Goal|49}} [[Peniel Mlapa|Mlapa]]<br />{{Goal|56}} [[Peniel Mlapa|Mlapa]]
+| bijzonderheden       =[[Kylian Hazard|Hazard]] en [[Idrissa Touré|Touré]] spelen op proef mee.
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Moreno Rutten|Rutten]] {{Wissel uit-in|60}} [[Stan van Dijck|Van Dijck]])
+| uitspeler3         =[[Nils Röseler|Röseler]] {{Wissel uit-in|60}} [[Jerold Promes|Promes]])
+| uitspeler4         =[[Christian Kum|Kum]] {{Wissel uit-in|60}} [[Simon Janssen|S. Janssen]])
+| uitspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]] {{Wissel uit-in|60}} [[Leroy Labylle|Labylle]])
+| uitspeler6         =[[Clint Leemans|Leemans]] {{Wissel uit-in|60}} [[Idrissa Touré|Touré]])
+| uitspeler7         =[[Ralf Seuntjens|Seuntjens]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Sem Steijn|S. Steijn]])
+| uitspeler8         =[[Damian van Bruggen|Van Bruggen]] {{Wissel uit-in|60}} [[Evert Linthorst|Linthorst]])
+| uitspeler9         =[[Vito van Crooij|V. van Crooij]] {{Wissel uit-in|46}} [[Kylian Hazard|Hazard]])
+| uitspeler10        =[[Peniel Mlapa|Mlapa]] {{Wissel uit-in|60}} [[Paul Wienhoven|Wienhoven]])
+| uitspeler11        =[[Jay-Roy Grot|Grot]] {{Wissel uit-in|60}} [[Yahcuroo Roemer|Roemer]])
+| reservebankuitploeg=
+}}
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag 10 juli 2018, 18:00
+| thuisploeg           =[[SVEB]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-9
+| eindstand            =0-16
+| stadion              =Sportpark "'t Venneke", [[Broekhuizenvorst]]
+| toeschouwers         =400
+| scheidsrechter       =Arbiter: [[Jos Peeters (scheidsrechter)|Peeters]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|1}} [[Jay-Roy Grot|Grot]]<br />{{Goal|7}} [[Moreno Rutten|Rutten]]<br />{{Goal|10}} [[Peniel Mlapa|Mlapa]]<br />{{Goal|12}} [[Peniel Mlapa|Mlapa]]<br />{{Goal|15}} [[Peniel Mlapa|Mlapa]]<br />{{Goal|16}} [[Jay-Roy Grot|Grot]]<br />{{Goal|28}} [[Tino-Sven Sušić|Sušić]]<br />{{Goal|31}} [[Tino-Sven Sušić|Sušić]]<br />{{Goal|36}} [[Kylian Hazard|Hazard]]<br />{{Goal|48}} [[Clint Leemans|Leemans]]<br />{{Goal|49}} [[Clint Leemans|Leemans]]<br />{{Goal|50}} [[Kylian Hazard|Hazard]]<br />{{Goal|54}} [[Clint Leemans|Leemans]]<br />{{Goal|64}} [[Clint Leemans|Leemans]]<br />{{Goal|67}} [[Clint Leemans|Leemans]]<br />{{Goal|77}} [[Kylian Hazard|Hazard]]
+| bijzonderheden       =[[Kylian Hazard|Hazard]] speelt op proef mee.
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1         =[[Delano van Crooij|D. van Crooij]]
+| uitspeler2         =[[Christian Kum|Kum]]
+| uitspeler3         =[[Jerold Promes|Promes]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Nils Röseler|Röseler]] {{Wissel uit-in|77}} [[Stan van Dijck|Van Dijck]])
+| uitspeler5         =[[Leroy Labylle|Labylle]]
+| uitspeler6         =[[Moreno Rutten|Rutten]] {{Wissel uit-in|77}} [[Simon Janssen|S. Janssen]])
+| uitspeler7         =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|46}} [[Clint Leemans|Leemans]])
+| uitspeler8         =[[Damian van Bruggen|Van Bruggen]] {{Wissel uit-in|77}} [[Sem Steijn|S. Steijn]])
+| uitspeler9         =[[Kylian Hazard|Hazard]]
+| uitspeler10        =[[Peniel Mlapa|Mlapa]] {{Wissel uit-in|60}} [[Roel Janssen (voetballer, 1990)|R. Janssen]])
+| uitspeler11        =[[Jay-Roy Grot|Grot]] {{Wissel uit-in|70}} [[Yahcuroo Roemer|Roemer]])
+| reservebankuitploeg=[[Lars Unnerstall|Unnerstall]], [[Bram Verbong|Verbong]]
+}}
+{{Tabel voetbalwedstrijd
+| datum                =woensdag 18 juli 2018, 19:30
+| thuisploeg           =[[RKSV Wittenhorst]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =0-1
+| stadion              =Sportpark "Ter Horst", [[Horst (Limburg)|Horst]]
+| toeschouwers         =1.300
+| scheidsrechter       =Arbiter: [[Nick Tunnissen|Tunnissen]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|71}} [[Christian Kum|Kum]]
+| bijzonderheden       =[[Jerome Kiesewetter|Kiesewetter]] speelt op proef mee. Ook de meetrainende, contractloze [[Torino Hunte|Hunte]] krijgt speeltijd.
+| thuisspeler1         =[[Sjors Witt|Witt]]
+| thuisspeler2         =[[Dirk Scheres|Scheres]]
+| thuisspeler3         =[[Marco Daniëls|Daniëls]]
+| thuisspeler4         =[[Michiel Hanssen|Hanssen]]
+| thuisspeler5         =[[Joreno van de Ven|Van de Ven]]
+| thuisspeler6         =[[Willem Heijnen|Heijnen]]
+| thuisspeler7         =[[Daan Hendriks|Hendriks]]
+| thuisspeler8         =[[Bart Spreeuwenberg|Spreeuwenberg]]
+| thuisspeler9         =[[Bart Zanders|B. Zanders]]
+| thuisspeler10        =[[Tom Zanders|T. Zanders]]
+| thuisspeler11        =[[Jimmie Janssen|Janssen]]
+| reservebankthuisploeg=[[Stef Tissen|Tissen]], [[Joost Wijnhoven|Wijnhoven]], [[Joep Beurskens|J. Beurskens]], [[Rob Zanders|R. Zanders]], [[Joost van Rensch|Van Rensch]], [[Giel Beurskens|G. Beurskens]]
+| uitspeler1         =[[Delano van Crooij|D. van Crooij]]
+| uitspeler2         =[[Tristan Dekker|Dekker]] {{Gele kaart|40|40}} {{Wissel uit-in|46}} [[Nils Röseler|Röseler]])
+| uitspeler3         =[[Jerold Promes|Promes]]
+| uitspeler4         =[[Christian Kum|Kum]]
+| uitspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]] {{Wissel uit-in|80}} [[Leroy Labylle|Labylle]])
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Damian van Bruggen|Van Bruggen]])
+| uitspeler7         =[[Moreno Rutten|Rutten]] {{Wissel uit-in|46}} [[Sem Steijn|S. Steijn]])
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]]
+| uitspeler9         =[[Jerome Kiesewetter|Kiesewetter]] {{Wissel uit-in|46}} [[Yahcuroo Roemer|Roemer]])
+| uitspeler10        =[[Peniel Mlapa|Mlapa]]
+| uitspeler11        =[[Jay-Roy Grot|Grot]] {{Wissel uit-in|70}} [[Torino Hunte|Hunte]])
+| reservebankuitploeg= [[Bram Verbong|Verbong]], [[Evren Korkmaz|Korkmaz]], [[Stan van Dijck|Van Dijck]]
+}}
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag 21 juli 2018, 16:00
+| thuisploeg           =[[De Treffers]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =0-3
+| stadion              =Sportpark "Ter Horst", [[Horst (Limburg)|Horst]]
+| toeschouwers         =450
+| scheidsrechter       =
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|42}} [[Moreno Rutten|Rutten]]<br />{{Goal|47}} [[Damian van Bruggen|Van Bruggen]]<br />{{Goal|56}} [[Jay-Roy Grot|Grot]]
+| bijzonderheden       =[[Jerome Kiesewetter|Kiesewetter]] speelt op proef mee. Ook de meetrainende, contractloze [[Torino Hunte|Hunte]] krijgt speeltijd.
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Moreno Rutten|Rutten]]
+| uitspeler3         =[[Nils Röseler|Röseler]] {{Wissel uit-in|83}} [[Evren Korkmaz|Korkmaz]])
+| uitspeler4         =[[Christian Kum|Kum]] {{Wissel uit-in|79}} [[Jerold Promes|Promes]])
+| uitspeler5         =[[Leroy Labylle|Labylle]]
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|68}} [[Tristan Dekker|Dekker]])
+| uitspeler7         =[[Damian van Bruggen|Van Bruggen]]
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|81}} [[Sem Steijn|S. Steijn]])
+| uitspeler9         =[[Jerome Kiesewetter|Kiesewetter]] {{Wissel uit-in|57}} [[Yahcuroo Roemer|Roemer]])
+| uitspeler10        =[[Jay-Roy Grot|Grot]]
+| uitspeler11        =[[Torino Hunte|Hunte]]
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Roel Janssen (voetballer, 1990)|R. Janssen]], [[Stan van Dijck|Van Dijck]]
+}}
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag 27 juli 2018, 19:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Twente]]
+| ruststand            =2-0
+| eindstand            =2-1
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =1.747
+| scheidsrechter       =Arbiter: [[Martin van den Kerkhof|Van den Kerkhof]]
+| doelpuntenthuis      =[[Tino-Sven Sušić|Sušić]] {{Goal|2|pen.}}<br />[[Jay-Roy Grot|Grot]] {{Goal|21}}
+| doelpuntenuit        ={{Goal|75}} [[Jari Oosterwijk|Oosterwijk]]
+| bijzonderheden       =VVV wint 15e editie [[Herman Teeuwen Memorial]].
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Moreno Rutten|Rutten]]
+| thuisspeler3         =[[Jerold Promes|Promes]]
+| thuisspeler4         =[[Nils Röseler|Röseler]]
+| thuisspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]]
+| thuisspeler6         =[[Damian van Bruggen|Van Bruggen]] {{Wissel uit-in|56}} [[Evert Linthorst|Linthorst]])
+| thuisspeler7         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|85}} [[Tristan Dekker|Dekker]])
+| thuisspeler9         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|61}} [[Yahcuroo Roemer|Roemer]])
+| thuisspeler10        =[[Jay-Roy Grot|Grot]] {{Wissel uit-in|74}} [[Leroy Labylle|Labylle]])
+| thuisspeler11        =[[Martin Samuelsen|Samuelsen]]
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Christian Kum|Kum]], [[Evren Korkmaz|Korkmaz]], [[Stan van Dijck|Van Dijck]], [[Simon Janssen|S. Janssen]], [[Sem Steijn|S. Steijn]]
+| uitspeler1         =[[Joël Drommel|Drommel]]
+| uitspeler2         =[[Jeroen van der Lely|Van der Lely]] {{Wissel uit-in|78}} [[Mats Wieffer|Wieffer]])
+| uitspeler3         =[[Peet Bijen|Bijen]] {{Wissel uit-in|78}} [[Lukas Browning Lagerfeldt|Browning Lagerfeldt]])
+| uitspeler4         =[[Xandro Schenk|Schenk]] {{Wissel uit-in|60}} [[Joel Felix|Felix]])
+| uitspeler5         =[[Michaël Maria|Maria]] {{Wissel uit-in|78}} [[Redouan Taha|Taha]])
+| uitspeler6         =[[Wout Brama|Brama]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|78}} [[Jelle van der Heyden|Van der Heyden]])
+| uitspeler7         =[[Matthew Smith (voetballer)|Smith]] {{Wissel uit-in|60}} [[Alexander Laukart|Laukart]])
+| uitspeler8         =[[Tim Hölscher|Hölscher]] {{Wissel uit-in|78}} [[Rashaan Fernandes|Fernandes]])
+| uitspeler9         =[[Rashaan Fernandes|Fernandes]] {{Wissel uit-in|60}} [[Jari Oosterwijk|Oosterwijk]])
+| uitspeler10        =[[Ulrich Bapoh|Bapoh]] {{Wissel uit-in|78}} [[Ramiz Zerrouki|Zerrouki]])
+| uitspeler11        =[[Ryan Trotman|Trotman]] {{Wissel uit-in|60}} [[Jonatan Frimann|Frimann]])
+| reservebankuitploeg=[[Nick Hengelman|Hengelman]], [[Jeffrey de Lange|De Lange]]
+}}
+{{Tabel voetbalwedstrijd
+| datum                =maandag 30 juli 2018, 18:30
+| thuisploeg           ={{DE-VLAG}} [[Werder Bremen]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =1-1
+| stadion              =Heinz-Dettmer-Stadion, {{DE-VLAG}} [[Lohne (Oldenburg)|Lohne]]
+| toeschouwers         =2.815
+| scheidsrechter       =Arbiter: [[Franz Bokop|Bokop]]
+| doelpuntenthuis      =[[Martin Harnik|Harnik]] {{Goal|23}}
+| doelpuntenuit        ={{Goal|50}} [[Martin Samuelsen|Samuelsen]]
+| bijzonderheden       =
+| thuisspeler1         =[[Jiří Pavlenka|Pavlenka]] {{Wissel uit-in|46}} [[Luca Plogmann|Plogmann]])
+| thuisspeler2         =[[Marco Friedl|Friedl]] {{Wissel uit-in|70}} [[Jan-Niklas Beste|Beste]])
+| thuisspeler3         =[[Niklas Moisander|Moisander]] {{Gele kaart|56|56}}
+| thuisspeler4         =[[Miloš Veljković|Veljković]] {{Wissel uit-in|46}} [[Sebastian Langkamp|Langkamp]])
+| thuisspeler5         =[[Theodor Gebre Selassie|Gebre Selassie]]
+| thuisspeler6         =[[Philipp Bargfrede|Bargfrede]]
+| thuisspeler7         =[[Milot Rashica|Rashica]] {{Wissel uit-in|46}} [[Florian Kainz|Kainz]] {{Gele kaart|90|90}})
+| thuisspeler8         =[[Davy Klaassen|Klaassen]] {{Wissel uit-in|70}} [[Johannes Eggestein|J. Eggestein]])
+| thuisspeler9         =[[Maximilian Eggestein|M. Eggestein]]
+| thuisspeler10        =[[Martin Harnik|Harnik]] {{Wissel uit-in|29}} [[Yuya Osako|Osako]])
+| thuisspeler11        =[[Max Kruse|Kruse]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|70}} [[Claudio Pizarro|Pizarro]])
+| reservebankthuisploeg=[[Felix Beijmo|Beijmo]], [[Jean-Manuel Mbom|Mbom]], [[Thore Jacobsen|Jacobsen]]
+| uitspeler1         =[[Lars Unnerstall|Unnerstall]]
+| uitspeler2         =[[Tristan Dekker|Dekker]] {{Wissel uit-in|84}} [[Evren Korkmaz|Korkmaz]])
+| uitspeler3         =[[Jerold Promes|Promes]] {{Wissel uit-in|87}} [[Simon Janssen|S. Janssen]])
+| uitspeler4         =[[Nils Röseler|Röseler]]
+| uitspeler5         =[[Christian Kum|Kum]] {{Wissel uit-in|84}} [[Roel Janssen (voetballer, 1990)|R. Janssen]])
+| uitspeler6         =[[Moreno Rutten|Rutten]] {{Wissel uit-in|46}} [[Damian van Bruggen|Van Bruggen]])
+| uitspeler7         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Evert Linthorst|Linthorst]])
+| uitspeler8         =[[Tino-Sven Sušić|Sušić]]
+| uitspeler9         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|70}} [[Leroy Labylle|Labylle]])
+| uitspeler10        =[[Jay-Roy Grot|Grot]]
+| uitspeler11        =[[Martin Samuelsen|Samuelsen]]
+| reservebankuitploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Stan van Dijck|Van Dijck]], [[Sem Steijn|S. Steijn]], [[Yahcuroo Roemer|Roemer]]
+}}
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag 4 augustus 2018, 16:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Volendam]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =Sportpark "Dijckerhof", [[Reuver]]
+| toeschouwers         =700
+| scheidsrechter       =
+| doelpuntenthuis      =[[Yahcuroo Roemer|Roemer]] {{Goal|36}}<br />[[Tino-Sven Sušić|Sušić]] {{Goal|48}}
+| doelpuntenuit        =
+| bijzonderheden       =[[Axel Borgmann|Borgmann]] speelt op proef mee.
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Christian Kum|Kum]]
+| thuisspeler3         =[[Nils Röseler|Röseler]] {{Gele kaart|43|43}}
+| thuisspeler4         =[[Jerold Promes|Promes]] {{Wissel uit-in|77}} [[Tristan Dekker|Dekker]])
+| thuisspeler5         =[[Roel Janssen (voetballer, 1990)|R. Janssen]] {{Wissel uit-in|78}} [[Axel Borgmann|Borgmann]])
+| thuisspeler6         =[[Damian van Bruggen|Van Bruggen]]
+| thuisspeler7         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Evert Linthorst|Linthorst]] {{Wissel uit-in|33}} [[Yahcuroo Roemer|Roemer]])
+| thuisspeler9         =[[Tino-Sven Sušić|Sušić]]
+| thuisspeler10        =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|75}} [[Simon Janssen|S. Janssen]])
+| thuisspeler11        =[[Martin Samuelsen|Samuelsen]] {{Wissel uit-in|61}} [[Aaron Bastiaans|Bastiaans]])
+| reservebankthuisploeg=[[Delano van Crooij|D. van Crooij]], [[Bram Verbong|Verbong]], [[Evren Korkmaz|Korkmaz]], [[Stan van Dijck|Van Dijck]], [[Paul Wienhoven|Wienhoven]]
+| uitspeler1         =[[Mitchel Michaelis|Michaelis]]
+| uitspeler2         =[[Mohamed Betti|Betti]] {{Wissel uit-in|74}} [[Robin Schouten|R. Schouten]])
+| uitspeler3         =[[Marco Tol|M. Tol]]
+| uitspeler4         =[[Daan Klinkenberg|Klinkenberg]]
+| uitspeler5         =[[Paul Kok|Kok]] {{Wissel uit-in|71}} [[Ties Evers|Evers]])
+| uitspeler6         =[[Alex Plat|Plat]] {{Wissel uit-in|71}} [[Nick Runderkamp|Runderkamp]])
+| uitspeler7         =[[Nick Doodeman|Doodeman]] {{Wissel uit-in|28}} [[Martijn Kaars|Kaars]])
+| uitspeler8         =[[Gerry Vlak|G. Vlak]] {{Wissel uit-in|55}} [[Joey Veerman|Veerman]])
+| uitspeler9         =[[Enzo Stroo|Stroo]] {{Wissel uit-in|62}} [[Rodney Antwi|Antwi]])
+| uitspeler10        =[[Kevin Visser|Visser]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler11        =[[Anthony Berenstein|Berenstein]] {{Wissel uit-in|71}} [[Teije ten Den|Ten Den]])
+| reservebankuitploeg  =
+}}
+
+=== Tijdens het seizoen ===
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag 21 augustus 2018, 19:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             ={{DE-VLAG}} [[SC Union Nettetal]]
+| ruststand            =0-1
+| eindstand            =2-2
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =400
+| scheidsrechter       =Arbiter: [[Max Kok|Kok]]
+| doelpuntenthuis      =[[Sem Steijn|S. Steijn]] {{Goal|47}}<br />[[Aaron Bastiaans|Bastiaans]] {{Goal|83}}
+| doelpuntenuit        ={{Goal|44}} [[Dimitrios Touratzidis|Touratzidis]]<br />{{Goal|74}} [[Peter Popović|Popović]]
+| bijzonderheden       =
+| thuisspeler1         =[[Delano van Crooij|D. van Crooij]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler2         =[[Tristan Dekker|Dekker]]
+| thuisspeler3         =[[Damian van Bruggen|Van Bruggen]]
+| thuisspeler4         =[[Evren Korkmaz|Korkmaz]] {{Wissel uit-in|75}} [[Stan van Dijck|Van Dijck]])
+| thuisspeler5         =[[Axel Borgmann|Borgmann]]
+| thuisspeler6         =[[Sem Steijn|S. Steijn]]
+| thuisspeler7         =[[Evert Linthorst|Linthorst]] {{Wissel uit-in|85}} [[Ramon de Wilde|De Wilde]])
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]]
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]]
+| thuisspeler10        =[[Johnatan Opoku|Opoku]]
+| thuisspeler11        =[[Simon Janssen|S. Janssen]] {{Wissel uit-in|80}} [[Aaron Bastiaans|Bastiaans]])
+| reservebankthuisploeg=[[Bram Verbong|Verbong]], [[Martijn Samson|Samson]], [[Sotirios Kokkinis|Kokkinis]]
+| uitspeler1           =
+| uitspeler2           =
+| uitspeler3           =
+| uitspeler4           =
+| uitspeler5           =
+| uitspeler6           =
+| uitspeler7           =
+| uitspeler8           =
+| uitspeler9           =
+| uitspeler10          =
+| uitspeler11          =
+| reservebankuitploeg  =
+}}
+{{Tabel voetbalwedstrijd
+| datum                =maandag 3 september 2018, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[VV Chevremont]]
+| ruststand            =1-0
+| eindstand            =7-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =
+| scheidsrechter       =Arbiter: [[Max Kok|Kok]]
+| doelpuntenthuis      =[[Peniel Mlapa|Mlapa]] {{Goal|1}}<br />[[Peniel Mlapa|Mlapa]] {{Goal|48}}<br />[[Joost Peeters|Peeters]] {{Goal|62}}<br />[[Tino-Sven Sušić|Sušić]] {{Goal|73}}<br />[[Joop Daniëls (voetballer, 2000)|Daniëls]] {{Goal|79}}<br />[[Joop Daniëls (voetballer, 2000)|Daniëls]] {{Goal|82}}<br />[[Tino-Sven Sušić|Sušić]] {{Goal|87|pen.}}
+| doelpuntenuit        = 
+| bijzonderheden       =
+| thuisspeler1         =[[Delano van Crooij|D. van Crooij]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler2         =[[Tristan Dekker|Dekker]]
+| thuisspeler3         =[[Evren Korkmaz|Korkmaz]]
+| thuisspeler4         =[[Stan van Dijck|Van Dijck]] {{Wissel uit-in|46}} [[Kay van de Vorst|Van de Vorst]])
+| thuisspeler5         =[[Axel Borgmann|Borgmann]]
+| thuisspeler6         =[[Damian van Bruggen|Van Bruggen]]
+| thuisspeler7         =[[Evert Linthorst|Linthorst]] {{Wissel uit-in|46}} [[Joost Peeters|Peeters]])
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]]
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|46}} [[Joshua Geurts|Geurts]])
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]] {{Wissel uit-in|68}} [[Kimbyze-Kimby Januário|Januário]])
+| thuisspeler11        =[[Patrick Joosten|Joosten]] {{Wissel uit-in|46}} [[Joop Daniëls (voetballer, 2000)|Daniëls]])
+| reservebankthuisploeg=[[Bram Verbong|Verbong]], [[Martijn Samson|Samson]], [[Simon Janssen|S. Janssen]]
+| uitspeler1           =
+| uitspeler2           =
+| uitspeler3           =
+| uitspeler4           =
+| uitspeler5           =
+| uitspeler6           =
+| uitspeler7           =
+| uitspeler8           =
+| uitspeler9           =
+| uitspeler10          =
+| uitspeler11          =
+| reservebankuitploeg  =
+}}
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag 18 september 2018, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Venlosche Boys]]
+| ruststand            =3-0
+| eindstand            =7-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =
+| scheidsrechter       =
+| doelpuntenthuis      =[[Martin Samuelsen|Samuelsen]] {{Goal|5}}<br />[[Jay-Roy Grot|Grot]] {{Goal|9}}<br />[[Jay-Roy Grot|Grot]] {{Goal|36}}<br />[[Martin Samuelsen|Samuelsen]] {{Goal|47}}<br />[[Jay-Roy Grot|Grot]] {{Goal|59}}<br />[[Simon Janssen|S. Janssen]] {{Goal|66}}<br />[[Sem Steijn|S. Steijn]] {{Goal|75}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[Delano van Crooij|D. van Crooij]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler2         =[[Tristan Dekker|Dekker]]
+| thuisspeler3         =[[Damian van Bruggen|Van Bruggen]]
+| thuisspeler4         =[[Christian Kum|Kum]] {{Wissel uit-in|64}} [[Simon Janssen|S. Janssen]])
+| thuisspeler5         =[[Axel Borgmann|Borgmann]]
+| thuisspeler6         =[[Sem Steijn|S. Steijn]] {{Wissel uit-in|80}} [[Yahcuroo Roemer|Roemer]])
+| thuisspeler7         =[[Evert Linthorst|Linthorst]] {{Wissel uit-in|80}} [[Aaron Bastiaans|Bastiaans]])
+| thuisspeler8         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|80}} [[Stan van Dijck|Van Dijck]])
+| thuisspeler9         =[[Patrick Joosten|Joosten]]
+| thuisspeler10        =[[Jay-Roy Grot|Grot]]
+| thuisspeler11        =[[Martin Samuelsen|Samuelsen]]
+| reservebankthuisploeg=[[Bram Verbong|Verbong]]
+| uitspeler1           =
+| uitspeler2           =
+| uitspeler3           =
+| uitspeler4           =
+| uitspeler5           =
+| uitspeler6           =
+| uitspeler7           =
+| uitspeler8           =
+| uitspeler9           =
+| uitspeler10          =
+| uitspeler11          =
+| reservebankuitploeg  =
+}}
+{{Tabel voetbalwedstrijd
+| datum                =woensdag 10 oktober 2018, 19:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[EVV (Echt)|EVV]]
+| ruststand            =0-0
+| eindstand            =0-1
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =
+| scheidsrechter       =
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|49}} [[Siem van Dijck|Van Dijck]]
+| bijzonderheden       =
+| thuisspeler1         =[[Delano van Crooij|D. van Crooij]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler2         =[[Tristan Dekker|Dekker]] {{Wissel uit-in|35}} [[Evert Linthorst|Linthorst]])
+| thuisspeler3         =[[Evren Korkmaz|Korkmaz]] {{Wissel uit-in|59}} [[Stan van Dijck|Van Dijck]])
+| thuisspeler4         =[[Roel Janssen (voetballer, 1990)|R. Janssen]]
+| thuisspeler5         =[[Axel Borgmann|Borgmann]] {{Wissel uit-in|86}} [[Joost Peeters|Peeters]])
+| thuisspeler6         =[[Peter van Ooijen|Van Ooijen]]
+| thuisspeler7         =[[Damian van Bruggen|Van Bruggen]]
+| thuisspeler8         =[[Simon Janssen|S. Janssen]]
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]]
+| thuisspeler10        =[[Patrick Joosten|Joosten]]
+| thuisspeler11        =[[Sem Steijn|S. Steijn]]
+| reservebankthuisploeg=[[Bram Verbong|Verbong]], [[Kay van de Vorst|Van de Vorst]]
+| uitspeler1         =[[Boyd Derksen|Derksen]]
+| uitspeler2         =[[Jorick Schilken|Schilken]] {{Wissel uit-in|46}} [[Demen Roumen|Roumen]])
+| uitspeler3         =[[Reno Kochanowski|Kochanowski]]
+| uitspeler4         =[[Rick Geenen|Geenen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|79}} [[Luc Tinnemans|Tinnemans]])
+| uitspeler5         =[[Remco Gielen]] {{Wissel uit-in|74}} [[Sil Hussenhoven|Hussenhoven]])
+| uitspeler6         =[[Omar Ramadhani|Ramadhani]]
+| uitspeler7         =[[Bart Dings|Dings]]
+| uitspeler8         =[[Roy Gielen]]
+| uitspeler9         =[[Siem van Dijck|Van Dijck]] {{Wissel uit-in|70}} [[Ahmet Yalçınkaya|Yalçınkaya]])
+| uitspeler10        =[[Jasko Džurlić|Džurlić]] {{Wissel uit-in|63}} [[Jordi Beelen|Beelen]])
+| uitspeler11        =[[Jeffrey Rijkers|Rijkers]] {{Wissel uit-in|46}} [[Shaquille Simmons|Simmons]])
+| reservebankuitploeg=[[Michel Vercruysse|Vercruysse]]
+}}
+{{Tabel voetbalwedstrijd
+| datum                =woensdag<br />14 november 2018, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[BV De Graafschap|De Graafschap]]
+| ruststand            =1-1
+| eindstand            =1-4
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =
+| scheidsrechter       =
+| doelpuntenthuis      =[[Martin Samuelsen|Samuelsen]] {{Goal|13}}
+| doelpuntenuit        ={{Goal|39}} [[Erik Bakker|Bakker]]<br />{{Goal|59}} [[Jordy Tutuarima|Tutuarima]] <br />{{Goal|75}} [[Stefan Nijland|Nijland]] <br />{{Goal|90}} [[Jordy Thomassen|Thomassen]]
+| bijzonderheden       =
+| thuisspeler1         =[[Delano van Crooij|D. van Crooij]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler2         =[[Christian Kum|Kum]]
+| thuisspeler3         =[[Damian van Bruggen|Van Bruggen]]
+| thuisspeler4         =[[Simon Janssen|S. Janssen]] {{Wissel uit-in|85}} [[Evren Korkmaz|Korkmaz]])
+| thuisspeler5         =[[Axel Borgmann|Borgmann]]
+| thuisspeler6         =[[Evert Linthorst|Linthorst]]
+| thuisspeler7         =[[Sem Steijn|S. Steijn]]
+| thuisspeler8         =[[Peter van Ooijen|Van Ooijen]]
+| thuisspeler9         =[[Aaron Bastiaans|Bastiaans]]
+| thuisspeler10        =[[Martin Samuelsen|Samuelsen]]
+| thuisspeler11        =[[Patrick Joosten|Joosten]]
+| reservebankthuisploeg=[[Bram Verbong|Verbong]], [[Moreno Rutten|Rutten]], [[Ralf Seuntjens|Seuntjens]], [[Jay-Roy Grot|Grot]], [[Tino-Sven Sušić|Sušić]]
+| uitspeler1         =[[Hidde Jurjus|Jurjus]]
+| uitspeler2         =[[Leeroy Owusu|Owusu]] {{Wissel uit-in|60}} [[Myenty Abena|Abena]])
+| uitspeler3         =[[Sven Nieuwpoort|S. Nieuwpoort]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Ted van de Pavert|Van de Pavert]])
+| uitspeler4         =[[Bart Straalman|Straalman]]
+| uitspeler5         =[[Lars Nieuwpoort|L. Nieuwpoort]]
+| uitspeler6         =[[Jordy Tutuarima|Tutuarima]]
+| uitspeler7         =[[Robert Klaasen|Klaasen]] {{Wissel uit-in|60}} [[Javier Vet|Vet]])
+| uitspeler8         =[[Mohamed Hamdaoui|Hamdaoui]] {{Wissel uit-in|60}} [[Stefan Nijland|Nijland]])
+| uitspeler9         =[[Erik Bakker|Bakker]] {{Wissel uit-in|60}} [[Daryl van Mieghem|Van Mieghem]])
+| uitspeler10        =[[Furdjel Narsingh|Narsingh]] {{Wissel uit-in|77}} [[Erik Bakker|Bakker]])
+| uitspeler11        =[[Fabian Serrarens|Serrarens]] {{Wissel uit-in|46}} [[Jordy Thomassen|Thomassen]])
+| reservebankuitploeg=
+}}
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />12 januari 2019, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             ={{DE-VLAG}} [[FC Viktoria Köln 1904]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =612
+| scheidsrechter       =Arbiter: [[Robbert de Graaf|De Graaf]]
+| doelpuntenthuis      =[[Johnatan Opoku|Opoku]] {{Goal|28}}<br />[[Johnatan Opoku|Opoku]] {{Goal|67}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]] {{Wissel uit-in|46}} [[Delano van Crooij|D. van Crooij]])
+| thuisspeler2         =[[Tristan Dekker|Dekker]] {{Wissel uit-in|62}} [[Moreno Rutten|Rutten]])
+| thuisspeler3         =[[Jerold Promes|Promes]] {{Wissel uit-in|80}} [[Simon Janssen|S. Janssen]])
+| thuisspeler4         =[[Nils Röseler|Röseler]]
+| thuisspeler5         =[[Axel Borgmann|Borgmann]]
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|31}} [[Evert Linthorst|Linthorst]])
+| thuisspeler7         =[[Ralf Seuntjens|Seuntjens]]
+| thuisspeler8         =[[Tino-Sven Sušić|Sušić]] {{Wissel uit-in|69}} [[Damian van Bruggen|Van Bruggen]])
+| thuisspeler9         =[[Johnatan Opoku|Opoku]]
+| thuisspeler10        =[[Peniel Mlapa|Mlapa]]
+| thuisspeler11        =[[Jay-Roy Grot|Grot]] {{Wissel uit-in|46}} [[Martin Samuelsen|Samuelsen]])
+| reservebankthuisploeg=[[Bram Verbong|Verbong]], [[Evren Korkmaz|Korkmaz]], [[Sem Steijn|S. Steijn]]
+| uitspeler1         =[[Sebastian Patzler|Patzler]] {{Wissel uit-in|46}} [[Mark Depta|Depta]])
+| uitspeler2         =[[Patrick Koronkiewicz|Koronkiewicz]] {{Wissel uit-in|46}} [[Hajdar Shala|Shala]])
+| uitspeler3         =[[Jannis Fraundörfer|Fraundörfer]] {{Wissel uit-in|46}} [[Daniel Reiche|Reiche]])
+| uitspeler4         =[[Tobias Willers|Willers]] {{Wissel uit-in|46}} [[Stefano Maier|Maier]])
+| uitspeler5         =[[Fabian Baumgärtel|Baumgärtel]] {{Wissel uit-in|46}} [[Steffen Lang|Lang]])
+| uitspeler6         =[[Kai Klefisch|Klefisch]] {{Wissel uit-in|46}} [[Hamza Saghiri|Saghiri]])
+| uitspeler7         =[[Sebastian Wimmer|Wimmer]] {{Wissel uit-in|46}} [[Christian Derflinger|Derflinger]])
+| uitspeler8         =[[Mike Wunderlich|Wunderlich]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Dimitrios Popovits|Popovits]])
+| uitspeler9         =[[Marcel Gottschling|Gottschling]] {{Wissel uit-in|46}} [[Kevin Holzweiler|Holzweiler]])
+| uitspeler10        =[[Timm Golley|Golley]] {{Wissel uit-in|46}} [[Sven Kreyer|Kreyer]])
+| uitspeler11        =[[Albert Bunjaku|Bunjaku]] {{Wissel uit-in|46}} [[Yves Mfumu|Mfumu]])
+| reservebankuitploeg=[[Ron Meyer (voetballer)|Meyer]]
+}}
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />15 januari 2019, 19:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             ={{DE-VLAG}} [[SV Straelen]]
+| ruststand            =2-0
+| eindstand            =2-0
+| stadion              =[[Covebo Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =250
+| scheidsrechter       =Arbiter: [[Max Kok|Kok]]
+| doelpuntenthuis      =[[Martin Samuelsen|Samuelsen]] {{Goal|12}}<br />[[Martin Samuelsen|Samuelsen]] {{Goal|15|pen.}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[Lars Unnerstall|Unnerstall]]
+| thuisspeler2         =[[Tristan Dekker|Dekker]] {{Wissel uit-in|56}} [[Stan van Dijck|Van Dijck]])
+| thuisspeler3         =[[Damian van Bruggen|Van Bruggen]]
+| thuisspeler4         =[[Evren Korkmaz|Korkmaz]]
+| thuisspeler5         =[[Moreno Rutten|Rutten]] {{Wissel uit-in|62}} [[Kay van de Vorst|Van de Vorst]])
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|62}} [[Simon Janssen|S. Janssen]])
+| thuisspeler7         =[[Sem Steijn|S. Steijn]]
+| thuisspeler8         =[[Peter van Ooijen|Van Ooijen]]
+| thuisspeler9         =[[Martin Samuelsen|Samuelsen]]
+| thuisspeler10        =[[Jay-Roy Grot|Grot]]
+| thuisspeler11        =[[Patrick Joosten|Joosten]] {{Wissel uit-in|56}} [[Yahcuroo Roemer|Roemer]])
+| reservebankthuisploeg=[[Bram Verbong|Verbong]], [[Aaron Bastiaans|Bastiaans]], [[Paul Wienhoven|Wienhoven]]
+| uitspeler1           =
+| uitspeler2           =
+| uitspeler3           =
+| uitspeler4           =
+| uitspeler5           =
+| uitspeler6           =
+| uitspeler7           =
+| uitspeler8           =
+| uitspeler9           =
+| uitspeler10          =
+| uitspeler11          =
+| reservebankuitploeg  =
+}}
+{{Tabel voetbalwedstrijd
+| datum                =<s>dinsdag</s><br /><s>22 januari 2019, 19:30</s>
+| thuisploeg           =<s>[[VVV-Venlo]]</s>
+| uitploeg             =<s>[[SV Venray]]</s>
+| ruststand            =
+| eindstand            =
+| stadion              =<s>[[Covebo Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]</s>
+| toeschouwers         =
+| scheidsrechter       =
+| doelpuntenthuis      =
+| doelpuntenuit        =
+| bijzonderheden       = Afgelast vanwege [[sneeuwval]].
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1           =
+| uitspeler2           =
+| uitspeler3           =
+| uitspeler4           =
+| uitspeler5           =
+| uitspeler6           =
+| uitspeler7           =
+| uitspeler8           =
+| uitspeler9           =
+| uitspeler10          =
+| uitspeler11          =
+| reservebankuitploeg  =
+}}
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />12 februari 2019, 15:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Den Bosch]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[Covebo Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =
+| scheidsrechter       =
+| doelpuntenthuis      =[[Sem Steijn|S. Steijn]] {{Goal|24}}<br />[[Martin Samuelsen|Samuelsen]] {{Goal|54}}
+| doelpuntenuit        =
+| bijzonderheden       = 
+| thuisspeler1         =[[Delano van Crooij|D. van Crooij]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Bram Verbong|Verbong]])
+| thuisspeler2         =[[Tristan Dekker|Dekker]] {{Wissel uit-in|46}} [[Stan van Dijck|Van Dijck]])
+| thuisspeler3         =[[Damian van Bruggen|Van Bruggen]]
+| thuisspeler4         =[[Evren Korkmaz|Korkmaz]] {{Wissel uit-in|69}} [[Joël Roeffen|Roeffen]])
+| thuisspeler5         =[[Axel Borgmann|Borgmann]]
+| thuisspeler6         =[[Simon Janssen|S. Janssen]]
+| thuisspeler7         =[[Evert Linthorst|Linthorst]] {{Wissel uit-in|46}} [[Joop Daniëls (voetballer, 2000)|Daniëls]])
+| thuisspeler8         =[[Sem Steijn|S. Steijn]]
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]]
+| thuisspeler10        =[[Martin Samuelsen|Samuelsen]]
+| thuisspeler11        =[[Jay-Roy Grot|Grot]] {{Wissel uit-in|46}} [[Aaron Bastiaans|Bastiaans]])
+| reservebankthuisploeg=
+| uitspeler1           =[[Nick Leijten|Leijten]]
+| uitspeler2           =[[Nicolás Romat|Romat]]
+| uitspeler3           =[[Stefan Velkov|Velkov]] {{Wissel uit-in|46}} [[Leo Väisänen|Väisänen]])
+| uitspeler4           =[[Julián Marchioni|Marchioni]]
+| uitspeler5           =[[Jurich Carolina|Carolina]]
+| uitspeler6           =[[Sven Blummel|Blummel]] {{Wissel uit-in|46}} [[Mats Deijl|Deijl]])
+| uitspeler7           =[[Jens van Son|Van Son]]
+| uitspeler8           =[[Danny Holla|Holla]] {{Wissel uit-in|46}} [[Amine Khammas|Khammas]])
+| uitspeler9           =[[Imran Oulad Omar|Oulad Omar]]
+| uitspeler10          =[[Vincent Vermeij|Vermeij]] {{Wissel uit-in|46}} [[Rauno Sappinen|Sappinen]])
+| uitspeler11          =[[Jort van der Sande|Van der Sande]]
+| reservebankuitploeg  =[[Menno Heus|Heus]]
+}}
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />26 februari 2019, 19:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[SV Venray]]
+| ruststand            =1-0
+| eindstand            =6-0
+| stadion              =[[Covebo Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =
+| scheidsrechter       =
+| doelpuntenthuis      =[[Kay van de Vorst|Van de Vorst]] {{Goal|29}}<br />[[Simon Janssen|S. Janssen]] {{Goal|55}}<br />[[Stan van Dijck|Van Dijck]] {{Goal|60}}<br />[[Simon Janssen|S. Janssen]] {{Goal|70}}<br />[[Paul Wienhoven|Wienhoven]] {{Goal|77}}<br />[[Yahcuroo Roemer|Roemer]] {{Goal|90}}
+| doelpuntenuit        =
+| bijzonderheden       = 
+| thuisspeler1         =[[Bram Verbong|Verbong]]
+| thuisspeler2         =[[Tristan Dekker|Dekker]]
+| thuisspeler3         =[[Stan van Dijck|Van Dijck]]
+| thuisspeler4         =[[Evren Korkmaz|Korkmaz]] {{Wissel uit-in|46}} [[Joep Munsters|J. Munsters]])
+| thuisspeler5         =[[Axel Borgmann|Borgmann]]
+| thuisspeler6         =[[Simon Janssen|S. Janssen]]
+| thuisspeler7         =[[Johnatan Opoku|Opoku]]
+| thuisspeler8         =[[Kay van de Vorst|Van de Vorst]] {{Wissel uit-in|67}} [[Paul Wienhoven|Wienhoven]])
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]]
+| thuisspeler10        =[[Jay-Roy Grot|Grot]]
+| thuisspeler11        =[[Aaron Bastiaans|Bastiaans]]
+| reservebankthuisploeg=[[Jens Craenmehr|Craenmehr]], [[Joël Roeffen|Roeffen]], [[Sotirios Kokkinis|Kokkinis]]
+| uitspeler1           =
+| uitspeler2           =
+| uitspeler3           =
+| uitspeler4           =
+| uitspeler5           =
+| uitspeler6           =
+| uitspeler7           =
+| uitspeler8           =
+| uitspeler9           =
+| uitspeler10          =
+| uitspeler11          =
+| reservebankuitploeg  =
+}}
+
+==Statistieken==
+===Eindstand VVV-Venlo in Eredivisie 2018/2019===
+{| class="wikitable" style="width:100%; font-size:85%;"
+! align=center|Stand
+! align=center|Gespeeld
+! align=center|Gewonnen
+! align=center|Gelijk
+! align=center|Verloren
+! align=center|Punten
+! align=center|Doelpunten voor<br />[[Bestand:Soccerball.png|15px]]
+! align=center|Doelpunten tegen<br />[[Bestand:Soccerball.png|15px]]
+! align=center|Gele kaarten<br />[[Bestand:Yellow card.svg|15px]]
+! align=center|Rode kaarten<br />[[Bestand:Red card.svg|15px]]
+|-
+| align=center| 12e
+| align=center| 34
+| align=center| 11
+| align=center| 8
+| align=center| 15
+| align=center| 41
+| align=center| 47
+| align=center| 63
+| align=center| 46
+| align=center| 3
+|}
+
+===Stand, punten en doelpunten per speelronde 2018/2019===
+{| class="wikitable" style="width:100%; font-size:85%;"
+|- valign=top
+! align=center| Speelronde
+! align=center| 1
+! align=center| 2
+! align=center| 3
+! align=center| 4
+! align=center| 5
+! align=center| 6
+! align=center| 7
+! align=center| 8
+! align=center| 9
+! align=center| 10
+! align=center| 11
+! align=center| 12
+! align=center| 13
+! align=center| 14
+! align=center| -
+! align=center| 15
+! align=center| 16
+! align=center| 17
+! align=center| 18
+! align=center| 19
+! align=center| 20
+! align=center| 21
+! align=center| 22
+! align=center| 23
+! align=center| 24
+! align=center| 25
+! align=center| 26
+! align=center| 27
+! align=center| 28
+! align=center| 29
+! align=center| 30
+! align=center| 31
+! align=center| 32
+! align=center| 33
+! align=center| 34
+! align=center| '''Totaal'''
+|-
+! align=center | Aantal punten per speelronde
+| align=center | 3
+| align=center | 0
+| align=center | 1
+| align=center | 1
+| align=center | 3
+| align=center | 3
+| align=center | 0
+| align=center | 0
+| align=center | 3
+| align=center | 1
+| align=center | -
+| align=center | 3
+| align=center | 1
+| align=center | 0
+| align=center | 0
+| align=center | 1
+| align=center | 0
+| align=center | 3
+| align=center | 3
+| align=center | 0
+| align=center | 0
+| align=center | 3
+| align=center | 0
+| align=center | 0
+| align=center | 0
+| align=center | 3
+| align=center | 0
+| align=center | 1
+| align=center | 0
+| align=center | 0
+| align=center | 1
+| align=center | 3
+| align=center | 1
+| align=center | 3
+| align=center | 0
+! align=center | '''41'''
+|-
+! align=center | Aantal punten na speelronde
+| align=center | 3
+| align=center | 3
+| align=center | 4
+| align=center | 5
+| align=center | 8
+| align=center | 11
+| align=center | 11
+| align=center | 11
+| align=center | 14
+| align=center | 15
+| align=center | 15
+| align=center | 18
+| align=center | 19
+| align=center | 19
+| align=center | 19
+| align=center | 20
+| align=center | 20
+| align=center | 23
+| align=center | 26
+| align=center | 26
+| align=center | 26
+| align=center | 29
+| align=center | 29
+| align=center | 29
+| align=center | 29
+| align=center | 32
+| align=center | 32
+| align=center | 33
+| align=center | 33
+| align=center | 33
+| align=center | 34
+| align=center | 37
+| align=center | 38
+| align=center | 41
+| align=center | 41
+! align=center | '''41'''
+|-
+! align=center | Stand na speelronde
+| align=center | 7e
+| align=center | 8e
+| align=center | 7e
+| align=center | 9e
+| align=center | 7e
+| align=center | 6e
+| align=center | 6e
+| align=center | 7e
+| align=center | 5e
+| align=center | 6e
+| align=center | 6e
+| align=center | 5e
+| align=center | 7e
+| align=center | 7e
+| align=center | 8e
+| align=center | 9e
+| align=center | 9e
+| align=center | 8e
+| align=center | 7e
+| align=center | 7e
+| align=center | 7e
+| align=center | 7e
+| align=center | 8e
+| align=center | 8e
+| align=center | 10e
+| align=center | 10e
+| align=center | 11e
+| align=center | 11e
+| align=center | 11e
+| align=center | 13e
+| align=center | 13e
+| align=center | 11e
+| align=center | 13e
+| align=center | 12e
+| align=center | 12e
+! align=center | '''12e'''
+|-
+! align=center | Aantal doelpunten per speelronde
+| align=center | 1
+| align=center | 0
+| align=center | 1
+| align=center | 1
+| align=center | 2
+| align=center | 3
+| align=center | 0
+| align=center | 0
+| align=center | 2
+| align=center | 1
+| align=center | -
+| align=center | 3
+| align=center | 2
+| align=center | 1
+| align=center | 1
+| align=center | 0
+| align=center | 1
+| align=center | 2
+| align=center | 4
+| align=center | 2
+| align=center | 0
+| align=center | 2
+| align=center | 0
+| align=center | 0
+| align=center | 2
+| align=center | 1
+| align=center | 0
+| align=center | 1
+| align=center | 2
+| align=center | 0
+| align=center | 1
+| align=center | 4
+| align=center | 2
+| align=center | 4
+| align=center | 1
+! align=center | '''47'''
+|-
+! align=center | Aantal tegendoelpunten per speelronde
+| align=center | 0
+| align=center | 1
+| align=center | 1
+| align=center | 1
+| align=center | 1
+| align=center | 0
+| align=center | 1
+| align=center | 4
+| align=center | 0
+| align=center | 1
+| align=center | -
+| align=center | 2
+| align=center | 2
+| align=center | 4
+| align=center | 4
+| align=center | 0
+| align=center | 2
+| align=center | 0
+| align=center | 2
+| align=center | 3
+| align=center | 6
+| align=center | 1
+| align=center | 3
+| align=center | 1
+| align=center | 3
+| align=center | 0
+| align=center | 1
+| align=center | 1
+| align=center | 6
+| align=center | 3
+| align=center | 1
+| align=center | 1
+| align=center | 2
+| align=center | 2
+| align=center | 3
+! align=center | '''63'''
+|-
+! align=center | Aantal gele kaarten per speelronde
+| align=center | 2
+| align=center | 0
+| align=center | 1
+| align=center | 1
+| align=center | 2
+| align=center | 0
+| align=center | 2
+| align=center | 2
+| align=center | 2
+| align=center | 2
+| align=center | -
+| align=center | 2
+| align=center | 4
+| align=center | 0
+| align=center | 0
+| align=center | 2
+| align=center | 2
+| align=center | 2
+| align=center | 1
+| align=center | 2
+| align=center | 1
+| align=center | 3
+| align=center | 1
+| align=center | 2
+| align=center | 1
+| align=center | 3
+| align=center | 0
+| align=center | 3
+| align=center | 0
+| align=center | 0
+| align=center | 1
+| align=center | 0
+| align=center | 1
+| align=center | 1
+| align=center | 0
+! align=center | '''46'''
+|}
+
+===Statistieken===
+{| class="wikitable" style="width:50%; font-size:85%;"
+!
+! Eredivisie
+! Totaal
+|-
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;" | Wedstrijden
+|align=center|34 van 34||align=center|'''34 van 34'''
+|- style="font-size:100%;"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;" | Gewonnen
+|align=center|11 van 34||align=center|'''11 van 34'''
+|- style="font-size:100%;"
+! style="border-right:1px solid #B5B7CF;text-align:right;" | Gelijk
+|align=center|8 van 34||align=center|'''8 van 34'''
+|- style="font-size:100%;" valign="top"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Verloren
+|align=center|15 van 34||align=center|'''15 van 34'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;" | Thuis
+|align=center|17 van 17||align=center|'''17 van 17'''
+|- style="font-size:100%;" valign="top"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Uit
+|align=center|17 van 17||align=center|'''17 van 17'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;padding-bottom:10px;" | Gele kaarten [[Bestand:Yellow card.svg|12px]]
+|align=center|46||align=center|'''46'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;padding-bottom:10px;" | Rode kaarten [[Bestand:Red card.svg|12px]]
+|align=center|3||align=center|'''3'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;padding-bottom:10px;" | 2 × geel in 1 wedstrijd [[Bestand:Yellow-red card.svg|15px]]
+|align=center|0||align=center|'''0'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;padding-bottom:10px;" | Aantal wissels toegepast [[Bestand:Green Arrow Up.svg|10px]][[Bestand:Red Arrow Down.svg|10px]]
+|align=center|92||align=center|'''92'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;"| Doelpunten voor [[Bestand:Soccer.png|15px]]
+|align=center|47||align=center|'''47'''
+|- style="font-size:100%;" valign="top"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Doelpunten tegen [[Bestand:Soccerball-red.svg|15px|Doelpunten tegen]]
+|align=center|63||align=center|'''63'''
+|-style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Doelsaldo [[Bestand:Soccer.png|15px]]
+|align=center|-16||align=center|'''-16'''
+|-style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | De nul gehouden [[Bestand:Soccerball-red-cross.JPG|15px|De nul gehouden]]
+|align=center|6||align=center|'''6'''
+|-style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Strafschoppen voor [[Bestand:Soccer.png|15px]]
+|align=center|5||align=center|'''5'''
+|-style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Strafschoppen tegen [[Bestand:Soccer.png|15px]]
+|align=center|8||align=center|'''8'''
+|}
+
+'''Legenda'''
+* '''W''' Wedstrijden
+* [[Bestand:Soccerball.svg|10px]] Doelpunt
+* [[Bestand:Yellow card.svg|10px]] Gele kaart
+* [[Bestand:Yellow-red card.svg|15px]] 2× gele kaart in 1 wedstrijd
+* [[Bestand:Red card.svg|10px]] Rode kaart
+
+{|border="0" cellspacing="1" cellpadding="3" style="border:1px solid #D7E5EF;font-size:90%;text-align:center;"
+|-
+|-bgcolor="#D7E5EF"
+! valign="bottom" rowspan="2"| Nat.
+! valign="bottom" rowspan="2"| Spelersnaam
+! colspan="5" |[[Eredivisie 2018/19 (mannenvoetbal)|Eredivisie]]|| || colspan="5" |[[KNVB beker 2018/19 (mannen)|KNVB beker]]|| || colspan="5" |[[Play-offs Nederlands voetbal 2019|Play-offs]]|| || colspan="5" |Totaal
+|-bgcolor="#D7E5EF"
+! W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]||
+||'''W'''||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Keepers
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Jens Craenmehr]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Delano van Crooij]] ||2||0||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''3'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{DE-VLAG}} ||[[Lars Unnerstall]] ||33||0||2||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''34'''||'''0'''||'''2'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Bram Verbong]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Verdediging
+|- bgcolor="#EBF1F6"
+|align="left"|{{DE-VLAG}} ||[[Axel Borgmann]] ||7||0||0||0||0|| ||2||0||0||0||0|| ||0||0||0||0||0|| ||'''9'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Damian van Bruggen]] ||18||0||0||0||0|| ||2||0||0||0||0|| ||0||0||0||0||0|| ||'''20'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{DE-VLAG}} ||[[Justin Coenen]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Tristan Dekker]] ||10||0||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''11'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Stan van Dijck]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Roel Janssen (voetballer, 1990)|Roel Janssen]] ||23||0||4||0||1|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''23'''||'''0'''||'''4'''||'''0'''||'''1'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Evren Korkmaz]] ||2||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''2'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Christian Kum]] ||24||0||7||0||0|| ||2||1||0||0||0|| ||0||0||0||0||0|| ||'''26'''||'''1'''||'''7'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{BE-VLAG}} ||[[Leroy Labylle]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{CV-VLAG}} ||[[Josimar Lima]] ||2||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''2'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Joost Peeters]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Jerold Promes]] ||22||0||4||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''22'''||'''0'''||'''4'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Joël Roeffen]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{DE-VLAG}} ||[[Nils Röseler]] ||34||1||3||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''35'''||'''1'''||'''3'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Moreno Rutten]] ||32||1||5||0||1|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''33'''||'''1'''||'''5'''||'''0'''||'''1'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Martijn Samson]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Kay van de Vorst]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Middenveld
+|-
+|align="left"|{{NL-VLAG}} ||[[Simon Janssen]] ||1||0||0||0||0|| ||1||0||1||0||0|| ||0||0||0||0||0|| ||'''2'''||'''0'''||'''1'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Clint Leemans]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Evert Linthorst]] ||13||0||2||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''13'''||'''0'''||'''2'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Joep Munsters]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Peter van Ooijen]] ||25||2||1||0||1|| ||2||0||0||0||0|| ||0||0||0||0||0|| ||'''27'''||'''2'''||'''1'''||'''0'''||'''1'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Johnatan Opoku]] ||29||5||1||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''30'''||'''5'''||'''1'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Danny Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] ||28||3||5||0||0|| ||2||0||0||0||0|| ||0||0||0||0||0|| ||'''30'''||'''3'''||'''5'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Sem Steijn]] ||2||1||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''3'''||'''1'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{BA-VLAG}} ||[[Tino-Sven Sušić]] ||27||5||3||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''28'''||'''5'''||'''3'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Paul Wienhoven]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Ramon de Wilde]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Aanval
+|-
+|align="left"|{{NL-VLAG}} ||[[Aaron Bastiaans]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Vito van Crooij]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Joop Daniëls (voetballer, 2000)|Joop Daniëls]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Joshua Geurts]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Jay-Roy Grot]] ||33||6||1||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''34'''||'''6'''||'''1'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{DE-VLAG}} ||[[Kimbyze-Kimby Januário]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Patrick Joosten]] ||30||6||2||0||0|| ||2||0||0||0||0|| ||0||0||0||0||0|| ||'''32'''||'''6'''||'''2'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{GR-VLAG}} ||[[Sotirios Kokkinis]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{TG-VLAG}} ||[[Peniel Mlapa]] ||30||15||4||0||0|| ||2||0||0||0||0|| ||0||0||0||0||0|| ||'''32'''||'''15'''||'''4'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Yahcuroo Roemer]] ||0||0||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''1'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NO-VLAG}} ||[[Martin Samuelsen]] ||10||0||0||0||0|| ||2||2||0||0||0|| ||0||0||0||0||0|| ||'''12'''||'''2'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Ralf Seuntjens]] ||29||2||2||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''30'''||'''2'''||'''2'''||'''0'''||'''0'''
+|-
+|-bgcolor="#D7E5EF"
+! valign="top" rowspan="2"| Nat.
+! rowspan="2" valign="top"| Spelersnaam
+! W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]||
+||'''W'''||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]
+|-bgcolor="#D7E5EF"
+! colspan="5"| Eredivisie|| ||colspan="5"| KNVB beker|| || colspan="5"| Play-offs || || colspan="5"| Totaal
+|}
+
+===Topscorers 2018/2019===
+{| width=100%
+| width=33% align=left valign=top |
+'''{{NL-VLAG}} Eredivisie'''
+{| class="wikitable" style="width:90%; font-size:85%;"
+! width=15% align=center | Nr.
+! width=65% align=center | Naam
+! width=20% align=center | {{goal}}
+|- valign=top
+| rowspan=1 align=center| 1
+| {{TG-VLAG}} [[Peniel Mlapa]]
+| align=center| 15
+|- valign=top
+| rowspan=1 align=center| 2.
+| {{NL-VLAG}} [[Patrick Joosten]]
+| align=center| 6
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Jay-Roy Grot]]
+| align=center| 6
+|- valign=top
+| rowspan=1 align=center| 4.
+| {{BA-VLAG}} [[Tino-Sven Sušić]]
+| align=center| 5
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Johnatan Opoku]]
+| align=center| 5
+|- valign=top
+| rowspan=1 align=center| 6.
+| {{NL-VLAG}} [[Danny Post]]
+| align=center| 3
+|- valign=top
+| rowspan=1 align=center| 7.
+| {{NL-VLAG}} [[Ralf Seuntjens]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Peter van Ooijen]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 9.
+| {{DE-VLAG}} [[Nils Röseler]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Moreno Rutten]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 11.
+| {{NL-VLAG}} [[Sem Steijn]]
+| align=center| 1
+|- valign=top
+| colspan=2 | '''Totaal'''
+| align=center| '''47'''
+|}
+
+'''{{NL-VLAG}} KNVB beker'''
+{| class="wikitable" style="width:90%; font-size:85%;"
+! width=15% align=center | Nr.
+! width=65% align=center | Naam
+! width=20% align=center | {{goal}}
+|- valign=top
+| rowspan=1 align=center| 1.
+| {{NO-VLAG}} [[Martin Samuelsen]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 2.
+| {{NL-VLAG}} [[Christian Kum]]
+| align=center| 1
+|- valign=top
+| colspan=2 | '''Totaal'''
+| align=center| '''3'''
+|}
+
+| width=33% align=left valign=top |
+'''{{NL-VLAG}} Oefenwedstrijden'''
+{| class="wikitable" style="width:90%; font-size:85%;"
+|- valign=top
+! width=15% align=center | Nr.
+! width=65% align=center | Naam
+! width=20% align=center | {{goal}}
+|- valign=top
+| rowspan=1 align=center| 1.
+| {{TG-VLAG}} [[Peniel Mlapa]]
+| align=center| 12
+|- valign=top
+| rowspan=1 align=center| 2.
+| {{NL-VLAG}} [[Jay-Roy Grot]]
+| align=center| 9
+|- valign=top
+| rowspan=1 align=center| 3.
+| {{NL-VLAG}} [[Clint Leemans]]
+| align=center| 8
+|- valign=top
+| rowspan=1 align=center| 4.
+| {{NO-VLAG}} [[Martin Samuelsen]]
+| align=center| 7
+|- valign=top
+| rowspan=1 align=center| 5.
+| {{BA-VLAG}} [[Tino-Sven Sušić]]
+| align=center| 6
+|- valign=top
+| rowspan=1 align=center| 6.
+| {{NL-VLAG}} [[Moreno Rutten]]
+| align=center| 4
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Sem Steijn]]
+| align=center| 4
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Simon Janssen]]
+| align=center| 4
+|- valign=top
+| rowspan=1 align=center| 9.
+| {{BE-VLAG}} [[Kylian Hazard]]
+| align=center| 3
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Paul Wienhoven]]
+| align=center| 3
+|- valign=top
+| rowspan=1 align=center| 11.
+| {{NL-VLAG}} [[Evert Linthorst]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Aaron Bastiaans]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Joop Daniëls (voetballer, 2000)|Joop Daniëls]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Johnatan Opoku]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Yahcuroo Roemer]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 16.
+| {{NL-VLAG}} [[Vito van Crooij]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Jerold Promes]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Ralf Seuntjens]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Christian Kum]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Damian van Bruggen]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Joost Peeters]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Kay van de Vorst]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 23.
+| {{NL-VLAG}} [[Stan van Dijck]]
+| align=center| 1
+|- valign=top
+| colspan=2 | '''Totaal'''
+| align=center| '''78'''
+|}
+|}
+
+{{Appendix|2=
+{{References}}
+}}
+{{Navigatie VVV-Venlo (mannen)}}
+{{Navigatie Eredivisie 2018/19}}
+
+[[Categorie:Nederlandse voetbalclub 2018/19|VVV-Venlo]]
+[[Categorie:VVV-Venlo naar seizoen| 2018/19]]

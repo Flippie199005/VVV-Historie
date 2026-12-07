@@ -1,0 +1,3075 @@
+# bron: https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2013/14
+{{Infobox voetbalclub
+| clubnaam            = VVV-Venlo — Seizoen 2013/2014
+| volledigenaam       = {{nowrap|'''V'''enlose '''V'''oetbal '''V'''ereniging '''Venlo'''}}
+| afbeelding          = Flickr - tpower1978 - Training session (2).jpg
+| bijnaam             = ''The Good Old''
+| opgericht           = 7 februari 1903
+| stadion             = [[Seacon Stadion - De Koel -]]
+| plaatsnaam          = {{NL-vlag|Venlo}}
+| capaciteit          = 8.000
+| begroting           = € 5,0 miljoen
+| voorzitter          = {{NL-VLAG}} [[Hai Berden]]
+| algemeen directeur  = {{NL-VLAG}} [[Hans Soentjens]]
+| technisch directeur = {{NL-VLAG}} [[Wim Dusseldorp]]
+| trainer             = {{NL-VLAG}} [[René Trost]]
+| assistent-trainer   = {{NL-VLAG}} [[Ben van Dael]]<br />{{NL-VLAG}} [[Frank van Kempen]]
+| topscorer           = {{NL-VLAG}} [[Leon de Kogel]], 14 goals
+| sponsor             = {{NL-VLAG}} [[Seacon Logistics]]
+| kledingmerk         = {{NL-VLAG}} [[Masita]]
+| competitie          = [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
+| pattern_la1=|pattern_b1=_Vwideblack|pattern_ra1=
+| leftarm1=FFFF00|body1=FFFF00|rightarm1=FFFF00|shorts1=000000|socks1=FFFF00
+| pattern_la2=|pattern_b2=_Vwidewhite|pattern_ra2=
+| leftarm2=1E90FF|body2=1E90FF|rightarm2=1E90FF|shorts2=FFFFFF|socks2=FFFFFF
+| geldig              = 2013/2014
+| eindklassering      =5e
+| vorig_seizoen       = [[VVV-Venlo in het seizoen 2012/13|2012/13]]
+| volg_seizoen        = [[VVV-Venlo in het seizoen 2014/15|2014/15]]
+}}
+Dit artikel geeft een overzicht van '''[[VVV-Venlo]] in het seizoen 2013/2014'''.
+
+==Selectie 2013 - 2014==
+{{Sticky header}}
+{| class="wikitable sticky-header"
+! Nr.
+! Naam
+! Nat.
+! Geb. dat.
+! Contract
+|-
+! style="background:transparent; color:inherit" colspan="5" | Keepers
+|-
+| '''1''' || style="text-align: left;" | [[Danny Wintjens]] || {{NL}} || 30-09-1983 || 2015
+|-
+| '''12''' || style="text-align: left;" | [[Niki Mäenpää]] || {{FI}} || 23-01-1985 || 2015
+|-
+| '''22''' || style="text-align: left;" | [[Eric Verstappen]] || {{NL}} || 19-05-1994 || 2015
+|-
+! style="background:transparent; color:inherit" colspan="5" | Verdedigers
+|-
+| '''2''' || style="text-align: left;" | [[Guus Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] || {{NL}} || 14-11-1989 || 2015
+|-
+| '''2''' || style="text-align: left;" | [[Stan Respen]] || {{NL}} || 11-04-1995 || amateur
+|-
+| '''3''' || style="text-align: left;" | [[Jerold Promes]] || {{NL}} || 09-03-1984 || 2016
+|-
+| '''4''' || style="text-align: left;" | [[Pim Balkestein]] || {{NL}} || 29-04-1987 || 2016
+|-
+| '''5''' || style="text-align: left;" | [[Niels Fleuren]] || {{NL}} || 01-11-1986 || 2015
+|-
+| '''19''' || style="text-align: left;" | [[Harry Ascroft]] || {{AU}} || 01-07-1995 || 2015
+|-
+| '''24''' || style="text-align: left;" | [[Roy Heesen]] || {{NL}} || 24-12-1992 || 2014
+|-
+| '''25''' || style="text-align: left;" | [[Jeffrey Altheer]] || {{NL}} || 09-03-1987 || 2015
+|-
+| '''26''' || style="text-align: left;" | [[Joeri Schroijen]] || {{NL}} || 18-01-1991 || gehuurd
+|-
+| '''32''' || style="text-align: left;" | [[Dylan Donkers]] || {{NL}} || 11-08-1994 || amateur
+|-
+! style="background:transparent; color:inherit" colspan="5" | Middenvelders
+|-
+| '''8''' || style="text-align: left;" | [[Danny Post]] || {{NL}} || 07-04-1989 || 2016
+|-
+| '''10''' || style="text-align: left;" | [[Yūki Ōtsu]] || {{JP}} || 24-03-1990 || 2014
+|-
+| '''14''' || style="text-align: left;" | [[Oğuzhan Türk]] || {{NL}} || 17-05-1986 || 2014
+|-
+| '''17''' || style="text-align: left;" | [[Quin Kruijsen]] || {{NL}} || 27-11-1990 || 2014
+|-
+| <s>'''18'''</s> || style="text-align: left;" | <s>[[Barry Maguire]]</s> || {{NL}} || 27-10-1989 || <s>2014</s>
+|-
+| '''21''' || style="text-align: left;" | [[Aron Gielen]] || {{NL}} || 06-02-1993 || 2014
+|-
+| '''28''' || style="text-align: left;" | [[Colin van Gool]] || {{NL}} || 10-02-1995 || amateur
+|-
+| '''29''' || style="text-align: left;" | [[Selman Sevinç]] || {{TR}} || 12-04-1995 || amateur
+|-
+! style="background:transparent; color:inherit" colspan="5" | Aanvallers
+|-
+| '''7''' || style="text-align: left;" | [[Jules Reimerink]] || {{NL}} || 30-09-1989 || 2015
+|-
+| '''9''' || style="text-align: left;" | [[Uche Nwofor]] || {{NG}} || 17-09-1991 || 2015
+|-
+| '''9''' || style="text-align: left;" | [[Prince Rajcomar]] || {{NL}} || 25-04-1985 || 2014
+|-
+| '''11''' || style="text-align: left;" | [[Randy Wolters]] || {{NL}} || 06-04-1990 || 2016
+|-
+| '''20''' || style="text-align: left;" | [[Leon de Kogel]] || {{NL}} || 13-11-1991 || gehuurd
+|-
+| '''23''' || style="text-align: left;" | [[Travis Cooper]] || {{AU}} || 21-12-1993 || 2014
+|-
+| '''27''' || style="text-align: left;" | [[Dyon Gijzen]] || {{NL}} || 16-02-1994 || 2015
+|-
+| '''28''' || style="text-align: left;" | [[Bas Hendriks]] || {{NL}} || 15-09-1994 || 2015
+|-
+| '''28''' || style="text-align: left;" | [[Vito van Crooij]] || {{NL}} || 29-01-1996 || amateur
+|-
+| '''30''' || style="text-align: left;" | [[Yanic Wildschut]] || {{NL}} || 01-11-1991 || 2015
+|-
+| '''31''' || style="text-align: left;" | [[Daan Verlijsdonk]] || {{NL}} || 21-03-1995 || amateur
+|-
+| '''31''' || style="text-align: left;" | [[Maiky Fecunda]] || {{CW}} || 10-02-1995 || amateur
+|-
+| '''32''' || style="text-align: left;" | [[Shaquille Simmons]] || {{NL}} || 14-09-1996 || amateur
+|}
+
+=== Aangetrokken spelers ===
+{{Sticky header}}
+{| class="wikitable sticky-header sortable" style="font-size: 85%;"
+! Nat.
+! style="width: 140" | Naam
+! style="width: 150" | Van
+! Bijzonderheden
+|-
+! style="background:transparent; color:inherit" colspan="4" | Zomer
+|-
+| {{NL}}
+| [[Pim Balkestein]]
+| {{EN-VLAG}} [[Brentford FC|Brentford]] (was verhuurd aan {{EN-VLAG}} [[AFC Wimbledon|Wimbledon]])
+| Transfervrij
+|-
+| {{NL}}
+| [[Dyon Gijzen]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{NL}}
+| [[Roy Heesen]]
+| {{NL-VLAG}} [[Helmond Sport]]
+| Was verhuurd
+|-
+| {{NL}}
+| [[Bas Hendriks]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{NL}}
+| [[Leon de Kogel]]
+| {{NL-VLAG}} [[FC Utrecht]]
+| Gehuurd
+|-
+| {{NL}}
+| [[Quin Kruijsen]]
+| {{NL-VLAG}} [[Fortuna Sittard]]
+| Was verhuurd
+|-
+| {{NL}}
+| [[Danny Post]]
+| {{NL-VLAG}} [[FC Dordrecht]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Jerold Promes]]
+| {{NL-VLAG}} [[Telstar (voetbalclub)|Telstar]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Prince Rajcomar]]
+| {{NL-VLAG}} [[Fortuna Sittard]]
+| Onbekend
+|-
+| {{NL}}
+| [[Stan Respen]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{TR}}
+| [[Selman Sevinç]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{NL}}
+| [[Daan Verlijsdonk]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{NL}}
+| [[Eric Verstappen]]
+| {{NL-VLAG}} [[Jong PSV]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Danny Wintjens]]
+| {{NL-VLAG}} [[PEC Zwolle]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Randy Wolters]]
+| {{NL-VLAG}} [[FC Den Bosch]]
+| Onbekend
+|-
+! style="background:transparent; color:inherit" colspan="4" | Najaar
+|-
+| {{AU}}
+| [[Harry Ascroft]]
+| {{AU-VLAG}} [[Sydney University]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Dylan Donkers]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+! style="background:transparent; color:inherit" colspan="4" | Winter
+|-
+| {{NL}}
+| [[Vito van Crooij]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{NL}}
+| [[Joeri Schroijen]]
+| {{NL-VLAG}} [[Go Ahead Eagles]]
+| Gehuurd
+|-
+| {{NL}}
+| [[Shaquille Simmons]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+! style="background:transparent; color:inherit" colspan="4" | Voorjaar
+|-
+| {{CW}}
+| [[Maiky Fecunda]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|-
+| {{NL}}
+| [[Colin van Gool]]
+| {{NL-VLAG}} Eigen jeugd
+| Amateur
+|}
+
+=== Vertrokken spelers ===
+{{Sticky header}}
+{| class="wikitable sticky-header sortable" style="font-size: 85%;"
+! Nat.
+! style="width: 140" | Naam
+! style="width: 150" | Naar
+! Bijzonderheden
+|-
+! style="background:transparent; color:inherit" colspan="4" | Zomer
+|-
+| {{MA}}
+| [[Ahmed Ammi]]
+| {{DE-VLAG}} [[KFC Uerdingen 05]]
+| Was gehuurd van {{NL-VLAG}} [[ADO Den Haag]]
+|-
+| {{NL}}
+| [[Roland Bergkamp]]
+| {{NL-VLAG}} [[FC Emmen]]
+| Was gehuurd van {{EN-VLAG}} [[Brighton & Hove Albion FC|Brighton]]
+|-
+| {{JP}}
+| [[Robert Cullen]]
+| {{TH-VLAG}} [[Suphanburi FC|Suphanburi]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Ricky van Haaren]]
+| {{NL-VLAG}} [[ADO Den Haag]]
+| Onbekend
+|-
+| {{DE}}
+| [[Niclas Heimann]]
+| {{DE-VLAG}} [[Energie Cottbus]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Jeffrey Leiwakabessy]]
+| {{NL-VLAG}} [[N.E.C.]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Bryan Linssen]]
+| {{NL-VLAG}} [[Heracles Almelo]]
+| Onbekend
+|-
+| {{NL}}
+| [[Barry Maguire]]
+| {{NL-VLAG}} [[FC Den Bosch]]
+| Transfervrij
+|-
+| {{SI}}
+| [[Aleksandar Radosavljevič]]
+| {{SI-VLAG}} [[Olimpija Ljubljana]]
+| Was gehuurd van {{NL-VLAG}} [[ADO Den Haag]]
+|-
+| {{NL}}
+| [[Kaj Ramsteijn]]
+| {{NL-VLAG}} [[Sparta Rotterdam]]
+| Was gehuurd van {{NL-VLAG}} [[Feyenoord]]
+|-
+| {{NL}}
+| [[Ferry de Regt]]
+| {{NL-VLAG}} [[Helmond Sport]]
+| Was al verhuurd
+|-
+| {{DE}}
+| [[Nils Röseler]]
+| {{NL-VLAG}} [[Jong FC Twente]]
+| Was gehuurd van {{NL-VLAG}} [[FC Twente]]
+|-
+| {{NL}}
+| [[Marcel Seip]]
+| {{AU-VLAG}} [[Central Coast Mariners]]
+| Transfervrij
+|-
+| {{DE}}
+| [[Robin Udegbe]]
+| {{DE-VLAG}} [[KFC Uerdingen 05]]
+| Transfervrij
+|-
+| {{NL}}
+| [[Ismo Vorstermans]]
+| {{NL-VLAG}} [[FC Dordrecht]]
+| Was gehuurd van {{NL-VLAG}} [[FC Utrecht]]
+|-
+| {{NL}}
+| [[Yanic Wildschut]]
+| {{NL-VLAG}} [[sc Heerenveen]]
+| € 700.000,-
+|-
+! style="background:transparent; color:inherit" colspan="4" | Winter
+|-
+| {{NG}}
+| [[Uche Nwofor]]
+| {{NL-VLAG}} [[sc Heerenveen]]
+| Verhuurd
+|}
+
+== Wedstrijden ==
+=== [[Eerste divisie (voetbal Nederland)|Eerste Divisie]] ===
+{{Zie hoofdartikel|Eerste divisie 2013/14}}
+Speelronde 1:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />2 augustus 2013, 20:00
+| thuisploeg           =[[FC Eindhoven]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =0-0
+| stadion              =[[Jan Louwersstadion|Jan Louwers Stadion]], [[Eindhoven (stad)|Eindhoven]]
+| toeschouwers         =2.251
+| scheidsrechter       =Arbiter: [[Allard Lindhout|Lindhout]]
+| doelpuntenthuis      =
+| doelpuntenuit        =
+| bijzonderheden       = Competitiedebuut [[Dyon Gijzen|Gijzen]] in het betaalde voetbal. Twee ingelaste drinkpauzes (halverwege 1e en 2e helft) vanwege hitte.
+| thuisspeler1           =[[Tom Muyters|Muyters]]
+| thuisspeler2           =[[Timothy Durwael|Durwael]]
+| thuisspeler3           =[[Norichio Nieveld|Nieveld]]
+| thuisspeler4           =[[Chiró N'Toko|N'Toko]]
+| thuisspeler5           =[[Maxime Gunst|Gunst]]
+| thuisspeler6           =[[Jens van Son|Van Son]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|85|85}} 
+| thuisspeler7           =[[Paul Beekmans|Beekmans]] {{Gele kaart|59|59}}
+| thuisspeler8           =[[Jasper Waalkens|Waalkens]] {{Wissel uit-in|42}} [[Adreano van den Driest|Van den Driest]])
+| thuisspeler9           =[[Fries Deschilder|Deschilder]]
+| thuisspeler10          =[[Anthony van den Hurk|Van den Hurk]] {{Wissel uit-in|69}} [[Vinnie Vermeer|Vermeer]])
+| thuisspeler11          =[[Nayib Lagouireh|Lagouireh]]
+| reservebankthuisploeg  =[[Jorn Wagener|Wagener]], [[Joep Zweegers|Zweegers]], [[Michael Van Geele|Van Geele]], [[Masies Artien|Artien]] 
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Jerold Promes|Promes]] {{Wissel uit-in|65}} [[Barry Maguire|Maguire]])
+| uitspeler4         =[[Pim Balkestein|Balkestein]]
+| uitspeler5         =[[Niels Fleuren|Fleuren]]
+| uitspeler6         =[[Quin Kruijsen|Kruijsen]] {{Gele kaart|85|85}}
+| uitspeler7         =[[Jeffrey Altheer|Altheer]]
+| uitspeler8         =[[Yuki Otsu|Otsu]]
+| uitspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|46}} [[Dyon Gijzen|Gijzen]] {{Gele kaart|84|84}})
+| uitspeler10        =[[Prince Rajcomar|Rajcomar]] {{Wissel uit-in|46}} [[Danny Post|Post]]) 
+| uitspeler11        =[[Randy Wolters|Wolters]]
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Uche Nwofor|Nwofor]], [[Travis Cooper|Cooper]], [[Bas Hendriks|Hendriks]]
+}}
+
+Speelronde 2:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />9 augustus 2013, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Willem II (voetbalclub)|Willem II]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.403
+| scheidsrechter       =Arbiter: [[Jeroen Sanders|Sanders]]
+| doelpuntenthuis      ={{Goal|45}} [[Randy Wolters|Wolters]]<br />{{Goal|90}} [[Jules Reimerink|Reimerink]]
+| doelpuntenuit        =
+| bijzonderheden       =Eerste competitiewedstrijd op kunstgras in De Koel. Competitiedebuut [[Travis Cooper|Cooper]] in het betaalde voetbal.
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Jerold Promes|Promes]]
+| thuisspeler4         =[[Pim Balkestein|Balkestein]]
+| thuisspeler5         =[[Niels Fleuren|Fleuren]] {{Gele kaart|71|71}}
+| thuisspeler6         =[[Danny Post|Post]]
+| thuisspeler7         =[[Yuki Otsu|Otsu]] {{Wissel uit-in|73}} [[Jeffrey Altheer|Altheer]])
+| thuisspeler8         =[[Quin Kruijsen|Kruijsen]]
+| thuisspeler9         =[[Jules Reimerink|Reimerink]] {{Gele kaart|90|90}}
+| thuisspeler10        =[[Prince Rajcomar|Rajcomar]] {{Wissel uit-in|87}} [[Uche Nwofor|Nwofor]]) 
+| thuisspeler11        =[[Randy Wolters|Wolters]] {{Wissel uit-in|86}} [[Travis Cooper|Cooper]])
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Dyon Gijzen|Gijzen]], [[Bas Hendriks|Hendriks]], [[Selman Sevinç|Sevinç]]
+| uitspeler1           =[[David Meul|Meul]]
+| uitspeler2           =[[Freek Heerkens|Heerkens]] {{Gele kaart|46|46}} {{Wissel uit-in|80}} [[Jens Podevijn|Podevijn]])
+| uitspeler3           =[[Dries Wuytens|D. Wuytens]] {{Gele kaart|65|65}}
+| uitspeler4           =[[Jordens Peters|Peters]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5           =[[Gaby Jallo|Jallo]]
+| uitspeler6           =[[Ali Messaoud|Messaoud]]
+| uitspeler7           =[[Niek Vossebelt|Vossebelt]]
+| uitspeler8           =[[Robbie Haemhouts|Haemhouts]] {{Wissel uit-in|72}} [[Ricardo Ippel|Ippel]])
+| uitspeler9           =[[Virgil Misidjan|Misidjan]] {{Gele kaart|66|66}}
+| uitspeler10          =[[Ruud Boymans|Boymans]] {{Gele kaart|44|44}}
+| uitspeler11          =[[Norair Mamedov|Mamedov]] {{Wissel uit-in|48}} [[Bruno Andrade|Andrade]])
+| reservebankuitploeg  =[[Mattijs Branderhorst|Branderhorst]], [[Mats van Huijgevoort|Van Huijgevoort]], [[Simon van Zeelst|Van Zeelst]], [[Justin Mathieu|Mathieu]]
+}}
+
+Speelronde 3:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />17 augustus 2013, 18:45
+| thuisploeg           =[[Sparta Rotterdam|Sparta]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =1-0
+| stadion              =[[Spartastadion Het Kasteel|Het Kasteel]], [[Rotterdam (stad)|Rotterdam]]
+| toeschouwers         =5.833
+| scheidsrechter       =Arbiter: [[Jochem Kamphuis|Kamphuis]]
+| doelpuntenthuis      ={{Goal|51}} [[Johan Voskamp|Voskamp]]
+| doelpuntenuit        =
+| bijzonderheden       =Eerste seizoensnederlaag.
+| thuisspeler1         =[[Khalid Sinouh|Sinouh]]
+| thuisspeler2         =[[Roderick Gielisse|Gielisse]]
+| thuisspeler3         =[[Gijs Luirink|Luirink]]
+| thuisspeler4         =[[Kaj Ramsteijn|Ramsteijn]]
+| thuisspeler5         =[[Cendrino Misidjan|Misidjan]]
+| thuisspeler6         =[[Steef Nieuwendaal|Nieuwendaal]]
+| thuisspeler7         =[[Iliass Bel Hassani|Bel Hassani]]
+| thuisspeler8         =[[Jaime Bruinier|Bruinier]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|88}} [[Hüseyin Doğan|Doğan]])
+| thuisspeler9         =[[Jeremy de Nooijer|De Nooijer]]
+| thuisspeler10        =[[Johan Voskamp|Voskamp]] {{Wissel uit-in|74}} [[Mario Bilate|Bilate]])
+| thuisspeler11        =[[Pieter Langedijk|Langedijk]] {{Gele kaart|23|23}} {{Wissel uit-in|84}} [[Donovan Deekman|Deekman]])
+| reservebankthuisploeg=[[Roy Kortsmit|Kortsmit]], [[Crescendo van Berkel|Van Berkel]], [[Soufian El Hassnaoui|El Hassnaoui]], [[Roald van Hout|Van Hout]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]] {{Gele kaart|90|90}}
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|13|13}}
+| uitspeler3         =[[Jerold Promes|Promes]] 
+| uitspeler4         =[[Pim Balkestein|Balkestein]]
+| uitspeler5         =[[Niels Fleuren|Fleuren]] {{Wissel uit-in|66}} [[Oğuzhan Türk|Türk]])
+| uitspeler6         =[[Quin Kruijsen|Kruijsen]] {{Gele kaart|37|37}}
+| uitspeler7         =[[Danny Post|Post]]
+| uitspeler8         =[[Yuki Otsu|Otsu]]
+| uitspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|75}} [[Travis Cooper|Cooper]])
+| uitspeler10        =[[Prince Rajcomar|Rajcomar]] {{Gele kaart|90|90}}
+| uitspeler11        =[[Randy Wolters|Wolters]]
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Jeffrey Altheer|Altheer]], [[Dyon Gijzen|Gijzen]], [[Bas Hendriks|Hendriks]], [[Selman Sevinç|Sevinç]]
+}}
+
+Speelronde 4:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />23 augustus 2013, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Helmond Sport]]
+| ruststand            =0-1
+| eindstand            =3-2
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.987
+| scheidsrechter       =Arbiter: [[Martin van den Kerkhof|Van den Kerkhof]]
+| doelpuntenthuis      ={{Goal|47}} ([[Eigen doelpunt|e.d.]]) [[Dave Nieskens|Nieskens]]<br />{{Goal|74}} [[Uche Nwofor|Nwofor]]<br />{{Goal|85}} [[Travis Cooper|Cooper]]
+| doelpuntenuit        ={{Goal|4}} [[Marc Koot|Koot]]<br />{{Goal|87}} [[Karim Bridji|Bridji]]
+| bijzonderheden       =
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Jerold Promes|Promes]]
+| thuisspeler4         =[[Pim Balkestein|Balkestein]]
+| thuisspeler5         =[[Niels Fleuren|Fleuren]]
+| thuisspeler6         =[[Quin Kruijsen|Kruijsen]]
+| thuisspeler7         =[[Danny Post|Post]] {{Wissel uit-in|43}} [[Jeffrey Altheer|Altheer]])
+| thuisspeler8         =[[Yuki Otsu|Otsu]]
+| thuisspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|46}} [[Oğuzhan Türk|Türk]])
+| thuisspeler10        =[[Uche Nwofor|Nwofor]] {{Wissel uit-in|82}} [[Travis Cooper|Cooper]])
+| thuisspeler11        =[[Randy Wolters|Wolters]]
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Prince Rajcomar|Rajcomar]], [[Dyon Gijzen|Gijzen]], [[Bas Hendriks|Hendriks]]
+| uitspeler1           =[[Wouter van der Steen|Van der Steen]]
+| uitspeler2           =[[Charles Kazlauskas|Kazlauskas]]
+| uitspeler3           =[[Dave Nieskens|Nieskens]] {{Wissel uit-in|77}} [[Mark Janssen (voetballer)|Janssen]])
+| uitspeler4           =[[Koen Weuts|Weuts]]
+| uitspeler5           =[[Gillian Justiana|Justiana]]
+| uitspeler6           =[[Davy Brouwers|Brouwers]]
+| uitspeler7           =[[Kevin Visser|Visser]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler8           =[[Juanito Sequeira|Sequeira]] {{Gele kaart|89|89}}
+| uitspeler9           =[[Marc Koot|Koot]] {{Wissel uit-in|82}} [[Karim Bridji|Bridji]])
+| uitspeler10          =[[Serhat Koç|Koç]]
+| uitspeler11          =[[Stanley Elbers|Elbers]]
+| reservebankuitploeg  =[[Jamie Watt|Watt]], [[Jeremias Carlos David|Carlos David]], [[Gregory Lammers|Lammers]], [[Aart Verberne|Verberne]], [[Sven van de Kerkhof|Van de Kerkhof]]
+}}
+
+Speelronde 5:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />30 augustus 2013, 20:00
+| thuisploeg           =[[MVV Maastricht|MVV]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-1
+| eindstand            =1-3
+| stadion              =[[Geusselt (stadion)|De Geusselt]], [[Maastricht (stad)|Maastricht]]
+| toeschouwers         =5.535
+| scheidsrechter       =Arbiter: [[Jeroen Sanders|Sanders]]
+| doelpuntenthuis      ={{Goal|27}} [[Sven Braken|Braken]]
+| doelpuntenuit        ={{Goal|24}} [[Yuki Otsu|Otsu]]<br />{{Goal|59}} [[Prince Rajcomar|Rajcomar]]<br />{{Goal|84}} [[Leon de Kogel|De Kogel]]
+| bijzonderheden       =Eerste uitoverwinning VVV van het seizoen.
+| thuisspeler1         =[[Bram Castro|Castro]]
+| thuisspeler2         =[[Marco Ospitalieri|Ospitalieri]]
+| thuisspeler3         =[[Kjell Knops|Knops]]
+| thuisspeler4         =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5         =[[Antonio Stankov|Stankov]]
+| thuisspeler6         =[[Nathan Rutjes|Rutjes]]
+| thuisspeler7         =[[Tom Van Hyfte|Van Hyfte]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Bryan Smeets|Smeets]]
+| thuisspeler9         =[[Mark Veldmate|Veldmate]] {{Wissel uit-in|75}} [[Gianluca Maria|Maria]])
+| thuisspeler10        =[[Sven Braken|Braken]] {{Wissel uit-in|86}} [[Hawbir Moustafa|Moustafa]])
+| thuisspeler11        =[[Leroy Labylle|Labylle]]
+| reservebankthuisploeg=[[Yannick Derix|Derix]], [[Nick Kuipers (1992)|Kuipers]], [[Cor Gillis|Gillis]], [[Sjoerd Winkens|Winkens]], [[Adnan Šećerović|Šećerović]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Danny Post|Post]] 
+| uitspeler4         =[[Pim Balkestein|Balkestein]]
+| uitspeler5         =[[Niels Fleuren|Fleuren]]
+| uitspeler6         =[[Quin Kruijsen|Kruijsen]]
+| uitspeler7         =[[Oğuzhan Türk|Türk]]
+| uitspeler8         =[[Yuki Otsu|Otsu]]
+| uitspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|87}} [[Dyon Gijzen|Gijzen]])
+| uitspeler10        =[[Prince Rajcomar|Rajcomar]] {{Wissel uit-in|77}} [[Leon de Kogel|De Kogel]])
+| uitspeler11        =[[Randy Wolters|Wolters]]
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Barry Maguire|Maguire]], [[Bas Hendriks|Hendriks]], [[Selman Sevinç|Sevinç]]
+}}
+
+Speelronde 6:
+{{Tabel voetbalwedstrijd
+| datum                =maandag<br />2 september 2013, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Den Bosch]]
+| ruststand            =0-0
+| eindstand            =3-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.300
+| scheidsrechter       =Arbiter: [[Rogier Honig|Honig]]
+| doelpuntenthuis      ={{Goal|73}} [[Jules Reimerink|Reimerink]]<br />{{Goal|83}} [[Pim Balkestein|Balkestein]]<br />{{Goal|88}} [[Yuki Otsu|Otsu]]
+| doelpuntenuit        =
+| bijzonderheden       =[[Niki Mäenpää|Mäenpää]] ontbreekt in verband met interlandverplichtingen
+| thuisspeler1         =[[Danny Wintjens|Wintjens]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Danny Post|Post]]
+| thuisspeler4         =[[Pim Balkestein|Balkestein]]
+| thuisspeler5         =[[Niels Fleuren|Fleuren]] {{Gele kaart|41|41}}
+| thuisspeler6         =[[Quin Kruijsen|Kruijsen]] {{Gele kaart|76|76}}
+| thuisspeler7         =[[Oğuzhan Türk|Türk]] {{Wissel uit-in|79}} [[Dyon Gijzen|Gijzen]])
+| thuisspeler8         =[[Yuki Otsu|Otsu]]
+| thuisspeler9         =[[Jules Reimerink|Reimerink]] 
+| thuisspeler10        =[[Prince Rajcomar|Rajcomar]] {{Wissel uit-in|68}} [[Leon de Kogel|De Kogel]])
+| thuisspeler11        =[[Randy Wolters|Wolters]] {{Wissel uit-in|46}} [[Jeffrey Altheer|Altheer]])
+| reservebankthuisploeg=[[Eric Verstappen|Verstappen]], [[Bas Hendriks|Hendriks]], [[Selman Sevinç|Sevinç]]
+| uitspeler1           =[[Wesley de Ruiter|De Ruiter]]
+| uitspeler2           =[[Justin Tahapary|Tahapary]]
+| uitspeler3           =[[Tim Hofstede|Hofstede]]
+| uitspeler4           =[[Jelle de Bock|De Bock]]
+| uitspeler5           =[[Alair Cruz Vicente|Cruz Vicente]]
+| uitspeler6           =[[Benjamin van den Broek|Van den Broek]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler7           =[[Hasan Kılıç|Kılıç]]
+| uitspeler8           =[[Maarten Boddaert|Boddaert]] {{Wissel uit-in|73}} [[Erik Quekel|Quekel]])
+| uitspeler9           =[[Furhgill Zeldenrust|Zeldenrust]] {{Wissel uit-in|12}} [[Istvan Bakx|Bakx]])
+| uitspeler10          =[[Ralf Seuntjens|Seuntjens]]
+| uitspeler11          =[[Wouter de Vogel|De Vogel]] {{Wissel uit-in|64}} [[Çağrı Kodalak|Kodalak]])
+| reservebankuitploeg  =[[Simon van Beers|Van Beers]], [[Jeffrey Buitenhuis|Buitenhuis]], [[Bassou Boulghalgh|Boulghalgh]], [[Alexander Mols|Mols]]
+}}
+
+Speelronde 7:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />7 september 2013, 18:45
+| thuisploeg           =[[FC Dordrecht]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =3-0
+| eindstand            =5-0
+| stadion              =[[GN Bouw Stadion]], [[Dordrecht (Nederland)|Dordrecht]]
+| toeschouwers         =3.031
+| scheidsrechter       =Arbiter: [[Richard Liesveld|Liesveld]]
+| doelpuntenthuis      ={{Goal|23}} ([[Strafschop (voetbal)|pen.]]) [[Yoëll van Nieff|Van Nieff]]<br />{{Goal|40}} [[Paul Gladon|Gladon]]<br />{{Goal|45}} [[Rihairo Meulens|Meulens]]<br />{{Goal|69}} [[Yoëll van Nieff|Van Nieff]]<br />{{Goal|90}} [[Giovanni Korte|Korte]]
+| doelpuntenuit        =
+| bijzonderheden       =[[Niki Mäenpää|Mäenpää]] ontbreekt in verband met interlandverplichtingen, [[Niels Fleuren|Fleuren]] ontbreekt in verband met eigen bruiloft. Competitiedebuut [[Selman Sevinç|Sevinç]] in het betaalde voetbal.
+| thuisspeler1         =[[Robbert te Loeke|Te Loeke]]
+| thuisspeler2         =[[Jeffrey Fortes|Fortes]]
+| thuisspeler3         =[[Ilias Haddad|Haddad]]
+| thuisspeler4         =[[Marvin Peersman|Peersman]]
+| thuisspeler5         =[[Yoëll van Nieff|Van Nieff]]
+| thuisspeler6         =[[Everon Pisas|Pisas]]
+| thuisspeler7         =[[Adnan Alisic|Alisic]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|66}} [[Jeffrey Ket|Ket]])
+| thuisspeler8         =[[Matthew Steenvoorden|Steenvoorden]]
+| thuisspeler9         =[[Rihairo Meulens|Meulens]] {{Wissel uit-in|56}} [[Giovanni Korte|Korte]])
+| thuisspeler10        =[[Paul Gladon|Gladon]] {{Gele kaart|31|31}}
+| thuisspeler11        =[[Erixon Danso|Danso]] {{Wissel uit-in|74}} [[Andreas Luckermans|Luckermans]])
+| reservebankthuisploeg=[[Clint Alliet|Alliet]], [[Carlos Carrasco Rodriguez|Carrasco Rodriguez]], [[Giovano Gödeken|Gödeken]], [[Javier Vet|Vet]]
+| uitspeler1         =[[Danny Wintjens|Wintjens]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Jeffrey Altheer|Altheer]] 
+| uitspeler4         =[[Pim Balkestein|Balkestein]] {{Wissel uit-in|81}} [[Selman Sevinç|Sevinç]])
+| uitspeler5         =[[Quin Kruijsen|Kruijsen]]
+| uitspeler6         =[[Danny Post|Post]]
+| uitspeler7         =[[Oğuzhan Türk|Türk]]
+| uitspeler8         =[[Yuki Otsu|Otsu]] {{Wissel uit-in|46}} [[Dyon Gijzen|Gijzen]])
+| uitspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|46}} [[Leon de Kogel|De Kogel]] {{Gele kaart|81|81}})
+| uitspeler10        =[[Prince Rajcomar|Rajcomar]]
+| uitspeler11        =[[Randy Wolters|Wolters]]
+| reservebankuitploeg=[[Eric Verstappen|Verstappen]], [[Jerold Promes|Promes]], [[Bas Hendriks|Hendriks]]
+}}
+
+Speelronde 8:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />13 september 2013, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[BV De Graafschap|De Graafschap]]
+| ruststand            =0-2
+| eindstand            =0-4
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.100
+| scheidsrechter       =Arbiter: [[Dennis Higler|Higler]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|7}} [[Piotr Parzyszek|Parzyszek]]<br />{{Goal|29}} [[Piotr Parzyszek|Parzyszek]]<br />{{Goal|66}} [[Piotr Parzyszek|Parzyszek]]<br />{{Goal|90}} [[Rogier Meijer|Meijer]]
+| bijzonderheden       =Voor aanvang van de wedstrijd een minuut stilte in verband met overlijden [[Henk Rayer]]. 300e officiële wedstrijd [[Niels Fleuren|Fleuren]]. Eerste thuisnederlaag VVV.
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Jeffrey Altheer|Altheer]]
+| thuisspeler4         =[[Jerold Promes|Promes]]
+| thuisspeler5         =[[Niels Fleuren|Fleuren]]
+| thuisspeler6         =[[Danny Post|Post]]
+| thuisspeler7         =[[Oğuzhan Türk|Türk]]
+| thuisspeler8         =[[Quin Kruijsen|Kruijsen]] {{Wissel uit-in|63}} [[Leon de Kogel|De Kogel]])
+| thuisspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|68}} [[Yuki Otsu|Otsu]])
+| thuisspeler10        =[[Prince Rajcomar|Rajcomar]] {{Gele kaart|27|27}}
+| thuisspeler11        =[[Randy Wolters|Wolters]] {{Gele kaart|27|27}} {{Wissel uit-in|84}} [[Dyon Gijzen|Gijzen]])
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Travis Cooper|Cooper]], [[Bas Hendriks|Hendriks]], [[Selman Sevinç|Sevinç]]
+| uitspeler1           =[[Theo Zwarthoed|Zwarthoed]]
+| uitspeler2           =[[Ties Evers|Evers]]{{Wissel uit-in|64}} [[Nathaniel Will|Will]])
+| uitspeler3           =[[Tim Bakens|Bakens]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|27|27}}
+| uitspeler4           =[[Ted van de Pavert|Van de Pavert]]
+| uitspeler5           =[[Milan Massop|Massop]]
+| uitspeler6           =[[Jordan Garcia-Calvete|Garcia-Calvete]]
+| uitspeler7           =[[Gregor Breinburg|Breinburg]] {{Gele kaart|73|73}}
+| uitspeler8           =[[Soufian Echcharaf|Echcharaf]] {{Wissel uit-in|81}} [[Rogier Meijer|Meijer]])
+| uitspeler9           =[[Tim Vincken|Vincken]]
+| uitspeler10          =[[Piotr Parzyszek|Parzyszek]]
+| uitspeler11          =[[Vlatko Lazić|Lazić]] {{Wissel uit-in|60}} [[Nathan Kabasele|Kabasele]])
+| reservebankuitploeg  =[[Jasper Heusinkveld|Heusinkveld]], [[Timothy van der Meulen|Van der Meulen]], [[Robin Pröpper|Pröpper]], [[Coen Maertzdorf|Maertzdorf]] 
+}}
+
+Speelronde 9:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />20 september 2013, 20:00
+| thuisploeg           =[[FC Emmen]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =2-0
+| stadion              =[[Stadion Meerdijk|Meerdijk]], [[Emmen (Drenthe)|Emmen]]
+| toeschouwers         =2.377
+| scheidsrechter       =Arbiter: [[Edwin Boot|Boot]]
+| doelpuntenthuis      ={{Goal|51}} [[Leandro Resida|Resida]]<br />{{Goal|64}} [[Alexander Bannink|Bannink]]
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[Peter van der Vlag|Van der Vlag]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler2         =[[Elson do Rosario Almeida|Almeida]]
+| thuisspeler3         =[[Luis Pedro da Silva Ferreira|Luis Pedro]]
+| thuisspeler4         =[[Tim Siekman|Siekman]]
+| thuisspeler5         =[[Shkodran Metaj|Metaj]]
+| thuisspeler6         =[[Frank Olijve|Olijve]]
+| thuisspeler7         =[[Sander Rozema|Rozema]] {{Gele kaart|66|66}} {{Wissel uit-in|80}} [[Frits Dantuma|Dantuma]])
+| thuisspeler8         =[[Alexander Bannink|Bannink]] {{Wissel uit-in|81}} [[Anmar Almubaraki|Almubaraki]])
+| thuisspeler9         =[[Leandro Resida|Resida]]
+| thuisspeler10        =[[Roland Bergkamp|Bergkamp]] {{Wissel uit-in|76}} [[Wout Weghorst|Weghorst]])
+| thuisspeler11        =[[Quenten Martinus|Martinus]]
+| reservebankthuisploeg=[[Bart Woering|Woering]], [[Kevin Görtz|Görtz]], [[Leon Broekhof|Broekhof]], [[Yannick de Wit|De Wit]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Jerold Promes|Promes]]
+| uitspeler4         =[[Pim Balkestein|Balkestein]]
+| uitspeler5         =[[Niels Fleuren|Fleuren]]
+| uitspeler6         =[[Danny Post|Post]] {{Gele kaart|23|23}}
+| uitspeler7         =[[Oğuzhan Türk|Türk]] {{Gele kaart|27|27}} {{Wissel uit-in|68}} [[Travis Cooper|Cooper]])
+| uitspeler8         =[[Quin Kruijsen|Kruijsen]]
+| uitspeler9         =[[Jules Reimerink|Reimerink]]
+| uitspeler10        =[[Prince Rajcomar|Rajcomar]] {{Wissel uit-in|46}} [[Leon de Kogel|De Kogel]] {{Rode kaart|0|55}})
+| uitspeler11        =[[Randy Wolters|Wolters]] {{Wissel uit-in|61}} [[Yuki Otsu|Otsu]])
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Dyon Gijzen|Gijzen]], [[Bas Hendriks|Hendriks]], [[Selman Sevinç|Sevinç]]
+}}
+
+Speelronde 10:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />29 september 2013, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Fortuna Sittard]]
+| ruststand            =1-1
+| eindstand            =1-1
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.900
+| scheidsrechter       =Arbiter: [[Martin van den Kerkhof|Van den Kerkhof]]
+| doelpuntenthuis      ={{Goal|32}} [[Jules Reimerink|Reimerink]]
+| doelpuntenuit        ={{Goal|23}} [[Patrick N'Koyi|N'Koyi]]
+| bijzonderheden       =Na drie doelpuntloze wedstrijden scoort VVV eindelijk weer een goal. Tussen het doelpunt van [[Yuki Otsu|Otsu]] (tegen [[FC Den Bosch]]) en [[Jules Reimerink|Reimerink]] (in deze wedstrijd) liggen 302 doelpuntloze minuten.
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Jerold Promes|Promes]]
+| thuisspeler4         =[[Pim Balkestein|Balkestein]]
+| thuisspeler5         =[[Niels Fleuren|Fleuren]]
+| thuisspeler6         =[[Danny Post|Post]]
+| thuisspeler7         =[[Oğuzhan Türk|Türk]] {{Wissel uit-in|63}} [[Yuki Otsu|Otsu]])
+| thuisspeler8         =[[Quin Kruijsen|Kruijsen]] 
+| thuisspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|68}} [[Travis Cooper|Cooper]])
+| thuisspeler10        =[[Prince Rajcomar|Rajcomar]] {{Wissel uit-in|63}} [[Leon de Kogel|De Kogel]])
+| thuisspeler11        =[[Randy Wolters|Wolters]] 
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Dyon Gijzen|Gijzen]], [[Bas Hendriks|Hendriks]], [[Selman Sevinç|Sevinç]]
+| uitspeler1           =[[Ferhat Kaya|Kaya]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler2           =[[Jordie Briels|Briels]]
+| uitspeler3           =[[Yoann de Boer|De Boer]]
+| uitspeler4           =[[Roel Janssen (voetballer, 1990)|Janssen]]
+| uitspeler5           =[[Kevin Kis|Kis]]
+| uitspeler6           =[[Abdelaziz Khalouta|Khalouta]]
+| uitspeler7           =[[Franco Zennaro|Zennaro]] {{Gele kaart|39|39}} {{Wissel uit-in|70}} [[Timothy Dreesen|Dreesen]])
+| uitspeler8           =[[Lars Gulpen|Gulpen]] {{Wissel uit-in|78}} [[Bob Vankan|Vankan]])
+| uitspeler9           =[[Jeffrey Vlug|Vlug]] {{Wissel uit-in|60}} [[Patrick Amoah|Amoah]])
+| uitspeler10          =[[Patrick N'Koyi|N'Koyi]]
+| uitspeler11          =[[Gevaro Nepomuceno|Nepomuceno]]
+| reservebankuitploeg  =[[Mark Voss|Voss]], [[Zlatko Zejnilovic|Žejnilović]], [[Jonathan Hendrickx|Hendrickx]], [[Sjoerd Linssen|Linssen]]
+}}
+
+Speelronde 11:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />4 oktober 2013, 20:00
+| thuisploeg           =[[Almere City FC]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =2-1
+| eindstand            =2-2
+| stadion              =[[Almere City Stadion]], [[Almere]]
+| toeschouwers         =1.347
+| scheidsrechter       =Arbiter: [[Richard Martens|Martens]]
+| doelpuntenthuis      ={{Goal|16}} [[Sven Nieuwpoort|S. Nieuwpoort]]<br />{{Goal|33}} [[Charles Dissels|Dissels]]
+| doelpuntenuit        ={{Goal|12}} [[Jules Reimerink|Reimerink]]<br />{{Goal|54}} [[Yuki Otsu|Otsu]]
+| bijzonderheden       =
+| thuisspeler1         =[[Marco van Duin|Van Duin]]
+| thuisspeler2         =[[Stefano Lilipaly|Lilipaly]]
+| thuisspeler3         =[[Lars Nieuwpoort|L. Nieuwpoort]] {{Gele kaart|9|9}} {{Wissel uit-in|84}} [[Bryan Ottenhoff|Ottenhoff]])
+| thuisspeler4         =[[Cees Toet|Toet]]
+| thuisspeler5         =[[Sven Nieuwpoort|S. Nieuwpoort]] {{Gele kaart|90|90}}
+| thuisspeler6         =[[Charles Dissels|Dissels]] {{Wissel uit-in|87}} [[Gilbrano Plet|Plet]])
+| thuisspeler7         =[[Jason Oost|Oost]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|70|70}}
+| thuisspeler8         =[[Hicham Faik|Faik]]
+| thuisspeler9         =[[Enzio Boldewijn|Boldewijn]]
+| thuisspeler10        =[[Fabian Serrarens|Serrarens]]
+| thuisspeler11        =[[Vincent Janssen|Janssen]]
+| reservebankthuisploeg=[[Stephan Veenboer|Veenboer]], [[Robert Guerain|Guerain]], [[Rashid Browne|Browne]], [[Sem de Wit|De Wit]], [[Okan Sahingöz|Sahingöz]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Jerold Promes|Promes]] {{Gele kaart|78|78}} {{Wissel uit-in|79}} [[Selman Sevinç|Sevinç]])
+| uitspeler4         =[[Pim Balkestein|Balkestein]] {{Gele kaart|90|90}}
+| uitspeler5         =[[Niels Fleuren|Fleuren]] {{Gele kaart|82|82}}
+| uitspeler6         =[[Danny Post|Post]] {{Gele kaart|34|34}}
+| uitspeler7         =[[Yuki Otsu|Otsu]] 
+| uitspeler8         =[[Quin Kruijsen|Kruijsen]]
+| uitspeler9         =[[Jules Reimerink|Reimerink]]
+| uitspeler10        =[[Leon de Kogel|De Kogel]]
+| uitspeler11        =[[Randy Wolters|Wolters]] {{Wissel uit-in|46}} [[Travis Cooper|Cooper]])
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Prince Rajcomar|Rajcomar]], [[Dyon Gijzen|Gijzen]], [[Bas Hendriks|Hendriks]]
+}}
+
+Speelronde 12:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />12 oktober 2013, 18:45
+| thuisploeg           =[[FC Oss]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-1
+| eindstand            =1-2
+| stadion              =[[Frans Heesenstadion|Frans Heesen Stadion]], [[Oss (stad)|Oss]]
+| toeschouwers         =937
+| scheidsrechter       =Arbiter: [[Erik Lambrechts|Lambrechts]] ([[België]])
+| doelpuntenthuis      ={{Goal|20}} [[Guyon Philips|Philips]]
+| doelpuntenuit        ={{Goal|21}} ([[Strafschop (voetbal)|pen.]]) [[Leon de Kogel|De Kogel]]<br />{{Goal|74}} [[Yuki Otsu|Otsu]]
+| bijzonderheden       =[[Niki Mäenpää|Mäenpää]] ontbreekt in verband met interlandverplichtingen. Eerste overwinning VVV na vijf wedstrijden op rij zonder zege.
+| thuisspeler1         =[[Richard Arends (voetballer)|Arends]]
+| thuisspeler2         =[[Lorenzo Piqué|Piqué]]
+| thuisspeler3         =[[Luuk Hultermans|Hultermans]] {{Gele kaart|21|21}}
+| thuisspeler4         =[[Jochem Jansen|Jansen]]
+| thuisspeler5         =[[Gieljan Tissingh|Tissingh]]
+| thuisspeler6         =[[Joep van den Ouweland|Van den Ouweland]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|77}} [[Jorzolino Falkenstein|Falkenstein]])
+| thuisspeler7         =[[Dennis Janssen|D. Janssen]] {{Gele kaart|90|90}}
+| thuisspeler8         =[[Roel van de Sande|Van de Sande]]
+| thuisspeler9         =[[Wesley Deenen|Deenen]] {{Gele kaart|64|64}}
+| thuisspeler10        =[[Johnatan Opoku|Opoku]]
+| thuisspeler11        =[[Guyon Philips|Philips]]
+| reservebankthuisploeg=[[Luuk Koopmans|Koopmans]], [[Sanny Monteiro|Monteiro]], [[Floris Burgers|Burgers]], [[Gigli Ndefe|Ndefe]], [[Joris Janssen|J. Janssen]]
+| uitspeler1         =[[Danny Wintjens|Wintjens]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Jerold Promes|Promes]]
+| uitspeler4         =[[Pim Balkestein|Balkestein]]
+| uitspeler5         =[[Niels Fleuren|Fleuren]]
+| uitspeler6         =[[Quin Kruijsen|Kruijsen]] {{Wissel uit-in|69}} [[Oğuzhan Türk|Türk]])
+| uitspeler7         =[[Danny Post|Post]] {{Gele kaart|75|75}}
+| uitspeler8         =[[Yuki Otsu|Otsu]]
+| uitspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|69}} [[Travis Cooper|Cooper]])
+| uitspeler10        =[[Leon de Kogel|De Kogel]] {{Wissel uit-in|77}} [[Prince Rajcomar|Rajcomar]])
+| uitspeler11        =[[Randy Wolters|Wolters]]
+| reservebankuitploeg=[[Eric Verstappen|Verstappen]], [[Dyon Gijzen|Gijzen]], [[Bas Hendriks|Hendriks]], [[Selman Sevinç|Sevinç]]
+}}
+
+Speelronde 13:
+{{Tabel voetbalwedstrijd
+| datum                =maandag<br />21 oktober 2013, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Jong Ajax]]
+| ruststand            =2-1
+| eindstand            =5-1
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.500
+| scheidsrechter       =Arbiter: [[Jeroen Manschot|Manschot]]
+| doelpuntenthuis      ={{Goal|40}} ([[Strafschop (voetbal)|pen.]]) [[Leon de Kogel|De Kogel]]<br />{{Goal|41}} [[Leon de Kogel|De Kogel]]<br />{{Goal|53}} [[Randy Wolters|Wolters]]<br />{{Goal|73}} [[Randy Wolters|Wolters]]<br />{{Goal|89}} [[Prince Rajcomar|Rajcomar]]
+| doelpuntenuit        ={{Goal|7}} [[Stanislav Lobotka|Lobotka]]
+| bijzonderheden       =Eerste competitiewedstrijd van VVV in het betaalde voetbal tegen een beloftenelftal.
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Jerold Promes|Promes]]
+| thuisspeler4         =[[Pim Balkestein|Balkestein]]
+| thuisspeler5         =[[Niels Fleuren|Fleuren]]
+| thuisspeler6         =[[Danny Post|Post]]
+| thuisspeler7         =[[Yuki Otsu|Otsu]] {{Wissel uit-in|74}} [[Oğuzhan Türk|Türk]])
+| thuisspeler8         =[[Quin Kruijsen|Kruijsen]]
+| thuisspeler9         =[[Jules Reimerink|Reimerink]]
+| thuisspeler10        =[[Leon de Kogel|De Kogel]] {{Gele kaart|50|50}} {{Wissel uit-in|74}} [[Prince Rajcomar|Rajcomar]])
+| thuisspeler11        =[[Randy Wolters|Wolters]] {{Gele kaart|30|30}} {{Wissel uit-in|84}} [[Travis Cooper|Cooper]])
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Jeffrey Altheer|Altheer]], [[Dyon Gijzen|Gijzen]], [[Selman Sevinç|Sevinç]]
+| uitspeler1           =[[Mickey van der Hart|Van der Hart]]
+| uitspeler2           =[[Derwin Martina|Martina]] {{Wissel uit-in|69}} [[Damil Dankerlui|Dankerlui]])
+| uitspeler3           =[[Riechedly Bazoer|Bazoer]]
+| uitspeler4           =[[Jaïro Riedewald|Riedewald]]
+| uitspeler5           =[[Bas Kuipers|Kuipers]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|77|77}} 
+| uitspeler6           =[[Stanislav Lobotka|Lobotka]]
+| uitspeler7           =[[Eyong Enoh|Enoh]] {{Gele kaart|68|68}}
+| uitspeler8           =[[Abdel Malek El Hasnaoui|El Hasnaoui]]
+| uitspeler9           =[[Dejan Meleg|Meleg]] {{Wissel uit-in|76}}[[Vincent Vermeij|Vermeij]])
+| uitspeler10          =[[Geoffrey Castillion|Castillion]]
+| uitspeler11          =[[Nick de Bondt|De Bondt]] {{Wissel uit-in|57}} [[Boban Lazić|Lazić]])
+| reservebankuitploeg  =[[Peter Leeuwenburgh|Leeuwenburgh]], [[Robert van Koesveld|Van Koesveld]], [[Sam Hendriks|Hendriks]]
+}}
+
+Speelronde 14:
+{{Tabel voetbalwedstrijd
+| datum                =maandag<br />28 oktober 2013, 20:00
+| thuisploeg           =[[Jong FC Twente]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =1-1
+| stadion              =[[De Grolsch Veste]], [[Enschede]]
+| toeschouwers         =390
+| scheidsrechter       =Arbiter: [[Christiaan Bax|Bax]]
+| doelpuntenthuis      ={{Goal|90}} [[Tim Hölscher|Hölscher]]
+| doelpuntenuit        ={{Goal|43}} [[Pim Balkestein|Balkestein]]
+| bijzonderheden       =
+| thuisspeler1         =[[Filip Bednarek|Bednarek]]
+| thuisspeler2         =[[Tim Breukers (voetballer)|Breukers]]
+| thuisspeler3         =[[Cuco Martina|Martina]]
+| thuisspeler4         =[[Nils Röseler|Röseler]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Nicky Kuiper|Kuiper]] {{Wissel uit-in|46}} [[Thijs Bouma|Bouma]])
+| thuisspeler6         =[[Joey Pelupessy|Pelupessy]]
+| thuisspeler7         =[[Renato Tapia|Tapia]] {{Wissel uit-in|69}} [[Janik Jesgarzewski|Jesgarzewski]])
+| thuisspeler8         =[[Dario Tanda|Tanda]] {{Wissel uit-in|83}} [[Mustapha Yahaya|Yahaya]])
+| thuisspeler9         =[[Cas Peters|Peters]]
+| thuisspeler10        =[[Jari Oosterwijk|Oosterwijk]]
+| thuisspeler11        =[[Tim Hölscher|Hölscher]]
+| reservebankthuisploeg=[[Wouter Dronkers|Dronkers]], [[Peet Bijen|Bijen]], [[Alvin Daniels|Daniels]], [[Felitciano Zschusschen|Zschusschen]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Jerold Promes|Promes]]
+| uitspeler4         =[[Pim Balkestein|Balkestein]]
+| uitspeler5         =[[Niels Fleuren|Fleuren]]
+| uitspeler6         =[[Danny Post|Post]]
+| uitspeler7         =[[Yuki Otsu|Otsu]] {{Wissel uit-in|60}} [[Oğuzhan Türk|Türk]])
+| uitspeler8         =[[Quin Kruijsen|Kruijsen]] {{Gele kaart|69|69}} {{Wissel uit-in|84}} [[Jeffrey Altheer|Altheer]])
+| uitspeler9         =[[Jules Reimerink|Reimerink]]
+| uitspeler10        =[[Leon de Kogel|De Kogel]] {{Wissel uit-in|77}} [[Prince Rajcomar|Rajcomar]])
+| uitspeler11        =[[Randy Wolters|Wolters]] {{Gele kaart|14|14}}
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Travis Cooper|Cooper]], [[Dyon Gijzen|Gijzen]], [[Selman Sevinç|Sevinç]]
+}}
+
+Speelronde 15:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />3 november 2013, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Jong PSV]]
+| ruststand            =0-0
+| eindstand            =0-2
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.900
+| scheidsrechter       =Arbiter: [[Rogier Honig|Honig]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|80}} ([[Strafschop (voetbal)|pen.]]) [[Menno Koch|Koch]]<br />{{Goal|86}} [[Tufan Özbozkurt|Özbozkurt]]
+| bijzonderheden       =Oorspronkelijke datum: vrijdag 1 november, 20:00. Verschoven in verband met bekerwedstrijd sc Heerenveen-VVV op 31 oktober 2013.
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Rode kaart|0|79}}
+| thuisspeler3         =[[Jeffrey Altheer|Altheer]] {{Gele kaart|79|79}}
+| thuisspeler4         =[[Pim Balkestein|Balkestein]]
+| thuisspeler5         =[[Niels Fleuren|Fleuren]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler6         =[[Danny Post|Post]]
+| thuisspeler7         =[[Yuki Otsu|Otsu]] {{Gele kaart|68|68}}
+| thuisspeler8         =[[Quin Kruijsen|Kruijsen]]
+| thuisspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|72}} [[Travis Cooper|Cooper]])
+| thuisspeler10        =[[Leon de Kogel|De Kogel]] {{Wissel uit-in|46}} [[Prince Rajcomar|Rajcomar]])
+| thuisspeler11        =[[Randy Wolters|Wolters]] {{Wissel uit-in|64}} [[Oğuzhan Türk|Türk]])
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Dyon Gijzen|Gijzen]], [[Selman Sevinç|Sevinç]]
+| uitspeler1           =[[Benjamin van Leer|Van Leer]]
+| uitspeler2           =[[Stanislav Manolev|Manolev]] {{Gele kaart|70|70}}
+| uitspeler3           =[[Menno Koch|Koch]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4           =[[Hjörtur Hermannsson|Hermannsson]]
+| uitspeler5           =[[Abel Tamata|Tamata]]
+| uitspeler6           =[[Thomas Horsten|Horsten]]
+| uitspeler7           =[[Clint Leemans|Leemans]] {{Wissel uit-in|78}} [[Tufan Özbozkurt|Özbozkurt]])
+| uitspeler8           =[[Farshad Noor|Noor]]
+| uitspeler9           =[[Elvio van Overbeek|Van Overbeek]] {{Wissel uit-in|88}} [[Rik Schouw|Schouw]])
+| uitspeler10          =[[Ruben Bentancourt|Bentancourt]]
+| uitspeler11          =[[Mohamed Rayhi|Rayhi]] {{Wissel uit-in|90}} [[Sander Heesakkers|Heesakkers]])
+| reservebankuitploeg  =[[Jesse Bertrams|J. Bertrams]], [[Wouter Soomer|Soomer]], [[Dennis Dengering|Dengering]]
+}}
+
+Speelronde 16:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />10 november 2013, 14:30
+| thuisploeg           =[[FC Volendam]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =1-1
+| stadion              =[[Krasstadion|Kras Stadion]], [[Volendam]]
+| toeschouwers         =3.356
+| scheidsrechter       =Arbiter: [[Dennis Higler|Higler]]
+| doelpuntenthuis      ={{Goal|86}} [[Henk Veerman|H. Veerman]]
+| doelpuntenuit        ={{Goal|49}} [[Oğuzhan Türk|Türk]]
+| bijzonderheden       =[[Guus Joppen|Joppen]] speelgerechtigd na succesvol beroep VVV tegen [[rode kaart]] in wedstrijd [[VVV-Venlo|VVV]]-[[Jong PSV]]
+| thuisspeler1         =[[Theo Timmermans (1989)|Timmermans]]
+| thuisspeler2         =[[Gerry Koning|Koning]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Henny Schilder|Schilder]]
+| thuisspeler4         =[[Erik Schouten|Schouten]] {{Wissel uit-in|80}} [[Henk Veerman|H. Veerman]])
+| thuisspeler5         =[[Nick Coster|Coster]]
+| thuisspeler6         =[[Kevin Wattamaleo|Wattamaleo]]
+| thuisspeler7         =[[Tom Overtoom|Overtoom]]
+| thuisspeler8         =[[Levi Schwiebbe|Schwiebbe]] {{Wissel uit-in|62}} [[Brandley Kuwas|Kuwas]])
+| thuisspeler9         =[[Damiën Menzo|Menzo]]
+| thuisspeler10        =[[Ludcinio Marengo|Marengo]]
+| thuisspeler11        =[[Soufiane Laghmouchi|Laghmouchi]] {{Wissel uit-in|87}} [[Bowedee Burleson|Burleson]])
+| reservebankthuisploeg=[[Roy Pistoor|Pistoor]], [[Leon Tol|L. Tol]], [[Raoul Esseboom|Esseboom]], [[Danny Tol|D. Tol]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Jeffrey Altheer|Altheer]]
+| uitspeler4         =[[Pim Balkestein|Balkestein]]
+| uitspeler5         =[[Niels Fleuren|Fleuren]] {{Gele kaart|56|56}}
+| uitspeler6         =[[Danny Post|Post]]
+| uitspeler7         =[[Quin Kruijsen|Kruijsen]] {{Gele kaart|85|85}}
+| uitspeler8         =[[Oğuzhan Türk|Türk]]
+| uitspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|84}} [[Travis Cooper|Cooper]])
+| uitspeler10        =[[Leon de Kogel|De Kogel]] {{Wissel uit-in|81}} [[Prince Rajcomar|Rajcomar]])
+| uitspeler11        =[[Randy Wolters|Wolters]]
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Yuki Otsu|Otsu]], [[Dyon Gijzen|Gijzen]], [[Selman Sevinç|Sevinç]], [[Dylan Donkers|Donkers]]
+}}
+
+Speelronde 17:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />16 november 2013, 18:45
+| thuisploeg           =[[SBV Excelsior|Excelsior]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =0-1
+| stadion              =[[Stadion Woudestein|Woudestein]], [[Rotterdam (stad)|Rotterdam]]
+| toeschouwers         =3.011
+| scheidsrechter       =Arbiter: [[Martin van den Kerkhof|Van den Kerkhof]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|46}} ([[Strafschop (voetbal)|pen.]]) [[Jules Reimerink|Reimerink]]
+| bijzonderheden       =[[Quin Kruijsen|Kruijsen]] geschorst na 5e [[gele kaart]]. [[Niki Mäenpää|Mäenpää]] ontbreekt in verband met interlandverplichtingen.
+| thuisspeler1         =[[Jordy Deckers|Deckers]]
+| thuisspeler2         =[[Lucas Woudenberg|Woudenberg]]
+| thuisspeler3         =[[Sander Fischer|Fischer]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4         =[[Kevin van Diermen|Van Diermen]] {{Rode kaart|0|46}}
+| thuisspeler5         =[[Khalid Karami|Karami]]
+| thuisspeler6         =[[Adil Auassar|Auassar]]
+| thuisspeler7         =[[Lars Hutten|Hutten]]
+| thuisspeler8         =[[Jeff Stans|Stans]] {{Gele kaart|81|81}} {{Wissel uit-in|83}} [[Kevin Vermeulen|Vermeulen]])
+| thuisspeler9         =[[Daan Blij|Blij]] {{Gele kaart|33|33}} {{Wissel uit-in|50}} [[Jurgen Mattheij|Mattheij]])
+| thuisspeler10        =[[Lars Veldwijk|Veldwijk]]
+| thuisspeler11        =[[Jordan Botaka|Botaka]] {{Wissel uit-in|86}} [[Rangelo Janga|Janga]])
+| reservebankthuisploeg=[[Boy de Jong|De Jong]], [[Rick Kruys|Kruys]], [[Tim Eekman|Eekman]], [[Moussa Kalisse|Kalisse]]
+| uitspeler1         =[[Danny Wintjens|Wintjens]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Jeffrey Altheer|Altheer]]
+| uitspeler4         =[[Pim Balkestein|Balkestein]]
+| uitspeler5         =[[Niels Fleuren|Fleuren]]
+| uitspeler6         =[[Danny Post|Post]]
+| uitspeler7         =[[Dyon Gijzen|Gijzen]]
+| uitspeler8         =[[Oğuzhan Türk|Türk]]
+| uitspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|90}} [[Travis Cooper|Cooper]])
+| uitspeler10        =[[Yuki Otsu|Otsu]] 
+| uitspeler11        =[[Randy Wolters|Wolters]] {{Wissel uit-in|82}} [[Prince Rajcomar|Rajcomar]])
+| reservebankuitploeg=[[Eric Verstappen|Verstappen]], [[Leon de Kogel|De Kogel]], [[Selman Sevinç|Sevinç]]
+}}
+
+Speelronde 18:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />22 november 2013, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Telstar (voetbalclub)|Telstar]]
+| ruststand            =1-0
+| eindstand            =1-1
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.450
+| scheidsrechter       =Arbiter: [[Merlijn Gerritsen|Gerritsen]]
+| doelpuntenthuis      ={{Goal|8}} [[Dyon Gijzen|Gijzen]]
+| doelpuntenuit        ={{Goal|72}} [[Shabir Isoufi|Isoufi]]
+| bijzonderheden       =[[Quin Kruijsen|Kruijsen]] afwezig in verband met sterfgeval in familie.
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Jeffrey Altheer|Altheer]]
+| thuisspeler4         =[[Pim Balkestein|Balkestein]] {{Gele kaart|56|56}}
+| thuisspeler5         =[[Niels Fleuren|Fleuren]]
+| thuisspeler6         =[[Danny Post|Post]]
+| thuisspeler7         =[[Oğuzhan Türk|Türk]] {{Wissel uit-in|80}} [[Leon de Kogel|De Kogel]])
+| thuisspeler8         =[[Dyon Gijzen|Gijzen]] {{Wissel uit-in|87}} [[Selman Sevinç|Sevinç]])
+| thuisspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|87}} [[Prince Rajcomar|Rajcomar]])
+| thuisspeler10        =[[Yuki Otsu|Otsu]]
+| thuisspeler11        =[[Randy Wolters|Wolters]] 
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Travis Cooper|Cooper]], [[Dylan Donkers|Donkers]]
+| uitspeler1           =[[Cor Varkevisser|Varkevisser]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler2           =[[Kevin van Essen|Van Essen]]
+| uitspeler3           =[[Tim Keurntjes|Keurntjes]] {{Wissel uit-in|42}} [[Gaston Salasiwa|Salasiwa]])
+| uitspeler4           =[[Calvin Mac Intosh|Mac Intosh]]
+| uitspeler5           =[[Johan Kulhan|Kulhan]]
+| uitspeler6           =[[Oger Klos|Klos]] {{Gele kaart|54|54}}
+| uitspeler7           =[[Shabir Isoufi|Isoufi]] {{Wissel uit-in|86}} [[Ingmar Maayen|Maayen]])
+| uitspeler8           =[[Sjaak Lettinga|Lettinga]]
+| uitspeler9           =[[Daryl van Mieghem|Van Mieghem]]
+| uitspeler10          =[[Diangi Matusiwa|Matusiwa]]
+| uitspeler11          =[[Andrew Marveggio|Marveggio]] {{Gele kaart|40|40}}
+| reservebankuitploeg  =[[René Ponk|Ponk]], [[Wesley Zonneveld|Zonneveld]], [[Paul Kok|Kok]]
+}}
+
+Speelronde 19:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />30 november 2013, 18:45
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Achilles '29]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =2.950
+| scheidsrechter       =Arbiter: [[Siemen Mulder|Mulder]]
+| doelpuntenthuis      ={{Goal|24}} [[Randy Wolters|Wolters]]<br />{{Goal|53}} [[Jules Reimerink|Reimerink]]
+| doelpuntenuit        =
+| bijzonderheden       =1e competitiewedstrijd ooit van VVV tegen Achilles '29
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Jeffrey Altheer|Altheer]]
+| thuisspeler4         =[[Danny Post|Post]]
+| thuisspeler5         =[[Quin Kruijsen|Kruijsen]]
+| thuisspeler6         =[[Selman Sevinç|Sevinç]] {{Gele kaart|68|68}} {{Wissel uit-in|80}} [[Pim Balkestein|Balkestein]])
+| thuisspeler7         =[[Oğuzhan Türk|Türk]]
+| thuisspeler8         =[[Dyon Gijzen|Gijzen]]
+| thuisspeler9         =[[Jules Reimerink|Reimerink]]
+| thuisspeler10        =[[Yuki Otsu|Otsu]] {{Wissel uit-in|89}} [[Travis Cooper|Cooper]])
+| thuisspeler11        =[[Randy Wolters|Wolters]] {{Gele kaart|59|59}} {{Wissel uit-in|80}} [[Prince Rajcomar|Rajcomar]])
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Leon de Kogel|De Kogel]], [[Roy Heesen|Heesen]], [[Dylan Donkers|Donkers]]
+| uitspeler1           =[[Nick Hengelman|Hengelman]]
+| uitspeler2           =[[Steven Edwards|Edwards]] {{Wissel uit-in|86}} [[Kay Thomassen|Thomassen]] {{Gele kaart|88|88}})
+| uitspeler3           =[[Tim Sanders|Sanders]]
+| uitspeler4           =[[Laurens Rijnbeek|Rijnbeek]]
+| uitspeler5           =[[Tim Verhoeven|Verhoeven]]  [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|64|64}} 
+| uitspeler6           =[[Kürşad Sürmeli|Sürmeli]]
+| uitspeler7           =[[Levi Raja Boean|Raja Boean]] {{Wissel uit-in|65}} [[Frank Hol|Hol]])
+| uitspeler8           =[[Daniël van Straaten|Van Straaten]] {{Wissel uit-in|89}} [[Jop van Steen|Van Steen]])
+| uitspeler9           =[[Thijs Hendriks|Hendriks]]
+| uitspeler10          =[[Remon van Bochoven|Van Bochoven]]
+| uitspeler11          =[[Freek Thoone|Thoone]]
+| reservebankuitploeg  =[[Christian de Haan|De Haan]], [[Sam van der Schot|Van der Schot]], [[Mark Roebbers|Roebbers]], [[Migiel Zeller|Zeller]]
+}}
+
+Speelronde 20:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />7 december 2013, 18:45
+| thuisploeg           =[[FC Den Bosch]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =1-0
+| stadion              =[[Stadion De Vliert|De Vliert]], [['s-Hertogenbosch]]
+| toeschouwers         =2.986
+| scheidsrechter       =Arbiter: [[Tom van Sichem|Van Sichem]]
+| doelpuntenthuis      ={{Goal|24}} [[Erik Quekel|Quekel]]
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[Wesley de Ruiter|De Ruiter]]
+| thuisspeler2         =[[Justin Tahapary|Tahapary]]
+| thuisspeler3         =[[Maarten Boddaert|Boddaert]]
+| thuisspeler4         =[[Tim Hofstede|Hofstede]]
+| thuisspeler5         =[[Moreno Rutten|Rutten]]
+| thuisspeler6         =[[Barry Maguire|Maguire]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|37|37}}
+| thuisspeler7         =[[Hasan Kılıç|Kılıç]] {{Wissel uit-in|60}} [[Çağrı Kodalak|Kodalak]])
+| thuisspeler8         =[[Ralf Seuntjens|Seuntjens]]
+| thuisspeler9         =[[Istvan Bakx|Bakx]]
+| thuisspeler10        =[[Erik Quekel|Quekel]] {{Gele kaart|90|90}}
+| thuisspeler11        =[[Furhgill Zeldenrust|Zeldenrust]] {{Wissel uit-in|89}} [[Jordy Thomassen|Thomassen]] {{Gele kaart|90|90}})
+| reservebankthuisploeg=[[Simon van Beers|Van Beers]], [[Jeffrey Buitenhuis|Buitenhuis]], [[Bassou Boulghalgh|Boulghalgh]], [[Teun Sebregts|Sebregts]], [[Ayrton Statie|Statie]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Jeffrey Altheer|Altheer]] {{Gele kaart|39|39}}
+| uitspeler4         =[[Pim Balkestein|Balkestein]]
+| uitspeler5         =[[Niels Fleuren|Fleuren]]
+| uitspeler6         =[[Danny Post|Post]] {{Wissel uit-in|33}} [[Quin Kruijsen|Kruijsen]] {{Gele kaart|40|40}})
+| uitspeler7         =[[Dyon Gijzen|Gijzen]] {{Wissel uit-in|67}} [[Prince Rajcomar|Rajcomar]])
+| uitspeler8         =[[Oğuzhan Türk|Türk]]
+| uitspeler9         =[[Jules Reimerink|Reimerink]] 
+| uitspeler10        =[[Yuki Otsu|Otsu]]
+| uitspeler11        =[[Randy Wolters|Wolters]] {{Gele kaart|13|13}} {{Wissel uit-in|78}} [[Leon de Kogel|De Kogel]])
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Travis Cooper|Cooper]], [[Roy Heesen|Heesen]], [[Selman Sevinç|Sevinç]]
+}}
+
+Speelronde 21:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />15 december 2013, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[MVV Maastricht|MVV]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.300
+| scheidsrechter       =Arbiter: [[Dennis Higler|Higler]]
+| doelpuntenthuis      ={{Goal|4}} ([[Strafschop (voetbal)|pen.]]) [[Leon de Kogel|De Kogel]]<br />{{Goal|90}} [[Leon de Kogel|De Kogel]]
+| doelpuntenuit        =
+| bijzonderheden       =[[Randy Wolters|Wolters]] geschorst na 5e [[gele kaart]]. 1e doelpunt [[Leon de Kogel|De Kogel]] was VVV's 3000e competitiegoal sinds de invoering van het betaalde voetbal. Competitiedebuut [[Bas Hendriks|Hendriks]] in het betaalde voetbal.
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Jeffrey Altheer|Altheer]]
+| thuisspeler4         =[[Pim Balkestein|Balkestein]]
+| thuisspeler5         =[[Niels Fleuren|Fleuren]]
+| thuisspeler6         =[[Selman Sevinç|Sevinç]]
+| thuisspeler7         =[[Oğuzhan Türk|Türk]] {{Gele kaart|62|62}}
+| thuisspeler8         =[[Yuki Otsu|Otsu]] {{Wissel uit-in|56}} [[Bas Hendriks|Hendriks]])
+| thuisspeler9         =[[Travis Cooper|Cooper]] {{Wissel uit-in|46}} [[Dyon Gijzen|Gijzen]])
+| thuisspeler10        =[[Leon de Kogel|De Kogel]]
+| thuisspeler11        =[[Prince Rajcomar|Rajcomar]] {{Gele kaart|24|24}} {{Wissel uit-in|80}} [[Quin Kruijsen|Kruijsen]])
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Jerold Promes|Promes]], [[Aron Gielen|Gielen]]
+| uitspeler1           =[[Bram Castro|Castro]]
+| uitspeler2           =[[Nick Kuipers (1992)|Kuipers]]
+| uitspeler3           =[[Sjors Verdellen|Verdellen]] {{Wissel uit-in|84}} [[Gianluca Maria|Maria]])
+| uitspeler4           =[[Sjoerd Winkens|Winkens]] {{Wissel uit-in|68}} [[Maic Sema|Sema]])
+| uitspeler5           =[[Rick Geenen|Geenen]]
+| uitspeler6           =[[Nathan Rutjes|Rutjes]] {{Gele kaart|61|61}} {{Wissel uit-in|76}} [[Bryan Smeets|Smeets]])
+| uitspeler7           =[[Tom Van Hyfte|Van Hyfte]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler8           =[[Danny Schreurs|Schreurs]]
+| uitspeler9           =[[Marco Ospitalieri|Ospitalieri]] {{Rode kaart|0|90}}
+| uitspeler10          =[[Mark Veldmate|Veldmate]]
+| uitspeler11          =[[Adnan Šećerović|Šećerović]]
+| reservebankuitploeg  =[[Yannick Derix|Derix]], [[Cor Gillis|Gillis]], [[Antonio Stankov|Stankov]], [[Kjell Knops|Knops]]
+}}
+
+Speelronde 22:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />20 december 2013, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Sparta Rotterdam|Sparta]]
+| ruststand            =1-0
+| eindstand            =1-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =2.250
+| scheidsrechter       =Arbiter: [[Edwin van de Graaf|Van de Graaf]]
+| doelpuntenthuis      ={{Goal|8}} [[Leon de Kogel|De Kogel]]
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Jerold Promes|Promes]])
+| thuisspeler3         =[[Jeffrey Altheer|Altheer]]
+| thuisspeler4         =[[Pim Balkestein|Balkestein]]
+| thuisspeler5         =[[Niels Fleuren|Fleuren]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler6         =[[Selman Sevinç|Sevinç]] {{Wissel uit-in|77}} [[Quin Kruijsen|Kruijsen]])
+| thuisspeler7         =[[Oğuzhan Türk|Türk]]
+| thuisspeler8         =[[Jules Reimerink|Reimerink]]
+| thuisspeler9         =[[Leon de Kogel|De Kogel]] {{Wissel uit-in|87}} [[Dyon Gijzen|Gijzen]])
+| thuisspeler10        =[[Prince Rajcomar|Rajcomar]]
+| thuisspeler11        =[[Randy Wolters|Wolters]]
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Aron Gielen|Gielen]], [[Roy Heesen|Heesen]], [[Bas Hendriks|Hendriks]]
+| uitspeler1           =[[Khalid Sinouh|Sinouh]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler2           =[[Roderick Gielisse|Gielisse]]
+| uitspeler3           =[[Daniël Breedijk|Breedijk]]
+| uitspeler4           =[[Kaj Ramsteijn|Ramsteijn]]
+| uitspeler5           =[[Donovan Slijngard|Slijngard]]
+| uitspeler6           =[[Steef Nieuwendaal|Nieuwendaal]] {{Gele kaart|60|60}} {{Wissel uit-in|81}} [[Stef Peeters|Peeters]])
+| uitspeler7           =[[Soufian El Hassnaoui|El Hassnaoui]] {{Wissel uit-in|61}} [[Johan Voskamp|Voskamp]] {{Gele kaart|78|78}})
+| uitspeler8           =[[Hüseyin Doğan|Doğan]] 
+| uitspeler9           =[[Roald van Hout|Van Hout]]
+| uitspeler10          =[[Mario Bilate|Bilate]]
+| uitspeler11          =[[Pieter Langedijk|Langedijk]] {{Wissel uit-in|81}} [[Jeremy de Nooijer|De Nooijer]])
+| reservebankuitploeg  =[[Ruben Valk|Valk]], [[Gijs Luirink|Luirink]], [[Cendrino Misidjan|Misidjan]], [[Emilio Samsey|Samsey]]
+}}
+
+Speelronde 23:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />17 januari 2014, 20:00
+| thuisploeg           =[[Helmond Sport]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =1-2
+| stadion              =[[Lavans Stadion]], [[Helmond]]
+| toeschouwers         =2.840
+| scheidsrechter       =Arbiter: [[Jeroen Sanders|Sanders]]
+| doelpuntenthuis      ={{Goal|50}} [[Davy Brouwers|Brouwers]]
+| doelpuntenuit        ={{Goal|69}} [[Prince Rajcomar|Rajcomar]]<br />{{Goal|74}} [[Jules Reimerink|Reimerink]]
+| bijzonderheden       =
+| thuisspeler1         =[[Wouter van der Steen|Van der Steen]]
+| thuisspeler2         =[[Mees Siers|Siers]]
+| thuisspeler3         =[[Charles Kazlauskas|Kazlauskas]]
+| thuisspeler4         =[[Ferry de Regt|De Regt]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|56|56}}
+| thuisspeler5         =[[Gillian Justiana|Justiana]] {{Gele kaart|42|42}}
+| thuisspeler6         =[[Kevin Visser|Visser]] {{Wissel uit-in|76}} [[Gregory Lammers|Lammers]] {{Gele kaart|84|84}})
+| thuisspeler7         =[[Davy Brouwers|Brouwers]]
+| thuisspeler8         =[[Andreas Luckermans|Luckermans]] {{Wissel uit-in|82}} [[Karim Bridji|Bridji]])
+| thuisspeler9         =[[Stanley Elbers|Elbers]] {{Wissel uit-in|82}} [[Dave Nieskens|Nieskens]])
+| thuisspeler10        =[[Mark Janssen (voetballer)|Janssen]]
+| thuisspeler11        =[[Serhat Koç|Koç]] {{Gele kaart|72|72}}
+| reservebankthuisploeg=[[Jamie Watt|Watt]], [[Marc Koot|Koot]], [[Jeremias Carlos David|Carlos David]], [[Arne van Geffen|Van Geffen]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Jeffrey Altheer|Altheer]]
+| uitspeler4         =[[Jerold Promes|Promes]] {{Wissel uit-in|18}} [[Pim Balkestein|Balkestein]])
+| uitspeler5         =[[Niels Fleuren|Fleuren]]
+| uitspeler6         =[[Danny Post|Post]] {{Gele kaart|61|61}}
+| uitspeler7         =[[Prince Rajcomar|Rajcomar]] {{Wissel uit-in|87}} [[Quin Kruijsen|Kruijsen]])
+| uitspeler8         =[[Oğuzhan Türk|Türk]]
+| uitspeler9         =[[Jules Reimerink|Reimerink]]
+| uitspeler10        =[[Leon de Kogel|De Kogel]]
+| uitspeler11        =[[Randy Wolters|Wolters]]
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Harry Ascroft|Ascroft]], [[Aron Gielen|Gielen]], [[Dyon Gijzen|Gijzen]], [[Selman Sevinç|Sevinç]]
+}}
+
+Speelronde 24:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />24 januari 2014, 20:00
+| thuisploeg           =[[Willem II (voetbalclub)|Willem II]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =0-1
+| stadion              =[[Koning Willem II-stadion|Koning Willem II Stadion]], [[Tilburg (stad)|Tilburg]]
+| toeschouwers         =9.300
+| scheidsrechter       =Arbiter: [[Ed Janssen|Janssen]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|86}} [[Pim Balkestein|Balkestein]]
+| bijzonderheden       =[[Danny Post|Post]] geschorst na 5e [[gele kaart]]
+| thuisspeler1         =[[Ruud Swinkels|Swinkels]]
+| thuisspeler2         =[[Kees van Buuren|Van Buuren]] {{Wissel uit-in|89}} [[Justin Mathieu|Mathieu]])
+| thuisspeler3         =[[Freek Heerkens|Heerkens]]
+| thuisspeler4         =[[Tim Cornelisse|Cornelisse]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Gaby Jallo|Jallo]]
+| thuisspeler6         =[[Denny Landzaat|Landzaat]] {{Wissel uit-in|78}} [[Ricardo Ippel|Ippel]])
+| thuisspeler7         =[[Stijn Wuytens|S. Wuytens]] {{Wissel uit-in|84}} [[Robbie Haemhouts|Haemhouts]])
+| thuisspeler8         =[[Ali Messaoud|Messaoud]]
+| thuisspeler9         =[[Terell Ondaan|Ondaan]]
+| thuisspeler10        =[[Bruno Andrade|Andrade]] {{Gele kaart|41|41}}
+| thuisspeler11        =[[Norair Mamedov|Mamedov]] {{Gele kaart|21|21}}
+| reservebankthuisploeg=[[David Meul|Meul]], [[Niek Vossebelt|Vossebelt]], [[Mats van Huijgevoort|Van Huijgevoort]], [[Mitch van der Ven|Van der Ven]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Jeffrey Altheer|Altheer]]
+| uitspeler4         =[[Pim Balkestein|Balkestein]] {{Gele kaart|66|66}}
+| uitspeler5         =[[Niels Fleuren|Fleuren]]
+| uitspeler6         =[[Selman Sevinç|Sevinç]] {{Gele kaart|79|79}}
+| uitspeler7         =[[Oğuzhan Türk|Türk]]
+| uitspeler8         =[[Prince Rajcomar|Rajcomar]] {{Gele kaart|10|10}}
+| uitspeler9         =[[Jules Reimerink|Reimerink]] {{Gele kaart|90|90}} 
+| uitspeler10        =[[Leon de Kogel|De Kogel]] {{Wissel uit-in|63}} [[Quin Kruijsen|Kruijsen]])
+| uitspeler11        =[[Randy Wolters|Wolters]] {{Gele kaart|63|63}} {{Wissel uit-in|69}} [[Joeri Schroijen|Schroijen]])
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Harry Ascroft|Ascroft]], [[Aron Gielen|Gielen]], [[Roy Heesen|Heesen]], [[Dyon Gijzen|Gijzen]] 
+}}
+
+Speelronde 25:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />31 januari 2014, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Eindhoven]]
+| ruststand            =0-1
+| eindstand            =2-1
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.600
+| scheidsrechter       =Arbiter: [[Allard Lindhout|Lindhout]]
+| doelpuntenthuis      ={{Goal|71}} ([[Strafschop (voetbal)|pen.]]) [[Leon de Kogel|De Kogel]]<br />{{Goal|90}} [[Randy Wolters|Wolters]]
+| doelpuntenuit        ={{Goal|17}} [[Donny de Groot|De Groot]]
+| bijzonderheden       =
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Jeffrey Altheer|Altheer]]
+| thuisspeler4         =[[Pim Balkestein|Balkestein]] {{Gele kaart|32|32}}
+| thuisspeler5         =[[Niels Fleuren|Fleuren]] {{Gele kaart|83|83}}
+| thuisspeler6         =[[Danny Post|Post]] {{Gele kaart|48|48}}
+| thuisspeler7         =[[Selman Sevinç|Sevinç]]
+| thuisspeler8         =[[Oğuzhan Türk|Türk]] {{Wissel uit-in|85}} [[Quin Kruijsen|Kruijsen]])
+| thuisspeler9         =[[Jules Reimerink|Reimerink]]
+| thuisspeler10        =[[Prince Rajcomar|Rajcomar]] {{Wissel uit-in|67}} [[Leon de Kogel|De Kogel]])
+| thuisspeler11        =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|69}} [[Randy Wolters|Wolters]])
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Harry Ascroft|Ascroft]], [[Roy Heesen|Heesen]], [[Dyon Gijzen|Gijzen]]
+| uitspeler1           =[[Maik van den Kieboom|Van den Kieboom]]
+| uitspeler2           =[[Timothy Durwael|Durwael]]
+| uitspeler3           =[[Norichio Nieveld|Nieveld]] {{rode kaart|2|53|69}}
+| uitspeler4           =[[Sebastiaan de Wilde|De Wilde]]
+| uitspeler5           =[[Jason Bourdouxhe|Bourdouxhe]]
+| uitspeler6           =[[Jens van Son|Van Son]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler7           =[[Jasper Waalkens|Waalkens]] {{Wissel uit-in|85}} [[Ronnie Reniers|Reniers]])
+| uitspeler8           =[[Vinnie Vermeer|Vermeer]] {{Gele kaart|13|13}}
+| uitspeler9           =[[Nayib Lagouireh|Lagouireh]] {{Wissel uit-in|72}} [[Chiró N'Toko|N'Toko]])
+| uitspeler10          =[[Donny de Groot|De Groot]] {{Wissel uit-in|90}} [[Josemar Makiavala|Makiavala]])
+| uitspeler11          =[[Torino Hunte|Hunte]]
+| reservebankuitploeg  =[[Jorn Wagener|Wagener]], [[Soufiane Dadda|Dadda]], [[Michael Van Geele|Van Geele]], [[Tibeau Swinnen|Swinnen]]
+}}
+
+Speelronde 26:
+{{Tabel voetbalwedstrijd
+| datum                =maandag<br />10 februari 2014, 20:00
+| thuisploeg           =[[Jong Ajax]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-1
+| eindstand            =4-1
+| stadion              =[[Sportpark De Toekomst]], [[Amsterdam (stad)|Amsterdam]]
+| toeschouwers         =432
+| scheidsrechter       =Arbiter: [[Jeroen Manschot|Manschot]]
+| doelpuntenthuis      ={{Goal|40}} [[Lucas Andersen|Andersen]]<br />{{Goal|52}} [[Ricardo Kishna|Kishna]]<br />{{Goal|57}} [[Lesly de Sa|De Sa]]<br />{{Goal|90}} [[Lesly de Sa|De Sa]]
+| doelpuntenuit        ={{Goal|6}} [[Leon de Kogel|De Kogel]]
+| bijzonderheden       =[[Niels Fleuren|Fleuren]] geschorst na 5e [[gele kaart]]. Competitiedebuut [[Roy Heesen|Heesen]] in het betaalde voetbal. 
+| thuisspeler1           =[[Mickey van der Hart|Van der Hart]]
+| thuisspeler2           =[[Ruben Ligeon|Ligeon]]
+| thuisspeler3           =[[Mike van der Hoorn|Van der Hoorn]]
+| thuisspeler4           =[[Stefano Denswil|Denswil]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5           =[[Kenny Tete|Tete]]
+| thuisspeler6           =[[Stanislav Lobotka|Lobotka]] {{Wissel uit-in|81}} [[Abdel Malek El Hasnaoui|El Hasnaoui]])
+| thuisspeler7           =[[Branco van den Boomen|Van den Boomen]]
+| thuisspeler8           =[[Lucas Andersen|Andersen]]
+| thuisspeler9           =[[Lesly de Sa|De Sa]]
+| thuisspeler10          =[[Ricardo Kishna|Kishna]] {{Wissel uit-in|88}} [[Sheraldo Becker|Becker]])
+| thuisspeler11          =[[Tobias Sana|Sana]]
+| reservebankthuisploeg  =[[Peter Leeuwenburgh|Leeuwenburgh]], [[Bas Kuipers|Kuipers]], [[Nick de Bondt|De Bondt]], [[Sam Hendriks|Hendriks]], [[Dejan Meleg|Meleg]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Jeffrey Altheer|Altheer]] {{Wissel uit-in|15}} [[Prince Rajcomar|Rajcomar]])
+| uitspeler4         =[[Pim Balkestein|Balkestein]]
+| uitspeler5         =[[Joeri Schroijen|Schroijen]] 
+| uitspeler6         =[[Danny Post|Post]] {{Wissel uit-in|79}} [[Roy Heesen|Heesen]])
+| uitspeler7         =[[Oğuzhan Türk|Türk]] {{Gele kaart|58|58}}
+| uitspeler8         =[[Quin Kruijsen|Kruijsen]]
+| uitspeler9         =[[Jules Reimerink|Reimerink]]
+| uitspeler10        =[[Leon de Kogel|De Kogel]] 
+| uitspeler11        =[[Randy Wolters|Wolters]]
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Aron Gielen|Gielen]], [[Dyon Gijzen|Gijzen]], [[Vito van Crooij|Van Crooij]], [[Dylan Donkers|Donkers]]
+}}
+
+Speelronde 27:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />14 februari 2014, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Jong FC Twente]]
+| ruststand            =3-0
+| eindstand            =3-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.200
+| scheidsrechter       =Arbiter: [[Jeroen Sanders|Sanders]] 
+| doelpuntenthuis      ={{Goal|6}} [[Randy Wolters|Wolters]]<br />{{Goal|26}} [[Oğuzhan Türk|Türk]]<br />{{Goal|29}} [[Selman Sevinç|Sevinç]]
+| doelpuntenuit        =
+| bijzonderheden       =VVV winnaar derde periode, plaatsing voor play-offs. Competitiedebuut [[Aron Gielen|Gielen]] in het betaalde voetbal.
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Danny Post|Post]]
+| thuisspeler4         =[[Pim Balkestein|Balkestein]]
+| thuisspeler5         =[[Niels Fleuren|Fleuren]]
+| thuisspeler6         =[[Quin Kruijsen|Kruijsen]]
+| thuisspeler7         =[[Selman Sevinç|Sevinç]] {{Wissel uit-in|78}} [[Dyon Gijzen|Gijzen]])
+| thuisspeler8         =[[Oğuzhan Türk|Türk]]
+| thuisspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|50}} [[Joeri Schroijen|Schroijen]])
+| thuisspeler10        =[[Leon de Kogel|De Kogel]]
+| thuisspeler11        =[[Randy Wolters|Wolters]] {{Wissel uit-in|89}} [[Aron Gielen|Gielen]])
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Prince Rajcomar|Rajcomar]], [[Harry Ascroft|Ascroft]], [[Roy Heesen|Heesen]]
+| uitspeler1         =[[Filip Bednarek|Bednarek]]
+| uitspeler2         =[[Derre Kwee|Kwee]]
+| uitspeler3         =[[Peet Bijen|Bijen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Thijs Bouma|Bouma]]
+| uitspeler5         =[[Mark Engberink|Engberink]]
+| uitspeler6         =[[Joey Pelupessy|Pelupessy]]
+| uitspeler7         =[[Dario Tanda|Tanda]] {{Wissel uit-in|75}} [[Kris Fillinger|Fillinger]])
+| uitspeler8         =[[Mustapha Yahaya|Yahaya]] {{Gele kaart|76|76}}
+| uitspeler9         =[[Janik Jesgarzewski|Jesgarzewski]] {{Wissel uit-in|69}} [[Lars Bleker|Bleker]])
+| uitspeler10        =[[Kristopher Vida|Vida]] {{Wissel uit-in|71}} [[Andrej Rendla|Rendla]])
+| uitspeler11        =[[Alvin Daniels|Daniels]]
+| reservebankuitploeg=[[Wouter Dronkers|Dronkers]], [[Peter Gebben|Gebben]], [[Coen Gortemaker|Gortemaker]], [[Sven Verlaan|Verlaan]]
+}}
+
+Speelronde 28:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />21 februari 2014, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[SBV Excelsior|Excelsior]]
+| ruststand            =0-1
+| eindstand            =0-2
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.100
+| scheidsrechter       =Arbiter: [[Danny Makkelie|Makkelie]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|28}} [[Adil Auassar|Auassar]]<br />{{Goal|90}} [[Jordan Botaka|Botaka]]
+| bijzonderheden       =
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Danny Post|Post]] {{Wissel uit-in|77}} [[Roy Heesen|Heesen]])
+| thuisspeler4         =[[Pim Balkestein|Balkestein]]
+| thuisspeler5         =[[Niels Fleuren|Fleuren]]
+| thuisspeler6         =[[Quin Kruijsen|Kruijsen]] {{Wissel uit-in|64}} [[Prince Rajcomar|Rajcomar]])
+| thuisspeler7         =[[Selman Sevinç|Sevinç]]
+| thuisspeler8         =[[Oğuzhan Türk|Türk]] {{Gele kaart|74|74}}
+| thuisspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|64}} [[Joeri Schroijen|Schroijen]])
+| thuisspeler10        =[[Leon de Kogel|De Kogel]]
+| thuisspeler11        =[[Randy Wolters|Wolters]]
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Harry Ascroft|Ascroft]], [[Aron Gielen|Gielen]], [[Dyon Gijzen|Gijzen]]
+| uitspeler1         =[[Jordy Deckers|Deckers]]
+| uitspeler2         =[[Khalid Karami|Karami]]
+| uitspeler3         =[[Jurgen Mattheij|Mattheij]]
+| uitspeler4         =[[Kevin van Diermen|Van Diermen]]
+| uitspeler5         =[[Lucas Woudenberg|Woudenberg]]
+| uitspeler6         =[[Rick Kruys|Kruys]]
+| uitspeler7         =[[Jeff Stans|Stans]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] 
+| uitspeler8         =[[Adil Auassar|Auassar]]
+| uitspeler9         =[[Jordan Botaka|Botaka]]
+| uitspeler10        =[[Lars Veldwijk|Veldwijk]]
+| uitspeler11        =[[Lars Hutten|Hutten]] {{Wissel uit-in|71}} [[Kevin Vermeulen|Vermeulen]])
+| reservebankuitploeg=[[Boy de Jong|De Jong]], [[Rangelo Janga|Janga]], [[Elso Brito|Brito]], [[Tim Eekman|Eekman]], [[Moussa Kalisse|Kalisse]], [[Kevin van Kippersluis|Van Kippersluis]]
+}}
+
+Speelronde 29:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />2 maart 2014, 16:30
+| thuisploeg           =[[Telstar (voetbalclub)|Telstar]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =3-1
+| eindstand            =2-1
+| stadion              =[[TATA Steelstadion|Tata Steel Stadion]], [[Velsen-Zuid]]
+| toeschouwers         =1.724
+| scheidsrechter       =Arbiter: [[Rogier Honig|Honig]] 
+| doelpuntenthuis      ={{Goal|2}} [[Kevin Brands|Brands]]<br />{{Goal|9}} [[Johan Kulhan|Kulhan]]<br />{{Goal|90}} [[Kevin van Essen|Van Essen]]
+| doelpuntenuit        ={{Goal|29}} [[Oğuzhan Türk|Türk]]
+| bijzonderheden       =Competitiedebuut [[Harry Ascroft|Ascroft]] in het betaalde voetbal. 
+| thuisspeler1         =[[Cor Varkevisser|Varkevisser]]
+| thuisspeler2         =[[Anthony Correia|Correia]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Calvin Mac Intosh|Mac Intosh]]
+| thuisspeler4         =[[Toine van Huizen|Van Huizen]]
+| thuisspeler5         =[[Paul Kok|Kok]] {{Gele kaart|57|57}}
+| thuisspeler6         =[[Johan Kulhan|Kulhan]]
+| thuisspeler7         =[[Sjaak Lettinga|Lettinga]]
+| thuisspeler8         =[[Shabir Isoufi|Isoufi]] {{Wissel uit-in|69}} [[Kevin van Essen|Van Essen]])
+| thuisspeler9         =[[Frank Korpershoek|Korpershoek]]
+| thuisspeler10        =[[Kevin Brands|Brands]]
+| thuisspeler11        =[[Daryl van Mieghem|Van Mieghem]]
+| reservebankthuisploeg=[[Wesley Zonneveld|Zonneveld]], [[Andrew Marveggio|Marveggio]], [[Oliver Rifai|Rifai]], [[Oger Klos|Klos]], [[Ingmar Maayen|Maayen]], [[Gaston Salasiwa|Salasiwa]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|38}} [[Harry Ascroft|Ascroft]])
+| uitspeler3         =[[Jeffrey Altheer|Altheer]] {{Wissel uit-in|59}} [[Jules Reimerink|Reimerink]])
+| uitspeler4         =[[Pim Balkestein|Balkestein]] {{Gele kaart|10|10}}
+| uitspeler5         =[[Niels Fleuren|Fleuren]] 
+| uitspeler6         =[[Quin Kruijsen|Kruijsen]]
+| uitspeler7         =[[Oğuzhan Türk|Türk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|73|73}}
+| uitspeler8         =[[Selman Sevinç|Sevinç]] 
+| uitspeler9         =[[Randy Wolters|Wolters]] {{Wissel uit-in|66}} [[Dyon Gijzen|Gijzen]])
+| uitspeler10        =[[Leon de Kogel|De Kogel]] {{Gele kaart|71|71}}
+| uitspeler11        =[[Joeri Schroijen|Schroijen]] 
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Prince Rajcomar|Rajcomar]], [[Aron Gielen|Gielen]], [[Dylan Donkers|Donkers]] 
+}}
+
+Speelronde 30:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />9 maart 2014, 14:30
+| thuisploeg           =[[Achilles '29]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-3
+| eindstand            =0-3
+| stadion              =[[Sportpark De Heikant]], [[Groesbeek]]
+| toeschouwers         =1.485
+| scheidsrechter       =Arbiter: [[Martin Pérez|Pérez]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|16}} ([[Strafschop (voetbal)|pen.]]) [[Leon de Kogel|De Kogel]]<br />{{Goal|20}} [[Danny Post|Post]]<br />{{Goal|34}} [[Dyon Gijzen|Gijzen]]
+| bijzonderheden       =[[Pim Balkestein|Balkestein]] en [[Oğuzhan Türk|Türk]] geschorst na 5e [[gele kaart]]. Competitiedebuut [[Vito van Crooij|Van Crooij]] en [[Stan Respen|Respen]] in het betaalde voetbal.
+| thuisspeler1           =[[Nick Hengelman|Hengelman]]
+| thuisspeler2           =[[Nick van de Groes|Van de Groes]] {{Wissel uit-in|25}} [[Jop van Steen|Van Steen]])
+| thuisspeler3           =[[Migiel Zeller|Zeller]]
+| thuisspeler4           =[[Laurens Rijnbeek|Rijnbeek]]
+| thuisspeler5           =[[Tim Verhoeven|Verhoeven]]
+| thuisspeler6           =[[Steven Edwards|Edwards]]
+| thuisspeler7           =[[Rik Schouw|Schouw]] {{Wissel uit-in|70}} [[Kürşad Sürmeli|Sürmeli]] {{Gele kaart|84|84}})
+| thuisspeler8           =[[Twan Smits|Smits]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler9           =[[Remon van Bochoven|Van Bochoven]]
+| thuisspeler10          =[[Frank Hol|Hol]]
+| thuisspeler11          =[[Levi Raja Boean|Raja Boean]]
+| reservebankthuisploeg  =[[Christian de Haan|De Haan]], [[Kay Thomassen|Thomassen]], [[Sam van der Schot|Van der Schot]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Harry Ascroft|Ascroft]]
+| uitspeler3         =[[Jeffrey Altheer|Altheer]] {{Gele kaart|45|45}} {{Wissel uit-in|70}} [[Stan Respen|Respen]] {{Gele kaart|88|88}})
+| uitspeler4         =[[Niels Fleuren|Fleuren]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5         =[[Joeri Schroijen|Schroijen]]
+| uitspeler6         =[[Quin Kruijsen|Kruijsen]]
+| uitspeler7         =[[Prince Rajcomar|Rajcomar]]
+| uitspeler8         =[[Aron Gielen|Gielen]] {{Wissel uit-in|8}} [[Danny Post|Post]] {{Wissel uit-in|55}} [[Vito van Crooij|Van Crooij]]))
+| uitspeler9         =[[Jules Reimerink|Reimerink]]
+| uitspeler10        =[[Leon de Kogel|De Kogel]]
+| uitspeler11        =[[Dyon Gijzen|Gijzen]]
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Shaquille Simmons|Simmons]], [[Daan Verlijsdonk|Verlijsdonk]]
+}}
+
+Speelronde 31:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />14 maart 2014, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Dordrecht]]
+| ruststand            =0-1
+| eindstand            =0-2
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.700
+| scheidsrechter       =Arbiter: [[Dennis Higler|Higler]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|23}} [[Paul Gladon|Gladon]]<br />{{Goal|90}} [[Giovanni Korte|Korte]]
+| bijzonderheden       =
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Niels Fleuren|Fleuren]]
+| thuisspeler3         =[[Jeffrey Altheer|Altheer]] {{Rode kaart|0|86}}
+| thuisspeler4         =[[Pim Balkestein|Balkestein]] {{Gele kaart|67|67}}
+| thuisspeler5         =[[Joeri Schroijen|Schroijen]]
+| thuisspeler6         =[[Quin Kruijsen|Kruijsen]] {{Gele kaart|75|75}}
+| thuisspeler7         =[[Oğuzhan Türk|Türk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Danny Post|Post]] {{Wissel uit-in|76}} [[Guus Joppen|Joppen]])
+| thuisspeler9         =[[Jules Reimerink|Reimerink]] {{Gele kaart|39|39}}
+| thuisspeler10        =[[Prince Rajcomar|Rajcomar]] {{Gele kaart|49|49}}
+| thuisspeler11        =[[Dyon Gijzen|Gijzen]]
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Harry Ascroft|Ascroft]], [[Stan Respen|Respen]], [[Vito van Crooij|Van Crooij]], [[Shaquille Simmons|Simmons]]
+| uitspeler1         =[[Warner Hahn|Hahn]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler2         =[[Jeffrey Fortes|Fortes]]
+| uitspeler3         =[[William Troost-Ekong|Troost-Ekong]]
+| uitspeler4         =[[Matthew Steenvoorden|Steenvoorden]] {{Gele kaart|83|83}}
+| uitspeler5         =[[Marvin Peersman|Peersman]]
+| uitspeler6         =[[Wilmer Kousemaker|Kousemaker]] {{Wissel uit-in|79}}[[Javier Vet|Vet]])
+| uitspeler7         =[[Funso Ojo|Ojo]]
+| uitspeler8         =[[Youri Loen|Loen]] {{Wissel uit-in|79}} [[Robin Gosens|Gosens]])
+| uitspeler9         =[[Rihairo Meulens|Meulens]] {{Gele kaart|45|45}}
+| uitspeler10        =[[Paul Gladon|Gladon]]
+| uitspeler11        =[[Erixon Danso|Danso]] {{Wissel uit-in|60}} [[Giovanni Korte|Korte]])
+| reservebankuitploeg=[[Robbert te Loeke|Te Loeke]], [[Jordy van Deelen|Van Deelen]], [[Genaro Snijders|Snijders]], [[Felitciano Zschusschen|Zschusschen]]
+}}
+
+Speelronde 32:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />21 maart 2014, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Oss]]
+| ruststand            =1-0
+| eindstand            =3-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.900
+| scheidsrechter       =Arbiter: [[Jochem Kamphuis|Kamphuis]]
+| doelpuntenthuis      ={{Goal|35}} ([[Strafschop (voetbal)|pen.]]) [[Leon de Kogel|De Kogel]]<br />{{Goal|68}} [[Oğuzhan Türk|Türk]]<br />{{Goal|84}} [[Dyon Gijzen|Gijzen]]
+| doelpuntenuit        ={{Goal|59}} [[Jorzolino Falkenstein|Falkenstein]]<br />{{Goal|90}} [[Jonathan Opoku|Opoku]]
+| bijzonderheden       =[[Jeffrey Altheer|Altheer]] geschorst na [[rode kaart]], [[Quin Kruijsen|Kruijsen]] geschorst na 7e [[gele kaart]], [[Prince Rajcomar|Rajcomar]] geschorst na 5e [[gele kaart]]. Competitiedebuut [[Dylan Donkers|Donkers]] en [[Colin van Gool|Van Gool]] in het betaalde voetbal.
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Dylan Donkers|Donkers]] {{Wissel uit-in|60}} [[Guus Joppen|Joppen]])
+| thuisspeler3         =[[Harry Ascroft|Ascroft]]
+| thuisspeler4         =[[Pim Balkestein|Balkestein]]
+| thuisspeler5         =[[Joeri Schroijen|Schroijen]]
+| thuisspeler6         =[[Danny Post|Post]]
+| thuisspeler7         =[[Oğuzhan Türk|Türk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Selman Sevinç|Sevinç]] {{Wissel uit-in|82}} [[Colin van Gool|Van Gool]])
+| thuisspeler9         =[[Jules Reimerink|Reimerink]]
+| thuisspeler10        =[[Leon de Kogel|De Kogel]] {{Wissel uit-in|85}} [[Bas Hendriks|Hendriks]])
+| thuisspeler11        =[[Dyon Gijzen|Gijzen]]
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Stan Respen|Respen]], [[Vito van Crooij|Van Crooij]], [[Shaquille Simmons|Simmons]]
+| uitspeler1         =[[Luuk Koopmans|Koopmans]] {{Gele kaart|35|35}}
+| uitspeler2         =[[Sanny Monteiro|Monteiro]]
+| uitspeler3         =[[Lorenzo Piqué|Piqué]] {{Gele kaart|61|61}}
+| uitspeler4         =[[Marcel van der Sloot|Van der Sloot]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|84|84}}
+| uitspeler5         =[[Gieljan Tissingh|Tissingh]] {{Wissel uit-in|73}} [[Maxim Deckers|Deckers]])
+| uitspeler6         =[[Dennis Janssen|D. Janssen]]
+| uitspeler7         =[[Joep van den Ouweland|Van den Ouweland]] {{Wissel uit-in|82}} [[Jordy Tutuarima|Tutuarima]])
+| uitspeler8         =[[Marko Maletić|Maletić]]
+| uitspeler9         =[[Ryan Sanusi|Sanusi]] {{Gele kaart|60|60}}
+| uitspeler10        =[[Johnatan Opoku|Opoku]]
+| uitspeler11        =[[Jorzolino Falkenstein|Falkenstein]]
+| reservebankuitploeg=[[Rein Baart|Baart]], [[Rewien Ramlal|Ramlal]], [[Luuk Hultermans|Hultermans]], [[Floris Burgers|Burgers]], [[Gigli Ndefe|Ndefe]]
+}}
+
+Speelronde 33:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />29 maart 2014, 16:30
+| thuisploeg           =[[BV De Graafschap|De Graafschap]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =2-0
+| eindstand            =3-1
+| stadion              =[[De Vijverberg]], [[Doetinchem (stad)|Doetinchem]]
+| toeschouwers         =6.896
+| scheidsrechter       =Arbiter: [[Reinold Wiedemeijer|Wiedemeijer]]
+| doelpuntenthuis      ={{Goal|6}} [[Nathan Kabasele|Kabasele]]<br />{{Goal|14}} [[Nathan Kabasele|Kabasele]]<br />{{Goal|78}} [[Vincent Vermeij|Vermeij]]
+| doelpuntenuit        ={{Goal|56}} [[Prince Rajcomar|Rajcomar]]
+| bijzonderheden       =
+| thuisspeler1           =[[Theo Zwarthoed|Zwarthoed]]
+| thuisspeler2           =[[Nathaniel Will|Will]] {{Wissel uit-in|76}} [[Ties Evers|Evers]])
+| thuisspeler3           =[[Robin Pröpper|Pröpper]]
+| thuisspeler4           =[[Ted van de Pavert|Van de Pavert]]
+| thuisspeler5           =[[Vlatko Lazić|Lazić]]
+| thuisspeler6           =[[Tim Vincken|Vincken]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8           =[[Soufian Echcharaf|Echcharaf]] {{Gele kaart|32|32}} {{Wissel uit-in|72}} [[Caner Cavlan|Cavlan]])
+| thuisspeler9           =[[Dean Koolhof|Koolhof]]
+| thuisspeler10          =[[Vincent Vermeij|Vermeij]]
+| thuisspeler11          =[[Nathan Kabasele|Kabasele]] {{Wissel uit-in|64}} [[Brahim Darri|Darri]])
+| reservebankthuisploeg  =[[Jasper Heusinkveld|Heusinkveld]], [[Milan Massop|Massop]], [[Tom Menting|Menting]], [[Coen Maertzdorf|Maertzdorf]] 
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Harry Ascroft|Ascroft]]
+| uitspeler3         =[[Jeffrey Altheer|Altheer]]
+| uitspeler4         =[[Pim Balkestein|Balkestein]]
+| uitspeler5         =[[Joeri Schroijen|Schroijen]]
+| uitspeler6         =[[Selman Sevinç|Sevinç]] {{Wissel uit-in|86}} [[Bas Hendriks|Hendriks]])
+| uitspeler7         =[[Oğuzhan Türk|Türk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler8         =[[Quin Kruijsen|Kruijsen]] {{Gele kaart|27|27}}
+| uitspeler9         =[[Jules Reimerink|Reimerink]] {{rode kaart|2|48|85}}
+| uitspeler10        =[[Leon de Kogel|De Kogel]] {{Wissel uit-in|46}} [[Prince Rajcomar|Rajcomar]])
+| uitspeler11        =[[Dyon Gijzen|Gijzen]] {{Wissel uit-in|81}} [[Dylan Donkers|Donkers]])
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Danny Post|Post]], [[Colin van Gool|Van Gool]]
+}}
+
+Speelronde 34:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />4 april 2014, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Emmen]]
+| ruststand            =1-1
+| eindstand            =2-1
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.700
+| scheidsrechter       =Arbiter: [[Davy Otto|Otto]]
+| doelpuntenthuis      ={{Goal|18}} [[Oğuzhan Türk|Türk]]<br />{{Goal|72}} [[Prince Rajcomar|Rajcomar]]
+| doelpuntenuit        ={{Goal|30}} [[Roland Bergkamp|Bergkamp]]
+| bijzonderheden       =[[Jules Reimerink|Reimerink]] geschorst na [[rode kaart]]
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Dylan Donkers|Donkers]]
+| thuisspeler3         =[[Harry Ascroft|Ascroft]] {{Gele kaart|78|78}}
+| thuisspeler4         =[[Pim Balkestein|Balkestein]]
+| thuisspeler5         =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|69}} [[Randy Wolters|Wolters]])
+| thuisspeler6         =[[Selman Sevinç|Sevinç]] {{Gele kaart|83|83}}
+| thuisspeler7         =[[Oğuzhan Türk|Türk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Jeffrey Altheer|Altheer]]
+| thuisspeler9         =[[Dyon Gijzen|Gijzen]]
+| thuisspeler10        =[[Prince Rajcomar|Rajcomar]]
+| thuisspeler11        =[[Bas Hendriks|Hendriks]] {{Wissel uit-in|56}} [[Niels Fleuren|Fleuren]])
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Colin van Gool|Van Gool]], [[Aron Gielen|Gielen]], [[Daan Verlijsdonk|Verlijsdonk]]
+| uitspeler1         =[[Peter van der Vlag|Van der Vlag]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler2         =[[Said Bakkati|Bakkati]] {{Gele kaart|38|38}}
+| uitspeler3         =[[Kevin Görtz|Görtz]]
+| uitspeler4         =[[Tim Siekman|Siekman]] {{Wissel uit-in|28}} [[Yannick de Wit|De Wit]] {{Gele kaart|40|40}})
+| uitspeler5         =[[Shkodran Metaj|Metaj]] {{Gele kaart|25|25}}
+| uitspeler6         =[[Sander Rozema|Rozema]] {{Wissel uit-in|80}} [[Frits Dantuma|Dantuma]])
+| uitspeler7         =[[Alexander Bannink|Bannink]] {{Wissel uit-in|76}} [[Wout Weghorst|Weghorst]])
+| uitspeler8         =[[Leandro Resida|Resida]] {{Wissel uit-in|80}} [[Anmar Almubaraki|Almubaraki]])
+| uitspeler9         =[[Oebele Schokker|Schokker]]
+| uitspeler10        =[[Roland Bergkamp|Bergkamp]]
+| uitspeler11        =[[Quenten Martinus|Martinus]]
+| reservebankuitploeg=[[Bart Woering|Woering]], [[Ahmed Ndayisaba|Ndayisaba]], [[Aladji Barrie|Barrie]], [[Maurice Kampman|Kampman]]
+}}
+
+Speelronde 35:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />11 april 2014, 20:00
+| thuisploeg           =[[Fortuna Sittard]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =2-0
+| eindstand            =2-1
+| stadion              =[[Offermans Joosten stadion]], [[Sittard]]
+| toeschouwers         =4.123
+| scheidsrechter       =Arbiter: [[Martin van den Kerkhof|Van den Kerkhof]]
+| doelpuntenthuis      ={{Goal|16}} [[Patrick N'Koyi|N'Koyi]]<br />{{Goal|39}} [[Patrick N'Koyi|N'Koyi]]
+| doelpuntenuit        ={{Goal|59}} [[Randy Wolters|Wolters]]
+| bijzonderheden       =
+| thuisspeler1         =[[Ferhat Kaya|Kaya]]
+| thuisspeler2         =[[Fatih Turan|Turan]]
+| thuisspeler3         =[[Yoann de Boer|De Boer]]
+| thuisspeler4         =[[Timothy Dreesen|Dreesen]]
+| thuisspeler5         =[[Sjoerd Linssen|Linssen]] {{Gele kaart|56|56}}
+| thuisspeler6         =[[Roel Janssen (voetballer, 1990)|Janssen]] {{Wissel uit-in|83}} [[Franco Zennaro|Zennaro]])
+| thuisspeler7         =[[Jordie Briels|Briels]]
+| thuisspeler8         =[[Ramon Voorn|Voorn]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuitspeler9         =[[Jeffrey Vlug|Vlug]] {{Wissel uit-in|70}} [[Tarik Bhar|Bahr]])
+| thuisspeler10        =[[Patrick N'Koyi|N'Koyi]] {{Wissel uit-in|85}} [[Gevaro Nepomuceno|Nepomuceno]])
+| thuisspeler11        =[[Abdelaziz Khalouta|Khalouta]]
+| reservebankthuisploeg=[[Glenn Daniels|Daniels]], [[Patrick Amoah|Amoah]], [[Lars Gulpen|Gulpen]], [[Kevin Kis|Kis]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Dylan Donkers|Donkers]] {{Wissel uit-in|57}} [[Harry Ascroft|Ascroft]])
+| uitspeler3         =[[Jeffrey Altheer|Altheer]] {{Gele kaart|85|85}}
+| uitspeler4         =[[Pim Balkestein|Balkestein]] {{Wissel uit-in|39}} [[Randy Wolters|Wolters]] {{Gele kaart|53|53}})
+| uitspeler5         =[[Niels Fleuren|Fleuren]]
+| uitspeler6         =[[Selman Sevinç|Sevinç]]
+| uitspeler7         =[[Oğuzhan Türk|Türk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler8         =[[Joeri Schroijen|Schroijen]]
+| uitspeler9         =[[Jules Reimerink|Reimerink]]
+| uitspeler10        =[[Prince Rajcomar|Rajcomar]]
+| uitspeler11        =[[Dyon Gijzen|Gijzen]] {{Wissel uit-in|87}} [[Travis Cooper|Cooper]])
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Aron Gielen|Gielen]], [[Bas Hendriks|Hendriks]], [[Colin van Gool|Van Gool]]
+}}
+
+Speelronde 36:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />18 april 2014, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Almere City FC]]
+| ruststand            =1-1
+| eindstand            =3-3
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.900
+| scheidsrechter       =Arbiter: [[Merlijn Gerritsen|Gerritsen]]
+| doelpuntenthuis      ={{Goal|23}} [[Selman Sevinç|Sevinç]]<br />{{Goal|56}} [[Selman Sevinç|Sevinç]]<br />{{Goal|88}} [[Leon de Kogel|De Kogel]]
+| doelpuntenuit        ={{Goal|20}} [[Charles Dissels|Dissels]]<br />{{Goal|52}} ([[Strafschop (voetbal)|pen.]]) [[Charles Dissels|Dissels]]<br />{{Goal|65}} [[Cees Toet|Toet]]
+| bijzonderheden       =[[Randy Wolters|Wolters]] geschorst na 7e [[gele kaart]]
+| thuisspeler1         =[[Danny Wintjens|Wintjens]]
+| thuisspeler2         =[[Harry Ascroft|Ascroft]] {{Gele kaart|62|62}} {{Wissel uit-in|66}} [[Dylan Donkers|Donkers]])
+| thuisspeler3         =[[Niels Fleuren|Fleuren]]
+| thuisspeler4         =[[Pim Balkestein|Balkestein]]
+| thuisspeler5         =[[Joeri Schroijen|Schroijen]]
+| thuisspeler6         =[[Selman Sevinç|Sevinç]]
+| thuisspeler7         =[[Oğuzhan Türk|Türk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Jeffrey Altheer|Altheer]]
+| thuisspeler9         =[[Jules Reimerink|Reimerink]]
+| thuisspeler10        =[[Prince Rajcomar|Rajcomar]]
+| thuisspeler11        =[[Dyon Gijzen|Gijzen]] {{Wissel uit-in|66}} [[Leon de Kogel|De Kogel]])
+| reservebankthuisploeg=[[Eric Verstappen|Verstappen]], [[Vito van Crooij|Van Crooij]], [[Colin van Gool|Van Gool]], [[Aron Gielen|Gielen]], [[Bas Hendriks|Hendriks]]
+| uitspeler1         =[[Marco van Duin|Van Duin]]
+| uitspeler2         =[[Fahd Aktaou|Aktaou]]
+| uitspeler3         =[[Sven Nieuwpoort|S. Nieuwpoort]] {{Gele kaart|82|82}}
+| uitspeler4         =[[Sander Keller|Keller]] {{Wissel uit-in|55}} [[Cees Toet|Toet]])
+| uitspeler5         =[[Bryan Ottenhoff|Ottenhoff]]
+| uitspeler6         =[[Jergé Hoefdraad|Hoefdraad]] 
+| uitspeler7         =[[Ricardo Kip|Kip]]
+| uitspeler8         =[[Soufyan Ahannach|Ahannach]]
+| uitspeler9         =[[Charles Dissels|Dissels]]
+| uitspeler10        =[[Jason Oost|Oost]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|66}} [[Enzio Boldewijn|Boldewijn]])
+| uitspeler11        =[[Vincent Janssen|Janssen]] {{Wissel uit-in|83}} [[Khalid Tadmine|Tadmine]])
+| reservebankuitploeg=[[Agil Etemadi|Etemadi]], [[Mike Busse|Busse]], [[Tim Receveur|Receveur]], [[Lars Nieuwpoort|L. Nieuwpoort]]
+}}
+
+Speelronde 37:
+{{Tabel voetbalwedstrijd
+| datum                =maandag<br />2 april 2014, 14:30
+| thuisploeg           =[[Jong PSV]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =2-1
+| stadion              =[[Philips Stadion]], [[Eindhoven (stad)|Eindhoven]]
+| toeschouwers         =1.058
+| scheidsrechter       =Arbiter: [[Stijn Berben|Berben]]
+| doelpuntenthuis      ={{Goal|38}} [[Rai Vloet|Vloet]]<br />{{Goal|68}} [[Menno Koch|Koch]]
+| doelpuntenuit        ={{Goal|71}} [[Joeri Schroijen|Schroijen]]
+| bijzonderheden       =
+| thuisspeler1         =[[Jesse Bertrams|J. Bertrams]]
+| thuisspeler2         =[[Dennis Dengering|Dengering]] {{Gele kaart|34|34}}
+| thuisspeler3         =[[Jordy de Wijs|De Wijs]] {{Wissel uit-in|73}} [[Sander Heesakkers|Heesakkers]])
+| thuisspeler4         =[[Menno Koch|Koch]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Farshad Noor|Noor]]
+| thuisspeler6         =[[Tufan Özbozkurt|Özbozkurt]] {{Wissel uit-in|87}} [[Thomas Horsten|Horsten]])
+| thuisspeler7         =[[Rai Vloet|Vloet]]
+| thuisspeler8         =[[Clint Leemans|Leemans]]
+| thuisspeler9         =[[Aleksandar Boljević|Boljević]]
+| thuisspeler10        =[[Alex Schalk|Schalk]]
+| thuisspeler11        =[[Mohamed Rayhi|Rayhi]] {{Wissel uit-in|73}} [[Elvio van Overbeek|Van Overbeek]])
+| reservebankthuisploeg=[[Benjamin van Leer|Van Leer]] 
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Dylan Donkers|Donkers]] {{Wissel uit-in|54}} [[Pim Balkestein|Balkestein]])
+| uitspeler3         =[[Jeffrey Altheer|Altheer]]
+| uitspeler4         =[[Niels Fleuren|Fleuren]]
+| uitspeler5         =[[Joeri Schroijen|Schroijen]]
+| uitspeler6         =[[Selman Sevinç|Sevinç]] {{Wissel uit-in|63}} [[Quin Kruijsen|Kruijsen]])
+| uitspeler7         =[[Oğuzhan Türk|Türk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|85|85}}
+| uitspeler8         =[[Dyon Gijzen|Gijzen]] {{Wissel uit-in|46}} [[Leon de Kogel|De Kogel]] {{Gele kaart|54|54}})
+| uitspeler9         =[[Jules Reimerink|Reimerink]]
+| uitspeler10        =[[Prince Rajcomar|Rajcomar]]
+| uitspeler11        =[[Randy Wolters|Wolters]]
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Harry Ascroft|Ascroft]], [[Aron Gielen|Gielen]], [[Bas Hendriks|Hendriks]]
+}}
+
+Speelronde 38:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />25 april 2014, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Volendam]]
+| ruststand            =1-0
+| eindstand            =4-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.800
+| scheidsrechter       =Arbiter: [[Björn Kuipers|Kuipers]]
+| doelpuntenthuis      ={{Goal|25}} [[Leon de Kogel|De Kogel]]<br />{{Goal|51}} [[Leon de Kogel|De Kogel]]<br />{{Goal|53}} [[Oğuzhan Türk|Türk]]<br />{{Goal|64}} [[Oğuzhan Türk|Türk]]
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Niels Fleuren|Fleuren]]
+| thuisspeler3         =[[Jeffrey Altheer|Altheer]]
+| thuisspeler4         =[[Pim Balkestein|Balkestein]]
+| thuisspeler5         =[[Joeri Schroijen|Schroijen]]
+| thuisspeler6         =[[Selman Sevinç|Sevinç]] {{Gele kaart|48|48}}
+| thuisspeler7         =[[Oğuzhan Türk|Türk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Quin Kruijsen|Kruijsen]] {{Wissel uit-in|83}} [[Aron Gielen|Gielen]] {{Gele kaart|85|85}})
+| thuisspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|55}} [[Dyon Gijzen|Gijzen]])
+| thuisspeler10        =[[Leon de Kogel|De Kogel]] {{Wissel uit-in|68}} [[Prince Rajcomar|Rajcomar]])
+| thuisspeler11        =[[Randy Wolters|Wolters]]
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Harry Ascroft|Ascroft]], [[Bas Hendriks|Hendriks]], [[Dylan Donkers|Donkers]]
+| uitspeler1         =[[Theo Timmermans (1989)|Timmermans]]
+| uitspeler2         =[[Raoul Esseboom|Esseboom]]  {{Gele kaart|41|41}} {{Wissel uit-in|46}} [[Henk Veerman|H. Veerman]])
+| uitspeler3         =[[Henny Schilder|Schilder]]
+| uitspeler4         =[[Gijs Luirink|Luirink]]
+| uitspeler5         =[[Nick Coster|Coster]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler6         =[[Tom Overtoom|Overtoom]]
+| uitspeler7         =[[Levi Schwiebbe|Schwiebbe]]  {{Gele kaart|21|21}} {{Wissel uit-in|69}} [[Oscar Wilffert|Wilffert]])
+| uitspeler8         =[[Brandley Kuwas|Kuwas]]
+| uitspeler9         =[[Ludcinio Marengo|Marengo]]  {{Gele kaart|81|81}}
+| uitspeler10        =[[Robert Mühren|Mühren]]
+| uitspeler11        =[[Soufiane Laghmouchi|Laghmouchi]] {{Wissel uit-in|82}} [[Damiën Menzo|Menzo]])
+| reservebankuitploeg=[[Roy Pistoor|Pistoor]], [[Erik Schouten|Schouten]], [[Kevin Wattamaleo|Wattamaleo]]
+}}
+
+=== [[Play-offs Nederlands voetbal 2014|Play-offs]] ===
+
+Tweede ronde heenwedstrijd:
+{{Tabel voetbalwedstrijd
+| datum                =donderdag<br />8 mei 2014, 19:45
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Dordrecht]]
+| ruststand            =0-1
+| eindstand            =1-3
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.500
+| scheidsrechter       =Arbiter: [[Bas Nijhuis|Nijhuis]]
+| doelpuntenthuis      ={{Goal|56}} [[Randy Wolters|Wolters]]
+| doelpuntenuit        ={{Goal|20}} [[Paul Gladon|Gladon]]<br />{{Goal|85}} [[Javier Vet|Vet]]<br />{{Goal|90}} [[Jessy Mayele|Mayele]]
+| bijzonderheden       =
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Niels Fleuren|Fleuren]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Jeffrey Altheer|Altheer]]
+| thuisspeler4         =[[Danny Post|Post]] {{Wissel uit-in|46}} [[Guus Joppen|Joppen]])
+| thuisspeler5         =[[Joeri Schroijen|Schroijen]]
+| thuisspeler6         =[[Selman Sevinç|Sevinç]] {{Gele kaart|44|44}}
+| thuisspeler7         =[[Oğuzhan Türk|Türk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|26}} [[Dyon Gijzen|Gijzen]] {{Gele kaart|60|60}})
+| thuisspeler8         =[[Quin Kruijsen|Kruijsen]]
+| thuisspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|82}} [[Prince Rajcomar|Rajcomar]])
+| thuisspeler10        =[[Leon de Kogel|De Kogel]]
+| thuisspeler11        =[[Randy Wolters|Wolters]]
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Aron Gielen|Gielen]], [[Colin van Gool|Van Gool]], [[Maiky Fecunda|Fecunda]]
+| uitspeler1         =[[Warner Hahn|Hahn]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler2         =[[Jeffrey Fortes|Fortes]] {{Gele kaart|36|36}}
+| uitspeler3         =[[Matthew Steenvoorden|Steenvoorden]]
+| uitspeler4         =[[Ilias Haddad|Haddad]] {{Gele kaart|45|45}}
+| uitspeler5         =[[Marvin Peersman|Peersman]]
+| uitspeler6         =[[Funso Ojo|Ojo]]
+| uitspeler7         =[[Youri Loen|Loen]] {{Wissel uit-in|74}} [[Javier Vet|Vet]] {{Gele kaart|87|87}})
+| uitspeler8         =[[Robin Gosens|Gosens]] {{Gele kaart|14|14}}
+| uitspeler9         =[[Rihairo Meulens|Meulens]] {{Wissel uit-in|89}} [[Jessy Mayele|Mayele]])
+| uitspeler10        =[[Paul Gladon|Gladon]]
+| uitspeler11        =[[Giovanni Korte|Korte]] {{Gele kaart|58|58}} {{Wissel uit-in|81}} [[Genaro Snijders|Snijders]])
+| reservebankuitploeg=[[Robbert te Loeke|Te Loeke]], [[William Troost-Ekong|Troost-Ekong]], [[Jordy van Deelen|Van Deelen]], [[Adnan Alisic|Alisic]]
+}}
+
+Tweede ronde return:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />11 mei 2014, 14:30
+| thuisploeg           =[[FC Dordrecht]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =2-1
+| stadion              =[[GN Bouw Stadion]], [[Dordrecht (Nederland)|Dordrecht]]
+| toeschouwers         =3.198
+| scheidsrechter       =Arbiter: [[Kevin Blom|Blom]]
+| doelpuntenthuis      ={{Goal|6}} [[Paul Gladon|Gladon]]<br />{{Goal|83}} [[Jeffrey Fortes|Fortes]]
+| doelpuntenuit        ={{Goal|49}} [[Jules Reimerink|Reimerink]]
+| bijzonderheden       =VVV uitgeschakeld, FC Dordrecht paatst zich voor de finale tegen Sparta.
+| thuisspeler1         =[[Warner Hahn|Hahn]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler2         =[[Jeffrey Fortes|Fortes]] {{Wissel uit-in|84}} [[Jordy van Deelen|Van Deelen]])
+| thuisspeler3         =[[Matthew Steenvoorden|Steenvoorden]]
+| thuisspeler4         =[[Ilias Haddad|Haddad]]
+| thuisspeler5         =[[Marvin Peersman|Peersman]]
+| thuisspeler6         =[[Funso Ojo|Ojo]]
+| thuisspeler7         =[[Youri Loen|Loen]] {{Wissel uit-in|85}} [[Adnan Alisic|Alisic]])
+| thuisspeler8         =[[Robin Gosens|Gosens]] {{Wissel uit-in|58}} [[Javier Vet|Vet]])
+| thuisspeler9         =[[Genaro Snijders|Snijders]]
+| thuisspeler10        =[[Paul Gladon|Gladon]]
+| thuisspeler11        =[[Giovanni Korte|Korte]]
+| reservebankthuisploeg=[[Robbert te Loeke|Te Loeke]], [[William Troost-Ekong|Troost-Ekong]], [[Nando Wormgoor|Wormgoor]], [[Jessy Mayele|Mayele]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Maiky Fecunda|Fecunda]]
+| uitspeler3         =[[Aron Gielen|Gielen]]
+| uitspeler4         =[[Niels Fleuren|Fleuren]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5         =[[Joeri Schroijen|Schroijen]] {{Gele kaart|83|83}}
+| uitspeler6         =[[Selman Sevinç|Sevinç]]
+| uitspeler7         =[[Prince Rajcomar|Rajcomar]]
+| uitspeler8         =[[Quin Kruijsen|Kruijsen]]
+| uitspeler9         =[[Dyon Gijzen|Gijzen]] {{Wissel uit-in|46}} [[Jules Reimerink|Reimerink]])
+| uitspeler10        =[[Leon de Kogel|De Kogel]]
+| uitspeler11        =[[Randy Wolters|Wolters]] {{Gele kaart|16|16}}
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Pim Balkestein|Balkestein]], [[Colin van Gool|Van Gool]], [[Bas Hendriks|Hendriks]], [[Shaquille Simmons|Simmons]], [[Vito van Crooij|Van Crooij]]
+}}
+
+=== [[KNVB beker 2013/14 (mannen)|KNVB beker]] ===
+
+Tweede ronde:
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />24 september 2013, 20:00
+| thuisploeg           =[[FC Oss]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =1-2
+| stadion              =[[Frans Heesenstadion|Frans Heesen Stadion]], [[Oss (stad)|Oss]]
+| toeschouwers         =711
+| scheidsrechter       =Arbiter: [[Rogier Honig|Honig]]
+| doelpuntenthuis      ={{Goal|81}} [[Marko Maletić|Maletić]]
+| doelpuntenuit        ={{Goal|41}} [[Prince Rajcomar|Rajcomar]]<br />{{Goal|89}} [[Jules Reimerink|Reimerink]]
+| bijzonderheden       =[[Leon de Kogel]] geschorst na [[rode kaart]]. VVV plaatst zich voor het eerst sinds seizoen 2009-2010 weer voor de derde bekerronde.
+| thuisspeler1         =[[Richard Arends (voetballer)|Arends]]
+| thuisspeler2         =[[Sanny Monteiro|Monteiro]] {{Wissel uit-in|79}} [[Guyon Philips|Philips]])
+| thuisspeler3         =[[Lorenzo Piqué|Piqué]]
+| thuisspeler4         =[[Jochem Jansen|Jansen]]
+| thuisspeler5         =[[Gieljan Tissingh|Tissingh]]
+| thuisspeler6         =[[Dennis Janssen|D. Janssen]]
+| thuisspeler7         =[[Joep van den Ouweland|Van den Ouweland]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Roel van de Sande|Van de Sande]]
+| thuisspeler9         =[[Wesley Deenen|Deenen]]
+| thuisspeler10        =[[Marko Maletić|Maletić]]
+| thuisspeler11        =[[Johnatan Opoku|Opoku]] {{Wissel uit-in|79}} [[Jorzolino Falkenstein|Falkenstein]])
+| reservebankthuisploeg=[[Luuk Koopmans|Koopmans]], [[Luuk Hultermans|Hultermans]], [[Gigli Ndefe|Ndefe]]
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Jerold Promes|Promes]]
+| uitspeler4         =[[Pim Balkestein|Balkestein]]
+| uitspeler5         =[[Niels Fleuren|Fleuren]]
+| uitspeler6         =[[Danny Post|Post]]
+| uitspeler7         =[[Oğuzhan Türk|Türk]] {{Wissel uit-in|90}} [[Jeffrey Altheer|Altheer]])
+| uitspeler8         =[[Quin Kruijsen|Kruijsen]]
+| uitspeler9         =[[Yuki Otsu|Otsu]] {{Gele kaart|44|44}} {{Wissel uit-in|76}} [[Jules Reimerink|Reimerink]] {{Gele kaart|90|90}})
+| uitspeler10        =[[Prince Rajcomar|Rajcomar]] {{Wissel uit-in|76}} [[Travis Cooper|Cooper]])
+| uitspeler11        =[[Randy Wolters|Wolters]]
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Dyon Gijzen|Gijzen]], [[Bas Hendriks|Hendriks]], [[Selman Sevinç|Sevinç]]
+}}
+
+Derde ronde:
+{{Tabel voetbalwedstrijd
+| datum                =donderdag<br />31 oktober 2013, 18:45
+| thuisploeg           =[[sc Heerenveen]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =1-0
+| stadion              =[[Abe Lenstra Stadion]], [[Heerenveen (plaats)|Heerenveen]]
+| toeschouwers         =12.000
+| scheidsrechter       =Arbiter: [[Danny Makkelie|Makkelie]]
+| doelpuntenthuis      ={{Goal|22}} [[Ramon Zomer|Zomer]]
+| doelpuntenuit        =
+| bijzonderheden       =VVV uitgeschakeld, sc Heerenveen plaatst zich voor de achtste finale.
+| thuisspeler1         =[[Kristoffer Nordfeldt|Nordfeldt]]
+| thuisspeler2         =[[Pelé van Anholt|Van Anholt]]
+| thuisspeler3         =[[Kenny Otigba|Otigba]]
+| thuisspeler4         =[[Ramon Zomer|Zomer]]
+| thuisspeler5         =[[Mitchell Dijks|Dijks]]
+| thuisspeler6         =[[Hakim Ziyech|Ziyech]]
+| thuisspeler7         =[[Marten de Roon|De Roon]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Magnus Wolff Eikrem|Eikrem]]
+| thuisspeler9         =[[Rajiv van La Parra|Van La Parra]] {{Wissel uit-in|70}} [[Luciano Slagveer|Slagveer]])
+| thuisspeler10        =[[Alfreð Finnbogason|Finnbogason]]
+| thuisspeler11        =[[Yanic Wildschut|Wildschut]] {{Wissel uit-in|89}} [[Uche Nwofor|Nwofor]])
+| reservebankthuisploeg=[[Brian Vandenbussche|Vandenbussche]], [[Christian Kum|Kum]], [[Joeri de Kamps|De Kamps]], [[Jukka Raitala|Raitala]], [[Joey van den Berg|Van den Berg]]
+| uitspeler1           =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2           =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3           =[[Jerold Promes|Promes]] {{Wissel uit-in|26}} [[Jeffrey Altheer|Altheer]])
+| uitspeler4           =[[Pim Balkestein|Balkestein]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Danny Post|Post]]
+| uitspeler7           =[[Oğuzhan Türk|Türk]]
+| uitspeler8           =[[Yuki Otsu|Otsu]]
+| uitspeler9           =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|77}} [[Prince Rajcomar|Rajcomar]])
+| uitspeler10          =[[Leon de Kogel|De Kogel]]
+| uitspeler11          =[[Randy Wolters|Wolters]] {{Wissel uit-in|46}} [[Quin Kruijsen|Kruijsen]])
+| reservebankuitploeg  =[[Danny Wintjens|Wintjens]], [[Travis Cooper|Cooper]], [[Dyon Gijzen|Gijzen]], [[Selman Sevinç|Sevinç]]
+}}
+
+== Oefenwedstrijden ==
+
+=== Voorbereiding ===
+
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />2 juli 2013, 19:00
+| thuisploeg           =[[VV VOS|VOS]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-2
+| eindstand            =0-4
+| stadion              =Sportpark Merelweg, [[Venlo (stad)|Venlo]]
+| toeschouwers         =450
+| scheidsrechter       =
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|9}} [[Dyon Gijzen|Gijzen]]<br />{{Goal|31}} [[Uche Nwofor|Nwofor]]<br />{{Goal|65}} [[Travis Cooper|Cooper]]<br />{{Goal|70}} [[Oğuzhan Türk|Türk]]
+| bijzonderheden       =
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1           =[[Danny Wintjens|Wintjens]] {{Wissel uit-in|46}} [[Eric Verstappen|Verstappen]])
+| uitspeler2           =[[Guus Joppen|Joppen]]
+| uitspeler3           =[[Damir Mirvić|Mirvić]]
+| uitspeler4           =[[Pim Balkestein|Balkestein]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Oğuzhan Türk|Türk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]])
+| uitspeler6           =[[Quin Kruijsen|Kruijsen]] {{Wissel uit-in|80}} [[Niels Fleuren|Fleuren]])
+| uitspeler7           =[[Barry Maguire|Maguire]] {{Wissel uit-in|35}} [[Jeffrey Altheer|Altheer]])
+| uitspeler8           =[[Dyon Gijzen|Gijzen]] {{Wissel uit-in|46}} [[Selman Sevinç|Sevinç]])
+| uitspeler9           =[[Yuki Otsu|Otsu]] {{Wissel uit-in|46}} [[Bas Hendriks|Hendriks]])
+| uitspeler10          =[[Uche Nwofor|Nwofor]] {{Wissel uit-in|46}} [[Daan Verlijsdonk|Verlijsdonk]])
+| uitspeler11          =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|46}} [[Travis Cooper|Cooper]])
+| reservebankuitploeg  =
+}}
+
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />6 juli 2013, 16:00
+| thuisploeg           =[[HBSV]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-2
+| eindstand            =0-4
+| stadion              =Sportpark Schansheide, [[Hout-Blerick]]
+| toeschouwers         =650
+| scheidsrechter       =
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|14}} [[Jules Reimerink|Reimerink]]<br />{{Goal|25}} ([[Strafschop (voetbal)|pen.]]) [[Uche Nwofor|Nwofor]]<br />{{Goal|67}} [[Daan Verlijsdonk|Verlijsdonk]]<br />{{Goal|73}} [[Selman Sevinç|Sevinç]]
+| bijzonderheden       =
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1           =[[Danny Wintjens|Wintjens]] {{Wissel uit-in|46}} [[Eric Verstappen|Verstappen]])
+| uitspeler2           =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Stan Respen|Respen]])
+| uitspeler3           =[[Damir Mirvić|Mirvić]]
+| uitspeler4           =[[Pim Balkestein|Balkestein]] {{Wissel uit-in|46}} [[Harry Ascroft|Ascroft]])
+| uitspeler5           =[[Niels Fleuren|Fleuren]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler6           =[[Dyon Gijzen|Gijzen]] {{Wissel uit-in|46}} [[Bas Hendriks|Hendriks]])
+| uitspeler7           =[[Jeffrey Altheer|Altheer]] {{Wissel uit-in|46}} [[Selman Sevinç|Sevinç]])
+| uitspeler8           =[[Yuki Otsu|Otsu]]
+| uitspeler9           =[[Travis Cooper|Cooper]]
+| uitspeler10          =[[Uche Nwofor|Nwofor]] {{Wissel uit-in|46}} [[Daan Verlijsdonk|Verlijsdonk]])
+| uitspeler11          =[[Jules Reimerink|Reimerink]]
+| reservebankuitploeg  =
+}}
+
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />9 juli 2013, 19:00
+| thuisploeg           ={{DE-VLAG}} [[KFC Uerdingen 05]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =2-0
+| eindstand            =3-1
+| stadion              =[[Grotenburg-Stadion]], {{DE-VLAG}} [[Krefeld]]
+| toeschouwers         =1.165
+| scheidsrechter       =
+| doelpuntenthuis      ={{Goal|17}} [[Emrah Uzun|Uzun]]<br />{{Goal|29}} [[Benjamin Baltes|Baltes]]<br />{{Goal|77}} [[Meik Kuta|Kuta]]
+| doelpuntenuit        ={{Goal|69}} [[Travis Cooper|Cooper]]
+| bijzonderheden       =
+| thuisspeler1         =[[Sascha Samulewicz|Samulewicz]]
+| thuisspeler2         =[[Tim Rubink|Rubink]] {{Wissel uit-in|64}} [[Norman Jakubowski|Jakubowski]])
+| thuisspeler3         =[[Assimiou Touré|Touré]] {{Wissel uit-in|75}} [[Monir Ibrahim|Ibrahim]])
+| thuisspeler4         =[[Iannis Alexiou|Alexiou]] {{Wissel uit-in|75}} [[Marc-André Nimptsch|Nimptsch]])
+| thuisspeler5         =[[Andreas Korte|Korte]] {{Wissel uit-in|64}} [[Musa Çelik|Çelik]])
+| thuisspeler6         =[[Patrick Ellguth|Ellguth]] {{Wissel uit-in|64}} [[Waldemar Schattner|Schattner]])
+| thuisspeler7         =[[Issa Issa|Issa]] {{Wissel uit-in|75}} [[Lance Voorjans|Voorjans]])
+| thuisspeler8         =[[El Houcine Bougjdi|Bougjdi]] {{Wissel uit-in|68}} [[Jan Lukas Pirschel|Pirschel]])
+| thuisspeler9         =[[Benjamin Baltes|Baltes]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|64}} [[Meik Kuta|Kuta]])
+| thuisspeler10        =[[Moses Lamidi|Lamidi]] {{Wissel uit-in|64}} [[Ersan Tekkan|Tekkan]] [[Bestand:Captain sports.svg|12px|Aanvoerder]])
+| thuisspeler11        =[[Emrah Uzun|Uzun]] {{Wissel uit-in|75}} [[Dominik Oehlers|Oehlers]])
+| reservebankthuisploeg=
+| uitspeler1           =[[Niki Mäenpää|Mäenpää]] {{Wissel uit-in|46}} [[Danny Wintjens|Wintjens]])
+| uitspeler2           =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3           =[[Pim Balkestein|Balkestein]]
+| uitspeler4           =[[Harry Ascroft|Ascroft]] {{Wissel uit-in|66}} [[Selman Sevinç|Sevinç]])
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Quin Kruijsen|Kruijsen]] {{Wissel uit-in|46}} [[Barry Maguire|Maguire]])
+| uitspeler7           =[[Jeffrey Altheer|Altheer]] 
+| uitspeler8           =[[Yuki Otsu|Otsu]]
+| uitspeler9           =[[Travis Cooper|Cooper]] {{Wissel uit-in|78}} [[Daan Verlijsdonk|Verlijsdonk]])
+| uitspeler10          =[[Uche Nwofor|Nwofor]] {{Wissel uit-in|64}} [[Dyon Gijzen|Gijzen]])
+| uitspeler11          =[[Jules Reimerink|Reimerink]]
+| reservebankuitploeg  =
+}}
+
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />13 juli 2013, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             ={{BE-VLAG}} [[KRC Genk]]
+| ruststand            =0-0
+| eindstand            =0-1
+| stadion              =Sportpark Bakenbos, [[Tegelen]]
+| toeschouwers         =1.000
+| scheidsrechter       =Arbiter: [[Ed Janssen|Janssen]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|54}} [[Siebe Schrijvers|Schrijvers]]
+| bijzonderheden       =
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]] {{Wissel uit-in|46}} [[Danny Wintjens|Wintjens]])
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Pim Balkestein|Balkestein]]
+| thuisspeler4         =[[Jerold Promes|Promes]] {{Wissel uit-in|46}} [[Harry Ascroft|Ascroft]])
+| thuisspeler5         =[[Niels Fleuren|Fleuren]]
+| thuisspeler6         =[[Quin Kruijsen|Kruijsen]] {{Wissel uit-in|75}} [[Selman Sevinç|Sevinç]])
+| thuisspeler7         =[[Jeffrey Altheer|Altheer]] {{Wissel uit-in|75}} [[Bas Hendriks|Hendriks]])
+| thuisspeler8         =[[Barry Maguire|Maguire]] {{Wissel uit-in|46}} [[Uche Nwofor|Nwofor]])
+| thuisspeler9         =[[Travis Cooper|Cooper]] {{Wissel uit-in|62}} [[Dyon Gijzen|Gijzen]])
+| thuisspeler10        =[[Yuki Otsu|Otsu]] {{Rode kaart|0|36}}
+| thuisspeler11        =[[Jules Reimerink|Reimerink]]
+| reservebankthuisploeg=
+| uitspeler1           =[[László Köteles|Köteles]]
+| uitspeler2           =[[Anele Ngcongca|Anele]]
+| uitspeler3           =[[Kara Mbodj|Kara]]
+| uitspeler4           =[[Kalidou Koulibaly|Koulibaly]] {{Wissel uit-in|74}} [[Jeroen Simaeys|Simaeys]])
+| uitspeler5           =[[Katuku Tshimanga|Tshimanga]] {{Wissel uit-in|78}} [[Brian Hamalainen|Hamalainen]])
+| uitspeler6           =[[Julien Gorius|Gorius]]
+| uitspeler7           =[[Siebe Schrijvers|Schrijvers]] {{Gele kaart|70|70}} {{Wissel uit-in|78}} [[Kim Ojo|Ojo]])
+| uitspeler8           =[[Bennard Yao Kumordzi|Kumordzi]] {{Wissel uit-in|78}} [[Pieter Gerkens|Gerkens]])
+| uitspeler9           =[[Steeven Joseph-Monrose|Monrose]] {{Wissel uit-in|74}} [[Jordy Croux|Croux]])
+| uitspeler10          =[[Thomas Buffel|Buffel]]
+| uitspeler11          =[[Jelle Vossen|Vossen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| reservebankuitploeg  =
+}}
+
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />20 juli 2013, 16:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             ={{GR-VLAG}} [[OFI Kreta]]
+| ruststand            =0-0
+| eindstand            =1-0
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =1.400
+| scheidsrechter       =Arbiter: [[Pol van Boekel|Van Boekel]]
+| doelpuntenthuis      ={{Goal|76}} [[Pim Balkestein|Balkestein]]
+| doelpuntenuit        =
+| bijzonderheden       =10e editie [[Herman Teeuwen Memorial]]. De eerste wedstrijd in De Koel gespeeld op [[kunstgras]].
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Pim Balkestein|Balkestein]]
+| thuisspeler4          =[[Jerold Promes|Promes]] {{Wissel uit-in|64}} [[Selman Sevinç|Sevinç]])
+| thuisspeler5         =[[Niels Fleuren|Fleuren]]
+| thuisspeler6         =[[Jeffrey Altheer|Altheer]]
+| thuisspeler7         =[[Quin Kruijsen|Kruijsen]]
+| thuisspeler8         =[[Barry Maguire|Maguire]] {{Wissel uit-in|64}} [[Dyon Gijzen|Gijzen]])
+| thuisspeler9         =[[Travis Cooper|Cooper]] {{Wissel uit-in|71}} [[Bas Hendriks|Hendriks]])
+| thuisspeler10        =[[Uche Nwofor|Nwofor]] {{Wissel uit-in|64}} [[Prince Rajcomar|Rajcomar]])
+| thuisspeler11        =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|79}} [[Daan Verlijsdonk|Verlijsdonk]])
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]]
+| uitspeler1           =[[Iosif Daskalakis|Daskalakis]] {{Wissel uit-in|60}} [[Michalis Agrimakis|Agrimakis]])
+| uitspeler2           =[[Giannis Stathis|Stathis]] {{Wissel uit-in|60}} [[Christos Bourbos|Bourbos]])
+| uitspeler3           =[[Manolis Moniakis|Moniakis]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|60}} [[Carlos Milhazes|Milhazes]])
+| uitspeler4           =[[Lincoln Zvasiya|Zvasiya]] {{Wissel uit-in|60}} [[Panagiotis Kourdakis|Kourdakis]])
+| uitspeler5           =[[Babis Damianakis|Damianakis]] {{Wissel uit-in|60}} [[Theodoros Tripotseris|Tripotseris]])
+| uitspeler6           =[[Željko Kalajdžić|Kalajdžić]] {{Wissel uit-in|60}} [[Ricardo Matias Verón|Verón]])
+| uitspeler7           =[[José-Alex Ikeng|Ikeng]] {{Wissel uit-in|60}} [[Georgios Makris|Makris]])
+| uitspeler8           =[[Manolis Rovithis|Rovithis]] {{Wissel uit-in|60}} [[Michalis Fragoulakis|Fragoulakis]])
+| uitspeler9           =[[Michael Hoyos|Hoyos]] {{Wissel uit-in|60}} [[Vasilios Koutsianikoulis|Koutsianikoulis]])
+| uitspeler10          =[[Andreas Labropoulos|Labropoulos]] {{Wissel uit-in|60}} [[Giannis Vitoros|Vitoros]])
+| uitspeler11          =[[Thanasis Kanoulas|Kanoulas]] {{Wissel uit-in|60}} [[Thanasis Papazoglou (voetballer, 1988)|Papazoglou]])
+| reservebankuitploeg  =[[Konstantinos Banousis|Banousis]], [[Manolis Fazos|Fazos]]
+}}
+
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />27 juli 2013, 18:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             ={{BE-VLAG}} [[KAS Eupen]]
+| ruststand            =0-0
+| eindstand            =1-1
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =1.020
+| scheidsrechter       =
+| doelpuntenthuis      ={{Goal|67}} [[Randy Wolters|Wolters]]
+| doelpuntenuit        ={{Goal|76}} ([[Strafschop (voetbal)|pen.]]) [[Manel Exposito|Exposito]]
+| bijzonderheden       =
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Pim Balkestein|Balkestein]]
+| thuisspeler4         =[[Jerold Promes|Promes]]
+| thuisspeler5         =[[Niels Fleuren|Fleuren]]
+| thuisspeler6         =[[Jeffrey Altheer|Altheer]] {{Wissel uit-in|46}} [[Danny Post|Post]])
+| thuisspeler7         =[[Quin Kruijsen|Kruijsen]] {{Wissel uit-in|69}} [[Selman Sevinç|Sevinç]])
+| thuisspeler8         =[[Dyon Gijzen|Gijzen]] {{Wissel uit-in|80}} [[Barry Maguire|Maguire]])
+| thuisspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|80}} [[Bas Hendriks|Hendriks]])
+| thuisspeler10        =[[Prince Rajcomar|Rajcomar]] {{Wissel uit-in|69}} [[Uche Nwofor|Nwofor]])
+| thuisspeler11        =[[Randy Wolters|Wolters]] {{Wissel uit-in|69}} [[Travis Cooper|Cooper]])
+| reservebankthuisploeg=[[Danny Wintjens|Wintjens]], [[Daan Verlijsdonk|Verlijsdonk]]
+| uitspeler1           =[[Jonas Deumeland|Deumeland]]
+| uitspeler2           =[[Raoul Kenne|Kenne]]
+| uitspeler3           =[[Juan Cruz Ochoa|Ochoa]] {{Wissel uit-in|46}} [[Ibrahima Diédhiou|Diédhiou]])
+| uitspeler4           =[[Odeni Igor George|George]] {{Wissel uit-in|57}} [[Christian Kabasele|Kabasele]])
+| uitspeler5           =[[Samba N'Diaye|N'Diaye]] {{Wissel uit-in|70}} [[Ntuthuko Radebe|Radebe]])
+| uitspeler6           =[[Samuel Asamoah|Asamoah]] {{Wissel uit-in|74}} [[Solomon Udo|Udo]])
+| uitspeler7           =[[Anthony Bassey|Bassey]] {{Wissel uit-in|81}} [[William Mauclet|Mauclet]])
+| uitspeler8           =[[Alassane Diallo|Diallo]] {{Wissel uit-in|57}} [[Djaïd Kasri|Kasri]])
+| uitspeler9           =[[Nils Schouterden|Schouterden]] {{Wissel uit-in|34}} [[Thierry Alain Florian Taulemesse|Taulemesse]])
+| uitspeler10          =[[Manel Exposito|Exposito]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|79}} [[Jonathan D'Ostilio|D'Ostilio]])
+| uitspeler11          =[[Michael Lallemand|Lallemand]] {{Wissel uit-in|64}} [[Ndumiso Mngadi|Mngadi]])
+| reservebankuitploeg  =
+}}
+
+=== Tijdens het seizoen ===
+
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />7 januari 2014, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[MVV Maastricht|MVV]]
+| ruststand            =0-0
+| eindstand            =1-1
+| stadion              =[[Seacon Stadion - De Koel -|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =
+| scheidsrechter       =
+| doelpuntenthuis      ={{Goal|69}} [[Randy Wolters|Wolters]]
+| doelpuntenuit        ={{Goal|81}} [[Adnan Šećerović|Šećerović]]
+| bijzonderheden       =Uit veiligheidsoverwegingen zonder publiek gespeeld.
+| thuisspeler1         =[[Niki Mäenpää|Mäenpää]] {{Wissel uit-in|46}} [[Danny Wintjens|Wintjens]])
+| thuisspeler2         =[[Dylan Donkers|Donkers]] {{Wissel uit-in|46}} [[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]])
+| thuisspeler3         =[[Jerold Promes|Promes]] {{Wissel uit-in|46}} [[Roy Heesen|Heesen]])
+| thuisspeler4         =[[Harry Ascroft|Ascroft]] {{Wissel uit-in|46}} [[Pim Balkestein|Balkestein]])
+| thuisspeler5         =[[Niels Fleuren|Fleuren]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Stan Respen|Respen]])
+| thuisspeler6         =[[Danny Post|Post]] {{Wissel uit-in|46}} [[Quin Kruijsen|Kruijsen]])
+| thuisspeler7         =[[Selman Sevinç|Sevinç]] {{Wissel uit-in|46}} [[Aron Gielen|Gielen]])
+| thuisspeler8         =[[Oğuzhan Türk|Türk]] {{Wissel uit-in|46}} [[Dyon Gijzen|Gijzen]])
+| thuisspeler9         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|46}} [[Vito van Crooij|Van Crooij]])
+| thuisspeler10        =[[Prince Rajcomar|Rajcomar]] {{Wissel uit-in|46}} [[Leon de Kogel|De Kogel]])
+| thuisspeler11        =[[Bas Hendriks|Hendriks]] {{Wissel uit-in|46}} [[Randy Wolters|Wolters]])
+| reservebankthuisploeg=
+| uitspeler1           =[[Bram Castro|Castro]] {{Wissel uit-in|66}} [[Yannick Derix|Derix]])
+| uitspeler2           =[[Antonio Stankov|Stankov]] {{Wissel uit-in|46}} [[Rick Geenen|Geenen]])
+| uitspeler3           =[[Sjors Verdellen|Verdellen]] {{Wissel uit-in|46}} [[Nick Kuipers (1992)|Kuipers]])
+| uitspeler4           =[[Kjell Knops|Knops]] {{Wissel uit-in|66}} [[Hawbir Moustafa|Moustafa]])
+| uitspeler5           =[[Sjoerd Winkens|Winkens]] {{Wissel uit-in|66}} [[Cor Gillis|Gillis]])
+| uitspeler6           =[[Nathan Rutjes|Rutjes]] {{Wissel uit-in|46}} [[Adnan Šećerović|Šećerović]])
+| uitspeler7           =[[Tom Van Hyfte|Van Hyfte]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler8           =[[Bryan Smeets|Smeets]]
+| uitspeler9           =[[Danny Schreurs|Schreurs]] {{Wissel uit-in|66}} [[Marco Ospitalieri|Ospitalieri]])
+| uitspeler10          =[[Mark Veldmate|Veldmate]] {{Wissel uit-in|46}} [[Michael la Rosa|La Rosa]])
+| uitspeler11          =[[Gianluca Maria|Maria]] 
+| reservebankuitploeg  =
+}}
+
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />10 januari 2014, 14:30
+| thuisploeg           =[[FC Den Bosch]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =1-0
+| stadion              =[[Stadion De Vliert|De Vliert]], [['s-Hertogenbosch]]
+| toeschouwers         =
+| scheidsrechter       =
+| doelpuntenthuis      ={{Goal|40}} [[Furhgill Zeldenrust|Zeldenrust]]
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[Wesley de Ruiter|De Ruiter]]
+| thuisspeler2         =[[Justin Tahapary|Tahapary]]
+| thuisspeler3         =[[Maarten Boddaert|Boddaert]]
+| thuisspeler4         =[[Tim Hofstede|Hofstede]]
+| thuisspeler5         =[[Moreno Rutten|Rutten]]
+| thuisspeler6         =[[Ralf Seuntjens|Seuntjens]]
+| thuisspeler7         =[[Hasan Kılıç|Kılıç]]
+| thuisspeler8         =[[Benjamin van den Broek|Van den Broek]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler9         =[[Furhgill Zeldenrust|Zeldenrust]] {{Wissel uit-in|65}} [[Jordy Thomassen|Thomassen]])
+| thuisspeler10        =[[Erik Quekel|Quekel]] {{Wissel uit-in|61}} [[Ayrton Statie|Statie]])
+| thuisspeler11        =[[Istvan Bakx|Bakx]]
+| reservebankthuisploeg=
+| uitspeler1         =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2         =[[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler3         =[[Jerold Promes|Promes]] {{Wissel uit-in|74}} [[Aron Gielen|Gielen]])
+| uitspeler4         =[[Jeffrey Altheer|Altheer]] {{Wissel uit-in|46}} [[Pim Balkestein|Balkestein]])
+| uitspeler5         =[[Niels Fleuren|Fleuren]] {{Wissel uit-in|46}} [[Harry Ascroft|Ascroft]])
+| uitspeler6         =[[Jules Reimerink|Reimerink]] {{Wissel uit-in|74}} [[Dyon Gijzen|Gijzen]])
+| uitspeler7         =[[Danny Post|Post]] {{Wissel uit-in|46}} [[Selman Sevinç|Sevinç]])
+| uitspeler8         =[[Oğuzhan Türk|Türk]] {{Wissel uit-in|74}} [[Quin Kruijsen|Kruijsen]])
+| uitspeler9         =[[Prince Rajcomar|Rajcomar]]
+| uitspeler10        =[[Leon de Kogel|De Kogel]] 
+| uitspeler11        =[[Randy Wolters|Wolters]] {{Wissel uit-in|74}} [[Bas Hendriks|Hendriks]] {{Wissel uit-in|82}} [[Randy Wolters|Wolters]]))
+| reservebankuitploeg=[[Danny Wintjens|Wintjens]], [[Dylan Donkers|Donkers]] 
+}}
+
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />4 februari 2014, 19:00
+| thuisploeg           ={{DE-VLAG}} Grenzland-Auswahl
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =1-3
+| stadion              =Dr. Ernst van Aaken-Stadion, {{DE-VLAG}} [[Schwalmtal (Niederrhein)|Schwalmtal-Waldniel]]
+| toeschouwers         =650
+| scheidsrechter       =
+| doelpuntenthuis      ={{Goal|60}} [[Michel Busen|Busen]]
+| doelpuntenuit        ={{Goal|8}} [[Dyon Gijzen|Gijzen]]<br />{{Goal|55}} [[Prince Rajcomar|Rajcomar]]<br />{{Goal|57}} [[Jules Reimerink|Reimerink]]
+| bijzonderheden       =[[benefietactie|benefietwedstrijd]] ten behoeve van kinderkankerpatiënten. Het [[Duitse]] regioteam was samengesteld uit spelers van Fortuna Dilkrath, SC Waldniel en 1. FC Viersen, partnerclubs van VVV, en VSF Amern.
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1         =[[Danny Wintjens|Wintjens]] {{Wissel uit-in|46}} [[Eric Verstappen|Verstappen]])
+| uitspeler2         =[[Harry Ascroft|Ascroft]] 
+| uitspeler3         =[[Jeffrey Altheer|Altheer]] {{Wissel uit-in|46}} [[Guus Joppen|Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]])
+| uitspeler4         =[[Pim Balkestein|Balkestein]]{{Wissel uit-in|46}} [[Roy Heesen|Heesen]])
+| uitspeler5         =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|46}} [[Niels Fleuren|Fleuren]])
+| uitspeler6         =[[Aron Gielen|Gielen]]
+| uitspeler7         =[[Oğuzhan Türk|Türk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Jules Reimerink|Reimerink]])
+| uitspeler8         =[[Quin Kruijsen|Kruijsen]]
+| uitspeler9         =[[Dyon Gijzen|Gijzen]]
+| uitspeler10        =[[Leon de Kogel|De Kogel]] {{Wissel uit-in|46}} [[Prince Rajcomar|Rajcomar]])
+| uitspeler11        =[[Randy Wolters|Wolters]] {{Wissel uit-in|65}} [[Dylan Donkers|Donkers]])
+}}
+
+==Eindstand==
+{| class="wikitable" style=" text-align:center; font-size:95%;" width="80%"
+! width=5%|{{afkorting|№|Eindklassering}}
+! width=35%|Club
+! width=5%|{{afkorting|WG|Gespeelde wedstrijden}}
+! width=5%|{{afkorting|W|Winst}}
+! width=5%|{{afkorting|G|Gelijk}}
+! width=5%|{{afkorting|V|Verlies}}
+! width=5%|{{afkorting|DV|Doelpunten voor}}
+! width=5%|{{afkorting|DT|Doelpunten tegen}}
+! width=5%|{{afkorting|+/–|Doelsaldo}}
+! width=10%|'''Punten'''
+|-
+| [[Bestand:Simple_gold_crown.svg|20px]] || [[Willem II (voetbalclub)|Willem II]] || 38 || 24 || 7 || 7 || 78 || 38 || +40|| '''79''' 
+|- 
+|2 || [[FC Dordrecht]] || 38 || 21 || 10 || 7 || 83 || 50 || +33|| '''73''' 
+|- 
+|3 || [[SBV Excelsior|Excelsior]] || 38 || 18 || 12 || 8 || 70 || 39 || +31|| '''66''' 
+|- 
+|4 || [[FC Den Bosch]] || 38 || 18 || 8 || 12 || 61 || 60 || +1|| '''62''' 
+|- style="border: 3px solid red"
+|5 || '''[[VVV-Venlo]]''' || 38 || 18 || 7 || 13 || 58 || 52 || +6|| '''61''' 
+|- 
+|6 || [[FC Eindhoven]] || 38 || 18 || 6 || 14 || 69 || 60 || +9|| '''60''' 
+|- 
+|7 || [[BV De Graafschap|De Graafschap]] || 38 || 16 || 10 || 12 || 67 || 48 || +19|| '''58''' 
+|- 
+|8 || [[Fortuna Sittard]] || 38 || 15 || 11 || 12 || 59 || 45 || +14|| '''56''' 
+|-
+|9 || [[FC Volendam]] || 38 || 16 || 8 || 14 || 67 || 71 || –4|| '''56''' 
+|- 
+|10 || [[PSV (voetbalclub)|Jong PSV]] || 38 || 15 || 9 || 14 || 62 || 57 || +5|| '''54''' 
+|- 
+|11 || [[MVV Maastricht]] || 38 || 15 || 8 || 15 || 46 || 46 || 0|| '''53''' 
+|- 
+|12 || [[FC Emmen]] || 38 || 14 || 9 || 15 || 64 || 68 || –4|| '''51''' 
+|- 
+|13 || [[Helmond Sport]] || 38 || 13 || 12 || 13 || 62 || 67 || –5|| '''51''' 
+|-  <!-- LET OP, DIT IS EEN BELOFTE ELFTAL, KANS OP PROMOTIE VERVALT-->
+|14 || [[Jong Ajax]] || 38 || 15 || 5 || 18 || 57 || 72 || –15|| '''50''' 
+|- 
+|15 || [[Telstar (voetbalclub)|Telstar]] || 38 || 13 || 6 || 19 || 50 || 79 || –29|| '''45''' 
+|- 
+|16 || [[Sparta Rotterdam]] || 38 || 12 || 8 || 18 || 58 || 51 || +7|| '''44''' 
+|- 
+|17 || [[Jong FC Twente]] || 38 || 12 || 7 || 19 || 47 || 61 || –14|| '''43''' 
+|- 
+|18 || [[Almere City FC]] || 38 || 11 || 8 || 19 || 49 || 65 || –16|| '''41''' 
+|-
+|19 || [[FC Oss]] || 38 || 9 || 4 || 25 || 49 || 78 || –29|| '''31''' 
+|- <!-- LET OP, DIT IS EEN AMATEURELFTAL, KANS OP PROMOTIE VERVALT-->
+|20 || [[Achilles '29]] || 38 || 6 || 7 || 25 || 40 || 89 || –49|| '''25''' 
+|}
+
+==Statistieken==
+===Toeschouwers===
+{| class="wikitable sortable" style=" text-align:center; font-size:95%;" width="80%"
+! № || Club || Totaal || Duels || {{afkorting|Gem|Gemiddelde}} || {{afkorting|+/–|Ten opzichte van vorig seizoen}} || Record
+|-
+| 1  || [[Willem II (voetbalclub)|Willem II]] || 175.010 || 19 || 9.211 || –18,6% || 13.760
+|- 
+| 2 || [[BV De Graafschap|De Graafschap]] || 109.649 || 19 || 5.771 || –26,0% || 9.300
+|- 
+| 3 || [[Sparta Rotterdam]] || 105.845 || 19 || 5.571 || –21,1% || 10.221
+|- 
+| 4 || [[MVV Maastricht]] || 80.370 || 19 || 4.230 || –18,6% || 6.656
+|- style="border: 3px solid red"
+| 5 || '''[[VVV-Venlo]]''' || 77.090 || 19 || 4.057 || –40,5% || 4.900
+|- 
+| 6 || [[FC Den Bosch]] || 68.509 || 19 || 3.606 || –5,6% || 5.287
+|-
+| 7 || [[FC Volendam]] || 62.222 || 19 || 3.275 || –0,4% || 4.922
+|- 
+| 8 || [[Fortuna Sittard]] || 55.648|| 19 || 2.929 || –27,9% || 5.252
+|- 
+| 9 || [[FC Dordrecht]] || 55.307 || 19 || 2.911 || +27,8% || 4.088
+|- 
+| 10 || [[FC Eindhoven]] || 51.513 || 19 || 2.711 || +9,0% || 3.664
+|-
+| 11 || [[FC Emmen]] || 51.105 || 19 || 2.690 || +11,6% || 4.520
+|- 
+| 12 || [[Helmond Sport]] || 47.912 || 19 || 2.522 || –16,5% || 3.478
+|-
+| 13 || [[SBV Excelsior|Excelsior]] || 45.436 || 19 || 2.391 || +4,5% || 3.289
+|- 
+| 14 || [[Telstar (voetbalclub)|Telstar]] || 36.751 || 19 || 1.934 || +14,8% || 2.963
+|-
+| 15 || [[Achilles '29]] || 28.370 || 19 || 1.493 || +133,3% || 2.270
+|-
+| 16 || [[FC Oss]] || 27.910 || 19 || 1.469 || –20,3% || 3.449
+|-
+| 17 || [[Jong Ajax]] || 23.690 || 19 || 1.237 || NIEUW || 7.064
+|- 
+| 18 || [[Jong PSV]] || 33.822 || 19 || 1.204 || NIEUW || 10.700
+|-
+| 19 || [[Almere City FC|Almere City]] || 20.049 || 19 || 1.055 || –7,4% || 1.648
+|- 
+| 20 || [[Jong FC Twente]] || 16.726 || 19 || 879  || NIEUW || 3.817
+|-
+! colspan=2| Totaal || 1.172.934 || 380 || 3.056 || –15,0% || 13.760
+|}
+
+===Eindstand VVV-Venlo in Eerste divisie 2013/2014===
+{| class="wikitable" style="width:100%; font-size:85%;"
+! align=center|Stand
+! align=center|Gespeeld
+! align=center|Gewonnen
+! align=center|Gelijk
+! align=center|Verloren
+! align=center|Punten
+! align=center|Doelpunten voor<br />[[Bestand:Soccerball.png|15px]]
+! align=center|Doelpunten tegen<br />[[Bestand:Soccerball.png|15px]]
+! align=center|Gele kaarten<br />[[Bestand:Yellow card.svg|15px]]
+! align=center|Rode kaarten<br />[[Bestand:Red card.svg|15px]]
+|-
+| align=center|5e
+| align=center|38
+| align=center|18
+| align=center|7
+| align=center|13
+| align=center|61
+| align=center|58
+| align=center|52
+| align=center|66
+| align=center|3
+|}
+
+===Stand, punten en doelpunten per speelronde 2013/2014===
+{| class="wikitable" style="width:100%; font-size:85%;"
+|- valign=top
+! align=center| Speelronde
+! align=center| 1
+! align=center| 2
+! align=center| 3
+! align=center| 4
+! align=center| 5
+! align=center| 6
+! align=center| 7
+! align=center| 8
+! align=center| 9
+! align=center| 10
+! align=center| 11
+! align=center| 12
+! align=center| 13
+! align=center| 14
+! align=center| 15
+! align=center| 16
+! align=center| 17
+! align=center| 18
+! align=center| 19
+! align=center| 20
+! align=center| 21
+! align=center| 22
+! align=center| 23
+! align=center| 24
+! align=center| 25
+! align=center| 26
+! align=center| 27
+! align=center| 28
+! align=center| 29
+! align=center| 30
+! align=center| 31
+! align=center| 32
+! align=center| 33
+! align=center| 34
+! align=center| 35
+! align=center| 36
+! align=center| 37
+! align=center| 38
+! align=center| '''Totaal'''
+|-
+! align=center | Aantal punten per speelronde
+| align=center | 1
+| align=center | 3
+| align=center | 0
+| align=center | 3
+| align=center | 3
+| align=center | 3
+| align=center | 0
+| align=center | 0
+| align=center | 0
+| align=center | 1
+| align=center | 1
+| align=center | 3
+| align=center | 3
+| align=center | 1
+| align=center | 0
+| align=center | 1
+| align=center | 3
+| align=center | 1
+| align=center | 3
+| align=center | 0
+| align=center | 3
+| align=center | 3
+| align=center | 3
+| align=center | 3
+| align=center | 3
+| align=center | 0
+| align=center | 3
+| align=center | 0
+| align=center | 0
+| align=center | 3
+| align=center | 0
+| align=center | 3
+| align=center | 0
+| align=center | 3
+| align=center | 0
+| align=center | 1
+| align=center | 0
+| align=center | 3
+! align=center | '''61'''
+|-
+! align=center | Aantal punten na speelronde
+| align=center | 1
+| align=center | 4
+| align=center | 4
+| align=center | 7
+| align=center | 10
+| align=center | 13
+| align=center | 13
+| align=center | 13
+| align=center | 13
+| align=center | 14
+| align=center | 15
+| align=center | 18
+| align=center | 21
+| align=center | 22
+| align=center | 22
+| align=center | 23
+| align=center | 26
+| align=center | 27
+| align=center | 30
+| align=center | 30
+| align=center | 33
+| align=center | 36
+| align=center | 39
+| align=center | 42
+| align=center | 45
+| align=center | 45
+| align=center | 48
+| align=center | 48
+| align=center | 48
+| align=center | 51
+| align=center | 51
+| align=center | 54
+| align=center | 54
+| align=center | 57
+| align=center | 57
+| align=center | 58
+| align=center | 58
+| align=center | 61
+! align=center | '''61'''
+|-
+! align=center | Stand na speelronde
+| align=center | 15e
+| align=center | 3e
+| align=center | 9e
+| align=center | 6e
+| align=center | 3e
+| align=center | 2e
+| align=center | 4e
+| align=center | 6e
+| align=center | 10e
+| align=center | 11e
+| align=center | 11e
+| align=center | 9e
+| align=center | 6e
+| align=center | 8e
+| align=center | 10e
+| align=center | 11e
+| align=center | 7e
+| align=center | 6e
+| align=center | 6e
+| align=center | 6e
+| align=center | 6e
+| align=center | 5e
+| align=center | 4e
+| align=center | 4e
+| align=center | 3e
+| align=center | 3e
+| align=center | 3e
+| align=center | 3e
+| align=center | 4e
+| align=center | 3e
+| align=center | 3e
+| align=center | 3e
+| align=center | 3e
+| align=center | 3e
+| align=center | 4e
+| align=center | 4e
+| align=center | 5e
+| align=center | 5e
+! align=center | '''5e'''
+|-
+! align=center | Aantal doelpunten per speelronde
+| align=center | 0
+| align=center | 2
+| align=center | 0
+| align=center | 3
+| align=center | 3
+| align=center | 3
+| align=center | 0
+| align=center | 0
+| align=center | 0
+| align=center | 1
+| align=center | 2
+| align=center | 2
+| align=center | 5
+| align=center | 1
+| align=center | 0
+| align=center | 1
+| align=center | 1
+| align=center | 1
+| align=center | 2
+| align=center | 0
+| align=center | 2
+| align=center | 1
+| align=center | 2
+| align=center | 1
+| align=center | 2
+| align=center | 1
+| align=center | 3
+| align=center | 0
+| align=center | 1
+| align=center | 3
+| align=center | 0
+| align=center | 3
+| align=center | 1
+| align=center | 2
+| align=center | 1
+| align=center | 3
+| align=center | 1
+| align=center | 4
+! align=center | '''58'''
+|-
+! align=center | Aantal tegendoelpunten per speelronde
+| align=center | 0
+| align=center | 0
+| align=center | 1
+| align=center | 2
+| align=center | 1
+| align=center | 0
+| align=center | 5
+| align=center | 4
+| align=center | 2
+| align=center | 1
+| align=center | 2
+| align=center | 1
+| align=center | 1
+| align=center | 1
+| align=center | 2
+| align=center | 1
+| align=center | 0
+| align=center | 1
+| align=center | 0
+| align=center | 1
+| align=center | 0
+| align=center | 0
+| align=center | 1
+| align=center | 0
+| align=center | 1
+| align=center | 4
+| align=center | 0
+| align=center | 2
+| align=center | 3
+| align=center | 0
+| align=center | 2
+| align=center | 2
+| align=center | 3
+| align=center | 1
+| align=center | 2
+| align=center | 3
+| align=center | 2
+| align=center | 0
+! align=center | '''52'''
+|-
+! align=center | Aantal gele kaarten per speelronde
+| align=center | 2
+| align=center | 2
+| align=center | 4
+| align=center | 0
+| align=center | 0
+| align=center | 2
+| align=center | 1
+| align=center | 2
+| align=center | 2
+| align=center | 0
+| align=center | 4
+| align=center | 1
+| align=center | 2
+| align=center | 2
+| align=center | 2
+| align=center | 2
+| align=center | 0
+| align=center | 1
+| align=center | 2
+| align=center | 3
+| align=center | 2
+| align=center | 0
+| align=center | 1
+| align=center | 5
+| align=center | 3
+| align=center | 1
+| align=center | 0
+| align=center | 1
+| align=center | 3
+| align=center | 2
+| align=center | 4
+| align=center | 0
+| align=center | 1
+| align=center | 2
+| align=center | 2
+| align=center | 1
+| align=center | 2
+| align=center | 2
+! align=center | '''66'''
+|-
+|}
+
+===Statistieken===
+{| class="wikitable" style="width:50%; font-size:85%;"
+!
+! Eerste divisie
+! Totaal
+|-
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;" | Wedstrijden
+|align=center|38 van 38||align=center|'''38 van 38'''
+|- style="font-size:100%;"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;" | Gewonnen
+|align=center|18 van 38||align=center|'''18 van 38'''
+|- style="font-size:100%;"
+! style="border-right:1px solid #B5B7CF;text-align:right;" | Gelijk
+|align=center|7 van 38||align=center|'''7 van 38'''
+|- style="font-size:100%;" valign="top"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Verloren
+|align=center|13 van 38||align=center|'''13 van 38'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;" | Thuis
+|align=center|19 van 19||align=center|'''19 van 19'''
+|- style="font-size:100%;" valign="top"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Uit
+|align=center|19 van 19||align=center|'''19 van 19'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;padding-bottom:10px;" | Gele kaarten [[Bestand:Yellow card.svg|12px]]
+|align=center|66||align=center|'''66'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;padding-bottom:10px;" | Rode kaarten [[Bestand:Red card.svg|12px]]
+|align=center|3||align=center|'''3'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;padding-bottom:10px;" | 2 × geel in 1 wedstrijd [[Bestand:Yellow-red card.svg|15px]]
+|align=center|1||align=center|'''1'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;padding-bottom:10px;" | Aantal wissels toegepast [[Bestand:Green Arrow Up.svg|10px]][[Bestand:Red Arrow Down.svg|10px]]
+|align=center|102||align=center|'''102'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;"| Doelpunten voor [[Bestand:Soccer.png|15px]]
+|align=center|58||align=center|'''58'''
+|- style="font-size:100%;" valign="top"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Doelpunten tegen [[Bestand:Soccerball-red.svg|15px|Doelpunten tegen]]
+|align=center|52||align=center|'''52'''
+|-style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Doelsaldo [[Bestand:Soccer.png|15px]]
+|align=center|+6||align=center|'''+6'''
+|-style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | De nul gehouden [[Bestand:Soccerball-red-cross.JPG|15px|De nul gehouden]]
+|align=center|11||align=center|'''11'''
+|-style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Strafschoppen voor [[Bestand:Soccer.png|15px]]
+|align=center|7||align=center|'''7'''
+|-style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Strafschoppen tegen [[Bestand:Soccer.png|15px]]
+|align=center|3||align=center|'''3'''
+|}
+
+'''Legenda'''
+* '''W''' Wedstrijden
+* [[Bestand:Soccerball.svg|10px]] Doelpunt
+* [[Bestand:Yellow card.svg|10px]] Gele kaart
+* [[Bestand:Yellow-red card.svg|15px]] 2× gele kaart in 1 wedstrijd
+* [[Bestand:Red card.svg|10px]] Rode kaart
+
+{|border="0" cellspacing="1" cellpadding="3" style="border:1px solid #D7E5EF;font-size:90%;text-align:center;"
+|-
+|-bgcolor="#D7E5EF"
+! valign="bottom" rowspan="2"| Nat.
+! valign="bottom" rowspan="2"| Spelersnaam
+! colspan="5" |[[Eerste divisie 2013/14|Eerste divisie]]|| || colspan="5" |[[KNVB beker 2013/14 (mannen)|KNVB beker]]|| || colspan="5" |[[Play-offs Nederlands voetbal 2014|Play-offs]]|| || colspan="5" |Totaal
+|-bgcolor="#D7E5EF"
+! W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]||
+||'''W'''||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Keepers
+|- bgcolor="#EBF1F6"
+|align="left"|{{FI-VLAG}} ||[[Niki Mäenpää]] ||33||0||1||0||0|| ||2||0||0||0||0|| ||2||0||0||0||0|| ||'''37'''||'''0'''||'''1'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Eric Verstappen]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Danny Wintjens]] ||5||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''5'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Verdediging
+|-
+|align="left"|{{NL-VLAG}} ||[[Jeffrey Altheer]] ||28||0||4||0||1|| ||2||0||0||0||0|| ||1||0||0||0||0|| ||'''31'''||'''0'''||'''4'''||'''0'''||'''1'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{AU-VLAG}} ||[[Harry Ascroft]] ||7||0||2||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''7'''||'''0'''||'''2'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Pim Balkestein]] ||36||3||6||0||0|| ||2||0||0||0||0|| ||0||0||0||0||0|| ||'''38'''||'''3'''||'''6'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Dylan Donkers]] ||6||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''6'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Niels Fleuren]] ||33||0||5||0||0|| ||2||0||0||0||0|| ||2||0||0||0||0|| ||'''37'''||'''0'''||'''5'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Roy Heesen]] ||2||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''2'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Guus Joppen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] ||31||0||1||0||1|| ||2||0||0||0||0|| ||1||0||0||0||0|| ||'''34'''||'''0'''||'''1'''||'''0'''||'''1'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Jerold Promes]] ||13||0||1||0||0|| ||2||0||0||0||0|| ||0||0||0||0||0|| ||'''15'''||'''0'''||'''1'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Stan Respen]] ||1||0||1||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''1'''||'''0'''||'''1'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Joeri Schroijen]] ||15||1||0||0||0|| ||0||0||0||0||0|| ||2||0||1||0||0|| ||'''17'''||'''1'''||'''1'''||'''0'''||'''0'''
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Middenveld
+|-
+|align="left"|{{NL-VLAG}} ||[[Aron Gielen]] ||3|||0||1||0||0|| ||0||0||0||0||0|| ||1||0||0||0||0|| ||'''4'''||'''0'''||'''1'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Colin van Gool]] ||1||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''1'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Quin Kruijsen]] ||32||0||8||0||0|| ||2||0||0||0||0|| ||2||0||0||0||0|| ||'''36'''||'''0'''||'''8'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Barry Maguire]] ||1||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''1'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{JP-VLAG}} ||[[Yuki Otsu]] ||20||4||1||0||0|| ||2||0||1||0||0|| ||0||0||0||0||0|| ||'''22'''||'''4'''||'''2'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Danny Post]] ||28||1||5||0||0|| ||2||0||0||0||0|| ||1||0||0||0||0|| ||'''31'''||'''1'''||'''5'''||'''0'''||'''0'''
+|- 
+|align="left"|{{TR-VLAG}} ||[[Selman Sevinç]] ||18||3||4||0||0|| ||0||0||0||0||0|| ||2||0||1||0||0|| ||'''20'''||'''3'''||'''5'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Oğuzhan Türk]] ||34||7||6||0||0|| ||2||0||0||0||0|| ||1||0||0||0||0|| ||'''37'''||'''7'''||'''6'''||'''0'''||'''0'''
+|-
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Aanval
+|- bgcolor="#EBF1F6"
+|align="left"|{{AU-VLAG}} ||[[Travis Cooper]] ||14||1||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''15'''||'''1'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Vito van Crooij]] ||1||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''1'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{CW-VLAG}} ||[[Maiky Fecunda]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||1||0||0||0||0|| ||'''1'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Dyon Gijzen]] ||22||3||1||0||0|| ||0||0||0||0||0|| ||2||0||1||0||0|| ||'''24'''||'''3'''||'''2'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Bas Hendriks]] ||4||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''4'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Leon de Kogel]] ||29||14||4||0||1|| ||1||0||0||0||0|| ||2||0||0||0||0|| ||'''32'''||'''14'''||'''4'''||'''0'''||'''1'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NG-VLAG}} ||[[Uche Nwofor]] ||2||1||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''2'''||'''1'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Prince Rajcomar]] ||33||5||5||0||0|| ||2||1||0||0||0|| ||2||0||0||0||0|| ||'''37'''||'''6'''||'''5'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Jules Reimerink]] ||36||7||3||1||0|| ||2||1||1||0||0|| ||2||1||0||0||0|| ||'''40'''||'''9'''||'''4'''||'''1'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Shaquille Simmons]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Daan Verlijsdonk]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Randy Wolters]] ||31||7||7||0||0|| ||2||0||0||0||0|| ||2||1||1||0||0|| ||'''35'''||'''8'''||'''8'''||'''0'''||'''0'''
+|-
+|-bgcolor="#D7E5EF"
+! valign="top" rowspan="2"| Nat.
+! rowspan="2" valign="top"| Spelersnaam
+! W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]||
+||'''W'''||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]
+|-bgcolor="#D7E5EF"
+! colspan="5"| Eerste divisie|| ||colspan="5"| KNVB beker|| || colspan="5"| Play-offs || || colspan="5"| Totaal
+|}
+
+===Topscorers 2013/2014===
+{| width=100%
+| width=33% align=left valign=top |
+'''{{NL-VLAG}} Eerste divisie'''
+{| class="wikitable" style="width:90%; font-size:85%;"
+|- valign=top
+! width=15% align=center | Nr.
+! width=65% align=center | Naam
+! width=20% align=center | {{goal}}
+|- valign=top
+| rowspan=1 align=center| 1.
+| {{NL-VLAG}} [[Leon de Kogel]] 
+| align=center| 14
+|- valign=top
+| rowspan=1 align=center| 2.
+| {{NL-VLAG}} [[Jules Reimerink]] 
+| align=center| 7
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Randy Wolters]] 
+| align=center| 7
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Oğuzhan Türk]]
+| align=center| 7
+|- valign=top
+| rowspan=1 align=center| 5.
+| {{NL-VLAG}} [[Prince Rajcomar]] 
+| align=center| 5
+|- valign=top
+| rowspan=1 align=center| 6.
+| {{JP-VLAG}} [[Yuki Otsu]] 
+| align=center| 4
+|- valign=top
+| rowspan=1 align=center| 7.
+| {{NL-VLAG}} [[Pim Balkestein]] 
+| align=center| 3
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Dyon Gijzen]]
+| align=center| 3
+|- valign=top
+| rowspan=1 align=center| 
+| {{TR-VLAG}} [[Selman Sevinç]]
+| align=center| 3
+|- valign=top
+| rowspan=1 align=center| 10.
+| {{NG-VLAG}} [[Uche Nwofor]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{AU-VLAG}} [[Travis Cooper]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Danny Post]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Joeri Schroijen]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center|14.
+| {{NL-VLAG}} [[Dave Nieskens]] ([[Helmond Sport]])
+| align=center| 1
+|- valign=top
+| colspan=2 | '''Totaal'''
+| align=center| '''58'''
+|}
+
+'''{{NL-VLAG}} Play-offs'''
+{| class="wikitable" style="width:90%; font-size:85%;"
+|- valign=top
+! width=15% align=center | Nr.
+! width=65% align=center | Naam
+! width=20% align=center | {{goal}}
+|- valign=top
+| rowspan=1 align=center| 1.
+| {{NL-VLAG}} [[Randy Wolters]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Jules Reimerink]]
+| align=center| 1
+|- valign=top
+| colspan=2 | '''Totaal'''
+| align=center| '''2'''
+|}
+
+'''{{NL-VLAG}} KNVB beker'''
+{| class="wikitable" style="width:90%; font-size:85%;"
+|- valign=top
+! width=15% align=center | Nr.
+! width=65% align=center | Naam
+! width=20% align=center | {{goal}}
+|- valign=top
+| rowspan=1 align=center| 1.
+| {{NL-VLAG}} [[Prince Rajcomar]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Jules Reimerink]]
+| align=center| 1
+|- valign=top
+| colspan=2 | '''Totaal'''
+| align=center| '''2'''
+|}
+
+| width=33% align=left valign=top |
+'''{{NL-VLAG}} Oefenwedstrijden'''
+{| class="wikitable" style="width:90%; font-size:85%;"
+|- valign=top
+! width=15% align=center | Nr.
+! width=65% align=center | Naam
+! width=20% align=center | {{goal}}
+|- valign=top
+| rowspan=1 align=center| 1.
+| {{NG-VLAG}} [[Uche Nwofor]] 
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 
+| {{AU-VLAG}} [[Travis Cooper]] 
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Randy Wolters]] 
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Dyon Gijzen]] 
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Jules Reimerink]] 
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 6.
+| {{NL-VLAG}} [[Oğuzhan Türk]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Daan Verlijsdonk]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{TR-VLAG}} [[Selman Sevinç]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Pim Balkestein]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Prince Rajcomar]] 
+| align=center| 1
+|- valign=top
+| colspan=2 | '''Totaal'''
+| align=center| '''15'''
+|}
+|}
+
+{{Navigatie VVV-Venlo (mannen)}}
+{{Navigatie Eerste divisie 2013/14}}
+
+[[Categorie:Nederlandse voetbalclub 2013/14|VVV-Venlo]]
+[[Categorie:VVV-Venlo naar seizoen| 2013/14]]

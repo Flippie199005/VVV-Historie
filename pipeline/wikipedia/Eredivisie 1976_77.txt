@@ -1,0 +1,331 @@
+# bron: https://nl.wikipedia.org/wiki/Eredivisie_1976/77
+{{Infobox voetbal Nederland Eredivisie
+| Seizoen               = 1976/77
+| Kampioen              = [[AFC Ajax|Ajax]]
+| Topscorer             = {{NL-VLAG|15}} [[Ruud Geels]] (34)
+| Gedegradeerd          = [[FC Eindhoven|Eindhoven]]<br>[[BV De Graafschap|De Graafschap]]
+| Aantal clubs          = 18
+| Degradatie naar       = [[Eerste divisie (voetbal)|Eerste divisie]]
+| Europese kwalificatie = [[Europacup I (voetbal)|Europacup I]] 1x, [[Europacup II (voetbal)|Europacup II]] 1x, [[UEFA Cup]] 2x
+| Vorige editie         = Eredivisie 1975/76
+| Volgende editie       = Eredivisie 1977/78
+}}
+Het '''seizoen 1976/77 van de [[Nederland]]se [[Eredivisie (mannenvoetbal)|Eredivisie]] [[voetbal]]''' was het 21ste seizoen, waarin onder de [[KNVB]]-vlag een professionele Eredivisie werd gevoetbald.
+[[AFC Ajax|Ajax]] werd landskampioen. [[BV De Graafschap|De Graafschap]] en [[FC Eindhoven|Eindhoven]] degradeerden.
+
+==Teams==
+<div style="font-size:90%; white-space:nowrap;clear:right">
+{{Positiekaart+|Nederland|caption=Eredivisie 1976/77|width=400|float=right|places=
+{{Positiekaart~|Nederland|lat=52.056082|lon=4.290225|label=[[ADO Den Haag|FC Den Haag]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.366667|lon=4.900000|label=Amsterdam|position=right}}
+{{Positiekaart~|Nederland|lat=52.623889|lon=4.733333|label=[[AZ (voetbalclub)|AZ '67]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.955833|lon=6.309722|label=[[BV De Graafschap|De Graafschap]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.411667|lon=5.479444|label=[[FC Eindhoven|Eindhoven]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.206389|lon=6.902500|label=[[FC Twente|FC Twente '65]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.078333|lon=5.145833|label=[[FC Utrecht]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.351944|lon=6.179722|label=[[VVV-Venlo|FC VVV]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.893603|lon=4.522933|label=[[Feyenoord]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.260278|lon=6.172500|label=[[Go Ahead Eagles|GA Eagles]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.410278|lon=4.648889|label=[[HFC Haarlem|Haarlem]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.582473|lon=4.767506|label=[[NAC Breda|NAC]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.822500|lon=5.836667|label=[[N.E.C.]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.441667|lon=5.466944|label=[[PSV (voetbalclub)|PSV]]|position=top}}
+{{Positiekaart~|Nederland|lat=50.860833|lon=6.038611|label=[[Roda JC Kerkrade|Roda JC]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.919444|lon=4.433333|label=[[Sparta Rotterdam]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.455000|lon=4.635000|label=[[Telstar (voetbalclub)|Telstar]]|position=top}}
+}}
+{{Positiekaart+|groot-Amsterdam|caption=Voetbalclubs uit Amsterdam|width=300|float=right|places=
+{{Positiekaart~|groot-Amsterdam|lat=52.344444|lon=4.950000|label=[[AFC Ajax|Ajax]]|position=right}}
+{{Positiekaart~|groot-Amsterdam|lat=52.343419|lon=4.854192|label=[[FC Amsterdam (betaaldvoetbalclub)|FC Amsterdam]]|position=top}}
+}}
+</div>
+
+{| class="wikitable sortable" 
+! | Club
+!class="unsortable"| Plaats
+!class="unsortable"| Accommodatie
+! | Capaciteit
+! Trainer
+|-
+| [[ADO Den Haag|FC Den Haag]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Den Haag]]
+| [[Zuiderparkstadion]]
+| 29.000
+| {{CZ-VLAG|15}} [[Anton Malatinský]]
+|-
+| [[AFC Ajax|Ajax]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Amsterdam]]
+| [[Stadion De Meer|De Meer]]
+| 29.500
+| {{YUCS-1943-VLAG|15}} [[Tomislav Ivić]]
+|-
+| [[AZ (voetbalclub)|AZ '67]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Alkmaar]]
+| [[Alkmaarderhout (stadion)|Alkmaarderhout]]
+| 20.000
+| {{NL-VLAG|15}} [[Hans Kraay (1936-2017)|Hans Kraay]]
+|-
+| [[BV De Graafschap|De Graafschap]]
+| {{NL-vlag|Gelderland|geenlink}} [[Doetinchem (stad)|Doetinchem]]
+| [[Stadion De Vijverberg|De Vijverberg]]
+| 12.500
+| {{NL-VLAG|15}} [[Evert Teunissen]]<br>{{NL-VLAG|15}} [[Ben Polak (voetbaltrainer)|Ben Polak]] (a.i.)<br>{{NL-VLAG|15}} [[Hans Dorjee]] 
+|-
+| [[FC Eindhoven|EVV Eindhoven]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Eindhoven]]
+| [[Jan Louwers Stadion|Aalsterweg]]
+| 27.000
+| {{NL-VLAG|15}} [[Rinus Gosens]]
+|-
+| [[FC Amsterdam (betaaldvoetbalclub)|FC Amsterdam]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Amsterdam]]
+| [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| 65.000
+| {{NL-VLAG|15}} [[Pim van de Meent]]
+|-
+| [[FC Twente|FC Twente '65]]
+| {{NL-vlag|Overijssel|geenlink}} [[Enschede]]
+| [[Stadion Het Diekman|Het Diekman]]
+| 25.000
+| {{LU-VLAG|15}} [[Spitz Kohn]]
+|-
+| [[FC Utrecht]]
+| {{NL-vlag|Utrecht|geenlink}} [[Utrecht (stad)|Utrecht]]
+| [[Stadion Galgenwaard|Galgenwaard]]
+| 23.000
+| {{NL-VLAG|15}} [[Han Berger]]
+|-
+| [[VVV-Venlo|FC VVV]]
+| {{NL-vlag|Limburg|geenlink}} [[Venlo (stad)|Venlo]]
+| [[Stadion de Koel|De Koel]]
+| 20.000
+| {{NL-VLAG|15}} [[Rob Baan]]
+|-
+| [[Feyenoord]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Rotterdam]]
+| [[Stadion Feijenoord]]
+| 65.000
+| {{YUCS-1943-VLAG|15}} [[Vujadin Boškov]]
+|-
+| [[Go Ahead Eagles]]
+| {{NL-vlag|Overijssel|geenlink}} [[Deventer]]
+| [[De Adelaarshorst]]
+| 20.000
+| {{NL-VLAG|15}} [[Wiel Coerver]]
+|-
+| [[HFC Haarlem|Haarlem]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Haarlem]]
+| [[Haarlemstadion|Jan Gijzenkade]]
+| 18.000
+| {{WL-VLAG|15}} [[Barry Hughes]]
+|-
+| [[NAC Breda|NAC]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Breda]]
+| [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| 18.000
+| {{NL-VLAG|15}} [[Bob Maaskant]]
+|-
+| [[N.E.C.]]
+| {{NL-vlag|Gelderland|geenlink}} [[Nijmegen]]
+| [[Goffertstadion]]
+| 29.000
+| {{NL-VLAG|15}} [[Hans Croon (voetballer)|Hans Croon]]
+|-
+| [[PSV (voetbalclub)|PSV]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Eindhoven]]
+| [[Philips Stadion]]
+| 17.500
+| {{NL-VLAG|15}} [[Kees Rijvers]]
+|-
+| [[Roda JC Kerkrade|Roda JC]]
+| {{NL-vlag|Limburg|geenlink}} [[Kerkrade (plaats)|Kerkrade]]
+| [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| 25.000
+| {{NL-VLAG|15}} [[Bert Jacobs (voetballer)|Bert Jacobs]]
+|-
+| [[Sparta Rotterdam]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Rotterdam]]
+| [[Spartastadion Het Kasteel|Het Kasteel]]
+| 32.000
+| {{NL-VLAG|15}} [[Cor Brom]]
+|-
+| [[Telstar (voetbalclub)|Telstar]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Velsen]]
+| [[Sportpark Schoonenberg|Schoonenberg]]
+| 18.000
+| {{NL-VLAG|15}} [[Joop Castenmiller]]
+|}
+
+== Eindstand ==
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+!width=36|{{afkorting|pos|positie}}
+!align=left width=130|club
+!width=31|{{afkorting|gs|aantal gespeelde wedstrijden}}
+!width=26|{{afkorting|w|aantal gewonnen wedstrijden}}
+!width=26|{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+!width=26|{{afkorting|v|aantal verloren wedstrijden}}
+!width=34|{{afkorting|pnt|totaal punten}}
+!width=31|{{afkorting|dv|aantal gemaakte doelpunten}}
+!width=31|{{afkorting|dt|aantal doelpunten tegen}}
+!width=31|{{afkorting|ds|doelsaldo}}
+|- style="background:#ACE1AF;"
+| 1. ||align=left| [[AFC Ajax|Ajax]] || 34 || 23 || 6 || 5 || '''52''' || 62 || 26 || 36
+|- style="background:#81BEF7;"
+| 2. ||align=left| [[PSV (voetbalclub)|PSV]] || 34 || 20 || 7 || 7 || '''47''' || 64 || 31 || 33
+|- style="background:#81BEF7;"
+| 3. ||align=left| [[AZ (voetbalclub)|AZ '67]] || 34 || 19 || 8 || 7 || '''46''' || 75 || 29 || 46
+|-
+| 4. ||align=left| [[Feyenoord]] || 34 || 16 || 12 || 6 || '''44''' || 65 || 35 || 30
+|-
+| 5. ||align=left| [[Roda JC Kerkrade|Roda JC]] || 34 || 17 || 8 || 9 || '''42''' || 53 || 35 || 18
+|-
+| 6. ||align=left| [[FC Utrecht]] || 34 || 16 || 6 || 12 || '''38''' || 59 || 66 || -7
+|-
+| 7. ||align=left| [[Sparta Rotterdam]] || 34 || 12 || 12 || 10 || '''36''' || 52 || 47 || 5
+|-
+| 8. ||align=left| [[NAC Breda|NAC]] || 34 || 11 || 12 || 11 || '''34''' || 41 || 53 || -12
+|- style="background:#EEE8AA;"
+| 9. ||align=left| [[FC Twente|FC Twente '65]] || 34 || 12 || 9 || 13 || '''33''' || 52 || 40 || 12
+|-
+| 10. ||align=left| [[ADO Den Haag|FC Den Haag]] || 34 || 10 || 12 || 12 || '''32''' || 50 || 42 || 8
+|-
+| 11. ||align=left| [[Go Ahead Eagles]] || 34 || 10 || 11 || 13 || '''31''' || 43 || 63 || -20
+|-
+| 12. ||align=left| [[HFC Haarlem|Haarlem]] || 34 || 11 || 7 || 16 || '''29''' || 35 || 47 || -12
+|-
+| 13. ||align=left| [[VVV-Venlo|FC VVV]] || 34 || 8 || 11 || 15 || '''27''' || 37 || 60 || -23
+|-
+| 14. ||align=left| [[Telstar (voetbalclub)|Telstar]] || 34 || 7 || 12 || 15 || '''26''' || 35 || 57 || -22
+|- style="background:#FF7F33;"
+| 15. ||align=left| [[FC Amsterdam (betaaldvoetbalclub)|FC Amsterdam]] || 34 || 7 || 11 || 16 || '''25''' || 41 || 58 || -17
+|-
+| 16. ||align=left| [[N.E.C.]] || 34 || 6 || 12 || 16 || '''24''' || 41 || 54 || -13
+|- style="background:#FF8888;"
+| 17. ||align=left| [[FC Eindhoven|Eindhoven]] || 34 || 6 || 12 || 16 || '''24''' || 28 || 63 || -35
+|- style="background:#FF8888;"
+| 18. ||align=left| [[BV De Graafschap|De Graafschap]] || 34 || 6 || 10 || 18 || '''22''' || 29 || 56 || -27
+|}
+
+===Legenda===
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#ACE1AF;"|
+| <small>Landskampioen, [[Europacup I 1977/78|Europacup I]]</small>
+|-
+| style="background:#81BEF7;"|
+| <small>[[UEFA Cup 1977/78|UEFA Cup]]</small>
+|-
+| style="background:#EEE8AA;"|
+| <small>[[KNVB beker 1976/77|KNVB Beker]] winnaar, [[Europacup II 1977/78|Europacup II]] en speelt ook [[Intertoto Cup 1977|Intertoto Cup]] in de zomer</small>
+|-
+| style="background:#FF7F33;"|
+| <small>Speelt [[Intertoto Cup 1977|Intertoto Cup]] in de zomer</small>
+|-
+| style="background:#FF8888;"|
+| <small>Degradatie naar de [[Eerste divisie 1977/78|Eerste divisie]]</small>
+|}
+ 
+=== Uitslagen ===
+{{Zie hoofdartikel|Eredivisie 1976/77/Wedstrijden}}
+ 
+{| cellspacing="0" cellpadding="3" style="background-color: #EEEEEE; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width=180|Thuis (beneden) / Uit (rechts)
+! width=35|[[AFC Ajax|AJA]]
+! width=35|[[FC Amsterdam (betaaldvoetbalclub)|AMS]]
+! width=35|[[AZ (voetbalclub)|AZ]]
+! width=35|[[FC Eindhoven|EVV]]
+! width=35|[[Feyenoord|FEY]]
+! width=35|[[Go Ahead Eagles|GAE]]
+! width=35|[[BV De Graafschap|GRA]]
+! width=35|[[ADO Den Haag|DHA]]
+! width=35|[[HFC Haarlem|HFC]]
+! width=35|[[NAC Breda|NAC]]
+! width=35|[[N.E.C.|NEC]]
+! width=35|[[PSV (voetbalclub)|PSV]]
+! width=35|[[Roda JC Kerkrade|RJC]]
+! width=35|[[Sparta Rotterdam|SPA]]
+! width=35|[[Telstar (voetbalclub)|TEL]]
+! width=35|[[FC Twente|TWE]]
+! width=35|[[FC Utrecht|UTR]]
+! width=35|[[VVV-Venlo|VVV]]
+|-
+|align=right|'''[[AFC Ajax|Ajax]]'''||bgcolor="#999999"| ||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|3 – 2||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|1 – 2||bgcolor="#FFCCCC"|1 – 3||bgcolor="#C0F0D0"|4 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|7 – 0||bgcolor="#C0F0D0"|1 – 0
+|-
+|align=right|'''[[FC Amsterdam (betaaldvoetbalclub)|FC Amsterdam]]'''||bgcolor="#FFCCCC"|2 – 3||bgcolor="#999999"| ||bgcolor="#FFCCCC"|2 – 6||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|1 – 2||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|8 – 3
+|-
+|align=right|'''[[AZ (voetbalclub)|AZ '67]]'''||bgcolor="#FFCCCC"|0 – 3||bgcolor="#C0F0D0"|2 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|4 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|4 – 1||bgcolor="#C0F0D0"|4 – 1||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|5 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|6 – 0
+|-
+|align=right|'''[[FC Eindhoven|Eindhoven]]'''||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#FFCCCC"|0 – 7||bgcolor="#999999"| ||bgcolor="#FFCCCC"|0 – 4||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[Feyenoord]]'''||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#999999"| ||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|5 – 0||bgcolor="#C0F0D0"|3 – 2||bgcolor="#C0F0D0"|7 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|3 – 2||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|5 – 2||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[Go Ahead Eagles]]'''||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#999999"| ||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|3 – 1||bgcolor="#FFCCCC"|2 – 5||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|3 – 3||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|4 – 2||bgcolor="#C0F0D0"|3 – 1
+|-
+|align=right|'''[[BV De Graafschap|De Graafschap]]'''||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|1 – 5||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|1 – 2||bgcolor="#999999"| ||bgcolor="#FFCCCC"|0 – 3||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#FFCCCC"|0 – 3||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|0 – 2||bgcolor="#C0F0D0"|2 – 1||bgcolor="#FFCCCC"|0 – 1
+|-
+|align=right|'''[[ADO Den Haag|FC Den Haag]]'''||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|8 – 2||bgcolor="#C0F0D0"|3 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|0 – 3||bgcolor="#C0F0D0"|3 – 1
+|-
+|align=right|'''[[HFC Haarlem|Haarlem]]'''||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|3 – 2||bgcolor="#FFCCCC"|0 – 3||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#999999"| ||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|4 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[NAC Breda|NAC]]'''||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|4 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 1
+|-
+|align=right|'''[[N.E.C.]]'''||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#FFCCCC"|1 – 3||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#999999"| ||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|4 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|7 – 1
+|-
+|align=right|'''[[PSV (voetbalclub)|PSV]]'''||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#FFCCCC"|2 – 3||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|5 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|5 – 2||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|1 – 0
+|-
+|align=right|'''[[Roda JC Kerkrade|Roda JC]]'''||bgcolor="#FFCCCC"|2 – 3||bgcolor="#C0F0D0"|3 – 0||bgcolor="#FFCCCC"|0 – 2||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|4 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#999999"| ||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|1 – 0
+|-
+|align=right|'''[[Sparta Rotterdam]]'''||bgcolor="#FFCCCC"|0 – 3||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#FFCCCC"|1 – 3||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|3 – 3||bgcolor="#C0F0D0"|5 – 0||bgcolor="#FFCCCC"|0 – 2||bgcolor="#C0F0D0"|3 – 1||bgcolor="#999999"| ||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|3 – 2
+|-
+|align=right|'''[[Telstar (voetbalclub)|Telstar]]'''||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|3 – 1||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#999999"| ||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 1
+|-
+|align=right|'''[[FC Twente|FC Twente '65]]'''||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|4 – 0||bgcolor="#FFCCCC"|0 – 2||bgcolor="#C0F0D0"|4 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|4 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|5 – 0||bgcolor="#FFCCCC"|2 – 3||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|8 – 0||bgcolor="#C0F0D0"|3 – 1
+|-
+|align=right|'''[[FC Utrecht]]'''||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|3 – 2||bgcolor="#C0F0D0"|6 – 1||bgcolor="#FFCCCC"|0 – 2||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|3 – 2||bgcolor="#C0F0D0"|5 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|2 – 6||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#999999"| ||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[VVV-Venlo|FC VVV]]'''||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#FFCCCC"|1 – 2||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|1 – 5||bgcolor="#999999"| 
+|}
+
+==Topscorers==
+{| class="wikitable"
+|- valign=top
+! align=center | #
+! align=center | Naam
+! align=center | Club
+! align=center | {{goal}}
+|- valign=top
+| {{0}}1. || {{NL-VLAG|15}} [[Ruud Geels]] || [[AFC Ajax|Ajax]] || 34
+|- valign=top
+| {{0}}2. || {{NL-VLAG|15}} [[Kees Kist]] || [[AZ (voetbalclub)|AZ '67]] || 27
+|- valign=top
+| {{0}}3. || {{NL-VLAG|15}} [[Willy van der Kuijlen]] || [[PSV (voetbalclub)|PSV]] || 24
+|- valign=top
+| rowspan=2| {{0}}4. || {{NL-VLAG|15}} [[Nico Jansen]] || [[Feyenoord]] || 23
+|- valign=top
+| {{NL-VLAG|15}} [[Dick Nanninga]] || [[Roda JC Kerkrade|Roda JC]] || 23
+|- valign=top
+| {{0}}6. || {{NL-VLAG|15}} [[Leo van Veen]] || [[FC Utrecht]] || 17
+|- valign=top
+| {{0}}7. || {{EN-VLAG|15}} [[Ray Clarke]] || [[Sparta Rotterdam]] || 16
+|- valign=top
+| {{0}}8. || {{NL-VLAG|15}} [[Cees van Kooten]] || [[Go Ahead Eagles]] || 15
+|- valign=top
+| {{0}}9. || {{NL-VLAG|15}} [[André Wetzel]] || [[FC Amsterdam (betaaldvoetbalclub)|FC Amsterdam]] || 14
+|- valign=top
+| rowspan=2| 10. || {{NL-VLAG|15}} [[Piet van den Berg]] || [[HFC Haarlem|Haarlem]] || 13
+|- valign=top
+| {{NL-VLAG|15}} [[Arnold Mühren (voetballer)|Arnold Mühren]] || [[FC Twente|FC Twente '65]] || 13
+|}
+
+== Externe links ==
+* [http://www.eredivisie.nl Eredivisie]
+* [http://www.knvb.nl KNVB]
+
+{{Navigatie Eredivisie 1976/77}}
+{{Navigatie voetbalseizoenen Nederland}}
+
+[[Categorie:Eredivisie (mannenvoetbal)]]
+[[Categorie:Competitievoetbal 1976/77]]

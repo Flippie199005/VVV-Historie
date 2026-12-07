@@ -1,0 +1,603 @@
+# bron: https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2005/06
+{{Infobox voetbalclub
+| clubnaam            = VVV-Venlo — Seizoen 2005/2006
+| volledigenaam       = {{nowrap|'''V'''enlose '''V'''oetbal '''V'''ereniging '''Venlo'''}}
+| afbeelding          = 
+| bijnaam             = ''The Good Old''
+| opgericht           = 7 februari 1903
+| plaatsnaam          = {{NL-vlag|Venlo|geenlink}} [[Venlo (stad)|Venlo]]
+| stadion             = [[Seacon Stadion - De Koel -]]
+| capaciteit          = 6.000
+| begroting           =
+| voorzitter          = {{NL-VLAG}} [[Hai Berden]]
+| algemeen directeur  = {{NL-VLAG}} [[Hans Soentjens]] (interim)
+| technisch directeur = {{US-VLAG}} [[Earnest Stewart]]
+| trainer             = {{DE-VLAG}} [[Herbert Neumann]]
+| assistent-trainer   = {{NL-VLAG}} [[Wil Boessen]]
+| topscorer           = {{AO-VLAG}} [[Luwamo Garcia]] en {{NL-VLAG}} [[Paul Jans]], 9 goals
+| sponsor             = {{NL-VLAG}} [[SuperGame]]
+| kledingmerk         = {{DE-VLAG}} [[Erima]]
+| competitie          = [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
+| pattern_la1         =
+| pattern_b1          =_shoulder_stripes_vneck
+| pattern_ra1         =
+| leftarm1            =FF0
+| body1               =FF0
+| rightarm1           =FF0
+| shorts1             =000
+| socks1              =FF0
+| pattern_la2         =
+| pattern_b2          =_shoulder_stripes_vneck
+| pattern_ra2         =
+| leftarm2            =FFF
+| body2               =FFF
+| rightarm2           =FFF
+| shorts2             =FFF
+| socks2              =FFF
+| geldig              = 
+| eindklassering      =2e
+| vorig_seizoen       = [[VVV-Venlo in het seizoen 2004/05|2004/05]]
+| volg_seizoen        = [[VVV-Venlo in het seizoen 2006/07|2006/07]]
+}}
+
+Dit artikel geeft een overzicht van '''[[VVV-Venlo]] in het seizoen 2005/2006'''.
+
+== Transfers ==
+=== Aangetrokken spelers ===
+{{Sticky header}}
+{| class="wikitable sticky-header" style="text-align:center; font-size:95%; width:65%"
+! style="width:30%"|Naam
+! style="width:30%"|Nationaliteit
+! style="width:40%"|Vorige club
+|-
+| colspan="3" style="text-align:center;width:65%;" | '''Zomer'''
+|-
+| [[Frank Broers]] || {{NL}} || {{NL-VLAG}} [[Sparta Rotterdam]]
+|-
+| [[Maico Gerritsen]] || {{NL}} || {{NL-VLAG}} Eigen jeugd
+|-
+| [[Jaap Janssen]] || {{NL}} || {{NL-VLAG}} Eigen jeugd
+|-
+| [[Robin Janssen]] || {{NL}} || {{NL-VLAG}} Eigen jeugd
+|-
+| [[Leon Kantelberg]] || {{NL}} || {{NL-VLAG}} [[Telstar (voetbalclub)|Stormvogels Telstar]]
+|-
+| [[Sander Lenders]] || {{NL}} || {{NL-VLAG}} Eigen jeugd
+|-
+| [[Luiz Pontes Ribeiro|Luizinho]] || {{BR}} || {{NL-VLAG}} [[FC Groningen]]
+|-
+| [[Karim Soltani]] || {{FR}} || {{FR-VLAG}} [[Le Havre AC]]
+|-
+| [[Cor Varkevisser]] || {{NL}} || {{NL-VLAG}} [[SBV Excelsior|Excelsior]]
+|-
+| colspan="3" style="text-align:center;width:65%;" | '''Winter'''
+|-
+| [[Rein Baart]] || {{NL}} || {{NL-VLAG}} [[SV Babberich]]
+|-
+| [[Dirk Jan Derksen]] || {{NL}} || {{NL-VLAG}} [[Roda JC Kerkrade|Roda JC]]
+|}
+
+=== Vertrokken spelers ===
+{{Sticky header}}
+{| class="wikitable sticky-header" style="text-align:center; font-size:95%; width:65%"
+! style="width:30%"|Naam
+! style="width:30%"|Nationaliteit
+! style="width:40%"|Nieuwe club
+|-
+| colspan="3" style="text-align:center;width:65%;" | '''Zomer'''
+|-
+| [[Arno Arts (voetballer)|Arno Arts]] || {{NL}} || {{NL-VLAG}} [[Achilles '29]]
+|-
+| [[Maarten van Elst]] || {{NL}} || {{NL-VLAG}} [[SV Deurne]]
+|-
+| [[Bernard Hofstede]] || {{NL}} || {{NL-VLAG}} [[Heracles Almelo]]
+|-
+| [[John van Loenhout]] || {{NL}} || {{NL-VLAG}} [[BV De Graafschap|De Graafschap]]
+|-
+| [[Robert Loontjens]] || {{NL}} || {{BE-VLAG}} [[Eendracht Mechelen-aan-de-Maas|Verbroedering Maasmechelen]]
+|-
+| [[Djimmie van Putten]] || {{NL}} || {{NL-VLAG}} [[Achilles '29]]
+|-
+| [[Hamza Samari]] || {{NL}} || {{DE-VLAG}} [[TuRU Düsseldorf]]
+|-
+| [[Earnest Stewart]] || {{US}} || {{NL-VLAG}} [[UDI '19]]
+|-
+| [[Tom Timmermans]] || {{NL}} || {{NL-VLAG}} [[EVV (Echt)|EVV]]
+|-
+| [[Bas Wijnen]] || {{NL}} || {{NL-VLAG}} [[Achilles '29]]
+|-
+| colspan="3" style="text-align:center;width:65%;" | '''Oktober'''
+|-
+| [[Kevin Begois]] || {{BE}} || {{NL-VLAG}} [[Roda JC Kerkrade|Roda JC]] <small>(was gehuurd)</small>
+|}
+
+==Wedstrijden==
+===Oefenwedstrijden===
+{{Sticky header}}
+{| class="wikitable sticky-header" style="text-align:center; font-size:100%; width:100%"
+! style="width:3%"|№
+! style="width:20%"|Datum
+! style="width:20%"|Thuis
+! style="width:20%"|Uit
+! style="width:10%"|Uitslag
+|-
+| '''1''' || 14 juli 2005 || [[VV Boekoel]] || '''VVV-Venlo''' || style="background:#ccffcc"| 0 – 15
+|-
+| '''2''' || 16 juli 2005 || [[VCH (voetbalclub)|VCH]] || '''VVV-Venlo''' || style="background:#ccffcc"| 0 – 10
+|-
+| '''3''' || 19 juli 2005 || '''VVV-Venlo''' || {{EN-VLAG}} [[Norwich City FC|Norwich City]] || style="background:#ccffcc"| 1 – 0
+|-
+| '''4''' || 21 juli 2005 || '''VVV-Venlo''' || {{IL-VLAG}} [[Maccabi Petach Tikwa]] || style="background:#ccffcc"| 3 – 1
+|-
+| '''5''' || 23 juli 2005 || [[VV Gemert|Gemert]] || '''VVV-Venlo''' || style="background:#ccffcc"| 1 – 3
+|-
+| '''6''' || 26 juli 2005 || '''VVV-Venlo''' || {{AE-VLAG}} [[Al-Jazira Club|Al Jazira]] || style="background:#ccffcc"| 2 – 0
+|-
+| '''7''' || 30 juli 2005 || '''VVV-Venlo''' || [[Roda JC Kerkrade|Roda JC]] || style="background:#ccffcc"| 1 – 0
+|-
+| '''8''' || 8 januari 2006 || [[Wilhelmina '08]] || '''VVV-Venlo''' || style="background:#ccffcc"| 0 – 4
+|-
+| '''9''' || 13 april 2006 || [[SVC 2000]] || '''VVV-Venlo''' || style="background:#ccffcc"| 0 – 9
+|-
+| '''10''' || 9 mei 2006 || [[VV VOS|VOS]] || '''VVV-Venlo''' || style="background:#ccffcc"| 1 – 3
+|-
+| '''11''' || 11 mei 2006 || '''VVV-Venlo''' || [[TOP Oss]] || style="background:#FFD2D6"| 0 – 2
+|}
+
+===Eerste divisie===
+{{Zie hoofdartikel|Eerste divisie 2005/06}}
+{{Sticky header}}
+{| class="wikitable sticky-header" style="text-align:center; font-size:100%; width:100%"
+! style="width:3%"|№
+! style="width:20%"|Datum
+! style="width:20%"|Thuis
+! style="width:20%"|Uit
+! style="width:10%"|Uitslag
+|-
+| '''1''' || 12 augustus 2005 || '''VVV-Venlo''' || Stormvogels Telstar || style="background:#ccffcc"| 1 – 0
+|-
+| '''2''' || 19 augustus 2005 || AGOVV Apeldoorn || '''VVV-Venlo''' || style="background:#ccffcc"| 0 – 2
+|-
+| '''3''' || 22 augustus 2005 || Fortuna Sittard || '''VVV-Venlo''' || style="background:#ccffcc"| 0 – 2
+|-
+| '''4''' || 26 augustus 2005 || '''VVV-Venlo''' || Cambuur Leeuwarden || style="background:#FFECCE"| 1 – 1
+|-
+| '''5''' || 29 augustus 2005 || FC Emmen || '''VVV-Venlo''' || style="background:#ccffcc"| 1 – 2
+|-
+| '''6''' || 2 september 2005 || '''VVV-Venlo''' || Helmond Sport || style="background:#ccffcc"| 2 – 1
+|-
+| '''7''' || 9 september 2005 || FC Omniworld || '''VVV-Venlo''' || style="background:#ccffcc"| 0 – 5
+|-
+| '''8''' || 16 september 2005 || '''VVV-Venlo''' || TOP Oss || style="background:#ccffcc"| 2 – 0
+|-
+| '''9''' || 23 september 2005 || MVV || '''VVV-Venlo''' || style="background:#FFD2D6"| 2 – 0
+|-
+| '''10''' || 30 september 2005 || '''VVV-Venlo''' || De Graafschap || style="background:#ccffcc"| 3 – 0
+|-
+| '''11''' || 3 oktober 2005 || FC Volendam || '''VVV-Venlo''' || style="background:#FFECCE"| 0 – 0
+|-
+| '''12''' || 7 oktober 2005 || '''VVV-Venlo''' || FC Dordrecht || style="background:#ccffcc"| 2 – 0
+|-
+| '''13''' || 14 oktober 2005 || FC Zwolle || '''VVV-Venlo''' || style="background:#FFECCE"| 1 – 1
+|-
+| '''14''' || 21 oktober 2005 || '''VVV-Venlo''' || Helmond Sport || style="background:#FFD2D6"| 4 – 1
+|-
+| '''15''' || 29 oktober 2005 || BV Veendam || '''VVV-Venlo''' || style="background:#ccffcc"| 0 – 1
+|-
+| '''16''' || 4 november 2005 || '''VVV-Venlo''' || FC Eindhoven || style="background:#FFD2D6"| 0 – 1
+|-
+| '''17''' || 18 november 2005 || '''VVV-Venlo''' || Excelsior || style="background:#ccffcc"| 1 – 0
+|-
+| '''18''' || 21 november 2005 || FC Den Bosch || '''VVV-Venlo''' || style="background:#FFECCE"| 1 – 1
+|-
+| '''19''' || 28 november 2005 || '''VVV-Venlo''' || Fortuna Sittard || style="background:#FFECCE"| 1 – 1
+|-
+| '''20''' || 2 december 2005 || Cambuur Leeuwarden || '''VVV-Venlo''' || style="background:#FFECCE"| 1 – 1
+|-
+| '''21''' || 9 december 2005 || Stormvogels Telstar || '''VVV-Venlo''' || style="background:#ccffcc"| 0 – 1
+|-
+| '''22''' || 12 december 2005 || Go Ahead Eagles || '''VVV-Venlo''' || style="background:#FFD2D6"| 1 – 0
+|-
+| '''23''' || 16 december 2005 || '''VVV-Venlo''' || AGOVV Apeldoorn || style="background:#ccffcc"| 3 – 0
+|-
+| '''24''' || 23 december 2005 || '''VVV-Venlo''' || FC Emmen || style="background:#ccffcc"| 2 – 0
+|-
+| '''25''' || 13 januari 2006 || Helmond Sport || '''VVV-Venlo''' || style="background:#FFECCE"| 1 – 1
+|-
+| '''26''' || 20 januari 2006 || '''VVV-Venlo''' || FC Omniworld || style="background:#FFD2D6"| 0 – 1
+|-
+| '''27''' || 27 januari 2006 || TOP Oss || '''VVV-Venlo''' || style="background:#FFD2D6"| 1 – 0
+|-
+| '''28''' || 10 februari 2006 || Haarlem || '''VVV-Venlo''' || style="background:#FFD2D6"| 2 – 0
+|-
+| '''29''' || 13 februari 2006 || '''VVV-Venlo''' || FC Zwolle || style="background:#ccffcc"| 1 – 0
+|-
+| '''30''' || 17 februari 2006 || '''VVV-Venlo''' || MVV || style="background:#FFD2D6"| 1 – 3
+|-
+| '''31''' || 24 februari 2006 || De Graafschap || '''VVV-Venlo''' || style="background:#FFD2D6"| 2 – 0
+|-
+| '''32''' || 10 maart 2006 || FC Dordrecht || '''VVV-Venlo''' || style="background:#FFD2D6"| 5 – 0
+|-
+| '''33''' || 13 maart 2006 || '''VVV-Venlo''' || BV Veendam || style="background:#FFECCE"| 1 – 1
+|-
+| '''34''' || 17 maart 2006 || FC Eindhoven || '''VVV-Venlo''' || style="background:#ccffcc"| 1 – 3
+|-
+| '''35''' || 20 maart 2006 || '''VVV-Venlo''' || FC Volendam || style="background:#ccffcc"| 3 – 2
+|-
+| '''36''' || 24 maart 2006 || '''VVV-Venlo''' || FC Den Bosch || style="background:#ccffcc"| 1 – 0
+|-
+| '''37''' || 31 maart 2006 || Excelsior || '''VVV-Venlo''' || style="background:#FFD2D6"| 3 – 1
+|-
+| '''38''' || 7 april 2006 || '''VVV-Venlo''' || Go Ahead Eagles || style="background:#ccffcc"| 3 – 0
+|}
+
+====Eindstand====
+{{Sticky header}}
+{| class="wikitable sticky-header" style="text-align:center; font-size:95%; width:80%"
+! style="width:5%"|{{afkorting|№|Eindklassering}}
+! style="width:35%"|Club
+! style="width:5%"|{{afkorting|WG|Gespeelde wedstrijden}}
+! style="width:5%"|{{afkorting|W|Winst}}
+! style="width:5%"|{{afkorting|G|Gelijk}}
+! style="width:5%"|{{afkorting|V|Verlies}}
+! style="width:5%"|{{afkorting|DV|Doelpunten voor}}
+! style="width:5%"|{{afkorting|DT|Doelpunten tegen}}
+! style="width:5%"|{{afkorting|+/–|Doelsaldo}}
+! style="width:10%"|'''Punten'''
+|-
+| [[Bestand:Simple_gold_crown.svg|20px]] || [[SBV Excelsior|Excelsior]] || 38 || 22 || 9 || 7 || 68 || 25 || +43 || '''75'''
+|- style="border: 3px solid red"
+| 2 || '''[[VVV-Venlo]]''' || 38 || 20 || 8 || 10 || 53 || 34 || +19 || '''68'''
+|-
+| 3 || [[FC Volendam]] || 38 || 19 || 9 || 10 || 59 || 43 || +16 || '''66'''
+|-
+| 4 || [[Helmond Sport]] || 38 || 19 || 7 || 12 || 62 || 55 || +7 || '''64'''
+|-
+| 5 || [[BV De Graafschap|De Graafschap]] || 38 || 17 || 11 || 10 || 63 || 51 || +12 || '''62'''
+|-
+| 6 || [[FC Emmen]] || 38 || 18 || 6 || 14 || 68 || 56 || +12 || '''60'''
+|-
+| 7 || [[FC Den Bosch]] || 38 || 16 || 11 || 11 || 62 || 51 || +11 || '''59'''
+|-
+| 8 || [[HFC Haarlem]] || 38 || 17 || 8 || 13 || 57 || 51 || +6 || '''59'''
+|-
+| 9 || [[FC Dordrecht]] || 38 || 15 || 11 || 12 || 61 || 45 || +16 || '''56'''
+|-
+| 10 || [[AGOVV Apeldoorn]] || 38 || 17 || 5 || 16 || 64 || 62 || +2 || '''56'''
+|-
+| 11 || [[FC Oss|TOP Oss]] || 38 || 15 || 10 || 13 || 51 || 53 || –2 || '''55'''
+|-
+| 12 || [[PEC Zwolle|FC Zwolle]] || 38 || 15 || 9 || 14 || 57 || 52 || +5 || '''54'''
+|-
+| 13 || [[MVV Maastricht|MVV]] || 38 || 13 || 12 || 13 || 53 || 52 || +1 || '''51'''
+|-
+| 14 || [[SC Veendam|BV Veendam]] || 38 || 14 || 9 || 15 || 54 || 60 || –6 || '''51'''
+|-
+| 15 || [[SC Cambuur-Leeuwarden|Cambuur Leeuwarden]] || 38 || 12 || 14 || 12 || 48 || 50 || –2 || '''50'''
+|-
+| 16 || [[Telstar (voetbalclub)|Stormvogels Telstar]] || 38 || 9 || 13 || 16 || 37 || 53 || –16 || '''40'''
+|-
+| 17 || [[FC Eindhoven]] || 38 || 11 || 6 || 21 || 53 || 65 || –12 || '''39'''
+|-
+| 18 || [[Go Ahead Eagles]] || 38 || 8 || 11 || 19 || 45 || 70 || –25 || '''35'''
+|-
+| 19 || [[Almere City FC|FC Omniworld]] || 38 || 7 || 8 || 23 || 50 || 87 || –37 || '''29'''
+|-
+| 20 || [[Fortuna Sittard]] || 38 || 2 || 11 || 25 || 35 || 85 || –50 || '''17'''
+|}
+
+===Play-offs promotie/degradatie===
+{{Zie hoofdartikel|Play-offs Nederlands voetbal 2006}}
+
+Tweede ronde, heenwedstrijd
+{{Tabel voetbalwedstrijd
+| datum                =Vrijdag 21 april 2006, 20:00
+| thuisploeg           =[[De Graafschap (voetbalclub)|De Graafschap]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =1-1
+| stadion              =[[Stadion De Vijverberg|De Vijverberg]], [[Doetinchem (stad)|Doetinchem]]
+| toeschouwers         =10.150
+| scheidsrechter       =Arbiter: [[Pieter Vink|Vink]]
+| doelpuntenthuis      =[[Donny de Groot|De Groot]] {{Goal|53}}
+| doelpuntenuit        ={{Goal|12}} [[Luwamo Garcia|Garcia]]
+| bijzonderheden       =
+| thuisspeler1         =[[Jim van Fessem|Van Fessem]]
+| thuisspeler2         =[[René Bot|Bot]] {{Gele kaart}}
+| thuisspeler3         =[[Dave Bus|Bus]]
+| thuisspeler4         =[[Joost Volmer|Volmer]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Luuk te Boekhorst|Te Boekhorst]]
+| thuisspeler6         =[[Rogier Meijer|Meijer]] {{Wissel uit-in|60}} [[Patrick Ax|Ax]])
+| thuisspeler7         =[[Joep van den Ouweland|Van den Ouweland]]
+| thuisspeler8         =[[Reinier Robbemond|Robbemond]]
+| thuisspeler9         =[[Jeffrey de Visscher|De Visscher]] {{Wissel uit-in|81}} [[Mark Bloemendaal|Bloemendaal]])
+| thuisspeler10        =[[Jhon van Beukering|Van Beukering]]
+| thuisspeler11        =[[Donny de Groot|De Groot]]
+| reservebankthuisploeg=
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]]
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]]
+| uitspeler4           =[[Frank Broers|Broers]] {{Gele kaart}}
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Marcel Meeuwis|Meeuwis]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart}}
+| uitspeler7           =[[Willem Janssen (voetballer)|Janssen]]
+| uitspeler8           =[[Leon Kantelberg|Kantelberg]]
+| uitspeler9           =[[Luwamo Garcia|Garcia]]
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]] {{rode kaart|2|52|55}}
+| uitspeler11          =[[Karim Soltani|Soltani]] {{Gele kaart}} {{Wissel uit-in|88}} [[Sjors Verdellen|Verdellen]])
+| reservebankuitploeg  =
+}}
+Tweede ronde, return
+{{Tabel voetbalwedstrijd
+| datum                =Maandag 24 april 2006, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[De Graafschap (voetbalclub)|De Graafschap]]
+| ruststand            =0-2
+| eindstand            =2-4
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =5.955
+| scheidsrechter       =Arbiter: [[Dick van Egmond|Van Egmond]]
+| doelpuntenthuis      =[[Paul Jans|Jans]] {{Goal|63}}<br>[[Karim Soltani|Soltani]] {{Goal|73}}
+| doelpuntenuit        ={{Goal|5}} [[Jeffrey de Visscher|De Visscher]]<br>{{Goal|15}} [[Jeffrey de Visscher|De Visscher]]<br>{{Goal|50}} [[Jeffrey de Visscher|De Visscher]]<br>{{Goal|90}} [[Luuk te Boekhorst|Te Boekhorst]]
+| bijzonderheden       =[[Dirk Jan Derksen|Derksen]] geschorst vanwege directe [[rode kaart]] in de heenwedstrijd De Graafschap – VVV. VVV uitgeschakeld, De Graafschap plaatst zich voor finale tegen Willem II.
+| thuisspeler1         =[[Rein Baart|Baart]]
+| thuisspeler2         =[[Ahmed Ammi|Ammi]]
+| thuisspeler3         =[[Sjors Verdellen|Verdellen]]
+| thuisspeler4         =[[Frank Broers|Broers]]
+| thuisspeler5         =[[Niels Fleuren|Fleuren]] {{rode kaart|0|34}}
+| thuisspeler6         =[[Marcel Meeuwis|Meeuwis]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Willem Janssen (voetballer)|Janssen]] {{Wissel uit-in|74}} [[Rik Platvoet|Platvoet]])
+| thuisspeler8         =[[Frank van Kouwen|Van Kouwen]] {{Gele kaart}}
+| thuisspeler9         =[[Leon Kantelberg|Kantelberg]]
+| thuisspeler10        =[[Paul Jans|Jans]] {{Gele kaart}}
+| thuisspeler11        =[[Karim Soltani|Soltani]]
+| reservebankthuisploeg=
+| uitspeler1           =[[Jim van Fessem|Van Fessem]]
+| uitspeler2           =[[René Bot|Bot]]
+| uitspeler3           =[[Dave Bus|Bus]] {{Wissel uit-in|90}} [[Jory ten Brinke|Ten Brinke]])
+| uitspeler4           =[[Joost Volmer|Volmer]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5           =[[Luuk te Boekhorst|Te Boekhorst]]
+| uitspeler6           =[[Rogier Meijer|Meijer]]
+| uitspeler7           =[[Joep van den Ouweland|Van den Ouweland]]
+| uitspeler8           =[[Reinier Robbemond|Robbemond]]
+| uitspeler9           =[[Jeffrey de Visscher|De Visscher]]
+| uitspeler10          =[[Donny de Groot|De Groot]] {{Wissel uit-in|82}} [[Richard Roelofsen|Roelofsen]])
+| uitspeler11          =[[Patrick Ax|Ax]] {{Wissel uit-in|90}} [[Mark Bloemendaal|Bloemendaal]])
+| reservebankuitploeg  =
+}}
+
+===KNVB Beker===
+{{Zie hoofdartikel|KNVB Beker 2005/06}}
+
+Eerste ronde:
+{{Tabel voetbalwedstrijd
+| datum                =Dinsdag 9 augustus 2005, 18:30
+| thuisploeg           =[[OJC Rosmalen (voetbal)|OJC Rosmalen]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-3
+| eindstand            =0-6
+| stadion              =[[Sportpark De Groote Wielen]], [[Rosmalen (plaats)|Rosmalen]]
+| toeschouwers         =900
+| scheidsrechter       =Arbiter: [[Peter van Dongen (scheidsrechter)|Van Dongen]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|4}} [[Marcel Meeuwis|Meeuwis]]<br>{{Goal|23}} [[Luwamo Garcia|Garcia]]<br>{{Goal|42}} [[Paul Jans|Jans]]<br>{{Goal|71}} [[Willem Janssen (voetballer)|Janssen]]<br>{{Goal|72|pen.}} [[Rik Platvoet|Platvoet]]<br>{{Goal|80|pen.}} [[Rik Platvoet|Platvoet]]
+| bijzonderheden       =VVV plaatst zich voor de volgende bekerronde.
+| thuisspeler1         =[[Joris van der Cammen|Van der Cammen]]
+| thuisspeler2         =[[Jaap Akerboom|Akerboom]] {{Gele kaart}}
+| thuisspeler3         =[[Mohamed Idrissi|Idrissi]]
+| thuisspeler4         =[[Erwin van Iersel|Van Iersel]]
+| thuisspeler5         =[[Dirk-Jan in den Eng|In den Eng]]
+| thuisspeler6         =[[Farley Kromodikoro|Kromodikoro]]
+| thuisspeler7         =[[Jorick van der Miessen|Van der Miessen]]
+| thuisspeler8         =[[Wesley Paymans|Paymans]]
+| thuisspeler9         =[[Michael van Rijn|Van Rijn]]
+| thuisspeler10        =[[Roberto Verhagen|Verhagen]]
+| thuisspeler11        =[[Danny van der Voort|Van der Voort]] {{Wissel uit-in|}} [[Pieter Schrassert Bert|Schrassert Bert]])
+| reservebankthuisploeg=
+| uitspeler1           =[[Kevin Begois|Begois]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Gele kaart}}
+| uitspeler3           =[[Mohammed Allach|Allach]]
+| uitspeler4           =[[Frank van Kouwen|Van Kouwen]]
+| uitspeler5           =[[Frank Broers|Broers]]
+| uitspeler6           =[[Edwin Linssen|Linssen]]
+| uitspeler7           =[[Marcel Meeuwis|Meeuwis]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|66}} [[Sjors Verdellen|Verdellen]])
+| uitspeler8           =[[Luiz Pontes Ribeiro|Luizinho]] {{Wissel uit-in|46}} [[Willem Janssen (voetballer)|Janssen]])
+| uitspeler9           =[[Luwamo Garcia|Garcia]]
+| uitspeler10          =[[Paul Jans|Jans]] {{Wissel uit-in|71}} [[Rik Platvoet|Platvoet]])
+| uitspeler11          =[[Karim Soltani|Soltani]]
+| reservebankuitploeg=
+}}
+Tweede ronde:
+{{Tabel voetbalwedstrijd
+| datum                =Dinsdag 20 september 2005, 20:00
+| thuisploeg           =[[Excelsior Maassluis]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-2
+| eindstand            =1-4
+| stadion              =Sportpark Dijkpolder, [[Maassluis]]
+| toeschouwers         =600
+| scheidsrechter       =Arbiter: [[Don Heins|Heins]]
+| doelpuntenthuis      =[[Oscar Laguna Burgos|Laguna Burgos]] {{Goal|75}}
+| doelpuntenuit        ={{Goal|17}} [[Leon Kantelberg|Kantelberg]]<br>{{Goal|42}} [[Leon Kantelberg|Kantelberg]]<br>{{Goal|52}} [[Leon Kantelberg|Kantelberg]]<br>{{Goal|55}} [[Bas Jacobs (voetballer)|Jacobs]]
+| bijzonderheden       =Wedstrijd gespeeld op bijveld vanwege een onbespeelbaar hoofdveld. VVV plaatst zich voor de volgende bekerronde.
+| thuisspeler1         =[[Maurice Langstraat|Langstraat]]
+| thuisspeler2         =[[Mark de Waal|De Waal]]
+| thuisspeler3         =[[Hans Jörgen Nicolaï|Nicolaï]]
+| thuisspeler4         =[[Marco Meijer (voetballer)|Meijer]] {{Wissel uit-in|46}} [[Kevin Vink|Vink]])
+| thuisspeler5         =[[Nicky van Katwijk|Van Katwijk]] {{Gele kaart}}
+| thuisspeler6         =[[Robert Visser|R. Visser]] {{Wissel uit-in|56}} [[Oscar Laguna Burgos|Laguna Burgos]])
+| thuisspeler7         =[[Tom Visser|T. Visser]]
+| thuisspeler8         =[[Marco Clarijs|Clarijs]]
+| thuisspeler9         =[[Nees Pellikaan|Pellikaan]]
+| thuisspeler10        =[[Marcel de Bruin (voetballer)|De Bruin]] {{Wissel uit-in|67}} [[Silvino Soares|Soares]])
+| thuisspeler11        =[[Harold Loeverank|Loeverank]]
+| reservebankthuisploeg=
+| uitspeler1           =[[Cor Varkevisser|Varkevisser]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]]
+| uitspeler3           =[[Mohammed Allach|Allach]] {{Wissel uit-in|20}} [[Sjors Verdellen|Verdellen]])
+| uitspeler4           =[[Frank van Kouwen|Van Kouwen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Marcel Meeuwis|Meeuwis]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart}}
+| uitspeler7           =[[Luiz Pontes Ribeiro|Luizinho]] {{Wissel uit-in|83}} [[Edwin Linssen|Linssen]])
+| uitspeler8           =[[Leon Kantelberg|Kantelberg]] {{Wissel uit-in|67}} [[Willem Janssen (voetballer)|Janssen]])
+| uitspeler9           =[[Luwamo Garcia|Garcia]]
+| uitspeler10          =[[Paul Jans|Jans]]
+| uitspeler11          =[[Bas Jacobs (voetballer)|Jacobs]] {{Gele kaart}}
+| reservebankuitploeg=
+}}
+Derde ronde:
+{{Tabel voetbalwedstrijd
+| datum                =Woensdag 26 oktober 2005, 20:00
+| thuisploeg           =[[FC Utrecht]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =1-2 (1-1) n.v.
+| stadion              =[[Stadion Galgenwaard|Galgenwaard]], [[Utrecht (stad)|Utrecht]]
+| toeschouwers         =9.800
+| scheidsrechter       =Arbiter: [[Roelof Luinge|Luinge]]
+| doelpuntenthuis      =[[Marc-Antoine Fortuné|Fortuné]] {{Goal|51}}
+| doelpuntenuit        ={{Goal|11}} [[Leon Kantelberg|Kantelberg]]<br>{{Goal|92}} [[Luwamo Garcia|Garcia]]
+| bijzonderheden       =VVV plaatst zich voor de volgende bekerronde.
+| thuisspeler1         =[[Franck Grandel|Grandel]]
+| thuisspeler2         =[[Tim Cornelisse|Cornelisse]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[David di Tommaso|Di Tommaso]] {{Wissel uit-in|81}} [[Rick Kruys|Kruys]])
+| thuisspeler4         =[[Sander Keller|Keller]] {{Gele kaart}}
+| thuisspeler5         =[[Edson Braafheid|Braafheid]] {{Wissel uit-in|46}} [[Etienne Shew-Atjon|Shew-Atjon]] {{Rode kaart|2||90}})
+| thuisspeler6         =[[Hans Somers (voetballer)|Somers]] {{Gele kaart}}
+| thuisspeler7         =[[Stefaan Tanghe|Tanghe]] {{Gele kaart}}
+| thuisspeler8         =[[Dwight Tiendalli|Tiendalli]]
+| thuisspeler9         =[[Marc-Antoine Fortuné|Fortuné]]
+| thuisspeler10        =[[Robin Nelisse|Nelisse]] {{Wissel uit-in|61}} [[Darl Douglas|Douglas]])
+| thuisspeler11        =[[Dave van den Bergh|Van den Bergh]]
+| reservebankthuisploeg=
+| uitspeler1           =[[Cor Varkevisser|Varkevisser]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Wissel uit-in|22}} [[Bas Jacobs (voetballer)|Jacobs]])
+| uitspeler3           =[[Mohammed Allach|Allach]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]] {{Gele kaart}}
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Frank van Kouwen|Van Kouwen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]]
+| uitspeler8           =[[Marcel Meeuwis|Meeuwis]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart}}
+| uitspeler9           =[[Luwamo Garcia|Garcia]]
+| uitspeler10          =[[Rik Platvoet|Platvoet]]
+| uitspeler11          =[[Leon Kantelberg|Kantelberg]] {{Wissel uit-in|120}} [[Paul Jans|Jans]])
+| reservebankuitploeg=
+}}
+Achtste finale:
+{{Tabel voetbalwedstrijd
+| datum                =Dinsdag 20 december 2005, 19:45
+| thuisploeg           =[[sc Heerenveen]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[Abe Lenstra Stadion]], [[Heerenveen (plaats)|Heerenveen]]
+| toeschouwers         =11.000
+| scheidsrechter       =Arbiter: [[Tom van Sichem|Van Sichem]]
+| doelpuntenthuis      =[[Klaas-Jan Huntelaar|Huntelaar]] {{Goal|23|pen.}}<br>[[Georgios Samaras|Samaras]] {{Goal|82}}
+| doelpuntenuit        =
+| bijzonderheden       =[[Marcel Meeuwis|Meeuwis]] geschorst. VVV uitgeschakeld.
+| thuisspeler1         =[[Brian Vandenbussche|Vandenbussche]]
+| thuisspeler2         =[[Henrico Drost|H. Drost]] {{Wissel uit-in|83}} [[Marcel Seip|Seip]])
+| thuisspeler3         =[[Petter Hansson|Hansson]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4         =[[Michel Breuer|Breuer]]
+| thuisspeler5         =[[Jeroen Drost|J. Drost]]
+| thuisspeler6         =[[Danijel Pranjić|Pranjić]]
+| thuisspeler7         =[[Arnold Bruggink|Bruggink]] {{Wissel uit-in|73}} [[Abdelkarim Kissi|Kissi]])
+| thuisspeler8         =[[André Hanssen|Hanssen]]
+| thuisspeler9         =[[Uğur Yıldırım|Yıldırım]] {{Wissel uit-in|33}} [[Lasse Nilsson|Nilsson]])
+| thuisspeler10        =[[Klaas-Jan Huntelaar|Huntelaar]]
+| thuisspeler11        =[[Georgios Samaras|Samaras]]
+| reservebankthuisploeg=
+| uitspeler1           =[[Cor Varkevisser|Varkevisser]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]]
+| uitspeler3           =[[Mohammed Allach|Allach]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart}}
+| uitspeler4           =[[Sjors Verdellen|Verdellen]] {{Wissel uit-in|78}} [[Paul Jans|Jans]])
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Frank van Kouwen|Van Kouwen]] {{Gele kaart}}
+| uitspeler7           =[[Edwin Linssen|Linssen]]
+| uitspeler8           =[[Frank Broers|Broers]] {{Gele kaart}}
+| uitspeler9           =[[Luwamo Garcia|Garcia]]
+| uitspeler10          =[[Rik Platvoet|Platvoet]]
+| uitspeler11          =[[Luiz Pontes Ribeiro|Luizinho]] {{Wissel uit-in|78}} [[Leon Kantelberg|Kantelberg]])
+| reservebankuitploeg=
+}}
+
+==Statistieken==
+{{Sticky header}}
+{| class="wikitable sticky-header" style="text-align:center; font-size:95%; width:100%"
+|-
+!rowspan="2" width="5%" |№
+!rowspan="2" width="22%" |Naam
+!rowspan="2" width="12%" |Geboren
+!colspan="2" width="18%" |Competitie
+!colspan="2" width="18%" |Play-offs
+!colspan="2" width="18%" |Beker
+|-
+!{{Afkorting|Duels|Aantal duels}}!! Goals
+! style="width:10%"|Duels
+! style="width:10%"|Goals
+! style="width:10%"|Duels
+! style="width:10%"|Goals
+|-
+! colspan="10" style="background:#FFDEAD; text-align:left" | [[Doelverdediger (voetbal)|Doel]]
+|- style="background:#FFECCE"
+| || style="text-align:left" | {{NL-VLAG}} [[Rein Baart]] || 13-04-1972 || 6 || 0 || 2 || 0 || 0 || 0
+|- style="background:#FFECCE"
+| || style="text-align:left" | {{BE-VLAG}} [[Kevin Begois]] || 13-05-1982 || 12 || 0 || 0 || 0 || 1 || 0
+|- style="background:#FFECCE"
+| || style="text-align:left" | {{NL-VLAG}} [[Jaap Janssen]] || 12-11-1987 || 0 || 0 || 0 || 0 || 0 || 0
+|- style="background:#FFECCE"
+| || style="text-align:left" | {{NL-VLAG}} [[Cor Varkevisser]] || 14-05-1982 || 21 || 0 || 0 || 0 || 3 || 0
+|-
+! colspan="10" style="background:#BBF0C9; text-align:left" | [[Verdediger (voetbal)|Verdediging]]
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{NL-VLAG}} [[Mohammed Allach]] || 20-09-1973 || 31 || 0 || 0 || 0 || 4 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{MA-VLAG}} [[Ahmed Ammi]] || 19-01-1981 || 33 || 0 || 2 || 0 || 4 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{NL-VLAG}} [[Frank Broers]] || 29-08-1977 || 27 || 0 || 2 || 0 || 2 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{NL-VLAG}} [[Niels Fleuren]] || 01-11-1986 || 24 || 1 || 2 || 0 || 2 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{NL-VLAG}} [[Robin Janssen]] || 14-02-1987 || 4 || 0 || 0 || 0 || 0 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{NL-VLAG}} [[Frank van Kouwen]] || 02-07-1980 || 37 || 4 || 2 || 0 || 4 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{NL-VLAG}} [[Sander Lenders]] || 26-01-1986 || 0 || 0 || 0 || 0 || 0 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{NL-VLAG}} [[Sjors Verdellen]] || 29-11-1981 || 25 || 0 || 2 || 0 || 4 || 0
+|-
+! colspan="11" style="background:#B0D3FB; text-align:left" | [[Middenvelder|Middenveld]]
+|- style="background:#DFEDFD"
+| || style="text-align:left" | {{NL-VLAG}} [[Maico Gerritsen]] || 21-04-1986 || 15 || 0 || 0 || 0 || 0 || 0
+|- style="background:#DFEDFD"
+| || style="text-align:left" | {{NL-VLAG}} [[Willem Janssen (voetballer)|Willem Janssen]] || 04-07-1986 || 29 || 4 || 2 || 0 || 2 || 1
+|- style="background:#DFEDFD"
+| || style="text-align:left" | {{NL-VLAG}} [[Leon Kantelberg]] || 15-07-1978 || 36 || 5 || 2 || 0 || 3 || 4
+|- style="background:#DFEDFD"
+| || style="text-align:left" | {{NL-VLAG}} [[Edwin Linssen]] || 28-08-1980 || 30 || 2 || 0 || 0 || 4 || 0
+|- style="background:#DFEDFD"
+| || style="text-align:left" | {{BR-VLAG}} [[Luiz Pontes Ribeiro|Luizinho]] || 21-12-1982 || 22 || 4 || 0 || 0 || 3 || 0
+|- style="background:#DFEDFD"
+| || style="text-align:left" | {{NL-VLAG}} [[Marcel Meeuwis]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] || 31-10-1980 || 28 || 1 || 2 || 0 || 3 || 1
+|-
+! colspan="11" style="background:#FFACB3; text-align:left" | [[Aanvaller (voetbal)|Aanval]]
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{NL-VLAG}} [[Dirk Jan Derksen]] || 17-06-1972 || 12 || 4 || 1 || 0 || 0 || 0
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{AO-VLAG}} [[Luwamo Garcia]] || 01-05-1985 || 37 || 9 || 1 || 1 || 4 || 2
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{NL-VLAG}} [[Bas Jacobs (voetballer)|Bas Jacobs]] || 02-10-1979 || 15 || 0 || 0 || 0 || 3 || 1
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{NL-VLAG}} [[Paul Jans]] || 05-08-1981 || 31 || 9 || 1 || 1 || 4 || 1
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{NL-VLAG}} [[Rik Platvoet]] || 06-08-1975 || 20 || 7 || 1 || 0 || 3 || 2
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{FR-VLAG}} [[Karim Soltani]] || 29-08-1984 || 19 || 3 || 2 || 1 || 1 || 0
+|}
+
+{{Navigatie VVV-Venlo (mannen)}}
+{{Navigatie Eerste divisie 2005/06}}
+
+[[Categorie:Nederlandse voetbalclub 2005/06|VVV-Venlo]]
+[[Categorie:VVV-Venlo naar seizoen| 2005/06]]

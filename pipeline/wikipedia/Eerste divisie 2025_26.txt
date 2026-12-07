@@ -1,0 +1,1915 @@
+# bron: https://nl.wikipedia.org/wiki/Eerste_divisie_2025/26
+{{Infobox voetbal Nederland Eerste divisie
+| Seizoen               = 2025/26
+| Kampioen              = [[ADO Den Haag]]
+| Topscorer             = {{NL-VLAG}} [[Romano Postema]] (24)
+| Gepromoveerd          = [[ADO Den Haag]]<br />[[SC Cambuur]]<br />[[Willem II (voetbalclub)|Willem II]]
+| Gedegradeerd          =
+| Aantal clubs          = 20
+| Promotie              = [[Eredivisie (mannenvoetbal)|Eredivisie]]
+| Degradatie naar       = [[Tweede divisie (voetbal Nederland)|Tweede divisie]] (voor beloftenelftallen)<ref name="Degradatie Tweede divisie">[https://www.knvb.nl/downloads/sites/bestand/knvb/23549/pd-regeling-beloftenteams-in-voetbalpiramide-2021-22 Promotie-/degradatieregeling voor beloftenteams in o.a. 1e divisie], KNVB.nl, 1 augustus 2020. [https://web.archive.org/web/20230417141700/https://www.knvb.nl/downloads/bestand/23549/pd-regeling-beloftenteams-in-voetbalpiramide-01082020 Gearchiveerd] op 17 april 2023.</ref>
+| Vorige editie         = Eerste divisie 2024/25
+| Volgende editie       = Eerste divisie 2026/27
+}}
+Het '''seizoen 2025/26''' van de Nederlandse '''[[Eerste divisie (voetbal Nederland)|Eerste divisie]]''' voetbal, officieel onder de naam ''Keuken Kampioen Divisie'', was het 70e seizoen van de Eerste divisie. Het reguliere seizoen ging van start op 8 augustus 2025 en eindigde op 24 april 2026.
+
+Aan het begin van de competitie namen negentien teams deel wegens het intrekken van de licentie van [[SBV Vitesse|Vitesse]] door de licentiecommissie per 11 juli, bevestigd door de beroepscommissie op 31 juli.<ref>{{Citeer web |url=https://www.knvb.nl/nieuws/organisatie/berichten/70879/reactie-knvb-op-intrekken-proflicentie-vitesse |titel=Reactie KNVB op intrekken proflicentie Vitesse |werk=KNVB.nl |datum=31 juli 2025 |bezochtdatum=31 juli 2025}}</ref> Een kort geding van Vitesse leverde op 8 augustus geen verandering op; een hoger beroep met turbo-spoedappel op 1 september volgde en met succes. Op 3 september 2025 werden de besluiten van de KNVB opgeschort door het gerechtshof. Daardoor keerde Vitesse terug in de Eerste divisie.<ref>[https://nos.nl/artikel/2581008-succes-voor-vitesse-bij-de-rechter-club-moet-worden-toegelaten-tot-eerste-divisie Succes voor Vitesse bij de rechter: club moet worden toegelaten tot eerste divisie] NOS.nl, 3 september 2025</ref> Na overleg nam Vitesse op 12 september 2025 weer deel aan de competitie, volgens het eerder gepubliceerde competitieprogramma. Vitesse moest op een latere moment vier wedstrijden inhalen.<ref>[https://www.knvb.nl/nieuws/betaald-voetbal/competitiezaken/70970/eerste-wedstrijd-vitesse-12-september-tegen-jong-az Eerste wedstrijd Vitesse 12 september tegen Jong AZ] KNVB.nl, 5 september 2025</ref> Bovendien begon Vitesse het seizoen met 12 punten in mindering, een straf die nog openstond uit het vorige seizoen.
+
+De kampioen, [[ADO Den Haag]], en de nummer 2, [[SC Cambuur]], promoveerden rechtstreeks naar de [[Eredivisie (mannenvoetbal)|Eredivisie]], terwijl zes andere teams het in een play-off tegen elkaar en tegen de nummer 16 van de Eredivisie opnemen in de strijd om promotie naar de Eredivisie en degradatie naar de Eerste divisie. [[Willem II (voetbalclub)|Willem II]] won de play-offs en promoveerde, na een seizoen in de Eerste divisie, weer naar de Eredivisie.
+
+In principe degradeert, onder voorwaarden, er één beloftenelftal naar de [[Tweede divisie (voetbal Nederland)|Tweede divisie]].<ref name="Degradatie Tweede divisie" /> Voor de overige teams is er voorlopig geen degradatie mogelijk.<ref name="reguliere degradatie Tweede divisie">[https://www.knvb.nl/downloads/sites/bestand/knvb/28075/pd-regelingen-mannen-senioren-landelijk-2023-2024 Besluiten Promotie / Degradatie, mannen, standaard landelijk], KNVB.nl, 16 augustus 2023</ref>
+
+In het vorige seizoen degradeerden [[Almere City FC]] en [[RKC Waalwijk]] rechtstreeks uit de Eredivisie en [[Willem II (voetbalclub)|Willem II]] via de play-offs. In plaats daarvoor promoveerden [[FC Volendam]] als kampioen, [[Excelsior Rotterdam]] als nummer 2 en [[Telstar (voetbalclub)|Telstar]] via de play-offs naar de Eredivisie.
+
+Dit seizoen is het achtste seizoen waarbij de [[Kampioensschild|gouden/bronzen kampioensschilden]] worden uitgereikt.
+
+== Teams ==
+<div style="font-size: 90%; white-space: nowrap; clear: right;">
+{{Positiekaart+|Nederland|width=400|float=right|caption=Locatie teams in '''Eerste divisie 2025/26'''|places=
+{{Positiekaart~|Nederland|lat=52.062817|lon=4.383114|label=[[ADO Den Haag|ADO]]}}
+{{Positiekaart~|Nederland|lat=52.37109|lon=5.21811|label=[[Almere City FC|Almere City]]}}
+{{Positiekaart~|Nederland|lat=53.204280|lon=5.799580|label=[[SC Cambuur]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.701667|lon=5.329722|label=[[FC Den Bosch]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.797610|lon=4.672390|label=[[FC Dordrecht]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.44166|lon=5.46756|label=[[FC Eindhoven]]<br />[[Jong PSV]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.78110|lon=6.90176|label=[[FC&nbsp;Emmen]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.965530|lon=6.289840|label=[[De Graafschap (voetbalclub)|De Graafschap]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.47974|lon=5.65528|label=[[Helmond Sport]]}}
+{{Positiekaart~|Nederland|lat=52.314787|lon=4.930999|label=[[Jong Ajax]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.458800|lon=4.842358|label=[[Jong AZ]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.078362|lon=5.145917|label=[[Jong FC Utrecht|Jong FC<br />Utrecht]]}}
+{{Positiekaart~|Nederland|lat=50.84725|lon=5.69281|label=[[MVV Maastricht|MVV]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.686944|lon=5.088611|label=[[RKC Waalwijk|RKC]]|position=left}}
+{{Positiekaart~|Nederland|lat=50.857088|lon=6.005873|label=[[Roda JC Kerkrade|Roda JC]]}}
+{{Positiekaart~|Nederland|lat=51.76331|lon=5.51611|label=[[TOP Oss]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.962904|lon=5.893045|label=[[SBV Vitesse|Vitesse]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.351986|lon=6.179803|label=[[VVV-Venlo]]}}
+{{Positiekaart~|Nederland|lat=51.560596|lon=5.0919143|label=[[Willem II (voetbalclub)|Willem II]]|position=left}}
+}}</div>
+
+<div style="overflow-x: auto; font-size: 100%; white-space: nowrap; clear: right;">
+{| class="wikitable sortable" style="font-size: 90%;"
+! Team
+! Plaats
+! Stadion
+! Capaciteit
+! Trainer
+! Kledingsponsor
+! Hoofdsponsor
+|-
+| [[ADO Den Haag]]
+| [[Den Haag]]
+| [[WerkTalent Stadion]]
+| style="text-align: center;" | 15.000
+| {{DE-VLAG}} [[Robin Peter]]
+| [[Erreà]]
+| #ADOgroen
+|-
+| [[Almere City FC]]
+| [[Almere]]
+| [[Yanmar Stadion]]
+| style="text-align: center;" | {{0}}4.501
+| {{NL-VLAG}} [[Jeroen Rijsdijk]]
+| [[Craft]]
+| Almere Centrum
+|-
+| [[SC Cambuur]]
+| [[Leeuwarden (stad)|Leeuwarden]]
+| [[Kooi Stadion]]
+| style="text-align: center;" | 15.000
+| {{NL-VLAG}} [[Henk de Jong (voetbaltrainer)|Henk de Jong]]
+| [[Adidas]]
+| Bouwgroep Dijkstra Draisma
+|-
+| [[FC Den Bosch]]
+| [['s-Hertogenbosch]]
+| [[Stadion De Vliert]]
+| style="text-align: center;" | {{0}}6.936 
+| {{NL-VLAG}} [[Ulrich Landvreugd]]
+| Fourteen
+| Sanitairwinkel
+|-
+| [[FC Dordrecht]]
+| [[Dordrecht]]
+| [[M-Scores Stadion]]
+| style="text-align: center;" | {{0}}4.100
+| {{NL-VLAG}} [[Dirk Kuijt]]
+| Capelli Sport
+| Keukenwarenhuis.nl
+|-
+| [[FC Eindhoven]]
+| [[Eindhoven]]
+| [[Jan Louwers Stadion]]
+| style="text-align: center;" | {{0}}4.200
+| {{NL-VLAG}} [[Jan Poortvliet]] (a.i.)
+| [[Macron (kleding)|Macron]]
+| [[VDL Groep]]
+|-
+| [[FC Emmen]]
+| [[Emmen (Drenthe)|Emmen]]
+| [[De Oude Meerdijk]]
+| style="text-align: center;" | {{0}}8.309
+| {{NL-VLAG}} [[Menno van Dam]]
+| Stanno
+| vandaglas
+|-
+| [[De Graafschap (voetbalclub)|De Graafschap]]
+| [[Doetinchem (stad)|Doetinchem]]
+| [[Stadion De Vijverberg|De Vijverberg]]
+| style="text-align: center;" | 12.600
+| {{NL-VLAG}} [[Marinus Dijkhuizen]]
+| [[Robey]]
+| Autohopper
+|-
+| [[Helmond Sport]]
+| [[Helmond]]
+| [[MySteel Stadion|GS Staalwerken Stadion]]
+| style="text-align: center;" | {{0}}3.600
+| {{NL-VLAG}} [[Jurgen Seegers]]
+| Saller
+| Vescom
+|-
+| [[Jong Ajax]]
+| [[Duivendrecht]]
+| [[Sportpark De Toekomst]]
+| style="text-align: center;" | {{0}}2.250
+| {{NL-VLAG}} [[Paul Nuijten]]
+| [[Adidas]]
+| [[VodafoneZiggo|Ziggo]]
+|-
+| [[Jong AZ]]
+| [[Wijdewormer]]
+| [[Kalverhoek|AFAS Trainingscomplex]]
+| style="text-align: center;" | {{0|00.}}200{{efn|Capaciteit AFAS Trainingscomplex: 200 + staanplaatsen}}
+| {{NL-VLAG}} [[Frank Peereboom]]
+| [[Nike, Inc.|Nike]]
+| CTS GROUP
+|-
+| [[Jong PSV]]
+| [[Eindhoven]]
+| [[TenCate Stadion De Herdgang]]
+| style="text-align: center;" | {{0}}2.500
+| {{NL-VLAG}} [[Stijn Schaars]]
+| [[Puma (concern)|Puma]]
+| [[Metropoolregio Eindhoven#Brainport|Metropoolregio Brainport Eindhoven]]
+|-
+| [[Jong FC Utrecht]]
+| [[Utrecht (stad)|Utrecht]]
+| [[Sportcomplex Zoudenbalch]]{{efn|Jong FC Utrecht speelde tegen ADO Den Haag, SC Cambuur, Vitesse en Willem II thuis in [[Stadion Galgenwaard]].}}
+| style="text-align: center;" | {{0}}1.000
+| {{NL-VLAG}} [[Mark Otten]]
+| [[Castore]]
+| Conclusion
+|-
+| [[MVV Maastricht]]
+| [[Maastricht]]
+| [[Stadion De Geusselt]]
+| style="text-align: center;" | 10.000
+| {{NL-VLAG}} [[Peter van den Berg (voetballer)|Peter van den Berg]]
+| [[Nike, Inc.|Nike]]
+| TCC smart IT solutions
+|-
+| [[RKC Waalwijk]]
+| [[Waalwijk (gemeente)|Waalwijk]]
+| [[Mandemakers Stadion]]
+| style="text-align: center;" | {{0}}7.508
+| {{NL-VLAG}} [[Sander Duits]]
+| Stanno
+| [[Willy Naessens (1939-2025)|Willy Naessens]]
+|-
+| [[Roda JC Kerkrade]]
+| [[Kerkrade (plaats)|Kerkrade]]
+| [[Parkstad Limburg Stadion]]
+| style="text-align: center;" | 19.979
+| {{BE-VLAG}} [[Kevin van Dessel]]
+| [[Decathlon (winkel)|Decathlon]]
+| TRIBE Security
+|-
+| [[TOP Oss]]
+| [[Oss]]
+| [[Frans Heesen Stadion]]
+| style="text-align: center;" | {{0}}4.561
+| {{NL-VLAG}} [[Sjors Ultee]]
+| JDH
+| BJ Flexpartners
+|-
+| [[SBV Vitesse|Vitesse]]
+| [[Arnhem]]
+| [[GelreDome]]
+| style="text-align: center;" | 18.000{{efn|Excl. uitvak; incidenteel kan de capaciteit worden verhoogd, zoals bij de eerste thuiswedstrijd op 20 september 2025.}}
+| {{DE-VLAG}} [[Rüdiger Rehm]]
+| [[Robey]]
+| Frank Energie & Woolsocks
+|-
+| [[VVV-Venlo]]
+| [[Venlo (stad)|Venlo]]
+| [[Seacon Stadion - De Koel -]]
+| style="text-align: center;" | {{0}}8.000
+| {{NL-VLAG}} [[Peter Uneken]]
+| [[Craft]]
+| [[Venlo (gemeente)|Venlo.fit]]
+|-
+| [[Willem II (voetbalclub)|Willem II]]
+| [[Tilburg]]
+| [[Koning Willem II Stadion]]
+| style="text-align: center;" | 15.200
+| {{NL-VLAG}} [[John Stegeman]]
+| [[Robey]]
+| Leeuwenmoed / AVEC
+|}</div>
+{{notelist}}
+
+=== Trainerswijzigingen ===
+{| class="wikitable sortable"
+! class="unsortable" | Team
+! class="unsortable" | Vertrekkende trainer
+! class="unsortable" | Wijze van vertrek
+! Vertrekdatum
+! Positie op ranglijst
+! class="unsortable" | Vervangende trainer
+! Begindatum
+|-
+| ADO Den Haag || {{BA-VLAG}} [[Darije Kalezić]] || Einde contract || 30 juni 2025 || rowspan="11" | Voorbereiding || {{DE-VLAG}} [[Robin Peter]] || 14 juli 2025
+|-
+| FC Dordrecht || {{NL-VLAG}} [[Melvin Boel]] || Naar [[Go Ahead Eagles]] || 30 juni 2025 || {{NL-VLAG}} [[Dirk Kuijt]] || 1 juli 2025
+|-
+| FC Emmen || {{NL-VLAG}} [[Alfons Arts]] || Als assistent-trainer || 30 juni 2025 || {{NL-VLAG}} [[Menno van Dam]] || 1 juli 2025
+|-
+| Helmond Sport || {{NL-VLAG}} [[Robert Maaskant]] || Einde contract || 30 juni 2025 || {{NL-VLAG}} [[Jurgen Seegers]] || 1 juli 2025
+|-
+| Jong Ajax || {{NL-VLAG}} [[Frank Peereboom]] || Naar [[AFC Ajax|Ajax]] || 30 juni 2025 || {{NL-VLAG}} [[Willem Weijs]] || 1 juli 2025
+|-
+| Jong PSV || {{NL-VLAG}} [[Alfons Groenendijk]] || Einde contract || 30 juni 2025 || {{NL-VLAG}} [[Stijn Schaars]] || 1 juli 2025
+|-
+| Jong FC Utrecht || {{NL-VLAG}} [[Ivar van Dinteren]] || Einde contract || 30 juni 2025 || {{NL-VLAG}} [[Mark Otten]] || 1 juli 2025
+|-
+| RKC Waalwijk || {{NL-VLAG}} [[Henk Fraser]] || Einde contract || 30 juni 2025 || {{NL-VLAG}} [[Sander Duits]] || 1 juli 2025
+|-
+| Roda JC Kerkrade || {{NL-VLAG}} [[Bas Sibum]] || Naar [[Heracles Almelo]] || 30 juni 2025 || {{BE-VLAG}} [[Kevin van Dessel]] || 1 juli 2025
+|-
+| Vitesse || {{NL-VLAG}} [[John van den Brom]] || Einde contract || 30 juni 2025 || {{DE-VLAG}} [[Rüdiger Rehm]] || 1 juli 2025
+|-
+| Willem II || {{BE-VLAG}} [[Kristof Aelbrecht]] (a.i.) || Einde interim-periode || 30 juni 2025 || {{NL-VLAG}} [[John Stegeman]] || 1 juli 2025
+|-
+| VVV-Venlo || {{NL-VLAG}} [[John Lammers]] || In goed overleg || 11 september 2025 || 18e || {{NL-VLAG}} [[Ivo Rossen]] (a.i.) || 11 september 2025
+|-
+| MVV Maastricht || {{NL-VLAG}} [[Edwin Hermans]] || Ontslagen || 23 september 2025 || 19e || {{BE-VLAG}} [[Davy Heymans]] (a.i.) || 23 september 2025
+|-
+| VVV-Venlo || {{NL-VLAG}} [[Ivo Rossen]] (a.i.) || Opgevolgd || 30 september 2025 || 9e || {{NL-VLAG}} [[Peter Uneken]] || 1 oktober 2025
+|-
+| MVV Maastricht || {{BE-VLAG}} [[Davy Heymans]] (a.i.) || Opgevolgd || 22 oktober 2025 || 12e || {{NL-VLAG}} [[Peter van den Berg (voetballer)|Peter van den Berg]] || 22 oktober 2025
+|-
+| Jong AZ || {{NL-VLAG}} [[Lee-Roy Echteld]] || Naar [[AZ (voetbalclub)|AZ]] || 18 januari 2026 || 18e || {{NL-VLAG}} [[Frank Peereboom]] || 29 januari 2026
+|-
+| Jong Ajax || {{NL-VLAG}} [[Willem Weijs]] || Op non-actief gesteld || 10 februari 2026 || 20e || {{ES-VLAG}} [[Óscar García]] || 11 februari 2026
+|-
+| FC Eindhoven || {{NL-VLAG}} [[Maurice Verberne]] || In goed overleg || 19 februari 2026 || 14e || {{NL-VLAG}} [[Jan Poortvliet]] (a.i.) || 19 februari 2026
+|-
+| Jong Ajax || {{ES-VLAG}} [[Óscar García]] || Naar [[AFC Ajax|Ajax]] || 8 maart 2026 || 20e || {{NL-VLAG}} [[Paul Nuijten]] || 9 maart 2026
+|}
+
+== Eindstand ==
+<div style="overflow-x: auto; white-space: nowrap; font-size: 90%;">
+{{#invoke:Sports table|main|style=WDL
+|group_header= <!-- Wijzig de standaard naam voor de groep kolom -->
+|sortable_table=yes
+|source=[https://keukenkampioendivisie.nl/klassement keukenkampioendivisie.nl (via seizoen 2025/26)]
+
+<!--Hier de plaatsen van de teams bijwerken-->
+|team_order=ADO, CAM, WIL, GRA, ALM, RKC, JPS, RJC, DBO, DOR, EIN, JUT, VVV, EMM, VIT, TOP, JAZ, HEL, MVV, JAJ
+
+<!--De posities van de gekoppelde kwalificaties hier bijwerken-->
+|result1=CH |result2=ERE |result3=PO2 |result4=PO2 |result5=PO1 |result6=PO1 |result8=PO1 |result9=PO1 |result20=TD
+
+<!--Resultaten van de teams hier bijwerken, de posities in de stand hoeven hier niet gewisseld te worden. Dat wordt hierboven automatisch gedaan. Vergeet niet de update parameter aan te passen-->
+|update=complete
+|win_ADO=29 |draw_ADO= 2 |loss_ADO= 7 |gf_ADO=90 |ga_ADO=37 |status_ADO=K, P
+|win_ALM=18 |draw_ALM= 4 |loss_ALM=16 |gf_ALM=78 |ga_ALM=63
+|win_CAM=23 |draw_CAM= 9 |loss_CAM= 6 |gf_CAM=75 |ga_CAM=48 |status_CAM=P
+|win_DBO=14 |draw_DBO= 9 |loss_DBO=15 |gf_DBO=65 |ga_DBO=69
+|win_DOR=12 |draw_DOR=11 |loss_DOR=15 |gf_DOR=48 |ga_DOR=56
+|win_EIN=14 |draw_EIN= 5 |loss_EIN=19 |gf_EIN=51 |ga_EIN=69
+|win_EMM=12 |draw_EMM= 9 |loss_EMM=17 |gf_EMM=58 |ga_EMM=72
+|win_GRA=18 |draw_GRA= 9 |loss_GRA=11 |gf_GRA=74 |ga_GRA=58
+|win_HEL=10 |draw_HEL= 9 |loss_HEL=19 |gf_HEL=42 |ga_HEL=62
+|win_JAJ= 9 |draw_JAJ= 8 |loss_JAJ=21 |gf_JAJ=50 |ga_JAJ=73
+|win_JAZ=12 |draw_JAZ= 4 |loss_JAZ=22 |gf_JAZ=61 |ga_JAZ=76
+|win_JPS=17 |draw_JPS= 5 |loss_JPS=16 |gf_JPS=66 |ga_JPS=64
+|win_JUT=12 |draw_JUT=10 |loss_JUT=16 |gf_JUT=58 |ga_JUT=62
+|win_MVV= 9 |draw_MVV=11 |loss_MVV=18 |gf_MVV=41 |ga_MVV=73
+|win_RKC=16 |draw_RKC=10 |loss_RKC=12 |gf_RKC=71 |ga_RKC=59
+|win_RJC=14 |draw_RJC=13 |loss_RJC=11 |gf_RJC=59 |ga_RJC=54
+|win_TOP=11 |draw_TOP=11 |loss_TOP=16 |gf_TOP=54 |ga_TOP=64
+|win_VIT=15 |draw_VIT=11 |loss_VIT=12 |gf_VIT=64 |ga_VIT=55
+|win_VVV=13 |draw_VVV= 6 |loss_VVV=19 |gf_VVV=50 |ga_VVV=58
+|win_WIL=20 |draw_WIL= 8 |loss_WIL=10 |gf_WIL=59 |ga_WIL=42 |status_WIL=O, P
+
+<!--Punten aftrek-->
+|adjust_points_VIT=-12
+
+<!--Namen van de teams (wikilinks in de tabel)-->
+|name_ADO=[[ADO Den Haag]]
+|name_ALM=[[Almere City FC]]
+|name_CAM=[[SC Cambuur]]
+|name_DBO=[[FC Den Bosch]]
+|name_DOR=[[FC Dordrecht]]
+|name_EIN=[[FC Eindhoven]]
+|name_EMM=[[FC Emmen]]
+|name_GRA=[[De Graafschap (voetbalclub)|De Graafschap]]
+|name_HEL=[[Helmond Sport]]
+|name_JAJ=[[Jong Ajax]]
+|name_JAZ=[[Jong AZ]]
+|name_JPS=[[Jong PSV]]
+|name_JUT=[[Jong FC Utrecht]]
+|name_MVV=[[MVV Maastricht]]
+|name_RKC=[[RKC Waalwijk]]
+|name_RJC=[[Roda JC Kerkrade]]
+|name_TOP=[[TOP Oss]]
+|name_VIT=[[SBV Vitesse|Vitesse]]
+|name_VVV=[[VVV-Venlo]]
+|name_WIL=[[Willem II (voetbalclub)|Willem II]]
+
+<!--Opmerkingen en noten-->
+|note_ADO=Periodekampioen
+|note_CAM=ADO
+|note_WIL=ADO
+|note_JAJ=Uitgesloten van promotie of deelname aan de play-offs
+|note_JAZ=JAJ
+|note_JPS=JAJ
+|note_JUT=JAJ
+
+<!--Instellingen mbt regels voor posities-->
+|class_rules=<br />'''Tijdens seizoen''':<br />1) Meeste punten<br />2) Minste verliespunten<br />3) Doelpunten verschil<br />4) Doelpunten voor<br />5) Alfabetische volgorde<br /><br />'''Einde seizoen''':<br />1) Meeste punten<br />2) Doelpunten verschil<br />3) Doelpunten voor<br />4) Punten onderlinge duels<br />5) Doelpunten verschil onderlinge duels<br />6) Gescoorde uitdoelpunten onderlinge duels<br />7) Play-off indien relevant voor kampioenschap of degradatie, anders loting<br />8) Penalty serie (alleen na een play-off)<ref name="rules">{{citeer web |url=https://www.knvb.nl/downloads/bestand/29071/reglementen-betaald-voetbal-seizoen-2024-25-januari2025 |title=Reglementen betaald voetbal |publisher=KNVB |accessdate=augustus 2025}}</ref>
+
+<!--Kwalificatie voor promotie informatie (legenda)-->
+|res_col_header=PQR
+|col_BO=#EEE8AA  |text_BO=Kampioen, maar zonder promotie
+|col_CH=#32CD32  |text_CH=Kampioen, met promotie naar de [[Eredivisie 2026/27 (mannenvoetbal)|Eredivisie]]
+|col_ERE=#82FA8C |text_ERE=Promotie naar de [[Eredivisie 2026/27 (mannenvoetbal)|Eredivisie]]
+|col_PO2=#CCFFCC |text_PO2=Tweede ronde [[Play-offs Nederlands voetbal 2026|play-offs]] voor promotie naar de [[Eredivisie 2026/27 (mannenvoetbal)|Eredivisie]]
+|col_PO1=#79BDFF |text_PO1=Eerste ronde [[Play-offs Nederlands voetbal 2026|play-offs]] voor promotie naar de [[Eredivisie 2026/27 (mannenvoetbal)|Eredivisie]]
+|col_TD=#FF8888  |text_TD=Mogelijke degradatie naar de [[Tweede divisie 2026/27|Tweede divisie]]
+}}</div>
+
+== Periodestanden ==
+{{BeginKolommen}}
+=== Eindstand Periode 1 ===
+<div style="overflow-x: auto; white-space: nowrap; font-size: 90%;">
+{{#invoke:Sports table|main|style=WDL
+|source=[https://keukenkampioendivisie.nl/periodeklassement keukenkampioendivisie.nl (via seizoen 2025/26)]
+
+<!--Hier de plaatsen van de teams bijwerken-->
+|team_order=ADO, CAM, JPS, RJC, DBO, WIL, DOR, GRA, RKC, HEL, VIT, VVV, MVV, TOP, EIN, ALM, EMM, JAZ, JUT, JAJ
+
+<!--Resultaten van de teams hier bijwerken, de posities in de stand hoeven hier niet gewisseld te worden. Dat wordt hierboven automatisch gedaan. Vergeet niet de update parameter aan te passen-->
+|update=complete
+|win_ADO=8 |draw_ADO=2 |loss_ADO=0 |gf_ADO=27 |ga_ADO= 7
+|win_ALM=3 |draw_ALM=1 |loss_ALM=6 |gf_ALM=21 |ga_ALM=17
+|win_CAM=7 |draw_CAM=2 |loss_CAM=1 |gf_CAM=21 |ga_CAM=12
+|win_DBO=5 |draw_DBO=2 |loss_DBO=3 |gf_DBO=22 |ga_DBO=19
+|win_DOR=4 |draw_DOR=4 |loss_DOR=2 |gf_DOR=15 |ga_DOR=11
+|win_EIN=3 |draw_EIN=2 |loss_EIN=5 |gf_EIN= 9 |ga_EIN=16
+|win_EMM=3 |draw_EMM=1 |loss_EMM=6 |gf_EMM=15 |ga_EMM=21
+|win_GRA=4 |draw_GRA=3 |loss_GRA=3 |gf_GRA=17 |ga_GRA=15
+|win_HEL=4 |draw_HEL=1 |loss_HEL=5 |gf_HEL=11 |ga_HEL=14
+|win_JAJ=1 |draw_JAJ=3 |loss_JAJ=6 |gf_JAJ=16 |ga_JAJ=22
+|win_JAZ=2 |draw_JAZ=2 |loss_JAZ=6 |gf_JAZ=12 |ga_JAZ=19
+|win_JPS=6 |draw_JPS=2 |loss_JPS=2 |gf_JPS=21 |ga_JPS=13
+|win_JUT=2 |draw_JUT=2 |loss_JUT=6 |gf_JUT=12 |ga_JUT=20
+|win_MVV=3 |draw_MVV=2 |loss_MVV=5 |gf_MVV= 9 |ga_MVV=14
+|win_RKC=4 |draw_RKC=3 |loss_RKC=3 |gf_RKC=16 |ga_RKC=14
+|win_RJC=5 |draw_RJC=3 |loss_RJC=2 |gf_RJC=15 |ga_RJC=14
+|win_TOP=3 |draw_TOP=2 |loss_TOP=5 |gf_TOP=16 |ga_TOP=22
+|win_VIT=3 |draw_VIT=3 |loss_VIT=4 |gf_VIT=15 |ga_VIT=16
+|win_VVV=4 |draw_VVV=0 |loss_VVV=6 |gf_VVV=14 |ga_VVV=17
+|win_WIL=5 |draw_WIL=2 |loss_WIL=3 |gf_WIL=12 |ga_WIL=13
+
+<!--Namen van de teams (wikilinks in de tabel)-->
+|name_ADO=[[ADO Den Haag]]
+|name_ALM=[[Almere City FC]]
+|name_CAM=[[SC Cambuur]]
+|name_DBO=[[FC Den Bosch]]
+|name_DOR=[[FC Dordrecht]]
+|name_EIN=[[FC Eindhoven]]
+|name_EMM=[[FC Emmen]]
+|name_GRA=[[De Graafschap (voetbalclub)|De Graafschap]]
+|name_HEL=[[Helmond Sport]]
+|name_JAJ=[[Jong Ajax]]
+|name_JAZ=[[Jong AZ]]
+|name_JPS=[[Jong PSV]]
+|name_JUT=[[Jong FC Utrecht]]
+|name_MVV=[[MVV Maastricht]]
+|name_RKC=[[RKC Waalwijk]]
+|name_RJC=[[Roda JC Kerkrade]]
+|name_TOP=[[TOP Oss]]
+|name_VIT=[[SBV Vitesse|Vitesse]]
+|name_VVV=[[VVV-Venlo]]
+|name_WIL=[[Willem II (voetbalclub)|Willem II]]
+
+<!--Opmerkingen en noten-->
+|note_ADO=Periodekampioen
+|note_JAJ=Uitgesloten van promotie of deelname aan de play-offs
+|note_JAZ=JAJ
+|note_JPS=JAJ
+|note_JUT=JAJ
+
+<!--Instellingen mbt regels voor posities-->
+|class_rules=<br />
+1) Meeste punten<br />
+2) Minste verliespunten<br />
+3) Doelpunten verschil<br />
+4) Doelpunten voor<br />
+5) Alfabetische volgorde
+
+}}</div>
+
+{{NieuweKolom}}
+
+=== Eindstand Periode 2 ===
+<div style="overflow-x: auto; white-space: nowrap; font-size: 90%;">
+{{#invoke:Sports table|main|style=WDL
+|source=[https://keukenkampioendivisie.nl/periodeklassement keukenkampioendivisie.nl (via seizoen 2025/26)]
+
+<!--Hier de plaatsen van de teams bijwerken-->
+|team_order=ADO, CAM, GRA, ALM, EMM, JUT, VIT, VVV, RJC, EIN, WIL, JAZ, DBO, RKC, MVV, JPS, HEL, TOP, DOR, JAJ
+
+<!--Resultaten van de teams hier bijwerken, de posities in de stand hoeven hier niet gewisseld te worden. Dat wordt hierboven automatisch gedaan. Vergeet niet de update parameter aan te passen-->
+|update=complete
+|win_ADO=9 |draw_ADO=0 |loss_ADO=1 |gf_ADO=28 |ga_ADO=12
+|win_ALM=6 |draw_ALM=1 |loss_ALM=3 |gf_ALM=20 |ga_ALM=16
+|win_CAM=6 |draw_CAM=3 |loss_CAM=1 |gf_CAM=21 |ga_CAM=10
+|win_DBO=4 |draw_DBO=0 |loss_DBO=6 |gf_DBO=16 |ga_DBO=20
+|win_DOR=2 |draw_DOR=2 |loss_DOR=6 |gf_DOR=10 |ga_DOR=17
+|win_EIN=4 |draw_EIN=1 |loss_EIN=5 |gf_EIN=17 |ga_EIN=23
+|win_EMM=5 |draw_EMM=3 |loss_EMM=2 |gf_EMM=22 |ga_EMM=14
+|win_GRA=6 |draw_GRA=1 |loss_GRA=3 |gf_GRA=22 |ga_GRA=16
+|win_HEL=3 |draw_HEL=1 |loss_HEL=6 |gf_HEL=16 |ga_HEL=20
+|win_JAJ=1 |draw_JAJ=3 |loss_JAJ=6 |gf_JAJ=11 |ga_JAJ=18
+|win_JAZ=4 |draw_JAZ=0 |loss_JAZ=6 |gf_JAZ=18 |ga_JAZ=21
+|win_JPS=3 |draw_JPS=2 |loss_JPS=5 |gf_JPS=18 |ga_JPS=25
+|win_JUT=5 |draw_JUT=3 |loss_JUT=2 |gf_JUT=20 |ga_JUT=14
+|win_MVV=3 |draw_MVV=2 |loss_MVV=5 |gf_MVV=16 |ga_MVV=22
+|win_RKC=3 |draw_RKC=2 |loss_RKC=5 |gf_RKC=15 |ga_RKC=19
+|win_RJC=3 |draw_RJC=4 |loss_RJC=3 |gf_RJC=18 |ga_RJC=15
+|win_TOP=1 |draw_TOP=6 |loss_TOP=3 |gf_TOP= 8 |ga_TOP=12
+|win_VIT=4 |draw_VIT=3 |loss_VIT=3 |gf_VIT=16 |ga_VIT=15
+|win_VVV=5 |draw_VVV=0 |loss_VVV=5 |gf_VVV=11 |ga_VVV=12
+|win_WIL=3 |draw_WIL=3 |loss_WIL=4 |gf_WIL=13 |ga_WIL=15
+
+<!--Namen van de teams (wikilinks in de tabel)-->
+|name_ADO=[[ADO Den Haag]]
+|name_ALM=[[Almere City FC]]
+|name_CAM=[[SC Cambuur]]
+|name_DBO=[[FC Den Bosch]]
+|name_DOR=[[FC Dordrecht]]
+|name_EIN=[[FC Eindhoven]]
+|name_EMM=[[FC Emmen]]
+|name_GRA=[[De Graafschap (voetbalclub)|De Graafschap]]
+|name_HEL=[[Helmond Sport]]
+|name_JAJ=[[Jong Ajax]]
+|name_JAZ=[[Jong AZ]]
+|name_JPS=[[Jong PSV]]
+|name_JUT=[[Jong FC Utrecht]]
+|name_MVV=[[MVV Maastricht]]
+|name_RKC=[[RKC Waalwijk]]
+|name_RJC=[[Roda JC Kerkrade]]
+|name_TOP=[[TOP Oss]]
+|name_VIT=[[SBV Vitesse|Vitesse]]
+|name_VVV=[[VVV-Venlo]]
+|name_WIL=[[Willem II (voetbalclub)|Willem II]]
+
+<!--Opmerkingen en noten-->
+|note_ADO=Periodekampioen
+|note_CAM=ADO
+|note_JAJ=Uitgesloten van promotie of deelname aan de play-offs
+|note_JAZ=JAJ
+|note_JPS=JAJ
+|note_JUT=JAJ
+
+<!--Instellingen mbt regels voor posities-->
+|class_rules=<br />
+1) Meeste punten<br />
+2) Minste verliespunten<br />
+3) Doelpunten verschil<br />
+4) Doelpunten voor<br />
+5) Alfabetische volgorde
+
+}}</div>
+
+{{EindeKolommen}}
+{{BeginKolommen}}
+
+=== Eindstand Periode 3 ===
+<div style="overflow-x: auto; white-space: nowrap; font-size: 90%;">
+{{#invoke:Sports table|main|style=WDL
+|source=[https://keukenkampioendivisie.nl/periodeklassement keukenkampioendivisie.nl (via seizoen 2025/26)]
+
+<!--Hier de plaatsen van de teams bijwerken-->
+|team_order=CAM, WIL, DOR, JPS, RKC, ADO, GRA, RJC, JAJ, ALM, VIT, JAZ, EIN, DBO, VVV, HEL, MVV, JUT, TOP, EMM
+
+<!--Resultaten van de teams hier bijwerken, de posities in de stand hoeven hier niet gewisseld te worden. Dat wordt hierboven automatisch gedaan. Vergeet niet de update parameter aan te passen-->
+|update=complete
+|win_ADO=5 |draw_ADO=0 |loss_ADO=4 |gf_ADO=15 |ga_ADO=11
+|win_ALM=4 |draw_ALM=1 |loss_ALM=4 |gf_ALM=19 |ga_ALM=17
+|win_CAM=7 |draw_CAM=1 |loss_CAM=1 |gf_CAM=22 |ga_CAM=12
+|win_DBO=2 |draw_DBO=4 |loss_DBO=3 |gf_DBO=13 |ga_DBO=14
+|win_DOR=5 |draw_DOR=2 |loss_DOR=2 |gf_DOR=14 |ga_DOR=10
+|win_EIN=3 |draw_EIN=1 |loss_EIN=5 |gf_EIN=15 |ga_EIN=14
+|win_EMM=1 |draw_EMM=2 |loss_EMM=6 |gf_EMM= 8 |ga_EMM=20
+|win_GRA=4 |draw_GRA=3 |loss_GRA=2 |gf_GRA=16 |ga_GRA=13
+|win_HEL=2 |draw_HEL=3 |loss_HEL=4 |gf_HEL= 9 |ga_HEL=19
+|win_JAJ=4 |draw_JAJ=2 |loss_JAJ=3 |gf_JAJ=13 |ga_JAJ=13
+|win_JAZ=3 |draw_JAZ=1 |loss_JAZ=5 |gf_JAZ=19 |ga_JAZ=17
+|win_JPS=5 |draw_JPS=1 |loss_JPS=3 |gf_JPS=20 |ga_JPS=15
+|win_JUT=1 |draw_JUT=4 |loss_JUT=4 |gf_JUT=15 |ga_JUT=18
+|win_MVV=2 |draw_MVV=3 |loss_MVV=4 |gf_MVV=10 |ga_MVV=22
+|win_RKC=4 |draw_RKC=3 |loss_RKC=2 |gf_RKC=16 |ga_RKC=11
+|win_RJC=4 |draw_RJC=3 |loss_RJC=2 |gf_RJC=16 |ga_RJC=14
+|win_TOP=2 |draw_TOP=1 |loss_TOP=6 |gf_TOP=11 |ga_TOP=16
+|win_VIT=3 |draw_VIT=3 |loss_VIT=3 |gf_VIT=12 |ga_VIT=14
+|win_VVV=2 |draw_VVV=4 |loss_VVV=3 |gf_VVV=13 |ga_VVV=14
+|win_WIL=5 |draw_WIL=2 |loss_WIL=2 |gf_WIL=16 |ga_WIL= 8
+
+<!--Namen van de teams (wikilinks in de tabel)-->
+|name_ADO=[[ADO Den Haag]]
+|name_ALM=[[Almere City FC]]
+|name_CAM=[[SC Cambuur]]
+|name_DBO=[[FC Den Bosch]]
+|name_DOR=[[FC Dordrecht]]
+|name_EIN=[[FC Eindhoven]]
+|name_EMM=[[FC Emmen]]
+|name_GRA=[[De Graafschap (voetbalclub)|De Graafschap]]
+|name_HEL=[[Helmond Sport]]
+|name_JAJ=[[Jong Ajax]]
+|name_JAZ=[[Jong AZ]]
+|name_JPS=[[Jong PSV]]
+|name_JUT=[[Jong FC Utrecht]]
+|name_MVV=[[MVV Maastricht]]
+|name_RKC=[[RKC Waalwijk]]
+|name_RJC=[[Roda JC Kerkrade]]
+|name_TOP=[[TOP Oss]]
+|name_VIT=[[SBV Vitesse|Vitesse]]
+|name_VVV=[[VVV-Venlo]]
+|name_WIL=[[Willem II (voetbalclub)|Willem II]]
+
+<!--Opmerkingen en noten-->
+|note_ADO=Periodekampioen
+|note_CAM=ADO
+|note_WIL=ADO
+|note_JAJ=Uitgesloten van promotie of deelname aan de play-offs
+|note_JAZ=JAJ
+|note_JPS=JAJ
+|note_JUT=JAJ
+
+<!--Instellingen mbt regels voor posities-->
+|class_rules=<br />
+1) Meeste punten<br />
+2) Minste verliespunten<br />
+3) Doelpunten verschil<br />
+4) Doelpunten voor<br />
+5) Alfabetische volgorde
+
+}}</div>
+
+{{NieuweKolom}}
+
+=== Eindstand Periode 4 ===
+<div style="overflow-x: auto; white-space: nowrap; font-size: 90%;">
+{{#invoke:Sports table|main|style=WDL
+|source=[https://keukenkampioendivisie.nl/periodeklassement keukenkampioendivisie.nl (via seizoen 2025/26)]
+
+<!--Hier de plaatsen van de teams bijwerken-->
+|team_order=WIL, ADO, VIT, RKC, TOP, ALM, GRA, JUT, EIN, DBO, CAM, EMM, JAZ, RJC, JPS, JAJ, VVV, HEL, MVV, DOR
+
+<!--Resultaten van de teams hier bijwerken, de posities in de stand hoeven hier niet gewisseld te worden. Dat wordt hierboven automatisch gedaan. Vergeet niet de update parameter aan te passen-->
+|update=complete
+|win_ADO=7 |draw_ADO=0 |loss_ADO=2 |gf_ADO=20 |ga_ADO= 7
+|win_ALM=5 |draw_ALM=1 |loss_ALM=3 |gf_ALM=18 |ga_ALM=13
+|win_CAM=3 |draw_CAM=3 |loss_CAM=3 |gf_CAM=11 |ga_CAM=14
+|win_DBO=3 |draw_DBO=3 |loss_DBO=3 |gf_DBO=14 |ga_DBO=16
+|win_DOR=1 |draw_DOR=3 |loss_DOR=5 |gf_DOR= 9 |ga_DOR=18
+|win_EIN=4 |draw_EIN=1 |loss_EIN=4 |gf_EIN=10 |ga_EIN=16
+|win_EMM=3 |draw_EMM=3 |loss_EMM=3 |gf_EMM=13 |ga_EMM=17
+|win_GRA=4 |draw_GRA=2 |loss_GRA=3 |gf_GRA=19 |ga_GRA=14
+|win_HEL=1 |draw_HEL=4 |loss_HEL=4 |gf_HEL= 6 |ga_HEL= 9
+|win_JAJ=3 |draw_JAJ=0 |loss_JAJ=6 |gf_JAJ=10 |ga_JAJ=20
+|win_JAZ=3 |draw_JAZ=1 |loss_JAZ=5 |gf_JAZ=12 |ga_JAZ=19
+|win_JPS=3 |draw_JPS=0 |loss_JPS=6 |gf_JPS= 7 |ga_JPS=11
+|win_JUT=4 |draw_JUT=1 |loss_JUT=4 |gf_JUT=11 |ga_JUT=10
+|win_MVV=1 |draw_MVV=4 |loss_MVV=4 |gf_MVV= 6 |ga_MVV=15
+|win_RKC=5 |draw_RKC=2 |loss_RKC=2 |gf_RKC=24 |ga_RKC=15
+|win_RJC=2 |draw_RJC=3 |loss_RJC=4 |gf_RJC=10 |ga_RJC=11
+|win_TOP=5 |draw_TOP=2 |loss_TOP=2 |gf_TOP=19 |ga_TOP=14
+|win_VIT=5 |draw_VIT=2 |loss_VIT=2 |gf_VIT=21 |ga_VIT=10
+|win_VVV=2 |draw_VVV=2 |loss_VVV=5 |gf_VVV=12 |ga_VVV=15
+|win_WIL=7 |draw_WIL=1 |loss_WIL=1 |gf_WIL=18 |ga_WIL= 6
+
+<!--Namen van de teams (wikilinks in de tabel)-->
+|name_ADO=[[ADO Den Haag]]
+|name_ALM=[[Almere City FC]]
+|name_CAM=[[SC Cambuur]]
+|name_DBO=[[FC Den Bosch]]
+|name_DOR=[[FC Dordrecht]]
+|name_EIN=[[FC Eindhoven]]
+|name_EMM=[[FC Emmen]]
+|name_GRA=[[De Graafschap (voetbalclub)|De Graafschap]]
+|name_HEL=[[Helmond Sport]]
+|name_JAJ=[[Jong Ajax]]
+|name_JAZ=[[Jong AZ]]
+|name_JPS=[[Jong PSV]]
+|name_JUT=[[Jong FC Utrecht]]
+|name_MVV=[[MVV Maastricht]]
+|name_RKC=[[RKC Waalwijk]]
+|name_RJC=[[Roda JC Kerkrade]]
+|name_TOP=[[TOP Oss]]
+|name_VIT=[[SBV Vitesse|Vitesse]]
+|name_VVV=[[VVV-Venlo]]
+|name_WIL=[[Willem II (voetbalclub)|Willem II]]
+
+<!--Opmerkingen en noten-->
+|note_ADO=Periodekampioen
+|note_CAM=ADO
+|note_WIL=ADO
+|note_JAJ=Uitgesloten van promotie of deelname aan de play-offs
+|note_JAZ=JAJ
+|note_JPS=JAJ
+|note_JUT=JAJ
+
+<!--Instellingen mbt regels voor posities-->
+|class_rules=<br />
+1) Meeste punten<br />
+2) Minste verliespunten<br />
+3) Doelpunten verschil<br />
+4) Doelpunten voor<br />
+5) Alfabetische volgorde
+
+}}</div>
+
+{{EindeKolommen}}
+
+== Play-offs ==
+{{Zie hoofdartikel|Play-offs Nederlands voetbal 2026}}
+In de play-offs om promotie/degradatie wordt door zeven ploegen gespeeld om een plaats in de Eredivisie 2026/27. De play-offs worden gespeeld door de nummer 16 van de Eredivisie 2025/26, vier periodekampioenen of plaatsvervangende periodekampioenen van de Eerste divisie 2025/26 en de twee hoogst geplaatste teams zonder periodetitel in de Eerste divisie. Vier laagst geklasseerde teams van de reguliere eindstand uit de Eerste divisie nemen het in de eerste ronde tegen elkaar op. De twee winnaars gaan door naar de tweede ronde en spelen tegen de twee hoogst geklasseerde teams van de reguliere eindstand om twee plaatsen in de halve finale. De twee winnaars spelen dan tegen elkaar voor een finaleplek en die speelt samen met de nummer 16 van de Eredivisie onderling om een plaats in de Eredivisie. Wanneer de kampioen en de nummer 2 een (plaatsvervangende) periodetitel hebben gewonnen, nemen de volgende twee teams zonder periodetitel van het eindklassement die plaats in.
+
+=== Periodekampioenen ===
+Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelronde 10, 20, 29 en 38 kan het team met het hoogste aantal punten een periodetitel behalen.
+
+* Periode 1: [[ADO Den Haag]]
+* Periode 2: [[ADO Den Haag]] (Het play-offticket werd doorgeschoven naar [[SC Cambuur]], omdat ADO Den Haag het al in de eerste periode heeft behaald)
+* Periode 3: [[SC Cambuur]] (Het play-offticket werd doorgeschoven naar [[Willem II (voetbalclub)|Willem II]], omdat SC Cambuur het al in de tweede periode heeft behaald)
+* Periode 4: [[Willem II (voetbalclub)|Willem II]] (Het play-offticket werd doorgeschoven naar de reguliere eindstand en dat is [[FC Den Bosch]], omdat Willem II het al in de derde periode heeft behaald)
+
+== Statistieken ==
+=== Positieverloop per team ===
+<div style="font-size: 105%;">
+{{#invoke:Sports rbr table|table
+| sortable = y
+| labelnowrap = y
+| bron = [https://www.transfermarkt.nl/keuken-kampioen-divisie/spieltagtabelle/wettbewerb/NL2/saison_id/2025 transfermarkt.nl]
+
+| update = complete
+
+<!-- Teamlijst, geen positiewisselingen -->
+| team1  = ADO
+| team2  = ALM
+| team3  = CAM
+| team4  = DBO
+| team5  = DOR
+| team6  = EIN
+| team7  = EMM
+| team8  = GRA
+| team9  = HEL
+| team10 = JAJ
+| team11 = JAZ
+| team12 = JPS
+| team13 = JUT
+| team14 = MVV
+| team15 = RKC
+| team16 = RJC
+| team17 = TOP
+| team18 = VIT
+| team19 = VVV
+| team20 = WIL
+
+<!-- Namen van de teams (wikilinks in de eerste kolom in de tabel) -->
+| name_ADO = [[ADO Den Haag]]
+| name_ALM = [[Almere City FC]]
+| name_CAM = [[SC Cambuur]]
+| name_DBO = [[FC Den Bosch]]
+| name_DOR = [[FC Dordrecht]]
+| name_EIN = [[FC Eindhoven]]
+| name_EMM = [[FC Emmen]]
+| name_GRA = [[De Graafschap (voetbalclub)|De Graafschap]]
+| name_HEL = [[Helmond Sport]]
+| name_JAJ = [[Jong Ajax]]
+| name_JAZ = [[Jong AZ]]
+| name_JPS = [[Jong PSV]]
+| name_JUT = [[Jong FC Utrecht]]
+| name_MVV = [[MVV Maastricht]]
+| name_RKC = [[RKC Waalwijk]]
+| name_RJC = [[Roda JC Kerkrade]]
+| name_TOP = [[TOP Oss]]
+| name_VIT = [[SBV Vitesse|Vitesse]]
+| name_VVV = [[VVV-Venlo]]
+| name_WIL = [[Willem II (voetbalclub)|Willem II]]
+
+<!-- Positieverloop per speelronde -->
+| pos_ADO = 1CH / 6PO1 / 7PO1 / 6PO1 / 3ERE / 2ERE / 2ERE / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 2ERE / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH
+| pos_ALM = 10 / 7PO1 / 8PO1 / 12 / 14 / 10 / 14 / 11 / 12 / 15 / 13 / 16 / 17 / 15 / 13 / 13 / 13 / 11 / 8PO1 / 6PO1 / 6PO1 / 6PO1 / 5PO2 / 4PO2 / 4PO2 / 5PO2 / 8PO1 / 8PO1 / 7PO1 / 7PO1 / 6PO1 / 6PO1 / 5PO1 / 5PO1 / 5PO1 / 6PO1 / 5PO1 / 5PO1
+| pos_CAM = 14 / 12 / 6PO1 / 5PO2 / 2ERE / 4PO2 / 3ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 1CH / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE
+| pos_DBO = 5PO2 / 2ERE / 1CH / 3ERE / 4PO2 / 3ERE / 4PO2 / 6PO1 / 5PO2 / 5PO2 / 6PO1 / 5PO2 / 7PO1 / 8PO1 / 6PO1 / 6PO1 / 7PO1 / 5PO2 / 5PO2 / 7PO1 / 7PO1 / 7PO1 / 7PO1 / 9PO1 / 10 / 11 / 10 / 10 / 10 / 10 / 10 / 10 / 9PO1 / 9PO1 / 9PO1 / 9PO1 / 9PO1 / 9PO1
+| pos_DOR = 8PO1 / 4PO2 / 5PO2 / 4PO2 / 5PO2 / 5PO2 / 6PO1 / 7PO1 / 9PO1 / 7PO1 / 8PO1 / 9PO1 / 9PO1 / 10 / 10 / 10 / 9PO1 / 10 / 11 / 13 / 14 / 13 / 12 / 10 / 9PO1 / 9PO1 / 6PO1 / 7PO1 / 9PO1 / 9PO1 / 9PO1 / 9PO1 / 10 / 11 / 10 / 10 / 10 / 10
+| pos_EIN = 9PO1 / 5PO2 / 3ERE / 2ERE / 6PO1 / 7PO1 / 12 / 15 / 11 / 14 / 16 / 18 / 18 / 18 / 18 / 16 / 16 / 16 / 15 / 14 / 12 / 12 / 14 / 14 / 13 / 14 / 15 / 12 / 12 / 12 / 11 / 11 / 11 / 10 / 11 / 11 / 12 / 11
+| pos_EMM = 15 / 17 / 19 / 18 / 17 / 15 / 11 / 13 / 14 / 16 / 17 / 14 / 11 / 12 / 11 / 11 / 10 / 9PO1 / 10 / 9PO1 / 11 / 11 / 13 / 13 / 14 / 12 / 13 / 14 / 14 / 13 / 14 / 14 / 14 / 14 / 13 / 14 / 15 / 14
+| pos_GRA = 6PO1 / 11 / 15 / 9PO1 / 9PO1 / 12 / 9PO1 / 9PO1 / 7PO1 / 8PO1 / 7PO1 / 8PO1 / 8PO1 / 6PO1 / 5PO2 / 3PO2 / 3PO2 / 3PO2 / 3PO2 / 3PO2 / 3PO2 / 3PO2 / 3PO2 / 5PO2 / 6PO1 / 4PO2 / 3PO2 / 3PO2 / 3PO2 / 4PO2 / 3PO2 / 3PO2 / 3PO2 / 4PO2 / 3PO2 / 4PO2 / 4PO2 / 4PO2
+| pos_HEL = 16 / 14 / 10PO1 / 14 / 16 / 14 / 16 / 14 / 13 / 10 / 9PO1 / 10 / 12 / 9PO1 / 12 / 12 / 11 / 12 / 13 / 15 / 15 / 15 / 16 / 17 / 18 / 16 / 14 / 15 / 15 / 15 / 16 / 17 / 18 / 18 / 19 / 19 / 17 / 18
+| pos_JAJ = 17TD / 10 / 12 / 11 / 13 / 17 / 17 / 19TD / 19TD / 19TD / 19TD / 19TD / 19TD / 19TD / 19TD / 19TD / 20TD / 19TD / 20TD / 20TD / 20TD / 20TD / 20TD / 20TD / 20TD / 20TD / 20TD / 20TD / 20TD / 20TD / 19TD / 18 / 19TD / 19TD / 20TD / 20TD / 20TD / 20TD
+| pos_JAZ = 11 / 16TD / 18TD / 19TD / 19TD / 18TD / 18TD / 16 / 16 / 17 / 18 / 17 / 15 / 16 / 17 / 14 / 17 / 17 / 16 / 17 / 17 / 17 / 18 / 18 / 16 / 17 / 17 / 16 / 17 / 18 / 18 / 19TD / 17 / 16 / 16 / 17 / 19 / 17
+| pos_JPS = 3 / 1BO / 2 / 1BO / 1BO / 1BO / 1BO / 3 / 3 / 3 / 3 / 4 / 4 / 4 / 3 / 4 / 4 / 4 / 4 / 5 / 5 / 4 / 4 / 3 / 3 / 3 / 4 / 4 / 4 / 3 / 4 / 4 / 6 / 8 / 6 / 5 / 6 / 7
+| pos_JUT = 13 / 13 / 9 / 13 / 8 / 11 / 15 / 17 / 17 / 18 / 14 / 12 / 13 / 13 / 14 / 15 / 14 / 13 / 14 / 11 / 13 / 14 / 11 / 11 / 11 / 13 / 12 / 13 / 13 / 14 / 13 / 13 / 12 / 13 / 15 / 15 / 13 / 12
+| pos_MVV = 19 / 19 / 17 / 15 / 18 / 19 / 19 / 18 / 18 / 12 / 15 / 13 / 14 / 14 / 16 / 18 / 18 / 18 / 18 / 16 / 16 / 16 / 15 / 15 / 15 / 15 / 16 / 17 / 16 / 16 / 15 / 15 / 16 / 17 / 17 / 18 / 18 / 19
+| pos_RKC = 7PO1 / 8PO1 / 11 / 7PO1 / 10PO1 / 8PO1 / 5PO2 / 10 / 8PO1 / 9PO1 / 10 / 7PO1 / 5PO2 / 5PO2 / 7PO1 / 8PO1 / 6PO1 / 7PO1 / 9PO1 / 12 / 10 / 9PO1 / 9PO1 / 8PO1 / 7PO1 / 8PO1 / 9PO1 / 9PO1 / 8PO1 / 8PO1 / 7PO1 / 7PO1 / 7PO1 / 6PO1 / 7PO1 / 7PO1 / 7PO1 / 6PO1
+| pos_RJC = 4PO2 / 3ERE / 4PO2 / 8PO1 / 7PO1 / 6PO1 / 7PO1 / 4PO2 / 6PO1 / 4PO2 / 4PO2 / 3PO2 / 3PO2 / 3PO2 / 4PO2 / 5PO2 / 5PO2 / 6PO1 / 7PO1 / 4PO2 / 4PO2 / 5PO2 / 6PO1 / 6PO1 / 5PO2 / 6PO1 / 5PO2 / 5PO2 / 5PO2 / 6PO1 / 8PO1 / 8PO1 / 8PO1 / 7PO1 / 8PO1 / 8PO1 / 8PO1 / 8PO1
+| pos_TOP = 2ERE / 9PO1 / 13 / 16 / 15 / 13 / 10 / 12 / 15 / 13 / 12 / 15 / 16 / 17 / 15 / 17 / 15 / 15 / 17 / 18 / 18 / 18 / 17 / 16 / 17 / 18 / 18 / 18 / 19 / 19 / 20 / 20 / 20 / 20 / 18 / 16 / 16 / 16
+| pos_VIT = 20 / 20 / 20 / 20 / 20 / 20 / 20 / 20 / 20 / 20 / 20 / 20 / 20 / 20 / 20 / 20 / 19 / 20 / 19 / 19 / 19 / 19 / 19 / 19 / 19 / 19 / 19 / 19 / 18 / 17 / 17 / 16 / 15 / 15 / 14 / 12 / 11 / 15
+| pos_VVV = 12 / 15 / 14 / 17 / 12 / 16 / 13 / 8PO1 / 10 / 11 / 11 / 11 / 10 / 11 / 9PO1 / 9PO1 / 12 / 14 / 12 / 10 / 8PO1 / 8PO1 / 10 / 12 / 12 / 10 / 11 / 11 / 11 / 11 / 12 / 12 / 13 / 12 / 12 / 13 / 14 / 13
+| pos_WIL = 18 / 18 / 16 / 10 / 11 / 9PO1 / 8PO1 / 5PO2 / 4PO2 / 6PO1 / 5PO2 / 6PO1 / 6PO1 / 7PO1 / 8PO1 / 7PO1 / 8PO1 / 8PO1 / 6PO1 / 8PO1 / 9PO1 / 10 / 8PO1 / 7PO1 / 8PO1 / 7PO1 / 7PO1 / 6PO1 / 6PO1 / 5PO2 / 5PO2 / 5PO2 / 4PO2 / 3PO2 / 4PO2 / 3PO2 / 3PO2 / 3PO2
+
+<!-- Kwalificatie voor promotie informatie -->
+| kleur_BO = #EEE8AA
+| text_BO = Kampioen, maar zonder promotie
+| kleur_CH = #32CD32
+| text_CH = Kampioen, met promotie naar de [[Eredivisie 2026/27 (mannenvoetbal)|Eredivisie]]
+| kleur_ERE = #82FA8C
+| text_ERE = Promotie naar de [[Eredivisie 2026/27 (mannenvoetbal)|Eredivisie]]
+| kleur_PO2 = #CCFFCC
+| text_PO2 = Tweede ronde [[Play-offs Nederlands voetbal 2026|play-offs]] voor promotie naar de [[Eredivisie 2026/27 (mannenvoetbal)|Eredivisie]]
+| kleur_PO1 = #79BDFF
+| text_PO1 = Eerste ronde [[Play-offs Nederlands voetbal 2026|play-offs]] voor promotie naar de [[Eredivisie 2026/27 (mannenvoetbal)|Eredivisie]]
+| kleur_TD = #FF8888
+| text_TD = Mogelijke degradatie naar de [[Tweede divisie 2026/27|Tweede divisie]]<br />Een beloftenelftal degradeert naar de Tweede divisie
+
+<!-- Legenda betekenis -->
+| legendpos = br
+| legendorder = BO / CH / ERE / PO2 / PO1 / TD
+}}</div>
+
+=== Topscorers ===
+{| cellspacing="0" cellpadding="3" style="background: #F9F9F9; font-size: 90%; text-align: right; border: 1px solid #AAA;"
+! style="width: 20px;" | {{afkorting|Pos.|Positie}}
+! style="width: 180px; text-align: left;" | Speler
+! style="width: 180px; text-align: left;" | Team
+! style="width: 20px;" | {{Goal}}
+|-
+| 1.
+| style="text-align: left;" | {{NL-VLAG}} [[Romano Postema]]
+| style="text-align: left;" | [[FC Emmen]]
+| 24
+|-
+| 2.
+| style="text-align: left;" | {{NL-VLAG}} [[Reuven Niemeijer]]
+| style="text-align: left;" | [[De Graafschap (voetbalclub)|De Graafschap]]
+| 20
+|-
+| 3.
+| style="text-align: left;" | {{NL-VLAG}} [[Devin Haen]]
+| style="text-align: left;" | [[Willem II (voetbalclub)|Willem II]]
+| 18
+|-
+| 4.
+| style="text-align: left;" | {{NL-VLAG}} [[Julian Rijkhoff]]
+| style="text-align: left;" | [[Almere City FC]]
+| 17
+|-
+| 5.
+| style="text-align: left;" | {{NL-VLAG}} [[Anthony van den Hurk]]
+| style="text-align: left;" | [[Roda JC Kerkrade]]
+| 16
+|-
+|
+| style="text-align: left;" | {{CG-VLAG}} [[Kévin Monzialo]]
+| style="text-align: left;" | [[FC Den Bosch]]
+| 16
+|-
+| 7.
+| style="text-align: left;" | {{NL-VLAG}} [[Dean Zandbergen]]
+| style="text-align: left;" | [[VVV-Venlo]]
+| 15
+|-
+| 8.
+| style="text-align: left;" | {{NL-VLAG}} [[Robin van Duiven]]
+| style="text-align: left;" | [[Jong PSV]]
+| 14
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Jesper Uneken]]
+| style="text-align: left;" | [[RKC Waalwijk]]
+| 14
+|-
+| 10.
+| style="text-align: left;" | {{NL-VLAG}} [[Tim van der Leij]]
+| style="text-align: left;" | [[RKC Waalwijk]]
+| 13
+|}
+{{small|Bron: [https://www.transfermarkt.nl/keuken-kampioen-divisie/torschuetzenliste/wettbewerb/NL2/saison_id/2025 transfermarkt.nl]}}
+
+=== Assists ===
+{| cellspacing="0" cellpadding="3" style="background: #F9F9F9; font-size: 90%; text-align: right; border: 1px solid #AAA;"
+! style="width: 20px;" | {{afkorting|Pos.|Positie}}
+! style="width: 180px; text-align: left;" | Speler
+! style="width: 180px; text-align: left;" | Team
+! style="width: 20px;" | {{Assist}}
+|-
+| 1.
+| style="text-align: left;" | {{NL-VLAG}} [[Nick Doodeman]]
+| style="text-align: left;" | [[Willem II (voetbalclub)|Willem II]]
+| 17
+|-
+| 2.
+| style="text-align: left;" | {{NL-VLAG}} [[Mark Diemers]]
+| style="text-align: left;" | [[SC Cambuur]]
+| 13
+|-
+| 3.
+| style="text-align: left;" | {{CG-VLAG}} [[Kévin Monzialo]]
+| style="text-align: left;" | [[FC Den Bosch]]
+| 12
+|-
+| 4.
+| style="text-align: left;" | {{NL-VLAG}} [[Adam Tahaui]]
+| style="text-align: left;" | [[SBV Vitesse|Vitesse]]
+| 10
+|-
+| 5.
+| style="text-align: left;" | {{NL-VLAG}} [[Oualid Agougil]]
+| style="text-align: left;" | [[Jong FC Utrecht]]
+| 8
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Kasper Boogaard]]
+| style="text-align: left;" | [[Jong AZ]]
+| 8
+|-
+|
+| style="text-align: left;" | {{FI-VLAG}} [[Juho Kilo]]
+| style="text-align: left;" | [[ADO Den Haag]]
+| 8
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Daryl van Mieghem]]
+| style="text-align: left;" | [[ADO Den Haag]]
+| 8
+|-
+| 9.
+| style="text-align: left;" | {{NL-VLAG}} [[Denilho Cleonise]]
+| style="text-align: left;" | [[RKC Waalwijk]]
+| 7
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Juan Familia-Castillo]]
+| style="text-align: left;" | [[RKC Waalwijk]]
+| 7
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Milan de Haan]]
+| style="text-align: left;" | [[Almere City FC]]
+| 7
+|-
+|
+| style="text-align: left;" | {{FR-VLAG}} [[Junior Kadile]]
+| style="text-align: left;" | [[Almere City FC]]
+| 7
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Romano Postema]]
+| style="text-align: left;" | [[FC Emmen]]
+| 7
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Evan Rottier]]
+| style="text-align: left;" | [[ADO Den Haag]]
+| 7
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Ilano Silva Timas]]
+| style="text-align: left;" | [[MVV Maastricht]]
+| 7
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Jevon Simons]]
+| style="text-align: left;" | [[De Graafschap (voetbalclub)|De Graafschap]]
+| 7
+|-
+|
+| style="text-align: left;" | {{SE-VLAG}} [[Oscar Sjöstrand]]
+| style="text-align: left;" | [[SC Cambuur]]
+| 7
+|}
+{{small|Bron: [https://www.voetbal.com/competition/co50/nederland-eerste-divisie/se94022/2025-2026/statistics-assists/ voetbal.com]}}
+
+=== Aantal goals per speelronde ===
+{| Cellpadding="0" CellSpacing="1" style="font-size: 100%; border: 1px solid #A0A0A0; padding: 1px; text-align: center;"
+|- style="vertical-align: bottom;"
+| {{BalkVerticaal2|36/2|36|#C0FFC0}}
+| {{BalkVerticaal2|25/2|25|#C0FFC0}}
+| {{BalkVerticaal2|27/2|27|#C0FFC0}}
+| {{BalkVerticaal2|22/2|22|#C0FFC0}}
+| {{BalkVerticaal2|33/2|33|#C0FFC0}}
+| {{BalkVerticaal2|35/2|35|#C0FFC0}}
+| {{BalkVerticaal2|36/2|36|#C0FFC0}}
+| {{BalkVerticaal2|37/2|37|#C0FFC0}}
+| {{BalkVerticaal2|32/2|32|#C0FFC0}}
+| {{BalkVerticaal2|33/2|33|#C0FFC0}}
+| {{BalkVerticaal2|40/2|40|#C0FFC0}}
+| {{BalkVerticaal2|29/2|29|#C0FFC0}}
+| {{BalkVerticaal2|31/2|31|#C0FFC0}}
+| {{BalkVerticaal2|33/2|33|#C0FFC0}}
+| {{BalkVerticaal2|33/2|33|#C0FFC0}}
+| {{BalkVerticaal2|33/2|33|#C0FFC0}}
+| {{BalkVerticaal2|33/2|33|#C0FFC0}}
+| {{BalkVerticaal2|26/2|26|#C0FFC0}}
+| {{BalkVerticaal2|36/2|36|#C0FFC0}}
+| {{BalkVerticaal2|42/2|42|#C0FFC0}}
+| {{BalkVerticaal2|39/2|39|#C0FFC0}}
+| {{BalkVerticaal2|29/2|29|#C0FFC0}}
+| {{BalkVerticaal2|36/2|36|#C0FFC0}}
+| {{BalkVerticaal2|38/2|38|#C0FFC0}}
+| {{BalkVerticaal2|32/2|32|#C0FFC0}}
+| {{BalkVerticaal2|28/2|28|#C0FFC0}}
+| {{BalkVerticaal2|26/2|26|#C0FFC0}}
+| {{BalkVerticaal2|29/2|29|#C0FFC0}}
+| {{BalkVerticaal2|35/2|35|#C0FFC0}}
+| {{BalkVerticaal2|26/2|26|#C0FFC0}}
+| {{BalkVerticaal2|29/2|29|#C0FFC0}}
+| {{BalkVerticaal2|18/2|18|#C0FFC0}}
+| {{BalkVerticaal2|37/2|37|#C0FFC0}}
+| {{BalkVerticaal2|36/2|36|#C0FFC0}}
+| {{BalkVerticaal2|34/3|34|#C0FFC0}}
+| {{BalkVerticaal2|29/2|29|#C0FFC0}}
+| {{BalkVerticaal2|34/2|34|#C0FFC0}}
+| {{BalkVerticaal2|27/2|27|#C0FFC0}}
+| {{BalkVerticaal2|{{#expr: 1214/(380/10) round 1}}/2|''{{formatnum:{{#expr: 1214/(380/10) round 1}}}}''|#E2FEE2}}
+|- style="font-size: 80%; text-align: center;"
+|1||2||3||4||5||6||7||8||9||10||11||12||13||14||15||16||17||18||19||20||21||22||23||24||25||26||27||28||29||30||31||32||33||34||35||36||37||38||gem.||
+|-
+| colspan="38" |
+{| style="margin: 0 auto; text-align: left;"
+| style="vertical-align: top;" |
+{| Cellpadding="0" CellSpacing="0" style="font-size: 80%; border: 1px solid #AAAAAA; text-align: center; width: 250px;"
+|- style="background: #C0FFC0;"
+| [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
+| Totaal: 1214 doelpunten
+|}
+|}
+|}
+{{small|Bron: [https://www.flashscore.nl/voetbal/nederland/keuken-kampioen-divisie-2025-2026/uitslagen/ flashscore.nl]}}
+
+=== Gele kaarten ===
+[[Bestand:Yellow card.svg|10px|Gele kaart]]
+{| Cellpadding="0" CellSpacing="1" style="font-size: 100%; border: 1px solid #A0A0A0; padding: 1px; text-align: center;"
+|- style="vertical-align: bottom;"
+| {{BalkVerticaal2|26/2|26|#FFFF00}}
+| {{BalkVerticaal2|34/2|34|#FFFF00}}
+| {{BalkVerticaal2|30/2|30|#FFFF00}}
+| {{BalkVerticaal2|37/2|37|#FFFF00}}
+| {{BalkVerticaal2|41/2|41|#FFFF00}}
+| {{BalkVerticaal2|40/2|40|#FFFF00}}
+| {{BalkVerticaal2|36/2|36|#FFFF00}}
+| {{BalkVerticaal2|33/2|33|#FFFF00}}
+| {{BalkVerticaal2|37/2|37|#FFFF00}}
+| {{BalkVerticaal2|41/2|41|#FFFF00}}
+| {{BalkVerticaal2|28/2|28|#FFFF00}}
+| {{BalkVerticaal2|39/2|39|#FFFF00}}
+| {{BalkVerticaal2|29/2|29|#FFFF00}}
+| {{BalkVerticaal2|32/2|32|#FFFF00}}
+| {{BalkVerticaal2|39/2|39|#FFFF00}}
+| {{BalkVerticaal2|22/2|22|#FFFF00}}
+| {{BalkVerticaal2|35/2|35|#FFFF00}}
+| {{BalkVerticaal2|32/2|32|#FFFF00}}
+| {{BalkVerticaal2|37/2|37|#FFFF00}}
+| {{BalkVerticaal2|31/2|31|#FFFF00}}
+| {{BalkVerticaal2|42/2|42|#FFFF00}}
+| {{BalkVerticaal2|33/2|33|#FFFF00}}
+| {{BalkVerticaal2|43/2|43|#FFFF00}}
+| {{BalkVerticaal2|35/2|35|#FFFF00}}
+| {{BalkVerticaal2|26/2|26|#FFFF00}}
+| {{BalkVerticaal2|39/2|39|#FFFF00}}
+| {{BalkVerticaal2|29/2|29|#FFFF00}}
+| {{BalkVerticaal2|39/2|39|#FFFF00}}
+| {{BalkVerticaal2|32/2|32|#FFFF00}}
+| {{BalkVerticaal2|23/2|23|#FFFF00}}
+| {{BalkVerticaal2|29/2|29|#FFFF00}}
+| {{BalkVerticaal2|33/2|33|#FFFF00}}
+| {{BalkVerticaal2|27/2|27|#FFFF00}}
+| {{BalkVerticaal2|38/2|38|#FFFF00}}
+| {{BalkVerticaal2|27/2|27|#FFFF00}}
+| {{BalkVerticaal2|26/2|26|#FFFF00}}
+| {{BalkVerticaal2|39/2|39|#FFFF00}}
+| {{BalkVerticaal2|33/2|33|#FFFF00}}
+| {{BalkVerticaal2|{{#expr: 1272/(380/10) round 1}}/2|''{{formatnum:{{#expr: 1272/(380/10) round 1}}}}''|#FFFF99}}
+|- style="font-size: 80%; text-align: center;"
+|1||2||3||4||5||6||7||8||9||10||11||12||13||14||15||16||17||18||19||20||21||22||23||24||25||26||27||28||29||30||31||32||33||34||35||36||37||38||gem.||
+|-
+| colspan="38" |
+{| style="margin: 0 auto; text-align: left;"
+| style="vertical-align: top;" |
+{| Cellpadding="0" CellSpacing="0" style="font-size: 80%; border: 1px solid #AAAAAA; text-align: center; width: 250px;"
+|- style="background: #FFFF00;"
+| [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
+| Totaal: 1272 gele kaarten
+|}
+|}
+|}
+{{small|Bron: [https://www.flashscore.nl/voetbal/nederland/keuken-kampioen-divisie-2025-2026/uitslagen/ flashscore.nl]}}
+
+=== Rode kaarten ===
+<!--Bij 0 rode kaarten in een speelronde, geen 0 invullen in de 2e kolom. Hierdoor valt in de grafiek de 0 en 1 beter op-->
+[[Bestand:Yellow-red card.svg|15px|Twee gele kaarten in 1 wedstrijd aan dezelfde speler]] / [[Bestand:Red card.svg|10px|Rode kaart]]
+{| Cellpadding="0" CellSpacing="1" style="font-size: 100%; border: 1px solid #A0A0A0; padding: 1px; text-align: center;"
+|- style="vertical-align: bottom;"
+| {{BalkVerticaal2|2|2|#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2|2|2|#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2|2|2|#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2|2|2|#FF0000}}
+| {{BalkVerticaal2|2|2|#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2|2|2|#FF0000}}
+| {{BalkVerticaal2| | |#FF0000}}
+| {{BalkVerticaal2|2|2|#FF0000}}
+| {{BalkVerticaal2|3|3|#FF0000}}
+| {{BalkVerticaal2|{{#expr: 32/(380/10) round 1}}|''{{formatnum:{{#expr: 32/(380/10) round 1}}}}''|#FF7A7A}}
+|- style="font-size: 80%; text-align: center;"
+|1||2||3||4||5||6||7||8||9||10||11||12||13||14||15||16||17||18||19||20||21||22||23||24||25||26||27||28||29||30||31||32||33||34||35||36||37||38||gem.||
+|-
+| colspan="38" |
+{| style="margin: 0 auto; text-align: left;"
+| style="vertical-align: top;" |
+{| Cellpadding="0" CellSpacing="0" style="font-size: 80%; border: 1px solid #AAAAAA; text-align: center; width: 250px;"
+|- style="background: #FF0000;"
+| [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
+| Totaal: 32 rode kaarten
+|-
+| colspan="2" | Waarvan 15× [[Bestand:Yellow-red card.svg|15px|Twee gele kaarten in 1 wedstrijd aan dezelfde speler]]
+|}
+|}
+|}
+{{small|Bron: [https://www.flashscore.nl/voetbal/nederland/keuken-kampioen-divisie-2025-2026/uitslagen/ flashscore.nl]}}
+
+=== Programma/uitslagen ===
+<div style="overflow-x: auto; white-space: nowrap; font-size: 90%;">
+{{#invoke:Sports results|main|matches_style=FBR
+|source=[https://www.flashscore.nl/voetbal/nederland/keuken-kampioen-divisie-2025-2026/uitslagen/ flashscore.nl]
+|solid_cell=grey
+|update=complete
+
+|team_order=ADO, ALM, CAM, DBO, DOR, EIN, EMM, GRA, HEL, JAJ, JAZ, JPS, JUT, MVV, RKC, RJC, TOP, VIT, VVV, WIL
+
+| name_ADO = [[ADO Den Haag]]
+| match_ADO_ALM = 2–1
+| match_ADO_CAM = 1–2
+| match_ADO_DBO = 2–1
+| match_ADO_DOR = 3–0
+| match_ADO_EIN = 4–0
+| match_ADO_EMM = 2–1
+| match_ADO_GRA = 3–2
+| match_ADO_HEL = 2–0
+| match_ADO_JAJ = 4–2
+| match_ADO_JAZ = 1–4
+| match_ADO_JPS = 1–2
+| match_ADO_JUT = 1–0
+| match_ADO_MVV = 3–0
+| match_ADO_RKC = 5–1
+| match_ADO_RJC = 4–0
+| match_ADO_TOP = 5–1
+| match_ADO_VIT = 0–0
+| match_ADO_VVV = 1–0
+| match_ADO_WIL = 5–1
+
+| name_ALM = [[Almere City FC]]
+| match_ALM_ADO = 1–0
+| match_ALM_CAM = 1–1
+| match_ALM_DBO = 1–2
+| match_ALM_DOR = 4–1
+| match_ALM_EIN = 5–0
+| match_ALM_EMM = 4–2
+| match_ALM_GRA = 2–0
+| match_ALM_HEL = 0–1
+| match_ALM_JAJ = 3–2
+| match_ALM_JAZ = 1–3
+| match_ALM_JPS = 2–4
+| match_ALM_JUT = 4–0
+| match_ALM_MVV = 4–0
+| match_ALM_RKC = 2–2
+| match_ALM_RJC = 1–2
+| match_ALM_TOP = 3–2
+| match_ALM_VIT = 2–2
+| match_ALM_VVV = 3–0
+| match_ALM_WIL = 0–1
+
+| name_CAM = [[SC Cambuur]]
+| match_CAM_ADO = 2–0
+| match_CAM_ALM = 3–2
+| match_CAM_DBO = 2–1
+| match_CAM_DOR = 1–1
+| match_CAM_EIN = 2–1
+| match_CAM_EMM = 3–2
+| match_CAM_GRA = 2–0
+| match_CAM_HEL = 0–0
+| match_CAM_JAJ = 4–1
+| match_CAM_JAZ = 3–4
+| match_CAM_JPS = 5–3
+| match_CAM_JUT = 1–0
+| match_CAM_MVV = 4–0
+| match_CAM_RKC = 1–1
+| match_CAM_RJC = 1–1
+| match_CAM_TOP = 1–0
+| match_CAM_VIT = 2–1
+| match_CAM_VVV = 3–1
+| match_CAM_WIL = 2–2
+
+| name_DBO = [[FC Den Bosch]]
+| match_DBO_ADO = 1–3
+| match_DBO_ALM = 5–2
+| match_DBO_CAM = 1–1
+| match_DBO_DOR = 3–3
+| match_DBO_EIN = 2–1
+| match_DBO_EMM = 1–1
+| match_DBO_GRA = 1–2
+| match_DBO_HEL = 1–0
+| match_DBO_JAJ = 2–0
+| match_DBO_JAZ = 2–3
+| match_DBO_JPS = 1–0
+| match_DBO_JUT = 1–1
+| match_DBO_MVV = 1–2
+| match_DBO_RKC = 2–2
+| match_DBO_RJC = 2–2
+| match_DBO_TOP = 5–2
+| match_DBO_VIT = 2–0
+| match_DBO_VVV = 0–1
+| match_DBO_WIL = 2–1
+
+| name_DOR = [[FC Dordrecht]]
+| match_DOR_ADO = 1–0
+| match_DOR_ALM = 0–1
+| match_DOR_CAM = 1–0
+| match_DOR_DBO = 3–2
+| match_DOR_EIN = 3–4
+| match_DOR_EMM = 1–0
+| match_DOR_GRA = 1–1
+| match_DOR_HEL = 3–0
+| match_DOR_JAJ = 0–1
+| match_DOR_JAZ = 1–1
+| match_DOR_JPS = 1–2
+| match_DOR_JUT = 1–2
+| match_DOR_MVV = 1–1
+| match_DOR_RKC = 1–2
+| match_DOR_RJC = 0–3
+| match_DOR_TOP = 2–2
+| match_DOR_VIT = 1–1
+| match_DOR_VVV = 2–0
+| match_DOR_WIL = 1–2
+
+| name_EIN = [[FC Eindhoven]]
+| match_EIN_ADO = 0–1
+| match_EIN_ALM = 3–2
+| match_EIN_CAM = 3–3
+| match_EIN_DBO = 1–3
+| match_EIN_DOR = 2–2
+| match_EIN_EMM = 1–0
+| match_EIN_GRA = 2–2
+| match_EIN_HEL = 1–0
+| match_EIN_JAJ = 2–1
+| match_EIN_JAZ = 3–2
+| match_EIN_JPS = [[Lichtstadderby|4–0]]
+| match_EIN_JUT = 1–0
+| match_EIN_MVV = 5–0
+| match_EIN_RKC = 1–0
+| match_EIN_RJC = 1–3
+| match_EIN_TOP = 3–4
+| match_EIN_VIT = 0–4
+| match_EIN_VVV = 0–1
+| match_EIN_WIL = 0–2
+
+| name_EMM = [[FC Emmen]]
+| match_EMM_ADO = 0–1
+| match_EMM_ALM = 1–4
+| match_EMM_CAM = 2–4
+| match_EMM_DBO = 3–1
+| match_EMM_DOR = 2–0
+| match_EMM_EIN = 6–0
+| match_EMM_GRA = 1–0
+| match_EMM_HEL = 4–1
+| match_EMM_JAJ = 0–0
+| match_EMM_JAZ = 4–2
+| match_EMM_JPS = 2–3
+| match_EMM_JUT = 1–0
+| match_EMM_MVV = 2–1
+| match_EMM_RKC = 2–2
+| match_EMM_RJC = 1–1
+| match_EMM_TOP = 1–1
+| match_EMM_VIT = 2–4
+| match_EMM_VVV = 2–2
+| match_EMM_WIL = 0–3
+
+| name_GRA = [[De Graafschap (voetbalclub)|De Graafschap]]
+| match_GRA_ADO = 1–2
+| match_GRA_ALM = 3–2
+| match_GRA_CAM = 3–1
+| match_GRA_DBO = 1–1
+| match_GRA_DOR = 2–1
+| match_GRA_EIN = 2–0
+| match_GRA_EMM = 2–3
+| match_GRA_HEL = 3–1
+| match_GRA_JAJ = 4–0
+| match_GRA_JAZ = 5–0
+| match_GRA_JPS = 3–2
+| match_GRA_JUT = 1–0
+| match_GRA_MVV = 0–1
+| match_GRA_RKC = 2–4
+| match_GRA_RJC = 2–3
+| match_GRA_TOP = 1–1
+| match_GRA_VIT = [[Kleine Gelderse derby|1–4]]
+| match_GRA_VVV = 3–2
+| match_GRA_WIL = 1–1
+
+| name_HEL = [[Helmond Sport]]
+| match_HEL_ADO = 1–3
+| match_HEL_ALM = 2–1
+| match_HEL_CAM = 0–1
+| match_HEL_DBO = 2–0
+| match_HEL_DOR = 1–2
+| match_HEL_EIN = 1–0
+| match_HEL_EMM = 2–0
+| match_HEL_GRA = 0–0
+| match_HEL_JAJ = 2–1
+| match_HEL_JAZ = 4–2
+| match_HEL_JPS = 2–3
+| match_HEL_JUT = 2–1
+| match_HEL_MVV = 2–4
+| match_HEL_RKC = 2–2
+| match_HEL_RJC = 1–3
+| match_HEL_TOP = 1–1
+| match_HEL_VIT = 2–2
+| match_HEL_VVV = 2–0
+| match_HEL_WIL = 2–2
+
+| name_JAJ = [[Jong Ajax]]
+| match_JAJ_ADO = 1–3
+| match_JAJ_ALM = 0–2
+| match_JAJ_CAM = 1–2
+| match_JAJ_DBO = 3–2
+| match_JAJ_DOR = 0–0
+| match_JAJ_EIN = 1–3
+| match_JAJ_EMM = 0–1
+| match_JAJ_GRA = 2–2
+| match_JAJ_HEL = 5–1
+| match_JAJ_JAZ = 4–1
+| match_JAJ_JPS = 2–2
+| match_JAJ_JUT = 0–2
+| match_JAJ_MVV = 0–0
+| match_JAJ_RKC = 0–2
+| match_JAJ_RJC = 2–2
+| match_JAJ_TOP = 1–2
+| match_JAJ_VIT = 2–0
+| match_JAJ_VVV = 2–4
+| match_JAJ_WIL = 2–1
+
+| name_JAZ = [[Jong AZ]]
+| match_JAZ_ADO = 0–4
+| match_JAZ_ALM = 3–4
+| match_JAZ_CAM = 0–1
+| match_JAZ_DBO = 2–2
+| match_JAZ_DOR = 1–2
+| match_JAZ_EIN = 0–2
+| match_JAZ_EMM = 2–3
+| match_JAZ_GRA = 1–3
+| match_JAZ_HEL = 2–0
+| match_JAZ_JAJ = 1–2
+| match_JAZ_JPS = 0–2
+| match_JAZ_JUT = 1–4
+| match_JAZ_MVV = 1–1
+| match_JAZ_RKC = 2–3
+| match_JAZ_RJC = 2–0
+| match_JAZ_TOP = 0–1
+| match_JAZ_VIT = 4–0
+| match_JAZ_VVV = 0–2
+| match_JAZ_WIL = 4–0
+
+| name_JPS = [[Jong PSV]]
+| match_JPS_ADO = 0–3
+| match_JPS_ALM = 2–3
+| match_JPS_CAM = 3–2
+| match_JPS_DBO = 3–0
+| match_JPS_DOR = 1–1
+| match_JPS_EIN = [[Lichtstadderby|1–2]]
+| match_JPS_EMM = 3–1
+| match_JPS_GRA = 1–2
+| match_JPS_HEL = 4–0
+| match_JPS_JAJ = 0–1
+| match_JPS_JAZ = 1–0
+| match_JPS_JUT = 3–3
+| match_JPS_MVV = 2–2
+| match_JPS_RKC = 3–1
+| match_JPS_RJC = 0–1
+| match_JPS_TOP = 2–0
+| match_JPS_VIT = 0–2
+| match_JPS_VVV = 1–0
+| match_JPS_WIL = 2–1
+
+| name_JUT = [[Jong FC Utrecht]]
+| match_JUT_ADO = 2–2
+| match_JUT_ALM = 2–3
+| match_JUT_CAM = 2–4
+| match_JUT_DBO = 3–2
+| match_JUT_DOR = 3–1
+| match_JUT_EIN = 3–0
+| match_JUT_EMM = 1–2
+| match_JUT_GRA = 2–3
+| match_JUT_HEL = 1–0
+| match_JUT_JAJ = 4–3
+| match_JUT_JAZ = 0–0
+| match_JUT_JPS = 5–3
+| match_JUT_MVV = 3–1
+| match_JUT_RKC = 2–0
+| match_JUT_RJC = 1–3
+| match_JUT_TOP = 0–0
+| match_JUT_VIT = 0–3
+| match_JUT_VVV = 2–2
+| match_JUT_WIL = 1–1
+
+| name_MVV = [[MVV Maastricht]]
+| match_MVV_ADO = 3–4
+| match_MVV_ALM = 1–1
+| match_MVV_CAM = 0–1
+| match_MVV_DBO = 2–4
+| match_MVV_DOR = 0–1
+| match_MVV_EIN = 3–1
+| match_MVV_EMM = 1–0
+| match_MVV_GRA = 3–3
+| match_MVV_HEL = 0–0
+| match_MVV_JAJ = 2–1
+| match_MVV_JAZ = 1–3
+| match_MVV_JPS = 2–1
+| match_MVV_JUT = 2–2
+| match_MVV_RKC = 1–3
+| match_MVV_RJC = 0–0
+| match_MVV_TOP = 0–2
+| match_MVV_VIT = 3–2
+| match_MVV_VVV = 2–1
+| match_MVV_WIL = 0–5
+
+| name_RKC = [[RKC Waalwijk]]
+| match_RKC_ADO = 1–3
+| match_RKC_ALM = 2–0
+| match_RKC_CAM = 4–2
+| match_RKC_DBO = 2–3
+| match_RKC_DOR = 1–1
+| match_RKC_EIN = 2–1
+| match_RKC_EMM = 5–0
+| match_RKC_GRA = 1–4
+| match_RKC_HEL = 1–1
+| match_RKC_JAJ = 2–1
+| match_RKC_JAZ = 2–1
+| match_RKC_JPS = 4–1
+| match_RKC_JUT = 2–2
+| match_RKC_MVV = 1–0
+| match_RKC_RJC = 1–2
+| match_RKC_TOP = 2–0
+| match_RKC_VIT = 1–1
+| match_RKC_VVV = 1–2
+| match_RKC_WIL = 2–3
+
+| name_RJC = [[Roda JC Kerkrade]]
+| match_RJC_ADO = 0–3
+| match_RJC_ALM = 2–0
+| match_RJC_CAM = 1–1
+| match_RJC_DBO = 6–0
+| match_RJC_DOR = 1–2
+| match_RJC_EIN = 0–0
+| match_RJC_EMM = 2–2
+| match_RJC_GRA = 1–0
+| match_RJC_HEL = 1–1
+| match_RJC_JAJ = 3–3
+| match_RJC_JAZ = 2–3
+| match_RJC_JPS = 0–2
+| match_RJC_JUT = 1–1
+| match_RJC_MVV = 2–0
+| match_RJC_RKC = 1–4
+| match_RJC_TOP = 1–2
+| match_RJC_VIT = 0–1
+| match_RJC_VVV = 2–2
+| match_RJC_WIL = 0–1
+
+| name_TOP = [[TOP Oss]]
+| match_TOP_ADO = 3–4
+| match_TOP_ALM = 1–2
+| match_TOP_CAM = 1–2
+| match_TOP_DBO = 4–2
+| match_TOP_DOR = 0–3
+| match_TOP_EIN = 2–1
+| match_TOP_EMM = 4–0
+| match_TOP_GRA = 2–3
+| match_TOP_HEL = 0–3
+| match_TOP_JAJ = 1–1
+| match_TOP_JAZ = 0–3
+| match_TOP_JPS = 1–1
+| match_TOP_JUT = 3–1
+| match_TOP_MVV = 4–0
+| match_TOP_RKC = 0–0
+| match_TOP_RJC = 1–2
+| match_TOP_VIT = 1–2
+| match_TOP_VVV = 2–1
+| match_TOP_WIL = 1–3
+
+| name_VIT = [[SBV Vitesse|Vitesse]]
+| match_VIT_ADO = 2–1
+| match_VIT_ALM = 1–3
+| match_VIT_CAM = 0–4
+| match_VIT_DBO = 1–2
+| match_VIT_DOR = 1–2
+| match_VIT_EIN = 1–1
+| match_VIT_EMM = 3–3
+| match_VIT_GRA = [[Kleine Gelderse derby|1–2]]
+| match_VIT_HEL = 3–1
+| match_VIT_JAJ = 6–1
+| match_VIT_JAZ = 2–0
+| match_VIT_JPS = 3–1
+| match_VIT_JUT = 2–0
+| match_VIT_MVV = 0–0
+| match_VIT_RKC = 2–1
+| match_VIT_RJC = 2–2
+| match_VIT_TOP = 0–0
+| match_VIT_VVV = 2–2
+| match_VIT_WIL = 1–2
+
+| name_VVV = [[VVV-Venlo]]
+| match_VVV_ADO = 0–3
+| match_VVV_ALM = 3–1
+| match_VVV_CAM = 3–0
+| match_VVV_DBO = 0–1
+| match_VVV_DOR = 3–1
+| match_VVV_EIN = 1–0
+| match_VVV_EMM = 4–0
+| match_VVV_GRA = 3–3
+| match_VVV_HEL = 2–1
+| match_VVV_JAJ = 0–1
+| match_VVV_JAZ = 1–3
+| match_VVV_JPS = 0–2
+| match_VVV_JUT = 0–1
+| match_VVV_MVV = 1–0
+| match_VVV_RKC = 0–3
+| match_VVV_RJC = 3–1
+| match_VVV_TOP = 1–1
+| match_VVV_VIT = 1–2
+| match_VVV_WIL = 0–2
+
+| name_WIL = [[Willem II (voetbalclub)|Willem II]]
+| match_WIL_ADO = 0–1
+| match_WIL_ALM = 2–1
+| match_WIL_CAM = 0–1
+| match_WIL_DBO = 1–1
+| match_WIL_DOR = 2–0
+| match_WIL_EIN = 0–1
+| match_WIL_EMM = 1–1
+| match_WIL_GRA = 0–2
+| match_WIL_HEL = 1–0
+| match_WIL_JAJ = 1–0
+| match_WIL_JAZ = 3–0
+| match_WIL_JPS = 1–0
+| match_WIL_JUT = 2–1
+| match_WIL_MVV = 2–2
+| match_WIL_RKC = 2–1
+| match_WIL_RJC = 1–2
+| match_WIL_TOP = 1–1
+| match_WIL_VIT = 3–0
+| match_WIL_VVV = 2–1
+}}</div>
+
+=== Toeschouwersaantallen ===
+<div style="overflow-x: auto; white-space: nowrap;">
+{| class="wikitable sortable" style="font-size: 90%; text-align: center;"
+! rowspan="2" | Thuis ╲ Uit
+! style="border-bottom: none;" | [[ADO Den Haag|ADO]]
+! style="border-bottom: none;" | [[Almere City FC|ALM]]
+! style="border-bottom: none;" | [[SC Cambuur|CAM]]
+! style="border-bottom: none;" | [[FC Den Bosch|DBO]]
+! style="border-bottom: none;" | [[FC Dordrecht|DOR]]
+! style="border-bottom: none;" | [[FC Eindhoven|EIN]]
+! style="border-bottom: none;" | [[FC Emmen|EMM]]
+! style="border-bottom: none;" | [[De Graafschap (voetbalclub)|GRA]]
+! style="border-bottom: none;" | [[Helmond Sport|HEL]]
+! style="border-bottom: none;" | [[Jong Ajax|JAJ]]
+! style="border-bottom: none;" | [[Jong AZ|JAZ]]
+! style="border-bottom: none;" | [[Jong PSV|JPS]]
+! style="border-bottom: none;" | [[Jong FC Utrecht|JUT]]
+! style="border-bottom: none;" | [[MVV Maastricht|MVV]]
+! style="border-bottom: none;" | [[RKC Waalwijk|RKC]]
+! style="border-bottom: none;" | [[Roda JC Kerkrade|RJC]]
+! style="border-bottom: none;" | [[TOP Oss|TOP]]
+! style="border-bottom: none;" | [[SBV Vitesse|VIT]]
+! style="border-bottom: none;" | [[VVV-Venlo|VVV]]
+! style="border-bottom: none;" | [[Willem II (voetbalclub)|WIL]]
+! style="border-bottom: none;" | Totaal
+! style="border-bottom: none;" | {{afkorting|Gem.|Gemiddelde}}
+! style="border-bottom: none;" | {{afkorting|Max.|Maximum}}
+! style="border-bottom: none;" | {{afkorting|Min.|Minimum}}
+|-
+! style="height: 1.2ex; border-top: none;" data-sort-type="number" | &nbsp;
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+! style="border-top: none;" data-sort-type="number" |
+|-
+| style="text-align: right;" | '''[[ADO Den Haag]]''' || style="background: #C0C0C0;" | || 10.120 || 13.125 || 12.453 || 12.700 || 13.912 || 9.675 || 10.374 || 8.245 || 13.986 || 10.367 || 12.768 || 14.525 || 11.542 || 14.468 || 13.425 || 8.325 || 9.653 || 12.035 || 7.845 || style="background: #CCCCCC;" | 219.543 || style="background: #CCCCCC;" | 11.555 || style="background: #CCCCCC;" | 14.525 || style="background: #CCCCCC;" | 7.845
+|-
+| style="text-align: right;" | '''[[Almere City FC]]''' || 3.488 || style="background: #C0C0C0;" | || 3.664 || 3.123 || 3.114 || 2.840 || 3.136 || 2.934 || 2.893 || 3.265 || 3.191 || 3.221 || 3.118 || 3.142 || 2.892 || 3.219 || 3.119 || 3.492 || 3.188 || 3.943 || style="background: #CCCCCC;" | 60.982 || style="background: #CCCCCC;" | 3.210 || style="background: #CCCCCC;" | 3.943 || style="background: #CCCCCC;" | 2.840
+|-
+| style="text-align: right;" | '''[[SC Cambuur]]''' || 14.866 || 13.450 || style="background: #C0C0C0;" | || 12.315 || 13.885 || 13.401 || 13.121 || 14.215 || 13.132 || 14.133 || 14.823 || 13.177 || 14.233 || 13.328 || 13.254 || 14.236 || 12.236 || 15.000 || 12.473 || 13.287 || style="background: #CCCCCC;" | 258.565 || style="background: #CCCCCC;" | 13.609 || style="background: #CCCCCC;" | 15.000 || style="background: #CCCCCC;" | 12.236
+|-
+| style="text-align: right;" | '''[[FC Den Bosch]]''' || 5.988 || 5.466 || 5.873 || style="background: #C0C0C0;" | || 5.273 || 5.111 || 4.828 || 6.200 || 4.389 || 6.320 || 5.077 || 4.273 || 5.809 || 4.792 || 6.237 || 5.837 || 5.254 || 6.131 || 6.150 || 5.830 || style="background: #CCCCCC;" | 104.838 || style="background: #CCCCCC;" | 5.518 || style="background: #CCCCCC;" | 6.320 || style="background: #CCCCCC;" | 4.273
+|-
+| style="text-align: right;" | '''[[FC Dordrecht]]''' || 3.100 || 2.100 || 2.544 || 2.200 || style="background: #C0C0C0;" | || 2.503 || 2.400 || 2.650 || 1.700 || 3.000 || 1.900 || 2.655 || 2.250 || 3.300 || 2.900 || 3.333 || 2.000 || 2.950 || 2.805 || 3.400 || style="background: #CCCCCC;" | 49.690 || style="background: #CCCCCC;" | 2.615 || style="background: #CCCCCC;" | 3.400 || style="background: #CCCCCC;" | 1.700
+|-
+| style="text-align: right;" | '''[[FC Eindhoven]]''' || 2.514 || 2.324 || 3.164 || 2.609 || 1.858 || style="background: #C0C0C0;" | || 2.158 || 2.611 || 3.055 || 2.669 || 2.917 || 2.484 || 1.923 || 2.250 || 3.323 || 3.044 || 2.169 || 2.841 || 2.706 || 2.767 || style="background: #CCCCCC;" | 49.386 || style="background: #CCCCCC;" | 2.599 || style="background: #CCCCCC;" | 3.323 || style="background: #CCCCCC;" | 1.858
+|-
+| style="text-align: right;" | '''[[FC Emmen]]''' || 7.368 || 7.429 || 7.837 || 7.561 || 7.211 || 7.584 || style="background: #C0C0C0;" | || 7.308 || 6.905 || 7.526 || 7.167 || 7.173 || 6.335 || 6.846 || 8.088 || 7.694 || 7.618 || 7.442 || 6.833 || 7.026 || style="background: #CCCCCC;" | 138.951 || style="background: #CCCCCC;" | 7.313 || style="background: #CCCCCC;" | 8.088 || style="background: #CCCCCC;" | 6.335
+|-
+| style="text-align: right;" | '''[[De Graafschap (voetbalclub)|De Graafschap]]''' || 11.025 || 9.227 || 11.909 || 8.012 || 11.125 || 10.148 || 10.204 || style="background: #C0C0C0;" | || 10.525 || 10.778 || 11.120 || 11.082 || 10.522 || 10.045 || 10.477 || 11.250 || 10.880 || 12.500 || 10.125 || 10.549 || style="background: #CCCCCC;" | 201.503 || style="background: #CCCCCC;" | 10.605 || style="background: #CCCCCC;" | 12.500 || style="background: #CCCCCC;" | 8.012
+|-
+| style="text-align: right;" | '''[[Helmond Sport]]''' || 2.260 || 1.848 || 2.048 || 1.799 || 2.067 || 2.976 || 2.064 || 2.420 || style="background: #C0C0C0;" | || 1.696 || 1.650 || 2.326 || 1.267 || 1.777 || 2.950 || 2.733 || 2.931 || 2.744 || 2.592 || 2.714 || style="background: #CCCCCC;" | 42.862 || style="background: #CCCCCC;" | 2.256 || style="background: #CCCCCC;" | 2.976 || style="background: #CCCCCC;" | 1.267
+|-
+| style="text-align: right;" | '''[[Jong Ajax]]''' || 966 || 1.576 || 1.129 || 1.048 || 655 || 639 || 431 || 1.200 || 1.047 || style="background: #C0C0C0;" | || 1.878 || 3.664 || 1.625 || 758 || 1.463 || 885 || 1.016 || 1.038 || 970 || 1.067 || style="background: #CCCCCC;" | 23.055 || style="background: #CCCCCC;" | 1.213 || style="background: #CCCCCC;" | 3.664 || style="background: #CCCCCC;" | 431
+|-
+| style="text-align: right;" | '''[[Jong AZ]]''' || 827 || 551 || 850 || 450 || 400 || 385 || 500 || 400 || 500 || 575 || style="background: #C0C0C0;" | || 550 || 315 || 350 || 851 || 650 || 375 || 850 || 350 || 625 || style="background: #CCCCCC;" | 10.354 || style="background: #CCCCCC;" | 545 || style="background: #CCCCCC;" | 851 || style="background: #CCCCCC;" | 315
+|-
+| style="text-align: right;" | '''[[Jong PSV]]''' || 827 || 650 || 596 || 778 || 950 || 1.650 || 750 || 514 || 700 || 2.111 || 575 || style="background: #C0C0C0;" | || 400 || 650 || 1.750 || 800 || 426 || 1.215 || 1.100 || 1.235 || style="background: #CCCCCC;" | 17.677 || style="background: #CCCCCC;" | 930 || style="background: #CCCCCC;" | 2.111 || style="background: #CCCCCC;" | 400
+|-
+| style="text-align: right;" | '''[[Jong FC Utrecht]]''' || 805 || 544 || 455 || 377 || 353 || 487 || 345 || 550 || 312 || 461 || style="background: #FFBBBB;" | 241 || 266 || style="background: #C0C0C0;" | || 455 || 411 || 701 || 310 || 1.384 || 343 || 476 || style="background: #CCCCCC;" | 9.276 || style="background: #CCCCCC;" | 488 || style="background: #CCCCCC;" | 1.384 || style="background: #CCCCCC;" | 241
+|-
+| style="text-align: right;" | '''[[MVV Maastricht]]''' || 4.000 || 1.812 || 3.600 || 2.900 || 3.500 || 4.000 || 3.103 || 3.126 || 4.165 || 2.845 || 3.500 || 2.905 || 2.851 || style="background: #C0C0C0;" | || 3.264 || 6.190 || 3.648 || 2.900 || 3.562 || 3.145 || style="background: #CCCCCC;" | 65.016 || style="background: #CCCCCC;" | 3.422 || style="background: #CCCCCC;" | 6.190 || style="background: #CCCCCC;" | 1.812
+|-
+| style="text-align: right;" | '''[[RKC Waalwijk]]''' || 5.686 || 5.343 || 2.507 || 6.736 || 4.073 || 3.482 || 4.221 || 5.800 || 3.873 || 3.759 || 4.739 || 4.428 || 2.741 || 3.542 || style="background: #C0C0C0;" | || 4.487 || 4.104 || 3.681 || 3.482 || 6.977 || style="background: #CCCCCC;" | 83.661 || style="background: #CCCCCC;" | 4.403 || style="background: #CCCCCC;" | 6.977 || style="background: #CCCCCC;" | 2.507
+|-
+| style="text-align: right;" | '''[[Roda JC Kerkrade]]''' || 7.726 || 7.097 || 7.076 || 7.256 || 7.008 || 7.512 || 7.726 || 8.292 || 7.112 || 7.672 || 6.415 || 7.256 || 8.815 || 10.613 || 7.816 || style="background: #C0C0C0;" | || 6.812 || 7.015 || 6.516 || 14.257 || style="background: #CCCCCC;" | 149.992 || style="background: #CCCCCC;" | 7.894 || style="background: #CCCCCC;" | 14.257 || style="background: #CCCCCC;" | 6.415
+|-
+| style="text-align: right;" | '''[[TOP Oss]]''' || 1.841 || 2.577 || 2.230 || 2.665 || 2.052 || 1.960 || 1.646 || 2.544 || 2.158 || 1.679 || 1.659 || 1.901 || 3.173 || 2.369 || 2.373 || 2.501 || style="background: #C0C0C0;" | || 2.248 || 1.715 || 2.393 || style="background: #CCCCCC;" | 41.684 || style="background: #CCCCCC;" | 2.194 || style="background: #CCCCCC;" | 3.173 || style="background: #CCCCCC;" | 1.646
+|-
+| style="text-align: right;" | '''[[SBV Vitesse|Vitesse]]''' || 17.051 || 16.609 || 17.551 || 15.465 || 16.158 || 16.225 || 17.036 || 17.811 || style="background: #BBF3BB;" | 24.602 || 17.920 || 16.126 || 15.546 || 16.030 || 18.218 || 15.735 || 17.091 || 17.211 || style="background: #C0C0C0;" | || 17.975 || 17.400 || style="background: #CCCCCC;" | 327.760 || style="background: #CCCCCC;" | 17.251 || style="background: #CCCCCC;" | 24.602 || style="background: #CCCCCC;" | 15.465
+|-
+| style="text-align: right;" | '''[[VVV-Venlo]]''' || 4.782 || 5.614 || 6.042 || 4.004 || 6.083 || 5.306 || 4.611 || 5.318 || 4.469 || 4.314 || 4.618 || 5.214 || 3.802 || 4.570 || 4.861 || 5.102 || 4.162 || 5.141 || style="background: #C0C0C0;" | || 5.204 || style="background: #CCCCCC;" | 93.217 || style="background: #CCCCCC;" | 4.906 || style="background: #CCCCCC;" | 6.083 || style="background: #CCCCCC;" | 3.802
+|-
+| style="text-align: right;" | '''[[Willem II (voetbalclub)|Willem II]]''' || 8.915 || 12.512 || 13.521 || 13.800 || 14.300 || 14.000 || 13.750 || 14.550 || 13.800 || 13.800 || 14.000 || 13.222 || 13.100 || 13.900 || 14.200 || 14.000 || 13.800 || 13.800 || 13.500 || style="background: #C0C0C0;" | || style="background: #CCCCCC;" | 256.470 || style="background: #CCCCCC;" | 13.498 || style="background: #CCCCCC;" | 14.550 || style="background: #CCCCCC;" | 8.915
+|- style="background: #CCCCCC;" class="sortbottom"
+| style="text-align: right;" | '''Totaal''' || 104.035 || 106.849 || 105.721 || 105.551 || 112.765 || 114.121 || 101.705 || 108.817 || 113.582 || 118.509 || 111.963 || 114.111 || 112.834 || 112.447 || 117.313 || 117.178 || 106.396 || 102.025 || 108.420 || 110.140 || 2.204.482 || || ||
+|- style="background: #CCCCCC;" class="sortbottom"
+| style="text-align: right;" | '''Gemiddelde''' || 5.476 || 5.624 || 5.564 || 5.555 || 5.935 || 6.006 || 5.353 || 5.727 || 5.978 || 6.237 || 5.893 || 6.006 || 5.939 || 5.918 || 6.174 || 6.167 || 5.600 || 5.370 || 5.706 || 5.797 || || 5.801 || ||
+|- style="background: #CCCCCC;" class="sortbottom"
+| style="text-align: right;" | '''Maximum''' || 17.051 || 16.609 || 17.551 || 15.465 || 16.158 || 16.225 || 17.036 || 17.811 || 24.602 || 17.920 || 16.126 || 15.546 || 16.030 || 18.218 || 15.735 || 17.091 || 17.211 || 15.000 || 17.975 || 17.400 || || || style="background: #BBF3BB;" | 24.602 ||
+|- style="background: #CCCCCC;" class="sortbottom"
+| style="text-align: right;" | '''Minimum''' || 805 || 544 || 455 || 377 || 353 || 385 || 345 || 400 || 312 || 461 || 241 || 266 || 315 || 350 || 411 || 650 || 310 || 850 || 343 || 476 || || || || style="background: #FFBBBB;" | 241
+|}</div>
+{{small|Bron: [https://www.flashscore.nl/voetbal/nederland/keuken-kampioen-divisie-2025-2026/uitslagen/ flashscore.nl]}}
+
+== Onderscheidingen ==
+=== Speler van de week ===
+{{inline tabellen}}
+{| class="wikitable"
+|+
+! SR
+! Speler
+! Club
+|-
+| {{0}}1
+| {{NL-VLAG}} [[Daryl van Mieghem]]
+| [[ADO Den Haag]]
+|-
+| {{0}}2
+| {{NL-VLAG}} [[Ferdy Druijf]]
+| [[Almere City FC]]
+|-
+| {{0}}3
+| {{MA-VLAG}} [[Ilias Boumassaoudi]]
+| [[FC Den Bosch]]
+|-
+| {{0}}4
+| {{ID-VLAG}} [[Tim Geypens]]
+| [[FC Emmen]]
+|-
+| {{0}}5
+| {{BE-VLAG}} [[Jorn Brondeel]]
+| [[FC Eindhoven]]
+|-
+| {{0}}6
+| {{NL-VLAG}} [[Byron Burgering]]
+| [[Almere City FC]]
+|-
+| {{0}}7
+| {{FR-VLAG}} [[Ichem Ferrah]]
+| rowspan="3" | [[SC Cambuur]]
+|-
+| {{0}}8
+| {{NL-VLAG}} [[Jort van der Sande]]
+|-
+| {{0}}9
+| {{FR-VLAG}} [[Ichem Ferrah]]
+|-
+| 10
+| {{NL-VLAG}} [[Cain Seedorf]]
+| rowspan="2" | [[Roda JC Kerkrade]]
+|-
+| 11
+| {{NL-VLAG}} [[Michael Breij]]
+|-
+| 12
+| {{ID-VLAG}} [[Mauresmo Hinoke]]
+| [[TOP Oss]]
+|-
+| 13
+| {{NL-VLAG}} [[Dillon Hoogewerf]]
+| [[SBV Vitesse|Vitesse]]
+|-
+| 14
+| {{NL-VLAG}} [[Thijs van Leeuwen (voetballer)|Thijs van Leeuwen]]
+| [[FC Den Bosch]]
+|-
+| 15
+| {{NL-VLAG}} [[Remco Balk]]
+| [[SC Cambuur]]
+|-
+| 16
+| {{NL-VLAG}} [[Arjen van der Heide]]
+| [[De Graafschap (voetbalclub)|De Graafschap]]
+|-
+| 17
+| {{NL-VLAG}} [[Nino Zonneveld]]
+| [[SBV Vitesse|Vitesse]]
+|-
+| 18
+| {{NL-VLAG}} [[Kevin Felida]]
+| [[FC Den Bosch]]
+|-
+| 19
+| {{BE-VLAG}} [[Stan Van Dessel]]
+| [[MVV Maastricht]]
+|}
+{| class="wikitable"
+|+
+! SR
+! Speler
+! Club
+|-
+| 20
+| {{NL-VLAG}} [[Romano Postema]]
+| [[FC Emmen]]
+|-
+| 21
+| {{NL-VLAG}} [[Dean Zandbergen]]
+| [[VVV-Venlo]]
+|-
+| 22
+| {{NL-VLAG}} [[Tim van der Leij]]
+| [[RKC Waalwijk]]
+|-
+| 23
+| {{NL-VLAG}} [[Mart Remans]]
+| [[TOP Oss]]
+|-
+| 24
+| {{NL-VLAG}} [[Naoufal Bannis]]
+| [[SBV Vitesse|Vitesse]]
+|-
+| 25
+| {{AU-VLAG}} [[Josh Nisbet]]
+| [[Roda JC Kerkrade]]
+|-
+| 26
+| {{NL-VLAG}} [[Nils Eggens]]
+| [[De Graafschap (voetbalclub)|De Graafschap]]
+|-
+| 27
+| {{NL-VLAG}} [[Mark Diemers]]
+| [[SC Cambuur]]
+|-
+| 28
+| {{NL-VLAG}} [[Jim Koller]]
+| [[Jong PSV]]
+|-
+| 29
+| {{NL-VLAG}} [[Dillon Hoogewerf]]
+| [[SBV Vitesse|Vitesse]]
+|-
+| 30
+| {{SE-VLAG}} [[Sebastian Karlsson Grach]]
+| [[FC Den Bosch]]
+|-
+| 31
+| {{MA-VLAG}} [[Abdellah Ouazane]]
+| [[Jong Ajax]]
+|-
+| 32
+| {{NL-VLAG}} [[Harrie Kuster]]
+| [[RKC Waalwijk]]
+|-
+| 33
+| {{NL-VLAG}} [[Thomas Verheydt]]
+| [[Willem II (voetbalclub)|Willem II]]
+|-
+| 34
+| {{NL-VLAG}} [[Dean Zandbergen]]
+| [[VVV-Venlo]]
+|-
+| 35
+| {{NL-VLAG}} [[Reuven Niemeijer]]
+| [[De Graafschap (voetbalclub)|De Graafschap]]
+|-
+| 36
+| {{NL-VLAG}} [[Dean Zandbergen]]
+| [[VVV-Venlo]]
+|-
+| 37
+| {{NL-VLAG}} [[Romano Postema]]
+| [[FC Emmen]]
+|-
+| 38
+| {{DE-VLAG}} [[Ben Zich]]
+| [[Roda JC Kerkrade]]
+|}
+{{einde}}
+
+=== [[Kampioensschild#Bronzen_Kampioensschild|Bronzen Kampioensschild]] ===
+{| class="wikitable"
+! rowspan="2" | Periode
+! Periodekampioen
+! colspan="2" | Speler van de Periode
+! colspan="2" | Talent van de Periode
+! colspan="2" | Keeper van de Periode
+! colspan="2" | Trainer van de Periode
+! colspan="2" | Topscorer van de Periode
+|-
+! Club
+! Speler
+! Club
+! Speler
+! Club
+! Speler
+! Club
+! Coach
+! Club
+! Speler
+! Club
+|-
+| style="text-align: center;" | 1
+| [[ADO Den Haag]]
+| {{NL-VLAG}} [[Mark Diemers]]
+| [[SC Cambuur]]
+| {{FR-VLAG}} [[Ichem Ferrah]]
+| [[SC Cambuur]]
+| {{BF-VLAG}} [[Kilian Nikiema]]
+| [[ADO Den Haag]]
+| {{DE-VLAG}} [[Robin Peter]]
+| [[ADO Den Haag]]
+| {{NL-VLAG}} [[Robin van Duiven]]
+| [[Jong PSV]]
+|-
+| style="text-align: center;" | 2
+| [[ADO Den Haag]]
+| {{NL-VLAG}} [[Jari Vlak]]
+| [[ADO Den Haag]]
+| {{NL-VLAG}} [[Bouke Boersma]]
+| [[De Graafschap (voetbalclub)|De Graafschap]]
+| {{NL-VLAG}} [[Mike Havekotte]]
+| [[TOP Oss]]
+| {{NL-VLAG}} [[Marinus Dijkhuizen]]
+| [[De Graafschap (voetbalclub)|De Graafschap]]
+| {{NL-VLAG}} [[Noah Ohio]]
+| [[Jong FC Utrecht]]
+|-
+| style="text-align: center;" | 3
+| [[SC Cambuur]]
+| {{MA-VLAG}} [[Ismaël Baouf]]
+| [[SC Cambuur]]
+| {{NL-VLAG}} [[Teun Gijselhart]]
+| [[De Graafschap (voetbalclub)|De Graafschap]]
+| {{FR-VLAG}} [[Thomas Didillon-Hödl]]
+| [[Willem II (voetbalclub)|Willem II]]
+| {{NL-VLAG}} [[Henk de Jong (voetbaltrainer)|Henk de Jong]]
+| [[SC Cambuur]]
+| {{NL-VLAG}} [[Julian Rijkhoff]]
+| [[Almere City FC]]
+|-
+| style="text-align: center;" | 4
+| [[Willem II (voetbalclub)|Willem II]]
+| {{FI-VLAG}} [[Juho Kilo]]
+| [[ADO Den Haag]]
+| {{NL-VLAG}} [[Harrie Kuster]]
+| [[RKC Waalwijk]]
+| {{NL-VLAG}} [[Connor van den Berg]]
+| [[SBV Vitesse|Vitesse]]
+| {{DE-VLAG}} [[Rüdiger Rehm]]
+| [[SBV Vitesse|Vitesse]]
+| {{NL-VLAG}} [[Dean Zandbergen]]
+| [[VVV-Venlo]]
+|}
+
+=== [[Kampioensschild#Zilveren_Kampioensschild|Zilveren Kampioensschild]] ===
+Het zilveren kampioensschild wordt uitgereikt aan het team dat directe promotie naar de Eredivisie afdwingt.
+{| class="wikitable"
+! Kampioen
+! Nummer 2
+|-
+| [[ADO Den Haag]]
+| [[SC Cambuur]]
+|}
+
+=== [[Kampioensschild#Gouden_Kampioensschild|Gouden Kampioensschild]] ===
+{| class="wikitable"
+! Kampioen
+! Winnaar Keuken Kampioen Play-Offs
+! colspan="2" | Speler van het Seizoen
+! colspan="2" | Talent van het Seizoen
+! colspan="2" | Keeper van het Seizoen
+! colspan="2" | Trainer van het Seizoen
+! colspan="3" | Topscorer van het Seizoen
+|-
+! Club
+! Club
+! Speler
+! Club
+! Speler
+! Club
+! Speler
+! Club
+! Speler
+! Club
+! Speler
+! Club
+! Goals
+|-
+| [[ADO Den Haag]]
+| [[Willem II (voetbalclub)|Willem II]]
+| {{NL-VLAG}} [[Jari Vlak]]
+| [[ADO Den Haag]]
+| {{FR-VLAG}} [[Ichem Ferrah]]
+| [[SC Cambuur]]
+| {{BF-VLAG}} [[Kilian Nikiema]]
+| [[ADO Den Haag]]
+| {{DE-VLAG}} [[Robin Peter]]
+| [[ADO Den Haag]]
+| {{NL-VLAG}} [[Romano Postema]]
+| [[FC Emmen]]
+| 24
+|}
+
+{{Appendix}}
+{{Navigatie Eerste divisie 2025/26}}
+{{Navigatie voetbalseizoenen Nederland Eerste divisie}}
+
+[[Categorie:Eerste divisie voetbal|2025/26]]
+[[Categorie:Nederlands competitievoetbal 2025/26]]

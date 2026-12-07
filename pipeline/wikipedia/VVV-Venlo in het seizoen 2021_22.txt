@@ -1,0 +1,3234 @@
+# bron: https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2021/22
+{{Infobox voetbalclub
+| clubnaam      = VVV-Venlo – seizoen 2021/2022
+| volledigenaam = {{nowrap|'''V'''enlose '''V'''oetbal '''V'''ereniging '''Venlo'''}}
+| afbeelding        = Flickr - tpower1978 - Training session (2).jpg
+| bijnaam       = ''The Good Old''
+| plaatsnaam    = {{NL-vlag|Venlo}}
+| stadion   = [[Covebo Stadion - De Koel -]]
+| capaciteit = 8.000
+| begroting  = € 5 miljoen
+| voorzitter  = {{NL-VLAG}} [[Ineke Gutterswijk-Luiten]]
+| algemeen directeur = {{NL-VLAG}} [[Marco Bogers]]
+| technisch directeur = {{NL-VLAG}} [[Stan Valckx]]<br />{{NL-VLAG}} [[Albert van der Weide (voetballer)|Albert van der Weide]]
+| trainer  = {{NL-VLAG}} [[Jos Luhukay]]
+| assistent-trainer  = {{NL-VLAG}} [[Jay Driessen]]<br />{{NL-VLAG}} [[Jeroen Schepens]]
+| topscorer = {{NL-VLAG}} [[Sven Braken]], 11 goals
+| sponsor = [[Seacon Logistics]]
+| kledingmerk      = {{NL-VLAG}} [[Masita]]
+| competitie   = [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
+| pattern_la1          = _thinblackborder
+| pattern_b1           = _vgrey
+| pattern_ra1          = _thinblackborder
+| pattern_so1          = _blackhorizontal
+| leftarm1             = FFFF00
+| body1                = FFFF00
+| rightarm1            = FFFF00
+| shorts1              = 000000
+| socks1               = FFFF00
+| pattern_la2          = _blueborder
+| pattern_b2           = _bluecollar
+| pattern_ra2          = _blueborder
+| pattern_so2          = 
+| leftarm2             = FFFFFF
+| body2                = FFFFFF
+| rightarm2            = FFFFFF
+| shorts2              = FFFFFF
+| socks2               = 1D00FA
+| geldig= 
+| eindklassering       = 10e
+| vorig_seizoen        = [[VVV-Venlo in het seizoen 2020/21|2020/21]]
+| volg_seizoen         = [[VVV-Venlo in het seizoen 2022/23|2022/23]]
+}}
+Dit artikel geeft een overzicht van '''[[VVV-Venlo]] in het seizoen 2021/2022'''.
+
+==Selectie 2021 - 2022==
+{| class="wikitable"
+! Nr.
+! Naam
+! Nat.
+! Geb. dat.
+! Contract
+|-
+! style="background: white" colspan="5" | Keepers
+|-
+| '''1''' ||  style="text-align: left;" | [[Lukáš Zima]] || {{CZ}} || 09-01-1994 || 2023
+|-
+| '''16''' ||  style="text-align: left;" | [[Delano van Crooij]] || {{NL}} || 05-06-1991 || 2022
+|-
+| '''22''' ||  style="text-align: left;" | [[Bram Verbong]] || {{NL}} || 23-12-1999 || 2023
+|-
+| '''30''' ||  style="text-align: left;" | [[Jens Craenmehr]] || {{NL}} || 30-04-2002 || 2023
+|-
+! style="background: white" colspan="5" | Verdedigers
+|-
+| '''2''' ||  style="text-align: left;" | [[Tobias Pachonik]] || {{DE}} || 04-01-1995 || 2022
+|-
+| '''3''' ||  style="text-align: left;" | <s>[[Kristopher Da Graca]]</s> || {{SE}} || 16-01-1998 || 2023
+|-
+| '''3''' ||  style="text-align: left;" | [[Sem Dirks]] || {{NL}} || 14-03-2001 || gehuurd
+|-
+| '''4''' ||  style="text-align: left;" | [[Tristan Dekker]] || {{NL}} || 27-03-1998 || 2023
+|-
+| '''5''' ||  style="text-align: left;" | [[Brian Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] || {{DE}} || 07-01-1997 || 2023
+|-
+| '''12''' ||  style="text-align: left;" | [[Stan van Dijck]] || {{NL}} || 07-10-2000 || 2022
+|-
+| '''15''' ||  style="text-align: left;" | [[Simon Janssen]] || {{NL}} || 25-09-2000 || 2024
+|-
+| '''21''' ||  style="text-align: left;" | [[Ian Hussein Ngobi]] || {{NL}} || 11-04-2002 || amateur
+|-
+| '''23''' ||  style="text-align: left;" | [[Joël Roeffen]] || {{NL}} || 04-08-2001 || amateur
+|-
+| '''25''' ||  style="text-align: left;" | [[Stan Henderikx]] || {{NL}} || 08-07-2003 || amateur
+|-
+| '''32''' ||  style="text-align: left;" | <s>[[Yannick Leliendal]]</s> || {{NL}} || 23-04-2002 || 2023
+|-
+| '''34''' ||  style="text-align: left;" | [[Jens Jacobs]] || {{NL}} || 19-11-2003 || amateur
+|-
+! style="background: white" colspan="5" | Middenvelders
+|-
+| '''6''' ||  style="text-align: left;" | <s>[[Danny Post]]</s> || {{NL}} || 07-04-1989 || 2022
+|-
+| '''8''' ||  style="text-align: left;" | [[Kees de Boer (voetballer)|Kees de Boer]] || {{NL}} || 13-05-2000 || 2023
+|-
+| '''10''' ||  style="text-align: left;" | [[Carl Johansson (voetballer)|Carl Johansson]] || {{SE}} || 17-06-1998 || 2023
+|-
+| '''14''' ||  style="text-align: left;" | [[Wassim Essanoussi]] || {{NL}} || 28-10-2003 || 2022
+|-
+| '''17''' ||  style="text-align: left;" | [[Richard Sedláček]] || {{CZ}} || 21-06-1999 || 2023
+|-
+| '''18''' ||  style="text-align: left;" | [[Rayan El Azrak]] || {{NL}} || 14-07-1999 || gehuurd
+|-
+| '''20''' ||  style="text-align: left;" | [[Mitchell van Rooijen]] || {{NL}} || 22-12-1998 || 2023
+|-
+| '''24''' ||  style="text-align: left;" | [[Joep Munsters]] || {{NL}} || 29-03-2002 || amateur
+|-
+| '''26''' ||  style="text-align: left;" | [[Levi Smans]] || {{NL}} || 25-03-2003 || 2025
+|-
+| '''27''' ||  style="text-align: left;" | [[Niek Munsters]] || {{NL}} || 29-03-2002 || amateur
+|-
+| '''29''' ||  style="text-align: left;" | [[Lars Nabbe]] || {{NL}} || 13-01-2002 || 2023
+|-
+| '''33''' ||  style="text-align: left;" | [[Jonas Theuerzeit]] || {{DE}} || 07-08-2002 || amateur
+|-
+| '''34''' ||  style="text-align: left;" | [[Joep Kluskens]] || {{NL}} || 09-11-2002 || amateur
+|-
+! style="background: white" colspan="5" | Aanvallers
+|-
+| '''7''' ||  style="text-align: left;" | <s>[[Guus Hupperts]]</s> || {{NL}} || 25-04-1992 || 2022
+|-
+| '''7''' ||  style="text-align: left;" | [[Nick Venema]] || {{NL}} || 09-04-1999 || gehuurd
+|-
+| '''9''' ||  style="text-align: left;" | [[Sven Braken]] || {{NL}} || 12-06-1993 || 2023
+|-
+| '''11''' ||  style="text-align: left;" | [[Joeri Schroijen]] || {{NL}} || 18-01-1991 || 2023
+|-
+| '''17''' ||  style="text-align: left;" | <s>[[Aaron Bastiaans]]</s> || {{NL}} || 04-04-2002 || 2023
+|-
+| '''18''' ||  style="text-align: left;" | <s>[[Erik Sorga]]</s> || {{EE}} || 08-07-1999 || gehuurd
+|-
+| '''19''' ||  style="text-align: left;" | [[Yahcuroo Roemer]] || {{NL}} || 22-07-2001 || 2024
+|-
+| '''23''' ||  style="text-align: left;" | [[Ertan Hajdaraj]] || {{AL}} || 06-01-2003 || amateur
+|-
+| '''31''' ||  style="text-align: left;" | [[Thijme Verheijen]] || {{NL}} || 13-04-2003 || amateur
+|-
+| '''34''' ||  style="text-align: left;" | [[Levi Titulaer]] || {{NL}} || 21-08-2003 || amateur
+|-
+| '''99''' ||  style="text-align: left;" | <s>[[Giorgos Giakoumakis]]</s> || {{GR}} || 09-12-1994 || 2022
+|}
+
+=== Aangetrokken spelers ===
+{| class="wikitable sortable" style="font-size: 85%;"
+! Nat.
+! style="width: 140" | Naam
+! style="width: 150" | Van
+! Bijzonderheden
+|-
+! style="background: white" colspan="4" | Zomer
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Aaron Bastiaans]]
+| {{NL-VLAG}} [[Helmond Sport]]
+| Was verhuurd
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Kees de Boer (voetballer)|Kees de Boer]]
+| {{NL-VLAG}} [[ADO Den Haag]]
+| Transfervrij
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Sven Braken]]
+| {{IT-VLAG}} [[AS Livorno Calcio|AS Livorno]]
+| Transfervrij
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Stan van Dijck]]
+| {{NL-VLAG}} [[Roda JC Kerkrade]]
+| Was verhuurd
+|-
+| {{AL-VLAG}} [[Albanië|AL]]
+| [[Ertan Hajdaraj]]
+| {{NL-VLAG}} VVV O18
+| Amateur
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Stan Henderikx]]
+| {{NL-VLAG}} VVV O18
+| Amateur
+|-
+| {{SE-VLAG}} [[Zweden|SE]]
+| [[Carl Johansson (voetballer)|Carl Johansson]]
+| {{SE-VLAG}} [[Osters IF]]
+| € 39.200
+|-
+| {{DE-VLAG}} [[Duitsland|DE]]
+| [[Brian Koglin]]
+| {{DE-VLAG}} [[1. FC Magdeburg]]
+| Transfervrij
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Yannick Leliendal]]
+| {{BE-VLAG}} [[KRC Genk]] O21
+| Transfervrij
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Niek Munsters]]
+| {{NL-VLAG}} VVV O21
+| Amateur
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Ian Hussein Ngobi]]
+| {{NL-VLAG}} VVV O21
+| Amateur
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Joël Roeffen]]
+| {{NL-VLAG}} [[Helmond Sport]]
+| Was verhuurd
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Mitchell van Rooijen]]
+| {{NL-VLAG}} [[FC Utrecht]]
+| Transfervrij
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Joeri Schroijen]]
+| {{GR-VLAG}} [[Xanthi FC|AO Xanthi]]
+| Transfervrij
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Levi Smans]]
+| {{NL-VLAG}} VVV O18
+| Amateur
+|-
+| {{EE-VLAG}} [[Estland|EE]]
+| [[Erik Sorga]]
+| {{US-VLAG}} [[D.C. United]]
+| Gehuurd
+|-
+| {{DE-VLAG}} [[Duitsland|DE]]
+| [[Jonas Theuerzeit]]
+| {{NL-VLAG}} VVV O21
+| Amateur
+|-
+| {{CZ-VLAG}} [[Tsjechië|CZ]]
+| [[Lukáš Zima]]
+| {{IT-VLAG}} [[Genoa CFC|Genoa]]
+| Transfervrij
+|-
+! style="background: white" colspan="4" | Winter
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Rayan El Azrak]]
+| {{NL-VLAG}} [[Jong FC Utrecht]]
+| Gehuurd
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Sem Dirks]]
+| {{NL-VLAG}} [[Jong AZ]]
+| Gehuurd
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Jens Jacobs]]
+| {{NL-VLAG}} VVV O21
+| Amateur
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Joep Kluskens]]
+| {{NL-VLAG}} VVV O21
+| Amateur
+|-
+| {{CZ-VLAG}} [[Tsjechië|CZ]]
+| [[Richard Sedláček]]
+| {{NL-VLAG}} [[Jong AZ]]
+| Onbekend
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Levi Titulaer]]
+| {{NL-VLAG}} VVV O21
+| Amateur
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Nick Venema]]
+| {{NL-VLAG}} [[FC Utrecht]]
+| Gehuurd
+|}
+
+=== Vertrokken spelers ===
+{| class="wikitable sortable" style="font-size: 85%;"
+! Nat.
+! style="width: 140" | Naam
+! style="width: 150" | Naar
+! Bijzonderheden
+|-
+! style="background: white" colspan="4" | Zomer
+|-
+| {{CW-VLAG}} [[Curaçao|CW]]
+| [[Jafar Arias]]
+| {{RO-VLAG}} [[FC Argeș Pitești]]
+| Transfervrij
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Vito van Crooij]]
+| {{NL-VLAG}} [[Sparta Rotterdam]]
+| € 200.000
+|-
+| {{GR-VLAG}} [[Griekenland|GR]]
+| [[Anastasios Donis]]
+| {{FR-VLAG}} [[Stade de Reims]]
+| Was gehuurd
+|-
+| {{GR-VLAG}} [[Griekenland|GR]]
+| [[Christos Donis]]
+| {{IT-VLAG}} [[Ascoli Calcio 1898 FC|Ascoli]]
+| Was gehuurd
+|-
+| {{CH-VLAG}} [[Zwitserland|CH]]
+| [[Roy Gelmi]]
+| {{CH-VLAG}} [[FC Winterthur]]
+| Transfervrij
+|-
+| {{GR-VLAG}} [[Griekenland|CH]]
+| [[Giorgos Giakoumakis]]
+| {{XS-VLAG}} [[Celtic FC|Celtic]]
+| € 2.500.000
+|-
+| {{DE-VLAG}} [[Duitsland|DE]]
+| [[Leon Guwara]]
+| {{DE-VLAG}} [[SSV Jahn Regensburg|Jahn Regensburg]]
+| Was gehuurd van {{NL-VLAG}} [[FC Utrecht]]
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Jessy Hendrikx]]
+| {{NL-VLAG}} [[Helmond Sport]]
+| Was al verhuurd
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Torino Hunte]]
+| Onbekend
+| Transfervrij
+|-
+| {{AW-VLAG}} [[Aruba|AW]]
+| [[Joshua John]]
+| Onbekend
+| Transfervrij
+|-
+| {{DE-VLAG}} [[Duitsland|DE]]
+| [[Thorsten Kirschbaum]]
+| {{DE-VLAG}} [[SSV Jahn Regensburg|Jahn Regensburg]]
+| Transfervrij
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Christian Kum]]
+| Onbekend
+| Transfervrij
+|-
+| {{FR-VLAG}} [[Frankrijk|FR]]
+| [[Zinédine Machach]]
+| {{HU-VLAG}} [[Budapest Honvéd FC]] (verhuur)
+| Was gehuurd van {{IT-VLAG}} [[SSC Napoli|Napoli]]
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Fin Pleunis]]
+| {{NL-VLAG}} VVV O21
+| 
+|-
+| {{DE-VLAG}} [[Duitsland|DE]]
+| [[Steffen Schäfer]]
+| {{DE-VLAG}} [[SC Verl]]
+| Transfervrij
+|-
+| {{DE-VLAG}} [[Duitsland|DE]]
+| [[Lukas Schmitz]]
+| Onbekend
+| Transfervrij
+|-
+| {{DE-VLAG}} [[Duitsland|DE]]
+| [[Meritan Shabani]]
+| {{EN-VLAG}} [[Wolverhampton Wanderers FC|Wolverhampton Wanderers]]
+| Was gehuurd
+|-
+| {{BE-VLAG}} [[België|BE]]
+| [[Nezar S'rifi]]
+| Onbekend
+| Transfervrij
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Arjan Swinkels]]
+| {{BE-VLAG}} [[FC Esperanza Pelt]]
+| Transfervrij
+|-
+! style="background: white" colspan="4" | Winter
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Aaron Bastiaans]]
+| {{NL-VLAG}} [[Helmond Sport]]
+| Verhuurd
+|-
+| {{SE-VLAG}} [[Zweden|SE]]
+| [[Kristopher Da Graca]]
+| {{SE-VLAG}} [[IK Sirius FK]]
+| Onbekend
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Guus Hupperts]]
+| Onbekend
+| Transfervrij
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Yannick Leliendal]]
+| {{NL-VLAG}} [[TOP Oss]]
+| Verhuurd
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Danny Post]]
+| {{NL-VLAG}} [[Almere City FC|Almere City]]
+| Onbekend
+|-
+| {{EE-VLAG}} [[Estland|EE]]
+| [[Erik Sorga]]
+| {{SE-VLAG}} [[IFK Göteborg]]
+| Was gehuurd van {{US-VLAG}} [[D.C. United]]
+|}
+
+=== Staf ===
+{| class="wikitable" style="font-size:85%;"
+|-
+| {{NL-VLAG}} [[Jos Luhukay]]
+| hoofdtrainer
+|-
+| {{NL-VLAG}} [[Jay Driessen]]
+| assistent-trainer
+|-
+| {{NL-VLAG}} Jeroen Schepens
+| assistent-trainer
+|-
+| {{NL-VLAG}} [[John Roox]]
+| keeperstrainer
+|-
+| {{NL-VLAG}} [[Roger Reijners]]
+| trainer O21
+|-
+| {{NL-VLAG}} Roger Bongaerts
+| manager ontwikkeling & prestatie
+|-
+| {{NL-VLAG}} [[Marc van Hintum]]
+| scout
+|-
+| {{NL-VLAG}} Perrin Hendrix
+| performance coach
+|-
+| {{NL-VLAG}} Michiel de Wit
+| video-analist
+|-
+| {{NL-VLAG}} Hans Kuijpers
+| fysiotherapeut
+|-
+| {{NL-VLAG}} Falk Louwers
+| fysiotherapeut
+|-
+| {{NL-VLAG}} Rinus Louwers
+| fysiotherapeut
+|-
+| {{NL-VLAG}} Harold Kerren
+| verzorger
+|-
+| {{NL-VLAG}} Marc Prudon
+| teamarts
+|-
+| {{NL-VLAG}} Rolf Timmermans
+| teamarts
+|}
+
+== Wedstrijden ==
+=== [[Eerste divisie (voetbal Nederland)|Eerste Divisie]] ===
+{{Zie hoofdartikel|Eerste divisie 2021/22}}
+
+Speelronde 1:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />8 augustus 2021, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[NAC Breda]]
+| ruststand            =1-1
+| eindstand            =2-2
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.632
+| scheidsrechter       =Arbiter: [[Rob Dieperink|Dieperink]]
+| doelpuntenthuis      =[[Brian Koglin|Koglin]] {{Goal|21}}<br>[[Colin Rösler|Rösler]] {{Goal|58|e.d.}}
+| doelpuntenuit        ={{Goal|10}} [[Ralf Seuntjens|Seuntjens]]<br>{{Goal|90+1}} [[Boris van Schuppen|Van Schuppen]]
+| bijzonderheden       =Beperkte toeschouwerscapaciteit (max. 5.300) t.g.v. [[coronapandemie]]. Competitiedebuut [[Lukáš Zima|Zima]], [[Brian Koglin|Koglin]], [[Yannick Leliendal|Leliendal]], [[Mitchell van Rooijen|Van Rooijen]], [[Kees de Boer (voetballer)|De Boer]], [[Sven Braken|Braken]] en [[Carl Johansson (voetballer)|Johansson]] namens VVV.
+| thuisspeler1         =[[Lukáš Zima|Zima]]
+| thuisspeler2         =[[Guus Hupperts|Hupperts]] {{Wissel uit-in|46}} [[Tobias Pachonik|Pachonik]])
+| thuisspeler3         =[[Brian Koglin|Koglin]]
+| thuisspeler4         =[[Kristopher Da Graca|Da Graca]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Yannick Leliendal|Leliendal]]
+| thuisspeler6         =[[Mitchell van Rooijen|Van Rooijen]] {{Wissel uit-in|59}} [[Danny Post|Post]])
+| thuisspeler7         =[[Kees de Boer (voetballer)|De Boer]]
+| thuisspeler8         =[[Wassim Essanoussi|Essanoussi]] {{Wissel uit-in|84}} [[Stan van Dijck|Van Dijck]])
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]]
+| thuisspeler10        =[[Sven Braken|Braken]] {{Wissel uit-in|12}} [[Aaron Bastiaans|Bastiaans]])
+| thuisspeler11        =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|59}} [[Carl Johansson (voetballer)|Johansson]])
+| reservebankthuisploeg=[[Delano van Crooij|Van Crooij]], [[Jens Craenmehr|Craenmehr]], [[Joep Munsters|J. Munsters]], [[Simon Janssen|Janssen]], [[Stan Henderikx|Henderikx]], [[Levi Smans|Smans]], [[Thijme Verheijen|Verheijen]]
+| uitspeler1         =[[Nick Olij|Olij]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler2         =[[Moreno Rutten|Rutten]] {{Wissel uit-in|29}} [[Moïse Adiléhou|Adiléhou]])
+| uitspeler3         =[[Colin Rösler|Rösler]] {{Wissel uit-in|79}} [[Vieri Kotzebue|Kotzebue]])
+| uitspeler4         =[[Danny Bakker (16 januari 1995)|Bakker]]
+| uitspeler5         =[[Jethro Mashart|Mashart]]
+| uitspeler6         =[[Thom Haye|Haye]]
+| uitspeler7         =[[Odysseus Velanas|Velanas]]
+| uitspeler8         =[[Yassine Azzagari|Azzagari]]
+| uitspeler9         =[[DJ Buffonge|Buffonge]] {{Wissel uit-in|62}} [[Ayouba Kosiah|Kosiah]])
+| uitspeler10        =[[Ralf Seuntjens|Seuntjens]]
+| uitspeler11        =[[Pjotr Kestens|Kestens]] {{Wissel uit-in|79}} [[Boris van Schuppen|Van Schuppen]])
+| reservebankuitploeg=[[Pepijn van de Merbel|Van de Merbel]], [[Luc Marijnissen|Marijnissen]], [[Milan Vanacker|Vanacker]], [[Sabir Agougil|Agougil]], [[Quincy Tavares|Tavares]]
+}}
+
+Speelronde 2:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />13 augustus 2021, 20:00
+| thuisploeg           =[[TOP Oss]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =2-1
+| stadion              =[[Frans Heesenstadion]], [[Oss]]
+| toeschouwers         =1.430
+| scheidsrechter       =Arbiter: [[Ingmar Oostrom|Oostrom]]
+| doelpuntenthuis      =[[Justin Mathieu|Mathieu]] {{Goal|61}}<br>[[Stephen Buyl|Buyl]] {{Goal|90+2}}
+| doelpuntenuit        ={{Goal|89|e.d.}} [[Jan Lammers (voetballer)|Lammers]]
+| bijzonderheden       =Competitiedebuut [[Thijme Verheijen|Verheijen]] en [[Levi Smans|Smans]].
+| thuisspeler1         =[[Norbert Alblas|Alblas]]
+| thuisspeler2         =[[Trevor David|David]]
+| thuisspeler3         =[[Lorenzo Piqué|Piqué]]
+| thuisspeler4         =[[Jan Lammers (voetballer)|Lammers]]
+| thuisspeler5         =[[Nicolas Abdat|Abdat]] {{Wissel uit-in|90+3}} [[Niels Fleuren|Fleuren]])
+| thuisspeler6         =[[Rick Stuy van den Herik|Stuy van den Herik]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Joshua Sanches|Sanches]]
+| thuisspeler8         =[[Lion Kaak|Kaak]]
+| thuisspeler9         =[[Justin Mathieu|Mathieu]] {{Wissel uit-in|82}} [[Stephen Buyl|Buyl]] {{Gele kaart|90+3|90+3}})
+| thuisspeler10        =[[Kyvon Leidsman|Leidsman]] {{Wissel uit-in|46}} [[Kay Tejan|Tejan]])
+| thuisspeler11        =[[Jearl Margaritha|Margaritha]] {{Wissel uit-in|86}} [[Richonell Margaret|Margaret]])
+| reservebankthuisploeg=[[Bodhi Prinssen|Prinssen]], [[Lars van Meurs|Van Meurs]], [[Ilounga Pata|Pata]], [[Dean Guezen|Guezen]], [[Grad Damen (voetballer)|Damen]], [[Mees Gootjes|Gootjes]], [[Sekou Sylla|Sylla]], [[Giovanni Büttner|Büttner]]
+| uitspeler1         =[[Lukáš Zima|Zima]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]]
+| uitspeler3         =[[Brian Koglin|Koglin]]
+| uitspeler4         =[[Kristopher Da Graca|Da Graca]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5         =[[Simon Janssen|Janssen]] {{Wissel uit-in|83}} [[Stan van Dijck|Van Dijck]])
+| uitspeler6         =[[Mitchell van Rooijen|Van Rooijen]] {{Wissel uit-in|74}} [[Danny Post|Post]] {{Gele kaart|90+4|90+4}})
+| uitspeler7         =[[Kees de Boer (voetballer)|De Boer]]
+| uitspeler8         =[[Wassim Essanoussi|Essanoussi]] {{Wissel uit-in|83}} [[Aaron Bastiaans|Bastiaans]])
+| uitspeler9         =[[Yahcuroo Roemer|Roemer]]
+| uitspeler10        =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|63}} [[Levi Smans|Smans]])
+| uitspeler11        =[[Thijme Verheijen|Verheijen]] {{Wissel uit-in|74}} [[Carl Johansson (voetballer)|Johansson]])
+| reservebankuitploeg=[[Delano van Crooij|Van Crooij]], [[Jens Craenmehr|Craenmehr]], [[Stan Henderikx|Henderikx]], [[Yannick Leliendal|Leliendal]], [[Joep Munsters|J. Munsters]], [[Guus Hupperts|Hupperts]]
+}}
+
+Speelronde 3:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />21 augustus 2021, 16:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Almere City FC]]
+| ruststand            =1-1
+| eindstand            =2-1
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.832
+| scheidsrechter       =Arbiter: [[Jeroen Manschot|Manschot]]
+| doelpuntenthuis      =[[Erik Sorga|Sorga]] {{Goal|45+3}}<br>[[Erik Sorga|Sorga]] {{Goal|53}}
+| doelpuntenuit        ={{Goal|3}} [[Lance Duijvestijn|Duijvestijn]]
+| bijzonderheden       =Beperkte toeschouwerscapaciteit (max. 5.300) t.g.v. [[coronapandemie]]. Competitiedebuut [[Erik Sorga|Sorga]] en [[Joep Munsters|J. Munsters]] namens VVV.
+| thuisspeler1         =[[Lukáš Zima|Zima]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]]
+| thuisspeler3         =[[Brian Koglin|Koglin]]
+| thuisspeler4         =[[Kristopher Da Graca|Da Graca]]
+| thuisspeler5         =[[Simon Janssen|Janssen]]
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|82}} [[Tristan Dekker|Dekker]])
+| thuisspeler7         =[[Kees de Boer (voetballer)|De Boer]] {{Gele kaart|27|27}} {{Wissel uit-in|31}} [[Joep Munsters|J. Munsters]])
+| thuisspeler8         =[[Wassim Essanoussi|Essanoussi]] {{Wissel uit-in|61}} [[Levi Smans|Smans]])
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|82}} [[Carl Johansson (voetballer)|Johansson]])
+| thuisspeler10        =[[Erik Sorga|Sorga]]
+| thuisspeler11        =[[Joeri Schroijen|Schroijen]] {{Gele kaart|24|24}} {{Wissel uit-in|46}} [[Aaron Bastiaans|Bastiaans]] {{Gele kaart|90+1|90+1}})
+| reservebankthuisploeg=[[Delano van Crooij|Van Crooij]], [[Bram Verbong|Verbong]], [[Stan van Dijck|Van Dijck]], [[Stan Henderikx|Henderikx]], [[Yannick Leliendal|Leliendal]], [[Mitchell van Rooijen|Van Rooijen]], [[Thijme Verheijen|Verheijen]]
+| uitspeler1         =[[Michael Woud|Woud]]
+| uitspeler2         =[[Bram van Vlerken|Van Vlerken]]
+| uitspeler3         =[[Ramon Leeuwin|Leeuwin]]
+| uitspeler4         =[[Daniël Breedijk|Breedijk]]
+| uitspeler5         =[[Thibaut Lesquoy|Lesquoy]]
+| uitspeler6         =[[Ryan Koolwijk|Koolwijk]] {{Wissel uit-in|78}} [[Stije Resink|Resink]])
+| uitspeler7         =[[Tim Receveur|Receveur]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler8         =[[Lance Duijvestijn|Duijvestijn]] {{Gele kaart|66|66}}
+| uitspeler9         =[[Ilias Alhaft|Alhaft]] {{Wissel uit-in|78}} [[Steve Tunga|Tunga]])
+| uitspeler10        =[[Maarten Pouwels|Pouwels]] {{Wissel uit-in|71}} [[Jonas Arweiler|Arweiler]])
+| uitspeler11        =[[Oussama Bouyaghlafen|Bouyaghlafen]] {{Wissel uit-in|61}} [[Bradly van Hoeven|Van Hoeven]])
+| reservebankuitploeg=[[Stijn Keller|Keller]], [[Frederik Helstrup|Helstrup]], [[Jeffry Puriel|Puriel]]
+}}
+
+Speelronde 4:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />27 augustus 2021, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Jong AZ]]
+| ruststand            =0-0
+| eindstand            =0-1
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.788
+| scheidsrechter       =Arbiter: [[Robin Gansner|Gansner]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|72}} [[Fedde de Jong|De Jong]]
+| bijzonderheden       =Beperkte toeschouwerscapaciteit (max. 5.300) t.g.v. [[coronapandemie]].
+| thuisspeler1         =[[Lukáš Zima|Zima]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]]
+| thuisspeler3         =[[Kristopher Da Graca|Da Graca]]
+| thuisspeler4         =[[Brian Koglin|Koglin]]
+| thuisspeler5         =[[Simon Janssen|Janssen]]
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Joep Munsters|J. Munsters]] {{Wissel uit-in|75}} [[Stan van Dijck|Van Dijck]])
+| thuisspeler8         =[[Levi Smans|Smans]] {{Wissel uit-in|66}} [[Wassim Essanoussi|Essanoussi]])
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]]
+| thuisspeler10        =[[Erik Sorga|Sorga]]
+| thuisspeler11        =[[Aaron Bastiaans|Bastiaans]] {{Gele kaart|30|30}} {{Wissel uit-in|66}} [[Joeri Schroijen|Schroijen]])
+| reservebankthuisploeg=[[Delano van Crooij|Van Crooij]], [[Bram Verbong|Verbong]], [[Yannick Leliendal|Leliendal]], [[Kees de Boer (voetballer)|De Boer]], [[Carl Johansson (voetballer)|Johansson]], [[Mitchell van Rooijen|Van Rooijen]], [[Thijme Verheijen|Verheijen]], [[Guus Hupperts|Hupperts]]
+| uitspeler1         =[[Sem Westerveld|Westerveld]] {{Gele kaart|90+1|90+1}}
+| uitspeler2         =[[Joey Jacobs|Jacobs]]
+| uitspeler3         =[[Sem Dirks|Dirks]] {{Gele kaart|40|40}}
+| uitspeler4         =[[Tijs Velthuis|Velthuis]]
+| uitspeler5         =[[Maxim Dekker|Dekker]] {{Wissel uit-in|73}} [[Robin Lathouwers|Lathouwers]])
+| uitspeler6         =[[Peer Koopmeiners|P. Koopmeiners]]
+| uitspeler7         =[[Zico Buurmeester|Buurmeester]]
+| uitspeler8         =[[Mohamed Taabouni|Taabouni]]
+| uitspeler9         =[[Iman Griffith|Griffith]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|74}} [[Richard Sedláček|Sedláček]] {{Gele kaart|87|87}})
+| uitspeler10        =[[Yusuf Barası|Barası]] {{Wissel uit-in|85}} [[Ricuenio Kewal|Kewal]])
+| uitspeler11        =[[Fedde de Jong|De Jong]]
+| reservebankuitploeg=[[Daniël Deen|Deen]], [[Fons Gemmel|Gemmel]], [[Misha Engel|Engel]], [[Bram Franken|Franken]], [[Viktor Christiansson|Christiansson]]
+}}
+
+Speelronde 5:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />5 september 2021, 20:00
+| thuisploeg           =[[FC Dordrecht]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =0-1
+| stadion              =[[Riwal Hoogwerkers Stadion]], [[Dordrecht]]
+| toeschouwers         =1.258
+| scheidsrechter       =Arbiter: [[Alex Bos|Bos]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|43}} [[Levi Smans|Smans]]
+| bijzonderheden       =
+| thuisspeler1         =[[Liam Bossin|Bossin]]
+| thuisspeler2         =[[Ruggero Mannes|Mannes]] {{Wissel uit-in|84}} [[Alessio Miceli|Miceli]])
+| thuisspeler3         =[[Toine van Huizen|Van Huizen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4         =[[Jop van der Avert|Van der Avert]] {{Gele kaart|59|59}}
+| thuisspeler5         =[[Mauro Savastano|Savastano]]
+| thuisspeler6         =[[Tim Hölscher|Hölscher]] {{Gele kaart|56|56}}
+| thuisspeler7         =[[José Pascual Alba Seva|Pascu]] {{Wissel uit-in|61}} [[Jacky Donkor|Donkor]] {{Gele kaart|89|89}})
+| thuisspeler8         =[[Emir Biberoğlu|Biberoğlu]] {{Wissel uit-in|77}} [[Anouar El Azzouzi|El Azzouzi]])
+| thuisspeler9         =[[Nikolas Agrafiotis|Agrafiotis]]
+| thuisspeler10        =[[Jari Schuurman|Schuurman]]
+| thuisspeler11        =[[Stijn Meijer|Meijer]]
+| reservebankthuisploeg=[[Ayoub Hamdani|Hamdani]], Koorevaar, [[Devon Koswal|Koswal]], [[Jurian Hobbel|Hobbel]], [[Seydine N'Diaye|N'Diaye]], [[Bradley Vliet|Vliet]], [[Nikki Baggerman|Baggerman]], [[Jerailly Wielzen|Wielzen]], [[Mathis Suray|Suray]]
+| uitspeler1         =[[Lukáš Zima|Zima]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]]
+| uitspeler3         =[[Brian Koglin|Koglin]]
+| uitspeler4         =[[Kristopher Da Graca|Da Graca]]
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|54}} [[Tristan Dekker|Dekker]])
+| uitspeler7         =[[Joep Munsters|J. Munsters]]
+| uitspeler8         =[[Levi Smans|Smans]] {{Wissel uit-in|67}} [[Guus Hupperts|Hupperts]] {{Gele kaart|71|71}})
+| uitspeler9         =[[Yahcuroo Roemer|Roemer]]
+| uitspeler10        =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|86}} [[Stan van Dijck|Van Dijck]])
+| uitspeler11        =[[Aaron Bastiaans|Bastiaans]] {{Wissel uit-in|86}} [[Carl Johansson (voetballer)|Johansson]])
+| reservebankuitploeg=[[Delano van Crooij|Van Crooij]], [[Bram Verbong|Verbong]], [[Yannick Leliendal|Leliendal]], [[Kees de Boer (voetballer)|De Boer]], [[Wassim Essanoussi|Essanoussi]], [[Thijme Verheijen|Verheijen]]
+}}
+
+Speelronde 6:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />10 september 2021, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Den Bosch]]
+| ruststand            =0-0
+| eindstand            =2-1
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.668
+| scheidsrechter       =Arbiter: [[Kevin Blom|Blom]]
+| doelpuntenthuis      =[[Yahcuroo Roemer|Roemer]] {{Goal|87}}<br>[[Brian Koglin|Koglin]] {{Goal|90}}
+| doelpuntenuit        ={{Goal|67}} [[Roy Kuijpers|Kuijpers]]
+| bijzonderheden       =Beperkte toeschouwerscapaciteit (max. 5.300) t.g.v. [[coronapandemie]].
+| thuisspeler1         =[[Lukáš Zima|Zima]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]]
+| thuisspeler3         =[[Brian Koglin|Koglin]]
+| thuisspeler4         =[[Kristopher Da Graca|Da Graca]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Simon Janssen|Janssen]]
+| thuisspeler6         =[[Stan van Dijck|Van Dijck]] {{Wissel uit-in|45}} [[Tristan Dekker|Dekker]])
+| thuisspeler7         =[[Joep Munsters|J. Munsters]]
+| thuisspeler8         =[[Carl Johansson (voetballer)|Johansson]] {{Wissel uit-in|72}} [[Wassim Essanoussi|Essanoussi]])
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]]
+| thuisspeler10        =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|57}} [[Erik Sorga|Sorga]])
+| thuisspeler11        =[[Aaron Bastiaans|Bastiaans]] {{Wissel uit-in|56}} [[Guus Hupperts|Hupperts]])
+| reservebankthuisploeg=[[Delano van Crooij|Van Crooij]], [[Bram Verbong|Verbong]], [[Yannick Leliendal|Leliendal]], [[Kees de Boer (voetballer)|De Boer]], [[Thijme Verheijen|Verheijen]], [[Ertan Hajdaraj|Hajdaraj]], [[Lars Nabbe|Nabbe]]
+| uitspeler1         =[[Wouter van der Steen|Van der Steen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler2         =[[Mike van Beijnen|Van Beijnen]]
+| uitspeler3         =[[Dylan Ryan|Ryan]] {{Wissel uit-in|46}} [[Victor van den Bogert|Van den Bogert]] {{Gele kaart|90|90}})
+| uitspeler4         =[[Teun van Grunsven|Van Grunsven]]
+| uitspeler5         =[[Gaston Salasiwa|Salasiwa]]
+| uitspeler6         =[[Ricardo Kip|Kip]]
+| uitspeler7         =[[Kevin Felida|Felida]]
+| uitspeler8         =[[Ryan Leijten|Leijten]]
+| uitspeler9         =[[Soufyan Ahannach|Ahannach]] {{Wissel uit-in|46}} [[Sebastiaan van Bakel|Van Bakel]])
+| uitspeler10        =[[Preben Stiers|Stiers]]
+| uitspeler11        =[[Jizz Hornkamp|Hornkamp]] {{Wissel uit-in|39}} [[Roy Kuijpers|Kuijpers]])
+| reservebankuitploeg=[[Konrad Sikking|Sikking]], [[Gijs Schalks|Schalks]], [[Jorn van Hedel|Van Hedel]], [[Linus Zimmer|Zimmer]], [[Rick Zuijderwijk|Zuijderwijk]], [[Rik Mulders|Mulders]], [[Mohamed Berte|Berte]]
+}}
+
+Speelronde 7:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />17 september 2021, 20:00
+| thuisploeg           =[[FC Volendam]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-1
+| eindstand            =2-1
+| stadion              =[[Kras Stadion]], [[Volendam]]
+| toeschouwers         =3.687
+| scheidsrechter       =Arbiter: [[Marc Nagtegaal|Nagtegaal]]
+| doelpuntenthuis      =[[Robert Mühren|Mühren]] {{Goal|14}}<br>[[Boy Deul|Deul]] {{Goal|48}}
+| doelpuntenuit        ={{Goal|22}} [[Tristan Dekker|Dekker]]
+| bijzonderheden       =Competitiedebuut [[Ertan Hajdaraj|Hajdaraj]].
+| thuisspeler1         =[[Barry Lauwers|Lauwers]]
+| thuisspeler2         =[[Denso Kasius|Kasius]]
+| thuisspeler3         =[[Brian Plat|B. Plat]]
+| thuisspeler4         =[[Damon Mirani|Mirani]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[John Hilton (voetballer)|Hilton]] {{Wissel uit-in|79}} [[Mike Eerdhuijzen|Eerdhuijzen]])
+| thuisspeler6         =[[Alex Plat|A. Plat]] {{Wissel uit-in|66}} [[Samir Ben Sallam|Ben Sallam]])
+| thuisspeler7         =[[Calvin Twigt|Twigt]]
+| thuisspeler8         =[[Boy Deul|Deul]] {{Wissel uit-in|80}} [[Joey Antonioli|Antonioli]])
+| thuisspeler9         =[[Jordi Blom|Blom]] {{Wissel uit-in|80}} [[Martijn Kaars|Kaars]])
+| thuisspeler10        =[[Robert Mühren|Mühren]]
+| thuisspeler11        =[[Gaetano Oristanio|Oristanio]] {{Wissel uit-in|61}} [[Ibrahim El Kadiri|El Kadiri]])
+| reservebankthuisploeg=[[Dion Vlak|Vlak]], [[Milan de Haan|De Haan]], [[Jim Beers|Beers]], [[Dyllandro Panka|Panka]], [[Achraf Douiri|Douiri]]
+| uitspeler1         =[[Lukáš Zima|Zima]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]]
+| uitspeler3         =[[Brian Koglin|Koglin]]
+| uitspeler4         =[[Kristopher Da Graca|Da Graca]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Joep Munsters|J. Munsters]] {{Wissel uit-in|62}} [[Joeri Schroijen|Schroijen]])
+| uitspeler7         =[[Tristan Dekker|Dekker]] {{Wissel uit-in|83}} [[Ertan Hajdaraj|Hajdaraj]])
+| uitspeler8         =[[Aaron Bastiaans|Bastiaans]]
+| uitspeler9         =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|46}} [[Guus Hupperts|Hupperts]])
+| uitspeler10        =[[Erik Sorga|Sorga]] {{Wissel uit-in|62}} [[Kees de Boer (voetballer)|De Boer]])
+| uitspeler11        =[[Carl Johansson (voetballer)|Johansson]] {{Wissel uit-in|70}} [[Wassim Essanoussi|Essanoussi]])
+| reservebankuitploeg=[[Delano van Crooij|Van Crooij]], [[Bram Verbong|Verbong]], [[Stan Henderikx|Henderikx]], [[Yannick Leliendal|Leliendal]], [[Ian Hussein Ngobi|Ngobi]], [[Jonas Theuerzeit|Theuerzeit]]
+}}
+
+Speelronde 8:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />24 september 2021, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Helmond Sport]]
+| ruststand            =0-0
+| eindstand            =1-0
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =5.212
+| scheidsrechter       =Arbiter: [[Clay Ruperti|Ruperti]]
+| doelpuntenthuis      =[[Wassim Essanoussi|Essanoussi]] {{Goal|90}}
+| doelpuntenuit        =
+| bijzonderheden       =Beperkte toeschouwerscapaciteit (max. 5.300) t.g.v. [[coronapandemie]].
+| thuisspeler1         =[[Lukáš Zima|Zima]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]]
+| thuisspeler3         =[[Brian Koglin|Koglin]] {{Gele kaart|77|77}}
+| thuisspeler4         =[[Kristopher Da Graca|Da Graca]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Simon Janssen|Janssen]]
+| thuisspeler6         =[[Joep Munsters|J. Munsters]] {{Wissel uit-in|64}} [[Kees de Boer (voetballer)|De Boer]])
+| thuisspeler7         =[[Tristan Dekker|Dekker]]
+| thuisspeler8         =[[Levi Smans|Smans]] {{Wissel uit-in|65}} [[Wassim Essanoussi|Essanoussi]])
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]]
+| thuisspeler10        =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|46}} [[Erik Sorga|Sorga]])
+| thuisspeler11        =[[Aaron Bastiaans|Bastiaans]] {{Wissel uit-in|78}} [[Carl Johansson (voetballer)|Johansson]])
+| reservebankthuisploeg=[[Delano van Crooij|Van Crooij]], [[Bram Verbong|Verbong]], [[Stan Henderikx|Henderikx]], [[Yannick Leliendal|Leliendal]], [[Ertan Hajdaraj|Hajdaraj]], [[Thijme Verheijen|Verheijen]], [[Jonas Theuerzeit|Theuerzeit]], [[Guus Hupperts|Hupperts]]
+| uitspeler1         =[[Mike Havekotte|Havekotte]] {{Gele kaart|39|39}}
+| uitspeler2         =[[Boyd Reith|Reith]]
+| uitspeler3         =[[Maxime De Bie|De Bie]]
+| uitspeler4         =[[Robin van der Meer|Van der Meer]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5         =[[Dean van der Sluys|Van der Sluys]] {{Gele kaart|18|18}} {{Wissel uit-in|46}} [[Bryan Van Hove|Van Hove]])
+| uitspeler6         =[[Jellert Van Landschoot|Van Landschoot]]
+| uitspeler7         =[[Jarno Lion|Lion]]
+| uitspeler8         =[[Sander Vereijken|Vereijken]]
+| uitspeler9         =[[Arno Van Keilegom|Van Keilegom]] {{Wissel uit-in|61}} [[Dylan Seys|Seys]])
+| uitspeler10        =[[Jelle Goselink|Goselink]] {{Wissel uit-in|85}} [[Jessy Hendrikx|Hendrikx]])
+| uitspeler11        =[[Jules Houttequiet|Houttequiet]] {{Wissel uit-in|66}} [[Gaétan Bosiers|Bosiers]])
+| reservebankuitploeg=[[Robin Mantel|Mantel]], [[Ahmed Azmi|Azmi]], [[Ilias Breugelmans|Breugelmans]], [[Paul Fosu-Mensah|Fosu-Mensah]], [[Kevin Bukusu|Bukusu]]
+}}
+
+Speelronde 9:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />1 oktober 2021, 20:00
+| thuisploeg           =[[Jong PSV]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =2-0
+| eindstand            =2-1
+| stadion              =[[PSV Campus De Herdgang]], [[Eindhoven]]
+| toeschouwers         =911
+| scheidsrechter       =Arbiter: [[Robin Hensgens|Hensgens]]
+| doelpuntenthuis      =[[Johan Bakayoko|Bakayoko]] {{Goal|24}}<br>[[Maximiliano Romero|Romero]] {{Goal|44|pen.}}
+| doelpuntenuit        ={{Goal|46}} [[Erik Sorga|Sorga]]
+| bijzonderheden       =
+| thuisspeler1         =[[Vincent Müller|Müller]]
+| thuisspeler2         =[[Nathan Markelo|Markelo]] {{Wissel uit-in|60}} [[Livano Comenencia|Comenencia]])
+| thuisspeler3         =[[Emmanuel van de Blaak|Van de Blaak]]
+| thuisspeler4         =[[Luis Felipe|Felipe]] {{Wissel uit-in|60}} [[Jenson Seelt|Seelt]])
+| thuisspeler5         =[[Dennis Vos|Vos]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|79|79}}
+| thuisspeler6         =[[Mathijs Tielemans|Tielemans]] {{Wissel uit-in|68}} [[Dante Sealy|Sealy]])
+| thuisspeler7         =[[Emmanuel Matuta|Matuta]]
+| thuisspeler8         =[[Mathias Kjølø|Kjølø]] {{Wissel uit-in|90+1}} [[Fedde Leysen|Leysen]])
+| thuisspeler9         =[[Johan Bakayoko|Bakayoko]]
+| thuisspeler10        =[[Maximiliano Romero|Romero]] {{Wissel uit-in|46}} [[Ismael Saibari|Saibari]])
+| thuisspeler11        =[[Cheick Touré|Touré]]
+| reservebankthuisploeg=[[Aron van Lare|Van Lare]], [[Tyrick Bodak|Bodak]], [[Koen Jansen (voetballer)|Jansen]], [[Yunus Bahadır|Bahadır]], [[Simon Colyn|Colyn]], [[Damian Timan|Timan]], [[Mohamed Nassoh|Nassoh]]
+| uitspeler1         =[[Lukáš Zima|Zima]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]]
+| uitspeler3         =[[Kristopher Da Graca|Da Graca]] {{Wissel uit-in|33}} [[Mitchell van Rooijen|Van Rooijen]])
+| uitspeler4         =[[Brian Koglin|Koglin]]
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|76}} [[Kees de Boer (voetballer)|De Boer]])
+| uitspeler7         =[[Tristan Dekker|Dekker]]
+| uitspeler8         =[[Levi Smans|Smans]] {{Gele kaart|62|62}}
+| uitspeler9         =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|62}} [[Wassim Essanoussi|Essanoussi]])
+| uitspeler10        =[[Erik Sorga|Sorga]] {{Gele kaart|58|58}} {{Wissel uit-in|76}} [[Ertan Hajdaraj|Hajdaraj]])
+| uitspeler11        =[[Aaron Bastiaans|Bastiaans]] {{Wissel uit-in|46}} [[Carl Johansson (voetballer)|Johansson]])
+| reservebankuitploeg=[[Delano van Crooij|Van Crooij]], [[Bram Verbong|Verbong]], [[Joep Munsters|J. Munsters]], [[Yannick Leliendal|Leliendal]], [[Joeri Schroijen|Schroijen]], [[Thijme Verheijen|Verheijen]], [[Guus Hupperts|Hupperts]]
+}}
+
+Speelronde 10:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />9 oktober 2021, 16:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[MVV Maastricht]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.024
+| scheidsrechter       =Arbiter: [[Richard Martens|Martens]]
+| doelpuntenthuis      =[[Tristan Dekker|Dekker]] {{Goal|40}}<br>[[Carl Johansson (voetballer)|Johansson]] {{Goal|88}}
+| doelpuntenuit        =
+| bijzonderheden       =Verplaatst: oorspronkelijke datum zondag 10 oktober 2021, 12:15.
+| thuisspeler1         =[[Lukáš Zima|Zima]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]]
+| thuisspeler3         =[[Tristan Dekker|Dekker]]
+| thuisspeler4         =[[Brian Koglin|Koglin]]
+| thuisspeler5         =[[Simon Janssen|Janssen]]
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|21|21}}
+| thuisspeler7         =[[Wassim Essanoussi|Essanoussi]] {{Wissel uit-in|62}} [[Mitchell van Rooijen|Van Rooijen]])
+| thuisspeler8         =[[Levi Smans|Smans]] {{Wissel uit-in|46}} [[Carl Johansson (voetballer)|Johansson]])
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|85}} [[Aaron Bastiaans|Bastiaans]])
+| thuisspeler10        =[[Sven Braken|Braken]] {{Wissel uit-in|46}} [[Ertan Hajdaraj|Hajdaraj]])
+| thuisspeler11        =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|63}} [[Kees de Boer (voetballer)|De Boer]])
+| reservebankthuisploeg=[[Delano van Crooij|Van Crooij]], [[Bram Verbong|Verbong]], [[Joep Munsters|J. Munsters]], [[Yannick Leliendal|Leliendal]], [[Kristopher Da Graca|Da Graca]], [[Thijme Verheijen|Verheijen]], [[Guus Hupperts|Hupperts]]
+| uitspeler1         =[[Thijmen Nijhuis|Nijhuis]]
+| uitspeler2         =[[Clint Essers|Essers]]
+| uitspeler3         =[[Allan Delferriere|Delferriere]] {{Wissel uit-in|66}} [[Rico Zeegers|R. Zeegers]])
+| uitspeler4         =[[Matteo Waem|Waem]]
+| uitspeler5         =[[Leroy Labylle|Labylle]] {{Wissel uit-in|81}} [[Adam Mami|Mami]])
+| uitspeler6         =[[Nicky Souren|Souren]] {{Wissel uit-in|81}} [[Marko Kleinen|Kleinen]])
+| uitspeler7         =[[Orhan Džepar|Džepar]] {{Gele kaart|39|39}}
+| uitspeler8         =[[Roland Alberg|Alberg]] {{Wissel uit-in|66}} [[Keone Maho|Maho]])
+| uitspeler9         =[[Sven Blummel|Blummel]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler10        =[[Mitchy Ntelo|Ntelo]] {{Wissel uit-in|66}} [[Marciano Aziz|Aziz]])
+| uitspeler11        =[[Mart Remans|Remans]]
+| reservebankuitploeg=[[Romain Matthys|Matthys]], [[Joshua Wehking|Wehking]], [[Simon Libert|Libert]], [[Saul Penders|Penders]], [[Bob Nijsten|Nijsten]], [[Milo Delrock|Delrock]]
+}}
+
+Speelronde 11:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />15 oktober 2021, 20:00
+| thuisploeg           =[[Excelsior Rotterdam|Excelsior]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =3-0
+| stadion              =[[Van Donge & De Roo Stadion]], [[Rotterdam]]
+| toeschouwers         =2.734
+| scheidsrechter       =Arbiter: [[Rob Dieperink|Dieperink]]
+| doelpuntenthuis      =[[Reuven Niemeijer|Niemeijer]] {{Goal|45}}<br>[[Reuven Niemeijer|Niemeijer]] {{Goal|53}}<br>[[Thijs Dallinga|Dallinga]] {{Goal|57}}
+| doelpuntenuit        =
+| bijzonderheden       =250e officiële wedstrijd [[Danny Post|Post]] namens VVV.
+| thuisspeler1         =[[Stijn van Gassel|Van Gassel]]
+| thuisspeler2         =[[Siebe Horemans|Horemans]]
+| thuisspeler3         =[[Sven Nieuwpoort|Nieuwpoort]] {{Gele kaart|13|13}}
+| thuisspeler4         =[[Redouan El Yaakoubi|El Yaakoubi]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Abdallah Aberkane|Aberkane]] {{Wissel uit-in|88}} [[Noa Dundas|Dundas]])
+| thuisspeler6         =[[Mats Wieffer|Wieffer]]
+| thuisspeler7         =[[Reuven Niemeijer|Niemeijer]]
+| thuisspeler8         =[[Joshua Eijgenraam|Eijgenraam]] {{Wissel uit-in|88}} [[Michael Chacón|Chacón]])
+| thuisspeler9         =[[Marouan Azarkan|Azarkan]] {{Wissel uit-in|77}} [[Modeste Duku|Duku]])
+| thuisspeler10        =[[Thijs Dallinga|Dallinga]] {{Wissel uit-in|84}} [[Hugo Botermans|Botermans]])
+| thuisspeler11        =[[Julian Baas|Baas]]
+| reservebankthuisploeg=[[Bo Geens|Geens]], [[Pascal Kuiper|Kuiper]], [[Nikita Vlasenko|Vlasenko]], [[Jaimy Buter|Buter]], [[Couhaib Driouech|Driouech]]
+| uitspeler1         =[[Lukáš Zima|Zima]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]]
+| uitspeler3         =[[Tristan Dekker|Dekker]]
+| uitspeler4         =[[Brian Koglin|Koglin]] {{Gele kaart|80|80}}
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|44|44}} {{Wissel uit-in|67}} [[Mitchell van Rooijen|Van Rooijen]])
+| uitspeler7         =[[Wassim Essanoussi|Essanoussi]]
+| uitspeler8         =[[Levi Smans|Smans]]
+| uitspeler9         =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|46}} [[Carl Johansson (voetballer)|Johansson]])
+| uitspeler10        =[[Sven Braken|Braken]] {{Wissel uit-in|67}} [[Erik Sorga|Sorga]])
+| uitspeler11        =[[Joeri Schroijen|Schroijen]]
+| reservebankuitploeg=[[Delano van Crooij|Van Crooij]], [[Bram Verbong|Verbong]], [[Kristopher Da Graca|Da Graca]], [[Joep Munsters|J. Munsters]], [[Yannick Leliendal|Leliendal]], [[Kees de Boer (voetballer)|De Boer]], [[Ertan Hajdaraj|Hajdaraj]], [[Guus Hupperts|Hupperts]], [[Aaron Bastiaans|Bastiaans]]
+}}
+
+Speelronde 12:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />22 oktober 2021, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[BV De Graafschap|De Graafschap]]
+| ruststand            =0-0
+| eindstand            =1-2
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =5.657
+| scheidsrechter       =Arbiter: [[Martin Pérez|Pérez]]
+| doelpuntenthuis      =[[Sven Braken|Braken]] {{Goal|57}}
+| doelpuntenuit        ={{Goal|52}} [[Giovanni Korte|Korte]]<br>{{Goal|62}} [[Jasper van Heertum|Van Heertum]]
+| bijzonderheden       =
+| thuisspeler1         =[[Lukáš Zima|Zima]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]]
+| thuisspeler3         =[[Tristan Dekker|Dekker]]
+| thuisspeler4         =[[Brian Koglin|Koglin]]
+| thuisspeler5         =[[Simon Janssen|Janssen]] {{Gele kaart|61|61}}
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|75}} [[Mitchell van Rooijen|Van Rooijen]])
+| thuisspeler7         =[[Wassim Essanoussi|Essanoussi]] {{Wissel uit-in|46}} [[Carl Johansson (voetballer)|Johansson]])
+| thuisspeler8         =[[Kees de Boer (voetballer)|De Boer]]
+| thuisspeler9         =[[Levi Smans|Smans]] {{Wissel uit-in|79}} [[Erik Sorga|Sorga]])
+| thuisspeler10        =[[Sven Braken|Braken]] {{Wissel uit-in|78}} [[Ertan Hajdaraj|Hajdaraj]])
+| thuisspeler11        =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|75}} [[Joeri Schroijen|Schroijen]])
+| reservebankthuisploeg=[[Delano van Crooij|Van Crooij]], [[Bram Verbong|Verbong]], [[Kristopher Da Graca|Da Graca]], [[Stan van Dijck|Van Dijck]], [[Joep Munsters|J. Munsters]], [[Yannick Leliendal|Leliendal]], [[Aaron Bastiaans|Bastiaans]]
+| uitspeler1         =[[Hidde Jurjus|Jurjus]]
+| uitspeler2         =[[Julian Lelieveld|Lelieveld]]
+| uitspeler3         =[[Jasper van Heertum|Van Heertum]]
+| uitspeler4         =[[Jeffry Fortes|Fortes]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|4|4}}
+| uitspeler5         =[[Roland Baas|Baas]] {{Wissel uit-in|71}} [[Jonathan Vergara Berrio|Vergara]])
+| uitspeler6         =[[Elmo Lieftink|Lieftink]]
+| uitspeler7         =[[Rick Dekker|Dekker]]
+| uitspeler8         =[[Jesse Schuurman|Schuurman]] {{Gele kaart|77|77}}
+| uitspeler9         =[[Hicham Acheffay|Acheffay]] {{Wissel uit-in|80}} [[Danzell Gravenberch|Gravenberch]])
+| uitspeler10        =[[Devin Haen|Haen]] {{Wissel uit-in|73}} [[Johnatan Opoku|Opoku]])
+| uitspeler11        =[[Giovanni Korte|Korte]] {{Wissel uit-in|81}} [[Joey Konings|Konings]])
+| reservebankuitploeg=[[Nick van den Dam|Van den Dam]], [[Ties Wieggers|Wieggers]], [[Milan Hilderink|Hilderink]], [[Camiel Neghli|Neghli]], [[Philip Brittijn|Brittijn]], [[Ebbe Wenting|Wenting]], [[Thomas Kleinpenning|Kleinpenning]]
+}}
+
+Speelronde 13:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />29 oktober 2021, 20:00
+| thuisploeg           =[[FC Emmen]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =1-0
+| stadion              =[[De Oude Meerdijk]], [[Emmen (Drenthe)|Emmen]]
+| toeschouwers         =7.402
+| scheidsrechter       =Arbiter: [[Sander van der Eijk|Van der Eijk]]
+| doelpuntenthuis      =[[Jeredy Hilterman|Hilterman]] {{Goal|62}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[Michael Brouwer|Brouwer]]
+| thuisspeler2         =[[Arnaud Luzayadio|Luzayadio]] {{Wissel uit-in|57}} [[Joël van Kaam|Van Kaam]])
+| thuisspeler3         =[[Miguel Araujo|Araujo]]
+| thuisspeler4         =[[Jeroen Veldmate|Veldmate]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Lorenzo Burnet|Burnet]]
+| thuisspeler6         =[[Jari Vlak|Vlak]] {{Wissel uit-in|63}} [[Oussama El Azzouzi|El Azzouzi]])
+| thuisspeler7         =[[Peter van Ooijen|Van Ooijen]] {{Wissel uit-in|83}} [[Ben Scholte|Scholte]])
+| thuisspeler8         =[[Lucas Bernadou|Bernadou]]
+| thuisspeler9         =[[Rui Mendes|Mendes]] {{Wissel uit-in|84}} [[Reda Kharchouch|Kharchouch]])
+| thuisspeler10        =[[Jeredy Hilterman|Hilterman]]
+| thuisspeler11        =[[Jasin-Amin Assehnoun|Assehnoun]] {{Wissel uit-in|57}} [[Azzeddine Toufiqui|Toufiqui]])
+| reservebankthuisploeg=[[Kyan van Dorp|Van Dorp]], [[Indy Groothuizen|Groothuizen]], [[Mitch Apau|Apau]], [[Leonel Miguel|Miguel]], [[Keziah Veendorp|Veendorp]], [[Teun Bijleveld|Bijleveld]], [[Kian Slor|Slor]]
+| uitspeler1         =[[Lukáš Zima|Zima]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]]
+| uitspeler3         =[[Brian Koglin|Koglin]] {{Gele kaart|84|84}}
+| uitspeler4         =[[Kristopher Da Graca|Da Graca]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|79|79}}
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Tristan Dekker|Dekker]] {{Wissel uit-in|72}} [[Yannick Leliendal|Leliendal]])
+| uitspeler7         =[[Mitchell van Rooijen|Van Rooijen]] {{Wissel uit-in|79}} [[Erik Sorga|Sorga]])
+| uitspeler8         =[[Kees de Boer (voetballer)|De Boer]] {{Wissel uit-in|81}} [[Stan van Dijck|Van Dijck]])
+| uitspeler9         =[[Yahcuroo Roemer|Roemer]]
+| uitspeler10        =[[Sven Braken|Braken]] {{Wissel uit-in|79}} [[Ertan Hajdaraj|Hajdaraj]])
+| uitspeler11        =[[Carl Johansson (voetballer)|Johansson]] {{Wissel uit-in|72}} [[Levi Smans|Smans]])
+| reservebankuitploeg=[[Delano van Crooij|Van Crooij]], [[Bram Verbong|Verbong]], [[Joep Munsters|J. Munsters]], [[Joeri Schroijen|Schroijen]], [[Wassim Essanoussi|Essanoussi]], [[Aaron Bastiaans|Bastiaans]]
+}}
+
+Speelronde 14:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />5 november 2021, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Jong Ajax]]
+| ruststand            =0-1
+| eindstand            =1-3
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.777
+| scheidsrechter       =Arbiter: [[Robin Gansner|Gansner]]
+| doelpuntenthuis      =[[Mitchell van Rooijen|Van Rooijen]] {{Goal|53}}
+| doelpuntenuit        ={{Goal|4}} [[Kenneth Taylor (voetballer)|Taylor]]<br>{{Goal|62}} [[Naci Ünüvar|Ünüvar]]<br>{{Goal|72|pen.}} [[Danilo Pereira da Silva|Danilo]]
+| bijzonderheden       =
+| thuisspeler1         =[[Lukáš Zima|Zima]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]] {{Gele kaart|71|71}}
+| thuisspeler3         =[[Tristan Dekker|Dekker]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|67}} [[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]])
+| thuisspeler4         =[[Brian Koglin|Koglin]] {{Gele kaart|66|66}}
+| thuisspeler5         =[[Yannick Leliendal|Leliendal]] {{Wissel uit-in|46}} [[Carl Johansson (voetballer)|Johansson]])
+| thuisspeler6         =[[Simon Janssen|Janssen]]
+| thuisspeler7         =[[Mitchell van Rooijen|Van Rooijen]]
+| thuisspeler8         =[[Kees de Boer (voetballer)|De Boer]]
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]]
+| thuisspeler10        =[[Sven Braken|Braken]]
+| thuisspeler11        =[[Levi Smans|Smans]] {{Wissel uit-in|46}} [[Wassim Essanoussi|Essanoussi]])
+| reservebankthuisploeg=[[Delano van Crooij|Van Crooij]] {{Gele kaart|90+5|90+5}}, [[Bram Verbong|Verbong]], [[Stan van Dijck|Van Dijck]], [[Ertan Hajdaraj|Hajdaraj]], [[Joeri Schroijen|Schroijen]], [[Joep Munsters|J. Munsters]], [[Thijme Verheijen|Verheijen]], [[Aaron Bastiaans|Bastiaans]], [[Erik Sorga|Sorga]]
+| uitspeler1         =[[Jay Gorter|Gorter]] {{Gele kaart|87|87}}
+| uitspeler2         =[[Devyne Rensch|Rensch]] {{rode kaart|2|85|86}}
+| uitspeler3         =[[Enric Llansana|Llansana]]
+| uitspeler4         =[[Nordin Musampa|Musampa]]
+| uitspeler5         =[[Anass Salah-Eddine|Salah-Eddine]] {{Wissel uit-in|78}} [[Terrence Douglas|Douglas]] {{Gele kaart|90+5|90+5}})
+| uitspeler6         =[[Kenneth Taylor (voetballer)|Taylor]]
+| uitspeler7         =[[Victor Jensen|Jensen]]
+| uitspeler8         =[[Youri Regeer|Regeer]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler9         =[[Sontje Hansen|Hansen]] {{Wissel uit-in|61}} [[Christian Rasmussen|Rasmussen]])
+| uitspeler10        =[[Danilo Pereira da Silva|Danilo]] {{Wissel uit-in|78}} [[Max de Waal|De Waal]])
+| uitspeler11        =[[Naci Ünüvar|Ünüvar]] {{Wissel uit-in|87}} [[Liam van Gelderen|Van Gelderen]])
+| reservebankuitploeg=[[Joey Roggeveen|Roggeveen]], [[Kian Fitz-Jim|Fitz-Jim]], [[Giovanni Manson Ribeiro|Giovanni]], [[Donny Warmerdam|Warmerdam]]
+}}
+
+Speelronde 15:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />14 november 2021, 16:45
+| thuisploeg           =[[ADO Den Haag]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[Cars Jeans Stadion]], [[Den Haag]]
+| toeschouwers         =0
+| scheidsrechter       =Arbiter: [[Richard Martens|Martens]]
+| doelpuntenthuis      =[[Sem Steijn|Steijn]] {{Goal|4}}<br>[[Thomas Verheydt|Verheydt]] {{Goal|66|pen.}}
+| doelpuntenuit        =
+| bijzonderheden       =Geen toeschouwers toegelaten t.g.v. nieuwe maatregelen [[coronapandemie]].
+| thuisspeler1         =[[Luuk Koopmans|Koopmans]]
+| thuisspeler2         =[[Jamal Amofa|Amofa]]
+| thuisspeler3         =[[Michael Mulder|M. Mulder]] {{Gele kaart|16|16}}
+| thuisspeler4         =[[Hervé Matthys|Matthys]]
+| thuisspeler5         =[[Jonathan Mulder|J. Mulder]]
+| thuisspeler6         =[[Samy Bourard|Bourard]]
+| thuisspeler7         =[[Sem Steijn|Steijn]]
+| thuisspeler8         =[[Gregor Breinburg|Breinburg]]
+| thuisspeler9         =[[Ricardo Kishna|Kishna]] {{Wissel uit-in|77}} [[Amar Ćatić|Ćatić]])
+| thuisspeler10        =[[Thomas Verheydt|Verheydt]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|89}} [[Evan Rottier|Rottier]])
+| thuisspeler11        =[[Vicente Besuijen|Besuijen]]
+| reservebankthuisploeg=[[Youri Schoonderwaldt|Schoonderwaldt]], [[Tyrese Asante|Asante]], [[Sacha Komljenović|Komljenović]], [[Cain Seedorf|Seedorf]], [[Xander Severina|Severina]]
+| uitspeler1         =[[Delano van Crooij|Van Crooij]]
+| uitspeler2         =[[Tristan Dekker|Dekker]]
+| uitspeler3         =[[Stan van Dijck|Van Dijck]] {{Gele kaart|62|62}}
+| uitspeler4         =[[Brian Koglin|Koglin]]
+| uitspeler5         =[[Simon Janssen|Janssen]] {{Wissel uit-in|72}} [[Yannick Leliendal|Leliendal]])
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler7         =[[Mitchell van Rooijen|Van Rooijen]] {{Gele kaart|43|43}}
+| uitspeler8         =[[Kees de Boer (voetballer)|De Boer]]
+| uitspeler9         =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|58}} [[Thijme Verheijen|Verheijen]])
+| uitspeler10        =[[Sven Braken|Braken]] {{Wissel uit-in|58}} [[Levi Smans|Smans]])
+| uitspeler11        =[[Joeri Schroijen|Schroijen]]
+| reservebankuitploeg=[[Lukáš Zima|Zima]], [[Bram Verbong|Verbong]], [[Joep Munsters|J. Munsters]], [[Stan Henderikx|Henderikx]], [[Wassim Essanoussi|Essanoussi]], [[Ertan Hajdaraj|Hajdaraj]], [[Jonas Theuerzeit|Theuerzeit]]
+}}
+
+Speelronde 16:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />19 november 2021, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Eindhoven]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =0
+| scheidsrechter       =Arbiter: [[Ingmar Oostrom|Oostrom]]
+| doelpuntenthuis      =[[Sven Braken|Braken]] {{Goal|42}}<br>[[Mitchell van Rooijen|Van Rooijen]] {{Goal|61}}
+| doelpuntenuit        =
+| bijzonderheden       =Geen toeschouwers toegelaten t.g.v. nieuwe maatregelen [[coronapandemie]]. 300e competitiewedstrijd Danny Post in het betaald voetbal.
+| thuisspeler1         =[[Delano van Crooij|Van Crooij]]
+| thuisspeler2         =[[Tristan Dekker|Dekker]]
+| thuisspeler3         =[[Stan van Dijck|Van Dijck]]
+| thuisspeler4         =[[Brian Koglin|Koglin]] {{Gele kaart|89|89}}
+| thuisspeler5         =[[Simon Janssen|Janssen]]
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Levi Smans|Smans]] {{Wissel uit-in|78}} [[Kees de Boer (voetballer)|De Boer]])
+| thuisspeler8         =[[Mitchell van Rooijen|Van Rooijen]]
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]] {{Gele kaart|57|57}} {{Wissel uit-in|84}} [[Tobias Pachonik|Pachonik]] {{Gele kaart|90+4|90+4}})
+| thuisspeler10        =[[Sven Braken|Braken]] {{Wissel uit-in|84}} [[Erik Sorga|Sorga]])
+| thuisspeler11        =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|74}} [[Thijme Verheijen|Verheijen]])
+| reservebankthuisploeg=[[Lukáš Zima|Zima]], [[Bram Verbong|Verbong]], [[Yannick Leliendal|Leliendal]], [[Kristopher Da Graca|Da Graca]], [[Joep Munsters|J. Munsters]], [[Wassim Essanoussi|Essanoussi]], [[Jonas Theuerzeit|Theuerzeit]], [[Ertan Hajdaraj|Hajdaraj]]
+| uitspeler1         =[[Nigel Bertrams|Bertrams]]
+| uitspeler2         =[[Collin Seedorf|Seedorf]] {{Wissel uit-in|66}} [[Dave de Meij|De Meij]])
+| uitspeler3         =[[Maarten Peijnenburg|Peijnenburg]]
+| uitspeler4         =[[Mawouna Amevor|Amevor]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5         =[[Pieter Bogaers (voetballer)|Bogaers]] {{Wissel uit-in|86}} [[Mitchel van Rosmalen|Van Rosmalen]])
+| uitspeler6         =[[Jens van Son|Van Son]]
+| uitspeler7         =[[Valentino Vermeulen|Vermeulen]]
+| uitspeler8         =[[Brian De Keersmaecker|De Keersmaecker]]
+| uitspeler9         =[[Barnabás Rácz|Rácz]] {{Wissel uit-in|59}} [[Jasper Dahlhaus|Dahlhaus]] {{Gele kaart|82|82}})
+| uitspeler10        =[[Jort van der Sande|Van der Sande]] {{Gele kaart|67|67}}
+| uitspeler11        =[[Joey Sleegers|Sleegers]]
+| reservebankuitploeg=[[Jort Borgmans|Borgmans]], [[Tibotius Otunze|Otunze]], [[Joey van Casand|Van Casand]], [[Jarno Janssen|Janssen]], [[Miano van den Bos|Van den Bos]], [[Cas Faber|Faber]], [[Koen Oostenbrink|Oostenbrink]], [[Jordy Huybers|Huybers]]
+}}
+
+Speelronde 17:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />26 november 2021, 20:00
+| thuisploeg           =[[Roda JC Kerkrade]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =0-0
+| stadion              =[[Parkstad Limburg Stadion]], [[Kerkrade (plaats)|Kerkrade]]
+| toeschouwers         =0
+| scheidsrechter       =Arbiter: [[Erwin Blank|Blank]]
+| doelpuntenthuis      =
+| doelpuntenuit        =
+| bijzonderheden       =Geen toeschouwers toegelaten t.g.v. nieuwe maatregelen [[coronapandemie]]. [[Brian Koglin|Koglin]] automatisch geschorst vanwege 5e [[gele kaart]]. Competitiedebuut [[Jonas Theuerzeit|Theuerzeit]].
+| thuisspeler1         =[[Rody de Boer|De Boer]]
+| thuisspeler2         =[[Stefano Marzo|Marzo]]
+| thuisspeler3         =[[Guus Joppen|Joppen]]
+| thuisspeler4         =[[Richard Jensen|Jensen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Amir Absalem|Absalem]]
+| thuisspeler6         =[[Benjamin Bouchouari|Bouchouari]]
+| thuisspeler7         =[[Xian Emmers|Emmers]] {{Wissel uit-in|75}} [[Denzel Jubitana|Jubitana]])
+| thuisspeler8         =[[Niek Vossebelt|Vossebelt]] {{Gele kaart|90+1|90+1}}
+| thuisspeler9         =[[Patrick Pflücke|Pflücke]]
+| thuisspeler10        =[[Dylan Vente|Vente]]
+| thuisspeler11        =[[Bryan Limbombe|Limbombe]] {{Wissel uit-in|68}} [[Jeremy Cijntje|Cijntje]])
+| reservebankthuisploeg=[[Loek Hamers|Hamers]], [[Dylan Vranken|Vranken]], [[Xander Lambrix|Lambrix]], [[Daryl Werker|Werker]], [[Jamil Takidine|Takidine]], [[Robin Schoonbrood|Schoonbrood]], [[Dailon Livramento|Livramento]], [[Jimmy Vijgen|Vijgen]]
+| uitspeler1         =[[Delano van Crooij|Van Crooij]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]]
+| uitspeler3         =[[Stan van Dijck|Van Dijck]]
+| uitspeler4         =[[Kristopher Da Graca|Da Graca]]
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|19}} [[Kees de Boer (voetballer)|De Boer]])
+| uitspeler7         =[[Levi Smans|Smans]] {{Wissel uit-in|87}} [[Jonas Theuerzeit|Theuerzeit]])
+| uitspeler8         =[[Mitchell van Rooijen|Van Rooijen]]
+| uitspeler9         =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|46}} [[Carl Johansson (voetballer)|Johansson]] {{Wissel uit-in|90}} [[Yannick Leliendal|Leliendal]]))
+| uitspeler10        =[[Sven Braken|Braken]]
+| uitspeler11        =[[Joeri Schroijen|Schroijen]]
+| reservebankuitploeg=[[Lukáš Zima|Zima]], [[Bram Verbong|Verbong]], [[Tristan Dekker|Dekker]], [[Joep Munsters|J. Munsters]], [[Stan Henderikx|Henderikx]], [[Wassim Essanoussi|Essanoussi]], [[Ertan Hajdaraj|Hajdaraj]], [[Erik Sorga|Sorga]]
+}}
+
+Speelronde 18:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />3 december 2021, 20:00
+| thuisploeg           =[[Telstar (voetbalclub)|Telstar]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =1-3
+| stadion              =[[BUKO Stadion]], [[Velsen-Zuid]]
+| toeschouwers         =0
+| scheidsrechter       =Arbiter: [[Martin Pérez|Pérez]]
+| doelpuntenthuis      =[[Özgür Aktaş|Aktaş]] {{Goal|57}}
+| doelpuntenuit        ={{Goal|15}} [[Mitchell van Rooijen|Van Rooijen]]<br>{{Goal|75}} [[Brian Koglin|Koglin]]<br>{{Goal|90+2}} [[Yahcuroo Roemer|Roemer]]
+| bijzonderheden       =Verplaatst: oorspronkelijke datum zaterdag 4 december 2021, 16:30. Geen toeschouwers toegelaten t.g.v. nieuwe maatregelen [[coronapandemie]].
+| thuisspeler1         =[[Abdel El Ouazzane|El Ouazzane]]
+| thuisspeler2         =[[Yassine Zakir|Zakir]]
+| thuisspeler3         =[[Roman Tugarinov|Tugarinov]]
+| thuisspeler4         =[[Özgür Aktaş|Aktaş]] {{Gele kaart|61|61}}
+| thuisspeler5         =[[Anthony Berenstein|Berenstein]] {{Wissel uit-in|79}} [[Yaël Liesdek|Liesdek]])
+| thuisspeler6         =[[Niels van Wetten|Van Wetten]] {{Wissel uit-in|86}} [[Delvechio Blackson|Blackson]])
+| thuisspeler7         =[[Cas Dijkstra|Dijkstra]] {{Wissel uit-in|68}} [[Ozan Kökçü|Kökçü]])
+| thuisspeler8         =[[Sven van Doorm|Van Doorm]]
+| thuisspeler9         =[[Roscello Vlijter|Vlijter]]
+| thuisspeler10        =[[Glynor Plet|Plet]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler11        =[[Rein Smit|Smit]] {{Wissel uit-in|79}} [[Gyliano van Velzen|Van Velzen]])
+| reservebankthuisploeg=[[Trevor Doornbusch|Doornbusch]], [[Jessie Vink|Vink]], [[Tyrese Gemert|Gemert]], [[Jip Molenaar|Molenaar]], [[Siebe Vandermeulen|Vandermeulen]], [[Lesley Bakker|Bakker]]
+| uitspeler1         =[[Delano van Crooij|Van Crooij]] {{Wissel uit-in|30}} [[Lukáš Zima|Zima]])
+| uitspeler2         =[[Tobias Pachonik|Pachonik]]
+| uitspeler3         =[[Stan van Dijck|Van Dijck]]
+| uitspeler4         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Kees de Boer (voetballer)|De Boer]] {{Gele kaart|45|45}}
+| uitspeler7         =[[Levi Smans|Smans]] {{Wissel uit-in|65}} [[Wassim Essanoussi|Essanoussi]])
+| uitspeler8         =[[Mitchell van Rooijen|Van Rooijen]]
+| uitspeler9         =[[Erik Sorga|Sorga]] {{Wissel uit-in|65}} [[Yahcuroo Roemer|Roemer]])
+| uitspeler10        =[[Sven Braken|Braken]]
+| uitspeler11        =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|75}} [[Aaron Bastiaans|Bastiaans]])
+| reservebankuitploeg=[[Bram Verbong|Verbong]], [[Kristopher Da Graca|Da Graca]], [[Tristan Dekker|Dekker]], [[Joep Munsters|J. Munsters]], [[Stan Henderikx|Henderikx]], [[Yannick Leliendal|Leliendal]], [[Ertan Hajdaraj|Hajdaraj]], [[Jonas Theuerzeit|Theuerzeit]]
+}}
+
+Speelronde 19:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />10 december 2021, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Jong FC Utrecht]]
+| ruststand            =1-0
+| eindstand            =1-2
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =0
+| scheidsrechter       =Arbiter: [[Michael Eijgelsheim|Eijgelsheim]]
+| doelpuntenthuis      =[[Sven Braken|Braken]] {{Goal|24|pen.}}
+| doelpuntenuit        ={{Goal|76}} [[Nick Venema|Venema]]<br>{{Goal|87}} [[Nick Venema|Venema]]
+| bijzonderheden       =Geen toeschouwers toegelaten t.g.v. nieuwe maatregelen [[coronapandemie]].
+| thuisspeler1         =[[Delano van Crooij|Van Crooij]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]]
+| thuisspeler3         =[[Stan van Dijck|Van Dijck]]
+| thuisspeler4         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|90+2|90+2}}
+| thuisspeler5         =[[Simon Janssen|Janssen]]
+| thuisspeler6         =[[Kees de Boer (voetballer)|De Boer]] {{Wissel uit-in|66}} [[Jonas Theuerzeit|Theuerzeit]])
+| thuisspeler7         =[[Mitchell van Rooijen|Van Rooijen]]
+| thuisspeler8         =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|77}} [[Yannick Leliendal|Leliendal]])
+| thuisspeler9         =[[Levi Smans|Smans]] {{Wissel uit-in|46}} [[Wassim Essanoussi|Essanoussi]])
+| thuisspeler10        =[[Sven Braken|Braken]] {{Wissel uit-in|77}} [[Ertan Hajdaraj|Hajdaraj]])
+| thuisspeler11        =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|61}} [[Aaron Bastiaans|Bastiaans]])
+| reservebankthuisploeg=[[Lukáš Zima|Zima]], [[Bram Verbong|Verbong]], [[Joep Munsters|Munsters]], [[Stan Henderikx|Henderikx]], [[Kristopher Da Graca|Da Graca]], [[Thijme Verheijen|Verheijen]], [[Erik Sorga|Sorga]]
+| uitspeler1         =[[Kevin Gadellaa|Gadellaa]]
+| uitspeler2         =[[Julliani Eersteling|Eersteling]] {{Wissel uit-in|84}} [[Raymond Huizing|Huizing]])
+| uitspeler3         =[[Ruben Kluivert|Kluivert]] {{Gele kaart|24|24}} {{Wissel uit-in|46}} [[Rick Meissen|Meissen]])
+| uitspeler4         =[[Joshua Mukeh|Mukeh]]
+| uitspeler5         =[[Gabriël Çulhacı|Çulhacı]] {{Wissel uit-in|76}} [[Eros Maddy|Maddy]])
+| uitspeler6         =[[Davy van den Berg|Van den Berg]] {{Wissel uit-in|68}} [[Djevencio van der Kust|Van der Kust]])
+| uitspeler7         =[[Mees Rijks|Rijks]] {{Wissel uit-in|76}} [[Derensili Sanches Fernandes|Sanches Fernandes]])
+| uitspeler8         =[[Yuya Ikeshita|Ikeshita]]
+| uitspeler9         =[[Rayan El Azrak|El Azrak]]
+| uitspeler10        =[[Nick Venema|Venema]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler11        =[[Ayman Sellouf|Sellouf]]
+| reservebankuitploeg=[[Sep van der Heijden|Van der Heijden]], [[Kjeld van den Hoek|Van den Hoek]], [[Imanuel Bonsu|Bonsu]]
+}}
+
+Speelronde 20:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />17 december 2021, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[TOP Oss]]
+| ruststand            =1-2
+| eindstand            =2-3
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =0
+| scheidsrechter       =Arbiter: [[Jesse Rozendal|Rozendal]]
+| doelpuntenthuis      =[[Mitchell van Rooijen|Van Rooijen]] {{Goal|8}}<br />[[Sven Braken|Braken]] {{Goal|80}}
+| doelpuntenuit        ={{Goal|41}} [[Ilounga Pata|Pata]]<br>{{Goal|45+1}} [[Rick Stuy van den Herik|Stuy van den Herik]]<br>{{Goal|62}} [[Kay Tejan|Tejan]]
+| bijzonderheden       =Geen toeschouwers toegelaten t.g.v. nieuwe maatregelen [[coronapandemie]]. Laatste wedstrijd voor de [[winterstop]].
+| thuisspeler1         =[[Delano van Crooij|Van Crooij]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]] {{Wissel uit-in|66}} [[Kristopher Da Graca|Da Graca]])
+| thuisspeler3         =[[Stan van Dijck|Van Dijck]]
+| thuisspeler4         =[[Brian Koglin|Koglin]]
+| thuisspeler5         =[[Simon Janssen|Janssen]] {{Gele kaart|37|37}} {{Wissel uit-in|46}} [[Yannick Leliendal|Leliendal]])
+| thuisspeler6         =[[Mitchell van Rooijen|Van Rooijen]]
+| thuisspeler7         =[[Tristan Dekker|Dekker]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Kees de Boer (voetballer)|De Boer]])
+| thuisspeler8         =[[Wassim Essanoussi|Essanoussi]] {{Wissel uit-in|77}} [[Levi Smans|Smans]] {{Gele kaart|87|87}})
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]]
+| thuisspeler10        =[[Sven Braken|Braken]] {{Gele kaart|61|61}}
+| thuisspeler11        =[[Aaron Bastiaans|Bastiaans]] {{Wissel uit-in|78}} [[Joeri Schroijen|Schroijen]])
+| reservebankthuisploeg=[[Lukáš Zima|Zima]], [[Bram Verbong|Verbong]], [[Joep Munsters|Munsters]], [[Stan Henderikx|Henderikx]], [[Ertan Hajdaraj|Hajdaraj]], [[Thijme Verheijen|Verheijen]], [[Erik Sorga|Sorga]]
+| uitspeler1         =[[Norbert Alblas|Alblas]]
+| uitspeler2         =[[Ilounga Pata|Pata]]
+| uitspeler3         =[[Roshon van Eijma|Van Eijma]]
+| uitspeler4         =[[Jan Lammers (voetballer)|Lammers]]
+| uitspeler5         =[[Sekou Sylla|Sylla]]
+| uitspeler6         =[[Lion Kaak|Kaak]] {{Gele kaart|55|55}}
+| uitspeler7         =[[Joshua Sanches|Sanches]]
+| uitspeler8         =[[Rick Stuy van den Herik|Stuy van den Herik]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler9         =[[Dean Guezen|Guezen]] {{Wissel uit-in|73}} [[Richonell Margaret|Margaret]] {{Wissel uit-in|90+3}} [[Niels Fleuren|Fleuren]]))
+| uitspeler10        =[[Kay Tejan|Tejan]]
+| uitspeler11        =[[Jearl Margaritha|Margaritha]]
+| reservebankuitploeg=[[Lars van Meurs|Van Meurs]], [[Bodhi Prinssen|Prinssen]], [[Justin Mathieu|Mathieu]], [[Mees Gootjes|Gootjes]], [[Mathieu De Smet|De Smet]], [[Grad Damen (voetballer)|Damen]], [[Kyvon Leidsman|Leidsman]], [[Giovanni Büttner|Büttner]]
+}}
+
+Speelronde 21:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />9 januari 2022, 16:45
+| thuisploeg           =[[BV De Graafschap|De Graafschap]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =1-2
+| stadion              =[[Stadion De Vijverberg|De Vijverberg]], [[Doetinchem (stad)|Doetinchem]]
+| toeschouwers         =0
+| scheidsrechter       =Arbiter: [[Clay Ruperti|Ruperti]]
+| doelpuntenthuis      =[[Ted van de Pavert|Van de Pavert]] {{Goal|58}}
+| doelpuntenuit        ={{Goal|40}} [[Aaron Bastiaans|Bastiaans]]<br>{{Goal|73}} [[Nick Venema|Venema]]
+| bijzonderheden       =Eerste competitiewedstrijd na de [[winterstop]]. Geen toeschouwers toegelaten t.g.v. nieuwe maatregelen [[coronapandemie]]. Competitiedebuut [[Nick Venema|Venema]].
+| thuisspeler1         =[[Hidde Jurjus|Jurjus]]
+| thuisspeler2         =[[Julian Lelieveld|Lelieveld]] {{Gele kaart|65|65}}
+| thuisspeler3         =[[Jasper van Heertum|Van Heertum]]
+| thuisspeler4         =[[Ted van de Pavert|Van de Pavert]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|52|52}}
+| thuisspeler5         =[[Roland Baas|Baas]]
+| thuisspeler6         =[[Rick Dekker|Dekker]] {{Wissel uit-in|77}} [[Elmo Lieftink|Lieftink]])
+| thuisspeler7         =[[Johnatan Opoku|Opoku]]
+| thuisspeler8         =[[Jesse Schuurman|Schuurman]]
+| thuisspeler9         =[[Hicham Acheffay|Acheffay]]
+| thuisspeler10        =[[Devin Haen|Haen]] {{Wissel uit-in|78}} [[Danzell Gravenberch|Gravenberch]])
+| thuisspeler11        =[[Giovanni Korte|Korte]] {{Wissel uit-in|70}} [[Philip Brittijn|Brittijn]])
+| reservebankthuisploeg=[[Nick van den Dam|Van den Dam]], [[Ties Wieggers|Wieggers]], [[Milan Hilderink|Hilderink]], [[Hamza Bouihrouchane|Bouihrouchane]], [[Thomas Kleinpenning|Kleinpenning]], [[Camiel Neghli|Neghli]], [[Jonathan Vergara Berrio|Vergara]]
+| uitspeler1         =[[Delano van Crooij|Van Crooij]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]]
+| uitspeler3         =[[Kristopher Da Graca|Da Graca]]
+| uitspeler4         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|67|67}}
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Stan van Dijck|Van Dijck]]
+| uitspeler7         =[[Kees de Boer (voetballer)|De Boer]]
+| uitspeler8         =[[Joeri Schroijen|Schroijen]]
+| uitspeler9         =[[Aaron Bastiaans|Bastiaans]] {{Wissel uit-in|79}} [[Levi Smans|Smans]])
+| uitspeler10        =[[Nick Venema|Venema]]
+| uitspeler11        =[[Wassim Essanoussi|Essanoussi]] {{Wissel uit-in|60}} [[Jonas Theuerzeit|Theuerzeit]] {{Wissel uit-in|88}} [[Ertan Hajdaraj|Hajdaraj]]))
+| reservebankuitploeg=[[Lukáš Zima|Zima]], [[Bram Verbong|Verbong]], [[Stan Henderikx|Henderikx]], [[Yannick Leliendal|Leliendal]], [[Joep Munsters|J. Munsters]], [[Carl Johansson (voetballer)|Johansson]], [[Thijme Verheijen|Verheijen]]
+}}
+
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />14 januari 2022, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Jong PSV]]
+| ruststand            =1-1
+| eindstand            =1-4
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =0
+| scheidsrechter       =Arbiter: [[Luca Cantineau|Cantineau]]
+| doelpuntenthuis      =[[Brian Koglin|Koglin]] {{Goal|24}}
+| doelpuntenuit        ={{Goal|35}} [[Johan Bakayoko|Bakayoko]]<br>{{Goal|52|pen.}} [[Johan Bakayoko|Bakayoko]]<br>{{Goal|68}} [[Johan Bakayoko|Bakayoko]]<br>{{Goal|84}} [[Johan Bakayoko|Bakayoko]]
+| bijzonderheden       =Geen toeschouwers toegelaten t.g.v. nieuwe maatregelen [[coronapandemie]].
+| thuisspeler1         =[[Delano van Crooij|Van Crooij]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]] {{Wissel uit-in|83}} [[Yahcuroo Roemer|Roemer]])
+| thuisspeler3         =[[Kristopher Da Graca|Da Graca]] {{Gele kaart|29|29}}
+| thuisspeler4         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Simon Janssen|Janssen]] {{Gele kaart|41|41}}
+| thuisspeler6         =[[Stan van Dijck|Van Dijck]]
+| thuisspeler7         =[[Kees de Boer (voetballer)|De Boer]]
+| thuisspeler8         =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|72}} [[Sven Braken|Braken]])
+| thuisspeler9         =[[Aaron Bastiaans|Bastiaans]] {{Wissel uit-in|60}} [[Carl Johansson (voetballer)|Johansson]])
+| thuisspeler10        =[[Nick Venema|Venema]]
+| thuisspeler11        =[[Wassim Essanoussi|Essanoussi]] {{Wissel uit-in|46}} [[Levi Smans|Smans]])
+| reservebankthuisploeg=[[Lukáš Zima|Zima]], [[Bram Verbong|Verbong]], [[Joep Munsters|J. Munsters]], [[Stan Henderickx|Henderickx]], [[Yannick Leliendal|Leliendal]], [[Ertan Hajdaraj|Hajdaraj]], [[Thijme Verheijen|Verheijen]]
+| uitspeler1         =[[Maxime Delanghe|Delanghe]]
+| uitspeler2         =[[Livano Comenencia|Comenencia]] {{Gele kaart|55|55}}
+| uitspeler3         =[[Fedde Leysen|Leysen]]
+| uitspeler4         =[[Dennis Vos|Vos]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5         =[[Nathan Markelo|Markelo]]
+| uitspeler6         =[[Mathias Kjølø|Kjølø]]
+| uitspeler7         =[[Mohamed Nassoh|Nassoh]] {{Wissel uit-in|63}} [[August Priske Flyger|Priske]])
+| uitspeler8         =[[Ismael Saibari|Saibari]] {{Wissel uit-in|85}} [[Damian Timan|Timan]])
+| uitspeler9         =[[Johan Bakayoko|Bakayoko]] {{Wissel uit-in|90+1}} [[Isaac Babadi|Babadi]])
+| uitspeler10        =[[Simon Colyn|Colyn]] {{Wissel uit-in|85}} [[Emmanuel Matuta|Matuta]])
+| uitspeler11        =[[Nigel Thomas|N. Thomas]] {{Wissel uit-in|46}} [[Dante Sealy|Sealy]] {{Gele kaart|89|89}})
+| reservebankuitploeg=[[Kjell Peersman|Peersman]], [[Tyrick Bodak|Bodak]], [[Matteo Dams|Dams]], [[Yunus Bahadır|Bahadır]], [[Mohammed Amin Doudah|Doudah]], [[Mylian Jiménez|Jiménez]], [[Cheick Touré|Touré]]
+}}
+
+Speelronde 23:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />21 januari 2022, 20:00
+| thuisploeg           =[[Jong AZ]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[Kalverhoek|AFAS Trainingscomplex]], [[Wijdewormer]]
+| toeschouwers         =0
+| scheidsrechter       =Arbiter: [[Sam Dröge|Dröge]]
+| doelpuntenthuis      =[[Myron van Brederode|Van Brederode]] {{Goal|15}}<br />[[Fedde de Jong|De Jong]] {{penmis|27|27}}<br />[[Fedde de Jong|De Jong]] {{Goal|54}}
+| doelpuntenuit        =
+| bijzonderheden       =Geen toeschouwers toegelaten t.g.v. nieuwe maatregelen [[coronapandemie]]. Competitiedebuut [[Levi Titulaer|Titulaer]].
+| thuisspeler1         =[[Beau Reus|Reus]]
+| thuisspeler2         =[[Jorn Berkhout|Berkhout]]
+| thuisspeler3         =[[Misha Engel|Engel]] {{Gele kaart|38|38}}
+| thuisspeler4         =[[Sem Dirks|Dirks]]
+| thuisspeler5         =[[Richard Sedláček|Sedláček]]
+| thuisspeler6         =[[Iman Griffith|Griffith]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Fedde de Jong|De Jong]]
+| thuisspeler8         =[[Bram Franken|Franken]]
+| thuisspeler9         =[[Myron van Brederode|Van Brederode]] {{Wissel uit-in|82}} [[Ricuenio Kewal|Kewal]] {{Gele kaart|90+4|90+4}})
+| thuisspeler10        =[[Lewis Schouten|Schouten]] {{Gele kaart|51|51}} {{Wissel uit-in|71}} [[Nick Twisk|Twisk]])
+| thuisspeler11        =[[Mexx Meerdink|Meerdink]] {{Wissel uit-in|81}} [[Soulyman Allouch|Allouch]])
+| reservebankthuisploeg=[[Daniël Deen|Deen]], [[Jurre van Aken|Van Aken]], [[Wouter Goes|Goes]], [[Sem Dekkers|Dekkers]], [[Nick Koster|Koster]]
+| uitspeler1         =[[Lukáš Zima|Zima]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]]
+| uitspeler3         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|90+4|90+4}}
+| uitspeler4         =[[Kristopher Da Graca|Da Graca]] {{Wissel uit-in|67}} [[Stan van Dijck|Van Dijck]] {{Gele kaart|75|75}})
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Wassim Essanoussi|Essanoussi]] {{Wissel uit-in|46}} [[Levi Titulaer|Titulaer]])
+| uitspeler7         =[[Kees de Boer (voetballer)|De Boer]] {{Wissel uit-in|82}} [[Levi Smans|Smans]])
+| uitspeler8         =[[Joep Munsters|J. Munsters]]
+| uitspeler9         =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|46}} [[Sven Braken|Braken]])
+| uitspeler10        =[[Nick Venema|Venema]]
+| uitspeler11        =[[Carl Johansson (voetballer)|Johansson]]
+| reservebankuitploeg=[[Bram Verbong|Verbong]], [[Jens Craenmehr|Craenmehr]], [[Tristan Dekker|Dekker]], [[Stan Henderikx|Henderikx]], [[Joeri Schroijen|Schroijen]]
+}}
+
+Speelronde 24:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />30 januari 2022, 12:15
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Dordrecht]]
+| ruststand            =1-0
+| eindstand            =4-2
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =2.200
+| scheidsrechter       =Arbiter: [[Martin Pérez|Pérez]]
+| doelpuntenthuis      =[[Nick Venema|Venema]] {{Goal|29}}<br />[[Nick Venema|Venema]] {{penmis|48|48}}<br />[[Rayan El Azrak|El Azrak]] {{Goal|58}}<br />[[Joeri Schroijen|Schroijen]] {{Goal|88}}<br />[[Sven Braken|Braken]] {{Goal|90+1}}
+| doelpuntenuit        ={{Goal|68}} [[Nikolas Agrafiotis|Agrafiotis]]<br>{{Goal|79}} [[Seydine N'Diaye|N'Diaye]]
+| bijzonderheden       =Beperkte toeschouwerscapaciteit (max. 2.730) t.g.v. [[coronapandemie]]. Competitiedebuut [[Rayan El Azrak|El Azrak]].
+| thuisspeler1         =[[Delano van Crooij|Van Crooij]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]]
+| thuisspeler3         =[[Stan van Dijck|Van Dijck]] {{Gele kaart|77|77}}
+| thuisspeler4         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Simon Janssen|Janssen]]
+| thuisspeler6         =[[Tristan Dekker|Dekker]] {{Wissel uit-in|85}} [[Joep Munsters|J. Munsters]] {{Gele kaart|89|89}})
+| thuisspeler7         =[[Rayan El Azrak|El Azrak]] {{Gele kaart|73|73}}
+| thuisspeler8         =[[Kees de Boer (voetballer)|De Boer]] {{Gele kaart|24|24}}
+| thuisspeler9         =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|90+2}} [[Levi Titulaer|Titulaer]])
+| thuisspeler10        =[[Nick Venema|Venema]] {{Wissel uit-in|70}} [[Sven Braken|Braken]])
+| thuisspeler11        =[[Carl Johansson (voetballer)|Johansson]] {{Wissel uit-in|70}} [[Yahcuroo Roemer|Roemer]])
+| reservebankthuisploeg=[[Lukáš Zima|Zima]], [[Bram Verbong|Verbong]], [[Stan Henderickx|Henderickx]], [[Wassim Essanoussi|Essanoussi]], [[Ertan Hajdaraj|Hajdaraj]], [[Thijme Verheijen|Verheijen]]
+| uitspeler1         =[[Liam Bossin|Bossin]]
+| uitspeler2         =[[Ruggero Mannes|Mannes]] {{Gele kaart|47|47}}
+| uitspeler3         =[[Toine van Huizen|Van Huizen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|73|73}}
+| uitspeler4         =[[Jop van der Avert|Van der Avert]] {{Wissel uit-in|64}} [[Nikolas Agrafiotis|Agrafiotis]])
+| uitspeler5         =[[Mauro Savastano|Savastano]]
+| uitspeler6         =[[Ersin Zehir|Zehir]] {{Gele kaart|73|73}}
+| uitspeler7         =[[José Pascual Alba Seva|Pascu]] {{Wissel uit-in|85}} [[Alessio Miceli|Miceli]] {{Gele kaart|86|86}})
+| uitspeler8         =[[Jari Schuurman|Schuurman]] {{Wissel uit-in|54}} [[Mathis Suray|Suray]])
+| uitspeler9         =[[Christian Conteh|Conteh]]
+| uitspeler10        =[[Stijn Meijer|Meijer]]
+| uitspeler11        =[[Jacky Donkor|Donkor]] {{Wissel uit-in|64}} [[Seydine N'Diaye|N'Diaye]] {{Gele kaart|89|89}})
+| reservebankuitploeg=Koorevaar, [[Emir Biberoğlu|Biberoğlu]], [[Jerailly Wielzen|Wielzen]]
+}}
+
+Speelronde 25:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />4 februari 2022, 20:00
+| thuisploeg           =[[MVV Maastricht]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-4
+| eindstand            =0-5
+| stadion              =[[Geusselt (stadion)|De Geusselt]], [[Maastricht]]
+| toeschouwers         =3.200
+| scheidsrechter       =Arbiter: [[Erwin Blank|Blank]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|3}} [[Rayan El Azrak|El Azrak]]<br>{{Goal|14}} [[Rayan El Azrak|El Azrak]]<br>{{Goal|40}} [[Rayan El Azrak|El Azrak]]<br>{{Goal|43}} [[Nick Venema|Venema]]<br>{{Goal|72}} [[Sven Braken|Braken]]
+| bijzonderheden       =Beperkte toeschouwerscapaciteit (max. 3.200) t.g.v. [[coronapandemie]]. Competitiedebuut [[Sem Dirks|Dirks]] en [[Richard Sedláček|Sedláček]].
+| thuisspeler1         =[[Romain Matthys|Matthys]]
+| thuisspeler2         =[[Tim Zeegers|T. Zeegers]] {{Wissel uit-in|60}} [[Levi Malungu|Malungu]])
+| thuisspeler3         =[[Rico Zeegers|R. Zeegers]]
+| thuisspeler4         =[[Orhan Džepar|Džepar]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Lars Schenk|Schenk]] {{Wissel uit-in|73}} [[Fostave Mabani|Mabani]])
+| thuisspeler6         =[[Kai-David Bösing|Bösing]] 
+| thuisspeler7         =[[Leroy Labylle|Labylle]] {{Wissel uit-in|46}} [[Marko Kleinen|Kleinen]])
+| thuisspeler8         =[[Saul Penders|Penders]] {{Wissel uit-in|81}} [[Thomas van Bommel|Van Bommel]])
+| thuisspeler9         =[[Mitchy Ntelo|Ntelo]] {{Wissel uit-in|46}} [[Toshio Lake|Lake]])
+| thuisspeler10        =[[Arian Kastrati|Kastrati]]
+| thuisspeler11        =[[Mart Remans|Remans]]
+| reservebankthuisploeg=[[Ruben van Kouwen|Van Kouwen]], [[Joshua Wehking|Wehking]], [[Elano Yegen|Yegen]], [[Twan Visser|Visser]], [[Adam Mami|Mami]]
+| uitspeler1         =[[Delano van Crooij|Van Crooij]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]] {{Gele kaart|31|31}}
+| uitspeler3         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Sem Dirks|Dirks]]
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Tristan Dekker|Dekker]] {{Wissel uit-in|82}} [[Wassim Essanoussi|Essanoussi]])
+| uitspeler7         =[[Rayan El Azrak|El Azrak]] {{Wissel uit-in|81}} [[Stan van Dijck|Van Dijck]])
+| uitspeler8         =[[Richard Sedláček|Sedláček]]
+| uitspeler9         =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|70}} [[Yahcuroo Roemer|Roemer]])
+| uitspeler10        =[[Nick Venema|Venema]] {{Wissel uit-in|75}} [[Levi Titulaer|Titulaer]])
+| uitspeler11        =[[Carl Johansson (voetballer)|Johansson]] {{Wissel uit-in|70}} [[Sven Braken|Braken]])
+| reservebankuitploeg=[[Lukáš Zima|Zima]], [[Bram Verbong|Verbong]], [[Joep Munsters|J. Munsters]], [[Stan Henderickx|Henderickx]]
+}}
+
+Speelronde 26:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />13 februari 2022, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Roda JC Kerkrade]]
+| ruststand            =1-1
+| eindstand            =1-1
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =2.730
+| scheidsrechter       =Arbiter: [[Jochem Kamphuis|Kamphuis]]
+| doelpuntenthuis      =[[Nick Venema|Venema]] {{Goal|30}}
+| doelpuntenuit        ={{Goal|27}} [[Dylan Vente|Vente]]
+| bijzonderheden       =Beperkte toeschouwerscapaciteit (max. 2.730) t.g.v. [[coronapandemie]]. [[Gele kaart]] voor trainer [[Jurgen Streppel|Streppel]] in de 71e minuut.
+| thuisspeler1         =[[Delano van Crooij|Van Crooij]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]]
+| thuisspeler3         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|15|15}}
+| thuisspeler4         =[[Sem Dirks|Dirks]]
+| thuisspeler5         =[[Simon Janssen|Janssen]]
+| thuisspeler6         =[[Tristan Dekker|Dekker]] {{Wissel uit-in|15}} [[Kees de Boer (voetballer)|De Boer]] {{Wissel uit-in|72}} [[Sven Braken|Braken]]))
+| thuisspeler7         =[[Rayan El Azrak|El Azrak]]
+| thuisspeler8         =[[Richard Sedláček|Sedláček]]
+| thuisspeler9         =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|72}} [[Jonas Theuerzeit|Theuerzeit]] {{Gele kaart|90+1|90+1}})
+| thuisspeler10        =[[Nick Venema|Venema]]
+| thuisspeler11        =[[Carl Johansson (voetballer)|Johansson]] {{Wissel uit-in|55}} [[Yahcuroo Roemer|Roemer]])
+| reservebankthuisploeg=[[Lukáš Zima|Zima]], [[Bram Verbong|Verbong]], [[Stan van Dijck|Van Dijck]], [[Joep Munsters|J. Munsters]], [[Thijme Verheijen|Verheijen]], [[Wassim Essanoussi|Essanoussi]]
+| uitspeler1         =[[Rody de Boer|De Boer]]
+| uitspeler2         =[[Stefano Marzo|Marzo]]
+| uitspeler3         =[[Guus Joppen|Joppen]] {{Gele kaart|63|63}}
+| uitspeler4         =[[Richard Jensen|Jensen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|45+4|45+4}}
+| uitspeler5         =[[Amir Absalem|Absalem]] {{Gele kaart|5|5}}
+| uitspeler6         =[[Benjamin Bouchouari|Bouchouari]] {{Wissel uit-in|62}} [[Mohamed Amissi|Amissi]])
+| uitspeler7         =[[Davy van den Berg|Van den Berg]] {{Wissel uit-in|83}} [[Tomer Altman|Altman]])
+| uitspeler8         =[[Robert Klaasen|Klaasen]]
+| uitspeler9         =[[Bryan Limbombe|Limbombe]] {{Wissel uit-in|83}} [[Jamie Yayi Mpie|Mpie]])
+| uitspeler10        =[[Dylan Vente|Vente]]
+| uitspeler11        =[[Patrick Pflücke|Pflücke]]
+| reservebankuitploeg=[[Loek Hamers|Hamers]], [[Dylan Vranken|Vranken]], [[Xander Lambrix|Lambrix]], [[Daryl Werker|Werker]], [[Xian Emmers|Emmers]], [[Jimmy Vijgen|Vijgen]]
+}}
+
+Speelronde 27:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />18 februari 2022, 20:00
+| thuisploeg           =[[Helmond Sport]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =
+| eindstand            =
+| stadion              =[[SolarUnie Stadion]], [[Helmond]]
+| toeschouwers         =
+| scheidsrechter       =Arbiter: [[Laurens Gerrets|Gerrets]]
+| doelpuntenthuis      =
+| doelpuntenuit        =
+| bijzonderheden       =Afgelast op 18 februari 2022 vanwege [[Storm Eunice]].
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1           =
+| uitspeler2           =
+| uitspeler3           =
+| uitspeler4           =
+| uitspeler5           =
+| uitspeler6           =
+| uitspeler7           =
+| uitspeler8           =
+| uitspeler9           =
+| uitspeler10          =
+| uitspeler11          =
+| reservebankuitploeg  =
+}}
+
+Speelronde 28:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />25 februari 2022, 20:00
+| thuisploeg           =[[Almere City FC]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =0-1
+| stadion              =[[Yanmar Stadion]], [[Almere]]
+| toeschouwers         =2.467
+| scheidsrechter       =Arbiter: [[Marc Nagtegaal|Nagtegaal]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|23|e.d.}} [[Danny Post|Post]]
+| bijzonderheden       =
+| thuisspeler1         =[[Nordin Bakker|Bakker]]
+| thuisspeler2         =[[Bram van Vlerken|Van Vlerken]]
+| thuisspeler3         =[[Ramon Leeuwin|Leeuwin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Frederik Helstrup|Helstrup]])
+| thuisspeler4         =[[Joey Jacobs|Jacobs]] {{Gele kaart|84|84}}
+| thuisspeler5         =[[Thomas Poll|Poll]]
+| thuisspeler6         =[[Danny Post|Post]] {{Wissel uit-in|73}} [[Jonas Arweiler|Arweiler]])
+| thuisspeler7         =[[Marcelencio Esajas|Esajas]] {{Wissel uit-in|63}} [[Stije Resink|Resink]])
+| thuisspeler8         =[[Lance Duijvestijn|Duijvestijn]]
+| thuisspeler9         =[[Jeffry Puriel|Puriel]] {{Wissel uit-in|79}} [[Thijs van Leeuwen (voetballer)|Van Leeuwen]])
+| thuisspeler10        =[[Tijmen Wildeboer|Wildeboer]] {{Wissel uit-in|46}} [[Maarten Pouwels|Pouwels]])
+| thuisspeler11        =[[Bradly van Hoeven|Van Hoeven]] {{Wissel uit-in|46}} [[Ilias Alhaft|Alhaft]])
+| reservebankthuisploeg=[[Stijn Keller|Keller]], [[Jochem Ritmeester van de Kamp|Ritmeester van de Kamp]], [[Ezra Hoogenboom|Hoogenboom]], [[Oussama Bouyaghlafen|Bouyaghlafen]], [[Joshua Zimmerman|Zimmerman]]
+| uitspeler1         =[[Delano van Crooij|Van Crooij]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]]
+| uitspeler3         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Sem Dirks|Dirks]]
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Kees de Boer (voetballer)|De Boer]]
+| uitspeler7         =[[Rayan El Azrak|El Azrak]] {{Wissel uit-in|88}} [[Stan van Dijck|Van Dijck]])
+| uitspeler8         =[[Richard Sedláček|Sedláček]]
+| uitspeler9         =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|77}} [[Yahcuroo Roemer|Roemer]])
+| uitspeler10        =[[Nick Venema|Venema]] {{Gele kaart|84|84}} {{Wissel uit-in|90+1}} [[Thijme Verheijen|Verheijen]])
+| uitspeler11        =[[Carl Johansson (voetballer)|Johansson]]
+| reservebankuitploeg=[[Lukáš Zima|Zima]], [[Bram Verbong|Verbong]], [[Ian Hussein Ngobi|Ngobi]], [[Wassim Essanoussi|Essanoussi]], [[Ertan Hajdaraj|Hajdaraj]]
+}}
+
+Speelronde 29:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />4 maart 2022, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Volendam]]
+| ruststand            =0-0
+| eindstand            =0-0
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =5.100
+| scheidsrechter       =Arbiter: [[Allard Lindhout|Lindhout]]
+| doelpuntenthuis      =
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[Delano van Crooij|Van Crooij]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]]
+| thuisspeler3         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4         =[[Sem Dirks|Dirks]] {{Gele kaart|26|26}}
+| thuisspeler5         =[[Simon Janssen|Janssen]] {{Gele kaart|88|88}}
+| thuisspeler6         =[[Kees de Boer (voetballer)|De Boer]] {{rode kaart|2|40|84}}
+| thuisspeler7         =[[Rayan El Azrak|El Azrak]] {{Wissel uit-in|86}} [[Mitchell van Rooijen|Van Rooijen]])
+| thuisspeler8         =[[Richard Sedláček|Sedláček]] {{Wissel uit-in|10}} [[Stan van Dijck|Van Dijck]])
+| thuisspeler9         =[[Joeri Schroijen|Schroijen]]
+| thuisspeler10        =[[Nick Venema|Venema]] {{Wissel uit-in|86}} [[Sven Braken|Braken]])
+| thuisspeler11        =[[Carl Johansson (voetballer)|Johansson]] {{Wissel uit-in|73}} [[Yahcuroo Roemer|Roemer]])
+| reservebankthuisploeg=[[Lukáš Zima|Zima]], [[Jens Craenmehr|Craenmehr]], [[Ian Hussein Ngobi|Ngobi]], [[Thijme Verheijen|Verheijen]], [[Ertan Hajdaraj|Hajdaraj]], [[Wassim Essanoussi|Essanoussi]]
+| uitspeler1         =[[Barry Lauwers|Lauwers]]
+| uitspeler2         =[[Oskar Buur|Buur]] {{Wissel uit-in|46}} [[Francesco Antonucci|Antonucci]])
+| uitspeler3         =[[Benaissa Benamar|Benamar]]
+| uitspeler4         =[[Damon Mirani|Mirani]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5         =[[Dean James|James]] {{Gele kaart|40|40}} {{Wissel uit-in|68}} [[Jozhua Vertrouwd|Vertrouwd]])
+| uitspeler6         =[[Walid Ould-Chikh|W. Ould-Chikh]] {{Wissel uit-in|71}} [[Kevin Visser|Visser]])
+| uitspeler7         =[[Gaetano Oristanio|Oristanio]]
+| uitspeler8         =[[Boy Deul|Deul]] {{Gele kaart|58|58}}
+| uitspeler9         =[[Bilal Ould-Chikh|B. Ould-Chikh]] {{Wissel uit-in|83}} [[Ibrahim El Kadiri|El Kadiri]])
+| uitspeler10        =[[Robert Mühren|Mühren]]
+| uitspeler11        =[[Daryl van Mieghem|Van Mieghem]]
+| reservebankuitploeg=[[Dion Vlak|Vlak]], [[John Hilton (voetballer)|Hilton]], [[Mike Eerdhuijzen|Eerdhuijzen]], [[Calvin Twigt|Twigt]], [[Alex Plat|A. Plat]], [[Samir Ben Sallam|Ben Sallam]], [[Martijn Kaars|Kaars]], [[Jim Beers|Beers]]
+}}
+
+Speelronde 30:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />11 maart 2022, 20:00
+| thuisploeg           =[[FC Eindhoven]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =2-0
+| eindstand            =4-0
+| stadion              =[[Jan Louwers Stadion]], [[Eindhoven]]
+| toeschouwers         =2.731
+| scheidsrechter       =Arbiter: [[Alex Bos|Bos]]
+| doelpuntenthuis      =[[Charles-Andreas Brym|Brym]] {{Goal|20}}<br />[[Jasper Dahlhaus|Dahlhaus]] {{Goal|23}}<br />[[Jasper Dahlhaus|Dahlhaus]] {{Goal|57}}<br />[[Jort van der Sande|Van der Sande]] {{Goal|88}}
+| doelpuntenuit        =
+| bijzonderheden       =[[Kees de Boer (voetballer)|De Boer]] automatisch geschorst vanwege [[rode kaart]].
+| thuisspeler1         =[[Nigel Bertrams|Bertrams]]
+| thuisspeler2         =[[Valentino Vermeulen|Vermeulen]] 
+| thuisspeler3         =[[Mawouna Amevor|Amevor]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4         =[[Maarten Peijnenburg|Peijnenburg]]
+| thuisspeler5         =[[Pieter Bogaers (voetballer)|Bogaers]]
+| thuisspeler6         =[[Matthias Verreth|Verreth]] {{Wissel uit-in|84}} [[Koen Oostenbrink|Oostenbrink]])
+| thuisspeler7         =[[Brian De Keersmaecker|De Keersmaecker]] {{Wissel uit-in|78}} [[Jens van Son|Van Son]])
+| thuisspeler8         =[[Jasper Dahlhaus|Dahlhaus]] {{Gele kaart|64|64}} {{Wissel uit-in|72}} [[Collin Seedorf|Seedorf]])
+| thuisspeler9         =[[Jort van der Sande|Van der Sande]]
+| thuisspeler10        =[[Joey Sleegers|Sleegers]] {{Wissel uit-in|78}} [[Mitchel van Rosmalen|Van Rosmalen]])
+| thuisspeler11        =[[Charles-Andreas Brym|Brym]] {{Wissel uit-in|46}} [[Barnabás Rácz|Rácz]])
+| reservebankthuisploeg=[[Jort Borgmans|Borgmans]], [[Tibotius Otunze|Otunze]], [[Justin Ogenia|Ogenia]], [[Jordy Huybers|Huybers]], [[Dave de Meij|De Meij]]
+| uitspeler1         =[[Delano van Crooij|Van Crooij]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]]
+| uitspeler3         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Sem Dirks|Dirks]] {{Gele kaart|22|22}} {{Wissel uit-in|74}} [[Joep Munsters|J. Munsters]])
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Stan van Dijck|Van Dijck]] {{Gele kaart|74|74}}
+| uitspeler7         =[[Rayan El Azrak|El Azrak]]
+| uitspeler8         =[[Carl Johansson (voetballer)|Johansson]] {{Wissel uit-in|84}} [[Thijme Verheijen|Verheijen]])
+| uitspeler9         =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|63}} [[Mitchell van Rooijen|Van Rooijen]])
+| uitspeler10        =[[Sven Braken|Braken]] {{Wissel uit-in|63}} [[Yahcuroo Roemer|Roemer]])
+| uitspeler11        =[[Nick Venema|Venema]]
+| reservebankuitploeg=[[Lukáš Zima|Zima]], [[Jens Craenmehr|Craenmehr]], [[Ian Hussein Ngobi|Ngobi]], [[Wassim Essanoussi|Essanoussi]], [[Ertan Hajdaraj|Hajdaraj]]
+}}
+
+Inhaalwedstrijd:
+{{Tabel voetbalwedstrijd
+| datum                =maandag<br />14 maart 2022, 20:00
+| thuisploeg           =[[Helmond Sport]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =0-3
+| stadion              =[[SolarUnie Stadion]], [[Helmond]]
+| toeschouwers         =1.906
+| scheidsrechter       =Arbiter: [[Laurens Gerrets|Gerrets]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|45}} [[Carl Johansson (voetballer)|Johansson]]<br>{{Goal|63}} [[Nick Venema|Venema]]<br>{{Goal|82}} [[Nick Venema|Venema]]
+| bijzonderheden       =Competitiedebuut [[Ian Hussein Ngobi|Ngobi]].
+| thuisspeler1         =[[Mike Havekotte|Havekotte]]
+| thuisspeler2         =[[Boyd Reith|Reith]]
+| thuisspeler3         =[[Paul Fosu-Mensah|Fosu-Mensah]]
+| thuisspeler4         =[[Robin van der Meer|Van der Meer]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Kevin Bukusu|Bukusu]] {{Wissel uit-in|73}} [[Gaétan Bosiers|Bosiers]])
+| thuisspeler6         =[[Maxime De Bie|De Bie]] {{Wissel uit-in|64}} [[Thomas Beekman|Beekman]])
+| thuisspeler7         =[[Lucas Defise|Defise]]
+| thuisspeler8         =[[Bryan Van Hove|Van Hove]] {{Wissel uit-in|70}} [[Dean van der Sluys|Van der Sluys]])
+| thuisspeler9         =[[Sander Vereijken|Vereijken]] {{rode kaart|2|20|23}}
+| thuisspeler10        =[[Jessy Hendrikx|Hendrikx]] {{Wissel uit-in|46}} [[Aaron Bastiaans|Bastiaans]])
+| thuisspeler11        =[[Jellert Van Landschoot|Van Landschoot]]
+| reservebankthuisploeg=[[Robin Mantel|Mantel]], [[Ahmed Azmi|Azmi]], [[Amoros Nshimirimana|Nshimirimana]]
+| uitspeler1         =[[Delano van Crooij|Van Crooij]]
+| uitspeler2         =[[Ian Hussein Ngobi|Ngobi]]
+| uitspeler3         =[[Stan van Dijck|Van Dijck]] {{Wissel uit-in|86}} [[Wassim Essanoussi|Essanoussi]])
+| uitspeler4         =[[Sem Dirks|Dirks]]
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Mitchell van Rooijen|Van Rooijen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Joep Munsters|J. Munsters]])
+| uitspeler7         =[[Carl Johansson (voetballer)|Johansson]] {{Gele kaart|52|52}} {{Wissel uit-in|64}} [[Yahcuroo Roemer|Roemer]])
+| uitspeler8         =[[Kees de Boer (voetballer)|De Boer]]
+| uitspeler9         =[[Joeri Schroijen|Schroijen]] 
+| uitspeler10        =[[Sven Braken|Braken]]
+| uitspeler11        =[[Nick Venema|Venema]] {{Wissel uit-in|86}} [[Thijme Verheijen|Verheijen]])
+| reservebankuitploeg=[[Lukáš Zima|Zima]], [[Jens Craenmehr|Craenmehr]], [[Jens Jacobs|Jacobs]]
+}}
+
+Speelronde 31:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />19 maart 2022, 16:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Emmen]]
+| ruststand            =0-0
+| eindstand            =0-2
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =7.856
+| scheidsrechter       =Arbiter: [[Martin Pérez|Pérez]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{penmis|3|3}} [[Reda Kharchouch|Kharchouch]]<br>{{Goal|67}} [[Rui Mendes|Mendes]]<br>{{Goal|90+2}} [[Azzeddine Toufiqui|Toufiqui]]
+| bijzonderheden       =Verplaatst: oorspronkelijke datum vrijdag 18 maart 2022, 20:00. 50e verjaardag van Stadion De Koel.
+| thuisspeler1         =[[Delano van Crooij|Van Crooij]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]]
+| thuisspeler3         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4         =[[Sem Dirks|Dirks]] {{Gele kaart|40|40}}
+| thuisspeler5         =[[Simon Janssen|Janssen]]
+| thuisspeler6         =[[Mitchell van Rooijen|Van Rooijen]] {{Wissel uit-in|50}} [[Ian Hussein Ngobi|Ngobi]] {{Gele kaart|69|69}})
+| thuisspeler7         =[[Rayan El Azrak|El Azrak]]
+| thuisspeler8         =[[Kees de Boer (voetballer)|De Boer]] {{Wissel uit-in|77}} [[Sven Braken|Braken]])
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]]
+| thuisspeler10        =[[Nick Venema|Venema]]
+| thuisspeler11        =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|77}} [[Stan van Dijck|Van Dijck]])
+| reservebankthuisploeg=[[Lukáš Zima|Zima]], [[Jens Craenmehr|Craenmehr]], [[Joep Munsters|J. Munsters]], [[Niek Munsters|N. Munsters]]
+| uitspeler1         =[[Michael Brouwer|Brouwer]]
+| uitspeler2         =[[Arnaud Luzayadio|Luzayadio]] {{Wissel uit-in|57}} [[Mitch Apau|Apau]])
+| uitspeler3         =[[Keziah Veendorp|Veendorp]]
+| uitspeler4         =[[Miguel Araujo|Araujo]]
+| uitspeler5         =[[Lorenzo Burnet|Burnet]] {{Wissel uit-in|84}} [[Jeff Hardeveld|Hardeveld]])
+| uitspeler6         =[[Rui Mendes|Mendes]]
+| uitspeler7         =[[Oussama El Azzouzi|El Azzouzi]]
+| uitspeler8         =[[Jari Vlak|Vlak]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler9         =[[Peter van Ooijen|Van Ooijen]] {{Gele kaart|37|37}} {{Wissel uit-in|66}} [[Azzeddine Toufiqui|Toufiqui]])
+| uitspeler10        =[[Reda Kharchouch|Kharchouch]]
+| uitspeler11        =[[Jasin-Amin Assehnoun|Assehnoun]]
+| reservebankuitploeg=[[Kyan van Dorp|Van Dorp]], [[Indy Groothuizen|Groothuizen]], [[Joël van Kaam|Van Kaam]], [[Leonel Miguel|Miguel]], [[Julius Dirksen|Dirksen]], [[Willem-Hendrik Hoffrogge|Hoffrogge]], [[Lucas Bernadou|Bernadou]], [[Ben Scholte|Scholte]]
+}}
+
+Speelronde 32:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />26 maart 2022, 16:30
+| thuisploeg           =[[FC Den Bosch]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =0-0
+| stadion              =[[Stadion De Vliert|De Vliert]], [['s-Hertogenbosch]]
+| toeschouwers         =3.782
+| scheidsrechter       =Arbiter: [[Robin Vereijken|Vereijken]]
+| doelpuntenthuis      =
+| doelpuntenuit        =
+| bijzonderheden       =Verplaatst: oorspronkelijke datum donderdag 24 maart 2022, 20:00. Competitiedebuut [[Niek Munsters|N. Munsters]]. [[Gele kaart]] voor trainer [[Jack de Gier|De Gier]] in de 65e minuut.
+| thuisspeler1         =[[Wouter van der Steen|Van der Steen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler2         =[[Rik Mulders|Mulders]] {{Wissel uit-in|68}} [[Mike van Beijnen|Van Beijnen]])
+| thuisspeler3         =[[Stan Maas|Maas]]
+| thuisspeler4         =[[Jordy van der Winden|Van der Winden]]
+| thuisspeler5         =[[Terrence Douglas|Douglas]]
+| thuisspeler6         =[[Barry Maguire|Maguire]]
+| thuisspeler7         =[[Ryan Leijten|Leijten]] {{Wissel uit-in|82}} [[Torino Hunte|Hunte]])
+| thuisspeler8         =[[Kevin Felida|Felida]]
+| thuisspeler9         =[[Jeremy Cijntje|Cijntje]] {{Wissel uit-in|73}} [[Sebastiaan van Bakel|Van Bakel]])
+| thuisspeler10        =[[Nikolaj Möller|Möller]]
+| thuisspeler11        =[[Soufyan Ahannach|Ahannach]]
+| reservebankthuisploeg=[[Gijs Schalks|Schalks]], [[Djumaney Burnet|Burnet]], [[Jorn van Hedel|Van Hedel]], [[Nick de Groot|De Groot]], [[Preben Stiers|Stiers]], [[Mohamed Berte|Berte]]
+| uitspeler1         =[[Delano van Crooij|Van Crooij]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]]
+| uitspeler3         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Sem Dirks|Dirks]] {{Wissel uit-in|82}} [[Joep Munsters|J. Munsters]])
+| uitspeler5         =[[Simon Janssen|Janssen]] {{Wissel uit-in|51}} [[Ian Hussein Ngobi|Ngobi]] {{Gele kaart|90+5|90+5}})
+| uitspeler6         =[[Kees de Boer (voetballer)|De Boer]]
+| uitspeler7         =[[Rayan El Azrak|El Azrak]] {{Wissel uit-in|46}} [[Niek Munsters|N. Munsters]])
+| uitspeler8         =[[Mitchell van Rooijen|Van Rooijen]]
+| uitspeler9         =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|75}} [[Yahcuroo Roemer|Roemer]]) 
+| uitspeler10        =[[Nick Venema|Venema]]
+| uitspeler11        =[[Carl Johansson (voetballer)|Johansson]]
+| reservebankuitploeg=[[Lukáš Zima|Zima]], [[Jens Craenmehr|Craenmehr]], [[Wassim Essanoussi|Essanoussi]], [[Ertan Hajdaraj|Hajdaraj]], [[Thijme Verheijen|Verheijen]]
+}}
+
+Speelronde 33:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />1 april 2022, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[ADO Den Haag]]
+| ruststand            =0-1
+| eindstand            =0-5
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =5.259
+| scheidsrechter       =Arbiter: [[Rob Dieperink|Dieperink]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|5}} [[Thomas Verheydt|Verheydt]]<br>{{Goal|47}} [[Sem Steijn|Steijn]]<br>{{Goal|54}} [[Thomas Verheydt|Verheydt]]<br>{{Goal|61}} [[Ricardo Kishna|Kishna]]<br>{{Goal|76}} [[Thomas Verheydt|Verheydt]]
+| bijzonderheden       =
+| thuisspeler1         =[[Delano van Crooij|Van Crooij]]
+| thuisspeler2         =[[Ian Hussein Ngobi|Ngobi]]
+| thuisspeler3         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4         =[[Stan van Dijck|Van Dijck]]
+| thuisspeler5         =[[Sem Dirks|Dirks]] {{Wissel uit-in|46}} [[Joep Munsters|J. Munsters]])
+| thuisspeler6         =[[Kees de Boer (voetballer)|De Boer]] {{Wissel uit-in|70}} [[Joeri Schroijen|Schroijen]])
+| thuisspeler7         =[[Rayan El Azrak|El Azrak]]
+| thuisspeler8         =[[Mitchell van Rooijen|Van Rooijen]]
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|69}} [[Sven Braken|Braken]])
+| thuisspeler10        =[[Nick Venema|Venema]] {{Gele kaart|45+1|45+1}}
+| thuisspeler11        =[[Carl Johansson (voetballer)|Johansson]]
+| reservebankthuisploeg=[[Lukáš Zima|Zima]], [[Jens Craenmehr|Craenmehr]], [[Jens Jacobs|Jacobs]], [[Wassim Essanoussi|Essanoussi]], [[Niek Munsters|N. Munsters]]
+| uitspeler1         =[[Hugo Wentges|Wentges]]
+| uitspeler2         =[[Gregor Breinburg|Breinburg]] {{Wissel uit-in|71}} [[Benjamin Reemst|Reemst]])
+| uitspeler3         =[[Daryl Janmaat|Janmaat]] {{Wissel uit-in|71}} [[Jonathan Mulder|J. Mulder]])
+| uitspeler4         =[[Hervé Matthys|Matthys]]
+| uitspeler5         =[[Tyrese Asante|Asante]] {{Gele kaart|45+1|45+1}}
+| uitspeler6         =[[Dhoraso Moreo Klas|Klas]] {{Wissel uit-in|82}} [[Sacha Komljenović|Komljenović]])
+| uitspeler7         =[[Xander Severina|Severina]] {{Gele kaart|50|50}} {{Wissel uit-in|71}} [[Samy Bourard|Bourard]])
+| uitspeler8         =[[Boy Kemper|Kemper]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler9         =[[Ricardo Kishna|Kishna]] {{Wissel uit-in|77}} [[Cain Seedorf|Seedorf]])
+| uitspeler10        =[[Thomas Verheydt|Verheydt]]
+| uitspeler11        =[[Sem Steijn|Steijn]]
+| reservebankuitploeg=[[Alessandro Damen|Damen]], [[Kilian Nikiema|Nikiema]], [[Guillem Rodríguez|Rodríguez]], [[Michael Mulder|M. Mulder]]
+}}
+
+Speelronde 34:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />8 april 2022, 20:00
+| thuisploeg           =[[NAC Breda]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =2-0
+| eindstand            =3-1
+| stadion              =[[Rat Verlegh Stadion]], [[Breda]]
+| toeschouwers         =16.632
+| scheidsrechter       =Arbiter: [[Joey Kooij|Kooij]]
+| doelpuntenthuis      =[[Danny Bakker (16 januari 1995)|Bakker]] {{Goal|16}}<br>[[Naoufal Bannis|Bannis]] {{Goal|23}}<br>[[Naoufal Bannis|Bannis]] {{Goal|79}}
+| doelpuntenuit        ={{Goal|81}} [[Mitchell van Rooijen|Van Rooijen]]
+| bijzonderheden       =Trainer Luhukay ziek, vervangen door [[Jay Driessen]].
+| thuisspeler1         =[[Nick Olij|Olij]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler2         =[[Moïse Adiléhou|Adiléhou]]
+| thuisspeler3         =[[Dion Malone|Malone]]
+| thuisspeler4         =[[Danny Bakker (16 januari 1995)|Bakker]]
+| thuisspeler5         =[[Jethro Mashart|Mashart]]
+| thuisspeler6         =[[Yassine Azzagari|Azzagari]] {{Wissel uit-in|77}} [[Sabir Agougil|Agougil]])
+| thuisspeler7         =[[Ezechiel Banzuzi|Banzuzi]] {{Wissel uit-in|64}} [[Boris van Schuppen|Van Schuppen]])
+| thuisspeler8         =[[Welat Cagro|Cagro]]
+| thuisspeler9         =[[Kaj de Rooij|De Rooij]]
+| thuisspeler10        =[[Naoufal Bannis|Bannis]] {{Wissel uit-in|82}} [[Jeredy Hilterman|Hilterman]])
+| thuisspeler11        =[[Odysseus Velanas|Velanas]]
+| reservebankthuisploeg=[[Pepijn van de Merbel|Van de Merbel]], [[Wout Neelen|Neelen]], [[Gylermo Siereveld|Siereveld]], [[Ayouba Kosiah|Kosiah]], [[Pjotr Kestens|Kestens]], [[DJ Buffonge|Buffonge]]
+| uitspeler1         =[[Delano van Crooij|Van Crooij]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]]
+| uitspeler3         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Sem Dirks|Dirks]]
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Kees de Boer (voetballer)|De Boer]] {{Wissel uit-in|59}} [[Sven Braken|Braken]])
+| uitspeler7         =[[Rayan El Azrak|El Azrak]]
+| uitspeler8         =[[Mitchell van Rooijen|Van Rooijen]]
+| uitspeler9         =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|46}} [[Carl Johansson (voetballer)|Johansson]])
+| uitspeler10        =[[Nick Venema|Venema]]
+| uitspeler11        =[[Joeri Schroijen|Schroijen]]
+| reservebankuitploeg=[[Lukáš Zima|Zima]], [[Jens Craenmehr|Craenmehr]], [[Ian Hussein Ngobi|Ngobi]], [[Joep Munsters|J. Munsters]], [[Wassim Essanoussi|Essanoussi]], [[Niek Munsters|N. Munsters]]
+}}
+
+Speelronde 35:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />15 april 2022, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Telstar (voetbalclub)|Telstar]]
+| ruststand            =1-0
+| eindstand            =3-2
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =5.562
+| scheidsrechter       =Arbiter: [[Michael Eijgelsheim|Eijgelsheim]]
+| doelpuntenthuis      =[[Sven Braken|Braken]] {{Goal|25}}<br>[[Sven Braken|Braken]] {{Goal|55}}<br>[[Sven Braken|Braken]] {{Goal|60}}
+| doelpuntenuit        ={{Goal|75}} [[Özgür Aktaş|Aktaş]]<br>{{Goal|80}} [[Glynor Plet|Plet]]
+| bijzonderheden       =
+| thuisspeler1         =[[Delano van Crooij|Van Crooij]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]]
+| thuisspeler3         =[[Stan van Dijck|Van Dijck]] {{Gele kaart|43|43}} {{Wissel uit-in|46}} [[Ian Hussein Ngobi|Ngobi]])
+| thuisspeler4         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Simon Janssen|Janssen]]
+| thuisspeler6         =[[Mitchell van Rooijen|Van Rooijen]] {{Wissel uit-in|62}} [[Joep Munsters|J. Munsters]])
+| thuisspeler7         =[[Rayan El Azrak|El Azrak]]
+| thuisspeler8         =[[Kees de Boer (voetballer)|De Boer]]
+| thuisspeler9         =[[Carl Johansson (voetballer)|Johansson]] {{Wissel uit-in|72}} [[Yahcuroo Roemer|Roemer]])
+| thuisspeler10        =[[Sven Braken|Braken]]
+| thuisspeler11        =[[Joeri Schroijen|Schroijen]]
+| reservebankthuisploeg=[[Lukáš Zima|Zima]], [[Jens Craenmehr|Craenmehr]], [[Wassim Essanoussi|Essanoussi]], [[Ertan Hajdaraj|Hajdaraj]], [[Niek Munsters|N. Munsters]], [[Thijme Verheijen|Verheijen]], [[Joep Kluskens|Kluskens]]
+| uitspeler1         =[[Abdel El Ouazzane|El Ouazzane]] {{Wissel uit-in|70}} [[Trevor Doornbusch|Doornbusch]])
+| uitspeler2         =[[Jip Molenaar|Molenaar]]
+| uitspeler3         =[[Özgür Aktaş|Aktaş]]
+| uitspeler4         =[[Tom Overtoom|Overtoom]] {{Wissel uit-in|66}} [[Gyliano van Velzen|Van Velzen]])
+| uitspeler5         =[[Delvechio Blackson|Blackson]] {{Wissel uit-in|46}} [[Randy Wolters|Wolters]])
+| uitspeler6         =[[Roscello Vlijter|Vlijter]]
+| uitspeler7         =[[Sven van Doorm|Van Doorm]] {{Wissel uit-in|86}} [[Anwar Bensabouh|Bensabouh]])
+| uitspeler8         =[[Ozan Kökçü|Kökçü]] {{Gele kaart|82|82}}
+| uitspeler9         =[[Jay Kruiver|Kruiver]] {{Wissel uit-in|66}} [[Yassine Zakir|Zakir]])
+| uitspeler10        =[[Glynor Plet|Plet]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler11        =[[Giovanni Manson Ribeiro|Giovanni]]
+| reservebankuitploeg=[[Shaquille Eendragt|Eendragt]], [[Tyrese Gemert|Gemert]], [[Cas Dijkstra|Dijkstra]], [[Stanley Akoy|Akoy]]
+}}
+
+Speelronde 36:
+{{Tabel voetbalwedstrijd
+| datum                =maandag<br />25 april 2022, 20:00
+| thuisploeg           =[[Jong Ajax]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-1
+| eindstand            =6-1
+| stadion              =[[Sportpark De Toekomst|De Toekomst]], [[Duivendrecht]]
+| toeschouwers         =1.247
+| scheidsrechter       =Arbiter: [[Nick Smit|Smit]]
+| doelpuntenthuis      =[[Mohammed Kudus|Kudus]] {{Goal|22}}<br>[[Naci Ünüvar|Ünüvar]] {{Goal|52}}<br>[[Mohamed Ihattaren|Ihattaren]] {{Goal|59}}<br>[[Mohamed Ihattaren|Ihattaren]] {{Goal|62}}<br>[[Mohamed Ihattaren|Ihattaren]] {{Goal|68}}<br>[[Naci Ünüvar|Ünüvar]] {{Goal|80|pen.}}
+| doelpuntenuit        ={{Goal|23}} [[Joeri Schroijen|Schroijen]]
+| bijzonderheden       =[[Stan van Dijck|Van Dijck]] automatisch geschorst vanwege 5e [[gele kaart]]. Competitiedebuut [[Joep Kluskens|Kluskens]].
+| thuisspeler1         =[[Calvin Raatsie|Raatsie]]
+| thuisspeler2         =[[Youri Regeer|Regeer]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler3         =[[Olivier Aertssen|Aertssen]] {{Wissel uit-in|73}} [[Donny Warmerdam|Warmerdam]])
+| thuisspeler4         =[[Rio Hillen|Hillen]]
+| thuisspeler5         =[[Anass Salah-Eddine|Salah-Eddine]]
+| thuisspeler6         =[[Kian Fitz-Jim|Fitz-Jim]] {{Wissel uit-in|73}} [[Kristian Hlynsson|Hlynsson]])
+| thuisspeler7         =[[Mohammed Kudus|Kudus]]
+| thuisspeler8         =[[Naci Ünüvar|Ünüvar]] {{Wissel uit-in|81}} [[Ar'Jany Martha|Martha]])
+| thuisspeler9         =[[Mohamed Ihattaren|Ihattaren]] {{Wissel uit-in|81}} [[Patrickson Delgado|Delgado]])
+| thuisspeler10        =[[Christian Rasmussen|Rasmussen]]
+| thuisspeler11        =[[Mohamed Daramy|Daramy]]
+| reservebankthuisploeg=[[Joey Roggeveen|Roggeveen]], [[Steven van der Sloot|Van der Sloot]], [[Nordin Musampa|Musampa]], [[Youri Baas|Baas]], [[Sontje Hansen|Hansen]]
+| uitspeler1         =[[Delano van Crooij|Van Crooij]]
+| uitspeler2         =[[Ian Hussein Ngobi|Ngobi]] {{Gele kaart|27|27}} {{Wissel uit-in|89}} [[Joep Kluskens|Kluskens]])
+| uitspeler3         =[[Tobias Pachonik|Pachonik]]
+| uitspeler4         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Mitchell van Rooijen|Van Rooijen]]
+| uitspeler7         =[[Rayan El Azrak|El Azrak]] {{Gele kaart|64|64}}
+| uitspeler8         =[[Kees de Boer (voetballer)|De Boer]]
+| uitspeler9         =[[Joeri Schroijen|Schroijen]]
+| uitspeler10        =[[Sven Braken|Braken]]
+| uitspeler11        =[[Carl Johansson (voetballer)|Johansson]] {{Wissel uit-in|64}} [[Yahcuroo Roemer|Roemer]])
+| reservebankuitploeg=[[Lukáš Zima|Zima]], [[Jens Craenmehr|Craenmehr]], [[Joep Munsters|J. Munsters]], [[Levi Smans|Smans]], [[Niek Munsters|N. Munsters]], [[Nick Venema|Venema]]
+}}
+
+Speelronde 37:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />29 april 2022, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Excelsior Rotterdam|Excelsior]]
+| ruststand            =0-0
+| eindstand            =2-2
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.223
+| scheidsrechter       =Arbiter: [[Martijn Vos|Vos]]
+| doelpuntenthuis      =[[Joeri Schroijen|Schroijen]] {{Goal|49}}<br>[[Sven Braken|Braken]] {{Goal|73}}
+| doelpuntenuit        ={{Goal|83}} [[Couhaib Driouech|Driouech]]<br>{{Goal|90+3}} [[Marouan Azarkan|Azarkan]]
+| bijzonderheden       =
+| thuisspeler1         =[[Delano van Crooij|Van Crooij]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]] {{Gele kaart|25|25}}
+| thuisspeler3         =[[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4         =[[Joep Kluskens|Kluskens]] {{Gele kaart|83|83}}
+| thuisspeler5         =[[Simon Janssen|Janssen]] {{Wissel uit-in|87}} [[Joep Munsters|J. Munsters]])
+| thuisspeler6         =[[Kees de Boer (voetballer)|De Boer]]
+| thuisspeler7         =[[Rayan El Azrak|El Azrak]] {{Wissel uit-in|84}} [[Niek Munsters|N. Munsters]])
+| thuisspeler8         =[[Carl Johansson (voetballer)|Johansson]] {{Wissel uit-in|87}} [[Yahcuroo Roemer|Roemer]])
+| thuisspeler9         =[[Joeri Schroijen|Schroijen]]
+| thuisspeler10        =[[Nick Venema|Venema]] {{Wissel uit-in|78}} [[Mitchell van Rooijen|Van Rooijen]])
+| thuisspeler11        =[[Sven Braken|Braken]] {{Gele kaart|52|52}}
+| reservebankthuisploeg=[[Jens Craenmehr|Craenmehr]], [[Ian Hussein Ngobi|Ngobi]], [[Stan van Dijck|Van Dijck]], [[Wassim Essanoussi|Essanoussi]], [[Ertan Hajdaraj|Hajdaraj]], [[Thijme Verheijen|Verheijen]]
+| uitspeler1         =[[Pascal Kuiper|Kuiper]]
+| uitspeler2         =[[Siebe Horemans|Horemans]] {{Gele kaart|35|35}} {{Wissel uit-in|46}} [[Abdallah Aberkane|Aberkane]])
+| uitspeler3         =[[Sven Nieuwpoort|Nieuwpoort]] {{Wissel uit-in|46}} [[Nikita Vlasenko|Vlasenko]])
+| uitspeler4         =[[Redouan El Yaakoubi|El Yaakoubi]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|90|90}}
+| uitspeler5         =[[Nathan Tjoe-A-On|Tjoe-A-On]] {{Wissel uit-in|46}} [[Brandon Ormonde-Ottewill|Ormonde-Ottewill]])
+| uitspeler6         =[[Joshua Eijgenraam|Eijgenraam]]
+| uitspeler7         =[[Michael Chacón|Chacón]] {{Gele kaart|52|52}} {{Wissel uit-in|69}} [[Kenzo Goudmijn|Goudmijn]])
+| uitspeler8         =[[Julian Baas|Baas]] {{Wissel uit-in|80}} [[Couhaib Driouech|Driouech]])
+| uitspeler9         =[[Marouan Azarkan|Azarkan]]
+| uitspeler10        =[[Reuven Niemeijer|Niemeijer]]
+| uitspeler11        =[[Nikolas Agrafiotis|Agrafiotis]]
+| reservebankuitploeg=[[Stijn van Gassel|Van Gassel]], [[Raphaël Eyongo|Eyongo]], [[Luuk Admiraal|Admiraal]]
+}}
+
+Speelronde 38:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />6 mei 2022, 20:00
+| thuisploeg           =[[Jong FC Utrecht]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-2
+| eindstand            =2-3
+| stadion              =[[Sportcomplex Zoudenbalch]], [[Utrecht (stad)|Utrecht]]
+| toeschouwers         =402
+| scheidsrechter       =Arbiter: [[Laurens Gerrets|Gerrets]]
+| doelpuntenthuis      =[[Mees Rijks|Rijks]] {{Goal|23}}<br>[[Mohamed Mallahi|Mallahi]] {{Goal|51}}
+| doelpuntenuit        ={{Goal|19}} [[Nick Venema|Venema]]<br>{{Goal|33}} [[Mitchell van Rooijen|Van Rooijen]]<br>{{Goal|61}} [[Sven Braken|Braken]]
+| bijzonderheden       =[[Tobias Pachonik|Pachonik]] automatisch geschorst vanwege 5e [[gele kaart]]. 
+| thuisspeler1         =[[Thijmen Nijhuis|Nijhuis]]
+| thuisspeler2         =[[Julliani Eersteling|Eersteling]]
+| thuisspeler3         =[[Dylan Timber|Timber]] {{Gele kaart|78|78}}
+| thuisspeler4         =[[Kjeld van den Hoek|Van den Hoek]] {{Wissel uit-in|81}} [[Mohamed Akharaz|Akharaz]])
+| thuisspeler5         =[[Gabriël Çulhacı|Çulhacı]]
+| thuisspeler6         =[[Yuya Ikeshita|Ikeshita]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler7         =[[Oussama Alou|Alou]] {{Wissel uit-in|62}} [[Ayman Sellouf|Sellouf]])
+| thuisspeler8         =[[Albert Lottin|Lottin]]
+| thuisspeler9         =[[Mohamed Mallahi|Mallahi]]
+| thuisspeler10        =[[Mees Rijks|Rijks]]
+| thuisspeler11        =[[Derensili Sanches Fernandes|Sanches Fernandes]]
+| reservebankthuisploeg=[[Kevin Gadellaa|Gadellaa]], [[Wessel Kooy|Kooy]], [[Sylian Mokono|Mokono]], [[Raymond Huizing|Huizing]], [[Joshua Mukeh|Mukeh]], [[Imanuel Bonsu|Bonsu]], [[Bagus Kahfi|Kahfi]]
+| uitspeler1         =[[Lukáš Zima|Zima]]
+| uitspeler2         =[[Ian Hussein Ngobi|Ngobi]]
+| uitspeler3         =[[Joep Kluskens|Kluskens]]
+| uitspeler4         =[[Kees de Boer (voetballer)|De Boer]]
+| uitspeler5         =[[Simon Janssen|Janssen]]
+| uitspeler6         =[[Mitchell van Rooijen|Van Rooijen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|64|64}}
+| uitspeler7         =[[Carl Johansson (voetballer)|Johansson]] {{Gele kaart|21|21}}
+| uitspeler8         =[[Rayan El Azrak|El Azrak]] {{Gele kaart|30|30}}
+| uitspeler9         =[[Nick Venema|Venema]] {{Wissel uit-in|90}} [[Yahcuroo Roemer|Roemer]])
+| uitspeler10        =[[Sven Braken|Braken]]
+| uitspeler11        =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|84}} [[Stan van Dijck|Van Dijck]])
+| reservebankuitploeg=[[Delano van Crooij|Van Crooij]], [[Jens Craenmehr|Craenmehr]], [[Joep Munsters|J. Munsters]], [[Ertan Hajdaraj|Hajdaraj]], [[Niek Munsters|N. Munsters]], 
+}}
+
+=== [[KNVB beker]] ===
+{{Zie hoofdartikel|KNVB beker 2021/22 (mannen)}}
+
+Eerste ronde:
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />26 oktober 2021, 21:00
+| thuisploeg           =[[NAC Breda]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =1-1
+| stadion              =[[Rat Verlegh Stadion]], [[Breda]]
+| toeschouwers         =11.635
+| scheidsrechter       =Arbiter: [[Martin van den Kerkhof|Van den Kerkhof]]
+| doelpuntenthuis      =[[Thom Haye|Haye]] {{Goal|89}}<br />[[Moïse Adiléhou|Adiléhou]] {{pengoal}}<br />[[Danny Bakker (16 januari 1995)|Bakker]] {{pengoal}}<br />[[Boris van Schuppen|Van Schuppen]] {{pengoal}}<br />[[Thom Haye|Haye]] {{pengoal}}
+| penaltiesthuis       =
+| doelpuntenuit        ={{Goal|33}} [[Yannick Leliendal|Leliendal]]<br />{{pengoal}} [[Sven Braken|Braken]]<br />{{penmis}} [[Brian Koglin|Koglin]]<br />{{pengoal}} [[Stan van Dijck|Van Dijck]]<br />{{penmis}} [[Kees de Boer (voetballer)|De Boer]]
+| penaltiesuit         = 
+| bijzonderheden       =1-1 na verlenging, 4-2 na [[Strafschop (voetbal)|penalty's]]. VVV uitgeschakeld. [[Gele kaart]] voor trainer [[Jos Luhukay|Luhukay]] in de 71e minuut.
+| thuisspeler1         =[[Nick Olij|Olij]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler2         =[[Ruben Ligeon|Ligeon]] {{Wissel uit-in|75}} [[Moreno Rutten|Rutten]])
+| thuisspeler3         =[[Dion Malone|Malone]]
+| thuisspeler4         =[[Danny Bakker (16 januari 1995)|Bakker]]
+| thuisspeler5         =[[Michaël Maria|Maria]] {{Wissel uit-in|94}} [[Jethro Mashart|Mashart]])
+| thuisspeler6         =[[Boris van Schuppen|Van Schuppen]]
+| thuisspeler7         =[[Sabir Agougil|Agougil]] {{Wissel uit-in|85}} [[Moïse Adiléhou|Adiléhou]])
+| thuisspeler8         =[[Yassine Azzagari|Azzagari]] {{Gele kaart|49|49}} {{Wissel uit-in|61}} [[Thom Haye|Haye]])
+| thuisspeler9         =[[Kaj de Rooij|De Rooij]] {{Wissel uit-in|46}} [[Odysseus Velanas|Velanas]])
+| thuisspeler10        =[[Ralf Seuntjens|Seuntjens]]
+| thuisspeler11        =[[Pjotr Kestens|Kestens]] {{Wissel uit-in|75}} [[Ezechiel Banzuzi|Banzuzi]])
+| reservebankthuisploeg=[[Roy Kortsmit|Kortsmit]], [[Colin Rösler|Rösler]], [[Milan Vanacker|Vanacker]]
+| uitspeler1         =[[Delano van Crooij|Van Crooij]]
+| uitspeler2         =[[Tobias Pachonik|Pachonik]] {{Wissel uit-in|75}} [[Joep Munsters|J. Munsters]])
+| uitspeler3         =[[Kristopher Da Graca|Da Graca]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|71|71}}
+| uitspeler4         =[[Brian Koglin|Koglin]]
+| uitspeler5         =[[Yannick Leliendal|Leliendal]] {{Wissel uit-in|69}} [[Simon Janssen|Janssen]])
+| uitspeler6         =[[Tristan Dekker|Dekker]]
+| uitspeler7         =[[Mitchell van Rooijen|Van Rooijen]] {{Wissel uit-in|114}} [[Levi Smans|Smans]])
+| uitspeler8         =[[Kees de Boer (voetballer)|De Boer]]
+| uitspeler9         =[[Aaron Bastiaans|Bastiaans]] {{Gele kaart|51|51}} {{Wissel uit-in|58}} [[Yahcuroo Roemer|Roemer]])
+| uitspeler10        =[[Ertan Hajdaraj|Hajdaraj]] {{Wissel uit-in|75}} [[Sven Braken|Braken]])
+| uitspeler11        =[[Joeri Schroijen|Schroijen]] {{Gele kaart|74|74}} {{Wissel uit-in|114}} [[Stan van Dijck|Van Dijck]])
+| reservebankuitploeg=[[Lukáš Zima|Zima]], [[Bram Verbong|Verbong]], [[Wassim Essanoussi|Essanoussi]], [[Thijme Verheijen|Verheijen]], [[Erik Sorga|Sorga]]
+}}
+
+== Oefenwedstrijden ==
+
+=== Voorbereiding ===
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />6 juli 2021, 19:00
+| thuisploeg           =[[SV Venray]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =0-4
+| stadion              =Sportpark "De Wieën", [[Venray (plaats)|Venray]]
+| toeschouwers         =500
+| scheidsrechter       =Arbiter: [[Nick Tunnissen|Tunnissen]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|48}} [[Jonas Theuerzeit|Theuerzeit]]<br>{{Goal|52}} [[Stan van Dijck|Van Dijck]]<br>{{Goal|79}} [[Levi Smans|Smans]]<br>{{Goal|85|e.d.}} [[Julian Rommen]]
+| bijzonderheden       =[[Yannick Leliendal|Leliendal]] speelt op proef mee.
+| thuisspeler1         =[[Sam Stiphout|Stiphout]]
+| thuisspeler2         =[[Jarno Peeters]]
+| thuisspeler3         =[[Timo van de Voort|Van de Voort]]
+| thuisspeler4         =[[Robert Willemse|Willemse]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler5         =[[Stijn Brinkman|Brinkman]]
+| thuisspeler6         =[[Bram Kersten|B. Kersten]]
+| thuisspeler7         =[[Roel Cornelissen|Cornelissen]]
+| thuisspeler8         =[[Jesse Rommen]]
+| thuisspeler9         =[[Niek Versteegen|Versteegen]]
+| thuisspeler10        =[[Stan Kersten|S. Kersten]]
+| thuisspeler11        =[[Bram Vievermans|Vievermans]]
+| reservebankthuisploeg=[[Arjan Ardts|Ardts]], [[Rick Egelmeers|Egelmeers]], [[Jeroen Vullings (voetballer)|Vullings]], [[Armend Shala|Shala]], [[Julian Rommen]], [[Jesse Peeters]], [[Joy Koenen|Koenen]] {{Gele kaart|61|61}}, [[Danny Pelzer|Pelzer]], [[Mo Hilami|Hilami]], [[Guus Achten|Achten]], [[Tim Jeuken|Jeuken]], [[Soufian Aris|Aris]]
+| uitspeler1         =[[Delano van Crooij|Van Crooij]] {{Wissel uit-in|46}} [[Bram Verbong|Verbong]])
+| uitspeler2         =[[Guus Hupperts|Hupperts]] {{Wissel uit-in|46}} [[Tobias Pachonik|Pachonik]])
+| uitspeler3         =[[Kristopher Da Graca|Da Graca]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Stan van Dijck|Van Dijck]])
+| uitspeler4         =[[Stan Henderikx|Henderikx]] {{Wissel uit-in|46}} [[Brian Koglin|Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]])
+| uitspeler5         =[[Yannick Leliendal|Leliendal]] {{Wissel uit-in|46}} [[Joël Roeffen|Roeffen]] {{Wissel uit-in|58}} [[Stan Henderikx|Henderikx]]))
+| uitspeler6         =[[Lars Nabbe|Nabbe]] {{Wissel uit-in|46}} [[Jonas Theuerzeit|Theuerzeit]])
+| uitspeler7         =[[Niek Munsters|N. Munsters]] {{Wissel uit-in|46}} [[Roy Gelmi|Gelmi]])
+| uitspeler8         =[[Simon Janssen|Janssen]] {{Wissel uit-in|46}} [[Joep Munsters|J. Munsters]])
+| uitspeler9         =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|46}} [[Aaron Bastiaans|Bastiaans]])
+| uitspeler10        =[[Sven Braken|Braken]] {{Wissel uit-in|46}} [[Levi Smans|Smans]])
+| uitspeler11        =[[Thijme Verheijen|Verheijen]] {{Wissel uit-in|46}} [[Wassim Essanoussi|Essanoussi]])
+| reservebankuitploeg=
+}}
+
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />9 juli 2021, 19:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[VV UNA]]
+| ruststand            =0-0
+| eindstand            =2-0
+| stadion              =Sportpark "Dijckerhof", [[Reuver]]
+| toeschouwers         =250 (uitverkocht)
+| scheidsrechter       =Arbiter: [[Jerôme Vries|Vries]]
+| doelpuntenthuis      =[[Niek Munsters|N. Munsters]] {{Goal|75}}<br>[[Yahcuroo Roemer|Roemer]] {{Goal|79}}
+| doelpuntenuit        =
+| bijzonderheden       =Maximaal 250 toeschouwers toegelaten vanwege corona-maatregelen. [[Yannick Leliendal|Leliendal]] speelt op proef mee.
+| thuisspeler1         =[[Delano van Crooij|Van Crooij]]
+| thuisspeler2         =[[Tobias Pachonik|Pachonik]] {{Wissel uit-in|46}} [[Tristan Dekker|Dekker]] {{Wissel uit-in|50}} [[Jonas Theuerzeit|Theuerzeit]]))
+| thuisspeler3         =[[Stan van Dijck|Van Dijck]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Kristopher Da Graca|Da Graca]])
+| thuisspeler4         =[[Stan Henderikx|Henderikx]] {{Wissel uit-in|46}} [[Brian Koglin|Koglin]])
+| thuisspeler5         =[[Roy Gelmi|Gelmi]] {{Wissel uit-in|46}} [[Yannick Leliendal|Leliendal]])
+| thuisspeler6         =[[Lars Nabbe|Nabbe]] {{Wissel uit-in|46}} [[Kees de Boer (voetballer)|De Boer]])
+| thuisspeler7         =[[Niek Munsters|N. Munsters]] {{Wissel uit-in|46}} [[Wassim Essanoussi|Essanoussi]])
+| thuisspeler8         =[[Joep Munsters|J. Munsters]] {{Wissel uit-in|46}} [[Simon Janssen|Janssen]])
+| thuisspeler9         =[[Aaron Bastiaans|Bastiaans]] {{Wissel uit-in|65}} [[Niek Munsters|N. Munsters]])
+| thuisspeler10        =[[Levi Smans|Smans]] {{Wissel uit-in|46}} [[Sven Braken|Braken]])
+| thuisspeler11        =[[Thijme Verheijen|Verheijen]] {{Wissel uit-in|46}} [[Yahcuroo Roemer|Roemer]])
+| reservebankthuisploeg=[[Tim Schrick (voetballer)|Schrick]]
+| uitspeler1         =[[Yannick Derix|Derix]]
+| uitspeler2         =[[Thomas Horsten|Horsten]] {{Wissel uit-in|46}} [[Klaas Wijnsma|Wijnsma]])
+| uitspeler3         =[[Noël van Gerven|Van Gerven]] {{Wissel uit-in|46}} [[Jelle Born|Born]])
+| uitspeler4         =[[Tom Scheepers|Scheepers]] {{Wissel uit-in|46}} [[Yoeri Sijbers|Sijbers]])
+| uitspeler5         =[[Louisben Jagt|Jagt]] {{Wissel uit-in|46}} [[Alberto Puts|Puts]])
+| uitspeler6         =[[Abdiasis Eenow Dahir|Dahir]] {{Wissel uit-in|46}} [[Rob van Boekel|R. van Boekel]])
+| uitspeler7         =[[Brian Boogers|Boogers]] {{Wissel uit-in|46}} [[Sten Senders|Senders]])
+| uitspeler8         =[[Samuel Franssen|Franssen]] {{Wissel uit-in|46}} [[Marlon Burggraaf|Burggraaf]])
+| uitspeler9         =[[Bassou Boulghalgh|Boulghalgh]] {{Wissel uit-in|46}} [[Nick Tielemans|Tielemans]])
+| uitspeler10        =[[Max van den Akker|Van den Akker]] {{Wissel uit-in|46}} [[Talip Arslan|Arslan]])
+| uitspeler11        =[[Serhat Koç|Koç]] {{Wissel uit-in|46}} [[Teun Willems|Willems]])
+| reservebankuitploeg=
+}}
+
+{{Tabel voetbalwedstrijd
+| datum                =donderdag<br />15 juli 2021, 19:00
+| thuisploeg           ={{DE-VLAG}} [[SV Straelen]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-2
+| eindstand            =2-2
+| stadion              =Stadion an der Römerstraße, [[Straelen]]
+| toeschouwers         =300
+| scheidsrechter       =Arbiter: [[Cedric Gottschalk|Gottschalk]]
+| doelpuntenthuis      =[[Çağatay Kader|Kader]] {{Goal|5}}<br>[[Çağatay Kader|Kader]] {{Goal|55}}
+| doelpuntenuit        ={{Goal|8}} [[Wassim Essanoussi|Essanoussi]]<br>{{Goal|10}} [[Wassim Essanoussi|Essanoussi]]
+| bijzonderheden       =[[Yannick Leliendal|Leliendal]] speelt op proef mee. Wedstrijd in 89e minuut voortijdig beëindigd vanwege ernstige blessure [[Niek Munsters|N. Munsters]] ([[kuitbeen]]breuk).
+| thuisspeler1         =[[Robin Udegbe|Udegbe]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler2         =[[Ole Päffgen|Päffgen]]
+| thuisspeler3         =[[Adli Lachheb|Lachheb]] {{Wissel uit-in|65}} [[Kino Delorge|Delorge]])
+| thuisspeler4         =[[Jelle van Benthem|Van Benthem]]
+| thuisspeler5         =[[Noah Holtschoppen|Holtschoppen]] {{Wissel uit-in|46}} [[Toshiaki Miyamoto|Miyamoto]])
+| thuisspeler6         =[[Kevin Wolze|Wolze]] {{Wissel uit-in|82}} [[Kanta Ishii|Ishii]])
+| thuisspeler7         =[[Glody Ngyombo|Ngyombo]] {{Wissel uit-in|46}} [[Tobias Peitz|Peitz]])
+| thuisspeler8         =[[Kelvin Lunga|Lunga]] {{Wissel uit-in|65}} [[Timo Mehlich|Mehlich]])
+| thuisspeler9         =[[Arlind Shoshi|Shoshi]] {{Wissel uit-in|46}} [[Florian Zorn|Zorn]])
+| thuisspeler10        =[[Çağatay Kader|Kader]] {{Wissel uit-in|74}} [[Yassin Merzagua|Merzagua]])
+| thuisspeler11        =[[Yassine Bouchama|Bouchama]] {{Wissel uit-in|82}} [[Aram Abdelkarim|Abdelkarim]])
+| reservebankthuisploeg=
+| uitspeler1         =[[Lukáš Zima|Zima]] {{Wissel uit-in|46}} [[Delano van Crooij|Van Crooij]])
+| uitspeler2         =[[Guus Hupperts|Hupperts]] {{Wissel uit-in|63}} [[Tobias Pachonik|Pachonik]])
+| uitspeler3         =[[Kristopher Da Graca|Da Graca]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|63}} [[Stan van Dijck|Van Dijck]] [[Bestand:Captain sports.svg|12px|Aanvoerder]])
+| uitspeler4         =[[Brian Koglin|Koglin]] {{Wissel uit-in|63}} [[Stan Henderikx|Henderikx]])
+| uitspeler5         =[[Yannick Leliendal|Leliendal]] {{Wissel uit-in|63}} [[Roy Gelmi|Gelmi]])
+| uitspeler6         =[[Simon Janssen|Janssen]] {{Wissel uit-in|63}} [[Lars Nabbe|Nabbe]])
+| uitspeler7         =[[Kees de Boer (voetballer)|De Boer]] {{Wissel uit-in|63}} [[Niek Munsters|N. Munsters]])
+| uitspeler8         =[[Wassim Essanoussi|Essanoussi]] {{Wissel uit-in|63}} [[Joep Munsters|J. Munsters]])
+| uitspeler9         =[[Yahcuroo Roemer|Roemer]] {{Wissel uit-in|63}} [[Thijme Verheijen|Verheijen]])
+| uitspeler10        =[[Sven Braken|Braken]] {{Wissel uit-in|63}} [[Levi Smans|Smans]])
+| uitspeler11        =[[Aaron Bastiaans|Bastiaans]] {{Wissel uit-in|70}} [[Yahcuroo Roemer|Roemer]])
+| reservebankuitploeg=[[Jens Craenmehr|Craenmehr]]
+}}
+
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />23 juli 2021, 19:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Helmond Sport]]
+| ruststand            =1-2
+| eindstand            =1-4
+| stadion              =Sportpark "Ter Horst", [[Horst (Limburg)|Horst]]
+| toeschouwers         =250 (uitverkocht)
+| scheidsrechter       =Arbiter: [[Stan Verhaag|Verhaag]]
+| doelpuntenthuis      =[[Sven Braken|Braken]] {{Goal|45}}
+| doelpuntenuit        ={{Goal|16}} [[Jelle Goselink|Goselink]]<br>{{Goal|21}} [[Jules Houttequiet|Houttequiet]]<br>{{Goal|49}} [[Jelle Goselink|Goselink]]<br>{{Goal|60}} [[Arno Van Keilegom|Van Keilegom]]
+| bijzonderheden       =Maximaal 250 toeschouwers toegelaten vanwege corona-maatregelen.
+| thuisspeler1         =[[Lukáš Zima|Zima]]
+| thuisspeler2         =[[Guus Hupperts|Hupperts]]
+| thuisspeler3         =[[Kristopher Da Graca|Da Graca]]
+| thuisspeler4         =[[Brian Koglin|Koglin]] {{Wissel uit-in|75}} [[Stan van Dijck|Van Dijck]])
+| thuisspeler5         =[[Yannick Leliendal|Leliendal]] {{Wissel uit-in|63}} [[Stan Henderikx|Henderikx]])
+| thuisspeler6         =[[Simon Janssen|Janssen]] {{Wissel uit-in|75}} [[Lars Nabbe|Nabbe]])
+| thuisspeler7         =[[Kees de Boer (voetballer)|De Boer]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Wassim Essanoussi|Essanoussi]] {{Wissel uit-in|63}} [[Levi Smans|Smans]])
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]]
+| thuisspeler10        =[[Sven Braken|Braken]]
+| thuisspeler11        =[[Aaron Bastiaans|Bastiaans]] {{Wissel uit-in|63}} [[Thijme Verheijen|Verheijen]])
+| reservebankthuisploeg=[[Delano van Crooij|Van Crooij]], [[Tobias Pachonik|Pachonik]], [[Joep Munsters|J. Munsters]]
+| uitspeler1         =[[Robin Mantel|Mantel]]
+| uitspeler2         =[[Boyd Reith|Reith]] {{Wissel uit-in|67}} [[Paul Fosu-Mensah|Fosu-Mensah]])
+| uitspeler3         =[[Maxime De Bie|De Bie]] {{Wissel uit-in|67}} [[Keyennu Lont|Lont]])
+| uitspeler4         =[[Robin van der Meer|Van der Meer]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5         =[[Dean van der Sluys|Van der Sluys]]
+| uitspeler6         =[[Jellert Van Landschoot|Van Landschoot]] {{Wissel uit-in|67}} [[Jordy Thomassen|Thomassen]])
+| uitspeler7         =[[Gaétan Bosiers|Bosiers]]
+| uitspeler8         =[[Jarno Lion|Lion]] {{Wissel uit-in|77}} [[Maxime De Bie|De Bie]])
+| uitspeler9         =[[Arno Van Keilegom|Van Keilegom]] {{Wissel uit-in|67}} [[Jessy Hendrikx|Hendrikx]])
+| uitspeler10        =[[Jelle Goselink|Goselink]] {{Wissel uit-in|67}} [[Ilias Breugelmans|Breugelmans]])
+| uitspeler11        =[[Jules Houttequiet|Houttequiet]] {{Wissel uit-in|67}} [[Sander Vereijken|Vereijken]])
+| reservebankuitploeg=[[Dries Arfaoui|Arfaoui]]
+}}
+
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />31 juli 2021, 16:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             ={{GR-VLAG}} [[Panathinaikos FC|Panathinaikos]]
+| ruststand            =1-2
+| eindstand            =2-2
+| penaltyscore         =3-5
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =1.700
+| scheidsrechter       =Arbiter: [[Ingmar Oostrom|Oostrom]]
+| doelpuntenthuis      =[[Sven Braken|Braken]] {{Goal|10}}<br>[[Mitchell van Rooijen|Van Rooijen]] {{Goal|71}}<br>[[Joeri Schroijen|Schroijen]] {{pengoal}}<br>[[Brian Koglin|Koglin]] {{pengoal}}<br>[[Mitchell van Rooijen|Van Rooijen]] {{penmis}}<br>[[Tobias Pachonik|Pachonik]] {{pengoal}}<br>[[Simon Janssen|Janssen]]
+| doelpuntenuit        ={{Goal|38}} [[Aitor Cantalapiedra|Aitor]]<br>{{Goal|45}} [[Yeni N'Gbakoto|Ngbakoto]]<br>{{pengoal}} [[Anastasios Chatzigiovanis|Chatzigiovanis]]<br>{{pengoal}} [[Federico Macheda|Macheda]]<br>{{pengoal}} [[Yassin Ayoub|Ayoub]]<br>{{pengoal}} [[Facundo Sánchez|Sánchez]]<br>{{pengoal}} [[Ilias Chatzitheodoridis|Chatzitheodoridis]]
+| bijzonderheden       =Panathinaikos wint 18e editie [[Herman Teeuwen Memorial]].
+| thuisspeler1         =[[Lukáš Zima|Zima]]
+| thuisspeler2         =[[Guus Hupperts|Hupperts]]
+| thuisspeler3         =[[Kristopher Da Graca|Da Graca]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|73}} [[Stan Henderikx|Henderikx]])
+| thuisspeler4         =[[Brian Koglin|Koglin]]
+| thuisspeler5         =[[Joep Munsters|J. Munsters]] {{Wissel uit-in|46}} [[Yannick Leliendal|Leliendal]])
+| thuisspeler6         =[[Stan van Dijck|Van Dijck]] {{Wissel uit-in|61}} [[Simon Janssen|Janssen]])
+| thuisspeler7         =[[Kees de Boer (voetballer)|De Boer]] {{Wissel uit-in|80}} [[Tobias Pachonik|Pachonik]])
+| thuisspeler8         =[[Wassim Essanoussi|Essanoussi]] {{Wissel uit-in|61}} [[Mitchell van Rooijen|Van Rooijen]] {{Gele kaart|75|75}})
+| thuisspeler9         =[[Yahcuroo Roemer|Roemer]]
+| thuisspeler10        =[[Sven Braken|Braken]] {{Wissel uit-in|85}} [[Levi Smans|Smans]])
+| thuisspeler11        =[[Thijme Verheijen|Verheijen]] {{Wissel uit-in|61}} [[Joeri Schroijen|Schroijen]])
+| reservebankthuisploeg=[[Delano van Crooij|Van Crooij]], [[Aaron Bastiaans|Bastiaans]], [[Lars Nabbe|Nabbe]]
+| uitspeler1         =[[Sokratis Dioudis|Dioudis]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|64}} [[Vasilis Xenopoulos|Xenopoulos]])
+| uitspeler2         =[[Giannis Kotsiras|Kotsiras]] {{Wissel uit-in|46}} [[Facundo Sánchez|Sánchez]])
+| uitspeler3         =[[Juan Carlos Pérez López|Juankar]] {{Wissel uit-in|46}} [[Ilias Chatzitheodoridis|Chatzitheodoridis]])
+| uitspeler4         =[[Fran Vélez|Vélez]] {{Wissel uit-in|61}} [[Dimitris Serpezis|Serpezis]])
+| uitspeler5         =[[Giorgos Sideras|Sideras]] {{Wissel uit-in|64}} [[Alexandros Robi|Robi]])
+| uitspeler6         =[[Rubén Pérez del Mármol|Pérez]] {{Wissel uit-in|46}} [[Sotiris Alexandropoulos|Alexandropoulos]])
+| uitspeler7         =[[Maurício José da Silveira Júnior|Maurício]] {{Wissel uit-in|46}} [[Yassin Ayoub|Ayoub]])
+| uitspeler8         =[[Yeni N'Gbakoto|Ngbakoto]] {{Wissel uit-in|46}} [[Anastasios Chatzigiovanis|Chatzigiovanis]] [[Bestand:Captain sports.svg|12px|Aanvoerder]])
+| uitspeler9         =[[Aitor Cantalapiedra|Aitor]] {{Wissel uit-in|46}} [[António Xavier|Xavier]])
+| uitspeler10        =[[Carlos Daniel López Huesca|Carlitos]] {{Wissel uit-in|46}} [[Giannis Bouzoukis|Bouzoukis]])
+| uitspeler11        =[[Fotis Ioannidis|Ioannidis]] {{Wissel uit-in|46}} [[Federico Macheda|Macheda]])
+| reservebankuitploeg=[[Nikos Christogeorgos|Christogeorgos]], [[Younousse Sankharé|Sankharé]], [[Andreas Athanasakopoulos|Athanasakopoulos]], [[Argyris Kampetsis|Kampetsis]]
+}}
+
+==Statistieken==
+===Eindstand VVV-Venlo in Eerste divisie 2021/2022===
+{| class="wikitable" style="width:100%; font-size:85%;"
+! align=center|Stand
+! align=center|Gespeeld
+! align=center|Gewonnen
+! align=center|Gelijk
+! align=center|Verloren
+! align=center|Punten
+! align=center|Doelpunten voor<br />[[Bestand:Soccerball.png|15px]]
+! align=center|Doelpunten tegen<br />[[Bestand:Soccerball.png|15px]]
+! align=center|Gele kaarten<br />[[Bestand:Yellow card.svg|15px]]
+! align=center|Rode kaarten<br />[[Bestand:Red card.svg|15px]]
+|-
+| align=center| 10e
+| align=center| 38
+| align=center| 14
+| align=center| 6
+| align=center| 18
+| align=center| 48
+| align=center| 50
+| align=center| 64
+| align=center| 61
+| align=center| 1
+|}
+
+===Stand, punten en doelpunten per speelronde 2021/2022===
+{| class="wikitable" style="width:100%; font-size:85%;"
+|- valign=top
+! align=center| Speelronde
+! align=center| 1
+! align=center| 2
+! align=center| 3
+! align=center| 4
+! align=center| 5
+! align=center| 6
+! align=center| 7
+! align=center| 8
+! align=center| 9
+! align=center| 10
+! align=center| 11
+! align=center| 12
+! align=center| 13
+! align=center| 14
+! align=center| 15
+! align=center| 16
+! align=center| 17
+! align=center| 18
+! align=center| 19
+! align=center| 20
+! align=center| 21
+! align=center| 22
+! align=center| 23
+! align=center| 24
+! align=center| 25
+! align=center| 26
+! align=center| 27
+! align=center| 28
+! align=center| 29
+! align=center| 30
+! align=center| 31
+! align=center| 32
+! align=center| 33
+! align=center| 34
+! align=center| 35
+! align=center| 36
+! align=center| 37
+! align=center| 38
+! align=center| '''Totaal'''
+|-
+! align=center | Aantal punten per speelronde
+| align=center | 1
+| align=center | 0
+| align=center | 3
+| align=center | 0
+| align=center | 3
+| align=center | 3
+| align=center | 0
+| align=center | 3
+| align=center | 0
+| align=center | 3
+| align=center | 0
+| align=center | 0
+| align=center | 0
+| align=center | 0
+| align=center | 0
+| align=center | 3
+| align=center | 1
+| align=center | 3
+| align=center | 0
+| align=center | 0
+| align=center | 3
+| align=center | 0
+| align=center | 0
+| align=center | 3
+| align=center | 3
+| align=center | 1
+| align=center | 3
+| align=center | 1
+| align=center | 0
+| align=center | 3
+| align=center | 0
+| align=center | 1
+| align=center | 0
+| align=center | 0
+| align=center | 3
+| align=center | 0
+| align=center | 1
+| align=center | 3
+! align=center | '''48'''
+|-
+! align=center | Aantal punten na speelronde
+| align=center | 1
+| align=center | 1
+| align=center | 4
+| align=center | 4
+| align=center | 7
+| align=center | 10
+| align=center | 10
+| align=center | 13
+| align=center | 13
+| align=center | 16
+| align=center | 16
+| align=center | 16
+| align=center | 16
+| align=center | 16
+| align=center | 16
+| align=center | 19
+| align=center | 20
+| align=center | 23
+| align=center | 23
+| align=center | 23
+| align=center | 26
+| align=center | 26
+| align=center | 26
+| align=center | 29
+| align=center | 32
+| align=center | 33
+| align=center | 36
+| align=center | 37
+| align=center | 37
+| align=center | 40
+| align=center | 40
+| align=center | 41
+| align=center | 41
+| align=center | 41
+| align=center | 44
+| align=center | 44
+| align=center | 45
+| align=center | 48
+! align=center | '''48'''
+|-
+! align=center | Stand na speelronde
+| align=center | 10e
+| align=center | 13e
+| align=center | 10e
+| align=center | 15e
+| align=center | 8e
+| align=center | 6e
+| align=center | 10e
+| align=center | 9e
+| align=center | 9e
+| align=center | 7e
+| align=center | 10e
+| align=center | 11e
+| align=center | 13e
+| align=center | 15e
+| align=center | 16e
+| align=center | 15e
+| align=center | 14e
+| align=center | 11e
+| align=center | 11e
+| align=center | 12e
+| align=center | 11e
+| align=center | 11e
+| align=center | 11e
+| align=center | 11e
+| align=center | 10e
+| align=center | 11e
+| align=center | 10e
+| align=center | 10e
+| align=center | 10e
+| align=center | 10e
+| align=center | 10e
+| align=center | 10e
+| align=center | 10e
+| align=center | 10e
+| align=center | 10e
+| align=center | 10e
+| align=center | 11e
+| align=center | 10e
+! align=center | '''10e'''
+|-
+! align=center | Aantal doelpunten per speelronde
+| align=center | 2
+| align=center | 1
+| align=center | 2
+| align=center | 0
+| align=center | 1
+| align=center | 2
+| align=center | 1
+| align=center | 1
+| align=center | 1
+| align=center | 2
+| align=center | 0
+| align=center | 1
+| align=center | 0
+| align=center | 1
+| align=center | 0
+| align=center | 2
+| align=center | 0
+| align=center | 3
+| align=center | 1
+| align=center | 2
+| align=center | 2
+| align=center | 1
+| align=center | 0
+| align=center | 4
+| align=center | 5
+| align=center | 1
+| align=center | 1
+| align=center | 0
+| align=center | 0
+| align=center | 3
+| align=center | 0
+| align=center | 0
+| align=center | 0
+| align=center | 1
+| align=center | 3
+| align=center | 1
+| align=center | 2
+| align=center | 3
+! align=center | '''50'''
+|-
+! align=center | Aantal tegendoelpunten per speelronde
+| align=center | 2
+| align=center | 2
+| align=center | 1
+| align=center | 1
+| align=center | 0
+| align=center | 1
+| align=center | 2
+| align=center | 0
+| align=center | 2
+| align=center | 0
+| align=center | 3
+| align=center | 2
+| align=center | 1
+| align=center | 3
+| align=center | 2
+| align=center | 0
+| align=center | 0
+| align=center | 1
+| align=center | 2
+| align=center | 3
+| align=center | 1
+| align=center | 4
+| align=center | 2
+| align=center | 2
+| align=center | 0
+| align=center | 1
+| align=center | 0
+| align=center | 0
+| align=center | 4
+| align=center | 0
+| align=center | 2
+| align=center | 0
+| align=center | 5
+| align=center | 3
+| align=center | 2
+| align=center | 6
+| align=center | 2
+| align=center | 2
+! align=center | '''64'''
+|-
+! align=center | Aantal gele kaarten per speelronde
+| align=center | 0
+| align=center | 1
+| align=center | 3
+| align=center | 1
+| align=center | 1
+| align=center | 0
+| align=center | 0
+| align=center | 1
+| align=center | 2
+| align=center | 1
+| align=center | 2
+| align=center | 1
+| align=center | 2
+| align=center | 3
+| align=center | 2
+| align=center | 3
+| align=center | 0
+| align=center | 1
+| align=center | 1
+| align=center | 3
+| align=center | 1
+| align=center | 2
+| align=center | 2
+| align=center | 4
+| align=center | 1
+| align=center | 2
+| align=center | 1
+| align=center | 4
+| align=center | 2
+| align=center | 1
+| align=center | 2
+| align=center | 1
+| align=center | 1
+| align=center | 0
+| align=center | 1
+| align=center | 2
+| align=center | 3
+| align=center | 3
+! align=center | '''61'''
+|-
+|}
+
+===Statistieken===
+{| class="wikitable" style="width:50%; font-size:85%;"
+!
+! Eerste divisie
+! Totaal
+|-
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;" | Wedstrijden
+|align=center|38 van 38||align=center|'''38 van 38'''
+|- style="font-size:100%;"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;" | Gewonnen
+|align=center|14 van 38||align=center|'''14 van 38'''
+|- style="font-size:100%;"
+! style="border-right:1px solid #B5B7CF;text-align:right;" | Gelijk
+|align=center|6 van 38||align=center|'''6 van 38'''
+|- style="font-size:100%;" valign="top"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Verloren
+|align=center|18 van 38||align=center|'''18 van 38'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;" | Thuis
+|align=center|19 van 19||align=center|'''19 van 19'''
+|- style="font-size:100%;" valign="top"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Uit
+|align=center|19 van 19||align=center|'''19 van 19'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;padding-bottom:10px;" | Gele kaarten [[Bestand:Yellow card.svg|12px]]
+|align=center|61||align=center|'''61'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;padding-bottom:10px;" | Rode kaarten [[Bestand:Red card.svg|12px]]
+|align=center|0||align=center|'''0'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;padding-bottom:10px;" | 2 x geel in 1 wedstrijd [[Bestand:Yellow-red card.svg|15px]]
+|align=center|1||align=center|'''1'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;padding-bottom:10px;" | Aantal wissels toegepast [[Bestand:Green Arrow Up.svg|10px]][[Bestand:Red Arrow Down.svg|10px]]
+|align=center|148||align=center|'''148'''
+|- style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;"| Doelpunten voor [[Bestand:Soccer.png|15px]]
+|align=center|50||align=center|'''50'''
+|- style="font-size:100%;" valign="top"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Doelpunten tegen [[Bestand:Soccerball-red.svg|15px|Doelpunten tegen]]
+|align=center|64||align=center|'''64'''
+|-style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Doelsaldo [[Bestand:Soccer.png|15px]]
+|align=center|-14||align=center|'''-14'''
+|-style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | De nul gehouden [[Bestand:Soccerball-red-cross.JPG|15px|De nul gehouden]]
+|align=center|10||align=center|'''10'''
+|-style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Strafschoppen voor [[Bestand:Soccer.png|15px]]
+|align=center|2||align=center|'''2'''
+|-style="font-size:100%;" valign="bottom"
+! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Strafschoppen tegen [[Bestand:Soccer.png|15px]]
+|align=center|7||align=center|'''7'''
+|}
+
+'''Legenda'''
+* '''W''' Wedstrijden
+* [[Bestand:Soccerball.svg|10px]] Doelpunt
+* [[Bestand:Yellow card.svg|10px]] Gele kaart
+* [[Bestand:Yellow-red card.svg|15px]] 2x gele kaart in 1 wedstrijd
+* [[Bestand:Red card.svg|10px]] Rode kaart
+
+{|border="0" cellspacing="1" cellpadding="3" style="border:1px solid #D7E5EF;font-size:90%;text-align:center;"
+|-
+|-bgcolor="#D7E5EF"
+! valign="bottom" rowspan="2"| Nat.
+! valign="bottom" rowspan="2"| Spelersnaam
+! colspan="5" |[[Eerste divisie 2021/22|Eerste divisie]]|| || colspan="5" |[[KNVB beker 2021/22 (mannen)|KNVB beker]]|| || colspan="5" |[[Play-offs Nederlands voetbal 2022|Play-offs]]|| || colspan="5" |Totaal
+|-bgcolor="#D7E5EF"
+! W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]||
+||'''W'''||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Keepers
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Jens Craenmehr]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Delano van Crooij]] ||22||0||1||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''23'''||'''0'''||'''1'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Bram Verbong]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{CZ-VLAG}} ||[[Lukáš Zima]] ||17||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''17'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Verdediging
+|- bgcolor="#EBF1F6"
+|align="left"|{{SE-VLAG}} ||<s>[[Kristopher Da Graca]]</s> ||15||0||2||0||0|| ||1||0||1||0||0|| ||0||0||0||0||0|| ||'''16'''||'''0'''||'''3'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Tristan Dekker]] ||17||2||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''18'''||'''2'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Stan van Dijck]] ||25||0||5||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''26'''||'''0'''||'''5'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Sem Dirks]] ||10||0||3||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''10'''||'''0'''||'''3'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Stan Henderikx]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Jens Jacobs]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Simon Janssen]] ||36||0||4||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''37'''||'''0'''||'''4'''||'''0'''||'''0'''
+|-
+|align="left"|{{DE-VLAG}} ||[[Brian Koglin]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] ||35||4||9||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''36'''||'''4'''||'''9'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||<s>[[Yannick Leliendal]]</s> ||7||0||0||0||0|| ||1||1||0||0||0|| ||0||0||0||0||0|| ||'''8'''||'''1'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Ian Hussein Ngobi]] ||7||0||3||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''7'''||'''0'''||'''3'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{DE-VLAG}} ||[[Tobias Pachonik]] ||34||0||4||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''35'''||'''0'''||'''4'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Joël Roeffen]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Middenveld
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Kees de Boer (voetballer)|Kees de Boer]] ||32||0||3||1||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''33'''||'''0'''||'''3'''||'''1'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Rayan El Azrak]] ||14||4||3||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''14'''||'''4'''||'''3'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Wassim Essanoussi]] ||20||1||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''20'''||'''1'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{SE-VLAG}} ||[[Carl Johansson (voetballer)|Carl Johansson]] ||30||2||2||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''30'''||'''2'''||'''2'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Joep Kluskens]] ||3||0||1||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''3'''||'''0'''||'''1'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Joep Munsters]] ||14||0||1||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''15'''||'''0'''||'''1'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Niek Munsters]] ||2||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''2'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Lars Nabbe]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||<s>[[Danny Post]]</s> ||13||0||3||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''13'''||'''0'''||'''3'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Mitchell van Rooijen]] ||25||6||2||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''26'''||'''6'''||'''2'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{CZ-VLAG}} ||[[Richard Sedláček]] ||4||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''4'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Levi Smans]] ||20||1||2||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''21'''||'''1'''||'''2'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{DE-VLAG}} ||[[Jonas Theuerzeit]] ||4||0||1||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''4'''||'''0'''||'''1'''||'''0'''||'''0'''
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Aanval
+|-
+|align="left"|{{NL-VLAG}} ||<s>[[Aaron Bastiaans]]</s> ||15||1||2||0||0|| ||1||0||1||0||0|| ||0||0||0||0||0|| ||'''16'''||'''1'''||'''3'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Sven Braken]] ||27||11||2||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''28'''||'''11'''||'''2'''||'''0'''||'''0'''
+|-
+|align="left"|{{GR-VLAG}} ||<s>[[Giorgos Giakoumakis]]</s> ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{AL-VLAG}} ||[[Ertan Hajdaraj]] ||7||0||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''8'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||<s>[[Guus Hupperts]]</s> ||4||0||1||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''4'''||'''0'''||'''1'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Yahcuroo Roemer]] ||37||2||1||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''38'''||'''2'''||'''1'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Joeri Schroijen]] ||34||3||1||0||0|| ||1||0||1||0||0|| ||0||0||0||0||0|| ||'''35'''||'''3'''||'''2'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{EE-VLAG}} ||<s>[[Erik Sorga]]</s> ||11||3||1||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''11'''||'''3'''||'''1'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Levi Titulaer]] ||3||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''3'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Nick Venema]] ||16||7||3||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''16'''||'''7'''||'''3'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Thijme Verheijen]] ||6||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''6'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-align="left"
+|-bgcolor="#D7E5EF"
+! valign="top" rowspan="2"| Nat.
+! rowspan="2" valign="top"| Spelersnaam
+! W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]||
+||'''W'''||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]
+|-bgcolor="#D7E5EF"
+! colspan="5"| Eerste divisie|| ||colspan="5"| KNVB beker|| || colspan="5"| Play-offs || || colspan="5"| Totaal
+|}
+
+===Topscorers 2021/2022===
+{| width=100%
+| width=33% align=left valign=top |
+'''{{NL-VLAG}} Eerste divisie'''
+{| class="wikitable" style="width:90%; font-size:85%;"
+|- valign=top
+! width=15% align=center | Nr.
+! width=65% align=center | Naam
+! width=20% align=center | {{goal}}
+|- valign=top
+| rowspan=1 align=center| 1.
+| {{NL-VLAG}} [[Sven Braken]]
+| align=center| 11
+|- valign=top
+| rowspan=1 align=center| 2.
+| {{NL-VLAG}} [[Nick Venema]]
+| align=center| 7
+|- valign=top
+| rowspan=1 align=center| 3.
+| {{NL-VLAG}} [[Mitchell van Rooijen]]
+| align=center| 6
+|- valign=top
+| rowspan=1 align=center| 4.
+| {{DE-VLAG}} [[Brian Koglin]]
+| align=center| 4
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Rayan El Azrak]]
+| align=center| 4
+|- valign=top
+| rowspan=1 align=center| 6.
+| {{EE-VLAG}} <s>[[Erik Sorga]]</s>
+| align=center| 3
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Joeri Schroijen]]
+| align=center| 3
+|- valign=top
+| rowspan=1 align=center| 8.
+| {{NL-VLAG}} [[Tristan Dekker]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Yahcuroo Roemer]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 
+| {{SE-VLAG}} [[Carl Johansson (voetballer)|Carl Johansson]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 11.
+| {{NL-VLAG}} [[Levi Smans]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Wassim Essanoussi]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} <s>[[Aaron Bastiaans]]</s>
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 14.
+| {{NO-VLAG}} [[Colin Rösler]] ([[NAC Breda]], [[Eigen doelpunt|e.d.]])
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Jan Lammers (voetballer)|Jan Lammers]] ([[TOP Oss]], [[Eigen doelpunt|e.d.]])
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Danny Post]] ([[Almere City FC|Almere City]], [[Eigen doelpunt|e.d.]])
+| align=center| 1
+|- valign=top
+| colspan=2 | '''Totaal'''
+| align=center| '''50'''
+|}
+
+'''{{NL-VLAG}} KNVB beker'''
+{| class="wikitable" style="width:90%; font-size:85%;"
+! width=15% align=center | Nr.
+! width=65% align=center | Naam
+! width=20% align=center | {{goal}}
+|- valign=top
+| rowspan=1 align=center| 1.
+| {{NL-VLAG}} <s>[[Yannick Leliendal]]</s>
+| align=center| 1
+|- valign=top
+| colspan=2 | '''Totaal'''
+| align=center| '''1'''
+|}
+
+| width=33% align=left valign=top |
+'''{{NL-VLAG}} Oefenwedstrijden'''
+{| class="wikitable" style="width:90%; font-size:85%;"
+|- valign=top
+! width=15% align=center | Nr.
+! width=65% align=center | Naam
+! width=20% align=center | {{goal}}
+|- valign=top
+| rowspan=1 align=center| 1.
+| {{NL-VLAG}} [[Wassim Essanoussi]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Sven Braken]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 3.
+| {{DE-VLAG}} [[Jonas Theuerzeit]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Stan van Dijck]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Levi Smans]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Niek Munsters]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Yahcuroo Roemer]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Mitchell van Rooijen]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 9.
+| {{NL-VLAG}} [[Julian Rommen]] ([[SV Venray]], [[Eigen doelpunt|e.d.]])
+| align=center| 1
+|- valign=top
+| colspan=2 | '''Totaal'''
+| align=center| '''11'''
+|}
+|}
+
+== VVV-Venlo Reserves ==
+In het seizoen 2021/22 is voor de spelers die bij het eerste elftal weinig speeltijd krijgen en te oud zijn voor het team O21 een pilot opgezet door de KNVB: de nieuw opgerichte [[reservecompetitie (voetbal)|reservecompetitie]]. Deze pilot bestaat uit een tweetal poules van elk vijf teams. VVV-Venlo is ingedeeld in Reserve Competitie Zuid met als tegenstanders ADO Den Haag, Fortuna Sittard, MVV Maastricht en RKC Waalwijk. Elk team speelt twee thuis- en twee uitwedstrijden, waarbij de thuiswedstrijden in het stadion worden gespeeld. Na afloop van deze competitie zal de KNVB het concept met de deelnemende ploegen evalueren.
+
+===Wedstrijden===
+====Reserve Competitie Zuid====
+Speelronde 1:
+{{Tabel voetbalwedstrijd
+| datum                =maandag<br />27 september 2021, 15:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[ADO Den Haag]]
+| ruststand            =2-0
+| eindstand            =2-0
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =
+| scheidsrechter       =Arbiter: [[Sander Huijs|Huijs]]
+| doelpuntenthuis      =[[Danny Post|Post]] {{Goal|14}}<br />[[Thijme Verheijen|Verheijen]] {{Goal|34}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[Delano van Crooij|Van Crooij]]
+| thuisspeler2         =[[Ian Hussein Ngobi|Ngobi]] {{Wissel uit-in|65}} [[Jens Jacobs|Jacobs]])
+| thuisspeler3         =[[Mitchell van Rooijen|Van Rooijen]] {{Wissel uit-in|46}} [[Lennart Mehler|Mehler]])
+| thuisspeler4         =[[Stan Henderikx|Henderikx]]
+| thuisspeler5         =[[Yannick Leliendal|Leliendal]]
+| thuisspeler6         =[[Danny Post|Post]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Jonas Theuerzeit|Theuerzeit]])
+| thuisspeler7         =[[Kees de Boer (voetballer)|De Boer]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart|89|89}}
+| thuisspeler8         =[[Wassim Essanoussi|Essanoussi]] {{Wissel uit-in|46}} [[Carl Johansson (voetballer)|Johansson]])
+| thuisspeler9         =[[Guus Hupperts|Hupperts]]
+| thuisspeler10        =[[Joeri Schroijen|Schroijen]] {{Wissel uit-in|46}} [[Erik Sorga|Sorga]])
+| thuisspeler11        =[[Thijme Verheijen|Verheijen]]
+| reservebankthuisploeg=[[Tim Schrick (voetballer)|Schrick]], [[Ertan Hajdaraj|Hajdaraj]]
+| uitspeler1           =
+| uitspeler2           =
+| uitspeler3           =
+| uitspeler4           =
+| uitspeler5           =
+| uitspeler6           =
+| uitspeler7           =
+| uitspeler8           =
+| uitspeler9           =
+| uitspeler10          =
+| uitspeler11          =
+| reservebankuitploeg  =
+}}
+
+Speelronde 2:
+{{Tabel voetbalwedstrijd
+| datum                =maandag<br />1 november 2021, 14:30
+| thuisploeg           =[[Fortuna Sittard]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =2-1
+| eindstand            =2-0
+| stadion              =Sportpark "Op de Hooven", [[Nederweert-Eind]]
+| toeschouwers         =
+| scheidsrechter       =Arbiter: [[Robin Vereijken|Vereijken]]
+| doelpuntenthuis      =[[Bassala Sambou|Sambou]] {{Goal|32}}<br />[[Tijjani Noslin|Noslin]] {{Goal|44}}
+| doelpuntenuit        ={{Goal|89}} [[Erik Sorga|Sorga]]
+| bijzonderheden       =
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1         =[[Bram Verbong|Verbong]]
+| uitspeler2         =[[Guus Hupperts|Hupperts]]
+| uitspeler3         =[[Stan van Dijck|Van Dijck]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4         =[[Lennart Mehler|Mehler]] {{Wissel uit-in|85}} [[Mees Meeuwissen|Meeuwissen]])
+| uitspeler5         =[[Yannick Leliendal|Leliendal]] {{Wissel uit-in|46}} [[Ian Hussein Ngobi|Ngobi]])
+| uitspeler6         =[[Joep Munsters|J. Munsters]]
+| uitspeler7         =[[Levi Smans|Smans]] {{Wissel uit-in|46}} [[Jonas Theuerzeit|Theuerzeit]])
+| uitspeler8         =[[Ertan Hajdaraj|Hajdaraj]] {{Wissel uit-in|75}} [[Levi Titulaer|Titulaer]])
+| uitspeler9         =[[Aaron Bastiaans|Bastiaans]]
+| uitspeler10        =[[Erik Sorga|Sorga]]
+| uitspeler11        =[[Wassim Essanoussi|Essanoussi]] {{Wissel uit-in|46}} [[Thijme Verheijen|Verheijen]])
+| reservebankuitploeg=[[Jens Craenmehr|Craenmehr]]
+}}
+
+Speelronde 3:
+{{Tabel voetbalwedstrijd
+| datum                =maandag<br />22 november 2021, 15:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[RKC Waalwijk]]
+| ruststand            =
+| eindstand            =
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =
+| scheidsrechter       =
+| doelpuntenthuis      =
+| doelpuntenuit        =
+| bijzonderheden       =Uitgesteld en niet meer gespeeld.
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1           =
+| uitspeler2           =
+| uitspeler3           =
+| uitspeler4           =
+| uitspeler5           =
+| uitspeler6           =
+| uitspeler7           =
+| uitspeler8           =
+| uitspeler9           =
+| uitspeler10          =
+| uitspeler11          =
+| reservebankuitploeg  =
+}}
+
+Speelronde 4:
+{{Tabel voetbalwedstrijd
+| datum                =maandag<br />6 december 2021, 13:30
+| thuisploeg           =[[MVV Maastricht]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-2
+| eindstand            =1-3
+| stadion              =Sportpark "Wippertse Heide", [[Berg (Valkenburg aan de Geul)|Berg]]
+| toeschouwers         =0
+| scheidsrechter       =Arbiter: [[Martijn Vos|Vos]]
+| doelpuntenthuis      =n.b. {{Goal|20}}<br />n.b. {{penmis|60|60}}
+| doelpuntenuit        ={{Goal|10}} [[Thijme Verheijen|Verheijen]]<br>{{Goal|45}} [[Thijme Verheijen|Verheijen]]<br>{{Goal|83}} [[Melano Thier|Thier]]
+| bijzonderheden       =Geen toeschouwers toegelaten t.g.v. nieuwe maatregelen [[coronapandemie]].
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1         =[[Jens Craenmehr|Craenmehr]]
+| uitspeler2         =[[Ian Hussein Ngobi|Ngobi]]
+| uitspeler3         =[[Jur Theunissen|Theunissen]]
+| uitspeler4         =[[Stan Hendrikx|Henderikx]]
+| uitspeler5         =[[Yannick Leliendal|Leliendal]]
+| uitspeler6         =[[Joep Munsters|J. Munsters]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler7         =[[Aaron Bastiaans|Bastiaans]]
+| uitspeler8         =[[Joep Kluskens|Kluskens]]
+| uitspeler9         =[[Maxim van Peer|Van Peer]]
+| uitspeler10        =[[Ertan Hajdaraj|Hajdaraj]]
+| uitspeler11        =[[Thijme Verheijen|Verheijen]]
+| reservebankuitploeg=[[Tim Schrick (voetballer)|Schrick]], [[Niek Munsters|N. Munsters]], [[Jens Jacobs|Jacobs]], [[Levi Titulaer|Titulaer]], [[Melano Thier|Thier]], [[Mees Meeuwissen|Meeuwissen]]
+}}
+
+== VVV-Venlo O21 ==
+Vanaf het seizoen 2020/21 komen de beloftenteams van alle betaaldvoetbalclubs uit in de nieuw opgerichte O21 competitie. Evenals het vorige, vanwege de [[Coronacrisis in Nederland]] afgebroken seizoen is VVV-Venlo O21 ingedeeld in Divisie 3. De hoofdtrainer is [[Roger Reijners]].
+
+=== Wedstrijden ===
+====Oefenwedstrijden====
+{| class="wikitable" style="text-align: center; font-size: 95%; width: 80%;"
+! style="width: 15%;" | Datum
+! style="width: 40%;" | Wedstrijd
+! style="width: 10%;" | Uitslag
+|-
+| 26-06-2021, 15:00 || [[VVV-Venlo]] O21 - {{DE-VLAG}} [[VfL Bochum]] O20 ||bgcolor="FFD2D6"| 2 – 4
+|-
+| 03-07-2021, 15:00 || [[VVV-Venlo]] O21 - [[FC Eindhoven]] O21 ||bgcolor="ccffcc"| 6 – 1
+|-
+| <s>10-07-2021, 15:00</s> || <s>[[BV De Graafschap|De Graafschap]] O21 – [[VVV-Venlo]] O21</s> || afgelast
+|-
+| 14-08-2021, 13:00 || [[MVV Maastricht]] O21 - [[VVV-Venlo]] O21 ||bgcolor="ccffcc"| 1 – 2
+|-
+| 21-08-2021, 15:00 || [[VVV-Venlo]] O21 - [[Fortuna Sittard]] O21 ||bgcolor="FFECCE"| 2 – 2
+|-
+| 29-01-2022, 14:45 || [[VVV-Venlo]] O21 - [[FC Eindhoven]] O21 ||bgcolor="FFD2D6"| 0 – 2
+|-
+| 04-06-2022, 15:00 || [[VVV-Venlo]] O21 - [[N.E.C.]] O21 ||bgcolor="FFD2D6"| 1 – 2
+|-
+| 11-06-2022, 15:00 || [[VVV-Venlo]] O21 - {{DE-VLAG}} [[Rot-Weiss Essen]] U19 ||bgcolor="FFECCE"| 3 – 3
+|}
+
+====Divisie 3-A Najaarscompetitie====
+{| class="wikitable" style="text-align: center; font-size: 95%; width: 80%;"
+! style="width: 3%;" | {{afkorting|№|Speelronde}}
+! style="width: 15%;" | Datum
+! style="width: 40%;" | Wedstrijd
+! style="width: 10%;" | Uitslag
+|-
+| '''1''' || 28-08-2021, 14:30 || [[FC Den Bosch]] O21 – [[VVV-Venlo]] O21 ||bgcolor="FFD2D6"| 2 – 1
+|-
+| '''2''' || 11-09-2021, 15:00 || [[VVV-Venlo]] O21 – [[Fortuna Sittard]] O21 ||bgcolor="ccffcc"| 6 – 1
+|-
+| '''3''' || 18-09-2021, 14:30 || [[Amsterdamsche Football Club|AFC]] O21 – [[VVV-Venlo]] O21 ||bgcolor="FFD2D6"| 2 – 0
+|-
+| '''4''' || 25-09-2021, 15:00 || [[VVV-Venlo]] O21 – [[VV Alexandria '66|Alexandria '66]] O21 ||bgcolor="ccffcc"| 7 – 1
+|-
+| '''5''' || 02-10-2021, 15:00 || [[VVV-Venlo]] O21 – [[AVV Zeeburgia|Zeeburgia]] O21 ||bgcolor="ccffcc"| 1 – 0
+|-
+| '''6''' || 16-10-2021, 13:30 || [[Go Ahead Eagles]] O21 – [[VVV-Venlo]] O21 ||bgcolor="FFD2D6"| 4 – 1
+|-
+| '''7''' || 23-10-2021, 12:30 || [[VVV-Venlo]] O21 – [[Spartaan'20|Spartaan '20]] O21 ||bgcolor="ccffcc"| 3 – 1
+|-
+| '''8''' || 30-10-2021, 16:15 || [[AVV Zeeburgia|Zeeburgia]] O21 – [[VVV-Venlo]] O21 ||bgcolor="FFD2D6"| 3 – 2
+|-
+| '''9''' || 06-11-2021, 15:00 || [[VVV-Venlo]] O21 – [[Go Ahead Eagles]] O21 ||bgcolor="FFD2D6"| 1 – 2
+|-
+| '''10''' || 20-11-2021, 13:30 || [[Spartaan'20|Spartaan '20]] O21 – [[VVV-Venlo]] O21 ||bgcolor="ccffcc"| 1 – 3
+|-
+| '''11''' || 27-11-2021, 11:30 || [[Fortuna Sittard]] O21 – [[VVV-Venlo]] O21 ||bgcolor="ccffcc"| 0 – 4
+|-
+| '''12''' || 05-02-2022, 15:00 || [[VVV-Venlo]] O21 – [[FC Den Bosch]] O21 ||bgcolor="FFD2D6"| 0 – 2
+|-
+| '''13''' || 19-02-2022, 12:15 || [[VV Alexandria '66|Alexandria '66]] O21 – [[VVV-Venlo]] O21 ||bgcolor="FFD2D6"| 3 – 1
+|-
+| '''14''' || 26-02-2022, 15:00 || [[VVV-Venlo]] O21 – [[Amsterdamsche Football Club|AFC]] O21 ||bgcolor="FFD2D6"| 2 – 4
+|}
+
+====Divisie 3-A Voorjaarscompetitie====
+{| class="wikitable" style="text-align: center; font-size: 95%; width: 80%;"
+! style="width: 3%;" | {{afkorting|№|Speelronde}}
+! style="width: 15%;" | Datum
+! style="width: 40%;" | Wedstrijd
+! style="width: 10%;" | Uitslag
+|-
+| '''1''' || 12-03-2022, 15:00 || [[VVV-Venlo]] O21 – [[SC Cambuur]] O21 ||bgcolor="FFD2D6"| 0 – 4
+|-
+| '''2''' || 19-03-2022, 15:15 || [[Alphense Boys]] O21 – [[VVV-Venlo]] O21 ||bgcolor="ccffcc"| 0 – 1
+|-
+| '''3''' || 02-04-2022, 15:00 || [[VVV-Venlo]] O21 – [[Amsterdamsche Football Club|AFC]] O21 ||bgcolor="FFECCE"| 0 – 0
+|-
+| '''4''' || 09-04-2022, 15:00 || [[VVV-Venlo]] O21 – [[Roda JC Kerkrade|Roda JC]] O21 ||bgcolor="ccffcc"| 2 – 1
+|-
+| '''5''' || 23-04-2022, 14:00 || [[Excelsior Maassluis]] O21 – [[VVV-Venlo]] O21 ||bgcolor="ccffcc"| 1 – 4
+|-
+| '''6''' || 07-05-2022, 15:00 || [[VVV-Venlo]] O21 – [[VV Alexandria '66|Alexandria '66]] O21 ||bgcolor="ccffcc"| 13 – 1
+|-
+| '''7''' || 14-05-2022, 16:00 || [[Fortuna Sittard]] O21 – [[VVV-Venlo]] O21 ||bgcolor="ccffcc"| 3 – 5*
+|}
+* VVV-Venlo O21 eindigt als 2e en promoveert naar Divisie 2
+
+=== Selectie 2021-2022 ===
+{| class="wikitable" style="font-size:85%;"
+!Naam
+!Nationaliteit
+!Geboortedatum
+!Vorig seizoen
+!Competitiegoals
+|-
+| style="background:white;" colspan="7" | <span style="color:black;">'''Keepers'''</span>
+|-
+| [[Jens Craenmehr]] <sup>'''*1'''</sup> || {{NL}} || 30-04-2002 || O21 || 
+|-
+| [[Stijn Huntjens]] || {{NL}} || 23-03-2003 || {{NL-VLAG}} VVV-Venlo O18 || 
+|-
+| [[Quint Janssen]] || {{NL}} || 07-05-2003 || {{NL-VLAG}} VVV-Venlo O18 || 
+|-
+| [[Tim Schrick (voetballer)|Tim Schrick]] || {{DE}} || 25-09-2003 || {{DE-VLAG}} [[Wuppertaler SV]] U19 || 
+|-
+| [[Bram Verbong]] <sup>'''*1'''</sup> || {{NL}} || 23-12-1999 || O21 || 
+|-
+| style="background:white;" colspan="7" | <span style="color:black;">'''Verdedigers'''</span>
+|-
+| [[Stan Henderikx]] <sup>'''*1'''</sup> || {{NL}} || 08-07-2003 || {{NL-VLAG}} VVV-Venlo O18 || 
+|-
+| [[Jens Jacobs]] <sup>'''*1'''</sup> || {{NL}} || 19-11-2003 || {{NL-VLAG}} VVV-Venlo O18 || 1
+|-
+| [[Milan Lippinkhof]] || {{NL}} || 04-01-2003 || {{NL-VLAG}} VVV-Venlo O18 ||
+|-
+| [[Ian Hussein Ngobi]] <sup>'''*1'''</sup> || {{NL}} || 11-04-2002 || O21 || 2
+|-
+| [[Fin Pleunis]] || {{NL}} || 07-05-2002 || O21 || 
+|-
+| [[Joël Roeffen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] <sup>'''*1'''</sup> || {{NL}} || 04-08-2001 || O21 || 
+|-
+| [[Jur Theunissen]] || {{NL}} || 27-03-2001 || O21 || 
+|-
+| style="background:white;" colspan="7" | <span style="color:black;">'''Middenvelders'''</span>
+|-
+| [[Wassim Essanoussi]] <sup>'''*1'''</sup> || {{NL}} || 28-10-2003 || {{NL-VLAG}} VVV-Venlo O18 || 2
+|-
+| [[Joep Kluskens]] <sup>'''*1'''</sup> || {{NL}} || 09-11-2002 || O21 || 1
+|-
+| [[Mees Meeuwissen]] || {{NL}} || 20-01-2003 || {{NL-VLAG}} VVV-Venlo O18 || 
+|-
+| [[Lennart Mehler]] || {{DE}} || 27-11-2001 || O21 || 2
+|-
+| [[Joep Munsters]] <sup>'''*1'''</sup> || {{NL}} || 29-03-2002 || O21 || 
+|-
+| [[Niek Munsters]] <sup>'''*1'''</sup> || {{NL}} || 29-03-2002 || O21 || 3
+|-
+| [[Lars Nabbe]] <sup>'''*1'''</sup> || {{NL}} || 13-01-2002 || O21 || 
+|-
+| [[Levi Smans]] <sup>'''*1'''</sup> || {{NL}} || 25-03-2003 || {{NL-VLAG}} VVV-Venlo O18 || 
+|-
+| [[Jonas Theuerzeit]] <sup>'''*1'''</sup> || {{DE}} || 07-08-2002 || O21 || 3
+|-
+| [[Luuk Vosselman]] || {{NL}} || 20-05-2004 || {{NL-VLAG}} VVV-Venlo O18 || 1
+|-
+| style="background:white;" colspan="7" | <span style="color:black;">'''Aanvallers'''</span>
+|-
+| <s>[[Aaron Bastiaans]] <sup>'''*1'''</sup></s> || {{NL}} || 04-04-2002 || O21 || 
+|-
+| [[Jur Clabbers]] || {{NL}} || 25-01-2002 || O21 || 
+|-
+| [[Ertan Hajdaraj]] <sup>'''*1'''</sup> || {{AL}} / {{DE}} || 06-01-2003 || {{NL-VLAG}} VVV-Venlo O18 || 7
+|-
+| [[Maxim van Peer]] || {{NL}} || 02-05-2003 || {{NL-VLAG}} VVV-Venlo O18 || 5
+|-
+| [[Milan van de Riet]] || {{NL}} || 19-02-2003 || {{NL-VLAG}} [[PSV (voetbalclub)|PSV]] O18 || 1
+|-
+| [[Yahcuroo Roemer]] <sup>'''*1'''</sup> || {{NL}} / {{SR}} || 22-07-2001 || O21 || 2
+|-
+| [[Melano Thier]] || {{NL}} / {{SR}} || 07-06-2002 || O21 || 8
+|-
+| [[Levi Titulaer]] <sup>'''*1'''</sup> || {{NL}} || 21-08-2003 || {{NL-VLAG}} VVV-Venlo O18 || 5
+|-
+| [[Javier Valerio]] || {{NL}} / {{AW}} || 18-01-2003 || {{NL-VLAG}} VVV-Venlo O18 || 2
+|-
+| [[Thijme Verheijen]] <sup>'''*1'''</sup> || {{NL}} || 13-04-2003 || O21 || 10
+|}
+<sup>'''*1'''</sup> <small>Betreft een speler die ook tot de selectie van het eerste elftal behoort.</small>
+<br />
+
+=== Vertrokken spelers ===
+{| class="wikitable sortable" style="font-size: 85%;"
+! Nat.
+! style="width: 140" | Naam
+! style="width: 150" | Naar
+! Bijzonderheden
+|-
+! style="background: white" colspan="4" | Zomer
+|-
+| {{BG-VLAG}} [[Bulgarije|BG]]
+| [[Tomi Alexandrov]]
+| {{DE-VLAG}} [[1. FC Mönchengladbach]]
+| Transfervrij 
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Levy Bosch]]
+| {{NL-VLAG}} [[SV Blerick]]
+| Transfervrij 
+|-
+| {{DE-VLAG}} [[Duitsland|DE]]
+| [[Justin Coenen]]
+| {{DE-VLAG}} [[SC Union Nettetal|Union Nettetal]]
+| Transfervrij
+|-
+| {{TN-VLAG}} [[Tunesië|TN]]
+| [[Adam Mami]]
+| {{NL-VLAG}} [[MVV Maastricht]] O21
+| Transfervrij 
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Jesse Probst]]
+| {{NL-VLAG}} [[MVV Maastricht]] O21
+| Transfervrij 
+|-
+| {{US-VLAG}} [[Verenigde Staten|US]]
+| [[Coby Sultan]]
+| Onbekend
+| Transfervrij 
+|-
+| {{NL-VLAG}} [[Nederland|NL]]
+| [[Ramon de Wilde]]
+| {{NL-VLAG}} [[Roda JC Kerkrade]] O21
+| Transfervrij 
+|}
+
+{{Navigatie VVV-Venlo (mannen)}}
+{{Navigatie Eerste divisie 2021/22}}
+
+[[Categorie:Nederlandse voetbalclub 2021/22|VVV-Venlo]]
+[[Categorie:VVV-Venlo naar seizoen| 2021/22]]

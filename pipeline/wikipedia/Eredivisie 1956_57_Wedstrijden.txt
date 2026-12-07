@@ -1,0 +1,4361 @@
+# bron: https://nl.wikipedia.org/wiki/Eredivisie_1956/57/Wedstrijden
+De '''wedstrijden van het [[Nederland]]se [[Eredivisie (mannenvoetbal)|Eredivisie]] voetbal''' uit het '''[[Eredivisie 1956/57|seizoen 1956/57]]''' was het eerste seizoen van de hoogste professionele Nederlandse voetbalcompetitie voor mannen. Het seizoen bestond uit 34 speelronden van elk negen wedstrijden. De competitie begon op [[2 september]] [[1956]] en duurde tot [[2 juni]] [[1957]].
+
+== Speelronde 1 ==
+{{Footballbox2
+| date       = 2 september 1956
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 5 – 2
+| team2      = [[Rapid JC]]
+| goals1     = [[Joop Janssen]] {{goal|11}}<br>[[Abe Lenstra]] {{goal|37|p}}<br>[[Gerrit Moddejonge]] {{goal|60}}<br>[[Abe Lenstra]] {{goal|70}}<br>[[Joop Janssen]] {{goal|88}}
+| goals2     = [[Huub Janssen (voetballer)|Huub Janssen]] {{goal|1}}<br>[[Noud van Melis]] {{goal|36}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 18.500
+| referee    = [[Leo Horn]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 september 1956
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 2 – 3
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 september 1956
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 1 – 0
+| team2      = [[NAC Breda|NAC]]
+| goals1     = [[Loek den Edel]] {{goal|13}}
+| goals2     = 
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 20.000
+| referee    = [[Dries van Leeuwen]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 september 1956
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 1 – 2
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 september 1956
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 1 – 3
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 september 1956
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 3 – 3
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 september 1956
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 1 – 0
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = {{goal|}}
+| goals2     = 
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 september 1956
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 4 – 1
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 september 1956
+| time       = 
+| team1      = [[NOAD]]
+| score      = 1 – 3
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 2 ==
+{{Footballbox2
+| date       = 9 september 1956
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 3 – 1
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 september 1956
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 1 – 5
+| team2      = [[Sportclub Enschede]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 september 1956
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 3 – 2
+| team2      = [[VV DOS|DOS]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 september 1956
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 0 – 2
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 september 1956
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 5 – 1
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 september 1956
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 2 – 2
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 september 1956
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 1 – 2
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 september 1956
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 1 – 0
+| team2      = [[Fortuna '54]]
+| goals1     = {{goal|}}
+| goals2     = 
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 september 1956
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 0 – 6
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 3 ==
+{{Footballbox2
+| date       = 23 september 1956
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = [[Mijnstreekderby|5 – 0]]
+| team2      = [[Rapid JC]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 september 1956
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 2 – 3
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 september 1956
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 0 – 1
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 september 1956
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 4 – 2
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 september 1956
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 3 – 2
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 september 1956
+| time       = 
+| team1      = [[NOAD]]
+| score      = 3 – 0
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 september 1956
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 0 – 3
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 september 1956
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 1 – 3
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 september 1956
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 3 – 1
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 4 ==
+{{Footballbox2
+| date       = 30 september 1956
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 2 – 0
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 30 september 1956
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 2 – 2
+| team2      = [[Sportclub Enschede]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 30 september 1956
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 2 – 5
+| team2      = [[VV DOS|DOS]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 30 september 1956
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 2 – 2
+| team2      = [[Fortuna '54]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date                = 30 september 1956
+| time                = 
+| team1               = [[FC Eindhoven|Eindhoven]]
+| score               = 0 – 3
+| team2               = [[AFC Ajax|Ajax]]
+| goals1              = 
+| goals2              = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location            = [[Eindhoven]]
+| stadium             = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance          = 
+| referee             = 
+| report              = 
+}}
+{{Footballbox2
+| date       = 30 september 1956
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 0 – 2
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 30 september 1956
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 2 – 0
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 30 september 1956
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 1 – 4
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 30 september 1956
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 3 – 2
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 5 ==
+{{Footballbox2
+| date       = 7 oktober 1956
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 2 – 0
+| team2      = [[Rapid JC]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 oktober 1956
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 4 – 1
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 oktober 1956
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 3 – 2
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 oktober 1956
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 2 – 0
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 oktober 1956
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 2 – 0
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 oktober 1956
+| time       = 
+| team1      = [[NOAD]]
+| score      = 2 – 0
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 oktober 1956
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 3 – 1
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 oktober 1956
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 2 – 1
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 oktober 1956
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 1 – 1
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 6 ==
+{{Footballbox2
+| date       = 21 oktober 1956
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 4 – 2
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 21 oktober 1956
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 0 – 2
+| team2      = [[Sportclub Enschede]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 21 oktober 1956
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = [[Utrechtse derby#DOS – Elinkwijk|1 – 6]]
+| team2      = [[VV DOS|DOS]]
+| goals1     = [[Toon Westbroek]] {{goal|–|e.d.}}
+| goals2     = {{goal|–||–}} [[Tonny van der Linden]]<br>{{goal|}} [[Andries Nagtegaal]]<br>{{goal|–||–}} [[Dirk Lammers]]<br>{{goal|}} [[Gerrit Krommert]]
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 21 oktober 1956
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 0 – 3
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 21 oktober 1956
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 2 – 2
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 21 oktober 1956
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 3 – 0
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 21 oktober 1956
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 2 – 2
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 21 oktober 1956
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 3 – 1
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 21 oktober 1956
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 2 – 3
+| team2      = [[Fortuna '54]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 7 ==
+{{Footballbox2
+| date       = 28 oktober 1956
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 1 – 5
+| team2      = [[Sportclub Enschede]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 28 oktober 1956
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 4 – 0
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 28 oktober 1956
+| time       = 
+| team1      = [[NOAD]]
+| score      = 3 – 2
+| team2      = [[Rapid JC]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 28 oktober 1956
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 4 – 1
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 28 oktober 1956
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 1 – 0
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}
+| goals2     = 
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 28 oktober 1956
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 2 – 1
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 28 oktober 1956
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 6 – 0
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 28 oktober 1956
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 3 – 1
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 28 oktober 1956
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 1 – 1
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 8 ==
+{{Footballbox2
+| date       = 11 november 1956
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 4 – 1
+| team2      = [[Fortuna '54]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 11 november 1956
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 2 – 3
+| team2      = [[VV DOS|DOS]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 11 november 1956
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 5 – 1
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 11 november 1956
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 1 – 4
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 11 november 1956
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 1 – 1
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 11 november 1956
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 2 – 3
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 11 november 1956
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = [[De Klassieker|7 – 3]]
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = [[Daan den Bleijker]] {{goal|–||–||–||–}}<br>[[Cor van der Gijp]] {{goal|–||–}}<br>[[Henk Schouten]] {{goal|}}
+| goals2     = {{goal|}} [[Wim Bleijenberg]]<br>{{goal|}} [[Rinus Michels]]<br>{{goal|}} [[Piet Ouderland]]
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 11 november 1956
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 3 – 2
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 11 november 1956
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 1 – 3
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 9 ==
+{{Footballbox2
+| date       = 18 november 1956
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 1 – 3
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 18 november 1956
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 4 – 3
+| team2      = [[Rapid JC]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 18 november 1956
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 1 – 3
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 18 november 1956
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 5 – 0
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 18 november 1956
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 0 – 0
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = 
+| goals2     = 
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 18 november 1956
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 2 – 1
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 18 november 1956
+| time       = 
+| team1      = [[NOAD]]
+| score      = 0 – 0
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = 
+| goals2     = 
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 18 november 1956
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 1 – 1
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 26 december 1956
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 0 – 1
+| team2      = [[Sportclub Enschede]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 10 ==
+{{Footballbox2
+| date       = 25 november 1956
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 1 – 3
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 25 november 1956
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 2 – 2
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = 
+| stadium    = 
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 25 november 1956
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 3 – 0
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 25 november 1956
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 0 – 1
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 26 december 1956
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 3 – 1
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 3 maart 1957
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 1 – 2
+| team2      = [[VV DOS|DOS]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 3 maart 1957
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 2 – 2
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 27 maart 1957
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 1 – 1
+| team2      = [[Fortuna '54]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 28 april 1957
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = [[Tilburgse derby#NOAD – Willem II|1 – 2]]
+| team2      = [[NOAD]]
+| goals1     = [[Jan van Roessel]] {{goal|}}
+| goals2     = {{goal|}} [[Jan Meijer (voetballer)|Jan Meijer]]<br>{{goal|}} [[Ruud de Chêne]]
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 11 ==
+{{Footballbox2
+| date       = 2 december 1956
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 1 – 2
+| team2      = [[Sportclub Enschede]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 december 1956
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 2 – 8
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 december 1956
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 0 – 2
+| team2      = [[Rapid JC]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 december 1956
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 2 – 3
+| team2      = [[Fortuna '54]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 december 1956
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 1 – 2
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 december 1956
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = [[Brabantse derby|2 – 1]]
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 december 1956
+| time       = 
+| team1      = [[NOAD]]
+| score      = 0 – 0
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = 
+| goals2     = 
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 december 1956
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = [[Rotterdamse derby#Feyenoord – Sparta|0 – 4]]
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 december 1956
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 2 – 0
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 12 ==
+{{Footballbox2
+| date       = 9 december 1956
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 4 – 1
+| team2      = [[VV DOS|DOS]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 december 1956
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 1 – 1
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 december 1956
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 1 – 1
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 december 1956
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 8 – 0
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 december 1956
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 5 – 2
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 december 1956
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 1 – 1
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 december 1956
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 2 – 3
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 december 1956
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 0 – 0
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = 
+| goals2     = 
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 december 1956
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 4 – 1
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 13 ==
+{{Footballbox2
+| date       = 16 december 1956
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 1 – 3
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 16 december 1956
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 1 – 1
+| team2      = [[Sportclub Enschede]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 16 december 1956
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 2 – 2
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 16 december 1956
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 0 – 2
+| team2      = [[Fortuna '54]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 16 december 1956
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 0 – 1
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 16 december 1956
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 5 – 3
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 16 december 1956
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 2 – 0
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 16 december 1956
+| time       = 
+| team1      = [[NOAD]]
+| score      = 2 – 3
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 16 december 1956
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 3 – 3
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 14 ==
+{{Footballbox2
+| date       = 23 december 1956
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 1 – 4
+| team2      = [[Rapid JC]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 december 1956
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 1 – 2
+| team2      = [[VV DOS|DOS]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 december 1956
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 1 – 1
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 december 1956
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 0 – 3
+| team2      = [[NOAD]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 december 1956
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 1 – 2
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 december 1956
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 2 – 2
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 december 1956
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 2 – 5
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 december 1956
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 0 – 0
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = 
+| goals2     = 
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 december 1956
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 3 – 2
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 15 ==
+{{Footballbox2
+| date       = 30 december 1956
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 4 – 1
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 30 december 1956
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 1 – 2
+| team2      = [[VV DOS|DOS]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 30 december 1956
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 0 – 2
+| team2      = [[Fortuna '54]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 30 december 1956
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 2 – 3
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 30 december 1956
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 0 – 0
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = 
+| goals2     = 
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 30 december 1956
+| time       = 
+| team1      = [[NOAD]]
+| score      = 1 – 2
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 30 december 1956
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 3 – 4
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 30 december 1956
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 0 – 2
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 28 april 1957
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 0 – 3
+| team2      = [[Sportclub Enschede]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 16 ==
+{{Footballbox2
+| date       = 6 januari 1957
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 1 – 2
+| team2      = [[Rapid JC]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 6 januari 1957
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 3 – 1
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 6 januari 1957
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 6 – 1
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 6 januari 1957
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 1 – 1
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 6 januari 1957
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 2 – 0
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 6 januari 1957
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = [[Amsterdamse derby#Ajax – Amsterdam|2 – 3]]
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = [[Rinus Michels]] {{goal|}}<br>[[Gé van Dijk]] {{goal|–|p}}
+| goals2     = {{goal|–|p}} [[Hannie Tolmeijer]]<br>{{goal|}} [[Henk van der Sluis]]<br>{{goal|}} [[Jos Vonhof]]
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 6 januari 1957
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 3 – 1
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 6 januari 1957
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 5 – 2
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 6 januari 1957
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 1 – 0
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}
+| goals2     = 
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 17 ==
+{{Footballbox2
+| date       = 13 januari 1957
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 4 – 3
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 13 januari 1957
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 4 – 4
+| team2      = [[VV DOS|DOS]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 13 januari 1957
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 0 – 0
+| team2      = [[Sportclub Enschede]]
+| goals1     = 
+| goals2     = 
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 13 januari 1957
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 2 – 0
+| team2      = [[Fortuna '54]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 13 januari 1957
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 2 – 1
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 13 januari 1957
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = [[Lichtstadderby#FC Eindhoven – PSV|0 – 2]]
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = 
+| goals2     = {{goal|}} [[Coen Dillen]]<br>{{goal|}} [[Piet Fransen (Vlierden)|Piet Fransen]]
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 13 januari 1957
+| time       = 
+| team1      = [[NOAD]]
+| score      = 1 – 4
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 13 januari 1957
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 1 – 1
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 3 maart 1957
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 3 – 1
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 18 ==
+{{Footballbox2
+| date       = 20 januari 1957
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 4 – 2
+| team2      = [[VV DOS|DOS]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 20 januari 1957
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 1 – 5
+| team2      = [[Fortuna '54]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 20 januari 1957
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 1 – 0
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}
+| goals2     = 
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 20 januari 1957
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 4 – 2
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 20 januari 1957
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 2 – 1
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 20 januari 1957
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 0 – 1
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 20 januari 1957
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 5 – 0
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 20 januari 1957
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 1 – 1
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 april 1957
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 1 – 1
+| team2      = [[Sportclub Enschede]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 19 ==
+{{Footballbox2
+| date       = 27 januari 1957
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 4 – 1
+| team2      = [[Rapid JC]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 27 januari 1957
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 7 – 1
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 27 januari 1957
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 4 – 2
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 27 januari 1957
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 1 – 1
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 27 januari 1957
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 1 – 2
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 27 januari 1957
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 2 – 1
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 27 januari 1957
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 0 – 5
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 27 januari 1957
+| time       = 
+| team1      = [[NOAD]]
+| score      = 2 – 1
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 27 januari 1957
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 2 – 1
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 20 ==
+{{Footballbox2
+| date       = 3 februari 1957
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = [[Mijnstreekderby|0 – 1]]
+| team2      = [[Fortuna '54]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 3 februari 1957
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 0 – 1
+| team2      = [[VV DOS|DOS]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 3 februari 1957
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 2 – 2
+| team2      = [[Sportclub Enschede]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 3 februari 1957
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 2 – 1
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 3 februari 1957
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 1 – 0
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}
+| goals2     = 
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 3 februari 1957
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 0 – 1
+| team2      = [[NAC Breda|NAC]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 3 februari 1957
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 0 – 6
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 3 februari 1957
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 1 – 1
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 3 februari 1957
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 1 – 0
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = {{goal|}}
+| goals2     = 
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 21 ==
+{{Footballbox2
+| date       = 10 februari 1957
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 2 – 1
+| team2      = [[Rapid JC]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 februari 1957
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 1 – 2
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 februari 1957
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 5 – 1
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 februari 1957
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 3 – 1
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 februari 1957
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 3 – 4
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 februari 1957
+| time       = 
+| team1      = [[NOAD]]
+| score      = 3 – 2
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 februari 1957
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 3 – 1 
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 februari 1957
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 8 – 1
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 februari 1957
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 5 – 2
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 22 ==
+{{Footballbox2
+| date       = 17 februari 1957
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 0 – 3
+| team2      = [[VV DOS|DOS]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 februari 1957
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 2 – 2
+| team2      = [[Sportclub Enschede]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 februari 1957
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 3 – 1
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 februari 1957
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 2 – 2
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 februari 1957
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 1 – 2
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 februari 1957
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 1 – 1
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 februari 1957
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 0 – 6
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 februari 1957
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 4 – 0
+| team2      = [[Fortuna '54]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 februari 1957
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 1 – 1
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 23 ==
+{{Footballbox2
+| date       = 24 februari 1957
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 1 – 0
+| team2      = [[Rapid JC]]
+| goals1     = {{goal|}}
+| goals2     = 
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 februari 1957
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = [[Utrechtse derby#DOS – Elinkwijk|2 – 3]]
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = [[Michel Kruin]] {{goal|–||–}}
+| goals2     = {{goal|–||–}} [[Tonny van der Linden]]<br>{{goal|}} [[Henk Temming (voetballer)|Henk Temming]]
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 februari 1957
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 1 – 2
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 februari 1957
+| time       = 
+| team1      = [[NOAD]]
+| score      = 0 – 0
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = 
+| goals2     = 
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 februari 1957
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 2 – 5
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 februari 1957
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 2 – 2
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 februari 1957
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 2 – 2
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 februari 1957
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 0 – 1
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 3 maart 1957
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 0 – 1
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 24 ==
+{{Footballbox2
+| date       = 10 maart 1957
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 1 – 3
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 maart 1957
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 5 – 2
+| team2      = [[VV DOS|DOS]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 maart 1957
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 2 – 2
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 maart 1957
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 3 – 2
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 maart 1957
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 1 – 2
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 maart 1957
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 1 – 3
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 maart 1957
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 6 – 3
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 maart 1957
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 1 – 3
+| team2      = [[Fortuna '54]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 10 maart 1957
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 0 – 1
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 25 ==
+{{Footballbox2
+| date       = 17 maart 1957
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 1 – 1
+| team2      = [[Rapid JC]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 maart 1957
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 4 – 1
+| team2      = [[Sportclub Enschede]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 maart 1957
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 4 – 1
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 maart 1957
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = [[De Klassieker|1 – 0]]
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = [[Willy Schmidt]] {{goal|}}
+| goals2     = 
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 maart 1957
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 1 – 1
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 maart 1957
+| time       = 
+| team1      = [[NOAD]]
+| score      = 3 – 3
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 maart 1957
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 3 – 1
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 maart 1957
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 2 – 2
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 28 april 1957
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 3 – 2
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 26 ==
+{{Footballbox2
+| date       = 24 maart 1957
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 0 – 0
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = 
+| goals2     = 
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 maart 1957
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 4 – 0
+| team2      = [[VV DOS|DOS]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 maart 1957
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 0 – 0
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = 
+| goals2     = 
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 maart 1957
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 2 – 1
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 maart 1957
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 5 – 2
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 maart 1957
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 2 – 0
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 maart 1957
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 0 – 1
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 maart 1957
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 1 – 2
+| team2      = [[Fortuna '54]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 24 maart 1957
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 2 – 1
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 27 ==
+{{Footballbox2
+| date       = 31 maart 1957
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 1 – 3
+| team2      = [[Rapid JC]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 31 maart 1957
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 1 – 4
+| team2      = [[Sportclub Enschede]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 31 maart 1957
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 1 – 0
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}
+| goals2     = 
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 31 maart 1957
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 0 – 3
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 31 maart 1957
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 1 – 1
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 31 maart 1957
+| time       = 
+| team1      = [[NOAD]]
+| score      = [[Tilburgse derby#NOAD – Willem II|1 – 0]]
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = [[Frits Louer]] {{goal|}}
+| goals2     = 
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 31 maart 1957
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 3 – 0
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 31 maart 1957
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 1 – 5
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 31 maart 1957
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 3 – 0
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 28 ==
+{{Footballbox2
+| date       = 7 april 1957
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 0 – 1
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 april 1957
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 0 – 1
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 april 1957
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 3 – 2
+| team2      = [[VV DOS|DOS]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 april 1957
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 6 – 0
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 april 1957
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 0 – 5
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 april 1957
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = [[Rotterdamse derby#Feyenoord – Sparta|0 – 3]]
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 april 1957
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = [[Brabantse derby|2 – 4]]
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 april 1957
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 3 – 1
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 7 april 1957
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 3 – 0
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 29 ==
+{{Footballbox2
+| date       = 14 april 1957
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 2 – 0
+| team2      = [[Rapid JC]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 14 april 1957
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 3 – 1
+| team2      = [[Fortuna '54]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 14 april 1957
+| time       = 
+| team1      = [[NOAD]]
+| score      = 3 – 1
+| team2      = [[Sportclub Enschede]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 14 april 1957
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 1 – 0
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = {{goal|}}
+| goals2     = 
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 14 april 1957
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 1 – 0
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}
+| goals2     = 
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 14 april 1957
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 4 – 2
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 14 april 1957
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 1 – 0
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}
+| goals2     = 
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 14 april 1957
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 3 – 1
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 14 april 1957
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 3 – 2
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 30 ==
+{{Footballbox2
+| date       = 22 april 1957
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 0 – 5
+| team2      = [[Rapid JC]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 22 april 1957
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 0 – 1
+| team2      = [[VV DOS|DOS]]
+| goals1     = 
+| goals2     = {{goal|}}
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 22 april 1957
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 3 – 0
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 22 april 1957
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 2 – 2
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 22 april 1957
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 0 – 0
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = 
+| goals2     = 
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 22 april 1957
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 4 – 0
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 22 april 1957
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 3 – 3
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 22 april 1957
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 0 – 0
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = 
+| goals2     = 
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 22 april 1957
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 2 – 3
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 31 ==
+{{Footballbox2
+| date       = 5 mei 1957
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 2 – 1
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 5 mei 1957
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 3 – 2
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 5 mei 1957
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 2 – 0
+| team2      = [[Sportclub Enschede]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 5 mei 1957
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 1 – 1
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 5 mei 1957
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 2 – 3
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 5 mei 1957
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 3 – 2
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 5 mei 1957
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 0 – 0
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = 
+| goals2     = 
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 5 mei 1957
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 3 – 0
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 5 mei 1957
+| time       = 
+| team1      = [[NOAD]]
+| score      = 1 – 2
+| team2      = [[Fortuna '54]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 32 ==
+{{Footballbox2
+| date       = 12 mei 1957
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 2 – 3
+| team2      = [[Rapid JC]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 12 mei 1957
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 0 – 2
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = 
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 12 mei 1957
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 1 – 1
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 12 mei 1957
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 1 – 3
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 12 mei 1957
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = 3 – 1
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 12 mei 1957
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 5 – 2
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 12 mei 1957
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 2 – 1
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 12 mei 1957
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = 1 – 2
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 mei 1957
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 2 – 1
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+== Speelronde 33 ==
+{{Footballbox2
+| date       = 19 mei 1957
+| time       = 
+| team1      = [[Rapid JC]]
+| score      = 3 – 3
+| team2      = [[Willem II (voetbalclub)|Willem II]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Kerkrade (plaats)|Kerkrade]]
+| stadium    = [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 19 mei 1957
+| time       = 
+| team1      = [[NOAD]]
+| score      = 4 – 2
+| team2      = [[VV DOS|DOS]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Tilburg]]
+| stadium    = [[Sportterrein aan de Industriestraat|Industriestraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 19 mei 1957
+| time       = 
+| team1      = [[FC Eindhoven|Eindhoven]]
+| score      = 3 – 2
+| team2      = [[Sportclub Enschede]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Eindhoven]]
+| stadium    = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 19 mei 1957
+| time       = 
+| team1      = [[USV Elinkwijk|Elinkwijk]]
+| score      = 5 – 1
+| team2      = [[Feyenoord|Feijenoord]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 19 mei 1957
+| time       = 
+| team1      = [[GVAV-Rapiditas|GVAV]]
+| score      = 1 – 5
+| team2      = [[PSV (voetbalclub)|PSV]]
+| goals1     = {{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| location   = [[Groningen (stad)|Groningen]]
+| stadium    = [[Stadion Oosterpark|Oosterpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 19 mei 1957
+| time       = 
+| team1      = [[MVV Maastricht|MVV]]
+| score      = 3 – 0
+| team2      = [[BVV ('s-Hertogenbosch)|BVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Maastricht]]
+| stadium    = [[Stadion De Boschpoort|De Boschpoort]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 19 mei 1957
+| time       = 
+| team1      = [[NAC Breda|NAC]]
+| score      = 3 – 1
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Breda]]
+| stadium    = [[NAC-stadion (Beatrixstraat)|Beatrixstraat]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 19 mei 1957
+| time       = 
+| team1      = [[Sparta Rotterdam|Sparta]]
+| score      = 0 – 0
+| team2      = [[Fortuna '54]]
+| goals1     = 
+| goals2     = 
+| location   = [[Rotterdam]]
+| stadium    = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 19 mei 1957
+| time       = 
+| team1      = [[BVC Amsterdam|Amsterdam]]
+| score      = [[Amsterdamse derby#Ajax – Amsterdam|1 – 5]]
+| team2      = [[AFC Ajax|Ajax]]
+| goals1     = [[Ben Weenink]] {{goal|25}}
+| goals2     = {{goal|}} [[Loek den Edel]]<br>{{goal|–||–}} [[Willy Schmidt]]<br>{{goal|–||–}} [[Piet van der Kuil]]
+| location   = [[Amsterdam]]
+| stadium    = [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| attendance = 50.000
+| referee    = [[Leo Horn]]
+| report     = 
+}}
+
+== Speelronde 34 ==
+{{Footballbox2
+| date       = 30 mei 1957
+| time       = 
+| team1      = [[AFC Ajax|Ajax]]
+| score      = 2 – 1
+| team2      = [[NOAD]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Amsterdam]]
+| stadium    = [[Stadion De Meer|De Meer]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 juni 1957
+| time       = 
+| team1      = [[BVV ('s-Hertogenbosch)|BVV]]
+| score      = 3 – 1
+| team2      = [[Rapid JC]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [['s-Hertogenbosch]]
+| stadium    = [[Stadion De Vliert|De Vliert]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 juni 1957
+| time       = 
+| team1      = [[VV DOS|DOS]]
+| score      = 4 – 1
+| team2      = [[NAC Breda|NAC]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Utrecht (stad)|Utrecht]]
+| stadium    = [[Stadion Galgenwaard|Galgenwaard]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 juni 1957
+| time       = 
+| team1      = [[Sportclub Enschede]]
+| score      = 7 – 2
+| team2      = [[MVV Maastricht|MVV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Enschede]]
+| stadium    = [[Stadion Het Diekman|Het Diekman]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 juni 1957
+| time       = 
+| team1      = [[PSV (voetbalclub)|PSV]]
+| score      = [[Lichtstadderby#FC Eindhoven – PSV|7 – 4]]
+| team2      = [[FC Eindhoven|Eindhoven]]
+| goals1     = [[Jan van den Heuvel (voetballer)|Jan van den Heuvel]] {{goal|–||–||–}}<br>[[Coen Dillen]] {{goal|–||–}}<br>[[Ad van Tuijl]] {{goal|}}<br>[[Piet Fransen (Vlierden)|Piet Fransen]] {{goal|}}
+| goals2     = {{goal|}} [[Jan Louwers (voetballer)|Jan Louwers]]<br>{{goal|–||–}} [[Frans Tebak]]<br>{{goal|}} [[Cor Vlemmix]]
+| location   = [[Eindhoven]]
+| stadium    = [[Philips Stadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 juni 1957
+| time       = 
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 2 – 1
+| team2      = [[Sparta Rotterdam|Sparta]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Kraal|De Kraal]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 juni 1957
+| time       = 
+| team1      = [[Willem II (voetbalclub)|Willem II]]
+| score      = 4 – 0
+| team2      = [[USV Elinkwijk|Elinkwijk]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = 
+| location   = [[Tilburg]]
+| stadium    = [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 juni 1957
+| time       = 
+| team1      = [[Fortuna '54]]
+| score      = 3 – 2
+| team2      = [[GVAV-Rapiditas|GVAV]]
+| goals1     = {{goal|}}<br>{{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Geleen]]
+| stadium    = [[Mauritsstadion]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 juni 1957
+| time       = 
+| team1      = [[Feyenoord|Feijenoord]]
+| score      = 2 – 2
+| team2      = [[BVC Amsterdam|Amsterdam]]
+| goals1     = {{goal|}}<br>{{goal|}}
+| goals2     = {{goal|}}<br>{{goal|}}
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Feijenoord]]
+| attendance = 
+| referee    = 
+| report     = 
+}}
+
+==Voetnoten==
+{{Appendix|2=*[https://www.transfermarkt.nl/eredivisie/gesamtspielplan/wettbewerb/NL1/saison_id/1956 Speelschema Eredivisie 1956/57]}}
+{{Navigatie Eredivisie 1956/57}}
+
+[[Categorie:Eredivisie (mannenvoetbal)]]
+[[Categorie:Nederlands competitievoetbal 1956/57]]

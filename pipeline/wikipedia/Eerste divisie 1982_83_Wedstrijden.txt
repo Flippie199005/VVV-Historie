@@ -1,0 +1,999 @@
+# bron: https://nl.wikipedia.org/wiki/Eerste_divisie_1982/83/Wedstrijden
+De '''wedstrijden van het [[Nederland]]se [[Eerste divisie (voetbal Nederland)|Eerste divisie]] voetbal''' uit het '''[[Eerste divisie 1982/83|seizoen 1982/83]]''' was het 26e seizoen van de één-na-hoogste professionele Nederlandse voetbalcompetitie voor mannen. Het seizoen bestond uit 30 speelronden van elk acht wedstrijden. De competitie begon op [[21 augustus]] [[1982]] en duurde tot [[14 mei]] [[1983]].
+
+== Speelronde 1 ==
+{{Footballbox2
+| date                = 21 augustus 1982
+| time                = 19.30
+| team1               = [[sc Heerenveen]]
+| score               = 1 – 2
+| half time score     = 0 – 0
+| team2               = [[SC Heracles '74]]
+| goals1              = [[Jan Schulting]] {{goal|84}}
+| goals2              = {{goal|52}} [[Hannes Lalopua]]<br>{{goal|73}} [[Han Unaola]]
+| location            = [[Heerenveen (plaats)|Heerenveen]]
+| stadium             = [[Sportpark Noord|Gemeentelijk Sportpark]]
+| attendance          = 3.500
+| referee             = [[Jaap van der Niet]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 21 augustus 1982
+| time                = 19.30
+| team1               = [[SC Veendam]]
+| score               = 0 – 0
+| half time score     = 0 – 0
+| team2               = [[FC Volendam]]
+| goals1              = 
+| goals2              = 
+| location            = [[Veendam (plaats)|Veendam]]
+| stadium             = [[Sportpark De Langeleegte|De Langeleegte]]
+| attendance          = 2.500
+| referee             = [[Martin Bannet]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 21 augustus 1982
+| time                = 19.30
+| team1               = [[FC VVV]]
+| score               = 1 – 1
+| half time score     = 0 – 1
+| team2               = [[Telstar (voetbalclub)|Telstar]]
+| goals1              = [[Heinz Mostert]] {{goal|82}}
+| goals2              = {{goal|25}} [[John Weijers]]
+| location            = [[Venlo (stad)|Venlo]]
+| stadium             = [[Stadion De Koel|De Koel]]
+| attendance          = 3.700
+| referee             = [[Huug van der Ent]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 21 augustus 1982
+| time                = 19.30
+| team1               = [[MVV Maastricht|MVV]]
+| score               = 0 – 1
+| half time score     = 0 – 0
+| team2               = [[SVV (voetbalclub)|SVV]]
+| goals1              = 
+| goals2              = {{goal|71}} [[Richard Dercks]]
+| location            = [[Maastricht]]
+| stadium             = [[Stadion De Geusselt|De Geusselt]]
+| attendance          = 4.500
+| referee             = [[Jan Hobé]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 21 augustus 1982
+| time                = 19.30
+| team1               = [[FC Wageningen]]
+| score               = 3 – 0
+| half time score     = 1 – 0
+| team2               = [[FC Den Bosch '67]]
+| goals1              = [[Alex van der Klift]] {{goal|17}}<br>[[Craig Norrie]] {{goal|79||89}}
+| goals2              = 
+| location            = [[Wageningen (Nederland)|Wageningen]]
+| stadium             = [[Stadion de Wageningse Berg|De Wageningse Berg]]
+| attendance          = 3.600
+| referee             = [[John Blankenstein]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 21 augustus 1982
+| time                = 19.30
+| team1               = [[De Graafschap (voetbalclub)|De Graafschap]]
+| score               = 0 – 0
+| half time score     = 0 – 0
+| team2               = [[SC Cambuur]]
+| goals1              = 
+| goals2              = 
+| location            = [[Doetinchem (stad)|Doetinchem]]
+| stadium             = [[Stadion De Vijverberg|De Vijverberg]]
+| attendance          = 2.000
+| referee             = [[Jo Boss]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 22 augustus 1982
+| time                = 14.30
+| team1               = [[SC Amersfoort]]
+| score               = 1 – 0 <ref name="SC Amersfoort">Na 15 wedstrijden in het seizoen 1982-1983, moest de SC Amersfoort vanwege het op 15 december 1982 uitgesproken faillissement de Eerste divisie verlaten. De gespeelde wedstrijden telden niet mee in de competitie.</ref>
+| half time score     = 0 – 0
+| team2               = [[FC Eindhoven|Eindhoven]]
+| goals1              = [[Ton Gruters]] {{goal|77}}
+| goals2              = 
+| location            = [[Amersfoort]]
+| stadium             = [[Sportpark Birkhoven|Birkhoven]]
+| attendance          = 1.200
+| referee             = [[Jan Dolstra]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 22 augustus 1982
+| time                = 14.30
+| team1               = [[FC Den Haag]]
+| score               = 3 – 1
+| half time score     = 2 – 1
+| team2               = [[SBV Vitesse|Vitesse]]
+| goals1              = [[Bram Rontberg]] {{goal|3||23}}<br>[[Piet Groen]] {{goal|60}}
+| goals2              = {{goal|35}} [[Peter Bosz]]
+| location            = [[Den Haag]]
+| stadium             = [[Zuiderparkstadion]]
+| attendance          = 4.500
+| referee             = [[Arie de Munnik]]
+| report              = 
+}}
+
+== Speelronde 2 ==
+{{Footballbox2
+| date                = 24 augustus 1982
+| time                = 19.30
+| team1               = [[SVV (voetbalclub)|SVV]]
+| score               = 2 – 2
+| half time score     = 1 – 0
+| team2               = [[DS '79]]
+| goals1              = [[Rob Koevermans]] {{goal|38}}<br>[[Michael van Alphen]] {{goal|80}}
+| goals2              = {{goal|52|pen.|60}} [[Anne Evers]]
+| location            = [[Schiedam]]
+| stadium             = [[Sportpark Harga|Harga]]
+| attendance          = 3.000
+| referee             = [[Gerard de Schepper]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 25 augustus 1982
+| time                = 19.30
+| team1               = [[FC Volendam]]
+| score               = 3 – 0
+| half time score     = 1 – 0
+| team2               = [[sc Heerenveen]]
+| goals1              = [[Kees Guijt]] {{goal|23||73}}<br>[[Jan Schokker]] {{goal|57}}
+| goals2              = 
+| location            = [[Volendam]]
+| stadium             = [[Volendamstadion]]
+| attendance          = 3.000
+| referee             = [[Cees Bakker (scheidsrechter)|Cees Bakker]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 25 augustus 1982
+| time                = 19.30
+| team1               = [[Telstar (voetbalclub)|Telstar]]
+| score               = 0 – 3
+| half time score     = 0 – 0
+| team2               = [[SC Veendam]]
+| goals1              = 
+| goals2              = {{goal|57}} [[Jos Roossien]]<br>{{goal|61|pen.}} [[Henk Oosterwold]]<br>{{goal|89}} [[Jan Korte]]
+| location            = [[Velsen]]-[[IJmuiden]]
+| stadium             = [[Sportpark Schoonenberg|Schoonenberg]]
+| attendance          = 1.700
+| referee             = [[Herman Smeenk]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 25 augustus 1982
+| time                = 19.30
+| team1               = [[SBV Vitesse|Vitesse]]
+| score               = 3 – 0
+| half time score     = 1 – 0
+| team2               = [[FC VVV]]
+| goals1              = [[Ben Hulshoff]] {{goal|44|79}}<br>[[Chris van den Akker]] {{goal|71}}
+| goals2              = 
+| location            = [[Arnhem]]
+| stadium             = [[Nieuw-Monnikenhuize]]
+| attendance          = 2.500
+| referee             = [[Dick van Riel]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 25 augustus 1982
+| time                = 19.30
+| team1               = [[FC Eindhoven|Eindhoven]]
+| score               = 1 – 0
+| half time score     = 1 – 0
+| team2               = [[MVV Maastricht|MVV]]
+| goals1              = [[Adrie van Rijsingen]] {{goal|10}}
+| goals2              = 
+| location            = [[Eindhoven]]
+| stadium             = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance          = 3.500
+| referee             = [[Wil de Vrieze]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 25 augustus 1982
+| time                = 19.30
+| team1               = [[SC Cambuur]]
+| score               = 3 – 1
+| half time score     = 1 – 1
+| team2               = [[FC Wageningen]]
+| goals1              = [[Mark Payne]] {{goal|34}}<br>[[Gerrie Schouwenaar]] {{goal|62}}<br>[[Rob Kleefman]] {{goal|67}}
+| goals2              = {{goal|26}} [[Adrie Hazeleger]]
+| location            = [[Leeuwarden (stad)|Leeuwarden]]
+| stadium             = [[Cambuurstadion]]
+| attendance          = 5.500
+| referee             = [[Jan Manuel]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 25 augustus 1982
+| time                = 19.30
+| team1               = [[SC Heracles '74]]
+| score               = 0 – 1
+| half time score     = 0 – 0
+| team2               = [[De Graafschap (voetbalclub)|De Graafschap]]
+| goals1              = 
+| goals2              = {{goal|66}} [[John Leeuwerik]]
+| location            = [[Almelo]]
+| stadium             = [[Gemeentelijk Sportpark Bornsestraat|Bornsestraat]]
+| attendance          = 4.000
+| referee             = [[Chris Verhoef]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 25 augustus 1982
+| time                = 19.30
+| team1               = [[FC Den Bosch '67]]
+| score               = 3 – 0 <ref name="SC Amersfoort" />
+| half time score     = 1 – 0
+| team2               = [[SC Amersfoort]]
+| goals1              = [[Wim van der Horst (voetballer)|Wim van der Horst]] {{goal|61}}<br>[[Dick Salm]] {{goal|65|pen.|77}}
+| goals2              = 
+| location            = [['s-Hertogenbosch]]
+| stadium             = [[Stadion De Vliert|De Vliert]]
+| attendance          = 3.000
+| referee             = [[Henk Roelofsen]]
+| report              = 
+}}
+
+== Speelronde 3 ==
+{{Footballbox2
+| date                = 28 augustus 1982
+| time                = 19.30
+| team1               = [[sc Heerenveen]]
+| score               = 3 – 1
+| half time score     = 2 – 0
+| team2               = [[Telstar (voetbalclub)|Telstar]]
+| goals1              = [[Jan Schulting]] {{goal|35}}<br>[[Boy Nijgh]] {{goal|44}}<br>[[Klaas de Vries (voetballer)|Klaas de Vries]] {{goal|72}}
+| goals2              = {{goal|85}} [[John Weijers]]
+| location            = [[Heerenveen (plaats)|Heerenveen]]
+| stadium             = [[Sportpark Noord|Gemeentelijk Sportpark]]
+| attendance          = 3.000
+| referee             = [[Chris van der Laar]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 28 augustus 1982
+| time                = 19.30
+| team1               = [[SC Veendam]]
+| score               = 0 – 2
+| half time score     = 0 – 2
+| team2               = [[SBV Vitesse|Vitesse]]
+| goals1              = 
+| goals2              = {{goal|24||35}} [[Chris van den Akker]]
+| location            = [[Veendam (plaats)|Veendam]]
+| stadium             = [[Sportpark De Langeleegte|De Langeleegte]]
+| attendance          = 3.500
+| referee             = [[Huug van der Ent]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 28 augustus 1982
+| time                = 19.30
+| team1               = [[MVV Maastricht|MVV]]
+| score               = 0 – 0
+| half time score     = 0 – 0
+| team2               = [[FC Den Bosch '67]]
+| goals1              = 
+| goals2              = 
+| location            = [[Maastricht]]
+| stadium             = [[Stadion De Geusselt|De Geusselt]]
+| attendance          = 3.200
+| referee             = [[Cees Bakker (scheidsrechter)|Cees Bakker]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 28 augustus 1982
+| time                = 19.30
+| team1               = [[FC Wageningen]]
+| score               = 3 – 2
+| half time score     = 1 – 1
+| team2               = [[De Graafschap (voetbalclub)|De Graafschap]]
+| goals1              = [[Adrie Hazeleger]] {{goal|17}}<br>[[Cees van den Berg]] {{goal|50}}<br>[[Alex van der Klift]] {{goal|78}}
+| goals2              = {{goal|37}} [[Jerry Cooke]]<br>{{goal|77}} [[Hein Schreur]]
+| location            = [[Wageningen (Nederland)|Wageningen]]
+| stadium             = [[Stadion de Wageningse Berg|De Wageningse Berg]]
+| attendance          = 3.500
+| referee             = [[Gerard de Schepper]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 28 augustus 1982
+| time                = 19.30
+| team1               = [[FC Volendam]]
+| score               = 4 – 2
+| half time score     = 2 – 2
+| team2               = [[SC Heracles '74]]
+| goals1              = [[Frans Hoek]] {{goal|8|pen.}}<br>[[Wim Tol]] {{goal|39}}<br>[[Frank Kramer (presentator, voetballer)|Frank Kramer]] {{goal|58||76}}
+| goals2              = {{goal|31}} [[Rob Poell]]<br>{{goal|35}} [[Hans Bossink]]
+| location            = [[Volendam]]
+| stadium             = [[Volendamstadion]]
+| attendance          = 5.500
+| referee             = [[Jan Dolstra]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 29 augustus 1982
+| time                = 14.30
+| team1               = [[FC Den Haag]]
+| score               = 1 – 1
+| half time score     = 1 – 1
+| team2               = [[SVV (voetbalclub)|SVV]]
+| goals1              = [[Bram Rontberg]] {{goal|28}}
+| goals2              = {{goal|11}} [[Jan Könemann]]
+| location            = [[Den Haag]]
+| stadium             = [[Zuiderparkstadion]]
+| attendance          = 4.800
+| referee             = [[Peter Gans]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 29 augustus 1982
+| time                = 14.30
+| team1               = [[DS '79]]
+| score               = 3 – 2
+| half time score     = 2 – 2
+| team2               = [[FC Eindhoven|Eindhoven]]
+| goals1              = [[Gerrie Mühren]] {{goal|18}}<br>[[Henk van Leeuwen]] {{goal|22}}<br>[[Edwin Gorter]] {{goal|64}}
+| goals2              = {{goal|28}} [[Remy Reijnierse]]<br>{{goal|30}} [[Adrie van Rijsingen]]
+| location            = [[Dordrecht]]
+| stadium             = [[Stadion Krommedijk|Krommedijk]]
+| attendance          = 4.500
+| referee             = [[Bouke Draaisma]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 29 augustus 1982
+| time                = 14.30
+| team1               = [[SC Amersfoort]]
+| score               = 1 – 6 <ref name="SC Amersfoort"/>
+| half time score     = 1 – 2
+| team2               = [[SC Cambuur]]
+| goals1              = [[Ton Gruters]] {{goal|34}}
+| goals2              = {{goal|10}} [[Gerrie Schouwenaar]]<br>{{goal|13||70||78}} [[Mark Payne]]<br>{{goal|89}} [[Rob Kleefman]]<br>{{goal|90}} [[Foeke Booy]]
+| location            = [[Amersfoort]]
+| stadium             = [[Sportpark Birkhoven|Birkhoven]]
+| attendance          = 1.300
+| referee             = [[Martin Bannet]]
+| report              = 
+}}
+
+== Speelronde 4 ==
+{{Footballbox2
+| date                = 4 september 1982
+| time                = 19.30
+| team1               = [[Telstar (voetbalclub)|Telstar]]
+| score               = 1 – 2
+| half time score     = 0 – 2
+| team2               = [[FC Volendam]]
+| goals1              = [[Manfred Nan]] {{goal|74}}
+| goals2              = {{goal|17||41}} [[Frank Kramer (presentator, voetballer)|Frank Kramer]]
+| location            = [[Velsen]]-[[IJmuiden]]
+| stadium             = [[Sportpark Schoonenberg|Schoonenberg]]
+| attendance          = 1.600
+| referee             = [[Henk van Ettekoven]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 4 september 1982
+| time                = 19.30
+| team1               = [[SBV Vitesse|Vitesse]]
+| score               = 1 – 1
+| half time score     = 1 – 1
+| team2               = [[sc Heerenveen]]
+| goals1              = [[Chris van den Akker]] {{goal|29}}
+| goals2              = {{goal|22}} [[Bert Gotink]]
+| location            = [[Arnhem]]
+| stadium             = [[Nieuw-Monnikenhuize]]
+| attendance          = 3.500
+| referee             = [[John Blankenstein]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 4 september 1982
+| time                = 19.30
+| team1               = [[FC Eindhoven|Eindhoven]]
+| score               = 0 – 8
+| half time score     = 0 – 3
+| team2               = [[FC Den Haag]]
+| goals1              = 
+| goals2              = {{goal|28||30||40}} [[Bram Rontberg]]<br>{{goal|46}} [[Karel Bouwens]]<br>{{goal|49}} [[René van Delft]]<br>{{goal|51||85}} [[Mark Wotte]]<br>{{goal|76|pen.}} [[Guido Pen]]
+| location            = [[Eindhoven]]
+| stadium             = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance          = 2.700
+| referee             = [[Chris van der Laar]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 4 september 1982
+| time                = 19.30
+| team1               = [[FC Den Bosch '67]]
+| score               = 0 – 1
+| half time score     = 0 – 1
+| team2               = [[DS '79]]
+| goals1              = 
+| goals2              = {{goal|7}} [[Anne Evers]]
+| location            = [['s-Hertogenbosch]]
+| stadium             = [[Stadion De Vliert|De Vliert]]
+| attendance          = 2.500
+| referee             = [[Jan Hobé]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 4 september 1982
+| time                = 19.30
+| team1               = [[SC Cambuur]]
+| score               = 1 – 0
+| half time score     = 1 – 0
+| team2               = [[MVV Maastricht|MVV]]
+| goals1              = [[Henk Veldmate]] {{goal|2}}
+| goals2              = 
+| location            = [[Leeuwarden (stad)|Leeuwarden]]
+| stadium             = [[Cambuurstadion]]
+| attendance          = 8.500
+| referee             = [[Jan Severein]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 4 september 1982
+| time                = 19.30
+| team1               = [[De Graafschap (voetbalclub)|De Graafschap]]
+| score               = 0 – 0 <ref name="SC Amersfoort" />
+| half time score     = 0 – 0
+| team2               = [[SC Amersfoort]]
+| goals1              = 
+| goals2              = 
+| location            = [[Doetinchem (stad)|Doetinchem]]
+| stadium             = [[Stadion De Vijverberg|De Vijverberg]]
+| attendance          = 2.000
+| referee             = [[Dick van Riel]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 5 september 1982
+| time                = 14.30
+| team1               = [[SVV (voetbalclub)|SVV]]
+| score               = 4 – 1
+| half time score     = 2 – 0
+| team2               = [[FC VVV]]
+| goals1              = [[Aad van der Vlist]] {{goal|23}}<br>[[Jan Könemann]] {{goal|38}}<br>[[Ferry Meerhof]] {{goal|60}}<br>[[Frans Schaap]] {{goal|78}}
+| goals2              = {{goal|90+1}} [[Henk Janssen (voetballer, 1957)|Henk Janssen]]
+| location            = [[Schiedam]]
+| stadium             = [[Sportpark Harga|Harga]]
+| attendance          = 3.200
+| referee             = [[George Oetelmans]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 5 september 1982
+| time                = 14.30
+| team1               = [[SC Heracles '74]]
+| score               = 3 – 1
+| half time score     = 1 – 1
+| team2               = [[FC Wageningen]]
+| goals1              = [[Han Unaola]] {{goal|31||78||81}}
+| goals2              = {{goal|42}} [[Alex van der Klift]]
+| location            = [[Almelo]]
+| stadium             = [[Gemeentelijk Sportpark Bornsestraat|Bornsestraat]]
+| attendance          = 2.500
+| referee             = [[Herman Smeenk]]
+| report              = 
+}}
+
+== Speelronde 5 ==
+{{Footballbox2
+| date                = 8 september 1982
+| time                = 18:30
+| team1               = [[SC Amersfoort]]
+| score               = 0 – 3 <ref name="SC Amersfoort" />
+| half time score     = 0 – 0
+| team2               = [[FC Wageningen]]
+| goals1              = 
+| goals2              = {{goal|57|pen.}} [[Cees van den Berg]]<br>{{goal|70}} [[Craig Norrie]]<br>{{goal|82}} [[Armand Mannen]]
+| location            = [[Amersfoort]]
+| stadium             = [[Sportpark Birkhoven|Birkhoven]]
+| attendance          = 1.000
+| referee             = [[Chris Verhoef]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 8 september 1982
+| time                = 19.30
+| team1               = [[Telstar (voetbalclub)|Telstar]]
+| score               = 2 – 3
+| half time score     = 1 – 1
+| team2               = [[SC Heracles '74]]
+| goals1              = [[Floor Buma]] {{goal|29}}<br>[[John Weijers]] {{goal|88}}
+| goals2              = {{goal|35}} [[Jan van Staa]]<br>{{goal|65}} [[Han Unaola]]<br>{{goal|69}} [[Martin Langhenkel]]
+| location            = [[Velsen]]-[[IJmuiden]]
+| stadium             = [[Sportpark Schoonenberg|Schoonenberg]]
+| attendance          = 1.000
+| referee             = [[Henk Roelofsen]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 8 september 1982
+| time                = 19.30
+| team1               = [[FC Volendam]]
+| score               = 2 – 0
+| half time score     = 1 – 0
+| team2               = [[SBV Vitesse|Vitesse]]
+| goals1              = [[Dick Helling]] {{goal|12}}<br>[[Wim Tol]] {{goal|56}}
+| goals2              = 
+| location            = [[Volendam]]
+| stadium             = [[Volendamstadion]]
+| attendance          = 4.900
+| referee             = [[Jan Severein]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 8 september 1982
+| time                = 19.30
+| team1               = [[SC Veendam]]
+| score               = 2 – 2
+| half time score     = 2 – 0
+| team2               = [[SVV (voetbalclub)|SVV]]
+| goals1              = [[Rudy Metz]] {{goal|11}}<br>[[Tony McNulty]] {{goal|30}}
+| goals2              = {{goal|48}} [[Richard Dercks]]<br>{{goal|68}} [[Jan Könemann]]
+| location            = [[Veendam (plaats)|Veendam]]
+| stadium             = [[Sportpark De Langeleegte|De Langeleegte]]
+| attendance          = 1.500
+| referee             = [[Jaap van der Niet]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 8 september 1982
+| time                = 19.30
+| team1               = [[FC VVV]]
+| score               = 0 – 2
+| half time score     = 0 – 1
+| team2               = [[FC Eindhoven|Eindhoven]]
+| goals1              = 
+| goals2              = {{goal|28}} [[Pascal Maas]]<br>{{goal|90}} [[Remy Reijnierse]]
+| location            = [[Venlo (stad)|Venlo]]
+| stadium             = [[Stadion de Koel|De Koel]]
+| attendance          = 3.000
+| referee             = [[Jo Boss]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 8 september 1982
+| time                = 19.30
+| team1               = [[FC Den Haag]]
+| score               = 2 – 1
+| half time score     = 0 – 1
+| team2               = [[FC Den Bosch '67]]
+| goals1              = [[Bram Rontberg]] {{goal|49||56}}
+| goals2              = {{goal|26}} [[Wim van der Horst (voetballer)|Wim van der Horst]]
+| location            = [[Den Haag]]
+| stadium             = [[Zuiderparkstadion]]
+| attendance          = 5.500
+| referee             = [[Cees Bakker (scheidsrechter)|Cees Bakker]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 8 september 1982
+| time                = 19.30
+| team1               = [[DS '79]]	
+| score               = 1 – 3
+| half time score     = 0 – 1
+| team2               = [[SC Cambuur]]
+| goals1              = [[Peter Matena]] {{goal|69}}
+| goals2              = {{goal|36}} [[Gerrie Schouwenaar]]<br>{{goal|62}} [[Dick Bults]]<br>{{goal|79}} [[Mark Payne]]
+| location            = [[Dordrecht]]
+| stadium             = [[Stadion Krommedijk|Krommedijk]]
+| attendance          = 5.500
+| referee             = [[Egbert Mulder]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 8 september 1982
+| time                = 19.30
+| team1               = [[MVV Maastricht|MVV]]
+| score               = 1 – 0
+| half time score     = 0 – 0
+| team2               = [[De Graafschap (voetbalclub)|De Graafschap]]
+| goals1              = [[Bert van Marwijk]] {{goal|63|pen.}}
+| goals2              = 
+| location            = [[Maastricht]]
+| stadium             = [[Stadion De Geusselt|De Geusselt]]
+| attendance          = 2.500
+| referee             = [[John Blankenstein]]
+| report              = 
+}}
+
+== Speelronde 6 ==
+{{Footballbox2
+| date                = 11 september 1982
+| time                = 19:30
+| team1               = [[SBV Vitesse|Vitesse]]
+| score               = 3 – 0
+| half time score     = 2 – 0
+| team2               = [[Telstar (voetbalclub)|Telstar]]
+| goals1              = 
+| goals2              = {{goal|21}} [[Wim Meijers]]<br>{{goal|32||86}} [[Chris van den Akker]]
+| location            = [[Arnhem]]
+| stadium             = [[Nieuw-Monnikenhuize]]
+| attendance          = 2.300
+| referee             = [[Jan Dolstra]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 11 september 1982
+| time                = 19:30
+| team1               = [[FC Eindhoven|Eindhoven]]
+| score               = 1 – 1
+| half time score     = 0 – 1
+| team2               = [[SC Veendam]]
+| goals1              = [[Adrie van Rijsingen]] {{goal|76}}
+| goals2              = {{goal|37}} [[Henk Oosterwold]] 
+| location            = [[Eindhoven]]
+| stadium             = [[Jan Louwers Stadion|Aalsterweg]]
+| attendance          = 2.000
+| referee             = [[Cees Bakker (scheidsrechter)|Cees Bakker]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 11 september 1982
+| time                = 19:30
+| team1               = [[FC Den Bosch]]
+| score               = 4 – 0
+| half time score     = 0 – 0
+| team2               = [[FC VVV]]
+| goals1              = [[Wim van der Horst (voetballer)|Wim van der Horst]] {{goal|65||75}}<br />[[Frank Kusters]] {{goal|69}}<br />[[Roger Schouwenaar]] {{goal|86}}
+| goals2              = 
+| location            = [['s-Hertogenbosch]]
+| stadium             = [[Stadion De Vliert|De Vliert]]
+| attendance          = 2.500
+| referee             = [[Gerard de Schepper]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 11 september 1982
+| time                = 19:30
+| team1               = [[SC Cambuur]]
+| score               = 2 – 0
+| half time score     = 0 – 0
+| team2               = [[FC Den Haag]]
+| goals1              = [[Rob Kleefman]] {{goal|61}}<br />[[Dick Bults]] {{goal|65}}
+| goals2              = 
+| location            = [[Leeuwarden (stad)|Leeuwarden]]
+| stadium             = [[Cambuurstadion]]
+| attendance          = 12.000
+| referee             = [[Jan Keizer (scheidsrechter)|Jan Keizer]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 11 september 1982
+| time                = 19:30
+| team1               = [[De Graafschap (voetbalclub)|De Graafschap]]
+| score               = 0 – 2
+| half time score     = 0 – 2
+| team2               = [[DS '79]]
+| goals1              = 
+| goals2              = {{goal|24}} [[Hakim Braham]]<br />{{goal|29}} [[Cor Lems]]
+| location            = [[Doetinchem (stad)|Doetinchem]]
+| stadium             = [[Stadion De Vijverberg|De Vijverberg]]
+| attendance          = 2.000
+| referee             = [[Martin Bannet]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 11 september 1982
+| time                = 19:30
+| team1               = [[FC Wageningen]]
+| score               = 0 – 2
+| half time score     = 0 – 1
+| team2               = [[MVV Maastricht|MVV]]
+| goals1              = 
+| goals2              = {{goal|34||76}} [[Adri van Staveren]]
+| location            = [[Wageningen (Nederland)|Wageningen]]
+| stadium             = [[Stadion de Wageningse Berg|De Wageningse Berg]]
+| attendance          = 3.500
+| referee             = [[Arie de Munnik]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 12 september 1982
+| time                = 14:30
+| team1               = [[SVV (voetbalclub)|SVV]]
+| score               = 1 – 2
+| half time score     = 1 – 1
+| team2               = [[sc Heerenveen]]
+| goals1              = [[Jan Könemann]] {{goal|14|pen.}}
+| goals2              = {{goal|24}} [[Jan Schulting]]<br />{{goal|80}} [[John van den Wildenberg]]
+| location            = [[Schiedam]]
+| stadium             = [[Sportpark Harga|Harga]]
+| attendance          = 3.200
+| referee             = [[Jan Manuel]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 12 september 1982
+| time                = 14:30
+| team1               = [[Heracles Almelo]]
+| score               = 1 – 2<ref name="SC Amersfoort" />
+| half time score     = 0 – 1
+| team2               = [[SC Amersfoort]]
+| goals1              = [[Bert Prijs]] {{goal|82}}
+| goals2              = {{goal|31}} [[Ton Gruters]]<br />{{goal|70}} [[Wim van 't Land]]
+| location            = [[Almelo]]
+| stadium             = [[Gemeentelijk Sportpark Bornsestraat|Bornsestraat]]
+| attendance          = 3.000
+| referee             = [[Wil de Vrieze]]
+| report              = 
+}}
+
+== Speelronde 7 ==
+{{Footballbox2
+| date                = 18 september 1982
+| time                = 19.30
+| team1               = [[SBV Vitesse|Vitesse]]
+| score               = 3 – 0
+| half time score     = 2 – 0
+| team2               = [[Heracles Almelo]]
+| goals1              = [[Rudy Das]] {{goal|34}}<br />[[Bert Hendriks (voetballer)|Bert Hendriks]] {{goal|42}}<br />[[Ben Hulshoff]] {{goal|81}}
+| goals2              = 
+| location            = [[Arnhem]]
+| stadium             = [[Nieuw-Monnikenhuize]]
+| attendance          = 2.500
+| referee             = [[Gerard de Schepper]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 18 september 1982
+| time                = 19.30
+| team1               = [[SC Veendam]]
+| score               = 0 – 1
+| half time score     = 0 – 1
+| team2               = [[FC Den Bosch]]
+| goals1              = 
+| goals2              = {{goal|5}} [[Roger Schouwenaar]]
+| location            = [[Veendam (plaats)|Veendam]]
+| stadium             = [[Sportpark De Langeleegte|De Langeleegte]]
+| attendance          = 1.500
+| referee             = [[John Blankenstein]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 18 september 1982
+| time                = 19.30
+| team1               = [[FC VVV]]
+| score               = 3 – 1
+| half time score     = 1 – 1
+| team2               = [[SC Cambuur]]
+| goals1              = [[Willy Bothmer]] {{Goal|11}}<br />[[Peter Ressel]] {{goal|60}}<br />[[Frank Verbeek]] {{goal|61}}
+| goals2              = {{goal|13}} [[Johan Groote]]
+| location            = [[Venlo (stad)|Venlo]]
+| stadium             = [[Stadion de Koel|De Koel]]
+| attendance          = 3.500
+| referee             = [[Piet Bosman]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 18 september 1982
+| time                = 19.30
+| team1               = [[MVV Maastricht|MVV]]
+| score               = 5 – 0<ref name="SC Amersfoort" />
+| half time score     = 2 – 0
+| team2               = [[SC Amersfoort]]
+| goals1              = [[Johan Dijkstra (voetballer)|Johan Dijkstra]] {{Goal|10}}<br />[[Robin Turner]] {{goal|12||74||89}}<br />[[Bert van Marwijk]] {{goal|60}}
+| goals2              = 
+| location            = [[Maastricht]]
+| stadium             = [[Stadion De Geusselt|De Geusselt]]
+| attendance          = 3.000
+| referee             = [[Huug van der Ent]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 19 september 1982
+| time                = 14.30
+| team1               = [[FC Volendam]]
+| score               = 7 – 2
+| half time score     = 4 – 1
+| team2               = [[SVV (voetbalclub)|SVV]]
+| goals1              = [[Wim Tol]] {{Goal|2||24||77}}<br />[[Jaap Jonk]] {{goal|14}}<br />[[Frans Hoek]] {{goal|18|pen.}}<br />[[John Holshuijsen]] {{goal|54}}<br />[[Kees Guijt]] {{goal|65}}
+| goals2              = {{goal|31}} [[Aad van der Vlist]]<br />{{goal|81}} [[Harry van Kapel]]
+| location            = [[Volendam]]
+| stadium             = [[Volendamstadion]]
+| attendance          = 5.500
+| referee             = [[Gerard Geurds]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 19 september 1982
+| time                = 14.30
+| team1               = [[sc Heerenveen]]
+| score               = 1 – 1
+| half time score     = 0 – 0
+| team2               = [[FC Eindhoven|Eindhoven]]
+| goals1              = [[Jan Schulting]] {{Goal|71}}
+| goals2              = {{goal|77}} [[Ricardo Moniz]]
+| location            = [[Heerenveen (plaats)|Heerenveen]]
+| stadium             = [[Sportpark Noord|Gemeentelijk Sportpark]]
+| attendance          = 3.500
+| referee             = [[Dick van Riel]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 19 september 1982
+| time                = 14.30
+| team1               = [[FC Den Haag]]
+| score               = 0 – 2
+| half time score     = 0 – 1
+| team2               = [[De Graafschap (voetbalclub)|De Graafschap]]
+| goals1              = 
+| goals2              = {{goal|6}} [[Jerry Cooke]]<br />{{goal|56}} [[Ronald Hendriks]]
+| location            = [[Den Haag]]
+| stadium             = [[Zuiderparkstadion]]
+| attendance          = 3.800
+| referee             = [[Jan Hobé]]
+| report              = 
+}}
+{{Footballbox2
+| date                = 19 september 1982
+| time                = 14.30
+| team1               = [[DS '79]]
+| score               = 2 – 2
+| half time score     = 1 – 2
+| team2               = [[FC Wageningen]]
+| goals1              = [[Edwin Gorter]] {{goal|45}}<br />[[Anne Evers]] {{goal|90+1}}
+| goals2              = {{goal|18}} [[Alex van der Klift]]<br />{{goal|38}} [[Craig Norrie]]
+| location            = [[Dordrecht]]
+| stadium             = [[Stadion Krommedijk|Krommedijk]]
+| attendance          = 3.500
+| referee             = [[André Aarden]]
+| report              = 
+}}
+
+<!---== Speelronde 8 ==
+{{Footballbox2
+| date                = 26 september 1982
+| time                = 14.30
+| team1               = [[SC Amersfoort]]
+| score               = 2 – 3<ref name="SC Amersfoort" />
+| half time score     = 2 – 1
+| team2               = [[DS '79]]
+| goals1              = [[Rob Snijders]] {{goal|5}}<br>[[Wim van 't Land]] {{goal|40}}
+| goals2              = {{goal|15||63}} [[Anne Evers]]<br>{{goal|86}} [[Peter Matena]]
+| location            = [[Amersfoort]]
+| stadium             = [[Sportpark Birkhoven|Birkhoven]]
+| attendance          = 753
+| referee             = [[John Blankenstein]]
+| report              = 
+}}
+
+== Speelronde 9 ==
+{{Footballbox2
+| date                = 3 oktober 1982
+| time                = 14.30
+| team1               = [[FC Den Haag]]
+| score               = 1 – 1<ref name="SC Amersfoort" />
+| half time score     = 1 – 0
+| team2               = [[SC Amersfoort]]
+| goals1              = [[Bram Rontberg]] {{goal|16}}
+| goals2              = {{goal|53}} [[Ton van Loon (voetballer)|Ton van Loon]]
+| location            = [[Den Haag]]
+| stadium             = [[Zuiderparkstadion]]
+| attendance          = 2.500
+| referee             = [[Jan Goffin]]
+| report              = 
+}}
+
+== Speelronde 10 ==
+{{Footballbox2
+| date                = 17 oktober 1982
+| time                = 14.30
+| team1               = [[SC Amersfoort]]
+| score               = 2 – 0<ref name="SC Amersfoort" />
+| half time score     = 0 – 0
+| team2               = [[FC VVV]]
+| goals1              = [[Wim van 't Land]] {{goal|53||81}}
+| goals2              = 
+| location            = [[Amersfoort]]
+| stadium             = [[Sportpark Birkhoven|Birkhoven]]
+| attendance          = 750
+| referee             = [[Bouke Draaisma]]
+| report              = 
+}}
+
+== Speelronde 11 ==
+{{Footballbox2
+| date                = 23 oktober 1982
+| time                = 19.30
+| team1               = [[SC Veendam]]
+| score               = 1 – 0<ref name="SC Amersfoort" />
+| half time score     = 0 – 0
+| team2               = [[SC Amersfoort]]
+| goals1              = [[Wim Swart]] {{goal|87}}
+| goals2              = 
+| location            = [[Veendam (plaats)|Veendam]]
+| stadium             = [[Sportpark De Langeleegte|De Langeleegte]]
+| attendance          = 1.500
+| referee             = [[Jan Hobé]]
+| report              = 
+}}
+
+== Speelronde 12 ==
+{{Footballbox2
+| date                = 31 oktober 1982
+| time                = 14.30
+| team1               = [[SC Amersfoort]]
+| score               = 0 – 2<ref name="SC Amersfoort" />
+| half time score     = 0 – 1
+| team2               = [[sc Heerenveen]]
+| goals1              = 
+| goals2              = {{goal|3}} [[Eddy Bosman]]<br>{{goal|57}} [[Jan Schulting]]
+| location            = [[Amersfoort]]
+| stadium             = [[Sportpark Birkhoven|Birkhoven]]
+| attendance          = 700
+| referee             = [[Jo Boss]]
+| report              = 
+}}
+
+== Speelronde 13 ==
+{{Footballbox2
+| date                = 7 november 1982
+| time                = 14.30
+| team1               = [[FC Volendam]]
+| score               = 2 – 4<ref name="SC Amersfoort" />
+| half time score     = 1 – 2
+| team2               = [[SC Amersfoort]]
+| goals1              = [[Kees Guijt]] {{goal|18}}<br>[[Frank Kramer (presentator, voetballer)|Frank Kramer]] {{goal|65}}
+| goals2              = {{goal|27|e.d.}} [[Dick Helling]]<br>{{goal|42||87}} [[Wim van 't Land]]<br>{{goal|90}} [[Klaas Wijers]]
+| location            = [[Volendam]]
+| stadium             = [[Volendamstadion]]
+| attendance          = 3.100
+| referee             = [[Gerard de Schepper]]
+| report              = 
+}}
+
+== Speelronde 14 ==
+{{Footballbox2
+| date                = 21 november 1982
+| time                = 14.30
+| team1               = [[SC Amersfoort]]
+| score               = 0 – 0<ref name="SC Amersfoort" />
+| half time score     = 0 – 0
+| team2               = [[Telstar (voetbalclub)|Telstar]]
+| goals1              = 
+| goals2              = 
+| location            = [[Amersfoort]]
+| stadium             = [[Sportpark Birkhoven|Birkhoven]]
+| attendance          = 1.000
+| referee             = [[Koos Storm]]
+| report              = 
+}}
+
+== Speelronde 15 ==
+{{Footballbox2
+| date                = 28 november 1982
+| time                = 14.30
+| team1               = [[SBV Vitesse|Vitesse]]
+| score               = 2 – 3<ref name="SC Amersfoort" />
+| half time score     = 1 – 2
+| team2               = [[SC Amersfoort]]
+| goals1              = [[Chris van den Akker]] {{goal|18||53}}
+| goals2              = {{goal|24}} [[Fillie Kraak]]<br>{{goal|37||78}} [[Wim van 't Land]]
+| location            = [[Arnhem]]
+| stadium             = [[Nieuw-Monnikenhuize]]
+| attendance          = 1.500
+| referee             = [[Ignace van Swieten]]
+| report              = 
+}}--->
+
+==Voetnoten==
+{{Appendix|2=*[https://www.transfermarkt.nl/keuken-kampioen-divisie/gesamtspielplan/wettbewerb/NL2?saison_id=1982 Speelschema Eerste divisie 1982/83]}}
+{{Navigatie Eerste divisie 1982/83}}
+
+[[Categorie:Eerste divisie voetbal]]
+[[Categorie:Nederlands competitievoetbal 1982/83]]

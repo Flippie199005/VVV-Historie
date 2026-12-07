@@ -1,0 +1,363 @@
+# bron: https://nl.wikipedia.org/wiki/Eerste_divisie_1982/83
+{{Infobox voetbal Nederland Eerste divisie
+| Seizoen               = 1982/83
+| Kampioen              = [[FC Dordrecht|DS '79]]
+| Topscorer             = {{NL-VLAG|15}} [[Bram Rontberg]] (23)
+| Gepromoveerd          = [[FC Dordrecht|DS '79]]<br>[[FC Volendam]]<br>[[FC Den Bosch|FC Den Bosch '67]]
+| Aantal clubs          = 17
+| Vorige editie         = Eerste divisie 1981/82
+| Volgende editie       = Eerste divisie 1983/84
+}}
+Het '''seizoen 1982/83 van de Nederlandse Eerste divisie''' had [[FC Dordrecht|DS '79]] als kampioen. De club uit [[Dordrecht (Nederland)|Dordrecht]] promoveerde daarmee naar de [[Eredivisie (mannenvoetbal)|Eredivisie]]. Ook de nummer 2 [[FC Volendam]] mocht rechtstreeks promoveren. In de nacompetitie pakte [[FC Den Bosch|FC Den Bosch '67]] de laatste plek in de Eredivisie. Halverwege de competitie werd [[SC Amersfoort]] uit de Eerste divisie gezet vanwege financiële problemen.
+
+== Eerste divisie ==
+===Deelnemende teams===
+<div style="font-size:90%; white-space:nowrap;clear:right">
+{{Positiekaart+|Nederland|caption=Eerste divisie 1982/83|width=400|float=right|places=
+{{Positiekaart~|Nederland|lat=51.955833|lon=6.309722|label=[[BV De Graafschap|De Graafschap]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.802380|lon=4.689867|label=[[FC Dordrecht|DS '79]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.411667|lon=5.479444|label=[[FC Eindhoven|Eindhoven]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.701944|lon=5.331667|label=[[FC Den Bosch|FC Den Bosch '67]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.056082|lon=4.290225|label=[[ADO Den Haag|FC Den Haag]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.494444|lon=5.066389|label=[[FC Volendam]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.351944|lon=6.179722|label=[[VVV-Venlo|FC VVV]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.965000|lon=5.686111|label=[[FC Wageningen]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.344753|lon=6.686058|label=[[Heracles Almelo|Heracles '74]]|position=top}}
+{{Positiekaart~|Nederland|lat=50.857500|lon=5.717778|label=[[MVV Maastricht|MVV]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.153889|lon=5.343611|label=[[SC Amersfoort]]|position=top}}
+{{Positiekaart~|Nederland|lat=53.205278|lon=5.814722|label=[[SC Cambuur]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.967587|lon=5.915018|label=[[sc Heerenveen]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=53.108611|lon=6.864444|label=[[SC Veendam]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.918498|lon=4.371774|label=[[SVV (voetbalclub)|SVV]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.455000|lon=4.635000|label=[[Telstar (voetbalclub)|Telstar]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.995833|lon=5.933056|label=[[SBV Vitesse|Vitesse]]|position=top}}
+}}
+</div>
+
+{| class="wikitable sortable" 
+! | Club
+!class="unsortable"| Plaats
+!class="unsortable"| Accommodatie
+! | Capaciteit
+! Trainer
+|-
+| [[FC Dordrecht|DS '79]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Dordrecht]]
+| [[Stadion Krommedijk|Krommedijk]]
+| 12.000
+| {{NL-VLAG|15}} [[Hans Dorjee]]
+|-
+| [[BV De Graafschap|De Graafschap]]
+| {{NL-vlag|Gelderland|geenlink}} [[Doetinchem (stad)|Doetinchem]]
+| [[Stadion De Vijverberg|De Vijverberg]]
+| 12.500
+| {{NL-VLAG|15}} [[Huib Ruijgrok]]
+|-
+| [[FC Eindhoven|Eindhoven]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Eindhoven]]
+| [[Jan Louwers Stadion|Aalsterweg]]
+| 27.000
+| {{NL-VLAG|15}} [[Ad Versluijs]]
+|-
+| [[FC Den Bosch|FC Den Bosch '67]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [['s-Hertogenbosch]]
+| [[Stadion De Vliert|De Vliert]]
+| 25.000
+| {{NL-VLAG|15}} [[Hans Verèl]]
+|-
+| [[ADO Den Haag|FC Den Haag]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Den Haag]]
+| [[Zuiderparkstadion]]
+| 11.000
+| {{NL-VLAG|15}} [[Cor van der Hart]]
+|-
+| [[FC Volendam]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Volendam]]
+| [[Volendamstadion]]
+| 15.000
+| {{DE-VLAG|15}} [[Fritz Korbach]]
+|-
+| [[VVV-Venlo|FC VVV]]
+| {{NL-vlag|Limburg|geenlink}} [[Venlo (stad)|Venlo]]
+| [[Stadion de Koel|De Koel]]
+| 20.000
+| {{NL-VLAG|15}} [[Sef Vergoossen]]
+|-
+| [[FC Wageningen]]
+| {{NL-vlag|Gelderland|geenlink}} [[Wageningen (Nederland)|Wageningen]]
+| [[Stadion de Wageningse Berg|De Wageningse Berg]]
+| 16.000
+| {{NL-VLAG|15}} [[Hans Boersma]]
+|-
+| [[Heracles Almelo|Heracles '74]]
+| {{NL-vlag|Overijssel|geenlink}} [[Almelo]]
+| [[Gemeentelijk Sportpark Bornsestraat|Bornsestraat]]
+| 20.000
+| {{NL-VLAG|15}} [[Arie Stehouwer]]
+|-
+| [[MVV Maastricht|MVV]]
+| {{NL-vlag|Limburg|geenlink}} [[Maastricht]]
+| [[Stadion De Geusselt|De Geusselt]]
+| 18.000
+| {{DE-VLAG|15}} [[Friedel Rausch]]<br>{{NL-VLAG|15}} [[Jo Bonfrère]] (a.i.)
+|-
+| [[SC Amersfoort]]
+| {{NL-vlag|Utrecht (provincie)|geenlink}} [[Amersfoort]]
+| [[Sportpark Birkhoven|Birkhoven]]
+| 10.000
+| {{NL-VLAG|15}} [[Henk Hofstee]]
+|-
+| [[SC Cambuur]]
+| {{NL-vlag|Friesland|geenlink}} [[Leeuwarden (stad)|Leeuwarden]]
+| [[Cambuurstadion]]
+| 16.000
+| {{NL-VLAG|15}} [[Henk de Jonge (voetbaltrainer)|Henk de Jonge]]
+|-
+| [[sc Heerenveen]]
+| {{NL-vlag|Friesland|geenlink}} [[Heerenveen (plaats)|Heerenveen]]
+| [[Sportpark Noord|Gemeentelijk Sportpark]]
+| 15.000
+| {{NL-VLAG|15}} [[Henk van Brussel]]
+|-
+| [[SC Veendam]]
+| {{NL-vlag|Groningen (provincie)|geenlink}} [[Veendam (plaats)|Veendam]]
+| [[Sportpark De Langeleegte|De Langeleegte]]
+| 13.000
+| {{NL-VLAG|15}} [[Hans Alleman]]
+|-
+| [[SVV (voetbalclub)|SVV]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Schiedam]]
+| [[Sportpark Harga|Harga]]
+| 10.000
+| {{NL-VLAG|15}} [[Nol de Ruiter]]
+|-
+| [[Telstar (voetbalclub)|Telstar]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Velsen]]-[[IJmuiden]]
+| [[Sportpark Schoonenberg|Schoonenberg]]
+| 18.000
+| {{NL-VLAG|15}} [[Joop Brand]]
+|-
+| [[SBV Vitesse|Vitesse]]
+| {{NL-vlag|Gelderland|geenlink}} [[Arnhem]]
+| [[Nieuw-Monnikenhuize]]
+| 18.000
+| {{NL-VLAG|15}} [[Leen Looijen]]
+|}
+
+=== Eindstand ===
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+!width=36|{{afkorting|pos|positie}}
+!align=left width=130|club
+!width=31|{{afkorting|gs|aantal gespeelde wedstrijden}}
+!width=26|{{afkorting|w|aantal gewonnen wedstrijden}}
+!width=26|{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+!width=26|{{afkorting|v|aantal verloren wedstrijden}}
+!width=34|{{afkorting|pnt|totaal punten}}
+!width=31|{{afkorting|dv|aantal gemaakte doelpunten}}
+!width=31|{{afkorting|dt|aantal doelpunten tegen}}
+!width=31|{{afkorting|ds|doelsaldo}}
+|- style="background:#C0F0C0;"
+| 1. ||align=left| [[FC Dordrecht|DS '79]] || 30 || 16 || 10 || 4 || '''42''' || 59 || 37 || 22
+|- style="background:#C0F0C0;"
+| 2. ||align=left| [[FC Volendam]] || 30 || 17 || 6 || 7 || '''40''' || 73 || 41 || 32
+|- style="background:#CCFFCC;"
+| 3. ||align=left| [[FC Den Bosch|FC Den Bosch '67]] || 30 || 15 || 8 || 7 || '''38''' || 51 || 28 || 23
+|- style="background:#CCFFCC;"
+| 4. ||align=left| [[MVV Maastricht|MVV]] || 30 || 13 || 10 || 7 || '''36''' || 52 || 31 || 21
+|- style="background:#CCFFCC;"
+| 5. ||align=left| [[SC Cambuur]] || 30 || 15 || 6 || 9 || '''36''' || 48 || 35 || 13
+|-
+| 6. ||align=left| [[ADO Den Haag|FC Den Haag]] || 30 || 11 || 10 || 9 || '''32''' || 60 || 44 || 16
+|- style="background:#CCFFCC;"
+| 7. ||align=left| [[VVV-Venlo|FC VVV]] || 30 || 14 || 3 || 13 || '''31''' || 54 || 56 || -2
+|-
+| 8. ||align=left| [[sc Heerenveen]] || 30 || 9 || 12 || 9 || '''30''' || 46 || 50 || -4
+|-
+| 9. ||align=left| [[SVV (voetbalclub)|SVV]] || 30 || 10 || 10 || 10 || '''30''' || 42 || 55 || -13
+|-
+| 10. ||align=left| [[SBV Vitesse|Vitesse]] || 30 || 12 || 5 || 13 || '''29''' || 44 || 41 || 3
+|-
+| 11. ||align=left| [[FC Eindhoven|Eindhoven]] || 30 || 10 || 8 || 12 || '''28''' || 41 || 54 || -13
+|-
+| 12. ||align=left| [[SC Veendam]] || 30 || 7 || 12 || 11 || '''26''' || 44 || 50 || -6
+|-
+| 13. ||align=left| [[FC Wageningen]] || 30 || 9 || 5 || 16 || '''23''' || 43 || 62 || -19
+|-
+| 14. ||align=left| [[BV De Graafschap|De Graafschap]] || 30 || 8 || 5 || 17 || '''21''' || 37 || 56 || -19
+|-
+| 15. ||align=left| [[Telstar (voetbalclub)|Telstar]] || 30 || 7 || 6 || 17 || '''20''' || 37 || 56 || -19
+|-
+| 16. ||align=left| [[Heracles Almelo|SC Heracles '74]] || 30 || 8 || 2 || 20 || '''18''' || 41 || 76 || -35
+|- style="background:#696969;"
+| -- ||align=left| [[SC Amersfoort]] || 15 || 5 || 3 || 7 || '''13''' || 16 || 29 || -13
+|}
+
+====Legenda====
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#C0F0C0;"|
+| <small>Promotie naar de [[Eredivisie 1983/84|Eredivisie]]</small>
+|-
+| style="background:#CCFFCC;"|
+| <small>Nacompetitie voor promotie naar de [[Eredivisie 1983/84|Eredivisie]]</small>
+|-
+| style="background:#696969;"|
+| <small>Is tijdens het seizoen failliet verklaard. De wedstrijden worden als niet gespeeld beschouwd.</small>
+|}
+
+=== Uitslagen ===
+{{Zie hoofdartikel|Eerste divisie 1982/83/Wedstrijden}}
+
+{| cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width=120|
+! width=30|[[SC Amersfoort|AME]]
+! width=30|[[FC Den Bosch|DBO]]
+! width=30|[[SC Cambuur|CAM]]
+! width=30|[[FC Dordrecht|DS]]
+! width=30|[[FC Eindhoven|EVV]]
+! width=30|[[BV De Graafschap|GRA]]
+! width=30|[[ADO Den Haag|DHA]]
+! width=30|[[sc Heerenveen|HEE]]
+! width=30|[[Heracles Almelo|HER]]
+! width=30|[[MVV Maastricht|MVV]]
+! width=30|[[SVV (voetbalclub)|SVV]]
+! width=30|[[Telstar (voetbalclub)|TEL]]
+! width=30|[[SC Veendam|VEE]]
+! width=30|[[SBV Vitesse|VIT]]
+! width=30|[[FC Volendam|VOL]]
+! width=30|[[VVV-Venlo|VVV]]
+! width=30|[[FC Wageningen|WAG]]
+|-
+|align=right|'''[[SC Amersfoort]]'''||bgcolor="#808080"| ||bgcolor="#FF0000"| X ||bgcolor="#FF0000"| 1 – 6 ||bgcolor="#FF0000"| 2 – 3 ||bgcolor="#FF0000"| 1 – 0 ||bgcolor="#FF0000"| X ||bgcolor="#FF0000"| X ||bgcolor="#FF0000"| 0 – 2 ||bgcolor="#FF0000"| X ||bgcolor="#FF0000"| X ||bgcolor="#FF0000"| X ||bgcolor="#FF0000"| 0 – 0 ||bgcolor="#FF0000"| X ||bgcolor="#FF0000"| X ||bgcolor="#FF0000"| X ||bgcolor="#FF0000"| 2 – 0 ||bgcolor="#FF0000"| 0 – 3 
+|-
+|align=right|'''[[FC Den Bosch|FC Den Bosch '67]]'''||bgcolor="#FF0000"| 3 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 7 – 4 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 3 – 0 
+|-
+|align=right|'''[[SC Cambuur]]'''||bgcolor="#FF0000"| X ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 1 
+|-
+|align=right|'''[[FC Dordrecht|DS '79]]'''||bgcolor="#FF0000"| X ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 2 – 2 
+|-
+|align=right|'''[[FC Eindhoven|Eindhoven]]'''||bgcolor="#FF0000"| X ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#FFCCCC"| 0 – 8 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 0 – 0 
+|-
+|align=right|'''[[BV De Graafschap|De Graafschap]]'''||bgcolor="#FF0000"| 0 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 1 – 2 
+|-
+|align=right|'''[[ADO Den Haag|FC Den Haag]]'''||bgcolor="#FF0000"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 3 – 4 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 1 
+|-
+|align=right|'''[[sc Heerenveen]]'''||bgcolor="#FF0000"| X ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 2 – 0 
+|-
+|align=right|'''[[Heracles Almelo|SC Heracles '74]]'''||bgcolor="#FF0000"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 0 – 5 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 5 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 3 – 1 
+|-
+|align=right|'''[[MVV Maastricht|MVV]]'''||bgcolor="#FF0000"| 5 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 0 
+|-
+|align=right|'''[[SVV (voetbalclub)|SVV]]'''||bgcolor="#FF0000"| X ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 2 – 0 
+|-
+|align=right|'''[[Telstar (voetbalclub)|Telstar]]'''||bgcolor="#FF0000"| X ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 1 – 0 
+|-
+|align=right|'''[[SC Veendam]]'''||bgcolor="#FF0000"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 5 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 2 – 3 
+|-
+|align=right|'''[[SBV Vitesse|Vitesse]]'''||bgcolor="#FF0000"| 2 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 1 
+|-
+|align=right|'''[[FC Volendam]]'''||bgcolor="#FF0000"| 2 – 4 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 7 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 6 – 1 ||bgcolor="#C0F0D0"| 4 – 1 
+|-
+|align=right|'''[[VVV-Venlo|FC VVV]]'''||bgcolor="#FF0000"| X ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 5 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 6 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 2 
+|-
+|align=right|'''[[FC Wageningen]]'''||bgcolor="#FF0000"| X ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 4 – 4 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| 
+|}
+
+==Topscorers==
+{| class="wikitable" style="width:40%; font-size:85%;"
+|- valign=top
+! align=center | #
+! align=center | Naam
+! align=center | Club
+! align=center | {{goal}}
+|-
+| 1. || {{NL-VLAG|15}} [[Bram Rontberg]] || [[ADO Den Haag|FC Den Haag]] || 23
+|-
+| 2. || {{NL-VLAG|15}} [[Anne Evers]] || [[FC Dordrecht|DS '79]] || 20
+|-
+| 3. || {{NL-VLAG|15}} [[Roger Schouwenaar]] || [[FC Den Bosch|FC Den Bosch '67]] || 18
+|-
+| || {{NL-VLAG|15}} [[Wim van der Horst (voetballer)|Wim van der Horst]] || [[FC Den Bosch|FC Den Bosch '67]] || 18
+|-
+| 5. || {{NL-VLAG|15}} [[Frank Kramer (presentator, voetballer)|Frank Kramer]] || [[FC Volendam]] || 14
+|-
+| 6. || {{NL-VLAG|15}} [[Wim Tol]] || [[FC Volendam]] || 13
+|-
+| 7. || {{NL-VLAG|15}} [[Rudy Metz]] || [[SC Veendam]] || 12
+|-
+| || {{NL-VLAG|15}} [[Kees Guijt]] || [[FC Volendam]] || 12
+|-
+| || {{NL-VLAG|15}} [[Han Unaola]] || [[Heracles Almelo|SC Heracles]] || 12
+|-
+| 10. || {{NL-VLAG|15}} [[Jan Schulting]] || [[sc Heerenveen]] || 11
+|-
+| || {{NL-VLAG|15}} [[Jan Könemann]] || [[SVV (voetbalclub)|SVV]] || 11
+|-
+| || {{NL-VLAG|15}} [[Willy Bothmer]] || [[VVV-Venlo|FC VVV]] || 11
+|}
+
+== Nacompetitie ==
+{{BeginKolommen}}
+=== Eindstand ===
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+!width=36|{{afkorting|pos|positie}}
+!align=left width=130|club
+!width=31|{{afkorting|gs|aantal gespeelde wedstrijden}}
+!width=26|{{afkorting|w|aantal gewonnen wedstrijden}}
+!width=26|{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+!width=26|{{afkorting|v|aantal verloren wedstrijden}}
+!width=34|{{afkorting|pnt|totaal punten}}
+!width=31|{{afkorting|dv|aantal gemaakte doelpunten}}
+!width=31|{{afkorting|dt|aantal doelpunten tegen}}
+!width=31|{{afkorting|ds|doelsaldo}}
+|- style="background:#C0F0C0;"
+| 1. ||align=left| [[FC Den Bosch|FC Den Bosch '67]] || 6 || 4 || 1 || 1 || '''9''' || 11 || 4 || 7
+|-
+| 2. ||align=left| [[SC Cambuur]] || 6 || 3 || 2 || 1 || '''8''' || 8 || 5 || 3
+|-
+| 3. ||align=left| [[VVV-Venlo|FC VVV]] || 6 || 2 || 0 || 4 || '''4''' || 4 || 8 || -4
+|-
+| 4. ||align=left| [[MVV Maastricht|MVV]] || 6 || 1 || 1 || 4 || '''3''' || 4 || 10 || -6
+|}
+
+{{NieuweKolom}}
+
+===Legenda===
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#C0F0C0;"|
+| <small>Promotie naar de [[Eredivisie 1983/84|Eredivisie]]</small>
+|}
+
+{{EindeKolommen}}
+
+=== Uitslagen ===
+{{Zie hoofdartikel|Eerste divisie 1982/83 (nacompetitie)/Wedstrijden}}
+
+{| cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width=120|
+! width=30|[[FC Den Bosch|DBO]]
+! width=30|[[SC Cambuur|CAM]]
+! width=30|[[MVV Maastricht|MVV]]
+! width=30|[[VVV-Venlo|VVV]]
+|-
+|align=right|'''[[FC Den Bosch|FC Den Bosch '67]]'''||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 2 
+|-
+|align=right|'''[[SC Cambuur]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 
+|-
+|align=right|'''[[MVV Maastricht|MVV]]'''||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 1 
+|-
+|align=right|'''[[VVV-Venlo|FC VVV]]'''||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#808080"| 
+|}
+
+{{Navigatie Eerste divisie 1982/83}}
+{{Navigatie voetbalseizoenen Nederland Eerste Divisie}}
+
+[[Categorie:Eerste divisie voetbal]]
+[[Categorie:Competitievoetbal 1982/83]]

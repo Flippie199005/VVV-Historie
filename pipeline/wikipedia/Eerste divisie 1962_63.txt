@@ -1,0 +1,315 @@
+# bron: https://nl.wikipedia.org/wiki/Eerste_divisie_1962/63
+{{Infobox voetbal Nederland Eerste divisie
+| Seizoen               = 1962/63
+| Kampioen              = [[AFC DWS|DWS]]
+| Topscorer             = {{NL-VLAG|15}} [[Jan Bouman (voetballer)|Jan Bouman]] (27)
+| Gepromoveerd          = [[AFC DWS|DWS]]<br>[[Go Ahead Eagles|Go Ahead]]
+| Aantal clubs          = 16
+| Vorige editie         = Eerste divisie 1961/62
+| Volgende editie       = Eerste divisie 1963/64
+}}
+Het '''seizoen 1962/63 van de Nederlandse Eerste divisie''' had [[AFC DWS|DWS]] als kampioen. De club uit [[Amsterdam]] promoveerde daarmee samen met [[Go Ahead Eagles|Go Ahead]] naar de [[Eredivisie (mannenvoetbal)|Eredivisie]].
+
+In het vorige Eerste divisie seizoen bestond dit niveau nog uit twee competities. Met ingang van dit seizoen zijn die clubs bij elkaar gebracht tot een competitie. Hieronder staat gerangschikt waar iedere club het vorige seizoen speelde.
+{| class="wikitable"
+! Eerste divisie A
+! Eerste divisie B
+! Overige
+|-
+|[[DHC Delft|DHC]] || [[USV Elinkwijk|Elinkwijk]] || [[Velox (Utrecht)|Velox]] <sup>1</sup>
+|-
+|[[FC Eindhoven|Eindhoven]] || [[Enschedese Boys]] || [[AFC DWS|DWS]] <sup>2</sup>
+|-
+|[[Fortuna (Vlaardingen)|Fortuna]] || [[Excelsior Rotterdam|Excelsior]] || [[Roda JC Kerkrade|Roda JC]] <sup>2</sup>
+|-
+|[[Go Ahead Eagles|Go Ahead]] || [[SV Limburgia|Limburgia]] || [[VVV-Venlo|VVV]] <sup>2</sup>
+|-
+|[[RKSV Sittardia|Sittardia]] || [[RBC (voetbalclub)|RBC]] ||
+|-
+|[[SC Veendam|Veendam]] || [[Holland Sport (voetbalclub)|SHS]] ||
+|}
+<sup>1</sup> Kampioen van de [[Tweede divisie 1961/62]] <br />
+<sup>2</sup> Gedegradeerd uit de [[Eredivisie 1961/62]]
+
+==Eerste divisie==
+===Deelnemende teams===
+<div style="font-size:90%; white-space:nowrap;clear:right">
+{{Positiekaart+|Nederland|caption=Eerste divisie 1962/63|width=400|float=right|places=
+{{Positiekaart~|Nederland|lat=52.027138|lon=4.365144|label=[[DHC Delft|DHC]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.343419|lon=4.854192|label=[[AFC DWS|DWS]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.411667|lon=5.479444|label=[[FC Eindhoven|Eindhoven]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.120850|lon=5.067431|label=[[USV Elinkwijk|Elinkwijk]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.228611|lon=6.880833|label=[[Enschedese Boys]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.260278|lon=6.172500|label=[[Go Ahead Eagles|Go Ahead]]|position=top}}
+{{Positiekaart~|Nederland|lat=50.937045|lon=5.981081|label=[[SV Limburgia|Limburgia]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.541799|lon=4.481690|label=[[RBC (voetbalclub)|RBC]]|position=left}}
+{{Positiekaart~|Nederland|lat=50.860833|lon=6.038611|label=[[Roda JC Kerkrade|Roda JC]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.916667|lon=4.500000|label=Rotterdam|position=left}}
+{{Positiekaart~|Nederland|lat=52.083914|lon=4.268311|label=[[Holland Sport (voetbalclub)|SHS]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.002491|lon=5.873317|label=[[RKSV Sittardia|Sittardia]]|position=top}}
+{{Positiekaart~|Nederland|lat=53.108611|lon=6.864444|label=[[SC Veendam|Veendam]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.072734|lon=5.145409|label=[[Velox (Utrecht)|Velox]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.349278|lon=6.183611|label=[[VVV-Venlo|VVV]]|position=top}}
+}}
+{{Positiekaart+|Rotterdam|caption=Voetbalclubs uit Rotterdam|width=300|float=right|places=
+{{Positiekaart~|Rotterdam|lat=51.916944|lon=4.520556|label=[[Excelsior Rotterdam|Excelsior]]|position=bottom}}
+{{Positiekaart~|Rotterdam|lat=51.916149|lon=4.327248|label=[[Fortuna (Vlaardingen)|Fortuna]]|position=right}}
+}}
+</div>
+
+{| class="wikitable sortable" 
+! | Club
+!class="unsortable"| Plaats
+!class="unsortable"| Accommodatie
+! | Capaciteit
+! Trainer
+|-
+| [[DHC Delft|DHC]]
+| {{NL-vlag|Zuid-Holland|geenlink}}  [[Delft]]
+| [[Gemeentelijk Sportpark Brasserskade|Brasserskade]]
+| 18.000
+| {{NL-VLAG|15}} [[Lies van Geest]]
+|-
+| [[AFC DWS|DWS]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Amsterdam]]
+| [[Olympisch Stadion (Amsterdam)|Olympisch Stadion]]
+| 65.000
+| {{EN-VLAG|15}} [[Leslie Talbot]]
+|-
+| [[FC Eindhoven|Eindhoven]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Eindhoven]]
+| [[Jan Louwers Stadion|Aalsterweg]]
+| 27.000
+| {{NL-VLAG|15}} [[Jan Bijl (voetbaltrainer)|Jan Bijl]]
+|-
+| [[USV Elinkwijk|Elinkwijk]]
+| {{NL-vlag|Utrecht (provincie)|geenlink}} [[Utrecht (stad)|Utrecht]]
+| [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| 13.000
+| {{NL-VLAG|15}} [[Joop de Busser]]
+|-
+| [[Enschedese Boys]]
+| {{NL-vlag|Overijssel|geenlink}} [[Enschede]]
+| [[G.J. van Heekpark|Heekpark]]
+| 25.000
+| ''Geen trainer''<ref>Formeel had de club geen trainer aangesteld voor dit seizoen. Informeel leidde speler/aanvoerder [[Abe Lenstra]] de trainingen.</ref>
+|-
+| [[Excelsior Rotterdam|Excelsior]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Rotterdam]]
+| [[Stadion Woudestein|Woudestein]]
+| 11.000
+| {{NL-VLAG|15}} [[Rinus Smits]]
+|-
+| [[Fortuna (Vlaardingen)|Fortuna]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Vlaardingen]]
+| [[Sportterrein aan de Floreslaan|Floreslaan]]
+| 12.000
+| {{NL-VLAG|15}} [[Rinus Gosens]]
+|-
+| [[Go Ahead Eagles|Go Ahead]]
+| {{NL-vlag|Overijssel|geenlink}} [[Deventer]]
+| [[De Adelaarshorst|Vetkampstraat]]
+| 10.000
+| {{CZ-VLAG|15}} [[František Fadrhonc]]
+|-
+| [[SV Limburgia|Limburgia]]
+| {{NL-vlag|Limburg|geenlink}} [[Brunssum]]
+| [[Sportterrein aan de Venweg|Venweg]]
+| 15.500
+| {{NL-VLAG|15}} [[Charles Siezenis]]
+|-
+| [[RBC (voetbalclub)|RBC]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Roosendaal]]
+| [[Sportpark De Luiten|De Luiten]]
+| 5.900
+| {{NL-VLAG|15}} [[Rinus Gillisse]]
+|-
+| [[Roda JC Kerkrade|Roda JC]]
+| {{NL-vlag|Limburg|geenlink}} [[Kerkrade (plaats)|Kerkrade]]
+| [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| 20.000
+| {{DE-VLAG|15}} [[Barthel Thomas]]
+|-
+| [[Holland Sport (voetbalclub)|SHS]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Den Haag]]
+| [[Sportpark Houtrust|Houtrust]]
+| 25.000
+| {{AT-VLAG|15}} [[Ludwig Veg]]
+|-
+| [[RKSV Sittardia|Sittardia]]
+| {{NL-vlag|Limburg|geenlink}} [[Sittard]]
+| [[Sittardia-terrein aan de Baandert|Sittardia-terrein]]
+| 17.000
+| {{NL-VLAG|15}} [[Frans Debruijn]]
+|-
+| [[SC Veendam|Veendam]]
+| {{NL-vlag|Groningen (provincie)|geenlink}} [[Veendam (plaats)|Veendam]]
+| [[Sportpark De Langeleegte|De Langeleegte]]
+| 13.000
+| {{NL-VLAG|15}} [[Otto Bonsema]]
+|-
+| [[Velox (Utrecht)|Velox]]
+| {{NL-vlag|Utrecht (provincie)|geenlink}} [[Utrecht (stad)|Utrecht]]
+| [[Sportterrein aan de Koningsweg|Koningsweg]]
+| 6.750
+| {{NL-VLAG|15}} [[Daan van Beek]]
+|-
+| [[VVV-Venlo|VVV]]
+| {{NL-vlag|Limburg|geenlink}} [[Venlo (stad)|Venlo]]
+| [[Stadion De Kraal|De Kraal]]
+| 17.500
+| {{DE-VLAG|15}} [[Ferdi Silz]]<br>{{DE-VLAG|15}} [[Fritz Kleinheuer]]
+|}
+
+=== Eindstand ===
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+!width=36|{{afkorting|pos|positie}}
+!align=left width=130|club
+!width=31|{{afkorting|gs|aantal gespeelde wedstrijden}}
+!width=26|{{afkorting|w|aantal gewonnen wedstrijden}}
+!width=26|{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+!width=26|{{afkorting|v|aantal verloren wedstrijden}}
+!width=34|{{afkorting|pnt|totaal punten}}
+!width=31|{{afkorting|dv|aantal gemaakte doelpunten}}
+!width=31|{{afkorting|dt|aantal doelpunten tegen}}
+!width=31|{{afkorting|ds|doelsaldo}}
+|- style="background:#C0F0C0;"
+| 1. ||align=left| [[AFC DWS|DWS]] || 30 || 22 || 2 || 6 || '''46''' || 61 || 21 || 40
+|- style="background:#C0F0C0;"
+| 2. ||align=left| [[Go Ahead Eagles|Go Ahead]] || 30 || 17 || 7 || 6 || '''41''' || 69 || 36 || 33
+|-
+| 3. ||align=left| [[Enschedese Boys]] || 30 || 15 || 7 || 8 || '''37''' || 71 || 55 || 16
+|-
+| 4. ||align=left| [[RBC (voetbalclub)|RBC]] || 30 || 15 || 7 || 8 || '''37''' || 56 || 41 || 15
+|-
+| 5. ||align=left| [[Velox (Utrecht)|Velox]] || 30 || 14 || 8 || 8 || '''36''' || 74 || 58 || 16
+|-
+| 6. ||align=left| [[DHC Delft|DHC]] || 30 || 13 || 10 || 7 || '''36''' || 55 || 50 || 5
+|-
+| 7. ||align=left| [[Fortuna (Vlaardingen)|Fortuna]] || 30 || 12 || 7 || 11 || '''31''' || 55 || 51 || 4
+|-
+| 8. ||align=left| [[Excelsior Rotterdam|Excelsior]] || 30 || 11 || 8 || 11 || '''30''' || 39 || 51 || -12
+|-
+| 9. ||align=left| [[FC Eindhoven|Eindhoven]] || 30 || 10 || 7 || 13 || '''27''' || 51 || 53 || -2
+|-
+| 10. ||align=left| [[USV Elinkwijk|Elinkwijk]] || 30 || 11 || 5 || 14 || '''27''' || 54 || 67 || -13
+|-
+| 11. ||align=left| [[Holland Sport (voetbalclub)|SHS]] || 30 || 10 || 6 || 14 || '''26''' || 42 || 47 || -5
+|-
+| 12. ||align=left| [[RKSV Sittardia|Sittardia]] || 30 || 11 || 3 || 16 || '''25''' || 41 || 40 || 1
+|-
+| 13. ||align=left| [[SC Veendam|Veendam]] || 30 || 7 || 9 || 14 || '''23''' || 50 || 60 || -10
+|-
+| 14. ||align=left| [[VVV-Venlo|VVV]] || 30 || 7 || 9 || 14 || '''23''' || 40 || 63 || -23
+|- style="background:#FF8888;"
+| 15. ||align=left| [[SV Limburgia|Limburgia]] || 30 || 7 || 5 || 18 || '''19''' || 40 || 69 || -29
+|- style="background:#FF8888;"
+| 16. ||align=left| [[Roda JC Kerkrade|Roda JC]] || 30 || 4 || 8 || 18 || '''16''' || 33 || 69 || -36
+|}
+
+====Legenda====
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#C0F0C0;"|
+| <small>Promotie naar de [[Eredivisie 1963/64|Eredivisie]]</small>
+|-
+| style="background:#FF8888;"|
+| <small>Degradatie naar de [[Tweede divisie 1963/64|Tweede divisie]]</small>
+|}
+
+=== Uitslagen ===
+{{Zie hoofdartikel|Eerste divisie 1962/63/Wedstrijden}}
+
+{| cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width=120|
+! width=30|[[DHC Delft|DHC]]
+! width=30|[[AFC DWS|DWS]]
+! width=30|[[FC Eindhoven|EVV]]
+! width=30|[[USV Elinkwijk|ELI]]
+! width=30|[[Enschedese Boys|ENB]]
+! width=30|[[Excelsior Rotterdam|EXC]]
+! width=30|[[Fortuna (Vlaardingen)|FVL]]
+! width=30|[[Go Ahead Eagles|GOA]]
+! width=30|[[SV Limburgia|LIM]]
+! width=30|[[RBC (voetbalclub)|RBC]]
+! width=30|[[Roda JC Kerkrade|RJC]]
+! width=30|[[Holland Sport (voetbalclub)|SHS]]
+! width=30|[[RKSV Sittardia|SIT]]
+! width=30|[[SC Veendam|VEE]]
+! width=30|[[Velox (Utrecht)|VLX]]
+! width=30|[[VVV-Venlo|VVV]]
+|-
+|align=right|'''[[DHC Delft|DHC]]'''||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 0 – 0 
+|-
+|align=right|'''[[AFC DWS|DWS]]'''||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 5 – 0 
+|-
+|align=right|'''[[FC Eindhoven|Eindhoven]]'''||bgcolor="#FFCCCC"| 3 – 4 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 1 – 1 
+|-
+|align=right|'''[[USV Elinkwijk|Elinkwijk]]'''||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 3 – 5 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#FFCCCC"| 3 – 7 ||bgcolor="#C0F0D0"| 4 – 2 
+|-
+|align=right|'''[[Enschedese Boys]]'''||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 5 – 5 ||bgcolor="#C0F0D0"| 7 – 4 ||bgcolor="#C0F0D0"| 6 – 0 
+|-
+|align=right|'''[[Excelsior Rotterdam|Excelsior]]'''||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 0 – 6 
+|-
+|align=right|'''[[Fortuna (Vlaardingen)|Fortuna]]'''||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 7 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 6 – 1 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 2 – 2 
+|-
+|align=right|'''[[Go Ahead Eagles|Go Ahead]]'''||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| {{nowrap|11 – 1}} ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 2 – 0 
+|-
+|align=right|'''[[SV Limburgia|Limburgia]]'''||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 4 – 3 ||bgcolor="#C0F0D0"| 5 – 0 
+|-
+|align=right|'''[[RBC (voetbalclub)|RBC]]'''||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 5 – 3 ||bgcolor="#C0F0D0"| 8 – 1 ||bgcolor="#C0F0D0"| 5 – 1 
+|-
+|align=right|'''[[Roda JC Kerkrade|Roda JC]]'''||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 1 – 1 
+|-
+|align=right|'''[[Holland Sport (voetbalclub)|SHS]]'''||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 0 
+|-
+|align=right|'''[[RKSV Sittardia|Sittardia]]'''||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 1 
+|-
+|align=right|'''[[SC Veendam|Veendam]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 2 
+|-
+|align=right|'''[[Velox (Utrecht)|Velox]]'''||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 6 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 6 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 4 – 4 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 1 – 0 
+|-
+|align=right|'''[[VVV-Venlo|VVV]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 3 – 4 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#808080"| 
+|}
+
+==Topscorers==
+{| class="wikitable" style="width:40%; font-size:85%;"
+|- valign=top
+! align=center | #
+! align=center | Naam
+! align=center | Club
+! align=center | {{goal}}
+|- valign=top
+| 1. || {{NL-VLAG|15}} [[Jan Bouman (voetballer)|Jan Bouman]] || [[Fortuna (Vlaardingen)|Fortuna]] || 27
+|- valign=top
+| 2. || {{NL-VLAG|15}} [[Chiel Jansen]] || [[DHC Delft|DHC]] || 23
+|- valign=top
+| 3. || {{NL-VLAG|15}} [[Chris Geutjes]] || [[USV Elinkwijk|Elinkwijk]] || 21
+|- valign=top
+| || {{NL-VLAG|15}} [[Henk Leusink]] || [[Enschedese Boys]] || 21
+|- valign=top
+| 5. || {{NL-VLAG|15}} [[Arie de Oude]] || [[AFC DWS|DWS]] || 20
+|- valign=top
+| 6. || {{NL-VLAG|15}} [[Frans Geurtsen]] || [[Velox (Utrecht)|Velox]] || 19
+|- valign=top
+| 7. || {{NL-VLAG|15}} [[Jan de Kleijn]] || [[Holland Sport (voetbalclub)|SHS]] || 16
+|- valign=top
+| 8. || {{NL-VLAG|15}} [[Jan van den Heuvel (voetballer)|Jan van den Heuvel]] || [[VVV-Venlo|VVV]] || 15
+|- valign=top
+| || {{NL-VLAG|15}} [[Hans Sleven]] || [[VVV-Venlo|VVV]] || 15
+|- valign=top
+| 10. || {{NL-VLAG|15}} [[Leen Morelisse]] || [[Velox (Utrecht)|Velox]] || 14
+|- valign=top
+| || {{NL-VLAG|15}} [[Cor van Zandvliet]] || [[RBC (voetbalclub)|RBC]] || 14
+|}
+
+{{Appendix|2=
+{{References}}}}
+{{Navigatie Eerste divisie 1962/63}}
+{{Navigatie voetbalseizoenen Nederland Eerste Divisie}}
+
+[[Categorie:Eerste divisie voetbal]]
+[[Categorie:Competitievoetbal 1962/63]]

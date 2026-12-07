@@ -1,0 +1,349 @@
+# bron: https://nl.wikipedia.org/wiki/Eerste_divisie_1967/68
+{{Infobox voetbal Nederland Eerste divisie
+| Seizoen               = 1967/68
+| Kampioen              = [[Holland Sport (voetbalclub)|Holland Sport]]
+| Topscorer             = {{NL-VLAG|15}} [[Sjaak Roggeveen]] (31)
+| Gepromoveerd          = [[Holland Sport (voetbalclub)|Holland Sport]]<br>[[AZ (voetbalclub)|AZ '67]]
+| Aantal clubs          = 19
+| Vorige editie         = Eerste divisie 1966/67
+| Volgende editie       = Eerste divisie 1968/69
+}}
+Het '''seizoen 1967/68 van de Nederlandse Eerste divisie''' had [[Holland Sport (voetbalclub)|Holland Sport]] als kampioen. De club uit [[Den Haag]] promoveerde daarmee samen met [[AZ (voetbalclub)|AZ '67]] naar de [[Eredivisie (mannenvoetbal)|Eredivisie]].
+
+==Eerste divisie==
+===Deelnemende teams===
+<div style="font-size:90%; white-space:nowrap;clear:right">
+{{Positiekaart+|Nederland|caption=Eerste divisie 1967/68|width=400|float=right|places=
+{{Positiekaart~|Nederland|lat=52.623889|lon=4.733333|label=[[AZ (voetbalclub)|AZ '67]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.366667|lon=4.900000|label=Amsterdam|position=right}}
+{{Positiekaart~|Nederland|lat=51.802380|lon=4.689867|label=[[D.F.C.]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.411667|lon=5.479444|label=[[FC Eindhoven|Eindhoven]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.120850|lon=5.067431|label=[[USV Elinkwijk|Elinkwijk]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.701944|lon=5.331667|label=[[FC Den Bosch|FC Den Bosch '67]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.349278|lon=6.183611|label=[[VVV-Venlo|FC VVV]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.410278|lon=4.648889|label=[[HFC Haarlem|Haarlem]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.344753|lon=6.686058|label=[[Heracles Almelo|Heracles]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.083914|lon=4.268311|label=[[Holland Sport (voetbalclub)|Holland Sport]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.153889|lon=5.343611|label=[[Hollandia Victoria Combinatie|HVC]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.541799|lon=4.481690|label=[[RBC (voetbalclub)|RBC]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.336627|lon=4.621233|label=[[RCH]]|position=left}}
+{{Positiekaart~|Nederland|lat=53.205278|lon=5.814722|label=[[SC Cambuur]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.920731|lon=4.372414|label=[[SVV (voetbalclub)|SVV]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.078333|lon=5.145833|label=[[Velox (Utrecht)|Velox]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.995833|lon=5.933056|label=[[SBV Vitesse|Vitesse]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.542778|lon=5.066944|label=[[Willem II (voetbalclub)|Willem II]]|position=bottom}}
+}}
+{{Positiekaart+|groot-Amsterdam|caption=Voetbalclubs uit Amsterdam|width=300|float=right|places=
+{{Positiekaart~|groot-Amsterdam|lat=52.343419|lon=4.854192|label=[[FC Blauw-Wit Amsterdam|Blauw-Wit]]|position=right}}
+{{Positiekaart~|groot-Amsterdam|lat=52.402204|lon=4.919735|label=[[De Volewijckers]]|position=right}}
+}}
+</div>
+
+{| class="wikitable sortable" 
+! | Club
+!class="unsortable"| Plaats
+!class="unsortable"| Accommodatie
+! | Capaciteit
+! Trainer
+|-
+| [[AZ (voetbalclub)|AZ '67]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Alkmaar]]
+| [[Alkmaarderhout (stadion)|Alkmaarderhout]]
+| 20.000
+| {{EN-VLAG|15}} [[Leslie Talbot]]
+|-
+| [[FC Blauw-Wit Amsterdam|Blauw-Wit]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Amsterdam]]
+| [[Olympisch Stadion (Amsterdam)|Olympisch Stadion (bijveld)]]
+| 6.000
+| {{NL-VLAG|15}} [[Jany van der Veen]]
+|-
+| [[D.F.C.]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Dordrecht]]
+| [[Stadion Krommedijk|Krommedijk]]
+| 12.000
+| {{NL-VLAG|15}} [[Jacques de Wit]]
+|-
+| [[De Volewijckers]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Amsterdam]]
+| [[Sportpark Buiksloterbanne|Buiksloterbanne]]
+| 12.500
+| {{NL-VLAG|15}} [[Bert Jacobs (voetballer)|Bert Jacobs]]
+|-
+| [[FC Eindhoven|Eindhoven]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Eindhoven]]
+| [[Jan Louwers Stadion|Aalsterweg]]
+| 27.000
+| {{NL-VLAG|15}} [[Tonny Dumoulin]]
+|-
+| [[USV Elinkwijk|Elinkwijk]]
+| {{NL-vlag|Utrecht (provincie)|geenlink}} [[Utrecht (stad)|Utrecht]]
+| [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| 13.000
+| {{NL-VLAG|15}} [[Jan de Bouter]]
+|-
+| [[FC Den Bosch|FC Den Bosch '67]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [['s-Hertogenbosch]]
+| [[Stadion De Vliert|De Vliert]]
+| 25.000
+| {{NL-VLAG|15}} [[Ben Tap (voetballer)|Ben Tap]]
+|-
+| [[VVV-Venlo|FC VVV]]
+| {{NL-vlag|Limburg|geenlink}} [[Venlo (stad)|Venlo]]
+| [[Stadion De Kraal|De Kraal]]
+| 17.500
+| {{NL-VLAG|15}} [[Jean Janssen]]
+|-
+| [[HFC Haarlem|Haarlem]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Haarlem]]
+| [[Haarlemstadion|Jan Gijzenkade]]
+| 14.500
+| {{WL-VLAG|15}} [[Barry Hughes]]
+|-
+| [[Heracles Almelo|Heracles]]
+| {{NL-vlag|Overijssel|geenlink}} [[Almelo]]
+| [[Gemeentelijk Sportpark Bornsestraat|Bornsestraat]]
+| 20.000
+| {{NL-VLAG|15}} [[Toon Valks]]
+|-
+| [[Holland Sport (voetbalclub)|Holland Sport]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Den Haag]]
+| [[Sportpark Houtrust|Houtrust]]
+| 25.000
+| {{NL-VLAG|15}} [[Cor van der Hart]]
+|-
+| [[Hollandia Victoria Combinatie|HVC]]
+| {{NL-vlag|Utrecht (provincie)|geenlink}} [[Amersfoort]]
+| [[Sportpark Birkhoven|Birkhoven]]
+| 10.000
+| {{NL-VLAG|15}} [[Hans Croon (voetballer)|Hans Croon]]
+|-
+| [[RBC (voetbalclub)|RBC]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Roosendaal]]
+| [[Sportpark De Luiten|De Luiten]]
+| 5.900
+| {{NL-VLAG|15}} [[Arend Koolen]]
+|-
+| [[RCH]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Heemstede (Noord-Holland)|Heemstede]]
+| [[Sportterrein aan de Sportparklaan|Sportparklaan]]
+| 18.000
+| {{NL-VLAG|15}} [[Tinus van der Pijl]]<br>{{NL-VLAG|15}} [[Piet Peeman]]
+|-
+| [[SC Cambuur]]
+| {{NL-vlag|Friesland|geenlink}} [[Leeuwarden (stad)|Leeuwarden]]
+| [[Cambuurstadion]]
+| 16.000
+| {{NL-VLAG|15}} [[Piet de Wolf]]
+|-
+| [[SVV (voetbalclub)|SVV]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Schiedam]]
+| [[Sportpark Harga|Harga]]
+| 14.000
+| {{NL-VLAG|15}} [[Rinus Gosens]]
+|-
+| [[Velox (Utrecht)|Velox]]
+| {{NL-vlag|Utrecht (provincie)|geenlink}} [[Utrecht (stad)|Utrecht]]
+| [[Stadion Galgenwaard|Galgenwaard]]
+| 23.000
+| {{NL-VLAG|15}} [[Piet Kraak]]
+|-
+| [[SBV Vitesse|Vitesse]]
+| {{NL-vlag|Gelderland|geenlink}} [[Arnhem]]
+| [[Nieuw-Monnikenhuize]]
+| 18.000
+| {{NL-VLAG|15}} [[Frans de Munck]]
+|-
+| [[Willem II (voetbalclub)|Willem II]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Tilburg]]
+| [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| 20.000
+| {{NL-VLAG|15}} [[Jaap van der Leck]]
+|}
+
+=== Eindstand ===
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+!width=36|{{afkorting|pos|positie}}
+!align=left width=130|club
+!width=31|{{afkorting|gs|aantal gespeelde wedstrijden}}
+!width=26|{{afkorting|w|aantal gewonnen wedstrijden}}
+!width=26|{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+!width=26|{{afkorting|v|aantal verloren wedstrijden}}
+!width=34|{{afkorting|pnt|totaal punten}}
+!width=31|{{afkorting|dv|aantal gemaakte doelpunten}}
+!width=31|{{afkorting|dt|aantal doelpunten tegen}}
+!width=31|{{afkorting|ds|doelsaldo}}
+|- style="background:#C0F0C0;"
+| 1. ||align=left| [[Holland Sport (voetbalclub)|Holland Sport]] || 36 || 23 || 7 || 6 || '''53''' || 72 || 30 || 42
+|- style="background:#C0F0C0;"
+| 2. ||align=left| [[AZ (voetbalclub)|AZ '67]] || 36 || 18 || 14 || 4 || '''50''' || 57 || 22 || 35
+|-
+| 3. ||align=left| [[FC Den Bosch|FC Den Bosch '67]] || 36 || 18 || 12 || 6 || '''48''' || 62 || 39 || 23
+|-
+| 4. ||align=left| [[Willem II (voetbalclub)|Willem II]] || 36 || 20 || 6 || 10 || '''46''' || 69 || 40 || 29
+|-
+| 5. ||align=left| [[SBV Vitesse|Vitesse]] || 36 || 15 || 11 || 10 || '''41''' || 53 || 48 || 5
+|-
+| 6. ||align=left| [[HFC Haarlem|Haarlem]] || 36 || 13 || 14 || 9 || '''40''' || 49 || 41 || 8
+|-
+| 7. ||align=left| [[FC Blauw-Wit Amsterdam|Blauw-Wit]] || 36 || 12 || 16 || 8 || '''40''' || 40 || 34 || 6
+|-
+| 8. ||align=left| [[USV Elinkwijk|Elinkwijk]] || 36 || 12 || 15 || 9 || '''39''' || 59 || 53 || 6
+|-
+| 9. ||align=left| [[SC Cambuur]] || 36 || 14 || 10 || 12 || '''38''' || 46 || 40 || 6
+|-
+| 10. ||align=left| [[D.F.C.]] || 36 || 13 || 11 || 12 || '''37''' || 65 || 55 || 10
+|-
+| 11. ||align=left| [[Heracles Almelo|Heracles]] || 36 || 13 || 11 || 12 || '''37''' || 49 || 45 || 4
+|-
+| 12. ||align=left| [[Hollandia Victoria Combinatie|HVC]] || 36 || 12 || 13 || 11 || '''37''' || 47 || 44 || 3
+|-
+| 13. ||align=left| [[FC Eindhoven|Eindhoven]] || 36 || 10 || 12 || 14 || '''32''' || 50 || 66 || -16
+|-
+| 14. ||align=left| [[RBC (voetbalclub)|RBC]] || 36 || 11 || 8 || 17 || '''30''' || 33 || 54 || -21
+|-
+| 15. ||align=left| [[De Volewijckers]] || 36 || 8 || 11 || 17 || '''27''' || 42 || 48 || -6
+|-
+| 16. ||align=left| [[SVV (voetbalclub)|SVV]] || 36 || 7 || 13 || 16 || '''27''' || 43 || 66 || -23
+|-
+| 17. ||align=left| [[RCH]] || 36 || 7 || 9 || 20 || '''23''' || 39 || 65 || -26
+|- style="background:#FF8888;"
+| 18. ||align=left| [[VVV-Venlo|FC VVV]] || 36 || 9 || 5 || 22 || '''23''' || 47 || 81 || -34
+|- style="background:#FF8888;"
+| 19. ||align=left| [[Velox (Utrecht)|Velox]] || 36 || 2 || 12 || 22 || '''16''' || 26 || 77 || -51
+|}
+
+====Legenda====
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#C0F0C0;"|
+| <small>Promotie naar de [[Eredivisie 1968/69|Eredivisie]]</small>
+|-
+| style="background:#FF8888;"|
+| <small>Degradatie naar de [[Tweede divisie 1968/69|Tweede divisie]]</small>
+|}
+
+=== Uitslagen ===
+{{Zie hoofdartikel|Eerste divisie 1967/68/Wedstrijden}}
+
+{| cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width=120|
+! width=30|[[AZ (voetbalclub)|AZ]]
+! width=30|[[FC Blauw-Wit Amsterdam|BLW]]
+! width=30|[[FC Den Bosch|DBO]]
+! width=30|[[SC Cambuur|CAM]]
+! width=30|[[D.F.C.|DFC]]
+! width=30|[[FC Eindhoven|EVV]]
+! width=30|[[USV Elinkwijk|ELI]]
+! width=30|[[HFC Haarlem|HFC]]
+! width=30|[[Heracles Almelo|HER]]
+! width=30|[[Holland Sport (voetbalclub)|HOL]]
+! width=30|[[Hollandia Victoria Combinatie|HVC]]
+! width=30|[[RBC (voetbalclub)|RBC]]
+! width=30|[[RCH]]
+! width=30|[[SVV (voetbalclub)|SVV]]
+! width=30|[[Velox (Utrecht)|VLX]]
+! width=30|[[SBV Vitesse|VIT]]
+! width=30|[[De Volewijckers|VWK]]
+! width=30|[[VVV-Venlo|VVV]]
+! width=30|[[Willem II (voetbalclub)|WIL]]
+|-
+|align=right|'''[[AZ (voetbalclub)|AZ '67]]'''||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 7 – 0 ||bgcolor="#BBEBFF"| 2 – 2 
+|-
+|align=right|'''[[FC Blauw-Wit Amsterdam|Blauw-Wit]]'''||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 2 – 2 
+|-
+|align=right|'''[[FC Den Bosch|FC Den Bosch '67]]'''||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 8 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 1 – 3 
+|-
+|align=right|'''[[SC Cambuur]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 8 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 2 
+|-
+|align=right|'''[[D.F.C.]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 6 – 1 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 6 – 0 ||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#C0F0D0"| 2 – 1 
+|-
+|align=right|'''[[FC Eindhoven|Eindhoven]]'''||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 2 – 5 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 0 – 2 
+|-
+|align=right|'''[[USV Elinkwijk|Elinkwijk]]'''||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 2 
+|-
+|align=right|'''[[HFC Haarlem|Haarlem]]'''||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 1 – 0 
+|-
+|align=right|'''[[Heracles Almelo|Heracles]]'''||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 6 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 0 – 1 
+|-
+|align=right|'''[[Holland Sport (voetbalclub)|Holland Sport]]'''||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 6 – 1 ||bgcolor="#C0F0D0"| 3 – 1 
+|-
+|align=right|'''[[Hollandia Victoria Combinatie|HVC]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 2 – 0 
+|-
+|align=right|'''[[RBC (voetbalclub)|RBC]]'''||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 0 
+|-
+|align=right|'''[[RCH]]'''||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 3 – 4 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 2 – 2 
+|-
+|align=right|'''[[SVV (voetbalclub)|SVV]]'''||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 1 – 1 
+|-
+|align=right|'''[[Velox (Utrecht)|Velox]]'''||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 1 – 2 
+|-
+|align=right|'''[[SBV Vitesse|Vitesse]]'''||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 2 
+|-
+|align=right|'''[[De Volewijckers]]'''||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 0 – 0 
+|-
+|align=right|'''[[VVV-Venlo|FC VVV]]'''||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 7 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 5 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 2 
+|-
+|align=right|'''[[Willem II (voetbalclub)|Willem II]]'''||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 6 – 3 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#808080"| 
+|}
+
+==== Degradatie ====
+Na afloop van de competitie speelden [[RCH]] en [[VVV-Venlo|FC VVV]] tweemaal een play-off wedstrijd om lijfsbehoud op neutraal terrein. Op 23 juni 1968 eindigde het eerste duel in [[Amersfoort]] onbeslist: 3–3 na verlenging. Drie dagen later troffen beide clubs elkaar opnieuw, ditmaal in [[Arnhem]]. RCH won (4–3 na verlenging) en handhaafde zich in de Eerste divisie; FC VVV degradeerde wel.
+
+{| class="wikitable" style="width:100%; font-size:85%;"
+|- valign=top
+! width=13% align=left | Plaats + Datum
+! width=20% align=left | Wedstrijd
+! width=11% align=left | Uitslag
+! align=left | Scoreverloop
+|- valign=top
+| 23 juni 1968, [[Amersfoort]], [[Sportpark Birkhoven|Birkhoven]]<br>1.500 toeschouwers<br>Scheidsrechter: [[Janus Aalbrecht]]
+| [[RCH]] – [[VVV-Venlo|FC VVV]]
+| 3 – 3 n.v. (3 – 3) (1 – 1) 
+| 30' [[Gerrie de Goede]] 1–0, 42' [[Frans Derix]] 1–1, 59' [[Jan Verbong]] 1–2, 65' [[Gerrie de Goede]] 2–2, 86' [[Frans Derix]] 2–3, 90' [[Herman Seegers]] 3–3
+|- valign=top
+| 26 juni 1968, [[Arnhem]], [[Nieuw-Monnikenhuize]]<br>2.500 toeschouwers<br>Scheidsrechter: [[Koen Brouwer (scheidsrechter)|Koen Brouwer]]
+| '''[[RCH]]''' – [[VVV-Venlo|FC VVV]]
+| 4 – 3 n.v. (3 – 3) (0 – 2)
+| 8' [[Jan Verbong]] 0–1, 14' [[Frans Derix]] 0–2, 48' [[Dick Meijer]] 1–2, 52' [[Gerrie de Goede]] 2–2, 63' [[Don Burhenne]] 2–3, [[Gerrie de Goede]] 3–3, 107' [[Dick Meijer]] 4–3
+|}
+
+==Topscorers==
+{| class="wikitable" style="width:40%; font-size:85%;"
+|- valign=top
+! align=center | #
+! align=center | Naam
+! align=center | Club
+! align=center | {{goal}}
+|- valign=top
+| 1. || {{NL-VLAG|15}} [[Sjaak Roggeveen]] || [[Holland Sport (voetbalclub)|Holland Sport]] || 31
+|- valign=top
+| 2. || {{NL-VLAG|15}} [[Ger Saris]] || [[Willem II (voetbalclub)|Willem II]] || 23
+|- valign=top
+| 3. || {{NL-VLAG|15}} [[Wout van Meeteren]] || [[SVV (voetbalclub)|SVV]] || 20
+|- valign=top
+| 4. || {{NL-VLAG|15}} [[Herman Morsink]] || [[Heracles Almelo|Heracles]] || 19
+|- valign=top
+| 5. || {{NL-VLAG|15}} [[Hans Verhagen (voetballer)|Hans Verhagen]] || [[SBV Vitesse|Vitesse]] || 17
+|- valign=top
+| 6. || {{NL-VLAG|15}} [[Cees de Wolf]] || [[HFC Haarlem|Haarlem]] || 15
+|- valign=top
+| 7. || {{NL-VLAG|15}} [[Mosje Temming]] || [[Hollandia Victoria Combinatie|HVC]] || 14
+|- valign=top
+| || {{NL-VLAG|15}} [[Ben Tinus]] || [[FC Den Bosch|FC Den Bosch '67]] || 14
+|- valign=top
+| 9. || {{NL-VLAG|15}} [[Wietze Couperus]] || [[HFC Haarlem|Haarlem]] || 13
+|- valign=top
+| || {{NL-VLAG|15}} [[Joop Oomens]] || [[USV Elinkwijk|Elinkwijk]] || 13
+|- valign=top
+| || {{NL-VLAG|15}} [[Siem Tijm]] || [[AZ (voetbalclub)|AZ '67]] || 13
+|}
+
+{{Navigatie Eerste divisie 1967/68}}
+{{Navigatie voetbalseizoenen Nederland Eerste Divisie}}
+
+[[Categorie:Eerste divisie voetbal]]
+[[Categorie:Competitievoetbal 1967/68]]

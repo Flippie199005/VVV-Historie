@@ -1,0 +1,328 @@
+# bron: https://nl.wikipedia.org/wiki/Eredivisie_1989/90
+{{Infobox voetbal Nederland Eredivisie
+| Seizoen               = 1989/90
+| Kampioen              = [[AFC Ajax|Ajax]]
+| Topscorer             = {{BR-VLAG|15}} [[Romário de Souza Faria|Romario]] (23)
+| Gedegradeerd          = [[FC Den Bosch|BVV Den Bosch]]<br>[[HFC Haarlem|FC Haarlem]]
+| Aantal clubs          = 18
+| Degradatie naar       = [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
+| Europese kwalificatie = [[Europacup I (voetbal)|Europacup I]] 1x, [[Europacup II (voetbal)|Europacup II]] 1x, [[UEFA Cup]] 3x
+| Vorige editie         = Eredivisie 1988/89
+| Volgende editie       = Eredivisie 1990/91
+}}
+Het seizoen '''1989/90 van de [[Nederland]]se [[Eredivisie (mannenvoetbal)|Eredivisie]]''' was het 34ste seizoen waarin onder de [[KNVB]]-vlag een professionele Eredivisie werd gevoetbald.
+
+In het voorgaande jaar waren [[SC Veendam|BV Veendam]], [[PEC Zwolle|PEC Zwolle '82]] en [[VVV-Venlo|VVV]] gedegradeerd. Hiervoor in de plaats kwamen [[SBV Vitesse|Vitesse]], [[ADO Den Haag|FC Den Haag]] en [[N.E.C.]].
+
+[[AFC Ajax|Ajax]] werd landskampioen, met 49 punten. Dit is na DOS in 1957/58 met 47 punten het minste aantal punten behaald door een kampioen in een competitie over 34 wedstrijden. (Begin jaren zestig werden PSV, DWS en Feyenoord kampioen met eveneens minder punten, maar toen ging de competitie over 30 wedstrijden.) [[HFC Haarlem|FC Haarlem]] en [[FC Den Bosch|BVV Den Bosch]] degradeerden rechtstreeks naar de [[Eerste divisie (voetbal Nederland)|Eerste divisie]].
+
+==Teams==
+<div style="font-size:90%; white-space:nowrap;clear:right">
+{{Positiekaart+|Nederland|caption=Eredivisie 1989/90|width=400|float=right|places=
+{{Positiekaart~|Nederland|lat=52.056082|lon=4.290225|label=[[ADO Den Haag|Den Haag]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.344444|lon=4.950000|label=[[AFC Ajax|Ajax]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.701944|lon=5.331667|label=[[FC Den Bosch|Den Bosch]]|position=right}}
+{{Positiekaart~|Nederland|lat=53.226944|lon=6.580278|label=[[FC Groningen|Groningen]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.410278|lon=4.648889|label=[[HFC Haarlem|Haarlem]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.206389|lon=6.902500|label=[[FC Twente|Twente]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.078333|lon=5.145833|label=[[FC Utrecht|Utrecht]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.494444|lon=5.066389|label=[[FC Volendam|Volendam]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.893603|lon=4.522933|label=[[Feyenoord]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.006389|lon=5.876944|label=[[Fortuna Sittard|Fortuna]]|position=top}}
+{{Positiekaart~|Nederland|lat=50.857500|lon=5.717778|label=[[MVV Maastricht|MVV]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.822500|lon=5.836667|label=[[N.E.C.]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.441667|lon=5.466944|label=[[PSV (voetbalclub)|PSV]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.686944|lon=5.088611|label=[[RKC Waalwijk|RKC]]|position=top}}
+{{Positiekaart~|Nederland|lat=50.860833|lon=6.038611|label=[[Roda JC Kerkrade|Roda JC]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.919444|lon=4.433333|label=[[Sparta Rotterdam|Sparta]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.995833|lon=5.933056|label=[[SBV Vitesse|Vitesse]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.542778|lon=5.066944|label=[[Willem II (voetbalclub)|Willem II]]|position=left}}
+}}
+</div>
+
+{| class="wikitable sortable" 
+! | Club
+!class="unsortable"| Plaats
+!class="unsortable"| Accommodatie
+! | Capaciteit
+! Trainer
+|-
+| [[ADO Den Haag|FC Den Haag]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Den Haag]]
+| [[Zuiderparkstadion]]
+| 11.000
+| {{NL-VLAG|15}} [[Co Adriaanse]]
+|-
+| [[AFC Ajax|Ajax]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Amsterdam]]
+| [[Stadion De Meer|De Meer]]
+| 19.500
+| {{NL-VLAG|15}} [[Leo Beenhakker]]
+|-
+| [[FC Den Bosch|BVV Den Bosch]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [['s-Hertogenbosch]]
+| [[Stadion De Vliert|De Vliert]]
+| 25.000
+| {{NL-VLAG|15}} [[Rinus Israël]]
+|-
+| [[FC Groningen]]
+| {{NL-vlag|Groningen (provincie)|geenlink}} [[Groningen (stad)|Groningen]]
+| [[Stadion Oosterpark|Oosterpark]]
+| 21.000
+| {{NL-VLAG|15}} [[Hans Westerhof]]
+|-
+| [[HFC Haarlem|FC Haarlem]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Haarlem]]
+| [[Haarlemstadion|Jan Gijzenkade]]
+| 18.000
+| {{NL-VLAG|15}} [[Hans Eijkenbroek]]
+|-
+| [[FC Twente]]
+| {{NL-vlag|Overijssel|geenlink}} [[Enschede]]
+| [[Stadion Het Diekman|Het Diekman]]
+| 18.000
+| {{NL-VLAG|15}} [[Theo Vonk]]
+|-
+| [[FC Utrecht]]
+| {{NL-vlag|Utrecht|geenlink}} [[Utrecht (stad)|Utrecht]]
+| [[Stadion Galgenwaard|Galgenwaard]]
+| 23.000
+| {{NL-VLAG|15}} [[Cees Loffeld]]
+|-
+| [[FC Volendam]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Volendam]]
+| [[Volendamstadion]]
+| 15.000
+| {{NL-VLAG|15}} [[Leo Steegman]]
+|-
+| [[Feyenoord]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Rotterdam]]
+| [[Stadion Feijenoord]]
+| 65.000
+| {{NL-VLAG|15}} [[Pim Verbeek]]<br>{{SE-VLAG|15}} [[Gunder Bengtsson]]
+|-
+| [[Fortuna Sittard]]
+| {{NL-vlag|Limburg|geenlink}} [[Sittard]]
+| [[De Baandert (stadion)|De Baandert]]
+| 20.000
+| {{NL-VLAG|15}} [[Han Berger]]
+|-
+| [[MVV Maastricht|MVV]]
+| {{NL-vlag|Limburg|geenlink}} [[Maastricht]]
+| [[Stadion De Geusselt|Geusselt]]
+| 11.000
+| {{NL-VLAG|15}} [[Sef Vergoossen]]
+|-
+| [[N.E.C.]]
+| {{NL-vlag|Gelderland|geenlink}} [[Nijmegen]]
+| [[Goffertstadion]]
+| 29.000
+| {{NL-VLAG|15}} [[Leen Looijen]]
+|-
+| [[PSV (voetbalclub)|PSV]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Eindhoven]]
+| [[Philips Stadion]]
+| 26.500
+| {{NL-VLAG|15}} [[Guus Hiddink]]
+|-
+| [[RKC Waalwijk|RKC]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Waalwijk (stad)|Waalwijk]]
+| [[Sportpark Olympia]]
+| 6.200
+| {{NL-VLAG|15}} [[Leo van Veen]]
+|-
+| [[Roda JC Kerkrade|Roda JC]]
+| {{NL-vlag|Limburg|geenlink}} [[Kerkrade (plaats)|Kerkrade]]
+| [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| 25.000
+| {{NL-VLAG|15}} [[Jan Reker]]
+|-
+| [[Sparta Rotterdam]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Rotterdam]]
+| [[Spartastadion Het Kasteel|Het Kasteel]]
+| 32.000
+| {{NL-VLAG|15}} [[Rob Baan]]
+|-
+| [[SBV Vitesse|Vitesse]]
+| {{NL-vlag|Gelderland|geenlink}} [[Arnhem]]
+| [[Nieuw-Monnikenhuize]]
+| 10.000
+| {{NL-VLAG|15}} [[Bert Jacobs (voetballer)|Bert Jacobs]]
+|-
+| [[Willem II (voetbalclub)|Willem II]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Tilburg]]
+| [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| 25.000
+| {{NL-VLAG|15}} [[Piet de Visser (voetbaltrainer)|Piet de Visser]]
+|}
+
+== Eindstand ==
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+!width=36|{{afkorting|pos|positie}}
+!align=left width=130|club
+!width=31|{{afkorting|gs|aantal gespeelde wedstrijden}}
+!width=26|{{afkorting|w|aantal gewonnen wedstrijden}}
+!width=26|{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+!width=26|{{afkorting|v|aantal verloren wedstrijden}}
+!width=34|{{afkorting|pnt|totaal punten}}
+!width=31|{{afkorting|dv|aantal gemaakte doelpunten}}
+!width=31|{{afkorting|dt|aantal doelpunten tegen}}
+!width=31|{{afkorting|ds|doelsaldo}}
+|- style="background:#ACE1AF;"
+| 1. ||align=left| [[AFC Ajax|Ajax]] || 34 || 19 || 11 || 4 || '''49''' || 67 || 23 || 44
+|- style="background:#EEE8AA;"
+| 2. ||align=left| [[PSV (voetbalclub)|PSV]] || 34 || 20 || 8 || 6 || '''48''' || 94 || 36 || 58
+|- style="background:#81BEF7;"
+| 3. ||align=left| [[FC Twente]] || 34 || 16 || 10 || 8 || '''42''' || 48 || 43 || 5
+|- style="background:#81BEF7;"
+| 4. ||align=left| [[SBV Vitesse|Vitesse]] || 34 || 15 || 11 || 8 || '''41''' || 49 || 31 || 18
+|- style="background:#81BEF7;"
+| 5. ||align=left| [[Roda JC Kerkrade|Roda JC]] || 34 || 14 || 13 || 7 || '''41''' || 53 || 39 || 14
+|-
+| 6. ||align=left| [[FC Volendam]] || 34 || 15 || 9 || 10 || '''39''' || 43 || 38 || 5
+|-
+| 7. ||align=left| [[Fortuna Sittard]] || 34 || 12 || 14 || 8 || '''38''' || 42 || 35 || 7
+|-
+| 8. ||align=left| [[RKC Waalwijk|RKC]] || 34 || 13 || 11 || 10 || '''37''' || 45 || 47 || -2
+|-
+| 9. ||align=left| [[FC Groningen]] || 34 || 10 || 15 || 9 || '''35''' || 50 || 46 || 4
+|-
+| 10. ||align=left| [[ADO Den Haag|FC Den Haag]] || 34 || 13 || 7 || 14 || '''33''' || 58 || 63 || -5
+|-
+| 11. ||align=left| [[Feyenoord]] || 34 || 9 || 13 || 12 || '''31''' || 51 || 45 || 6
+|-
+| 12. ||align=left| [[Sparta Rotterdam]] || 34 || 12 || 7 || 15 || '''31''' || 51 || 61 || -10
+|-
+| 13. ||align=left| [[Willem II (voetbalclub)|Willem II]] || 34 || 7 || 13 || 14 || '''27''' || 42 || 49 || -7
+|-
+| 14. ||align=left| [[FC Utrecht]] || 34 || 8 || 11 || 15 || '''27''' || 27 || 45 || -18
+|-
+| 15. ||align=left| [[MVV Maastricht|MVV]] || 34 || 7 || 13 || 14 || '''27''' || 38 || 61 || -23
+|- style="background:#FFCCCC;"
+| 16. ||align=left| [[N.E.C.]] || 34 || 5 || 16 || 13 || '''26''' || 32 || 55 || -23
+|- style="background:#FF8888;"
+| 17. ||align=left| [[FC Den Bosch|BVV Den Bosch]] || 34 || 6 || 13 || 15 || '''25''' || 30 || 51 || -21
+|- style="background:#FF8888;"
+| 18. ||align=left| [[HFC Haarlem|FC Haarlem]] || 34 || 4 || 7 || 23 || '''15''' || 22 || 74 || -52
+|}
+
+===Legenda===
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#ACE1AF;"|
+| <small>Landskampioen, geplaatst voor [[Europacup I 1990/91|Europacup I]], maar mocht niet meedoen</small>
+|-
+| style="background:#EEE8AA;"|
+| <small>[[KNVB beker 1989/90|KNVB Beker]] winnaar, [[Europacup II 1990/91|Europacup II]]</small>
+|-
+| style="background:#81BEF7;"|
+| <small>[[UEFA Cup 1990/91|UEFA Cup]]</small>
+|-
+| style="background:#FFCCCC;"|
+| <small>Nacompetitie tegen degradatie naar de [[Eerste divisie 1990/91|Eerste divisie]]</small>
+|-
+| style="background:#FF8888;"|
+| <small>Degradatie naar de [[Eerste divisie 1990/91|Eerste divisie]]</small>
+|}
+
+=== Uitslagen ===
+{| cellspacing="0" cellpadding="3" style="background-color: #EEEEEE; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width=180|Thuis (beneden) / Uit (rechts)
+! width=35|[[AFC Ajax|AJA]]
+! width=35|[[FC Den Bosch|DBO]]
+! width=35|[[Feyenoord|FEY]]
+! width=35|[[Fortuna Sittard|FSI]]
+! width=35|[[FC Groningen|GRO]]
+! width=35|[[ADO Den Haag|DHA]]
+! width=35|[[HFC Haarlem|HFC]]
+! width=35|[[MVV Maastricht|MVV]]
+! width=35|[[N.E.C.|NEC]]
+! width=35|[[PSV (voetbalclub)|PSV]]
+! width=35|[[RKC Waalwijk|RKC]]
+! width=35|[[Roda JC Kerkrade|RJC]]
+! width=35|[[Sparta Rotterdam|SPA]]
+! width=35|[[FC Twente|TWE]]
+! width=35|[[FC Utrecht|UTR]]
+! width=35|[[SBV Vitesse|VIT]]
+! width=35|[[FC Volendam|VOL]]
+! width=35|[[Willem II (voetbalclub)|WIL]]
+|-
+|align=right|'''[[AFC Ajax|Ajax]]'''||bgcolor="#999999"| ||bgcolor="#C0F0D0"|6 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|3 – 2||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|5 – 0||bgcolor="#C0F0D0"|5 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|3 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|5 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|1 – 0
+|-
+|align=right|'''[[FC Den Bosch|BVV Den Bosch]]'''||bgcolor="#FFCCCC"|0 – 1||bgcolor="#999999"| ||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|0 – 3||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|4 – 2||bgcolor="#C0F0D0"|2 – 0||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[Feyenoord]]'''||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#999999"| ||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|3 – 3||bgcolor="#FFCCCC"|0 – 2||bgcolor="#C0F0D0"|5 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|5 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|6 – 1||bgcolor="#FFCCCC"|2 – 3||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|4 – 1
+|-
+|align=right|'''[[Fortuna Sittard]]'''||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#999999"| ||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|4 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#FFCCCC"|2 – 3||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|4 – 1||bgcolor="#C0F0D0"|3 – 0
+|-
+|align=right|'''[[FC Groningen]]'''||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|3 – 3||bgcolor="#BBEBFF"|0 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|3 – 3||bgcolor="#C0F0D0"|5 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|5 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[ADO Den Haag|FC Den Haag]]'''||bgcolor="#FFCCCC"|0 – 4||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|4 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#999999"| ||bgcolor="#C0F0D0"|6 – 1||bgcolor="#C0F0D0"|6 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|1 – 5||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|1 – 3||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#FFCCCC"|0 – 3
+|-
+|align=right|'''[[HFC Haarlem|FC Haarlem]]'''||bgcolor="#FFCCCC"|0 – 4||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#FFCCCC"|0 – 3||bgcolor="#FFCCCC"|0 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#999999"| ||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|0 – 2||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|0 – 4||bgcolor="#FFCCCC"|0 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#FFCCCC"|0 – 2||bgcolor="#C0F0D0"|2 – 1||bgcolor="#FFCCCC"|0 – 2
+|-
+|align=right|'''[[MVV Maastricht|MVV]]'''||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|1 – 3||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#999999"| ||bgcolor="#C0F0D0"|2 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|1 – 5||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|2 – 1
+|-
+|align=right|'''[[N.E.C.]]'''||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|3 – 3||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#999999"| ||bgcolor="#FFCCCC"|1 – 4||bgcolor="#C0F0D0"|2 – 1||bgcolor="#FFCCCC"|0 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|0 – 4||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|2 – 2
+|-
+|align=right|'''[[PSV (voetbalclub)|PSV]]'''||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|9 – 2||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|8 – 1||bgcolor="#C0F0D0"|6 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|4 – 0||bgcolor="#FFCCCC"|3 – 4||bgcolor="#C0F0D0"|9 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|2 – 1
+|-
+|align=right|'''[[RKC Waalwijk|RKC]]'''||bgcolor="#FFCCCC"|0 – 3||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|3 – 2||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 1||bgcolor="#FFCCCC"|0 – 3||bgcolor="#999999"| ||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|3 – 3||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|2 – 2
+|-
+|align=right|'''[[Roda JC Kerkrade|Roda JC]]'''||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|0 – 3||bgcolor="#C0F0D0"|2 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|5 – 0||bgcolor="#C0F0D0"|3 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#999999"| ||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|4 – 1
+|-
+|align=right|'''[[Sparta Rotterdam]]'''||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|4 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|4 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|1 – 2||bgcolor="#FFCCCC"|0 – 4||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|3 – 1||bgcolor="#999999"| ||bgcolor="#C0F0D0"|3 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[FC Twente]]'''||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|4 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|4 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|2 – 0
+|-
+|align=right|'''[[FC Utrecht]]'''||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#FFCCCC"|1 – 7||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#999999"| ||bgcolor="#FFCCCC"|1 – 2||bgcolor="#FFCCCC"|0 – 3||bgcolor="#C0F0D0"|2 – 1
+|-
+|align=right|'''[[SBV Vitesse|Vitesse]]'''||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|5 – 1||bgcolor="#999999"| ||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|2 – 0
+|-
+|align=right|'''[[FC Volendam]]'''||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|1 – 2||bgcolor="#FFCCCC"|0 – 2||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|4 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|2 – 1
+|-
+|align=right|'''[[Willem II (voetbalclub)|Willem II]]'''||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|0 – 1||bgcolor="#FFCCCC"|3 – 4||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|5 – 1||bgcolor="#999999"| 
+|}
+
+==Topscorers==
+{| class="wikitable"
+|- valign=top
+! align=center | #
+! align=center | Naam
+! align=center | Club
+! align=center | {{goal}}
+|- valign=top
+| {{0}}1. || {{BR-VLAG|15}} [[Romário de Souza Faria|Romário]] || [[PSV (voetbalclub)|PSV]] || 23
+|- valign=top
+| rowspan=2| {{0}}2. || {{NL-VLAG|15}} [[Harry van der Laan (voetballer)|Harry van der Laan]] || [[ADO Den Haag|FC Den Haag]] || 21
+|- valign=top
+| {{NL-VLAG|15}} [[Wim Kieft]] || [[PSV (voetbalclub)|PSV]] || 21
+|- valign=top
+| {{0}}4. || {{NL-VLAG|15}} [[John van Loen]] || [[Roda JC Kerkrade|Roda JC]] || 17
+|- valign=top
+| rowspan=3| {{0}}5. || {{NL-VLAG|15}} [[René Eijkelkamp]] || [[FC Groningen]] || 16
+|- valign=top
+| {{NL-VLAG|15}} [[Peter Houtman]] || [[Sparta Rotterdam]] || 16
+|- valign=top
+| {{GH-VLAG|15}} [[Prince Polley]] || [[Sparta Rotterdam]] || 16
+|- valign=top
+| rowspan=3| {{0}}8. || {{NL-VLAG|15}} [[Piet Keur]] || [[Feyenoord]] || 14
+|- valign=top
+| {{DK-VLAG|15}} [[Claus Nielsen]] || [[FC Twente]] || 14
+|- valign=top
+| {{NL-VLAG|15}} [[John van den Brom]] || [[SBV Vitesse|Vitesse]] || 14
+|}
+
+== Externe links ==
+* [http://www.eredivisie.nl Eredivisie]
+* [http://www.knvb.nl KNVB]
+
+{{Navigatie Eredivisie 1989/90}}
+{{Navigatie voetbal Nederland}}
+{{Navigatie voetbalseizoenen Nederland}}
+
+[[Categorie:Eredivisie (mannenvoetbal)]]
+[[Categorie:Competitievoetbal 1989/90]]

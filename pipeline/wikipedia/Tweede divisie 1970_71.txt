@@ -1,0 +1,313 @@
+# bron: https://nl.wikipedia.org/wiki/Tweede_divisie_1970/71
+{{Infobox voetbal Nederland Tweede divisie (1956–1971)
+| Seizoen               = 1970/71
+| Kampioen              = [[De Volewijckers]]
+| Koploper              = 
+| Topscorer             = {{NL-VLAG|15}} [[Cees van Kooten]] (21)
+| Gepromoveerd          = [[De Volewijckers]]<br>[[PEC Zwolle|PEC]]<br>[[FC Eindhoven|Eindhoven]]<br>[[Roda JC Kerkrade|Roda JC]]<br>[[Fortuna (Vlaardingen)|Fortuna Vlaardingen]]<br>[[VVV-Venlo|FC VVV]]
+| Gedegradeerd          = [[Hermes DVS]]<br>[[SC 't Gooi|SC Gooiland]]<br>[[NOAD]]<br>[[AGOVV]]<br>[[ZFC (voetbalclub)|ZFC]]<br>[[RCH]]<br>[[SV Limburgia|Limburgia]]<br>[[VV Baronie|Baronie]]<br>[[RBC (voetbalclub)|RBC]]<br>[[HFC EDO|EDO]]<br>[[SC Drente]]
+| Aantal clubs          = 
+| Vorige editie         = Tweede divisie 1969/70
+| Volgende editie       = Tweede divisie 2016/17
+}}
+Het '''seizoen 1970/71 van de Tweede divisie''' van het Nederlandse Betaalde voetbal was het laatste seizoen van de [[Tweede divisie (voetbal Nederland)|Tweede Divisie]] tot aan de herinvoering in 2016. Het aantal betaalde voetbal clubs was namelijk te veel volgens de [[KNVB]] toentertijd en moest aanzienlijk teruggebracht worden. Deze saneringen waren al enige tijd aangekondigd door de voetbalbond maar werden aan het einde van dit seizoen een feit. Alle clubs in het betaalde voetbal werden gerangschikt op basis van drie factoren. De eerste twee factoren waren het toeschouwersgemiddelde over het seizoen 1969/70 en een gewogen toeschouwersgemiddelde over de seizoenen 1965/66 tot en met 1969/70. De derde factor was in hoeverre de clubs met hun toeschouwersaantallen de doelpopulatie (het aantal mannelijke inwoners van 15 tot en met 64 jaar per verzorgingsgebied op 1 januari 1969) wisten te bereiken. De elf clubs die het slechtst scoorden op deze ranglijst werden gedwongen terug te keren naar de amateurs. Zij speelden allen in de Tweede divisie. Bijna alle clubs die gedwongen werden terug te keren naar de amateurs spanden een rechtszaak aan tegen de KNVB, die ze echter verloren. De overige clubs uit de Tweede divisie promoveerden naar de [[Eerste divisie (voetbal Nederland)|Eerste divisie]].
+
+[[De Volewijckers]] werd dit seizoen voorlopig de laatste kampioen van de Tweede divisie, totdat zij in 2017 haar opvolger kreeg in [[AZ Jeugdopleiding|Jong AZ]].
+
+== Tweede divisie ==
+=== Deelnemende teams ===
+<div style="font-size:90%; white-space:nowrap;clear:right">
+{{Positiekaart+|Nederland|caption=Tweede divisie 1970/71|width=400|float=right|places=
+{{Positiekaart~|Nederland|lat=52.209444|lon=5.929167|label=[[AGOVV]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.577253|lon=4.800818|label=[[VV Baronie|Baronie]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.732317|lon=6.991111|label=[[SC Drente]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.409238|lon=4.644133|label=[[HFC EDO|EDO]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.411667|lon=5.479444|label=[[FC Eindhoven|Eindhoven]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.916149|lon=4.327248|label=[[Fortuna (Vlaardingen)|Fortuna Vlaardingen]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.213799|lon=5.190685|label=[[SC 't Gooi|Gooiland]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.920984|lon=4.372621|label=[[Hermes DVS]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=50.937045|lon=5.981081|label=[[SV Limburgia|Limburgia]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.542778|lon=5.066944|label=[[NOAD]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.517222|lon=6.120278|label=[[PEC Zwolle|PEC]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.541712|lon=4.481625|label=[[RBC (voetbalclub)|RBC]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.336627|lon=4.621233|label=[[RCH]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=50.860833|lon=6.038611|label=[[Roda JC Kerkrade|Roda JC]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.402204|lon=4.919735|label=[[De Volewijckers]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.349291|lon=6.183798|label=[[VVV-Venlo|FC VVV]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.434173|lon=4.808824|label=[[ZFC (voetbalclub)|ZFC]]|position=top}}
+}}
+</div>
+
+{| class="wikitable sortable" 
+! | Club
+!class="unsortable"| Plaats
+!class="unsortable"| Accommodatie
+! | Capaciteit
+! Trainer
+|-
+| [[AGOVV]]
+| {{NL-vlag|Gelderland|geenlink}} [[Apeldoorn (stad)|Apeldoorn]]
+| [[Sportpark Berg & Bos|Berg & Bos]]
+| 20.000
+| {{NL-VLAG|15}} [[Evert Mur]]
+|-
+| [[VV Baronie|Baronie]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Breda]]
+| [[Sportpark De Blauwe Kei|De Blauwe Kei]]
+| 12.000
+| {{NL-VLAG|15}} [[Berry Janse]]
+|-
+| [[SC Drente]]
+| {{NL-vlag|Drenthe|geenlink}} [[Klazienaveen]]
+| [[Sportpark De Planeet|De Planeet]]
+| 8.000
+| {{NL-VLAG|15}} [[Jan van Asten]]
+|-
+| [[HFC EDO|EDO]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Haarlem]]
+| [[Noordersportpark]]
+| 10.000
+| {{NL-VLAG|15}} [[Henk Snoeks]]
+|-
+| [[FC Eindhoven|Eindhoven]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Eindhoven]]
+| [[Jan Louwers Stadion|Aalsterweg]]
+| 27.000
+| {{EN-VLAG|15}} [[Lesley Talbot]]
+|-
+| [[Fortuna (Vlaardingen)|Fortuna Vlaardingen]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Vlaardingen]]
+| [[Sportterrein aan de Floreslaan|Floreslaan]]
+| 12.000
+| {{NL-VLAG|15}} [[Piet de Wolf]]
+|-
+| [[SC 't Gooi|Gooiland]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Hilversum]]
+| [[Gemeentelijk Sportpark Hilversum|Gemeentelijk Sportpark]]
+| 16.000
+| {{EN-VLAG|15}} [[Ron Dellow]]
+|-
+| [[Hermes DVS]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Schiedam]]
+| [[Sportpark Harga|Harga]]
+| 16.000
+| {{NL-VLAG|15}} [[Joop Castenmiller]]
+|-
+| [[SV Limburgia|Limburgia]]
+| {{NL-vlag|Limburg|geenlink}} [[Brunssum]]
+| [[Sportterrein aan de Venweg|Venweg]]
+| 15.500
+| {{NL-VLAG|15}} [[Adam Fischer]]
+|-
+| [[NOAD]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Tilburg]]
+| [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| 20.000
+| {{NL-VLAG|15}} [[Hans Alleman]]
+|-
+| [[PEC Zwolle|PEC]]
+| {{NL-vlag|Overijssel|geenlink}} [[Zwolle]]
+| [[Oosterenkstadion|Gemeentelijk Sportpark]]
+| 15.000
+| {{HU-VLAG|15}} [[Lászlo Zalai]]
+|-
+| [[RBC (voetbalclub)|RBC]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Roosendaal]]
+| [[Sportpark De Luiten|De Luiten]]
+| 5.900
+| {{NL-VLAG|15}} [[Ko Stijger]]
+|-
+| [[RCH]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Heemstede (Noord-Holland)|Heemstede]]
+| [[Sportterrein aan de Sportparklaan|Sportparklaan]]
+| 18.000
+| {{NL-VLAG|15}} [[Ben Tap (voetballer)|Ben Tap]]
+|-
+| [[Roda JC Kerkrade|Roda JC]]
+| {{NL-vlag|Limburg|geenlink}} [[Kerkrade (plaats)|Kerkrade]]
+| [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| 20.000
+| {{NL-VLAG|15}} [[Breur Weyzen]]
+|-
+| [[De Volewijckers]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Amsterdam]]
+| [[Sportpark Buiksloterbanne|Buiksloterbanne]]
+| 12.500
+| {{NL-VLAG|15}} [[Jany van der Veen]]
+|-
+| [[VVV-Venlo|FC VVV]]
+| {{NL-vlag|Limburg|geenlink}} [[Venlo (stad)|Venlo]]
+| [[Stadion De Kraal|De Kraal]]
+| 17.500
+| {{DE-VLAG|15}} [[Josef Gesell]]
+|-
+| [[ZFC (voetbalclub)|ZFC]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Zaandam]]
+| [[Sportpark Hoornseveld|Hoornseveld]]
+| 1.500
+| {{NL-VLAG|15}} [[Simon Kistemaker]]
+|}
+
+=== Eindstand ===
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+!width=36|{{afkorting|pos|positie}}
+!align=left width=130|club
+!width=31|{{afkorting|gs|aantal gespeelde wedstrijden}}
+!width=26|{{afkorting|w|aantal gewonnen wedstrijden}}
+!width=26|{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+!width=26|{{afkorting|v|aantal verloren wedstrijden}}
+!width=34|{{afkorting|pnt|totaal punten}}
+!width=31|{{afkorting|dv|aantal gemaakte doelpunten}}
+!width=31|{{afkorting|dt|aantal doelpunten tegen}}
+!width=31|{{afkorting|ds|doelsaldo}}
+|- style="background:#C0F0C0;"
+| 1. ||align=left| [[De Volewijckers]] || 32 || 20 || 7 || 5 || '''47''' || 65 || 31 || 34
+|- style="background:#FFFFCC;"
+| 2. ||align=left| [[PEC Zwolle|PEC]] || 32 || 17 || 11 || 4 || '''45''' || 70 || 36 || 34
+|- style="background:#FFFFCC;"
+| 3. ||align=left| [[FC Eindhoven|Eindhoven]] || 32 || 17 || 11 || 4 || '''45''' || 45 || 19 || 26
+|- style="background:#FFFF55;"
+| 4. ||align=left| [[Hermes DVS]] || 32 || 17 || 6 || 9 || '''40''' || 51 || 29 || 22
+|- style="background:#FFFFCC;"
+| 5. ||align=left| [[Roda JC Kerkrade|Roda JC]] || 32 || 12 || 15 || 5 || '''39''' || 34 || 27 || 7
+|- style="background:#FFFF55;"
+| 6. ||align=left| [[SC 't Gooi|SC Gooiland]] || 32 || 11 || 11 || 10 || '''33''' || 41 || 43 || -2
+|- style="background:#FFFFCC;"
+| 7. ||align=left| [[Fortuna (Vlaardingen)|Fortuna Vlaardingen]] || 32 || 13 || 7 || 12 || '''33''' || 39 || 42 || -3
+|- style="background:#FFFF55;"
+| 8. ||align=left| [[NOAD]] || 32 || 10 || 12 || 10 || '''32''' || 44 || 43 || 1
+|- style="background:#FFFF55;"
+| 9. ||align=left| [[AGOVV]] || 32 || 12 || 8 || 12 || '''32''' || 35 || 41 || -6
+|- style="background:#FFFF55;"
+| 10. ||align=left| [[ZFC (voetbalclub)|ZFC]] || 32 || 9 || 12 || 11 || '''30''' || 42 || 42 || 0
+|- style="background:#FFFFCC;"
+| 11. ||align=left| [[VVV-Venlo|FC VVV]] || 32 || 11 || 8 || 13 || '''30''' || 42 || 46 || -4
+|- style="background:#FFFF55;"
+| 12. ||align=left| [[RCH]] || 32 || 8 || 13 || 11 || '''29''' || 42 || 40 || 2
+|- style="background:#FFFF55;"
+| 13. ||align=left| [[SV Limburgia|Limburgia]] || 32 || 7 || 14 || 11 || '''28''' || 31 || 39 || -8
+|- style="background:#FFFF55;"
+| 14. ||align=left| [[VV Baronie|Baronie]] || 32 || 7 || 10 || 15 || '''24''' || 38 || 56 || -18
+|- style="background:#FFFF55;"
+| 15. ||align=left| [[RBC (voetbalclub)|RBC]] || 32 || 5 || 13 || 14 || '''23''' || 32 || 57 || -25
+|- style="background:#FFFF55;"
+| 16. ||align=left| [[HFC EDO|EDO]] || 32 || 6 || 7 || 19 || '''19''' || 28 || 59 || -31
+|- style="background:#FFFF55;"
+| 17. ||align=left| [[SC Drente]] || 32 || 3 || 9 || 20 || '''15''' || 26 || 55 || -29
+|}
+
+===Legenda===
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#C0F0C0;"|
+| <small>Promotie naar de [[Eerste divisie 1971/72|Eerste divisie]]</small>
+|-
+| style="background:#FFFFCC;"|
+| <small>Geplaatst voor de [[Eerste divisie 1971/72|Eerste divisie]]</small>
+|-
+| style="background:#FFFF55;"|
+| <small>Teruggezet naar de [[Nederlands amateurvoetbal|Amateurs]]</small>
+|}
+
+=== Uitslagen ===
+{{Zie hoofdartikel|Tweede divisie 1970/71/Wedstrijden}}
+
+{| cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width=120|
+! width=30|[[AGOVV|AGO]]
+! width=30|[[VV Baronie|BAR]]
+! width=30|[[SC Drente|DRE]]
+! width=30|[[HFC EDO|EDO]]
+! width=30|[[FC Eindhoven|EIN]]
+! width=30|[[Fortuna (Vlaardingen)|FVL]]
+! width=30|[[SC 't Gooi|GOO]]
+! width=30|[[Hermes DVS|DVS]]
+! width=30|[[SV Limburgia|LIM]]
+! width=30|[[NOAD|NOA]]
+! width=30|[[PEC Zwolle|PEC]]
+! width=30|[[RBC (voetbalclub)|RBC]]
+! width=30|[[RCH]]
+! width=30|[[Roda JC Kerkrade|RJC]]
+! width=30|[[De Volewijckers|VWK]]
+! width=30|[[VVV-Venlo|VVV]]
+! width=30|[[ZFC (voetbalclub)|ZFC]]
+|-
+|align=right|'''[[AGOVV]]'''||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 2 – 2 
+|-
+|align=right|'''[[VV Baronie|Baronie]]'''||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 0 – 1 
+|-
+|align=right|'''[[SC Drente]]'''||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 1 – 2 
+|-
+|align=right|'''[[HFC EDO|EDO]]'''||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 2 – 3 
+|-
+|align=right|'''[[FC Eindhoven|Eindhoven]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 4 – 3 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 
+|-
+|align=right|'''[[Fortuna (Vlaardingen)|Fortuna&nbsp;Vlaardingen]]'''||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#BBEBFF"| 0 – 0 
+|-
+|align=right|'''[[SC 't Gooi|SC Gooiland]]'''||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#BBEBFF"| 0 – 0 
+|-
+|align=right|'''[[Hermes DVS]]'''||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 2 – 1 
+|-
+|align=right|'''[[SV Limburgia|Limburgia]]'''||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 2 – 2 
+|-
+|align=right|'''[[NOAD]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 
+|-
+|align=right|'''[[PEC Zwolle|PEC]]'''||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 7 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 1 
+|-
+|align=right|'''[[RBC (voetbalclub)|RBC]]'''||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 4 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 0 – 0 
+|-
+|align=right|'''[[RCH]]'''||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 6 – 1 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 1 
+|-
+|align=right|'''[[Roda JC Kerkrade|Roda JC]]'''||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 
+|-
+|align=right|'''[[De Volewijckers]]'''||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#C0F0D0"| 2 – 1 
+|-
+|align=right|'''[[VVV-Venlo|FC VVV]]'''||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 4 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 
+|-
+|align=right|'''[[ZFC (voetbalclub)|ZFC]]'''||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#808080"| 
+|}
+
+==Topscorers==
+{| class="wikitable" style="width:26%; font-size:85%;"
+|- valign=top
+! align=center | #
+! align=center | Naam
+! align=center | Club
+! align=center | {{goal}}
+|- valign=top
+| 1. || {{NL-VLAG|15}} [[Cees van Kooten]] || [[Hermes DVS]] || 21
+|- valign=top
+| rowspan=3| 2. || {{NL-VLAG|15}} [[Piet Boogaard]] || [[De Volewijckers]] || 16
+|- valign=top
+| {{UY-VLAG|15}} [[Pepe Fernández]] || [[PEC Zwolle|PEC]] || 16
+|- valign=top
+| {{NL-VLAG|15}} [[Dick Hoogmoed]] || [[VV Baronie|Baronie]] || 16
+|- valign=top
+| 5. || {{NL-VLAG|15}} [[Michel Struik]] || [[SC 't Gooi|SC Gooiland]] || 15
+|- valign=top
+| rowspan=2| 6. || {{NL-VLAG|15}} [[Piet van den Berg]] || [[RCH]] || 13
+|- valign=top
+| {{NL-VLAG|15}} [[Jan Bouman (voetballer)|Jan Bouman]] || [[Fortuna (Vlaardingen)|Fortuna Vlaardingen]] || 13
+|- valign=top
+| rowspan=4| 8. || {{NL-VLAG|15}} [[Willy Coolen]] || [[SV Limburgia|Limburgia]] || 12
+|- valign=top
+| {{NL-VLAG|15}} [[Piet van Dijk (1947)|Piet van Dijk]] || [[NOAD]] || 12
+|- valign=top
+| {{NL-VLAG|15}} [[Freek Schutten]] || [[PEC Zwolle|PEC]] || 12
+|- valign=top
+| {{NL-VLAG|15}} [[Pim Waaijenberg]] || [[De Volewijckers]] || 12
+|}
+
+==Voetnoten==
+{{Appendix|2=
+* [http://www.archiefleeuwardercourant.nl/ Digitaal Archief Leeuwarder Courant]
+* [http://www.rsssf.com/tablesn/ned71.html Netherlands 1970/71], Rec.Sport.Soccer Statistics Foundation
+}}
+{{Navigatie voetbalseizoenen Nederland Tweede Divisie}}
+{{Navigatie Tweede divisie 1970/71}}
+
+[[Categorie:Tweede divisie voetbal|1970/71]]
+[[Categorie:Competitievoetbal 1970/71]]

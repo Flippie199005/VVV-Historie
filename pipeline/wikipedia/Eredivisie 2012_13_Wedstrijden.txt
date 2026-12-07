@@ -1,0 +1,4210 @@
+# bron: https://nl.wikipedia.org/wiki/Eredivisie_2012/13/Wedstrijden
+De '''wedstrijden van het [[Nederland]]se [[Eredivisie (mannenvoetbal)|Eredivisie]] voetbal''' uit het '''[[Eredivisie 2012/13|seizoen 2012/13]]''' was het 57e seizoen van de hoogste Nederlandse voetbalcompetitie voor mannen. Aan de competitie namen achttien clubs deel. Het seizoen bestond uit 34 speelronden van elk negen wedstrijden, gevolgd door een play-off. De competitie begon op [[10 augustus]] [[2012]] en eindigde op [[12 mei]] [[2013]].
+
+== Speelronde 1 ==
+{{footballbox2
+| date=10 augustus 2012
+| time=20:00
+| team1=[[Willem II (voetbalclub)|Willem II]]
+| score=1 – 1
+| team2=[[NAC Breda]]
+| goals1=[[Jens Podevijn|Podevijn]] {{goal|79}} 
+| goals2=[[Anthony Lurling|Lurling]] {{goal|87}}
+| location=[[Tilburg]]
+| stadium=[[Koning Willem II Stadion]]
+| attendance=12.400
+| referee=[[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/405540-geen-winnaar-in-brabantse-derby.html Verslag]}}
+{{footballbox2
+| date=11 augustus 2012
+| time=18:45
+| team1=[[RKC Waalwijk]]
+| score=3 – 2
+| team2=[[PSV (voetbalclub)|PSV]]
+| goals1=[[Wilfred Bouma|Bouma]] {{goal|12|e.d.}} <br />[[Rodney Sneijder|Sneijder]] {{goal|40||53}} <br />[[Guy Ramos|Ramos]] {{rode kaart|2|83|84}}
+| goals2=[[Jeremain Lens|Lens]] {{goal|8}} <br />[[Tim Matavž|Matavž]] {{goal|72}}
+| location=[[Waalwijk (plaats)|Waalwijk]]
+| stadium=[[Mandemakers Stadion]]
+| attendance=6.000
+| referee=[[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[https://nos.nl/artikel/405867-dramatische-seizoenstart-voor-psv.html Verslag]}}
+{{footballbox2
+| date=11 augustus 2012
+| time=19:45
+| team1=[[Roda JC Kerkrade]]
+| score=1 – 1
+| team2=[[PEC Zwolle]]
+| goals1=[[Sanharib Malki Sabah|Malki]] {{goal|58}} <br />[[Mitchell Donald|Donald]] {{rode kaart|2|11|62}}
+| goals2=[[Joost Broerse|Broerse]] {{goal|7}}
+| location=[[Kerkrade (plaats)|Kerkrade]]
+| stadium=[[Parkstad Limburg Stadion]]
+| attendance=11.855
+| referee=[[Dennis Higler|Higler]]
+| report=[https://nos.nl/artikel/405900-pec-zwolle-pakt-punt-bij-rentree.html Verslag]}}
+{{footballbox2
+| date=11 augustus 2012
+| time=20:45
+| team1=[[Heracles Almelo]]
+| score=1 – 1
+| team2=[[VVV-Venlo]]
+| goals1=[[Everton Ramos da Silva|Everton]] {{goal|14}}
+| goals2=[[Bryan Linssen|Linssen]] {{goal|44}}
+| location=[[Almelo]]
+| stadium=[[Polman Stadion]]
+| attendance=8.211
+| referee=[[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/405934-heracles-in-almelo-niet-langs-vvv.html Verslag]}}
+{{footballbox2
+| date=12 augustus 2012
+| time=12:30
+| team1=[[FC Utrecht]]
+| score=0 – 1
+| team2=[[Feyenoord]]
+| goals1=
+| goals2=[[Sekou Cissé|Cissé]] {{goal|39}}
+| location=[[Utrecht (stad)|Utrecht]]
+| stadium=[[Stadion Galgenwaard]]
+| attendance=19.000
+| referee=[[Pol van Boekel|van Boekel]]
+| report=[https://nos.nl/artikel/406080-feyenoord-solide-langs-fc-utrecht.html Verslag]}}
+{{footballbox2
+| date=12 augustus 2012
+| time=14:30
+| team1=[[sc Heerenveen]]
+| score=0 – 2
+| team2=[[N.E.C.]]
+| goals1=
+| goals2=[[Melvin Platje|Platje]] {{goal|27}} <br />[[Pavel Čmovš|Čmovš]] {{goal|35}}
+| location=[[Heerenveen (plaats)|Heerenveen]]
+| stadium=[[Abe Lenstra Stadion]]
+| attendance=20.000
+| referee=[[Tom van Sichem|van Sichem]]
+| report=[https://nos.nl/artikel/406130-nec-zegeviert-bij-sc-heerenveen.html Verslag]}}
+{{footballbox2
+| date=12 augustus 2012
+| time=14:30
+| team1=[[FC Twente]]
+| score=4 – 1
+| team2=[[FC Groningen]]
+| goals1=[[Nacer Chadli|Chadli]] {{goal|30||54}} <br />[[Dušan Tadić|Tadić]] {{goal|33||71}}
+| goals2=[[Leandro Bacuna|Bacuna]] {{goal|83}}
+| location=[[Enschede]]
+| stadium=[[De Grolsch Veste]]
+| attendance=29.400
+| referee=[[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/406131-fc-twente-simpel-langs-groningen.html Verslag]}}
+{{footballbox2
+| date=12 augustus 2012
+| time=14:30
+| team1=[[SBV Vitesse|Vitesse]]
+| score=2 – 2
+| team2=[[ADO Den Haag]]
+| goals1=[[Wilfried Bony|Bony]] {{goal|54}} <br />[[Jonathan Reis|Reis]] {{goal|72}}
+| goals2=[[Tjaronn Chery|Chery]] {{goal|53}} <br />[[Danny Holla|Holla]] {{goal|57}}
+| location=[[Arnhem]]
+| stadium=[[GelreDome]]
+| attendance=16.499
+| referee=[[Björn Kuipers|Kuipers]] 
+| report=[https://nos.nl/artikel/406133-ado-houdt-stand-in-gelredome.html Verslag]}}
+{{footballbox2
+| date=12 augustus 2012
+| time=16:30
+| team1=[[AFC Ajax|Ajax]]
+| score=2 – 2
+| team2=[[AZ (voetbalclub)|AZ]]
+| goals1=[[Gregory van der Wiel|van der Wiel]] {{goal|9}} <br />[[Kolbeinn Sigþórsson|Sigþórsson]] {{goal|83}}
+| goals2=[[Jozy Altidore|Altidore]] {{goal|48||50}}
+| location=[[Amsterdam]]
+| stadium=[[Amsterdam ArenA]]
+| attendance=48.412
+| referee=[[Kevin Blom|Blom]]
+| report=[https://nos.nl/artikel/406195-gelijkspel-ajax-en-az-in-arena.html Verslag]}}
+----
+
+== Speelronde 2 ==
+{{footballbox2
+| date=18 augustus 2012
+| time=18:45
+| team1=[[PSV (voetbalclub)|PSV]]
+| score= 5 – 0
+| team2=[[Roda JC Kerkrade]]
+| goals1=[[Kevin Strootman|Strootman]] {{goal|13}}<br/>[[Ola Toivonen|Toivonen]] {{goal|49}}<br/>[[Abel Tamata|Tamata]] {{goal|77|e.d.}}<br/>[[Jeremain Lens|Lens]] {{goal|80}}<br/>[[Georginio Wijnaldum|Wijnaldum]] {{goal|86}}
+| goals2=
+| location=[[Eindhoven]]
+| stadium=[[Philips Stadion]]
+| attendance=33.000
+| referee=[[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/408254-psv-thuis-eenvoudig-langs-roda-jc.html Verslag]}}
+{{footballbox2
+| date=18 augustus 2012
+| time=19:45
+| team1=[[PEC Zwolle]]
+| score= 0 – 1
+| team2=[[SBV Vitesse|Vitesse]]
+| goals1= 
+| goals2=[[Renato Ibarra|Ibarra]] {{goal|63}} 
+| location=[[Zwolle]]
+| stadium=[[IJsseldelta Stadion]]
+| attendance=9.820
+| referee=[[Pol van Boekel|van Boekel]] 
+| report=[https://nos.nl/artikel/408275-vitesse-boekt-nipte-zege-bij-pec.html Verslag]}}
+{{footballbox2
+| date=18 augustus 2012
+| time=19:45
+| team1=[[VVV-Venlo]]
+| score= 1 – 3
+| team2=[[FC Utrecht]]
+| goals1=[[Yanic Wildschut|Wildschut]] {{goal|27}}
+| goals2=[[Nana Asare|Asare]] {{goal|43}}<br/>[[Cedric van der Gun|van der Gun]] {{goal|49}} <br/>[[Alexander Gerndt|Gerndt]] {{goal|62}} 
+| location=[[Venlo (stad)|Venlo]]
+| stadium=[[Seacon Stadion - De Koel -]]
+| attendance=6.500
+| referee=[[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/408276-utrecht-is-vvv-in-venlo-de-baas.html Verslag]}}
+{{footballbox2
+| date=18 augustus 2012
+| time=19:45
+| team1=[[NAC Breda]]
+| score= 0 – 1
+| team2=[[FC Twente]]
+| goals1=
+| goals2= [[Leroy Fer|Fer]] {{goal|51}}
+| location=[[Breda (stad)|Breda]]
+| stadium=[[Rat Verlegh Stadion]]
+| attendance=15.500
+| referee=[[Kevin Blom|Blom]]
+| report=[https://nos.nl/artikel/408274-fc-twente-ook-te-sterk-voor-nac.html Verslag]}}
+{{footballbox2
+| date=18 augustus 2012
+| time=20:45
+| team1=[[Feyenoord]]
+| score= 1 – 1
+| team2=[[sc Heerenveen]]
+| goals1=[[Joris Mathijsen|Mathijsen]] {{rode kaart|0|76}}<br/>[[Ruben Schaken|Schaken]] {{goal|83}}
+| goals2=[[Filip Đuričić|Đuričić]] {{goal|77|pen.}}
+| location=[[Rotterdam]]
+| stadium=[[Stadion Feijenoord]]
+| attendance=44.000
+| referee=[[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/408290-heerenveen-pakt-punt-in-kuip.html Verslag]}}
+{{footballbox2
+| date=19 augustus 2012
+| time=12:30
+| team1=[[FC Groningen]]
+| score=1 – 1
+| team2=[[Willem II (voetbalclub)|Willem II]]
+| goals1=[[David Texeira|Texeira]] {{goal|26}}
+| goals2=[[Marc Höcher|Höcher]] {{goal|48}}
+| location=[[Groningen (stad)|Groningen]]
+| stadium=[[Euroborg]]
+| attendance=20.448
+| referee=[[Ed Janssen|Janssen]]
+| report=[https://nos.nl/artikel/408410-weer-geen-thuiszege-fc-groningen.html Verslag]}}
+{{footballbox2
+| date=19 augustus 2012
+| time=14:30
+| team1=[[AZ (voetbalclub)|AZ]]
+| score=3 – 1
+| team2=[[Heracles Almelo]]
+| goals1=[[Jozy Altidore|Altidore]] {{goal|16||90+2}} <br />[[Maarten Martens|Martens]] {{goal|26}}
+| goals2=[[Samuel Armenteros|Armenteros]] {{goal|87}}
+| location=[[Alkmaar]]
+| stadium=[[AFAS Stadion]]
+| attendance=15.495
+| referee=[[Serdar Gözübüyük|Gözübüyük]]
+| report=[https://nos.nl/artikel/408451-az-thuis-te-sterk-voor-heracles.html Verslag]}}
+{{footballbox2
+| date=19 augustus 2012
+| time=14:30
+| team1=[[ADO Den Haag]]
+| score=2 – 2
+| team2=[[RKC Waalwijk]]
+| goals1=[[Vito Wormgoor|Wormgoor]] {{goal|18}} <br />[[Danny Holla|Holla]] {{goal|90+2}}
+| goals2=[[Teddy Chevalier|Chevalier]] {{goal|14||89}}<br/>[[Sigourney Bandjar|Bandjar]] {{rode kaart|2|30|67}}
+| location=[[Den Haag]]
+| stadium=[[Kyocera Stadion]]
+| attendance=10.211
+| referee=[[Jeroen Sanders|Sanders]]
+| report=[https://nos.nl/artikel/408461-ado-op-valreep-naast-rkc.html Verslag]}}
+{{footballbox2
+| date=19 augustus 2012
+| time=16:30
+| team1=[[N.E.C.]]
+| score=1 – 6
+| team2=[[AFC Ajax|Ajax]]
+| goals1=[[Bram Nuytinck|Nuytinck]] {{goal|63}}
+| goals2=[[Jody Lukoki|Lukoki]] {{goal|13}} <br />[[Christian Eriksen|Eriksen]] {{goal|17}} <br />[[Tobias Sana|Sana]] {{goal|20||83}} <br />[[Theo Janssen|Janssen]] {{goal|37}} <br />[[Siem de Jong|de Jong]] {{goal|53}}
+| location=[[Nijmegen]]
+| stadium=[[Goffertstadion]]
+| attendance=12.000
+| referee=[[Pieter Vink|Vink]] 
+| report=[https://nos.nl/artikel/408500-ajax-walst-over-slordig-nec-heen.html Verslag]}}
+----
+
+== Speelronde 3 ==
+{{footballbox2
+| date=24 augustus 2012
+| time=20:00
+| team1=[[RKC Waalwijk]]
+| score=1 – 0 
+| team2=[[Roda JC Kerkrade]]
+| goals1=[[Robert Braber|Braber]] {{goal|54}}
+| goals2=
+| location=[[Waalwijk (plaats)|Waalwijk]]
+| stadium=[[Mandemakers Stadion]]
+| attendance=6.000
+| referee= [[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/410457-rkc-verslaat-roda-in-pover-duel.html Verslag]}}
+{{footballbox2
+| date=25 augustus 2012
+| time=18:45
+| team1=[[FC Utrecht]]
+| score=1 – 1 
+| team2=[[PEC Zwolle]]
+| goals1=[[Édouard Duplan|Duplan]] {{goal|45}}
+| goals2=[[Darryl Lachman|Lachman]] {{goal|83}}
+| location=[[Utrecht (stad)|Utrecht]]
+| stadium=[[Stadion Galgenwaard]]
+| attendance=15.000
+| referee= [[Maarten Ketting|Ketting]]
+| report=[https://nos.nl/artikel/410696-pec-zwolle-pakt-punt-bij-utrecht.html Verslag]}}
+{{footballbox2
+| date=25 augustus 2012
+| time=19:45
+| team1=[[VVV-Venlo]]
+| score=2 – 4
+| team2=[[ADO Den Haag]]
+| goals1=[[Marcel Seip|Seip]] {{goal|9}} <br />[[Ismo Vorstermans|Vorstermans]] {{goal|80}}
+| goals2=[[Mike van Duinen|van Duinen]] {{goal|33}} <br />[[Tjaronn Chery|Chery]] {{goal|48||85}} <br />[[Jens Toornstra|Toornstra]] {{goal|51}}
+| location=[[Venlo (stad)|Venlo]]
+| stadium=[[Seacon Stadion - De Koel -]]
+| attendance=7.150
+| referee= [[Jochem Kamphuis|Kamphuis]]
+| report=[https://nos.nl/artikel/410713-ado-zegeviert-in-venlo-bij-vvv.html Verslag]}}
+{{footballbox2
+| date=25 augustus 2012
+| time=20:45
+| team1=[[AFC Ajax|Ajax]]
+| score=5 – 0
+| team2=[[NAC Breda]]
+| goals1=[[Siem de Jong|de Jong]] {{goal|2||90+1}} <br />[[Niklas Moisander|Moisander]] {{goal|11}} <br />[[Tobias Sana|Sana]] {{goal|40}} <br />[[Thulani Serero|Serero]] {{goal|49}} 
+| goals2=
+| location=[[Amsterdam]]
+| stadium=[[Amsterdam ArenA]]
+| attendance=48.785
+| referee= [[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[https://nos.nl/artikel/410727-ajax-met-speels-gemak-langs-nac.html Verslag]}}
+{{footballbox2
+| date=26 augustus 2012
+| time=12:30
+| team1=[[AZ (voetbalclub)|AZ]]
+| score=0 – 0
+| team2=[[sc Heerenveen]]
+| goals1=[[Jóhann Berg Guðmundsson|Guðmundsson]] {{rode kaart|0|82}}
+| goals2=
+| location=[[Alkmaar]]
+| stadium=[[AFAS Stadion]]
+| attendance=15.895
+| referee= [[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/410847-az-en-heerenveen-scoren-niet.html Verslag]}}
+{{footballbox2
+| date=26 augustus 2012
+| time=14:30
+| team1=[[Heracles Almelo]]
+| score=1 – 2
+| team2=[[Feyenoord]]
+| goals1=[[Lerin Duarte|Duarte]] {{goal|52}}
+| goals2=[[Daryl Janmaat|Janmaat]] {{goal|4}} <br />[[Lex Immers|Immers]] {{goal|43}}
+| location=[[Almelo]]
+| stadium=[[Polman Stadion]]
+| attendance=8.500
+| referee= [[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/410885-nipte-zege-feyenoord-op-heracles.html Verslag]}}
+{{footballbox2
+| date=26 augustus 2012
+| time=14:30
+| team1=[[Willem II (voetbalclub)|Willem II]]
+| score=0 – 2
+| team2=[[SBV Vitesse|Vitesse]]
+| goals1=
+| goals2=[[Jonathan Reis|Reis]] {{goal|38||82}}
+| location=[[Tilburg]]
+| stadium=[[Koning Willem II Stadion]]
+| attendance=9.500
+| referee= [[Dennis Higler|Higler]]
+| report=[https://nos.nl/artikel/410884-reis-bezorgt-vitesse-overwinning.html Verslag]}}
+{{footballbox2
+| date=26 augustus 2012
+| time=14:30
+| team1=[[N.E.C.]]
+| score=1 – 3
+| team2=[[FC Twente]]
+| goals1=[[Evander Sno|Sno]] {{goal|77}}
+| goals2=[[Luc Castaignos|Castaignos]] {{goal|14}} <br />[[Dmitri Boelykin|Boelykin]] {{goal|22}} <br />[[Leroy Fer|Fer]] {{goal|42|pen.}}
+| location=[[Nijmegen]]
+| stadium=[[Goffertstadion]]
+| attendance=12.500
+| referee= [[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/410891-twente-wint-ook-derde-duel.html Verslag]}}
+{{footballbox2
+| date=26 augustus 2012
+| time=16:30
+| team1=[[FC Groningen]]
+| score=1 – 3
+| team2=[[PSV (voetbalclub)|PSV]]
+| goals1=[[Mitchell Schet|Schet]] {{goal|89}}
+| goals2= [[Atiba Hutchinson|Hutchinson]] {{goal|38}} <br />[[Dries Mertens|Mertens]] {{goal|72}} <br />[[Memphis Depay|Depay]] {{goal|84}}
+| location=[[Groningen (stad)|Groningen]]
+| stadium=[[Euroborg]]
+| attendance=20.728 
+| referee= [[Serdar Gözübüyük|Gözübüyük]]
+| report=[https://nos.nl/artikel/410926-eenvoudige-zege-psv-in-groningen.html Verslag]}}
+----
+
+== Speelronde 4 ==
+{{footballbox2
+| date=31 augustus 2012
+| time=20:00
+| team1=[[ADO Den Haag]]
+| score=0 – 1
+| team2=[[FC Groningen]]
+| goals1=
+| goals2=[[Tim Sparv|Sparv]] {{goal|34}}
+| location=[[Den Haag]]
+| stadium=[[Kyocera Stadion]]
+| attendance=10.056
+| referee= [[Eric Braamhaar|Braamhaar]]
+| report=[https://nos.nl/artikel/413279-fc-groningen-boekt-eerste-zege.html Verslag]}}
+{{footballbox2
+| date=1 september 2012
+| time=18:45
+| team1=[[Roda JC Kerkrade]]
+| score=3 – 0
+| team2=[[Willem II (voetbalclub)|Willem II]]
+| goals1=[[Sanharib Malki Sabah|Malki]] {{goal|39}} <br />[[Krisztián Németh|Németh]] {{goal|74}} <br />[[Adil Ramzi|Ramzi]] {{goal|81}}
+| goals2=[[Jordens Peters|Peters]] {{rode kaart|2|73|79}}
+| location=[[Kerkrade (plaats)|Kerkrade]]
+| stadium=[[Parkstad Limburg Stadion]]
+| attendance=12.365
+| referee= [[Tom van Sichem|van Sichem]]
+| report=[https://nos.nl/artikel/413557-ruime-zege-roda-jc-op-willem-ii.html Verslag]}}
+{{footballbox2
+| date=1 september 2012
+| time=19:45
+| team1=[[RKC Waalwijk]]
+| score=1 – 1
+| team2=[[Heracles Almelo]]
+| goals1=[[Florian Jozefzoon|Jozefzoon]] {{goal|39}}
+| goals2=[[Willie Overtoom|Overtoom]] {{goal|1}}
+| location=[[Waalwijk (plaats)|Waalwijk]]
+| stadium=[[Mandemakers Stadion]]
+| attendance=6.000
+| referee= [[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/413574-rkc-en-heracles-spelen-gelijk.html Verslag]}}
+{{footballbox2
+| date=1 september 2012
+| time=19:45
+| team1=[[PEC Zwolle]]
+| score=0 – 4
+| team2=[[N.E.C.]]
+| goals1=[[Leon ter Wielen|ter Wielen]] {{rode kaart|0|29}} <br />[[Joey van den Berg|van den Berg]] {{rode kaart|2|17|55}}
+| goals2=[[Ryan Koolwijk|Koolwijk]] {{goal|18|pen.|31|pen.}} <br />[[Evander Sno|Sno]] {{goal|56}} <br />[[Melvin Platje|Platje]] {{goal|61}}
+| location=[[Zwolle]]
+| stadium=[[IJsseldelta Stadion]]
+| attendance=9.678
+| referee= [[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/413573-nec-tankt-vertrouwen-bij-pec.html Verslag]}}
+{{footballbox2
+| date=1 september 2012
+| time=20:45
+| team1=[[NAC Breda]]
+| score=1 – 1
+| team2=[[FC Utrecht]]
+| goals1=[[Alex Schalk|Schalk]] {{goal|7}}
+| goals2=[[Alexander Gerndt|Gerndt]] {{goal|74}}
+| location=[[Breda (stad)|Breda]]
+| stadium=[[Rat Verlegh Stadion]]
+| attendance=16.200
+| referee= [[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/413596-nac-breda-en-utrecht-in-evenwicht.html Verslag]}}
+{{footballbox2
+| date=2 september 2012
+| time=12:30
+| team1=[[SBV Vitesse|Vitesse]]
+| score=1 – 0
+| team2=[[Feyenoord]]
+| goals1=[[Wilfried Bony|Bony]] {{goal|90+1}}
+| goals2=
+| location=[[Arnhem]]
+| stadium=[[GelreDome]]
+| attendance=18.043
+| referee= [[Kevin Blom|Blom]]
+| report=[https://nos.nl/artikel/413722-bony-velt-feyenoord-in-extra-tijd.html Verslag]}}
+{{footballbox2
+| date=2 september 2012
+| time=14:30
+| team1=[[FC Twente]]
+| score=1 – 0
+| team2=[[VVV-Venlo]]
+| goals1=[[Leroy Fer|Fer]] {{goal|90+2|pen.}}
+| goals2=
+| location=[[Enschede]]
+| stadium=[[De Grolsch Veste]]
+| attendance=29.000
+| referee= [[Ed Janssen|Janssen]]
+| report=[https://nos.nl/artikel/413764-twente-komt-met-de-schrik-vrij.html Verslag]}}
+{{footballbox2
+| date=2 september 2012
+| time=14:30
+| team1=[[PSV (voetbalclub)|PSV]]
+| score=5 – 1
+| team2=[[AZ (voetbalclub)|AZ]]
+| goals1=[[Tim Matavž|Matavž]] {{goal|11||83}} <br />[[Mark van Bommel|van Bommel]] {{goal|54}}<br/> [[Marcelo Antônio Guedes Filho|Marcelo]] {{goal|68}} <br />[[Atiba Hutchinson|Hutchinson]] {{goal|90}}
+| goals2=[[Etiënne Reijnen|Reijnen]] {{rode kaart|2|7|8}} <br />[[Adam Maher|Maher]] {{goal|28}}
+| location=[[Eindhoven]]
+| stadium=[[Philips Stadion]]
+| attendance=32.200
+| referee= [[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/413761-psv-simpel-langs-tien-man-van-az.html Verslag]}}
+{{footballbox2
+| date=2 september 2012
+| time=16:45
+| team1=[[sc Heerenveen]]
+| score=2 – 2
+| team2=[[AFC Ajax|Ajax]]
+| goals1=[[Alfreð Finnbogason|Finnbogason]] {{goal|30||45}}
+| goals2=[[Thulani Serero|Serero]] {{goal|13||47}} {{rode kaart|0|53}}
+| location=[[Heerenveen (plaats)|Heerenveen]]
+| stadium=[[Abe Lenstra Stadion]]
+| attendance=26.100
+| referee= [[Pol van Boekel|van Boekel]]
+| report=[https://nos.nl/artikel/413804-averij-voor-ajax-in-spektakelstuk.html Verslag]}}
+----
+
+== Speelronde 5 ==
+{{footballbox2
+| date=15 september 2012
+| time=18:45
+| team1=[[AFC Ajax|Ajax]]
+| score=2 – 0
+| team2=[[RKC Waalwijk]]
+| goals1=[[Lasse Schöne|Schöne]] {{goal|52}} <br />[[Jody Lukoki|Lukoki]] {{goal|69}}
+| goals2=
+| location=[[Amsterdam]]
+| stadium=[[Amsterdam ArenA]]
+| attendance=51.068
+| referee=[[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/419147-ajax-in-matig-duel-langs-rkc.html Verslag]}}
+{{footballbox2
+| date=15 september 2012
+| time=19:45
+| team1=[[sc Heerenveen]]
+| score=1 – 3
+| team2=[[ADO Den Haag]]
+| goals1=[[Jeffrey Gouweleeuw|Gouweleeuw]] {{goal|53}}
+| goals2=[[Rydell Poepon|Poepon]] {{goal|20}} <br />[[Jens Toornstra|Toornstra]] {{goal|24}} <br />[[Tjaronn Chery|Chery]] {{goal|28}} <br />{{rode kaart|2|29|70}} [[Aaron Meijers|Meijers]]
+| location=[[Heerenveen (plaats)|Heerenveen]]
+| stadium=[[Abe Lenstra Stadion]]
+| attendance=22.500
+| referee=[[Maarten Ketting|Ketting]]
+| report=[https://nos.nl/artikel/419163-ado-wint-na-vroeg-haags-kwartier.html Verslag]}}
+{{footballbox2
+| date=15 september 2012
+| time=19:45
+| team1=[[Willem II (voetbalclub)|Willem II]]
+| score=2 – 6
+| team2=[[FC Twente]]
+| goals1=[[Marc Höcher|Höcher]] {{goal|70}} <br />[[Jeroen Lumu|Lumu]] {{goal|84}}
+| goals2=[[Felipe Gutiérrez|Guriérrez]] {{goal|39}} <br />[[Luc Castaignos|Castaignos]] {{goal|41}} <br />[[Robbert Schilder|Schilder]] {{goal|53||78}} <br />[[Willem Janssen (voetballer)|Janssen]] {{goal|80}} <br />[[Philipp Haastrup|Haastrup]] {{goal|87|e.d.}}
+| location=[[Tilburg]]
+| stadium=[[Koning Willem II Stadion]]
+| attendance=10.000
+| referee=[[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/419161-twente-laat-willem-ii-kansloos.html Verslag]}}
+{{footballbox2
+| date=15 september 2012
+| time=19:45
+| team1=[[VVV-Venlo]]
+| score=2 – 2
+| team2=[[N.E.C.]]
+| goals1=[[Uche Nwofor|Nwofor]] {{goal|67||76}}
+| goals2=[[Michel Breuer|Breuer]] {{goal|2}} <br />[[Melvin Platje|Platje]] {{goal|55}}
+| location=[[Venlo (stad)|Venlo]]
+| stadium=[[Seacon Stadion - De Koel -]]
+| attendance=6.500
+| referee={{BE-VLAG}} [[Sébastien Delferière|Delferière]]
+| report=[https://nos.nl/artikel/419162-vvvvenlo-en-nec-spelen-gelijk.html Verslag]}}
+{{footballbox2
+| date=15 september 2012
+| time=20:45
+| team1=[[Feyenoord]]
+| score=2 – 0
+| team2=[[PEC Zwolle]]
+| goals1=[[Joost Broerse|Broerse]] {{goal|46|e.d.}} <br />[[Lex Immers|Immers]] {{goal|73|pen.}}
+| goals2=
+| location=[[Rotterdam]]
+| stadium=[[Stadion Feijenoord]]
+| attendance=45.000
+| referee=[[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[https://nos.nl/artikel/419180-feyenoord-zet-pec-zwolle-opzij.html Verslag]}}
+{{footballbox2
+| date=16 september 2012
+| time=12:30
+| team1=[[Heracles Almelo]]
+| score=2 – 1
+| team2=[[NAC Breda]]
+| goals1=[[Willie Overtoom|Overtoom]] {{goal|81}} <br />[[Everton Ramos da Silva|Everton]] {{goal|90+3}}
+| goals2=[[Alex Schalk|Schalk]] {{goal|14}}
+| location=[[Almelo]]
+| stadium=[[Polman Stadion]]
+| attendance=8.427
+| referee=[[Serdar Gözübüyük|Gözübüyük]]  
+| report=[https://nos.nl/artikel/419295-heracles-heeft-eerste-zege-binnen.html Verslag]}}
+{{footballbox2
+| date=16 september 2012
+| time=14:30
+| team1=[[FC Utrecht]]
+| score=1 – 0
+| team2=[[PSV (voetbalclub)|PSV]]
+| goals1=[[Anouar Kali|Kali]] {{rode kaart|2|31|69}} <br />[[Dave Bulthuis|Bulthuis]] {{goal|72}} <br />[[Alexander Gerndt|Gerndt]] {{rode kaart|0|80}}
+| goals2=
+| location=[[Utrecht (stad)|Utrecht]]
+| stadium=[[Stadion Galgenwaard]]
+| attendance=17.243
+| referee=[[Kevin Blom|Blom]]
+| report=[https://nos.nl/artikel/419332-utrecht-klopt-psv-met-negen-man.html Verslag]}}
+{{footballbox2
+| date=16 september 2012
+| time=14:30
+| team1=[[AZ (voetbalclub)|AZ]]
+| score=4 – 0
+| team2=[[Roda JC Kerkrade]]
+| goals1=[[Jozy Altidore|Altidore]] {{goal|13||40||65}} <br />[[Erik Falkenburg|Falkenburg]] {{goal|29}}
+| goals2=
+| location=[[Alkmaar]]
+| stadium=[[AFAS Stadion]]
+| attendance=15.691
+| referee=[[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/419333-altidore-helpt-az-aan-ruime-zege.html Verslag]}}
+{{footballbox2
+| date=16 september 2012
+| time=16:30
+| team1=[[FC Groningen]]
+| score=0 – 3
+| team2=[[SBV Vitesse|Vitesse]]
+| goals1=
+| goals2=[[Jan-Arie van der Heijden|van der Heijden]] {{rode kaart|0|30}} <br />[[Mike Havenaar|Havenaar]] {{goal|62}} <br />[[Tomáš Kalas|Kalas]] {{goal|87}} <br />[[Wilfried Bony|Bony]] {{goal|90+1}}
+| location=[[Groningen (stad)|Groningen]]
+| stadium=[[Euroborg]]
+| attendance=20.728
+| referee=[[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/419384-tien-arnhemmers-pakken-zege.html Verslag]}}
+----
+
+== Speelronde 6 ==
+{{footballbox2
+| date=21 september 2012
+| time=20:00
+| team1=[[Roda JC Kerkrade]]
+| score=0 – 1
+| team2=[[FC Utrecht]]
+| goals1=
+| goals2=[[Dave Bulthuis|Bulthuis]] {{goal|34}}
+| location=[[Kerkrade (plaats)|Kerkrade]]
+| stadium=[[Parkstad Limburg Stadion]]
+| attendance=12.167
+| referee=[[Ed Janssen|Janssen]]
+| report=[https://nos.nl/artikel/421447-bulthuis-weer-matchwinner-utrecht.html Verslag] }}
+{{footballbox2
+| date=22 september 2012
+| time=18:45
+| team1=[[PEC Zwolle]]
+| score=1 – 2 
+| team2=[[FC Groningen]]
+| goals1=[[Youness Mokhtar|Mokhtar]] {{goal|22}}
+| goals2=[[Género Zeefuik|Zeefuik]] {{goal|84}} <br />[[Michael de Leeuw|de Leeuw]] {{goal|88}}
+| location=[[Zwolle]]
+| stadium=[[IJsseldelta Stadion]]
+| attendance=9.835
+| referee=[[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/421737-groningen-wint-na-late-treffers.html Verslag]}}
+{{footballbox2
+| date=22 september 2012
+| time=19:45
+| team1=[[RKC Waalwijk]]
+| score=1 – 1 
+| team2=[[VVV-Venlo]]
+| goals1=[[Teddy Chevalier|Chevalier]] {{goal|56}}
+| goals2=[[Marcel Seip|Seip]] {{goal|6}}
+| location=[[Waalwijk (plaats)|Waalwijk]]
+| stadium=[[Mandemakers Stadion]]
+| attendance=6.000
+| referee=[[Dennis Higler|Higler]] 
+| report=[https://nos.nl/artikel/421757-rkc-waalwijk-en-vvv-in-evenwicht.html Verslag]}}
+{{footballbox2
+| date=22 september 2012
+| time=19:45
+| team1=[[SBV Vitesse|Vitesse]]
+| score=1 – 1
+| team2=[[Heracles Almelo]]
+| goals1=[[Wilfried Bony|Bony]] {{goal|73|pen.}}
+| goals2=[[Ninos Gouriye|Gouriye]] {{goal|48}}
+| location=[[Arnhem]]
+| stadium=[[GelreDome]]
+| attendance=17.003
+| referee=[[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/421756-vitesse-laat-koppositie-liggen.html Verslag]}}
+{{footballbox2
+| date=22 september 2012
+| time=20:45
+| team1=[[N.E.C.]]
+| score=0 – 0
+| team2=[[Willem II (voetbalclub)|Willem II]]
+| goals1=[[Kevin Conboy|Conboy]] {{rode kaart|0|88}}
+| goals2=
+| location=[[Nijmegen]]
+| stadium=[[Goffertstadion]]
+| attendance=[[Jochem Kamphuis|Kamphuis]]
+| referee=11.125
+| report=[https://nos.nl/artikel/421771-willem-ii-pakt-punt-in-nijmegen.html Verslag]}}
+{{footballbox2
+| date=23 september 2012
+| time=12:30
+| team1=[[ADO Den Haag]]
+| score=1 – 1
+| team2=[[AFC Ajax|Ajax]]
+| goals1=[[Tom Beugelsdijk|Beugelsdijk]] {{goal|14}}
+| goals2=[[Ryan Babel|Babel]] {{goal|62}} 
+| location=[[Den Haag]]
+| stadium=[[Kyocera Stadion]]
+| attendance=14.009
+| referee=[[Danny Makkelie]]
+| report=[https://nos.nl/artikel/421888-ajax-morst-punten-tegen-ado.html Verslag]}}
+{{footballbox2
+| date=23 september 2012
+| time=14:30
+| team1=[[NAC Breda]]
+| score=2 – 1
+| team2=[[AZ (voetbalclub)|AZ]]
+| goals1=[[Kees Luijckx|Luijckx]] {{goal|67}} <br />[[Sepp De Roover|De Roover]] {{goal|73}}
+| goals2=[[Adam Maher|Maher]] {{goal|35}}
+| location=[[Breda (stad)|Breda]]
+| stadium=[[Rat Verlegh Stadion]]
+| attendance=17.900
+| referee=[[Eric Braamhaar|Braamhaar]]
+| report=[https://nos.nl/artikel/421929-honderdjarig-nac-te-sterk-voor-az.html Verslag]}}
+{{footballbox2
+| date=23 september 2012
+| time=14:30
+| team1=[[FC Twente]]
+| score=1 – 0
+| team2=[[sc Heerenveen]]
+| goals1=[[Dušan Tadić|Tadić]] {{goal|59|pen.}}
+| goals2=
+| location=[[Enschede]]
+| stadium=[[De Grolsch Veste]]
+| attendance=29.200
+| referee=[[Serdar Gözübüyük|Gözübüyük]]
+| report=[https://nos.nl/artikel/421928-twente-wint-ook-van-heerenveen.html Verslag]}}
+{{footballbox2
+| date=23 september 2012
+| time=16:30
+| team1=[[PSV (voetbalclub)|PSV]]
+| score=3 – 0
+| team2=[[Feyenoord]]
+| goals1=[[Ola Toivonen|Toivonen]] {{goal|63}} <br />[[Georginio Wijnaldum|Wijnaldum]] {{goal|73}} <br />[[Luciano Narsingh|Narsingh]] {{goal|77}}
+| goals2=
+| location=[[Eindhoven]]
+| stadium=[[Philips Stadion]]
+| attendance=34.600
+| referee=[[Richard Liesveld|Liesveld]] 
+| report=[https://nos.nl/artikel/421970-psv-boekt-ruime-zege-op-feyenoord.html Verslag]}}
+----
+
+== Speelronde 7 ==
+{{footballbox2
+| date=29 september 2012
+| time=18:45
+| team1=[[sc Heerenveen]]
+| score=2 – 0
+| team2=[[NAC Breda]]
+| goals1=[[Alfreð Finnbogason|Finnbogason]] {{goal|9}} <br />[[Daniël de Ridder|de Ridder]] {{goal|40}}
+| goals2=
+| location=[[Heerenveen (plaats)|Heerenveen]]
+| stadium=[[Abe Lenstra Stadion]]
+| attendance=24.500
+| referee=[[Tom van Sichem|van Sichem]] 
+| report=[https://nos.nl/artikel/424110-eerste-competitiezege-heerenveen.html Verslag]}}
+{{footballbox2
+| date=29 september 2012
+| time=19:45
+| team1=[[Feyenoord]]
+| score=5 – 1
+| team2=[[N.E.C.]]
+| goals1=[[Graziano Pellè|Pellè]] {{goal|16||44}} <br />[[Lex Immers|Immers]] {{goal|47|pen.|63||85}}
+| goals2=[[Søren Rieks|Rieks]] {{goal|49}}
+| location=[[Rotterdam]]
+| stadium=[[Stadion Feijenoord]]
+| attendance=42.000
+| referee=[[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/424121-feyenoord-weer-te-sterk-voor-nec.html Verslag]}}
+{{footballbox2
+| date=29 september 2012
+| time=19:45
+| team1=[[FC Utrecht]]
+| score=1 – 2
+| team2=[[SBV Vitesse|Vitesse]]
+| goals1=[[Jacob Mulenga|Mulenga]] {{goal|71}}
+| goals2=[[Marco van Ginkel|van Ginkel]] {{goal|55}} <br />[[Wilfried Bony|Bony]] {{goal|60}}
+| location=[[Utrecht (stad)|Utrecht]]
+| stadium=[[Stadion Galgenwaard]]
+| attendance=15.278
+| referee=[[Pol van Boekel|van Boekel]]
+| report=[https://nos.nl/artikel/424123-vitesse-behoudt-tweede-plaats.html Verslag]}}
+{{footballbox2
+| date=29 september 2012
+| time=19:45
+| team1=[[Heracles Almelo]]
+| score=3 – 3
+| team2=[[ADO Den Haag]]
+| goals1=[[Willie Overtoom|Overtoom]] {{goal|20|pen.|29|pen.}} <br />[[Ninos Gouriye|Gouriye]] {{goal|32}}
+| goals2=[[Lerin Duarte|Duarte]] {{goal|12|e.d.}} <br />[[Danny Holla|Holla]] {{goal|24|pen.|73}}
+| location=[[Almelo]]
+| stadium=[[Polman Stadion]]
+| attendance=8.295
+| referee={{BE-VLAG}} [[Christof Dierick|Dierick]]
+| report=[https://nos.nl/artikel/424124-heracles-en-ado-vermaken-publiek.html Verslag]}}
+{{footballbox2
+| date=29 september 2012
+| time=20:45
+| team1=[[AFC Ajax|Ajax]]
+| score=1 – 0
+| team2=[[FC Twente]]
+| goals1=[[Christian Eriksen|Eriksen]] {{goal|68}}
+| goals2=
+| location=[[Amsterdam]]
+| stadium=[[Amsterdam ArenA]]
+| attendance=50.772
+| referee=[[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/424141-ajax-klopt-twente-in-pover-duel.html Verslag]}}
+{{footballbox2
+| date=30 september 2012
+| time=12:30
+| team1=[[AZ (voetbalclub)|AZ]]
+| score=3 – 3
+| team2=[[RKC Waalwijk]]
+| goals1=[[Viktor Elm|Elm]] {{goal|5}} <br />[[Jozy Altidore|Altidore]] {{goal|24}} <br />[[Adam Maher|Maher]] {{goal|86}}
+| goals2=[[Teddy Chevalier|Chevalier]] {{goal|16}} <br />[[Frank van Mosselveld|van Mosselveld]] {{goal|27}} <br />[[Henrico Drost|Drost]] {{goal|47}}
+| location=[[Alkmaar]]
+| stadium=[[AFAS Stadion]]
+| attendance=15.830
+| referee=[[Kevin Blom|Blom]]
+| report=[https://nos.nl/artikel/424257-zes-goals-geen-winnaar-bij-azrkc.html Verslag]}}
+{{footballbox2
+| date=30 september 2012
+| time=14:30
+| team1=[[FC Groningen]]
+| score=3 – 2
+| team2=[[Roda JC Kerkrade]]
+| goals1=[[Michael de Leeuw|de Leeuw]] {{goal|17||53||90+3}}
+| goals2=[[Tamás Kádár|Kádár]] {{rode kaart|0|18}} <br />[[Mark-Jan Fledderus|Fledderus]] {{goal|45}} <br />[[Amin Affane|Affane]] {{goal|78}}
+| location=[[Groningen (stad)|Groningen]]
+| stadium=[[Euroborg]]
+| attendance=21.000
+| referee=[[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[https://nos.nl/artikel/424305-groningen-op-valreep-langs-roda.html Verslag]}}
+{{footballbox2
+| date=30 september 2012
+| time=14:30
+| team1=[[Willem II (voetbalclub)|Willem II]]
+| score=0 – 1
+| team2=[[PEC Zwolle]]
+| goals1=
+| goals2=[[Bart van Hintum|van Hintum]] {{goal|47}}
+| location=[[Tilburg]]
+| stadium=[[Koning Willem II Stadion]]
+| attendance=11.300
+| referee=[[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/424304-zwolle-klopt-willem-ii-in-tilburg.html Verslag]}}
+{{footballbox2
+| date=30 september 2012
+| time=16:30
+| team1=[[VVV-Venlo]]
+| score=0 – 6
+| team2=[[PSV (voetbalclub)|PSV]]
+| goals1=[[Uche Nwofor|Nwofor]] {{rode kaart|2|7|65}}
+| goals2=[[Dries Mertens|Mertens]] {{goal|23||35||79}} <br />[[Jürgen Locadia|Locadia]] {{goal|75||82||86}}
+| location=[[Venlo (stad)|Venlo]]
+| stadium=[[Seacon Stadion - De Koel -]]
+| attendance=7.000
+| referee=[[Eric Braamhaar|Braamhaar]]
+| report=[https://nos.nl/artikel/424347-psv-haalt-flink-uit-bij-vvvvenlo.html Verslag]}}
+----
+
+== Speelronde 8 ==
+{{footballbox2
+| date=5 oktober 2012
+| time=20:00
+| team1=[[N.E.C.]]
+| score=1 – 1
+| team2=[[ADO Den Haag]]
+| goals1=[[Leroy George|George]] {{goal|47}} 
+| goals2=[[Mike van Duinen|van Duinen]] {{goal|58}}
+| location=[[Nijmegen]]
+| stadium=[[Goffertstadion]]
+| attendance=10.875
+| referee=[[Ed Janssen|Janssen]]
+| report=[https://nos.nl/artikel/426317-nec-en-ado-den-haag-in-evenwicht.html Verslag]}}
+{{footballbox2
+| date=6 oktober 2012
+| time=18:45
+| team1=[[Willem II (voetbalclub)|Willem II]]
+| score=1 – 0
+| team2=[[RKC Waalwijk]]
+| goals1=[[Aurélien Joachim|Joachim]] {{goal|55}}
+| goals2=
+| location=[[Tilburg]]
+| stadium=[[Koning Willem II Stadion]]
+| attendance=10.000
+| referee=[[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/426611-eerste-overwinning-voor-willem-ii.html Verslag]}}
+{{footballbox2
+| date=6 oktober 2012
+| time=19:45
+| team1=[[PEC Zwolle]]
+| score=0 – 3
+| team2=[[Heracles Almelo]]
+| goals1=
+| goals2=[[Samuel Armenteros|Armenteros]] {{goal|14}} <br />[[Ninos Gouriye|Gouriye]] {{goal|68||81}}
+| location=[[Zwolle]]
+| stadium=[[IJsseldelta Stadion]]
+| attendance=11.200
+| referee=[[Dennis Higler|Higler]]
+| report=[https://nos.nl/artikel/426627-verdiende-zege-heracles-in-zwolle.html Verslag]}}
+{{footballbox2
+| date=6 oktober 2012
+| time=19:45
+| team1=[[SBV Vitesse|Vitesse]]
+| score=3 – 3
+| team2=[[sc Heerenveen]]
+| goals1=[[Wilfried Bony|Bony]] {{goal|53||70||79|pen.}}
+| goals2=[[Alfreð Finnbogason|Finnbogason]] {{goal|36||63}} <br />[[Sven Kums|Kums]] {{goal|74}} <br />[[Arnold Kruiswijk|Kruiswijk]] {{rode kaart|2|33|78}}
+| location=[[Arnhem]]
+| stadium=[[GelreDome]]
+| attendance=17.011
+| referee=[[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/426628-arnhems-spektakel-zonder-winnaar.html Verslag]}}
+{{footballbox2 
+| date=6 oktober 2012
+| time=20:45
+| team1=[[Roda JC Kerkrade]]
+| score=3 – 0
+| team2=[[VVV-Venlo]]
+| goals1=[[Sanharib Malki Sabah|Malki]] {{goal|33||71}} <br />[[Mark-Jan Fledderus|Fledderus]] {{goal|54}}
+| goals2=
+| location=[[Kerkrade (plaats)|Kerkrade]]
+| stadium=[[Parkstad Limburg Stadion]]
+| attendance=12.464
+| referee=[[Tom van Sichem|van Sichem]]
+| report=[https://nos.nl/artikel/426651-ruime-zege-roda-jc-op-vvvvenlo.html Verslag]}}
+{{footballbox2
+| date=7 oktober 2012
+| time=12:30
+| team1=[[AFC Ajax|Ajax]]
+| score=1 – 1
+| team2=[[FC Utrecht]]
+| goals1=[[Ryan Babel|Babel]] {{goal|6}}
+| goals2=[[Fabian Sporkslede|Sporkslede]] {{goal|51|e.d.}}
+| location=[[Amsterdam]]
+| stadium=[[Amsterdam ArenA]]
+| attendance=48.836
+| referee=[[Jan Wegereef|Wegereef]] 
+| report=[https://nos.nl/artikel/426776-fc-utrecht-pakt-punt-bij-ajax.html Verslag]}}
+{{footballbox2
+| date=7 oktober 2012
+| time=14:30
+| team1=[[FC Groningen]]
+| score=2 – 2
+| team2=[[Feyenoord]]
+| goals1=[[Leandro Bacuna|Bacuna]] {{goal|14}} <br />[[Virgil van Dijk|van Dijk]] {{goal|45+3}}
+| goals2=[[Sekou Cissé|Cissé]] {{goal|9}} <br />[[Terence Kongolo|Kongolo]] {{rode kaart|2|13|26}} <br />[[Bruno Martins Indi|Martins Indi]] {{goal|90}}
+| location=[[Groningen (stad)|Groningen]]
+| stadium=[[Euroborg]]
+| attendance=22.174
+| referee=[[Serdar Gözübüyük|Gözübüyük]]
+| report=[https://nos.nl/artikel/426821-tiental-feyenoord-pakt-een-punt.html Verslag]}}
+{{footballbox2
+| date=7 oktober 2012
+| time=14:30
+| team1=[[PSV (voetbalclub)|PSV]]
+| score=4 – 0
+| team2=[[NAC Breda]]
+| goals1=[[Jeremain Lens|Lens]] {{goal|24}} <br />[[Ola Toivonen|Toivonen]] {{goal|45+1}} <br />[[Mark van Bommel|van Bommel]] {{goal|56}} <br />[[Georginio Wijnaldum|Wijnaldum]] {{goal|86}}
+| goals2=
+| location=[[Eindhoven]]
+| stadium=[[Philips Stadion]]
+| attendance=32.000
+| referee=[[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/426826-psv-zet-nac-breda-simpel-opzij.html Verslag]}}
+{{footballbox2
+| date=7 oktober 2012
+| time=16:30
+| team1=[[FC Twente]]
+| score=3 – 0
+| team2=[[AZ (voetbalclub)|AZ]]
+| goals1=[[Nacer Chadli|Chadli]] {{goal|20}} <br />[[Dušan Tadić|Tadić]] {{goal|60|pen.}} <br />[[Luc Castaignos|Castaignos]] {{goal|62}}
+| goals2=[[Adam Maher|Maher]] {{rode kaart|0|51}} <br />[[Jozy Altidore|Altidore]] {{rode kaart|2|52|52}}
+| location=[[Enschede]]
+| stadium=[[De Grolsch Veste]]
+| attendance=29.500
+| referee=[[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/426871-twente-simpel-langs-negen-man-az.html Verslag]}}
+----
+
+== Speelronde 9 ==
+{{footballbox2
+| date=20 oktober 2012
+| time=18:45
+| team1=[[Heracles Almelo]]
+| score=3 – 3
+| team2=[[AFC Ajax|Ajax]]
+| goals1=[[Mike te Wierik|te Wierik]] {{goal|61}} <br />[[Thomas Bruns|Bruns]] {{goal|80}} <br />[[Luís Pedro|Pedro]] {{goal|90}}
+| goals2=[[Ben Rienstra|Rienstra]] {{goal|10|e.d.}} <br />[[Lasse Schöne|Schöne]] {{goal|25}} <br />[[Tobias Sana|Sana]] {{goal|62}}
+| location=[[Almelo]]
+| stadium=[[Polman Stadion]]
+| attendance=8.500
+| referee=[[Kevin Blom|Blom]]
+| report=[https://nos.nl/artikel/431544-ajax-morst-ook-punten-in-almelo.html Verslag]}}
+{{footballbox2
+| date=20 oktober 2012
+| time=19:45
+| team1=[[NAC Breda]]
+| score=0 – 3
+| team2=[[SBV Vitesse|Vitesse]]
+| goals1=
+| goals2=[[Jonathan Reis|Reis]] {{goal|32}} <br />[[Wilfried Bony|Bony]] {{goal|56||68}}
+| location=[[Breda (stad)|Breda]]
+| stadium=[[Rat Verlegh Stadion]]
+| attendance=17.500
+| referee=[[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/431563-vitesse-laat-nac-breda-kansloos.html Verslag]}}
+{{footballbox2
+| date=20 oktober 2012
+| time=19:45
+| team1=[[PSV (voetbalclub)|PSV]]
+| score=3 – 2
+| team2=[[Willem II (voetbalclub)|Willem II]]
+| goals1=[[Kevin Strootman|Strootman]] {{goal|68||79}} <br />[[Tim Matavž|Matavž]] {{goal|82}}
+| goals2=[[Jens Podevijn|Podevijn]] {{goal|16}} <br />[[Niek Vossebelt|Vossebelt]] {{goal|23}}
+| location=[[Eindhoven]]
+| stadium=[[Philips Stadion]]
+| attendance=32.000
+| referee={{BE-VLAG}} [[Alexandre Boucaut|Boucaut]]
+| report=[https://nos.nl/artikel/431559-psv-ontsnapt-aan-puntenverlies.html Verslag]}}
+{{footballbox2
+| date=20 oktober 2012
+| time=19:45
+| team1=[[Roda JC Kerkrade]]
+| score=1 – 1
+| team2=[[FC Twente]]
+| goals1=[[Guus Hupperts|Hupperts]] {{goal|73}}
+| goals2=[[Luc Castaignos|Castaignos]] {{goal|68}}
+| location=[[Kerkrade (plaats)|Kerkrade]]
+| stadium=[[Parkstad Limburg Stadion]]
+| attendance=13.212
+| referee=[[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/431557-puntverlies-twente-bij-roda-jc.html Verslag]}}
+{{footballbox2
+| date=20 oktober 2012
+| time=20:45
+| team1=[[AZ (voetbalclub)|AZ]]
+| score=0 – 2
+| team2=[[N.E.C.]]
+| goals1=
+| goals2=[[Ryan Koolwijk|Koolwijk]] {{goal|15||17|pen.}}
+| location=[[Alkmaar]]
+| stadium=[[AFAS Stadion]]
+| attendance=16.378
+| referee=[[Dennis Higler|Higler]]
+| report=[https://nos.nl/artikel/431583-nec-beeindigt-thuisreeks-az.html Verslag]}}
+{{footballbox2
+| date=21 oktober 2012
+| time=12:30
+| team1=[[ADO Den Haag]]
+| score=1 – 2
+| team2=[[FC Utrecht]]
+| goals1=[[Danny Holla|Holla]] {{goal|16|pen.}}
+| goals2=[[Alexander Gerndt|Gerndt]] {{goal|22}} <br />[[Jacob Mulenga|Mulenga]] {{goal|40}}
+| location=[[Den Haag]]
+| stadium=[[Kyocera Stadion]]
+| attendance=9.889
+| referee=[[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/431693-fc-utrecht-boekt-zege-in-den-haag.html Verslag]}}
+{{footballbox2
+| date=21 oktober 2012
+| time=14:30
+| team1=[[sc Heerenveen]]
+| score=3 – 0
+| team2=[[FC Groningen]]
+| goals1=[[Rajiv van La Parra|van La Parra]] {{goal|61||83}} <br />[[Alfreð Finnbogason|Finnbogason]] {{goal|65|pen.}}
+| goals2=
+| location=[[Heerenveen (plaats)|Heerenveen]]
+| stadium=[[Abe Lenstra Stadion]]
+| attendance=26.000
+| referee=[[Pol van Boekel|van Boekel]]
+| report=[https://nos.nl/artikel/431741-heerenveen-thuis-langs-groningen.html Verslag]}}
+{{footballbox2
+| date=21 oktober 2012
+| time=14:30
+| team1=[[VVV-Venlo]]
+| score=2 – 3
+| team2=[[Feyenoord]]
+| goals1=[[Oğuzhan Türk|Türk]] {{goal|18}} <br />[[Guus Joppen|Joppen]] {{goal|21}}
+| goals2=[[Lex Immers|Immers]] {{goal|45+2|pen.}} <br />[[Wesley Verhoek|Verhoek]] {{goal|47}} <br />[[Graziano Pellè|Pellè]] {{goal|64}}
+| location=[[Venlo (stad)|Venlo]]
+| stadium=[[Seacon Stadion - De Koel -]]
+| attendance=7.000
+| referee=[[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/431751-moeizame-zege-feyenoord-op-vvv.html Verslag]}}
+{{footballbox2
+| date=21 oktober 2012
+| time=16:30
+| team1=[[RKC Waalwijk]]
+| score=1 – 2
+| team2=[[PEC Zwolle]]
+| goals1=[[Teddy Chevalier|Chevalier]] {{goal|88}}
+| goals2=[[Fred Benson|Benson]] {{goal|5}} <br />[[Ronnie Reniers|Reniers]] {{goal|62}}
+| location=[[Waalwijk (plaats)|Waalwijk]]
+| stadium=[[Mandemakers Stadion]]
+| attendance=6.000
+| referee=[[Jochem Kamphuis|Kamphuis]]
+| report=[https://nos.nl/artikel/431795-pec-zwolle-wint-uit-van-matig-rkc.html Verslag]}}
+----
+
+== Speelronde 10 ==
+{{footballbox2
+| date=26 oktober 2012
+| time=20:00
+| team1=[[FC Utrecht]]
+| score=1 – 0
+| team2=[[FC Groningen]]
+| goals1=[[Nana Asare|Asare]] {{goal|58}}
+| goals2=
+| location=[[Utrecht (stad)|Utrecht]]
+| stadium=[[Stadion Galgenwaard]]
+| attendance=17.214
+| referee=[[Eric Braamhaar|Braamhaar]]
+| report=[https://nos.nl/artikel/433774-utrecht-moeizaam-langs-groningen.html Verslag]}}
+{{footballbox2
+| date=27 oktober 2012
+| time=18:45
+| team1=[[ADO Den Haag]]
+| score=2 – 0
+| team2=[[Willem II (voetbalclub)|Willem II]]
+| goals1=[[Danny Holla|Holla]] {{goal|62|pen.}} <br />[[Mike van Duinen|van Duinen]] {{goal|88}}
+| goals2=[[Jordens Peters|Peters]] {{rode kaart|0|61}}
+| location=[[Den Haag]]
+| stadium=[[Kyocera Stadion]]
+| attendance=11.000
+| referee=[[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[https://nos.nl/artikel/434033-matig-ado-verslaat-zwak-willem-ii.html Verslag]}}
+{{footballbox2
+| date=27 oktober 2012
+| time=19:45
+| team1=[[N.E.C.]]
+| score=0 – 0
+| team2=[[Roda JC Kerkrade]]
+| goals1=[[Kevin Conboy|Conboy]] {{rode kaart|0|66}}
+| goals2=
+| location=[[Nijmegen]]
+| stadium=[[Goffertstadion]]
+| attendance=11.750
+| referee=[[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/434053-eerste-punt-roda-jc-buitenshuis.html Verslag]}}
+{{footballbox2
+| date=27 oktober 2012
+| time=20:45
+| team1=[[VVV-Venlo]]
+| score=1 – 4
+| team2=[[NAC Breda]]
+| goals1=[[Uche Nwofor|Nwofor]] {{goal|31}}
+| goals2=[[Kees Luijckx|Luijckx]] {{goal|8}} <br />[[Elson Hooi|Hooi]] {{goal|28}} <br />[[Danny Verbeek|Verbeek]] {{goal|39}} <br />[[Anthony Lurling|Lurling]] {{goal|45}}
+| location=[[Venlo (stad)|Venlo]]
+| stadium=[[Seacon Stadion - De Koel -]]
+| attendance=7.000
+| referee=[[Kevin Blom|Blom]]
+| report=[https://nos.nl/artikel/434072-nac-breda-zet-vvv-simpel-opzij.html Verslag]}}
+{{footballbox2
+| date=28 oktober 2012
+| time=12:30
+| team1=[[Feyenoord]]
+| score=2 – 2
+| team2=[[AFC Ajax|Ajax]]
+| goals1=[[Jean-Paul Boëtius|Boëtius]] {{goal|23}} <br />[[Graziano Pellè|Pellè]] {{goal|90}}
+| goals2=[[Christian Eriksen|Eriksen]] {{goal|12}} <br />[[Siem de Jong|de Jong]] {{goal|48}} <br />[[Niklas Moisander|Moisander]] {{rode kaart|2|16|75}}
+| location=[[Rotterdam]]
+| stadium=[[Stadion Feijenoord]]
+| attendance=45.000
+| referee=[[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/434188-feyenoord-op-valreep-naast-ajax.html Verslag]}}
+{{footballbox2
+| date=28 oktober 2012
+| time=14:30
+| team1=[[RKC Waalwijk]]
+| score=0 – 1
+| team2=[[FC Twente]]
+| goals1=
+| goals2=[[Dušan Tadić|Tadić]] {{goal|40}}
+| location=[[Waalwijk (plaats)|Waalwijk]]
+| stadium=[[Mandemakers Stadion]]
+| attendance=6.000
+| referee=[[Tom van Sichem|van Sichem]]
+| report=[https://nos.nl/artikel/434233-twente-klopt-rkc-in-matig-duel.html Verslag]}}
+{{footballbox2
+| date=28 oktober 2012
+| time=14:30
+| team1=[[Heracles Almelo]]
+| score=6 – 3
+| team2=[[sc Heerenveen]]
+| goals1=[[Ninos Gouriye|Gouriye]] {{goal|17||57||68}} <br />[[Samuel Armenteros|Armenteros]] {{goal|45+1}} <br />[[Everton Ramos da Silva|Everton]] {{goal|48}} <br />[[Thomas Bruns|Bruns]] {{goal|90+3}}
+| goals2=[[Filip Đuričić|Đuričić]] {{goal|4}} <br />[[Alfreð Finnbogason|Finnbogason]] {{goal|64||80}}
+| location=[[Almelo]]
+| stadium=[[Polman Stadion]]
+| attendance=8.303
+| referee=[[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/434236-heracles-wint-doelpuntenfestijn.html Verslag]}}
+{{footballbox2
+| date=28 oktober 2012
+| time=14:30
+| team1=[[PEC Zwolle]]
+| score=1 – 2
+| team2=[[PSV (voetbalclub)|PSV]]
+| goals1=[[Joey van den Berg|van den Berg]] {{goal|54}}
+| goals2=[[Timothy Derijck|Derijck]] {{goal|75}} <br />[[Joey van den Berg|van den Berg]] {{goal|79|e.d.}}
+| location=[[Zwolle]]
+| stadium=[[IJsseldelta Stadion]]
+| attendance=11.324
+| referee=[[Ed Janssen|Janssen]]
+| report=[https://nos.nl/artikel/434235-psv-pas-laat-voorbij-pec-zwolle.html Verslag]}}
+{{footballbox2
+| date=28 oktober 2012
+| time=16:30
+| team1=[[SBV Vitesse|Vitesse]]
+| score=1 – 2
+| team2=[[AZ (voetbalclub)|AZ]]
+| goals1=[[Marco van Ginkel|van Ginkel]] {{goal|72}}
+| goals2=[[Roy Beerens|Beerens]] {{goal|39}} <br />[[Jóhann Berg Guðmundsson|Guðmundsson]] {{goal|88}}
+| location=[[Arnhem]]
+| stadium=[[GelreDome]]
+| attendance=18.035
+| referee=[[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/434281-vitesse-lijdt-eerste-nederlaag.html Verslag]}}
+----
+
+== Speelronde 11 ==
+{{footballbox2
+| date=2 november 2012
+| time=20:00
+| team1=[[Roda JC Kerkrade]]
+| score=0 – 0
+| team2=[[ADO Den Haag]]
+| goals1=
+| goals2=
+| location=[[Kerkrade (plaats)|Kerkrade]]
+| stadium=[[Parkstad Limburg Stadion]]
+| attendance=11.917
+| referee=[[Jan Wegereef|Wegereef]]  
+| report=[https://nos.nl/artikel/436291-remise-roda-en-ado-in-pover-duel.html Verslag]}}
+{{footballbox2
+| date=3 november 2012
+| time=18:45
+| team1=[[AFC Ajax|Ajax]]
+| score=0 – 2
+| team2=[[SBV Vitesse|Vitesse]]
+| goals1=
+| goals2=[[Wilfried Bony|Bony]] {{goal|38||46}}
+| location=[[Amsterdam]]
+| stadium=[[Amsterdam ArenA]]
+| attendance=50.965
+| referee=[[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/436547-vitesse-wint-ook-in-arena.html Verslag]}}
+{{footballbox2
+| date=3 november 2012
+| time=19:45
+| team1=[[Willem II (voetbalclub)|Willem II]]
+| score=1 – 5
+| team2=[[FC Utrecht]]
+| goals1=[[Jacob Mulenga|Mulenga]] {{goal|38|e.d.}}
+| goals2=[[Cedric van der Gun|van der Gun]] {{goal|13}} <br />[[Jacob Mulenga|Mulenga]] {{goal|44||84}} <br />[[Alexander Gerndt|Gerndt]] {{goal|63||75}}
+| location=[[Tilburg]]
+| stadium=[[Koning Willem II Stadion]]
+| attendance=10.750
+| referee=[[Kevin Blom|Blom]] 
+| report=[https://nos.nl/artikel/436570-utrecht-haalt-uit-in-tilburg.html Verslag]}}
+{{footballbox2
+| date=3 november 2012
+| time=20:45
+| team1=[[PSV (voetbalclub)|PSV]]
+| score=4 – 0
+| team2=[[Heracles Almelo]]
+| goals1=[[Dries Mertens|Mertens]] {{goal|19}} <br />[[Luciano Narsingh|Narsingh]] {{goal|36}} <br />[[Kevin Strootman|Strootman]] {{goal|75}} <br />[[Tim Matavž|Matavž]] {{goal|81}} 
+| goals2=[[Kwame Quansah|Quansah]] {{rode kaart|2|46|76}}
+| location=[[Eindhoven]]
+| stadium=[[Philips Stadion]]
+| attendance=33.000
+| referee=[[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/436584-psv-zet-heracles-simpel-opzij.html Verslag]}}
+{{footballbox2
+| date=4 november 2012
+| time=12:30
+| team1=[[FC Groningen]]
+| score=1 – 2
+| team2=[[N.E.C.]]
+| goals1=[[Michael de Leeuw|de Leeuw]] {{goal|11}}
+| goals2=[[Victor Pálsson|Pálsson]] {{goal|65}} <br />[[Geert Arend Roorda|Roorda]] {{goal|90}}
+| location=[[Groningen (stad)|Groningen]]
+| stadium=[[Euroborg]]
+| attendance=21.000
+| referee=[[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/436712-nec-boekt-ook-zege-in-groningen.html Verslag]}}
+{{footballbox2
+| date=4 november 2012
+| time=14:30
+| team1=[[FC Twente]]
+| score=3 – 0
+| team2=[[Feyenoord]]
+| goals1=[[Nacer Chadli|Chadli]] {{goal|9}} <br />[[Luc Castaignos|Castaignos]] {{goal|17}} <br />[[Dušan Tadić|Tadić]] {{goal|78}}
+| goals2=
+| location=[[Enschede]]
+| stadium=[[De Grolsch Veste]]
+| attendance=30.000
+| referee=[[Pieter Vink|Vink]] 
+| report=[https://nos.nl/artikel/436747-twente-geeft-feyenoord-geen-kans.html Verslag]}}
+{{footballbox2
+| date=4 november 2012
+| time=14:30
+| team1=[[AZ (voetbalclub)|AZ]]
+| score=1 – 2
+| team2=[[VVV-Venlo]]
+| goals1=[[Erik Falkenburg|Falkenburg]] {{goal|87}}
+| goals2=[[Barry Maguire|Maguire]] {{goal|79}} <br />[[Aleksandar Radosavljevič|Radosavljevič]] {{goal|90+4}}
+| location=[[Alkmaar]]
+| stadium=[[AFAS Stadion]]
+| attendance=16.184
+| referee=[[Tom van Sichem|van Sichem]]
+| report=[https://nos.nl/artikel/436753-az-buigt-in-extra-tijd-voor-vvv.html Verslag]}}
+{{footballbox2
+| date=4 november 2012
+| time=14:30
+| team1=[[sc Heerenveen]]
+| score=2 – 1
+| team2=[[PEC Zwolle]]
+| goals1=[[Alfreð Finnbogason|Finnbogason]] {{goal|36}} <br />[[Daniël de Ridder|de Ridder]] {{goal|71}}
+| goals2=[[Joey van den Berg|van den Berg]] {{goal|87|pen.}}
+| location=[[Heerenveen (plaats)|Heerenveen]]
+| stadium=[[Abe Lenstra Stadion]]
+| attendance=25.100
+| referee={{BE-VLAG}} [[Luc Wouters|Wouters]]
+| report=[https://nos.nl/artikel/436749-heerenveen-is-pec-zwolle-de-baas Verslag]}}
+{{footballbox2
+| date=4 november 2012
+| time=16:30
+| team1=[[NAC Breda]]
+| score=2 – 1
+| team2=[[RKC Waalwijk]]
+| goals1=[[Danny Verbeek|Verbeek]] {{goal|24}} <br />[[Nemanja Gudelj|Gudelj]] {{goal|45}}
+| goals2=[[Teddy Chevalier|Chevalier]] {{goal|2}}
+| location=[[Breda (stad)|Breda]]
+| stadium=[[Rat Verlegh Stadion]]
+| attendance=
+| referee=[[Pol van Boekel|van Boekel]]
+| report=[https://nos.nl/artikel/436791-progressie-nac-door-zege-op-rkc.html Verslag]}}
+----
+
+== Speelronde 12 ==
+{{footballbox2
+| date=9 november 2012
+| time=20:45
+| team1=[[NAC Breda]]
+| score=0 – 1
+| team2=[[FC Groningen]]
+| goals1=
+| goals2=[[Michael de Leeuw|de Leeuw]] {{goal|81}}
+| location=[[Breda (stad)|Breda]]
+| stadium=[[Rat Verlegh Stadion]]
+| attendance=17.150
+| referee=[[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/438961-groningen-klopt-nac-in-matig-duel.html Verslag]}}
+{{footballbox2
+| date=10 november 2012
+| time=18:45
+| team1=[[RKC Waalwijk]]
+| score=4 – 0
+| team2=[[FC Utrecht]]
+| goals1=[[Teddy Chevalier|Chevalier]] {{goal|5}} <br />[[Florian Jozefzoon|Jozefzoon]] {{goal|74}} <br />[[Imad Najah|Najah]] {{goal|76}} <br />[[Sander Duits|Duits]] {{goal|83}} 
+| goals2=
+| location=[[Waalwijk (plaats)|Waalwijk]]
+| stadium=[[Mandemakers Stadion]]
+| attendance=6.000
+| referee=[[Reinold Wiedemeijer|Wiedemeijer]] 
+| report=[https://nos.nl/artikel/439217-pak-slaag-utrecht-bij-rkc.html Verslag]}}
+{{footballbox2
+| date=10 november 2012
+| time=19:45
+| team1=[[ADO Den Haag]]
+| score=2 – 2
+| team2=[[AZ (voetbalclub)|AZ]]
+| goals1=[[Charlton Vicento|Vicento]] {{goal|34}} <br />[[Danny Holla|Holla]] {{goal|47|pen.}}
+| goals2=[[Erik Falkenburg|Falkenburg]] {{goal|22}} <br />[[Jozy Altidore|Altidore]] {{goal|64}}
+| location=[[Den Haag]]
+| stadium=[[Kyocera Stadion]]
+| attendance=11.000
+| referee=[[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/439234-ado-pakt-thuis-punt-tegen-az.html Verslag]}}
+{{footballbox2
+| date=10 november 2012
+| time=19:45
+| team1=[[VVV-Venlo]]
+| score=4 – 1
+| team2=[[Willem II (voetbalclub)|Willem II]]
+| goals1=[[Marcel Seip|Seip]] {{goal|27}} <br />[[Robert Cullen|Cullen]] {{goal|47}} <br />[[Bryan Linssen|Linssen]] {{goal|53}} <br />[[Oğuzhan Türk|Türk]] {{goal|72}}
+| goals2=[[Virgil Misidjan|Misidjan]] {{goal|74}}
+| location=[[Venlo (stad)|Venlo]]
+| stadium=[[Seacon Stadion - De Koel -]]
+| attendance=7.400
+| referee=[[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/439237-vvv-sterkste-in-degradatieduel.html Verslag]}}
+{{footballbox2
+| date=10 november 2012
+| time=20:45
+| team1=[[N.E.C.]]
+| score=3 – 2
+| team2=[[Heracles Almelo]]
+| goals1=[[Rick ten Voorde|ten Voorde]] {{goal|24||76}} <br />[[Leroy George|George]] {{goal|71}}
+| goals2=[[Samuel Armenteros|Armenteros]] {{goal|48||56}}
+| location=[[Nijmegen]]
+| stadium=[[Goffertstadion]]
+| attendance=12.000
+| referee=[[Jeroen Sanders|Sanders]] 
+| report=[https://nos.nl/artikel/439258-eerste-thuisoverwinning-nec.html Verslag] }}
+{{footballbox2
+| date=11 november 2012
+| time=12:30
+| team1=[[SBV Vitesse|Vitesse]]
+| score=0 – 0
+| team2=[[FC Twente]]
+| goals1=
+| goals2=
+| location=[[Arnhem]]
+| stadium=[[GelreDome]]
+| attendance=18.184
+| referee=[[Kevin Blom|Blom]]
+| report=[https://nos.nl/artikel/439370-fc-twente-niet-voorbij-vitesse.html Verslag]}}
+{{footballbox2
+| date=11 november 2012
+| time=14:30
+| team1=[[PEC Zwolle]]
+| score=2 – 4
+| team2=[[AFC Ajax|Ajax]]
+| goals1=[[Denni Avdić|Avdić]] {{goal|81}} <br />[[Jesper Drost|Drost]] {{goal|83}}
+| goals2=[[Toby Alderweireld|Alderweireld]] {{goal|12}} <br />[[Viktor Fischer|Fischer]] {{goal|32||48}} <br />[[Siem de Jong|de Jong]] {{goal|76}} 
+| location=[[Zwolle]]
+| stadium=[[IJsseldelta Stadion]]
+| attendance=11.324
+| referee=[[Dennis Higler|Higler]]
+| report=[https://nos.nl/artikel/439423-ajax-in-zwolle-simpel-langs-pec.html Verslag]}}
+{{footballbox2
+| date=11 november 2012
+| time=14:30
+| team1=[[Feyenoord]]
+| score=5 – 2
+| team2=[[Roda JC Kerkrade]]
+| goals1=[[Graziano Pellè|Pellè]] {{goal|1||25}} <br />[[Lex Immers|Immers]] {{goal|35}} <br />[[Jordy Clasie|Clasie]] {{goal|54}} <br />[[Daryl Janmaat|Janmaat]] {{goal|73}}
+| goals2=[[Sanharib Malki Sabah|Malki]] {{goal|12}} <br />[[Bart Biemans|Biemans]] {{goal|40}} {{rode kaart|0|52}}
+| location=[[Rotterdam]]
+| stadium=[[Stadion Feijenoord]]
+| attendance=45.000
+| referee=[[Eric Braamhaar|Braamhaar]]
+| report=[https://nos.nl/artikel/439429-pelle-loodst-feyenoord-langs-roda.html Verslag]}}
+{{footballbox2
+| date=11 november 2012
+| time=16:30
+| team1=[[PSV (voetbalclub)|PSV]]
+| score=5 – 1
+| team2=[[sc Heerenveen]]
+| goals1=[[Luciano Narsingh|Narsingh]] {{goal|23}} <br />[[Dries Mertens|Mertens]] {{goal|52}} <br />[[Georginio Wijnaldum|Wijnaldum]] {{goal|62}} <br />[[Tim Matavž|Matavž]] {{goal|83||86}}
+| goals2=[[Daniël de Ridder|de Ridder]] {{goal|6}}
+| location=[[Eindhoven]]
+| stadium=[[Philips Stadion]]
+| attendance=33.500
+| referee=[[Serdar Gözübüyük|Gözübüyük]]  
+| report=[https://nos.nl/artikel/439483-psv-na-winst-koploper.html Verslag]}}
+----
+
+== Speelronde 13 ==
+{{footballbox2
+| date=17 november 2012
+| time=18:45
+| team1=[[ADO Den Haag]]
+| score=1 – 6
+| team2=[[PSV (voetbalclub)|PSV]]
+| goals1=[[Charlton Vicento|Vicento]] {{goal|62}}
+| goals2=[[Luciano Narsingh|Narsingh]] {{goal|14}} <br />[[Kevin Strootman|Strootman]] {{goal|23}} <br />[[Dries Mertens|Mertens]] {{goal|33}} <br />[[Georginio Wijnaldum|Wijnaldum]] {{goal|53}} <br />[[Timothy Derijck|Derijck]] {{goal|72}} <br />[[Orlando Engelaar|Engelaar]] {{goal|81}}
+| location=[[Den Haag]]
+| stadium=[[Kyocera Stadion]]
+| attendance=10.129
+| referee=[[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/441759-psv-wint-overtuigend-bij-zwak-ado.html Verslag]}}
+{{footballbox2
+| date=17 november 2012
+| time=19:45
+| team1=[[sc Heerenveen]]
+| score=0 – 2
+| team2=[[RKC Waalwijk]]
+| goals1=
+| goals2=[[Florian Jozefzoon|Jozefzoon]] {{goal|7||60}}
+| location=[[Heerenveen (plaats)|Heerenveen]]
+| stadium=[[Abe Lenstra Stadion]]
+| attendance=25.000
+| referee=[[Ed Janssen|Janssen]]
+| report=[https://nos.nl/artikel/441781-rkc-pakt-de-punten-in-heerenveen.html Verslag]}}
+{{footballbox2
+| date=17 november 2012
+| time=19:45
+| team1=[[PEC Zwolle]]
+| score=2 – 0
+| team2=[[NAC Breda]]
+| goals1=[[Ronnie Reniers|Reniers]] {{goal|69}} <br />[[Denni Avdić|Avdić]] {{goal|79}}
+| goals2=
+| location=[[Zwolle]]
+| stadium=[[IJsseldelta Stadion]]
+| attendance=10.000
+| referee=[[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/441782-pec-zwolle-klopt-en-passeert-nac.html Verslag]}}
+{{footballbox2
+| date=17 november 2012
+| time=19:45
+| team1=[[AFC Ajax|Ajax]]
+| score=2 – 0
+| team2=[[VVV-Venlo]]
+| goals1=[[Derk Boerrigter|Boerrigter]] {{goal|47}} <br />[[Danny Hoesen|Hoesen]] {{goal|84}}
+| goals2=
+| location=[[Amsterdam]]
+| stadium=[[Amsterdam ArenA]]
+| attendance=49.395
+| referee=[[Serdar Gözübüyük|Gözübüyük]]
+| report=[https://nos.nl/artikel/441780-slordig-ajax-wint-van-vvvvenlo.html Verslag]}}
+{{footballbox2
+| date=17 november 2012
+| time=20:45
+| team1=[[FC Groningen]]
+| score=1 – 1
+| team2=[[AZ (voetbalclub)|AZ]]
+| goals1=[[Tim Sparv|Sparv]] {{goal|57}}
+| goals2=[[Adam Maher|Maher]] {{goal|72}}
+| location=[[Groningen (stad)|Groningen]]
+| stadium=[[Euroborg]]
+| attendance=21.045
+| referee=[[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/441799-remise-bij-leuke-groningenaz.html Verslag]}}
+{{footballbox2
+| date=18 november 2012
+| time=12:30
+| team1=[[SBV Vitesse|Vitesse]]
+| score=4 – 1
+| team2=[[N.E.C.]]
+| goals1=[[Wilfried Bony|Bony]] {{goal|11||80}} <br />[[Goeram Kasjia|Kasjia]] {{goal|47}} <br />[[Mike Havenaar|Havenaar]] {{goal|87}}
+| goals2=[[Melvin Platje|Platje]] {{goal|3}} <br />[[Victor Pálsson|Pálsson]] {{rode kaart|2|14|42}} <br />[[Rémy Amieux|Amieux]] {{rode kaart|2|25|82}} <br />[[Ryan Koolwijk|Koolwijk]] {{rode kaart|0|83}}
+| location=[[Arnhem]]
+| stadium=[[GelreDome]]
+| attendance=18.072
+| referee=[[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/441917-vitesse-bezorgt-nec-slechte-dag.html Verslag]}}
+{{footballbox2
+| date=18 november 2012
+| time=14:30
+| team1=[[Feyenoord]]
+| score=3 – 0
+| team2=[[Willem II (voetbalclub)|Willem II]]
+| goals1=[[Lex Immers|Immers]] {{goal|33}} <br />[[Graziano Pellè|Pellè]] {{goal|54||60}}
+| goals2=
+| location=[[Rotterdam]]
+| stadium=[[Stadion Feijenoord]]
+| attendance=45.000
+| referee={{BE-VLAG}} [[Sébastien Delferière|Delferière]]
+| report=[https://nos.nl/artikel/441968-feyenoord-simpel-langs-willem-ii.html Verslag]}}
+{{footballbox2
+| date=18 november 2012
+| time=14:30
+| team1=[[FC Utrecht]]
+| score=1 – 1
+| team2=[[FC Twente]]
+| goals1=[[Jacob Mulenga|Mulenga]] {{goal|17}}
+| goals2=[[Willem Janssen (voetballer)|Janssen]] {{goal|2}}
+| location=[[Utrecht (stad)|Utrecht]]
+| stadium=[[Stadion Galgenwaard]]
+| attendance=18.000
+| referee=[[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/441973-twente-loopt-averij-op-in-utrecht.html Verslag]}}
+{{footballbox2
+| date=18 november 2012
+| time=16:30
+| team1=[[Heracles Almelo]]
+| score=5 – 1
+| team2=[[Roda JC Kerkrade]]
+| goals1=[[Lerin Duarte|Duarte]] {{goal|15||37}} <br />[[Willie Overtoom|Overtoom]] {{goal|58|pen.}} <br />[[Geoffrey Castillion|Castillion]] {{goal|69}} <br />[[Samuel Armenteros|Armenteros]] {{goal|76}}
+| goals2=[[Sanharib Malki Sabah|Malki]] {{goal|33}} <br />[[Filip Kurto|Kurto]] {{rode kaart|0|56}}
+| location=[[Almelo]]
+| stadium=[[Polman Stadion]]
+| attendance=8.469
+| referee=[[Tom van Sichem|van Sichem]]
+| report=[https://nos.nl/artikel/442021-heracles-laat-roda-jc-kansloos.html Verslag]}}
+----
+
+== Speelronde 14 ==
+{{footballbox2
+| date=23 november 2012
+| time=20:00
+| team1=[[NAC Breda]]
+| score=0 – 3
+| team2=[[ADO Den Haag]]
+| goals1=[[Sepp De Roover|De Roover]] {{rode kaart|0|82}}
+| goals2=[[Tom Beugelsdijk|Beugelsdijk]] {{goal|59}} <br />[[Tjaronn Chery|Chery]] {{goal|74}} <br />[[Rydell Poepon|Poepon]] {{goal|83|pen.}}
+| location=[[Breda (stad)|Breda]]
+| stadium=[[Rat Verlegh Stadion]]
+| attendance=17.100
+| referee=[[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[https://nos.nl/artikel/444014-gudeljeffect-blijft-uit-bij-nac.html Verslag]}}
+{{footballbox2
+| date=24 november 2012
+| time=18:45
+| team1=[[N.E.C.]]
+| score=2 – 0
+| team2=[[FC Utrecht]]
+| goals1=[[Rick ten Voorde|ten Voorde]] {{goal|16}} <br />[[Melvin Platje|Platje]] {{goal|39}}
+| goals2=[[Dave Bulthuis|Bulthuis]] {{rode kaart|2|71|79}}
+| location=[[Nijmegen]]
+| stadium=[[Goffertstadion]]
+| attendance=12.350
+| referee=[[Björn Kuipers|Kuipers]] 
+| report=[https://nos.nl/artikel/444305-nec-straft-blunders-fc-utrecht-af.html Verslag]}}
+{{footballbox2
+| date=24 november 2012
+| time=19:45
+| team1=[[RKC Waalwijk]]
+| score=1 – 1
+| team2=[[FC Groningen]]
+| goals1=[[Ard van Peppen|van Peppen]] {{goal|79}}
+| goals2=[[Kees Kwakman|Kwakman]] {{goal|43}} <br />[[Michael de Leeuw|de Leeuw]] {{rode kaart|0|87}} 
+| location=[[Waalwijk (plaats)|Waalwijk]]
+| stadium=[[Mandemakers Stadion]]
+| attendance=6.000
+| referee=[[Maarten Ketting|Ketting]]
+| report=[https://nos.nl/artikel/444318-rkc-pakt-punt-tegen-groningen.html Verslag]}}
+{{footballbox2
+| date=24 november 2012
+| time=19:45
+| team1=[[VVV-Venlo]]
+| score=1 – 1
+| team2=[[sc Heerenveen]]
+| goals1=[[Bryan Linssen|Linssen]] {{goal|56}}
+| goals2=[[Alfreð Finnbogason|Finnbogason]] {{goal|61}}
+| location=[[Venlo (stad)|Venlo]]
+| stadium=[[Seacon Stadion - De Koel -]]
+| attendance=7.000
+| referee=[[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/444318-rkc-pakt-punt-tegen-groningen.html Verslag]}}
+{{footballbox2
+| date=24 november 2012
+| time=20:45
+| team1=[[Willem II (voetbalclub)|Willem II]]
+| score=2 – 2
+| team2=[[Heracles Almelo]]
+| goals1=[[Niek Vossebelt|Vossebelt]] {{goal|77}} <br />[[Jordens Peters|Peters]] {{goal|90}}
+| goals2=[[Samuel Armenteros|Armenteros]] {{goal|34||62}} <br />[[Milano Koenders|Koenders]] {{rode kaart|0|90+3}}
+| location=[[Tilburg]]
+| stadium=[[Koning Willem II Stadion]]
+| attendance=10.000
+| referee=[[Pol van Boekel|van Boekel]]
+| report=[https://nos.nl/artikel/444335-willem-ii-pakt-punt-in-slotfase.html Verslag]}}
+{{footballbox2
+| date=25 november 2012
+| time=12:30
+| team1=[[Roda JC Kerkrade]]
+| score=1 – 2
+| team2=[[AFC Ajax|Ajax]]
+| goals1=[[Guus Hupperts|Hupperts]] {{goal|14}}
+| goals2=[[Christian Eriksen|Eriksen]] {{goal|82}} <br />[[Lasse Schöne|Schöne]] {{goal|88}}
+| location=[[Kerkrade (plaats)|Kerkrade]]
+| stadium=[[Parkstad Limburg Stadion]]
+| attendance=17.159
+| referee=[[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/444451-ajax-klopt-roda-jc-in-slotfase.html Verslag]}}
+{{footballbox2
+| date=25 november 2012
+| time=14:30
+| team1=[[PSV (voetbalclub)|PSV]]
+| score=1 – 2
+| team2=[[SBV Vitesse|Vitesse]]
+| goals1=[[Timothy Derijck|Derijck]] {{goal|5}}
+| goals2=[[Jonathan Reis|Reis]] {{goal|15}} <br />[[Wilfried Bony|Bony]] {{goal|74}}
+| location=[[Eindhoven]]
+| stadium=[[Philips Stadion]]
+| attendance=33.000
+| referee=[[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/444497-vitesse-wint-ook-uitduel-van-psv.html Verslag]}}
+{{footballbox2
+| date=25 november 2012
+| time=14:30
+| team1=[[AZ (voetbalclub)|AZ]]
+| score=0 – 2
+| team2=[[Feyenoord]]
+| goals1=[[Dirk Marcellis|Marcellis]] {{rode kaart|0|84}}
+| goals2=[[Tonny Trindade de Vilhena|Vilhena]] {{goal|66}} <br />[[Ruben Schaken|Schaken]] {{goal|88}}
+| location=[[Alkmaar]]
+| stadium=[[AFAS Stadion]]
+| attendance=16.000
+| referee=[[Kevin Blom|Blom]]
+| report=[https://nos.nl/artikel/444498-ook-feyenoord-wint-in-alkmaar.html Verslag]}}
+{{footballbox2
+| date=25 november 2012
+| time=16:30
+| team1=[[FC Twente]]
+| score=2 – 2
+| team2=[[PEC Zwolle]]
+| goals1=[[Dušan Tadić|Tadić]] {{goal|48|pen.}} <br />[[Luc Castaignos|Castaignos]] {{goal|90+2}}
+| goals2=[[Denni Avdić|Avdić]] {{goal|55}} <br />[[Joey van den Berg|van den Berg]] {{goal|88}}
+| location=[[Enschede]]
+| stadium=[[De Grolsch Veste]]
+| attendance=29.500
+| referee=[[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/444545-twente-op-de-valreep-naast-pec.html Verslag]}}
+----
+
+== Speelronde 15 ==
+{{footballbox2
+| date=30 november 2012
+| time=20:00
+| team1=[[PEC Zwolle]]
+| score=0 – 0
+| team2=[[VVV-Venlo]]
+| goals1=
+| goals2=
+| location=[[Zwolle]]
+| stadium=[[IJsseldelta Stadion]]
+| attendance=10.979
+| referee=[[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/446541-zwolle-thuis-niet-langs-vvv.html Verslag]}}
+{{footballbox2
+| date=1 december 2012
+| time=18:45
+| team1=[[FC Twente]]
+| score=2 – 0
+| team2=[[ADO Den Haag]]
+| goals1=[[Dušan Tadić|Tadić]] {{goal|55}} <br />[[Dmitri Boelykin|Boelykin]] {{goal|83}}
+| goals2=[[Tjaronn Chery|Chery]] {{rode kaart|0|49}}
+| location=[[Enschede]]
+| stadium=[[De Grolsch Veste]]
+| attendance=29.300
+| referee=[[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/446828-eerste-zege-twente-na-vijf-remises.html Verslag]}}
+{{footballbox2
+| date=1 december 2012
+| time=19:45
+| team1=[[Feyenoord]]
+| score=2 – 0
+| team2=[[RKC Waalwijk]]
+| goals1=[[Graziano Pellè|Pellè]] {{goal|45+1||57}}
+| goals2=
+| location=[[Rotterdam]]
+| stadium=[[Stadion Feijenoord]]
+| attendance=44.000
+| referee=[[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/446847-pelle-helpt-feyenoord-langs-rkc.html Verslag]}}
+{{footballbox2
+| date=1 december 2012
+| time=19:45
+| team1=[[Willem II (voetbalclub)|Willem II]]
+| score=3 – 1
+| team2=[[sc Heerenveen]]
+| goals1=[[Virgil Misidjan|Misidjan]] {{goal|7}} <br />[[Hans Mulder (voetballer, 1987)|Mulder]] {{goal|79}} <br />[[Aurélien Joachim|Joachim]] {{goal|90+2}}
+| goals2=[[Alfreð Finnbogason|Finnbogason]] {{goal|70}} <br />[[Jeffrey Gouweleeuw|Gouweleeuw]] {{rode kaart|0|84}}
+| location=[[Tilburg]]
+| stadium=[[Koning Willem II Stadion]]
+| attendance=9.850
+| referee=[[Eric Braamhaar|Braamhaar]]
+| report=[https://nos.nl/artikel/446850-willem-ii-verrast-sc-heerenveen.html Verslag]}}
+{{footballbox2
+| date=1 december 2012
+| time=20:45
+| team1=[[AFC Ajax|Ajax]]
+| score=3 – 1
+| team2=[[PSV (voetbalclub)|PSV]]
+| goals1=[[Siem de Jong|de Jong]] {{goal|29}} <br />[[Danny Hoesen|Hoesen]] {{goal|72}} <br />[[Viktor Fischer|Fischer]] {{goal|87}}
+| goals2=[[Jeremain Lens|Lens]] {{goal|36}}
+| location=[[Amsterdam]]
+| stadium=[[Amsterdam ArenA]]
+| attendance=51.064
+| referee=[[Björn Kuipers|Kuipers]] 
+| report=[https://nos.nl/artikel/446869-ajax-terug-in-race-na-zege-op-psv.html Verslag]}}
+{{footballbox2
+| date=2 december 2012
+| time=12:30
+| team1=[[N.E.C.]]
+| score=1 – 1
+| team2=[[NAC Breda]]
+| goals1=[[Melvin Platje|Platje]] {{goal|81}}
+| goals2=[[Anthony Lurling|Lurling]] {{goal|59}}
+| location=[[Nijmegen]]
+| stadium=[[Goffertstadion]]
+| attendance=12.200
+| referee=[[Kevin Blom|Blom]] 
+| report=[https://nos.nl/artikel/446991-eerste-punt-nac-onder-gudelj.html Verslag]}}
+{{footballbox2
+| date=2 december 2012
+| time=14:30
+| team1=[[FC Utrecht]]
+| score=2 – 1
+| team2=[[AZ (voetbalclub)|AZ]]	
+| goals1=[[Leon de Kogel|de Kogel]] {{goal|48}} <br />[[Jacob Mulenga|Mulenga]] {{goal|83}}
+| goals2=[[Etiënne Reijnen|Reijnen]] {{goal|50}}
+| location=[[Utrecht (stad)|Utrecht]]
+| stadium=[[Stadion Galgenwaard]]
+| attendance=17.065
+| referee=[[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/447026-az-lijdt-ook-nederlaag-bij-fc-utrecht.html Verslag]}}
+{{footballbox2
+| date=1 december 2012
+| time=19:45
+| team1=[[FC Groningen]]
+| score=2 – 0 
+| team2=[[Heracles Almelo]]
+| goals1=[[Marko Vejinović|Vejinović]] {{goal|60|e.d.}} <br />[[Michael de Leeuw|de Leeuw]] {{goal|63}}
+| goals2=[[Marko Vejinović|Vejinović]] {{rode kaart|0|90+2}}
+| location=[[Groningen (stad)|Groningen]]
+| stadium=[[Euroborg]]
+| attendance=19.981
+| referee=[[Dennis Higler|Higler]]
+| report=[https://nos.nl/artikel/447025-tweede-thuiszege-fc-groningen.html Verslag]}}
+{{footballbox2
+| date=2 december 2012
+| time=16:30
+| team1=[[SBV Vitesse|Vitesse]]	
+| score=3 – 0
+| team2=[[Roda JC Kerkrade]]
+| goals1=[[Marco van Ginkel|van Ginkel]] {{goal|10}} <br />[[Jonathan Reis|Reis]] {{goal|42||62}}
+| goals2=
+| location=[[Arnhem]]
+| stadium=[[GelreDome]]
+| attendance=16.357
+| referee={{BE-VLAG}} [[Jonathan Lardot|Lardot]] 
+| report=[https://nos.nl/artikel/447069-vitesse-komt-een-doelpunt-tekort.html Verslag]}}
+----
+
+== Speelronde 16 ==
+{{footballbox2
+| date=7 december 2012
+| time=20:00
+| team1=[[Heracles Almelo]]
+| score=1 – 1
+| team2=[[FC Utrecht]]
+| goals1=[[Lerin Duarte|Duarte]] {{goal|19}}
+| goals2=[[Christian Dorda|Dorda]] {{goal|27|e.d.}}
+| location=[[Almelo]]
+| stadium=[[Polman Stadion]]
+| attendance=8.395
+| referee=[[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/449215-gelijkspel-bij-heraclesutrecht.html Verslag]}}
+{{footballbox2
+| date=8 december 2012
+| time=18:45
+| team1=[[RKC Waalwijk]]
+| score=2 – 0
+| team2=[[N.E.C.]]
+| goals1=[[Cuco Martina|Martina]] {{goal|45}} <br />[[Florian Jozefzoon|Jozefzoon]] {{goal|80}}
+| goals2=
+| location=[[Waalwijk (plaats)|Waalwijk]]
+| stadium=[[Mandemakers Stadion]]
+| attendance=6.000
+| referee=[[Eric Braamhaar|Braamhaar]]
+| report=[https://nos.nl/artikel/449515-rkc-in-waalwijk-te-sterk-voor-nec.html Verslag]}}
+{{footballbox2
+| date=8 december 2012
+| time=19:45
+| team1=[[ADO Den Haag]]
+| score=1 – 1
+| team2=[[PEC Zwolle]]
+| goals1=[[Jens Toornstra|Toornstra]] {{goal|65}}
+| goals2=[[Rochdi Achenteh|Achenteh]] {{goal|24}}
+| location=[[Den Haag]]
+| stadium=[[Kyocera Stadion]]
+| attendance=11.000
+| referee=[[Tom van Sichem|van Sichem]]
+| report=[https://nos.nl/artikel/449527-pec-verliest-ook-niet-in-den-haag.html Verslag]}}
+{{footballbox2
+| date=8 december 2012
+| time=19:45
+| team1=[[AZ (voetbalclub)|AZ]]	
+| score=0 – 0
+| team2=[[Willem II (voetbalclub)|Willem II]]
+| goals1=
+| goals2=
+| location=[[Alkmaar]]
+| stadium=[[AFAS Stadion]]
+| attendance=16.072
+| referee=[[Ed Janssen|Janssen]]
+| report=[https://nos.nl/artikel/449528-az-thuis-ook-niet-langs-willem-ii.html Verslag]}}
+{{footballbox2
+| date=8 december 2012
+| time=20:45
+| team1=[[AFC Ajax|Ajax]]
+| score=2 – 0
+| team2=[[FC Groningen]]
+| goals1=[[Derk Boerrigter|Boerrigter]] {{goal|42}} <br />[[Lasse Schöne|Schöne]] {{goal|53|pen.}}
+| goals2=
+| location=[[Amsterdam]]
+| stadium=[[Amsterdam ArenA]]
+| attendance=50.000
+| referee=[[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/449545-ajax-boekt-thuiszege-op-groningen.html Verslag]}}
+{{footballbox2
+| date=9 december 2012
+| time=12:30
+| team1=[[sc Heerenveen]]
+| score=4 – 4
+| team2=[[Roda JC Kerkrade]]
+| goals1=[[Filip Đuričić|Đuričić]] {{goal|26}} <br />[[Rajiv van La Parra|van La Parra]] {{goal|40||81}} <br />[[Alfreð Finnbogason|Finnbogason]] {{goal|54}}
+| goals2=[[Sanharib Malki Sabah|Malki]] {{goal|36||83}} <br />[[Bart Biemans|Biemans]] {{goal|77}} <br />[[Guus Hupperts|Hupperts]] {{goal|90}}
+| location=[[Heerenveen (plaats)|Heerenveen]]
+| stadium=[[Abe Lenstra Stadion]]
+| attendance=25.250
+| referee=[[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/449690-heerenveen-geeft-zege-uit-handen.html Verslag]}}
+{{footballbox2
+| date=9 december 2012
+| time=14:30
+| team1=[[VVV-Venlo]]
+| score=3 – 1
+| team2=[[SBV Vitesse|Vitesse]]
+| goals1=[[Yuki Otsu|Otsu]] {{goal|40}} <br />[[Bryan Linssen|Linssen]] {{goal|55}} <br /> [[Robert Cullen|Cullen]] {{goal|80}}
+| goals2=[[Marco van Ginkel|van Ginkel]] {{goal|10}}
+| location=[[Venlo (stad)|Venlo]]
+| stadium=[[Seacon Stadion - De Koel -]]
+| attendance=7.000
+| referee=[[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/449724-vitesse-verliest-in-venlo-van-vvv.html Verslag]}}
+{{footballbox2
+| date=9 december 2012
+| time=14:30
+| team1=[[NAC Breda]]
+| score=2 – 2
+| team2=[[Feyenoord]]
+| goals1=[[Kees Luijckx|Luijckx]] {{goal|23}} <br />[[Eric Botteghin|Botteghin]] {{rode kaart|2|67|73}} <br />[[Nemanja Gudelj|Gudelj]] {{goal|76}}
+| goals2=[[Graziano Pellè|Pellè]] {{goal|5}} <br />[[Daryl Janmaat|Janmaat]] {{rode kaart|2|28|29}} <br />[[Lex Immers|Immers]] {{goal|74}}
+| location=[[Breda (stad)|Breda]]
+| stadium=[[Rat Verlegh Stadion]]
+| attendance=[[Serdar Gözübüyük|Gözübüyük]]
+| referee=18.400
+| report=[https://nos.nl/artikel/449719-sterk-nac-gelijk-tegen-feyenoord.html Verslag]}}
+{{footballbox2
+| date=9 december 2012
+| time=16:30
+| team1=[[PSV (voetbalclub)|PSV]]
+| score=3 – 0
+| team2=[[FC Twente]]
+| goals1=[[Georginio Wijnaldum|Wijnaldum]] {{goal|38}} <br />[[Tim Matavž|Matavž]] {{goal|80}} <br />[[Luciano Narsingh|Narsingh]] {{goal|82}}
+| goals2=
+| location=[[Eindhoven]]
+| stadium=[[Philips Stadion]]
+| attendance=33.000
+| referee=[[Pol van Boekel|van Boekel]] 
+| report=[https://nos.nl/artikel/449778-psv-koploper-na-zege-op-twente.html Verslag]}}
+----
+
+== Speelronde 17 ==
+{{footballbox2
+| date=14 december 2012
+| time=20:00
+| team1=[[FC Twente]]
+| score=3 – 2
+| team2=[[Heracles Almelo]]
+| goals1=[[Marko Vejinović|Vejinović]] {{goal|20}} <br />[[Edwin Gyasi|Gyasi]] {{goal|62}} <br />[[Luc Castaignos|Castaignos]] {{goal|70}}
+| goals2=[[Nacer Chadli|Chadli]] {{goal|26}} <br />[[Thomas Bruns|Bruns]] {{goal|64}}
+| location=[[Enschede]]
+| stadium=[[De Grolsch Veste]]
+| attendance=29.800
+| referee=[[Eric Braamhaar|Braamhaar]]
+| report=[https://nos.nl/artikel/451807-nipte-zege-twente-op-heracles.html Verslag]}}
+{{footballbox2
+| date=15 december 2012
+| time=18:45
+| team1=[[PEC Zwolle]]
+| score=1 – 2
+| team2=[[AZ (voetbalclub)|AZ]]
+| goals1=[[Denni Avdić|Avdić]] {{goal|56}} <br />[[Joey van den Berg|van den Berg]] {{rode kaart|0|78}}
+| goals2=[[Jozy Altidore|Altidore]] {{goal|2||33}}
+| location=[[Zwolle]]
+| stadium=[[IJsseldelta Stadion]]
+| attendance=11.061
+| referee=[[Jochem Kamphuis|Kamphuis]]
+| report=[https://nos.nl/artikel/452109-negatieve-reeks-van-az-ten-einde.html Verslag]}}
+{{footballbox2
+| date=15 december 2012
+| time=19:45
+| team1=[[Roda JC Kerkrade]]
+| score=0 – 0
+| team2=[[NAC Breda]]
+| goals1=
+| goals2=
+| location=[[Kerkrade (plaats)|Kerkrade]]
+| stadium=[[Parkstad Limburg Stadion]]
+| attendance=12.820
+| referee=[[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/452128-roda-en-nac-brengen-publiek-niets.html Verslag]}}
+{{footballbox2
+| date=15 december 2012
+| time=19:45
+| team1=[[FC Groningen]]
+| score=0 – 0
+| team2=[[VVV-Venlo]]
+| goals1=[[Leandro Bacuna|Bacuna]] {{rode kaart|0|6}}
+| goals2=
+| location=[[Groningen (stad)|Groningen]]
+| stadium=[[Euroborg]]
+| attendance=20.587
+| referee=[[Serdar Gözübüyük|Gözübüyük]]
+| report=[https://nos.nl/artikel/452127-vvv-niet-langs-tiental-groningen.html Verslag]}}
+{{footballbox2
+| date=15 december 2012
+| time=20:45
+| team1=[[N.E.C.]]
+| score=1 – 1
+| team2=[[PSV (voetbalclub)|PSV]]
+| goals1=[[Victor Pálsson|Pálsson]] {{goal|80}}
+| goals2=[[Mathias Jørgensen|Jørgensen]] {{goal|10}}
+| location=[[Nijmegen]]
+| stadium=[[Goffertstadion]]
+| attendance=11.700
+| referee=[[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/452145-psv-loopt-averij-op-in-nijmegen.html Verslag]}}
+{{footballbox2
+| date=16 december 2012
+| time=12:30
+| team1=[[FC Utrecht]]
+| score=3 – 1
+| team2=[[sc Heerenveen]]
+| goals1=[[Leon de Kogel|de Kogel]] {{goal|67||70}} <br />[[Jacob Mulenga|Mulenga]] {{goal|89}}
+| goals2=[[Alfreð Finnbogason|Finnbogason]] {{goal|78|pen.}}
+| location=[[Utrecht (stad)|Utrecht]]
+| stadium=[[Stadion Galgenwaard]]
+| attendance=17.448
+| referee=[[Dennis Higler|Higler]]
+| report=[https://nos.nl/artikel/452278-fc-utrecht-thuis-langs-heerenveen.html Verslag]}}
+{{footballbox2
+| date=16 december 2012
+| time=14:30
+| team1=[[SBV Vitesse|Vitesse]]
+| score=2 – 2
+| team2=[[RKC Waalwijk]]
+| goals1=[[Wilfried Bony|Bony]] {{goal|8}} <br />[[Simon Cziommer|Cziommer]] {{goal|81}}
+| goals2=[[Teddy Chevalier|Chevalier]] {{goal|78}} <br />[[Sander Duits|Duits]] {{goal|90+3}}
+| location=[[Arnhem]]
+| stadium=[[GelreDome]]
+| attendance=17.219
+| referee=[[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[https://nos.nl/artikel/452320-vitesse-geeft-zege-uit-handen.html Verslag]}}
+{{footballbox2
+| date=16 december 2012
+| time=14:30
+| team1=[[Feyenoord]]
+| score=3 – 2
+| team2=[[ADO Den Haag]]
+| goals1=[[Graziano Pellè|Pellè]] {{goal|15}} <br />[[Lex Immers|Immers]] {{goal|45+1|pen.}} <br />[[Bruno Martins Indi|Martins Indi]] {{rode kaart|0|57}} <br />[[Tjaronn Chery|Chery]] {{goal|86|e.d.}}
+| goals2=[[Mike van Duinen|van Duinen]] {{goal|16}} <br />[[Danny Holla|Holla]] {{goal|57|pen.}} <br />[[Tom Beugelsdijk|Beugelsdijk]] {{rode kaart|0|58}}
+| location=[[Rotterdam]]
+| stadium=[[Stadion Feijenoord]]
+| attendance=42.000
+| referee=[[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/452308-feyenoord-pas-laat-voorbij-ado.html Verslag]}}
+{{footballbox2
+| date=16 december 2012
+| time=16:30
+| team1=[[Willem II (voetbalclub)|Willem II]]
+| score=2 – 4
+| team2=[[AFC Ajax|Ajax]]
+| goals1=[[Aurélien Joachim|Joachim]] {{goal|16}} <br />[[Genaro Snijders|Snijders]] {{goal|28}}
+| goals2=[[Siem de Jong|de Jong]] {{goal|11}} <br />[[Danny Hoesen|Hoesen]] {{goal|14}} <br />[[Niklas Moisander|Moisander]] {{goal|72}} <br />[[Jody Lukoki|Lukoki]] {{goal|87}}
+| location=[[Tilburg]]
+| stadium=[[Koning Willem II Stadion]]
+| attendance=10.000
+| referee=[[Kevin Blom|Blom]]
+| report=[https://nos.nl/artikel/452357-ajax-wint-moeizaam-bij-willem-ii.html Verslag]}}
+----
+
+== Speelronde 18 ==
+{{footballbox2
+| date=21 december 2012
+| time=20:00
+| team1=[[AZ (voetbalclub)|AZ]]
+| score=0 – 3
+| team2=[[FC Twente]]
+| goals1=
+| goals2=[[Nacer Chadli|Chadli]] {{goal|47||82}} <br />[[Luc Castaignos|Castaignos]] {{goal|75}}
+| location=[[Alkmaar]]
+| stadium=[[AFAS Stadion]]
+| attendance=16.556
+| referee=[[Richard Liesveld|Liesveld]] 
+| report=[https://nos.nl/artikel/454432-geflatteerde-zege-twente-bij-az.html Verslag]}}
+{{footballbox2
+| date=22 december 2012
+| time=18:45
+| team1=[[sc Heerenveen]]
+| score=2 – 1
+| team2=[[SBV Vitesse|Vitesse]]
+| goals1=[[Filip Đuričić|Đuričić]] {{goal|30}} <br />[[Alfreð Finnbogason|Finnbogason]] {{goal|50}}
+| goals2=[[Goeram Kasjia|Kasjia]] {{goal|39}}
+| location=[[Heerenveen (plaats)|Heerenveen]]
+| stadium=[[Abe Lenstra Stadion]]
+| attendance=25.126
+| referee=[[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/454678-heerenveen-wint-thuis-van-vitesse.html Verslag]}}
+{{footballbox2
+| date=22 december 2012
+| time=19:45
+| team1=[[ADO Den Haag]]
+| score=2 – 0
+| team2=[[N.E.C.]]
+| goals1=[[Jens Toornstra|Toornstra]] {{goal|33||86}}
+| goals2=[[Kevin Conboy|Conboy]] {{rode kaart|0|22}}
+| location=[[Den Haag]]
+| stadium=[[Kyocera Stadion]]
+| attendance=11.229
+| referee= {{BE-VLAG}} [[Alexandre Boucaut|Boucaut]]
+| report=[https://nos.nl/artikel/454694-ado-te-sterk-voor-tiental-nec.html Verslag]}}
+{{footballbox2
+| date=22 december 2012
+| time=19:45
+| team1=[[Heracles Almelo]]
+| score=1 – 1
+| team2=[[PEC Zwolle]]
+| goals1=[[Samuel Armenteros|Armenteros]] {{goal|15}}
+| goals2=[[Youness Mokhtar|Mokhtar]] {{goal|27}}
+| location=[[Almelo]]
+| stadium=[[Polman Stadion]]
+| attendance=8.442
+| referee=[[Pol van Boekel|van Boekel]]
+| report=[https://nos.nl/artikel/454692-sterk-pec-pakt-punt-bij-heracles.html Verslag]}}
+{{footballbox2
+| date=22 december 2012
+| time=20:45
+| team1=[[NAC Breda]]
+| score=1 – 6
+| team2=[[PSV (voetbalclub)|PSV]]
+| goals1=[[Jordy Buijs|Buijs]] {{goal|18}}
+| goals2=[[Jeremain Lens|Lens]] {{goal|11||17}} <br />[[Georginio Wijnaldum|Wijnaldum]] {{goal|29}} <br />[[Mathias Jørgensen|Jørgensen]] {{goal|37}} <br />[[Luciano Narsingh|Narsingh]] {{goal|56}} <br />[[Jürgen Locadia|Locadia]] {{goal|82}}
+| location=[[Breda (stad)|Breda]]
+| stadium=[[Rat Verlegh Stadion]]
+| attendance=18.300
+| referee=[[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/454717-psv-walst-over-nac-breda-heen.html Verslag]}}
+{{footballbox2
+| date=23 december 2012
+| time=12:30
+| team1=[[FC Utrecht]]
+| score=0 – 0
+| team2=[[AFC Ajax|Ajax]]
+| goals1=
+| goals2=[[Dave Bulthuis|Bulthuis]] {{rode kaart|2|17|90}}
+| location=[[Utrecht (stad)|Utrecht]]
+| stadium=[[Stadion Galgenwaard]]
+| attendance=18.500
+| referee=[[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/454841-geen-treffers-bij-utrechtajax.html Verslag]}}
+{{footballbox2
+| date=23 december 2012
+| time=12:30
+| team1=[[RKC Waalwijk]]
+| score=0 – 0
+| team2=[[Willem II (voetbalclub)|Willem II]]
+| goals1=[[Teddy Chevalier|Chevalier]] {{rode kaart|2|75|90+1}}
+| goals2=[[Gaby Jallo|Jallo]] {{rode kaart|2|23|38}}
+| location=[[Waalwijk (plaats)|Waalwijk]]
+| stadium=[[Mandemakers Stadion]]
+| attendance=6.000
+| referee=[[Tom van Sichem|van Sichem]]
+| report=[https://nos.nl/artikel/454842-punt-tiental-willem-ii-bij-rkc.html Verslag]}}
+{{footballbox2
+| date=23 december 2012
+| time=14:30
+| team1=[[Feyenoord]]
+| score=2 – 1
+| team2=[[FC Groningen]]
+| goals1=[[Graziano Pellè|Pellè]] {{goal|58||87}}
+| goals2=[[Virgil van Dijk|van Dijk]] {{goal|76}}
+| location=[[Rotterdam]]
+| stadium=[[Stadion Feijenoord]]
+| attendance=45.000
+| referee=[[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/454885-pelle-schiet-feyenoord-naar-winst.html Verslag]}}
+{{footballbox2
+| date=23 december 2012
+| time=16:30
+| team1=[[VVV-Venlo]]
+| score=2 – 4
+| team2=[[Roda JC Kerkrade]]
+| goals1=[[Bryan Linssen|Linssen]] {{goal|40}} <br />[[Barry Maguire|Maguire]] {{goal|51}}
+| goals2=[[Mikołaj Lebedyński|Lebedyński]] {{goal|53}} <br />[[Laurent Delorge|Delorge]] {{goal|56}} <br />[[Mark-Jan Fledderus|Fledderus]] {{goal|58}} <br />[[Arnaud Sutchuin|Sutchuin]] {{goal|65}} <br />[[Danilo Luís Hélio Pereira|Danilo]] {{rode kaart|0|66}}
+| location=[[Venlo (stad)|Venlo]]
+| stadium=[[Seacon Stadion - De Koel -]]
+| attendance=7.000
+| referee=[[Kevin Blom|Blom]] 
+| report=[https://nos.nl/artikel/454933-roda-klopt-vvv-in-enerverend-duel.html Verslag]}}
+----
+
+== Speelronde 19 ==
+{{footballbox2
+| date=18 januari 2013
+| time=20:00
+| team1=[[PSV (voetbalclub)|PSV]]
+| score=1 – 3
+| team2=[[PEC Zwolle]]
+| goals1=[[Tim Matavž|Matavž]] {{goal|42}} <br />[[Erik Pieters|Pieters]] {{rode kaart|0|67}}
+| goals2=[[Fred Benson|Benson]] {{goal|25||54}} <br />[[Wiljan Pluim|Pluim]] {{goal|63}}
+| location=[[Eindhoven]]
+| stadium=[[Philips Stadion]]
+| attendance=33.000
+| referee= [[Dennis Higler|Higler]]
+| report=[https://nos.nl/artikel/463534-psv-hard-onderuit-tegen-pec.html Verslag]}}
+{{footballbox2
+| date=19 januari 2013
+| time=18:45
+| team1=[[sc Heerenveen]]
+| score=0 – 1
+| team2=[[Heracles Almelo]]
+| goals1=
+| goals2=[[Everton Ramos da Silva|Everton]] {{goal|1}}
+| location=[[Heerenveen (plaats)|Heerenveen]]
+| stadium=[[Abe Lenstra Stadion]]
+| attendance=24.330
+| referee= [[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[https://nos.nl/artikel/463866-heracles-wint-nipt-bij-heerenveen.html Verslag]}}
+{{footballbox2
+| date=19 januari 2013
+| time=19:45
+| team1=[[FC Twente]]
+| score=0 – 0
+| team2=[[RKC Waalwijk]]
+| goals1=
+| goals2=
+| location=[[Enschede]]
+| stadium=[[De Grolsch Veste]]
+| attendance=29.300
+| referee= [[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/463885-fc-twente-niet-langs-rkc-waalwijk.html Verslag]}}
+{{footballbox2
+| date=19 januari 2013
+| time=19:45
+| team1=[[NAC Breda]]
+| score=1 – 0
+| team2=[[VVV-Venlo]]
+| goals1=[[Eric Botteghin|Botteghin]] {{goal|90+1}}
+| goals2=
+| location=[[Breda (stad)|Breda]]
+| stadium=[[Rat Verlegh Stadion]]
+| attendance=17.100
+| referee= [[Eric Braamhaar|Braamhaar]]
+| report=[https://nos.nl/artikel/463886-nac-in-de-extra-tijd-langs-vvv.html Verslag]}}
+{{footballbox2
+| date=19 januari 2013
+| time=20:45
+| team1=[[AZ (voetbalclub)|AZ]]
+| score=4 – 1
+| team2=[[SBV Vitesse|Vitesse]]
+| goals1=[[Jozy Altidore|Altidore]] {{goal|55||64||77}} <br />[[Roy Beerens|Beerens]] {{goal|62}}
+| goals2=[[Gaël Kakuta|Kakuta]] {{goal|83}}
+| location=[[Alkmaar]]
+| stadium=[[AFAS Stadion]]
+| attendance=16.078
+| referee= [[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/463910-klinkende-zege-az-op-zwak-vitesse.html Verslag]}}
+{{footballbox2
+| date=20 januari 2013
+| time=12:30
+| team1=[[FC Groningen]]
+| score=0 – 2
+| team2=[[FC Utrecht]]
+| goals1=
+| goals2=[[Alexander Gerndt|Gerndt]] {{goal|55|pen.}} <br />[[Mike van der Hoorn|van der Hoorn]] {{goal|65}}
+| location=[[Groningen (stad)|Groningen]]
+| stadium=[[Euroborg]]
+| attendance=20.539
+| referee= [[Ed Janssen|Janssen]]
+| report=}}
+{{footballbox2
+| date=20 januari 2013
+| time=14:30
+| team1=[[AFC Ajax|Ajax]]
+| score=3 – 0
+| team2=[[Feyenoord]]
+| goals1=[[Viktor Fischer|Fischer]] {{goal|7||40}} <br />[[Christian Eriksen|Eriksen]] {{goal|62}} <br />[[Ricardo van Rhijn|van Rhijn]] {{rode kaart|2|38|64}}
+| goals2=
+| location=[[Amsterdam]]
+| stadium=[[Amsterdam ArenA]]
+| attendance=53,052
+| referee= [[Pol van Boekel|van Boekel]]
+| report=[https://nos.nl/artikel/464090-ajax-zet-feyenoord-simpel-opzij.html Verslag]}}
+{{footballbox2
+| date=20 januari 2013
+| time=14:30
+| team1=[[Willem II (voetbalclub)|Willem II]]
+| score=1 – 1
+| team2=[[ADO Den Haag]]
+| goals1=[[Hans Mulder (voetballer, 1987)|Mulder]] {{goal|79}}
+| goals2=[[Kevin Jansen|Jansen]] {{goal|20}}
+| location=[[Tilburg]]
+| stadium=[[Koning Willem II Stadion]]
+| attendance=10.050
+| referee= [[Maarten Ketting|Ketting]]
+| report=[https://nos.nl/artikel/464094-willem-ii-op-karakter-naast-ado.html Verslag]}}
+{{footballbox2
+| date=20 januari 2013
+| time=16:30
+| team1=[[Roda JC Kerkrade]]
+| score=2 – 0
+| team2=[[N.E.C.]]
+| goals1=[[Sanharib Malki Sabah|Malki]] {{goal|1}} <br />[[Mikołaj Lebedyński|Lebedyński]] {{goal|68}}
+| goals2=
+| location=[[Kerkrade (plaats)|Kerkrade]]
+| stadium=[[Parkstad Limburg Stadion]]
+| attendance=11.852
+| referee= [[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/464153-roda-jc-eenvoudig-langs-nec.html Verslag]}}
+----
+
+== Speelronde 20 ==
+{{footballbox2
+| date=25 januari 2013
+| time=20:00
+| team1=[[VVV-Venlo]]
+| score=1 – 4
+| team2=[[AZ (voetbalclub)|AZ]]
+| goals1=[[Uche Nwofor|Nwofor]] {{goal|52}}
+| goals2=[[Adam Maher|Maher]] {{goal|27}} <br />[[Donny Gorter|Gorter]] {{goal|55|pen.}} <br />[[Jozy Altidore|Altidore]] {{goal|62}} <br />[[Etiënne Reijnen|Reijnen]] {{goal|67}}
+| location=[[Venlo (stad)|Venlo]]
+| stadium=[[Seacon Stadion - De Koel -]]
+| attendance=5.900
+| referee=[[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/466384-az-eenvoudig-langs-vvvvenlo.html Verslag]}}
+{{footballbox2
+| date=26 januari 2013
+| time=18:45
+| team1=[[PEC Zwolle]]
+| score=1 – 1
+| team2=[[sc Heerenveen]]
+| goals1=[[Denni Avdić|Avdić]] {{goal|84}}
+| goals2=[[Alfreð Finnbogason|Finnbogason]] {{goal|46}}
+| location=[[Zwolle]]
+| stadium=[[IJsseldeltastadion]]
+| attendance=10.937
+| referee=[[Jeroen Sanders|Sanders]]
+| report=[https://nos.nl/artikel/466662-pec-in-slotfase-naast-heerenveen.html Verslag]}}
+{{footballbox2
+| date=26 januari 2013
+| time=19:45
+| team1=[[ADO Den Haag]]
+| score=2 – 2
+| team2=[[Roda JC Kerkrade]]
+| goals1=[[Mike van Duinen|van Duinen]] {{goal|14}} <br />[[Danny Holla|Holla]] {{goal|78|pen.}} <br />[[Vito Wormgoor|Wormgoor]] {{rode kaart|1|87}}
+| goals2=[[Mikołaj Lebedyński|Lebedyński]] {{goal|45}} <br />[[Sanharib Malki Sabah|Malki]] {{rode kaart|0|49}} <br />[[Mark-Jan Fledderus|Fledderus]] {{goal|88}}
+| location=[[Den Haag]]
+| stadium=[[Kyocera Stadion]]
+| attendance=8.254
+| referee=[[Eric Braamhaar|Braamhaar]]
+| report=[https://nos.nl/artikel/466693-roda-neemt-punt-mee-uit-den-haag.html Verslag]}}
+{{footballbox2
+| date=26 januari 2013
+| time=19:45
+| team1=[[RKC Waalwijk]]
+| score=0 – 4
+| team2=[[NAC Breda]]
+| goals1=
+| goals2=[[Danny Verbeek|Verbeek]] {{goal|56}} <br />[[Jordy Buijs|Buijs]] {{goal|58}} <br />[[Alex Schalk|Schalk]] {{goal|80}} <br />[[Eric Botteghin|Botteghin]] {{goal|90+2}}
+| location=[[Waalwijk (plaats)|Waalwijk]]
+| stadium=[[Mandemakers Stadion]]
+| attendance=6.000
+| referee=[[Pol van Boekel|van Boekel]]
+| report=[https://nos.nl/artikel/466690-nac-boekt-simpele-uitzege-op-rkc.html Verslag]}}
+{{footballbox2
+| date=26 januari 2013
+| time=20:45
+| team1=[[Heracles Almelo]]
+| score=1 – 5
+| team2=[[PSV (voetbalclub)|PSV]]
+| goals1=[[Everton Ramos da Silva|Everton]] {{goal|62}}
+| goals2=[[Tim Matavž|Matavž]] {{goal|23}} <br />[[Jeremain Lens|Lens]] {{goal|35}} <br />[[Georginio Wijnaldum|Wijnaldum]] {{goal|66||76}} <br />[[Dries Mertens|Mertens]] {{goal|72}}
+| location=[[Almelo]]
+| stadium=[[Polman Stadion]]
+| attendance=8.500
+| referee=[[Serdar Gözübüyük|Gözübüyük]]  
+| report=[https://nos.nl/artikel/466708-makkelijke-avond-psv-bij-heracles.html Verslag]}}
+{{footballbox2
+| date=27 januari 2013
+| time=12:30
+| team1=[[SBV Vitesse|Vitesse]]
+| score=3 – 2
+| team2=[[AFC Ajax|Ajax]]
+| goals1=[[Theo Janssen|Janssen]] {{goal|68}} <br />[[Patrick van Aanholt|van Aanholt]] {{goal|79}} <br />[[Renato Ibarra|Ibarra]] {{goal|81}}
+| goals2=[[Goeram Kasjia|Kasjia]] {{goal|33|e.d.}} <br />[[Christian Eriksen|Eriksen]] {{goal|64}}
+| location=[[Arnhem]]
+| stadium=[[GelreDome]]
+| attendance=21.867
+| referee=[[Bas Nijhuis|Nijhuis]] 
+| report=[https://nos.nl/artikel/466856-vitesse-op-karakter-langs-ajax.html Verslag]}}
+{{footballbox2
+| date=27 januari 2013
+| time=14:30
+| team1=[[Feyenoord]]
+| score=0 – 0
+| team2=[[FC Twente]]
+| goals1=
+| goals2=
+| location=[[Rotterdam]]
+| stadium=[[Stadion Feijenoord]]
+| attendance=45.000
+| referee=[[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/466894-feyenoord-en-twente-in-balans.html Verslag]}}
+{{footballbox2
+| date=27 januari 2013
+| time=14:30
+| team1=[[FC Utrecht]]
+| score=3 – 1
+| team2=[[Willem II (voetbalclub)|Willem II]]
+| goals1=[[Anouar Kali|Kali]] {{goal|48}} <br />[[Édouard Duplan|Duplan]] {{goal|67}} <br />[[Bob Schepers|Schepers]] {{goal|89}} 
+| goals2=[[Robbie Haemhouts|Haemhouts]] {{goal|90+1}}
+| location=[[Utrecht (stad)|Utrecht]]
+| stadium=[[Stadion Galgenwaard]]
+| attendance=17.043
+| referee=[[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/466899-utrecht-eenvoudig-langs-willem-ii.html Verslag]}}
+{{footballbox2
+| date=27 januari 2013
+| time=16:30
+| team1=[[N.E.C.]]
+| score=2 – 1
+| team2=[[FC Groningen]]
+| goals1=[[Rens van Eijden|van Eijden]] {{goal|10}} <br />[[Søren Rieks|Rieks]] {{goal|80}}
+| goals2=[[Lorenzo Burnet|Burnet]] {{goal|67}} <br />[[Mitchell Schet|Schet]] {{rode kaart|2|71|89}}
+| location=[[Nijmegen]]
+| stadium=[[Goffertstadion]]
+| attendance=12.100
+| referee=[[Tom van Sichem|van Sichem]]
+| report=[https://nos.nl/artikel/466938-nec-wint-thuis-van-fc-groningen.html Verslag]}}
+----
+
+== Speelronde 21 ==
+{{Footballbox2
+| date  = 1 februari 2013 
+| time  = 20:00
+| team1 =[[RKC Waalwijk]]
+| score =0 – 1
+| team2 =[[sc Heerenveen]]
+| goals1=[[Jeroen Zoet|Zoet]] {{rode kaart|0|83}}
+| goals2=[[Ramon Zomer|Zomer]] {{rode kaart|0|49}} <br />[[Filip Đuričić|Đuričić]] {{goal|85|pen.}}
+| location =[[Waalwijk (plaats)|Waalwijk]]
+| stadium =[[Mandemakers Stadion]]
+| attendance = 6.000
+| referee =[[Ed Janssen|Janssen]]
+| report=[https://nos.nl/artikel/469449-heerenveen-boekt-eerste-uitzege.html Verslag]
+}}
+{{Footballbox2
+| date  =2 februari 2013   
+| time  =18:45
+| team1 =[[AZ (voetbalclub)|AZ]]
+| score =0 – 1
+| team2 =[[FC Groningen]]
+| goals1=[[Viktor Elm|Elm]] {{rode kaart|0|65}}
+| goals2=[[Andraž Kirm|Kirm]] {{goal|27}}
+| location =[[Alkmaar]]
+| stadium =[[AFAS Stadion]]
+| attendance =16.454
+| referee =[[Dennis Higler|Higler]]
+| report=[https://nos.nl/artikel/469729-groningen-verrast-az-in-alkmaar.html Verslag]
+}}
+{{Footballbox2
+| date  =2 februari 2013   
+| time  = 19:45
+| team1 = [[Roda JC Kerkrade]]
+| score =3 – 3
+| team2 =[[Heracles Almelo]]
+| goals1=[[Sanharib Malki Sabah|Malki]] {{goal|1}} <br />[[Danilo Luís Hélio Pereira|Danilo]] {{goal|57}} <br />[[Christian Dorda|Dorda]] {{goal|90+1}}
+| goals2=[[Marko Vejinović|Vejinović]] {{goal|15}} <br />[[Ninos Gouriye|Gouriye]] {{goal|41}} <br />[[Dario Vujičević|Vujičević]] {{goal|46}}
+| location =[[Kerkrade (plaats)|Kerkrade]]
+| stadium =[[Parkstad Limburg Stadion]]
+| attendance =12.606
+| referee =[[Tom van Sichem|van Sichem]]
+| report=[https://nos.nl/artikel/469748-roda-jc-op-valreep-naast-heracles.html Verslag]
+}}
+{{Footballbox2
+| date  =2 februari 2013   
+| time  =19:45
+| team1 = [[NAC Breda]]
+| score =3 – 0
+| team2 =[[PEC Zwolle]]
+| goals1=[[Jordy Buijs|Buijs]] {{goal|40}} <br />[[Nemanja Gudelj|Gudelj]] {{goal|46}} <br />[[Anouar Hadouir|Hadouir]] {{goal|69}}
+| goals2=[[Joost Broerse|Broerse]] {{rode kaart|0|40}}
+| location =[[Breda (stad)|Breda]]
+| stadium = [[Rat Verlegh Stadion]]
+| attendance =17.500
+| referee =[[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[https://nos.nl/artikel/469747-nac-breda-boekt-derde-zege-op-rij.html Verslag]
+}}
+{{Footballbox2
+| date  =2 februari 2013   
+| time  =20:45
+| team1 =[[PSV (voetbalclub)|PSV]]
+| score =7 – 0
+| team2 =[[ADO Den Haag]]
+| goals1=[[Georginio Wijnaldum|Wijnaldum]] {{goal|9||90+1}} <br />[[Christian Supusepa|Supusepa]] {{goal|57|e.d.}} <br />[[Dries Mertens|Mertens]] {{goal|64||85}} <br />[[Jeremain Lens|Lens]] {{goal|66}} <br />[[Jürgen Locadia|Locadia]] {{goal|80}}  
+| goals2=
+| location = [[Eindhoven]]
+| stadium = [[Philips Stadion]]
+| attendance =32.300
+| referee =[[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/469765-psv-geeft-ado-een-fiks-pak-slaag.html Verslag]
+}}
+{{Footballbox2
+| date  =3 februari 2013   
+| time  =12:30
+| team1 =[[N.E.C.]]
+| score =2 – 1
+| team2 =[[SBV Vitesse|Vitesse]]
+| goals1=[[Rémy Amieux|Amieux]] {{goal|38}} <br />[[Ruud Boymans|Boymans]] {{goal|74}}
+| goals2=[[Mike Havenaar|Havenaar]] {{goal|51}}
+| location =[[Nijmegen]]
+| stadium =[[Goffertstadion]]
+| attendance =12.500
+| referee = [[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/469874-nec-klopt-vitesse-in-boeiend-duel.html Verslag]
+}}
+{{Footballbox2
+| date  =3 februari 2013   
+| time  = 14:30
+| team1 = [[FC Twente]]
+| score =2 – 4
+| team2 =[[FC Utrecht]]
+| goals1=[[Rasmus Bengtsson|Bengtsson]] {{rode kaart|0|44}} <br />[[Dušan Tadić|Tadić]] {{goal|56||73|pen.}}
+| goals2=[[Jens Toornstra|Toornstra]] {{goal|32}} <br />[[Jacob Mulenga|Mulenga]] {{goal|45+1|pen.}} <br />[[Dave Bulthuis|Bulthuis]] {{goal|66}} <br />[[Mike van der Hoorn|van der Hoorn]] {{goal|74}}
+| location =[[Enschede]]
+| stadium = [[De Grolsch Veste]]
+| attendance =29.500
+| referee =[[Kevin Blom|Blom]]
+| report=[https://nos.nl/artikel/469913-knappe-zege-fc-utrecht-in-twente.html Verslag]
+}}
+{{Footballbox2
+| date  =3 februari 2013   
+| time  =14:30
+| team1 =[[VVV-Venlo]]
+| score = 0 – 3
+| team2 =[[AFC Ajax|Ajax]]
+| goals1=
+| goals2=[[Siem de Jong|de Jong]] {{goal|34}} <br />[[Viktor Fischer|Fischer]] {{goal|61}} <br />[[Derk Boerrigter|Boerrigter]] {{goal|82}}
+| location =[[Venlo (stad)|Venlo]]
+| stadium =[[Seacon Stadion - De Koel -]]
+| attendance =8.000
+| referee =[[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/469912-ajax-boekt-eenvoudige-zege-op-vvv.html Verslag]
+}}
+{{Footballbox2
+| date  =3 februari 2013   
+| time  =16:30
+| team1 =[[Willem II (voetbalclub)|Willem II]]
+| score =1 – 3
+| team2 =[[Feyenoord]]
+| goals1=[[Virgil Misidjan|Misidjan]] {{goal|38|pen.}}
+| goals2=[[Graziano Pellè|Pellè]] {{goal|10}} <br />[[Tonny Trindade de Vilhena|Vilhena]] {{goal|49||58}}
+| location =[[Tilburg]]
+| stadium =[[Koning Willem II Stadion]]
+| attendance =12.300
+| referee =[[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/469978-feyenoord-na-rust-langs-willem-ii.html Verslag]
+}}
+----
+
+== Speelronde 22 ==
+{{Footballbox2
+| date  = 9 februari 2013 
+| time  = 18:45
+| team1 = [[ADO Den Haag]]
+| score =2 – 1
+| team2 =[[NAC Breda]]
+| goals1=[[Charlton Vicento|Vicento]] {{goal|50}} <br />[[Tjaronn Chery|Chery]] {{goal|68}}
+| goals2=[[Jens Janse|Janse]] {{rode kaart|2|33|65}} <br />[[Rick ten Voorde|ten Voorde]] {{goal|82}}
+| location =[[Den Haag]]
+| stadium =[[Kyocera Stadion]]
+| attendance = 11.000
+| referee =[[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/472348-ado-den-haag-roept-nac-halt-toe.html Verslag]
+}}
+{{Footballbox2
+| date  = 9 februari 2013 
+| time  = 19:45
+| team1 =[[FC Groningen]]
+| score =2 – 1
+| team2 =[[RKC Waalwijk]]
+| goals1=[[Género Zeefuik|Zeefuik]] {{goal|32|pen.|69|pen.}}
+| goals2=[[Robert Braber|Braber]] {{goal|24|pen.}} <br />[[Guy Ramos|Ramos]] {{rode kaart|0|68}}
+| location =[[Groningen (stad)|Groningen]]
+| stadium =[[Euroborg]]
+| attendance =22.328
+| referee = [[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/472369-groningen-klopt-rkc-vanaf-stip.html Verslag]
+}}
+{{Footballbox2
+| date  = 9 februari 2013
+| time  = 19:45
+| team1 =[[Heracles Almelo]]
+| score =4 – 1
+| team2 =[[Willem II (voetbalclub)|Willem II]]
+| goals1=[[Marko Vejinović|Vejinović]] {{goal|19}} <br />[[Thomas Bruns|Bruns]] {{goal|26||61}} <br />[[Lerin Duarte|Duarte]] {{goal|43}} 
+| goals2=[[Niek Vossebelt|Vossebelt]] {{goal|6}}
+| location =[[Almelo]]
+| stadium =[[Polman Stadion]]
+| attendance = 8.450
+| referee = [[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/472371-heracles-laat-willem-ii-kansloos.html Verslag]
+}}
+{{Footballbox2
+| date  = 9 februari 2013
+| time  = 19:45
+| team1 =[[sc Heerenveen]]
+| score =2 – 2
+| team2 =[[VVV-Venlo]]
+| goals1=[[Lukáš Mareček|Mareček]] {{goal|69}} <br />[[Alfreð Finnbogason|Finnbogason]] {{goal|90}}
+| goals2=[[Uche Nwofor|Nwofor]] {{goal|36}} <br />[[Marcel Seip|Seip]] {{goal|68}}
+| location =[[Heerenveen (plaats)|Heerenveen]]
+| stadium =[[Abe Lenstra Stadion]]
+| attendance = 24.663
+| referee = [[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/472370-heerenveen-pas-laat-naast-vvv.html Verslag]
+}}
+{{Footballbox2
+| date  = 9 februari 2013
+| time  = 20:45
+| team1 =[[SBV Vitesse|Vitesse]]
+| score =2 – 2
+| team2 =[[PSV (voetbalclub)|PSV]]
+| goals1=[[Wilfried Bony|Bony]] {{goal|77|pen.|88}} <br />[[Theo Janssen|Janssen]] {{rode kaart|0|84}}
+| goals2=[[Dries Mertens|Mertens]] {{goal|19|pen.}} <br />[[Georginio Wijnaldum|Wijnaldum]] {{goal|78}}
+| location =[[Arnhem]]
+| stadium =[[GelreDome]]
+| attendance = 22.315
+| referee = [[Pol van Boekel|van Boekel]]
+| report=[https://nos.nl/artikel/472396-vitesse-knokt-zich-naast-psv.html Verslag]
+}}
+{{Footballbox2
+| date  = 10 februari 2013
+| time  = 12:30
+| team1 =[[FC Utrecht]]
+| score =0 – 3
+| team2 =[[N.E.C.]]
+| goals1=
+| goals2=[[Melvin Platje|Platje]] {{goal|15}} <br />[[Erik Falkenburg|Falkenburg]] {{goal|85}} <br />[[Ruud Boymans|Boymans]] {{goal|90+3}}
+| location =[[Utrecht (stad)|Utrecht]]
+| stadium =[[Stadion Galgenwaard]]
+| attendance = 17.772
+| referee = [[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/472541-uitgebalanceerd-nec-klopt-utrecht.html Verslag]
+}}
+{{Footballbox2
+| date  = 10 februari 2013
+| time  = 14:30
+| team1 =[[AFC Ajax|Ajax]]
+| score =1 – 1
+| team2 =[[Roda JC Kerkrade]]
+| goals1=[[Daley Blind|Blind]] {{goal|54}}
+| goals2=[[Adil Ramzi|Ramzi]] {{goal|39}}
+| location =[[Amsterdam]]
+| stadium =[[Amsterdam ArenA]]
+| attendance = 51.088
+| referee = [[Serdar Gözübüyük|Gözübüyük]]
+| report=[https://nos.nl/artikel/472575-ajax-thuis-niet-langs-roda-jc.html Verslag]
+}}
+{{Footballbox2
+| date  = 10 februari 2013
+| time  = 14:30
+| team1 =[[Feyenoord]]
+| score =3 – 1
+| team2 =[[AZ (voetbalclub)|AZ]]
+| goals1=[[Jean-Paul Boëtius|Boëtius]] {{goal|24}} <br />[[Jordy Clasie|Clasie]] {{goal|72}} <br />[[Tonny Vilhena|Vilhena]] {{goal|90+3}}
+| goals2=[[Roy Beerens|Beerens]] {{goal|63}} <br />[[Nick Viergever|Viergever]] {{rode kaart|0|67}}
+| location =[[Rotterdam]]
+| stadium =[[Stadion Feijenoord]]
+| attendance = 45.000
+| referee = [[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/472577-feyenoord-klopt-az-in-vinnig-duel.html Verslag]
+}}
+{{Footballbox2
+| date  = 10 februari 2013
+| time  = 16:30
+| team1 =[[PEC Zwolle]]
+| score =1 – 1
+| team2 =[[FC Twente]]
+| goals1=[[Denni Avdić|Avdić]] {{goal|81|pen.}}
+| goals2=[[Dušan Tadić|Tadić]] {{goal|11}}
+| location =[[Zwolle]]
+| stadium =[[IJsseldeltastadion]]
+| attendance = 11.041
+| referee = [[Tom van Sichem|van Sichem]]
+| report=[https://nos.nl/artikel/472629-flets-twente-speelt-gelijk-bij-pec.html Verslag]
+}}
+----
+
+== Speelronde 23 ==
+{{Footballbox2
+| date  = 15 februari 2013
+| time  = 20:00
+| team1 = [[N.E.C.]]
+| score = 1 – 2
+| team2 = [[VVV-Venlo]]
+| goals1=[[Nick van der Velden|van der Velden]] {{goal|6}} <br />[[Nathaniel Will|Will]] {{rode kaart|0|65}}
+| goals2=[[Uche Nwofor|Nwofor]] {{goal|11}} <br />[[Bryan Linssen|Linssen]] {{goal|72}}
+| location =[[Nijmegen]]
+| stadium = [[Goffertstadion]]
+| attendance = 12.200
+| referee =[[Jeroen Sanders|Sanders]]
+| report=[https://nos.nl/artikel/474701-vvv-wint-in-matig-duel-van-nec.html Verslag]
+}}
+{{Footballbox2
+| date  = 16 februari 2013
+| time  = 18:45
+| team1 = [[FC Twente]]
+| score = 1 – 1
+| team2 = [[Willem II (voetbalclub)|Willem II]]
+| goals1=[[Douglas Franco Teixeira|Douglas]] {{goal|43}}
+| goals2=[[Ricardo Ippel|Ippel]] {{goal|90}}
+| location =[[Enschede]]
+| stadium = [[De Grolsch Veste]]
+| attendance = 29.500
+| referee =[[Serdar Gözübüyük|Gözübüyük]] 
+| report=[https://nos.nl/artikel/474982-twente-ook-niet-langs-willem-ii.html Verslag]
+}}
+{{Footballbox2
+| date  = 16 februari 2013
+| time  = 19:45
+| team1 = [[NAC Breda]]
+| score = 1 – 1
+| team2 = [[Heracles Almelo]]
+| goals1=[[Rick ten Voorde|ten Voorde]] {{goal|56}}
+| goals2=[[Everton Ramos da Silva|Everton]] {{goal|11}}
+| location =[[Breda (stad)|Breda]]
+| stadium = [[Rat Verlegh Stadion]]
+| attendance = 16.900
+| referee ={{BE-VLAG}} [[Jonathan Lardot|Lardot]] 
+| report=[https://nos.nl/artikel/475024-nac-en-heracles-gelijk-in-breda.html Verslag]
+}}
+{{Footballbox2
+| date  = 16 februari 2013
+| time  = 19:45
+| team1 = [[Roda JC Kerkrade]]
+| score =2 – 2
+| team2 = [[AZ (voetbalclub)|AZ]]
+| goals1=[[Sanharib Malki Sabah|Malki]] {{goal|1}} <br />[[Frank Demouge|Demouge]] {{goal|64}}
+| goals2=[[Jozy Altidore|Altidore]] {{goal|34}} <br />[[Willie Overtoom|Overtoom]] {{goal|51}}
+| location =[[Kerkrade (plaats)|Kerkrade]]
+| stadium = [[Parkstad Limburg Stadion]]
+| attendance = 13.747
+| referee = [[Björn Kuipers|Kuipers]] 
+| report=[https://nos.nl/artikel/475022-punt-roda-en-az-na-boeiend-duel.html Verslag]
+}}
+{{Footballbox2
+| date  = 16 februari 2013
+| time  = 20:45
+| team1 = [[PSV (voetbalclub)|PSV]]
+| score =2 – 1
+| team2 = [[FC Utrecht]]
+| goals1=[[Dries Mertens|Mertens]] {{goal|29}} <br />[[Georginio Wijnaldum|Wijnaldum]] {{goal|65}} <br />[[Atiba Hutchinson|Hutchinson]] {{rode kaart|2|55|70}}
+| goals2=[[Jacob Mulenga|Mulenga]] {{goal|10}}
+| location =[[Eindhoven]]
+| stadium = [[Philips Stadion]]
+| attendance = 32.900
+| referee =[[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/475038-moeizame-maar-verdiende-zege-psv.html Verslag]
+}}
+{{Footballbox2
+| date  = 17 februari 2013
+| time  = 12:30
+| team1 = [[SBV Vitesse|Vitesse]]
+| score =2 – 0
+| team2 = [[FC Groningen]]
+| goals1=[[Mike Havenaar|Havenaar]] {{goal|53}} <br />[[Wilfried Bony|Bony]] {{goal|63|pen.}}
+| goals2=
+| location =[[Arnhem]]
+| stadium = [[GelreDome]]
+| attendance = 17.087
+| referee = [[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/475178-vitesse-simpel-langs-fc-groningen.html Verslag]
+}}
+{{Footballbox2
+| date  = 17 februari 2013
+| time  = 14:30
+| team1 = [[PEC Zwolle]]
+| score =3 – 2
+| team2 = [[Feyenoord]]
+| goals1=[[Graziano Pellè|Pellè]] {{goal|2|e.d.}} <br />[[Darryl Lachman|Lachman]] {{goal|6}} <br />[[Denni Avdić|Avdić]] {{goal|75}}
+| goals2=[[Graziano Pellè|Pellè]] {{goal|33||34}}
+| location =[[Zwolle]]
+| stadium = [[IJsseldeltastadion]]
+| attendance = 11.324
+| referee = [[Eric Braamhaar|Braamhaar]]
+| report=[https://nos.nl/artikel/475230-knappe-zege-pec-op-feyenoord.html Verslag]
+}}
+{{Footballbox2
+| date  = 17 februari 2013
+| time  = 14:30
+| team1 = [[ADO Den Haag]]
+| score= 2 – 1
+| team2 = [[sc Heerenveen]]
+| goals1=[[Danny Holla|Holla]] {{goal|24}} <br />[[Santi Kolk|Kolk]] {{goal|37}}
+| goals2=[[Sven Kums|Kums]] {{goal|13}} <br />[[Joey van den Berg|van den Berg]] {{rode kaart|2|35|44}}
+| location =[[Den Haag]]
+| stadium = [[Kyocera Stadion]]
+| attendance = 10.000
+| referee =[[Dennis Higler|Higler]]
+| report=[https://nos.nl/artikel/475231-ado-wint-thuis-van-heerenveen.html Verslag]
+}}
+{{Footballbox2
+| date  = 17 februari 2013
+| time  = 16:30
+| team1 = [[RKC Waalwijk]]
+| score =0 – 2
+| team2 = [[AFC Ajax|Ajax]]
+| goals1=
+| goals2=[[Niklas Moisander|Moisander]] {{goal|22}} <br />[[Christian Eriksen|Eriksen]] {{goal|40}}
+| location =[[Waalwijk (plaats)|Waalwijk]]
+| stadium = [[Mandemakers Stadion]]
+| attendance = 7.508
+| referee =[[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[https://nos.nl/artikel/475289-ajax-wint-uitduel-van-pover-rkc.html Verslag]
+}}
+----
+
+== Speelronde 24 ==
+{{Footballbox2
+| date  = 22 februari 2013
+| time  = 20:00
+| team1 = [[Willem II (voetbalclub)|Willem II]]
+| score = 2 – 3
+| team2 = [[N.E.C.]]
+| goals1=[[Robbie Haemhouts|Haemhouts]] {{goal|1}} <br />[[Aurélien Joachim|Joachim]] {{goal|52}}
+| goals2=[[Tim Cornelisse|Cornelisse]] {{goal|26|e.d.}} <br />[[Melvin Platje|Platje]] {{goal|33||42}}
+| location =[[Tilburg]]
+| stadium = [[Koning Willem II Stadion]]
+| attendance = 10.650
+| referee = [[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/477284-benauwde-zege-nec-op-willem-ii.html Verslag]
+}}
+{{Footballbox2
+| date  = 23 februari 2013
+| time  = 18:45
+| team1 = [[Heracles Almelo]]
+| score =3 – 5
+| team2 = [[SBV Vitesse|Vitesse]]
+| goals1= [[Lerin Duarte|Duarte]] {{goal|31}} <br />[[Geoffrey Castillion|Castillion]] {{goal|73}} <br />[[Thomas Bruns|Bruns]] {{rode kaart|2|55|86}} <br />[[Ninos Gouriye|Gouriye]] {{goal|90+3}}
+| goals2= [[Wilfried Bony|Bony]] {{goal|19||53||90+1}} <br />[[Marco van Ginkel|van Ginkel]] {{goal|23||51}}
+| location =[[Almelo]]
+| stadium = [[Polman Stadion]]
+| attendance = 8.460
+| referee = [[Dennis Higler|Higler]]
+| report=[https://nos.nl/artikel/477542-ruime-zege-vitesse-bij-heracles.html Verslag]
+}}
+{{Footballbox2
+| date  = 23 februari 2013
+| time  = 19:45
+| team1 = [[FC Groningen]]
+| score =1 – 0
+| team2 = [[PEC Zwolle]]
+| goals1=[[Michael de Leeuw|de Leeuw]] {{goal|90+3}}
+| goals2=
+| location =[[Groningen (stad)|Groningen]]
+| stadium = [[Euroborg]]
+| attendance = 20.817
+| referee =[[Ed Janssen|Janssen]]
+| report=[https://nos.nl/artikel/477553-groningen-op-valreep-langs-zwolle.html Verslag]
+}}
+{{Footballbox2
+| date  = 23 februari 2013
+| time  = 19:45
+| team1 = [[VVV-Venlo]]
+| score =1 – 0
+| team2 = [[RKC Waalwijk]]
+| goals1=[[Marcel Seip|Seip]] {{goal|31}}
+| goals2=
+| location =[[Venlo (stad)|Venlo]]
+| stadium = [[Seacon Stadion - De Koel -]]
+| attendance =5.950 
+| referee ={{BE-VLAG}} [[Tim Pots|Pots]]
+| report=[https://nos.nl/artikel/477554-vvv-pakt-drie-belangrijke-punten.html Verslag]
+}}
+{{Footballbox2
+| date  = 23 februari 2013
+| time  = 20:45
+| team1 = [[sc Heerenveen]]
+| score =2 – 1
+| team2 = [[FC Twente]]
+| goals1=[[Rajiv van La Parra|van La Parra]] {{goal|15}} <br />[[Alfreð Finnbogason|Finnbogason]] {{goal|79}}
+| goals2=[[Dmitri Boelykin|Boelykin]] {{goal|54}} <br />[[Edson Braafheid|Braafheid]] {{rode kaart|2|30|87}}
+| location =[[Heerenveen (plaats)|Heerenveen]]
+| stadium = [[Abe Lenstra Stadion]]
+| attendance =24.885
+| referee =[[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/477571-twente-verliest-in-heerenveen.html Verslag]
+}}
+{{Footballbox2
+| date  = 24 februari 2013
+| time  = 12:30
+| team1 = [[Feyenoord]]
+| score =2 – 1
+| team2 = [[PSV (voetbalclub)|PSV]]
+| goals1=[[Ruben Schaken|Schaken]] {{goal|47}} <br />[[Graziano Pellè|Pellè]] {{goal|68}}
+| goals2=[[Jeremain Lens|Lens]] {{goal|34}}
+| location =[[Rotterdam]]
+| stadium = [[Stadion Feijenoord]]
+| attendance =47.000 
+| referee = [[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/477724-feyenoord-klopt-psv-in-de-kuip.html Verslag]
+}}
+{{Footballbox2
+| date  = 24 februari 2013
+| time  = 14:30
+| team1 = [[AFC Ajax|Ajax]]
+| score = 1 – 1
+| team2 = [[ADO Den Haag]]
+| goals1=[[Lasse Schöne|Schöne]] {{goal|85}}
+| goals2=[[Tjaronn Chery|Chery]] {{goal|30}}
+| location =[[Amsterdam]]
+| stadium = [[Amsterdam ArenA]]
+| attendance =46.772
+| referee =[[Pol van Boekel|van Boekel]]
+| report=[https://nos.nl/artikel/477765-ajax-pas-laat-naast-ado-den-haag.html Verslag]
+}}
+{{Footballbox2
+| date  = 24 februari 2013
+| time  = 14:30
+| team1 = [[FC Utrecht]]
+| score = 4 – 0
+| team2 = [[Roda JC Kerkrade]]
+| goals1=[[Jacob Mulenga|Mulenga]] {{goal|19|pen.|65}} <br />[[Jan Wuytens|Wuytens]] {{goal|27}} <br />[[Tommy Oar|Oar]] {{goal|47}}
+| goals2=[[Abel Tamata|Tamata]] {{rode kaart|0|18}}
+| location =[[Utrecht (stad)|Utrecht]]
+| stadium = [[Stadion Galgenwaard]]
+| attendance =18.000
+| referee =[[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[https://nos.nl/artikel/477764-utrecht-ruim-langs-tien-man-roda.html Verslag]
+}}
+{{Footballbox2
+| date  = 24 februari 2013
+| time  = 16:30
+| team1 = [[AZ (voetbalclub)|AZ]]
+| score =0 – 1
+| team2 = [[NAC Breda]]
+| goals1=
+| goals2= [[Nemanja Gudelj|Gudelj]] {{goal|6}}
+| location =[[Alkmaar]]
+| stadium = [[AFAS Stadion]]
+| attendance = 16.089 
+| referee =[[Eric Braamhaar|Braamhaar]]
+| report=[https://nos.nl/artikel/477815-kleine-zege-nac-bij-machteloos-az.html Verslag]
+}}
+----
+
+== Speelronde 25 ==
+{{Footballbox2
+| date  = 1 maart 2013
+| time  = 20:00
+| team1 = [[SBV Vitesse|Vitesse]]
+| score = 2 – 0
+| team2 = [[FC Utrecht]]
+| goals1=[[Mike Havenaar|Havenaar]] {{goal|15}} <br />[[Wilfried Bony|Bony]] {{goal|56}}
+| goals2=
+| location =[[Arnhem]]
+| stadium = [[GelreDome]]
+| attendance = 18.608
+| referee =[[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/479907-vitesse-thuis-langs-fc-utrecht.html Verslag]
+}}
+{{Footballbox2
+| date  = 2 maart 2013
+| time  = 18:45
+| team1 = [[NAC Breda]]
+| score = 1 – 2
+| team2 = [[sc Heerenveen]]
+| goals1= [[Nemanja Gudelj|Gudelj]] {{goal|49}}
+| goals2= [[Alfreð Finnbogason|Finnbogason]] {{goal|82||85}}
+| location =[[Breda (stad)|Breda]]
+| stadium = [[Rat Verlegh Stadion]]
+| attendance = 17.750
+| referee =[[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/480197-heerenveen-pakt-zege-in-breda.html Verslag]
+}}
+{{Footballbox2
+| date  = 2 maart 2013
+| time  = 19:45
+| team1 = [[PSV (voetbalclub)|PSV]]
+| score = 2 – 0
+| team2 = [[VVV-Venlo]]
+| goals1=[[Memphis Depay|Depay]] {{goal|3}} <br />[[Mark van Bommel|van Bommel]] {{goal|90}}
+| goals2=
+| location =[[Eindhoven]]
+| stadium = [[Philips Stadion]]
+| attendance = 32.600
+| referee =[[Kevin Blom|Blom]]
+| report=[https://nos.nl/artikel/480215-psv-wint-op-eigen-veld-van-vvv.html Verslag]
+}}
+{{Footballbox2
+| date  = 2 maart 2013
+| time  = 19:45
+| team1 = [[PEC Zwolle]]
+| score = 2 – 0
+| team2 = [[Willem II (voetbalclub)|Willem II]]
+| goals1= [[Arsenio Valpoort|Valpoort]] {{goal|56}} <br />[[Mateusz Klich|Klich]] {{goal|60}}
+| goals2=
+| location =[[Zwolle]]
+| stadium = [[IJsseldeltastadion]]
+| attendance = 10.220
+| referee =[[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/480209-pec-neemt-afstand-van-rode-streep.html Verslag]
+}}
+{{Footballbox2
+| date  = 2 maart 2013
+| time  = 20:45
+| team1 = [[FC Twente]]
+| score =0 – 2
+| team2 = [[AFC Ajax|Ajax]]
+| goals1=
+| goals2=[[Niklas Moisander|Moisander]] {{goal|4}} <br />[[Toby Alderweireld|Alderweireld]] {{goal|35}}
+| location =[[Enschede]]
+| stadium = [[De Grolsch Veste]]
+| attendance = 30.000
+| referee =[[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/480231-ajax-te-sterk-voor-wankel-twente.html Verslag]
+}}
+{{Footballbox2
+| date  = 3 maart 2013
+| time  = 12:30
+| team1 = [[N.E.C.]]
+| score = 0 – 3
+| team2 = [[Feyenoord]]
+| goals1=
+| goals2=[[Jean-Paul Boëtius|Boëtius]] {{goal|11||83}} <br />[[Graziano Pellè|Pellè]] {{goal|42}}
+| location =[[Nijmegen]]
+| stadium = [[Goffertstadion]]
+| attendance = 12.500
+| referee =[[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/480360-feyenoord-haakt-aan-in-titelrace.html Verslag]
+}}
+{{Footballbox2
+| date  = 3 maart 2013
+| time  = 14:30
+| team1 = [[RKC Waalwijk]]
+| score = 2 – 1
+| team2 = [[AZ (voetbalclub)|AZ]]
+| goals1= [[Mart Lieder|Lieder]] {{goal|39||76}}
+| goals2=[[Jozy Altidore|Altidore]] {{goal|69}}
+| location =[[Waalwijk (plaats)|Waalwijk]]
+| stadium = [[Mandemakers Stadion]]
+| attendance = 6.000
+| referee =[[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/480419-rkc-vergroot-de-problemen-bij-az.html Verslag]
+}}
+{{Footballbox2
+| date  = 3 maart 2013
+| time  = 14:30
+| team1 = [[Roda JC Kerkrade]]
+| score = 4 – 1
+| team2 = [[FC Groningen]]
+| goals1=[[Frank Demouge|Demouge]] {{goal|1||41}} <br />[[Guus Hupperts|Hupperts]] {{goal|29}} <br />[[Sanharib Malki Sabah|Malki]] {{goal|48}}
+| goals2=[[David Texeira|Texeira]] {{goal|7}}
+| location =[[Kerkrade (plaats)|Kerkrade]]
+| stadium = [[Parkstad Limburg Stadion]]
+| attendance =13.112
+| referee ={{BE-VLAG}} [[Joeri van de Velde|van de Velde]] 
+| report=[https://nos.nl/artikel/480421-roda-jc-eenvoudig-langs-groningen.html Verslag]
+}}
+{{Footballbox2
+| date  = 3 maart 2013
+| time  = 16:30
+| team1 = [[ADO Den Haag]]
+| score = 3 – 1
+| team2 = [[Heracles Almelo]]
+| goals1=[[Mike van Duinen|van Duinen]] {{goal|65||81}} <br />[[Tjaronn Chery|Chery]] {{goal|87}}
+| goals2=[[Geoffrey Castillion|Castillion]] {{goal|76}}
+| location =[[Den Haag]]
+| stadium = [[Kyocera Stadion]]
+| attendance = 11.147
+| referee =[[Tom van Sichem|van Sichem]]
+| report=[https://nos.nl/artikel/480470-opportuun-ado-verslaat-heracles.html Verslag]
+}}
+----
+
+== Speelronde 26 ==
+{{Footballbox2
+| date  = 8 maart 2013
+| time  = 20:00
+| team1 = [[FC Groningen]]
+| score = 1 – 1
+| team2 = [[NAC Breda]]
+| goals1= [[Maikel Kieftenbeld|Kieftenbeld]] {{goal|48}}
+| goals2= [[Jordy Buijs|Buijs]] {{goal|50|pen.}}
+| location =[[Groningen (stad)|Groningen]]
+| stadium = [[Euroborg]]
+| attendance = 21.064
+| referee =[[Pol van Boekel|van Boekel]]
+| report=[https://nos.nl/artikel/482569-nac-neemt-punt-mee-uit-groningen.html Verslag]
+}}
+{{Footballbox2
+| date  = 9 maart 2013
+| time  = 18:45
+| team1 = [[sc Heerenveen]]
+| score = 2 – 1
+| team2 = [[PSV (voetbalclub)|PSV]]
+| goals1= [[Marten de Roon|de Roon]] {{goal|8}} <br />[[Yassine El Ghanassy|El Ghanassy]] {{goal|38}}
+| goals2= [[Kevin Strootman|Strootman]] {{goal|74}}
+| location =[[Heerenveen (plaats)|Heerenveen]]
+| stadium = [[Abe Lenstra Stadion]]
+| attendance = 24.948
+| referee =[[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[https://nos.nl/artikel/482845-psv-verliest-uit-van-heerenveen.html Verslag]
+}}
+{{Footballbox2
+| date  = 9 maart 2013
+| time  = 19:45
+| team1 = [[Heracles Almelo]]
+| score = 1 – 0
+| team2 = [[N.E.C.]]
+| goals1= [[Everton Ramos da Silva|Everton]] {{goal|58}} <br />[[Thomas Bruns|Bruns]] {{rode kaart|0|67}}
+| goals2=
+| location =[[Almelo]]
+| stadium = [[Polman Stadion]]
+| attendance =8.405 
+| referee = [[Ed Janssen|Janssen]]
+| report=[https://nos.nl/artikel/482861-nipte-zege-heracles-almelo-op-nec.html Verslag]
+}}
+{{Footballbox2
+| date  = 9 maart 2013
+| time  = 19:45
+| team1 = [[Willem II (voetbalclub)|Willem II]]
+| score = 1 – 0
+| team2 = [[VVV-Venlo]]
+| goals1=[[Danny Guijt|Guijt]] {{goal|89}}
+| goals2=
+| location =[[Tilburg]]
+| stadium = [[Koning Willem II Stadion]]
+| attendance = 13.000
+| referee = [[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/482862-willem-ii-grijpt-laatste-strohalm.html Verslag]
+}}
+{{Footballbox2
+| date  = 9 maart 2013
+| time  = 20:45
+| team1 = [[AZ (voetbalclub)|AZ]]
+| score = 1 – 1
+| team2 = [[ADO Den Haag]]
+| goals1=[[Viktor Elm|Elm]] {{goal|25}}
+| goals2=[[Mike van Duinen|van Duinen]] {{goal|10}}
+| location =[[Alkmaar]]
+| stadium = [[AFAS Stadion]]
+| attendance =16.278
+| referee =[[Serdar Gözübüyük|Gözübüyük]]
+| report=[https://nos.nl/artikel/482880-az-wint-ook-niet-van-ado.html Verslag]
+}}
+{{Footballbox2
+| date  = 10 maart 2013
+| time  = 12:30
+| team1 = [[Roda JC Kerkrade]]
+| score = 0 – 1
+| team2 = [[Feyenoord]]
+| goals1=
+| goals2=[[Graziano Pellè|Pellè]] {{goal|30}}
+| location =[[Kerkrade (plaats)|Kerkrade]]
+| stadium = [[Parkstad Limburg Stadion]]
+| attendance =16.200 
+| referee =[[Pieter Vink|Vink]]
+| report=
+}}
+{{Footballbox2
+| date  = 10 maart 2013
+| time  = 14:30
+| team1 = [[AFC Ajax|Ajax]]
+| score = 3 – 0
+| team2 = [[PEC Zwolle]]
+| goals1= [[Kolbeinn Sigþórsson|Sigþórsson]] {{goal|19}} <br />[[Siem de Jong|de Jong]] {{goal|26}} <br />[[Derk Boerrigter|Boerrigter]] {{goal|80}}
+| goals2=
+| location =[[Amsterdam]]
+| stadium = [[Amsterdam ArenA]]
+| attendance = 51.650
+| referee =[[Tom van Sichem|van Sichem]]
+| report=[https://nos.nl/artikel/483057-ajax-koploper-na-zege-op-zwolle.html Verslag]
+}}
+{{Footballbox2
+| date  = 10 maart 2013
+| time  = 14:30
+| team1 = [[FC Utrecht]]
+| score =1 – 0
+| team2 = [[RKC Waalwijk]]
+| goals1=[[Jacob Mulenga|Mulenga]] {{goal|78}}
+| goals2=
+| location =[[Utrecht (stad)|Utrecht]]
+| stadium = [[Stadion Galgenwaard]]
+| attendance =18.143
+| referee =[[Eric Braamhaar|Braamhaar]]
+| report=[https://nos.nl/artikel/483060-mulenga-kopt-utrecht-langs-rkc.html Verslag]
+}}
+{{Footballbox2
+| date  = 10 maart 2013
+| time  = 16:30
+| team1 = [[FC Twente]]
+| score = 0 – 1
+| team2 = [[SBV Vitesse|Vitesse]]
+| goals1=
+| goals2=[[Wilfried Bony|Bony]] {{goal|63}}
+| location =[[Enschede]]
+| stadium = [[De Grolsch Veste]]
+| attendance =29.700 
+| referee = [[Ruud Bossen|Bossen]]
+| report=[https://nos.nl/artikel/483111-vitesse-klopt-twente-in-enschede.html Verslag]
+}}
+----
+
+== Speelronde 27 ==
+{{Footballbox2
+| date  = 15 maart 2013
+| time  = 20:00
+| team1 = [[PEC Zwolle]]
+| score = 3 – 2
+| team2 = [[Roda JC Kerkrade]]
+| goals1=[[Bart van Hintum|van Hintum]] {{goal|10}} <br />[[Youness Mokhtar|Mokhtar]] {{goal|32}} <br />[[Denni Avdić|Avdić]] {{goal|73}}
+| goals2=[[Sanharib Malki Sabah|Malki]] {{goal|6}} <br />[[Bart Biemans|Biemans]] {{goal|35}} 
+| location =[[Zwolle]]
+| stadium = [[IJsseldeltastadion]]
+| attendance = 10.500
+| referee =[[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/485130-pec-in-zwolle-te-sterk-voor-roda.html Verslag]
+}}
+{{Footballbox2
+| date  = 16 maart 2013
+| time  = 18:45
+| team1 = [[N.E.C.]]
+| score = 1 – 3
+| team2 = [[sc Heerenveen]]
+| goals1= [[Ruud Boymans|Boymans]] {{goal|62}}
+| goals2= [[Alfreð Finnbogason|Finnbogason]] {{goal|70}} <br />[[Filip Đuričić|Đuričić]] {{goal|73||90+2}}
+| location =[[Nijmegen]]
+| stadium = [[Goffertstadion]]
+| attendance =11.503
+| referee =[[Eric Braamhaar|Braamhaar]]
+| report=[https://nos.nl/artikel/485377-heerenveen-wint-ook-bij-nec.html Verslag]
+}}
+{{Footballbox2
+| date  = 16 maart 2013
+| time  = 19:45
+| team1 = [[PSV (voetbalclub)|PSV]]
+| score = 2 – 0
+| team2 = [[RKC Waalwijk]]
+| goals1=[[Dries Mertens|Mertens]] {{goal|6|pen.}} <br />[[Georginio Wijnaldum|Wijnaldum]] {{goal|69}}
+| goals2=
+| location =[[Eindhoven]]
+| stadium = [[Philips Stadion]]
+| attendance = 34.000
+| referee =[[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/485392-psv-na-zege-op-rkc-weer-koploper.html Verslag]
+}}
+{{Footballbox2
+| date  = 16 maart 2013
+| time  = 19:45
+| team1 = [[VVV-Venlo]]
+| score = 0 – 2
+| team2 = [[Heracles Almelo]]
+| goals1=
+| goals2=[[Everton Ramos da Silva|Everton]] {{goal|61}} <br />[[Mike te Wierik|te Wierik]] {{goal|67}}
+| location =[[Venlo (stad)|Venlo]]
+| stadium = [[Seacon Stadion - De Koel -]]
+| attendance = 7.000
+| referee =[[Serdar Gözübüyük|Gözübüyük]]
+| report=[https://nos.nl/artikel/485393-heracles-vergroot-zorgen-vvv.html Verslag]
+}}
+{{Footballbox2
+| date  = 16 maart 2013
+| time  = 20:45
+| team1 = [[ADO Den Haag]]
+| score = 0 – 4
+| team2 = [[SBV Vitesse|Vitesse]]
+| goals1=
+| goals2= [[Wilfried Bony|Bony]] {{goal|8||39}} <br />[[Marco van Ginkel|van Ginkel]] {{goal|55}} <br />[[Mike Havenaar|Havenaar]] {{goal|85}} 
+| location =[[Den Haag]]
+| stadium = [[Kyocera Stadion]]
+| attendance = 10.000
+| referee = [[Reinold Wiedemeijer|Wiedemeijer]] 
+| report=[https://nos.nl/artikel/485403-vitesse-geeft-ado-les-in-scoren.html Verslag]
+}}
+{{Footballbox2
+| date  = 17 maart 2013
+| time  = 12:30
+| team1 = [[NAC Breda]]
+| score = 4 – 0
+| team2 = [[Willem II (voetbalclub)|Willem II]]
+| goals1=[[Kees Luijckx|Luijckx]] {{goal|11}} <br />[[Mats Seuntjens|Seuntjens]] {{goal|72}} <br />[[Elson Hooi|Hooi]] {{goal|79}} <br />[[Danny Verbeek|Verbeek]] {{goal|80}}
+| goals2=
+| location =[[Breda (stad)|Breda]]
+| stadium = [[Rat Verlegh Stadion]]
+| attendance = 16.500
+| referee =[[Danny Makkelie|Makkelie]] 
+| report=[https://nos.nl/artikel/485553-nac-breda-simpel-langs-willem-ii.html Verslag]
+}}
+{{Footballbox2
+| date  = 17 maart 2013
+| time  = 14:30
+| team1 = [[AZ (voetbalclub)|AZ]]
+| score = 2 – 3
+| team2 = [[AFC Ajax|Ajax]]
+| goals1= [[Markus Henriksen|Henriksen]] {{goal|47}} <br />[[Jozy Altidore|Altidore]] {{goal|74}}
+| goals2= [[Siem de Jong|de Jong]] {{goal|20||59}} <br />[[Daley Blind|Blind]] {{goal|22}}
+| location =[[Alkmaar]]
+| stadium = [[AFAS Stadion]]
+| attendance =17.016
+| referee = [[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/485599-ajax-leidt-weer-na-winst-bij-az.html Verslag]
+}}
+{{Footballbox2
+| date  = 17 maart 2013
+| time  = 14:30
+| team1 = [[Feyenoord]]
+| score = 2 – 1
+| team2 = [[FC Utrecht]]
+| goals1=[[Graziano Pellè|Pellè]] {{goal|32}} <br />[[Daryl Janmaat|Janmaat]] {{goal|61}}
+| goals2=[[Cedric van der Gun|van der Gun]] {{goal|59}}
+| location =[[Rotterdam]]
+| stadium = [[Stadion Feijenoord]]
+| attendance =47.000 
+| referee = [[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/485600-feyenoord-is-fc-utrecht-de-baas.html Verslag]
+}}
+{{Footballbox2
+| date  = 17 maart 2013
+| time  = 16:30
+| team1 = [[FC Groningen]]
+| score = 0 – 3
+| team2 = [[FC Twente]]
+| goals1=[[Marco Bizot|Bizot]] {{rode kaart|0|78}}
+| goals2=[[Leroy Fer|Fer]] {{goal|45+1}} <br />[[Dušan Tadić|Tadić]] {{goal|80|pen.}} <br />[[Luc Castaignos|Castaignos]] {{goal|87}} 
+| location =[[Groningen (stad)|Groningen]]
+| stadium = [[Euroborg]]
+| attendance = 21.330
+| referee = [[Kevin Blom|Blom]]
+| report=[https://nos.nl/artikel/485632-eerste-zege-fc-twente-in-2013.html Verslag]
+}}
+----
+== Speelronde 28 ==
+{{Footballbox2
+| date  = 30 maart 2013
+| time  = 18:45
+| team1 = [[FC Twente]]
+| score = 1 – 1 
+| team2 = [[NAC Breda]]
+| goals1= [[Wout Brama|Brama]] {{goal|83}}
+| goals2= [[Kenny van der Weg|van der Weg]] {{goal|50}}
+| location =[[Enschede]]
+| stadium = [[De Grolsch Veste]]
+| attendance = 29.250
+| referee = [[Ed Janssen|Janssen]]
+| report=[https://nos.nl/artikel/490391-twente-moeizaam-gelijk-tegen-nac.html Verslag]
+}}
+{{Footballbox2
+| date  = 30 maart 2013
+| time  = 19:45
+| team1 = [[FC Utrecht]]
+| score = 2 – 1
+| team2 = [[VVV-Venlo]]
+| goals1=[[Édouard Duplan|Duplan]] {{goal|5}} <br />[[Leon de Kogel|de Kogel]] {{goal|16}}
+| goals2= [[Bryan Linssen|Linssen]] {{goal|37}}
+| location =[[Utrecht (stad)|Utrecht]]
+| stadium = [[Stadion Galgenwaard]]
+| attendance = 19.245
+| referee = [[Dennis Higler|Higler]]
+| report=[https://nos.nl/artikel/490411-utrecht-thuis-moeizaam-langs-vvv.html Verslag]
+}}
+{{Footballbox2
+| date  = 30 maart 2013
+| time  = 19:45
+| team1 = [[Willem II (voetbalclub)|Willem II]]
+| score = 1 – 2
+| team2 = [[FC Groningen]]
+| goals1= [[Robbie Haemhouts|Haemhouts]] {{goal|26}}
+| goals2= [[Leandro Bacuna|Bacuna]] {{goal|66|pen.}} <br />[[David Texeira|Texeira]] {{goal|72}}
+| location = [[Tilburg]]
+| stadium = [[Koning Willem II-stadion]]
+| attendance = 11.450
+| referee = [[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/490413-willem-ii-geeft-zege-uit-handen.html Verslag]
+}}
+{{Footballbox2
+| date  = 30 maart 2013
+| time  = 20:45
+| team1 = [[sc Heerenveen]]
+| score = 2 – 0
+| team2 = [[Feyenoord]]
+| goals1= [[Alfreð Finnbogason|Finnbogason]] {{goal|85}} <br />[[Yassine El Ghanassy|El Ghanassy]] {{goal|89}}
+| goals2= 
+| location =[[Heerenveen (plaats)|Heerenveen]]
+| stadium = [[Abe Lenstra Stadion]]
+| attendance = 26.100
+| referee = [[Kevin Blom|Blom]]
+| report=[https://nos.nl/artikel/490431-feyenoord-onderuit-bij-heerenveen.html Verslag]
+}}
+{{Footballbox2
+| date  = 31 maart 2013
+| time  = 12:30
+| team1 = [[Roda JC Kerkrade]]
+| score = 2 – 2
+| team2 = [[PSV (voetbalclub)|PSV]]
+| goals1=[[Frank Demouge|Demouge]] {{goal|13}} <br />[[Sanharib Malki Sabah|Malkii]] {{goal|87}}
+| goals2= [[Ola Toivonen|Toivonen]] {{goal|19||32}}
+| location = [[Kerkrade (plaats)|Kerkrade]]
+| stadium = [[Parkstad Limburg Stadion]]
+| attendance = 15.450
+| referee = [[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/490540-psv-loopt-averij-op-bij-roda-jc.html Verslag]
+}}
+{{Footballbox2
+| date  = 31 maart 2013
+| time  = 14:30
+| team1 = [[SBV Vitesse|Vitesse]]
+| score = 2 – 1
+| team2 = [[PEC Zwolle]]
+| goals1= [[Wilfried Bony|Bony]] {{goal|9}} <br />[[Mike Havenaar|Havenaar]] {{goal|35}}
+| goals2= [[Arsenio Valpoort|Valpoort]] {{goal|78}}
+| location = [[Arnhem]]
+| stadium = [[GelreDome]]
+| attendance = 18.516
+| referee = {{BE-VLAG}} [[Johan Verbist|Verbist]]
+| report=[https://nos.nl/artikel/490578-vitesse-na-zege-gedeeld-tweede.html Verslag]
+}}
+{{Footballbox2
+| date  = 31 maart 2013
+| time  = 14:30
+| team1 = [[RKC Waalwijk]]
+| score = 4 – 0
+| team2 = [[ADO Den Haag]]
+| goals1=[[Mart Lieder|Lieder]] {{goal|9}} <br />[[Vito Wormgoor|Wormgoor]] {{goal|42|e.d.}} <br />[[Robert Braber|Braber]] {{goal|45+2}} <br />[[Henrico Drost|Drost]] {{goal|87}}
+| goals2= 
+| location =[[Waalwijk (plaats)|Waalwijk]]
+| stadium = [[Mandemakers Stadion]]
+| attendance =6.000 
+| referee = [[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/490582-rkc-profiteert-van-haagse-offday.html Verslag]
+}}
+{{Footballbox2
+| date  = 31 maart 2013
+| time  = 14:30
+| team1 = [[Heracles Almelo]]
+| score = 1 – 2
+| team2 = [[AZ (voetbalclub)|AZ]]
+| goals1= [[Mike te Wierik|te Wierik]] {{goal|43}}
+| goals2= [[Markus Henriksen|Henriksen]] {{goal|22}} <br />[[Mike te Wierik|te Wierik]] {{goal|24|e.d.}} <br />[[Thomas Lam|Lam]] {{rode kaart|0|31}}
+| location =[[Almelo]]
+| stadium = [[Polman Stadion]]
+| attendance =8.481 
+| referee = [[Pol van Boekel|van Boekel]]
+| report=[https://nos.nl/artikel/490574-az-worstelt-zich-langs-heracles.html Verslag]
+}}
+{{Footballbox2
+| date  = 31 maart 2013
+| time  = 16:30
+| team1 = [[AFC Ajax|Ajax]]
+| score =4 – 1
+| team2 = [[N.E.C.]]
+| goals1= [[Viktor Fischer|Fischer]] {{goal|21||77}} <br />[[Rens van Eijden|van Eijden]] {{goal|25|e.d.}} <br />[[Ryan Babel|Babel]] {{goal|81}} 
+| goals2=[[Nick van der Velden|van der Velden]] {{goal|78}} 
+| location = [[Amsterdam (hoofdbetekenis)|Amsterdam]]
+| stadium =  [[Amsterdam ArenA]]
+| attendance = 51.376
+| referee = [[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/490623-winnend-ajax-steviger-aan-kop.html Verslag]
+}}
+----
+
+== Speelronde 29 ==
+{{Footballbox2
+| date  = 5 april 2013 
+| time  = 20:00
+| team1 = [[Feyenoord]]
+| score = 1 – 0
+| team2 = [[VVV-Venlo]]
+| goals1= [[Graziano Pellè|Pellè]] {{goal|71}}
+| goals2= 
+| location = [[Rotterdam]]
+| stadium = [[Stadion Feijenoord]]
+| attendance = 47.000
+| referee = [[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/492634-moeizame-zege-feyenoord-op-vvv.html Verslag] 
+}}
+{{Footballbox2
+| date  = 6 april 2013
+| time  = 18:45
+| team1 = [[SBV Vitesse|Vitesse]]
+| score = 3 – 0 
+| team2 = [[NAC Breda]]
+| goals1= [[Wilfried Bony|Bony]] {{goal|28||59}} <br />[[Renato Ibarra|Ibarra]] {{goal|50}}
+| goals2= 
+| location =[[Arnhem]]
+| stadium = [[GelreDome]]
+| attendance = 20.857
+| referee = [[Serdar Gözübüyük|Gözübüyük]]
+| report=[https://nos.nl/artikel/492875-vitesse-zet-nac-eenvoudig-opzij.html Verslag]
+}}
+{{Footballbox2
+| date  = 6 april 2013
+| time  = 19:45
+| team1 = [[FC Twente]]
+| score = 2 – 0 
+| team2 = [[Roda JC Kerkrade]]
+| goals1= [[Luc Castaignos|Castaignos]] {{goal|44}} <br />[[Nacer Chadli|Chadli]] {{goal|56}}
+| goals2= 
+| location = [[Enschede]]
+| stadium =[[De Grolsch Veste]]
+| attendance = 29.200
+| referee =[[Dennis Higler|Higler]]
+| report=[https://nos.nl/artikel/492896-eindelijk-weer-thuiszege-twente.html Verslag]
+}}
+{{Footballbox2
+| date  = 6 april 2013
+| time  = 19:45
+| team1 = [[PEC Zwolle]]
+| score = 1 – 1 
+| team2 = [[RKC Waalwijk]]
+| goals1= [[Youness Mokhtar|Mokhtar]] {{goal|21}}
+| goals2= [[Florian Jozefzoon|Jozefzoon]] {{goal|7}} 
+| location =[[Zwolle]]
+| stadium = [[IJsseldeltastadion]]
+| attendance = 11.324
+| referee =[[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/492895-pec-en-rkc-in-evenwicht-in-zwolle.html Verslag]
+}}
+{{Footballbox2
+| date  = 6 april 2013
+| time  = 20:45
+| team1 = [[Willem II (voetbalclub)|Willem II]]
+| score = 1 – 3
+| team2 = [[PSV (voetbalclub)|PSV]]
+| goals1= [[Jordens Peters|Peters]] {{goal|54}}
+| goals2= [[Mark van Bommel|van Bommel]] {{goal|45+1}} <br />[[Ola Toivonen|Toivonen]] {{goal|76}} <br />[[Timothy Derijck|Derijck]] {{goal|82}}
+| location = [[Tilburg]]
+| stadium =[[Koning Willem II-stadion]]
+| attendance = 13.000
+| referee =[[Bas Nijhuis|Nijhuis]]
+| report=[https://nos.nl/artikel/492909-psv-worstelt-zich-langs-willem-ii.html Verslag]
+}}
+{{Footballbox2
+| date  = 7 april 2013
+| time  = 12:30
+| team1 = [[FC Utrecht]]
+| score = 1 – 0
+| team2 = [[ADO Den Haag]]
+| goals1= [[Jens Toornstra|Toornstra]] {{goal|71}}
+| goals2= 
+| location =[[Utrecht (stad)|Utrecht]]
+| stadium =[[Stadion Galgenwaard]]
+| attendance =17.000 
+| referee =[[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/493022-nipte-zege-utrecht-op-den-haag.html Verslag]
+}}
+{{Footballbox2
+| date  = 7 april 2013
+| time  = 14:30
+| team1 = [[FC Groningen]]
+| score = 3 – 1  
+| team2 = [[sc Heerenveen]]
+| goals1= [[Jukka Raitala|Raitala]] {{goal|3|e.d.}} <br />[[Leandro Bacuna|Bacuna]] {{goal|42|pen.}} <br />[[Michael de Leeuw|de Leeuw]] {{goal|87}}
+| goals2= [[Lukáš Mareček|Mareček]] {{goal|70}}
+| location =[[Groningen (stad)|Groningen]]
+| stadium =[[Euroborg]]
+| attendance = 22.505
+| referee =[[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/493071-heerenveen-onderuit-in-groningen.html Verslag]
+}}
+{{Footballbox2
+| date  = 7 april 2013
+| time  = 14:30
+| team1 = [[N.E.C.]]
+| score = 1 – 1
+| team2 = [[AZ (voetbalclub)|AZ]]
+| goals1= [[Kevin Conboy|Conboy]] {{goal|19}} <br />[[Nick van der Velden|van der Velden]] {{rode kaart|0|61}}
+| goals2= [[Adam Maher|Maher]] {{goal|17}}
+| location = [[Nijmegen]]
+| stadium =[[Goffertstadion]]
+| attendance = 12.200
+| referee =[[Tom van Sichem|van Sichem]]
+| report=[https://nos.nl/artikel/493070-tiental-nec-houdt-stand-tegen-az.html Verslag]
+}}
+{{Footballbox2
+| date  = 7 april 2013
+| time  = 16:30
+| team1 = [[AFC Ajax|Ajax]]
+| score = 4 – 0 
+| team2 = [[Heracles Almelo]]
+| goals1= [[Lasse Schöne|Schöne]] {{goal|13}} <br />[[Kenneth Vermeer|Vermeer]] {{rode kaart|0|48}} <br />[[Kolbeinn Sigþórsson|Sigþórsson]] {{goal|52}} <br />[[Ryan Babel|Babel]] {{goal|75}} <br />[[Christian Eriksen|Eriksen]] {{goal|84}} 
+| goals2= 
+| location =[[Amsterdam]]
+| stadium = [[Amsterdam ArenA]]
+| attendance = 51.947
+| referee =[[Ruud Bossen|Bossen]]
+| report=
+}}
+----
+
+== Speelronde 30 ==
+{{Footballbox2
+| date  = 12 april 2013 
+| time  = 20:00
+| team1 = [[VVV-Venlo]]
+| score = 0 – 2
+| team2 = [[PEC Zwolle]]
+| goals1= 
+| goals2= [[Fred Benson|Benson]] {{goal|12||63}}
+| location =[[Venlo (stad)|Venlo]]
+| stadium = [[Seacon Stadion - De Koel -]]
+| attendance = 7.100
+| referee = [[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[https://nos.nl/artikel/495093-benson-bezorgt-pec-zege-bij-vvv.html Verslag] 
+}}
+{{Footballbox2
+| date  = 13 april 2013 
+| time  = 18:45
+| team1 = [[Roda JC Kerkrade]]
+| score = 3 – 3
+| team2 = [[SBV Vitesse|Vitesse]]
+| goals1= [[Sanharib Malki Sabah|Malki]] {{goal|63|pen.}} <br />[[Frank Demouge|Demouge]] {{goal|70}} <br />[[Mitchell Donald|Donald]] {{goal|90+5}}
+| goals2= [[Mike Havenaar|Havenaar]] {{goal|26||36}} <br />[[Wilfried Bony|Bony]] {{goal|55}}
+| location =[[Kerkrade (plaats)|Kerkrade]]
+| stadium = [[Parkstad Limburg Stadion]]
+| attendance = 14.452
+| referee = [[Richard Liesveld|Liesveld]]
+| report=[https://nos.nl/artikel/495333-vitesse-verspeelt-zege-bij-roda.html Verslag] 
+}}
+{{Footballbox2
+| date  = 13 april 2013 
+| time  = 19:45
+| team1 = [[Heracles Almelo]]
+| score = 0 – 2
+| team2 = [[FC Groningen]]
+| goals1= 
+| goals2= [[David Texeira|Texeira]] {{goal|62}} <br />[[Leandro Bacuna|Bacuna]] {{goal|76|pen.}}
+| location = [[Almelo]]
+| stadium = [[Polman Stadion]]
+| attendance = 8.480
+| referee = [[Pieter Vink|Vink]]
+| report= [https://nos.nl/artikel/495348-degelijk-groningen-klopt-heracles.html Verslag]
+}}
+{{Footballbox2
+| date  = 13 april 2013 
+| time  = 19:45
+| team1 = [[NAC Breda]]
+| score = 2 – 0
+| team2 = [[N.E.C.]]
+| goals1= [[Anthony Lurling|Lurling]] {{goal|82}} <br />[[Elson Hooi|Hooi]] {{goal|85}}
+| goals2= 
+| location = [[Breda (stad)|Breda]]
+| stadium = [[Rat Verlegh Stadion]]
+| attendance = 17.400
+| referee = {{BE-VLAG}} [[Frederik Geldhof|Geldhof]]
+| report= [https://nos.nl/artikel/495351-nac-is-in-breda-te-sterk-voor-nec.html Verslag]
+}}
+{{Footballbox2
+| date  = 13 april 2013 
+| time  = 20:45
+| team1 = [[ADO Den Haag]]
+| score = 1 – 3
+| team2 = [[FC Twente]]
+| goals1= [[Mike van Duinen|van Duinen]] {{goal|41}} <br />[[Danny Holla|Holla]] {{rode kaart|2|51|60}}
+| goals2= [[Douglas Franco Teixeira|Douglas]] {{goal|24}} <br />[[Dmitri Boelykin|Boelykin]] {{goal|81||83}}
+| location = [[Den Haag]]
+| stadium = [[Kyocera Stadion]]
+| attendance = 10.330
+| referee = [[Pol van Boekel|van Boekel]]
+| report= [https://nos.nl/artikel/495378-boelykin-schiet-twente-langs-ado.html Verslag]
+}}
+{{Footballbox2
+| date  = 14 april 2013 
+| time  = 12:30
+| team1 = [[sc Heerenveen]]
+| score = 3 – 2
+| team2 = [[Willem II (voetbalclub)|Willem II]]
+| goals1= [[Yassine El Ghanassy|El Ghanassy]] {{goal|53}} <br />[[Alfreð Finnbogason|Finnbogason]] {{goal|55||84|pen.}}
+| goals2= [[Ricardo Ippel|Ippel]] {{goal|12}} <br />[[Aurélien Joachim|Joachim]] {{goal|80}}
+| location =[[Heerenveen (plaats)|Heerenveen]]
+| stadium = [[Abe Lenstra Stadion]]
+| attendance = 25.306
+| referee = [[Jochem Kamphuis|Kamphuis]]
+| report= [https://nos.nl/artikel/495504-heerenveen-nipt-langs-willem-ii.html Verslag]
+}}
+{{Footballbox2
+| date  = 14 april 2013 
+| time  = 14:30
+| team1 = [[RKC Waalwijk]]
+| score = 1 – 1
+| team2 = [[Feyenoord]]
+| goals1= [[Sander Duits|Duits]] {{goal|55}}
+| goals2= [[Graziano Pellè|Pellè]] {{goal|13|pen.}}
+| location =[[Waalwijk (plaats)|Waalwijk]]
+| stadium = [[Mandemakers Stadion]]
+| attendance = 7.000
+| referee = [[Serdar Gözübüyük|Gözübüyük]]
+| report=[https://nos.nl/artikel/495547-feyenoord-verspeelt-punten-bij-rkc.html Verslag] 
+}}
+{{Footballbox2
+| date  = 14 april 2013 
+| time  = 14:30
+| team1 = [[AZ (voetbalclub)|AZ]]
+| score = 6 – 0
+| team2 = [[FC Utrecht]]
+| goals1= [[Jozy Altidore|Altidore]] {{goal|28|pen.|34|pen.|37}} <br />[[Mike van der Hoorn|van der Hoorn]] {{goal|45+1|e.d.}} <br />[[Markus Henriksen|Henriksen]] {{goal|61}} <br />[[Aron Jóhannsson|Jóhannsson]] {{goal|90}}
+| goals2= [[Anouar Kali|Kali]] {{rode kaart|2|20|27}} <br />[[Jan Wuytens|Wuytens]] {{rode kaart|2|24|33}}
+| location = [[Alkmaar (hoofdbetekenis)|Alkmaar]]
+| stadium = [[AFAS Stadion]]
+| attendance = 16.610
+| referee = [[Ed Janssen|Janssen]]
+| report= [https://nos.nl/artikel/495548-az-ruim-langs-negental-fc-utrecht.html Verslag]
+}}
+{{Footballbox2
+| date  = 14 april 2013
+| time  = 16:30 
+| team1 = [[PSV (voetbalclub)|PSV]]
+| score = 2 – 3
+| team2 = [[AFC Ajax|Ajax]]
+| goals1= [[Jeremain Lens|Lens]] {{goal|43||69}}
+| goals2= [[Kolbeinn Sigþórsson|Sigþórsson]] {{goal|33}} <br />[[Christian Eriksen|Eriksen]] {{goal|52}} <br />[[Derk Boerrigter|Boerrigter]] {{goal|77}} 
+| location =[[Eindhoven]]
+| stadium = [[Philips Stadion]]
+| attendance = 34.500
+| referee = [[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/495607-titel-ajax-nabij-na-zege-op-psv.html Verslag] 
+}}
+----
+
+== Speelronde 31 ==
+{{Footballbox2
+| date  = 19 april 2013 
+| time  = 20:00
+| team1 = [[AFC Ajax|Ajax]]
+| score = 1 – 1
+| team2 = [[sc Heerenveen]]
+| goals1= [[Viktor Fischer|Fischer]] {{goal|26}}
+| goals2= [[Alfreð Finnbogason|Finnbogason]] {{goal|53}}
+| location =[[Amsterdam]]
+| stadium = [[Amsterdam ArenA]]
+| attendance =51.701
+| referee = [[Serdar Gözübüyük|Gözübüyük]]
+| report=[https://nos.nl/artikel/497660-ajax-thuis-niet-langs-heerenveen.html Verslag]
+}}
+{{Footballbox2
+| date  = 20 april 2013 
+| time  = 18:45
+| team1 = [[FC Groningen]]
+| score = 2 – 1
+| team2 = [[ADO Den Haag]]
+| goals1= [[Género Zeefuik|Zeefuik]] {{goal|38}}<br>[[David Texeira|Texeira]] {{goal|42}}<br>[[Virgil van Dijk|van Dijk]] {{rode kaart|0|64}} 
+| goals2= [[Kevin Jansen|Jansen]] {{goal|75}} {{rode kaart|2|45+2|86}}
+| location = [[Groningen (stad)|Groningen]]
+| stadium = [[Euroborg]]
+| attendance =22.028
+| referee = [[Tom van Sichem|van Sichem]]
+| report= [https://nos.nl/artikel/497933-groningen-schudt-ado-van-zich-af.html Verslag]
+}}
+{{Footballbox2
+| date  = 20 april 2013 
+| time  = 19:45
+| team1 = [[Heracles Almelo]]
+| score = 4 – 0
+| team2 = [[RKC Waalwijk]]
+| goals1= [[Kwame Quansah|Quansah]] {{goal|42|pen.}}<br>[[Marko Vejinović|Vejinović]] {{goal|65}}<br>[[Everton Ramos da Silva|Everton]] {{goal|71||85}}
+| goals2= 
+| location = [[Almelo]]
+| stadium = [[Polman Stadion]] 
+| attendance =8.468
+| referee = [[Reinold Wiedemeijer|Wiedemeijer]]
+| report= [https://nos.nl/artikel/497945-ruime-thuiszege-heracles-op-rkc.html Verslag]
+}}
+{{Footballbox2
+| date  = 20 april 2013 
+| time  = 19:45
+| team1 = [[Willem II Tilburg|Willem II]]
+| score = 2 – 1
+| team2 = [[Roda JC Kerkrade]]
+| goals1= [[Philipp Haastrup|Haastrup]] {{goal|50}}<br>[[Aurélien Joachim|Joachim]] {{goal|60|pen.}}
+| goals2= [[Sanharib Malki Sabah|Malki]] {{goal|88}}
+| location =[[Tilburg]]
+| stadium = [[Koning Willem II-stadion]]
+| attendance =11.850 
+| referee = [[Jan Wegereef|Wegereef]]
+| report=[https://nos.nl/artikel/497954-willem-ii-grijpt-laatste-strohalm.html Verslag] 
+}}
+{{Footballbox2
+| date  = 20 april 2013 
+| time  = 20:45
+| team1 = [[AZ Alkmaar|AZ]]
+| score = 1 – 3
+| team2 = [[PSV (voetbalclub)|PSV]]
+| goals1= [[Aron Jóhannsson|Jóhannsson]] {{goal|85}}
+| goals2= [[Mark van Bommel|van Bommel]] {{goal|36}}<br>[[Dries Mertens|Mertens]] {{goal|57}}<br>[[Jeremain Lens|Lens]] {{goal|61}}
+| location = [[Alkmaar]]
+| stadium = [[AFAS Stadion]]
+| attendance =16.679
+| referee = [[Richard Liesveld|Liesveld]]
+| report= [https://nos.nl/artikel/497970-psv-zet-az-zonder-moeite-opzij.html Verslag]
+}}
+{{Footballbox2
+| date  = 21 april 2013 
+| time  = 12:30
+| team1 = [[VVV-Venlo]]
+| score = 2 – 2
+| team2 =[[FC Twente]]
+| goals1= [[Nils Röseler|Röseler]] {{goal|18}}<br>[[Uche Nwofor|Nwofor]] {{goal|23}}
+| goals2= [[Rasmus Bengtsson|Bengtsson]] {{goal|58}}<br>[[Luc Castaignos|Castaignos]] {{goal|59}}
+| location =[[Venlo (stad)|Venlo]]
+| stadium = [[Seacon Stadion - De Koel -]]
+| attendance =5.500
+| referee = [[Pieter Vink|Vink]]
+| report=[https://nos.nl/artikel/498096-eerste-punt-vvv-in-zeven-duels.html Verslag] 
+}}
+{{Footballbox2
+| date  = 21 april 2013 
+| time  = 14:30
+| team1 = [[FC Utrecht]]
+| score = 3 – 0
+| team2 = [[NAC Breda]]
+| goals1= [[Mike van der Hoorn|van der Hoorn]] {{goal|14}}<br>[[Jens Toornstra|Toornstra]] {{goal|18}}<br>[[Édouard Duplan|Duplan]] {{goal|74}}
+| goals2= 
+| location =[[Utrecht (stad)|Utrecht]]
+| stadium = [[Stadion Galgenwaard]]
+| attendance =19.566
+| referee = [[Björn Kuipers|Kuipers]]
+| report=[https://nos.nl/artikel/498128-fc-utrecht-ruim-langs-nac-breda.html Verslag] 
+}}
+{{Footballbox2
+| date  = 21 april 2013 
+| time  = 14:30
+| team1 = [[N.E.C.]]
+| score = 1 – 3
+| team2 = [[PEC Zwolle]]
+| goals1= [[Leroy George|George]] {{goal|49}}
+| goals2= [[Youness Mokhtar|Mokhtar]] {{goal|18}}<br>[[Fred Benson|Benson]] {{goal|24}}<br>[[Mateusz Klich|Klich]] {{goal|85}}
+| location =[[Nijmegen]]
+| stadium =[[Goffertstadion]] 
+| attendance =11.600
+| referee = [[Danny Makkelie|Makkelie]]
+| report=[https://nos.nl/artikel/498131-eerste-eredivisiezege-pec-bij-nec.html Verslag] 
+}}
+{{Footballbox2
+| date  = 21 april 2013 
+| time  = 16:30
+| team1 = [[Feyenoord]]
+| score = 2 – 0
+| team2 = [[SBV Vitesse|Vitesse]]
+| goals1= [[Graziano Pellè|Pellè]] {{goal|39|pen.}}<br>[[Lex Immers|Immers]] {{goal|50}}
+| goals2= 
+| location =[[Rotterdam]]
+| stadium = [[Stadion Feijenoord]]
+| attendance =45.000
+| referee = [[Bas Nijhuis|Nijhuis]]
+| report= [https://nos.nl/artikel/498181-feyenoord-na-zege-voorbij-vitesse.html Verslag]
+}}
+----
+
+== Speelronde 32 ==
+{{Footballbox2
+| date  = 26 april 2013 
+| time  = 20:00
+| team1 =[[sc Heerenveen]]
+| score =0 – 4
+| team2 = [[AZ Alkmaar|AZ]]
+| goals1= 
+| goals2= [[Jozy Altidore|Altidore]] {{goal|29||65}}<br>[[Roy Beerens|Beerens]] {{goal|32}}<br>[[Jóhann Berg Guðmundsson|Guðmundsson]] {{goal|62}}
+| location =[[Heerenveen (plaats)|Heerenveen]]
+| stadium = [[Abe Lenstra Stadion]]
+| attendance =25.800
+| referee =[[Reinold Wiedemeijer|Wiedemeijer]]
+| report =[https://nos.nl/artikel/500148-az-legt-heerenveen-over-de-knie.html Verslag]
+}}
+{{Footballbox2
+| date  =27 april 2013  
+| time  = 18:45
+| team1 =[[PSV (voetbalclub)|PSV]]
+| score = 5 – 2
+| team2 = [[FC Groningen]]
+| goals1= [[Tim Matavž|Matavž]] {{goal|4}}<br>[[Dries Mertens|Mertens]] {{goal|6|pen.}}<br>[[Jeremain Lens|Lens]] {{goal|13||45}}<br>[[Mark van Bommel|van Bommel]] {{goal|41}}
+| goals2= [[Michael de Leeuw|de Leeuw]] {{goal|56||75}} 
+| location =[[Eindhoven]]
+| stadium = [[Philips Stadion]]
+| attendance =34.000
+| referee =[[Ruud Bossen|Bossen]]
+| report =[https://nos.nl/artikel/500470-psv-al-voor-rust-langs-groningen.html Verslag]
+}}
+{{Footballbox2
+| date  = 27 april 2013 
+| time  = 19:45
+| team1 =[[ADO Den Haag]]
+| score =1 – 1
+| team2 = [[VVV-Venlo]]
+| goals1= [[Mike van Duinen|van Duinen]] {{goal|84}}
+| goals2= [[Uche Nwofor|Nwofor]] {{goal|14}}
+| location =[[Den Haag]]
+| stadium = [[Kyocera Stadion]]
+| attendance =9.300
+| referee =[[Bas Nijhuis|Nijhuis]]
+| report =[https://nos.nl/artikel/500485-vvv-knokt-zich-naar-punt-bij-ado.html Verslag]
+}}
+{{Footballbox2
+| date  = 27 april 2013 
+| time  = 19:45
+| team1 =[[Roda JC Kerkrade]]
+| score = 3 – 1
+| team2 = [[RKC Waalwijk]]
+| goals1= [[Jeroen Zoet|Zoet]] {{goal|50|e.d.}}<br>[[Sanharib Malki|Malki]] {{goal|64}}<br>[[Guy Ramos|Ramos]] {{goal|77|e.d.}}
+| goals2= [[Nourdin Boukhari|Boukhari]] {{goal|89}}
+| location =[[Kerkrade (plaats)|Kerkrade]]
+| stadium = [[Parkstad Limburg Stadion]]
+| attendance =15.039
+| referee =[[Danny Makkelie|Makkelie]]
+| report =[https://nos.nl/artikel/500486-belangrijke-zege-van-roda-op-rkc.html Verslag]
+}}
+{{Footballbox2
+| date  = 27 april 2013 
+| time  = 20:45
+| team1 =[[NAC Breda]]
+| score =0 – 2
+| team2 = [[AFC Ajax|Ajax]]
+| goals1= 
+| goals2= [[Kolbeinn Sigþórsson|Sigþórsson]] {{goal|47}}<br>[[Tim Gilissen|Gilissen]] {{goal|52|e.d.}}
+| location =[[Breda (stad)|Breda]]
+| stadium = [[Rat Verlegh Stadion]]
+| attendance =19.000
+| referee =[[Richard Liesveld|Liesveld]]
+| report =[https://nos.nl/artikel/500501-ajax-klaart-klus-bij-nac-na-rust.html Verslag]
+}}
+{{Footballbox2
+| date  = 28 april 2013 
+| time  = 12:30
+| team1 =[[FC Twente]]
+| score = 5 – 2
+| team2 = [[N.E.C.]]
+| goals1= [[Douglas Franco Teixeira|Douglas]] {{goal|3}}<br>[[Luc Castaignos|Castaignos]] {{goal|22}}<br>[[Nacer Chadli|Chadli]] {{goal|47}}<br>[[Rasmus Bengtsson|Bengtsson]] {{goal|59}}<br>[[Felipe Gutiérrez|Gutiérrez]] {{goal|90+2}}
+| goals2= [[Nick van der Velden|van der Velden]] {{goal|50}}<br>[[Erik Falkenburg|Falkenburg]] {{goal|90}}
+| location =[[Enschede]]
+| stadium = [[De Grolsch Veste]]
+| attendance =29.200
+| referee =[[Jan Wegereef|Wegereef]]
+| report =[https://nos.nl/artikel/500632-fc-twente-wint-eenvoudig-van-nec.html Verslag]
+}}
+{{Footballbox2
+| date  = 28 april 2013 
+| time  = 14:30
+| team1 = [[Feyenoord]]
+| score = 6 – 0
+| team2 = [[Heracles Almelo]]
+| goals1= [[John Goossens (voetballer)|Goossens]] {{goal|19||68}}<br>[[Graziano Pellè|Pellè]] {{goal|30||45+2|pen.}}<br>[[Lex Immers|Immers]] {{goal|33}}<br>[[Ruben Schaken|Schaken]] {{goal|55}}
+| goals2= [[Remko Pasveer|Pasveer]] {{rode kaart|0|44}}
+| location = [[Rotterdam]]
+| stadium = [[Stadion Feijenoord]]
+| attendance =47.000
+| referee =[[Pol van Boekel|van Boekel]]
+| report =[https://nos.nl/artikel/500686-feyenoord-laat-heracles-kansloos.html Verslag]
+}}
+{{Footballbox2
+| date  = 28 april 2013 
+| time  = 14:30
+| team1 = [[PEC Zwolle]]
+| score =1 – 2
+| team2 = [[FC Utrecht]]
+| goals1= [[Joost Broerse|Broerse]] {{goal|18}}
+| goals2= [[Nana Asare|Asare]] {{goal|2}}<br>[[Elroy Pappot|Pappot]] {{goal|55}}
+| location = [[Zwolle]]
+| stadium = [[IJsseldeltastadion]]
+| attendance =11.324
+| referee =[[Dennis Higler|Higler]]
+| report =[https://nos.nl/artikel/500690-pec-verliest-thuis-van-fc-utrecht.html Verslag]
+}}
+{{Footballbox2
+| date  = 28 april 2013 
+| time  = 16:30
+| team1 = [[SBV Vitesse|Vitesse]]
+| score = 3 – 1
+| team2 = [[Willem II Tilburg|Willem II]]
+| goals1= [[Mike Havenaar|Havenaar]] {{goal|9}}<br>[[Wilfried Bony|Bony]] {{goal|25}}<br>[[Marco van Ginkel|van Ginkel]] {{goal|46}}
+| goals2= [[Genaro Snijders|Snijders]] {{goal|78}}
+| location = [[Arnhem]]
+| stadium = [[GelreDome]]
+| attendance =19.523
+| referee =[[Kevin Blom|Blom]]
+| report =[https://nos.nl/artikel/500739-vitesse-rekent-af-met-willem-ii.html Verslag]
+}}
+----
+
+== Speelronde 33 ==
+{{Footballbox2
+| date  = 5 mei 2013 
+| time  = 12:30
+| team1 = [[AFC Ajax|Ajax]]
+| score = 5 – 0
+| team2 = [[Willem II Tilburg|Willem II]]
+| goals1= [[Kolbeinn Sigþórsson|Sigþórsson]] {{goal|12}}<br>[[Christian Eriksen|Eriksen]] {{goal|25}}<br>[[Viktor Fischer|Fischer]] {{goal|68}}<br>[[Siem de Jong|de Jong]] {{goal|82}}<br>[[Danny Hoesen|Hoesen]] {{goal|89}}
+| goals2= 
+| location =[[Amsterdam]]
+| stadium = [[Amsterdam ArenA]]
+| attendance =51.963
+| referee =[[Danny Makkelie|Makkelie]]
+| report =[https://nos.nl/artikel/503449-ajax-stelt-titel-simpel-veilig.html Verslag]
+}}
+{{Footballbox2
+| date  = 5 mei 2013 
+| time  = 12:30
+| team1 = [[PSV (voetbalclub)|PSV]]
+| score = 4 – 2
+| team2 = [[N.E.C.]]
+| goals1= [[Daan Bovenberg|Bovenberg]] {{goal|9|e.d.}}<br>[[Ola Toivonen|Toivonen]] {{goal|38}} <br>[[Jeremain Lens|Lens]] {{goal|78}}<br>[[Jürgen Locadia|Locadia]] {{goal|90+7}}
+| goals2= [[Nick van der Velden|van der Velden]] {{goal|64}}<br>[[Rémy Amieux|Amieux]] {{goal|76}}
+| location =[[Eindhoven]]
+| stadium =[[Philips Stadion]]
+| attendance =33.700
+| referee =[[Bas Nijhuis|Nijhuis]]
+| report =[https://nos.nl/artikel/503459-psv-worstelt-zich-thuis-langs-nec.html Verslag]
+}}
+{{Footballbox2
+| date  = 5 mei 2013 
+| time  = 12:30
+| team1 = [[ADO Den Haag]]
+| score = 2 – 0
+| team2 = [[Feyenoord]]
+| goals1= [[Mike van Duinen|van Duinen]] {{goal|10}}<br>[[Danny Holla|Holla]] {{goal|37|pen.}}
+| goals2= 
+| location =[[Den Haag]]
+| stadium =[[Kyocera Stadion]]
+| attendance =10.000
+| referee =[[Richard Liesveld|Liesveld]]
+| report =[https://nos.nl/artikel/503456-feyenoord-vergooit-kansen-bij-ado.html Verslag]
+}}
+{{Footballbox2
+| date  = 5 mei 2013 
+| time  = 12:30
+| team1 = [[RKC Waalwijk]]
+| score = 3 – 2
+| team2 = [[SBV Vitesse|Vitesse]]
+| goals1= [[Robert Braber|Braber]] {{goal|3}}<br>[[Nourdin Boukhari|Boukhari]] {{rode kaart|2|28|28}}<br>[[Mart Lieder|Lieder]] {{goal|40}}<br>[[Sander Duits|Duits]] {{goal|69|pen.}}
+| goals2= [[Jan-Arie van der Heijden|van der Heijden]] {{goal|47}}<br>[[Mike Havenaar|Havenaar]] {{goal|68}} 
+| location =[[Waalwijk (plaats)|Waalwijk]]
+| stadium =[[Mandemakers Stadion]]
+| attendance =6.000
+| referee =[[Pieter Vink|Vink]]
+| report =[https://nos.nl/artikel/503461-tiental-rkc-rekent-af-met-vitesse.html Verslag]
+}}
+{{Footballbox2
+| date  = 5 mei 2013 
+| time  = 12:30
+| team1 = [[Heracles Almelo]]
+| score = 1 – 1
+| team2 = [[FC Twente]]
+| goals1= [[Thomas Bruns|Bruns]] {{goal|7}}
+| goals2= [[Leroy Fer|Fer]] {{goal|27}}
+| location =[[Almelo]]
+| stadium =[[Polman Stadion]]
+| attendance =8.500
+| referee =[[Tom van Sichem|van Sichem]]
+| report =[https://nos.nl/artikel/503458-heracles-en-fc-twente-in-balans.html Verslag]
+}}
+{{Footballbox2
+| date  = 5 mei 2013 
+| time  = 12:30
+| team1 = [[sc Heerenveen]]
+| score = 2 – 4
+| team2 = [[FC Utrecht]]
+| goals1= [[Yassine El Ghanassy|El Ghanassy]] {{goal|30||80}}
+| goals2= [[Jens Toornstra|Toornstra]] {{goal|34}}<br>[[Jacob Mulenga|Mulenga]] {{goal|61}}<br>[[Jan Wuytens|Wuytens]] {{goal|67}}<br>[[Mike van der Hoorn|van der Hoorn]] {{goal|86}}
+| location =[[Heerenveen (plaats)|Heerenveen]]
+| stadium =[[Abe Lenstra Stadion]]
+| attendance =24.000
+| referee =[[Eric Braamhaar|Braamhaar]]
+| report =[https://nos.nl/artikel/503454-utrecht-klimt-naar-vijfde-plaats.html Verslag]
+}}
+{{Footballbox2
+| date  = 5 mei 2013 
+| time  = 12:30
+| team1 = [[AZ Alkmaar|AZ]]
+| score = 4 – 0
+| team2 = [[PEC Zwolle]]
+| goals1= [[Viktor Elm|Elm]] {{goal|20}}<br>[[Roy Beerens|Beerens]] {{goal|39}}<br>[[Aron Jóhannsson|Jóhannsson]] {{goal|62}}<br>[[Adam Maher|Maher]] {{goal|77}}
+| location =[[Alkmaar]]
+| stadium =[[AFAS Stadion]]
+| attendance =16.567
+| referee =[[Jan Wegereef|Wegereef]]
+| report =[https://nos.nl/artikel/503457-az-thuis-ruim-langs-pec-zwolle.html Verslag]
+}}
+{{Footballbox2
+| date  = 5 mei 2013 
+| time  = 12:30
+| team1 = [[NAC Breda]]
+| score = 5 – 3
+| team2 = [[Roda JC Kerkrade]]
+| goals1= [[Eric Botteghin|Botteghin]] {{goal|18}}<br>[[Rick ten Voorde|ten Voorde]] {{goal|58}}<br>[[Anthony Lurling|Lurling]] {{goal|60||81}}<br>[[Elson Hooi|Hooi]] {{goal|75}}
+| goals2= [[Frank Demouge|Demouge]] {{goal|13}}<br>[[Roly Bonevacia|Bonevacia]] {{goal|33}}<br>[[Mitchell Donald|Donald]] {{goal|49}}
+| location =[[Breda (stad)|Breda]]
+| stadium =[[Rat Verlegh Stadion]]
+| attendance =17.500
+| referee =[[Kevin Blom|Blom]]
+| report =[https://nos.nl/artikel/503460-spectaculaire-zege-nac-op-roda.html Verslag]
+}}
+{{Footballbox2
+| date  = 5 mei 2013 
+| time  = 12:30
+| team1 = [[VVV-Venlo]]
+| score = 0 – 0
+| team2 = [[FC Groningen]]
+| goals1= 
+| goals2= 
+| location = [[Venlo (stad)|Venlo]]
+| stadium =[[Seacon Stadion - De Koel -]]
+| attendance =5.001
+| referee =[[Björn Kuipers|Kuipers]]
+| report =[https://nos.nl/artikel/503452-vvv-en-fc-groningen-scoren-niet.html Verslag]
+}}
+----
+
+== Speelronde 34 ==
+{{Footballbox2
+| date  = 12 mei 2013 
+| time  = 14:30
+| team1 = [[FC Groningen]] 
+| score = 0 – 2
+| team2 = [[AFC Ajax|Ajax]]
+| goals1= 
+| goals2= [[Kolbeinn Sigþórsson|Sigþórsson]] {{goal|8}}<br>[[Danny Hoesen|Hoesen]] {{goal|72}}
+| location = [[Groningen (stad)|Groningen]]
+| stadium = [[Euroborg]]
+| attendance =21.000
+| referee =[[Reinold Wiedemeijer|Wiedemeijer]]
+| report =[https://nos.nl/artikel/505932-ajax-wint-eenvoudig-in-groningen.html Verslag]
+}}
+{{Footballbox2
+| date  = 12 mei 2013 
+| time  = 14:30
+| team1 = [[FC Twente]]
+| score = 3 – 1
+| team2 = [[PSV (voetbalclub)|PSV]]
+| goals1= [[Luc Castaignos|Castaignos]] {{goal|3}}<br>[[Nacer Chadli|Chadli]] {{goal|27}}<br>[[Willem Janssen (voetballer)|Janssen]] {{goal|54}}
+| goals2= [[Dries Mertens|Mertens]] {{goal|40|pen.}}<br>[[Mark van Bommel|van Bommel]] {{rode kaart|2|56|71}}
+| location = [[Enschede]]
+| stadium =[[De Grolsch Veste]]
+| attendance =29.350
+| referee =[[Danny Makkelie|Makkelie]]
+| report =[https://nos.nl/artikel/505938-afgang-psv-en-vbommel-bij-twente.html Verslag]
+}}
+{{Footballbox2
+| date  = 12 mei 2013 
+| time  = 14:30
+| team1 = [[Feyenoord]]
+| score = 1 – 0
+| team2 = [[NAC Breda]]
+| goals1= [[Graziano Pellè|Pellè]] {{goal|59}}
+| goals2= 
+| location = [[Rotterdam]]
+| stadium =[[Stadion Feijenoord]]
+| attendance =45.000
+| referee = [[Ed Janssen|Janssen]] 
+| report =[https://nos.nl/artikel/505935-feyenoord-houdt-derde-plaats-vast.html Verslag]
+}}
+{{Footballbox2
+| date  = 12 mei 2013 
+| time  = 14:30
+| team1 = [[SBV Vitesse|Vitesse]]
+| score = 0 – 1
+| team2 = [[VVV-Venlo]]
+| goals1= 
+| goals2= [[Bryan Linssen|Linssen]] {{goal|27}}
+| location = [[Arnhem]]
+| stadium =[[GelreDome]]
+| attendance =18.000
+| referee =[[Ruud Bossen|Bossen]]
+| report =[https://nos.nl/artikel/505942-vvvvenlo-tankt-zelfvertrouwen.html Verslag]
+}}
+{{Footballbox2
+| date  = 12 mei 2013 
+| time  = 14:30
+| team1 = [[FC Utrecht]]
+| score =3 – 0
+| team2 = [[Heracles Almelo]]
+| goals1= [[Cedric van der Gun|van der Gun]] {{goal|54}}<br>[[Jacob Mulenga|Mulenga]] {{goal|71|pen.}}<br>[[Jens Toornstra|Toornstra]] {{goal|74}}
+| goals2= [[Jason Davidson|Davidson]] {{rode kaart|0|71}}
+| location = [[Utrecht (stad)|Utrecht]]
+| stadium =[[Stadion Galgenwaard]]
+| attendance =17.000
+| referee =[[Jochem Kamphuis|Kamphuis]]
+| report =[https://nos.nl/artikel/505934-utrecht-met-record-naar-playoffs.html Verslag]
+}}
+{{Footballbox2
+| date  = 12 mei 2013 
+| time  = 14:30
+| team1 = [[Roda JC Kerkrade]]
+| score =1 – 0
+| team2 = [[sc Heerenveen]]
+| goals1= [[Krisztián Németh|Németh]] {{goal|31}}
+| goals2= 
+| location = [[Kerkrade (plaats)|Kerkrade]]
+| stadium =[[Parkstad Limburg Stadion]]
+| attendance =13.365
+| referee =[[Bas Nijhuis|Nijhuis]]
+| report =[https://nos.nl/artikel/505941-verlies-heerenveen-toch-playoffs.html Verslag]
+}}
+{{Footballbox2
+| date  = 12 mei 2013 
+| time  = 14:30
+| team1 = [[PEC Zwolle]]
+| score = 4 – 2
+| team2 = [[ADO Den Haag]]
+| goals1= [[Fred Benson|Benson]] {{goal|19||55}}<br>[[Mustafa Saymak|Saymak]] {{goal|67}}<br>[[Youness Mokhtar|Mokhtar]] {{goal|86}}
+| goals2= [[Charlton Vicento|Vicento]] {{rode kaart|0|60}}<br>[[Santi Kolk|Kolk]] {{goal|65}}<br>[[Rydell Poepon|Poepon]] {{goal|85}}
+| location = [[Zwolle]]
+| stadium = [[IJsseldeltastadion]]
+| attendance =11.066
+| referee =[[Pieter Vink|Vink]]
+| report =[https://nos.nl/artikel/505944-ado-niet-in-playoffs-voor-europa.html Verslag]
+}}
+{{Footballbox2
+| date  = 12 mei 2013 
+| time  = 14:30
+| team1 = [[N.E.C.]]
+| score = 1 – 2
+| team2 =[[RKC Waalwijk]] 
+| goals1= [[Kevin Conboy|Conboy]] {{goal|90+1}}
+| goals2= [[Kenny Anderson (voetballer)|Anderson]] {{goal|7}}<br>[[Florian Jozefzoon|Jozefzoon]] {{goal|60}} 
+| location = [[Nijmegen]]
+| stadium =[[Goffertstadion]]
+| attendance =11.600
+| referee =[[Eric Braamhaar|Braamhaar]]
+| report =[https://nos.nl/artikel/505943-rkc-waalwijk-wint-bij-pover-nec.html Verslag]
+}}
+{{Footballbox2
+| date  = 12 mei 2013 
+| time  = 14:30
+| team1 =[[Willem II Tilburg|Willem II]] 
+| score = 2 – 0
+| team2 = [[AZ Alkmaar|AZ]]
+| goals1= [[Virgil Misidjan|Misidjan]] {{goal|47}}<br>[[Giliano Wijnaldum|Wijnaldum]] {{goal|65|e.d.}}
+| goals2= 
+| location = [[Tilburg]]
+| stadium =[[Koning Willem II-stadion]]
+| attendance = 11.100
+| referee =[[Dennis Higler|Higler]]
+| report =[https://nos.nl/artikel/505936-degradant-verslaat-bekerwinnaar.html Verslag]
+}}
+
+{{Navigatie Eredivisie 2012/13}}
+
+[[Categorie:Eredivisie (mannenvoetbal)]]
+[[Categorie:Nederlands competitievoetbal 2012/13]]

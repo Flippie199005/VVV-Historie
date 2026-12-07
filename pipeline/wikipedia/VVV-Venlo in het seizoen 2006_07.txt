@@ -1,0 +1,2752 @@
+# bron: https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2006/07
+{{Infobox voetbalclub
+| clubnaam            = VVV-Venlo — Seizoen 2006/2007
+| volledigenaam       = {{nowrap|'''V'''enlose '''V'''oetbal '''V'''ereniging '''Venlo'''}}
+| afbeelding          = Flickr - tpower1978 - Training session (2).jpg
+| bijnaam             = ''The Good Old''
+| opgericht           = 7 februari 1903
+| plaatsnaam          = {{NL-vlag|Venlo|geenlink}} [[Venlo (stad)|Venlo]]
+| stadion             = [[Seacon Stadion - De Koel -]]
+| capaciteit          = 6.000
+| begroting           =
+| voorzitter          = {{NL-VLAG}} [[Hai Berden]]
+| algemeen directeur  = {{NL-VLAG}} [[Hans Soentjens]]
+| technisch directeur = {{NL-VLAG}} [[Mohammed Allach]]
+| trainer             = {{NL-VLAG}} [[André Wetzel]]
+| assistent-trainer   = {{NL-VLAG}} [[Wil Boessen]]
+| topscorer           = {{NL-VLAG}} [[Dirk Jan Derksen]], 19 goals
+| sponsor             = {{NL-VLAG}} [[Imago Groep]]
+| kledingmerk         = {{DE-VLAG}} [[Erima]]
+| competitie          = [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
+|pattern_la1=|pattern_b1=_shoulder_stripes_vneck|pattern_ra1=
+|leftarm1=FF0|body1=FF0|rightarm1=FF0|shorts1=000|socks1=FF0
+|pattern_la2=|pattern_b2=_shoulder_stripes_vneck|pattern_ra2=
+|leftarm2=FFF|body2=FFF|rightarm2=FFF|shorts2=FFF|socks2=FFF
+| geldig= 
+| eindklassering      =2e (gepromoveerd na playoffs)
+| vorig_seizoen       = [[VVV-Venlo in het seizoen 2005/06|2005/06]]
+| volg_seizoen        = [[VVV-Venlo in het seizoen 2007/08|2007/08]]
+}}
+
+Dit artikel geeft een overzicht van '''[[VVV-Venlo]] in het seizoen 2006/2007'''.
+
+== Transfers ==
+=== Aangetrokken spelers ===
+{{Sticky header}}
+{| class="wikitable sticky-header" style="text-align:center; font-size:95%; width:65%"
+! style="width:30%"|Naam
+! style="width:30%"|Nationaliteit
+! style="width:40%"|Vorige club
+|-
+| colspan="3" style="text-align:center;width:65%;" | '''Zomer'''
+|-
+| [[Mimoun Akrom]] || {{NL}} || {{NL-VLAG}} Eigen jeugd
+|-
+| [[Roel Buikema]] || {{NL}} || {{NL-VLAG}} [[Excelsior Rotterdam|Excelsior]] <small>(gehuurd)</small>
+|-
+| [[Dylan Hughes]] || {{WL}} || {{NL-VLAG}} [[RKC Waalwijk]]
+|-
+| [[Ekrem Kahya]] || {{NL}} || {{NL-VLAG}} [[FC Dordrecht]]
+|-
+| [[Reginaldo de Santana|Marilia]] || {{BR}} || {{BR-VLAG}} [[Clube 15 de Novembro]]
+|-
+| [[Rachid Ofrany]] || {{NL}} || {{NL-VLAG}} Eigen jeugd
+|-
+| [[Ferry de Regt]] || {{NL}} || {{NL-VLAG}} Eigen jeugd
+|-
+| [[Mamadou Zongo]] || {{BF}} || {{NL-VLAG}} [[De Graafschap (voetbalclub)|De Graafschap]]
+|-
+| colspan="3" style="text-align:center;width:65%;" | '''Najaar'''
+|-
+| [[Peter Reekers]] || {{NL}} || {{NL-VLAG}} [[Heracles Almelo]]
+|-
+| colspan="3" style="text-align:center;width:65%;" | '''Winter'''
+|-
+| [[Tom Muyters]] || {{BE}} || {{NL-VLAG}} [[PSV (voetbalclub)|PSV]] <small>(gehuurd)</small>
+|-
+| [[Cameron Watson]] || {{AU}} || {{PT-VLAG}} [[FC Porto]]
+|-
+| colspan="3" style="text-align:center;width:65%;" | '''Voorjaar'''
+|-
+| [[Robert Willemse]] || {{NL}} || {{NL-VLAG}} Eigen jeugd
+|}
+
+=== Vertrokken spelers ===
+{{Sticky header}}
+{| class="wikitable sticky-header" style="text-align:center; font-size:95%; width:65%"
+! style="width:30%"|Naam
+! style="width:30%"|Nationaliteit
+! style="width:40%"|Nieuwe club
+|-
+| colspan="3" style="text-align:center;width:65%;" | '''Zomer'''
+|-
+| [[Mohammed Allach]] || {{NL}} || gestopt, technisch directeur VVV-Venlo
+|-
+| [[Luwamo Garcia]] || {{AO}} || {{NL-VLAG}} [[RKC Waalwijk]]
+|-
+| [[Paul Jans]] || {{NL}} || {{NL-VLAG}} [[N.E.C.]] <small>(verhuurd)</small>
+|-
+| [[Jaap Janssen]] || {{NL}} || {{NL-VLAG}} [[EWC '46]]
+|-
+| [[Marcel Meeuwis]] || {{NL}} || {{NL-VLAG}} [[Roda JC Kerkrade|Roda JC]]
+|-
+| [[Mamadou Zongo]] || {{BF}} || {{GR-VLAG}} [[Ethnikos Piraeus]]
+|-
+| colspan="3" style="text-align:center;width:65%;" | '''Najaar'''
+|-
+| [[Reginaldo de Santana|Marilia]] || {{BR}} || {{BR-VLAG}} [[Canoas SC|Sport Club Ulbra]]
+|}
+
+==Eerste divisie==
+{{Zie hoofdartikel|Eerste divisie 2006/07}}
+{{Sticky header}}
+
+Speelronde 1:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />11 augustus 2006, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Eindhoven]]
+| ruststand            =1-0
+| eindstand            =1-1
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =2.834
+| scheidsrechter       =Arbiter: [[Michel Winter|Winter]]
+| doelpuntenthuis      =[[Leon Kantelberg|Kantelberg]] {{Goal|4}}
+| doelpuntenuit        ={{Goal|65}} [[Saša Stojanović|Stojanović]]
+| bijzonderheden       =
+| thuisspeler1           =[[Cor Varkevisser|Varkevisser]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]] {{Gele kaart}}
+| thuisspeler5           =[[Reginaldo de Santana|Marilia]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Leon Kantelberg|Kantelberg]] {{Wissel uit-in|35}} [[Luiz Pontes Ribeiro|Luizinho]] {{Gele kaart}})
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|74}} [[Dylan Hughes|Hughes]])
+| thuisspeler11          =[[Bas Jacobs (voetballer)|Jacobs]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Dennis Duinslaeger|Duinslaeger]]
+| uitspeler2           =[[Justin Tahapary|Tahapary]]
+| uitspeler3           =[[Theo Groeneveld|Groeneveld]]
+| uitspeler4           =[[Yoann de Boer|De Boer]]
+| uitspeler5           =[[Jim van Alst|Van Alst]] {{Gele kaart}}
+| uitspeler6           =[[Björn Becker|Becker]] {{Wissel uit-in|90}} [[Roel van de Sande|Van de Sande]])
+| uitspeler7           =[[Rik van de Langenberg|Van de Langenberg]] {{Wissel uit-in|85}} [[Tim Nelemans|Nelemans]])
+| uitspeler8           =[[Henny Noyen|Noyen]]
+| uitspeler9           =[[Kristof Aelbrecht|Aelbrecht]] {{Wissel uit-in|60}} [[Erwin Isbouts|Isbouts]])
+| uitspeler10          =[[Saša Stojanović|Stojanović]]
+| uitspeler11          =[[Dominggus Lim-Duan|Lim-Duan]] {{Gele kaart}}
+| reservebankuitploeg  =
+}}
+
+Speelronde 2:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />18 augustus 2006, 20:00
+| thuisploeg           =[[MVV Maastricht|MVV]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =0-0
+| stadion              =[[Geusselt (stadion)|De Geusselt]]
+| toeschouwers         =7.816
+| scheidsrechter       =Arbiter: [[Roelof Luinge|Luinge]]
+| doelpuntenthuis      =
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1           =[[Serge van den Ban|Van den Ban]]
+| thuisspeler2           =[[Alexandre Bryssinck|Bryssinck]]
+| thuisspeler3           =[[Bernd Rauw|Rauw]]
+| thuisspeler4           =[[Mark Luijpers|Luijpers]]
+| thuisspeler5           =[[Sjoerd Winkens|Winkens]]
+| thuisspeler6           =[[Damien Miceli|Miceli]] {{Gele kaart}} {{Wissel uit-in|62}} [[Miel Mans|Mans]])
+| thuisspeler7           =[[Tom Daemen|Daemen]]
+| thuisspeler8           =[[Raphael Supusepa|Supusepa]] {{Wissel uit-in|46}} [[Joas Siahaija|Siahaija]])
+| thuisspeler9           =[[Dražen Brnčić|Brnčić]] {{Gele kaart}}
+| thuisspeler10          =[[Harrie Gommans|Gommans]] {{Wissel uit-in|80}} [[Fabio Caracciolo|Caracciolo]])
+| thuisspeler11          =[[Aziz Moutawakil|Moutawakil]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Cor Varkevisser|Varkevisser]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]]
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]] {{Gele kaart}}
+| uitspeler5           =[[Reginaldo de Santana|Marilia]] {{Wissel uit-in|77}} [[Niels Fleuren|Fleuren]])
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]]
+| uitspeler8           =[[Leon Kantelberg|Kantelberg]]
+| uitspeler9           =[[Rachid Ofrany|Ofrany]]
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|46}} [[Rik Platvoet|Platvoet]])
+| uitspeler11          =[[Dylan Hughes|Hughes]] {{Wissel uit-in|63}} [[Maico Gerritsen|Gerritsen]])
+| reservebankuitploeg  =
+}}
+
+Speelronde 3:
+{{Tabel voetbalwedstrijd
+| datum                =maandag<br />21 augustus 2006, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Go Ahead Eagles]]
+| ruststand            =1-0
+| eindstand            =2-1
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.200
+| scheidsrechter       =Arbiter: [[Dick Jol|Jol]]
+| doelpuntenthuis      =[[Dylan Hughes|Hughes]] {{Goal|41}}<br />[[Rachid Ofrany|Ofrany]] {{Goal|57}}
+| doelpuntenuit        ={{Goal|86}} [[Marco Parnela|Parnela]]
+| bijzonderheden       =
+| thuisspeler1           =[[Cor Varkevisser|Varkevisser]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Leon Kantelberg|Kantelberg]] {{Wissel uit-in|45}} [[Luiz Pontes Ribeiro|Luizinho]])
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Rik Platvoet|Platvoet]] {{Wissel uit-in|66}} [[Dirk Jan Derksen|Derksen]])
+| thuisspeler11          =[[Dylan Hughes|Hughes]] {{Gele kaart}} {{Wissel uit-in|89}} [[Reginaldo de Santana|Marilia]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Kevin Moeliker|Moeliker]]
+| uitspeler2           =[[Jesse Schotman|Schotman]] {{Gele kaart}}
+| uitspeler3           =[[Melchior Schoenmakers|Schoenmakers]] {{Wissel uit-in|64}} [[Sjors Brugge|Brugge]])
+| uitspeler4           =[[Marco Parnela|Parnela]]
+| uitspeler5           =[[Jonathan Vosselman|Vosselman]]
+| uitspeler6           =[[Ceriel Oosthout|Oosthout]]
+| uitspeler7           =[[Geoffrey Knijnenburg|Knijnenburg]]
+| uitspeler8           =[[Tim Gilissen|Gilissen]]
+| uitspeler9           =[[Sjoerd Ars|Ars]] {{Wissel uit-in|72}} [[Gerrit Jan Bartels|Bartels]])
+| uitspeler10          =[[Loïc Loval|Loval]]
+| uitspeler11          =[[Patrick Ax|Ax]] {{Wissel uit-in|59}} [[Diego Jongen|Jongen]])
+| reservebankuitploeg  =
+}}
+
+Speelronde 4:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />25 augustus 2006, 20:00
+| thuisploeg           =[[SC Veendam|BV Veendam]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =2-1
+| stadion              =[[Sportpark De Langeleegte|De Langeleegte]], [[Veendam (plaats)|Veendam]]
+| toeschouwers         =2.700
+| scheidsrechter       =Arbiter: [[Raymond van Meenen|Van Meenen]]
+| doelpuntenthuis      =[[Kassim Bizimana|Bizimana]] {{Goal|86}}<br />[[Kassim Bizimana|Bizimana]] {{Goal|89}}
+| doelpuntenuit        ={{Goal|47}} [[Luiz Pontes Ribeiro|Luizinho]]
+| bijzonderheden       =
+| thuisspeler1           =[[Barry Ditewig|Ditewig]]
+| thuisspeler2           =[[Angelo Cijntje|Cijntje]]
+| thuisspeler3           =[[Gerard Wiekens|Wiekens]]
+| thuisspeler4           =[[Mile Krstev|Krstev]]
+| thuisspeler5           =[[Guus de Vries|De Vries]]
+| thuisspeler6           =[[Lucien Sahetapy|Sahetapy]] {{Wissel uit-in|77}} [[Ronald Hamming|Hamming]])
+| thuisspeler7           =[[Ruben Schaken|Schaken]]
+| thuisspeler8           =[[Erwin Buurmeijer|Buurmeijer]] {{Wissel uit-in|71}} [[Emmerik De Vriese|De Vriese]])
+| thuisspeler9           =[[Kassim Bizimana|Bizimana]]
+| thuisspeler10          =[[Patrick Lip|Lip]]
+| thuisspeler11          =[[Dominik Stikel|Stikel]] {{Wissel uit-in|59}} [[Martin Drent|Drent]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Cor Varkevisser|Varkevisser]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Gele kaart}}
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]] {{Rode kaart|0|68}}
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]]
+| uitspeler8           =[[Luiz Pontes Ribeiro|Luizinho]]
+| uitspeler9           =[[Rachid Ofrany|Ofrany]]
+| uitspeler10          =[[Rik Platvoet|Platvoet]] {{Wissel uit-in|71}} [[Reginaldo de Santana|Marilia]] {{Wissel uit-in|90}} [[Frank Broers|Broers]]))
+| uitspeler11          =[[Dylan Hughes|Hughes]] {{Wissel uit-in|74}} [[Dirk Jan Derksen|Derksen]])
+| reservebankuitploeg  =
+}}
+
+Speelronde 5:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />1 september 2006, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[SC Cambuur|Cambuur Leeuwarden]]
+| ruststand            =2-0
+| eindstand            =3-2
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.256
+| scheidsrechter       =Arbiter: [[Tom van Sichem|Van Sichem]]
+| doelpuntenthuis      =[[Frank Broers|Broers]] {{Goal|40}}<br />[[Rachid Ofrany|Ofrany]] {{Goal|42}}<br />([[Strafschop (voetbal)|pen.]]) [[Dirk Jan Derksen|Derksen]] {{Goal|89}}
+| doelpuntenuit        ={{Goal|80}} [[René van der Weij|Van der Weij]]<br />{{Goal|84}} [[Berry Hoogeveen|Hoogeveen]]
+| bijzonderheden       =
+| thuisspeler1           =[[Cor Varkevisser|Varkevisser]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]] {{Gele kaart}}
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Frank Broers|Broers]] {{Gele kaart}}
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]] {{Wissel uit-in|76}} [[Ekrem Kahya|Kahya]])
+| thuisspeler8           =[[Roel Buikema|Buikema]]
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Rik Platvoet|Platvoet]] {{Wissel uit-in|76}} [[Dirk Jan Derksen|Derksen]])
+| thuisspeler11          =[[Dylan Hughes|Hughes]] {{Wissel uit-in|8}} [[Luiz Pontes Ribeiro|Luizinho]] {{Gele kaart}})
+| reservebankthuisploeg  =
+| uitspeler1           =[[Peter van der Vlag|Van der Vlag]]
+| uitspeler2           =[[Tim Nijssen|Nijssen]]
+| uitspeler3           =[[Rick Hooijboer|Hooijboer]]
+| uitspeler4           =[[Berry Hoogeveen|Hoogeveen]] {{Gele kaart}}
+| uitspeler5           =[[René van der Weij|Van der Weij]] {{Gele kaart}}
+| uitspeler6           =[[Adnan Barakat|Barakat]]
+| uitspeler7           =[[Paul Mulders|Mulders]]
+| uitspeler8           =[[John Stegeman|Stegeman]]
+| uitspeler9           =[[Martijn Roosenburg|Roosenburg]] {{Wissel uit-in|54}} [[Jeroen Ketting|Ketting]] {{Gele kaart}})
+| uitspeler10          =[[Joris van Rooijen|Van Rooijen]]
+| uitspeler11          =[[Koen Stam|Stam]] {{Wissel uit-in|77}} [[Shutlan Axwijk|Axwijk]])
+| reservebankuitploeg  =
+}}
+
+Speelronde 6:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />8 september 2006, 20:00
+| thuisploeg           =[[BV De Graafschap|De Graafschap]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =3-0
+| eindstand            =4-2
+| stadion              =[[De Vijverberg]], [[Doetinchem (stad)|Doetinchem]]
+| toeschouwers         =8.300
+| scheidsrechter       =Arbiter: [[Roelof Luinge|Luinge]]
+| doelpuntenthuis      =[[Jhon van Beukering|Van Beukering]] {{Goal|17}}<br />[[Reinier Robbemond|Robbemond]] {{Goal|22}}<br />[[Berry Powel|Powel]] {{Goal|45}}<br />[[Jhon van Beukering|Van Beukering]] {{Goal|65}}
+| doelpuntenuit        ={{Goal|47}} [[Frank van Kouwen|Van Kouwen]]<br />{{Goal|89}} [[Dirk Jan Derksen|Derksen]]
+| bijzonderheden       =
+| thuisspeler1           =[[Jim van Fessem|Van Fessem]]
+| thuisspeler2           =[[René Bot|Bot]]
+| thuisspeler3           =[[Léon Hese|Hese]] {{Wissel uit-in|78}} [[Dave Bus|Bus]])
+| thuisspeler4           =[[Joost Volmer|Volmer]]
+| thuisspeler5           =[[Ard van Peppen|Van Peppen]]
+| thuisspeler6           =[[Rogier Meijer|Meijer]] {{Gele kaart}}
+| thuisspeler7           =[[Jeffrey de Visscher|De Visscher]] {{Wissel uit-in|82}} [[Tim Peters|Peters]])
+| thuisspeler8           =[[Joep van den Ouweland|Van den Ouweland]] {{Wissel uit-in|74}} [[Lasse Schöne|Schöne]])
+| thuisspeler9           =[[Berry Powel|Powel]]
+| thuisspeler10          =[[Jhon van Beukering|Van Beukering]]
+| thuisspeler11          =[[Reinier Robbemond|Robbemond]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Gele kaart}}
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|60}} [[Karim Soltani|Soltani]])
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]]
+| uitspeler8           =[[Frank Broers|Broers]] {{Wissel uit-in|71}} [[Ekrem Kahya|Kahya]])
+| uitspeler9           =[[Rachid Ofrany|Ofrany]]
+| uitspeler10          =[[Rik Platvoet|Platvoet]] {{Wissel uit-in|73}} [[Dirk Jan Derksen|Derksen]])
+| uitspeler11          =[[Roel Buikema|Buikema]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 7:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />15 september 2006, 20:00
+| thuisploeg           =[[Fortuna Sittard]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =0-2
+| stadion              =[[Offermans Joosten stadion|Wagner & Partners Stadion]], [[Sittard]]
+| toeschouwers         =4.132
+| scheidsrechter       =Arbiter: [[Eric Braamhaar|Braamhaar]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|6}} [[Roel Buikema|Buikema]]<br />{{Goal|76}} [[Ekrem Kahya|Kahya]]
+| bijzonderheden       =
+| thuisspeler1           =[[Arjan Christianen|Cristianen]]
+| thuisspeler2           =[[Ronald Dassen|Dassen]]
+| thuisspeler3           =[[Žarko Grabovac|Grabovac]]
+| thuisspeler4           =[[Sjors Paridaans|Paridaans]]
+| thuisspeler5           =[[Mels van Driel|Van Driel]]
+| thuisspeler6           =[[Rachid El Hammouchi|El Hammouchi]]
+| thuisspeler7           =[[Angelo Simone|Simone]] {{Wissel uit-in|68}} [[Emrullah Güvenç|E. Güvenç]])
+| thuisspeler8           =[[Koen Garritsen|Garritsen]]
+| thuisspeler9           =[[Cédric Olondo|Olondo]]
+| thuisspeler10          =[[Brahim Bouhadan|Bouhadan]] {{Wissel uit-in|46}} [[Kris Bright|Bright]])
+| thuisspeler11          =[[Wasiu Taiwo|Taiwo]] {{Gele kaart}}
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Gele kaart}}
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart}}
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]]
+| uitspeler8           =[[Frank Broers|Broers]]
+| uitspeler9           =[[Roel Buikema|Buikema]] {{Wissel uit-in|74}} [[Ekrem Kahya|Kahya]])
+| uitspeler10          =[[Rachid Ofrany|Ofrany]] {{Wissel uit-in|84}} [[Dirk Jan Derksen|Derksen]])
+| uitspeler11          =[[Karim Soltani|Soltani]] {{Wissel uit-in|56}} [[Luiz Pontes Ribeiro|Luizinho]])
+| reservebankuitploeg  =
+}}
+
+Speelronde 8:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />22 september 2006, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Helmond Sport]]
+| ruststand            =3-0
+| eindstand            =6-2
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.885
+| scheidsrechter       =Arbiter: [[Björn Kuipers|Kuipers]]
+| doelpuntenthuis      =[[Dirk Jan Derksen|Derksen]] {{Goal|19}}<br />[[Roel Buikema|Buikema]] {{Goal|20}}<br />[[Dirk Jan Derksen|Derksen]] {{Goal|35}}<br />([[Eigen doelpunt|e.d.]]) [[Patrick Hobbelen|Hobbelen]] {{Goal|47}}<br />[[Karim Soltani|Soltani]] {{Goal|76}}<br /> [[Ahmed Ammi|Ammi]] {{Goal|87}}
+| doelpuntenuit        ={{Goal|81}} [[John Nieuwenburg|Nieuwenburg]]<br />{{Goal|86}} [[John Nieuwenburg|Nieuwenburg]]
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Frank Broers|Broers]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]] {{Wissel uit-in|76}} [[Ekrem Kahya|Kahya]])
+| thuisspeler8           =[[Roel Buikema|Buikema]]
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Rik Platvoet|Platvoet]] {{Wissel uit-in|76}} [[Dirk Jan Derksen|Derksen]])
+| thuisspeler11          =[[Dylan Hughes|Hughes]] {{Wissel uit-in|8}} [[Luiz Pontes Ribeiro|Luizinho]] {{Gele kaart}})
+| reservebankthuisploeg  =
+| uitspeler1           =[[Remond Strijbosch|Strijbosch]]
+| uitspeler2           =[[Sergio Kawarmala|Kawarmala]]
+| uitspeler3           =[[Roy Hendriksen|Hendriksen]]
+| uitspeler4           =[[Stijn Vangeffelen|Vangeffelen]]
+| uitspeler5           =[[Erik van der Ven|Van der Ven]]
+| uitspeler6           =[[John Nieuwenburg|Nieuwenburg]] {{Gele kaart}}
+| uitspeler7           =[[Abdeloehap Yahia|Yahia]] {{Wissel uit-in|37}} [[Amos Letwory|Letwory]])
+| uitspeler8           =[[Mark van Dijk (voetballer)|Van Dijk]]
+| uitspeler9           =[[Patrick Hobbelen|Hobbelen]] {{Wissel uit-in|52}} [[Joost Habraken|Habraken]])
+| uitspeler10          =[[Martijn Barto|Barto]]
+| uitspeler11          =[[Ivar van Dinteren|Van Dinteren]] {{Wissel uit-in|25}} [[René Paardekooper|Paardekooper]])
+| reservebankuitploeg  =
+}}
+
+Speelronde 9:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />29 september 2006, 20:00
+| thuisploeg           =[[PEC Zwolle|FC Zwolle]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =1-2
+| stadion              =[[Oosterenkstadion|Oosterenk]], [[Zwolle]]
+| toeschouwers         =1.923
+| scheidsrechter       =Arbiter: [[Jack van Hulten|Van Hulten]]
+| doelpuntenthuis      =([[Strafschop (voetbal)|pen.]]) [[Wesley Zandstra|Zandstra]] {{Goal|22}}
+| doelpuntenuit        ={{Goal|69}} [[Karim Soltani|Soltani]]<br />{{Goal|75}} [[Willem Janssen (voetballer)|W. Janssen]]
+| bijzonderheden       =
+| thuisspeler1         =[[Diederik Boer|Boer]]
+| thuisspeler2           =[[Etiënne Reijnen|Reijnen]] {{Wissel uit-in|80}} [[Tom IJzerman|IJzerman]] {{Gele kaart}})
+| thuisspeler3           =[[Niklas Moisander|Moisander]]
+| thuisspeler4           =[[Albert van der Haar|Van der Haar]]
+| thuisspeler5           =[[Duncan van Moll|Van Moll]]
+| thuisspeler6           =[[Wesley Zandstra|Zandstra]]
+| thuisspeler7           =[[Tjeerd Korf|Korf]] {{Gele kaart}}
+| thuisspeler8           =[[Silvino Soares|Soares]] {{Wissel uit-in|57}} [[Stefan Jansen|S. Jansen]])
+| thuisspeler9           =[[Wilson Cruz da Silveira|Wilson]] {{Gele kaart}}
+| thuisspeler10          =[[Anton Jongsma|Jongsma]]
+| thuisspeler11          =[[Harvey Bischop|Bischop]] {{Wissel uit-in|65}} [[Anco Jansen|A. Jansen]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]]
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]] {{Gele kaart}}
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]] {{Wissel uit-in|67}} [[Frank Broers|Broers]] {{Gele kaart}})
+| uitspeler8           =[[Roel Buikema|Buikema]] {{Wissel uit-in|67}} [[Ekrem Kahya|Kahya]] {{Gele kaart}})
+| uitspeler9           =[[Rachid Ofrany|Ofrany]] {{Wissel uit-in|72}} [[Luiz Pontes Ribeiro|Luizinho]])
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]]
+| uitspeler11          =[[Karim Soltani|Soltani]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 10:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />6 oktober 2006, 20:00
+| thuisploeg           =[[RBC (voetbalclub)|RBC Roosendaal]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =3-0
+| eindstand            =3-1
+| stadion              =[[Herstaco Stadion|RBC Stadion]], [[Roosendaal]]
+| toeschouwers         =4.150
+| scheidsrechter       =Arbiter: [[Karim Saadouni|Saadouni]], {{BE}}
+| doelpuntenthuis      =([[Strafschop (voetbal)|pen.]]) [[Sven Delanoy|Delanoy]] {{Goal|32}}<br />[[Danny Guijt|Guijt]] {{Goal|33}}<br />[[Sven Delanoy|Delanoy]] {{Goal|34}}
+| doelpuntenuit        ={{penmis|60|60}} [[Willem Janssen (voetballer)|W. Janssen]]<br />{{Goal|77}} [[Reginaldo de Santana|Marilia]]
+| bijzonderheden       =
+| thuisspeler1           =[[Erwin Friebel|Friebel]]
+| thuisspeler2           =[[Gerry Koning|Koning]]
+| thuisspeler3           =[[Kees Kwakman|Kwakman]]
+| thuisspeler4           =[[Tyrone Loran|Loran]]
+| thuisspeler5           =[[Melvin Fleur|Fleur]]
+| thuisspeler6           =[[Peter Jungschläger|Jungschläger]]
+| thuisspeler7           =[[Danny Guijt|Guijt]]
+| thuisspeler8           =[[Sven Delanoy|Delanoy]] {{Wissel uit-in|90}} [[Frits Paap|Paap]])
+| thuisspeler9           =[[Édouard Duplan|Duplan]]
+| thuisspeler10          =[[Hans Denissen|Denissen]] {{Wissel uit-in|85}} [[Kévin Diaz (1983)|Diaz]])
+| thuisspeler11          =[[Laurens ten Heuvel|Ten Heuvel]] {{Wissel uit-in|69}} [[Benjamin Martha|Martha]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]]
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]] {{Wissel uit-in|46}} [[Reginaldo de Santana|Marilia]])
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]]
+| uitspeler8           =[[Roel Buikema|Buikema]]
+| uitspeler9           =[[Rachid Ofrany|Ofrany]]
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|46}} [[Ekrem Kahya|Kahya]])
+| uitspeler11          =[[Karim Soltani|Soltani]] {{rode kaart|2||88}}
+| reservebankuitploeg  =
+}}
+
+Speelronde 11:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />13 oktober 2006, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Volendam]]
+| ruststand            =0-0
+| eindstand            =0-0
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.338
+| scheidsrechter       =Arbiter: [[Ben Haverkort|Haverkort]]
+| doelpuntenthuis      =
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Ekrem Kahya|Kahya]] {{Wissel uit-in|79}} [[Luiz Pontes Ribeiro|Luizinho]])
+| thuisspeler7           =[[Edwin Linssen|Linssen]] {{Wissel uit-in|84}} [[Reginaldo de Santana|Marilia]])
+| thuisspeler8           =[[Roel Buikema|Buikema]]
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]]
+| thuisspeler11          =[[Dylan Hughes|Hughes]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Jeroen Verhoeven|Verhoeven]]
+| uitspeler2           =[[Niels van Duijn|Van Duijn]]
+| uitspeler3           =[[Peter Wijker|Wijker]] {{Gele kaart}}
+| uitspeler4           =[[Fernando Ferrari|Ferrari]]
+| uitspeler5           =[[Paul Quasten|Quasten]]
+| uitspeler6           =[[Erik Wegh|Wegh]] {{Wissel uit-in|53}} [[Luciano Dompig|Dompig]])
+| uitspeler7           =[[Abdelhali Chaiat|Chaiat]]
+| uitspeler8           =[[Gerard Aafjes|Aafjes]]
+| uitspeler9           =[[Michiel Hemmen|Hemmen]] {{Wissel uit-in|62}} [[Johan Pater|Pater]])
+| uitspeler10          =[[Sjaak Lettinga|Lettinga]]
+| uitspeler11          =[[Charles Dissels|Dissels]] {{Wissel uit-in|90}} [[Rowin van Zaanen|Van Zaanen]])
+| reservebankuitploeg  =
+}}
+
+Speelronde 12:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />20 oktober 2006, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Den Bosch]]
+| ruststand            =0-1
+| eindstand            =2-1
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.867
+| scheidsrechter       =Arbiter: [[Michel Winter|Winter]]
+| doelpuntenthuis      =[[Roel Buikema|Buikema]] {{Goal|82}}<br />[[Willem Janssen (voetballer)|W. Janssen]] {{Goal|90}}
+| doelpuntenuit        ={{Goal|21}} [[Kiran Bechan|Bechan]]
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]] {{Gele kaart}}
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart}}
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]] {{Gele kaart}}
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]] {{Wissel uit-in|60}} [[Leon Kantelberg|Kantelberg]])
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Roel Buikema|Buikema]]
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]] {{Wissel uit-in|61}} [[Dylan Hughes|Hughes]])
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]]
+| thuisspeler11          =[[Karim Soltani|Soltani]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Gino Coutinho|Coutinho]] {{Gele kaart}}
+| uitspeler2           =[[Barry Maguire|Maguire]]
+| uitspeler3           =[[Peter Uneken|Uneken]]
+| uitspeler4           =[[Jordens Peters|Peters]]
+| uitspeler5           =[[Wim Raymaekers|Raymaekers]]
+| uitspeler6           =[[Paul Beekmans|Beekmans]]
+| uitspeler7           =[[Nyron Wau|Wau]] {{rode kaart|2||74}})
+| uitspeler8           =[[Arturo ten Heuvel|Ten Heuvel]]
+| uitspeler9           =[[Lorenzo Rimkus|Rimkus]] {{Gele kaart}}
+| uitspeler10          =[[Koen van der Biezen|Van der Biezen]] {{Gele kaart}} {{Wissel uit-in|75}} [[Richal Leitoe|Leitoe]])
+| uitspeler11          =[[Kiran Bechan|Bechan]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 13:
+{{Tabel voetbalwedstrijd
+| datum                =maandag<br />23 oktober 2006, 20:00
+| thuisploeg           =[[AGOVV|AGOVV Apeldoorn]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =1-1
+| stadion              =[[Sportpark Berg & Bos|Berg & Bos]], [[Apeldoorn (stad)|Apeldoorn]]
+| toeschouwers         =1.752
+| scheidsrechter       =Arbiter: [[Richard Liesveld|Liesveld]]
+| doelpuntenthuis      =[[Jurrick Juliana|Juliana]] {{Goal|90}}
+| doelpuntenuit        ={{Goal|53}} [[Roel Buikema|Buikema]] ([[Strafschop (voetbal)|pen.]])
+| bijzonderheden       =
+| thuisspeler1           =[[Raimond van der Gouw|Van der Gouw]]
+| thuisspeler2           =[[Dick Kooijman|Kooijman]]
+| thuisspeler3           =[[Jan Michels (voetballer)|Michels]]
+| thuisspeler4           =[[Mirano Carrilho|Carrilho]]
+| thuisspeler5           =[[Lion Axwijk|Axwijk]] {{Gele kaart}}
+| thuisspeler6           =[[Sherjill Mac-Donald|Mac-Donald]]
+| thuisspeler7           =[[Sergio Hellings|Hellings]]
+| thuisspeler8           =[[Hüseyin Cengiz|Cengiz]] {{Wissel uit-in|73}} [[Dennis van der Ree|Van der Ree]])
+| thuisspeler9           =[[Dries Mertens|Mertens]]
+| thuisspeler10          =[[Ruud ter Heide|Ter Heide]] {{Wissel uit-in|73}} [[Santinho Lopes Monteiro|Lopes Monteiro]])
+| thuisspeler11          =[[Timothy Cathalina|Cathalina]] {{Wissel uit-in|73}} [[Jurrick Juliana|Juliana]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Reginaldo de Santana|Marilia]]
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart}}
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]]
+| uitspeler8           =[[Ekrem Kahya|Kahya]] {{Wissel uit-in|79}} [[Dylan Hughes|Hughes]])
+| uitspeler9           =[[Roel Buikema|Buikema]]
+| uitspeler10          =[[Rachid Ofrany|Ofrany]]
+| uitspeler11          =[[Karim Soltani|Soltani]] {{Wissel uit-in|64}} [[Leon Kantelberg|Kantelberg]])
+| reservebankuitploeg  =
+}}
+
+Speelronde 14:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />27 oktober 2006, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Telstar (voetbalclub)|Stormvogels Telstar]]
+| ruststand            =0-0
+| eindstand            =2-1
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.728
+| scheidsrechter       =Arbiter: [[Tom van Sichem|Van Sichem]]
+| doelpuntenthuis      =[[Frank van Kouwen|Van Kouwen]] {{Goal|76}}<br />[[Dirk Jan Derksen|Derksen]] {{Goal|80}}
+| doelpuntenuit        ={{Goal|73}} [[Misha Salden|Salden]]
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]] {{Gele kaart}}
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Roel Buikema|Buikema]]
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]] {{Gele kaart}} {{Wissel uit-in|76}} [[Dylan Hughes|Hughes]])
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|90}} [[Ekrem Kahya|Kahya]])
+| thuisspeler11          =[[Karim Soltani|Soltani]] {{Wissel uit-in|66}} [[Leon Kantelberg|Kantelberg]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Martijn van Strien|Van Strien]]
+| uitspeler2           =[[Anthony Correia|Correia]]
+| uitspeler3           =[[Misha Salden|Salden]] {{Wissel uit-in|84}} [[Marcio Junqueira|Junqueira]])
+| uitspeler4           =[[Richmond Bossman|Bossman]]
+| uitspeler5           =[[Richard van Heulen|Van Heulen]]
+| uitspeler6           =[[Jordy van Wijk|Van Wijk]]
+| uitspeler7           =[[André de Ridder (voetballer)|De Ridder]]
+| uitspeler8           =[[Melvin Holwijn|Holwijn]]
+| uitspeler9           =[[Marien Willemsen|Willemsen]]
+| uitspeler10          =[[Ronny van Es|Van Es]]
+| uitspeler11          =[[Geoffrey Meye|Meye]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 15:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />3 november 2006, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Almere City FC|FC Omniworld]]
+| ruststand            =2-0
+| eindstand            =3-1
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.512
+| scheidsrechter       =Arbiter: [[Mario Diks|Diks]]
+| doelpuntenthuis      =[[Willem Janssen (voetballer)|W. Janssen]] {{Goal|6}}<br />([[Strafschop (voetbal)|pen.]]) [[Dirk Jan Derksen|Derksen]] {{Goal|23}}<br />[[Dirk Jan Derksen|Derksen]] {{Goal|61}}
+| doelpuntenuit        ={{Goal|77}} [[Wilco Krimp|Krimp]]
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Roel Buikema|Buikema]] {{Wissel uit-in|74}} [[Ekrem Kahya|Kahya]])
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]] {{Wissel uit-in|67}} [[Leon Kantelberg|Kantelberg]])
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]]
+| thuisspeler11          =[[Karim Soltani|Soltani]] {{Wissel uit-in|67}} [[Dylan Hughes|Hughes]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Beau Molenaar|Molenaar]]
+| uitspeler2           =[[Marcel Huisman|Huisman]] {{Wissel uit-in|84}} [[Vincent Gouttebarge|Gouttebarge]])
+| uitspeler3           =[[Jeroen Hessing|Hessing]]
+| uitspeler4           =[[Wilco Krimp|Krimp]]
+| uitspeler5           =[[Dennis Hollart|Hollart]]
+| uitspeler6           =[[Sander Duits|Duits]] {{Gele kaart}}
+| uitspeler7           =[[Zenon Caravella|Caravella]] {{Wissel uit-in|77}} [[Dwight Eind|Eind]])
+| uitspeler8           =[[Remco Heerkens|Heerkens]]
+| uitspeler9           =[[Ergün Çakır|Çakır]]
+| uitspeler10          =[[Jamal Dibi|Dibi]]
+| uitspeler11          =[[Nordin Amrabat|Amrabat]] {{Gele kaart}} {{Wissel uit-in|67}} [[Richard Haklander|Haklander]])
+| reservebankuitploeg  =
+}}
+
+Speelronde 16:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />10 november 2006, 20:00
+| thuisploeg           =[[FC Dordrecht]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[GN Bouw Stadion]], [[Dordrecht (Nederland)|Dordrecht]]
+| toeschouwers         =2.975
+| scheidsrechter       =Arbiter: [[Raymond van Meenen|Van Meenen]]
+| doelpuntenthuis      =[[Cecilio Lopes|Lopes]] {{Goal|20}}<br />[[Moussa Kalisse|Kalisse]] {{Goal|75}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1           =[[Frank Kooiman|Kooiman]]
+| thuisspeler2           =[[Bart van Muyen|Van Muyen]]
+| thuisspeler3           =[[Ruud Kras|Kras]]
+| thuisspeler4           =[[Reinhard Breinburg|Breinburg]]
+| thuisspeler5           =[[Randy Rustenberg|Rustenberg]]
+| thuisspeler6           =[[Juanito Sequeira|Sequeira]]
+| thuisspeler7           =[[Adnan Alisic|Alisic]]
+| thuisspeler8           =[[Adil Auassar|Auassar]] {{Wissel uit-in|87}} [[Guy Ramos|Ramos]])
+| thuisspeler9           =[[Manu Dagher|Dagher]] {{Wissel uit-in|61}} [[Moussa Kalisse|Kalisse]])
+| thuisspeler10          =[[Cecilio Lopes|Lopes]] {{Gele kaart}}
+| thuisspeler11          =[[Ibad Muhamadu|Muhamadu]] {{Gele kaart}} {{Wissel uit-in|77}} [[Charlie van den Ouweland|Van den Ouweland]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Gele kaart}}
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]] {{Gele kaart}}
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]]
+| uitspeler8           =[[Roel Buikema|Buikema]]
+| uitspeler9           =[[Rachid Ofrany|Ofrany]]
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|23}} [[Leon Kantelberg|Kantelberg]])
+| uitspeler11          =[[Karim Soltani|Soltani]] {{Wissel uit-in|75}} [[Dylan Hughes|Hughes]])
+| reservebankuitploeg  =
+}}
+
+Speelronde 17:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />17 november 2006, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[HFC Haarlem]]
+| ruststand            =0-0
+| eindstand            =1-0
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.362
+| scheidsrechter       =Arbiter: [[Hessel Steegstra|Steegstra]]
+| doelpuntenthuis      =([[Eigen doelpunt|e.d.]]) [[Jelle Bouma|Bouma]] {{Goal|46}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Roel Buikema|Buikema]]
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]] {{Wissel uit-in|56}} [[Leon Kantelberg|Kantelberg]])
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|77}} [[Dylan Hughes|Hughes]])
+| thuisspeler11          =[[Karim Soltani|Soltani]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Erik Heijblok|Heijblok]]
+| uitspeler2           =[[Ray Fränkel|Fränkel]]
+| uitspeler3           =[[Michael van der Kruis|Van der Kruis]] {{Rode kaart|0|34}}
+| uitspeler4           =[[Robert-Jan Ravensbergen|Ravensbergen]]
+| uitspeler5           =[[Jelle Bouma|Bouma]]
+| uitspeler6           =[[Arnoud van Toor|Van Toor]]
+| uitspeler7           =[[Iwan Axwijk|Axwijk]] {{Wissel uit-in|75}} [[Dave Huymans|Huymans]])
+| uitspeler8           =[[Michel Kruijer|Kruijer]] {{Wissel uit-in|75}} [[Mitchell Burgzorg|Burgzorg]])
+| uitspeler9           =[[Kwong-Wah Steinraht|Steinraht]] {{Wissel uit-in|86}} [[Roel de Graaff|De Graaff]])
+| uitspeler10          =[[Samir El Gaaouiri|El Gaaouiri]]
+| uitspeler11          =[[Achmed Ahahaoui|Ahahaoui]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 18:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />24 november 2006, 20:00
+| thuisploeg           =[[FC Oss|TOP Oss]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-1
+| eindstand            =1-4
+| stadion              =[[Frans Heesenstadion|TOP Oss Stadion]], [[Oss]]
+| toeschouwers         =2.129
+| scheidsrechter       =Arbiter: [[Dick Jol|Jol]]
+| doelpuntenthuis      =[[Dave Zafarin|Zafarin]] {{Goal|29}}
+| doelpuntenuit        ={{Goal|37}} [[Willem Janssen (voetballer)|W. Janssen]]<br />{{Goal|50}} [[Willem Janssen (voetballer)|W. Janssen]]<br />{{Goal|85}} [[Karim Soltani|Soltani]]<br />{{Goal|86}} [[Rachid Ofrany|Ofrany]]
+| bijzonderheden       =
+| thuisspeler1           =[[Wilko de Vogt|De Vogt]]
+| thuisspeler2           =[[Niek Ripson|Ripson]] {{Rode kaart|0|73}}
+| thuisspeler3           =[[Fabian Peppinck|Peppinck]]
+| thuisspeler4           =[[Leon van Dalen|Van Dalen]]
+| thuisspeler5           =[[David Ririhena|Ririhena]] {{Wissel uit-in|77}} [[Alexander Prent|Prent]])
+| thuisspeler6           =[[Dirk Schoofs|Schoofs]]
+| thuisspeler7           =[[Reginald Faria|Faria]] {{Wissel uit-in|77}} [[Erik Quekel|Quekel]])
+| thuisspeler8           =[[Dave Zafarin|Zafarin]]
+| thuisspeler9           =[[Martijn van Galen|Van Galen]]
+| thuisspeler10          =[[Marcel van der Sloot|Van der Sloot]]
+| thuisspeler11          =[[Wouter van den Herik|Van den Herik]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]]
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]] {{Gele kaart}}
+| uitspeler8           =[[Leon Kantelberg|Kantelberg]] {{Gele kaart}}
+| uitspeler9           =[[Roel Buikema|Buikema]] {{Wissel uit-in|83}} [[Frank Broers|Broers]])
+| uitspeler10          =[[Rachid Ofrany|Ofrany]] {{Wissel uit-in|89}} [[Ekrem Kahya|Kahya]])
+| uitspeler11          =[[Karim Soltani|Soltani]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 19:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />1 december 2006, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Emmen]]
+| ruststand            =0-0
+| eindstand            =1-0
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.036
+| scheidsrechter       =Arbiter: [[Peter van Dongen|Van Dongen]]
+| doelpuntenthuis      =[[Dirk Jan Derksen|Derksen]] {{Goal|61}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]] {{Gele kaart}}
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]] {{Gele kaart}}
+| thuisspeler8           =[[Leon Kantelberg|Kantelberg]]
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Frank Broers|Broers]] {{Wissel uit-in|56}} [[Dirk Jan Derksen|Derksen]])
+| thuisspeler11          =[[Karim Soltani|Soltani]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Robert van Westerop|Van Westerop]]
+| uitspeler2           =[[Robin Demeijer|Demeijer]]
+| uitspeler3           =[[Bas van den Brink|Van den Brink]]
+| uitspeler4           =[[Angelo Zimmerman|Zimmerman]]
+| uitspeler5           =[[Mark Bevaart|Bevaart]] {{Gele kaart}}
+| uitspeler6           =[[Christy Bonevacia|Bonevacia]] {{Wissel uit-in|72}} [[Mourad Mghizrat|Mghizrat]])
+| uitspeler7           =[[Rachid El Khalifi|El Khalifi]] {{Wissel uit-in|83}} [[Roeslan Valjejev|Valjejev]])
+| uitspeler8           =[[Roy Stroeve|Stroeve]]
+| uitspeler9           =[[Mark Veldmate|Veldmate]] {{Gele kaart}}
+| uitspeler10          =[[Niki Leferink|Leferink]] {{Wissel uit-in|16}} [[Geoffrey Verwey|Verwey]])
+| uitspeler11          =[[Sergio van Dijk|Van Dijk]] {{Gele kaart}}
+| reservebankuitploeg  =
+}}
+
+Speelronde 20:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />8 december 2006, 20:00
+| thuisploeg           =[[FC Volendam]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =1-0
+| stadion              =[[Krasstadion|Kras Stadion]], [[Volendam]]
+| toeschouwers         =2.365
+| scheidsrechter       =Arbiter: [[Richard Liesveld|Liesveld]]
+| doelpuntenthuis      =[[Charles Dissels|Dissels]] {{Goal|9}} 
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1           =[[Jeroen Verhoeven|Verhoeven]]
+| thuisspeler2           =[[Niels van Duijn|Van Duijn]]
+| thuisspeler3           =[[Peter Wijker|Wijker]]
+| thuisspeler4           =[[Mathieu Boots|Boots]]
+| thuisspeler5           =[[Paul Quasten|Quasten]]
+| thuisspeler6           =[[Yannick de Wit|De Wit]] {{Gele kaart}} {{Wissel uit-in|63}} [[Xavier Amanda|Amanda]])
+| thuisspeler7           =[[Joeri Petrov (voetballer)|Petrov]] {{Wissel uit-in|83}} [[Henny Schilder|Schilder]])
+| thuisspeler8           =[[Gerard Aafjes|Aafjes]]
+| thuisspeler9           =[[Rowin van Zaanen|Van Zaanen]]
+| thuisspeler10          =[[Jack Tuijp|Tuijp]] {{Wissel uit-in|76}} [[Michiel Hemmen|Hemmen]])
+| thuisspeler11          =[[Charles Dissels|Dissels]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Wissel uit-in|27}} [[Ekrem Kahya|Kahya]] {{Gele kaart}})
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart}}
+| uitspeler4           =[[Frank Broers|Broers]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]]
+| uitspeler8           =[[Roel Buikema|Buikema]]
+| uitspeler9           =[[Rachid Ofrany|Ofrany]] {{Gele kaart}}
+| uitspeler10          =[[Leon Kantelberg|Kantelberg]] {{Wissel uit-in|65}} [[Dirk Jan Derksen|Derksen]])
+| uitspeler11          =[[Karim Soltani|Soltani]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 21:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />15 december 2006, 20:00
+| thuisploeg           =[[FC Den Bosch]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =0-1
+| stadion              =[[Stadion De Vliert|De Vliert]], [['s-Hertogenbosch]]
+| toeschouwers         =4.026
+| scheidsrechter       =Arbiter: [[Tom van Sichem|Van Sichem]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|57}} [[Frank van Kouwen|Van Kouwen]]
+| bijzonderheden       =
+| thuisspeler1           =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2           =[[Benjamin Pinto|Pinto]]
+| thuisspeler3           =[[Peter Uneken|Uneken]] {{Gele kaart}}
+| thuisspeler4           =[[Wim Raymaekers|Raymaekers]] {{Wissel uit-in|60}} [[Richal Leitoe|Leitoe]])
+| thuisspeler5           =[[Jordens Peters|Peters]]
+| thuisspeler6           =[[Paul Beekmans|Beekmans]]
+| thuisspeler7           =[[Nyron Wau|Wau]]
+| thuisspeler8           =[[Arturo ten Heuvel|Ten Heuvel]]
+| thuisspeler9           =[[Barry Maguire|Maguire]]
+| thuisspeler10          =[[Frank Demouge|Demouge]] {{Gele kaart}}
+| thuisspeler11          =[[Kiran Bechan|Bechan]] {{Wissel uit-in|77}} [[Glynor Plet|Plet]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ferry de Regt|De Regt]] {{Wissel uit-in|85}} [[Sander Lenders|Lenders]])
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Ekrem Kahya|Kahya]]
+| uitspeler8           =[[Roel Buikema|Buikema]] {{Wissel uit-in|80}} [[Frank Broers|Broers]])
+| uitspeler9           =[[Rachid Ofrany|Ofrany]] {{Gele kaart}}
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|69}} [[Leon Kantelberg|Kantelberg]])
+| uitspeler11          =[[Karim Soltani|Soltani]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 22:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />22 december 2006, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[AGOVV|AGOVV Apeldoorn]]
+| ruststand            =0-0
+| eindstand            =0-0
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.096
+| scheidsrechter       =Arbiter: [[Michel Winter|Winter]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{penmis|12|12}} [[Sherjill Mac-Donald|Mac-Donald]]
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Ekrem Kahya|Kahya]] {{Gele kaart}} {{Wissel uit-in|70}} [[Leon Kantelberg|Kantelberg]])
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Roel Buikema|Buikema]] {{Wissel uit-in|70}} [[Frank Broers|Broers]])
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]]
+| thuisspeler11          =[[Karim Soltani|Soltani]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Raimond van der Gouw|Van der Gouw]]
+| uitspeler2           =[[Jan Michels (voetballer)|Michels]]
+| uitspeler3           =[[Mirano Carrilho|Carrilho]]
+| uitspeler4           =[[Levi Risamasu|Risamasu]]
+| uitspeler5           =[[Santinho Lopes Monteiro|Lopes Monteiro]]
+| uitspeler6           =[[Sherjill Mac-Donald|Mac-Donald]]
+| uitspeler7           =[[Steven van Es|Van Es]] {{Wissel uit-in|78}} [[Ahmet Kiliç|Kiliç]])
+| uitspeler8           =[[Peter de Waal (voetballer, 1985)|De Waal]]
+| uitspeler9           =[[Dries Mertens|Mertens]] {{Wissel uit-in|53}} [[Ben Collett|Collett]])
+| uitspeler10          =[[Ruud ter Heide|Ter Heide]] {{Gele kaart}} {{Wissel uit-in|89}} [[Melvin Bresser|Bresser]])
+| uitspeler11          =[[Jurrick Juliana|Juliana]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 23:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />12 januari 2007, 20:00
+| thuisploeg           =[[Helmond Sport]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =1-1
+| stadion              =[[Lavans Stadion|De Braak]], [[Helmond]]
+| toeschouwers         =3.116
+| scheidsrechter       =Arbiter: [[Richard Liesveld|Liesveld]]
+| doelpuntenthuis      =[[Martijn Barto|Barto]] {{Goal|85}}
+| doelpuntenuit        ={{Goal|39}} [[Karim Soltani|Soltani]]
+| bijzonderheden       =
+| thuisspeler1           =[[Kevin Begois|Begois]]
+| thuisspeler2           =[[Mike Mampuya|Mampuya]]
+| thuisspeler3           =[[Ruud Jansen (voetballer)|Jansen]] {{Gele kaart}} {{Wissel uit-in|75}} [[Martijn Barto|Barto]])
+| thuisspeler4           =[[Mark van Dijk (voetballer)|Van Dijk]]
+| thuisspeler5           =[[Hesdey Suart|Suart]] {{Wissel uit-in|68}} [[Patrick Hobbelen|Hobbelen]])
+| thuisspeler6           =[[Erik van der Ven|Van der Ven]]
+| thuisspeler7           =[[Orlando Smeekes|Smeekes]] {{Wissel uit-in|80}} [[Dave Osei|Osei]])
+| thuisspeler8           =[[John Nieuwenburg|Nieuwenburg]]
+| thuisspeler9           =[[Sandro Calabro|Calabro]]
+| thuisspeler10          =[[Bruno David Roma|Roma]] {{Gele kaart}}
+| thuisspeler11          =[[Yrius Carboni|Carboni]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]]
+| uitspeler3           =[[Ekrem Kahya|Kahya]] {{Wissel uit-in|84}} [[Frank Broers|Broers]])
+| uitspeler4           =[[Sjors Verdellen|Verdellen]] {{Gele kaart}}
+| uitspeler5           =[[Niels Fleuren|Fleuren]] {{Gele kaart}}
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]] {{Gele kaart}}
+| uitspeler8           =[[Roel Buikema|Buikema]]
+| uitspeler9           =[[Rachid Ofrany|Ofrany]] {{Gele kaart}} {{Wissel uit-in|77}} [[Leon Kantelberg|Kantelberg]])
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]]
+| uitspeler11          =[[Karim Soltani|Soltani]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 24:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />19 januari 2007, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Fortuna Sittard]]
+| ruststand            =1-1
+| eindstand            =3-1
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =5.081
+| scheidsrechter       =Arbiter: [[Björn Kuipers|Kuipers]]
+| doelpuntenthuis      =[[Rachid Ofrany|Ofrany]] {{Goal|10}}<br />[[Leon Kantelberg|Kantelberg]] {{Goal|66}}<br />[[Willem Janssen (voetballer)|W. Janssen]] {{Goal|88}}
+| doelpuntenuit        ={{Goal|41}} [[Florencio Cornelia|Cornelia]] ([[Strafschop (voetbal)|pen.]])
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|70}} [[Ekrem Kahya|Kahya]])
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]] {{Gele kaart}}
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Roel Buikema|Buikema]] {{Wissel uit-in|62}} [[Leon Kantelberg|Kantelberg]])
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|86}} [[Luiz Pontes Ribeiro|Luizinho]])
+| thuisspeler11          =[[Karim Soltani|Soltani]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Arjan Christianen|Cristianen]] {{Gele kaart}}
+| uitspeler2           =[[Serdal Güvenç|S. Güvenç]]
+| uitspeler3           =[[Žarko Grabovac|Grabovac]]
+| uitspeler4           =[[Joep op den Kamp|Op den Kamp]]
+| uitspeler5           =[[Koen Garritsen|Garritsen]] {{Gele kaart}}
+| uitspeler6           =[[Daniël Voigt|Voigt]] {{Wissel uit-in|77}} [[Panagiotis Vouis|Vouis]])
+| uitspeler7           =[[Jürgen Heinrichs|Heinrichs]] {{Gele kaart}}
+| uitspeler8           =[[Rachid El Hammouchi|El Hammouchi]]
+| uitspeler9           =[[Cédric Olondo|Olondo]]
+| uitspeler10          =[[Florencio Cornelia|Cornelia]]
+| uitspeler11          =[[Brahim Bouhadan|Bouhadan]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 25:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />26 januari 2007, 20:00
+| thuisploeg           =[[Almere City FC|FC Omniworld]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =2-0
+| eindstand            =2-3
+| stadion              =[[Almere City Stadion|Mitsubishi Forklift Stadion]], [[Almere]]
+| toeschouwers         =1.062
+| scheidsrechter       =Arbiter: [[Mario Diks|Diks]]
+| doelpuntenthuis      =([[Strafschop (voetbal)|pen.]]) [[Jamal Dibi|Dibi]] {{Goal|26}}<br />[[Jamal Dibi|Dibi]] {{Goal|32}}
+| doelpuntenuit        ={{Goal|68}} [[Frank Broers|Broers]]<br />{{Goal|70}} [[Dirk Jan Derksen|Derksen]]<br />{{Goal|71}} [[Edwin Linssen|Linssen]]
+| bijzonderheden       =
+| thuisspeler1           =[[Marc Hogervorst|Hogervorst]] {{Gele kaart}}
+| thuisspeler2           =[[Jeroen Hessing|Hessing]]
+| thuisspeler3           =[[Wilco Krimp|Krimp]]
+| thuisspeler4           =[[Remco Heerkens|Heerkens]]
+| thuisspeler5           =[[Dennis Hollart|Hollart]]
+| thuisspeler6           =[[Sander Duits|Duits]] {{Gele kaart}}
+| thuisspeler7           =[[Zenon Caravella|Caravella]] {{Wissel uit-in|79}} [[Tom Kalkhuis|Kalkhuis]])
+| thuisspeler8           =[[Dwight Eind|Eind]]
+| thuisspeler9           =[[Richard Haklander|Haklander]] {{Wissel uit-in|46}} [[Nicandro Breeveld|Breeveld]])
+| thuisspeler10          =[[Jamal Dibi|Dibi]]
+| thuisspeler11          =[[Nordin Amrabat|Amrabat]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Gele kaart}}
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart}}
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Frank Broers|Broers]] {{Gele kaart}}
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]]
+| uitspeler8           =[[Roel Buikema|Buikema]]
+| uitspeler9           =[[Rachid Ofrany|Ofrany]]
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]]
+| uitspeler11          =[[Karim Soltani|Soltani]] {{Wissel uit-in|46}} [[Leon Kantelberg|Kantelberg]])
+| reservebankuitploeg  =
+}}
+
+Speelronde 26:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />2 februari 2007, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[PEC Zwolle|FC Zwolle]]
+| ruststand            =1-0
+| eindstand            =2-2
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =3.619
+| scheidsrechter       =Arbiter: [[Kevin Blom|Blom]]
+| doelpuntenthuis      =[[Dirk Jan Derksen|Derksen]] {{Goal|32}}<br />[[Willem Janssen (voetballer)|W. Janssen]] {{Goal|48}}
+| doelpuntenuit        ={{Goal|83}} [[Peter Reekers|Reekers]] ([[Eigen doelpunt|e.d.]])<br />{{Goal|85}} [[Silvino Soares|Soares]]
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Peter Reekers|Reekers]] {{Gele kaart}}
+| thuisspeler3           =[[Ekrem Kahya|Kahya]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Roel Buikema|Buikema]] {{Wissel uit-in|62}} [[Leon Kantelberg|Kantelberg]])
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|65}} [[Rik Platvoet|Platvoet]])
+| thuisspeler11          =[[Karim Soltani|Soltani]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Diederik Boer|Boer]]
+| uitspeler2           =[[Rob van der Sluijs|Van der Sluijs]]
+| uitspeler3           =[[Eric Botteghin|Botteghin]]
+| uitspeler4           =[[Marcel Akerboom|Akerboom]] {{Wissel uit-in|46}} [[Duncan van Moll|Van Moll]])
+| uitspeler5           =[[Niklas Moisander|Moisander]]
+| uitspeler6           =[[Jordy Zuidam|Zuidam]]
+| uitspeler7           =[[Anco Jansen|A. Jansen]] {{Wissel uit-in|67}} [[Dennis van der Wal|Van der Wal]])
+| uitspeler8           =[[Albert van der Haar|Van der Haar]]
+| uitspeler9           =[[André Ossemer|Ossemer]] {{Wissel uit-in|59}} [[Anton Jongsma|Jongsma]])
+| uitspeler10          =[[Silvino Soares|Soares]]
+| uitspeler11          =[[Tjeerd Korf|Korf]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 27:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />9 februari 2007, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[RBC (voetbalclub)|RBC Roosendaal]]
+| ruststand            =1-0
+| eindstand            =3-1
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =5.111
+| scheidsrechter       =Arbiter: [[Dick Jol|Jol]]
+| doelpuntenthuis      =[[Dirk Jan Derksen|Derksen]] {{Goal|6}}<br />[[Leon Kantelberg|Kantelberg]] {{Goal|80}}<br />[[Dirk Jan Derksen|Derksen]] {{Goal|90}}
+| doelpuntenuit        ={{Goal|79}} [[Paul de Lange|De Lange]]
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]] {{Wissel uit-in|89}} [[Peter Reekers|Reekers]])
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Roel Buikema|Buikema]] {{Wissel uit-in|86}} [[Frank Broers|Broers]])
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]]
+| thuisspeler11          =[[Karim Soltani|Soltani]] {{Wissel uit-in|78}} [[Leon Kantelberg|Kantelberg]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Erwin Friebel|Friebel]]
+| uitspeler2           =[[Gerry Koning|Koning]]
+| uitspeler3           =[[Kees Kwakman|Kwakman]] {{Wissel uit-in|67}} [[Kévin Diaz (1983)|Diaz]])
+| uitspeler4           =[[Tyrone Loran|Loran]]
+| uitspeler5           =[[Melvin Fleur|Fleur]]
+| uitspeler6           =[[Peter Jungschläger|Jungschläger]]
+| uitspeler7           =[[Danny Guijt|Guijt]] {{Wissel uit-in|67}} [[Laurens ten Heuvel|Ten Heuvel]])
+| uitspeler8           =[[Frits Paap|Paap]] {{Wissel uit-in|46}} [[Paul de Lange|De Lange]] {{Gele kaart}})
+| uitspeler9           =[[Édouard Duplan|Duplan]]
+| uitspeler10          =[[Henk Vos (voetballer)|Vos]]
+| uitspeler11          =[[Benjamin Martha|Martha]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 28:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />16 februari 2007, 20:00
+| thuisploeg           =[[HFC Haarlem]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =0-1
+| stadion              =[[Haarlemstadion|Haarlem Stadion]], [[Haarlem]]
+| toeschouwers         =1.725
+| scheidsrechter       =Arbiter: [[Jack van Hulten|Van Hulten]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|89}} [[Rachid Ofrany|Ofrany]]
+| bijzonderheden       =
+| thuisspeler1           =[[Erik Heijblok|Heijblok]]
+| thuisspeler2           =[[Ray Fränkel|Fränkel]]
+| thuisspeler3           =[[Michael van der Kruis|Van der Kruis]]
+| thuisspeler4           =[[Robert-Jan Ravensbergen|Ravensbergen]] {{Gele kaart}}
+| thuisspeler5           =[[Jelle Bouma|Bouma]]
+| thuisspeler6           =[[Arnoud van Toor|Van Toor]]
+| thuisspeler7           =[[Roel de Graaff|De Graaff]] {{Wissel uit-in|74}} [[Marvin Wijks|Wijks]])
+| thuisspeler8           =[[Iwan Axwijk|Axwijk]]
+| thuisspeler9           =[[Kwong-Wah Steinraht|Steinraht]] {{Wissel uit-in|80}} [[Patrick Krop|Krop]])
+| thuisspeler10          =[[Samir El Gaaouiri|El Gaaouiri]]
+| thuisspeler11          =[[Achmed Ahahaoui|Ahahaoui]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Wissel uit-in|20}} [[Peter Reekers|Reekers]])
+| uitspeler3           =[[Ekrem Kahya|Kahya]] {{Wissel uit-in|79}} [[Frank Broers|Broers]])
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]]
+| uitspeler8           =[[Roel Buikema|Buikema]]
+| uitspeler9           =[[Rachid Ofrany|Ofrany]]
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|57}} [[Leon Kantelberg|Kantelberg]])
+| uitspeler11          =[[Karim Soltani|Soltani]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 29:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />23 februari 2007, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Dordrecht]]
+| ruststand            =0-0
+| eindstand            =1-3
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =5.217
+| scheidsrechter       =Arbiter: [[Jérôme Efong Nzolo|Nzolo]], {{BE}}
+| doelpuntenthuis      =[[Dirk Jan Derksen|Derksen]] {{penmis|75|75}}<br />[[Dirk Jan Derksen|Derksen]] {{Goal|75}}
+| doelpuntenuit        ={{Goal|76}} [[Manu Dagher|Dagher]]<br />{{Goal|80}} [[Nick van der Velden|Van der Velden]]<br />{{Goal|90}} [[Ibad Muhamadu|Muhamadu]]
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Peter Reekers|Reekers]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Frank Broers|Broers]] {{Wissel uit-in|60}} [[Ekrem Kahya|Kahya]])
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]] {{Gele kaart}}
+| thuisspeler8           =[[Roel Buikema|Buikema]] {{Wissel uit-in|84}} [[Bas Jacobs (voetballer)|Jacobs]])
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]]
+| thuisspeler11          =[[Karim Soltani|Soltani]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Frank Kooiman|Kooiman]]
+| uitspeler2           =[[Bart van Muyen|Van Muyen]]
+| uitspeler3           =[[Ruud Kras|Kras]] {{Gele kaart}}
+| uitspeler4           =[[Reinhard Breinburg|Breinburg]]
+| uitspeler5           =[[Adil Auassar|Auassar]]
+| uitspeler6           =[[Didi Longuet|Longuet]]
+| uitspeler7           =[[Guy Ramos|Ramos]] {{Gele kaart}} {{Wissel uit-in|69}} [[Nick van der Velden|Van der Velden]])
+| uitspeler8           =[[Ibad Muhamadu|Muhamadu]]
+| uitspeler9           =[[Leonardo dos Santos Silva|Leonardo]] {{Wissel uit-in|52}} [[Manu Dagher|Dagher]])
+| uitspeler10          =[[Eddy Putter|Putter]] {{Wissel uit-in|32}} [[Charlie van den Ouweland|Van den Ouweland]])
+| uitspeler11          =[[Moussa Kalisse|Kalisse]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 30:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />2 maart 2007, 20:00
+| thuisploeg           =[[Telstar (voetbalclub)|Stormvogels Telstar]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =3-0
+| eindstand            =3-1
+| stadion              =[[Tata Steel Stadion|Schoonenberg]], [[Velsen-Zuid]]
+| toeschouwers         =1.335
+| scheidsrechter       =Arbiter: [[Michel Winter|Winter]]
+| doelpuntenthuis      =[[Jan Bruin (voetballer)|Bruin]] {{Goal|7}}<br />[[Jan Bruin (voetballer)|Bruin]] {{Goal|26}}<br />[[Jan Bruin (voetballer)|Bruin]] {{Goal|31}}
+| doelpuntenuit        ={{Goal|57}} [[Edwin Linssen|Linssen]]
+| bijzonderheden       =
+| thuisspeler1           =[[Harmen Kuperus|Kuperus]]
+| thuisspeler2           =[[Anthony Correia|Correia]]
+| thuisspeler3           =[[Geoffrey Galatà|Galatà]]
+| thuisspeler4           =[[Misha Salden|Salden]] {{Gele kaart}} {{Wissel uit-in|85}} [[Tom Zoontjes|Zoontjes]])
+| thuisspeler5           =[[Richmond Bossman|Bossman]]
+| thuisspeler6           =[[Raymond Fafiani|Fafiani]]
+| thuisspeler7           =[[André de Ridder (voetballer)|De Ridder]] {{Gele kaart}} {{Wissel uit-in|19}} [[Richard van Heulen|Van Heulen]])
+| thuisspeler8           =[[Melvin Holwijn|Holwijn]]
+| thuisspeler9           =[[Marien Willemsen|Willemsen]]
+| thuisspeler10          =[[Jan Bruin (voetballer)|Bruin]] {{Wissel uit-in|61}} [[Ronny van Es|Van Es]])
+| thuisspeler11          =[[Geoffrey Meye|Meye]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Peter Reekers|Reekers]] {{Gele kaart}} {{Wissel uit-in|46}} [[Frank Broers|Broers]])
+| uitspeler3           =[[Ekrem Kahya|Kahya]] {{Wissel uit-in|76}} [[Ferry de Regt|De Regt]])
+| uitspeler4           =[[Sjors Verdellen|Verdellen]] {{Gele kaart}}
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]]
+| uitspeler8           =[[Roel Buikema|Buikema]]
+| uitspeler9           =[[Rachid Ofrany|Ofrany]]
+| uitspeler10          =[[Leon Kantelberg|Kantelberg]]
+| uitspeler11          =[[Bas Jacobs (voetballer)|Jacobs]] {{Wissel uit-in|84}} [[Maico Gerritsen|Gerritsen]])
+| reservebankuitploeg  =
+}}
+
+Speelronde 31:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />9 maart 2007, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[BV De Graafschap|De Graafschap]]
+| ruststand            =0-1
+| eindstand            =1-2
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =5.217
+| scheidsrechter       =Arbiter: [[Ruud Bossen|Bossen]]
+| doelpuntenthuis      =[[Dirk Jan Derksen|Derksen]] {{Goal|74}}
+| doelpuntenuit        ={{Goal|15}} [[Jhon van Beukering|Van Beukering]]<br />{{Goal|70}} [[Jhon van Beukering|Van Beukering]]
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart}} {{Wissel uit-in|79}} [[Frank Broers|Broers]])
+| thuisspeler4           =[[Peter Reekers|Reekers]] {{Rode kaart|0|65}}
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]] {{Gele kaart}}
+| thuisspeler8           =[[Leon Kantelberg|Kantelberg]] {{Wissel uit-in|46}} [[Karim Soltani|Soltani]])
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]]
+| thuisspeler11          =[[Roel Buikema|Buikema]] {{Wissel uit-in|70}} [[Bas Jacobs (voetballer)|Jacobs]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Jim van Fessem|Van Fessem]]
+| uitspeler2           =[[Dave Bus|Bus]]
+| uitspeler3           =[[Léon Hese|Hese]]
+| uitspeler4           =[[Rogier Meijer|Meijer]]
+| uitspeler5           =[[Ard van Peppen|Van Peppen]]
+| uitspeler6           =[[Lasse Schöne|Schöne]] {{Wissel uit-in|90}} [[Mark Bloemendaal|Bloemendaal]])
+| uitspeler7           =[[Jeffrey de Visscher|De Visscher]] {{Wissel uit-in|78}} [[Tim Peters|Peters]] {{Gele kaart}})
+| uitspeler8           =[[Joep van den Ouweland|Van den Ouweland]] {{Wissel uit-in|83}} [[John van Loenhout|Van Loenhout]])
+| uitspeler9           =[[Berry Powel|Powel]]
+| uitspeler10          =[[Jhon van Beukering|Van Beukering]]
+| uitspeler11          =[[Reinier Robbemond|Robbemond]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 32:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />16 maart 2007, 20:00
+| thuisploeg           =[[Go Ahead Eagles]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =0-1
+| stadion              =[[De Adelaarshorst]], [[Deventer]]
+| toeschouwers         =5.028
+| scheidsrechter       =Arbiter: [[Dick van Egmond|Van Egmond]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|36}} [[Dirk Jan Derksen|Derksen]]
+| bijzonderheden       =
+| thuisspeler1           =[[Kevin Moeliker|Moeliker]]
+| thuisspeler2           =[[Alper Göbel|Göbel]] {{Wissel uit-in|61}} [[Sjors Brugge|Brugge]])
+| thuisspeler3           =[[Melchior Schoenmakers|Schoenmakers]] {{Gele kaart}}
+| thuisspeler4           =[[Marco Parnela|Parnela]]
+| thuisspeler5           =[[Jonathan Vosselman|Vosselman]] {{Wissel uit-in|80}} [[Diego Jongen|Jongen]])
+| thuisspeler6           =[[Jesse Schotman|Schotman]]
+| thuisspeler7           =[[Geoffrey Knijnenburg|Knijnenburg]]
+| thuisspeler8           =[[Rogier Wissink|Wissink]]
+| thuisspeler9           =[[Ceriel Oosthout|Oosthout]] {{Wissel uit-in|61}} [[Patrick Ax|Ax]])
+| thuisspeler10          =[[Sjoerd Ars|Ars]]
+| thuisspeler11          =[[Reza Ghoochannejhad|Ghoochannejhad]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Gele kaart}}
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Ekrem Kahya|Kahya]]
+| uitspeler8           =[[Roel Buikema|Buikema]] {{Wissel uit-in|46}} [[Bas Jacobs (voetballer)|Jacobs]])
+| uitspeler9           =[[Rachid Ofrany|Ofrany]]
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]] {{Gele kaart}} {{Wissel uit-in|78}} [[Frank Broers|Broers]])
+| uitspeler11          =[[Karim Soltani|Soltani]] {{Gele kaart}}
+| reservebankuitploeg  =
+}}
+
+Speelronde 33:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />23 maart 2007, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[SC Veendam|BV Veendam]]
+| ruststand            =1-0
+| eindstand            =2-1
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.313
+| scheidsrechter       =Arbiter: [[Tom van Sichem|Van Sichem]]
+| doelpuntenthuis      =([[Strafschop (voetbal)|pen.]]) [[Dirk Jan Derksen|Derksen]] {{Goal|11}}<br />([[Strafschop (voetbal)|pen.]]) [[Dirk Jan Derksen|Derksen]] {{Goal|64}}
+| doelpuntenuit        ={{Goal|55}} [[Ronald Hamming|Hamming]]
+| bijzonderheden       =Veendam-trainer [[Joop Gall]] in 82e minuut naar de tribune gestuurd.
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]] {{Gele kaart}}
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Ekrem Kahya|Kahya]] {{Wissel uit-in|80}} [[Frank Broers|Broers]])
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|71}} [[Bas Jacobs (voetballer)|Jacobs]])
+| thuisspeler11          =[[Karim Soltani|Soltani]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Barry Ditewig|Ditewig]]
+| uitspeler2           =[[Angelo Cijntje|Cijntje]] {{Gele kaart}}
+| uitspeler3           =[[Gerard Wiekens|Wiekens]]
+| uitspeler4           =[[Lucien Sahetapy|Sahetapy]] {{Gele kaart}} {{Wissel uit-in|66}} [[Erwin Buurmeijer|Buurmeijer]])
+| uitspeler5           =[[Alair Cruz Vicente|Cruz Vicente]] {{Gele kaart}}
+| uitspeler6           =[[Niek Loohuis|Loohuis]]
+| uitspeler7           =[[Ruben Schaken|Schaken]] {{Wissel uit-in|79}} [[Martin Drent|Drent]] {{Gele kaart}})
+| uitspeler8           =[[Emmerik De Vriese|De Vriese]] {{Gele kaart}}
+| uitspeler9           =[[Ronald Hamming|Hamming]] {{Gele kaart}} {{Wissel uit-in|69}} [[Guilherme Afonso|Afonso]])
+| uitspeler10          =[[Patrick Lip|Lip]]
+| uitspeler11          =[[Kassim Bizimana|Bizimana]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 34:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />30 maart 2007, 20:00
+| thuisploeg           =[[SC Cambuur|Cambuur Leeuwarden]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-1
+| eindstand            =2-1
+| stadion              =[[Cambuurstadion|Cambuur Stadion]], [[Leeuwarden (stad)|Leeuwarden]]
+| toeschouwers         =2.874
+| scheidsrechter       =Arbiter: [[Richard Liesveld|Liesveld]]
+| doelpuntenthuis      =[[Jayson Trommel|Trommel]] {{Goal|54}}<br />[[Koen Brack|Brack]] {{Goal|72}}
+| doelpuntenuit        ={{Goal|6}} [[Ferry de Regt|De Regt]]
+| bijzonderheden       =
+| thuisspeler1           =[[Peter van der Vlag|Van der Vlag]]
+| thuisspeler2           =[[Rick Hooijboer|Hooijboer]]
+| thuisspeler3           =[[Bennie van Noord|Van Noord]]
+| thuisspeler4           =[[Koen Brack|Brack]]
+| thuisspeler5           =[[Jayson Trommel|Trommel]] {{Wissel uit-in|64}} [[Joris van Rooijen|Van Rooijen]])
+| thuisspeler6           =[[Adnan Barakat|Barakat]]
+| thuisspeler7           =[[Martijn Roosenburg|Roosenburg]]
+| thuisspeler8           =[[Kerst Hofman|Hofman]] {{Wissel uit-in|77}} [[Chris de Wagt|De Wagt]])
+| thuisspeler9           =[[Jeroen Ketting|Ketting]]
+| thuisspeler10          =[[John Stegeman|Stegeman]] {{Wissel uit-in|73}} [[René Hoen|Hoen]])
+| thuisspeler11          =[[Marinus Dijkhuizen|Dijkhuizen]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ferry de Regt|De Regt]]
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]] {{Wissel uit-in|81}} [[Rik Platvoet|Platvoet]])
+| uitspeler8           =[[Roel Buikema|Buikema]]
+| uitspeler9           =[[Rachid Ofrany|Ofrany]]
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|66}} [[Maico Gerritsen|Gerritsen]])
+| uitspeler11          =[[Karim Soltani|Soltani]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 35:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />6 april 2007, 20:00
+| thuisploeg           =[[FC Eindhoven]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-3
+| eindstand            =0-5
+| stadion              =[[Jan Louwersstadion|Jan Louwers Stadion]], [[Eindhoven]]
+| toeschouwers         =1.302
+| scheidsrechter       =Arbiter: [[Danny Makkelie|Makkelie]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|7}} [[Dirk Jan Derksen|Derksen]]<br />{{Goal|24}} [[Karim Soltani|Soltani]]<br />{{Goal|29}} [[Willem Janssen (voetballer)|W. Janssen]]<br />{{Goal|67}} [[Karim Soltani|Soltani]]<br />{{Goal|74}} [[Karim Soltani|Soltani]]
+| bijzonderheden       =
+| thuisspeler1           =[[Dennis Duinslaeger|Duinslaeger]]
+| thuisspeler2           =[[Justin Tahapary|Tahapary]]
+| thuisspeler3           =[[Chris van der Weerden|Van der Weerden]]
+| thuisspeler4           =[[Yoann de Boer|De Boer]]
+| thuisspeler5           =[[Marko Kolsi|Kolsi]]
+| thuisspeler6           =[[Björn Becker|Becker]] {{Wissel uit-in|68}} [[Engin Güngör|Güngör]])
+| thuisspeler7           =[[Dominggus Lim-Duan|Lim-Duan]] {{Wissel uit-in|81}} [[Henny Noyen|Noyen]])
+| thuisspeler8           =[[Fabian Peppinck|Peppinck]]
+| thuisspeler9           =[[Kristof Aelbrecht|Aelbrecht]]
+| thuisspeler10          =[[Tim Nelemans|Nelemans]]
+| thuisspeler11          =[[Tim De Meersman|De Meersman]] {{Gele kaart}}
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]]
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|76}} [[Peter Reekers|Reekers]])
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]] {{Wissel uit-in|76}} [[Maico Gerritsen|Gerritsen]])
+| uitspeler7           =[[Edwin Linssen|Linssen]]
+| uitspeler8           =[[Roel Buikema|Buikema]]
+| uitspeler9           =[[Rachid Ofrany|Ofrany]]
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|76}} [[Rik Platvoet|Platvoet]])
+| uitspeler11          =[[Karim Soltani|Soltani]]
+| reservebankuitploeg  =
+}}
+
+Speelronde 36:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />13 april 2007, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[MVV Maastricht|MVV]]
+| ruststand            =0-0
+| eindstand            =0-0
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =5.192
+| scheidsrechter       =Arbiter: [[Peter van Dongen|Van Dongen]]
+| doelpuntenthuis      =
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]] {{Gele kaart}}
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]] {{Wissel uit-in|77}} [[Rik Platvoet|Platvoet]])
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Roel Buikema|Buikema]]
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]] {{Wissel uit-in|86}} [[Bas Jacobs (voetballer)|Jacobs]])
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]]
+| thuisspeler11          =[[Karim Soltani|Soltani]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Serge van den Ban|Van den Ban]]
+| uitspeler2           =[[Bernd Rauw|Rauw]]
+| uitspeler3           =[[Ole Tobiasen|Tobiasen]]
+| uitspeler4           =[[Philipp Haastrup|Haastrup]]
+| uitspeler5           =[[Sjoerd Winkens|Winkens]] {{Gele kaart}}
+| uitspeler6           =[[Joas Siahaija|Siahaija]] {{Wissel uit-in|65}} [[Dražen Brnčić|Brnčić]])
+| uitspeler7           =[[Alexandre Bryssinck|Bryssinck]]
+| uitspeler8           =[[Robert van Boxel|Van Boxel]]
+| uitspeler9           =[[Daniel Gomez|Gomez]] {{Gele kaart}}
+| uitspeler10          =[[Harrie Gommans|Gommans]] {{Gele kaart}} {{Wissel uit-in|86}} [[Tom Daemen|Daemen]])
+| uitspeler11          =[[Roel Goffin|Goffin]] {{Wissel uit-in|76}} [[Damien Miceli|Miceli]])
+| reservebankuitploeg  =
+}}
+
+Speelronde 37:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />20 april 2007, 20:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Oss|TOP Oss]]
+| ruststand            =1-0
+| eindstand            =2-1
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.653
+| scheidsrechter       =Arbiter: [[Raymond van Meenen|Van Meenen]]
+| doelpuntenthuis      =[[Dirk Jan Derksen|Derksen]] {{Goal|23}}<br />[[Willem Janssen (voetballer)|W. Janssen]] {{Goal|78}}
+| doelpuntenuit        ={{Goal|90}} [[Erik Quekel|Quekel]]
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]] {{Wissel uit-in|90}} [[Peter Reekers|Reekers]])
+| thuisspeler8           =[[Roel Buikema|Buikema]]
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|85}} [[Rik Platvoet|Platvoet]])
+| thuisspeler11          =[[Karim Soltani|Soltani]] {{Wissel uit-in|49}} [[Bas Jacobs (voetballer)|Jacobs]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Wilko de Vogt|De Vogt]]
+| uitspeler2           =[[Niek Ripson|Ripson]]
+| uitspeler3           =[[Charles Kazlauskas|Kazlauskas]] {{Gele kaart}}
+| uitspeler4           =[[Leon van Dalen|Van Dalen]] {{Wissel uit-in|46}} [[Reginald Faria|Faria]])
+| uitspeler5           =[[Bart van Hintum|Van Hintum]]
+| uitspeler6           =[[Dirk Schoofs|Schoofs]] {{Gele kaart}}
+| uitspeler7           =[[Dave Zafarin|Zafarin]]
+| uitspeler8           =[[Joshua Brard|Brard]]
+| uitspeler9           =[[Martijn van Galen|Van Galen]] {{Gele kaart}} {{Wissel uit-in|81}} [[Mischa Rook|Rook]])
+| uitspeler10          =[[Revy Rosalia|Rosalia]]
+| uitspeler11          =[[Alexander Prent|Prent]] {{Wissel uit-in|46}} [[Erik Quekel|Quekel]] {{Gele kaart}})
+| reservebankuitploeg  =
+}}
+
+Speelronde 38:
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />27 april 2007, 20:00
+| thuisploeg           =[[FC Emmen]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =1-2
+| stadion              =[[De JENS Vesting|Univé Stadion]], [[Emmen (Drenthe)|Emmen]]
+| toeschouwers         =5.211
+| scheidsrechter       =Arbiter: [[Mike van der Roest|Van der Roest]]
+| doelpuntenthuis      =[[Sergio van Dijk|Van Dijk]] {{Goal|30}}
+| doelpuntenuit        ={{Goal|57}} [[Angelo Zimmerman|Zimmerman]] ([[Eigen doelpunt|e.d.]])<br />{{Goal|78}} [[Willem Janssen (voetballer)|W. Janssen]]
+| bijzonderheden       =
+| thuisspeler1           =[[Robert van Westerop|Van Westerop]]
+| thuisspeler2           =[[Mark Bevaart|Bevaart]] {{Gele kaart}}
+| thuisspeler3           =[[Jannes Wolters (voetballer)|Wolters]] {{Wissel uit-in|68}} [[Paul Weerman|Weerman]])
+| thuisspeler4           =[[Frank Karreman|Karreman]]
+| thuisspeler5           =[[Angelo Zimmerman|Zimmerman]]
+| thuisspeler6           =[[Berry Schepers|Schepers]]
+| thuisspeler7           =[[Rachid El Khalifi|El Khalifi]] {{Wissel uit-in|67}} [[Roeslan Valjejev|Valjejev]])
+| thuisspeler8           =[[Mark Veldmate|Veldmate]]
+| thuisspeler9           =[[Sergio van Dijk|Van Dijk]] {{Wissel uit-in|68}} [[Mourad Mghizrat|Mghizrat]])
+| thuisspeler10          =[[Roy Stroeve|Stroeve]]
+| thuisspeler11          =[[Geoffrey Verwey|Verwey]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]]
+| uitspeler3           =[[Peter Reekers|Reekers]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler8           =[[Ekrem Kahya|Kahya]] {{Wissel uit-in|56}} [[Roel Buikema|Buikema]])
+| uitspeler9           =[[Leon Kantelberg|Kantelberg]] {{Wissel uit-in|79}} [[Bas Jacobs (voetballer)|Jacobs]])
+| uitspeler10          =[[Rachid Ofrany|Ofrany]]
+| uitspeler11          =[[Karim Soltani|Soltani]] {{Wissel uit-in|56}} [[Dirk Jan Derksen|Derksen]])
+| reservebankuitploeg  =
+}}
+
+===Eindstand===
+{| class="wikitable" style=" text-align:center; font-size:95%;" width="80%"
+! width=5%|{{afkorting|№|Eindklassering}}
+! width=35%|Club
+! width=5%|{{afkorting|WG|Gespeelde wedstrijden}}
+! width=5%|{{afkorting|W|Winst}}
+! width=5%|{{afkorting|G|Gelijk}}
+! width=5%|{{afkorting|V|Verlies}}
+! width=5%|{{afkorting|DV|Doelpunten voor}}
+! width=5%|{{afkorting|DT|Doelpunten tegen}}
+! width=5%|{{afkorting|+/–|Doelsaldo}}
+! width=10%|'''Punten'''
+|- 
+| [[Bestand:Simple_gold_crown.svg|20px]] || [[BV De Graafschap|De Graafschap]] || 38 || 25 || 8 || 5 || 87 || 41 || +46|| '''83''' 
+|- style="border: 3px solid red"
+| 2 || '''[[VVV-Venlo]]''' || 38 || 21 || 8 || 9 || 64 || 44 || +20|| '''71''' 
+|- 
+| 3 || [[RBC Roosendaal]] || 38 || 20 || 10 || 8 || 82 || 44 || +38|| '''70''' 
+|- 
+| 4 || [[FC Volendam]] || 38 || 19 || 11 || 8 || 65 || 40 || +25|| '''68''' 
+|- 
+| 5 || [[FC Den Bosch]] || 38 || 20 || 8 || 10 || 65 || 43 || +22|| '''68''' 
+|- 
+| 6 || [[FC Dordrecht]] || 38 || 20 || 7 || 11 || 76 || 49 || +27|| '''67''' 
+|- 
+| 7 || [[Go Ahead Eagles]] || 38 || 16 || 9 || 13 || 56 || 51 || +5|| '''57''' 
+|- 
+| 8 || [[SC Veendam|BV Veendam]] || 38 || 14 || 13 || 11 || 57 || 49 || +8|| '''55''' 
+|- 
+| 9 || [[PEC Zwolle|FC Zwolle]] || 38 || 14 || 11 || 13 || 66 || 51 || +15|| '''53''' 
+|-
+| 10 || [[Telstar (voetbalclub)|Stormvogels Telstar]] || 38 || 14 || 6 || 18 || 61 || 61 || 0|| '''48''' 
+|-
+| 11 || [[FC Emmen]] || 38 || 13 || 9 || 16 || 59 || 65 || –6|| '''48''' 
+|-
+| 12 || [[SC Cambuur-Leeuwarden|Cambuur Leeuwarden]] || 38 || 13 || 8 || 17 || 44 || 57 || –13|| '''47''' 
+|-
+| 13 || [[MVV Maastricht|MVV]] || 38 || 11 || 13 || 14 || 49 || 51 || –2|| '''46''' 
+|-
+| 14 || [[HFC Haarlem]] || 38 || 10 || 13 || 15 || 43 || 57 || –14|| '''43''' 
+|-
+| 15 || [[Fortuna Sittard]] || 38 || 12 || 7 || 19 || 38 || 57 || –19|| '''43''' 
+|-
+| 16 || [[Almere City FC|FC Omniworld]] || 38 || 11 || 8 || 19 || 55 || 82 || –27|| '''41''' 
+|-
+| 17 || [[FC Oss|TOP Oss]] || 38 || 11 || 7 || 20 || 59 || 78 || –19|| '''40''' 
+|-
+| 18 || [[Helmond Sport]] || 38 || 8 || 12 || 18 || 40 || 76 || –36|| '''36''' 
+|-
+| 19 || [[FC Eindhoven]] || 38 || 7 || 12 || 19 || 47 || 80 || –33|| '''33''' 
+|-
+| 20 || [[AGOVV Apeldoorn]] || 38 || 7 || 8 || 23 || 42 || 79 || –37|| '''29''' 
+|}
+
+==Play-offs promotie/degradatie==
+{{Zie hoofdartikel|Play-offs Nederlands voetbal 2007}}
+
+Tweede ronde, heenwedstrijd:
+{{Tabel voetbalwedstrijd
+| datum                =woensdag<br />9 mei 2007, 20:00
+| thuisploeg           =[[FC Den Bosch]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-1
+| eindstand            =1-2
+| stadion              =[[Stadion De Vliert|De Vliert]], [['s-Hertogenbosch]]
+| toeschouwers         =5.301
+| scheidsrechter       =Arbiter: [[Peter van Dongen|Van Dongen]]
+| doelpuntenthuis      =[[Anthony Lurling|Lurling]] {{Goal|11}}
+| doelpuntenuit        ={{Goal|4}} [[Karim Soltani|Soltani]]<br />{{Goal|48}} [[Dirk Jan Derksen|Derksen]]
+| bijzonderheden       =FC Den Bosch-trainer [[Theo Bos (voetballer)|Theo Bos]] in 39e minuut naar de tribune gestuurd.
+| thuisspeler1           =[[Niki Mäenpää|Mäenpää]]
+| thuisspeler2           =[[Barry Maguire|Maguire]]
+| thuisspeler3           =[[Peter Uneken|Uneken]] {{Gele kaart}}
+| thuisspeler4           =[[Peter van den Berg (voetballer)|Van den Berg]] {{Wissel uit-in|55}} [[Koen van der Biezen|Van der Biezen]])
+| thuisspeler5           =[[Lorenzo Rimkus|Rimkus]]
+| thuisspeler6           =[[Paul Beekmans|Beekmans]]
+| thuisspeler7           =[[Anthony Lurling|Lurling]] {{Gele kaart}} {{Rode kaart|0|38}}
+| thuisspeler8           =[[Arturo ten Heuvel|Ten Heuvel]] {{Wissel uit-in|61}} [[Benjamin Pinto|Pinto]])
+| thuisspeler9           =[[Robbie Haemhouts|Haemhouts]]
+| thuisspeler10          =[[Frank Demouge|Demouge]]
+| thuisspeler11          =[[Kiran Bechan|Bechan]] {{Wissel uit-in|71}} [[Nyron Wau|Wau]])
+| reservebankthuisploeg=
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Wissel uit-in|50}} [[Ferry de Regt|De Regt]] {{rode kaart|2||90}})
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]] {{Wissel uit-in|90}} [[Ekrem Kahya|Kahya]])
+| uitspeler8           =[[Roel Buikema|Buikema]]
+| uitspeler9           =[[Rachid Ofrany|Ofrany]]
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|64}} [[Leon Kantelberg|Kantelberg]])
+| uitspeler11          =[[Karim Soltani|Soltani]] {{Gele kaart}}
+| reservebankuitploeg  =
+}}
+
+Tweede ronde, terugwedstrijd:
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />12 mei 2007, 19:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Den Bosch]]
+| ruststand            =0-1
+| eindstand            =0-1
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =5.566
+| scheidsrechter       =Arbiter: [[Roelof Luinge|Luinge]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|27}} [[Frank Demouge|Demouge]]
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart}}
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Roel Buikema|Buikema]] {{Wissel uit-in|60}} [[Leon Kantelberg|Kantelberg]])
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]] {{Gele kaart}} {{Wissel uit-in|90}} [[Robert Willemse|Willemse]])
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]]
+| thuisspeler11          =[[Karim Soltani|Soltani]] {{Wissel uit-in|72}} [[Bas Jacobs (voetballer)|Jacobs]] {{Gele kaart}})
+| reservebankthuisploeg  =
+| uitspeler1           =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2           =[[Benjamin Pinto|Pinto]]
+| uitspeler3           =[[Peter Uneken|Uneken]]
+| uitspeler4           =[[Peter van den Berg (voetballer)|Van den Berg]]
+| uitspeler5           =[[Lorenzo Rimkus|Rimkus]] {{rode kaart|2||48}}
+| uitspeler6           =[[Paul Beekmans|Beekmans]]
+| uitspeler7           =[[Robbie Haemhouts|Haemhouts]]
+| uitspeler8           =[[Barry Maguire|Maguire]]
+| uitspeler9           =[[Nyron Wau|Wau]] {{Wissel uit-in|50}} [[Jordens Peters|Peters]] {{Gele kaart}})
+| uitspeler10          =[[Frank Demouge|Demouge]] {{Gele kaart}} {{Wissel uit-in|75}} [[Koen van der Biezen|Van der Biezen]])
+| uitspeler11          =[[Kiran Bechan|Bechan]] {{Wissel uit-in|63}} [[Arturo ten Heuvel|Ten Heuvel]])
+| reservebankuitploeg=
+}}
+
+Tweede ronde, beslissingswedstrijd:
+{{Tabel voetbalwedstrijd
+| datum                =donderdag<br />17 mei 2007, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[FC Den Bosch]]
+| ruststand            =0-0
+| eindstand            =1-0
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =5.612
+| scheidsrechter       =Arbiter: [[Ben Haverkort|Haverkort]]
+| doelpuntenthuis      =[[Karim Soltani|Soltani]] {{Goal|80}}
+| doelpuntenuit        =
+| bijzonderheden       =VVV door naar volgende ronde, FC Den Bosch uitgeschakeld.
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]] {{Gele kaart}}
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]] {{Gele kaart}}
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Leon Kantelberg|Kantelberg]] {{Wissel uit-in|86}} [[Ekrem Kahya|Kahya]])
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]] {{Wissel uit-in|66}} [[Roel Buikema|Buikema]])
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|82}} [[Frank Broers|Broers]])
+| thuisspeler11          =[[Karim Soltani|Soltani]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Niki Mäenpää|Mäenpää]]
+| uitspeler2           =[[Benjamin Pinto|Pinto]] {{Wissel uit-in|86}} [[Richal Leitoe|Leitoe]])
+| uitspeler3           =[[Peter Uneken|Uneken]]
+| uitspeler4           =[[Peter van den Berg (voetballer)|Van den Berg]] {{Wissel uit-in|82}} [[Koen van der Biezen|Van der Biezen]])
+| uitspeler5           =[[Jordens Peters|Peters]] {{Gele kaart}}
+| uitspeler6           =[[Paul Beekmans|Beekmans]]
+| uitspeler7           =[[Nyron Wau|Wau]] {{Gele kaart}} {{Wissel uit-in|62}} [[Kiran Bechan|Bechan]])
+| uitspeler8           =[[Barry Maguire|Maguire]]
+| uitspeler9           =[[Robbie Haemhouts|Haemhouts]]
+| uitspeler10          =[[Arturo ten Heuvel|Ten Heuvel]]
+| uitspeler11          =[[Frank Demouge|Demouge]] {{Gele kaart}}
+| reservebankuitploeg=
+}}
+
+Finale, heenwedstrijd:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />20 mei 2007, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[RKC Waalwijk in het seizoen 2006/07|RKC Waalwijk]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =5.946
+| scheidsrechter       =Arbiter: [[Bas Nijhuis|Nijhuis]]
+| doelpuntenthuis      =([[Strafschop (voetbal)|pen.]]) [[Dirk Jan Derksen|Derksen]] {{Goal|44}}<br />[[Rik Platvoet|Platvoet]] {{Goal|88}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Leon Kantelberg|Kantelberg]] {{Wissel uit-in|81}} [[Rik Platvoet|Platvoet]])
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]] {{Gele kaart}} {{Wissel uit-in|87}} [[Frank Broers|Broers]])
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|64}} [[Roel Buikema|Buikema]])
+| thuisspeler11          =[[Karim Soltani|Soltani]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Erwin Lemmens|Lemmens]]
+| uitspeler2           =[[Patrick van Diemen|Van Diemen]] {{Gele kaart}}
+| uitspeler3           =[[Milano Koenders|Koenders]]
+| uitspeler4           =[[Jan Vertonghen|Vertonghen]]
+| uitspeler5           =[[Ramon van Haaren|Van Haaren]] {{Gele kaart}} {{Wissel uit-in|79}} [[Cerezo Fung a Wing|Fung a Wing]])
+| uitspeler6           =[[Dustley Mulder|D. Mulder]] {{Wissel uit-in|46}} [[Hans van de Haar (voetballer)|Van de Haar]])
+| uitspeler7           =[[Anthony Obodai|Obodai]]
+| uitspeler8           =[[Robert Fuchs (voetballer)|Fuchs]]
+| uitspeler9           =[[Benjamin De Ceulaer|De Ceulaer]]
+| uitspeler10          =[[Tim Janssen|Janssen]]
+| uitspeler11          =[[Tarik Sektioui|Sektioui]] {{Gele kaart}} {{Wissel uit-in|46}} [[Ricky van den Bergh|Van den Bergh]])
+| reservebankuitploeg=
+}}
+
+Finale, terugwedstrijd:
+{{Tabel voetbalwedstrijd
+| datum                =donderdag<br />24 mei 2007, 20:00
+| thuisploeg           =[[RKC Waalwijk in het seizoen 2006/07|RKC Waalwijk]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =1-0
+| stadion              =[[Mandemakers Stadion]], [[Waalwijk (plaats)|Waalwijk]]
+| toeschouwers         =6.100
+| scheidsrechter       =Arbiter: [[Ruud Bossen|Bossen]]
+| doelpuntenthuis      =[[Tim Janssen|T. Janssen]] {{Goal|4}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1           =[[Erwin Lemmens|Lemmens]]
+| thuisspeler2           =[[Patrick van Diemen|Van Diemen]]
+| thuisspeler3           =[[Milano Koenders|Koenders]]
+| thuisspeler4           =[[Jan Vertonghen|Vertonghen]]
+| thuisspeler5           =[[Cerezo Fung a Wing|Fung a Wing]]
+| thuisspeler6           =[[Anthony Obodai|Obodai]]
+| thuisspeler7           =[[Robert Fuchs (voetballer)|Fuchs]] {{Wissel uit-in|79}} [[Tim Bakens|Bakens]])
+| thuisspeler8           =[[Ricky van den Bergh|Van den Bergh]] {{Gele kaart}}
+| thuisspeler9           =[[Benjamin De Ceulaer|De Ceulaer]] {{Wissel uit-in|62}} [[Luwamo Garcia|Garcia]])
+| thuisspeler10          =[[Hans van de Haar (voetballer)|Van de Haar]]
+| thuisspeler11          =[[Tim Janssen|Janssen]] {{Wissel uit-in|74}} [[Kevin Vink|Vink]])
+| reservebankthuisploeg=
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]]
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]]
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]] {{Gele kaart}}
+| uitspeler7           =[[Edwin Linssen|Linssen]] {{Wissel uit-in|45}} [[Ekrem Kahya|Kahya]])
+| uitspeler8           =[[Roel Buikema|Buikema]] {{Wissel uit-in|81}} [[Frank Broers|Broers]] {{Gele kaart}})
+| uitspeler9           =[[Leon Kantelberg|Kantelberg]]
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|52}} [[Rik Platvoet|Platvoet]])
+| uitspeler11          =[[Karim Soltani|Soltani]]
+| reservebankuitploeg  =
+}}
+
+Finale, beslissingswedstrijd:
+{{Tabel voetbalwedstrijd
+| datum                =zondag<br />27 mei 2007, 14:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[RKC Waalwijk in het seizoen 2006/07|RKC Waalwijk]]
+| ruststand            =2-0
+| eindstand            =3-0
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =6.000
+| scheidsrechter       =Arbiter: [[Jan Wegereef|Wegereef]]
+| doelpuntenthuis      =[[Frank van Kouwen|Van Kouwen]] {{Goal|3}}<br />[[Leon Kantelberg|Kantelberg]] {{Goal|29}}<br />[[Dirk Jan Derksen|Derksen]] {{Goal|89}}
+| doelpuntenuit        =
+| bijzonderheden       =VVV promoveert naar de Eredivisie, RKC degradeert naar de Eerste divisie.
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]] {{Gele kaart}} {{Wissel uit-in|69}} [[Peter Reekers|Reekers]])
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Leon Kantelberg|Kantelberg]]
+| thuisspeler7           =[[Ekrem Kahya|Kahya]] {{Wissel uit-in|73}} [[Frank Broers|Broers]])
+| thuisspeler8           =[[Roel Buikema|Buikema]]
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]] {{Wissel uit-in|65}} [[Bas Jacobs (voetballer)|Jacobs]])
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]]
+| thuisspeler11          =[[Karim Soltani|Soltani]]
+| reservebankthuisploeg  =
+| uitspeler1           =[[Erwin Lemmens|Lemmens]]
+| uitspeler2           =[[Patrick van Diemen|Van Diemen]]
+| uitspeler3           =[[Milano Koenders|Koenders]] {{Gele kaart}}
+| uitspeler4           =[[Jan Vertonghen|Vertonghen]] {{Gele kaart}}
+| uitspeler5           =[[Cerezo Fung a Wing|Fung a Wing]]
+| uitspeler6           =[[Anthony Obodai|Obodai]]
+| uitspeler7           =[[Robert Fuchs (voetballer)|Fuchs]] {{Wissel uit-in|34}} [[Tim Bakens|Bakens]])
+| uitspeler8           =[[Ricky van den Bergh|Van den Bergh]] {{Gele kaart}} {{Wissel uit-in|65}} [[Tarik Sektioui|Sektioui]])
+| uitspeler9           =[[Benjamin De Ceulaer|De Ceulaer]] {{Gele kaart}}
+| uitspeler10          =[[Hans van de Haar (voetballer)|Van de Haar]] {{Wissel uit-in|46}} [[Kevin Vink|Vink]])
+| uitspeler11          =[[Tim Janssen|Janssen]]
+| reservebankuitploeg=
+}}
+
+== KNVB beker ==
+{{Zie hoofdartikel|KNVB Beker 2006/07 (mannen)}}
+
+Tweede ronde:
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />19 september 2006, 20:00
+| thuisploeg           =[[BV De Graafschap|De Graafschap]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =1-0
+| eindstand            =3-1
+| stadion              =[[De Vijverberg]], [[Doetinchem (stad)|Doetinchem]]
+| toeschouwers         =2.904
+| scheidsrechter       =Arbiter: [[Dick van Egmond|Van Egmond]]
+| doelpuntenthuis      =[[Berry Powel|Powel]] {{Goal|43}}<br />[[Lasse Schöne|Schöne]] {{Goal|85}}<br />[[Berry Powel|Powel]] {{Goal|90}}
+| doelpuntenuit        ={{Goal|74}} [[Frank van Kouwen|Van Kouwen]]
+| bijzonderheden       =De Graafschap door naar volgende ronde, VVV uitgeschakeld.
+| thuisspeler1           =[[Raymond Lenting|Lenting]]
+| thuisspeler2           =[[René Bot|Bot]]
+| thuisspeler3           =[[Léon Hese|Hese]]
+| thuisspeler4           =[[Joost Volmer|Volmer]] {{Wissel uit-in|56}} [[Dave Bus|Bus]])
+| thuisspeler5           =[[Ard van Peppen|Van Peppen]] {{Gele kaart}}
+| thuisspeler6           =[[Rogier Meijer|Meijer]]
+| thuisspeler7           =[[Lasse Schöne|Schöne]]
+| thuisspeler8           =[[Joep van den Ouweland|Van den Ouweland]] {{Wissel uit-in|77}} [[Mark Bloemendaal|Bloemendaal]])
+| thuisspeler9           =[[Berry Powel|Powel]]
+| thuisspeler10          =[[Jhon van Beukering|Van Beukering]] {{Gele kaart}} {{Wissel uit-in|90}} [[Tim Peters|Peters]])
+| thuisspeler11          =[[Reinier Robbemond|Robbemond]]
+| reservebankthuisploeg=
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]]
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]] {{Gele kaart}}
+| uitspeler5           =[[Niels Fleuren|Fleuren]]
+| uitspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| uitspeler7           =[[Edwin Linssen|Linssen]] {{Gele kaart}} {{Wissel uit-in|79}} [[Luiz Pontes Ribeiro|Luizinho]])
+| uitspeler8           =[[Roel Buikema|Buikema]] {{Wissel uit-in|79}} [[Ekrem Kahya|Kahya]])
+| uitspeler9           =[[Rachid Ofrany|Ofrany]]
+| uitspeler10          =[[Frank Broers|Broers]]
+| uitspeler11          =[[Karim Soltani|Soltani]] {{Wissel uit-in|88}} [[Dirk Jan Derksen|Derksen]])
+| reservebankuitploeg  =
+}}
+
+== Oefenwedstrijden ==
+=== Voorbereiding ===
+{{Tabel voetbalwedstrijd
+| datum                =woensdag<br />12 juli 2006, 19:00
+| thuisploeg           =[[SC Irene]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-6
+| eindstand            =0-10
+| stadion              =Sportpark "De Bakenbos", [[Tegelen]]
+| toeschouwers         =700
+| scheidsrechter       =Arbiter: [[Ed Janssen|Janssen]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|17}} [[Willem Janssen (voetballer)|W. Janssen]]<br />{{Goal|20}} [[Dirk Jan Derksen|Derksen]]<br />{{Goal|29}} [[Willem Janssen (voetballer)|W. Janssen]]<br />{{Goal|33}} [[Willem Janssen (voetballer)|W. Janssen]]<br />{{Goal|39}} [[Rachid Ofrany|Ofrany]]<br />{{Goal|44}} [[Willem Janssen (voetballer)|W. Janssen]]<br />{{Goal|57}} [[Bas Jacobs (voetballer)|Jacobs]]<br />{{Goal|63}} [[Bas Jacobs (voetballer)|Jacobs]]<br />{{Goal|76}} [[Karim Soltani|Soltani]]<br />{{Goal|88}} [[Mimoun Akrom|Akrom]]
+| bijzonderheden       =
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1         =
+| uitspeler2         =
+| uitspeler3         =
+| uitspeler4         =
+| uitspeler5         =
+| uitspeler6         =
+| uitspeler7         =
+| uitspeler8         =
+| uitspeler9         =
+| uitspeler10        =
+| uitspeler11        =
+| reservebankuitploeg=
+}}
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />15 juli 2006, 18:00
+| thuisploeg           =[[VV VOS|VOS]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-5
+| eindstand            =0-9
+| stadion              =Sportpark "Merelweg", [[Venlo (stad)|Venlo]]
+| toeschouwers         =500
+| scheidsrechter       =Arbiter: Engelen
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|8}} [[Rachid Ofrany|Ofrany]]<br />{{Goal|15}} [[Willem Janssen (voetballer)|W. Janssen]]<br />{{Goal|42}} [[Mimoun Akrom|Akrom]]<br />{{Goal|43}} [[Rachid Ofrany|Ofrany]]<br />{{Goal|45}} [[Ferry de Regt|De Regt]]<br />{{Goal|52}} [[Karim Soltani|Soltani]]<br />{{Goal|82}} [[Dirk Jan Derksen|Derksen]]<br />{{Goal|83}} [[Maico Gerritsen|Gerritsen]]<br />{{Goal|88}} [[Karim Soltani|Soltani]]
+| bijzonderheden       =
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1           =[[Cor Varkevisser|Varkevisser]] {{Wissel uit-in|46}} [[Rein Baart|Baart]])
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Wissel uit-in|46}} [[Robin Janssen|R. Janssen]])
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Sjors Verdellen|Verdellen]])
+| uitspeler4           =[[Sander Lenders|Lenders]] {{Wissel uit-in|46}} [[Edwin Linssen|Linssen]])
+| uitspeler5           =[[Niels Fleuren|Fleuren]] {{Wissel uit-in|46}} [[Frank Broers|Broers]])
+| uitspeler6           =[[Ferry de Regt|De Regt]] {{Wissel uit-in|46}} [[Ekrem Kahya|Kahya]])
+| uitspeler7           =[[Rachid Ofrany|Ofrany]]
+| uitspeler8           =[[Leon Kantelberg|Kantelberg]] {{Wissel uit-in|46}} [[Luiz Pontes Ribeiro|Luizinho]])
+| uitspeler9           =[[Mimoun Akrom|Akrom]] {{Wissel uit-in|46}} [[Karim Soltani|Soltani]])
+| uitspeler10          =[[Willem Janssen (voetballer)|W. Janssen]] {{Wissel uit-in|46}} [[Dirk Jan Derksen|Derksen]])
+| uitspeler11          =[[Bas Jacobs (voetballer)|Jacobs]] {{Wissel uit-in|46}} [[Maico Gerritsen|Gerritsen]])
+| reservebankuitploeg  =
+}}
+{{Tabel voetbalwedstrijd
+| datum                =woensdag<br />19 juli 2006, 19:30
+| thuisploeg           =[[SV Blerick]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-6
+| eindstand            =0-11
+| stadion              =Sportpark "'t Saorbrook", [[Blerick]]
+| toeschouwers         =700
+| scheidsrechter       =Arbiter: Cox
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|8}} [[Karim Soltani|Soltani]]<br />{{Goal|13}} [[Dylan Hughes|Hughes]]<br />{{Goal|23}} [[Willem Janssen (voetballer)|W. Janssen]]<br />{{Goal|31}} [[Sander Gubbels|Gubbels]] ([[Eigen doelpunt|e.d.]])<br />{{Goal|34}} [[Willem Janssen (voetballer)|W. Janssen]]<br />{{Goal|36}} [[Dylan Hughes|Hughes]]<br />{{Goal|64}} [[Bas Jacobs (voetballer)|Jacobs]] ([[Strafschop (voetbal)|pen.]])<br />{{Goal|75}} [[Maico Gerritsen|Gerritsen]] ([[Strafschop (voetbal)|pen.]])<br />{{Goal|85}} [[Ekrem Kahya|Kahya]] ([[Strafschop (voetbal)|pen.]])<br />{{Goal|86}} [[Maico Gerritsen|Gerritsen]]<br />{{Goal|90}} [[Ekrem Kahya|Kahya]]
+| bijzonderheden       = 
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1           =[[Rein Baart|Baart]] {{Wissel uit-in|46}} [[Cor Varkevisser|Varkevisser]])
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Wissel uit-in|46}} [[Robin Janssen|R. Janssen]])
+| uitspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|46}} [[Reginaldo de Santana|Marilia]])
+| uitspeler4           =[[Sjors Verdellen|Verdellen]] {{Wissel uit-in|46}} [[Sander Lenders|Lenders]])
+| uitspeler5           =[[Niels Fleuren|Fleuren]] {{Wissel uit-in|46}} [[Frank Broers|Broers]])
+| uitspeler6           =[[Edwin Linssen|Linssen]] {{Wissel uit-in|46}} [[Ekrem Kahya|Kahya]])
+| uitspeler7           =[[Willem Janssen (voetballer)|W. Janssen]] {{Wissel uit-in|46}} [[Ferry de Regt|De Regt]])
+| uitspeler8           =[[Leon Kantelberg|Kantelberg]] {{Wissel uit-in|46}} [[Luiz Pontes Ribeiro|Luizinho]])
+| uitspeler9           =[[Dylan Hughes|Hughes]] {{Wissel uit-in|46}} [[Mimoun Akrom|Akrom]])
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|46}} [[Bas Jacobs (voetballer)|Jacobs]])
+| uitspeler11          =[[Karim Soltani|Soltani]] {{Wissel uit-in|46}} [[Maico Gerritsen|Gerritsen]])
+| reservebankuitploeg  =
+}}
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />22 juli 2006, 18:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             ={{DE-VLAG}} [[Borussia Mönchengladbach]]
+| ruststand            =2-1
+| eindstand            =2-1
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =4.500
+| scheidsrechter       =Arbiter: [[Tom van Sichem|Van Sichem]]
+| doelpuntenthuis      =[[Leon Kantelberg|Kantelberg]] {{Goal|18}}<br />[[Leon Kantelberg|Kantelberg]] {{Goal|21}}
+| doelpuntenuit        ={{Goal|10}} [[Michael Delura|Delura]]
+| bijzonderheden       =3e editie [[Herman Teeuwen Memorial]].
+| thuisspeler1           =[[Rein Baart|Baart]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart}} {{Wissel uit-in|79}} [[Frank Broers|Broers]])
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]] {{Wissel uit-in|55}} [[Reginaldo de Santana|Marilia]])
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]] {{Wissel uit-in|55}} [[Ekrem Kahya|Kahya]])
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Leon Kantelberg|Kantelberg]] {{Wissel uit-in|57}} [[Luiz Pontes Ribeiro|Luizinho]])
+| thuisspeler9           =[[Mamadou Zongo|Zongo]] {{Wissel uit-in|70}} [[Rachid Ofrany|Ofrany]])
+| thuisspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|55}} [[Dylan Hughes|Hughes]])
+| thuisspeler11          =[[Karim Soltani|Soltani]] {{Wissel uit-in|67}} [[Bas Jacobs (voetballer)|Jacobs]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Kasey Keller|Keller]]
+| uitspeler2           =[[Kasper Bøgelund|Bøgelund]] {{Wissel uit-in|46}} [[Milan Fukal|Fukal]])
+| uitspeler3           =[[Bo Svensson|Svensson]] {{Wissel uit-in|83}} [[Tobias Levels|Levels]])
+| uitspeler4           =[[Zé António]] {{Wissel uit-in|83}} [[Jeff Strasser|Strasser]])
+| uitspeler5           =[[Filip Daems|Daems]]
+| uitspeler6           =[[Bernd Thijs|Thijs]] {{Wissel uit-in|46}} [[Hassan El Fakiri|El Fakiri]])
+| uitspeler7           =[[Eugen Polanski|Polanski]] {{Gele kaart}}
+| uitspeler8           =[[David Degen|Degen]] {{Wissel uit-in|67}} [[Oliver Kirch|Kirch]])
+| uitspeler9           =[[Peer Kluge|Kluge]] {{Wissel uit-in|46}} [[Marvin Compper|Compper]])
+| uitspeler10          =[[Michael Delura|Delura]] {{Wissel uit-in|74}} [[Nando Rafael|Rafael]])
+| uitspeler11          =[[Václav Svěrkoš|Svěrkoš]] {{Wissel uit-in|67}} [[Carlos Eduardo de Souza Floresta|Kahê]])
+| reservebankuitploeg=
+}}
+{{Tabel voetbalwedstrijd
+| datum                =woensdag<br />26 juli 2006, 19:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             ={{IL-VLAG}} [[Hapoel Kfar Saba]]
+| ruststand            =0-2
+| eindstand            =1-2
+| stadion              =Sportpark "Dijckerhof", [[Reuver]]
+| toeschouwers         =550
+| scheidsrechter       =Arbiter: [[Pol van Boekel|Van Boekel]]
+| doelpuntenthuis      =[[Bas Jacobs (voetballer)|Jacobs]] {{Goal|70}}
+| doelpuntenuit        ={{Goal|11}} [[Guillermo Israilevich|Israilevich]]<br />{{Goal|21}} [[José Filho Duarte|Duarte]]
+| bijzonderheden       =
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1         =
+| uitspeler2         =
+| uitspeler3         =
+| uitspeler4         =
+| uitspeler5         =
+| uitspeler6         =
+| uitspeler7         =
+| uitspeler8         =
+| uitspeler9         =
+| uitspeler10        =
+| uitspeler11        =
+| reservebankuitploeg=
+}}
+{{Tabel voetbalwedstrijd
+| datum                =vrijdag<br />28 juli 2006, 19:00
+| thuisploeg           ={{DE-VLAG}} [[Wuppertaler SV]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =1-0
+| stadion              =[[Stadion am Zoo|Am Zoo]], [[Wuppertal]]
+| toeschouwers         =1.106
+| scheidsrechter       =Arbiter: [[Christian Bandurski|Bandurski]], {{DE}}
+| doelpuntenthuis      =[[Gaetano Manno|Manno]] {{Goal|58}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1           =[[Christian Maly|Maly]]
+| thuisspeler2           =[[Sven Schaffrath|Schaffrath]]
+| thuisspeler3           =[[Thomas Litjens|Litjens]] {{Wissel uit-in|85}} [[André Wiwerink|Wiwerink]])
+| thuisspeler4           =[[Björn Mehnert|Mehnert]]
+| thuisspeler5           =[[Dennis Malura|Malura]]
+| thuisspeler6           =[[Michael Lejan|Lejan]]
+| thuisspeler7           =[[Michael Stuckmann|Stuckmann]]
+| thuisspeler8           =[[Mike Rietpietsch|Rietpietsch]] {{Wissel uit-in|79}} [[Fatlum Zaskoku|Zaskoku]])
+| thuisspeler9           =[[Martin Oslislo|Oslislo]]
+| thuisspeler10          =[[Dirk Heinzmann|Heinzmann]] {{Wissel uit-in|71}} [[Rocky Siberie|Siberie]])
+| thuisspeler11          =[[Gaetano Manno|Manno]] {{Wissel uit-in|84}} [[Andreas Gensler|Gensler]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Cor Varkevisser|Varkevisser]]
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Wissel uit-in|52}} [[Willem Janssen (voetballer)|W. Janssen]])
+| uitspeler3           =[[Sjors Verdellen|Verdellen]]
+| uitspeler4           =[[Frank Broers|Broers]] {{Wissel uit-in|65}} [[Niels Fleuren|Fleuren]])
+| uitspeler5           =[[Reginaldo de Santana|Marilia]] {{Gele kaart}}
+| uitspeler6           =[[Ekrem Kahya|Kahya]] {{Wissel uit-in|76}} [[Robin Janssen|R. Janssen]] {{Gele kaart}})
+| uitspeler7           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler8           =[[Luiz Pontes Ribeiro|Luizinho]] {{Wissel uit-in|70}} [[Leon Kantelberg|Kantelberg]])
+| uitspeler9           =[[Karim Soltani|Soltani]]
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|76}} [[Rachid Ofrany|Ofrany]])
+| uitspeler11          =[[Bas Jacobs (voetballer)|Jacobs]]
+| reservebankuitploeg  =
+}}
+{{Tabel voetbalwedstrijd
+| datum                =woensdag<br />2 augustus 2006, 19:30
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[SBV Vitesse|Vitesse]]
+| ruststand            =1-1
+| eindstand            =1-3
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =2.180
+| scheidsrechter       =Arbiter: [[Richard Liesveld|Liesveld]]
+| doelpuntenthuis      =[[Rachid Ofrany|Ofrany]] {{Goal|6}}
+| doelpuntenuit        ={{Goal|40}} [[Danko Lazović|Lazović]]<br />{{Goal|60}} [[Ruud Knol|Knol]]<br />{{Goal|74}} [[Theo Janssen|T. Janssen]]
+| bijzonderheden       =
+| thuisspeler1           =[[Cor Varkevisser|Varkevisser]]
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Frank van Kouwen|Van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart}}
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler7           =[[Edwin Linssen|Linssen]]
+| thuisspeler8           =[[Leon Kantelberg|Kantelberg]]
+| thuisspeler9           =[[Rachid Ofrany|Ofrany]]
+| thuisspeler10          =[[Karim Soltani|Soltani]] {{Wissel uit-in|66}} [[Ekrem Kahya|Kahya]])
+| thuisspeler11          =[[Bas Jacobs (voetballer)|Jacobs]] {{Wissel uit-in|64}} [[Mamadou Zongo|Zongo]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Harald Wapenaar|Wapenaar]]
+| uitspeler2           =[[Gill Swerts|Swerts]] {{Wissel uit-in|46}} [[Paul Verhaegh|Verhaegh]])
+| uitspeler3           =[[Civard Sprockel|Sprockel]] {{Wissel uit-in|82}} [[Purrel Fränkel|Fränkel]])
+| uitspeler4           =[[Ruud Knol|Knol]]
+| uitspeler5           =[[Siebe Blondelle|Blondelle]]
+| uitspeler6           =[[Eldridge Rojer|Rojer]] {{Wissel uit-in|46}} [[Mads Junker|Junker]] {{Gele kaart}})
+| uitspeler7           =[[Remco van der Schaaf|Van der Schaaf]] {{Gele kaart}} {{Wissel uit-in|75}} [[Richard Knopper|Knopper]])
+| uitspeler8           =[[Theo Janssen|Janssen]] {{Wissel uit-in|86}} [[Tim De Meersman|De Meersman]])
+| uitspeler9           =[[Youssouf Hersi|Hersi]]
+| uitspeler10          =[[Fred Benson|Benson]] {{Wissel uit-in|34}} [[Anders Due|Due]])
+| uitspeler11          =[[Danko Lazović|Lazović]]
+| reservebankuitploeg=
+}}
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />5 augustus 2006, 18:00
+| thuisploeg           ={{DE-VLAG}} [[SC Union Nettetal]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-0
+| eindstand            =0-1
+| stadion              =[[Christian-Rötzel-Kampfbahn]], [[Breyell|Nettetal-Breyell]]
+| toeschouwers         =400
+| scheidsrechter       =Arbiter: [[Roland Inderhees|Inderhees]], {{DE}}
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|85}} [[Luiz Pontes Ribeiro|Luizinho]]
+| bijzonderheden       =
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Sander Lenders|Lenders]]
+| uitspeler3           =[[Ekrem Kahya|Kahya]]
+| uitspeler4           =[[Reginaldo de Santana|Marilia]]
+| uitspeler5           =[[Frank Broers|Broers]] {{rode kaart|2||41}}
+| uitspeler6           =[[Robin Janssen|R. Janssen]]
+| uitspeler7           =[[Maico Gerritsen|Gerritsen]]
+| uitspeler8           =[[Luiz Pontes Ribeiro|Luizinho]]
+| uitspeler9           =[[Mimoun Akrom|Akrom]] {{Gele kaart}}
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]]
+| uitspeler11          =[[Karim Soltani|Soltani]] {{Wissel uit-in|58}} [[Niels Fleuren|Fleuren]])
+| reservebankuitploeg  =
+}}
+
+=== Tijdens het seizoen ===
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />17 oktober 2006, 19:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[EVV (Echt)|EVV]]
+| ruststand            =0-0
+| eindstand            =1-1
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =500
+| scheidsrechter       =Arbiter: [[Ruud Bexkens|Bexkens]]
+| doelpuntenthuis      =[[Leon Kantelberg|Kantelberg]] {{Goal|49}}
+| doelpuntenuit        ={{penmis|55|55}} [[Tom Timmermans|Timmermans]]<br />{{Goal|69}} [[Jan Klinkers|Klinkers]]
+| bijzonderheden       =2 × 35 minuten. [[Prince Rajcomar]] op proef.
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1         =
+| uitspeler2         =
+| uitspeler3         =
+| uitspeler4         =
+| uitspeler5         =
+| uitspeler6         =
+| uitspeler7         =
+| uitspeler8         =
+| uitspeler9         =
+| uitspeler10        =
+| uitspeler11        =
+| reservebankuitploeg=
+}}
+{{Tabel voetbalwedstrijd
+| datum                =donderdag<br />4 januari 2007, 19:30
+| thuisploeg           =[[HVV (Den Haag)|HVV]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =0-2
+| eindstand            =2-4
+| stadion              =De Diepput, [['s-Gravenhage]]
+| toeschouwers         =50
+| scheidsrechter       =
+| doelpuntenthuis      =[[Marc Engelkamp|Engelkamp]] {{Goal|57}}<br />[[Marnix van der Gun|Van der Gun]] {{Goal|59}}
+| doelpuntenuit        ={{Goal|16}} [[Dirk Jan Derksen|Derksen]]<br />{{Goal|21}} [[Dirk Jan Derksen|Derksen]]<br />{{Goal|37}} [[Dylan Hughes|Hughes]]<br />{{Goal|42}} [[Leon Kantelberg|Kantelberg]]
+| bijzonderheden       =2 × 30 minuten. [[Samir El Moussaoui]] en [[Prince Rajcomar]] op proef.
+| thuisspeler1         =
+| thuisspeler2         =
+| thuisspeler3         =
+| thuisspeler4         =
+| thuisspeler5         =
+| thuisspeler6         =
+| thuisspeler7         =
+| thuisspeler8         =
+| thuisspeler9         =
+| thuisspeler10        =
+| thuisspeler11        =
+| reservebankthuisploeg=
+| uitspeler1           =[[Rein Baart|Baart]] {{Wissel uit-in|31}} [[Frank Decker|Decker]])
+| uitspeler2           =[[Ahmed Ammi|Ammi]] {{Wissel uit-in|31}} [[Ferry de Regt|De Regt]])
+| uitspeler3           =[[Samir El Moussaoui|El Moussaoui]]
+| uitspeler4           =[[Sjors Verdellen|Verdellen]] {{Wissel uit-in|31}} [[Sander Lenders|Lenders]])
+| uitspeler5           =[[Niels Fleuren|Fleuren]] {{Wissel uit-in|31}} [[Frank Broers|Broers]])
+| uitspeler6           =[[Edwin Linssen|Linssen]] {{Wissel uit-in|31}} [[Ekrem Kahya|Kahya]])
+| uitspeler7           =[[Willem Janssen (voetballer)|W. Janssen]] {{Wissel uit-in|31}} [[Cameron Watson|Watson]])
+| uitspeler8           =[[Roel Buikema|Buikema]] {{Wissel uit-in|31}} [[Leon Kantelberg|Kantelberg]])
+| uitspeler9           =[[Karim Soltani|Soltani]] {{Wissel uit-in|31}} [[Dylan Hughes|Hughes]])
+| uitspeler10          =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|31}} [[Prince Rajcomar|Rajcomar]])
+| uitspeler11          =[[Rachid Ofrany|Ofrany]] {{Wissel uit-in|31}} [[Luiz Pontes Ribeiro|Luizinho]])
+| reservebankuitploeg  =
+}}
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />6 januari 2007, 15:00
+| thuisploeg           =[[Voorschoten'97]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =
+| eindstand            =1-4
+| stadion              =Sportpark "Schildman", [[Hendrik-Ido-Ambacht]]
+| toeschouwers         =40
+| scheidsrechter       =
+| doelpuntenthuis      =[[Ian Witvliet|Witvliet]] {{Goal|12}}
+| doelpuntenuit        ={{Goal|14}} [[Edwin Linssen|Linssen]]<br />{{Goal|28}} [[Dirk Jan Derksen|Derksen]]<br />{{Goal|33}} [[Roel Buikema|Buikema]]<br />{{Goal|36}} [[Rachid Ofrany|Ofrany]]
+| bijzonderheden       = Minitoernooi ASWH. 1 × 45 minuten.
+| thuisspeler1           =[[Eric Feenstra|Feenstra]]
+| thuisspeler2           =[[Danny Brader|Brader]]
+| thuisspeler3           =[[Richard Hoek|Hoek]]
+| thuisspeler4           =[[Tim Gonlag|Gonlag]]
+| thuisspeler5           =[[Dennis Bax|Bax]]
+| thuisspeler6           =[[Elmer Weekhout|Weekhout]]
+| thuisspeler7           =[[Remco Dubbeling|Dubbeling]]
+| thuisspeler8           =[[Ian Witvliet|Witvliet]]
+| thuisspeler9           =[[Robin Holverda|Holverda]]
+| thuisspeler10          =[[Shemiel Constancia|Constancia]]
+| thuisspeler11          =[[Sergio Vrede|Vrede]]
+| reservebankthuisploeg=
+| uitspeler1         =
+| uitspeler2         =
+| uitspeler3         =
+| uitspeler4         =
+| uitspeler5         =
+| uitspeler6         =
+| uitspeler7         =
+| uitspeler8         =
+| uitspeler9         =
+| uitspeler10        =
+| uitspeler11        =
+| reservebankuitploeg=
+}}
+{{Tabel voetbalwedstrijd
+| datum                =zaterdag<br />6 januari 2007, 16:00
+| thuisploeg           =[[ASWH]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =
+| eindstand            =1-0
+| stadion              =Sportpark "Schildman", [[Hendrik-Ido-Ambacht]]
+| toeschouwers         =80
+| scheidsrechter       =
+| doelpuntenthuis      =[[Marphe Redjosetiko|Redjosetiko]] {{Goal|5}}
+| doelpuntenuit        =
+| bijzonderheden       = Minitoernooi ASWH. 1 × 45 minuten. Eerste wedstrijd tussen ASWH en Voorschoten'97 eindigt in 0-1. Uitslag toernooi: 1. VVV - 3 punten (doelsaldo +2), 2. ASWH - 3 punten (doelsaldo 0), 3. Voorschoten'97 - 3 punten (doelsaldo −2).
+| thuisspeler1           =[[Raymon Kuipers|Kuipers]]
+| thuisspeler2           =[[Roël Gorré|Gorré]]
+| thuisspeler3           =[[Nixon Dias|Dias]]
+| thuisspeler4           =[[Danny Versluis|Versluis]] {{Wissel uit-in|}} [[Raymond Ernst|Ernst]])
+| thuisspeler5           =[[Johan Sturrus|Sturrus]]
+| thuisspeler6           =[[Danny Slingerland|Slingerland]]
+| thuisspeler7           =[[Izaäk Verhoeven|Verhoeven]]
+| thuisspeler8           =[[Ferry van Lare|Van Lare]]
+| thuisspeler9           =[[Marphe Redjosetiko|Redjosetiko]]
+| thuisspeler10          =[[Stefan van Dam|Van Dam]]
+| thuisspeler11          =[[Arjan Human|Human]]
+| reservebankthuisploeg=
+| uitspeler1         =
+| uitspeler2         =
+| uitspeler3         =
+| uitspeler4         =
+| uitspeler5         =[[Frank Broers|Broers]] {{Rode kaart|0|40}}
+| uitspeler6         =
+| uitspeler7         =
+| uitspeler8         =
+| uitspeler9         =
+| uitspeler10        =
+| uitspeler11        =
+| reservebankuitploeg=
+}}
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />16 januari 2007, 14:00
+| thuisploeg           =[[VVV-Venlo]]
+| uitploeg             =[[Sparta Rotterdam|Sparta]]
+| ruststand            =0-0
+| eindstand            =1-2
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =200
+| scheidsrechter       =Arbiter: [[Ed Janssen|Janssen]]
+| doelpuntenthuis      =[[Dirk Jan Derksen|Derksen]] {{Goal|53}}
+| doelpuntenuit        ={{Goal|73}} [[Iderlindo Moreno Freire|Moreno Freire]]<br />{{Goal|85}} [[Rachid Bouaouzan|Bouaouzan]]
+| bijzonderheden       =[[Vincent Van Trier]] op proef.
+| thuisspeler1           =[[Tom Muyters|Muyters]] {{Wissel uit-in|46}} [[Vincent Van Trier|Van Trier]])
+| thuisspeler2           =[[Ahmed Ammi|Ammi]]
+| thuisspeler3           =[[Ekrem Kahya|Kahya]] {{Wissel uit-in|80}} [[Cameron Watson|Watson]])
+| thuisspeler4           =[[Sjors Verdellen|Verdellen]]
+| thuisspeler5           =[[Niels Fleuren|Fleuren]]
+| thuisspeler6           =[[Edwin Linssen|Linssen]] {{Wissel uit-in|60}} [[Frank Broers|Broers]])
+| thuisspeler7           =[[Karim Soltani|Soltani]] {{Wissel uit-in|75}} [[Robin Janssen|R. Janssen]] {{Gele kaart}})
+| thuisspeler8           =[[Leon Kantelberg|Kantelberg]]
+| thuisspeler9           =[[Dirk Jan Derksen|Derksen]] {{Wissel uit-in|60}} [[Roel Buikema|Buikema]])
+| thuisspeler10          =[[Willem Janssen (voetballer)|W. Janssen]]
+| thuisspeler11          =[[Rachid Ofrany|Ofrany]] {{Wissel uit-in|75}} [[Luiz Pontes Ribeiro|Luizinho]])
+| reservebankthuisploeg  =
+| uitspeler1           =[[Harald Wapenaar|Wapenaar]]
+| uitspeler2           =[[Sepp De Roover|De Roover]]
+| uitspeler3           =[[Steve Olfers|Olfers]]
+| uitspeler4           =[[Danny Schenkel|Schenkel]]
+| uitspeler5           =[[Sjaak Polak|Polak]]
+| uitspeler6           =[[Anthony Obodai|Obodai]] {{Wissel uit-in|46}} [[Iderlindo Moreno Freire|Moreno Freire]] {{Gele kaart}})
+| uitspeler7           =[[Edwin van Bueren|Van Bueren]]
+| uitspeler8           =[[Yuri Rose|Rose]] {{Wissel uit-in|46}} [[Haris Međunjanin|Međunjanin]])
+| uitspeler9           =[[Jeffrey Vlug|Vlug]] {{Wissel uit-in|46}} [[Jason Oost|Oost]])
+| uitspeler10          =[[Ivan Tsvetkov|Tsvetkov]] {{Wissel uit-in|46}} [[Yannis Anastasiou|Anastasiou]])
+| uitspeler11          =[[Rachid Bouaouzan|Bouaouzan]]
+| reservebankuitploeg=
+}}
+{{Tabel voetbalwedstrijd
+| datum                =dinsdag<br />6 februari 2007
+| thuisploeg           =[[RKC Waalwijk]]
+| uitploeg             =[[VVV-Venlo]]
+| ruststand            =
+| eindstand            =0-1
+| stadion              =[[Mandemakers Stadion]], [[Waalwijk (plaats)|Waalwijk]]
+| toeschouwers         =
+| scheidsrechter       =
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal}} [[Frank Broers|Broers]]
+| bijzonderheden       =
+| thuisspeler1           =[[Erwin Lemmens|Lemmens]]
+| thuisspeler2           =[[Toni Varela|Varela]]
+| thuisspeler3           =[[Tim Bakens|Bakens]]
+| thuisspeler4           =[[Stephan Keller (voetballer)|Keller]]
+| thuisspeler5           =[[Cerezo Fung a Wing|Fung a Wing]]
+| thuisspeler6           =[[Hans Mulder (voetballer, 1987)|H. Mulder]]
+| thuisspeler7           =[[Pius Ikedia|Ikedia]] {{Wissel uit-in|57}} [[Tonnie Cusell|Cusell]])
+| thuisspeler8           =[[Martijn Reuser|Reuser]]
+| thuisspeler9           =[[Tarik Sektioui|Sektioui]]
+| thuisspeler10          =[[Jergé Hoefdraad|Hoefdraad]] {{Wissel uit-in|46}} [[Ciawar Khandan|Khandan]])
+| thuisspeler11          =[[Jordan Remacle|Remacle]] {{Wissel uit-in|46}} [[Kevin Brands|Brands]])
+| reservebankthuisploeg=
+| uitspeler1         =
+| uitspeler2         =
+| uitspeler3         =
+| uitspeler4         =
+| uitspeler5         =
+| uitspeler6         =
+| uitspeler7         =
+| uitspeler8         =
+| uitspeler9         =
+| uitspeler10        =
+| uitspeler11        =
+| reservebankuitploeg=
+}}
+
+==Statistieken==
+
+'''Legenda'''
+* '''W''' Wedstrijden
+* [[Bestand:Soccerball.svg|10px]] Doelpunt
+* [[Bestand:Yellow card.svg|10px]] Gele kaart
+* [[Bestand:Yellow-red card.svg|15px]] 2× gele kaart in 1 wedstrijd
+* [[Bestand:Red card.svg|10px]] Rode kaart
+
+{|border="0" cellspacing="1" cellpadding="3" style="border:1px solid #D7E5EF;font-size:90%;text-align:center;"
+|-
+|-bgcolor="#D7E5EF"
+! valign="bottom" rowspan="2"| Nat.
+! valign="bottom" rowspan="2"| Spelersnaam
+! colspan="5" |[[Eerste divisie 2006/07|Eerste divisie]]|| || colspan="5" |[[KNVB beker 2006/07 (mannen)|KNVB beker]]|| || colspan="5" |[[Play-offs Nederlands voetbal 2007|Play-offs]]|| || colspan="5" |Totaal
+|-bgcolor="#D7E5EF"
+! W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]||
+||'''W'''||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Keepers
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Rein Baart]] ||33||0||0||0||0|| ||1||0||0||0||0|| ||6||0||0||0||0|| ||'''40'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{BE-VLAG}} ||[[Tom Muyters]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Cor Varkevisser]] ||5||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''5'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Verdediging
+|-
+|align="left"|{{MA-VLAG}} ||[[Ahmed Ammi]] ||33||1||9||0||0|| ||1||0||0||0||0|| ||6||0||1||0||0|| ||'''40'''||'''1'''||'''10'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Frank Broers]] ||19||2||2||0||0|| ||1||0||0||0||0|| ||4||0||1||0||0|| ||'''24'''||'''2'''||'''3'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Niels Fleuren]] ||34||0||5||0||1|| ||1||0||0||0||0|| ||6||0||0||0||0|| ||'''41'''||'''0'''||'''5'''||'''0'''||'''1'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Frank van Kouwen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] ||32||3||6||0||0|| ||1||1||0||0||0|| ||6||1||1||0||0|| ||'''39'''||'''5'''||'''7'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Sander Lenders]] ||2||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''2'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{BR-VLAG}} ||[[Reginaldo de Santana|Marilia]] ||7||1||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''7'''||'''1'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Peter Reekers]] ||9||0||2||0||1|| ||0||0||0||0||0|| ||1||0||0||0||0|| ||'''10'''||'''0'''||'''2'''||'''0'''||'''1'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Ferry de Regt]] ||3||0||0||0||0|| ||0||0||0||0||0|| ||1||0||0||1||0|| ||'''4'''||'''0'''||'''0'''||'''1'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Sjors Verdellen]] ||36||0||8||0||0|| ||1||0||1||0||0|| ||6||0||1||0||0|| ||'''43'''||'''0'''||'''10'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Robert Willemse]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||1||0||0||0||0|| ||'''1'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Middenveld
+|-
+|align="left"|{{NL-VLAG}} ||[[Roel Buikema]] ||32||4||0||0||0|| ||1||0||0||0||0|| ||6||0||0||0||0|| ||'''39'''||'''4'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Maico Gerritsen]] ||4||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''4'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Robin Janssen]] ||1||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''1'''||'''0'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Willem Janssen (voetballer)|Willem Janssen]] ||37||10||0||0||0|| ||1||0||0||0||0|| ||5||0||2||0||0|| ||'''43'''||'''10'''||'''2'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Ekrem Kahya]] ||23||1||3||0||0|| ||1||0||0||0||0|| ||4||0||0||0||0|| ||'''28'''||'''1'''||'''3'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{ANHH-VLAG}} ||[[Leon Kantelberg]] ||24||3||1||0||0|| ||0||0||0||0||0|| ||6||1||0||0||0|| ||'''30'''||'''4'''||'''1'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Edwin Linssen]] ||35||2||5||0||0|| ||1||0||1||0||0|| ||5||0||0||0||0|| ||'''41'''||'''2'''||'''6'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{BR-VLAG}} ||[[Luiz Pontes Ribeiro|Luizinho]] ||8||1||2||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''9'''||'''1'''||'''2'''||'''0'''||'''0'''
+|-
+|align="left"|{{AU-VLAG}} ||[[Cameron Watson]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|-align="left"
+! colspan="8" style="padding-top: 1em"| Aanval
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Mimoun Akrom]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Dirk Jan Derksen]] ||35||19||1||0||0|| ||1||0||0||0||0|| ||6||3||0||0||0|| ||'''42'''||'''22'''||'''1'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{WL-VLAG}} ||[[Dylan Hughes]] ||12||1||1||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''12'''||'''1'''||'''1'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Bas Jacobs (voetballer)|Bas Jacobs]] ||9||0||0||0||0|| ||0||0||0||0||0|| ||2||0||1||0||0|| ||'''11'''||'''0'''||'''1'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{NL-VLAG}} ||[[Rachid Ofrany]] ||38||5||4||0||0|| ||1||0||0||0||0|| ||5||0||2||0||0|| ||'''44'''||'''5'''||'''6'''||'''0'''||'''0'''
+|-
+|align="left"|{{NL-VLAG}} ||[[Rik Platvoet]] ||10||0||0||0||0|| ||0||0||0||0||0|| ||2||1||0||0||0|| ||'''12'''||'''1'''||'''0'''||'''0'''||'''0'''
+|- bgcolor="#EBF1F6"
+|align="left"|{{FR-VLAG}} ||[[Karim Soltani]] ||30||7||1||1||0|| ||1||0||0||0||0|| ||6||2||1||0||0|| ||'''37'''||'''9'''||'''2'''||'''1'''||'''0'''
+|-
+|align="left"|{{BF-VLAG}} ||[[Mamadou Zongo]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
+|-
+|-bgcolor="#D7E5EF"
+! valign="top" rowspan="2"| Nat.
+! rowspan="2" valign="top"| Spelersnaam
+! W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]|| ||W||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]||
+||'''W'''||[[Bestand:Soccerball.svg|10px]]||[[Bestand:Yellow card.svg|10px]]||[[Bestand:Yellow-red card.svg|15px]]||[[Bestand:Red card.svg|10px]]
+|-bgcolor="#D7E5EF"
+! colspan="5"| Eerste divisie|| ||colspan="5"| KNVB beker|| || colspan="5"| Play-offs || || colspan="5"| Totaal
+|}
+
+===Topscorers 2006/2007===
+{| width=100%
+| width=33% align=left valign=top |
+'''{{NL-VLAG}} Eerste divisie'''
+{| class="wikitable" style="width:90%; font-size:85%;"
+|- valign=top
+! width=15% align=center | Nr.
+! width=65% align=center | Naam
+! width=20% align=center | {{goal}}
+|- valign=top
+| rowspan=1 align=center| 1.
+| {{NL-VLAG}} [[Dirk Jan Derksen]] 
+| align=center| 19
+|- valign=top
+| rowspan=1 align=center| 2.
+| {{NL-VLAG}} [[Willem Janssen (voetballer)|Willem Janssen]] 
+| align=center| 10
+|- valign=top
+| rowspan=1 align=center| 3.
+| {{FR-VLAG}} [[Karim Soltani]] 
+| align=center| 7
+|- valign=top
+| rowspan=1 align=center| 4.
+| {{NL-VLAG}} [[Rachid Ofrany]]
+| align=center| 5
+|- valign=top
+| rowspan=1 align=center| 5.
+| {{NL-VLAG}} [[Roel Buikema]] 
+| align=center| 4
+|- valign=top
+| rowspan=1 align=center| 6.
+| {{NL-VLAG}} [[Frank van Kouwen]] 
+| align=center| 3
+|- valign=top
+| rowspan=1 align=center|
+| {{ANHH-VLAG}} [[Leon Kantelberg]] 
+| align=center| 3
+|- valign=top
+| rowspan=1 align=center| 8.
+| {{NL-VLAG}} [[Frank Broers]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Edwin Linssen]]
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 10.
+| {{WL-VLAG}} [[Dylan Hughes]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{BR-VLAG}} [[Luiz Pontes Ribeiro|Luizinho]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Ekrem Kahya]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{MA-VLAG}} [[Ahmed Ammi]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{BR-VLAG}} [[Reginaldo de Santana|Marilia]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Ferry de Regt]]
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center|16.
+| {{NL-VLAG}} [[Patrick Hobbelen]] ([[Helmond Sport]])
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Jelle Bouma]] ([[HFC Haarlem]])
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center|
+| {{NL-VLAG}} [[Angelo Zimmerman]] ([[FC Emmen]])
+| align=center| 1
+|- valign=top
+| colspan=2 | '''Totaal'''
+| align=center| '''64'''
+|}
+
+'''{{NL-VLAG}} Play-offs'''
+{| class="wikitable" style="width:90%; font-size:85%;"
+|- valign=top
+! width=15% align=center | Nr.
+! width=65% align=center | Naam
+! width=20% align=center | {{goal}}
+|- valign=top
+| rowspan=1 align=center| 1.
+| {{NL-VLAG}} [[Dirk Jan Derksen]] 
+| align=center| 3
+|- valign=top
+| rowspan=1 align=center| 2.
+| {{FR-VLAG}} [[Karim Soltani]] 
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 3.
+| {{NL-VLAG}} [[Rik Platvoet]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Frank van Kouwen]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{ANHH-VLAG}} [[Leon Kantelberg]] 
+| align=center| 1
+|- valign=top
+| colspan=2 | '''Totaal'''
+| align=center| '''8'''
+|}
+
+'''{{NL-VLAG}} KNVB beker'''
+{| class="wikitable" style="width:90%; font-size:85%;"
+|- valign=top
+! width=15% align=center | Nr.
+! width=65% align=center | Naam
+! width=20% align=center | {{goal}}
+|- valign=top
+| rowspan=1 align=center| 1.
+| {{NL-VLAG}} [[Frank van Kouwen]] 
+| align=center| 1
+|- valign=top
+| colspan=2 | '''Totaal'''
+| align=center| '''1'''
+|}
+
+| width=33% align=left valign=top |
+'''{{NL-VLAG}} Oefenwedstrijden'''
+{| class="wikitable" style="width:90%; font-size:85%;"
+|- valign=top
+! width=15% align=center | Nr.
+! width=65% align=center | Naam
+! width=20% align=center | {{goal}}
+|- valign=top
+| rowspan=1 align=center| 1.
+| {{NL-VLAG}} [[Willem Janssen (voetballer)|Willem Janssen]] 
+| align=center| 7
+|- valign=top
+| rowspan=1 align=center| 2.
+| {{NL-VLAG}} [[Dirk Jan Derksen]] 
+| align=center| 6
+|- valign=top
+| rowspan=1 align=center| 3.
+| {{NL-VLAG}} [[Rachid Ofrany]] 
+| align=center| 5
+|- valign=top
+| rowspan=1 align=center| 4.
+| {{FR-VLAG}} [[Karim Soltani]] 
+| align=center| 4
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Bas Jacobs (voetballer)|Bas Jacobs]] 
+| align=center| 4
+|- valign=top
+| rowspan=1 align=center|
+| {{ANHH-VLAG}} [[Leon Kantelberg]] 
+| align=center| 4
+|- valign=top
+| rowspan=1 align=center| 7.
+| {{NL-VLAG}} [[Maico Gerritsen]] 
+| align=center| 3
+|- valign=top
+| rowspan=1 align=center| 
+| {{WL-VLAG}} [[Dylan Hughes]] 
+| align=center| 3
+|- valign=top
+| rowspan=1 align=center| 9.
+| {{NL-VLAG}} [[Mimoun Akrom]] 
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Ekrem Kahya]] 
+| align=center| 2
+|- valign=top
+| rowspan=1 align=center| 11.
+| {{NL-VLAG}} [[Ferry de Regt]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center|
+| {{BR-VLAG}} [[Luiz Pontes Ribeiro|Luizinho]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Edwin Linssen]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Roel Buikema]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 
+| {{NL-VLAG}} [[Frank Broers]] 
+| align=center| 1
+|- valign=top
+| rowspan=1 align=center| 16.
+| {{NL-VLAG}} [[Sander Gubbels]] ([[SV Blerick]])
+| align=center| 1
+|- valign=top
+| colspan=2 | '''Totaal'''
+| align=center| '''46'''
+|}
+|}
+
+{{Navigatie VVV-Venlo (mannen)}}
+{{Navigatie Eerste divisie 2006/07}}
+
+[[Categorie:Nederlandse voetbalclub 2006/07|VVV-Venlo]]
+[[Categorie:VVV-Venlo naar seizoen| 2006/07]]

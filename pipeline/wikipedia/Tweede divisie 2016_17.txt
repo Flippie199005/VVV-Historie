@@ -1,0 +1,631 @@
+# bron: https://nl.wikipedia.org/wiki/Tweede_divisie_2016/17
+{{Infobox voetbal Nederland Tweede divisie
+| Seizoen               = 2016/17
+| Kampioen              = [[Jong AZ]]
+| Topscorer             = Tommy Bekooij (19)
+| Promotie naar         = [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
+| Gepromoveerd          = [[Jong AZ]]
+| Gedegradeerd          = [[Jong FC Twente]]<br />[[Vitesse Voetbal Academie|Jong Vitesse]]<br />[[VV UNA]]<br />[[SV Spakenburg]]
+| Aantal clubs          = 18
+| Degradatie naar       = [[Derde divisie (voetbal Nederland)|Derde divisie]]
+| Vorige editie         = Tweede divisie 1970/71
+| Volgende editie       = Tweede divisie 2017/18
+}}
+Het '''seizoen 2016/17''' is het zestiende seizoen in het bestaan van de Nederlandse '''[[Tweede divisie (voetbal Nederland)|Tweede divisie]]''', en het eerste seizoen sinds een onderbreking van 45 jaar. De voetbalcompetitie, georganiseerd door de [[Koninklijke Nederlandse Voetbalbond|KNVB]], is het derde niveau binnen het Nederlandse [[voetbal]], achter de [[Eerste divisie (voetbal Nederland)|Eerste divisie]] en voor de [[Derde divisie (voetbal Nederland)|Derde divisie]].
+
+In deze eerste hernieuwde jaargang spelen de top zeven van beide [[Topklasse voetbal 2015/16|Topklassen van vorig seizoen]] en vier beloftenteams van profclubs uit de [[Beloften Eredivisie (voetbal)|Beloftencompetitie]]. Op 2 april 2016 was [[VV Katwijk]] de eerste club die zich officieel plaatste voor de Tweede Divisie.<ref>[http://www.omroepwest.nl/nieuws/3118300/Katwijk-als-eerste-club-officieel-gepromoveerd-naar-Tweede-Divisie "Katwijk als eerste club officieel gepromoveerd naar Tweede Divisie], Omroepwest.nl, 2 april 2016</ref>
+
+De kampioen promoveert naar de Eerste divisie, de nummers 17 en 18 degraderen naar de [[Derde divisie (voetbal Nederland)|Derde divisie]] en de nummers 15 en 16 spelen in een nacompetitie om degradatie te voorkomen.
+
+De eerste speelronde werd gespeeld op zaterdag 13 augustus 2016. Op 1 april 2017 werd [[Jong AZ]] met nog zes wedstrijden te gaan zonder zelf te spelen kampioen. De laatst overgebleven ''concurrent'', [[De Treffers]], speelde die dag met 2-2 gelijk bij [[BVV Barendrecht]]. Theoretisch had zij voor deze wedstrijd nog enkel in punten gelijk kunnen eindigen met [[Jong AZ]]. Een dag later won [[Jong AZ]] thuis met 7-0 van VVSB en kreeg het de kampioensschaal overhandigd.
+
+== Clubs ==
+<div style="font-size:60%; white-space:nowrap;clear:right">
+{{Positiekaart+|Nederland|caption=Tweede Divisie 2016/17|width=400|float=right|places=
+{{Positiekaart~|Nederland|lat=52.36804|lon=4.89058|label=[[Amsterdamsche Football Club|AFC]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.458800|lon=4.842358|label=[[Jong AZ]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.85297|lon=4.53678|label=[[BVV Barendrecht|Barendrecht]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.92800|lon=4.25684|label=[[Excelsior Maassluis|Excelsior M]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.02500|lon=5.55500|label=[[GVVV]]}}
+{{Positiekaart~|Nederland|lat=52.57526|lon=6.61519|label=[[HHC Hardenberg|HHC]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.20167|lon=4.40473|label=[[VV Katwijk|Katwijk]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.363805|lon=4.622933|label=[[Koninklijke HFC|HFC]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.80833|lon=4.90889|label=[[Kozakken Boys]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.94692|lon=5.51976|label=[[FC Lienden|Lienden]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.24587|lon=5.37593|label=[[SV Spakenburg|Spakenburg]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.92167|lon=4.48111|label=[[Sparta Rotterdam|Jong Sparta]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.87939|lon=5.41911|label=[[SV TEC]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.77730|lon=5.93263|label=[[De Treffers]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.236539|lon=6.837715|label=[[Jong FC Twente]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.42305|lon=5.41638|label=[[VV UNA]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.962904|lon=5.893045|label=[[Vitesse Voetbal Academie|Jong Vitesse]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.26238|lon=4.49252|label=[[VVSB]]|position=left}}
+}}
+</div>
+
+{| class="wikitable sortable"
+! | Club
+!class="unsortable"| Plaats
+!class="unsortable"| Accommodatie
+! | Capaciteit
+! Trainer
+|-
+| [[Amsterdamsche Football Club|AFC]]
+| [[Amsterdam]]
+| Sportpark Goed Genoeg
+| {{0}}2.000
+| {{NL-VLAG}} [[Ton du Chatinier]]
+|-
+| [[Jong AZ]]
+| [[Wijdewormer]]
+| [[Kalverhoek|AFAS Trainingscomplex]]
+| {{0}}{{0}}200 (+staplaatsen)
+| {{NL-VLAG}} [[Martin Haar]]
+|-
+| [[BVV Barendrecht]]
+| [[Barendrecht]]
+| Sportpark de Bongerd
+| {{0}}3.000
+| {{NL-VLAG}} [[Adrie Poldervaart]]
+|-
+| [[Excelsior Maassluis]]
+| [[Maassluis]]
+| Sportpark Lavendelstraat
+| {{0}}5.000
+| {{NL-VLAG}} [[Jeroen Rijsdijk]]
+|-
+| [[GVVV]]
+| [[Veenendaal]]
+| Sportpark Panhuis
+| {{0}}4.000
+| {{NL-VLAG}} [[John de Wolf]]
+|-
+| [[HHC Hardenberg]]
+| [[Hardenberg (stad)|Hardenberg]]
+| [[De Boshoek|Sportpark De Boshoek]]
+| {{0}}4.500
+| {{NL-VLAG}} [[Gert-Jan Karsten]]
+|-
+| [[VV Katwijk]]
+| [[Katwijk-Noord]]
+| [[Sportpark De Krom]]
+| {{0}}6.000
+| {{NL-VLAG}} [[Dick Schreuder]]
+|-
+| [[Koninklijke HFC]]
+| [[Haarlem]]
+| Sportpark Spanjaardslaan
+| {{0}}1.500
+| {{NL-VLAG}} [[Ted Verdonkschot]]
+|-
+| [[Kozakken Boys]]
+| [[Werkendam (plaats)|Werkendam]]
+| Sportpark De Zwaaier
+| {{0}}5.000
+| {{NL-VLAG}} [[Danny Buijs]]
+|-
+| [[FC Lienden]]
+| [[Lienden (Buren)|Lienden]]
+| Sportpark De Abdijhof
+| {{0}}2.400
+| {{NL-VLAG}} [[Hans Kraay jr.]]
+|-
+| [[SV Spakenburg]]
+| [[Spakenburg]]
+| [[Sportpark De Westmaat]]
+| {{0}}8.000
+| {{NL-VLAG}} [[Hans van de Haar (voetballer)|Hans van de Haar]]
+|-
+| [[Sparta Rotterdam|Jong Sparta Rotterdam]]
+| [[Rotterdam]]
+| [[Spartastadion Het Kasteel]]
+| 10.599
+| {{DK-VLAG}} [[Ole Tobiasen]]
+|-
+| [[SV TEC]]
+| [[Tiel]]
+| Sportpark De Lok
+| {{0}}2.500
+| {{NL-VLAG}} [[Frits van der Berk]]
+|-
+| [[De Treffers]]
+| [[Groesbeek]]
+| [[Sportpark Zuid (Groesbeek)|Sportpark Zuid]]
+| {{0}}5.000
+| {{NL-VLAG}} [[Anton Janssen]]
+|-
+| [[Jong FC Twente]]
+| [[Hengelo (Overijssel)|Hengelo]]
+| [[FC Twente-trainingscentrum]]
+| -
+| {{NL-VLAG}} [[Paul Bosvelt]]
+|-
+| [[VV UNA]]
+| [[Veldhoven]]
+| Sportpark Zeelst
+| {{0}}3.000
+| {{NL-VLAG}} [[Mark Schenning]]
+|-
+| [[Vitesse Voetbal Academie|Jong Vitesse]]
+| [[Arnhem]]/[[Apeldoorn (stad)|Apeldoorn]]
+| [[Sportcentrum Papendal|NSC Papendal]];<br />[[Sportpark Berg & Bos]]
+| {{0}}{{0}}550 (+staplaatsen);<br />{{0}}3.329
+| {{NL-VLAG}} [[John Lammers]]
+|-
+| [[VVSB]]
+| [[Noordwijkerhout]]
+| Sportpark de Boekhorst
+| {{0}}2.500
+| {{NL-VLAG}} [[Wilfred van Leeuwen]]
+|}
+
+== Speeldagen ==
+De wedstrijden zullen gespeeld worden op zaterdag (uiterlijk 18:00) en zondag (14:00 of 14:30). Clubs kunnen in onderling overleg wel afwijken van deze tijden.
+Wedstrijden tussen zaterdagclubs en zondagclubs zullen altijd op zaterdag gespeeld worden. Wedstrijden tussen een belofteteam en amateurclub, worden gespeeld op de voorkeursdag van de amateurclub.<ref>[http://www.gelderlander.nl/sport/knvb-wil-clubs-in-tweede-divisie-geen-tijdstippen-opdringen-1.6085244 KNVB wil clubs in tweede divisie geen tijdstippen opdringen] De Gelderlander, 7 juni 2016</ref>
+
+== Ranglijst ==
+<div style="overflow-x: auto;">
+{{#invoke:Sports table|main|style=football
+| update=complete
+| source=[https://www.hollandsevelden.nl/competities/2016-2017/landelijk/tweede-divisie/ Hollandse Velden]
+| result1=P1D |result15=DPO |result16=DPO |result17=D3D |result18=D3D
+| team_order = JAZ, KOZ, KAT, TRE, EXM, LIE, JSP, BAR, VVS, GVV, AFC, TEC, HFC, HHC, UNA, SPA, JVI, JTW
+| win_AFC=13 |draw_AFC= 7 |loss_AFC=14 |gf_AFC=59 |ga_AFC=63
+| win_BAR=12 |draw_BAR=11 |loss_BAR=11 |gf_BAR=57 |ga_BAR=57
+| win_EXM=13 |draw_EXM=10 |loss_EXM=11 |gf_EXM=52 |ga_EXM=43
+| win_GVV=13 |draw_GVV= 8 |loss_GVV=13 |gf_GVV=51 |ga_GVV=63
+| win_HHC=10 |draw_HHC=11 |loss_HHC=13 |gf_HHC=41 |ga_HHC=53
+| win_HFC=11 |draw_HFC= 9 |loss_HFC=14 |gf_HFC=49 |ga_HFC=50
+| win_JAZ=23 |draw_JAZ= 7 |loss_JAZ= 4 |gf_JAZ=85 |ga_JAZ=29
+| win_JSP=12 |draw_JSP=11 |loss_JSP=11 |gf_JSP=74 |ga_JSP=67
+| win_JTW= 6 |draw_JTW= 7 |loss_JTW=21 |gf_JTW=32 |ga_JTW=64
+| win_JVI=11 |draw_JVI= 4 |loss_JVI=19 |gf_JVI=66 |ga_JVI=79
+| win_KAT=15 |draw_KAT=10 |loss_KAT= 9 |gf_KAT=52 |ga_KAT=42
+| win_KOZ=17 |draw_KOZ= 6 |loss_KOZ=11 |gf_KOZ=70 |ga_KOZ=54
+| win_LIE=13 |draw_LIE= 9 |loss_LIE=12 |gf_LIE=52 |ga_LIE=48
+| win_SPA= 9 |draw_SPA=10 |loss_SPA=15 |gf_SPA=61 |ga_SPA=66
+| win_TEC=13 |draw_TEC= 6 |loss_TEC=15 |gf_TEC=53 |ga_TEC=67
+| win_TRE=14 |draw_TRE=12 |loss_TRE= 8 |gf_TRE=70 |ga_TRE=55
+| win_UNA=12 |draw_UNA= 5 |loss_UNA=17 |gf_UNA=57 |ga_UNA=79
+| win_VVS=12 |draw_VVS=11 |loss_VVS=11 |gf_VVS=62 |ga_VVS=64
+| status_JAZ=KP
+| status_UNA=R
+| status_SPA=R
+| status_JVI=R
+| status_JTW=R
+| name_AFC = [[Amsterdamsche Football Club|AFC]]
+| name_BAR = [[BVV Barendrecht]]
+| name_EXM = [[Excelsior Maassluis]]
+| name_GVV = [[GVVV]]
+| name_HHC = [[HHC Hardenberg]]
+| name_HFC = [[Koninklijke HFC]]
+| name_JAZ = [[Jong AZ]]
+| name_JSP = [[Sparta Rotterdam|Jong Sparta]]
+| name_JTW = [[Jong FC Twente]]
+| name_JVI = [[Vitesse Voetbal Academie|Jong Vitesse]]
+| name_KAT = [[VV Katwijk]]
+| name_KOZ = [[Kozakken Boys]]
+| name_LIE = [[FC Lienden]]
+| name_SPA = [[SV Spakenburg]]
+| name_TEC = [[SV TEC]]
+| name_TRE = [[De Treffers]]
+| name_UNA = [[VV UNA]]
+| name_VVS = [[VVSB]]
+| note_JAZ=Winnaar eerste (speelronde 1-12) en tweede (speelronde 13-23) periodetitel
+| note_JSP=Winnaar derde (speelronde 24-34) periodetitel
+| note_KOZ=Vervangende winnaar eerste periodetitel
+| note_TRE=Vervangende winnaar tweede periodetitel
+| note_KAT=Vervangende winnaar derde periodetitel (tweede elftallen uitgesloten van deelname aan [[KNVB Beker]])
+| adjust_points_JVI=-3
+| note_JVI=De wedstrijd Jong Vitesse - BVV Barendrecht van 12 november 2016 (4-4) werd door de KNVB ongeldig verklaard. Vitesse kreeg tevens 3 punten aftrek. De reden hiervoor was dat Jong Vitesse de wedstrijd met drie spelers uit het eerste elftal speelde, terwijl maximaal twee zijn toegestaan.<ref name="VIT-BAR">[http://nos.nl/artikel/2145629-jong-vitesse-moet-duel-overspelen.html NOS.nl: Jong Vitesse moet wedstrijd overspelen]</ref> Op 21 maart won BVV Barendrecht deze wedstrijd alsnog met 0-2.<ref>{{Citeer web |url=https://www.transfermarkt.nl/jong-vitesse_bvv-barendrecht/index/spielbericht/2814764 |titel=Jong Vitesse - BVV Barendrecht op transfermarkt.nl |bezochtdatum=2018-04-23 |archiefdatum=2018-04-24 |archiefurl=https://web.archive.org/web/20180424000746/https://www.transfermarkt.nl/jong-vitesse_bvv-barendrecht/index/spielbericht/2814764 |dodeurl=ja }}</ref>
+| adjust_points_AFC=-1
+| note_AFC=[[Amsterdamsche Football Club|AFC]] heeft één punt aftrek gekregen wegens het niet voldoen aan de licentie-eisen.<ref>[https://web.archive.org/web/20170402082407/http://www.voetbalopzaterdag.com/nieuws/9621/Nieuw_record_puntenaftrek Voetbal Op Zaterdag: Nieuw record puntenaftrek]</ref>
+| class_rules='''Tijdens seizoen''': 1) Meeste punten; 2) Minste verliespunten; 3) Doelpunten verschil; 4) Doelpunten voor; 5) Alfabetische volgorde; '''Einde seizoen''': 1) Meeste punten; 2) Doelpunten verschil; 3) Doelpunten voor; 4) Punten onderlinge duels; 5) Doelpunten verschil onderlinge duels; 6) Gescoorde uitdoelpunten onderlinge duels; 7) Play-off indien relevant voor kampioenschap, degradatie of deelname aan europees toernooi, anders loting; 8) Penaltyserie (alleen na een play-off)<ref name="rules">{{Citeer web |url=http://www.knvb.nl/downloads/bestand/5425/reglementen-betaald-voetbal-seizoen-2016-17 |title=Reglementen betaald voetbal seizoen 2016-17 |publisher=KNVB |accessdate=12 oktober 2020 |archiefdatum=6 mei 2017 |archiefurl=https://web.archive.org/web/20170506200944/http://www.knvb.nl/downloads/bestand/5425/reglementen-betaald-voetbal-seizoen-2016-17 |dodeurl=unfit}}</ref>
+| res_col_header=PQR
+| col_P1D=green1 |text_P1D=Promotie naar de [[Eerste divisie 2017/18|Eerste Divisie]]
+| col_DPO=red2 |text_DPO={{nowrap|Play-offs tegen degradatie naar de [[Play-offs Nederlands voetbal 2017#Play-offs om promotie/degradatie Tweede/Derde divisie|Derde divisie]]}}
+| col_D3D=red1 |text_D3D=Degradatie naar de [[Derde divisie 2017/18|Derde divisie]]
+}}</div>
+
+==== Periodekampioenen ====
+De periodekampioenen zijn in het volgende seizoen (2017/18) vrijgesteld van de voorrondes van de [[KNVB beker 2017/18 (mannen)|KNVB Beker]].
+Jong AZ, Jong Sparta, Jong FC Twente en Jong Vitesse kunnen wel periodekampioen worden, maar doen doordat zij een tweede elftal zijn niet mee aan het KNVB Bekertoernooi. Indien een van deze clubs periodekampioen wordt, dan zal op het einde van het seizoen de hoogstgeplaatste club die geen periodekampioen is geworden, en niet een van deze vier clubs is, vrijstelling krijgen in de voorrondes van het KNVB Bekertoernooi.
+
+== Uitslagen ==
+<div style="overflow-x: auto; font-size: 90%;">
+{{#invoke:Sports results|main|matches_style=FBR
+| source=[https://www.hollandsevelden.nl/competities/2016-2017/landelijk/tweede-divisie/ Hollandse Velden]
+| solid_cell=grey
+| update=complete
+| team_order = AFC, BAR, EXM, GVV, HHC, HFC, JAZ, JSP, JTW, JVI, KAT, KOZ, LIE, SPA, TEC, TRE, UNA, VVS
+| name_AFC = [[Amsterdamsche Football Club|AFC]]
+| name_BAR = [[BVV Barendrecht]]
+| name_EXM = {{nowrap|[[Excelsior Maassluis]]}}
+| name_GVV = [[GVVV]]
+| name_HHC = [[HHC Hardenberg]]
+| name_HFC = [[Koninklijke HFC]]
+| name_JAZ = [[Jong AZ]]
+| name_JSP = [[Sparta Rotterdam|Jong Sparta]]
+| name_JTW = [[Jong FC Twente]]
+| name_JVI = [[Vitesse Voetbal Academie|Jong Vitesse]]
+| name_KAT = [[VV Katwijk]]
+| name_KOZ = [[Kozakken Boys]]
+| name_LIE = [[FC Lienden]]
+| name_SPA = [[SV Spakenburg]]
+| name_TEC = [[SV TEC]]
+| name_TRE = [[De Treffers]]
+| name_UNA = [[VV UNA]]
+| name_VVS = [[VVSB]]
+| match_AFC_BAR=3–0
+| match_AFC_EXM=3–1
+| match_AFC_GVV=1–1
+| match_AFC_HHC=2–4
+| match_AFC_HFC=3–1
+| match_AFC_JAZ=0–1
+| match_AFC_JSP=3–2
+| match_AFC_JTW=4–0
+| match_AFC_JVI=2–6
+| match_AFC_KAT=1–1
+| match_AFC_KOZ=1–4
+| match_AFC_LIE=1–3
+| match_AFC_SPA=2–1
+| match_AFC_TEC=3–2
+| match_AFC_TRE=3–2
+| match_AFC_UNA=2–2
+| match_AFC_VVS=1–3
+| match_BAR_AFC=1–4
+| match_BAR_EXM=0–2
+| match_BAR_GVV=2–0
+| match_BAR_HHC=2–2
+| match_BAR_HFC=3–3
+| match_BAR_JAZ=1–3
+| match_BAR_JSP=1–6
+| match_BAR_JTW=1–1
+| match_BAR_JVI=3–1
+| match_BAR_KAT=2–2
+| match_BAR_KOZ=2–0
+| match_BAR_LIE=2–2
+| match_BAR_SPA=3–5
+| match_BAR_TEC=5–0
+| match_BAR_TRE=2–2
+| match_BAR_UNA=4–1
+| match_BAR_VVS=1–1
+| match_EXM_AFC=1–1
+| match_EXM_BAR=1–0
+| match_EXM_GVV=1–1
+| match_EXM_HHC=3–0
+| match_EXM_HFC=0–3
+| match_EXM_JAZ=0–2
+| match_EXM_JSP=1–1
+| match_EXM_JTW=1–1
+| match_EXM_JVI=5–2
+| match_EXM_KAT=0–0
+| match_EXM_KOZ=1–1
+| match_EXM_LIE=2–2
+| match_EXM_SPA=1–1
+| match_EXM_TEC=1–4
+| match_EXM_TRE=0–0
+| match_EXM_UNA=3–4
+| match_EXM_VVS=2–0
+| match_GVV_AFC=1–3
+| match_GVV_BAR=0–0
+| match_GVV_EXM=1–4
+| match_GVV_HHC=0–0
+| match_GVV_HFC=3–1
+| match_GVV_JAZ=1–4
+| match_GVV_JSP=2–5
+| match_GVV_JTW=0–0
+| match_GVV_JVI=1–0
+| match_GVV_KAT=1–0
+| match_GVV_KOZ=2–1
+| match_GVV_LIE=2–1
+| match_GVV_SPA=2–2
+| match_GVV_TEC=0–3
+| match_GVV_TRE=3–1
+| match_GVV_UNA=5–1
+| match_GVV_VVS=2–0
+| match_HHC_AFC=1–0
+| match_HHC_BAR=1–0
+| match_HHC_EXM=0–3
+| match_HHC_GVV=1–2
+| match_HHC_HFC=1–1
+| match_HHC_JAZ=1–1
+| match_HHC_JSP=0–0
+| match_HHC_JTW=1–2
+| match_HHC_JVI=3–1
+| match_HHC_KAT=2–1
+| match_HHC_KOZ=3–3
+| match_HHC_LIE=0–1
+| match_HHC_SPA=2–0
+| match_HHC_TEC=0–3
+| match_HHC_TRE=1–3
+| match_HHC_UNA=2–1
+| match_HHC_VVS=3–1
+| match_HFC_AFC=2–0
+| match_HFC_BAR=4–1
+| match_HFC_EXM=1–2
+| match_HFC_GVV=1–1
+| match_HFC_HHC=1–0
+| match_HFC_JAZ=0–1
+| match_HFC_JSP=1–1
+| match_HFC_JTW=0–1
+| match_HFC_JVI=3–1
+| match_HFC_KAT=3–4
+| match_HFC_KOZ=4–0
+| match_HFC_LIE=1–1
+| match_HFC_SPA=5–1
+| match_HFC_TEC=1–0
+| match_HFC_TRE=1–2
+| match_HFC_UNA=0–2
+| match_HFC_VVS=0–0
+| match_JAZ_AFC=2–2
+| match_JAZ_BAR=2–2
+| match_JAZ_EXM=3–2
+| match_JAZ_GVV=3–1
+| match_JAZ_HHC=1–1
+| match_JAZ_HFC=5–1
+| match_JAZ_JSP=2–3
+| match_JAZ_JTW=1–0
+| match_JAZ_JVI=5–0
+| match_JAZ_KAT=0–0
+| match_JAZ_KOZ=2–0
+| match_JAZ_LIE=2–0
+| match_JAZ_SPA=5–0
+| match_JAZ_TEC=5–1
+| match_JAZ_TRE=4–2
+| match_JAZ_UNA=5–0
+| match_JAZ_VVS=7–0
+| match_JSP_AFC=3–1
+| match_JSP_BAR=1–3
+| match_JSP_EXM=2–1
+| match_JSP_GVV=3–1
+| match_JSP_HHC=1–1
+| match_JSP_HFC=2–2
+| match_JSP_JAZ=1–3
+| match_JSP_JTW=4–2
+| match_JSP_JVI=2–1
+| match_JSP_KAT=2–1
+| match_JSP_KOZ=1–2
+| match_JSP_LIE=2–2
+| match_JSP_SPA=1–3
+| match_JSP_TEC=2–2
+| match_JSP_TRE=3–1
+| match_JSP_UNA=4–0
+| match_JSP_VVS=3–3
+| match_JTW_AFC=1–2
+| match_JTW_BAR=0–0
+| match_JTW_EXM=1–2
+| match_JTW_GVV=3–1
+| match_JTW_HHC=0–1
+| match_JTW_HFC=1–1
+| match_JTW_JAZ=2–3
+| match_JTW_JSP=0–3
+| match_JTW_JVI=1–5
+| match_JTW_KAT=0–1
+| match_JTW_KOZ=0–3
+| match_JTW_LIE=0–1
+| match_JTW_SPA=1–1
+| match_JTW_TEC=2–3
+| match_JTW_TRE=4–1
+| match_JTW_UNA=1–3
+| match_JTW_VVS=0–2
+| match_JVI_AFC=4–2
+| match_JVI_BAR=0–2 |match_JVI_BAR_note = De wedstrijd van 12 november 2016 tussen Jong Vitesse en BVV Barendrecht (4-4) werd ongeldig verklaard. overgespeeld. De reden hiervoor was dat Jong Vitesse met drie spelers uit het eerste elftal speelden, terwijl maximaal maar twee zijn toegestaan.<ref name="VIT-BAR" /> Op dinsdag 21 maart 2017 werd deze wedstrijd overgespeeld.
+| match_JVI_EXM=0–2
+| match_JVI_GVV=4–1
+| match_JVI_HHC=4–2
+| match_JVI_HFC=2–0
+| match_JVI_JAZ=2–2
+| match_JVI_JSP=4–3
+| match_JVI_JTW=1–3
+| match_JVI_KAT=1–2
+| match_JVI_KOZ=1–3
+| match_JVI_LIE=2–1
+| match_JVI_SPA=2–2
+| match_JVI_TEC=3–1
+| match_JVI_TRE=2–2
+| match_JVI_UNA=2–3
+| match_JVI_VVS=0–4
+| match_KAT_AFC=1–0
+| match_KAT_BAR=0–2
+| match_KAT_EXM=0–2
+| match_KAT_GVV=3–1
+| match_KAT_HHC=3–3
+| match_KAT_HFC=1–0
+| match_KAT_JAZ=0–2
+| match_KAT_JSP=4–1
+| match_KAT_JTW=0–1
+| match_KAT_JVI=3–0
+| match_KAT_KOZ=0–0
+| match_KAT_LIE=4–0
+| match_KAT_SPA=1–0
+| match_KAT_TEC=3–1
+| match_KAT_TRE=2–2
+| match_KAT_UNA=2–3
+| match_KAT_VVS=1–0
+| match_KOZ_AFC=4–0
+| match_KOZ_BAR=1–3
+| match_KOZ_EXM=0–3
+| match_KOZ_GVV=2–3
+| match_KOZ_HHC=4–1
+| match_KOZ_HFC=2–2
+| match_KOZ_JAZ=2–4
+| match_KOZ_JSP=2–0
+| match_KOZ_JTW=2–0
+| match_KOZ_JVI=4–2
+| match_KOZ_KAT=4–0
+| match_KOZ_LIE=2–3
+| match_KOZ_SPA=4–3
+| match_KOZ_TEC=3–1
+| match_KOZ_TRE=1–0
+| match_KOZ_UNA=3–0
+| match_KOZ_VVS=2–2
+| match_LIE_AFC=1–1
+| match_LIE_BAR=2–0
+| match_LIE_EXM=1–1
+| match_LIE_GVV=1–2
+| match_LIE_HHC=1–1
+| match_LIE_HFC=0–2
+| match_LIE_JAZ=1–0
+| match_LIE_JSP=3–0
+| match_LIE_JTW=1–1
+| match_LIE_JVI=2–1
+| match_LIE_KAT=0–2
+| match_LIE_KOZ=2–0
+| match_LIE_SPA=4–1
+| match_LIE_TEC=0–1
+| match_LIE_TRE=2–2
+| match_LIE_UNA=2–1
+| match_LIE_VVS=0–2
+| match_SPA_AFC=1–2
+| match_SPA_BAR=2–1
+| match_SPA_EXM=2–1
+| match_SPA_GVV=0–1
+| match_SPA_HHC=1–1
+| match_SPA_HFC=1–2
+| match_SPA_JAZ=1–0
+| match_SPA_JSP=4–3
+| match_SPA_JTW=5–0
+| match_SPA_JVI=2–2
+| match_SPA_KAT=1–2
+| match_SPA_KOZ=1–2
+| match_SPA_LIE=4–2
+| match_SPA_TEC=5–0
+| match_SPA_TRE=3–4
+| match_SPA_UNA=1–1
+| match_SPA_VVS=1–1
+| match_TEC_AFC=1–0
+| match_TEC_BAR=1–1
+| match_TEC_EXM=0–2
+| match_TEC_GVV=4–2
+| match_TEC_HHC=2–0
+| match_TEC_HFC=2–0
+| match_TEC_JAZ=0–2
+| match_TEC_JSP=2–2
+| match_TEC_JTW=3–0
+| match_TEC_JVI=1–2
+| match_TEC_KAT=3–4
+| match_TEC_KOZ=0–2
+| match_TEC_LIE=2–1
+| match_TEC_SPA=2–2
+| match_TEC_TRE=0–2
+| match_TEC_UNA=2–1
+| match_TEC_VVS=0–6
+| match_TRE_AFC=0–2
+| match_TRE_BAR=1–2
+| match_TRE_EXM=2–0
+| match_TRE_GVV=4–0
+| match_TRE_HHC=3–0
+| match_TRE_HFC=3–1
+| match_TRE_JAZ=0–0
+| match_TRE_JSP=3–3
+| match_TRE_JTW=2–1
+| match_TRE_JVI=3–2
+| match_TRE_KAT=2–2
+| match_TRE_KOZ=1–1
+| match_TRE_LIE=4–0
+| match_TRE_SPA=1–0
+| match_TRE_TEC=2–2
+| match_TRE_UNA=2–2
+| match_TRE_VVS=2–1
+| match_UNA_AFC=2–2
+| match_UNA_BAR=2–3
+| match_UNA_EXM=2–1
+| match_UNA_GVV=1–4
+| match_UNA_HHC=1–2
+| match_UNA_HFC=0–1
+| match_UNA_JAZ=2–0
+| match_UNA_JSP=3–1
+| match_UNA_JTW=3–1
+| match_UNA_JVI=1–5
+| match_UNA_KAT=2–2
+| match_UNA_KOZ=5–2
+| match_UNA_LIE=0–4
+| match_UNA_SPA=1–0
+| match_UNA_TEC=1–2
+| match_UNA_TRE=1–5
+| match_UNA_VVS=3–1
+| match_VVS_AFC=3–2
+| match_VVS_BAR=1–2
+| match_VVS_EXM=2–0
+| match_VVS_GVV=3–3
+| match_VVS_HHC=1–0
+| match_VVS_HFC=3–0
+| match_VVS_JAZ=0–3
+| match_VVS_JSP=3–3
+| match_VVS_JTW=2–1
+| match_VVS_JVI=3–1
+| match_VVS_KAT=0–0
+| match_VVS_KOZ=1–4
+| match_VVS_LIE=0–5
+| match_VVS_SPA=4–4
+| match_VVS_TEC=2–2
+| match_VVS_TRE=4–4
+| match_VVS_UNA=3–2
+}}</div>
+
+== Statistieken ==
+=== Topscorers ===
+{| class="wikitable" style="font-size: 90%; text-align: center;"
+! {{afkorting|Pos.|Positie}}
+! style="text-align: left;" | Speler
+! style="text-align: left;" | Team
+! {{Goal}}
+|-
+| style="vertical-align: top;" | 1.
+| style="text-align: left;" | {{NL-VLAG}} [[Tommy Bekooy]]
+| style="text-align: left;" | [[VVSB]]
+| 19
+|-
+| style="vertical-align: top;" | 2.
+| style="text-align: left;" | {{NL-VLAG}} [[Danny van den Meiracker]]
+| style="text-align: left;" | [[FC Lienden]] (<s>[[SV Spakenburg]]</s>)
+| 18
+|-
+| style="vertical-align: top;" | 3.
+| style="text-align: left;" | {{NL-VLAG}} [[Robert Mutzers]]
+| style="text-align: left;" | [[De Treffers]]
+| 17
+|-
+| rowspan="3" style="vertical-align: top;" | 4.
+| style="text-align: left;" | {{NL-VLAG}} [[Niek van Boekel]]
+| style="text-align: left;" | [[VV UNA]]
+| rowspan="3" | 16
+|-
+| style="text-align: left;" | {{NL-VLAG}} [[Abderrahim Loukili]]
+| style="text-align: left;" | [[FC Lienden]]
+|-
+| style="text-align: left;" | {{NL-VLAG}} [[Wesley Meeuwsen]]
+| style="text-align: left;" | [[De Treffers]]
+|-
+| style="vertical-align: top;" | 7.
+| style="text-align: left;" | {{CW-VLAG}} [[Raily Ignacio]]
+| style="text-align: left;" | [[Kozakken Boys]]
+| 15
+|-
+| rowspan="2" style="vertical-align: top;" | 8.
+| style="text-align: left;" | {{NL-VLAG}} [[Mart van de Gevel]]
+| style="text-align: left;" | [[VV UNA]]
+| rowspan="2" | 14
+|-
+| style="text-align: left;" | {{NL-VLAG}} [[Carlos Opoku]]
+| style="text-align: left;" | [[Koninklijke HFC]]
+|-
+| rowspan="2" style="vertical-align: top;" | 10.
+| style="text-align: left;" | {{NL-VLAG}} [[Lovette Felicia]]
+| style="text-align: left;" | [[Sparta Rotterdam|Jong Sparta]]
+| rowspan="2" | 13
+|-
+| style="text-align: left;" | {{NL-VLAG}} [[Olivier Pilon]]
+| style="text-align: left;" | [[SV Spakenburg]]
+|}
+
+== Play-offs om promotie/degradatie tweede/derde divisie ==
+{{Zie hoofdartikel|eigen=Zie [[Play-offs Nederlands voetbal 2017#Play-offs om promotie/degradatie Tweede/Derde divisie|Play-offs om promotie/degradatie Tweede/derde divisie]] voor details over het verloop.}}
+
+
+{{Appendix}}
+{{Navigatie voetbalseizoenen Nederland Tweede Divisie}}
+
+[[Categorie:Tweede divisie voetbal|2016/17]]
+[[Categorie:Nederlands competitievoetbal 2016/17]]

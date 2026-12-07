@@ -1,0 +1,653 @@
+# bron: https://nl.wikipedia.org/wiki/Tweede_divisie_2018/19
+{{Infobox voetbal Nederland Tweede divisie
+| Seizoen               = 2018/19
+| Kampioen              = [[Amsterdamsche Football Club|AFC]]
+| Topscorer             = [[Raily Ignacio]] (27)
+| Promotie naar         = ''Geen promotie mogelijk''<ref name="Promotie-/degradatie eerste en tweede divisie">[https://www.voetbal247.nl/komende-jaren-geen-promotie-vanuit-tweede-divisie-wijzigingen-beloftenteams/ Komende jaren geen promotie vanuit Tweede Divisie, wijzigingen beloftenteams], Voetbal247.nl, 7 juni 2018</ref>
+| Gepromoveerd          =
+| Gedegradeerd          = [[Almere City FC|Jong Almere City FC]]<br />[[BVV Barendrecht]]<br />[[FC Lienden]]<br />[[VVSB]]
+| Teruggetrokken        = [[Vitesse Voetbal Academie|Jong Vitesse]]
+| Aantal clubs          = 18
+| Degradatie naar       = [[Derde divisie (voetbal Nederland)|Derde divisie]]
+| Vorige editie         = Tweede divisie 2017/18
+| Volgende editie       = Tweede divisie 2019/20
+}}
+Het '''seizoen 2018/19''' was het achttiende seizoen in het bestaan van de Nederlandse '''[[Tweede divisie (voetbal Nederland)|Tweede divisie]]'''. De voetbalcompetitie, georganiseerd door de [[Koninklijke Nederlandse Voetbalbond|KNVB]], is het derde niveau binnen het Nederlandse [[voetbal]], achter de [[Eerste divisie (voetbal Nederland)|Eerste divisie]] en voor de [[Derde divisie (voetbal Nederland)|derde divisie]].
+
+Op 2 oktober 2017 hebben vertegenwoordigers van amateur- en betaald voetbal tijdens de buitengewone bondsvergadering van de KNVB overeenstemming bereikt over het te volgen traject naar vernieuwing van de voetbalpiramide. Hierin zijn afspraken gemaakt omtrent de promotie/degradatie tussen eerste- en tweede divisie. De afspraak is dat er voor het huidige seizoen geen promotie/degradatie zal plaatsvinden tussen de eerste- en tweede divisie.<ref name="Promotie-/degradatie eerste en tweede divisie" />
+
+Op 18 december 2018 trok [[FC Lienden]] zich terug uit de competitie, omdat het zijn topvoetbalactiviteiten staakte. Dit wegens tekorten in de financiën.<ref>[https://web.archive.org/web/20181219044356/https://www.foxsports.nl/nieuws/artikel/3000396/lienden-trekt-zich-terug-uit-tweede-divisie Lienden trekt zich terug uit tweede divisie], Fox Sports, 18 december 2018</ref> Op 6 januari 2019 maakte FC Lienden een doorstart in de Tweede divisie dankzij de trainer [[Hans van de Haar (voetballer)|Hans van de Haar]]. De club heeft een nieuwe sponsor gevonden en gaat samenwerken met twee voetbalacademies om het eerste elftal te complementeren voor de tweede seizoenshelft.<ref>[https://www.fclienden.nl/1/1745/fc-lienden-gaat-samenwerken-met-wooter-academy-en-peter-barendse-academy--soccerschool/ FC Lienden gaat samenwerken met Wooter Academy en Peter Barendse Academy & Soccerschool], FC Lienden, 6 januari 2019</ref><ref>[https://www.voetbal247.nl/fc-lienden-maakt-definitief-doorstart-in-tweede-divisie/ FC Lienden maakt definitief doorstart in Tweede Divisie], Voetbal247.nl, 7 januari 2019</ref>
+
+== Veranderingen ==
+In dit seizoen waren er vier nieuwe (of teruggekeerde) ploegen. [[Achilles '29]] en [[ASV De Dijk]] degradeerden in het voorgaande seizoen direct. Zij werden vervangen door kampioenen [[SV Spakenburg]] (derde divisie zaterdag) en [[Vitesse Voetbal Academie|Jong Vitesse]] (derde divisie zondag). In de nacompetitie verloren ook [[FC Lisse]] en [[SV TEC|TEC]] hun plek in de tweede divisie; hun plekken werden ingenomen door [[Almere City FC|Jong Almere City FC]] en [[SVV Scheveningen]], die de play-offs om een ticket voor de tweede divisie wonnen.
+
+==Promotie- en degradatieregeling==
+De kampioenen promoveert niet,<ref name="Promotie-/degradatie eerste en tweede divisie" /> terwijl het, van de 15, laatst geëindigde eerste elftal en het, van de drie, laatst geëindigde tweede elftal rechtstreeks degraderen naar de derde divisie. Het als een-na-laatste geëindigde tweede elftal degradeert ook wanneer er in één of beide derde divisies een tweede elftal kampioen wordt. De eerste elftallen die als een-na-laatste en twee-na-laatste zijn geëindigd, spelen samen met zes (vervangende) periodekampioenen uit de derde divisie om twee plaatsen in de tweede divisie.
+
+== Ploegen ==
+<div style="font-size:60%; white-space:nowrap;clear:right">
+{{Positiekaart+|Nederland|caption=Tweede Divisie 2018/19|width=400|float=right|places=
+{{Positiekaart~|Nederland|lat=52.37109|lon=5.21811|label=<span style="font-size:90%;">[[Almere City FC|Jong Almere]]</span>|position=right}}
+{{Positiekaart~|Nederland|lat=52.36804|lon=4.89058|label=[[Amsterdamsche Football Club|AFC]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.85297|lon=4.53678|label=[[BVV Barendrecht|Barendrecht]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.92800|lon=4.25684|label=[[Excelsior Maassluis|Excelsior M]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.02500|lon=5.55500|label=[[GVVV]]}}
+{{Positiekaart~|Nederland|lat=52.57526|lon=6.61519|label=[[HHC Hardenberg|HHC]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.24587|lon=5.37593|label=[[V.V. IJsselmeervogels|IJsselmeervogels]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.20167|lon=4.40473|label=[[VV Katwijk|Katwijk]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.363805|lon=4.622933|label=[[Koninklijke HFC|HFC]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.80833|lon=4.90889|label=[[Kozakken Boys]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.94692|lon=5.51976|label=[[FC Lienden]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.19073|lon=4.44009|label=[[Rijnsburgse Boys]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.10805|lon=4.27305|label=[[SVV Scheveningen|Scheveningen]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.24587|lon=5.37593|label=[[SV Spakenburg|Spakenburg]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.92167|lon=4.48111|label=[[Sparta Rotterdam|Jong Sparta]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.77730|lon=5.93263|label=[[De Treffers]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.962904|lon=5.893045|label=[[Vitesse Voetbal Academie|Jong Vitesse]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.26238|lon=4.49252|label=[[VVSB]]|position=left}}
+}}
+</div>
+
+{| class="wikitable sortable"
+! | Ploeg
+!class="unsortable"| Plaats
+!class="unsortable"| Accommodatie
+! | Capaciteit
+! Trainer
+|-
+| [[Almere City FC|Jong Almere City FC]]
+| [[Almere]]
+| [[Yanmar Stadion]]
+| 3.200
+| {{NL-VLAG}} [[Ivar van Dinteren]]
+|-
+| [[Amsterdamsche Football Club|AFC]]
+| [[Amsterdam]]
+| Sportpark Goed Genoeg
+| 2.000
+| {{NL-VLAG}} [[Ulrich Landvreugd]]
+|-
+| [[BVV Barendrecht]]
+| [[Barendrecht]]
+| Sportpark de Bongerd
+| 3.000
+| {{NL-VLAG}} [[Jack van den Berg]]
+|-
+| [[Excelsior Maassluis]]
+| [[Maassluis]]
+| Sportpark Lavendelstraat
+| 5.000
+| {{NL-VLAG}} [[Dogan Corneille]]
+|-
+| [[GVVV]]
+| [[Veenendaal]]
+| Sportpark Panhuis
+| 4.000
+| {{NL-VLAG}} Niek Oosterlee
+|-
+| [[HHC Hardenberg]]
+| [[Hardenberg (stad)|Hardenberg]]
+| [[De Boshoek|Sportpark De Boshoek]]
+| 4.500
+| {{NL-VLAG}} Gert Jan Karsten
+|-
+| [[V.V. IJsselmeervogels|IJsselmeervogels]]
+| [[Spakenburg]]
+| [[Sportpark De Westmaat]]
+| 8.000
+| {{NL-VLAG}} [[Ted Verdonkschot]]
+|-
+| [[VV Katwijk]]
+| [[Katwijk-Noord]]
+| [[Sportpark De Krom]]
+| 6.000
+| {{NL-VLAG}} [[Jan Zoutman]]
+|-
+| [[Koninklijke HFC]]
+| [[Haarlem]]
+| Sportpark Spanjaardslaan
+| 1.500
+| {{NL-VLAG}} [[Gertjan Tamerus]]
+|-
+| [[Kozakken Boys]]
+| [[Werkendam (plaats)|Werkendam]]
+| Sportpark De Zwaaier
+| 5.000
+| {{NL-VLAG}} Michel Langerak
+|-
+| [[FC Lienden]]
+| [[Lienden (Buren)|Lienden]]
+| Sportpark De Abdijhof
+| 2.400
+| {{NL-VLAG}} [[Hans van de Haar (voetballer)|Hans van de Haar]]
+|-
+| [[Rijnsburgse Boys]]
+| [[Rijnsburg]]
+| Sportpark Middelmors
+| 6.100
+| {{NL-VLAG}} [[Wilfred van Leeuwen]]
+|-
+| [[SVV Scheveningen]]
+| [[Scheveningen]]
+| [[Sportpark Houtrust]]
+| 3.000
+| {{NL-VLAG}} John Blok
+|-
+| [[SV Spakenburg]]
+| [[Spakenburg]]
+| [[Sportpark De Westmaat]]
+| 8.000
+| {{NL-VLAG}} [[John de Wolf]]
+|-
+| [[Sparta Rotterdam|Jong Sparta]]
+| [[Rotterdam]]
+| [[Spartastadion Het Kasteel]]
+| 10.599
+| {{NL-VLAG}} Jeroen Rijsdijk
+|-
+| [[De Treffers]]
+| [[Groesbeek]]
+| [[Sportpark Zuid (Groesbeek)|Sportpark Zuid]]
+| 5.000
+| {{NL-VLAG}} [[Anton Janssen]]
+|-
+| [[Vitesse Voetbal Academie|Jong Vitesse]]
+| [[Arnhem]]
+| [[Sportcentrum Papendal]]
+| 2.000
+| {{NL-VLAG}} [[Joseph Oosting]]
+|-
+| [[VVSB]]
+| [[Noordwijkerhout]]
+| Sportpark de Boekhorst
+| 2.500
+| {{NL-VLAG}} [[Eric Meijers]]
+|}
+
+== Ranglijst ==
+<div style="overflow-x: auto;">
+{{#invoke:Sports table|main|style=WDL
+|update=complete
+|source=[https://www.hollandsevelden.nl/competities/2018-2019/landelijk/tweede-divisie/ Hollandse Velden]
+|result1=K2D |result15=DPO |result16=D3D |result17=D3D |result18=D3D
+
+|team_order = AFC, EXM, IJS, HFC, KAT, HHC, KOZ, JVI, SPA, GVV, TRE, JSP, RIJ, SCH, VVS, JAL, LIE, BAR
+
+|win_AFC=22 |draw_AFC= 5 |loss_AFC= 7 |gf_AFC=85 |ga_AFC=43
+|win_BAR= 5 |draw_BAR= 4 |loss_BAR=25 |gf_BAR=29 |ga_BAR=92
+|win_EXM=19 |draw_EXM= 6 |loss_EXM= 9 |gf_EXM=69 |ga_EXM=38
+|win_GVV=14 |draw_GVV= 7 |loss_GVV=13 |gf_GVV=61 |ga_GVV=64
+|win_HFC=18 |draw_HFC= 7 |loss_HFC= 9 |gf_HFC=62 |ga_HFC=37
+|win_HHC=16 |draw_HHC= 6 |loss_HHC=12 |gf_HHC=68 |ga_HHC=54
+|win_IJS=19 |draw_IJS= 6 |loss_IJS= 9 |gf_IJS=70 |ga_IJS=52
+|win_JAL= 8 |draw_JAL= 4 |loss_JAL=22 |gf_JAL=46 |ga_JAL=69
+|win_JSP=13 |draw_JSP= 8 |loss_JSP=13 |gf_JSP=59 |ga_JSP=54
+|win_JVI=15 |draw_JVI= 8 |loss_JVI=11 |gf_JVI=62 |ga_JVI=46
+|win_KAT=15 |draw_KAT=10 |loss_KAT= 9 |gf_KAT=51 |ga_KAT=39
+|win_KOZ=16 |draw_KOZ= 6 |loss_KOZ=12 |gf_KOZ=59 |ga_KOZ=49
+|win_LIE= 7 |draw_LIE= 5 |loss_LIE=22 |gf_LIE=42 |ga_LIE=95
+|win_RIJ=14 |draw_RIJ= 5 |loss_RIJ=15 |gf_RIJ=77 |ga_RIJ=79
+|win_SCH=12 |draw_SCH= 7 |loss_SCH=15 |gf_SCH=59 |ga_SCH=65
+|win_SPA=16 |draw_SPA= 4 |loss_SPA=14 |gf_SPA=55 |ga_SPA=52
+|win_TRE=14 |draw_TRE= 6 |loss_TRE=14 |gf_TRE=47 |ga_TRE=48
+|win_VVS= 8 |draw_VVS= 6 |loss_VVS=20 |gf_VVS=57 |ga_VVS=82
+
+|status_AFC=K
+|status_VVS=R
+|status_JAL=R
+|status_LIE=R
+|status_BAR=R
+
+| name_AFC = [[Amsterdamsche Football Club|AFC]]
+| name_BAR = [[BVV Barendrecht]]
+| name_EXM = [[Excelsior Maassluis]]
+| name_GVV = [[GVVV]]
+| name_HHC = [[HHC Hardenberg]]
+| name_HFC = [[Koninklijke HFC]]
+| name_IJS = {{nowrap|[[V.V. IJsselmeervogels|VV IJsselmeervogels]]}}
+| name_JAL = [[Almere City FC|Jong Almere City FC]]
+| name_JSP = [[Sparta Rotterdam|Jong Sparta]]
+| name_JVI = [[Vitesse Voetbal Academie|Jong Vitesse]]
+| name_KAT = [[VV Katwijk]]
+| name_KOZ = [[Kozakken Boys]]
+| name_LIE = [[FC Lienden]]
+| name_RIJ = [[Rijnsburgse Boys]]
+| name_SCH = [[SVV Scheveningen]]
+| name_SPA = [[SV Spakenburg]]
+| name_TRE = [[De Treffers]]
+| name_VVS = [[VVSB]]
+
+|note_AFC=Winnaar eerste (speelronde 1-12) periodetitel
+|note_EXM=Winnaar tweede (speelronde 13-23) en derde (speelronde 24-34) periodetitel
+|note_IJS=Vervangende winnaar eerste periodetitel
+|note_HFC=Vervangende winnaar derde periodetitel
+|note_JVI=[[Vitesse Voetbal Academie|Jong Vitesse]] heeft besloten volgend seizoen niet meer in de tweede divisie uit te komen.<ref>{{Citeer web |url=https://www.foxsports.nl/nieuws/artikel/3068493/jong-vitesse-stapt-uit-voetbalpiramide |titel=Jong Vitesse stapt uit voetbalpiramide |bezochtdatum=27 mei 2019 |archiefdatum=27 mei 2019 |archiefurl=https://web.archive.org/web/20190527135858/https://www.foxsports.nl/nieuws/artikel/3068493/jong-vitesse-stapt-uit-voetbalpiramide |dodeurl=ja }}</ref>
+|note_JSP=Daar er komend seizoen nog maar 2 tweede elftallen in de tweede divisie mogen uitkomen<ref>[https://www.knvb.nl/downloads/bestand/17876/besluiten-promotie-en-degradatie-mannen-landelijk-seizoen-2018-19 KNVB: Promotie–/Degradatieregelingen mannen, standaard landelijk, seizoen 2018/19]</ref> en het feit dat [[FC Volendam|Jong FC Volendam]] kampioen is geworden van de [[Derde divisie 2018/19#Ranglijst_2|derde divisie zondag]], had normaal gesproken betekent dat naast het laagst geklasseerde tweede elftal ook het op een na laagst geklasseerde elftal zou moeten degraderen. Echter, daar [[Vitesse Voetbal Academie|Jong Vitesse]] heeft besloten niet meer in de tweede divisie uit te komen, werd [[Sparta Rotterdam|Jong Sparta]] dit lot bespaard. [[Almere City FC|Jong Almere City FC]] degradeerde als laagst geëindigde tweede elftal rechtstreeks naar de derde divisie en speelde dus niet in de promotie/degradatie play offs.
+
+|class_rules='''Tijdens seizoen''': 1) Meeste punten; 2) Minste verliespunten; 3) Doelpunten verschil; 4) Doelpunten voor; 5) Alfabetische volgorde; '''Einde seizoen''': 1) Meeste punten; 2) Doelpunten verschil; 3) Doelpunten voor; 4) Punten onderlinge duels; 5) Doelpunten verschil onderlinge duels; 6) Gescoorde uitdoelpunten onderlinge duels; 7) Play-off indien relevant voor kampioenschap, degradatie of deelname aan europees toernooi, anders loting; 8) Penaltyserie (alleen na een play-off)<ref name="rules">{{citeer web |url=https://www.knvb.nl/downloads/bestand/18811/reglementen-betaald-voetbal-seizoen-2018-19versie-januari-2019 |title=Reglementen betaald voetbal seizoen 2018-19 |publisher=KNVB |accessdate=12 oktober 2020 |archiefdatum=29 mei 2019 |archiefurl=https://web.archive.org/web/20190529192939/https://www.knvb.nl/downloads/bestand/18811/reglementen-betaald-voetbal-seizoen-2018-19versie-januari-2019 |dodeurl=unfit }}</ref>
+|res_col_header=PQR
+|col_K2D=green1 |text_K2D=Kampioen zonder promotie
+|col_DPO=red2   |text_DPO={{nowrap|Play-offs tegen degradatie naar de [[Play-offs Nederlands voetbal 2019#Play-offs om promotie/degradatie Tweede/Derde divisie|Derde divisie]]}}
+|col_D3D=red1   |text_D3D=Degradatie naar de [[Derde divisie 2019/20|Derde divisie]]
+}}</div>
+
+== Uitslagen ==
+<div style="overflow-x: auto; font-size: 90%;">
+{{#invoke:Sports results|main|matches_style=FBR
+|source=[https://www.hollandsevelden.nl/competities/2018-2019/landelijk/tweede-divisie/ Hollandse Velden]
+|solid_cell=grey
+|update=complete
+
+| team_order = AFC , BAR , EXM , GVV , HHC , HFC , IJS , JAL , JSP , JVI , KAT , KOZ , LIE , RIJ , SCH , SPA , TRE , VVS
+
+| name_AFC = [[Amsterdamsche Football Club|AFC]]
+| name_BAR = [[BVV Barendrecht]]
+| name_EXM = [[Excelsior Maassluis]]
+| name_GVV = [[GVVV]]
+| name_HHC = [[HHC Hardenberg]]
+| name_HFC = [[Koninklijke HFC]]
+| name_IJS = {{nowrap|[[V.V. IJsselmeervogels|VV IJsselmeervogels]]}}
+| name_JAL = [[Almere City FC|Jong Almere City FC]]
+| name_JSP = [[Sparta Rotterdam|Jong Sparta]]
+| name_JVI = [[Vitesse Voetbal Academie|Jong Vitesse]]
+| name_KAT = [[VV Katwijk]]
+| name_KOZ = [[Kozakken Boys]]
+| name_LIE = [[FC Lienden]]
+| name_RIJ = [[Rijnsburgse Boys]]
+| name_SCH = [[SVV Scheveningen]]
+| name_SPA = [[SV Spakenburg]]
+| name_TRE = [[De Treffers]]
+| name_VVS = [[VVSB]]
+
+|match_AFC_BAR=3–0
+|match_AFC_EXM=4–1
+|match_AFC_GVV=4–0
+|match_AFC_HHC=2–1
+|match_AFC_HFC=0–0
+|match_AFC_IJS=2–3
+|match_AFC_JAL=5–1
+|match_AFC_JSP=2–1
+|match_AFC_JVI=4–1
+|match_AFC_KAT=0–0
+|match_AFC_KOZ=1–1
+|match_AFC_LIE=4–1
+|match_AFC_RIJ=2–0
+|match_AFC_SCH=5–0
+|match_AFC_SPA=1–0
+|match_AFC_TRE=4–1
+|match_AFC_VVS=2–0
+
+|match_BAR_AFC=0–3
+|match_BAR_EXM=0–4
+|match_BAR_GVV=1–1
+|match_BAR_HHC=0–4
+|match_BAR_HFC=1–0
+|match_BAR_IJS=1–4
+|match_BAR_JAL=1–0
+|match_BAR_JSP=0–2
+|match_BAR_JVI=1–5
+|match_BAR_KAT=1–1
+|match_BAR_KOZ=1–1
+|match_BAR_LIE=1–1
+|match_BAR_RIJ=4–5
+|match_BAR_SCH=3–0
+|match_BAR_SPA=0–3
+|match_BAR_TRE=0–3
+|match_BAR_VVS=1–3
+
+|match_EXM_AFC=3–1
+|match_EXM_BAR=3–0
+|match_EXM_GVV=1–0
+|match_EXM_HHC=0–2
+|match_EXM_HFC=4–0
+|match_EXM_IJS=0–2
+|match_EXM_JAL=3–1
+|match_EXM_JSP=2–0
+|match_EXM_JVI=3–4
+|match_EXM_KAT=3–0
+|match_EXM_KOZ=0–1
+|match_EXM_LIE=5–2
+|match_EXM_RIJ=1–1
+|match_EXM_SCH=4–0
+|match_EXM_SPA=1–2
+|match_EXM_TRE=2–0
+|match_EXM_VVS=5–1
+
+|match_GVV_AFC=4–2
+|match_GVV_BAR=2–1
+|match_GVV_EXM=0–1
+|match_GVV_HHC=0–0
+|match_GVV_HFC=3–2
+|match_GVV_IJS=3–2
+|match_GVV_JAL=4–2
+|match_GVV_JSP=3–4
+|match_GVV_JVI=1–1
+|match_GVV_KAT=0–1
+|match_GVV_KOZ=0–1
+|match_GVV_LIE=2–2
+|match_GVV_RIJ=6–5
+|match_GVV_SCH=1–0
+|match_GVV_SPA=3–2
+|match_GVV_TRE=1–2
+|match_GVV_VVS=3–2
+
+|match_HHC_AFC=4–2
+|match_HHC_BAR=2–1
+|match_HHC_EXM=2–0
+|match_HHC_GVV=3–1
+|match_HHC_HFC=1–1
+|match_HHC_IJS=3–0
+|match_HHC_JAL=2–1
+|match_HHC_JSP=4–1
+|match_HHC_JVI=0–3
+|match_HHC_KAT=1–3
+|match_HHC_KOZ=2–3
+|match_HHC_LIE=1–1
+|match_HHC_RIJ=2–3
+|match_HHC_SCH=0–1
+|match_HHC_SPA=1–1
+|match_HHC_TRE=3–0
+|match_HHC_VVS=2–5
+
+|match_HFC_AFC=3–1
+|match_HFC_BAR=3–1
+|match_HFC_EXM=1–1
+|match_HFC_GVV=4–0
+|match_HFC_HHC=2–2
+|match_HFC_IJS=4–1
+|match_HFC_JAL=3–1
+|match_HFC_JSP=1–0
+|match_HFC_JVI=1–0
+|match_HFC_KAT=4–0
+|match_HFC_KOZ=3–2
+|match_HFC_LIE=1–2
+|match_HFC_RIJ=4–1
+|match_HFC_SCH=0–1
+|match_HFC_SPA=3–0
+|match_HFC_TRE=0–0
+|match_HFC_VVS=3–0
+
+|match_IJS_AFC=2–1
+|match_IJS_BAR=3–0
+|match_IJS_EXM=2–2
+|match_IJS_GVV=1–2
+|match_IJS_HHC=1–2
+|match_IJS_HFC=1–0
+|match_IJS_JAL=5–3
+|match_IJS_JSP=2–1
+|match_IJS_JVI=2–3
+|match_IJS_KAT=1–1
+|match_IJS_KOZ=3–0
+|match_IJS_LIE=1–0
+|match_IJS_RIJ=4–1
+|match_IJS_SCH=2–0
+|match_IJS_SPA=[[Derby van Spakenburg|1–1]]
+|match_IJS_TRE=4–1
+|match_IJS_VVS=3–3
+
+|match_JAL_AFC=0–2
+|match_JAL_BAR=8–0
+|match_JAL_EXM=1–3
+|match_JAL_GVV=2–0
+|match_JAL_HHC=0–4
+|match_JAL_HFC=4–2
+|match_JAL_IJS=0–2
+|match_JAL_JSP=0–2
+|match_JAL_JVI=1–1
+|match_JAL_KAT=1–1
+|match_JAL_KOZ=2–1
+|match_JAL_LIE=4–1
+|match_JAL_RIJ=0–2
+|match_JAL_SCH=0–2
+|match_JAL_SPA=2–1
+|match_JAL_TRE=0–0
+|match_JAL_VVS=3–2
+
+|match_JSP_AFC=3–2
+|match_JSP_BAR=5–3
+|match_JSP_EXM=1–1
+|match_JSP_GVV=2–3
+|match_JSP_HHC=3–1
+|match_JSP_HFC=2–2
+|match_JSP_IJS=1–3
+|match_JSP_JAL=3–0
+|match_JSP_JVI=1–1
+|match_JSP_KAT=1–0
+|match_JSP_KOZ=1–2
+|match_JSP_LIE=1–2
+|match_JSP_RIJ=1–2
+|match_JSP_SCH=2–2
+|match_JSP_SPA=2–0
+|match_JSP_TRE=1–2
+|match_JSP_VVS=2–1
+
+|match_JVI_AFC=2–3
+|match_JVI_BAR=0–1
+|match_JVI_EXM=1–3
+|match_JVI_GVV=3–0
+|match_JVI_HHC=4–1
+|match_JVI_HFC=0–1
+|match_JVI_IJS=2–1
+|match_JVI_JAL=1–1
+|match_JVI_JSP=0–1
+|match_JVI_KAT=1–1
+|match_JVI_KOZ=1–1
+|match_JVI_LIE=4–2
+|match_JVI_RIJ=4–1
+|match_JVI_SCH=2–1
+|match_JVI_SPA=1–2
+|match_JVI_TRE=1–0
+|match_JVI_VVS=4–0
+
+|match_KAT_AFC=2–3
+|match_KAT_BAR=4–0
+|match_KAT_EXM=2–4
+|match_KAT_GVV=2–2
+|match_KAT_HHC=2–0
+|match_KAT_HFC=0–1
+|match_KAT_IJS=0–0
+|match_KAT_JAL=1–0
+|match_KAT_JSP=1–1
+|match_KAT_JVI=0–0
+|match_KAT_KOZ=1–1
+|match_KAT_LIE=2–0
+|match_KAT_RIJ=2–1
+|match_KAT_SCH=1–2
+|match_KAT_SPA=2–1
+|match_KAT_TRE=3–0
+|match_KAT_VVS=2–1
+
+|match_KOZ_AFC=0–1
+|match_KOZ_BAR=4–0
+|match_KOZ_EXM=0–2
+|match_KOZ_GVV=2–5
+|match_KOZ_HHC=2–3
+|match_KOZ_HFC=1–2
+|match_KOZ_IJS=5–0
+|match_KOZ_JAL=3–1
+|match_KOZ_JSP=1–1
+|match_KOZ_JVI=0–1
+|match_KOZ_KAT=2–1
+|match_KOZ_LIE=3–0
+|match_KOZ_RIJ=2–1
+|match_KOZ_SCH=2–3
+|match_KOZ_SPA=2–1
+|match_KOZ_TRE=1–0
+|match_KOZ_VVS=2–2
+
+|match_LIE_AFC=0–3
+|match_LIE_BAR=2–1
+|match_LIE_EXM=1–0
+|match_LIE_GVV=2–0
+|match_LIE_HHC=0–5
+|match_LIE_HFC=1–5
+|match_LIE_IJS=2–3
+|match_LIE_JAL=3–2
+|match_LIE_JSP=1–7
+|match_LIE_JVI=2–4
+|match_LIE_KAT=1–3
+|match_LIE_KOZ=0–2
+|match_LIE_RIJ=3–1
+|match_LIE_SCH=2–3
+|match_LIE_SPA=3–4
+|match_LIE_TRE=1–1
+|match_LIE_VVS=0–0
+
+|match_RIJ_AFC=2–6
+|match_RIJ_BAR=3–2
+|match_RIJ_EXM=2–2
+|match_RIJ_GVV=3–3
+|match_RIJ_HHC=3–1
+|match_RIJ_HFC=0–1
+|match_RIJ_IJS=1–3
+|match_RIJ_JAL=3–2
+|match_RIJ_JSP=3–0
+|match_RIJ_JVI=4–3
+|match_RIJ_KAT=1–2
+|match_RIJ_KOZ=1–3
+|match_RIJ_LIE=6–0
+|match_RIJ_SCH=2–2
+|match_RIJ_SPA=3–4
+|match_RIJ_TRE=3–1
+|match_RIJ_VVS=4–0
+
+|match_SCH_AFC=3–3
+|match_SCH_BAR=4–0
+|match_SCH_EXM=0–1
+|match_SCH_GVV=1–1
+|match_SCH_HHC=3–3
+|match_SCH_HFC=2–2
+|match_SCH_IJS=1–3
+|match_SCH_JAL=0–3
+|match_SCH_JSP=1–1
+|match_SCH_JVI=1–0
+|match_SCH_KAT=1–2
+|match_SCH_KOZ=4–2
+|match_SCH_LIE=4–0
+|match_SCH_RIJ=3–4
+|match_SCH_SPA=2–4
+|match_SCH_TRE=3–0
+|match_SCH_VVS=6–1
+
+|match_SPA_AFC=1–2
+|match_SPA_BAR=1–0
+|match_SPA_EXM=0–2
+|match_SPA_GVV=2–1
+|match_SPA_HHC=0–2
+|match_SPA_HFC=0–1
+|match_SPA_IJS=[[Derby van Spakenburg|2–2]]
+|match_SPA_JAL=2–0
+|match_SPA_JSP=1–2
+|match_SPA_JVI=0–2
+|match_SPA_KAT=2–1
+|match_SPA_KOZ=2–1
+|match_SPA_LIE=4–2
+|match_SPA_RIJ=1–1
+|match_SPA_SCH=3–2
+|match_SPA_TRE=1–0
+|match_SPA_VVS=3–1
+
+|match_TRE_AFC=1–1
+|match_TRE_BAR=4–0
+|match_TRE_EXM=1–1
+|match_TRE_GVV=0–3
+|match_TRE_HHC=4–1
+|match_TRE_HFC=1–0
+|match_TRE_IJS=3–1
+|match_TRE_JAL=2–0
+|match_TRE_JSP=3–1
+|match_TRE_JVI=3–0
+|match_TRE_KAT=1–4
+|match_TRE_KOZ=0–1
+|match_TRE_LIE=2–0
+|match_TRE_RIJ=3–1
+|match_TRE_SCH=4–1
+|match_TRE_SPA=1–4
+|match_TRE_VVS=0–0
+
+|match_VVS_AFC=2–4
+|match_VVS_BAR=1–3
+|match_VVS_EXM=3–1
+|match_VVS_GVV=1–3
+|match_VVS_HHC=1–3
+|match_VVS_HFC=3–2
+|match_VVS_IJS=1–2
+|match_VVS_JAL=2–0
+|match_VVS_JSP=2–2
+|match_VVS_JVI=2–2
+|match_VVS_KAT=1–3
+|match_VVS_KOZ=3–4
+|match_VVS_LIE=6–2
+|match_VVS_RIJ=2–3
+|match_VVS_SCH=2–0
+|match_VVS_SPA=2–0
+|match_VVS_TRE=1–3
+}}</div>
+
+== Statistieken ==
+=== Topscorers ===
+{| class="wikitable" style="font-size: 90%; text-align: center;"
+! {{afkorting|Pos.|Positie}}
+! style="text-align: left;" | Speler
+! style="text-align: left;" | Team
+! {{Goal}}
+|-
+| style="vertical-align: top;" | 1.
+| style="text-align: left;" | {{CW-VLAG}} [[Raily Ignacio]]
+| style="text-align: left;" | [[Amsterdamsche Football Club|AFC]]
+| 27
+|-
+| style="vertical-align: top;" | 2.
+| style="text-align: left;" | {{NL-VLAG}} [[Rob van der Leij]]
+| style="text-align: left;" | [[HHC Hardenberg]]
+| 23
+|-
+| style="vertical-align: top;" | 3.
+| style="text-align: left;" | {{NL-VLAG}} [[Danny van den Meiracker]]
+| style="text-align: left;" | [[V.V. IJsselmeervogels|VV IJsselmeervogels]]
+| 20
+|-
+| style="vertical-align: top;" | 4.
+| style="text-align: left;" | {{NL-VLAG}} [[Yordi Teijsse]]
+| style="text-align: left;" | [[Amsterdamsche Football Club|AFC]]
+| 19
+|-
+| rowspan="2" style="vertical-align: top;" | 5.
+| style="text-align: left;" | {{NL-VLAG}} [[Daan Blij]]
+| style="text-align: left;" | [[Excelsior Maassluis]]
+| rowspan="2" | 18
+|-
+| style="text-align: left;" | {{NL-VLAG}} [[Joel Tillema]]
+| style="text-align: left;" | [[Rijnsburgse Boys]]
+|-
+| rowspan="2" style="vertical-align: top;" | 7.
+| style="text-align: left;" | {{NL-VLAG}} [[Ahmed el Azzouti]]
+| style="text-align: left;" | [[Kozakken Boys]]
+| rowspan="2" | 17
+|-
+| style="text-align: left;" | {{NL-VLAG}} [[Frank Tervoert]]
+| style="text-align: left;" | [[VVSB]] (<s>[[Rijnsburgse Boys]]</s>)
+|-
+| rowspan="4" style="vertical-align: top;" | 9.
+| style="text-align: left;" | {{NL-VLAG}} [[Tommy Bekooij]]
+| style="text-align: left;" | [[VVSB]]
+| rowspan="4" | 16
+|-
+| style="text-align: left;" | {{NL-VLAG}} [[Vincent van den Berg]]
+| style="text-align: left;" | [[Excelsior Maassluis]]
+|-
+| style="text-align: left;" | {{NL-VLAG}} [[Jeremy de Graaf]]
+| style="text-align: left;" | [[GVVV]]
+|-
+| style="text-align: left;" | {{NL-VLAG}} [[Rick Hemmink]]
+| style="text-align: left;" | [[HHC Hardenberg]]
+|}
+
+== Play-offs om promotie/degradatie tweede/derde divisie ==
+{{Zie hoofdartikel|eigen=Zie [[Play-offs Nederlands voetbal 2019#Play-offs om promotie/degradatie Tweede/Derde divisie|Play-offs om promotie/degradatie Tweede/derde divisie]] voor details over het verloop.}}
+
+{{Appendix}}
+{{Navigatie voetbalseizoenen Nederland Tweede divisie}}
+
+[[Categorie:Tweede divisie voetbal|2018/19]]
+[[Categorie:Nederlands competitievoetbal 2018/19]]

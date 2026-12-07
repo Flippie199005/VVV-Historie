@@ -1,0 +1,493 @@
+# bron: https://nl.wikipedia.org/wiki/Eredivisie_1986/87
+{{Infobox voetbal Nederland Eredivisie
+| Seizoen               = 1986/87
+| Kampioen              = [[PSV (voetbalclub)|PSV]]
+| Topscorer             = {{NL-VLAG}} [[Marco van Basten]]
+| aantal doelpunten     = 31
+| Gedegradeerd          = [[Excelsior Rotterdam|Excelsior]]<br />[[Go Ahead Eagles]]<br />[[SC Veendam]]
+| Aantal clubs          = 18
+| Degradatie naar       = [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
+| Europese kwalificatie = [[Europacup I (voetbal)|Europacup I]] 1x, [[Europacup II (voetbal)|Europacup II]] 1x, [[UEFA Cup]] 2x
+| Vorige editie         = Eredivisie 1985/86
+| Volgende editie       = Eredivisie 1987/88
+}}
+Het seizoen '''1986/87 van de [[Nederland]]se [[Eredivisie (mannenvoetbal)|Eredivisie]]''' was het 31ste seizoen waarin onder de [[KNVB]]-vlag een professionele Eredivisie werd gevoetbald.
+
+In het voorgaande jaar waren [[Heracles Almelo|SC Heracles '74]], [[N.E.C.]] en [[MVV Maastricht|MVV]] gedegradeerd. Hiervoor in de plaats kwamen [[PEC Zwolle|PEC Zwolle '82]], [[ADO Den Haag|FC Den Haag]] en debutant [[SC Veendam]].
+
+[[PSV (voetbalclub)|PSV]] werd voor het tweede jaar op rij landskampioen. [[Excelsior Rotterdam|Excelsior]], [[Go Ahead Eagles]] en [[SC Veendam]] degradeerden naar de [[Eerste divisie (voetbal Nederland)|Eerste divisie]]. Voor Go Ahead kwam daarmee een einde aan een onafgebroken verblijf van 23 seizoenen in de hoogste klasse.
+
+In juli 1986 werd de naam AZ'67 gewijzigd in [[AZ (voetbalclub)|AZ]].
+
+Kort voor de competitie besloot de KNVB in overleg met de clubs om het aantal teams in de Eredivisie terug te brengen naar zestien. De Centrale Spelers Raad en de spelersvakbond [[Vereniging van Contractspelers|VVCS]] waren het hier niet mee eens en daagden de KNVB voor de rechter. Deze stelde in een [[bodemprocedure]] in maart 1987 de voetbalbond in het ongelijk, waardoor de voorgestelde inkrimping van de baan was.
+
+De competitie werd afgesloten met een [[Nacompetitie (Nederlands voetbal)|nacompetitie]] om een plek in de [[UEFA Cup]]. Periodekampioenen waren [[PSV (voetbalclub)|PSV]], [[AFC Ajax|Ajax]] en [[Feyenoord]], maar deze waren door hun eindklassering in de reguliere competitie al verzekerd van Europees voetbal. De nacompetitie ging daarom tussen [[FC Utrecht]], [[Roda JC Kerkrade|Roda JC]], [[VVV-Venlo|VVV]] en [[FC Twente]]. Roda JC leek aanvankelijk de winnaar te worden, maar verloor de laatste twee wedstrijden. FC Utrecht pakte uiteindelijk de laatste prijs van het seizoen.
+
+== Teams ==
+<div style="font-size:90%; white-space:nowrap;clear:right">
+{{Positiekaart+|Nederland|caption=Eredivisie 1986/87|width=400|float=right|places=
+{{Positiekaart~|Nederland|lat=52.056082|lon=4.290225|label=[[ADO Den Haag|FC Den Haag]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.344444|lon=4.950000|label=[[AFC Ajax|Ajax]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.623889|lon=4.733333|label=[[AZ (voetbalclub)|AZ]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.701944|lon=5.331667|label=[[FC Den Bosch|FC Den Bosch '67]]|position=top}}
+{{Positiekaart~|Nederland|lat=53.226944|lon=6.580278|label=[[FC Groningen]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.410278|lon=4.648889|label=[[HFC Haarlem|FC Haarlem]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.206389|lon=6.902500|label=[[FC Twente|FC<br>Twente]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.078333|lon=5.145833|label=[[FC Utrecht]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.006389|lon=5.876944|label=[[Fortuna Sittard]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.260278|lon=6.172500|label=[[Go Ahead Eagles|GA<br>Eagles]]|position=left}}
+{{Positiekaart~|Nederland|lat=52.517222|lon=6.120278|label=[[PEC Zwolle|PEC Zwolle '82]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.441667|lon=5.466944|label=[[PSV (voetbalclub)|PSV]]|position=left}}
+{{Positiekaart~|Nederland|lat=50.860833|lon=6.038611|label=[[Roda JC Kerkrade|Roda JC]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.916667|lon=4.500000|label=Rotterdam|position=left}}
+{{Positiekaart~|Nederland|lat=53.108611|lon=6.864444|label=[[SC Veendam]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=51.351944|lon=6.179722|label=[[VVV-Venlo|VVV]]|position=top}}
+}}
+{{Positiekaart+|Rotterdam|caption=Voetbalclubs uit Rotterdam|width=300|float=right|places=
+{{Positiekaart~|Rotterdam|lat=51.916944|lon=4.520556|label=[[Excelsior Rotterdam|Excelsior]]|position=top}}
+{{Positiekaart~|Rotterdam|lat=51.893603|lon=4.522933|label=[[Feyenoord]]|position=bottom}}
+{{Positiekaart~|Rotterdam|lat=51.919444|lon=4.433333|label=[[Sparta Rotterdam]]|position=bottom}}
+}}
+</div>
+
+{| class="wikitable sortable" 
+! | Club
+!class="unsortable"| Plaats
+!class="unsortable"| Accommodatie
+! | Capaciteit
+! Trainer
+|-
+| [[ADO Den Haag|FC Den Haag]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Den Haag]]
+| [[Zuiderparkstadion]]
+| 11.000
+| {{NL-VLAG|15}} [[Pim van de Meent]]
+|-
+| [[AFC Ajax|Ajax]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Amsterdam]]
+| [[Stadion De Meer|De Meer]]
+| 29.500
+| {{NL-VLAG|15}} [[Johan Cruijff]]
+|-
+| [[AZ (voetbalclub)|AZ]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Alkmaar]]
+| [[Alkmaarderhout (stadion)|Alkmaarderhout]]
+| 8.914
+| {{NL-VLAG|15}} [[Han Berger]]
+|-
+| [[Excelsior Rotterdam|Excelsior]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Rotterdam]]
+| [[Stadion Woudestein|Woudestein]]
+| 11.000
+| {{NL-VLAG|15}} [[Henk Wullems]]
+|-
+| [[FC Den Bosch|FC Den Bosch '67]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [['s-Hertogenbosch]]
+| [[Stadion De Vliert|De Vliert]]
+| 25.000
+| {{NL-VLAG|15}} [[Theo de Jong (voetballer)|Theo de Jong]]
+|-
+| [[FC Groningen]]
+| {{NL-vlag|Groningen (provincie)|geenlink}} [[Groningen (stad)|Groningen]]
+| [[Stadion Oosterpark|Oosterpark]]
+| 21.000
+| {{NL-VLAG|15}} [[Rob Jacobs]]
+|-
+| [[HFC Haarlem|FC Haarlem]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Haarlem]]
+| [[Haarlemstadion|Jan Gijzenkade]]
+| 18.000
+| {{NL-VLAG|15}} [[Hans van Doorneveld]]
+|-
+| [[FC Twente]]
+| {{NL-vlag|Overijssel|geenlink}} [[Enschede]]
+| [[Stadion Het Diekman|Het Diekman]]
+| 18.000
+| {{NL-VLAG|15}} [[Theo Vonk]]
+|-
+| [[FC Utrecht]]
+| {{NL-vlag|Utrecht|geenlink}} [[Utrecht (stad)|Utrecht]]
+| [[Stadion Galgenwaard|Galgenwaard]]
+| 23.000
+| {{NL-VLAG|15}} [[Nol de Ruiter]]
+|-
+| [[Feyenoord]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Rotterdam]]
+| [[Stadion Feijenoord]]
+| 65.000
+| {{NL-VLAG|15}} [[Rinus Israël]]
+|-
+| [[Fortuna Sittard]]
+| {{NL-vlag|Limburg|geenlink}} [[Sittard]]
+| [[De Baandert (stadion)|De Baandert]]
+| 20.000
+| {{NL-VLAG|15}} [[Bert Jacobs (voetballer)|Bert Jacobs]]<br>{{NL-VLAG|15}} [[Han Berger]]
+|-
+| [[Go Ahead Eagles]]
+| {{NL-vlag|Overijssel|geenlink}} [[Deventer]]
+| [[De Adelaarshorst]]
+| 20.000
+| {{NL-VLAG|15}} [[Nico van Zoghel]]
+|-
+| [[PEC Zwolle|PEC Zwolle '82]]
+| {{NL-vlag|Overijssel|geenlink}} [[Zwolle]]
+| [[Oosterenkstadion]]
+| 15.000
+| {{NL-VLAG|15}} [[Co Adriaanse]]
+|-
+| [[PSV (voetbalclub)|PSV]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Eindhoven]]
+| [[Philips Stadion]]
+| 26.500
+| {{NL-VLAG|15}} [[Hans Kraay (1936-2017)|Hans Kraay]]<br>{{NL-VLAG|15}} [[Guus Hiddink]]
+|-
+| [[Roda JC Kerkrade|Roda JC]]
+| {{NL-vlag|Limburg|geenlink}} [[Kerkrade (plaats)|Kerkrade]]
+| [[Gemeentelijk Sportpark Kaalheide|Kaalheide]]
+| 25.000
+| {{NL-VLAG|15}} [[Rob Baan]]
+|-
+| [[SC Veendam]]
+| {{NL-vlag|Groningen (provincie)|geenlink}} [[Veendam (plaats)|Veendam]]
+| [[Sportpark De Langeleegte|De Langeleegte]]
+| 13.000
+| {{NL-VLAG|15}} [[Henk Nienhuis]]
+|-
+| [[Sparta Rotterdam]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Rotterdam]]
+| [[Spartastadion Het Kasteel|Het Kasteel]]
+| 32.000
+| {{WL-VLAG|15}} [[Barry Hughes]]
+|-
+| [[VVV-Venlo|VVV]]
+| {{NL-vlag|Limburg|geenlink}} [[Venlo (stad)|Venlo]]
+| [[Stadion de Koel|De Koel]]
+| 20.000
+| {{NL-VLAG|15}} [[Jan Reker]]
+|}
+
+== Eindstand ==
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+!width=36|{{afkorting|pos|positie}}
+!align=left width=130|club
+!width=31|{{afkorting|gs|aantal gespeelde wedstrijden}}
+!width=26|{{afkorting|w|aantal gewonnen wedstrijden}}
+!width=26|{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+!width=26|{{afkorting|v|aantal verloren wedstrijden}}
+!width=34|{{afkorting|pnt|totaal punten}}
+!width=31|{{afkorting|dv|aantal gemaakte doelpunten}}
+!width=31|{{afkorting|dt|aantal doelpunten tegen}}
+!width=31|{{afkorting|ds|doelsaldo}}
+|- style="background:#ACE1AF;"
+| 1. ||align=left| [[PSV (voetbalclub)|PSV]] + || 34 || 27 || 5 || 2 || '''59''' || 99 || 21 || 78
+|- style="background:#EEE8AA;"
+| 2. ||align=left| [[AFC Ajax|Ajax]] + || 34 || 25 || 3 || 6 || '''53''' || 92 || 30 || 62
+|- style="background:#81BEF7;"
+| 3. ||align=left| [[Feyenoord]] + || 34 || 15 || 12 || 7 || '''42''' || 73 || 43 || 30
+|- style="background:#B0E0E6;"
+| 4. ||align=left| [[Roda JC Kerkrade|Roda JC]] || 34 || 15 || 9 || 10 || '''39''' || 51 || 45 || 6
+|- style="background:#B0E0E6;"
+| 5. ||align=left| [[VVV-Venlo|VVV]] || 34 || 10 || 17 || 7 || '''37''' || 46 || 45 || 1
+|- style="background:#B0E0E6;"
+| 6. ||align=left| [[FC Utrecht]] + '''(O)''' || 34 || 15 || 6 || 13 || '''36''' || 62 || 56 || 6
+|- style="background:#B0E0E6;"
+| 7. ||align=left| [[FC Twente]] || 34 || 12 || 12 || 10 || '''36''' || 39 || 44 || -5
+|-
+| 8. ||align=left| [[Sparta Rotterdam]] || 34 || 11 || 12 || 11 || '''34''' || 52 || 48 || 4
+|-
+| 9. ||align=left| [[Fortuna Sittard]] || 34 || 10 || 12 || 12 || '''32''' || 47 || 49 || -2
+|-
+| 10. ||align=left| [[FC Den Bosch|FC Den Bosch '67]] || 34 || 10 || 12 || 12 || '''32''' || 43 || 52 || -9
+|-
+| 11. ||align=left| [[PEC Zwolle|PEC Zwolle '82]] || 34 || 10 || 11 || 13 || '''31''' || 61 || 57 || 4
+|-
+| 12. ||align=left| [[HFC Haarlem|FC Haarlem]] || 34 || 11 || 9 || 14 || '''31''' || 32 || 57 || -25
+|-
+| 13. ||align=left| [[FC Groningen]] || 34 || 9 || 12 || 13 || '''30''' || 43 || 43 || 0
+|- style="background:#EEE8AA;"
+| 14. ||align=left| [[ADO Den Haag|FC Den Haag]] || 34 || 8 || 12 || 14 || '''28''' || 46 || 64 || -18
+|-
+| 15. ||align=left| [[AZ (voetbalclub)|AZ]] || 34 || 7 || 13 || 14 || '''27''' || 31 || 57 || -26
+|- style="background:#FF8888;"
+| 16. ||align=left| [[Go Ahead Eagles]] || 34 || 5 || 13 || 16 || '''23''' || 23 || 48 || -25
+|- style="background:#FF8888;"
+| 17. ||align=left| [[SC Veendam]] || 34 || 4 || 15 || 15 || '''23''' || 37 || 67 || -30
+|- style="background:#FF8888;"
+| 18. ||align=left| [[Excelsior Rotterdam|Excelsior]] || 34 || 5 || 9 || 20 || '''19''' || 40 || 91 || -51
+|}
+
+=== Legenda ===
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#ACE1AF;"|
+| <small>Landskampioen, [[Europacup I 1987/88|Europacup I]]</small>
+|-
+| rowspan=2 style="background:#EEE8AA;"|
+| <small>[[Europacup II 1987/88|Europacup II]], als winnaar van de [[Europacup II 1986/87|Europacup II]] dit seizoen.</small>
+|-
+| <small>Verliezend finalist [[KNVB beker 1986/87|KNVB Beker]], [[Europacup II 1987/88|Europacup II]]</small>
+|-
+| style="background:#81BEF7;"|
+| <small>Eerste ronde [[UEFA Cup 1987/88|UEFA Cup]]</small>
+|-
+| style="background:#B0E0E6;"|
+| <small>[[Play-offs Nederlands voetbal 1987|Play-offs]] voor eerste ronde [[UEFA Cup 1987/88|UEFA Cup]]</small>
+|-
+| style="background:#FF8888;"|
+| <small>Degradatie naar de [[Eerste divisie 1987/88|Eerste divisie]]</small>
+|-
+| align="center"| +
+| <small>Periodekampioen</small>
+|-
+| align="center"| '''(O)'''
+| <small>Play-off winnaar</small>
+|}
+
+== Periodestanden ==
+
+=== Periode 1 ===
+Na de achtste speelronde (21 september) stond FC Den Bosch '67 aan kop met 13 punten. Ajax en PSV hadden allebei 11 punten, maar moesten nog een wedstrijd inhalen. Ajax had een beter doelsaldo dan PSV en beide ploegen hadden een beter doelsaldo dan Den Bosch, waardoor de Bosschenaren enkel periodekampioen konden worden als beide achtervolgers niet zouden winnen. Ajax slaagde er tegen Roda JC inderdaad niet in om te winnen, maar PSV versloeg thuis VVV en veroverde op die manier de eerste periodetitel.<ref>[https://zoeken.collectiezeeland.nl/issue/pzc/1986-09-25/edition/0/page/23 Provinciale Zeeuwse Courant], 25 september 1986</ref> De top-vijf van de eerste periode is hieronder aangegeven:
+
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+!width=36|{{afkorting|pos|positie}}
+!align=left width=130|club
+!width=31|{{afkorting|gs|aantal gespeelde wedstrijden}}
+!width=26|{{afkorting|w|aantal gewonnen wedstrijden}}
+!width=26|{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+!width=26|{{afkorting|v|aantal verloren wedstrijden}}
+!width=34|{{afkorting|pnt|totaal punten}}
+!width=31|{{afkorting|dv|aantal gemaakte doelpunten}}
+!width=31|{{afkorting|dt|aantal doelpunten tegen}}
+!width=31|{{afkorting|ds|doelsaldo}}
+|- style="background:#B0E0E6;"
+| 1. ||align=left| [[PSV (voetbalclub)|PSV]] || 8 || 6 || 1 || 1 || '''13''' || 18 || 6 || 12
+|-
+| 2. ||align=left| [[FC Den Bosch|FC Den Bosch '67]] || 8 || 5 || 3 || 0 || '''13''' || 10 || 3 || 7
+|-
+| 3. ||align=left| [[AFC Ajax|Ajax]] || 8 || 5 || 2 || 1 || '''12''' || 20 || 8 || 12
+|-
+| 4. ||align=left| [[Feyenoord]] || 8 || 4 || 3 || 1 || '''11''' || 20 || 11 || 9
+|-
+| 5. ||align=left| [[Sparta Rotterdam]] || 8 || 4 || 2 || 2 || '''10''' || 19 || 13 || 6
+|}
+
+=== Periode 2 ===
+De competitie was na november halverwege. Vijf wedstrijden moesten op dat moment nog worden ingehaald, maar dit had geen invloed op de periodestand: Ajax had alle wedstrijden in speelronde 9–17 gewonnen en kroonde zich daardoor zonder puntverlies tot periodekampioen. Ajax was desondanks geen koploper: PSV was de tweede periode begonnen met een remise tegen Feyenoord, maar had in het vervolg alles gewonnen. Ze stonden in punten gelijk met Ajax, maar de Eindhovenaren hadden een beter doelsaldo.
+
+Ajax was al voor de zeventiende speelronde zeker van de periodetitel: PSV kon (als winnaar van de eerste periode) namelijk geen aanspraak maken op nog een periodekampioenschap en het verschil met de overige ploegen was ruim genoeg.<ref>[https://zoeken.collectiezeeland.nl/issue/pzc/1986-12-01/edition/0/page/10 Provinciale Zeeuwse Courant], 1 december 1986</ref> De top-vijf van de tweede periode is hieronder aangegeven:<ref>De tussenstandstand van 1 december 1986 is aangevuld met Sparta Rotterdam–FC Den Haag (2-0) op 14 februari 1987, SC Veendam–Roda JC (0-3) op 8 april 1987 en Excelsior–FC Den Haag (0-2) dat werd uitgespeeld op 28 april 1987 (oorspronkelijk gespeeld op 9 november 1986, maar in de tweede helft gestaakt bij een 0-1 stand).</ref>
+
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+!width=36|{{afkorting|pos|positie}}
+!align=left width=130|club
+!width=31|{{afkorting|gs|aantal gespeelde wedstrijden}}
+!width=26|{{afkorting|w|aantal gewonnen wedstrijden}}
+!width=26|{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+!width=26|{{afkorting|v|aantal verloren wedstrijden}}
+!width=34|{{afkorting|pnt|totaal punten}}
+!width=31|{{afkorting|dv|aantal gemaakte doelpunten}}
+!width=31|{{afkorting|dt|aantal doelpunten tegen}}
+!width=31|{{afkorting|ds|doelsaldo}}
+|- style="background:#B0E0E6;"
+| 1. ||align=left| [[AFC Ajax|Ajax]] || 9 || 9 || 0 || 0 || '''18''' || 31 || 6 || 25
+|-
+| 2. ||align=left| [[PSV (voetbalclub)|PSV]] + || 9 || 8 || 1 || 0 || '''17''' || 36 || 5 || 31
+|-
+| 3. ||align=left| [[Roda JC Kerkrade|Roda JC]] || 9 || 4 || 3 || 2 || '''11''' || 17 || 11 || 6
+|-
+| 4. ||align=left| [[FC Twente]] || 9 || 4 || 3 || 2 || '''11''' || 9 || 9 || 0
+|-
+| 5. ||align=left| [[ADO Den Haag|FC Den Haag]] || 9 || 3 || 4 || 2 || '''10''' || 13 || 12 || 1
+|-
+|}
+
+=== Periode 3 ===
+De derde periode liep voor het grootste deel van december tot de eerste week van april (speelronde 18 t/m 25), maar nog niet alle speelrondes waren binnen die periode volledig afgewerkt. Ook in deze periode hadden PSV en Ajax het beste gepresteerd, maar zij konden geen aanspraak maken op de periodetitel. Deze ging dus naar de ploeg die als derde zou eindigen. De periodetitel werd officieus beslist op 5 mei, toen AZ (laagvlieger, maar nog ongeslagen in de periode) in het inhaalduel tegen PSV een 0-0 gelijkspel haalde. Hierdoor kwam de ploeg uit Alkmaar op twee punten van Feyenoord, maar met een veel slechter doelsaldo.<ref>[https://zoeken.collectiezeeland.nl/issue/pzc/1987-05-06/edition/0/page/15 Provinciale Zeeuwse Courant], 6 mei 1987</ref> Enkel als AZ twee weken daarna in het inhaalduel tegen FC Den Haag minstens dertien goals zou maken konden ze de Rotterdammers nog voorbij in de periodestand. Zo'n monsterzege bleef uit, het bleef bij een 2-2 remise.<ref>[https://zoeken.collectiezeeland.nl/issue/pzc/1987-05-18/edition/0/page/10?id=333345322 Provinciale Zeeuwse Courant], 18 mei 1987</ref> De top-vijf van de derde periode is hieronder aangegeven:
+
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+!width=36|{{afkorting|pos|positie}}
+!align=left width=130|club
+!width=31|{{afkorting|gs|aantal gespeelde wedstrijden}}
+!width=26|{{afkorting|w|aantal gewonnen wedstrijden}}
+!width=26|{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+!width=26|{{afkorting|v|aantal verloren wedstrijden}}
+!width=34|{{afkorting|pnt|totaal punten}}
+!width=31|{{afkorting|dv|aantal gemaakte doelpunten}}
+!width=31|{{afkorting|dt|aantal doelpunten tegen}}
+!width=31|{{afkorting|ds|doelsaldo}}
+|-
+| 1. ||align=left| [[PSV (voetbalclub)|PSV]] + || 8 || 6 || 2 || 0 || '''14''' || 16 || 1 || 15
+|-
+| 2. ||align=left| [[AFC Ajax|Ajax]] + || 8 || 6 || 1 || 1 || '''13''' || 20 || 2 || 18
+|- style="background:#B0E0E6;"
+| 3. ||align=left| [[Feyenoord]] || 8 || 5 || 1 || 2 || '''11''' || 21 || 7 || 14
+|-
+| 4. ||align=left| [[VVV-Venlo|VVV]] || 8 || 2 || 6 || 0 || '''10''' || 8 || 5 || 3
+|-
+| 5. ||align=left| [[AZ (voetbalclub)|AZ]] || 8 || 2 || 6 || 0 || '''10''' || 10 || 8 || 2
+|-
+|}
+
+=== Periode 4 ===
+In de laatste periode sloeg PSV het beslissende gat in de titelstrijd. De regerend kampioen verloor eind april weliswaar voor de tweede keer dit seizoen (2-0 op bezoek bij PEC Zwolle '82), maar concurrent Ajax leed vier nederlagen. De Amsterdammers kroonden zich in diezelfde periode wel tot winnaar van [[Europacup II 1986/87|de Europacup II]] en [[KNVB Beker 1986/87|de KNVB Beker]]. PSV eindigde in deze laatste periode bovenaan, maar konden als winnaar van de eerste periode niet nogmaals periodekampioen worden.
+
+Op de slotdag van de competitie maakten nog zes ploegen kans op de laatste periodetitel. Enkele ploegen hadden hun laatste wedstrijd al eerder gespeeld, waardoor er nog zes wedstrijden op het programma stonden. FC Utrecht had de beste papieren in de strijd om de periodetitel; zij stonden tweede achter PSV met 11 punten en een goed doelsaldo (+13). De meest kansrijke achtervolger was FC Haarlem, dat een punt minder had, maar een doelsaldo van slechts +1. Voor Utrecht was een gelijkspel op bezoek bij FC Den Bosch '67 dus normaliter voldoende om de periodetitel te behalen en dankzij een 0-1 overwinning slaagden ze daar ook in.<ref>[https://zoeken.collectiezeeland.nl/issue/pzc/1987-06-09/edition/0/page/14 Provinciale Zeeuwse Courant], 9 juni 1987</ref>
+
+Omdat de eerdere periodekampioenen (PSV, Ajax en Feyenoord) zich rechtstreeks kwalificeerden voor Europees voetbal, werden de overige deelnemers aan de nacompetitie bepaald op basis van de competitiestand: Roda JC (vierde), VVV (vijfde) en FC Twente (zevende) kwalificeerden zich op die manier voor het competitietoetje. Voor Utrecht bleek de winstpartij op de slotdag uiteindelijk cruciaal: indien ze deze wedstrijd hadden verloren, dan was de periodetitel naar Haarlem gegaan en dan waren de Domstedelingen in de eindstand achter Twente geëindigd. De top-vijf van de vierde periode is hieronder aangegeven:
+
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+!width=36|{{afkorting|pos|positie}}
+!align=left width=130|club
+!width=31|{{afkorting|gs|aantal gespeelde wedstrijden}}
+!width=26|{{afkorting|w|aantal gewonnen wedstrijden}}
+!width=26|{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+!width=26|{{afkorting|v|aantal verloren wedstrijden}}
+!width=34|{{afkorting|pnt|totaal punten}}
+!width=31|{{afkorting|dv|aantal gemaakte doelpunten}}
+!width=31|{{afkorting|dt|aantal doelpunten tegen}}
+!width=31|{{afkorting|ds|doelsaldo}}
+|-
+| 1. ||align=left| [[PSV (voetbalclub)|PSV]] + || 9 || 7 || 1 || 1 || '''15''' || 29 || 9 || 20
+|- style="background:#B0E0E6;"
+| 2. ||align=left| [[FC Utrecht]] || 9 || 6 || 1 || 2 || '''13''' || 23 || 9 || 14
+|-
+| 3. ||align=left| [[HFC Haarlem|FC Haarlem]] || 9 || 5 || 2 || 2 || '''12''' || 13 || 11 || 2
+|-
+| 4. ||align=left| [[Feyenoord]] + || 9 || 3 || 5 || 1 || '''11''' || 20 || 11 || 9
+|-
+| 5. ||align=left| [[VVV-Venlo|VVV]] || 9 || 3 || 5 || 1 || '''11''' || 18 || 12 || 6
+|-
+|}
+ 
+== Uitslagen ==
+{{Zie hoofdartikel|Eredivisie 1986/87/Wedstrijden}}
+
+{| cellspacing="0" cellpadding="3" style="background-color: #EEEEEE; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width=180|Thuis (beneden) / Uit (rechts)
+! width=35|[[AFC Ajax|AJA]]
+! width=35|[[AZ (voetbalclub)|AZ]]
+! width=35|[[FC Den Bosch|DBO]]
+! width=35|[[Excelsior Rotterdam|EXC]]
+! width=35|[[Feyenoord|FEY]]
+! width=35|[[Fortuna Sittard|FSI]]
+! width=35|[[Go Ahead Eagles|GAE]]
+! width=35|[[FC Groningen|GRO]]
+! width=35|[[ADO Den Haag|DHA]]
+! width=35|[[HFC Haarlem|HFC]]
+! width=35|[[PEC Zwolle|PEC]]
+! width=35|[[PSV (voetbalclub)|PSV]]
+! width=35|[[Roda JC Kerkrade|RJC]]
+! width=35|[[Sparta Rotterdam|SPA]]
+! width=35|[[FC Twente|TWE]]
+! width=35|[[FC Utrecht|UTR]]
+! width=35|[[SC Veendam|VEE]]
+! width=35|[[VVV-Venlo|VVV]]
+|-
+|align=right|'''[[AFC Ajax|Ajax]]'''||bgcolor="#999999"| ||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#FFCCCC"|1 – 3||bgcolor="#C0F0D0"|6 – 2||bgcolor="#C0F0D0"|3 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|2 – 3||bgcolor="#C0F0D0"|6 – 0||bgcolor="#C0F0D0"|5 – 2||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|4 – 0
+|-
+|align=right|'''[[AZ (voetbalclub)|AZ]]'''||bgcolor="#FFCCCC"|1 – 6||bgcolor="#999999"| ||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|0 – 4||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|0 – 1||bgcolor="#FFCCCC"|1 – 3||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|2 – 1
+|-
+|align=right|'''[[FC Den Bosch|FC Den Bosch '67]]'''||bgcolor="#FFCCCC"|1 – 4||bgcolor="#BBEBFF"|2 – 2||bgcolor="#999999"| ||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|3 – 1||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|5 – 2||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#FFCCCC"|1 – 3||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[Excelsior Rotterdam|Excelsior]]'''||bgcolor="#FFCCCC"|0 – 2||bgcolor="#FFCCCC"|2 – 3||bgcolor="#FFCCCC"|1 – 2||bgcolor="#999999"| ||bgcolor="#FFCCCC"|1 – 6||bgcolor="#C0F0D0"|3 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|2 – 3||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|2 – 4||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|1 – 2
+|-
+|align=right|'''[[Feyenoord]]'''||bgcolor="#FFCCCC"|2 – 3||bgcolor="#C0F0D0"|8 – 0||bgcolor="#C0F0D0"|3 – 2||bgcolor="#C0F0D0"|5 – 1||bgcolor="#999999"| ||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|3 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 2||bgcolor="#C0F0D0"|3 – 2||bgcolor="#C0F0D0"|5 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 2||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[Fortuna Sittard]]'''||bgcolor="#FFCCCC"|1 – 3||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|5 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#999999"| ||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|4 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|2 – 5||bgcolor="#FFCCCC"|0 – 1||bgcolor="#FFCCCC"|0 – 2||bgcolor="#C0F0D0"|3 – 2||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0
+|-
+|align=right|'''[[Go Ahead Eagles]]'''||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|2 – 0||bgcolor="#FFCCCC"|1 – 2||bgcolor="#FFCCCC"|0 – 3||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|0 – 3||bgcolor="#FFCCCC"|0 – 2||bgcolor="#FFCCCC"|0 – 3||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[FC Groningen]]'''||bgcolor="#FFCCCC"|0 – 3||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|6 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#FFCCCC"|0 – 2||bgcolor="#FFCCCC"|1 – 4||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|4 – 2||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0
+|-
+|align=right|'''[[ADO Den Haag|FC Den Haag]]'''||bgcolor="#FFCCCC"|0 – 2||bgcolor="#C0F0D0"|2 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|5 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|0 – 4||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#999999"| ||bgcolor="#C0F0D0"|4 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|2 – 6||bgcolor="#C0F0D0"|2 – 0||bgcolor="#FFCCCC"|1 – 3||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|3 – 2||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[HFC Haarlem|FC Haarlem]]'''||bgcolor="#FFCCCC"|0 – 3||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|1 – 3||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 2||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#999999"| ||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|0 – 3||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|0 – 3||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|2 – 0
+|-
+|align=right|'''[[PEC Zwolle|PEC Zwolle '82]]'''||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|3 – 1||bgcolor="#FFCCCC"|0 – 1||bgcolor="#FFCCCC"|2 – 3||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|4 – 0||bgcolor="#999999"| ||bgcolor="#C0F0D0"|2 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|0 – 1||bgcolor="#FFCCCC"|2 – 4||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[PSV (voetbalclub)|PSV]]'''||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|6 – 1||bgcolor="#C0F0D0"|7 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|6 – 1||bgcolor="#C0F0D0"|7 – 3||bgcolor="#C0F0D0"|5 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#999999"| ||bgcolor="#C0F0D0"|3 – 0||bgcolor="#C0F0D0"|3 – 1||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|5 – 0||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|3 – 0
+|-
+|align=right|'''[[Roda JC Kerkrade|Roda JC]]'''||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#FFCCCC"|0 – 4||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|4 – 0||bgcolor="#C0F0D0"|3 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|2 – 5||bgcolor="#FFCCCC"|0 – 4||bgcolor="#999999"| ||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[Sparta Rotterdam]]'''||bgcolor="#FFCCCC"|2 – 6||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|1 – 2||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#999999"| ||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|3 – 3||bgcolor="#C0F0D0"|4 – 0
+|-
+|align=right|'''[[FC Twente]]'''||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#FFCCCC"|0 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|2 – 3||bgcolor="#BBEBFF"|2 – 2||bgcolor="#FFCCCC"|0 – 3||bgcolor="#FFCCCC"|2 – 3||bgcolor="#C0F0D0"|3 – 2||bgcolor="#999999"| ||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|0 – 0
+|-
+|align=right|'''[[FC Utrecht]]'''||bgcolor="#C0F0D0"|2 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|5 – 3||bgcolor="#C0F0D0"|4 – 2||bgcolor="#C0F0D0"|4 – 1||bgcolor="#C0F0D0"|2 – 0||bgcolor="#C0F0D0"|1 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|2 – 1||bgcolor="#C0F0D0"|3 – 2||bgcolor="#FFCCCC"|1 – 4||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|3 – 0||bgcolor="#FFCCCC"|1 – 2||bgcolor="#999999"| ||bgcolor="#C0F0D0"|7 – 1||bgcolor="#FFCCCC"|1 – 2
+|-
+|align=right|'''[[SC Veendam]]'''||bgcolor="#FFCCCC"|0 – 1||bgcolor="#C0F0D0"|3 – 1||bgcolor="#FFCCCC"|1 – 2||bgcolor="#FFCCCC"|2 – 3||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|2 – 2||bgcolor="#C0F0D0"|3 – 2||bgcolor="#FFCCCC"|2 – 3||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|1 – 4||bgcolor="#FFCCCC"|0 – 3||bgcolor="#FFCCCC"|0 – 3||bgcolor="#BBEBFF"|1 – 1||bgcolor="#FFCCCC"|0 – 2||bgcolor="#BBEBFF"|2 – 2||bgcolor="#999999"| ||bgcolor="#BBEBFF"|1 – 1
+|-
+|align=right|'''[[VVV-Venlo|VVV]]'''||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|2 – 2||bgcolor="#BBEBFF"|0 – 0||bgcolor="#C0F0D0"|6 – 2||bgcolor="#C0F0D0"|3 – 0||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|1 – 0||bgcolor="#C0F0D0"|4 – 2||bgcolor="#FFCCCC"|1 – 2||bgcolor="#C0F0D0"|3 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|0 – 0||bgcolor="#FFCCCC"|0 – 4||bgcolor="#BBEBFF"|1 – 1||bgcolor="#BBEBFF"|1 – 1||bgcolor="#C0F0D0"|3 – 2||bgcolor="#C0F0D0"|4 – 2||bgcolor="#999999"| 
+|}
+
+== Nacompetitie voor de [[UEFA Cup 1987/88|UEFA Cup]] ==
+{{Zie ook|Zie '''''[[Play-offs Nederlands voetbal 1987]]''''' voor het hoofdartikel over dit onderwerp.}}
+
+=== Eindstand/Uitslagen ===
+{{#invoke:Sports table|main|style=WDL|show_matches=yes|matches_style=FBR
+|source=rsssf.com
+|update=complete
+|solid_cell=grey
+|winpoints=2
+|res_col_header=Q
+|result1=Q |col_Q=#81BEF7 |text_Q=Eerste ronde [[UEFA Cup 1987/88|UEFA Cup]]
+|team_order=UTR, TWE, ROD, VVV
+|name_ROD=[[Roda JC Kerkrade|Roda JC]]
+|win_ROD=2 |draw_ROD=2 |loss_ROD=2 |gf_ROD=10 |ga_ROD=10
+|match_ROD_TWE=1 – 3 |match_ROD_UTR=2 – 0 |match_ROD_VVV=1 – 1
+|name_TWE=[[FC Twente]]
+|win_TWE=2 |draw_TWE=2 |loss_TWE=2 |gf_TWE=7 |ga_TWE=6
+|match_TWE_ROD=1 – 1 |match_TWE_UTR=1 – 1 |match_TWE_VVV=1 – 2
+|name_UTR =[[FC Utrecht]]
+|win_UTR =3 |draw_UTR =2 |loss_UTR =1 |gf_UTR =11 |ga_UTR =7 |status_UTR=O
+|match_UTR_ROD=4 – 2 |match_UTR_TWE=1 – 0 |match_UTR_VVV=3 – 0
+|name_VVV =[[VVV-Venlo|VVV]]
+|win_VVV =1 |draw_VVV =2 |loss_VVV =3 |gf_VVV =6 |ga_VVV =11
+|match_VVV_ROD=1 – 3 |match_VVV_TWE=0 – 1 |match_VVV_UTR=2 – 2 
+}}
+
+== Topscorers ==
+{| class="wikitable"
+|- valign=top
+! align=center | #
+! align=center | Naam
+! align=center | Club
+! align=center | {{goal}}
+|- valign=top
+| {{0}}1. || {{NL-VLAG|15}} [[Marco van Basten]] || [[AFC Ajax|Ajax]] || 31
+|- valign=top
+| {{0}}2. || {{NL-VLAG|15}} [[Erik Willaarts]] || [[FC Utrecht]] || 25
+|- valign=top
+| {{0}}3. || {{NL-VLAG|15}} [[John Bosman]] || [[AFC Ajax|Ajax]] || 23
+|- valign=top
+| rowspan=2| {{0}}4. || {{NL-VLAG|15}} [[Ruud Gullit]] || [[PSV (voetbalclub)|PSV]] || 22
+|- valign=top
+| {{NL-VLAG|15}} [[Foeke Booy]] || [[PEC Zwolle|PEC Zwolle '82]] || 22
+|- valign=top
+| {{0}}6. || {{NL-VLAG|15}} [[René van der Gijp]] || [[PSV (voetbalclub)|PSV]] || 20
+|- valign=top
+| {{0}}7. || {{NL-VLAG|15}} [[Henny Meijer]] || [[Roda JC Kerkrade|Roda JC]] || 19
+|- valign=top
+| {{0}}8. || {{NL-VLAG|15}} [[Piet Keur]] || [[HFC Haarlem|FC Haarlem]] || 18
+|- valign=top
+| rowspan=3| {{0}}9. || {{NL-VLAG|15}} [[Jurrie Koolhof]] || [[PSV (voetbalclub)|PSV]] || 17
+|- valign=top
+| {{NL-VLAG|15}} [[Hans Gillhaus]] || [[FC Den Bosch|FC Den Bosch '67]] || 17
+|- valign=top
+| {{NL-VLAG|15}} [[Cees Schapendonk]] || [[Excelsior Rotterdam|Excelsior]] || 17
+|}
+
+== Externe links ==
+* [http://www.eredivisie.nl Eredivisie]
+* [http://www.knvb.nl KNVB]
+
+{{Appendix}}
+
+{{Navigatie Eredivisie 1986/87}}
+{{Navigatie voetbal Nederland}}
+{{Navigatie voetbalseizoenen Nederland}}
+
+[[Categorie:Eredivisie (mannenvoetbal)]]
+[[Categorie:Competitievoetbal 1986/87]]

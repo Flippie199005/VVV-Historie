@@ -1,0 +1,292 @@
+# bron: https://nl.wikipedia.org/wiki/Eerste_divisie_1963/64
+{{Infobox voetbal Nederland Eerste divisie
+| Seizoen               = 1963/64
+| Kampioen              = [[RKSV Sittardia|Sittardia]]
+| Topscorer             = {{NL-VLAG|15}} [[Henk Leusink]] (28)
+| Gepromoveerd          = [[RKSV Sittardia|Sittardia]]<br>[[Telstar (voetbalclub)|Telstar]]
+| Aantal clubs          = 16
+| Vorige editie         = Eerste divisie 1962/63
+| Volgende editie       = Eerste divisie 1964/65
+}}
+Het '''seizoen 1963/64 van de Nederlandse Eerste divisie''' had [[RKSV Sittardia|Sittardia]] als kampioen. De club uit [[Sittard]] promoveerde daarmee samen met [[Telstar (voetbalclub)|Telstar]] naar de [[Eredivisie (mannenvoetbal)|Eredivisie]].
+
+==Eerste divisie==
+===Deelnemende teams===
+<div style="font-size:90%; white-space:nowrap;clear:right">
+{{Positiekaart+|Nederland|caption=Eerste divisie 1963/64|width=400|float=right|places=
+{{Positiekaart~|Nederland|lat=51.701944|lon=5.331667|label=[[BVV ('s-Hertogenbosch)|BVV]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.027138|lon=4.365144|label=[[DHC Delft|DHC]]|position=right}}
+{{Positiekaart~|Nederland|lat=52.402204|lon=4.919735|label=[[De Volewijckers]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.411667|lon=5.479444|label=[[FC Eindhoven|Eindhoven]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.120850|lon=5.067431|label=[[USV Elinkwijk|Elinkwijk]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.228611|lon=6.880833|label=[[Enschedese Boys]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.541799|lon=4.481690|label=[[RBC (voetbalclub)|RBC]]|position=left}}
+{{Positiekaart~|Nederland|lat=51.916667|lon=4.500000|label=Rotterdam|position=left}}
+{{Positiekaart~|Nederland|lat=52.083914|lon=4.268311|label=[[Holland Sport (voetbalclub)|SHS]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.002491|lon=5.873317|label=[[RKSV Sittardia|Sittardia]]|position=top}}
+{{Positiekaart~|Nederland|lat=52.455000|lon=4.635000|label=[[Telstar (voetbalclub)|Telstar]]|position=left}}
+{{Positiekaart~|Nederland|lat=53.108611|lon=6.864444|label=[[SC Veendam|Veendam]]|position=bottom}}
+{{Positiekaart~|Nederland|lat=52.072734|lon=5.145409|label=[[Velox (Utrecht)|Velox]]|position=right}}
+{{Positiekaart~|Nederland|lat=51.349278|lon=6.183611|label=[[VVV-Venlo|VVV]]|position=top}}
+{{Positiekaart~|Nederland|lat=51.542778|lon=5.066944|label=[[Willem II (voetbalclub)|Willem II]]|position=bottom}}
+}}
+{{Positiekaart+|Rotterdam|caption=Voetbalclubs uit Rotterdam|width=300|float=right|places=
+{{Positiekaart~|Rotterdam|lat=51.916944|lon=4.520556|label=[[Excelsior Rotterdam|Excelsior]]|position=right}}
+{{Positiekaart~|Rotterdam|lat=51.916149|lon=4.327248|label=[[Fortuna (Vlaardingen)|Fortuna]]|position=left}}
+}}
+</div>
+
+{| class="wikitable sortable" 
+! | Club
+!class="unsortable"| Plaats
+!class="unsortable"| Accommodatie
+! | Capaciteit
+! Trainer
+|-
+| [[BVV ('s-Hertogenbosch)|BVV]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [['s-Hertogenbosch]]
+| [[Stadion De Vliert|De Vliert]]
+| 25.000
+| {{AT-1804-VLAG|15}} [[Franz Rybicki]] (tot 10 november)<br>{{NL-VLAG|15}} [[Piet Schuijt]]
+|-
+| [[DHC Delft|DHC]]
+| {{NL-vlag|Zuid-Holland|geenlink}}  [[Delft]]
+| [[Gemeentelijk Sportpark Brasserskade|Brasserskade]]
+| 18.000
+| {{NL-VLAG|15}} [[Rinus Loof]]
+|-
+| [[De Volewijckers]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Amsterdam]]
+| [[Sportpark Buiksloterbanne|Buiksloterbanne]]
+| 12.500
+| {{NL-VLAG|15}} [[Jan van Asten]]
+|-
+| [[FC Eindhoven|Eindhoven]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Eindhoven]]
+| [[Jan Louwers Stadion|Aalsterweg]]
+| 27.000
+| {{NL-VLAG|15}} [[Jacques de Wit]]
+|-
+| [[USV Elinkwijk|Elinkwijk]]
+| {{NL-vlag|Utrecht (provincie)|geenlink}} [[Utrecht (stad)|Utrecht]]
+| [[Sportterrein aan de Amsterdamsestraatweg|Amsterdamsestraatweg]]
+| 13.000
+| {{NL-VLAG|15}} [[Joop de Busser]]
+|-
+| [[Enschedese Boys]]
+| {{NL-vlag|Overijssel|geenlink}} [[Enschede]]
+| [[G.J. van Heekpark|Heekpark]]
+| 25.000
+| {{YUCS-1943-VLAG|15}} [[Jovan Jovanović]]
+|-
+| [[Excelsior Rotterdam|Excelsior]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Rotterdam]]
+| [[Stadion Woudestein|Woudestein]]
+| 11.000
+| {{NL-VLAG|15}} [[Rinus Smits]]
+|-
+| [[Fortuna (Vlaardingen)|Fortuna]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Vlaardingen]]
+| [[Sportterrein aan de Floreslaan|Floreslaan]]
+| 12.000
+| {{NL-VLAG|15}} [[Rinus Gosens]]
+|-
+| [[RBC (voetbalclub)|RBC]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Roosendaal]]
+| [[Sportpark De Luiten|De Luiten]]
+| 5.900
+| {{NL-VLAG|15}} [[Rinus Gillisse]]
+|-
+| [[Holland Sport (voetbalclub)|SHS]]
+| {{NL-vlag|Zuid-Holland|geenlink}} [[Den Haag]]
+| [[Sportpark Houtrust|Houtrust]]
+| 25.000
+| {{EN-VLAG|15}} [[Denis Neville]]
+|-
+| [[RKSV Sittardia|Sittardia]]
+| {{NL-vlag|Limburg|geenlink}} [[Sittard]]
+| [[Sittardia-terrein aan de Baandert|Sittardia-terrein]]
+| 17.000
+| {{NL-VLAG|15}} [[Frans Debruijn]]
+|-
+| [[Telstar (voetbalclub)|Telstar]]
+| {{NL-vlag|Noord-Holland|geenlink}} [[Velsen]]-[[IJmuiden]]
+| [[Sportpark Schoonenberg|Schoonenberg]]
+| 18.000
+| {{NL-VLAG|15}} [[Toon van den Enden]]
+|-
+| [[SC Veendam|Veendam]]
+| {{NL-vlag|Groningen (provincie)|geenlink}} [[Veendam (plaats)|Veendam]]
+| [[Sportpark De Langeleegte|De Langeleegte]]
+| 13.000
+| {{NL-VLAG|15}} [[Otto Bonsema]]
+|-
+| [[Velox (Utrecht)|Velox]]
+| {{NL-vlag|Utrecht (provincie)|geenlink}} [[Utrecht (stad)|Utrecht]]
+| [[Sportterrein aan de Koningsweg|Koningsweg]]
+| 6.750
+| {{NL-VLAG|15}} [[Daan van Beek]]
+|-
+| [[VVV-Venlo|VVV]]
+| {{NL-vlag|Limburg|geenlink}} [[Venlo (stad)|Venlo]]
+| [[Stadion De Kraal|De Kraal]]
+| 17.500
+| {{DE-VLAG|15}} [[Fritz Kleinheuer]]
+|-
+| [[Willem II (voetbalclub)|Willem II]]
+| {{NL-vlag|Noord-Brabant|geenlink}} [[Tilburg]]
+| [[Koning Willem II Stadion|Gemeentelijk Sportpark]]
+| 20.000
+| {{NL-VLAG|15}} [[Jaap van der Leck]]
+|}
+
+=== Eindstand ===
+{| class="wikitable sortable" cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center; border:1px solid #aaa;"
+!width=36|{{afkorting|pos|positie}}
+!align=left width=130|club
+!width=31|{{afkorting|gs|aantal gespeelde wedstrijden}}
+!width=26|{{afkorting|w|aantal gewonnen wedstrijden}}
+!width=26|{{afkorting|g|aantal gelijk gespeelde wedstrijden}}
+!width=26|{{afkorting|v|aantal verloren wedstrijden}}
+!width=34|{{afkorting|pnt|totaal punten}}
+!width=31|{{afkorting|dv|aantal gemaakte doelpunten}}
+!width=31|{{afkorting|dt|aantal doelpunten tegen}}
+!width=31|{{afkorting|ds|doelsaldo}}
+|- style="background:#C0F0C0;"
+| 1. ||align=left| [[RKSV Sittardia|Sittardia]] || 30 || 20 || 4 || 6 || '''44''' || 72 || 31 || 41
+|- style="background:#C0F0C0;"
+| 2. ||align=left| [[Telstar (voetbalclub)|Telstar]] || 30 || 16 || 7 || 7 || '''39''' || 44 || 24 || 20
+|-
+| 3. ||align=left| [[Holland Sport (voetbalclub)|SHS]] || 30 || 16 || 6 || 8 || '''38''' || 58 || 42 || 16
+|-
+| 4. ||align=left| [[FC Eindhoven|Eindhoven]] || 30 || 16 || 4 || 10 || '''36''' || 62 || 42 || 20
+|-
+| 5. ||align=left| [[Velox (Utrecht)|Velox]] || 30 || 13 || 10 || 7 || '''36''' || 49 || 42 || 7
+|-
+| 6. ||align=left| [[De Volewijckers]] || 30 || 14 || 7 || 9 || '''35''' || 54 || 41 || 13
+|-
+| 7. ||align=left| [[USV Elinkwijk|Elinkwijk]] || 30 || 13 || 8 || 9 || '''34''' || 60 || 52 || 8
+|-
+| 8. ||align=left| [[DHC Delft|DHC]] || 30 || 11 || 11 || 8 || '''33''' || 51 || 51 || 0
+|-
+| 9. ||align=left| [[Excelsior Rotterdam|Excelsior]] || 30 || 11 || 10 || 9 || '''32''' || 48 || 51 || -3
+|-
+| 10. ||align=left| [[Willem II (voetbalclub)|Willem II]] || 30 || 13 || 5 || 12 || '''31''' || 72 || 55 || 17
+|-
+| 11. ||align=left| [[RBC (voetbalclub)|RBC]] || 30 || 8 || 10 || 12 || '''26''' || 41 || 38 || 3
+|-
+| 12. ||align=left| [[SC Veendam|Veendam]] || 30 || 10 || 6 || 14 || '''26''' || 47 || 59 || -12
+|-
+| 13. ||align=left| [[Enschedese Boys]] || 30 || 9 || 5 || 16 || '''23''' || 59 || 77 || -18
+|-
+| 14. ||align=left| [[VVV-Venlo|VVV]] || 30 || 7 || 9 || 14 || '''23''' || 38 || 66 || -28
+|- style="background:#FF8888;"
+| 15. ||align=left| [[Fortuna (Vlaardingen)|Fortuna]] || 30 || 5 || 4 || 21 || '''14''' || 25 || 60 || -35
+|- style="background:#FF8888;"
+| 16. ||align=left| [[BVV ('s-Hertogenbosch)|BVV]] || 30 || 3 || 4 || 23 || '''10''' || 27 || 76 || -49
+|}
+
+====Legenda====
+{| class="wikitable"
+!Kleur
+!Kwalificatie voor
+|-
+| style="background:#C0F0C0;"|
+| <small>Promotie naar de [[Eredivisie 1964/65|Eredivisie]]</small>
+|-
+| style="background:#FF8888;"|
+| <small>Degradatie naar de [[Tweede divisie 1964/65|Tweede divisie]]</small>
+|}
+
+=== Uitslagen ===
+{{Zie hoofdartikel|Eerste divisie 1963/64/Wedstrijden}}
+
+{| cellspacing="0" cellpadding="3" style="background-color: #f9f9f9; font-size: 90%; text-align: center" class="wikitable"
+|-
+! width=120|
+! width=30|[[BVV ('s-Hertogenbosch)|BVV]]
+! width=30|[[DHC Delft|DHC]]
+! width=30|[[FC Eindhoven|EVV]]
+! width=30|[[USV Elinkwijk|ELI]]
+! width=30|[[Enschedese Boys|ENB]]
+! width=30|[[Excelsior Rotterdam|EXC]]
+! width=30|[[Fortuna (Vlaardingen)|FVL]]
+! width=30|[[RBC (voetbalclub)|RBC]]
+! width=30|[[Holland Sport (voetbalclub)|SHS]]
+! width=30|[[RKSV Sittardia|SIT]]
+! width=30|[[Telstar (voetbalclub)|TEL]]
+! width=30|[[SC Veendam|VEE]]
+! width=30|[[Velox (Utrecht)|VLX]]
+! width=30|[[De Volewijckers|VWK]]
+! width=30|[[VVV-Venlo|VVV]]
+! width=30|[[Willem II (voetbalclub)|WIL]]
+|-
+|align=right|'''[[BVV ('s-Hertogenbosch)|BVV]]'''||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#FFCCCC"| 2 – 5 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 
+|-
+|align=right|'''[[DHC Delft|DHC]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 3 – 6 
+|-
+|align=right|'''[[FC Eindhoven|Eindhoven]]'''||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 5 – 4 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 4 – 3 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| {{nowrap|10 – 1}} ||bgcolor="#C0F0D0"| 3 – 0 
+|-
+|align=right|'''[[USV Elinkwijk|Elinkwijk]]'''||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#BBEBFF"| 3 – 3 
+|-
+|align=right|'''[[Enschedese Boys]]'''||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 5 ||bgcolor="#FFCCCC"| 2 – 4 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 3 – 4 ||bgcolor="#C0F0D0"| 8 – 0 ||bgcolor="#FFCCCC"| 0 – 7 
+|-
+|align=right|'''[[Excelsior Rotterdam|Excelsior]]'''||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 1 – 6 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 1 
+|-
+|align=right|'''[[Fortuna (Vlaardingen)|Fortuna]]'''||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 0 – 2 
+|-
+|align=right|'''[[RBC (voetbalclub)|RBC]]'''||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 6 – 2 
+|-
+|align=right|'''[[Holland Sport (voetbalclub)|SHS]]'''||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#BBEBFF"| 3 – 3 
+|-
+|align=right|'''[[RKSV Sittardia|Sittardia]]'''||bgcolor="#C0F0D0"| 6 – 2 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 6 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 1 
+|-
+|align=right|'''[[Telstar (voetbalclub)|Telstar]]'''||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 3 – 1 
+|-
+|align=right|'''[[SC Veendam|Veendam]]'''||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#FFCCCC"| 3 – 4 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 2 – 3 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 0 – 3 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#FFCCCC"| 2 – 3 
+|-
+|align=right|'''[[Velox (Utrecht)|Velox]]'''||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 5 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#808080"| ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 1 – 0 
+|-
+|align=right|'''[[De Volewijckers]]'''||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#BBEBFF"| 3 – 3 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 4 – 6 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 2 – 0 ||bgcolor="#C0F0D0"| 3 – 1 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#808080"| ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#C0F0D0"| 1 – 0 
+|-
+|align=right|'''[[VVV-Venlo|VVV]]'''||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 0 – 0 ||bgcolor="#C0F0D0"| 6 – 2 ||bgcolor="#FFCCCC"| 1 – 4 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 1 – 0 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#BBEBFF"| 1 – 1 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#FFCCCC"| 0 – 4 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#808080"| ||bgcolor="#FFCCCC"| 3 – 6 
+|-
+|align=right|'''[[Willem II (voetbalclub)|Willem II]]'''||bgcolor="#C0F0D0"| 4 – 0 ||bgcolor="#C0F0D0"| 5 – 0 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 4 – 1 ||bgcolor="#FFCCCC"| 1 – 2 ||bgcolor="#C0F0D0"| 2 – 1 ||bgcolor="#FFCCCC"| 0 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#FFCCCC"| 1 – 3 ||bgcolor="#FFCCCC"| 0 – 2 ||bgcolor="#C0F0D0"| 3 – 0 ||bgcolor="#C0F0D0"| 5 – 1 ||bgcolor="#BBEBFF"| 2 – 2 ||bgcolor="#C0F0D0"| 3 – 2 ||bgcolor="#808080"| 
+|}
+
+==Topscorers==
+{| class="wikitable" style="width:40%; font-size:85%;"
+|- valign=top
+! align=center | #
+! align=center | Naam
+! align=center | Club
+! align=center | {{goal}}
+|- valign=top
+| 1. || {{NL-VLAG|15}} [[Henk Leusink]] || [[Enschedese Boys]] || 28
+|- valign=top
+| 2. || {{NL-VLAG|15}} [[Piet Boogaard]] || [[De Volewijckers]] || 22
+|- valign=top
+| 3. || {{NL-VLAG|15}} [[Willy Dullens]] || [[RKSV Sittardia|Sittardia]] || 18
+|- valign=top
+| || {{NL-VLAG|15}} [[Frans Guns]] || [[RKSV Sittardia|Sittardia]] || 18
+|- valign=top
+| 5. || {{NL-VLAG|15}} [[Chris Geutjes]] || [[USV Elinkwijk|Elinkwijk]] || 17
+|- valign=top
+| || {{NL-VLAG|15}} [[Leen de Visser]] || [[Holland Sport (voetbalclub)|SHS]] || 17
+|- valign=top
+| 7. || {{NL-VLAG|15}} [[Frits Louer]] || [[Willem II (voetbalclub)|Willem II]] || 16
+|- valign=top
+| 8. || {{NL-VLAG|15}} [[Toon Meerman]] || [[Excelsior Rotterdam|Excelsior]] || 15
+|- valign=top
+| || {{NL-VLAG|15}} [[Willem van Hanegem]] || [[Velox (Utrecht)|Velox]] || 15
+|- valign=top
+| || {{NL-VLAG|15}} [[Gerard Désar]] || [[RBC (voetbalclub)|RBC]] || 15
+|- valign=top
+| || {{NL-VLAG|15}} [[Arie de Oude]] || [[VVV-Venlo|VVV]] || 15
+|}
+
+{{Navigatie Eerste divisie 1963/64}}
+{{Navigatie voetbalseizoenen Nederland Eerste Divisie}}
+
+[[Categorie:Eerste divisie voetbal]]
+[[Categorie:Competitievoetbal 1963/64]]
