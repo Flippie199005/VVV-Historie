@@ -100,7 +100,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   ok(!/Toeschouwers[^]*Bijzonderheden[^]*toeschouwers/i.test(txt(nw,'.note')),'toeschouwers niet in bijzonderheden');
   // 2026-2027
   ow.location.hash='#selectie-2026';o.route();await go(nw,'#/seizoen/2026-2027/selectie');
-  const lines=d=>[...d.querySelectorAll('.sqh')].map(h=>norm(h.textContent).replace(/^Vertrokken \(\d+\)$/,'Vertrokken'));same(JSON.stringify(lines(ow.document)),JSON.stringify(lines(nw.document)),'selectie 2026-2027 per linie: '+lines(nw.document).join(', '));
+  const lines=d=>[...d.querySelectorAll('.sqh')].map(h=>norm(h.textContent).replace(/^Vertrokken \(\d+\)$/,'Vertrokken'));{const som=lines(nw.document).map(t=>+(t.match(/^(?!Vertrokken)\D+\((\d+)\)$/)||[0,0])[1]).reduce((x,y)=>x+y,0);ok(som===JSON.parse(files['data.json']).squad.p.length,'selectie 2026-2027 per linie = officiële lijst ('+som+'): '+lines(nw.document).join(', '))}
   ok(nw.document.querySelectorAll('.sq-nr').length>0,'rugnummers op selectiekaarten');
   await go(nw,'#/seizoen/2026-2027');ok(/Tussenstand na speelronde/.test(txt(nw,'#main')),'tussenstand 2026-2027');ok(nw.document.querySelector('table.stand tr.me'),'VVV gemarkeerd in stand');
   ok(nw.document.querySelector('.teamfoto .bron'),'teamfoto met bron op seizoenspagina');
@@ -244,6 +244,10 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    await go(nw,'#/wedstrijd/2026-12-04');ok(!/Nog alleen uit het clubarchief/.test(txt(nw,'#main'))&&/Transfermarkt/.test(txt(nw,'#main')),'recent duel: uitslag uit Transfermarkt, niet uit het clubarchief');
    const nv=DM.filter(m=>(m.broncontrole||{}).verschillen>0).length;await go(nw,'#/wedstrijden');const sel=[...nw.document.querySelectorAll('select')].find(x=>[...x.options].some(o=>o.value==='v'&&/verschillen/.test(o.textContent)));
    ok(!!sel,'wedstrijdlijst: filter Bronnen');if(sel){sel.value='v';sel.dispatchEvent(new nw.Event('change',{bubbles:true}));await new Promise(r=>setTimeout(r,50));ok(new RegExp('^'+nv+' ').test(norm(txt(nw,'#main .summary'))),'filter verschillen: '+nv+' duels ('+norm(txt(nw,'#main .summary'))+')')}}
+  // huidige selectie: tussentijds vertrokken spelers (in squads.s via opstelling, niet op de officiële lijst) onder Vertrokken
+  {const DD=JSON.parse(files['data.json']);const cur=DD.squads.cur;const off=new Set(DD.squad.p.map(q=>q.i));const weg=DD.squads.s[cur].filter(x=>!off.has(x.i)).map(x=>DD.players[x.i].n);
+   await go(nw,'#/seizoen/'+cur+'/selectie');const sec=[...nw.document.querySelectorAll('#main h3')].find(h=>/Vertrokken/.test(h.textContent));const nxt=sec&&sec.nextElementSibling;
+   ok(!weg.length||(sec&&weg.every(n=>nxt.textContent.includes(n))),'vertrokken spelers huidige selectie: '+weg.join(', '))}
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs

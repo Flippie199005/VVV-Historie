@@ -24,6 +24,7 @@ de browser.
 | Beelden verwijderen | `pipeline/beelden/catalogus.json` + `pipeline/beheer/verwijderde_beelden.json` | Knop **Beeld verwijderen…** in het beeldformulier: reden, en bij een dubbel het beeld dat blijft (tags en koppelingen gaan daarheen mee). Het record verdwijnt uit de catalogus; het volledige oude record komt in het logboek, zodat je het kunt terugzetten. Het filter **Mogelijk dubbel** zet beelden met hetzelfde bijschrift en dezelfde afmeting of datum naast elkaar. |
 | Amateurduels | `pipeline/amateur/wedstrijden.json` | Rechtstreeks: duels wijzigen of toevoegen, met doelpunten (de stand rekent het scherm zelf uit), spelers die de bron noemt, bronnen, status en `een_bron`. |
 | Wedstrijden betaald voetbal | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: deze duels komen uit veel bronbestanden (`build.py`, `tm.txt`, `lu_vb.txt`, …). Je bewerkt de algemene gegevens, de doelpunten, de kaarten en de opstelling rij voor rij (minuut, speler, soort, wissels). Je kunt ook een nieuwe wedstrijd invoeren. Het scherm zet alleen de gewijzigde onderdelen in de wachtrij, met een leesbare samenvatting. Twee bronnen zijn verplicht. |
+| Selectie | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: per seizoen spelers toevoegen, rugnummer of positie wijzigen, tussentijds vertrokken markeren (met datum) of uit de selectie halen. Minstens één bron. |
 | Personen | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: gegevens aanvullen of een nieuwe persoon voorstellen. Twee bronnen zijn verplicht. |
 
 `site/data.json`, `site/beelden.json` en de andere sitebestanden past het scherm **nooit** aan.
@@ -68,6 +69,7 @@ verwerkt de datachat de wijzigingen bij de volgende bouw.
   - `wedstrijd`: `doel` is de wedstrijd-ID (datum, of `datum-2` voor de tweede wedstrijd op die dag).
   - `nieuwe_wedstrijd`: `doel` is de datum; `velden` bevat ook `d`, `c`, `h`, `o`, `gf`, `ga`.
   - `persoon`: `doel` is de persoons-ID.
+  - `selectie`: `doel` is het seizoen; `velden` kan bevatten: `toevoegen` [{id, nr, pos}], `wijzigen` [{id, nr?, pos?, vertrokken: false?}], `vertrokken` [{id, per?}], `weghalen` [id].
   - `nieuwe_persoon`: `doel` is een voorgestelde ID (slug van de naam; nog niet in `personen_ids.tsv`).
 - `velden` gebruikt de veldnamen uit `docs/DATAMODEL.md`:
   - wedstrijd: `a`, `rf`, `tr`, `t`, `ht`, `stadion`, `rd`, `note`. De waarde `null` betekent: veld leegmaken.
@@ -76,11 +78,12 @@ verwerkt de datachat de wijzigingen bij de volgende bouw.
     - `ev`: `m`, `v` (ploeg die het doelpunt krijgt), `s` (stand als [thuis, uit], door het scherm berekend), `id` of `p`, `f` (`pen` of `ed`).
     - `cd`: `m`, `v`, `k` (`y`, `yr` of `r`), `id` of `p`.
     - `lu`: `{id, basis, goals, geel, rood, wissel}`. `wissel` heeft dezelfde vorm als positie 5 van `lu`: `U62` = eruit in de 62e, `I62` = erin, `U`/`I` = minuut onbekend.
+  - `bronnen_weg`: lijst met bronnamen (zoals in `bronnenlijst`) waarvan alleen de verwijzing bij deze wedstrijd weg moet; de gegevens blijven. De reden staat in `correctie`.
   - `samenvatting`: leesbare lijst van wat er veranderd is, bedoeld voor de commit en de controle.
   - persoon: `n`, `fn`, `b`, `gp`, `dd`, `dp`, `pos`, `l`
   - nieuwe persoon: dezelfde velden plus `rol` (`speler`, `trainer`, `voorzitter`, `bestuur` of `overig`)
 - `status`: `nieuw` (door het scherm gezet), en daarna door de datachat `verwerkt` of `afgewezen`, met een korte `reactie`.
-  Het beheerscherm toont status en reactie in het tabblad Wachtrij.
+  Het beheerscherm toont status en reactie in het tabblad Wachtrij. Een item met status `nieuw` kan de beheerder intrekken; het verdwijnt dan uit het bestand.
 
 ## Tags bij beelden
 Nieuw veld in `catalogus.json`: `tags`, een lijst met vrije trefwoorden, bijvoorbeeld `["De Kraal", "supporters"]`.

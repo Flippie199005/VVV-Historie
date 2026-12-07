@@ -72,6 +72,7 @@ table.bew td{padding:3px 3px}table.bew input,table.bew select{padding:4px 5px;fo
     <button role="tab" data-tab="wedstrijden">Wedstrijden</button>
     <button role="tab" data-tab="personen">Personen</button>
     <button role="tab" data-tab="amateur">Amateurduels</button>
+    <button role="tab" data-tab="selectie">Selectie</button>
     <button role="tab" data-tab="wachtrij">Wachtrij</button>
     <button role="tab" data-tab="instellingen">Instellingen</button>
   </nav>
@@ -144,6 +145,8 @@ const ST={geladen:false,cat:null,catSha:null,opslag:{},am:null,amSha:null,data:n
   wegB:new Map(),                    // te verwijderen beeld-ID → {reden, dubbel_van, toelichting}
   vuilA:new Map(),nieuwA:[],         // amateur: sleutel → record; nieuwe duels
   nieuwW:[],                         // nieuwe wachtrij-items
+  intrekW:new Set(),                 // opgeslagen wachtrij-items die worden ingetrokken
+  filterWQ:'open',selSn:null,werkS:null,
   tab:'beelden',selB:null,keuzeB:new Set(),filterB:{q:'',soort:'',status:'',tag:'',zonder:false},pagB:0,
   selW:null,selP:null,selA:null,filterA:{q:'',status:'',s:''}};
 const amSleutel=w=>`${w.d||''}|${w.o}|${w.seizoen||''}|${w.gf}-${w.ga}`;
@@ -174,7 +177,7 @@ async function laadAlles(){
   ST.wedMap=Object.fromEntries(ST.wed.map(w=>[w.wid,w]));
   ST.seizoenen=[...new Set([...ST.wed.map(w=>w.s),...Object.keys(ST.data.tables||{})])].sort();
   ST.clubs=[...new Set(['VVV-Venlo',...Object.keys(ST.data.clubs||{}),...ST.wed.map(w=>w.m.o)])].sort((a,b)=>a.localeCompare(b,'nl'));
-  herberekenTags();ST.geladen=true;ST.vuilB.clear();ST.wegB.clear();ST.nieuwB.clear();ST.vuilA.clear();ST.nieuwA=[];ST.nieuwW=[];
+  herberekenTags();ST.geladen=true;ST.vuilB.clear();ST.wegB.clear();ST.nieuwB.clear();ST.vuilA.clear();ST.nieuwA=[];ST.nieuwW=[];ST.intrekW.clear();ST.werkS=null;
   vulDatalists();teken();
 }
 function herberekenTags(){const t={};for(const b of ST.cat.beelden)for(const x of b.tags||[])t[x]=(t[x]||0)+1;ST.tags=Object.entries(t).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'nl'))}
@@ -197,7 +200,7 @@ function koppelLabel(k){
   return {t:'',ok:false}}
 
 /* ---------- telling en opslaan ---------- */
-function aantalWijzigingen(){return ST.vuilB.size+ST.wegB.size+ST.vuilA.size+ST.nieuwA.length+ST.nieuwW.length}
+function aantalWijzigingen(){return ST.intrekW.size+ST.vuilB.size+ST.wegB.size+ST.vuilA.size+ST.nieuwA.length+ST.nieuwW.length}
 function werkTellingBij(){const n=aantalWijzigingen();$('#telling').innerHTML=n?`<span class="pill">${n}</span> niet opgeslagen`:'';$('#opslaan').disabled=!n||!ST.geladen}
 window.addEventListener('beforeunload',e=>{if(aantalWijzigingen()){e.preventDefault();e.returnValue=''}});
 
@@ -232,13 +235,16 @@ async function opslaanAlles(){
         try{const sha=await schrijfBestand(PAD.am,naarJson(remote),v.sha,`Beheer: amateurduels${n?` ${n} gewijzigd`:''}${nn?`${n?',':''} ${nn} nieuw`:''}\n\nVia beheer.html door ${CFG.naam}.`);
           ST.am=remote;ST.amSha=sha;ST.am.wedstrijden.forEach(w=>w._k=amSleutel(w));ST.vuilA.clear();ST.nieuwA=[];gedaan.push('amateurduels');break}
         catch(e){if(!e.conflict||poging===2)throw e}}}
-    if(ST.nieuwW.length){
-      const nn=ST.nieuwW.length;for(let poging=0;poging<3;poging++){
+    if(ST.nieuwW.length||ST.intrekW.size){
+      const nn=ST.nieuwW.length,ni=ST.intrekW.size;for(let poging=0;poging<3;poging++){
         const v=await leesBestand(PAD.wq);const remote=v.tekst?JSON.parse(v.tekst):{_uitleg:WQ_UITLEG,wijzigingen:[]};
+        const nietMeer=[...ST.intrekW].filter(id=>{const x=remote.wijzigingen.find(w=>w.id===id);return x&&x.status!=='nieuw'});if(nietMeer.length)throw new Error('al verwerkt door de datachat, kan niet meer worden ingetrokken: '+nietMeer.join(', '));
+        remote.wijzigingen=remote.wijzigingen.filter(w=>!ST.intrekW.has(w.id));
         let max=Math.max(0,...remote.wijzigingen.map(w=>+String(w.id).slice(1)||0));
         const toe=ST.nieuwW.map(w=>({id:'w'+String(++max).padStart(4,'0'),...w}));remote.wijzigingen.push(...toe);
-        try{const sha=await schrijfBestand(PAD.wq,naarJson(remote)+'\n',v.sha,`Beheer: ${nn} wijziging${nn>1?'en':''} in de wachtrij (${toe.map(w=>w.type+' '+w.doel).slice(0,4).join('; ')})\n\nVia beheer.html door ${CFG.naam}. Verwerken volgens beheer/LEESMIJ.md.`);
-          ST.wq=remote;ST.wqSha=sha;ST.nieuwW=[];gedaan.push(`${nn} in de wachtrij`);break}
+        const msg=[nn?`${nn} wijziging${nn>1?'en':''} in de wachtrij (${toe.map(w=>w.type+' '+w.doel).slice(0,4).join('; ')})`:'',ni?`${ni} ingetrokken (${[...ST.intrekW].join(', ')})`:''].filter(Boolean).join(', ');
+        try{const sha=await schrijfBestand(PAD.wq,naarJson(remote)+'\n',v.sha,`Beheer: ${msg}\n\nVia beheer.html door ${CFG.naam}. Verwerken volgens beheer/LEESMIJ.md.`);
+          ST.wq=remote;ST.wqSha=sha;ST.nieuwW=[];ST.intrekW.clear();gedaan.push(msg.replace(/ \(.*?\)/g,''));break}
         catch(e){if(!e.conflict||poging===2)throw e}}}
     let bouw='';try{const r=await gh(`/actions/workflows/${BOUW_WORKFLOW}/dispatches`,{methode:'POST',body:{ref:CFG.branch}});bouw=r.ok||r.status===204?' De bouwstap is gestart; over een paar minuten staat het op de site.':' (De automatische bouwstap bestaat nog niet; de datachat verwerkt het bij de volgende bouw.)'}catch(e){}
     meld('Opgeslagen: '+gedaan.join(', ')+'.'+bouw,'goed');
@@ -253,7 +259,7 @@ function teken(){
   document.querySelectorAll('nav [data-tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===ST.tab));
   werkTellingBij();
   if(!CFG.token||!ST.geladen&&ST.tab!=='instellingen'){if(!CFG.token)ST.tab='instellingen';document.querySelectorAll('nav [data-tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===ST.tab))}
-  const f={beelden:tBeelden,wedstrijden:tWedstrijden,personen:tPersonen,amateur:tAmateur,wachtrij:tWachtrij,instellingen:tInstellingen}[ST.tab];
+  const f={beelden:tBeelden,wedstrijden:tWedstrijden,personen:tPersonen,amateur:tAmateur,selectie:tSelectie,wachtrij:tWachtrij,instellingen:tInstellingen}[ST.tab];
   if(ST.tab!=='instellingen'&&!ST.geladen){$('#main').innerHTML='<div class="paneel"><p>Nog niet geladen. Vul bij Instellingen je token in.</p></div>';return}
   f()}
 
@@ -499,7 +505,8 @@ function bronnenKader(m){const L=m.bronnenlijst||[],bc=m.broncontrole||{};if(!L.
   const v=L.flatMap(b=>(b.verschillen||[]).map(x=>`<li><b>${esc(b.naam)}:</b> ${esc(x)}</li>`));
   return `<details class="kader${v.length||(bc.uitslag||0)<nodig?' waarsch':''}"${v.length?' open':''}><summary><b>Bronnen</b> · ${[tel('uitslag','uitslag'),tel('doelpunten','doelpunten'),tel('opstelling','opstelling')].filter(Boolean).join(' · ')}${v.length?` · <span class="fout">${v.length} verschil${v.length>1?'len':''}</span>`:''}</summary>
   ${v.length?`<p style="margin:6px 0 2px"><b>Verschillen</b> (tussen haakjes wat de site toont):</p><ul style="margin:0 0 6px;padding-left:18px">${v.join('')}</ul>`:''}
-  <ul style="margin:4px 0;padding-left:18px">${L.map(b=>`<li>${/^https?:/.test(b.link||'')?`<a href="${esc(b.link)}" target="_blank" rel="noopener">${esc(b.naam)}</a>`:esc(b.naam)}${(b.velden||[]).length?` <span class="muted">· ${esc(b.velden.join(', '))}</span>`:''}</li>`).join('')}</ul>
+  <ul style="margin:4px 0;padding-left:18px">${L.map(b=>{const weg=ST.werkW&&ST.werkW.bronWeg&&ST.werkW.bronWeg.includes(b.naam);return `<li${weg?' style="text-decoration:line-through;opacity:.6"':''}>${/^https?:/.test(b.link||'')?`<a href="${esc(b.link)}" target="_blank" rel="noopener">${esc(b.naam)}</a>`:esc(b.naam)}${(b.velden||[]).length?` <span class="muted">· ${esc(b.velden.join(', '))}</span>`:''} <button type="button" class="btn klein licht" data-bronweg="${esc(b.naam)}" title="Alleen de bronverwijzing weghalen; de gegevens blijven staan">${weg?'toch houden':'verwijzing weghalen'}</button></li>`}).join('')}</ul>
+  <p class="klein muted">"Verwijzing weghalen" haalt alleen de bron bij deze wedstrijd weg (bijv. een verkeerde of dubbele verwijzing); de gegevens zelf blijven staan. Geef bij Toelichting de reden.</p>
   ${(bc.alleen_clubarchief||[]).length?`<p class="klein">Nog alleen uit het clubarchief: ${esc(bc.alleen_clubarchief.join(', '))}. Een tweede bron hier invullen helpt.</p>`:''}</details>`}
 function wedControle(w,gf,ga){const war=[];const vvv=w.ev.filter(e=>e.v===1).length,teg=w.ev.length-vvv;
   if(w.ev.length&&gf!=null&&gf!==''&&(vvv!==+gf||teg!==+ga))war.push(`Doelpunten (${vvv}-${teg}) kloppen niet met de uitslag ${gf}-${ga} (vanuit VVV).`);
@@ -524,7 +531,8 @@ function koppelWedFormulier(x){koppelBronPlus();const nieuw=!x;const w=ST.werkW;
     if(lst==='ev'&&k==='f'){}check()});
   f.addEventListener('change',e=>{const k=e.target.dataset.r;if(e.target.tagName==='SELECT'&&k){const tr=e.target.closest('tr[data-i]');if(!tr)return;const r=w[tr.parentElement.dataset.lijst][+tr.dataset.i];r[k]=k==='v'?+e.target.value:e.target.value;if(k==='k')check();else her()}
     if(e.target.id==='wn-h'||e.target.id==='wn-d'){her()}});
-  f.addEventListener('click',e=>{const b=e.target.closest('[data-plus],[data-op],[data-neer],[data-del]');if(!b)return;leesAlg();
+  f.addEventListener('click',e=>{const bw=e.target.closest('[data-bronweg]');if(bw){leesAlg();const n=bw.dataset.bronweg;w.bronWeg=w.bronWeg||[];const i=w.bronWeg.indexOf(n);if(i>=0)w.bronWeg.splice(i,1);else w.bronWeg.push(n);tWedstrijden();return}
+    const b=e.target.closest('[data-plus],[data-op],[data-neer],[data-del]');if(!b)return;leesAlg();
     if(b.dataset.plus){const l=b.dataset.plus;w[l].push(l==='lu'?{id:'',basis:w.lu.filter(x=>x.basis).length<11?1:0,g:0,y:0,r:0,w:''}:l==='cd'?{m:'',v:1,id:'',p:'',k:'y'}:{m:'',v:1,id:'',p:'',f:''})}
     else{const [l,i]=(b.dataset.op||b.dataset.neer||b.dataset.del).split(':');const a=w[l],n=+i;
       if(b.dataset.del)a.splice(n,1);else{const j=b.dataset.op?n-1:n+1;if(j<0||j>=a.length)return;[a[n],a[j]]=[a[j],a[n]]}}
@@ -542,7 +550,8 @@ function koppelWedFormulier(x){koppelBronPlus();const nieuw=!x;const w=ST.werkW;
     for(const k of Object.keys(velden))if(!['ev','cd','lu'].includes(k)&&!nieuw)samenvatting.unshift(`${(WVELD.find(v=>v[0]===k)||[k,k])[1]}: ${m[k]??'—'} → ${velden[k]??'leeg'}`);
     const war=wedControle(w,nieuw?w.alg.gf:m.gf,nieuw?w.alg.ga:m.ga);if(war.some(x=>/onbekende|minuut "/.test(x)))fout.push('los eerst de rode controlemeldingen over spelers en minuten op');
     const corr=(w.corr||'').trim();const bronnen=leesBronnen('wv-bron');
-    if(!Object.keys(velden).length&&!corr)fout.push('er is niets gewijzigd');if(bronnen.length<2)fout.push('twee onafhankelijke bronnen nodig');
+    const alleenBron=!!(w.bronWeg&&w.bronWeg.length)&&!Object.keys(velden).length;if(w.bronWeg&&w.bronWeg.length){velden.bronnen_weg=[...w.bronWeg];w.bronWeg.forEach(n=>samenvatting.push('Bronverwijzing weghalen: '+n))}
+    if(!Object.keys(velden).length&&!corr)fout.push('er is niets gewijzigd');if(alleenBron){if(!corr)fout.push('geef bij Toelichting de reden waarom de bronverwijzing weg moet')}else if(bronnen.length<2)fout.push('twee onafhankelijke bronnen nodig');
     if(fout.length){meld('Niet in de wachtrij: '+fout.join('; '),'fout');return}
     if(war.length&&!confirm('Er zijn controlemeldingen:\n\n'+war.map(s=>s.replace(/<[^>]+>/g,'')).join('\n')+'\n\nToch in de wachtrij zetten?'))return;
     const doel=nieuw?w.alg.d:x.wid;
@@ -662,11 +671,61 @@ function koppelAmFormulier(orig){
 
 /* =========================== WACHTRIJ =========================== */
 function tWachtrij(){werkTellingBij();
-  const alle=[...ST.nieuwW.map(w=>({...w,_lokaal:true})),...ST.wq.wijzigingen.slice().reverse()];
-  const vt=v=>Object.entries(v||{}).map(([k,x])=>`<b>${esc(k)}</b>: ${esc(x)}`).join('<br>');
-  $('#main').innerHTML=`<h2>Wachtrij</h2><p class="klein muted" style="max-width:900px">Wijzigingen aan wedstrijden uit het betaald voetbal en aan personen. Ze staan in <code>${PAD.wq}</code>. De datachat verwerkt ze in de bronbestanden en zet daarna de status op <i>verwerkt</i> of <i>afgewezen</i>, met een reactie.</p>
-  ${alle.length?`<div class="lijst"><table><thead><tr><th>ID</th><th>Wat</th><th>Wijziging</th><th>Bronnen</th><th>Status</th><th></th></tr></thead><tbody>${alle.map((w,i)=>`<tr><td class="klein">${w._lokaal?'<i>nog niet opgeslagen</i>':esc(w.id)}<br><span class="muted">${esc(w.op||'')} · ${esc(w.door||'')}</span></td><td>${esc(w.type)}<br><b>${esc(w.label||w.doel)}</b><br><span class="klein muted">${esc(w.doel)}</span></td><td class="klein">${w.samenvatting&&w.samenvatting.length?w.samenvatting.map(esc).join('<br>'):vt(w.velden)}${w.correctie?`<br><i>${esc(w.correctie)}</i>`:''}</td><td class="klein">${(w.bronnen||[]).map(b=>b.url?`<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.naam||b.url)}</a>`:esc(b.naam)).join('<br>')}</td><td class="klein"><b class="${w.status==='verwerkt'?'goed':w.status==='afgewezen'?'fout':''}">${esc(w.status)}</b>${w.reactie?`<br>${esc(w.reactie)}`:''}</td><td>${w._lokaal?`<button class="btn klein licht" data-wweg="${i}">Weghalen</button>`:''}</td></tr>`).join('')}</tbody></table></div>`:'<div class="paneel muted">De wachtrij is leeg.</div>'}`;
-  document.querySelectorAll('[data-wweg]').forEach(b=>b.onclick=()=>{ST.nieuwW.splice(+b.dataset.wweg,1);tWachtrij();werkTellingBij()})}
+  const st=w=>w.status==='nieuw'?'open':w.status;const f=ST.filterWQ;
+  const alle=[...ST.nieuwW.map((w,i)=>({...w,_lokaal:true,_li:i})),...ST.wq.wijzigingen.slice().reverse()].filter(w=>f==='alle'||(w._lokaal?f==='open':st(w)===f));
+  const tel=k=>ST.wq.wijzigingen.filter(w=>st(w)===k).length+(k==='open'?ST.nieuwW.length:0);
+  const vt=v=>Object.entries(v||{}).map(([k,x])=>`<b>${esc(k)}</b>: ${esc(typeof x==='object'?JSON.stringify(x):x)}`).join('<br>');
+  $('#main').innerHTML=`<h2>Wachtrij</h2><p class="klein muted" style="max-width:900px">Wijzigingen aan wedstrijden uit het betaald voetbal, personen en selecties staan in <code>${PAD.wq}</code>. Ze blijven <b>open</b> tot de datachat ze in de bronbestanden heeft verwerkt; die zet daarna de status op <i>verwerkt</i> of <i>afgewezen</i>, met een reactie. Een open wijziging die je niet meer wilt, kun je intrekken.</p>
+  <p class="rij" style="flex-wrap:wrap;gap:6px">${[['open','Open (wacht op datachat)'],['verwerkt','Verwerkt'],['afgewezen','Afgewezen'],['alle','Alle']].map(([k,l])=>`<button class="btn klein ${f===k?'geel':'licht'}" data-wqf="${k}" style="flex:0 0 auto">${l} (${k==='alle'?ST.wq.wijzigingen.length+ST.nieuwW.length:tel(k)})</button>`).join('')}</p>
+  ${alle.length?`<div class="lijst"><table><thead><tr><th>ID</th><th>Wat</th><th>Wijziging</th><th>Bronnen</th><th>Status</th><th></th></tr></thead><tbody>${alle.map(w=>{const ing=!w._lokaal&&ST.intrekW.has(w.id);
+    return `<tr${ing?' style="opacity:.5;text-decoration:line-through"':''}><td class="klein">${w._lokaal?'<i>nog niet opgeslagen</i>':esc(w.id)}<br><span class="muted">${esc(w.op||'')} · ${esc(w.door||'')}</span></td><td>${esc(w.type)}<br><b>${esc(w.label||w.doel)}</b><br><span class="klein muted">${esc(w.doel)}</span></td><td class="klein">${w.samenvatting&&w.samenvatting.length?w.samenvatting.map(esc).join('<br>'):vt(w.velden)}${w.correctie?`<br><i>${esc(w.correctie)}</i>`:''}</td><td class="klein">${(w.bronnen||[]).map(b=>b.url?`<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.naam||b.url)}</a>`:esc(b.naam)).join('<br>')}</td><td class="klein"><b class="${w.status==='verwerkt'?'goed':w.status==='afgewezen'?'fout':''}">${w.status==='nieuw'?'open · wacht op datachat':esc(w.status)}</b>${w.reactie?`<br>${esc(w.reactie)}`:''}</td>
+    <td>${w._lokaal?`<button class="btn klein licht" data-wweg="${w._li}">Weghalen</button>`:w.status==='nieuw'?`<button class="btn klein licht" data-wint="${esc(w.id)}">${ing?'Toch houden':'Intrekken'}</button>`:''}</td></tr>`}).join('')}</tbody></table></div>`:'<div class="paneel muted">Niets in deze lijst.</div>'}
+  ${ST.intrekW.size?'<p class="klein">Intrekken gebeurt bij <b>Opslaan naar GitHub</b>.</p>':''}`;
+  document.querySelectorAll('[data-wqf]').forEach(b=>b.onclick=()=>{ST.filterWQ=b.dataset.wqf;tWachtrij()});
+  document.querySelectorAll('[data-wweg]').forEach(b=>b.onclick=()=>{ST.nieuwW.splice(+b.dataset.wweg,1);tWachtrij()});
+  document.querySelectorAll('[data-wint]').forEach(b=>b.onclick=()=>{const id=b.dataset.wint;ST.intrekW.has(id)?ST.intrekW.delete(id):ST.intrekW.add(id);tWachtrij()})}
+
+/* =========================== SELECTIE =========================== */
+/* Selectie per seizoen: spelers toevoegen, rugnummer/positie wijzigen, vertrokken markeren of weghalen. Gaat naar de wachtrij
+   (type selectie); de datachat verwerkt het in de selectiebestanden (own_squads.txt / espn_squads.txt / squad.txt). */
+function tSelectie(){werkTellingBij();
+  const sq=ST.data.squads||{};const cur=sq.cur;const sn=ST.selSn||cur;const P=ST.data.players;
+  const seiz=Object.keys(sq.s||{}).sort().reverse();
+  if(!ST.werkS||ST.werkS.sn!==sn){const off=sn===cur&&ST.data.squad&&ST.data.squad.p?new Set(ST.data.squad.p.map(q=>q.i)):null;
+    const rows=(sq.s[sn]||[]).filter(x=>P[x.i]).map(x=>({id:P[x.i].id,nr:x.nr||'',pos:x.pos||'',via:x.via||'',weg:off?!off.has(x.i):false}));
+    ST.werkS={sn,rows,orig:kloon(rows),nieuw:[],bronnen:[{}]}}
+  const w=ST.werkS;const POSO=v=>`<option value=""${!v?' selected':''}>?</option>${Object.entries(POS).map(([k,l])=>`<option value="${k}"${v===k?' selected':''}>${l}</option>`).join('')}`;
+  $('#main').innerHTML=`<h2>Selectie</h2><p class="klein muted" style="max-width:900px">Vul de selectie van een seizoen aan, pas rugnummers en posities aan, of markeer spelers die tussentijds zijn vertrokken. Dit gaat naar de <b>wachtrij</b>; de datachat verwerkt het. Staat een speler nog niet in de database? Maak hem eerst aan bij <a href="#" data-naar="personen">Personen</a>.</p>
+  <div class="paneel" style="max-width:1000px"><div class="rij"><div style="flex:0 0 200px"><label for="s-sn">Seizoen</label><select id="s-sn">${seiz.map(x=>`<option${x===sn?' selected':''}>${x}</option>`).join('')}</select></div><div class="klein muted" style="flex:1 1 300px">${sn===cur?'Huidig seizoen: spelers die niet meer op de officiële lijst staan, gelden als vertrokken.':'Bij oudere seizoenen hoort iedereen die een duel speelde bij de selectie.'}</div></div>
+  <table class="bew" style="margin-top:10px"><thead><tr><th>Speler</th><th>Nr.</th><th>Positie</th><th>Herkomst</th><th title="Tussentijds vertrokken">Vertrokken</th><th>Per (datum)</th><th>Weghalen</th></tr></thead><tbody id="s-rows">${w.rows.map((r,i)=>`<tr data-i="${i}"${r.del?' style="opacity:.45;text-decoration:line-through"':''}><td>${esc(pnaam(r.id)||r.id)}<br><span class="klein muted">${esc(r.id)}</span></td><td style="width:64px"><input data-s="nr" value="${esc(r.nr)}" aria-label="Rugnummer"></td><td style="width:150px"><select data-s="pos">${POSO(r.pos)}</select></td><td class="klein muted">${r.via==='opstelling'?'via opstelling':'selectielijst'}</td><td style="width:80px"><input type="checkbox" data-s="weg" style="width:auto"${r.weg?' checked':''} aria-label="Vertrokken"></td><td style="width:140px"><input data-s="per" type="date" value="${esc(r.per||'')}"${r.weg?'':' disabled'} aria-label="Vertrokken per"></td><td style="width:70px"><input type="checkbox" data-s="del" style="width:auto"${r.del?' checked':''} aria-label="Weghalen uit selectie"></td></tr>`).join('')}</tbody></table>
+  <h3>Spelers toevoegen</h3><table class="bew"><thead><tr><th>Speler</th><th>Nr.</th><th>Positie</th><th></th></tr></thead><tbody id="s-nieuw">${w.nieuw.map((r,i)=>`<tr data-i="${i}"><td><input data-n="id" list="dl-persoon" value="${esc(r.id)}" placeholder="typ een naam" aria-label="Speler"><span class="label-id${r.id&&!ST.persMap[r.id]?' onbekend':''}">${esc(r.id?pnaam(r.id)||'onbekende persoons-ID':'')}</span></td><td style="width:64px"><input data-n="nr" value="${esc(r.nr)}" aria-label="Rugnummer"></td><td style="width:150px"><select data-n="pos">${POSO(r.pos)}</select></td><td><button type="button" class="btn klein licht" data-ndel="${i}" aria-label="Weghalen">×</button></td></tr>`).join('')}</tbody></table>
+  <p><button type="button" class="btn klein licht" id="s-plus">+ speler</button></p>
+  <div class="veld"><label for="s-corr">Toelichting</label><textarea id="s-corr" placeholder="bijv. vertrokken naar MVV in de winterstop">${esc(w.corr||'')}</textarea></div>
+  <div class="veld"><label>Bron (minstens één, bijv. clubsite of Transfermarkt)</label>${bronnenEditor('s-bron',w.bronnen)}</div>
+  <p class="rij" style="flex-wrap:nowrap"><button type="button" class="btn" id="s-ok">In de wachtrij zetten</button><button type="button" class="btn licht" id="s-reset">Wijzigingen wissen</button></p></div>`;
+  koppelBronPlus();
+  document.querySelector('[data-naar]').onclick=e=>{e.preventDefault();ST.tab='personen';ST.selP='nieuw';teken()};
+  const leesB=()=>{w.corr=$('#s-corr').value;w.bronnen=leesBronnen('s-bron');if(!w.bronnen.length)w.bronnen=[{}]};
+  $('#s-sn').onchange=e=>{ST.selSn=e.target.value;ST.werkS=null;tSelectie()};
+  $('#s-rows').onchange=$('#s-rows').oninput=e=>{const tr=e.target.closest('tr[data-i]');if(!tr)return;const r=w.rows[+tr.dataset.i],k=e.target.dataset.s;if(!k)return;
+    if(k==='weg'||k==='del'){r[k]=e.target.checked;if(k==='weg'&&!r.weg)delete r.per;leesB();tSelectie();return}r[k]=e.target.value.trim()};
+  $('#s-nieuw').oninput=$('#s-nieuw').onchange=e=>{const tr=e.target.closest('tr[data-i]');if(!tr)return;const r=w.nieuw[+tr.dataset.i],k=e.target.dataset.n;if(!k)return;r[k]=e.target.value.trim();
+    if(k==='id'){const sp=e.target.nextElementSibling;sp.textContent=r.id?pnaam(r.id)||'onbekende persoons-ID':'';sp.className='label-id'+(r.id&&!ST.persMap[r.id]?' onbekend':'');const p=ST.persMap[r.id];if(p&&p.pi!=null&&!r.pos){r.pos=ST.data.players[p.pi].pos||'';}}};
+  $('#s-nieuw').onclick=e=>{const x=e.target.closest('[data-ndel]');if(!x)return;leesB();w.nieuw.splice(+x.dataset.ndel,1);tSelectie()};
+  $('#s-plus').onclick=()=>{leesB();w.nieuw.push({id:'',nr:'',pos:''});tSelectie();const r=document.querySelector('#s-nieuw tr:last-child input');r&&r.focus()};
+  $('#s-reset').onclick=()=>{ST.werkS=null;tSelectie()};
+  $('#s-ok').onclick=()=>{leesB();const fout=[];const velden={};const sam=[];
+    const toe=w.nieuw.filter(r=>r.id);for(const r of toe){if(!ST.persMap[r.id])fout.push(`onbekende speler "${r.id}"`);if(w.rows.some(x=>x.id===r.id))fout.push(`${pnaam(r.id)} staat al in de selectie`)}
+    if(toe.length){velden.toevoegen=toe.map(r=>({id:r.id,...(r.nr?{nr:r.nr}:{}),...(r.pos?{pos:r.pos}:{})}));toe.forEach(r=>sam.push(`Toevoegen: ${pnaam(r.id)}${r.nr?' #'+r.nr:''}${r.pos?' ('+POS[r.pos]+')':''}`))}
+    const wijz=[],weg=[],del=[];w.rows.forEach((r,i)=>{const o=w.orig[i];
+      if(r.del){del.push(r.id);sam.push(`Weghalen uit de selectie: ${pnaam(r.id)}`);return}
+      const d={};if(r.nr!==o.nr)d.nr=r.nr;if(r.pos!==o.pos)d.pos=r.pos;if(Object.keys(d).length){wijz.push({id:r.id,...d});sam.push(`${pnaam(r.id)}: ${'nr' in d?`rugnummer ${o.nr||'—'} → ${d.nr||'—'}`:''}${'nr' in d&&'pos' in d?', ':''}${'pos' in d?`positie ${POS[o.pos]||'?'} → ${POS[d.pos]||'?'}`:''}`)}
+      if(r.weg!==o.weg||(r.weg&&r.per)){if(r.weg){weg.push({id:r.id,...(r.per?{per:r.per}:{})});sam.push(`Vertrokken: ${pnaam(r.id)}${r.per?' per '+fd(r.per):''}`)}else{wijz.push({id:r.id,vertrokken:false});sam.push(`Niet vertrokken: ${pnaam(r.id)}`)}}});
+    if(wijz.length)velden.wijzigen=wijz;if(weg.length)velden.vertrokken=weg;if(del.length)velden.weghalen=del;
+    if(!Object.keys(velden).length)fout.push('er is niets gewijzigd');if(!w.bronnen.filter(b=>b.naam||b.url).length)fout.push('minstens één bron');
+    if(fout.length){meld('Niet in de wachtrij: '+fout.join('; '),'fout');return}
+    ST.nieuwW.push({type:'selectie',doel:w.sn,label:'Selectie '+w.sn,velden,samenvatting:sam,...(w.corr&&w.corr.trim()?{correctie:w.corr.trim()}:{}),bronnen:w.bronnen.filter(b=>b.naam||b.url),door:CFG.naam,op:nu(),status:'nieuw'});
+    ST.werkS=null;meld('In de wachtrij gezet. Druk op "Opslaan naar GitHub" om hem te versturen.','goed');tSelectie()}}
 
 /* ---------- start ---------- */
 (async()=>{if(CFG.token){try{await laadAlles();return}catch(e){meld('Laden mislukt: '+e.message,'fout');ST.tab='instellingen'}}teken()})();
