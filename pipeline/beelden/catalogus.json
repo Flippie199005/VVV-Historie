@@ -22283,7 +22283,6 @@
    "thumb": "thumb/b0971.jpg",
    "origineel": "originelen/b0971.jpg",
    "soort": "overig",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/1976 Promotie/76-promotie-1.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "783e8d29d29810783c8b211104296a874d02df6ab24bf281384e2ff7b0e0e557",
@@ -22291,7 +22290,19 @@
     "breed": 2480,
     "hoog": 1753
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-13",
+   "bron": "Boekscan, titel van het boek nog aan te vullen (collectie Dave)",
+   "bijschrift": "Boekpagina \"Promotie Wageningse Berg\" over FC Wageningen – FC VVV (1-2) van 13 juni 1976, waarmee VVV promoveerde naar de eredivisie."
   },
   {
    "id": "b0972",
@@ -22300,7 +22311,6 @@
    "thumb": "thumb/b0972.jpg",
    "origineel": "originelen/b0972.jpg",
    "soort": "overig",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/1976 Promotie/76-promotie-2.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "3d7969e4c127f86678cdb057b7357b3d9b6e7d4f0fa85416c4992c16f8e82240",
@@ -22308,7 +22318,19 @@
     "breed": 2480,
     "hoog": 1753
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-13",
+   "bron": "Boekscan, titel van het boek nog aan te vullen (collectie Dave)",
+   "bijschrift": "Boekpagina over de promotie op de Wageningse Berg (13 juni 1976), met het volle stadion en een spandoek van de VVV-aanhang."
   },
   {
    "id": "b0973",
@@ -22317,7 +22339,6 @@
    "thumb": "thumb/b0973.jpg",
    "origineel": "originelen/b0973.jpg",
    "soort": "overig",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/1976 Promotie/76-promotie-binnenstad.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "6c3619ca48c1a99edd391aff97ed620f1f74f74a5fc98ff5ca2432b7b9ab994c",
@@ -22325,7 +22346,15 @@
     "breed": 2014,
     "hoog": 1426
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06",
+   "bron": "Herkomst nog aan te vullen (collectie Dave)",
+   "bijschrift": "Feest in de Venlose binnenstad na de promotie naar de eredivisie, juni 1976."
   },
   {
    "id": "b0974",
@@ -22333,8 +22362,7 @@
    "bestand": "web/b0974.jpg",
    "thumb": "thumb/b0974.jpg",
    "origineel": "originelen/b0974.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/1976 Promotie/76-promotie-dagblad-1.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "75fc7d1fd5dbf3a77dc27914f4c4c5224915fda374d3e9483a197e02dcb512e2",
@@ -22342,7 +22370,19 @@
     "breed": 2015,
     "hoog": 2883
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06",
+   "bron": "Krantenknipsel, krant nog aan te vullen (collectie Dave)",
+   "bijschrift": "Krantenpagina \"We hebben er recht op!\" over de promotie van FC VVV, juni 1976."
   },
   {
    "id": "b0975",
@@ -22350,8 +22390,7 @@
    "bestand": "web/b0975.jpg",
    "thumb": "thumb/b0975.jpg",
    "origineel": "originelen/b0975.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "wedstrijdfoto",
    "aangeleverd_als": "1975-76 Promotie/1976 Promotie/76-promotie-goal-ger.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "8fdfadf5664b1790d93169aed93dfb11cca4d2db128298939a35dc1ed7c365a9",
@@ -22359,7 +22398,24 @@
     "breed": 1920,
     "hoog": 1080
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "ger-van-rosmalen"
+    }
+   ],
+   "datum": "1976-06-13",
+   "bron": "Boekscan, titel van het boek nog aan te vullen (collectie Dave)",
+   "bijschrift": "Ger van Rosmalen scoort het eerste doelpunt in FC Wageningen – FC VVV (1-2), 13 juni 1976 (boekpagina)."
   },
   {
    "id": "b0976",
@@ -22367,8 +22423,7 @@
    "bestand": "web/b0976.jpg",
    "thumb": "thumb/b0976.jpg",
    "origineel": "originelen/b0976.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "wedstrijdfoto",
    "aangeleverd_als": "1975-76 Promotie/1976 Promotie/76-promotie-goal2.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "b1b00257b7e1333fd26a1308776f4f26ef1ddbf84ca13cf0a13dd02cecb1dcd4",
@@ -22376,8 +22431,20 @@
     "breed": 1773,
     "hoog": 1080
    },
-   "koppelingen": [],
-   "datum_exif": "2021-05-02"
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum_exif": "2021-05-02",
+   "datum": "1976-06-13",
+   "bron": "Boekscan, titel van het boek nog aan te vullen (collectie Dave)",
+   "bijschrift": "Doelpunt voor FC VVV tegen FC Wageningen, 13 juni 1976 (boekpagina)."
   },
   {
    "id": "b0977",
@@ -22385,8 +22452,7 @@
    "bestand": "web/b0977.jpg",
    "thumb": "thumb/b0977.jpg",
    "origineel": "originelen/b0977.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/1976 Promotie/76-promotie-krant.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "661eda861c45cc71a745cafc3b14df265e099d8a0a48fb9e406188413c50a122",
@@ -22394,7 +22460,19 @@
     "breed": 4096,
     "hoog": 2896
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06",
+   "bron": "Krantenknipsel, krant nog aan te vullen (collectie Dave)",
+   "bijschrift": "Krantenpagina's \"We hebben er recht op!\" over de promotie van FC VVV in juni 1976."
   },
   {
    "id": "b0978",
@@ -22402,8 +22480,7 @@
    "bestand": "web/b0978.jpg",
    "thumb": "thumb/b0978.jpg",
    "origineel": "originelen/b0978.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/1976 Promotie/76-promotie-krant2.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "a34decd0a21e64c363edcea34068f3d558af29de402b9d40d57110acc9e868f9",
@@ -22411,8 +22488,16 @@
     "breed": 1122,
     "hoog": 1482
    },
-   "koppelingen": [],
-   "datum_exif": "2021-05-02"
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum_exif": "2021-05-02",
+   "datum": "1976-06",
+   "bron": "Krantenknipsel, krant nog aan te vullen (collectie Dave)",
+   "bijschrift": "Dagblad-pagina \"Zomernacht-carnaval ter ere van FC VVV\": Venlo viert de promotie, juni 1976."
   },
   {
    "id": "b0979",
@@ -22420,8 +22505,7 @@
    "bestand": "web/b0979.jpg",
    "thumb": "thumb/b0979.jpg",
    "origineel": "originelen/b0979.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "teamfoto",
    "aangeleverd_als": "1975-76 Promotie/1976 Promotie/76-promotie-team.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "9661815750d90dc7d7ee4f7e1fe323f10e22cfd0bbe89068ac693c93aaa4615f",
@@ -22429,7 +22513,83 @@
     "breed": 1920,
     "hoog": 1080
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-verbong"
+    },
+    {
+     "type": "persoon",
+     "id": "albert-van-der-weide"
+    },
+    {
+     "type": "persoon",
+     "id": "jos-bax"
+    },
+    {
+     "type": "persoon",
+     "id": "jos-klingen"
+    },
+    {
+     "type": "persoon",
+     "id": "mikan-jovanovic"
+    },
+    {
+     "type": "persoon",
+     "id": "jacques-hermans"
+    },
+    {
+     "type": "persoon",
+     "id": "ger-van-rosmalen"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-vercoulen"
+    },
+    {
+     "type": "persoon",
+     "id": "rob-baan"
+    },
+    {
+     "type": "persoon",
+     "id": "gerrit-kramer"
+    },
+    {
+     "type": "persoon",
+     "id": "marinus-van-dinter"
+    },
+    {
+     "type": "persoon",
+     "id": "joop-de-klerk"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-pala"
+    },
+    {
+     "type": "persoon",
+     "id": "stefan-kurcinac"
+    },
+    {
+     "type": "persoon",
+     "id": "marty-van-den-tillaar"
+    },
+    {
+     "type": "persoon",
+     "id": "eddy-sobczak"
+    },
+    {
+     "type": "persoon",
+     "id": "kees-jansen"
+    }
+   ],
+   "datum": "1975",
+   "bron": "Boekscan, titel van het boek nog aan te vullen (collectie Dave)",
+   "bijschrift": "De selectie van 1975-76. Staand v.l.n.r.: Jan van Dijk (masseur), Jan Verbong, Albert van der Weide, Jos Bax, Jos Klingen, Mikan Jovanovic, Jacques Hermans, Ger van Rosmalen, Huub Vercoulen, Rob Baan (trainer) en Gerrit Kramer. Gehurkt: Marinus van Dinter, Joop de Klerk, Piet Pala, Stevan Kurcinac, Martin van de Tillaar, Eddy Sobczak en Cees Jansen (boekpagina)."
   },
   {
    "id": "b0980",
@@ -22438,7 +22598,6 @@
    "thumb": "thumb/b0980.jpg",
    "origineel": "originelen/b0980.jpg",
    "soort": "overig",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/1976 Promotie/76-promotie.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "747ab216b5e4855f2b7c4e169d80486dac07cb204474cc85193fc0145384b8bd",
@@ -22446,7 +22605,15 @@
     "breed": 4960,
     "hoog": 3507
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06",
+   "bron": "Boekscan, titel van het boek nog aan te vullen (collectie Dave)",
+   "bijschrift": "Boekpagina met foto's van het promotiefeest van FC VVV, juni 1976."
   },
   {
    "id": "b0981",
@@ -22455,7 +22622,6 @@
    "thumb": "thumb/b0981.jpg",
    "origineel": "originelen/b0981.jpg",
    "soort": "overig",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/1976 Promotie/76-promtie-div.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "fdbeff3e10fd164671ececc20f55fa8273f86781ed11a6a6184e09fbc38b0e2a",
@@ -22463,7 +22629,15 @@
     "breed": 4096,
     "hoog": 2896
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06",
+   "bron": "Boekscan, titel van het boek nog aan te vullen (collectie Dave)",
+   "bijschrift": "Boekpagina met foto's van het promotiefeest van FC VVV, juni 1976 (tweede scan van dezelfde pagina als b0980)."
   },
   {
    "id": "b0982",
@@ -22472,7 +22646,6 @@
    "thumb": "thumb/b0982.jpg",
    "origineel": "originelen/b0982.jpg",
    "soort": "overig",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/1976 Promotie/76-promtie-publiek.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "3a88b42f4e411cba6c85c9db3d64c28b20b2ed08a89c2f6338df57ebb327a880",
@@ -22480,7 +22653,15 @@
     "breed": 1139,
     "hoog": 845
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06",
+   "bron": "Herkomst nog aan te vullen (collectie Dave)",
+   "bijschrift": "Juichende VVV-supporters bij de promotie, juni 1976."
   },
   {
    "id": "b0983",
@@ -22489,7 +22670,6 @@
    "thumb": "thumb/b0983.jpg",
    "origineel": "originelen/b0983.jpg",
    "soort": "overig",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/1976 Promotie/76-promtie-rob-baan2.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "e3f5491ebb75da42dd9c507e3bd6a93aece6574248ffdeed7f4ca585ebeffe55",
@@ -22497,7 +22677,19 @@
     "breed": 1440,
     "hoog": 1211
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "rob-baan"
+    }
+   ],
+   "datum": "1976-06",
+   "bron": "Herkomst nog aan te vullen (collectie Dave)",
+   "bijschrift": "Trainer Rob Baan (rechts, met bril) viert de promotie, juni 1976."
   },
   {
    "id": "b0984",
@@ -22505,8 +22697,7 @@
    "bestand": "web/b0984.jpg",
    "thumb": "thumb/b0984.jpg",
    "origineel": "originelen/b0984.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "wedstrijdfoto",
    "aangeleverd_als": "1975-76 Promotie/75-11-02 VVV - Vitesse 1-1/VVV  Vitesse 1975 2.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "4cd0b9532ee6429c7ef400178f0022a427108b48aead479d4c24b06e1392e12b",
@@ -22514,8 +22705,21 @@
     "breed": 2953,
     "hoog": 1783
    },
-   "koppelingen": [],
-   "datum_exif": "2019-12-19"
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1975-11-02",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum_exif": "2019-12-19",
+   "datum": "1975-11-02",
+   "bron": "Herkomst nog aan te vullen (collectie Dave)",
+   "bijschrift": "FC VVV – Vitesse (1-1), 2 november 1975 in De Koel."
   },
   {
    "id": "b0985",
@@ -22523,8 +22727,7 @@
    "bestand": "web/b0985.jpg",
    "thumb": "thumb/b0985.jpg",
    "origineel": "originelen/b0985.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "wedstrijdfoto",
    "aangeleverd_als": "1975-76 Promotie/75-11-02 VVV - Vitesse 1-1/VVV Vitesse  1975.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "c80e7aecf352738c9b36ee9af95849efbfe05b33b7e6a951c76e0f626cc5c102",
@@ -22532,8 +22735,20 @@
     "breed": 2953,
     "hoog": 1599
    },
-   "koppelingen": [],
-   "datum_exif": "2019-12-19"
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1975-11-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum_exif": "2019-12-19",
+   "datum": "1975-11-02",
+   "bron": "Herkomst nog aan te vullen (collectie Dave)",
+   "bijschrift": "FC VVV – Vitesse (1-1), 2 november 1975 in De Koel."
   },
   {
    "id": "b0986",
@@ -22541,8 +22756,7 @@
    "bestand": "web/b0986.jpg",
    "thumb": "thumb/b0986.jpg",
    "origineel": "originelen/b0986.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/75-12-21 VVV - Haarlem 2-3/75-dece-2-3-haarlem.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "a0c9cb8982028a5d7a5ca0999284fd572c8b862c728621b0672a40541b1401ad",
@@ -22550,7 +22764,20 @@
     "breed": 1240,
     "hoog": 1753
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1975-12-21",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1975-12-21",
+   "bron": "Krantenknipsel, krant nog aan te vullen (collectie Dave)",
+   "bijschrift": "Krantenpagina \"VVV maakte het onmogelijke nog bijna waar\" over FC VVV – Haarlem (2-3), 21 december 1975."
   },
   {
    "id": "b0987",
@@ -22558,8 +22785,7 @@
    "bestand": "web/b0987.jpg",
    "thumb": "thumb/b0987.jpg",
    "origineel": "originelen/b0987.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "wedstrijdfoto",
    "aangeleverd_als": "1975-76 Promotie/76-03-28 Helmond Sport - VVV 0-1/76-helmond.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "1d79f045a1e0d2aec0b24928341aadf5cb24fedccdb153f1c25b2689e6bce492",
@@ -22567,7 +22793,24 @@
     "breed": 1008,
     "hoog": 569
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-03-28",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "eddy-beckers"
+    }
+   ],
+   "datum": "1976-03-28",
+   "bron": "Boekscan, titel van het boek nog aan te vullen (collectie Dave)",
+   "bijschrift": "Helmond Sport – FC VVV 0-1 (28 maart 1976). Uitspelend tegen Helmond Sport kwam Eddie Beckers tot de winnende treffer; VVV bleef zo in de race om het kampioenschap (boekpagina)."
   },
   {
    "id": "b0988",
@@ -22576,7 +22819,6 @@
    "thumb": "thumb/b0988.jpg",
    "origineel": "originelen/b0988.jpg",
    "soort": "overig",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/76-04-24 Haarlem - VVV 1-0/NL-HaNA_2.24.01.05_0_928-5380-groot.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "4a1b83d608d3845988d66b37d392d8380b8641869dea50a61fe6630be531e94b",
@@ -22584,7 +22826,20 @@
     "breed": 3682,
     "hoog": 2445
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-04-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "toestemming": "Anefo-collectie Nationaal Archief, CC0",
+   "datum": "1976-04-24",
+   "bron": "Anefo / Nationaal Archief, 2.24.01.05, bestanddeel 928-5380",
+   "bijschrift": "Haarlem – FC VVV (1-0), 24 april 1976: een juichende supporter."
   },
   {
    "id": "b0989",
@@ -22592,8 +22847,7 @@
    "bestand": "web/b0989.jpg",
    "thumb": "thumb/b0989.jpg",
    "origineel": "originelen/b0989.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "wedstrijdfoto",
    "aangeleverd_als": "1975-76 Promotie/76-04-24 Haarlem - VVV 1-0/NL-HaNA_2.24.01.05_0_928-5381-groot.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "28639098ccf4e62af1ed5de969328a153c9be6d2089464dcdaaaf6389dee7b00",
@@ -22601,7 +22855,20 @@
     "breed": 3682,
     "hoog": 2445
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-04-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "toestemming": "Anefo-collectie Nationaal Archief, CC0",
+   "datum": "1976-04-24",
+   "bron": "Anefo / Nationaal Archief, 2.24.01.05, bestanddeel 928-5381",
+   "bijschrift": "Haarlem – FC VVV (1-0), 24 april 1976."
   },
   {
    "id": "b0990",
@@ -22609,8 +22876,7 @@
    "bestand": "web/b0990.jpg",
    "thumb": "thumb/b0990.jpg",
    "origineel": "originelen/b0990.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "wedstrijdfoto",
    "aangeleverd_als": "1975-76 Promotie/76-04-24 Haarlem - VVV 1-0/NL-HaNA_2.24.01.05_0_928-5382-groot.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "cdfd11d455fd83f6733b55cde4d2fffee6ecbc6a989a31197117965631a5193b",
@@ -22618,7 +22884,20 @@
     "breed": 3682,
     "hoog": 2445
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-04-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "toestemming": "Anefo-collectie Nationaal Archief, CC0",
+   "datum": "1976-04-24",
+   "bron": "Anefo / Nationaal Archief, 2.24.01.05, bestanddeel 928-5382",
+   "bijschrift": "Haarlem – FC VVV (1-0), 24 april 1976."
   },
   {
    "id": "b0991",
@@ -22626,8 +22905,7 @@
    "bestand": "web/b0991.jpg",
    "thumb": "thumb/b0991.jpg",
    "origineel": "originelen/b0991.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/76-04-24 Haarlem - VVV 1-0/ddd_010560444_mpeg21_p013_image.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "78fff6af07cb44784f709d77cbd80e00d7d1acb1cf3b1af20aa578d11f3a3b18",
@@ -22635,7 +22913,19 @@
     "breed": 2048,
     "hoog": 2890
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-04-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-04-24",
+   "bron": "Delpher (KB), krantenpagina ddd:010560444:mpeg21:p013",
+   "bijschrift": "Sportpagina met het verslag van Haarlem – FC VVV (1-0), 24 april 1976."
   },
   {
    "id": "b0992",
@@ -22643,8 +22933,7 @@
    "bestand": "web/b0992.jpg",
    "thumb": "thumb/b0992.jpg",
    "origineel": "originelen/b0992.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/76-04-24 Haarlem - VVV 1-0/ddd_011017532_mpeg21_p014_image.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "decf7da9d4588765fec054cfa25e9c1c20473802e715f94d298dfe1592527fb9",
@@ -22652,7 +22941,19 @@
     "breed": 2048,
     "hoog": 2799
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-04-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-04-24",
+   "bron": "Delpher (KB), krantenpagina ddd:011017532:mpeg21:p014",
+   "bijschrift": "Sportpagina met \"FC VVV is lel in Haarlem\" over Haarlem – FC VVV (1-0), 24 april 1976."
   },
   {
    "id": "b0993",
@@ -22660,8 +22961,7 @@
    "bestand": "web/b0993.jpg",
    "thumb": "thumb/b0993.jpg",
    "origineel": "originelen/b0993.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "wedstrijdfoto",
    "aangeleverd_als": "1975-76 Promotie/76-06-05 Vitesse - VVV 0-0/NL-HaNA_2.24.01.05_0_928-6281-groot.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "b209ef9917f512d99227c88e2a64e7a48faf4adccd2b7d54bfba81f4715efeca",
@@ -22669,7 +22969,20 @@
     "breed": 3682,
     "hoog": 2445
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "toestemming": "Anefo-collectie Nationaal Archief, CC0",
+   "datum": "1976-06-05",
+   "bron": "Anefo / Nationaal Archief, 2.24.01.05, bestanddeel 928-6281",
+   "bijschrift": "Vitesse – FC VVV (0-0) in de nacompetitie, 5 juni 1976."
   },
   {
    "id": "b0994",
@@ -22677,8 +22990,7 @@
    "bestand": "web/b0994.jpg",
    "thumb": "thumb/b0994.jpg",
    "origineel": "originelen/b0994.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "wedstrijdfoto",
    "aangeleverd_als": "1975-76 Promotie/76-06-05 Vitesse - VVV 0-0/NL-HaNA_2.24.01.05_0_928-6282-groot.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "94be884692a7e003cd9ec8a168c2a37b4694d11766ce02035aa97695901e1da0",
@@ -22686,7 +22998,20 @@
     "breed": 3682,
     "hoog": 2445
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "toestemming": "Anefo-collectie Nationaal Archief, CC0",
+   "datum": "1976-06-05",
+   "bron": "Anefo / Nationaal Archief, 2.24.01.05, bestanddeel 928-6282",
+   "bijschrift": "Vitesse – FC VVV (0-0) in de nacompetitie, 5 juni 1976."
   },
   {
    "id": "b0995",
@@ -22694,8 +23019,7 @@
    "bestand": "web/b0995.jpg",
    "thumb": "thumb/b0995.jpg",
    "origineel": "originelen/b0995.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "wedstrijdfoto",
    "aangeleverd_als": "1975-76 Promotie/76-06-10 VVV - Fortuna 2-1/1976 Fortuna.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "b6f16857192cb3f67e84468314ecd35107fbc1f259addb4a975a618ff2d668b7",
@@ -22703,7 +23027,20 @@
     "breed": 1240,
     "hoog": 1753
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-10",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-10",
+   "bron": "Boekscan, titel van het boek nog aan te vullen (collectie Dave)",
+   "bijschrift": "FC VVV – Fortuna Sittard (2-1) in de nacompetitie, 10 juni 1976 (boekpagina)."
   },
   {
    "id": "b0996",
@@ -22711,8 +23048,7 @@
    "bestand": "web/b0996.jpg",
    "thumb": "thumb/b0996.jpg",
    "origineel": "originelen/b0996.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "wedstrijdfoto",
    "aangeleverd_als": "1975-76 Promotie/76-06-10 VVV - Fortuna 2-1/76-nacompetitie-fortuna.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "f653c84708529e5c5a1c27b7cbca8cb7793891f7c668f2dccac308527930ebe4",
@@ -22720,7 +23056,19 @@
     "breed": 4096,
     "hoog": 2896
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-10",
+   "bron": "Boekscan, titel van het boek nog aan te vullen (collectie Dave)",
+   "bijschrift": "Boekpagina's met wedstrijdfoto's van FC VVV – Fortuna Sittard (2-1) in de nacompetitie, 10 juni 1976."
   },
   {
    "id": "b0997",
@@ -22728,8 +23076,7 @@
    "bestand": "web/b0997.jpg",
    "thumb": "thumb/b0997.jpg",
    "origineel": "originelen/b0997.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/76-06-10 VVV - Fortuna 2-1/KBPERS01_002921009_mpeg21_p00029_image.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "7ae495cf4d64b29e4add2c9690bf07cefa00cfd315d1c5714706b099d68b66b8",
@@ -22737,7 +23084,19 @@
     "breed": 2048,
     "hoog": 2805
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-10",
+   "bron": "Delpher (KB), krantenpagina KBPERS01:002921009:mpeg21:p00029",
+   "bijschrift": "Sportpagina \"Fortuna legt het loodje\" over FC VVV – Fortuna Sittard (2-1), nacompetitie, 10 juni 1976."
   },
   {
    "id": "b0998",
@@ -22745,8 +23104,7 @@
    "bestand": "web/b0998.jpg",
    "thumb": "thumb/b0998.jpg",
    "origineel": "originelen/b0998.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/76-06-10 VVV - Fortuna 2-1/ddd_010563771_mpeg21_p019_image.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "7df6e6b2f8712f0ca92fc175b4b916e813d1966c427b84c5e8706b3438c7b4f5",
@@ -22754,7 +23112,19 @@
     "breed": 2048,
     "hoog": 2831
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-10",
+   "bron": "Delpher (KB), krantenpagina ddd:010563771:mpeg21:p019",
+   "bijschrift": "Sportpagina \"FC VVV agressiever\" over FC VVV – Fortuna Sittard (2-1), nacompetitie, 10 juni 1976."
   },
   {
    "id": "b0999",
@@ -22762,8 +23132,7 @@
    "bestand": "web/b0999.jpg",
    "thumb": "thumb/b0999.jpg",
    "origineel": "originelen/b0999.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/76-06-10 VVV - Fortuna 2-1/ddd_011199904_mpeg21_p019_image.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "f5bb1589a03305dc7d875c23284a0de6f767445f438eafd2aaa8eb840cf0896c",
@@ -22771,7 +23140,19 @@
     "breed": 2048,
     "hoog": 2858
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-10",
+   "bron": "Delpher (KB), krantenpagina ddd:011199904:mpeg21:p019",
+   "bijschrift": "Sportpagina \"VVV nadert de eredivisie\" na FC VVV – Fortuna Sittard (2-1), 10 juni 1976."
   },
   {
    "id": "b1000",
@@ -22780,7 +23161,6 @@
    "thumb": "thumb/b1000.jpg",
    "origineel": "originelen/b1000.jpg",
    "soort": "overig",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/76-nacomp-rob-baan.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "9cb05485bee80dc67bcba49eeff95ad12168467a57c80a0ffd2b74e328aa5f64",
@@ -22788,7 +23168,23 @@
     "breed": 4096,
     "hoog": 2896
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "rob-baan"
+    }
+   ],
+   "datum": "1976-06-13",
+   "bron": "Boekscan, titel van het boek nog aan te vullen (collectie Dave)",
+   "bijschrift": "Trainer Rob Baan op de schouders van de supporters na FC Wageningen – FC VVV (1-2), 13 juni 1976 (boekpagina)."
   },
   {
    "id": "b1001",
@@ -22797,7 +23193,6 @@
    "thumb": "thumb/b1001.jpg",
    "origineel": "originelen/b1001.jpg",
    "soort": "overig",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/76-nacompetite-4.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "035ff3f257d86f6cf93ce9a7f6484abf7be52d972f0384c382752b6e3929491f",
@@ -22805,7 +23200,19 @@
     "breed": 4096,
     "hoog": 2896
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-13",
+   "bron": "Boekscan, titel van het boek nog aan te vullen (collectie Dave)",
+   "bijschrift": "Boekpagina's met foto's rond de promotiewedstrijd tegen FC Wageningen, 13 juni 1976."
   },
   {
    "id": "b1002",
@@ -22814,7 +23221,6 @@
    "thumb": "thumb/b1002.jpg",
    "origineel": "originelen/b1002.jpg",
    "soort": "overig",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/76-nacompetitie-publiek.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "7156b35345821a25106b49f75e331feb471565a98e1f6e7f01cdd4a8b67791c9",
@@ -22822,7 +23228,19 @@
     "breed": 2111,
     "hoog": 1487
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-13",
+   "bron": "Herkomst nog aan te vullen (collectie Dave)",
+   "bijschrift": "VVV-supporters met vlaggen op de Wageningse Berg, 13 juni 1976."
   },
   {
    "id": "b1003",
@@ -22831,7 +23249,6 @@
    "thumb": "thumb/b1003.jpg",
    "origineel": "originelen/b1003.jpg",
    "soort": "overig",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/76-promotie-publiek.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "e48b0e32acfd1b3eb54e83cc0e9468b724f46736d7749dd2c45cd80f19cf9e3f",
@@ -22839,8 +23256,20 @@
     "breed": 1435,
     "hoog": 1080
    },
-   "koppelingen": [],
-   "datum_exif": "2021-05-02"
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum_exif": "2021-05-02",
+   "datum": "1976-06-13",
+   "bron": "Herkomst nog aan te vullen (collectie Dave)",
+   "bijschrift": "Juichende VVV-supporters bij de promotie in Wageningen, 13 juni 1976."
   },
   {
    "id": "b1004",
@@ -22848,8 +23277,7 @@
    "bestand": "web/b1004.jpg",
    "thumb": "thumb/b1004.jpg",
    "origineel": "originelen/b1004.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/ABCDDD_010819945_mpeg21_p011_image.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "a1071b55aae80086c175a026dbc91c0956c7c2e220aab767ff9599742fe79fba",
@@ -22857,7 +23285,19 @@
     "breed": 2048,
     "hoog": 2802
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-13",
+   "bron": "Delpher (KB), krantenpagina ABCDDD:010819945:mpeg21:p011",
+   "bijschrift": "Sportpagina \"FC VVV mentaal het sterkst\" over FC Wageningen – FC VVV (1-2), 13 juni 1976."
   },
   {
    "id": "b1005",
@@ -22865,8 +23305,7 @@
    "bestand": "web/b1005.jpg",
    "thumb": "thumb/b1005.jpg",
    "origineel": "originelen/b1005.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/ABCDDD_010840283_mpeg21_p009_image.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "f8234809fe0bb0ba76bbda2d7acd3bec311b972061be0630a68ed1b894196964",
@@ -22874,7 +23313,19 @@
     "breed": 2048,
     "hoog": 2726
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-13",
+   "bron": "Delpher (KB), krantenpagina ABCDDD:010840283:mpeg21:p009",
+   "bijschrift": "Parool Sport: \"Triomf van de gerechtigheid op de Berg\" over FC Wageningen – FC VVV (1-2), 13 juni 1976."
   },
   {
    "id": "b1006",
@@ -22882,8 +23333,7 @@
    "bestand": "web/b1006.jpg",
    "thumb": "thumb/b1006.jpg",
    "origineel": "originelen/b1006.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "wedstrijdfoto",
    "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/Wageningse Berg Promotie 1976.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "5618d87cae6d3041c8695bae5d524fb087b858d7c9a19bd0fd3f485c3cc91ea4",
@@ -22891,8 +23341,20 @@
     "breed": 358,
     "hoog": 192
    },
-   "koppelingen": [],
-   "datum_exif": "2010-05-10"
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum_exif": "2010-05-10",
+   "datum": "1976-06-13",
+   "bron": "Herkomst nog aan te vullen (collectie Dave)",
+   "bijschrift": "Doelpunt van FC VVV op de Wageningse Berg, 13 juni 1976 (zelfde foto als b0975)."
   },
   {
    "id": "b1007",
@@ -22900,8 +23362,7 @@
    "bestand": "web/b1007.jpg",
    "thumb": "thumb/b1007.jpg",
    "origineel": "originelen/b1007.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/ddd_010375876_mpeg21_p005_image.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "c424cb8d82545c386a93ec7918e9c014eed42e80a8b3ad0b39c2bca9c6bf34e4",
@@ -22909,7 +23370,19 @@
     "breed": 2048,
     "hoog": 2911
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-13",
+   "bron": "Delpher (KB), krantenpagina ddd:010375876:mpeg21:p005",
+   "bijschrift": "Sportpagina over de promotie van FC VVV na FC Wageningen – FC VVV (1-2), 13 juni 1976."
   },
   {
    "id": "b1008",
@@ -22917,8 +23390,7 @@
    "bestand": "web/b1008.jpg",
    "thumb": "thumb/b1008.jpg",
    "origineel": "originelen/b1008.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/ddd_010563772_mpeg21_p021_image.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "433db924ec3a86bb951ff1086cd894ee5f8f5abe3e052cad6e4b9a9a3ef96b33",
@@ -22926,7 +23398,19 @@
     "breed": 2048,
     "hoog": 2771
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-13",
+   "bron": "Delpher (KB), krantenpagina ddd:010563772:mpeg21:p021",
+   "bijschrift": "Sportpagina \"FC VVV speelt met twaalf man\" over FC Wageningen – FC VVV (1-2), 13 juni 1976."
   },
   {
    "id": "b1009",
@@ -22934,8 +23418,7 @@
    "bestand": "web/b1009.jpg",
    "thumb": "thumb/b1009.jpg",
    "origineel": "originelen/b1009.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/ddd_010563773_mpeg21_p016_image.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "58fd01ae8d4e967793ec896184166df0a67eb03a30458909e3b75208797a4e33",
@@ -22943,7 +23426,19 @@
     "breed": 2048,
     "hoog": 2818
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-13",
+   "bron": "Delpher (KB), krantenpagina ddd:010563773:mpeg21:p016",
+   "bijschrift": "Sportpagina \"Venlose triomf in slotfase nog in gevaar\" over FC Wageningen – FC VVV (1-2), 13 juni 1976."
   },
   {
    "id": "b1010",
@@ -22951,8 +23446,7 @@
    "bestand": "web/b1010.jpg",
    "thumb": "thumb/b1010.jpg",
    "origineel": "originelen/b1010.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "krantenknipsel",
    "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/ddd_011199906_mpeg21_p010_image.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "12b236ea8ebc8396283bf2a5d09e7d05a3d41d83581adfbe10284fbc897bd42a",
@@ -22960,7 +23454,19 @@
     "breed": 2048,
     "hoog": 2886
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-13",
+   "bron": "Delpher (KB), krantenpagina ddd:011199906:mpeg21:p010",
+   "bijschrift": "Sportpagina \"Wageningse Berg een stukje Venlo – VVV dankt veel aan het legioen\", juni 1976."
   },
   {
    "id": "b1011",
@@ -22969,7 +23475,6 @@
    "thumb": "thumb/b1011.jpg",
    "origineel": "originelen/b1011.jpg",
    "soort": "overig",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/promotieWageningen76.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "6e4911acd791d97e0d266b8e8dab80982068cd469ea9a7631c829d79f19ea71f",
@@ -22977,7 +23482,19 @@
     "breed": 2933,
     "hoog": 2422
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-06-13",
+   "bron": "Herkomst nog aan te vullen (collectie Dave)",
+   "bijschrift": "Trainer Rob Baan op de schouders na de promotie in Wageningen, 13 juni 1976 (zelfde foto als b1000)."
   },
   {
    "id": "b1012",
@@ -22985,8 +23502,7 @@
    "bestand": "web/b1012.jpg",
    "thumb": "thumb/b1012.jpg",
    "origineel": "originelen/b1012.jpg",
-   "soort": "overig",
-   "status": "te_beschrijven",
+   "soort": "wedstrijdfoto",
    "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/wageningen 13 jun 1976 doelpunt ger van rosmalen.jpg",
    "toegevoegd": "2026-12-06",
    "sha256": "4b15caa50271a95b17a94f74d5eecfd288ef378489b5f8059377b7d394df24d1",
@@ -22994,7 +23510,23 @@
     "breed": 1181,
     "hoog": 900
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    },
+    {
+     "type": "persoon",
+     "id": "ger-van-rosmalen"
+    }
+   ],
+   "datum": "1976-06-13",
+   "bron": "Herkomst nog aan te vullen (collectie Dave)",
+   "bijschrift": "Doelpunt van Ger van Rosmalen in FC Wageningen – FC VVV (1-2), 13 juni 1976."
   },
   {
    "id": "b1013",
@@ -27294,7 +27826,6 @@
    "thumb": "thumb/b1258.jpg",
    "origineel": "originelen/b1258.mp4",
    "soort": "video",
-   "status": "te_beschrijven",
    "aangeleverd_als": "OneDrive_1_6-12-2026/1925/VVV - PSV/VVV-Venlo in de Jaren 20.mp4",
    "toegevoegd": "2026-12-06",
    "sha256": "807dc080fbbbe0fee2a8d8e8cf41a774772116a3363b19724547fd220b3adfbb",
@@ -27303,7 +27834,20 @@
     "hoog": 1080,
     "duur_s": 155.0
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1925-10-04",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1925-1926"
+    }
+   ],
+   "datum": "1925-10-04",
+   "bron": "Video \"VVV-Venlo in de jaren 20\" (maker nog aan te vullen)",
+   "bijschrift": "Filmbeelden (2,5 minuut) die in de video aan VVV – PSV (0-2) van 4 oktober 1925 worden toegeschreven: 2e klasse B, eerste competitieduel ooit tussen beide clubs."
   },
   {
    "id": "b1259",
@@ -27312,7 +27856,6 @@
    "thumb": "thumb/b1259.jpg",
    "origineel": "originelen/b1259.mp4",
    "soort": "video",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/76-02-22 Groningen - VVV 0-2/Groningen - VVV 0-2 75-76.mp4",
    "toegevoegd": "2026-12-06",
    "sha256": "356186c22cdb51fe58019b265b6d1fa01b3e69a6a49fa381dc3d39db0b8b4b20",
@@ -27321,7 +27864,20 @@
     "hoog": 480,
     "duur_s": 355.9
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-02-22",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-02-22",
+   "bron": "Filmbeelden, herkomst nog aan te vullen",
+   "bijschrift": "Filmbeelden (bijna 6 minuten) van FC Groningen – FC VVV (0-2), 22 februari 1976."
   },
   {
    "id": "b1260",
@@ -27330,7 +27886,6 @@
    "thumb": "thumb/b1260.jpg",
    "origineel": "originelen/b1260.mp4",
    "soort": "video",
-   "status": "te_beschrijven",
    "aangeleverd_als": "1975-76 Promotie/76-03-21 VVV - Heereveen 1-0/VVV - Heereveen 1-0 75-76.mp4",
    "toegevoegd": "2026-12-06",
    "sha256": "7b3fc3efb7e86bf480b62d7b084efd5fd900cda56d17caa2996bf4725e8ee24c",
@@ -27339,7 +27894,20 @@
     "hoog": 480,
     "duur_s": 395.7
    },
-   "koppelingen": []
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-03-21",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ],
+   "datum": "1976-03-21",
+   "bron": "Filmbeelden, herkomst nog aan te vullen",
+   "bijschrift": "Filmbeelden (ruim 6,5 minuut) van FC VVV – SC Heerenveen (1-0), 21 maart 1976."
   }
  ]
 }

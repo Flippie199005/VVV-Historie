@@ -2983,6 +2983,65 @@
   },
   {
    "seizoen": "1925-1926",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "PSV",
+   "d": "1925-10-04",
+   "gf": 0,
+   "ga": 2,
+   "note": "Eerste competitieduel tussen VVV en PSV. Beide clubs speelden in 1925-26 in de 2e klasse B van afdeling IV (Zuid), samen met VOS, Boxtel, Helmond, De Roodborstjes, TSV, LONGA en VSC. Op dezelfde dag won PSV 3 met 2-1 van VVV 2.",
+   "bronnen": [
+    {
+     "naam": "Tilburgsche Courant",
+     "datum": "1925-10-05",
+     "rubriek": "Competitieuitslagen Zondag 4 Oct.: VVV—PSV 0—2",
+     "delpher": "ddd:010192491:mpeg21:a0048"
+    },
+    {
+     "naam": "Het Huisgezin",
+     "datum": "1925-10-05",
+     "rubriek": "Sport en Wedstrijden: VVV—PSV 0—2",
+     "delpher": "MMKB19:000017082:mpeg21:a00036"
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1925-08-22",
+     "rubriek": "Competitie-indeeling afdeeling IV, 2e klasse B",
+     "delpher": "MMRHCE01:000054526:mpeg21:a0019"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1925-1926",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "PSV",
+   "d": "1926-02-07",
+   "gf": 1,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1926-02-08",
+     "rubriek": "Voetbaluitslagen Het Zuiden: PSV—VVV 4—1",
+     "delpher": "MMKB23:001967032:mpeg21:a00043"
+    },
+    {
+     "naam": "Het Volk",
+     "datum": "1926-02-08",
+     "rubriek": "Uitslagen 2e klasse B: PSV—VVV 4—1",
+     "delpher": "ddd:011083693:mpeg21:a0186"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1925-1926",
    "competitie": "KNVB-beker",
    "tp": "A",
    "c": "B",
