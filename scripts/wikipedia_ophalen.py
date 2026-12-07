@@ -23,7 +23,8 @@ for j in range(van, tot + 1):
     sz = f'{j - 1}/{j % 100:02d}'
     titels = [f'VVV-Venlo in het seizoen {sz}']
     for comp in ('Eredivisie', 'Eerste divisie', 'Tweede divisie'):
-        titels += [f'{comp} {sz}', f'{comp} {sz}/Wedstrijden']
+        titels += [f'{comp} {sz}', f'{comp} {sz}/Wedstrijden', f'{comp} {sz} (nacompetitie)', f'{comp} {sz} (nacompetitie)/Wedstrijden']
+    titels += [f'KNVB beker {sz}', f'KNVB beker {sz}/Wedstrijden', f'Play-offs om promotie/degradatie {sz}'.replace(f' {sz}', f' {j}') ]
     for t in titels:
         pad = os.path.join(uit, t.replace('/', '_') + '.txt')
         if os.path.exists(pad): continue
