@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 1352,
+ "_hoogste_id_ooit": 1353,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -523,8 +523,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "piet-pala",
-     "hoofd": true
+     "id": "piet-pala"
     }
    ]
   },
@@ -33434,6 +33433,25 @@
     {
      "type": "seizoen",
      "id": "1930-1931"
+    }
+   ]
+  },
+  {
+   "id": "b1353",
+   "bestand": "foto/piet-pala-voetbalplaatje.jpg",
+   "thumb": "foto/piet-pala-voetbalplaatje_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Piet Pala in het rood-witte shirt van FC VVV, op een voetbalplaatje (tweede helft jaren zeventig)",
+   "bron": "voetbalplaatje \"Piet Pala – FC VVV\"; collectie Dave",
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "voetbalplaatje"
+   ],
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "piet-pala",
+     "hoofd": true
     }
    ]
   }

@@ -392,14 +392,6 @@
     "bron": "archief VVV-Venlo"
    }
   ],
-  "Piet Pala": [
-   {
-    "src": "foto/piet-pala.jpg",
-    "thumb": "foto/piet-pala_t.jpg",
-    "caption": "Piet Pala · Foto: archief VVV-Venlo",
-    "bron": "archief VVV-Venlo"
-   }
-  ],
   "Gijs Nass": [
    {
     "src": "foto/gijs-nass.jpg",
@@ -601,6 +593,14 @@
     "thumb": "foto/marinus-dijkhuizen_t.jpg",
     "caption": "Marinus Dijkhuizen, trainer van VVV-Venlo · Foto: VVV-Venlo",
     "bron": "VVV-Venlo"
+   }
+  ],
+  "Piet Pala": [
+   {
+    "src": "foto/piet-pala-voetbalplaatje.jpg",
+    "thumb": "foto/piet-pala-voetbalplaatje_t.jpg",
+    "caption": "Piet Pala in het rood-witte shirt van FC VVV, op een voetbalplaatje (tweede helft jaren zeventig)",
+    "bron": "voetbalplaatje \"Piet Pala – FC VVV\"; collectie Dave"
    }
   ]
  },
