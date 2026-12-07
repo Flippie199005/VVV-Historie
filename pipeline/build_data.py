@@ -1325,6 +1325,58 @@ for _s0, _t0 in _d['tables'].items(): _punten(_t0['rows'], _s0)
 for _s0, _delen in _d.get('seizoen_delen', {}).items():
     for _dl in _delen:
         if isinstance(_dl.get('stand'), dict): _punten(_dl['stand']['rows'], _s0)
+# ---------- bronnenlijst per wedstrijd ----------
+# Eén lijst per wedstrijd met welke bron welke gegevens levert: afgeleid uit src (per veld) en bronnen
+# (krantenverslagen), aangevuld met pipeline/wedstrijd_bronnen.json (handmatig, met verschillen per bron).
+_BRNAAM = {'TM': ('Transfermarkt', 'https://www.transfermarkt.nl'), 'VB': ('voetbal.com', 'https://www.voetbal.com'),
+           'site': ('Clubarchief VVV-Venlo (historiesite)', None), 'WP': ('Wikipedia', 'https://nl.wikipedia.org'),
+           'voetbalarchieven': ('voetbalarchieven.nl', 'https://www.voetbalarchieven.nl')}
+_VELD = {'m': 'uitslag', 'b': 'uitslag', 'd': 'datum', 'h': 'thuis/uit', 'a': 'toeschouwers', 'ev': 'doelpunten',
+         'lu': 'opstelling', 'lu_k': 'kaarten in de opstelling', 'lu_g': 'doelpunten in de opstelling', 'cd': 'kaarten',
+         'rf': 'scheidsrechter', 'ht': 'ruststand', 'pv': 'penalty\'s'}
+_WB = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wedstrijd_bronnen.json'), encoding='utf-8'))
+_wb_gebruikt = set()
+_AMLINK = {}
+for _w in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'amateur', 'wedstrijden.json'), encoding='utf-8'))['wedstrijden']:
+    for _b in _w.get('bronnen', []):
+        _nm = f"{_b['naam']} {_b.get('datum', '')}".strip()
+        _ln = _b.get('url') or (f"https://resolver.kb.nl/resolve?urn={_b['delpher']}" if _b.get('delpher') else None)
+        if _w.get('d'): _AMLINK[(_w['d'], _nm)] = (_ln, _b.get('rubriek'))
+for _m in _d['matches']:
+    _bl = collections.OrderedDict()
+    def _voeg(naam, link=None, veld=None, **x):
+        e = _bl.setdefault(naam, {'naam': naam, **({'link': link} if link else {}), 'velden': []})
+        if veld and veld not in e['velden']: e['velden'].append(veld)
+        e.update({k: v for k, v in x.items() if v})
+    for _k, _v in (_m.get('src') or {}).items():
+        _veld = _VELD.get(_k)
+        if not _veld or not isinstance(_v, str): continue
+        for _c in re.split(r'\+|/', _v.split(' ')[0]):
+            if _c in _BRNAAM: _voeg(*_BRNAAM[_c], veld=_veld)
+        if _v.startswith('voetbalarchieven'): _voeg(*_BRNAAM['voetbalarchieven'], veld=_veld)
+        if _v in ('oefen', 'toegevoegd') and _k == 'm': _voeg(*_BRNAAM['site'], veld='uitslag')
+        if re.match(r'(kranten|krant|krantenverslag|Dagblad|Gazet|Krantenknipsel|Limburg)', _v):
+            _voeg('Krantenverslagen (Delpher)', 'https://www.delpher.nl', veld=_veld)
+        if _v.startswith('nl.wikipedia'): _voeg(*_BRNAAM['WP'], veld=_veld)
+    for _b in _m.get('bronnen') or []:
+        if isinstance(_b, str):
+            _ln, _rb = _AMLINK.get((_m['d'], _b), (None, None))
+            _voeg(_b, _ln, veld='verslag', notitie=_rb)
+    _sl = [k for k in (f"{_m['d']}|{_m['o']}", _m['d']) if k in _WB]
+    for _e in (_WB[_sl[0]] if _sl else []):
+        _link = _e.get('link') or (f"https://resolver.kb.nl/resolve?urn={_e['delpher']}" if _e.get('delpher') else None)
+        _nm = _e['naam'] + (f" {_e['datum']}" if _e.get('datum') else '')
+        _bl.pop(_nm, None)
+        _bl[_nm] = {k: v for k, v in {'naam': _nm, 'link': _link, 'velden': _e.get('velden', []),
+                                       'verschillen': _e.get('verschillen'), 'notitie': _e.get('notitie')}.items() if v}
+        _wb_gebruikt.add(_sl[0])
+    if _bl:
+        _m['bronnenlijst'] = [dict(e, velden=e['velden']) if e.get('velden') else {k: v for k, v in e.items() if k != 'velden'} for e in _bl.values()]
+_wb_los = [k for k in _WB if not k.startswith('_') and k not in _wb_gebruikt]
+assert not _wb_los, f'wedstrijd_bronnen.json: geen wedstrijd voor {_wb_los}'
+print('bronnenlijst:', sum(1 for m in _d['matches'] if m.get('bronnenlijst')), 'wedstrijden,',
+      sum(1 for m in _d['matches'] for b in m.get('bronnenlijst', []) if b.get('verschillen')), 'bronnen met verschillen')
+
 # ---------- nacompetitie (poules) ----------
 # Bron: pipeline/nacompetitie.json (uitslagen per groep, twee bronnen per seizoen). De stand wordt hier
 # berekend (2 punten per zege t/m 1994-95, daarna 3) en de uitslagen van VVV worden gecontroleerd tegen

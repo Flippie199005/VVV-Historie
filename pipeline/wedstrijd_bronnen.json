@@ -1,0 +1,20 @@
+{
+ "_uitleg": "Extra bronnen per wedstrijd, aanvullend op wat build_data.py uit src en bronnen afleidt. Sleutel: datum (YYYY-MM-DD) of 'datum|tegenstander'. Per bron: naam, datum?, link? of delpher? (urn), velden? (welke gegevens ermee gecheckt zijn: uitslag, doelpunten, opstelling, wissels, kaarten, toeschouwers, scheidsrechter, ruststand), verschillen? (lijst teksten: waar deze bron afwijkt van wat op de site staat), notitie?.",
+ "1976-08-07": [
+  {"naam": "Het Parool", "datum": "1976-08-09", "delpher": "ABCDDD:010840222:mpeg21:a0148", "velden": ["uitslag", "opstelling", "wissels", "scheidsrechter"],
+   "verschillen": ["0-1 van Cruijff in de 7e minuut (site: 6e)", "noemt bij VVV maar tien spelers: Jovanovic ontbreekt, en de wissel staat als 'Kurcinac (De Klerk)'"]},
+  {"naam": "Algemeen Dagblad", "datum": "1976-08-09", "delpher": "KBPERS01:002924007:mpeg21:a00121", "velden": ["uitslag", "doelpunten", "kaarten"]},
+  {"naam": "Krantenknipsel met opstellingen (krant onbekend)", "link": "beeld:b1014", "velden": ["uitslag", "doelpunten", "opstelling", "wissels", "scheidsrechter", "toeschouwers", "kaarten"],
+   "verschillen": ["0-1 van Cruijff in de 8e minuut (site: 6e)", "1-2 van Hermans in de 60e minuut (site: 59e)", "18.000 toeschouwers (site: 20.000)"]}
+ ],
+ "1983-06-04": [
+  {"naam": "Limburgsch Dagblad", "datum": "1983-06-06", "delpher": "ddd:010593662:mpeg21:a0196", "velden": ["uitslag", "doelpunten", "opstelling", "wissels", "toeschouwers", "scheidsrechter"],
+   "verschillen": ["wissel De Renett – Nijssen in de 70e minuut (site: 74e)", "bijna 10.000 toeschouwers (site: 9.500)"]},
+  {"naam": "De Volkskrant", "datum": "1983-06-06", "velden": ["uitslag", "doelpunten", "scheidsrechter"]},
+  {"naam": "NRC Handelsblad", "datum": "1983-06-06", "delpher": "KBNRC01:000027633:mpeg21:a0092", "velden": ["uitslag"]},
+  {"naam": "De Waarheid", "datum": "1983-06-06", "velden": ["uitslag"]},
+  {"naam": "De Telegraaf", "datum": "1983-06-06", "velden": ["uitslag"]},
+  {"naam": "RSSSF (nacompetitie 1982/83)", "link": "https://www.rsssf.org/tablesn/ned83.html", "velden": ["uitslag"], "verschillen": ["uitslag 0-2 (site en kranten: 1-2)"]},
+  {"naam": "nl.wikipedia – Eerste divisie 1982/83", "velden": ["uitslag"], "verschillen": ["VVV 4-8 in de eindstand van de nacompetitie (kranten: 4-9)"]}
+ ]
+}

@@ -30,6 +30,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Meerdere voorzitters in één seizoen | 15 |
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
+| Bronnen die afwijken van de site | 5 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -251,3 +252,13 @@ Betaald voetbal. Aanvullen in pipeline/club.txt.
 Per kalenderjaar.
 
 - 1993: 1 duels
+
+## Bronnen die afwijken van de site (5)
+
+Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
+
+- VVV - FC Barcelona: Het Parool 1976-08-09: 0-1 van Cruijff in de 7e minuut (site: 6e); noemt bij VVV maar tien spelers: Jovanovic ontbreekt, en de wissel staat als 'Kurcinac (De Klerk)'
+- VVV - FC Barcelona: Krantenknipsel met opstellingen (krant onbekend): 0-1 van Cruijff in de 8e minuut (site: 6e); 1-2 van Hermans in de 60e minuut (site: 59e); 18.000 toeschouwers (site: 20.000)
+- FC Den Bosch - VVV: Limburgsch Dagblad 1983-06-06: wissel De Renett – Nijssen in de 70e minuut (site: 74e); bijna 10.000 toeschouwers (site: 9.500)
+- FC Den Bosch - VVV: RSSSF (nacompetitie 1982/83): uitslag 0-2 (site en kranten: 1-2)
+- FC Den Bosch - VVV: nl.wikipedia – Eerste divisie 1982/83: VVV 4-8 in de eindstand van de nacompetitie (kranten: 4-9)

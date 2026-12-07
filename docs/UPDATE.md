@@ -63,3 +63,6 @@ Zolang de site nog niet via GitHub Pages live staat, wordt dezelfde `data.json` 
 ook in de bestaande artifact "Historie VVV-Venlo" gezet (publish_files, slug
 6e70c9db-4f19-48fa-a402-5bcfe94b9bc9, mode patch). De repository is altijd de bron;
 de artifact krijgt een kopie. Zodra Pages live is, vervalt deze stap.
+
+## Bronnen vastleggen
+Controleer je een wedstrijd met een extra bron (krant, knipsel, boek, website), zet die dan in `pipeline/wedstrijd_bronnen.json` met de gegevens die ermee gecheckt zijn (`velden`) en waar de bron afwijkt van de site (`verschillen`). Dat komt als `bronnenlijst` bij de wedstrijd en in `docs/CONTROLE.md`.

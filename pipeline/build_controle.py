@@ -107,6 +107,8 @@ for m in offB:
     if not m.get('tr'): _tr[m['d'][:4]] += 1
 r = [f'- {j}: {n} duels' for j, n in sorted(_tr.items())]
 secties.append(('Officiële duels zonder trainer', 'Per kalenderjaar.', r))
+r = [f"- {naam(m)}: {b['naam']}: {'; '.join(b['verschillen'])}" for m in d['matches'] for b in m.get('bronnenlijst', []) if b.get('verschillen')]
+secties.append(('Bronnen die afwijken van de site', 'Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.', r))
 
 tellers = {
     'officiële duels (betaald voetbal)': len(offB),
