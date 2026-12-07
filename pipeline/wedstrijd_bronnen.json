@@ -504,5 +504,18 @@
     "toeschouwers"
    ]
   }
+ ],
+ "1962-05-06|Feyenoord": [
+  {
+   "naam": "De Waarheid",
+   "datum": "1962-05-07",
+   "delpher": "ddd:010371690:mpeg21:a0112",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "verslag"
+   ],
+   "notitie": "De Meulemeester scoorde zes minuten voor tijd, hoog opspringend in duel met Kraay, uit een dieptepass van Janssen; Feyenoord had aan een gelijkspel genoeg voor de titel"
+  }
  ]
 }
