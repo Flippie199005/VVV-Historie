@@ -1426,6 +1426,11 @@ for _m in _d['matches']:
               verschillen=[f"uitslag {_rs[2][0] if _m['h'] else _rs[2][1]}-{_rs[2][1] if _m['h'] else _rs[2][0]} (site: {_m['gf'] if _m['h'] else _m['ga']}-{_m['ga'] if _m['h'] else _m['gf']})"] if _rs[0] == 'verschil' else None)
     _sl = [k for k in (f"{_m['d']}|{_m['o']}", _m['d']) if k in _WB]
     for _e in (_WB[_sl[0]] if _sl else []):
+        if 'bron' in _e and 'naam' not in _e:   # beoordeling van een verschil bij een andere bron
+            _doel = _bl.get(_e['bron'])
+            assert _doel, f"wedstrijd_bronnen.json {_sl[0]}: bron '{_e['bron']}' staat niet bij deze wedstrijd"
+            if _doel.get('verschillen'): _doel['beoordeling'] = _e['beoordeling']   # zonder verschil: al opgelost in de data
+            _wb_gebruikt.add(_sl[0]); continue
         _link = _e.get('link') or (f"https://resolver.kb.nl/resolve?urn={_e['delpher']}" if _e.get('delpher') else None)
         _nm = _e['naam'] + (f" {_e['datum']}" if _e.get('datum') else '')
         _bl.pop(_nm, None)
@@ -1438,7 +1443,8 @@ for _m in _d['matches']:
         _bc = collections.Counter(v for e in _bl.values() for v in e.get('velden', []))
         _m['broncontrole'] = {k: v for k, v in {'uitslag': _bc.get('uitslag', 0), 'opstelling': _bc.get('opstelling', 0),
                               'doelpunten': _bc.get('doelpunten', 0),
-                              'verschillen': sum(len(e.get('verschillen') or []) for e in _bl.values()),
+                              'verschillen': sum(len(e.get('verschillen') or []) for e in _bl.values() if not e.get('beoordeling')),
+                              'verschillen_beoordeeld': sum(len(e.get('verschillen') or []) for e in _bl.values() if e.get('beoordeling')),
                               'alleen_clubarchief': [k for k in dict.fromkeys(_VELD.values()) if _bc.get(k) and all(
                                   (k not in e.get('velden', [])) or e['naam'].startswith('Clubarchief') for e in _bl.values())]}.items() if v}
         _m['bronnenlijst'] = [dict(e, velden=e['velden']) if e.get('velden') else {k: v for k, v in e.items() if k != 'velden'} for e in _bl.values()]

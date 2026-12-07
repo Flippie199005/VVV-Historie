@@ -107,7 +107,7 @@ for m in offB:
     if not m.get('tr'): _tr[m['d'][:4]] += 1
 r = [f'- {j}: {n} duels' for j, n in sorted(_tr.items())]
 secties.append(('Officiële duels zonder trainer', 'Per kalenderjaar.', r))
-r = [f"- {naam(m)}: {b['naam']}: {'; '.join(b['verschillen'])}" for m in d['matches'] for b in m.get('bronnenlijst', []) if b.get('verschillen')]
+r = [f"- {naam(m)}: {b['naam']}: {'; '.join(b['verschillen'])}" for m in d['matches'] for b in m.get('bronnenlijst', []) if b.get('verschillen') and not b.get('beoordeling')]
 _ca = collections.Counter()
 for m in d['matches']:
     if 'uitslag' in (m.get('broncontrole') or {}).get('alleen_clubarchief', []):

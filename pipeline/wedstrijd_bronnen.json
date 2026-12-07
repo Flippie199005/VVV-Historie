@@ -1,5 +1,5 @@
 {
- "_uitleg": "Extra bronnen per wedstrijd, aanvullend op wat build_data.py uit src en bronnen afleidt. Sleutel: datum (YYYY-MM-DD) of 'datum|tegenstander'. Per bron: naam, datum?, link? of delpher? (urn), velden? (welke gegevens ermee gecheckt zijn: uitslag, doelpunten, opstelling, wissels, kaarten, toeschouwers, scheidsrechter, ruststand), verschillen? (lijst teksten: waar deze bron afwijkt van wat op de site staat), notitie?.",
+ "_uitleg": "Extra bronnen per wedstrijd, aanvullend op wat build_data.py uit src en bronnen afleidt. Sleutel: datum (YYYY-MM-DD) of 'datum|tegenstander'. Per bron: naam, datum?, link? of delpher? (urn), velden? (welke gegevens ermee gecheckt zijn: uitslag, doelpunten, opstelling, wissels, kaarten, toeschouwers, scheidsrechter, ruststand), verschillen? (lijst teksten: waar deze bron afwijkt van wat op de site staat), notitie?. Een item {bron, beoordeling} (zonder naam) legt vast hoe de verschillen van een andere bron bij deze wedstrijd zijn beoordeeld; die tellen dan niet meer als open.",
  "1976-08-07": [
   {
    "naam": "Het Parool",
@@ -527,6 +527,232 @@
    "verschillen": [
     "fotobijschrift noemt 1960 ('Cor de Meulemeester kopt VVV naar 1-0 overwinning'); de wedstrijd was op 6 mei 1962"
    ]
+  }
+ ],
+ "2007-09-15|De Graafschap": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co37/nederland-eredivisie/ma2110334/de-graafschap_vvv-venlo/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter",
+    "opstelling"
+   ],
+   "notitie": "De Groot in de 8e minuut (één minuut verschil met clubarchief en Transfermarkt)"
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
+   "beoordeling": "De Groot: Wikipedia 7e, voetbal.com 8e, clubarchief en Transfermarkt 9e minuut; 9e blijft staan. Toeschouwers: 12.000 bij clubarchief, Transfermarkt en voetbal.com; Wikipedia (11.500) wijkt af."
+  }
+ ],
+ "2007-09-26|Excelsior": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co52/nederland-knvb-beker/ma5257/sbv-excelsior_vvv-venlo/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "800 toeschouwers (site: 724)"
+   ]
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
+   "beoordeling": "Jans scoorde in de 65e minuut volgens clubarchief en voetbal.com; Wikipedia (63e) wijkt af."
+  }
+ ],
+ "2007-09-30|Ajax": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co37/nederland-eredivisie/ma2110353/afc-ajax_vvv-venlo/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling"
+   ]
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
+   "beoordeling": "Keeper was Kevin Begois volgens clubarchief en voetbal.com; Wikipedia noemt ten onrechte Wintjens."
+  }
+ ],
+ "2007-10-27|SC Heerenveen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co37/nederland-eredivisie/ma2110379/vvv-venlo_sc-heerenveen/",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
+   "beoordeling": "Zelfde makers; alleen de schrijfwijze van de Deense verdediger verschilt (Transfermarkt en voetbal.com: Kristian Bach Bak, Wikipedia: Bak Nielsen)."
+  }
+ ],
+ "2007-12-30|Ajax": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co37/nederland-eredivisie/ma2110464/vvv-venlo_afc-ajax/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling"
+   ]
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
+   "beoordeling": "Kahya stond in de basis volgens clubarchief en voetbal.com; Blondelle viel niet in. Wikipedia wijkt af."
+  }
+ ],
+ "2008-01-27|Heracles Almelo": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co37/nederland-eredivisie/ma2110500/vvv-venlo_heracles-almelo/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "5.860 toeschouwers (site: 6.000)"
+   ]
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
+   "beoordeling": "Toeschouwers nog open: Wikipedia 5.862, voetbal.com 5.860, clubarchief en Transfermarkt 6.000 (afgerond). Vermoedelijk ongeveer 5.860; geen twee bronnen met hetzelfde getal."
+  }
+ ],
+ "2008-02-24|FC Groningen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co37/nederland-eredivisie/ma2110536/vvv-venlo_fc-groningen/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter"
+   ]
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
+   "beoordeling": "Berg scoorde twee keer (45e en 85e) en Powel één keer, volgens clubarchief, Transfermarkt en voetbal.com; Wikipedia geeft Powel ten onrechte twee doelpunten."
+  }
+ ],
+ "2008-02-29|Vitesse": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co37/nederland-eredivisie/ma2110537/vitesse_vvv-venlo/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter",
+    "opstelling"
+   ]
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
+   "beoordeling": "Basis met Blondelle, Linssen en Jungschläger volgens clubarchief en voetbal.com; Wikipedia wijkt af."
+  }
+ ],
+ "2008-03-11|FC Twente": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co37/nederland-eredivisie/ma2110554/vvv-venlo_fc-twente/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter"
+   ]
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
+   "beoordeling": "Douglas scoorde in de 18e minuut volgens clubarchief, Transfermarkt en voetbal.com; Wikipedia (6e) wijkt af."
+  }
+ ],
+ "2008-03-29|Excelsior": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co37/nederland-eredivisie/ma2110575/sbv-excelsior_vvv-venlo/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter"
+   ]
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
+   "beoordeling": "Toeschouwers aangepast naar 3.638 (Wikipedia en voetbal.com)."
+  }
+ ],
+ "2008-04-13|Roda JC Kerkrade": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co37/nederland-eredivisie/ma2110598/roda-jc-kerkrade_vvv-venlo/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ]
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
+   "beoordeling": "Hadouir aangepast naar de 78e minuut (Transfermarkt en voetbal.com)."
+  }
+ ],
+ "2008-04-20|De Graafschap": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co37/nederland-eredivisie/ma2110608/vvv-venlo_de-graafschap/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter"
+   ]
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
+   "beoordeling": "6.000 toeschouwers volgens clubarchief, Transfermarkt en voetbal.com; Wikipedia (6.500) wijkt af."
+  }
+ ],
+ "2008-05-04|ADO Den Haag": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co1097/nederland-play-offs-eredivisie/ma2136003/vvv-venlo_ado-den-haag/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter"
+   ]
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
+   "beoordeling": "6.000 toeschouwers volgens clubarchief, Transfermarkt en voetbal.com; Wikipedia (5.893) wijkt af."
+  }
+ ],
+ "2008-05-07|ADO Den Haag": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co1097/nederland-play-offs-eredivisie/ma2136134/ado-den-haag_vvv-venlo/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ]
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
+   "beoordeling": "1-0 door Richard Knopper volgens clubarchief, Transfermarkt en voetbal.com; Wikipedia noemt Begois."
   }
  ]
 }

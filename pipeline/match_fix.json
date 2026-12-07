@@ -1628,5 +1628,60 @@
  "1982-11-13|Sparta Rotterdam": {
   "note": "VVV won na strafschoppen (de stand van de serie staat niet in de kranten). Gele kaarten voor George en Van Gaal (Sparta).",
   "_bron": "Algemeen Dagblad en Leeuwarder Courant 15-11-1982"
+ },
+ "2008-04-13|Roda JC Kerkrade": {
+  "ev": [
+   {
+    "m": "21",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Karim Soltani"
+   },
+   {
+    "m": "36",
+    "p": "Marcel Meeuwis",
+    "s": [
+     1,
+     1
+    ],
+    "f": "pen",
+    "v": 0
+   },
+   {
+    "m": "50",
+    "p": "Roland Lamah",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "53",
+    "p": "Boldizsár Bodor",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "78",
+    "p": "Anouar Hadouir",
+    "s": [
+     4,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_bron": "Transfermarkt en voetbal.com: Hadouir in de 78e minuut (clubarchief 79, Wikipedia 77)"
+ },
+ "2008-03-29|Excelsior": {
+  "a": 3638,
+  "_bron": "voetbal.com en Wikipedia: 3.638 toeschouwers (clubarchief en Transfermarkt afgerond 3.500)"
  }
 }

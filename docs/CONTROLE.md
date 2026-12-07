@@ -31,7 +31,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 56 |
-| Bronnen die afwijken van de site | 257 |
+| Bronnen die afwijken van de site | 245 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -316,7 +316,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (257)
+## Bronnen die afwijken van de site (245)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -495,20 +495,8 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - SC Cambuur: Wikipedia – VVV-Venlo in het seizoen 2006/07: doelpunt Van der Weij in minuut 80 (site: 78)
 - VVV - Helmond Sport: Wikipedia – VVV-Venlo in het seizoen 2006/07: basis: Wikipedia noemt Broers, Platvoet, Hughes, site Niels Fleuren, Karim Soltani, Dirk-Jan Derksen
 - VVV - FC Dordrecht: Wikipedia – VVV-Venlo in het seizoen 2006/07: basis: Wikipedia noemt Soltani, site Leon Kantelberg
-- De Graafschap - VVV: Wikipedia – VVV-Venlo in het seizoen 2007/08: doelpunt De Groot in minuut 7 (site: 9); 11.500 toeschouwers (site: 12.000)
-- Excelsior - VVV: Wikipedia – VVV-Venlo in het seizoen 2007/08: doelpunt Jans in minuut 63 (site: 65)
-- Ajax - VVV: Wikipedia – VVV-Venlo in het seizoen 2007/08: basis: Wikipedia noemt Wintjens, site Kevin Begois
-- VVV - SC Heerenveen: Wikipedia – VVV-Venlo in het seizoen 2007/08: doelpunten SC Heerenveen: Bak Nielsen, Alves, Alves, Matusiak (site: Kristian Bach Bak, Afonso Alves, Afonso Alves, Radoslaw Matusiak)
-- VVV - Ajax: Wikipedia – VVV-Venlo in het seizoen 2007/08: basis: Wikipedia noemt Blondelle, site Ekrem Kahya
-- VVV - Heracles Almelo: Wikipedia – VVV-Venlo in het seizoen 2007/08: 5.862 toeschouwers (site: 6.000)
-- VVV - FC Groningen: Wikipedia – VVV-Venlo in het seizoen 2007/08: doelpunten FC Groningen: Lovre, Berg, Powel, Powel, Nijland (site: Goran Lovre, Marcus Berg, Berry Powel, Marcus Berg, Stef Nijland)
-- Vitesse - VVV: Wikipedia – VVV-Venlo in het seizoen 2007/08: basis: Wikipedia noemt Leemans, Honda, Kahya, site Siebe Blondelle, Edwin Linssen, Peter Jungschläger
-- VVV - FC Twente: Wikipedia – VVV-Venlo in het seizoen 2007/08: doelpunt Douglas in minuut 6 (site: 18)
-- Excelsior - VVV: Wikipedia – VVV-Venlo in het seizoen 2007/08: 3.638 toeschouwers (site: 3.500)
-- Roda JC Kerkrade - VVV: Wikipedia – VVV-Venlo in het seizoen 2007/08: doelpunt Hadouir in minuut 77 (site: 79)
-- VVV - De Graafschap: Wikipedia – VVV-Venlo in het seizoen 2007/08: 6.500 toeschouwers (site: 6.000)
-- VVV - ADO Den Haag: Wikipedia – VVV-Venlo in het seizoen 2007/08: 5.893 toeschouwers (site: 6.000)
-- ADO Den Haag - VVV: Wikipedia – VVV-Venlo in het seizoen 2007/08: doelpunten ADO Den Haag: Begois, Janmaat (site: Richard Knopper, Daryl Janmaat)
+- Excelsior - VVV: voetbal.com: 800 toeschouwers (site: 724)
+- VVV - Heracles Almelo: voetbal.com: 5.860 toeschouwers (site: 6.000)
 - Maccabi Tel Aviv - VVV: Wikipedia – VVV-Venlo in het seizoen 2008/09: uitslag 2-2 (VVV thuis) (site: 2-2)
 - VVV - FC Volendam: Wikipedia – VVV-Venlo in het seizoen 2008/09: doelpunten FC Volendam: Tuijp, Boots, Sheotahul (site: Jack Tuyp, Mathieu Boots, Cecilio Lopes)
 - Haarlem - VVV: Wikipedia – VVV-Venlo in het seizoen 2008/09: doelpunt De Regt in minuut 86 (site: 88)
