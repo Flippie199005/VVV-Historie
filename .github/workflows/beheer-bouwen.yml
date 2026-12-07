@@ -1,0 +1,59 @@
+name: Beheer bouwen
+
+# Bouwt de site opnieuw na een wijziging uit het beheerscherm (beheer/beheer.html) of een andere
+# wijziging in de brondata, zet de gegenereerde bestanden terug in de repo en publiceert.
+# Wijzigingen in de wachtrij (pipeline/beheer/wijzigingen.json, status 'nieuw') worden niet hier
+# verwerkt maar door de datachat; die komen na verwerking in de bronbestanden en dan bouwt dit opnieuw.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/beelden/catalogus.json'
+      - 'pipeline/amateur/wedstrijden.json'
+      - 'pipeline/personen_extra.json'
+      - 'pipeline/match_fix.json'
+      - 'pipeline/wedstrijd_bronnen.json'
+      - 'pipeline/club.txt'
+      - 'pipeline/beheer/verwijderde_beelden.json'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: beheer-bouwen
+  cancel-in-progress: false
+
+jobs:
+  bouwen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Afhankelijkheden
+        run: pip install openpyxl
+      - name: Bouwen
+        run: |
+          cd pipeline
+          python3 build.py
+          python3 build_data.py
+          python3 build_stats.py
+          python3 build_beelden.py
+          python3 build_controle.py
+          git checkout base_v1.xlsx
+          cd ..
+          python3 scripts/check.py
+      - name: Opslaan en publiceren
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "beheer-bouwen"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add site docs pipeline/personen_ids.tsv pipeline/controle_bronnen.json
+          if git diff --cached --quiet; then echo "niets gewijzigd"; exit 0; fi
+          git commit -m "Site opnieuw gebouwd na wijziging in de brondata (beheer-bouwen)"
+          git pull --rebase && git push
+          gh api -X POST repos/${{ github.repository }}/actions/workflows/pages.yml/dispatches -f ref=main

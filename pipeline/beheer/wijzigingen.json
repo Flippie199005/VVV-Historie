@@ -20,7 +20,8 @@
    ],
    "door": "Dave",
    "op": "2026-12-06T21:11",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "reactie": "Verwerkt in pipeline/personen_extra.json (geboorteplaats, land); staat na de bouw in data.json bij de speler."
   },
   {
    "id": "w0002",
@@ -42,7 +43,8 @@
    ],
    "door": "Dave",
    "op": "2026-12-06T21:12",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "reactie": "Verwerkt in pipeline/personen_extra.json (geboorteplaats, land, overlijdensplaats); staat na de bouw in data.json bij de speler."
   }
  ]
 }

@@ -895,6 +895,18 @@ for _p in plist:
     _p['id'] = _person_id(_p['n'], _p.get('b', '')); _live.add(_p['id'])
 for _s in STAFF:
     _s['id'] = _person_id(_s['n'], _s.get('b', '')); _live.add(_s['id'])
+# aanvullende persoonsgegevens (personen_extra.json, o.a. uit het beheerscherm)
+if os.path.exists('personen_extra.json'):
+    _PX = json.load(open('personen_extra.json', encoding='utf-8'))['personen']
+    _byid = {p['id']: p for p in list(plist) + list(STAFF)}
+    _onb = [k for k in _PX if k not in _byid]
+    assert not _onb, f'personen_extra.json: onbekende persoons-ID {_onb}'
+    for _k, _v in _PX.items():
+        assert len(_v.get('bronnen', [])) >= 2, f'personen_extra.json: {_k} heeft minder dan twee bronnen'
+        for _f in ('fn', 'gp', 'dp', 'l'):
+            if _v.get(_f) and not _byid[_k].get(_f): _byid[_k][_f] = _v[_f]
+        _byid[_k]['pbron'] = [b['naam'] for b in _v['bronnen']]
+    print('personen_extra:', len(_PX))
 with open(_REG, 'w', encoding='utf-8') as _f:
     _f.write('# id\tnaam  (alleen aanvullen, nooit een bestaande id wijzigen of hergebruiken)\n')
     for _nm, _id in sorted(_reg.items(), key=lambda x: x[1]):

@@ -62,6 +62,8 @@ Algemene afspraken
 | `ds` | `"historiesite"` | bron van de overlijdensdatum |
 | `dn` | tekst | notitie als bronnen verschillen |
 | `du` | `1` | overlijdensdatum onzeker |
+| `fn`, `gp`, `dp`, `l` | `"Jos"`, `"Nigeria"` | volledige naam, geboorte- en overlijdensplaats, land (uit `pipeline/personen_extra.json`, o.a. via het beheerscherm; ook bij `staff` als die het veld nog niet had) |
+| `pbron` | `["Wikipedia", "Transfermarkt"]` | bronnen van die aanvullende persoonsgegevens |
 
 ## Wedstrijd (`matches[id]`)
 
