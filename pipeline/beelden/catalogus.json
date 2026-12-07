@@ -973,13 +973,74 @@
    "bestand": "foto/selectie-1958-1959.jpg",
    "thumb": "foto/selectie-1958-1959_t.jpg",
    "soort": "teamfoto",
-   "bijschrift": "Elftal VVV 1958-1959 met de gewonnen KNVB beker (finale tegen ADO, 4-1)",
+   "bijschrift": "Elftal VVV 1958-1959 met de gewonnen KNVB beker\nstaand van links naar rechts: Graadje Smeets (Bestuurslid), Willy Kment (Trainer), Karl-Heinz Spikofski, Hans Sleven, Jan Klaassens, Herman Teeuwen, Ton van den Hurk, Hay Steegh, Jan Schatorjé, een bestuurslid, en jo van daalen (voorzitter)\nzittend van links naar rechts: Frans Swinkels, Hay Lamberts, .. , Gijs Nass, Piet Gubbels, Jozef Theuws,  Frans de Bruin en willie Erkens",
    "bron": "archief VVV-Venlo",
+   "datum": "1959-06-20",
    "koppelingen": [
     {
      "type": "seizoen",
      "id": "1958-1959",
      "hoofd": true
+    },
+    {
+     "type": "persoon",
+     "id": "willy-kment"
+    },
+    {
+     "type": "persoon",
+     "id": "karl-heinz-spikofski"
+    },
+    {
+     "type": "persoon",
+     "id": "hans-sleven"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens"
+    },
+    {
+     "type": "persoon",
+     "id": "herman-teeuwen"
+    },
+    {
+     "type": "persoon",
+     "id": "ton-van-den-hurk"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-schatorje"
+    },
+    {
+     "type": "persoon",
+     "id": "jo-van-daalen"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    },
+    {
+     "type": "persoon",
+     "id": "hay-lamberts"
+    },
+    {
+     "type": "persoon",
+     "id": "willy-erkens"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-gubbels"
+    },
+    {
+     "type": "persoon",
+     "id": "jozef-theuws"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-de-bruin"
     }
    ]
   },
@@ -21944,6 +22005,9 @@
     "breed": 4003,
     "hoog": 3061
    },
+   "datum": "1959-06-17",
+   "bron": "Collectie Dave (OneDrive), herkomst nog aan te vullen",
+   "bijschrift": "De KNVB-beker gaat omhoog na de bekerfinale ADO – VVV (1-4), 17 juni 1959 (ingekleurde foto).",
    "koppelingen": [
     {
      "type": "wedstrijd",
@@ -21952,11 +22016,12 @@
     {
      "type": "seizoen",
      "id": "1958-1959"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
     }
-   ],
-   "datum": "1959-06-17",
-   "bron": "Collectie Dave (OneDrive), herkomst nog aan te vullen",
-   "bijschrift": "De KNVB-beker gaat omhoog na de bekerfinale ADO – VVV (1-4), 17 juni 1959 (ingekleurde foto)."
+   ]
   },
   {
    "id": "b0900",
@@ -30813,7 +30878,7 @@
    "formaat": {
     "breed": 1920,
     "hoog": 1080,
-    "duur_s": 155.0
+    "duur_s": 155
    },
    "koppelingen": [
     {
