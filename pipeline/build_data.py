@@ -1455,6 +1455,18 @@ assert not _wb_los, f'wedstrijd_bronnen.json: geen wedstrijd voor {_wb_los}'
 print('bronnenlijst:', sum(1 for m in _d['matches'] if m.get('bronnenlijst')), 'wedstrijden,',
       sum(1 for m in _d['matches'] for b in m.get('bronnenlijst', []) if b.get('verschillen')), 'bronnen met verschillen')
 
+# ---------- extra competitie en periodetitels ----------
+for _fn, _key in (('extra_competitie.json', 'extra_competitie'), ('periodetitels.json', 'periodetitels')):
+    if os.path.exists(_fn):
+        _x = json.load(open(_fn, encoding='utf-8')); _x.pop('_uitleg', None)
+        if _key == 'extra_competitie':
+            for _sz, _e in _x.items():
+                for _v in _e.get('vvv', []):
+                    _mm = [m for m in _d['matches'] if m['d'] == _v['d'] and m['o'] == _v['o']]
+                    assert len(_mm) == 1, f'extra_competitie: wedstrijd {_v} niet gevonden'
+                    _v['w'] = _v['d'] if sum(1 for m in _d['matches'] if m['d'] == _v['d']) == 1 else None   # wedstrijd-ID
+                    assert _v['w'], f'extra_competitie: twee wedstrijden op {_v["d"]}'
+        _d[_key] = _x
 # ---------- nacompetitie (poules) ----------
 # Bron: pipeline/nacompetitie.json (uitslagen per groep, twee bronnen per seizoen). De stand wordt hier
 # berekend (2 punten per zege t/m 1994-95, daarna 3) en de uitslagen van VVV worden gecontroleerd tegen

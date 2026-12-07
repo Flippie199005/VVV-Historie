@@ -1,0 +1,33 @@
+{
+ "_uitleg": "Extra (nood)competities naast de gewone competitie. Gaat als 'extra_competitie' mee in site/data.json. Telt niet mee voor records en jubilea (besluit Dave 07-12-2026); de duels van VVV staan in matches als oefenduel (c 'V'). Teksten zijn eigen samenvattingen.",
+ "1982-1983": {
+  "naam": "Extra competitie eerste divisie",
+  "periode": "22 januari – 14 mei 1983",
+  "uitleg": "Na het faillissement van SC Amersfoort (najaar 1982) had de eerste divisie een oneven aantal clubs: elk weekend was er één club vrij. Het bestuur betaald voetbal liet de vrije clubs in een extra competitie tegen elkaar spelen. Voor elk doelpunt kreeg een club een punt, om aanvallend voetbal te belonen en de vaak noodlijdende clubs met prijzengeld wat extra inkomsten te geven. De meeste clubs speelden één thuis- en één uitwedstrijd; SC Cambuur en FC Wageningen speelden beide duels thuis, FC Den Bosch en SVV allebei uit. Na sommige duels werden ook strafschoppen genomen.",
+  "winnaar": {"club": "Veendam", "doelpunten": 11, "duels": 2, "notitie": "Volgens het Algemeen Dagblad won Veendam met elf doelpunten in twee duels, twee meer dan Eindhoven (negen). Veendam verdiende 13.000 gulden van de in totaal 80.000 gulden prijzengeld.", "een_bron": true, "bronnen": ["Algemeen Dagblad 1983-05-16"]},
+  "telt_mee": false,
+  "vvv": [
+   {"d": "1983-01-29", "o": "SC Cambuur", "uitslag": "SC Cambuur – FC VVV 2-0"},
+   {"d": "1983-05-03", "o": "SVV", "uitslag": "FC VVV – SVV 4-2 (strafschoppen 4-4)", "notitie": "gepland op 26 maart 1983"}
+  ],
+  "programma": [
+   {"datum": "22/23 januari", "thuis": "FC Den Haag", "uit": "FC Den Bosch"},
+   {"datum": "29/30 januari", "thuis": "SC Cambuur", "uit": "FC VVV", "uitslag": "2-0"},
+   {"datum": "5/6 februari", "thuis": "Veendam", "uit": "De Graafschap", "uitslag": "7-3", "notitie": "uitslag gemeld op 4 mei 1983 (later gespeeld)"},
+   {"datum": "19/20 februari", "thuis": "FC Wageningen", "uit": "SC Heerenveen"},
+   {"datum": "26/27 februari", "thuis": "FC Volendam", "uit": "Heracles"},
+   {"datum": "5/6 maart", "thuis": "Telstar", "uit": "MVV"},
+   {"datum": "12/13 maart", "thuis": "Vitesse", "uit": "DS '79", "notitie": "het wedstrijdboekje noemt DS '79 – Vitesse"},
+   {"datum": "19/20 maart", "thuis": "Heracles", "uit": "FC Den Haag"},
+   {"datum": "26/27 maart", "thuis": "FC VVV", "uit": "SVV", "uitslag": "4-2", "notitie": "gespeeld op 3 mei 1983"},
+   {"datum": "2/4 april", "thuis": "Eindhoven", "uit": "Veendam"},
+   {"datum": "9/10 april", "thuis": "SC Heerenveen", "uit": "FC Den Bosch"},
+   {"datum": "16/17 april", "thuis": "SC Cambuur", "uit": "FC Volendam"},
+   {"datum": "23/24 april", "thuis": "De Graafschap", "uit": "Telstar", "notitie": "het wedstrijdboekje noemt Telstar – De Graafschap"},
+   {"datum": "30 april/1 mei", "thuis": "FC Wageningen", "uit": "Vitesse"},
+   {"datum": "7/8 mei", "thuis": "DS '79", "uit": "Eindhoven", "notitie": "volgens het wedstrijdboekje op een later te bepalen datum ingehaald"},
+   {"datum": "14/15 mei", "thuis": "MVV", "uit": "SVV", "uitslag": "0-2"}
+  ],
+  "bronnen": ["Nieuwsblad van het Noorden 1983-01-18 (speelschema)", "Leeuwarder Courant 1983-01-18 (speelschema)", "wedstrijdboekje De Sloef bij FC VVV – Vitesse, 23-01-1983 (uitleg en programma)", "Leeuwarder Courant 1983-01-31 (SC Cambuur – FC VVV)", "Algemeen Dagblad 1983-05-04 (FC VVV – SVV, Veendam – De Graafschap)", "Algemeen Dagblad 1983-05-16 (MVV – SVV en eindstand)", "De Telegraaf 1983-05-16 (MVV – SVV)"]
+ }
+}

@@ -1,0 +1,4 @@
+{
+ "_uitleg": "Welke periodetitel VVV won, als dat met twee bronnen bekend is. Gaat als 'periodetitels' mee in site/data.json (seizoen -> lijst). De seizoenen met een periodetitel staan ook in labels.",
+ "1982-1983": [{"periode": 3, "beslist": "1983-03-05", "notitie": "Beslist met de 0-2-zege bij SC Cambuur op 5 maart 1983 (zes zeges in zes duels in de derde periode); de titel gaf recht op de nacompetitie.", "bronnen": ["Leeuwarder Courant 1983-03-07 ('Derde periodekampioenschap voor FC VVV', met de periodestand)", "Dave (beheerder)"]}]
+}
