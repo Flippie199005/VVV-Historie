@@ -3382,6 +3382,73 @@
   },
   {
    "seizoen": "1936-1937",
+   "competitie": "Venlo-beker",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "VOS",
+   "d": "1936-08-16",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1936-08-17",
+     "rubriek": "Om den Venlo-beker: V.O.S.—V.V.V. 1—1 (verslag)",
+     "delpher": "MMGAVL01:000025578:mpeg21:a0049"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Wedstrijd om de Venlo-beker bij VOS, gespeeld in grote hitte. Kort na rust gaf Schreurs VOS de leiding; een kwartier voor tijd maakte Simons gelijk. Keeper Weber en back Verschuren redden meermaals.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Schreurs"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Simons"
+    }
+   ],
+   "een_bron": true
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "LVB-wisselschild",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "RFC Roermond",
+   "d": "1936-09-06",
+   "gf": 0,
+   "ga": 5,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1936-09-07",
+     "rubriek": "Om het L.V.B.-schild: V.V.V.—R.F.C. Roermond 0—5 (verslag)",
+     "delpher": "MMGAVL01:000025603:mpeg21:a0015"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1936-09-07",
+     "rubriek": "L.V.B.-schild: V.V.V.—R.F.C.",
+     "delpher": "KBDDD02:000197522:mpeg21:a0083"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Wedstrijd om het wisselschild van de Limburgse Voetbalbond. RFC stond binnen tien minuten met 0-2 voor en ging verdiend door naar de volgende ronde. De Nieuwe Venlosche Courant vond dat VVV slap speelde en meer enthousiasme nodig had om zich in de 2e klasse te handhaven."
+  },
+  {
+   "seizoen": "1936-1937",
    "competitie": "2e Klasse B Zuid",
    "tp": "A",
    "c": "C",
@@ -3960,9 +4027,15 @@
     {
      "naam": "voetbalarchieven.nl – KNVB-beker 1936-1937",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1936-1937/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-03-22",
+     "rubriek": "uitslagen: V.V.V.—Bleijerheide 1—1",
+     "delpher": "MMGAVL01:000025747:mpeg21:a0007"
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd"
   },
   {
    "seizoen": "1936-1937",
@@ -4055,6 +4128,60 @@
    ],
    "status": "bevestigd",
    "note": "Laatste competitieduel; VVV eindigde als achtste."
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "Vriendschappelijk",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "UVV",
+   "d": "1937-04-25",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-04-26",
+     "rubriek": "Vriendschappelijk: V.V.V.—U.V.V. 2—1",
+     "delpher": "MMGAVL01:000025776:mpeg21:a0065"
+    },
+    {
+     "naam": "Haagsche Courant",
+     "datum": "1937-04-28",
+     "rubriek": "vriendschappelijke wedstrijd te Venlo tusschen V.V.V. en U.V.V.",
+     "delpher": "MMKB04:000149221:mpeg21:a0130"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Vriendschappelijke wedstrijd aan De Kraal tegen U.V.V. uit Utrecht, een 2e klasser uit de westelijke afdeling."
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "Vriendschappelijk",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "SCH",
+   "d": "1937-05-06",
+   "gf": 2,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-05-07",
+     "rubriek": "Vriendschappelijk: V.V.V.—S.C.H. 2—2 (verslag)",
+     "delpher": "MMGAVL01:000025785:mpeg21:a0015"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-05-04",
+     "rubriek": "voorbeschouwing V.V.V.—S.C.H. op Hemelvaartsdag",
+     "delpher": "MMGAVL01:000025783:mpeg21:a0051"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Vriendschappelijke wedstrijd op Hemelvaartsdag aan De Kraal tegen oud-eersteklasser S.C.H. uit Nijmegen, zonder Bakhuys en Th. Holthuijzen bij VVV. Pannemans maakte in de tweede helft gelijk; na een nieuwe voorsprong van S.C.H. (toen Weber onnodig uitliep) bracht Jans de stand kort voor het einde op 2-2. J. Heger miste vlak voor tijd nog de winnende."
   },
   {
    "seizoen": "1937-1938",
