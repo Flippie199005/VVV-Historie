@@ -33,3 +33,5 @@ houdt de status bij.
 1. Bronnen verzamelen, per wedstrijd/seizoen/speler vastleggen in `pipeline/` (bronbestand per onderwerp).
 2. Alleen waarden die twee bronnen bevestigen gaan naar de export; afwijkingen in een notitie.
 3. `docs/DATAMODEL.md` bijwerken zodra een gepland veld echt gevuld wordt.
+
+Werklijst per seizoen: `docs/SEIZOENSTATUS.md` (gegenereerd door `pipeline/build_seizoenstatus.py`, draait mee met `build_controle.py`). Seizoenen worden één voor één afgewerkt, meeste winst eerst.

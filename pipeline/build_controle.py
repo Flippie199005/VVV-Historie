@@ -135,3 +135,7 @@ for t, u, r in secties:
     uit += (r or ['Niets gevonden.']) + ['']
 open(os.path.join(ROOT, 'docs', 'CONTROLE.md'), 'w', encoding='utf-8').write('\n'.join(uit))
 print('controle:', ', '.join(f'{t.lower()}: {len(r)}' for t, _, r in secties))
+
+# seizoensstatus meteen bijwerken
+import runpy
+runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'build_seizoenstatus.py'))
