@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 1359,
+ "_hoogste_id_ooit": 1362,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -33608,6 +33608,66 @@
     {
      "type": "seizoen",
      "id": "1960-1961"
+    }
+   ]
+  },
+  {
+   "id": "b1360",
+   "bestand": "foto/kwartet-dik-herman-teeuwen.jpg",
+   "thumb": "foto/kwartet-dik-herman-teeuwen_t.jpg",
+   "soort": "overig",
+   "bijschrift": "Karikatuur van Herman Teeuwen op een kwartetkaart (kwartet 'V.V.V.': Piet Gubbels, Jan Klaassens, Herman Teeuwen en Faas Wilkes), getekend door Dik Duyvensteijn. Uit de tijd dat Faas Wilkes bij VVV speelde (1956-1958).",
+   "bron": "kwartetspel met tekeningen van Dik Duyvensteijn (gesigneerd \"Dik\"); collectie Dave",
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "kwartet",
+    "karikatuur",
+    "Dik Duyvensteijn"
+   ],
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "herman-teeuwen"
+    }
+   ]
+  },
+  {
+   "id": "b1361",
+   "bestand": "foto/kwartet-dik-faas-wilkes.jpg",
+   "thumb": "foto/kwartet-dik-faas-wilkes_t.jpg",
+   "soort": "overig",
+   "bijschrift": "Karikatuur van Faas Wilkes op een kwartetkaart (kwartet 'V.V.V.': Piet Gubbels, Jan Klaassens, Herman Teeuwen en Faas Wilkes), getekend door Dik Duyvensteijn. Uit de tijd dat Faas Wilkes bij VVV speelde (1956-1958).",
+   "bron": "kwartetspel met tekeningen van Dik Duyvensteijn (gesigneerd \"Dik\"); collectie Dave",
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "kwartet",
+    "karikatuur",
+    "Dik Duyvensteijn"
+   ],
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "faas-wilkes"
+    }
+   ]
+  },
+  {
+   "id": "b1362",
+   "bestand": "foto/kwartet-dik-piet-gubbels.jpg",
+   "thumb": "foto/kwartet-dik-piet-gubbels_t.jpg",
+   "soort": "overig",
+   "bijschrift": "Karikatuur van Piet Gubbels op een kwartetkaart (kwartet 'V.V.V.': Piet Gubbels, Jan Klaassens, Herman Teeuwen en Faas Wilkes), getekend door Dik Duyvensteijn. Uit de tijd dat Faas Wilkes bij VVV speelde (1956-1958).",
+   "bron": "kwartetspel met tekeningen van Dik Duyvensteijn (gesigneerd \"Dik\"); collectie Dave",
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "kwartet",
+    "karikatuur",
+    "Dik Duyvensteijn"
+   ],
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "piet-gubbels"
     }
    ]
   }
