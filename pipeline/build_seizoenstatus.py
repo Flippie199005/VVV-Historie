@@ -49,7 +49,7 @@ for s in alle:
     off = [m for m in ms if m['c'] != 'V']
     comp = [m for m in ms if m['c'] == 'C']
     ontbreekt = max(0, verwacht.get(s, 0) - len(comp)) if amateur else 0
-    alleen_ca = sum(1 for m in ms if 'uitslag' in (m.get('broncontrole') or {}).get('alleen_clubarchief', []))
+    alleen_ca = sum(1 for m in ms if 'uitslag' in (m.get('broncontrole') or {}).get('alleen_clubarchief', []) or not bronnen_uitslag(m))
     een_bron = sum(1 for m in ms if len(bronnen_uitslag(m)) == 1)
     twee = sum(1 for m in ms if len(bronnen_uitslag(m)) >= 2)
     zonder_lu = sum(1 for m in off if not m.get('lu'))
@@ -67,7 +67,7 @@ for s in alle:
                       verschil=verschil, winst=round(winst, 1), ok=gecontroleerd, amateur=bool(amateur)))
 
 def tab(rs):
-    out = ['| seizoen | duels | competitie (verwacht) | uitslag ≥2 bronnen | 1 bron | alleen clubarchief | officieel zonder opstelling | doelpunt zonder maker (officieel / oefen) | verschillen | winst |',
+    out = ['| seizoen | duels | competitie (verwacht) | uitslag ≥2 bronnen | 1 bron | alleen clubarchief of geen bron | officieel zonder opstelling | doelpunt zonder maker (officieel / oefen) | verschillen | winst |',
            '|---|---|---|---|---|---|---|---|---|---|']
     for r in rs:
         c = f"{r['comp']}" + (f" ({r['verwacht']})" if r['verwacht'] and r['amateur'] else '')
@@ -82,7 +82,7 @@ top = [r for r in top if r['s'] != LOPEND]   # lopend seizoen wordt wekelijks bi
 uit = ['# Seizoensstatus', '',
        '_Gegenereerd door `pipeline/build_seizoenstatus.py` – niet met de hand bewerken._', '',
        'Per seizoen hoe compleet en hoe goed gecontroleerd de wedstrijden zijn. ✔ = gecontroleerd: elk duel heeft de uitslag in minstens twee bronnen buiten het clubarchief, er ontbreken geen competitieduels en er staan geen verschillen open.', '',
-       'Winstpunten: ontbrekend competitieduel 5, officieel duel zonder opstelling 3 (amateurtijd 1), uitslag alleen uit het clubarchief 2, uitslag met één bron 1, VVV-doelpunt zonder maker 1 (oefenduel 0,25), ontbrekende toeschouwers/scheidsrechter 0,5 (betaald voetbal).', '',
+       'Winstpunten: ontbrekend competitieduel 5, officieel duel zonder opstelling 3 (amateurtijd 1), uitslag alleen uit het clubarchief of zonder bron 2, uitslag met één bron 1, VVV-doelpunt zonder maker 1 (oefenduel 0,25), ontbrekende toeschouwers/scheidsrechter 0,5 (betaald voetbal).', '',
        f'## Gecontroleerd ({len(ok)})', ''] + ([', '.join(r['s'] for r in ok)] if ok else ['Nog geen.']) + ['',
        '## Werklijst betaald voetbal (gaat voor), meeste winst eerst', '', f'Het lopende seizoen ({LOPEND}) staat er niet in.', ''] + tab(top) + ['',
        '## Werklijst amateurtijd, meeste winst eerst', ''] + tab(top_am) + ['', '## Alle seizoenen', ''] + tab(rijen) + ['']

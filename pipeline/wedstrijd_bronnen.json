@@ -1,20 +1,508 @@
 {
  "_uitleg": "Extra bronnen per wedstrijd, aanvullend op wat build_data.py uit src en bronnen afleidt. Sleutel: datum (YYYY-MM-DD) of 'datum|tegenstander'. Per bron: naam, datum?, link? of delpher? (urn), velden? (welke gegevens ermee gecheckt zijn: uitslag, doelpunten, opstelling, wissels, kaarten, toeschouwers, scheidsrechter, ruststand), verschillen? (lijst teksten: waar deze bron afwijkt van wat op de site staat), notitie?.",
  "1976-08-07": [
-  {"naam": "Het Parool", "datum": "1976-08-09", "delpher": "ABCDDD:010840222:mpeg21:a0148", "velden": ["uitslag", "opstelling", "wissels", "scheidsrechter"],
-   "verschillen": ["0-1 van Cruijff in de 7e minuut (site: 6e)", "noemt bij VVV maar tien spelers: Jovanovic ontbreekt, en de wissel staat als 'Kurcinac (De Klerk)'"]},
-  {"naam": "Algemeen Dagblad", "datum": "1976-08-09", "delpher": "KBPERS01:002924007:mpeg21:a00121", "velden": ["uitslag", "doelpunten", "kaarten"]},
-  {"naam": "Krantenknipsel met opstellingen (krant onbekend)", "link": "beeld:b1014", "velden": ["uitslag", "doelpunten", "opstelling", "wissels", "scheidsrechter", "toeschouwers", "kaarten"],
-   "verschillen": ["0-1 van Cruijff in de 8e minuut (site: 6e)", "1-2 van Hermans in de 60e minuut (site: 59e)", "18.000 toeschouwers (site: 20.000)"]}
+  {
+   "naam": "Het Parool",
+   "datum": "1976-08-09",
+   "delpher": "ABCDDD:010840222:mpeg21:a0148",
+   "velden": [
+    "uitslag",
+    "opstelling",
+    "wissels",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "0-1 van Cruijff in de 7e minuut (site: 6e)",
+    "noemt bij VVV maar tien spelers: Jovanovic ontbreekt, en de wissel staat als 'Kurcinac (De Klerk)'"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1976-08-09",
+   "delpher": "KBPERS01:002924007:mpeg21:a00121",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "kaarten"
+   ]
+  },
+  {
+   "naam": "Krantenknipsel met opstellingen (krant onbekend)",
+   "link": "beeld:b1014",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "scheidsrechter",
+    "toeschouwers",
+    "kaarten"
+   ],
+   "verschillen": [
+    "0-1 van Cruijff in de 8e minuut (site: 6e)",
+    "1-2 van Hermans in de 60e minuut (site: 59e)",
+    "18.000 toeschouwers (site: 20.000)"
+   ]
+  }
  ],
  "1983-06-04": [
-  {"naam": "Limburgsch Dagblad", "datum": "1983-06-06", "delpher": "ddd:010593662:mpeg21:a0196", "velden": ["uitslag", "doelpunten", "opstelling", "wissels", "toeschouwers", "scheidsrechter"],
-   "verschillen": ["wissel De Renett – Nijssen in de 70e minuut (site: 74e)", "bijna 10.000 toeschouwers (site: 9.500)"]},
-  {"naam": "De Volkskrant", "datum": "1983-06-06", "velden": ["uitslag", "doelpunten", "scheidsrechter"]},
-  {"naam": "NRC Handelsblad", "datum": "1983-06-06", "delpher": "KBNRC01:000027633:mpeg21:a0092", "velden": ["uitslag"]},
-  {"naam": "De Waarheid", "datum": "1983-06-06", "velden": ["uitslag"]},
-  {"naam": "De Telegraaf", "datum": "1983-06-06", "velden": ["uitslag"]},
-  {"naam": "RSSSF (nacompetitie 1982/83)", "link": "https://www.rsssf.org/tablesn/ned83.html", "velden": ["uitslag"], "verschillen": ["uitslag 0-2 (site en kranten: 1-2)"]},
-  {"naam": "nl.wikipedia – Eerste divisie 1982/83", "velden": ["uitslag"], "verschillen": ["VVV 4-8 in de eindstand van de nacompetitie (kranten: 4-9)"]}
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1983-06-06",
+   "delpher": "ddd:010593662:mpeg21:a0196",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "wissel De Renett – Nijssen in de 70e minuut (site: 74e)",
+    "bijna 10.000 toeschouwers (site: 9.500)"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1983-06-06",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter"
+   ]
+  },
+  {
+   "naam": "NRC Handelsblad",
+   "datum": "1983-06-06",
+   "delpher": "KBNRC01:000027633:mpeg21:a0092",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Waarheid",
+   "datum": "1983-06-06",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1983-06-06",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "RSSSF (nacompetitie 1982/83)",
+   "link": "https://www.rsssf.org/tablesn/ned83.html",
+   "velden": [
+    "uitslag"
+   ],
+   "verschillen": [
+    "uitslag 0-2 (site en kranten: 1-2)"
+   ]
+  },
+  {
+   "naam": "nl.wikipedia – Eerste divisie 1982/83",
+   "velden": [
+    "uitslag"
+   ],
+   "verschillen": [
+    "VVV 4-8 in de eindstand van de nacompetitie (kranten: 4-9)"
+   ]
+  }
+ ],
+ "1982-07-27|De Ster": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1982-07-28",
+   "delpher": "ddd:010592921:mpeg21:a0306",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1982-07-30|EHC": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1982-07-31",
+   "delpher": "ddd:010592924:mpeg21:a0396",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1982-08-02",
+   "delpher": "ddd:011205381:mpeg21:a0215",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1982-07-31",
+   "delpher": "ABCDDD:010856270:mpeg21:a0157",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1982-08-02",
+   "delpher": "ABCDDD:010857406:mpeg21:a0122",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1982-08-01|Caesar": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1982-08-02",
+   "delpher": "KBPERS01:002995001:mpeg21:a00058",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1982-08-02",
+   "delpher": "ddd:011010468:mpeg21:a0197",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1982-08-02",
+   "delpher": "ddd:010592925:mpeg21:a0167",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1982-08-02",
+   "delpher": "ABCDDD:010846872:mpeg21:a0160",
+   "velden": [],
+   "verschillen": [
+    "noemt de uitslag 6-3 (vermoedelijk een leesfout voor 0-3)"
+   ]
+  }
+ ],
+ "1982-08-04|PSV": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1982-08-05",
+   "delpher": "ddd:010592928:mpeg21:a0276",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "verslag"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1982-08-05",
+   "delpher": "KBPERS01:002995004:mpeg21:a00094",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1982-08-07|MVV Maastricht": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1982-08-09",
+   "delpher": "KBPERS01:002995007:mpeg21:a00074",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1982-08-09",
+   "delpher": "ddd:011010474:mpeg21:a0192",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1982-08-09",
+   "delpher": "ddd:010592931:mpeg21:a0122",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1982-08-09",
+   "delpher": "ddd:010961144:mpeg21:a0182",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1982-08-09|IVO": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1982-08-10",
+   "delpher": "ddd:010592932:mpeg21:a0212",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "toeschouwers"
+   ]
+  }
+ ],
+ "1982-08-12|Fortuna Sittard": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1982-08-13",
+   "delpher": "ddd:010592935:mpeg21:a0220",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "verslag"
+   ]
+  }
+ ],
+ "1982-08-14|Roda JC Kerkrade": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1982-08-16",
+   "delpher": "KBPERS01:002995013:mpeg21:a00072",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1982-08-16",
+   "delpher": "ddd:010622086:mpeg21:a0203",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "toeschouwers onleesbaar in de OCR; minuut van 0-2 ontbreekt"
+   ]
+  }
+ ],
+ "1982-10-26|Megacles": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1982-10-27",
+   "delpher": "ddd:010593077:mpeg21:a0346",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1983-01-02|Helmond Sport": [
+  {
+   "naam": "De Telegraaf",
+   "datum": "1983-01-03",
+   "delpher": "ddd:011205512:mpeg21:a0244",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1983-01-03",
+   "delpher": "KBPERS01:003002001:mpeg21:a00071",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1983-01-03",
+   "delpher": "ddd:011010617:mpeg21:a0234",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1983-01-03",
+   "delpher": "ABCDDD:010846623:mpeg21:a0180",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1983-01-29|SC Cambuur": [
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1983-01-31",
+   "delpher": "ddd:010622228:mpeg21:a0240",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "verslag"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1983-01-18",
+   "delpher": "ddd:011010607:mpeg21:a0177",
+   "velden": [],
+   "notitie": "speelschema van de extra competitie in de eerste divisie"
+  }
+ ],
+ "1983-05-03|SVV": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1983-05-04",
+   "delpher": "KBPERS01:003001003:mpeg21:a00169",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1983-05-04",
+   "delpher": "ddd:010622307:mpeg21:a0303",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1983-05-04",
+   "delpher": "ddd:010961371:mpeg21:a0353",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1982-10-09|Rohda Raalte": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1982-10-11",
+   "delpher": "KBPERS01:002993009:mpeg21:a00098",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "4-0 in de 83e minuut (site: 84e)",
+    "1.400 toeschouwers (site: 1.600)"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1982-10-11",
+   "delpher": "ddd:010622134:mpeg21:a0221",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "4-0 in de 83e minuut (site: 84e)",
+    "1.400 toeschouwers (site: 1.600)"
+   ]
+  }
+ ],
+ "1982-11-13|Sparta Rotterdam": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1982-11-15",
+   "delpher": "KBPERS01:003000013:mpeg21:a00139",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "scheidsrechter",
+    "toeschouwers",
+    "kaarten"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1982-11-15",
+   "delpher": "ddd:010622164:mpeg21:a0232",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "kaarten"
+   ]
+  }
+ ],
+ "1983-01-09|PSV": [
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1983-01-10",
+   "delpher": "ddd:010622210:mpeg21:a0257",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "scheidsrechter",
+    "toeschouwers",
+    "kaarten"
+   ],
+   "verschillen": [
+    "0-1 door Koolhof in de 9e minuut (site: Poortvliet, 5e)",
+    "0-2 door Thoresen in de 16e minuut, terwijl de ruststand 0-1 is en het verslag zelf zegt dat Thoresen kort na rust scoorde (site: 46e)"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1983-01-10",
+   "delpher": "KBPERS01:003002007:mpeg21:a00095",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "kaarten"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1983-01-10",
+   "delpher": "ddd:011010600:mpeg21:a0219",
+   "velden": [
+    "uitslag",
+    "toeschouwers"
+   ]
+  }
  ]
 }

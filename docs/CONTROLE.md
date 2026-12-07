@@ -31,7 +31,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 73 |
-| Bronnen die afwijken van de site | 6 |
+| Bronnen die afwijken van de site | 10 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -286,7 +286,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 1979-1980: 23 duels
 - 1980-1981: 14 duels
 - 1981-1982: 21 duels
-- 1982-1983: 23 duels
+- 1982-1983: 11 duels
 - 1983-1984: 28 duels
 - 1984-1985: 26 duels
 - 1985-1986: 29 duels
@@ -326,19 +326,23 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2019-2020: 10 duels
 - 2020-2021: 11 duels
 - 2021-2022: 5 duels
-- 2022-2023: 14 duels
+- 2022-2023: 13 duels
 - 2023-2024: 10 duels
 - 2024-2025: 9 duels
 - 2025-2026: 39 duels
 - 2026-2027: 18 duels
 
-## Bronnen die afwijken van de site (6)
+## Bronnen die afwijken van de site (10)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
 - VVV - FC Barcelona: Het Parool 1976-08-09: 0-1 van Cruijff in de 7e minuut (site: 6e); noemt bij VVV maar tien spelers: Jovanovic ontbreekt, en de wissel staat als 'Kurcinac (De Klerk)'
 - VVV - FC Barcelona: Krantenknipsel met opstellingen (krant onbekend): 0-1 van Cruijff in de 8e minuut (site: 6e); 1-2 van Hermans in de 60e minuut (site: 59e); 18.000 toeschouwers (site: 20.000)
+- Caesar - VVV: Het Parool 1982-08-02: noemt de uitslag 6-3 (vermoedelijk een leesfout voor 0-3)
+- VVV - Roda JC Kerkrade: Leeuwarder Courant 1982-08-16: toeschouwers onleesbaar in de OCR; minuut van 0-2 ontbreekt
+- VVV - Rohda Raalte: Algemeen Dagblad 1982-10-11: 4-0 in de 83e minuut (site: 84e); 1.400 toeschouwers (site: 1.600)
+- VVV - Rohda Raalte: Leeuwarder Courant 1982-10-11: 4-0 in de 83e minuut (site: 84e); 1.400 toeschouwers (site: 1.600)
+- VVV - PSV: Leeuwarder Courant 1983-01-10: 0-1 door Koolhof in de 9e minuut (site: Poortvliet, 5e); 0-2 door Thoresen in de 16e minuut, terwijl de ruststand 0-1 is en het verslag zelf zegt dat Thoresen kort na rust scoorde (site: 46e)
 - FC Den Bosch - VVV: Limburgsch Dagblad 1983-06-06: wissel De Renett – Nijssen in de 70e minuut (site: 74e); bijna 10.000 toeschouwers (site: 9.500)
 - FC Den Bosch - VVV: RSSSF (nacompetitie 1982/83): uitslag 0-2 (site en kranten: 1-2)
 - FC Den Bosch - VVV: nl.wikipedia – Eerste divisie 1982/83: VVV 4-8 in de eindstand van de nacompetitie (kranten: 4-9)
-- Excelsior - VVV: RSSSF – Nederland 2005/06: uitslag 1-4 (site: 3-1)

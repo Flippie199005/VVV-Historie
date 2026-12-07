@@ -138,6 +138,9 @@ def controleer(seizoen, wedstrijden):
         for t in r['tabellen']:
             namen = {u[0] for u in t['uitslagen']}
             if not namen: continue
+            nacomp = m.get('c') == 'P'
+            if nacomp and t['kop'] != 'wedstrijdlijst' and len(namen) > 6: continue   # reguliere kruistabel
+            if not nacomp and t['kop'] != 'wedstrijdlijst' and len(namen) <= 6: continue  # nacompetitiepoule
             top = max(score(n, m['o']) for n in namen)
             if top < 2: continue
             nms = sorted(n for n in namen if score(n, m['o']) >= min(top, 8)); nm = max(nms, key=lambda n: score(n, m['o']))
@@ -146,6 +149,7 @@ def controleer(seizoen, wedstrijden):
                 beste = ('ok', nm, (m['gf'], m['ga'])); break
             if t['kop'] == 'wedstrijdlijst':   # lijst bevat ook beker; alleen bij exacte naam een verschil melden
                 c = [(u[2], u[3]) for u in t['uitslagen'] if score(u[0], m['o']) >= 10 and u[1] == bool(m['h'])]
+            if nacomp and t['kop'] == 'wedstrijdlijst': continue   # lijst mengt competitie en nacompetitie
             if c and beste is None:
                 beste = ('verschil', nm, c[0])
         if beste is None: uit[id(m)] = ('onbekend', None, None, r['url'])

@@ -1194,5 +1194,439 @@
    "NRC Handelsblad 1983-06-06"
   ],
   "_bron": "Delpher: ddd:010593662:mpeg21:a0196 (LD), Volkskrant, NRC KBNRC01:000027633:mpeg21:a0092"
+ },
+ "1982-07-27|De Ster": {
+  "ev": [
+   {
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Mat Bours",
+    "f": "ed"
+   },
+   {
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Mario Verlijsdonk"
+   },
+   {
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "John Taihuttu"
+   },
+   {
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Bert Riether"
+   },
+   {
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Ger van Rosmalen"
+   },
+   {
+    "s": [
+     5,
+     1
+    ],
+    "v": 1,
+    "pn": "Ger van Rosmalen"
+   },
+   {
+    "s": [
+     6,
+     1
+    ],
+    "v": 1,
+    "pn": "Ger van Rosmalen"
+   }
+  ],
+  "note": "Oefenduel in Stein tegen de derde klasser De Ster. De Ster kwam op voorsprong toen doelman Vooys een kopbal van zijn eigen libero Bours liet glippen; daarna scoorden Verlijsdonk, Taihuttu en Riether, en Van Rosmalen maakte de laatste drie. Scheidsrechter: Houben."
+ },
+ "1982-07-30|EHC": {
+  "ht": "0-3",
+  "ev": [
+   {
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Hans Coort"
+   },
+   {
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Willy Bothmer"
+   },
+   {
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Willy Bothmer"
+   },
+   {
+    "s": [
+     0,
+     4
+    ],
+    "v": 1,
+    "pn": "Peter Ressel"
+   },
+   {
+    "s": [
+     0,
+     5
+    ],
+    "v": 1,
+    "pn": "Willy Bothmer"
+   }
+  ]
+ },
+ "1982-08-01|Caesar": {
+  "a": 600,
+  "ev": [
+   {
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Heinz Mostert"
+   },
+   {
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Bert Riether"
+   },
+   {
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Willy Bothmer"
+   }
+  ],
+  "note": "Oefenduel in Beek tegen hoofdklasser Caesar. De volgorde van de doelpunten is niet bekend."
+ },
+ "1982-08-04|PSV": {
+  "ev": [
+   {
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "m": "78",
+    "p": "Hallvar Thoresen"
+   }
+  ],
+  "note": "PSV won pas in de slotfase: Thoresen kopte twaalf minuten voor tijd een voorzet van Koolhof binnen. PSV had 18 corners, VVV 2."
+ },
+ "1982-08-07|MVV Maastricht": {
+  "a": 2500,
+  "ev": [
+   {
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "m": "4",
+    "pn": "Henk Janssen"
+   },
+   {
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Adam"
+   }
+  ]
+ },
+ "1982-08-09|IVO": {
+  "a": 150,
+  "ht": "0-2",
+  "ev": [
+   {
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "John Taihuttu"
+   },
+   {
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Peter Ressel"
+   },
+   {
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Peter Ressel"
+   },
+   {
+    "s": [
+     0,
+     4
+    ],
+    "v": 1,
+    "pn": "Henk Janssen"
+   }
+  ],
+  "note": "Oefenduel in Velden tegen de derde klasser IVO. De volgorde van de doelpunten is niet bekend."
+ },
+ "1982-08-12|Fortuna Sittard": {
+  "a": 2500,
+  "ev": [
+   {
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Smeets"
+   },
+   {
+    "s": [
+     2,
+     0
+    ],
+    "v": 0,
+    "p": "Ruys"
+   },
+   {
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Peter Ressel"
+   },
+   {
+    "s": [
+     3,
+     1
+    ],
+    "v": 0,
+    "p": "Ruys"
+   },
+   {
+    "s": [
+     4,
+     1
+    ],
+    "v": 0,
+    "p": "Zuidersma"
+   },
+   {
+    "s": [
+     5,
+     1
+    ],
+    "v": 0,
+    "p": "Zuidersma"
+   },
+   {
+    "s": [
+     6,
+     1
+    ],
+    "v": 0,
+    "p": "Van Well"
+   },
+   {
+    "s": [
+     7,
+     1
+    ],
+    "v": 0,
+    "p": "Augustin"
+   }
+  ],
+  "ht": "2-1",
+  "note": "Duel om de Limburg Cup in Sittard. Het tweede Fortuna-doelpunt van Ruys ging via de voet van Nijssen."
+ },
+ "1982-08-14|Roda JC Kerkrade": {
+  "a": 1900,
+  "ht": "0-1",
+  "rf": "De Schepper",
+  "ev": [
+   {
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "m": "18",
+    "p": "Van Geel"
+   },
+   {
+    "s": [
+     0,
+     2
+    ],
+    "v": 0,
+    "p": "Eriksen"
+   },
+   {
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "m": "54",
+    "pn": "Peter van den Bergh"
+   },
+   {
+    "s": [
+     2,
+     2
+    ],
+    "v": 1,
+    "m": "69",
+    "pn": "Mario Verlijsdonk"
+   },
+   {
+    "s": [
+     2,
+     3
+    ],
+    "v": 0,
+    "m": "87",
+    "p": "Eriksen"
+   }
+  ],
+  "note": "Duel om de Limburg Cup in De Koel; Roda JC won daarmee de beker."
+ },
+ "1983-01-02|Helmond Sport": {
+  "a": 1000,
+  "ht": "0-0",
+  "ev": [
+   {
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Heinz Mostert"
+   }
+  ]
+ },
+ "1983-01-29|SC Cambuur": {
+  "a": 3000,
+  "ht": "1-0",
+  "ev": [
+   {
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "m": "35",
+    "p": "Henk Veldmate"
+   },
+   {
+    "s": [
+     2,
+     0
+    ],
+    "v": 0,
+    "m": "60",
+    "p": "Johan Groote"
+   }
+  ],
+  "note": "Duel in de extra competitie van de eerste divisie (winter 1983): voor elk doelpunt kregen de clubs een punt, om aanvallend voetbal te belonen. Cambuur won verdiend; VVV miste onder anderen Ressel en Mostert."
+ },
+ "1983-05-03|SVV": {
+  "a": 500,
+  "ht": "1-0",
+  "rf": "Van Riel",
+  "ev": [
+   {
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Heinz Mostert"
+   },
+   {
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Willy Bothmer"
+   },
+   {
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Willy Bothmer"
+   },
+   {
+    "s": [
+     3,
+     1
+    ],
+    "v": 0,
+    "p": "Van Kapel"
+   },
+   {
+    "s": [
+     3,
+     2
+    ],
+    "v": 0,
+    "p": "Könemann"
+   },
+   {
+    "s": [
+     4,
+     2
+    ],
+    "v": 1,
+    "pn": "Mario Verlijsdonk"
+   }
+  ],
+  "note": "Duel in de extra competitie van de eerste divisie. Na afloop werden strafschoppen genomen; die serie eindigde in 4-4."
+ },
+ "1982-11-13|Sparta Rotterdam": {
+  "note": "VVV won na strafschoppen (de stand van de serie staat niet in de kranten). Gele kaarten voor George en Van Gaal (Sparta).",
+  "_bron": "Algemeen Dagblad en Leeuwarder Courant 15-11-1982"
  }
 }

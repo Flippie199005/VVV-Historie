@@ -1347,7 +1347,7 @@ import rsssf as _rsssf
 _RS = {}
 _rs_per = collections.defaultdict(list)
 for _m in _d['matches']:
-    if _m.get('c') == 'C' and _m.get('tp') != 'A' and not _m.get('ploeg'): _rs_per[_m.get('s') or _seiz(_m['d'])].append(_m)
+    if _m.get('c') in ('C', 'P') and _m.get('tp') != 'A' and not _m.get('ploeg'): _rs_per[_m.get('s') or _seiz(_m['d'])].append(_m)
 for _sz, _ms in _rs_per.items():
     _RS.update(_rsssf.controleer(_sz, _ms))
 for _m in _d['matches']:
@@ -1383,6 +1383,8 @@ for _m in _d['matches']:
         _bl[_nm] = {k: v for k, v in {'naam': _nm, 'link': _link, 'velden': _e.get('velden', []),
                                        'verschillen': _e.get('verschillen'), 'notitie': _e.get('notitie')}.items() if v}
         _wb_gebruikt.add(_sl[0])
+    if any(k.startswith('RSSSF (') for k in _bl):   # handmatige RSSSF-regel gaat voor de automatische
+        for k in [k for k in _bl if k.startswith('RSSSF – ')]: _bl.pop(k)
     if _bl:
         _bc = collections.Counter(v for e in _bl.values() for v in e.get('velden', []))
         _m['broncontrole'] = {k: v for k, v in {'uitslag': _bc.get('uitslag', 0), 'opstelling': _bc.get('opstelling', 0),
