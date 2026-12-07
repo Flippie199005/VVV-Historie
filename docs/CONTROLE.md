@@ -30,7 +30,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Meerdere voorzitters in één seizoen | 15 |
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
-| Uitslag alleen uit het clubarchief | 73 |
+| Uitslag alleen uit het clubarchief | 71 |
 | Bronnen die afwijken van de site | 10 |
 
 ## Geboortedatum verschilt per bron (3)
@@ -254,11 +254,10 @@ Per kalenderjaar.
 
 - 1993: 1 duels
 
-## Uitslag alleen uit het clubarchief (73)
+## Uitslag alleen uit het clubarchief (71)
 
 Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvolger. Per seizoen het aantal duels waarvan de uitslag nog door geen andere bron is bevestigd.
 
-- 1954-1955: 2 duels
 - 1955-1956: 3 duels
 - 1956-1957: 9 duels
 - 1957-1958: 11 duels
@@ -271,7 +270,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 1964-1965: 14 duels
 - 1965-1966: 10 duels
 - 1966-1967: 6 duels
-- 1967-1968: 8 duels
+- 1967-1968: 6 duels
 - 1968-1969: 6 duels
 - 1969-1970: 16 duels
 - 1970-1971: 14 duels
@@ -280,8 +279,8 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 1973-1974: 23 duels
 - 1974-1975: 17 duels
 - 1975-1976: 12 duels
-- 1976-1977: 15 duels
-- 1977-1978: 22 duels
+- 1976-1977: 14 duels
+- 1977-1978: 15 duels
 - 1978-1979: 32 duels
 - 1979-1980: 23 duels
 - 1980-1981: 14 duels
@@ -326,11 +325,10 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2019-2020: 10 duels
 - 2020-2021: 11 duels
 - 2021-2022: 5 duels
-- 2022-2023: 13 duels
-- 2023-2024: 10 duels
+- 2022-2023: 12 duels
+- 2023-2024: 9 duels
 - 2024-2025: 9 duels
-- 2025-2026: 39 duels
-- 2026-2027: 18 duels
+- 2025-2026: 9 duels
 
 ## Bronnen die afwijken van de site (10)
 

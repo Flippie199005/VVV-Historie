@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 1260,
+ "_hoogste_id_ooit": 1261,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -30889,6 +30889,21 @@
    "datum": "1976-03-21",
    "bron": "Filmbeelden, herkomst nog aan te vullen",
    "bijschrift": "Filmbeelden (ruim 6,5 minuut) van FC VVV – SC Heerenveen (1-0), 21 maart 1976."
+  },
+  {
+   "id": "b1261",
+   "bestand": "foto/marinus-dijkhuizen.jpg",
+   "thumb": "foto/marinus-dijkhuizen_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Marinus Dijkhuizen, trainer van VVV-Venlo · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "marinus-dijkhuizen",
+     "hoofd": true
+    }
+   ]
   }
  ]
 }

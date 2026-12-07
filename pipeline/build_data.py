@@ -1362,10 +1362,15 @@ for _m in _d['matches']:
         for _c in re.split(r'\+|/', _v.split(' ')[0]):
             if _c in _BRNAAM: _voeg(*_BRNAAM[_c], veld=_veld)
         if _v.startswith('voetbalarchieven'): _voeg(*_BRNAAM['voetbalarchieven'], veld=_veld)
-        if _v in ('oefen', 'toegevoegd') and _k == 'm': _voeg(*_BRNAAM['site'], veld='uitslag')
+        if _v == 'oefen' and _k == 'm':   # oefenduels: src.b zegt waar de wedstrijd vandaan komt (site of WP)
+            _ob = (_m.get('src') or {}).get('b', 'site')
+            _voeg(*_BRNAAM.get(_ob, _BRNAAM['site']), veld='uitslag')
         if re.match(r'(kranten|krant|krantenverslag|Dagblad|Gazet|Krantenknipsel|Limburg)', _v):
             _voeg('Krantenverslagen (Delpher)', 'https://www.delpher.nl', veld=_veld)
         if _v.startswith('nl.wikipedia'): _voeg(*_BRNAAM['WP'], veld=_veld)
+    for _e in _bl.values():   # een bron die de wedstrijd (met gegevens) noemt, noemt ook de uitslag
+        if not _e['naam'].startswith('Clubarchief') and _e['velden'] and 'uitslag' not in _e['velden']:
+            _e['velden'].insert(0, 'uitslag')
     for _b in _m.get('bronnen') or []:
         if isinstance(_b, str):
             _ln, _rb, _vl = _AMLINK.get((_m['d'], _b), (None, None, None))
