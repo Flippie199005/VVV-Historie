@@ -9,11 +9,13 @@ for j in range(van, tot + 1):
     yy = f'{j % 100:02d}'
     pad = os.path.join(uit, f'ned{yy}.txt')
     if os.path.exists(pad): continue
-    url = f'https://www.rsssf.org/tablesn/ned{yy}.html'
-    try:
-        raw = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (VVV-historie)'}), timeout=60).read()
-    except Exception as e:  # noqa: BLE001
-        print('mislukt', url, e); continue
+    raw = None
+    for url in (f'https://www.rsssf.org/tablesn/ned{yy}.html', f'https://www.rsssf.org/tablesn/ned{j}.html'):  # vanaf 2010 vier cijfers
+        try:
+            raw = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (VVV-historie)'}), timeout=60).read(); break
+        except Exception as e:  # noqa: BLE001
+            print('mislukt', url, e)
+    if raw is None: continue
     t = raw.decode('latin-1')
     t = re.sub(r'(?is)<(script|style).*?</\1>', '', t)
     t = re.sub(r'(?i)<br\s*/?>|</p>|</h\d>', '\n', t)
