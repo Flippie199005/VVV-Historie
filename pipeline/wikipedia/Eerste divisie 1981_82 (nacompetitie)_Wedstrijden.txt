@@ -1,0 +1,192 @@
+# bron: https://nl.wikipedia.org/wiki/Eerste_divisie_1981/82_%28nacompetitie%29/Wedstrijden
+Het '''[[Nederland]]se [[Eerste divisie (voetbal Nederland)|Eerste divisie]] voetbal''' uit het '''[[Eerste divisie 1981/82|seizoen 1981/82]]''' kende aan het einde van de reguliere competitie een [[Nacompetitie (Nederlands voetbal)|nacompetitie]]. De vier periodekampioenen streden om promotie naar de [[Eredivisie 1982/83|Eredivisie]].
+
+Winnaar van deze tiende editie werd [[SBV Excelsior|Excelsior]].
+
+==Speelronde 1==
+{{Footballbox2
+| date       = 23 mei 1982
+| time       = 19:30
+| team1      = [[Excelsior Rotterdam|Excelsior]]
+| score      = 2 – 0
+| team2      = [[Telstar (voetbalclub)|Telstar]]
+| goals1     = [[Makkie Nijssen]] {{goal|37}}<br>[[Remco Boere]] {{goal|54}}
+| goals2     = 
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Woudestein|Woudestein]]
+| attendance = 3.500
+| referee    = [[Gerard Geurds]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 mei 1982
+| time       = 19:30
+| team1      = [[sc Heerenveen]]
+| score      = 1 – 0
+| team2      = [[FC VVV]]
+| goals1     = [[Koko Hoekstra]] {{goal|37}}
+| goals2     = 
+| location   = [[Heerenveen (plaats)|Heerenveen]]
+| stadium    = [[Sportpark Noord]]
+| attendance = 9.500
+| referee    = [[Ignace van Swieten]]
+| report     = 
+}}
+
+==Speelronde 2==
+{{Footballbox2
+| date       = 27 mei 1982
+| time       = 19:30
+| team1      = [[Telstar (voetbalclub)|Telstar]]
+| score      = 0 – 1
+| team2      = [[sc Heerenveen]]
+| goals1     = 
+| goals2     = {{goal|4}} [[Koko Hoekstra]]
+| location   = [[Velsen]]
+| stadium    = [[Sportpark Schoonenberg|Schoonenberg]]
+| attendance = 3.600
+| referee    = [[Charles Corver]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 27 mei 1982
+| time       = 19:30
+| team1      = [[VVV-Venlo|FC VVV]]
+| score      = 1 – 1
+| team2      = [[Excelsior Rotterdam|Excelsior]]
+| goals1     = [[Jos Luhukay]] {{goal|58}}
+| goals2     = {{goal|72}} [[Eddy Ridderhof]]
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Koel|De Koel]]
+| attendance = 7.800
+| referee    = [[Jan Keizer (scheidsrechter)|Jan Keizer]]
+| report     = 
+}}
+
+==Speelronde 3==
+{{Footballbox2
+| date       = 31 mei 1982
+| time       = 19:30
+| team1      = [[Excelsior Rotterdam|Excelsior]]
+| score      = 4 – 0
+| team2      = [[sc Heerenveen]]
+| goals1     = [[Eddy Ridderhof]] {{goal|9}}<br />[[Henk van Goozen]] {{goal|11||16}}<br />[[Piet den Boer (voetballer)|Piet den Boer]] {{goal|36}}
+| goals2     = 
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Woudestein|Woudestein]]
+| attendance = 7.000
+| referee    = [[Cees Bakker (scheidsrechter)|Cees Bakker]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 31 mei 1982
+| time       = 19:30
+| team1      = [[Telstar (voetbalclub)|Telstar]]
+| score      = 4 – 2
+| team2      = [[FC VVV]]
+| goals1     = [[Floor Buma]] {{goal|71}}<br>[[Henk ten Cate]] {{goal|72}}<br>[[Ton Kamphues]] {{goal|74}}<br>[[Ben Haverkort]] {{goal|79}}
+| goals2     = {{goal|75}} [[Hans Coort]]<br>{{goal|80}} [[John Taihuttu]]
+| location   = [[Velsen]]
+| stadium    = [[Sportpark Schoonenberg|Schoonenberg]]
+| attendance = 1.700
+| referee    = [[Piet Bosman]]
+| report     = 
+}}
+
+==Speelronde 4==
+{{Footballbox2
+| date       = 3 juni 1982
+| time       = 19:30
+| team1      = [[sc Heerenveen]]
+| score      = 0 – 1
+| team2      = [[Excelsior Rotterdam|Excelsior]]
+| goals1     = 
+| goals2     = {{goal|38}} [[Rini Plasmans]]
+| location   = [[Heerenveen (plaats)|Heerenveen]]
+| stadium    = [[Sportpark Noord]]
+| attendance = 12.000
+| referee    = [[Chris van der Laar]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 3 juni 1982
+| time       = 19:30
+| team1      = [[FC VVV]]
+| score      = 2 – 1
+| team2      = [[Telstar (voetbalclub)|Telstar]]
+| goals1     = [[Peter Ressel]] {{goal|43}}<br>[[Ger van Rosmalen]] {{goal|77}}
+| goals2     = {{goal|54}} [[Ton Kamphues]]
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Koel|De Koel]]
+| attendance = 2.200
+| referee    = [[Gerard Geurds]]
+| report     = 
+}}
+
+==Speelronde 5==
+{{Footballbox2
+| date       = 6 juni 1982
+| time       = 19:30
+| team1      = [[Excelsior Rotterdam|Excelsior]]
+| score      = 0 – 4
+| team2      = [[FC VVV]]
+| goals1     = 
+| goals2     = {{goal|8}} [[John Taihuttu]]<br>{{goal|9||78}} [[Hans Coort]]<br>{{goal|81}} [[Willy Bothmer]]
+| location   = [[Rotterdam]]
+| stadium    = [[Stadion Woudestein|Woudestein]]
+| attendance = 9.000
+| referee    = [[Egbert Mulder]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 6 juni 1982
+| time       = 19:30
+| team1      = [[sc Heerenveen]]
+| score      = 1 – 0
+| team2      = [[Telstar (voetbalclub)|Telstar]]
+| goals1     = [[René Kamphuis]] {{goal|78}}
+| goals2     = 
+| location   = [[Heerenveen (plaats)|Heerenveen]]
+| stadium    = [[Sportpark Noord]]
+| attendance = 6.000
+| referee    = [[Henk van Ettekoven]]
+| report     = 
+}}
+
+==Speelronde 6==
+{{Footballbox2
+| date       = 9 juni 1982
+| time       = 19:30
+| team1      = [[Telstar (voetbalclub)|Telstar]]
+| score      = 1 – 1
+| team2      = [[Excelsior Rotterdam|Excelsior]]
+| goals1     = [[Ben Haverkort]] {{goal|9}}
+| goals2     = {{goal|78|p}} [[Rini Plasmans]]
+| location   = [[Velsen]]
+| stadium    = [[Sportpark Schoonenberg|Schoonenberg]]
+| attendance = 2.200
+| referee    = [[Bouke Draaisma]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 9 juni 1982
+| time       = 19:30
+| team1      = [[FC VVV]]
+| score      = 1 – 2
+| team2      = [[sc Heerenveen]]
+| goals1     = [[Mario Verlijsdonk]] {{goal|8}}
+| goals2     = {{goal|53||90+2}} [[Eddy Bosman]]
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion De Koel|De Koel]]
+| attendance = 9.500
+| referee    = [[Jan Keizer (scheidsrechter)|Jan Keizer]]
+| report     = 
+}}
+
+==Voetnoten==
+{{Navigatie Eerste divisie 1981/82}}
+{{Navigatie voetbalseizoenen Nederland nacompetitie}}
+
+[[Categorie:Eerste divisie voetbal|1981/82]]
+[[Categorie:Nacompetitie Nederlands voetbal|1981/82]]
+[[Categorie:Nederlands competitievoetbal 1981/82]]

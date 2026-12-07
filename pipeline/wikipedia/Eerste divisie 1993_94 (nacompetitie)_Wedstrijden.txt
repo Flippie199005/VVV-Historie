@@ -1,0 +1,378 @@
+# bron: https://nl.wikipedia.org/wiki/Eerste_divisie_1993/94_%28nacompetitie%29/Wedstrijden
+Het '''[[Nederland]]se [[Eerste divisie (voetbal Nederland)|Eerste divisie]] voetbal''' uit het '''[[Eerste divisie 1993/94|seizoen 1993/94]]''' kende aan het einde van de reguliere competitie een [[Nacompetitie (Nederlands voetbal)|nacompetitie]]. Alleen de kampioen van de Eerste divisie promoveerde rechtstreeks naar de Eredivisie. Behalve de vier periodekampioenen en de twee hoogst geklasseerde clubs zonder periodetitel namen ook de nummers 16 en 17 van de [[Eredivisie 1993/94|eredivisie]] hieraan deel. De acht clubs werden verdeeld over twee poules, beide poulewinnaars veroverden een plaats in de [[Eredivisie 1994/95|Eredivisie]].
+
+Winnaars van deze tweeëntwintigste editie werden [[RKC Waalwijk|RKC]] en [[N.E.C.]].
+
+==Speelronde 1==
+===Groep A===
+{{Footballbox2
+| date       = 17 mei 1994
+| time       = 19.30
+| team1      = [[AZ (voetbalclub)|AZ]]
+| score      = 4 – 0
+| team2      = [[ADO Den Haag]]
+| goals1     = [[Michel Adam]] {{goal|54|e.d.}}<br>[[Michael Buskermolen]] {{goal|74}}<br>[[Robert van Dam]] {{goal|84}}<br>[[Rini van Roon]] {{goal|90+3}}
+| goals2     = 
+| location   = [[Alkmaar]]
+| stadium    = [[Alkmaarderhout (stadion)|Alkmaarderhout]]
+| attendance = 5.729
+| referee    = [[Herman van Dijk]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 mei 1994
+| time       = 19.30
+| team1      = [[RKC Waalwijk|RKC]]
+| score      = 4 – 2
+| team2      = [[Telstar (voetbalclub)|Telstar]]
+| goals1     = [[Marcel Brands]] {{goal|16||56}}<br>[[Romeo van Aerde]] {{goal|43}}<br>[[Marco Boogers]] {{goal|56}}
+| goals2     = {{goal|36}} [[Ronald Hoop]]<br>{{goal|44}} [[Regillio Simons]]
+| location   = [[Waalwijk (stad)|Waalwijk]]
+| stadium    = [[Sportpark Olympia|Olympia]]
+| attendance = 2.400
+| referee    = [[Roelof Luinge]]
+| report     = 
+}}
+
+===Groep B===
+{{Footballbox2
+| date       = 17 mei 1994
+| time       = 19.30
+| team1      = [[N.E.C.]]
+| score      = 4 – 0
+| team2      = [[De Graafschap (voetbalclub)|De Graafschap]]
+| goals1     = [[Ulrich Cruden]] {{goal|16}}<br>[[Cees Lok]] {{goal|19||66|p|80}}
+| goals2     = 
+| location   = [[Nijmegen]]
+| stadium    = [[Goffertstadion|De Goffert]]
+| attendance = 6.500
+| referee    = [[Dick Jol]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 17 mei 1994
+| time       = 19.30
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 1 – 3
+| team2      = [[SC Heracles '74]]
+| goals1     = [[Hans Vincent]] {{goal|46}}
+| goals2     = {{goal|18||90|p}} [[Michael Dikken]]<br>{{goal|34}} [[Dick Kooijman]]
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion de Koel|De Koel]]
+| attendance = 3.422
+| referee    = [[Mario van der Ende]]
+| report     = 
+}}
+
+==Speelronde 2==
+===Groep A===
+{{Footballbox2
+| date       = 20 mei 1994
+| time       = 19.30
+| team1      = [[ADO Den Haag]]
+| score      = 2 – 1
+| team2      = [[RKC Waalwijk|RKC]]
+| goals1     = [[Harry van der Laan (voetballer)|Harry van der Laan]] {{goal|67|p|72|p}}
+| goals2     = {{goal|89|e.d.}} [[René Stam]]
+| location   = [[Den Haag]]
+| stadium    = [[Zuiderparkstadion]]
+| attendance = 3.250
+| referee    = [[Jef van Vliet]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 20 mei 1994
+| time       = 19.30
+| team1      = [[Telstar (voetbalclub)|Telstar]]
+| score      = 1 – 5
+| team2      = [[AZ (voetbalclub)|AZ]]
+| goals1     = [[Ronald Hoop]] {{goal|74}}
+| goals2     = {{goal|48}} [[Rini van Roon]]<br>{{goal|55||66}} [[Robert van Dam]]<br>{{goal|84|p}} [[Dennis den Turk]]<br>{{goal|88}} [[Patrick van Diemen]]
+| location   = [[Velsen]]
+| stadium    = [[Sportpark Schoonenberg|Schoonenberg]]
+| attendance = 6.319
+| referee    = [[Dick Jol]]
+| report     = 
+}}
+
+===Groep B===
+{{Footballbox2
+| date       = 20 mei 1994
+| time       = 19.30
+| team1      = [[De Graafschap (voetbalclub)|De Graafschap]]
+| score      = 1 – 2
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = [[Michel van Oostrum]] {{goal|6}}
+| goals2     = {{goal|12}} [[Pieter van Leenders]]<br>{{goal|52}} [[Juno Verberne]]
+| location   = [[Wageningen (Nederland)|Wageningen]]
+| stadium    = [[Stadion de Wageningse Berg|De Wageningse Berg]]
+| attendance = 2.000
+| referee    = [[Herman van Dijk]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 20 mei 1994
+| time       = 19.30
+| team1      = [[SC Heracles '74]]
+| score      = 0 – 1
+| team2      = [[N.E.C.]]
+| goals1     = 
+| goals2     = {{goal|14}} [[Jeffrey Kooistra]]
+| location   = [[Almelo]]
+| stadium    = [[Gemeentelijk Sportpark Bornsestraat|Bornsestraat]]
+| attendance = 4.666
+| referee    = [[Frans Houben (scheidsrechter)|Frans Houben]]
+| report     = 
+}}
+
+==Speelronde 3==
+===Groep A===
+{{Footballbox2
+| date       = 23 mei 1994
+| time       = 18.00
+| team1      = [[RKC Waalwijk|RKC]]
+| score      = 4 – 1
+| team2      = [[AZ (voetbalclub)|AZ]]
+| goals1     = [[Marco Boogers]] {{goal|33||37}}<br>[[Giovanni van Bronckhorst]] {{goal|62}}<br>[[Romeo van Aerde]] {{goal|72}}
+| goals2     = {{goal|18}} [[Ronald van Dam]]
+| location   = [[Waalwijk (stad)|Waalwijk]]
+| stadium    = [[Sportpark Olympia|Olympia]]
+| attendance = 4.200
+| referee    = [[René Temmink]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 mei 1994
+| time       = 18.00
+| team1      = [[Telstar (voetbalclub)|Telstar]]
+| score      = 1 – 0
+| team2      = [[ADO Den Haag]]
+| goals1     = [[Sander Oostrom]] {{goal|90}}
+| goals2     = 
+| location   = [[Velsen]]
+| stadium    = [[Sportpark Schoonenberg|Schoonenberg]]
+| attendance = 2.260
+| referee    = [[Jaap Uilenberg]]
+| report     = 
+}}
+
+===Groep B===
+{{Footballbox2
+| date       = 23 mei 1994
+| time       = 19.30
+| team1      = [[SC Heracles '74]]
+| score      = 1 – 2
+| team2      = [[De Graafschap (voetbalclub)|De Graafschap]]
+| goals1     = [[Folkert Velten]] {{goal|34}}
+| goals2     = {{goal|28}} [[René van den Brink]]<br>{{goal|89}} [[Louis van Schijndel (voetballer)|Louis van Schijndel]]
+| location   = [[Almelo]]
+| stadium    = [[Gemeentelijk Sportpark Bornsestraat|Bornsestraat]]
+| attendance = 4.500
+| referee    = [[Jef van Vliet]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 23 mei 1994
+| time       = 19.30
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 1 – 2
+| team2      = [[N.E.C.]]
+| goals1     = [[Jay Driessen]] {{goal|62}}
+| goals2     = {{goal|19||69}} [[Cees Lok]]
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion de Koel|De Koel]]
+| attendance = 7.200
+| referee    = [[Roelof Luinge]]
+| report     = 
+}}
+
+==Speelronde 4==
+===Groep A===
+{{Footballbox2
+| date       = 26 mei 1994
+| time       = 19.30
+| team1      = [[ADO Den Haag]]
+| score      = 2 – 1
+| team2      = [[Telstar (voetbalclub)|Telstar]]
+| goals1     = [[Marcel Koning]] {{goal|45}}<br>[[Dirk Heesen]] {{goal|81}}
+| goals2     = {{goal|69}} [[Marcel Oerlemans]]
+| location   = [[Den Haag]]
+| stadium    = [[Zuiderparkstadion]]
+| attendance = 2.000
+| referee    = [[Frans Houben (scheidsrechter)|Frans Houben]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 26 mei 1994
+| time       = 19.30
+| team1      = [[AZ (voetbalclub)|AZ]]
+| score      = 0 – 0
+| team2      = [[RKC Waalwijk]]
+| goals1     = 
+| goals2     = 
+| location   = [[Alkmaar]]
+| stadium    = [[Alkmaarderhout (stadion)|Alkmaarderhout]]
+| attendance = 8.636
+| referee    = [[Mario van der Ende]]
+| report     = 
+}}
+
+===Groep B===
+{{Footballbox2
+| date       = 26 mei 1994
+| time       = 19.30
+| team1      = [[De Graafschap (voetbalclub)|De Graafschap]]
+| score      = 3 – 4
+| team2      = [[SC Heracles '74]]
+| goals1     = [[Louis van Schijndel (voetballer)|Louis van Schijndel]] {{goal|1}}<br>[[René van den Brink]] {{goal|36||40}}
+| goals2     = {{goal|44}} [[Suvat Karadağ]]<br>{{goal|60}} [[Dick Kooijman]]<br>{{goal|70}} [[Kenan Durmuşoğlu]]<br>{{goal|73}} [[Folkert Velten]]
+| location   = [[Wageningen (Nederland)|Wageningen]]
+| stadium    = [[Stadion de Wageningse Berg|De Wageningse Berg]]
+| attendance = 800
+| referee    = [[John Blankenstein]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 26 mei 1994
+| time       = 19.30
+| team1      = [[N.E.C.]]
+| score      = 2 – 1
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = [[Jeffrey Kooistra]] {{goal|22}}<br>[[Kees van Wonderen]] {{goal|23}}
+| goals2     = {{goal|58}} [[Hans Vincent]]
+| location   = [[Nijmegen]]
+| stadium    = [[Goffertstadion|De Goffert]]
+| attendance = 13.000
+| referee    = [[Jaap Uilenberg]]
+| report     = 
+}}
+
+==Speelronde 5==
+===Groep A===
+{{Footballbox2
+| date       = 29 mei 1994
+| time       = 18.00
+| team1      = [[AZ (voetbalclub)|AZ]]
+| score      = 0 – 2
+| team2      = [[Telstar (voetbalclub)|Telstar]]
+| goals1     = 
+| goals2     = {{goal|25||29}} [[Ronald Hoop]]
+| location   = [[Alkmaar]]
+| stadium    = [[Alkmaarderhout (stadion)|Alkmaarderhout]]
+| attendance = 9.185
+| referee    = [[John Blankenstein]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 29 mei 1994
+| time       = 18.00
+| team1      = [[RKC Waalwijk|RKC]]
+| score      = 5 – 0
+| team2      = [[ADO Den Haag]]
+| goals1     = [[Alfred Schreuder]] {{goal|27}}<br>[[Patrick Peelen]] {{goal|55||73}}<br>[[André Hoekstra]] {{goal|70}}<br>[[Giovanni van Bronckhorst]] {{goal|90}}
+| goals2     = 
+| location   = [[Waalwijk (stad)|Waalwijk]]
+| stadium    = [[Sportpark Olympia|Olympia]]
+| attendance = 4.200
+| referee    = [[Herman van Dijk]]
+| report     = 
+}}
+
+===Groep B===
+{{Footballbox2
+| date       = 29 mei 1994
+| time       = 18.00
+| team1      = [[N.E.C.]]
+| score      = 1 – 0
+| team2      = [[SC Heracles '74]]
+| goals1     = [[Kees van Wonderen]] {{goal|67}}
+| goals2     = 
+| location   = [[Nijmegen]]
+| stadium    = [[Goffertstadion|De Goffert]]
+| attendance = 15.332
+| referee    = [[René Temmink]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 29 mei 1994
+| time       = 18.00
+| team1      = [[VVV-Venlo|VVV]]
+| score      = 2 – 1
+| team2      = [[De Graafschap (voetbalclub)|De Graafschap]]
+| goals1     = [[Harold Derix]] {{goal|16}}<br>[[Pieter van Leenders]] {{goal|88}}
+| goals2     = {{goal|36|p}} [[René van den Brink]]
+| location   = [[Venlo (stad)|Venlo]]
+| stadium    = [[Stadion de Koel|De Koel]]
+| attendance = 1.000
+| referee    = [[Jan Wegereef]]
+| report     = 
+}}
+
+==Speelronde 6==
+===Groep A===
+{{Footballbox2
+| date       = 2 juni 1994
+| time       = 19.30
+| team1      = [[ADO Den Haag]]
+| score      = 1 – 0
+| team2      = [[AZ (voetbalclub)|AZ]]
+| goals1     = [[Emiel van Eijkeren]] {{goal|75}}
+| goals2     = 
+| location   = [[Den Haag]]
+| stadium    = [[Zuiderparkstadion]]
+| attendance = 600
+| referee    = [[René Temmink]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 juni 1994
+| time       = 19.30
+| team1      = [[Telstar (voetbalclub)|Telstar]]
+| score      = 2 – 0
+| team2      = [[RKC Waalwijk|RKC]]
+| goals1     = [[Marcel Oerlemans]] {{goal|56}}<br>[[Regillio Simons]] {{goal|72}}
+| goals2     = 
+| location   = [[Velsen]]
+| stadium    = [[Sportpark Schoonenberg|Schoonenberg]]
+| attendance = 3.140
+| referee    = [[Mario van der Ende]]
+| report     = 
+}}
+
+===Groep B===
+{{Footballbox2
+| date       = 2 juni 1994
+| time       = 19.30
+| team1      = [[De Graafschap (voetbalclub)|De Graafschap]]
+| score      = 3 – 4
+| team2      = [[N.E.C.]]
+| goals1     = [[Michel van Oostrum]] {{goal|58||60}}<br>[[Rob Matthaei]] {{goal|74}}
+| goals2     = {{goal|4||15}} [[Andreas Gliatis]]<br>{{goal|27}} [[Jeffrey Kooistra]]<br>{{goal|42}} [[Sandy Schreur]]
+| location   = [[Wageningen (Nederland)|Wageningen]]
+| stadium    = [[Stadion de Wageningse Berg|De Wageningse Berg]]
+| attendance = 400
+| referee    = [[Ton Lammers]]
+| report     = 
+}}
+{{Footballbox2
+| date       = 2 juni 1994
+| time       = 19.30
+| team1      = [[SC Heracles '74]]
+| score      = 0 – 4
+| team2      = [[VVV-Venlo|VVV]]
+| goals1     = 
+| goals2     = {{goal|24}} [[Juno Verberne]]<br>{{goal|27||73}} [[Hans Vincent]]<br>{{goal|84}} [[Werner Smits]]
+| location   = [[Almelo]]
+| stadium    = [[Gemeentelijk Sportpark Bornsestraat|Bornsestraat]]
+| attendance = 1.000
+| referee    = [[Hans Blom (scheidsrechter)|Hans Blom]]
+| report     = 
+}}
+
+==Voetnoten==
+{{Navigatie Eerste divisie 1993/94}}
+{{Navigatie voetbalseizoenen Nederland nacompetitie}}
+
+[[Categorie:Eerste divisie voetbal|1993/94]]
+[[Categorie:Nacompetitie Nederlands voetbal|1993/94]]
+[[Categorie:Nederlands competitievoetbal 1993/94]]

@@ -1,0 +1,397 @@
+# bron: https://nl.wikipedia.org/wiki/Eerste_divisie_2004/05_%28nacompetitie%29/Wedstrijden
+Het '''[[Nederland]]se [[Eerste divisie (voetbal Nederland)|Eerste divisie]] voetbal''' uit het '''[[Eerste divisie 2004/05|seizoen 2004/05]]''' kende aan het einde van de reguliere competitie voor het laatst een [[Nacompetitie (Nederlands voetbal)|nacompetitie]]. Alleen de kampioen van de Eerste divisie promoveerde rechtstreeks naar de Eredivisie. Behalve de vier periodekampioenen en de twee hoogst geklasseerde clubs zonder periodetitel namen ook de nummers 16 en 17 van de [[Eredivisie 2004/05|Eredivisie]] hieraan deel. De acht clubs werden verdeeld over twee poules, beide poulewinnaars veroverden een plaats in de [[Eredivisie 2005/06|Eredivisie]].
+
+Met ingang van [[Play-offs Nederlands voetbal 2006#Play-offs om promotie eredivisie/degradatie eerste divisie|het seizoen 2005/06]] werd de promotie- en degradatieregeling drastisch gewijzigd. De nacompetitie werd afgeschaft in competitievorm en daarvoor in de plaats kwam een [[play-off]], een eindronde volgens het [[knock-outsysteem]].
+
+Winnaars van deze drieëndertigste en laatste editie van de nacompetitie werden [[RBC (voetbalclub)|RBC Roosendaal]] en [[Sparta Rotterdam]].
+
+== Groep A ==
+;Stand/Uitslagen
+{{#invoke:Sports table|main|style=WDL|show_matches=yes|matches_style=FBR
+|res_col_header=HPD
+|source=KNVB
+|update=complete
+|solid_cell=grey
+|result1=G |col_G=groen1 |text_G=Gehandhaafd in de [[Eredivisie 2005/06|Eredivisie]]
+|team_order=RBC, VOL, STO, VVV
+|name_RBC=[[RBC (voetbalclub)|RBC Roosendaal]]
+|win_RBC=3|draw_RBC=2|loss_RBC=1|gf_RBC=9|ga_RBC=3
+|match_RBC_VVV=2 – 0 |match_RBC_VOL=4 – 0 |match_RBC_STO=2 – 1
+|name_VVV=[[VVV-Venlo]]
+|win_VVV=1|draw_VVV=1|loss_VVV=4|gf_VVV=6|ga_VVV=13
+|match_VVV_RBC=2 – 1 |match_VVV_VOL=1 – 1 |match_VVV_STO=1 – 3
+|name_VOL=[[FC Volendam]]
+|win_VOL=2|draw_VOL=3|loss_VOL=1|gf_VOL=11|ga_VOL=9
+|match_VOL_RBC=0 – 0 |match_VOL_VVV=4 – 1 |match_VOL_STO=3 – 3
+|name_STO=[[Telstar (voetbalclub)|Stormvogels Telstar]]
+|win_STO=2|draw_STO=2|loss_STO=2|gf_STO=9|ga_STO=10
+|match_STO_RBC=0 – 0 |match_STO_VVV=2 – 1 |match_STO_VOL=0 – 3
+}}
+;Wedstrijden
+{{footballbox2
+| date = 25 mei 2005
+| time = 20:00
+| team1 = [[RBC (voetbalclub)|RBC Roosendaal]]
+| score = 2 – 0
+| team2 = [[VVV-Venlo]]
+| goals1 = [[Elvis Hammond]] {{goal|45}}<br />[[Sammy Youssouf]] {{goal|74}}
+| location = [[Roosendaal]]
+| stadium = [[Herstaco Stadion|Vast & Goed Stadion]]
+| attendance = 3.500 
+| referee = [[Dick Jol]]
+| report     = 
+}}
+{{footballbox2
+| date = 25 mei 2005
+| time = 20:00
+| team1 = [[Telstar (voetbalclub)|Stormvogels Telstar]]
+| score = [[Vissersderby|0 – 3]]
+| team2 = [[FC Volendam]]
+| goals2 = {{goal|33}} [[Maarten Woudenberg]]<br />{{goal|52}} [[Sebastiaan Steur]]<br />{{goal|82}} [[Charles Dissels]]
+| location = [[Velsen]]
+| stadium = [[BUKO Stadion|Sportpark Schoonenberg]]
+| attendance = 2.571
+| referee = [[Eric Braamhaar]]
+| report     = 
+}}
+----
+{{footballbox2
+| date = 28 mei 2005
+| time = 19:30
+| team1 = [[FC Volendam]]
+| score = 0 – 0
+| team2 = [[RBC (voetbalclub)|RBC Roosendaal]]
+| location = [[Volendam]]
+| stadium = [[Kras Stadion]]
+| attendance = 3.825 
+| referee = [[Jan Wegereef]]
+| report     = 
+}}
+{{footballbox2
+| date = 28 mei 2005
+| time = 19:30
+| team1 = [[VVV-Venlo]]
+| score = 1 – 3
+| team2 = [[Telstar (voetbalclub)|Stormvogels Telstar]]
+| goals1 = [[Paul Jans]] {{goal|11}}
+| goals2 = {{goal|6||67}} [[Leon Kantelberg]]<br />{{goal|87}} [[Ronny van Es]]
+| location = [[Venlo (stad)|Venlo]]
+| stadium = [[Covebo Stadion - De Koel -|De Koel]]
+| attendance = 4.757 
+| referee = [[Rien Koopman]]
+| report     = 
+}}
+----
+{{footballbox2
+| date = 31 mei 2005
+| time = 20:00
+| team1 = [[Telstar (voetbalclub)|Stormvogels Telstar]]
+| score = 0 – 0
+| team2 = [[RBC (voetbalclub)|RBC Roosendaal]]
+| location = [[Velsen]]
+| stadium = [[BUKO Stadion|Sportpark Schoonenberg]]
+| attendance = 2.751 
+| referee = [[Tom van Sichem]]
+| report     = 
+}}
+{{footballbox2
+| date = 31 mei 2005
+| time = 20:00
+| team1 = [[FC Volendam]]
+| score = 4 – 1
+| team2 = [[VVV-Venlo]]
+| goals1 = [[Maarten Woudenberg]] {{goal|14}}<br />[[Charles Dissels]] {{goal|25||43}}<br />[[Sebastiaan Steur]] {{goal|45}}
+| goals2 = {{goal|46}} [[Bas Jacobs (voetballer)|Bas Jacobs]]
+| location = [[Volendam]]
+| stadium = [[Kras Stadion]]
+| attendance = 3.818
+| referee = [[Dick van Egmond]]
+| report     = 
+}}
+----
+{{footballbox2
+| date = 3 juni 2005
+| time = 20:00
+| team1 = [[RBC (voetbalclub)|RBC Roosendaal]]
+| score = 2 – 1
+| team2 = [[Telstar (voetbalclub)|Stormvogels Telstar]]
+| goals1 = [[Elvis Hammond]] {{goal|65||70}}
+| goals2 = {{goal|57}} [[Geoffrey Meye]]
+| location = [[Roosendaal]]
+| stadium = [[Herstaco Stadion|Vast & Goed Stadion]]
+| attendance = 3.755
+| referee = [[Pieter Vink]]
+| report     = 
+}}
+{{footballbox2
+| date = 3 juni 2005
+| time = 20:00
+| team1 = [[VVV-Venlo]]
+| score = 1 – 1
+| team2 = [[FC Volendam]]
+| goals1 = [[Luwamo Garcia]] {{goal|51}}
+| goals2 = {{goal|35}} [[Jeroen Ketting]] 
+| location = [[Venlo (stad)|Venlo]]
+| stadium = [[Covebo Stadion - De Koel -|De Koel]]
+| attendance = 3.250
+| referee = [[René Temmink]]
+| report     = 
+}}
+----
+{{footballbox2
+| date = 6 juni 2005
+| time = 20:00
+| team1 = [[RBC (voetbalclub)|RBC Roosendaal]]
+| score = 4 – 0
+| team2 = [[FC Volendam]]
+| goals1 = [[Danny Guijt]] {{goal|8}}<br />[[Pius Ikedia]] {{goal|32}}<br />[[Elvis Hammond]] {{goal|74||80}}
+| location = [[Roosendaal]]
+| stadium = [[Herstaco Stadion|Vast & Goed Stadion]]
+| attendance = 5.000 
+| referee = [[Roelof Luinge]]
+| report     = 
+}}
+{{footballbox2
+| date = 6 juni 2005
+| time = 20:00
+| team1 = [[Telstar (voetbalclub)|Stormvogels Telstar]]
+| score = 2 – 1
+| team2 = [[VVV-Venlo]]
+| goals1 = [[Misha Salden]] {{goal|29}}<br />[[Luciano van den Berg]] {{goal|36}}
+| goals2 = {{goal|16}} [[Paul Jans]] 
+| location = [[Velsen]]
+| stadium = [[BUKO Stadion|Sportpark Schoonenberg]]
+| attendance = 1.715
+| referee = [[Jack van Hulten]]
+| report     = 
+}}
+----
+{{footballbox2
+| date = 9 juni 2005
+| time = 20:00
+| team1 = [[FC Volendam]]
+| score = [[Vissersderby|3 – 3]]
+| team2 = [[Telstar (voetbalclub)|Stormvogels Telstar]]
+| goals1 = [[Karim Bridji]] {{goal|3}}<br />[[Kees Kwakman]] {{goal|22}}<br />[[Maarten Woudenberg]] {{goal|77}}
+| goals2 = {{goal|15||27|pen.|71}} [[Leon Kantelberg]]
+| location = [[Volendam]]
+| stadium = [[Kras Stadion]]
+| attendance = 4.215 
+| referee = [[Dick Jol]]
+| report     = 
+}}
+{{footballbox2
+| date = 9 juni 2005
+| time = 20:00
+| team1 = [[VVV-Venlo]]
+| score = 2 – 1
+| team2 = [[RBC (voetbalclub)|RBC Roosendaal]]
+| goals1 = [[Luwamo Garcia]] {{goal|77}}<br />[[Arno Arts (voetballer)|Arno Arts]] {{goal|81|pen.}}
+| goals2 = {{goal|9}} [[Sammy Youssouf]]
+| location = [[Venlo (stad)|Venlo]]
+| stadium = [[Covebo Stadion - De Koel -|De Koel]]
+| attendance = 3.650
+| referee = [[Dick van Egmond]]
+| report     = 
+}}
+
+== Groep B ==
+;Stand/Uitslagen
+{{#invoke:Sports table|main|style=WDL|show_matches=yes|matches_style=FBR
+|res_col_header=HPD
+|source=KNVB
+|update=complete
+|solid_cell=grey
+|result1=G |col_G=groen1 |text_G=Gepromoveerd naar de [[Eredivisie 2005/06|Eredivisie]]
+|team_order=SPA, HEL, GRA, ZWO
+|name_GRA=[[BV De Graafschap|De Graafschap]]
+|win_GRA=2|draw_GRA=2|loss_GRA=2|gf_GRA=11|ga_GRA=10 |status_GRA=R
+|match_GRA_SPA=1 – 3 |match_GRA_ZWO=3 – 2 |match_GRA_HEL=2 – 2
+|name_SPA=[[Sparta Rotterdam]]
+|win_SPA=5|draw_SPA=0|loss_SPA=1|gf_SPA=13|ga_SPA=5 |status_SPA=P
+|match_SPA_GRA=1 – 0 |match_SPA_ZWO=3 – 1 |match_SPA_HEL=0 – 1
+|name_ZWO=[[PEC Zwolle|FC Zwolle]]
+|win_ZWO=0|draw_ZWO=1|loss_ZWO=5|gf_ZWO=6|ga_ZWO=20
+|match_ZWO_GRA=1 – 4 |match_ZWO_SPA=1 – 4 |match_ZWO_HEL=1 – 1
+|name_HEL=[[Helmond Sport]]
+|win_HEL=2|draw_HEL=3|loss_HEL=1|gf_HEL=11|ga_HEL=6
+|match_HEL_GRA=1 – 1 |match_HEL_SPA=1 – 2 |match_HEL_ZWO=5 – 0
+}}
+;Wedstrijden
+{{footballbox2
+| date = 25 mei 2005
+| time = 20:00
+| team1 = [[BV De Graafschap|De Graafschap]]
+| score = 3 – 2
+| team2 = [[PEC Zwolle|FC Zwolle]]
+| goals1 = [[Jhon van Beukering]] {{goal|79}}<br />[[Mamadou Zongo]] {{goal|88}}<br />[[Roeslan Valjejev]] {{goal|90}}
+| goals2 = {{goal|17||71}} [[Dion Esajas]]
+| location = [[Doetinchem (stad)|Doetinchem]]
+| stadium = [[Stadion De Vijverberg|De Vijverberg]]
+| attendance = 6.700 
+| referee = [[Ben Haverkort]]
+| report     = 
+}}
+{{footballbox2
+| date = 25 mei 2005
+| time = 20:00
+| team1 = [[Sparta Rotterdam]]
+| score = 0 – 1
+| team2 = [[Helmond Sport]]
+| goals2 = {{goal|72}} [[Ivan Tsvetkov|Ivan Cvetkov]]
+| location = [[Rotterdam]]
+| stadium = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 4.058
+| referee = [[Ruud Bossen]]
+| report     = 
+}}
+----
+{{footballbox2
+| date =28 mei 2005
+| time = 19:30
+| team1 = [[PEC Zwolle|FC Zwolle]]
+| score = 1 – 4
+| team2 = [[Sparta Rotterdam]]
+| goals1 = [[Jos Hooiveld]] {{goal|35}}
+| goals2 = {{goal|8||55}} [[Danny Koevermans]]<br />{{goal|71||88}} [[Riga Mustapha]]
+| location = [[Zwolle]]
+| stadium = [[Oosterenkstadion|Oosterenk]]
+| attendance = 4.135 
+| referee = [[Pieter Vink]]
+| report     = 
+}}
+{{footballbox2
+| date = 28 mei 2005
+| time = 19:30
+| team1 = [[Helmond Sport]]
+| score = 1 – 1
+| team2 = [[BV De Graafschap|De Graafschap]]
+| goals1 = [[Erik van der Ven]] {{goal|55}}
+| goals2 = {{goal|60}} [[Mamadou Zongo]] 
+| location = [[Helmond]]
+| stadium = [[SolarUnie Stadion|De Braak]]
+| attendance = 3.620 
+| referee = [[Roelof Luinge]]
+| report     = 
+}}
+----
+{{footballbox2
+| date = 31 mei 2005
+| time = 20:00
+| team1 = [[BV De Graafschap|De Graafschap]]
+| score = 1 – 3
+| team2 = [[Sparta Rotterdam]]
+| goals1 = [[René Bot]] {{goal|78}}
+| goals2 = {{goal|18}} [[Davy De fauw]]<br />{{goal|29}} [[Riga Mustapha]]<br />{{goal|90}} [[Danny Koevermans]]
+| location = [[Doetinchem (stad)|Doetinchem]]
+| stadium = [[Stadion De Vijverberg|De Vijverberg]]
+| attendance = 7.200 
+| referee = [[René Temmink]]
+| report     = 
+}}
+{{footballbox2
+| date = 31 mei 2005
+| time = 20:00
+| team1 = [[Helmond Sport]]
+| score = 5 – 0
+| team2 = [[PEC Zwolle|FC Zwolle]]
+| goals1 = [[Ivan Tsvetkov|Ivan Cvetkov]] {{goal|8||51||75||85}}<br />[[Patrick Hobbelen]] {{goal|61}} 
+| location = [[Helmond]]
+| stadium = [[SolarUnie Stadion|De Braak]]
+| attendance = 3.711
+| referee = [[Jack van Hulten]]
+| report     = 
+}}
+----
+{{footballbox2
+| date = 3 juni 2005
+| time = 20:00
+| team1 = [[Sparta Rotterdam]]
+| score = 1 – 0
+| team2 = [[BV De Graafschap|De Graafschap]]
+| goals1 = [[Christophe Kinet]] {{goal|14}} 
+| location = [[Rotterdam]]
+| stadium = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 6.011
+| referee = [[Dick Jol]]
+| report     = 
+}}
+{{footballbox2
+| date = 3 juni 2005
+| time = 20:00
+| team1 = [[PEC Zwolle|FC Zwolle]]
+| score = 1 – 1
+| team2 = [[Helmond Sport]]
+| goals1 = [[Dennis van der Wal]] {{goal|86}}
+| goals2 = {{goal|42}} [[Robert Braber]] 
+| location = [[Zwolle]]
+| stadium = [[Oosterenkstadion|Oosterenk]]
+| attendance = 1.666
+| referee = [[Reinold Wiedemeijer]]
+| report     = 
+}}
+----
+{{footballbox2
+| date = 6 juni 2005
+| time = 20:00
+| team1 = [[BV De Graafschap|De Graafschap]]
+| score = 2 – 2
+| team2 = [[Helmond Sport]]
+| goals1 = [[Richard Haklander]] {{goal|24}}<br />[[Roeslan Valjejev]] {{goal|31}} 
+| goals2 = {{goal|48||85}} [[Ivan Tsvetkov|Ivan Cvetkov]] 
+| location = [[Doetinchem (stad)|Doetinchem]]
+| stadium = [[Stadion De Vijverberg|De Vijverberg]]
+| attendance = 6.678 
+| referee = [[Jan Wegereef]]
+| report     = 
+}}
+{{footballbox2
+| date = 6 juni 2005
+| time = 20:00
+| team1 = [[Sparta Rotterdam]]
+| score = 3 – 1
+| team2 = [[PEC Zwolle|FC Zwolle]]
+| goals1 = [[Ricky van den Bergh]] {{goal|50||72||86|pen.}}
+| goals2 = {{goal|36}} [[Dion Esajas]] 
+| location = [[Rotterdam]]
+| stadium = [[Spartastadion Het Kasteel|Het Kasteel]]
+| attendance = 8.973
+| referee = [[Dick van Egmond]]
+| report     = 
+}}
+----
+{{footballbox2
+| date = 9 juni 2005
+| time = 20:00
+| team1 = [[Helmond Sport]] 
+| score = 1 – 2
+| team2 = [[Sparta Rotterdam]]
+| goals1 = [[Nyron Wau]] {{goal|59}} 
+| goals2 = {{goal|73}} [[Riga Mustapha]]<br />{{goal|90}} [[Rachid Bouaouzan]] 
+| location = [[Helmond]]
+| stadium = [[SolarUnie Stadion|De Braak]]
+| attendance = 4.200 
+| referee = [[Roelof Luinge]]
+| report     = 
+}}
+{{footballbox2
+| date = 9 juni 2005
+| time = 20:00
+| team1 = [[PEC Zwolle|FC Zwolle]]
+| score = 1 – 4
+| team2 = [[BV De Graafschap|De Graafschap]]
+| goals1 = [[Dion Esajas]] {{goal|19}} 
+| goals2 = {{goal|1}} [[Loïc Loval]]<br />{{goal|14}} [[Reinier Robbemond]]<br />{{goal|27||43}} [[Sander Duits]] 
+| location = [[Zwolle]]
+| stadium = [[Oosterenkstadion|Oosterenk]]
+| attendance = 1.281
+| referee = [[Bas Nijhuis]]
+| report     = 
+}}
+
+{{Navigatie Eerste divisie 2004/05}}
+{{Navigatie voetbalseizoenen Nederland nacompetitie}}
+
+[[Categorie:Eerste divisie voetbal]]
+[[Categorie:Nacompetitie Nederlands voetbal|2004/05]]
+[[Categorie:Nederlands competitievoetbal 2004/05]]

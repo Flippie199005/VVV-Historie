@@ -1,0 +1,618 @@
+# bron: https://nl.wikipedia.org/wiki/Play-offs_Nederlands_voetbal_2011
+In dit lemma worden de '''play-offs van het [[Voetbal in Nederland|Nederlands voetbal]] in [[2011]]''' besproken.
+
+== Play-offs voor de UEFA Europa League ==
+Net als in de [[Play-offs Nederlands voetbal 2010|play-offs van 2010]] speelden de nummers 5 t/m 8 van de [[Eredivisie 2010/11 (mannen)|Eredivisie]] om een ticket in de tweede voorronde van de [[UEFA Europa League 2011/12|Europa League 2011/12]].
+
+=== Wedstrijdschema ===
+{{Wedstrijdschema laatste 4 zonder 3 met agg
+| RD1 = '''eerste ronde'''
+19 en 22 mei
+| RD2 = '''om ticket UEFA Europa League'''
+26 en 29 mei
+| RD1-header01 = '''Wedstrijd A'''
+| RD1-team01 = [[Heracles Almelo]]
+| RD1-score01-1 = 3
+| RD1-score01-2 = 1
+| RD1-score01-agg = 4
+| RD1-team02 = '''[[FC Groningen]]''' ([[Uitdoelpunt]])
+| RD1-score02-1 = 2
+| RD1-score02-2 = 2
+| RD1-score02-agg = 4
+| RD1-header02 = '''Wedstrijd B'''
+| RD1-team03 = '''[[ADO Den Haag]]'''
+| RD1-score03-1 = 4
+| RD1-score03-2 = 2
+| RD1-score03-agg = 6
+| RD1-team04 = [[Roda JC Kerkrade]]
+| RD1-score04-1 = 2
+| RD1-score04-2 = 1
+| RD1-score04-agg = 3
+| RD2-header01 = '''Wedstrijd C'''
+| RD2-team01 = '''[[ADO Den Haag]]''' ([[Strafschop|w.n.s.]] 3-4)
+| RD2-score01-1 = 5
+| RD2-score01-2 = 1
+| RD2-score01-agg = 6
+| RD2-team02 = [[FC Groningen]]
+| RD2-score02-1 = 1
+| RD2-score02-2 = 5
+| RD2-score02-agg = 6
+}}
+
+=== Wedstrijd A ===
+{{footballbox2
+| round=Wedstrijd 1
+| date=19 mei 2011
+| time=20:45
+| team1=[[Heracles Almelo]]
+| score=3 – 2
+| team2= [[FC Groningen]]
+| goals1=[[Samuel Armenteros|Armenteros]] {{goal|6||56}}<br />[[Darl Douglas|Douglas]] {{goal|15}}
+| goals2={{goal|17}} [[Jonas Ivens|Ivens]]<br />{{goal|57}} [[Leandro Bacuna|Bacuna]]<br />{{rode kaart|2|27|86}} [[Maikel Kieftenbeld|Kieftenbeld]]
+| location=[[Almelo]]
+| stadium=[[Polman Stadion]]
+| attendance=8.113
+| referee=[[Jan Wegereef|Wegereef]]
+| report=[http://nos.nl/artikel/241821-heracles-in-playoffs-langs-groningen.html Verslag]
+}}
+{{footballbox2
+| round=Wedstrijd 2
+| date=22 mei 2011
+| time=14:30
+| team1=[[FC Groningen]]
+| score=2 – 1
+| team2= [[Heracles Almelo]]
+| goals1=[[Petter Andersson|Andersson]] {{goal|29}}<br />[[Oluwafemi Ajilore|Ajilore]] {{goal|47}}<br />[[Tim Sparv|Sparv]] {{rode kaart|2|28|76}}
+| goals2={{goal|87}} [[Glynor Plet|Plet]]
+| location=[[Groningen (stad)|Groningen]]
+| stadium=[[Euroborg]]
+| attendance=16.059
+| referee= [[Pol van Boekel|van Boekel]]
+| report=[http://nos.nl/artikel/242415-groningen-schakelt-heracles-uit.html Verslag]
+}}
+
+=== Wedstrijd B ===
+{{footballbox2
+| round=Wedstrijd 1
+| date=19 mei 2011
+| time=20:45
+| team1=[[ADO Den Haag]]
+| score=4 – 2
+| team2= [[Roda JC Kerkrade]]
+| goals1=[[Lex Immers|Immers]] {{goal|3}}<br />[[František Kubík|Kubík]] {{goal|14}}<br />[[Dmitri Boelykin|Boelykin]] {{goal|23}} {{rode kaart|0|45}}<br />[[Charlton Vicento|Vicento]] {{goal|41}}
+| goals2={{goal|27}} [[Morten Skoubo|Skoubo]]<br />{{goal|78}} [[Rihairo Meulens|Meulens]]
+| location=[[Den Haag]]
+| stadium=[[Kyocera Stadion]]
+| attendance=10.096
+| referee= [[Bas Nijhuis|Nijhuis]]
+| report=[http://nos.nl/artikel/241820-ado-na-sterk-begin-langs-roda-jc.html Verslag]
+}}
+{{footballbox2
+| round=Wedstrijd 2
+| date=22 mei 2011
+| time=12:30
+| team1=[[Roda JC Kerkrade]]
+| score=1 – 2
+| team2=[[ADO Den Haag]]
+| goals1=[[Morten Skoubo|Skoubo]] {{goal|14}}
+| goals2={{goal|31}} [[Mitchell Piqué|M. Piqué]]<br />{{goal|79}} [[Wesley Verhoek|Verhoek]]
+| location=[[Kerkrade (plaats)|Kerkrade]]
+| stadium=[[Parkstad Limburg Stadion]]
+| attendance=13.900
+| referee=[[Eric Braamhaar|Braamhaar]]
+| report=[http://nos.nl/artikel/242390-ado-naar-tweede-ronde-playoffs.html Verslag]
+}}
+
+=== Wedstrijd C ===
+{{footballbox2
+| round=Wedstrijd 1
+| date=26 mei 2011
+| time=20:00
+| team1=[[ADO Den Haag]]
+| score= 5 – 1
+| team2=[[FC Groningen]]
+| goals1=[[Jens Toornstra|Toornstra]] {{goal|21||53||72}}<br />[[Lex Immers|Immers]] {{goal|67}}<br />[[Ramon Leeuwin|Leeuwin]] {{goal|84}}
+| goals2={{goal|64}} [[Jonas Ivens|Ivens]]
+| location=[[Den Haag]]
+| stadium=[[Kyocera Stadion]]
+| attendance=12.564
+| referee=[[Pieter Vink|Vink]]
+| report=[http://nos.nl/artikel/243708-ado-op-drempel-van-europa-league.html Verslag]
+}}
+{{footballbox2
+| round=Wedstrijd 2
+| date=29 mei 2011
+| time=12:30
+| team1=[[FC Groningen]]
+| score=5 - 1 <small> [[Strafschoppen#Strafschoppenserie|ns]] (3-4)</small>
+| team2=[[ADO Den Haag]]
+| goals1=[[Tim Matavž|Matavž]] {{goal|24||89|pen.}}<br />[[Virgil van Dijk|van Dijk]] {{goal|50||59}}<br />[[Leandro Bacuna|Bacuna]] {{goal|57}}
+| goals2={{goal|37}} [[Lex Immers|Immers]]<br />{{rode kaart|0|88}} [[Mitchell Piqué|M. Piqué]]
+| location=[[Groningen (stad)|Groningen]]
+| stadium=[[Euroborg]]
+| attendance=19.526
+| referee=[[Björn Kuipers|Kuipers]]
+| report=[http://nos.nl/artikel/244329-europees-ticket-ado-na-thriller.html Verslag]
+}}
+
+== Play-offs om promotie/degradatie ==
+In de periode van 10 t/m 29 mei werden de play-offs om promotie/degradatie tussen de [[Eerste divisie (voetbal Nederland)|Eerste divisie]] en de [[Eredivisie (mannenvoetbal)|Eredivisie]] gespeeld. De play-offs werden gespeeld door de nummers 16 en 17 van de [[Eredivisie 2010/11 (mannen)|Eredivisie 2010/11]], aangevuld met acht teams uit de [[Eerste divisie 2010/11]]. De nummer 18 van de Eredivisie ([[Willem II (voetbalclub)|Willem II]]) degradeerde direct, en de kampioen van de Eerste divisie ([[RKC Waalwijk]]) promoveerde direct. Doordat de kampioen ook een periodetitel behaald had, waren de acht deelnemende clubs uit de Eerste divisie de drie overige periodekampioenen aangevuld met de vijf hoogste teams op de ranglijst zonder periodetitel.
+
+De periodekampioenen zijn [[PEC Zwolle|FC Zwolle]] (1e periode; JL2), [[FC Volendam]] (2e periode; JL6), [[MVV Maastricht]] (3e periode; PK3) en [[RKC Waalwijk]] (4e periode).
+
+De nummers 3, 4, 5, 7 en 8, respectievelijk [[Helmond Sport]], [[BV Veendam]], [[SC Cambuur]], [[Go Ahead Eagles]] en [[FC Den Bosch]], waren de overige deelnemers uit de Eerste divisie. Uit de Eredivisie namen [[SBV Excelsior|Excelsior]] (E16) en [[VVV-Venlo]] (E17) deel.
+
+De teams uit de Eerste divisie kregen een classificatie mee op basis van de eindstand van de ranglijst. Zo werd het team dat als tweede eindigde aangeduid met JL2, de nummer 3 met JL3 tot en met JL8 voor het team op plaats 8. MVV Maastricht kreeg als periodekampioen de aanduiding PK3 mee. PK3, JL6, JL7 en JL8 speelden de eerste ronde, de deelnemers uit de Eredivisie (E16 en E17) en JL2 t/m JL5 stromen in de tweede ronde in. Er werd in een [[knock-outsysteem]] gespeeld, waarbij het resultaat over twee wedstrijden (uit en thuis) bepaalde welk team door zou gaan. Indien dit resultaat gelijk was, zal het team met de meest gescoorde uitdoelpunten doorgaan. Zou ook dit na twee keer 90 minuten geheel gelijk zijn, dan volgde er verlenging en eventueel strafschoppen. Het team met de hoogste classificatie speelde de tweede wedstrijd thuis.
+
+=== Wedstrijdschema ===
+{{Wedstrijdschema laatste 8 zonder 3 met seeds, bye en agg
+| RD1 = '''eerste ronde'''<br />10 en 13 mei
+| RD2 = '''tweede ronde'''<br />19 en 22 mei
+| RD3 = '''derde ronde'''<br />26 en 29 mei
+| RD1-seed01 = 
+| RD1-team01 = 
+| RD1-score01-1 = 
+| RD1-score01-2 = 
+| RD1-score01-agg = 
+| RD1-seed02 = 
+| RD1-team02 = 
+| RD1-score02-1 = 
+| RD1-score02-2 = 
+| RD1-score02-agg = 
+| RD1-header02 = '''Wedstrijd A'''
+| RD1-seed03 = '''PK3'''
+| RD1-team03 = [[MVV Maastricht]]
+| RD1-score03-1 = 2
+| RD1-score03-2 = 0
+| RD1-score03-agg = 2
+| RD1-seed04 = '''JL6'''
+| RD1-team04 = '''[[FC Volendam]]'''
+| RD1-score04-1 = 3
+| RD1-score04-2 = 2
+| RD1-score04-agg = 5
+| RD1-seed05 = 
+| RD1-team05 = 
+| RD1-score05-1 = 
+| RD1-score05-2 = 
+| RD1-score05-agg = 
+| RD1-seed06 = 
+| RD1-team06 = 
+| RD1-score06-1 = 
+| RD1-score06-2 = 
+| RD1-score06-agg = 
+| RD1-seed07 = 
+| RD1-team07 = 
+| RD1-score07-1 = 
+| RD1-score07-2 = 
+| RD1-score07-agg = 
+| RD1-seed08 = 
+| RD1-team08 = 
+| RD1-score08-1 = 
+| RD1-score08-2 = 
+| RD1-score08-agg = 
+| RD2-header01 = '''Wedstrijd C'''
+| RD2-seed01 = '''A'''
+| RD2-team01 = [[FC Volendam]]
+| RD2-score01-1 = 1
+| RD2-score01-2 = 0
+| RD2-score01-agg = 1
+| RD2-seed02 = '''E17'''
+| RD2-team02 = '''[[VVV-Venlo]]'''
+| RD2-score02-1 = 2
+| RD2-score02-2 = 2
+| RD2-score02-agg = 4
+| RD2-header02 = '''Wedstrijd D'''
+| RD2-seed03 = '''JL5'''
+| RD2-team03 = [[SC Cambuur]]
+| RD2-score03-1 = 2
+| RD2-score03-2 = 1
+| RD2-score03-agg = 3
+| RD2-seed04 = '''JL2'''
+| RD2-team04 = '''[[FC Zwolle]]''' ([[Strafschop|w.n.s.]] 7-6)
+| RD2-score04-1 = 1
+| RD2-score04-2 = 2
+| RD2-score04-agg = 3
+| RD3-header01 = '''Wedstrijd G'''
+| RD3-seed01 = '''D'''
+| RD3-team01 = [[FC Zwolle]]
+| RD3-score01-1 = 1
+| RD3-score01-2 = 2
+| RD3-score01-agg = 3
+| RD3-seed02 = '''C'''
+| RD3-team02 = '''[[VVV-Venlo]]'''
+| RD3-score02-1 = 2
+| RD3-score02-2 = 2
+| RD3-score02-agg = 4
+}}
+{{Wedstrijdschema laatste 8 zonder 3 met seeds, bye en agg
+| RD1 = '''eerste ronde'''<br />10 en 13 mei
+| RD2 = '''tweede ronde'''<br />19 en 22 mei
+| RD3 = '''derde ronde'''<br />26 en 29 mei
+| RD1-seed01 = 
+| RD1-team01 = 
+| RD1-score01-1 = 
+| RD1-score01-2 = 
+| RD1-score01-agg = 
+| RD1-seed02 = 
+| RD1-team02 = 
+| RD1-score02-1 = 
+| RD1-score02-2 = 
+| RD1-score02-agg = 
+| RD1-seed03 = 
+| RD1-team03 = 
+| RD1-score03-1 = 
+| RD1-score03-2 = 
+| RD1-score03-agg = 
+| RD1-seed04 = 
+| RD1-team04 = 
+| RD1-score04-1 = 
+| RD1-score04-2 = 
+| RD1-score04-agg = 
+| RD1-header04 = '''Wedstrijd B'''
+| RD1-seed05 = '''JL8'''
+| RD1-team05 = '''[[FC Den Bosch]]'''
+| RD1-score05-1 = 1
+| RD1-score05-2 = 2
+| RD1-score05-agg = 3
+| RD1-seed06 = '''JL7'''
+| RD1-team06 = [[Go Ahead Eagles]]
+| RD1-score06-1 = 0
+| RD1-score06-2 = 1
+| RD1-score06-agg = 1
+| RD1-seed07 = 
+| RD1-team07 = 
+| RD1-score07-1 = 
+| RD1-score07-2 = 
+| RD1-score07-agg = 
+| RD1-seed08 = 
+| RD1-team08 = 
+| RD1-score08-1 = 
+| RD1-score08-2 = 
+| RD1-score08-agg = 
+| RD2-header01 = '''Wedstrijd E'''
+| RD2-seed01 = '''JL4'''
+| RD2-team01 = [[BV Veendam]]
+| RD2-score01-1 = 3
+| RD2-score01-2 = 0
+| RD2-score01-agg = 3
+| RD2-seed02 = '''JL3'''
+| RD2-team02 = '''[[Helmond Sport]]'''
+| RD2-score02-1 = 3
+| RD2-score02-2 = 1
+| RD2-score02-agg = 4
+| RD2-header02 = '''Wedstrijd F'''
+| RD2-seed03 = '''B'''
+| RD2-team03 = [[FC Den Bosch]]
+| RD2-score03-1 = 3
+| RD2-score03-2 = 1
+| RD2-score03-agg = 4
+| RD2-seed04 = '''E16'''
+| RD2-team04 = '''[[SBV Excelsior|Excelsior]]'''
+| RD2-score04-1 = 3
+| RD2-score04-2 = 3
+| RD2-score04-agg = 6
+| RD3-header01 = '''Wedstrijd H'''
+| RD3-seed01 = '''E'''
+| RD3-team01 = [[Helmond Sport]]
+| RD3-score01-1 = 1
+| RD3-score01-2 = 2
+| RD3-score01-agg = 3
+| RD3-seed02 = '''F'''
+| RD3-team02 = '''[[SBV Excelsior|Excelsior]]'''
+| RD3-score02-1 = 5
+| RD3-score02-2 = 4
+| RD3-score02-agg = 9
+}}
+De winnaars van de derde ronde promoveerden naar of bleven in de Eredivisie. De rest bleef in of degradeerde naar de Eerste divisie.
+
+=== Eerste ronde ===
+==== Wedstrijd A ====
+{{footballbox2
+| round=Wedstrijd 1
+| date=10 mei 2011
+| time=20:00
+| team1=[[MVV Maastricht|MVV]]
+| score=2 – 3
+| team2=[[FC Volendam]]
+| goals1=[[Tosin Dosunmu|Dosunmu]] {{goal|33}}<br />[[Malcolm Esajas|Esajas]] {{goal|87}}
+| goals2={{goal|47||62}} [[Melvin Platje|Platje]]<br />{{goal|90}} [[Dominique van Dijk|Van Dijk]]
+| location=[[Maastricht]]
+| stadium=[[Geusselt (stadion)|Geusselt]]
+| attendance=6.085
+| referee=[[Björn Kuipers|Kuipers]]
+| report=[http://nos.nl/artikel/239499-den-bosch-en-volendam-winnen.html Verslag]
+}}
+{{footballbox2
+| round=Wedstrijd 2
+| date=13 mei 2011
+| time=20:00
+| team1=[[FC Volendam]]
+| score=2 – 0
+| team2=[[MVV Maastricht|MVV]]
+| goals1=[[Melvin Platje|Platje]] {{goal|68||77}}
+| goals2=
+| location=[[Volendam]]
+| stadium=[[Kras Stadion]]
+| attendance=2.545
+| referee=[[Tom van Sichem|Van Sichem]]
+| report=[http://nos.nl/artikel/240294-fc-volendam-en-fc-den-bosch-door.html Verslag]
+}}
+* [[MVV Maastricht|MVV]] blijft in de [[Eerste divisie 2011/12|Eerste divisie]].
+
+==== Wedstrijd B ====
+{{footballbox2
+| round=Wedstrijd 1
+| date=10 mei 2011
+| time=20:00
+| team1=[[FC Den Bosch]]
+| score=1 – 0
+| team2=[[Go Ahead Eagles]]
+| goals1=[[Wout Droste|Droste]] {{goal|77|e.d.}}
+| goals2=
+| location=[['s-Hertogenbosch]]
+| stadium=[[Stadion De Vliert]]
+| attendance=3.748
+| referee=[[Danny Makkelie|Makkelie]]
+| report=[http://nos.nl/artikel/239499-den-bosch-en-volendam-winnen.html Verslag]
+}}
+{{footballbox2
+| round=Wedstrijd 2
+| date=13 mei 2011
+| time=20:00
+| team1=[[Go Ahead Eagles]]
+| score=1 – 2
+| team2=[[FC Den Bosch]]
+| goals1=[[Luís Pedro|Pedro]] {{goal|68}}
+| goals2={{goal|31}} [[Paco van Moorsel|Van Moorsel]]<br />{{goal|57}} [[Istvan Bakx|Bakx]]
+| location=[[Deventer]]
+| stadium=[[De Adelaarshorst]]
+| attendance=5.021
+| referee= [[Serdar Gözübüyük|Gözübüyük]]
+| report=[http://nos.nl/artikel/240294-fc-volendam-en-fc-den-bosch-door.html Verslag]
+}}
+* [[Go Ahead Eagles]] blijft in de [[Eerste divisie 2011/12|Eerste divisie]].
+
+=== Tweede ronde ===
+==== Wedstrijd C ====
+{{footballbox2
+| round=Wedstrijd 1
+| date=19 mei 2011
+| time=18:45
+| team1=[[FC Volendam]]
+| score=1 – 2
+| team2=[[VVV-Venlo]]
+| goals1=[[Melvin Platje|Platje]] {{goal|69}}
+| goals2={{goal|42}} [[Robert Cullen|Cullen]]<br />{{goal|89}} [[Ahmed Musa|Musa]]
+| location=[[Volendam]]
+| stadium=[[Kras Stadion]]
+| attendance=3.122
+| referee=[[Richard Liesveld|Liesveld]]
+| report=[http://nos.nl/artikel/241789-vvv-en-excelsior-op-koers.html Verslag]
+}}
+{{footballbox2
+| round=Wedstrijd 2
+| date=22 mei 2011
+| time=14:30
+| team1=[[VVV-Venlo]]
+| score=2 – 0
+| team2=[[FC Volendam]]
+| goals1=[[Robert Cullen|Cullen]] {{goal|6}}<br />[[Ruud Boymans|Boymans]] {{goal|64}}
+| goals2=
+| location=[[Venlo (stad)|Venlo]]
+| stadium=[[Seacon Stadion - De Koel -]]
+| attendance=5.500
+| referee=[[Danny Makkelie|Makkelie]]
+| report=[http://nos.nl/artikel/242420-vvv-excelsior-en-zwolle-verder.html Verslag]
+}}
+* [[FC Volendam]] blijft in de [[Eerste divisie 2011/12|Eerste divisie]].
+
+==== Wedstrijd D ====
+{{footballbox2
+| round=Wedstrijd 1
+| date=19 mei 2011
+| time=20:00
+| team1=[[SC Cambuur]]
+| score=2 – 1
+| team2=[[FC Zwolle]]
+| goals1=[[Mark de Vries (1975, voetballer)|De Vries]] {{goal|60||89}}
+| goals2={{goal|52}} [[Danny Schreurs|Schreurs]]
+| location=[[Leeuwarden (stad)|Leeuwarden]]
+| stadium=[[Cambuurstadion]]
+| attendance=8.330
+| referee=[[Jack van Hulten|Van Hulten]]
+| report=[http://nos.nl/artikel/241789-vvv-en-excelsior-op-koers.html Verslag]
+}}
+{{footballbox2
+| round=Wedstrijd 2
+| date=22 mei 2011
+| time=14:30
+| team1=[[FC Zwolle]]
+| score=2 – 1 <small>[[Strafschoppen#Strafschoppenserie|ns]] (7-6)</small>
+| team2=[[SC Cambuur]]
+| goals1=[[Albert van der Haar|Van der Haar]] {{goal|67}}<br />[[Yanic Wildschut|Wildschut]] {{goal|90}}
+| goals2={{goal|13}} [[Mark de Vries (1975, voetballer)|De Vries]]
+| location=[[Zwolle]]
+| stadium=[[IJsseldeltastadion]]
+| attendance=7.340
+| referee=[[Björn Kuipers|Kuipers]]
+| report=[http://nos.nl/artikel/242420-vvv-excelsior-en-zwolle-verder.html Verslag]
+}}
+* [[SC Cambuur]] blijft in de [[Eerste divisie 2011/12|Eerste divisie]].
+
+==== Wedstrijd E ====
+{{footballbox2
+| round=Wedstrijd 1
+| date=19 mei 2011
+| time=20:00
+| team1=[[BV Veendam]]
+| score=3 – 3
+| team2=[[Helmond Sport]]
+| goals1=[[Marnix Kolder|Kolder]] {{goal|1}}<br />[[Michael de Leeuw|De Leeuw]] {{goal|11}}<br />[[Anco Jansen|Jansen]] {{goal|42}}<br />[[Michael de Leeuw|De Leeuw]] {{rode kaart|0|48}}
+| goals2={{goal|61|e.d.}} [[Pavel Čmovš|Čmovš]]<br />{{goal|67}} [[Daniel Guijo-Velasco|Guijo-Velasco]]<br />{{goal|74}} [[Mark Veldmate|M. Veldmate]]<br />{{rode kaart|0|79}} [[Etiënne Esajas|Esajas]]
+| location=[[Veendam (plaats)|Veendam]]
+| stadium=[[De Langeleegte]]
+| attendance=4.388
+| referee=[[Ed Janssen|Janssen]]
+| report=[http://nos.nl/artikel/241789-vvv-en-excelsior-op-koers.html Verslag]
+}}
+{{footballbox2
+| round=Wedstrijd 2
+| date=22 mei 2011
+| time=14:30
+| team1=[[Helmond Sport]]
+| score=1 – 0
+| team2=[[BV Veendam]]
+| goals1=[[Mark Veldmate|M. Veldmate]] {{goal|73}}
+| goals2=
+| location=[[Helmond]]
+| stadium=[[Lavans Stadion]]
+| attendance=4.098
+| referee=[[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[http://nos.nl/artikel/242420-vvv-excelsior-en-zwolle-verder.html Verslag]
+}}
+* [[BV Veendam]] blijft in de [[Eerste divisie 2011/12|Eerste divisie]].
+
+==== Wedstrijd F ====
+{{footballbox2
+| round=Wedstrijd 1
+| date=19 mei 2011
+| time=18:45
+| team1=[[FC Den Bosch]]
+| score=3 – 3
+| team2=[[SBV Excelsior|Excelsior]]
+| goals1=[[Paco van Moorsel|Van Moorsel]] {{goal|25||51}}<br />[[Jordens Peters|Peters]] {{goal|48}}
+| goals2={{goal|41}} [[Roland Bergkamp|Bergkamp]]<br />{{goal|83||84}} [[Tim Vincken|Vincken]]
+| location=[['s-Hertogenbosch]]
+| stadium=[[Stadion De Vliert]]
+| attendance=5.033
+| referee=[[Pieter Vink|Vink]]
+| report=[http://nos.nl/artikel/241789-vvv-en-excelsior-op-koers.html Verslag]
+}}
+{{footballbox2
+| round=Wedstrijd 2
+| date=22 mei 2011
+| time=16:30
+| team1=[[SBV Excelsior|Excelsior]]
+| score=3 – 1
+| team2=[[FC Den Bosch]]
+| goals1=[[Geert Arend Roorda|Roorda]] {{goal|19}}<br />[[Ryan Koolwijk|Koolwijk]] {{goal|85|pen.}}<br />[[Daan Bovenberg|Bovenberg]] {{goal|88}}
+| goals2={{goal|74}} [[Niels Vorthoren|Vorthoren]]<br />{{rode kaart|0|84}} [[Tim Hofstede|Hofstede]]
+| location=[[Rotterdam]]
+| stadium=[[Stadion Woudestein]]
+| attendance=3.186
+| referee=[[Kevin Blom|Blom]]
+| report=[http://nos.nl/artikel/242420-vvv-excelsior-en-zwolle-verder.html Verslag]
+}}
+* [[FC Den Bosch]] blijft in de [[Eerste divisie 2011/12|Eerste divisie]].
+
+=== Derde ronde ===
+==== Wedstrijd G ====
+{{footballbox2
+| round=Wedstrijd 1
+| date=26 mei 2011
+| time=20:00
+| team1=[[FC Zwolle]]
+| score=1 – 2
+| team2=[[VVV-Venlo]]
+| goals1=[[Arne Slot|Slot]] {{goal|88|pen.}}
+| goals2={{goal|70||79}} [[Michael Uchebo|Uchebo]]<br />{{rode kaart|0|90+5}} [[Ken Leemans|Leemans]]
+| location=[[Zwolle]]
+| stadium=[[IJsseldeltastadion]]
+| attendance=8.305
+| referee=[[Reinold Wiedemeijer|Wiedemeijer]]
+| report=[http://nos.nl/artikel/243703-excelsior-en-vvv-op-rozen.html Verslag]
+}}
+{{footballbox2
+| round=Wedstrijd 2
+| date=29 mei 2011
+| time=16:30
+| team1=[[VVV-Venlo]]
+| score=2 – 2
+| team2=[[FC Zwolle]]
+| goals1=[[Balázs Tóth (1981)|Tóth]] {{goal|45|pen.}}<br />[[Balázs Tóth (1981)|Tóth]] {{rode kaart|2|56|67}}<br />[[Ahmed Musa|Musa]] {{goal|87}}<br />[[Michael Timisela|Timisela]] {{rode kaart|0|90+2}}
+| goals2={{goal|25|pen.}} [[Sjoerd Ars|Ars]]<br />{{goal|59}} [[Nassir Maachi|Maachi]]
+| location=[[Venlo (stad)|Venlo]]
+| stadium=[[Seacon Stadion - De Koel -]]
+| attendance=7.800
+| referee=[[Eric Braamhaar|Braamhaar]]
+| report=[http://nos.nl/artikel/244350-handhaving-excelsior-en-vvv.html Verslag]
+}}
+* [[VVV-Venlo]] blijft in de [[Eredivisie 2011/12 (mannenvoetbal)|Eredivisie]].
+* [[FC Zwolle]] blijft in de [[Eerste divisie 2011/12|Eerste divisie]].
+
+==== Wedstrijd H ====
+{{footballbox2
+| round=Wedstrijd 1
+| date=26 mei 2011
+| time=20:00
+| team1=[[Helmond Sport]]
+| score=1 – 5
+| team2=[[SBV Excelsior|Excelsior]]
+| goals1=[[Philipp Haastrup|Haastrup]] {{rode kaart|2|28|52}}<br />[[Guus Joppen|Joppen]] {{goal|89}}
+| goals2={{goal|4}} [[Roland Bergkamp|Bergkamp]]<br />{{goal|53|pen.}} [[Ryan Koolwijk|Koolwijk]]<br />{{goal|66}} [[Guyon Fernandez|Fernandez]]<br />{{goal|71}} [[Kevin Wattamaleo|Wattamaleo]]<br />{{goal|83}} [[Edwin de Graaf|De Graaf]]
+| location=[[Helmond]]
+| stadium=[[Lavans Stadion]]
+| attendance=4.142
+| referee=[[Pol van Boekel|Van Boekel]]
+| report=[http://nos.nl/artikel/243703-excelsior-en-vvv-op-rozen.html Verslag]
+}}
+{{footballbox2
+| round=Wedstrijd 2
+| date=29 mei 2011
+| time=14:30
+| team1=[[SBV Excelsior|Excelsior]]
+| score=4 – 2
+| team2=[[Helmond Sport]]
+| goals1=[[Daan Bovenberg|Bovenberg]] {{goal|44||60}}<br />[[Guyon Fernandez|Fernandez]] {{goal|58||71}}
+| goals2={{goal|11}} [[Ilja van Leerdam|Van Leerdam]]<br />{{goal|24}} [[Marc Höcher|Höcher]]
+| location=[[Rotterdam]]
+| stadium=[[Stadion Woudestein]]
+| attendance=3.361
+| referee=[[Jan Wegereef|Wegereef]]
+| report=[http://nos.nl/artikel/244350-handhaving-excelsior-en-vvv.html Verslag]
+}}
+* [[SBV Excelsior|Excelsior]] blijft in de [[Eredivisie 2011/12 (mannenvoetbal)|Eredivisie]].
+* [[Helmond Sport]] blijft in de [[Eerste divisie 2011/12|Eerste divisie]].
+
+== Promotie/degradatie tussen Topklasse en Eerste divisie ==
+Zowel de Zondag- als de Zaterdag[[Topklasse (voetbal)|topklasse]] leverden een kampioen op. Deze speelden een play-off om het [[Nederlands amateurvoetbal|Nederlands Kampioenschap Amateurvoetbal]]. De winnaar van deze play-off mocht zichzelf Nederlands Kampioen Amateurvoetbal noemen en had recht op promotie naar de [[Eerste divisie (voetbal Nederland)|Eerste divisie]]. Als deze hiervan af zou zien, mocht de verliezer promoveren. De nummer laatst van de [[Eerste divisie 2010/11]] degradeerde, tenzij beide deelnemers aan de play-offs afzagen van promotie.
+
+De kampioen van de zaterdagtopklasse [[V.V. IJsselmeervogels]] versloeg eind mei de kampioen van de zondagtopklasse [[FC Oss]], maar had al aangegeven bij winst niet te willen promoveren. FC Oss was dus voorafgaand aan de tweekamp al zeker van de terugkeer in de [[Eerste divisie (voetbal Nederland)|Eerste divisie]]. [[Almere City FC]] werd 18e en laatste in die Eerste divisie en degradeerde naar de Topklasse, maar door het faillissement van [[RBC Roosendaal]] na afloop van het seizoen bleef Almere City toch in de Eerste divisie.
+
+{{footballbox2
+| round=Wedstrijd 1
+| date=21 mei 2011
+| time=14:30
+| team1=[[FC Oss]]
+| score=0 – 2
+| team2=[[V.V. IJsselmeervogels|IJsselmeervogels]]
+| goals1=[[Roel van de Sande|Van de Sande]] {{rode kaart|2|0|85}}
+| goals2={{goal|57}} [[Wilco Krimp|Krimp]]<br />{{goal|85|pen.}} [[Tim Peters|Peters]]
+| location=[[Oss]]
+| stadium=[[Frans Heesenstadion]]
+| attendance=2.500
+| referee=[[Gino D'Onorio|D'Onorio]]
+| report=
+}}
+{{footballbox2
+| round=Wedstrijd 2
+| date=28 mei 2011
+| time=14:30
+| team1=[[V.V. IJsselmeervogels|IJsselmeervogels]]
+| score=2 – 0
+| team2=[[FC Oss]]
+| goals1=[[Cees Keizer|Keizer]] {{goal|47|e.d.}}<br />[[Kwong-Wah Steinraht|Steinraht]] {{goal|80}}
+| goals2=
+| location=[[Spakenburg]]
+| stadium=[[Sportpark De Westmaat]]
+| attendance=3.000
+| referee=[[Wilco Jansen|Jansen]]
+| report=
+}}
+
+
+{{Navigatie voetbalseizoenen Nederland play-offs}}
+
+[[Categorie:Play-offs Nederlands voetbal|2011]]
+[[Categorie:Voetbal in 2011]]
+[[Categorie:Nederlands voetbalseizoen 2010/11]]
