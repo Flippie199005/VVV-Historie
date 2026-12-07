@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 1356,
+ "_hoogste_id_ooit": 1357,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -33508,6 +33508,26 @@
     {
      "type": "persoon",
      "id": "mikan-jovanovic"
+    }
+   ]
+  },
+  {
+   "id": "b1357",
+   "bestand": "foto/vvv-1955-elftal.jpg",
+   "thumb": "foto/vvv-1955-elftal_t.jpg",
+   "soort": "teamfoto",
+   "datum": "1955",
+   "bijschrift": "Elftalfoto van VVV uit 1955, in het witte shirt met de zwarte V en geringde kousen. Namen staan er niet bij.",
+   "bron": "foto/kaart uit de collectie van Dave",
+   "toegevoegd": "2026-12-07",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    },
+    {
+     "type": "seizoen",
+     "id": "1955-1956"
     }
    ]
   }
