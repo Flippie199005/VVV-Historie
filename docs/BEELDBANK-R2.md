@@ -78,3 +78,9 @@ ongeveer $0,015 per GB per maand: 100 GB originelen is zo'n $1,35 per maand.
 De 193 beelden die nu in `site/foto/` en `site/logos/` staan, blijven voorlopig in de
 repository (samen ±20 MB). Ze kunnen later met één script naar R2 verhuizen; de
 koppelingen veranderen daarbij niet.
+
+## OneDrive-collectie beschrijven (december 2026)
+De beelden uit Daves OneDrive zijn beschreven met `scripts/onedrive_beschrijf.py`: mapnamen geven seizoen en
+wedstrijd (datum ±1 dag), bestandsnamen de bron (Delpher, Anefo/Nationaal Archief, ANP). Wat na bekijken is
+aangevuld of gecorrigeerd staat per beeld in `pipeline/beelden/onedrive.tsv` (soort `weg` = dubbel, verwijderd).
+Personen alleen gekoppeld als een bijschrift, krantenkop of Daves bestandsnaam ze noemt.
