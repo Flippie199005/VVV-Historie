@@ -31,7 +31,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 73 |
-| Bronnen die afwijken van de site | 5 |
+| Bronnen die afwijken van de site | 6 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -332,7 +332,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2025-2026: 39 duels
 - 2026-2027: 18 duels
 
-## Bronnen die afwijken van de site (5)
+## Bronnen die afwijken van de site (6)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -341,3 +341,4 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - FC Den Bosch - VVV: Limburgsch Dagblad 1983-06-06: wissel De Renett – Nijssen in de 70e minuut (site: 74e); bijna 10.000 toeschouwers (site: 9.500)
 - FC Den Bosch - VVV: RSSSF (nacompetitie 1982/83): uitslag 0-2 (site en kranten: 1-2)
 - FC Den Bosch - VVV: nl.wikipedia – Eerste divisie 1982/83: VVV 4-8 in de eindstand van de nacompetitie (kranten: 4-9)
+- Excelsior - VVV: RSSSF – Nederland 2005/06: uitslag 1-4 (site: 3-1)

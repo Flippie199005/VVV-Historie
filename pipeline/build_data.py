@@ -1342,6 +1342,14 @@ for _w in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__))
         _nm = f"{_b['naam']} {_b.get('datum', '')}".strip()
         _ln = _b.get('url') or (f"https://resolver.kb.nl/resolve?urn={_b['delpher']}" if _b.get('delpher') else None)
         if _w.get('d'): _AMLINK[(_w['d'], _nm)] = (_ln, _b.get('rubriek'), _b.get('velden'))
+# RSSSF-kruistabellen/wedstrijdlijsten (pipeline/rsssf/) als tweede bron voor de uitslag van competitieduels
+import rsssf as _rsssf
+_RS = {}
+_rs_per = collections.defaultdict(list)
+for _m in _d['matches']:
+    if _m.get('c') == 'C' and _m.get('tp') != 'A' and not _m.get('ploeg'): _rs_per[_m.get('s') or _seiz(_m['d'])].append(_m)
+for _sz, _ms in _rs_per.items():
+    _RS.update(_rsssf.controleer(_sz, _ms))
 for _m in _d['matches']:
     _bl = collections.OrderedDict()
     def _voeg(naam, link=None, veld=None, **x):
@@ -1362,6 +1370,11 @@ for _m in _d['matches']:
         if isinstance(_b, str):
             _ln, _rb, _vl = _AMLINK.get((_m['d'], _b), (None, None, None))
             for _v in (_vl or ['verslag']): _voeg(_b, _ln, veld=_v, notitie=_rb)
+    _rs = _RS.get(id(_m))
+    if _rs and _rs[0] != 'onbekend':
+        _sz = _m.get('s') or _seiz(_m['d'])
+        _voeg(f"RSSSF – Nederland {_sz[:4]}/{_sz[-2:]}", _rs[3], veld='uitslag',
+              verschillen=[f"uitslag {_rs[2][0] if _m['h'] else _rs[2][1]}-{_rs[2][1] if _m['h'] else _rs[2][0]} (site: {_m['gf'] if _m['h'] else _m['ga']}-{_m['ga'] if _m['h'] else _m['gf']})"] if _rs[0] == 'verschil' else None)
     _sl = [k for k in (f"{_m['d']}|{_m['o']}", _m['d']) if k in _WB]
     for _e in (_WB[_sl[0]] if _sl else []):
         _link = _e.get('link') or (f"https://resolver.kb.nl/resolve?urn={_e['delpher']}" if _e.get('delpher') else None)

@@ -34,4 +34,5 @@ houdt de status bij.
 2. Alleen waarden die twee bronnen bevestigen gaan naar de export; afwijkingen in een notitie.
 3. `docs/DATAMODEL.md` bijwerken zodra een gepland veld echt gevuld wordt.
 
-Werklijst per seizoen: `docs/SEIZOENSTATUS.md` (gegenereerd door `pipeline/build_seizoenstatus.py`, draait mee met `build_controle.py`). Seizoenen worden één voor één afgewerkt, meeste winst eerst.
+Werklijst per seizoen: `docs/SEIZOENSTATUS.md` (gegenereerd door `pipeline/build_seizoenstatus.py`, draait mee met `build_controle.py`). Seizoenen worden één voor één afgewerkt, meeste winst eerst; betaald voetbal gaat voor amateur.
+RSSSF als tweede bron voor competitie-uitslagen (`pipeline/rsssf.py`, pagina's via de workflow `rsssf.yml`): 2454 duels bevestigd, geen verschillen. Nog zonder RSSSF-wedstrijdlijst: de eerste divisie 2004-05 t/m 2025-26 op een paar seizoenen na (RSSSF geeft daar alleen de eindstand) en 2026-27.
