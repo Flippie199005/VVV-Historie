@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 1484,
+ "_hoogste_id_ooit": 1485,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -36958,6 +36958,33 @@
     {
      "type": "seizoen",
      "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1485",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=uBmrU5F6uhY",
+   "datum": "2017-02-24",
+   "bijschrift": "Samenvatting (1 min. 34) van VVV-Venlo – Achilles '29 (4-0), competitie, 24 februari 2017.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 25 februari 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 94
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-02-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
     }
    ]
   }
