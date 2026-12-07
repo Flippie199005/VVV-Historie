@@ -51,5 +51,8 @@ Contractspelers 1954-55 t/m 1970-71: 92 van de 119 kloppen met het seizoen van h
 Trainers: komt overeen met de data (wissels 16-9-1961, 30-4-1963, 16-11-1969, 14-12-1969, 23-2-1979). Verschillen:
 - 1959-60: boek alleen Willy Kment; data Josef Horesj vanaf 6-3-1960.
 - 1968-69: boek Bas Paauwe trainer en Theo Breukers manager; data heeft Breukers ook als trainer in 1968-69.
-- 1977-78: boek alleen Rob Baan; data Jan Reker op 6-5-1978 (bekende open vraag).
+- 1977-78: boek alleen Rob Baan; data Jan Reker op 6-5-1978. De seizoensgids 1977-78 (krant, via Dave) noemt als trainers R. Baan en J. Reker: Reker zat dat seizoen in de technische staf, wat de invalbeurt op 6-5-1978 aannemelijk maakt.
 - Managers: boek Harrie van Dreumel (1971-72) ontbreekt in de data; Huub van Aken volgens het boek vanaf 1976-77, data vanaf 1974-75; Theo Breukers manager 1968-69.
+
+## Seizoensgids 1977-78 (krant, via Dave)
+Lijst contractspelers FC VVV met woonplaats en geboortedatum. Alle 17 geboortedata kloppen met de data (tweede bron). Schrijfwijze in de gids: P. Francken (data Peter Franken), A. v. Oostrom (data André Oostrom), K. Rettkowski (data Kurt Rettkowski), E. Sobczak (data Eddy Sobczak). Jos Klingen had een contract maar speelde in 1977-78 geen officieel duel. Henk Janssen, Frans Nijssen, Willy Bothmer, Huib Janssen, Harrie Wolter en Ton Gubbels speelden wel maar staan niet in de gids (jeugd/amateurs of later gekomen). De plaatsen in de gids zijn woonplaatsen, geen geboorteplaatsen.
