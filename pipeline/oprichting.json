@@ -242,22 +242,25 @@
    "tekst": "Eerste competitie, in de Brabantsche Voetbalbond; kampioen van de tweede klasse.",
    "bronnen": [
     "nvc-1943-01-26",
-    "dvnl-1953-04-20"
+    "dvnl-1953-04-20",
+    "jb-1978"
    ]
   },
   {
    "datum": "1908 of 1909",
-   "tekst": "Oprichting van de Limburgse Voetbalbond in Roermond, met VVV als een van de oprichters (de bronnen noemen 8 maart 1908 en maart 1909).",
+   "tekst": "Oprichting van de Limburgse Voetbalbond in Roermond, met VVV als een van de oprichters (de bronnen noemen 8 maart 1908 en maart 1909; het jubileumboek van 1978 noemt maart 1909).",
    "bronnen": [
     "gvl-1953-03-09",
-    "dvnl-1953-04-20"
+    "dvnl-1953-04-20",
+    "jb-1978"
    ]
   },
   {
    "datum": "1911-1912",
-   "tekst": "VVV en MVV als eerste Limburgse clubs naar de NVB (2e klasse B Zuid).",
+   "tekst": "VVV en MVV als eerste Limburgse clubs naar de NVB, de voorloper van de KNVB (2e klasse B Zuid). Daarvoor speelde VVV in de Limburgse Voetbalbond.",
    "bronnen": [
-    "dvnl-1953-04-20"
+    "dvnl-1953-04-20",
+    "jb-1978"
    ]
   },
   {
@@ -683,6 +686,12 @@
    "datum": "1928-01-07",
    "titel": "Huldiging oud-aanvoerder Tilmans",
    "urn": "MMGAVL01:000010006:mpeg21:a0011"
+  },
+  {
+   "id": "jb-1978",
+   "krant": "Jubileumboek 75 jaar V.V.V. '03",
+   "datum": "1978",
+   "titel": "Jubileumboek bij het 75-jarig bestaan van V.V.V. '03 (1978), met veel foto's; bronnen van de foto's staan er niet in"
   }
  ],
  "personen_notitie": "Leden, bestuurders en spelers uit de beginjaren en rond de jubilea, met hun rol voor zover de kranten die noemen. Periode = het jaar of de jaren waarin de bron de rol vermeldt, niet per se de volledige ambtstermijn. Namen zoals de bron ze schrijft.",
@@ -1287,6 +1296,26 @@
   ],
   "bronnen": [
    "dvnl-1953-04-27"
+  ]
+ },
+ "eerste_nvb_elftal": {
+  "seizoen": "1911-1912",
+  "spelers": [
+   "Chr. v. Gasselt",
+   "Fr. Vullinghs",
+   "S. de Water",
+   "W. Dielen",
+   "M. v. Gasselt",
+   "J. Ebus",
+   "K. v. Dijck",
+   "Th. Buskes",
+   "H. Faessen",
+   "H. Leenen",
+   "Fr. Paes"
+  ],
+  "notitie": "Het eerste elftal dat voor VVV in de NVB-competitie speelde, zoals het jubileumboek het noemt (namen zoals daar gespeld; welke wedstrijd het precies was staat er niet bij).",
+  "bronnen": [
+   "jb-1978"
   ]
  }
 }
