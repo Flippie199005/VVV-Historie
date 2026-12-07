@@ -293,6 +293,137 @@
    "door": "Dave",
    "op": "2026-12-07T17:11",
    "status": "nieuw"
+  },
+  {
+   "id": "w0006",
+   "type": "wedstrijd",
+   "doel": "1976-10-03",
+   "label": "3-10-1976 Ajax - FC VVV",
+   "velden": {
+    "lu": [
+     {
+      "id": "hennie-ardesch",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "huub-vercoulen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U78"
+     },
+     {
+      "id": "rob-monnee",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "kurt-rettkowski",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "gerrit-kramer",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "piet-pala",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "jos-klingen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "marinus-van-dinter",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "albert-van-der-weide",
+      "basis": 1,
+      "goals": 0,
+      "geel": 1,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "stefan-kurcinac",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U62"
+     },
+     {
+      "id": "mikan-jovanovic",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "jan-verbong",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I62"
+     },
+     {
+      "id": "ger-van-rosmalen",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I78"
+     }
+    ]
+   },
+   "samenvatting": [
+    "Opstelling: Huub Vercoulen: basis, wissel U → Huub Vercoulen: basis, wissel U78",
+    "Opstelling: Stefan Kurcinac: basis, wissel U → Stefan Kurcinac: basis, wissel U62",
+    "Opstelling: Jan Verbong: invaller, wissel I → Jan Verbong: invaller, wissel I62",
+    "Opstelling: Ger van Rosmalen: invaller, wissel I → Ger van Rosmalen: invaller, wissel I78"
+   ],
+   "bronnen": [
+    {
+     "naam": "Van gijs tot mikan"
+    },
+    {
+     "naam": "-"
+    }
+   ],
+   "door": "Dave",
+   "op": "2026-12-07T17:15",
+   "status": "nieuw"
   }
  ]
 }
