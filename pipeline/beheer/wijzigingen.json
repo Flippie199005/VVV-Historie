@@ -680,6 +680,26 @@
    "door": "Dave",
    "op": "2026-12-07T17:32",
    "status": "nieuw"
+  },
+  {
+   "id": "w0009",
+   "type": "wedstrijd",
+   "doel": "1982-05-20",
+   "label": "20-5-1982 FC VVV - FC Volendam",
+   "velden": {
+    "a": 1400
+   },
+   "samenvatting": [
+    "Toeschouwers: 2500 → 1400"
+   ],
+   "bronnen": [
+    {
+     "naam": "-"
+    }
+   ],
+   "door": "Dave",
+   "op": "2026-12-07T19:13",
+   "status": "nieuw"
   }
  ]
 }
