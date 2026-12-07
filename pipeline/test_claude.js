@@ -248,6 +248,15 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   {const DD=JSON.parse(files['data.json']);const cur=DD.squads.cur;const off=new Set(DD.squad.p.map(q=>q.i));const weg=DD.squads.s[cur].filter(x=>!off.has(x.i)).map(x=>DD.players[x.i].n);
    await go(nw,'#/seizoen/'+cur+'/selectie');const sec=[...nw.document.querySelectorAll('#main h3')].find(h=>/Vertrokken/.test(h.textContent));const nxt=sec&&sec.nextElementSibling;
    ok(!weg.length||(sec&&weg.every(n=>nxt.textContent.includes(n))),'vertrokken spelers huidige selectie: '+weg.join(', '))}
+  // verzoeken 3, 5, 7, 8, 9, 10
+  {const DD=JSON.parse(files['data.json']),SS=JSON.parse(files['stats.json']),BBJ=JSON.parse(files['beelden.json']).beelden;
+   for(const ta of SS.trainers_amateur){await go(nw,'#/speler/'+ta.id);const t=txt(nw,'#main');ok(/Trainer in de amateurtijd/.test(t)&&t.includes(String(ta.wedstrijden))&&t.includes(`${ta.W}-${ta.G}-${ta.V}`),'#3 amateurtrainer '+ta.naam+' ('+ta.wedstrijden+')')}
+   const ni=BBJ.find(b=>b.insluitbaar===false);if(ni){n.openViewer(ni.id);const vb=nw.document.querySelector('#viewerbody');ok(!vb.querySelector('iframe')&&/Bekijk op YouTube/.test(vb.textContent),'#8 niet-insluitbaar: knop Bekijk op YouTube')}
+   const yt=BBJ.find(b=>b.afspeel_url&&/start=/.test(b.afspeel_url))||BBJ.find(b=>b.afspeel_url);n.openViewer(yt.id);const ifr=nw.document.querySelector('#viewerbody iframe');ok(ifr&&ifr.getAttribute('src')===yt.afspeel_url,'#5 speler gebruikt afspeel_url');
+   await go(nw,'#/vvv/oprichting');const op=txt(nw,'#main');ok(/Gedrukte bronnen/.test(op)&&/Jubileumboek 75 jaar/.test(op)&&/eerste elftal in de NVB-competitie/i.test(op)&&op.includes('Fr. Paes'),'#7 boeken en eerste NVB-elftal');
+   const mb=DD.matches.find(m=>(m.bronnenlijst||[]).some(b=>b.beoordeling));await go(nw,'#/wedstrijd/'+mb.d);ok(/Uitgezochte verschillen/.test(txt(nw,'#main'))&&nw.document.querySelector('.bcbeoordeeld s'),'#9 beoordeelde verschillen doorgestreept ('+mb.d+')');
+   await go(nw,'#/seizoen/1982-1983');const c=txt(nw,'#main');ok(/VVV won de derde periode/.test(c)&&/staan onder Extra competitie/.test(c)&&!nw.document.querySelector('#main a[href="#/wedstrijd/1983-01-29"]'),'#10 periodetitel en verwijzing, duels niet dubbel');
+   await go(nw,'#/seizoen/1982-1983/extra');const x=txt(nw,'#main');ok(/Telt niet mee/.test(x)&&/Veendam/.test(x)&&nw.document.querySelector('#main a[href="#/wedstrijd/1983-05-03"]')&&nw.document.querySelectorAll('#main table.ncuit tbody tr').length===DD.extra_competitie['1982-1983'].programma.length,'#10 tab extra competitie')}
   // geen links naar de oude historiesite
   for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
   // oefenduelen in grijs

@@ -444,3 +444,9 @@ table.split tr.tot th,table.split tr.tot td{font-weight:800;border-top:2px solid
 .bronlijst{list-style:none;margin:0 0 8px;padding:0}.bronlijst li{padding:4px 0;border-bottom:1px solid var(--line,#e5e2d8)}
 .linkbtn{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-decoration-color:var(--ul);text-decoration-thickness:2px;cursor:pointer}
 [data-theme=dark] .bcchip.ok{background:#173d22;color:#bfe8c8}[data-theme=dark] .bcchip.half{background:#3d3010;color:#ffe08a}
+/* uitgezochte bronverschillen, periodetitel, telt-niet-mee */
+.bcbeoordeeld{border-left:4px solid var(--line,#ccc);padding:6px 10px;margin:0 0 10px;font-size:.92rem}
+.bcbeoordeeld h3{margin:0 0 4px;font-size:1rem}.bcbeoordeeld s{opacity:.65}.bcbeoordeeld p{margin:4px 0}
+.panel.periode{border-left:6px solid var(--geel)}
+.kader-tekst{border-left:4px solid var(--geel);padding:6px 10px;background:rgba(255,210,0,.12);border-radius:0 6px 6px 0}
+.boeklijst{list-style:none;margin:0;padding:0}.boeklijst li{padding:4px 0;border-bottom:1px solid var(--line)}
