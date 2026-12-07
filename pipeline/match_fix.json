@@ -106,7 +106,7 @@
     "k": "y"
    }
   ],
-  "note": "Laatste oefenwedstrijd van Barcelona in Nederland, in een uitverkocht stadion met ongeveer 20.000 toeschouwers (het krantenverslag noemt 17.000). Gerrie de Jonge werd in de rust vervangen door Jan Verbong. In de 66e minuut miste Albert van der Weide een strafschop voor FC VVV. Scheidsrechter Jan Keizer gaf geel aan De la Cruz (kort voor rust) en aan Migueli (na zijn klap aan Mikan Jovanovic bij de strafschop); de kaartminuten zijn daaruit afgeleid. Opstelling Barcelona: Mora; Ramos, Migueli (Albadalejo), Olmo, De la Cruz; Macizo, Neeskens (Artola), Marcial; Rexach, Cruyff, Botella (Clares). Bron: krantenverslagen.",
+  "note": "Laatste oefenwedstrijd van Barcelona in Nederland, in een uitverkocht stadion met ongeveer 20.000 toeschouwers (het krantenverslag noemt 17.000). Gerrie de Jonge werd in de rust vervangen door Jan Verbong; in de 74e minuut kwam Joop de Klerk in de ploeg voor Mikan Jovanovic. In de 66e minuut miste Albert van der Weide een strafschop voor FC VVV. Scheidsrechter Jan Keizer gaf geel aan De la Cruz (kort voor rust) en aan Migueli (na zijn klap aan Mikan Jovanovic bij de strafschop); de kaartminuten zijn daaruit afgeleid. Opstelling Barcelona: Mora; Ramos, Migueli (60. Albadalejo), Olmo, De la Cruz; Macizo, Neeskens (69. Artola), Marcial; Rexach, Cruyff, Botella (46. Clares). Over de minuut van de 0-1 verschillen de bronnen: Het Parool noemt de zevende minuut, een ander krantenknipsel de achtste. Het Parool noemt bij de wissel van De Klerk alleen Kurcinac en laat Jovanovic in de opstelling weg; het knipsel met de volledige opstelling noemt Jovanovic (74. De Klerk). Bron: krantenverslagen (Het Parool en Algemeen Dagblad, 9 augustus 1976; krantenknipsel in de beeldbank).",
   "lu": [
    [
     "Eddy Sobczak",
@@ -143,11 +143,7 @@
    ],
    [
     "Stefan Kurcinac",
-    1,
-    0,
-    0,
-    0,
-    "U"
+    1
    ],
    [
     "Gerrie de Jonge",
@@ -159,7 +155,11 @@
    ],
    [
     "Mikan Jovanovic",
-    1
+    1,
+    0,
+    0,
+    0,
+    "U74"
    ],
    [
     "Joop de Klerk",
@@ -167,7 +167,7 @@
     0,
     0,
     0,
-    "I"
+    "I74"
    ],
    [
     "Jan Verbong",
