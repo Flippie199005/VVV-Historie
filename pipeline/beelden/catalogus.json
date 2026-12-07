@@ -8404,13 +8404,18 @@
    "origineel": "originelen/b0444.jpg",
    "soort": "wedstrijdfoto",
    "datum": "1959-06-17",
-   "bijschrift": "Finale KNVB beker : ADO tegen VVV 1-4. Gijs Nass, aanvoerder VVV, met de beker op de schouders van supporters en medespelers. Rechts met witte handdoek om de nek Jan Klaassens",
+   "bijschrift": "Finale KNVB beker : ADO tegen VVV 1-4. Gijs Nass, aanvoerder VVV, met de beker op de schouders van supporters en medespelers. Rechts met witte handdoek om de nek Jan Klaassens, Links Frans Swinkels",
    "bron": "Nationaal Archief, Fotocollectie Anefo, fotograaf Pot, Harry / Anefo (inv. 2.24.01.04/910-4499)",
    "fotograaf": "Pot, Harry / Anefo",
    "toestemming": "Nationaal Archief, CC0",
    "na_id": "a996a5a8-d0b4-102d-bcf8-003048976d84",
    "na_url": "http://hdl.handle.net/10648/a996a5a8-d0b4-102d-bcf8-003048976d84",
    "toegevoegd": "2026-12-06",
+   "sha256": "eb07255d7b9bcc8d7ed88074ea75b4a22cb0dd01570d5b15df6b7690032499de",
+   "formaat": {
+    "breed": 4033,
+    "hoog": 5000
+   },
    "koppelingen": [
     {
      "type": "wedstrijd",
@@ -8427,13 +8432,12 @@
     {
      "type": "persoon",
      "id": "jan-klaassens"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
     }
-   ],
-   "sha256": "eb07255d7b9bcc8d7ed88074ea75b4a22cb0dd01570d5b15df6b7690032499de",
-   "formaat": {
-    "breed": 4033,
-    "hoog": 5000
-   }
+   ]
   },
   {
    "id": "b0445",
