@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 1357,
+ "_hoogste_id_ooit": 1359,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -33528,6 +33528,86 @@
     {
      "type": "seizoen",
      "id": "1955-1956"
+    }
+   ]
+  },
+  {
+   "id": "b1358",
+   "bestand": "foto/vvv-1960-1961-plaatje.jpg",
+   "thumb": "foto/vvv-1960-1961-plaatje_t.jpg",
+   "soort": "teamfoto",
+   "bijschrift": "Elftal van V.V.V. op een voetbalplaatje, vermoedelijk seizoen 1960-61 (Slaats kwam in 1960 en Teeuwen vertrok in 1961). Op de achterkant genoemd: Swinkels, Teeuwen, Nass, v.d. Hurk, Lamberts, Orval, Schatorjé, Slaats, de Meulemeester, Heinen en de Bruin; wie wie is staat er niet bij.",
+   "bron": "voetbalplaatje \"V.V.V. – Holland\" uit een serie van 56 internationaal bekende elftallen (Printed in Holland); collectie Dave",
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "voetbalplaatje"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    },
+    {
+     "type": "persoon",
+     "id": "herman-teeuwen"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
+    },
+    {
+     "type": "persoon",
+     "id": "ton-van-den-hurk"
+    },
+    {
+     "type": "persoon",
+     "id": "hay-lamberts"
+    },
+    {
+     "type": "persoon",
+     "id": "andre-orval"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-schatorje"
+    },
+    {
+     "type": "persoon",
+     "id": "bennie-slaats"
+    },
+    {
+     "type": "persoon",
+     "id": "cor-de-meulemeester"
+    },
+    {
+     "type": "persoon",
+     "id": "harrie-heijnen"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-de-bruin"
+    }
+   ]
+  },
+  {
+   "id": "b1359",
+   "bestand": "foto/vvv-1960-1961-plaatje-achterkant.jpg",
+   "thumb": "foto/vvv-1960-1961-plaatje-achterkant_t.jpg",
+   "soort": "document",
+   "bijschrift": "Achterkant van het voetbalplaatje b1358: 'V.V.V. – Holland / Hollande / Holland' met de namen Swinkels, Teeuwen, Nass, v.d. Hurk, Lamberts, Orval, Schatorjé, Slaats, de Meulemeester, Heinen en de Bruin; de serie bestaat uit 56 internationaal bekende elftallen.",
+   "bron": "voetbalplaatje \"V.V.V. – Holland\" uit een serie van 56 internationaal bekende elftallen (Printed in Holland); collectie Dave",
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "voetbalplaatje"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
     }
    ]
   }
