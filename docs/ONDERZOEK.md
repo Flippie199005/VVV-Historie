@@ -38,8 +38,8 @@ Werklijst per seizoen: `docs/SEIZOENSTATUS.md` (gegenereerd door `pipeline/build
 Wikipedia (workflow `wikipedia.yml`, `pipeline/wikipedia.py`) ligt veld voor veld over 2753 wedstrijden; de afwijkingen staan in `docs/CONTROLE.md` onder 'Bronnen die afwijken van de site' en moeten per seizoen worden nagelopen.
 RSSSF als tweede bron voor competitie-uitslagen (`pipeline/rsssf.py`, pagina's via de workflow `rsssf.yml`): 2454 duels bevestigd, geen verschillen. Nog zonder RSSSF-wedstrijdlijst: de eerste divisie 2004-05 t/m 2025-26 op een paar seizoenen na (RSSSF geeft daar alleen de eindstand) en 2026-27.
 
-## 'Van Gijs tot Mikan' p. 110-111: contractspelers en trainers 1954-1981
-Bron: `pipeline/boeken/contractspelers_trainers_1954-1981.json` (één bron, alleen ter controle). Boek 'Van Gijs tot Mikan' (ca. 1981; jaar en uitgever nog na te gaan; niet online gevonden). Niet te verwarren met het jubileumboek 75 jaar V.V.V. '03 (1978).
+## 'Van Gijs tot Mikan' (1980) p. 110-111: contractspelers en trainers 1954-1981
+Bron: `pipeline/boeken/contractspelers_trainers_1954-1981.json` (één bron, alleen ter controle). Boek 'Van Gijs tot Mikan' (eerste druk november 1980; 1980-81 was toen het lopende seizoen). Niet te verwarren met het jubileumboek 75 jaar V.V.V. '03 (1978).
 
 Contractspelers 1954-55 t/m 1970-71: 92 van de 119 kloppen met het seizoen van hun eerste officiële duel in de data. Open:
 - Niet in de data (geen officieel duel): Hay Steegh (1954-55), Piet Engelen (1955-56), Otto de Klein (1956-57), Paul Kogeldans (1957-58), Henk van Leunen en Adriaan Mol (1960-61), Ronny van Zeist (1963-64), Wil Houwers en Piet Hesen (1968-69), Klaus Hardt (1969-70). Nagaan of ze alleen oefenduels speelden.
