@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 1350,
+ "_hoogste_id_ooit": 1352,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -33397,6 +33397,43 @@
     {
      "type": "seizoen",
      "id": "2002-2003"
+    }
+   ]
+  },
+  {
+   "id": "b1351",
+   "bestand": "foto/vvv-1930-1931-sigarettenplaatje.jpg",
+   "thumb": "foto/vvv-1930-1931-sigarettenplaatje_t.jpg",
+   "soort": "teamfoto",
+   "bijschrift": "Het elftal van V.V.V. Venlo (zuidelijke tweede klasse) in het seizoen 1930-31, op een sigarettenplaatje met het geel-zwarte clubschild. Op de achterkant staan als spelers: Ruisenaars, J. Heger, Holla, Albers, Odermat, H. Heger, Haenen, P. Annemans, v.d. Perre, Vijgeboom en Driessen; wie wie is op de foto staat er niet bij.",
+   "bron": "Sigarettenplaatje nr. 364, serie 'Voetbal Competitie 1930/31' van N.V. The Vittoria Egyptian Cigarette Company (Rotterdam); collectie Dave",
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "sigarettenplaatje"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1930-1931",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b1352",
+   "bestand": "foto/vvv-1930-1931-sigarettenplaatje-achterkant.jpg",
+   "thumb": "foto/vvv-1930-1931-sigarettenplaatje-achterkant_t.jpg",
+   "soort": "document",
+   "bijschrift": "Achterkant van sigarettenplaatje nr. 364 (zie b1351): 'Voetbal Competitie 1930/31 – V.V.V. Venlo, Venlo, zuid. 2e kl.' met de namen Ruisenaars, J. Heger, Holla, Albers, Odermat, H. Heger, Haenen, P. Annemans, v.d. Perre, Vijgeboom en Driessen. De serie is genummerd van 241 tot 396.",
+   "bron": "Sigarettenplaatje nr. 364, serie 'Voetbal Competitie 1930/31' van N.V. The Vittoria Egyptian Cigarette Company (Rotterdam); collectie Dave",
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "sigarettenplaatje"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1930-1931"
     }
    ]
   }
