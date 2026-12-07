@@ -1350,6 +1350,33 @@ for _m in _d['matches']:
     if _m.get('c') in ('C', 'P') and _m.get('tp') != 'A' and not _m.get('ploeg'): _rs_per[_m.get('s') or _seiz(_m['d'])].append(_m)
 for _sz, _ms in _rs_per.items():
     _RS.update(_rsssf.controleer(_sz, _ms))
+# Wikipedia (pipeline/wikipedia/): wedstrijdtabellen en kruistabellen, veld voor veld vergeleken
+import wikipedia as _wiki
+from datetime import timedelta as _td
+_WPW = collections.defaultdict(list)
+for _w in _wiki.wedstrijden(): _WPW[_w['datum']].append(_w)
+_WPK = _wiki.kruistabellen()
+def _wp_naam(e):
+    if 'i' in e and isinstance(e['i'], int) and e['i'] < len(_d['players']): return _d['players'][e['i']]['n']
+    return e.get('p') or ''
+_WP = {}
+for _m in _d['matches']:
+    if _m.get('tp') == 'A' or _m.get('ploeg'): continue
+    try: _dd = date.fromisoformat(_m['d'])
+    except Exception: continue
+    _c = [w for k in (0, -1, 1) for w in _WPW.get(str(_dd + _td(k)), []) if _rsssf.score(w['tegen'], _m['o']) >= 2]
+    if _c:
+        _vl, _vs = _wiki.vergelijk(_m, _c[0], _wp_naam)
+        _WP[id(_m)] = (f"Wikipedia – {_c[0]['titel']}", _c[0]['url'], _vl, _vs)
+    elif _m['c'] == 'C':
+        _t = _WPK.get(_m.get('s') or _seiz(_m['d']), {})
+        _nms = [n for n in _t if _rsssf.score(n, _m['o']) >= 8] or [n for n in _t if _rsssf.score(n, _m['o']) >= 2]
+        _r = [(n, _t[n][bool(_m['h'])]) for n in _nms if bool(_m['h']) in _t[n]]
+        if _r:
+            _ok = any(x == (_m['gf'], _m['ga']) for _, x in _r)
+            _x = _r[0][1]
+            _WP[id(_m)] = (f"Wikipedia – kruistabel {_seiz(_m['d'])[:4]}/{_seiz(_m['d'])[-2:]}", _t[_r[0][0]]['url'], ['uitslag'],
+                           [] if _ok else [f"uitslag {_x[0] if _m['h'] else _x[1]}-{_x[1] if _m['h'] else _x[0]} (site: {_m['gf'] if _m['h'] else _m['ga']}-{_m['ga'] if _m['h'] else _m['gf']})"])
 for _m in _d['matches']:
     _bl = collections.OrderedDict()
     def _voeg(naam, link=None, veld=None, **x):
@@ -1375,6 +1402,11 @@ for _m in _d['matches']:
         if isinstance(_b, str):
             _ln, _rb, _vl = _AMLINK.get((_m['d'], _b), (None, None, None))
             for _v in (_vl or ['verslag']): _voeg(_b, _ln, veld=_v, notitie=_rb)
+    _wp = _WP.get(id(_m))
+    if _wp:
+        _oud = _bl.pop('Wikipedia', None)
+        _bl[_wp[0]] = {k: v for k, v in {'naam': _wp[0], 'link': _wp[1], 'velden': list(dict.fromkeys(_wp[2] + ((_oud or {}).get('velden') or []))),
+                                         'verschillen': _wp[3] or None}.items() if v}
     _rs = _RS.get(id(_m))
     if _rs and _rs[0] != 'onbekend':
         _sz = _m.get('s') or _seiz(_m['d'])
