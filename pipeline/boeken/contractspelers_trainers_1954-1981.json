@@ -1,0 +1,772 @@
+{
+ "_uitleg": "Overgenomen uit een clubboek van Dave (p. 110-111: 'Contractspelers FC VVV' en 'Trainers van FC VVV', lijst tot en met 1980-81; foto's 7-12-2026). Onderzoeksmateriaal: één bron, dus niet rechtstreeks op de site. Gebruikt om de data te controleren (docs/ONDERZOEK.md). De bladzijden voor 1971-72 t/m 1980-81 (spelers) ontbreken nog.",
+ "bron": {
+  "titel": "clubboek FC VVV (titel en jaar nog na te gaan; de lijsten lopen tot en met 1980-81)",
+  "paginas": "110-111"
+ },
+ "contractspelers": [
+  {
+   "seizoen": "1954-1955",
+   "naam": "Jeu Sijbers",
+   "herkomst": "VVV"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Herman Teeuwen",
+   "herkomst": "VVV"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Piet Gubbels",
+   "herkomst": "Sportclub Irene"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Hay Lamberts",
+   "herkomst": "Venlose Boys"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Baer Brueren",
+   "herkomst": "IVO"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Jenne Smit",
+   "herkomst": "Nieuw Buinen"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Frans Swinkels",
+   "herkomst": "Sportclub Irene"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Gerrit Akkerman",
+   "herkomst": "Helmondia"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Gerrit Schencke",
+   "herkomst": "1. FC Kaiserslautern (Westduitser)"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Ton van der Hurk",
+   "herkomst": "Eindhoven"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Jan Klaassen",
+   "herkomst": "VVV"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Gijs Nass",
+   "herkomst": "VVV"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Willy Heger",
+   "herkomst": "VVV"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Hay Nijholt",
+   "herkomst": "VVV"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Hay Steegh",
+   "herkomst": "VVV"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Jan Schatorjé",
+   "herkomst": "Wittenhorst"
+  },
+  {
+   "seizoen": "1954-1955",
+   "naam": "Coy Koopal",
+   "herkomst": "Blerick"
+  },
+  {
+   "seizoen": "1955-1956",
+   "naam": "Hans Sleven",
+   "herkomst": "Kaldenkirchen"
+  },
+  {
+   "seizoen": "1955-1956",
+   "naam": "Jacky Cordang",
+   "herkomst": "Blerick"
+  },
+  {
+   "seizoen": "1955-1956",
+   "naam": "Jozef Theuws",
+   "herkomst": "Blerick"
+  },
+  {
+   "seizoen": "1955-1956",
+   "naam": "Pierre Janse",
+   "herkomst": "VCH"
+  },
+  {
+   "seizoen": "1955-1956",
+   "naam": "Piet Engelen",
+   "herkomst": "Tegelen"
+  },
+  {
+   "seizoen": "1956-1957",
+   "naam": "Faas Wilkes",
+   "herkomst": "Valencia"
+  },
+  {
+   "seizoen": "1956-1957",
+   "naam": "Leo Snijders",
+   "herkomst": "Willem II"
+  },
+  {
+   "seizoen": "1956-1957",
+   "naam": "Otto de Klein",
+   "herkomst": "Theole"
+  },
+  {
+   "seizoen": "1957-1958",
+   "naam": "Sveinung Aarnseth",
+   "herkomst": "Ski og Lyn (Noor)"
+  },
+  {
+   "seizoen": "1957-1958",
+   "naam": "Jan Seelen",
+   "herkomst": "Venlose Boys"
+  },
+  {
+   "seizoen": "1957-1958",
+   "naam": "Willy Erkens",
+   "herkomst": "Sittardia"
+  },
+  {
+   "seizoen": "1957-1958",
+   "naam": "Paul Kogeldans",
+   "herkomst": "Voorwaarts Paramaribo (Surinamer)"
+  },
+  {
+   "seizoen": "1957-1958",
+   "naam": "Ludwig Zorgvliet",
+   "herkomst": "Voorwaarts Paramaribo (Surinamer)"
+  },
+  {
+   "seizoen": "1957-1958",
+   "naam": "Karl-Heinz Spikofski",
+   "herkomst": "Italiaanse club (Westduitser)"
+  },
+  {
+   "seizoen": "1958-1959",
+   "naam": "Jan van der Meij",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1958-1959",
+   "naam": "Frans de Bruin",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1959-1960",
+   "naam": "Cor de Meulemeester",
+   "herkomst": "Quick Boys"
+  },
+  {
+   "seizoen": "1959-1960",
+   "naam": "Harrie Heijnen",
+   "herkomst": "Venlose Boys"
+  },
+  {
+   "seizoen": "1959-1960",
+   "naam": "André Orval",
+   "herkomst": "PSV"
+  },
+  {
+   "seizoen": "1959-1960",
+   "naam": "Harrie Crompvoets",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1959-1960",
+   "naam": "Wiel Teeuwen",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1959-1960",
+   "naam": "Gerard van Tankeren",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1960-1961",
+   "naam": "Graham Edwards",
+   "herkomst": "Engels militair, gelegerd in West-Duitsland"
+  },
+  {
+   "seizoen": "1960-1961",
+   "naam": "Henk van Leunen",
+   "herkomst": "Deurne"
+  },
+  {
+   "seizoen": "1960-1961",
+   "naam": "Adriaan Mol",
+   "herkomst": "Woensel"
+  },
+  {
+   "seizoen": "1960-1961",
+   "naam": "Bennie Slaats",
+   "herkomst": "Blerick"
+  },
+  {
+   "seizoen": "1960-1961",
+   "naam": "Victor Janssen",
+   "herkomst": "Venlo"
+  },
+  {
+   "seizoen": "1961-1962",
+   "naam": "Piet Schroemgens",
+   "herkomst": "Sportclub Irene"
+  },
+  {
+   "seizoen": "1961-1962",
+   "naam": "Jan van de Heuvel",
+   "herkomst": "PSV"
+  },
+  {
+   "seizoen": "1961-1962",
+   "naam": "Dieter Janssen",
+   "herkomst": "Borussia Mönchengladbach (Westduitser)"
+  },
+  {
+   "seizoen": "1961-1962",
+   "naam": "Harry Duda",
+   "herkomst": "Helmondia"
+  },
+  {
+   "seizoen": "1961-1962",
+   "naam": "Theo Appeldoorn",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1962-1963",
+   "naam": "Herman Geeraats",
+   "herkomst": "Sportclub Irene"
+  },
+  {
+   "seizoen": "1962-1963",
+   "naam": "Willy Heesakkers",
+   "herkomst": "PSV"
+  },
+  {
+   "seizoen": "1962-1963",
+   "naam": "Evert Lafaire",
+   "herkomst": "PSV"
+  },
+  {
+   "seizoen": "1962-1963",
+   "naam": "Karel Faassen",
+   "herkomst": "Blerick"
+  },
+  {
+   "seizoen": "1962-1963",
+   "naam": "Jan Teeuwen",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1962-1963",
+   "naam": "Jack Verheijden",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1962-1963",
+   "naam": "Frans Koppers",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1963-1964",
+   "naam": "Arie de Oude",
+   "herkomst": "DWS-Amsterdam"
+  },
+  {
+   "seizoen": "1963-1964",
+   "naam": "Dick Schenkel",
+   "herkomst": "DWS-Amsterdam"
+  },
+  {
+   "seizoen": "1963-1964",
+   "naam": "Hans Göbbels",
+   "herkomst": "Borussia Mönchengladbach (Westduitser)"
+  },
+  {
+   "seizoen": "1963-1964",
+   "naam": "Friedhelm Frontzeck",
+   "herkomst": "Borussia Mönchengladbach (Westduitser)"
+  },
+  {
+   "seizoen": "1963-1964",
+   "naam": "Cocky Cordang",
+   "herkomst": "Blerick"
+  },
+  {
+   "seizoen": "1963-1964",
+   "naam": "Ronny van Zeist",
+   "herkomst": "Blerick"
+  },
+  {
+   "seizoen": "1963-1964",
+   "naam": "Pierre Brueren",
+   "herkomst": "Blerick"
+  },
+  {
+   "seizoen": "1963-1964",
+   "naam": "Geert Valentijn",
+   "herkomst": "Sportclub Irene"
+  },
+  {
+   "seizoen": "1963-1964",
+   "naam": "Frans Derix",
+   "herkomst": "Wittenhorst"
+  },
+  {
+   "seizoen": "1963-1964",
+   "naam": "Willy van Elderen",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1963-1964",
+   "naam": "Werner Linssen",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1964-1965",
+   "naam": "Jan Verbong",
+   "herkomst": "IVO"
+  },
+  {
+   "seizoen": "1964-1965",
+   "naam": "Wim Nabben",
+   "herkomst": "Blerick"
+  },
+  {
+   "seizoen": "1964-1965",
+   "naam": "Huub Vercoulen",
+   "herkomst": "FCV"
+  },
+  {
+   "seizoen": "1964-1965",
+   "naam": "Jan Gitmans",
+   "herkomst": "Belfeldia"
+  },
+  {
+   "seizoen": "1964-1965",
+   "naam": "Jan van 't Hek",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1964-1965",
+   "naam": "Don Burhenne",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1964-1965",
+   "naam": "Rudie Driessen",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1965-1966",
+   "naam": "Ton Korsten",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1965-1966",
+   "naam": "Bob Vousden",
+   "herkomst": "Engels militair"
+  },
+  {
+   "seizoen": "1965-1966",
+   "naam": "Wolfgang Anderheggen",
+   "herkomst": "Dormagen (Westduitser)"
+  },
+  {
+   "seizoen": "1965-1966",
+   "naam": "Jean Thans",
+   "herkomst": "Heer"
+  },
+  {
+   "seizoen": "1965-1966",
+   "naam": "Lex van Brakel",
+   "herkomst": "amateur VVV"
+  },
+  {
+   "seizoen": "1966-1967",
+   "naam": "Sef Horsels",
+   "herkomst": "Fortuna '54"
+  },
+  {
+   "seizoen": "1966-1967",
+   "naam": "Jo Pepels",
+   "herkomst": "Fortuna '54"
+  },
+  {
+   "seizoen": "1966-1967",
+   "naam": "Leo Raats",
+   "herkomst": "Fortuna '54"
+  },
+  {
+   "seizoen": "1966-1967",
+   "naam": "Mat van Tienen",
+   "herkomst": "Tiglieja"
+  },
+  {
+   "seizoen": "1966-1967",
+   "naam": "Boy Nijholt",
+   "herkomst": "Tiglieja"
+  },
+  {
+   "seizoen": "1966-1967",
+   "naam": "Piet Kowcz",
+   "herkomst": "FCV"
+  },
+  {
+   "seizoen": "1966-1967",
+   "naam": "Hay Gaal",
+   "herkomst": "amateur FC VVV"
+  },
+  {
+   "seizoen": "1966-1967",
+   "naam": "Ger Deenen",
+   "herkomst": "amateur FC VVV"
+  },
+  {
+   "seizoen": "1967-1968",
+   "naam": "Wiel Rouleaux",
+   "herkomst": "Venlose Boys"
+  },
+  {
+   "seizoen": "1967-1968",
+   "naam": "Ton van Elst",
+   "herkomst": "Wittenhorst"
+  },
+  {
+   "seizoen": "1967-1968",
+   "naam": "Leon Seegers",
+   "herkomst": "Roermond"
+  },
+  {
+   "seizoen": "1967-1968",
+   "naam": "Heinz Lowin",
+   "herkomst": "Borussia Mönchengladbach (Westduitser)"
+  },
+  {
+   "seizoen": "1967-1968",
+   "naam": "Huub Keijbets",
+   "herkomst": "Fortuna '54"
+  },
+  {
+   "seizoen": "1967-1968",
+   "naam": "Loek Huibers",
+   "herkomst": "Venlose Boys"
+  },
+  {
+   "seizoen": "1967-1968",
+   "naam": "Karel Zwiggelaar",
+   "herkomst": "amateur FC VVV"
+  },
+  {
+   "seizoen": "1968-1969",
+   "naam": "Piet Kooiman",
+   "herkomst": "Roggel"
+  },
+  {
+   "seizoen": "1968-1969",
+   "naam": "Ed Derix",
+   "herkomst": "Wittenhorst"
+  },
+  {
+   "seizoen": "1968-1969",
+   "naam": "Henk Speijken",
+   "herkomst": "Swalmen"
+  },
+  {
+   "seizoen": "1968-1969",
+   "naam": "Wim Wijnands",
+   "herkomst": "BVV Blitterswijck"
+  },
+  {
+   "seizoen": "1968-1969",
+   "naam": "Wim Weijs",
+   "herkomst": "Quick Boys"
+  },
+  {
+   "seizoen": "1968-1969",
+   "naam": "Wil Houwers",
+   "herkomst": "Roermond"
+  },
+  {
+   "seizoen": "1968-1969",
+   "naam": "Tini van Elst",
+   "herkomst": "Meerlo"
+  },
+  {
+   "seizoen": "1968-1969",
+   "naam": "Huub Schuurs",
+   "herkomst": "amateur FC VVV"
+  },
+  {
+   "seizoen": "1968-1969",
+   "naam": "Piet Hesen",
+   "herkomst": "amateur FC VVV"
+  },
+  {
+   "seizoen": "1969-1970",
+   "naam": "Jacques Weeres",
+   "herkomst": "Swift"
+  },
+  {
+   "seizoen": "1969-1970",
+   "naam": "Ves Jacobs",
+   "herkomst": "BEVO"
+  },
+  {
+   "seizoen": "1969-1970",
+   "naam": "Peter Thonen",
+   "herkomst": "Belfeldia"
+  },
+  {
+   "seizoen": "1969-1970",
+   "naam": "Jacques Hermans",
+   "herkomst": "Blerick"
+  },
+  {
+   "seizoen": "1969-1970",
+   "naam": "Mat Teeuwen",
+   "herkomst": "Egchel"
+  },
+  {
+   "seizoen": "1969-1970",
+   "naam": "Harald Stoter",
+   "herkomst": "Fortuna SC"
+  },
+  {
+   "seizoen": "1969-1970",
+   "naam": "Klaus Hardt",
+   "herkomst": "club in de Verenigde Staten (Westduitser)"
+  },
+  {
+   "seizoen": "1969-1970",
+   "naam": "Jos Simons",
+   "herkomst": "PSV"
+  },
+  {
+   "seizoen": "1969-1970",
+   "naam": "Leo Vervoort",
+   "herkomst": "Sparta Sevenum"
+  },
+  {
+   "seizoen": "1970-1971",
+   "naam": "Piet Pala",
+   "herkomst": "VOS"
+  },
+  {
+   "seizoen": "1970-1971",
+   "naam": "Hay Holthuijsen",
+   "herkomst": "VOS"
+  },
+  {
+   "seizoen": "1970-1971",
+   "naam": "Jan Erdkamp",
+   "herkomst": "Vesta"
+  },
+  {
+   "seizoen": "1970-1971",
+   "naam": "Joop Hendricks",
+   "herkomst": "Blerick"
+  },
+  {
+   "seizoen": "1970-1971",
+   "naam": "Piet Vossen",
+   "herkomst": "RKSVN"
+  },
+  {
+   "seizoen": "1970-1971",
+   "naam": "Wiel Smets",
+   "herkomst": "Helden"
+  },
+  {
+   "seizoen": "1970-1971",
+   "naam": "Wim Jansen",
+   "herkomst": "Tiglieja"
+  }
+ ],
+ "trainers": [
+  {
+   "periode": "1954-1955",
+   "naam": "Ferdi Silz",
+   "land": "West-Duitsland"
+  },
+  {
+   "periode": "1955-1956",
+   "naam": "Ferdi Silz",
+   "land": "West-Duitsland"
+  },
+  {
+   "periode": "1956-1957",
+   "naam": "Willy Kment",
+   "land": "Oostenrijk"
+  },
+  {
+   "periode": "1957-1958",
+   "naam": "Willy Kment",
+   "land": "Oostenrijk"
+  },
+  {
+   "periode": "1958-1959",
+   "naam": "Willy Kment",
+   "land": "Oostenrijk"
+  },
+  {
+   "periode": "1959-1960",
+   "naam": "Willy Kment",
+   "land": "Oostenrijk"
+  },
+  {
+   "periode": "1960-1961",
+   "naam": "Jozef Horesj",
+   "land": "Oostenrijk"
+  },
+  {
+   "periode": "1961-1962",
+   "naam": "Jozef Horesj",
+   "land": "Oostenrijk"
+  },
+  {
+   "periode": "na 16-9-1961",
+   "naam": "Ferdi Silz",
+   "land": "West-Duitsland"
+  },
+  {
+   "periode": "1962-1963",
+   "naam": "Ferdi Silz",
+   "land": "West-Duitsland"
+  },
+  {
+   "periode": "na 30-4-1963",
+   "naam": "Fritz Kleinheuer",
+   "land": "West-Duitsland"
+  },
+  {
+   "periode": "1963-1964",
+   "naam": "Fritz Kleinheuer (manager Pepi Gruber, Oostenrijk)",
+   "land": "West-Duitsland"
+  },
+  {
+   "periode": "1964-1965",
+   "naam": "Josef Gesell",
+   "land": "West-Duitsland"
+  },
+  {
+   "periode": "1965-1966",
+   "naam": "Josef Gesell",
+   "land": "West-Duitsland"
+  },
+  {
+   "periode": "1966-1967",
+   "naam": "Jean Janssen (manager Aad de Jongh)",
+   "land": "Nederland"
+  },
+  {
+   "periode": "1967-1968",
+   "naam": "Jean Janssen (manager Aad de Jongh/Bram Appel)",
+   "land": "Nederland"
+  },
+  {
+   "periode": "1968-1969",
+   "naam": "Bas Paauwe (manager Theo Breukers)",
+   "land": "Nederland"
+  },
+  {
+   "periode": "1969-1970",
+   "naam": "Theo Breukers",
+   "land": "Nederland"
+  },
+  {
+   "periode": "na 16-11-1969",
+   "naam": "Sef Basten (tweede trainer)",
+   "land": ""
+  },
+  {
+   "periode": "na 14-12-1969",
+   "naam": "Josef Gesell",
+   "land": ""
+  },
+  {
+   "periode": "1970-1971",
+   "naam": "Josef Gesell",
+   "land": "West-Duitsland"
+  },
+  {
+   "periode": "1971-1972",
+   "naam": "Josef Gesell (manager Harrie van Dreumel)",
+   "land": "West-Duitsland"
+  },
+  {
+   "periode": "1972-1973",
+   "naam": "Rob Baan",
+   "land": "Nederland"
+  },
+  {
+   "periode": "1973-1974",
+   "naam": "Rob Baan",
+   "land": "Nederland"
+  },
+  {
+   "periode": "1974-1975",
+   "naam": "Rob Baan",
+   "land": "Nederland"
+  },
+  {
+   "periode": "1975-1976",
+   "naam": "Rob Baan",
+   "land": "Nederland"
+  },
+  {
+   "periode": "1976-1977",
+   "naam": "Rob Baan (manager Huub van Aken)",
+   "land": "Nederland"
+  },
+  {
+   "periode": "1977-1978",
+   "naam": "Rob Baan (manager Huub van Aken)",
+   "land": "Nederland"
+  },
+  {
+   "periode": "1978-1979",
+   "naam": "Hans Croon (manager Huub van Aken)",
+   "land": "Nederland"
+  },
+  {
+   "periode": "na 23-2-1979",
+   "naam": "Sef Vergoossen (tweede trainer)",
+   "land": ""
+  },
+  {
+   "periode": "1979-1980",
+   "naam": "Jan Morsing (manager Huub van Aken)",
+   "land": "Nederland"
+  },
+  {
+   "periode": "1980-1981",
+   "naam": "Jan Morsing (manager Huub van Aken)",
+   "land": "Nederland"
+  }
+ ],
+ "opmerkingen": [
+  "Twee trainers stopten wegens ziekte: Ferdi Silz en Theo Breukers.",
+  "Jozef Horesj vertrok in 1961-62 omdat hij het niet eens was met het bestuursbeleid (verkoop Herman Teeuwen).",
+  "Hans Croon werd in 1978-79 door het bestuur op non-actief gesteld.",
+  "De eerste twaalf jaar betaald voetbal had VVV alleen buitenlandse trainers."
+ ]
+}

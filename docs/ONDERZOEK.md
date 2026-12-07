@@ -37,3 +37,19 @@ houdt de status bij.
 Werklijst per seizoen: `docs/SEIZOENSTATUS.md` (gegenereerd door `pipeline/build_seizoenstatus.py`, draait mee met `build_controle.py`). Seizoenen worden één voor één afgewerkt, meeste winst eerst; betaald voetbal gaat voor amateur.
 Wikipedia (workflow `wikipedia.yml`, `pipeline/wikipedia.py`) ligt veld voor veld over 2753 wedstrijden; de afwijkingen staan in `docs/CONTROLE.md` onder 'Bronnen die afwijken van de site' en moeten per seizoen worden nagelopen.
 RSSSF als tweede bron voor competitie-uitslagen (`pipeline/rsssf.py`, pagina's via de workflow `rsssf.yml`): 2454 duels bevestigd, geen verschillen. Nog zonder RSSSF-wedstrijdlijst: de eerste divisie 2004-05 t/m 2025-26 op een paar seizoenen na (RSSSF geeft daar alleen de eindstand) en 2026-27.
+
+## Clubboek p. 110-111: contractspelers en trainers 1954-1981
+Bron: `pipeline/boeken/contractspelers_trainers_1954-1981.json` (één bron, alleen ter controle). Titel en jaar van het boek nog na te gaan: de lijsten lopen tot en met 1980-81, dus het is niet het jubileumboek van 1978.
+
+Contractspelers 1954-55 t/m 1970-71: 92 van de 119 kloppen met het seizoen van hun eerste officiële duel in de data. Open:
+- Niet in de data (geen officieel duel): Hay Steegh (1954-55), Piet Engelen (1955-56), Otto de Klein (1956-57), Paul Kogeldans (1957-58), Henk van Leunen en Adriaan Mol (1960-61), Ronny van Zeist (1963-64), Wil Houwers en Piet Hesen (1968-69), Klaus Hardt (1969-70). Nagaan of ze alleen oefenduels speelden.
+- Al eerder in de data dan het contractjaar (speelden eerst als amateur): Jan van der Meij en Frans de Bruin (1956-57), Gerard van Tankeren (1954-55), Graham Edwards (1959-60), Jan Teeuwen (1961-62), Wiel van Elderen en Werner Linssen (1962-63), Jan van 't Hek en Don Burhenne (1963-64), Hay Gaal (1965-66).
+- Later in de data dan het contractjaar: Harry Crompvoets en Wiel Teeuwen (1961-62), Victor Janssen (1961-62), Karel Faasen (1964-65; boek: Faassen), Jan Gitmans (1965-66), Piet Kowcz (1967-68).
+- Schrijfwijze: boek Willy van Elderen / data Wiel van Elderen; boek Harrie Crompvoets / data Harry Crompvoets; Cocky Cordang (1963-64) is een andere speler dan Jacky Cordang (1955-56) en staat nog niet in de data.
+- Herkomst (vorige club) per speler staat in het boek; voor de site is een tweede bron nodig.
+
+Trainers: komt overeen met de data (wissels 16-9-1961, 30-4-1963, 16-11-1969, 14-12-1969, 23-2-1979). Verschillen:
+- 1959-60: boek alleen Willy Kment; data Josef Horesj vanaf 6-3-1960.
+- 1968-69: boek Bas Paauwe trainer en Theo Breukers manager; data heeft Breukers ook als trainer in 1968-69.
+- 1977-78: boek alleen Rob Baan; data Jan Reker op 6-5-1978 (bekende open vraag).
+- Managers: boek Harrie van Dreumel (1971-72) ontbreekt in de data; Huub van Aken volgens het boek vanaf 1976-77, data vanaf 1974-75; Theo Breukers manager 1968-69.
