@@ -21,6 +21,7 @@ de browser.
 | Onderdeel | Schrijft naar | Hoe |
 |---|---|---|
 | Beelden | `pipeline/beelden/catalogus.json` | Rechtstreeks: soort, datum, bijschrift, bron, fotograaf, toestemming, **tags**, koppelingen (persoon, wedstrijd, seizoen, club, hoofd, positie). Je kunt ook de status `te_beschrijven` weghalen. Er is een bulkactie om een tag of koppeling aan een selectie toe te voegen. |
+| Beelden verwijderen | `pipeline/beelden/catalogus.json` + `pipeline/beheer/verwijderde_beelden.json` | Knop **Beeld verwijderen…** in het beeldformulier: reden, en bij een dubbel het beeld dat blijft (tags en koppelingen gaan daarheen mee). Het record verdwijnt uit de catalogus; het volledige oude record komt in het logboek, zodat je het kunt terugzetten. Het filter **Mogelijk dubbel** zet beelden met hetzelfde bijschrift en dezelfde afmeting of datum naast elkaar. |
 | Amateurduels | `pipeline/amateur/wedstrijden.json` | Rechtstreeks: duels wijzigen of toevoegen, met doelpunten (de stand rekent het scherm zelf uit), spelers die de bron noemt, bronnen, status en `een_bron`. |
 | Wedstrijden betaald voetbal | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: deze duels komen uit veel bronbestanden (`build.py`, `tm.txt`, `lu_vb.txt`, …). Je bewerkt de algemene gegevens, de doelpunten, de kaarten en de opstelling rij voor rij (minuut, speler, soort, wissels). Je kunt ook een nieuwe wedstrijd invoeren. Het scherm zet alleen de gewijzigde onderdelen in de wachtrij, met een leesbare samenvatting. Twee bronnen zijn verplicht. |
 | Personen | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: gegevens aanvullen of een nieuwe persoon voorstellen. Twee bronnen zijn verplicht. |
@@ -85,3 +86,11 @@ verwerkt de datachat de wijzigingen bij de volgende bouw.
 Nieuw veld in `catalogus.json`: `tags`, een lijst met vrije trefwoorden, bijvoorbeeld `["De Kraal", "supporters"]`.
 `build_beelden.py` neemt onbekende velden ongewijzigd over naar `site/beelden.json`.
 De nieuwe site (`site/claude/`) gebruikt ze in de beeldbank: zoeken, een filter Tag, en de tags in de vergrote weergave.
+
+## Verwijderde beelden (`pipeline/beheer/verwijderde_beelden.json`)
+`{"_uitleg": "…", "beelden": [{"id", "reden", "dubbel_van", "toelichting", "bestand", "thumb", "opslag", "sha256", "na_id", "gav_id", "url", "door", "op", "record"}]}`
+
+Afspraken voor de datachat:
+- De importscripts (inbox, Nationaal Archief, Gemeentearchief) slaan beelden over waarvan `sha256`, `na_id` of `gav_id` in dit logboek staat, zodat een verwijderd beeld niet terugkomt.
+- De bestanden (`bestand`, `thumb`) kunnen uit R2 of `site/foto` worden opgeruimd.
+- Een record terugzetten: `record` terug in `catalogus.json` zetten en de regel uit het logboek halen.

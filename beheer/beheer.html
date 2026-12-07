@@ -35,7 +35,7 @@ label{display:block;font-size:13px;font-weight:600;margin-bottom:2px}
 @media (max-width:980px){.split{grid-template-columns:1fr}}
 .raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
 .tegel{background:#fff;border:2px solid var(--lijn);border-radius:8px;overflow:hidden;cursor:pointer;position:relative;display:flex;flex-direction:column}
-.tegel.actief{border-color:var(--zwart);box-shadow:0 0 0 3px var(--geel)}
+.tegel.weg{opacity:.55}.tegel.actief{border-color:var(--zwart);box-shadow:0 0 0 3px var(--geel)}
 .tegel .img{aspect-ratio:4/3;background:#ddd center/cover no-repeat;display:flex;align-items:center;justify-content:center;font-size:30px}
 .tegel .t{font-size:12px;padding:4px 6px;line-height:1.3;height:3.2em;overflow:hidden}
 .tegel input[type=checkbox]{position:absolute;top:6px;left:6px;width:20px;height:20px}
@@ -91,7 +91,7 @@ table.bew td{padding:3px 3px}table.bew input,table.bew select{padding:4px 5px;fo
    die maakt de bouwstap (build_*.py). Zie beheer/LEESMIJ.md.
    ===================================================================================== */
 const PAD={cat:'pipeline/beelden/catalogus.json',opslag:'pipeline/beelden/opslag.json',am:'pipeline/amateur/wedstrijden.json',
-  data:'site/data.json',ids:'pipeline/personen_ids.tsv',wq:'pipeline/beheer/wijzigingen.json'};
+  data:'site/data.json',weg:'pipeline/beheer/verwijderde_beelden.json',ids:'pipeline/personen_ids.tsv',wq:'pipeline/beheer/wijzigingen.json'};
 const BOUW_WORKFLOW='beheer-bouwen.yml';
 const STD={repo:'Flippie199005/VVV-Historie',branch:'main',site:'https://flippie199005.github.io/VVV-Historie/',naam:'Dave'};
 const SOORTEN=['portret','teamfoto','wedstrijdfoto','poster','logo','krantenknipsel','document','programmaboekje','stadion','video','audio','overig'];
@@ -141,6 +141,7 @@ const naarJson=o=>JSON.stringify(o,null,1); // gelijk aan Python json.dump(ensur
 const ST={geladen:false,cat:null,catSha:null,opslag:{},am:null,amSha:null,data:null,wq:null,wqSha:null,
   personen:[],persMap:{},wed:[],wedMap:{},seizoenen:[],clubs:[],tags:[],
   vuilB:new Set(),nieuwB:new Set(), // gewijzigde beeld-ID's
+  wegB:new Map(),                    // te verwijderen beeld-ID → {reden, dubbel_van, toelichting}
   vuilA:new Map(),nieuwA:[],         // amateur: sleutel → record; nieuwe duels
   nieuwW:[],                         // nieuwe wachtrij-items
   tab:'beelden',selB:null,keuzeB:new Set(),filterB:{q:'',soort:'',status:'',tag:'',zonder:false},pagB:0,
@@ -173,7 +174,7 @@ async function laadAlles(){
   ST.wedMap=Object.fromEntries(ST.wed.map(w=>[w.wid,w]));
   ST.seizoenen=[...new Set([...ST.wed.map(w=>w.s),...Object.keys(ST.data.tables||{})])].sort();
   ST.clubs=[...new Set(['VVV-Venlo',...Object.keys(ST.data.clubs||{}),...ST.wed.map(w=>w.m.o)])].sort((a,b)=>a.localeCompare(b,'nl'));
-  herberekenTags();ST.geladen=true;ST.vuilB.clear();ST.nieuwB.clear();ST.vuilA.clear();ST.nieuwA=[];ST.nieuwW=[];
+  herberekenTags();ST.geladen=true;ST.vuilB.clear();ST.wegB.clear();ST.nieuwB.clear();ST.vuilA.clear();ST.nieuwA=[];ST.nieuwW=[];
   vulDatalists();teken();
 }
 function herberekenTags(){const t={};for(const b of ST.cat.beelden)for(const x of b.tags||[])t[x]=(t[x]||0)+1;ST.tags=Object.entries(t).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'nl'))}
@@ -184,6 +185,7 @@ function vulDatalists(){
   <datalist id="dl-wedstrijd">${ST.wed.slice().reverse().map(w=>opt(w.wid,`${fd(w.m.d)} ${w.n} ${w.m.gf??''}-${w.m.ga??''}`)).join('')}</datalist>
   <datalist id="dl-seizoen">${ST.seizoenen.map(s=>opt(s,s)).join('')}</datalist>
   <datalist id="dl-club">${ST.clubs.map(c=>opt(c,c)).join('')}</datalist>
+  <datalist id="dl-beeld">${ST.cat.beelden.map(b=>opt(b.id,(b.bijschrift||b.soort).slice(0,70))).join('')}</datalist>
   <datalist id="dl-tag">${ST.tags.map(([t,n])=>opt(t,`${t} (${n})`)).join('')}</datalist>
   <datalist id="dl-tegenstander">${ST.clubs.map(c=>opt(c,c)).join('')}</datalist>`}
 function koppelLabel(k){
@@ -195,19 +197,29 @@ function koppelLabel(k){
   return {t:'',ok:false}}
 
 /* ---------- telling en opslaan ---------- */
-function aantalWijzigingen(){return ST.vuilB.size+ST.vuilA.size+ST.nieuwA.length+ST.nieuwW.length}
+function aantalWijzigingen(){return ST.vuilB.size+ST.wegB.size+ST.vuilA.size+ST.nieuwA.length+ST.nieuwW.length}
 function werkTellingBij(){const n=aantalWijzigingen();$('#telling').innerHTML=n?`<span class="pill">${n}</span> niet opgeslagen`:'';$('#opslaan').disabled=!n||!ST.geladen}
 window.addEventListener('beforeunload',e=>{if(aantalWijzigingen()){e.preventDefault();e.returnValue=''}});
 
 async function opslaanAlles(){
   const knop=$('#opslaan');knop.disabled=true;knop.textContent='Bezig met opslaan…';const gedaan=[];
   try{
-    if(ST.vuilB.size){ // beelden: laatste versie ophalen en alleen onze records vervangen
-      const ids=[...ST.vuilB];for(let poging=0;poging<3;poging++){
-        const v=await leesBestand(PAD.cat);const remote=JSON.parse(v.tekst);const eigen=new Map(ST.cat.beelden.filter(b=>ST.vuilB.has(b.id)).map(b=>[b.id,b]));
-        remote.beelden=remote.beelden.map(b=>eigen.has(b.id)?schoon(eigen.get(b.id)):b);
-        try{const sha=await schrijfBestand(PAD.cat,naarJson(remote),v.sha,`Beheer: ${ids.length} beeld${ids.length>1?'en':''} bijgewerkt (${ids.slice(0,6).join(', ')}${ids.length>6?', …':''})\n\nVia beheer.html door ${CFG.naam}.`);
-          ST.cat=remote;ST.catSha=sha;ST.vuilB.clear();gedaan.push(`${ids.length} beeld${ids.length>1?'en':''}`);break}
+    if(ST.wegB.size){ // logboek verwijderde beelden: volledig record bewaren (terugzetten, en zodat importscripts het niet opnieuw toevoegen)
+      for(let poging=0;poging<3;poging++){const v=await leesBestand(PAD.weg);const log=v.tekst?JSON.parse(v.tekst):{_uitleg:WEG_UITLEG,beelden:[]};
+        const al=new Set(log.beelden.map(x=>x.id));
+        for(const [id,w] of ST.wegB){if(al.has(id))continue;const b=ST.cat.beelden.find(x=>x.id===id);if(!b)continue;const r=schoon(b);
+          log.beelden.push({id,reden:w.reden,...(w.dubbel_van?{dubbel_van:w.dubbel_van}:{}),...(w.toelichting?{toelichting:w.toelichting}:{}),
+            ...Object.fromEntries(['bestand','thumb','opslag','sha256','na_id','gav_id','url'].filter(k=>r[k]).map(k=>[k,r[k]])),door:CFG.naam,op:nu(),record:r})}
+        try{await schrijfBestand(PAD.weg,naarJson(log)+'\n',v.sha,`Beheer: ${ST.wegB.size} beeld${ST.wegB.size>1?'en':''} verwijderd (${[...ST.wegB.keys()].join(', ')}), logboek\n\nVia beheer.html door ${CFG.naam}.`);break}
+        catch(e){if(!e.conflict||poging===2)throw e}}}
+    if(ST.vuilB.size||ST.wegB.size){ // beelden: laatste versie ophalen en alleen onze records vervangen / weghalen
+      const ids=[...ST.vuilB].filter(id=>!ST.wegB.has(id)),weg=[...ST.wegB.keys()];for(let poging=0;poging<3;poging++){
+        const v=await leesBestand(PAD.cat);const remote=JSON.parse(v.tekst);const eigen=new Map(ST.cat.beelden.filter(b=>ids.includes(b.id)).map(b=>[b.id,b]));
+        remote.beelden=remote.beelden.filter(b=>!ST.wegB.has(b.id)).map(b=>eigen.has(b.id)?schoon(eigen.get(b.id)):b);
+        const delen=[...(ids.length?[`${ids.length} bijgewerkt (${ids.slice(0,6).join(', ')}${ids.length>6?', …':''})`]:[]),...(weg.length?[`${weg.length} verwijderd (${weg.join(', ')})`]:[])];
+        try{const sha=await schrijfBestand(PAD.cat,naarJson(remote),v.sha,`Beheer: beelden ${delen.join(', ')}\n\nVia beheer.html door ${CFG.naam}.${weg.length?' Verwijderde records staan in '+PAD.weg+'.':''}`);
+          ST.cat=remote;ST.catSha=sha;ST.vuilB.clear();ST.wegB.clear();if(weg.includes(ST.selB)){ST.selB=null;ST.werkB=null}
+          gedaan.push(delen.map(x=>x.replace(/ \(.*\)/,'')).join(', ').replace(/^/,'beelden '));break}
         catch(e){if(!e.conflict||poging===2)throw e}}
       herberekenTags()}
     if(ST.vuilA.size||ST.nieuwA.length){
@@ -269,9 +281,16 @@ function tInstellingen(){
 /* =========================== BEELDEN =========================== */
 const beeldUrl=(b,klein=true)=>{const p=klein?(b.thumb||b.bestand):(b.bestand||b.thumb);if(!p)return '';if(/^https?:/.test(p))return p;
   return b.opslag==='r2'?String(ST.opslag.web_basis_url||'').replace(/\/$/,'')+'/'+p:CFG.site+p};
-function beeldFilter(){const f=ST.filterB,q=f.q.trim().toLowerCase();
-  return ST.cat.beelden.filter(b=>(!f.soort||b.soort===f.soort)&&(!f.status||(f.status==='te'?b.status==='te_beschrijven':f.status==='gewijzigd'?ST.vuilB.has(b.id):!b.status))&&(!f.tag||(b.tags||[]).includes(f.tag))&&(!f.zonder||!(b.koppelingen||[]).length)
-    &&(!q||[b.id,b.bijschrift,b.bron,b.fotograaf,b.datum,...(b.tags||[]),...(b.koppelingen||[]).map(k=>k.id+' '+koppelLabel(k).t)].join(' ').toLowerCase().includes(q)))}
+/* mogelijke dubbelen: zelfde bijschrift én (zelfde afmeting of zelfde datum); gesorteerd per groep zodat ze naast elkaar staan */
+function dubbelGroepen(){const g=new Map();const zet=(k,b)=>{if(!g.has(k))g.set(k,[]);g.get(k).push(b.id)};
+  for(const b of ST.cat.beelden){const bs=(b.bijschrift||'').trim().toLowerCase();if(!bs)continue;const f=b.formaat||{};
+    if(f.breed)zet(`a|${f.breed}x${f.hoog}|${bs}`,b);if(b.datum)zet(`d|${b.datum}|${bs}`,b)}
+  const grp=new Map();let n=0;for(const ids of g.values())if(ids.length>1){const bestaand=ids.map(i=>grp.get(i)).find(x=>x!=null);const nr=bestaand??n++;ids.forEach(i=>grp.set(i,nr))}
+  return grp}
+function beeldFilter(){const f=ST.filterB,q=f.q.trim().toLowerCase();const dub=f.status==='dubbel'?dubbelGroepen():null;
+  const uit=ST.cat.beelden.filter(b=>(!f.soort||b.soort===f.soort)&&(!f.status||(f.status==='te'?b.status==='te_beschrijven':f.status==='gewijzigd'?ST.vuilB.has(b.id)||ST.wegB.has(b.id):f.status==='dubbel'?dub.has(b.id):f.status==='weg'?ST.wegB.has(b.id):!b.status))&&(!f.tag||(b.tags||[]).includes(f.tag))&&(!f.zonder||!(b.koppelingen||[]).length)
+    &&(!q||[b.id,b.bijschrift,b.bron,b.fotograaf,b.datum,...(b.tags||[]),...(b.koppelingen||[]).map(k=>k.id+' '+koppelLabel(k).t)].join(' ').toLowerCase().includes(q)));
+  return dub?uit.sort((a,b)=>dub.get(a.id)-dub.get(b.id)||a.id.localeCompare(b.id)):uit}
 function tBeelden(){werkTellingBij();
   const f=ST.filterB,rows=beeldFilter(),PAG=60,pag=Math.min(ST.pagB,Math.max(0,Math.ceil(rows.length/PAG)-1));ST.pagB=pag;
   const teB=ST.cat.beelden.filter(b=>b.status==='te_beschrijven').length;
@@ -280,7 +299,7 @@ function tBeelden(){werkTellingBij();
    <div class="paneel"><div class="rij">
     <div><label for="bf-q">Zoeken</label><input id="bf-q" value="${esc(f.q)}" placeholder="bijschrift, ID, persoon, tag…"></div>
     <div><label for="bf-s">Soort</label><select id="bf-s"><option value="">Alle soorten</option>${SOORTEN.map(s=>`<option${f.soort===s?' selected':''}>${s}</option>`).join('')}</select></div>
-    <div><label for="bf-st">Status</label><select id="bf-st"><option value="">Alle</option><option value="te"${f.status==='te'?' selected':''}>Nog te beschrijven</option><option value="ok"${f.status==='ok'?' selected':''}>Beschreven</option><option value="gewijzigd"${f.status==='gewijzigd'?' selected':''}>Niet opgeslagen wijzigingen</option></select></div>
+    <div><label for="bf-st">Status</label><select id="bf-st"><option value="">Alle</option><option value="te"${f.status==='te'?' selected':''}>Nog te beschrijven</option><option value="ok"${f.status==='ok'?' selected':''}>Beschreven</option><option value="gewijzigd"${f.status==='gewijzigd'?' selected':''}>Niet opgeslagen wijzigingen</option><option value="dubbel"${f.status==='dubbel'?' selected':''}>Mogelijk dubbel</option><option value="weg"${f.status==='weg'?' selected':''}>Wordt verwijderd</option></select></div>
     <div><label for="bf-t">Tag</label><select id="bf-t"><option value="">Alle tags</option>${ST.tags.map(([t,n])=>`<option value="${esc(t)}"${f.tag===t?' selected':''}>${esc(t)} (${n})</option>`).join('')}</select></div>
     <div style="flex:0 0 auto"><label style="font-weight:400"><input type="checkbox" id="bf-z" style="width:auto"${f.zonder?' checked':''}> zonder koppelingen</label></div></div></div>
    <div class="paneel" id="bulk"><div class="rij"><div style="flex:1 1 100%"><b>${ST.keuzeB.size}</b> geselecteerd <button class="btn klein licht" id="b-allen">Selecteer deze pagina</button> <button class="btn klein licht" id="b-geen">Wis selectie</button></div>
@@ -288,7 +307,7 @@ function tBeelden(){werkTellingBij();
     <div><label>Koppeling toevoegen aan selectie</label><div class="rij" style="flex-wrap:nowrap"><select id="b-kt" style="flex:0 0 110px"><option>persoon</option><option>wedstrijd</option><option>seizoen</option><option>club</option></select><input id="b-ki" list="dl-persoon" placeholder="ID"><button class="btn klein" id="b-kk"${ST.keuzeB.size?'':' disabled'}>Toevoegen</button></div></div></div></div>
    <p class="klein muted">${rows.length} beelden${rows.length>PAG?` · pagina ${pag+1} van ${Math.ceil(rows.length/PAG)}`:''}</p>
    <div class="raster">${rows.slice(pag*PAG,pag*PAG+PAG).map(b=>{const u=beeldUrl(b);const icoon=b.soort==='video'?'🎬':b.soort==='audio'?'🎧':'🖼';
-     return `<div class="tegel${ST.selB===b.id?' actief':''}" data-b="${esc(b.id)}"><input type="checkbox" data-kies="${esc(b.id)}" aria-label="Selecteer ${esc(b.id)}"${ST.keuzeB.has(b.id)?' checked':''}>${b.status==='te_beschrijven'?'<span class="st">nieuw</span>':''}<div class="img" style="${u?`background-image:url('${esc(u)}')`:''}">${u?'':icoon}</div>${ST.vuilB.has(b.id)?'<span class="gewijzigd">gewijzigd</span>':''}<div class="t"><b>${esc(b.id)}</b> ${esc(b.bijschrift||'(geen bijschrift)')}</div></div>`}).join('')}</div>
+     return `<div class="tegel${ST.selB===b.id?' actief':''}${ST.wegB.has(b.id)?' weg':''}" data-b="${esc(b.id)}"><input type="checkbox" data-kies="${esc(b.id)}" aria-label="Selecteer ${esc(b.id)}"${ST.keuzeB.has(b.id)?' checked':''}>${b.status==='te_beschrijven'?'<span class="st">nieuw</span>':''}<div class="img" style="${u?`background-image:url('${esc(u)}')`:''}">${u?'':icoon}</div>${ST.wegB.has(b.id)?'<span class="gewijzigd" style="background:#b3261e;color:#fff">wordt verwijderd</span>':ST.vuilB.has(b.id)?'<span class="gewijzigd">gewijzigd</span>':''}<div class="t"><b>${esc(b.id)}</b> ${esc(b.bijschrift||'(geen bijschrift)')}</div></div>`}).join('')}</div>
    ${rows.length>PAG?`<p class="rij" style="flex-wrap:nowrap;justify-content:center"><button class="btn licht" id="b-vorige"${pag?'':' disabled'}>← Vorige</button><button class="btn licht" id="b-volgende"${(pag+1)*PAG<rows.length?'':' disabled'}>Volgende →</button></p>`:''}
   </div><div id="b-edit">${ST.selB?beeldFormulier(werkBeeld()):'<div class="paneel muted">Klik op een beeld om het te beschrijven, te taggen of te koppelen.</div>'}</div></div>`;
   const her=()=>{ST.pagB=0;tBeelden()};
@@ -305,6 +324,7 @@ function tBeelden(){werkTellingBij();
     const t=e.target.closest('[data-b]');if(t){ST.selB=t.dataset.b;tBeelden();const ed=$('#b-edit');if(window.innerWidth<980)ed.scrollIntoView({behavior:'smooth'})}};
   if(ST.selB)koppelBeeldFormulier()}
 function werkBeeld(){const b=ST.cat.beelden.find(x=>x.id===ST.selB);if(!b)return null;if(!ST.werkB||ST.werkB.id!==b.id)ST.werkB=kloon(b);return ST.werkB}
+function dubbelVoorstel(b){const g=dubbelGroepen();if(!g.has(b.id))return '';const nr=g.get(b.id);const ander=ST.cat.beelden.filter(x=>x.id!==b.id&&g.get(x.id)===nr&&!ST.wegB.has(x.id));return ander.length?ander[0].id:''}
 function beeldFormulier(b){if(!b)return '';
   const u=beeldUrl(b,false);const vid=/\.(mp4|webm|m4v|mov)$/i.test(b.bestand||'');const aud=/\.(mp3|m4a|ogg|wav)$/i.test(b.bestand||'');
   const media=vid?`<video class="voorbeeld" controls preload="metadata" src="${esc(u)}"></video>`:aud?`<audio controls style="width:100%" src="${esc(u)}"></audio>`:u?`<img class="voorbeeld" src="${esc(u)}" alt="">`:'';
@@ -323,6 +343,13 @@ function beeldFormulier(b){if(!b)return '';
   <p><button type="button" class="btn klein licht" id="f-kopplus">+ Koppeling</button></p>
   <div id="f-hoofdwaarsch"></div>
   ${b.status==='te_beschrijven'?`<div class="kader"><label style="font-weight:400"><input type="checkbox" id="f-klaar" style="width:auto"${b._klaar?' checked':''}> Beschreven en gecontroleerd: haal de status <i>te_beschrijven</i> weg, zodat het beeld op de site komt</label><span class="klein muted">Koppel personen alleen als een bijschrift, poster of tweede bron ze noemt.</span></div>`:''}
+  ${ST.wegB.has(b.id)?`<div class="kader waarsch"><b>Dit beeld wordt verwijderd</b> bij "Opslaan naar GitHub" (${esc(ST.wegB.get(b.id).reden)}${ST.wegB.get(b.id).dubbel_van?', dubbel van '+esc(ST.wegB.get(b.id).dubbel_van):''}). <button type="button" class="btn klein licht" id="f-weg-terug">Toch bewaren</button></div>`:`<details id="f-weg"><summary class="fout"><b>Beeld verwijderen…</b></summary>
+   <div class="kader waarsch"><div class="rij"><div class="veld"><label for="fw-reden">Reden</label><select id="fw-reden"><option value="dubbel">dubbel beeld</option><option value="verkeerd beeld">verkeerd of niet over VVV</option><option value="geen toestemming">geen toestemming</option><option value="slechte kwaliteit">slechte kwaliteit</option><option value="anders">anders</option></select></div>
+   <div class="veld"><label for="fw-van">Dubbel van (beeld dat blijft)</label><input id="fw-van" list="dl-beeld" placeholder="bijv. ${esc(dubbelVoorstel(b)||'b0123')}" value="${esc(dubbelVoorstel(b)||'')}"><span class="label-id" id="fw-vanlabel"></span></div></div>
+   <div class="veld"><label style="font-weight:400"><input type="checkbox" id="fw-over" style="width:auto" checked> Tags en koppelingen van dit beeld overzetten naar het beeld dat blijft</label></div>
+   <div class="veld"><label for="fw-toel">Toelichting</label><input id="fw-toel" placeholder="optioneel"></div>
+   <p class="klein">Het record gaat uit de catalogus, dus het beeld verdwijnt van de site. Het volledige record komt in <code>${PAD.weg}</code> (terug te zetten). Het bestand zelf blijft voorlopig in de opslag staan; de datachat ruimt het op.</p>
+   <button type="button" class="btn rood" id="fw-ok">Verwijderen (bij opslaan)</button></div></details>`}
   <p class="rij" style="flex-wrap:nowrap"><button type="button" class="btn" id="f-ok">Wijziging bewaren</button><button type="button" class="btn licht" id="f-sluit">Sluiten</button></p>
   <p class="klein muted">"Wijziging bewaren" zet de wijziging klaar. Met <b>Opslaan naar GitHub</b> (rechtsboven) gaan alle klaargezette wijzigingen in één keer naar de repository.</p></div>`}
 function koppelRij(k,i){const l=koppelLabel(k);
@@ -355,6 +382,21 @@ function koppelBeeldFormulier(){
     if(veld==='id'){e.target.setAttribute('list','dl-'+k.type);const l=koppelLabel(k),sp=e.target.nextElementSibling;sp.textContent=l.t;sp.className='label-id'+(l.ok?'':' onbekend');hoofdCheck()}};
   kop.onclick=e=>{const x=e.target.closest('[data-weg]');if(!x)return;w.koppelingen.splice(+x.dataset.weg,1);tekenKop()};
   $('#f-sluit').onclick=()=>{ST.selB=null;ST.werkB=null;tBeelden()};
+  const terug=$('#f-weg-terug');if(terug)terug.onclick=()=>{const w0=ST.wegB.get(b.id);ST.wegB.delete(b.id);if(w0&&w0.overgezet){const t=ST.cat.beelden.findIndex(x=>x.id===w0.dubbel_van);if(t>=0){ST.cat.beelden[t]=w0.overgezet.vorig;if(!w0.overgezet.wasVuil)ST.vuilB.delete(w0.dubbel_van)}}meld(b.id+' blijft bewaard');tBeelden()};
+  const van=$('#fw-van');if(van){const lab=()=>{const v=van.value.trim(),t=ST.cat.beelden.find(x=>x.id===v);$('#fw-vanlabel').textContent=!v?'':t?(t.bijschrift||'(geen bijschrift)').slice(0,80):'onbekend beeld';$('#fw-vanlabel').className='label-id'+(v&&!t?' onbekend':'')};van.oninput=lab;lab();
+    $('#fw-ok').onclick=()=>{const reden=$('#fw-reden').value,dv=van.value.trim(),toel=$('#fw-toel').value.trim();
+      if(dv&&(dv===b.id||!ST.cat.beelden.some(x=>x.id===dv))){meld('"Dubbel van" moet een ander bestaand beeld zijn','fout');return}
+      if(reden==='dubbel'&&!dv){meld('Vul in van welk beeld dit een dubbel is','fout');return}
+      if(dv&&ST.wegB.has(dv)){meld(dv+' wordt zelf al verwijderd; kies het beeld dat blijft','fout');return}
+      const hoofd=(b.koppelingen||[]).filter(k=>k.hoofd);
+      const rec={reden,...(dv?{dubbel_van:dv}:{}),...(toel?{toelichting:toel}:{})};
+      if(dv&&$('#fw-over').checked){const ti=ST.cat.beelden.findIndex(x=>x.id===dv);const vorig=kloon(ST.cat.beelden[ti]);const t=kloon(vorig);
+        t.koppelingen=t.koppelingen||[];for(const k of b.koppelingen||[]){const er=t.koppelingen.find(x=>x.type===k.type&&x.id===k.id);if(er){if(k.hoofd&&!er.hoofd)er.hoofd=true}else t.koppelingen.push(kloon(k))}
+        const tg=[...(t.tags||[]),...(b.tags||[]).filter(x=>!(t.tags||[]).includes(x))];if(tg.length)t.tags=tg;
+        if(JSON.stringify(t)!==JSON.stringify(vorig)){rec.overgezet={vorig,wasVuil:ST.vuilB.has(dv)};ST.cat.beelden[ti]=t;ST.vuilB.add(dv)}}
+      else if(hoofd.length&&!confirm(`Dit beeld is hoofdbeeld van ${hoofd.map(k=>koppelLabel(k).t||k.id).join(', ')}. Daar is na het verwijderen geen hoofdbeeld meer. Toch verwijderen?`))return;
+      ST.wegB.set(b.id,rec);ST.vuilB.delete(b.id);ST.werkB=null;ST.keuzeB.delete(b.id);
+      meld(`${b.id} wordt verwijderd bij "Opslaan naar GitHub"${rec.overgezet?`; tags en koppelingen staan nu bij ${dv}`:''}.`,'goed');tBeelden()}}
   $('#f-ok').onclick=()=>{
     const zet=(veld,v)=>{v=String(v??'');if(v.trim())w[veld]=v.trim();else delete w[veld]};
     w.soort=$('#f-soort').value;zet('datum',$('#f-datum').value);zet('bijschrift',$('#f-bijschrift').value);zet('bron',$('#f-bron').value);zet('fotograaf',$('#f-fotograaf').value);zet('toestemming',$('#f-toestemming').value);
@@ -372,6 +414,7 @@ function koppelBeeldFormulier(){
     meld(`${b.id} klaargezet. Vergeet niet op "Opslaan naar GitHub" te drukken.`,'goed');tBeelden()}}
 
 /* =========================== WACHTRIJ-FORMULIEREN (betaald voetbal, personen) =========================== */
+const WEG_UITLEG="Beelden die via het beheerscherm uit pipeline/beelden/catalogus.json zijn gehaald. Per beeld: reden, dubbel_van (het beeld dat blijft), de bestandsgegevens (bestand, thumb, opslag, sha256, na_id, gav_id, url) en het volledige oude record (record), zodat het terug te zetten is. Importscripts (inbox, Nationaal Archief, Gemeentearchief) moeten deze sha256/na_id/gav_id overslaan; de datachat ruimt de bestanden in de opslag op.";
 const WQ_UITLEG="Wachtrij uit het beheerscherm (beheer/beheer.html). Elke wijziging: id, type (wedstrijd | persoon | nieuwe_persoon), doel (wedstrijd-ID = datum[-2], of persoons-ID), velden (veldnamen zoals in data.json, zie docs/DATAMODEL.md), correctie (vrije tekst), bronnen [{naam, url}], door, op, status (nieuw | verwerkt | afgewezen), reactie. De datachat verwerkt 'nieuw' in de bronbestanden, controleert de telregels en zet status + reactie. Zie beheer/LEESMIJ.md.";
 function bronnenEditor(id,lijst){return `<div id="${id}">${lijst.map((b,i)=>`<div class="rij" data-bi="${i}" style="margin-bottom:6px"><div><input data-bk="naam" value="${esc(b.naam||'')}" placeholder="Bron, bijv. Transfermarkt, Limburgs Dagblad 12-3-1971" aria-label="Bron ${i+1}"></div><div><input data-bk="url" value="${esc(b.url||'')}" placeholder="link (optioneel)" aria-label="Link bron ${i+1}"></div></div>`).join('')}</div><button type="button" class="btn klein licht" data-bplus="${id}">+ bron</button>`}
 function leesBronnen(id){return [...document.querySelectorAll(`#${id} [data-bi]`)].map(r=>({naam:r.querySelector('[data-bk=naam]').value.trim(),url:r.querySelector('[data-bk=url]').value.trim()})).filter(b=>b.naam||b.url).map(b=>b.url?b:{naam:b.naam})}
