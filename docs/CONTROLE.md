@@ -31,7 +31,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 56 |
-| Bronnen die afwijken van de site | 241 |
+| Bronnen die afwijken van de site | 240 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -316,7 +316,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (241)
+## Bronnen die afwijken van de site (240)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -553,7 +553,6 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - SC Heerenveen - VVV: Wikipedia – VVV-Venlo in het seizoen 2023/24: doelpunt Allouch in minuut 72 (site: 76)
 - FC Eindhoven - VVV: Wikipedia – VVV-Venlo in het seizoen 2023/24: doelpunten VVV: Kaastrup, S. Janssen (site: Magnus Kaastrup, Magnus Kaastrup)
 - TOP Oss - VVV: Wikipedia – VVV-Venlo in het seizoen 2023/24: doelpunten TOP Oss: Allemeersch, Hernández (site: Arthur Allemeersch, Enrico Dueñas)
-- Helmond Sport - VVV: Wikipedia – VVV-Venlo in het seizoen 2023/24: doelpunt Verheijen in minuut 63 (site: 32); doelpunt Schroijen in minuut 32 (site: 63)
 - Roda JC Kerkrade - VVV: Wikipedia – VVV-Venlo in het seizoen 2023/24: basis: Wikipedia noemt Verheijen, site Pepijn Doesburg
 - Jong AZ - VVV: Wikipedia – VVV-Venlo in het seizoen 2023/24: 527 toeschouwers (site: 550)
 - Telstar - VVV: Wikipedia – VVV-Venlo in het seizoen 2024/25: 2.626 toeschouwers (site: 2.363)
