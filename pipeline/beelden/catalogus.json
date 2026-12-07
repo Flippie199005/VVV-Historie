@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 1363,
+ "_hoogste_id_ooit": 1364,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -33683,6 +33683,32 @@
    "tags": [
     "samenvatting",
     "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-03-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1364",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=VQeTxxS_Wew",
+   "datum": "2024-03-01",
+   "bijschrift": "Samenvatting (2 min. 05) van Helmond Sport – VVV-Venlo (1-1), competitie, 1 maart 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 4 maart 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 125
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting"
    ],
    "koppelingen": [
     {
