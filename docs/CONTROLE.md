@@ -30,6 +30,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Meerdere voorzitters in één seizoen | 15 |
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
+| Uitslag alleen uit het clubarchief | 73 |
 | Bronnen die afwijken van de site | 5 |
 
 ## Geboortedatum verschilt per bron (3)
@@ -252,6 +253,84 @@ Betaald voetbal. Aanvullen in pipeline/club.txt.
 Per kalenderjaar.
 
 - 1993: 1 duels
+
+## Uitslag alleen uit het clubarchief (73)
+
+Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvolger. Per seizoen het aantal duels waarvan de uitslag nog door geen andere bron is bevestigd.
+
+- 1954-1955: 2 duels
+- 1955-1956: 3 duels
+- 1956-1957: 9 duels
+- 1957-1958: 11 duels
+- 1958-1959: 10 duels
+- 1959-1960: 12 duels
+- 1960-1961: 3 duels
+- 1961-1962: 2 duels
+- 1962-1963: 4 duels
+- 1963-1964: 8 duels
+- 1964-1965: 14 duels
+- 1965-1966: 10 duels
+- 1966-1967: 6 duels
+- 1967-1968: 8 duels
+- 1968-1969: 6 duels
+- 1969-1970: 16 duels
+- 1970-1971: 14 duels
+- 1971-1972: 7 duels
+- 1972-1973: 12 duels
+- 1973-1974: 23 duels
+- 1974-1975: 17 duels
+- 1975-1976: 12 duels
+- 1976-1977: 15 duels
+- 1977-1978: 22 duels
+- 1978-1979: 32 duels
+- 1979-1980: 23 duels
+- 1980-1981: 14 duels
+- 1981-1982: 21 duels
+- 1982-1983: 23 duels
+- 1983-1984: 28 duels
+- 1984-1985: 26 duels
+- 1985-1986: 29 duels
+- 1986-1987: 19 duels
+- 1987-1988: 12 duels
+- 1988-1989: 21 duels
+- 1989-1990: 23 duels
+- 1990-1991: 18 duels
+- 1991-1992: 19 duels
+- 1992-1993: 20 duels
+- 1993-1994: 21 duels
+- 1994-1995: 17 duels
+- 1995-1996: 13 duels
+- 1996-1997: 25 duels
+- 1997-1998: 17 duels
+- 1998-1999: 17 duels
+- 1999-2000: 14 duels
+- 2000-2001: 17 duels
+- 2001-2002: 13 duels
+- 2002-2003: 11 duels
+- 2003-2004: 12 duels
+- 2004-2005: 13 duels
+- 2005-2006: 11 duels
+- 2006-2007: 10 duels
+- 2007-2008: 15 duels
+- 2008-2009: 12 duels
+- 2009-2010: 14 duels
+- 2010-2011: 13 duels
+- 2011-2012: 13 duels
+- 2012-2013: 11 duels
+- 2013-2014: 9 duels
+- 2014-2015: 9 duels
+- 2015-2016: 12 duels
+- 2016-2017: 14 duels
+- 2017-2018: 20 duels
+- 2018-2019: 18 duels
+- 2019-2020: 10 duels
+- 2020-2021: 11 duels
+- 2021-2022: 5 duels
+- 2022-2023: 14 duels
+- 2023-2024: 10 duels
+- 2024-2025: 9 duels
+- 2025-2026: 39 duels
+- 2026-2027: 18 duels
 
 ## Bronnen die afwijken van de site (5)
 

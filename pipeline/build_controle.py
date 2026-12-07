@@ -108,6 +108,12 @@ for m in offB:
 r = [f'- {j}: {n} duels' for j, n in sorted(_tr.items())]
 secties.append(('Officiële duels zonder trainer', 'Per kalenderjaar.', r))
 r = [f"- {naam(m)}: {b['naam']}: {'; '.join(b['verschillen'])}" for m in d['matches'] for b in m.get('bronnenlijst', []) if b.get('verschillen')]
+_ca = collections.Counter()
+for m in d['matches']:
+    if 'uitslag' in (m.get('broncontrole') or {}).get('alleen_clubarchief', []):
+        _ca[m.get('s') or (f"{int(m['d'][:4])}-{int(m['d'][:4]) + 1}" if int(m['d'][5:7]) >= 7 else f"{int(m['d'][:4]) - 1}-{int(m['d'][:4])}")] += 1
+r2 = [f'- {k}: {v} duels' for k, v in sorted(_ca.items())]
+secties.append(('Uitslag alleen uit het clubarchief', 'Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvolger. Per seizoen het aantal duels waarvan de uitslag nog door geen andere bron is bevestigd.', r2))
 secties.append(('Bronnen die afwijken van de site', 'Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.', r))
 
 tellers = {

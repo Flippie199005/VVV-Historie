@@ -1341,7 +1341,7 @@ for _w in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__))
     for _b in _w.get('bronnen', []):
         _nm = f"{_b['naam']} {_b.get('datum', '')}".strip()
         _ln = _b.get('url') or (f"https://resolver.kb.nl/resolve?urn={_b['delpher']}" if _b.get('delpher') else None)
-        if _w.get('d'): _AMLINK[(_w['d'], _nm)] = (_ln, _b.get('rubriek'))
+        if _w.get('d'): _AMLINK[(_w['d'], _nm)] = (_ln, _b.get('rubriek'), _b.get('velden'))
 for _m in _d['matches']:
     _bl = collections.OrderedDict()
     def _voeg(naam, link=None, veld=None, **x):
@@ -1360,8 +1360,8 @@ for _m in _d['matches']:
         if _v.startswith('nl.wikipedia'): _voeg(*_BRNAAM['WP'], veld=_veld)
     for _b in _m.get('bronnen') or []:
         if isinstance(_b, str):
-            _ln, _rb = _AMLINK.get((_m['d'], _b), (None, None))
-            _voeg(_b, _ln, veld='verslag', notitie=_rb)
+            _ln, _rb, _vl = _AMLINK.get((_m['d'], _b), (None, None, None))
+            for _v in (_vl or ['verslag']): _voeg(_b, _ln, veld=_v, notitie=_rb)
     _sl = [k for k in (f"{_m['d']}|{_m['o']}", _m['d']) if k in _WB]
     for _e in (_WB[_sl[0]] if _sl else []):
         _link = _e.get('link') or (f"https://resolver.kb.nl/resolve?urn={_e['delpher']}" if _e.get('delpher') else None)
@@ -1371,6 +1371,12 @@ for _m in _d['matches']:
                                        'verschillen': _e.get('verschillen'), 'notitie': _e.get('notitie')}.items() if v}
         _wb_gebruikt.add(_sl[0])
     if _bl:
+        _bc = collections.Counter(v for e in _bl.values() for v in e.get('velden', []))
+        _m['broncontrole'] = {k: v for k, v in {'uitslag': _bc.get('uitslag', 0), 'opstelling': _bc.get('opstelling', 0),
+                              'doelpunten': _bc.get('doelpunten', 0),
+                              'verschillen': sum(len(e.get('verschillen') or []) for e in _bl.values()),
+                              'alleen_clubarchief': [k for k in dict.fromkeys(_VELD.values()) if _bc.get(k) and all(
+                                  (k not in e.get('velden', [])) or e['naam'].startswith('Clubarchief') for e in _bl.values())]}.items() if v}
         _m['bronnenlijst'] = [dict(e, velden=e['velden']) if e.get('velden') else {k: v for k, v in e.items() if k != 'velden'} for e in _bl.values()]
 _wb_los = [k for k in _WB if not k.startswith('_') and k not in _wb_gebruikt]
 assert not _wb_los, f'wedstrijd_bronnen.json: geen wedstrijd voor {_wb_los}'

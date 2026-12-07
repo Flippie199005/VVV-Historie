@@ -3395,7 +3395,20 @@
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1936-08-17",
      "rubriek": "Om den Venlo-beker: V.O.S.—V.V.V. 1—1 (verslag)",
-     "delpher": "MMGAVL01:000025578:mpeg21:a0049"
+     "delpher": "MMGAVL01:000025578:mpeg21:a0049",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1936-08-17",
+     "rubriek": "uitslagen: 1—1",
+     "delpher": "ddd:010362450:mpeg21:a0118",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -3417,8 +3430,7 @@
      ],
      "p": "Simons"
     }
-   ],
-   "een_bron": true
+   ]
   },
   {
    "seizoen": "1936-1937",
@@ -3435,7 +3447,11 @@
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1936-09-07",
      "rubriek": "Om het L.V.B.-schild: V.V.V.—R.F.C. Roermond 0—5 (verslag)",
-     "delpher": "MMGAVL01:000025603:mpeg21:a0015"
+     "delpher": "MMGAVL01:000025603:mpeg21:a0015",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     },
     {
      "naam": "Limburger Koerier",
@@ -3462,13 +3478,38 @@
      "naam": "Limburger Koerier",
      "datum": "1936-09-14",
      "rubriek": "2e klasse B: V.V.V. sloeg in Venlo de pas gepromoveerde Helmondianen met 5—2",
-     "delpher": "ddd:010985633:mpeg21:a0076"
+     "delpher": "ddd:010985633:mpeg21:a0076",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1936-09-14",
      "rubriek": "K.N.V.B. 2e klasse: V.V.V.—Helmondia 5—2 (verslag)",
-     "delpher": "MMGAVL01:000025609:mpeg21:a0069"
+     "delpher": "MMGAVL01:000025609:mpeg21:a0069",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1936-09-14",
+     "rubriek": "uitslagen: 5—2",
+     "delpher": "MMKB15:000866064:mpeg21:a00030",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1936-09-14",
+     "rubriek": "uitslagen: 5—2",
+     "delpher": "ddd:010237644:mpeg21:a0148",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -3545,13 +3586,19 @@
      "naam": "De Volkskrant",
      "datum": "1936-09-21",
      "rubriek": "uitslagen: ESV-VVV 0-7",
-     "delpher": "MMKB12:000171018:mpeg21:a00083"
+     "delpher": "MMKB12:000171018:mpeg21:a00083",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Nieuwsblad van het Zuiden",
      "datum": "1936-09-21",
      "rubriek": "uitslagen: ESV—VVV 0—7",
-     "delpher": "MMKB15:000866070:mpeg21:a00043"
+     "delpher": "MMKB15:000866070:mpeg21:a00043",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd"
@@ -3571,13 +3618,28 @@
      "naam": "Limburger Koerier",
      "datum": "1936-10-05",
      "rubriek": "2e klasse B: de eerste Noord-Limburgsche derby is onbeslist geëindigd",
-     "delpher": "ddd:010985651:mpeg21:a0070"
+     "delpher": "ddd:010985651:mpeg21:a0070",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "De Volkskrant",
      "datum": "1936-10-05",
      "rubriek": "uitslagen: VVV-Tegelen 0-0",
-     "delpher": "MMKB12:000171030:mpeg21:a00076"
+     "delpher": "MMKB12:000171030:mpeg21:a00076",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1936-10-05",
+     "rubriek": "uitslagen: 0—0",
+     "delpher": "MMKB15:000859005:mpeg21:a00047",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -3598,19 +3660,46 @@
      "naam": "Limburger Koerier",
      "datum": "1936-10-12",
      "rubriek": "2e klasse B: V.V.V. verliest in Tilburg",
-     "delpher": "ddd:010985657:mpeg21:a0085"
+     "delpher": "ddd:010985657:mpeg21:a0085",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1936-10-12",
      "rubriek": "uitslagen: Willem II—V.V.V. 3—0",
-     "delpher": "MMGAVL01:000025638:mpeg21:a0043"
+     "delpher": "MMGAVL01:000025638:mpeg21:a0043",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "De Volkskrant",
      "datum": "1936-10-12",
      "rubriek": "uitslagen: Willem II-VVV 3-0",
-     "delpher": "MMKB12:000171036:mpeg21:a00101"
+     "delpher": "MMKB12:000171036:mpeg21:a00101",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1936-10-12",
+     "rubriek": "uitslagen: 3-0",
+     "delpher": "MMKB15:000859011:mpeg21:a00049",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1936-10-12",
+     "rubriek": "uitslagen: 3-0",
+     "delpher": "ddd:010237668:mpeg21:a0185",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd"
@@ -3630,13 +3719,30 @@
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1936-10-26",
      "rubriek": "V.V.V.—De Baronie 3—1 (verslag met opstelling)",
-     "delpher": "MMGAVL01:000025652:mpeg21:a0068"
+     "delpher": "MMGAVL01:000025652:mpeg21:a0068",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling"
+     ]
     },
     {
      "naam": "De Volkskrant",
      "datum": "1936-10-26",
      "rubriek": "uitslagen: VVV-De Baronie 3-1",
-     "delpher": "MMKB12:000171048:mpeg21:a00082"
+     "delpher": "MMKB12:000171048:mpeg21:a00082",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1936-10-26",
+     "rubriek": "uitslagen: 3—1",
+     "delpher": "MMKB15:000859023:mpeg21:a00026",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -3690,19 +3796,46 @@
      "naam": "Limburger Koerier",
      "datum": "1936-11-09",
      "rubriek": "2e klasse B: V.V.V. werd in Eindhoven met niet minder dan 5—0 door Picus geslagen",
-     "delpher": "ddd:010985681:mpeg21:a0071"
+     "delpher": "ddd:010985681:mpeg21:a0071",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1936-11-09",
      "rubriek": "uitslagen: Picus—V.V.V. 5—0",
-     "delpher": "MMGAVL01:000028328:mpeg21:a0079"
+     "delpher": "MMGAVL01:000028328:mpeg21:a0079",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "De Volkskrant",
      "datum": "1936-11-09",
      "rubriek": "uitslagen: Picus-VVV 5-0",
-     "delpher": "MMKB12:000171060:mpeg21:a00082"
+     "delpher": "MMKB12:000171060:mpeg21:a00082",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1936-11-09",
+     "rubriek": "uitslagen: 5—0",
+     "delpher": "MMKB15:000859035:mpeg21:a00034",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1936-11-09",
+     "rubriek": "uitslagen: s—o",
+     "delpher": "ddd:010996630:mpeg21:a0227",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd"
@@ -3722,19 +3855,47 @@
      "naam": "Limburger Koerier",
      "datum": "1936-11-16",
      "rubriek": "2e klasse B: V.V.V. verliest van Helmond, 1—3",
-     "delpher": "ddd:010985687:mpeg21:a0080"
+     "delpher": "ddd:010985687:mpeg21:a0080",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1936-11-16",
      "rubriek": "Helmond—V.V.V. 3—1 (verslag)",
-     "delpher": "MMGAVL01:000028338:mpeg21:a0011"
+     "delpher": "MMGAVL01:000028338:mpeg21:a0011",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     },
     {
      "naam": "De Volkskrant",
      "datum": "1936-11-16",
      "rubriek": "uitslagen: Helmond-VVV 3-1",
-     "delpher": "MMKB12:000171066:mpeg21:a00078"
+     "delpher": "MMKB12:000171066:mpeg21:a00078",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1936-11-16",
+     "rubriek": "uitslagen: 3—1",
+     "delpher": "MMKB15:000859041:mpeg21:a00034",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1936-11-16",
+     "rubriek": "uitslagen: 3—l",
+     "delpher": "ddd:010237698:mpeg21:a0190",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -3786,19 +3947,47 @@
      "naam": "Limburger Koerier",
      "datum": "1936-11-30",
      "rubriek": "2e klasse B: Tegelen wint den Noord-Limburgschen derby met 3—2",
-     "delpher": "ddd:010985699:mpeg21:a0086"
+     "delpher": "ddd:010985699:mpeg21:a0086",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1936-11-30",
      "rubriek": "2e klasse: Tegelen—V.V.V. 3—2 (verslag)",
-     "delpher": "MMGAVL01:000028356:mpeg21:a0068"
+     "delpher": "MMGAVL01:000028356:mpeg21:a0068",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     },
     {
      "naam": "De Volkskrant",
      "datum": "1936-11-30",
      "rubriek": "uitslagen: Tegelen-VVV 3-2",
-     "delpher": "MMKB12:000171078:mpeg21:a00085"
+     "delpher": "MMKB12:000171078:mpeg21:a00085",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1936-11-30",
+     "rubriek": "uitslagen: 3—2",
+     "delpher": "MMKB15:000859053:mpeg21:a00048",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1936-11-30",
+     "rubriek": "uitslagen: 3—2",
+     "delpher": "ddd:010237710:mpeg21:a0209",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd"
@@ -3818,19 +4007,28 @@
      "naam": "Limburger Koerier",
      "datum": "1936-12-07",
      "rubriek": "2e klasse B: V.V.V. wint van De Valk, 3—2; de enige wedstrijd die gespeeld kon worden",
-     "delpher": "ddd:010985705:mpeg21:a0063"
+     "delpher": "ddd:010985705:mpeg21:a0063",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1936-12-07",
      "rubriek": "V.V.V.—De Valk 3—2",
-     "delpher": "MMGAVL01:000028362:mpeg21:a0041"
+     "delpher": "MMGAVL01:000028362:mpeg21:a0041",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "De Volkskrant",
      "datum": "1936-12-07",
      "rubriek": "uitslagen: VVV-De Valk 3-2",
-     "delpher": "MMKB12:000171084:mpeg21:a00094"
+     "delpher": "MMKB12:000171084:mpeg21:a00094",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -3851,13 +4049,38 @@
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1936-12-14",
      "rubriek": "V.V.V. wint zeer verdiend van Wilhelmina (verslag)",
-     "delpher": "MMGAVL01:000028368:mpeg21:a0012"
+     "delpher": "MMGAVL01:000028368:mpeg21:a0012",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     },
     {
      "naam": "De Volkskrant",
      "datum": "1936-12-14",
      "rubriek": "uitslagen: Wilhelmina-VVV 2-3",
-     "delpher": "MMKB12:000171090:mpeg21:a00080"
+     "delpher": "MMKB12:000171090:mpeg21:a00080",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1936-12-14",
+     "rubriek": "uitslagen: 2—3",
+     "delpher": "MMKB15:000859065:mpeg21:a00034",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1936-12-14",
+     "rubriek": "uitslagen: 2—3",
+     "delpher": "ddd:010237722:mpeg21:a0182",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -3878,13 +4101,28 @@
      "naam": "Limburger Koerier",
      "datum": "1936-12-21",
      "rubriek": "2e klasse B: de Venlonaren verloren in Breda met 2—3 van De Baronie",
-     "delpher": "ddd:010985717:mpeg21:a0066"
+     "delpher": "ddd:010985717:mpeg21:a0066",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1936-12-21",
      "rubriek": "uitslagen: De Baronie—V.V.V. 3—2",
-     "delpher": "MMGAVL01:000028374:mpeg21:a0066"
+     "delpher": "MMGAVL01:000028374:mpeg21:a0066",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1936-12-21",
+     "rubriek": "uitslagen: 3—2",
+     "delpher": "MMKB15:000859071:mpeg21:a00034",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd"
@@ -3904,13 +4142,19 @@
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1937-01-11",
      "rubriek": "K.N.V.B. 2e klasse: V.V.V.—Helmond 1—2",
-     "delpher": "MMGAVL01:000016750:mpeg21:a0063"
+     "delpher": "MMGAVL01:000016750:mpeg21:a0063",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "De Volkskrant",
      "datum": "1937-01-11",
      "rubriek": "uitslagen: VVV-Helmond 1-2",
-     "delpher": "MMKB12:000172008:mpeg21:a00080"
+     "delpher": "MMKB12:000172008:mpeg21:a00080",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd"
@@ -3930,19 +4174,55 @@
      "naam": "Limburger Koerier",
      "datum": "1937-01-25",
      "rubriek": "2e klasse B: V.V.V. werd in Valkenswaard door De Valk met 4—0 geslagen",
-     "delpher": "ddd:010362279:mpeg21:a0187"
+     "delpher": "ddd:010362279:mpeg21:a0187",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1937-01-25",
      "rubriek": "uitslagen: De Valk—V.V.V. 4—0",
-     "delpher": "MMGAVL01:000016834:mpeg21:a0062"
+     "delpher": "MMGAVL01:000016834:mpeg21:a0062",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "De Volkskrant",
      "datum": "1937-01-25",
      "rubriek": "uitslagen: De Valk-VVV 4-0",
-     "delpher": "MMKB12:000172020:mpeg21:a00105"
+     "delpher": "MMKB12:000172020:mpeg21:a00105",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1937-01-25",
+     "rubriek": "uitslagen: 4—0",
+     "delpher": "MMKB15:000881019:mpeg21:a00035",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1937-01-25",
+     "rubriek": "uitslagen: 4—o",
+     "delpher": "ddd:010237755:mpeg21:a0162",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1937-01-25",
+     "rubriek": "uitslagen: 4—o",
+     "delpher": "MMKB27:017807020:mpeg21:a00018",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd"
@@ -3962,19 +4242,46 @@
      "naam": "Limburger Koerier",
      "datum": "1937-02-08",
      "rubriek": "2e klasse B: V.V.V. won met 4—1",
-     "delpher": "ddd:010362291:mpeg21:a0071"
+     "delpher": "ddd:010362291:mpeg21:a0071",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "De Volkskrant",
      "datum": "1937-02-08",
      "rubriek": "uitslagen: VVV-ESV 4-1",
-     "delpher": "MMKB12:000172032:mpeg21:a00091"
+     "delpher": "MMKB12:000172032:mpeg21:a00091",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Limburgsch Dagblad",
      "datum": "1937-02-08",
      "rubriek": "uitslagen: VVV—ESV 4—1",
-     "delpher": "ddd:010934755:mpeg21:a0148"
+     "delpher": "ddd:010934755:mpeg21:a0148",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1937-02-08",
+     "rubriek": "uitslagen: 4—1",
+     "delpher": "MMKB15:000881031:mpeg21:a00033",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1937-02-08",
+     "rubriek": "uitslagen: 4—l",
+     "delpher": "MMKB27:017807032:mpeg21:a00023",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -3995,19 +4302,55 @@
      "naam": "Limburger Koerier",
      "datum": "1937-02-15",
      "rubriek": "Willem II kampioen: door van V.V.V. in Venlo met 3—1 te winnen",
-     "delpher": "ddd:010362297:mpeg21:a0132"
+     "delpher": "ddd:010362297:mpeg21:a0132",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1937-02-15",
      "rubriek": "V.V.V.—Willem II 1—3",
-     "delpher": "MMGAVL01:000016968:mpeg21:a0076"
+     "delpher": "MMGAVL01:000016968:mpeg21:a0076",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "De Volkskrant",
      "datum": "1937-02-15",
      "rubriek": "uitslagen: VVV-Willem II 1-3",
-     "delpher": "MMKB12:000172038:mpeg21:a00094"
+     "delpher": "MMKB12:000172038:mpeg21:a00094",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1937-02-15",
+     "rubriek": "uitslagen: 1—3",
+     "delpher": "MMKB15:000881037:mpeg21:a00034",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1937-02-15",
+     "rubriek": "uitslagen: 1-3",
+     "delpher": "ddd:010237773:mpeg21:a0167",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1937-02-15",
+     "rubriek": "uitslagen: I—3",
+     "delpher": "MMKB27:017807038:mpeg21:a00039",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -4032,7 +4375,37 @@
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1937-03-22",
      "rubriek": "uitslagen: V.V.V.—Bleijerheide 1—1",
-     "delpher": "MMGAVL01:000025747:mpeg21:a0007"
+     "delpher": "MMGAVL01:000025747:mpeg21:a0007",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1937-03-22",
+     "rubriek": "uitslagen: 1-1",
+     "delpher": "MMKB12:000172067:mpeg21:a00085",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1937-03-22",
+     "rubriek": "uitslagen: 1—1",
+     "delpher": "ddd:010934791:mpeg21:a0172",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Limburger",
+     "datum": "1937-03-22",
+     "rubriek": "uitslagen: 1—1",
+     "delpher": "MMKB23:001227068:mpeg21:a00110",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd"
@@ -4052,19 +4425,46 @@
      "naam": "Limburger Koerier",
      "datum": "1937-03-30",
      "rubriek": "2e klasse B: Helmondia en V.V.V. sleepten een kostbaar puntje binnen door een puntloos gelijk spel",
-     "delpher": "ddd:010362333:mpeg21:a0126"
+     "delpher": "ddd:010362333:mpeg21:a0126",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1937-03-30",
      "rubriek": "uitslagen: Helmondia—V.V.V. 0—0",
-     "delpher": "MMGAVL01:000025753:mpeg21:a0014"
+     "delpher": "MMGAVL01:000025753:mpeg21:a0014",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "De Volkskrant",
      "datum": "1937-03-30",
      "rubriek": "uitslagen: Helmondia-VVV 0-0",
-     "delpher": "MMKB12:000172073:mpeg21:a00111"
+     "delpher": "MMKB12:000172073:mpeg21:a00111",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1937-03-30",
+     "rubriek": "uitslagen: 0—0",
+     "delpher": "MMKB15:000881073:mpeg21:a00040",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1937-03-30",
+     "rubriek": "uitslagen: o—o",
+     "delpher": "MMKB27:017805014:mpeg21:a00109",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -4085,19 +4485,46 @@
      "naam": "Limburger Koerier",
      "datum": "1937-04-12",
      "rubriek": "2e klasse B: Picus won met 4—2 van V.V.V. in Venlo",
-     "delpher": "ddd:010362344:mpeg21:a0194"
+     "delpher": "ddd:010362344:mpeg21:a0194",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1937-04-12",
      "rubriek": "V.V.V.—Picus 2—4",
-     "delpher": "MMGAVL01:000025764:mpeg21:a0062"
+     "delpher": "MMGAVL01:000025764:mpeg21:a0062",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "De Volkskrant",
      "datum": "1937-04-12",
      "rubriek": "uitslagen: VVV—Picus 2-4",
-     "delpher": "MMKB12:000172084:mpeg21:a00084"
+     "delpher": "MMKB12:000172084:mpeg21:a00084",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1937-04-12",
+     "rubriek": "uitslagen: 2—4",
+     "delpher": "MMKB15:000876010:mpeg21:a00039",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1937-04-12",
+     "rubriek": "uitslagen: 2—4",
+     "delpher": "MMKB27:017805025:mpeg21:a00088",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd"
@@ -4117,13 +4544,37 @@
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1937-04-19",
      "rubriek": "V.V.V.—Wilhelmina 3—3",
-     "delpher": "MMGAVL01:000025770:mpeg21:a0075"
+     "delpher": "MMGAVL01:000025770:mpeg21:a0075",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Limburger Koerier",
      "datum": "1937-04-26",
      "rubriek": "eindstand 2e klasse B: V.V.V. 18 5 4 9 14 36—41",
-     "delpher": "ddd:011025816:mpeg21:a0190"
+     "delpher": "ddd:011025816:mpeg21:a0190",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1937-04-19",
+     "rubriek": "uitslagen: 3—3",
+     "delpher": "MMKB15:000876016:mpeg21:a00032",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1937-04-19",
+     "rubriek": "uitslagen: 3—3",
+     "delpher": "ddd:010237827:mpeg21:a0200",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -4144,7 +4595,10 @@
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1937-04-26",
      "rubriek": "Vriendschappelijk: V.V.V.—U.V.V. 2—1",
-     "delpher": "MMGAVL01:000025776:mpeg21:a0065"
+     "delpher": "MMGAVL01:000025776:mpeg21:a0065",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Haagsche Courant",
@@ -4171,7 +4625,11 @@
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1937-05-07",
      "rubriek": "Vriendschappelijk: V.V.V.—S.C.H. 2—2 (verslag)",
-     "delpher": "MMGAVL01:000025785:mpeg21:a0015"
+     "delpher": "MMGAVL01:000025785:mpeg21:a0015",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     },
     {
      "naam": "Nieuwe Venlosche Courant",
