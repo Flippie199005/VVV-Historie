@@ -31,7 +31,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 56 |
-| Bronnen die afwijken van de site | 247 |
+| Bronnen die afwijken van de site | 242 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -316,7 +316,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (247)
+## Bronnen die afwijken van de site (242)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -509,13 +509,8 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - ADO Den Haag: Wikipedia – VVV-Venlo in het seizoen 2009/10: 6.400 toeschouwers (site: 6.500)
 - Sparta Rotterdam - VVV: Wikipedia – VVV-Venlo in het seizoen 2009/10: 4.500 toeschouwers (site: 5.000)
 - VVV - NAC Breda: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Timisela, site Ferry de Regt
-- FC Groningen - VVV: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Van Kouwen, Nkume, site Alexander Emenike, Michael Timisela
-- ADO Den Haag - VVV: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Nkume, site Alexander Emenike
-- VVV - PSV: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Nkume, site Alexander Emenike
-- VVV - FC Twente: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Nkume, site Alexander Emenike
-- Roda JC Kerkrade - VVV: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Nkume, site Alexander Emenike
-- VVV - NEC: Wikipedia – VVV-Venlo in het seizoen 2009/10: 7.220 toeschouwers (site: 7.500); basis: Wikipedia noemt Boffin, De Regt, Nkume, site Kevin Begois, Sjors Verdellen, Alexander Emenike
-- RKC Waalwijk - VVV: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Nkume, site Alexander Emenike
+- FC Groningen - VVV: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Van Kouwen, site Michael Timisela
+- VVV - NEC: Wikipedia – VVV-Venlo in het seizoen 2009/10: 7.220 toeschouwers (site: 7.500); basis: Wikipedia noemt Boffin, De Regt, site Kevin Begois, Sjors Verdellen
 - Fortuna Sittard - VVV: Wikipedia – VVV-Venlo in het seizoen 2012/13: uitslag 2-0 (VVV thuis) (site: 0-2)
 - VVV - FC Utrecht: Wikipedia – VVV-Venlo in het seizoen 2012/13: doelpunt Wildschut in minuut 14 (site: 27); doelpunt Asare in minuut 41 (site: 43)
 - RKC Waalwijk - VVV: Wikipedia – VVV-Venlo in het seizoen 2012/13: 5.271 toeschouwers (site: 6.000)

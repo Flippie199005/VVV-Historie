@@ -1369,7 +1369,9 @@ _WPW = collections.defaultdict(list)
 for _w in _wiki.wedstrijden(): _WPW[_w['datum']].append(_w)
 _WPK = _wiki.kruistabellen()
 def _wp_naam(e):
-    if 'i' in e and isinstance(e['i'], int) and e['i'] < len(_d['players']): return _d['players'][e['i']]['n']
+    if 'i' in e and isinstance(e['i'], int) and e['i'] < len(_d['players']):
+        _pp = _d['players'][e['i']]
+        return _pp['n'] + ('|' + ' '.join(_pp['fn'].split()[1:]) if _pp.get('fn') else '')   # volledige naam ook proberen
     return e.get('p') or ''
 _WP = {}
 for _m in _d['matches']:

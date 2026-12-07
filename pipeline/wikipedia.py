@@ -189,6 +189,8 @@ def achternaam(s):
 
 
 def _zelfde_naam(a, b):
+    if '|' in (a or '') or '|' in (b or ''):   # meerdere namen (bijv. volledige naam): één treffer is genoeg
+        return any(_zelfde_naam(x, y) for x in (a or '').split('|') for y in (b or '').split('|'))
     a, b = achternaam(a), achternaam(b)
     if not a or not b: return False
     import difflib
@@ -209,7 +211,7 @@ def _vergelijk_goals(wiki, site, wie):
             if k is None: los.append(g[0])
             else: rest.remove(k)
         if los or rest:
-            v.append(f"doelpunten {wie}: {', '.join(g[0] for g in wiki)} (site: {', '.join(g[0] for g in site)})")
+            v.append(f"doelpunten {wie}: {', '.join(g[0] for g in wiki)} (site: {', '.join(g[0].split('|')[0] for g in site)})")
             return v, True
     # minuten per maker in volgorde vergelijken
     over = list(site)
@@ -255,5 +257,5 @@ def vergelijk(m, w, naam_van):
             mis = [n for n in w['opstelling'] if not any(_zelfde_naam(n, b) for b in basis)]
             extra = [b for b in basis if not any(_zelfde_naam(n, b) for n in w['opstelling'])]
             if mis or extra:
-                versch.append(f"basis: Wikipedia noemt {', '.join(mis) or '–'}, site {', '.join(extra) or '–'}")
+                versch.append(f"basis: Wikipedia noemt {', '.join(mis) or '–'}, site {', '.join(x.split('|')[0] for x in extra) or '–'}")
     return velden, versch

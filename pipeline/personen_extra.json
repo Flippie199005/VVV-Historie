@@ -1,7 +1,48 @@
 {
  "_uitleg": "Aanvullende persoonsgegevens per persoons-ID (uit personen_ids.tsv), vooral uit het beheerscherm (pipeline/beheer/wijzigingen.json, type persoon). Velden zoals in docs/DATAMODEL.md: fn (volledige naam), gp (geboorteplaats), dp (overlijdensplaats), l (land). build_data.py zet ze bij de speler of het clubmens met die ID; een veld dat al uit een andere bron komt wordt niet overschreven. 'bronnen' = [{naam, url?}], minstens twee; 'wijziging' = id in de wachtrij.",
  "personen": {
-  "ahmed-musa": {"gp": "Jos", "l": "Nigeria", "bronnen": [{"naam": "Wikipedia"}, {"naam": "Transfermarkt"}], "wijziging": "w0001"},
-  "ahmed-ammi": {"gp": "Temsamane", "dp": "Venlo", "l": "Marokko", "bronnen": [{"naam": "Wikipedia"}, {"naam": "Transfermarkt"}], "wijziging": "w0002"}
+  "ahmed-musa": {
+   "gp": "Jos",
+   "l": "Nigeria",
+   "bronnen": [
+    {
+     "naam": "Wikipedia"
+    },
+    {
+     "naam": "Transfermarkt"
+    }
+   ],
+   "wijziging": "w0001"
+  },
+  "ahmed-ammi": {
+   "gp": "Temsamane",
+   "dp": "Venlo",
+   "l": "Marokko",
+   "bronnen": [
+    {
+     "naam": "Wikipedia"
+    },
+    {
+     "naam": "Transfermarkt"
+    }
+   ],
+   "wijziging": "w0002"
+  },
+  "alexander-emenike": {
+   "fn": "Alexander Emenike Nkume",
+   "gp": "Enugu",
+   "l": "Nigeria",
+   "bronnen": [
+    {
+     "naam": "Wikipedia (Alex Emenike, eerder bekend als Alex Nkume)",
+     "url": "https://en.wikipedia.org/wiki/Alex_Emenike"
+    },
+    {
+     "naam": "worldfootball.net / statscrew (Alexander Emenike Nkume)",
+     "url": "https://www.statscrew.com/worldfootball/stats/p-emeniale001"
+    }
+   ],
+   "notitie": "speelde aanvankelijk als Alex Nkume"
+  }
  }
 }
