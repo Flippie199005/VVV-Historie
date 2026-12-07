@@ -7913,7 +7913,11 @@
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
-   }
+   },
+   "spelers": [
+    "Jan Klaassens"
+   ],
+   "spelers_notitie": "Eerste competitie Duel voor jan klaassen"
   },
   {
    "seizoen": "1948-1949",
