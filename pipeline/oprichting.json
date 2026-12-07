@@ -686,12 +686,6 @@
    "datum": "1928-01-07",
    "titel": "Huldiging oud-aanvoerder Tilmans",
    "urn": "MMGAVL01:000010006:mpeg21:a0011"
-  },
-  {
-   "id": "jb-1978",
-   "krant": "Jubileumboek 75 jaar V.V.V. '03",
-   "datum": "1978",
-   "titel": "Jubileumboek bij het 75-jarig bestaan van V.V.V. '03 (1978), met veel foto's; bronnen van de foto's staan er niet in"
   }
  ],
  "personen_notitie": "Leden, bestuurders en spelers uit de beginjaren en rond de jubilea, met hun rol voor zover de kranten die noemen. Periode = het jaar of de jaren waarin de bron de rol vermeldt, niet per se de volledige ambtstermijn. Namen zoals de bron ze schrijft.",
@@ -1317,5 +1311,13 @@
   "bronnen": [
    "jb-1978"
   ]
- }
+ },
+ "boeken": [
+  {
+   "id": "jb-1978",
+   "titel": "Jubileumboek 75 jaar V.V.V. '03",
+   "jaar": 1978,
+   "notitie": "Uitgegeven bij het 75-jarig bestaan; bevat veel foto's, zonder vermelding van de fotobronnen."
+  }
+ ]
 }

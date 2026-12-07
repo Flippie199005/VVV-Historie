@@ -1020,7 +1020,7 @@ if os.path.exists('oprichting.json'):
     _opr = json.load(open('oprichting.json', encoding='utf-8'))
     _opr.pop('_uitleg', None)
     for _b in _opr.get('bronnen', []):
-        _b['url'] = 'https://resolver.kb.nl/resolve?urn=' + _b['urn']
+        if _b.get('urn'): _b['url'] = 'https://resolver.kb.nl/resolve?urn=' + _b['urn']
     _d['oprichting'] = _opr
     print('oprichting:', len(_opr.get('oprichters', [])), 'oprichters,', len(_opr.get('jubilea', [])), 'jubilea,', len(_opr.get('bronnen', [])), 'bronnen')
 
