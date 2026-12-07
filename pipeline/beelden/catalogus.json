@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 1364,
+ "_hoogste_id_ooit": 1484,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -33718,6 +33718,3246 @@
     {
      "type": "seizoen",
      "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1365",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=YY4prpooZEM",
+   "datum": "2025-11-21",
+   "bijschrift": "Samenvatting (2 min. 58) van VVV-Venlo – Willem II (0-2), competitie, 21 november 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 22 november 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 178
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-11-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1366",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=04Fw3e0vUGQ",
+   "datum": "2026-03-20",
+   "bijschrift": "Samenvatting (2 min. 20) van FC Emmen – VVV-Venlo (2-2), competitie, 20 maart 2026.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 22 maart 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 140
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-03-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1367",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=FW2kru8395M",
+   "datum": "2017-05-05",
+   "bijschrift": "Samenvatting (5 min. 51) van Telstar – VVV-Venlo (1-2), competitie, 5 mei 2017.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 5 mei 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 351
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-05-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b1368",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=SJWNDOGRQL0",
+   "datum": "2026-04-11",
+   "bijschrift": "Samenvatting (4 min. 36) van VVV-Venlo – De Graafschap (3-3), competitie, 11 april 2026.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 13 april 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 276
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-04-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1369",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=LqubLEUKALk",
+   "datum": "2011-05-19",
+   "bijschrift": "Samenvatting (1 min. 48) van FC Volendam – VVV-Venlo (1-2), nacompetitie, 19 mei 2011.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 19 mei 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 108
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-05-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b1370",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=7zxt2lfy4CU",
+   "datum": "2017-02-17",
+   "bijschrift": "Samenvatting (6 min. 27) van FC Volendam – VVV-Venlo (0-1), competitie, 17 februari 2017.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 21 februari 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 387
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-02-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b1371",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=bEcRlj4nFfY",
+   "datum": "2011-05-22",
+   "bijschrift": "Samenvatting (1 min. 29) van VVV-Venlo – FC Volendam (2-0), nacompetitie, 22 mei 2011.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 22 mei 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 89
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-05-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b1372",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=BLbbCryj7jo",
+   "datum": "2025-09-13",
+   "bijschrift": "Samenvatting (3 min. 02) van VVV-Venlo – Helmond Sport (2-1), competitie, 13 september 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 13 september 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 182
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-09-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1373",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=m22SN6IO324",
+   "datum": "2026-04-24",
+   "bijschrift": "Samenvatting (3 min. 36) van VVV-Venlo – Almere City FC (3-1), competitie, 24 april 2026.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 25 april 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 216
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-04-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1374",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=MhOWC-DwTvo",
+   "datum": "2017-04-17",
+   "bijschrift": "Samenvatting (6 min. 14) van VVV-Venlo – FC Emmen (0-0), competitie, 17 april 2017.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 17 april 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 374
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-04-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b1375",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=QvMTER-Roes",
+   "datum": "2017-02-10",
+   "bijschrift": "Samenvatting (6 min. 13) van VVV-Venlo – Helmond Sport (7-0), competitie, 10 februari 2017.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 14 februari 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 373
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-02-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b1376",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=lFbpBvPsK9s",
+   "datum": "2025-04-13",
+   "bijschrift": "Samenvatting (3 min. 32) van VVV-Venlo – Helmond Sport (4-1), competitie, 13 april 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 14 april 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 212
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-04-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1377",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=SslAwi-37mk",
+   "datum": "2021-10-29",
+   "bijschrift": "Samenvatting (3 min. 05) van FC Emmen – VVV-Venlo (1-0), competitie, 29 oktober 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 2 november 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 185
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-10-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1378",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=KZ-nOJ6LVj0",
+   "datum": "2026-03-17",
+   "bijschrift": "Samenvatting (2 min. 24) van VVV-Venlo – Jong Ajax (0-1), competitie, 17 maart 2026.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 17 maart 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 144
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-03-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1379",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=gE4_LWgM3zA",
+   "datum": "2021-10-09",
+   "bijschrift": "Samenvatting (2 min. 12) van VVV-Venlo – MVV Maastricht (2-0), competitie, 9 oktober 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 11 oktober 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 132
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-10-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1380",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=-EyzcjeS_iY",
+   "datum": "2012-05-17",
+   "bijschrift": "Samenvatting (1 min. 32) van Helmond Sport – VVV-Venlo (1-2), nacompetitie, 17 mei 2012.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 17 mei 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 92
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-05-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b1381",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=MkF2WC7lwaE",
+   "datum": "2026-01-23",
+   "bijschrift": "Samenvatting (4 min. 07) van Willem II – VVV-Venlo (2-1), competitie, 23 januari 2026.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 26 januari 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 247
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-01-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1382",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=LGmkCCorsWI",
+   "datum": "2021-09-10",
+   "bijschrift": "Samenvatting (2 min. 08) van VVV-Venlo – FC Den Bosch (2-1), competitie, 10 september 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 14 september 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 128
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-09-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1383",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=LhXnvWYMkW4",
+   "datum": "2016-12-16",
+   "bijschrift": "Samenvatting (5 min. 23) van VVV-Venlo – FC Eindhoven (1-0), competitie, 16 december 2016.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 20 december 2016)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 323
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2016-12-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b1384",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Okq7BZNZYdo",
+   "datum": "2026-02-02",
+   "bijschrift": "Samenvatting (3 min. 13) van Jong FC Utrecht – VVV-Venlo (2-2), competitie, 2 februari 2026.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 2 februari 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 193
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-02-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1385",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=abFkcCiiYZc",
+   "datum": "2022-01-30",
+   "bijschrift": "Samenvatting (3 min. 00) van VVV-Venlo – FC Dordrecht (4-2), competitie, 30 januari 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 31 januari 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 180
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-01-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1386",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=hBeFwN0k_O8",
+   "datum": "2012-05-20",
+   "bijschrift": "Samenvatting (1 min. 47) van VVV-Venlo – Helmond Sport (2-2), nacompetitie, 20 mei 2012.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 20 mei 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 107
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-05-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b1387",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=xAK0ddSPNh4",
+   "datum": "2021-09-24",
+   "bijschrift": "Samenvatting (2 min. 04) van VVV-Venlo – Helmond Sport (1-0), competitie, 24 september 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 27 september 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 124
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-09-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1388",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=vYCSb-eIwtk",
+   "datum": "2026-04-06",
+   "bijschrift": "Samenvatting (3 min. 16) van Jong PSV – VVV-Venlo (1-0), competitie, 6 april 2026.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 6 april 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 196
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-04-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1389",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=qG_tCPBoYLk",
+   "datum": "2022-10-14",
+   "bijschrift": "Samenvatting (2 min. 42) van VVV-Venlo – FC Dordrecht (0-1), competitie, 14 oktober 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 14 oktober 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 162
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-10-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1390",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=2tRm_iDWTag",
+   "datum": "2023-08-25",
+   "bijschrift": "Samenvatting (2 min. 04) van VVV-Venlo – Jong FC Utrecht (4-1), competitie, 25 augustus 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 28 augustus 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 124
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-08-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1391",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=i8oKQdKfUnM",
+   "datum": "2025-03-07",
+   "bijschrift": "Samenvatting (2 min. 58) van VVV-Venlo – Jong Ajax (1-0), competitie, 7 maart 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 7 maart 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 178
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-03-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1392",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=qc7aYSOfmG0",
+   "datum": "2023-05-30",
+   "bijschrift": "Samenvatting (2 min. 58) van VVV-Venlo – Almere City FC (1-1), nacompetitie, 30 mei 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 31 mei 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 178
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-05-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1393",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ghc8F2az6ng",
+   "datum": "2023-05-05",
+   "bijschrift": "Samenvatting (2 min. 59) van Helmond Sport – VVV-Venlo (1-1), competitie, 5 mei 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 8 mei 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 179
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-05-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1394",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6zCnyxNRaXU",
+   "datum": "2021-08-21",
+   "bijschrift": "Samenvatting (3 min. 00) van VVV-Venlo – Almere City FC (2-1), competitie, 21 augustus 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 24 augustus 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 180
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-08-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1395",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=1wyk87pw408",
+   "datum": "2023-09-15",
+   "bijschrift": "Samenvatting (2 min. 49) van VVV-Venlo – NAC Breda (3-1), competitie, 15 september 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 17 september 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 169
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-09-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1396",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Lbl20XOrLNs",
+   "datum": "2017-01-27",
+   "bijschrift": "Samenvatting (4 min. 34) van TOP Oss – VVV-Venlo (0-3), competitie, 27 januari 2017.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 30 januari 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 274
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-01-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b1397",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Bg1P-3h1c98",
+   "datum": "2022-01-09",
+   "bijschrift": "Samenvatting (3 min. 04) van De Graafschap – VVV-Venlo (1-2), competitie, 9 januari 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 11 januari 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 184
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-01-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1398",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=pRsTdB6Uzq8",
+   "datum": "2017-04-07",
+   "bijschrift": "Samenvatting (7 min. 45) van VVV-Venlo – Almere City FC (3-2), competitie, 7 april 2017.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 10 april 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 465
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-04-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b1399",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=j8Zx3OPlp38",
+   "datum": "2022-08-21",
+   "bijschrift": "Samenvatting (2 min. 08) van VVV-Venlo – PEC Zwolle (0-4), competitie, 21 augustus 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 22 augustus 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 128
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-08-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1400",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Gw9ZPVtkkEM",
+   "datum": "2022-05-06",
+   "bijschrift": "Samenvatting (1 min. 44) van Jong FC Utrecht – VVV-Venlo (2-3), competitie, 6 mei 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 7 mei 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 104
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-05-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1401",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ijrCvP8rlVg",
+   "datum": "2017-04-28",
+   "bijschrift": "Samenvatting (5 min. 53) van VVV-Venlo – Jong Ajax (1-4), competitie, 28 april 2017.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 28 april 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 353
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-04-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b1402",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=AY50PgpolVo",
+   "datum": "2024-03-08",
+   "bijschrift": "Samenvatting (2 min. 09) van VVV-Venlo – FC Emmen (2-0), competitie, 8 maart 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 8 maart 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 129
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-03-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1403",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=-RrYzgcgTHs",
+   "datum": "2022-08-26",
+   "bijschrift": "Samenvatting (2 min. 05) van TOP Oss – VVV-Venlo (1-2), competitie, 26 augustus 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 30 augustus 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 125
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-08-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1404",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=4xZaFjW_rZ0",
+   "datum": "2025-11-28",
+   "bijschrift": "Samenvatting (4 min. 31) van VVV-Venlo – ADO Den Haag (0-3), competitie, 28 november 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 1 december 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 271
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-11-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1405",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=3S5kSGwtg54",
+   "datum": "2025-12-05",
+   "bijschrift": "Samenvatting (2 min. 05) van RKC Waalwijk – VVV-Venlo (1-2), competitie, 5 december 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 8 december 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 125
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-12-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1406",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=5JEfz7Fj6os",
+   "datum": "2023-10-06",
+   "bijschrift": "Samenvatting (2 min. 10) van Jong Ajax – VVV-Venlo (3-0), competitie, 6 oktober 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 6 oktober 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 130
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-10-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1407",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=FSyS3kn9GMg",
+   "datum": "2023-12-22",
+   "bijschrift": "Samenvatting (3 min. 03) van VVV-Venlo – Telstar (2-1), competitie, 22 december 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 23 december 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 183
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-12-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1408",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=eLbBe0657jQ",
+   "datum": "2024-03-23",
+   "bijschrift": "Samenvatting (2 min. 31) van Willem II – VVV-Venlo (2-0), competitie, 23 maart 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 23 maart 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 151
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-03-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1409",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=87ACGD1iUxQ",
+   "datum": "2022-09-23",
+   "bijschrift": "Samenvatting (2 min. 01) van VVV-Venlo – Telstar (1-1), competitie, 23 september 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 23 september 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 121
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-09-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1410",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=RRCl_gLr7jc",
+   "datum": "2023-05-19",
+   "bijschrift": "Samenvatting (2 min. 36) van Jong FC Utrecht – VVV-Venlo (1-1), competitie, 19 mei 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 19 mei 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 156
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-05-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1411",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=zHfIJw-f1qU",
+   "datum": "2023-01-06",
+   "bijschrift": "Samenvatting (2 min. 38) van VVV-Venlo – Helmond Sport (1-1), competitie, 6 januari 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 6 januari 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 158
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-01-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1412",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9ag_ERF4f_Q",
+   "datum": "2022-12-16",
+   "bijschrift": "Samenvatting (2 min. 55) van FC Eindhoven – VVV-Venlo (0-2), competitie, 16 december 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 16 december 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 175
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-12-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1413",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=3ZeM68lf3w0",
+   "datum": "2025-08-31",
+   "bijschrift": "Samenvatting (4 min. 15) van SC Cambuur – VVV-Venlo (3-1), competitie, 31 augustus 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 31 augustus 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 255
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-08-31"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1414",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=jqfwbFaj2ts",
+   "datum": "2023-01-20",
+   "bijschrift": "Samenvatting (3 min. 05) van PEC Zwolle – VVV-Venlo (2-0), competitie, 20 januari 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 23 januari 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 185
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-01-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1415",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=4m_jynduzFk",
+   "datum": "2023-09-22",
+   "bijschrift": "Samenvatting (2 min. 11) van Jong PSV – VVV-Venlo (0-0), competitie, 22 september 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 25 september 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 131
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-09-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1416",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=FUTEyClZEqA",
+   "datum": "2021-12-03",
+   "bijschrift": "Samenvatting (3 min. 05) van Telstar – VVV-Venlo (1-3), competitie, 3 december 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 7 december 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 185
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-12-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1417",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=RuuIEB_EsuA",
+   "datum": "2022-01-14",
+   "bijschrift": "Samenvatting (2 min. 10) van VVV-Venlo – Jong PSV (1-4), competitie, 14 januari 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 18 januari 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 130
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-01-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1418",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=EJ1rnd95nX0",
+   "datum": "2022-03-19",
+   "bijschrift": "Samenvatting (3 min. 05) van VVV-Venlo – FC Emmen (0-2), competitie, 19 maart 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 21 maart 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 185
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-03-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1419",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=AExEQVF5gac",
+   "datum": "2024-08-10",
+   "bijschrift": "Samenvatting (2 min. 46) van ADO Den Haag – VVV-Venlo (1-1), competitie, 10 augustus 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 12 augustus 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 166
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-08-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1420",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=z3TmO8izph4",
+   "datum": "2023-04-21",
+   "bijschrift": "Samenvatting (2 min. 46) van Telstar – VVV-Venlo (1-0), competitie, 21 april 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 24 april 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 166
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-04-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1421",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=8mrSZc_-F-Y",
+   "datum": "2022-10-24",
+   "bijschrift": "Samenvatting (2 min. 12) van Jong Ajax – VVV-Venlo (1-1), competitie, 24 oktober 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 24 oktober 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 132
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-10-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1422",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Y5fO9fxAJOM",
+   "datum": "2022-10-07",
+   "bijschrift": "Samenvatting (3 min. 00) van Roda JC Kerkrade – VVV-Venlo (4-1), competitie, 7 oktober 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 7 oktober 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 180
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-10-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1423",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=WOnlEifStUA",
+   "datum": "2023-08-18",
+   "bijschrift": "Samenvatting (3 min. 02) van FC Emmen – VVV-Venlo (2-2), competitie, 18 augustus 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 21 augustus 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 182
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-08-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1424",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=MYLaUuM1NqQ",
+   "datum": "2022-03-04",
+   "bijschrift": "Samenvatting (3 min. 00) van VVV-Venlo – FC Volendam (0-0), competitie, 4 maart 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 8 maart 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 180
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-03-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1425",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=I2acutxoyGQ",
+   "datum": "2022-02-25",
+   "bijschrift": "Samenvatting (2 min. 07) van Almere City FC – VVV-Venlo (0-1), competitie, 25 februari 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 28 februari 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 127
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-02-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1426",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=gLcD7Xza1mY",
+   "datum": "2012-05-13",
+   "bijschrift": "Samenvatting (1 min. 49) van VVV-Venlo – SC Cambuur (4-3), nacompetitie, 13 mei 2012.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 13 mei 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 109
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-05-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b1427",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=AIwOGzESlbk",
+   "datum": "2022-03-11",
+   "bijschrift": "Samenvatting (2 min. 14) van FC Eindhoven – VVV-Venlo (4-0), competitie, 11 maart 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 12 maart 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 134
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-03-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1428",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ZS1j1aS2Z4w",
+   "datum": "2023-02-24",
+   "bijschrift": "Samenvatting (2 min. 38) van VVV-Venlo – TOP Oss (0-1), competitie, 24 februari 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 27 februari 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 158
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-02-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1429",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=e6kIzQdEKAg",
+   "datum": "2023-01-27",
+   "bijschrift": "Samenvatting (3 min. 01) van VVV-Venlo – ADO Den Haag (0-0), competitie, 27 januari 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 30 januari 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 181
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-01-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1430",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=vVgPWEOvLCA",
+   "datum": "2017-03-06",
+   "bijschrift": "Samenvatting (4 min. 49) van Jong FC Utrecht – VVV-Venlo (0-0), competitie, 6 maart 2017.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 7 maart 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 289
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-03-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b1431",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=YAaDOWSCyhM",
+   "datum": "2017-03-10",
+   "bijschrift": "Samenvatting (7 min. 04) van VVV-Venlo – Fortuna Sittard (4-1), competitie, 10 maart 2017.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 11 maart 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 424
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-03-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b1432",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=k1iHzfDV1tQ",
+   "datum": "2022-03-26",
+   "bijschrift": "Samenvatting (2 min. 10) van FC Den Bosch – VVV-Venlo (0-0), competitie, 26 maart 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 28 maart 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 130
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-03-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1433",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=4vGNu6YBDgQ",
+   "datum": "2022-04-15",
+   "bijschrift": "Samenvatting (2 min. 17) van VVV-Venlo – Telstar (3-2), competitie, 15 april 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 19 april 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 137
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-04-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1434",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=itCH-qYJasI",
+   "datum": "2023-05-12",
+   "bijschrift": "Samenvatting (3 min. 04) van VVV-Venlo – De Graafschap (2-1), competitie, 12 mei 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 12 mei 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 184
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-05-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1435",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=tUf8KEFFPZE",
+   "datum": "2017-03-13",
+   "bijschrift": "Samenvatting (6 min. 23) van FC Den Bosch – VVV-Venlo (0-2), competitie, 13 maart 2017.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 14 maart 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 383
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-03-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b1436",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=dSHGAVqucI4",
+   "datum": "2022-12-11",
+   "bijschrift": "Samenvatting (3 min. 03) van VVV-Venlo – MVV Maastricht (2-1), competitie, 11 december 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 12 december 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 183
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-12-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1437",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=AGfbbfSxRH4",
+   "datum": "2021-11-26",
+   "bijschrift": "Samenvatting (2 min. 39) van Roda JC Kerkrade – VVV-Venlo (0-0), competitie, 26 november 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 30 november 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 159
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-11-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1438",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=_4-f9iBA7y0",
+   "datum": "2023-04-14",
+   "bijschrift": "Samenvatting (2 min. 10) van VVV-Venlo – FC Eindhoven (2-2), competitie, 14 april 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 17 april 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 130
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-04-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1439",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=A8vVg8EGBXg",
+   "datum": "2023-03-19",
+   "bijschrift": "Samenvatting (2 min. 02) van VVV-Venlo – Roda JC Kerkrade (1-1), competitie, 19 maart 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 19 maart 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 122
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-03-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1440",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=s7DQQ7aF4Xo",
+   "datum": "2021-10-01",
+   "bijschrift": "Samenvatting (1 min. 29) van Jong PSV – VVV-Venlo (2-1), competitie, 1 oktober 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 2 oktober 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 89
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-10-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1441",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9H4kD1j15fc",
+   "datum": "2023-10-27",
+   "bijschrift": "Samenvatting (2 min. 17) van ADO Den Haag – VVV-Venlo (2-2), competitie, 27 oktober 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 30 oktober 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 137
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-10-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1442",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=eRGMLchsjBM",
+   "datum": "2024-12-06",
+   "bijschrift": "Samenvatting (2 min. 08) van VVV-Venlo – TOP Oss (0-0), competitie, 6 december 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 9 december 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 128
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-12-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1443",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=AJ8bAiivp5w",
+   "datum": "2025-02-28",
+   "bijschrift": "Samenvatting (3 min. 35) van SC Cambuur – VVV-Venlo (5-0), competitie, 28 februari 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 3 maart 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 215
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-02-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1444",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=-m99Vv9jBio",
+   "datum": "2022-03-14",
+   "bijschrift": "Samenvatting (2 min. 05) van Helmond Sport – VVV-Venlo (0-3), competitie, 14 maart 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 15 maart 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 125
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-03-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1445",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=bXVQ3kKJFmo",
+   "datum": "2025-03-14",
+   "bijschrift": "Samenvatting (2 min. 15) van FC Dordrecht – VVV-Venlo (4-0), competitie, 14 maart 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 16 maart 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 135
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-03-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1446",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=uyHFw8QqC3M",
+   "datum": "2025-02-09",
+   "bijschrift": "Samenvatting (4 min. 08) van VVV-Venlo – MVV Maastricht (0-0), competitie, 9 februari 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 10 februari 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 248
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-02-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1447",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=nKAXam2Hw_k",
+   "datum": "2023-03-10",
+   "bijschrift": "Samenvatting (3 min. 00) van VVV-Venlo – FC Den Bosch (4-0), competitie, 10 maart 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 10 maart 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 180
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-03-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1448",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=3CV6NOJgpa0",
+   "datum": "2022-09-02",
+   "bijschrift": "Samenvatting (2 min. 19) van VVV-Venlo – Jong FC Utrecht (2-1), competitie, 2 september 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 6 september 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 139
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-09-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b1449",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=-mGyfYCgp4E",
+   "datum": "2023-09-01",
+   "bijschrift": "Samenvatting (1 min. 57) van VVV-Venlo – De Graafschap (2-0), competitie, 1 september 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 3 september 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 117
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-09-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1450",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=TlABxdLsJV0",
+   "datum": "2024-01-15",
+   "bijschrift": "Samenvatting (3 min. 04) van Jong FC Utrecht – VVV-Venlo (0-0), competitie, 15 januari 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 15 januari 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 184
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-01-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1451",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=82HeBgObtg0",
+   "datum": "2021-12-17",
+   "bijschrift": "Samenvatting (3 min. 01) van VVV-Venlo – TOP Oss (2-3), competitie, 17 december 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 21 december 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 181
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-12-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1452",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=GyXKGsyZdlg",
+   "datum": "2024-05-03",
+   "bijschrift": "Samenvatting (2 min. 13) van VVV-Venlo – Jong Ajax (2-0), competitie, 3 mei 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 3 mei 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 133
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-05-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1453",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=g_Nrtb-hE6I",
+   "datum": "2024-11-22",
+   "bijschrift": "Samenvatting (6 min. 10) van VVV-Venlo – FC Emmen (0-2), competitie, 22 november 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 22 november 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 370
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-11-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1454",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=z1jBGcdNjx0",
+   "datum": "2022-01-21",
+   "bijschrift": "Samenvatting (2 min. 10) van Jong AZ – VVV-Venlo (2-0), competitie, 21 januari 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 24 januari 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 130
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-01-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b1455",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=DcGUNW9bgrA",
+   "datum": "2025-04-04",
+   "bijschrift": "Samenvatting (3 min. 07) van TOP Oss – VVV-Venlo (2-1), competitie, 4 april 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 7 april 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 187
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-04-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1456",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=hzDcSr-IoJY",
+   "datum": "2024-02-02",
+   "bijschrift": "Samenvatting (2 min. 10) van VVV-Venlo – Jong PSV (3-2), competitie, 2 februari 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 5 februari 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 130
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-02-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1457",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=d5lCxKnS2ds",
+   "datum": "2025-02-03",
+   "bijschrift": "Samenvatting (4 min. 04) van Jong AZ – VVV-Venlo (3-0), competitie, 3 februari 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 3 februari 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 244
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-02-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1458",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=rFC8T_bZm14",
+   "datum": "2023-11-10",
+   "bijschrift": "Samenvatting (1 min. 57) van FC Eindhoven – VVV-Venlo (0-2), competitie, 10 november 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 12 november 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 117
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-11-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1459",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=A2P77VRqoZY",
+   "datum": "2023-10-01",
+   "bijschrift": "Samenvatting (1 min. 54) van VVV-Venlo – Helmond Sport (0-4), competitie, 1 oktober 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 2 oktober 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 114
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-10-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1460",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=zj4E-_sOghw",
+   "datum": "2024-04-22",
+   "bijschrift": "Samenvatting (2 min. 15) van Jong AZ – VVV-Venlo (2-1), competitie, 22 april 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 22 april 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 135
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-04-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1461",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=_HRBzDu6lkg",
+   "datum": "2025-01-27",
+   "bijschrift": "Samenvatting (2 min. 44) van Jong PSV – VVV-Venlo (1-2), competitie, 27 januari 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 27 januari 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 164
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-01-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1462",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Wz7xRhCOVrA",
+   "datum": "2025-04-01",
+   "bijschrift": "Samenvatting (3 min. 37) van Jong FC Utrecht – VVV-Venlo (0-0), competitie, 1 april 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 1 april 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 217
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-04-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1463",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6Czb4jNzHl0",
+   "datum": "2023-12-08",
+   "bijschrift": "Samenvatting (2 min. 53) van VVV-Venlo – FC Dordrecht (3-1), competitie, 8 december 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 11 december 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 173
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-12-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1464",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=SQCJ-fVD1ZA",
+   "datum": "2025-04-18",
+   "bijschrift": "Samenvatting (3 min. 16) van FC Den Bosch – VVV-Venlo (0-0), competitie, 18 april 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 20 april 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 196
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-04-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1465",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=VNRNKhiSkHE",
+   "datum": "2024-10-18",
+   "bijschrift": "Samenvatting (3 min. 56) van VVV-Venlo – FC Dordrecht (2-3), competitie, 18 oktober 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 18 oktober 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 236
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-10-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1466",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9ihAov8_bdk",
+   "datum": "2023-12-15",
+   "bijschrift": "Samenvatting (2 min. 30) van TOP Oss – VVV-Venlo (2-1), competitie, 15 december 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 15 december 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 150
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-12-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1467",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=P8nQHwuayUk",
+   "datum": "2024-02-23",
+   "bijschrift": "Samenvatting (2 min. 59) van VVV-Venlo – FC Eindhoven (2-2), competitie, 23 februari 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 26 februari 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 179
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-02-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1468",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=OGx8Af-Khlk",
+   "datum": "2024-04-26",
+   "bijschrift": "Samenvatting (3 min. 05) van VVV-Venlo – FC Den Bosch (2-3), competitie, 26 april 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 29 april 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 185
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-04-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1469",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=JOCK5-ltSSo",
+   "datum": "2024-09-16",
+   "bijschrift": "Samenvatting (3 min. 43) van Excelsior – VVV-Venlo (4-0), competitie, 16 september 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 17 september 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 223
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-09-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1470",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Jy3xDdJJBhQ",
+   "datum": "2024-04-07",
+   "bijschrift": "Samenvatting (2 min. 32) van Roda JC Kerkrade – VVV-Venlo (2-1), competitie, 7 april 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 8 april 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 152
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-04-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1471",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=SEzeyGPMr6g",
+   "datum": "2024-02-16",
+   "bijschrift": "Samenvatting (2 min. 14) van FC Dordrecht – VVV-Venlo (1-0), competitie, 16 februari 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 19 februari 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 134
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-02-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1472",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Elc9a8DaqMI",
+   "datum": "2025-05-09",
+   "bijschrift": "Samenvatting (4 min. 16) van VVV-Venlo – ADO Den Haag (2-7), competitie, 9 mei 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 9 mei 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 256
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-05-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1473",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=J2WqwpU5zfk",
+   "datum": "2023-12-01",
+   "bijschrift": "Samenvatting (2 min. 10) van FC Groningen – VVV-Venlo (2-1), competitie, 1 december 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 4 december 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 130
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-12-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1474",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=3qJTlyf-ClQ",
+   "datum": "2024-05-10",
+   "bijschrift": "Samenvatting (2 min. 44) van MVV Maastricht – VVV-Venlo (2-0), competitie, 10 mei 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 10 mei 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 164
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-05-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1475",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=NBDoAEK2Brk",
+   "datum": "2024-09-13",
+   "bijschrift": "Samenvatting (5 min. 53) van VVV-Venlo – Jong FC Utrecht (3-2), competitie, 13 september 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 13 september 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 353
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-09-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1476",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=8lCXUdH1hBA",
+   "datum": "2024-11-01",
+   "bijschrift": "Samenvatting (3 min. 13) van Jong Ajax – VVV-Venlo (0-1), competitie, 1 november 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 4 november 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 193
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-11-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1477",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=AFaSt4l-Jx0",
+   "datum": "2023-08-13",
+   "bijschrift": "Samenvatting (2 min. 54) van VVV-Venlo – MVV Maastricht (1-3), competitie, 13 augustus 2023.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 14 augustus 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 174
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-08-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b1478",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=I3zDZGvc3tc",
+   "datum": "2024-10-04",
+   "bijschrift": "Samenvatting (2 min. 02) van VVV-Venlo – SC Cambuur (0-1), competitie, 4 oktober 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 4 oktober 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 122
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-10-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1479",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ZA6OnnaRI3U",
+   "datum": "2024-12-13",
+   "bijschrift": "Samenvatting (3 min. 23) van FC Eindhoven – VVV-Venlo (1-3), competitie, 13 december 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 13 december 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 203
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-12-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1480",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=30ghIAesfxg",
+   "datum": "2025-02-22",
+   "bijschrift": "Samenvatting (4 min. 09) van VVV-Venlo – FC Volendam (1-3), competitie, 22 februari 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 24 februari 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 249
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-02-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1481",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=dLSS6mIlfvA",
+   "datum": "2024-10-25",
+   "bijschrift": "Samenvatting (4 min. 24) van VVV-Venlo – FC Den Bosch (1-2), competitie, 25 oktober 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 27 oktober 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 264
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-10-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1482",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6rSIUDhBO_w",
+   "datum": "2024-09-20",
+   "bijschrift": "Samenvatting (3 min. 57) van VVV-Venlo – Jong PSV (0-2), competitie, 20 september 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 23 september 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 237
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-09-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1483",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=BXD5xDKuThs",
+   "datum": "2024-08-30",
+   "bijschrift": "Samenvatting (4 min. 10) van Helmond Sport – VVV-Venlo (3-0), competitie, 30 augustus 2024.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 2 september 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 250
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-08-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b1484",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=C0nyPe67ILc",
+   "datum": "2025-09-16",
+   "bijschrift": "Samenvatting (3 min. 07) van TOP Oss – VVV-Venlo (2-1), competitie, 16 september 2025.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 16 september 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 187
+   },
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "samenvatting",
+    "Keuken Kampioen Divisie"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-09-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
     }
    ]
   }
