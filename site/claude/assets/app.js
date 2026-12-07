@@ -178,15 +178,31 @@ function runFilter(id){const cfg=REG[id],st=FS[id];if(!cfg||!document.getElement
   for(const f of cfg.facets)facetFill(id+'-'+f.key,cfg.items,pass,f.key,f.opts(),st[f.key]||'');
   const rows=cfg.items.filter(x=>pass(x,null));cfg._rows=rows;$('#'+id+'-res').innerHTML=fixLinks(cfg.render(rows,st._lim,id));}
 const qMatch=q=>{q=q.trim().toLowerCase();return m=>m.o.toLowerCase().includes(q)||m.n.toLowerCase().includes(q)||m.d.includes(q)||fds(m.d).toLowerCase().includes(q)||(m.lu||[]).some(l=>P[l[0]].n.toLowerCase().includes(q))||(m.ev||[]).some(e=>(e.p||'').toLowerCase().includes(q))};
-const matchPreds={s:(m,v)=>m.s===v,c:(m,v)=>v==='O'?m.cnt:v==='A'?!!m.am:(m.c===v&&!m.am),h:(m,v)=>String(m.h)===v,r:(m,v)=>m.res===v,o:(m,v)=>m.o===v,tr:(m,v)=>m.tr===v,q:(m,v)=>qMatch(v)(m)};
+/* bronnen per wedstrijd (data.json → bronnenlijst / broncontrole); regel: twee onafhankelijke bronnen, amateurtijd één */
+const bcU=m=>(m.broncontrole||{}).uitslag||0;const bcV=m=>(m.broncontrole||{}).verschillen||0;
+function bronnenPanel(m){const L=m.bronnenlijst||[];if(!L.length)return '';const bc=m.broncontrole||{};const am=!!m.am;
+  const n=k=>bc[k]||0;const nodig=am?1:2;
+  const chip=(k,l)=>{if(!(k in bc)&&!(k==='uitslag'))return '';const v=n(k);const ok=v>=nodig;return `<li class="bcchip ${ok?'ok':v?'half':'geen'}"><span aria-hidden="true">${ok?'✓':v?'!':'–'}</span> ${l}: ${v?`${v} bron${v>1?'nen':''}`:'geen telling'}</li>`};
+  const veld=L.flatMap(b=>b.verschillen||[]).length;
+  const naam=b=>{const l=b.link||'';if(/^beeld:/.test(l))return `<button type="button" class="linkbtn" data-beeld="${esc(l.slice(6))}">${esc(b.naam)}</button>`;
+    return /^https?:/.test(l)?`<a href="${esc(l)}" rel="noopener" target="_blank">${esc(b.naam)} ↗</a>`:esc(b.naam)};
+  const alleen=(bc.alleen_clubarchief||[]);
+  return `<div class="panel bronnen"><h2>Bronnen</h2>
+  <ul class="bcchips">${chip('uitslag','Uitslag')}${chip('doelpunten','Doelpunten')}${chip('opstelling','Opstelling')}</ul>
+  ${veld?`<div class="bcverschil"><h3>Verschillen tussen bronnen</h3><ul>${L.filter(b=>(b.verschillen||[]).length).map(b=>b.verschillen.map(v=>`<li><b>${esc(b.naam)}:</b> ${esc(v)}</li>`).join('')).join('')}</ul><p class="small muted">Tussen haakjes staat wat deze site nu toont.</p></div>`:''}
+  <ul class="bronlijst">${L.map(b=>`<li><span class="bnaam">${naam(b)}</span>${(b.velden||[]).length?`<span class="small muted"> · ${esc(b.velden.join(', '))}</span>`:''}${b.notitie?`<br><span class="small">${esc(b.notitie)}</span>`:''}</li>`).join('')}</ul>
+  ${alleen.length?`<p class="small muted">Nog alleen uit het clubarchief: ${esc(alleen.join(', '))}. Een tweede bron wordt nog gezocht.</p>`:''}
+  <p class="small muted">${am?'Amateurtijd: één bron is genoeg.':'Een gegeven telt als bevestigd bij twee onafhankelijke bronnen.'}</p></div>`}
+const matchPreds={bc:(m,v)=>v==='v'?bcV(m)>0:v==='1'?bcU(m)<2:v==='2'?bcU(m)>=2:true,s:(m,v)=>m.s===v,c:(m,v)=>v==='O'?m.cnt:v==='A'?!!m.am:(m.c===v&&!m.am),h:(m,v)=>String(m.h)===v,r:(m,v)=>m.res===v,o:(m,v)=>m.o===v,tr:(m,v)=>m.tr===v,q:(m,v)=>qMatch(v)(m)};
 const F={
   c:items=>({key:'c',label:'Soort',opts:()=>[['','Alle soorten'],['O','Alle officiële (betaald voetbal)',m=>m.cnt],...(items.some(m=>m.am)?[['A','Amateurduels',m=>m.am]]:[]),...['C','B','P','E','V','X'].filter(k=>items.some(m=>m.c===k&&!m.am)).map(k=>[k,D.types[k],m=>m.c===k&&!m.am])]}),
   h:()=>({key:'h',label:'Thuis/uit',opts:()=>[['','Thuis en uit'],['1','Thuis',m=>m.h],['0','Uit',m=>!m.h]]}),
+  bc:()=>({key:'bc',label:'Bronnen',opts:()=>[['','Alle wedstrijden'],['v','Met verschillen tussen bronnen',m=>bcV(m)>0],['1','Uitslag nog niet door twee bronnen bevestigd',m=>bcU(m)<2],['2','Uitslag door twee of meer bronnen bevestigd',m=>bcU(m)>=2]]}),
   r:()=>({key:'r',label:'Resultaat',opts:()=>[['','Alle resultaten'],['W','Winst',m=>m.res==='W'],['G','Gelijk',m=>m.res==='G'],['V','Verlies',m=>m.res==='V']]}),
   s:items=>({key:'s',label:'Seizoen',opts:()=>[['','Alle seizoenen'],...[...new Set(items.map(m=>m.s))].sort().reverse().map(s=>[s,s,m=>m.s===s])]}),
   tr:items=>({key:'tr',label:'Trainer',opts:()=>[['','Alle trainers'],...trainersOf(items).map(t=>[t,t,m=>m.tr===t])]}),
 };
-function matchFilter(id,items,o={}){const facets=[...(o.season?[F.s(items)]:[]),F.c(items),...(o.tr&&trainersOf(items).length>1?[F.tr(items)]:[]),F.h(),F.r()];
+function matchFilter(id,items,o={}){const facets=[...(o.season?[F.s(items)]:[]),F.c(items),...(o.tr&&trainersOf(items).length>1?[F.tr(items)]:[]),F.h(),F.r(),...(o.bron?[F.bc()]:[])];
   return filterBlock(id,{key:o.key||id,label:'Wedstrijden filteren',items,preds:matchPreds,facets,search:{label:'Zoek tegenstander of speler',ph:o.ph||'bijv. Roda of Graef'},lim:o.lim||300,
     render:(rows,lim,fid)=>{const list=o.newest?[...rows].reverse():rows;return matchTable(list,{lim,more:fid,tr:o.tr&&trainersOf(items).length>1})+summary(rows)}})}
 
@@ -324,7 +340,7 @@ function selectieBody(sn){const sq=squadFor(sn);const isCur=sn===(D.squads&&D.sq
   return `<section class="sec"><h2>Selectie ${esc(sn)}</h2><p class="small muted">${sq.official?(isCur?'De officiële selectie per linie, met rugnummers. Spelers die dit seizoen speelden maar niet meer in de selectie staan, staan onder ‘Vertrokken’.':'De selectie per linie, aangevuld met alle spelers die dit seizoen een officieel duel speelden.'):'Van dit seizoen is geen officiële selectielijst ingevoerd; hier staan alle spelers die in een officieel duel speelden.'} ${sq.rows.length} spelers.</p>${lines}${gone.length&&isCur?`<h3 class="sqh">Vertrokken <small class="muted">(${gone.length})</small></h3><div class="sqgrid">${gone.map(card).join('')}</div>`:''}${sq.official?`<p class="small muted">Bron selectie: ${isCur?esc(D.squad.src):esc(((D.squads&&D.squads.srcs)||{})[sn]||'ESPN')}. Posities: voetbal.com.</p>`:''}</section>`}
 
 /* ---------- WEDSTRIJDEN ---------- */
-function pWedstrijden(){return head('Wedstrijden',`Alle ${nf(M.length)} wedstrijden, nieuwste eerst. De keuzes tonen tussen haakjes hoeveel wedstrijden er overblijven.`)+`<section class="sec wrap">${matchFilter('mf',M,{season:1,newest:1,ph:'bijv. Roda, Graef of 1959'})}</section>`}
+function pWedstrijden(){return head('Wedstrijden',`Alle ${nf(M.length)} wedstrijden, nieuwste eerst. De keuzes tonen tussen haakjes hoeveel wedstrijden er overblijven.`)+`<section class="sec wrap">${matchFilter('mf',M,{season:1,newest:1,bron:1,ph:'bijv. Roda, Graef of 1959'})}</section>`}
 
 /* ---------- WEDSTRIJD ---------- */
 const mnum=x=>{const a=String(x||'').match(/(\d+)(?:\+(\d+))?/);return a?+a[1]+(a[2]?+a[2]/100:0):999};
@@ -403,7 +419,7 @@ function pWedstrijd(wid){
   <div class="wrap"><section class="sec grid2">
    <div><h2>Scoreverloop</h2>${timeline}${penSerie(m,home,away)}<h2>Opstelling VVV</h2>${lu}</div>
    <div><div class="panel"><h2 class="sr">Gegevens</h2><dl class="info">${info.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>
-    ${m.note?`<div class="panel note"><h2>Bijzonderheden</h2><p>${esc(m.note)}</p></div>`:''}${m.am?bronL:''}
+    ${m.note?`<div class="panel note"><h2>Bijzonderheden</h2><p>${esc(m.note)}</p></div>`:''}${(m.bronnenlijst||[]).length?bronnenPanel(m):m.am?bronL:''}
     ${h2h?`<div class="panel"><h2>VVV tegen ${esc(m.o)}</h2><p>${h2h.n} officiële duels: ${h2h.W} gewonnen, ${h2h.G} gelijk, ${h2h.V} verloren (${h2h.gf}-${h2h.ga}). <a href="${U.club(m.o)}">Alle duels tegen ${esc(m.o)}</a></p>${earlier.length?`<h3>Vorige ontmoetingen</h3><ul class="list dated">${earlier.map(x=>`<li><span class="small nw">${fds(x.d)}</span><span>${mlink(x)}</span><span class="r"><span class="score">${sc(x)}</span> ${resPill(x)}</span></li>`).join('')}</ul>`:''}</div>`:''}
     <p class="seanav">${prev?`<a href="${U.match(prev)}" rel="prev">← ${fds(prev.d)} ${esc(prev.o)}</a>`:'<span></span>'}${next?`<a href="${U.match(next)}" rel="next">${fds(next.d)} ${esc(next.o)} →</a>`:''}</p></div>
   </section>${(()=>{const L=beeldenVan('wedstrijd',m.wid);return gallery(L,L.some(isMedia)?'Beeld en geluid van deze wedstrijd':'Beelden van deze wedstrijd')})()}</div>`;

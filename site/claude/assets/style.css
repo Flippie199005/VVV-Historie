@@ -433,3 +433,14 @@ a.orig{font-weight:600;white-space:nowrap}
 /* betaald voetbal / amateurtijd / totaal */
 table.split tbody th{text-align:left;font-weight:600}
 table.split tr.tot th,table.split tr.tot td{font-weight:800;border-top:2px solid currentColor}
+/* bronnen per wedstrijd */
+.bcchips{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.bcchip{border-radius:99px;padding:2px 10px;font-size:.85rem;font-weight:600;border:1px solid}
+.bcchip.ok{background:#e3f3e6;border-color:#2d7a3e;color:#1d5a2b}
+.bcchip.half{background:#fff4d6;border-color:#b07a00;color:#6b4a00}
+.bcchip.geen{background:transparent;border-color:currentColor;opacity:.7}
+.bcverschil{border-left:4px solid #b3261e;background:rgba(179,38,30,.07);padding:6px 10px;margin:0 0 10px;border-radius:0 6px 6px 0}
+.bcverschil h3{margin:0 0 4px;font-size:1rem}.bcverschil ul{margin:0;padding-left:18px;font-size:.92rem}
+.bronlijst{list-style:none;margin:0 0 8px;padding:0}.bronlijst li{padding:4px 0;border-bottom:1px solid var(--line,#e5e2d8)}
+.linkbtn{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-decoration-color:var(--ul);text-decoration-thickness:2px;cursor:pointer}
+[data-theme=dark] .bcchip.ok{background:#173d22;color:#bfe8c8}[data-theme=dark] .bcchip.half{background:#3d3010;color:#ffe08a}

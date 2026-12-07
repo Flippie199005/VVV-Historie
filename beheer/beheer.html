@@ -451,14 +451,16 @@ function verschil(soort,oud,nieuw){const a=oud.map(x=>regelTxt(soort,x)),b=nieuw
   return uit}
 function tWedstrijden(){werkTellingBij();
   const q=(ST.qW||'').trim().toLowerCase();
-  const lijst=ST.wed.filter(w=>!w.m.tp&&(!q||`${w.wid} ${fd(w.m.d)} ${w.n} ${w.s} ${w.m.rf||''}`.toLowerCase().includes(q))).slice().reverse();
+  const bf=ST.bfW||'';const bcu=m=>(m.broncontrole||{}).uitslag||0,bcv=m=>(m.broncontrole||{}).verschillen||0;
+  const lijst=ST.wed.filter(w=>!w.m.tp&&(!bf||(bf==='v'?bcv(w.m)>0:bf==='1'?bcu(w.m)<2&&w.m.c!=='V':true))&&(!q||`${w.wid} ${fd(w.m.d)} ${w.n} ${w.s} ${w.m.rf||''}`.toLowerCase().includes(q))).slice().reverse();
   const nieuw=ST.selW==='nieuw';const w=nieuw?null:ST.selW&&ST.wedMap[ST.selW];
   $('#main').innerHTML=`<h2>Wedstrijden betaald voetbal</h2><p class="klein muted" style="max-width:900px">Pas algemene gegevens, doelpunten, kaarten en de opstelling rij voor rij aan, of voer een nieuwe wedstrijd in. Alleen wat je verandert gaat naar de <b>wachtrij</b>; de datachat zet het in de bronbestanden en controleert de telregels. Regel: <b>twee onafhankelijke bronnen</b>. Amateurduels (vóór 1954) pas je aan bij <a href="#" data-naar="amateur">Amateurduels</a>.</p>
-  <div class="split wed"><div><div class="paneel rij"><div><label for="w-q">Zoek op datum, tegenstander of seizoen</label><input id="w-q" value="${esc(ST.qW||'')}" placeholder="bijv. 1976-1977, Ajax of 12-3-1988"></div><div style="flex:0 0 auto"><button class="btn licht" id="w-nieuw">+ Nieuwe wedstrijd</button></div></div>
-   <div class="lijst"><table><thead><tr><th>Datum</th><th>Wedstrijd</th><th>Uitslag</th><th>Type</th></tr></thead><tbody>${lijst.slice(0,300).map(x=>`<tr class="klik${x.wid===ST.selW?' actief':''}" data-w="${esc(x.wid)}"><td class="klein">${fd(x.m.d)}</td><td>${esc(x.n)}${openstaand('wedstrijd',x.wid).length?' <span class="pill">in wachtrij</span>':''}</td><td>${x.m.gf??''}-${x.m.ga??''}</td><td class="klein">${esc(x.m.c)}</td></tr>`).join('')}</tbody></table></div><p class="klein muted">${lijst.length>300?`Eerste 300 van ${lijst.length}; zoek verder om te verfijnen.`:lijst.length+' wedstrijden'}</p></div>
+  <div class="split wed"><div><div class="paneel rij"><div><label for="w-q">Zoek op datum, tegenstander of seizoen</label><input id="w-q" value="${esc(ST.qW||'')}" placeholder="bijv. 1976-1977, Ajax of 12-3-1988"></div><div><label for="w-bf">Bronnen</label><select id="w-bf"><option value="">Alle wedstrijden</option><option value="v"${bf==='v'?' selected':''}>Met verschillen tussen bronnen</option><option value="1"${bf==='1'?' selected':''}>Uitslag nog geen twee bronnen (officieel)</option></select></div><div style="flex:0 0 auto"><button class="btn licht" id="w-nieuw">+ Nieuwe wedstrijd</button></div></div>
+   <div class="lijst"><table><thead><tr><th>Datum</th><th>Wedstrijd</th><th>Uitslag</th><th>Type</th></tr></thead><tbody>${lijst.slice(0,300).map(x=>`<tr class="klik${x.wid===ST.selW?' actief':''}" data-w="${esc(x.wid)}"><td class="klein">${fd(x.m.d)}</td><td>${esc(x.n)}${openstaand('wedstrijd',x.wid).length?' <span class="pill">in wachtrij</span>':''}</td><td>${x.m.gf??''}-${x.m.ga??''}${bcv(x.m)?' <span class="fout" title="verschillen tussen bronnen">≠</span>':''}</td><td class="klein">${esc(x.m.c)}</td></tr>`).join('')}</tbody></table></div><p class="klein muted">${lijst.length>300?`Eerste 300 van ${lijst.length}; zoek verder om te verfijnen.`:lijst.length+' wedstrijden'}</p></div>
   <div>${nieuw||w?wedFormulier(w):'<div class="paneel muted">Kies een wedstrijd of voer een nieuwe in.</div>'}</div></div>`;
   $('#w-q').oninput=e=>{ST.qW=e.target.value;clearTimeout(ST._qt);ST._qt=setTimeout(()=>{tWedstrijden();const i=$('#w-q');i.focus();i.setSelectionRange(i.value.length,i.value.length)},250)};
   document.querySelector('[data-naar]').onclick=e=>{e.preventDefault();ST.tab='amateur';teken()};
+  $('#w-bf').onchange=e=>{ST.bfW=e.target.value;tWedstrijden()};
   $('#w-nieuw').onclick=()=>{ST.selW='nieuw';ST.werkW=null;tWedstrijden()};
   document.querySelector('.lijst').onclick=e=>{const r=e.target.closest('[data-w]');if(r){if(r.dataset.w!==ST.selW)ST.werkW=null;ST.selW=r.dataset.w;tWedstrijden()}};
   if(nieuw||w)koppelWedFormulier(w)}
@@ -481,6 +483,7 @@ function wedFormulier(x){const nieuw=!x;const m=nieuw?{}:x.m;
    <div class="rij"><div class="veld" style="flex:2 1 220px"><label for="wn-o">Tegenstander *</label><input id="wn-o" list="dl-club" value="${esc(w.alg.o||'')}"></div><div class="veld"><label for="wn-gf">Goals VVV</label><input id="wn-gf" inputmode="numeric" value="${esc(w.alg.gf??'')}"></div><div class="veld"><label for="wn-ga">Goals tegenstander</label><input id="wn-ga" inputmode="numeric" value="${esc(w.alg.ga??'')}"></div></div>`
    :`<h3 style="margin-top:0">${esc(x.n)} ${m.gf??''}-${m.ga??''}</h3><p class="klein muted">ID ${esc(x.wid)} · ${fd(m.d)} · seizoen ${esc(x.s)} · type ${esc(m.c)} · VVV ${m.h?'thuis':'uit'}${m.ploeg?' · '+esc(m.ploeg):''}</p>`;
   return `${ploegLijst(sn)}<div class="paneel" id="wform">${kop}
+  ${nieuw?'':bronnenKader(m)}
   ${open.length?`<div class="kader">Al in de wachtrij voor deze wedstrijd: ${open.map(o=>esc((o.samenvatting||Object.keys(o.velden||{})).slice(0,3).join('; ')||'correctie')).join(' | ')}</div>`:''}
   <details open><summary><b>Algemeen</b></summary><div class="rij" style="margin-top:8px">${WVELD.filter(v=>v[2]!=='tekst').map(([k,l,t])=>`<div class="veld"><label for="wv-${k}">${l}</label><input id="wv-${k}"${t==='getal'?' inputmode="numeric"':''} value="${esc(w.alg[k]??m[k]??'')}"></div>`).join('')}</div>
    <div class="veld"><label for="wv-note">Bijzonderheid</label><textarea id="wv-note">${esc(w.alg.note??m.note??'')}</textarea></div></details>
@@ -491,6 +494,13 @@ function wedFormulier(x){const nieuw=!x;const m=nieuw?{}:x.m;
   <div class="veld"><label for="wv-corr">Toelichting (optioneel)</label><textarea id="wv-corr" placeholder="bijv. Transfermarkt geeft de 67e, het krantenverslag de 68e">${esc(w.corr||'')}</textarea></div>
   <div class="veld"><label>Bronnen (twee onafhankelijke)</label>${bronnenEditor('wv-bron',w.bronnen||[{},{}])}</div>
   <p class="rij" style="flex-wrap:nowrap"><button type="button" class="btn" id="wv-ok">In de wachtrij zetten</button><button type="button" class="btn licht" id="wv-reset">Wijzigingen wissen</button></p></div>`}
+function bronnenKader(m){const L=m.bronnenlijst||[],bc=m.broncontrole||{};if(!L.length)return '<div class="kader waarsch">Nog geen bronnen bekend voor deze wedstrijd.</div>';
+  const nodig=m.tp==='A'?1:2;const tel=(k,l)=>k in bc||k==='uitslag'?`<span class="${(bc[k]||0)>=nodig?'goed':'fout'}"><b>${l}</b> ${bc[k]||0}×</span>`:'';
+  const v=L.flatMap(b=>(b.verschillen||[]).map(x=>`<li><b>${esc(b.naam)}:</b> ${esc(x)}</li>`));
+  return `<details class="kader${v.length||(bc.uitslag||0)<nodig?' waarsch':''}"${v.length?' open':''}><summary><b>Bronnen</b> · ${[tel('uitslag','uitslag'),tel('doelpunten','doelpunten'),tel('opstelling','opstelling')].filter(Boolean).join(' · ')}${v.length?` · <span class="fout">${v.length} verschil${v.length>1?'len':''}</span>`:''}</summary>
+  ${v.length?`<p style="margin:6px 0 2px"><b>Verschillen</b> (tussen haakjes wat de site toont):</p><ul style="margin:0 0 6px;padding-left:18px">${v.join('')}</ul>`:''}
+  <ul style="margin:4px 0;padding-left:18px">${L.map(b=>`<li>${/^https?:/.test(b.link||'')?`<a href="${esc(b.link)}" target="_blank" rel="noopener">${esc(b.naam)}</a>`:esc(b.naam)}${(b.velden||[]).length?` <span class="muted">· ${esc(b.velden.join(', '))}</span>`:''}</li>`).join('')}</ul>
+  ${(bc.alleen_clubarchief||[]).length?`<p class="klein">Nog alleen uit het clubarchief: ${esc(bc.alleen_clubarchief.join(', '))}. Een tweede bron hier invullen helpt.</p>`:''}</details>`}
 function wedControle(w,gf,ga){const war=[];const vvv=w.ev.filter(e=>e.v===1).length,teg=w.ev.length-vvv;
   if(w.ev.length&&gf!=null&&gf!==''&&(vvv!==+gf||teg!==+ga))war.push(`Doelpunten (${vvv}-${teg}) kloppen niet met de uitslag ${gf}-${ga} (vanuit VVV).`);
   const gp={};for(const e of w.ev)if(e.v===1&&e.f!=='ed'&&e.id)gp[e.id]=(gp[e.id]||0)+1;
