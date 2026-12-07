@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 1353,
+ "_hoogste_id_ooit": 1356,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -33452,6 +33452,62 @@
      "type": "persoon",
      "id": "piet-pala",
      "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b1354",
+   "bestand": "foto/mario-verlijsdonk-voetbalplaatje.jpg",
+   "thumb": "foto/mario-verlijsdonk-voetbalplaatje_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Mario Verlijsdonk in het rood-witte shirt van FC VVV, op een voetbalplaatje (begin jaren tachtig)",
+   "bron": "voetbalplaatje \"Mario Verlijsdonk – FC VVV\"; collectie Dave",
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "voetbalplaatje"
+   ],
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "mario-verlijsdonk",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b1355",
+   "bestand": "foto/willy-bothmer-voetbalplaatje.jpg",
+   "thumb": "foto/willy-bothmer-voetbalplaatje_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Willy Bothmer (op het plaatje: Wil Bothmer) in het rood-witte shirt van FC VVV, op een voetbalplaatje (begin jaren tachtig)",
+   "bron": "voetbalplaatje \"Willy Bothmer – FC VVV\"; collectie Dave",
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "voetbalplaatje"
+   ],
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "willy-bothmer",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b1356",
+   "bestand": "foto/mikan-jovanovic-voetbalplaatje.jpg",
+   "thumb": "foto/mikan-jovanovic-voetbalplaatje_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Mikan Jovanovic in het rood-witte shirt van FC VVV, op een voetbalplaatje (tweede helft jaren zeventig)",
+   "bron": "voetbalplaatje \"Mikan Jovanovic – FC VVV\"; collectie Dave",
+   "toegevoegd": "2026-12-07",
+   "tags": [
+    "voetbalplaatje"
+   ],
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "mikan-jovanovic"
     }
    ]
   }
