@@ -22616,30 +22616,6 @@
    "bijschrift": "Boekpagina met foto's van het promotiefeest van FC VVV, juni 1976."
   },
   {
-   "id": "b0981",
-   "opslag": "r2",
-   "bestand": "web/b0981.jpg",
-   "thumb": "thumb/b0981.jpg",
-   "origineel": "originelen/b0981.jpg",
-   "soort": "overig",
-   "aangeleverd_als": "1975-76 Promotie/1976 Promotie/76-promtie-div.jpg",
-   "toegevoegd": "2026-12-06",
-   "sha256": "fdbeff3e10fd164671ececc20f55fa8273f86781ed11a6a6184e09fbc38b0e2a",
-   "formaat": {
-    "breed": 4096,
-    "hoog": 2896
-   },
-   "koppelingen": [
-    {
-     "type": "seizoen",
-     "id": "1975-1976"
-    }
-   ],
-   "datum": "1976-06",
-   "bron": "Boekscan, titel van het boek nog aan te vullen (collectie Dave)",
-   "bijschrift": "Boekpagina met foto's van het promotiefeest van FC VVV, juni 1976 (tweede scan van dezelfde pagina als b0980)."
-  },
-  {
    "id": "b0982",
    "opslag": "r2",
    "bestand": "web/b0982.jpg",
@@ -23328,35 +23304,6 @@
    "bijschrift": "Parool Sport: \"Triomf van de gerechtigheid op de Berg\" over FC Wageningen – FC VVV (1-2), 13 juni 1976."
   },
   {
-   "id": "b1006",
-   "opslag": "r2",
-   "bestand": "web/b1006.jpg",
-   "thumb": "thumb/b1006.jpg",
-   "origineel": "originelen/b1006.jpg",
-   "soort": "wedstrijdfoto",
-   "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/Wageningse Berg Promotie 1976.jpg",
-   "toegevoegd": "2026-12-06",
-   "sha256": "5618d87cae6d3041c8695bae5d524fb087b858d7c9a19bd0fd3f485c3cc91ea4",
-   "formaat": {
-    "breed": 358,
-    "hoog": 192
-   },
-   "koppelingen": [
-    {
-     "type": "wedstrijd",
-     "id": "1976-06-13"
-    },
-    {
-     "type": "seizoen",
-     "id": "1975-1976"
-    }
-   ],
-   "datum_exif": "2010-05-10",
-   "datum": "1976-06-13",
-   "bron": "Herkomst nog aan te vullen (collectie Dave)",
-   "bijschrift": "Doelpunt van FC VVV op de Wageningse Berg, 13 juni 1976 (zelfde foto als b0975)."
-  },
-  {
    "id": "b1007",
    "opslag": "r2",
    "bestand": "web/b1007.jpg",
@@ -23467,34 +23414,6 @@
    "datum": "1976-06-13",
    "bron": "Delpher (KB), krantenpagina ddd:011199906:mpeg21:p010",
    "bijschrift": "Sportpagina \"Wageningse Berg een stukje Venlo – VVV dankt veel aan het legioen\", juni 1976."
-  },
-  {
-   "id": "b1011",
-   "opslag": "r2",
-   "bestand": "web/b1011.jpg",
-   "thumb": "thumb/b1011.jpg",
-   "origineel": "originelen/b1011.jpg",
-   "soort": "overig",
-   "aangeleverd_als": "1975-76 Promotie/76-06-13 Fc Wageningen - VVV 1-2/promotieWageningen76.jpg",
-   "toegevoegd": "2026-12-06",
-   "sha256": "6e4911acd791d97e0d266b8e8dab80982068cd469ea9a7631c829d79f19ea71f",
-   "formaat": {
-    "breed": 2933,
-    "hoog": 2422
-   },
-   "koppelingen": [
-    {
-     "type": "wedstrijd",
-     "id": "1976-06-13"
-    },
-    {
-     "type": "seizoen",
-     "id": "1975-1976"
-    }
-   ],
-   "datum": "1976-06-13",
-   "bron": "Herkomst nog aan te vullen (collectie Dave)",
-   "bijschrift": "Trainer Rob Baan op de schouders na de promotie in Wageningen, 13 juni 1976 (zelfde foto als b1000)."
   },
   {
    "id": "b1012",
