@@ -3382,6 +3382,572 @@
   },
   {
    "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmondia",
+   "d": "1936-09-13",
+   "gf": 5,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1936-09-14",
+     "rubriek": "2e klasse B: V.V.V. sloeg in Venlo de pas gepromoveerde Helmondianen met 5—2",
+     "delpher": "ddd:010985633:mpeg21:a0076"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1936-09-14",
+     "rubriek": "K.N.V.B. 2e klasse: V.V.V.—Helmondia 5—2 (verslag)",
+     "delpher": "MMGAVL01:000025609:mpeg21:a0069"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Eerste competitieduel van het seizoen; scheidsrechter Machielsen. Helmondia kwam van 2-0 terug tot 2-2 (de 2-1 na een fout van keeper Kuys), daarna liep VVV uit. Doelpunten volgens de Nieuwe Venlosche Courant: Simons (1-0), Bouten (2-0), Heger (3-2), Simons (4-2) en Jans (5-2, tien minuten voor tijd).",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Simons"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Bouten"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      2
+     ],
+     "p": "Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      2
+     ],
+     "p": "Simons"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      2
+     ],
+     "p": "Jans"
+    }
+   ]
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "ESV",
+   "d": "1936-09-20",
+   "gf": 7,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "De Volkskrant",
+     "datum": "1936-09-21",
+     "rubriek": "uitslagen: ESV-VVV 0-7",
+     "delpher": "MMKB12:000171018:mpeg21:a00083"
+    },
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1936-09-21",
+     "rubriek": "uitslagen: ESV—VVV 0—7",
+     "delpher": "MMKB15:000866070:mpeg21:a00043"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Tegelen",
+   "d": "1936-10-04",
+   "gf": 0,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1936-10-05",
+     "rubriek": "2e klasse B: de eerste Noord-Limburgsche derby is onbeslist geëindigd",
+     "delpher": "ddd:010985651:mpeg21:a0070"
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1936-10-05",
+     "rubriek": "uitslagen: VVV-Tegelen 0-0",
+     "delpher": "MMKB12:000171030:mpeg21:a00076"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Eerste Noord-Limburgse derby van het seizoen, doelpuntloos."
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Willem II",
+   "d": "1936-10-11",
+   "gf": 0,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1936-10-12",
+     "rubriek": "2e klasse B: V.V.V. verliest in Tilburg",
+     "delpher": "ddd:010985657:mpeg21:a0085"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1936-10-12",
+     "rubriek": "uitslagen: Willem II—V.V.V. 3—0",
+     "delpher": "MMGAVL01:000025638:mpeg21:a0043"
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1936-10-12",
+     "rubriek": "uitslagen: Willem II-VVV 3-0",
+     "delpher": "MMKB12:000171036:mpeg21:a00101"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "De Baronie",
+   "d": "1936-10-25",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1936-10-26",
+     "rubriek": "V.V.V.—De Baronie 3—1 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000025652:mpeg21:a0068"
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1936-10-26",
+     "rubriek": "uitslagen: VVV-De Baronie 3-1",
+     "delpher": "MMKB12:000171048:mpeg21:a00082"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Scheidsrechter Tounard. De Baronie nam de leiding (0-1), maar na rust maakte Jans gelijk, Van der Horst zette VVV uit een corner op 2-1 en Simons kopte de 3-1 binnen na een schot van Jans op de lat. Opstelling VVV volgens de Nieuwe Venlosche Courant: Weber; Verschuren, Tax; Heger, Van der Horst, Grosfeld; Van Beek, Heger, Simons, Jans, Bouten.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "v.d. Horst"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Simons"
+    }
+   ]
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Picus",
+   "d": "1936-11-08",
+   "gf": 0,
+   "ga": 5,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1936-11-09",
+     "rubriek": "2e klasse B: V.V.V. werd in Eindhoven met niet minder dan 5—0 door Picus geslagen",
+     "delpher": "ddd:010985681:mpeg21:a0071"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1936-11-09",
+     "rubriek": "uitslagen: Picus—V.V.V. 5—0",
+     "delpher": "MMGAVL01:000028328:mpeg21:a0079"
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1936-11-09",
+     "rubriek": "uitslagen: Picus-VVV 5-0",
+     "delpher": "MMKB12:000171060:mpeg21:a00082"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmond",
+   "d": "1936-11-15",
+   "gf": 1,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1936-11-16",
+     "rubriek": "2e klasse B: V.V.V. verliest van Helmond, 1—3",
+     "delpher": "ddd:010985687:mpeg21:a0080"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1936-11-16",
+     "rubriek": "Helmond—V.V.V. 3—1 (verslag)",
+     "delpher": "MMGAVL01:000028338:mpeg21:a0011"
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1936-11-16",
+     "rubriek": "uitslagen: Helmond-VVV 3-1",
+     "delpher": "MMKB12:000171066:mpeg21:a00078"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "VVV kwam via Jans op 0-1, maar Helmond draaide de stand nog voor rust om naar 3-1 (Nieuwe Venlosche Courant).",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Jans"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Tegelen",
+   "d": "1936-11-29",
+   "gf": 2,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1936-11-30",
+     "rubriek": "2e klasse B: Tegelen wint den Noord-Limburgschen derby met 3—2",
+     "delpher": "ddd:010985699:mpeg21:a0086"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1936-11-30",
+     "rubriek": "2e klasse: Tegelen—V.V.V. 3—2 (verslag)",
+     "delpher": "MMGAVL01:000028356:mpeg21:a0068"
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1936-11-30",
+     "rubriek": "uitslagen: Tegelen-VVV 3-2",
+     "delpher": "MMKB12:000171078:mpeg21:a00085"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "De Valk",
+   "d": "1936-12-06",
+   "gf": 3,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1936-12-07",
+     "rubriek": "2e klasse B: V.V.V. wint van De Valk, 3—2; de enige wedstrijd die gespeeld kon worden",
+     "delpher": "ddd:010985705:mpeg21:a0063"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1936-12-07",
+     "rubriek": "V.V.V.—De Valk 3—2",
+     "delpher": "MMGAVL01:000028362:mpeg21:a0041"
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1936-12-07",
+     "rubriek": "uitslagen: VVV-De Valk 3-2",
+     "delpher": "MMKB12:000171084:mpeg21:a00094"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Door regen en storm was dit de enige wedstrijd in de 2e klasse B die doorging."
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Wilhelmina",
+   "d": "1936-12-13",
+   "gf": 3,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1936-12-14",
+     "rubriek": "V.V.V. wint zeer verdiend van Wilhelmina (verslag)",
+     "delpher": "MMGAVL01:000028368:mpeg21:a0012"
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1936-12-14",
+     "rubriek": "uitslagen: Wilhelmina-VVV 2-3",
+     "delpher": "MMKB12:000171090:mpeg21:a00080"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "VVV probeerde een nieuwe opstelling met Simons als rechtsback en Jan Heger als middenvoor. Scheidsrechter Segelaar (Breda) stuurde de Bossche grensrechter van het veld omdat die Wilhelmina-spelers aanwijzingen gaf (Nieuwe Venlosche Courant)."
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "De Baronie",
+   "d": "1936-12-20",
+   "gf": 2,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1936-12-21",
+     "rubriek": "2e klasse B: de Venlonaren verloren in Breda met 2—3 van De Baronie",
+     "delpher": "ddd:010985717:mpeg21:a0066"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1936-12-21",
+     "rubriek": "uitslagen: De Baronie—V.V.V. 3—2",
+     "delpher": "MMGAVL01:000028374:mpeg21:a0066"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmond",
+   "d": "1937-01-10",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-01-11",
+     "rubriek": "K.N.V.B. 2e klasse: V.V.V.—Helmond 1—2",
+     "delpher": "MMGAVL01:000016750:mpeg21:a0063"
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1937-01-11",
+     "rubriek": "uitslagen: VVV-Helmond 1-2",
+     "delpher": "MMKB12:000172008:mpeg21:a00080"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "De Valk",
+   "d": "1937-01-24",
+   "gf": 0,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-01-25",
+     "rubriek": "2e klasse B: V.V.V. werd in Valkenswaard door De Valk met 4—0 geslagen",
+     "delpher": "ddd:010362279:mpeg21:a0187"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-01-25",
+     "rubriek": "uitslagen: De Valk—V.V.V. 4—0",
+     "delpher": "MMGAVL01:000016834:mpeg21:a0062"
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1937-01-25",
+     "rubriek": "uitslagen: De Valk-VVV 4-0",
+     "delpher": "MMKB12:000172020:mpeg21:a00105"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "ESV",
+   "d": "1937-02-07",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-02-08",
+     "rubriek": "2e klasse B: V.V.V. won met 4—1",
+     "delpher": "ddd:010362291:mpeg21:a0071"
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1937-02-08",
+     "rubriek": "uitslagen: VVV-ESV 4-1",
+     "delpher": "MMKB12:000172032:mpeg21:a00091"
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1937-02-08",
+     "rubriek": "uitslagen: VVV—ESV 4—1",
+     "delpher": "ddd:010934755:mpeg21:a0148"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Drie kranten noemen 4-1. De stand in de Limburger Koerier telt VVV vanaf deze week één doelpunt minder, en ook de eindstand (36-41, ook bij voetbalarchieven.nl) komt uit op een doelpunt minder dan de som van de uitslagen (37-41)."
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Willem II",
+   "d": "1937-02-14",
+   "gf": 1,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-02-15",
+     "rubriek": "Willem II kampioen: door van V.V.V. in Venlo met 3—1 te winnen",
+     "delpher": "ddd:010362297:mpeg21:a0132"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-02-15",
+     "rubriek": "V.V.V.—Willem II 1—3",
+     "delpher": "MMGAVL01:000016968:mpeg21:a0076"
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1937-02-15",
+     "rubriek": "uitslagen: VVV-Willem II 1-3",
+     "delpher": "MMKB12:000172038:mpeg21:a00094"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Met deze zege werd Willem II kampioen van de 2e klasse B. Het eerste duel tussen beide clubs in Venlo, op 22 november 1936, werd bij een 1-1-stand gestaakt (Nieuwe Venlosche Courant, 23 november 1936)."
+  },
+  {
+   "seizoen": "1936-1937",
    "competitie": "KNVB-beker",
    "tp": "A",
    "c": "B",
@@ -3397,6 +3963,98 @@
     }
    ],
    "status": "één bron"
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmondia",
+   "d": "1937-03-29",
+   "gf": 0,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-03-30",
+     "rubriek": "2e klasse B: Helmondia en V.V.V. sleepten een kostbaar puntje binnen door een puntloos gelijk spel",
+     "delpher": "ddd:010362333:mpeg21:a0126"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-03-30",
+     "rubriek": "uitslagen: Helmondia—V.V.V. 0—0",
+     "delpher": "MMGAVL01:000025753:mpeg21:a0014"
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1937-03-30",
+     "rubriek": "uitslagen: Helmondia-VVV 0-0",
+     "delpher": "MMKB12:000172073:mpeg21:a00111"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Gespeeld op tweede paasdag."
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Picus",
+   "d": "1937-04-11",
+   "gf": 2,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-04-12",
+     "rubriek": "2e klasse B: Picus won met 4—2 van V.V.V. in Venlo",
+     "delpher": "ddd:010362344:mpeg21:a0194"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-04-12",
+     "rubriek": "V.V.V.—Picus 2—4",
+     "delpher": "MMGAVL01:000025764:mpeg21:a0062"
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1937-04-12",
+     "rubriek": "uitslagen: VVV—Picus 2-4",
+     "delpher": "MMKB12:000172084:mpeg21:a00084"
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1936-1937",
+   "competitie": "2e Klasse B Zuid",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Wilhelmina",
+   "d": "1937-04-18",
+   "gf": 3,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-04-19",
+     "rubriek": "V.V.V.—Wilhelmina 3—3",
+     "delpher": "MMGAVL01:000025770:mpeg21:a0075"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-04-26",
+     "rubriek": "eindstand 2e klasse B: V.V.V. 18 5 4 9 14 36—41",
+     "delpher": "ddd:011025816:mpeg21:a0190"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Laatste competitieduel; VVV eindigde als achtste."
   },
   {
    "seizoen": "1937-1938",
