@@ -460,7 +460,7 @@ function tWedstrijden(){werkTellingBij();
   const bf=ST.bfW||'';const bcu=m=>(m.broncontrole||{}).uitslag||0,bcv=m=>(m.broncontrole||{}).verschillen||0;
   const lijst=ST.wed.filter(w=>!w.m.tp&&(!bf||(bf==='v'?bcv(w.m)>0:bf==='1'?bcu(w.m)<2&&w.m.c!=='V':true))&&(!q||`${w.wid} ${fd(w.m.d)} ${w.n} ${w.s} ${w.m.rf||''}`.toLowerCase().includes(q))).slice().reverse();
   const nieuw=ST.selW==='nieuw';const w=nieuw?null:ST.selW&&ST.wedMap[ST.selW];
-  $('#main').innerHTML=`<h2>Wedstrijden betaald voetbal</h2><p class="klein muted" style="max-width:900px">Pas algemene gegevens, doelpunten, kaarten en de opstelling rij voor rij aan, of voer een nieuwe wedstrijd in. Alleen wat je verandert gaat naar de <b>wachtrij</b>; de datachat zet het in de bronbestanden en controleert de telregels. Regel: <b>twee onafhankelijke bronnen</b>. Amateurduels (vóór 1954) pas je aan bij <a href="#" data-naar="amateur">Amateurduels</a>.</p>
+  $('#main').innerHTML=`<h2>Wedstrijden betaald voetbal</h2><p class="klein muted" style="max-width:900px">Pas algemene gegevens, doelpunten, kaarten en de opstelling rij voor rij aan, of voer een nieuwe wedstrijd in. Alleen wat je verandert gaat naar de <b>wachtrij</b>; de datachat zet het in de bronbestanden en controleert de telregels. Wat je zelf invoert heeft <b>één bron</b> nodig. Amateurduels (vóór 1954) pas je aan bij <a href="#" data-naar="amateur">Amateurduels</a>.</p>
   <div class="split wed"><div><div class="paneel rij"><div><label for="w-q">Zoek op datum, tegenstander of seizoen</label><input id="w-q" value="${esc(ST.qW||'')}" placeholder="bijv. 1976-1977, Ajax of 12-3-1988"></div><div><label for="w-bf">Bronnen</label><select id="w-bf"><option value="">Alle wedstrijden</option><option value="v"${bf==='v'?' selected':''}>Met verschillen tussen bronnen</option><option value="1"${bf==='1'?' selected':''}>Uitslag nog geen twee bronnen (officieel)</option></select></div><div style="flex:0 0 auto"><button class="btn licht" id="w-nieuw">+ Nieuwe wedstrijd</button></div></div>
    <div class="lijst"><table><thead><tr><th>Datum</th><th>Wedstrijd</th><th>Uitslag</th><th>Type</th></tr></thead><tbody>${lijst.slice(0,300).map(x=>`<tr class="klik${x.wid===ST.selW?' actief':''}" data-w="${esc(x.wid)}"><td class="klein">${fd(x.m.d)}</td><td>${esc(x.n)}${openstaand('wedstrijd',x.wid).length?' <span class="pill">in wachtrij</span>':''}</td><td>${x.m.gf??''}-${x.m.ga??''}${bcv(x.m)?' <span class="fout" title="verschillen tussen bronnen">≠</span>':''}</td><td class="klein">${esc(x.m.c)}</td></tr>`).join('')}</tbody></table></div><p class="klein muted">${lijst.length>300?`Eerste 300 van ${lijst.length}; zoek verder om te verfijnen.`:lijst.length+' wedstrijden'}</p></div>
   <div>${nieuw||w?wedFormulier(w):'<div class="paneel muted">Kies een wedstrijd of voer een nieuwe in.</div>'}</div></div>`;
@@ -498,7 +498,7 @@ function wedFormulier(x){const nieuw=!x;const m=nieuw?{}:x.m;
   <details${nieuw?' open':''}><summary><b>Opstelling VVV</b> <span class="klein muted">(${w.lu.length} spelers)</span></summary>${luTabel(w)}<p><button type="button" class="btn klein licht" data-plus="lu">+ speler</button></p><p class="klein muted">Wissel: bij een basisspeler de minuut dat hij eruit ging, bij een invaller de minuut dat hij erin kwam. Vul <b>?</b> in als hij gewisseld is maar de minuut onbekend is.</p></details>
   <div id="wv-check"></div>
   <div class="veld"><label for="wv-corr">Toelichting (optioneel)</label><textarea id="wv-corr" placeholder="bijv. Transfermarkt geeft de 67e, het krantenverslag de 68e">${esc(w.corr||'')}</textarea></div>
-  <div class="veld"><label>Bronnen (twee onafhankelijke)</label>${bronnenEditor('wv-bron',w.bronnen||[{},{}])}</div>
+  <div class="veld"><label>Bron (één is genoeg; meer mag)</label>${bronnenEditor('wv-bron',w.bronnen||[{}])}</div>
   <p class="rij" style="flex-wrap:nowrap"><button type="button" class="btn" id="wv-ok">In de wachtrij zetten</button><button type="button" class="btn licht" id="wv-reset">Wijzigingen wissen</button></p></div>`}
 function bronnenKader(m){const L=m.bronnenlijst||[],bc=m.broncontrole||{};if(!L.length)return '<div class="kader waarsch">Nog geen bronnen bekend voor deze wedstrijd.</div>';
   const nodig=m.tp==='A'?1:2;const tel=(k,l)=>k in bc||k==='uitslag'?`<span class="${(bc[k]||0)>=nodig?'goed':'fout'}"><b>${l}</b> ${bc[k]||0}×</span>`:'';
@@ -520,7 +520,7 @@ function wedControle(w,gf,ga){const war=[];const vvv=w.ev.filter(e=>e.v===1).len
   for(const e of w.ev){const v=mn(e);if(v==null)continue;if(v<vorige){war.push('De doelpunten staan niet op volgorde van de minuut; zet ze met ↑ ↓ in de juiste volgorde (de stand hangt ervan af).');break}vorige=v}
   return war}
 function koppelWedFormulier(x){koppelBronPlus();const nieuw=!x;const w=ST.werkW;const m=nieuw?{}:x.m;
-  const leesAlg=()=>{for(const [k] of WVELD){const v=$('#wv-'+k).value;if(String(m[k]??'')!==v)w.alg[k]=v;else delete w.alg[k]}w.corr=$('#wv-corr').value;w.bronnen=leesBronnen('wv-bron');while(w.bronnen.length<2)w.bronnen.push({});
+  const leesAlg=()=>{for(const [k] of WVELD){const v=$('#wv-'+k).value;if(String(m[k]??'')!==v)w.alg[k]=v;else delete w.alg[k]}w.corr=$('#wv-corr').value;w.bronnen=leesBronnen('wv-bron');if(!w.bronnen.length)w.bronnen.push({});
     if(nieuw){w.alg.d=$('#wn-d').value;w.alg.c=$('#wn-c').value;w.alg.o=$('#wn-o').value.trim();w.alg.gf=$('#wn-gf').value.trim();w.alg.ga=$('#wn-ga').value.trim();w.h=+$('#wn-h').value}};
   const check=()=>{const gf=nieuw?w.alg.gf:m.gf,ga=nieuw?w.alg.ga:m.ga;const war=wedControle(w,gf,ga);$('#wv-check').innerHTML=war.length?`<div class="kader waarsch"><b>Controle</b><br>${war.join('<br>')}</div>`:''};
   const her=()=>{leesAlg();tWedstrijden()};
@@ -551,7 +551,7 @@ function koppelWedFormulier(x){koppelBronPlus();const nieuw=!x;const w=ST.werkW;
     const war=wedControle(w,nieuw?w.alg.gf:m.gf,nieuw?w.alg.ga:m.ga);if(war.some(x=>/onbekende|minuut "/.test(x)))fout.push('los eerst de rode controlemeldingen over spelers en minuten op');
     const corr=(w.corr||'').trim();const bronnen=leesBronnen('wv-bron');
     const alleenBron=!!(w.bronWeg&&w.bronWeg.length)&&!Object.keys(velden).length;if(w.bronWeg&&w.bronWeg.length){velden.bronnen_weg=[...w.bronWeg];w.bronWeg.forEach(n=>samenvatting.push('Bronverwijzing weghalen: '+n))}
-    if(!Object.keys(velden).length&&!corr)fout.push('er is niets gewijzigd');if(alleenBron){if(!corr)fout.push('geef bij Toelichting de reden waarom de bronverwijzing weg moet')}else if(bronnen.length<2)fout.push('twee onafhankelijke bronnen nodig');
+    if(!Object.keys(velden).length&&!corr)fout.push('er is niets gewijzigd');if(alleenBron){if(!corr)fout.push('geef bij Toelichting de reden waarom de bronverwijzing weg moet')}else if(bronnen.length<1)fout.push('vul een bron in');
     if(fout.length){meld('Niet in de wachtrij: '+fout.join('; '),'fout');return}
     if(war.length&&!confirm('Er zijn controlemeldingen:\n\n'+war.map(s=>s.replace(/<[^>]+>/g,'')).join('\n')+'\n\nToch in de wachtrij zetten?'))return;
     const doel=nieuw?w.alg.d:x.wid;
@@ -565,7 +565,7 @@ function persoonGegevens(p){const sp=p.pi!=null?ST.data.players[p.pi]:null;const
 function tPersonen(){werkTellingBij();
   const q=(ST.qP||'').trim().toLowerCase();const lijst=ST.personen.filter(p=>!q||p.n.toLowerCase().includes(q)||p.id.includes(slug(q)));
   const p=ST.selP&&(ST.selP==='nieuw'?'nieuw':ST.persMap[ST.selP]);
-  $('#main').innerHTML=`<h2>Personen</h2><p class="klein muted" style="max-width:900px">Spelers, trainers en clubmensen. Een wijziging gaat naar de <b>wachtrij</b>; de datachat verwerkt hem in de bronbestanden (geboorte- en overlijdensdata, clubmensen) en houdt de vaste persoons-ID's bij. Regel: twee onafhankelijke bronnen.</p>
+  $('#main').innerHTML=`<h2>Personen</h2><p class="klein muted" style="max-width:900px">Spelers, trainers en clubmensen. Een wijziging gaat naar de <b>wachtrij</b>; de datachat verwerkt hem in de bronbestanden (geboorte- en overlijdensdata, clubmensen) en houdt de vaste persoons-ID's bij. Wat je zelf invoert heeft één bron nodig.</p>
   <div class="split"><div><div class="paneel rij"><div><label for="p-q">Zoek op naam</label><input id="p-q" value="${esc(ST.qP||'')}" placeholder="bijv. Willy Dullens"></div><div style="flex:0 0 auto"><button class="btn licht" id="p-nieuw">+ Nieuwe persoon</button></div></div>
    <div class="lijst"><table><thead><tr><th>Naam</th><th>ID</th><th>Rol</th></tr></thead><tbody>${lijst.slice(0,300).map(x=>`<tr class="klik${x.id===ST.selP?' actief':''}" data-p="${esc(x.id)}"><td>${esc(x.n)}${openstaand('persoon',x.id).length?' <span class="pill">in wachtrij</span>':''}</td><td class="klein muted">${esc(x.id)}</td><td class="klein">${[...x.rollen].join(', ')}</td></tr>`).join('')}</tbody></table></div><p class="klein muted">${lijst.length>300?`Eerste 300 van ${lijst.length}.`:lijst.length+' personen'}</p></div>
   <div>${p?persoonFormulier(p):'<div class="paneel muted">Kies een persoon of maak een nieuwe aan.</div>'}</div></div>`;
@@ -582,7 +582,7 @@ function persoonFormulier(p){const nieuw=p==='nieuw';const {o}=nieuw?{o:{}}:pers
   <h3>${nieuw?'Gegevens':'Wijziging voorstellen'}</h3>${nieuw?`<div class="veld"><label for="pv-rol">Rol</label><select id="pv-rol"><option>speler</option><option>trainer</option><option>voorzitter</option><option>bestuur</option><option>overig</option></select></div>`:'<p class="klein muted">Vul alleen in wat je wilt aanvullen of verbeteren.</p>'}
   <div class="rij">${PVELD.map(inp).join('')}</div>
   <div class="veld"><label for="pv-corr">Toelichting / overige correctie</label><textarea id="pv-corr" placeholder="bijv. speelde ook in de amateurtijd als 'Heger' (1938)"></textarea></div>
-  <div class="veld"><label>Bronnen (twee onafhankelijke)</label>${bronnenEditor('pv-bron',[{},{}])}</div>
+  <div class="veld"><label>Bron (één is genoeg; meer mag)</label>${bronnenEditor('pv-bron',[{}])}</div>
   <p><button type="button" class="btn" id="pv-ok">In de wachtrij zetten</button></p></div>`}
 function koppelPersoonFormulier(p){koppelBronPlus();const nieuw=p==='nieuw';
   $('#pv-ok').onclick=()=>{const velden={};const fout=[];
@@ -590,7 +590,7 @@ function koppelPersoonFormulier(p){koppelBronPlus();const nieuw=p==='nieuw';
     const corr=$('#pv-corr').value.trim();const bronnen=leesBronnen('pv-bron');
     let doel=nieuw?slug(velden.n):p.id;
     if(nieuw){if(!velden.n)fout.push('naam is verplicht');else if(ST.persMap[doel])fout.push(`er bestaat al een persoon met ID ${doel} (${ST.persMap[doel].n}); kies die of maak de naam unieker`);velden.rol=$('#pv-rol').value}
-    if(!nieuw&&!Object.keys(velden).length&&!corr)fout.push('niets ingevuld');if(bronnen.length<2)fout.push('twee onafhankelijke bronnen nodig');
+    if(!nieuw&&!Object.keys(velden).length&&!corr)fout.push('niets ingevuld');if(bronnen.length<1)fout.push('vul een bron in');
     if(fout.length){meld('Niet in de wachtrij: '+fout.join('; '),'fout');return}
     ST.nieuwW.push({type:nieuw?'nieuwe_persoon':'persoon',doel,label:nieuw?velden.n:p.n,velden,...(corr?{correctie:corr}:{}),bronnen,door:CFG.naam,op:nu(),status:'nieuw'});
     if(nieuw)ST.selP=null;meld('In de wachtrij gezet. Druk op "Opslaan naar GitHub" om hem te versturen.','goed');tPersonen()}}
@@ -690,18 +690,24 @@ function tWachtrij(){werkTellingBij();
    (type selectie); de datachat verwerkt het in de selectiebestanden (own_squads.txt / espn_squads.txt / squad.txt). */
 function tSelectie(){werkTellingBij();
   const sq=ST.data.squads||{};const cur=sq.cur;const sn=ST.selSn||cur;const P=ST.data.players;
-  const seiz=Object.keys(sq.s||{}).sort().reverse();
+  // alle seizoenen van het eerste bekende tot nu, ook zonder selectielijst
+  const y0=Math.min(...ST.seizoenen.map(x=>+x.slice(0,4)),...Object.keys(sq.s||{}).map(x=>+x.slice(0,4))),y1=+cur.slice(0,4);const seiz=[];for(let y=y1;y>=y0;y--)seiz.push(`${y}-${y+1}`);
+  const heeftLijst=x=>!!(sq.s&&sq.s[x]&&sq.s[x].length);
+  // gespeelde duels per speler in dit seizoen (opstelling, anders doelpuntenmaker)
+  const gespeeld=new Map();for(const z of ST.wed){if(z.s!==sn)continue;const lu=z.m.lu||[];for(const l of lu)gespeeld.set(l[0],(gespeeld.get(l[0])||0)+1);if(!lu.length)for(const e of z.m.ev||[])if(e.v&&e.i!=null&&!gespeeld.has(e.i))gespeeld.set(e.i,0)}
   if(!ST.werkS||ST.werkS.sn!==sn){const off=sn===cur&&ST.data.squad&&ST.data.squad.p?new Set(ST.data.squad.p.map(q=>q.i)):null;
-    const rows=(sq.s[sn]||[]).filter(x=>P[x.i]).map(x=>({id:P[x.i].id,nr:x.nr||'',pos:x.pos||'',via:x.via||'',weg:off?!off.has(x.i):false}));
+    const lijst=heeftLijst(sn)?sq.s[sn]:[...gespeeld.keys()].map(i=>({i,nr:'',pos:(P[i]&&P[i].pos)||'',via:'opstelling'}));
+    const rows=lijst.filter(x=>P[x.i]).map(x=>({id:P[x.i].id,nr:x.nr||'',pos:x.pos||'',via:x.via||'',weg:off?!off.has(x.i):false,n:gespeeld.get(x.i)||0})).sort((a,b)=>(a.via?1:0)-(b.via?1:0)||(pnaam(a.id)).localeCompare(pnaam(b.id),'nl'));
+    if(!heeftLijst(sn))rows.forEach(r=>r.afgeleid=1);
     ST.werkS={sn,rows,orig:kloon(rows),nieuw:[],bronnen:[{}]}}
   const w=ST.werkS;const POSO=v=>`<option value=""${!v?' selected':''}>?</option>${Object.entries(POS).map(([k,l])=>`<option value="${k}"${v===k?' selected':''}>${l}</option>`).join('')}`;
   $('#main').innerHTML=`<h2>Selectie</h2><p class="klein muted" style="max-width:900px">Vul de selectie van een seizoen aan, pas rugnummers en posities aan, of markeer spelers die tussentijds zijn vertrokken. Dit gaat naar de <b>wachtrij</b>; de datachat verwerkt het. Staat een speler nog niet in de database? Maak hem eerst aan bij <a href="#" data-naar="personen">Personen</a>.</p>
-  <div class="paneel" style="max-width:1000px"><div class="rij"><div style="flex:0 0 200px"><label for="s-sn">Seizoen</label><select id="s-sn">${seiz.map(x=>`<option${x===sn?' selected':''}>${x}</option>`).join('')}</select></div><div class="klein muted" style="flex:1 1 300px">${sn===cur?'Huidig seizoen: spelers die niet meer op de officiële lijst staan, gelden als vertrokken.':'Bij oudere seizoenen hoort iedereen die een duel speelde bij de selectie.'}</div></div>
-  <table class="bew" style="margin-top:10px"><thead><tr><th>Speler</th><th>Nr.</th><th>Positie</th><th>Herkomst</th><th title="Tussentijds vertrokken">Vertrokken</th><th>Per (datum)</th><th>Weghalen</th></tr></thead><tbody id="s-rows">${w.rows.map((r,i)=>`<tr data-i="${i}"${r.del?' style="opacity:.45;text-decoration:line-through"':''}><td>${esc(pnaam(r.id)||r.id)}<br><span class="klein muted">${esc(r.id)}</span></td><td style="width:64px"><input data-s="nr" value="${esc(r.nr)}" aria-label="Rugnummer"></td><td style="width:150px"><select data-s="pos">${POSO(r.pos)}</select></td><td class="klein muted">${r.via==='opstelling'?'via opstelling':'selectielijst'}</td><td style="width:80px"><input type="checkbox" data-s="weg" style="width:auto"${r.weg?' checked':''} aria-label="Vertrokken"></td><td style="width:140px"><input data-s="per" type="date" value="${esc(r.per||'')}"${r.weg?'':' disabled'} aria-label="Vertrokken per"></td><td style="width:70px"><input type="checkbox" data-s="del" style="width:auto"${r.del?' checked':''} aria-label="Weghalen uit selectie"></td></tr>`).join('')}</tbody></table>
+  <div class="paneel" style="max-width:1000px"><div class="rij"><div style="flex:0 0 200px"><label for="s-sn">Seizoen</label><select id="s-sn">${seiz.map(x=>`<option value="${x}"${x===sn?' selected':''}>${x}${heeftLijst(x)?'':' · geen selectielijst'}${+x.slice(0,4)<1954?' (amateur)':''}</option>`).join('')}</select></div><div class="klein muted" style="flex:1 1 300px">${sn===cur?'Huidig seizoen: spelers die niet meer op de officiële lijst staan, gelden als vertrokken.':heeftLijst(sn)?'Bij oudere seizoenen hoort iedereen die een duel speelde bij de selectie.':w.rows.length?`Voor dit seizoen is nog geen selectielijst. Hieronder de ${w.rows.length} spelers uit bekende opstellingen en doelpuntenmakers; vul aan met wie verder bij de selectie hoorde.`:'Voor dit seizoen is nog niets bekend. Voeg hieronder de spelers toe.'}</div></div>
+  <table class="bew" style="margin-top:10px"><thead><tr><th>Speler</th><th>Nr.</th><th>Positie</th><th>Herkomst</th><th title="Bekende duels in dit seizoen">Duels</th><th title="Tussentijds vertrokken">Vertrokken</th><th>Per (datum)</th><th>Weghalen</th></tr></thead><tbody id="s-rows">${w.rows.map((r,i)=>`<tr data-i="${i}"${r.del?' style="opacity:.45;text-decoration:line-through"':''}><td>${esc(pnaam(r.id)||r.id)}<br><span class="klein muted">${esc(r.id)}</span></td><td style="width:64px"><input data-s="nr" value="${esc(r.nr)}" aria-label="Rugnummer"></td><td style="width:150px"><select data-s="pos">${POSO(r.pos)}</select></td><td class="klein muted">${r.via==='opstelling'?'via opstelling':'selectielijst'}</td><td class="klein">${r.n||''}</td><td style="width:80px"><input type="checkbox" data-s="weg" style="width:auto"${r.weg?' checked':''} aria-label="Vertrokken"></td><td style="width:140px"><input data-s="per" type="date" value="${esc(r.per||'')}"${r.weg?'':' disabled'} aria-label="Vertrokken per"></td><td style="width:70px"><input type="checkbox" data-s="del" style="width:auto"${r.del?' checked':''} aria-label="Weghalen uit selectie"></td></tr>`).join('')}</tbody></table>
   <h3>Spelers toevoegen</h3><table class="bew"><thead><tr><th>Speler</th><th>Nr.</th><th>Positie</th><th></th></tr></thead><tbody id="s-nieuw">${w.nieuw.map((r,i)=>`<tr data-i="${i}"><td><input data-n="id" list="dl-persoon" value="${esc(r.id)}" placeholder="typ een naam" aria-label="Speler"><span class="label-id${r.id&&!ST.persMap[r.id]?' onbekend':''}">${esc(r.id?pnaam(r.id)||'onbekende persoons-ID':'')}</span></td><td style="width:64px"><input data-n="nr" value="${esc(r.nr)}" aria-label="Rugnummer"></td><td style="width:150px"><select data-n="pos">${POSO(r.pos)}</select></td><td><button type="button" class="btn klein licht" data-ndel="${i}" aria-label="Weghalen">×</button></td></tr>`).join('')}</tbody></table>
   <p><button type="button" class="btn klein licht" id="s-plus">+ speler</button></p>
   <div class="veld"><label for="s-corr">Toelichting</label><textarea id="s-corr" placeholder="bijv. vertrokken naar MVV in de winterstop">${esc(w.corr||'')}</textarea></div>
-  <div class="veld"><label>Bron (minstens één, bijv. clubsite of Transfermarkt)</label>${bronnenEditor('s-bron',w.bronnen)}</div>
+  <div class="veld"><label>Bron (bijv. clubsite, Transfermarkt of krant)</label>${bronnenEditor('s-bron',w.bronnen)}</div>
   <p class="rij" style="flex-wrap:nowrap"><button type="button" class="btn" id="s-ok">In de wachtrij zetten</button><button type="button" class="btn licht" id="s-reset">Wijzigingen wissen</button></p></div>`;
   koppelBronPlus();
   document.querySelector('[data-naar]').onclick=e=>{e.preventDefault();ST.tab='personen';ST.selP='nieuw';teken()};
@@ -724,6 +730,7 @@ function tSelectie(){werkTellingBij();
     if(wijz.length)velden.wijzigen=wijz;if(weg.length)velden.vertrokken=weg;if(del.length)velden.weghalen=del;
     if(!Object.keys(velden).length)fout.push('er is niets gewijzigd');if(!w.bronnen.filter(b=>b.naam||b.url).length)fout.push('minstens één bron');
     if(fout.length){meld('Niet in de wachtrij: '+fout.join('; '),'fout');return}
+    if(w.rows.some(r=>r.afgeleid)||!w.rows.length)velden.geen_selectielijst=true;
     ST.nieuwW.push({type:'selectie',doel:w.sn,label:'Selectie '+w.sn,velden,samenvatting:sam,...(w.corr&&w.corr.trim()?{correctie:w.corr.trim()}:{}),bronnen:w.bronnen.filter(b=>b.naam||b.url),door:CFG.naam,op:nu(),status:'nieuw'});
     ST.werkS=null;meld('In de wachtrij gezet. Druk op "Opslaan naar GitHub" om hem te versturen.','goed');tSelectie()}}
 

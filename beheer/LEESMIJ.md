@@ -23,9 +23,9 @@ de browser.
 | Beelden | `pipeline/beelden/catalogus.json` | Rechtstreeks: soort, datum, bijschrift, bron, fotograaf, toestemming, **tags**, koppelingen (persoon, wedstrijd, seizoen, club, hoofd, positie). Je kunt ook de status `te_beschrijven` weghalen. Er is een bulkactie om een tag of koppeling aan een selectie toe te voegen. |
 | Beelden verwijderen | `pipeline/beelden/catalogus.json` + `pipeline/beheer/verwijderde_beelden.json` | Knop **Beeld verwijderen…** in het beeldformulier: reden, en bij een dubbel het beeld dat blijft (tags en koppelingen gaan daarheen mee). Het record verdwijnt uit de catalogus; het volledige oude record komt in het logboek, zodat je het kunt terugzetten. Het filter **Mogelijk dubbel** zet beelden met hetzelfde bijschrift en dezelfde afmeting of datum naast elkaar. |
 | Amateurduels | `pipeline/amateur/wedstrijden.json` | Rechtstreeks: duels wijzigen of toevoegen, met doelpunten (de stand rekent het scherm zelf uit), spelers die de bron noemt, bronnen, status en `een_bron`. |
-| Wedstrijden betaald voetbal | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: deze duels komen uit veel bronbestanden (`build.py`, `tm.txt`, `lu_vb.txt`, …). Je bewerkt de algemene gegevens, de doelpunten, de kaarten en de opstelling rij voor rij (minuut, speler, soort, wissels). Je kunt ook een nieuwe wedstrijd invoeren. Het scherm zet alleen de gewijzigde onderdelen in de wachtrij, met een leesbare samenvatting. Twee bronnen zijn verplicht. |
-| Selectie | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: per seizoen spelers toevoegen, rugnummer of positie wijzigen, tussentijds vertrokken markeren (met datum) of uit de selectie halen. Minstens één bron. |
-| Personen | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: gegevens aanvullen of een nieuwe persoon voorstellen. Twee bronnen zijn verplicht. |
+| Wedstrijden betaald voetbal | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: deze duels komen uit veel bronbestanden (`build.py`, `tm.txt`, `lu_vb.txt`, …). Je bewerkt de algemene gegevens, de doelpunten, de kaarten en de opstelling rij voor rij (minuut, speler, soort, wissels). Je kunt ook een nieuwe wedstrijd invoeren. Het scherm zet alleen de gewijzigde onderdelen in de wachtrij, met een leesbare samenvatting. Eén bron is genoeg (besluit Dave 07-12-2026: wat de beheerder zelf invoert, mag met één bron). |
+| Selectie | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: per seizoen spelers toevoegen, rugnummer of positie wijzigen, tussentijds vertrokken markeren (met datum) of uit de selectie halen. Eén bron is genoeg. Alle seizoenen zijn te kiezen, ook zonder selectielijst; dan staan de spelers uit bekende opstellingen en doelpuntenmakers er al, en krijgt het item `velden.geen_selectielijst: true`. |
+| Personen | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: gegevens aanvullen of een nieuwe persoon voorstellen. Eén bron is genoeg (besluit Dave 07-12-2026: wat de beheerder zelf invoert, mag met één bron). |
 
 `site/data.json`, `site/beelden.json` en de andere sitebestanden past het scherm **nooit** aan.
 Die maakt de bouwstap (`build_data.py`, `build_beelden.py`, `build_stats.py`).
@@ -41,6 +41,9 @@ zodat Git alleen de echte wijziging laat zien.
 
 Daarna probeert het scherm de workflow `beheer-bouwen.yml` te starten. Zolang die niet bestaat,
 verwerkt de datachat de wijzigingen bij de volgende bouw.
+
+## Bronregel
+Wat de beheerder zelf invoert, mag met **één bron** (besluit Dave 07-12-2026). De datachat neemt zulke items over en markeert ze als één bron, zoals bij `een_bron` in de amateurtijd.
 
 ## Formaat van de wachtrij (`pipeline/beheer/wijzigingen.json`)
 
