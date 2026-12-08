@@ -742,31 +742,6 @@
    "door": "Dave",
    "op": "2026-12-08T14:30",
    "status": "nieuw"
-  },
-  {
-   "id": "w0012",
-   "type": "nieuwe_wedstrijd",
-   "doel": "1943-05-23",
-   "label": "23-5-1943 Weert - VVV-Venlo",
-   "velden": {
-    "rd": "Tweede ronde",
-    "d": "1943-05-23",
-    "c": "B",
-    "h": 0,
-    "o": "Weert",
-    "gf": 2,
-    "ga": 0
-   },
-   "samenvatting": [],
-   "bronnen": [
-    {
-     "naam": "voetbalkroniek.nl",
-     "url": "https://www.voetbalkroniek.nl/2014/10/nederlandse-voetbalbeker-1942-43.html"
-    }
-   ],
-   "door": "Dave",
-   "op": "2026-12-08T14:49",
-   "status": "nieuw"
   }
  ]
 }
