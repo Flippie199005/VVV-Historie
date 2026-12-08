@@ -700,6 +700,48 @@
    "door": "Dave",
    "op": "2026-12-07T19:13",
    "status": "nieuw"
+  },
+  {
+   "id": "w0010",
+   "type": "wedstrijd",
+   "doel": "1972-01-16",
+   "label": "16-1-1972 FC VVV - PEC Zwolle",
+   "velden": {
+    "stadion": "De Kraal, Venlo",
+    "note": "De laatse thuiswedstrijd in stadion de Kraal"
+   },
+   "samenvatting": [
+    "Bijzonderheid: — → De laatse thuiswedstrijd in stadion de Kraal",
+    "Stadion en plaats: — → De Kraal, Venlo"
+   ],
+   "bronnen": [
+    {
+     "naam": "Venlose Katernen 27, Boek"
+    }
+   ],
+   "door": "Dave",
+   "op": "2026-12-08T14:30",
+   "status": "nieuw"
+  },
+  {
+   "id": "w0011",
+   "type": "wedstrijd",
+   "doel": "1972-01-09",
+   "label": "9-1-1972 FC VVV - MVV",
+   "velden": {
+    "stadion": "De Kraal, Venlo"
+   },
+   "samenvatting": [
+    "Stadion en plaats: — → De Kraal, Venlo"
+   ],
+   "bronnen": [
+    {
+     "naam": "-"
+    }
+   ],
+   "door": "Dave",
+   "op": "2026-12-08T14:30",
+   "status": "nieuw"
   }
  ]
 }
