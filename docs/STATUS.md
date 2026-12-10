@@ -76,6 +76,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     `build_data.py` (amateurblok) nu `soort`, `toernooi` en `prijs` door, en zet `build_stats.py`
     "het" voor een prijs op -schild (kleine aanpassingen op het terrein van A, in opdracht van Dave).
     Type blijft `V`: deze toernooiduels tellen niet mee voor officiële statistieken;
+  - prijzenkast (besluit Dave, in AFSPRAKEN): `stats.json` → `erelijst` bevat nu ook de
+    7 kampioenschappen uit de amateurtijd (uit de eindstanden) en het LVB-wisselschild 1938, met
+    een nieuw veld `tijdperk` (A/B). De Zilveren Bal 1954 staat nu als amateurduel (`tp: "A"`), ook
+    in de tijdlijn. Aanpassingen in `build_stats.py` en `build_data.py` (terrein A, in opdracht);
   - nieuwe spelers: Everaerts, Sef Heger, Pannemans, Nass. `check.py`: 0 fouten; per speler
     `totaal` = `betaald` + `amateur`.
 

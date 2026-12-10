@@ -80,6 +80,10 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
   tijdperken samen telt.
 - Spelerspagina's en het palmares tonen beide tijdperken.
 - Jubilea, mijlpalen, records, trainers en scheidsrechters tellen alleen het profvoetbal.
+- Toernooien uit de amateurtijd (LVB-wisselschild, Venlo-beker, Zilveren Bal 1954) zijn geen
+  officiële duels (type `V`, `soort: "toernooi"`). Gewonnen toernooien en de kampioenschappen uit
+  de amateurtijd horen wel in de prijzenkast (erelijst/palmares), gemarkeerd als amateurtijd
+  (besluit 10-12-2026).
 
 ### Selecties en jubilea
 - Iedereen die in een seizoen voor VVV speelde, hoort bij de selectie van dat seizoen, ook als
