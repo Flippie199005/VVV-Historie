@@ -112,6 +112,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - `pages.yml`: publiceert niet als `stats.json` niet klopt met `build_stats.py`; bouwt `week.json`
   bij elke publicatie en elke maandag om 04:23 UTC. `check.py` controleert stats.json en week.json.
 
+- **Delpher-afspraken** staan nu in `AFSPRAKEN.md` (*Bronnen → Delpher (via de shell)*), getest
+  op 10-12-2026: de SRU-API van de KB werkt vanuit de shell. Data-chats mogen Delpher zo gebruiken.
+
 **Openstaand**
 - Uitbreidingen, één voor één met Dave: tijdlijn uitbreiden, VVV-logo per seizoen en logo's van andere
   clubs, sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
@@ -121,6 +124,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **A en B – Delpher:** is vanuit de shell bereikbaar via de SRU-API; zie `AFSPRAKEN.md` →
+  *Delpher (via de shell)*. B: daarmee kan het wachten op knipsels voor 1937-38 deels vervallen
+  (zoek met `VVV`, niet met `"V.V.V."`).
 - **A – stadions (betaald voetbal)** in `pipeline/stadions.json`:
   - `thuisstadions` voor elke tegenstander in het betaald voetbal (stadion-ID + periode), zodat
     uitduels een stadion krijgen. Nu ontbreekt het bij 1406 officiële profduels;

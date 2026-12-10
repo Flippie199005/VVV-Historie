@@ -116,6 +116,66 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
   Noord-Limburgs Dagblad of de Venlosche Courant.
 - Doelpuntminuten uit kranten worden als concrete minuut ingevoerd, ook als ze bij benadering zijn.
 
+### Delpher (via de shell)
+Data-chats mogen zelf krantenverslagen zoeken in Delpher via de SRU-API van de KB, met curl vanuit
+de shell (getest 10-12-2026). Gebruik niet WebFetch op delpher.nl: de zoekpagina's draaien op
+JavaScript.
+
+**Zoeken.** Query altijd URL-encoden, bijv. met
+`python3 -c 'import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))' '<QUERY>'`:
+
+```
+https://jsru.kb.nl/sru/sru?operation=searchRetrieve&version=1.2&x-collection=DDD_artikel&recordSchema=ddd&maximumRecords=50&startRecord=1&query=<QUERY>
+```
+
+- `operation` en `version` zijn verplicht. Zonder die twee geeft de API een foutmelding
+  ("Mandatory parameter not supplied").
+- Het aantal treffers staat in `<srw:numberOfRecords>`. Bladeren gaat met `startRecord`
+  (51, 101, …).
+- De resultaten staan **niet** op datum gesorteerd. Sorteer zelf op `dc:date`.
+
+**Query-syntax (CQL).** Voorbeelden:
+
+```
+VVV AND date within "01-09-1937 31-12-1937"
+VVV AND papertitle="Nieuwe Venlosche courant" AND date within "01-01-1937 31-12-1937"
+VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
+```
+
+- Datums in de query als `DD-MM-JJJJ`. In de resultaten staat `dc:date` als
+  `JJJJ/MM/DD 00:00:00`.
+- Zoek op `VVV` zonder punten. `"V.V.V."` tussen aanhalingstekens geeft 0 treffers. `V.V.V.`
+  zonder aanhalingstekens vindt elke losse "V" (duizenden onbruikbare treffers). Wil je ook de
+  OCR-schrijfwijze met spaties meenemen, gebruik dan `(VVV OR "V V V")`.
+
+**Kranten**
+- In Delpher: "Nieuwe Venlosche courant" (beste lokale bron), "Limburger koerier", en landelijke
+  bladen (De Telegraaf, De Tijd, De Volkskrant) voor uitslagen en standen.
+- Niet in Delpher: Noord-Limburgs Dagblad (zoeken op die titel geeft 0 treffers). Die knipsels
+  levert Dave zelf aan.
+
+**Velden per record:** `dc:title`, `dc:date`, `ddd:papertitle`, `dc:identifier` (OCR-URL),
+`ddd:metadataKey`.
+
+**Volledige tekst.** `curl -sSL "<dc:identifier>"` geeft XML met de kop in `<title>` en de tekst in
+`<p>`-alinea's. De URL wijst naar resolver.kb.nl en eindigt op `:ocr`. `-L` is nodig, omdat de
+`http://`-link doorverwijst naar `https://`.
+
+**Werkwijze**
+- Zoek rond de wedstrijddatum: de dag ervoor tot en met twee dagen erna.
+- Haal uitslag, opstelling, doelpuntenmakers en stadion uit de OCR-tekst.
+- Ruwe zoekresultaten en OCR-tekst horen in een werkmap buiten de repo, nooit in de repo.
+- OCR bevat fouten in namen en cijfers. Controleer namen tegen bestaande spelers in de data.
+  Twijfelgevallen meld je in [`STATUS.md`](STATUS.md); niet gokken.
+- Bij tegenstrijdige bronnen gaat aangeleverd materiaal (de boeken "75 jaar V.V.V. '03" en "Van
+  Gijs tot Mikan", en knipsels) voor op Delpher.
+- Neem gegevens over, geen lappen artikeltekst.
+- Houd het netjes: korte pauze tussen requests (bijv. `sleep 1`), geen massale downloads.
+
+**Bronvermelding:** krantentitel + datum, net als bij aangeleverde knipsels (zie
+*Bronvermelding*), eventueel met de link
+`https://www.delpher.nl/nl/kranten/view?identifier=<ddd:metadataKey>`.
+
 ## Inhoud en media
 
 - Geen links naar historie.vvv-venlo.nl, niet in data, media en frontends.
