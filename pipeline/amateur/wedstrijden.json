@@ -4652,6 +4652,1758 @@
   },
   {
    "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "Vriendschappelijk",
+   "c": "V",
+   "h": 1,
+   "o": "PSV",
+   "d": "1937-08-15",
+   "gf": 1,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-08-16",
+     "rubriek": "V.V.V. (Venlo)—P.S.V. Eindhoven (1—1)",
+     "delpher": "ddd:011025910:mpeg21:a0106",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-08-14",
+     "rubriek": "voorbeschouwing V.V.V.—P.S.V. met opstelling",
+     "delpher": "MMGAVL01:000023423:mpeg21:a0120"
+    }
+   ],
+   "status": "bevestigd",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Bouten"
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "doelman Weber",
+     "Bouten",
+     "linkshalf S. Heger (afscheid)"
+    ]
+   },
+   "note": "Oefenduel aan De Kraal tegen het complete eerste elftal van PSV, in stromende regen, zonder Bakhuys. Ook huldigings- en afscheidswedstrijd van de oude linkshalf S. Heger. Keeper Weber hield PSV lang van scoren af; Bouten zette VVV na rust op voorsprong, PSV maakte gelijk. Aangekondigde opstelling VVV (NVC 14-8): Weber; Simons, Everaerdts; Grosfeldt, v.d. Horst, S. Heger; J. Heger, Bakhuys, Holthuyzen, Bouten, Pannemans (Bakhuys speelde niet)."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "Vriendschappelijk",
+   "c": "V",
+   "h": 1,
+   "o": "Longa",
+   "d": "1937-08-29",
+   "gf": 0,
+   "ga": 3,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-08-30",
+     "rubriek": "V.V.V.—Longa 0—3",
+     "delpher": "ddd:011025922:mpeg21:a0214",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1937-08-30",
+     "rubriek": "V.V.V.—L.O.N.G.A. 0—3",
+     "delpher": "ddd:010238041:mpeg21:a0182",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-08-28",
+     "rubriek": "voorbeschouwing V.V.V.—Longa met opstelling",
+     "delpher": "MMGAVL01:000023682:mpeg21:a0085"
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Oefenduel aan De Kraal tegen de Tilburgse eersteklasser Longa met oud-international Pelikaan, zonder Bakhuys (door de KNVB tot beroepsspeler verklaard). Aangekondigde opstelling VVV (NVC 28-8): Weber; Simons, Everaerdts; Grosfeldt, Schreurs, v.d. Horst; J. Heger, Sjef Heger, Holthuijzen, Bouten, Pannemans."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Tegelen",
+   "d": "1937-09-19",
+   "gf": 6,
+   "ga": 1,
+   "ht": "4-1",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-09-20",
+     "rubriek": "V.V.V.—Tegelen 6—1 (verslag)",
+     "delpher": "ddd:010988945:mpeg21:a0149",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-09-20",
+     "rubriek": "uitslagen: V.V.V.—Tegelen 6—1",
+     "delpher": "MMGAVL01:000023978:mpeg21:a0071",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1937-09-20",
+     "rubriek": "2e klasse B: 6—1 tegen Tegelen",
+     "delpher": "ddd:010934944:mpeg21:a0191",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Jans",
+    "Holthuysen"
+   ],
+   "note": "Eerste competitieduel, midden in de onrust over een mogelijke overstap naar de R.K. bond (zaak-Bakhuys). Jans opende de score, Huys scoorde voor Tegelen; ruststand 4-1. Na rust maakte Jans er 5-1 van en Holthuyzen de 6-1. De overige makers zijn in het (slecht leesbare) verslag niet te lezen.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Tivoli",
+   "d": "1937-09-26",
+   "gf": 5,
+   "ga": 2,
+   "ht": "2-2",
+   "plaats": "Geldrop",
+   "bronnen": [
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1937-09-27",
+     "rubriek": "Goed debuut van Tivoli ondanks 2—5 nederlaag (verslag)",
+     "delpher": "MMKB27:017812076:mpeg21:a00080",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-09-27",
+     "rubriek": "uitslagen: Tivoli—V.V.V. 2—5",
+     "delpher": "MMGAVL01:000024009:mpeg21:a0064",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-09-27",
+     "rubriek": "2e klasse B: fraaie zege van V.V.V.",
+     "delpher": "ddd:010988951:mpeg21:a0165",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Simons",
+    "Holthuysen",
+    "Bouten",
+    "Jans",
+    "Schreurs"
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "1",
+     "p": "rechtsbuiten VVV"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "m": "20",
+     "p": "rechtsbuiten VVV"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ],
+     "m": "30",
+     "p": "Dammers"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ],
+     "m": "40",
+     "p": "Lammers"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      3
+     ],
+     "m": "63",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      4
+     ],
+     "m": "67",
+     "p": "middenvoor VVV"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      5
+     ],
+     "m": "70",
+     "p": "middenvoor VVV"
+    }
+   ],
+   "note": "Eerste duel van de gepromoveerde Tivoli; VVV-voorzitter Van Daalen bood vooraf bloemen aan. Volgens het Eindhovensch Dagblad was de 2-5 sterk geflatteerd en viel de 0-2 uit buitenspel. Schreurs trapte af (middenvoor); de krant noemt de makers van de 0-1, 0-2, 2-4 en 2-5 alleen bij hun positie. Bakhuys keek toe.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Picus",
+   "d": "1937-10-03",
+   "gf": 5,
+   "ga": 1,
+   "ht": "3-0",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-10-04",
+     "rubriek": "K.N.V.B. 2e klasse: V.V.V.—Picus 5—1 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000024028:mpeg21:a0044",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-10-04",
+     "rubriek": "V.V.V.—Picus 5—1",
+     "delpher": "ddd:010988957:mpeg21:a0174",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "Everaerts",
+    "Simons",
+    "v.d. Horst",
+    "Grosveld",
+    "Pannemans",
+    "Holthuysen",
+    "Schreurs",
+    "Jans",
+    "Bouten"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Heger (rechtshalf, voornaam niet vermeld)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "15",
+     "p": "Bouten"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "25",
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "m": "28",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "m": "60",
+     "p": "Bouten"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      1
+     ],
+     "m": "70",
+     "p": "middenvoor Picus"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      1
+     ],
+     "m": "82",
+     "p": "Bouten"
+    }
+   ],
+   "note": "Voor veel publiek en bij zonnig weer de eerste zege ooit van VVV op Picus. Opstelling VVV volgens de Nieuwe Venlosche Courant: Niessen; Everaerts, Simons; Heger, Van der Horst, Grosfeld; Pannemans, Holthuysen, Schreurs, Jans, Bouten. Bouten scoorde driemaal; de Picus-treffer viel na een fout van Niessen. Minuten deels geschat.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Helmond",
+   "d": "1937-10-10",
+   "gf": 3,
+   "ga": 3,
+   "ht": "1-0",
+   "plaats": "Helmond",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-10-11",
+     "rubriek": "Helmond—V.V.V. 3—2 (verslag)",
+     "delpher": "ddd:010988963:mpeg21:a0166",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-10-11",
+     "rubriek": "uitslagen: Helmond—V.V.V. 3—2",
+     "delpher": "MMGAVL01:000024065:mpeg21:a0068",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-11-29",
+     "rubriek": "V.V.V. wint protest tegen Helmond (3—3)",
+     "delpher": "ddd:010989004:mpeg21:a0194",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "Simons",
+    "Jans",
+    "Bouten"
+   ],
+   "genoemd": {
+    "VVV": [
+     "J. Heger (doelpunt na protest toegekend)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "m": "30",
+     "p": "van Eyck"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "m": "55"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      0
+     ],
+     "m": "56",
+     "p": "middenvoor Helmond"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "m": "70",
+     "p": "Oprinsen (eigen doelpunt Helmond)"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      2
+     ],
+     "m": "72",
+     "p": "J. Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      3
+     ],
+     "m": "80",
+     "p": "Bouten"
+    }
+   ],
+   "note": "Op het veld won Helmond met 3-2 (eerste nederlaag van VVV). Een doelpunt van J. Heger werd wegens buitenspel afgekeurd; VVV protesteerde. De protestcommissie (Eindhoven, 27-11-1937) oordeelde dat het doelpunt zuiver was en kende het toe: de uitslag werd 3-3. Volgorde van de VVV-doelpunten bij benadering; minuten geschat.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "ESV",
+   "d": "1937-10-17",
+   "gf": 3,
+   "ga": 2,
+   "ht": "1-2",
+   "plaats": "Eindhoven",
+   "rf": "Coolen sr.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-10-18",
+     "rubriek": "E.S.V.—V.V.V. 2—3 (verslag)",
+     "delpher": "MMGAVL01:000024141:mpeg21:a0017",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-10-19",
+     "rubriek": "ESV—VVV 2—3",
+     "delpher": "ddd:010988970:mpeg21:a0209",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "Everaerts",
+    "Grosveld",
+    "Schreurs",
+    "v.d. Horst",
+    "Holthuysen",
+    "Jans",
+    "Bouten",
+    "Sef Heger"
+   ],
+   "genoemd": {
+    "VVV": [
+     "S. Heger (invaller voor Jan Heger)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "3",
+     "p": "Jans",
+     "f": "pen"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "m": "15",
+     "p": "rechtsbuiten ESV"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "m": "40",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ],
+     "m": "60",
+     "p": "middenvoor ESV"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      3
+     ],
+     "m": "90",
+     "p": "Sef Heger"
+    }
+   ],
+   "note": "Op een klein veld tegen hard spelend ESV, zonder de geblesseerde Jan Heger (S. Heger viel in). Sef Heger, als linksbuiten, besliste het duel in de laatste minuut.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "TSC",
+   "d": "1937-10-24",
+   "gf": 5,
+   "ga": 1,
+   "ht": "2-0",
+   "plaats": "Venlo",
+   "rf": "Tonnard",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-10-25",
+     "rubriek": "K.N.V.B. 2e klasse: V.V.V.—T.S.C. 5—1 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000024272:mpeg21:a0050",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-10-25",
+     "rubriek": "V.V.V.—T.S.C. 5—1",
+     "delpher": "ddd:010988975:mpeg21:a0142",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-10-22",
+     "rubriek": "voorbeschouwing V.V.V.—T.S.C. met opstelling",
+     "delpher": "MMGAVL01:000024196:mpeg21:a0042"
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "Everaerts",
+    "Simons",
+    "Schreurs",
+    "v.d. Horst",
+    "Grosveld",
+    "Holthuysen",
+    "Jan Heger",
+    "Jans",
+    "Bouten"
+   ],
+   "genoemd": {
+    "VVV": [
+     "tweede Heger in de voorhoede (volgens de voorbeschouwing J. Heger)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "27",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "35",
+     "p": "Jan Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "m": "60",
+     "p": "Jan Heger"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "m": "65",
+     "p": "linksbuiten TSC"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      1
+     ],
+     "m": "68",
+     "p": "Jan Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      1
+     ],
+     "m": "80",
+     "p": "Holthuysen"
+    }
+   ],
+   "note": "Gespeeld in regen en harde wind. VVV speelde met een teruggetrokken spil; volgens de Nieuwe Venlosche Courant was de zege geflatteerd. Jan Heger, nu in de voorhoede, maakte een hattrick (volgens de Limburger Koerier). Een TSC-speler werd twintig minuten voor tijd van het veld gestuurd. Minuten deels geschat.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Wilhelmina",
+   "d": "1937-11-07",
+   "gf": 5,
+   "ga": 2,
+   "ht": "2-1",
+   "plaats": "Venlo",
+   "rf": "van Zeyl",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-11-08",
+     "rubriek": "K.N.V.B. 2e klasse: V.V.V.—Wilhelmina 5—2 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000024411:mpeg21:a0063",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-11-08",
+     "rubriek": "V.V.V.—Wilhelmina 5—2",
+     "delpher": "ddd:010988986:mpeg21:a0153",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-11-05",
+     "rubriek": "voorbeschouwing V.V.V.—Wilhelmina",
+     "delpher": "MMGAVL01:000024387:mpeg21:a0062"
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "Everaerts",
+    "Simons",
+    "v.d. Horst",
+    "Grosveld",
+    "Holthuysen",
+    "Sef Heger",
+    "Schreurs",
+    "Jans",
+    "Bouten"
+   ],
+   "genoemd": {
+    "VVV": [
+     "M. (\"Mondje\") Heger, linkshalf, oud-aanvoerder"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "30",
+     "p": "Schreurs"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "35",
+     "p": "Jans"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "m": "40",
+     "p": "rechtsbinnen Wilhelmina"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "m": "55",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      1
+     ],
+     "m": "62",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      2
+     ],
+     "m": "70",
+     "p": "Wilhelmina"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      2
+     ],
+     "m": "72",
+     "p": "Jans"
+    }
+   ],
+   "note": "Jan Heger ontbrak (knie); Schreurs speelde middenvoor en oud-aanvoerder \"Mondje\" Heger linkshalf. Holthuysen stond weer op zijn eigen plek als linksbuiten. De 1-0 werd volgens de Nieuwe Venlosche Courant uit buitenspel gescoord. De 5-2 is volgens die krant van Jans; de Limburger Koerier geeft hem aan Holthuyzen. Minuten deels geschat.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Helmondia",
+   "d": "1937-11-14",
+   "gf": 1,
+   "ga": 2,
+   "ht": "0-0",
+   "plaats": "Helmond",
+   "rf": "Groffen",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1937-11-15",
+     "rubriek": "Helmondia overwint V.V.V. 2-1 (verslag met opstellingen)",
+     "delpher": "MMRHCE01:000047437:mpeg21:a0044",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-11-15",
+     "rubriek": "2e klasse B: een streep door V.V.V.'s kampioensrekening",
+     "delpher": "ddd:010988992:mpeg21:a0158",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "Simons",
+    "Everaerts",
+    "Grosveld",
+    "v.d. Horst",
+    "Bouten",
+    "Jans",
+    "Schreurs",
+    "Holthuysen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "S. Heger (linkshalf)",
+     "J. Heger (linksbinnen)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "m": "50",
+     "p": "Verschuren jr."
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "m": "60",
+     "p": "v.d. Horst",
+     "f": "pen"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "m": "86",
+     "p": "J. v.d. Reek"
+    }
+   ],
+   "note": "Opstelling VVV volgens De Zuid-Willemsvaart: Niessen; Simons, Everaerts; Grosfeldt, Van der Horst, S. Heger; Bouten, Jans, Schreurs, J. Heger, Holthuijsen (na rust wisselden Holthuysen en J. Heger van plaats). Van der Horst benutte een strafschop; vier minuten voor tijd besliste Helmondia het duel.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "De Valk",
+   "d": "1937-11-21",
+   "gf": 5,
+   "ga": 3,
+   "ht": "4-2",
+   "plaats": "Venlo",
+   "rf": "Voltijn",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-11-22",
+     "rubriek": "V.V.V.—De Valk 5—3 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000024511:mpeg21:a0062",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-11-22",
+     "rubriek": "V.V.V.—De Valk 5—3",
+     "delpher": "ddd:010988998:mpeg21:a0190",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "Everaerts",
+    "Simons",
+    "Schreurs",
+    "v.d. Horst",
+    "Grosveld",
+    "Holthuysen",
+    "Sef Heger",
+    "Jan Heger",
+    "Jans",
+    "Bouten"
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "1",
+     "p": "Jan Heger"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "m": "15",
+     "p": "linksbinnen De Valk"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ],
+     "m": "17",
+     "p": "De Valk"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "m": "22",
+     "p": "Sef Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      2
+     ],
+     "m": "30",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      2
+     ],
+     "m": "40",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      2
+     ],
+     "m": "65",
+     "p": "Jans"
+    },
+    {
+     "v": 0,
+     "s": [
+      5,
+      3
+     ],
+     "m": "87",
+     "p": "De Valk"
+    }
+   ],
+   "note": "Topper tegen de ongeslagen koploper voor een recordpubliek (de Nieuwe Venlosche Courant schatte ruim 3000 toeschouwers, onder wie zo'n 500 uit Valkenswaard). Eerste nederlaag van De Valk. De tweede helft werd in dichte mist gespeeld. Jan Heger viel vijf minuten voor tijd geblesseerd uit. Minuten deels geschat.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "Vriendschappelijk",
+   "c": "V",
+   "h": 1,
+   "o": "Eindhoven",
+   "d": "1937-11-28",
+   "gf": 3,
+   "ga": 2,
+   "ht": "0-1",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-11-29",
+     "rubriek": "V.V.V.—Eindhoven 3—2 (vriendschappelijk, verslag)",
+     "delpher": "MMGAVL01:000024579:mpeg21:a0015",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-12-01",
+     "rubriek": "V.V.V.—Eindhoven 3—2 (vriendschappelijk)",
+     "delpher": "ddd:010989006:mpeg21:a0175",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Holthuysen",
+    "Bouten"
+   ],
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "25",
+     "p": "Eindhoven"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "m": "46"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "m": "55",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "m": "58",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "m": "70",
+     "p": "Eindhoven"
+    }
+   ],
+   "note": "Oefenduel aan De Kraal tegen de zuidelijke eersteklasser Eindhoven op een vrije competitiezondag. De 1-1 viel direct na rust uit een hoekschop; Holthuysen maakte daarna twee doelpunten. Minuten geschat.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Picus",
+   "d": "1937-12-05",
+   "gf": 1,
+   "ga": 3,
+   "ht": "2-1",
+   "plaats": "Eindhoven",
+   "rf": "Nuyten",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-12-07",
+     "rubriek": "K.N.V.B.: Picus—V.V.V. 3—1 (verslag)",
+     "delpher": "MMGAVL01:000024604:mpeg21:a0062",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-12-06",
+     "rubriek": "uitslagen: Picus—V.V.V. 3—1",
+     "delpher": "MMGAVL01:000024603:mpeg21:a0071",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-12-06",
+     "rubriek": "2e klasse B: een slechte dag voor V.V.V. en Tegelen",
+     "delpher": "ddd:010989010:mpeg21:a0182",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "Simons",
+    "Everaerts",
+    "v.d. Horst",
+    "Grosveld",
+    "Jans",
+    "Bouten",
+    "Holthuysen",
+    "Jan Heger",
+    "Sef Heger"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Jan Hofstede (verving de geblesseerde Jan Heger na ongeveer een uur)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "m": "10",
+     "p": "Schermey"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "m": "10",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "m": "30",
+     "p": "Picus"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "m": "78",
+     "p": "Picus"
+    }
+   ],
+   "note": "Op een zwaar veld. Picus kwam na tien minuten voor door een fout van Niessen; Holthuysen maakte in dezelfde minuut gelijk. Volgens de Nieuwe Venlosche Courant verloor VVV ongelukkig. Na ongeveer een uur viel Jan Heger geblesseerd uit en kwam Jan Hofstede in het veld (vermeld in het verslag).",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Tegelen",
+   "d": "1937-12-19",
+   "gf": 3,
+   "ga": 1,
+   "ht": "1-1",
+   "plaats": "Tegelen",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-12-20",
+     "rubriek": "Tegelen—V.V.V. 1—3 (verslag)",
+     "delpher": "ddd:010989022:mpeg21:a0194",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-12-20",
+     "rubriek": "uitslagen: Tegelen—VVV 1—3",
+     "delpher": "MMGAVL01:000024619:mpeg21:a0012",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Holthuysen",
+    "Jans"
+   ],
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "m": "10",
+     "p": "Hub. Huys"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "m": "14",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "m": "46",
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      3
+     ],
+     "m": "75",
+     "p": "Jans"
+    }
+   ],
+   "note": "Noord-Limburgse derby van matig niveau volgens de Limburger Koerier. Jans scoorde direct na rust en een half uur later.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "ESV",
+   "d": "1937-12-26",
+   "gf": 5,
+   "ga": 1,
+   "ht": "3-0",
+   "plaats": "Venlo",
+   "rf": "Machielsen",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-12-27",
+     "rubriek": "K.N.V.B. 2e klasse: V.V.V.—E.S.V. 5—1 (verslag)",
+     "delpher": "MMGAVL01:000024647:mpeg21:a0075",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-12-27",
+     "rubriek": "Tweede klas: V.V.V.—E.S.V. 5-1",
+     "delpher": "ddd:010989027:mpeg21:a0207",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "v.d. Horst",
+    "Sef Heger",
+    "Schreurs",
+    "Jans",
+    "Holthuysen",
+    "Bouten"
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "12",
+     "p": "v.d. Horst",
+     "f": "pen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "30",
+     "p": "Sef Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "m": "40",
+     "p": "Schreurs"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "m": "49",
+     "p": "Jans"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      1
+     ],
+     "m": "70",
+     "p": "middenvoor ESV"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      1
+     ],
+     "m": "75"
+    }
+   ],
+   "note": "Tweede Kerstdag aan De Kraal; VVV in de bekende opstelling. Makers volgens de Nieuwe Venlosche Courant; de Limburger Koerier noemt na de strafschop van Van der Horst de linkshalf, Jans en twee keer Holthuyzen. Een doelpunt van Jans werd ten onrechte afgekeurd. Minuten deels geschat.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Helmond",
+   "d": "1938-01-02",
+   "gf": 7,
+   "ga": 1,
+   "ht": "1-0",
+   "plaats": "Venlo",
+   "rf": "Gielens",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-01-03",
+     "rubriek": "K.N.V.B. 2e klasse: V.V.V.—Helmond 7—1 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000014944:mpeg21:a0077",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1938-01-03",
+     "rubriek": "2e klasse B: V.V.V. verplettert Helmond",
+     "delpher": "ddd:010985826:mpeg21:a0215",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "Everaerts",
+    "Simons",
+    "Schreurs",
+    "v.d. Horst",
+    "Grosveld",
+    "Holthuysen",
+    "Jan Heger",
+    "Sef Heger",
+    "Jans",
+    "Bouten"
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "35",
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "53",
+     "p": "Jan Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "m": "55",
+     "p": "Sef Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "m": "70",
+     "p": "Jans"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      1
+     ],
+     "m": "75",
+     "p": "Helmond"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      1
+     ],
+     "m": "77",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      6,
+      1
+     ],
+     "m": "82",
+     "p": "Sef Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      7,
+      1
+     ],
+     "m": "86",
+     "p": "Sef Heger"
+    }
+   ],
+   "note": "In sneeuw gespeeld; het enige duel in de 2e klasse B dat die dag doorging. Sef Heger maakte drie doelpunten. Minuten deels geschat.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "TSC",
+   "d": "1938-01-09",
+   "gf": 2,
+   "ga": 0,
+   "ht": "0-2",
+   "plaats": "Oosterhout",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1938-01-11",
+     "rubriek": "K.N.V.B.: T.S.C.—V.V.V. 0—2 (verslag)",
+     "delpher": "ddd:010985833:mpeg21:a0186",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-01-10",
+     "rubriek": "V.V.V. aan den kop",
+     "delpher": "MMGAVL01:000014964:mpeg21:a0050",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "15",
+     "p": "linksbuiten VVV"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "m": "25",
+     "p": "rechtsbinnen VVV"
+    }
+   ],
+   "note": "Op een modderig en glad veld in Oosterhout. De verslaggever noemt de makers alleen bij hun positie. Door deze zege en een nederlaag van De Valk nam VVV de leiding in de 2e klasse B over."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Tivoli",
+   "d": "1938-01-16",
+   "gf": 3,
+   "ga": 0,
+   "ht": "2-0",
+   "plaats": "Venlo",
+   "rf": "Machielsen",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1938-01-17",
+     "rubriek": "V.V.V.—Tivoli 3—0",
+     "delpher": "ddd:010985838:mpeg21:a0172",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-01-17",
+     "rubriek": "K.N.V.B. 2e klasse: V.V.V.—Tivoli 3—0 (verslag)",
+     "delpher": "MMGAVL01:000014974:mpeg21:a0023",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "Jans",
+    "Jan Heger",
+    "Holthuysen"
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "20",
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "30",
+     "p": "Jan Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "m": "87",
+     "p": "Jan Heger"
+    }
+   ],
+   "note": "Jans opende de score uit een vrije trap, Jan Heger maakte de andere twee. Bij Tivoli speelde oud-VVV'er Alberts. Minuten deels geschat.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Wilhelmina",
+   "d": "1938-01-23",
+   "gf": 3,
+   "ga": 0,
+   "ht": "0-2",
+   "plaats": "'s-Hertogenbosch",
+   "rf": "Wevers",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-01-24",
+     "rubriek": "K.N.V.B. 2e klasse: Wilhelmina—V.V.V. 0—3 (verslag)",
+     "delpher": "MMGAVL01:000014982:mpeg21:a0023",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1938-01-24",
+     "rubriek": "2e klasse B: V.V.V. en De Valk winnen met flinke cijfers",
+     "delpher": "ddd:010985844:mpeg21:a0144",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "Simons",
+    "Everaerts",
+    "Grosveld",
+    "Schreurs",
+    "Jan Heger",
+    "Holthuysen",
+    "Bouten",
+    "Jans",
+    "Sef Heger"
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "6",
+     "p": "Bouten"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "m": "30"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      3
+     ],
+     "m": "80",
+     "p": "Sef Heger"
+    }
+   ],
+   "note": "Beide ploegen compleet; veel Venlose supporters. Bouten scoorde na een afgeweerd schot van Jan Heger; de maker van de 0-2 is in de OCR van het verslag niet leesbaar. Sef Heger, twee keer onderuitgehaald, maakte de 0-3. Minuten deels geschat.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
    "d": "1938-01-30",
    "tp": "A",
    "c": "V",
@@ -4675,6 +6427,194 @@
    ],
    "status": "één bron",
    "een_bron": true
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Helmondia",
+   "d": "1938-02-20",
+   "gf": 3,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1938-02-21",
+     "rubriek": "V.V.V. wint den voorlaatsten wedstrijd",
+     "delpher": "ddd:010933507:mpeg21:a0154",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1938-02-21",
+     "rubriek": "Helmondia verliest met 3-1 van V.V.V.",
+     "delpher": "MMRHCE01:000045835:mpeg21:a0051",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-02-21",
+     "rubriek": "uitslagen: VVV—Helmondia 3—1",
+     "delpher": "MMGAVL01:000015019:mpeg21:a0071",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Voorlaatste competitieduel; VVV kwam daarmee op gelijke hoogte met De Valk. Geen verslag met doelpuntenmakers gevonden."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "De Valk",
+   "d": "1938-03-13",
+   "gf": 1,
+   "ga": 1,
+   "ht": "1-1",
+   "plaats": "Valkenswaard",
+   "rf": "Twisterling",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1938-03-14",
+     "rubriek": "Tweede klas: De Valk—V.V.V. 1—1 (verslag)",
+     "delpher": "ddd:010985886:mpeg21:a0144",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-03-14",
+     "rubriek": "K.N.V.B.: De Valk—V.V.V. 1—1 (verslag)",
+     "delpher": "MMGAVL01:000015040:mpeg21:a0073",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "Everaerts",
+    "Simons",
+    "Schreurs",
+    "v.d. Horst",
+    "Grosveld",
+    "Holthuysen",
+    "Sef Heger",
+    "Jan Heger",
+    "Jans",
+    "Bouten"
+   ],
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "m": "3",
+     "p": "Krieken"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "m": "30",
+     "p": "Jans"
+    }
+   ],
+   "note": "Laatste competitieduel en beslissing om de titel, voor ongeveer 7500 toeschouwers (Nieuwe Venlosche Courant). Krieken duwde Niessen met de bal over de doellijn; Jans maakte na een half uur gelijk. Door het gelijke spel werd De Valk kampioen (De Valk mocht bovendien een duel tegen ESV overspelen en won dat) en eindigde VVV als tweede (14-2-2, 66-25). Alle elf VVV-spelers worden in het verslag van de Limburger Koerier genoemd.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "Vriendschappelijk",
+   "c": "V",
+   "h": 1,
+   "o": "Rheden",
+   "d": "1938-03-27",
+   "gf": 3,
+   "ga": 2,
+   "ht": "1-2",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-03-28",
+     "rubriek": "V.V.V.—Rheden 3—2 (vriendschappelijk, verslag)",
+     "delpher": "MMGAVL01:000015054:mpeg21:a0020",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "Jans"
+   ],
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Rheden"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ],
+     "p": "Rheden"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "m": "40",
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      2
+     ]
+    }
+   ],
+   "note": "Oefenduel aan De Kraal voor matige belangstelling tegen het Oostelijke Rheden. VVV kwam 0-2 achter, Jans verkleinde voor rust; na rust boog VVV de achterstand om in een 3-2 zege.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
   },
   {
    "seizoen": "1937-1938",
@@ -5294,6 +7234,162 @@
     "Holthuysen"
    ],
    "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag noemt (wissels bestonden nog niet, dus zij speelden de hele wedstrijd of vielen uit); opstelling onvolledig. Voornamen onbekend tenzij genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "LVB-wisselschild",
+   "c": "V",
+   "h": 1,
+   "o": "RFC Roermond",
+   "d": "1938-06-12",
+   "gf": 3,
+   "ga": 2,
+   "ht": "1-2",
+   "plaats": "Venlo",
+   "rd": "4e ronde",
+   "rf": "De Haardt",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-06-13",
+     "rubriek": "Om het L.V.B.-schild: V.V.V.—Roermond 3—2 (verslag)",
+     "delpher": "MMGAVL01:000015240:mpeg21:a0043",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "Jans",
+    "Holthuysen",
+    "Bouten",
+    "Nass",
+    "Johan Niessen"
+   ],
+   "note": "Om het wisselschild van de Limburgse Voetbalbond, aan De Kraal. Roermond speelde volgens de Nieuwe Venlosche Courant ruw; Huyzer werd van het veld gestuurd. Ruststand 1-2 (maker van de VVV-treffer voor rust niet genoemd); na rust maakte Jans gelijk uit een voorzet van Holthuijsen en zette Nass een voorzet van Bouten om in 3-2.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "LVB-wisselschild",
+   "c": "V",
+   "h": 1,
+   "o": "Staatsmijn Emma",
+   "d": "1938-06-19",
+   "gf": 3,
+   "ga": 2,
+   "ht": "1-0",
+   "plaats": "Venlo",
+   "rd": "halve finale",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-06-20",
+     "rubriek": "Om het L.V.B.-schild: V.V.V.—Staatsmijn Emma 3—2 (verslag)",
+     "delpher": "MMGAVL01:000015253:mpeg21:a0053",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "Jans",
+    "Bouten"
+   ],
+   "genoemd": {
+    "VVV": [
+     "van Leersum (linksback)",
+     "Heger (maker 2-1)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Staatsmijn Emma"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Jans"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "p": "Staatsmijn Emma"
+    }
+   ],
+   "note": "Halve finale van het LVB-schild aan De Kraal, in de Venlose kermisweek; matig duel. Van Leersum speelde linksback.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+  },
+  {
+   "seizoen": "1937-1938",
+   "tp": "A",
+   "competitie": "LVB-wisselschild",
+   "c": "V",
+   "h": 1,
+   "o": "Willem I",
+   "d": "1938-06-26",
+   "gf": 5,
+   "ga": 3,
+   "plaats": "Venlo",
+   "rd": "finale",
+   "rf": "Gielens",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-06-27",
+     "rubriek": "Om het L.V.B.-schild: V.V.V.—Willem I 5—3 (verslag)",
+     "delpher": "MMGAVL01:000015269:mpeg21:a0060",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "Bouten",
+    "Jans",
+    "Nass",
+    "Holthuysen",
+    "Johan Niessen"
+   ],
+   "note": "Finale om het schild van de Limburgse Voetbalbond aan De Kraal; VVV won het schild. VVV in de bekende opstelling, Willem I (Maastricht) met een invaller. Bouten was de beste aanvaller; Nass maakte de 3-0 en Holthuysen de 4-1. De overige makers staan niet in het verslag.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
   },
   {
    "seizoen": "1938-1939",

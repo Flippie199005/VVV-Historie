@@ -57,17 +57,45 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     verwijderd, alleen krant + datum;
   - gecontroleerd: per speler is `totaal` = `betaald` + `amateur` (geen afwijkingen), `check.py`
     geeft 0 fouten.
+- Blok 1936-1938, seizoen 1937-38 via Delpher (10-12-2026, tweede ronde):
+  - alle 18 competitieduels 2e klasse B ingevoerd (VVV 2e, 14-2-2, 66-25: klopt met de eindstand).
+    Helmond–VVV (10-10-1937) staat als 3-3: op het veld 3-2, maar de protestcommissie kende op
+    27-11-1937 een afgekeurd doelpunt van J. Heger alsnog toe;
+  - 7 overige duels: oefenduels tegen PSV (15-8-1937), Longa (29-8), Eindhoven (28-11) en Rheden
+    (27-3-1938), en het LVB-schild 1938 (4e ronde RFC Roermond 12-6, halve finale Staatsmijn Emma
+    19-6, finale Willem I 26-6: VVV wint het schild);
+  - per duel: speelplaats, ruststand, scheidsrechter en doelpuntenmakers waar bekend; opstellingen
+    alleen met namen die het verslag met zekerheid noemt (volledig bij o.a. De Valk thuis en uit en
+    Helmond thuis). Bronnen: Nieuwe Venlosche Courant en Limburger Koerier, aangevuld met
+    Eindhovensch Dagblad, Limburgsch Dagblad en De Zuid-Willemsvaart (Delpher-sleutel per bron);
+  - nieuwe spelers: Everaerts, Sef Heger, Pannemans, Nass. `check.py`: 0 fouten; per speler
+    `totaal` = `betaald` + `amateur`.
 
 **Openstaand**
 - Werklijst amateurtijd in `docs/SEIZOENSTATUS.md` (meeste winst eerst). Het profvoetbal gaat voor.
 - Seizoenen zonder stand: 1911-13, 1914-15 en 1922-23 t/m 1943-44 (zie `DATAMODEL.md`, *Stand*).
 - Blok 1936-1938:
-  - 1937-38: alle 18 competitieduels (2e klasse B, VVV 2e, 66-25) ontbreken nog, net als
-    oefenduels uit het najaar van 1937. Wacht op knipsels (Delpher is vanuit deze omgeving niet
-    bereikbaar, en voetbalarchieven.nl heeft voor dit seizoen alleen de eindstand).
-  - 1936-37: geen enkel duel heeft een opstelling. Bij VVV–De Baronie (25-10-1936) staat de
-    opstelling wel in de notitie, maar er spelen twee Hegers in (half en voorhoede). Welke is
-    Jan Heger? Pas daarna `spelers` invullen.
+  - **Drie Hegers (vraag aan Dave).** In 1937-38 spelen Jan Heger, de jonge voorhoedespeler
+    Sef/Sjef Heger (de NVC schrijft ook "Jos. Heger"; nu ingevoerd als "Sef Heger") en de oudere
+    linkshalf "S. Heger", die op 15-8-1937 afscheid nam maar nog invalt (de NVC noemt hem bij
+    VVV–Wilhelmina 7-11-1937 "Mondje"/"M. Heger", oud-aanvoerder). Die laatste staat nog niet in
+    `spelers`, net als elke "Heger"/"J. Heger" zonder duidelijke voornaam (staan in `genoemd`).
+    Graag: de juiste naam van S./M. Heger, en of "Sef Heger" de goede naam is.
+  - 1936-37: geen enkel duel heeft een opstelling. Bij VVV–De Baronie (25-10-1936) spelen twee
+    Hegers (half en voorhoede). Waarschijnlijk is de half de oudere S./M. Heger (zie hierboven) en
+    de voorhoedespeler Jan of Sef Heger. Dat staat niet vast, dus `spelers` blijft leeg.
+  - 1937-38, twijfelgevallen:
+    - VVV–Wilhelmina 7-11: de NVC geeft de 5-2 aan Jans, de Limburger Koerier aan Holthuyzen
+      (Jans ingevoerd).
+    - VVV–ESV 26-12: de makers wijken per krant af (NVC gevolgd, verschil in de notitie).
+    - Onvolledig: VVV–Tegelen 19-9 (OCR slecht, alleen makers in de notitie), Tivoli–VVV en
+      TSC–VVV (makers alleen als positie), VVV–Helmondia 20-2 (geen verslag gevonden).
+      Knipsels uit het Noord-Limburgs Dagblad kunnen dit aanvullen.
+    - Het oefenduel PSV–VVV in Eindhoven (eind augustus 1937) en mogelijke oefenduels in het
+      voorjaar van 1938 zijn nog niet gevonden.
+    - Spellingen in de bronnen: Everaerts/Everaerdts/Everaets/Everarts, Grosveld/Grosfeld(t),
+      Holthuysen/Holthuyzen/Holthuijzen. In `spelers` staat steeds één naam.
+    - Doelman Weber (oefenduel PSV) staat alleen in `genoemd`.
   - Spellingvarianten in dit blok: Grosfeld/Grosveld, Van der Horst/v.d. Horst,
     Holthuysen/Holthuijzen. In `spelers` steeds de bestaande naam gebruiken.
 - Buiten dit blok: de bron van 24-12-1905 (Wilhelmina Roermond) heeft nog `bestanden` en
@@ -81,6 +109,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **A/C, stadion bij amateurduels:** het amateurblok geeft alleen `plaats` door. Het stadion
   (bijv. De Kraal, dat in notities wordt genoemd) kan nu niet als `st`/`stadion` worden opgenomen.
   Graag een veld in `DATAMODEL.md` (C) en het doorgeven in `build_data.py` (A).
+- **A, toeschouwers bij amateurduels:** het amateurblok in `build_data.py` geeft `a` niet door.
+  Bij De Valk–VVV (13-3-1938, ca. 7500) en VVV–De Valk (21-11-1937, ca. 3000) staat het aantal
+  nu alleen in de notitie. Voorstel: `a` uit de brondata overnemen.
+- **A/C, invaller in de amateurtijd:** bij Picus–VVV (5-12-1937) vermeldt het verslag dat
+  Jan Hofstede na ongeveer een uur de geblesseerde Jan Heger verving. Het amateurblok zet iedereen
+  in `spelers` als basisspeler; Hofstede staat daarom alleen in `genoemd`. Graag een manier om een
+  invaller in de brondata op te nemen (bijv. `invallers: [{naam, voor, m}]`).
 
 ## C – Schema & automatisering
 
