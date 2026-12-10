@@ -3569,7 +3569,8 @@
      ],
      "p": "Jans"
     }
-   ]
+   ],
+   "plaats": "Venlo"
   },
   {
    "seizoen": "1936-1937",
@@ -3702,7 +3703,8 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "plaats": "Tilburg"
   },
   {
    "seizoen": "1936-1937",
@@ -3838,7 +3840,8 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "plaats": "Eindhoven"
   },
   {
    "seizoen": "1936-1937",
@@ -4125,7 +4128,8 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "plaats": "Breda"
   },
   {
    "seizoen": "1936-1937",
@@ -4225,7 +4229,8 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "plaats": "Valkenswaard"
   },
   {
    "seizoen": "1936-1937",
@@ -4354,7 +4359,8 @@
     }
    ],
    "status": "bevestigd",
-   "note": "Met deze zege werd Willem II kampioen van de 2e klasse B. Het eerste duel tussen beide clubs in Venlo, op 22 november 1936, werd bij een 1-1-stand gestaakt (Nieuwe Venlosche Courant, 23 november 1936)."
+   "note": "Met deze zege werd Willem II kampioen van de 2e klasse B. Het eerste duel tussen beide clubs in Venlo, op 22 november 1936, werd bij een 1-1-stand gestaakt (Nieuwe Venlosche Courant, 23 november 1936).",
+   "plaats": "Venlo"
   },
   {
    "seizoen": "1936-1937",
@@ -4527,7 +4533,8 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "plaats": "Venlo"
   },
   {
    "seizoen": "1936-1937",
@@ -4608,7 +4615,8 @@
     }
    ],
    "status": "bevestigd",
-   "note": "Vriendschappelijke wedstrijd aan De Kraal tegen U.V.V. uit Utrecht, een 2e klasser uit de westelijke afdeling."
+   "note": "Vriendschappelijke wedstrijd aan De Kraal tegen U.V.V. uit Utrecht, een 2e klasser uit de westelijke afdeling.",
+   "plaats": "Venlo"
   },
   {
    "seizoen": "1936-1937",
@@ -4639,7 +4647,8 @@
     }
    ],
    "status": "bevestigd",
-   "note": "Vriendschappelijke wedstrijd op Hemelvaartsdag aan De Kraal tegen oud-eersteklasser S.C.H. uit Nijmegen, zonder Bakhuys en Th. Holthuijzen bij VVV. Pannemans maakte in de tweede helft gelijk; na een nieuwe voorsprong van S.C.H. (toen Weber onnodig uitliep) bracht Jans de stand kort voor het einde op 2-2. J. Heger miste vlak voor tijd nog de winnende."
+   "note": "Vriendschappelijke wedstrijd op Hemelvaartsdag aan De Kraal tegen oud-eersteklasser S.C.H. uit Nijmegen, zonder Bakhuys en Th. Holthuijzen bij VVV. Pannemans maakte in de tweede helft gelijk; na een nieuwe voorsprong van S.C.H. (toen Weber onnodig uitliep) bracht Jans de stand kort voor het einde op 2-2. J. Heger miste vlak voor tijd nog de winnende.",
+   "plaats": "Venlo"
   },
   {
    "seizoen": "1937-1938",
@@ -4684,11 +4693,6 @@
     },
     {
      "naam": "Venlosche Courant",
-     "bestanden": [
-      "1796512464245_image.png",
-      "1796512468065_image.png"
-     ],
-     "aangeleverd_door": "Dave",
      "rubriek": "Om den K.N.V.B. beker – V.V.V.–Heerlen Sport 2–0",
      "datum": "1938-04-11"
     }
@@ -4756,12 +4760,7 @@
     {
      "naam": "Venlosche Courant",
      "datum": "1938-04-19",
-     "rubriek": "V.V.V. in de volgende bekerronde – Palemig in eigen huis geklopt",
-     "bestanden": [
-      "1796512889189_image.png",
-      "1796512897701_image.png"
-     ],
-     "aangeleverd_door": "Dave"
+     "rubriek": "V.V.V. in de volgende bekerronde – Palemig in eigen huis geklopt"
     }
    ],
    "status": "bevestigd",
@@ -4868,11 +4867,7 @@
     {
      "naam": "Venlosche Courant",
      "datum": "1938-05-02",
-     "rubriek": "Om den K.N.V.B.-beker – V.V.V.–Maurits 6–2",
-     "bestanden": [
-      "MMGAVL01_000015138_mpeg21_p007_image.jpg"
-     ],
-     "aangeleverd_door": "Dave"
+     "rubriek": "Om den K.N.V.B.-beker – V.V.V.–Maurits 6–2"
     }
    ],
    "status": "bevestigd",
@@ -5006,12 +5001,7 @@
     {
      "naam": "Venlosche Courant",
      "datum": "1938-05-09",
-     "rubriek": "K.N.V.B.-bekerwedstrijden – V.V.V. bereikt de volgende beker-ronde",
-     "bestanden": [
-      "MMGAVL01_000015150_mpeg21_p006_image.jpg",
-      "MMGAVL01_000015150_mpeg21_p006.txt"
-     ],
-     "aangeleverd_door": "Dave"
+     "rubriek": "K.N.V.B.-bekerwedstrijden – V.V.V. bereikt de volgende beker-ronde"
     }
    ],
    "status": "bevestigd",
@@ -5183,11 +5173,7 @@
     {
      "naam": "Venlosche Courant",
      "datum": "1938-05-16",
-     "rubriek": "Om den K.N.V.B.-beker – Helmondia–V.V.V. 6–3",
-     "bestanden": [
-      "MMGAVL01_000015165_mpeg21_p003.txt"
-     ],
-     "aangeleverd_door": "Dave"
+     "rubriek": "Om den K.N.V.B.-beker – Helmondia–V.V.V. 6–3"
     }
    ],
    "status": "bevestigd",

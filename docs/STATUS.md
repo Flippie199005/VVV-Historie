@@ -50,12 +50,37 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Amateurduels in `pipeline/amateur/wedstrijden.json`, aangevuld met voetbalarchieven.nl
   (eindstanden 1911-12 t/m 1953-54). De 9 KNVB-duels van najaar 1954 als amateurduel.
 
+- Blok 1936-1938 (10-12-2026):
+  - speelplaats (`plaats`) ingevuld bij 9 duels uit 1936-37, op basis van de krantenkoppen en
+    verslagen (Venlo, Tilburg, Eindhoven, Breda, Valkenswaard);
+  - bronvermelding van de 5 bekerduels uit 1938 opgeschoond: bestandsnamen en de naam van Dave
+    verwijderd, alleen krant + datum;
+  - gecontroleerd: per speler is `totaal` = `betaald` + `amateur` (geen afwijkingen), `check.py`
+    geeft 0 fouten.
+
 **Openstaand**
 - Werklijst amateurtijd in `docs/SEIZOENSTATUS.md` (meeste winst eerst). Het profvoetbal gaat voor.
 - Seizoenen zonder stand: 1911-13, 1914-15 en 1922-23 t/m 1943-44 (zie `DATAMODEL.md`, *Stand*).
+- Blok 1936-1938:
+  - 1937-38: alle 18 competitieduels (2e klasse B, VVV 2e, 66-25) ontbreken nog, net als
+    oefenduels uit het najaar van 1937. Wacht op knipsels (Delpher is vanuit deze omgeving niet
+    bereikbaar, en voetbalarchieven.nl heeft voor dit seizoen alleen de eindstand).
+  - 1936-37: geen enkel duel heeft een opstelling. Bij VVV–De Baronie (25-10-1936) staat de
+    opstelling wel in de notitie, maar er spelen twee Hegers in (half en voorhoede). Welke is
+    Jan Heger? Pas daarna `spelers` invullen.
+  - Spellingvarianten in dit blok: Grosfeld/Grosveld, Van der Horst/v.d. Horst,
+    Holthuysen/Holthuijzen. In `spelers` steeds de bestaande naam gebruiken.
+- Buiten dit blok: de bron van 24-12-1905 (Wilhelmina Roermond) heeft nog `bestanden` en
+  `aangeleverd_door`.
 
 **Klaar voor andere chat**
-- —
+- **A (Data-prof), `build_data.py`:** het amateurblok zet `een_bron` alleen als er minder dan
+  twee bronregels zijn. VVV–Sittard (30-1-1938) heeft in de brondata `een_bron: true`, maar twee
+  regels uit dezelfde krant (aankondiging + verslag), en krijgt op de site dus geen markering.
+  Voorstel: neem `een_bron` uit de brondata over als die is gezet.
+- **A/C, stadion bij amateurduels:** het amateurblok geeft alleen `plaats` door. Het stadion
+  (bijv. De Kraal, dat in notities wordt genoemd) kan nu niet als `st`/`stadion` worden opgenomen.
+  Graag een veld in `DATAMODEL.md` (C) en het doorgeven in `build_data.py` (A).
 
 ## C – Schema & automatisering
 
