@@ -130,6 +130,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - de Zilveren Bal 1954 was een amateurtoernooi (VVV nog amateur): de duels krijgen in
     `build_data.py` nu geen `tp: "A"`, en in de tijdlijn staat de prijs als tijdperk B;
   - tijdlijntekst: bij een prijs op "-schild" hoort "VVV wint **het** …" (nu "de").
+- **C, speelduur:** de Zilveren Bal 1954 werd tot en met de halve finale over 2x30 minuten
+  gespeeld; alleen de finale duurde 2x45 (opgave Dave 10-12-2026). Dat staat nu als tekst in
+  `knvb_najaar1954.json` (uitleg + notities) en de geschatte doelpuntminuten zijn erop aangepast.
+  Er is geen veld voor speelduur; voorstel: een veld (bijv. `duur: 60`) zodat minutentellingen en
+  weergave ermee rekening kunnen houden.
 
 ## C – Schema & automatisering
 
