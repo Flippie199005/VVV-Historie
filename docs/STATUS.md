@@ -145,8 +145,42 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 19 nieuwe spelers (o.a. Leenen, Faessen, Fr. Paes, Tieleman, v. Dijck, Dielen, v.d. Water,
     Vullinghs, Buskes, M. van Gasselt, Chr. van Gasselt). `check.py`: 0 fouten; `node test.js` en
     `test_claude.js` zonder fouten; per speler `totaal` = `betaald` + `amateur`.
+- Blok 1903-1905 via Delpher (10-12-2026): kranten (Venloosch Nieuwsblad, Venloosche Courant, Limburger
+  Koerier, Brabantse bladen) en tijdschriften (Het Sportblad, Nederlandsche Sport, Sportkroniek) doorzocht.
+  Nu 5 duels in 1905, het oudste blijft VVV–Vitesse (Maastricht) op 14-5-1905. Uit 1903 en 1904 is geen duel
+  onder de naam VVV gevonden.
+  - **nieuw:** Vitesse (Maastricht)–VVV 7-1 (11-6-1905, ruststand 3-1, scheidsrechter "v. A."), de return in
+    Maastricht. De eindstand volgt uit het verloop in het verslag (Limburger Koerier 1905-06-15) en staat niet
+    letterlijk in de krant; dat staat in de notitie. `een_bron: true`;
+  - VVV–THOR 28-5-1905: de tegenstander was **THOR 2** (advertentie Venloosche Courant 1905-05-28: "het tweede
+    elftal van T.H.O.R. en het eerste van V.V.V."), `o` aangepast naar "THOR 2 (Venlo)";
+  - Wilhelmina–VVV 24-12-1905: `seizoen` ingevuld (1905-1906) en de bronvermelding opgeschoond
+    (`bestanden` en `aangeleverd_door` weg);
+  - Delpher-links (`url`) bij de bronnen van alle duels uit 1905;
+  - speelplaatsen in `stadions.json` (`wedstrijden`): De Kraal bij 14-5, 28-5 en 20-8-1905 (met bron), en twee
+    nieuwe terreinen: het terrein van Vitesse achter de Céramique (Maastricht) en het terrein aan de
+    Mijnheerkens (Roermond). Bij `thuisstadions` → VVV-Venlo staat in `open` de oudste vondst (14-5-1905);
+  - geen opstellingen: de verslagen uit 1905 noemen bij VVV geen spelersnamen. `check.py` 0 fouten,
+    `node test.js` en `test_claude.js` zonder fouten.
 
 **Openstaand**
+- Blok 1903-1905:
+  - **Concordia (vraag aan Dave).** In 1904 speelt in Venlo de club Concordia ("de V. V. V. Concordia",
+    Venloosche Courant 1904-12-21). Gevonden: Concordia–Helmondia (aangekondigd voor 17-1-1904, op de kleine
+    heide achter 't Casino), Concordia–Wilhelmina Roermond 3-0 (paasmaandag 4-4-1904, Limburger Koerier
+    1904-04-06), Concordia–Helmondia 0-3 (december 1904) en Concordia–Willem II (aangekondigd voor 26-12-1904,
+    uitslag niet gevonden). Niet ingevoerd zolang niet vaststaat dat Concordia VVV is (zie ook
+    `oprichting.json`). "75 jaar V.V.V. '03" kan dit beslechten.
+  - **Niet onze VVV:** de V.V.V. in Maastricht (Villaparksche Voetbal Vereeniging) speelde in 1905 o.a.
+    Patronaat St. Mathias–V.V.V. 3-1 (3-9-1905) en een duel op 31-12-1905; in Den Haag/Amsterdam bestond ook
+    een V.V.V. Niet ingevoerd.
+  - **Brabantsche Voetbalbond 1905-06:** volgens `oprichting.json` speelde VVV dit seizoen voor het eerst
+    competitie (en werd kampioen 2e klasse). In Delpher geen enkele uitslag gevonden van augustus t/m december
+    1905; de duels met Wilhelmina (20-8 en 24-12) noemen geen competitie. Knipsels of de boeken nodig.
+  - **Krefeld:** de wedstrijd in Krefeld waarin Jac. Drost een been brak (uit de jubileumartikelen) is niet
+    gevonden; datum onbekend.
+  - **Vitesse–VVV 11-6-1905:** eindstand 7-1 afgeleid uit het verloop (zie *Af*); een tweede bron met de
+    uitslag zou welkom zijn.
 - Werklijst amateurtijd in `docs/SEIZOENSTATUS.md` (meeste winst eerst). Het profvoetbal gaat voor.
 - Seizoenen zonder stand: 1911-13, 1914-15 en 1922-23 t/m 1943-44 (zie `DATAMODEL.md`, *Stand*).
 - Blok 1936-1938:
@@ -199,10 +233,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     komen.
   - Gevonden buiten het blok (1909-10): VVV – SV Gelsenkirchen 5-2 op 3-7-1910 (Limburger Koerier
     5-7-1910), en een eerdere 0-5-nederlaag in Gelsenkirchen.
-- Buiten dit blok: de bron van 24-12-1905 (Wilhelmina Roermond) heeft nog `bestanden` en
-  `aangeleverd_door`.
 
 **Klaar voor andere chat**
+- **A/C, Delpher-link bij amateurbronnen:** bronnen in `amateur/wedstrijden.json` hebben nu soms een `url`
+  (Delpher-link, o.a. alle duels uit 1905). Het amateurblok in `build_data.py` geeft alleen "krant + datum"
+  door. Voorstel: de `url` meegeven in `bronnen`/`bronnenlijst`, zodat de site naar het krantenartikel kan
+  linken (veld in `DATAMODEL.md` door C).
 - **A (Data-prof), `build_data.py`:** het amateurblok zet `een_bron` alleen als er minder dan
   twee bronregels zijn. VVV–Sittard (30-1-1938) heeft in de brondata `een_bron: true`, maar twee
   regels uit dezelfde krant (aankondiging + verslag), en krijgt op de site dus geen markering.

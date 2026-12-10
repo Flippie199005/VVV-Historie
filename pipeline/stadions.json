@@ -68,6 +68,23 @@
         "Wikipedia – Stadion De Kraal"
       ],
       "notitie": "Thuishaven van Sportclub Venlo '54 (NBVB, 1954)."
+    },
+    "terrein-vitesse-maastricht": {
+      "naam": "Terrein van Vitesse (achter de Céramique)",
+      "plaats": "Maastricht",
+      "bronnen": [
+        "Limburger Koerier 1905-06-07",
+        "Limburger Koerier 1905-06-15"
+      ],
+      "notitie": "Speelveld van de Maastrichtse club Vitesse langs de Maas, achter de fabriek van de Société Céramique (1905)."
+    },
+    "terrein-mijnheerkens-roermond": {
+      "naam": "Terrein aan de Mijnheerkens",
+      "plaats": "Roermond",
+      "bronnen": [
+        "Venloosche Courant 1905-12-30"
+      ],
+      "notitie": "Speelveld van Wilhelmina (Roermond) in 1905."
     }
   },
   "thuisstadions": {
@@ -76,7 +93,7 @@
         "st": "de-kraal",
         "van": "1903-02-07",
         "tot": "1972-02-06",
-        "open": "Datum waarop VVV op De Kraal ging spelen nog nazoeken (chat B)."
+        "open": "Datum waarop VVV op De Kraal ging spelen nog nazoeken (chat B). Oudste vondst: 14-5-1905, 'bij café De Kraal op de heide' (Venloosch Nieuwsblad 1905-05-13); ook 28-5 en 20-8-1905 op het terrein bij De Kraal. Of het veld van 1905 hetzelfde is als het latere stadion aan de Kaldenkerkerweg, staat niet in de kranten."
       },
       {
         "st": "de-koel",
@@ -84,5 +101,29 @@
       }
     ]
   },
-  "wedstrijden": {}
+  "wedstrijden": {
+    "1905-05-14": {
+      "st": "de-kraal",
+      "bron": "Venloosch Nieuwsblad 1905-05-13",
+      "notitie": "Bij café De Kraal op de heide."
+    },
+    "1905-05-28": {
+      "st": "de-kraal",
+      "bron": "Venloosche Courant 1905-05-31",
+      "notitie": "Terrein nabij De Kraal; THOR 2 was de eerstgenoemde ploeg."
+    },
+    "1905-06-11": {
+      "st": "terrein-vitesse-maastricht",
+      "bron": "Limburger Koerier 1905-06-15"
+    },
+    "1905-08-20": {
+      "st": "de-kraal",
+      "bron": "Venloosche Courant 1905-08-20",
+      "notitie": "Terrein van VVV bij De Kraal."
+    },
+    "1905-12-24": {
+      "st": "terrein-mijnheerkens-roermond",
+      "bron": "Venloosche Courant 1905-12-30"
+    }
+  }
 }

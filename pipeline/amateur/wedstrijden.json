@@ -17,7 +17,8 @@
     {
      "naam": "Venloosch Nieuwsblad",
      "datum": "1905-05-13",
-     "rubriek": "Aankondiging: morgen match Vitesse – V.V.V. bij café De Kraal"
+     "rubriek": "Aankondiging: morgen match Vitesse – V.V.V. bij café De Kraal",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000031873:mpeg21:a0011"
     },
     {
      "naam": "Limburger Koerier",
@@ -34,29 +35,154 @@
    "c": null,
    "c_notitie": "Vóór 1905-06 speelde VVV alleen vriendschappelijke wedstrijden.",
    "h": 0,
-   "o": "THOR (Venlo)",
+   "o": "THOR 2 (Venlo)",
    "plaats": "Venlo",
    "gf": 1,
    "ga": 5,
-   "note": "Venlose derby op het terrein nabij De Kraal, met een aantal belangstellenden. THOR wordt eerst genoemd; beide clubs kwamen uit Venlo. De Venloosche Courant van zondag 28-05 kondigt de wedstrijd aan voor 'a.s. Zondag', de verslagen van 30 en 31 mei spreken van 'Zondagmiddag'.",
+   "note": "Venlose derby op het terrein nabij De Kraal, met een aantal belangstellenden. Volgens de advertentie in de Venloosche Courant speelde het eerste elftal van VVV tegen het tweede elftal van THOR (aanvang half vijf, entree 15 cent). THOR wordt eerst genoemd; beide clubs kwamen uit Venlo. De Venloosche Courant van zondag 28-05 kondigt de wedstrijd aan voor 'a.s. Zondag', de verslagen van 30 en 31 mei spreken van 'Zondagmiddag'.",
    "bronnen": [
     {
      "naam": "Venloosche Courant",
      "datum": "1905-05-28",
-     "rubriek": "Aankondiging T.H.O.R. – V.V.V."
+     "rubriek": "Advertentie: wedstrijd tweede elftal T.H.O.R. – eerste elftal V.V.V. achter De Kraal",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000004757:mpeg21:a0015"
+    },
+    {
+     "naam": "Venloosch Nieuwsblad",
+     "datum": "1905-05-27",
+     "rubriek": "Aankondiging: morgen match V.V.V. – T.H.O.R. nabij café De Kraal",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000031883:mpeg21:a0008"
     },
     {
      "naam": "Limburger Koerier",
      "datum": "1905-05-30",
-     "rubriek": "Uitslag F.H.O.R. [THOR] – V.V.V. 5–1"
+     "rubriek": "Uitslag F.H.O.R. [THOR] – V.V.V. 5–1",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001156143:mpeg21:a00030"
     },
     {
      "naam": "Venloosche Courant",
      "datum": "1905-05-31",
-     "rubriek": "Uitslag T.H.O.R. – V.V.V. 5–1"
+     "rubriek": "Uitslag T.H.O.R. – V.V.V. 5–1",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000004761:mpeg21:a0008"
     }
    ],
    "status": "bevestigd"
+  },
+  {
+   "seizoen": "1904-1905",
+   "d": "1905-06-11",
+   "tp": "A",
+   "c": null,
+   "c_notitie": "Vóór 1905-06 speelde VVV alleen vriendschappelijke wedstrijden.",
+   "h": 0,
+   "o": "Vitesse (Maastricht)",
+   "plaats": "Maastricht",
+   "gf": 1,
+   "ga": 7,
+   "ht": "3-1",
+   "rf": "v. A.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "VVV nam de leiding na een fout van rechtsback H. van Vitesse; maker niet genoemd"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "B.",
+     "notitie": "rechtsbuiten B., met een hard schot"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "notitie": "voor rust, uit een voorzet van rechtsbuiten B."
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "notitie": "voor rust, uit een voorzet van rechtsbuiten B."
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      1
+     ],
+     "p": "K.",
+     "notitie": "na rust; doelman K. van Vitesse speelde in de tweede helft als voorwaarts"
+    },
+    {
+     "v": 0,
+     "s": [
+      5,
+      1
+     ],
+     "p": "K."
+    },
+    {
+     "v": 0,
+     "s": [
+      6,
+      1
+     ],
+     "p": "K."
+    },
+    {
+     "v": 0,
+     "s": [
+      7,
+      1
+     ],
+     "notitie": "de middenvoor van Vitesse"
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "keeper (naam niet genoemd; volgens het verslag de enige VVV'er die uitblonk)"
+    ],
+    "Vitesse": [
+     "rechtsback H.",
+     "rechtsbuiten B.",
+     "keeper K. (na rust voorwaarts)",
+     "middenvoor"
+    ]
+   },
+   "note": "Return van de wedstrijd van 14 mei, gespeeld op zondag om 5 uur op het terrein van Vitesse achter de Céramique, langs de Maas. De eindstand staat niet letterlijk in het verslag maar volgt uit het verloop: VVV nam de leiding, Vitesse maakte voor rust 3-1 en na rust nog vier doelpunten (drie door de doelman die naar voren was gegaan, één door de middenvoor). Het verslag meldde dat Vitesse met spelers van de M.F.C. was versterkt; een ingezonden brief van een dag later spreekt dat tegen: alle spelers waren lid van Vitesse.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1905-06-07",
+     "rubriek": "Aankondiging voetbalmatch Vitesse (Maastricht) – V.V.V. Venlo op 11 juni",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001156161:mpeg21:a00028"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1905-06-15",
+     "rubriek": "Nieuws uit Maastricht: Vitesse (M.F.C.) contra V.V.V.",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001156175:mpeg21:a00038"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1905-06-16",
+     "rubriek": "Ingezonden: vergissing in het verslag Vitesse – V.V.V.",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001156177:mpeg21:a00028"
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
   },
   {
    "seizoen": "1905-1906",
@@ -79,23 +205,27 @@
     {
      "naam": "Venloosche Courant",
      "datum": "1905-08-20",
-     "rubriek": "Aankondiging: morgen Zondag te 5 ure bij De Kraal"
+     "rubriek": "Aankondiging: morgen Zondag te 5 ure bij De Kraal",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000004875:mpeg21:a0003"
     },
     {
      "naam": "Venloosche Courant",
      "datum": "1905-08-23",
-     "rubriek": "Uitslag: V.V.V. won met 3–1"
+     "rubriek": "Uitslag: V.V.V. won met 3–1",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000004877:mpeg21:a0006"
     },
     {
      "naam": "Limburger Koerier",
      "datum": "1905-08-25",
-     "rubriek": "Uitslag voetbalwedstrijd V.V.V. – R.V.C. Wilhelmina 3–1"
+     "rubriek": "Uitslag voetbalwedstrijd V.V.V. – R.V.C. Wilhelmina 3–1",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001154127:mpeg21:a00029"
     }
    ],
    "datum_notitie": "De Venloosche Courant met datum 20-08-1905 kondigt de wedstrijd aan voor 'morgen Zondag'; 20-08-1905 was een zondag (de krant verscheen de avond ervoor).",
    "status": "bevestigd"
   },
   {
+   "seizoen": "1905-1906",
    "d": "1905-12-24",
    "datum_notitie": "Afgeleid: de Venloosche Courant van zaterdag 30-12-1905 spreekt van 'Zondagnamiddag jl.', dus zondag 24-12-1905. Gespeeld op een terrein aan Mijnheerkens.",
    "tp": "A",
@@ -172,21 +302,19 @@
      "naam": "Limburger Koerier",
      "datum": "1905-12-29",
      "rubriek": "Sport – Voetbalmatch (Roermond)",
-     "bestanden": [
-      "Limburgse_Koerier_29-12-1905_Deel_1.jpg",
-      "Limburgse_Koerier_29-12-1905_Deel_2.jpg"
-     ],
-     "aangeleverd_door": "Dave"
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001158200:mpeg21:a00027"
     },
     {
      "naam": "Limburger Koerier",
      "datum": "1905-12-28",
-     "rubriek": "Roermond – Wilhelmina tegen V.V.V. Venlo"
+     "rubriek": "Roermond – Wilhelmina tegen V.V.V. Venlo",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001158197:mpeg21:a00044"
     },
     {
      "naam": "Venloosche Courant",
      "datum": "1905-12-30",
-     "rubriek": "Wilhelmina speelde tegen V.V.V. te Venlo"
+     "rubriek": "Wilhelmina speelde tegen V.V.V. te Venlo",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000004993:mpeg21:a0009"
     }
    ],
    "status": "bevestigd"

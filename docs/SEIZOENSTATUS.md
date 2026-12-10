@@ -137,13 +137,13 @@ Het lopende seizoen (2026-2027) staat er niet in.
 | 1913-1914 | 11 | 10 (10) | 0 | 0 | 11 | 11 | 7 / 0 | 0 | 40 |
 | 1937-1938 | 31 | 18 (18) | 24 | 6 | 1 | 2 | 13 / 18 | 0 | 27.5 |
 | 1905-1906 | 3 | 0 | 0 | 1 | 2 | 2 | 6 / 0 | 0 | 13 |
-| 1904-1905 | 2 | 0 | 0 | 0 | 2 | 2 | 1 / 0 | 0 | 7 |
+| 1904-1905 | 3 | 0 | 0 | 0 | 3 | 3 | 2 / 0 | 0 | 11 |
 
 ## Alle seizoenen
 
 | seizoen | duels | competitie (verwacht) | uitslag ≥2 bronnen | 1 bron | alleen clubarchief of geen bron | officieel zonder opstelling | doelpunt zonder maker (officieel / oefen) | verschillen | winst |
 |---|---|---|---|---|---|---|---|---|---|
-| 1904-1905 | 2 | 0 | 0 | 0 | 2 | 2 | 1 / 0 | 0 | 7 |
+| 1904-1905 | 3 | 0 | 0 | 0 | 3 | 3 | 2 / 0 | 0 | 11 |
 | 1905-1906 | 3 | 0 | 0 | 1 | 2 | 2 | 6 / 0 | 0 | 13 |
 | 1910-1911 | 23 | 10 | 12 | 11 | 0 | 9 | 30 / 33 | 0 | 58.2 |
 | 1911-1912 | 0 | 0 (8) | 0 | 0 | 0 | 0 | 0 / 0 | 0 | 40 |
