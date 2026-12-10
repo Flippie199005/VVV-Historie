@@ -125,15 +125,27 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   per speler. Nu 10 spelers (o.a. Jan Klaassens: 8 amateurduels vanaf 1948, 261 profduels); dat
   aantal groeit met elke opstelling uit de amateurtijd.
 
+- **Clublogo's per seizoen definitief** (10-12-2026, akkoord Dave): `clublogos.json` staat in
+  DATAMODEL als vast schema met de regel `van` ≤ seizoen ≤ `tot`, anders `standaard`. `stats.json` →
+  `logo_per_seizoen` geeft per seizoen het logo van VVV en van elke tegenstander. `check.py` meldt
+  wat er ontbreekt (`dekking.logo`).
+
 **Openstaand**
-- Uitbreidingen, één voor één met Dave: VVV-logo per seizoen en logo's van andere
-  clubs, sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
+- Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
 - `README.md` en `AGENTS.md` noemen `site/claude/` nog niet bij de mappen en verantwoordelijkheden.
 - `CLAUDE.md` noemt bij de bronnen nog niet dat voetbalarchieven.nl een volwaardige bron is en dat
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **E – logo's** (werklijst, ook in `stats.json` → `dekking.logo`):
+  1. VVV-logo's per periode in de beeldbank (soort `logo`, rol clublogo, met `van`/`tot` als
+     seizoen). Nu is er één VVV-logo zonder periode.
+  2. Tegenstanders zonder logo: 93 van de 127 in het betaald voetbal. Meeste duels eerst: SC Veendam
+     (68), Haarlem (57), FC Wageningen (30), SVV (27), SC Amersfoort (26), FC Vlaardingen (24),
+     AGOVV Apeldoorn (21), De Volewijckers, Elinkwijk en Jong PSV (20), Jong Ajax (19), NOAD (18),
+     Fortuna '54 (17), Blauw Wit (16).
+  3. Oude logo's van bestaande clubs als `periodes` (nu alleen Ajax 1991-2025).
 - **B – spelers in beide tijdperken:** pas 10 spelers staan zowel in de amateurtijd als in het
   betaald voetbal, omdat de meeste amateuropstellingen nog ontbreken. Vooral opstellingen uit
   1946-47 t/m 1953-54 (en de 9 KNVB-duels najaar 1954) laten zien wie als amateur begon. Delpher
@@ -168,7 +180,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (`thuisstadions` → `VVV-Venlo`), en de thuisvelden van tegenstanders vóór 1954. Nu zijn 202
   officiële amateurduels zonder stadion.
 - **D – frontend:** verzoek 11 (startscherm uit `week.json`, eigen rekenregels eruit) en verzoek 12
-  (stadion per wedstrijd en stadionpagina) verzoek 13 (debuutdetails en leeftijdsrecords) en verzoek 14 (tijdlijn en spelers in beide tijdperken) in
+  (stadion per wedstrijd en stadionpagina) verzoek 13 (debuutdetails en leeftijdsrecords) en verzoek 14 (tijdlijn en spelers in beide tijdperken) en verzoek 15 (logo per seizoen) in
   `docs/VERZOEKEN.md`.
 
 ## D – Frontend site/claude

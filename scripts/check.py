@@ -52,6 +52,11 @@ if stats:
     zs = stats.get("dekking", {}).get("zonder_stadion", {})
     if zs.get("officieel_betaald"):
         warnings.append(f"{zs['officieel_betaald']} officiële profduels zonder stadion (aanvullen in pipeline/stadions.json, chat A)")
+    dl = stats.get("dekking", {}).get("logo", {})
+    if dl.get("zonder_logo"):
+        warnings.append(f"{dl['zonder_logo']} van de {dl['tegenstanders_betaald']} tegenstanders in het betaald voetbal hebben geen logo (pipeline/clublogos.json, chat E)")
+    if not dl.get("vvv_periodes"):
+        warnings.append("VVV-Venlo heeft nog geen logo's per periode (beeldbank, rol clublogo, chat E)")
 if week:
     for key in ["peildatum", "jubilea", "mijlpalen", "weetjes", "achterstand"]:
         if key not in week:

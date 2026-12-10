@@ -183,6 +183,14 @@ Amateurseizoenen 1911-12 t/m 1953-54 (bron voetbalarchieven.nl) hebben daarnaast
 Alle foto's, posters, logo's en video's met hun koppelingen aan personen, wedstrijden,
 seizoenen en clubs. Zie `docs/BEELDEN.md`.
 
+## Clublogo's `site/clublogos.json` (gebouwd door `build_beelden.py`, inhoud chat E)
+`{club: {standaard?, periodes?: [{bestand, van?, tot?}]}}` voor VVV-Venlo én tegenstanders; clubnaam zoals in
+`data.json`. `van`/`tot` zijn seizoenen `JJJJ-JJJJ`. **Regel:** bij een seizoen geldt het logo uit `periodes`
+waarvan `van` ≤ seizoen ≤ `tot` (een ontbrekende grens is open), anders `standaard`. Bronnen: VVV-logo's uit de
+beeldbank (rol clublogo), logo's van tegenstanders uit `pipeline/clublogos.json` (site-assets, niet in de
+beeldbank). De frontend hoeft deze regel niet zelf toe te passen: `stats.json` → `logo_per_seizoen` geeft het
+resultaat.
+
 ## Media `site/media.json` (oud formaat, blijft bestaan voor de huidige pagina)
 `{ "persons": {naam: [item]}, "matches": {datum: [item]}, "seasons": {seizoen: [item]}, "clubs": {naam: {"logo": pad}} }`
 Elk item: `{ "src": pad, "thumb": pad, "caption": tekst, "date": datum }` (alles behalve `src` optioneel).
@@ -197,7 +205,7 @@ datum een officieel duel zonder opstelling is; toon dan bijv. "volgens bekende o
 
 | Veld | Inhoud |
 |---|---|
-| `dekking` | aantallen officiële duels (ook per tijdperk) en hoeveel daarvan geen opstelling, trainer of scheidsrechter hebben; `zonder_stadion` = `{officieel_betaald, officieel_amateur, afgeleid_officieel}` |
+| `dekking` | aantallen officiële duels (ook per tijdperk) en hoeveel daarvan geen opstelling, trainer of scheidsrechter hebben; `zonder_stadion` = `{officieel_betaald, officieel_amateur, afgeleid_officieel}`; `logo` = `{tegenstanders_betaald, zonder_logo, zonder_logo_meeste_duels[{club, duels}], vvv_periodes}` |
 | `spelers[persoon-id]` | `naam` + per tijdperk een blok: `betaald`, `amateur` (alleen als van toepassing) en altijd `totaal` (beide gecombineerd). Elk blok: `wedstrijden`, `basis`, `invaller`, `goals`, `seizoenen`, `debuut`, `afscheid` (bij betaald/totaal niet voor de huidige selectie), `eerste_doelpunt`, `eerste_per_type`? (`{B?, E?, P?}`: eerste bekerduel, Europese duel en play-off/nacompetitieduel). `debuut`, `afscheid` en `eerste_per_type` zijn wedstrijdverwijzingen plus wat de speler deed: `rol` (`basis`/`invaller`), `erin`?/`eruit`? (wisselminuut als tekst, `"?"` = gewisseld maar minuut onbekend), `goals`? (in die wedstrijd), `leeftijd`? (`{jaren, dagen}`, alleen bij volledige geboortedatum). `eerste_doelpunt`: wedstrijdverwijzing + `minuut`?, `strafschop`? (`true`), `leeftijd`? |
 | `records` | alleen betaald voetbal, elk top 10 als `[{id, naam, leeftijd{jaren, dagen}, wedstrijd}]`: `jongste_debutanten`, `oudste_debutanten`, `oudste_spelers` (leeftijd bij het laatste officiële duel; `huidige_selectie: true` als hij nog speelt), `jongste_doelpuntenmakers` (bij het eerste doelpunt). `zonder_geboortedatum` = persoon-ID's van profspelers zonder volledige geboortedatum (tellen niet mee in deze lijsten) |
 | `grens_betaald_voetbal` | datum vanaf wanneer een duel als betaald voetbal telt (als `tp` ontbreekt) |
@@ -205,6 +213,7 @@ datum een officieel duel zonder opstelling is; toon dan bijv. "volgens bekende o
 | `trainers_amateur[]` | zelfde velden als `trainers[]`, maar alleen voor officiële duels uit de amateurtijd (`tp: "A"`). Telt nergens mee (geen records/ranglijsten); bedoeld om op de pagina van een trainer zijn amateurduels apart te tonen (bijv. Toon van Beek, Arend Koolen) |
 | `scheidsrechters[]` | `naam`, `wedstrijden`, `W`, `G`, `V`, `W_ns`, `V_ns` (vanuit VVV), `voor`, `tegen`, `thuis`, `uit`, `eerste`, `laatste` |
 | `tijdlijn[]` | clubgeschiedenis in **beide tijdperken**, gesorteerd: `{d, soort, tekst, tijdperk, w?, bronnen?, zeker?, notitie?, id?, ids?, stadion?}`. `d` = `JJJJ-MM-DD`, `JJJJ-MM`, `JJJJ`, een seizoen `JJJJ-JJJJ` of een vrije aanduiding (`"1908 of 1909"`). `tijdperk` `A` (amateurtijd) of `B` (betaald voetbal). `bronnen` = leesbare bronvermeldingen (krant + datum, boek, website). `id` = persoon-ID (trainer), `ids` = persoon-ID's (soort `spelers`), `stadion` = stadion-ID. Soorten: `oprichting`, `naam` (clubnaam), `club` (overige clubgeschiedenis), `begin` (eerste profwedstrijd en eerste officiële profduel), `stadion` (eerste/laatste wedstrijd, naamswissel), `niveau`, `promotie`, `degradatie`, `prijs` (kampioenschap, beker, periodetitel, toernooi), `europa`, `record`, `trainer` (begin van elke trainersperiode), `jubileum` (lustra van de club), `spelers` (spelers die van de amateurtijd meegingen naar het betaald voetbal), `bestuur`, `overig`. Bronnen van de afleiding: uitslagen, `labels`, `clubnamen`, `oprichting` (tijdlijn en jubilea), de eindstanden van de amateurtijd (promotie/degradatie uit de klasse, kampioen bij plaats 1), `pipeline/stadions.json`, en losse gebeurtenissen uit `pipeline/tijdlijn.json` |
+| `logo_per_seizoen` | seizoen → `{club: bestand}`: per seizoen het logo van VVV (`VVV-Venlo`, of de `ploeg` zoals `Sportclub Venlo '54` als die een eigen logo heeft) en van elke tegenstander uit dat seizoen (alle wedstrijden, ook oefenduels en amateurtijd), volgens de regel bij *Clublogo's*. Een club zonder logo ontbreekt. Logo bij een wedstrijd: `logo_per_seizoen[seizoen van de wedstrijd][club]` |
 | `amateur_en_betaald[]` | spelers die in beide tijdperken voor VVV speelden: `{id, naam, amateur{wedstrijden, goals, van, tot?}, betaald{wedstrijden, goals, van, tot?}, totaal{wedstrijden, goals}}`, meeste duels eerst. In `spelers[id]` staat daarbij `beide_tijdperken: true`. Het aantal groeit naarmate er opstellingen uit de amateurtijd bijkomen |
 | `doelpunten` | officiële duels betaald voetbal: `met_minuut`, `snelste` (15 snelste VVV-goals), `blessuretijd` (VVV-goals in 90+), `late_beslissers` (laatste goal van de wedstrijd, vanaf de 85e minuut, door VVV: `soort` `winnende goal` of `gelijkmaker`), `per_kwartier` (`{blok: {voor, tegen}}`, alleen duels met compleet scoreverloop), `invallers` (top 25 scorende invallers: `id`, `naam`, `goals`, `invalbeurten`), `rust` (`bij_rust.voor/gelijk/achter` → W/G/V, `achter_bij_rust_gewonnen[]`, `voor_bij_rust_verloren[]` met `rust`). Een goal-item: `{minuut, wedstrijd, id?, naam}` |
 | `stadions` | per stadion-ID: `naam`, `plaats`, `geopend`?, `gesloten`?, `namen`? (`[{naam, van, tot?}]`, sponsornamen), `bronnen`, `notitie`?, `thuisstadion_vvv`? (`[{van, tot?}]`: periodes waarin VVV hier thuis speelde), `clubs`? (tegenstanders met dit thuisstadion), `uit_wedstrijddata`? (alleen bekend uit het veld `stadion` van een wedstrijd, nog niet in het register), en de resultaten van VVV in dit stadion: `betaald`/`amateur` (`wedstrijden`, `W`, `G`, `V`, `W_ns`, `V_ns`, `voor`, `tegen`, `thuis`, `uit`, `eerste`, `laatste`, `meeste_publiek`?) en `oefenduels` (aantal) |
@@ -241,5 +250,4 @@ moet werken zolang ze ontbreken.
 |---|---|---|
 | `seizoensinfo` | top-level | `{seizoen: {shirtsponsor, kledingmerk, logo: beeld-ID, tenue: beeld-ID}}` |
 | `van`, `naar` | speler | lijst `[{seizoen, club, soort: "transfer"/"huur"/"jeugd"/"einde loopbaan"}]` |
-| logo per periode | `site/clublogos.json` | `{club: {standaard, periodes: [{bestand, van, tot}]}}` voor VVV-Venlo én tegenstanders. Bij een wedstrijd: het logo uit `periodes` waarvan `van` ≤ seizoen ≤ `tot`, anders `standaard` |
 

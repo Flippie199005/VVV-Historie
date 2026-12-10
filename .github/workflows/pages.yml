@@ -32,7 +32,7 @@ jobs:
       - name: Afgeleide waarden controleren (stats.json moet overeenkomen met build_stats.py)
         run: |
           cd pipeline && python3 build_stats.py && cd ..
-          git diff --exit-code site/stats.json || (echo "FOUT: data.json of stadions.json gewijzigd zonder build_stats.py te draaien" && exit 1)
+          git diff --exit-code site/stats.json || (echo "FOUT: data.json, stadions.json, tijdlijn.json of clublogos.json gewijzigd zonder build_stats.py te draaien" && exit 1)
       - name: Data en media controleren
         run: python3 scripts/check.py
 

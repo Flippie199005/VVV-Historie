@@ -8,6 +8,7 @@ Leest site/data.json (draai eerst build_data.py) en berekent:
   tijdlijn      clubgeschiedenis in beide tijdperken: uitslagen, seizoenen, eindstanden amateurtijd, oprichting en
                 jubilea, stadions, trainers, en losse gebeurtenissen uit pipeline/tijdlijn.json
   amateur_en_betaald  spelers die in beide tijdperken voor VVV speelden
+  logo_per_seizoen  logo van VVV en van elke tegenstander per seizoen (bron site/clublogos.json)
   stadions      stadion per wedstrijd en stadiongeschiedenis (bron pipeline/stadions.json, zie stadions.py)
 
 Beheer: chat C (Schema & automatisering). Ruwe data komt van chat A en B; hier alleen afgeleide waarden.
@@ -573,6 +574,29 @@ def main():
                 'jubileum', 'prijs', 'promotie', 'degradatie', 'bestuur', 'overig']
     tl.sort(key=lambda x: (tl_sleutel(x), VOLGORDE.index(x['soort']) if x['soort'] in VOLGORDE else 99))
 
+    # ---------- clublogo per seizoen (bron site/clublogos.json, gebouwd door build_beelden.py, chat E) ----------
+    # Regel: het logo uit `periodes` waarvan van <= seizoen <= tot (seizoenen JJJJ-JJJJ), anders `standaard`.
+    logos = json.load(open(os.path.join(SITE, 'clublogos.json'), encoding='utf-8'))
+    def logo_voor(club, sz):
+        L = logos.get(club)
+        if not L: return None
+        for per in L.get('periodes', []):
+            if (not per.get('van') or per['van'] <= sz) and (not per.get('tot') or sz <= per['tot']): return per['bestand']
+        return L.get('standaard')
+    logo_per_seizoen = {}
+    clubs_per_seizoen = collections.defaultdict(set)
+    for m in M:
+        sz = seizoen_van(m); clubs_per_seizoen[sz].add(m['o']); clubs_per_seizoen[sz].add(m.get('ploeg') or 'VVV-Venlo')
+    for sz in sorted(clubs_per_seizoen):
+        rij = {c: logo_voor(c, sz) for c in sorted(clubs_per_seizoen[sz])}
+        logo_per_seizoen[sz] = {c: l for c, l in rij.items() if l}
+    zonder_logo = collections.Counter(m['o'] for _, m in offB if not logos.get(m['o']))
+    dekking_logo = {'tegenstanders_betaald': len({m['o'] for _, m in offB}),
+                    'zonder_logo': len(zonder_logo),
+                    'zonder_logo_meeste_duels': [{'club': c, 'duels': n} for c, n in
+                                                 sorted(zonder_logo.items(), key=lambda x: (-x[1], x[0]))[:25]],
+                    'vvv_periodes': len(logos.get('VVV-Venlo', {}).get('periodes', []))}
+
     # ---------- erelijst: prijzen uit labels per seizoen en uit toernooien (veld prijs) ----------
     erelijst = []
     for s in sorted(d['labels']):
@@ -594,7 +618,8 @@ def main():
            'grens_betaald_voetbal': GRENS_BETAALD,
            'dekking': {'officieel': len(off), 'officieel_betaald': len(offB), 'officieel_amateur': len(off) - len(offB), 'zonder_opstelling': len(zonder_lu), 'zonder_opstelling_amateur': len(zonder_lu_A),
                        'zonder_trainer': zonder_trainer, 'zonder_scheidsrechter': zonder_sr,
-                       'zonder_stadion': zonder_stadion},
+                       'zonder_stadion': zonder_stadion, 'logo': dekking_logo},
+           'logo_per_seizoen': logo_per_seizoen,
            'stadions': stadions, 'stadion_per_wedstrijd': stadion_per_wedstrijd,
            'spelers': dict(sorted(spelers.items())), 'trainers': trainers, 'trainers_amateur': trainers_amateur,
            'scheidsrechters': scheidsrechters, 'tijdlijn': tl, 'records': records, 'amateur_en_betaald': beide,
