@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 1485,
+ "_hoogste_id_ooit": 1486,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -36985,6 +36985,22 @@
     {
      "type": "seizoen",
      "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b1486",
+   "bestand": "logos/vvv-venlo-1982-1986.svg",
+   "soort": "logo",
+   "bijschrift": "Logo van VVV, seizoen 1982-83 t/m 1985-86",
+   "bron": "VVV-Venlo",
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo",
+     "rol": "clublogo",
+     "van": "1982-1983",
+     "tot": "1985-1986"
     }
    ]
   }

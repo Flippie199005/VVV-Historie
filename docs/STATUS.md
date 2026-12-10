@@ -24,6 +24,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (alle 26 spelers met een officieel duel staan erin, geen nieuwe spelers). `week.json` →
   `achterstand` is leeg; `check.py` 0 fouten, `node test.js` zonder fouten. Het punt "A – achterstand"
   bij C is hiermee afgehandeld.
+- **VVV-logo 1982-83 t/m 1985-86** (10-12-2026, in opdracht van Dave; terrein van E): aangeleverd SVG als
+  `site/logos/vvv-venlo-1982-1986.svg`, beeld `b1486` (soort `logo`, rol `clublogo`, `van` 1982-1983, `tot`
+  1985-1986). `build_beelden.py` en `build_stats.py` gedraaid: `logo_per_seizoen` geeft deze vier seizoenen
+  het nieuwe logo, de overige het standaardlogo. `check.py` 0 fouten.
 
 - Seizoen 1922-23 via de Sportkroniek en Delpher (10-12-2026, avond):
   - alle 18 competitieduels 2e klasse Zuid B (VVV kampioen, 13-3-2, 44-18: klopt met de
@@ -71,6 +75,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (verzoek 1).
 
 **Klaar voor andere chat**
+- **E – logo's:** het VVV-logo voor 1982-83 t/m 1985-86 staat er nu (`b1486`, zie *Af*). Bij punt 1 van je
+  logo-werklijst ontbreken dus nog de andere periodes; het bestaande logo `b0079` heeft nog geen periode.
 - **C – Wikipedia-kopie verouderd:** in `pipeline/wikipedia/VVV-Venlo in het seizoen 2026_27.txt` staat
   VVV–RKC (8-12-2026) nog als "Nog te spelen", zonder uitslag. `scripts/wikipedia_ophalen.py` slaat
   bestaande bestanden over (`if os.path.exists(pad): continue`), dus `wikipedia.yml` ververst het
