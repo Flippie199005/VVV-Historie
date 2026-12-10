@@ -72,6 +72,10 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/speler/gijs-nass');{const t=txt(nw,'#main');ok(/Eerste wedstrijd/.test(t)&&/LVB-wisselschild/.test(t),'eerste_wedstrijd naast het debuut');ok(/1937-1938/.test(txt(nw,'table'))||[...nw.document.querySelectorAll('table')].some(x=>/1937-1938/.test(x.textContent)),'carrière: seizoen met alleen toernooiduels (1937-1938)');ok(/Niet officieel/.test(t)&&/2 duels \(LVB-wisselschild\)/.test(t),'carrière: overig apart')}
   {const m=DD.matches.find(x=>x.duur===60);if(m){const wid=Object.entries(n.MID()).find(([k,v])=>v.d===m.d&&v.duur===60)[0];await go(nw,'#/wedstrijd/'+wid);ok(/Speelduur\s*2x30/.test(txt(nw,'dl.info')),'speelduur 2x30 bij '+wid)}}
   await go(nw,'#/seizoen/1958-1959');{const z=ST.seizoenen['1958-1959'];const s=txt(nw,'#sf-res .summary');ok(/^\d+ wedstrijden · \d+-\d+-\d+ · doelpunten \d+-\d+$/.test(s),'filterlijst: zichtbare rijen opgeteld: '+s)}
+  // tijdbalk volgt de speelduur
+  await go(nw,'#/wedstrijd/1954-08-15');{const t=[...nw.document.querySelectorAll('.track .tick')].map(x=>x.textContent).join(' ');ok(t==="0' 30' 60'",'tijdbalk 2x30: '+t)}
+  await go(nw,'#/wedstrijd/2021-02-17');{const t=[...nw.document.querySelectorAll('.track .tick')].map(x=>x.textContent).join(' ');ok(t==="0' 45' 90' 105' 120'",'tijdbalk met verlenging: '+t)}
+  await go(nw,'#/wedstrijd/1976-08-07');{const t=[...nw.document.querySelectorAll('.track .tick')].map(x=>x.textContent).join(' ');ok(t==="0' 45' 90'",'tijdbalk 90 min: '+t)}
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);

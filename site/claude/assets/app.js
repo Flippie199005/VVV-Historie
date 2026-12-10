@@ -404,7 +404,11 @@ function pWedstrijd(wid){
   const ht=m.ht||null;
   /* tijdbalk (positie op de balk = minuut; weergave) */
   const hasMin=[...evs,...cds,...mps].some(e=>/^\d/.test(e.m||''));
-  const maxMin=Math.max(90,...evs.map(e=>parseInt(e.m)||0),...cds.map(e=>parseInt(e.m)||0),m.note&&/n\.v|verl/i.test(m.note)?120:0)>90?120:90;
+  /* lengte van de balk = speelduur van deze wedstrijd: duur (standaard 90) + verlenging (DATAMODEL; zonder veld:
+     30 als de notitie verlenging noemt of er een minuut na de reguliere tijd + 5 valt) */
+  const DUUR=m.duur||90;const laatste=Math.max(0,...[...evs,...cds,...mps].map(e=>parseInt(e.m)||0));
+  const VERL=m.verlenging!=null?+m.verlenging:((m.note&&/n\.v\.|verlenging/i.test(m.note))||laatste>DUUR+5?30:0);
+  const maxMin=DUUR+VERL;const TICKS=[0,DUUR/2,DUUR,...(VERL?[DUUR+VERL/2,DUUR+VERL]:[])];
   const pos=s=>{const a=String(s).match(/(\d+)(?:\+(\d+))?/);return Math.min(100,((+a[1])+(a[2]?Math.min(+a[2],9)/10:0))/maxMin*100)};
   const marks=[];
   for(const e of evs)if(parseInt(e.m))marks.push({x:pos(e.m),side:sideOf(e),cls:'goal'+(e.v?' vvv':'')+(e.f==='ed'?' og':''),inner:`<b>${e.s?e.s[0]+'-'+e.s[1]:''}</b>`,tip:`${e.m}' ${whoT(e)}${e.f==='pen'?' (strafschop)':''}${e.f==='ed'?' (eigen doelpunt)':''}${e.s?' · '+e.s[0]+'-'+e.s[1]:''}`});
@@ -412,7 +416,7 @@ function pWedstrijd(wid){
   for(const c of mps)if(parseInt(c.m))marks.push({x:pos(c.m),side:sideOf(c),cls:'mp',inner:'<span aria-hidden="true">✕</span><em>gemist</em>',tip:`${c.m}' ${mpTxt(c)}: ${whoT(c)}`});
   marks.sort((a,b)=>a.x-b.x);const lanes={home:[],away:[]};
   for(const k of marks){const L=lanes[k.side];let ln=0;while(L[ln]!=null&&k.x-L[ln]<4.5)ln++;L[ln]=k.x;k.ln=Math.min(ln,3)}
-  const track=hasMin?`<div class="trackwrap"><div class="track" style="--lh:${Math.max(1,...marks.filter(k=>k.side==='home').map(k=>k.ln+1))};--la:${Math.max(1,...marks.filter(k=>k.side==='away').map(k=>k.ln+1))}"><span class="tlab home">${esc(home)}</span><span class="tlab away">${esc(away)}</span><div class="line"></div>${[0,45,90,...(maxMin>90?[120]:[])].map(x=>`<span class="tick" style="left:${x/maxMin*100}%">${x}'</span>`).join('')}${marks.map(k=>`<span class="mk ${k.side} ${k.cls}" style="left:${k.x}%;--ln:${k.ln}" tabindex="0" role="img" aria-label="${esc(k.tip)}" data-tip="${esc(k.tip)}">${k.inner}</span>`).join('')}</div><p class="small muted tlegend"><span class="mk goal demo"></span> doelpunt · <i class="card y"></i> geel · <i class="card yr"></i> tweede geel · <i class="card r"></i> rood · <span class="mk mp demo"><span aria-hidden="true">✕</span></span> strafschop gemist of gestopt</p></div>`:'';
+  const track=hasMin?`<div class="trackwrap"><div class="track" style="--lh:${Math.max(1,...marks.filter(k=>k.side==='home').map(k=>k.ln+1))};--la:${Math.max(1,...marks.filter(k=>k.side==='away').map(k=>k.ln+1))}"><span class="tlab home">${esc(home)}</span><span class="tlab away">${esc(away)}</span><div class="line"></div>${TICKS.map(x=>`<span class="tick" style="left:${x/maxMin*100}%">${x}'</span>`).join('')}${marks.map(k=>`<span class="mk ${k.side} ${k.cls}" style="left:${k.x}%;--ln:${k.ln}" tabindex="0" role="img" aria-label="${esc(k.tip)}" data-tip="${esc(k.tip)}">${k.inner}</span>`).join('')}</div><p class="small muted tlegend"><span class="mk goal demo"></span> doelpunt · <i class="card y"></i> geel · <i class="card yr"></i> tweede geel · <i class="card r"></i> rood · <span class="mk mp demo"><span aria-hidden="true">✕</span></span> strafschop gemist of gestopt</p></div>`:'';
   /* scoreverloop in tekst */
   const rows=[...evs.map((e,ix)=>({t:'g',e,ix,mn:mnum(e.m)})),...cds.map((e,ix)=>({t:'c',e,ix:100+ix,mn:mnum(e.m)})),...mps.map((e,ix)=>({t:'p',e,ix:200+ix,mn:mnum(e.m)}))];
   if(cds.length||mps.length)rows.sort((a,b)=>a.mn-b.mn||a.ix-b.ix);
