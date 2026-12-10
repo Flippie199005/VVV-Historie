@@ -254,6 +254,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   bij 31 spelers die eerder in een oefen- of toernooiduel speelden (o.a. Zilveren Bal 1954, Sportclub
   Venlo '54 op 14-8-1954). Het debuut blijft het eerste officiële duel. In AFSPRAKEN.
 
+- **Carrière per seizoen compleet** (10-12-2026, besluit Dave): `spelers[id].carriere` met elk seizoen
+  waarin iemand in een opstelling staat, ook seizoenen met alleen oefen- of toernooiduels (bijv. Gijs
+  Nass 1937-1938, LVB-wisselschild). Officieel en overig apart; de officiële cijfers veranderen niet.
+
 **Openstaand**
 - Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
@@ -262,6 +266,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **D – carrière per seizoen:** bouw de tabel uit `spelers[id].carriere` in plaats van uit
+  `per_seizoen`: elk seizoen waarin de speler speelde, ook met alleen oefen- of toernooiduels (Gijs
+  Nass 1937-1938). Toon `overig` apart (bijv. een kolom of regel "2 toernooiduels (LVB-wisselschild)"),
+  niet opgeteld bij de officiële cijfers.
 - **D – eerste wedstrijd:** toon `spelers[id].eerste_wedstrijd` (als die er is) naast het debuut,
   bijv. "Eerste wedstrijd: oefenduel 14-8-1954 · officieel debuut: 12-9-1954".
 - **A – verlenging vastleggen** (veld `verlenging: 30` in de brondata) bij 10 bekerduels met een

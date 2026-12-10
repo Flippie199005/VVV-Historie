@@ -261,6 +261,26 @@ def main():
         for k in ('toernooi', 'soort'):
             if M[i].get(k): rec['eerste_wedstrijd'][k] = M[i][k]
 
+    # ---------- carrière per seizoen: elk seizoen waarin een speler in een opstelling staat (besluit Dave 10-12-2026) ----------
+    # officieel = de cijfers uit per_seizoen (tellen mee); overig = oefen-, toernooi- en niet-meegetelde duels
+    # (alleen getoond, tellen nergens mee).
+    overig = collections.defaultdict(lambda: collections.defaultdict(lambda: {'wedstrijden': 0, 'goals': 0, 'soorten': set()}))
+    for i, m in enumerate(M):
+        if m['c'] in OFFICIEEL: continue
+        for l in m.get('lu') or []:
+            x = overig[P[l[0]]['id']][(seizoen_van(m), tijdperk(m))]
+            x['wedstrijden'] += 1; x['goals'] += l[2] if len(l) > 2 else 0
+            x['soorten'].add(m.get('toernooi') or {'V': 'oefenduel', 'O': 'type onbekend', 'X': 'telt niet mee'}.get(m['c'], m['c']))
+    for pid, rec in spelers.items():
+        rijen = {}
+        for blok_naam, tp_ in (('amateur', 'A'), ('betaald', 'B')):
+            for sz, x in (rec.get(blok_naam) or {}).get('per_seizoen', {}).items():
+                rijen[(sz, tp_)] = {'seizoen': sz, 'tijdperk': tp_, 'officieel': x}
+        for (sz, tp_), x in overig.get(pid, {}).items():
+            r = rijen.setdefault((sz, tp_), {'seizoen': sz, 'tijdperk': tp_})
+            r['overig'] = {'wedstrijden': x['wedstrijden'], 'goals': x['goals'], 'soort': sorted(x['soorten'])}
+        rec['carriere'] = [rijen[k] for k in sorted(rijen, key=lambda k: (k[0], k[1]))]
+
     # ---------- records rond leeftijd (alleen betaald voetbal) ----------
     def lf_key(x): return (x['leeftijd']['jaren'], x['leeftijd']['dagen'])
     deb, doel, oud = [], [], []
