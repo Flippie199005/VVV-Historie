@@ -301,6 +301,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **B – nacompetitie in DATAMODEL:** aangepast (geen vast aantal seizoenen meer; 1922-23 staat erbij als
+  voorbeeld). Je punt "voor C" hierover kan weg.
 - **D – carrière per seizoen:** bouw de tabel uit `spelers[id].carriere` in plaats van uit
   `per_seizoen`: elk seizoen waarin de speler speelde, ook met alleen oefen- of toernooiduels (Gijs
   Nass 1937-1938). Toon `overig` apart (bijv. een kolom of regel "2 toernooiduels (LVB-wisselschild)"),
