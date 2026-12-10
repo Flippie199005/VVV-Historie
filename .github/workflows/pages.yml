@@ -36,13 +36,13 @@ jobs:
       - name: Data en media controleren
         run: python3 scripts/check.py
 
-  deploy:
+  # Bouwen en publiceren in aparte jobs (aanbeveling van GitHub): in één job vond deploy-pages het
+  # net geüploade pakket soms niet ("No artifacts named github-pages"). Publiceren probeert het
+  # daarom ook een tweede keer na een korte pauze, zonder opnieuw te uploaden.
+  build:
     needs: check
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -54,5 +54,20 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url }}
+    steps:
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Even wachten voor een tweede poging
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - id: deployment2
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
