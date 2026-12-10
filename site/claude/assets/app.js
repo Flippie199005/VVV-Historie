@@ -211,12 +211,13 @@ function bronnenPanel(m){const L=m.bronnenlijst||[];if(!L.length)return '';const
   <p class="small muted">${am?'Amateurtijd: één bron is genoeg.':'Een gegeven telt als bevestigd bij twee onafhankelijke bronnen.'}</p></div>`}
 /* soortfilter: betaald voetbal per type, amateurtijd per type, en toernooien op naam */
 function soortPast(m,v){if(v==='O')return m.cnt;if(v==='A')return !!m.am;if(v==='AO')return !!m.am&&OFF.has(m.c);
-  if(v.startsWith('a:'))return !!m.am&&m.c===v.slice(2);if(v.startsWith('t:'))return m.toernooi===v.slice(2);return m.c===v&&!m.am}
+  if(v==='T')return !!m.toernooi;if(v.startsWith('a:'))return !!m.am&&m.c===v.slice(2)&&!m.toernooi;if(v.startsWith('t:'))return m.toernooi===v.slice(2);return m.c===v&&!m.am&&!m.toernooi}
 const matchPreds={bc:(m,v)=>v==='v'?bcV(m)>0:v==='1'?bcU(m)<2:v==='2'?bcU(m)>=2:true,s:(m,v)=>m.s===v,c:(m,v)=>soortPast(m,v),h:(m,v)=>String(m.h)===v,r:(m,v)=>m.res===v,o:(m,v)=>m.o===v,tr:(m,v)=>m.tr===v,q:(m,v)=>qMatch(v)(m)};
 const F={
   c:items=>({key:'c',label:'Soort',opts:()=>{const ks=['C','B','P','E','V','X','O'];const toer=[...new Set(items.filter(m=>m.toernooi).map(m=>m.toernooi))].sort();
-    return [['','Alle soorten'],['O','Betaald voetbal – alle officiële',m=>m.cnt],...ks.filter(k=>items.some(m=>m.c===k&&!m.am)).map(k=>[k,'Betaald voetbal – '+D.types[k],m=>m.c===k&&!m.am]),
-      ...(items.some(m=>m.am)?[['A','Amateurtijd – alle duels',m=>m.am],['AO','Amateurtijd – alle officiële',m=>m.am&&OFF.has(m.c)],...ks.filter(k=>items.some(m=>m.c===k&&m.am)).map(k=>['a:'+k,'Amateurtijd – '+(k==='V'?'oefenduel en toernooi':D.types[k]),m=>m.c===k&&m.am])]:[]),
+    return [['','Alle soorten'],['O','Betaald voetbal – alle officiële',m=>m.cnt],...ks.filter(k=>items.some(m=>m.c===k&&!m.am&&!m.toernooi)).map(k=>[k,'Betaald voetbal – '+D.types[k],m=>m.c===k&&!m.am&&!m.toernooi]),
+      ...(items.some(m=>m.am)?[['A','Amateurtijd – alle duels',m=>m.am],['AO','Amateurtijd – alle officiële',m=>m.am&&OFF.has(m.c)],...ks.filter(k=>items.some(m=>m.c===k&&m.am&&!m.toernooi)).map(k=>['a:'+k,'Amateurtijd – '+D.types[k],m=>m.c===k&&m.am&&!m.toernooi])]:[]),
+      ...(toer.length>1?[['T','Toernooien – alle',m=>!!m.toernooi]]:[]),
       ...toer.map(t=>['t:'+t,'Toernooi – '+t,m=>m.toernooi===t])]}}),
   h:()=>({key:'h',label:'Thuis/uit',opts:()=>[['','Thuis en uit'],['1','Thuis',m=>m.h],['0','Uit',m=>!m.h]]}),
   bc:()=>({key:'bc',label:'Bronnen',opts:()=>[['','Alle wedstrijden'],['v','Met verschillen tussen bronnen',m=>bcV(m)>0],['1','Uitslag nog niet door twee bronnen bevestigd',m=>bcU(m)<2],['2','Uitslag door twee of meer bronnen bevestigd',m=>bcU(m)>=2]]}),
