@@ -56,3 +56,13 @@ Trainers: komt overeen met de data (wissels 16-9-1961, 30-4-1963, 16-11-1969, 14
 
 ## Seizoensgids 1977-78 (krant, via Dave)
 Lijst contractspelers FC VVV met woonplaats en geboortedatum. Alle 17 geboortedata kloppen met de data (tweede bron). Schrijfwijze in de gids: P. Francken (data Peter Franken), A. v. Oostrom (data André Oostrom), K. Rettkowski (data Kurt Rettkowski), E. Sobczak (data Eddy Sobczak). Jos Klingen had een contract maar speelde in 1977-78 geen officieel duel. Henk Janssen, Frans Nijssen, Willy Bothmer, Huib Janssen, Harrie Wolter en Ton Gubbels speelden wel maar staan niet in de gids (jeugd/amateurs of later gekomen). De plaatsen in de gids zijn woonplaatsen, geen geboorteplaatsen.
+
+## Openstaand werk (stand 10-12-2026, voor een nieuwe chat)
+- YouTube-kanalen nalopen op samenvattingen; alleen toevoegen bij duels zonder ESPN- of KKD-samenvatting (zie de bronnen in `pipeline/beelden/catalogus.json`):
+  - officieel kanaal `@TheOfficialVVVVenlo`: 157 kandidaten gevonden (samenvatting/highlights/recap), nog niet verwerkt;
+  - `@EredivisieArchiefVVVVenlo`: AHHwCfD4B4A (VVV–Feyenoord 22-1-2012) en 9kYkWyBp8i8 (VVV–SC Cambuur 13-5-2012) nog toevoegen;
+  - daarna mogelijk `VVV-Venlo de golde jaore`, Eredivisie, KNVB Beker, L1.
+- Wikipedia-verschillen per seizoen nalopen (werkwijze zoals 2007-08: voetbal.com/Transfermarkt/ESPN erbij, uitkomst als `beoordeling` in `pipeline/wedstrijd_bronnen.json`).
+- Periodetitels: per seizoen in `labels` nagaan welke periode het was (`pipeline/periodetitels.json`, nu alleen 1982-83).
+- Verzoeken #7–#10 in `docs/VERZOEKEN.md` liggen bij de ontwerpkant.
+- Open vragen: naam Ton van den Hurk (bronnen schrijven 'van der Hurk'); wissel Heger–Driessen bij Ajax–VVV 28-11-1954; toeschouwers Excelsior–VVV 26-9-2007 en VVV–Heracles 27-1-2008; spellingen Francken/Oostrom/Rettkowski/Sobczak (seizoensgids 1977-78).
