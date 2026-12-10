@@ -299,14 +299,51 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Af**
 - Alternatieve frontend in `site/claude/` (`index.html`, `assets/app.js`, `logic.js`,
-  `style.css`). De pagina "Vergelijk" blijft voorlopig weg en er staan geen bronlabels (TM/VB).
+  `style.css`). De pagina "Vergelijk" blijft weg en er staan geen bronlabels (TM/VB).
+- **Geen tellingen meer in `site/claude/`** (verzoek 16, 10-12-2026). Alle rekenfuncties zijn weg
+  (`prep`-tellingen, `mins`, `aggP`, `squadFor`, `records`, `streak`, `nextMatch`, `notable`,
+  `milestones`, `factPool`, `homeCalc`, de telling in `palmares`, ook de eigen amateurtelling en de
+  kaartminuten). Alle getallen komen uit `stats.json` en `week.json`; de site telt alleen nog de rijen
+  van een lijst die de bezoeker zelf filtert. Ontbreekt een veld, dan laat de pagina het weg.
+- **Startscherm uit `week.json`** (verzoek 11): volgende wedstrijd met `feiten` en `dagen`,
+  deze week, weetjes van de week, mijlpalen en jubilea (links via `w`/`id`/`club`/`seizoen`;
+  `achterstand` wordt niet getoond). De intro volgt de opzet van het startscherm in `site/index.html`
+  (grote titel, kerncijfers uit `totalen`, seizoensband), nu over beide tijdperken en in de stijl
+  van `site/claude/`.
+- Verzoek 12: stadion bij elke wedstrijd (naam op die datum, "vermoedelijk" bij `afgeleid`, link) en
+  stadionpagina's (`#/stadion/<id>`, overzicht onder Over VVV → Stadions).
+- Verzoek 13: debuut, eerste doelpunt, eerste beker-/Europese/play-offduel en laatste duel met rol,
+  wisselminuut, goals, strafschop en leeftijd; recordpagina uit `ranglijsten`, `records` en
+  `doelpunten` (ook oudste debutanten, jongste doelpuntenmakers, snelste goals).
+- Verzoek 14: tijdlijnpagina (`#/vvv/tijdlijn`, filter op tijdperk en soort, bronnen zichtbaar),
+  spelers in beide tijdperken (betaald, amateur en totaal) en het overzicht "Van amateur naar prof"
+  (`#/personen/amateur-prof`). Ook de wens van B (vraag Dave): de carrièretabel per seizoen toont de
+  amateurseizoenen, gemarkeerd, zonder dat ze in de profcijfers meetellen.
+- Verzoek 15: logo per seizoen uit `logo_per_seizoen` (wedstrijden, standen, lijsten); zonder seizoen
+  (clubpagina) het huidige logo.
+- Prijzenkast uit `erelijst`: betaald voetbal en, apart en gemarkeerd, de amateurprijzen (`tijdperk` A).
+- Verzoeken 2 t/m 10 waren al gebouwd en zijn nagelopen (`pipeline/test_claude.js`).
+- `pipeline/test_claude.js` toetst de frontend nu tegen `stats.json`/`week.json` (190 controles);
+  de vergelijking met de oude rekenregels van `site/index.html` is vervallen.
 
 **Openstaand**
-- Verzoeken 2 t/m 10 uit `docs/VERZOEKEN.md` (de data staat klaar), voor zover ze in `site/claude/`
-  nog niet gebouwd zijn.
+- —
 
 **Klaar voor andere chat**
-- —
+- **C – getallen die de frontend nu mist** (niet zelf nagebouwd, dus weggelaten):
+  - per trainer: resultaten per seizoen (W-G-V, doelsaldo), trainersperiodes (begin/eind per
+    periode, interim), meest gebruikte spelers, topscorers, aantal debutanten, grootste zege en
+    zwaarste nederlaag;
+  - `seizoen_delen` (1954-1955): een W-G-V-blok per deel (de kerncijfers komen nu uit de regel van
+    VVV in de stand van dat deel) en de clubtopscorer van het deel KNVB na de fusie;
+  - leeftijd bij overlijden (persoonspagina) en het aantal jaren sinds de oprichting (clubfeiten);
+  - "jarig deze week" (oud-spelers met een verjaardag in deze week) voor `week.json`, en eventueel
+    "de volgende officiële wedstrijd is nummer N / doelpunt nummer N komt over X goals";
+  - `logo_per_seizoen`: Jong PSV, Jong AZ en andere jeugdploegen hebben geen logo; de oude site gaf ze
+    het logo van de moederclub. Graag een besluit (eventueel met E).
+- **A – stadions:** de notitie bij De Koel in `stadions.json` bevat een werkaantekening
+  ("… nog nazoeken (chat A)") die op de stadionpagina zichtbaar is. Graag als open punt elders
+  bewaren.
 
 ## E – Beeldbank
 
