@@ -54,6 +54,11 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   for(const m of WK.mijlpalen)ok(home.includes(m.label),'mijlpaal '+m.label);
   const dw=[...nw.document.querySelectorAll('.panel')].find(p=>/Deze week in de historie/.test(p.textContent));ok(dw&&dw.querySelectorAll('li').length===WK.deze_week.length,'deze week: '+WK.deze_week.length+' duels uit week.json');
   ok(!/achterstand/i.test(home),'achterstand niet getoond');
+  // ontdekpagina als startpagina
+  await go(nw,'#/');ok(/Onze club/i.test(txt(nw,'.ux-hero h1'))&&nw.document.querySelector('form[data-zoek]'),'ontdekpagina: hero met zoekveld');
+  ok(nw.document.querySelectorAll('.ux-doors a').length===5&&nw.document.querySelectorAll('.ux-card').length===3,'ontdekpagina: vijf deuren en drie verhalen');
+  ok(nw.document.querySelector('details.ux-details .seasonband'),'ontdekpagina: oude startinhoud in het uitklapblok');
+  {const f=nw.document.querySelector('form[data-zoek]');f.querySelector('input').value='Honda';f.dispatchEvent(new nw.Event('submit',{bubbles:true,cancelable:true}));await sleep(10);nw.dispatchEvent(new nw.HashChangeEvent('hashchange'));await sleep(5);ok(/Keisuke Honda/.test(txt(nw,'#main')),'zoeken: Honda vindt Keisuke Honda')}
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);

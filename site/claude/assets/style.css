@@ -468,3 +468,69 @@ dl.mijl{margin:0 0 10px}
 /* prijzenkast: seizoenen per prijs */
 .palmtiles .kpi b{font-size:20px!important;line-height:1.25}
 .am-prijzen h2 .tag{vertical-align:middle;font-size:13px}
+
+/* ---------- ONTDEKKEN (startpagina; opzet van de ontdekpagina in het ChatGPT-ontwerp) ---------- */
+.eyebrow{font-family:var(--head);text-transform:uppercase;letter-spacing:.08em;font-size:13px;margin:0 0 6px;opacity:.85}
+.ux-hero{background:var(--hero-bg);color:var(--hero-fg);padding:56px 0 60px}
+.ux-hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.ux-hero h1{font-family:var(--head);font-size:clamp(44px,7.4vw,92px);line-height:.95;text-transform:uppercase;margin:6px 0 20px;letter-spacing:-.01em}
+.ux-hero h1:focus{outline:none}
+.ux-lead{font-size:18px;max-width:520px;margin:0 0 22px}
+.ux-search{display:flex;max-width:640px;width:calc(100% - 6px);box-sizing:border-box;border:3px solid var(--zwart);background:#fff;box-shadow:6px 6px 0 var(--zwart)}
+.ux-search input{flex:1;min-width:0;border:0;padding:14px 16px;font:inherit;font-size:16px;background:#fff;color:#111}
+.ux-search button{border:0;background:var(--zwart);color:#fff;font-family:var(--head);text-transform:uppercase;font-size:18px;padding:0 22px;margin:5px;cursor:pointer}
+.ux-search button:hover,.ux-search button:focus-visible{background:#333}
+.ux-search.big{margin:0 0 8px}
+.ux-examples{margin:18px 0 0;font-size:14px}
+.ux-examples a{margin-left:12px;color:inherit}
+.ux-photo{margin:0;transform:rotate(1.2deg);background:var(--zwart);box-shadow:12px 12px 0 rgba(0,0,0,.18)}
+.ux-photo .imgbtn{display:block;width:100%;padding:8px 8px 0;background:#fff;border:0;cursor:zoom-in}
+.ux-photo img{width:100%;display:block;filter:grayscale(1)}
+.ux-photo figcaption{color:#fff;padding:14px 18px 16px;display:flex;flex-direction:column;gap:6px}
+.ux-photo figcaption b{font-family:var(--head);font-size:19px;font-weight:600}
+.ux-photo small,.ux-photo .bron,.ux-photo a{color:#ddd;font-size:12px}
+.ux-upcoming{background:var(--zwart);color:#fff;padding:26px 0}
+.ux-upcoming .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.ux-upcoming h2{font-family:var(--head);font-size:clamp(26px,4vw,40px);text-transform:uppercase;margin:0 0 4px}
+.ux-upcoming p{margin:0 0 4px}.ux-upcoming small{color:#bbb}
+.ux-upcoming .eyebrow{color:var(--geel)}
+.ux-button{display:inline-block;background:var(--geel);color:#111!important;font-family:var(--head);text-transform:uppercase;font-size:17px;padding:14px 22px;text-decoration:none;border:0;cursor:pointer}
+.ux-button:hover,.ux-button:focus-visible{background:#fff}
+.ux-button.dark{background:var(--zwart);color:#fff!important}
+.ux-button.dark:hover,.ux-button.dark:focus-visible{background:#333}
+.ux-doors{background:#1b1b1b;border-top:1px solid #333}
+.ux-doors .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
+.ux-doors a{display:flex;flex-direction:column;gap:4px;padding:22px 18px;color:#fff;text-decoration:none;border-right:1px solid #333}
+.ux-doors a:first-child{border-left:1px solid #333}
+.ux-doors b{font-family:var(--head);font-size:21px;text-transform:uppercase;font-weight:600}
+.ux-doors span{color:#bbb;font-size:13px}
+.ux-doors a:hover,.ux-doors a:focus-visible{background:var(--geel);color:#111}.ux-doors a:hover span,.ux-doors a:focus-visible span{color:#333}
+.ux-band{padding:44px 0;border-bottom:1px solid var(--line)}
+.ux-band.ux-light{background:var(--surface2)}
+.ux-title{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:18px}
+.ux-title h2{font-family:var(--head);font-size:clamp(24px,3.4vw,34px);text-transform:uppercase;margin:0}
+.ux-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ux-card{background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column}
+.ux-card>a{display:block;color:var(--text);text-decoration:none;flex:1}
+.ux-card img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;filter:grayscale(1);background:var(--surface2)}
+.ux-card>a>div{padding:16px 18px 6px}
+.ux-card h3{font-family:var(--head);font-size:24px;text-transform:uppercase;margin:0 0 6px}
+.ux-card p{margin:0 0 10px}
+.ux-more{text-decoration:underline;text-decoration-color:var(--geel);text-decoration-thickness:2px;font-weight:600}
+.ux-card>a:hover h3,.ux-card>a:focus-visible h3{text-decoration:underline}
+.ux-credit{font-size:12px;color:var(--muted);margin:0;padding:0 18px 14px}
+.ux-chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 8px}
+.ux-chips a{display:inline-block}
+.ux-shelf .ux-chips a{border:1px solid var(--line);background:var(--surface);padding:9px 14px;color:var(--text);text-decoration:none}
+.ux-shelf .ux-chips a:hover{border-color:var(--text)}
+.ux-chips li{border:1px solid var(--line);background:var(--surface);padding:6px 12px}
+.ux-gal{grid-template-columns:repeat(3,1fr)}
+.ux-side{display:flex;flex-direction:column;gap:30px;padding:8px 4px}
+.ux-side h2{font-family:var(--head);font-size:28px;text-transform:uppercase;margin:0 0 8px}
+.ux-side p{margin:0 0 14px}
+.ux-details{margin:30px auto 50px}
+.ux-details>summary{font-family:var(--head);text-transform:uppercase;font-size:22px;cursor:pointer;padding:16px 0;border-top:2px solid var(--text);border-bottom:1px solid var(--line)}
+.ux-details[open]>summary{margin-bottom:0}
+.ux-details .hero.intro{margin-top:20px}
+@media (max-width:900px){.ux-hero-grid{grid-template-columns:1fr;gap:32px}.ux-doors .wrap{grid-template-columns:repeat(2,1fr)}.ux-doors a{border-left:0!important;border-bottom:1px solid #333}.ux-cards,.ux-gal{grid-template-columns:1fr}.ux-hero{padding:36px 0 44px}}
+@media (min-width:600px) and (max-width:900px){.ux-cards,.ux-gal{grid-template-columns:repeat(2,1fr)}}

@@ -331,6 +331,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   `achterstand` wordt niet getoond). De intro volgt de opzet van het startscherm in `site/index.html`
   (grote titel, kerncijfers uit `totalen`, seizoensband), nu over beide tijdperken en in de stijl
   van `site/claude/`.
+- **Startpagina = ontdekpagina** (wens Dave 10-12-2026): opzet van de ontdekpagina van het
+  ChatGPT-ontwerp in de stijl van `site/claude/`: hero met zoeken in het hele archief
+  (`#/zoeken/<tekst>`), volgende wedstrijd, vijf deuren, drie verhalen (De Kraal, bekerjaar 1959,
+  Barcelona 1976; ze linken naar bestaande pagina's), "ga verder waar je bleef" (alleen in de
+  browser), beelden van de dag, deze week in de historie, oprichting en "verras me", onlangs
+  toegevoegde beelden. De vorige startinhoud staat in het uitklapblok onderaan.
 - Verzoek 12: stadion bij elke wedstrijd (naam op die datum, "vermoedelijk" bij `afgeleid`, link) en
   stadionpagina's (`#/stadion/<id>`, overzicht onder Over VVV → Stadions).
 - Verzoek 13: debuut, eerste doelpunt, eerste beker-/Europese/play-offduel en laatste duel met rol,
@@ -358,7 +364,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - `seizoen_delen` (1954-1955): een W-G-V-blok per deel (de kerncijfers komen nu uit de regel van
     VVV in de stand van dat deel) en de clubtopscorer van het deel KNVB na de fusie;
   - leeftijd bij overlijden (persoonspagina) en het aantal jaren sinds de oprichting (clubfeiten);
-  - "jarig deze week" (oud-spelers met een verjaardag in deze week) voor `week.json`, en eventueel
+  - "jarig deze week" (oud-spelers met een verjaardag in deze week, met hun leeftijd) voor
+    `week.json`: de ontdekpagina van ChatGPT toont dat blok; in `site/claude/` ontbreekt het nog. Eventueel ook
     "de volgende officiële wedstrijd is nummer N / doelpunt nummer N komt over X goals";
   - `logo_per_seizoen`: Jong PSV, Jong AZ en andere jeugdploegen hebben geen logo; de oude site gaf ze
     het logo van de moederclub. Graag een besluit (eventueel met E).
