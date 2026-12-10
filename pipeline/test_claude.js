@@ -79,6 +79,10 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   // prijzen en trainers op de seizoenspagina
   await go(nw,'#/seizoen/1958-1959');{const b=txt(nw,'.pt-blok');ok(/KNVB-beker/.test(b)&&/Willy Kment/.test(b)&&/20-10-11/.test(b),'seizoen: prijzen en trainer: '+b.slice(0,120))}
   await go(nw,'#/seizoen/1977-1978');ok(/Jan Reker/.test(txt(nw,'.pt-blok'))&&/interim/.test(txt(nw,'.pt-blok')),'seizoen: tweede trainer en interim');
+  // nacompetitie in de amateurtijd (promotiecompetitie 1923)
+  await go(nw,'#/seizoen/1922-1923/nacompetitie');{const t=txt(nw,'#main');ok(/Promotiecompetitie 1923/.test(t)&&/Tweepuntensysteem/.test(t)&&/Amateurtijd: deze duels tellen apart/.test(t),'nacompetitie 1922-1923: stand en uitleg');
+   ok(nw.document.querySelectorAll('#sfnc-res tbody tr').length===4&&/telt niet mee/.test(txt(nw,'#sfnc-res')),'nacompetitie 1922-1923: ook het ongeldig verklaarde duel (X)')}
+  await go(nw,'#/seizoen/1922-1923');ok(![...nw.document.querySelectorAll('#sf-res tbody tr')].some(r=>/1923/.test(r.textContent)&&/Alliance/.test(r.textContent)&&/21 mei/.test(r.textContent)),'competitie 1922-1923 zonder het duel uit de promotiecompetitie');
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);

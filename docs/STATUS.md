@@ -449,6 +449,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   wedstrijdlijsten die de bezoeker filtert de optelling van de zichtbare rijen (aantal, W-G-V,
   doelpunten), volgens AFSPRAKEN.
 
+- Nacompetitie in de amateurtijd gecontroleerd (vraag B, 10-12-2026): de promotiecompetitie 1923
+  (`#/seizoen/1922-1923/nacompetitie`) toont opzet, notitie, stand (tweepuntensysteem), uitslagen en de
+  duels van VVV. Aangevuld: een regel dat amateurduels apart tellen, en het ongeldig verklaarde duel
+  Alliance–VVV (21-5-1923, type X, `competitie` = naam van de groep) staat nu bij de nacompetitie in
+  plaats van bij de competitie.
+
 **Openstaand**
 - —
 

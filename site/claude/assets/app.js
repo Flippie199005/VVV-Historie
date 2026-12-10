@@ -350,7 +350,7 @@ function pSeizoen(sn,tab){
   if(tab==='selectie')body=selectieBody(sn);
   else if(tab==='nacompetitie')body=nacompBody(sn,NC);
   else if(tab==='extra')body=extraBody(sn,XC);
-  else{const ncw=new Set([...(NC?NC.wedstrijden||[]:[]),...(XC?(XC.vvv||[]).map(x=>x.w).filter(Boolean):[])]);const all=M.filter(m=>m.s===sn&&!ncw.has(m.wid));
+  else{const ncw=new Set([...(NC?ncDuels(sn,NC).map(m=>m.wid):[]),...(XC?(XC.vvv||[]).map(x=>x.w).filter(Boolean):[])]);const all=M.filter(m=>m.s===sn&&!ncw.has(m.wid));
     body=`${prijzenTrainers(sn)}${periodeBlok(PT)}${standTable(sn)}<section class="sec"><h2>Wedstrijden</h2>${XC?`<p class="small muted">De duels in de ${esc(XC.naam||'extra competitie').replace(/^E/,'e')} staan onder <a href="${U.season(sn)}/extra">Extra competitie</a>.</p>`:''}${NC?`<p class="small muted">De duels van VVV in de ${esc(NC.naam||'nacompetitie').replace(/^N/,'n')} staan onder <a href="${U.season(sn)}/nacompetitie">Nacompetitie</a>.</p>`:''}${all.length?matchFilter('sf',all,{key:'s'+sn,tr:1,lim:1000}):'<p class="muted">'+(sn>=CURS()?'Nog geen wedstrijden gespeeld.':'Van dit seizoen zijn (nog) geen wedstrijden van VVV ingevoerd; alleen de eindstand.')+'</p>'}</section>${seasonPlayers(sn)}${gallery(beeldenVan('seizoen',sn).filter(b=>b.id!==(hoofdTeamfoto(sn)||{}).id),'Beelden uit dit seizoen')}`}
   return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/seizoenen">Seizoenen</a></p><h1 tabindex="-1">Seizoen ${esc(sn)}</h1><p class="labels">${labTags(labS(sn))}</p><p class="sub">${sub}</p><div class="kpis">${k.join('')}</div>${snav(sn,tab)}</div></section>
   <div class="wrap">${teamFoto(sn)}${tabs([[U.season(sn),NC?'Competitie':'Wedstrijden en stand',''],...(NC?[[U.season(sn)+'/nacompetitie','Nacompetitie','nacompetitie']]:[]),...(XC?[[U.season(sn)+'/extra','Extra competitie','extra']]:[]),[U.sel(sn),'Selectie','selectie']],tab||'')}${body}</div>`;
@@ -384,7 +384,11 @@ function selectieBody(sn){const z=SZN(sn)||{};const rows=z.selectie||[];const is
 /* ---------- WEDSTRIJDEN ---------- */
 function pWedstrijden(){return head('Wedstrijden','Alle wedstrijden, nieuwste eerst. De keuzes tonen tussen haakjes hoeveel wedstrijden er overblijven.')+`<section class="sec wrap">${matchFilter('mf',M,{season:1,newest:1,bron:1,ph:'bijv. Roda, Graef of 1959'})}</section>`}
 /* nacompetitie in poulevorm (data.json → nacompetitie[seizoen]): per groep stand en uitslagen, finale alleen uitslagen */
-function nacompBody(sn,NC){const ids=new Set(NC.wedstrijden||[]);const vvvM=M.filter(m=>ids.has(m.wid));
+/* duels van VVV in een nacompetitie: de lijst wedstrijden, plus duels van dat seizoen met de naam van een groep als
+   competitie (bijv. een ongeldig verklaard duel, type X, in de promotiecompetitie 1923) */
+function ncDuels(sn,NC){const ids=new Set(NC.wedstrijden||[]);const gn=new Set([NC.naam,...(NC.groepen||[]).map(g=>g.naam)].filter(Boolean));
+  return M.filter(m=>m.s===sn&&(ids.has(m.wid)||(m.competitie&&gn.has(m.competitie))))}
+function nacompBody(sn,NC){const vvvM=ncDuels(sn,NC);
   const isV=c=>/^(VVV|FC VVV|VVV-Venlo|SC VVV '03)$/.test(c);
   const noot=NC.punten_winst===2?'<p class="small ptnoot"><b>Tweepuntensysteem:</b> 2 punten voor een overwinning, 1 voor een gelijkspel.</p>':'';
   const club=c=>`<span class="clubcell">${badge(c)}${isV(c)?`<b>${esc(c)}</b>`:clink(c)}</span>`;
@@ -393,7 +397,7 @@ function nacompBody(sn,NC){const ids=new Set(NC.wedstrijden||[]);const vvvM=M.fi
     const tab=`<div class="scroll"><table class="ncuit"><thead><tr><th scope="col">Thuis</th><th scope="col" class="n">Uitslag</th><th scope="col">Uit</th></tr></thead><tbody>${ux.map(u=>{const m=vvvDuel(g,u);const sc2=`${u[2]}-${u[3]}`;return `<tr${m?` class="me" data-href="${U.match(m)}"`:''}><td>${club(u[0])}</td><td class="n score">${m?mlink(m,sc2):sc2}${m&&m.pen?` <span class="small">(${penSc(m)})</span>`:''}</td><td>${club(u[1])}</td></tr>`}).join('')}</tbody></table></div>`;
     return g.finale||!g.stand?`<section class="sec"><h2>${esc(g.naam)}</h2>${tab}</section>`:standBlock({...g.stand,rows:g.stand.rows},esc(g.naam),noot).replace(/<\/section>$/,`<h3>Uitslagen</h3>${tab}</section>`)};
   const per=NC.van&&NC.tot?`${fds(NC.van)} – ${fds(NC.tot)}`:'';
-  return `<section class="sec"><h2>${esc(NC.naam||'Nacompetitie')}</h2>${NC.opzet?`<p>${esc(NC.opzet)}</p>`:''}${per?`<p class="small muted">Gespeeld ${per}.</p>`:''}${NC.notitie?`<p class="small muted">${esc(NC.notitie)}</p>`:''}</section>
+  return `<section class="sec"><h2>${esc(NC.naam||'Nacompetitie')}</h2>${NC.opzet?`<p>${esc(NC.opzet)}</p>`:''}${per?`<p class="small muted">Gespeeld ${per}.</p>`:''}${NC.notitie?`<p class="small muted">${esc(NC.notitie)}</p>`:''}${isAmS(sn)?'<p class="small muted">Amateurtijd: deze duels tellen apart en niet mee in de cijfers van het betaald voetbal.</p>':''}</section>
   ${(NC.groepen||[]).map(groep).join('')}
   ${vvvM.length?`<section class="sec"><h2>Duels van VVV</h2>${matchFilter('sfnc',vvvM,{key:'nc'+sn,lim:100})}</section>`:''}
   ${(NC.bronnen||[]).length?`<p class="small muted">Bron: ${NC.bronnen.map(esc).join('; ')}. Standen berekend uit de uitslagen.</p>`:''}`}
