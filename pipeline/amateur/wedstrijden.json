@@ -2842,6 +2842,137 @@
    "tp": "A",
    "competitie": "2e klasse Zuid B",
    "c": "C",
+   "h": 1,
+   "o": "BVV 2",
+   "d": "1922-12-03",
+   "gf": 4,
+   "ga": 1,
+   "ht": "0-1",
+   "plaats": "Venlo",
+   "rf": "H. Raijman",
+   "bronnen": [
+    {
+     "naam": "Sportkroniek",
+     "datum": "1922-12",
+     "rubriek": "uitslagen 3 december, 2e klasse B: VVV—BVV 2 4—1 (H. Raijman)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=MMNA12:164739050:00003",
+     "velden": [
+      "uitslag",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1922-12-04",
+     "rubriek": "N.V.B. 2e klasse B: V.V.V.—B.V.V. 2 4—1 (verslag)",
+     "delpher": "MMGAVL01:000006397:mpeg21:a0013",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1922-12-04",
+     "rubriek": "uitslagen van 3 december",
+     "delpher": "ddd:010975126:mpeg21:a0078",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Delsing",
+    "Paes",
+    "Spreeuwenberg"
+   ],
+   "spelers_notitie": "Alleen de doelpuntenmakers worden in het verslag genoemd; opstelling verder onbekend.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Delsing"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Paes"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Delsing"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      1
+     ],
+     "p": "Spreeuwenberg"
+    }
+   ],
+   "note": "BVV-reserves leidden bij rust met 0-1; VVV trof voor de pauze de lat en zag een doelpunt niet toegekend. Na rust scoorden Delsing, Paes, opnieuw Delsing en tien minuten later Spreeuwenberg. De Nieuwe Venlosche Courant klaagt over het niveau van de scheidsrechters in de afdeling."
+  },
+  {
+   "seizoen": "1922-1923",
+   "tp": "A",
+   "competitie": "2e klasse Zuid B",
+   "c": "C",
+   "h": 0,
+   "o": "TSV",
+   "d": "1922-12-10",
+   "gf": 2,
+   "ga": 0,
+   "plaats": "Tegelen",
+   "rf": "A.H. van Drooge",
+   "bronnen": [
+    {
+     "naam": "Sportkroniek",
+     "datum": "1922-12",
+     "rubriek": "uitslagen 10 december, 2e klasse B: TSV—VVV 0—2 (A.H. van Drooge)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=MMNA12:164739051:00002",
+     "velden": [
+      "uitslag",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1922-12-11",
+     "rubriek": "N.V.B. 2e klasse B: Tegelen: T.S.V.—V.V.V. 0—2",
+     "delpher": "MMGAVL01:000006407:mpeg21:a0012",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Uitduel in Tegelen. Door deze zege nam VVV de tweede plaats over van Helmond, twee punten achter koploper De Valk (die in Boxtel 0-0 speelde). Geen verslag met doelpuntenmakers gevonden."
+  },
+  {
+   "seizoen": "1922-1923",
+   "tp": "A",
+   "competitie": "2e klasse Zuid B",
+   "c": "C",
    "h": 0,
    "o": "De Valk",
    "d": "1922-12-17",
