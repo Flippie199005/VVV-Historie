@@ -30,7 +30,78 @@
    "V": 2,
    "voor": 59,
    "tegen": 29
-  }
+  },
+  "dagen": 1,
+  "feiten": [
+   {
+    "kop": "Stand",
+    "tekst": "VVV staat 3e met 32 punten, Almere City FC 4e met 31 punten (1 punt voorsprong)."
+   },
+   {
+    "kop": "24e duel",
+    "tekst": "Het wordt de 24e officiële ontmoeting. Tot nu toe 16 keer gewonnen, 5 keer gelijk en 2 keer verloren (59-29)."
+   },
+   {
+    "kop": "Uit",
+    "tekst": "Bij Almere City FC: 12 duels, 8 gewonnen, 3 gelijk, 1 verloren."
+   },
+   {
+    "kop": "Vorige keer",
+    "tekst": "VVV-Venlo - Almere City FC 3-1 op 24 april 2026 (Competitie).",
+    "w": "2026-04-24"
+   },
+   {
+    "kop": "Laatste duels",
+    "tekst": "Uitslagen van de laatste officiële duels (oudste eerst).",
+    "ws": [
+     {
+      "w": "2023-03-13",
+      "uitslag": "1-3",
+      "resultaat": "W"
+     },
+     {
+      "w": "2023-05-30",
+      "uitslag": "1-1",
+      "resultaat": "G"
+     },
+     {
+      "w": "2023-06-03",
+      "uitslag": "1-1",
+      "resultaat": "G"
+     },
+     {
+      "w": "2025-11-24",
+      "uitslag": "3-0",
+      "resultaat": "V"
+     },
+     {
+      "w": "2026-04-24",
+      "uitslag": "3-1",
+      "resultaat": "W"
+     }
+    ]
+   },
+   {
+    "kop": "Grootste zege",
+    "tekst": "FC Omniworld - VVV-Venlo 0-5 (2005).",
+    "w": "2005-09-09"
+   },
+   {
+    "kop": "Zwaarste nederlaag",
+    "tekst": "Almere City FC - VVV-Venlo 3-0 (2025).",
+    "w": "2025-11-24"
+   },
+   {
+    "kop": "Topscorer",
+    "tekst": "Ralf Seuntjens scoorde het vaakst tegen Almere City FC: 6 keer.",
+    "id": "ralf-seuntjens"
+   },
+   {
+    "kop": "Eerste keer",
+    "tekst": "FC Omniworld - VVV-Venlo 0-5 op 9 september 2005.",
+    "w": "2005-09-09"
+   }
+  ]
  },
  "jubilea": [
   {

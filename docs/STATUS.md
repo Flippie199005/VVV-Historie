@@ -202,6 +202,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   geldt bij een moment met een wedstrijd het tijdperk van die wedstrijd (Zilveren Bal = A), en het
   is "VVV wint **het** LVB-wisselschild".
 
+- **Geen tellingen in de html-site** (besluit Dave 10-12-2026, in AFSPRAKEN): alles wat de
+  frontends zelf telden staat nu in de scripts. `stats.json`: per speler `minuten`, `geel`, `rood`,
+  `per_seizoen`, `per_tegenstander`; nieuw `seizoenen`, `ranglijsten` (alle + per niveau, met
+  reeksen en trainers), `niveaus`, `totalen`, `minuten_per_wedstrijd`. `week.json` →
+  `volgende_wedstrijd.feiten` (weetjes over de tegenstander). Nagerekend tegen de huidige site
+  (o.a. 1958-59: 41 duels 20-10-11, 111-71; Frans Swinkels 31.996 minuten). `stats.json` is nu
+  3,2 MB (347 kB gecomprimeerd).
+
 **Openstaand**
 - Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
@@ -210,6 +218,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **D – geen tellingen meer in `site/claude/`:** verzoek 16 in VERZOEKEN.md (welk veld vervangt
+  welke functie). Let op: de frontend telde ook amateurduels en type `O` mee als officieel; de
+  scriptcijfers volgen de telregels, dus sommige getallen veranderen een beetje.
 - **B – toernooien/prijzenkast:** je overdracht (A/C, toernooien uit de amateurtijd) is
   afgehandeld; dat punt in jouw kopje kan weg. Let op: amateurduels hebben geen `k`, dus de
   wedstrijdnaam wordt "VVV-Venlo - Willem I" (1938). Zet `k: 1` ("VVV") in de brondata als je de
@@ -322,5 +333,5 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - de bronregel in de voettekst (regel ~205);
   - het spelersprofiel (regel ~730);
   - Clubmensen (regel ~780).
-- Verzoeken 2 t/m 12 in `docs/VERZOEKEN.md` staan open. Bij verzoek 11: ook `site/index.html` moet
-  het startscherm uit `week.json` halen in plaats van zelf te rekenen (besluit 10-12-2026).
+- Verzoeken 2 t/m 16 in `docs/VERZOEKEN.md` staan open. Besluit 10-12-2026: ook `site/index.html` mag
+  niets meer zelf tellen; alle getallen komen uit `stats.json` en `week.json` (verzoeken 11 en 16).

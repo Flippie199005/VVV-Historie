@@ -75,6 +75,28 @@ def lidwoord(prijs):
     return 'het' if prijs.lower().endswith('schild') else 'de'
 
 
+def speelminuten(m):
+    """Speelminuten per lu-regel (zelfde regel als voorheen in de frontend): 90 minuten, 120 bij verlenging
+    (notitie 'verlenging'/'n.v.' of een wisselminuut boven 95). Basis vanaf 0, invaller vanaf zijn minuut,
+    eruit bij U<minuut>. Onbekend (None) als een minuut ontbreekt of als iemand zonder wissel rood kreeg."""
+    lu = m.get('lu') or []
+    def num(t, k):
+        r = re.search(k + r'\s*\*?(\d+)', t)
+        return min(int(r.group(1)), 120) if r else None
+    def code(l): return str(l[5]) if len(l) > 5 and l[5] else ''
+    L = 120 if re.search(r'verlenging|n\.v\.', m.get('note') or '', re.I) else 90
+    for l in lu:
+        if (num(code(l), 'I') or 0) > 95 or (num(code(l), 'U') or 0) > 95: L = 120
+    out = []
+    for l in lu:
+        t = code(l); basis = (l[1] if len(l) > 1 else 0) == 1; uit = 'U' in t
+        st = 0 if basis else num(t, 'I'); en = num(t, 'U') if uit else L
+        geel = l[3] if len(l) > 3 else 0; rood = l[4] if len(l) > 4 else 0
+        if st is None or en is None or (not uit and (rood > 0 or geel >= 2)): out.append(None)
+        else: out.append(max(0, min(en, L) - min(st, L)))
+    return out
+
+
 def leeg_resultaat():
     return {'wedstrijden': 0, 'W': 0, 'G': 0, 'V': 0, 'W_ns': 0, 'V_ns': 0, 'voor': 0, 'tegen': 0}
 
@@ -109,14 +131,31 @@ def main():
 
     # ---------- spelers ----------
     # Per tijdperk apart (betaald voetbal / amateurtijd) en gecombineerd (totaal).
+    MIN = {}                     # id(lu-regel) -> speelminuten (of None)
+    for m in M:
+        for l, mn in zip(m.get('lu') or [], speelminuten(m)): MIN[id(l)] = mn
+
     def blok(rijen):
         """rijen: lijst (wedstrijd-index, lu-regel) van één speler, chronologisch."""
-        s = {'wedstrijden': 0, 'basis': 0, 'invaller': 0, 'goals': 0, 'seizoenen': set(), 'goal1': None}
+        s = {'wedstrijden': 0, 'basis': 0, 'invaller': 0, 'goals': 0, 'seizoenen': set(), 'goal1': None,
+             'minuten': 0, 'minuten_bekend': 0, 'geel': 0, 'rood': 0,
+             'per_seizoen': {}, 'per_tegenstander': {}}
         for i, l in rijen:
+            m = M[i]
             basis = (l[1] if len(l) > 1 else 0) == 1
             goals = l[2] if len(l) > 2 else 0
+            geel = l[3] if len(l) > 3 else 0; rood = 1 if (l[4] if len(l) > 4 else 0) else 0
+            mn = MIN.get(id(l))
             s['wedstrijden'] += 1; s['basis' if basis else 'invaller'] += 1; s['goals'] += goals
-            s['seizoenen'].add(seizoen_van(M[i]))
+            s['geel'] += geel; s['rood'] += rood
+            if mn is not None: s['minuten'] += mn; s['minuten_bekend'] += 1
+            sz = seizoen_van(m); s['seizoenen'].add(sz)
+            ps = s['per_seizoen'].setdefault(sz, {'wedstrijden': 0, 'basis': 0, 'invaller': 0, 'goals': 0, 'minuten': 0, 'minuten_bekend': 0, 'geel': 0, 'rood': 0})
+            ps['wedstrijden'] += 1; ps['basis' if basis else 'invaller'] += 1; ps['goals'] += goals
+            ps['geel'] += geel; ps['rood'] += rood
+            if mn is not None: ps['minuten'] += mn; ps['minuten_bekend'] += 1
+            pt = s['per_tegenstander'].setdefault(m['o'], {'wedstrijden': 0, 'W': 0, 'G': 0, 'V': 0, 'goals': 0})
+            pt['wedstrijden'] += 1; pt[uitslag(m)] += 1; pt['goals'] += goals
             if goals and s['goal1'] is None: s['goal1'] = i
         return s
 
@@ -150,7 +189,10 @@ def main():
         s = blok(rijen)
         (ie, le), (il, ll) = rijen[0], rijen[-1]
         rec = {'wedstrijden': s['wedstrijden'], 'basis': s['basis'], 'invaller': s['invaller'],
-               'goals': s['goals'], 'seizoenen': sorted(s['seizoenen']),
+               'goals': s['goals'], 'minuten': s['minuten'], 'minuten_bekend': s['minuten_bekend'],
+               'geel': s['geel'], 'rood': s['rood'], 'seizoenen': sorted(s['seizoenen']),
+               'per_seizoen': dict(sorted(s['per_seizoen'].items())),
+               'per_tegenstander': dict(sorted(s['per_tegenstander'].items(), key=lambda x: (-x[1]['wedstrijden'], x[0]))),
                'debuut': speler_ref(pi, ie, le, not gat_rond(M[ie]['d'], -1))}
         if met_afscheid:
             rec['afscheid'] = speler_ref(pi, il, ll, not gat_rond(M[il]['d'], +1))
@@ -189,7 +231,9 @@ def main():
         if tp.get('A') and tp.get('B'):
             rec['totaal'] = uitwerken(pi, alles, met_afscheid=not huidig_speler)
         else:
-            rec['totaal'] = rec['betaald'] if tp.get('B') else rec['amateur']
+            # één tijdperk: totaal = dat blok, zonder de uitsplitsingen (die staan al in het tijdperkblok)
+            bron_blok = rec['betaald'] if tp.get('B') else rec['amateur']
+            rec['totaal'] = {k: v for k, v in bron_blok.items() if k not in ('per_seizoen', 'per_tegenstander')}
         spelers[p['id']] = rec
 
     # ---------- records rond leeftijd (alleen betaald voetbal) ----------
@@ -605,6 +649,170 @@ def main():
                                                  sorted(zonder_logo.items(), key=lambda x: (-x[1], x[0]))[:25]],
                     'vvv_periodes': len(logos.get('VVV-Venlo', {}).get('periodes', []))}
 
+    # ---------- seizoenen, ranglijsten per niveau, reeksen, niveaus, totalen, minuten per wedstrijd ----------
+    # Alles wat de frontends voorheen zelf telden (besluit 10-12-2026: geen tellingen in de html-site).
+    def wgv(lijst):
+        r = leeg_resultaat()
+        for _, m in lijst: tel(r, m)
+        return r
+
+    def mref(i): return ref(M[i], wids[i])
+
+    # minuten per wedstrijd: wedstrijd-ID -> lijst in de volgorde van lu (null = onbekend)
+    minuten_per_wedstrijd = {wids[i]: speelminuten(m) for i, m in enumerate(M) if m.get('lu')}
+
+    # seizoenen
+    tabellen = d.get('tables', {})
+    squads_s = (d.get('squads') or {}).get('s', {}); cur_s = (d.get('squads') or {}).get('cur') or d['squad']['s']
+    per_sz = collections.defaultdict(list)
+    for i, m in enumerate(M): per_sz[seizoen_van(m)].append(i)
+    seizoenen = {}
+    for sz in sorted(per_sz):
+        idx = per_sz[sz]
+        offi = [(i, M[i]) for i in idx if M[i]['c'] in OFFICIEEL]
+        offi_B = [(i, m) for i, m in offi if tijdperk(m) == 'B']; offi_A = [(i, m) for i, m in offi if tijdperk(m) == 'A']
+        comp_B = [(i, m) for i, m in offi_B if m['c'] == 'C']
+        rec = {'niveau': d['levels'].get(sz), 'label': d['labels'].get(sz) or None}
+        if offi_B: rec['betaald'] = wgv(offi_B) | {'competitie': wgv(comp_B)}
+        if offi_A: rec['amateur'] = wgv(offi_A) | {'competitie': wgv([(i, m) for i, m in offi_A if m['c'] == 'C'])}
+        rec['oefenduels'] = sum(1 for i in idx if M[i]['c'] == 'V')
+        thuis = [m['a'] for _, m in comp_B if m['h'] and m.get('a')]
+        if thuis: rec['thuispubliek'] = {'gemiddeld': round(sum(thuis) / len(thuis)), 'duels': len(thuis)}
+        trs = list(dict.fromkeys(m['tr'] for _, m in offi if m.get('tr')))
+        if trs: rec['trainers'] = trs
+        if any(m['c'] == 'P' for _, m in offi): rec['nacompetitie'] = True
+        t = tabellen.get(sz)
+        if t:
+            r9 = next((r for r in t['rows'] if r[9]), None)
+            if r9: rec['plek'] = {'plaats': r9[0], 'van': sum(1 for r in t['rows'] if r[0])}
+        # selectie: officiële lijst (squads) aangevuld met wie speelde (zelfde regel als voorheen in de frontend)
+        agg = {}
+        for i, m in offi:
+            for l, mn in zip(m.get('lu') or [], speelminuten(m)):
+                a = agg.setdefault(l[0], {'wedstrijden': 0, 'basis': 0, 'goals': 0, 'minuten': 0, 'minuten_bekend': 0})
+                a['wedstrijden'] += 1; a['basis'] += 1 if (l[1] if len(l) > 1 else 0) else 0; a['goals'] += l[2] if len(l) > 2 else 0
+                if mn is not None: a['minuten'] += mn; a['minuten_bekend'] += 1
+        lijst = squads_s.get(sz) or (d['squad']['p'] if d['squad'].get('s') == sz else None)
+        nul = {'wedstrijden': 0, 'basis': 0, 'goals': 0, 'minuten': 0, 'minuten_bekend': 0}
+        sel = []
+        if lijst:
+            op_lijst = {x['i'] for x in lijst}
+            for x in lijst:
+                r = {'id': P[x['i']]['id'], 'naam': P[x['i']]['n'], **{k: x[k] for k in ('nr', 'pos', 'via') if x.get(k)}, **agg.get(x['i'], nul)}
+                sel.append(r)
+            for pi, a in sorted(agg.items(), key=lambda x: (-x[1]['wedstrijden'], P[x[0]]['n'])):
+                if pi not in op_lijst:
+                    sel.append({'id': P[pi]['id'], 'naam': P[pi]['n'], **({'pos': P[pi]['pos']} if P[pi].get('pos') else {}),
+                                'niet_op_lijst': True, **({'vertrokken': True} if sz == cur_s else {}), **a})
+            rec['selectie_officieel'] = True
+        else:
+            sel = [{'id': P[pi]['id'], 'naam': P[pi]['n'], **a} for pi, a in sorted(agg.items(), key=lambda x: (-x[1]['wedstrijden'], -x[1]['goals'], P[x[0]]['n']))]
+        if sel: rec['selectie'] = sel
+        top = sorted(((r['goals'], r['naam'], r['id']) for r in sel if r['goals']), key=lambda x: (-x[0], x[1]))[:5]
+        if top: rec['topscorers'] = [{'id': i_, 'naam': n_, 'goals': g_} for g_, n_, i_ in top]
+        seizoenen[sz] = {k: v for k, v in rec.items() if v is not None}
+
+    # ranglijsten: alle officiële profduels en per niveau
+    LEEFTIJD_ONBEKEND = None
+    def lf(geb, op):
+        if not geb or len(geb) != 10: return LEEFTIJD_ONBEKEND
+        b, x = date.fromisoformat(geb), date.fromisoformat(op)
+        j = x.year - b.year - ((x.month, x.day) < (b.month, b.day))
+        try: laatste = b.replace(year=b.year + j)
+        except ValueError: laatste = date(b.year + j, 3, 1)
+        return {'jaren': j, 'dagen': (x - laatste).days}
+    def reeks(lijst, ok):
+        best = (0, None, None); cur = 0; a = None
+        for i, m in lijst:
+            if ok(m):
+                if not cur: a = i
+                cur += 1
+                if cur > best[0]: best = (cur, a, i)
+            else: cur = 0
+        return {'wedstrijden': best[0], 'van': mref(best[1]), 'tot': mref(best[2])} if best[0] else None
+    def ranglijst(lijst):
+        ag = {}
+        for i, m in lijst:
+            for l, mn in zip(m.get('lu') or [], speelminuten(m)):
+                a = ag.setdefault(l[0], {'wedstrijden': 0, 'invaller': 0, 'goals': 0, 'minuten': 0, 'eerste': i, 'laatste': i})
+                a['wedstrijden'] += 1; a['invaller'] += 0 if (l[1] if len(l) > 1 else 0) else 1
+                a['goals'] += l[2] if len(l) > 2 else 0; a['minuten'] += mn or 0; a['laatste'] = i
+        def top(sleutel, n=25):
+            rij = sorted(((pi, a) for pi, a in ag.items() if a[sleutel]), key=lambda x: (-x[1][sleutel], P[x[0]]['n']))[:n]
+            return [{'id': P[pi]['id'], 'naam': P[pi]['n'], sleutel: a[sleutel], **({'wedstrijden': a['wedstrijden']} if sleutel != 'wedstrijden' else {'goals': a['goals']})} for pi, a in rij]
+        def top_duels(key, n=10, filt=lambda m: True, extra=None):
+            rij = sorted([(i, m) for i, m in lijst if filt(m)], key=key)[:n]
+            return [mref(i) | (extra(m) if extra else {}) for i, m in rij]
+        per_sz_goals = collections.Counter()
+        for i, m in lijst:
+            for l in m.get('lu') or []:
+                if len(l) > 2 and l[2]: per_sz_goals[(seizoen_van(m), l[0])] += l[2]
+        jong, oud = [], []
+        for pi, a in ag.items():
+            g = P[pi].get('b')
+            x = lf(g, M[a['eerste']]['d']); y = lf(g, M[a['laatste']]['d'])
+            if x: jong.append({'id': P[pi]['id'], 'naam': P[pi]['n'], 'leeftijd': x, 'wedstrijd': mref(a['eerste'])})
+            if y: oud.append({'id': P[pi]['id'], 'naam': P[pi]['n'], 'leeftijd': y, 'wedstrijd': mref(a['laatste'])})
+        k_lf = lambda z: (z['leeftijd']['jaren'], z['leeftijd']['dagen'])
+        tr = {}
+        for i, m in lijst:
+            if not m.get('tr'): continue
+            t_ = tr.setdefault(m['tr'], {**leeg_resultaat(), 'van': m['d'], 'tot': m['d']}); tel(t_, m); t_['tot'] = m['d']
+        trainers_lijst = [{'naam': n_, **({'id': staff_id[n_]} if n_ in staff_id else {}), 'van': t_['van'], 'tot': t_['tot'],
+                           **{k: t_[k] for k in ('wedstrijden', 'W', 'G', 'V')}, 'winst_pct': round(100 * t_['W'] / t_['wedstrijden'])}
+                          for n_, t_ in sorted(tr.items(), key=lambda x: -x[1]['wedstrijden']) if t_['wedstrijden'] >= 20]
+        return {'duels': len(lijst), 'seizoenen': len({seizoen_van(m) for _, m in lijst}),
+                'topscorers': top('goals'), 'meeste_wedstrijden': top('wedstrijden'),
+                'meeste_minuten': top('minuten'), 'vaakst_ingevallen': top('invaller'),
+                'grootste_zeges': top_duels(lambda x: (-(x[1]['gf'] - x[1]['ga']), -x[1]['gf'], x[1]['d'])),
+                'zwaarste_nederlagen': top_duels(lambda x: (-(x[1]['ga'] - x[1]['gf']), -x[1]['ga'], x[1]['d'])),
+                'meeste_doelpunten_duel': top_duels(lambda x: (-(x[1]['gf'] + x[1]['ga']), x[1]['d'])),
+                'meeste_publiek_thuis': top_duels(lambda x: (-x[1]['a'], x[1]['d']), filt=lambda m: m.get('a') and m['h'], extra=lambda m: {'a': m['a']}),
+                'meeste_goals_seizoen': [{'id': P[pi]['id'], 'naam': P[pi]['n'], 'seizoen': sz_, 'goals': g_}
+                                         for (sz_, pi), g_ in sorted(per_sz_goals.items(), key=lambda x: (-x[1], x[0][0]))[:10]],
+                'reeksen': {k: v for k, v in (('zonder_nederlaag', reeks(lijst, lambda m: uitslag(m) != 'V')),
+                                              ('overwinningen', reeks(lijst, lambda m: uitslag(m) == 'W')),
+                                              ('zonder_overwinning', reeks(lijst, lambda m: uitslag(m) != 'W')),
+                                              ('nederlagen', reeks(lijst, lambda m: uitslag(m) == 'V'))) if v},
+                'jongste_debutanten': sorted(jong, key=k_lf)[:10], 'oudste_spelers': sorted(oud, key=k_lf, reverse=True)[:10],
+                'trainers': trainers_lijst}
+    NIVEAUS = ['Eredivisie', 'Eerste Divisie', 'Tweede Divisie']
+    ranglijsten = {'alle': ranglijst(offB)}
+    for niv in NIVEAUS:
+        ranglijsten[niv] = ranglijst([(i, m) for i, m in offB if d['levels'].get(seizoen_van(m)) == niv])
+
+    # duels per niveau (tabel "Duels per niveau", met het volgende jubileum in de competitie)
+    def volgend_jubileum(n):
+        stap = 50 if n < 500 else 100
+        return (n // stap + 1) * stap
+    niveaus = []
+    for niv in NIVEAUS + ['Overig']:
+        sel_ = [(i, m) for i, m in offB if (d['levels'].get(seizoen_van(m)) if d['levels'].get(seizoen_van(m)) in NIVEAUS else 'Overig') == niv]
+        if not sel_: continue
+        comp_ = [(i, m) for i, m in sel_ if m['c'] == 'C']
+        szs = sorted({seizoen_van(m) for _, m in sel_})
+        niveaus.append({'niveau': niv, 'seizoenen': len(szs), 'van': szs[0], 'tot': szs[-1], 'competitie': wgv(comp_),
+                        'officieel': wgv(sel_), 'volgend_jubileum_competitie': volgend_jubileum(len(comp_))})
+    huidig_niveau = d['levels'].get(seizoen_van(offB[-1][1]))
+
+    # totalen voor de overzichtspagina's
+    alle = ranglijsten['alle']
+    eerste_bekend = next((i for i, m in enumerate(M) if m.get('gf') is not None), None)
+    totalen = {'betaald': wgv(offB), 'amateur': wgv([(i, m) for i, m in off if tijdperk(m) == 'A']),
+               'amateurduels': sum(1 for m in M if tijdperk(m) == 'A'), 'oefenduels': sum(1 for m in M if m['c'] == 'V'),
+               'seizoenen_betaald': len({seizoen_van(m) for _, m in offB}),
+               'seizoenen_per_niveau': {x['niveau']: x['seizoenen'] for x in niveaus},
+               'huidig_niveau': huidig_niveau,
+               'spelers_betaald': sum(1 for r in spelers.values() if r.get('betaald')),
+               'trainers_betaald': len(trainers),
+               'eerste_bekende_wedstrijd': mref(eerste_bekend) if eerste_bekend is not None else None,
+               'eerste_officiele_betaald': mref(offB[0][0]),
+               'meeste_wedstrijden': alle['meeste_wedstrijden'][0], 'topscorer': alle['topscorers'][0],
+               'meeste_minuten': alle['meeste_minuten'][0],
+               'meeste_publiek': alle['meeste_publiek_thuis'][0] if alle['meeste_publiek_thuis'] else None,
+               'grootste_zege': alle['grootste_zeges'][0]}
+    if trainers: totalen['trainer_meeste_wedstrijden'] = {k: trainers[0][k] for k in ('naam', 'id', 'wedstrijden') if k in trainers[0]}
+
     # ---------- erelijst: prijzen uit labels per seizoen en uit toernooien (veld prijs) ----------
     erelijst = []
     for s in sorted(d['labels']):
@@ -633,6 +841,8 @@ def main():
                        'zonder_trainer': zonder_trainer, 'zonder_scheidsrechter': zonder_sr,
                        'zonder_stadion': zonder_stadion, 'logo': dekking_logo},
            'logo_per_seizoen': logo_per_seizoen,
+           'totalen': totalen, 'niveaus': niveaus, 'seizoenen': seizoenen, 'ranglijsten': ranglijsten,
+           'minuten_per_wedstrijd': minuten_per_wedstrijd,
            'stadions': stadions, 'stadion_per_wedstrijd': stadion_per_wedstrijd,
            'spelers': dict(sorted(spelers.items())), 'trainers': trainers, 'trainers_amateur': trainers_amateur,
            'scheidsrechters': scheidsrechters, 'tijdlijn': tl, 'records': records, 'amateur_en_betaald': beide,

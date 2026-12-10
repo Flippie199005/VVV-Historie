@@ -219,6 +219,13 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
   tijdlijn en stadiongeschiedenis. Afgeleide waarden worden **niet** meer in een frontend
   (`site/index.html`, `site/claude/`) berekend: de frontends lezen ze uit `stats.json` en
   `week.json`.
+- **Geen tellingen in de html-site** (besluit Dave 10-12-2026). Alle tellingen en statistieken
+  (aantallen duels, W-G-V, doelpunten, minuten, kaarten, gemiddelden, ranglijsten, records,
+  reeksen, leeftijden, jubilea, mijlpalen) staan in de scripts. Wordt de data aangevuld, dan komt
+  het resultaat zo vanzelf op de site. Een frontend toont, filtert, sorteert en zoekt alleen.
+  Het enige wat een frontend zelf telt, is het aantal rijen in een lijst die de bezoeker zelf
+  gefilterd heeft (bijv. "37 wedstrijden"). Mist een frontend een getal, dan vraagt hij het aan
+  chat C (STATUS.md) en rekent hij het niet zelf uit.
 - Elke chat wijzigt alleen zijn eigen terrein. Heeft hij iets nodig van een ander terrein, dan
   meldt hij dat onder "Klaar voor andere chat" in [`STATUS.md`](STATUS.md). Voor verzoeken van het
   ontwerp aan de data blijft [`VERZOEKEN.md`](VERZOEKEN.md) bestaan.

@@ -51,6 +51,68 @@ def op_jaar(md, jaar):
     except ValueError: return date(jaar, 2, 28)
 
 
+def feiten_tegenstander(f, d, st, M, wids, cm, sel_ids, P):
+    """Weetjes over de tegenstander van de volgende wedstrijd: [{kop, tekst, w?, id?, ws?}] (officiële profduels)."""
+    tegen = f['o']; items = []
+    def add(kop, tekst, **v): items.append({'kop': kop, 'tekst': tekst, **{k: x for k, x in v.items() if x is not None}})
+    ms = [(i, m) for i, m in cm if m['o'] == tegen]
+    tab = d.get('tables', {}).get(max(d.get('tables', {}) or ['']))
+    if tab:
+        pos = {r[1]: r for r in tab['rows']}
+        pv, po = pos.get('VVV-Venlo'), pos.get(tegen)
+        if pv and po:
+            a, b = int(pv[8]), int(po[8]); v = abs(a - b)
+            add('Stand', f"VVV staat {pv[0]}e met {a} punten, {tegen} {po[0]}e met {b} punten ({v} punt{'' if v == 1 else 'en'} {'voorsprong' if a >= b else 'achterstand'}).")
+    oefen = sum(1 for m in M if m['c'] == 'V' and m['o'] == tegen)
+    if not ms:
+        add('Primeur', f"Dit wordt de eerste officiële wedstrijd ooit tegen {tegen}." + (f" Wel {oefen} keer eerder in een oefenduel." if oefen else ''))
+        return items
+    c = collections.Counter(uitslag(m) for _, m in ms); voor = sum(m['gf'] for _, m in ms); tg = sum(m['ga'] for _, m in ms)
+    add(f'{len(ms) + 1}e duel', f"Het wordt de {len(ms) + 1}e officiële ontmoeting. Tot nu toe {c['W']} keer gewonnen, {c['G']} keer gelijk en {c['V']} keer verloren ({voor}-{tg}).")
+    zelfde = [m for _, m in ms if m['h'] == (1 if f.get('h') else 0)]
+    if zelfde:
+        z = collections.Counter(uitslag(m) for m in zelfde)
+        add('In Venlo' if f.get('h') else 'Uit', f"{'Thuis tegen' if f.get('h') else 'Bij'} {tegen}: {len(zelfde)} duels, {z['W']} gewonnen, {z['G']} gelijk, {z['V']} verloren.")
+    li, lm = ms[-1]
+    add('Vorige keer', f"{wedstrijd_naam(lm)} {stand(lm)} op {dm(pd(lm['d']))} ({d['types'].get(lm['c'], lm['c'])}).", w=wids[li])
+    add('Laatste duels', 'Uitslagen van de laatste officiële duels (oudste eerst).',
+        ws=[{'w': wids[i], 'uitslag': stand(m), 'resultaat': uitslag(m)} for i, m in ms[-5:]])
+    res = [uitslag(m) for _, m in ms]
+    def achter(ok):
+        n = 0
+        for r in reversed(res):
+            if not ok(r): break
+            n += 1
+        return n
+    un, nw, k = achter(lambda r: r != 'V'), achter(lambda r: r != 'W'), achter(lambda r: r == res[-1])
+    if un >= 3: add('Reeks', f"VVV is al {un} officiële duels ongeslagen tegen {tegen}.")
+    elif nw >= 3: add('Reeks', f"VVV won de laatste {nw} officiële duels niet van {tegen}.")
+    elif k >= 2: add('Reeks', f"De laatste {k} duels eindigden allemaal in {dict(W='winst', G='een gelijkspel', V='verlies')[res[-1]]}.")
+    bi, bm = max(ms, key=lambda x: (x[1]['gf'] - x[1]['ga'], x[1]['gf']))
+    wi, wm = max(ms, key=lambda x: (x[1]['ga'] - x[1]['gf'], x[1]['ga']))
+    if uitslag(bm) == 'W': add('Grootste zege', f"{wedstrijd_naam(bm)} {stand(bm)} ({bm['d'][:4]}).", w=wids[bi])
+    if uitslag(wm) == 'V': add('Zwaarste nederlaag', f"{wedstrijd_naam(wm)} {stand(wm)} ({wm['d'][:4]}).", w=wids[wi])
+    goals = collections.Counter()
+    for _, m in ms:
+        for l in m.get('lu') or []:
+            if len(l) > 2 and l[2]: goals[l[0]] += l[2]
+    if goals:
+        tp_, tg_ = max(goals.items(), key=lambda x: (x[1], -x[0]))
+        if tg_ > 1: add('Topscorer', f"{P[tp_]['n']} scoorde het vaakst tegen {tegen}: {tg_} keer.", id=P[tp_]['id'])
+        sel_i = {i for i, p in enumerate(P) if p['id'] in set(sel_ids)}
+        cs = [(pi, g) for pi, g in goals.items() if pi in sel_i]
+        if cs:
+            ci, cg = max(cs, key=lambda x: (x[1], -x[0]))
+            if not (tg_ > 1 and ci == tp_): add('Huidige selectie', f"{P[ci]['n']} scoorde al {cg} keer tegen {tegen}.", id=P[ci]['id'])
+    fi, fm = ms[0]
+    add('Eerste keer', f"{wedstrijd_naam(fm)} {stand(fm)} op {dm(pd(fm['d']))}.", w=wids[fi])
+    thuis_a = [(i, m) for i, m in ms if m['h'] and m.get('a')]
+    if thuis_a and f.get('h'):
+        ai, am = max(thuis_a, key=lambda x: x[1]['a'])
+        add('Publiek', f"Best bezocht thuisduel tegen {tegen}: {nf(am['a'])} toeschouwers ({am['d'][:4]}).", w=wids[ai])
+    return items
+
+
 def main():
     if len(sys.argv) > 1: peil = date.fromisoformat(sys.argv[1])
     else: peil = datetime.now(ZoneInfo('Europe/Amsterdam')).date()
@@ -290,6 +352,8 @@ def main():
         volgende = {k: f[k] for k in ('d', 't', 'h', 'o', 'n', 'c', 'note') if f.get(k) is not None}
         if o: volgende['eerdere'] = {k: o[k] for k in ('wedstrijden', 'W', 'G', 'V', 'voor', 'tegen')}
         else: volgende['eerdere'] = {'wedstrijden': 0}
+        volgende['dagen'] = (date.fromisoformat(f['d']) - peil).days
+        volgende['feiten'] = feiten_tegenstander(f, d, st, M, wids, cm, sel_ids, P)
 
     out = {'fmt': 1, 'peildatum': peil.isoformat(), 'gebouwd_met': d['generated'],
            'uitleg': 'Startscherm van de week. Alleen officiële duels uit het betaald voetbal. Persoonlijke jubilea '
