@@ -40,6 +40,25 @@ if data:
     if version and data.get("generated") != version.get("generated"):
         warnings.append("version.json en data.json hebben een verschillende 'generated'-datum")
 
+stats = load("stats.json")
+week = load("week.json")
+if stats:
+    st_ids = set(stats.get("stadions", {}))
+    if not st_ids:
+        errors.append("stats.json mist 'stadions' (draai pipeline/build_stats.py)")
+    for w, x in stats.get("stadion_per_wedstrijd", {}).items():
+        if x.get("st") not in st_ids:
+            errors.append(f"stats.json: wedstrijd {w} verwijst naar onbekend stadion {x.get('st')}")
+    zs = stats.get("dekking", {}).get("zonder_stadion", {})
+    if zs.get("officieel_betaald"):
+        warnings.append(f"{zs['officieel_betaald']} officiële profduels zonder stadion (aanvullen in pipeline/stadions.json, chat A)")
+if week:
+    for key in ["peildatum", "jubilea", "mijlpalen", "weetjes", "achterstand"]:
+        if key not in week:
+            errors.append(f"week.json mist veld '{key}'")
+    for a in week.get("achterstand", []):
+        warnings.append(f"programma: {a['n']} ({a['d']}) is gespeeld maar staat nog niet in data.json (UPDATE.md)")
+
 if media:
     def paths(x):
         if isinstance(x, dict):

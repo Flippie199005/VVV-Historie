@@ -17,7 +17,9 @@ de site niet gepubliceerd.
 ```
 pipeline/                    bronbestanden en bouwscripts (data)
   build_data.py              → site/data.json + site/version.json
-  build_stats.py             → site/stats.json
+  build_stats.py             → site/stats.json (afgeleide waarden, ook stadiongeschiedenis)
+  build_week.py              → site/week.json (startscherm: jubilea, mijlpalen, weetjes)
+  stadions.json              stadions, thuisstadions per periode, afwijkende speelplaatsen
   build_controle.py          → docs/CONTROLE.md
   build_seizoenstatus.py     → docs/SEIZOENSTATUS.md
   build_beelden.py           → site/beelden.json, site/media.json, site/clublogos.json
@@ -32,6 +34,7 @@ site/                        wat gepubliceerd wordt
   index.html, assets/        ontwerp van ChatGPT
   claude/                    alternatieve frontend van Claude
   data.json, stats.json,
+  week.json,
   beelden.json, media.json,
   clublogos.json             gegenereerd, nooit met de hand bewerken
   foto/, logos/              beelden in de repository (nieuwe beelden staan op Cloudflare R2)
@@ -138,13 +141,19 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 
 | Chat | Terrein |
 |---|---|
-| **A** Data-prof | profwedstrijden vanaf 1954: `pipeline/` (bronbestanden, `build_data.py`, `build_stats.py`, `build_controle.py`), `wedstrijd_bronnen.json`, `docs/CONTROLE.md`, `docs/SEIZOENSTATUS.md`, `docs/ONDERZOEK.md` |
+| **A** Data-prof | profwedstrijden vanaf 1954: `pipeline/` (bronbestanden, `build_data.py`, `build_controle.py`), `wedstrijd_bronnen.json`, `docs/CONTROLE.md`, `docs/SEIZOENSTATUS.md`, `docs/ONDERZOEK.md` |
 | **B** Data-amateur | amateurtijd vóór 1954 en KNVB najaar 1954: `pipeline/amateur/`, `knvb_najaar1954.json`, `scripts/merge_voetbalarchieven.py` |
-| **C** Schema & automatisering | `docs/DATAMODEL.md`, `docs/UPDATE.md`, `.github/workflows/`, `scripts/check.py`, `fmt`, de regelbestanden (`CLAUDE.md`, `AGENTS.md`, `README.md`) |
+| **C** Schema & automatisering | `docs/DATAMODEL.md`, `docs/UPDATE.md`, `.github/workflows/`, `scripts/check.py`, `fmt`, de regelbestanden (`CLAUDE.md`, `AGENTS.md`, `README.md`), en alle afgeleide waarden: `build_stats.py` → `site/stats.json`, `build_week.py` → `site/week.json` (jubilea, mijlpalen, weetjes), `stadions.py` (stadion per wedstrijd) |
 | **D** Frontend site/claude | `site/claude/` |
 | **E** Beeldbank | `pipeline/beelden/`, `build_beelden.py`, `site/foto/`, `site/logos/`, `site/clublogos.json`, R2-inbox, `docs/BEELDEN.md`, `docs/MEDIA.md`, `docs/BEELDBANK-R2.md`, `docs/GEMEENTEARCHIEF.md` |
 | **F** Beheersite | `beheer/`, `pipeline/beheer/` (formaat van de wachtrij) |
 
+- **Ruwe data en afgeleide waarden zijn gescheiden** (besluit 10-12-2026). A en B leveren de
+  ruwe gegevens (wedstrijden, opstellingen, personen, stadions). C rekent daar alles uit af:
+  tellingen, debuut/afscheid, jubilea, mijlpalen, records, weetjes, trainers, scheidsrechters,
+  tijdlijn en stadiongeschiedenis. Afgeleide waarden worden **niet** meer in een frontend
+  (`site/index.html`, `site/claude/`) berekend: de frontends lezen ze uit `stats.json` en
+  `week.json`.
 - Elke chat wijzigt alleen zijn eigen terrein. Heeft hij iets nodig van een ander terrein, dan
   meldt hij dat onder "Klaar voor andere chat" in [`STATUS.md`](STATUS.md). Voor verzoeken van het
   ontwerp aan de data blijft [`VERZOEKEN.md`](VERZOEKEN.md) bestaan.

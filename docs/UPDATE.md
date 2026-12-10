@@ -1,8 +1,9 @@
 # Bijwerken na een VVV-wedstrijd (enige manier van bijwerken)
 
-`site/data.json` is de enige databron van de site. Alle andere pagina's (stand, weetjes, mijlpalen,
-spelers, records, palmares, volgende wedstrijd) worden in de browser uit data.json berekend.
-Er is geen tweede updatebestand meer.
+`site/data.json` is de enige databron van de site. Alle afgeleide waarden worden daaruit door de
+pipeline berekend: `site/stats.json` (`build_stats.py`: tellingen, debuut/afscheid, trainers,
+scheidsrechters, tijdlijn, stadions) en `site/week.json` (`build_week.py`: jubilea, mijlpalen,
+weetjes, volgende wedstrijd). Frontends rekenen die niet zelf uit. Er is geen tweede updatebestand.
 
 ## 0. Werkmap
 Werk in een clone van deze repository. Alle bronbestanden staan in `pipeline/`;
@@ -46,16 +47,21 @@ geldt voetbal.com, voor de rest het clubverslag; noem het verschil in de samenva
 9. `kaarten_tegenstander.txt`: per kaart van de tegenstander `JJJJ-MM-DD¦minuut¦y|yr|r¦naam` (minuut met `+`, bijv. `90+3`).
 
 ## 4. Bouwen en testen
-`python3 build.py && python3 build_data.py && python3 build_stats.py && python3 build_beelden.py && python3 build_controle.py` en daarna `node test.js` (geen "fail"/"Error").
+`python3 build.py && python3 build_data.py && python3 build_stats.py && python3 build_week.py && python3 build_beelden.py && python3 build_controle.py` en daarna `node test.js` (geen "fail"/"Error").
 Controleer de nieuwe wedstrijd in site/data.json (uitslag, ev, lu, a, rf) en de stand.
+`site/week.json` → `achterstand` moet daarna leeg zijn (anders mist er nog een gespeeld duel).
+Speelde VVV niet in zijn eigen stadion of uit niet in het vaste stadion van de tegenstander, zet de
+speelplaats dan in `stadions.json` → `wedstrijden` (met bron).
 
 ## 5. Publiceren
 1. `python3 ../scripts/check.py` vanuit `pipeline/` (of `python3 scripts/check.py` vanuit de root): geen FOUT.
 2. Commit alleen de gewijzigde bronbestanden in `pipeline/` plus `site/data.json` en
-   `site/version.json`, `site/stats.json` (en `personen_ids.tsv`, `site/beelden.json`, `site/media.json` als die
+   `site/version.json`, `site/stats.json`, `site/week.json` (en `personen_ids.tsv`, `site/beelden.json`, `site/media.json` als die
    veranderd zijn), met als bericht `Update na <tegenstander> (<datum>)` en de
    afwijkingen tussen bronnen in de beschrijving.
-3. Push naar `main`. GitHub Pages publiceert de site automatisch.
+3. Push naar `main`. GitHub Pages publiceert de site automatisch (`pages.yml`). Die workflow
+   weigert te publiceren als `stats.json` niet overeenkomt met `build_stats.py`, en bouwt
+   `week.json` bij elke publicatie en elke maandagochtend opnieuw voor de actuele week.
 Nooit `site/index.html` of `site/assets/` wijzigen in een automatische run (dat is het ontwerp).
 
 ### Overgang

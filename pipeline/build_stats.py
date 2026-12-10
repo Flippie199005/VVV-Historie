@@ -5,6 +5,9 @@ Leest site/data.json (draai eerst build_data.py) en berekent:
   trainers      resultaten per trainer (betaald voetbal); trainers_amateur: idem voor de amateurtijd (telt nergens mee)
   scheidsrechters  hoeveel VVV-wedstrijden elke scheidsrechter floot, met resultaten
   tijdlijn      mijlpalen in de clubgeschiedenis, afgeleid uit de uitslagen en seizoenen
+  stadions      stadion per wedstrijd en stadiongeschiedenis (bron pipeline/stadions.json, zie stadions.py)
+
+Beheer: chat C (Schema & automatisering). Ruwe data komt van chat A en B; hier alleen afgeleide waarden.
 
 Telregels (zie CLAUDE.md): officieel = competitie (C), KNVB-beker (B), play-offs/nacompetitie (P)
 en Europees (E, Intertoto). Oefenduels (V) en niet-meegetelde duels (X) tellen nergens mee.
@@ -12,6 +15,7 @@ Draaien vanuit pipeline/:  python3 build_stats.py
 """
 import json, os, collections
 from datetime import date
+from stadions import Stadions
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, '..', 'site')
@@ -353,6 +357,51 @@ def main():
         if land: rec['land'] = land[0]
         tegenstanders[club] = rec
 
+    # ---------- stadions: stadion per wedstrijd en stadiongeschiedenis (bron pipeline/stadions.json) ----------
+    ST = Stadions()
+    if ST.fouten: raise SystemExit('stadions.json: ' + '; '.join(ST.fouten))
+    stadion_per_wedstrijd, per_stadion = {}, collections.defaultdict(lambda: {'B': [], 'A': [], 'oefen': 0})
+    zonder_stadion = {'officieel_betaald': 0, 'officieel_amateur': 0, 'afgeleid_officieel': 0}
+    for i, m in enumerate(M):
+        x = ST.voor(m, wids[i])
+        if x is None:
+            if m['c'] in OFFICIEEL: zonder_stadion['officieel_betaald' if tijdperk(m) == 'B' else 'officieel_amateur'] += 1
+            continue
+        kort = {'st': x['st']}
+        if x['naam'] != ST.reg[x['st']]['naam']: kort['naam'] = x['naam']
+        if x.get('afgeleid'): kort['afgeleid'] = True
+        if x.get('neutraal'): kort['neutraal'] = True
+        stadion_per_wedstrijd[wids[i]] = kort
+        if m['c'] in OFFICIEEL:
+            per_stadion[x['st']][tijdperk(m)].append((i, m))
+            if x.get('afgeleid'): zonder_stadion['afgeleid_officieel'] += 1
+        elif m['c'] == 'V':
+            per_stadion[x['st']]['oefen'] += 1
+
+    def stadion_blok(lijst):
+        r = leeg_resultaat(); r['thuis'] = r['uit'] = 0; publiek = None
+        for i, m in lijst:
+            tel(r, m); r['thuis' if m['h'] else 'uit'] += 1
+            if m.get('a') and (publiek is None or m['a'] > M[publiek]['a']): publiek = i
+        r['eerste'] = ref(M[lijst[0][0]], wids[lijst[0][0]]); r['laatste'] = ref(M[lijst[-1][0]], wids[lijst[-1][0]])
+        if publiek is not None: r['meeste_publiek'] = ref(M[publiek], wids[publiek]) | {'a': M[publiek]['a']}
+        return r
+
+    stadions = {}
+    for sid, s in sorted(ST.reg.items()):
+        rec = {k: s[k] for k in ('naam', 'plaats', 'geopend', 'gesloten', 'namen', 'bronnen', 'notitie') if s.get(k)}
+        if s.get('uit_wedstrijddata'): rec['uit_wedstrijddata'] = True
+        thuis_vvv = [{k: r[k] for k in ('van', 'tot') if r.get(k)} for r in ST.thuis.get('VVV-Venlo', []) if r['st'] == sid]
+        if thuis_vvv: rec['thuisstadion_vvv'] = thuis_vvv
+        clubs = sorted(c for c, rijen in ST.thuis.items() if c != 'VVV-Venlo' and any(r['st'] == sid for r in rijen))
+        if clubs: rec['clubs'] = clubs
+        ps = per_stadion.get(sid)
+        if ps:
+            if ps['B']: rec['betaald'] = stadion_blok(ps['B'])
+            if ps['A']: rec['amateur'] = stadion_blok(ps['A'])
+            if ps['oefen']: rec['oefenduels'] = ps['oefen']
+        stadions[sid] = rec
+
     # ---------- erelijst: prijzen uit labels per seizoen en uit toernooien (veld prijs) ----------
     erelijst = []
     for s in sorted(d['labels']):
@@ -373,7 +422,9 @@ def main():
                      'zeker=false: rond deze datum ontbreekt van een officieel duel de opstelling.',
            'grens_betaald_voetbal': GRENS_BETAALD,
            'dekking': {'officieel': len(off), 'officieel_betaald': len(offB), 'officieel_amateur': len(off) - len(offB), 'zonder_opstelling': len(zonder_lu), 'zonder_opstelling_amateur': len(zonder_lu_A),
-                       'zonder_trainer': zonder_trainer, 'zonder_scheidsrechter': zonder_sr},
+                       'zonder_trainer': zonder_trainer, 'zonder_scheidsrechter': zonder_sr,
+                       'zonder_stadion': zonder_stadion},
+           'stadions': stadions, 'stadion_per_wedstrijd': stadion_per_wedstrijd,
            'spelers': dict(sorted(spelers.items())), 'trainers': trainers, 'trainers_amateur': trainers_amateur,
            'scheidsrechters': scheidsrechters, 'tijdlijn': tl,
            'doelpunten': doelpunten, 'tegenstanders': tegenstanders, 'erelijst': erelijst}

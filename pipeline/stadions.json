@@ -1,0 +1,48 @@
+{
+  "_uitleg": [
+    "Stadions. Structuur: chat C (zie docs/DATAMODEL.md, Stadions). Inhoud: chat A (betaald voetbal) en B (amateurtijd).",
+    "stadions: vaste ID (kleine letters, koppeltekens) -> {naam, plaats, geopend?, gesloten?, namen?[{naam, van, tot?}], aliassen?[], bronnen[], notitie?}.",
+    "  namen = (sponsor)namen in een periode; buiten die periodes geldt naam. van/tot = JJJJ, JJJJ-MM of JJJJ-MM-DD; tot ontbreekt = nog steeds.",
+    "  aliassen = schrijfwijzen in het veld stadion van data.json die naar dit stadion verwijzen.",
+    "thuisstadions: clubnaam (zoals in data.json) -> [{st, van, tot?, notitie?}]. Voor VVV-Venlo: waar VVV thuis speelde; voor tegenstanders: waar VVV uit speelde.",
+    "wedstrijden: wedstrijd-ID -> {st, neutraal?, bron, notitie?}: speelplaats die afwijkt van het thuisstadion (neutraal terrein, uitwijken, bekerfinale).",
+    "Voorrang per wedstrijd: wedstrijden hier > veld stadion in data.json > thuisstadion in die periode (dan afgeleid: true)."
+  ],
+  "stadions": {
+    "de-kraal": {
+      "naam": "De Kraal",
+      "plaats": "Venlo",
+      "gesloten": "1972-02-06",
+      "aliassen": ["Stadion De Kraal", "De Kraal, Venlo"],
+      "bronnen": ["Wikipedia – Stadion De Kraal"],
+      "notitie": "Kaldenkerkerweg. Laatste competitieduel op 6 februari 1972: FC VVV - FC Eindhoven 1-0."
+    },
+    "de-koel": {
+      "naam": "De Koel",
+      "plaats": "Venlo",
+      "geopend": "1972-03-19",
+      "namen": [
+        {"naam": "Seacon Stadion – De Koel", "van": "2005", "tot": "2019"},
+        {"naam": "Covebo Stadion – De Koel", "van": "2019", "tot": "2025"},
+        {"naam": "Seacon Stadion – De Koel", "van": "2025"}
+      ],
+      "aliassen": ["Stadion De Koel", "Covebo Stadion De Koel", "Seacon Stadion De Koel", "Covebo Stadion – De Koel", "Seacon Stadion – De Koel"],
+      "bronnen": ["Wikipedia – De Koel", "stadiumguide.com – De Koel", "stadiumdb.com – De Koel"],
+      "notitie": "Kaldenkerkerweg 182. Eerste wedstrijd 19 maart 1972: FC VVV - SC Cambuur 1-1. Exacte datums van de naamswissels nog nazoeken (chat A)."
+    },
+    "de-berckt": {
+      "naam": "Sportpark De Berckt",
+      "plaats": "Baarlo",
+      "aliassen": ["Sportpark De Berckt, Baarlo"],
+      "bronnen": ["Wikipedia – Stadion De Kraal"],
+      "notitie": "Thuishaven van Sportclub Venlo '54 (NBVB, 1954)."
+    }
+  },
+  "thuisstadions": {
+    "VVV-Venlo": [
+      {"st": "de-kraal", "van": "1903-02-07", "tot": "1972-02-06", "notitie": "Datum waarop VVV op De Kraal ging spelen nog nazoeken (chat B)."},
+      {"st": "de-koel", "van": "1972-03-19"}
+    ]
+  },
+  "wedstrijden": {}
+}

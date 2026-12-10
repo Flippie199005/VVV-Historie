@@ -90,14 +90,48 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Workflows voor de beelden-inbox (elke nacht), OneDrive, Gemeentearchief, Nationaal Archief,
   Wikipedia, RSSSF en het beheerscherm.
 - Verwijzing naar `docs/AFSPRAKEN.md` in `CLAUDE.md`, `AGENTS.md` en `README.md` (10-12-2026).
+- **C beheert alle afgeleide waarden** (besluit 10-12-2026, in AFSPRAKEN.md): `build_stats.py` →
+  `stats.json`, nieuw `build_week.py` → `week.json`, nieuw `stadions.py`. Frontends rekenen niets
+  meer zelf uit.
+- **Stadion per wedstrijd definitief** (10-12-2026): bronbestand `pipeline/stadions.json` (register,
+  thuisstadions per periode, afwijkende speelplaatsen), afleiding in `stadions.py`, uitvoer in
+  `stats.json` → `stadions` en `stadion_per_wedstrijd`. Gevuld: De Kraal (t/m 6-2-1972), De Koel
+  (vanaf 19-3-1972, met de sponsornamen Seacon/Covebo per jaar) en de 13 stadions bij Sportclub
+  Venlo '54. Stand: 1978 duels met stadion; 1406 officiële profduels nog zonder (uitduels).
+- **Jubilea en mijlpalen in de pipeline** (10-12-2026): `site/week.json` met jubilea (8 weken
+  vooruit), mijlpalen bij de komende duels, deze week in de geschiedenis, weetjes, volgende wedstrijd
+  en `achterstand` (gespeelde duels uit het programma die nog niet in data.json staan). Telt alleen
+  officiële profduels, persoonlijk alleen huidige selectie en trainer. De oude frontendcode telde
+  ook amateurduels en type `O` mee.
+- `pages.yml`: publiceert niet als `stats.json` niet klopt met `build_stats.py`; bouwt `week.json`
+  bij elke publicatie en elke maandag om 04:23 UTC. `check.py` controleert stats.json en week.json.
 
 **Openstaand**
+- Uitbreidingen, één voor één met Dave: debuut/afscheid/eerste doelpunt verfijnen (rol, leeftijd,
+  records; voorstel ligt bij Dave), tijdlijn uitbreiden, VVV-logo per seizoen en logo's van andere
+  clubs, sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
+- Reeksen en minuten nog naar `stats.json` (verzoek 1).
 - `README.md` en `AGENTS.md` noemen `site/claude/` nog niet bij de mappen en verantwoordelijkheden.
 - `CLAUDE.md` noemt bij de bronnen nog niet dat voetbalarchieven.nl een volwaardige bron is en dat
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
-- —
+- **A – stadions (betaald voetbal)** in `pipeline/stadions.json`:
+  - `thuisstadions` voor elke tegenstander in het betaald voetbal (stadion-ID + periode), zodat
+    uitduels een stadion krijgen. Nu ontbreekt het bij 1406 officiële profduels;
+  - `wedstrijden`: afwijkende speelplaatsen met bron, vooral in 1954-55 na de fusie (VVV speelde
+    om beurten op De Kraal en De Berckt), bekerfinales, neutrale terreinen en uitgeweken duels;
+  - exacte datums van de naamswissels van De Koel (nu alleen jaartallen 2005, 2019 en 2025).
+- **A – opschonen:** in jouw kopje kan "Jubilea, mijlpalen, weetjes, reeksen en minuten verhuizen
+  (verzoek 1)" weg. Dat is nu werk van C. `build_stats.py` is van C: geef ruwe gegevens aan, geen
+  rekenregels.
+- **A – achterstand:** VVV-Venlo – RKC Waalwijk (8-12-2026) staat in het programma maar nog niet in
+  `data.json` (zie `week.json` → `achterstand`).
+- **B – stadions (amateurtijd):** vanaf wanneer VVV op De Kraal speelde en waar daarvoor
+  (`thuisstadions` → `VVV-Venlo`), en de thuisvelden van tegenstanders vóór 1954. Nu zijn 202
+  officiële amateurduels zonder stadion.
+- **D – frontend:** verzoek 11 (startscherm uit `week.json`, eigen rekenregels eruit) en verzoek 12
+  (stadion per wedstrijd en stadionpagina) in `docs/VERZOEKEN.md`.
 
 ## D – Frontend site/claude
 
@@ -153,4 +187,5 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - de bronregel in de voettekst (regel ~205);
   - het spelersprofiel (regel ~730);
   - Clubmensen (regel ~780).
-- Verzoeken 2 t/m 10 in `docs/VERZOEKEN.md` staan open.
+- Verzoeken 2 t/m 12 in `docs/VERZOEKEN.md` staan open. Bij verzoek 11: ook `site/index.html` moet
+  het startscherm uit `week.json` halen in plaats van zelf te rekenen (besluit 10-12-2026).

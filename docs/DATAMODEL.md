@@ -103,7 +103,7 @@ Algemene afspraken
 | `t` | `"18:00"` | aanvangstijd, als bekend |
 | `soort`, `toernooi` | tekst | `soort: "toernooi"` bij duels in een echt toernooi buiten de KNVB-competities, met de naam in `toernooi` (bijv. Zilveren Bal 1954). Type blijft `V`: telt niet mee voor officiële statistieken, maar toon het als toernooi, niet als gewoon oefenduel |
 | `prijs` | tekst | gewonnen prijs bij deze wedstrijd buiten de gewone competities, bijv. `"Zilveren Bal"` (finale 29-08-1954); komt als `prijs` in de tijdlijn |
-| `stadion` | tekst | stadion en plaats, bijv. `"Sportpark De Berckt, Baarlo"` (voorlopig alleen bij Sportclub Venlo '54) |
+| `stadion` | tekst | brongegeven: stadion en plaats als een bron het noemt, bijv. `"Sportpark De Berckt, Baarlo"`. Niet direct tonen: het stadion per wedstrijd (ook afgeleid en met de naam op die datum) staat in `stats.json` → `stadion_per_wedstrijd`, zie *Stadions* |
 | `competitie` | tekst | naam van de competitie als die afwijkt van het type, bijv. `"NBVB"` of `"1e Klasse C"` |
 | `src` | object | per veld de bron: `TM` Transfermarkt, `VB` voetbal.com, `TM+VB` beide, `site` clubarchief, `voetbalarchieven` voetbalarchieven.nl (bij `a` en `rf`: aangevuld waar het veld ontbrak; bij `ev`: `voetbalarchieven+opstelling` = scoreverloop van voetbalarchieven.nl, doelpuntenmakers gecontroleerd tegen de opstelling, zonder minuten), `kranten` krantenverslag via Delpher (`pipeline/kranten_1954_55.json`; alleen lege velden gevuld) |
 
@@ -197,7 +197,7 @@ datum een officieel duel zonder opstelling is; toon dan bijv. "volgens bekende o
 
 | Veld | Inhoud |
 |---|---|
-| `dekking` | aantallen officiële duels (ook per tijdperk) en hoeveel daarvan geen opstelling, trainer of scheidsrechter hebben |
+| `dekking` | aantallen officiële duels (ook per tijdperk) en hoeveel daarvan geen opstelling, trainer of scheidsrechter hebben; `zonder_stadion` = `{officieel_betaald, officieel_amateur, afgeleid_officieel}` |
 | `spelers[persoon-id]` | `naam` + per tijdperk een blok: `betaald`, `amateur` (alleen als van toepassing) en altijd `totaal` (beide gecombineerd). Elk blok: `wedstrijden`, `basis`, `invaller`, `goals`, `seizoenen`, `debuut`, `afscheid` (bij betaald/totaal niet voor de huidige selectie), `eerste_doelpunt` (met `minuut` als bekend) |
 | `grens_betaald_voetbal` | datum vanaf wanneer een duel als betaald voetbal telt (als `tp` ontbreekt) |
 | `trainers[]` | `naam`, `id` (persoon-id als bekend), `wedstrijden`, `W`, `G`, `V`, `W_ns`/`V_ns` (gelijke duels gewonnen/verloren na strafschoppen; zitten ook in `G`), `voor`, `tegen`, `winst_pct`, `per_type` (zelfde velden per wedstrijdtype), `seizoenen`, `eerste`, `laatste` |
@@ -205,12 +205,31 @@ datum een officieel duel zonder opstelling is; toon dan bijv. "volgens bekende o
 | `scheidsrechters[]` | `naam`, `wedstrijden`, `W`, `G`, `V`, `W_ns`, `V_ns` (vanuit VVV), `voor`, `tegen`, `thuis`, `uit`, `eerste`, `laatste` |
 | `tijdlijn[]` | `{d, soort, tekst, w?, zeker?, notitie?}`; soort: `begin`, `naam`, `niveau`, `promotie`, `degradatie`, `prijs`, `europa`, `record`. `d` kan ook alleen een jaartal zijn |
 | `doelpunten` | officiële duels betaald voetbal: `met_minuut`, `snelste` (15 snelste VVV-goals), `blessuretijd` (VVV-goals in 90+), `late_beslissers` (laatste goal van de wedstrijd, vanaf de 85e minuut, door VVV: `soort` `winnende goal` of `gelijkmaker`), `per_kwartier` (`{blok: {voor, tegen}}`, alleen duels met compleet scoreverloop), `invallers` (top 25 scorende invallers: `id`, `naam`, `goals`, `invalbeurten`), `rust` (`bij_rust.voor/gelijk/achter` → W/G/V, `achter_bij_rust_gewonnen[]`, `voor_bij_rust_verloren[]` met `rust`). Een goal-item: `{minuut, wedstrijd, id?, naam}` |
+| `stadions` | per stadion-ID: `naam`, `plaats`, `geopend`?, `gesloten`?, `namen`? (`[{naam, van, tot?}]`, sponsornamen), `bronnen`, `notitie`?, `thuisstadion_vvv`? (`[{van, tot?}]`: periodes waarin VVV hier thuis speelde), `clubs`? (tegenstanders met dit thuisstadion), `uit_wedstrijddata`? (alleen bekend uit het veld `stadion` van een wedstrijd, nog niet in het register), en de resultaten van VVV in dit stadion: `betaald`/`amateur` (`wedstrijden`, `W`, `G`, `V`, `W_ns`, `V_ns`, `voor`, `tegen`, `thuis`, `uit`, `eerste`, `laatste`, `meeste_publiek`?) en `oefenduels` (aantal) |
+| `stadion_per_wedstrijd` | wedstrijd-ID → `{st, naam?, afgeleid?, neutraal?}`. `st` = stadion-ID in `stadions`; `naam` alleen als het stadion op die datum anders heette (bijv. `"Covebo Stadion – De Koel"` in 2021); `afgeleid: true` = niet per wedstrijd bevestigd maar afgeleid uit het thuisstadion van de thuisclub in die periode (toon bijv. "vermoedelijk"); `neutraal: true` = op neutraal terrein. Ontbreekt een wedstrijd, dan is het stadion onbekend |
 | `erelijst[]` | `{seizoen, prijs, soort, wedstrijd?}`; soort `kampioen`, `bekerwinnaar`, `periodetitel` (uit `labels`) of `toernooi` (uit het veld `prijs`, bijv. Zilveren Bal 1954) |
 | `tegenstanders[clubnaam]` | per club een blok `betaald` en/of `amateur`: `wedstrijden`, `W`, `G`, `V`, `W_ns`, `V_ns`, `voor`, `tegen`, `thuis`/`uit` (zelfde velden), `per_type`, `eerste`, `laatste`, `grootste_zege`?, `grootste_nederlaag`?, `meeste_publiek`? (met `a`), `topscorers` (VVV-spelers, top 5 uit de opstellingen); plus `land` als bekend |
 
 Een wedstrijdverwijzing (`debuut`, `eerste`, enz.) is `{w: wedstrijd-ID, d: datum, naam, uitslag, c, strafschoppen?}`; `strafschoppen` staat er alleen bij een serie, in dezelfde volgorde als `uitslag` (thuis-uit).
 
-Nog in `index.html` berekend en later naar deze file: jubilea, mijlpalen, weetjes, reeksen, minuten.
+Afgeleide waarden worden niet in een frontend berekend (besluit 10-12-2026). Nog over te zetten naar de pipeline: reeksen en minuten (in `stats.json`).
+
+### Stadions (bron `pipeline/stadions.json`, rekenregels `pipeline/stadions.py`)
+Ruwe gegevens (chat A en B): het register `stadions` (vaste ID, naam, plaats, sponsornamen per periode, aliassen), `thuisstadions` (per club in welke periode welk stadion) en `wedstrijden` (afwijkende speelplaats per wedstrijd, met `bron`, eventueel `neutraal`). Voorrang per wedstrijd: `wedstrijden` in stadions.json > veld `stadion` in data.json > thuisstadion van de thuisclub op die datum (dan `afgeleid`). Een stadion-ID verandert nooit.
+
+## Startscherm `site/week.json` (fmt 1, gemaakt door `pipeline/build_week.py`)
+Wordt bij elke publicatie en elke maandagochtend opnieuw gebouwd door `pages.yml` (hangt af van de datum). Alleen officiële duels uit het betaald voetbal; persoonlijke jubilea alleen voor de huidige selectie (`squad`) en de huidige trainer. Teksten zijn platte tekst zonder HTML; verwijzingen staan in aparte velden: `w` (wedstrijd-ID), `id` (persoon-ID), `club`, `seizoen`.
+
+| Veld | Inhoud |
+|---|---|
+| `peildatum`, `week` | datum van de bouw; `{jaar, nr, van, tot, venster_tot}` (ISO-week, maandag–zondag; jubilea tot `venster_tot` = 8 weken verder) |
+| `laatste_wedstrijd` | wedstrijdverwijzing (zie onder *Statistieken*) van het laatst gespeelde officiële duel |
+| `volgende_wedstrijd` | eerstvolgend duel uit `fixtures` (`d`, `t`?, `h`, `o`, `n`, `c`, `note`?) met `eerdere` = officiële duels betaald voetbal tegen die club (`wedstrijden`, `W`, `G`, `V`, `voor`, `tegen`) |
+| `jubilea[]` | `{d, soort, jaren, tekst, w?, id?}`, gesorteerd op datum. `soort`: `club` (bestaan van VVV), `wedstrijd` (bijzondere wedstrijd 10/20/25/…/65/75 jaar geleden), `verjaardag` (speler huidige selectie, per 5 jaar), `debuut` (speler huidige selectie), `trainer` (jaren in functie van de huidige trainer) |
+| `mijlpalen[]` | `{afstand, soort, label, tekst, bij, id?, ander?, club?}`; `afstand` = 0 bij de eerstvolgende wedstrijd, 1 bij de wedstrijd daarna enz.; `bij` = die wedstrijd `{d, n, o, t?}`; `soort`: `duels`, `goals`, `ranglijst` (`ander` = speler die gepasseerd wordt), `club` (Nde duel, thuisduel, duel op dit niveau, goal/zege nummer N), `ontmoeting`, `trainer`; `label` = korte tag voor in een lijst |
+| `deze_week[]` | officiële duels uit deze kalenderweek in eerdere jaren: wedstrijdverwijzing + `jaren`, `rond: true` bij een rond jubileum (max. 15, ronde jaren eerst) |
+| `weetjes[]`, `weetjes_week` | alle weetjes `{kop, tekst, w?, id?, club?, seizoen?}`; `weetjes_week` = drie indexen in `weetjes`, vast per weeknummer |
+| `achterstand[]` | duels uit `fixtures` met een datum vóór de peildatum die nog niet in `matches` staan (`{d, o, n}`): signaal voor de update (zie `UPDATE.md`), niet tonen |
 
 ## Gepland (velden bestaan nog niet; zie `docs/ONDERZOEK.md`)
 Deze velden zijn afgesproken maar nog leeg. Het ontwerp mag er rekening mee houden, maar
@@ -218,8 +237,6 @@ moet werken zolang ze ontbreken.
 
 | Veld | Waar | Inhoud |
 |---|---|---|
-| `st` | wedstrijd | stadion-ID |
-| `stadions` | top-level | `{id: {naam, plaats, geopend, gesloten, namen: [{naam, van, tot}]}}` (De Kraal, De Koel met sponsornamen, uitstadions) |
 | `seizoensinfo` | top-level | `{seizoen: {shirtsponsor, kledingmerk, logo: beeld-ID, tenue: beeld-ID}}` |
 | `van`, `naar` | speler | lijst `[{seizoen, club, soort: "transfer"/"huur"/"jeugd"/"einde loopbaan"}]` |
 | logo per periode | `site/clublogos.json` | `{club: {standaard, periodes: [{bestand, van, tot}]}}` voor VVV-Venlo én tegenstanders. Bij een wedstrijd: het logo uit `periodes` waarvan `van` ≤ seizoen ≤ `tot`, anders `standaard` |
