@@ -41,10 +41,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - nieuwe spelers: Delsing, Paes, Spreeuwenberg, Klarenbeek, Vallen, Ramaekers, Mansvelders.
 
 **Openstaand**
-  - 1922-23 nog te doen: de promotiecompetitie van de kampioenen 2e klasse Zuid (o.a.
-    Roermondia–VVV 2-1 op 29-4-1923, VVV–Roermondia, Alliance–VVV 2-0 op 21-5-1923); hoort
-    VVV–MVV 3-2 (6-5-1923, nu type V) daar ook bij? Verder oefenduels VVV–Roermondia 3-2
-    (26-12-1922), VVV–ONS 6-1 (28-1-1923), VVV–Alcides 2-2 en een 2-2 op 18-3-1923.
+  - 1922-23, promotiecompetitie en oefenduels ingevoerd (10-12-2026): RFC Roermond–VVV 2-1
+    (29-4), Alliance–VVV 0-3 (21-5), VVV–Alliance 1-2 (27-5, ongeldig verklaard wegens Mansfelders;
+    VVV kwam niet op bij de overspeling op 17-6 en Alliance promoveerde; staat als type X, niet
+    meegeteld), VVV–RFC Roermond 1-0 (3-6, op het veld 1-1, protest VVV toegewezen; het eerste duel
+    van 13-5 werd in de rust gestaakt). Oefenduels: Roermondia 3-2 (26-12-1922), ONS 6-1 (28-1),
+    VOS 2-2 (18-3), Eindhoven 1-4 (10-5). "VVV–Alcides 2-2" in de Sportkroniek was VVV Groningen.
+    Twijfel: de stand in de Nieuwe Tilburgsche Courant van 22-5 geeft VVV na drie duels 4-5, wat
+    een extra 0-3 nederlaag zou betekenen; die heb ik niet gevonden (mogelijk een telfout in de
+    krant). Gemeld aan A/C: type X bij een amateurduel (ongeldig verklaarde promotiewedstrijd).
   - 1922-23, twee spelers Delsing? De verslagen noemen een doelman Delsing en een aanvaller Delsing
     die scoort. In `spelers` staat alleen de doelpuntenmaker als "Delsing". Graag voornamen.
   - 1922-23: opstellingen ontbreken nog bij alle duels; alleen genoemde doelpuntenmakers staan erin.
