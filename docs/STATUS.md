@@ -42,14 +42,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Openstaand**
   - 1922-23, promotiecompetitie en oefenduels ingevoerd (10-12-2026): RFC Roermond–VVV 2-1
-    (29-4), Alliance–VVV 0-3 (21-5), VVV–Alliance 1-2 (27-5, ongeldig verklaard wegens Mansfelders;
-    VVV kwam niet op bij de overspeling op 17-6 en Alliance promoveerde; staat als type X, niet
-    meegeteld), VVV–RFC Roermond 1-0 (3-6, op het veld 1-1, protest VVV toegewezen; het eerste duel
-    van 13-5 werd in de rust gestaakt). Oefenduels: Roermondia 3-2 (26-12-1922), ONS 6-1 (28-1),
-    VOS 2-2 (18-3), Eindhoven 1-4 (10-5). "VVV–Alcides 2-2" in de Sportkroniek was VVV Groningen.
-    Twijfel: de stand in de Nieuwe Tilburgsche Courant van 22-5 geeft VVV na drie duels 4-5, wat
-    een extra 0-3 nederlaag zou betekenen; die heb ik niet gevonden (mogelijk een telfout in de
-    krant). Gemeld aan A/C: type X bij een amateurduel (ongeldig verklaarde promotiewedstrijd).
+    (29-4), Alliance–VVV 0-3 (21-5, ongeldig verklaard omdat Mansfelders toen geschorst was; VVV
+    kwam niet op bij de overspeling op 17-6 en Alliance promoveerde; staat als type X, niet
+    meegeteld), VVV–Alliance 1-2 (27-5, protest VVV zonder resultaat), VVV–RFC Roermond 1-0 (3-6,
+    op het veld 1-1, protest VVV toegewezen; het eerste duel van 13-5 werd in de rust gestaakt).
+    Oefenduels: Roermondia 3-2 (26-12-1922), ONS 6-1 (28-1), VOS 2-2 (18-3), Eindhoven 1-4 (10-5).
+    "VVV–Alcides 2-2" in de Sportkroniek was VVV Groningen. De stand in de Nieuwe Tilburgsche
+    Courant van 22-5 heeft de regels van VVV en Roermondia verwisseld (geen ontbrekend duel).
+    De reglementaire nederlaag van 17-6 is niet als duel opgenomen (niet gespeeld), alleen in de
+    notitie. Gemeld aan A/C: type X bij een amateurduel (ongeldig verklaarde promotiewedstrijd).
   - 1922-23, twee spelers Delsing? De verslagen noemen een doelman Delsing en een aanvaller Delsing
     die scoort. In `spelers` staat alleen de doelpuntenmaker als "Delsing". Graag voornamen.
   - 1922-23: opstellingen ontbreken nog bij alle duels; alleen genoemde doelpuntenmakers staan erin.

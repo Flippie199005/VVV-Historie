@@ -4014,7 +4014,7 @@
    "seizoen": "1922-1923",
    "tp": "A",
    "competitie": "Promotiecompetitie 1e klasse Zuid",
-   "c": "P",
+   "c": "X",
    "h": 0,
    "o": "Alliance",
    "d": "1923-05-21",
@@ -4040,16 +4040,43 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-06-06",
+     "rubriek": "Promotie naar de Zuid. 1e klasse (kwestie Mansfelders)",
+     "delpher": "ddd:010347068:mpeg21:a0114",
+     "velden": [
+      "notitie"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-06-12",
+     "rubriek": "De promotie naar de Zuid. 1e klasse: Alliance—V.V.V. ongeldig verklaard",
+     "delpher": "ddd:010347073:mpeg21:a0079",
+     "velden": [
+      "notitie"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1923-06-19",
+     "rubriek": "Alliance toch gepromoveerd: V.V.V. niet opgekomen",
+     "delpher": "ddd:010347079:mpeg21:a0070",
+     "velden": [
+      "notitie"
+     ]
     }
    ],
-   "note": "Op Tweede Pinksterdag in Roosendaal; bij rust leidde VVV al met 0-2. Makers niet genoemd. Een eerder geplande thuiswedstrijd tegen Roermondia (13-5-1923) was in de rust bij 2-1 voor VVV gestaakt wegens noodweer en werd op 3 juni overgespeeld.",
+   "note": "Op Tweede Pinksterdag in Roosendaal; bij rust leidde VVV al met 0-2. Makers niet genoemd. VVV speelde met Mansfelders, die op dat moment geschorst was (op 24 mei gerehabiliteerd); Alliance had vooraf toegezegd daar geen bezwaar tegen te maken. Na de protesten van VVV in de duels met Alliance en Roermondia vroeg Alliance toch de ongeldigheid aan: de NVB verklaarde dit duel begin juni ongeldig (art. 152). Bij de overspeling op 17-6-1923 in Roosendaal kwam VVV niet opdagen (de spelers weigerden) en kreeg de punten tegen, waarmee Alliance promoveerde. Daarom staat dit duel als niet meegeteld (type X). Een eerder geplande thuiswedstrijd tegen Roermondia (13-5-1923) was in de rust bij 2-1 voor VVV gestaakt wegens noodweer en werd op 3 juni overgespeeld.",
    "status": "bevestigd"
   },
   {
    "seizoen": "1922-1923",
    "tp": "A",
    "competitie": "Promotiecompetitie 1e klasse Zuid",
-   "c": "X",
+   "c": "P",
    "h": 1,
    "o": "Alliance",
    "d": "1923-05-27",
@@ -4117,7 +4144,7 @@
      "m": "85"
     }
    ],
-   "note": "Ongeveer 3000 toeschouwers aan De Kraal. Alliance scoorde binnen vijf minuten na getreuzel van de VVV-doelman; Delsing maakte gelijk, na rust drukte VVV maar vlak voor tijd won Alliance. VVV protesteerde tegen twee niet gegeven strafschoppen. Alliance vroeg daarna zelf de ongeldigheid aan omdat Mansfelders bij VVV niet speelgerechtigd zou zijn, hoewel het vooraf geen bezwaar had gemaakt. Het duel werd ongeldig verklaard en moest worden overgespeeld (17-6-1923 in Roosendaal); VVV kwam toen niet opdagen (de spelers weigerden) en kreeg de punten tegen, waarmee Alliance promoveerde. Daarom staat dit duel als niet meegeteld (type X).",
+   "note": "Ongeveer 3000 toeschouwers aan De Kraal. Alliance scoorde binnen vijf minuten na getreuzel van de VVV-doelman; Delsing maakte gelijk, na rust drukte VVV maar vlak voor tijd won Alliance. VVV protesteerde tegen twee niet gegeven strafschoppen (die na afloop alsnog werden genomen en benut); scheidsrechter Smitshuijzen verklaarde later een overtreding wel gezien maar niet afgefloten te hebben. Het protest leverde VVV niets op: de 1-2 bleef staan. Mansfelders was op 24 mei gerehabiliteerd en hier speelgerechtigd; ongeldig verklaard werd het eerdere duel Alliance–VVV van 21 mei.",
    "status": "bevestigd"
   },
   {
