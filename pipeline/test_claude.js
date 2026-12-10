@@ -83,6 +83,10 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/seizoen/1922-1923/nacompetitie');{const t=txt(nw,'#main');ok(/Promotiecompetitie 1923/.test(t)&&/Tweepuntensysteem/.test(t)&&/Amateurtijd: deze duels tellen apart/.test(t),'nacompetitie 1922-1923: stand en uitleg');
    ok(nw.document.querySelectorAll('#sfnc-res tbody tr').length===4&&/telt niet mee/.test(txt(nw,'#sfnc-res')),'nacompetitie 1922-1923: ook het ongeldig verklaarde duel (X)')}
   await go(nw,'#/seizoen/1922-1923');ok(![...nw.document.querySelectorAll('#sf-res tbody tr')].some(r=>/1923/.test(r.textContent)&&/Alliance/.test(r.textContent)&&/21 mei/.test(r.textContent)),'competitie 1922-1923 zonder het duel uit de promotiecompetitie');
+  // beelden bij een tegenstander en bij de volgende tegenstander
+  {const BJ2=JSON.parse(files['beelden.json']);const want=o=>{const ws=new Set(DD.matches.filter(m=>m.o===o).map(m=>m.d));return BJ2.beelden.filter(b=>b.soort!=='logo'&&(b.koppelingen||[]).some(k=>(k.type==='wedstrijd'&&ws.has(String(k.id).slice(0,10)))||(k.type==='club'&&k.id===o))).length};
+   for(const o of ['Ajax','FC Barcelona']){await go(nw,'#/club/'+encodeURIComponent(o));const g=[...nw.document.querySelectorAll('#main .sec')].pop();const n2=g&&/Beeld/.test(g.querySelector('h2').textContent)?g.querySelectorAll('figure').length:0;ok(n2===want(o),'beelden bij '+o+': '+n2+' (verwacht '+want(o)+')')}
+   const vo=WK.volgende_wedstrijd&&WK.volgende_wedstrijd.o;if(vo){await go(nw,'#/');const sec=[...nw.document.querySelectorAll('.ux-band h2')].find(h=>/Eerder tegen/.test(h.textContent));ok(want(vo)?!!sec:!sec,'ontdek: beelden van de volgende tegenstander ('+vo+', '+want(vo)+')')}}
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);

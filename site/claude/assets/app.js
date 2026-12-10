@@ -667,11 +667,14 @@ function clubBlok(name,b,am){if(!b)return '';const th=b.thuis,ui=b.uit;
   return `<section class="sec"><h2>${am?'Amateurtijd':'Betaald voetbal'}</h2><div class="kpis light">${kpi(b.wedstrijden,am?'officiële amateurduels':'officiële duels')}${kpi(blk(b),'W-G-V')}${th&&th.wedstrijden?kpi(blk(th),'thuis (W-G-V)'):''}${ui&&ui.wedstrijden?kpi(blk(ui),'uit (W-G-V)'):''}${kpi(dsl(b),'doelsaldo')}</div>${nsNoot(b)?`<p>${nsNoot(b)}</p>`:''}${pt?`<p class="small muted">${pt}</p>`:''}
    <div class="grid2"><div class="panel"><h3>Uitschieters</h3><dl class="info">${dl.map(([a,c])=>`<dt>${a}</dt><dd>${c}</dd>`).join('')}</dl></div>
    <div class="panel"><h3>VVV-topscorers tegen ${esc(name)}</h3>${(b.topscorers||[]).length?`<ol class="rank">${b.topscorers.map(x=>`<li>${idlink(x.id,x.naam)} <span class="muted">${x.goals} goal${x.goals>1?'s':''}</span></li>`).join('')}</ol>`:'<p class="muted">Geen doelpuntenmakers bekend.</p>'}</div></div></section>`}
+/* beelden bij een tegenstander: gekoppeld aan de club zelf of aan een wedstrijd tegen die club (geen logo's), nieuwste eerst */
+function clubBeelden(name){const seen=new Set(),L=[];const add=b=>{if(b&&!seen.has(b.id)&&b.soort!=='logo'){seen.add(b.id);L.push(b)}};
+  beeldenVan('club',name).forEach(add);for(const m of [...M].reverse())if(m.o===name)beeldenVan('wedstrijd',m.wid).forEach(add);return L}
 function pClub(name){
   const tg=TEG(name);const all=M.filter(m=>m.o===name);if(!all.length&&!tg)return notFound();
   const [l,s,nt]=cmeta(name);
   return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/tegenstanders">Tegenstanders</a></p><h1 tabindex="-1" class="clubh">${badge(name,'lg')}<span>VVV tegen ${esc(name)}</span></h1>${l?`<p class="sub">${esc(l)} · ${s==='b'?'bestaat nog':s==='o'?'bestaat niet meer onder deze naam':'status onbekend'}${nt?' · '+esc(nt):''}</p>`:''}${tg&&tg.betaald?`<div class="kpis">${kpi(tg.betaald.wedstrijden,'officiële duels')}${kpi(blk(tg.betaald),'W-G-V')}${kpi(dsl(tg.betaald),'doelsaldo')}</div>`:!tg?'<p class="sub">Nog geen officiële wedstrijd tegen deze club; alleen oefenduels.</p>':''}</div></section>
-  <div class="wrap">${tg?clubBlok(name,tg.betaald,false)+clubBlok(name,tg.amateur,true):''}<section class="sec"><h2>Alle duels</h2>${matchFilter('cf',all,{key:'c'+name,newest:1,lim:1000})}</section></div>`;
+  <div class="wrap">${tg?clubBlok(name,tg.betaald,false)+clubBlok(name,tg.amateur,true):''}<section class="sec"><h2>Alle duels</h2>${matchFilter('cf',all,{key:'c'+name,newest:1,lim:1000})}</section>${(()=>{const L=clubBeelden(name);return gallery(L,L.some(isMedia)?`Beeld en geluid van duels tegen ${esc(name)}`:`Beelden van duels tegen ${esc(name)}`)})()}</div>`;
 }
 
 /* ---------- RECORDS (stats.json → ranglijsten, records, doelpunten) ---------- */
@@ -851,6 +854,8 @@ function pHome(){
    ${hb?`<figure class="ux-photo"><button type="button" class="imgbtn" data-beeld="${esc(hb.id)}" aria-label="Vergroot de teamfoto van 1958-1959"><img src="${esc(bsrc(hb.kthumb||hb.thumb||hb.bestand))}" alt="Elftal van VVV 1958-1959 met de KNVB-beker"></button><figcaption><b>Een elftal. Een beker. Een herinnering voor altijd.</b><small>1958–1959 · ${bron(hb)}</small></figcaption></figure>`:''}
   </div></section>`;
   const komt=vw?`<section class="ux-upcoming"><div class="wrap"><div><p class="eyebrow">De volgende wedstrijd, met een verleden</p><h2>${esc(vw.n)}</h2><p>${fd(vw.d)} · ${vw.t?esc(vw.t):'tijd nog niet bekend'}${vw.dagen===0?' · vandaag':vw.dagen===1?' · morgen':''}</p>${W.tellers&&W.tellers.volgende_officiele_wedstrijd&&vw.c!=='V'?`<p class="ux-teller">Officieel duel nummer ${nf(W.tellers.volgende_officiele_wedstrijd)} in het betaald voetbal</p>`:''}<small>Volgens het programma. Wijzigingen voorbehouden.</small></div>${TEG(vw.o)?`<a class="ux-button" href="${U.club(vw.o)}">Duik in de onderlinge historie</a>`:''}</div></section>`:'';
+  const vb=vw?clubBeelden(vw.o):[];
+  const tegenBeeld=vb.length?`<section class="ux-band"><div class="wrap"><div class="ux-title"><div><p class="eyebrow">Uit het archief</p><h2>Eerder tegen ${esc(vw.o)}</h2></div>${TEG(vw.o)?`<a href="${U.club(vw.o)}">Alle duels en beelden</a>`:''}</div><div class="gal ux-gal">${vb.slice(0,6).map(b=>fig(b)).join('')}</div></div></section>`:'';
   const deuren=`<nav class="ux-doors" aria-label="Snel naar"><div class="wrap">${[[ '#/wedstrijden','Wedstrijden','Vind dat ene duel'],['#/seizoenen','Seizoenen & selecties','Jaar voor jaar'],['#/personen','Spelers','De gezichten van VVV'],['#/palmares','Palmares','De prijzen en promoties'],['#/beeldbank','Beeldarchief','Duik in de collectie']].map(([h,t,s])=>`<a href="${h}"><b>${t}</b><span>${s}</span></a>`).join('')}</div></nav>`;
   const vk=VERH.filter(x=>!x.concept).slice(0,3);
   const themas=vk.length?`<section class="ux-band ux-light"><div class="wrap"><div class="ux-title"><div><p class="eyebrow">De verhalen achter de cijfers</p><h2>Duik in een verhaal</h2></div><a href="#/verhalen">Alle verhalen</a></div><div class="ux-cards">${vk.map(verhaalKaart).join('')}</div></div></section>`:'';
@@ -865,7 +870,7 @@ function pHome(){
   const nw=nieuwsteBeelden(3);
   const nieuw=nw.length?`<section class="ux-band"><div class="wrap"><div class="ux-title"><h2>Onlangs toegevoegd</h2><a href="#/beeldbank">Alle beelden</a></div><div class="gal ux-gal">${nw.map(b=>fig(b)).join('')}</div></div></section>`:'';
   const meer=`<details class="ux-details wrap"><summary>Meer weekweetjes, mijlpalen en seizoenstatistieken</summary>${homeMeer()}</details>`;
-  return hero+komt+deuren+themas+kast+week+nieuw+meer;
+  return hero+komt+deuren+tegenBeeld+themas+kast+week+nieuw+meer;
 }
 /* zoeken in het hele archief (#/zoeken/<tekst>): alleen filteren, de aantallen zijn rijen van de zoekresultaten */
 function pZoeken(q){q=String(q||'').trim();const ql=q.toLowerCase(),qn=NRM(q);
