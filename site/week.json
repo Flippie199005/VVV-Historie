@@ -134,6 +134,7 @@
  },
  "volgende_wedstrijd": {
   "d": "2026-12-11",
+  "t": "20:00",
   "h": 0,
   "o": "Almere City FC",
   "n": "Almere City - VVV-Venlo",
@@ -257,7 +258,8 @@
    "bij": {
     "d": "2026-12-11",
     "n": "Almere City - VVV-Venlo",
-    "o": "Almere City FC"
+    "o": "Almere City FC",
+    "t": "20:00"
    },
    "id": "michael-davis"
   },
