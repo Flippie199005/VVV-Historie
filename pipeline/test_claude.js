@@ -124,8 +124,8 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelectorAll('table.stand img.badge').length>=10,'stand 1976-1977 toont clublogo\'s');
   // prijzenkast
   await go(nw,'#/palmares');const pm=txt(nw,'#main');const A=ST.erelijst.filter(e=>e.tijdperk==='A');
-  ok(/Amateurtijd/.test(pm)&&A.every(e=>pm.includes(e.prijs)),'prijzenkast: amateurprijzen apart ('+A.length+')');ok(/Weg naar de beker/.test(pm),'prijzenkast: weg naar de beker');
-  ok(nw.document.querySelectorAll('.am-prijzen tbody tr').length===A.length,'prijzenkast: tabel amateurtijd');
+  ok(/Amateurtijd/.test(pm)&&A.every(e=>pm.includes(e.prijs)),'prijzenkast: amateurprijzen ('+A.length+')');ok(/Weg naar de beker/.test(pm),'prijzenkast: weg naar de beker');
+  ok(nw.document.querySelectorAll('.am-prijzen tbody tr').length===A.filter(e=>!/^Zilveren Bal/.test(e.prijs)).length,'prijzenkast: tabel amateurtijd zonder de Zilveren Bal');ok(/Zilveren Bal/.test(txt(nw,'.palm .band:nth-of-type(2)'))||/Zilveren Bal/.test([...nw.document.querySelectorAll('.palm .band')][1].textContent),'Zilveren Bal bij de hoofdprijzen');
 
   console.log('5. Steekproeven');
   await go(nw,'#/wedstrijd/1976-08-07');const bar=nw.document.querySelector('.mk.mp');ok(bar&&/gemist/.test(bar.textContent),'tijdbalk Barcelona: gemiste strafschop');
