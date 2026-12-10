@@ -44,14 +44,6 @@ def dm(d): return f'{d.day} {MAANDEN[d.month - 1]} {d.year}'
 def nf(n): return f'{n:,}'.replace(',', '.')
 
 
-def leeftijd(geb, op):
-    b, x = pd(geb), pd(op)
-    j = x.year - b.year - ((x.month, x.day) < (b.month, b.day))
-    try: laatste = b.replace(year=b.year + j)
-    except ValueError: laatste = date(b.year + j, 3, 1)      # 29 februari
-    return {'jaren': j, 'dagen': (x - laatste).days}
-
-
 def op_jaar(md, jaar):
     """Datum met maand-dag `md` (MM-DD) in `jaar`; 29 februari valt in een gewoon jaar op 28 februari."""
     m, d = int(md[:2]), int(md[3:5])
@@ -245,15 +237,16 @@ def main():
     wtj(nf(att['a']), f"toeschouwers bij {wedstrijd_naam(att)} ({att['d'][:4]}): het hoogste aantal bij een thuiswedstrijd.", w=wi[id(att)])
     fo = max(st['tegenstanders'].items(), key=lambda x: (x[1].get('betaald') or {}).get('wedstrijden', 0))
     b = fo[1]['betaald']; wtj(f"{b['wedstrijden']}×", f"Vaakste tegenstander: {fo[0]} ({b['W']} gewonnen, {b['G']} gelijk, {b['V']} verloren).", club=fo[0])
-    leeft = []
-    for k in alle:
-        g = pers.get(k, {}).get('b'); bl = betaald(k)
-        if g and bl.get('debuut'): leeft.append((k, leeftijd(g, bl['debuut']['d']), leeftijd(g, bl['afscheid']['d']) if bl.get('afscheid') else None))
-    if leeft:
-        y = min(leeft, key=lambda x: (x[1]['jaren'], x[1]['dagen']))
-        wtj(f"{y[1]['jaren']} jaar", f"{sp[y[0]]['naam']} is de jongste debutant: {y[1]['jaren']} jaar en {y[1]['dagen']} dagen.", id=y[0])
-        o = max((x for x in leeft if x[2]), key=lambda x: (x[2]['jaren'], x[2]['dagen']))
-        wtj(f"{o[2]['jaren']} jaar", f"{sp[o[0]]['naam']} is de oudste speler in een officieel duel: {o[2]['jaren']} jaar en {o[2]['dagen']} dagen.", id=o[0])
+    rec = st.get('records', {})
+    if rec.get('jongste_debutanten'):
+        y = rec['jongste_debutanten'][0]; l = y['leeftijd']
+        wtj(f"{l['jaren']} jaar", f"{y['naam']} is de jongste debutant: {l['jaren']} jaar en {l['dagen']} dagen.", id=y['id'], w=y['wedstrijd']['w'])
+    if rec.get('oudste_spelers'):
+        o = rec['oudste_spelers'][0]; l = o['leeftijd']
+        wtj(f"{l['jaren']} jaar", f"{o['naam']} is de oudste speler in een officieel duel: {l['jaren']} jaar en {l['dagen']} dagen.", id=o['id'], w=o['wedstrijd']['w'])
+    if rec.get('jongste_doelpuntenmakers'):
+        g = rec['jongste_doelpuntenmakers'][0]; l = g['leeftijd']
+        wtj(f"{l['jaren']} jaar", f"{g['naam']} is de jongste doelpuntenmaker: {l['jaren']} jaar en {l['dagen']} dagen.", id=g['id'], w=g['wedstrijd']['w'])
     def reeks(ok):
         best = (0, None, None); cur = 0; a = None
         for m in ms:

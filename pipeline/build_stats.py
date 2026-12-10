@@ -1,7 +1,8 @@
 """Kant-en-klare statistieken voor de site: site/stats.json
 
 Leest site/data.json (draai eerst build_data.py) en berekent:
-  spelers       debuut, afscheid, eerste doelpunt en totalen per persoon (officiële duels)
+  spelers       debuut, afscheid, eerste doelpunt (met rol, minuut, leeftijd), eerste duel per type, totalen
+  records       jongste/oudste debutanten, oudste spelers, jongste doelpuntenmakers (betaald voetbal)
   trainers      resultaten per trainer (betaald voetbal); trainers_amateur: idem voor de amateurtijd (telt nergens mee)
   scheidsrechters  hoeveel VVV-wedstrijden elke scheidsrechter floot, met resultaten
   tijdlijn      mijlpalen in de clubgeschiedenis, afgeleid uit de uitslagen en seizoenen
@@ -13,7 +14,7 @@ Telregels (zie CLAUDE.md): officieel = competitie (C), KNVB-beker (B), play-offs
 en Europees (E, Intertoto). Oefenduels (V) en niet-meegetelde duels (X) tellen nergens mee.
 Draaien vanuit pipeline/:  python3 build_stats.py
 """
-import json, os, collections
+import json, os, re, collections
 from datetime import date
 from stadions import Stadions
 
@@ -111,21 +112,56 @@ def main():
             if goals and s['goal1'] is None: s['goal1'] = i
         return s
 
+    def leeftijd(geb, op):
+        """{jaren, dagen} op datum `op`; None als de geboortedatum onvolledig is."""
+        if not geb or len(geb) != 10: return None
+        b, x = date.fromisoformat(geb), date.fromisoformat(op[:10])
+        j = x.year - b.year - ((x.month, x.day) < (b.month, b.day))
+        try: laatste = b.replace(year=b.year + j)
+        except ValueError: laatste = date(b.year + j, 3, 1)      # 29 februari
+        return {'jaren': j, 'dagen': (x - laatste).days}
+
+    def wissel(code):
+        """Wisselcode uit lu[5] ('U70' eruit 70e min, 'I46' erin, 'I46/U87' beide, 'U' minuut onbekend)
+        → {erin?, eruit?}: de minuut als tekst, of '?' als de minuut onbekend is."""
+        out = {}
+        for kant, minuut in re.findall(r'([IU])(\d+(?:\+\d+)?)?', str(code or '')):
+            out['erin' if kant == 'I' else 'eruit'] = minuut or '?'
+        return out
+
+    def speler_ref(pi, i, l, zeker):
+        """Wedstrijdverwijzing met wat de speler in die wedstrijd deed."""
+        r = ref(M[i], wids[i]) | {'zeker': zeker, 'rol': 'basis' if (l[1] if len(l) > 1 else 0) == 1 else 'invaller'}
+        r |= wissel(l[5] if len(l) > 5 else None)
+        if len(l) > 2 and l[2]: r['goals'] = l[2]
+        lf = leeftijd(P[pi].get('b'), M[i]['d'])
+        if lf: r['leeftijd'] = lf
+        return r
+
     def uitwerken(pi, rijen, met_afscheid):
         s = blok(rijen)
-        ie, il = rijen[0][0], rijen[-1][0]
+        (ie, le), (il, ll) = rijen[0], rijen[-1]
         rec = {'wedstrijden': s['wedstrijden'], 'basis': s['basis'], 'invaller': s['invaller'],
                'goals': s['goals'], 'seizoenen': sorted(s['seizoenen']),
-               'debuut': ref(M[ie], wids[ie]) | {'zeker': not gat_rond(M[ie]['d'], -1)}}
+               'debuut': speler_ref(pi, ie, le, not gat_rond(M[ie]['d'], -1))}
         if met_afscheid:
-            rec['afscheid'] = ref(M[il], wids[il]) | {'zeker': not gat_rond(M[il]['d'], +1)}
+            rec['afscheid'] = speler_ref(pi, il, ll, not gat_rond(M[il]['d'], +1))
         if s['goal1'] is not None:
             g = M[s['goal1']]
             eg = ref(g, wids[s['goal1']])
-            mins = [e2['m'] for e2 in g.get('ev', []) if e2.get('i') == pi and e2.get('v') == 1 and e2.get('m')]
-            if mins: eg['minuut'] = mins[0]
+            eigen = [e2 for e2 in g.get('ev', []) if e2.get('i') == pi and e2.get('v') == 1]
+            if eigen and eigen[0].get('m'): eg['minuut'] = eigen[0]['m']
+            if eigen and eigen[0].get('f') == 'pen': eg['strafschop'] = True
             eg['zeker'] = not gat_rond(g['d'], -1)
+            lf = leeftijd(P[pi].get('b'), g['d'])
+            if lf: eg['leeftijd'] = lf
             rec['eerste_doelpunt'] = eg
+        per_type = {}
+        for i, l in rijen:
+            c = M[i]['c']
+            if c in 'BEP' and c not in per_type: per_type[c] = speler_ref(pi, i, l, True)
+        if per_type: rec['eerste_per_type'] = dict(sorted(per_type.items()))
+        rec['_laatste'] = (il, ll)      # alleen voor de records hieronder; wordt niet weggeschreven
         return rec
 
     per = collections.defaultdict(lambda: collections.defaultdict(list))   # speler -> tijdperk -> [(i, lu)]
@@ -147,6 +183,30 @@ def main():
         else:
             rec['totaal'] = rec['betaald'] if tp.get('B') else rec['amateur']
         spelers[p['id']] = rec
+
+    # ---------- records rond leeftijd (alleen betaald voetbal) ----------
+    def lf_key(x): return (x['leeftijd']['jaren'], x['leeftijd']['dagen'])
+    deb, doel, oud = [], [], []
+    for pid, rec in spelers.items():
+        b = rec.get('betaald')
+        if not b: continue
+        basis = {'id': pid, 'naam': rec['naam']}
+        if b['debuut'].get('leeftijd'): deb.append(basis | {'leeftijd': b['debuut']['leeftijd'], 'wedstrijd': b['debuut']})
+        if (b.get('eerste_doelpunt') or {}).get('leeftijd'):
+            doel.append(basis | {'leeftijd': b['eerste_doelpunt']['leeftijd'], 'wedstrijd': b['eerste_doelpunt']})
+        il, ll = b['_laatste']; pi = ll[0]
+        lr = speler_ref(pi, il, ll, not gat_rond(M[il]['d'], +1))
+        if lr.get('leeftijd'): oud.append(basis | {'leeftijd': lr['leeftijd'], 'wedstrijd': lr, **({'huidige_selectie': True} if pi in huidig else {})})
+    def strip(x):   # leeftijd staat al op de regel zelf, niet nog eens in de wedstrijdverwijzing
+        return x | {'wedstrijd': {k: v for k, v in x['wedstrijd'].items() if k != 'leeftijd'}}
+    records = {'jongste_debutanten': [strip(x) for x in sorted(deb, key=lf_key)[:10]],
+               'oudste_debutanten': [strip(x) for x in sorted(deb, key=lf_key, reverse=True)[:10]],
+               'oudste_spelers': [strip(x) for x in sorted(oud, key=lf_key, reverse=True)[:10]],
+               'jongste_doelpuntenmakers': [strip(x) for x in sorted(doel, key=lf_key)[:10]],
+               'zonder_geboortedatum': sorted(pid for pid, rec in spelers.items() if rec.get('betaald') and not rec['betaald']['debuut'].get('leeftijd'))}
+    for rec in spelers.values():
+        for k in ('betaald', 'amateur', 'totaal'):
+            if k in rec: rec[k].pop('_laatste', None)
 
     # ---------- trainers ----------
     # Betaald voetbal (telt voor records/ranglijst) en amateurtijd apart (eigen lijst, telt nergens mee).
@@ -426,7 +486,7 @@ def main():
                        'zonder_stadion': zonder_stadion},
            'stadions': stadions, 'stadion_per_wedstrijd': stadion_per_wedstrijd,
            'spelers': dict(sorted(spelers.items())), 'trainers': trainers, 'trainers_amateur': trainers_amateur,
-           'scheidsrechters': scheidsrechters, 'tijdlijn': tl,
+           'scheidsrechters': scheidsrechters, 'tijdlijn': tl, 'records': records,
            'doelpunten': doelpunten, 'tegenstanders': tegenstanders, 'erelijst': erelijst}
     json.dump(out, open(os.path.join(SITE, 'stats.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f"stats: {len(spelers)} spelers, {len(trainers)} trainers, {len(scheidsrechters)} scheidsrechters, "

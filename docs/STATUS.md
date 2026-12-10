@@ -103,12 +103,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   en `achterstand` (gespeelde duels uit het programma die nog niet in data.json staan). Telt alleen
   officiële profduels, persoonlijk alleen huidige selectie en trainer. De oude frontendcode telde
   ook amateurduels en type `O` mee.
+- **Debuut, afscheid en eerste doelpunt uitgebreid** (10-12-2026, akkoord Dave): bij debuut en
+  afscheid nu `rol`, `erin`/`eruit` (ontleed uit de wisselcode), `goals` en `leeftijd`; bij het eerste
+  doelpunt `leeftijd` en `strafschop`; nieuw `eerste_per_type` (eerste beker-, Europese en
+  play-offwedstrijd) en `records` (jongste/oudste debutanten, oudste spelers, jongste
+  doelpuntenmakers). `week.json` haalt de leeftijdsweetjes nu uit `records`. DATAMODEL beschrijft
+  ook de wisselcode in `lu[5]` correct (was: "wisselminuut").
 - `pages.yml`: publiceert niet als `stats.json` niet klopt met `build_stats.py`; bouwt `week.json`
   bij elke publicatie en elke maandag om 04:23 UTC. `check.py` controleert stats.json en week.json.
 
 **Openstaand**
-- Uitbreidingen, één voor één met Dave: debuut/afscheid/eerste doelpunt verfijnen (rol, leeftijd,
-  records; voorstel ligt bij Dave), tijdlijn uitbreiden, VVV-logo per seizoen en logo's van andere
+- Uitbreidingen, één voor één met Dave: tijdlijn uitbreiden, VVV-logo per seizoen en logo's van andere
   clubs, sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
 - `README.md` en `AGENTS.md` noemen `site/claude/` nog niet bij de mappen en verantwoordelijkheden.
@@ -125,13 +130,22 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **A – opschonen:** in jouw kopje kan "Jubilea, mijlpalen, weetjes, reeksen en minuten verhuizen
   (verzoek 1)" weg. Dat is nu werk van C. `build_stats.py` is van C: geef ruwe gegevens aan, geen
   rekenregels.
+- **A – geboortedatums** van 10 profspelers (staan in `stats.json` → `records.zonder_geboortedatum`:
+  Gert Blum, Harry Kleijntjes, Jo van den Wildenberg, John Janssen, Lex van Brakel, Nico Burhenne,
+  Peter Kepser, Theo Peeters, Werner Linssen, Wolfgang Anderheggen). Zonder datum tellen ze niet mee
+  in de leeftijdsrecords.
+- **A – vreemde wisselcodes** in `lu[5]`: `Iu2` (2015-04-10), `U*1` (2022-02-04), `I/U`
+  (1969-11-16), `I46, U` (1954-10-10), en op 1994-06-02 lijken `I21` en `U21` verwisseld (de
+  basisspeler heeft `I21`, de invaller `U21`). Verder hebben 36 eerste doelpunten nog geen minuut, en
+  16 debuten staan op `zeker: false` door de 8 officiële duels zonder opstelling.
 - **A – achterstand:** VVV-Venlo – RKC Waalwijk (8-12-2026) staat in het programma maar nog niet in
   `data.json` (zie `week.json` → `achterstand`).
 - **B – stadions (amateurtijd):** vanaf wanneer VVV op De Kraal speelde en waar daarvoor
   (`thuisstadions` → `VVV-Venlo`), en de thuisvelden van tegenstanders vóór 1954. Nu zijn 202
   officiële amateurduels zonder stadion.
 - **D – frontend:** verzoek 11 (startscherm uit `week.json`, eigen rekenregels eruit) en verzoek 12
-  (stadion per wedstrijd en stadionpagina) in `docs/VERZOEKEN.md`.
+  (stadion per wedstrijd en stadionpagina) en verzoek 13 (debuutdetails en leeftijdsrecords) in
+  `docs/VERZOEKEN.md`.
 
 ## D – Frontend site/claude
 

@@ -119,7 +119,7 @@ In de amateurtijd kan `lu` onvolledig zijn: alleen de spelers die een krantenver
 | 2 | aantal doelpunten |
 | 3 | gele kaarten |
 | 4 | rode kaart |
-| 5 | wisselminuut (bij basisspeler: gewisseld, bij invaller: erin) |
+| 5 | wisselcode (tekst): `U70` = eruit in de 70e minuut, `I46` = erin in de 46e minuut, `I46/U87` = erin en weer eruit, `U` of `I` zonder getal = gewisseld, minuut onbekend; ook `90+2`. Scheidingsteken soms `,` of spatie. `stats.json` geeft het ontleed als `erin`/`eruit` |
 
 Voorbeeld: `[4, 1, 1]` = speler 4, basis, 1 doelpunt.
 
@@ -198,7 +198,8 @@ datum een officieel duel zonder opstelling is; toon dan bijv. "volgens bekende o
 | Veld | Inhoud |
 |---|---|
 | `dekking` | aantallen officiële duels (ook per tijdperk) en hoeveel daarvan geen opstelling, trainer of scheidsrechter hebben; `zonder_stadion` = `{officieel_betaald, officieel_amateur, afgeleid_officieel}` |
-| `spelers[persoon-id]` | `naam` + per tijdperk een blok: `betaald`, `amateur` (alleen als van toepassing) en altijd `totaal` (beide gecombineerd). Elk blok: `wedstrijden`, `basis`, `invaller`, `goals`, `seizoenen`, `debuut`, `afscheid` (bij betaald/totaal niet voor de huidige selectie), `eerste_doelpunt` (met `minuut` als bekend) |
+| `spelers[persoon-id]` | `naam` + per tijdperk een blok: `betaald`, `amateur` (alleen als van toepassing) en altijd `totaal` (beide gecombineerd). Elk blok: `wedstrijden`, `basis`, `invaller`, `goals`, `seizoenen`, `debuut`, `afscheid` (bij betaald/totaal niet voor de huidige selectie), `eerste_doelpunt`, `eerste_per_type`? (`{B?, E?, P?}`: eerste bekerduel, Europese duel en play-off/nacompetitieduel). `debuut`, `afscheid` en `eerste_per_type` zijn wedstrijdverwijzingen plus wat de speler deed: `rol` (`basis`/`invaller`), `erin`?/`eruit`? (wisselminuut als tekst, `"?"` = gewisseld maar minuut onbekend), `goals`? (in die wedstrijd), `leeftijd`? (`{jaren, dagen}`, alleen bij volledige geboortedatum). `eerste_doelpunt`: wedstrijdverwijzing + `minuut`?, `strafschop`? (`true`), `leeftijd`? |
+| `records` | alleen betaald voetbal, elk top 10 als `[{id, naam, leeftijd{jaren, dagen}, wedstrijd}]`: `jongste_debutanten`, `oudste_debutanten`, `oudste_spelers` (leeftijd bij het laatste officiële duel; `huidige_selectie: true` als hij nog speelt), `jongste_doelpuntenmakers` (bij het eerste doelpunt). `zonder_geboortedatum` = persoon-ID's van profspelers zonder volledige geboortedatum (tellen niet mee in deze lijsten) |
 | `grens_betaald_voetbal` | datum vanaf wanneer een duel als betaald voetbal telt (als `tp` ontbreekt) |
 | `trainers[]` | `naam`, `id` (persoon-id als bekend), `wedstrijden`, `W`, `G`, `V`, `W_ns`/`V_ns` (gelijke duels gewonnen/verloren na strafschoppen; zitten ook in `G`), `voor`, `tegen`, `winst_pct`, `per_type` (zelfde velden per wedstrijdtype), `seizoenen`, `eerste`, `laatste` |
 | `trainers_amateur[]` | zelfde velden als `trainers[]`, maar alleen voor officiële duels uit de amateurtijd (`tp: "A"`). Telt nergens mee (geen records/ranglijsten); bedoeld om op de pagina van een trainer zijn amateurduels apart te tonen (bijv. Toon van Beek, Arend Koolen) |

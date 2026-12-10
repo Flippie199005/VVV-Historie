@@ -275,12 +275,20 @@
   {
    "kop": "16 jaar",
    "tekst": "Sem Steijn is de jongste debutant: 16 jaar en 312 dagen.",
-   "id": "sem-steijn"
+   "id": "sem-steijn",
+   "w": "2018-09-25"
   },
   {
    "kop": "41 jaar",
    "tekst": "Gijs Nass is de oudste speler in een officieel duel: 41 jaar en 93 dagen.",
-   "id": "gijs-nass"
+   "id": "gijs-nass",
+   "w": "1962-03-11"
+  },
+  {
+   "kop": "17 jaar",
+   "tekst": "Sem Steijn is de jongste doelpuntenmaker: 17 jaar en 157 dagen.",
+   "id": "sem-steijn",
+   "w": "2019-04-23"
   },
   {
    "kop": "14 duels",
@@ -323,9 +331,9 @@
   }
  ],
  "weetjes_week": [
-  7,
-  9,
-  11
+  0,
+  11,
+  10
  ],
  "achterstand": [
   {
