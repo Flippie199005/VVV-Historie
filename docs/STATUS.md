@@ -128,6 +128,23 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     (Jan Hofstede voor Jan Heger, ca. 60'), VVV–De Valk 21-11-1937 `uitgevallen` (Jan Heger, 85');
   - nieuwe spelers: Everaerts, Sef Heger, Pannemans, Nass. `check.py`: 0 fouten; per speler
     `totaal` = `betaald` + `amateur`.
+- Blok 1910-1911 via Delpher (10-12-2026): seizoen stond nog leeg, nu 23 duels.
+  - VVV speelde in de **1e klasse van de Limburgsche Voetbalbond** (6 clubs: Concordia en Patronaat
+    (P.V.C.) uit Maastricht, HBS (Houdt Braef Stand) en de Militaire S.V. Wilhelmina uit Maastricht,
+    GSC (Roermond) en VVV). Alle 10 competitieduels staan erin: 6-1-3, 30-20. Het duel Concordia–VVV
+    van 12-2-1911 (10-3) liet de bond overspelen; het staat als type X (niet meegeteld). Het
+    overgespeelde duel van 21-5-1911 (2-1) was de beslissende wedstrijd: Concordia kampioen, VVV
+    vermoedelijk tweede (past bij "tweede achter Concordia" in `oprichting.json`);
+  - 12 oefenduels: Quick 2 (Nijmegen), Union Düsseldorf (thuis en uit), een Nijmeegs elftal, Be
+    Quick (Zutphen), VfB 1903 Kleve (uit en thuis), NEC, een Nijmeegse combinatie, Hildener FC 1908,
+    Avenir (België) en VVA (Amsterdam);
+  - per duel ruststand, scheidsrechter (uit de programma's van de bond in het Sportblad), speelplaats
+    en scoreverloop waar bekend; opstellingen (onvolledig) bij 8 duels. Bronnen: Nieuwe Venlosche
+    Courant, Limburger Koerier en Het Sportblad 1910 (Delpher-tijdschriften; de jaargang 1911 is in
+    Delpher afgeschermd);
+  - 19 nieuwe spelers (o.a. Leenen, Faessen, Fr. Paes, Tieleman, v. Dijck, Dielen, v.d. Water,
+    Vullinghs, Buskes, M. van Gasselt, Chr. van Gasselt). `check.py`: 0 fouten; `node test.js` en
+    `test_claude.js` zonder fouten; per speler `totaal` = `betaald` + `amateur`.
 
 **Openstaand**
 - Werklijst amateurtijd in `docs/SEIZOENSTATUS.md` (meeste winst eerst). Het profvoetbal gaat voor.
@@ -156,6 +173,32 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     - Doelman Weber (oefenduel PSV) staat alleen in `genoemd`.
   - Spellingvarianten in dit blok: Grosfeld/Grosveld, Van der Horst/v.d. Horst,
     Holthuysen/Holthuijzen. In `spelers` steeds de bestaande naam gebruiken.
+- Blok 1910-1911 (twijfelgevallen; boeken/knipsels kunnen dit beslechten):
+  - **Van Gasselts (vraag aan Dave).** De bronnen noemen M. van Gasselt, Ch./Chr. van Gasselt,
+    "v. Gasselt sr." en "v. Gasselt jr."; vaak staan er twee of drie Van Gasselts in één opstelling.
+    Alleen M. en Chr. (met voorletter, Union–VVV 5-2-1911) staan in `spelers`; sr./jr. en elke
+    "v. Gasselt" zonder voorletter staan in `genoemd`. Graag: wie zijn sr. en jr.?
+  - **Paes:** Fr. Paes (back, ook in het Noord-Limburgse elftal) is ingevoerd als "Fr. Paes". Er zijn ook
+    H. Paes (nieuw lid nov. 1910) en "Paes jr." Of "Paes" uit 1913 en 1922-23 dezelfde is als Fr. Paes, is
+    onbekend (nu twee personen).
+  - **Dielen:** de bond noemt een L. Dielen, de verslagen en het Noord-Limburgse elftal een W. Dielen
+    (mogelijk een OCR-fout). Ingevoerd als "Dielen".
+  - **Faessen** (H. Faessen, oudste speler) staat los van "Faassen" (1922-23) en "Pierre Faessen".
+  - **"Wielke"** is een bijnaam van een doelpuntenmaker (3 duels); de speler is niet geïdentificeerd.
+  - **Wilhelmina–VVV 13-11-1910 (2-1):** het protest van VVV tegen een afgekeurd doelpunt werd op
+    8-4-1911 toegewezen. Niet gevonden of het doelpunt alsnog telde (2-2) of dat er werd overgespeeld.
+  - **Concordia–VVV 12-2-1911 (10-3):** ruststand 6-2 volgens de NVC, 5-1 volgens de Limburger
+    Koerier (niet ingevuld).
+  - **Scheidsrechter VVV–Concordia 9-10-1910:** OCR "Nedoikorver", vermoedelijk Nederkoorn (niet
+    ingevuld).
+  - **Datums afgeleid:** NEC–VVV (26-3-1911), de paasduels 16 en 17-4-1911, VVV–Kleve (28-5-1911).
+  - **Niet ingevoerd:** een gecombineerd VVV-elftal tegen SV Victoria Duisburg op 23-4-1911 (geen
+    uitslag gevonden) en VVV 2 (versterkt) – Kleve 2 op 14-5-1911 (4-3, tweede elftal).
+  - **Eindstand 1e klasse LVB 1910-11 ontbreekt** (voetbalarchieven.nl begint bij 1911-12). Tussenstanden
+    staan in de bronnen (o.a. Limburger Koerier 14-2-1911). Een eindstand kan uit "75 jaar V.V.V. '03"
+    komen.
+  - Gevonden buiten het blok (1909-10): VVV – SV Gelsenkirchen 5-2 op 3-7-1910 (Limburger Koerier
+    5-7-1910), en een eerdere 0-5-nederlaag in Gelsenkirchen.
 - Buiten dit blok: de bron van 24-12-1905 (Wilhelmina Roermond) heeft nog `bestanden` en
   `aangeleverd_door`.
 
@@ -170,28 +213,20 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **A, toeschouwers bij amateurduels:** het amateurblok in `build_data.py` geeft `a` niet door.
   Bij De Valk–VVV (13-3-1938, ca. 7500) en VVV–De Valk (21-11-1937, ca. 3000) staat het aantal
   nu alleen in de notitie. Voorstel: `a` uit de brondata overnemen.
-- **A/C, toernooien uit de amateurtijd (besluit Dave 10-12-2026, zie AFSPRAKEN):**
-  - het amateurblok in `build_data.py` geeft `soort`, `toernooi` en `prijs` niet door (alleen
-    `d, h, o, gf, ga, ht, rf, rd, plaats, competitie`). De brondata hebben ze nu bij
-    LVB-wisselschild en Venlo-beker; zonder doorgeven tonen deze duels als gewoon oefenduel;
-  - prijzenkast: `stats.json` → `erelijst` moet ook de kampioenschappen uit de amateurtijd
-    bevatten (eindstanden met VVV op plaats 1: 1922-23, 1924-25, 1926-27, 1932-33, 1939-40,
-    1941-42, 1943-44) en gewonnen amateurtoernooien (LVB-wisselschild 1938, via `prijs`), het
-    liefst met een veld `tijdperk` (A/B);
-  - de Zilveren Bal 1954 was een amateurtoernooi (VVV nog amateur): de duels krijgen in
-    `build_data.py` nu geen `tp: "A"`, en in de tijdlijn staat de prijs als tijdperk B;
-  - tijdlijntekst: bij een prijs op "-schild" hoort "VVV wint **het** …" (nu "de").
 - **D, carrière per seizoen (vraag Dave 10-12-2026):** in `site/claude/` toont "Carrière per
   seizoen" alleen het betaald voetbal (amateurduels krijgen in `prepMetAmateur` `cnt=false`); de
   amateurseizoenen staan in het aparte blok "Amateurtijd" lager op de spelerspagina. De data zijn
   compleet (`stats.json` → `spelers[id].amateur.seizoenen`, duels met `tp: "A"` in `data.json`).
   Wens: amateurseizoenen ook in de seizoenstabel tonen, gemarkeerd als amateurtijd, zonder dat ze
   meetellen in de profcijfers.
-- **C, speelduur:** de Zilveren Bal 1954 werd tot en met de halve finale over 2x30 minuten
-  gespeeld; alleen de finale duurde 2x45 (opgave Dave 10-12-2026). Dat staat nu als tekst in
-  `knvb_najaar1954.json` (uitleg + notities) en de geschatte doelpuntminuten zijn erop aangepast.
-  Er is geen veld voor speelduur; voorstel: een veld (bijv. `duur: 60`) zodat minutentellingen en
-  weergave ermee rekening kunnen houden.
+- **C, `build_controle.py`:** bij "laatste stand in het scoreverloop is niet de eindstand" sorteert het
+  script de doelpunten op minuut, met een onbekende minuut als 0. Bij een scoreverloop waarin alleen
+  sommige doelpunten een minuut hebben, geeft dat een valse melding (nu bij Concordia–VVV 21-5-1911:
+  1-0 na 5 minuten, de andere twee zonder minuut). Voorstel: de volgorde van `ev` aanhouden als niet elk
+  doelpunt een minuut heeft.
+- **C, niveau 1910-1911:** VVV speelde dit seizoen in de 1e klasse van de Limburgsche Voetbalbond, niet
+  in de NVB. Zodra B de eindstand in `standen` zet, is mogelijk een niveaulabel voor regionale bonden
+  nodig (ook voor de Brabantsche Voetbalbond in 1905-06).
 
 ## C – Schema & automatisering
 

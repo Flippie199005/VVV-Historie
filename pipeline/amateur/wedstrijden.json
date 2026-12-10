@@ -314,6 +314,1658 @@
    "een_bron": true
   },
   {
+   "seizoen": "1910-1911",
+   "d": "1910-08-28",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Quick 2 (Nijmegen)",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 1,
+   "note": "Gespeeld tijdens het propagandafeest van de Ned. Bond voor Lichamelijke Opvoeding, afdeling Venlo. Op hetzelfde feest won Chr. van Gasselt het verspringen.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1910-08-30",
+     "rubriek": "Nieuws uit Venlo: lichamelijke oefening, voetbalmatch Quick II – V.V.V. I 1-2",
+     "delpher": "MMKB23:001171096:mpeg21:a00030",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1910-10-09",
+   "tp": "A",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "c": "C",
+   "h": 1,
+   "o": "Concordia (Maastricht)",
+   "plaats": "Venlo",
+   "gf": 6,
+   "ga": 5,
+   "ht": "3-3",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "2"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      3
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      3
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      4
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      5
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      5
+     ],
+     "m": "87"
+    },
+    {
+     "v": 1,
+     "s": [
+      6,
+      5
+     ],
+     "m": "89",
+     "notitie": "uit een corner, even voor tijd"
+    }
+   ],
+   "note": "Eerste competitieduel van VVV in de 1e klasse van de Limburgsche Voetbalbond, op het terrein achter De Kraal. Vijf minuten voor tijd stond Concordia nog met 5-4 voor; aangemoedigd door het publiek maakte VVV gelijk en won uit een corner. Beide ploegen hadden meerdere invallers. Volgens de Nieuwe Venlosche Courant had VVV in eerdere competities twee keer van Concordia verloren. Scheidsrechter volgens de OCR van het Sportblad 'Nedoikorver' (vermoedelijk Nederkoorn, niet ingevuld). Minuten bij benadering.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-10-08",
+     "rubriek": "Advertentie: competitie 1e klas LVB, VVV I – Concordia I, terrein achter De Kraal",
+     "delpher": "MMGAVL01:000012646:mpeg21:a0022",
+     "velden": [
+      "aankondiging",
+      "speelplaats"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-10-11",
+     "rubriek": "Sport. Voetbal: Concordia – V.V.V. 5-6 (verslag)",
+     "delpher": "MMGAVL01:000012649:mpeg21:a0007",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-10-13",
+     "rubriek": "Limburg's voetbal: Venlo V.V. I – Concordia 6-5 (verslag), en uitslagen LVB",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321038:mpeg21",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1910-10-23",
+   "tp": "A",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "c": "C",
+   "h": 1,
+   "o": "GSC (Roermond)",
+   "plaats": "Venlo",
+   "gf": 5,
+   "ga": 5,
+   "ht": "2-1",
+   "rf": "Nederkoorn",
+   "note": "Thuisduel achter De Kraal tegen de nieuwe Roermondse combinatie Germania-Sparta (GSC). VVV kwam na ongeveer 25 minuten op voorsprong en ging met 2-1 rusten. Na rust scoorde GSC drie keer; VVV maakte 4-4, GSC kwam weer voor en even voor tijd maakte VVV 5-5 (volgorde na rust niet volledig bekend). VVV kreeg een boete van de bond omdat het duel te laat begon. De Nieuwe Venlosche Courant dateert het duel abusievelijk op '22 Sept.'.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-10-22",
+     "rubriek": "Advertentie: competitie 1e klas LVB, VVV I – GSC (Roermond), zondag 23 oktober, terrein achter De Kraal",
+     "delpher": "MMGAVL01:000012655:mpeg21:a0026",
+     "velden": [
+      "aankondiging",
+      "speelplaats"
+     ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-10-20",
+     "rubriek": "Limburgsche Voetbalbond: wedstrijdprogramma 23 oktober (scheidsrechter Nederkoorn)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321039:mpeg21",
+     "velden": [
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-10-25",
+     "rubriek": "Sport. Voetbal: V.V.V. I – G.S.C. 5-5",
+     "delpher": "MMGAVL01:000012658:mpeg21:a0012",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-10-27",
+     "rubriek": "Venlosche V.V. – G.S.C. 5-5 (verslag); boete VVV wegens te laat beginnen",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321040:mpeg21",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1910-10-30",
+   "tp": "A",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "c": "C",
+   "h": 0,
+   "o": "HBS (Maastricht)",
+   "plaats": "Maastricht",
+   "gf": 5,
+   "ga": 0,
+   "ht": "0-4",
+   "rf": "W. Gillissen",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      3
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      4
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      5
+     ]
+    }
+   ],
+   "note": "Gespeeld op het Patronaatsveld in Maastricht, op een door een stortbui glibberig terrein; de scheidsrechter wachtte tot het ergste voorbij was. HBS (Houdt Braef Stand) was net ontstaan uit HBS en MSPV. VVV maakte vier doelpunten voor rust. Het laatste kwartier was het eigenlijk te donker om te spelen. VVV kreeg later een boete omdat het in dit duel een niet-gerechtigde speler had laten meespelen.",
+   "bronnen": [
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-10-27",
+     "rubriek": "Limburgsche Voetbalbond: programma 30 oktober, HBS 1 – VVV 1 (scheidsrechter W. Gillissen)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321040:mpeg21",
+     "velden": [
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-11-03",
+     "rubriek": "Limburg's voetbal: H.B.S. – Venlosche V.V. 0-5 (verslag) en uitslagen",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321041:mpeg21",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag",
+      "speelplaats"
+     ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-11-17",
+     "rubriek": "Limburgsche Voetbalbond: boete VVV, niet-gerechtigde speler op 30 oktober",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321043:mpeg21",
+     "velden": [
+      "tuchtzaak"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1910-11-06",
+   "tp": "A",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "c": "C",
+   "h": 1,
+   "o": "Patronaat (Maastricht)",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 2,
+   "rf": "W. Gillissen",
+   "note": "P.V.C. was het voetbalelftal van het R.K. Jongenspatronaat St. Mathias in Maastricht. Volgens het Sportblad versterkte VVV met deze zege zijn positie bovenaan.",
+   "bronnen": [
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-11-03",
+     "rubriek": "Limburgsche Voetbalbond: programma 6 november, VVV 1 – PVC 1 (scheidsrechter Gillissen W.)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321041:mpeg21",
+     "velden": [
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-11-10",
+     "rubriek": "Limburg's voetbal: Venlosche V.V. – P.V.C. 3-2; uitslagen LVB",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321042:mpeg21",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1910-11-13",
+   "tp": "A",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "c": "C",
+   "h": 0,
+   "o": "Wilhelmina (Maastricht)",
+   "plaats": "Maastricht",
+   "gf": 1,
+   "ga": 2,
+   "ht": "1-0",
+   "rf": "Nederkoorn",
+   "note": "Uitduel tegen de Militaire Sportvereniging Wilhelmina (militairen uit Maastricht), gespeeld 'in de Kommen'. Wilhelmina leidde bij rust met 1-0. VVV protesteerde tegen een doelpunt van de linkshalf dat voor buitenspel was afgekeurd; de protestcommissie van de LVB wees het protest op 8 april 1911 toe (de bal kwam van een tegenstander). Wat dat voor de uitslag betekende (doelpunt alsnog toegekend of overspelen) is niet gevonden; de uitslag staat daarom nog als 2-1.",
+   "bronnen": [
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-11-10",
+     "rubriek": "Limburgsche Voetbalbond: programma 13 november, Wilhelmina – VVV 1 (scheidsrechter Nederkoorn)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321042:mpeg21",
+     "velden": [
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-11-17",
+     "rubriek": "Limburgsche nieuwtjes: Mil. S.C. Wilhelmina – Venlo 2-1 (verslag) en uitslagen LVB",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321043:mpeg21",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-04-15",
+     "rubriek": "Uitspraak protestcommissie L.V.B.: protest V.V.V. contra Mil. S.V. toegewezen",
+     "delpher": "MMGAVL01:000004301:mpeg21:a0038",
+     "velden": [
+      "protest"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1910-11-27",
+   "tp": "A",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "c": "C",
+   "h": 1,
+   "o": "Wilhelmina (Maastricht)",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 1,
+   "ht": "0-1",
+   "rf": "Hoogenbeek",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "uit een vrije trap"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "in het laatste half uur, na een corner"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Wielke",
+     "notitie": "ingelopen door 'Wielke' (bijnaam, speler niet geïdentificeerd)"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ]
+    }
+   ],
+   "note": "Op het terrein van VVV bij vriesweer, voor veel publiek. De militairen leidden bij rust met 1-0 uit een vrije trap; in het laatste half uur scoorde VVV drie keer. Na dit duel stond VVV weer bovenaan (6 duels, 9 punten, 23-15).",
+   "bronnen": [
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-11-24",
+     "rubriek": "Limburgsche Voetbalbond: programma 27 november, VVV 1 – Wilhelmina (scheidsrechter Hoogenbeek)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321045:mpeg21",
+     "velden": [
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-11-29",
+     "rubriek": "Sport. Voetbal: Militaire F.C. I – V.V.V. I (verslag)",
+     "delpher": "MMGAVL01:000012677:mpeg21:a0005",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-12-01",
+     "rubriek": "Limburgsche nieuwtjes: Venlo – Mil. S.C. Wilhelmina 3-1 en stand; uitslagen LVB",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321046:mpeg21",
+     "velden": [
+      "uitslag",
+      "stand"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1910-12-11",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Union Düsseldorf",
+   "plaats": "Venlo",
+   "gf": 4,
+   "ga": 4,
+   "ht": "3-1",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "15"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Wielke",
+     "notitie": "uit een corner; 'Wielke' (bijnaam)"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      3
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      3
+     ],
+     "f": "pen"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      4
+     ],
+     "notitie": "nog juist voor het einde"
+    }
+   ],
+   "note": "Tegen een van de sterkste ploegen van de West-Deutsche Spielverband, voor veel publiek, onder wie veel Duitsers. Het laatste deel werd in de schemering gespeeld.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-12-10",
+     "rubriek": "Sport: morgen V.V.V. – Düsseldorfer Union I",
+     "delpher": "MMGAVL01:000012682:mpeg21:a0015",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-12-13",
+     "rubriek": "Union-Düsseldorf – V.V.V. 4-4 (verslag)",
+     "delpher": "MMGAVL01:000012683:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-12-08",
+     "rubriek": "Limburgsche nieuwtjes: zondag krijgt Venlo de Düsseldorfer Union te gast",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321047:mpeg21",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1910-12-18",
+   "tp": "A",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "c": "C",
+   "h": 1,
+   "o": "HBS (Maastricht)",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 0,
+   "rf": "W. Gillissen",
+   "bronnen": [
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-12-15",
+     "rubriek": "Limburgsche Voetbalbond: programma 18 december, VVV 1 – HBS 1 (scheidsrechter W. Gillissen)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321048:mpeg21",
+     "velden": [
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-12-22",
+     "rubriek": "Limburgsche Voetbalbond: uitslagen 18 december, VVV 1 – HBS 1 2-0; Limburgsche nieuwtjes",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321049:mpeg21",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1910-12-26",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Nijmeegs elftal",
+   "plaats": "Venlo",
+   "gf": 7,
+   "ga": 3,
+   "genoemd": {
+    "VVV": [
+     "keeper (al vele jaren bij VVV)",
+     "v. Dijck (aanvoerder)"
+    ]
+   },
+   "note": "Tweede kerstdag. Eerst zou een Amsterdams elftal komen; dat zegde af. Het 'Nijmeegsch Elftal' bleek volgens een ingezonden stuk een bijeengeraapte ploeg. Een van de Nijmeegse doelpunten gooide de VVV-keeper zelf in zijn doel. Aanvoerder van VVV was volgens dezelfde schrijver Van Dijck.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-12-28",
+     "rubriek": "Voetbal: V.V.V. – 'Het Nijmeegsch Elftal' (ingezonden stuk)",
+     "delpher": "MMGAVL01:000012693:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1911-01-08",
+   "tp": "A",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "c": "C",
+   "h": 0,
+   "o": "Patronaat (Maastricht)",
+   "plaats": "Maastricht",
+   "gf": 1,
+   "ga": 2,
+   "ht": "1-0",
+   "rf": "L. Moons",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "afstandsschot van de midhalf van VVV"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "Leenen (nieuwe keeper, eerste duel)",
+     "'de heer T.' (moest geblesseerd het veld verlaten; VVV speelde verder met tien man)",
+     "centre-half (maker van de 1-1)"
+    ]
+   },
+   "note": "Scheidsrechter luitenant L. Moons. VVV speelde met wind en zon in de rug. Een VVV-speler ('de heer T.') viel geblesseerd uit; de aanvoerder van P.V.C. weigerde een invaller, zodat VVV met tien man verder speelde. Nieuwe doelman Leenen debuteerde volgens het verslag goed. Stand na dit duel: VVV derde (8 duels, 11 punten, 26-17).",
+   "bronnen": [
+    {
+     "naam": "Het Sportblad",
+     "datum": "1910-12-22",
+     "rubriek": "Limburgsche Voetbalbond: gewijzigd programma 8 januari, PVC 1 – VVV 1",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=dts:2321049:mpeg21",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-01-12",
+     "rubriek": "Limburgsche Voetbalbond: stand; V.V.V. I – P.V.C. 1-2 (verslag)",
+     "delpher": "MMGAVL01:000004219:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "verslag",
+      "scheidsrechter",
+      "stand"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1911-02-05",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Union Düsseldorf",
+   "plaats": "Düsseldorf",
+   "gf": 4,
+   "ga": 4,
+   "ht": "2-3",
+   "rf": "Willing",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "1",
+     "p": "v.d. Water"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "m": "25"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      3
+     ],
+     "m": "44"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      3
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      3
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      4
+     ],
+     "f": "ed",
+     "p": "doelman Union",
+     "notitie": "de doelman van Union werkte de bal zelf in zijn doel"
+    }
+   ],
+   "spelers": [
+    "Leenen",
+    "v. Oeijen",
+    "v. Dijck",
+    "Ebus",
+    "M. van Gasselt",
+    "Dielen",
+    "v.d. Water",
+    "Vullinghs",
+    "Chr. van Gasselt"
+   ],
+   "spelers_notitie": "Het verslag noemt negen namen in de opstelling (J. v. Oeyen, K. v. Dijck, J. Ebus, M. v. Gasselt, W. Dielen, S. v.d. Water, F. Vullinghs, Ch. v. Gasselt en doelman Leenen); twee namen ontbreken in de OCR.",
+   "genoemd": {
+    "VVV": [
+     "Paes (speelde volgens het verslag uiterst mooi; welke Paes is onzeker)",
+     "'Wielke' (buitenspeldoelpunt)"
+    ]
+   },
+   "note": "Uitduel in Düsseldorf voor zeer veel publiek. Scheidsrechter Willing. Volgens de Nieuwe Venlosche Courant speelden vooral Leenen, Paes, M. van Gasselt en Van der Water uitstekend.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-02-09",
+     "rubriek": "Union I – V.V.V. I, Düsseldorf 5 febr. (verslag met opstelling)",
+     "delpher": "MMGAVL01:000004243:mpeg21:a0007",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "opstelling",
+      "scheidsrechter",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1911-02-12",
+   "tp": "A",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "c": "X",
+   "h": 0,
+   "o": "Concordia (Maastricht)",
+   "plaats": "Maastricht",
+   "gf": 3,
+   "ga": 10,
+   "note": "Gespeeld in de modder. De bond liet dit duel later overspelen (besluit gemeld in april 1911); het overgespeelde duel op 21 mei 1911 (2-1) besliste het kampioenschap. Deze 10-3 telt daarom niet mee (type X). Concordia had drie invallers, VVV meerdere. Ruststand: volgens de Nieuwe Venlosche Courant 6-2, volgens de Limburger Koerier 5-1 (niet ingevuld).",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1911-02-11",
+     "rubriek": "Limburgsche Voetbalbond: programma 12 februari, M.F.C. I – V.V.V. I te Maastricht",
+     "delpher": "MMKB23:001182065:mpeg21:a00059",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1911-02-14",
+     "rubriek": "Limburgsche Voetbalbond: M.F. Concordia I – V.V.V. I 10-3 (verslag) en stand",
+     "delpher": "MMKB23:001182067:mpeg21:a00024",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "stand"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-02-18",
+     "rubriek": "Limburgsche Voetbalbond: Maestricht F.C. – Venlo V.V. 10-3 (verslag)",
+     "delpher": "MMGAVL01:000004254:mpeg21:a0053",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-04-15",
+     "rubriek": "Uit de officiële mededelingen: M.F.C. I – V.V.V. I van 12 februari wordt op 14 mei overgespeeld",
+     "delpher": "MMGAVL01:000004301:mpeg21:a0038",
+     "velden": [
+      "overspelen"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1911-02-19",
+   "tp": "A",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "c": "C",
+   "h": 0,
+   "o": "GSC (Roermond)",
+   "plaats": "Roermond",
+   "gf": 3,
+   "ga": 1,
+   "ht": "0-1",
+   "rf": "Heijnen",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "notitie": "direct na de rust, met acht man"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      3
+     ],
+     "p": "v. Gasselt sr."
+    }
+   ],
+   "spelers": [
+    "Leenen",
+    "Fr. Paes",
+    "Faessen",
+    "Sjerp",
+    "v. Dijck",
+    "Tieleman",
+    "Ebus",
+    "v.d. Water",
+    "Dielen"
+   ],
+   "spelers_notitie": "Opstelling volgens de Nieuwe Venlosche Courant: Leenen; Paes, Faessen; Sjerp, v. Dijck, Tieleman; v. Gasselt sr., Ebus, v.d. Water, Dielen, v. Gasselt jr. De twee Van Gasselts staan in genoemd: welke voornamen bij 'sr.' en 'jr.' horen is nog niet vastgesteld.",
+   "genoemd": {
+    "VVV": [
+     "v. Gasselt sr. (rechtsbuiten)",
+     "v. Gasselt jr. (linksbuiten)"
+    ]
+   },
+   "note": "Uitgesteld van 15 januari (terrein afgekeurd). Scheidsrechter de heer Heijnen uit Roermond. Glibberig terrein en harde wind. In de rust gingen twee VVV'ers bij een regenbui het veld af in de veronderstelling dat er niet verder werd gespeeld; VVV hervatte met acht man en speelde daarna met negen. Leenen en Faessen blonken uit. VVV had twee invallers.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1911-01-14",
+     "rubriek": "Limburgsche Voetbalbond: programma 15 januari, G.S.C. I – V.V.V. I te Roermond",
+     "delpher": "MMKB23:001182021:mpeg21:a00053",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-01-17",
+     "rubriek": "Voetbal: terrein te Roermond afgekeurd, G.S.C. – V.V.V. uitgesteld",
+     "delpher": "MMGAVL01:000004224:mpeg21:a0009",
+     "velden": [
+      "uitstel"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-02-21",
+     "rubriek": "G.S.C. – V.V.V. 1-3 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000004257:mpeg21:a0007",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "opstelling",
+      "scheidsrechter",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-02-23",
+     "rubriek": "Limburgsche Voetbalbond: Germ. Sp. Com. I – Venlo V.V. I 1-3",
+     "delpher": "MMGAVL01:000004259:mpeg21:a0011",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1911-03-05",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Be Quick (Zutphen)",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 1,
+   "ht": "1-1",
+   "rf": "Snep",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Wielke",
+     "notitie": "na een voorzet van v. Gasselt sr.; 'Wielke' (bijnaam)"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "f": "pen",
+     "p": "v.d. Water"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "v.d. Water"
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "'Wielke' (bijnaam, maker van de 1-0)",
+     "v. Gasselt sr. (voorzet bij de 1-0)"
+    ]
+   },
+   "note": "Be Quick was een van de sterkste oostelijke tweedeklassers van de NVB. VVV verloor de toss en speelde voor rust tegen de wind. Volgens de krant een onverwachte zege.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-03-04",
+     "rubriek": "Voetbal: zondag V.V.V. I – Be Quick I uit Zutphen (voorbeschouwing)",
+     "delpher": "MMGAVL01:000004267:mpeg21:a0006",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-03-09",
+     "rubriek": "Be Quick (Zutphen) – V.V.V. 1-3 (verslag)",
+     "delpher": "MMGAVL01:000004270:mpeg21:a0007",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "scheidsrechter",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1911-03-19",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "VfB 1903 Kleve",
+   "plaats": "Kleve",
+   "gf": 1,
+   "ga": 3,
+   "ht": "1-1",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "f": "pen",
+     "notitie": "hands van v. Dijck"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Vullinghs"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "notitie": "volgens VVV buitenspel"
+    }
+   ],
+   "spelers": [
+    "Dielen",
+    "v.d. Water",
+    "Vullinghs",
+    "Buskes",
+    "v. Dijck",
+    "Sjerp",
+    "Faessen",
+    "Fr. Paes",
+    "Leenen"
+   ],
+   "spelers_notitie": "Opstelling volgens de Nieuwe Venlosche Courant: Leenen; Faessen, Paes; Sjerp, v. Dijck, Buskes; v. Gasselt, Vullinghs, v.d. Water, Dielen, v. Gasselt. VVV had twee invallers. De Van Gasselts staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "v. Gasselt sr.",
+     "v. Gasselt (tweede Van Gasselt in de voorhoede)"
+    ]
+   },
+   "note": "Tegen de Verein für Bewegungsspiele 1903 in Kleve (Duitsland), op een groot veld. Gespeeld om half vier Duitse tijd.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-03-23",
+     "rubriek": "V.V.V. – Verein für Bewegungsspiele 1903, Cleve 19 maart (verslag met opstelling)",
+     "delpher": "MMGAVL01:000004286:mpeg21:a0007",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "opstelling",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1911-03-26",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "NEC",
+   "plaats": "Nijmegen",
+   "gf": 1,
+   "ga": 2,
+   "ht": "2-1",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "f": "pen",
+     "notitie": "hands van Paes"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "notitie": "schot van de linksbinnen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Veith"
+    }
+   ],
+   "spelers": [
+    "Leenen",
+    "Faessen",
+    "Fr. Paes",
+    "Ebus",
+    "Buskes",
+    "Berendsen",
+    "Hurstjens",
+    "Veith",
+    "v.d. Water",
+    "Dielen"
+   ],
+   "spelers_notitie": "Opstelling volgens de Nieuwe Venlosche Courant: Leenen; Faessen, Paes; Ebus, Buskes, Berendsen; Hurstjens, Veith, v.d. Water, Dielen, v. Gasselt jr. VVV had vier invallers.",
+   "genoemd": {
+    "VVV": [
+     "v. Gasselt jr."
+    ]
+   },
+   "note": "Datum afgeleid: de Nieuwe Venlosche Courant van zaterdag 1 april 1911 bericht over het duel van de zondag ervoor. NEC was een van de sterkste oostelijke tweedeklassers. Een doelpunt van Dielen werd voor buitenspel afgekeurd. Buskes was na rust de beste man van het veld.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-04-01",
+     "rubriek": "V.V.V. – N.E.C. (Nijmegen) 1-2 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000004290:mpeg21:a0084",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "opstelling",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1911-04-16",
+   "datum_notitie": "Afgeleid: de Nieuwe Venlosche Courant van 25 april 1911 bespreekt twee duels op opeenvolgende dagen ('den tweeden dag'), in hetzelfde stuk als de duels van eerste paasdag; Pasen 1911 viel op 16 en 17 april.",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Nijmeegse combinatie",
+   "plaats": "Venlo",
+   "gf": 12,
+   "ga": 2,
+   "genoemd": {
+    "VVV": [
+     "Paes jr."
+    ]
+   },
+   "note": "NEC zegde op het laatste moment af en stuurde een onbekende Nijmeegse ploeg. VVV speelde sterk verzwakt.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-04-25",
+     "rubriek": "V.V.V. I – Nijmeegsche Combinatie 12-2 en V.V.V. I – Hildener Fuszballclub 1908 4-1",
+     "delpher": "MMGAVL01:000004307:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1911-04-17",
+   "datum_notitie": "Afgeleid: tweede dag van het paasweekeinde (zie het duel van 16 april 1911).",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Hildener FC 1908",
+   "plaats": "Venlo",
+   "gf": 4,
+   "ga": 1,
+   "note": "Volgens de krant had VVV veel kansen; Hilden bestond uit ongeoefende spelers.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-04-25",
+     "rubriek": "V.V.V. I – Nijmeegsche Combinatie 12-2 en V.V.V. I – Hildener Fuszballclub 1908 4-1",
+     "delpher": "MMGAVL01:000004307:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1911-05-07",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Avenir (België)",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 2,
+   "ht": "1-0",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Dielen",
+     "notitie": "kopbal na een voorzet van rechts"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "m": "89",
+     "p": "v. Gasselt",
+     "notitie": "een minuut voor tijd uit een corner"
+    }
+   ],
+   "spelers": [
+    "Leenen",
+    "Fr. Paes",
+    "Faessen",
+    "Ebus",
+    "Tieleman",
+    "Buskes",
+    "Vullinghs",
+    "Dielen"
+   ],
+   "spelers_notitie": "Opstelling volgens de Nieuwe Venlosche Courant: Leenen; Paes, Faessen; Ebus, Tieleman, Buskes; v. Gasselt, Vullinghs, v. Gasselt, Dielen, v. Gasselt. De Van Gasselts staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "v. Gasselt (drie keer in de voorhoede genoemd: rechtsbuiten, rechtsbinnen en linksbuiten)"
+    ]
+   },
+   "note": "Tegen de Belgische club Avenir F.C. Volgens de krant een saaie vertoning.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-05-09",
+     "rubriek": "V.V.V. – Avenir F.C. (verslag met opstelling)",
+     "delpher": "MMGAVL01:000004318:mpeg21:a0013",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "opstelling",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1911-05-21",
+   "tp": "A",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "c": "C",
+   "h": 0,
+   "o": "Concordia (Maastricht)",
+   "plaats": "Maastricht",
+   "gf": 1,
+   "ga": 2,
+   "ht": "1-1",
+   "rf": "L. Moons",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "5",
+     "p": "Dielen",
+     "notitie": "kopbal uit een corner van v. Gasselt jr."
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "voor rust, na een misser van Faessen"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "notitie": "na rust; volgens VVV had Leenen de bal voor de lijn gestopt"
+    }
+   ],
+   "spelers": [
+    "Leenen",
+    "Faessen",
+    "Toebosch",
+    "Buskes",
+    "Berendsen",
+    "Vullinghs",
+    "v.d. Water",
+    "Dielen"
+   ],
+   "spelers_notitie": "Opstelling volgens de Nieuwe Venlosche Courant (OCR deels verminkt): Leenen, Faessen, Toebosch, Paes, Buskes, Berendsen, v. Gasselt, Vullinghs, v.d. Water, Dielen, v. Gasselt jr. VVV had twee invallers.",
+   "genoemd": {
+    "VVV": [
+     "Paes (welke Paes is onzeker)",
+     "v. Gasselt (sr.)",
+     "v. Gasselt jr."
+    ]
+   },
+   "note": "Overgespeeld duel van 12 februari (10-3, ongeldig) en de beslissende wedstrijd om het Limburgse kampioenschap, op het terrein aan de Meerssenerweg. Concordia (Maastrichtsche Footballclub Concordia) won en werd kampioen van de LVB; volgens de Limburger Koerier na Germanicus (1908-09) en MVV (1909-10). Veel VVV-supporters reisden mee. Scheidsrechter luitenant Moons; VVV was het oneens met een afgekeurde strafschop en met het winnende doelpunt.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-05-24",
+     "rubriek": "M.F.C. (Maastricht) – V.V.V. 2-1 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000004329:mpeg21:a0035",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "opstelling",
+      "scheidsrechter",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1911-05-27",
+     "rubriek": "Limb. Voetbalbond: beslissende wedstrijd, Concordia – Venlosche V.V. 2-1, Concordia kampioen",
+     "delpher": "MMKB23:001181100:mpeg21:a00022",
+     "velden": [
+      "uitslag",
+      "speelplaats",
+      "kampioenschap"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1911-05-28",
+   "datum_notitie": "Afgeleid: de Nieuwe Venlosche Courant van donderdag 1 juni 1911 bericht over het duel; die van 3 juni noemt het gelijke spel tegen Kleve van 'Zondag l.l.'.",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "VfB 1903 Kleve",
+   "plaats": "Venlo",
+   "gf": 1,
+   "ga": 1,
+   "ht": "0-1",
+   "rf": "Hurstjens",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "kort voor rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "v. Oeijen"
+    }
+   ],
+   "spelers": [
+    "Leenen",
+    "Faessen",
+    "Fr. Paes",
+    "Truijen",
+    "Tieleman",
+    "Berendsen",
+    "v. Oeijen",
+    "Vullinghs",
+    "v.d. Water",
+    "Dielen"
+   ],
+   "spelers_notitie": "Opstelling volgens de Nieuwe Venlosche Courant: Leenen; Faessen, Paes; Truijen, Tieleman, Berendsen; v. Oeijen, Vullinghs, v.d. Water, Dielen, v. Gasselt. VVV had drie invallers, Kleve vier.",
+   "genoemd": {
+    "VVV": [
+     "v. Gasselt (linksbuiten)"
+    ]
+   },
+   "note": "Scheidsrechter Hurstjens. Kleve was volgens de krant kampioen van de West-Duitse tweede klasse.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-06-01",
+     "rubriek": "V.V.V. I – Verein für Bewegungsspiel 1903 Cleve 1-1 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000004337:mpeg21:a0011",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "opstelling",
+      "scheidsrechter",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1911-06-04",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "VVA (Amsterdam)",
+   "plaats": "Venlo",
+   "gf": 4,
+   "ga": 2,
+   "ht": "4-0",
+   "rf": "Buskes",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "12",
+     "p": "v.d. Water",
+     "notitie": "binnen het eerste kwartier, via de knie van v.d. Water"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "notitie": "uit een vrije trap na hands"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "notitie": "volgens de krant buitenspel"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      2
+     ],
+     "f": "pen"
+    }
+   ],
+   "spelers": [
+    "Leenen",
+    "Faessen",
+    "Fr. Paes",
+    "v. Dijck",
+    "Tieleman",
+    "Berendsen",
+    "v. Oeijen",
+    "v.d. Water",
+    "Dielen"
+   ],
+   "spelers_notitie": "Opstelling volgens de Nieuwe Venlosche Courant: Leenen; Faessen, Paes; v. Dijck, Tieleman, Berendsen; v. Gasselt, v. Oeyen, v.d. Water, Dielen, v. Gasselt. De Van Gasselts staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "v. Gasselt (rechtsbuiten)",
+     "v. Gasselt (linksbuiten)"
+    ]
+   },
+   "note": "Pinksterzondag, op het terrein bij De Kraal. Eerste duel van VVV tegen een club uit het westen van het land (VVA, tweede klasse NVB). VVA kwam met negen man en vier invallers; oud-VVV'er Hurstjens verdedigde het doel van VVA, zodat VVA met tien man speelde. Scheidsrechter Buskes. De volgende dag speelde VVA op hetzelfde terrein tegen GSC (6-1).",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-06-03",
+     "rubriek": "Voetbal: zondag V.V.V. – V.V.A. uit Amsterdam (voorbeschouwing)",
+     "delpher": "MMGAVL01:000004338:mpeg21:a0014",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-06-07",
+     "rubriek": "Venlo: V.V.V. – V.V.A. Amsterdam 4-2",
+     "delpher": "MMGAVL01:000004340:mpeg21:a0008",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-06-14",
+     "rubriek": "V.V.V. I – V.V.A. I (Amsterdam) 4-2 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000004346:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "opstelling",
+      "scheidsrechter",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
    "seizoen": "1912-1913",
    "competitie": "KNVB-beker",
    "tp": "A",

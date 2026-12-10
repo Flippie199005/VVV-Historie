@@ -21,8 +21,8 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Overlijdensdatum verschilt per bron | 6 |
 | Mogelijk dubbele spelers | 2 |
 | Ruststand klopt niet met het scoreverloop | 1 |
-| Scoreverloop onvolledig of tegenstrijdig | 1 |
-| Doelpunten in de opstelling kloppen niet met de uitslag | 14 |
+| Scoreverloop onvolledig of tegenstrijdig | 2 |
+| Doelpunten in de opstelling kloppen niet met de uitslag | 15 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 8 |
 | Spelers zonder positie | 70 |
@@ -65,16 +65,18 @@ De ruststand komt uit een bron; het scoreverloop zegt iets anders.
 
 - 1976-09-26 VVV - Sparta Rotterdam 1-2: ruststand 1-1, volgens het scoreverloop 0-1
 
-## Scoreverloop onvolledig of tegenstrijdig (1)
+## Scoreverloop onvolledig of tegenstrijdig (2)
 
 Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 
+- 1911-05-21 Concordia (Maastricht) - VVV 2-1: laatste stand in het scoreverloop is niet de eindstand
 - 1977-01-16 VVV - NEC 1-1: laatste stand in het scoreverloop is niet de eindstand
 
-## Doelpunten in de opstelling kloppen niet met de uitslag (14)
+## Doelpunten in de opstelling kloppen niet met de uitslag (15)
 
 Officiële duels met compleet scoreverloop.
 
+- 1911-02-19 GSC (Roermond) - VVV 1-3: spelers samen 0 doelpunten, VVV scoorde 3
 - 1922-12-17 De Valk - VVV 0-2: spelers samen 1 doelpunten, VVV scoorde 2
 - 1937-09-26 Tivoli - VVV 2-5: spelers samen 1 doelpunten, VVV scoorde 5
 - 1937-10-10 Helmond - VVV 3-3: spelers samen 1 doelpunten, VVV scoorde 3
