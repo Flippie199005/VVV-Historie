@@ -25,7 +25,25 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   `achterstand` is leeg; `check.py` 0 fouten, `node test.js` zonder fouten. Het punt "A – achterstand"
   bij C is hiermee afgehandeld.
 
+- Seizoen 1922-23 via de Sportkroniek en Delpher (10-12-2026, avond):
+  - alle 18 competitieduels 2e klasse Zuid B (VVV kampioen, 13-3-2, 44-18: klopt met de
+    eindstand), met scheidsrechter uit de uitslagenlijsten van de Sportkroniek (bij 3 duels alleen
+    de aangewezen scheidsrechter, in de notitie). Bronnen: Sportkroniek (Delpher-tijdschriften,
+    leesbaar via de resolver per artikel), Nieuwe Venlosche Courant en Limburger Koerier;
+  - De Valk–VVV 17-12-1922 gecorrigeerd: scheidsrechter W. v.d. Hoek (J. Konings was aangewezen),
+    0-2 door Klarenbeek;
+  - TAC–VVV (15-4-1923, 1-6, titelduel) was een overgespeeld duel; het eerste duel in Tegelen werd
+    bij 2-0 voor VVV gestaakt (datum nog onbekend; staat in de notitie);
+  - nieuwe spelers: Delsing, Paes, Spreeuwenberg, Klarenbeek, Vallen, Ramaekers, Mansvelders.
+
 **Openstaand**
+  - 1922-23 nog te doen: de promotiecompetitie van de kampioenen 2e klasse Zuid (o.a.
+    Roermondia–VVV 2-1 op 29-4-1923, VVV–Roermondia, Alliance–VVV 2-0 op 21-5-1923); hoort
+    VVV–MVV 3-2 (6-5-1923, nu type V) daar ook bij? Verder oefenduels VVV–Roermondia 3-2
+    (26-12-1922), VVV–ONS 6-1 (28-1-1923), VVV–Alcides 2-2 en een 2-2 op 18-3-1923.
+  - 1922-23, twee spelers Delsing? De verslagen noemen een doelman Delsing en een aanvaller Delsing
+    die scoort. In `spelers` staat alleen de doelpuntenmaker als "Delsing". Graag voornamen.
+  - 1922-23: opstellingen ontbreken nog bij alle duels; alleen genoemde doelpuntenmakers staan erin.
 - Punten uit `docs/CONTROLE.md`, onder andere:
   - 56 uitslagen die alleen uit het clubarchief komen;
   - 240 bronnen die afwijken van de site;
