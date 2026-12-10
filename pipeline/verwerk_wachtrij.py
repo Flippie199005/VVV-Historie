@@ -19,7 +19,7 @@ LAAG = os.path.join(HERE, 'beheer', 'beheer_data.json')
 DATA = os.path.join(HERE, '..', 'site', 'data.json')
 REG = os.path.join(HERE, 'personen_ids.tsv')
 
-WEDSTRIJDVELDEN = {'a', 'rf', 'tr', 't', 'ht', 'stadion', 'rd', 'note', 'ev', 'cd', 'lu', 'gf', 'ga', 'bronnen_weg'}
+WEDSTRIJDVELDEN = {'a', 'rf', 'tr', 't', 'ht', 'stadion', 'rd', 'note', 'ev', 'cd', 'lu', 'gf', 'ga', 'bronnen_weg', 'duur', 'verlenging'}
 NIEUWE_WEDSTRIJD_VERPLICHT = {'d', 'c', 'h', 'o', 'gf', 'ga'}
 PERSOONSVELDEN = {'n', 'fn', 'b', 'gp', 'dd', 'dp', 'pos', 'l'}
 ROLLEN = {'speler', 'trainer', 'voorzitter', 'bestuur', 'overig'}
@@ -135,6 +135,10 @@ def main():
                 eerder = laag['wedstrijden'].get(sleutel, {}).get('velden', {})
                 gf = v.get('gf', eerder.get('gf', m.get('gf'))); ga = v.get('ga', eerder.get('ga', m.get('ga')))
                 check_lijsten(v, gf, ga)
+                if v.get('duur') is not None and not (isinstance(v['duur'], int) and 10 <= v['duur'] <= 120):
+                    raise Afgewezen(f"speelduur {v['duur']} klopt niet (minuten reguliere speeltijd, bijv. 60 of 90)")
+                if v.get('verlenging') is not None and not (isinstance(v['verlenging'], int) and 0 <= v['verlenging'] <= 30):
+                    raise Afgewezen(f"verlenging {v['verlenging']} klopt niet (0 tot 30 minuten)")
                 samenvoegen(laag['wedstrijden'].setdefault(sleutel, {}), w, v, bronnen)
             elif typ == 'nieuwe_wedstrijd':
                 mis = NIEUWE_WEDSTRIJD_VERPLICHT - set(k for k in v if v[k] not in (None, ''))

@@ -76,17 +76,26 @@ def lidwoord(prijs):
 
 
 def speelminuten(m):
-    """Speelminuten per lu-regel (zelfde regel als voorheen in de frontend): 90 minuten, 120 bij verlenging
-    (notitie 'verlenging'/'n.v.' of een wisselminuut boven 95). Basis vanaf 0, invaller vanaf zijn minuut,
+    """Speelminuten per lu-regel: speelduur = veld duur (standaard 90) + verlenging (veld verlenging, of 30 bij
+    notitie 'verlenging'/'n.v.' of een wisselminuut na de reguliere tijd + 5). Basis vanaf 0, invaller vanaf zijn minuut,
     eruit bij U<minuut>. Onbekend (None) als een minuut ontbreekt of als iemand zonder wissel rood kreeg."""
     lu = m.get('lu') or []
     def num(t, k):
         r = re.search(k + r'\s*\*?(\d+)', t)
         return min(int(r.group(1)), 120) if r else None
     def code(l): return str(l[5]) if len(l) > 5 and l[5] else ''
-    L = 120 if re.search(r'verlenging|n\.v\.', m.get('note') or '', re.I) else 90
-    for l in lu:
-        if (num(code(l), 'I') or 0) > 95 or (num(code(l), 'U') or 0) > 95: L = 120
+    # speelduur: veld duur (reguliere minuten, standaard 90) + verlenging (minuten; zonder veld 30 als de
+    # notitie 'verlenging'/'n.v.' noemt of als een wisselminuut na de reguliere tijd + 5 valt)
+    duur = int(m.get('duur') or 90)
+    verl = m.get('verlenging')
+    if verl is None:
+        verl = 30 if re.search(r'verlenging|n\.v\.', m.get('note') or '', re.I) else 0
+        for l in lu:
+            if (num(code(l), 'I') or 0) > duur + 5 or (num(code(l), 'U') or 0) > duur + 5: verl = 30
+        for e in (m.get('ev') or []) + (m.get('cd') or []):      # doelpunt of kaart na de reguliere tijd + 5
+            r = re.match(r'\s*(\d+)', str(e.get('m') or ''))
+            if r and duur + 5 < int(r.group(1)) <= duur + 35: verl = 30
+    L = duur + int(verl)
     out = []
     for l in lu:
         t = code(l); basis = (l[1] if len(l) > 1 else 0) == 1; uit = 'U' in t

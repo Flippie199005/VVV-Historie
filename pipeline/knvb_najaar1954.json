@@ -941,7 +941,7 @@
   ]
  },
  "zilveren_bal": {
-  "_uitleg": "Zilveren Bal 1954: jaarlijks en destijds prestigieus voetbaltoernooi op het Sparta-kasteel in Rotterdam, georganiseerd met het Rotterdamse Studentencorps (niet door de KNVB). Eerste prijs in de VVV-geschiedenis. Bronnen: nl.wikipedia (VVV in het seizoen 1954/55) + krantenknipsels (aangeleverd door Dave). Type V (telt niet mee voor officiële statistieken en records), met soort 'toernooi'. Speelduur: de voorronde, kwartfinale en halve finale duurden 2x30 minuten; alleen de finale werd volledig gespeeld (2x45 minuten).",
+  "_uitleg": "Zilveren Bal 1954: jaarlijks en destijds prestigieus voetbaltoernooi op het Sparta-kasteel in Rotterdam, georganiseerd met het Rotterdamse Studentencorps (niet door de KNVB). Eerste prijs in de VVV-geschiedenis. Bronnen: nl.wikipedia (VVV in het seizoen 1954/55) + krantenknipsels (aangeleverd door Dave). Type V (telt niet mee voor officiële statistieken en records), met soort 'toernooi'. Speelduur: de voorronde, kwartfinale en halve finale duurden 2x30 minuten; alleen de finale werd volledig gespeeld (2x45 minuten). Veld duur (minuten reguliere speeltijd, besluit Dave 10-12-2026): 60 bij voorronde t/m halve finale; de finale heeft geen duur (= 90).",
   "competitie": "Zilveren Bal 1954",
   "wedstrijden": [
    {
@@ -979,7 +979,8 @@
      "Jan Schatorjé"
     ],
     "lu_bron": "Krantenknipsel 'Enschede–VVV 0–2' (augustus 1954)",
-    "lu_notitie": "krantenknipsel (aangeleverd door Dave): 'VVV: Tilmans; Lommen en Steegh; Nass, Heger en Klaassens; Nijholt, Gubbels, v. Rooy, Heger en Schatorjé'. Voornamen afgeleid uit de selectie 1954-55: middenlinie-Heger = Willy Heger (Heger I), voorhoede-Heger = Wiel Heger (Heger II, zie DOS-duel); Nijholt = Hay Nijholt, Gubbels = Jacques Gubbels. Nijholt = Boy Nijholt: het Dagblad voor Noord-Limburg (23-08-1954) noemt de rechtsbuiten van de Zilveren Bal 'A. Nijholt', dezelfde als in het Limburgia-duel (12-09-1954), naast 'H. Nijholt' (Hay)."
+    "lu_notitie": "krantenknipsel (aangeleverd door Dave): 'VVV: Tilmans; Lommen en Steegh; Nass, Heger en Klaassens; Nijholt, Gubbels, v. Rooy, Heger en Schatorjé'. Voornamen afgeleid uit de selectie 1954-55: middenlinie-Heger = Willy Heger (Heger I), voorhoede-Heger = Wiel Heger (Heger II, zie DOS-duel); Nijholt = Hay Nijholt, Gubbels = Jacques Gubbels. Nijholt = Boy Nijholt: het Dagblad voor Noord-Limburg (23-08-1954) noemt de rechtsbuiten van de Zilveren Bal 'A. Nijholt', dezelfde als in het Limburgia-duel (12-09-1954), naast 'H. Nijholt' (Hay).",
+    "duur": 60
    },
    {
     "d": "1954-08-22",
@@ -1019,7 +1020,8 @@
      "Wiel Heger",
      "Jan Schatorjé"
     ],
-    "lu_bron": "Dagblad voor Noord-Limburg en Gazet van Limburg 1954-08-23 (Tilmans, Nass, Klaassens, W. Heger, Heger II en Schatorjé genoemd; rest als in de andere toernooiduels)"
+    "lu_bron": "Dagblad voor Noord-Limburg en Gazet van Limburg 1954-08-23 (Tilmans, Nass, Klaassens, W. Heger, Heger II en Schatorjé genoemd; rest als in de andere toernooiduels)",
+    "duur": 60
    },
    {
     "d": "1954-08-22",
@@ -1058,7 +1060,8 @@
      "Wiel Heger",
      "Jan Schatorjé"
     ],
-    "lu_bron": "Dagblad voor Noord-Limburg 1954-08-23: 'Rechtsbuiten A. Nijholt vervangen door A. de Meulemeester'; Tilmans, Nass, Lommen, Van Rooij, Schatorjé, Klaassens genoemd"
+    "lu_bron": "Dagblad voor Noord-Limburg 1954-08-23: 'Rechtsbuiten A. Nijholt vervangen door A. de Meulemeester'; Tilmans, Nass, Lommen, Van Rooij, Schatorjé, Klaassens genoemd",
+    "duur": 60
    },
    {
     "d": "1954-08-29",

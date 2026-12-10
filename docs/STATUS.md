@@ -244,6 +244,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   nu nog 87 tegenstanders zonder logo). In AFSPRAKEN en CLAUDE.md.
 - Werkaantekeningen in `stadions.json` staan nu in een apart veld `open` (niet op de site).
 
+- **Speelduur per wedstrijd** (10-12-2026, besluit Dave): velden `duur` (standaard 90) en
+  `verlenging` in `data.json`; de speelminuten rekenen ermee, `check.py` meldt minuten na de
+  speelduur. Doorgegeven vanuit `amateur/wedstrijden.json`, `knvb_najaar1954.json` (Zilveren Bal) en
+  het beheerscherm. Eenmalig in opdracht van Dave ingevuld: `duur: 60` bij de Zilveren Bal 1954
+  voorronde t/m halve finale (finale 90).
+
 **Openstaand**
 - Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
@@ -252,6 +258,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **A – verlenging vastleggen** (veld `verlenging: 30` in de brondata) bij 10 bekerduels met een
+  doelpunt of kaart na de 90e minuut: 1977-11-20 FC Wageningen, 1980-09-07 Heracles, 1988-04-26 Roda
+  JC, 1988-11-19 FC Groningen, 1989-12-09 FC Den Bosch, 1992-01-05 Rheden, 1992-02-26 Sparta,
+  1993-11-10 NAC, 2012-09-25 Go Ahead Eagles, 2019-10-30 RKSV Groene Ster. De speelminuten leiden het
+  nu al af; `check.py` blijft waarschuwen tot het veld er staat.
+- **B – speelduur:** je wens is afgehandeld (veld `duur`, zie DATAMODEL); de Zilveren Bal heeft
+  `duur: 60` (eenmalig door C, opdracht Dave). Gebruik `duur` voortaan zelf bij amateurduels met een
+  afwijkende speelduur; het punt in jouw kopje kan weg.
+- **D – speelduur tonen:** bij `duur` ≠ 90 bijv. "Speelduur 2x30"; bij `verlenging` "na verlenging".
+- **F – beheerscherm:** invoervakken `duur` en `verlenging` bij een wedstrijd (het verwerkscript
+  accepteert ze al: `duur` 10–120, `verlenging` 0–30).
 - **D – je lijst "getallen die de frontend nu mist"** is afgehandeld (zie hierboven en DATAMODEL):
   `trainers[].per_seizoen/periodes/meest_gebruikt/topscorers/debutanten/grootste_zege/zwaarste_nederlaag`,
   `seizoenen['1954-1955'].delen`, `overlijdensleeftijd`, `week.json` → `club`, `tellers`, `jarigen`

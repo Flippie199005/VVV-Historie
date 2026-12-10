@@ -40,6 +40,22 @@ if data:
     if version and data.get("generated") != version.get("generated"):
         warnings.append("version.json en data.json hebben een verschillende 'generated'-datum")
 
+# minuten na de speelduur (veld duur, standaard 90; verlenging 30 als de notitie het noemt)
+if data:
+    import re as _re
+    _te_laat = []
+    for _m in data.get("matches", []):
+        _duur = int(_m.get("duur") or 90)
+        _verl = _m.get("verlenging")
+        if _verl is None:
+            _verl = 30 if _re.search(r"verlenging|n\.v\.", _m.get("note") or "", _re.I) else 0
+        _grens = _duur + int(_verl) + 5          # +5: blessuretijd zonder '+'-notatie
+        for _e in (_m.get("ev") or []) + (_m.get("cd") or []):
+            _r = _re.match(r"\s*(\d+)", str(_e.get("m") or ""))
+            if _r and int(_r.group(1)) > _grens and int(_r.group(1)) <= 130:
+                _te_laat.append(f"{_m['d']} {_m['o']} ({_e['m']}' bij duur {_duur})")
+    if _te_laat:
+        warnings.append(f"{len(_te_laat)} doelpunt-/kaartminuten na de speelduur, bijv. {', '.join(_te_laat[:3])}")
 stats = load("stats.json")
 week = load("week.json")
 if stats:

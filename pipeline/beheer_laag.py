@@ -14,7 +14,7 @@ REG = os.path.join(HERE, 'personen_ids.tsv')
 ROL_F = {'trainer': 'T', 'voorzitter': 'Z', 'bestuur': 'B', 'overig': 'B'}
 VELDLABEL = {'a': 'toeschouwers', 'rf': 'scheidsrechter', 'tr': 'trainer', 't': 'aftrap', 'ht': 'ruststand',
              'stadion': 'stadion', 'rd': 'ronde', 'note': 'bijzonderheden', 'ev': 'doelpunten', 'cd': 'kaarten',
-             'lu': 'opstelling', 'gf': 'uitslag', 'ga': 'uitslag', 'c': 'type', 'h': 'thuis/uit', 'o': 'tegenstander'}
+             'lu': 'opstelling', 'duur': 'speelduur', 'verlenging': 'speelduur', 'gf': 'uitslag', 'ga': 'uitslag', 'c': 'type', 'h': 'thuis/uit', 'o': 'tegenstander'}
 
 
 def _lu_regel(l, idx):
