@@ -68,18 +68,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     alleen met namen die het verslag met zekerheid noemt (volledig bij o.a. De Valk thuis en uit en
     Helmond thuis). Bronnen: Nieuwe Venlosche Courant en Limburger Koerier, aangevuld met
     Eindhovensch Dagblad, Limburgsch Dagblad en De Zuid-Willemsvaart (Delpher-sleutel per bron);
-  - oefenduels en toernooien gelijkgetrokken (op verzoek van Dave): het tekstlabel
-    `competitie: "Vriendschappelijk"` is weg bij de 6 gewone oefenduels (ze tonen nu alleen
-    "Oefenduel"). Het LVB-wisselschild (4 duels) en de Venlo-beker (1 duel) hebben
-    `soort: "toernooi"` + `toernooi`, net als de Zilveren Bal 1954. De finale van 26-6-1938 heeft
-    `prijs: "LVB-wisselschild"` en staat in de erelijst en de tijdlijn. Daarvoor geeft
-    `build_data.py` (amateurblok) nu `soort`, `toernooi` en `prijs` door, en zet `build_stats.py`
-    "het" voor een prijs op -schild (kleine aanpassingen op het terrein van A, in opdracht van Dave).
-    Type blijft `V`: deze toernooiduels tellen niet mee voor officiële statistieken;
-  - prijzenkast (besluit Dave, in AFSPRAKEN): `stats.json` → `erelijst` bevat nu ook de
-    7 kampioenschappen uit de amateurtijd (uit de eindstanden) en het LVB-wisselschild 1938, met
-    een nieuw veld `tijdperk` (A/B). De Zilveren Bal 1954 staat nu als amateurduel (`tp: "A"`), ook
-    in de tijdlijn. Aanpassingen in `build_stats.py` en `build_data.py` (terrein A, in opdracht);
+  - oefenduels en toernooien in de brondata (op verzoek van Dave): het label
+    `competitie: "Vriendschappelijk"` is weg bij de 6 gewone oefenduels. LVB-wisselschild (4 duels)
+    en Venlo-beker (1 duel) hebben `soort: "toernooi"` + `toernooi`; de finale van 26-6-1938 heeft
+    `prijs: "LVB-wisselschild"`. Type blijft `V` (geen officiële duels, besluit in AFSPRAKEN).
+    De build geeft deze velden voor amateurduels nog niet door: zie *Klaar voor andere chat*;
+  - wissels ingevoerd met de nieuwe velden van chat C: Picus–VVV 5-12-1937 `invallers`
+    (Jan Hofstede voor Jan Heger, ca. 60'), VVV–De Valk 21-11-1937 `uitgevallen` (Jan Heger, 85');
   - nieuwe spelers: Everaerts, Sef Heger, Pannemans, Nass. `check.py`: 0 fouten; per speler
     `totaal` = `betaald` + `amateur`.
 
@@ -124,10 +119,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **A, toeschouwers bij amateurduels:** het amateurblok in `build_data.py` geeft `a` niet door.
   Bij De Valk–VVV (13-3-1938, ca. 7500) en VVV–De Valk (21-11-1937, ca. 3000) staat het aantal
   nu alleen in de notitie. Voorstel: `a` uit de brondata overnemen.
-- **A/C, invaller in de amateurtijd:** bij Picus–VVV (5-12-1937) vermeldt het verslag dat
-  Jan Hofstede na ongeveer een uur de geblesseerde Jan Heger verving. Het amateurblok zet iedereen
-  in `spelers` als basisspeler; Hofstede staat daarom alleen in `genoemd`. Graag een manier om een
-  invaller in de brondata op te nemen (bijv. `invallers: [{naam, voor, m}]`).
+- **A/C, toernooien uit de amateurtijd (besluit Dave 10-12-2026, zie AFSPRAKEN):**
+  - het amateurblok in `build_data.py` geeft `soort`, `toernooi` en `prijs` niet door (alleen
+    `d, h, o, gf, ga, ht, rf, rd, plaats, competitie`). De brondata hebben ze nu bij
+    LVB-wisselschild en Venlo-beker; zonder doorgeven tonen deze duels als gewoon oefenduel;
+  - prijzenkast: `stats.json` → `erelijst` moet ook de kampioenschappen uit de amateurtijd
+    bevatten (eindstanden met VVV op plaats 1: 1922-23, 1924-25, 1926-27, 1932-33, 1939-40,
+    1941-42, 1943-44) en gewonnen amateurtoernooien (LVB-wisselschild 1938, via `prijs`), het
+    liefst met een veld `tijdperk` (A/B);
+  - de Zilveren Bal 1954 was een amateurtoernooi (VVV nog amateur): de duels krijgen in
+    `build_data.py` nu geen `tp: "A"`, en in de tijdlijn staat de prijs als tijdperk B;
+  - tijdlijntekst: bij een prijs op "-schild" hoort "VVV wint **het** …" (nu "de").
 
 ## C – Schema & automatisering
 

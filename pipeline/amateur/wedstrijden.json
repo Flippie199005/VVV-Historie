@@ -5693,7 +5693,13 @@
     }
    ],
    "note": "Topper tegen de ongeslagen koploper voor een recordpubliek (de Nieuwe Venlosche Courant schatte ruim 3000 toeschouwers, onder wie zo'n 500 uit Valkenswaard). Eerste nederlaag van De Valk. De tweede helft werd in dichte mist gespeeld. Jan Heger viel vijf minuten voor tijd geblesseerd uit. Minuten deels geschat.",
-   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd.",
+   "uitgevallen": [
+    {
+     "naam": "Jan Heger",
+     "m": "85"
+    }
+   ]
   },
   {
    "seizoen": "1937-1938",
@@ -5838,11 +5844,6 @@
     "Jan Heger",
     "Sef Heger"
    ],
-   "genoemd": {
-    "VVV": [
-     "Jan Hofstede (verving de geblesseerde Jan Heger na ongeveer een uur)"
-    ]
-   },
    "ev": [
     {
      "v": 0,
@@ -5881,8 +5882,15 @@
      "p": "Picus"
     }
    ],
-   "note": "Op een zwaar veld. Picus kwam na tien minuten voor door een fout van Niessen; Holthuysen maakte in dezelfde minuut gelijk. Volgens de Nieuwe Venlosche Courant verloor VVV ongelukkig. Na ongeveer een uur viel Jan Heger geblesseerd uit en kwam Jan Hofstede in het veld (vermeld in het verslag).",
-   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+   "note": "Op een zwaar veld. Picus kwam na tien minuten voor door een fout van Niessen; Holthuysen maakte in dezelfde minuut gelijk. Volgens de Nieuwe Venlosche Courant verloor VVV ongelukkig. Na ongeveer een uur viel Jan Heger geblesseerd uit en kwam Jan Hofstede in het veld; minuut bij benadering.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd.",
+   "invallers": [
+    {
+     "naam": "Jan Hofstede",
+     "voor": "Jan Heger",
+     "m": "60"
+    }
+   ]
   },
   {
    "seizoen": "1937-1938",
