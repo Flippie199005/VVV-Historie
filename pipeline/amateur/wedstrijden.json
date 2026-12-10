@@ -2839,6 +2839,71 @@
   },
   {
    "seizoen": "1922-1923",
+   "tp": "A",
+   "competitie": "2e klasse Zuid B",
+   "c": "C",
+   "h": 0,
+   "o": "De Valk",
+   "d": "1922-12-17",
+   "gf": 2,
+   "ga": 0,
+   "ht": "0-2",
+   "plaats": "Valkenswaard",
+   "rf": "J. Konings",
+   "bronnen": [
+    {
+     "naam": "Sportkroniek",
+     "datum": "1922-12",
+     "rubriek": "programma 2e klasse B: De Valk—VVV (J. Konings)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=MMNA12:164739050:00003",
+     "velden": [
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1922-12-18",
+     "rubriek": "De Valk—V.V.V. 0-2 (verslag)",
+     "delpher": "ddd:010975137:mpeg21:a0084",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1922-12-18",
+     "rubriek": "N.V.B. zuidelijke afdeeling, 2e klasse B: De Valk—V.V.V. 0—2",
+     "delpher": "MMGAVL01:000006416:mpeg21:a0014",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "2",
+     "p": "eigen doelpunt De Valk (rechtshalf)"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "m": "5"
+    }
+   ],
+   "note": "Beide ploegen compleet. Al na twee minuten 0-1: de rechtshalf van De Valk speelde onder druk terug op zijn doelman, die de bal liet passeren. Drie minuten later maakte VVV met een hard schot 0-2 (maker niet genoemd). Na rust hield vooral de middenlinie van VVV De Valk van scoren af; kort voor tijd werd nog een VVV-doelpunt afgekeurd wegens buitenspel. Eerste thuisnederlaag van koploper De Valk; VVV werd dat seizoen kampioen."
+  },
+  {
+   "seizoen": "1922-1923",
    "d": "1923-05-06",
    "tp": "A",
    "c": "V",
