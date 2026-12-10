@@ -76,6 +76,9 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/wedstrijd/1954-08-15');{const t=[...nw.document.querySelectorAll('.track .tick')].map(x=>x.textContent).join(' ');ok(t==="0' 30' 60'",'tijdbalk 2x30: '+t)}
   await go(nw,'#/wedstrijd/2021-02-17');{const t=[...nw.document.querySelectorAll('.track .tick')].map(x=>x.textContent).join(' ');ok(t==="0' 45' 90' 105' 120'",'tijdbalk met verlenging: '+t)}
   await go(nw,'#/wedstrijd/1976-08-07');{const t=[...nw.document.querySelectorAll('.track .tick')].map(x=>x.textContent).join(' ');ok(t==="0' 45' 90'",'tijdbalk 90 min: '+t)}
+  // prijzen en trainers op de seizoenspagina
+  await go(nw,'#/seizoen/1958-1959');{const b=txt(nw,'.pt-blok');ok(/KNVB-beker/.test(b)&&/Willy Kment/.test(b)&&/20-10-11/.test(b),'seizoen: prijzen en trainer: '+b.slice(0,120))}
+  await go(nw,'#/seizoen/1977-1978');ok(/Jan Reker/.test(txt(nw,'.pt-blok'))&&/interim/.test(txt(nw,'.pt-blok')),'seizoen: tweede trainer en interim');
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);

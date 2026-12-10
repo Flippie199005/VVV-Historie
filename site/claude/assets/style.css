@@ -554,3 +554,14 @@ dl.mijl{margin:0 0 10px}
 .vhoofd .imgbtn{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in}
 @media (max-width:900px){.vh-grid{grid-template-columns:1fr}.vh-tekst{font-size:17px}}
 td:has(>.bar){width:28%;min-width:120px}
+/* prijzen en trainers op de seizoenspagina */
+.pt-blok{align-items:start}
+.prijzen{list-style:none;padding:0;margin:0 0 10px}
+.prijzen li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
+.prijzen .ster{font-size:26px;line-height:1;color:var(--geel);text-shadow:0 0 1px #000}
+.trks{display:flex;flex-direction:column;gap:10px;margin-bottom:8px}
+.trk{display:flex;gap:12px;align-items:center;color:var(--text);text-decoration:none}
+.trk .sq-img{width:56px;height:56px;flex:0 0 56px;border-radius:50%;overflow:hidden;background:var(--surface2);display:flex;align-items:center;justify-content:center}
+.trk .sq-img img{width:100%;height:100%;object-fit:cover}
+.trk>span:last-child{display:flex;flex-direction:column}
+a.trk:hover b{text-decoration:underline}
