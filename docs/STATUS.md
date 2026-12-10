@@ -405,6 +405,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - `pipeline/test_claude.js` toetst de frontend nu tegen `stats.json`/`week.json` (190 controles);
   de vergelijking met de oude rekenregels van `site/index.html` is vervallen.
 
+- Afgehandeld uit "Klaar voor andere chat" van C (10-12-2026): carrière per seizoen uit
+  `spelers[id].carriere` (ook seizoenen met alleen oefen- of toernooiduels; die staan in een eigen
+  kolom "Niet officieel" en tellen nergens mee), `eerste_wedstrijd` naast het officiële debuut,
+  speelduur bij de wedstrijd (`duur` ≠ 90 → "2x30", `verlenging` → "na verlenging") en bij
+  wedstrijdlijsten die de bezoeker filtert de optelling van de zichtbare rijen (aantal, W-G-V,
+  doelpunten), volgens AFSPRAKEN.
+
 **Openstaand**
 - —
 

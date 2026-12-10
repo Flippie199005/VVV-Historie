@@ -553,3 +553,4 @@ dl.mijl{margin:0 0 10px}
 .vhoofd img{width:100%;max-height:560px;object-fit:contain;background:#111;display:block}
 .vhoofd .imgbtn{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in}
 @media (max-width:900px){.vh-grid{grid-template-columns:1fr}.vh-tekst{font-size:17px}}
+td:has(>.bar){width:28%;min-width:120px}
