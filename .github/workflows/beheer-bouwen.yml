@@ -2,8 +2,8 @@ name: Beheer bouwen
 
 # Bouwt de site opnieuw na een wijziging uit het beheerscherm (beheer/beheer.html) of een andere
 # wijziging in de brondata, zet de gegenereerde bestanden terug in de repo en publiceert.
-# Wijzigingen in de wachtrij (pipeline/beheer/wijzigingen.json, status 'nieuw') worden niet hier
-# verwerkt maar door de datachat; die komen na verwerking in de bronbestanden en dan bouwt dit opnieuw.
+# De wachtrij (pipeline/beheer/wijzigingen.json, status 'nieuw') wordt hier automatisch verwerkt
+# (verwerk_wachtrij.py → beheer_data.json; besluit Dave 10-12-2026: Daves invoer wint). Geen datachat nodig.
 on:
   workflow_dispatch:
   push:
@@ -16,6 +16,8 @@ on:
       - 'pipeline/wedstrijd_bronnen.json'
       - 'pipeline/club.txt'
       - 'pipeline/beheer/verwijderde_beelden.json'
+      - 'pipeline/beheer/wijzigingen.json'
+      - 'pipeline/beheer/beheer_data.json'
 
 permissions:
   contents: write
@@ -35,25 +37,33 @@ jobs:
           python-version: "3.12"
       - name: Afhankelijkheden
         run: pip install openpyxl
-      - name: Bouwen
-        run: |
-          cd pipeline
-          python3 build.py
-          python3 build_data.py
-          python3 build_stats.py
-          python3 build_beelden.py
-          python3 build_controle.py
-          git checkout base_v1.xlsx
-          cd ..
-          python3 scripts/check.py
-      - name: Opslaan en publiceren
+      - name: Wachtrij verwerken, bouwen, opslaan (bij een gelijktijdige push opnieuw)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "beheer-bouwen"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add site docs pipeline/personen_ids.tsv pipeline/controle_bronnen.json
-          if git diff --cached --quiet; then echo "niets gewijzigd"; exit 0; fi
-          git commit -m "Site opnieuw gebouwd na wijziging in de brondata (beheer-bouwen)"
-          git pull --rebase && git push
-          gh api -X POST repos/${{ github.repository }}/actions/workflows/pages.yml/dispatches -f ref=main
+          for poging in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cd pipeline
+            python3 verwerk_wachtrij.py
+            python3 build.py
+            python3 build_data.py
+            python3 build_stats.py
+            python3 build_week.py
+            python3 build_beelden.py
+            python3 build_controle.py
+            git checkout base_v1.xlsx
+            cd ..
+            python3 scripts/check.py
+            git add site docs pipeline/personen_ids.tsv pipeline/controle_bronnen.json pipeline/beheer
+            if git diff --cached --quiet; then echo "niets gewijzigd"; exit 0; fi
+            VERWERKT=$(python3 -c "import json;w=json.load(open('pipeline/beheer/wijzigingen.json'))['wijzigingen'];print(', '.join(x['id']+' '+x.get('label',x.get('doel',''))+' ('+x['status']+')' for x in w if x.get('verwerkt_op','')>='$(date -u +%Y-%m-%d)'))" | head -c 900)
+            git commit -q -m "Beheer: wachtrij verwerkt en site opnieuw gebouwd" -m "${VERWERKT:-wijziging in de brondata}"
+            if git push -q origin HEAD:main; then
+              gh api -X POST repos/${{ github.repository }}/actions/workflows/pages.yml/dispatches -f ref=main
+              exit 0
+            fi
+            echo "push mislukt (andere wijziging tussendoor), poging $poging opnieuw"; sleep 10
+          done
+          echo "FOUT: drie keer geen push mogelijk"; exit 1

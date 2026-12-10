@@ -1,0 +1,627 @@
+{
+ "_uitleg": [
+  "Beheerlaag: alles wat Dave via beheer/beheer.html invoert, automatisch overgezet door verwerk_wachtrij.py.",
+  "build_data.py past dit als laatste laag toe (beheer_laag.py): Daves invoer wint van alle andere bronnen (besluit 10-12-2026).",
+  "Niet met de hand bewerken behalve om een fout te herstellen; schema in docs/DATAMODEL.md (Beheerlaag).",
+  "Sleutel wedstrijden: \"datum|tegenstander\" (zoals in data.json). Personen: persoons-ID. Selecties: seizoen."
+ ],
+ "wedstrijden": {
+  "1956-02-26|Noord-Limburgs Elftal": {
+   "velden": {
+    "a": 1500,
+    "note": "Een koude sneeuwwedstrijd op de februari zondag",
+    "ev": [
+     {
+      "v": 1,
+      "s": [
+       1,
+       0
+      ],
+      "id": "hans-sleven"
+     },
+     {
+      "v": 1,
+      "s": [
+       2,
+       0
+      ],
+      "id": "hans-sleven"
+     },
+     {
+      "v": 1,
+      "s": [
+       3,
+       0
+      ],
+      "id": "hans-sleven"
+     },
+     {
+      "v": 1,
+      "s": [
+       4,
+       0
+      ],
+      "id": "hans-sleven"
+     },
+     {
+      "v": 1,
+      "s": [
+       5,
+       0
+      ],
+      "id": "hans-sleven"
+     },
+     {
+      "v": 0,
+      "s": [
+       5,
+       1
+      ],
+      "p": "Jan Seelen"
+     },
+     {
+      "v": 1,
+      "s": [
+       6,
+       1
+      ]
+     },
+     {
+      "v": 1,
+      "s": [
+       7,
+       1
+      ]
+     }
+    ]
+   },
+   "bronnen": [
+    {
+     "naam": "boek, Van gijs to mikan"
+    }
+   ],
+   "wijzigingen": [
+    "w0003"
+   ],
+   "op": "2026-12-07T14:53"
+  },
+  "1976-08-29|De Graafschap": {
+   "velden": {
+    "lu": [
+     {
+      "id": "eddy-sobczak",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "huub-vercoulen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U74"
+     },
+     {
+      "id": "rob-monnee",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "kurt-rettkowski",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "gerrit-kramer",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "piet-pala",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "marinus-van-dinter",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "albert-van-der-weide",
+      "basis": 1,
+      "goals": 1,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "stefan-kurcinac",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "mikan-jovanovic",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "ger-van-rosmalen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U64"
+     },
+     {
+      "id": "joop-de-klerk",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I74"
+     },
+     {
+      "id": "gerrie-de-jonge",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I64"
+     }
+    ]
+   },
+   "bronnen": [
+    {
+     "naam": "van gijs tot mikan, boek"
+    }
+   ],
+   "wijzigingen": [
+    "w0005"
+   ],
+   "op": "2026-12-07T17:11"
+  },
+  "1976-10-03|Ajax": {
+   "velden": {
+    "lu": [
+     {
+      "id": "hennie-ardesch",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "huub-vercoulen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U78"
+     },
+     {
+      "id": "rob-monnee",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "kurt-rettkowski",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "gerrit-kramer",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "piet-pala",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "jos-klingen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "marinus-van-dinter",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "albert-van-der-weide",
+      "basis": 1,
+      "goals": 0,
+      "geel": 1,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "stefan-kurcinac",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U62"
+     },
+     {
+      "id": "mikan-jovanovic",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "jan-verbong",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I62"
+     },
+     {
+      "id": "ger-van-rosmalen",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I78"
+     }
+    ]
+   },
+   "bronnen": [
+    {
+     "naam": "Van gijs tot mikan"
+    }
+   ],
+   "wijzigingen": [
+    "w0006"
+   ],
+   "op": "2026-12-07T17:15"
+  },
+  "1976-11-07|FC Utrecht": {
+   "velden": {
+    "lu": [
+     {
+      "id": "hennie-ardesch",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "huub-vercoulen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U38"
+     },
+     {
+      "id": "jacques-hermans",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "rob-monnee",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "marinus-van-dinter",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "piet-pala",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "kurt-rettkowski",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "albert-van-der-weide",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "stefan-kurcinac",
+      "basis": 1,
+      "goals": 1,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "mikan-jovanovic",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "gerrie-de-jonge",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U78"
+     },
+     {
+      "id": "joop-de-klerk",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I38"
+     },
+     {
+      "id": "jan-verbong",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I78"
+     }
+    ]
+   },
+   "bronnen": [
+    {
+     "naam": "van gijs tot mikan"
+    }
+   ],
+   "wijzigingen": [
+    "w0007"
+   ],
+   "op": "2026-12-07T17:29"
+  },
+  "1976-11-21|ADO Den Haag": {
+   "velden": {
+    "lu": [
+     {
+      "id": "jochen-vieten",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "marinus-van-dinter",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U72"
+     },
+     {
+      "id": "rob-monnee",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "kurt-rettkowski",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "ger-van-rosmalen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 1,
+      "rood": 0,
+      "wissel": "U76"
+     },
+     {
+      "id": "piet-pala",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 1,
+      "wissel": ""
+     },
+     {
+      "id": "dick-advocaat",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "albert-van-der-weide",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "jan-verbong",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "mikan-jovanovic",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "gerrie-de-jonge",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "henri-brunenberg",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I72"
+     },
+     {
+      "id": "harrie-schreurs",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I76"
+     }
+    ]
+   },
+   "bronnen": [
+    {
+     "naam": "Van gijs tot mikan"
+    }
+   ],
+   "wijzigingen": [
+    "w0008"
+   ],
+   "op": "2026-12-07T17:32"
+  },
+  "1982-05-20|FC Volendam": {
+   "velden": {
+    "a": 1400
+   },
+   "bronnen": [
+    {
+     "naam": "beheerder (geen bron opgegeven)"
+    }
+   ],
+   "wijzigingen": [
+    "w0009"
+   ],
+   "op": "2026-12-07T19:13"
+  },
+  "1972-01-16|PEC Zwolle": {
+   "velden": {
+    "stadion": "De Kraal, Venlo",
+    "note": "De laatse thuiswedstrijd in stadion de Kraal"
+   },
+   "bronnen": [
+    {
+     "naam": "Venlose Katernen 27, Boek"
+    }
+   ],
+   "wijzigingen": [
+    "w0010"
+   ],
+   "op": "2026-12-08T14:30"
+  },
+  "1972-01-09|MVV Maastricht": {
+   "velden": {
+    "stadion": "De Kraal, Venlo"
+   },
+   "bronnen": [
+    {
+     "naam": "beheerder (geen bron opgegeven)"
+    }
+   ],
+   "wijzigingen": [
+    "w0011"
+   ],
+   "op": "2026-12-08T14:30"
+  }
+ },
+ "nieuwe_wedstrijden": {},
+ "personen": {
+  "josef-horesj": {
+   "velden": {
+    "gp": "Wenen"
+   },
+   "bronnen": [
+    {
+     "naam": "wikipedia"
+    }
+   ],
+   "wijzigingen": [
+    "w0004"
+   ],
+   "op": "2026-12-07T15:00"
+  }
+ },
+ "nieuwe_personen": {},
+ "selecties": {}
+}

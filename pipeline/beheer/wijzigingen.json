@@ -1,5 +1,5 @@
 {
- "_uitleg": "Wachtrij uit het beheerscherm (beheer/beheer.html). Elke wijziging: id, type (wedstrijd | persoon | nieuwe_persoon), doel (wedstrijd-ID = datum[-2], of persoons-ID), velden (veldnamen zoals in data.json, zie docs/DATAMODEL.md), correctie (vrije tekst), bronnen [{naam, url}], door, op, status (nieuw | verwerkt | afgewezen), reactie. De datachat verwerkt 'nieuw' in de bronbestanden, controleert de telregels en zet status + reactie. Zie beheer/LEESMIJ.md.",
+ "_uitleg": "Wachtrij uit het beheerscherm (beheer/beheer.html). Elke wijziging: id, type (wedstrijd | persoon | nieuwe_persoon), doel (wedstrijd-ID = datum[-2], of persoons-ID), velden (veldnamen zoals in data.json, zie docs/DATAMODEL.md), correctie (vrije tekst), bronnen [{naam, url}], door, op, status (nieuw | verwerkt | afgewezen), reactie. Items met status 'nieuw' worden automatisch verwerkt door pipeline/verwerk_wachtrij.py (workflow beheer-bouwen.yml) naar pipeline/beheer/beheer_data.json; die laag wint bij de bouw van alle andere bronnen (besluit Dave 10-12-2026). Het script zet status (verwerkt | afgewezen), reactie en verwerkt_op. Zie beheer/LEESMIJ.md.",
  "wijzigingen": [
   {
    "id": "w0001",
@@ -141,7 +141,9 @@
    ],
    "door": "Dave",
    "op": "2026-12-07T14:53",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "reactie": "Automatisch verwerkt op 10-12-2026 17:18 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-10T17:18"
   },
   {
    "id": "w0004",
@@ -161,7 +163,9 @@
    ],
    "door": "Dave",
    "op": "2026-12-07T15:00",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "reactie": "Automatisch verwerkt op 10-12-2026 17:18 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-10T17:18"
   },
   {
    "id": "w0005",
@@ -292,7 +296,9 @@
    ],
    "door": "Dave",
    "op": "2026-12-07T17:11",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "reactie": "Automatisch verwerkt op 10-12-2026 17:18 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-10T17:18"
   },
   {
    "id": "w0006",
@@ -423,7 +429,9 @@
    ],
    "door": "Dave",
    "op": "2026-12-07T17:15",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "reactie": "Automatisch verwerkt op 10-12-2026 17:18 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-10T17:18"
   },
   {
    "id": "w0007",
@@ -551,7 +559,9 @@
    ],
    "door": "Dave",
    "op": "2026-12-07T17:29",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "reactie": "Automatisch verwerkt op 10-12-2026 17:18 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-10T17:18"
   },
   {
    "id": "w0008",
@@ -679,7 +689,9 @@
    ],
    "door": "Dave",
    "op": "2026-12-07T17:32",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "reactie": "Automatisch verwerkt op 10-12-2026 17:18 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-10T17:18"
   },
   {
    "id": "w0009",
@@ -699,7 +711,9 @@
    ],
    "door": "Dave",
    "op": "2026-12-07T19:13",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "reactie": "Automatisch verwerkt op 10-12-2026 17:18 (beheer_data.json); staat na de bouw op de site. Er stond geen bron bij: vul die nog aan als je hem hebt.",
+   "verwerkt_op": "2026-12-10T17:18"
   },
   {
    "id": "w0010",
@@ -721,7 +735,9 @@
    ],
    "door": "Dave",
    "op": "2026-12-08T14:30",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "reactie": "Automatisch verwerkt op 10-12-2026 17:18 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-10T17:18"
   },
   {
    "id": "w0011",
@@ -741,7 +757,9 @@
    ],
    "door": "Dave",
    "op": "2026-12-08T14:30",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "reactie": "Automatisch verwerkt op 10-12-2026 17:18 (beheer_data.json); staat na de bouw op de site. Er stond geen bron bij: vul die nog aan als je hem hebt.",
+   "verwerkt_op": "2026-12-10T17:18"
   }
  ]
 }

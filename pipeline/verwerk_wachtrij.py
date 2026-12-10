@@ -1,0 +1,204 @@
+"""Wachtrij uit het beheerscherm automatisch verwerken (chat C; besluit Dave 10-12-2026).
+
+Leest pipeline/beheer/wijzigingen.json (items met status 'nieuw'), controleert elk item en zet het
+in pipeline/beheer/beheer_data.json. Daarna:
+  goedgekeurd → status 'verwerkt', reactie "Automatisch verwerkt …"
+  fout        → status 'afgewezen', reactie met de reden (Dave ziet die in het tabblad Wachtrij)
+build_data.py past beheer_data.json als laatste laag toe (beheer_laag.py): Daves invoer wint.
+
+Draaien vanuit pipeline/ vóór build_data.py:  python3 verwerk_wachtrij.py
+Formaat van de wachtrij: beheer/LEESMIJ.md. Formaat van beheer_data.json: docs/DATAMODEL.md (Beheerlaag).
+"""
+import json, os, re, sys
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+WACHTRIJ = os.path.join(HERE, 'beheer', 'wijzigingen.json')
+LAAG = os.path.join(HERE, 'beheer', 'beheer_data.json')
+DATA = os.path.join(HERE, '..', 'site', 'data.json')
+REG = os.path.join(HERE, 'personen_ids.tsv')
+
+WEDSTRIJDVELDEN = {'a', 'rf', 'tr', 't', 'ht', 'stadion', 'rd', 'note', 'ev', 'cd', 'lu', 'gf', 'ga', 'bronnen_weg'}
+NIEUWE_WEDSTRIJD_VERPLICHT = {'d', 'c', 'h', 'o', 'gf', 'ga'}
+PERSOONSVELDEN = {'n', 'fn', 'b', 'gp', 'dd', 'dp', 'pos', 'l'}
+ROLLEN = {'speler', 'trainer', 'voorzitter', 'bestuur', 'overig'}
+WISSEL = re.compile(r'^([IU](\d+(\+\d+)?)?)(/[IU](\d+(\+\d+)?)?)?$')
+DATUM = re.compile(r'^\d{4}(-\d{2}(-\d{2})?)?$')
+TYPES = {'C', 'B', 'P', 'E', 'V', 'O', 'X'}
+ZONDER_BRON = 'beheerder (geen bron opgegeven)'
+
+LEEG_LAAG = {
+    '_uitleg': ['Beheerlaag: alles wat Dave via beheer/beheer.html invoert, automatisch overgezet door verwerk_wachtrij.py.',
+                'build_data.py past dit als laatste laag toe (beheer_laag.py): Daves invoer wint van alle andere bronnen (besluit 10-12-2026).',
+                'Niet met de hand bewerken behalve om een fout te herstellen; schema in docs/DATAMODEL.md (Beheerlaag).',
+                'Sleutel wedstrijden: "datum|tegenstander" (zoals in data.json). Personen: persoons-ID. Selecties: seizoen.'],
+    'wedstrijden': {}, 'nieuwe_wedstrijden': {}, 'personen': {}, 'nieuwe_personen': {}, 'selecties': {}}
+
+
+class Afgewezen(Exception):
+    pass
+
+
+def lees(pad, standaard=None):
+    if not os.path.exists(pad): return standaard
+    return json.load(open(pad, encoding='utf-8'))
+
+
+def schrijf(pad, obj):
+    # zelfde formaat als het beheerscherm (json.dump(..., ensure_ascii=False, indent=1))
+    with open(pad, 'w', encoding='utf-8') as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+
+
+def wedstrijd_ids(M):
+    """Zelfde regel als build_stats.wedstrijd_ids: datum, en bij meer duels op één dag datum-2, -3, …"""
+    tel, out = {}, []
+    for m in M:
+        tel[m['d']] = tel.get(m['d'], 0) + 1
+        out.append(m['d'] if tel[m['d']] == 1 else f"{m['d']}-{tel[m['d']]}")
+    return out
+
+
+def main():
+    rij = lees(WACHTRIJ)
+    if not rij: print('geen wachtrij'); return
+    nieuw = [w for w in rij['wijzigingen'] if w.get('status') == 'nieuw']
+    if not nieuw: print('wachtrij: niets nieuw'); return
+    laag = lees(LAAG) or json.loads(json.dumps(LEEG_LAAG))
+    for k, v in LEEG_LAAG.items(): laag.setdefault(k, json.loads(json.dumps(v)))
+    d = lees(DATA)
+    M = d['matches']
+    per_wid = dict(zip(wedstrijd_ids(M), M))
+    bestaand_dko = {f"{m['d']}|{m['o']}" for m in M}
+    ids_reg = set()
+    for regel in open(REG, encoding='utf-8'):
+        if regel.startswith('#') or not regel.strip(): continue
+        ids_reg.add(regel.split('\t')[0].strip())
+    spelers = {p['id'] for p in d['players']}
+    personen = spelers | {s['id'] for s in d['staff']} | ids_reg | set(laag['nieuwe_personen'])
+    spelers_nu = spelers | {k for k, v in laag['nieuwe_personen'].items() if v['velden'].get('rol') == 'speler'}
+    nu = datetime.now(ZoneInfo('Europe/Amsterdam'))
+
+    def bronnen_van(w):
+        b = [x for x in (w.get('bronnen') or []) if re.search(r'[A-Za-z0-9]', x.get('naam') or '')]   # '-' of "'" telt niet als bron
+        # Geen bron: toch verwerken (Daves invoer wint), met een vaste bronvermelding en een waarschuwing
+        return b or [{'naam': ZONDER_BRON}]
+
+    def check_persoon_id(pid, wat):
+        if pid not in personen: raise Afgewezen(f'{wat}: onbekende persoon "{pid}"')
+
+    def check_lijsten(v, gf, ga):
+        def wat(e, soort): return f"{soort} {e['m']}'" if e.get('m') else f"{soort} {'-'.join(map(str, e.get('s') or []))}".strip()
+        for e in v.get('ev') or []:          # doelpuntenmaker of minuut onbekend mag (geen id/p, geen m)
+            if e.get('v') not in (0, 1): raise Afgewezen(f"{wat(e, 'doelpunt')}: v moet 0 of 1 zijn")
+            if e.get('id') and (e['v'] == 1 or e.get('f') == 'ed'): check_persoon_id(e['id'], wat(e, 'doelpunt'))
+            if e.get('f') not in (None, '', 'pen', 'ed'): raise Afgewezen(f"{wat(e, 'doelpunt')}: onbekende soort {e['f']}")
+        if v.get('ev') is not None and gf is not None and ga is not None:
+            v1 = sum(1 for e in v['ev'] if e['v'] == 1); v0 = sum(1 for e in v['ev'] if e['v'] == 0)
+            if (v1, v0) != (gf, ga):
+                raise Afgewezen(f'de doelpunten ({v1} voor VVV, {v0} tegen) passen niet bij de uitslag ({gf}-{ga} voor VVV-tegen)')
+        for k in v.get('cd') or []:
+            if k.get('k') not in ('y', 'yr', 'r'): raise Afgewezen(f"{wat(k, 'kaart')}: soort moet y, yr of r zijn")
+            if not (k.get('id') or k.get('p')): raise Afgewezen(f"{wat(k, 'kaart')}: geen speler")
+            if k.get('id') and k.get('v') == 1: check_persoon_id(k['id'], wat(k, 'kaart'))
+        gezien = set()
+        for l in v.get('lu') or []:
+            if not l.get('id'): raise Afgewezen('opstelling: een regel zonder speler')
+            if l['id'] not in spelers_nu: raise Afgewezen(f"opstelling: \"{l['id']}\" is geen bekende VVV-speler")
+            if l['id'] in gezien: raise Afgewezen(f"opstelling: {l['id']} staat er twee keer in")
+            gezien.add(l['id'])
+            if l.get('basis') not in (0, 1, True, False): raise Afgewezen(f"opstelling {l['id']}: basis moet 0 of 1 zijn")
+            if l.get('wissel') and not WISSEL.match(str(l['wissel'])):
+                raise Afgewezen(f"opstelling {l['id']}: wisselcode \"{l['wissel']}\" klopt niet (bijv. U62, I62, I30/U75)")
+
+    def samenvoegen(doel, w, velden, bronnen):
+        doel.setdefault('velden', {}).update(velden)          # latere wijziging van hetzelfde veld wint
+        lijst = doel.setdefault('bronnen', [])
+        for b in bronnen:
+            if not any(x['naam'] == b['naam'] for x in lijst): lijst.append({k: b[k] for k in ('naam', 'url') if b.get(k)})
+        doel.setdefault('wijzigingen', []).append(w['id'])
+        doel['op'] = w.get('op') or nu.strftime('%Y-%m-%dT%H:%M')
+
+    verwerkt = afgewezen = 0
+    for w in nieuw:
+        try:
+            typ, doel, v = w.get('type'), w.get('doel'), dict(w.get('velden') or {})
+            bronnen = bronnen_van(w)
+            if typ == 'wedstrijd':
+                m = per_wid.get(doel)
+                if not m: raise Afgewezen(f'wedstrijd {doel} bestaat niet (meer)')
+                onbekend = set(v) - WEDSTRIJDVELDEN - {'geen_selectielijst'}
+                if onbekend: raise Afgewezen(f"onbekende velden: {', '.join(sorted(onbekend))}")
+                sleutel = f"{m['d']}|{m['o']}"
+                eerder = laag['wedstrijden'].get(sleutel, {}).get('velden', {})
+                gf = v.get('gf', eerder.get('gf', m.get('gf'))); ga = v.get('ga', eerder.get('ga', m.get('ga')))
+                check_lijsten(v, gf, ga)
+                samenvoegen(laag['wedstrijden'].setdefault(sleutel, {}), w, v, bronnen)
+            elif typ == 'nieuwe_wedstrijd':
+                mis = NIEUWE_WEDSTRIJD_VERPLICHT - set(k for k in v if v[k] not in (None, ''))
+                if mis: raise Afgewezen(f"nieuwe wedstrijd mist: {', '.join(sorted(mis))}")
+                if not DATUM.match(v['d']) or len(v['d']) != 10: raise Afgewezen(f"datum {v['d']} klopt niet (JJJJ-MM-DD)")
+                if v['c'] not in TYPES: raise Afgewezen(f"onbekend wedstrijdtype {v['c']}")
+                sleutel = f"{v['d']}|{v['o']}"
+                if sleutel in bestaand_dko and sleutel not in laag['nieuwe_wedstrijden']:
+                    raise Afgewezen(f"deze wedstrijd ({v['d']} tegen {v['o']}) bestaat al; wijzig hem in plaats van hem nieuw in te voeren")
+                check_lijsten(v, v['gf'], v['ga'])
+                samenvoegen(laag['nieuwe_wedstrijden'].setdefault(sleutel, {}), w, v, bronnen)
+            elif typ == 'persoon':
+                check_persoon_id(doel, 'persoon')
+                onbekend = set(v) - PERSOONSVELDEN
+                if onbekend: raise Afgewezen(f"onbekende velden: {', '.join(sorted(onbekend))}")
+                for k in ('b', 'dd'):
+                    if v.get(k) and not DATUM.match(v[k]): raise Afgewezen(f'datum {v[k]} klopt niet (JJJJ-MM-DD)')
+                samenvoegen(laag['personen'].setdefault(doel, {}), w, v, bronnen)
+            elif typ == 'nieuwe_persoon':
+                if not re.match(r'^[a-z0-9]+(-[a-z0-9]+)*$', doel or ''): raise Afgewezen(f'ID "{doel}" klopt niet (kleine letters en koppeltekens)')
+                if doel in personen and doel not in laag['nieuwe_personen']: raise Afgewezen(f'persoon "{doel}" bestaat al; vul hem aan in plaats van hem nieuw in te voeren')
+                if not v.get('n'): raise Afgewezen('naam (n) ontbreekt')
+                if v.get('rol') not in ROLLEN: raise Afgewezen(f"rol moet een van {', '.join(sorted(ROLLEN))} zijn")
+                samenvoegen(laag['nieuwe_personen'].setdefault(doel, {}), w, v, bronnen)
+                personen.add(doel)
+                if v['rol'] == 'speler': spelers_nu.add(doel)
+            elif typ == 'selectie':
+                if not re.match(r'^\d{4}-\d{4}$', doel or ''): raise Afgewezen(f'seizoen "{doel}" klopt niet (JJJJ-JJJJ)')
+                acties = []
+                for x in v.get('toevoegen') or []:
+                    if x.get('id') not in spelers_nu: raise Afgewezen(f"selectie: \"{x.get('id')}\" is geen bekende speler")
+                    acties.append({'actie': 'toevoegen', **{k: x[k] for k in ('id', 'nr', 'pos') if x.get(k) not in (None,)}})
+                for x in v.get('wijzigen') or []:
+                    check_persoon_id(x.get('id'), 'selectie')
+                    acties.append({'actie': 'wijzigen', **{k: x[k] for k in ('id', 'nr', 'pos', 'vertrokken') if k in x}})
+                for x in v.get('vertrokken') or []:
+                    check_persoon_id(x.get('id'), 'selectie')
+                    acties.append({'actie': 'vertrokken', 'id': x['id'], **({'per': x['per']} if x.get('per') else {})})
+                for x in v.get('weghalen') or []:
+                    pid = x if isinstance(x, str) else x.get('id')
+                    check_persoon_id(pid, 'selectie')
+                    acties.append({'actie': 'weghalen', 'id': pid})
+                if not acties: raise Afgewezen('geen selectiewijziging gevonden')
+                s = laag['selecties'].setdefault(doel, {'acties': []})
+                s['acties'].extend(acties)
+                samenvoegen(s, w, {}, bronnen); s.pop('velden', None)
+            else:
+                raise Afgewezen(f'onbekend type "{typ}"')
+            w['status'] = 'verwerkt'
+            w['reactie'] = f"Automatisch verwerkt op {nu.strftime('%d-%m-%Y %H:%M')} (beheer_data.json); staat na de bouw op de site."
+            if bronnen == [{'naam': ZONDER_BRON}]:
+                w['reactie'] += ' Er stond geen bron bij: vul die nog aan als je hem hebt.'
+            verwerkt += 1
+        except Afgewezen as e:
+            w['status'] = 'afgewezen'
+            w['reactie'] = f'Afgewezen: {e}. Pas het aan en zet het opnieuw in de wachtrij.'
+            afgewezen += 1
+        w['verwerkt_op'] = nu.strftime('%Y-%m-%dT%H:%M')
+    schrijf(LAAG, laag)
+    schrijf(WACHTRIJ, rij)
+    print(f'wachtrij: {verwerkt} verwerkt, {afgewezen} afgewezen')
+    for w in nieuw:
+        print(f"  {w['id']} {w.get('type')} {w.get('doel')}: {w['status']} – {w['reactie']}")
+
+
+if __name__ == '__main__':
+    main()

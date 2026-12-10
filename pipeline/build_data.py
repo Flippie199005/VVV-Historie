@@ -1539,6 +1539,10 @@ for _s, _nc in sorted(_NC.items()):
         'bronnen': _nc['bronnen'], 'notitie': _nc.get('notitie')}.items() if v is not None}
 print('nacompetitie:', {s: [g['naam'] + ':' + str(len(g['wedstrijden'])) for g in v['groepen']] for s, v in _d['nacompetitie'].items()})
 assert not _ncfout, _ncfout
+# ---------- beheerlaag (pipeline/beheer/beheer_data.json, chat C): Daves invoer uit het beheerscherm wint ----------
+# Als laatste bron toegepast, vóór het aanvullen van trainerseizoenen en selecties (besluit Dave 10-12-2026).
+import beheer_laag
+beheer_laag.toepassen(_d)
 # ---------- trainerseizoenen automatisch aanvullen uit de wedstrijden ----------
 # Staat een trainer bij een officieel duel (veld tr) in een seizoen dat niet in zijn staf-seizoenen staat,
 # dan komt dat seizoen erbij. Zo blijven trainerspagina, seizoenspagina en wedstrijden met elkaar in lijn.

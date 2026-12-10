@@ -39,11 +39,16 @@ records die jij hebt gewijzigd. Wat intussen elders is aangepast (bijvoorbeeld d
 blijft dus staan. De JSON wordt in exact hetzelfde formaat geschreven als `json.dump(..., ensure_ascii=False, indent=1)`,
 zodat Git alleen de echte wijziging laat zien.
 
-Daarna probeert het scherm de workflow `beheer-bouwen.yml` te starten. Zolang die niet bestaat,
-verwerkt de datachat de wijzigingen bij de volgende bouw.
+Daarna start de workflow `beheer-bouwen.yml` (ook vanzelf bij elke opslag). Die verwerkt de wachtrij
+**automatisch** (`pipeline/verwerk_wachtrij.py`, besluit Dave 10-12-2026), bouwt de site opnieuw en publiceert.
+Na een paar minuten staat de wijziging op de site, met alle tellingen. Er komt geen datachat meer aan te pas.
+In het tabblad Wachtrij zie je per item `verwerkt` of `afgewezen`, met de reden.
 
 ## Bronregel
-Wat de beheerder zelf invoert, mag met **één bron** (besluit Dave 07-12-2026). De datachat neemt zulke items over en markeert ze als één bron, zoals bij `een_bron` in de amateurtijd.
+Wat de beheerder zelf invoert, mag met **één bron** (besluit Dave 07-12-2026) en **wint van alle andere bronnen**
+(besluit Dave 10-12-2026). Staat er geen bron bij, dan wordt het item toch verwerkt, met de bron
+"beheerder (geen bron opgegeven)" en een opmerking in de reactie; vul de bron later aan.
+De verwerking staat in `pipeline/beheer/beheer_data.json`; zie `docs/DATAMODEL.md` (Beheerlaag).
 
 ## Formaat van de wachtrij (`pipeline/beheer/wijzigingen.json`)
 
@@ -85,7 +90,7 @@ Wat de beheerder zelf invoert, mag met **één bron** (besluit Dave 07-12-2026).
   - `samenvatting`: leesbare lijst van wat er veranderd is, bedoeld voor de commit en de controle.
   - persoon: `n`, `fn`, `b`, `gp`, `dd`, `dp`, `pos`, `l`
   - nieuwe persoon: dezelfde velden plus `rol` (`speler`, `trainer`, `voorzitter`, `bestuur` of `overig`)
-- `status`: `nieuw` (door het scherm gezet), en daarna door de datachat `verwerkt` of `afgewezen`, met een korte `reactie`.
+- `status`: `nieuw` (door het scherm gezet), en daarna automatisch `verwerkt` of `afgewezen` (door `verwerk_wachtrij.py`), met een korte `reactie` en `verwerkt_op`.
   Het beheerscherm toont status en reactie in het tabblad Wachtrij. Een item met status `nieuw` kan de beheerder intrekken; het verdwijnt dan uit het bestand.
 
 ## Tags bij beelden

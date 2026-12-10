@@ -208,7 +208,7 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
 |---|---|
 | **A** Data-prof | profwedstrijden vanaf 1954: `pipeline/` (bronbestanden, `build_data.py`, `build_controle.py`), `wedstrijd_bronnen.json`, `docs/CONTROLE.md`, `docs/SEIZOENSTATUS.md`, `docs/ONDERZOEK.md` |
 | **B** Data-amateur | amateurtijd vóór 1954 en KNVB najaar 1954: `pipeline/amateur/`, `knvb_najaar1954.json`, `scripts/merge_voetbalarchieven.py` |
-| **C** Schema & automatisering | `docs/DATAMODEL.md`, `docs/UPDATE.md`, `.github/workflows/`, `scripts/check.py`, `fmt`, de regelbestanden (`CLAUDE.md`, `AGENTS.md`, `README.md`), en alle afgeleide waarden: `build_stats.py` → `site/stats.json`, `build_week.py` → `site/week.json` (jubilea, mijlpalen, weetjes), `stadions.py` (stadion per wedstrijd) |
+| **C** Schema & automatisering | `docs/DATAMODEL.md`, `docs/UPDATE.md`, `.github/workflows/`, `scripts/check.py`, `fmt`, de regelbestanden (`CLAUDE.md`, `AGENTS.md`, `README.md`), en alle afgeleide waarden: `build_stats.py` → `site/stats.json`, `build_week.py` → `site/week.json` (jubilea, mijlpalen, weetjes), `stadions.py` (stadion per wedstrijd), de automatische verwerking van het beheerscherm (`verwerk_wachtrij.py`, `beheer_laag.py`, `pipeline/beheer/beheer_data.json`, `beheer-bouwen.yml`) |
 | **D** Frontend site/claude | `site/claude/` |
 | **E** Beeldbank | `pipeline/beelden/`, `build_beelden.py`, `site/foto/`, `site/logos/`, `site/clublogos.json`, R2-inbox, `docs/BEELDEN.md`, `docs/MEDIA.md`, `docs/BEELDBANK-R2.md`, `docs/GEMEENTEARCHIEF.md` |
 | **F** Beheersite | `beheer/`, `pipeline/beheer/` (formaat van de wachtrij) |
@@ -223,9 +223,19 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
   (aantallen duels, W-G-V, doelpunten, minuten, kaarten, gemiddelden, ranglijsten, records,
   reeksen, leeftijden, jubilea, mijlpalen) staan in de scripts. Wordt de data aangevuld, dan komt
   het resultaat zo vanzelf op de site. Een frontend toont, filtert, sorteert en zoekt alleen.
-  Het enige wat een frontend zelf telt, is het aantal rijen in een lijst die de bezoeker zelf
-  gefilterd heeft (bijv. "37 wedstrijden"). Mist een frontend een getal, dan vraagt hij het aan
-  chat C (STATUS.md) en rekent hij het niet zelf uit.
+  Uitzondering (besluit Dave 10-12-2026): bij een lijst die de bezoeker zelf gefilterd of gezocht
+  heeft, mag de frontend de **zichtbare rijen** optellen: het aantal, W-G-V en doelpunten voor en
+  tegen (bijv. "37 wedstrijden, 15-10-12, 52-48"). Dat is optellen wat er op het scherm staat,
+  zonder telregels: welke duels officieel zijn, staat al in de data. Al het andere (ranglijsten,
+  records, gemiddelden, leeftijden, minuten, jubilea) blijft in de scripts. Mist een frontend een
+  getal, dan vraagt hij het aan chat C (STATUS.md) en rekent hij het niet zelf uit.
+- **Invoer uit het beheerscherm wint** (besluit Dave 10-12-2026). Wat Dave in `beheer/beheer.html`
+  invoert, wordt automatisch verwerkt (`pipeline/verwerk_wachtrij.py` → `pipeline/beheer/beheer_data.json`,
+  workflow `beheer-bouwen.yml`) en gaat bij de bouw boven alle andere bronnen, ook boven gegevens met
+  twee bronnen. Eén bron is genoeg. Geen datachat verwerkt de wachtrij nog met de hand. Vindt een
+  datachat een bron die afwijkt van Daves invoer, dan overschrijft hij die niet, maar meldt hij het
+  verschil in STATUS.md; Dave beslist. Welke invoer van Dave afwijkt van de andere bronnen, staat in
+  `pipeline/beheer/overschreven.json` (gegenereerd).
 - Elke chat wijzigt alleen zijn eigen terrein. Heeft hij iets nodig van een ander terrein, dan
   meldt hij dat onder "Klaar voor andere chat" in [`STATUS.md`](STATUS.md). Voor verzoeken van het
   ontwerp aan de data blijft [`VERZOEKEN.md`](VERZOEKEN.md) bestaan.

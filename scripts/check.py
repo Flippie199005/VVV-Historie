@@ -57,6 +57,23 @@ if stats:
         warnings.append(f"{dl['zonder_logo']} van de {dl['tegenstanders_betaald']} tegenstanders in het betaald voetbal hebben geen logo (pipeline/clublogos.json, chat E)")
     if not dl.get("vvv_periodes"):
         warnings.append("VVV-Venlo heeft nog geen logo's per periode (beeldbank, rol clublogo, chat E)")
+
+try:
+    import json as _j, os as _o
+    _lp = _o.path.join(_o.path.dirname(__file__), "..", "pipeline", "beheer", "beheer_data.json")
+    if _o.path.exists(_lp):
+        _laag = _j.load(open(_lp, encoding="utf-8"))
+        _zb = [k for deel in ("wedstrijden", "nieuwe_wedstrijden", "personen", "nieuwe_personen", "selecties")
+               for k, v in _laag.get(deel, {}).items() if any(b.get("naam") == "beheerder (geen bron opgegeven)" for b in v.get("bronnen", []))]
+        if _zb:
+            warnings.append(f"beheerinvoer zonder bron ({len(_zb)}): {', '.join(_zb[:5])}{' …' if len(_zb) > 5 else ''} (bron aanvullen in het beheerscherm)")
+    _wp = _o.path.join(_o.path.dirname(__file__), "..", "pipeline", "beheer", "wijzigingen.json")
+    if _o.path.exists(_wp):
+        _nw = [w["id"] for w in _j.load(open(_wp, encoding="utf-8"))["wijzigingen"] if w.get("status") == "nieuw"]
+        if _nw:
+            warnings.append(f"wachtrij: {len(_nw)} item(s) nog niet verwerkt ({', '.join(_nw[:5])}); dat doet beheer-bouwen.yml")
+except Exception as _e:
+    errors.append(f"beheerlaag niet te lezen: {_e}")
 if week:
     for key in ["peildatum", "jubilea", "mijlpalen", "weetjes", "achterstand"]:
         if key not in week:

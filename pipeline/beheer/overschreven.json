@@ -1,0 +1,40 @@
+{
+ "_uitleg": "Gegenereerd door beheer_laag.py: waar Daves invoer (beheer_data.json) afwijkt van wat de andere bronnen gaven. Daves invoer wint (besluit 10-12-2026). Datachats overschrijven dit niet; twijfel je, meld het in STATUS.md.",
+ "afwijkingen": [
+  {
+   "soort": "wedstrijd",
+   "sleutel": "1976-08-29|De Graafschap",
+   "veld": "lu",
+   "was": "lijst van 13",
+   "nu": "lijst van 13"
+  },
+  {
+   "soort": "wedstrijd",
+   "sleutel": "1976-10-03|Ajax",
+   "veld": "lu",
+   "was": "lijst van 13",
+   "nu": "lijst van 13"
+  },
+  {
+   "soort": "wedstrijd",
+   "sleutel": "1976-11-07|FC Utrecht",
+   "veld": "lu",
+   "was": "lijst van 13",
+   "nu": "lijst van 13"
+  },
+  {
+   "soort": "wedstrijd",
+   "sleutel": "1976-11-21|ADO Den Haag",
+   "veld": "lu",
+   "was": "lijst van 13",
+   "nu": "lijst van 13"
+  },
+  {
+   "soort": "wedstrijd",
+   "sleutel": "1982-05-20|FC Volendam",
+   "veld": "a",
+   "was": 2500,
+   "nu": 1400
+  }
+ ]
+}

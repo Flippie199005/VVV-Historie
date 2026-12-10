@@ -268,3 +268,29 @@ moet werken zolang ze ontbreken.
 | `seizoensinfo` | top-level | `{seizoen: {shirtsponsor, kledingmerk, logo: beeld-ID, tenue: beeld-ID}}` |
 | `van`, `naar` | speler | lijst `[{seizoen, club, soort: "transfer"/"huur"/"jeugd"/"einde loopbaan"}]` |
 
+## Beheerlaag `pipeline/beheer/beheer_data.json` (besluit Dave 10-12-2026)
+Alles wat Dave in `beheer/beheer.html` voor profwedstrijden, selecties en personen invoert, gaat via de
+wachtrij (`pipeline/beheer/wijzigingen.json`, formaat in `beheer/LEESMIJ.md`). `pipeline/verwerk_wachtrij.py`
+zet items met status `nieuw` automatisch over naar deze laag; `build_data.py` past de laag als **laatste**
+toe (`pipeline/beheer_laag.py`), dus Daves invoer wint van alle andere bronnen. De workflow
+`beheer-bouwen.yml` doet beide bij elke opslag uit het beheerscherm.
+
+| Deel | Sleutel | Inhoud |
+|---|---|---|
+| `wedstrijden` | `"datum\|tegenstander"` (zoals in `data.json`, na het gelijktrekken van clubnamen) | `{velden, bronnen[{naam, url?}], wijzigingen[], op}`. `velden` zoals in de wachtrij: `a`, `rf`, `tr`, `t`, `ht`, `stadion`, `rd`, `note`, `gf`, `ga`, `ev`, `cd`, `lu` (met persoons-ID's), `bronnen_weg`. `null` = veld leegmaken. Een latere wijziging van hetzelfde veld overschrijft de eerdere; `ev`, `cd` en `lu` worden als complete lijst vervangen |
+| `nieuwe_wedstrijden` | `"datum\|tegenstander"` | idem, `velden` bevat ook `d`, `c`, `h`, `o`, `gf`, `ga` |
+| `personen` | persoons-ID | `velden`: `n`, `fn`, `b`, `gp`, `dd`, `dp`, `pos`, `l` |
+| `nieuwe_personen` | persoons-ID | `velden` plus `rol` (`speler` → `players`; `trainer`/`voorzitter`/`bestuur`/`overig` → `staff`); de ID komt ook in `personen_ids.tsv` |
+| `selecties` | seizoen | `acties[]` in volgorde: `toevoegen {id, nr?, pos?}` (krijgt `via: "beheer"`), `wijzigen {id, nr?, pos?, vertrokken: false?}`, `vertrokken {id, per?}` (zet `vertrokken` = datum of `true` in de selectieregel), `weghalen {id}`. Geldt ook voor `squad` als het het huidige seizoen is |
+
+Gevolgen in `data.json`: een veld uit de laag krijgt `src[veld] = "beheer"`; de bronnen komen in `bronnenlijst`
+met `beheer: true`; een nieuwe wedstrijd krijgt `src.beheer = "nieuw"`. Zonder bron verwerkt het script het
+item toch, met de bron `beheerder (geen bron opgegeven)`; `check.py` waarschuwt daarvoor.
+
+**Controle en afwijzing** (status `afgewezen` + reden in de wachtrij): onbekende wedstrijd of persoon, onbekende
+velden, doelpunten die niet optellen tot de uitslag, een onbekende VVV-speler in de opstelling of dubbel,
+een ongeldige wisselcode, een ongeldige datum of wedstrijdtype, een nieuwe wedstrijd of persoon die al bestaat.
+Een doelpunt zonder speler of minuut mag (onbekend).
+
+`pipeline/beheer/overschreven.json` (gegenereerd): waar Daves invoer afwijkt van wat de andere bronnen gaven
+(`{soort, sleutel, veld, was, nu}`). Datachats overschrijven dit niet; twijfel → melden in STATUS.md.

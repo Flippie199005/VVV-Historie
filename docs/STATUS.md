@@ -226,6 +226,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (o.a. 1958-59: 41 duels 20-10-11, 111-71; Frans Swinkels 31.996 minuten). `stats.json` is nu
   3,2 MB (347 kB gecomprimeerd).
 
+- **Beheerscherm automatisch verwerkt** (10-12-2026, besluit Dave: zijn invoer wint): de wachtrij
+  gaat bij elke opslag via `beheer-bouwen.yml` door `verwerk_wachtrij.py` naar
+  `pipeline/beheer/beheer_data.json`; `build_data.py` past die laag als laatste toe (`beheer_laag.py`).
+  Afgewezen items krijgen een reden. De 9 wachtende items zijn verwerkt (w0003–w0011); w0009 en
+  w0011 hadden geen bron (`check.py` waarschuwt). Afwijkingen van andere bronnen staan in
+  `pipeline/beheer/overschreven.json`. De workflow probeert het bij een gelijktijdige push tot 3 keer.
+- **Uitzondering filterlijsten** (besluit Dave 10-12-2026): een frontend mag bij een door de bezoeker
+  gefilterde lijst de zichtbare rijen optellen (aantal, W-G-V, doelpunten). In AFSPRAKEN.
+
 **Openstaand**
 - Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
@@ -234,6 +243,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **A en B – wachtrij:** de wachtrij van het beheerscherm wordt niet meer met de hand verwerkt; dat
+  gebeurt automatisch. Daves invoer wint van alle andere bronnen. Vind je een afwijkende bron,
+  overschrijf het dan niet maar meld het hier (zie `pipeline/beheer/overschreven.json`).
+  `personen_extra.json` blijft bestaan voor jullie eigen aanvullingen met twee bronnen.
+- **A – let op bij een volledige bouw:** draai altijd eerst `build.py` en dan `build_data.py` (zoals
+  UPDATE.md en de workflow doen); `build_data.py` alleen geeft een foutmelding over het duel van
+  8-12-2026.
+- **D – filterlijsten:** bij een door de bezoeker gefilterde lijst mag je de zichtbare rijen optellen
+  (aantal, W-G-V, doelpunten voor en tegen); zie AFSPRAKEN.
+- **F – beheerscherm:** `LEESMIJ.md` is bijgewerkt (automatische verwerking, bronregel). In het scherm
+  zelf hoeft niets te veranderen; de tekst "de datachat verwerkt…" kan, als die er staat, worden
+  vervangen door "wordt automatisch verwerkt".
 - **D – geen tellingen meer in `site/claude/`:** verzoek 16 in VERZOEKEN.md (welk veld vervangt
   welke functie). Let op: de frontend telde ook amateurduels en type `O` mee als officieel; de
   scriptcijfers volgen de telregels, dus sommige getallen veranderen een beetje.
@@ -376,7 +397,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Openstaand**
 - Het scherm moet de workflow `beheer-bouwen.yml` starten. Volgens `LEESMIJ.md` bestond die nog
-  niet, maar het bestand staat nu in `.github/workflows/`. Nagaan of starten werkt.
+  niet, maar het bestand staat nu in `.github/workflows/`. Nagaan of starten werkt. (C, 10-12-2026: de
+  workflow start ook vanzelf bij elke push van `wijzigingen.json`.)
 
 **Klaar voor andere chat**
 - —
