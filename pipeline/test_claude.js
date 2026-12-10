@@ -93,6 +93,8 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    sel.value='a:C';sel.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(10);ok(nw.document.querySelectorAll('#mf-res tbody tr').length===Math.min(300,DD.matches.filter(m=>m.tp==='A'&&m.c==='C').length),'filter amateurcompetitie');
    sel.value='';sel.dispatchEvent(new nw.Event('change',{bubbles:true}));const q=nw.document.querySelector('#mf input[type=search]');for(const [s,n2] of [['LVB wisselbeker',4],['zilveren bal',4]]){q.value=s;q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);ok(nw.document.querySelectorAll('#mf-res tbody tr').length===n2,'zoeken "'+s+'": '+nw.document.querySelectorAll('#mf-res tbody tr').length)}
    q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5)}
+  // BUILD in index.html moet mee veranderen met assets/ (anders houden browsers een oude versie)
+  {const {execSync}=require('child_process');try{const last=s=>execSync('git -C "'+ROOT+'" log -1 --format=%ct -- '+s).toString().trim();const a=+last('site/claude/assets'),i=+execSync('git -C "'+ROOT+'" log -1 --format=%ct -G"var BUILD" -- site/claude/index.html').toString().trim();const dirty=execSync('git -C "'+ROOT+'" status --porcelain site/claude/assets').toString().trim();const bdirty=/var BUILD/.test(execSync('git -C "'+ROOT+'" diff site/claude/index.html').toString());ok((!dirty||bdirty)&&(a<=i||bdirty),'BUILD in site/claude/index.html verhogen na wijziging in assets/')}catch(e){}}
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);
