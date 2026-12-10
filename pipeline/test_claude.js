@@ -87,6 +87,12 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   {const BJ2=JSON.parse(files['beelden.json']);const want=o=>{const ws=new Set(DD.matches.filter(m=>m.o===o).map(m=>m.d));return BJ2.beelden.filter(b=>b.soort!=='logo'&&(b.koppelingen||[]).some(k=>(k.type==='wedstrijd'&&ws.has(String(k.id).slice(0,10)))||(k.type==='club'&&k.id===o))).length};
    for(const o of ['Ajax','FC Barcelona']){await go(nw,'#/club/'+encodeURIComponent(o));const g=[...nw.document.querySelectorAll('#main .sec')].pop();const n2=g&&/Beeld/.test(g.querySelector('h2').textContent)?g.querySelectorAll('figure').length:0;ok(n2===want(o),'beelden bij '+o+': '+n2+' (verwacht '+want(o)+')')}
    const vo=WK.volgende_wedstrijd&&WK.volgende_wedstrijd.o;if(vo){await go(nw,'#/');const sec=[...nw.document.querySelectorAll('.ux-band h2')].find(h=>/Eerder tegen/.test(h.textContent));ok(want(vo)?!!sec:!sec,'ontdek: beelden van de volgende tegenstander ('+vo+', '+want(vo)+')')}}
+  // wedstrijden: zoeken op toernooi en soort per tijdperk
+  await go(nw,'#/wedstrijden');{const sel=nw.document.querySelector('#mf-c');const vals=[...sel.options].map(o=>o.value);ok(vals.includes('t:Zilveren Bal')&&vals.includes('t:LVB-wisselschild')&&vals.includes('a:C')&&vals.includes('a:V'),'soortfilter: toernooien en amateursoorten');
+   sel.value='t:Zilveren Bal';sel.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(10);ok(nw.document.querySelectorAll('#mf-res tbody tr').length===4,'filter Zilveren Bal: 4 duels');
+   sel.value='a:C';sel.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(10);ok(nw.document.querySelectorAll('#mf-res tbody tr').length===Math.min(300,DD.matches.filter(m=>m.tp==='A'&&m.c==='C').length),'filter amateurcompetitie');
+   sel.value='';sel.dispatchEvent(new nw.Event('change',{bubbles:true}));const q=nw.document.querySelector('#mf input[type=search]');for(const [s,n2] of [['LVB wisselbeker',4],['zilveren bal',4]]){q.value=s;q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);ok(nw.document.querySelectorAll('#mf-res tbody tr').length===n2,'zoeken "'+s+'": '+nw.document.querySelectorAll('#mf-res tbody tr').length)}
+   q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5)}
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);
