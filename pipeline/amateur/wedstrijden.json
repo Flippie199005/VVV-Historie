@@ -2166,6 +2166,84 @@
   },
   {
    "seizoen": "1913-1914",
+   "tp": "A",
+   "d": "1913-08-24",
+   "c": "V",
+   "soort": "toernooi",
+   "toernooi": "Zilveren Beker NBLO (Venlo)",
+   "competitie": "Zilveren Beker NBLO (Venlo)",
+   "h": 1,
+   "o": "Alemannia Aachen",
+   "plaats": "Venlo",
+   "gf": 0,
+   "ga": 3,
+   "ht": "0-2",
+   "rf": "Mekel",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      3
+     ]
+    }
+   ],
+   "spelers": [
+    "v. Dijck"
+   ],
+   "spelers_notitie": "Alleen doelman Van Dijck wordt in het verslag genoemd. Vooraf aangekondigde opstelling (NVC 23-8-1913): Van Dijck; L. v. Gasselt, Faessen; H. v. Gasselt, Veith, M. v. Gasselt; v. Oijen, Breuers, Vullings, Dielen, Paes.",
+   "note": "Eerste ronde van het toernooi om de zilveren beker van de afdeling Venlo van de Bond voor Lichamelijke Opvoeding (NBLO), aan De Kraal, met ca. 1500 toeschouwers. Standard Luik won het toernooi (na loting tegen M.-Gladbach, 1-1 na verlenging; finale tegen Alemannia 2-1). Scheidsrechter Mekel (arts te Utrecht).",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-08-16",
+     "rubriek": "bekerwedstrijden V.V.V.: loting",
+     "delpher": "MMGAVL01:000032468:mpeg21:a0019",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-08-23",
+     "rubriek": "De bekerwedstrijden (programma en opstelling)",
+     "delpher": "MMGAVL01:000032474:mpeg21:a0014",
+     "velden": [
+      "aankondiging",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-08-26",
+     "rubriek": "Standard wint den zilveren beker (verslag)",
+     "delpher": "MMGAVL01:000032476:mpeg21:a0012",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1913-1914",
    "competitie": "KNVB-beker",
    "tp": "A",
    "c": "B",
@@ -2178,9 +2256,80 @@
     {
      "naam": "voetbalarchieven.nl – KNVB-beker 1913-1914",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1913-1914/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-09-16",
+     "rubriek": "Haarlem—V.V.V. 11—0",
+     "delpher": "MMGAVL01:000032493:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Officieele Mededeelingen van den Nederlandschen Voetbalbond",
+     "datum": "1913-09-16",
+     "rubriek": "uitslagen bekerwedstrijden 3e ronde (met scheidsrechter)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=MMNA12:164730038:00005",
+     "velden": [
+      "uitslag",
+      "scheidsrechter"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Haarlem",
+   "ht": "4-0",
+   "rf": "W. Rauch Czn.",
+   "note": "Bekerduel in Haarlem tegen de Westelijke eersteklasser, die onder leiding van een Engelse trainer stond. Na rust speelde Vullinghs geblesseerd op halve kracht."
+  },
+  {
+   "seizoen": "1913-1914",
+   "tp": "A",
+   "d": "1913-09-28",
+   "c": "V",
+   "h": 1,
+   "o": "Quick (Nijmegen)",
+   "plaats": "Venlo",
+   "gf": 0,
+   "ga": 8,
+   "rf": "Edelhausen",
+   "note": "Liefdadigheidswedstrijd (onafhankelijkheidswedstrijden van de NVB): de opbrengst ging naar het Oranje-Nassau-Oord en het consultatiebureau voor drankzuchtigen in Venlo. VVV speelde met vijf invallers tijdens de kermis; weinig publiek (recette ruim f 30). Scheidsrechter Edelhausen volgens de aankondiging.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-09-27",
+     "rubriek": "Liefdadigheidswedstrijd V.V.V. I — Quick I Nijmegen (aankondiging)",
+     "delpher": "MMGAVL01:000032500:mpeg21:a0006",
+     "velden": [
+      "aankondiging",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-09-30",
+     "rubriek": "Liefdadigheidswedstrijden: V.V.V.—Quick 0—8",
+     "delpher": "MMGAVL01:000032504:mpeg21:a0006",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Officieele Mededeelingen van den Nederlandschen Voetbalbond",
+     "datum": "1913-10-07",
+     "rubriek": "opbrengst liefdadigheidswedstrijden: Venlo, V.V.V.—Quick Nijmegen",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=MMNA12:164730041:00008",
+     "velden": [
+      "bevestiging"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
   },
   {
    "seizoen": "1913-1914",
@@ -2196,9 +2345,53 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1913-1914",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1913-1914/"
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1913-10-13",
+     "rubriek": "Willem II (verslag V.V.V.—Willem II 0—6)",
+     "delpher": "ddd:010222730:mpeg21:a0034",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpuntenmakers tegenstander"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-10-14",
+     "rubriek": "V.V.V.—Willem II (verslag)",
+     "delpher": "MMGAVL01:000032516:mpeg21:a0012",
+     "velden": [
+      "uitslag",
+      "opstelling (deels)",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Officieele Mededeelingen van den Nederlandschen Voetbalbond",
+     "datum": "1913-10-14",
+     "rubriek": "uitslagen Zuidelijke 1e klasse (met scheidsrechter)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=MMNA12:164730042:00002",
+     "velden": [
+      "uitslag",
+      "scheidsrechter"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Venlo",
+   "ht": "0-0",
+   "rf": "A. van Weenen",
+   "spelers": [
+    "v. Dijck",
+    "L. van Gasselt",
+    "Faessen",
+    "M. van Gasselt",
+    "Vullinghs"
+   ],
+   "spelers_notitie": "Onvolledig: alleen de spelers die het verslag noemt. VVV miste H. v. Gasselt, Veith en A. Vullings; F. Vullings speelde spil.",
+   "note": "Eerste competitieduel van VVV in de 1e klasse Zuid, aan De Kraal (de Tilburgse krant schrijft: aan de Kaldenkirchsche weg). Na ruim 50 minuten 0-0; daarna liep Willem II uit tot 0-6. Doelpunten Willem II: de gebroeders Van Son en Mulder elk twee."
   },
   {
    "seizoen": "1913-1914",
@@ -2214,9 +2407,133 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1913-1914",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1913-1914/"
+    },
+    {
+     "naam": "Bredasche Courant",
+     "datum": "1913-10-20",
+     "rubriek": "Velocitas—V.V.V. 8—1 (verslag met opstellingen)",
+     "delpher": "MMSAB04:000339105:mpeg21:a00015",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "scheidsrechter",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1913-10-20",
+     "rubriek": "Breda. Velocitas—V.V.V. 8—1",
+     "delpher": "ddd:010994862:mpeg21:a0083",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Officieele Mededeelingen van den Nederlandschen Voetbalbond",
+     "datum": "1913-10-21",
+     "rubriek": "uitslagen Zuidelijke 1e klasse (met scheidsrechter)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=MMNA12:164730043:00004",
+     "velden": [
+      "uitslag",
+      "scheidsrechter"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Breda",
+   "ht": "4-0",
+   "rf": "E. G. van Bisselick",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "m": "10",
+     "f": "ed",
+     "notitie": "een VVV-achterspeler werkte de bal in eigen doel"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      0
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      0
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      1
+     ],
+     "notitie": "kort na rust, door de rechtsbinnen van VVV"
+    },
+    {
+     "v": 0,
+     "s": [
+      5,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      6,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      7,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      8,
+      1
+     ]
+    }
+   ],
+   "spelers": [
+    "H. Paes",
+    "Faessen",
+    "J. Drost",
+    "Berendsen",
+    "Soetekouw",
+    "L. Kersten",
+    "v. Dijck"
+   ],
+   "spelers_notitie": "Opstelling volgens de Bredasche Courant: Pais, V. Gasselt, Vullings, Faessen, Drost; Berendsen, Vullings, Soetekouw; V. Gasselt, Kerste; V. Dijk. De twee Van Gasselts en de twee Vullinghs staan in genoemd (welke is onzeker). Drost en Kersten zijn J. Drost en L. Kersten uit het reserve-elftal van dit seizoen.",
+   "genoemd": {
+    "VVV": [
+     "V. Gasselt (voorhoede)",
+     "V. Gasselt (achter)",
+     "Vullings (voorhoede)",
+     "Vullings (midden)"
+    ]
+   },
+   "note": "Uitduel tegen de cadetten van Velocitas. Doelpunten Velocitas o.a. Van Bennekom (3), Detiger en Verheijen; de Bredase en Tilburgse krant beschrijven het verloop na rust verschillend. De VVV-goal (4-1) kwam van de rechtsbinnen; wie dat was, noemen de bronnen niet."
   },
   {
    "seizoen": "1913-1914",
@@ -2232,9 +2549,49 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1913-1914",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1913-1914/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-10-25",
+     "rubriek": "V.V.V.—Wilhelmina (aankondiging)",
+     "delpher": "MMGAVL01:000032526:mpeg21:a0009",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-10-28",
+     "rubriek": "V.V.V.—Wilhelmina 0—4 (verslag)",
+     "delpher": "MMGAVL01:000032530:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Officieele Mededeelingen van den Nederlandschen Voetbalbond",
+     "datum": "1913-10-28",
+     "rubriek": "uitslagen Zuidelijke 1e klasse (met scheidsrechter)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=MMNA12:164730044:00003",
+     "velden": [
+      "uitslag",
+      "scheidsrechter"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Venlo",
+   "rf": "C. A. Steur",
+   "spelers": [
+    "H. Paes",
+    "Faessen",
+    "v. Dijck",
+    "L. van Gasselt"
+   ],
+   "spelers_notitie": "Onvolledig: alleen de spelers die het verslag noemt. In de voorhoede speelden \"de beide van Gasselts\" (welke is niet vermeld).",
+   "note": "Aan De Kraal; aanvang half drie. VVV was voor rust vaak de betere ploeg, maar Wilhelmina scoorde twee keer voor en twee keer na rust; het eerste doelpunt na een misser van doelman Van Dijck, het tweede vanuit buitenspel.",
+   "ht": "0-2"
   },
   {
    "seizoen": "1913-1914",
@@ -2250,9 +2607,98 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1913-1914",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1913-1914/"
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1913-11-03",
+     "rubriek": "Den Bosch. Wilhelmina—V.V.V. 4—2",
+     "delpher": "ddd:010994873:mpeg21:a0033",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche Courant",
+     "datum": "1913-11-04",
+     "rubriek": "Wilhelmina—V.V.V. 4—2 (verslag, te Vught)",
+     "delpher": "MMSADB01:000006204:mpeg21:a0032",
+     "velden": [
+      "uitslag",
+      "scoreverloop",
+      "speelplaats",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Officieele Mededeelingen van den Nederlandschen Voetbalbond",
+     "datum": "1913-11-04",
+     "rubriek": "uitslagen Zuidelijke 1e klasse (met scheidsrechter)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=MMNA12:164730045:00003",
+     "velden": [
+      "uitslag",
+      "scheidsrechter"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Vught",
+   "ht": "2-2",
+   "rf": "P. A. Bomer",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "H. Paes",
+     "notitie": "nog geen minuut na de 1-0"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "p": "H. Paes"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      2
+     ]
+    }
+   ],
+   "spelers": [
+    "H. Paes"
+   ],
+   "spelers_notitie": "Alleen de doelpuntenmaker wordt genoemd.",
+   "note": "Uitduel in Vught bij noodweer op een nat veld; Wilhelmina had drie invallers. Doelpunten Wilhelmina: Van der Velden (3) en Quaedvliet. Na rust werden een gelijkmaker van VVV en een vijfde doelpunt van Wilhelmina wegens buitenspel afgekeurd."
   },
   {
    "seizoen": "1913-1914",
@@ -2268,9 +2714,79 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1913-1914",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1913-1914/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-11-22",
+     "rubriek": "V.V.V. I trekt morgen naar Maastricht (aankondiging)",
+     "delpher": "MMGAVL01:000032556:mpeg21:a0040",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-11-25",
+     "rubriek": "M.V.V. I—V.V.V. I 3—1 (verslag)",
+     "delpher": "MMGAVL01:000032557:mpeg21:a0005",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Officieele Mededeelingen van den Nederlandschen Voetbalbond",
+     "datum": "1913-11-25",
+     "rubriek": "uitslagen Zuidelijke 1e klasse (met scheidsrechter)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=MMNA12:164730048:00004",
+     "velden": [
+      "uitslag",
+      "scheidsrechter"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Maastricht",
+   "ht": "1-0",
+   "rf": "G. E. Bouwmeester",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "m": "2"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ]
+    }
+   ],
+   "spelers": [
+    "Faessen",
+    "H. Paes"
+   ],
+   "spelers_notitie": "Onvolledig: alleen de spelers die het verslag noemt. VVV speelde met drie invallers voor M. en C. van Gasselt en A. Vullings.",
+   "note": "Na rust scoorden MVV nog twee keer en VVV één keer; de volgorde van die doelpunten staat niet in het verslag. Paes speelde na rust op halve kracht (blessure uit Limburg–Limburg)."
   },
   {
    "seizoen": "1913-1914",
@@ -2286,9 +2802,55 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1913-1914",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1913-1914/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-12-24",
+     "rubriek": "V.V.V.—M.V.V. 0—2 (verslag)",
+     "delpher": "MMGAVL01:000032578:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "scoreverloop",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Officieele Mededeelingen van den Nederlandschen Voetbalbond",
+     "datum": "1913-12-23",
+     "rubriek": "uitslagen Zuidelijke 1e klasse (met scheidsrechter)",
+     "url": "https://www.delpher.nl/nl/tijdschriften/view?identifier=MMNA12:164730052:00004",
+     "velden": [
+      "uitslag",
+      "scheidsrechter"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Venlo",
+   "rf": "W. Verstappen",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "Van Dijck liet de gladde bal schieten"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ],
+     "f": "p"
+    }
+   ],
+   "spelers": [
+    "v. Dijck"
+   ],
+   "spelers_notitie": "Alleen doelman Van Dijck wordt in het verslag genoemd.",
+   "note": "Aan De Kraal. VVV was in het veld bijna steeds de meerdere, maar het eerste MVV-doelpunt was een fout van Van Dijck en het tweede kwam uit een strafschop."
   },
   {
    "seizoen": "1913-1914",
@@ -2304,9 +2866,59 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1913-1914",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1913-1914/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-01-10",
+     "rubriek": "V.V.V.—Velocitas Breda (aankondiging)",
+     "delpher": "MMGAVL01:000006508:mpeg21:a0005",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-01-13",
+     "rubriek": "V.V.V.—Velocitas 0—1 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000006510:mpeg21:a0033",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "scheidsrechter",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Venlo",
+   "ht": "0-1",
+   "rf": "Hoefnagels",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "na een ongelukkig geplaatste bal van Dielen"
+    }
+   ],
+   "spelers": [
+    "v. Dijck",
+    "L. van Gasselt",
+    "M. van Gasselt",
+    "H. van Gasselt",
+    "Vullinghs",
+    "Berendsen",
+    "Chr. van Gasselt",
+    "Faessen",
+    "Breuers",
+    "Dielen",
+    "H. Paes"
+   ],
+   "spelers_notitie": "Volledige opstelling volgens de Nieuwe Venlosche Courant: Van Dijck; L. v. Gasselt, M. v. Gasselt; H. v. Gasselt, Vullinghs, Berendse; C. v. Gasselt, Faessen, Breuers, Dielen, Paes. \"C. v. Gasselt\" is ingevoerd als Chr. van Gasselt (rechtsbuiten, ook in 1910-11 aanvaller). VVV miste Veith.",
+   "note": "Aan De Kraal tegen de koploper. Na rust was VVV sterker; een doelpunt van Dielen werd wegens buitenspel afgekeurd en Paes schoot tegen de paal. Volgens de krant erkenden de Bredanaars dat VVV een gelijkspel had verdiend."
   },
   {
    "seizoen": "1913-1914",
@@ -2322,9 +2934,44 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1913-1914",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1913-1914/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-02-21",
+     "rubriek": "Willem Twee I—V.V.V. I (aankondiging)",
+     "delpher": "MMGAVL01:000006550:mpeg21:a0012",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1914-02-23",
+     "rubriek": "Willem II—V.V.V. 10—0 (verslag)",
+     "delpher": "ddd:010994964:mpeg21:a0033",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scheidsrechter",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-02-24",
+     "rubriek": "Willem Twee—V.V.V. 10—0",
+     "delpher": "MMGAVL01:000006551:mpeg21:a0013",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Tilburg",
+   "ht": "5-0",
+   "rf": "Steur",
+   "note": "Uitduel in Tilburg op een nat en modderig veld. VVV had vijf invallers (de Tilburgse krant zegt twee); na enkele minuten stond het al 3-0. Vooral de gebroeders Van Son blonken uit. Door deze zege kwam Willem II op gelijke hoogte met Velocitas en werd later kampioen."
   },
   {
    "seizoen": "1913-1914",
@@ -2340,9 +2987,77 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1913-1914",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1913-1914/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-02-28",
+     "rubriek": "V.V.V. I — 't Zesde I (aankondiging, scheidsrechter)",
+     "delpher": "MMGAVL01:000006554:mpeg21:a0008",
+     "velden": [
+      "aankondiging",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-03-03",
+     "rubriek": "V.V.V. speelt tegen 't Zesde gelijk 1—1 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000007665:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "opstelling",
+      "scheidsrechter",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Venlo",
+   "ht": "0-0",
+   "rf": "K. Hoogenberk",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "50",
+     "p": "Dielen",
+     "notitie": "ongeveer vijf minuten na rust"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ]
+    }
+   ],
+   "mp": [
+    {
+     "v": 1,
+     "k": "m",
+     "notitie": "strafschop in het laatste kwartier, nemer niet genoemd"
+    }
+   ],
+   "spelers": [
+    "v. Dijck",
+    "L. van Gasselt",
+    "M. van Gasselt",
+    "Ebus",
+    "Vullinghs",
+    "Berendsen",
+    "Soetekouw",
+    "Faessen",
+    "Breuers",
+    "Dielen",
+    "H. Paes"
+   ],
+   "spelers_notitie": "Volledige opstelling volgens de Nieuwe Venlosche Courant: Van Dijck; L. v. Gasselt, M. v. Gasselt; Ebus, Vullinghs, Berendse; Soetekouw, Faessen, Breuers, Dielen, Paes.",
+   "note": "Eerste ontmoeting ooit met 't Zesde (de Bredase onderofficieren), aan De Kraal. In het laatste kwartier kreeg VVV een strafschop (een Bredase back hield de bal op de lijn met de handen vast), die werd gemist. Eerste punt van VVV in de 1e klasse. Leo van Gasselt en Paes waren de besten op het veld."
   },
   {
    "seizoen": "1913-1914",
@@ -2358,9 +3073,562 @@
     {
      "naam": "voetbalarchieven.nl – 1e Klasse Zuid 1913-1914",
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-1913-1914/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-03-28",
+     "rubriek": "De Venlonaren gaan Zondag naar Breda (aankondiging)",
+     "delpher": "MMGAVL01:000007727:mpeg21:a0009",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1914-03-30",
+     "rubriek": "Breda. 't Zesde—V.V.V. 3—2",
+     "delpher": "ddd:010994994:mpeg21:a0024",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1914-03-31",
+     "rubriek": "Zuidelijke 1e klasse: 't Zesde—V.V.V. 3—2",
+     "delpher": "MMKB23:001209196:mpeg21:a00027",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-03-31",
+     "rubriek": "'t Zesde—V.V.V. 3—2",
+     "delpher": "MMGAVL01:000007738:mpeg21:a0006",
+     "velden": [
+      "uitslag",
+      "doelpuntenmaker",
+      "verslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Breda",
+   "ht": "2-1",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Vink",
+     "notitie": "de linksbinnen van VVV"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "ongeveer tien minuten later"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "m": "75",
+     "notitie": "de rechtsbuiten van VVV, uit een hoekschop; ongeveer een kwartier voor tijd"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "m": "80"
+    }
+   ],
+   "spelers": [
+    "Vink"
+   ],
+   "spelers_notitie": "Alleen de doelpuntenmaker Vink wordt met naam genoemd; VVV speelde met vijf invallers.",
+   "note": "Laatste competitieduel, in Breda. 't Zesde miste drie spelers (wedstrijd Zuid–Noord), VVV had vijf invallers. Alle drie doelpunten van 't Zesde waren van Klein Wentink. De gelijkmaker van VVV (2-2) kwam van de rechtsbuiten (niet bij naam genoemd)."
+  },
+  {
+   "seizoen": "1913-1914",
+   "tp": "A",
+   "d": "1914-04-05",
+   "c": "V",
+   "h": 1,
+   "o": "MVV",
+   "plaats": "Venlo",
+   "gf": 0,
+   "ga": 1,
+   "ht": "0-0",
+   "rf": "Verstappen",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "notitie": "Leenen viel bij een schot na een doorbraak"
+    }
+   ],
+   "spelers": [
+    "Leenen",
+    "M. van Gasselt"
+   ],
+   "spelers_notitie": "Onvolledig: alleen de spelers die het verslag noemt. VVV miste Van Dijck, C. van Gasselt en Vullinghs. Vooraf aangekondigd (NVC 4-4-1914): Van Dijck; L. v. Gasselt, M. v. Gasselt; Ebus, Vullinghs, Berendse; C. v. Gasselt, H. v. Gasselt, Breuers, Dielen, Paes.",
+   "note": "Oefenduel aan De Kraal als voorbereiding op de degradatiewedstrijden; ook MVV had invallers. VVV was het grootste deel van de wedstrijd aanvallend; een doelpunt werd wegens buitenspel afgekeurd.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-04-04",
+     "rubriek": "V.V.V. I — M.V.V. I (aankondiging met opstelling)",
+     "delpher": "MMGAVL01:000007768:mpeg21:a0011",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-04-07",
+     "rubriek": "V.V.V.—M.V.V. 0—1 (verslag)",
+     "delpher": "MMGAVL01:000007783:mpeg21:a0007",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scheidsrechter",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1914-04-08",
+     "rubriek": "V.V.V.—M.V.V. 0—1",
+     "delpher": "MMKB23:001176016:mpeg21:a00046",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1913-1914",
+   "tp": "A",
+   "d": "1914-04-12",
+   "c": "P",
+   "competitie": "Degradatiecompetitie 1e klasse Zuid",
+   "h": 1,
+   "o": "Zeelandia",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 3,
+   "rf": "Wiersema",
+   "note": "Eerste paasdag, aan De Kraal. De Nieuwe Venlosche Courant gaf van duels op hoogtijdagen alleen de uitslag. Volgens de Middelburgsche Courant (naar de NRC) werd er zeer ruw gespeeld en was VVV in het spel de betere; Zeelandia won door enthousiast werken.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-03-26",
+     "rubriek": "Wedstrijden voor de Zuidelijke 1e klasse N.V.B. (programma)",
+     "delpher": "MMGAVL01:000007725:mpeg21:a0025",
+     "velden": [
+      "programma"
+     ]
+    },
+    {
+     "naam": "Middelburgsche Courant",
+     "datum": "1914-04-14",
+     "rubriek": "Zeelandia wint met 3—2 van V.V.V. te Venlo",
+     "delpher": "ddd:010681102:mpeg21:a0030",
+     "velden": [
+      "uitslag",
+      "scheidsrechter",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-04-15",
+     "rubriek": "V.V.V.—Zeelandia 2—3",
+     "delpher": "MMGAVL01:000007937:mpeg21:a0007",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1913-1914",
+   "tp": "A",
+   "d": "1914-04-13",
+   "c": "V",
+   "h": 1,
+   "o": "Preussen (Duisburg)",
+   "plaats": "Venlo",
+   "gf": 1,
+   "ga": 3,
+   "spelers": [
+    "Vink"
+   ],
+   "spelers_notitie": "Onvolledig. VVV verscheen zonder Paes, Vullinghs, Van Dijck en Ebus; het verslag noemt alleen Janssen en Vink. Vooraf aangekondigd (NVC 11-4-1914): J. Delsing; L. v. Gasselt, M. v. Gasselt; Ebus, H. v. Gasselt, Berendse; C. v. Gasselt, Vullinghs, Breuers, Dielen, Paes.",
+   "genoemd": {
+    "VVV": [
+     "Janssen (voorhoede; vermoedelijk J. Janssen van het reserve-elftal)"
+    ]
+   },
+   "note": "Internationaal oefenduel op tweede paasdag aan De Kraal tegen de Duitse eersteklasser Preussen uit Duisburg, die de dag ervoor in Apeldoorn tegen Robur et Velocitas had gespeeld. Scheidsrechter vermoedelijk Verstappen (aankondiging). De Duitsers wonnen verdiend.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-04-11",
+     "rubriek": "V.V.V.—Preussen I (Duisburg) (aankondiging met opstelling)",
+     "delpher": "MMGAVL01:000007802:mpeg21:a0053",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-04-15",
+     "rubriek": "V.V.V.—Preussen 1—3",
+     "delpher": "MMGAVL01:000007937:mpeg21:a0007",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1913-1914",
+   "tp": "A",
+   "d": "1914-04-19",
+   "c": "P",
+   "competitie": "Degradatiecompetitie 1e klasse Zuid",
+   "h": 1,
+   "o": "GSC (Roermond)",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 0,
+   "ht": "1-0",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "30",
+     "p": "H. Paes",
+     "notitie": "na ongeveer een half uur, met een prachtschot"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "H. Paes"
+    }
+   ],
+   "mp": [
+    {
+     "v": 1,
+     "k": "m",
+     "p": "L. van Gasselt",
+     "notitie": "strafschop over het doel geschoten, tweede helft"
+    }
+   ],
+   "spelers": [
+    "v. Dijck",
+    "L. van Gasselt",
+    "M. van Gasselt",
+    "Berendsen",
+    "H. van Gasselt",
+    "Vullinghs",
+    "Dielen",
+    "Vink",
+    "H. Paes",
+    "Breuers"
+   ],
+   "spelers_notitie": "Opstelling volgens de Nieuwe Venlosche Courant: Dielen, Vink, Paes, Breuers, Janssen; Berendsen, H. v. Gasselt, Vullinghs; M. v. Gasselt, L. v. Gasselt; Van Dijck. Paes speelde voor het eerst als middenvoor. Janssen (rechtsbuiten) staat in genoemd: zonder voorletter, vermoedelijk J. Janssen van het reserve-elftal.",
+   "genoemd": {
+    "VVV": [
+     "Janssen (rechtsbuiten)"
+    ]
+   },
+   "note": "Aan De Kraal voor een talrijk publiek, onder wie naar schatting 120 supporters uit Roermond. VVV was vooral na rust veel sterker; GSC-doelman Piek hield de score laag. Aangewezen scheidsrechter was de heer Van der Marck uit Tilburg (aankondiging; het verslag noemt geen scheidsrechter).",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-03-26",
+     "rubriek": "Wedstrijden voor de Zuidelijke 1e klasse N.V.B. (programma)",
+     "delpher": "MMGAVL01:000007725:mpeg21:a0025",
+     "velden": [
+      "programma"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-04-18",
+     "rubriek": "V.V.V.'s tweede wedstrijd (aankondiging met opstellingen)",
+     "delpher": "MMGAVL01:000007944:mpeg21:a0088",
+     "velden": [
+      "aankondiging",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1914-04-20",
+     "rubriek": "Promotie Zuid tweede klasse: V.V.V.—G.S.C. 2—0",
+     "delpher": "ddd:010655651:mpeg21:a0178",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpuntenmaker"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-04-21",
+     "rubriek": "V.V.V. — G.S.C. 2—0. Een prachtwedstrijd! (verslag met opstelling)",
+     "delpher": "MMGAVL01:000007958:mpeg21:a0024",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "opstelling",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1913-1914",
+   "tp": "A",
+   "d": "1914-05-03",
+   "c": "P",
+   "competitie": "Degradatiecompetitie 1e klasse Zuid",
+   "h": 0,
+   "o": "Zeelandia",
+   "plaats": "Middelburg",
+   "gf": 2,
+   "ga": 2,
+   "ht": "2-1",
+   "note": "Op het veld 3-2 voor Zeelandia. Op een ongelijk veld met te lang gras; de aangewezen scheidsrechter Van der Marck kwam niet opdagen, zodat een van de grensrechters floot. VVV protesteerde tegen het derde doelpunt van Zeelandia (de toekenning van een strafschop); de NVB wees het protest toe en verklaarde dat doelpunt ongeldig: officiële uitslag 2-2. De Nieuwe Venlosche Courant meldde al direct dat de scheidsrechter zijn fout zelf had ingezien.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-03-26",
+     "rubriek": "Wedstrijden voor de Zuidelijke 1e klasse N.V.B. (programma)",
+     "delpher": "MMGAVL01:000007725:mpeg21:a0025",
+     "velden": [
+      "programma"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-05-02",
+     "rubriek": "Zeelandia — V.V.V. (aankondiging)",
+     "delpher": "MMGAVL01:000007970:mpeg21:a0091",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Middelburgsche Courant",
+     "datum": "1914-05-04",
+     "rubriek": "Zeelandia wint met 3—2 van V.V.V. (verslag)",
+     "delpher": "ddd:010681119:mpeg21:a0034",
+     "velden": [
+      "uitslag op het veld",
+      "scheidsrechter",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-05-05",
+     "rubriek": "V.V.V. speelt in Middelburg gelijk 2—2",
+     "delpher": "MMGAVL01:000007972:mpeg21:a0006",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "stand"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1914-07-11",
+     "rubriek": "Promotiecompetitie Zuidelijke tweede klasse: protest V.V.V. toegewezen, 2—2",
+     "delpher": "ddd:010995230:mpeg21:a0011",
+     "velden": [
+      "uitslag",
+      "eindstand"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-07-11",
+     "rubriek": "Protest toegewezen (eindstand promotiecompetitie)",
+     "delpher": "MMGAVL01:000008941:mpeg21:a0071",
+     "velden": [
+      "uitslag",
+      "eindstand"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1913-1914",
+   "tp": "A",
+   "d": "1914-05-10",
+   "c": "P",
+   "competitie": "Degradatiecompetitie 1e klasse Zuid",
+   "h": 0,
+   "o": "GSC (Roermond)",
+   "plaats": "Roermond",
+   "gf": 2,
+   "ga": 1,
+   "ht": "0-0",
+   "rf": "Ivens",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "m": "55",
+     "notitie": "Haenen, na een voorzet van Verheggen, ongeveer tien minuten na rust"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "m": "70",
+     "p": "Breuers",
+     "notitie": "aangegeven door Vink, met nog ongeveer twintig minuten te spelen"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "m": "82",
+     "p": "Dielen",
+     "notitie": "de linksbuiten, acht minuten voor tijd"
+    }
+   ],
+   "spelers": [
+    "H. Paes",
+    "Breuers",
+    "Dielen",
+    "Vink",
+    "Vullinghs",
+    "Berendsen"
+   ],
+   "spelers_notitie": "Onvolledig: alleen de spelers die het verslag met naam noemt. Daarnaast noemt het verslag \"Jansen\" (voorhoede), \"Jeu\" en \"Karel\" (verdediging/doel); die staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "Jansen (voorhoede)",
+     "\"Jeu\" (achterhoede; bij VVV–Velocitas 11-1-1914 vormen \"Jeu en Leo\" het backpaar, dus vermoedelijk M. van Gasselt)",
+     "\"Karel\" (doelman of achterspeler)"
+    ]
+   },
+   "note": "Beslissend duel op het kleine, ongelijke terrein van GSC voor ongeveer 1200 toeschouwers, onder wie bijna 300 supporters uit Venlo die met de trein meereisden. GSC-speler Cramer moest na een botsing met Paes het veld verlaten; VVV weigerde een invaller. Door de zege bleef VVV in de 1e klasse Zuid; Zeelandia promoveerde.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-03-26",
+     "rubriek": "Wedstrijden voor de Zuidelijke 1e klasse N.V.B. (programma)",
+     "delpher": "MMGAVL01:000007725:mpeg21:a0025",
+     "velden": [
+      "programma"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-05-09",
+     "rubriek": "De beslissende wedstrijd (aankondiging)",
+     "delpher": "MMGAVL01:000007976:mpeg21:a0077",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-05-12",
+     "rubriek": "V.V.V. blijft in de eerste klasse! (verslag)",
+     "delpher": "MMGAVL01:000007978:mpeg21:a0027",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "scoreverloop",
+      "scheidsrechter",
+      "toeschouwers",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Courant",
+     "datum": "1914-05-12",
+     "rubriek": "V.V.V. blijft 1e klasser (eindstand)",
+     "delpher": "MMKB19:003544109:mpeg21:a00024",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1914-05-13",
+     "rubriek": "V.V.V. blijft 1e klasser",
+     "delpher": "ddd:010995031:mpeg21:a0122",
+     "velden": [
+      "uitslag",
+      "ruststand"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1914-06-13",
+     "rubriek": "Seizoen 1913/14 van V.V.V. (eindstand)",
+     "delpher": "MMGAVL01:000008015:mpeg21:a0074",
+     "velden": [
+      "eindstand"
+     ]
+    }
+   ],
+   "status": "bevestigd"
   },
   {
    "seizoen": "1914-1915",

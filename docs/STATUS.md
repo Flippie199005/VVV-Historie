@@ -162,8 +162,62 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Mijnheerkens (Roermond). Bij `thuisstadions` → VVV-Venlo staat in `open` de oudste vondst (14-5-1905);
   - geen opstellingen: de verslagen uit 1905 noemen bij VVV geen spelersnamen. `check.py` 0 fouten,
     `node test.js` en `test_claude.js` zonder fouten.
+- Blok 1913-1914 via Delpher (10-12-2026), opgevat als **seizoen 1913-14** (augustus 1913 t/m mei 1914). Kranten
+  (Nieuwe Venlosche Courant, Limburger Koerier, Nieuwe Tilburgsche Courant, Bredasche Courant, Middelburgsche
+  Courant, Provinciale Noordbrabantsche Courant, Algemeen Handelsblad, De Courant) en tijdschriften (Officieele
+  Mededeelingen van de NVB 1913, met uitslag en scheidsrechter per duel) doorzocht. Nu 19 duels (was 11).
+  - **Degradatiecompetitie 1914** (`c: "P"`, competitie "Degradatiecompetitie 1e klasse Zuid"): VVV (laatste van de
+    1e klasse Zuid) tegen de kampioenen van de 2e klasse Zuid, Zeelandia en GSC, om twee plaatsen. VVV–Zeelandia 2-3
+    (12-4), VVV–GSC 2-0 (19-4, 2× Paes), Zeelandia–VVV 2-2 (3-5; op het veld 3-2, protest VVV toegewezen),
+    GSC–VVV 1-2 (10-5, Breuers en Dielen). Eindstand VVV 5 pt (8-6), Zeelandia 5 (11-10), GSC 2: VVV blijft in
+    de 1e klasse. Ook in `pipeline/nacompetitie.json` (seizoen 1913-1914), zodat `data.json` → `nacompetitie` de
+    stand geeft; de build controleert de vier VVV-uitslagen (klopt);
+  - alle 10 competitieduels 1e klasse Zuid aangevuld (uitslagen van voetbalarchieven.nl kloppen alle tien):
+    speelplaats, ruststand (9×), scheidsrechter (9×), scoreverloop waar bekend, opstelling volledig bij
+    VVV–Velocitas (11-1-1914) en VVV–'t Zesde (1-3-1914), deels bij 6 andere; doelpuntenmakers Paes (2× bij
+    Wilhelmina–VVV), Dielen, Vink. Status nu `bevestigd` (voetbalarchieven.nl + krant);
+  - bekerduel Haarlem–VVV 11-0 aangevuld (ruststand 4-0, scheidsrechter W. Rauch Czn.);
+  - nieuw, oefenduels/toernooi: Zilveren Beker NBLO aan De Kraal (24-8-1913, VVV–Alemannia Aachen 0-3,
+    `soort: "toernooi"`), liefdadigheidswedstrijd VVV–Quick Nijmegen 0-8 (28-9-1913), VVV–MVV 0-1 (5-4-1914),
+    VVV–Preussen Duisburg 1-3 (2e paasdag 13-4-1914);
+  - gemiste strafschoppen (`mp`) bij VVV–'t Zesde en VVV–GSC (L. van Gasselt);
+  - nieuwe spelers: H. Paes, L. van Gasselt (Leo), H. van Gasselt, Breuers, Soetekouw, Vink, J. Drost, L. Kersten;
+  - `stadions.json`: bij het open punt over De Kraal toegevoegd dat de Nieuwe Tilburgsche Courant VVV–Willem II
+    (12-10-1913) "te Venlo aan den Kaldenkirchschen weg" plaatst;
+  - `check.py` 0 fouten, `node test.js` en `test_claude.js` zonder fouten; per speler `totaal` = `betaald` +
+    `amateur` (61 amateurspelers, geen afwijkingen).
 
 **Openstaand**
+- Blok 1913-1914 (twijfelgevallen; boeken/knipsels kunnen dit beslechten):
+  - **Van Dijck (vraag aan Dave).** De doelman Van Dijck van 1913-14 is ingevoerd als de bestaande "v. Dijck"
+    (K. v. Dijck, halfspeler in 1910-11). Aanwijzing: in het verslag GSC–VVV (10-5-1914) redt "Karel" bij het
+    doel. Zeker is het niet; graag bevestigen of splitsen.
+  - **Paes:** de linksbuiten/middenvoor van 1913-14 is H. Paes (zo genoemd in het Limburgse elftal, NVC
+    15-11-1913), nieuw ingevoerd naast Fr. Paes (1910-11) en "Paes" (1922-23). Of "Paes" uit 1922-23 H. Paes is,
+    is onbekend.
+  - **Van Gasselts:** in 1913-14 L. (Leo, back), M. (back/half), H. (half) en C. van Gasselt (rechtsbuiten).
+    "C. v. Gasselt" is ingevoerd als de bestaande Chr. van Gasselt (ook aanvaller in 1910-11). "Jeu" (GSC–VVV) is
+    vermoedelijk M. (Mathieu) van Gasselt: bij VVV–Velocitas vormen "Jeu en Leo" het backpaar (staat in genoemd).
+  - **Vullinghs:** er spelen F. Vullinghs (spil; in `spelers` als "Vullinghs") en A. Vullinghs. Waar de krant
+    alleen "Vullings" schrijft zonder duidelijke plaats, staat de naam in genoemd (Velocitas–VVV).
+  - **Janssen:** de rechtsbuiten "Janssen" van april–mei 1914 is waarschijnlijk J. Janssen van het reserve-elftal
+    (niet W. Janssen, de spil van de reserves); staat in genoemd. Ook J. Drost en L. Kersten (in de Bredasche
+    Courant "Drost" en "Kerste") zijn op grond van de reserve-opstellingen van dit seizoen met voorletter ingevoerd.
+  - **Onbekende makers:** VVV-doelpunt bij Velocitas–VVV 8-1 (de rechtsbinnen), bij MVV–VVV 3-1 en de 2-2 bij
+    't Zesde–VVV (de rechtsbuiten). De doelpunten van VVV–Zeelandia 2-3 en Zeelandia–VVV 2-2 en de opstellingen
+    in die duels zijn niet gevonden. Bij Velocitas–VVV beschrijven de Bredase en Tilburgse krant het verloop na
+    rust verschillend.
+  - **Willem II–VVV 10-0:** de NVC spreekt van vijf invallers, de Nieuwe Tilburgsche Courant van twee.
+  - **GSC–Zeelandia (26-4-1914):** uitslag 2-0 afgeleid uit de eindstand, geen verslag gevonden.
+  - **Niet gevonden:** uitslagen van de oefenduels VVV–Helmond (17-8-1913) en Kleve–VVV (31-8-1913), en van
+    een VVV-combinatie (1e en 2e elftal) bij Helmond (22-3-1914). MVV–VVV (8-3-1914) ging niet door.
+  - **Niet ingevoerd:** de duels van VVV 2 ("V.V.V. res.") in de 2e klasse Zuid B van de NVB (tweede elftal).
+  - **Hoe VVV in de 1e klasse kwam:** VVV werd in 1912-13 tweede in de 2e klasse Zuid B, maar werd "bij keuze"
+    (aanwijzing door de bond, NVC 13-6-1914) voor 1913-14 in de 1e klasse Zuid opgenomen, net als Willem II.
+  - **Tijdschriften:** de jaargang 1914 van Sportkroniek en de Officieele Mededeelingen staat niet in Delpher;
+    het Voetbal-jaarboekje 1914 (118 pagina's) wel, nog niet doorzocht.
+  - **Buiten dit blok:** van het voorjaar van 1913 (seizoen 1912-13) ontbreken nog de 10 competitieduels in de
+    2e klasse Zuid B; de herfst van 1914 (1914-15) is niet bekeken.
 - Blok 1903-1905:
   - **Concordia (vraag aan Dave).** In 1904 speelt in Venlo de club Concordia ("de V. V. V. Concordia",
     Venloosche Courant 1904-12-21). Gevonden: Concordia–Helmondia (aangekondigd voor 17-1-1904, op de kleine
@@ -260,6 +314,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   sommige doelpunten een minuut hebben, geeft dat een valse melding (nu bij Concordia–VVV 21-5-1911:
   1-0 na 5 minuten, de andere twee zonder minuut). Voorstel: de volgorde van `ev` aanhouden als niet elk
   doelpunt een minuut heeft.
+- **A/C, degradatiecompetitie 1914 (blok 1913-1914):** B heeft in `pipeline/nacompetitie.json` het seizoen
+  1913-1914 toegevoegd (alleen brondata, zelfde vorm als 1922-1923). Voor C: `DATAMODEL.md` noemt bij
+  `nacompetitie` nog "11 seizoenen"; het zijn er nu 13 (twee uit de amateurtijd). Voor D: de naam is
+  "Degradatiecompetitie 1914", geen promotiecompetitie; controleren of de weergave dat goed toont.
+- **C, `build_controle.py` (aanvulling op het punt hieronder):** door de sortering met een onbekende minuut als 0
+  staan nu ook 1913-10-19, 1913-11-23, 1914-03-01 en 1914-04-19 onterecht onder "scoreverloop onvolledig of
+  tegenstrijdig" (de volgorde in `ev` klopt).
+- **A, toeschouwers amateurduels (aanvulling):** ook GSC–VVV (10-5-1914, ca. 1200) en VVV–Alemannia (24-8-1913,
+  ca. 1500) hebben het aantal alleen in de notitie.
 - **C, niveau 1910-1911:** VVV speelde dit seizoen in de 1e klasse van de Limburgsche Voetbalbond, niet
   in de NVB. Zodra B de eindstand in `standen` zet, is mogelijk een niveaulabel voor regionale bonden
   nodig (ook voor de Brabantsche Voetbalbond in 1905-06).
