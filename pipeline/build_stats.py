@@ -70,6 +70,11 @@ def ref(m, wid):
     return r
 
 
+def lidwoord(prijs):
+    """'het' bij een schild (het LVB-wisselschild), anders 'de' (de Zilveren Bal, de beker)."""
+    return 'het' if prijs.lower().endswith('schild') else 'de'
+
+
 def leeg_resultaat():
     return {'wedstrijden': 0, 'W': 0, 'G': 0, 'V': 0, 'W_ns': 0, 'V_ns': 0, 'voor': 0, 'tegen': 0}
 
@@ -302,7 +307,7 @@ def main():
             elif lab == 'Degradatie':
                 ev(laatste['d'], 'degradatie', f"Degradatie aan het eind van seizoen {s}")
     for i, m in enumerate(M):   # prijzen uit losse toernooien (veld prijs), bijv. Zilveren Bal 1954
-        if m.get('prijs'): ev(m['d'], 'prijs', f"VVV wint de {m['prijs']}: {wedstrijd_naam(m)} {stand(m)}", wids[i])
+        if m.get('prijs'): ev(m['d'], 'prijs', f"VVV wint {lidwoord(m['prijs'])} {m['prijs']}: {wedstrijd_naam(m)} {stand(m)}", wids[i])
     eur = [(i, m) for i, m in offB if m['c'] == 'E']
     if eur:
         i, m = eur[0]; ev(m['d'], 'europa', f"Eerste Europese wedstrijd: {wedstrijd_naam(m)} {stand(m)}", wids[i])
@@ -467,7 +472,10 @@ def main():
 
     # ---------- tijdlijn, deel 2: beide tijdperken, stadions, trainers, jubilea, spelers ----------
     # Deel 1 (hierboven) leidt het betaald voetbal af uit uitslagen, labels en clubnamen.
-    for x in tl: x['tijdperk'] = 'A' if x['d'] < GRENS_BETAALD[:len(x['d'])] else 'B'
+    # tijdperk: bij een moment met een wedstrijd geldt het tijdperk van die wedstrijd (bijv. de Zilveren Bal 1954
+    # was een amateurtoernooi), anders de datum
+    tp_van = {wids[i]: tijdperk(m) for i, m in enumerate(M)}
+    for x in tl: x['tijdperk'] = tp_van.get(x.get('w')) or ('A' if x['d'] < GRENS_BETAALD[:len(x['d'])] else 'B')
     opr = d.get('oprichting') or {}
     bron_naam = {b['id']: f"{b['krant']} {b['datum']}" for b in opr.get('bronnen', [])}
     bron_naam |= {b['id']: f"{b['titel']} ({b['jaar']})" if b.get('jaar') else b['titel'] for b in opr.get('boeken', [])}
@@ -602,15 +610,20 @@ def main():
     for s in sorted(d['labels']):
         for lab in (d['labels'][s] or '').split('|'):
             if lab in ('Kampioen', 'Bekerwinnaar', 'Periodetitel'):
-                x = {'seizoen': s, 'prijs': {'Kampioen': f"Kampioen {d['levels'].get(s, '')}".strip(), 'Bekerwinnaar': 'KNVB-beker', 'Periodetitel': 'Periodetitel'}[lab], 'soort': lab.lower()}
+                x = {'seizoen': s, 'prijs': {'Kampioen': f"Kampioen {d['levels'].get(s, '')}".strip(), 'Bekerwinnaar': 'KNVB-beker', 'Periodetitel': 'Periodetitel'}[lab], 'soort': lab.lower(), 'tijdperk': 'B'}
                 if lab == 'Bekerwinnaar':
                     fin = [j for j in per_seizoen.get(s, []) if M[j]['c'] == 'B' and (M[j].get('rd') or '').lower() == 'finale']
                     if fin: x['wedstrijd'] = ref(M[fin[0]], wids[fin[0]])
                 erelijst.append(x)
     for i, m in enumerate(M):
         if m.get('prijs'):
-            erelijst.append({'seizoen': seizoen_van(m), 'prijs': m['prijs'] + ' ' + m['d'][:4], 'soort': 'toernooi', 'wedstrijd': ref(M[i], wids[i])})
-    erelijst.sort(key=lambda x: x['seizoen'])
+            erelijst.append({'seizoen': seizoen_van(m), 'prijs': m['prijs'] + ' ' + m['d'][:4], 'soort': 'toernooi', 'wedstrijd': ref(M[i], wids[i]), 'tijdperk': tijdperk(m)})
+    # kampioenschappen uit de amateurtijd: eindstand met VVV op plaats 1 (bron voetbalarchieven.nl; besluit 10-12-2026)
+    for sz in sorted(t for t in d['tables'] if d['tables'][t].get('amateur')):
+        tab = d['tables'][sz]; rij = next((r for r in tab['rows'] if r[9]), None)
+        if rij and str(rij[0]) == '1':
+            erelijst.append({'seizoen': sz, 'prijs': f"Kampioen {tab.get('competitie') or ''}".strip(), 'soort': 'kampioen', 'tijdperk': 'A'})
+    erelijst.sort(key=lambda x: (x['seizoen'], x.get('wedstrijd', {}).get('d', '')))
 
     out = {'fmt': 2, 'generated': d['generated'],
            'uitleg': 'Officiële duels = competitie, KNVB-beker, play-offs/nacompetitie en Europees. '

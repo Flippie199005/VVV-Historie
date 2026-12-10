@@ -184,6 +184,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (`{naam, m?}`) staan; `build_data.py` zet die om naar `I60`/`U60` in `lu`. Getest met Picus–VVV
   (5-12-1937): Jan Hofstede telt dan als invaller. Schema in DATAMODEL (*Opstelling `lu`*).
 
+- **Toernooien en prijzenkast amateurtijd** (10-12-2026, overdracht van B, besluit in AFSPRAKEN):
+  `build_data.py` geeft `soort`, `toernooi` en `prijs` van amateurduels door (LVB-wisselschild,
+  Venlo-beker) en de Zilveren Bal 1954 krijgt `tp: "A"`. `stats.json` → `erelijst` heeft nu een veld
+  `tijdperk` en bevat ook de 7 amateurkampioenschappen en het LVB-wisselschild 1938. In de tijdlijn
+  geldt bij een moment met een wedstrijd het tijdperk van die wedstrijd (Zilveren Bal = A), en het
+  is "VVV wint **het** LVB-wisselschild".
+
 **Openstaand**
 - Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
@@ -192,6 +199,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **B – toernooien/prijzenkast:** je overdracht (A/C, toernooien uit de amateurtijd) is
+  afgehandeld; dat punt in jouw kopje kan weg. Let op: amateurduels hebben geen `k`, dus de
+  wedstrijdnaam wordt "VVV-Venlo - Willem I" (1938). Zet `k: 1` ("VVV") in de brondata als je de
+  naam van toen wilt.
+- **D – prijzenkast:** `erelijst` heeft nu `tijdperk` (A/B): toon de amateurprijzen apart of
+  gemarkeerd als amateurtijd.
 - **B – wissels amateurduels:** het veld is er (zie DATAMODEL, *Wissels in de brondata van de
   amateurtijd*). Zet bij Picus–VVV (5-12-1937) `"invallers": [{"naam": "Jan Hofstede", "voor": "Jan
   Heger", "m": "60"}]` en haal hem uit `genoemd`; vul ook het `_uitleg`-blok van

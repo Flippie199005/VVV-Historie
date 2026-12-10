@@ -449,7 +449,8 @@ if os.path.exists('knvb_najaar1954.json'):
             else: _e['p'] = _g[2]
             _ev.append(_e)
         if _ev: assert _st == ([_w['gf'], _w['ga']] if _w['h'] else [_w['ga'], _w['gf']]), _w['d']
-        _rec = {'d': _w['d'], 's': '1954-1955', 'c': 'V', 'h': _w['h'], 'o': _w['o'],
+        # Zilveren Bal 1954: VVV was nog amateur (vóór de fusie van 26-11-1954) -> tp A (besluit 10-12-2026)
+        _rec = {'d': _w['d'], 's': '1954-1955', 'c': 'V', 'tp': 'A', 'h': _w['h'], 'o': _w['o'],
                 'n': f"VVV - {_w['o']}" if _w['h'] else f"{_w['o']} - VVV", 'gf': _w['gf'], 'ga': _w['ga'],
                 'a': _w.get('a'), 'tr': '', 'src': {'m': 'zilveren_bal_1954'}, 'note': _w.get('note', ''), 'lu': [[pid(_n), 1] + ([sum(1 for _g in _w['goals'] if _g[1] == 1 and _g[2] == _n)] if any(_g[1] == 1 and _g[2] == _n for _g in _w['goals']) else []) for _n in _w.get('lu', [])], 'ev': _ev or None,
                 'rd': _w['rd'], 'competitie': _ZB['competitie'], 'bronnen': _ZB['bronnen'][:1] if _w.get('een_bron') else _ZB['bronnen']}
@@ -1187,7 +1188,7 @@ if os.path.exists(_AM):
     for _w in _AMJ['wedstrijden']:
         if _w.get('status') not in ('één bron', 'bevestigd'): continue
         if not _w.get('d'): continue
-        _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'rd', 'plaats', 'competitie') if _w.get(k) not in (None, '')}
+        _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'rd', 'plaats', 'competitie', 'soort', 'toernooi', 'prijs') if _w.get(k) not in (None, '')}   # soort/toernooi/prijs: toernooien (besluit 10-12-2026)
         _r['o'] = clubnaam(_r['o'], _w.get('seizoen'))
         _trn = _AMJ.get('trainers', {}).get(_w.get('seizoen', ''))
         if _w.get('seizoen') == '1947-1948' and _w.get('d', '') >= '1948-01-01': _trn = 'Toon van Beek'   # vermoedelijk opvolger van Davis
