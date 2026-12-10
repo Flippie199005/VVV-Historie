@@ -115,8 +115,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **Delpher-afspraken** staan nu in `AFSPRAKEN.md` (*Bronnen → Delpher (via de shell)*), getest
   op 10-12-2026: de SRU-API van de KB werkt vanuit de shell. Data-chats mogen Delpher zo gebruiken.
 
+- **Tijdlijn over beide tijdperken** (10-12-2026, akkoord Dave): 151 momenten in `stats.json` →
+  `tijdlijn` (was 66, alleen betaald voetbal). Erbij: oprichting en vroege geschiedenis en de
+  lustra (uit `oprichting`, met leesbare bronnen), promotie/degradatie en kampioenschappen in de
+  amateurtijd (uit de eindstanden), stadions, het begin van elke trainersperiode (ook amateur), en
+  de spelers die van de amateurtijd meegingen naar het betaald voetbal. Elk moment heeft `tijdperk`.
+  Nieuw bronbestand `pipeline/tijdlijn.json` voor losse gebeurtenissen (met bron).
+- **Spelers in beide tijdperken:** `stats.json` → `amateur_en_betaald` en `beide_tijdperken: true`
+  per speler. Nu 10 spelers (o.a. Jan Klaassens: 8 amateurduels vanaf 1948, 261 profduels); dat
+  aantal groeit met elke opstelling uit de amateurtijd.
+
 **Openstaand**
-- Uitbreidingen, één voor één met Dave: tijdlijn uitbreiden, VVV-logo per seizoen en logo's van andere
+- Uitbreidingen, één voor één met Dave: VVV-logo per seizoen en logo's van andere
   clubs, sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
 - `README.md` en `AGENTS.md` noemen `site/claude/` nog niet bij de mappen en verantwoordelijkheden.
@@ -124,6 +134,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **B – spelers in beide tijdperken:** pas 10 spelers staan zowel in de amateurtijd als in het
+  betaald voetbal, omdat de meeste amateuropstellingen nog ontbreken. Vooral opstellingen uit
+  1946-47 t/m 1953-54 (en de 9 KNVB-duels najaar 1954) laten zien wie als amateur begon. Delpher
+  kan daarbij helpen.
+- **A en B – tijdlijn:** losse gebeurtenissen die niet uit de data volgen (bestuur, tribune, brand,
+  licentie, bijzondere besluiten) in `pipeline/tijdlijn.json`, altijd met bron. Voorzitters komen
+  er nog niet automatisch in: in `club.txt` overlappen de periodes van de voorzitters (bijv. Jeu
+  Sprengers 1977-1990 naast Jan Gerits, Jan Hovers en Jan Vlaminckx). Graag nakijken (chat A).
 - **A en B – Delpher:** is vanuit de shell bereikbaar via de SRU-API; zie `AFSPRAKEN.md` →
   *Delpher (via de shell)*. B: daarmee kan het wachten op knipsels voor 1937-38 deels vervallen
   (zoek met `VVV`, niet met `"V.V.V."`).
@@ -150,7 +168,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (`thuisstadions` → `VVV-Venlo`), en de thuisvelden van tegenstanders vóór 1954. Nu zijn 202
   officiële amateurduels zonder stadion.
 - **D – frontend:** verzoek 11 (startscherm uit `week.json`, eigen rekenregels eruit) en verzoek 12
-  (stadion per wedstrijd en stadionpagina) en verzoek 13 (debuutdetails en leeftijdsrecords) in
+  (stadion per wedstrijd en stadionpagina) verzoek 13 (debuutdetails en leeftijdsrecords) en verzoek 14 (tijdlijn en spelers in beide tijdperken) in
   `docs/VERZOEKEN.md`.
 
 ## D – Frontend site/claude

@@ -20,6 +20,7 @@ pipeline/                    bronbestanden en bouwscripts (data)
   build_stats.py             → site/stats.json (afgeleide waarden, ook stadiongeschiedenis)
   build_week.py              → site/week.json (startscherm: jubilea, mijlpalen, weetjes)
   stadions.json              stadions, thuisstadions per periode, afwijkende speelplaatsen
+  tijdlijn.json              losse gebeurtenissen voor de tijdlijn (met bron)
   build_controle.py          → docs/CONTROLE.md
   build_seizoenstatus.py     → docs/SEIZOENSTATUS.md
   build_beelden.py           → site/beelden.json, site/media.json, site/clublogos.json

@@ -5,7 +5,9 @@ Leest site/data.json (draai eerst build_data.py) en berekent:
   records       jongste/oudste debutanten, oudste spelers, jongste doelpuntenmakers (betaald voetbal)
   trainers      resultaten per trainer (betaald voetbal); trainers_amateur: idem voor de amateurtijd (telt nergens mee)
   scheidsrechters  hoeveel VVV-wedstrijden elke scheidsrechter floot, met resultaten
-  tijdlijn      mijlpalen in de clubgeschiedenis, afgeleid uit de uitslagen en seizoenen
+  tijdlijn      clubgeschiedenis in beide tijdperken: uitslagen, seizoenen, eindstanden amateurtijd, oprichting en
+                jubilea, stadions, trainers, en losse gebeurtenissen uit pipeline/tijdlijn.json
+  amateur_en_betaald  spelers die in beide tijdperken voor VVV speelden
   stadions      stadion per wedstrijd en stadiongeschiedenis (bron pipeline/stadions.json, zie stadions.py)
 
 Beheer: chat C (Schema & automatisering). Ruwe data komt van chat A en B; hier alleen afgeleide waarden.
@@ -462,6 +464,115 @@ def main():
             if ps['oefen']: rec['oefenduels'] = ps['oefen']
         stadions[sid] = rec
 
+    # ---------- tijdlijn, deel 2: beide tijdperken, stadions, trainers, jubilea, spelers ----------
+    # Deel 1 (hierboven) leidt het betaald voetbal af uit uitslagen, labels en clubnamen.
+    for x in tl: x['tijdperk'] = 'A' if x['d'] < GRENS_BETAALD[:len(x['d'])] else 'B'
+    opr = d.get('oprichting') or {}
+    bron_naam = {b['id']: f"{b['krant']} {b['datum']}" for b in opr.get('bronnen', [])}
+    bron_naam |= {b['id']: f"{b['titel']} ({b['jaar']})" if b.get('jaar') else b['titel'] for b in opr.get('boeken', [])}
+    def bronnen(ids): return [bron_naam.get(b, b) for b in ids or []]
+    def ev2(datum, soort, tekst, tp, w=None, bron=None, **extra):
+        x = {'d': datum, 'soort': soort, 'tekst': tekst, 'tijdperk': tp}
+        if w: x['w'] = w
+        if bron: x['bronnen'] = bron
+        x.update({k: v for k, v in extra.items() if v is not None})
+        tl.append(x)
+    wid_van = {wids[i]: i for i in range(len(M))}
+    def wid_op(datum, tegen=None):
+        """wedstrijd-ID op een datum (eventueel met tegenstander), of None."""
+        for i, m in enumerate(M):
+            if m['d'] == datum and (tegen is None or tegen.lower() in m['o'].lower()): return wids[i]
+        return None
+
+    # oprichting en vroege geschiedenis (data.json → oprichting.tijdlijn, Delpher en het jubileumboek)
+    tl[:] = [x for x in tl if not (x['soort'] == 'naam' and x['d'] == (opr.get('datum') or '')[:10])]
+    jub_jaren = {str(j['jaar']) for j in opr.get('jubilea', [])}
+    for x in opr.get('tijdlijn', []):
+        if re.match(r'^\d+ jaar VVV', x['tekst']) and x['datum'][:4] in jub_jaren:
+            continue   # staat al als jubileum (met dezelfde wedstrijd) in de tijdlijn
+        soort = 'oprichting' if x['datum'] == (opr.get('datum') or '')[:10] else 'club'
+        ev2(x['datum'], soort, x['tekst'], 'A', bron=bronnen(x.get('bronnen')))
+    for j in opr.get('jubilea', []):
+        w = j.get('wedstrijd') or {}
+        ev2(j['datum'][:10], 'jubileum', f"VVV {j['bestaan']} jaar: {j['tekst']}", 'A' if j['jaar'] < 1954 else 'B',
+            w=wid_op(w['d'], w.get('o')) if w.get('d') else None, bron=bronnen(j.get('bronnen')))
+
+    # amateurtijd: afdeling, klasse en kampioenschappen uit de eindstanden (voetbalarchieven.nl)
+    def klasse(comp):
+        c = (comp or '').lower()
+        return 1 if c.startswith('1e') else 2 if c.startswith('2e') else None
+    vorige = None
+    for sz in sorted(t for t in d['tables'] if d['tables'][t].get('amateur')):
+        t = d['tables'][sz]; comp = t.get('competitie'); k = klasse(comp)
+        rij = next((r for r in t['rows'] if r[9]), None)
+        jaar = sz[:4]
+        if k and vorige and k != vorige:
+            ev2(sz, 'promotie' if k < vorige else 'degradatie',
+                f"Seizoen {sz}: VVV speelt in de {comp}" + (' (promotie)' if k < vorige else ' (degradatie)'), 'A',
+                bron=['voetbalarchieven.nl'])
+        if rij and str(rij[0]) == '1':
+            ev2(sz, 'prijs', f"Kampioen van de {comp} ({sz})", 'A', bron=['voetbalarchieven.nl'])
+        vorige = k or vorige
+
+    # stadions (pipeline/stadions.json)
+    for sid, s_ in ST.reg.items():
+        if s_.get('uit_wedstrijddata'): continue
+        tp = lambda dd: 'A' if dd[:4] < '1954' else 'B'
+        if s_.get('geopend'):
+            ev2(s_['geopend'], 'stadion', f"Eerste wedstrijd in {s_['naam']} ({s_['plaats']})", tp(s_['geopend']),
+                w=wid_op(s_['geopend']), bron=s_.get('bronnen'), stadion=sid)
+        if s_.get('gesloten'):
+            ev2(s_['gesloten'], 'stadion', f"Laatste wedstrijd in {s_['naam']} ({s_['plaats']})", tp(s_['gesloten']),
+                w=wid_op(s_['gesloten']), bron=s_.get('bronnen'), stadion=sid)
+        for n in s_.get('namen', []):
+            ev2(n['van'], 'stadion', f"{s_['naam']} heet voortaan {n['naam']}", tp(n['van']), bron=s_.get('bronnen'), stadion=sid)
+
+    # trainers: begin van elke periode (aaneengesloten reeks officiële duels onder dezelfde trainer)
+    staff_id = {x['n']: x['id'] for x in d.get('staff', []) if x.get('f') == 'T'}
+    for lijst, tp in ((offB, 'B'), ([x for x in off if tijdperk(x[1]) == 'A'], 'A')):
+        vorige_tr = None
+        for i, m in lijst:
+            tr = m.get('tr')
+            if tr and tr != vorige_tr:
+                ev2(m['d'], 'trainer', f"{tr} trainer van VVV (eerste duel: {wedstrijd_naam(m)} {stand(m)})", tp,
+                    w=wids[i], id=staff_id.get(tr))
+            if tr: vorige_tr = tr
+
+    # spelers die van de amateurtijd meegingen naar het betaald voetbal
+    beide = []
+    for pid, rec in spelers.items():
+        a, b = rec.get('amateur'), rec.get('betaald')
+        if a and b:
+            rec['beide_tijdperken'] = True
+            beide.append({'id': pid, 'naam': rec['naam'],
+                          'amateur': {k: a[k] for k in ('wedstrijden', 'goals')} | {'van': a['debuut']['d'], 'tot': (a.get('afscheid') or {}).get('d')},
+                          'betaald': {k: b[k] for k in ('wedstrijden', 'goals')} | {'van': b['debuut']['d'], 'tot': (b.get('afscheid') or {}).get('d')},
+                          'totaal': {k: rec['totaal'][k] for k in ('wedstrijden', 'goals')}})
+    beide.sort(key=lambda x: (-x['totaal']['wedstrijden'], x['naam']))
+    for x in beide:
+        x['amateur'] = {k: v for k, v in x['amateur'].items() if v is not None}
+        x['betaald'] = {k: v for k, v in x['betaald'].items() if v is not None}
+    if beide:
+        ev2(m0['d'], 'spelers', f"{len(beide)} spelers uit de amateurtijd spelen ook in het betaald voetbal voor VVV",
+            'B', w=wids[i0], ids=[x['id'] for x in beide])
+
+    # losse gebeurtenissen (pipeline/tijdlijn.json, chat A en B)
+    for x in json.load(open(os.path.join(HERE, 'tijdlijn.json'), encoding='utf-8')).get('gebeurtenissen', []):
+        if not x.get('bronnen'): raise SystemExit(f"tijdlijn.json: gebeurtenis {x.get('d')} zonder bronnen")
+        if x.get('w') and x['w'] not in wid_van: raise SystemExit(f"tijdlijn.json: onbekende wedstrijd {x['w']}")
+        ev2(x['d'], x.get('soort', 'overig'), x['tekst'], x.get('tijdperk') or ('A' if x['d'][:4] < '1954' else 'B'),
+            w=x.get('w'), bron=x['bronnen'], zeker=x.get('zeker'), notitie=x.get('notitie'))
+
+    def tl_sleutel(x):
+        """Sorteersleutel voor JJJJ-MM-DD, JJJJ-MM, JJJJ, seizoen JJJJ-JJJJ en '1908 of 1909'."""
+        dd = x['d']
+        if re.match(r'^\d{4}-\d{4}$', dd): return dd[:4] + '-07-01'   # seizoen: begin juli
+        mm = re.match(r'^(\d{4})(-\d{2})?(-\d{2})?', dd)
+        return mm.group(1) + (mm.group(2) or '-01') + (mm.group(3) or '-01') + ('~' if not mm.group(3) else '')
+    VOLGORDE = ['oprichting', 'naam', 'club', 'begin', 'stadion', 'niveau', 'trainer', 'spelers', 'europa', 'record',
+                'jubileum', 'prijs', 'promotie', 'degradatie', 'bestuur', 'overig']
+    tl.sort(key=lambda x: (tl_sleutel(x), VOLGORDE.index(x['soort']) if x['soort'] in VOLGORDE else 99))
+
     # ---------- erelijst: prijzen uit labels per seizoen en uit toernooien (veld prijs) ----------
     erelijst = []
     for s in sorted(d['labels']):
@@ -486,7 +597,7 @@ def main():
                        'zonder_stadion': zonder_stadion},
            'stadions': stadions, 'stadion_per_wedstrijd': stadion_per_wedstrijd,
            'spelers': dict(sorted(spelers.items())), 'trainers': trainers, 'trainers_amateur': trainers_amateur,
-           'scheidsrechters': scheidsrechters, 'tijdlijn': tl, 'records': records,
+           'scheidsrechters': scheidsrechters, 'tijdlijn': tl, 'records': records, 'amateur_en_betaald': beide,
            'doelpunten': doelpunten, 'tegenstanders': tegenstanders, 'erelijst': erelijst}
     json.dump(out, open(os.path.join(SITE, 'stats.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f"stats: {len(spelers)} spelers, {len(trainers)} trainers, {len(scheidsrechters)} scheidsrechters, "

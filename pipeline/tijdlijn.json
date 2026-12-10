@@ -1,0 +1,10 @@
+{
+  "_uitleg": [
+    "Losse gebeurtenissen voor de tijdlijn die niet uit de wedstrijddata af te leiden zijn (bijv. bestuurscrisis, brand, licentie, nieuwe tribune, opheffing van een elftal).",
+    "Structuur: chat C (zie docs/DATAMODEL.md, tijdlijn). Inhoud: chat A (betaald voetbal) en B (amateurtijd), altijd met bron.",
+    "Per gebeurtenis: {d, soort, tekst, bronnen[], w?, zeker?, notitie?}. d = JJJJ-MM-DD, JJJJ-MM, JJJJ of een seizoen JJJJ-JJJJ.",
+    "soort: een van de soorten uit DATAMODEL (bijv. club, stadion, bestuur, prijs) of 'overig'. w = wedstrijd-ID als de gebeurtenis bij een wedstrijd hoort.",
+    "Wat al automatisch in de tijdlijn komt (promotie, degradatie, kampioenschap, clubnamen, trainers, stadions, jubilea uit de oprichtingsgegevens) hier NIET nog eens zetten."
+  ],
+  "gebeurtenissen": []
+}
