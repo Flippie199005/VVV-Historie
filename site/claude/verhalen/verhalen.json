@@ -1,0 +1,44 @@
+{
+  "fmt": 1,
+  "verhalen": [
+    {
+      "id": "barcelona-1976",
+      "titel": "Barcelona op bezoek",
+      "kop": "7 augustus 1976",
+      "datum": "1976-08-07",
+      "samenvatting": "Cruijff, Neeskens en FC Barcelona in Venlo. Foto's, filmbeelden en kranten vertellen het verhaal van deze oefenwedstrijd.",
+      "beeld": "b0054",
+      "tekst": "Op zaterdag 7 augustus 1976 speelde FC Barcelona zijn laatste oefenwedstrijd in Nederland bij FC VVV, toen getraind door [[p:rob-baan|Rob Baan]]. Het stadion was uitverkocht: ongeveer 20.000 toeschouwers, al noemt een krantenverslag 17.000.\n\n## De wedstrijd\n\nJohan Cruijff zette Barcelona vroeg op voorsprong. Na rust maakte Johan Neeskens 0-2, waarna [[p:jacques-hermans|Jacques Hermans]] in de 59e minuut de aansluitingstreffer maakte. In de 66e minuut kreeg FC VVV een strafschop, maar [[p:albert-van-der-weide|Albert van der Weide]] miste. Het bleef [[w:1976-08-07|1-2]].\n\n[[b:b0054]]\n\n## Wat de bronnen zeggen\n\nOver de minuut van de 0-1 zijn de kranten het niet eens: Het Parool noemt de zevende minuut, een ander knipsel de achtste. De opstellingen, wissels en kaarten staan bij de [[w:1976-08-07|wedstrijd]], met de krantenknipsels en filmbeelden uit de beeldbank.",
+      "wedstrijden": ["1976-08-07"],
+      "personen": ["rob-baan", "jacques-hermans", "albert-van-der-weide"],
+      "bronnen": ["Het Parool, 9 augustus 1976", "Algemeen Dagblad, 9 augustus 1976", "Krantenknipsels en filmbeelden in de beeldbank"],
+      "gepubliceerd": "2026-12-10"
+    },
+    {
+      "id": "bekerjaar-1959",
+      "titel": "Het bekerjaar 1959",
+      "kop": "Een beker voor Venlo",
+      "datum": "1959-06-17",
+      "samenvatting": "Van de wedstrijden op weg naar de finale tot de ploeg met de beker: volg het bekerjaar 1958-1959.",
+      "beeld": "b0116",
+      "tekst": "In het seizoen [[s:1958-1959]] won VVV, met trainer [[p:willy-kment|Willy Kment]], de KNVB-beker. Het is tot nu toe de enige keer dat de beker naar Venlo ging.\n\n## De weg naar de finale\n\nDe bekertocht begon op nieuwjaarsdag 1959 met een [[w:1959-01-01|2-14 bij Tiglieja]]. Daarna volgden vijf thuiswedstrijden: Wittenhorst, OSS '20, Enschedese Boys, Zwartemeer en in de halve finale Rapid JC. Tegen Rapid JC besliste [[p:herman-teeuwen|Herman Teeuwen]] het duel in de 57e minuut: [[w:1959-06-10|1-0]].\n\n## De finale\n\nOp 17 juni 1959 kwam ADO na zeven minuten nog op voorsprong. Herman Teeuwen, [[p:hans-sleven|Hans Sleven]], [[p:jan-klaassens|Jan Klaassens]] en [[p:jan-schatorje|Jan Schatorjé]] zorgden voor een [[w:1959-06-17|4-1]] zege, voor 24.000 toeschouwers.\n\n[[b:b0065]]",
+      "wedstrijden": ["1959-01-01", "1959-04-18", "1959-05-10", "1959-05-28", "1959-06-06", "1959-06-10", "1959-06-17"],
+      "personen": ["willy-kment", "herman-teeuwen", "hans-sleven", "jan-klaassens", "jan-schatorje", "gijs-nass"],
+      "seizoenen": ["1958-1959"],
+      "bronnen": ["Wedstrijdgegevens van deze site (twee bronnen per wedstrijd)"],
+      "gepubliceerd": "2026-12-10"
+    },
+    {
+      "id": "de-kraal",
+      "titel": "De Kraal",
+      "kop": "Het oude thuis",
+      "samenvatting": "Een elftal op het veld, een aftrap, een afscheid. Bekijk De Kraal door de ogen van de fotografen die erbij waren.",
+      "beeld": "b0555",
+      "tekst": "Aan de Kaldenkerkerweg lag De Kraal, het oude thuis van VVV. Hier speelde de club in de amateurtijd en, vanaf 1954, ook in het betaald voetbal.\n\nDe laatste competitiewedstrijd in De Kraal was op 6 februari 1972: [[w:1972-02-06|FC VVV - FC Eindhoven 1-0]]. Op 19 maart 1972 speelde VVV zijn eerste wedstrijd in [[st:de-koel|De Koel]].\n\n## Door de ogen van de fotografen\n\nVeel van de foto's van De Kraal komen uit de negatievencollectie van het Dagblad voor Noord-Limburg, die het Gemeentearchief Venlo bewaart. Hieronder staan ze bij elkaar; de cijfers van alle wedstrijden in De Kraal staan op de [[st:de-kraal|stadionpagina]].",
+      "stadions": ["de-kraal"],
+      "wedstrijden": ["1972-02-06"],
+      "bronnen": ["Wikipedia – Stadion De Kraal", "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie"],
+      "gepubliceerd": "2026-12-10"
+    }
+  ]
+}

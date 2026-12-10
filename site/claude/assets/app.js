@@ -294,9 +294,9 @@ function pSeizoenDeel(sn,dk,tab){
   const isAm=!!x.amateur;const stand=x.stand==='tables'?(D.tables||{})[sn]:x.stand;const me=stand&&stand.rows&&stand.rows.find(r=>r[9]);
   const coaches=x.trainer?[x.trainer]:trainersOf(all.filter(m=>m.cnt||m.am));
   /* kerncijfers van een deel: de regel van VVV in de stand van dat deel (brongegevens, geen eigen telling) */
-  const k=[];if(me){k.push(kpi(me[2],isAm?'competitieduels (amateurs, tellen apart)':'competitieduels'),kpi(`${me[3]}-${me[4]}-${me[5]}`,'W-G-V in de competitie'),kpi(`${me[6]}-${me[7]}`,'doelsaldo'),kpi(`${me[0]}e`,`in de ${x.stand==='tables'?esc(lvS(sn)||x.competitie):esc(x.bond)}`))}
+  const DL=((SZN(sn)||{}).delen||[]).find(y=>y.deel===dk);const k=[];if(DL){k.push(kpi(DL.wedstrijden,DL.tijdperk==='A'?'officiële duels (amateurs, tellen apart)':'officiële duels'),kpi(blk(DL),'W-G-V'),kpi(dsl(DL),'doelsaldo'));if(me)k.push(kpi(`${me[0]}e`,`in de ${x.stand==='tables'?esc(lvS(sn)||x.competitie):esc(x.bond)}`));const tp=(DL.topscorers||[])[0];if(tp)k.push(kpi(tp.goals,`${esc(tp.naam)}, clubtopscorer`))}else if(me){k.push(kpi(me[2],isAm?'competitieduels (amateurs, tellen apart)':'competitieduels'),kpi(`${me[3]}-${me[4]}-${me[5]}`,'W-G-V in de competitie'),kpi(`${me[6]}-${me[7]}`,'doelsaldo'),kpi(`${me[0]}e`,`in de ${x.stand==='tables'?esc(lvS(sn)||x.competitie):esc(x.bond)}`))}
   const dpm=x.doelpuntenmakers&&Object.entries(x.doelpuntenmakers).sort((a,b)=>b[1]-a[1]);
-  if(dpm&&dpm.length)k.push(kpi(dpm[0][1],`${esc(dpm[0][0])}, clubtopscorer`));
+  if(DL);else if(dpm&&dpm.length)k.push(kpi(dpm[0][1],`${esc(dpm[0][0])}, clubtopscorer`));
   else if(x.deel===DEFDEEL){const z=SZN(sn);const tp=z&&(z.topscorers||[])[0];if(tp)k.push(kpi(tp.goals,`${esc(tp.naam)}, clubtopscorer (heel seizoen)`))}
   const keuze=`<div class="deelkeuze" role="group" aria-label="Kies een deel van het seizoen">${dl.map(y=>`<a href="${Ud(sn,y.deel,tab)}"${y.deel===dk?' aria-current="page"':''}><b>${esc(deelLabel(y))}</b><span>${esc(y.ploeg)} · ${maandJ(y.van)} – ${maandJ(y.tot)}</span></a>`).join('')}</div>`;
   const sub=`${esc(x.ploeg)} · ${esc(x.bond)} · ${esc(x.competitie)}${x.van&&x.tot?' · '+fds(x.van)+' – '+fds(x.tot):''}${coaches.length?' · Trainer'+(coaches.length>1?'s':'')+': '+coaches.map(tlink).join(', '):''}`;
@@ -542,7 +542,7 @@ function pPersoon(id){
   const dead=(p&&p.dd!=null)||st.some(s=>s.dd);const dd=(p&&p.dd)||(st.find(s=>s.dd)||{}).dd||'';
   const life=[];
   life.push(b?`Geboren ${fds(b)}${gp?' in '+esc(gp):''}`:by?`Geboren in ${esc(String(by))}${gp?', '+esc(gp):''}`:`Geboortedatum onbekend${gp?' · geboren in '+esc(gp):''}`);
-  if(dead)life.push(dd?`Overleden ${fds(dd)}${dp?' in '+esc(dp):''}${p&&p.du?' (datum onzeker)':''}`:'Overleden (datum onbekend)');
+  const ol=(SS().overlijdensleeftijd||{})[id];if(dead)life.push(dd?`Overleden ${fds(dd)}${dp?' in '+esc(dp):''}${ol?` (${ol.jaren} jaar)`:''}${p&&p.du?' (datum onzeker)':''}`:'Overleden (datum onbekend)');
   if(p&&p.pos)life.push(POS[p.pos]);if(ll)life.push(esc(ll.replace('/',', ')));
   const inSq=p&&D.squad&&(D.squad.p||[]).some(q=>q.i===p.i);
   const roles=[];if(p&&(B||A||inSq))roles.push('Speler');if(t||ta||st.some(s=>s.f==='T'))roles.push('Trainer');if(st.some(s=>s.f==='Z'))roles.push('Voorzitter');if(st.some(s=>s.f==='B'))roles.push('Bestuur en management');
@@ -596,11 +596,17 @@ function trainerAmateur(a){
   <p class="small">${perType(a.per_type)}${(a.seizoenen||[]).length?' · seizoenen '+a.seizoenen.map(x=>`<a href="${U.season(x)}">${esc(x)}</a>`).join(', '):''}</p></section>`}
 /* trainer in het betaald voetbal: stats.json → trainers[] */
 function trainerSections(t,id){
-  const ms=M.filter(m=>m.cnt&&m.tr===t.naam);
+  const ms=M.filter(m=>m.cnt&&m.tr===t.naam);const ps=t.per_seizoen||{};
+  const dl=[];if(t.grootste_zege)dl.push(['Grootste zege',`${wref(t.grootste_zege)} (${fds(t.grootste_zege.d)})`]);if(t.zwaarste_nederlaag)dl.push(['Zwaarste nederlaag',`${wref(t.zwaarste_nederlaag)} (${fds(t.zwaarste_nederlaag.d)})`]);
+  if(t.debutanten!=null)dl.push(['Debutanten',`${t.debutanten} speler${t.debutanten===1?'':'s'} debuteerde${t.debutanten===1?'':'n'} onder deze trainer`]);
+  const per=(t.periodes||[]);
+  const rank=(L,k,l)=>(L||[]).length?`<div class="panel"><h3>${l}</h3><ol class="rank">${L.map(x=>`<li>${idlink(x.id,x.naam)} <span class="muted">${x[k]}${k==='goals'?' goal'+(x[k]>1?'s':''):' duels'}</span></li>`).join('')}</ol></div>`:'';
   return `<section class="sec"><h2>Trainer van VVV</h2><div class="kpis light">${kpi(t.wedstrijden,'officiële duels')}${kpi(blk(t),'W-G-V')}${t.winst_pct!=null?kpi(String(t.winst_pct).replace('.',',')+'%','gewonnen'):''}${kpi(dsl(t),'doelsaldo')}</div>${nsNoot(t)?`<p>${nsNoot(t)}</p>`:''}
   <p>${t.eerste?`Eerste duel: ${wref(t.eerste,fds(t.eerste.d)+' '+wtxt(t.eerste))}`:''}${t.laatste?` · laatste: ${wref(t.laatste,fds(t.laatste.d)+' '+wtxt(t.laatste))}`:''}</p>
-  <p class="small">${perType(t.per_type)}</p></section>
-  <section class="sec"><h3>Seizoenen</h3><div class="scroll"><table><thead><tr><th scope="col">Seizoen</th><th scope="col">Niveau</th><th scope="col" class="hide-s">Bijzonder</th><th scope="col" class="n">Plek</th><th scope="col">Trainer(s) dat seizoen</th></tr></thead><tbody>${(t.seizoenen||[]).map(sn=>{const z=SZN(sn)||{};const p=z.plek;return `<tr data-href="${U.season(sn)}"><td class="nw"><a href="${U.season(sn)}">${esc(sn)}</a></td><td class="small">${esc(lvS(sn))}</td><td class="hide-s">${labTags(labS(sn))}</td><td class="n">${p?esc(p.plaats)+'<span class="muted small">/'+p.van+'</span>':''}</td><td class="small">${(z.trainers||[]).map(tlink).join(', ')}</td></tr>`}).join('')}</tbody></table></div></section>
+  <p class="small">${perType(t.per_type)}</p>${dl.length?`<dl class="info">${dl.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>`:''}</section>
+  ${per.length>1||per.some(x=>x.interim)?`<section class="sec"><h3>Periodes</h3><div class="scroll"><table><thead><tr><th scope="col">Van</th><th scope="col">Tot en met</th><th scope="col" class="n">Duels</th><th scope="col" class="n">W-G-V</th><th scope="col" class="n hide-s">Doelsaldo</th></tr></thead><tbody>${per.map(x=>`<tr><td class="small">${wref(x.van,fds(x.van.d))}${x.interim?' <span class="tag k">interim</span>':''}</td><td class="small">${wref(x.tot,fds(x.tot.d))}</td><td class="n">${x.wedstrijden}</td><td class="n">${blk(x)}</td><td class="n hide-s">${dsl(x)}</td></tr>`).join('')}</tbody></table></div></section>`:''}
+  <section class="sec"><h3>Seizoenen</h3><div class="scroll"><table><thead><tr><th scope="col">Seizoen</th><th scope="col">Niveau</th><th scope="col" class="hide-s">Bijzonder</th><th scope="col" class="n">Plek</th><th scope="col" class="n">Duels</th><th scope="col" class="n">W-G-V</th><th scope="col" class="n hide-s">Doelsaldo</th><th scope="col" class="hide-s">Trainer(s) dat seizoen</th></tr></thead><tbody>${(t.seizoenen||[]).map(sn=>{const z=SZN(sn)||{};const p=z.plek;const r=ps[sn];return `<tr data-href="${U.season(sn)}"><td class="nw"><a href="${U.season(sn)}">${esc(sn)}</a></td><td class="small">${esc(lvS(sn))}</td><td class="hide-s">${labTags(labS(sn))}</td><td class="n">${p?esc(p.plaats)+'<span class="muted small">/'+p.van+'</span>':''}</td><td class="n">${r?r.wedstrijden:''}</td><td class="n">${r?blk(r):''}</td><td class="n hide-s">${r?dsl(r):''}</td><td class="small hide-s">${(z.trainers||[]).map(tlink).join(', ')}</td></tr>`}).join('')}</tbody></table></div><p class="small muted">Duels en W-G-V: alleen de officiële duels met deze trainer.</p></section>
+  ${(t.meest_gebruikt||[]).length||(t.topscorers||[]).length?`<section class="sec grid2">${rank(t.meest_gebruikt,'wedstrijden','Meest gebruikte spelers')}${rank(t.topscorers,'goals','Topscorers onder deze trainer')}</section>`:''}
   ${ms.length?`<section class="sec"><h3>Wedstrijden als trainer</h3><details><summary>Toon de wedstrijden</summary>${matchTable([...ms].reverse())}</details></section>`:''}`;
 }
 function staffSection(x){const fn={Z:'Voorzitter',B:'Bestuur en management',T:'Trainer'}[x.f]||x.f;
@@ -742,7 +748,7 @@ function pOver(tab){const t=['oprichting','tijdlijn','stadions'].includes(tab)?t
 /* clubfeiten: stats.json → totalen */
 function feitenBody(){
   const t=SS().totalen||{};const b=t.betaald,a=t.amateur;const op=D.oprichting&&D.oprichting.datum||'1903-02-07';
-  const k=[kpi(fds(op),'opgericht in Venlo'),t.seizoenen_betaald!=null?kpi(t.seizoenen_betaald,'seizoenen betaald voetbal'):'',b?kpi(nf(b.wedstrijden),'officiële duels betaald voetbal'):'',b?kpi(`${nf(b.W)}-${nf(b.G)}-${nf(b.V)}`,'W-G-V'):'',b?kpi(nf(b.voor),'doelpunten'):'',a?kpi(nf(a.wedstrijden),'officiële amateurduels (tellen apart)'):'',t.oefenduels!=null?kpi(nf(t.oefenduels),'oefenduels (tellen niet mee)'):'',t.spelers_betaald!=null?kpi(nf(t.spelers_betaald),'spelers in het betaald voetbal'):''].filter(Boolean);
+  const CJ=WEEK&&WEEK.club;const k=[kpi(fds(op),'opgericht in Venlo'),CJ&&CJ.jaren_sinds_oprichting!=null?kpi(CJ.jaren_sinds_oprichting,'jaar sinds de oprichting'):'',t.seizoenen_betaald!=null?kpi(t.seizoenen_betaald,'seizoenen betaald voetbal'):'',b?kpi(nf(b.wedstrijden),'officiële duels betaald voetbal'):'',b?kpi(`${nf(b.W)}-${nf(b.G)}-${nf(b.V)}`,'W-G-V'):'',b?kpi(nf(b.voor),'doelpunten'):'',a?kpi(nf(a.wedstrijden),'officiële amateurduels (tellen apart)'):'',t.oefenduels!=null?kpi(nf(t.oefenduels),'oefenduels (tellen niet mee)'):'',t.spelers_betaald!=null?kpi(nf(t.spelers_betaald),'spelers in het betaald voetbal'):''].filter(Boolean);
   const r=x=>x?`${wref(x)} (${fds(x.d)})`:'';const pl=(x,v,l)=>x?`${idlink(x.id,x.naam)} (${nf(x[v])}${l?' '+l:''})`:'';
   const rows=[['Opgericht',`${fd(op)} in Venlo, als Venlosche Voetbal Vereniging · <a href="#/vvv/oprichting">het verhaal</a>`],
     ['Eerste bekende duel',r(t.eerste_bekende_wedstrijd)],['Eerste officiële duel betaald voetbal',r(t.eerste_officiele_betaald)],
@@ -789,15 +795,6 @@ function pStadion(id){const x=(SS().stadions||{})[id];if(!x)return notFound();
 /* ---------- ONTDEKKEN: startpagina (opzet van de ontdekpagina van het ChatGPT-ontwerp, stijl van site/claude) ---------- */
 const BV=id=>{const b=BMAP[id];return b?{...b,cap:b.bijschrift||''}:null};
 const kortCap=t=>{t=String(t||'').split('\n')[0];return t.length>110?t.slice(0,107).replace(/\s+\S*$/,'')+'…':t};
-/* thema's: verwijzen naar bestaande pagina's (stadion, seizoen, wedstrijd) */
-const THEMAS=[
-  {kop:'Het oude thuis',titel:'De Kraal',tekst:'Een elftal op het veld, een aftrap, een afscheid. Bekijk De Kraal door de ogen van de fotografen die erbij waren.',beeld:'b0555',href:()=>U.stadion('de-kraal'),knop:'Naar De Kraal'},
-  {kop:'Een beker voor Venlo',titel:'Het bekerjaar 1959',tekst:'Van de wedstrijden op weg naar de finale tot de ploeg met de beker: volg het bekerjaar via de foto’s en het seizoen.',beeld:'b0116',href:()=>U.season('1958-1959'),knop:'Naar het seizoen'},
-  {kop:'7 augustus 1976',titel:'Barcelona op bezoek',tekst:'Cruijff, Neeskens en FC Barcelona in De Koel. Foto’s, filmbeelden en kranten vertellen het verhaal van deze oefenwedstrijd.',beeld:'b0054',href:()=>MID['1976-08-07']?U.match(MID['1976-08-07']):'#/wedstrijden',knop:'Naar de wedstrijd'}];
-/* "ga verder waar je bleef": laatst bekeken pagina's, alleen in deze browser */
-const RECENT_K='vvv-claude-recent';
-function recentLees(){try{return JSON.parse(localStorage.getItem(RECENT_K)||'[]')}catch(e){return []}}
-function recentBewaar(h,t){if(!h||h==='#/'||h.startsWith('#/zoeken'))return;try{const L=recentLees().filter(x=>x.h!==h);L.unshift({h,t});localStorage.setItem(RECENT_K,JSON.stringify(L.slice(0,6)))}catch(e){}}
 /* beelden van de dag: wisselt per kalenderdag (keuze, geen telling) */
 function dagBeelden(n){const L=BB.beelden.filter(b=>!isMedia(b)&&(b.thumb||b.bestand)&&['wedstrijdfoto','teamfoto','portret'].includes(b.soort)&&b.bijschrift);if(!L.length)return [];
   const d=new Date();let s=d.getFullYear()*372+d.getMonth()*31+d.getDate();const out=[];const seen=new Set();
@@ -814,24 +811,22 @@ function pHome(){
     <p class="ux-examples">Probeer <a href="#/zoeken/Honda">Honda</a> <a href="${U.season('1958-1959')}">Bekerjaar 1959</a> <a href="${U.stadion('de-kraal')}">De Kraal</a></p></div>
    ${hb?`<figure class="ux-photo"><button type="button" class="imgbtn" data-beeld="${esc(hb.id)}" aria-label="Vergroot de teamfoto van 1958-1959"><img src="${esc(bsrc(hb.kthumb||hb.thumb||hb.bestand))}" alt="Elftal van VVV 1958-1959 met de KNVB-beker"></button><figcaption><b>Een elftal. Een beker. Een herinnering voor altijd.</b><small>1958–1959 · ${bron(hb)}</small></figcaption></figure>`:''}
   </div></section>`;
-  const komt=vw?`<section class="ux-upcoming"><div class="wrap"><div><p class="eyebrow">De volgende wedstrijd, met een verleden</p><h2>${esc(vw.n)}</h2><p>${fd(vw.d)} · ${vw.t?esc(vw.t):'tijd nog niet bekend'}${vw.dagen===0?' · vandaag':vw.dagen===1?' · morgen':''}</p><small>Volgens het programma. Wijzigingen voorbehouden.</small></div>${TEG(vw.o)?`<a class="ux-button" href="${U.club(vw.o)}">Duik in de onderlinge historie</a>`:''}</div></section>`:'';
+  const komt=vw?`<section class="ux-upcoming"><div class="wrap"><div><p class="eyebrow">De volgende wedstrijd, met een verleden</p><h2>${esc(vw.n)}</h2><p>${fd(vw.d)} · ${vw.t?esc(vw.t):'tijd nog niet bekend'}${vw.dagen===0?' · vandaag':vw.dagen===1?' · morgen':''}</p>${W.tellers&&W.tellers.volgende_officiele_wedstrijd&&vw.c!=='V'?`<p class="ux-teller">Officieel duel nummer ${nf(W.tellers.volgende_officiele_wedstrijd)} in het betaald voetbal</p>`:''}<small>Volgens het programma. Wijzigingen voorbehouden.</small></div>${TEG(vw.o)?`<a class="ux-button" href="${U.club(vw.o)}">Duik in de onderlinge historie</a>`:''}</div></section>`:'';
   const deuren=`<nav class="ux-doors" aria-label="Snel naar"><div class="wrap">${[[ '#/wedstrijden','Wedstrijden','Vind dat ene duel'],['#/seizoenen','Seizoenen & selecties','Jaar voor jaar'],['#/personen','Spelers','De gezichten van VVV'],['#/palmares','Palmares','De prijzen en promoties'],['#/beeldbank','Beeldarchief','Duik in de collectie']].map(([h,t,s])=>`<a href="${h}"><b>${t}</b><span>${s}</span></a>`).join('')}</div></nav>`;
-  const themas=`<section class="ux-band ux-light"><div class="wrap"><div class="ux-title"><div><p class="eyebrow">De verhalen achter de cijfers</p><h2>Duik in een verhaal</h2></div><a href="#/vvv/tijdlijn">De hele tijdlijn</a></div>
-    <div class="ux-cards">${THEMAS.map(x=>{const b=BV(x.beeld);return `<article class="ux-card"><a href="${x.href()}">${b?`<img loading="lazy" src="${esc(bsrc(b.thumb||b.bestand))}" alt="">`:''}<div><p class="eyebrow">${esc(x.kop)}</p><h3>${esc(x.titel)}</h3><p>${esc(x.tekst)}</p><span class="ux-more">${esc(x.knop)} →</span></div></a>${b?`<p class="ux-credit">Foto: ${esc(b.bron||'onbekend')}</p>`:''}</article>`}).join('')}</div></div></section>`;
-  const rc=recentLees();
-  const verder=rc.length?`<section class="ux-band ux-shelf"><div class="wrap"><div class="ux-title"><h2>Ga verder waar je bleef</h2></div><div class="ux-chips">${rc.map(x=>`<a href="${esc(x.h)}">${esc(x.t)}</a>`).join('')}</div><p class="small muted">Alleen in deze browser bewaard.</p></div></section>`:'';
+  const vk=VERH.filter(x=>!x.concept).slice(0,3);
+  const themas=vk.length?`<section class="ux-band ux-light"><div class="wrap"><div class="ux-title"><div><p class="eyebrow">De verhalen achter de cijfers</p><h2>Duik in een verhaal</h2></div><a href="#/verhalen">Alle verhalen</a></div><div class="ux-cards">${vk.map(verhaalKaart).join('')}</div></div></section>`:'';
   const dag=dagBeelden(3);
   const kast=dag.length?`<section class="ux-band"><div class="wrap"><div class="ux-title"><div><p class="eyebrow">Elke dag iets te ontdekken</p><h2>Uit de archiefkast</h2></div><a href="#/beeldbank">Alle beelden</a></div><div class="gal ux-gal">${dag.map(b=>fig(b)).join('')}</div></div></section>`:'';
   const dw=(W.deze_week||[]).slice().sort((x,y)=>x.d.slice(5)<y.d.slice(5)?-1:x.d.slice(5)>y.d.slice(5)?1:x.d<y.d?-1:1).map(r=>{const m=MID[r.w];return `<li><span class="yr">${r.d.slice(0,4)}</span><span>${wref(r,r.naam)}<br><span class="muted small">${fdk(r.d)} · ${esc(m?tname(m):(D.types[r.c]||''))}</span></span><span class="r">${r.rond?`<span class="tag">${r.jaren} jaar</span> `:''}<span class="score">${esc(r.uitslag||'')}</span></span></li>`}).join('');
   const wk=W.week;
-  const week=`<section class="ux-band ux-light"><div class="wrap grid2"><div class="panel"><h2>Deze week in de historie</h2>${wk?`<p class="kicker">Week ${wk.nr} · ${fdk(wk.van)} – ${fdk(wk.tot)} ${wk.jaar}</p>`:''}${dw?`<ul class="list">${dw}</ul>`:'<p class="muted">Geen officiële wedstrijden op deze kalenderdagen.</p>'}</div>
+  const week=`<section class="ux-band ux-light"><div class="wrap grid2"><div class="panel"><h2>Deze week in de historie</h2>${wk?`<p class="kicker">Week ${wk.nr} · ${fdk(wk.van)} – ${fdk(wk.tot)} ${wk.jaar}</p>`:''}${dw?`<ul class="list">${dw}</ul>`:'<p class="muted">Geen officiële wedstrijden op deze kalenderdagen.</p>'}${jarigenBlok(W.jarigen)}</div>
     <div class="ux-side"><div><p class="eyebrow">Ontdek een andere kant</p><h2>Hoe begon het allemaal?</h2><p>Ontmoet de oprichters, blader door de clubgeschiedenis en ontdek hoe VVV door de jaren veranderde.</p><a class="ux-button dark" href="#/vvv/oprichting">Het verhaal van VVV</a></div>
      <div><p class="eyebrow">Toeval bestaat</p><h2>Een duel dat je nog niet kende</h2><p>Laat je verrassen door een wedstrijd uit het archief.</p><button type="button" class="ux-button dark" data-verras>Verras me</button></div>
      <p class="small muted">De weekhistorie wisselt elke week mee met de kalender.</p></div></div></section>`;
   const nw=nieuwsteBeelden(3);
   const nieuw=nw.length?`<section class="ux-band"><div class="wrap"><div class="ux-title"><h2>Onlangs toegevoegd</h2><a href="#/beeldbank">Alle beelden</a></div><div class="gal ux-gal">${nw.map(b=>fig(b)).join('')}</div></div></section>`:'';
   const meer=`<details class="ux-details wrap"><summary>Meer weekweetjes, mijlpalen en seizoenstatistieken</summary>${homeMeer()}</details>`;
-  return hero+komt+deuren+themas+verder+kast+week+nieuw+meer;
+  return hero+komt+deuren+themas+kast+week+nieuw+meer;
 }
 /* zoeken in het hele archief (#/zoeken/<tekst>): alleen filteren, de aantallen zijn rijen van de zoekresultaten */
 function pZoeken(q){q=String(q||'').trim();const ql=q.toLowerCase(),qn=NRM(q);
@@ -851,8 +846,54 @@ function pZoeken(q){q=String(q||'').trim();const ql=q.toLowerCase(),qn=NRM(q);
    ${sec('Wedstrijden',ms.length,matchTable(ms,{lim:30})+rijen(ms.length,'wedstrijd gevonden','wedstrijden gevonden')+(ms.length>30?`<p class="small"><a href="#/wedstrijden">Verder zoeken bij Wedstrijden</a> (zoekveld).</p>`:''))}
    ${sec('Beelden',bs.length,`<div class="gal">${bs.slice(0,12).map(b=>fig(b)).join('')}</div>${rijen(bs.length,'beeld gevonden','beelden gevonden')}${bs.length>12?'<p class="small"><a href="#/beeldbank">Verder zoeken in de beeldbank</a>.</p>':''}`)}</div>`}
 
+/* ---------- VERHALEN (site/claude/verhalen/verhalen.json; zie LEESMIJ.md daar) ---------- */
+let VERH=[];
+const verhaalHref=x=>'#/verhaal/'+encodeURIComponent(x.id);
+function verhaalKaart(x){const b=BV(x.beeld);return `<article class="ux-card"><a href="${verhaalHref(x)}">${b?`<img loading="lazy" src="${esc(bsrc(b.thumb||b.bestand))}" alt="">`:''}<div><p class="eyebrow">${esc(x.kop||'')}</p><h3>${esc(x.titel)}</h3><p>${esc(x.samenvatting||'')}</p><span class="ux-more">Lees het verhaal →</span></div></a>${b?`<p class="ux-credit">Foto: ${esc(b.bron||'onbekend')}</p>`:''}</article>`}
+/* links en beelden in de tekst: [[w:id|tekst]] [[p:id]] [[s:seizoen]] [[c:club]] [[st:stadion]] [[b:beeld]] */
+function vLink(t,id,lab){id=String(id).trim();
+  if(t==='w'){const m=MID[id];return m?`<a href="${U.match(m)}">${esc(lab||m.n+' '+sc(m))}</a>`:esc(lab||id)}
+  if(t==='p'){const x=PERS[id];return x?`<a href="${U.person(id)}">${esc(lab||x.n)}</a>`:esc(lab||id)}
+  if(t==='s')return allSeasons().includes(id)?`<a href="${U.season(id)}">${esc(lab||id)}</a>`:esc(lab||id);
+  if(t==='c')return TEG(id)?`<a href="${U.club(id)}">${esc(lab||id)}</a>`:esc(lab||id);
+  if(t==='st'){const s=(SS().stadions||{})[id];return s?`<a href="${U.stadion(id)}">${esc(lab||s.naam)}</a>`:esc(lab||id)}
+  return esc(lab||id)}
+function vInline(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[\[(w|p|s|c|st):([^\]|]+)(?:\|([^\]]+))?\]\]/g,(a,t,id,lab)=>vLink(t,id.replace(/&#39;/g,"'").replace(/&amp;/g,'&'),lab&&lab.replace(/&#39;/g,"'").replace(/&amp;/g,'&')))}
+function vTekst(txt){return String(txt||'').split(/\n\s*\n/).map(bl=>{bl=bl.trim();if(!bl)return '';
+  const bm=bl.match(/^\[\[b:([^\]|]+)\]\]$/);if(bm){const b=BV(bm[1]);return b?`<div class="vbeeld">${fig(b)}</div>`:''}
+  if(bl.startsWith('## '))return `<h2>${vInline(bl.slice(3))}</h2>`;
+  if(/^- /.test(bl))return `<ul>${bl.split('\n').map(l=>`<li>${vInline(l.replace(/^- /,''))}</li>`).join('')}</ul>`;
+  return `<p>${vInline(bl).replace(/\n/g,'<br>')}</p>`}).join('')}
+function pVerhalen(){const L=VERH.filter(x=>!x.concept);
+  return head('Verhalen','Artikelen over mooie momenten uit de historie van VVV, met de wedstrijden, mensen en beelden erbij.')+`<section class="sec wrap">${L.length?`<div class="ux-cards">${L.map(verhaalKaart).join('')}</div>`:'<p class="empty">Nog geen verhalen.</p>'}</section>`}
+function pVerhaal(id){const x=VERH.find(v=>v.id===id);if(!x)return notFound();
+  const hb=BV(x.beeld);
+  const ms=(x.wedstrijden||[]).map(w=>MID[w]).filter(Boolean).sort((a,b)=>a.d<b.d?-1:1);
+  const pers=(x.personen||[]).filter(i=>PERS[i]);
+  /* beelden: eigen keuze, anders alles wat aan de gekoppelde wedstrijden, seizoenen en stadions hangt */
+  let bs=[];if(x.beelden)bs=x.beelden.map(BV).filter(Boolean);else{const seen=new Set([x.beeld,...((x.tekst||'').match(/\[\[b:[^\]]+\]\]/g)||[]).map(s=>s.slice(4,-2))]);
+    for(const [t,L] of [['wedstrijd',x.wedstrijden],['stadion',x.stadions],['seizoen',x.seizoenen]])for(const k of L||[])for(const b of beeldenVan(t,k))if(!seen.has(b.id)){seen.add(b.id);bs.push(b)}}
+  /* kantlijn: kerncijfers uit stats.json van de koppelingen */
+  const side=[];
+  for(const s of x.seizoenen||[]){const z=SZN(s);if(z&&z.betaald)side.push(`<div class="panel"><h3>Seizoen <a href="${U.season(s)}">${esc(s)}</a></h3><p>${esc(lvS(s))}${z.plek?` · ${esc(z.plek.plaats)}e van ${z.plek.van}`:''}</p><p>${z.betaald.wedstrijden} officiële duels · ${blk(z.betaald)} · ${dsl(z.betaald)}</p>${labTags(labS(s))}</div>`)}
+  for(const s of x.stadions||[]){const st=(SS().stadions||{})[s];if(st)side.push(`<div class="panel"><h3><a href="${U.stadion(s)}">${esc(st.naam)}</a></h3><p>${esc(st.plaats||'')}${(st.thuisstadion_vvv||[]).length?' · thuisstadion van VVV':''}</p>${st.betaald?`<p>Betaald voetbal: ${nf(st.betaald.wedstrijden)} officiële duels (${blk(st.betaald)})</p>`:''}${st.amateur?`<p>Amateurtijd: ${nf(st.amateur.wedstrijden)} officiële duels (${blk(st.amateur)})</p>`:''}</div>`)}
+  if(ms.length===1){const m=ms[0];side.push(`<div class="panel"><h3>De wedstrijd</h3><p>${mlink(m,m.n+' '+sc(m))}</p><p class="small">${fd(m.d)} · ${esc(soortTxt(m))}${m.a?' · '+nf(m.a)+' toeschouwers':''}${m.tr?' · trainer '+esc(m.tr):''}</p></div>`)}
+  const meta=[x.auteur?'Door '+esc(x.auteur):'',x.gepubliceerd?'geplaatst '+fds(x.gepubliceerd):'',x.bijgewerkt?'bijgewerkt '+fds(x.bijgewerkt):''].filter(Boolean).join(' · ');
+  const ander=VERH.filter(v=>v.id!==x.id&&!v.concept).slice(0,3);
+  return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/verhalen">Verhalen</a></p>${x.kop?`<p class="eyebrow">${esc(x.kop)}</p>`:''}<h1 tabindex="-1">${esc(x.titel)}</h1>${x.samenvatting?`<p class="sub">${esc(x.samenvatting)}</p>`:''}${x.concept?'<p><span class="tag k">concept</span></p>':''}</div></section>
+  <div class="wrap">${hb?`<section class="sec vhoofd">${fig(hb)}</section>`:''}
+   <section class="sec vh-grid"><article class="vh-tekst">${vTekst(x.tekst)}${meta?`<p class="small muted">${meta}</p>`:''}${(x.bronnen||[]).length?`<p class="small muted">Bronnen: ${x.bronnen.map(esc).join('; ')}</p>`:''}</article><aside>${side.join('')}</aside></section>
+   ${pers.length?`<section class="sec"><h2>Mensen in dit verhaal</h2><ul class="ux-chips">${pers.map(i=>`<li>${idlink(i)}</li>`).join('')}</ul></section>`:''}
+   ${ms.length>1?`<section class="sec"><h2>De wedstrijden</h2>${matchTable(ms)}</section>`:''}
+   ${gallery(bs,'Beelden bij dit verhaal')}
+   ${ander.length?`<section class="sec"><h2>Meer verhalen</h2><div class="ux-cards">${ander.map(verhaalKaart).join('')}</div></section>`:''}</div>`}
+/* jarig deze week (week.json → jarigen): iedereen, ook oud-spelers; leeftijd uit de data */
+const ROLW={speler:'speler',trainer:'trainer',voorzitter:'voorzitter',bestuur:'bestuurder'};
+function jarigenBlok(L){if(!(L||[]).length)return '';
+  return `<h3 class="ux-sub">Jarig deze week</h3><ul class="list">${L.map(j=>`<li><span class="yr sm">${fdk(j.d)}</span><span>${idlink(j.id,j.naam)}<br><span class="muted small">${esc(ROLW[j.rol]||j.rol||'')}${j.wedstrijden?` · ${j.wedstrijden} officiële duels`:''}${j.huidige_selectie?' · huidige selectie':''}</span></span><span class="r">${j.overleden?`<span class="small muted">zou ${j.jaren} jaar zijn geworden</span>`:`<span class="tag">${j.jaren} jaar</span>`}</span></li>`).join('')}</ul>`}
+
 /* ---------- router ---------- */
-const NAVOF={'':'home',seizoenen:'seizoenen',seizoen:'seizoenen',wedstrijden:'wedstrijden',wedstrijd:'wedstrijden',personen:'personen',speler:'personen',tegenstanders:'tegenstanders',club:'tegenstanders',records:'records',palmares:'palmares',beeldbank:'beeldbank',vvv:'vvv',stadion:'vvv',zoeken:'home'};
+const NAVOF={'':'home',seizoenen:'seizoenen',seizoen:'seizoenen',wedstrijden:'wedstrijden',wedstrijd:'wedstrijden',personen:'personen',speler:'personen',tegenstanders:'tegenstanders',club:'tegenstanders',records:'records',palmares:'palmares',beeldbank:'beeldbank',vvv:'vvv',stadion:'vvv',zoeken:'home',verhalen:'verhalen',verhaal:'verhalen'};
 function route(){
   const raw=location.hash||'#/';
   if(!raw.startsWith('#/')){const n=oldToNew(raw);if(n){location.replace(n);return}}
@@ -872,6 +913,8 @@ function route(){
     case 'palmares':html=pPalmares();break;
     case 'beeldbank':html=pBeeldbank();break;
     case 'zoeken':html=pZoeken(a);break;
+    case 'verhalen':html=pVerhalen();break;
+    case 'verhaal':html=pVerhaal(a);break;
     case 'vvv':html=pOver(a);break;
     case 'tijdlijn':html=pOver('tijdlijn');break;
     case 'stadions':html=pOver('stadions');break;
@@ -882,7 +925,6 @@ function route(){
   for(const f of main.querySelectorAll('form.filters[id]'))runFilter(f.id);
   const nv=NAVOF[v||'']||'';document.querySelectorAll('[data-nav]').forEach(x=>{if(x.dataset.nav===nv||(nv==='palmares'&&x.dataset.nav==='records'&&x.closest('.mainnav')))x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')});
   const h1=main.querySelector('h1');document.title=(h1&&v?h1.textContent.replace(/\s+/g,' ').trim()+' · ':'')+'Historie VVV-Venlo';
-  if(h1&&v&&v!=='zoeken')recentBewaar(raw,h1.textContent.replace(/\s+/g,' ').replace(/ ?†/,'').trim());
   closeMore();window.scrollTo(0,0);if(h1&&ROUTED){h1.setAttribute('tabindex','-1');h1.focus({preventScroll:true})}ROUTED=true;
 }
 let ROUTED=false;
@@ -926,8 +968,8 @@ document.addEventListener('submit',e=>{const f=e.target.closest('[data-zoek]');i
   try{
     let v='';try{v=(await (await fetch('../version.json',{cache:'no-store'})).json()).v||''}catch(e){}
     const q=v?'?v='+v:'';const opt=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
-    const [d,bb,cl,st,wk]=await Promise.all([fetch('../data.json'+q).then(r=>r.json()),opt('../beelden.json'+q),opt('../clublogos.json'+q),opt('../stats.json'+q),opt('../week.json'+q)]);
-    STATS=st||{};WEEK=wk||null;
+    const [d,bb,cl,st,wk,vh]=await Promise.all([fetch('../data.json'+q).then(r=>r.json()),opt('../beelden.json'+q),opt('../clublogos.json'+q),opt('../stats.json'+q),opt('../week.json'+q),opt('verhalen/verhalen.json'+q)]);
+    STATS=st||{};WEEK=wk||null;VERH=(vh&&vh.verhalen)||[];
     if(cl)CLOGO=cl;
     if(bb){BB=bb;for(const b of BB.beelden)BMAP[b.id]=b}
     unpack(d);prep(d);buildIds();

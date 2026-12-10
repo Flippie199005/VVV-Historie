@@ -6,7 +6,7 @@
 const {JSDOM}=require('jsdom');const fs=require('fs');const path=require('path');
 const ROOT=path.resolve(__dirname,'..');
 const rd=f=>fs.readFileSync(path.join(ROOT,f),'utf8');
-const files={'stats.json':rd('site/stats.json'),'week.json':rd('site/week.json'),'clublogos.json':rd('site/clublogos.json'),'data.json':rd('site/data.json'),'beelden.json':rd('site/beelden.json'),'version.json':rd('site/version.json'),'media.json':rd('site/media.json')};
+const files={'stats.json':rd('site/stats.json'),'week.json':rd('site/week.json'),'clublogos.json':rd('site/clublogos.json'),'data.json':rd('site/data.json'),'beelden.json':rd('site/beelden.json'),'version.json':rd('site/version.json'),'media.json':rd('site/media.json'),'verhalen.json':rd('site/claude/verhalen/verhalen.json')};
 const fetchStub=u=>{const k=Object.keys(files).find(f=>u.includes(f));if(!k)return Promise.resolve({ok:false,json:()=>Promise.resolve(null),text:()=>Promise.resolve('')});
   return Promise.resolve({ok:true,text:()=>Promise.resolve(files[k]),json:()=>Promise.resolve(JSON.parse(files[k]))})};
 let fails=0,checks=0;const ok=(c,msg)=>{checks++;if(!c){fails++;console.log('  FOUT:',msg)}};
@@ -29,7 +29,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   const nw=N.w,n=nw.__n;ok(n&&n.M&&n.M.length,'site geladen');
 
   console.log('1. Pagina\'s renderen');
-  const routes=['#/vvv','#/vvv/oprichting','#/','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/2026-2027','#/seizoen/2026-2027/selectie','#/seizoen/1958-1959','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1965-08-15-2','#/personen','#/personen/staf','#/personen/bestuur','#/speler/huub-vercoulen','#/speler/rob-baan','#/speler/jo-van-daalen','#/tegenstanders','#/club/RKC%20Waalwijk','#/club/Jong%20PSV','#/records','#/records/eredivisie','#/palmares','#/beeldbank','#/vvv/tijdlijn','#/vvv/stadions','#/stadion/de-koel','#/stadion/de-kraal','#/personen/amateur-prof','#/speler/gijs-nass','#/speler/rob-baan','#/speler/toon-van-beek','#/bestaat-niet'];
+  const routes=['#/vvv','#/vvv/oprichting','#/','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/2026-2027','#/seizoen/2026-2027/selectie','#/seizoen/1958-1959','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1965-08-15-2','#/personen','#/personen/staf','#/personen/bestuur','#/speler/huub-vercoulen','#/speler/rob-baan','#/speler/jo-van-daalen','#/tegenstanders','#/club/RKC%20Waalwijk','#/club/Jong%20PSV','#/records','#/records/eredivisie','#/palmares','#/beeldbank','#/vvv/tijdlijn','#/vvv/stadions','#/stadion/de-koel','#/stadion/de-kraal','#/personen/amateur-prof','#/verhalen','#/verhaal/bekerjaar-1959','#/verhaal/barcelona-1976','#/verhaal/de-kraal','#/zoeken/Honda','#/speler/gijs-nass','#/speler/rob-baan','#/speler/toon-van-beek','#/bestaat-niet'];
   for(const r of routes){await go(nw,r);const t=txt(nw,'#main');ok(t.length>40&&!/undefined|NaN|\[object|null/.test(t),r+' geeft lege of foute inhoud: '+(t.match(/.{0,60}(undefined|NaN|\[object|null).{0,40}/)||[t.slice(0,120)])[0]);console.log('  ',r,t.length,'|',t.slice(0,90))}
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));
 
@@ -52,13 +52,22 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   for(const i of WK.weetjes_week)ok(home.includes(WK.weetjes[i].kop),'weetje '+WK.weetjes[i].kop);
   for(const j of WK.jubilea)ok(home.includes(j.jaren+' jaar'),'jubileum '+j.tekst);
   for(const m of WK.mijlpalen)ok(home.includes(m.label),'mijlpaal '+m.label);
-  const dw=[...nw.document.querySelectorAll('.panel')].find(p=>/Deze week in de historie/.test(p.textContent));ok(dw&&dw.querySelectorAll('li').length===WK.deze_week.length,'deze week: '+WK.deze_week.length+' duels uit week.json');
+  const dw=[...nw.document.querySelectorAll('.panel')].find(p=>/Deze week in de historie/.test(p.textContent));ok(dw&&dw.querySelector('ul.list').querySelectorAll('li').length===WK.deze_week.length,'deze week: '+WK.deze_week.length+' duels uit week.json');
   ok(!/achterstand/i.test(home),'achterstand niet getoond');
   // ontdekpagina als startpagina
   await go(nw,'#/');ok(/Onze club/i.test(txt(nw,'.ux-hero h1'))&&nw.document.querySelector('form[data-zoek]'),'ontdekpagina: hero met zoekveld');
   ok(nw.document.querySelectorAll('.ux-doors a').length===5&&nw.document.querySelectorAll('.ux-card').length===3,'ontdekpagina: vijf deuren en drie verhalen');
   ok(nw.document.querySelector('details.ux-details .seasonband'),'ontdekpagina: oude startinhoud in het uitklapblok');
   {const f=nw.document.querySelector('form[data-zoek]');f.querySelector('input').value='Honda';f.dispatchEvent(new nw.Event('submit',{bubbles:true,cancelable:true}));await sleep(10);nw.dispatchEvent(new nw.HashChangeEvent('hashchange'));await sleep(5);ok(/Keisuke Honda/.test(txt(nw,'#main')),'zoeken: Honda vindt Keisuke Honda')}
+  // verhalen, jarigen, nieuwe velden van C
+  {const VH=JSON.parse(files['verhalen.json']).verhalen;await go(nw,'#/verhalen');ok(nw.document.querySelectorAll('.ux-card').length===VH.filter(v=>!v.concept).length,'verhalen: overzicht');
+   for(const v of VH){await go(nw,'#/verhaal/'+v.id);const t=txt(nw,'#main');ok(t.includes(v.titel)&&!/\[\[/.test(t),'verhaal '+v.id+': tekst zonder losse [[codes]]');
+     for(const w of v.wedstrijden||[])ok(nw.document.querySelector('a[href="#/wedstrijd/'+w+'"]'),'verhaal '+v.id+': link naar '+w)}}
+  await go(nw,'#/');{const J=WK.jarigen||[];const t=txt(nw,'#main');ok(J.every(j=>t.includes(j.naam)),'ontdek: jarig deze week ('+J.length+')');const o=J.find(j=>j.overleden);if(o)ok(t.includes('zou '+o.jaren+' jaar zijn geworden'),'jarig: overleden')}
+  ok(txt(nw,'.ux-upcoming').includes(WK.tellers.volgende_officiele_wedstrijd.toLocaleString('nl-NL')),'ontdek: officieel duel nummer uit tellers');
+  await go(nw,'#/speler/rob-baan');ok(/Periodes/.test(txt(nw,'#main'))&&/Meest gebruikte spelers/.test(txt(nw,'#main'))&&/41 spelers debuteerden/.test(txt(nw,'#main')),'trainer: periodes, meest gebruikt, debutanten');
+  await go(nw,'#/speler/frans-swinkels');ok(new RegExp('\\('+ST.overlijdensleeftijd['frans-swinkels'].jaren+' jaar\\)').test(txt(nw,'.hero')),'overlijdensleeftijd');
+  await go(nw,'#/vvv');ok(new RegExp(WK.club.jaren_sinds_oprichting+'\\s*jaar sinds de oprichting').test(txt(nw,'#main')),'clubfeiten: jaren sinds oprichting');
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);
@@ -121,7 +130,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/seizoen/1954-1955');ok(nw.document.querySelectorAll('.deelkeuze a').length===3&&/na de fusie/.test(txt(nw,'.deelkeuze a[aria-current]')),'1954-1955: drie delen, standaard KNVB na de fusie');
   const knvbN=nw.document.querySelectorAll('#sf-res tbody tr').length;
   await go(nw,'#/seizoen/1954-1955/nbvb');const nb=nw.document.querySelectorAll('#sf-res tbody tr').length;ok(nb===12&&knvbN===28,'wedstrijden NBVB 12 / KNVB 28: '+nb+' / '+knvbN);
-  await go(nw,'#/seizoen/1954-1955/knvb-najaar');ok(/2-0-7/.test(txt(nw,'.hero .kpis'))&&/12e/.test(txt(nw,'.hero .kpis'))&&/Stand bij het afbreken/.test(txt(nw,'#main')),'KNVB najaar: kerncijfers uit de stand: '+txt(nw,'.hero .kpis'));
+  await go(nw,'#/seizoen/1954-1955/knvb-najaar');ok(/2-0-7/.test(txt(nw,'.hero .kpis'))&&/12e/.test(txt(nw,'.hero .kpis'))&&/Coy Koopal/.test(txt(nw,'.hero .kpis'))&&/Stand bij het afbreken/.test(txt(nw,'#main')),'KNVB najaar: kerncijfers uit de stand: '+txt(nw,'.hero .kpis'));
   await go(nw,'#/seizoen/1954-1955/nbvb/selectie');ok(nw.document.querySelectorAll('.sq').length===20,'NBVB-selectie 20 spelers');
   await go(nw,'#/seizoen/1976-1977');ok(/Tweepuntensysteem/.test(txt(nw,'#main')),'1976-1977: tweepuntensysteem');
   await go(nw,'#/seizoen/1995-1996');ok(!/Tweepuntensysteem/.test(txt(nw,'#main')),'1995-1996: geen tweepuntensysteem');

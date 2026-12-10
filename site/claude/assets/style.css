@@ -534,3 +534,22 @@ dl.mijl{margin:0 0 10px}
 .ux-details .hero.intro{margin-top:20px}
 @media (max-width:900px){.ux-hero-grid{grid-template-columns:1fr;gap:32px}.ux-doors .wrap{grid-template-columns:repeat(2,1fr)}.ux-doors a{border-left:0!important;border-bottom:1px solid #333}.ux-cards,.ux-gal{grid-template-columns:1fr}.ux-hero{padding:36px 0 44px}}
 @media (min-width:600px) and (max-width:900px){.ux-cards,.ux-gal{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- verhalen ---------- */
+.ux-teller{color:var(--geel);font-family:var(--head);text-transform:uppercase;letter-spacing:.03em}
+.ux-sub{font-family:var(--head);font-size:20px;margin:24px 0 6px}
+.hero .eyebrow{margin-bottom:0}
+.vh-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:start}
+.vh-tekst{font-size:18px;line-height:1.65;max-width:720px}
+.vh-tekst h2{font-family:var(--head);font-size:28px;margin:34px 0 10px}
+.vh-tekst p{margin:0 0 16px}
+.vh-tekst .vbeeld{margin:24px 0}
+.vh-tekst .vbeeld figure{margin:0;background:var(--surface);border:1px solid var(--line)}
+.vh-tekst .vbeeld img{width:100%;display:block}
+.vh-tekst .vbeeld figcaption,.vhoofd figcaption{font-size:14px;line-height:1.45;padding:10px 12px}
+.vh-grid aside{display:flex;flex-direction:column;gap:14px}
+.vh-grid aside .panel p{margin:0 0 6px}
+.vhoofd figure{margin:0;max-width:980px;background:var(--surface);border:1px solid var(--line)}
+.vhoofd img{width:100%;max-height:560px;object-fit:contain;background:#111;display:block}
+.vhoofd .imgbtn{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in}
+@media (max-width:900px){.vh-grid{grid-template-columns:1fr}.vh-tekst{font-size:17px}}
