@@ -50,7 +50,8 @@ s2627=[
 ("2026-09-18","Jong FC Utrecht",V,"1-3"),("2026-09-26","FC Volendam",V,"3-2"),("2026-10-04",V,"Roda JC Kerkrade","2-0"),
 ("2026-10-09","Jong Ajax",V,"0-3"),("2026-10-16",V,"Jong AZ","4-4"),("2026-10-24","FC Dordrecht",V,"2-4"),
 ("2026-10-31","MVV Maastricht",V,"1-2"),("2026-11-06",V,"Jong PSV","1-1"),("2026-11-14",V,"FC Eindhoven","1-2"),
-("2026-11-20","FC Den Bosch",V,"1-0"),("2026-12-04","Vitesse",V,"2-3")]
+("2026-11-20","FC Den Bosch",V,"1-0"),("2026-12-04","Vitesse",V,"2-3"),
+("2026-12-08",V,"RKC Waalwijk","0-3")]
 for d,h,a,sc in s2627: rows.append(("2026-2027",d,"Competitie",h,a,sc,"",TOTO))
 rows.append(("2026-2027","2026-10-28","KNVB Beker",V,"Vitesse","0-2","1e ronde; uitgeschakeld",TOTO))
 rows.append(("2022-2023","2023-01-11","KNVB Beker",V,"FC Emmen","2-3","2e ronde","ESPN wedstrijd 655619"))

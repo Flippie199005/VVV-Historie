@@ -13,6 +13,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Seizoen 1954-55 in drie delen, de extra competitie van 1983 als oefenduels, nacompetities en
   periodetitels (1982-83).
 - Bronnenlijst per wedstrijd (`wedstrijd_bronnen.json`), controlelijst en seizoensstatus.
+- Blok "wedstrijd van afgelopen dinsdag" (10-12-2026): **VVV-Venlo – RKC Waalwijk 0-3 (0-1)**, inhaalduel
+  van speelronde 17 op di 8-12-2026 (was 27-11). Ingevoerd volgens `UPDATE.md`: uitslag, ruststand,
+  opstelling met basis/invallers en wisselminuten, doelpunten met minuut (De Wijs 24', Stokkers 81',
+  Varela 83'), kaarten met minuut (Clancy geel 32' en tweede geel 38', Verstraeten 63'; RKC: Van
+  Gelderen 38', Kuijpers 52'), 4.305 toeschouwers, scheidsrechter Niels Boel, stadion De Koel
+  (afgeleid), stand na 18 duels (VVV 3e). Bronnen: Transfermarkt en voetbal.com (alles gelijk),
+  Wikipedia als derde bron in `wedstrijd_bronnen.json`, met beoordeelde verschillen (4.306
+  toeschouwers, RKC-wissels 71'/87', kopieerfout bij de doelman van RKC). Selectie 2026-27 is compleet
+  (alle 26 spelers met een officieel duel staan erin, geen nieuwe spelers). `week.json` →
+  `achterstand` is leeg; `check.py` 0 fouten, `node test.js` zonder fouten. Het punt "A – achterstand"
+  bij C is hiermee afgehandeld.
 
 **Openstaand**
 - Punten uit `docs/CONTROLE.md`, onder andere:
@@ -42,7 +53,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (verzoek 1).
 
 **Klaar voor andere chat**
-- —
+- **C – Wikipedia-kopie verouderd:** in `pipeline/wikipedia/VVV-Venlo in het seizoen 2026_27.txt` staat
+  VVV–RKC (8-12-2026) nog als "Nog te spelen", zonder uitslag. `scripts/wikipedia_ophalen.py` slaat
+  bestaande bestanden over (`if os.path.exists(pad): continue`), dus `wikipedia.yml` ververst het
+  lopende seizoen nooit. Voorstel: het lopende seizoen altijd opnieuw ophalen (of een optie
+  `--opnieuw`). Tot dan staat Wikipedia bij dit duel handmatig in `wedstrijd_bronnen.json` onder
+  dezelfde naam, zodat het samenvalt met de automatische vergelijking zodra de kopie ververst is.
 
 ## B – Data-amateur
 

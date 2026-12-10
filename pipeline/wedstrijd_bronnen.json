@@ -820,5 +820,31 @@
    "bron": "Wikipedia – VVV-Venlo in het seizoen 2023/24",
    "beoordeling": "Wikipedia heeft de minuten van de twee doelpunten verwisseld; de wedstrijdbeelden van ESPN, Transfermarkt en voetbal.com geven Verheijen 32e en Schroijen 63e minuut."
   }
+ ],
+ "2026-12-08|RKC Waalwijk": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2026/27",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "kaarten",
+    "wissels",
+    "opstelling",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "toeschouwers 4.306 (site: 4.305)",
+    "wissel Familia-Castillo–Held in de 87e minuut (site: 88e)",
+    "wissel Van de Loo–Nap in de 71e minuut (site: 70e)",
+    "noemt Schoonderwaldt als doelman van RKC (site: Niek Schiks)"
+   ]
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
+   "beoordeling": "Transfermarkt en voetbal.com geven allebei 4.305 toeschouwers, de wissels van RKC in de 70e en 88e minuut en Niek Schiks in het doel van RKC; Wikipedia wijkt daar op kleine punten af (de doelman is een kopieerfout)."
+  }
  ]
 }

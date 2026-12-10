@@ -11,10 +11,10 @@
   "venster_tot": "2027-02-07"
  },
  "laatste_wedstrijd": {
-  "w": "2026-12-04",
-  "d": "2026-12-04",
-  "naam": "Vitesse - VVV-Venlo",
-  "uitslag": "2-3",
+  "w": "2026-12-08",
+  "d": "2026-12-08",
+  "naam": "VVV-Venlo - RKC Waalwijk",
+  "uitslag": "0-3",
   "c": "C"
  },
  "volgende_wedstrijd": {
@@ -145,18 +145,6 @@
     "o": "Almere City FC"
    },
    "id": "michael-davis"
-  },
-  {
-   "afstand": 0,
-   "soort": "duels",
-   "label": "25 duels",
-   "tekst": "Thomas Janssen kan zijn 25e officiële duel voor VVV spelen (nu 24).",
-   "bij": {
-    "d": "2026-12-11",
-    "n": "Almere City - VVV-Venlo",
-    "o": "Almere City FC"
-   },
-   "id": "thomas-janssen"
   },
   {
    "afstand": 1,
@@ -406,11 +394,5 @@
   11,
   10
  ],
- "achterstand": [
-  {
-   "d": "2026-12-08",
-   "o": "RKC Waalwijk",
-   "n": "VVV-Venlo - RKC Waalwijk"
-  }
- ]
+ "achterstand": []
 }
