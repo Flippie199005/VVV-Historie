@@ -942,5 +942,52 @@
    "nl.wikipedia – Eerste divisie 2004/05 (nacompetitie)"
   ],
   "notitie": "De rij van VVV in de Wikipedia-stand wijkt af; RSSSF en de eigen uitslagen geven VVV 4 punten (6-13)."
+ },
+ "1922-1923": {
+  "naam": "Promotiecompetitie 1923",
+  "opzet": "Groep van drie kampioenen van de 2e klasse Zuid (Alliance, VVV, Roermondia), heen en terug; de winnaar promoveert naar de 1e klasse Zuid.",
+  "groepen": [
+   {
+    "naam": "Promotiecompetitie 1e klasse Zuid",
+    "uitslagen": [
+     [
+      "Alliance",
+      "RFC Roermond",
+      2,
+      1
+     ],
+     [
+      "RFC Roermond",
+      "VVV",
+      2,
+      1
+     ],
+     [
+      "RFC Roermond",
+      "Alliance",
+      1,
+      2
+     ],
+     [
+      "VVV",
+      "Alliance",
+      1,
+      2
+     ],
+     [
+      "VVV",
+      "RFC Roermond",
+      1,
+      0
+     ]
+    ]
+   }
+  ],
+  "bronnen": [
+   "Dagblad van Noord-Brabant 23-04-1923 en Algemeen Handelsblad 23-04-1923 (Alliance–Roermondia 2-1)",
+   "Limburger Koerier 08-05-1923 (R.F.C.–Alliance 1-2)",
+   "Limburger Koerier en Nieuwe Venlosche Courant (duels van VVV)"
+  ],
+  "notitie": "Alliance–VVV (21-5-1923, 0-3) werd ongeldig verklaard omdat VVV met de geschorste Mansfelders speelde; bij de overspeling op 17-6-1923 kwam VVV niet opdagen en kreeg het de punten tegen. Dat duel staat niet in de stand (geen gespeelde uitslag). VVV–Roermondia (3-6-1923) eindigde op het veld in 1-1; na protest van VVV werd het 1-0. Alliance promoveerde naar de 1e klasse Zuid."
  }
 }

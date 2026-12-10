@@ -51,6 +51,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Courant van 22-5 heeft de regels van VVV en Roermondia verwisseld (geen ontbrekend duel).
     De reglementaire nederlaag van 17-6 is niet als duel opgenomen (niet gespeeld), alleen in de
     notitie. Gemeld aan A/C: type X bij een amateurduel (ongeldig verklaarde promotiewedstrijd).
+  - promotiecompetitie 1923 staat nu ook in `pipeline/nacompetitie.json` (seizoen 1922-1923,
+    5 gespeelde uitslagen), zodat `data.json` → `nacompetitie` de stand geeft: Alliance 6, VVV 2,
+    Roermondia 2. Het ongeldig verklaarde duel en de reglementaire nederlaag staan in de notitie.
+    Voor C: `DATAMODEL.md` noemt bij `nacompetitie` nog "11 seizoenen"; het zijn er nu 12 (eerste
+    uit de amateurtijd). Voor D: controleren of de nacompetitie-weergave een amateurseizoen toont.
   - 1922-23, twee spelers Delsing? De verslagen noemen een doelman Delsing en een aanvaller Delsing
     die scoort. In `spelers` staat alleen de doelpuntenmaker als "Delsing". Graag voornamen.
   - 1922-23: opstellingen ontbreken nog bij alle duels; alleen genoemde doelpuntenmakers staan erin.
