@@ -416,7 +416,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - —
 
 **Klaar voor andere chat**
-- —
+- **A – trainer Zilveren Bal 1954:** volgens Dave (10-12-2026) was de trainer bij de Zilveren Bal
+  dezelfde als in het KNVB-najaar 1954: Arend Koolen. Graag `tr: "Arend Koolen"` bij de vier duels van
+  de Zilveren Bal (15, 22 (2x) en 29 augustus 1954). De palmares van `site/claude/` toont hem nu al via
+  het deel KNVB-najaar; met het veld erbij staat hij ook bij de wedstrijden.
 
 ## E – Beeldbank
 
