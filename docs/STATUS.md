@@ -235,6 +235,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **Uitzondering filterlijsten** (besluit Dave 10-12-2026): een frontend mag bij een door de bezoeker
   gefilterde lijst de zichtbare rijen optellen (aantal, W-G-V, doelpunten). In AFSPRAKEN.
 
+- **Getallen die D miste** (10-12-2026): trainers met `per_seizoen`, `periodes` (met `interim`),
+  `meest_gebruikt`, `topscorers`, `debutanten`, grootste zege/zwaarste nederlaag; `seizoenen[1954-1955].delen`
+  (W-G-V en topscorers per deel); `overlijdensleeftijd`; `week.json` → `club` (jaren sinds de
+  oprichting), `tellers` (volgende officiële wedstrijd nr., doelpunt nr. …) en `jarigen`.
+- **Besluiten Dave 10-12-2026:** jarig deze week voor iedereen; persoonlijke jubilea/mijlpalen alleen
+  huidige selectie en staf; jeugdploegen krijgen het logo van de moederclub (in `logo_per_seizoen`;
+  nu nog 87 tegenstanders zonder logo). In AFSPRAKEN en CLAUDE.md.
+- Werkaantekeningen in `stadions.json` staan nu in een apart veld `open` (niet op de site).
+
 **Openstaand**
 - Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
@@ -243,6 +252,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **D – je lijst "getallen die de frontend nu mist"** is afgehandeld (zie hierboven en DATAMODEL):
+  `trainers[].per_seizoen/periodes/meest_gebruikt/topscorers/debutanten/grootste_zege/zwaarste_nederlaag`,
+  `seizoenen['1954-1955'].delen`, `overlijdensleeftijd`, `week.json` → `club`, `tellers`, `jarigen`
+  (iedereen; bij `overleden` "zou … jaar zijn geworden"). Jeugdploegen hebben nu een logo via
+  `logo_per_seizoen`. Je punt in jouw kopje kan weg.
 - **A en B – wachtrij:** de wachtrij van het beheerscherm wordt niet meer met de hand verwerkt; dat
   gebeurt automatisch. Daves invoer wint van alle andere bronnen. Vind je een afwijkende bron,
   overschrijf het dan niet maar meld het hier (zie `pipeline/beheer/overschreven.json`).

@@ -88,7 +88,11 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 ### Selecties en jubilea
 - Iedereen die in een seizoen voor VVV speelde, hoort bij de selectie van dat seizoen, ook als
   hij op geen enkele officiële selectielijst staat.
-- Persoonlijke jubilea alleen voor mensen die nu bij de club zijn (huidige selectie en staf).
+- Persoonlijke jubilea en mijlpalen (duels, goals, debuut, ranglijst passeren) alleen voor mensen die nu
+  bij de club zijn (huidige selectie en staf). Verjaardagen ("jarig deze week") voor iedereen, ook
+  oud-spelers en clubmensen (besluit Dave 10-12-2026).
+- Jeugd- en tweede elftallen (Jong PSV, FC Neuss 2 …) krijgen het logo van de moederclub (besluit Dave
+  10-12-2026).
 
 ## Bronnen
 

@@ -7,6 +7,8 @@ voor de week van de peildatum:
   mijlpalen      wat er bij de komende wedstrijden te halen valt (duels, goals, ranglijsten, clubtellers)
   deze_week      officiële wedstrijden uit deze kalenderweek in eerdere jaren
   weetjes        een vaste lijst feiten + drie voor deze week (vaste keuze per weeknummer)
+  jarigen        iedereen (spelers en clubmensen, ook oud-spelers) die deze week jarig is
+  club, tellers  jaren sinds de oprichting; tellers officiële profduels (volgende wedstrijd nr. N, doelpunt nr. N …)
   achterstand    duels uit het programma met een datum vóór de peildatum die nog niet in data.json staan
 
 Telregels (docs/AFSPRAKEN.md): alleen officiële duels (C, B, P, E) uit het betaald voetbal.
@@ -355,7 +357,38 @@ def main():
         volgende['dagen'] = (date.fromisoformat(f['d']) - peil).days
         volgende['feiten'] = feiten_tegenstander(f, d, st, M, wids, cm, sel_ids, P)
 
+    # ---------- jarig deze week: iedereen (spelers en clubmensen), ook oud-spelers (besluit Dave 10-12-2026) ----------
+    sel_set = set(sel_ids); jarigen = []
+    staf_rol = {'T': 'trainer', 'Z': 'voorzitter', 'B': 'bestuur'}
+    for p in list(P) + list(d.get('staff', [])):
+        b = p.get('b') or ''
+        if len(b) != 10 or not p.get('id'): continue
+        for k in range(7):
+            dag = maandag + timedelta(days=k)
+            if op_jaar(b[5:], dag.year) == dag and dag.year > int(b[:4]):
+                x = {'id': p['id'], 'naam': p['n'], 'd': dag.isoformat(), 'jaren': dag.year - int(b[:4]),
+                     'rol': staf_rol.get(p.get('f'), 'speler') if 'f' in p else 'speler'}
+                if p.get('dd'): x['overleden'] = True
+                if p['id'] in sel_set: x['huidige_selectie'] = True
+                if x['rol'] == 'speler' and betaald(p['id']).get('wedstrijden'): x['wedstrijden'] = betaald(p['id'])['wedstrijden']
+                jarigen.append(x)
+    jarigen = list({(x['id'], x['d']): x for x in jarigen}.values())
+    jarigen.sort(key=lambda x: (x['d'], -x.get('wedstrijden', 0), x['naam']))
+
+    # ---------- club: jaren sinds de oprichting en tellers (officiële profduels) ----------
+    opr = pd((d.get('oprichting') or {}).get('datum') or OPRICHTING.isoformat())
+    jaren_opr = peil.year - opr.year - ((peil.month, peil.day) < (opr.month, opr.day))
+    gf_tot = sum(m['gf'] for _, m in cm); w_tot = sum(1 for _, m in cm if uitslag(m) == 'W')
+    niveau_nu = d['levels'].get(seizoen_van(laatste))
+    tellers = {'officiele_duels': len(cm), 'volgende_officiele_wedstrijd': len(cm) + 1,
+               'competitieduels_niveau': sum(1 for _, m in cm if m['c'] == 'C' and d['levels'].get(seizoen_van(m)) == niveau_nu),
+               'niveau': niveau_nu, 'thuisduels': sum(1 for _, m in cm if m['h']),
+               'doelpunten': gf_tot, 'volgend_rond_doelpunt': (gf_tot // 100 + 1) * 100, 'doelpunten_nog': (gf_tot // 100 + 1) * 100 - gf_tot,
+               'overwinningen': w_tot, 'volgende_ronde_overwinning': (w_tot // 50 + 1) * 50, 'overwinningen_nog': (w_tot // 50 + 1) * 50 - w_tot}
+    tellers['volgend_competitieduel_niveau'] = tellers['competitieduels_niveau'] + 1
+
     out = {'fmt': 1, 'peildatum': peil.isoformat(), 'gebouwd_met': d['generated'],
+           'club': {'oprichting': opr.isoformat(), 'jaren_sinds_oprichting': jaren_opr}, 'tellers': tellers, 'jarigen': jarigen,
            'uitleg': 'Startscherm van de week. Alleen officiële duels uit het betaald voetbal. Persoonlijke jubilea '
                      'alleen voor de huidige selectie en de huidige trainer. Teksten zonder HTML; links via w, id, club, seizoen.',
            'week': {'jaar': jaar, 'nr': weeknr, 'van': maandag.isoformat(), 'tot': zondag.isoformat(), 'venster_tot': eind.isoformat()},
@@ -364,7 +397,7 @@ def main():
            'deze_week': deze_week, 'weetjes': W, 'weetjes_week': keuze, 'achterstand': achterstand}
     json.dump(out, open(os.path.join(SITE, 'week.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f"week {jaar}-{weeknr} (peil {peil}): {len(jubilea)} jubilea, {len(mijlpalen)} mijlpalen, "
-          f"{len(deze_week)} duels deze week, {len(W)} weetjes; achterstand {len(achterstand)}")
+          f"{len(deze_week)} duels deze week, {len(W)} weetjes, {len(jarigen)} jarigen; achterstand {len(achterstand)}")
 
 
 if __name__ == '__main__':

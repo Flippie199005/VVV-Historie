@@ -2,6 +2,121 @@
  "fmt": 1,
  "peildatum": "2026-12-10",
  "gebouwd_met": "2026-12-10",
+ "club": {
+  "oprichting": "1903-02-07",
+  "jaren_sinds_oprichting": 123
+ },
+ "tellers": {
+  "officiele_duels": 2815,
+  "volgende_officiele_wedstrijd": 2816,
+  "competitieduels_niveau": 1502,
+  "niveau": "Eerste Divisie",
+  "thuisduels": 1404,
+  "doelpunten": 4209,
+  "volgend_rond_doelpunt": 4300,
+  "doelpunten_nog": 91,
+  "overwinningen": 1022,
+  "volgende_ronde_overwinning": 1050,
+  "overwinningen_nog": 28,
+  "volgend_competitieduel_niveau": 1503
+ },
+ "jarigen": [
+  {
+   "id": "gijs-nass",
+   "naam": "Gijs Nass",
+   "d": "2026-12-08",
+   "jaren": 106,
+   "rol": "speler",
+   "overleden": true,
+   "wedstrijden": 265
+  },
+  {
+   "id": "vitalijs-maksimenko",
+   "naam": "Vitalijs Maksimenko",
+   "d": "2026-12-08",
+   "jaren": 36,
+   "rol": "speler",
+   "wedstrijden": 22
+  },
+  {
+   "id": "giorgos-giakoumakis",
+   "naam": "Giorgos Giakoumakis",
+   "d": "2026-12-09",
+   "jaren": 32,
+   "rol": "speler",
+   "wedstrijden": 33
+  },
+  {
+   "id": "pieter-van-leenders",
+   "naam": "Pieter van Leenders",
+   "d": "2026-12-10",
+   "jaren": 60,
+   "rol": "speler",
+   "wedstrijden": 76
+  },
+  {
+   "id": "john-de-wolf",
+   "naam": "John de Wolf",
+   "d": "2026-12-10",
+   "jaren": 64,
+   "rol": "speler",
+   "wedstrijden": 39
+  },
+  {
+   "id": "stephan-t-hart",
+   "naam": "Stephan 't Hart",
+   "d": "2026-12-10",
+   "jaren": 56,
+   "rol": "speler",
+   "wedstrijden": 26
+  },
+  {
+   "id": "jan-van-dijk",
+   "naam": "Jan van Dijk",
+   "d": "2026-12-10",
+   "jaren": 70,
+   "rol": "trainer"
+  },
+  {
+   "id": "cedric-ihalauw",
+   "naam": "Cedric Ihalauw",
+   "d": "2026-12-11",
+   "jaren": 55,
+   "rol": "speler",
+   "wedstrijden": 14
+  },
+  {
+   "id": "john-lammers",
+   "naam": "John Lammers",
+   "d": "2026-12-11",
+   "jaren": 63,
+   "rol": "trainer"
+  },
+  {
+   "id": "harald-stoter",
+   "naam": "Harald Stoter",
+   "d": "2026-12-12",
+   "jaren": 86,
+   "rol": "speler",
+   "wedstrijden": 57
+  },
+  {
+   "id": "carlos-hasselbaink",
+   "naam": "Carlos Hasselbaink",
+   "d": "2026-12-13",
+   "jaren": 58,
+   "rol": "speler",
+   "wedstrijden": 27
+  },
+  {
+   "id": "theo-migchelsen",
+   "naam": "Theo Migchelsen",
+   "d": "2026-12-13",
+   "jaren": 57,
+   "rol": "speler",
+   "wedstrijden": 9
+  }
+ ],
  "uitleg": "Startscherm van de week. Alleen officiële duels uit het betaald voetbal. Persoonlijke jubilea alleen voor de huidige selectie en de huidige trainer. Teksten zonder HTML; links via w, id, club, seizoen.",
  "week": {
   "jaar": 2026,
