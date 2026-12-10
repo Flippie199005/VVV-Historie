@@ -15,6 +15,8 @@ Gemaakt in opdracht van VVV-Venlo.
 De precieze regels staan in [`AGENTS.md`](AGENTS.md) (voor ChatGPT/Codex) en
 [`CLAUDE.md`](CLAUDE.md) (voor Claude). Het datamodel staat in
 [`docs/DATAMODEL.md`](docs/DATAMODEL.md).
+Alle vaste afspraken (telregels, bronnen, taak- en chatverdeling) staan in
+[`docs/AFSPRAKEN.md`](docs/AFSPRAKEN.md), de voortgang per chat in [`docs/STATUS.md`](docs/STATUS.md).
 
 ## Structuur
 

@@ -1,0 +1,131 @@
+# Status per chat
+
+Elke chat werkt alleen zijn eigen kopje bij. Wat een andere chat moet oppakken, staat onder
+**Klaar voor andere chat**, met de naam van die chat erbij. De regels staan in [`AFSPRAKEN.md`](AFSPRAKEN.md).
+
+_Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
+
+## A – Data-prof
+
+**Af**
+- 2814 officiële duels betaald voetbal in `site/data.json` (fmt 2), met `stats.json` (debuut,
+  afscheid, eerste doelpunt, trainers, scheidsrechters, tijdlijn).
+- Seizoen 1954-55 in drie delen, de extra competitie van 1983 als oefenduels, nacompetities en
+  periodetitels (1982-83).
+- Bronnenlijst per wedstrijd (`wedstrijd_bronnen.json`), controlelijst en seizoensstatus.
+
+**Openstaand**
+- Punten uit `docs/CONTROLE.md`, onder andere:
+  - 56 uitslagen die alleen uit het clubarchief komen;
+  - 240 bronnen die afwijken van de site;
+  - 27 scoreverlopen van voetbalarchieven.nl die afwijken van de opstelling;
+  - 9 duels waarvan de doelpunten in de opstelling niet kloppen met de uitslag;
+  - 8 officiële duels zonder opstelling;
+  - 70 spelers zonder positie.
+- Ontbrekende gegevens: toeschouwers (52 duels), scheidsrechter (80), compleet scoreverloop (37)
+  en ruststand (291).
+- Geen enkel seizoen staat nog op "gecontroleerd" (`docs/SEIZOENSTATUS.md`). Werk de seizoenen af
+  met de meeste winst eerst.
+- Verschillen met Wikipedia per seizoen nalopen; periodetitels per seizoen.
+- Open vragen uit `docs/ONDERZOEK.md`:
+  - de naam Ton van den Hurk/van der Hurk;
+  - de wissel Heger–Driessen bij Ajax–VVV op 28-11-1954;
+  - de toeschouwers bij Excelsior–VVV (26-9-2007) en VVV–Heracles (27-1-2008);
+  - de spellingen uit de seizoensgids 1977-78.
+- Persoonlijke naam uit de bronvermelding halen: `data.json` bevat "Dave (beheerder)" en
+  "beelden bekeken door Dave". Vervangen door een schone bron (krant + datum, of "beheerscherm").
+- 9 nieuwe wedstrijdwijzigingen en 1 nieuwe persoon in de wachtrij `pipeline/beheer/wijzigingen.json`
+  verwerken.
+- Voetbalarchieven.nl is nu een volwaardige bron (besluit 10-12-2026). Ook de gegevens van deze
+  bron die nu niet gebruikt worden, mogen als bronvermelding in `bronnenlijst` worden opgenomen.
+- Jubilea, mijlpalen, weetjes, reeksen en minuten verhuizen van `site/index.html` naar de pipeline
+  (verzoek 1).
+
+**Klaar voor andere chat**
+- —
+
+## B – Data-amateur
+
+**Af**
+- Amateurduels in `pipeline/amateur/wedstrijden.json`, aangevuld met voetbalarchieven.nl
+  (eindstanden 1911-12 t/m 1953-54). De 9 KNVB-duels van najaar 1954 als amateurduel.
+
+**Openstaand**
+- Werklijst amateurtijd in `docs/SEIZOENSTATUS.md` (meeste winst eerst). Het profvoetbal gaat voor.
+- Seizoenen zonder stand: 1911-13, 1914-15 en 1922-23 t/m 1943-44 (zie `DATAMODEL.md`, *Stand*).
+
+**Klaar voor andere chat**
+- —
+
+## C – Schema & automatisering
+
+**Af**
+- `DATAMODEL.md` (fmt 2), `UPDATE.md` als enige updateprocedure, en de controle bij elke push
+  (`pages.yml`, `scripts/check.py`).
+- Workflows voor de beelden-inbox (elke nacht), OneDrive, Gemeentearchief, Nationaal Archief,
+  Wikipedia, RSSSF en het beheerscherm.
+- Verwijzing naar `docs/AFSPRAKEN.md` in `CLAUDE.md`, `AGENTS.md` en `README.md` (10-12-2026).
+
+**Openstaand**
+- `README.md` en `AGENTS.md` noemen `site/claude/` nog niet bij de mappen en verantwoordelijkheden.
+- `CLAUDE.md` noemt bij de bronnen nog niet dat voetbalarchieven.nl een volwaardige bron is en dat
+  video's heel mogen (besluiten 10-12-2026).
+
+**Klaar voor andere chat**
+- —
+
+## D – Frontend site/claude
+
+**Af**
+- Alternatieve frontend in `site/claude/` (`index.html`, `assets/app.js`, `logic.js`,
+  `style.css`). De pagina "Vergelijk" blijft voorlopig weg en er staan geen bronlabels (TM/VB).
+
+**Openstaand**
+- Verzoeken 2 t/m 10 uit `docs/VERZOEKEN.md` (de data staat klaar), voor zover ze in `site/claude/`
+  nog niet gebouwd zijn.
+
+**Klaar voor andere chat**
+- —
+
+## E – Beeldbank
+
+**Af**
+- 1413 beelden in `pipeline/beelden/catalogus.json`, waarvan 410 video's. Geen records meer met
+  `te_beschrijven`.
+- Beeldbank op Cloudflare R2 met een inbox, logo's per periode (`clublogos.json`) en de inventaris
+  van het Gemeentearchief.
+
+**Openstaand**
+- YouTube-samenvattingen toevoegen bij duels zonder ESPN- of KKD-samenvatting:
+  - van `@TheOfficialVVVVenlo` liggen 157 kandidaten klaar;
+  - van `@EredivisieArchiefVVVVenlo` nog 2 video's;
+  - daarna mogelijk andere kanalen.
+- Video's mogen heel of als fragment (besluit 10-12-2026). Een `fragment` is dus niet verplicht.
+- Persoonlijke naam uit de bronvermelding halen: in `beelden.json` en `media.json` staat
+  "collectie Dave" bij bijschriften en bronnen. Vervangen door de werkelijke herkomst (krant,
+  boek, uitgever), of de herkomst open laten.
+- De OneDrive-collectie verder beschrijven en naar R2 overzetten.
+
+**Klaar voor andere chat**
+- —
+
+## F – Beheersite
+
+**Af**
+- `beheer/beheer.html` beheert beelden, amateurduels, profwedstrijden, selecties en personen.
+  Profwedstrijden, selecties en personen gaan via de wachtrij. De bronregel staat erin: wat Dave
+  invoert, mag op één bron rusten.
+
+**Openstaand**
+- Het scherm moet de workflow `beheer-bouwen.yml` starten. Volgens `LEESMIJ.md` bestond die nog
+  niet, maar het bestand staat nu in `.github/workflows/`. Nagaan of starten werkt.
+
+**Klaar voor andere chat**
+- —
+
+## Gemeld aan het ontwerp (ChatGPT, buiten de chats A–F)
+- `site/index.html` bevat nog 4 links naar historie.vvv-venlo.nl (melding van `scripts/check.py`), onder andere:
+  - de bronregel in de voettekst (regel ~205);
+  - het spelersprofiel (regel ~730);
+  - Clubmensen (regel ~780).
+- Verzoeken 2 t/m 10 in `docs/VERZOEKEN.md` staan open.

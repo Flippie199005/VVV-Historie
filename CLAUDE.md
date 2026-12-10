@@ -4,6 +4,9 @@ Claude is verantwoordelijk voor de **inhoud**: onderzoek, brondata, telregels,
 berekeningen en het fotobeheer. Het ontwerp (`site/index.html`, `site/assets/`) is van
 ChatGPT/Codex; dat pas je niet aan, behalve als Dave daar uitdrukkelijk om vraagt.
 
+Alle vaste afspraken (telregels, bronnen, taak- en chatverdeling A–F) staan in
+[`docs/AFSPRAKEN.md`](docs/AFSPRAKEN.md); de voortgang per chat in [`docs/STATUS.md`](docs/STATUS.md).
+
 ## Jouw mappen
 - `pipeline/` – bronbestanden en bouwscripts (`build.py`, `build_data.py`, tests)
 - `site/data.json`, `site/version.json`, `site/stats.json` – altijd gegenereerd (`build_data.py`,

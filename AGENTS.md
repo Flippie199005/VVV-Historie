@@ -5,6 +5,8 @@ typografie, mobiele weergave en toegankelijkheid. De **inhoud** (data, telregels
 berekeningen) is van Claude. Houd je aan deze regels; ze voorkomen dat de twee helften
 elkaar breken.
 
+Alle vaste afspraken van de opdrachtgever staan in [`docs/AFSPRAKEN.md`](docs/AFSPRAKEN.md).
+
 ## Wat je mag aanpassen
 - `site/index.html`
 - nieuwe of bestaande bestanden onder `site/assets/` (css, js, iconen, lettertypes)

@@ -1,0 +1,152 @@
+# Afspraken
+
+Vaste regels voor de historiesite van VVV-Venlo. De site wordt gemaakt in opdracht van
+VVV-Venlo en gaat historie.vvv-venlo.nl op termijn vervangen. Deze regels gelden voor elke chat
+en elke AI die aan de repository werkt. Bij twijfel beslist Dave. Leg een nieuw besluit hier vast,
+met de datum.
+
+De voortgang per chat staat in [`STATUS.md`](STATUS.md).
+
+## Structuur
+
+De site draait zonder server op GitHub Pages. Er is geen SQL-database: de "database" bestaat uit
+JSON-bestanden in `pipeline/`, en de bouwscripts maken daar de sitebestanden van. Bij elke push
+controleren `scripts/check.py` en `build_beelden.py` de data. Gaat een controle fout, dan wordt
+de site niet gepubliceerd.
+
+```
+pipeline/                    bronbestanden en bouwscripts (data)
+  build_data.py              → site/data.json + site/version.json
+  build_stats.py             → site/stats.json
+  build_controle.py          → docs/CONTROLE.md
+  build_seizoenstatus.py     → docs/SEIZOENSTATUS.md
+  build_beelden.py           → site/beelden.json, site/media.json, site/clublogos.json
+  amateur/wedstrijden.json   amateurduels vóór 1954
+  sportclub_venlo54.json     NBVB-duels Sportclub Venlo '54 (1954)
+  knvb_najaar1954.json       9 KNVB-duels najaar 1954 (amateur)
+  wedstrijd_bronnen.json     bronnen per wedstrijd: wat elke bron bevestigt en waar ze afwijkt
+  personen_ids.tsv           vaste persoons-ID's: alleen aanvullen, nooit wijzigen
+  beelden/catalogus.json     de beeldbank (records, koppelingen)
+  beheer/wijzigingen.json    wachtrij uit het beheerscherm
+site/                        wat gepubliceerd wordt
+  index.html, assets/        ontwerp van ChatGPT
+  claude/                    alternatieve frontend van Claude
+  data.json, stats.json,
+  beelden.json, media.json,
+  clublogos.json             gegenereerd, nooit met de hand bewerken
+  foto/, logos/              beelden in de repository (nieuwe beelden staan op Cloudflare R2)
+beheer/beheer.html           beheerscherm van Dave (schrijft alleen naar pipeline/)
+docs/                        afspraken, datamodel, updateprocedure, controlelijsten
+scripts/                     controles en ophaalscripts
+.github/workflows/           publiceren, beelden-inbox, ophalen van Wikipedia, RSSSF en archieven
+```
+
+Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tussen de data
+(`site/data.json` fmt 2, `site/stats.json`) en de frontends. De beeldbank staat beschreven in
+[`BEELDEN.md`](BEELDEN.md). Een paar hoofdpunten:
+- `data.json` op het hoogste niveau: `players`, `staff`, `matches`, `fixtures`, `squads`/`squad`,
+  `tables`, `levels`, `labels`, `seizoen_delen`, `extra_competitie`, `nacompetitie`,
+  `periodetitels`, `clubnamen`, `oprichting`, `clubs`, `clubaliassen`, `ccol`, `types`, `fmt`.
+- Wedstrijdtype `c`: `C` competitie, `B` beker, `P` play-offs/nacompetitie en `E` Europees tellen
+  mee. `V` oefenduel, `X` niet meegeteld en `O` type onbekend tellen niet mee.
+- `tp: "A"` = amateurduel, `een_bron: true` = rust op één bron, `src` = bron per veld,
+  `bronnenlijst` = alle bronnen van een wedstrijd.
+- Een ontbrekend veld betekent *onbekend*, niet 0.
+- Vaste ID's: persoon `id` (bijv. `huub-vercoulen`), wedstrijd = datum (`-2` voor een tweede duel
+  op dezelfde dag).
+
+## Telregels
+
+- Vriendschappelijke wedstrijden (`c: "V"`) worden getoond, maar tellen niet mee voor jubilea,
+  mijlpalen en records.
+- De KNVB-beker telt mee.
+- De Intertoto van 1961 en 1978 telt als officieel Europees (`c: "E"`).
+- De extra competitie van de Eerste divisie in 1983 blijft vriendschappelijk (`c: "V"`). Het gaat
+  om SC Cambuur–VVV op 29-1-1983 en VVV–SVV op 3-5-1983 (besluit 07-12-2026).
+- PSV 2 en Jong PSV zijn dezelfde tegenstander.
+
+### Seizoen 1954-55 in drie delen (`seizoen_delen`)
+1. **NBVB**: Sportclub Venlo '54, aug–nov 1954. Telt als profvoetbal (veld `ploeg`).
+2. **KNVB najaar 1954**: 9 wedstrijden van VVV in de afgebroken KNVB-competitie. Telt als
+   amateurvoetbal (`tp: "A"`) (besluit 05-12-2026).
+3. **KNVB na de fusie** (26-11-1954): telt als profvoetbal.
+
+### Amateurtijd (vóór 1954)
+- Wedstrijden uit de amateurtijd tellen per speler apart. Daarnaast is er een veld dat beide
+  tijdperken samen telt.
+- Spelerspagina's en het palmares tonen beide tijdperken.
+- Jubilea, mijlpalen, records, trainers en scheidsrechters tellen alleen het profvoetbal.
+
+### Selecties en jubilea
+- Iedereen die in een seizoen voor VVV speelde, hoort bij de selectie van dat seizoen, ook als
+  hij op geen enkele officiële selectielijst staat.
+- Persoonlijke jubilea alleen voor mensen die nu bij de club zijn (huidige selectie en staf).
+
+## Bronnen
+
+- **Profvoetbal:** gegevens altijd controleren met minimaal twee onafhankelijke bronnen.
+  Voorbeelden: Wikipedia, Delpher, voetbal.com, Transfermarkt, RSSSF, voetbalarchieven.nl,
+  kranten en boeken.
+- **Amateurtijd:** één bron mag (`een_bron: true`).
+- **Beheerscherm:** wat Dave zelf via het beheerscherm invoert, mag op één bron rusten
+  (besluit 07-12-2026). Het krijgt dan de markering voor één bron.
+- **Voetbalarchieven.nl** is een volwaardige bron. Alle gegevens mogen gebruikt worden, ook
+  scoreverlopen, en zo krijgt een wedstrijd er een bronvermelding bij (besluit 10-12-2026).
+  Voor de twee-bronnenregel telt voetbalarchieven.nl als één van de bronnen. Alleen ontbrekende
+  toeschouwers en scheidsrechters bij profwedstrijden mag deze bron in zijn eentje aanvullen,
+  zonder markering voor één bron (besluit 06-12-2026).
+- Elke bron die een wedstrijd met gegevens noemt, telt mee.
+- **Clubarchief** (historie.vvv-venlo.nl) telt alleen als bron voor wedstrijden die echt van de
+  historiesite komen. Op termijn verdwijnt het als bron, omdat deze site de historiesite opvolgt.
+  Werklijst: "Uitslag alleen uit het clubarchief" in [`CONTROLE.md`](CONTROLE.md).
+
+### Per wedstrijd
+- Elke wedstrijd krijgt een lijst van bronnen. Per bron staat erbij wat die bron bevestigt
+  (`velden`) en waar ze afwijkt van de site (`verschillen`). Bronbestand:
+  `pipeline/wedstrijd_bronnen.json`, op de site `bronnenlijst`.
+- Is een verschil beoordeeld, dan komt de uitkomst als `beoordeling` bij die bron. Het verschil
+  geldt dan niet meer als open punt.
+
+### Bronvermelding
+- Houd bronvermeldingen schoon: geen naam van Dave en geen bestandsnamen. Noem de krant met de
+  datum, bijvoorbeeld "Venlosche Courant 1954-09-06". Knipsels van Dave komen meestal uit het
+  Noord-Limburgs Dagblad of de Venlosche Courant.
+- Doelpuntminuten uit kranten worden als concrete minuut ingevoerd, ook als ze bij benadering zijn.
+
+## Inhoud en media
+
+- Geen links naar historie.vvv-venlo.nl, niet in data, media en frontends.
+- Video's (YouTube, eigen wedstrijdbeelden, dvd's) mogen heel of als fragment op de site. Een
+  fragment staat in `fragment: {van, tot?}` (besluit 10-12-2026).
+- De beeldbank bevat alleen VVV's eigen logo's. Logo's van tegenstanders zijn site-assets
+  (`site/logos/`, `pipeline/clublogos.json`).
+- Foto's van VVV-Venlo en Voetbal International mogen gebruikt worden (er is toestemming).
+- De site is in het Nederlands.
+
+## Taakverdeling
+
+- **Claude:** research, data en backend (`pipeline/`, gegenereerde sitebestanden, beeldbank,
+  `docs/`, `scripts/`).
+- **ChatGPT/Codex:** layout en design van `site/index.html` en `site/assets/`. Zie
+  [`AGENTS.md`](../AGENTS.md).
+- **`site/claude/`:** de alternatieve frontend van Claude, naast het ontwerp van ChatGPT.
+- **Dave:** eindredactie, keuzes, contact met de club en het beheerscherm.
+- Er is **één automatisch updatemechanisme**: [`UPDATE.md`](UPDATE.md). Er komt geen tweede
+  route bij.
+
+### Chatverdeling
+
+| Chat | Terrein |
+|---|---|
+| **A** Data-prof | profwedstrijden vanaf 1954: `pipeline/` (bronbestanden, `build_data.py`, `build_stats.py`, `build_controle.py`), `wedstrijd_bronnen.json`, `docs/CONTROLE.md`, `docs/SEIZOENSTATUS.md`, `docs/ONDERZOEK.md` |
+| **B** Data-amateur | amateurtijd vóór 1954 en KNVB najaar 1954: `pipeline/amateur/`, `knvb_najaar1954.json`, `scripts/merge_voetbalarchieven.py` |
+| **C** Schema & automatisering | `docs/DATAMODEL.md`, `docs/UPDATE.md`, `.github/workflows/`, `scripts/check.py`, `fmt`, de regelbestanden (`CLAUDE.md`, `AGENTS.md`, `README.md`) |
+| **D** Frontend site/claude | `site/claude/` |
+| **E** Beeldbank | `pipeline/beelden/`, `build_beelden.py`, `site/foto/`, `site/logos/`, `site/clublogos.json`, R2-inbox, `docs/BEELDEN.md`, `docs/MEDIA.md`, `docs/BEELDBANK-R2.md`, `docs/GEMEENTEARCHIEF.md` |
+| **F** Beheersite | `beheer/`, `pipeline/beheer/` (formaat van de wachtrij) |
+
+- Elke chat wijzigt alleen zijn eigen terrein. Heeft hij iets nodig van een ander terrein, dan
+  meldt hij dat onder "Klaar voor andere chat" in [`STATUS.md`](STATUS.md). Voor verzoeken van het
+  ontwerp aan de data blijft [`VERZOEKEN.md`](VERZOEKEN.md) bestaan.
+- Ieder werkt alleen zijn eigen kopje in `STATUS.md` bij. Iedereen leest `AFSPRAKEN.md`, maar
+  alleen Dave (of een chat in zijn opdracht) past het aan.
