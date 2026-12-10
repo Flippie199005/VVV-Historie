@@ -68,6 +68,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     alleen met namen die het verslag met zekerheid noemt (volledig bij o.a. De Valk thuis en uit en
     Helmond thuis). Bronnen: Nieuwe Venlosche Courant en Limburger Koerier, aangevuld met
     Eindhovensch Dagblad, Limburgsch Dagblad en De Zuid-Willemsvaart (Delpher-sleutel per bron);
+  - oefenduels en toernooien gelijkgetrokken (op verzoek van Dave): het tekstlabel
+    `competitie: "Vriendschappelijk"` is weg bij de 6 gewone oefenduels (ze tonen nu alleen
+    "Oefenduel"). Het LVB-wisselschild (4 duels) en de Venlo-beker (1 duel) hebben
+    `soort: "toernooi"` + `toernooi`, net als de Zilveren Bal 1954. De finale van 26-6-1938 heeft
+    `prijs: "LVB-wisselschild"` en staat in de erelijst en de tijdlijn. Daarvoor geeft
+    `build_data.py` (amateurblok) nu `soort`, `toernooi` en `prijs` door, en zet `build_stats.py`
+    "het" voor een prijs op -schild (kleine aanpassingen op het terrein van A, in opdracht van Dave).
+    Type blijft `V`: deze toernooiduels tellen niet mee voor officiële statistieken;
   - nieuwe spelers: Everaerts, Sef Heger, Pannemans, Nass. `check.py`: 0 fouten; per speler
     `totaal` = `betaald` + `amateur`.
 

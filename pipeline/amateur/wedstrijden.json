@@ -3430,7 +3430,9 @@
      ],
      "p": "Simons"
     }
-   ]
+   ],
+   "soort": "toernooi",
+   "toernooi": "Venlo-beker"
   },
   {
    "seizoen": "1936-1937",
@@ -3461,7 +3463,9 @@
     }
    ],
    "status": "bevestigd",
-   "note": "Wedstrijd om het wisselschild van de Limburgse Voetbalbond. RFC stond binnen tien minuten met 0-2 voor en ging verdiend door naar de volgende ronde. De Nieuwe Venlosche Courant vond dat VVV slap speelde en meer enthousiasme nodig had om zich in de 2e klasse te handhaven."
+   "note": "Wedstrijd om het wisselschild van de Limburgse Voetbalbond. RFC stond binnen tien minuten met 0-2 voor en ging verdiend door naar de volgende ronde. De Nieuwe Venlosche Courant vond dat VVV slap speelde en meer enthousiasme nodig had om zich in de 2e klasse te handhaven.",
+   "soort": "toernooi",
+   "toernooi": "LVB-wisselschild"
   },
   {
    "seizoen": "1936-1937",
@@ -4589,7 +4593,6 @@
   },
   {
    "seizoen": "1936-1937",
-   "competitie": "Vriendschappelijk",
    "tp": "A",
    "c": "V",
    "h": 1,
@@ -4620,7 +4623,6 @@
   },
   {
    "seizoen": "1936-1937",
-   "competitie": "Vriendschappelijk",
    "tp": "A",
    "c": "V",
    "h": 1,
@@ -4653,7 +4655,6 @@
   {
    "seizoen": "1937-1938",
    "tp": "A",
-   "competitie": "Vriendschappelijk",
    "c": "V",
    "h": 1,
    "o": "PSV",
@@ -4702,7 +4703,6 @@
   {
    "seizoen": "1937-1938",
    "tp": "A",
-   "competitie": "Vriendschappelijk",
    "c": "V",
    "h": 1,
    "o": "Longa",
@@ -5698,7 +5698,6 @@
   {
    "seizoen": "1937-1938",
    "tp": "A",
-   "competitie": "Vriendschappelijk",
    "c": "V",
    "h": 1,
    "o": "Eindhoven",
@@ -6546,7 +6545,6 @@
   {
    "seizoen": "1937-1938",
    "tp": "A",
-   "competitie": "Vriendschappelijk",
    "c": "V",
    "h": 1,
    "o": "Rheden",
@@ -7271,7 +7269,9 @@
     "Johan Niessen"
    ],
    "note": "Om het wisselschild van de Limburgse Voetbalbond, aan De Kraal. Roermond speelde volgens de Nieuwe Venlosche Courant ruw; Huyzer werd van het veld gestuurd. Ruststand 1-2 (maker van de VVV-treffer voor rust niet genoemd); na rust maakte Jans gelijk uit een voorzet van Holthuijsen en zette Nass een voorzet van Bouten om in 3-2.",
-   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd.",
+   "soort": "toernooi",
+   "toernooi": "LVB-wisselschild"
   },
   {
    "seizoen": "1937-1938",
@@ -7352,7 +7352,9 @@
     }
    ],
    "note": "Halve finale van het LVB-schild aan De Kraal, in de Venlose kermisweek; matig duel. Van Leersum speelde linksback.",
-   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd.",
+   "soort": "toernooi",
+   "toernooi": "LVB-wisselschild"
   },
   {
    "seizoen": "1937-1938",
@@ -7389,7 +7391,10 @@
     "Johan Niessen"
    ],
    "note": "Finale om het schild van de Limburgse Voetbalbond aan De Kraal; VVV won het schild. VVV in de bekende opstelling, Willem I (Maastricht) met een invaller. Bouten was de beste aanvaller; Nass maakte de 3-0 en Holthuysen de 4-1. De overige makers staan niet in het verslag.",
-   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd.",
+   "soort": "toernooi",
+   "toernooi": "LVB-wisselschild",
+   "prijs": "LVB-wisselschild"
   },
   {
    "seizoen": "1938-1939",
