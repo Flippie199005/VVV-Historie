@@ -450,3 +450,21 @@ table.split tr.tot th,table.split tr.tot td{font-weight:800;border-top:2px solid
 .panel.periode{border-left:6px solid var(--geel)}
 .kader-tekst{border-left:4px solid var(--geel);padding:6px 10px;background:rgba(255,210,0,.12);border-radius:0 6px 6px 0}
 .boeklijst{list-style:none;margin:0;padding:0}.boeklijst li{padding:4px 0;border-bottom:1px solid var(--line)}
+
+/* ---------- startscherm: intro (opzet van het ontwerp in site/index.html) ---------- */
+.hero.intro{background:var(--surface2);color:var(--text);border-top:6px solid var(--geel);padding:30px 0 26px}
+.hero.intro a{color:var(--text)}
+.introh{font-family:var(--head);font-size:clamp(38px,7vw,72px);line-height:1;margin:0 0 12px;font-weight:700;letter-spacing:-.01em}
+.hero.intro .lead{font-size:17px;max-width:860px;margin:0 0 8px}
+.hero.intro .seasonband{height:150px;margin-top:26px}
+.seasonband a.am{opacity:.45}
+.seasonband a.am:hover,.seasonband a.am:focus-visible{opacity:1}
+.legend i.am{opacity:.45}
+/* amateurtijd gemarkeerd in tabellen en lijsten */
+tr.am td,li.am{color:var(--muted)}
+tr.am td a,li.am a{color:var(--link)}
+/* mijlpalen als speler (debuut, eerste doelpunt, afscheid) */
+dl.mijl{margin:0 0 10px}
+/* prijzenkast: seizoenen per prijs */
+.palmtiles .kpi b{font-size:20px!important;line-height:1.25}
+.am-prijzen h2 .tag{vertical-align:middle;font-size:13px}
