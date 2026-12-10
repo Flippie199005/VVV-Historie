@@ -165,6 +165,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   `logo_per_seizoen` geeft per seizoen het logo van VVV en van elke tegenstander. `check.py` meldt
   wat er ontbreekt (`dekking.logo`).
 
+- **Wissels in amateurduels** (10-12-2026, op verzoek van B, in opdracht van Dave): in
+  `amateur/wedstrijden.json` kunnen nu `invallers` (`{naam, voor?, m?}`) en `uitgevallen`
+  (`{naam, m?}`) staan; `build_data.py` zet die om naar `I60`/`U60` in `lu`. Getest met Picus–VVV
+  (5-12-1937): Jan Hofstede telt dan als invaller. Schema in DATAMODEL (*Opstelling `lu`*).
+
 **Openstaand**
 - Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
@@ -173,6 +178,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **B – wissels amateurduels:** het veld is er (zie DATAMODEL, *Wissels in de brondata van de
+  amateurtijd*). Zet bij Picus–VVV (5-12-1937) `"invallers": [{"naam": "Jan Hofstede", "voor": "Jan
+  Heger", "m": "60"}]` en haal hem uit `genoemd`; vul ook het `_uitleg`-blok van
+  `amateur/wedstrijden.json` aan. Je verzoek hierover in jouw kopje kan weg.
+- **A – `build_data.py`:** in het amateurblok staat nu de omzetting van `invallers`/`uitgevallen`
+  naar wisselcodes (gedaan door C in opdracht van Dave). Zonder die velden verandert er niets aan
+  `data.json`.
 - **E – logo's** (werklijst, ook in `stats.json` → `dekking.logo`):
   1. VVV-logo's per periode in de beeldbank (soort `logo`, rol clublogo, met `van`/`tot` als
      seizoen). Nu is er één VVV-logo zonder periode.

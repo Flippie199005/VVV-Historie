@@ -867,6 +867,7 @@ if os.path.exists('amateur/wedstrijden.json'):
     for _w in json.load(open('amateur/wedstrijden.json', encoding='utf-8'))['wedstrijden']:
         if _w.get('status') in ('één bron', 'bevestigd') and _w.get('d'):
             for _n in _w.get('spelers', []): pid(_n)
+            for _x in _w.get('invallers', []): pid(_x['naam'])
 # ---------- vaste persoons-ID's (personen_ids.tsv) ----------
 # Een persoon (speler en/of clubmens) krijgt eenmalig een leesbare, vaste ID (slug van de naam).
 # Het register wordt alleen aangevuld, nooit hernummerd: de beeldendatabank en URL's verwijzen hiernaar.
@@ -1197,11 +1198,30 @@ if os.path.exists(_AM):
         if _w.get('ev'): _r['ev'] = [{k: v for k, v in e.items() if k != 'notitie'} for e in _w['ev']]
         if _w.get('spelers'):
             _goals = collections.Counter(e.get('p') for e in _w.get('ev', []) if e.get('v') == 1 and e.get('f') != 'ed')
-            _r['lu'] = [[players[_n], 1, _goals.get(_n, 0)] for _n in _w['spelers']]
+            _r['lu'] = [[players[_n], 1, _goals.get(_n, 0), 0, 0, ''] for _n in _w['spelers']]
+            # wissels (schema: docs/DATAMODEL.md, Brondata amateurtijd): invallers {naam, voor?, m?} en
+            # uitgevallen {naam, m?} (eruit zonder vervanger) -> de wisselcodes I<m>/U<m> van lu[5]
+            _rij = {_n: _l for _n, _l in zip(_w['spelers'], _r['lu'])}
+            def _wissel(_l, _code):
+                _l[5] = f"{_l[5]}/{_code}" if _l[5] else _code
+            for _x in _w.get('invallers', []):
+                if _x['naam'] in _rij:
+                    raise SystemExit(f"amateur {_w['d']}: invaller {_x['naam']} staat al in spelers of is dubbel")
+                _l = [players[_x['naam']], 0, _goals.get(_x['naam'], 0), 0, 0, '']
+                _wissel(_l, 'I' + str(_x.get('m', '')))
+                if _x.get('voor'):
+                    if _x['voor'] not in _rij:
+                        raise SystemExit(f"amateur {_w['d']}: {_x['naam']} valt in voor {_x['voor']}, die niet in spelers/invallers staat")
+                    _wissel(_rij[_x['voor']], 'U' + str(_x.get('m', '')))
+                _rij[_x['naam']] = _l; _r['lu'].append(_l)
+            for _x in _w.get('uitgevallen', []):
+                if _x['naam'] not in _rij:
+                    raise SystemExit(f"amateur {_w['d']}: uitgevallen speler {_x['naam']} staat niet in spelers/invallers")
+                _wissel(_rij[_x['naam']], 'U' + str(_x.get('m', '')))
             for _l in _r['lu']:
                 while len(_l) > 2 and not _l[-1]: _l.pop()
             for e in _r.get('ev', []):
-                if e.get('v') == 1 and e.get('f') != 'ed' and e.get('p') in _w['spelers']: e['i'] = players[e.pop('p')]
+                if e.get('v') == 1 and e.get('f') != 'ed' and e.get('p') in _rij: e['i'] = players[e.pop('p')]
             _r.setdefault('src', {})['lu'] = 'krantenverslag (onvolledig)'
         if _w.get('mp'): _r['mp'] = [{k: v for k, v in e.items() if k != 'notitie'} for e in _w['mp']]
         _notes = [x for x in (_w.get('note'), _w.get('datum_notitie'), _w.get('c_notitie')) if x]

@@ -112,6 +112,18 @@ Lijst van regels `[speler, basis, goals, geel, rood, wisselminuut]`.
 Ontbrekende staartwaarden zijn 0 (de regel wordt ingekort).
 In de amateurtijd kan `lu` onvolledig zijn: alleen de spelers die een krantenverslag noemt (`src.lu = "krantenverslag (onvolledig)"`, brondata `spelers` in `pipeline/amateur/wedstrijden.json`). Zulke spelers staan soms alleen met achternaam in `players` (voornaam onbekend).
 
+**Wissels in de brondata van de amateurtijd** (`pipeline/amateur/wedstrijden.json`, besluit 10-12-2026).
+Naast `spelers` (de basisspelers) kan een wedstrijd hebben:
+- `invallers`: `[{"naam": "Jan Hofstede", "voor": "Jan Heger", "m": "60"}]`. `voor` en `m` zijn optioneel.
+  De invaller hoort niet ook in `spelers` te staan.
+- `uitgevallen`: `[{"naam": "Jan Heger", "m": "60"}]` voor wie eruit ging zonder vervanger (geblesseerd,
+  in de tijd zonder wissels).
+
+`build_data.py` zet dit om naar de bestaande codes in `lu`: de invaller krijgt `[id, 0, goals, 0, 0, "I60"]`,
+wie eruit gaat krijgt `"U60"` (zonder minuut: `"I"` en `"U"`; een invaller die er weer uit gaat: `"I30/U75"`).
+Doelpunten in `ev` (veld `p`) worden ook aan invallers gekoppeld. Staat een naam bij `voor` of `uitgevallen`
+die niet in `spelers` of `invallers` staat, dan stopt de bouw met een foutmelding.
+
 | Positie | Betekenis |
 |---|---|
 | 0 | speler-index in `players` |
