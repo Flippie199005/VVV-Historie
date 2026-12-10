@@ -95,6 +95,10 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5)}
   // BUILD in index.html moet mee veranderen met assets/ (anders houden browsers een oude versie)
   {const {execSync}=require('child_process');try{const last=s=>execSync('git -C "'+ROOT+'" log -1 --format=%ct -- '+s).toString().trim();const a=+last('site/claude/assets'),i=+execSync('git -C "'+ROOT+'" log -1 --format=%ct -G"var BUILD" -- site/claude/index.html').toString().trim();const dirty=execSync('git -C "'+ROOT+'" status --porcelain site/claude/assets').toString().trim();const bdirty=/var BUILD/.test(execSync('git -C "'+ROOT+'" diff site/claude/index.html').toString());ok((!dirty||bdirty)&&(a<=i||bdirty),'BUILD in site/claude/index.html verhogen na wijziging in assets/')}catch(e){}}
+  // seizoensoverzicht: VVV-logo per seizoen, rood-wit bij FC VVV
+  await go(nw,'#/seizoenen');{const r=[...nw.document.querySelectorAll('#main tbody tr')];const r77=r.find(x=>/1976-1977/.test(x.textContent));ok(r77&&r77.classList.contains('rw')&&r77.querySelector('img.badge'),'1976-1977: rood-wit en logo');const r03=r.find(x=>/2003-2004/.test(x.textContent));ok(r03&&!r03.classList.contains('rw'),'2003-2004 niet rood-wit');
+   const lg=r.find(x=>/1983-1984/.test(x.textContent)).querySelector('img.badge');ok(lg&&lg.src.endsWith(ST.logo_per_seizoen['1983-1984']['VVV-Venlo']),'logo 1983-1984 uit logo_per_seizoen')}
+  await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('section.hero.rw'),'seizoenspagina 1976-1977 in rood');
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);
