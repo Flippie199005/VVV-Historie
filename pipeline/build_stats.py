@@ -245,6 +245,22 @@ def main():
             rec['totaal'] = {k: v for k, v in bron_blok.items() if k not in ('per_seizoen', 'per_tegenstander')}
         spelers[p['id']] = rec
 
+    # ---------- eerste wedstrijd ooit (ook oefen- en toernooiduels; besluit Dave 10-12-2026) ----------
+    # Het debuut blijft het eerste officiële duel (telt voor jubilea/records). Staat een speler eerder in de
+    # opstelling van een oefen- of toernooiduel, dan komt dat als eerste_wedstrijd naast het debuut.
+    eerste_ooit = {}
+    for i, m in enumerate(M):
+        for l in m.get('lu') or []:
+            if l[0] not in eerste_ooit: eerste_ooit[l[0]] = (i, l)
+    for pi, (i, l) in eerste_ooit.items():
+        rec = spelers.get(P[pi]['id'])
+        if not rec or M[i]['c'] in OFFICIEEL: continue
+        deb = (rec.get('totaal') or {}).get('debuut')
+        if deb and deb['d'] <= M[i]['d']: continue
+        rec['eerste_wedstrijd'] = speler_ref(pi, i, l, True) | {'tijdperk': tijdperk(M[i])}
+        for k in ('toernooi', 'soort'):
+            if M[i].get(k): rec['eerste_wedstrijd'][k] = M[i][k]
+
     # ---------- records rond leeftijd (alleen betaald voetbal) ----------
     def lf_key(x): return (x['leeftijd']['jaren'], x['leeftijd']['dagen'])
     deb, doel, oud = [], [], []

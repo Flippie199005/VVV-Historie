@@ -250,6 +250,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   het beheerscherm. Eenmalig in opdracht van Dave ingevuld: `duur: 60` bij de Zilveren Bal 1954
   voorronde t/m halve finale (finale 90).
 
+- **Eerste wedstrijd naast het debuut** (10-12-2026, besluit Dave): `spelers[id].eerste_wedstrijd`
+  bij 31 spelers die eerder in een oefen- of toernooiduel speelden (o.a. Zilveren Bal 1954, Sportclub
+  Venlo '54 op 14-8-1954). Het debuut blijft het eerste officiële duel. In AFSPRAKEN.
+
 **Openstaand**
 - Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
@@ -258,6 +262,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **D – eerste wedstrijd:** toon `spelers[id].eerste_wedstrijd` (als die er is) naast het debuut,
+  bijv. "Eerste wedstrijd: oefenduel 14-8-1954 · officieel debuut: 12-9-1954".
 - **A – verlenging vastleggen** (veld `verlenging: 30` in de brondata) bij 10 bekerduels met een
   doelpunt of kaart na de 90e minuut: 1977-11-20 FC Wageningen, 1980-09-07 Heracles, 1988-04-26 Roda
   JC, 1988-11-19 FC Groningen, 1989-12-09 FC Den Bosch, 1992-01-05 Rheden, 1992-02-26 Sparta,
