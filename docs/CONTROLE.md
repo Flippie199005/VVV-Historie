@@ -22,7 +22,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Mogelijk dubbele spelers | 2 |
 | Ruststand klopt niet met het scoreverloop | 1 |
 | Scoreverloop onvolledig of tegenstrijdig | 1 |
-| Doelpunten in de opstelling kloppen niet met de uitslag | 13 |
+| Doelpunten in de opstelling kloppen niet met de uitslag | 14 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 8 |
 | Spelers zonder positie | 70 |
@@ -71,10 +71,11 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 
 - 1977-01-16 VVV - NEC 1-1: laatste stand in het scoreverloop is niet de eindstand
 
-## Doelpunten in de opstelling kloppen niet met de uitslag (13)
+## Doelpunten in de opstelling kloppen niet met de uitslag (14)
 
 Officiële duels met compleet scoreverloop.
 
+- 1922-12-17 De Valk - VVV 0-2: spelers samen 1 doelpunten, VVV scoorde 2
 - 1937-09-26 Tivoli - VVV 2-5: spelers samen 1 doelpunten, VVV scoorde 5
 - 1937-10-10 Helmond - VVV 3-3: spelers samen 1 doelpunten, VVV scoorde 3
 - 1937-12-26 VVV - ESV 5-1: spelers samen 4 doelpunten, VVV scoorde 5
