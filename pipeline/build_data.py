@@ -503,6 +503,14 @@ for p in plist:
     if not p['b'] and BX.get(p['n']): p['b'] = BX[p['n']]
 DCONF = []
 BCONF = []
+def _naamsleutel(n): return re.sub(r'[^a-z ]', '', unicodedata.normalize('NFKD', n.lower()).encode('ascii', 'ignore').decode()).strip()
+_ANDERE_NAMEN = {_naamsleutel(p['n']) for p in plist}      # namen van alle spelers, voor de terugval op voorletter
+VOORLETTER_NIET = {                                         # (speler, bronnaam): nooit via de voorletter koppelen
+    ('Wiel Heger', 'Willy Heger'), ('Wiel Heger', 'Wilhelmus J. Heger'),   # twee personen (Dave 11-12-2026)
+}
+o_log = [] if os.environ.get('VOORLETTER_LOG') else None
+if o_log is not None:
+    import atexit; atexit.register(lambda: [print('VOORLETTER', *x) for x in o_log])
 for p in plist:
     d = DEATH.get(p['n']) or DEATH.get({'Janus van Rooij': 'Janus van Rooy', 'Michael van Grunsven': 'Michel van Grunsven'}.get(p['n'], '')); src = 'historiesite' if d else ''
     if not d:
@@ -511,7 +519,13 @@ for p in plist:
     cands = [o for o in OTHER if (p['b'] and o[2] == p['b'] and (_surn(o[1]) == _surn(p['n']) or same_person(o[1], p['n']))) or (not p['b'] and o[1] == p['n'])]
     if not cands:
         def _fi(n): return re.sub(r'[^a-z]', '', unicodedata.normalize('NFKD', n.lower()).encode('ascii','ignore').decode())[:1]
-        cands = [o for o in OTHER if _surn(o[1]) == _surn(p['n']) and _fi(o[1]) == _fi(p['n']) and (not p['b'] or abs(int(o[2][:4]) - int(p['b'][:4])) <= 1)]
+        # Terugval achternaam + eerste letter. Niet koppelen als de bronnaam exact de naam van een ándere speler is
+        # (bijv. Wiel Heger ≠ Willy Heger, bevestigd door Dave 11-12-2026) of als het paar in VOORLETTER_NIET staat.
+        cands = [o for o in OTHER if _surn(o[1]) == _surn(p['n']) and _fi(o[1]) == _fi(p['n']) and (not p['b'] or abs(int(o[2][:4]) - int(p['b'][:4])) <= 1)
+                 and not (_naamsleutel(o[1]) in _ANDERE_NAMEN and _naamsleutel(o[1]) != _naamsleutel(p['n']))
+                 and (p['n'], o[1]) not in VOORLETTER_NIET
+                 and not (o[2] and any(q is not p and q['b'] == o[2] and _surn(q['n']) == _surn(p['n']) for q in plist))]   # geboortedatum hoort al bij een andere speler
+        if cands and o_log is not None: o_log.append((p['n'], p['b'], [(c[0], c[1], c[2]) for c in cands]))
         if cands and p['b'] and cands[0][2] != p['b']: BCONF.append((p['n'], p['b'], cands[0][2]))
         if cands and not p['b']: p['b'] = cands[0][2]; BCONF.append((p['n'], None, cands[0][2]))
     if cands and not p['b'] and cands[0][2]: p['b'] = cands[0][2]; BCONF.append((p['n'], None, cands[0][2]))

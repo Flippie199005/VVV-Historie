@@ -19,7 +19,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 |---|---|
 | Geboortedatum verschilt per bron | 3 |
 | Overlijdensdatum verschilt per bron | 6 |
-| Mogelijk dubbele spelers | 2 |
+| Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
 | Scoreverloop onvolledig of tegenstrijdig | 0 |
 | Doelpunten in de opstelling kloppen niet met de uitslag | 24 |
@@ -52,11 +52,10 @@ Op de site staat bij deze spelers "Bronnen verschillen".
 - John Taihuttu: 2016-01-17, 2016-01-18
 - Willy Heesakkers: 2006-09-29, 2006-10-01
 
-## Mogelijk dubbele spelers (2)
+## Mogelijk dubbele spelers (1)
 
 Zelfde geboortedatum en achternaam, maar twee personen in de data.
 
-- Willy Heger (willy-heger) / Wiel Heger (wiel-heger), geboren 1928-08-26
 - Joep Munsters (joep-munsters) / Niek Munsters (niek-munsters), geboren 2002-03-29
 
 ## Ruststand klopt niet met het scoreverloop (1)

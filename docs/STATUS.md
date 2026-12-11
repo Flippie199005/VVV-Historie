@@ -532,6 +532,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     6 valse meldingen weg (1911-05-21, 1913-10-19, 1913-11-23, 1914-03-01, 1914-04-19, 1977-01-16).
   - DATAMODEL `nacompetitie`: geen vast aantal seizoenen meer (al op 10-12-2026).
 
+- **Geboortedatum via voorletter** (11-12-2026, opdracht Dave, melding van B): de terugval in
+  `build_data.py` (blok *overlijdensdata spelers*) koppelt niet meer als de bronnaam exact de naam van een
+  andere speler is, als de geboortedatum al bij een andere speler met dezelfde achternaam hoort, of als het
+  paar in `VOORLETTER_NIET` staat. Wiel Heger heeft daardoor geen datums meer van Willy Heger (ook niet via
+  "Wilhelmus J. Heger" bij voetbal.com). Nagekeken: alle 16 paren met dezelfde achternaam en voorletter
+  delen verder geen datums; de enige andere terugvalkoppeling op een andere voornaam, Arie de Oude ←
+  "Age de Oude" (voetbal.com), klopt (zelfde geboorte- en overlijdensdatum). Log: `VOORLETTER_LOG=1`.
+
 **Openstaand**
 - Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
@@ -540,6 +548,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **A en B – geboortedatum via voorletter:** afgehandeld door C in opdracht van Dave (zie *Af* bij C);
+  het punt in het kopje van B kan weg. Een nieuwe uitzondering zet je in `VOORLETTER_NIET` in
+  `build_data.py`.
 - **A – punten voor C afgehandeld** (zie *Af* bij C): `clubnamen[].kleuren` is weg (ook uit
   `pipeline/clubnamen.json`), de Wikipedia-kopie van het lopende seizoen wordt voortaan elke maandag
   ververst. Je mag de handmatige Wikipedia-regel voor VVV–RKC in `wedstrijd_bronnen.json` laten staan tot
