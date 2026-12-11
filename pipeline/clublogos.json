@@ -9,6 +9,21 @@
   "MVV Maastricht": [
    {
     "bestand": "logos/mvv-maastricht.svg"
+   },
+   {
+    "bestand": "logos/mvv-maastricht-1978-2006.png",
+    "van": "1978-1979",
+    "tot": "2005-2006"
+   },
+   {
+    "bestand": "logos/mvv-maastricht-2006-2008.png",
+    "van": "2006-2007",
+    "tot": "2007-2008"
+   },
+   {
+    "bestand": "logos/mvv-maastricht-2008-2010.png",
+    "van": "2008-2009",
+    "tot": "2009-2010"
    }
   ],
   "Roda JC Kerkrade": [

@@ -650,6 +650,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   het huidige logo. FC Den Haag valt via `clubaliassen` onder ADO Den Haag. `build_beelden.py` en
   `build_stats.py` gedraaid: `logo_per_seizoen` geeft de 43 seizoenen met ADO het juiste logo.
   `check.py` 0 fouten.
+- **Oude logo's MVV Maastricht** (11-12-2026, aangeleverd door Dave): periodes 1978-79 t/m 2005-06,
+  2006-07 t/m 2007-08 en 2008-09 t/m 2009-10 (webp omgezet naar png). Vóór 1978-79 en vanaf 2010-11
+  nu het huidige logo; een logo van vóór 1978 ontbreekt nog. `check.py` 0 fouten.
 
 **Openstaand**
 - YouTube-samenvattingen toevoegen bij duels zonder ESPN- of KKD-samenvatting:
