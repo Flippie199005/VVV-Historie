@@ -644,6 +644,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   `te_beschrijven`.
 - Beeldbank op Cloudflare R2 met een inbox, logo's per periode (`clublogos.json`) en de inventaris
   van het Gemeentearchief.
+- **Oude logo's ADO Den Haag** (11-12-2026, aangeleverd door Dave): site-assets, niet in de beeldbank.
+  In `pipeline/clublogos.json` als periodes: t/m 1970-71 (ADO), 1971-72 t/m 1975-76 en 1976-77 t/m
+  1991-92 (FC Den Haag), 1992-93 t/m 1993-94 en 1994-95 t/m 2003-04 (HFC ADO Den Haag); vanaf 2004-05
+  het huidige logo. FC Den Haag valt via `clubaliassen` onder ADO Den Haag. `build_beelden.py` en
+  `build_stats.py` gedraaid: `logo_per_seizoen` geeft de 43 seizoenen met ADO het juiste logo.
+  `check.py` 0 fouten.
 
 **Openstaand**
 - YouTube-samenvattingen toevoegen bij duels zonder ESPN- of KKD-samenvatting:

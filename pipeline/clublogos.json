@@ -149,6 +149,30 @@
   "ADO Den Haag": [
    {
     "bestand": "logos/ado-den-haag.svg"
+   },
+   {
+    "bestand": "logos/ado-den-haag-1905-1971.png",
+    "tot": "1970-1971"
+   },
+   {
+    "bestand": "logos/ado-den-haag-1971-1976.png",
+    "van": "1971-1972",
+    "tot": "1975-1976"
+   },
+   {
+    "bestand": "logos/ado-den-haag-1976-1992.png",
+    "van": "1976-1977",
+    "tot": "1991-1992"
+   },
+   {
+    "bestand": "logos/ado-den-haag-1992-1994.png",
+    "van": "1992-1993",
+    "tot": "1993-1994"
+   },
+   {
+    "bestand": "logos/ado-den-haag-1994-2004.png",
+    "van": "1994-1995",
+    "tot": "2003-2004"
    }
   ],
   "Ajax": [
