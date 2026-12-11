@@ -1134,5 +1134,95 @@
    "Limburger Koerier, Limburgsch Dagblad, Tilburgsche en Nieuwe Tilburgsche Courant (duels van VVV)"
   ],
   "notitie": "Longa promoveerde. VVV en Bleijerheide protesteerden tegen het meespelen van A. Ghering bij Longa (VVV–Longa, 26-5-1927); de uitslag bleef staan. Bredania was de nummer laatst van de 1e klasse Zuid."
+ },
+ "1932-1933": {
+  "naam": "Promotiecompetitie 1933",
+  "opzet": "Groep van vier: de kampioenen van de 2e klasse Zuid (VVV, Juliana en Hero) en Middelburg als nummer laatst van de 1e klasse Zuid, heen en terug; de winnaar speelt het volgende seizoen in de 1e klasse Zuid. Middelburg bleef eersteklasser.",
+  "groepen": [
+   {
+    "naam": "Promotiecompetitie 1e klasse Zuid",
+    "uitslagen": [
+     [
+      "Hero",
+      "VVV",
+      0,
+      3
+     ],
+     [
+      "VVV",
+      "Middelburg",
+      1,
+      2
+     ],
+     [
+      "Juliana",
+      "Hero",
+      3,
+      1
+     ],
+     [
+      "Middelburg",
+      "Juliana",
+      6,
+      1
+     ],
+     [
+      "Hero",
+      "Middelburg",
+      2,
+      4
+     ],
+     [
+      "VVV",
+      "Juliana",
+      2,
+      1
+     ],
+     [
+      "VVV",
+      "Hero",
+      1,
+      2
+     ],
+     [
+      "Juliana",
+      "Middelburg",
+      4,
+      1
+     ],
+     [
+      "Juliana",
+      "VVV",
+      2,
+      1
+     ],
+     [
+      "Middelburg",
+      "Hero",
+      2,
+      2
+     ],
+     [
+      "Hero",
+      "Juliana",
+      0,
+      3
+     ],
+     [
+      "Middelburg",
+      "VVV",
+      2,
+      1
+     ]
+    ]
+   }
+  ],
+  "bronnen": [
+   "Arnhemsche Courant 01-05-1933 (Juliana–Hero 3-1), 08-05-1933 (Middelburg–Juliana 6-1)",
+   "Algemeen Handelsblad 15-05-1933 (Hero–Middelburg 2-4), 22-05-1933 (Juliana–Middelburg 4-1), 29-05-1933 (Middelburg–Hero 2-2)",
+   "De Zuid-Limburger 06-06-1933 (Hero–Juliana 0-3)",
+   "Nieuwe Venlosche Courant en Limburger Koerier (duels van VVV)",
+   "voetbalarchieven.nl – lagere klassen Zuid 1932-1933 (eindstand: Middelburg 9, Juliana 8, VVV 4, Hero 3)"
+  ]
  }
 }

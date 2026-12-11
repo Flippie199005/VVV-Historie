@@ -235,8 +235,61 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **S. Heger ("Mondje", 1926-27 en 1937) en Sef Heger** (jonge voorhoedespeler 1937-38) zijn twee spelers:
     allebei in de opstelling bij ESV–VVV (17-10-1937) en VVV–Wilhelmina (7-11-1937). Niets gewijzigd.
   - `check.py` 0 fouten; de gegenereerde bestanden veranderen niet (alleen notitievelden).
+- Blok 1931-1935 via Delpher (11-12-2026). Het blok is opgevat als **de seizoenen 1930-31 t/m 1935-36**, zodat elk
+  kalenderjaar 1931-1935 helemaal gedekt is. Er stonden 6 duels in deze seizoenen; nu staan er 120. Bronnen: vooral de Nieuwe
+  Venlosche Courant en de Limburger Koerier, en voor ontbrekende uitslagen landelijke en Brabantse bladen. Bij elke
+  bron staan een Delpher-sleutel en een link. Geen knipsels of boeken gebruikt.
+  - **Competitie 2e klasse B Zuid:** alle duels van zes seizoenen (18+18+18+18+17+18). Per seizoen kloppen W-G-V en
+    het doelsaldo precies met de eindstand in `standen`: 1930-31 6-4-8 41-50, 1931-32 10-3-5 42-30, 1932-33 11-6-1
+    43-26 (kampioen), 1933-34 4-5-9 21-30, 1934-35 9-4-4 42-36 (VVV–WSC niet gespeeld), 1935-36 5-4-9 37-50;
+  - **Promotiecompetitie 1933** (`c: "P"`): de 6 duels van VVV, onder meer Juliana–VVV 2-1 op Hemelvaartsdag 25-5-1933. Ook in
+    `pipeline/nacompetitie.json` (seizoen 1932-1933, alle 12 uitslagen); W-G-V en doelsaldo kloppen met de eindstand
+    (Middelburg 9, Juliana 8, VVV 4, Hero 3). De build controleert de VVV-uitslagen (klopt);
+  - **KNVB-beker:** de 2 duels uit 1931-32 en de 3 uit 1935-36 aangevuld met krantenbronnen. VVV–Stein (2e ronde) heeft
+    nu een datum (13-10-1935, was "datum ontbreekt"). De bron voetbalarchieven.nl is behouden;
+  - per duel waar het verslag het geeft: speelplaats, ruststand, scheidsrechter, scoreverloop (alleen als het
+    volledig is; anders de bekende makers in de notitie) en de opstelling. **Opstellingen bij 16 duels** (12 volledig, 4 met
+    10 namen plus een "Bouten" in `genoemd`), allemaal uit verslagen of aankondigingen, met `spelers_notitie`;
+  - opgeloste verschillen: VVV–RFC 28-9-1930 is 2-5 (de OCR van de Limburger Koerier geeft 5-5), Hero–VVV 3-5-1931 is 5-3
+    (de NVC geeft 5-2), TAC–VVV 30-11-1930 is 4-1 (de LK geeft 2-1). WSC–VVV 30-9-1934 werd in Waalwijk gespeeld (de NVC
+    zet VVV voorop). Het verschil staat steeds in de notitie;
+  - **Hero** speelde in Breda ("Bredanaars", "het voetbaldrama in Breda"); HEC kwam uit Waalwijk;
+  - nieuwe spelers: Holla (doelman), Alberts, Driessen, Ruijssenaars, P. Haenen, Raijmakers, Vijgenboom, Van Deursen,
+    Jo van Elswijck, Beerenschot, H. en P. Bouten, Van de Ven, Van Wijlick, Timmermans, Inderhees, Nuchter, Van Beek,
+    A. Kuys, Kueter, Tiggelers, Weber, Idink. Gekoppeld aan bestaande spelers: S. Heger, Jan Heger, Tax, Van de Perre,
+    Pannemans, Grosveld, v.d. Horst, Jans en Simons;
+  - `check.py` 0 fouten, `node test.js` en `test_claude.js` (257/257) zonder fouten; per speler `totaal` = `betaald` +
+    `amateur` (755 spelers, geen afwijkingen).
 
 **Openstaand**
+- Blok 1931-1935 (twijfelgevallen; boeken en knipsels kunnen dit beslechten):
+  - **VVV–Picus, twee keer thuis (vraag aan Dave).** Op 13-5-1934 (2-4, "laatste competitiewedstrijd" volgens de Limburger
+    Koerier) en op tweede pinksterdag 21-5-1934 (1-3). De NVC kondigt het tweede duel aan met "Nog eens: VVV–Picus". Picus–VVV
+    (1-10-1933, 3-1) is wel gespeeld. Volgens de eindstand (18 duels, 21-30) telt alleen het duel van 21-5. Het duel van 13-5
+    staat daarom als type X (niet meegeteld), met de uitleg in `c_notitie`. Waarom het werd overgespeeld, is niet gevonden.
+  - **Hegers.** Volgens het verslag van De Valk–VVV (20-1-1935) speelden de "Gebr. Heger", Mondje en Jan. Daarom zijn
+    "M. Heger"/"Mondje" en de half "Heger" ingevoerd als S. Heger, en "J. Heger" en de aanvaller "Heger" als Jan Heger
+    (de Jan Heger uit 1937-38). Dat Jan Heger ook de "J. Heger" van 1931-1933 is, staat niet vast. Een "Heger" zonder plaats in
+    het elftal staat alleen in de notitie of in het scoreverloop (1930-31). W. Heger (invaller 9-10-1932) en A. Heger
+    (doelman 19-2-1933) staan alleen in de notitie.
+  - **Van de Ven** (1930-1935, aanvaller, ook back) is als nieuwe speler ingevoerd, naast H. van de Ven uit 1926-27. Mogelijk
+    is het dezelfde persoon. **Pannemans** (spil/binnenspeler 1931-1935) is gekoppeld aan "Pannemans" uit 1937-38, niet aan
+    H. Pannemans (1926-27). **Bouten**: H. (Herman) en P. (Pierre) Bouten zijn broers. Een "Bouten" zonder voorletter staat in
+    `genoemd`. Of een van beiden de Bouten uit 1937-38 is, is onbekend.
+  - **Weber** (doelman 1935-36) is ingevoerd als speler. De doelman Weber uit het oefenduel tegen PSV (1937) staat nog in
+    `genoemd` en is vermoedelijk dezelfde.
+  - **Spellingen:** Alberts/Albers, Ruijssenaars/Ruyssenaers/Rijssenaars, Raijmakers/Raaymakers/Damakers (OCR), Van
+    Deursen/Van Deurzen, Van Wijlick/Van Wylick, Tiggelers/Tiggelaars, Haenen/Haanen. In `spelers` staat steeds één naam.
+  - **Makers en opstellingen:** bij veel duels geeft het verslag de makers alleen als positie, of het verslag is in
+    Delpher afgebroken. De bekende makers staan dan in de notitie. Opstellingen ontbreken bij de meeste duels van
+    1930-1933. Knipsels uit het Noord-Limburgs Dagblad en de boeken kunnen dit aanvullen.
+  - **Toeschouwers** staan alleen in de notitie: VVV–Helmond 12-3-1933 (meer dan 3000), Tegelen–VVV 7-1-1934 (ruim 3000).
+    Zie het bestaande verzoek aan A over `a` bij amateurduels.
+  - **Niet ingevoerd:** oefenduels uit deze seizoenen. Gevonden maar niet gecontroleerd: Quick–VVV 2-7 (aug. 1931),
+    Palemig–VVV 1-5 (aug. 1931), VVV–Maastrichtsch XI 7-2 (6-9-1931), VVV–Theole 5-3 (aug. 1932), St. Hendrik–VVV 6-2 (aug. 1932),
+    VVV–MVV 1-2 (11-9-1932), Sittard–VVV 2-0 (15-10-1933), VVV–EMM 2-2 (4-3-1934), VVV–Theole 3-1 (26-8-1934), VVV–Juliana 1-2
+    (2-9-1934), VVV–Quick Nijmegen 5-4 (28-10-1934), VVV–Bleijerheide 1-2 (1-9-1935) en VVV–VV Duisburg 3-0 (8-9-1935). In de
+    uitslagenlijsten van de R.K. Federatie staat ook een "V.V.V."; dat is niet onze club.
 - Blok 1926-1927 (twijfelgevallen; boeken/knipsels kunnen dit beslechten):
   - **Hegers.** In de opstellingen staan doelman A. Heger en halfspeler S. Heger. S. Heger is volgens Dave dezelfde als
     de oudere linkshalf "Mondje" Heger uit 1937 (11-12-2026, verwerkt: zie blok 1936-1938). In de aankondiging van
@@ -417,6 +470,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   bij de nacompetitie de wedstrijd-ID (met `-2`) gebruiken.
 - **A, toeschouwers amateurduels (aanvulling 1926-27):** ook Tegelen–VVV (16-1-1927, ca. 2000), Helmond–VVV (13-2-1927,
   ca. 2500) en Longa–VVV (10-4-1927, bijna 3500) hebben het aantal alleen in de notitie.
+- **C, promotiecompetitie 1933 (blok 1931-1935):** `pipeline/nacompetitie.json` heeft nu ook het seizoen 1932-1933. Er
+  staan nu 14 seizoenen in, drie uit de amateurtijd plus 1913-1914. `DATAMODEL.md` noemt nog "11 seizoenen".
+- **B zelf / C, `scripts/merge_voetbalarchieven.py`:** het bekerduel VVV–Stein (1935-36) heeft nu de datum 13-10-1935.
+  Bij voetbalarchieven.nl staat het zonder datum. Het script herkent bestaande duels aan (datum, tegenstander). Een nieuwe run
+  zou dit duel dus opnieuw toevoegen, met status "datum ontbreekt". Nog niet aangepast; let erop bij een nieuwe run.
 - **C, niveau 1910-1911:** VVV speelde dit seizoen in de 1e klasse van de Limburgsche Voetbalbond, niet
   in de NVB. Zodra B de eindstand in `standen` zet, is mogelijk een niveaulabel voor regionale bonden
   nodig (ook voor de Brabantsche Voetbalbond in 1905-06).

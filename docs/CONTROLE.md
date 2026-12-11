@@ -22,7 +22,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
 | Scoreverloop onvolledig of tegenstrijdig | 0 |
-| Doelpunten in de opstelling kloppen niet met de uitslag | 24 |
+| Doelpunten in de opstelling kloppen niet met de uitslag | 25 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 8 |
 | Spelers zonder positie | 70 |
@@ -70,7 +70,7 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 
 Niets gevonden.
 
-## Doelpunten in de opstelling kloppen niet met de uitslag (24)
+## Doelpunten in de opstelling kloppen niet met de uitslag (25)
 
 Officiële duels met compleet scoreverloop.
 
@@ -85,6 +85,7 @@ Officiële duels met compleet scoreverloop.
 - 1927-03-13 VVV - Boxtel 4-1: spelers samen 3 doelpunten, VVV scoorde 4
 - 1927-04-18 Zwolsche Boys - VVV 0-5: spelers samen 4 doelpunten, VVV scoorde 5
 - 1927-05-01 Bredania - VVV 1-4: spelers samen 1 doelpunten, VVV scoorde 4
+- 1933-10-29 VVV - TAC 2-1: spelers samen 0 doelpunten, VVV scoorde 2
 - 1937-09-26 Tivoli - VVV 2-5: spelers samen 1 doelpunten, VVV scoorde 5
 - 1937-10-10 Helmond - VVV 3-3: spelers samen 1 doelpunten, VVV scoorde 3
 - 1937-12-26 VVV - ESV 5-1: spelers samen 4 doelpunten, VVV scoorde 5
