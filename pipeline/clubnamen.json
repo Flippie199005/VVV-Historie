@@ -90,44 +90,6 @@
    "naam": "FC VVV",
    "volledig": "Football Club VVV",
    "van": "1966-07-01",
-   "tot": "1967",
-   "bronnen": [
-    "nl.wikipedia.org – VVV-Venlo (1966–1985)",
-    "venlonaren.net (afgesplitst 1 juli 1966; tussen 1985 en 2003 weer VVV)",
-    "historiesite VVV-Venlo – door de jaren heen (splitsing 1966)",
-    "vi.nl (FC weggelaten midden jaren tachtig)",
-    "seizoensgids 1977-78 in een krant (FC VVV opgericht 1-7-1966, clubkleuren rood-wit; via Dave)"
-   ],
-   "notitie": "Splitsing in profclub FC VVV en amateurclub VVV '03. voetbalarchieven.nl noemt 1986 als einde van de naam FC VVV; de andere bronnen en de wedstrijdnamen op de historiesite (laatste 'FC VVV' op 27 mei 1985) wijzen op 1985.",
-   "datum_notitie": "1 juli 1966 volgens venlonaren.net en de seizoensgids 1977-78"
-  },
-  {
-   "naam": "FC VVV",
-   "volledig": "Football Club VVV",
-   "van": "1967",
-   "tot": "1982",
-   "bronnen": [
-    "nl.wikipedia.org – VVV-Venlo (1966–1985)",
-    "venlonaren.net (afgesplitst 1 juli 1966; tussen 1985 en 2003 weer VVV)",
-    "historiesite VVV-Venlo – door de jaren heen (splitsing 1966)",
-    "vi.nl (FC weggelaten midden jaren tachtig)",
-    "seizoensgids 1977-78 in een krant (FC VVV opgericht 1-7-1966, clubkleuren rood-wit; via Dave)"
-   ],
-   "notitie": "Zelfde naam als hierboven; de periode is alleen gesplitst voor de clubkleuren.",
-   "kleuren": {
-    "tekst": "rood-wit",
-    "bronnen": [
-     "seizoensgids 1977-78 in een krant",
-     "filmbeelden FC VVV – FC Barcelona, 7 augustus 1976 (FC VVV in het rode shirt; beeldbank b0806)",
-     "opgave beheer 11-12-2026 (rood van 1967-68 t/m 1981-82)"
-    ],
-    "notitie": "FC VVV speelde in het rood van seizoen 1967-68 tot en met seizoen 1981-82."
-   }
-  },
-  {
-   "naam": "FC VVV",
-   "volledig": "Football Club VVV",
-   "van": "1982",
    "tot": "1985",
    "bronnen": [
     "nl.wikipedia.org – VVV-Venlo (1966–1985)",
@@ -136,7 +98,17 @@
     "vi.nl (FC weggelaten midden jaren tachtig)",
     "seizoensgids 1977-78 in een krant (FC VVV opgericht 1-7-1966, clubkleuren rood-wit; via Dave)"
    ],
-   "notitie": "Zelfde naam als hierboven; de periode is alleen gesplitst voor de clubkleuren (kleur 1982-83 t/m 1984-85 nog niet vastgelegd)."
+   "notitie": "Splitsing in profclub FC VVV en amateurclub VVV '03. voetbalarchieven.nl noemt 1986 als einde van de naam FC VVV; de andere bronnen en de wedstrijdnamen op de historiesite (laatste 'FC VVV' op 27 mei 1985) wijzen op 1985.",
+   "datum_notitie": "1 juli 1966 volgens venlonaren.net en de seizoensgids 1977-78",
+   "kleuren": {
+    "tekst": "rood-wit",
+    "bronnen": [
+     "seizoensgids 1977-78 in een krant",
+     "filmbeelden FC VVV – FC Barcelona, 7 augustus 1976 (FC VVV in het rode shirt; beeldbank b0806)",
+     "opgave beheer 11-12-2026 (rood van 1967-68 t/m 1981-82)"
+    ],
+    "notitie": "De profclub FC VVV speelde in het rood van seizoen 1967-68 tot en met seizoen 1981-82. De kleuren in 1966-67 en van 1982-83 tot het einde van de naam FC VVV (1985) zijn hier nog niet vastgelegd."
+   }
   },
   {
    "naam": "VVV",

@@ -925,8 +925,17 @@ if os.path.exists('clubnamen.json'):
         _c['seizoenen'] = [s for s in sorted(LEVEL) if _v <= f'{s[:4]}-07-01' and (_t is None or f'{s[:4]}-07-01' < _t)]
         CLUBNAMEN.append(_c)
 
+# ---------- clubkleuren (clubkleuren.json): tenuekleur per periode, los van de clubnaam ----------
+CLUBKLEUREN = []
+if os.path.exists('clubkleuren.json'):
+    for _k in json.load(open('clubkleuren.json', encoding='utf-8'))['perioden']:
+        _k = dict(_k)
+        _k['seizoenen'] = [s for s in sorted(LEVEL) if _k['van'] <= s and (not _k.get('tot') or s <= _k['tot'])]
+        CLUBKLEUREN.append(_k)
+
 out = {
     'clubnamen': CLUBNAMEN,
+    'clubkleuren': CLUBKLEUREN,
     'squads': {'src': 'ESPN', 'srcs': SQSRC, 'cur': '2026-2027', 's': SQUADS},
     'squad': {'s': '2026-2027', 'src': 'ESPN, 1 december 2026', 'p': SQUAD},
     'generated': date.today().isoformat(),

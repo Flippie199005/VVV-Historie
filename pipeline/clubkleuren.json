@@ -1,0 +1,16 @@
+{
+ "_uitleg": "Clubkleuren (tenue) van VVV per periode, los van de clubnaam. van/tot = eerste en laatste seizoen (JJJJ-JJJJ, tot inclusief; tot ontbreekt = tot nu). Profvoetbal: twee bronnen; wat Dave via het beheer opgeeft mag op één bron rusten. Perioden zonder vastgestelde kleur staan er (nog) niet in.",
+ "perioden": [
+  {
+   "van": "1967-1968",
+   "tot": "1981-1982",
+   "tekst": "rood-wit",
+   "bronnen": [
+    "opgave beheer 11-12-2026 (rood van 1967-68 t/m 1981-82)",
+    "seizoensgids 1977-78 in een krant (clubkleuren FC VVV rood-wit)",
+    "filmbeelden FC VVV – FC Barcelona, 7 augustus 1976 (FC VVV in het rode shirt; beeldbank b0806)"
+   ],
+   "notitie": "FC VVV speelde in het rood van seizoen 1967-68 tot en met seizoen 1981-82. De kleuren in 1966-67 en van 1982-83 tot 1985 zijn nog niet vastgelegd."
+  }
+ ]
+}

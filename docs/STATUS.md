@@ -24,10 +24,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (alle 26 spelers met een officieel duel staan erin, geen nieuwe spelers). `week.json` →
   `achterstand` is leeg; `check.py` 0 fouten, `node test.js` zonder fouten. Het punt "A – achterstand"
   bij C is hiermee afgehandeld.
-- **Kleurtijdperk rood** (11-12-2026, opgave Dave): FC VVV speelde in het rood van **1967-68 t/m 1981-82**.
-  In `pipeline/clubnamen.json` is de periode FC VVV gesplitst in drie regels met dezelfde naam (1966-67;
-  1967-68 t/m 1981-82 met `kleuren` rood-wit; 1982-83 t/m 1984-85), zodat `clubnamen[].kleuren` per seizoen
-  klopt. Kleur 1966-67 en 1982-83 t/m 1984-85 nog open. Build gedraaid, `check.py` 0 fouten.
+- **Nieuw veld `clubkleuren`** (11-12-2026, opdracht Dave): tenuekleur per periode, los van de clubnaam
+  (bron `pipeline/clubkleuren.json`, in `data.json` met gegenereerde `seizoenen`; `DATAMODEL.md` bijgewerkt).
+  Eerste periode: rood-wit **1967-68 t/m 1981-82**. De splitsing van FC VVV in `clubnamen.json` is
+  teruggedraaid (weer één regel 1966-1985), dus de dubbele "Naam wordt FC VVV" in de tijdlijn is weg.
+  `clubnamen[].kleuren` is verouderd en blijft staan tot D is omgezet. Nog open: kleur 1966-67, 1982-83 t/m
+  1984-85, blauw-wit (1954-55) en de geel-zwarte periodes. `check.py` 0 fouten.
 - **VVV-logo 1982-83 t/m 1985-86** (10-12-2026, in opdracht van Dave; terrein van E): aangeleverd SVG als
   `site/logos/vvv-venlo-1982-1986.svg`, beeld `b1486` (soort `logo`, rol `clublogo`, `van` 1982-1983, `tot`
   1985-1986). `build_beelden.py` en `build_stats.py` gedraaid: `logo_per_seizoen` geeft deze vier seizoenen
@@ -90,12 +92,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (verzoek 1).
 
 **Klaar voor andere chat**
-- **C – dubbele naamswijziging in de tijdlijn:** door de splitsing van FC VVV (kleurperiodes) maakt
-  `build_stats.py` nu ook "Naam wordt FC VVV" op 1967 en 1982. Graag een clubnaamregel overslaan als de
-  vorige regel dezelfde `naam` heeft.
-- **D – naamtabel:** "De naam van de club" toont FC VVV nu drie keer (1966-1967, 1967-1982, 1982-1985). Graag
-  opeenvolgende regels met dezelfde naam samenvoegen tot één rij (1966-1985). Het rode kleurschema werkt
-  al goed via `kleurS`.
+- **D – kleur per seizoen uit `clubkleuren`:** laat `kleurS` in `site/claude/assets/app.js` de kleur halen uit
+  `data.json` → `clubkleuren` in plaats van `clubnamen[].kleuren`, met dezelfde vorm:
+  `const kleurS=sn=>{const c=(D.clubkleuren||[]).find(x=>(x.seizoenen||[]).includes(sn));return c?c.tekst:''};`
+  Rood-wit geldt dan alleen voor 1967-68 t/m 1981-82; een seizoen zonder periode heeft geen vastgelegde
+  kleur (standaard geel-zwart). Pas ook het commentaar op regel 283 aan. De naamtabel is weer één rij FC VVV.
+- **C – na D:** `clubnamen[].kleuren` weghalen (verdwijnend veld, dus `fmt` verhogen volgens de regels).
 - **E – logo's:** het VVV-logo voor 1982-83 t/m 1985-86 staat er nu (`b1486`, zie *Af*). Bij punt 1 van je
   logo-werklijst ontbreken dus nog de andere periodes; het bestaande logo `b0079` heeft nog geen periode.
 - **C – Wikipedia-kopie verouderd:** in `pipeline/wikipedia/VVV-Venlo in het seizoen 2026_27.txt` staat
