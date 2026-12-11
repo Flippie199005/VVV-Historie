@@ -749,9 +749,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   35 jaar VVV (1938) hangen nu aan het seizoen in plaats van aan een wedstrijd; drie foto's van Coy Koopal
   en Harrie Steegh in het Bondselftal of Nederlands elftal hangen aan speler en seizoen.
 
+- **Delpher-pakket verwerkt** (11-12-2026, run 48787811742): 238 records (`b1487`–`b1724`), 237
+  gepubliceerd; 1651 beelden op de site.
+- **Samenvatting VVV-Venlo – RKC Waalwijk (0-3), 8 december 2026** (11-12-2026): `b1725`, YouTube-link,
+  gekoppeld aan wedstrijd `2026-12-08` en seizoen 2026-27. Kanaal afgeleid uit de vaste omschrijving van de
+  ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
+
 **Openstaand**
-- **Dave:** de zip `Delpher_knipsels_VVV_inbox.zip` (90 MB) in `inbox/` van `vvv-historie-orginelen` slepen
-  (dashboard). De nachtelijke verwerking zet de 238 records in de catalogus en publiceert er 237.
+- Delpher-record `b1601` (`te_beschrijven`): welke wedstrijd toont de foto (kop over VVV en Limburgia,
+  november 1954)? Daarna koppelen en `status` weghalen.
 - Rechten geregeld (11-12-2026, in AFSPRAKEN en `BEELDEN.md`): Delpher-krantenfoto's (toestemming via
   Delpher) en het jubileumboek "75 jaar V.V.V. '03" (goedgekeurd door VVV '03).
 - **Hele video's die al op R2 staan:** `b0140` (8:49 min), `b1258` (2:35), `b1259` (5:56) en `b1260` (6:36)

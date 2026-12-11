@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 1724,
+ "_hoogste_id_ooit": 1725,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -47262,6 +47262,30 @@
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:110587760:mpeg21:a0206",
    "toestemming": "toestemming via Delpher (KB), 11-12-2026",
    "delpher_id": "ddd:110587760:mpeg21:a0206"
+  },
+  {
+   "id": "b1725",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Whg2f1uyHg0",
+   "datum": "2026-12-08",
+   "bijschrift": "Samenvatting van VVV-Venlo – RKC Waalwijk (0-3), competitie, 8 december 2026.",
+   "bron": "YouTube, kanaal ESPN NL",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "toegevoegd": "2026-12-11",
+   "tags": [
+    "samenvatting",
+    "ESPN"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-12-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
+    }
+   ]
   }
  ]
 }
