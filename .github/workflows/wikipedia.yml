@@ -1,7 +1,10 @@
 name: Wikipedia-seizoenen ophalen
 
 # Haalt Wikipedia-competitiepaginas op naar pipeline/wikipedia/. Zie scripts/wikipedia_ophalen.py.
+# Elke maandagochtend vanzelf: alleen het lopende seizoen (altijd ververst). Met de hand: een reeks seizoenen.
 on:
+  schedule:
+    - cron: "47 3 * * 1"
   workflow_dispatch:
     inputs:
       van:
@@ -20,7 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Ophalen
-        run: python3 scripts/wikipedia_ophalen.py "${{ github.event.inputs.van }}" "${{ github.event.inputs.tot }}"
+        run: python3 scripts/wikipedia_ophalen.py ${{ github.event.inputs.van }} ${{ github.event.inputs.tot }}
       - name: Opslaan
         run: |
           git config user.name "wikipedia"

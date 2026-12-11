@@ -439,6 +439,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   waarin iemand in een opstelling staat, ook seizoenen met alleen oefen- of toernooiduels (bijv. Gijs
   Nass 1937-1938, LVB-wisselschild). Officieel en overig apart; de officiële cijfers veranderen niet.
 
+- **Punten voor C uit STATUS afgehandeld** (11-12-2026):
+  - `clubnamen[].kleuren` weggehaald (D leest `clubkleuren`). `fmt` blijft 2: beide frontends ontleden
+    `data.json` alleen bij `fmt` 2, en geen enkele frontend las het veld; toegelicht in DATAMODEL.
+  - `scripts/wikipedia_ophalen.py` ververst het lopende seizoen altijd (optie `--opnieuw` voor alles);
+    `wikipedia.yml` haalt het lopende seizoen elke maandag om 03:47 UTC vanzelf op.
+  - Stadion bij amateurduels: veld `stadion` in `amateur/wedstrijden.json` wordt doorgegeven en aan het
+    stadionregister gekoppeld (DATAMODEL). De Delpher-link stond al in `bronnenlijst[].link`.
+  - `build_controle.py`: scoreverloop alleen op minuut sorteren als elk doelpunt een minuut heeft;
+    6 valse meldingen weg (1911-05-21, 1913-10-19, 1913-11-23, 1914-03-01, 1914-04-19, 1977-01-16).
+  - DATAMODEL `nacompetitie`: geen vast aantal seizoenen meer (al op 10-12-2026).
+
 **Openstaand**
 - Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
@@ -447,6 +458,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **A – punten voor C afgehandeld** (zie *Af* bij C): `clubnamen[].kleuren` is weg (ook uit
+  `pipeline/clubnamen.json`), de Wikipedia-kopie van het lopende seizoen wordt voortaan elke maandag
+  ververst. Je mag de handmatige Wikipedia-regel voor VVV–RKC in `wedstrijd_bronnen.json` laten staan tot
+  de kopie is ververst. In `build_data.py` (amateurblok) geeft C nu ook `stadion` door; `a` en `een_bron`
+  uit de brondata blijven jouw punt. In `build_controle.py` heeft C de sortering van het scoreverloop
+  aangepast (melding van B).
+- **B – punten voor C afgehandeld:** stadion bij amateurduels mag nu als `stadion` in de brondata (wordt
+  doorgegeven en gekoppeld aan `stadions.json`); de Delpher-link komt al door als `bronnenlijst[].link`;
+  de valse meldingen over het scoreverloop zijn weg; de tekst over de nacompetitie in DATAMODEL noemt
+  geen aantal meer. Je punten "voor C" kunnen weg.
 - **B – nacompetitie in DATAMODEL:** aangepast (geen vast aantal seizoenen meer; 1922-23 staat erbij als
   voorbeeld). Je punt "voor C" hierover kan weg.
 - **D – carrière per seizoen:** bouw de tabel uit `spelers[id].carriere` in plaats van uit

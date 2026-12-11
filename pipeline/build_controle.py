@@ -54,7 +54,9 @@ for m in M:
     # scoreverloop compleet en consistent?
     if ev and len(ev) != m['gf'] + m['ga']:
         verloop.append(f"- {tag}: {len(ev)} doelpunten in het scoreverloop, uitslag telt {m['gf'] + m['ga']}")
-    elif ev and ev[-1].get('s') and list(sorted(ev, key=lambda e: (mn(e.get('m')) or 0))[-1]['s']) != ([m['gf'], m['ga']] if m['h'] else [m['ga'], m['gf']]):
+    # sorteren op minuut alleen als elk doelpunt een minuut heeft; anders de volgorde van ev aanhouden
+    # (een onbekende minuut als 0 gaf valse meldingen, bijv. Concordia–VVV 21-5-1911)
+    elif ev and ev[-1].get('s') and list((sorted(ev, key=lambda e: mn(e.get('m'))) if all(mn(e.get('m')) for e in ev) else ev)[-1]['s']) != ([m['gf'], m['ga']] if m['h'] else [m['ga'], m['gf']]):
         verloop.append(f"- {tag}: laatste stand in het scoreverloop is niet de eindstand")
     # bekende ruststand tegen scoreverloop
     if m.get('ht') and m.get('src', {}).get('ht') != 'berekend' and ev and len(ev) == m['gf'] + m['ga'] and all(mn(e.get('m')) for e in ev):

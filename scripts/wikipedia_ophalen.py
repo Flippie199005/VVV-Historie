@@ -2,8 +2,12 @@
 (Eredivisie, Eerste divisie, Tweede divisie, met de deelpagina /Wedstrijden) en de pagina's 'VVV-Venlo in het
 seizoen JJJJ/JJ'. Bewaart ze als pipeline/wikipedia/<titel>.txt (eerste regel: '# bron: <url>').
 Draait in GitHub Actions (wikipedia.yml); de werkruimte van Claude kan Wikipedia niet bereiken.
-Gebruik: python3 scripts/wikipedia_ophalen.py 1955 2027  (eindjaren)."""
-import json, os, sys, time, urllib.parse, urllib.request
+Gebruik: python3 scripts/wikipedia_ophalen.py 1955 2027  (eindjaren)
+         python3 scripts/wikipedia_ophalen.py               (alleen het lopende seizoen)
+         --opnieuw: ook bestaande bestanden opnieuw ophalen.
+Bestaande bestanden worden overgeslagen, behalve die van het lopende seizoen: die worden altijd ververst,
+want daar komen elke week uitslagen bij (chat C, 11-12-2026)."""
+import datetime, json, os, sys, time, urllib.parse, urllib.request
 uit = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pipeline', 'wikipedia')
 os.makedirs(uit, exist_ok=True)
 API = 'https://nl.wikipedia.org/w/api.php'
@@ -18,7 +22,11 @@ def wikitekst(titel):
     return j['parse']['title'], j['parse']['wikitext']
 
 
-van, tot = int(sys.argv[1]), int(sys.argv[2])
+args = [a for a in sys.argv[1:] if not a.startswith('--')]
+opnieuw = '--opnieuw' in sys.argv
+vandaag = datetime.date.today()
+lopend = vandaag.year + 1 if vandaag.month >= 7 else vandaag.year     # eindjaar van het lopende seizoen
+van, tot = (int(args[0]), int(args[1])) if len(args) >= 2 else (lopend, lopend)
 for j in range(van, tot + 1):
     sz = f'{j - 1}/{j % 100:02d}'
     titels = [f'VVV-Venlo in het seizoen {sz}']
@@ -27,7 +35,7 @@ for j in range(van, tot + 1):
     titels += [f'KNVB beker {sz}', f'KNVB beker {sz}/Wedstrijden', f'Play-offs om promotie/degradatie {sz}'.replace(f' {sz}', f' {j}') ]
     for t in titels:
         pad = os.path.join(uit, t.replace('/', '_') + '.txt')
-        if os.path.exists(pad): continue
+        if os.path.exists(pad) and not (opnieuw or j == lopend): continue
         try:
             echt, tekst = wikitekst(t)
         except Exception as e:  # noqa: BLE001

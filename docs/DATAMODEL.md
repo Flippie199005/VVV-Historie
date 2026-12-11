@@ -19,10 +19,10 @@ Algemene afspraken
 | Veld | Type | Betekenis |
 |---|---|---|
 | `generated` | datum | datum van de laatste export |
-| `clubnamen` | lijst | officiële namen van VVV door de jaren: `{naam, volledig, van, tot, seizoenen, bronnen, notitie?, datum_notitie?, zeker?, oprichting?, kleuren?}`. `kleuren` = `{tekst, bronnen[], notitie?}`: **verouderd** (hangt aan de hele naamsperiode), gebruik `clubkleuren`; verdwijnt als de frontends zijn omgezet. `oprichting` (alleen bij de eerste naam) = `{datum, plaats, eerste_bestuur[], oprichters[], bronnen[], notitie}` uit krantenterugblikken (Delpher). `seizoenen` = seizoenen die onder die naam begonnen. Gebruik dit (niet `k`) voor de clubnaam bij een seizoen of wedstrijd |
+| `clubnamen` | lijst | officiële namen van VVV door de jaren: `{naam, volledig, van, tot, seizoenen, bronnen, notitie?, datum_notitie?, zeker?, oprichting?}`. (Het veld `kleuren` is op 11-12-2026 vervallen; de tenuekleur staat in `clubkleuren`.) |
 | `clubkleuren` | lijst | clubkleuren (tenue) van VVV per periode, los van de clubnaam: `{van, tot?, tekst, bronnen[], notitie?, seizoenen}`. `van`/`tot` = eerste en laatste seizoen (`JJJJ-JJJJ`, inclusief; zonder `tot` = tot nu). `seizoenen` = alle seizoenen in die periode (gegenereerd). Bron: `pipeline/clubkleuren.json`. Seizoen zonder periode = kleur niet vastgelegd |
 | `oprichting` | object | oprichting van VVV en de jubilea, voor een pagina/artikel (bron: `pipeline/oprichting.json`, Delpher): `{titel, datum, plaats{naam,adres,bronnen}, samenvatting, eerste_bestuur[{functie,naam}], oprichters[{naam, naam_1953?, woonplaats_1953?, in_leven_1953, koppeling_onzeker?, notitie?}], oprichters_notitie, verhaal[{kop,tekst,bronnen}], tijdlijn[{datum,tekst,bronnen}], jubilea[{jaar, bestaan, datum, tekst, wedstrijd{d,o,uitslag}, bronnen}], personen[{naam, rollen[{rol, periode, bronnen}], notitie?}], personen_notitie, onderscheiden_1953{tekst, namen[], bronnen}, eerste_nvb_elftal{seizoen, spelers[], notitie, bronnen}, open_vragen[], bronnen[{id,krant,datum,titel,urn,url}], boeken[{id,titel,jaar,notitie?}]}`. Ids in de `bronnen` van de onderdelen kunnen ook naar `boeken[].id` verwijzen (gedrukte bronnen, bijv. `jb-1978` = jubileumboek 75 jaar V.V.V. '03). `bronnen` in de onderdelen verwijzen naar `bronnen[].id`; `url` opent het artikel in Delpher. `wedstrijd.d` + `o` vindt de wedstrijd in `matches` |
-| `fmt` | getal | formaatversie van dit bestand (nu 2) |
+| `fmt` | getal | formaatversie van dit bestand (nu 2). Let op: beide frontends ontleden `data.json` alleen bij `fmt` 2 (`if(d.fmt!==2)return`). Verhoog `fmt` dus pas als D en het ontwerp het nieuwe nummer accepteren. Een veld dat aantoonbaar door geen enkele frontend wordt gelezen, mag zonder verhoging verdwijnen (zo `clubnamen[].kleuren`, 11-12-2026) |
 | `types` | object | wedstrijdtypes, zie *Wedstrijdtype* |
 | `levels` | object seizoen → tekst | competitieniveau, bijv. `"1955-1956": "Hoofdklasse A"` |
 | `labels` | object seizoen → tekst | bijzonderheid van het seizoen: `Kampioen`, `Promotie`, `Degradatie`, `Bekerwinnaar`, `Periodetitel`; meerdere gescheiden door `|` (bijv. `"Promotie|Periodetitel"`) |
@@ -114,6 +114,13 @@ Algemene afspraken
 Lijst van regels `[speler, basis, goals, geel, rood, wisselminuut]`.
 Ontbrekende staartwaarden zijn 0 (de regel wordt ingekort).
 In de amateurtijd kan `lu` onvolledig zijn: alleen de spelers die een krantenverslag noemt (`src.lu = "krantenverslag (onvolledig)"`, brondata `spelers` in `pipeline/amateur/wedstrijden.json`). Zulke spelers staan soms alleen met achternaam in `players` (voornaam onbekend).
+
+**Stadion in de brondata van de amateurtijd** (11-12-2026): een amateurduel in `pipeline/amateur/wedstrijden.json`
+mag `stadion` hebben (tekst, bijv. `"De Kraal"` of `"Sportpark De Berckt, Baarlo"`); `build_data.py` geeft het door
+als `stadion` in `data.json`, en `stats.json` → `stadion_per_wedstrijd` koppelt het via de naam of een alias aan het
+stadionregister (`pipeline/stadions.json`). Een onbekende naam wordt een eigen stadion in de uitvoer
+(`uit_wedstrijddata`); zet het dan in het register. De link naar een krantenartikel (Delpher) staat al bij
+`bronnenlijst[].link` (uit `bronnen[].url` in de brondata).
 
 **Wissels in de brondata van de amateurtijd** (`pipeline/amateur/wedstrijden.json`, besluit 10-12-2026).
 Naast `spelers` (de basisspelers) kan een wedstrijd hebben:
