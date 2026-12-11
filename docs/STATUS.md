@@ -226,6 +226,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Tip voor andere blokken:** de Limburger Koerier staat in Delpher tot eind 1926 onder de titel
     `papertitle="Limburger koerier : provinciaal dagblad"` en vanaf 1927 als "Limburger koerier". De Nieuwe Venlosche
     Courant van januari t/m juni 1927 ontbreekt in Delpher.
+- Personen Heger nagelopen (11-12-2026). Gevraagd was om Wiel/Willy Heger en S./Sef Heger samen te voegen,
+  maar in beide paren staan de twee namen in dezelfde opstelling. Na overleg met Dave blijven ze los:
+  - **Willy Heger sr. en Wiel Heger** (de jonge Heger) zijn twee spelers: allebei in de opstelling bij
+    VVV–Limburgia (12-9-1954) en VVV–EBOH (19-9-1954). Wikipedia telt ze ook apart (9 en 4 duels). In
+    `knvb_najaar1954.json` staat dat nu in `lu_notitie` bij beide duels. Wiel Heger heeft in de build ten
+    onrechte de geboorte- en sterfdatum van Willy Heger (26-8-1928 / 21-6-2004): zie *Klaar voor andere chat*.
+  - **S. Heger ("Mondje", 1926-27 en 1937) en Sef Heger** (jonge voorhoedespeler 1937-38) zijn twee spelers:
+    allebei in de opstelling bij ESV–VVV (17-10-1937) en VVV–Wilhelmina (7-11-1937). Niets gewijzigd.
+  - `check.py` 0 fouten; de gegenereerde bestanden veranderen niet (alleen notitievelden).
 
 **Openstaand**
 - Blok 1926-1927 (twijfelgevallen; boeken/knipsels kunnen dit beslechten):
@@ -314,6 +323,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     17-10-1937, VVV–Wilhelmina 7-11-1937 en Helmondia–VVV 14-11-1937. Open: zijn voornaam (S.? "Mondje" is een bijnaam,
     de NVC schrijft ook "M. Heger"); de rechtshalf "Heger" bij Picus–VVV (3-10-1937) en de half bij VVV–De Baronie
     (25-10-1936) blijven in `genoemd`, omdat de bron de man niet aanwijst.
+    **Bevestigd (11-12-2026):** S. Heger en Sef Heger zijn twee verschillende spelers (staan samen in de opstelling
+    van 17-10 en 7-11-1937). Nog open: de voornamen van S./"Mondje" Heger en of "Sef" (ook "Sjef"/"Jos.") de goede naam is.
   - 1936-37: geen enkel duel heeft een opstelling. Bij VVV–De Baronie (25-10-1936) spelen twee
     Hegers (half en voorhoede). Waarschijnlijk is de half de oudere S./M. Heger (zie hierboven) en
     de voorhoedespeler Jan of Sef Heger. Dat staat niet vast, dus `spelers` blijft leeg.
@@ -359,6 +370,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     5-7-1910), en een eerdere 0-5-nederlaag in Gelsenkirchen.
 
 **Klaar voor andere chat**
+- **A, `build_data.py`, geboortedatum via voorletter (11-12-2026):** Wiel Heger (`wiel-heger`, alleen amateurduels
+  najaar 1954) krijgt in `data.json` de geboorte- en sterfdatum van Willy Heger (1928-08-26 / 2004-06-21). Oorzaak: de
+  terugval in het blok *overlijdensdata spelers* koppelt bij een speler zonder geboortedatum op achternaam + eerste
+  letter van de voornaam (Heger + W) aan de Wikidata-regel van Willy Heger. Het zijn twee personen (Willy Heger sr. en
+  de jonge Wiel Heger, bevestigd door Dave). Voorstel: die terugval niet gebruiken als een andere speler in `plist`
+  exact de naam uit de bron heeft (hier "Willy Heger"), of een uitzonderingenlijst. Controleer ook andere spelers met
+  dezelfde achternaam en voorletter.
 - **A/C, Delpher-link bij amateurbronnen:** bronnen in `amateur/wedstrijden.json` hebben nu soms een `url`
   (Delpher-link, o.a. alle duels uit 1905). Het amateurblok in `build_data.py` geeft alleen "krant + datum"
   door. Voorstel: de `url` meegeven in `bronnen`/`bronnenlijst`, zodat de site naar het krantenartikel kan
