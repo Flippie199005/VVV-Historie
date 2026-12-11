@@ -670,6 +670,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   `clubs[club].logo` en kent geen periodes. Oude logo's (ADO Den Haag, MVV Maastricht, Ajax) verschijnen daar
   dus niet. Voorstel: bij een wedstrijd of seizoen het logo uit `stats.json` → `logo_per_seizoen[seizoen][club]`
   nemen, zoals `site/claude/` al doet (verzoek 15).
+- **D – logo's op de clubpagina (wens Dave 11-12-2026):** `#/club/<naam>` toont nu alleen het huidige logo.
+  Toon daar ook de oude logo's met hun periode, uit `clublogos.json` → `[club].periodes` (`bestand`, `van`,
+  `tot`; zonder `van` = vanaf het begin) plus `standaard` als huidig logo. Nu gevuld bij ADO Den Haag (5 oude),
+  MVV Maastricht (3) en Ajax (1).
 
 ## F – Beheersite
 
