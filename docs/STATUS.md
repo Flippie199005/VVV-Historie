@@ -229,9 +229,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Openstaand**
 - Blok 1926-1927 (twijfelgevallen; boeken/knipsels kunnen dit beslechten):
-  - **Hegers (vraag aan Dave).** In de opstellingen staan doelman A. Heger en halfspeler S. Heger (beide nieuw). Is
-    S. Heger dezelfde als de oudere linkshalf S./"Mondje" Heger die in 1937 afscheid nam (zie blok 1936-1938)? In de
-    aankondiging van VVV–De Valk (17-10-1926) staat twee keer "S. Heger"; de doelman is als A. Heger ingevoerd.
+  - **Hegers.** In de opstellingen staan doelman A. Heger en halfspeler S. Heger. S. Heger is volgens Dave dezelfde als
+    de oudere linkshalf "Mondje" Heger uit 1937 (11-12-2026, verwerkt: zie blok 1936-1938). In de aankondiging van
+    VVV–De Valk (17-10-1926) staat twee keer "S. Heger"; de doelman is als A. Heger ingevoerd.
   - **Pannemans en Paes.** H. Pannemans (midvoor 1926-27) staat los van "Pannemans" uit 1937-38; Karel Paes ("K. Paes")
     los van "Paes" (1922-23), Fr. Paes en H. Paes. Mogelijk telkens dezelfde persoon; graag bevestigen of samenvoegen.
   - **Luther** staat alleen in de twee opstellingen van het Limburgsch Dagblad tegen Bleijerheide (OCR ook "lint-her");
@@ -309,6 +309,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     VVV–Wilhelmina 7-11-1937 "Mondje"/"M. Heger", oud-aanvoerder). Die laatste staat nog niet in
     `spelers`, net als elke "Heger"/"J. Heger" zonder duidelijke voornaam (staan in `genoemd`).
     Graag: de juiste naam van S./M. Heger, en of "Sef Heger" de goede naam is.
+    **Deels opgelost (11-12-2026):** volgens Dave is de oudere linkshalf dezelfde als S. Heger uit 1926-27. Hij staat
+    nu als "S. Heger" in de opstelling bij PSV–VVV 15-8-1937 (afscheid; samen met doelpuntenmaker Bouten), ESV–VVV
+    17-10-1937, VVV–Wilhelmina 7-11-1937 en Helmondia–VVV 14-11-1937. Open: zijn voornaam (S.? "Mondje" is een bijnaam,
+    de NVC schrijft ook "M. Heger"); de rechtshalf "Heger" bij Picus–VVV (3-10-1937) en de half bij VVV–De Baronie
+    (25-10-1936) blijven in `genoemd`, omdat de bron de man niet aanwijst.
   - 1936-37: geen enkel duel heeft een opstelling. Bij VVV–De Baronie (25-10-1936) spelen twee
     Hegers (half en voorhoede). Waarschijnlijk is de half de oudere S./M. Heger (zie hierboven) en
     de voorhoedespeler Jan of Sef Heger. Dat staat niet vast, dus `spelers` blijft leeg.
