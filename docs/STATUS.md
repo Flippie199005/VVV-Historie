@@ -24,6 +24,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (alle 26 spelers met een officieel duel staan erin, geen nieuwe spelers). `week.json` →
   `achterstand` is leeg; `check.py` 0 fouten, `node test.js` zonder fouten. Het punt "A – achterstand"
   bij C is hiermee afgehandeld.
+- **Kleurtijdperk rood** (11-12-2026, opgave Dave): FC VVV speelde in het rood van **1967-68 t/m 1981-82**
+  (niet de hele periode van de naam FC VVV, 1966-1985). In `pipeline/clubnamen.json` bij FC VVV `kleuren.notitie`
+  en `kleuren.bronnen` bijgewerkt; de kleuren voor 1966-67 en 1982-83 t/m 1984-85 staan nog open. Build gedraaid,
+  `check.py` 0 fouten. Geen schemawijziging: zie *Klaar voor andere chat* (C en D).
 - **VVV-logo 1982-83 t/m 1985-86** (10-12-2026, in opdracht van Dave; terrein van E): aangeleverd SVG als
   `site/logos/vvv-venlo-1982-1986.svg`, beeld `b1486` (soort `logo`, rol `clublogo`, `van` 1982-1983, `tot`
   1985-1986). `build_beelden.py` en `build_stats.py` gedraaid: `logo_per_seizoen` geeft deze vier seizoenen
@@ -86,6 +90,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (verzoek 1).
 
 **Klaar voor andere chat**
+- **C – kleurperiode als veld:** `clubnamen[].kleuren` kent geen eigen periode, dus hangt de kleur nu aan de
+  hele naamsperiode van FC VVV (1966-1985). Voorstel: nieuw veld `kleuren.seizoenen` (lijst, hier 1967-1968 t/m
+  1981-1982) of `kleuren.van`/`tot`, plus `DATAMODEL.md`. Daarna vult A de waarden in.
+- **D – rood kleurschema:** `kleurS` in `site/claude/assets/app.js` geeft alle FC VVV-seizoenen (1966-67 t/m
+  1984-85) rood. Juist is rood alleen voor 1967-68 t/m 1981-82; graag het veld van C gebruiken zodra dat er is.
 - **E – logo's:** het VVV-logo voor 1982-83 t/m 1985-86 staat er nu (`b1486`, zie *Af*). Bij punt 1 van je
   logo-werklijst ontbreken dus nog de andere periodes; het bestaande logo `b0079` heeft nog geen periode.
 - **C – Wikipedia-kopie verouderd:** in `pipeline/wikipedia/VVV-Venlo in het seizoen 2026_27.txt` staat
