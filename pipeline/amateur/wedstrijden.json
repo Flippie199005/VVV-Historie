@@ -7415,6 +7415,500 @@
   },
   {
    "seizoen": "1926-1927",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "BVV",
+   "d": "1926-08-08",
+   "gf": 2,
+   "ga": 3,
+   "ht": "2-0",
+   "plaats": "Venlo",
+   "rf": "Kerren",
+   "status": "één bron",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-08-09",
+     "rubriek": "V.V.V.—B.V.V. 2—3 (verslag)",
+     "delpher": "MMGAVL01:000013270:mpeg21:a0017",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013270:mpeg21:a0017",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "H. Pannemans",
+    "C. Schlüter",
+    "Mansvelders"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "H. Pannemans"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "H. Pannemans"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "m": "48"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      3
+     ]
+    }
+   ],
+   "note": "Opening van het seizoen aan De Kraal tegen het complete eerste elftal van de Bossche eersteklasser BVV, onder de nieuwe trainer Julien (ook trainer van MVV). Pannemans scoorde twee keer voor rust, de eerste uit een voorzet van Schlüter; na rust zakte de VVV-verdediging in. Spil Mansvelders was niet fit."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Union Hamborn",
+   "d": "1926-08-14",
+   "gf": 2,
+   "ga": 2,
+   "plaats": "Hamborn",
+   "status": "één bron",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-08-17",
+     "rubriek": "V.V.V.—Union 1902 2—2 (verslag)",
+     "delpher": "MMGAVL01:000013423:mpeg21:a0014",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013423:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "note": "Zaterdagmiddag gespeeld in het stadion van Hamborn tegen Union 1902, uitkomend in de hoogste Duitse klasse. De kop van de krant noemt \"Union 1902 Hannover\", het verslag zelf speelt in Hamborn. Doelpuntenmakers niet genoemd."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Tegelen",
+   "d": "1926-08-15",
+   "gf": 2,
+   "ga": 4,
+   "ht": "2-4",
+   "plaats": "Venlo",
+   "status": "één bron",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1926-08-17",
+     "rubriek": "V.V.V. I—Tegelen 2—4 (verslag)",
+     "delpher": "ddd:010348703:mpeg21:a0053",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010348703:mpeg21:a0053",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-08-14",
+     "rubriek": "voorbeschouwing V.V.V.—Tegelen",
+     "delpher": "MMGAVL01:000013293:mpeg21:a0118",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013293:mpeg21:a0118",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "spelers": [
+    "Vallen",
+    "Van de Perre",
+    "J. Tilmans"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig.",
+   "uitgevallen": [
+    {
+     "naam": "Van de Perre"
+    }
+   ],
+   "genoemd": {
+    "VVV": [
+     "Breuers (invaller voor Van de Perre, na rust)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "f": "pen"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "f": "pen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Vallen"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ],
+     "p": "linksbuiten Tegelen"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      4
+     ]
+    }
+   ],
+   "note": "Oefenduel tegen het gecombineerde Tegelen (TAC–TSV), de dag na het duel in Hamborn. Beide ploegen scoorden eerst uit een strafschop; Vallen gaf VVV de leiding, waarna Tegelen voor rust nog drie keer scoorde. Van de Perre viel uit met een ontwrichte arm; na een kwartier kwam Breuers in het veld. De opstelling in de OCR is onleesbaar. Twee bronnen, maar de Nieuwe Venlosche Courant geeft alleen de aankondiging."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "SV Mönchengladbach",
+   "d": "1926-08-29",
+   "gf": 3,
+   "ga": 4,
+   "ht": "2-2",
+   "status": "één bron",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-08-30",
+     "rubriek": "S.V. M.-Gladbach—V.V.V. (4—3) (verslag)",
+     "delpher": "MMGAVL01:000013629:mpeg21:a0015",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013629:mpeg21:a0015",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-08-21",
+     "rubriek": "aankondiging V.V.V.—Sportverein M.-Gladbach",
+     "delpher": "MMGAVL01:000013474:mpeg21:a0028",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013474:mpeg21:a0028",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "spelers": [
+    "De Lauwere",
+    "Vallen",
+    "C. Schlüter"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig. VVV speelde met drie invallers.",
+   "uitgevallen": [
+    {
+     "naam": "Vallen"
+    }
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "De Lauwere"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "rechtsbuiten Gladbach"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "p": "C. Schlüter"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      3
+     ],
+     "p": "De Lauwere"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      3
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      3
+     ],
+     "p": "middenvoor Gladbach"
+    }
+   ],
+   "datum_notitie": "Datum afgeleid: de NVC kondigde het duel aan voor zondag 22-8-1926 (als V.V.V.—Sportverein M.-Gladbach), maar het verslag staat pas op maandag 30-8 onder de kop S.V. M.-Gladbach—V.V.V.; vermoedelijk dus op 29-8 in Mönchengladbach gespeeld. Niet zeker.",
+   "note": "Volgens de krant een van de ruwste wedstrijden ooit, met een partijdige scheidsrechter. De Lauwere scoorde uit een voorzet van Vallen; Vallen raakte na rust geblesseerd en VVV speelde met tien man verder. Het winnende doelpunt was volgens de krant buitenspel."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Quick (Nijmegen)",
+   "d": "1926-09-05",
+   "gf": 1,
+   "ga": 0,
+   "ht": "0-0",
+   "plaats": "Nijmegen",
+   "status": "één bron",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-09-07",
+     "rubriek": "Quick—V.V.V. (verslag)",
+     "delpher": "MMGAVL01:000013798:mpeg21:a0019",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013798:mpeg21:a0019",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-09-04",
+     "rubriek": "voorbeschouwing Quick I—V.V.V. I",
+     "delpher": "MMGAVL01:000013762:mpeg21:a0022",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013762:mpeg21:a0022",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "spelers": [
+    "A. Heger",
+    "H. Pannemans",
+    "Klarenbeek",
+    "K. Brüll"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig. Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "uitgevallen": [
+    {
+     "naam": "K. Brüll",
+     "m": "80"
+    }
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Klarenbeek"
+    }
+   ],
+   "note": "Tegen het gedegradeerde Quick, met de sterke doelman Hannesen. Klarenbeek speelde linksbuiten en maakte na rust het enige doelpunt uit een voorzet van rechts. Quick-spil Van Diesen viel in de beginfase ongelukkig en ging met een lichte hersenschudding naar het ziekenhuis. Brüll moest ca. tien minuten voor tijd geblesseerd het veld uit en werd vervangen; minuut bij benadering."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Quick (Nijmegen)",
+   "d": "1926-09-12",
+   "gf": 6,
+   "ga": 4,
+   "ht": "2-0",
+   "plaats": "Venlo",
+   "rf": "Van Hove",
+   "status": "één bron",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-09-14",
+     "rubriek": "V.V.V.—Quick Nijmegen 6—4 (verslag)",
+     "delpher": "MMGAVL01:000013829:mpeg21:a0055",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013829:mpeg21:a0055",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-09-13",
+     "rubriek": "V.V.V.—Quick Nijmegen 6—1 (kort bericht)",
+     "delpher": "MMGAVL01:000013826:mpeg21:a0023",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013826:mpeg21:a0023",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "H. van de Ven",
+    "Klarenbeek",
+    "H. Pannemans",
+    "C. Schlüter"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "H. van de Ven"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      2
+     ],
+     "p": "H. van de Ven"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      2
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      2
+     ],
+     "p": "H. Pannemans"
+    },
+    {
+     "v": 1,
+     "s": [
+      6,
+      2
+     ],
+     "p": "C. Schlüter"
+    },
+    {
+     "v": 0,
+     "s": [
+      6,
+      3
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      6,
+      4
+     ]
+    }
+   ],
+   "note": "Return aan De Kraal. Binnen een kwartier 2-0 (Van de Ven en Klarenbeek); Quick kwam na rust terug tot 2-2, waarna VVV via Van de Ven, Klarenbeek, Pannemans en Schlüter uitliep. Het korte bericht van 13-9 noemt 6-1, het verslag van 14-9 6-4 (verslag gevolgd)."
+  },
+  {
+   "seizoen": "1926-1927",
    "competitie": "KNVB-beker",
    "tp": "A",
    "c": "B",
@@ -7427,9 +7921,1556 @@
     {
      "naam": "voetbalarchieven.nl – KNVB-beker 1926-1927",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1926-1927/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-09-20",
+     "rubriek": "Om den N.V.B.-Beker: De Valk I—V.V.V. I 2—2 (verslag)",
+     "delpher": "MMGAVL01:000013857:mpeg21:a0017",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013857:mpeg21:a0017",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Valkenswaard",
+   "rf": "Voltijn",
+   "ht": "1-0",
+   "spelers": [
+    "De Lauwere",
+    "Mansvelders",
+    "H. van de Ven",
+    "H. Pannemans",
+    "Klarenbeek"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig.",
+   "invallers": [
+    {
+     "naam": "Broossens",
+     "voor": "De Lauwere",
+     "m": "80"
+    }
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "25",
+     "p": "De Lauwere"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "linksbuiten De Valk"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "p": "Mansvelders"
+    }
+   ],
+   "note": "Bij tropische hitte in Valkenswaard. De Lauwere scoorde na ongeveer 25 minuten; Van de Ven moest tien minuten voor rust bevangen door de hitte het veld verlaten (VVV even met tien man) en kwam na rust terug. De Valk draaide de stand binnen tien minuten na rust om, Mansvelders maakte gelijk. Beide ploegen wisselden spelers; De Lauwere werd de laatste tien minuten vervangen door Broossens. Bij gelijkspel ging de uitspelende club door: VVV naar de volgende ronde."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "VOS",
+   "d": "1926-09-26",
+   "gf": 2,
+   "ga": 1,
+   "ht": "0-2",
+   "plaats": "Venlo",
+   "rf": "Bekx",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-09-27",
+     "rubriek": "V.O.S.—V.V.V. 1—2 (verslag)",
+     "delpher": "MMGAVL01:000013908:mpeg21:a0018",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013908:mpeg21:a0018",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1926-09-27",
+     "rubriek": "V.O.S. I—V.V.V. I 1—2 (verslag)",
+     "delpher": "ddd:010348738:mpeg21:a0132",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010348738:mpeg21:a0132",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    }
+   ],
+   "spelers": [
+    "Karel Paes",
+    "Mansvelders",
+    "Klarenbeek",
+    "A. Heger"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig. Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "1",
+     "p": "Karel Paes"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "m": "10",
+     "p": "Mansvelders",
+     "f": "pen"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ],
+     "m": "85",
+     "p": "Derkx"
+    }
+   ],
+   "mp": [
+    {
+     "v": 0,
+     "k": "s",
+     "notitie": "strafschop VOS in de eerste helft, door doelman Heger gestopt"
+    }
+   ],
+   "note": "Eerste competitieduel, de Venlose derby op de Oude Wielerbaan voor veel publiek. Paes scoorde in de eerste minuut uit een voorzet van Klarenbeek (linksbuiten); Mansvelders benutte een strafschop na hands van Op 't Broek. VOS miste zijn centerhalf Holthuysen. Derkx scoorde vijf minuten voor tijd. Minuten deels bij benadering."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Gudok",
+   "d": "1926-10-03",
+   "gf": 2,
+   "ga": 1,
+   "ht": "1-1",
+   "plaats": "Venlo",
+   "rf": "P. Straus",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-10-04",
+     "rubriek": "V.V.V.—G.U.D.O.K. 2—1 (verslag)",
+     "delpher": "MMGAVL01:000013922:mpeg21:a0020",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013922:mpeg21:a0020",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-10-02",
+     "rubriek": "voorbeschouwing V.V.V. I—Gudok I",
+     "delpher": "MMGAVL01:000013920:mpeg21:a0090",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000013920:mpeg21:a0090",
+     "velden": [
+      "aankondiging",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1926-10-04",
+     "rubriek": "V.V.V.—Gudok 2—1",
+     "delpher": "ddd:010348744:mpeg21:a0104",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010348744:mpeg21:a0104",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "A. Heger",
+    "Van de Perre",
+    "P. Schatorjé",
+    "S. Heger",
+    "H. Pannemans",
+    "H. van de Ven",
+    "Klarenbeek"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig. Schatorjé verving spil Mansvelders. Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "genoemd": {
+    "VVV": [
+     "\"Jan\" (achterhoede, naast Van de Perre; OCR onzeker)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "H. van de Ven"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "H. van de Ven"
+    }
+   ],
+   "note": "Eerste thuisduel aan De Kraal, bij mooi weer en veel publiek. Gudok kwam voor; twee minuten later maakte Van de Ven gelijk uit een pass van Pannemans. Na rust kopte Van de Ven de winnende treffer in. Scheidsrechter volgens de aankondiging."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "De Valk",
+   "d": "1926-10-17",
+   "gf": 3,
+   "ga": 0,
+   "ht": "1-0",
+   "plaats": "Venlo",
+   "rf": "Mathijsen",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-10-18",
+     "rubriek": "V.V.V.—De Valk 3—0. Een fraaie wedstrijd (verslag)",
+     "delpher": "MMGAVL01:000014033:mpeg21:a0059",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014033:mpeg21:a0059",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-10-16",
+     "rubriek": "voorbeschouwing V.V.V. I—De Valk I met opstellingen",
+     "delpher": "MMGAVL01:000014028:mpeg21:a0080",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014028:mpeg21:a0080",
+     "velden": [
+      "opstelling",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1926-10-18",
+     "rubriek": "V.V.V.—De Valk 3—0",
+     "delpher": "ddd:010348756:mpeg21:a0126",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010348756:mpeg21:a0126",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "A. Heger",
+    "J. Tilmans",
+    "Van de Perre",
+    "De Lauwere",
+    "Mansvelders",
+    "S. Heger",
+    "Karel Paes",
+    "Klarenbeek",
+    "H. Pannemans",
+    "H. van de Ven",
+    "Delsing"
+   ],
+   "spelers_notitie": "Opstelling volgens de aankondiging (NVC 16-10-1926); het verslag noemt geen wijzigingen en bevestigt Klarenbeek als rechtsbinnen en Delsing als linksbuiten. In de aankondiging staat twee keer \"S. Heger\" (half en doel); de doelman is A. Heger, zoals in latere opstellingen.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "75",
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "p": "Klarenbeek"
+    }
+   ],
+   "note": "Topper tegen de gedegradeerde eersteklasser De Valk; beide ploegen waren nog zonder puntverlies. VVV speelde in rood-zwart. Klarenbeek maakte alle drie de doelpunten, de eerste uit een pass van Pannemans; de 2-0 viel ongeveer een kwartier voor tijd (minuut bij benadering). Van de Perre was de uitblinker in de verdediging."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Zaltbommel",
+   "d": "1926-10-24",
+   "gf": 2,
+   "ga": 0,
+   "ht": "0-1",
+   "plaats": "Zaltbommel",
+   "rf": "Voltijn",
+   "status": "één bron",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-10-26",
+     "rubriek": "Zalt-Bommel—V.V.V. 0—2 (verslag)",
+     "delpher": "MMGAVL01:000014057:mpeg21:a0045",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014057:mpeg21:a0045",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-10-25",
+     "rubriek": "uitslagen: Zalt-Bommel—V.V.V.",
+     "delpher": "MMGAVL01:000014056:mpeg21:a0020",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014056:mpeg21:a0020",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "H. Pannemans",
+    "C. Schlüter",
+    "Klarenbeek",
+    "H. van de Ven",
+    "A. Heger",
+    "Van de Perre"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig. Schlüter speelde linksbuiten. Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "H. van de Ven"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "m": "65",
+     "p": "Klarenbeek"
+    }
+   ],
+   "note": "Op een glibberig, ongelijk en klein kleiveld. Van de Ven tikte een terugspringende voorzet van Klarenbeek binnen; na rust gaf Pannemans Klarenbeek de 0-2 (minuut bij benadering, kort na het uitvallen van de Zaltbommelse linksback)."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Waalwijk",
+   "d": "1926-11-07",
+   "gf": 3,
+   "ga": 2,
+   "ht": "0-1",
+   "plaats": "Venlo",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-11-08",
+     "rubriek": "V.V.V.—Waalwijk (verslag)",
+     "delpher": "MMGAVL01:000014310:mpeg21:a0030",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014310:mpeg21:a0030",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-11-06",
+     "rubriek": "voorbeschouwing V.V.V.—Waalwijk met opstelling",
+     "delpher": "MMGAVL01:000014088:mpeg21:a0020",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014088:mpeg21:a0020",
+     "velden": [
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1926-11-08",
+     "rubriek": "V.V.V.—Waalwijk 3—2",
+     "delpher": "ddd:010348773:mpeg21:a0129",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010348773:mpeg21:a0129",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "A. Heger",
+    "J. Tilmans",
+    "Van de Perre",
+    "De Lauwere",
+    "Mansvelders",
+    "S. Heger",
+    "Karel Paes",
+    "Klarenbeek",
+    "H. Pannemans",
+    "H. van de Ven",
+    "Delsing"
+   ],
+   "spelers_notitie": "Opstelling volgens de aankondiging (NVC 6-11-1926); het verslag noemt Klarenbeek, Paes en Tilmans. Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "15"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "m": "60",
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "m": "61",
+     "p": "Karel Paes"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "m": "75",
+     "p": "Karel Paes"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "m": "89"
+    }
+   ],
+   "note": "VVV (in nieuwe tenues) kwam slecht uit de startblokken en stond met rust achter. Na de pauze maakte Klarenbeek gelijk en kopte Paes een minuut later 2-1; Paes maakte ook de 3-1. Tilmans raakte daarna geblesseerd, en een minuut voor tijd maakte Waalwijk 3-2. Een doelpunt van VVV werd wegens buitenspel afgekeurd. Minuten bij benadering."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "DEVO",
+   "d": "1926-11-14",
+   "gf": 2,
+   "ga": 2,
+   "ht": "0-2",
+   "plaats": "'s-Hertogenbosch",
+   "rf": "Horsten",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-11-17",
+     "rubriek": "D.E.V.O.—V.V.V. 2—2 (verslag)",
+     "delpher": "MMGAVL01:000014420:mpeg21:a0031",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014420:mpeg21:a0031",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-11-13",
+     "rubriek": "voorbeschouwing D.E.V.O.—V.V.V.",
+     "delpher": "MMGAVL01:000014390:mpeg21:a0007",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014390:mpeg21:a0007",
+     "velden": [
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1926-11-15",
+     "rubriek": "uitslagen: D.E.V.O.—V.V.V. 2-2",
+     "delpher": "ddd:010348779:mpeg21:a0095",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010348779:mpeg21:a0095",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "A. Heger",
+    "J. Tilmans",
+    "Van de Perre",
+    "De Lauwere",
+    "Mansvelders",
+    "S. Heger",
+    "Karel Paes",
+    "Klarenbeek",
+    "H. Pannemans",
+    "H. van de Ven",
+    "Delsing"
+   ],
+   "spelers_notitie": "Opstelling volgens de aankondiging (\"dezelfde opstelling als verleden Zondag\", NVC 13-11-1926); het verslag noemt Heger, Tilmans, Delsing, Paes, Klarenbeek, Mansvelders en Pannemans. Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      2
+     ]
+    }
+   ],
+   "note": "In Den Bosch, bij een orkaanachtige wind en regenbuien. Met de wind mee stond VVV bij rust 0-2 voor (makers niet genoemd); DEVO maakte binnen twintig minuten na rust gelijk, het eerste doelpunt volgens de krant dubieus. Tilmans ging naar voren; Delsing, Tilmans en Paes raakten lat of paal, en een treffer van Klarenbeek werd wegens buitenspel afgekeurd. Scheidsrechter Horsten verving de aangewezen Mathijsen."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "VOS",
+   "d": "1926-11-28",
+   "gf": 1,
+   "ga": 1,
+   "ht": "1-0",
+   "plaats": "Venlo",
+   "rf": "Van der Wijgerd",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-11-29",
+     "rubriek": "V.V.V.—V.O.S. 1—1 (verslag)",
+     "delpher": "MMGAVL01:000014532:mpeg21:a0016",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014532:mpeg21:a0016",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-11-27",
+     "rubriek": "voorbeschouwing V.V.V. I—V.O.S. I met opstellingen",
+     "delpher": "MMGAVL01:000014490:mpeg21:a0108",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014490:mpeg21:a0108",
+     "velden": [
+      "opstelling",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1926-11-29",
+     "rubriek": "V.V.V.—V.O.S. 1—1",
+     "delpher": "ddd:010348791:mpeg21:a0134",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010348791:mpeg21:a0134",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "A. Heger",
+    "J. Tilmans",
+    "Van de Perre",
+    "De Lauwere",
+    "Mansvelders",
+    "S. Heger",
+    "Heidens",
+    "Klarenbeek",
+    "H. Pannemans",
+    "H. van de Ven",
+    "Delsing"
+   ],
+   "spelers_notitie": "Opstelling volgens de aankondiging (NVC 27-11-1926); het verslag noemt Tilmans, Van de Perre, Klarenbeek en Delsing. Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "43",
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Op 't Broek"
+    }
+   ],
+   "note": "Tweede Venlose derby, voor zeer veel publiek aan De Kraal. Klarenbeek scoorde kort voor rust met een schitterend schot; Op 't Broek maakte na rust gelijk. Eerste puntverlies van VVV op eigen veld. Minuut bij benadering."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Gudok",
+   "d": "1926-12-05",
+   "gf": 4,
+   "ga": 3,
+   "ht": "1-1",
+   "plaats": "Tilburg",
+   "rf": "Van Bezooijen",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-12-06",
+     "rubriek": "Gudok—V.V.V. 3—4 (verslag met opstelling)",
+     "delpher": "MMGAVL01:000014564:mpeg21:a0017",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014564:mpeg21:a0017",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-12-07",
+     "rubriek": "overzicht 2e klasse B: verloop 0—1, 1—1, 2—1, 2—2, 3—2, 3—3, 3—4",
+     "delpher": "MMGAVL01:000014566:mpeg21:a0022",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014566:mpeg21:a0022",
+     "velden": [
+      "uitslag",
+      "scoreverloop"
+     ]
+    }
+   ],
+   "spelers": [
+    "A. Heger",
+    "J. Tilmans",
+    "Delsing",
+    "De Lauwere",
+    "H. Pannemans",
+    "S. Heger",
+    "Heidens",
+    "Klarenbeek",
+    "Mansvelders",
+    "Van de Perre",
+    "Vallen"
+   ],
+   "spelers_notitie": "Volledige opstelling uit het verslag (\"geheel gewijzigd\"): Delsing linksback, Pannemans spil, Mansvelders midvoor. Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "2",
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "m": "5"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "p": "Heidens"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      3
+     ],
+     "m": "82",
+     "p": "Mansvelders",
+     "f": "pen"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      4
+     ],
+     "m": "88",
+     "p": "Heidens"
+    }
+   ],
+   "note": "Eerst gepland op 21-11-1926 en verschoven. VVV brak het ongeslagen thuisrecord van Gudok in een spannende wedstrijd. Klarenbeek scoorde binnen twee minuten uit een aanval via Vallen en Van de Perre. In het slot werd Vallen in het strafschopgebied neergehaald; Mansvelders benutte de strafschop (3-3) en twee minuten voor tijd besliste Heidens. Na afloop keerden spelers en publiek van Gudok zich tegen de scheidsrechter. Minuten bij benadering."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Tegelen",
+   "d": "1926-12-12",
+   "gf": 2,
+   "ga": 0,
+   "ht": "0-0",
+   "plaats": "Venlo",
+   "rf": "Voltijn",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-12-13",
+     "rubriek": "V.V.V.—Tegelen 2—0. Een spannende wedstrijd (verslag)",
+     "delpher": "MMGAVL01:000014606:mpeg21:a0024",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014606:mpeg21:a0024",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-12-11",
+     "rubriek": "voorbeschouwing V.V.V. I—Tegelen I met opstellingen",
+     "delpher": "MMGAVL01:000014593:mpeg21:a0016",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014593:mpeg21:a0016",
+     "velden": [
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1926-12-13",
+     "rubriek": "V.V.V.—Tegelen 2—0",
+     "delpher": "ddd:010348803:mpeg21:a0132",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010348803:mpeg21:a0132",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "A. Heger",
+    "J. Tilmans",
+    "Delsing",
+    "De Lauwere",
+    "H. Pannemans",
+    "S. Heger",
+    "H. van de Ven",
+    "Van de Perre",
+    "Mansvelders",
+    "Klarenbeek",
+    "Heidens"
+   ],
+   "spelers_notitie": "Opstelling volgens de aankondiging (NVC 11-12-1926), met Van de Ven als linksbuiten; het verslag noemt Heger, Tilmans, Delsing, Van de Ven, Mansvelders en Klarenbeek. Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Mansvelders"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Klarenbeek"
+    }
+   ],
+   "note": "Topper tussen de nummers één en twee, voor een enorme menigte met veel Tegelse supporters. Na een gelijkopgaande eerste helft (0-0) liep Tegelen leeg; Mansvelders scoorde na een misser van de Tegelse back en Klarenbeek maakte er 2-0 van, beide uit voorzetten van links. VVV liep daarmee vier punten uit op Tegelen."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "De Valk",
+   "d": "1926-12-19",
+   "gf": 3,
+   "ga": 1,
+   "ht": "1-2",
+   "plaats": "Valkenswaard",
+   "rf": "Mathijsen",
+   "status": "één bron",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-12-20",
+     "rubriek": "De Valk—V.V.V. 1—3 (verslag)",
+     "delpher": "MMGAVL01:000014663:mpeg21:a0033",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014663:mpeg21:a0033",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-12-18",
+     "rubriek": "voorbeschouwing De Valk—V.V.V.",
+     "delpher": "MMGAVL01:000014662:mpeg21:a0096",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014662:mpeg21:a0096",
+     "velden": [
+      "opstelling"
+     ]
+    }
+   ],
+   "spelers": [
+    "A. Heger",
+    "J. Tilmans",
+    "Van de Perre",
+    "De Lauwere",
+    "H. Pannemans",
+    "S. Heger",
+    "H. van de Ven",
+    "Delsing",
+    "Mansvelders",
+    "Klarenbeek",
+    "Heidens"
+   ],
+   "spelers_notitie": "Opstelling afgeleid uit de aankondiging (NVC 18-12-1926: dezelfde als tegen Tegelen, maar Van de Perre linksback en Delsing linksbinnen); het verslag noemt Heger, Delsing, Van de Ven (linksbinnen), S. Heger, Pannemans en Klarenbeek. Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "H. van de Ven"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "m": "40",
+     "p": "H. van de Ven"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      3
+     ],
+     "p": "Klarenbeek"
+    }
+   ],
+   "note": "Per bus vanaf Hotel Prins Hendrik naar Valkenswaard, met veel supporters. Op een modderveld kwam VVV uit een vrije trap van Delsing via Van de Ven op voorsprong; De Valk maakte gelijk na een fout van Heger. Kort voor rust scoorde Van de Ven opnieuw en na rust Klarenbeek. Eerste thuisnederlaag van De Valk; VVV na de heenronde ongeslagen. Minuut bij benadering."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Boxtel",
+   "d": "1926-12-26",
+   "gf": 3,
+   "ga": 1,
+   "ht": "0-0",
+   "plaats": "Boxtel",
+   "rf": "Van Bezooijen",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-12-27",
+     "rubriek": "Boxtel—V.V.V. 1—3 (verslag)",
+     "delpher": "MMGAVL01:000014668:mpeg21:a0008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014668:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1926-12-24",
+     "rubriek": "voorbeschouwing Boxtel—V.V.V. met opstelling",
+     "delpher": "MMGAVL01:000014667:mpeg21:a0052",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000014667:mpeg21:a0052",
+     "velden": [
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1926-12-27",
+     "rubriek": "uitslagen: Boxtel—V.V.V. 1—3",
+     "delpher": "ddd:010348814:mpeg21:a0124",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010348814:mpeg21:a0124",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "A. Heger",
+    "J. Tilmans",
+    "Van de Perre",
+    "De Lauwere",
+    "Mansvelders",
+    "S. Heger",
+    "C. Schlüter",
+    "Klarenbeek",
+    "Tax",
+    "H. van de Ven",
+    "Delsing"
+   ],
+   "spelers_notitie": "Opstelling uit de aankondiging (NVC 24-12-1926), met de wijzigingen uit het verslag: Heidens en Pannemans waren op het laatste moment verhinderd; Schlüter speelde rechtsbuiten en Mansvelders centerhalf. Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "47",
+     "p": "Tax"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      3
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      3
+     ],
+     "notitie": "moment van het Boxtelse doelpunt staat niet in het verslag"
+    }
+   ],
+   "note": "Tweede Kerstdag, op een hard bevroren en ongelijk veld met hinderlijke zon. Na een doelpuntloze eerste helft kopte Tax direct na rust in uit een voorzet van Schlüter (minuut bij benadering); Klarenbeek maakte er met twee prachtschoten 0-3 van en schoot nog tegen de lat. VVV sloot 1926 ongeslagen af."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Zaltbommel",
+   "d": "1927-01-09",
+   "gf": 2,
+   "ga": 1,
+   "ht": "0-0",
+   "plaats": "Venlo",
+   "status": "één bron",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1927-01-12",
+     "rubriek": "V.V.V.—Zalt Bommel 2—1 (verslag)",
+     "delpher": "KBDDD02:000197165:mpeg21:a0032",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=KBDDD02:000197165:mpeg21:a0032",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    }
+   ],
+   "spelers": [
+    "Klarenbeek",
+    "Heidens",
+    "Delsing"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig. VVV was volgens het verslag compleet.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Delsing",
+     "f": "pen"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "m": "88"
+    }
+   ],
+   "note": "Zaltbommel (hekkensluiter) hield lang stand dankzij zijn doelman. Het eerste doelpunt, een hard schot van Klarenbeek dat volgens de scheidsrechter achter de lijn werd gestopt, was zeer dubieus; Zaltbommel kondigde protest aan. Delsing benutte een strafschop na een overtreding op Heidens. In de laatste minuten scoorde Zaltbommel na een misser in de VVV-achterhoede (minuut bij benadering)."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Tegelen",
+   "d": "1927-01-16",
+   "gf": 2,
+   "ga": 2,
+   "ht": "2-1",
+   "plaats": "Tegelen",
+   "rf": "Van Bezooijen",
+   "status": "één bron",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1927-01-17",
+     "rubriek": "Tegelen I—V.V.V. I 2—2. De scheidsrechter moest beschermd worden (verslag)",
+     "delpher": "KBDDD02:000197176:mpeg21:a0041",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=KBDDD02:000197176:mpeg21:a0041",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Mansvelders"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Hovens"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "notitie": "vrije trap even buiten het strafschopgebied"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "m": "40",
+     "p": "Huis"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "m": "86"
+    }
+   ],
+   "mp": [
+    {
+     "v": 1,
+     "k": "m",
+     "p": "Mansvelders",
+     "notitie": "strafschop na 25 minuten in de tweede helft, door doelman Swinkels gestopt"
+    }
+   ],
+   "note": "Ongeveer 2000 toeschouwers. Hovens zette Tegelen voor met een hard schot (volgens VVV lag de bal naast het net); VVV maakte gelijk uit een vrije trap. Huis zette Tegelen vijf minuten voor rust opnieuw voor. Mansvelder zag zijn strafschop gestopt worden; vier minuten voor tijd maakte VVV gelijk (maker niet genoemd). Volgens de Limburger Koerier kreeg VVV meer dan het toekwam. Na afloop wilde het publiek scheidsrechter Van Bezooijen te lijf; bestuur en politie brachten hem in veiligheid."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Waalwijk",
+   "d": "1927-01-23",
+   "gf": 3,
+   "ga": 2,
+   "ht": "1-2",
+   "plaats": "Waalwijk",
+   "rf": "Van der Wijgerd",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1927-01-25",
+     "rubriek": "Waalwijk—V.V.V. (verslag)",
+     "delpher": "MMKB23:001970019:mpeg21:a00050",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001970019:mpeg21:a00050",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1927-01-24",
+     "rubriek": "voetbaloverzicht: Waalwijk—VVV 2—3",
+     "delpher": "MMRHCE01:000054413:mpeg21:a0017",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000054413:mpeg21:a0017",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "A. Heger",
+    "Heidens",
+    "Karel Paes",
+    "H. van de Ven",
+    "Klarenbeek",
+    "Vallen"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag noemt. VVV speelde met drie invallers voor Delsing, Mansvelders en linkshalf S. Heger. Na rust ging Van de Ven op doel staan en kwam Schatorjé in de ploeg (linksbinnen). Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "invallers": [
+    {
+     "naam": "P. Schatorjé",
+     "voor": "A. Heger",
+     "m": "46"
+    }
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Karel Paes"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Van Stiphout"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      3
+     ],
+     "p": "Vallen"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      3
+     ]
+    }
+   ],
+   "note": "Paes (rechtsbuiten) scoorde uit een voorzet van Van de Ven; Waalwijk maakte gelijk met een boogschot van Van Stiphout, waarna Klarenbeek uit een voorzet van Vallen 1-2 maakte. Doelman Heger viel in de rust uit; Van de Ven nam zijn plaats in. Na rust vergrootte Vallen (nu linksbuiten) de voorsprong; Waalwijk kwam via Blom en een fout in de VVV-verdediging terug tot 2-3. Het verslag spreekt van \"Quick\" voor de thuisclub."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "DEVO",
+   "d": "1927-01-30",
+   "gf": 5,
+   "ga": 0,
+   "ht": "2-0",
+   "plaats": "Venlo",
+   "status": "één bron",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1927-01-31",
+     "rubriek": "V.V.V.—D.E.V.O. 5—0 (verslag)",
+     "delpher": "KBDDD02:000197192:mpeg21:a0036",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=KBDDD02:000197192:mpeg21:a0036",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    }
+   ],
+   "spelers": [
+    "De Lauwere",
+    "Klarenbeek"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig. Beide ploegen speelden met twee invallers.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "De Lauwere",
+     "notitie": "voorzet van links via een DEVO-back in het doel"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "44",
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      0
+     ],
+     "m": "90",
+     "p": "Klarenbeek"
+    }
+   ],
+   "note": "Met de harde wind mee scoorde VVV via De Lauwere (de bal ging via een DEVO-back in het doel) en een minuut voor rust Klarenbeek. Na rust raakte de DEVO-doelman geblesseerd. Klarenbeek maakte alle vier de laatste doelpunten (de 4-0 als rechtsbinnen, de 5-0 in de laatste minuut). Minuten bij benadering."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Helmond",
+   "d": "1927-02-06",
+   "gf": 2,
+   "ga": 1,
+   "ht": "0-1",
+   "plaats": "Venlo",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1927-02-07",
+     "rubriek": "V.V.V.—Helmond 2—1 (verslag)",
+     "delpher": "KBDDD02:000197198:mpeg21:a0069",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=KBDDD02:000197198:mpeg21:a0069",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1927-02-07",
+     "rubriek": "V.V.V. kampioen",
+     "delpher": "MMKB12:000136031:mpeg21:a00068",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB12:000136031:mpeg21:a00068",
+     "velden": [
+      "uitslag",
+      "kampioenschap"
+     ]
+    }
+   ],
+   "spelers": [
+    "Klarenbeek",
+    "Van de Perre"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "40"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Klarenbeek",
+     "f": "pen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Klarenbeek"
+    }
+   ],
+   "note": "De kampioenswedstrijd aan De Kraal. Helmond kwam kort voor rust uit een scrimmage voor; na rust benutte Klarenbeek een strafschop en scoorde hij de winnende treffer toen de Helmondse doelman uitliep. Een tweede strafschop werd volgens de krant niet gegeven. Met deze zege werd VVV ongeslagen kampioen van de 2e klasse B; de spelers werden van het veld gedragen. Minuut bij benadering."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Helmond",
+   "d": "1927-02-13",
+   "gf": 4,
+   "ga": 1,
+   "ht": "0-2",
+   "plaats": "Helmond",
+   "rf": "Van den Dungen",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1927-02-14",
+     "rubriek": "H.V.V. Helmond: Helmond—V.V.V. 1—4 (verslag)",
+     "delpher": "MMRHCE01:000042032:mpeg21:a0012",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000042032:mpeg21:a0012",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1927-02-14",
+     "rubriek": "uitslagen: Helmond—V.V.V. 1—4",
+     "delpher": "KBDDD02:000197204:mpeg21:a0017",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=KBDDD02:000197204:mpeg21:a0017",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      4
+     ]
+    }
+   ],
+   "mp": [
+    {
+     "v": 0,
+     "k": "m",
+     "p": "Zweegers",
+     "notitie": "strafschop Helmond bij 1-3 naast geschoten"
+    }
+   ],
+   "note": "Voor ongeveer 2500 toeschouwers. Volgens de Helmondse krant was Helmond driekwart van de wedstrijd in de aanval (16 hoekschoppen), maar was het geluk aan de kant van VVV; de Helmondse doelman Hendrikx speelde geblesseerd en viel later uit. In de rust werd VVV met het kampioenschap gefeliciteerd. De makers van de VVV-doelpunten worden niet genoemd."
   },
   {
    "seizoen": "1926-1927",
@@ -7445,9 +9486,249 @@
     {
      "naam": "voetbalarchieven.nl – KNVB-beker 1926-1927",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1926-1927/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1927-03-07",
+     "rubriek": "V.V.V.—P.S.V. (verslag)",
+     "delpher": "KBDDD02:000197229:mpeg21:a0047",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=KBDDD02:000197229:mpeg21:a0047",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1927-03-07",
+     "rubriek": "Om den N.V.B.-beker: Venlo: V.V.V.—P.S.V. 4—0",
+     "delpher": "ddd:010657998:mpeg21:a0301",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010657998:mpeg21:a0301",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Venlo",
+   "rf": "Mathijssen",
+   "ht": "3-0",
+   "spelers": [
+    "Klarenbeek",
+    "Karel Paes",
+    "Vallen"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig. VVV was volledig.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "uit een hoekschop"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "m": "43",
+     "p": "Karel Paes"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "m": "90",
+     "p": "Vallen"
+    }
+   ],
+   "note": "Tegen de eersteklasser PSV (met een invaller). Met de wind mee zette VVV de PSV-verdediging onder druk en ging met 3-0 de rust in. Na rust drong PSV aan (Herzberger en Ramaekers misten grote kansen); een doelpunt van Vallen werd afgekeurd, maar in de laatste minuut maakte hij toch 4-0. Minuten bij benadering."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Boxtel",
+   "d": "1927-03-13",
+   "gf": 4,
+   "ga": 1,
+   "ht": "1-0",
+   "plaats": "Venlo",
+   "rf": "Van Haeren",
+   "status": "één bron",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1927-03-14",
+     "rubriek": "V.V.V.—Boxtel 4—1 (verslag)",
+     "delpher": "KBDDD02:000197237:mpeg21:a0038",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=KBDDD02:000197237:mpeg21:a0038",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1927-03-14",
+     "rubriek": "uitslagen: V.V.V.—Boxtel 4-1",
+     "delpher": "ddd:010931801:mpeg21:a0066",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010931801:mpeg21:a0066",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Klarenbeek",
+    "Delsing",
+    "A. Heger"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig. Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "notitie": "uit een doelscrimmage"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      1
+     ],
+     "p": "Klarenbeek"
+    }
+   ],
+   "note": "Laatste competitieduel, uitgesteld van 20-2-1927. Tegen de harde wind in maakte Klarenbeek de 1-0 uit een pass van Delsing en na rust de 2-0 met een kopbal. Boxtel speelde met vier voorhoedespelers en zag zijn rechtsbuiten uit het veld gestuurd worden. Volgens de Limburger Koerier was de 4-1 Klarenbeeks 25e doelpunt van deze competitie. VVV eindigde ongeslagen (15-3-0, 49-20)."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "c": "P",
+   "h": 0,
+   "o": "Longa",
+   "d": "1927-04-10",
+   "gf": 1,
+   "ga": 3,
+   "ht": "3-1",
+   "plaats": "Tilburg",
+   "rf": "Voltijn",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1927-04-11",
+     "rubriek": "Longa—VVV 3-1 (verslag)",
+     "delpher": "ddd:010235062:mpeg21:a0046",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010235062:mpeg21:a0046",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Tilburgsche Courant",
+     "datum": "1927-04-11",
+     "rubriek": "Longa—V.V.V. 3-1 (verslag met opstelling Longa)",
+     "delpher": "ddd:010193003:mpeg21:a0072",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010193003:mpeg21:a0072",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Delsing"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig. VVV was volledig.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "m": "3",
+     "p": "Jansen"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "p": "eigen doelpunt VVV (back)",
+     "notitie": "hard schot van Van Houturn door een VVV-back in eigen doel gekopt"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "m": "38",
+     "p": "Delsing",
+     "notitie": "voorzet van linksbuiten Delsing glipt over de handen van doelman Spijkers"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      1
+     ],
+     "m": "43",
+     "p": "Jansen"
+    }
+   ],
+   "note": "Eerste promotiewedstrijd, op het Longaveld aan de Bosscheweg voor bijna 3500 toeschouwers. Longa (met international Ghering) stond na drie minuten voor. Een VVV-back kopte in eigen doel; een voorzet van Delsing verdween over de handen van de door de zon verblinde Longa-doelman. Na rust was VVV geruime tijd sterker, maar de stand bleef 3-1. Minuten bij benadering."
   },
   {
    "seizoen": "1926-1927",
@@ -7459,14 +9740,76 @@
    "d": "1927-04-18",
    "gf": 5,
    "ga": 0,
-   "note": "Gespeeld in Venlo (terrein VVV).",
+   "note": "Tweede paasdag, in Venlo gespeeld (de Limburger Koerier noemt VVV als thuisclub). Na een doelpuntloze eerste helft speelde VVV opener en scoorden Klarenbeek (2), Van de Ven en Pannemans; vlak voor tijd volgde de 5-0.",
    "bronnen": [
     {
      "naam": "voetbalarchieven.nl – KNVB-beker 1926-1927",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1926-1927/"
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1927-04-20",
+     "rubriek": "V.V.V.—Zwolsche Boys 5—0 (vierde ronde) (verslag)",
+     "delpher": "KBDDD02:000197288:mpeg21:a0044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=KBDDD02:000197288:mpeg21:a0044",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Venlo",
+   "rf": "De Groot",
+   "ht": "0-0",
+   "spelers": [
+    "Klarenbeek",
+    "H. van de Ven",
+    "H. Pannemans"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig. VVV speelde in een gewijzigde opstelling.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "p": "H. van de Ven"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      3
+     ],
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      4
+     ],
+     "p": "H. Pannemans"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      5
+     ]
+    }
+   ]
   },
   {
    "seizoen": "1926-1927",
@@ -7474,7 +9817,7 @@
    "tp": "A",
    "c": "B",
    "h": 1,
-   "o": "Fortuna",
+   "o": "Fortuna (Vlaardingen)",
    "d": "1927-04-24",
    "gf": 5,
    "ga": 1,
@@ -7482,9 +9825,273 @@
     {
      "naam": "voetbalarchieven.nl – KNVB-beker 1926-1927",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1926-1927/"
+    },
+    {
+     "naam": "Nieuwe Vlaardingsche Courant",
+     "datum": "1927-04-26",
+     "rubriek": "V.V.V.—Fortuna 5—1 (verslag)",
+     "delpher": "MMSAVL02:000508053:mpeg21:a00008",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAVL02:000508053:mpeg21:a00008",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Tijd",
+     "datum": "1927-04-23",
+     "rubriek": "Om den N.V.B.-beker (4de ronde): V.V.V.—Fortuna",
+     "delpher": "ddd:010531342:mpeg21:a0086",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010531342:mpeg21:a0086",
+     "velden": [
+      "aankondiging"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Venlo",
+   "ht": "2-0",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "20",
+     "p": "linksbinnen VVV"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "m": "55",
+     "p": "Goof"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "m": "60"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      1
+     ]
+    }
+   ],
+   "note": "Fortuna uit Vlaardingen reisde ruim vier uur en speelde met een oud-speler als invaller. De VVV-linksbinnen profiteerde na twintig minuten van getreuzel van de Fortuna-doelman; Goof verkleinde na rust tot 2-1, maar VVV liep uit naar 5-1. Makers bij VVV niet genoemd. Minuten bij benadering."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "c": "P",
+   "h": 0,
+   "o": "Bredania",
+   "d": "1927-05-01",
+   "gf": 4,
+   "ga": 1,
+   "ht": "0-1",
+   "plaats": "Breda",
+   "status": "één bron",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Tilburgsche Courant",
+     "datum": "1927-05-02",
+     "rubriek": "Bredania—V.V.V. 1—4 (verslag)",
+     "delpher": "ddd:010192986:mpeg21:a0035",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010192986:mpeg21:a0035",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "Klarenbeek"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "30",
+     "p": "linksbinnen VVV"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "m": "50",
+     "p": "linksbinnen VVV"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ],
+     "p": "Aartsen"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      4
+     ],
+     "m": "88",
+     "p": "Klarenbeek"
+    }
+   ],
+   "note": "Bredania was eerst sterker, maar na een half uur zette de VVV-linksbinnen een voorzet van rechts om. Vijf minuten na rust liet doelman Van Vliet een schot vallen en scoorde dezelfde linksbinnen opnieuw. Aartsen (naar de voorhoede verschoven) verkleinde de achterstand; na een misverstand tussen Ter Beek en Van Vliet en vlak voor tijd (Klarenbeek) won VVV volgens de krant verdiend maar geflatteerd. Minuten bij benadering."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "c": "P",
+   "h": 1,
+   "o": "Bleijerheide",
+   "d": "1927-05-08",
+   "gf": 3,
+   "ga": 1,
+   "ht": "1-0",
+   "plaats": "Venlo",
+   "rf": "Van den Dungen",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1927-05-10",
+     "rubriek": "VVV—Bleijerheide 3-1 (verslag met opstellingen)",
+     "delpher": "ddd:010931848:mpeg21:a0042",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010931848:mpeg21:a0042",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Tilburgsche Courant",
+     "datum": "1927-05-09",
+     "rubriek": "V.V.V.—Bleyerheide 3—1 (verslag)",
+     "delpher": "ddd:010192980:mpeg21:a0082",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010192980:mpeg21:a0082",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1927-05-09",
+     "rubriek": "V.V.V.—Bleijerheide 3—1 (verslag)",
+     "delpher": "ddd:010235085:mpeg21:a0044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010235085:mpeg21:a0044",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "spelers": [
+    "A. Heger",
+    "J. Tilmans",
+    "Van de Perre",
+    "De Lauwere",
+    "S. Heger",
+    "Luther",
+    "Karel Paes",
+    "Klarenbeek",
+    "H. Pannemans",
+    "H. van de Ven",
+    "Delsing"
+   ],
+   "spelers_notitie": "Volledige opstelling uit het Limburgsch Dagblad (\"Heger\" twee keer: doelman A. Heger en halfspeler S. Heger). Luther is in deze vorm alleen hier en bij Bleijerheide–VVV (29-5-1927) gevonden.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "30",
+     "p": "Karel Paes"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ],
+     "m": "70",
+     "p": "Paffen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "m": "72",
+     "p": "Klarenbeek"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "m": "84",
+     "p": "H. van de Ven"
+    }
+   ],
+   "mp": [
+    {
+     "v": 1,
+     "k": "s",
+     "p": "Delsing",
+     "notitie": "strafschop na ca. 5 minuten (overtreding op Van de Ven), door doelman Raven gestopt"
+    }
+   ],
+   "note": "Thuisduel tegen Sparta uit Bleijerheide (Kerkrade). Na een gemiste strafschop zette Paes VVV na een half uur op voorsprong (met een luchtje van buitenspel). Paffen maakte gelijk, maar twee minuten later scoorde Klarenbeek uit een voorzet van Delsing; zes minuten voor tijd besliste Van de Ven. De Nieuwe Tilburgsche Courant geeft de 2-1 aan Paes; het Limburgsch Dagblad en de Tilburgsche Courant aan Klarenbeek (gevolgd). Dezelfde dag speelde het reserve-elftal de bekerwedstrijd bij NOAD."
   },
   {
    "seizoen": "1926-1927",
@@ -7500,9 +10107,267 @@
     {
      "naam": "voetbalarchieven.nl – KNVB-beker 1926-1927",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1926-1927/"
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1927-05-06",
+     "rubriek": "NOAD (voorbeschouwing vijfde ronde: VVV komt met de reserves)",
+     "delpher": "ddd:010235083:mpeg21:a0096",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010235083:mpeg21:a0096",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1927-05-09",
+     "rubriek": "Om den N.V.B.-beker: Tilburg: N.O.A.D.—V.V.V. 9—2",
+     "delpher": "ddd:010658156:mpeg21:a0251",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010658156:mpeg21:a0251",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "bevestigd",
+   "plaats": "Tilburg",
+   "note": "Vijfde ronde. VVV moest dezelfde dag de promotiewedstrijd tegen Bleijerheide spelen en stuurde zijn reserve-elftal naar Tilburg; de nederlaag is dus van het tweede elftal."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "c": "P",
+   "h": 1,
+   "o": "Bredania",
+   "d": "1927-05-22",
+   "gf": 2,
+   "ga": 0,
+   "ht": "1-0",
+   "plaats": "Venlo",
+   "rf": "Verstappen",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1927-05-24",
+     "rubriek": "VVV-Bredania 2-0 (verslag)",
+     "delpher": "ddd:010931860:mpeg21:a0043",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010931860:mpeg21:a0043",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Tilburgsche Courant",
+     "datum": "1927-05-23",
+     "rubriek": "V.V.V.—Bredania 2—0 (verslag)",
+     "delpher": "ddd:010192968:mpeg21:a0059",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010192968:mpeg21:a0059",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    }
+   ],
+   "spelers": [
+    "H. Pannemans",
+    "Karel Paes",
+    "Klarenbeek",
+    "Delsing"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig. VVV was volledig.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "30",
+     "p": "Karel Paes"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Delsing",
+     "notitie": "vrije trap juist buiten het strafschopgebied"
+    }
+   ],
+   "note": "Bredania met een invaller. Paes schoot na een half uur een voorzet van links ineens raak; een treffer van Klarenbeek werd wegens buitenspel afgekeurd. Na rust drong VVV met de wind mee aan maar schoot slordig; Delsing bepaalde de eindstand met een vrije trap door een kluwen spelers. Minuut bij benadering."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "c": "P",
+   "h": 1,
+   "o": "Longa",
+   "d": "1927-05-26",
+   "gf": 2,
+   "ga": 3,
+   "ht": "1-2",
+   "plaats": "Venlo",
+   "rf": "Van den Dungen",
+   "status": "één bron",
+   "een_bron": true,
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1927-05-27",
+     "rubriek": "Promotie Zuid 1e klas: V.V.V.—Longa 2—3 (verslag)",
+     "delpher": "KBDDD02:000197319:mpeg21:a0021",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=KBDDD02:000197319:mpeg21:a0021",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Tilburgsche Courant",
+     "datum": "1927-06-02",
+     "rubriek": "V.V.V. en Bleijerheide protesteeren tegen Longa",
+     "delpher": "ddd:010192960:mpeg21:a0096",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010192960:mpeg21:a0096",
+     "velden": [
+      "protest"
+     ]
+    }
+   ],
+   "spelers": [
+    "De Lauwere",
+    "H. Pannemans",
+    "S. Heger",
+    "A. Heger",
+    "Klarenbeek"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt; opstelling onvolledig. Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Leijnen"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "De Lauwere",
+     "f": "pen"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ],
+     "notitie": "voorzet die de VVV-doelman liet vallen"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      3
+     ],
+     "m": "80",
+     "p": "Klarenbeek"
+    }
+   ],
+   "note": "Hemelvaartsdag, tegen de sterke wind in. Leijnen zette Longa voor; De Lauwere benutte een strafschop. Longa kwam opnieuw voor toen de VVV-doelman een voorzet liet vallen, en na rust uit een uitval tegen de opgedrongen VVV-achterhoede. Klarenbeek kopte tien minuten voor tijd 2-3. Volgens de Limburger Koerier een onverdiende nederlaag. VVV (later gesteund door Bleijerheide) protesteerde tegen het meespelen van A. Ghering, broer van de international, die dat seizoen bij de R.K.-club 't Heike had gespeeld; volgens de Tilburgse krant zonder kans, omdat er geen contract tussen N.V.B. en R.K.F. bestond. Tweede bron alleen over het protest."
+  },
+  {
+   "seizoen": "1926-1927",
+   "tp": "A",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "c": "P",
+   "h": 0,
+   "o": "Bleijerheide",
+   "d": "1927-05-29",
+   "gf": 2,
+   "ga": 0,
+   "ht": "0-1",
+   "plaats": "Kerkrade",
+   "rf": "Voltijn",
+   "status": "bevestigd",
+   "bronnen": [
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1927-05-30",
+     "rubriek": "Bleijerheide—V.V.V. (verslag met opstellingen)",
+     "delpher": "ddd:010931864:mpeg21:a0078",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010931864:mpeg21:a0078",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "De Limburger",
+     "datum": "1927-05-31",
+     "rubriek": "promotie 2e klas: Bleijerheide—VVV 0—2, stand",
+     "delpher": "MMKB23:001214062:mpeg21:a00056",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001214062:mpeg21:a00056",
+     "velden": [
+      "uitslag",
+      "stand"
+     ]
+    }
+   ],
+   "spelers": [
+    "A. Heger",
+    "J. Tilmans",
+    "Van de Perre",
+    "De Lauwere",
+    "S. Heger",
+    "Luther",
+    "Karel Paes",
+    "Klarenbeek",
+    "H. Pannemans",
+    "H. van de Ven",
+    "Delsing"
+   ],
+   "spelers_notitie": "Opstelling uit het Limburgsch Dagblad (OCR slecht leesbaar; dezelfde elf namen als tegen Bleijerheide op 8-5-1927). Tilmans was aanvoerder. Doelman A. Heger en halfspeler S. Heger staan in de opstellingen met voorletter; staat er in een verslag alleen \"Heger\" bij de keeper, dan is A. Heger bedoeld.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "De Lauwere",
+     "f": "pen"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "p": "H. van de Ven"
+    }
+   ],
+   "note": "Laatste promotiewedstrijd, in Bleijerheide. Voor de aftrap bood de voorzitter van Bleijerheide een bloemenmand aan. De Lauwere benutte in de eerste helft een strafschop na een hoekschop; na rust liep Van de Ven langs de lijn door en scoorde. VVV eindigde als tweede achter Longa (Longa 10 punten, VVV 8)."
   },
   {
    "seizoen": "1927-1928",

@@ -22,7 +22,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Mogelijk dubbele spelers | 2 |
 | Ruststand klopt niet met het scoreverloop | 1 |
 | Scoreverloop onvolledig of tegenstrijdig | 0 |
-| Doelpunten in de opstelling kloppen niet met de uitslag | 18 |
+| Doelpunten in de opstelling kloppen niet met de uitslag | 24 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 8 |
 | Spelers zonder positie | 70 |
@@ -31,7 +31,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 56 |
-| Bronnen die afwijken van de site | 240 |
+| Bronnen die afwijken van de site | 239 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -71,7 +71,7 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 
 Niets gevonden.
 
-## Doelpunten in de opstelling kloppen niet met de uitslag (18)
+## Doelpunten in de opstelling kloppen niet met de uitslag (24)
 
 Officiële duels met compleet scoreverloop.
 
@@ -80,6 +80,12 @@ Officiële duels met compleet scoreverloop.
 - 1913-11-23 MVV - VVV 3-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1914-03-29 't Zesde - VVV 3-2: spelers samen 1 doelpunten, VVV scoorde 2
 - 1922-12-17 De Valk - VVV 0-2: spelers samen 1 doelpunten, VVV scoorde 2
+- 1926-11-14 DEVO - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1927-01-16 Tegelen - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1927-03-06 VVV - PSV 4-0: spelers samen 3 doelpunten, VVV scoorde 4
+- 1927-03-13 VVV - Boxtel 4-1: spelers samen 3 doelpunten, VVV scoorde 4
+- 1927-04-18 Zwolsche Boys - VVV 0-5: spelers samen 4 doelpunten, VVV scoorde 5
+- 1927-05-01 Bredania - VVV 1-4: spelers samen 1 doelpunten, VVV scoorde 4
 - 1937-09-26 Tivoli - VVV 2-5: spelers samen 1 doelpunten, VVV scoorde 5
 - 1937-10-10 Helmond - VVV 3-3: spelers samen 1 doelpunten, VVV scoorde 3
 - 1937-12-26 VVV - ESV 5-1: spelers samen 4 doelpunten, VVV scoorde 5
@@ -325,7 +331,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (240)
+## Bronnen die afwijken van de site (239)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -568,4 +574,3 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - SC Cambuur - VVV: Wikipedia – VVV-Venlo in het seizoen 2025/26: scheidsrechter Van den Kerkhof (site: Joey Kooij)
 - VVV - Jong Ajax: Wikipedia – VVV-Venlo in het seizoen 2025/26: 4.314 toeschouwers (site: 4.134)
 - VVV - Heracles Almelo: Wikipedia – VVV-Venlo in het seizoen 2026/27: 6.309 toeschouwers (site: 6.500)
-- VVV - Roda JC Kerkrade: Wikipedia – VVV-Venlo in het seizoen 2026/27: ruststand 1-0 (site: 0-0)

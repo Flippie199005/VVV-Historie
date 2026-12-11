@@ -198,8 +198,61 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     (12-10-1913) "te Venlo aan den Kaldenkirchschen weg" plaatst;
   - `check.py` 0 fouten, `node test.js` en `test_claude.js` zonder fouten; per speler `totaal` = `betaald` +
     `amateur` (61 amateurspelers, geen afwijkingen).
+- Blok 1926-1927 via Delpher (11-12-2026). Seizoen stond op 5 bekeruitslagen (alleen voetbalarchieven.nl); nu 35 duels.
+  Bronnen: Nieuwe Venlosche Courant (aug–dec 1926), Limburger Koerier, Tilburgsche en Nieuwe Tilburgsche Courant,
+  Limburgsch Dagblad, Dagblad van Noord-Brabant, De Zuid-Willemsvaart, Nieuwe Vlaardingsche Courant, De Limburger,
+  Algemeen Handelsblad, De Volkskrant, De Tijd, Eindhovensch Dagblad (Delpher-sleutel en -link per bron).
+  - **Competitie 2e klasse B Zuid:** alle 18 duels; VVV ongeslagen kampioen (15-3-0, 49-20: klopt met de eindstand). Per
+    duel speelplaats, ruststand, scheidsrechter (14×) en scoreverloop; volledige opstelling bij 8 duels (aankondiging
+    of verslag, steeds vermeld in `spelers_notitie`), deels bij 9. Klarenbeek: 22 doelpunten op naam, de Limburger
+    Koerier spreekt na het laatste duel van zijn 25e competitiedoelpunt;
+  - **Promotiecompetitie 1927** (`c: "P"`): 6 duels tegen Longa, Bredania en Bleijerheide (4-0-2, 14-8, tweede achter
+    Longa); volledige opstelling bij de twee duels met Bleijerheide. Ook in `pipeline/nacompetitie.json` (seizoen
+    1926-1927, alle 12 uitslagen van de groep); de build controleert de VVV-uitslagen (klopt);
+  - **KNVB-beker:** de 5 duels aangevuld met krantenverslagen. NOAD–VVV 9-2 (8-5-1927) speelde VVV met het
+    reserve-elftal, omdat het eerste dezelfde dag de promotiewedstrijd tegen Bleijerheide speelde (in de notitie).
+    Tegenstander "Fortuna" is Fortuna uit Vlaardingen (`o` nu "Fortuna (Vlaardingen)");
+  - **Oefenduels zomer 1926:** BVV (2-3), Union Hamborn (2-2, in Hamborn), Tegelen (2-4), SV Mönchengladbach (3-4) en
+    tweemaal Quick Nijmegen (0-1 uit, 6-4 thuis);
+  - gemiste strafschoppen (`mp`) bij VOS–VVV, Tegelen–VVV, Helmond–VVV en VVV–Bleijerheide; wissels bij De Valk–VVV
+    (beker), Waalwijk–VVV (doelman Heger uit in de rust) en drie oefenduels;
+  - nieuwe spelers: A. Heger (doelman), S. Heger, J. Tilmans, Van de Perre, De Lauwere, Karel Paes, H. Pannemans,
+    H. van de Ven, Heidens, Tax, Luther, C. Schlüter, P. Schatorjé, K. Brüll, Broossens. Klarenbeek, Delsing,
+    Mansvelders en Vallen zijn gekoppeld aan de bestaande spelers uit 1922-23;
+  - op 8-5-1927 speelde VVV twee duels; het promotieduel staat in de brondata vóór het bekerduel, zodat het de ID
+    `1927-05-08` krijgt en de nacompetitie goed koppelt (zie *Klaar voor andere chat*);
+  - `check.py` 0 fouten, `node test.js` en `test_claude.js` (256/256) zonder fouten; per speler `totaal` = `betaald` +
+    `amateur` (732 spelers, geen afwijkingen).
+  - **Tip voor andere blokken:** de Limburger Koerier staat in Delpher tot eind 1926 onder de titel
+    `papertitle="Limburger koerier : provinciaal dagblad"` en vanaf 1927 als "Limburger koerier". De Nieuwe Venlosche
+    Courant van januari t/m juni 1927 ontbreekt in Delpher.
 
 **Openstaand**
+- Blok 1926-1927 (twijfelgevallen; boeken/knipsels kunnen dit beslechten):
+  - **Hegers (vraag aan Dave).** In de opstellingen staan doelman A. Heger en halfspeler S. Heger (beide nieuw). Is
+    S. Heger dezelfde als de oudere linkshalf S./"Mondje" Heger die in 1937 afscheid nam (zie blok 1936-1938)? In de
+    aankondiging van VVV–De Valk (17-10-1926) staat twee keer "S. Heger"; de doelman is als A. Heger ingevoerd.
+  - **Pannemans en Paes.** H. Pannemans (midvoor 1926-27) staat los van "Pannemans" uit 1937-38; Karel Paes ("K. Paes")
+    los van "Paes" (1922-23), Fr. Paes en H. Paes. Mogelijk telkens dezelfde persoon; graag bevestigen of samenvoegen.
+  - **Luther** staat alleen in de twee opstellingen van het Limburgsch Dagblad tegen Bleijerheide (OCR ook "lint-her");
+    mogelijk een OCR-fout voor een bekende naam (Schlüter?).
+  - **Makers onbekend:** VVV-doelpunten bij DEVO–VVV (2), Tegelen–VVV (2), Helmond–VVV (4), VVV–Boxtel (3-0),
+    VVV–PSV (1-0), Zwolsche Boys–VVV (0-5), Bredania–VVV (twee keer "de linksbinnen", en de 1-3), VVV–Fortuna (alle 5),
+    en de strafschop van VVV in het oefenduel tegen Tegelen. Drie van de onbekende competitiedoelpunten zijn
+    vermoedelijk van Klarenbeek (25 volgens de krant, 22 op naam).
+  - **VVV–Bleijerheide 8-5-1927:** de 2-1 is volgens het Limburgsch Dagblad en de Tilburgsche Courant van Klarenbeek,
+    volgens de Nieuwe Tilburgsche Courant van Paes (Klarenbeek ingevoerd).
+  - **SV Mönchengladbach–VVV:** aangekondigd voor 22-8-1926, verslag pas op 30-8; ingevoerd op 29-8 in Mönchengladbach,
+    niet zeker. Een eerder oefenduel De Valk–VVV (2-1, zomer 1926) wordt genoemd maar is niet gevonden.
+  - **Bekerrondes niet ingevuld:** De Valk–VVV was de eerste ronde voor de tweedeklassers; de Limburger Koerier noemt
+    Zwolsche Boys–VVV de vierde ronde, De Tijd VVV–Fortuna ook; NOAD–VVV was de vijfde ronde. Zwolsche Boys–VVV staat
+    (zoals bij voetbalarchieven.nl) met Zwolsche Boys als thuisclub, gespeeld in Venlo; de Limburger Koerier noemt VVV
+    eerst.
+  - **Waalwijk–VVV 23-1-1927:** VVV speelde met drie invallers (voor Delsing, Mansvelders en S. Heger); hun namen staan
+    niet in het verslag.
+  - **Voorjaar 1927 zonder NVC:** knipsels uit het Noord-Limburgs Dagblad of de Venlosche Courant kunnen de opstellingen
+    van januari–mei 1927 aanvullen (nu meestal alleen de spelers die de Limburger Koerier noemt).
+  - **Niet ingevoerd:** duels van VVV 2 (reserve 2e klasse B, tweede in de stand) en VVV 3/4 (Limburgsche Voetbalbond).
 - Blok 1913-1914 (twijfelgevallen; boeken/knipsels kunnen dit beslechten):
   - **Van Dijck (vraag aan Dave).** De doelman Van Dijck van 1913-14 is ingevoerd als de bestaande "v. Dijck"
     (K. v. Dijck, halfspeler in 1910-11). Aanwijzing: in het verslag GSC–VVV (10-5-1914) redt "Karel" bij het
@@ -335,6 +388,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   tegenstrijdig" (de volgorde in `ev` klopt).
 - **A, toeschouwers amateurduels (aanvulling):** ook GSC–VVV (10-5-1914, ca. 1200) en VVV–Alemannia (24-8-1913,
   ca. 1500) hebben het aantal alleen in de notitie.
+- **A, `build_data.py` (nacompetitie, blok 1926-1927):** de koppeling van P-duels zet `_m['d']` in `wedstrijden`, terwijl
+  de site een tweede duel op dezelfde dag als `<datum>-2` kent. Op 8-5-1927 speelde VVV zowel NOAD–VVV (beker) als
+  VVV–Bleijerheide (promotie); B heeft dat opgelost door de volgorde in de brondata, maar het blijft kwetsbaar. Voorstel:
+  bij de nacompetitie de wedstrijd-ID (met `-2`) gebruiken.
+- **A, toeschouwers amateurduels (aanvulling 1926-27):** ook Tegelen–VVV (16-1-1927, ca. 2000), Helmond–VVV (13-2-1927,
+  ca. 2500) en Longa–VVV (10-4-1927, bijna 3500) hebben het aantal alleen in de notitie.
 - **C, niveau 1910-1911:** VVV speelde dit seizoen in de 1e klasse van de Limburgsche Voetbalbond, niet
   in de NVB. Zodra B de eindstand in `standen` zet, is mogelijk een niveaulabel voor regionale bonden
   nodig (ook voor de Brabantsche Voetbalbond in 1905-06).
