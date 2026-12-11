@@ -575,3 +575,9 @@ a.trk:hover b{text-decoration:underline}
 tr.rw td:first-child{box-shadow:inset 5px 0 0 var(--rood)}
 .rwkey{display:inline-block;width:5px;height:12px;background:var(--rood);vertical-align:middle;margin-left:6px}
 .hero.rw .kpi{border-color:#fff}.hero.rw .kpi span{color:#333}
+/* kleurstreep per seizoen: één doorlopende lijn met de shirtkleur */
+tr.k-gz td:first-child{box-shadow:inset 5px 0 0 var(--geel)}
+tr.k-rw td:first-child{box-shadow:inset 5px 0 0 var(--rood)}
+tr.k-bw td:first-child{box-shadow:inset 5px 0 0 #1f4fa3}
+.kkey{display:inline-block;width:6px;height:13px;vertical-align:middle;margin:0 2px 0 8px}
+.kkey.k-gz{background:var(--geel)}.kkey.k-rw{background:var(--rood)}.kkey.k-bw{background:#1f4fa3}
