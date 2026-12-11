@@ -1,6 +1,6 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-11",
+ "peildatum": "2026-12-12",
  "gebouwd_met": "2026-12-11",
  "club": {
   "oprichting": "1903-02-07",
@@ -133,89 +133,98 @@
   "c": "C"
  },
  "volgende_wedstrijd": {
-  "d": "2026-12-11",
-  "t": "20:00",
-  "h": 0,
-  "o": "Almere City FC",
-  "n": "Almere City - VVV-Venlo",
+  "d": "2026-12-19",
+  "h": 1,
+  "o": "Jong FC Utrecht",
+  "n": "VVV-Venlo - Jong FC Utrecht",
   "c": "C",
   "eerdere": {
-   "wedstrijden": 23,
-   "W": 16,
+   "wedstrijden": 13,
+   "W": 6,
    "G": 5,
    "V": 2,
-   "voor": 59,
-   "tegen": 29
+   "voor": 21,
+   "tegen": 13
   },
-  "dagen": 0,
+  "dagen": 7,
   "feiten": [
    {
     "kop": "Stand",
-    "tekst": "VVV staat 3e met 32 punten, Almere City FC 4e met 31 punten (1 punt voorsprong)."
+    "tekst": "VVV staat 3e met 32 punten, Jong FC Utrecht 20e met 17 punten (15 punten voorsprong)."
    },
    {
-    "kop": "24e duel",
-    "tekst": "Het wordt de 24e officiële ontmoeting. Tot nu toe 16 keer gewonnen, 5 keer gelijk en 2 keer verloren (59-29)."
+    "kop": "14e duel",
+    "tekst": "Het wordt de 14e officiële ontmoeting. Tot nu toe 6 keer gewonnen, 5 keer gelijk en 2 keer verloren (21-13)."
    },
    {
-    "kop": "Uit",
-    "tekst": "Bij Almere City FC: 12 duels, 8 gewonnen, 3 gelijk, 1 verloren."
+    "kop": "In Venlo",
+    "tekst": "Thuis tegen Jong FC Utrecht: 6 duels, 4 gewonnen, 0 gelijk, 2 verloren."
    },
    {
     "kop": "Vorige keer",
-    "tekst": "VVV-Venlo - Almere City FC 3-1 op 24 april 2026 (Competitie).",
-    "w": "2026-04-24"
+    "tekst": "Jong FC Utrecht - VVV-Venlo 1-3 op 18 september 2026 (Competitie).",
+    "w": "2026-09-18"
    },
    {
     "kop": "Laatste duels",
     "tekst": "Uitslagen van de laatste officiële duels (oudste eerst).",
     "ws": [
      {
-      "w": "2023-03-13",
-      "uitslag": "1-3",
+      "w": "2024-09-13",
+      "uitslag": "3-2",
       "resultaat": "W"
      },
      {
-      "w": "2023-05-30",
-      "uitslag": "1-1",
+      "w": "2025-04-01",
+      "uitslag": "0-0",
       "resultaat": "G"
      },
      {
-      "w": "2023-06-03",
-      "uitslag": "1-1",
-      "resultaat": "G"
-     },
-     {
-      "w": "2025-11-24",
-      "uitslag": "3-0",
+      "w": "2025-10-21",
+      "uitslag": "0-1",
       "resultaat": "V"
      },
      {
-      "w": "2026-04-24",
-      "uitslag": "3-1",
+      "w": "2026-02-02",
+      "uitslag": "2-2",
+      "resultaat": "G"
+     },
+     {
+      "w": "2026-09-18",
+      "uitslag": "1-3",
       "resultaat": "W"
      }
     ]
    },
    {
     "kop": "Grootste zege",
-    "tekst": "FC Omniworld - VVV-Venlo 0-5 (2005).",
-    "w": "2005-09-09"
+    "tekst": "VVV-Venlo - Jong FC Utrecht 4-1 (2023).",
+    "w": "2023-08-25"
    },
    {
     "kop": "Zwaarste nederlaag",
-    "tekst": "Almere City FC - VVV-Venlo 3-0 (2025).",
-    "w": "2025-11-24"
+    "tekst": "VVV-Venlo - Jong FC Utrecht 1-2 (2021).",
+    "w": "2021-12-10"
    },
    {
     "kop": "Topscorer",
-    "tekst": "Ralf Seuntjens scoorde het vaakst tegen Almere City FC: 6 keer.",
-    "id": "ralf-seuntjens"
+    "tekst": "Sven Braken scoorde het vaakst tegen Jong FC Utrecht: 4 keer.",
+    "id": "sven-braken"
+   },
+   {
+    "kop": "Huidige selectie",
+    "tekst": "Nassim Ait Mouhou scoorde al 2 keer tegen Jong FC Utrecht.",
+    "id": "nassim-ait-mouhou"
    },
    {
     "kop": "Eerste keer",
-    "tekst": "FC Omniworld - VVV-Venlo 0-5 op 9 september 2005.",
-    "w": "2005-09-09"
+    "tekst": "VVV-Venlo - Jong FC Utrecht 2-0 op 23 september 2016.",
+    "w": "2016-09-23"
+   },
+   {
+    "kop": "Publiek",
+    "tekst": "Best bezocht thuisduel tegen Jong FC Utrecht: 5.451 toeschouwers (2023).",
+    "w": "2023-08-25"
    }
   ]
  },
@@ -256,10 +265,9 @@
    "label": "25 duels",
    "tekst": "Michael Davis kan zijn 25e officiële duel voor VVV spelen (nu 24).",
    "bij": {
-    "d": "2026-12-11",
-    "n": "Almere City - VVV-Venlo",
-    "o": "Almere City FC",
-    "t": "20:00"
+    "d": "2026-12-19",
+    "n": "VVV-Venlo - Jong FC Utrecht",
+    "o": "Jong FC Utrecht"
    },
    "id": "michael-davis"
   },
@@ -269,23 +277,23 @@
    "label": "10 goals",
    "tekst": "Gabin Blancquart staat op 8 goals voor VVV: nog 2 tot 10.",
    "bij": {
-    "d": "2026-12-19",
-    "n": "VVV-Venlo - Jong FC Utrecht",
-    "o": "Jong FC Utrecht"
+    "d": "2027-01-08",
+    "n": "Roda JC - VVV-Venlo",
+    "o": "Roda JC Kerkrade"
    },
    "id": "gabin-blancquart"
   },
   {
-   "afstand": 8,
+   "afstand": 9,
    "soort": "ontmoeting",
-   "label": "25e ontmoeting",
-   "tekst": "De 25e ontmoeting met Almere City FC: VVV-Venlo - Almere City (tot nu 16 gewonnen, 5 gelijk, 2 verloren).",
+   "label": "20e ontmoeting",
+   "tekst": "De 20e ontmoeting met Jong Ajax: VVV-Venlo - Jong Ajax (tot nu 9 gewonnen, 2 gelijk, 8 verloren).",
    "bij": {
-    "d": "2027-02-19",
-    "n": "VVV-Venlo - Almere City",
-    "o": "Almere City FC"
+    "d": "2027-03-05",
+    "n": "VVV-Venlo - Jong Ajax",
+    "o": "Jong Ajax"
    },
-   "club": "Almere City FC"
+   "club": "Jong Ajax"
   }
  ],
  "deze_week": [
@@ -511,5 +519,11 @@
   11,
   10
  ],
- "achterstand": []
+ "achterstand": [
+  {
+   "d": "2026-12-11",
+   "o": "Almere City FC",
+   "n": "Almere City - VVV-Venlo"
+  }
+ ]
 }
