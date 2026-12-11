@@ -3,7 +3,7 @@
 | Seizoen               = 2026/27
 | Kampioen              =
 | Koploper              = [[Heracles Almelo]]
-| Topscorer             = {{FR-VLAG}} [[Jean-Paul N'Djoli]] (14)<br />{{NL-VLAG}} [[Henk Veerman]] (14)
+| Topscorer             = {{FR-VLAG}} [[Jean-Paul N'Djoli]] (16)
 | Gepromoveerd          =
 | Gedegradeerd          =
 | Aantal clubs          = 20
@@ -266,55 +266,55 @@ Dit seizoen is het negende seizoen waarbij de [[Kampioensschild|gouden/bronzen k
 |source=[https://keukenkampioendivisie.nl/klassement keukenkampioendivisie.nl (via seizoen 2026/27)]
 
 <!--Hier de plaatsen van de teams bijwerken-->
-|team_order=HER, NAC, VVV, ALM, RJC, RKC, MVV, VOL, EMM, JAJ, GRA, TOP, JAZ, JPS, DBO, EIN, HEL, VIT, DOR, JUT
+|team_order=HER, NAC, ALM, VVV, RJC, RKC, EMM, JAJ, GRA, TOP, MVV, VOL, JAZ, JPS, DBO, VIT, EIN, HEL, DOR, JUT
 
 <!--De posities van de gekoppelde kwalificaties hier bijwerken-->
-|result1=CH |result2=ERE |result3=PO |result4=PO |result5=PO |result6=PO |result7=PO |result8=PO |result20=TD
+|result1=CH |result2=ERE |result3=PO |result4=PO |result5=PO |result6=PO |result7=PO |result9=PO |result20=TD
 
 <!--Resultaten van de teams hier bijwerken, de posities in de stand hoeven hier niet gewisseld te worden. Dat wordt hierboven automatisch gedaan. Vergeet niet de update parameter aan te passen-->
-|update={{datum|08-12-2026}}
-|win_ALM=10 |draw_ALM=1 |loss_ALM= 7 |gf_ALM=38 |ga_ALM=24
-|win_DBO= 6 |draw_DBO=5 |loss_DBO= 7 |gf_DBO=29 |ga_DBO=34
-|win_DOR= 5 |draw_DOR=3 |loss_DOR=10 |gf_DOR=24 |ga_DOR=42
-|win_EIN= 6 |draw_EIN=2 |loss_EIN= 9 |gf_EIN=24 |ga_EIN=34
-|win_EMM= 8 |draw_EMM=1 |loss_EMM= 8 |gf_EMM=28 |ga_EMM=38
-|win_GRA= 7 |draw_GRA=3 |loss_GRA= 8 |gf_GRA=25 |ga_GRA=33
-|win_HEL= 5 |draw_HEL=3 |loss_HEL= 9 |gf_HEL=34 |ga_HEL=39
-|win_HER=14 |draw_HER=3 |loss_HER= 1 |gf_HER=59 |ga_HER=21
-|win_JAJ= 6 |draw_JAJ=6 |loss_JAJ= 6 |gf_JAJ=33 |ga_JAJ=37
-|win_JAZ= 7 |draw_JAZ=2 |loss_JAZ= 9 |gf_JAZ=37 |ga_JAZ=38
-|win_JPS= 6 |draw_JPS=5 |loss_JPS= 7 |gf_JPS=27 |ga_JPS=30
-|win_JUT= 5 |draw_JUT=2 |loss_JUT=11 |gf_JUT=30 |ga_JUT=41
-|win_MVV= 8 |draw_MVV=2 |loss_MVV= 8 |gf_MVV=24 |ga_MVV=37
-|win_NAC=10 |draw_NAC=4 |loss_NAC= 4 |gf_NAC=39 |ga_NAC=26
-|win_RKC= 6 |draw_RKC=8 |loss_RKC= 4 |gf_RKC=36 |ga_RKC=23
-|win_RJC= 8 |draw_RJC=4 |loss_RJC= 6 |gf_RJC=22 |ga_RJC=22
-|win_TOP= 7 |draw_TOP=2 |loss_TOP= 9 |gf_TOP=25 |ga_TOP=25
-|win_VIT= 5 |draw_VIT=3 |loss_VIT=10 |gf_VIT=21 |ga_VIT=29
-|win_VOL= 8 |draw_VOL=1 |loss_VOL= 8 |gf_VOL=36 |ga_VOL=29
-|win_VVV=10 |draw_VVV=2 |loss_VVV= 6 |gf_VVV=41 |ga_VVV=30
+|update={{datum|11-12-2026}}
+|win_ALM=11 |draw_ALM=1 |loss_ALM= 7 |gf_ALM=44 |ga_ALM=26
+|win_DBO= 6 |draw_DBO=5 |loss_DBO= 8 |gf_DBO=29 |ga_DBO=37
+|win_DOR= 5 |draw_DOR=3 |loss_DOR=11 |gf_DOR=24 |ga_DOR=44
+|win_EIN= 6 |draw_EIN=2 |loss_EIN=10 |gf_EIN=24 |ga_EIN=36
+|win_EMM= 9 |draw_EMM=1 |loss_EMM= 8 |gf_EMM=32 |ga_EMM=39
+|win_GRA= 8 |draw_GRA=3 |loss_GRA= 8 |gf_GRA=27 |ga_GRA=33
+|win_HEL= 5 |draw_HEL=3 |loss_HEL=10 |gf_HEL=34 |ga_HEL=43
+|win_HER=15 |draw_HER=3 |loss_HER= 1 |gf_HER=63 |ga_HER=21
+|win_JAJ= 7 |draw_JAJ=6 |loss_JAJ= 6 |gf_JAJ=37 |ga_JAJ=38
+|win_JAZ= 7 |draw_JAZ=2 |loss_JAZ=10 |gf_JAZ=38 |ga_JAZ=40
+|win_JPS= 6 |draw_JPS=5 |loss_JPS= 8 |gf_JPS=28 |ga_JPS=34
+|win_JUT= 5 |draw_JUT=2 |loss_JUT=12 |gf_JUT=31 |ga_JUT=43
+|win_MVV= 8 |draw_MVV=2 |loss_MVV= 9 |gf_MVV=25 |ga_MVV=41
+|win_NAC=11 |draw_NAC=4 |loss_NAC= 4 |gf_NAC=41 |ga_NAC=27
+|win_RKC= 7 |draw_RKC=8 |loss_RKC= 4 |gf_RKC=38 |ga_RKC=24
+|win_RJC= 9 |draw_RJC=4 |loss_RJC= 6 |gf_RJC=25 |ga_RJC=22
+|win_TOP= 8 |draw_TOP=2 |loss_TOP= 9 |gf_TOP=27 |ga_TOP=25
+|win_VIT= 6 |draw_VIT=3 |loss_VIT=10 |gf_VIT=25 |ga_VIT=29
+|win_VOL= 8 |draw_VOL=1 |loss_VOL= 9 |gf_VOL=36 |ga_VOL=33
+|win_VVV=10 |draw_VVV=2 |loss_VVV= 7 |gf_VVV=43 |ga_VVV=36
 
 <!-- De groepsparameters worden "misbruikt" voor de winst/verlies/stabiel indicator -->
-|group_ALM={{verlies}}
-|group_DBO={{verlies}}
-|group_DOR={{winst}}
-|group_EIN={{winst}}
-|group_EMM={{verlies}}
-|group_GRA={{verlies}}
-|group_HEL={{winst}}
+|group_ALM={{winst}}
+|group_DBO={{stabiel}}
+|group_DOR={{stabiel}}
+|group_EIN={{verlies}}
+|group_EMM={{winst}}
+|group_GRA={{winst}}
+|group_HEL={{verlies}}
 |group_HER={{stabiel}}
 |group_JAJ={{winst}}
-|group_JAZ={{verlies}}
-|group_JPS={{winst}}
-|group_JUT={{verlies}}
+|group_JAZ={{stabiel}}
+|group_JPS={{stabiel}}
+|group_JUT={{stabiel}}
 |group_MVV={{verlies}}
 |group_NAC={{stabiel}}
-|group_RKC={{winst}}
+|group_RKC={{stabiel}}
 |group_RJC={{stabiel}}
 |group_TOP={{winst}}
-|group_VIT={{verlies}}
-|group_VOL={{winst}}
-|group_VVV={{winst}}
+|group_VIT={{winst}}
+|group_VOL={{verlies}}
+|group_VVV={{verlies}}
 
 <!--Namen van de teams (wikilinks in de tabel)-->
 |name_ALM=[[Almere City FC]]
@@ -339,7 +339,8 @@ Dit seizoen is het negende seizoen waarbij de [[Kampioensschild|gouden/bronzen k
 |name_VVV=[[VVV-Venlo]]
 
 <!--Opmerkingen en noten-->
-|note_HER=Periodekampioen
+|note_HER=Winnaar eerste (speelronde 1-10) en tweede periodetitel (speelronde 11-19) met play-offticket
+|note_NAC=Doorgeschoven play-offticket periode 2
 |note_JAJ=Uitgesloten van promotie of deelname aan de play-offs
 |note_JAZ=JAJ
 |note_JPS=JAJ
@@ -413,7 +414,7 @@ Dit seizoen is het negende seizoen waarbij de [[Kampioensschild|gouden/bronzen k
 |name_VVV=[[VVV-Venlo]]
 
 <!--Opmerkingen en noten-->
-|note_HER=Periodekampioen
+|note_HER=Winnaar eerste periodetitel (speelronde 1-10) met play-offticket
 |note_JAJ=Uitgesloten van promotie of deelname aan de play-offs
 |note_JAZ=JAJ
 |note_JPS=JAJ
@@ -437,30 +438,30 @@ Dit seizoen is het negende seizoen waarbij de [[Kampioensschild|gouden/bronzen k
 |source=[https://keukenkampioendivisie.nl/periodeklassement keukenkampioendivisie.nl (via seizoen 2026/27)]
 
 <!--Hier de plaatsen van de teams bijwerken-->
-|team_order=HER, NAC, JAJ, GRA, RKC, DBO, RJC, TOP, VVV, VOL, JPS, JUT, DOR, JAZ, MVV, HEL, EIN, ALM, EMM, VIT
+|team_order=HER, NAC, JAJ, GRA, RKC, RJC, TOP, ALM, DBO, VVV, VOL, JPS, JUT, JAZ, DOR, MVV, EIN, HEL, EMM, VIT
 
 <!--Resultaten van de teams hier bijwerken, de posities in de stand hoeven hier niet gewisseld te worden. Dat wordt hierboven automatisch gedaan. Vergeet niet de update parameter aan te passen-->
-|update={{datum|08-12-2026}}
-|win_ALM=3 |draw_ALM=0 |loss_ALM=5 |gf_ALM=16 |ga_ALM=17
-|win_DBO=3 |draw_DBO=3 |loss_DBO=2 |gf_DBO=15 |ga_DBO=16
-|win_DOR=3 |draw_DOR=1 |loss_DOR=4 |gf_DOR=11 |ga_DOR=15
-|win_EIN=3 |draw_EIN=0 |loss_EIN=4 |gf_EIN= 9 |ga_EIN=12
-|win_EMM=2 |draw_EMM=0 |loss_EMM=5 |gf_EMM= 6 |ga_EMM=20
-|win_GRA=4 |draw_GRA=1 |loss_GRA=3 |gf_GRA=12 |ga_GRA=10
-|win_HEL=3 |draw_HEL=0 |loss_HEL=4 |gf_HEL=18 |ga_HEL=20
-|win_HER=6 |draw_HER=2 |loss_HER=0 |gf_HER=28 |ga_HER= 9
-|win_JAJ=4 |draw_JAJ=4 |loss_JAJ=0 |gf_JAJ=20 |ga_JAJ=12
-|win_JAZ=3 |draw_JAZ=1 |loss_JAZ=4 |gf_JAZ=15 |ga_JAZ=20
-|win_JPS=3 |draw_JPS=1 |loss_JPS=4 |gf_JPS=12 |ga_JPS=13
-|win_JUT=3 |draw_JUT=1 |loss_JUT=4 |gf_JUT=14 |ga_JUT=18
-|win_MVV=3 |draw_MVV=1 |loss_MVV=4 |gf_MVV=11 |ga_MVV=17
-|win_NAC=5 |draw_NAC=2 |loss_NAC=1 |gf_NAC=19 |ga_NAC= 7
-|win_RKC=3 |draw_RKC=3 |loss_RKC=2 |gf_RKC=17 |ga_RKC= 8
-|win_RJC=4 |draw_RJC=0 |loss_RJC=4 |gf_RJC=12 |ga_RJC=14
-|win_TOP=3 |draw_TOP=2 |loss_TOP=3 |gf_TOP=10 |ga_TOP=10
-|win_VIT=1 |draw_VIT=1 |loss_VIT=6 |gf_VIT= 6 |ga_VIT=14
-|win_VOL=3 |draw_VOL=1 |loss_VOL=3 |gf_VOL=14 |ga_VOL=12
-|win_VVV=3 |draw_VVV=2 |loss_VVV=3 |gf_VVV=15 |ga_VVV=16
+|update={{datum|11-12-2026}}
+|win_ALM=4 |draw_ALM=0 |loss_ALM=5 |gf_ALM=22 |ga_ALM=19
+|win_DBO=3 |draw_DBO=3 |loss_DBO=3 |gf_DBO=15 |ga_DBO=19
+|win_DOR=3 |draw_DOR=1 |loss_DOR=5 |gf_DOR=11 |ga_DOR=17
+|win_EIN=3 |draw_EIN=0 |loss_EIN=5 |gf_EIN= 9 |ga_EIN=14
+|win_EMM=3 |draw_EMM=0 |loss_EMM=5 |gf_EMM=10 |ga_EMM=21
+|win_GRA=5 |draw_GRA=1 |loss_GRA=3 |gf_GRA=14 |ga_GRA=10
+|win_HEL=3 |draw_HEL=0 |loss_HEL=5 |gf_HEL=18 |ga_HEL=24
+|win_HER=7 |draw_HER=2 |loss_HER=0 |gf_HER=32 |ga_HER= 9
+|win_JAJ=5 |draw_JAJ=4 |loss_JAJ=0 |gf_JAJ=24 |ga_JAJ=13
+|win_JAZ=3 |draw_JAZ=1 |loss_JAZ=5 |gf_JAZ=16 |ga_JAZ=22
+|win_JPS=3 |draw_JPS=1 |loss_JPS=5 |gf_JPS=13 |ga_JPS=17
+|win_JUT=3 |draw_JUT=1 |loss_JUT=5 |gf_JUT=15 |ga_JUT=20
+|win_MVV=3 |draw_MVV=1 |loss_MVV=5 |gf_MVV=12 |ga_MVV=21
+|win_NAC=6 |draw_NAC=2 |loss_NAC=1 |gf_NAC=21 |ga_NAC= 8
+|win_RKC=4 |draw_RKC=3 |loss_RKC=2 |gf_RKC=19 |ga_RKC= 9
+|win_RJC=5 |draw_RJC=0 |loss_RJC=4 |gf_RJC=15 |ga_RJC=14
+|win_TOP=4 |draw_TOP=2 |loss_TOP=3 |gf_TOP=12 |ga_TOP=10
+|win_VIT=2 |draw_VIT=1 |loss_VIT=6 |gf_VIT=10 |ga_VIT=14
+|win_VOL=3 |draw_VOL=1 |loss_VOL=4 |gf_VOL=14 |ga_VOL=16
+|win_VVV=3 |draw_VVV=2 |loss_VVV=4 |gf_VVV=17 |ga_VVV=22
 
 <!--Namen van de teams (wikilinks in de tabel)-->
 |name_ALM=[[Almere City FC]]
@@ -485,8 +486,8 @@ Dit seizoen is het negende seizoen waarbij de [[Kampioensschild|gouden/bronzen k
 |name_VVV=[[VVV-Venlo]]
 
 <!--Opmerkingen en noten-->
-<!--|note_=HER-->
-|note_HER=Periodekampioen
+|note_HER=Winnaar eerste (speelronde 1-10) en tweede periodetitel (speelronde 11-19) met play-offticket
+|note_NAC=Doorgeschoven play-offticket periode 2
 |note_JAJ=Uitgesloten van promotie of deelname aan de play-offs
 |note_JAZ=JAJ
 |note_JPS=JAJ
@@ -560,8 +561,8 @@ Dit seizoen is het negende seizoen waarbij de [[Kampioensschild|gouden/bronzen k
 |name_VVV=[[VVV-Venlo]]
 
 <!--Opmerkingen en noten-->
-<!--|note_=HER-->
-|note_HER=Periodekampioen
+|note_HER=Winnaar eerste (speelronde 1-10) en tweede periodetitel (speelronde 11-19) met play-offticket
+|note_NAC=Doorgeschoven play-offticket periode 2
 |note_JAJ=Uitgesloten van promotie of deelname aan de play-offs
 |note_JAZ=JAJ
 |note_JPS=JAJ
@@ -634,8 +635,8 @@ Dit seizoen is het negende seizoen waarbij de [[Kampioensschild|gouden/bronzen k
 |name_VVV=[[VVV-Venlo]]
 
 <!--Opmerkingen en noten-->
-<!--|note_=HER-->
-|note_HER=Periodekampioen
+|note_HER=Winnaar eerste (speelronde 1-10) en tweede periodetitel (speelronde 11-19) met play-offticket
+|note_NAC=Doorgeschoven play-offticket periode 2
 |note_JAJ=Uitgesloten van promotie of deelname aan de play-offs
 |note_JAZ=JAJ
 |note_JPS=JAJ
@@ -661,7 +662,7 @@ In de play-offs om promotie/degradatie wordt door zeven ploegen gespeeld om een 
 Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelronde 10, 19, 28 en 38 kan het team met het hoogste aantal punten een periodetitel behalen.
 
 * Periode 1: [[Heracles Almelo]]
-* Periode 2:
+* Periode 2: [[Heracles Almelo]] (Het play-offticket werd doorgeschoven naar [[NAC Breda]], omdat Heracles Almelo het al in de eerste periode heeft behaald)
 * Periode 3:
 * Periode 4:
 
@@ -673,7 +674,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | labelnowrap = y
 | bron = [https://www.transfermarkt.nl/keuken-kampioen-divisie/spieltagtabelle/wettbewerb/NL2/saison_id/2026 transfermarkt.nl]
 
-| update = {{datum|29-11-2026}}
+| update = {{datum|11-12-2026}}
 
 <!-- Teamlijst, geen positiewisselingen -->
 | team1  = ALM
@@ -720,26 +721,26 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | name_VVV = [[VVV-Venlo]]
 
 <!-- Positieverloop per speelronde -->
-| pos_ALM = 8PO / 4PO / 4PO / 3PO / 4PO / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 4PO / 3PO / 3PO / 2ERE / 2ERE / / / / / / / / / / / / / / / / / / / / / /
+| pos_ALM = 8PO / 4PO / 4PO / 3PO / 4PO / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 2ERE / 4PO / 3PO / 3PO / 2ERE / 2ERE / 3PO / 4PO / 3PO / / / / / / / / / / / / / / / / / / /
 | pos_DBO = 10 / 15 / 9PO / 12 / 15 / 16 / 15 / 16 / 16 / 14 / 12 / 13 / 8PO / 9 / 11 / 9 / / / / / / / / / / / / / / / / / / / / / /
 | pos_DOR = 3ERE / 6PO / 10 / 13 / 17 / 18 / 19 / 17 / 18 / 19 / 18 / 18 / 19 / 18 / 19 / 20 / / / / / / / / / / / / / / / / / / / / / /
 | pos_EIN = 6PO / 10 / 15 / 17 / 16 / 13 / 11 / 13 / 13 / 15 / 15 / 17 / 18 / 20 / 17 / 17 / / / / / / / / / / / / / / / / / / / / / /
 | pos_EMM = 7PO / 1CH / 2ERE / 5PO / 3PO / 5PO / 8PO / 6PO / 4PO / 4PO / 4PO / 3PO / 5PO / 6PO / 6PO / 6PO / / / / / / / / / / / / / / / / / / / / / /
-| pos_GRA = 9PO / 17 / 17 / 19 / 19 / 19 / 20 / 18 / 19 / 16 / 17 / 16 / 14 / 11 / 14 / 11 / / / / / / / / / / / / / / / / / / / / / /
+| pos_GRA = 9PO / 17 / 17 / 19 / 19 / 19 / 20 / 18 / 19 / 16 / 17 / 16 / 14 / 11 / 14 / 11 / / 11 / / / / / / / / / / / / / / / / / / / /
 | pos_HEL = 12 / 16 / 16 / 18 / 14 / 11 / 14 / 14 / 14 / 17 / 19 / 19 / 17 / 17 / 18 / 18 / / / / / / / / / / / / / / / / / / / / / /
-| pos_HER = 1CH / 2ERE / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / / / / / / / / / / / / / / / / / / /
-| pos_JAJ = 16 / 18 / 18 / 15 / 13 / 15 / 16 / 15 / 17 / 18 / 16 / 15 / 16 / 15 / 12 / 10 / / / / / / / / / / / / / / / / / / / / / /
+| pos_HER = 1CH / 2ERE / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / 1CH / / / / / / / / / / / / / / / /
+| pos_JAJ = 16 / 18 / 18 / 15 / 13 / 15 / 16 / 15 / 17 / 18 / 16 / 15 / 16 / 15 / 12 / 10 / / 10 / / / / / / / / / / / / / / / / / / / /
 | pos_JAZ = 19TD / 8 / 13 / 14 / 12 / 14 / 12 / 10 / 10 / 11 / 11 / 8 / 10 / 13 / 15 / 13 / / / / / / / / / / / / / / / / / / / / / /
 | pos_JPS = 2 / 12 / 7 / 8 / 6 / 9 / 10 / 12 / 12 / 12 / 13 / 12 / 13 / 14 / 10 / 15 / / / / / / / / / / / / / / / / / / / / / /
-| pos_JUT = 17 / 19TD / 20TD / 20TD / 20TD / 17TD / 18TD / 20TD / 20TD / 20TD / 20TD / 20TD / 20TD / 19TD / 20TD / 19TD / / / / / / / / / / / / / / / / / / / / / /
+| pos_JUT = 17 / 19TD / 20TD / 20TD / 20TD / 17TD / 18TD / 20TD / 20TD / 20TD / 20TD / 20TD / 20TD / 19TD / 20TD / 19TD / / 20TD / 20TD / / / / / / / / / / / / / / / / / / /
 | pos_MVV = 4PO / 3PO / 3PO / 2ERE / 2ERE / 3PO / 6PO / 3PO / 5PO / 7PO / 9 / 10 / 11 / 8PO / 7PO / 7PO / / / / / / / / / / / / / / / / / / / / / /
-| pos_NAC = 5PO / 13 / 8PO / 9PO / 10 / 12 / 9 / 9 / 9 / 5PO / 5PO / 6PO / 6PO / 4PO / 4PO / 3PO / / / / / / / / / / / / / / / / / / / / / /
+| pos_NAC = 5PO / 13 / 8PO / 9PO / 10 / 12 / 9 / 9 / 9 / 5PO / 5PO / 6PO / 6PO / 4PO / 4PO / 3PO / 2ERE / 2ERE / 2ERE / / / / / / / / / / / / / / / / / / /
 | pos_RKC = 11 / 14 / 14 / 11 / 9PO / 7PO / 4PO / 7PO / 7PO / 9 / 10 / 11 / 12 / 12 / 9 / 12 / / / / / / / / / / / / / / / / / / / / / /
 | pos_RJC = 20 / 11 / 6PO / 7PO / 8PO / 6PO / 7PO / 5PO / 6PO / 6PO / 6PO / 5PO / 4PO / 5PO / 5PO / 5PO / / / / / / / / / / / / / / / / / / / / / /
 | pos_TOP = 18 / 20 / 19 / 16 / 18 / 20 / 17 / 19 / 15 / 13 / 14 / 14 / 15 / 16 / 16 / 14 / / / / / / / / / / / / / / / / / / / / / /
 | pos_VIT = 13 / 5PO / 11 / 6PO / 5PO / 8PO / 5PO / 8PO / 8PO / 10 / 7PO / 9PO / 9 / 10 / 13 / 16 / / / / / / / / / / / / / / / / / / / / / /
 | pos_VOL = 15 / 7PO / 12 / 10 / 11 / 10 / 13 / 11 / 11 / 8PO / 8PO / 7PO / 7PO / 7PO / 8PO / 8PO / / / / / / / / / / / / / / / / / / / / / /
-| pos_VVV = 14 / 9PO / 5PO / 4PO / 7PO / 4PO / 3PO / 4PO / 3PO / 3PO / 3PO / 2ERE / 2ERE / 2ERE / 3PO / 4PO / / / / / / / / / / / / / / / / / / / / / /
+| pos_VVV = 14 / 9PO / 5PO / 4PO / 7PO / 4PO / 3PO / 4PO / 3PO / 3PO / 3PO / 2ERE / 2ERE / 2ERE / 3PO / 4PO / 4PO / 3PO / 4PO / / / / / / / / / / / / / / / / / / /
 
 <!-- Kwalificatie voor promotie informatie -->
 <!-- | kleur_BO = #EEE8AA
@@ -759,7 +760,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 }}</div>
 
 === Topscorers ===
-{{small|Bijgewerkt t/m {{datum|29-11-2026}}}}
+{{small|Bijgewerkt t/m {{datum|11-12-2026}}}}
 {| cellspacing="0" cellpadding="3" style="background: #F9F9F9; font-size: 90%; text-align: right; border: 1px solid #AAA;"
 ! style="width: 20px;" | {{afkorting|Pos.|Positie}}
 ! style="width: 180px; text-align: left;" | Speler
@@ -769,57 +770,67 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | 1.
 | style="text-align: left;" | {{FR-VLAG}} [[Jean-Paul N'Djoli]]
 | style="text-align: left;" | [[Heracles Almelo]]
-| 14
+| 16
 |-
-|
+| 2.
 | style="text-align: left;" | {{NL-VLAG}} [[Henk Veerman]]
 | style="text-align: left;" | [[FC Volendam]]
-| 14
+| 15
 |-
 | 3.
-| style="text-align: left;" | {{NL-VLAG}} [[Tristan van Gilst]]
-| style="text-align: left;" | [[Heracles Almelo]]
-| 12
-|-
-| 4.
-| style="text-align: left;" | {{SE-VLAG}} [[Jack Cooper-Love]]
-| style="text-align: left;" | [[FC Emmen]]
-| 11
-|-
-|
 | style="text-align: left;" | {{NL-VLAG}} [[Ferdy Druijf]]
 | style="text-align: left;" | [[Almere City FC]]
-| 11
+| 13
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Tristan van Gilst]]
+| style="text-align: left;" | [[Heracles Almelo]]
+| 13
+|-
+| 5.
+| style="text-align: left;" | {{SE-VLAG}} [[Jack Cooper-Love]]
+| style="text-align: left;" | [[FC Emmen]]
+| 12
 |-
 | 6.
 | style="text-align: left;" | {{NL-VLAG}} [[Naoufal Bannis]]
 | style="text-align: left;" | [[SBV Vitesse|Vitesse]]
-| 10
+| 11
 |-
 |
 | style="text-align: left;" | {{NL-VLAG}} [[Anthony van den Hurk]]
 | style="text-align: left;" | [[Roda JC Kerkrade]]
-| 10
+| 11
 |-
 |
 | style="text-align: left;" | {{NL-VLAG}} [[Emre Ünüvar]]
 | style="text-align: left;" | [[Jong Ajax]]
-| 10
+| 11
 |-
 | 9.
+| style="text-align: left;" | {{FR-VLAG}} [[Moussa Soumano]]
+| style="text-align: left;" | [[NAC Breda]]
+| 10
+|-
+| 10.
 | style="text-align: left;" | {{CA-VLAG}} [[Charles-Andreas Brym]]
 | style="text-align: left;" | [[NAC Breda]]
 | 9
 |-
 |
-| style="text-align: left;" | {{FR-VLAG}} [[Moussa Soumano]]
-| style="text-align: left;" | [[NAC Breda]]
+| style="text-align: left;" | {{SE-VLAG}} [[Sebastian Karlsson Grach]]
+| style="text-align: left;" | [[FC Den Bosch]]
+| 9
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Freddy Quispel]]
+| style="text-align: left;" | [[FC Emmen]]
 | 9
 |}
 {{small|Bron: [https://nos.nl/sport/voetbal/uitslagen/eerste-divisie/statistieken nos.nl]}}
 
 === Assists ===
-{{small|Bijgewerkt t/m {{datum|29-11-2026}}}}
+{{small|Bijgewerkt t/m {{datum|11-12-2026}}}}
 {| cellspacing="0" cellpadding="3" style="background: #F9F9F9; font-size: 90%; text-align: right; border: 1px solid #AAA;"
 ! style="width: 20px;" | {{afkorting|Pos.|Positie}}
 ! style="width: 180px; text-align: left;" | Speler
@@ -827,21 +838,21 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 ! style="width: 20px;" | {{Assist}}
 |-
 | 1.
+| style="text-align: left;" | {{FR-VLAG}} [[Chafik Abbas]]
+| style="text-align: left;" | [[Heracles Almelo]]
+| 9
+|-
+|
 | style="text-align: left;" | {{NL-VLAG}} [[Lars de Blok]]
 | style="text-align: left;" | [[VVV-Venlo]]
 | 9
 |-
-| 2.
+| 3.
 | style="text-align: left;" | {{NL-VLAG}} [[Nick Doodeman]]
 | style="text-align: left;" | [[FC Volendam]]
 | 8
 |-
-| 3.
-| style="text-align: left;" | {{FR-VLAG}} [[Chafik Abbas]]
-| style="text-align: left;" | [[Heracles Almelo]]
-| 7
-|-
-|
+| 4.
 | style="text-align: left;" | {{NL-VLAG}} [[Guus Beaumont]]
 | style="text-align: left;" | [[FC Eindhoven]]
 | 7
@@ -856,30 +867,65 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | style="text-align: left;" | [[FC Den Bosch]]
 | 7
 |-
-| 7.
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Mohamed Nassoh]]
+| style="text-align: left;" | [[NAC Breda]]
+| 7
+|-
+| 8.
 | style="text-align: left;" | {{NL-VLAG}} [[Massien Ghaddari]]
 | style="text-align: left;" | [[Jong FC Utrecht]]
 | 6
 |-
-|
-| style="text-align: left;" | {{NL-VLAG}} [[Mohamed Nassoh]]
-| style="text-align: left;" | [[NAC Breda]]
-| 6
-|-
 | 9.
+| style="text-align: left;" | {{NL-VLAG}} [[Shuryjano Cornecion]]
+| style="text-align: left;" | [[Jong PSV]]
+| 5
+|-
+|
 | style="text-align: left;" | {{NL-VLAG}} [[Luca Everink]]
 | style="text-align: left;" | [[FC Emmen]]
+| 5
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Juan Familia-Castillo]]
+| style="text-align: left;" | [[RKC Waalwijk]]
+| 5
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Tristan van Gilst]]
+| style="text-align: left;" | [[Heracles Almelo]]
 | 5
 |-
 |
 | style="text-align: left;" | {{NL-VLAG}} [[Younes Jaber el Meftahi]]
 | style="text-align: left;" | [[FC Volendam]]
 | 5
+|-
+|
+| style="text-align: left;" | {{FR-VLAG}} [[Jean-Paul N'Djoli]]
+| style="text-align: left;" | [[Heracles Almelo]]
+| 5
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Julian Oerip]]
+| style="text-align: left;" | [[Jong AZ]]
+| 5
+|-
+|
+| style="text-align: left;" | {{MA-VLAG}} [[Ayoub Ouarghi]]
+| style="text-align: left;" | [[FC Dordrecht]]
+| 5
+|-
+|
+| style="text-align: left;" | {{NL-VLAG}} [[Sem Scheperman]]
+| style="text-align: left;" | [[Heracles Almelo]]
+| 5
 |}
 {{small|Bron: [https://nos.nl/sport/voetbal/uitslagen/eerste-divisie/statistieken nos.nl]}}
 
 === Aantal goals per speelronde ===
-{{small|Bijgewerkt t/m {{datum|29-11-2026}}}}
+{{small|Bijgewerkt t/m {{datum|11-12-2026}}}}
 {| Cellpadding="0" CellSpacing="1" style="font-size: 100%; border: 1px solid #A0A0A0; padding: 1px; text-align: center;"
 |- style="vertical-align: bottom;"
 | {{BalkVerticaal2|29/2|29|#C0FFC0}}
@@ -898,7 +944,9 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | {{BalkVerticaal2|27/2|27|#C0FFC0}}
 | {{BalkVerticaal2|41/2|41|#C0FFC0}}
 | {{BalkVerticaal2|31/2|31|#C0FFC0}}
-| {{BalkVerticaal2|24/2|24*|#C0FFC0}}
+| {{BalkVerticaal2|35/2|35*|#C0FFC0}}
+| {{BalkVerticaal2|34/2|34|#C0FFC0}}
+| {{BalkVerticaal2|39/2|39|#C0FFC0}}
 | {{BalkVerticaal2| | |#C0FFC0}}
 | {{BalkVerticaal2| | |#C0FFC0}}
 | {{BalkVerticaal2| | |#C0FFC0}}
@@ -918,9 +966,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | {{BalkVerticaal2| | |#C0FFC0}}
 | {{BalkVerticaal2| | |#C0FFC0}}
 | {{BalkVerticaal2| | |#C0FFC0}}
-| {{BalkVerticaal2| | |#C0FFC0}}
-| {{BalkVerticaal2| | |#C0FFC0}}
-| {{BalkVerticaal2|{{#expr: 587/(164/10) round 1}}/2|''{{formatnum:{{#expr: 587/(164/10) round 1}}}}''|#E2FEE2}}
+| {{BalkVerticaal2|{{#expr: 671/(188/10) round 1}}/2|''{{formatnum:{{#expr: 671/(188/10) round 1}}}}''|#E2FEE2}}
 |- style="font-size: 80%; text-align: center;"
 |1||2||3||4||5||6||7||8||9||10||11||12||13||14||15||16||17||18||19||20||21||22||23||24||25||26||27||28||29||30||31||32||33||34||35||36||37||38||gem.||
 |-
@@ -930,7 +976,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 {| Cellpadding="0" CellSpacing="0" style="font-size: 80%; border: 1px solid #AAAAAA; text-align: center; width: 250px;"
 |- style="background: #C0FFC0;"
 | [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
-| Totaal: 587 doelpunten
+| Totaal: 671 doelpunten
 |- style="background: #DCDCDC;"
 | colspan="2" | * Speelronde 17 is nog niet afgerond.
 |}
@@ -939,7 +985,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 {{small|Bron: [https://nos.nl/sport/voetbal/uitslagen/eerste-divisie/wedstrijden nos.nl]}}
 
 === Gele kaarten ===
-{{small|Bijgewerkt t/m {{datum|29-11-2026}}}}
+{{small|Bijgewerkt t/m {{datum|11-12-2026}}}}
 [[Bestand:Yellow card.svg|10px|Gele kaart]]
 {| Cellpadding="0" CellSpacing="1" style="font-size: 100%; border: 1px solid #A0A0A0; padding: 1px; text-align: center;"
 |- style="vertical-align: bottom;"
@@ -959,7 +1005,9 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | {{BalkVerticaal2|24/2|24|#FFFF00}}
 | {{BalkVerticaal2|31/2|31|#FFFF00}}
 | {{BalkVerticaal2|30/2|30|#FFFF00}}
-| {{BalkVerticaal2|13/2|13*|#FFFF00}}
+| {{BalkVerticaal2|28/2|28*|#FFFF00}}
+| {{BalkVerticaal2|35/2|35|#FFFF00}}
+| {{BalkVerticaal2|24/2|24|#FFFF00}}
 | {{BalkVerticaal2| | |#FFFF00}}
 | {{BalkVerticaal2| | |#FFFF00}}
 | {{BalkVerticaal2| | |#FFFF00}}
@@ -979,9 +1027,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | {{BalkVerticaal2| | |#FFFF00}}
 | {{BalkVerticaal2| | |#FFFF00}}
 | {{BalkVerticaal2| | |#FFFF00}}
-| {{BalkVerticaal2| | |#FFFF00}}
-| {{BalkVerticaal2| | |#FFFF00}}
-| {{BalkVerticaal2|{{#expr: 528/(164/10) round 1}}/2|''{{formatnum:{{#expr: 528/(164/10) round 1}}}}''|#FFFF99}}
+| {{BalkVerticaal2|{{#expr: 602/(188/10) round 1}}/2|''{{formatnum:{{#expr: 602/(188/10) round 1}}}}''|#FFFF99}}
 |- style="font-size: 80%; text-align: center;"
 |1||2||3||4||5||6||7||8||9||10||11||12||13||14||15||16||17||18||19||20||21||22||23||24||25||26||27||28||29||30||31||32||33||34||35||36||37||38||gem.||
 |-
@@ -991,7 +1037,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 {| Cellpadding="0" CellSpacing="0" style="font-size: 80%; border: 1px solid #AAAAAA; text-align: center; width: 250px;"
 |- style="background: #FFFF00;"
 | [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
-| Totaal: 528 gele kaarten
+| Totaal: 602 gele kaarten
 |- style="background: #DCDCDC;"
 | colspan="2" | * Speelronde 17 is nog niet afgerond.
 |}
@@ -1001,7 +1047,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 
 === Rode kaarten ===
 <!--Bij 0 rode kaarten in een speelronde, geen 0 invullen in de 2e kolom. Hierdoor valt in de grafiek de 0 en 1 beter op-->
-{{small|Bijgewerkt t/m {{datum|29-11-2026}}}}
+{{small|Bijgewerkt t/m {{datum|11-12-2026}}}}
 [[Bestand:Yellow-red card.svg|15px|Twee gele kaarten in 1 wedstrijd aan dezelfde speler]] / [[Bestand:Red card.svg|10px|Rode kaart]]
 {| Cellpadding="0" CellSpacing="1" style="font-size: 100%; border: 1px solid #A0A0A0; padding: 1px; text-align: center;"
 |- style="vertical-align: bottom;"
@@ -1021,7 +1067,9 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | {{BalkVerticaal2|2|2|#FF0000}}
 | {{BalkVerticaal2| | |#FF0000}}
 | {{BalkVerticaal2| | |#FF0000}}
-| {{BalkVerticaal2|1|1*|#FF0000}}
+| {{BalkVerticaal2|4|4*|#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
+| {{BalkVerticaal2|1|1|#FF0000}}
 | {{BalkVerticaal2| | |#FF0000}}
 | {{BalkVerticaal2| | |#FF0000}}
 | {{BalkVerticaal2| | |#FF0000}}
@@ -1041,9 +1089,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | {{BalkVerticaal2| | |#FF0000}}
 | {{BalkVerticaal2| | |#FF0000}}
 | {{BalkVerticaal2| | |#FF0000}}
-| {{BalkVerticaal2| | |#FF0000}}
-| {{BalkVerticaal2| | |#FF0000}}
-| {{BalkVerticaal2|{{#expr: 20/(164/10) round 1}}|''{{formatnum:{{#expr: 20/(164/10) round 1}}}}''|#FF7A7A}}
+| {{BalkVerticaal2|{{#expr: 25/(188/10) round 1}}|''{{formatnum:{{#expr: 25/(188/10) round 1}}}}''|#FF7A7A}}
 |- style="font-size: 80%; text-align: center;"
 |1||2||3||4||5||6||7||8||9||10||11||12||13||14||15||16||17||18||19||20||21||22||23||24||25||26||27||28||29||30||31||32||33||34||35||36||37||38||gem.||
 |-
@@ -1053,9 +1099,9 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 {| Cellpadding="0" CellSpacing="0" style="font-size: 80%; border: 1px solid #AAAAAA; text-align: center; width: 250px;"
 |- style="background: #FF0000;"
 | [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
-| Totaal: 20 rode kaarten
+| Totaal: 25 rode kaarten
 |-
-| colspan="2" | Waarvan 7× [[Bestand:Yellow-red card.svg|15px|Twee gele kaarten in 1 wedstrijd aan dezelfde speler]]
+| colspan="2" | Waarvan 11× [[Bestand:Yellow-red card.svg|15px|Twee gele kaarten in 1 wedstrijd aan dezelfde speler]]
 |- style="background: #DCDCDC;"
 | colspan="2" | * Speelronde 17 is nog niet afgerond.
 |}
@@ -1068,7 +1114,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 {{#invoke:Sports results|main|matches_style=FBR
 |source=[https://nos.nl/sport/voetbal/uitslagen/eerste-divisie/wedstrijden nos.nl], [https://keukenkampioendivisie.nl/programma keukenkampioendivisie.nl] en [https://www.flashscore.nl/voetbal/nederland/keuken-kampioen-divisie-2026-2027/uitslagen/ flashscore.nl]
 |solid_cell=grey
-|update={{datum|08-12-2026}}
+|update={{datum|11-12-2026}}
 
 |team_order=ALM, DBO, DOR, EIN, EMM, GRA, HEL, HER, JAJ, JAZ, JPS, JUT, MVV, NAC, RKC, RJC, TOP, VIT, VOL, VVV
 
@@ -1091,7 +1137,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | match_ALM_TOP = 
 | match_ALM_VIT = 
 | match_ALM_VOL = 1–0
-| match_ALM_VVV = 
+| match_ALM_VVV = 6–2
 
 | name_DBO = [[FC Den Bosch]]
 | match_DBO_ALM = 1–1
@@ -1166,7 +1212,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | match_EMM_HER = 
 | match_EMM_JAJ = 
 | match_EMM_JAZ = 3–1
-| match_EMM_JPS = 
+| match_EMM_JPS = 4–1
 | match_EMM_JUT = 
 | match_EMM_MVV = 0–2
 | match_EMM_NAC = 
@@ -1180,7 +1226,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | name_GRA = [[De Graafschap (voetbalclub)|De Graafschap]]
 | match_GRA_ALM = 1–4
 | match_GRA_DBO = 1–0
-| match_GRA_DOR = 
+| match_GRA_DOR = 2–0
 | match_GRA_EIN = 
 | match_GRA_EMM = 
 | match_GRA_HEL = 
@@ -1237,7 +1283,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | match_HER_RJC = 5–1
 | match_HER_TOP = 2–0
 | match_HER_VIT = 2–0
-| match_HER_VOL = 
+| match_HER_VOL = 4–0
 | match_HER_VVV = 
 
 | name_JAJ = [[Jong Ajax]]
@@ -1252,7 +1298,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | match_JAJ_JAZ = 3–0
 | match_JAJ_JPS = 
 | match_JAJ_JUT = 
-| match_JAJ_MVV = 
+| match_JAJ_MVV = 4–1
 | match_JAJ_NAC = 
 | match_JAJ_RKC = 0–2
 | match_JAJ_RJC = 0–0
@@ -1274,7 +1320,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | match_JAZ_JPS = 
 | match_JAZ_JUT = 2–1
 | match_JAZ_MVV = 1–2
-| match_JAZ_NAC = 
+| match_JAZ_NAC = 1–2
 | match_JAZ_RKC = 
 | match_JAZ_RJC = 
 | match_JAZ_TOP = 1–0
@@ -1317,7 +1363,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | match_JUT_JPS = 
 | match_JUT_MVV = 
 | match_JUT_NAC = 
-| match_JUT_RKC = 
+| match_JUT_RKC = 1–2
 | match_JUT_RJC = 1–2
 | match_JUT_TOP = 
 | match_JUT_VIT = 1–3
@@ -1389,7 +1435,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 
 | name_RJC = [[Roda JC Kerkrade]]
 | match_RJC_ALM = 
-| match_RJC_DBO = 
+| match_RJC_DBO = 3–0
 | match_RJC_DOR = 
 | match_RJC_EIN = 
 | match_RJC_EMM = 
@@ -1436,7 +1482,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | match_VIT_EIN = 
 | match_VIT_EMM = 0–2
 | match_VIT_GRA = 0–1
-| match_VIT_HEL = 
+| match_VIT_HEL = 4–0
 | match_VIT_HER = 
 | match_VIT_JAJ = 
 | match_VIT_JAZ = 0–3
@@ -1502,7 +1548,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 }}</div>
 
 === Toeschouwersaantallen ===
-{{small|Bijgewerkt t/m {{datum|29-11-2026}}}}
+{{small|Bijgewerkt t/m {{datum|11-12-2026}}}}
 <div style="overflow-x: auto; white-space: nowrap;">
 {| class="wikitable sortable" style="font-size: 90%; text-align: center;"
 ! rowspan="2" | Thuis ╲ Uit
@@ -1556,53 +1602,53 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 ! style="border-top: none;" data-sort-type="number" |
 ! style="border-top: none;" data-sort-type="number" |
 |-
-| style="text-align: right;" | '''[[Almere City FC]]''' || style="background: #C0C0C0;" | || - || - || 3.412 || - || - || 3.157 || 4.494 || 3.850 || - || 3.040 || - || - || 4.164 || - || 3.475 || - || - || 4.383 || - || style="background: #CCCCCC;" | 29.975 || style="background: #CCCCCC;" | 3.747 || style="background: #CCCCCC;" | 4.494 || style="background: #CCCCCC;" | 3.040
+| style="text-align: right;" | '''[[Almere City FC]]''' || style="background: #C0C0C0;" | || - || - || 3.412 || - || - || 3.157 || 4.494 || 3.850 || - || 3.040 || - || - || 4.164 || - || 3.475 || - || - || 4.383 || 3.281 || style="background: #CCCCCC;" | 33.256 || style="background: #CCCCCC;" | 3.695 || style="background: #CCCCCC;" | 4.494 || style="background: #CCCCCC;" | 3.040
 |-
-| style="text-align: right;" | '''[[FC Den Bosch]]''' || 5.584 || style="background: #C0C0C0;" | || 5.200 || 4.771 || - || - || 5.174 || - || - || - || - || 5.833 || 5.262 || - || - || - || 5.702 || 4.873 || - || 5.480 || style="background: #CCCCCC;" | 47.879 || style="background: #CCCCCC;" | 5.320 || style="background: #CCCCCC;" | 5.833 || style="background: #CCCCCC;" | 4.771
+| style="text-align: right;" | '''[[FC Den Bosch]]''' || 5.584 || style="background: #C0C0C0;" | || 5.200 || 4.771 || - || - || 5.174 || - || 5.150 || - || - || 5.833 || 5.262 || - || - || - || 5.702 || 4.873 || - || 5.480 || style="background: #CCCCCC;" | 53.029 || style="background: #CCCCCC;" | 5.303 || style="background: #CCCCCC;" | 5.833 || style="background: #CCCCCC;" | 4.771
 |-
-| style="text-align: right;" | '''[[FC Dordrecht]]''' || 2.300 || - || style="background: #C0C0C0;" | || - || 2.060 || - || - || 2.006 || 2.400 || 1.740 || - || - || - || 3.400 || - || 2.603 || - || - || - || 2.500 || style="background: #CCCCCC;" | 19.009 || style="background: #CCCCCC;" | 2.376 || style="background: #CCCCCC;" | 3.400 || style="background: #CCCCCC;" | 1.740
+| style="text-align: right;" | '''[[FC Dordrecht]]''' || 2.300 || - || style="background: #C0C0C0;" | || - || 2.060 || - || - || 2.006 || 2.400 || 1.740 || - || - || - || 3.400 || - || 2.603 || - || 2.200 || - || 2.500 || style="background: #CCCCCC;" | 21.209 || style="background: #CCCCCC;" | 2.357 || style="background: #CCCCCC;" | 3.400 || style="background: #CCCCCC;" | 1.740
 |-
-| style="text-align: right;" | '''[[FC Eindhoven]]''' || - || - || 2.053 || style="background: #C0C0C0;" | || 2.275 || 2.742 || - || 2.790 || 2.711 || - || 2.802 || - || 2.533 || - || 2.312 || - || - || 2.935 || - || - || style="background: #CCCCCC;" | 23.153 || style="background: #CCCCCC;" | 2.573 || style="background: #CCCCCC;" | 2.935 || style="background: #CCCCCC;" | 2.053
+| style="text-align: right;" | '''[[FC Eindhoven]]''' || - || - || 2.053 || style="background: #C0C0C0;" | || 2.275 || 2.742 || - || 2.790 || 2.711 || - || 2.802 || - || 2.533 || - || 2.312 || 2.734 || - || 2.935 || - || - || style="background: #CCCCCC;" | 25.887 || style="background: #CCCCCC;" | 2.589 || style="background: #CCCCCC;" | 2.935 || style="background: #CCCCCC;" | 2.053
 |-
-| style="text-align: right;" | '''[[FC Emmen]]''' || 6.769 || 6.829 || - || - || style="background: #C0C0C0;" | || 7.136 || - || - || - || 5.962 || - || - || 6.177 || - || - || 6.566 || 6.263 || - || 6.684 || - || style="background: #CCCCCC;" | 52.386 || style="background: #CCCCCC;" | 6.548 || style="background: #CCCCCC;" | 7.136 || style="background: #CCCCCC;" | 5.962
+| style="text-align: right;" | '''[[FC Emmen]]''' || 6.769 || 6.829 || - || - || style="background: #C0C0C0;" | || 7.136 || - || - || - || 5.962 || 5.748 || - || 6.177 || - || - || 6.566 || 6.263 || - || 6.684 || - || style="background: #CCCCCC;" | 58.134 || style="background: #CCCCCC;" | 6.459 || style="background: #CCCCCC;" | 7.136 || style="background: #CCCCCC;" | 5.748
 |-
-| style="text-align: right;" | '''[[De Graafschap (voetbalclub)|De Graafschap]]''' || 9.720 || 10.459 || - || - || - || style="background: #C0C0C0;" | || - || - || - || 9.743 || - || 10.618 || 9.450 || 10.406 || 10.451 || - || 10.367 || - || - || - || style="background: #CCCCCC;" | 81.214 || style="background: #CCCCCC;" | 10.152 || style="background: #CCCCCC;" | 10.618 || style="background: #CCCCCC;" | 9.450
+| style="text-align: right;" | '''[[De Graafschap (voetbalclub)|De Graafschap]]''' || 9.720 || 10.459 || 9.445 || - || - || style="background: #C0C0C0;" | || - || - || - || 9.743 || - || 10.618 || 9.450 || 10.406 || 10.451 || - || 10.367 || - || - || - || style="background: #CCCCCC;" | 90.659 || style="background: #CCCCCC;" | 10.073 || style="background: #CCCCCC;" | 10.618 || style="background: #CCCCCC;" | 9.445
 |-
-| style="text-align: right;" | '''[[Helmond Sport]]''' || - || - || 1.648 || 3.067 || - || 1.782 || style="background: #C0C0C0;" | || 2.623 || - || - || 1.877 || - || - || 2.944 || 2.154 || - || - || - || 2.054 || 2.057 || style="background: #CCCCCC;" | 20.206 || style="background: #CCCCCC;" | 2.245 || style="background: #CCCCCC;" | 3.067 || style="background: #CCCCCC;" | 1.648
+| style="text-align: right;" | '''[[Helmond Sport]]''' || - || - || 1.648 || 3.067 || - || 1.782 || style="background: #C0C0C0;" | || 2.623 || - || - || 1.877 || 1.748 || - || 2.944 || 2.154 || - || - || - || 2.054 || 2.057 || style="background: #CCCCCC;" | 21.954 || style="background: #CCCCCC;" | 2.195 || style="background: #CCCCCC;" | 3.067 || style="background: #CCCCCC;" | 1.648
 |-
-| style="text-align: right;" | '''[[Heracles Almelo]]''' || - || 10.747 || - || - || - || 10.140 || - || style="background: #C0C0C0;" | || - || 9.762 || 9.878 || - || - || - || 10.774 || 11.123 || 9.764 || 11.770 || - || - || style="background: #CCCCCC;" | 83.958 || style="background: #CCCCCC;" | 10.495 || style="background: #CCCCCC;" | 11.770 || style="background: #CCCCCC;" | 9.762
+| style="text-align: right;" | '''[[Heracles Almelo]]''' || - || 10.747 || - || - || 10.058 || 10.140 || - || style="background: #C0C0C0;" | || - || 9.762 || 9.878 || - || - || - || 10.774 || 11.123 || 9.764 || 11.770 || - || - || style="background: #CCCCCC;" | 94.016 || style="background: #CCCCCC;" | 10.446 || style="background: #CCCCCC;" | 11.770 || style="background: #CCCCCC;" | 9.762
 |-
-| style="text-align: right;" | '''[[Jong Ajax]]''' || - || - || - || - || 1.107 || 1.147 || 814 || 1.135 || style="background: #C0C0C0;" | || 1.098 || - || - || - || - || 1.263 || 1.075 || - || 1.158 || - || 1.060 || style="background: #CCCCCC;" | 9.857 || style="background: #CCCCCC;" | 1.095 || style="background: #CCCCCC;" | 1.263 || style="background: #CCCCCC;" | 814
+| style="text-align: right;" | '''[[Jong Ajax]]''' || - || - || - || - || 1.107 || 1.147 || 814 || 1.135 || style="background: #C0C0C0;" | || 1.098 || - || - || 885 || - || 1.263 || 1.075 || - || 1.158 || - || 1.060 || style="background: #CCCCCC;" | 10.742 || style="background: #CCCCCC;" | 1.074 || style="background: #CCCCCC;" | 1.263 || style="background: #CCCCCC;" | 814
 |-
-| style="text-align: right;" | '''[[Jong AZ]]''' || 819 || 303 || - || 650 || - || - || 266 || - || - || style="background: #C0C0C0;" | || - || 457 || 610 || - || - || - || - || - || 730 || - || style="background: #CCCCCC;" | 3.835 || style="background: #CCCCCC;" | 548 || style="background: #CCCCCC;" | 819 || style="background: #CCCCCC;" | 266
+| style="text-align: right;" | '''[[Jong AZ]]''' || 819 || 303 || - || 650 || - || - || 266 || - || - || style="background: #C0C0C0;" | || - || 457 || 610 || 577 || - || - || 418 || - || 730 || - || style="background: #CCCCCC;" | 4.830 || style="background: #CCCCCC;" | 537 || style="background: #CCCCCC;" | 819 || style="background: #CCCCCC;" | 266
 |-
-| style="text-align: right;" | '''[[Jong PSV]]''' || - || 956 || 1.128 || - || - || - || - || - || 1.251 || 620 || style="background: #C0C0C0;" | || 292 || - || 1.297 || - || - || 630 || - || 835 || - || style="background: #CCCCCC;" | 7.009 || style="background: #CCCCCC;" | 876 || style="background: #CCCCCC;" | 1.297 || style="background: #CCCCCC;" | 292
+| style="text-align: right;" | '''[[Jong PSV]]''' || - || 956 || 1.128 || - || - || 408 || - || - || 1.251 || 620 || style="background: #C0C0C0;" | || 292 || - || 1.297 || - || - || 630 || - || 835 || - || style="background: #CCCCCC;" | 7.417 || style="background: #CCCCCC;" | 824 || style="background: #CCCCCC;" | 1.297 || style="background: #CCCCCC;" | 292
 |-
-| style="text-align: right;" | '''[[Jong FC Utrecht]]''' || - || - || 512 || 362 || style="background: #FFBBBB;" | 242 || - || - || 861 || 438 || - || - || style="background: #C0C0C0;" | || - || - || - || 522 || - || 1.046 || - || 624 || style="background: #CCCCCC;" | 4.607 || style="background: #CCCCCC;" | 576 || style="background: #CCCCCC;" | 1.046 || style="background: #CCCCCC;" | 242
+| style="text-align: right;" | '''[[Jong FC Utrecht]]''' || 302 || - || 512 || 362 || style="background: #FFBBBB;" | 242 || - || - || 861 || 438 || - || - || style="background: #C0C0C0;" | || - || - || - || 522 || - || 1.046 || - || 624 || style="background: #CCCCCC;" | 4.909 || style="background: #CCCCCC;" | 545 || style="background: #CCCCCC;" | 1.046 || style="background: #CCCCCC;" | 242
 |-
-| style="text-align: right;" | '''[[MVV Maastricht]]''' || 5.616 || - || - || - || - || - || 4.524 || 4.632 || - || - || 2.987 || 3.800 || style="background: #C0C0C0;" | || - || - || 8.006 || - || 3.878 || 4.800 || 4.616 || style="background: #CCCCCC;" | 42.859 || style="background: #CCCCCC;" | 4.762 || style="background: #CCCCCC;" | 8.006 || style="background: #CCCCCC;" | 2.987
+| style="text-align: right;" | '''[[MVV Maastricht]]''' || 5.616 || - || 3.446 || - || - || - || 4.524 || 4.632 || - || - || 2.987 || 3.800 || style="background: #C0C0C0;" | || - || - || 8.006 || - || 3.878 || 4.800 || 4.616 || style="background: #CCCCCC;" | 46.305 || style="background: #CCCCCC;" | 4.631 || style="background: #CCCCCC;" | 8.006 || style="background: #CCCCCC;" | 2.987
 |-
-| style="text-align: right;" | '''[[NAC Breda]]''' || - || 19.348 || - || 19.212 || 19.712 || - || - || style="background: #BBF3BB;" | 19.782 || 19.234 || - || - || 19.380 || 19.190 || style="background: #C0C0C0;" | || - || - || - || - || - || 19.230 || style="background: #CCCCCC;" | 155.088 || style="background: #CCCCCC;" | 19.386 || style="background: #CCCCCC;" | 19.782 || style="background: #CCCCCC;" | 19.190
+| style="text-align: right;" | '''[[NAC Breda]]''' || - || 19.348 || - || 19.212 || 19.712 || - || - || 19.782 || 19.234 || - || - || 19.380 || 19.190 || style="background: #C0C0C0;" | || - || - || - || - || style="background: #BBF3BB;" | 19.789 || 19.230 || style="background: #CCCCCC;" | 174.877 || style="background: #CCCCCC;" | 19.431 || style="background: #CCCCCC;" | 19.789 || style="background: #CCCCCC;" | 19.190
 |-
-| style="text-align: right;" | '''[[RKC Waalwijk]]''' || 5.600 || 6.800 || 2.473 || - || 4.300 || - || - || - || - || - || 3.592 || - || 4.871 || 6.563 || style="background: #C0C0C0;" | || - || - || - || 5.800 || - || style="background: #CCCCCC;" | 39.999 || style="background: #CCCCCC;" | 5.000 || style="background: #CCCCCC;" | 6.800 || style="background: #CCCCCC;" | 2.473
+| style="text-align: right;" | '''[[RKC Waalwijk]]''' || 5.600 || 6.800 || 2.473 || - || 4.300 || - || - || - || - || 5.200 || 3.592 || - || 4.871 || 6.563 || style="background: #C0C0C0;" | || - || - || - || 5.800 || - || style="background: #CCCCCC;" | 45.199 || style="background: #CCCCCC;" | 5.022 || style="background: #CCCCCC;" | 6.800 || style="background: #CCCCCC;" | 2.473
 |-
-| style="text-align: right;" | '''[[Roda JC Kerkrade]]''' || - || - || - || - || - || - || 7.078 || - || - || 6.407 || 6.219 || - || - || 7.324 || 7.481 || style="background: #C0C0C0;" | || - || 10.045 || 7.152 || - || style="background: #CCCCCC;" | 51.706 || style="background: #CCCCCC;" | 7.387 || style="background: #CCCCCC;" | 10.045 || style="background: #CCCCCC;" | 6.219
+| style="text-align: right;" | '''[[Roda JC Kerkrade]]''' || - || 6.931 || - || - || - || 6.061 || 7.078 || - || - || 6.407 || 6.219 || - || - || 7.324 || 7.481 || style="background: #C0C0C0;" | || - || 10.045 || 7.152 || - || style="background: #CCCCCC;" | 64.698 || style="background: #CCCCCC;" | 7.189 || style="background: #CCCCCC;" | 10.045 || style="background: #CCCCCC;" | 6.061
 |-
-| style="text-align: right;" | '''[[TOP Oss]]''' || - || - || 2.110 || - || - || - || 1.936 || - || 2.242 || - || - || 1.642 || 2.506 || 2.715 || 2.329 || 2.296 || style="background: #C0C0C0;" | || - || - || - || style="background: #CCCCCC;" | 17.776 || style="background: #CCCCCC;" | 2.222 || style="background: #CCCCCC;" | 2.715 || style="background: #CCCCCC;" | 1.642
+| style="text-align: right;" | '''[[TOP Oss]]''' || 2.023 || - || 2.110 || 1.978 || - || - || 1.936 || - || 2.242 || - || - || 1.642 || 2.506 || 2.715 || 2.329 || 2.296 || style="background: #C0C0C0;" | || - || - || - || style="background: #CCCCCC;" | 21.777 || style="background: #CCCCCC;" | 2.178 || style="background: #CCCCCC;" | 2.715 || style="background: #CCCCCC;" | 1.642
 |-
-| style="text-align: right;" | '''[[SBV Vitesse|Vitesse]]''' || 16.431 || - || - || - || 16.522 || - || - || - || - || 15.591 || 18.256 || - || - || 17.293 || 16.698 || - || 15.736 || style="background: #C0C0C0;" | || - || - || style="background: #CCCCCC;" | 116.527 || style="background: #CCCCCC;" | 16.647 || style="background: #CCCCCC;" | 18.256 || style="background: #CCCCCC;" | 15.591
+| style="text-align: right;" | '''[[SBV Vitesse|Vitesse]]''' || 16.431 || - || - || - || 16.522 || 16.113 || 15.669 || - || - || 15.591 || 18.256 || - || - || 17.293 || 16.698 || - || 15.736 || style="background: #C0C0C0;" | || - || 15.892 || style="background: #CCCCCC;" | 164.201 || style="background: #CCCCCC;" | 16.420 || style="background: #CCCCCC;" | 18.256 || style="background: #CCCCCC;" | 15.591
 |-
 | style="text-align: right;" | '''[[FC Volendam]]''' || - || 6.009 || 5.799 || - || - || 6.417 || - || - || 6.521 || - || - || 5.823 || - || - || - || - || 5.686 || 6.280 || style="background: #C0C0C0;" | || 6.055 || style="background: #CCCCCC;" | 48.590 || style="background: #CCCCCC;" | 6.074 || style="background: #CCCCCC;" | 6.521 || style="background: #CCCCCC;" | 5.686
 |-
-| style="text-align: right;" | '''[[VVV-Venlo]]''' || - || - || - || 4.542 || 5.034 || 5.577 || - || 6.309 || - || 4.828 || 5.506 || - || - || - || - || 8.000 || 4.686 || - || - || style="background: #C0C0C0;" | || style="background: #CCCCCC;" | 44.482 || style="background: #CCCCCC;" | 5.560 || style="background: #CCCCCC;" | 8.000 || style="background: #CCCCCC;" | 4.542
+| style="text-align: right;" | '''[[VVV-Venlo]]''' || - || - || - || 4.542 || 5.034 || 5.577 || - || 6.309 || - || 4.828 || 5.506 || - || - || - || 4.305 || 8.000 || 4.686 || - || - || style="background: #C0C0C0;" | || style="background: #CCCCCC;" | 48.787 || style="background: #CCCCCC;" | 5.421 || style="background: #CCCCCC;" | 8.000 || style="background: #CCCCCC;" | 4.305
 |- style="background: #CCCCCC;" class="sortbottom"
-| style="text-align: right;" | '''Totaal''' || 52.839 || 61.451 || 20.923 || 36.016 || 51.252 || 34.941 || 22.949 || 44.632 || 38.647 || 55.751 || 54.157 || 47.845 || 50.599 || 56.106 || 53.462 || 43.666 || 58.834 || 41.985 || 32.438 || 41.622 || 900.115 || || ||
+| style="text-align: right;" | '''Totaal''' || 55.164 || 68.382 || 33.814 || 37.994 || 61.310 || 57.523 || 38.618 || 44.632 || 43.797 || 60.951 || 59.905 || 49.593 || 51.484 || 56.683 || 57.767 || 46.400 || 59.252 || 44.185 || 52.227 || 60.795 || 1.040.476 || || ||
 |- style="background: #CCCCCC;" class="sortbottom"
-| style="text-align: right;" | '''Gemiddelde''' || 6.605 || 7.681 || 2.615 || 5.145 || 6.407 || 4.992 || 3.278 || 4.959 || 4.831 || 6.195 || 6.017 || 5.981 || 6.325 || 6.234 || 6.683 || 4.852 || 7.354 || 5.248 || 4.055 || 5.203 || || 5.556 || ||
+| style="text-align: right;" | '''Gemiddelde''' || 5.516 || 7.598 || 3.381 || 4.749 || 6.812 || 5.752 || 4.827 || 4.959 || 4.866 || 6.095 || 5.991 || 5.510 || 5.720 || 5.668 || 6.419 || 4.640 || 6.584 || 4.909 || 5.803 || 6.080 || || 5.594 || ||
 |- style="background: #CCCCCC;" class="sortbottom"
-| style="text-align: right;" | '''Maximum''' || 16.431 || 19.348 || 5.799 || 19.212 || 19.712 || 10.140 || 7.078 || 19.782 || 19.234 || 15.591 || 18.256 || 19.380 || 19.190 || 17.293 || 16.698 || 11.123 || 15.736 || 11.770 || 7.152 || 19.230 || || || style="background: #BBF3BB;" | 19.782 ||
+| style="text-align: right;" | '''Maximum''' || 16.431 || 19.348 || 9.445 || 19.212 || 19.712 || 16.113 || 15.669 || 19.782 || 19.234 || 15.591 || 18.256 || 19.380 || 19.190 || 17.293 || 16.698 || 11.123 || 15.736 || 11.770 || 19.789 || 19.230 || || || style="background: #BBF3BB;" | 19.789 ||
 |- style="background: #CCCCCC;" class="sortbottom"
-| style="text-align: right;" | '''Minimum''' || 819 || 303 || 512 || 362 || 242 || 1.147 || 266 || 861 || 438 || 620 || 1.877 || 292 || 610 || 1.297 || 1.263 || 522 || 630 || 1.046 || 730 || 624 || || || || style="background: #FFBBBB;" | 242
+| style="text-align: right;" | '''Minimum''' || 302 || 303 || 512 || 362 || 242 || 408 || 266 || 861 || 438 || 620 || 1.877 || 292 || 610 || 577 || 1.263 || 522 || 418 || 1.046 || 730 || 624 || || || || style="background: #FFBBBB;" | 242
 |}</div>
 {{small|Bron: [https://nos.nl/sport/voetbal/uitslagen/eerste-divisie/wedstrijden nos.nl]}}
 
@@ -1679,6 +1725,14 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | [[NAC Breda]]
 |-
 | 17
+| {{FR-VLAG}} [[Chafik Abbas]]
+| [[Heracles Almelo]]
+|-
+| 18
+| {{NL-VLAG}} [[Tristan van Gilst]]
+| [[Heracles Almelo]]
+|-
+| 19
 | 
 | 
 |}
@@ -1717,6 +1771,19 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | [[Heracles Almelo]]
 | {{FR-VLAG}} [[Jean-Paul N'Djoli]]
 | [[Heracles Almelo]]
+|-
+| style="text-align: center;" | 2
+| [[Heracles Almelo]]
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
 |-
 | style="text-align: center;" | 
 | 
