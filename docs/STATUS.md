@@ -674,6 +674,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   Toon daar ook de oude logo's met hun periode, uit `clublogos.json` → `[club].periodes` (`bestand`, `van`,
   `tot`; zonder `van` = vanaf het begin) plus `standaard` als huidig logo. Nu gevuld bij ADO Den Haag (5 oude),
   MVV Maastricht (3) en Ajax (1).
+- **C – versie voor de browsercache:** `site/version.json` → `v` is alleen een hash van `data.json`
+  (`build_data.py`, regel ~1593). Beide frontends laden `stats.json`, `clublogos.json`, `beelden.json` enz. met
+  `?v=<v>`; verandert alleen `stats.json` of `clublogos.json` (zoals bij de oude logo's van ADO en MVV), dan blijft
+  `v` gelijk en toont de browser de oude versie uit de cache. Voorstel: `v` over alle gepubliceerde jsonbestanden
+  berekenen (of bij de publicatie in `pages.yml` opnieuw zetten).
 
 ## F – Beheersite
 
