@@ -260,6 +260,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Pannemans, Grosveld, v.d. Horst, Jans en Simons;
   - `check.py` 0 fouten, `node test.js` en `test_claude.js` (257/257) zonder fouten; per speler `totaal` = `betaald` +
     `amateur` (755 spelers, geen afwijkingen).
+- Geboorte- en overlijdensplaats (11-12-2026, opgave Dave) in `pipeline/personen_extra.json`: Jan Schatorjé (geboren en
+  overleden in Horst) en Pierre Janse (geboren in Heythuysen, overleden in Venlo). Hun geboorte- en sterfdatum stonden er al
+  en kloppen met de opgave. De geboorteplaatsen worden bevestigd door worldfootball.net/statscrew. De overlijdensplaatsen
+  rusten alleen op de opgave; dat staat in `notitie`. Het zijn spelers uit het betaald voetbal (terrein van A); ingevoerd
+  in opdracht van Dave.
 
 **Openstaand**
 - Blok 1931-1935 (twijfelgevallen; boeken en knipsels kunnen dit beslechten):
