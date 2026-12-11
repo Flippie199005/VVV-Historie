@@ -15,7 +15,12 @@ SITE = os.path.join(HERE, '..', 'site')
 CAT = os.path.join(HERE, 'beelden', 'catalogus.json')
 OPSLAG = os.path.join(HERE, 'beelden', 'opslag.json')
 CLUBLOGOS = os.path.join(HERE, 'clublogos.json')
-NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag', 'aanlevering'}
+NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag', 'aanlevering', 'fragment_uit'}
+# status: 'te_beschrijven' = net uit de inbox, niet gecontroleerd, niet publiceren;
+#         'wacht_op_rechten' = beschreven en gecontroleerd, maar de rechten zijn nog niet geregeld: wel
+#         alle controles, niet publiceren (zie docs/BEELDEN.md, Rechten en bronvermelding)
+STATUSSEN = {'te_beschrijven', 'wacht_op_rechten'}
+PRIVENAAM = re.compile(r'\bDave\b', re.I)   # geen persoonlijke naam in bron of bijschrift (AFSPRAKEN, Bronvermelding)
 
 SOORTEN = {'portret', 'teamfoto', 'wedstrijdfoto', 'poster', 'logo', 'krantenknipsel',
            'document', 'programmaboekje', 'stadion', 'video', 'audio', 'overig'}
@@ -51,7 +56,7 @@ def main():
     hoofd = {t: {} for t in TYPES}
     clublogo = {}   # club -> [{beeld, van, tot}] logo's per periode
     publiek = []
-    te_doen = 0
+    te_doen = wacht = 0
     for b in cat['beelden']:
         bid = b.get('id', '?')
         if not re.fullmatch(r'b\d{4,}', bid): errors.append(f'{bid}: id moet b0001-vorm hebben')
@@ -59,9 +64,14 @@ def main():
         ids.add(bid)
         if b.get('soort') == 'logo' and not any(k.get('id') == 'VVV-Venlo' for k in b.get('koppelingen', [])):
             errors.append(f'{bid}: logo van een tegenstander hoort in pipeline/clublogos.json, niet in de beeldbank')
-        if b.get('status') == 'te_beschrijven':
+        st = b.get('status')
+        if st and st not in STATUSSEN: errors.append(f'{bid}: onbekende status {st}')
+        if st == 'te_beschrijven':
             te_doen += 1; continue          # nog niet beschreven: niet controleren, niet publiceren
-        publiek.append(b)
+        if st == 'wacht_op_rechten': wacht += 1
+        else: publiek.append(b)
+        for veld in ('bron', 'bijschrift'):
+            if PRIVENAAM.search(b.get(veld) or ''): errors.append(f'{bid}: persoonlijke naam in {veld} (zie AFSPRAKEN, Bronvermelding)')
         r2 = b.get('opslag') == 'r2'
         if r2 and not r2_url: errors.append(f'{bid}: staat op R2 maar web_basis_url in opslag.json is leeg')
         if b.get('soort') not in SOORTEN: errors.append(f"{bid}: onbekende soort {b.get('soort')}")
@@ -91,6 +101,7 @@ def main():
                  (t == 'seizoen' and i in seizoenen) or (t == 'club' and i in clubs)
             if not ok:
                 errors.append(f'{bid}: koppeling {t}:{i} bestaat niet'); continue
+            if st: continue                 # wacht op rechten: wel controleren, niet in de index
             index[t][i].append(bid)
             if k.get('rol') == 'clublogo':
                 # logo van een club (ook VVV-Venlo) voor een reeks seizoenen: van/tot = 'JJJJ-JJJJ'
@@ -141,7 +152,7 @@ def main():
         x = {k: v for k, v in b.items() if k not in NIET_PUBLICEREN}
         for k in ('bestand', 'thumb'):
             if x.get(k): x[k] = url(b, k)
-        bu = b.get('gav_url') or b.get('na_url') or (b.get('url') if b.get('soort') in ('video', 'audio') else None)
+        bu = b.get('bron_url') or b.get('gav_url') or b.get('na_url') or (b.get('url') if b.get('soort') in ('video', 'audio') else None)
         if bu: x['bron_url'] = bu   # één veld voor 'bekijk het origineel bij de bron'
         afspeel = afspeel_url(x) if x.get('insluitbaar', True) else None   # insluitbaar: false = alleen op YouTube zelf
         if afspeel: x['afspeel_url'] = afspeel
@@ -186,7 +197,7 @@ def main():
               ensure_ascii=False, separators=(',', ':'))
     json.dump(media, open(os.path.join(SITE, 'media.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     n = collections.Counter(b['soort'] for b in pub)
-    print(f"beelden: {len(pub)} gepubliceerd, {te_doen} nog te beschrijven {dict(n)}; koppelingen: " +
+    print(f"beelden: {len(pub)} gepubliceerd, {te_doen} nog te beschrijven, {wacht} wachten op rechten {dict(n)}; koppelingen: " +
           ', '.join(f'{t} {sum(len(v) for v in index[t].values())}' for t in sorted(TYPES)))
 
 

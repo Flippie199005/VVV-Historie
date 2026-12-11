@@ -704,7 +704,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## E – Beeldbank
 
 **Af**
-- 1413 beelden in `pipeline/beelden/catalogus.json`, waarvan 410 video's. Geen records meer met
+- 1414 beelden in `pipeline/beelden/catalogus.json`, waarvan 410 video's. Geen records meer met
   `te_beschrijven`.
 - Beeldbank op Cloudflare R2 met een inbox, logo's per periode (`clublogos.json`) en de inventaris
   van het Gemeentearchief.
@@ -717,19 +717,73 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **Oude logo's MVV Maastricht** (11-12-2026, aangeleverd door Dave): periodes 1978-79 t/m 2005-06,
   2006-07 t/m 2007-08 en 2008-09 t/m 2009-10 (webp omgezet naar png). Vóór 1978-79 en vanaf 2010-11
   nu het huidige logo; een logo van vóór 1978 ontbreekt nog. `check.py` 0 fouten.
+- **Opzet opslag en migratieplan** (11-12-2026): in `docs/BEELDBANK-R2.md` staan nu de dienst (R2), de
+  mappen per bucket, de naamgeving (alles op R2 heet naar de vaste beeld-ID; oorspronkelijke map en naam in
+  `aangeleverd_als`) en een migratieplan voor de OneDrive-collectie per seizoensmap, zonder software op de
+  werklaptop (dashboard, zip, of de workflow "OneDrive-link naar inbox"). Het advies om Cyberduck of rclone
+  te gebruiken is eruit.
+- **Koppeltabel en rechten** (11-12-2026): `docs/BEELDEN.md` beschrijft de koppeltabel (veel-op-veel,
+  personen op teamfoto's met `positie` "<rij>, <n>e van links") en per herkomst de bronvermelding en
+  toestemming. Nieuwe status `wacht_op_rechten`: beschreven en gecontroleerd, niet gepubliceerd.
+  `build_beelden.py` controleert zulke records volledig en houdt ze uit `beelden.json` en de index.
+- **Persoonlijke naam uit de bronvermelding** (11-12-2026): 307 records hadden "collectie Dave" in `bron`.
+  Vervangen door de werkelijke herkomst waar die uit de map- of bestandsnaam blijkt (Limburger Koerier,
+  Dagblad voor Noord-Limburg en Venlose kranten via Delpher, ANP), anders "Privécollectie, herkomst nog aan
+  te vullen". `build_beelden.py` weigert voortaan een persoonlijke naam in `bron` of `bijschrift`.
+- **Video's: alleen fragmenten opslaan** (besluit Dave 11-12-2026, in AFSPRAKEN): `verwerk_inbox.py` knipt
+  elk fragment uit `Fragment: 1:23-2:10; 5:00-5:40` los (origineel en webversie alleen dat stuk, `fragment_uit`
+  in het record); een video zonder Fragment-regel blijft in de inbox staan. `onedrive_naar_inbox.py` zet geen
+  hele video's meer in `archief/`. Getest met een nagebootste R2 (moto).
+- **Delpher-krantenfoto's** (11-12-2026): het concept van Dave (335 records, 290 bestanden) verwerkt met
+  `scripts/delpher_inbox_pakket.py` en `pipeline/beelden/delpher_besluiten.json`. Twijfelgevallen op het beeld
+  zelf bekeken. Resultaat: een zip van 238 foto's met per foto een `.txt` (soort, datum, bijschrift, bron
+  "krant datum (via Delpher)", Delpher-link, koppelingen). 237 komen na de inbox direct beschreven binnen met
+  `wacht_op_rechten`, 1 als `te_beschrijven` (wedstrijd onduidelijk). Niet in het pakket:
+  - 10 afgewezen: de foto toont geen VVV (o.a. Telegraaf-koppen over VVV boven een foto van een andere
+    wedstrijd, de Haagse VVV/toeristenbureau, een jaaroverzicht van de Peeldorpen);
+  - 43 dubbel: dezelfde persfoto in een andere krant; de grootste scan is gebruikt;
+  - 44 zonder beeldbestand (Nieuwe Tilburgsche courant 16, Algemeen Dagblad 13, Arnhemsche courant 6,
+    overige 9); de meeste zijn dubbelen van een foto die wel in het pakket zit.
+  Correcties op het concept: de foto's van Bep Bakhuys (aankomst in Venlo, april 1937) en de feestavond
+  35 jaar VVV (1938) hangen nu aan het seizoen in plaats van aan een wedstrijd; drie foto's van Coy Koopal
+  en Harrie Steegh in het Bondselftal of Nederlands elftal hangen aan speler en seizoen.
 
 **Openstaand**
+- **Dave:** de zip `Delpher_knipsels_VVV_inbox.zip` (90 MB) in `inbox/` van `vvv-historie-orginelen` slepen
+  (dashboard). De nachtelijke verwerking zet de 238 records in de catalogus; daarna wacht alles op de rechten.
+- **Dave: rechten van de Delpher-foto's.** Per foto `toestemming` invullen en `status` weghalen zodra er
+  toestemming is (bijv. per krant). Let op: dit is geen juridisch advies, maar voor anonieme persfoto's die
+  vóór 1956 verschenen, kan het auteursrecht al verlopen zijn; dat is het nagaan waard.
+- **Jubileumboek "75 jaar V.V.V. '03" (1978):** is er toestemming? Dan zet ik dat in de tabel in `BEELDEN.md`.
+- **Hele video's die al op R2 staan:** `b0140` (8:49 min), `b1258` (2:35), `b1259` (5:56) en `b1260` (6:36)
+  zijn hele filmbestanden, en in `archief/` kunnen nog hele video's staan uit eerdere OneDrive-runs (niet
+  vanuit hier te zien). Dave kiest per film de fragmenten; daarna knip ik ze opnieuw via de inbox en gaan de
+  hele bestanden weg.
+- De OneDrive-collectie per seizoensmap overzetten volgens het migratieplan (`BEELDBANK-R2.md`) en beschrijven.
+- De csv bij de Delpher-zip is niet bij mij aangekomen (alleen de zip en het concept-JSON). Als er meer in
+  staat dan in het concept, graag opnieuw aanleveren.
 - YouTube-samenvattingen toevoegen bij duels zonder ESPN- of KKD-samenvatting:
   - van `@TheOfficialVVVVenlo` liggen 157 kandidaten klaar;
   - van `@EredivisieArchiefVVVVenlo` nog 2 video's;
   - daarna mogelijk andere kanalen.
-- Video's mogen heel of als fragment (besluit 10-12-2026). Een `fragment` is dus niet verplicht.
-- Persoonlijke naam uit de bronvermelding halen: in `beelden.json` en `media.json` staat
-  "collectie Dave" bij bijschriften en bronnen. Vervangen door de werkelijke herkomst (krant,
-  boek, uitgever), of de herkomst open laten.
-- De OneDrive-collectie verder beschrijven en naar R2 overzetten.
+- 258 records hebben nu "Privécollectie, herkomst nog aan te vullen": waar Dave de herkomst weet (krant,
+  boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
+- **C – koppeltabel, wedstrijd-ID's:** de beeldbank koppelt aan wedstrijden met de ID "datum" of
+  "datum-2", afgeleid uit de **volgorde** van `data.json` → `matches` (`build_beelden.py`,
+  `wedstrijd_ids`). Voegt A of B een duel toe op een dag waarop al een duel staat, en komt dat eerder in de
+  lijst, dan schuiven de ID's en wijzen beelden naar het verkeerde duel zonder foutmelding. Voorstel: een
+  vast veld `id` per wedstrijd in `data.json` (zoals bij personen), of in `check.py` controleren dat de
+  volgorde binnen een dag niet verandert. Graag laten weten welke van de twee; ik pas `build_beelden.py` aan.
+- **C – `DATAMODEL.md`, beelden:** nieuw in `beelden.json` is niets, wel in de catalogus: status
+  `wacht_op_rechten` (komt niet in `beelden.json`), `bron_url` (gaat nu ook in de uitvoer), `delpher_id` en
+  `fragment_uit` (niet gepubliceerd). Zie `BEELDEN.md`.
+- **C – `.github/workflows/onedrive-inbox.yml`:** de omschrijving van invoer `alleen` noemt nog "videos (naar
+  archief)". Voorstel: "fotos (naar inbox) | overig (naar archief) | alles. Video's alleen via pad, met een
+  .txt met Fragment: van-tot". Het script slaat video's zonder `pad` nu over.
+- **C – `CLAUDE.md`, kopje "Beelden uit de inbox":** toevoegen dat records met `wacht_op_rechten` al
+  beschreven zijn en alleen nog op de rechten wachten.
 - **Ontwerp (ChatGPT), `site/index.html`:** de clubbadge haalt één logo per club uit `media.json` →
   `clubs[club].logo` en kent geen periodes. Oude logo's (ADO Den Haag, MVV Maastricht, Ajax) verschijnen daar
   dus niet. Voorstel: bij een wedstrijd of seizoen het logo uit `stats.json` → `logo_per_seizoen[seizoen][club]`

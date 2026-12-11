@@ -16,8 +16,10 @@ import base64, json, os, sys, tempfile, urllib.parse, urllib.request
 SKIP = {'desktop.ini', 'thumbs.db', '.ds_store'}
 FOTO_EXT = {'.jpg', '.jpeg', '.png', '.tif', '.tiff', '.webp', '.heic', '.bmp', '.gif', '.txt'}
 VIDEO_EXT = {'.mp4', '.mov', '.m4v', '.webm', '.avi', '.mkv', '.mpg', '.mpeg', '.wmv', '.vob', '.ifo', '.bup', '.mxf'}
-# ONEDRIVE_ALLEEN: fotos -> inbox/ (worden verwerkt); videos -> archief/ (privé, ongewijzigd; web-
-# fragmenten maakt Claude later per fragment); overig -> archief/ (pdf, docx, ...); alles = alle drie
+# ONEDRIVE_ALLEEN: fotos -> inbox/ (worden verwerkt); overig -> archief/ (pdf, docx, ...); alles = beide.
+# Video's: alleen FRAGMENTEN worden opgeslagen, nooit hele video's (besluit Dave 11-12-2026). Een video gaat
+# dus alleen mee als hij via ONEDRIVE_PAD gekozen is, naar inbox/, met een .txt met 'Fragment: van-tot'
+# ernaast; verwerk_inbox.py knipt de fragmenten eruit en bewaart de rest niet. Niet naar archief/.
 UA = {'User-Agent': 'Mozilla/5.0 (VVV-historie)'}
 BASES = ['https://api.onedrive.com/v1.0', 'https://graph.microsoft.com/v1.0']
 # Nieuwe OneDrive-links (1drv.ms/f/c/...) openen alleen met het anonieme 'badger'-token dat de
@@ -144,6 +146,8 @@ def main():
         else:
             drive = it.get('parentReference', {}).get('driveId')
             urls.append(f"{base}/drives/{drive}/items/{it['id']}/content")
+        if soort(p) == 'videos' and not paden:
+            print(f'  video overgeslagen (alleen fragmenten via pad + Fragment-regel): {p}'); continue
         doel = f'inbox/{p}' if (paden or soort(p) == 'fotos') else f'archief/{p}'
         try:
             s3.head_object(Bucket=bucket, Key=doel); print(f'  al aanwezig {doel}'); ok += 1; continue

@@ -4,18 +4,43 @@ De beelden zelf (originelen in volle kwaliteit + webversies) staan op Cloudflare
 Het register met beschrijvingen en koppelingen blijft in deze repository
 (`pipeline/beelden/catalogus.json`, zie `BEELDEN.md`).
 
+## Opzet van de opslag
+
+**Dienst: Cloudflare R2** (S3-compatibele objectopslag). Gekozen omdat er geen kosten zijn voor dataverkeer
+naar bezoekers, de gratis laag 10 GB opslag bevat, en GitHub Actions er met gewone S3-tools (boto3) bij kan.
+Cloudflare Images of Stream zijn niet nodig: de web- en thumbversies maakt de inbox-verwerking zelf.
+
 ```
-R2-bucket vvv-historie-orginelen  (PRIVÉ)
-  inbox/            hier zet je nieuwe beelden neer (+ optioneel foto.txt met uitleg)
-  originelen/       volwaardige originelen, ongewijzigd, per beeld-ID
-R2-bucket vvv-historie-beelden     (PUBLIEK via eigen domein)
-  web/              webversie, max. 2000 px
-  thumb/            thumbnail, max. 480 px
+R2-bucket vvv-historie-orginelen   (PRIVÉ, nooit publiek)
+  inbox/<map>/<bestand>          hier komt nieuw materiaal binnen (+ optioneel <bestand>.txt of map.txt)
+  originelen/<id>.<ext>          het origineel in volle kwaliteit, ongewijzigd (video: alleen het fragment)
+  archief/<map>/<bestand>        overige stukken uit OneDrive (pdf, docx) die (nog) geen beeld zijn
+R2-bucket vvv-historie-beelden     (PUBLIEK, via eigen domein; nu nog het r2.dev-testadres)
+  web/<id>.jpg                   webversie, JPEG q82, langste zijde max. 2000 px
+  web/<id>.mp4                   videofragment, H.264, max. 1280 px
+  thumb/<id>.jpg                 thumbnail, max. 480 px
 ```
+
+**Naamgeving.** Elk beeld krijgt één vaste ID uit de catalogus (`b0001`, `b0002`, …; nooit hergebruikt,
+`_hoogste_id_ooit` houdt dat bij). Op R2 heet alles naar die ID; de oorspronkelijke bestandsnaam en map
+blijven bewaard in `aangeleverd_als`. Zo hoeft er nooit iets hernoemd te worden, ook niet als een
+beschrijving of koppeling verandert, en kan het publieke adres (eigen domein) later wijzigen zonder dat de
+catalogus verandert: `opslag.json` → `web_basis_url` + `web/<id>.jpg`.
+
+**Originelen en webversies.** Het origineel blijft ongewijzigd en privé (alleen bij video een uitgeknipt
+fragment, zie hieronder). De site toont alleen `web/` en `thumb/`. `sha256` van het origineel voorkomt dat
+hetzelfde bestand twee keer wordt opgeslagen; bij Delpher-foto's voorkomt `delpher_id` dat een tweede scan
+van dezelfde krantenfoto erin komt.
+
+**Video: alleen fragmenten** (besluit Dave 11-12-2026). Er worden geen hele video's opgeslagen. Een video
+in de inbox heeft een `.txt` met `Fragment: 1:23-2:10` (meerdere: `1:23-2:10; 5:00-5:40`). Elk fragment
+wordt een eigen record; origineel en webversie bevatten alleen dat stuk (`fragment_uit` = plek in de
+aangeleverde video). Een video zonder Fragment-regel blijft in de inbox staan en wordt gemeld.
+YouTube- en Beeld en Geluid-video's worden niet opgeslagen maar gelinkt (`url`, eventueel met `fragment`).
 
 ## Zo werkt het aanleveren
 1. Sleep foto's of scans in de map `inbox/` van de bucket `vvv-historie-orginelen`
-   (via het Cloudflare-dashboard, of voor grote aantallen met Cyberduck of rclone).
+   (via het Cloudflare-dashboard; voor grote aantallen de workflow "OneDrive-link naar inbox", zie het migratieplan hieronder).
    Weet je wat erop staat? Zet er een tekstbestand naast met dezelfde naam:
    `1975 selectie.jpg` + `1975 selectie.txt`. Gebruik het sjabloon `docs/foto-sjabloon.txt`
    (regels `Soort:`, `Datum:`, `Seizoen:`, `Wedstrijd:`, `Personen:`, `Bijschrift:`, `Staand v.l.n.r.:`,
@@ -41,6 +66,33 @@ R2-bucket vvv-historie-beelden     (PUBLIEK via eigen domein)
    spelers, wedstrijden, seizoenen en clubs. Pas dan verschijnt het op de site.
 
 Originelen zijn nooit publiek. De site toont alleen de webversies.
+
+## Migratieplan vanuit OneDrive (zonder software op de werklaptop)
+
+Op de werklaptop mag niets geïnstalleerd worden (geen rclone, Cyberduck of AzCopy). Alles gaat daarom via
+de browser en GitHub Actions; de bestanden gaan van OneDrive rechtstreeks naar R2, niet via de laptop.
+
+| Hoeveelheid | Route | Wat Dave doet |
+|---|---|---|
+| een paar foto's | Cloudflare-dashboard | bestanden in `inbox/` slepen (max. 100 per keer, max. 300 MB per bestand) |
+| een seizoensmap tot ±300 MB | zip via het dashboard | in OneDrive (web) de map *Downloaden* → zip hernoemen naar de mapnaam (bijv. `1976-77.zip`) → in `inbox/` slepen |
+| grote mappen of de hele collectie | workflow "OneDrive-link naar inbox" | deellink maken ("Iedereen met de koppeling kan weergeven") → Actions → Run workflow met de link; eerst met `droog = 1` |
+
+Volgorde, per seizoensmap (de mappen per seizoen en per wedstrijd blijven in `aangeleverd_als` staan en
+helpen bij het beschrijven):
+1. **Proefrun:** workflow met `droog = 1` voor de hoofdmap. De log toont per map het aantal bestanden en
+   de grootte, en de grootste bestanden. Zo kiezen we de volgorde.
+2. **Per seizoen overzetten:** workflow met de link en `pad = <seizoensmap>` (meerdere: `1975-76;1976-77`).
+   Het kopiëren start daarna vanzelf "Beelden-inbox verwerken". Liefst één tot een paar seizoenen per run.
+3. **Beschrijven:** Claude (chat E) beschrijft de nieuwe records (`te_beschrijven`) met
+   `scripts/onedrive_beschrijf.py` en `pipeline/beelden/onedrive.tsv`, en legt de koppelingen.
+4. **Video's:** niet in één keer mee. Per video kiest Dave de fragmenten; daarna gaat de video met een
+   `.txt` (`Fragment: …`) via `pad` naar de inbox. Zonder `pad` slaat de workflow video's over.
+5. **Afvinken:** per seizoensmap in STATUS.md (chat E) noteren dat hij over is. De deellink daarna uitzetten.
+   OneDrive blijft het eigen archief van Dave; er wordt daar niets gewijzigd of verwijderd.
+
+Wat al in de catalogus staat (zelfde inhoud), wordt herkend en overgeslagen; een map twee keer overzetten
+kan dus geen kwaad.
 
 ## Eenmalig instellen (Dave)
 
@@ -84,3 +136,11 @@ De beelden uit Daves OneDrive zijn beschreven met `scripts/onedrive_beschrijf.py
 wedstrijd (datum ±1 dag), bestandsnamen de bron (Delpher, Anefo/Nationaal Archief, ANP). Wat na bekijken is
 aangevuld of gecorrigeerd staat per beeld in `pipeline/beelden/onedrive.tsv` (soort `weg` = dubbel, verwijderd).
 Personen alleen gekoppeld als een bijschrift, krantenkop of Daves bestandsnaam ze noemt.
+
+## Delpher-krantenfoto's (december 2026)
+De krantenfoto's uit Delpher die Dave als VVV heeft aangemerkt, gaan als één zip naar de inbox. Het pakket
+maakt `scripts/delpher_inbox_pakket.py` uit het concept (buiten de repo, want het bevat OCR-tekst) en
+`pipeline/beelden/delpher_besluiten.json` (afgewezen, aangepast, te controleren). Per foto zit er een `.txt`
+bij met soort, datum, bijschrift, bron, `Bron-url`, `Delpher-id` en `Koppelingen`; de inbox zet ze direct
+beschreven in de catalogus met status `wacht_op_rechten`. Ze verschijnen pas op de site als de rechten
+geregeld zijn (zie `BEELDEN.md`, Rechten en bronvermelding).

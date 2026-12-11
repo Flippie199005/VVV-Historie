@@ -193,6 +193,12 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
 - Geen links naar historie.vvv-venlo.nl, niet in data, media en frontends.
 - Video's (YouTube, eigen wedstrijdbeelden, dvd's) mogen heel of als fragment op de site. Een
   fragment staat in `fragment: {van, tot?}` (besluit 10-12-2026).
+- Eigen video's (wedstrijdbeelden, dvd's) worden alleen als **fragment** opgeslagen, nooit heel: de inbox
+  knipt elk fragment los en bewaart de rest niet. YouTube en Beeld en Geluid worden alleen gelinkt
+  (besluit Dave 11-12-2026).
+- Foto's waarvan de rechten nog niet geregeld zijn (o.a. krantenfoto's via Delpher), staan beschreven in
+  de beeldbank met status `wacht_op_rechten` en komen pas op de site als de toestemming er is
+  (Dave, Delpher-concept 11-12-2026: lege toestemming = rechten nog niet geregeld).
 - De beeldbank bevat alleen VVV's eigen logo's. Logo's van tegenstanders zijn site-assets
   (`site/logos/`, `pipeline/clublogos.json`).
 - Foto's van VVV-Venlo en Voetbal International mogen gebruikt worden (er is toestemming).

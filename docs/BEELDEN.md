@@ -50,12 +50,15 @@ publiceert de site niet.
 |---|---|---|
 | `id` | ja | `b0001`, `b0002`, … oplopend; nooit hergebruiken |
 | `opslag` | nee | `r2` = bestand staat op Cloudflare R2 (`bestand`/`thumb` zijn dan sleutels als `web/b0201.jpg`); weggelaten = in `site/` |
-| `status` | nee | `te_beschrijven` = net uit de inbox, nog niet gecontroleerd; wordt niet gepubliceerd |
+| `status` | nee | `te_beschrijven` = net uit de inbox, nog niet gecontroleerd: geen controles, niet gepubliceerd. `wacht_op_rechten` = beschreven en gecontroleerd (alle controles van `build_beelden.py`), maar de rechten zijn nog niet geregeld: niet gepubliceerd, niet in de index. Geen status = gepubliceerd |
 | `datum_exif`, `formaat`, `sha256`, `aangeleverd_als`, `toegevoegd` | automatisch | ingevuld door de inbox-verwerking; `sha256` voorkomt dubbele beelden |
 | `bestand` | ja (behalve video) | pad binnen `site/` |
 | `thumb` | nee | kleine versie |
 | `url` | bij video | externe link (YouTube, Beeld en Geluid); een video uit de R2-inbox heeft in plaats daarvan `bestand` = `web/<id>.mp4` (H.264, max. 1280 px), `thumb` = stilstaand beeld en `formaat.duur_s` |
-| `fragment` | nee | alleen video/audio: `{van, tot?}` in seconden; de site speelt alleen dat deel af (zonder `tot`: vanaf `van` tot het eind). Het bestand of de YouTube-video blijft heel. Meerdere fragmenten uit één video = meerdere records met dezelfde `url`/`bestand`. Uit de inbox: regel `Fragment: 1:23-2:10` in het .txt-bestand |
+| `fragment` | nee | alleen video/audio met `url` (YouTube, Beeld en Geluid): `{van, tot?}` in seconden; de site speelt alleen dat deel af (zonder `tot`: vanaf `van` tot het eind). Meerdere fragmenten uit één video = meerdere records met dezelfde `url` |
+| `fragment_uit` | automatisch | eigen video op R2: waar het fragment in de aangeleverde video zat (`{van, tot}`). Het opgeslagen bestand ís het fragment: hele video's worden niet opgeslagen (besluit Dave 11-12-2026). Uit de inbox: regel `Fragment: 1:23-2:10` (of `1:23-2:10; 5:00-5:40`) in het .txt-bestand. Niet gepubliceerd |
+| `bron_url` | nee | link naar het origineel bij de bron, bijv. het Delpher-artikel. Gaat in de uitvoer voor `gav_url`/`na_url` |
+| `delpher_id` | nee | Delpher-identifier (`MMCC02:211172055:mpeg21:a00061`); voorkomt dat dezelfde krantenfoto twee keer wordt opgeslagen |
 | `soort` | ja | `portret`, `teamfoto`, `wedstrijdfoto`, `poster`, `logo`, `krantenknipsel`, `document`, `programmaboekje`, `stadion`, `video`, `audio` (radiofragment, altijd met `url`), `overig` |
 | `datum` | nee | `JJJJ`, `JJJJ-MM` of `JJJJ-MM-DD` (zo precies als bekend) |
 | `bijschrift` | nee | tekst onder het beeld |
@@ -84,6 +87,56 @@ Voorbeeld logo per periode:
 ```json
 {"type": "club", "id": "VVV-Venlo", "rol": "clublogo", "van": "1966-1967", "tot": "1984-1985"}
 ```
+
+## Koppeltabel: beelden aan spelers, wedstrijden, seizoenen en clubs
+
+De koppelingen zijn een veel-op-veel-tabel: elk record heeft een lijst `koppelingen`, en elke koppeling is
+één rij (beeld, type, id). Eén beeld kan aan veel onderwerpen hangen en één onderwerp aan veel beelden.
+`build_beelden.py` keert de tabel om tot `beelden.json` → `index[type][id]` (alle beelden van een
+onderwerp) en `hoofd[type][id]` (het hoofdbeeld).
+
+| type | id | komt uit | let op |
+|---|---|---|---|
+| `persoon` | `huub-vercoulen` | `data.json` → `players[].id` / `staff[].id` (vast, `pipeline/personen_ids.tsv`) | een persoons-ID verandert nooit |
+| `wedstrijd` | `1976-08-07`, tweede duel op die dag `1976-08-07-2` | volgorde van `data.json` → `matches` | zie *Klaar voor C* in STATUS.md |
+| `seizoen` | `1975-1976` | `levels`, `squads.s`, `tables` | |
+| `club` | naam zoals in `data.json` | `clubs`, tegenstanders | alleen VVV heeft logo's in de beeldbank |
+
+**Personen op teamfoto's.** Elke persoon op de foto krijgt een eigen koppeling, met `positie`:
+`"<rij>, <n>e van links"`; rij is `staand`, `zittend`, `gehurkt` of `liggend` (bij één rij alleen
+`"<n>e van links"`). Bij wedstrijdfoto's mag `positie` vrij zijn (`"links"`, `"op de grond"`). Een persoon die
+niet met naam in de bron staat, wordt niet gekoppeld; wie op de foto staat zonder ID in `data.json`
+(bijv. een bestuurslid), komt alleen in het bijschrift. Een afwijkend bijschrift per persoon (bijv. een
+uitsnede) gaat in de koppeling zelf (`bijschrift`, `thumb`).
+
+Voorbeeld teamfoto:
+```json
+"koppelingen": [
+ {"type": "seizoen", "id": "1975-1976", "hoofd": true},
+ {"type": "persoon", "id": "frans-swinkels", "positie": "staand, 1e van links"},
+ {"type": "persoon", "id": "jan-klaassens", "positie": "zittend, 3e van links"}
+]
+```
+
+## Rechten en bronvermelding
+
+Elk beeld heeft een `bron` (wordt altijd getoond) en, waar bekend, `toestemming` en `fotograaf`.
+Schrijfwijze van `bron`: herkomst zonder persoonlijke namen of bestandsnamen (AFSPRAKEN, Bronvermelding);
+`build_beelden.py` weigert een persoonlijke naam in `bron` of `bijschrift`.
+
+| Herkomst | `bron` (voorbeeld) | `toestemming` | Publiceren |
+|---|---|---|---|
+| VVV-Venlo | `VVV-Venlo` | toestemming VVV-Venlo | ja |
+| Voetbal International | `Voetbal International` | toestemming Voetbal International | ja |
+| Jubileumboek | `75 jaar V.V.V. '03 (jubileumboek, 1978)` | nog navragen | na toestemming |
+| Krantenfoto via Delpher | `Dagblad voor Noord-Limburg 1955-12-05 (via Delpher)` + `bron_url` | nog niet geregeld | nee: status `wacht_op_rechten` |
+| Gemeentearchief Venlo | `Gemeentearchief Venlo, …` + `gav_url` | niet-commercieel met bronvermelding | ja |
+| Nationaal Archief (Anefo) | `Nationaal Archief …` + `na_url` | CC0 | ja |
+| YouTube, Beeld en Geluid | kanaal / programma + datum | alleen insluiten of linken | ja (gelinkt, niet opgeslagen) |
+| Privécollectie, herkomst onbekend | `Privécollectie, herkomst nog aan te vullen` | onbekend | tijdelijk ja; herkomst aanvullen |
+
+Zijn de rechten van een record geregeld, dan: `toestemming` invullen, `status` weghalen, `build_beelden.py`
+draaien.
 
 ## Logo's van tegenstanders
 Die horen **niet** in de beeldbank: het zijn sitebestanden. Ze staan in `site/logos/` en worden

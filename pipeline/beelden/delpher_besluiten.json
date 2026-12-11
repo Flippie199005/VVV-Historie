@@ -1,0 +1,171 @@
+{
+ "_uitleg": "Besluiten van chat E (beeldbank) over de Delpher-krantenfoto's die Dave als VVV heeft aangemerkt (concept 11-12-2026). Gebruikt door scripts/delpher_inbox_pakket.py. 'afwijzen' = niet in de beeldbank (foto toont geen VVV), met reden. 'controleren' = wel aanleveren, maar zonder status wacht_op_rechten: Dave of Claude kijkt nog. 'aanpassen' = afwijkende soort, koppelingen (vervangen de voorgestelde) en/of bijschrift. Overige foto's krijgen een bijschrift uit de wedstrijdgegevens. Bekeken op het beeld zelf, niet alleen op de OCR. 'los_houden' = niet samenvoegen met dezelfde persfoto uit een andere krant.",
+ "afwijzen": {
+  "MMKB19:000845025:mpeg21:a00020": "Haagse VVV (toeristenbureau), geen voetbal",
+  "MMCC01:048000077:mpeg21:a00429": "jaaroverzicht Peeldorpen, foto zonder VVV",
+  "ddd:110586697:mpeg21:a0139": "kop over Emma-VVV, foto toont Haarlem – Leeuwarden",
+  "ddd:110585401:mpeg21:a0130": "kop over VVV, foto toont SVV – Willem II",
+  "ddd:110585425:mpeg21:a0115": "kop over VVV en PSV, foto toont SVV – Feijenoord",
+  "ddd:110585850:mpeg21:a0165": "kop over Brabantia – VVV, foto toont EDO – Enschede",
+  "ddd:110612744:mpeg21:a0156": "kop over VVV, foto toont Haarlem – Ajax",
+  "ddd:110586713:mpeg21:a0186": "kop over VVV, foto's tonen Eindhoven – EBOH",
+  "ddd:010953278:mpeg21:a0090": "foto toont Sparta – NOAD",
+  "ddd:110587143:mpeg21:a0253": "kop over VVV, foto toont Hans Kraay (geen VVV)"
+ },
+ "controleren": {
+  "ddd:010418260:mpeg21:a0126": "kop over VVV en Limburgia; uit het onderschrift blijkt niet welke wedstrijd de foto toont"
+ },
+ "aanpassen": {
+  "MMGAVL01:000026690:mpeg21:a0011": {
+   "bijschrift": "VVV – VOS (1-1), competitieduel in Venlo, 28 november 1926."
+  },
+  "MMGAVL01:000011676:mpeg21:a0127": {
+   "bijschrift": "VVV – Tegelen (3-2) aan de Kraal, najaar 1928."
+  },
+  "MMGAVL01:000011694:mpeg21:a0112": {
+   "bijschrift": "VVV – Sittard (6-1), oktober 1928."
+  },
+  "MMGAVL01:000033876:mpeg21:a0005": {
+   "bijschrift": "Derby VOS – VVV (3-1), oktober 1933: spelmoment voor het doel van VVV."
+  },
+  "MMGAVL01:000033880:mpeg21:a0015": {
+   "bijschrift": "VVV – VOS (1-0) aan de Kraal, november 1933: een voorzet van VVV-linksbuiten Van Wylick wordt weggewerkt."
+  },
+  "MMGAVL01:000033887:mpeg21:a0012": {
+   "soort": "krantenknipsel",
+   "bijschrift": "Pagina uit Mooi Limburg van 13 januari 1934, met onder meer een foto van Tegelen – VVV (1-0)."
+  },
+  "MMGAVL01:000033897:mpeg21:a0017": {
+   "bijschrift": "VVV – De Valk (1-2) aan de Kraal, maart 1934."
+  },
+  "MMGAVL01:000038758:mpeg21:a0020": {
+   "bijschrift": "VVV – Hero (2-2), competitieduel in Venlo, januari 1935."
+  },
+  "MMGAVL01:000038767:mpeg21:a0004": {
+   "bijschrift": "Tegelen – VVV (3-1), 1935: het enige doelpunt van VVV."
+  },
+  "MMGAVL01:000039107:mpeg21:a0004": {
+   "bijschrift": "VVV – De Valk (3-1) aan de Kraal, maart 1936."
+  },
+  "MMGAVL01:000039111:mpeg21:a0004": {
+   "bijschrift": "Twee momenten uit VVV – Willem II (0-1) aan de Kraal, april 1936."
+  },
+  "MMGAVL01:000039111:mpeg21:a0005": {
+   "soort": "teamfoto",
+   "bijschrift": "Het elftal van VVV dat in 1936 kampioen werd in de 2e klasse Noord A van de LVB."
+  },
+  "MMGAVL01:000039152:mpeg21:a0020": {
+   "bijschrift": "VVV – Venlosche Boys (0-1) om de Venlo-beker, augustus 1936."
+  },
+  "MMGAVL01:000033133:mpeg21:a0023": {
+   "soort": "krantenknipsel",
+   "bijschrift": "VVV – MGS (5-1) om het LVB-schild aan de Kraal, september 1937 (bovenste foto)."
+  },
+  "MMGAVL01:000033135:mpeg21:a0004": {
+   "bijschrift": "VVV – VOS (7-0), oefenduel aan het eind van de voorbereiding, september 1937."
+  },
+  "MMKB04:000193098:mpeg21:a0172": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1936-1937",
+   "bijschrift": "Het bestuur van VVV verwelkomt international Bep Bakhuys en zijn vrouw bij hun aankomst op het station van Venlo, april 1937."
+  },
+  "ddd:011110421:mpeg21:a0308": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1936-1937",
+   "bijschrift": "De intocht van Bep Bakhuys in Venlo, april 1937, met bloemen voor zijn vrouw en twee pages."
+  },
+  "ddd:010985850:mpeg21:a0107": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1937-1938",
+   "bijschrift": "Feestavond in het Concertgebouw bij het 35-jarig bestaan van VVV, januari 1938; voorzitter Van Daalen aan het woord."
+  },
+  "MMGAVL01:000032819:mpeg21:a0011": {
+   "bijschrift": "VVV – Picus (9-1), finale van het jubileumtoernooi van VOS aan de Oude Wielerbaan, mei 1938."
+  },
+  "MMGAVL01:000032849:mpeg21:a0004": {
+   "soort": "krantenknipsel",
+   "bijschrift": "VVV – Hero (9-0), september 1938: het VVV-elftal en spelmomenten (onderste foto's)."
+  },
+  "MMGAVL01:000032857:mpeg21:a0008": {
+   "bijschrift": "VVV – Helmond, oktober 1938: goalgetter Jans in duel met de doelman van Helmond, en keeper Niessen."
+  },
+  "MMGAVL01:000032899:mpeg21:a0005": {
+   "bijschrift": "VVV – Helmondia (2-1) aan de Kraal, november 1938."
+  },
+  "MMGAVL01:000032904:mpeg21:a0005": {
+   "bijschrift": "VVV – Picus (1-3), november 1938: het enige doelpunt van VVV."
+  },
+  "MMGAVL01:000032916:mpeg21:a0005": {
+   "bijschrift": "Derby VVV – Tegelen (5-0), december 1938: Holthuijzen scoort."
+  },
+  "MMGAVL01:000038292:mpeg21:a0007": {
+   "koppelingen": "seizoen:1939-1940; persoon:johan-niessen",
+   "bijschrift": "VVV – Picus (2-1), maart 1940: de voorhoede van Picus vindt keeper Niessen op zijn post."
+  },
+  "MMGAVL01:000038295:mpeg21:a0007": {
+   "koppelingen": "seizoen:1939-1940; persoon:sef-heger",
+   "bijschrift": "VVV – WSC (3-1), voorjaar 1940: Sef Heger in duel met de backs van WSC, en een hoekschop."
+  },
+  "ddd:010309555:mpeg21:a0065": {
+   "bijschrift": "Th. Holthuysen scoort het winnende doelpunt waarmee VVV in 1942 promoveerde naar de eerste klasse."
+  },
+  "MMCC02:211167002:mpeg21:a00012": {
+   "bijschrift": "Prikkeldraad voor de ingang van voetbalterrein De Kraal in Venlo, juli 1954."
+  },
+  "MMHCO02:163927098:mpeg21:a00038": {
+   "soort": "krantenknipsel",
+   "koppelingen": "seizoen:1958-1959; persoon:faas-wilkes",
+   "bijschrift": "Faas Wilkes, bij een bericht over zijn terugkeer uit Valencia en de onderhandelingen met VVV, augustus 1958."
+  },
+  "KBDDD02:000210567:mpeg21:a0030": {
+   "bijschrift": "VVV – Elinkwijk (1-2): goal of geen goal? Een schot tegen de paal, najaar 1955."
+  },
+  "MMKB27:017789065:mpeg21:a00123": {
+   "koppelingen": "seizoen:1955-1956; persoon:coy-koopal",
+   "bijschrift": "VVV-middenvoor Coy Koopal scoort voor het Bondselftal tegen Rot-Weiss, december 1955."
+  },
+  "ABCDDD:010842733:mpeg21:a0118": {
+   "koppelingen": "seizoen:1955-1956; persoon:harrie-steegh",
+   "bijschrift": "Rotterdam – Bondselftal om de Gouden Onafhankelijkheidsbeker, november 1955; op de voorgrond linksback Harrie Steegh van VVV."
+  },
+  "MMCC02:211173006:mpeg21:a00023": {
+   "bijschrift": "VVV-aanvoerder Jan Klaassens thuis met een blessure, januari 1956."
+  },
+  "MMKB27:017790013:mpeg21:a00096": {
+   "soort": "krantenknipsel",
+   "bijschrift": "Toeschouwers geven hun mening over DOS – VVV (1-0), januari 1956."
+  },
+  "MMCC01:048038032:mpeg21:a00120": {
+   "koppelingen": "seizoen:1955-1956; persoon:coy-koopal",
+   "bijschrift": "Coy Koopal (VVV) kopt raak voor Nederland in de interland Nederland – Saarland, juni 1956."
+  },
+  "ddd:011027672:mpeg21:a0111": {
+   "bijschrift": "VVV – Enschede, november 1956, gestaakt wegens mist: Abe Lenstra opent de score tegen doelman Swinkels."
+  },
+  "MMCC02:211178041:mpeg21:a00022": {
+   "soort": "krantenknipsel",
+   "bijschrift": "Het elftal van de Braziliaanse club Bahia, dat op 18 mei 1957 aan de Kraal tegen VVV speelde."
+  },
+  "MMSARO02:164885090:mpeg21:a00054": {
+   "soort": "overig",
+   "bijschrift": "Spotprent bij Xerxes – VVV (2-2), 13 december 1953: de scheidsrechter floot goed, vooral de VVV-mars."
+  },
+  "MMCC02:211184017:mpeg21:a00055": {
+   "soort": "krantenknipsel",
+   "bijschrift": "Oud-PSV-doelman Lieuwe Steiger, toeschouwer bij PSV – VVV (0-1), oktober 1958."
+  },
+  "ddd:010614938:mpeg21:a0120": {
+   "bijschrift": "Trevor Ford (PSV) met rouwband voor PSV – VVV (3-0), 9 februari 1958: een minuut stilte voor de slachtoffers van de vliegramp van Manchester United."
+  },
+  "MMRHCE02:163630023:mpeg21:a00083": {
+   "soort": "krantenknipsel",
+   "bijschrift": "Onderste foto: een aanval van VVV op het doel van Holland Sport in Holland Sport – VVV (1-2), 26 oktober 1958. Boven: NAC – PSV."
+  },
+  "ddd:010418260:mpeg21:a0126": {
+   "bijschrift": "Krantenfoto bij een verslag over VVV en Limburgia, november 1954: doelman Kraay drukt vallend de bal tegen zich aan (welke wedstrijd, nog vast te stellen)."
+  }
+ },
+ "los_houden": {
+  "MMKB23:001576034:mpeg21:a00037": "andere uitsnede: naast Trevor Ford ook een spelmoment uit PSV – VVV"
+ }
+}

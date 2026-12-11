@@ -24,7 +24,8 @@ Personen:
 # wie staan erop, gescheiden door komma's: Gijs Nass, Jan Klaassens
 
 Fragment:
-# alleen bij een video: welk deel op de site komt, bijv. 1:23-2:10 (het hele bestand blijft bewaard)
+# verplicht bij een video: alleen dit deel wordt opgeslagen, bijv. 1:23-2:10
+# meerdere fragmenten uit één video: 1:23-2:10; 5:00-5:40 (de rest van de video wordt niet bewaard)
 
 Bijschrift:
 # korte beschrijving zoals op de site moet komen

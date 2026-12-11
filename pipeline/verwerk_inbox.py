@@ -14,7 +14,13 @@ Per beeld in inbox/:
   - een tekstbestand met dezelfde naam (foto.jpg + foto.txt) geeft de beschrijving: regels
     'Sleutel: waarde' (zie docs/foto-sjabloon.txt) worden velden, overige tekst wordt het bijschrift
   - map.txt in een map geldt voor alle beelden in die map; een eigen foto.txt gaat voor
-  - bij een video geeft 'Fragment: 1:23-2:10' het deel dat de site afspeelt (het hele bestand blijft bewaard)
+  - video: alleen FRAGMENTEN worden opgeslagen, nooit een hele video (besluit Dave 11-12-2026).
+    'Fragment: 1:23-2:10' (meerdere: '1:23-2:10; 5:00-5:40') knipt elk fragment los; origineel en webversie
+    bevatten alleen dat stuk. Een video zonder Fragment-regel blijft in de inbox staan en wordt gemeld.
+  - machinevelden in het .txt-bestand (bijv. uit scripts/delpher_inbox_pakket.py): 'Koppelingen:
+    wedstrijd:1937-04-18; seizoen:1936-1937; persoon:faas-wilkes', 'Bron:', 'Bron-url:', 'Datum:',
+    'Rechten:', 'Delpher-id:' en 'Status: wacht_op_rechten' worden direct in het record gezet. Alleen als
+    elke koppeling bestaat; anders blijft het record 'te_beschrijven'. De inbox publiceert nooit zelf.
   - een .zip (bijv. een OneDrive-download van een hele map) wordt eerst uitgepakt in inbox/,
     met behoud van de mappenstructuur; daarna verdwijnt de zip
 Daarna beschrijft Claude het beeld en legt de koppelingen.
@@ -40,24 +46,30 @@ WEB_MAX, THUMB_MAX = 2000, 480
 VIDEO_MAX = 1280   # webversie van een video: H.264, langste zijde max. 1280 px
 
 
-def video_verwerk(raw, ext):
-    """Video -> (webversie mp4, thumbnail jpg, breed, hoog, duur in s) met ffmpeg."""
+def video_fragment(raw, ext, van, tot):
+    """Eén fragment uit een video -> (origineel-fragment, webversie mp4, thumbnail jpg, breed, hoog, duur in s).
+    Het origineel-fragment is een kopie zonder hercodering (begint op het keyframe vlak vóór 'van');
+    de webversie is precies van 'van' tot 'tot', H.264, max. 1280 px. De rest van de video wordt niet bewaard."""
     import subprocess, tempfile
     with tempfile.TemporaryDirectory() as t:
-        src, web, frame = os.path.join(t, 'in' + ext), os.path.join(t, 'web.mp4'), os.path.join(t, 'frame.jpg')
+        src, org, web, frame = (os.path.join(t, n) for n in ('in' + ext, 'org' + ext, 'web.mp4', 'frame.jpg'))
         open(src, 'wb').write(raw)
         info = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
                                           'stream=width,height:format=duration', '-of', 'json', src],
                                          capture_output=True, check=True).stdout)
         w, h = info['streams'][0]['width'], info['streams'][0]['height']
-        duur = float(info.get('format', {}).get('duration') or 0)
+        totaal = float(info.get('format', {}).get('duration') or 0)
+        if totaal and van >= totaal: raise ValueError(f'fragment begint na het einde ({totaal:.0f} s)')
+        tot = min(tot, totaal) if totaal else tot
+        rng = ['-ss', f'{van:.2f}', '-to', f'{tot:.2f}']
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', *rng, '-i', src, '-map', '0', '-c', 'copy', org], check=True)
         schaal = f"scale='if(gt(iw,ih),min({VIDEO_MAX},iw),-2)':'if(gt(iw,ih),-2,min({VIDEO_MAX},ih))'"
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-vf', schaal, '-c:v', 'libx264', '-preset', 'veryfast',
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', *rng, '-i', src, '-vf', schaal, '-c:v', 'libx264', '-preset', 'veryfast',
                         '-crf', '24', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', web], check=True)
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(round(min(duur * 0.1, 10), 2)), '-i', src,
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{van + min((tot - van) * 0.1, 5):.2f}', '-i', src,
                         '-frames:v', '1', frame], check=True)
         thumb, _ = verklein(Image.open(frame), THUMB_MAX)
-        return open(web, 'rb').read(), thumb, w, h, round(duur, 1)
+        return open(org, 'rb').read(), open(web, 'rb').read(), thumb, w, h, round(tot - van, 1)
 
 
 def client():
@@ -96,7 +108,8 @@ VELDEN = {'soort': 'soort', 'datum': 'datum', 'seizoen': 'seizoen', 'wedstrijd':
           'personen': 'personen', 'spelers': 'personen', 'wie': 'personen', 'club': 'club',
           'bron': 'bron', 'fotograaf': 'fotograaf', 'rechten': 'rechten', 'publiceren': 'publiceren',
           'bijschrift': 'bijschrift', 'omschrijving': 'bijschrift', 'opmerking': 'opmerking', 'plaats': 'plaats',
-          'fragment': 'fragment', 'van-tot': 'fragment'}
+          'fragment': 'fragment', 'van-tot': 'fragment', 'fragmenten': 'fragment',
+          'koppelingen': 'koppelingen', 'bron-url': 'bron-url', 'status': 'status', 'delpher-id': 'delpher-id'}
 RIJEN = ('staand', 'zittend', 'gehurkt', 'liggend', 'boven', 'midden', 'onder', 'achter', 'voor', 'v.l.n.r')
 SOORT_OK = {'portret', 'teamfoto', 'wedstrijdfoto', 'poster', 'logo', 'krantenknipsel', 'document',
             'programmaboekje', 'stadion', 'video', 'audio', 'overig'}
@@ -136,14 +149,57 @@ def lees_fragment(t):
     return fr
 
 
+def lees_fragmenten(t):
+    """'1:23-2:10; 5:00-5:40' -> [{'van','tot'}, ...]; alleen fragmenten met begin én einde (tot > van)."""
+    uit = []
+    for deel in re.split(r'[;,]', t or ''):
+        fr = lees_fragment(deel)
+        if fr and fr.get('tot') and fr['tot'] > fr['van']: uit.append(fr)
+    return uit
+
+
+_GELDIG = None
+def geldige_ids():
+    """Bestaande personen, wedstrijden, seizoenen en clubs (zelfde regels als build_beelden.py)."""
+    global _GELDIG
+    if _GELDIG is None:
+        sys.path.insert(0, HERE)
+        from build_beelden import wedstrijd_ids
+        d = json.load(open(os.path.join(HERE, '..', 'site', 'data.json'), encoding='utf-8'))
+        _GELDIG = {'persoon': {p['id'] for p in d['players']} | {s['id'] for s in d['staff']},
+                   'wedstrijd': set(wedstrijd_ids(d['matches'])),
+                   'seizoen': set(d['levels']) | set(d['squads']['s']) | set(d['tables']),
+                   'club': set(d['clubs']) | {m['o'] for m in d['matches']} | {'VVV-Venlo'}}
+    return _GELDIG
+
+
+def lees_koppelingen(t):
+    """'wedstrijd:1937-04-18; seizoen:1936-1937; persoon:faas-wilkes' -> (koppelingen, onbekend)."""
+    kop, mis = [], []
+    for deel in (t or '').split(';'):
+        typ, _, i = deel.strip().partition(':')
+        typ, i = typ.strip().lower(), i.strip()
+        if not typ or not i: continue
+        if i in geldige_ids().get(typ, ()): kop.append({'type': typ, 'id': i})
+        else: mis.append(f'{typ}:{i}')
+    return kop, mis
+
+
 def toepassen(rec, velden, bijschrift):
     if velden: rec['aanlevering'] = velden
-    if rec.get('soort') == 'video' and velden.get('fragment'):
-        fr = lees_fragment(velden['fragment'])
-        if fr: rec['fragment'] = fr
     if bijschrift: rec['bijschrift'] = bijschrift
     s = velden.get('soort', '').lower()
-    if s in SOORT_OK: rec['soort'] = s
+    if s in SOORT_OK and rec.get('soort') != 'video': rec['soort'] = s
+    # machinevelden: direct in het record (de inbox publiceert nooit zelf, zie status)
+    if re.fullmatch(r'\d{4}(-\d{2}(-\d{2})?)?', velden.get('datum', '')): rec['datum'] = velden['datum']
+    for veld, doel in (('bron', 'bron'), ('bron-url', 'bron_url'), ('rechten', 'toestemming'), ('delpher-id', 'delpher_id')):
+        if velden.get(veld): rec[doel] = velden[veld]
+    if velden.get('koppelingen'):
+        kop, mis = lees_koppelingen(velden['koppelingen'])
+        rec['koppelingen'] = kop
+        if mis: rec.setdefault('aanlevering', {})['_onbekende_koppelingen'] = mis
+        elif kop and rec.get('bron') and velden.get('status') == 'wacht_op_rechten':
+            rec['status'] = 'wacht_op_rechten'   # beschreven, maar nog niet publiceren
 
 
 ZIP_SKIP = {'desktop.ini', 'thumbs.db', '.ds_store'}
@@ -188,6 +244,7 @@ def main():
     pak_zips_uit(s3, b_org)
     cat = json.load(open(CAT, encoding='utf-8'))
     bekend = {b['sha256']: b for b in cat['beelden'] if b.get('sha256')}
+    delpher = {b['delpher_id'] for b in cat['beelden'] if b.get('delpher_id')}
     # nooit een ID hergebruiken, ook niet van verwijderde records
     nr = max([int(b['id'][1:]) for b in cat['beelden']] + [cat.get('_hoogste_id_ooit', 0)])
 
@@ -200,63 +257,95 @@ def main():
         if os.path.basename(k).lower() == 'map.txt':
             mappen[os.path.dirname(k)] = lees_txt(s3.get_object(Bucket=b_org, Key=k)['Body'].read().decode('utf-8', 'replace'))
     nieuw, dubbel, overgeslagen = 0, 0, []
+    def opslaan():
+        json.dump(cat, open(CAT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
     for key in sorted(objs):
         stam, ext = os.path.splitext(key)
         is_video = ext.lower() in VIDEO_EXT
         if ext.lower() not in BEELD_EXT and not is_video:
             if ext.lower() != '.txt': overgeslagen.append(key)
             continue
-        raw = s3.get_object(Bucket=b_org, Key=key)['Body'].read()
-        sha = hashlib.sha256(raw).hexdigest()
-        if sha in bekend:
-            # zelfde beeld nog eens aangeleverd: een meegeleverd bijschrift alsnog gebruiken
-            if stam in teksten:
-                v2, txt = lees_txt(s3.get_object(Bucket=b_org, Key=teksten[stam])['Body'].read().decode('utf-8', 'replace'))
-                if v2 and not bekend[sha].get('aanlevering'): bekend[sha]['aanlevering'] = v2
-                if txt and not bekend[sha].get('bijschrift'):
-                    bekend[sha]['bijschrift'] = txt
-                    json.dump(cat, open(CAT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-                s3.delete_object(Bucket=b_org, Key=teksten[stam])
-            s3.delete_object(Bucket=b_org, Key=key); dubbel += 1; continue
-        if is_video:
-            try:
-                web, thumb, vb, vh, duur = video_verwerk(raw, ext.lower())
-            except Exception as e:  # noqa: BLE001
-                overgeslagen.append(f'{key} (video: {e})'); continue
-            img = None
-        else:
-            try:
-                img = Image.open(io.BytesIO(raw)); img.load()
-            except Exception as e:  # noqa: BLE001
-                overgeslagen.append(f'{key} ({e})'); continue
-            web, size = verklein(img, WEB_MAX)
-            thumb, _ = verklein(img, THUMB_MAX)
-        nr += 1; bid = f'b{nr:04d}'
-        webkey = f'web/{bid}.mp4' if is_video else f'web/{bid}.jpg'
-        s3.put_object(Bucket=b_org, Key=f'originelen/{bid}{ext.lower()}', Body=raw)
-        s3.put_object(Bucket=b_web, Key=webkey, Body=web, ContentType='video/mp4' if is_video else 'image/jpeg',
-                      CacheControl='public, max-age=31536000, immutable')
-        s3.put_object(Bucket=b_web, Key=f'thumb/{bid}.jpg', Body=thumb, ContentType='image/jpeg',
-                      CacheControl='public, max-age=31536000, immutable')
-        rec = {'id': bid, 'opslag': 'r2', 'bestand': webkey, 'thumb': f'thumb/{bid}.jpg',
-               'origineel': f'originelen/{bid}{ext.lower()}', 'soort': 'video' if is_video else 'overig',
-               'status': 'te_beschrijven', 'aangeleverd_als': key[len('inbox/'):],   # incl. mappen (seizoen/wedstrijd)
-               'toegevoegd': date.today().isoformat(), 'sha256': sha,
-               'formaat': {'breed': vb, 'hoog': vh, 'duur_s': duur} if is_video else {'breed': img.width, 'hoog': img.height},
-               'koppelingen': []}
-        d = exif_datum(img) if img else None
-        if d: rec['datum_exif'] = d
+        # beschrijving: map.txt van de map, daarboven een eigen .txt
         velden, bijschrift = dict(mappen.get(os.path.dirname(key), ({}, ''))[0]), mappen.get(os.path.dirname(key), ({}, ''))[1]
         if stam in teksten:
             v2, b2 = lees_txt(s3.get_object(Bucket=b_org, Key=teksten[stam])['Body'].read().decode('utf-8', 'replace'))
             velden.update(v2); bijschrift = b2 or bijschrift
-            s3.delete_object(Bucket=b_org, Key=teksten[stam])
+        raw = s3.get_object(Bucket=b_org, Key=key)['Body'].read()
+        sha_bestand = hashlib.sha256(raw).hexdigest()
+
+        if is_video:
+            # alleen fragmenten opslaan, nooit de hele video (besluit Dave 11-12-2026)
+            frs = lees_fragmenten(velden.get('fragment', ''))
+            if not frs:
+                overgeslagen.append(f"{key} (video zonder 'Fragment: van-tot' in een .txt: niet opgeslagen, blijft in de inbox)")
+                continue
+            for fr in frs:
+                sha = hashlib.sha256(f"{sha_bestand}:{fr['van']}-{fr['tot']}".encode()).hexdigest()
+                if sha in bekend: dubbel += 1; continue
+                try:
+                    org, web, thumb, vb, vh, duur = video_fragment(raw, ext.lower(), fr['van'], fr['tot'])
+                except Exception as e:  # noqa: BLE001
+                    overgeslagen.append(f'{key} (fragment {fr}: {e})'); continue
+                nr += 1; bid = f'b{nr:04d}'
+                s3.put_object(Bucket=b_org, Key=f'originelen/{bid}{ext.lower()}', Body=org)
+                s3.put_object(Bucket=b_web, Key=f'web/{bid}.mp4', Body=web, ContentType='video/mp4',
+                              CacheControl='public, max-age=31536000, immutable')
+                s3.put_object(Bucket=b_web, Key=f'thumb/{bid}.jpg', Body=thumb, ContentType='image/jpeg',
+                              CacheControl='public, max-age=31536000, immutable')
+                rec = {'id': bid, 'opslag': 'r2', 'bestand': f'web/{bid}.mp4', 'thumb': f'thumb/{bid}.jpg',
+                       'origineel': f'originelen/{bid}{ext.lower()}', 'soort': 'video',
+                       'status': 'te_beschrijven', 'aangeleverd_als': key[len('inbox/'):],
+                       'fragment_uit': {'van': fr['van'], 'tot': fr['tot']},   # plek in de aangeleverde video
+                       'toegevoegd': date.today().isoformat(), 'sha256': sha,
+                       'formaat': {'breed': vb, 'hoog': vh, 'duur_s': duur}, 'koppelingen': []}
+                toepassen(rec, velden, bijschrift)
+                cat['beelden'].append(rec); bekend[sha] = rec; nieuw += 1
+                cat['_hoogste_id_ooit'] = nr; opslaan()
+            if stam in teksten: s3.delete_object(Bucket=b_org, Key=teksten[stam])
+            s3.delete_object(Bucket=b_org, Key=key)
+            continue
+
+        sha = sha_bestand
+        if velden.get('delpher-id') in delpher and sha not in bekend:
+            # zelfde Delpher-foto al in de beeldbank (andere scan): niet nog eens opslaan
+            overgeslagen.append(f"{key} (Delpher {velden['delpher-id']} staat al in de catalogus)")
+            if stam in teksten: s3.delete_object(Bucket=b_org, Key=teksten[stam])
+            s3.delete_object(Bucket=b_org, Key=key); continue
+        if sha in bekend:
+            # zelfde beeld nog eens aangeleverd: een meegeleverd bijschrift alsnog gebruiken
+            if stam in teksten:
+                if velden and not bekend[sha].get('aanlevering'): bekend[sha]['aanlevering'] = velden
+                if bijschrift and not bekend[sha].get('bijschrift'): bekend[sha]['bijschrift'] = bijschrift
+                opslaan()
+                s3.delete_object(Bucket=b_org, Key=teksten[stam])
+            s3.delete_object(Bucket=b_org, Key=key); dubbel += 1; continue
+        try:
+            img = Image.open(io.BytesIO(raw)); img.load()
+        except Exception as e:  # noqa: BLE001
+            overgeslagen.append(f'{key} ({e})'); continue
+        web, size = verklein(img, WEB_MAX)
+        thumb, _ = verklein(img, THUMB_MAX)
+        nr += 1; bid = f'b{nr:04d}'
+        s3.put_object(Bucket=b_org, Key=f'originelen/{bid}{ext.lower()}', Body=raw)
+        s3.put_object(Bucket=b_web, Key=f'web/{bid}.jpg', Body=web, ContentType='image/jpeg',
+                      CacheControl='public, max-age=31536000, immutable')
+        s3.put_object(Bucket=b_web, Key=f'thumb/{bid}.jpg', Body=thumb, ContentType='image/jpeg',
+                      CacheControl='public, max-age=31536000, immutable')
+        rec = {'id': bid, 'opslag': 'r2', 'bestand': f'web/{bid}.jpg', 'thumb': f'thumb/{bid}.jpg',
+               'origineel': f'originelen/{bid}{ext.lower()}', 'soort': 'overig',
+               'status': 'te_beschrijven', 'aangeleverd_als': key[len('inbox/'):],   # incl. mappen (seizoen/wedstrijd)
+               'toegevoegd': date.today().isoformat(), 'sha256': sha,
+               'formaat': {'breed': img.width, 'hoog': img.height}, 'koppelingen': []}
+        d = exif_datum(img)
+        if d: rec['datum_exif'] = d
         toepassen(rec, velden, bijschrift)
+        if stam in teksten: s3.delete_object(Bucket=b_org, Key=teksten[stam])
         cat['beelden'].append(rec); bekend[sha] = rec; nieuw += 1
+        if rec.get('delpher_id'): delpher.add(rec['delpher_id'])
         cat['_hoogste_id_ooit'] = nr
         s3.delete_object(Bucket=b_org, Key=key)
-        # na elk beeld opslaan, zodat een afgebroken run niets kwijtraakt
-        json.dump(cat, open(CAT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        opslaan()   # na elk beeld opslaan, zodat een afgebroken run niets kwijtraakt
     # map.txt opruimen als er in die map geen beelden meer in de inbox staan
     for m in mappen:
         rest = [o['Key'] for page in s3.get_paginator('list_objects_v2').paginate(Bucket=b_org, Prefix=m + '/') for o in page.get('Contents', [])
