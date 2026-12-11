@@ -266,33 +266,33 @@ Dit seizoen is het negende seizoen waarbij de [[Kampioensschild|gouden/bronzen k
 |source=[https://keukenkampioendivisie.nl/klassement keukenkampioendivisie.nl (via seizoen 2026/27)]
 
 <!--Hier de plaatsen van de teams bijwerken-->
-|team_order=HER, NAC, VVV, ALM, RJC, MVV, VOL, EMM, GRA, JAJ, RKC, TOP, DBO, JAZ, JPS, EIN, HEL, VIT, DOR, JUT
+|team_order=HER, NAC, VVV, ALM, RJC, RKC, MVV, VOL, EMM, JAJ, GRA, TOP, JAZ, JPS, DBO, EIN, HEL, VIT, DOR, JUT
 
 <!--De posities van de gekoppelde kwalificaties hier bijwerken-->
 |result1=CH |result2=ERE |result3=PO |result4=PO |result5=PO |result6=PO |result7=PO |result8=PO |result20=TD
 
 <!--Resultaten van de teams hier bijwerken, de posities in de stand hoeven hier niet gewisseld te worden. Dat wordt hierboven automatisch gedaan. Vergeet niet de update parameter aan te passen-->
-|update={{datum|06-12-2026}}
-|win_ALM=10 |draw_ALM=1 |loss_ALM= 6 |gf_ALM=37 |ga_ALM=21
+|update={{datum|08-12-2026}}
+|win_ALM=10 |draw_ALM=1 |loss_ALM= 7 |gf_ALM=38 |ga_ALM=24
 |win_DBO= 6 |draw_DBO=5 |loss_DBO= 7 |gf_DBO=29 |ga_DBO=34
-|win_DOR= 4 |draw_DOR=3 |loss_DOR=10 |gf_DOR=22 |ga_DOR=41
+|win_DOR= 5 |draw_DOR=3 |loss_DOR=10 |gf_DOR=24 |ga_DOR=42
 |win_EIN= 6 |draw_EIN=2 |loss_EIN= 9 |gf_EIN=24 |ga_EIN=34
 |win_EMM= 8 |draw_EMM=1 |loss_EMM= 8 |gf_EMM=28 |ga_EMM=38
-|win_GRA= 7 |draw_GRA=3 |loss_GRA= 7 |gf_GRA=24 |ga_GRA=30
+|win_GRA= 7 |draw_GRA=3 |loss_GRA= 8 |gf_GRA=25 |ga_GRA=33
 |win_HEL= 5 |draw_HEL=3 |loss_HEL= 9 |gf_HEL=34 |ga_HEL=39
 |win_HER=14 |draw_HER=3 |loss_HER= 1 |gf_HER=59 |ga_HER=21
 |win_JAJ= 6 |draw_JAJ=6 |loss_JAJ= 6 |gf_JAJ=33 |ga_JAJ=37
-|win_JAZ= 6 |draw_JAZ=2 |loss_JAZ= 9 |gf_JAZ=36 |ga_JAZ=38
-|win_JPS= 5 |draw_JPS=5 |loss_JPS= 7 |gf_JPS=24 |ga_JPS=29
-|win_JUT= 4 |draw_JUT=2 |loss_JUT=11 |gf_JUT=27 |ga_JUT=40
+|win_JAZ= 7 |draw_JAZ=2 |loss_JAZ= 9 |gf_JAZ=37 |ga_JAZ=38
+|win_JPS= 6 |draw_JPS=5 |loss_JPS= 7 |gf_JPS=27 |ga_JPS=30
+|win_JUT= 5 |draw_JUT=2 |loss_JUT=11 |gf_JUT=30 |ga_JUT=41
 |win_MVV= 8 |draw_MVV=2 |loss_MVV= 8 |gf_MVV=24 |ga_MVV=37
 |win_NAC=10 |draw_NAC=4 |loss_NAC= 4 |gf_NAC=39 |ga_NAC=26
-|win_RKC= 5 |draw_RKC=8 |loss_RKC= 4 |gf_RKC=33 |ga_RKC=23
+|win_RKC= 6 |draw_RKC=8 |loss_RKC= 4 |gf_RKC=36 |ga_RKC=23
 |win_RJC= 8 |draw_RJC=4 |loss_RJC= 6 |gf_RJC=22 |ga_RJC=22
-|win_TOP= 7 |draw_TOP=2 |loss_TOP= 8 |gf_TOP=25 |ga_TOP=24
-|win_VIT= 5 |draw_VIT=3 |loss_VIT= 9 |gf_VIT=20 |ga_VIT=27
+|win_TOP= 7 |draw_TOP=2 |loss_TOP= 9 |gf_TOP=25 |ga_TOP=25
+|win_VIT= 5 |draw_VIT=3 |loss_VIT=10 |gf_VIT=21 |ga_VIT=29
 |win_VOL= 8 |draw_VOL=1 |loss_VOL= 8 |gf_VOL=36 |ga_VOL=29
-|win_VVV=10 |draw_VVV=2 |loss_VVV= 5 |gf_VVV=41 |ga_VVV=27
+|win_VVV=10 |draw_VVV=2 |loss_VVV= 6 |gf_VVV=41 |ga_VVV=30
 
 <!-- De groepsparameters worden "misbruikt" voor de winst/verlies/stabiel indicator -->
 |group_ALM={{verlies}}
@@ -303,11 +303,11 @@ Dit seizoen is het negende seizoen waarbij de [[Kampioensschild|gouden/bronzen k
 |group_GRA={{verlies}}
 |group_HEL={{winst}}
 |group_HER={{stabiel}}
-|group_JAJ={{stabiel}}
+|group_JAJ={{winst}}
 |group_JAZ={{verlies}}
-|group_JPS={{stabiel}}
+|group_JPS={{winst}}
 |group_JUT={{verlies}}
-|group_MVV={{stabiel}}
+|group_MVV={{verlies}}
 |group_NAC={{stabiel}}
 |group_RKC={{winst}}
 |group_RJC={{stabiel}}
@@ -437,30 +437,30 @@ Dit seizoen is het negende seizoen waarbij de [[Kampioensschild|gouden/bronzen k
 |source=[https://keukenkampioendivisie.nl/periodeklassement keukenkampioendivisie.nl (via seizoen 2026/27)]
 
 <!--Hier de plaatsen van de teams bijwerken-->
-|team_order=HER, NAC, JAJ, GRA, DBO, RJC, VVV, TOP, VOL, MVV, RKC, ALM, HEL, EIN, JPS, DOR, JAZ, JUT, EMM, VIT
+|team_order=HER, NAC, JAJ, GRA, RKC, DBO, RJC, TOP, VVV, VOL, JPS, JUT, DOR, JAZ, MVV, HEL, EIN, ALM, EMM, VIT
 
 <!--Resultaten van de teams hier bijwerken, de posities in de stand hoeven hier niet gewisseld te worden. Dat wordt hierboven automatisch gedaan. Vergeet niet de update parameter aan te passen-->
-|update={{datum|06-12-2026}}
-|win_ALM=3 |draw_ALM=0 |loss_ALM=4 |gf_ALM=15 |ga_ALM=14
+|update={{datum|08-12-2026}}
+|win_ALM=3 |draw_ALM=0 |loss_ALM=5 |gf_ALM=16 |ga_ALM=17
 |win_DBO=3 |draw_DBO=3 |loss_DBO=2 |gf_DBO=15 |ga_DBO=16
-|win_DOR=2 |draw_DOR=1 |loss_DOR=4 |gf_DOR= 9 |ga_DOR=14
+|win_DOR=3 |draw_DOR=1 |loss_DOR=4 |gf_DOR=11 |ga_DOR=15
 |win_EIN=3 |draw_EIN=0 |loss_EIN=4 |gf_EIN= 9 |ga_EIN=12
 |win_EMM=2 |draw_EMM=0 |loss_EMM=5 |gf_EMM= 6 |ga_EMM=20
-|win_GRA=4 |draw_GRA=1 |loss_GRA=2 |gf_GRA=11 |ga_GRA= 7
+|win_GRA=4 |draw_GRA=1 |loss_GRA=3 |gf_GRA=12 |ga_GRA=10
 |win_HEL=3 |draw_HEL=0 |loss_HEL=4 |gf_HEL=18 |ga_HEL=20
 |win_HER=6 |draw_HER=2 |loss_HER=0 |gf_HER=28 |ga_HER= 9
 |win_JAJ=4 |draw_JAJ=4 |loss_JAJ=0 |gf_JAJ=20 |ga_JAJ=12
-|win_JAZ=2 |draw_JAZ=1 |loss_JAZ=4 |gf_JAZ=14 |ga_JAZ=20
-|win_JPS=2 |draw_JPS=1 |loss_JPS=4 |gf_JPS= 9 |ga_JPS=12
-|win_JUT=2 |draw_JUT=1 |loss_JUT=4 |gf_JUT=11 |ga_JUT=17
+|win_JAZ=3 |draw_JAZ=1 |loss_JAZ=4 |gf_JAZ=15 |ga_JAZ=20
+|win_JPS=3 |draw_JPS=1 |loss_JPS=4 |gf_JPS=12 |ga_JPS=13
+|win_JUT=3 |draw_JUT=1 |loss_JUT=4 |gf_JUT=14 |ga_JUT=18
 |win_MVV=3 |draw_MVV=1 |loss_MVV=4 |gf_MVV=11 |ga_MVV=17
 |win_NAC=5 |draw_NAC=2 |loss_NAC=1 |gf_NAC=19 |ga_NAC= 7
-|win_RKC=2 |draw_RKC=3 |loss_RKC=2 |gf_RKC=14 |ga_RKC= 8
+|win_RKC=3 |draw_RKC=3 |loss_RKC=2 |gf_RKC=17 |ga_RKC= 8
 |win_RJC=4 |draw_RJC=0 |loss_RJC=4 |gf_RJC=12 |ga_RJC=14
-|win_TOP=3 |draw_TOP=2 |loss_TOP=2 |gf_TOP=10 |ga_TOP= 9
-|win_VIT=1 |draw_VIT=1 |loss_VIT=5 |gf_VIT= 5 |ga_VIT=12
+|win_TOP=3 |draw_TOP=2 |loss_TOP=3 |gf_TOP=10 |ga_TOP=10
+|win_VIT=1 |draw_VIT=1 |loss_VIT=6 |gf_VIT= 6 |ga_VIT=14
 |win_VOL=3 |draw_VOL=1 |loss_VOL=3 |gf_VOL=14 |ga_VOL=12
-|win_VVV=3 |draw_VVV=2 |loss_VVV=2 |gf_VVV=15 |ga_VVV=13
+|win_VVV=3 |draw_VVV=2 |loss_VVV=3 |gf_VVV=15 |ga_VVV=16
 
 <!--Namen van de teams (wikilinks in de tabel)-->
 |name_ALM=[[Almere City FC]]
@@ -1068,7 +1068,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 {{#invoke:Sports results|main|matches_style=FBR
 |source=[https://nos.nl/sport/voetbal/uitslagen/eerste-divisie/wedstrijden nos.nl], [https://keukenkampioendivisie.nl/programma keukenkampioendivisie.nl] en [https://www.flashscore.nl/voetbal/nederland/keuken-kampioen-divisie-2026-2027/uitslagen/ flashscore.nl]
 |solid_cell=grey
-|update={{datum|06-12-2026}}
+|update={{datum|08-12-2026}}
 
 |team_order=ALM, DBO, DOR, EIN, EMM, GRA, HEL, HER, JAJ, JAZ, JPS, JUT, MVV, NAC, RKC, RJC, TOP, VIT, VOL, VVV
 
@@ -1131,7 +1131,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | match_DOR_RKC = 
 | match_DOR_RJC = 0–1
 | match_DOR_TOP = 
-| match_DOR_VIT = {{small|7 dec}}
+| match_DOR_VIT = 2–1
 | match_DOR_VOL = 
 | match_DOR_VVV = 2–4
 
@@ -1277,7 +1277,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | match_JAZ_NAC = 
 | match_JAZ_RKC = 
 | match_JAZ_RJC = 
-| match_JAZ_TOP = {{small|7 dec}}
+| match_JAZ_TOP = 1–0
 | match_JAZ_VIT = 
 | match_JAZ_VOL = 4–1
 | match_JAZ_VVV = 
@@ -1288,7 +1288,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | match_JPS_DOR = 0–1
 | match_JPS_EIN = [[Lichtstadderby| ]]
 | match_JPS_EMM = 
-| match_JPS_GRA = 
+| match_JPS_GRA = 3–1
 | match_JPS_HEL = 
 | match_JPS_HER = 
 | match_JPS_JAJ = 1–1
@@ -1304,7 +1304,7 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | match_JPS_VVV = 
 
 | name_JUT = [[Jong FC Utrecht]]
-| match_JUT_ALM = {{small|7 dec}}
+| match_JUT_ALM = 3–1
 | match_JUT_DBO = 
 | match_JUT_DOR = 3–2
 | match_JUT_EIN = 0–0
@@ -1486,19 +1486,19 @@ Alle wedstrijden van dit seizoen tellen mee voor de periodestanden. Na speelrond
 | match_VVV_JUT = 
 | match_VVV_MVV = 
 | match_VVV_NAC = 
-| match_VVV_RKC = {{small|8 dec}}
+| match_VVV_RKC = 0–3
 | match_VVV_RJC = 2–0
 | match_VVV_TOP = 3–1
 | match_VVV_VIT = 
 | match_VVV_VOL = 
 
 | match_VIT_GRA_note = De wedstrijd tussen Vitesse en De Graafschap van 8 november 2026 werd afgelast, doordat supporters de spelersbus van De Graafschap blokkeerden en zij niet konden afreizen naar Arnhem.<ref>{{Citeer web |url=https://nos.nl/artikel/2638547-boze-fans-de-graafschap-blokkeren-eigen-spelersbus-duel-bij-vitesse-gaat-niet-door |titel=Boze fans De Graafschap blokkeren eigen spelersbus, duel bij Vitesse gaat niet door |uitgever=[[Nederlandse Omroep Stichting|NOS]] |datum=8 november 2026 |bezochtdatum=8 november 2026}}</ref> De wedstrijd werd op 23 november 2026 ingehaald.<ref>{{Citeer web |url=https://www.knvb.nl/nieuws/betaald-voetbal/keuken-kampioen-divisie/72402/vitesse-%E2%80%93-de-graafschap-opnieuw-vastgesteld-op |titel=Vitesse – De Graafschap opnieuw vastgesteld op 23 november |uitgever=[[Koninklijke Nederlandse Voetbalbond|KNVB]] |datum=9 november 2026 |bezochtdatum=9 november 2026}}</ref>
-| match_DOR_VIT_note = De wedstrijd tussen FC Dordrecht en Vitesse van 27 november 2026 werd afgelast vanwege een bevroren speelveld.<ref name="KNVB27nov">{{Citeer web |url=https://www.knvb.nl/nieuws/betaald-voetbal/keuken-kampioen-divisie/72603/vier-vrijdagavondwedstrijden-keuken-kampioen |titel=Vier vrijdagavondwedstrijden in Keuken Kampioen Divisie afgelast |uitgever=[[Koninklijke Nederlandse Voetbalbond|KNVB]] |datum=27 november 2026 |bezochtdatum=28 november 2026}}</ref> De wedstrijd wordt op 7 december 2026 ingehaald.<ref name="KNVB30nov">{{Citeer web |url=https://www.knvb.nl/nieuws/betaald-voetbal/competitiezaken/72611/afgelaste-wedstrijden-keuken-kampioen-divisie-opnieuw |titel=Afgelaste wedstrijden Keuken Kampioen Divisie opnieuw ingepland |uitgever=[[Koninklijke Nederlandse Voetbalbond|KNVB]] |datum=30 november 2026 |bezochtdatum=3 december 2026}}</ref>
+| match_DOR_VIT_note = De wedstrijd tussen FC Dordrecht en Vitesse van 27 november 2026 werd afgelast vanwege een bevroren speelveld.<ref name="KNVB27nov">{{Citeer web |url=https://www.knvb.nl/nieuws/betaald-voetbal/keuken-kampioen-divisie/72603/vier-vrijdagavondwedstrijden-keuken-kampioen |titel=Vier vrijdagavondwedstrijden in Keuken Kampioen Divisie afgelast |uitgever=[[Koninklijke Nederlandse Voetbalbond|KNVB]] |datum=27 november 2026 |bezochtdatum=28 november 2026}}</ref> De wedstrijd werd op 7 december 2026 ingehaald.<ref name="KNVB30nov">{{Citeer web |url=https://www.knvb.nl/nieuws/betaald-voetbal/competitiezaken/72611/afgelaste-wedstrijden-keuken-kampioen-divisie-opnieuw |titel=Afgelaste wedstrijden Keuken Kampioen Divisie opnieuw ingepland |uitgever=[[Koninklijke Nederlandse Voetbalbond|KNVB]] |datum=30 november 2026 |bezochtdatum=3 december 2026}}</ref>
 | match_EMM_HEL_note = De wedstrijd tussen FC Emmen en Helmond Sport van 28 november 2026 werd afgelast vanwege een bevroren speelveld.<ref>{{Citeer web |url=https://www.knvb.nl/nieuws/betaald-voetbal/keuken-kampioen-divisie/72609/ook-fc-emmen-helmond-sport-afgelast-vanwege |titel=Ook FC Emmen - Helmond Sport afgelast vanwege weersomstandigheden |uitgever=[[Koninklijke Nederlandse Voetbalbond|KNVB]] |datum=27 november 2026 |bezochtdatum=28 november 2026}}</ref> De wedstrijd wordt op 14 december 2026 ingehaald.<ref name="KNVB2dec">{{Citeer web |url=https://www.knvb.nl/nieuws/betaald-voetbal/keuken-kampioen-divisie/72623/fc-emmen-helmond-sport-en-fc-volendam-fc |titel=FC Emmen - Helmond Sport en FC Volendam - FC Eindhoven ingehaald op 14 december |uitgever=[[Koninklijke Nederlandse Voetbalbond|KNVB]] |datum=2 december 2026 |bezochtdatum=3 december 2026}}</ref>
-| match_JAZ_TOP_note = De wedstrijd tussen Jong AZ en TOP Oss van 27 november 2026 werd afgelast vanwege een bevroren speelveld.<ref name="KNVB27nov"/> De wedstrijd wordt op 7 december 2026 ingehaald.<ref name="KNVB30nov"/>
-| match_JUT_ALM_note = De wedstrijd tussen Jong FC Utrecht en Almere City FC van 27 november 2026 werd afgelast vanwege een bevroren speelveld.<ref name="KNVB27nov"/> De wedstrijd wordt op 7 december 2026 ingehaald.<ref name="KNVB30nov"/>
+| match_JAZ_TOP_note = De wedstrijd tussen Jong AZ en TOP Oss van 27 november 2026 werd afgelast vanwege een bevroren speelveld.<ref name="KNVB27nov"/> De wedstrijd werd op 7 december 2026 ingehaald.<ref name="KNVB30nov"/>
+| match_JUT_ALM_note = De wedstrijd tussen Jong FC Utrecht en Almere City FC van 27 november 2026 werd afgelast vanwege een bevroren speelveld.<ref name="KNVB27nov"/> De wedstrijd werd op 7 december 2026 ingehaald.<ref name="KNVB30nov"/>
 | match_VOL_EIN_note = De wedstrijd tussen FC Volendam en FC Eindhoven van 29 november 2026 werd afgelast vanwege een bevroren speelveld.<ref>{{Citeer web |url=https://www.knvb.nl/nieuws/betaald-voetbal/keuken-kampioen-divisie/72610/fc-volendam-%E2%80%93-fc-eindhoven-afgelast |titel=FC Volendam – FC Eindhoven afgelast |uitgever=[[Koninklijke Nederlandse Voetbalbond|KNVB]] |datum=28 november 2026 |bezochtdatum=28 november 2026}}</ref> De wedstrijd wordt op 14 december 2026 ingehaald.<ref name="KNVB2dec"/>
-| match_VVV_RKC_note = De wedstrijd tussen VVV-Venlo en RKC Waalwijk van 27 november 2026 werd afgelast vanwege een bevroren speelveld.<ref name="KNVB27nov"/> De wedstrijd wordt op 8 december 2026 ingehaald.<ref name="KNVB30nov"/>
+| match_VVV_RKC_note = De wedstrijd tussen VVV-Venlo en RKC Waalwijk van 27 november 2026 werd afgelast vanwege een bevroren speelveld.<ref name="KNVB27nov"/> De wedstrijd werd op 8 december 2026 ingehaald.<ref name="KNVB30nov"/>
 }}</div>
 
 === Toeschouwersaantallen ===
