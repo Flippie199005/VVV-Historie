@@ -666,7 +666,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - De OneDrive-collectie verder beschrijven en naar R2 overzetten.
 
 **Klaar voor andere chat**
-- —
+- **Ontwerp (ChatGPT), `site/index.html`:** de clubbadge haalt één logo per club uit `media.json` →
+  `clubs[club].logo` en kent geen periodes. Oude logo's (ADO Den Haag, MVV Maastricht, Ajax) verschijnen daar
+  dus niet. Voorstel: bij een wedstrijd of seizoen het logo uit `stats.json` → `logo_per_seizoen[seizoen][club]`
+  nemen, zoals `site/claude/` al doet (verzoek 15).
 
 ## F – Beheersite
 
