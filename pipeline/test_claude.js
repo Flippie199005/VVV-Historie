@@ -99,6 +99,12 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/seizoenen');{const r=[...nw.document.querySelectorAll('#main tbody tr')];const r77=r.find(x=>/1976-1977/.test(x.textContent));ok(r77&&r77.classList.contains('k-rw')&&r77.querySelector('img.badge'),'1976-1977: rood-wit en logo');const r03=r.find(x=>/2003-2004/.test(x.textContent));ok(r03&&r03.classList.contains('k-gz'),'2003-2004 geel-zwart');
    const lg=r.find(x=>/1983-1984/.test(x.textContent)).querySelector('img.badge');ok(lg&&lg.src.endsWith(ST.logo_per_seizoen['1983-1984']['VVV-Venlo']),'logo 1983-1984 uit logo_per_seizoen')}
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('section.hero.rw'),'seizoenspagina 1976-1977 in rood');
+  // clubkleuren per periode en degradatiecompetitie 1914
+  await go(nw,'#/seizoenen');{const r=[...nw.document.querySelectorAll('#main tbody tr')];const kl=s=>(r.find(x=>new RegExp(s).test(x.textContent))||{classList:{contains:()=>false}}).classList;const RW=new Set((DD.clubkleuren||[]).filter(x=>/rood/.test(x.tekst)).flatMap(x=>x.seizoenen));
+   ok([...RW].every(s=>kl(s).contains('k-rw')),'rood-wit volgens clubkleuren');ok(kl('1966-1967').contains('k-gz')&&kl('1982-1983').contains('k-gz'),'1966-67 en 1982-83 niet rood')}
+  await go(nw,'#/seizoen/1913-1914');ok([...nw.document.querySelectorAll('.tabs a')].some(a=>/Degradatiecompetitie/.test(a.textContent)),'1913-1914: tab Degradatiecompetitie');
+  await go(nw,'#/seizoen/1913-1914/nacompetitie');{const t=txt(nw,'#main');ok(/Degradatiecompetitie 1914/.test(t)&&!/Promotiecompetitie/.test(t)&&nw.document.querySelectorAll('#sfnc-res tbody tr').length===4,'1913-1914: degradatiecompetitie met 4 duels van VVV')}
+  await go(nw,'#/seizoen/1922-1923');ok([...nw.document.querySelectorAll('.tabs a')].some(a=>/Promotiecompetitie/.test(a.textContent)),'1922-1923: tab Promotiecompetitie');
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);
@@ -183,7 +189,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   // nacompetitie (verzoek #4): per seizoen tab, per groep stand + uitslagen, VVV-duels gekoppeld
   {const NCD=JSON.parse(files['data.json']).nacompetitie||{};let goed=0;const bad=[];
    for(const [sn,nc] of Object.entries(NCD)){await go(nw,'#/seizoen/'+sn+'/nacompetitie');const main=nw.document.querySelector('#main');
-     const tabOk=[...main.querySelectorAll('nav.tabs a')].some(a=>a.textContent==='Nacompetitie'&&a.getAttribute('aria-current')==='page');
+     const tabOk=[...main.querySelectorAll('nav.tabs a')].some(a=>/^(Nacompetitie|Promotiecompetitie|Degradatiecompetitie)$/.test(a.textContent)&&a.getAttribute('aria-current')==='page');
      const ids=nc.groepen.flatMap(g=>g.wedstrijden||[]);const linked=new Set([...main.querySelectorAll('table.ncuit a')].map(a=>a.getAttribute('href').replace('#/wedstrijd/','')));
      const nst=main.querySelectorAll('table.stand').length,want=nc.groepen.filter(g=>g.stand&&!g.finale).length;
      if(tabOk&&ids.every(i=>linked.has(i))&&nst===want&&main.querySelectorAll('table.ncuit').length===nc.groepen.length)goed++;else bad.push(sn+` tab:${tabOk} gekoppeld:${[...linked].length}/${ids.length} standen:${nst}/${want}`)}

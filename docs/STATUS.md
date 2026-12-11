@@ -601,6 +601,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   Alliance–VVV (21-5-1923, type X, `competitie` = naam van de groep) staat nu bij de nacompetitie in
   plaats van bij de competitie.
 
+- Uit "Klaar voor andere chat" (11-12-2026): de shirtkleur per seizoen komt nu uit `data.json` →
+  `clubkleuren` (niet meer uit `clubnamen[].kleuren`), dus rood-wit alleen 1967-68 t/m 1981-82; de
+  legenda en de regel op de seizoenspagina volgen de perioden uit de data. **C kan `clubnamen[].kleuren`
+  weghalen.** De degradatiecompetitie 1914 is gecontroleerd: de tab heet nu naar de naam
+  ("Degradatiecompetitie", "Promotiecompetitie", anders "Nacompetitie"), met stand en de 4 duels van VVV.
+
 **Openstaand**
 - —
 
