@@ -263,7 +263,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Geboorte- en overlijdensplaats (11-12-2026, opgave Dave) in `pipeline/personen_extra.json`: Jan Schatorjé (geboren en
   overleden in Horst) en Pierre Janse (geboren in Heythuysen, overleden in Venlo). Hun geboorte- en sterfdatum stonden er al
   en kloppen met de opgave. De geboorteplaatsen worden bevestigd door worldfootball.net/statscrew. De overlijdensplaatsen
-  rusten alleen op de opgave; dat staat in `notitie`. Het zijn spelers uit het betaald voetbal (terrein van A); ingevoerd
+  komen uit de bidprentjes (bron "bidprentje"). Het zijn spelers uit het betaald voetbal (terrein van A); ingevoerd
   in opdracht van Dave.
 
 **Openstaand**
