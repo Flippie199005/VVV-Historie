@@ -128,8 +128,8 @@ Schrijfwijze van `bron`: herkomst zonder persoonlijke namen of bestandsnamen (AF
 |---|---|---|---|
 | VVV-Venlo | `VVV-Venlo` | toestemming VVV-Venlo | ja |
 | Voetbal International | `Voetbal International` | toestemming Voetbal International | ja |
-| Jubileumboek | `75 jaar V.V.V. '03 (jubileumboek, 1978)` | nog navragen | na toestemming |
-| Krantenfoto via Delpher | `Dagblad voor Noord-Limburg 1955-12-05 (via Delpher)` + `bron_url` | nog niet geregeld | nee: status `wacht_op_rechten` |
+| Jubileumboek | `75 jaar V.V.V. '03 (jubileumboek, 1978)` | goedgekeurd door VVV '03 (11-12-2026) | ja |
+| Krantenfoto via Delpher | `Dagblad voor Noord-Limburg 1955-12-05 (via Delpher)` + `bron_url` | toestemming via Delpher (KB), 11-12-2026 | ja |
 | Gemeentearchief Venlo | `Gemeentearchief Venlo, …` + `gav_url` | niet-commercieel met bronvermelding | ja |
 | Nationaal Archief (Anefo) | `Nationaal Archief …` + `na_url` | CC0 | ja |
 | YouTube, Beeld en Geluid | kanaal / programma + datum | alleen insluiten of linken | ja (gelinkt, niet opgeslagen) |

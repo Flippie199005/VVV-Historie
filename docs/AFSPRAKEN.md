@@ -196,12 +196,15 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
 - Eigen video's (wedstrijdbeelden, dvd's) worden alleen als **fragment** opgeslagen, nooit heel: de inbox
   knipt elk fragment los en bewaart de rest niet. YouTube en Beeld en Geluid worden alleen gelinkt
   (besluit Dave 11-12-2026).
-- Foto's waarvan de rechten nog niet geregeld zijn (o.a. krantenfoto's via Delpher), staan beschreven in
+- Foto's waarvan de rechten nog niet geregeld zijn, staan beschreven in
   de beeldbank met status `wacht_op_rechten` en komen pas op de site als de toestemming er is
   (Dave, Delpher-concept 11-12-2026: lege toestemming = rechten nog niet geregeld).
 - De beeldbank bevat alleen VVV's eigen logo's. Logo's van tegenstanders zijn site-assets
   (`site/logos/`, `pipeline/clublogos.json`).
 - Foto's van VVV-Venlo en Voetbal International mogen gebruikt worden (er is toestemming).
+- Krantenfoto's via Delpher mogen gebruikt worden (toestemming Delpher, contact Dave 11-12-2026), met
+  krant en datum als bron. Het jubileumboek "75 jaar V.V.V. '03" (1978) mag gebruikt worden (goedgekeurd
+  door VVV '03, 11-12-2026).
 - De site is in het Nederlands.
 
 ## Taakverdeling

@@ -737,8 +737,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **Delpher-krantenfoto's** (11-12-2026): het concept van Dave (335 records, 290 bestanden) verwerkt met
   `scripts/delpher_inbox_pakket.py` en `pipeline/beelden/delpher_besluiten.json`. Twijfelgevallen op het beeld
   zelf bekeken. Resultaat: een zip van 238 foto's met per foto een `.txt` (soort, datum, bijschrift, bron
-  "krant datum (via Delpher)", Delpher-link, koppelingen). 237 komen na de inbox direct beschreven binnen met
-  `wacht_op_rechten`, 1 als `te_beschrijven` (wedstrijd onduidelijk). Niet in het pakket:
+  "krant datum (via Delpher)", Delpher-link, koppelingen). Delpher gaf toestemming (Dave, 11-12-2026): 237
+  komen na de inbox direct beschreven én gepubliceerd binnen (`Status: gecontroleerd`), 1 als
+  `te_beschrijven` (wedstrijd onduidelijk). Niet in het pakket:
   - 10 afgewezen: de foto toont geen VVV (o.a. Telegraaf-koppen over VVV boven een foto van een andere
     wedstrijd, de Haagse VVV/toeristenbureau, een jaaroverzicht van de Peeldorpen);
   - 43 dubbel: dezelfde persfoto in een andere krant; de grootste scan is gebruikt;
@@ -750,11 +751,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Openstaand**
 - **Dave:** de zip `Delpher_knipsels_VVV_inbox.zip` (90 MB) in `inbox/` van `vvv-historie-orginelen` slepen
-  (dashboard). De nachtelijke verwerking zet de 238 records in de catalogus; daarna wacht alles op de rechten.
-- **Dave: rechten van de Delpher-foto's.** Per foto `toestemming` invullen en `status` weghalen zodra er
-  toestemming is (bijv. per krant). Let op: dit is geen juridisch advies, maar voor anonieme persfoto's die
-  vóór 1956 verschenen, kan het auteursrecht al verlopen zijn; dat is het nagaan waard.
-- **Jubileumboek "75 jaar V.V.V. '03" (1978):** is er toestemming? Dan zet ik dat in de tabel in `BEELDEN.md`.
+  (dashboard). De nachtelijke verwerking zet de 238 records in de catalogus en publiceert er 237.
+- Rechten geregeld (11-12-2026, in AFSPRAKEN en `BEELDEN.md`): Delpher-krantenfoto's (toestemming via
+  Delpher) en het jubileumboek "75 jaar V.V.V. '03" (goedgekeurd door VVV '03).
 - **Hele video's die al op R2 staan:** `b0140` (8:49 min), `b1258` (2:35), `b1259` (5:56) en `b1260` (6:36)
   zijn hele filmbestanden, en in `archief/` kunnen nog hele video's staan uit eerdere OneDrive-runs (niet
   vanuit hier te zien). Dave kiest per film de fragmenten; daarna knip ik ze opnieuw via de inbox en gaan de

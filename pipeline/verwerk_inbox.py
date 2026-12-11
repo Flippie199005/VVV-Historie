@@ -19,8 +19,10 @@ Per beeld in inbox/:
     bevatten alleen dat stuk. Een video zonder Fragment-regel blijft in de inbox staan en wordt gemeld.
   - machinevelden in het .txt-bestand (bijv. uit scripts/delpher_inbox_pakket.py): 'Koppelingen:
     wedstrijd:1937-04-18; seizoen:1936-1937; persoon:faas-wilkes', 'Bron:', 'Bron-url:', 'Datum:',
-    'Rechten:', 'Delpher-id:' en 'Status: wacht_op_rechten' worden direct in het record gezet. Alleen als
-    elke koppeling bestaat; anders blijft het record 'te_beschrijven'. De inbox publiceert nooit zelf.
+    'Rechten:', 'Delpher-id:' en 'Status:' worden direct in het record gezet. Alleen als elke koppeling
+    bestaat; anders blijft het record 'te_beschrijven'. 'Status: gecontroleerd' (alleen foto's met bron,
+    rechten, bijschrift en koppelingen, vooraf door Claude gemaakt) publiceert meteen; 'Status:
+    wacht_op_rechten' bewaart zonder te publiceren. Zonder Status-regel blijft het 'te_beschrijven'.
   - een .zip (bijv. een OneDrive-download van een hele map) wordt eerst uitgepakt in inbox/,
     met behoud van de mappenstructuur; daarna verdwijnt de zip
 Daarna beschrijft Claude het beeld en legt de koppelingen.
@@ -200,6 +202,9 @@ def toepassen(rec, velden, bijschrift):
         if mis: rec.setdefault('aanlevering', {})['_onbekende_koppelingen'] = mis
         elif kop and rec.get('bron') and velden.get('status') == 'wacht_op_rechten':
             rec['status'] = 'wacht_op_rechten'   # beschreven, maar nog niet publiceren
+        elif kop and rec.get('bron') and rec.get('toestemming') and rec.get('bijschrift') \
+                and velden.get('status') == 'gecontroleerd' and rec.get('soort') != 'video':
+            rec.pop('status', None)              # vooraf door Claude beschreven en gecontroleerd (bijv. Delpher-pakket)
 
 
 ZIP_SKIP = {'desktop.ini', 'thumbs.db', '.ds_store'}

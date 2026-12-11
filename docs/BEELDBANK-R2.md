@@ -142,5 +142,5 @@ De krantenfoto's uit Delpher die Dave als VVV heeft aangemerkt, gaan als één z
 maakt `scripts/delpher_inbox_pakket.py` uit het concept (buiten de repo, want het bevat OCR-tekst) en
 `pipeline/beelden/delpher_besluiten.json` (afgewezen, aangepast, te controleren). Per foto zit er een `.txt`
 bij met soort, datum, bijschrift, bron, `Bron-url`, `Delpher-id` en `Koppelingen`; de inbox zet ze direct
-beschreven in de catalogus met status `wacht_op_rechten`. Ze verschijnen pas op de site als de rechten
-geregeld zijn (zie `BEELDEN.md`, Rechten en bronvermelding).
+beschreven in de catalogus (`Status: gecontroleerd`) en ze verschijnen na de verwerking op de site:
+Delpher gaf toestemming (11-12-2026).

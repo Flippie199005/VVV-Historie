@@ -8,8 +8,8 @@ Plus pipeline/beelden/delpher_besluiten.json (afwijzen / controleren / aanpassen
 
 Uitvoer: één zip met per foto het beeld + een .txt in het formaat van docs/foto-sjabloon.txt, met
 machinevelden (Koppelingen, Bron-url, Delpher-id, Status). Dave sleept die zip in inbox/ van de bucket
-vvv-historie-orginelen; pipeline/verwerk_inbox.py zet de records dan meteen beschreven in de catalogus,
-met status 'wacht_op_rechten' (niet gepubliceerd tot de rechten geregeld zijn).
+vvv-historie-orginelen; pipeline/verwerk_inbox.py zet de records dan meteen beschreven en gepubliceerd in
+de catalogus (Status: gecontroleerd; Delpher gaf toestemming, 11-12-2026).
 
 Dezelfde persfoto in meerdere kranten gaat er één keer in: de grootste scan. De rest staat in het rapport.
 
@@ -122,14 +122,14 @@ def main(concept, map_, uit, rapport=None):
             controleren = did in bes['controleren']
             regels = [f'Soort: {soort}', f'Datum: {r["datum"]}', f'Bijschrift: {bijschrift}',
                       f'Bron: {krant(r["bron"])} (via Delpher)', f'Bron-url: {r["bron_url"]}', f'Delpher-id: {did}',
-                      'Rechten: nog niet geregeld (krantenfoto via Delpher)',
+                      'Rechten: toestemming via Delpher (KB), 11-12-2026',
                       'Koppelingen: ' + '; '.join(f'{t}:{i}' for t, i in kop)]
             if controleren: regels.append(f'Opmerking: controleren: {bes["controleren"][did]}')
-            else: regels.append('Status: wacht_op_rechten')
+            else: regels.append('Status: gecontroleerd')
             stam = f"delpher-1926-1958/{seizoen}/{os.path.splitext(r['bestand_lokaal'])[0]}"
             z.write(os.path.join(map_, r['bestand_lokaal']), stam + os.path.splitext(r['bestand_lokaal'])[1])
             z.writestr(stam + '.txt', '\n'.join(regels) + '\n')
-            n['controleren' if controleren else 'wacht_op_rechten'] += 1
+            n['controleren' if controleren else 'gecontroleerd'] += 1
             rap['in het pakket'].append((did, krant(r['bron']), bijschrift))
     print(f"pakket: {sum(n.values())} foto's ({dict(n)}); " + ', '.join(f'{k}: {len(v)}' for k, v in rap.items() if k != 'in het pakket'))
     if rapport:
