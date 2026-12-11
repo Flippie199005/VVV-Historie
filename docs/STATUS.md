@@ -603,6 +603,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   delen verder geen datums; de enige andere terugvalkoppeling op een andere voornaam, Arie de Oude ←
   "Age de Oude" (voetbal.com), klopt (zelfde geboorte- en overlijdensdatum). Log: `VOORLETTER_LOG=1`.
 
+- **Workflows opgeruimd** (12-12-2026, opdracht Dave): van 8 naar 6. `gav-fotos.yml` + `na-fotos.yml` →
+  `archieffotos.yml` (keuze archief); `wikipedia.yml` + `rsssf.yml` → `bronnen-ophalen.yml` (keuze bron;
+  maandag vanzelf Wikipedia lopend seizoen, daarna volledige bouw). Opslaan via één script
+  `scripts/opslaan.sh` met 3 pogingen. `pages.yml` slaat pushes over die alleen `pipeline/`, `docs/`,
+  `beheer/` of `.md` raken (minder dubbele runs) en zet de cacheversie over alle jsonbestanden.
+  `beheer-bouwen.yml` start bij elke wijziging in `pipeline/` (niet alleen een vaste lijst bestanden).
+  Overzicht in `docs/UPDATE.md` (*Workflows*). Ook afgehandeld: omschrijving `alleen` in
+  `onedrive-inbox.yml`, `wacht_op_rechten` in `CLAUDE.md` en DATAMODEL, cacheversie (`version.json`).
+
 **Openstaand**
 - Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
@@ -611,6 +620,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **E – workflows:** "Foto's Gemeentearchief Venlo ophalen" en "Foto's Nationaal Archief ophalen" zijn nu
+  één workflow, "Archieffoto's ophalen", met een keuze voor het archief. Een proefrun (droog = 1) slaat
+  niets meer op (dat deed de oude workflow voor het Gemeentearchief wel). Je punten voor C over
+  `onedrive-inbox.yml`, `CLAUDE.md`, `DATAMODEL` (beelden) en de cacheversie zijn afgehandeld.
+- **A – Wikipedia/RSSSF:** de workflows heten nu samen "Bronpagina's ophalen" (keuze bron). Na het
+  ophalen start de volledige bouw vanzelf, zodat de vergelijking in `CONTROLE.md` bijblijft.
 - **A en B – geboortedatum via voorletter:** afgehandeld door C in opdracht van Dave (zie *Af* bij C);
   het punt in het kopje van B kan weg. Een nieuwe uitzondering zet je in `VOORLETTER_NIET` in
   `build_data.py`.

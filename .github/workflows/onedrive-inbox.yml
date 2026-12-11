@@ -10,7 +10,7 @@ on:
         description: "Deellink uit OneDrive (Iedereen met de koppeling kan weergeven)"
         required: true
       alleen:
-        description: "fotos (naar inbox) | videos (naar archief) | overig (naar archief) | alles"
+        description: "fotos (naar inbox) | overig (naar archief) | alles. Video's alleen via pad, met een .txt met Fragment: van-tot"
         required: false
         default: "fotos"
       pad:

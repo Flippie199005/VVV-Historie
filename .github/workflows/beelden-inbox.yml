@@ -48,11 +48,8 @@ jobs:
         if: steps.cfg.outputs.klaar == '1' && steps.run.outputs.nieuw != '0'
         env:
           GH_TOKEN: ${{ github.token }}
+          GIT_NAAM: beelden-inbox
         run: |
           cd pipeline && python3 build_beelden.py && cd ..
-          git config user.name "beelden-inbox"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add pipeline/beelden/catalogus.json site/beelden.json site/media.json
-          git commit -m "Beelden-inbox: ${{ steps.run.outputs.nieuw }} nieuw beeld/beelden (te beschrijven)"
-          git pull --rebase && git push
-          gh workflow run pages.yml
+          bash scripts/opslaan.sh "Beelden-inbox: ${{ steps.run.outputs.nieuw }} nieuw beeld/beelden (te beschrijven)" publiceren \
+            pipeline/beelden/catalogus.json site/beelden.json site/media.json

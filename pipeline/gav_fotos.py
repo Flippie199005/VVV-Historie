@@ -1,5 +1,5 @@
 """Foto's van VVV uit de beeldbank van het Gemeentearchief Venlo ophalen (draait in GitHub Actions,
-zie .github/workflows/gav-fotos.yml; de werkruimte van Claude kan collecties.venlo.nl niet bereiken).
+zie .github/workflows/archieffotos.yml, archief gemeentearchief-venlo; de werkruimte van Claude kan collecties.venlo.nl niet bereiken).
 
 De selectie en beschrijving staan in pipeline/beelden/gemeentearchief.json (samengesteld uit de
 beeldbank, zie docs/GEMEENTEARCHIEF.md). Per record:

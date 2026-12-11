@@ -1,7 +1,7 @@
 """Haalt de wikitekst op van de Nederlandstalige Wikipedia-pagina's over de competities waarin VVV speelde
 (Eredivisie, Eerste divisie, Tweede divisie, met de deelpagina /Wedstrijden) en de pagina's 'VVV-Venlo in het
 seizoen JJJJ/JJ'. Bewaart ze als pipeline/wikipedia/<titel>.txt (eerste regel: '# bron: <url>').
-Draait in GitHub Actions (wikipedia.yml); de werkruimte van Claude kan Wikipedia niet bereiken.
+Draait in GitHub Actions (bronnen-ophalen.yml, bron wikipedia); de werkruimte van Claude kan Wikipedia niet bereiken.
 Gebruik: python3 scripts/wikipedia_ophalen.py 1955 2027  (eindjaren)
          python3 scripts/wikipedia_ophalen.py               (alleen het lopende seizoen)
          --opnieuw: ook bestaande bestanden opnieuw ophalen.

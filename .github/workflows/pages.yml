@@ -1,8 +1,18 @@
 name: Controleren en publiceren
 
+# Dit is de workflow die de site online zet (GitHub Pages). Hij start bij een push die iets aan de site
+# verandert, met de hand, elke maandagochtend (week.json), en vanuit andere workflows (beheer-bouwen,
+# beelden-inbox, archieffoto's) nadat die iets hebben opgeslagen.
 on:
   push:
     branches: [main]
+    # Pushes die alleen brondata, documentatie of het beheerscherm raken, slaat hij over:
+    # bij brondata bouwt beheer-bouwen.yml de site en start daarna deze workflow zelf.
+    paths-ignore:
+      - 'pipeline/**'
+      - 'docs/**'
+      - 'beheer/**'
+      - '**.md'
   pull_request:
   workflow_dispatch:
   schedule:
@@ -50,6 +60,21 @@ jobs:
           python-version: "3.12"
       - name: Startscherm van deze week bouwen (week.json hangt af van de datum)
         run: cd pipeline && python3 build_week.py
+      - name: Cacheversie over alle gepubliceerde jsonbestanden
+        # version.json → v was alleen een hash van data.json; veranderde alleen stats.json of
+        # clublogos.json, dan toonde de browser de oude versie uit de cache (melding 11-12-2026).
+        run: |
+          python3 - <<'PY'
+          import glob, hashlib, json
+          h = hashlib.sha1()
+          for f in sorted(glob.glob('site/*.json')):
+              if f.endswith('version.json'): continue
+              h.update(f.encode()); h.update(open(f, 'rb').read())
+          v = json.load(open('site/version.json'))
+          v['v'] = h.hexdigest()[:12]
+          json.dump(v, open('site/version.json', 'w'))
+          print('cacheversie', v['v'])
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

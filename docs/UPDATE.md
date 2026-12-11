@@ -72,3 +72,20 @@ de artifact krijgt een kopie. Zodra Pages live is, vervalt deze stap.
 
 ## Bronnen vastleggen
 Controleer je een wedstrijd met een extra bron (krant, knipsel, boek, website), zet die dan in `pipeline/wedstrijd_bronnen.json` met de gegevens die ermee gecheckt zijn (`velden`) en waar de bron afwijkt van de site (`verschillen`). Dat komt als `bronnenlijst` bij de wedstrijd en in `docs/CONTROLE.md`.
+
+## Workflows (GitHub Actions) – overzicht
+Er is één weg naar de site: **`pages.yml` ("Controleren en publiceren")** zet de site online. Al het
+andere bouwt of haalt op en start daarna `pages.yml`.
+
+| Workflow | Start | Wat |
+|---|---|---|
+| `pages.yml` – Controleren en publiceren | push die `site/` raakt, maandag 04:23 UTC, met de hand, of vanuit een andere workflow | controleert (beelden, stats, `check.py`), bouwt `week.json`, zet de cacheversie, **publiceert de site** |
+| `beheer-bouwen.yml` – Beheer bouwen | elke push in `pipeline/` (brondata, beheerscherm, wachtrij) of `scripts/check.py`, of met de hand | verwerkt de wachtrij, bouwt alles opnieuw, slaat op en start `pages.yml` |
+| `beelden-inbox.yml` – Beelden-inbox verwerken | elke nacht 03:17 UTC of met de hand | nieuwe beelden uit de R2-inbox, slaat op en start `pages.yml` |
+| `onedrive-inbox.yml` – OneDrive-link naar inbox | met de hand (deellink) | kopieert naar de R2-inbox en start `beelden-inbox.yml` |
+| `archieffotos.yml` – Archieffoto's ophalen | met de hand (archief: Gemeentearchief Venlo of Nationaal Archief) | foto's naar R2 en catalogus, slaat op en start `pages.yml` |
+| `bronnen-ophalen.yml` – Bronpagina's ophalen | maandag 03:47 UTC (Wikipedia, lopend seizoen) of met de hand (Wikipedia/RSSSF, seizoenen) | slaat de pagina's op en start `beheer-bouwen.yml` |
+
+Opslaan vanuit een workflow gaat via `scripts/opslaan.sh` (bij een gelijktijdige push tot 3 pogingen).
+Een push die alleen `pipeline/`, `docs/`, `beheer/` of `.md`-bestanden raakt, start `pages.yml` niet
+rechtstreeks: bij brondata doet `beheer-bouwen.yml` dat na de bouw.

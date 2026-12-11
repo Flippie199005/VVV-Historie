@@ -21,7 +21,8 @@ Alle vaste afspraken (telregels, bronnen, taak- en chatverdeling A–F) staan in
 ## Beelden uit de inbox
 Records met `status: te_beschrijven` komen uit de R2-inbox (`docs/BEELDBANK-R2.md`). Vul soort,
 datum, bron, bijschrift en koppelingen in; koppel personen alleen als een bijschrift, poster of
-tweede bron ze noemt. Haal dan `status` weg en draai `build_beelden.py`.
+tweede bron ze noemt. Haal dan `status` weg en draai `build_beelden.py`. Records met `status: wacht_op_rechten` zijn al
+beschreven en wachten alleen nog op toestemming voor publicatie; die komen niet in `beelden.json`.
 
 ## Werkwijze
 - Bijwerken na een wedstrijd: volg `docs/UPDATE.md`. Dat is de enige updateprocedure.
@@ -44,7 +45,8 @@ tweede bron ze noemt. Haal dan `status` weg en draai `build_beelden.py`.
 - Verzoeken van de ontwerpkant staan in `docs/VERZOEKEN.md`; handel ze af in de pipeline.
 - Geen links naar historie.vvv-venlo.nl in data of media.
 
-## Gepland
-Debuut/afscheid/eerste doelpunt, trainers, scheidsrechters en tijdlijn staan al in
-`site/stats.json`. Nog te verhuizen uit `site/index.html`: jubilea, mijlpalen, weetjes,
-reeksen en minuten.
+## Afgeleide waarden
+Alle tellingen, jubilea, mijlpalen, weetjes, records, reeksen en minuten staan in `site/stats.json`
+(`build_stats.py`) en `site/week.json` (`build_week.py`); die worden niet in een frontend berekend
+(zie AFSPRAKEN). Na een wedstrijd en bij elke wijziging in `pipeline/` bouwt `beheer-bouwen.yml` alles
+opnieuw en publiceert `pages.yml` de site.

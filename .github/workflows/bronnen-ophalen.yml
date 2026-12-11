@@ -1,0 +1,54 @@
+name: Bronpagina's ophalen
+
+# Haalt bronpagina's op die de werkruimte van Claude niet kan bereiken, als tekst in de repo:
+#   wikipedia → pipeline/wikipedia/ (scripts/wikipedia_ophalen.py)
+#   rsssf     → pipeline/rsssf/     (scripts/rsssf_ophalen.py)
+# Vervangt de losse workflows voor Wikipedia en RSSSF (samengevoegd 12-12-2026).
+# Elke maandagochtend vanzelf: Wikipedia, alleen het lopende seizoen (dat wordt altijd ververst).
+# Daarna start de volledige bouw (beheer-bouwen.yml), zodat de vergelijking met de bronnen bijblijft.
+on:
+  schedule:
+    - cron: "47 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      bron:
+        description: "Welke bron"
+        type: choice
+        options: [wikipedia, rsssf]
+        default: wikipedia
+      van:
+        description: "Eerste seizoen (eindjaar, bijv. 1957 voor 1956-57); leeg = lopend seizoen (alleen Wikipedia)"
+        required: false
+        default: ""
+      tot:
+        description: "Laatste seizoen (eindjaar); leeg = lopend seizoen (alleen Wikipedia)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: bronnen-ophalen
+  cancel-in-progress: false
+
+jobs:
+  ophalen:
+    runs-on: ubuntu-latest
+    env:
+      BRON: ${{ github.event.inputs.bron || 'wikipedia' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ophalen
+        run: |
+          if [ "$BRON" = "rsssf" ]; then
+            python3 scripts/rsssf_ophalen.py "${{ github.event.inputs.van || '1955' }}" "${{ github.event.inputs.tot || '2026' }}"
+          else
+            python3 scripts/wikipedia_ophalen.py ${{ github.event.inputs.van }} ${{ github.event.inputs.tot }}
+          fi
+      - name: Opslaan en opnieuw bouwen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIT_NAAM: bronnen-ophalen
+        run: bash scripts/opslaan.sh "Bronpagina's opgehaald ($BRON)" bouwen "pipeline/$BRON"

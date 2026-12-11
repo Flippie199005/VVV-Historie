@@ -203,7 +203,9 @@ Amateurseizoenen 1911-12 t/m 1953-54 (bron voetbalarchieven.nl) hebben daarnaast
 
 ## Beelden `site/beelden.json`
 Alle foto's, posters, logo's en video's met hun koppelingen aan personen, wedstrijden,
-seizoenen en clubs. Zie `docs/BEELDEN.md`.
+seizoenen en clubs. Zie `docs/BEELDEN.md`. Sinds 11-12-2026 staat ook `bron_url` (link naar de bron van het beeld) in
+de uitvoer. Alleen in de catalogus (niet gepubliceerd): status `wacht_op_rechten` (beschreven, wacht op
+toestemming; zo'n record komt niet in `beelden.json`), `delpher_id` en `fragment_uit`.
 
 ## Clublogo's `site/clublogos.json` (gebouwd door `build_beelden.py`, inhoud chat E)
 `{club: {standaard?, periodes?: [{bestand, van?, tot?}]}}` voor VVV-Venlo én tegenstanders; clubnaam zoals in

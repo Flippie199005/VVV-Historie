@@ -8,16 +8,13 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    # Elke wijziging in de brondata of de bouwscripts (pipeline/), behalve de ruwe bronpagina's
+    # (die starten deze workflow zelf via bronnen-ophalen.yml), plus de controle.
     paths:
-      - 'pipeline/beelden/catalogus.json'
-      - 'pipeline/amateur/wedstrijden.json'
-      - 'pipeline/personen_extra.json'
-      - 'pipeline/match_fix.json'
-      - 'pipeline/wedstrijd_bronnen.json'
-      - 'pipeline/club.txt'
-      - 'pipeline/beheer/verwijderde_beelden.json'
-      - 'pipeline/beheer/wijzigingen.json'
-      - 'pipeline/beheer/beheer_data.json'
+      - 'pipeline/**'
+      - '!pipeline/wikipedia/**'
+      - '!pipeline/rsssf/**'
+      - 'scripts/check.py'
 
 permissions:
   contents: write

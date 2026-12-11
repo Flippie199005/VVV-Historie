@@ -1,10 +1,16 @@
-name: Foto's Gemeentearchief Venlo ophalen
+name: Archieffoto's ophalen
 
-# Haalt de geselecteerde VVV-foto's uit de beeldbank van het Gemeentearchief Venlo, zet ze op R2
-# en beschrijft/koppelt ze in pipeline/beelden/catalogus.json. Zie pipeline/gav_fotos.py.
+# Haalt vrije VVV-foto's uit een archief, zet ze op R2 en beschrijft/koppelt ze in
+# pipeline/beelden/catalogus.json. Vervangt de losse workflows voor het Gemeentearchief Venlo en het
+# Nationaal Archief (samengevoegd 12-12-2026). Scripts: pipeline/gav_fotos.py, pipeline/na_fotos.py.
 on:
   workflow_dispatch:
     inputs:
+      archief:
+        description: "Welk archief"
+        type: choice
+        options: [gemeentearchief-venlo, nationaal-archief]
+        default: gemeentearchief-venlo
       droog:
         description: "Alleen tonen, niets opslaan (1 = ja)"
         required: false
@@ -15,11 +21,11 @@ permissions:
   actions: write
 
 concurrency:
-  group: beelden-inbox
+  group: beelden-inbox          # niet tegelijk met de inbox: beide schrijven catalogus.json
   cancel-in-progress: false
 
 jobs:
-  gav:
+  ophalen:
     runs-on: ubuntu-latest
     env:
       R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
@@ -28,29 +34,29 @@ jobs:
       R2_BUCKET_ORIGINELEN: ${{ vars.R2_BUCKET_ORIGINELEN || 'vvv-historie-orginelen' }}
       R2_BUCKET_WEB: ${{ vars.R2_BUCKET_WEB || 'vvv-historie-beelden' }}
       GAV_DROOG: ${{ github.event.inputs.droog }}
+      NA_DROOG: ${{ github.event.inputs.droog }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Bereikbaarheid testen
-        if: github.event.inputs.droog == '1'
+          cache: pip
+          cache-dependency-path: .github/workflows/archieffotos.yml
+      - name: Bereikbaarheid testen (proefrun Gemeentearchief)
+        if: github.event.inputs.droog == '1' && github.event.inputs.archief == 'gemeentearchief-venlo'
         run: |
           for u in 'https://collecties.venlo.nl/detail.php?id=1077520' 'https://collecties.venlo.nl/zoeken/groep=Beelddocumenten/Vrij_zoeken=VVV/endless_scroll=off/aantalpp=1000/weergave=tabel/?nav_id=0-0'; do curl -s -A 'Mozilla/5.0 (VVV-historie)' -o /tmp/p.html -w "%{http_code} %{size_download}\n" "$u"; grep -o 'MediaViewer/[0-9]*' /tmp/p.html | head -2; grep -c 'data-id=' /tmp/p.html; grep -o '<title>[^<]*' /tmp/p.html; done
       - name: Foto's ophalen
         id: run
         run: |
           pip install -q boto3 pillow pillow-heif
-          python3 pipeline/gav_fotos.py
+          if [ "${{ github.event.inputs.archief }}" = "nationaal-archief" ]; then python3 pipeline/na_fotos.py; else python3 pipeline/gav_fotos.py; fi
       - name: Opslaan en publiceren
-        if: steps.run.outputs.nieuw != '0'
+        if: github.event.inputs.droog != '1' && steps.run.outputs.nieuw != '0'
         env:
           GH_TOKEN: ${{ github.token }}
+          GIT_NAAM: archieffotos
         run: |
           cd pipeline && python3 build_beelden.py && cd ..
-          git config user.name "gav-fotos"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add pipeline/beelden/catalogus.json site/beelden.json site/media.json
-          git commit -m "Gemeentearchief Venlo: ${{ steps.run.outputs.nieuw }} foto's toegevoegd en gekoppeld"
-          git pull --rebase && git push
-          gh workflow run pages.yml
+          bash scripts/opslaan.sh "${{ github.event.inputs.archief }}: ${{ steps.run.outputs.nieuw }} foto's toegevoegd en gekoppeld" publiceren \
+            pipeline/beelden/catalogus.json site/beelden.json site/media.json

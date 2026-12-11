@@ -1,5 +1,5 @@
 """Foto's van VVV uit de fotocollectie van het Nationaal Archief ophalen (draait in GitHub Actions,
-zie .github/workflows/na-fotos.yml; de werkruimte van Claude kan het Nationaal Archief niet bereiken).
+zie .github/workflows/archieffotos.yml, archief nationaal-archief; de werkruimte van Claude kan het Nationaal Archief niet bereiken).
 
 - zoekt via de open API van het Nationaal Archief (hub3) op VVV-zoektermen
 - houdt alleen voetbalfoto's van VVV met vrije rechten (CC0 / publiek domein / rechtenvrij)

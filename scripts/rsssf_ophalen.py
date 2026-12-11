@@ -1,5 +1,5 @@
 """Haalt de RSSSF-seizoenspagina's van het Nederlandse betaald voetbal op (tablesn/nedYY.html) en
-bewaart ze als tekst in pipeline/rsssf/nedYY.txt. Draait in GitHub Actions (rsssf.yml); de werkruimte
+bewaart ze als tekst in pipeline/rsssf/nedYY.txt. Draait in GitHub Actions (bronnen-ophalen.yml, bron rsssf); de werkruimte
 van Claude kan rsssf.org niet bereiken. Gebruik: python3 scripts/rsssf_ophalen.py 1957 2026  (eindjaren)."""
 import html, os, re, sys, time, urllib.request
 uit = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pipeline', 'rsssf')
