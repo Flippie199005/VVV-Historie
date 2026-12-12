@@ -301,7 +301,8 @@ def samenvoegen(fix, e, w, pers):
             lu.setdefault(inn, {'id': inn, 'basis': 0, 'goals': 0, 'geel': 0, 'rood': 0, 'wissel': ''})
             lu[inn]['wissel'] = (f"I{x['m'][0]}/" + lu[inn]['wissel']).rstrip('/') if lu[inn]['wissel'] else f"I{x['m'][0]}"
         if len(e['wissels']) != len(w['wissels']): wissels_ok = False
-        if not wissels_ok: meld(f"{fix['d']}: wissels niet in beide bronnen gelijk; alleen de basis (zonder wissels) ingevoerd")
+        if not wissels_ok: meld(f"{fix['d']}: wissels niet in beide bronnen gelijk (ESPN {[(x['m'][0], x['in'], x['uit']) for x in e['wissels']]}, "
+                                f"Wikipedia {[(x['m'][0], x['in'], x['uit']) for x in w['wissels']]}); alleen de basis (zonder wissels) ingevoerd")
         if not wissels_ok:
             lu = {i: x for i, x in lu.items() if x['basis']}
             for x in lu.values(): x['wissel'] = ''
