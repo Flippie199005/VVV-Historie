@@ -1224,5 +1224,184 @@
    "Nieuwe Venlosche Courant en Limburger Koerier (duels van VVV)",
    "voetbalarchieven.nl – lagere klassen Zuid 1932-1933 (eindstand: Middelburg 9, Juliana 8, VVV 4, Hero 3)"
   ]
+ },
+ "1986-1987": {
+  "naam": "Nacompetitie UEFA Cup 1987",
+  "opzet": "Groep van vier, heen en terug; alleen de groepswinnaar plaatst zich voor de UEFA Cup.",
+  "groepen": [
+   {
+    "naam": "Nacompetitie",
+    "uitslagen": [
+     [
+      "Roda JC Kerkrade",
+      "FC Twente",
+      1,
+      3
+     ],
+     [
+      "Roda JC Kerkrade",
+      "FC Utrecht",
+      2,
+      0
+     ],
+     [
+      "Roda JC Kerkrade",
+      "VVV",
+      1,
+      1
+     ],
+     [
+      "FC Twente",
+      "Roda JC Kerkrade",
+      1,
+      1
+     ],
+     [
+      "FC Twente",
+      "FC Utrecht",
+      1,
+      1
+     ],
+     [
+      "FC Twente",
+      "VVV",
+      1,
+      2
+     ],
+     [
+      "FC Utrecht",
+      "Roda JC Kerkrade",
+      4,
+      2
+     ],
+     [
+      "FC Utrecht",
+      "FC Twente",
+      1,
+      0
+     ],
+     [
+      "FC Utrecht",
+      "VVV",
+      3,
+      0
+     ],
+     [
+      "VVV",
+      "Roda JC Kerkrade",
+      1,
+      3
+     ],
+     [
+      "VVV",
+      "FC Twente",
+      0,
+      1
+     ],
+     [
+      "VVV",
+      "FC Utrecht",
+      2,
+      2
+     ]
+    ]
+   }
+  ],
+  "bronnen": [
+   "RSSSF – Netherlands 1986/87 (nacompetitie for 1 place in UEFA-cup)",
+   "nl.wikipedia – Eredivisie 1986/87 (nacompetitie voor de UEFA Cup)",
+   "Nieuwsblad van het Noorden 1987-06-29 (eindstand)",
+   "Algemeen Dagblad 1987-06-29 (eindstand)"
+  ],
+  "notitie": "Geen Intertoto maar een nacompetitie om één plaats in de UEFA Cup 1987-88. De periodekampioenen PSV, Ajax en Feyenoord waren via hun eindklassering al zeker van Europees voetbal; daarom speelden FC Utrecht, Roda JC, VVV en FC Twente. FC Utrecht won. RSSSF geeft VVV 3 punten; uit de uitslagen volgen er 4, zoals bij Wikipedia en in de eindstand van het Nieuwsblad van het Noorden en het Algemeen Dagblad (1987-06-29)."
+ },
+ "1987-1988": {
+  "naam": "Nacompetitie UEFA Cup 1988",
+  "opzet": "Groep van vier, heen en terug; alleen de groepswinnaar plaatst zich voor de UEFA Cup.",
+  "groepen": [
+   {
+    "naam": "Nacompetitie",
+    "uitslagen": [
+     [
+      "FC Groningen",
+      "FC Twente",
+      0,
+      2
+     ],
+     [
+      "FC Groningen",
+      "VVV",
+      0,
+      0
+     ],
+     [
+      "FC Groningen",
+      "Willem II",
+      2,
+      0
+     ],
+     [
+      "FC Twente",
+      "FC Groningen",
+      1,
+      1
+     ],
+     [
+      "FC Twente",
+      "VVV",
+      2,
+      1
+     ],
+     [
+      "FC Twente",
+      "Willem II",
+      0,
+      1
+     ],
+     [
+      "VVV",
+      "FC Groningen",
+      0,
+      2
+     ],
+     [
+      "VVV",
+      "FC Twente",
+      4,
+      1
+     ],
+     [
+      "VVV",
+      "Willem II",
+      1,
+      0
+     ],
+     [
+      "Willem II",
+      "FC Groningen",
+      2,
+      2
+     ],
+     [
+      "Willem II",
+      "FC Twente",
+      2,
+      2
+     ],
+     [
+      "Willem II",
+      "VVV",
+      4,
+      1
+     ]
+    ]
+   }
+  ],
+  "bronnen": [
+   "RSSSF – Netherlands 1987/88 (nacompetitie for 1 place in UEFA-cup)",
+   "nl.wikipedia – Eredivisie 1987/88 (nacompetitie voor de UEFA Cup)",
+   "Nieuwsblad van het Noorden 1988-05-30 (eindstand)"
+  ],
+  "notitie": "Geen Intertoto maar een nacompetitie om één plaats in de UEFA Cup 1988-89. Periodekampioenen waren PSV, Ajax, FC Twente en FC Groningen; omdat PSV en Ajax al geplaatst waren, namen Willem II en VVV hun plaats in. FC Groningen won."
  }
 }

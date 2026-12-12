@@ -24,6 +24,24 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (alle 26 spelers met een officieel duel staan erin, geen nieuwe spelers). `week.json` →
   `achterstand` is leeg; `check.py` 0 fouten, `node test.js` zonder fouten. Het punt "A – achterstand"
   bij C is hiermee afgehandeld.
+- **"Intertoto" 1987 en 1988 was een nacompetitie** (12-12-2026, opdracht Dave). De 12 duels van juni 1987 en
+  mei 1988 (alleen Nederlandse tegenstanders) stonden als `E` (Europees), omdat het clubarchief ze "Nacompetitie
+  Europees voetbal" noemt. Wikipedia, RSSSF en de kranten: dit was de nacompetitie om één plaats in de UEFA Cup,
+  geen Intertoto. Nu type `P` via `match_fix.json`, met `note`; `nacompetitie.json` heeft beide groepen (stand
+  klopt met de kranten). Europese duels zijn er nu alleen nog in 1961 en 1978, zoals de telregels zeggen. Per duel
+  bronnen in `wedstrijd_bronnen.json`: Limburgsch Dagblad, Algemeen Dagblad, De Telegraaf, Het Parool/ANP,
+  Nieuwsblad van het Noorden (Delpher), Transfermarkt, RSSSF, Wikipedia. Uitslagen, ruststanden en
+  scheidsrechters kloppen overal; stadion bij de 6 uitduels in `stadions.json` (5 nieuwe stadions).
+  - **1986-87** (Roda JC, FC Utrecht, FC Twente; VVV 4e): toeschouwers VVV–Twente 10.000 → 9.800, Twente–VVV
+    16.600 → 15.000; doelpunt Lammers bij Roda–VVV in de opstelling gezet. RSSSF geeft VVV 3 punten; het zijn er 4
+    (kranten, Wikipedia). Selectie compleet (17 spelers, allemaal al in de selectie).
+  - **1987-88** (Willem II, FC Twente, FC Groningen; VVV 4e): VVV–Willem II gecorrigeerd: Lammers (niet
+    Libregts) ging er in de rust uit voor Berghuis, François in de 80e voor Valckx (LD + AD). Wissels Nijssen 24'
+    (VVV–Groningen) en Burhenne 78' (VVV–Twente), 2-1 van Keur 44', strafschop Van Straalen (Willem II–VVV).
+    Toeschouwers Twente–VVV 7.000, Willem II–VVV 5.000, Groningen–VVV 3.702 (Nieuwsblad van het Noorden: exact
+    aantal, "diepterecord"; AD en Transfermarkt 3.500). Selectie compleet (16 spelers).
+  - Nog open: wissel Coort–De Krijger bij Twente–VVV 28-6-1987 (LD 55', AD 58', clubarchief 62'); staat in
+    CONTROLE. `check.py` 0 fouten, `node test.js` zonder fouten.
 - **Nieuw veld `clubkleuren`** (11-12-2026, opdracht Dave): tenuekleur per periode, los van de clubnaam
   (bron `pipeline/clubkleuren.json`, in `data.json` met gegenereerde `seizoenen`; `DATAMODEL.md` bijgewerkt).
   Eerste periode: rood-wit **1967-68 t/m 1981-82**. De splitsing van FC VVV in `clubnamen.json` is
@@ -92,6 +110,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (verzoek 1).
 
 **Klaar voor andere chat**
+- **C – nacompetitie 1987 en 1988 (12-12-2026):** `DATAMODEL.md` → `nacompetitie` noemt de seizoenen; 1986-87 en
+  1987-88 (UEFA-nacompetitie, geen promotie) horen erbij. In `build_data.py` staat nog
+  `'Nacompetitie Europees voetbal': 'E'` (overschreven door `match_fix.json`, kan `'P'` worden) en in `build.py`
+  (regel 62 en 209) de tekst "Intertoto 1986-88". De tegenstanders hebben nog geen `thuisstadions`; de 6 uitduels
+  staan daarom per wedstrijd onder `stadions.json` → `wedstrijden` (de uitleg noemt dat blok alleen voor afwijkende
+  speelplaatsen).
+- **D – nacompetitie:** 1986-87 en 1987-88 hebben nu een `nacompetitie` om de UEFA Cup (niet om promotie). Graag
+  controleren of de weergave dat goed toont (naam en opzet staan in de data).
 - **D – kleur per seizoen uit `clubkleuren`:** laat `kleurS` in `site/claude/assets/app.js` de kleur halen uit
   `data.json` → `clubkleuren` in plaats van `clubnamen[].kleuren`, met dezelfde vorm:
   `const kleurS=sn=>{const c=(D.clubkleuren||[]).find(x=>(x.seizoenen||[]).includes(sn));return c?c.tekst:''};`

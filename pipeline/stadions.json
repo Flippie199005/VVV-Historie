@@ -85,6 +85,65 @@
         "Venloosche Courant 1905-12-30"
       ],
       "notitie": "Speelveld van Wilhelmina (Roermond) in 1905."
+    },
+    "kaalheide": {
+      "naam": "Kaalheide",
+      "plaats": "Kerkrade",
+      "aliassen": [
+        "Sportpark Kaalheide",
+        "Gemeentelijk Sportpark Kaalheide"
+      ],
+      "bronnen": [
+        "Limburgsch Dagblad 1987-06-11",
+        "Transfermarkt"
+      ]
+    },
+    "galgenwaard": {
+      "naam": "Galgenwaard",
+      "plaats": "Utrecht",
+      "aliassen": [
+        "Stadion Galgenwaard",
+        "Nieuw Galgenwaard"
+      ],
+      "bronnen": [
+        "Algemeen Dagblad 1987-06-25",
+        "Limburgsch Dagblad 1987-06-25",
+        "Transfermarkt"
+      ]
+    },
+    "het-diekman": {
+      "naam": "Het Diekman",
+      "plaats": "Enschede",
+      "aliassen": [
+        "Diekmanstadion",
+        "Stadion Het Diekman"
+      ],
+      "bronnen": [
+        "Algemeen Dagblad 1987-06-29",
+        "Het Parool 1988-05-18",
+        "Transfermarkt"
+      ]
+    },
+    "oosterpark": {
+      "naam": "Oosterpark",
+      "plaats": "Groningen",
+      "aliassen": [
+        "Oosterparkstadion",
+        "Stadion Oosterpark"
+      ],
+      "bronnen": [
+        "Nieuwsblad van het Noorden 1988-05-21",
+        "De Telegraaf 1988-05-21",
+        "Transfermarkt"
+      ]
+    },
+    "gemeentelijk-sportpark-tilburg": {
+      "naam": "Gemeentelijk Sportpark",
+      "plaats": "Tilburg",
+      "bronnen": [
+        "De Telegraaf 1988-05-30"
+      ],
+      "notitie": "Stadion van Willem II in 1988. Transfermarkt noemt bij dit duel de latere naam Koning Willem II Stadion."
     }
   },
   "thuisstadions": {
@@ -124,6 +183,31 @@
     "1905-12-24": {
       "st": "terrein-mijnheerkens-roermond",
       "bron": "Venloosche Courant 1905-12-30"
+    },
+    "1987-06-10": {
+      "st": "kaalheide",
+      "bron": "Limburgsch Dagblad 1987-06-11, Trouw 1987-06-11, Transfermarkt"
+    },
+    "1987-06-24": {
+      "st": "galgenwaard",
+      "bron": "Algemeen Dagblad 1987-06-25, Limburgsch Dagblad 1987-06-25, De Telegraaf 1987-06-25, Transfermarkt"
+    },
+    "1987-06-28": {
+      "st": "het-diekman",
+      "bron": "Algemeen Dagblad 1987-06-29, Het Parool 1987-06-30, Transfermarkt"
+    },
+    "1988-05-17": {
+      "st": "het-diekman",
+      "bron": "Het Parool 1988-05-18, Trouw 1988-05-18, Transfermarkt"
+    },
+    "1988-05-20": {
+      "st": "oosterpark",
+      "bron": "Nieuwsblad van het Noorden 1988-05-21, De Telegraaf 1988-05-21, Transfermarkt"
+    },
+    "1988-05-29": {
+      "st": "gemeentelijk-sportpark-tilburg",
+      "bron": "De Telegraaf 1988-05-30",
+      "notitie": "Transfermarkt noemt de latere stadionnaam (Koning Willem II Stadion)."
     }
   }
 }

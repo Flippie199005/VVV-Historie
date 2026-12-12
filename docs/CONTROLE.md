@@ -22,7 +22,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
 | Scoreverloop onvolledig of tegenstrijdig | 0 |
-| Doelpunten in de opstelling kloppen niet met de uitslag | 25 |
+| Doelpunten in de opstelling kloppen niet met de uitslag | 24 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 8 |
 | Spelers zonder positie | 70 |
@@ -31,7 +31,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 2 |
 | Uitslag alleen uit het clubarchief | 56 |
-| Bronnen die afwijken van de site | 239 |
+| Bronnen die afwijken van de site | 241 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -70,7 +70,7 @@ Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 
 Niets gevonden.
 
-## Doelpunten in de opstelling kloppen niet met de uitslag (25)
+## Doelpunten in de opstelling kloppen niet met de uitslag (24)
 
 Officiële duels met compleet scoreverloop.
 
@@ -96,7 +96,6 @@ Officiële duels met compleet scoreverloop.
 - 1948-12-12 VVV - Juliana 2-0: spelers samen 0 doelpunten, VVV scoorde 2 (waarvan 1 eigen doelpunt tegenstander)
 - 1949-03-06 De Spechten - VVV 1-4: spelers samen 1 doelpunten, VVV scoorde 4
 - 1985-12-15 Feyenoord - VVV 2-3: spelers samen 2 doelpunten, VVV scoorde 3
-- 1987-06-10 Roda JC Kerkrade - VVV 1-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 2023-04-14 VVV - FC Eindhoven 2-2: spelers samen 1 doelpunten, VVV scoorde 2
 - 2023-12-22 VVV - Telstar 2-1: spelers samen 3 doelpunten, VVV scoorde 2
 
@@ -332,7 +331,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (239)
+## Bronnen die afwijken van de site (241)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -486,6 +485,8 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - NEC - VVV: Wikipedia – Eerste divisie 1983/84 (nacompetitie)/Wedstrijden: 4.000 toeschouwers (site: 3.000)
 - NAC Breda - VVV: Wikipedia – Eerste divisie 1983/84 (nacompetitie)/Wedstrijden: uitslag 5-2 (site: 5-0)
 - PEC Zwolle - VVV: Wikipedia – Eredivisie 1986/87/Wedstrijden: 3.800 toeschouwers (site: 3.400)
+- FC Twente - VVV: Limburgsch Dagblad 1987-06-29: wissel Coort–De Krijger in de 55e minuut (site: 62e)
+- FC Twente - VVV: Algemeen Dagblad 1987-06-29: 0-1 en 1-1 in de 48e en 60e minuut (site: 49e en 61e); wissel Coort–De Krijger in de 58e minuut (site: 62e)
 - PEC Zwolle - VVV: Wikipedia – Eerste divisie 1989/90/Wedstrijden: 2.000 toeschouwers (site: 1.600)
 - VVV - PEC Zwolle: Wikipedia – Eerste divisie 1989/90/Wedstrijden: 3.219 toeschouwers (site: 2.500)
 - PEC Zwolle - VVV: Wikipedia – Eerste divisie 1990/91/Wedstrijden: 2.750 toeschouwers (site: 1.500)

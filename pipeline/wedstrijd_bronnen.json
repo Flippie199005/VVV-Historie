@@ -846,5 +846,1237 @@
    "bron": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
    "beoordeling": "Transfermarkt en voetbal.com geven allebei 4.305 toeschouwers, de wissels van RKC in de 70e en 88e minuut en Niek Schiks in het doel van RKC; Wikipedia wijkt daar op kleine punten af (de doelman is een kopieerfout)."
   }
+ ],
+ "1987-06-10": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1987-06-11",
+   "delpher": "ddd:010611518:mpeg21:a0337",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "8.500 toeschouwers (site: 10.000)"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1987-06-11",
+   "delpher": "ABCDDD:010830186:mpeg21:a0246",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "11.000 toeschouwers (site: 10.000)"
+   ],
+   "notitie": "Wissel Berghuis–Verbeek zonder minuut."
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1987-06-11",
+   "delpher": "ddd:011207524:mpeg21:a0301",
+   "velden": [
+    "uitslag",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "9.000 toeschouwers (site: 10.000)"
+   ]
+  },
+  {
+   "naam": "Trouw",
+   "datum": "1987-06-11",
+   "delpher": "ABCDDD:010826980:mpeg21:a0363",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Transfermarkt",
+   "link": "https://www.transfermarkt.nl",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "RSSSF (nacompetitie 1986/87)",
+   "link": "https://www.rsssf.org/tablesn/ned87.html",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Wikipedia – Eredivisie 1986/87",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1986/87",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Limburgsch Dagblad 1987-06-11",
+   "beoordeling": "De kranten lopen uiteen (8.500, 9.000 en 11.000); de 10.000 van Transfermarkt en het clubarchief blijft staan."
+  },
+  {
+   "bron": "Het Parool 1987-06-11",
+   "beoordeling": "De kranten lopen uiteen (8.500, 9.000 en 11.000); de 10.000 van Transfermarkt en het clubarchief blijft staan."
+  },
+  {
+   "bron": "De Telegraaf 1987-06-11",
+   "beoordeling": "De kranten lopen uiteen (8.500, 9.000 en 11.000); de 10.000 van Transfermarkt en het clubarchief blijft staan."
+  }
+ ],
+ "1987-06-14": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1987-06-15",
+   "delpher": "ddd:010611521:mpeg21:a0238",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "2-0 en 2-1 in de 69e en 77e minuut (site: 70e en 78e)"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1987-06-15",
+   "delpher": "ddd:011000870:mpeg21:a0231",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "notitie": "ANP-verslag; dezelfde tekst staat ook in andere kranten, dus geen aparte bron."
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1987-06-15",
+   "delpher": "ABCDDD:010856752:mpeg21:a0149",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1987-06-15",
+   "delpher": "ddd:011207527:mpeg21:a0214",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Transfermarkt",
+   "link": "https://www.transfermarkt.nl",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "RSSSF (nacompetitie 1986/87)",
+   "link": "https://www.rsssf.org/tablesn/ned87.html",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Wikipedia – Eredivisie 1986/87",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1986/87",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Limburgsch Dagblad 1987-06-15",
+   "beoordeling": "Transfermarkt, het clubarchief en het ANP-verslag (Nieuwsblad van het Noorden) geven de 70e en 78e minuut."
+  }
+ ],
+ "1987-06-17": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1987-06-18",
+   "delpher": "ddd:010611524:mpeg21:a0341",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "wissel Nijssen–Janssen in de 68e minuut (site: 69e)"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1987-06-18",
+   "delpher": "ddd:011207530:mpeg21:a0367",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "kaarten",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1987-06-18",
+   "delpher": "ddd:011000873:mpeg21:a0355",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "0-1 van Willems in de 53e minuut (site: 52e)"
+   ],
+   "notitie": "ANP-verslag; dezelfde tekst staat ook in andere kranten, dus geen aparte bron."
+  },
+  {
+   "naam": "NRC Handelsblad",
+   "datum": "1987-06-18",
+   "delpher": "KBNRC01:000035188:mpeg21:a0093",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Transfermarkt",
+   "link": "https://www.transfermarkt.nl",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Clubarchief VVV-Venlo (historiesite)",
+   "velden": [
+    "doelpunten",
+    "opstelling",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "10.000 toeschouwers (site: 9.800)"
+   ]
+  },
+  {
+   "naam": "RSSSF (nacompetitie 1986/87)",
+   "link": "https://www.rsssf.org/tablesn/ned87.html",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Wikipedia – Eredivisie 1986/87",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1986/87",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Limburgsch Dagblad 1987-06-18",
+   "beoordeling": "Alleen deze bron noemt een andere wisselminuut; de 69e van het clubarchief blijft staan tot een tweede bron."
+  },
+  {
+   "bron": "Nieuwsblad van het Noorden 1987-06-18",
+   "beoordeling": "Limburgsch Dagblad, De Telegraaf, Transfermarkt en het clubarchief geven de 52e minuut."
+  },
+  {
+   "bron": "Clubarchief VVV-Venlo (historiesite)",
+   "beoordeling": "9.800 volgens Limburgsch Dagblad, De Telegraaf, Nieuwsblad van het Noorden en Transfermarkt."
+  }
+ ],
+ "1987-06-21": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1987-06-22",
+   "delpher": "KBPERS01:003045018:mpeg21:a00087",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1987-06-22",
+   "delpher": "ddd:010611527:mpeg21:a0169",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "0-1 en 0-2 in de 35e en 60e minuut (site: 38e en 59e)"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1987-06-22",
+   "delpher": "ABCDDD:010830195:mpeg21:a0187",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "0-1 en 0-2 in de 35e en 60e minuut (site: 38e en 59e)"
+   ],
+   "notitie": "ANP-verslag; dezelfde tekst staat ook in andere kranten, dus geen aparte bron."
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1987-06-22",
+   "delpher": "ddd:010962439:mpeg21:a0231",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "doelpunten in de 34e, 58e, 82e en 88e minuut (site: 38e, 59e, 83e en 89e)",
+    "wissels in de 12e en 56e minuut (site: 13e en 57e)"
+   ],
+   "notitie": "Noemt stadion De Koel; VVV speelde de laatste tien minuten met tien man."
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1987-06-22",
+   "delpher": "ddd:011207533:mpeg21:a0289",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "0-1 en 0-2 in de 34e en 58e minuut (site: 38e en 59e)"
+   ]
+  },
+  {
+   "naam": "Transfermarkt",
+   "link": "https://www.transfermarkt.nl",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "RSSSF (nacompetitie 1986/87)",
+   "link": "https://www.rsssf.org/tablesn/ned87.html",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Wikipedia – Eredivisie 1986/87",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1986/87",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Limburgsch Dagblad 1987-06-22",
+   "beoordeling": "Het Algemeen Dagblad en Transfermarkt geven 38e, 59e, 83e en 89e minuut, gelijk aan de site; de kranten lopen onderling uiteen."
+  },
+  {
+   "bron": "Het Parool 1987-06-22",
+   "beoordeling": "Het Algemeen Dagblad en Transfermarkt geven 38e, 59e, 83e en 89e minuut, gelijk aan de site; de kranten lopen onderling uiteen."
+  },
+  {
+   "bron": "De Telegraaf 1987-06-22",
+   "beoordeling": "Het Algemeen Dagblad en Transfermarkt geven 38e en 59e minuut, gelijk aan de site."
+  },
+  {
+   "bron": "Het Vrije Volk 1987-06-22",
+   "beoordeling": "Doelpunten: Algemeen Dagblad en Transfermarkt geven de minuten van de site. Wissels: alleen deze bron noemt minuten; de 13e en 57e van het clubarchief blijven staan tot een tweede bron."
+  }
+ ],
+ "1987-06-24": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1987-06-25",
+   "delpher": "KBPERS01:003045021:mpeg21:a00075",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1987-06-25",
+   "delpher": "ddd:010611530:mpeg21:a0270",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "1-0 en 3-0 in de 21e en 64e minuut (site: 22e en 65e)",
+    "9.000 toeschouwers (site: 11.000)"
+   ],
+   "notitie": "ANP-verslag; dezelfde tekst staat ook in andere kranten, dus geen aparte bron."
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1987-06-25",
+   "delpher": "ABCDDD:010830198:mpeg21:a0238",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "1-0 en 3-0 in de 21e en 64e minuut (site: 22e en 65e)",
+    "9.000 toeschouwers (site: 11.000)"
+   ],
+   "notitie": "ANP-verslag; dezelfde tekst staat ook in andere kranten, dus geen aparte bron."
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1987-06-25",
+   "delpher": "ddd:011207536:mpeg21:a0320",
+   "velden": [
+    "uitslag",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "12.000 toeschouwers (site: 11.000)"
+   ]
+  },
+  {
+   "naam": "Transfermarkt",
+   "link": "https://www.transfermarkt.nl",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "RSSSF (nacompetitie 1986/87)",
+   "link": "https://www.rsssf.org/tablesn/ned87.html",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Wikipedia – Eredivisie 1986/87",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1986/87",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Limburgsch Dagblad 1987-06-25",
+   "beoordeling": "ANP-verslag; het Algemeen Dagblad en Transfermarkt geven 22e en 65e minuut en 11.000 toeschouwers, gelijk aan de site."
+  },
+  {
+   "bron": "Het Parool 1987-06-25",
+   "beoordeling": "ANP-verslag; het Algemeen Dagblad en Transfermarkt geven 22e en 65e minuut en 11.000 toeschouwers, gelijk aan de site."
+  },
+  {
+   "bron": "De Telegraaf 1987-06-25",
+   "beoordeling": "Afgerond getal in de lopende tekst; Algemeen Dagblad en Transfermarkt: 11.000."
+  }
+ ],
+ "1987-06-28": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1987-06-29",
+   "delpher": "ddd:010611533:mpeg21:a0255",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "wissel Coort–De Krijger in de 55e minuut (site: 62e)"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1987-06-29",
+   "delpher": "KBPERS01:003045024:mpeg21:a00085",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "0-1 en 1-1 in de 48e en 60e minuut (site: 49e en 61e)",
+    "wissel Coort–De Krijger in de 58e minuut (site: 62e)"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1987-06-30",
+   "delpher": "ABCDDD:010830202:mpeg21:a0204",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "notitie": "ANP-verslag; dezelfde tekst staat ook in andere kranten, dus geen aparte bron."
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1987-06-29",
+   "delpher": "ddd:011000892:mpeg21:a0233",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "notitie": "ANP-verslag; dezelfde tekst staat ook in andere kranten, dus geen aparte bron."
+  },
+  {
+   "naam": "Transfermarkt",
+   "link": "https://www.transfermarkt.nl",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "1-2 van Lammers in de 73e minuut (site: 75e)"
+   ]
+  },
+  {
+   "naam": "Clubarchief VVV-Venlo (historiesite)",
+   "velden": [
+    "doelpunten",
+    "opstelling",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "16.600 toeschouwers (site: 15.000)"
+   ]
+  },
+  {
+   "naam": "RSSSF (nacompetitie 1986/87)",
+   "link": "https://www.rsssf.org/tablesn/ned87.html",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Wikipedia – Eredivisie 1986/87",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1986/87",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Transfermarkt",
+   "beoordeling": "Het ANP-verslag (Het Parool, Nieuwsblad van het Noorden) en het clubarchief geven de 75e minuut."
+  },
+  {
+   "bron": "Clubarchief VVV-Venlo (historiesite)",
+   "beoordeling": "15.000 volgens Limburgsch Dagblad, Algemeen Dagblad, het ANP-verslag en Transfermarkt (Trouw: ruim 15.000)."
+  }
+ ],
+ "1988-05-14": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1988-05-16",
+   "delpher": "ddd:010611676:mpeg21:a0188",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "1-0 van Libregts in de 11e minuut (site: 12e)"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1988-05-16",
+   "delpher": "KBPERS01:003072012:mpeg21:a00150",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1988-05-16",
+   "delpher": "ddd:010962819:mpeg21:a0189",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "wissels"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1988-05-16",
+   "delpher": "ddd:110610794:mpeg21:a0424",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Transfermarkt",
+   "link": "https://www.transfermarkt.nl",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Clubarchief VVV-Venlo (historiesite)",
+   "velden": [
+    "doelpunten",
+    "opstelling"
+   ],
+   "verschillen": [
+    "wissels Libregts–Berghuis (46e) en François–Valckx (78e); volgens Limburgsch Dagblad en Algemeen Dagblad ging Lammers in de 46e minuut eruit voor Berghuis en François in de 80e voor Valckx"
+   ]
+  },
+  {
+   "naam": "RSSSF (nacompetitie 1987/88)",
+   "link": "https://www.rsssf.org/tablesn/ned88.html",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Wikipedia – Eredivisie 1987/88",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1987/88",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Limburgsch Dagblad 1988-05-16",
+   "beoordeling": "Algemeen Dagblad, Transfermarkt en het clubarchief geven de 12e minuut."
+  },
+  {
+   "bron": "Clubarchief VVV-Venlo (historiesite)",
+   "beoordeling": "Opstelling aangepast naar Limburgsch Dagblad en Algemeen Dagblad (twee eigen verslagen); Libregts speelde de hele wedstrijd."
+  }
+ ],
+ "1988-05-17": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1988-05-18",
+   "delpher": "ddd:010611678:mpeg21:a0283",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "wissel Van Berge Henegouwen–Berghuis in de 54e minuut (site: 53e)"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1988-05-18",
+   "delpher": "ABCDDD:010832417:mpeg21:a0224",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1988-05-18",
+   "delpher": "ABCDDD:010856625:mpeg21:a0173",
+   "velden": [
+    "uitslag",
+    "opstelling",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Transfermarkt",
+   "link": "https://www.transfermarkt.nl",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Clubarchief VVV-Venlo (historiesite)",
+   "velden": [
+    "doelpunten",
+    "opstelling",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "7.200 toeschouwers (site: 7.000)"
+   ]
+  },
+  {
+   "naam": "RSSSF (nacompetitie 1987/88)",
+   "link": "https://www.rsssf.org/tablesn/ned88.html",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Wikipedia – Eredivisie 1987/88",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1987/88",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Limburgsch Dagblad 1988-05-18",
+   "beoordeling": "Het Parool en het clubarchief geven de 53e minuut."
+  },
+  {
+   "bron": "Clubarchief VVV-Venlo (historiesite)",
+   "beoordeling": "7.000 volgens Limburgsch Dagblad, Het Parool, De Volkskrant en Transfermarkt."
+  }
+ ],
+ "1988-05-20": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1988-05-21",
+   "delpher": "ddd:011001166:mpeg21:a0514",
+   "velden": [
+    "uitslag",
+    "toeschouwers"
+   ],
+   "notitie": "Noemt 3.702 toeschouwers een diepterecord voor het Oosterpark."
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1988-05-21",
+   "delpher": "KBPERS01:003072017:mpeg21:a00228",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "opstelling",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "3.500 toeschouwers (site: 3.702)"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1988-05-21",
+   "delpher": "ABCDDD:010832396:mpeg21:a0684",
+   "velden": [
+    "uitslag",
+    "opstelling",
+    "scheidsrechter"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1988-05-21",
+   "delpher": "ddd:010611682:mpeg21:a0481",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1988-05-21",
+   "delpher": "ddd:110610799:mpeg21:a1504",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Transfermarkt",
+   "link": "https://www.transfermarkt.nl",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "3.500 toeschouwers (site: 3.702)"
+   ]
+  },
+  {
+   "naam": "Clubarchief VVV-Venlo (historiesite)",
+   "velden": [
+    "opstelling",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "4.500 toeschouwers (site: 3.702)"
+   ]
+  },
+  {
+   "naam": "RSSSF (nacompetitie 1987/88)",
+   "link": "https://www.rsssf.org/tablesn/ned88.html",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Wikipedia – Eredivisie 1987/88",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1987/88",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Algemeen Dagblad 1988-05-21",
+   "beoordeling": "Afgerond; het Nieuwsblad van het Noorden geeft het exacte aantal (3.702)."
+  },
+  {
+   "bron": "Transfermarkt",
+   "beoordeling": "Afgerond; het Nieuwsblad van het Noorden geeft het exacte aantal (3.702)."
+  },
+  {
+   "bron": "Clubarchief VVV-Venlo (historiesite)",
+   "beoordeling": "Hoger dan alle andere bronnen (3.500 en 3.702); de site volgt het Nieuwsblad van het Noorden."
+  }
+ ],
+ "1988-05-23": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1988-05-24",
+   "delpher": "ddd:010611683:mpeg21:a0251",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "0-2 in de 87e minuut (site: 88e)"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1988-05-24",
+   "delpher": "KBPERS01:003072018:mpeg21:a00197",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "doelpunten in de 77e en 87e minuut (site: 78e en 88e)",
+    "Verberne in de 47e minuut gewisseld voor Lammers (site: 48e)"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1988-05-24",
+   "delpher": "ABCDDD:010856629:mpeg21:a0176",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1988-05-24",
+   "delpher": "ABCDDD:010832397:mpeg21:a0312",
+   "velden": [
+    "uitslag",
+    "ruststand"
+   ]
+  },
+  {
+   "naam": "Transfermarkt",
+   "link": "https://www.transfermarkt.nl",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Clubarchief VVV-Venlo (historiesite)",
+   "velden": [
+    "doelpunten",
+    "opstelling"
+   ],
+   "verschillen": [
+    "wissel Nijssen–Verberne in de 25e minuut (site: 24e)"
+   ]
+  },
+  {
+   "naam": "RSSSF (nacompetitie 1987/88)",
+   "link": "https://www.rsssf.org/tablesn/ned88.html",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Wikipedia – Eredivisie 1987/88",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1987/88",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Limburgsch Dagblad 1988-05-24",
+   "beoordeling": "De Volkskrant, Transfermarkt en het clubarchief geven de 88e minuut."
+  },
+  {
+   "bron": "Algemeen Dagblad 1988-05-24",
+   "beoordeling": "De Volkskrant, Transfermarkt en het clubarchief geven 78e en 88e; de 48e voor Verberne volgt het Limburgsch Dagblad en het clubarchief."
+  },
+  {
+   "bron": "Clubarchief VVV-Venlo (historiesite)",
+   "beoordeling": "Limburgsch Dagblad en Algemeen Dagblad: 24e minuut."
+  }
+ ],
+ "1988-05-26": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1988-05-27",
+   "delpher": "KBPERS01:003072021:mpeg21:a00170",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1988-05-27",
+   "delpher": "ddd:010611686:mpeg21:a0351",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "4-1 van Rutten in de 59e minuut (site: 60e)"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1988-05-27",
+   "delpher": "ddd:110610803:mpeg21:a0835",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "2-1 van Keur in de 43e minuut (site: 44e)"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1988-05-27",
+   "delpher": "ddd:011001170:mpeg21:a0350",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Transfermarkt",
+   "link": "https://www.transfermarkt.nl",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "4-1 van Rutten in de 59e minuut (site: 60e)"
+   ]
+  },
+  {
+   "naam": "Clubarchief VVV-Venlo (historiesite)",
+   "velden": [
+    "doelpunten",
+    "opstelling"
+   ],
+   "verschillen": [
+    "2-1 van Keur in de 43e minuut (site: 44e)",
+    "wissel Burhenne–Berghuis in de 79e minuut (site: 78e)"
+   ]
+  },
+  {
+   "naam": "RSSSF (nacompetitie 1987/88)",
+   "link": "https://www.rsssf.org/tablesn/ned88.html",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Wikipedia – Eredivisie 1987/88",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1987/88",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Limburgsch Dagblad 1988-05-27",
+   "beoordeling": "De Telegraaf, het Algemeen Dagblad en het clubarchief geven de 60e minuut."
+  },
+  {
+   "bron": "Transfermarkt",
+   "beoordeling": "De Telegraaf, het Algemeen Dagblad en het clubarchief geven de 60e minuut."
+  },
+  {
+   "bron": "De Telegraaf 1988-05-27",
+   "beoordeling": "Limburgsch Dagblad, Algemeen Dagblad en Transfermarkt geven de 44e minuut."
+  },
+  {
+   "bron": "Clubarchief VVV-Venlo (historiesite)",
+   "beoordeling": "Keur 44e volgens Limburgsch Dagblad, Algemeen Dagblad en Transfermarkt; wissel 78e volgens Limburgsch Dagblad en Algemeen Dagblad."
+  }
+ ],
+ "1988-05-29": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1988-05-30",
+   "delpher": "ddd:010611688:mpeg21:a0225",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "1-0 en 3-1 in de 9e en 45e minuut (site: 10e en 44e)",
+    "wissel Korsten–Lammers in de 75e minuut (site: 76e)"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1988-05-30",
+   "delpher": "ddd:110610805:mpeg21:a0364",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1988-05-30",
+   "delpher": "ABCDDD:010832402:mpeg21:a0290",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "notitie": "ANP-verslag; dezelfde tekst staat ook in andere kranten, dus geen aparte bron."
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1988-05-30",
+   "delpher": "ddd:011001172:mpeg21:a0255",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Trouw",
+   "datum": "1988-05-30",
+   "delpher": "ABCDDD:010834624:mpeg21:a0169",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Noemt de 2-1 van Van Straalen een benutte strafschop (net als het Limburgsch Dagblad)."
+  },
+  {
+   "naam": "Transfermarkt",
+   "link": "https://www.transfermarkt.nl",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "4.500 toeschouwers (site: 5.000)"
+   ]
+  },
+  {
+   "naam": "Clubarchief VVV-Venlo (historiesite)",
+   "velden": [
+    "doelpunten",
+    "opstelling",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "4.500 toeschouwers (site: 5.000)"
+   ]
+  },
+  {
+   "naam": "RSSSF (nacompetitie 1987/88)",
+   "link": "https://www.rsssf.org/tablesn/ned88.html",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Wikipedia – Eredivisie 1987/88",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1987/88",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Limburgsch Dagblad 1988-05-30",
+   "beoordeling": "De Telegraaf, het Nieuwsblad van het Noorden, Transfermarkt en het clubarchief geven de 10e en 44e minuut; de 76e voor de wissel (clubarchief) blijft staan tot een tweede bron."
+  },
+  {
+   "bron": "Transfermarkt",
+   "beoordeling": "5.000 volgens Limburgsch Dagblad, De Telegraaf en het ANP-verslag."
+  },
+  {
+   "bron": "Clubarchief VVV-Venlo (historiesite)",
+   "beoordeling": "5.000 volgens Limburgsch Dagblad, De Telegraaf en het ANP-verslag."
+  }
  ]
 }
