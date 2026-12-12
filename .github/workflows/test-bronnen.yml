@@ -1,0 +1,83 @@
+name: Test wedstrijdbronnen (tijdelijk)
+
+# Tijdelijke test (chat C, 12-12-2026): welke wedstrijdbronnen zijn bereikbaar vanuit GitHub Actions?
+# Haalt alleen op en toont een samenvatting; slaat niets op. Wordt na de test weer verwijderd.
+on:
+  workflow_dispatch:
+    inputs:
+      datum:
+        description: "Wedstrijddatum JJJJMMDD"
+        default: "20261211"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Bronnen proberen
+        env:
+          DATUM: ${{ github.event.inputs.datum }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          D = os.environ['DATUM']; Dd = f"{D[:4]}-{D[4:6]}-{D[6:]}"
+          UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36',
+                'Accept': 'application/json, text/html;q=0.9'}
+          def get(u, extra=None):
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(u, headers={**UA, **(extra or {})}), timeout=30)
+                  b = r.read(); print(f"  {r.status} {len(b)} bytes  {u[:110]}"); return b
+              except Exception as e:
+                  print(f"  FOUT {e}  {u[:110]}"); return None
+          def js(b):
+              try: return json.loads(b)
+              except Exception: return None
+
+          print("== ESPN (ned.2 = Eerste Divisie)")
+          b = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/scoreboard?dates={D}")
+          ev = [e for e in (js(b) or {}).get('events', []) if 'VVV' in e.get('name', '')]
+          for e in ev:
+              print("  wedstrijd:", e['id'], e['name'], e['status']['type']['description'],
+                    [(c['team']['displayName'], c.get('score')) for c in e['competitions'][0]['competitors']])
+              s = js(get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/summary?event={e['id']}")) or {}
+              print("  sleutels:", sorted(s.keys()))
+              gi = s.get('gameInfo', {}); print("  publiek/scheidsrechter:", gi.get('attendance'), [o.get('displayName') for o in gi.get('officials', [])][:2], gi.get('venue', {}).get('fullName'))
+              for r in s.get('rosters', []):
+                  rs = r.get('roster', [])
+                  print("  opstelling", r['team']['displayName'], len(rs), "spelers; basis:", sum(1 for p in rs if p.get('starter')),
+                        "| bv.", [(p['athlete']['displayName'], p.get('jersey'), p.get('starter'), p.get('subbedIn'), p.get('subbedOut')) for p in rs[:3]])
+              ke = [(k.get('clock', {}).get('displayValue'), k.get('type', {}).get('text'), (k.get('participants') or [{}])[0].get('athlete', {}).get('displayName')) for k in s.get('keyEvents', [])]
+              print("  gebeurtenissen:", [x for x in ke if x[1] and any(w in x[1] for w in ('Goal', 'Card', 'Substitution', 'Penalty', 'Own'))][:25])
+
+          print("== FotMob")
+          b = get(f"https://www.fotmob.com/api/data/matches?date={D}") or get(f"https://www.fotmob.com/api/matches?date={D}")
+          m = None
+          for lg in (js(b) or {}).get('leagues', []):
+              for x in lg.get('matches', []):
+                  if 'VVV' in x.get('home', {}).get('name', '') + x.get('away', {}).get('name', ''): m = x
+          print("  wedstrijd:", m and (m['id'], m['home']['name'], m['home'].get('score'), m['away']['name'], m['away'].get('score')))
+          if m:
+              d = js(get(f"https://www.fotmob.com/api/data/matchDetails?matchId={m['id']}") or get(f"https://www.fotmob.com/api/matchDetails?matchId={m['id']}"))
+              if d:
+                  print("  sleutels:", sorted(d.keys()))
+                  ev2 = (((d.get('content') or {}).get('matchFacts') or {}).get('events') or {}).get('events', [])
+                  print("  gebeurtenissen:", [(e.get('time'), e.get('type'), (e.get('player') or {}).get('name')) for e in ev2][:25])
+                  lu = (d.get('content') or {}).get('lineup') or {}
+                  print("  opstelling-sleutels:", sorted(lu.keys())[:12])
+                  print("  info:", (d.get('content') or {}).get('matchFacts', {}).get('infoBox', {}).get('Attendance'), (d.get('content') or {}).get('matchFacts', {}).get('infoBox', {}).get('Referee'))
+
+          print("== Sofascore")
+          b = get(f"https://api.sofascore.com/api/v1/sport/football/scheduled-events/{Dd}")
+          sm = [e for e in (js(b) or {}).get('events', []) if 'VVV' in e['homeTeam']['name'] + e['awayTeam']['name']]
+          for e in sm:
+              print("  wedstrijd:", e['id'], e['homeTeam']['name'], e.get('homeScore', {}).get('current'), e['awayTeam']['name'], e.get('awayScore', {}).get('current'))
+              get(f"https://api.sofascore.com/api/v1/event/{e['id']}/lineups"); get(f"https://api.sofascore.com/api/v1/event/{e['id']}/incidents")
+
+          print("== voetbal.com (worldfootball)")
+          b = get("https://www.voetbal.com/teams/vvv-venlo/2027/3/")
+          print("  Almere in pagina:", bool(b and b'Almere' in b))
+          b = get("https://www.worldfootball.net/teams/vvv-venlo/2027/3/")
+          print("  Almere in pagina (worldfootball):", bool(b and b'Almere' in b))
+          PY
