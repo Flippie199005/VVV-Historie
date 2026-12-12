@@ -41,7 +41,9 @@ jobs:
           for e in ev:
               print("  wedstrijd:", e['id'], e['name'], e['status']['type']['description'],
                     [(c['team']['displayName'], c.get('score')) for c in e['competitions'][0]['competitors']])
-              s = js(get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/summary?event={e['id']}")) or {}
+              raw = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/ned.2/summary?event={e['id']}")
+              os.makedirs('uit', exist_ok=True); open('uit/espn_summary.json', 'wb').write(raw or b'')
+              s = js(raw) or {}
               print("  sleutels:", sorted(s.keys()))
               gi = s.get('gameInfo', {}); print("  publiek/scheidsrechter:", gi.get('attendance'), [o.get('displayName') for o in gi.get('officials', [])][:2], gi.get('venue', {}).get('fullName'))
               for r in s.get('rosters', []):
@@ -68,3 +70,8 @@ jobs:
           print("  ", (b or b'')[:400])
           print("== ESPN-alternatief: wedstrijdverslag (commentary)")
           PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: espn
+          path: uit/
+          retention-days: 1
