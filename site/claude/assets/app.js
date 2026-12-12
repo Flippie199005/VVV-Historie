@@ -1027,7 +1027,7 @@ document.addEventListener('submit',e=>{const f=e.target.closest('[data-zoek]');i
   try{
     let v='';try{v=(await (await fetch('../version.json',{cache:'no-store'})).json()).v||''}catch(e){}
     const q=v?'?v='+v:'';const opt=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
-    const [d,bb,cl,st,wk,vh]=await Promise.all([fetch('../data.json'+q).then(r=>r.json()),opt('../beelden.json'+q),opt('../clublogos.json'+q),opt('../stats.json'+q),opt('../week.json'+q),opt('verhalen/verhalen.json'+q)]);
+    const [d,bb,cl,st,wk,vh]=await Promise.all([fetch('../data.json'+q).then(r=>r.json()),opt('../beelden.json'+q),opt('../clublogos.json'+q),opt('../stats.json'+q),opt('../week.json'+q),opt('verhalen/verhalen.json?t='+Date.now())]);
     STATS=st||{};WEEK=wk||null;VERH=(vh&&vh.verhalen)||[];
     if(cl)CLOGO=cl;
     if(bb){BB=bb;for(const b of BB.beelden)BMAP[b.id]=b}
