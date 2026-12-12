@@ -620,6 +620,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   wissels, kaarten); toeschouwers en scheidsrechter stonden maar in één bron. Almere–VVV (11-12): ESPN
   heeft hem, Wikipedia nog niet; de workflow probeert het vanzelf opnieuw. Startscherm: `uitslag_volgt`
   na de aftrap, en het wordt elke ochtend en avond opnieuw gebouwd.
+- Almere City–VVV (11-12-2026, 6-2, rust 2-1) eenmalig op verzoek van Dave via de wachtrij ingevoerd (w0012),
+  bronnen ESPN + clubsite vvv-venlo.nl (Wikipedia was nog leeg). Uitslag, doelpunten, VVV-opstelling en wissels
+  kwamen in beide overeen; minuten van 3 tegengoals verschillen 1–2 min (clubsite gevolgd). Kaarten en
+  toeschouwers niet ingevoerd. **Chat A:** controleer Schmidt (clubsite zegt "Gino", ingevoerd als leon-schmidt)
+  en vul kaarten aan zodra een tweede bron ze heeft. De workflow slaat deze wedstrijd nu over (staat al in de data).
 
 **Openstaand**
 - Toeschouwers en scheidsrechter bij automatische invoer: staan vaak maar in één bron (ESPN geeft de

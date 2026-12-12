@@ -760,6 +760,249 @@
    "status": "verwerkt",
    "reactie": "Automatisch verwerkt op 10-12-2026 17:18 (beheer_data.json); staat na de bouw op de site. Er stond geen bron bij: vul die nog aan als je hem hebt.",
    "verwerkt_op": "2026-12-10T17:18"
+  },
+  {
+   "id": "w0012",
+   "type": "nieuwe_wedstrijd",
+   "doel": "2026-12-11|Almere City FC",
+   "label": "Almere City - VVV-Venlo",
+   "velden": {
+    "d": "2026-12-11",
+    "c": "C",
+    "h": 0,
+    "o": "Almere City FC",
+    "gf": 2,
+    "ga": 6,
+    "t": "20:00",
+    "ht": "2-1",
+    "ev": [
+     {
+      "m": 11,
+      "v": 1,
+      "s": [
+       0,
+       1
+      ],
+      "id": "edhy-zuliani"
+     },
+     {
+      "m": 19,
+      "v": 0,
+      "s": [
+       1,
+       1
+      ],
+      "p": "Marley Dors"
+     },
+     {
+      "m": 40,
+      "v": 0,
+      "s": [
+       2,
+       1
+      ],
+      "p": "Ferdy Druijf"
+     },
+     {
+      "m": 48,
+      "v": 0,
+      "s": [
+       3,
+       1
+      ],
+      "p": "Emanuel Poku"
+     },
+     {
+      "m": 61,
+      "v": 0,
+      "s": [
+       4,
+       1
+      ],
+      "p": "Marley Dors"
+     },
+     {
+      "m": 81,
+      "v": 0,
+      "s": [
+       5,
+       1
+      ],
+      "p": "Olivier de Nijs"
+     },
+     {
+      "m": 88,
+      "v": 0,
+      "s": [
+       6,
+       1
+      ],
+      "p": "Jamie Jacobs"
+     },
+     {
+      "m": 90,
+      "v": 1,
+      "s": [
+       6,
+       2
+      ],
+      "id": "alex-schalk"
+     }
+    ],
+    "lu": [
+     {
+      "id": "youri-schoonderwaldt",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "raf-vullers",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "yousri-el-anbri",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U81"
+     },
+     {
+      "id": "gabin-blancquart",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "lars-de-blok",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U59"
+     },
+     {
+      "id": "tristan-schenkhuizen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "andreas-verstraeten",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U81"
+     },
+     {
+      "id": "ismail-oulad-m-hand",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "edhy-zuliani",
+      "basis": 1,
+      "goals": 1,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "leon-schmidt",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U59"
+     },
+     {
+      "id": "amir-rais",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U59"
+     },
+     {
+      "id": "luis-gorlich",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I59"
+     },
+     {
+      "id": "alex-schalk",
+      "basis": 0,
+      "goals": 1,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I59"
+     },
+     {
+      "id": "nassim-ait-mouhou",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I59"
+     },
+     {
+      "id": "philip-heise",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I81"
+     },
+     {
+      "id": "mohammed-odriss",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I81"
+     }
+    ]
+   },
+   "bronnen": [
+    {
+     "naam": "ESPN 2026-12-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401875487"
+    },
+    {
+     "naam": "vvv-venlo.nl – VVV-Venlo lijdt ruime nederlaag tegen Almere City",
+     "url": "https://www.vvv-venlo.nl/nieuws/vvv-venlo-lijdt-ruime-nederlaag-tegen-almere-city"
+    }
+   ],
+   "door": "chat C (eenmalig op verzoek van Dave, 12-12-2026)",
+   "samenvatting": [
+    "Almere City - VVV-Venlo 6-2 (rust 2-1)",
+    "uitslag, ruststand, doelpuntenmakers, VVV-opstelling en wissels in beide bronnen gelijk",
+    "minuten van 3 tegengoals verschillen: ESPN 38', 80', 87' / clubsite 40', 81', 88' → minuten van de clubsite",
+    "Schmidt: ESPN \"Schmidt\", clubsite \"Gino Schmidt\"; in de selectie staat alleen Leon Schmidt → leon-schmidt (controleren)",
+    "kaarten: in geen van beide bronnen → niet ingevoerd",
+    "toeschouwers 3281 alleen bij ESPN → niet ingevoerd (besluit over één bron staat open)"
+   ],
+   "op": "2026-12-12T10:00",
+   "status": "verwerkt",
+   "reactie": "Automatisch verwerkt op 12-12-2026 01:31 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-12T01:31"
   }
  ]
 }

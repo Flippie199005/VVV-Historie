@@ -7,18 +7,18 @@
   "jaren_sinds_oprichting": 123
  },
  "tellers": {
-  "officiele_duels": 2815,
-  "volgende_officiele_wedstrijd": 2816,
-  "competitieduels_niveau": 1502,
+  "officiele_duels": 2816,
+  "volgende_officiele_wedstrijd": 2817,
+  "competitieduels_niveau": 1503,
   "niveau": "Eerste Divisie",
   "thuisduels": 1404,
-  "doelpunten": 4209,
+  "doelpunten": 4211,
   "volgend_rond_doelpunt": 4300,
-  "doelpunten_nog": 91,
+  "doelpunten_nog": 89,
   "overwinningen": 1022,
   "volgende_ronde_overwinning": 1050,
   "overwinningen_nog": 28,
-  "volgend_competitieduel_niveau": 1503
+  "volgend_competitieduel_niveau": 1504
  },
  "jarigen": [
   {
@@ -126,10 +126,10 @@
   "venster_tot": "2027-02-07"
  },
  "laatste_wedstrijd": {
-  "w": "2026-12-08",
-  "d": "2026-12-08",
-  "naam": "VVV-Venlo - RKC Waalwijk",
-  "uitslag": "0-3",
+  "w": "2026-12-11",
+  "d": "2026-12-11",
+  "naam": "Almere City FC - VVV-Venlo",
+  "uitslag": "6-2",
   "c": "C"
  },
  "volgende_wedstrijd": {
@@ -282,6 +282,18 @@
     "o": "Roda JC Kerkrade"
    },
    "id": "gabin-blancquart"
+  },
+  {
+   "afstand": 7,
+   "soort": "ontmoeting",
+   "label": "25e ontmoeting",
+   "tekst": "De 25e ontmoeting met Almere City FC: VVV-Venlo - Almere City (tot nu 16 gewonnen, 5 gelijk, 3 verloren).",
+   "bij": {
+    "d": "2027-02-19",
+    "n": "VVV-Venlo - Almere City",
+    "o": "Almere City FC"
+   },
+   "club": "Almere City FC"
   },
   {
    "afstand": 9,
@@ -519,21 +531,6 @@
   11,
   10
  ],
- "achterstand": [
-  {
-   "d": "2026-12-11",
-   "o": "Almere City FC",
-   "n": "Almere City - VVV-Venlo"
-  }
- ],
- "uitslag_volgt": [
-  {
-   "d": "2026-12-11",
-   "t": "20:00",
-   "h": 0,
-   "o": "Almere City FC",
-   "n": "Almere City - VVV-Venlo",
-   "c": "C"
-  }
- ]
+ "achterstand": [],
+ "uitslag_volgt": []
 }

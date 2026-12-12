@@ -605,7 +605,238 @@
    "op": "2026-12-08T14:30"
   }
  },
- "nieuwe_wedstrijden": {},
+ "nieuwe_wedstrijden": {
+  "2026-12-11|Almere City FC": {
+   "velden": {
+    "d": "2026-12-11",
+    "c": "C",
+    "h": 0,
+    "o": "Almere City FC",
+    "gf": 2,
+    "ga": 6,
+    "t": "20:00",
+    "ht": "2-1",
+    "ev": [
+     {
+      "m": 11,
+      "v": 1,
+      "s": [
+       0,
+       1
+      ],
+      "id": "edhy-zuliani"
+     },
+     {
+      "m": 19,
+      "v": 0,
+      "s": [
+       1,
+       1
+      ],
+      "p": "Marley Dors"
+     },
+     {
+      "m": 40,
+      "v": 0,
+      "s": [
+       2,
+       1
+      ],
+      "p": "Ferdy Druijf"
+     },
+     {
+      "m": 48,
+      "v": 0,
+      "s": [
+       3,
+       1
+      ],
+      "p": "Emanuel Poku"
+     },
+     {
+      "m": 61,
+      "v": 0,
+      "s": [
+       4,
+       1
+      ],
+      "p": "Marley Dors"
+     },
+     {
+      "m": 81,
+      "v": 0,
+      "s": [
+       5,
+       1
+      ],
+      "p": "Olivier de Nijs"
+     },
+     {
+      "m": 88,
+      "v": 0,
+      "s": [
+       6,
+       1
+      ],
+      "p": "Jamie Jacobs"
+     },
+     {
+      "m": 90,
+      "v": 1,
+      "s": [
+       6,
+       2
+      ],
+      "id": "alex-schalk"
+     }
+    ],
+    "lu": [
+     {
+      "id": "youri-schoonderwaldt",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "raf-vullers",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "yousri-el-anbri",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U81"
+     },
+     {
+      "id": "gabin-blancquart",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "lars-de-blok",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U59"
+     },
+     {
+      "id": "tristan-schenkhuizen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "andreas-verstraeten",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U81"
+     },
+     {
+      "id": "ismail-oulad-m-hand",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "edhy-zuliani",
+      "basis": 1,
+      "goals": 1,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "leon-schmidt",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U59"
+     },
+     {
+      "id": "amir-rais",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U59"
+     },
+     {
+      "id": "luis-gorlich",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I59"
+     },
+     {
+      "id": "alex-schalk",
+      "basis": 0,
+      "goals": 1,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I59"
+     },
+     {
+      "id": "nassim-ait-mouhou",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I59"
+     },
+     {
+      "id": "philip-heise",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I81"
+     },
+     {
+      "id": "mohammed-odriss",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I81"
+     }
+    ]
+   },
+   "bronnen": [
+    {
+     "naam": "ESPN 2026-12-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401875487"
+    },
+    {
+     "naam": "vvv-venlo.nl – VVV-Venlo lijdt ruime nederlaag tegen Almere City",
+     "url": "https://www.vvv-venlo.nl/nieuws/vvv-venlo-lijdt-ruime-nederlaag-tegen-almere-city"
+    }
+   ],
+   "wijzigingen": [
+    "w0012"
+   ],
+   "op": "2026-12-12T10:00"
+  }
+ },
  "personen": {
   "josef-horesj": {
    "velden": {
