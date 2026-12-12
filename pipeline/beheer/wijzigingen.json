@@ -1003,6 +1003,51 @@
    "status": "verwerkt",
    "reactie": "Automatisch verwerkt op 12-12-2026 01:31 (beheer_data.json); staat na de bouw op de site.",
    "verwerkt_op": "2026-12-12T01:31"
+  },
+  {
+   "id": "w0013",
+   "type": "wedstrijd",
+   "doel": "2026-12-11",
+   "label": "Almere City - VVV-Venlo",
+   "velden": {
+    "a": 3281
+   },
+   "bronnen": [
+    {
+     "naam": "ESPN 2026-12-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401875487"
+    }
+   ],
+   "door": "chat C op verzoek van Dave (12-12-2026)",
+   "samenvatting": [
+    "toeschouwers 3281 (één bron is genoeg, besluit Dave 12-12-2026)"
+   ],
+   "op": "2026-12-12T10:10",
+   "status": "verwerkt",
+   "reactie": "Automatisch verwerkt op 12-12-2026 10:09 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-12T10:09"
+  },
+  {
+   "id": "w0014",
+   "type": "persoon",
+   "doel": "leon-schmidt",
+   "label": "Leon Schmidt",
+   "velden": {
+    "fn": "Leon Gino Schmidt"
+   },
+   "bronnen": [
+    {
+     "naam": "Dave (beheerder)"
+    }
+   ],
+   "door": "chat C op verzoek van Dave (12-12-2026)",
+   "samenvatting": [
+    "volledige naam Leon Gino Schmidt (clubsite noemt hem \"Gino Schmidt\")"
+   ],
+   "op": "2026-12-12T10:10",
+   "status": "verwerkt",
+   "reactie": "Automatisch verwerkt op 12-12-2026 10:09 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-12T10:09"
   }
  ]
 }

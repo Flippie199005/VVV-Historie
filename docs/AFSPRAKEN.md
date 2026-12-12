@@ -99,7 +99,7 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 
 ## Bronnen
 
-- **Profvoetbal:** gegevens altijd controleren met minimaal twee onafhankelijke bronnen.
+- **Profvoetbal:** gegevens altijd controleren met minimaal twee onafhankelijke bronnen. Uitzondering: het aantal toeschouwers mag uit één bron komen (besluit Dave 12-12-2026).
   Voorbeelden: Wikipedia, Delpher, voetbal.com, Transfermarkt, RSSSF, voetbalarchieven.nl,
   kranten en boeken.
 - **Amateurtijd:** één bron mag (`een_bron: true`).

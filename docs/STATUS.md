@@ -623,12 +623,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Almere City–VVV (11-12-2026, 6-2, rust 2-1) eenmalig op verzoek van Dave via de wachtrij ingevoerd (w0012),
   bronnen ESPN + clubsite vvv-venlo.nl (Wikipedia was nog leeg). Uitslag, doelpunten, VVV-opstelling en wissels
   kwamen in beide overeen; minuten van 3 tegengoals verschillen 1–2 min (clubsite gevolgd). Kaarten en
-  toeschouwers niet ingevoerd. **Chat A:** controleer Schmidt (clubsite zegt "Gino", ingevoerd als leon-schmidt)
-  en vul kaarten aan zodra een tweede bron ze heeft. De workflow slaat deze wedstrijd nu over (staat al in de data).
+  toeschouwers niet ingevoerd. Schmidt klopt (Dave: hij heet Leon Gino Schmidt; `fn` toegevoegd).
+  Toeschouwers 3281 (ESPN) toegevoegd. **Chat A:** vul kaarten aan zodra een tweede bron ze heeft. De workflow slaat deze wedstrijd nu over (staat al in de data).
 
 **Openstaand**
-- Toeschouwers en scheidsrechter bij automatische invoer: staan vaak maar in één bron (ESPN geeft de
-  scheidsrechter niet). Nu niet ingevoerd; besluit Dave nodig of één bron hier genoeg is.
+- Scheidsrechter bij automatische invoer: staat vaak maar in één bron (ESPN geeft hem niet). Nu niet
+  ingevoerd; besluit Dave nodig of één bron hier genoeg is. (Toeschouwers: één bron is genoeg, besluit 12-12-2026, ingebouwd.)
 - Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
 - `README.md` en `AGENTS.md` noemen `site/claude/` nog niet bij de mappen en verantwoordelijkheden.

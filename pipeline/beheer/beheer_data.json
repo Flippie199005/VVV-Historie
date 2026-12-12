@@ -603,6 +603,21 @@
     "w0011"
    ],
    "op": "2026-12-08T14:30"
+  },
+  "2026-12-11|Almere City FC": {
+   "velden": {
+    "a": 3281
+   },
+   "bronnen": [
+    {
+     "naam": "ESPN 2026-12-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401875487"
+    }
+   ],
+   "wijzigingen": [
+    "w0013"
+   ],
+   "op": "2026-12-12T10:10"
   }
  },
  "nieuwe_wedstrijden": {
@@ -851,6 +866,20 @@
     "w0004"
    ],
    "op": "2026-12-07T15:00"
+  },
+  "leon-schmidt": {
+   "velden": {
+    "fn": "Leon Gino Schmidt"
+   },
+   "bronnen": [
+    {
+     "naam": "Dave (beheerder)"
+    }
+   ],
+   "wijzigingen": [
+    "w0014"
+   ],
+   "op": "2026-12-12T10:10"
   }
  },
  "nieuwe_personen": {},
