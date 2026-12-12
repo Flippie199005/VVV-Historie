@@ -21,7 +21,7 @@ Wacht op Wikipedia zolang daar de uitslag nog niet staat. Draaien vanuit pipelin
   python3 wedstrijd_invoeren.py --droog    alleen tonen wat er ingevoerd zou worden
   python3 wedstrijd_invoeren.py --datum 2026-12-08 --droog   ook een al ingevoerd duel (ter controle)
 """
-import glob, json, os, re, sys, unicodedata, urllib.request
+import difflib, glob, json, os, re, sys, unicodedata, urllib.request
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import wikipedia as wp
@@ -249,9 +249,12 @@ def samenvoegen(fix, e, w, pers):
             nid = re.sub(r'\s+', '-', kaal(naam_w))
             if nid not in pers.nieuw: pers.nieuw[nid] = naam_w; nieuwe.append((nid, naam_w))
             return nid
-        if (i1 is None) != (i2 is None) and (i1 if i1 is not None else i2) is not None:
+        if (i1 is None) != (i2 is None):
             i = i1 if i1 is not None else i2
-            if kaal(naam_e).split()[-1:] == kaal(naam_w).split()[-1:]: return pers.P[i]['id']
+            a, b = kaal(naam_e).split(), kaal(naam_w).split()
+            # zelfde voornaam en (bijna) dezelfde achternaam: spelvariant (bijv. Hendrix / Hendrikx)
+            if a[:1] == b[:1] and difflib.SequenceMatcher(None, ' '.join(a[1:]), ' '.join(b[1:])).ratio() >= 0.8:
+                return pers.P[i]['id']
         return None
 
     # doelpunten
@@ -261,7 +264,7 @@ def samenvoegen(fix, e, w, pers):
         kand = [x for x in wg if x['vvv'] == g['vvv'] and gelijk_min(x['m'], g['m'])]
         if not kand: ok = False; break
         x = kand[0]; wg.remove(x)
-        item = {'m': g['m'][0], 'v': 1 if g['vvv'] else 0}
+        item = {'m': x['m'][0] or g['m'][0], 'v': 1 if g['vvv'] else 0}
         if g['f'] or x['f']: item['f'] = g['f'] or x['f']
         if g['vvv'] and item.get('f') != 'ed':
             i = pid(g['naam'], x['naam'])
@@ -284,7 +287,9 @@ def samenvoegen(fix, e, w, pers):
     # opstelling
     def zelfde(a, b):
         ia = pers.zoek(a)
-        return (ia is not None and ia == pers.zoek(b)) or kaal(a) == kaal(b)
+        if (ia is not None and ia == pers.zoek(b)) or kaal(a) == kaal(b): return True
+        x, y = kaal(a).split(), kaal(b).split()
+        return x[:1] == y[:1] and difflib.SequenceMatcher(None, ' '.join(x[1:]), ' '.join(y[1:])).ratio() >= 0.8
     eb = set()
     for x in e['basis']:
         y = next((y for y in w['basis'] if zelfde(x['naam'], y['naam'])), None)
@@ -297,9 +302,10 @@ def samenvoegen(fix, e, w, pers):
             if not y: wissels_ok = False; continue
             inn, uitt = pid(x['in'], y['in']), pid(x['uit'], y['uit'])
             if not inn or uitt not in lu: wissels_ok = False; continue
-            lu[uitt]['wissel'] = (lu[uitt]['wissel'] + '/' if lu[uitt]['wissel'] else '') + f"U{x['m'][0]}"
+            mw = y['m'][0] or x['m'][0]              # minuut van Wikipedia (rustwissel = 46)
+            lu[uitt]['wissel'] = (lu[uitt]['wissel'] + '/' if lu[uitt]['wissel'] else '') + f"U{mw}"
             lu.setdefault(inn, {'id': inn, 'basis': 0, 'goals': 0, 'geel': 0, 'rood': 0, 'wissel': ''})
-            lu[inn]['wissel'] = (f"I{x['m'][0]}/" + lu[inn]['wissel']).rstrip('/') if lu[inn]['wissel'] else f"I{x['m'][0]}"
+            lu[inn]['wissel'] = (f"I{mw}/" + lu[inn]['wissel']).rstrip('/') if lu[inn]['wissel'] else f"I{mw}"
         if len(e['wissels']) != len(w['wissels']): wissels_ok = False
         if not wissels_ok: meld(f"{fix['d']}: wissels niet in beide bronnen gelijk (ESPN {[(x['m'][0], x['in'], x['uit']) for x in e['wissels']]}, "
                                 f"Wikipedia {[(x['m'][0], x['in'], x['uit']) for x in w['wissels']]}); alleen de basis (zonder wissels) ingevoerd")
@@ -319,7 +325,7 @@ def samenvoegen(fix, e, w, pers):
                   and (pers.zoek(y['naam']) == pers.zoek(x['naam']) if x['vvv'] else kaal(y['naam']).split()[-1:] == kaal(x['naam']).split()[-1:])), None)
         if not y: continue
         k = y['k'] if x['k'] == 'r' and y['k'] == 'yr' else x['k']
-        item = {'m': x['m'][0], 'v': 1 if x['vvv'] else 0, 'k': k}
+        item = {'m': y['m'][0] or x['m'][0], 'v': 1 if x['vvv'] else 0, 'k': k}
         if x['vvv']:
             i = pid(x['naam'], y['naam'])
             if not i: continue
