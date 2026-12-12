@@ -97,13 +97,7 @@ def toepassen(_d):
             if waarde is None: m.pop(k, None)
             else: m[k] = waarde
             if k not in ('d', 'o', 'c', 'h'): m.setdefault('src', {})[k] = 'beheer'
-    for sleutel, rec in laag.get('wedstrijden', {}).items():
-        m = per_sleutel.get(sleutel)
-        if not m: raise SystemExit(f'beheer_data.json: wedstrijd {sleutel} bestaat niet meer (tegenstander of datum gewijzigd?)')
-        zet_velden(m, rec['velden'], sleutel)
-        weg = set(rec['velden'].get('bronnen_weg') or [])
-        if weg: m['bronnenlijst'] = [b for b in m.get('bronnenlijst', []) if b.get('naam') not in weg]
-        _bronnenlijst(m, rec['bronnen'], rec['velden'])
+    # eerst nieuwe wedstrijden, dan wijzigingen: een wijziging kan een via het beheer ingevoerde wedstrijd betreffen
     for sleutel, rec in laag.get('nieuwe_wedstrijden', {}).items():
         if sleutel in per_sleutel:            # inmiddels ook uit een andere bron binnen: beheer wint per veld
             m = per_sleutel[sleutel]
@@ -117,6 +111,13 @@ def toepassen(_d):
         zet_velden(m, {k: x for k, x in rec['velden'].items() if k not in ('d', 'o')}, sleutel)
         _bronnenlijst(m, rec['bronnen'], rec['velden'])
 
+    for sleutel, rec in laag.get('wedstrijden', {}).items():
+        m = per_sleutel.get(sleutel)
+        if not m: raise SystemExit(f'beheer_data.json: wedstrijd {sleutel} bestaat niet meer (tegenstander of datum gewijzigd?)')
+        zet_velden(m, rec['velden'], sleutel)
+        weg = set(rec['velden'].get('bronnen_weg') or [])
+        if weg: m['bronnenlijst'] = [b for b in m.get('bronnenlijst', []) if b.get('naam') not in weg]
+        _bronnenlijst(m, rec['bronnen'], rec['velden'])
     # selecties
     huidig = _d.get('squad') or {}
     for sz, rec in laag.get('selecties', {}).items():
