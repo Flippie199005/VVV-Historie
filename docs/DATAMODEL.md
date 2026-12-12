@@ -261,7 +261,7 @@ Afgeleide waarden worden niet in een frontend berekend (besluit 10-12-2026). Nog
 Ruwe gegevens (chat A en B): het register `stadions` (vaste ID, naam, plaats, sponsornamen per periode, aliassen), `thuisstadions` (per club in welke periode welk stadion) en `wedstrijden` (afwijkende speelplaats per wedstrijd, met `bron`, eventueel `neutraal`). Voorrang per wedstrijd: `wedstrijden` in stadions.json > veld `stadion` in data.json > thuisstadion van de thuisclub op die datum (dan `afgeleid`). Een stadion-ID verandert nooit.
 
 ## Startscherm `site/week.json` (fmt 1, gemaakt door `pipeline/build_week.py`)
-Wordt bij elke publicatie en elke maandagochtend opnieuw gebouwd door `pages.yml` (hangt af van de datum). Alleen officiële duels uit het betaald voetbal; persoonlijke jubilea alleen voor de huidige selectie (`squad`) en de huidige trainer. Teksten zijn platte tekst zonder HTML; verwijzingen staan in aparte velden: `w` (wedstrijd-ID), `id` (persoon-ID), `club`, `seizoen`.
+Wordt bij elke publicatie en elke ochtend en avond opnieuw gebouwd door `pages.yml` (hangt af van de datum). Alleen officiële duels uit het betaald voetbal; persoonlijke jubilea alleen voor de huidige selectie (`squad`) en de huidige trainer. Teksten zijn platte tekst zonder HTML; verwijzingen staan in aparte velden: `w` (wedstrijd-ID), `id` (persoon-ID), `club`, `seizoen`.
 
 | Veld | Inhoud |
 |---|---|
@@ -276,6 +276,7 @@ Wordt bij elke publicatie en elke maandagochtend opnieuw gebouwd door `pages.yml
 | `deze_week[]` | officiële duels uit deze kalenderweek in eerdere jaren: wedstrijdverwijzing + `jaren`, `rond: true` bij een rond jubileum (max. 15, ronde jaren eerst) |
 | `weetjes[]`, `weetjes_week` | alle weetjes `{kop, tekst, w?, id?, club?, seizoen?}`; `weetjes_week` = drie indexen in `weetjes`, vast per weeknummer |
 | `achterstand[]` | duels uit `fixtures` met een datum vóór de peildatum die nog niet in `matches` staan (`{d, o, n}`): signaal voor de update (zie `UPDATE.md`), niet tonen |
+| `uitslag_volgt[]` | duels uit `fixtures` waarvan de aftrap voorbij is maar die nog niet in `matches` staan (`{d, t?, h, o, n, c}`): tonen als "uitslag volgt". `volgende_wedstrijd` is het eerste duel dat nog niet is afgetrapt. Het startscherm wordt elke ochtend en avond opnieuw gebouwd |
 
 ## Gepland (velden bestaan nog niet; zie `docs/ONDERZOEK.md`)
 Deze velden zijn afgesproken maar nog leeg. Het ontwerp mag er rekening mee houden, maar

@@ -105,3 +105,9 @@ Afspraken voor de datachat:
 - De importscripts (inbox, Nationaal Archief, Gemeentearchief) slaan beelden over waarvan `sha256`, `na_id` of `gav_id` in dit logboek staat, zodat een verwijderd beeld niet terugkomt.
 - De bestanden (`bestand`, `thumb`) kunnen uit R2 of `site/foto` worden opgeruimd.
 - Een record terugzetten: `record` terug in `catalogus.json` zetten en de regel uit het logboek halen.
+
+## Automatisch ingevoerde wedstrijden
+Na elke wedstrijd zet `wedstrijd-invoeren.yml` een item `nieuwe_wedstrijd` (en zo nodig `nieuwe_persoon`) in
+de wachtrij met `door: automatisch`, bronnen ESPN en Wikipedia. In `samenvatting` staat welke velden erin
+zitten en wat er ontbreekt omdat maar één bron het gaf of de bronnen verschilden. Dat vul je aan met een
+gewone wijziging op die wedstrijd.

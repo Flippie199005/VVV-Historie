@@ -1,7 +1,7 @@
 name: Controleren en publiceren
 
 # Dit is de workflow die de site online zet (GitHub Pages). Hij start bij een push die iets aan de site
-# verandert, met de hand, elke maandagochtend (week.json), en vanuit andere workflows (beheer-bouwen,
+# verandert, met de hand, elke ochtend en avond (week.json), en vanuit andere workflows (beheer-bouwen,
 # beelden-inbox, archieffoto's) nadat die iets hebben opgeslagen.
 on:
   push:
@@ -16,7 +16,8 @@ on:
   pull_request:
   workflow_dispatch:
   schedule:
-    - cron: "23 4 * * 1"   # elke maandagochtend: week.json (startscherm) opnieuw voor de nieuwe week
+    - cron: "23 4 * * *"   # elke ochtend: week.json (startscherm) voor de nieuwe dag
+    - cron: "53 19 * * *"  # elke avond (20:53/21:53 in Venlo): na de aftrap "uitslag volgt" op het startscherm
 
 permissions:
   contents: read

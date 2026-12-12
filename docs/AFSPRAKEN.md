@@ -215,8 +215,12 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
   [`AGENTS.md`](../AGENTS.md).
 - **`site/claude/`:** de alternatieve frontend van Claude, naast het ontwerp van ChatGPT.
 - **Dave:** eindredactie, keuzes, contact met de club en het beheerscherm.
-- Er is **één automatisch updatemechanisme**: [`UPDATE.md`](UPDATE.md). Er komt geen tweede
-  route bij.
+- Er is **één automatisch updatemechanisme** (besluit Dave 12-12-2026): na elke wedstrijd voert
+  `wedstrijd-invoeren.yml` het duel in uit twee bronnen (ESPN + Wikipedia, alleen wat beide gelijk
+  geven) als item in de wachtrij van het beheerscherm; `beheer-bouwen.yml` verwerkt, bouwt en
+  publiceert. Dezelfde weg dus als Daves eigen invoer. Wat de automatische invoer openlaat
+  (één bron, verschil tussen bronnen), vult Dave of een datachat aan via het beheerscherm of
+  [`UPDATE.md`](UPDATE.md) (handmatige terugvaloptie). Er komt geen tweede route bij.
 
 ### Chatverdeling
 

@@ -612,7 +612,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   Overzicht in `docs/UPDATE.md` (*Workflows*). Ook afgehandeld: omschrijving `alleen` in
   `onedrive-inbox.yml`, `wacht_op_rechten` in `CLAUDE.md` en DATAMODEL, cacheversie (`version.json`).
 
+- **Wedstrijden automatisch invoeren** (12-12-2026, besluit Dave): `wedstrijd-invoeren.yml` +
+  `pipeline/wedstrijd_invoeren.py`. Bronnen ESPN (API) en Wikipedia (seizoenspagina); getest welke bronnen
+  vanuit GitHub bereikbaar zijn: FotMob (401), Sofascore, voetbal.com/worldfootball en TheSportsDB (403)
+  niet. Alleen wat beide gelijk geven gaat als `nieuwe_wedstrijd` in de wachtrij; daarna `beheer-bouwen.yml`.
+  Proefrun op VVV–RKC (8-12) gaf exact de opgeslagen gegevens (uitslag, rust, doelpunten, 16 spelers met
+  wissels, kaarten); toeschouwers en scheidsrechter stonden maar in één bron. Almere–VVV (11-12): ESPN
+  heeft hem, Wikipedia nog niet; de workflow probeert het vanzelf opnieuw. Startscherm: `uitslag_volgt`
+  na de aftrap, en het wordt elke ochtend en avond opnieuw gebouwd.
+
 **Openstaand**
+- Toeschouwers en scheidsrechter bij automatische invoer: staan vaak maar in één bron (ESPN geeft de
+  scheidsrechter niet). Nu niet ingevoerd; besluit Dave nodig of één bron hier genoeg is.
 - Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
 - `README.md` en `AGENTS.md` noemen `site/claude/` nog niet bij de mappen en verantwoordelijkheden.
@@ -620,6 +631,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   video's heel mogen (besluiten 10-12-2026).
 
 **Klaar voor andere chat**
+- **A – wedstrijden na de laatste speelronde:** worden voortaan automatisch ingevoerd (zie AFSPRAKEN,
+  UPDATE.md). Voer een gespeeld duel niet meer met de hand in, tenzij `week.json` → `achterstand` het na
+  een paar dagen nog noemt; vul wel aan wat de automatische invoer openliet (zie de `samenvatting` van het
+  wachtrij-item).
+- **D – startscherm:** nieuw veld `week.json` → `uitslag_volgt` (afgetrapt, nog niet ingevoerd): toon
+  "uitslag volgt" in plaats van het duel als komende wedstrijd. `volgende_wedstrijd` is al het eerste duel
+  dat nog niet is afgetrapt.
 - **E – workflows:** "Foto's Gemeentearchief Venlo ophalen" en "Foto's Nationaal Archief ophalen" zijn nu
   één workflow, "Archieffoto's ophalen", met een keuze voor het archief. Een proefrun (droog = 1) slaat
   niets meer op (dat deed de oude workflow voor het Gemeentearchief wel). Je punten voor C over

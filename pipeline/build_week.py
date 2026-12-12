@@ -10,6 +10,7 @@ voor de week van de peildatum:
   jarigen        iedereen (spelers en clubmensen, ook oud-spelers) die deze week jarig is
   club, tellers  jaren sinds de oprichting; tellers officiële profduels (volgende wedstrijd nr. N, doelpunt nr. N …)
   achterstand    duels uit het programma met een datum vóór de peildatum die nog niet in data.json staan
+  uitslag_volgt  duels waarvan de aftrap voorbij is maar die nog niet in data.json staan ("uitslag volgt")
 
 Telregels (docs/AFSPRAKEN.md): alleen officiële duels (C, B, P, E) uit het betaald voetbal.
 Oefenduels, niet-meegetelde duels, duels van onbekend type en de amateurtijd tellen niet mee.
@@ -18,7 +19,7 @@ Teksten zijn platte tekst zonder HTML. Verwijzingen staan apart (`w` = wedstrijd
 `club` = clubnaam), zodat elke frontend zelf de links maakt.
 
 Draaien vanuit pipeline/:  python3 build_week.py [JJJJ-MM-DD]   (zonder datum: vandaag in Venlo)
-De publicatie-workflow (pages.yml) draait dit bij elke publicatie en elke maandagochtend.
+De publicatie-workflow (pages.yml) draait dit bij elke publicatie en elke ochtend en avond.
 """
 import json, os, sys, collections
 from datetime import date, datetime, timedelta
@@ -116,8 +117,8 @@ def feiten_tegenstander(f, d, st, M, wids, cm, sel_ids, P):
 
 
 def main():
-    if len(sys.argv) > 1: peil = date.fromisoformat(sys.argv[1])
-    else: peil = datetime.now(ZoneInfo('Europe/Amsterdam')).date()
+    if len(sys.argv) > 1: peil = date.fromisoformat(sys.argv[1]); nu = datetime.combine(peil, datetime.min.time()).replace(tzinfo=ZoneInfo('Europe/Amsterdam'))
+    else: nu = datetime.now(ZoneInfo('Europe/Amsterdam')); peil = nu.date()
     d = json.load(open(os.path.join(SITE, 'data.json'), encoding='utf-8'))
     st = json.load(open(os.path.join(SITE, 'stats.json'), encoding='utf-8'))
     P, M = d['players'], d['matches']
@@ -212,8 +213,12 @@ def main():
 
     # ---------- mijlpalen bij de komende wedstrijden ----------
     gespeeld = {(m['d'], m['o']) for m in M}
-    fx = sorted([f for f in d.get('fixtures', []) if not f.get('af') and f['d'] >= peil.isoformat() and (f['d'], f['o']) not in gespeeld],
+    def aftrap(f): return datetime.fromisoformat(f"{f['d']}T{f.get('t') or '20:00'}").replace(tzinfo=ZoneInfo('Europe/Amsterdam'))
+    # komend = nog niet afgetrapt; is de aftrap voorbij en staat het duel nog niet in data.json: "uitslag volgt"
+    fx = sorted([f for f in d.get('fixtures', []) if not f.get('af') and aftrap(f) > nu and (f['d'], f['o']) not in gespeeld],
                 key=lambda f: f['d'] + (f.get('t') or ''))
+    uitslag_volgt = [{k: f[k] for k in ('d', 't', 'h', 'o', 'n', 'c') if f.get(k) is not None} for f in d.get('fixtures', [])
+                     if not f.get('af') and aftrap(f) <= nu and (f['d'], f['o']) not in gespeeld]
     achterstand = [{'d': f['d'], 'o': f['o'], 'n': f['n']} for f in d.get('fixtures', [])
                    if not f.get('af') and f['d'] < peil.isoformat() and (f['d'], f['o']) not in gespeeld]
     def fref(k):
@@ -394,7 +399,8 @@ def main():
            'week': {'jaar': jaar, 'nr': weeknr, 'van': maandag.isoformat(), 'tot': zondag.isoformat(), 'venster_tot': eind.isoformat()},
            'laatste_wedstrijd': ref(laatste, wids[laatste_i]),
            'volgende_wedstrijd': volgende, 'jubilea': jubilea, 'mijlpalen': mijlpalen,
-           'deze_week': deze_week, 'weetjes': W, 'weetjes_week': keuze, 'achterstand': achterstand}
+           'deze_week': deze_week, 'weetjes': W, 'weetjes_week': keuze, 'achterstand': achterstand,
+           'uitslag_volgt': uitslag_volgt}
     json.dump(out, open(os.path.join(SITE, 'week.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f"week {jaar}-{weeknr} (peil {peil}): {len(jubilea)} jubilea, {len(mijlpalen)} mijlpalen, "
           f"{len(deze_week)} duels deze week, {len(W)} weetjes, {len(jarigen)} jarigen; achterstand {len(achterstand)}")

@@ -48,5 +48,6 @@ Open daarna http://localhost:8000.
 
 ## Bijwerken na een wedstrijd
 
-Eén manier, altijd dezelfde: zie [`docs/UPDATE.md`](docs/UPDATE.md). Het resultaat is een commit
-met een nieuwe `site/data.json`; GitHub Pages publiceert die automatisch.
+Gaat automatisch: na elke wedstrijd voert de workflow `wedstrijd-invoeren.yml` het duel in uit twee
+bronnen (ESPN + Wikipedia) via de wachtrij van het beheerscherm; daarna bouwt en publiceert de site zichzelf.
+Zie [`docs/UPDATE.md`](docs/UPDATE.md), ook voor de handmatige terugvaloptie.

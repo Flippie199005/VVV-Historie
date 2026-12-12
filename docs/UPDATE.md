@@ -1,4 +1,17 @@
-# Bijwerken na een VVV-wedstrijd (enige manier van bijwerken)
+# Bijwerken na een VVV-wedstrijd
+
+**Normaal gaat dit automatisch** (besluit Dave 12-12-2026): `wedstrijd-invoeren.yml` draait 's avonds en
+overdag. Voor elk gespeeld duel uit het programma dat nog niet in de data staat, haalt
+`pipeline/wedstrijd_invoeren.py` de gegevens uit **ESPN** en **Wikipedia** (de seizoenspagina van VVV) en
+zet alleen wat beide gelijk geven als item `nieuwe_wedstrijd` in de wachtrij
+(`pipeline/beheer/wijzigingen.json`). `beheer-bouwen.yml` verwerkt de wachtrij, bouwt en publiceert.
+Staat Wikipedia nog niet bij, dan probeert hij het de volgende run opnieuw; tot dan toont het
+startscherm "uitslag volgt". Wat maar in één bron staat of verschilt (vaak toeschouwers of
+scheidsrechter), staat in de `samenvatting` van het wachtrij-item (tabblad Wachtrij in het
+beheerscherm) en vult Dave daar aan.
+
+De stappen hieronder zijn de **handmatige terugvaloptie** (bijv. een bekerduel dat ESPN niet heeft, of als
+een bron langer dan een paar dagen niets geeft).
 
 `site/data.json` is de enige databron van de site. Alle afgeleide waarden worden daaruit door de
 pipeline berekend: `site/stats.json` (`build_stats.py`: tellingen, debuut/afscheid, trainers,
@@ -79,11 +92,12 @@ andere bouwt of haalt op en start daarna `pages.yml`.
 
 | Workflow | Start | Wat |
 |---|---|---|
-| `pages.yml` – Controleren en publiceren | push die `site/` raakt, maandag 04:23 UTC, met de hand, of vanuit een andere workflow | controleert (beelden, stats, `check.py`), bouwt `week.json`, zet de cacheversie, **publiceert de site** |
+| `pages.yml` – Controleren en publiceren | push die `site/` raakt, elke ochtend 04:23 en avond 19:53 UTC, met de hand, of vanuit een andere workflow | controleert (beelden, stats, `check.py`), bouwt `week.json`, zet de cacheversie, **publiceert de site** |
 | `beheer-bouwen.yml` – Beheer bouwen | elke push in `pipeline/` (brondata, beheerscherm, wachtrij) of `scripts/check.py`, of met de hand | verwerkt de wachtrij, bouwt alles opnieuw, slaat op en start `pages.yml` |
 | `beelden-inbox.yml` – Beelden-inbox verwerken | elke nacht 03:17 UTC of met de hand | nieuwe beelden uit de R2-inbox, slaat op en start `pages.yml` |
 | `onedrive-inbox.yml` – OneDrive-link naar inbox | met de hand (deellink) | kopieert naar de R2-inbox en start `beelden-inbox.yml` |
 | `archieffotos.yml` – Archieffoto's ophalen | met de hand (archief: Gemeentearchief Venlo of Nationaal Archief) | foto's naar R2 en catalogus, slaat op en start `pages.yml` |
+| `wedstrijd-invoeren.yml` – Wedstrijd automatisch invoeren | 's avonds 22:37–00:37 en overdag (Venlo-tijd, ongeveer) of met de hand (datum, proefrun) | gespeeld duel uit ESPN + Wikipedia in de wachtrij, daarna `beheer-bouwen.yml` |
 | `bronnen-ophalen.yml` – Bronpagina's ophalen | maandag 03:47 UTC (Wikipedia, lopend seizoen) of met de hand (Wikipedia/RSSSF, seizoenen) | slaat de pagina's op en start `beheer-bouwen.yml` |
 
 Opslaan vanuit een workflow gaat via `scripts/opslaan.sh` (bij een gelijktijdige push tot 3 pogingen).
