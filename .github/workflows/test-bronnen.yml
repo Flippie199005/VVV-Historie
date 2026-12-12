@@ -52,6 +52,19 @@ jobs:
                         "| bv.", [(p['athlete']['displayName'], p.get('jersey'), p.get('starter'), p.get('subbedIn'), p.get('subbedOut')) for p in rs[:3]])
               ke = [(k.get('clock', {}).get('displayValue'), k.get('type', {}).get('text'), (k.get('participants') or [{}])[0].get('athlete', {}).get('displayName')) for k in s.get('keyEvents', [])]
               print("  gebeurtenissen:", [x for x in ke if x[1] and any(w in x[1] for w in ('Goal', 'Card', 'Substitution', 'Penalty', 'Own'))][:25])
+              gezien = set()
+              for k in s.get('keyEvents', []):
+                  tt = k.get('type', {}).get('text')
+                  if tt in gezien: continue
+                  gezien.add(tt)
+                  print("  KEYEVENT", json.dumps({x: k.get(x) for x in ('type', 'clock', 'team', 'participants', 'scoringPlay', 'text', 'shortText')}, ensure_ascii=False)[:900])
+              r0 = s['rosters'][1]['roster']
+              for p_ in r0[:1] + [p for p in r0 if p.get('subbedIn')][:1] + [p for p in r0 if p.get('subbedOut')][:1]:
+                  print("  SPELER", json.dumps({x: p_.get(x) for x in p_ if x != 'stats'}, ensure_ascii=False)[:700])
+                  print("  STATS", [(st.get('name'), st.get('value')) for st in p_.get('stats', [])][:20])
+              hc = s['header']['competitions'][0]
+              print("  HEADER", json.dumps({x: hc.get(x) for x in ('date', 'status')}, ensure_ascii=False)[:400])
+              for c in hc['competitors']: print("  TEAM", c['team']['displayName'], c.get('homeAway'), c.get('score'), c.get('linescores'))
 
           print("== Wikipedia (seizoenspagina VVV)")
           b = get("https://nl.wikipedia.org/w/index.php?title=VVV-Venlo_in_het_seizoen_2026/27&action=raw")
