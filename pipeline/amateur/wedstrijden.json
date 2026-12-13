@@ -19617,6 +19617,683 @@
   },
   {
    "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Hero",
+   "d": "1938-09-18",
+   "gf": 9,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-09-19",
+     "delpher": "MMGAVL01:000025254:mpeg21:a0090",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Noorden",
+     "datum": "1938-09-19",
+     "delpher": "ddd:010676561:mpeg21:a0218",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburgsch dagblad",
+     "datum": "1938-09-19",
+     "delpher": "ddd:010933377:mpeg21:a0111",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Limburger",
+     "datum": "1938-09-19",
+     "delpher": "MMKB23:001238066:mpeg21:a00089",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmond",
+   "d": "1938-10-02",
+   "gf": 4,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1938-10-03",
+     "delpher": "MMRHCE01:000045601:mpeg21:a0040",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-10-03",
+     "delpher": "MMGAVL01:000025271:mpeg21:a0077",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger koerier",
+     "datum": "1938-10-03",
+     "delpher": "ddd:010362900:mpeg21:a0224",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Noorden",
+     "datum": "1938-10-03",
+     "delpher": "ddd:010676573:mpeg21:a0222",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1938-10-04",
+     "delpher": "MMKB12:000164028:mpeg21:a00090",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1938-10-03",
+     "delpher": "MMSADB01:000016543:mpeg21:a0068",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Tegelen",
+   "d": "1938-10-09",
+   "gf": 3,
+   "ga": 2,
+   "plaats": "Tegelen",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-10-10",
+     "delpher": "MMGAVL01:000025592:mpeg21:a0053",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1938-10-10",
+     "delpher": "MMSADB01:000016551:mpeg21:a0068",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "WSC",
+   "d": "1938-10-16",
+   "gf": 3,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-10-17",
+     "delpher": "MMGAVL01:000025635:mpeg21:a0060",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "De Valk",
+   "d": "1938-10-30",
+   "gf": 2,
+   "ga": 0,
+   "plaats": "Valkenswaard",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1938-10-31",
+     "delpher": "ddd:010238300:mpeg21:a0192",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1938-10-31",
+     "delpher": "MMRHCE01:000045810:mpeg21:a0042",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger koerier",
+     "datum": "1938-10-31",
+     "delpher": "ddd:010362924:mpeg21:a0214",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Het Vaderland",
+     "datum": "1938-10-31",
+     "delpher": "ddd:010018105:mpeg21:a0227",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1938-10-31",
+     "delpher": "MMSADB01:000016581:mpeg21:a0101",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Telegraaf",
+     "datum": "1938-10-31",
+     "delpher": "ddd:110578022:mpeg21:a0393",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1938-10-31",
+     "delpher": "MMSAB03:000068528:mpeg21:a0098",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Limburger",
+     "datum": "1938-10-31",
+     "delpher": "MMKB23:001238102:mpeg21:a00109",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Groninger dagblad",
+     "datum": "1938-10-31",
+     "delpher": "MMRHCG04:235246104:mpeg21:a00079",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Zaans volksblad",
+     "datum": "1938-10-31",
+     "delpher": "ddd:010944397:mpeg21:a0183",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Maasbode",
+     "datum": "1938-10-31",
+     "delpher": "MMKB04:000190770:mpeg21:a0211",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Picus",
+   "d": "1938-11-06",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1938-11-07",
+     "delpher": "MMRHCE01:000045849:mpeg21:a0046",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Noorden",
+     "datum": "1938-11-07",
+     "delpher": "ddd:010676447:mpeg21:a0298",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Groninger dagblad",
+     "datum": "1938-11-07",
+     "delpher": "MMRHCG04:235246110:mpeg21:a00071",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1938-11-07",
+     "delpher": "MMSADB01:000016618:mpeg21:a0057",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1938-11-07",
+     "delpher": "MMKB12:000164056:mpeg21:a00087",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmondia",
+   "d": "1938-11-13",
+   "gf": 2,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwsblad van het Noorden",
+     "datum": "1938-11-14",
+     "delpher": "ddd:010676453:mpeg21:a0248",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-11-14",
+     "delpher": "MMGAVL01:000025687:mpeg21:a0058",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Picus",
+   "d": "1938-11-20",
+   "gf": 1,
+   "ga": 3,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1938-11-21",
+     "delpher": "MMSADB01:000016729:mpeg21:a0062",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1938-11-21",
+     "delpher": "MMSAB03:000068580:mpeg21:a0084",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "ESV",
+   "d": "1938-11-27",
+   "gf": 4,
+   "ga": 0,
+   "plaats": "Eindhoven",
+   "bronnen": [
+    {
+     "naam": "Het Vaderland",
+     "datum": "1938-11-28",
+     "delpher": "ddd:010018153:mpeg21:a0261",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1938-11-28",
+     "delpher": "ddd:010238323:mpeg21:a0197",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Wilhelmina",
+   "d": "1938-12-04",
+   "gf": 3,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1938-12-05",
+     "delpher": "MMSADB01:000016752:mpeg21:a0064",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Rotterdamsch nieuwsblad",
+     "datum": "1938-12-05",
+     "delpher": "MMKB32:164698030:mpeg21:a00250",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Tegelen",
+   "d": "1938-12-11",
+   "gf": 5,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1938-12-12",
+     "delpher": "MMSADB01:000016762:mpeg21:a0062",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Het volksdagblad",
+     "datum": "1938-12-12",
+     "delpher": "ddd:010474289:mpeg21:a0085",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmond",
+   "d": "1938-12-18",
+   "gf": 2,
+   "ga": 4,
+   "plaats": "Helmond",
+   "bronnen": [
+    {
+     "naam": "Limburger koerier",
+     "datum": "1938-12-19",
+     "delpher": "ddd:010362965:mpeg21:a0263",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1938-12-19",
+     "delpher": "MMRHCE01:000045961:mpeg21:a0042",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "De Valk",
+   "d": "1939-01-15",
+   "gf": 1,
+   "ga": 3,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Groninger dagblad",
+     "datum": "1939-01-16",
+     "delpher": "MMRHCG04:235247013:mpeg21:a00050",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "WSC",
+   "d": "1939-01-22",
+   "gf": 6,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1939-01-23",
+     "delpher": "ddd:010247590:mpeg21:a0235",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De grondwet",
+     "datum": "1939-01-23",
+     "delpher": "MMGARO01:000181473:mpeg21:a0049",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmondia",
+   "d": "1939-01-29",
+   "gf": 4,
+   "ga": 2,
+   "plaats": "Helmond",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-01-30",
+     "delpher": "MMGAVL01:000030503:mpeg21:a0050",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger koerier",
+     "datum": "1939-01-30",
+     "delpher": "ddd:010985749:mpeg21:a0080",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Wilhelmina",
+   "d": "1939-02-05",
+   "gf": 8,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-02-06",
+     "delpher": "MMGAVL01:000030514:mpeg21:a0046",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "ESV",
+   "d": "1939-02-19",
+   "gf": 3,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Limburger koerier",
+     "datum": "1939-02-20",
+     "delpher": "ddd:010985767:mpeg21:a0236",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1939-02-21",
+     "delpher": "MMSAB03:000067385:mpeg21:a0042",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Hero",
+   "d": "1939-03-12",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "De Maasbode",
+     "datum": "1939-03-13",
+     "delpher": "MMKB04:000192814:mpeg21:a0142",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1939-03-13",
+     "delpher": "MMRHCE01:000046071:mpeg21:a0045",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1938-1939",
    "competitie": "KNVB-beker",
    "tp": "A",
    "c": "B",
@@ -19632,6 +20309,2486 @@
     }
    ],
    "status": "één bron"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmondia",
+   "d": "1939-09-24",
+   "gf": 2,
+   "ga": 5,
+   "plaats": "Helmond",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1939-09-25",
+     "delpher": "ddd:010248690:mpeg21:a0194",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Rotterdamsch nieuwsblad",
+     "datum": "1939-09-25",
+     "delpher": "MMKB32:164703020:mpeg21:a00119",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Nevelo",
+   "d": "1939-10-08",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Nieuwsblad van het Zuiden",
+     "datum": "1939-10-10",
+     "delpher": "MMKB15:000873008:mpeg21:a00012",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1939-10-09",
+     "delpher": "MMSADB01:000019874:mpeg21:a0090",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Tegelen",
+   "d": "1939-10-15",
+   "gf": 4,
+   "ga": 2,
+   "plaats": "Tegelen",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1939-10-16",
+     "delpher": "MMRHCE01:000046948:mpeg21:a0047",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1939-10-16",
+     "delpher": "ddd:010248708:mpeg21:a0183",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "ESV",
+   "d": "1939-10-22",
+   "gf": 3,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Tĳd",
+     "datum": "1939-10-23",
+     "delpher": "ddd:010989818:mpeg21:a0167",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1939-10-23",
+     "delpher": "MMKB23:001985097:mpeg21:a00134",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "TOP",
+   "d": "1939-10-29",
+   "gf": 4,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Limburger koerier",
+     "datum": "1939-10-30",
+     "delpher": "ddd:011024407:mpeg21:a0275",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwsblad van het Noorden",
+     "datum": "1939-10-30",
+     "delpher": "ddd:010676902:mpeg21:a0211",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Wilhelmina",
+   "d": "1939-11-05",
+   "gf": 6,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-11-06",
+     "delpher": "MMGAVL01:000033285:mpeg21:a0039",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1939-11-06",
+     "delpher": "MMRHCE01:000047089:mpeg21:a0048",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Picus",
+   "d": "1939-11-12",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1939-11-13",
+     "delpher": "MMRHCE01:000047095:mpeg21:a0038",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1939-11-13",
+     "delpher": "MMSADB01:000019906:mpeg21:a0089",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "De Valk",
+   "d": "1939-12-17",
+   "gf": 1,
+   "ga": 0,
+   "plaats": "Valkenswaard",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1939-12-18",
+     "delpher": "MMRHCE01:000047158:mpeg21:a0040",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Bredasche courant",
+     "datum": "1939-12-18",
+     "delpher": "MMSAB03:000067756:mpeg21:a0103",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Nevelo",
+   "d": "1940-03-03",
+   "gf": 13,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Noordbrabantsch dagblad het huisgezin",
+     "datum": "1940-03-04",
+     "delpher": "ddd:010313763:mpeg21:a0232",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1940-03-04",
+     "delpher": "MMRHCE01:000046665:mpeg21:a0047",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Picus",
+   "d": "1940-03-10",
+   "gf": 2,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1940-03-11",
+     "delpher": "MMSADB01:000016926:mpeg21:a0074",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Tegelen",
+   "d": "1940-03-17",
+   "gf": 6,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1940-03-18",
+     "delpher": "MMRHCE01:000046709:mpeg21:a0011",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1940-03-18",
+     "delpher": "MMSADB01:000016939:mpeg21:a0125",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "ESV",
+   "d": "1940-03-24",
+   "gf": 4,
+   "ga": 2,
+   "plaats": "Eindhoven",
+   "bronnen": [
+    {
+     "naam": "De Maasbode",
+     "datum": "1940-03-26",
+     "delpher": "ddd:110529951:mpeg21:a0314",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1940-03-26",
+     "delpher": "ABCDDD:010845247:mpeg21:a0178",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "WSC",
+   "d": "1940-03-31",
+   "gf": 3,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Haarlemsche courant",
+     "datum": "1940-04-01",
+     "delpher": "MMNHA03:179205001:mpeg21:a00164",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "De Valk",
+   "d": "1940-04-07",
+   "gf": 2,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1940-04-08",
+     "delpher": "MMSADB01:000017737:mpeg21:a0076",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1940-04-08",
+     "delpher": "MMRHCE01:000046780:mpeg21:a0037",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "WSC",
+   "d": "1940-04-14",
+   "gf": 5,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1940-04-15",
+     "delpher": "MMRHCE01:000046798:mpeg21:a0033",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "TOP",
+   "d": "1940-04-28",
+   "gf": 7,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Volkskrant",
+     "datum": "1940-04-29",
+     "delpher": "ABCDDD:010845276:mpeg21:a0154",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Noordbrabantsch dagblad het huisgezin",
+     "datum": "1940-04-29",
+     "delpher": "ddd:010313597:mpeg21:a0164",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Wilhelmina",
+   "d": "1940-05-02",
+   "gf": 4,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1940-05-03",
+     "delpher": "MMSADB01:000017770:mpeg21:a0044",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1940-05-03",
+     "delpher": "ABCDDD:010845279:mpeg21:a0157",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "competitie": "Afdeling D",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmondia",
+   "d": "1940-05-05",
+   "gf": 5,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1940-05-06",
+     "delpher": "MMRHCE01:000046900:mpeg21:a0018",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1940-05-06",
+     "delpher": "MMSADB01:000017774:mpeg21:a0065",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Wilhelmina'08",
+   "d": "1940-09-22",
+   "gf": 4,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-09-23",
+     "delpher": "MMGAVL01:000032208:mpeg21:a0025",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1940-09-23",
+     "delpher": "MMSADB01:000017894:mpeg21:a0032",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Almania",
+   "d": "1940-09-29",
+   "gf": 2,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-09-30",
+     "delpher": "MMGAVL01:000030795:mpeg21:a0024",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1940-09-30",
+     "delpher": "MMSADB01:000017900:mpeg21:a0027",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Tegelen",
+   "d": "1940-10-06",
+   "gf": 3,
+   "ga": 0,
+   "plaats": "Tegelen",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-10-07",
+     "delpher": "MMGAVL01:000032222:mpeg21:a0026",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger koerier",
+     "datum": "1940-10-07",
+     "delpher": "ddd:010327410:mpeg21:a0130",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "SVB",
+   "d": "1940-10-13",
+   "gf": 3,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Rotterdamsch nieuwsblad",
+     "datum": "1940-10-14",
+     "delpher": "ddd:011002482:mpeg21:a0244",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburgsch dagblad",
+     "datum": "1940-10-14",
+     "delpher": "ddd:010948368:mpeg21:a0093",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Sittard",
+   "d": "1940-10-20",
+   "gf": 3,
+   "ga": 1,
+   "plaats": "Sittard",
+   "bronnen": [
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1940-10-21",
+     "delpher": "MMSADB01:000018638:mpeg21:a0014",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-10-22",
+     "delpher": "MMGAVL01:000030832:mpeg21:a0059",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Venlosche Boys",
+   "d": "1940-10-27",
+   "gf": 3,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Noordbrabantsch dagblad het huisgezin",
+     "datum": "1940-10-28",
+     "delpher": "KBDDD02:000200281:mpeg21:a0089",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburgsch dagblad",
+     "datum": "1940-10-28",
+     "delpher": "ddd:010948380:mpeg21:a0080",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Standaard",
+   "d": "1940-11-10",
+   "gf": 2,
+   "ga": 4,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-11-11",
+     "delpher": "MMGAVL01:000030876:mpeg21:a0025",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger koerier",
+     "datum": "1940-11-11",
+     "delpher": "ddd:010327439:mpeg21:a0215",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Sittardsche Boys",
+   "d": "1940-11-17",
+   "gf": 1,
+   "ga": 4,
+   "plaats": "Sittard",
+   "bronnen": [
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1940-11-18",
+     "delpher": "MMSADB01:000018661:mpeg21:a0013",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Tijd",
+     "datum": "1940-11-18",
+     "delpher": "KBDDD02:000204932:mpeg21:a0084",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Wilhelmina'08",
+   "d": "1940-11-24",
+   "gf": 1,
+   "ga": 3,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-11-25",
+     "delpher": "MMGAVL01:000030906:mpeg21:a0025",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Noordbrabantsch dagblad het huisgezin",
+     "datum": "1940-11-25",
+     "delpher": "KBDDD02:000200318:mpeg21:a0060",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "MVV 2",
+   "d": "1940-12-15",
+   "gf": 4,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Limburger koerier",
+     "datum": "1940-12-16",
+     "delpher": "ddd:010327488:mpeg21:a0138",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Haarlemsche courant",
+     "datum": "1940-12-16",
+     "delpher": "MMNHA03:179213025:mpeg21:a00088",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Willem I",
+   "d": "1941-02-16",
+   "gf": 2,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-02-17",
+     "delpher": "MMGAVL01:000026900:mpeg21:a0035",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1941-02-17",
+     "delpher": "MMSADB01:000018748:mpeg21:a0024",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "MVV 2",
+   "d": "1941-02-23",
+   "gf": 6,
+   "ga": 2,
+   "plaats": "Maastricht",
+   "bronnen": [
+    {
+     "naam": "De Limburger",
+     "datum": "1941-02-24",
+     "delpher": "MMKB23:001236046:mpeg21:a00060",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Het volk",
+     "datum": "1941-02-24",
+     "delpher": "ddd:011117786:mpeg21:a0051",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Tegelen",
+   "d": "1941-03-02",
+   "gf": 3,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-03-03",
+     "delpher": "MMGAVL01:000026916:mpeg21:a0022",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1941-03-03",
+     "delpher": "MMSADB01:000018760:mpeg21:a0101",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Kimbria",
+   "d": "1941-03-16",
+   "gf": 2,
+   "ga": 4,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-03-17",
+     "delpher": "MMGAVL01:000026928:mpeg21:a0022",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Limburger",
+     "datum": "1941-03-17",
+     "delpher": "MMKB23:001236064:mpeg21:a00084",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Sittardsche Boys",
+   "d": "1941-03-30",
+   "gf": 5,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nederlandsch dagblad",
+     "datum": "1941-04-01",
+     "delpher": "ddd:011084116:mpeg21:a0056",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De residentiebode",
+     "datum": "1941-04-01",
+     "delpher": "ddd:011062497:mpeg21:a0070",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Kimbria",
+   "d": "1941-04-06",
+   "gf": 0,
+   "ga": 5,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-04-08",
+     "delpher": "MMGAVL01:000026951:mpeg21:a0062",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1941-04-07",
+     "delpher": "ABCDDD:010843990:mpeg21:a0087",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "SVB",
+   "d": "1941-04-13",
+   "gf": 2,
+   "ga": 4,
+   "plaats": "Blerick",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-04-15",
+     "delpher": "MMGAVL01:000026956:mpeg21:a0026",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Noordbrabantsch dagblad het huisgezin",
+     "datum": "1941-04-15",
+     "delpher": "ddd:010313668:mpeg21:a0169",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Maurits",
+   "d": "1941-04-20",
+   "gf": 2,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-04-21",
+     "delpher": "MMGAVL01:000026995:mpeg21:a0027",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1941-04-21",
+     "delpher": "MMSADB01:000018460:mpeg21:a0016",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Venlosche Boys",
+   "d": "1941-04-27",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-04-28",
+     "delpher": "MMGAVL01:000027001:mpeg21:a0019",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1941-04-28",
+     "delpher": "MMSADB01:000018466:mpeg21:a0011",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Almania",
+   "d": "1941-05-04",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-05-05",
+     "delpher": "MMGAVL01:000027007:mpeg21:a0021",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Twentsche courant",
+     "datum": "1941-05-06",
+     "delpher": "MMSAEN02:000972036:mpeg21:a00065",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Maurits",
+   "d": "1941-05-11",
+   "gf": 3,
+   "ga": 7,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-05-12",
+     "delpher": "MMGAVL01:000027013:mpeg21:a0030",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Limburger",
+     "datum": "1941-05-12",
+     "delpher": "MMKB23:001236111:mpeg21:a00071",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Standaard",
+   "d": "1941-05-18",
+   "gf": 3,
+   "ga": 8,
+   "bronnen": [
+    {
+     "naam": "Limburgsch dagblad",
+     "datum": "1941-05-19",
+     "delpher": "ddd:010414599:mpeg21:a0085",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-05-19",
+     "delpher": "MMGAVL01:000027019:mpeg21:a0033",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Sittard",
+   "d": "1941-05-22",
+   "gf": 3,
+   "ga": 3,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Limburger koerier",
+     "datum": "1941-05-23",
+     "delpher": "ddd:010326844:mpeg21:a0156",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Noordbrabantsch dagblad het huisgezin",
+     "datum": "1941-05-23",
+     "delpher": "ddd:010313839:mpeg21:a0075",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1940-1941",
+   "competitie": "2e klasse B",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Willem I",
+   "d": "1941-05-25",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwsblad van het Noorden",
+     "datum": "1941-05-26",
+     "delpher": "ddd:010327920:mpeg21:a0184",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-05-26",
+     "delpher": "MMGAVL01:000027024:mpeg21:a0024",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "De Valk",
+   "d": "1941-09-21",
+   "gf": 3,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-09-22",
+     "delpher": "MMGAVL01:000027288:mpeg21:a0031",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1941-09-22",
+     "delpher": "MMSADB01:000018285:mpeg21:a0031",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "SVB",
+   "d": "1941-09-28",
+   "gf": 2,
+   "ga": 0,
+   "plaats": "Blerick",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-09-29",
+     "delpher": "MMGAVL01:000027294:mpeg21:a0029",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Tĳd",
+     "datum": "1941-09-29",
+     "delpher": "ddd:010929050:mpeg21:a0098",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Nevelo",
+   "d": "1941-10-05",
+   "gf": 3,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1941-10-06",
+     "delpher": "ddd:010316046:mpeg21:a0061",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1941-10-06",
+     "delpher": "ddd:010311033:mpeg21:a0075",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Tegelen",
+   "d": "1941-10-12",
+   "gf": 6,
+   "ga": 0,
+   "plaats": "Tegelen",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-10-13",
+     "delpher": "MMGAVL01:000027306:mpeg21:a0027",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-10-13",
+     "delpher": "ddd:010309432:mpeg21:a0079",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Brabantia",
+   "d": "1941-10-19",
+   "gf": 3,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-10-20",
+     "delpher": "MMGAVL01:000027312:mpeg21:a0030",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1941-10-20",
+     "delpher": "ddd:010316058:mpeg21:a0053",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Weert'08",
+   "d": "1941-10-26",
+   "gf": 4,
+   "ga": 2,
+   "plaats": "Weert",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-10-27",
+     "delpher": "MMGAVL01:000027318:mpeg21:a0028",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Het nationale dagblad",
+     "datum": "1941-10-27",
+     "delpher": "ddd:011132836:mpeg21:a0114",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Kolping SDW",
+   "d": "1941-11-02",
+   "gf": 4,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-11-03",
+     "delpher": "MMGAVL01:000027323:mpeg21:a0039",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1941-11-03",
+     "delpher": "MMRHCE01:000049755:mpeg21:a0017",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmondia",
+   "d": "1941-11-09",
+   "gf": 1,
+   "ga": 1,
+   "plaats": "Helmond",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-11-10",
+     "delpher": "MMGAVL01:000027329:mpeg21:a0025",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1941-11-10",
+     "delpher": "KBNRC01:000051908:mpeg21:a0073",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Brabantia",
+   "d": "1941-11-16",
+   "gf": 2,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Dagblad van het Zuiden voor Eindhoven, Meierĳ, Peel en Kempenland",
+     "datum": "1941-11-17",
+     "delpher": "ddd:010317134:mpeg21:a0097",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Het nationale dagblad",
+     "datum": "1941-11-17",
+     "delpher": "ddd:011132854:mpeg21:a0133",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "VIOST",
+   "d": "1941-11-30",
+   "gf": 1,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-12-01",
+     "delpher": "MMGAVL01:000027347:mpeg21:a0028",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De nieuwe koerier",
+     "datum": "1941-12-01",
+     "delpher": "ddd:010693221:mpeg21:a0065",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "De Valk",
+   "d": "1941-12-14",
+   "gf": 0,
+   "ga": 2,
+   "plaats": "Valkenswaard",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-12-15",
+     "delpher": "MMGAVL01:000027359:mpeg21:a0020",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-12-15",
+     "delpher": "ddd:010309467:mpeg21:a0052",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmondia",
+   "d": "1941-12-21",
+   "gf": 2,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Tĳd",
+     "datum": "1941-12-22",
+     "delpher": "ddd:010380218:mpeg21:a0157",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1941-12-22",
+     "delpher": "MMRHCE01:000049831:mpeg21:a0014",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Kolping SDW",
+   "d": "1941-12-28",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1941-12-29",
+     "delpher": "MMRHCE01:000049839:mpeg21:a0018",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1941-12-29",
+     "delpher": "MMGAVL01:000027368:mpeg21:a0054",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "VIOST",
+   "d": "1942-01-04",
+   "gf": 7,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1942-01-05",
+     "delpher": "ddd:010694198:mpeg21:a0048",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De nieuwe koerier",
+     "datum": "1942-01-05",
+     "delpher": "ddd:010693238:mpeg21:a0065",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Nevelo",
+   "d": "1942-03-22",
+   "gf": 0,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1942-03-24",
+     "delpher": "ddd:010316185:mpeg21:a0055",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Tĳd",
+     "datum": "1942-03-23",
+     "delpher": "ddd:010380367:mpeg21:a0073",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Tegelen",
+   "d": "1942-03-29",
+   "gf": 2,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1942-03-30",
+     "delpher": "ddd:010694269:mpeg21:a0059",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger koerier",
+     "datum": "1942-03-30",
+     "delpher": "ddd:010325366:mpeg21:a0103",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "SVB",
+   "d": "1942-04-05",
+   "gf": 2,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Noordbrabantsche courant",
+     "datum": "1942-04-07",
+     "delpher": "MMUBTB04:210813128:mpeg21:a00023",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Tĳd",
+     "datum": "1942-04-07",
+     "delpher": "ddd:010380387:mpeg21:a0105",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Weert'08",
+   "d": "1942-04-19",
+   "gf": 6,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Limburger koerier",
+     "datum": "1942-04-20",
+     "delpher": "ddd:010325383:mpeg21:a0071",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1942-04-20",
+     "delpher": "ddd:010694285:mpeg21:a0057",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "Promotie 2e klasse",
+   "tp": "A",
+   "c": "P",
+   "h": 0,
+   "o": "Maurits",
+   "d": "1942-05-10",
+   "gf": 2,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "Noordbrabantsche courant",
+     "datum": "1942-05-11",
+     "delpher": "MMUBTB04:210814009:mpeg21:a00024",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Dordrechtsche courant",
+     "datum": "1942-05-11",
+     "delpher": "KBDDD02:000217022:mpeg21:a0018",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "Promotie 2e klasse",
+   "tp": "A",
+   "c": "P",
+   "h": 1,
+   "o": "Bleijerheide",
+   "d": "1942-05-14",
+   "gf": 1,
+   "ga": 3,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Twentsch dagblad Tubantia en Enschedesche courant",
+     "datum": "1942-05-15",
+     "delpher": "MMSAEN01:000057103:mpeg21:a0025",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "Promotie 2e klasse",
+   "tp": "A",
+   "c": "P",
+   "h": 0,
+   "o": "Bleijerheide",
+   "d": "1942-06-07",
+   "gf": 2,
+   "ga": 2,
+   "plaats": "Bleijerheide",
+   "bronnen": [
+    {
+     "naam": "Nieuwsblad van Friesland",
+     "datum": "1942-06-08",
+     "delpher": "ddd:010734015:mpeg21:a0066",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Het volk",
+     "datum": "1942-06-08",
+     "delpher": "ddd:011118326:mpeg21:a0028",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "Promotie 2e klasse",
+   "tp": "A",
+   "c": "P",
+   "h": 1,
+   "o": "Maurits",
+   "d": "1942-06-14",
+   "gf": 0,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwsblad van Friesland",
+     "datum": "1942-06-15",
+     "delpher": "ddd:010734018:mpeg21:a0071",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De nieuwe koerier",
+     "datum": "1942-06-15",
+     "delpher": "ddd:010693525:mpeg21:a0068",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1941-1942",
+   "competitie": "Promotie 2e klasse",
+   "tp": "A",
+   "c": "P",
+   "h": 0,
+   "o": "Maurits",
+   "d": "1942-06-24",
+   "gf": 0,
+   "ga": 0,
+   "plaats": "Roermond",
+   "note": "Beslissingswedstrijd op het terrein van RFC Roermond; Maurits ging door naar de finale.",
+   "bronnen": [
+    {
+     "naam": "De Courant Het Nieuws van den Dag",
+     "datum": "1942-06-25",
+     "delpher": "ddd:010331126:mpeg21:a0044",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1942-06-25",
+     "delpher": "ddd:010311318:mpeg21:a0092",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Kolping SDW",
+   "d": "1942-09-06",
+   "gf": 3,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1942-09-07",
+     "delpher": "ddd:010694532:mpeg21:a0059",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Noordbrabantsche courant",
+     "datum": "1942-09-07",
+     "delpher": "MMUBTB04:210814108:mpeg21:a00017",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "SVB",
+   "d": "1942-09-13",
+   "gf": 1,
+   "ga": 1,
+   "plaats": "Blerick",
+   "bronnen": [
+    {
+     "naam": "Dagblad van het Zuiden voor Eindhoven, Meierĳ, Peel en Kempenland",
+     "datum": "1942-09-14",
+     "delpher": "ddd:010317380:mpeg21:a0096",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Noordbrabantsche courant",
+     "datum": "1942-09-14",
+     "delpher": "MMUBTB04:210814114:mpeg21:a00035",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Brabantia",
+   "d": "1942-09-20",
+   "gf": 3,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1942-09-21",
+     "delpher": "ddd:010309685:mpeg21:a0063",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1942-09-21",
+     "delpher": "ddd:010694544:mpeg21:a0067",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "De Valk",
+   "d": "1942-09-27",
+   "gf": 0,
+   "ga": 0,
+   "plaats": "Valkenswaard",
+   "bronnen": [
+    {
+     "naam": "Dagblad van het Zuiden voor Eindhoven, Meierĳ, Peel en Kempenland",
+     "datum": "1942-09-28",
+     "delpher": "ddd:010317392:mpeg21:a0076",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1942-09-28",
+     "delpher": "ddd:010309691:mpeg21:a0080",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Nevelo",
+   "d": "1942-10-04",
+   "gf": 8,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Limburgsch dagblad",
+     "datum": "1942-10-05",
+     "delpher": "ddd:010414972:mpeg21:a0053",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Noordbrabantsche courant",
+     "datum": "1942-10-05",
+     "delpher": "MMUBTB04:210814132:mpeg21:a00022",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "VIOST",
+   "d": "1942-10-11",
+   "gf": 0,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1942-10-12",
+     "delpher": "ddd:010694562:mpeg21:a0070",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger koerier",
+     "datum": "1942-10-12",
+     "delpher": "ddd:010326400:mpeg21:a0087",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmond",
+   "d": "1942-10-18",
+   "gf": 2,
+   "ga": 1,
+   "plaats": "Helmond",
+   "bronnen": [
+    {
+     "naam": "Limburgsch dagblad",
+     "datum": "1942-10-19",
+     "delpher": "ddd:010414984:mpeg21:a0066",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1942-10-19",
+     "delpher": "KBNRC01:000052212:mpeg21:a0041",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Tivoli",
+   "d": "1942-10-25",
+   "gf": 3,
+   "ga": 6,
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1942-10-26",
+     "delpher": "MMRHCE01:000048251:mpeg21:a0021",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Noordbrabantsche courant",
+     "datum": "1942-10-27",
+     "delpher": "MMUBTB04:210814151:mpeg21:a00025",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmondia",
+   "d": "1942-11-15",
+   "gf": 2,
+   "ga": 0,
+   "plaats": "Helmond",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1942-11-16",
+     "delpher": "ddd:010694589:mpeg21:a0066",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Noordbrabantsche courant",
+     "datum": "1942-11-16",
+     "delpher": "MMUBTB04:210815013:mpeg21:a00027",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "De Valk",
+   "d": "1942-11-22",
+   "gf": 0,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Noordbrabantsche courant",
+     "datum": "1942-11-23",
+     "delpher": "MMUBTB04:210815019:mpeg21:a00021",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1942-11-23",
+     "delpher": "MMRHCE01:000048295:mpeg21:a0017",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Kolping SDW",
+   "d": "1942-11-29",
+   "gf": 5,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1942-11-30",
+     "delpher": "MMRHCE01:000048302:mpeg21:a0022",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Noordbrabantsche courant",
+     "datum": "1942-11-30",
+     "delpher": "MMUBTB04:210815025:mpeg21:a00031",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "SVB",
+   "d": "1942-12-13",
+   "gf": 1,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1942-12-14",
+     "delpher": "MMRHCE01:000048322:mpeg21:a0007",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Het volk",
+     "datum": "1942-12-14",
+     "delpher": "ddd:011118488:mpeg21:a0053",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmond",
+   "d": "1942-12-20",
+   "gf": 1,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Het volk",
+     "datum": "1942-12-21",
+     "delpher": "ddd:011118494:mpeg21:a0063",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1942-12-21",
+     "delpher": "ddd:010311416:mpeg21:a0077",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1949-1950",
+   "competitie": "KNVB-beker",
+   "tp": "A",
+   "c": "B",
+   "h": 1,
+   "o": "Waubachse Boys",
+   "gf": 3,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "voetbalarchieven.nl – KNVB-beker 1949-1950",
+     "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1949-1950/"
+    }
+   ],
+   "status": "datum ontbreekt"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Nevelo",
+   "d": "1943-01-17",
+   "gf": 1,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1943-01-18",
+     "delpher": "ddd:010308810:mpeg21:a0051",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1943-01-18",
+     "delpher": "ddd:010311433:mpeg21:a0067",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmondia",
+   "d": "1943-01-24",
+   "gf": 4,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-01-25",
+     "delpher": "MMRHCE01:000047651:mpeg21:a0025",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1943-01-25",
+     "delpher": "KBNRC01:000042852:mpeg21:a0029",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Brabantia",
+   "d": "1943-01-31",
+   "gf": 6,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-02-01",
+     "delpher": "ddd:010694654:mpeg21:a0059",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van het Zuiden voor Eindhoven, Meierĳ, Peel en Kempenland",
+     "datum": "1943-02-01",
+     "delpher": "ddd:010325678:mpeg21:a0085",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
   },
   {
    "seizoen": "1942-1943",
@@ -19691,6 +22848,60 @@
   },
   {
    "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Tivoli",
+   "d": "1943-02-14",
+   "gf": 6,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1943-02-15",
+     "delpher": "KBNRC01:000042947:mpeg21:a0031",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1942-1943",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "VIOST",
+   "d": "1943-02-21",
+   "gf": 5,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1943-02-22",
+     "delpher": "KBNRC01:000042960:mpeg21:a0028",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-02-22",
+     "delpher": "MMRHCE01:000047681:mpeg21:a0018",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1942-1943",
    "competitie": "KNVB-beker",
    "tp": "A",
    "c": "B",
@@ -19742,6 +22953,592 @@
     }
    ],
    "status": "één bron"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmondia",
+   "d": "1943-09-12",
+   "gf": 1,
+   "ga": 1,
+   "plaats": "Helmond",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-09-13",
+     "delpher": "MMRHCE01:000047997:mpeg21:a0020",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1943-09-13",
+     "delpher": "ddd:010311397:mpeg21:a0063",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "VIOST",
+   "d": "1943-09-19",
+   "gf": 3,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-09-20",
+     "delpher": "MMRHCE01:000048013:mpeg21:a0006",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van Noord-Brabant",
+     "datum": "1943-09-20",
+     "delpher": "ddd:010311402:mpeg21:a0060",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Nevelo",
+   "d": "1943-09-26",
+   "gf": 4,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-09-27",
+     "delpher": "MMRHCE01:000048023:mpeg21:a0013",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Het volk",
+     "datum": "1943-09-27",
+     "delpher": "MMKB19:000107021:mpeg21:a00075",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "De Valk",
+   "d": "1943-10-03",
+   "gf": 3,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1943-10-04",
+     "delpher": "KBNRC01:000043021:mpeg21:a0015",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Dagblad van het Zuiden voor Eindhoven, Meierĳ, Peel en Kempenland",
+     "datum": "1943-10-04",
+     "delpher": "ddd:010325639:mpeg21:a0090",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Brabantia",
+   "d": "1943-10-10",
+   "gf": 3,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1943-10-12",
+     "delpher": "ddd:010316982:mpeg21:a0052",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Het nationale dagblad",
+     "datum": "1943-10-11",
+     "delpher": "ddd:011129200:mpeg21:a0061",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Tivoli",
+   "d": "1943-10-17",
+   "gf": 3,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-10-18",
+     "delpher": "ddd:010694872:mpeg21:a0032",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Telegraaf",
+     "datum": "1943-10-18",
+     "delpher": "ddd:110585019:mpeg21:a0067",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "SVB",
+   "d": "1943-10-24",
+   "gf": 6,
+   "ga": 2,
+   "plaats": "Blerick",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-10-25",
+     "delpher": "MMRHCE01:000048060:mpeg21:a0010",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De nieuwe koerier",
+     "datum": "1943-10-25",
+     "delpher": "ddd:010692575:mpeg21:a0036",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Kolping SDW",
+   "d": "1943-10-31",
+   "gf": 5,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-11-02",
+     "delpher": "MMRHCE01:000048069:mpeg21:a0010",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1943-11-01",
+     "delpher": "KBNRC01:000043058:mpeg21:a0027",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmond",
+   "d": "1943-11-07",
+   "gf": 2,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-11-08",
+     "delpher": "MMRHCE01:000048082:mpeg21:a0008",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1943-11-08",
+     "delpher": "KBNRC01:000043070:mpeg21:a0017",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "De Valk",
+   "d": "1943-11-21",
+   "gf": 2,
+   "ga": 2,
+   "plaats": "Valkenswaard",
+   "bronnen": [
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1943-11-22",
+     "delpher": "KBNRC01:000043096:mpeg21:a0024",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger koerier",
+     "datum": "1943-11-22",
+     "delpher": "ddd:011025648:mpeg21:a0052",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Helmondia",
+   "d": "1943-11-28",
+   "gf": 5,
+   "ga": 3,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1943-11-29",
+     "delpher": "KBNRC01:000043105:mpeg21:a0023",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1943-11-29",
+     "delpher": "ddd:010317070:mpeg21:a0025",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Helmond",
+   "d": "1943-12-05",
+   "gf": 1,
+   "ga": 1,
+   "plaats": "Helmond",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1943-12-06",
+     "delpher": "MMRHCE01:000048133:mpeg21:a0008",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Het nationale dagblad",
+     "datum": "1943-12-06",
+     "delpher": "ddd:011129248:mpeg21:a0055",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "SVB",
+   "d": "1943-12-12",
+   "gf": 5,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1943-12-13",
+     "delpher": "ddd:010317094:mpeg21:a0048",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Geldersche courant",
+     "datum": "1943-12-13",
+     "delpher": "ddd:010522283:mpeg21:a0073",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Nevelo",
+   "d": "1944-01-09",
+   "gf": 10,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Limburger koerier",
+     "datum": "1944-01-10",
+     "delpher": "ddd:010329238:mpeg21:a0049",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1944-01-10",
+     "delpher": "ddd:010694940:mpeg21:a0025",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "Tivoli",
+   "d": "1944-01-16",
+   "gf": 4,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1944-01-17",
+     "delpher": "ddd:010694946:mpeg21:a0029",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1944-01-17",
+     "delpher": "MMRHCE01:000047399:mpeg21:a0014",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 1,
+   "o": "Brabantia",
+   "d": "1944-02-06",
+   "gf": 3,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwsblad van het Noorden",
+     "datum": "1944-02-07",
+     "delpher": "ddd:010326723:mpeg21:a0026",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1944-02-07",
+     "delpher": "ddd:010694964:mpeg21:a0029",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "2e klasse C",
+   "tp": "A",
+   "c": "C",
+   "h": 0,
+   "o": "VIOST",
+   "d": "1944-02-27",
+   "gf": 2,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-02-28",
+     "delpher": "ddd:010308999:mpeg21:a0041",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1944-02-28",
+     "delpher": "ddd:010317988:mpeg21:a0029",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "Promotie 2e klasse",
+   "tp": "A",
+   "c": "P",
+   "h": 0,
+   "o": "De Valk",
+   "d": "1944-03-12",
+   "gf": 4,
+   "ga": 2,
+   "plaats": "Valkenswaard",
+   "note": "Eerste promotieduel 2e klasse. Bronnen wijken af: De Zuid-Willemsvaart (13-3-1944) en Nieuwe Venlosche Courant melden 2-4; De Telegraaf (13-3-1944) meldt 2-1 (rust 1-1), vermoedelijk een misgelezen of afwijkende uitslag. Voetbalarchieven.nl noemt \"3-1 en 4-1\" voor beide duels met De Valk; 4-1 komt niet overeen met de kranten (4-2). Uitslag 4-2 overgenomen uit De Zuid-Willemsvaart en de Nieuwe Venlosche Courant.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1944-03-13",
+     "delpher": "ddd:010309061:mpeg21:a0050",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1944-03-13",
+     "delpher": "MMRHCE01:000047505:mpeg21:a0008",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1943-1944",
+   "competitie": "Promotie 2e klasse",
+   "tp": "A",
+   "c": "P",
+   "h": 1,
+   "o": "De Valk",
+   "d": "1944-03-19",
+   "gf": 3,
+   "ga": 1,
+   "plaats": "Venlo",
+   "note": "Kranten melden 3-1 en spreken van VVV als definitief kampioen van 2e klasse C (De Zuid-Willemsvaart en Het Volk, 20-3-1944); voetbalarchieven.nl noemt eveneens 3-1.",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1944-03-20",
+     "delpher": "MMRHCE01:000047513:mpeg21:a0010",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Het volk",
+     "datum": "1944-03-20",
+     "delpher": "MMKB19:000106067:mpeg21:a00011",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
   },
   {
    "seizoen": "1945-1946",
@@ -23341,23 +27138,6 @@
    "src": {
     "ev": "voetbalarchieven.nl"
    }
-  },
-  {
-   "seizoen": "1949-1950",
-   "competitie": "KNVB-beker",
-   "tp": "A",
-   "c": "B",
-   "h": 1,
-   "o": "Waubachse Boys",
-   "gf": 3,
-   "ga": 3,
-   "bronnen": [
-    {
-     "naam": "voetbalarchieven.nl – KNVB-beker 1949-1950",
-     "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1949-1950/"
-    }
-   ],
-   "status": "datum ontbreekt"
   },
   {
    "seizoen": "1949-1950",

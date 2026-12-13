@@ -292,6 +292,19 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   komen uit de bidprentjes (bron "bidprentje"). Het zijn spelers uit het betaald voetbal (terrein van A); ingevoerd
   in opdracht van Dave.
 
+- Blok 1938-1944 (13-12-2026), via Delpher:
+  - 113 competitieduels ingevoerd, alleen uitslag en bron(nen) (krant + datum + Delpher-sleutel):
+    1938-39 (2e klasse B, 18: 13-2-3, 65-25), 1939-40 (Afdeling D, 18: 16-1-1, 76-25),
+    1940-41 (2e klasse B, 24: 13-1-10, 61-61), 1941-42 (2e klasse C, 18: 13-3-2, 52-22),
+    1942-43 (2e klasse C, 18) en 1943-44 (2e klasse C, 17 van 18). Voor elk seizoen klopt de som
+    met de eindstand, behalve de twee punten onder Openstaand;
+  - promotieduels 1944 tegen De Valk (2, `c: "P"`) en promotiecompetitie 1942 (5 duels, `c: "P"`: Maurits uit 2-1, Bleijerheide thuis 1-3, uit 2-2,
+    Maurits thuis 0-0, beslissing in Roermond 0-0);
+  - uitslagen die twee kranten bevestigen staan op `bevestigd`, de rest op `één bron`;
+  - `plaats` alleen bij thuisduels (Venlo) en bij uitduels waarvan de speelplaats zeker is;
+    geen opstellingen, doelpuntenmakers, scheidsrechters of ruststanden ingevoerd (verslagen niet
+    stuk voor stuk gelezen).
+
 **Openstaand**
 - Blok 1931-1935 (twijfelgevallen; boeken en knipsels kunnen dit beslechten):
   - **VVV–Picus, twee keer thuis (vraag aan Dave).** Op 13-5-1934 (2-4, "laatste competitiewedstrijd" volgens de Limburger
@@ -453,6 +466,31 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - Gevonden buiten het blok (1909-10): VVV – SV Gelsenkirchen 5-2 op 3-7-1910 (Limburger Koerier
     5-7-1910), en een eerdere 0-5-nederlaag in Gelsenkirchen.
 
+- Blok 1938-1944 (twijfelgevallen; boeken en knipsels kunnen dit beslechten):
+  - **1942-43: doelpuntensom 51-15, eindstand zegt 50-15.** Een uitslag in de tweede seizoenshelft
+    (of Tivoli–VVV 25-10-1942, 3-6) is waarschijnlijk één doelpunt te hoog gelezen door OCR.
+  - **1943-44: VVV–Kolping SDW (thuis) ontbreekt.** Uit de eindstand (14-4-0, 73-20) volgt een
+    thuisoverwinning van 11-0, maar de datum en uitslag zijn niet in een krant teruggevonden; niet
+    ingevoerd.
+  - **1943-44: VVV–Helmondia 28-11-1943** staat als 5-3 (drie kranten); één verslag in de Nieuwe
+    Venlosche Courant van 30-11-1943 noemt 6-3. De stand na afloop (VVV 11 gespeeld, 37-14) past bij 5-3.
+  - **Promotie 1944:** De Valk–VVV 12-3-1944 (4-2 voor VVV) en VVV–De Valk 19-3-1944 (3-1) zijn ingevoerd.
+    Tegenspraak (staat ook in de `note` van het duel): De Telegraaf meldt 2-1 (rust 1-1) voor het eerste duel,
+    voetbalarchieven.nl noemt "3-1 en 4-1"; De Zuid-Willemsvaart en de Nieuwe Venlosche Courant melden 2-4 uit.
+    Of er daarna nog groepsduels waren (o.a. VVV–TSC 4-1, 2-4-1944) is niet uitgezocht en niet ingevoerd.
+  - **Beker 1943 (NVB):** Roermond–VVV 2-2 (7-3-1943), SVB–VVV 2-3 (4-4) en VVV–Wit-Zwart 3-2 (11-4) zijn
+    in kranten gezien maar niet ingevoerd (herhaling tegen Roermond niet opgezocht); "VVV–Wit Zwart 2-3"
+    (30-5-1943) is onduidelijk.
+  - **Oefenduels/toernooien niet ingevoerd:** o.a. VOS–VVV 2-5 (LVB-schild, sept. 1938), VVV–Willem I 6-0
+    en VVV–Helmond 2-1 (mei 1939), VVV–MVV 1-0 (27-8-1939), Nijmegen–VVV 6-6 (sept. 1939), VVV–Helmond 2-4
+    (juni 1940), VVV–Bleijerheide 2-3 (aug. 1940), VVV–Helmondia 3-3 (7-9-1941), Helmondia–VVV 2-0
+    (14-9-1941), WSV–VVV 4-6 en VVV–Bredasche Boys 7-6 (okt. 1942).
+  - **1940-41:** Kimbria–VVV (8-12-1940) werd uitgesteld en is op 6-4-1941 gespeeld; Wilhelmina (Weert)
+    – VVV 22-9-1940 is competitie, geen oefenduel. De bij `plaats` onbekende uitduels hebben geen speelplaats.
+  - **Opstellingen en doelpuntenmakers** van 1938-44 ontbreken (alleen uitslagen); namen als Heger,
+    Holthuysen/Holthuijzen, Grosveld/Grosfeld, van Leersum, Tusveld en Weber moeten bij invoer tegen
+    de bestaande spelers worden gecontroleerd. Ook de promotie 1942 staat nog niet in `nacompetitie.json`.
+
 **Klaar voor andere chat**
 - **A, `build_data.py`, geboortedatum via voorletter (11-12-2026):** Wiel Heger (`wiel-heger`, alleen amateurduels
   najaar 1954) krijgt in `data.json` de geboorte- en sterfdatum van Willy Heger (1928-08-26 / 2004-06-21). Oorzaak: de
@@ -509,6 +547,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **C, niveau 1910-1911:** VVV speelde dit seizoen in de 1e klasse van de Limburgsche Voetbalbond, niet
   in de NVB. Zodra B de eindstand in `standen` zet, is mogelijk een niveaulabel voor regionale bonden
   nodig (ook voor de Brabantsche Voetbalbond in 1905-06).
+- **B, `nacompetitie.json` (promotie 1942):** de vijf duels 1942 (Maurits, Bleijerheide; `c: "P"`) staan in
+  `wedstrijden.json` maar nog niet in `pipeline/nacompetitie.json`; een stand/opzet vergt de bron die Dave kan aanleveren.
 
 ## C – Schema & automatisering
 
