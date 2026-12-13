@@ -2078,5 +2078,23 @@
    "bron": "Clubarchief VVV-Venlo (historiesite)",
    "beoordeling": "5.000 volgens Limburgsch Dagblad, De Telegraaf en het ANP-verslag."
   }
+ ],
+ "1943-11-28|Helmondia": [
+  {
+   "naam": "Nieuwe Venlosche Courant",
+   "datum": "1943-11-30",
+   "delpher": "ddd:010309032:mpeg21:a0054",
+   "velden": [
+    "uitslag"
+   ],
+   "verschillen": [
+    "uitslag 6-3 (site: 5-3)"
+   ],
+   "notitie": "Het verslag noemt 6-3; Algemeen Handelsblad, Nieuwe Tilburgsche Courant en De Zuid-Willemsvaart (stand na afloop: VVV 11 gespeeld, 37-14) geven 5-3."
+  },
+  {
+   "bron": "Nieuwe Venlosche Courant 1943-11-30",
+   "beoordeling": "Meerderheid van de bronnen geeft 5-3; besluit Dave 13-12-2026."
+  }
  ]
 }

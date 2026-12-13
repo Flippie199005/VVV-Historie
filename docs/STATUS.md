@@ -472,8 +472,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **1943-44: VVV–Kolping SDW (thuis) ontbreekt.** Uit de eindstand (14-4-0, 73-20) volgt een
     thuisoverwinning van 11-0, maar de datum en uitslag zijn niet in een krant teruggevonden; niet
     ingevoerd.
-  - **1943-44: VVV–Helmondia 28-11-1943** staat als 5-3 (drie kranten); één verslag in de Nieuwe
-    Venlosche Courant van 30-11-1943 noemt 6-3. De stand na afloop (VVV 11 gespeeld, 37-14) past bij 5-3.
+  - **1943-44: VVV–Helmondia 28-11-1943** is 5-3 (meerderheid van de bronnen, besluit Dave 13-12-2026); de 6-3 uit de
+    Nieuwe Venlosche Courant van 30-11-1943 staat als verschil bij de bronnen (`wedstrijd_bronnen.json`). Opgelost.
   - **Promotie 1944:** De Valk–VVV 12-3-1944 (4-2 voor VVV) en VVV–De Valk 19-3-1944 (3-1) zijn ingevoerd.
     Tegenspraak (staat ook in de `note` van het duel): De Telegraaf meldt 2-1 (rust 1-1) voor het eerste duel,
     voetbalarchieven.nl noemt "3-1 en 4-1"; De Zuid-Willemsvaart en de Nieuwe Venlosche Courant melden 2-4 uit.
