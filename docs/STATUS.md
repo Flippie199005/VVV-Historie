@@ -547,8 +547,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **C, niveau 1910-1911:** VVV speelde dit seizoen in de 1e klasse van de Limburgsche Voetbalbond, niet
   in de NVB. Zodra B de eindstand in `standen` zet, is mogelijk een niveaulabel voor regionale bonden
   nodig (ook voor de Brabantsche Voetbalbond in 1905-06).
-- **B, `nacompetitie.json` (promotie 1942):** de vijf duels 1942 (Maurits, Bleijerheide; `c: "P"`) staan in
-  `wedstrijden.json` maar nog niet in `pipeline/nacompetitie.json`; een stand/opzet vergt de bron die Dave kan aanleveren.
+- **B, `nacompetitie.json` / `build_data.py` (promotie 1942):** 1943-44 staat erin (alleen de twee duels met De Valk,
+  `finale: true`, dus zonder stand). De vijf duels van 1942 (Maurits, Bleijerheide; `c: "P"`) staan wel in
+  `wedstrijden.json` maar nog niet in `nacompetitie.json`: VVV speelde twee keer uit bij Maurits (10-5 en 24-6, de
+  beslissing in Roermond), en de koppeling in `build_data.py` (regel ~1535, op thuis/uit + tegenstander) vindt dan twee
+  duels. Voorstel: een optioneel vijfde element (datum) in `uitslagen` om te kiezen als er meer dan één treffer is.
 
 ## C – Schema & automatisering
 

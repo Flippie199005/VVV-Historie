@@ -1403,5 +1403,34 @@
    "Nieuwsblad van het Noorden 1988-05-30 (eindstand)"
   ],
   "notitie": "Geen Intertoto maar een nacompetitie om één plaats in de UEFA Cup 1988-89. Periodekampioenen waren PSV, Ajax, FC Twente en FC Groningen; omdat PSV en Ajax al geplaatst waren, namen Willem II en VVV hun plaats in. FC Groningen won."
+ },
+ "1943-1944": {
+  "naam": "Promotiecompetitie 1944",
+  "opzet": "Promotie naar de 2e klasse (district IV, 1944): VVV, kampioen van 2e klasse C, speelde tegen De Valk. Alleen de duels van VVV zijn bekend; de overige groepsduels zijn niet uitgezocht, dus er is geen stand.",
+  "groepen": [
+   {
+    "naam": "Duels met De Valk",
+    "finale": true,
+    "uitslagen": [
+     [
+      "De Valk",
+      "VVV",
+      2,
+      4
+     ],
+     [
+      "VVV",
+      "De Valk",
+      3,
+      1
+     ]
+    ]
+   }
+  ],
+  "bronnen": [
+   "De Zuid-Willemsvaart 13-03-1944 (De Valk–VVV 2-4) en 20-03-1944 (VVV–De Valk 3-1)",
+   "Nieuwe Venlosche Courant 13-03-1944 en 20-03-1944; Het Volk 20-03-1944"
+  ],
+  "notitie": "Voor het eerste duel meldt De Telegraaf 2-1 (rust 1-1); de overige kranten 2-4. Voetbalarchieven.nl noemt '3-1 en 4-1'."
  }
 }
