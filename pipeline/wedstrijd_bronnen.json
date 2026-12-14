@@ -112,6 +112,26 @@
    "verschillen": [
     "VVV 4-8 in de eindstand van de nacompetitie (kranten: 4-9)"
    ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1983-06-06",
+   "delpher": "ddd:010622333:mpeg21:a0273",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1983-06-04",
+   "delpher": "ABCDDD:010846413:mpeg21:a0299",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "RSSSF (nacompetitie 1982/83)",
+   "beoordeling": "Uitslag 1-2 (thuis-uit) bevestigd door Leeuwarder Courant 6-6-1983 en Het Parool 4-6-1983 (Delpher); RSSSF (nacompetitie 1982/83) wijkt af."
   }
  ],
  "1982-07-27|De Ster": [
@@ -2095,6 +2115,1007 @@
   {
    "bron": "Nieuwe Venlosche Courant 1943-11-30",
    "beoordeling": "Meerderheid van de bronnen geeft 5-3; besluit Dave 13-12-2026."
+  }
+ ],
+ "1968-06-23|Racing Club Heemstede": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1968-06-24",
+   "delpher": "ddd:010538799:mpeg21:a0205",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter",
+    "wissels"
+   ],
+   "verschillen": [
+    "1-1 van Derix kort voor rust (site: 32e minuut)"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1968-06-24",
+   "delpher": "KBPERS01:002831046:mpeg21:a00111",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "1-1 van Derix drie minuten voor rust (site: 32e minuut)",
+    "1-2 van Verbong tien minuten na rust (site: 57e)"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1968-06-24",
+   "delpher": "ddd:011196740:mpeg21:a0186",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ]
+  }
+ ],
+ "1968-06-26|Racing Club Heemstede": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1968-06-27",
+   "delpher": "ddd:010538761:mpeg21:a0149",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "3-2 van Burhenne in de 18e minuut na rust (site: 57e)",
+    "2-2 door Horsels, die een schot van De Goede van richting veranderde (site: De Goede)"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1968-06-27",
+   "delpher": "ABCDDD:010848458:mpeg21:a0205",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter"
+   ]
+  },
+  {
+   "naam": "De Tijd",
+   "datum": "1968-06-27",
+   "delpher": "ddd:011238017:mpeg21:a0092",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1968-06-26",
+   "delpher": "MMCC01:048148021:mpeg21:a00207",
+   "velden": [],
+   "notitie": "aangekondigde opstelling (voor de wedstrijd)"
+  }
+ ],
+ "1978-05-06|Ferencváros": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1978-05-08",
+   "delpher": "ddd:010563255:mpeg21:a0152",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter"
+   ]
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1978-05-08",
+   "delpher": "ddd:010959838:mpeg21:a0236",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "2-1 in de 50e, 4-1 in de 65e en 4-2 in de 73e minuut (site: 49e, 66e en 74e, zoals Limburgsch Dagblad)"
+   ]
+  }
+ ],
+ "1978-05-13|Foggia": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1978-05-16",
+   "delpher": "ddd:010563261:mpeg21:a0199",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "toeschouwers",
+    "scheidsrechter"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1978-05-16",
+   "delpher": "ddd:011018162:mpeg21:a0305",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten"
+   ],
+   "verschillen": [
+    "2-0 in de 52e, 2-1 in de 58e en 2-2 in de 65e minuut (site: 47e, 78e en 80e); 3.000 toeschouwers (site: 3.300, zoals Limburgsch Dagblad)"
+   ]
+  }
+ ],
+ "1978-05-16|Olympique Lyon": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1978-05-18",
+   "delpher": "ddd:010563263:mpeg21:a0323",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1978-05-18",
+   "delpher": "ABCDDD:010882297:mpeg21:a0269",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ]
+  }
+ ],
+ "1978-05-20|Foggia": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1978-05-22",
+   "delpher": "ddd:010563266:mpeg21:a0181",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1978-05-23|Olympique Lyon": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1978-05-24",
+   "delpher": "ddd:010563268:mpeg21:a0326",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "2.500 toeschouwers (site: 2.534)"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1978-05-24",
+   "delpher": "ABCDDD:010882303:mpeg21:a0275",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "toeschouwers"
+   ],
+   "notitie": "ANP; noemt scheidsrechter Geurts"
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1978-05-24",
+   "delpher": "ddd:010620829:mpeg21:a0262",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1978-05-28|Ferencváros": [
+  {
+   "naam": "Trouw",
+   "datum": "1978-05-30",
+   "delpher": "ABCDDD:010823811:mpeg21:a0287",
+   "velden": [
+    "uitslag",
+    "ruststand"
+   ]
+  },
+  {
+   "naam": "NRC Handelsblad",
+   "datum": "1978-05-29",
+   "delpher": "KBNRC01:000026488:mpeg21:a0083",
+   "velden": [
+    "uitslag",
+    "ruststand"
+   ]
+  }
+ ],
+ "1965-03-21|De Volewijckers": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1965-03-22",
+   "delpher": "MMCC01:048110019:mpeg21:a00041",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1965-03-22",
+   "delpher": "ddd:010526224:mpeg21:a0143",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Wikipedia – Eerste divisie 1964/65/Wedstrijden",
+   "beoordeling": "Uitslag 1-1 (thuis-uit) bevestigd door De nieuwe Limburger 22-3-1965 en Limburgsch Dagblad 22-3-1965 (Delpher); Wikipedia wijkt af."
+  }
+ ],
+ "1960-05-08|DWS": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1960-05-09",
+   "delpher": "MMCC01:048062006:mpeg21:a00042",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-05-09",
+   "delpher": "MMCC02:211190031:mpeg21:a00052",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Wikipedia – Eredivisie 1959/60/Wedstrijden",
+   "beoordeling": "Uitslag 1-0 (thuis-uit) bevestigd door De nieuwe Limburger 9-5-1960 en Dagblad voor Noord-Limburg 9-5-1960 (Delpher); Wikipedia wijkt af."
+  }
+ ],
+ "1974-02-03|FC Den Bosch": [
+  {
+   "naam": "Trouw",
+   "datum": "1974-02-04",
+   "delpher": "ABCDDD:010822878:mpeg21:a0162",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Tijd",
+   "datum": "1974-02-04",
+   "delpher": "ddd:011236404:mpeg21:a0153",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Wikipedia – kruistabel 1973/74",
+   "beoordeling": "Uitslag 1-1 (thuis-uit) bevestigd door Trouw 4-2-1974 en De Tijd 4-2-1974 (Delpher); Wikipedia wijkt af."
+  }
+ ],
+ "1974-09-15|FC Vlaardingen": [
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1974-09-16",
+   "delpher": "ddd:010958565:mpeg21:a0247",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1974-09-17",
+   "delpher": "ddd:010619745:mpeg21:a0313",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Wikipedia – kruistabel 1974/75",
+   "beoordeling": "Uitslag 0-3 (thuis-uit) bevestigd door Het Vrije Volk 16-9-1974 en Leeuwarder Courant 17-9-1974 (Delpher); Wikipedia wijkt af."
+  }
+ ],
+ "1974-04-28|FC Vlaardingen": [
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1974-04-29",
+   "delpher": "ddd:010958448:mpeg21:a0276",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Trouw",
+   "datum": "1974-04-29",
+   "delpher": "ABCDDD:010822822:mpeg21:a0188",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Wikipedia – kruistabel 1973/74",
+   "beoordeling": "Uitslag 1-1 (thuis-uit) bevestigd door Het Vrije Volk 29-4-1974 en Trouw 29-4-1974 (Delpher); Wikipedia wijkt af."
+  }
+ ],
+ "1975-02-23|Heracles Almelo": [
+  {
+   "naam": "Tubantia",
+   "datum": "1975-02-24",
+   "delpher": "KBPERS01:003376020:mpeg21:a00165",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Amigoe di Curaçao",
+   "datum": "1975-02-24",
+   "delpher": "ddd:010998548:mpeg21:a0103",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Wikipedia – kruistabel 1974/75",
+   "beoordeling": "Uitslag 3-2 (thuis-uit) bevestigd door Tubantia 24-2-1975 en Amigoe di Curaçao 24-2-1975 (Delpher); Wikipedia wijkt af."
+  }
+ ],
+ "1979-10-28|SVV": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1979-10-29",
+   "delpher": "ddd:011018865:mpeg21:a0256",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1979-10-29",
+   "delpher": "KBPERS01:002961025:mpeg21:a00230",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Wikipedia – Eerste divisie 1979/80/Wedstrijden",
+   "beoordeling": "Uitslag 2-0 (thuis-uit) bevestigd door Nieuwsblad van het Noorden 29-10-1979 en Algemeen Dagblad 29-10-1979 (Delpher); Wikipedia wijkt af."
+  }
+ ],
+ "1980-11-30|FC Vlaardingen": [
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1980-12-01",
+   "delpher": "ddd:010960703:mpeg21:a0319",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Trouw",
+   "datum": "1980-12-01",
+   "delpher": "ABCDDD:010824970:mpeg21:a0196",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Wikipedia – Eerste divisie 1980/81/Wedstrijden",
+   "beoordeling": "Uitslag 0-2 (thuis-uit) bevestigd door Het Vrije Volk 1-12-1980 en Trouw 1-12-1980 (Delpher); Wikipedia wijkt af."
+  }
+ ],
+ "1984-06-02|NAC Breda": [
+  {
+   "naam": "Amigoe",
+   "datum": "1984-06-04",
+   "delpher": "ddd:010641280:mpeg21:a0101",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1984-06-04",
+   "delpher": "ddd:010565442:mpeg21:a0253",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Wikipedia – Eerste divisie 1983/84 (nacompetitie)/Wedstrijden",
+   "beoordeling": "Uitslag 5-0 (thuis-uit) bevestigd door Amigoe 4-6-1984 en Leeuwarder Courant 4-6-1984 (Delpher); Wikipedia wijkt af."
+  }
+ ],
+ "1981-04-26|SC Amersfoort": [
+  {
+   "naam": "Trouw",
+   "datum": "1981-04-27",
+   "delpher": "ABCDDD:010822278:mpeg21:a0220",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1981-04-27",
+   "delpher": "ddd:010621693:mpeg21:a0270",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Wikipedia – Eerste divisie 1980/81/Wedstrijden",
+   "beoordeling": "Uitslag 1-4 (thuis-uit) bevestigd door Trouw 27-4-1981 en Leeuwarder Courant 27-4-1981 (Delpher); Wikipedia wijkt af."
+  }
+ ],
+ "1995-06-06|Go Ahead Eagles": [
+  {
+   "naam": "Het Parool",
+   "datum": "1995-06-07",
+   "delpher": "ABCDDD:010842066:mpeg21:a0180",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "bron": "Wikipedia – Eerste divisie 1994/95 (nacompetitie)/Wedstrijden",
+   "beoordeling": "Uitslag 1-1 (thuis-uit) bevestigd door Het Parool 7-6-1995 (Delpher); Wikipedia wijkt af."
+  }
+ ],
+ "1998-12-16|Go Ahead Eagles": [
+  {
+   "bron": "Wikipedia – kruistabel 1998/99",
+   "beoordeling": "Transfermarkt en RSSSF geven de uitslag van de site; de kruistabel op Wikipedia wijkt af."
+  }
+ ],
+ "2000-04-15|RBC Roosendaal": [
+  {
+   "bron": "Wikipedia – kruistabel 1999/00",
+   "beoordeling": "Transfermarkt en RSSSF geven de uitslag van de site; de kruistabel op Wikipedia wijkt af."
+  }
+ ],
+ "2014-03-02|Telstar": [
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2013/14",
+   "beoordeling": "Transfermarkt en RSSSF geven de eindstand van de site; Wikipedia heeft rust- en eindstand verwisseld."
+  }
+ ],
+ "2014-03-21|TOP Oss": [
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2013/14",
+   "beoordeling": "Transfermarkt, voetbal.com en RSSSF geven 3-2 met dezelfde doelpunten; Wikipedia wijkt af."
+  }
+ ],
+ "2012-12-23|Roda JC Kerkrade": [
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2012/13",
+   "beoordeling": "Transfermarkt en voetbal.com geven Arnaud Djoum als vierde doelpuntenmaker van Roda JC; Wikipedia wijkt af."
+  }
+ ],
+ "2015-08-21|Jong PSV": [
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2015/16",
+   "beoordeling": "Transfermarkt en voetbal.com geven Augustine Loof als doelpuntenmaker van het derde doelpunt; Wikipedia wijkt af."
+  }
+ ],
+ "2023-03-10|FC Den Bosch": [
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2022/23",
+   "beoordeling": "Transfermarkt en voetbal.com geven Kees de Boer twee doelpunten (geen doelpunt van Venema); Wikipedia wijkt af."
+  }
+ ],
+ "2023-12-15|TOP Oss": [
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2023/24",
+   "beoordeling": "Transfermarkt en voetbal.com geven Enrico Dueñas als tweede doelpuntenmaker van TOP Oss; Wikipedia wijkt af."
+  }
+ ],
+ "2016-09-16|Helmond Sport": [
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2016/17",
+   "beoordeling": "Geen echt verschil: Wikipedia noemt dezelfde spelers alleen bij hun achternaam."
+  }
+ ],
+ "2020-09-13|FC Emmen": [
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2020/21",
+   "beoordeling": "Transfermarkt en het clubarchief geven Caner Cavlan als doelpuntenmaker van de 3-4; Wikipedia wijkt af."
+  }
+ ],
+ "2023-04-14|FC Eindhoven": [
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2022/23",
+   "beoordeling": "Transfermarkt en het clubarchief geven Soulyman Allouch (1-1) voor VVV; Amevor scoorde de 0-1 voor FC Eindhoven. Wikipedia wijkt af."
+  }
+ ],
+ "2023-11-10|FC Eindhoven": [
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2023/24",
+   "beoordeling": "Transfermarkt en het clubarchief geven twee doelpunten van Magnus Kaastrup; Wikipedia wijkt af."
+  }
+ ],
+ "2015-11-06|RKC Waalwijk": [
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2015/16",
+   "beoordeling": "Transfermarkt en Wikipedia geven de 0-1 aan Maikel Verkoelen (eigen doelpunt van de RKC-verdediger); het clubarchief noemde Johnatan Opoku. Site aangepast."
+  }
+ ],
+ "1964-05-07|Elinkwijk": [
+  {
+   "bron": "Wikipedia – Eerste divisie 1963/64/Wedstrijden",
+   "beoordeling": "Wikipedia is onvolledig (5 van de 6 VVV-doelpunten, 1 van de 2 van Elinkwijk); de genoemde namen kloppen met de site. Geen tegenstrijdigheid."
+  }
+ ],
+ "1966-09-03|SC Veendam": [
+  {
+   "bron": "Wikipedia – Tweede divisie 1966/67/Wedstrijden",
+   "beoordeling": "Wikipedia is onvolledig (2 van de 3 VVV-doelpunten); de genoemde namen kloppen met de site. Geen tegenstrijdigheid."
+  }
+ ],
+ "1967-02-12|Tubantia": [
+  {
+   "bron": "Wikipedia – Tweede divisie 1966/67/Wedstrijden",
+   "beoordeling": "Wikipedia is onvolledig (4 van de 5 VVV-doelpunten); de genoemde namen kloppen met de site. Geen tegenstrijdigheid."
+  }
+ ],
+ "1995-06-17|AZ": [
+  {
+   "bron": "Wikipedia – Eerste divisie 1994/95 (nacompetitie)/Wedstrijden",
+   "beoordeling": "Wikipedia noemt vijf doelpuntenmakers bij een 3-4 (Aryee twee keer); AZ scoorde vier keer. De site volgt de uitslag. Let op: de juiste spelling is Bernard Aryee."
+  }
+ ],
+ "1954-12-12|Xerxes": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1954-12-13",
+   "delpher": "MMCC02:211168061:mpeg21:a00044",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1954-12-13",
+   "delpher": "MMKB19:000328089:mpeg21:a00104",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Algemeen Handelsblad",
+   "datum": "1954-12-13",
+   "delpher": "KBNRC01:000041502:mpeg21:a0116",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De Maasbode",
+   "datum": "1954-12-13",
+   "delpher": "MMKB15:000568088:mpeg21:a00034",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1954-12-13",
+   "delpher": "ddd:110586269:mpeg21:a0237",
+   "velden": [
+    "uitslag"
+   ],
+   "verschillen": [
+    "2-2 van Bommel na een afgeslagen schot van Middeldorp (site: Middeldorp)"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1954-12-13",
+   "delpher": "ABCDDD:010843717:mpeg21:a0147",
+   "velden": [
+    "uitslag"
+   ],
+   "verschillen": [
+    "2-2 van Bommel (site: Middeldorp)"
+   ]
+  },
+  {
+   "bron": "De Telegraaf 1954-12-13",
+   "beoordeling": "Meerderheid (Dagblad voor Noord-Limburg, Algemeen Dagblad, Algemeen Handelsblad, De Maasbode, Wikipedia) geeft de 2-2 aan Middeldorp."
+  },
+  {
+   "bron": "De Volkskrant 1954-12-13",
+   "beoordeling": "Meerderheid (Dagblad voor Noord-Limburg, Algemeen Dagblad, Algemeen Handelsblad, De Maasbode, Wikipedia) geeft de 2-2 aan Middeldorp."
+  }
+ ],
+ "1955-04-17|AGOVV Apeldoorn": [
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1955-04-18",
+   "delpher": "ddd:010952270:mpeg21:a0155",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Arnhemsche Courant",
+   "datum": "1955-04-18",
+   "delpher": "MMKB19:000296089:mpeg21:a00025",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1966-08-07|Tubantia": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1966-08-08",
+   "delpher": "ABCDDD:010877816:mpeg21:a0173",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1966-08-08",
+   "delpher": "ABCDDD:010835861:mpeg21:a0199",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "scheidsrechter"
+   ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1966-08-08",
+   "delpher": "MMCC01:048127007:mpeg21:a00095",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "bron": "Wikipedia – Tweede divisie 1966/67/Wedstrijden",
+   "beoordeling": "De Volkskrant, Het Parool en De nieuwe Limburger geven Derix (1-1) en Thans (1-2); Wikipedia wijkt af."
+  }
+ ],
+ "1966-11-20|Haarlem": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1966-11-21",
+   "delpher": "ABCDDD:010877697:mpeg21:a0162",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De Waarheid",
+   "datum": "1966-11-21",
+   "delpher": "ddd:010372926:mpeg21:a0085",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "bron": "Wikipedia – Tweede divisie 1966/67/Wedstrijden",
+   "beoordeling": "De Volkskrant en De Waarheid geven de 0-1 aan Peters; Wikipedia (Couperus) wijkt af."
+  }
+ ],
+ "1969-10-26|Hermes DVS": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1969-10-27",
+   "delpher": "ABCDDD:010848180:mpeg21:a0155",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1969-10-27",
+   "delpher": "ABCDDD:010838067:mpeg21:a0185",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De Tijd",
+   "datum": "1969-10-27",
+   "delpher": "ddd:011238502:mpeg21:a0193",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1969-10-27",
+   "delpher": "MMCC01:048164023:mpeg21:a00096",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "bron": "Wikipedia – Tweede divisie 1969/70/Wedstrijden",
+   "beoordeling": "De Volkskrant, Het Parool, De Tijd en De nieuwe Limburger geven de 1-0 aan Bakkes (via Klein van richting veranderd); alleen het Algemeen Dagblad en Wikipedia noemen Klein."
+  }
+ ],
+ "1981-08-19|Fortuna Sittard": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1981-08-20",
+   "delpher": "ddd:010570313:mpeg21:a0285",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1981-08-20",
+   "delpher": "ddd:011008323:mpeg21:a0270",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1981-08-20",
+   "delpher": "ddd:010621786:mpeg21:a0247",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "kaarten",
+    "toeschouwers"
+   ]
+  },
+  {
+   "bron": "Wikipedia – Eerste divisie 1981/82/Wedstrijden",
+   "beoordeling": "Limburgsch Dagblad, Nieuwsblad van het Noorden en Leeuwarder Courant geven de 5-3 aan Verlijsdonk, Eleveld in de 86e en Van Well in de 90e minuut, en 9.000 toeschouwers (Limburgsch Dagblad: bijna negenduizend), zoals de site."
+  }
+ ],
+ "1981-08-26|SC Amersfoort": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1981-08-27",
+   "delpher": "ABCDDD:010879912:mpeg21:a0175",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1981-08-27",
+   "delpher": "ABCDDD:010847245:mpeg21:a0193",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1981-08-27",
+   "delpher": "ddd:010960932:mpeg21:a0278",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1981-08-27",
+   "delpher": "KBPERS01:002973023:mpeg21:a00232",
+   "velden": [
+    "uitslag",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "0-1 van Visee in de 49e minuut en 1-1 van Coort in de 80e (site: Struik 47e, 75e); 5.000 toeschouwers (site: 6.500)"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1981-08-27",
+   "delpher": "ddd:010621792:mpeg21:a0183",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "kaarten"
+   ],
+   "verschillen": [
+    "0-1 van Visee (OCR: Vleet) (site: Struik); 5.500 toeschouwers (site: 6.500)"
+   ]
+  },
+  {
+   "bron": "Algemeen Dagblad 1981-08-27",
+   "beoordeling": "Meerderheid (De Volkskrant, Het Parool, Het Vrije Volk, Wikipedia) geeft Struik en 6.500 toeschouwers; site aangepast (was Visee/5.500 volgens Transfermarkt)."
+  },
+  {
+   "bron": "Leeuwarder Courant 1981-08-27",
+   "beoordeling": "Meerderheid (De Volkskrant, Het Parool, Het Vrije Volk, Wikipedia) geeft Struik en 6.500 toeschouwers; site aangepast (was Visee/5.500 volgens Transfermarkt)."
+  }
+ ],
+ "1981-09-26|FC Amsterdam": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1981-09-28",
+   "delpher": "KBPERS01:002976024:mpeg21:a00134",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1981-09-28",
+   "delpher": "ddd:010960959:mpeg21:a0217",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "NRC Handelsblad",
+   "datum": "1981-09-28",
+   "delpher": "KBNRC01:000028673:mpeg21:a0080",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "kaarten",
+    "scheidsrechter",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1981-09-28",
+   "delpher": "ddd:010570267:mpeg21:a0187",
+   "velden": [
+    "opstelling",
+    "wissels"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1981-09-28",
+   "delpher": "ABCDDD:010847170:mpeg21:a0160",
+   "velden": [
+    "uitslag",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "0-1 en 2-2 van Royé (site: Hartman Kok en Roosblad)"
+   ]
+  },
+  {
+   "bron": "Het Parool 1981-09-28",
+   "beoordeling": "Meerderheid (Algemeen Dagblad, Het Vrije Volk, NRC Handelsblad, Wikipedia) geeft Hartman Kok en Roosblad; site aangepast (was twee keer Royé volgens Transfermarkt)."
+  }
+ ],
+ "1968-10-13|PEC Zwolle": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1968-10-14",
+   "delpher": "KBPERS01:002836037:mpeg21:a00212",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "De Tijd",
+   "datum": "1968-10-14",
+   "delpher": "ddd:011238185:mpeg21:a0209",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1968-10-14",
+   "delpher": "MMCC01:048152013:mpeg21:a00104",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1968-10-14",
+   "delpher": "ABCDDD:010848297:mpeg21:a0184",
+   "velden": [
+    "uitslag",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "4-3 van Carelsz (site: Van der Horst)"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1968-10-14",
+   "delpher": "ABCDDD:010838736:mpeg21:a0205",
+   "velden": [
+    "uitslag",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "4-3 van Carelsz (site: Van der Horst)"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1968-10-14",
+   "delpher": "ddd:010538579:mpeg21:a0193",
+   "velden": [
+    "uitslag"
+   ],
+   "verschillen": [
+    "4-3 van Carelsz (site: Van der Horst)"
+   ]
   }
  ]
 }

@@ -2114,5 +2114,417 @@
    }
   ],
   "note": "Nacompetitie om één plaats in de UEFA Cup 1988-89."
+ },
+ "1968-06-23|Racing Club Heemstede": {
+  "note": "Beslissingswedstrijd degradatie (eerste duel), gespeeld op het HVC-terrein (Berkhoven) in Amersfoort; 3-3 na verlenging (4 x 7,5 minuut). Jan Verbong viel in de tweede helft in voor Huub Vercoulen. De volledige opstelling staat niet in de krantenverslagen."
+ },
+ "1968-06-26|Racing Club Heemstede": {
+  "a": 2500,
+  "note": "Beslissingswedstrijd degradatie (overgespeeld duel), gespeeld op het Vitesseterrein in Arnhem; RCH won in de derde verlenging (4-3), VVV degradeerde. Transfermarkt noemt VVV als thuisploeg, Wikipedia RCH. Volgens Limburgsch Dagblad maakte Horsels de 2-2 door een schot van De Goede van richting te veranderen. Aangekondigde opstelling (De nieuwe Limburger 26-6-1968): Swinkels; Van 't Hek, Pepels, Deenen, Raats; Löwin, Orval, Horsels; Verbong, Derix, Van Elst."
+ },
+ "1978-05-06|Ferencváros": {
+  "a": 2500,
+  "ht": "1-1",
+  "ev": [
+   {
+    "m": "23",
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Ger van Rosmalen",
+    "f": "ed"
+   },
+   {
+    "m": "24",
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Lorenz Hilkes"
+   },
+   {
+    "m": "49",
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Henk Janssen"
+   },
+   {
+    "m": "55",
+    "v": 1,
+    "s": [
+     3,
+     1
+    ],
+    "pn": "Mikan Jovanovic"
+   },
+   {
+    "m": "66",
+    "v": 1,
+    "s": [
+     4,
+     1
+    ],
+    "pn": "Albert van der Weide"
+   },
+   {
+    "m": "74",
+    "v": 0,
+    "s": [
+     4,
+     2
+    ],
+    "p": "Magyar"
+   },
+   {
+    "m": "81",
+    "v": 0,
+    "s": [
+     4,
+     3
+    ],
+    "p": "Magyar"
+   }
+  ],
+  "note": "Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie). De tegenstander was een combinatie van Ferencváros en Vasas (zes Vasas- en vijf Ferencváros-spelers). Jan Reker verving trainer Rob Baan, die op vakantie was. Advocaat, Oostrom en Schreurs ontbraken."
+ },
+ "1978-05-13|Foggia": {
+  "lu": [
+   [
+    "Eddy Sobczak",
+    1
+   ],
+   [
+    "Frans Nijssen",
+    1
+   ],
+   [
+    "Peter Franken",
+    1
+   ],
+   [
+    "Harrie Wolter",
+    1
+   ],
+   [
+    "Mat Bours",
+    1
+   ],
+   [
+    "Willy Bothmer",
+    1
+   ],
+   [
+    "Ger van Rosmalen",
+    1,
+    2
+   ],
+   [
+    "Lorenz Hilkes",
+    1
+   ],
+   [
+    "Stefan Kurcinac",
+    1
+   ],
+   [
+    "Mikan Jovanovic",
+    1
+   ],
+   [
+    "Henk Janssen",
+    1
+   ]
+  ],
+  "src_lu": 1,
+  "note": "Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie). Debuut van Mat Bours; Piet Pala en Albert van der Weide ontbraken (griep). Opstelling uit het Limburgsch Dagblad (16-5-1978); wissels van VVV niet vermeld."
+ },
+ "1978-05-23|Olympique Lyon": {
+  "lu": [
+   [
+    "Jochen Vieten",
+    1
+   ],
+   [
+    "Frans Nijssen",
+    1
+   ],
+   [
+    "Peter Franken",
+    1
+   ],
+   [
+    "Harrie Wolter",
+    1
+   ],
+   [
+    "Ger van Rosmalen",
+    1
+   ],
+   [
+    "Willy Bothmer",
+    1,
+    0,
+    0,
+    0,
+    "U72"
+   ],
+   [
+    "Albert van der Weide",
+    1
+   ],
+   [
+    "Piet Pala",
+    1
+   ],
+   [
+    "Henk Janssen",
+    1
+   ],
+   [
+    "Lorenz Hilkes",
+    1
+   ],
+   [
+    "Gerrie de Jonge",
+    1,
+    1,
+    0,
+    0,
+    "U64"
+   ],
+   [
+    "Mikan Jovanovic",
+    0,
+    0,
+    0,
+    0,
+    "I72"
+   ],
+   [
+    "Ton Gubbels",
+    0,
+    0,
+    0,
+    0,
+    "I64"
+   ]
+  ],
+  "src_lu": 1,
+  "note": "Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie). Opstelling uit het Limburgsch Dagblad (24-5-1978), dat \"Wolters\" schrijft; bedoeld is voorstopper Harrie Wolter (zie de opstelling tegen Foggia). Scheidsrechter: Geurts (ANP)."
+ },
+ "2015-11-06|RKC Waalwijk": {
+  "ev": [
+   {
+    "m": "34",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "p": "Maikel Verkoelen",
+    "f": "ed"
+   },
+   {
+    "m": "42",
+    "p": "Ismaïl Yildirim",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "55",
+    "p": "Maikel Verkoelen",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "lu": [
+   [
+    "Jordy Deckers",
+    1
+   ],
+   [
+    "Moreno Rutten",
+    1
+   ],
+   [
+    "Jerold Promes",
+    1,
+    0,
+    1
+   ],
+   [
+    "Robin Buwalda",
+    1
+   ],
+   [
+    "Niels Fleuren",
+    1,
+    0,
+    0,
+    0,
+    "U80"
+   ],
+   [
+    "Johnatan Opoku",
+    1
+   ],
+   [
+    "Danny Post",
+    1
+   ],
+   [
+    "Gianluca Nijholt",
+    1
+   ],
+   [
+    "Leandro Resida",
+    1,
+    0,
+    0,
+    0,
+    "U58"
+   ],
+   [
+    "Ralf Seuntjens",
+    1
+   ],
+   [
+    "Vito van Crooij",
+    1
+   ],
+   [
+    "Jason Bourdouxhe",
+    0,
+    0,
+    0,
+    0,
+    "I58"
+   ],
+   [
+    "Torino Hunte",
+    0,
+    0,
+    0,
+    0,
+    "I80"
+   ]
+  ],
+  "_bron": "0-1 eigen doelpunt Verkoelen: Transfermarkt + Wikipedia (clubarchief: Opoku)"
+ },
+ "1954-12-12|Xerxes": {
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Gerrit Akkermans"
+   },
+   {
+    "v": 1,
+    "s": [
+     0,
+     2
+    ],
+    "f": "pen",
+    "pn": "Ton van den Hurk"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     2
+    ],
+    "p": "Verhoeven"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     2
+    ],
+    "p": "Middeldorp"
+   }
+  ],
+  "_bron": "2-2 van Middeldorp: Dagblad voor Noord-Limburg, Algemeen Dagblad, Algemeen Handelsblad, De Maasbode en Wikipedia (De Telegraaf en De Volkskrant: Bommel)"
+ },
+ "1981-08-26|SC Amersfoort": {
+  "ev": [
+   {
+    "m": "47",
+    "p": "Piet Struik",
+    "v": 0,
+    "s": [
+     0,
+     1
+    ]
+   },
+   {
+    "m": "75",
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Glenn Goulding"
+   }
+  ],
+  "a": 6500,
+  "_bron": "0-1 Struik en 6.500 toeschouwers: De Volkskrant, Het Parool, Het Vrije Volk, Wikipedia (Algemeen Dagblad: Visee, 5.000; Leeuwarder Courant: 5.500)"
+ },
+ "1981-09-26|FC Amsterdam": {
+  "ev": [
+   {
+    "m": "16",
+    "p": "Marcel Hartman Kok",
+    "v": 0,
+    "s": [
+     0,
+     1
+    ]
+   },
+   {
+    "m": "22",
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Mario Verlijsdonk"
+   },
+   {
+    "m": "38",
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Peter Ressel"
+   },
+   {
+    "m": "78",
+    "p": "Siegfried Roosblad",
+    "v": 0,
+    "s": [
+     2,
+     2
+    ]
+   }
+  ],
+  "a": 3700,
+  "_bron": "Hartman Kok en Roosblad, 3.700 toeschouwers: Algemeen Dagblad, Het Vrije Volk, NRC Handelsblad, Wikipedia (Het Parool: twee keer Royé)"
  }
 }

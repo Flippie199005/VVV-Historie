@@ -8,9 +8,9 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 |---|---|
 | officiële duels (betaald voetbal) | 2816 |
 | zonder toeschouwers | 52 |
-| zonder scheidsrechter | 81 |
-| zonder compleet scoreverloop | 37 |
-| zonder ruststand | 291 |
+| zonder scheidsrechter | 80 |
+| zonder compleet scoreverloop | 36 |
+| zonder ruststand | 290 |
 | zonder kaarten-gegevens | 1317 |
 
 ## Overzicht
@@ -24,14 +24,14 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Scoreverloop onvolledig of tegenstrijdig | 0 |
 | Doelpunten in de opstelling kloppen niet met de uitslag | 25 |
 | Geen 11 basisspelers | 0 |
-| Officiële duels zonder opstelling | 8 |
+| Officiële duels zonder opstelling | 6 |
 | Spelers zonder positie | 70 |
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 27 |
 | Meerdere voorzitters in één seizoen | 15 |
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 2 |
 | Uitslag alleen uit het clubarchief | 56 |
-| Bronnen die afwijken van de site | 241 |
+| Bronnen die afwijken van de site | 215 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -106,15 +106,13 @@ Officiële duels in het betaald voetbal.
 
 Niets gevonden.
 
-## Officiële duels zonder opstelling (8)
+## Officiële duels zonder opstelling (6)
 
 - 1968-06-23 Racing Club Heemstede - VVV 3-3
 - 1968-06-26 VVV - Racing Club Heemstede 3-4
 - 1978-05-06 VVV - Ferencváros 4-3
-- 1978-05-13 VVV - Foggia 2-2
 - 1978-05-16 Olympique Lyon - VVV 1-0
 - 1978-05-20 Foggia - VVV 3-0
-- 1978-05-23 VVV - Olympique Lyon 1-0
 - 1978-05-28 Ferencváros - VVV 2-1
 
 ## Spelers zonder positie (70)
@@ -332,13 +330,13 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (241)
+## Bronnen die afwijken van de site (215)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
 - Ajax - VVV: Krantenknipsel met elftalfoto (krant en datum onbekend, terugblik; foto Nationaal Persbureau): noemt 'Antoon van der Hurk' (site: Ton van den Hurk)
 - VVV - FC Den Bosch: Wikipedia – VVV-Venlo in het seizoen 1954/55: 4.700 toeschouwers (site: 5.000)
-- Xerxes - VVV: Wikipedia – VVV-Venlo in het seizoen 1954/55: doelpunten Xerxes: Verhoeven, Middeldorp (site: Verhoeven, Van Bommel); 1.800 toeschouwers (site: 2.500)
+- Xerxes - VVV: Wikipedia – VVV-Venlo in het seizoen 1954/55: doelpunt Middeldorp in minuut 74 (site: 70); 1.800 toeschouwers (site: 2.500)
 - VVV - AGOVV Apeldoorn: Wikipedia – VVV-Venlo in het seizoen 1954/55: 8.000 toeschouwers (site: 9.000)
 - VVV - RBC Roosendaal: Wikipedia – VVV-Venlo in het seizoen 1954/55: 5.500 toeschouwers (site: 5.000)
 - VVV - SC Amersfoort: Wikipedia – VVV-Venlo in het seizoen 1954/55: 8.200 toeschouwers (site: 8.000)
@@ -355,15 +353,10 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - De Graafschap - VVV: Wikipedia – VVV-Venlo in het seizoen 1954/55: 11.000 toeschouwers (site: 12.000); scheidsrechter Kiewiet (site: Keeweek (Winschoten))
 - FC Eindhoven - VVV: Wikipedia – VVV-Venlo in het seizoen 1954/55: 22.000 toeschouwers (site: 25.000)
 - VVV - FC Eindhoven: Wikipedia – VVV-Venlo in het seizoen 1954/55: doelpunt Akkermans in minuut 25 (site: 29); doelpunt Akkermans in minuut 20 (site: 84); 1.200 toeschouwers (site: 1.000)
-- DWS - VVV: Wikipedia – Eredivisie 1959/60/Wedstrijden: uitslag 1-1 (site: 1-0)
 - VVV - Feyenoord: Jubileumboek 75 jaar V.V.V. '03 1978: fotobijschrift noemt 1960 ('Cor de Meulemeester kopt VVV naar 1-0 overwinning'); de wedstrijd was op 6 mei 1962
 - VVV - SC Veendam: Wikipedia – Eerste divisie 1962/63/Wedstrijden: 4.000 toeschouwers (site: 4.500)
-- VVV - Elinkwijk: Wikipedia – Eerste divisie 1963/64/Wedstrijden: doelpunten VVV: Bennie Slaats, Bennie Slaats, Arie de Oude, Frans Derix, Frans de Bruin (site: Bennie Slaats, Arie de Oude, Frans Derix, Bennie Slaats, Bennie Slaats, Frans de Bruin); doelpunten Elinkwijk: Tonnie Nieuwenhuys (site: Tonnie Nieuwenhuys, Tonnie Nieuwenhuys)
-- De Volewijckers - VVV: Wikipedia – Eerste divisie 1964/65/Wedstrijden: uitslag 1-3 (site: 1-1)
-- Tubantia - VVV: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunten VVV: Frans Derix, Frans Derix (site: Frans Derix, Jean Thans)
 - SC Heerenveen - VVV: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunt Hans Sleven in minuut 20 (site: 22)
 - VVV - SC Gooiland: Wikipedia – Tweede divisie 1966/67/Wedstrijden: 3.500 toeschouwers (site: 4.500)
-- VVV - SC Veendam: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunten VVV: Jean Thans, Boy Nijholt (site: Jean Thans, Boy Nijholt, Jean Thans)
 - VVV - AGOVV Apeldoorn: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunt Jan Klaassens in minuut 86 (site: 84)
 - FC Vlaardingen - VVV: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunt Jan Verbong in minuut 34 (site: 30); doelpunt Ger Robbemond in minuut 78 (site: 76)
 - NOAD - VVV: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunt Frans Derix in minuut 60 (site: 64)
@@ -371,17 +364,21 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - Zwolsche Boys - VVV: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunt Sietze de Vries in minuut 61 (site: 68)
 - VVV - Hermes DVS: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunt Frans Derix in minuut 27 (site: 24)
 - VVV - Limburgia: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunt Anton Dormans in minuut 75 (site: 80)
-- VVV - Haarlem: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunten Haarlem: Wietze Couperus, Piet Hoeben, Piet Hoeben, Jan van 't Hek (site: Doby Peters, Piet Hoeben, Piet Hoeben, Jan van 't Hek)
 - VVV - ZFC: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunt Jan Klaassens in minuut 7 (site: 10); doelpunt Boy Nijholt in minuut 64 (site: 75)
-- VVV - Tubantia: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunten VVV: Frans Derix, Frans Derix, Hans Sleven, Jean Thans (site: Frans Derix, Hans Sleven, Jean Thans, Frans Derix, Frans Derix)
 - Limburgia - VVV: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunt Piet Hermans in minuut 81 (site: 85)
 - Hermes DVS - VVV: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunt Jan Verbong in minuut 10 (site: 6); doelpunt Jaap van de Griend in minuut 15 (site: 12)
 - VVV - Roda JC Kerkrade: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunt Horst Gnielka in minuut 28 (site: 30)
 - VVV - SC Amersfoort: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunt Frans Derix in minuut 49 (site: 47); doelpunt Sef Horsels in minuut 53 (site: 50); doelpunt Ab Ruitenbeek in minuut 12 (site: 15); doelpunt Dick Hollander in minuut 41 (site: 85)
 - VVV - Excelsior: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunt André Orval in minuut 10 (site: 15); doelpunt Hans Bassant in minuut 12 (site: 17)
+- Racing Club Heemstede - VVV: Limburgsch Dagblad 1968-06-24: 1-1 van Derix kort voor rust (site: 32e minuut)
+- Racing Club Heemstede - VVV: Algemeen Dagblad 1968-06-24: 1-1 van Derix drie minuten voor rust (site: 32e minuut); 1-2 van Verbong tien minuten na rust (site: 57e)
+- VVV - Racing Club Heemstede: Limburgsch Dagblad 1968-06-27: 3-2 van Burhenne in de 18e minuut na rust (site: 57e); 2-2 door Horsels, die een schot van De Goede van richting veranderde (site: De Goede)
 - Limburgia - VVV: Wikipedia – Tweede divisie 1968/69/Wedstrijden: 4.000 toeschouwers (site: 3.500)
 - SC Drente - VVV: Wikipedia – Tweede divisie 1968/69/Wedstrijden: 2.500 toeschouwers (site: 4.500)
 - VVV - PEC Zwolle: Wikipedia – Tweede divisie 1968/69/Wedstrijden: doelpunten PEC Zwolle: Theo Kok, Jan Fiechter, Benny Carelsz (site: Theo Kok, Jan Fiechter, Puck van der Horst)
+- VVV - PEC Zwolle: De Volkskrant 1968-10-14: 4-3 van Carelsz (site: Van der Horst)
+- VVV - PEC Zwolle: Het Parool 1968-10-14: 4-3 van Carelsz (site: Van der Horst)
+- VVV - PEC Zwolle: Limburgsch Dagblad 1968-10-14: 4-3 van Carelsz (site: Van der Horst)
 - NOAD - VVV: Wikipedia – Tweede divisie 1968/69/Wedstrijden: 1.200 toeschouwers (site: 1.000)
 - FC Vlaardingen - VVV: Wikipedia – Tweede divisie 1968/69/Wedstrijden: 1.500 toeschouwers (site: 3.000)
 - Zwolsche Boys - VVV: Wikipedia – Tweede divisie 1968/69/Wedstrijden: 2.000 toeschouwers (site: 1.800)
@@ -393,7 +390,6 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - ZFC: Wikipedia – Tweede divisie 1968/69/Wedstrijden: scheidsrechter Bernard Verbeek (site: Joop Vervoort)
 - AGOVV Apeldoorn - VVV: Wikipedia – Tweede divisie 1968/69/Wedstrijden: 500 toeschouwers (site: 400)
 - RBC Roosendaal - VVV: Wikipedia – Tweede divisie 1969/70/Wedstrijden: doelpunt Frie Nouwens in minuut 52 (site: 50); 3.000 toeschouwers (site: 2.500)
-- Hermes DVS - VVV: Wikipedia – Tweede divisie 1969/70/Wedstrijden: doelpunten Hermes DVS: Wim Klein, Cees van Kooten (site: Ger Bakkes, Cees van Kooten)
 - VVV - Roda JC Kerkrade: Wikipedia – Tweede divisie 1969/70/Wedstrijden: doelpunt Ves Jacobs in minuut 78 (site: 76); 3.000 toeschouwers (site: 2.500)
 - VVV - PEC Zwolle: Wikipedia – Tweede divisie 1969/70/Wedstrijden: 2.000 toeschouwers (site: 2.500)
 - ZFC - VVV: Wikipedia – Tweede divisie 1969/70/Wedstrijden: 500 toeschouwers (site: 1.000)
@@ -431,10 +427,6 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - SC Heerenveen - VVV: Wikipedia – Eerste divisie 1971/72/Wedstrijden: 5.000 toeschouwers (site: 4.000)
 - VVV - De Volewijckers: Wikipedia – Eerste divisie 1971/72/Wedstrijden: 1.200 toeschouwers (site: 1.500)
 - De Graafschap - VVV: Wikipedia – Eerste divisie 1971/72/Wedstrijden: 1.500 toeschouwers (site: 3.000)
-- FC Den Bosch - VVV: Wikipedia – kruistabel 1973/74: uitslag 2-1 (site: 1-1)
-- FC Vlaardingen - VVV: Wikipedia – kruistabel 1973/74: uitslag 1-2 (site: 1-1)
-- FC Vlaardingen - VVV: Wikipedia – kruistabel 1974/75: uitslag 2-4 (site: 0-3)
-- Heracles Almelo - VVV: Wikipedia – kruistabel 1974/75: uitslag 1-1 (site: 3-2)
 - VVV - PEC Zwolle: Wikipedia – Eerste divisie 1975/76/Wedstrijden: 8.600 toeschouwers (site: 7.800)
 - Fortuna Sittard - VVV: Wikipedia – Eerste divisie 1975/76 (nacompetitie)/Wedstrijden: 14.000 toeschouwers (site: 15.000)
 - Vitesse - VVV: Wikipedia – Eerste divisie 1975/76 (nacompetitie)/Wedstrijden: 13.000 toeschouwers (site: 12.000)
@@ -443,17 +435,14 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - FC Barcelona: Krantenknipsel met opstellingen (krant onbekend): 0-1 van Cruijff in de 8e minuut (site: 6e); 1-2 van Hermans in de 60e minuut (site: 59e); 18.000 toeschouwers (site: 20.000)
 - VVV - Feyenoord: Wikipedia – Eredivisie 1976/77/Wedstrijden: 22.000 toeschouwers (site: 24.000)
 - FC Amsterdam - VVV: Wikipedia – Eredivisie 1976/77/Wedstrijden: 4.000 toeschouwers (site: 5.000)
-- VVV - SVV: Wikipedia – Eerste divisie 1979/80/Wedstrijden: uitslag 1-0 (site: 2-0)
-- FC Vlaardingen - VVV: Wikipedia – Eerste divisie 1980/81/Wedstrijden: uitslag 0-0 (site: 0-2)
+- VVV - Ferencváros: Het Vrije Volk 1978-05-08: 2-1 in de 50e, 4-1 in de 65e en 4-2 in de 73e minuut (site: 49e, 66e en 74e, zoals Limburgsch Dagblad)
+- VVV - Foggia: Nieuwsblad van het Noorden 1978-05-16: 2-0 in de 52e, 2-1 in de 58e en 2-2 in de 65e minuut (site: 47e, 78e en 80e); 3.000 toeschouwers (site: 3.300, zoals Limburgsch Dagblad)
+- VVV - Olympique Lyon: Limburgsch Dagblad 1978-05-24: 2.500 toeschouwers (site: 2.534)
 - FC Amsterdam - VVV: Wikipedia – Eerste divisie 1980/81/Wedstrijden: doelpunt Fred Bischot in minuut 6 (site: 23)
-- SC Amersfoort - VVV: Wikipedia – Eerste divisie 1980/81/Wedstrijden: uitslag 3-1 (site: 1-4)
 - VVV - Excelsior: Wikipedia – Eerste divisie 1981/82/Wedstrijden: 5.200 toeschouwers (site: 5.100)
-- Fortuna Sittard - VVV: Wikipedia – Eerste divisie 1981/82/Wedstrijden: doelpunten VVV: Ger van Rosmalen, Willy Bothmer, Willy Bothmer (site: Ger van Rosmalen, Willy Bothmer, Mario Verlijsdonk); doelpunt Mario Eleveld in minuut 59 (site: 86); doelpunt Theo van Well in minuut 88 (site: 90); 8.000 toeschouwers (site: 9.000)
-- VVV - SC Amersfoort: Wikipedia – Eerste divisie 1981/82/Wedstrijden: doelpunten SC Amersfoort: Piet Struik (site: Peter Visee); 6.500 toeschouwers (site: 5.500)
 - FC Wageningen - VVV: Wikipedia – Eerste divisie 1981/82/Wedstrijden: 3.500 toeschouwers (site: 2.500)
 - VVV - Heracles Almelo: Wikipedia – Eerste divisie 1981/82/Wedstrijden: doelpunt Mario Verlijsdonk in minuut 17 (site: 28); 3.700 toeschouwers (site: 4.100)
 - SC Cambuur - VVV: Wikipedia – Eerste divisie 1981/82/Wedstrijden: 6.100 toeschouwers (site: 6.000)
-- VVV - FC Amsterdam: Wikipedia – Eerste divisie 1981/82/Wedstrijden: doelpunten FC Amsterdam: Marcel Hartman Kok, Siegfried Roosblad (site: Jan Royé Jr., Jan Royé Jr.); 3.700 toeschouwers (site: 4.100)
 - VVV - FC Eindhoven: Wikipedia – Eerste divisie 1981/82/Wedstrijden: 3.900 toeschouwers (site: 4.000)
 - SC Veendam - VVV: Wikipedia – Eerste divisie 1981/82/Wedstrijden: doelpunt John Taihuttu in minuut 67 (site: 62); doelpunt John Taihuttu in minuut 88 (site: 75); doelpunt Rudy Metz in minuut 55 (site: 57); 4.000 toeschouwers (site: 3.000)
 - VVV - SVV: Wikipedia – Eerste divisie 1981/82/Wedstrijden: 5.100 toeschouwers (site: 4.600)
@@ -479,12 +468,10 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - MVV Maastricht - VVV: Wikipedia – Eerste divisie 1982/83 (nacompetitie)/Wedstrijden: 7.500 toeschouwers (site: 7.000)
 - SC Cambuur - VVV: Wikipedia – Eerste divisie 1982/83 (nacompetitie)/Wedstrijden: 7.500 toeschouwers (site: 7.000)
 - FC Den Bosch - VVV: Limburgsch Dagblad 1983-06-06: wissel De Renett – Nijssen in de 70e minuut (site: 74e); bijna 10.000 toeschouwers (site: 9.500)
-- FC Den Bosch - VVV: RSSSF (nacompetitie 1982/83): uitslag 0-2 (site en kranten: 1-2)
 - FC Den Bosch - VVV: nl.wikipedia – Eerste divisie 1982/83: VVV 4-8 in de eindstand van de nacompetitie (kranten: 4-9)
 - De Graafschap - VVV: Wikipedia – Eerste divisie 1983/84 (nacompetitie)/Wedstrijden: 5.000 toeschouwers (site: 6.000)
 - VVV - NEC: Wikipedia – Eerste divisie 1983/84 (nacompetitie)/Wedstrijden: doelpunt Remy Reijnierse in minuut 69 (site: 71)
 - NEC - VVV: Wikipedia – Eerste divisie 1983/84 (nacompetitie)/Wedstrijden: 4.000 toeschouwers (site: 3.000)
-- NAC Breda - VVV: Wikipedia – Eerste divisie 1983/84 (nacompetitie)/Wedstrijden: uitslag 5-2 (site: 5-0)
 - PEC Zwolle - VVV: Wikipedia – Eredivisie 1986/87/Wedstrijden: 3.800 toeschouwers (site: 3.400)
 - FC Twente - VVV: Limburgsch Dagblad 1987-06-29: wissel Coort–De Krijger in de 55e minuut (site: 62e)
 - FC Twente - VVV: Algemeen Dagblad 1987-06-29: 0-1 en 1-1 in de 48e en 60e minuut (site: 49e en 61e); wissel Coort–De Krijger in de 58e minuut (site: 62e)
@@ -495,13 +482,9 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - FC Dordrecht - VVV: Wikipedia – Eerste divisie 1990/91 (nacompetitie)/Wedstrijden: doelpunt Maurice Graef in minuut 70 (site: 68); 3.500 toeschouwers (site: 2.600)
 - VVV - Feyenoord: Wikipedia – Eredivisie 1993/94/Wedstrijden: doelpunt Mike Obiku in minuut 62 (site: 67)
 - NEC - VVV: Wikipedia – Eerste divisie 1993/94 (nacompetitie)/Wedstrijden: doelpunt Hans Vincent in minuut 58 (site: 61)
-- VVV - Go Ahead Eagles: Wikipedia – Eerste divisie 1994/95 (nacompetitie)/Wedstrijden: uitslag 1-2 (site: 1-1)
 - Excelsior - VVV: Wikipedia – Eerste divisie 1994/95 (nacompetitie)/Wedstrijden: 2.500 toeschouwers (site: 1.200)
-- VVV - AZ: Wikipedia – Eerste divisie 1994/95 (nacompetitie)/Wedstrijden: doelpunten AZ: John Mutsaers, Bernard Aryee, Bernard Aryee, Robert van Dam, Dick Kooijman (site: John Mutsaers, Bernard Ayree, Robert van Dam, Dick Kooijman)
 - Heracles Almelo - VVV: Wikipedia – Eerste divisie 1995/96 (nacompetitie)/Wedstrijden: doelpunt Folkert Velten in minuut 81 (site: 79)
 - Go Ahead Eagles - VVV: Wikipedia – Eerste divisie 1996/97 (nacompetitie)/Wedstrijden: doelpunt Erik Tammer in minuut 49 (site: 51)
-- Go Ahead Eagles - VVV: Wikipedia – kruistabel 1998/99: uitslag 0-0 (site: 2-1)
-- RBC Roosendaal - VVV: Wikipedia – kruistabel 1999/00: uitslag 3-0 (site: 4-2)
 - Excelsior - VVV: Wikipedia – VVV-Venlo in het seizoen 2003/04: 850 toeschouwers (site: 750)
 - Vitesse - VVV: Wikipedia – VVV-Venlo in het seizoen 2003/04: doelpunt Janssen in minuut 35 (site: 42); doelpunt Schaars in minuut 87 (site: 85)
 - Rijnsburgse Boys - VVV: Wikipedia – VVV-Venlo in het seizoen 2004/05: 700 toeschouwers (site: 800)
@@ -533,7 +516,6 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - RKC Waalwijk - VVV: Wikipedia – VVV-Venlo in het seizoen 2012/13: 5.271 toeschouwers (site: 6.000)
 - Go Ahead Eagles - VVV: Wikipedia – VVV-Venlo in het seizoen 2012/13: uitslag 2-2 (site: 4-4); 2.251 toeschouwers (site: 3.000)
 - VVV - Willem II: Wikipedia – VVV-Venlo in het seizoen 2012/13: doelpunt Linssen in minuut 52 (site: 54)
-- VVV - Roda JC Kerkrade: Wikipedia – VVV-Venlo in het seizoen 2012/13: doelpunten Roda JC Kerkrade: Lebedyński, Delorge, Fledderus, Sutchuin (site: Mikołaj Lebedyński, Laurent Delorge, Mark-Jan Fledderus, Arnaud Djoum)
 - NEC - VVV: Wikipedia – Eredivisie 2012/13/Wedstrijden: 12.200 toeschouwers (site: 12.049)
 - VVV - RKC Waalwijk: Wikipedia – Eredivisie 2012/13/Wedstrijden: 5.950 toeschouwers (site: 5.750)
 - VVV - Heracles Almelo: Wikipedia – Eredivisie 2012/13/Wedstrijden: 7.000 toeschouwers (site: 7.100)
@@ -541,20 +523,15 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - FC Den Bosch: Wikipedia – VVV-Venlo in het seizoen 2013/14: 4.300 toeschouwers (site: 3.750)
 - VVV - De Graafschap: Wikipedia – VVV-Venlo in het seizoen 2013/14: doelpunt Parzyszek in minuut 7 (site: 9); doelpunt Parzyszek in minuut 66 (site: 60)
 - VVV - Achilles '29: Wikipedia – VVV-Venlo in het seizoen 2013/14: 2.950 toeschouwers (site: 4.100)
-- Telstar - VVV: Wikipedia – VVV-Venlo in het seizoen 2013/14: uitslag 2-1 (site: 3-1); ruststand 3-1 (site: 2-1)
-- VVV - TOP Oss: Wikipedia – VVV-Venlo in het seizoen 2013/14: uitslag 3-0 (site: 3-2)
 - VVV - FC Emmen: Wikipedia – VVV-Venlo in het seizoen 2014/15: doelpunt Bannink in minuut 4 (site: 6)
 - FC Eindhoven - VVV: Wikipedia – VVV-Venlo in het seizoen 2014/15: 2.774 toeschouwers (site: 2.100)
 - Jong PSV - VVV: Wikipedia – VVV-Venlo in het seizoen 2014/15: 555 toeschouwers (site: 250)
 - Jong FC Twente - VVV: Wikipedia – VVV-Venlo in het seizoen 2014/15: 77 toeschouwers (site: 350)
 - De Graafschap - VVV: Wikipedia – VVV-Venlo in het seizoen 2014/15: doelpunten De Graafschap: Van Ewijk (site: Jerry van Wolfgang); scheidsrechter Martens (site: Edwin van de Graaf)
 - RKC Waalwijk - VVV: Wikipedia – VVV-Venlo in het seizoen 2014/15: scheidsrechter Otto (site: Rob Dieperink)
-- Jong PSV - VVV: Wikipedia – VVV-Venlo in het seizoen 2015/16: doelpunten VVV: Nijholt, Opoku, Nijholt, Buwalda, Opoku (site: Gianluca Nijholt, Johnatan Opoku, Augustine Loof, Robin Buwalda, Johnatan Opoku)
-- RKC Waalwijk - VVV: Wikipedia – VVV-Venlo in het seizoen 2015/16: doelpunten VVV: Verkoelen (site: Johnatan Opoku)
 - VVV - Achilles '29: Wikipedia – VVV-Venlo in het seizoen 2015/16: doelpunt Seuntjens in minuut 34 (site: 37)
 - KSV Horn - VVV: Wikipedia – VVV-Venlo in het seizoen 2016/17: uitslag 1-21 (site: 1-20)
 - MVV Maastricht - VVV: Wikipedia – VVV-Venlo in het seizoen 2016/17: doelpunt Post in minuut 79 (site: 81)
-- Helmond Sport - VVV: Wikipedia – VVV-Venlo in het seizoen 2016/17: doelpunten Helmond Sport: Ten Den, Zeldenrust (site: Teije ten Den, Furhgill Zeldenrust)
 - Jong PSV - VVV: Wikipedia – VVV-Venlo in het seizoen 2016/17: 950 toeschouwers (site: 750)
 - Excelsior - VVV: Wikipedia – VVV-Venlo in het seizoen 2017/18: 3.704 toeschouwers (site: 4.400)
 - SC Heerenveen - VVV: Wikipedia – VVV-Venlo in het seizoen 2017/18: 18.893 toeschouwers (site: 18.500)
@@ -563,14 +540,9 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - Westlandia - VVV: Wikipedia – VVV-Venlo in het seizoen 2018/19: doelpunt Samuelsen in minuut 25 (site: 27)
 - RKSV Groene Ster - VVV: Wikipedia – VVV-Venlo in het seizoen 2019/20: doelpunt Vluggen in minuut 62 (site: 66)
 - FC Groningen - VVV: Wikipedia – VVV-Venlo in het seizoen 2019/20: 16.374 toeschouwers (site: 16.734)
-- FC Emmen - VVV: Wikipedia – VVV-Venlo in het seizoen 2020/21: doelpunten VVV: Giakoumakis, Giakoumakis, Giakoumakis, Pachonik, Arias (site: Giorgos Giakoumakis, Giorgos Giakoumakis, Giorgos Giakoumakis, Caner Cavlan, Jafar Arias)
 - VVV - Go Ahead Eagles: Wikipedia – VVV-Venlo in het seizoen 2020/21: scheidsrechter Martens (site: Erwin Blank)
 - TOP Oss - VVV: Wikipedia – VVV-Venlo in het seizoen 2021/22: 1.430 toeschouwers (site: 1.576)
-- VVV - FC Den Bosch: Wikipedia – VVV-Venlo in het seizoen 2022/23: doelpunten VVV: Klaasen, De Boer, Venema, Braken (site: Robert Klaasen, Kees de Boer, Kees de Boer, Sven Braken)
-- VVV - FC Eindhoven: Wikipedia – VVV-Venlo in het seizoen 2022/23: doelpunten VVV: Amevor, Venema (site: Soulyman Allouch, Nick Venema)
 - SC Heerenveen - VVV: Wikipedia – VVV-Venlo in het seizoen 2023/24: doelpunt Allouch in minuut 72 (site: 76)
-- FC Eindhoven - VVV: Wikipedia – VVV-Venlo in het seizoen 2023/24: doelpunten VVV: Kaastrup, S. Janssen (site: Magnus Kaastrup, Magnus Kaastrup)
-- TOP Oss - VVV: Wikipedia – VVV-Venlo in het seizoen 2023/24: doelpunten TOP Oss: Allemeersch, Hernández (site: Arthur Allemeersch, Enrico Dueñas)
 - Roda JC Kerkrade - VVV: Wikipedia – VVV-Venlo in het seizoen 2023/24: basis: Wikipedia noemt Verheijen, site Pepijn Doesburg
 - Jong AZ - VVV: Wikipedia – VVV-Venlo in het seizoen 2023/24: 527 toeschouwers (site: 550)
 - Telstar - VVV: Wikipedia – VVV-Venlo in het seizoen 2024/25: 2.626 toeschouwers (site: 2.363)
