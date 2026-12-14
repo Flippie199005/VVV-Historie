@@ -465,6 +465,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     1910-02-13 VV Gladbach (bij de rust gestaakt na een beenbreuk van een VVV-speler); 1910-06-05 Rhenania Krefeld (door Rhenania gestaakt na een geschil); 1910-07-31 Eintracht Gladbach (OCR "B—2");
     1911-08-27 Eintracht Gladbach; 1912-06-02 Borussia Gladbach (VVV won "4-?"); 1913-05-18 Helmond. Aanvullen kan met de bondsbladen of Dave's knipsels.
   - **Eerste wedstrijd op het nieuwe terrein:** VVV–Germania Hilden 9-6-1912 (0-3; NVC 11-6-1912) is wel ingevoerd; de officiële opening was op 21-7-1912 (Ajax).
+- Standen en seizoensoverzicht amateurtijd (14-12-2026, vraag van Dave: geen standen en geen begin in het overzicht):
+  - **Nieuw:** eindstand 1909-10 (1e klasse Limburgsche Voetbalbond, 5 clubs, 8 duels per club) uit het Limburger Koerier van 7-5-1910: MVV 13, Patronaat 10,
+    Concordia 9, VVV 6 (plaats 4 van 5), HBS 2. Klopt met de tussenstanden van 12-4 en 21-4 en met de goaltotalen (95-95). Staat nu in `standen`.
+  - **Wel een bondscompetitie, geen eindstand gevonden:** 1906-07 (Brabantsche Voetbalbond, 2e klasse; VVV kampioen) en 1910-11 (1e klasse LVB, 6 clubs; laatste stand die we hebben is 11-2-1911: Concordia 8 gesp.,
+    VVV 8 gesp. 11 punten). Voor 1910-11 staat VVV zelf op 10 competitieduels, 6-1-3, 30-20, 13 punten; de uitslagen van de andere clubs in maart-mei 1911 ontbreken in Delpher
+    (Limburger Koerier maart-juni 1911 nauwelijks doorzoekbaar). Tip: bondsorgaan of knipsels van Dave.
+  - **Geen competitie, dus geen stand:** 1904-05, 1905-06, 1907-08 en 1908-09 (alleen vriendschappelijke duels en toernooien).
+  - **Oprichtingsseizoen en 1903-04:** VVV is opgericht op 7-2-1903, maar er is geen duel gevonden vóór 14-5-1905. `build_stats.py` maakt seizoenen alleen uit duels, daarom beginnen de seizoenen
+    in `stats.json` pas bij 1904-05. Wil Dave 1902-03 en 1903-04 ook in het overzicht (zonder duels, met tekst), dan is dat een aanpassing van chat C.
 - Bronnen getest 1907-1913:
   - Delpher kranten (KB SRU, DDD_artikel): Nieuwe Venlosche Courant en Limburger Koerier zijn de hoofdbronnen; per week is er één verslag in de NVC (rubriek "Sport" of "Sport en Spel").
     Venloosche Courant alleen 1907-08. Het Venloosch Nieuwsblad bestaat voor deze jaren niet meer in Delpher. Andere kranten (Zuid-Willemsvaart, Peel- en Kempenbode, De Tijd, Het Nieuws van den Dag):
