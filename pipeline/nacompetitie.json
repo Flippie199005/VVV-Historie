@@ -1409,7 +1409,7 @@
   "opzet": "Eén plaats in de 1e klasse Zuid. In groep B speelden de kampioenen van 2e klasse A, B en C, Bleijerheide, Maurits en VVV, heen en terug. Alle drie eindigden op 4 punten; Maurits werd eerste op doelgemiddelde en een beslissingsronde bevestigde dat. Maurits speelde daarna de finale tegen Helmond (de winnaar van groep A met Helmond, Baronie-DNL en Vlissingen, dat hier niet is opgenomen) en promoveerde; VVV bleef in de 2e klasse C.",
   "groepen": [
    {
-    "naam": "Groep B (Maurits, VVV, Bleijerheide)",
+    "naam": "Groep B (mei–juni 1942)",
     "uitslagen": [
      [
       "Maurits",
@@ -1451,7 +1451,7 @@
     ]
    },
    {
-    "naam": "Beslissingsronde groep B",
+    "naam": "Beslissingsronde groep B (juni 1942)",
     "uitslagen": [
      [
       "Maurits",
@@ -1466,7 +1466,8 @@
       0,
       "1942-06-24"
      ]
-    ]
+    ],
+    "finale": true
    },
    {
     "naam": "Finale",
