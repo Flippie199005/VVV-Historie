@@ -3,13 +3,14 @@ name: Archieffoto's ophalen
 # Haalt vrije VVV-foto's uit een archief, zet ze op R2 en beschrijft/koppelt ze in
 # pipeline/beelden/catalogus.json. Vervangt de losse workflows voor het Gemeentearchief Venlo en het
 # Nationaal Archief (samengevoegd 12-12-2026). Scripts: pipeline/gav_fotos.py, pipeline/na_fotos.py.
+# historie-vvv-venlo (14-12-2026): portretten van de oude historiesite (clubarchief), pipeline/historie_portretten.py.
 on:
   workflow_dispatch:
     inputs:
       archief:
         description: "Welk archief"
         type: choice
-        options: [gemeentearchief-venlo, nationaal-archief]
+        options: [gemeentearchief-venlo, nationaal-archief, historie-vvv-venlo]
         default: gemeentearchief-venlo
       droog:
         description: "Alleen tonen, niets opslaan (1 = ja)"
@@ -35,6 +36,7 @@ jobs:
       R2_BUCKET_WEB: ${{ vars.R2_BUCKET_WEB || 'vvv-historie-beelden' }}
       GAV_DROOG: ${{ github.event.inputs.droog }}
       NA_DROOG: ${{ github.event.inputs.droog }}
+      HS_DROOG: ${{ github.event.inputs.droog }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -50,7 +52,11 @@ jobs:
         id: run
         run: |
           pip install -q boto3 pillow pillow-heif
-          if [ "${{ github.event.inputs.archief }}" = "nationaal-archief" ]; then python3 pipeline/na_fotos.py; else python3 pipeline/gav_fotos.py; fi
+          case "${{ github.event.inputs.archief }}" in
+            nationaal-archief)  python3 pipeline/na_fotos.py ;;
+            historie-vvv-venlo) python3 pipeline/historie_portretten.py ;;
+            *)                  python3 pipeline/gav_fotos.py ;;
+          esac
       - name: Opslaan en publiceren
         if: github.event.inputs.droog != '1' && steps.run.outputs.nieuw != '0'
         env:
@@ -59,4 +65,5 @@ jobs:
         run: |
           cd pipeline && python3 build_beelden.py && cd ..
           bash scripts/opslaan.sh "${{ github.event.inputs.archief }}: ${{ steps.run.outputs.nieuw }} foto's toegevoegd en gekoppeld" publiceren \
-            pipeline/beelden/catalogus.json site/beelden.json site/media.json
+            pipeline/beelden/catalogus.json site/beelden.json site/media.json \
+            $( [ -f pipeline/beelden/historie_portretten.json ] && echo pipeline/beelden/historie_portretten.json )

@@ -1306,6 +1306,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## E – Beeldbank
 
 **Af**
+- **Portretten van de oude historiesite** (14-12-2026, verzoek Dave): `pipeline/historie_portretten.py`,
+  workflow "Archieffoto's ophalen" → archief `historie-vvv-venlo`. Leest alle spelers (A–Z) en clubmensen,
+  haalt per persoon het grote portret (anders de thumbnail), zet het op R2 en koppelt het aan een persoon:
+  clubmens via `u`, verder op geboortedatum + naam, of op unieke volledige naam. Niet te koppelen = toch
+  opgeslagen met `te_beschrijven` en vermeld onder "Nog koppelen" in de samenvatting van de run; koppelen via
+  `pipeline/beelden/historie_portretten_koppel.tsv` en de workflow opnieuw draaien. Voortgang in
+  `beelden/historie_portretten.json`; een tweede run doet niets dubbel. Bron/toestemming `VVV-Venlo`. Getest
+  met een nagebootste site; de echte run (eerst met droog = 1) moet nog. Personen die op de historiesite staan
+  maar niet in `data.json` (bijv. Petteri Korkala) verschijnen in "Nog koppelen": zie *Klaar voor andere chat*.
 - 1414 beelden in `pipeline/beelden/catalogus.json`, waarvan 410 video's. Geen records meer met
   `te_beschrijven`.
 - Beeldbank op Cloudflare R2 met een inbox, logo's per periode (`clublogos.json`) en de inventaris
@@ -1377,6 +1386,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
+- **C:** in `.github/workflows/archieffotos.yml` is de keuze `historie-vvv-venlo` toegevoegd (draait
+  `pipeline/historie_portretten.py`; slaat ook `pipeline/beelden/historie_portretten.json` op). Graag nakijken.
+- **A:** de lijst "Nog koppelen" van de portrettenrun laat zien welke spelers van de historiesite nog niet in
+  `data.json` staan (eerste voorbeeld: Petteri Korkala, geb. 19-12-1966).
 - **C – koppeltabel, wedstrijd-ID's:** de beeldbank koppelt aan wedstrijden met de ID "datum" of
   "datum-2", afgeleid uit de **volgorde** van `data.json` → `matches` (`build_beelden.py`,
   `wedstrijd_ids`). Voegt A of B een duel toe op een dag waarop al een duel staat, en komt dat eerder in de

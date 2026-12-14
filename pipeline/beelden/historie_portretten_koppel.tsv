@@ -1,0 +1,4 @@
+# Handmatige koppeling voor pipeline/historie_portretten.py (portretten van de oude historiesite).
+# Per regel: <sleutel><TAB><persoons-id uit personen_ids.tsv>   of   <sleutel><TAB>-   = overslaan (geen VVV-persoon).
+# De sleutel staat in de lijst "Nog koppelen" in de samenvatting van de workflow-run, bijv.:
+# spelers/Korkala/Petteri/19-12-1966	petteri-korkala

@@ -129,6 +129,7 @@ Schrijfwijze van `bron`: herkomst zonder persoonlijke namen of bestandsnamen (AF
 | VVV-Venlo | `VVV-Venlo` | toestemming VVV-Venlo | ja |
 | Voetbal International | `Voetbal International` | toestemming Voetbal International | ja |
 | Jubileumboek | `75 jaar V.V.V. '03 (jubileumboek, 1978)` | goedgekeurd door VVV '03 (11-12-2026) | ja |
+| Oude historiesite (clubarchief) | `VVV-Venlo` | `VVV-Venlo` | ja (portretten via `pipeline/historie_portretten.py`) |
 | Krantenfoto via Delpher | `Dagblad voor Noord-Limburg 1955-12-05 (via Delpher)` + `bron_url` | toestemming via Delpher (KB), 11-12-2026 | ja |
 | Gemeentearchief Venlo | `Gemeentearchief Venlo, …` + `gav_url` | niet-commercieel met bronvermelding | ja |
 | Nationaal Archief (Anefo) | `Nationaal Archief …` + `na_url` | CC0 | ja |
@@ -169,3 +170,12 @@ weghalen en `cd pipeline && python3 build_beelden.py` draaien. Geen FOUT? Commit
 
 Personen op een foto alleen koppelen als een bijschrift, poster of tweede bron ze noemt.
 Herkennen op het oog is niet genoeg; zet een vermoeden hooguit in het bijschrift.
+
+## Portretten van de oude historiesite
+`pipeline/historie_portretten.py` (workflow "Archieffoto's ophalen", archief `historie-vvv-venlo`) zet de
+portretten van spelers en clubmensen van de oude historiesite op R2 en koppelt ze aan de persoon: clubmensen via
+hun oude adres (`u` in `data.json`), anders op geboortedatum + naam of op een unieke volledige naam. Wat niet te
+koppelen is, krijgt `status: te_beschrijven` en staat onder "Nog koppelen" in de samenvatting van de run; vul
+dan `pipeline/beelden/historie_portretten_koppel.tsv` aan (`<sleutel><TAB><persoons-id>`, of `-` = overslaan) en
+draai de workflow opnieuw. Eerst draaien met droog = 1: dan zie je alleen wat er zou gebeuren. De voortgang staat
+in `pipeline/beelden/historie_portretten.json` (niet gepubliceerd); er komt geen link naar de oude site in de beeldbank.
