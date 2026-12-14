@@ -1525,14 +1525,17 @@ for _s, _nc in sorted(_NC.items()):
     _pm = [m for m in _d['matches'] if m.get('c') == 'P' and (m.get('s') or _seiz(m['d'])) == _s]
     _groepen = []
     for _g in _nc['groepen']:
-        _u = [[_nm(a), _nm(b), x, y] for a, b, x, y in _g['uitslagen']]
+        _u = [[_nm(u[0]), _nm(u[1]), u[2], u[3]] for u in _g['uitslagen']]   # optioneel 5e element: datum (chat C, 14-12-2026)
         _ids = []
-        for a, b, x, y in _g['uitslagen']:
+        for a, b, x, y, *_dat in _g['uitslagen']:
             if 'VVV' not in (a, b): continue
             _h = a == 'VVV'; _o = clubnaam(b if _h else a, _s)
             _gf, _ga = (x, y) if _h else (y, x)
             _m = [m for m in _pm if bool(m.get('h')) == _h and clubnaam(m['o'], _s) == _o]
-            if len(_m) != 1: _ncfout.append(f'{_s}: geen eigen duel voor {a}-{b}'); continue
+            if _dat: _m = [m for m in _m if m['d'] == _dat[0]]          # datum kiest bij meer treffers
+            if len(_m) != 1:
+                _ncfout.append(f'{_s}: geen eigen duel voor {a}-{b}' if not _m else
+                               f'{_s}: meer eigen duels voor {a}-{b} ({", ".join(m["d"] for m in _m)}); geef de datum als 5e element'); continue
             _m = _m[0]; _ids.append(_m['d'])
             if (_m['gf'], _m['ga']) != (_gf, _ga): _ncfout.append(f"{_s} {_m['d']}: bron {_gf}-{_ga}, eigen {_m['gf']}-{_m['ga']}")
         _gr = {'naam': _g['naam'], 'uitslagen': _u, 'wedstrijden': sorted(_ids)}

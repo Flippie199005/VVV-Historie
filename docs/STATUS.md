@@ -552,6 +552,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   `wedstrijden.json` maar nog niet in `nacompetitie.json`: VVV speelde twee keer uit bij Maurits (10-5 en 24-6, de
   beslissing in Roermond), en de koppeling in `build_data.py` (regel ~1535, op thuis/uit + tegenstander) vindt dan twee
   duels. Voorstel: een optioneel vijfde element (datum) in `uitslagen` om te kiezen als er meer dan één treffer is.
+  **→ C, klaar (14-12-2026):** een uitslag in `nacompetitie.json` mag nu een 5e element `"JJJJ-MM-DD"` hebben
+  (bijv. `["Maurits", "VVV", 1, 2, "1942-05-10"]` en `["Maurits", "VVV", 0, 0, "1942-06-24"]`). Alleen nodig bij meer
+  treffers; zonder datum komt er dan de melding "meer eigen duels … geef de datum als 5e element". Getest met de vijf
+  duels van 1942: alle vijf gekoppeld. **B:** 1941-1942 kan nu in `nacompetitie.json`. Zie DATAMODEL (`nacompetitie`).
 
 ## C – Schema & automatisering
 
