@@ -460,6 +460,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - `check.py` 0 fouten, `node test.js` zonder fouten. `test_claude.js` geeft 258/260: twee vaste verwachtingen kloppen niet meer
     door de nieuwe data (zie *Klaar voor andere chat*, D). Per speler is `totaal` = `betaald` + `amateur` (759 spelers, geen
     afwijkingen).
+  - **Valse verlenging (14-12-2026, melding Dave):** bij VVV–Alemannia (24-8-1913) kreeg v. Dijck 120 minuten, omdat de notitie
+    een verlenging in een ander toernooiduel noemt. Ook "K.N.V.B." in een notitie telde als "n.v.". `verlenging: 0` gezet bij
+    24-8-1913, 26-5-1927, 21-8-1937 en 12-9-1937; nu overal 90 minuten. Oorzaak gemeld bij C.
   - **Besluiten Dave (14-12-2026), verwerkt:**
     - De doelman Weber van 1937 is dezelfde als Weber uit 1935-36 (`weber`). Hij staat nu in `spelers` bij Juliana (27-6),
       Theole (4-7) en PSV (15-8-1937) en niet meer in `genoemd`.
@@ -888,6 +891,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **A, `een_bron` (aanvulling op het bestaande punt):** PSV–VVV (21-8-1937) en VVV–Picus (29-5-1938) hebben in de brondata
   `een_bron: true`, maar elk meer bronregels (datum of aankondiging uit een andere krant). Daardoor krijgen ze op de site geen
   markering. VVV–Tegelen (26-5-1938) heeft hetzelfde: aankondiging plus verslag.
+
+- **C, `build_stats.py` → `speelminuten` (14-12-2026, melding Dave):** de terugval "verlenging = 30 als de notitie
+  'verlenging'/'n.v.' noemt" geeft valse verlengingen. `n\.v\.` (hoofdletterongevoelig) vindt ook "K.N.V.B.", en "verlenging"
+  vindt ook een verlenging in een ander duel van hetzelfde toernooi. Zo kreeg v. Dijck bij VVV–Alemannia (24-8-1913) 120 minuten.
+  B heeft bij de vier getroffen amateurduels `verlenging: 0` gezet (24-8-1913, 26-5-1927, 21-8-1937, 12-9-1937). Voorstel: `n.v.`
+  alleen als los woord tellen (niet hoofdletterongevoelig), of alleen het veld `verlenging` en de minuten gebruiken.
 
 ## C – Schema & automatisering
 
