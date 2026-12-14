@@ -1,9 +1,10 @@
 # Bijwerken na een VVV-wedstrijd
 
 **Normaal gaat dit automatisch** (besluit Dave 12-12-2026): `wedstrijd-invoeren.yml` voert het duel
-**een uur na afloop** in (besluit Dave 14-12-2026; afloop = aanvang + 115 minuten). De aanvangstijden haalt
-`scripts/aftrap_ophalen.py` elke ochtend bij ESPN (naar `pipeline/aftrap.json`, daarna in `data.json` → `fixtures[].t`);
-een tijd in `pipeline/fx_override.txt` wint. Elk kwartier 's middags en 's avonds kijkt een kleine poort-job (alleen
+**een uur na afloop** in (besluit Dave 14-12-2026; afloop = aanvang + 115 minuten). De aanvangstijden staan in
+`pipeline/aftraptijden.json` (chat A, twee bronnen per tijd); `scripts/aftrap_ophalen.py` haalt elke ochtend bij ESPN de
+tijden van komende duels die daar nog niet in staan (naar `pipeline/aftrap.json`; bij een verschil volgt een melding in de
+bouw); alles komt in `data.json` → `fixtures[].t`. Een tijd in `pipeline/fx_override.txt` wint van beide. Elk kwartier 's middags en 's avonds kijkt een kleine poort-job (alleen
 `data.json` en `pipeline/aftrap.py`) of een duel aan de beurt is; alleen dan draait de invoer. Niet klaar (ESPN meldt het
 duel nog niet als afgelopen, of het clubverslag staat er nog niet)? Dan volgt elk kwartier een nieuwe poging tot 6 uur na de
 invoertijd, daarna nog drie keer per dag, tot 7 dagen na de speeldatum; daarna geldt het duel als verplaatst of afgelast

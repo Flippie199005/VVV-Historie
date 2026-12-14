@@ -76,7 +76,8 @@ def lidwoord(prijs):
 def speelminuten(m):
     """Speelminuten per lu-regel: speelduur = veld duur (standaard 90) + verlenging (veld verlenging, of 30 bij
     notitie 'verlenging'/'n.v.' of een wisselminuut na de reguliere tijd + 5). Basis vanaf 0, invaller vanaf zijn minuut,
-    eruit bij U<minuut>. Onbekend (None) als een minuut ontbreekt of als iemand zonder wissel rood kreeg."""
+    eruit bij U<minuut>. Iemand die rood kreeg (of een tweede gele) zonder gewisseld te worden, ging eruit op de minuut van die
+    kaart (`cd`: k 'r' of 'yr', v 1, i = speler). Onbekend (None) als een minuut ontbreekt, ook als die kaartminuut ontbreekt."""
     lu = m.get('lu') or []
     def num(t, k):
         r = re.search(k + r'\s*\*?(\d+)', t)
@@ -94,12 +95,21 @@ def speelminuten(m):
             r = re.match(r'\s*(\d+)', str(e.get('m') or ''))
             if r and duur + 5 < int(r.group(1)) <= duur + 35: verl = 30
     L = duur + int(verl)
+
+    def kaartminuut(speler):
+        """Minuut van de rode kaart (of tweede gele) van deze speler uit cd; blessuretijd '90+2' telt als 92. None als die ontbreekt."""
+        for c in m.get('cd') or []:
+            if c.get('v') == 1 and c.get('i') == speler and c.get('k') in ('r', 'yr'):
+                r = re.match(r'\s*(\d+)(?:\s*\+\s*(\d+))?', str(c.get('m') or ''))
+                if r: return int(r.group(1)) + int(r.group(2) or 0)
+        return None
     out = []
     for l in lu:
         t = code(l); basis = (l[1] if len(l) > 1 else 0) == 1; uit = 'U' in t
         st = 0 if basis else num(t, 'I'); en = num(t, 'U') if uit else L
         geel = l[3] if len(l) > 3 else 0; rood = l[4] if len(l) > 4 else 0
-        if st is None or en is None or (not uit and (rood > 0 or geel >= 2)): out.append(None)
+        if not uit and (rood > 0 or geel >= 2): en = kaartminuut(l[0])      # eruit gestuurd: speeltijd tot de kaart
+        if st is None or en is None: out.append(None)
         else: out.append(max(0, min(en, L) - min(st, L)))
     return out
 

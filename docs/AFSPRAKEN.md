@@ -30,7 +30,7 @@ pipeline/                    bronbestanden en bouwscripts (data)
   wedstrijd_bronnen.json     bronnen per wedstrijd: wat elke bron bevestigt en waar ze afwijkt
   personen_ids.tsv           vaste persoons-ID's: alleen aanvullen, nooit wijzigen
   wedstrijd_ids.json         vaste wedstrijd-ID's op dagen met meer dan één duel: alleen aanvullen (door de bouw)
-  aftrap.json                aanvangstijden van komende duels (ESPN, door scripts/aftrap_ophalen.py; niet met de hand)
+  aftrap.json                aanvangstijden van komende duels die aftraptijden.json nog mist (ESPN, door scripts/aftrap_ophalen.py; niet met de hand)
   beelden/catalogus.json     de beeldbank (records, koppelingen)
   beheer/wijzigingen.json    wachtrij uit het beheerscherm
 site/                        wat gepubliceerd wordt
@@ -227,8 +227,8 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
   (één bron, verschil tussen bronnen), vult Dave of een datachat aan via het beheerscherm of
   [`UPDATE.md`](UPDATE.md) (handmatige terugvaloptie). Er komt geen tweede route bij.
   **Moment van invoer** (besluit Dave 14-12-2026): een uur na afloop van het duel. Afloop = aanvang
-  + 115 minuten; de aanvangstijden komen uit ESPN (`pipeline/aftrap.json`, `scripts/aftrap_ophalen.py`)
-  of uit `pipeline/fx_override.txt`. De regels staan op één plek: `pipeline/aftrap.py`.
+  + 115 minuten; de aanvangstijden komen uit `pipeline/fx_override.txt`, `pipeline/aftraptijden.json` (chat A, twee bronnen)
+  of, voor wat daar nog ontbreekt, uit ESPN (`pipeline/aftrap.json`, `scripts/aftrap_ophalen.py`), in die volgorde. De regels staan op één plek: `pipeline/aftrap.py`.
   **Tweede bron** (besluit Dave 14-12-2026, "club tweede en dan wiki aanvulling"): het clubverslag op vvv-venlo.nl/nieuws is de
   tweede bron bij de eerste invoer (sneller dan Wikipedia); Wikipedia vult daarna aan (`wedstrijd_invoeren.aanvulling`).
 

@@ -64,7 +64,50 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     bij 2-0 voor VVV gestaakt (datum nog onbekend; staat in de notitie);
   - nieuwe spelers: Delsing, Paes, Spreeuwenberg, Klarenbeek, Vallen, Ramaekers, Mansvelders.
 
+- **Profseizoenen 1955-56 t/m 1964-65: volledigheidscontrole (14-12-2026, opdracht Dave).** Alle officiële duels
+  zijn compleet: de competitiedelen kloppen met de stand van elk seizoen (34 of 30 duels), de beker- en
+  Intertoto-duels (1956-57 t/m 1965-66) met voetbalarchieven.nl en RSSSF (in 1955-56 en 1959-60 was er geen
+  beker). Voor de oefenduels zijn de Delpher-kranten doorzocht (Dagblad voor Noord-Limburg tot dec 1960, daarna De
+  nieuwe Limburger/Limburgsch dagblad, plus landelijke kranten). Nieuw in `pipeline/oefen_kranten.json`
+  (toegepast in `build_data.py`; geen nieuw veld in `data.json`, `DATAMODEL.md` bij `bronnenlijst` aangevuld):
+  - **1955-56:** Duisburger SpV – VVV 4-3 (10-5-1956, rust 2-0, 2.000 toeschouwers; 5 kranten).
+  - **1956-57:** Vitesse – VVV 4-0 (26-8-1956, rust 2-0, ca. 10.000; 2 kranten + aankondiging); het
+    **afgebroken competitieduel VVV – SC Enschede op 18-11-1956** (mist, gestaakt bij 1-3, 15.000 toeschouwers,
+    scheidsrechter Bronkhorst; 4 kranten) als type `X` (telt niet mee; het herspeelde duel van 26-12 staat al
+    als competitie); Marburg – VVV 1-1 (12-5-1957; 5 kranten).
+  - **1960-61:** VfB Wissen – VVV 3-2 (30-7-1960) en Sportfreunde Siegen – VVV 7-3 (31-7-1960); beide uit het ANP-bericht
+    in drie kranten + aankondiging van de tocht.
+  - **1962-63:** FC Bad Neuenahr – VVV 4-1 (4-8-1962, rust 1-1) en Rot-Weiss Essen – VVV 8-4 (12-8-1962, rust 4-1).
+  - **Datums/plaatsen rechtgezet** (clubarchief-datum afwijkend; krant is leidend, met `beoordeling` bij de bron):
+    Helmondia (30-6 → **29-6-1957**, in Venray, ca. 3.000), SV Blerick (14-8 → **9-8-1958**, in Blerick), combinatie
+    Venray–Wittenhorst (18-3 → **17-3-1959**, ruststand 1-3, ca. 1.000); Feyenoord 15-8-1957 werd in Nijmegen
+    (Goffert) gespeeld, datum klopt.
+  - 1957-58, 1958-59, 1959-60, 1961-62, 1963-64, 1964-65: geen ontbrekende duels gevonden. Selecties van deze
+    seizoenen zijn niet gewijzigd: de nieuwe duels hebben geen opstelling, dus geen nieuwe spelers.
+
+- **Aanvangstijden seizoen 2026-27** (14-12-2026, opdracht Dave). Nieuw bronbestand `pipeline/aftraptijden.json`
+  (sleutel `datum|tegenstander`, per tijd minstens twee bronnen), toegepast in `build_data.py` op `matches` én
+  `fixtures` (veld `t`, bestond al); de bronnen komen in `bronnenlijst` met het veld `aftrap` (`DATAMODEL.md` bijgewerkt).
+  Een tijd die al in de data staat (match_fix, fx_override, beheerscherm) wint; een verschil wordt bij de bouw gemeld,
+  een niet gevonden sleutel (bijv. verplaatst duel) ook, zonder dat de bouw stopt.
+  - **Oefenduels** (7): Gladbach U23 12:00, Bochum U23 16:00, De Treffers 12:00 (eerst 15:00 gepland), OH Leuven U23
+    13:00, Viktoria Köln 14:00, Fortuna Köln 19:00, KAS Eupen 18:00. Bronnen: Wikipedia + FR12 matchcenter / Sports Mole /
+    KAS Eupen.
+  - **Competitie en beker** (20): alle duels t/m Almere City (11-12); Wikipedia + KNVB definitief competitieprogramma,
+    beker (28-10, 20:00) Wikipedia + Pouletips + Sport-Flash, RKC inhaalduel (8-12, 18:45) Wikipedia + Futbol24.
+    Vitesse–VVV (4-12) staat op de geplande 20:00; de ca. 45 minuten vertraging staat al in de notitie.
+  - **Programma** (19 duels vanaf 19-12): Wikipedia + vvv-venlo.nl/wedstrijden + KNVB-programma, alle drie gelijk.
+    Afwijkend van vrijdag 20:00: Jong FC Utrecht za 19-12 16:30, MVV za 17-4 16:30, Helmond Sport za 1-5 16:30,
+    Jong AZ ma 15-3 20:00. `week.json` → `volgende_wedstrijd` heeft nu `t`.
+  - `check.py` 0 fouten; stats ongewijzigd.
+
 **Openstaand**
+  - **2026-27, aanvangstijden:** VVV – Fortuna Sittard (22-9, besloten, Horst) heeft geen tijd: geen enkele bron noemt
+    er een. Wijzigt de KNVB later een tijd in het programma, dan `aftraptijden.json` bijwerken (of `fx_override.txt`).
+  - **2026-27, ontbrekend oefenduel:** Wikipedia noemt VVV – MVV Maastricht 2-0 op ma 23-11-2026 (besloten, Sportpark
+    't Ven, Kelpen-Oler); staat nog niet in de data. Tweede bron zoeken.
+  - **2026-27, thuis/uit:** Viktoria Köln – VVV (21-7, 5-3) staat als uitduel; FR12 noemt VVV als thuisploeg, VI en
+    oddslot Viktoria Köln. Data niet gewijzigd.
   - 1922-23, promotiecompetitie en oefenduels ingevoerd (10-12-2026): RFC Roermond–VVV 2-1
     (29-4), Alliance–VVV 0-3 (21-5, ongeldig verklaard omdat Mansfelders toen geschorst was; VVV
     kwam niet op bij de overspeling op 17-6 en Alliance promoveerde; staat als type X, niet
@@ -109,7 +152,32 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Jubilea, mijlpalen, weetjes, reeksen en minuten verhuizen van `site/index.html` naar de pipeline
   (verzoek 1).
 
+- **Profseizoenen 1955-65, nog uit te zoeken:**
+  - Patro Eisden – VVV 2-0 (oefenduel in België, 24-8-1960, rust 1-0): staat alleen in het Dagblad voor
+    Noord-Limburg van 25-8-1960; nog niet ingevoerd (tweede bron ontbreekt).
+  - VVV – Schaag/Grenzland-Auswahl (14-8-1955): alleen aangekondigd (Sp. VVV '03), uitslag niet gevonden.
+  - Vitesse – VVV (cup, 3e ronde 1961-62): voetbalarchieven.nl zegt 28-4-1962, onze data 29-4-1962 (zelfde
+    uitslag 1-2); derde bron nodig. Ronde-aanduidingen verschillen ook (Roda Sport 29-4-1961 "1e ronde" bij ons,
+    "2e ronde" bij voetbalarchieven.nl).
+  - Helmondia 29-6-1957: het krantenverslag breekt af bij 0-4; de eindstand 1-4 staat alleen in het clubarchief.
+  - De ANP-berichten (Wissen/Siegen, Marburg, Duisburg) zijn geen onafhankelijke verslagen; de aankondigingen
+    in het Dagblad voor Noord-Limburg zijn de tweede bron voor het bestaan van het duel.
+  - Doelpunten met minuut, opstellingen en scheidsrechters ontbreken bij vrijwel alle oefenduels 1955-65:
+    de kranten hebben ze alleen bij Vitesse 1956, Enschede 1956 en Venray 1959 (staan in de `note`).
+  - Voorbereiding 1957-58 t/m 1964-65 is met woordzoekacties gescand (trefwoorden als oefenwedstrijd/
+    vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
+
 **Klaar voor andere chat**
+- **D – afgebroken duel type `X`:** VVV – SC Enschede van 18-11-1956 (`c: "X"`, 1-3 bij staking, 15.000 toeschouwers)
+  staat nu in `data.json` en moet als "niet meegeteld" getoond worden (zoals `TYPENAME`). Graag controleren dat
+  het niet in seizoenstotalen of recordlijsten opduikt. Oefenduels met `plaats` (Venray, Nijmegen, Blerick)
+  hebben `h` 1 of 0 zoals het clubarchief, ook als het duel op neutraal terrein werd gespeeld; de plaats staat
+  in `plaats` en in de `note`.
+- **C – `bronnenlijst`:** oefenduels met `src.b = "delpher"` (nieuw, alleen `pipeline/oefen_kranten.json`) krijgen geen
+  clubarchief-bron; de afleiding staat in `build_data.py` bij de bronnenlijst.
+- **C – `node test.js`:** in een verse clone ontbreekt jsdom; `cd pipeline && npm i` is nodig vóór de test.
+- **C – `base_v1.xlsx`:** `build.py` schrijft het bestand elke keer opnieuw (alleen metadata verandert); dat vervuilt
+  de diff. Overweeg het bestand niet meer te laten wegschrijven als de inhoud gelijk is.
 - **C – nacompetitie 1987 en 1988 (12-12-2026):** `DATAMODEL.md` → `nacompetitie` noemt de seizoenen; 1986-87 en
   1987-88 (UEFA-nacompetitie, geen promotie) horen erbij. In `build_data.py` staat nog
   `'Nacompetitie Europees voetbal': 'E'` (overschreven door `match_fix.json`, kan `'P'` worden) en in `build.py`
@@ -884,6 +952,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   netwerk). **Nog niet live getest**: mijn omgeving komt niet bij vvv-venlo.nl of ESPN; de eerste echte run
   (workflow *Wedstrijd automatisch invoeren*, `datum` + `droog=1`) moet laten zien of de HTML-opbouw van de club-pagina klopt
   (datumregel boven het verslag, `<h1>`, links `/nieuws/<slug>`).
+- **Speelminuten bij rood** (14-12-2026, melding Dave: sterretje bleef staan bij spelers met alleen rode kaarten): een speler die rood
+  (of een tweede gele) kreeg zonder te worden gewisseld, telde als "minuten onbekend", ook als de minuut van de kaart in `cd` stond.
+  `build_stats.speelminuten()` neemt nu de minuut van die kaart (`k` r/yr, `v` 1; blessuretijd 90+2 = 92) als moment van eruit.
+  93 spelers hebben daardoor een volledige minutentelling (geen `*` meer in `site/claude`); `stats.json` is het enige bestand dat
+  verandert. Nog onbekend omdat de kaartminuut in `cd` ontbreekt: Sandro Calabro (FC Twente, 15-12-2007), Roel en Simon Janssen
+  (MVV Maastricht, 13-10-2024) — voor A: kaartminuut aanvullen.
 - **Opruiming** (14-12-2026, opdracht Dave): verwijderd uit `pipeline/`: `build2.py`, `gaps.py`, `extract.py`, `espn_match.py`
   (losse analyse-scripts), `test2.js`, `test_chk.js`, `test_live.js`, `test_upd.js` en `pipeline/test/` (testen van het
   uitgeschakelde `updates.json`), `card_ids.json`, `lu_need.json`, `wf_refetch.json`, `tm.tsv`, `hist_A-D.txt`,
@@ -895,11 +969,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   DATAMODEL; er is niets voor gebouwd.
 
 **Openstaand**
+- **Aanvangstijden, twee mechanismen** (14-12-2026): chat A zette `pipeline/aftraptijden.json` neer (twee bronnen per tijd, ook
+  19-12 = 16:30); dat gaat voor op mijn ESPN-tijden (`aftrap.json`), die alleen gaten vullen en bij een verschil een "let op" in de bouw
+  geven (`build_data.py`, blok "aanvangstijden"). Zo geldt de tweebronnenregel ook voor tijden.
 - **Eerste run van `scripts/aftrap_ophalen.py`** (ESPN-aanvangstijden): ESPN is vanuit de werkruimte van Claude niet
   bereikbaar, dus de verwerking is getest op voorbeeldgegevens (UTC → Nederlandse tijd, placeholdertijden, zomer/winter)
   en de koppeling `aftrap.json` → `data.json` → `week.json` met een proefbestand, maar nog niet op echte ESPN-uitvoer.
   Start de workflow *Wedstrijd automatisch invoeren* één keer met de hand (zonder datum, `droog` = 1 om alleen te zien;
-  daarna zonder). `aftrap.json` moet dan de tijd van 19-12-2026 krijgen; tot dan meldt `check.py` "aanvangstijd onbekend".
+  daarna zonder). `aftrap.json` vult dan de duels die `aftraptijden.json` nog mist (bijv. een nieuwe bekerronde).
 - **Eerste echte run met het clubverslag** (`club()` / `club_parse()`): getest op nagemaakte verslagen in de opmaak van de twee
   verslagen die ik las (Almere 6-2, RKC 0-3), niet op de live pagina (vvv-venlo.nl is vanuit de werkruimte van Claude niet bereikbaar).
   Controleer na het eerstvolgende duel (19-12-2026) in de uitvoer van de workflow of het verslag is gevonden; zo niet, dan valt de

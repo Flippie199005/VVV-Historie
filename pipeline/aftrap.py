@@ -12,8 +12,10 @@ afgelopen meldt en probeert het anders bij de volgende poging opnieuw.
 
 Bron van de aanvangstijd van een komend duel, in volgorde van voorrang:
   1. pipeline/fx_override.txt   (met de hand, bijv. bij een verplaatst duel)
-  2. pipeline/aftrap.json       (scripts/aftrap_ophalen.py, ESPN; sleutel = datum)
-  3. niets bekend               -> STANDAARD_AANVANG
+  2. pipeline/aftraptijden.json (chat A; twee bronnen per tijd; ook voor gespeelde duels)
+  3. pipeline/aftrap.json       (scripts/aftrap_ophalen.py, ESPN, één bron; sleutel = datum; vult alleen gaten, bij verschil een melding)
+  4. niets bekend               -> STANDAARD_AANVANG
+(1-3 worden door build_data.py in data.json gezet; dit bestand leest alleen fixtures[].t uit data.json.)
 
 Draaien als poort in de workflow (vanuit pipeline/ of de hoofdmap):
   python3 pipeline/aftrap.py poort [--nu 2026-12-19T22:55] [--vers]     schrijft ja=0/1 naar $GITHUB_OUTPUT

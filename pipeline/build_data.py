@@ -357,10 +357,7 @@ if os.path.exists('fx_override.txt'):
                 f['d'] = _n; f.pop('af', None)
                 if _t: f['t'] = _t
                 if _note: f['note'] = _note
-# aanvangstijd van komende duels uit ESPN (scripts/aftrap_ophalen.py); een tijd uit fx_override.txt wint
-_AFT = _aftrap.lees_aftrap()
-for f in FX:
-    if not f.get('t') and f['d'] in _AFT: f['t'] = _AFT[f['d']]
+_AFT_ESPN = _aftrap.lees_aftrap()      # aanvangstijden uit ESPN (scripts/aftrap_ophalen.py); toegepast bij 'aanvangstijden' verderop
 FX.sort(key=lambda x: x['d'])
 
 # ---------- friendlies ----------
@@ -373,6 +370,27 @@ for f in fs:
     if f['d'] in OFF and 'Intertoto' in f['note']: continue   # Intertoto 1978 counted as official (type E)
     M.append({'d': f['d'], 's': f['s'], 'c': 'V', 'h': f['h'], 'o': f['o'], 'n': f['n'], 'gf': f['gf'], 'ga': f['ga'],
               'a': None, 'tr': '', 'src': {'m': 'oefen', 'b': f['src']}, 'note': f['note'], 'lu': [], 'ev': None})
+# ---------- krantenverslagen oefenduels 1955-1965 (oefen_kranten.json): ontbrekende duels toevoegen, datums rechtzetten ----------
+# 'toevoegen': duels die niet op de clubsite of in Wikipedia staan, alleen uit Delpher-kranten (minimaal twee kranten);
+# 'corrigeren': oefenduels van de clubsite waarvan de krant een andere datum/plaats/notitie geeft (sleutel 'datum|tegenstander').
+_OK = {}
+if os.path.exists('oefen_kranten.json'):
+    _OK = json.load(open('oefen_kranten.json', encoding='utf-8'))
+    for _w in _OK.get('toevoegen', []):
+        _y, _mo = int(_w['d'][:4]), int(_w['d'][5:7])
+        assert not any(m['d'] == _w['d'] and m['o'] == _w['o'] for m in M), f"oefen_kranten: {_w['d']} {_w['o']} staat al in de data"
+        _r = {'d': _w['d'], 's': f'{_y}-{_y+1}' if _mo >= 7 else f'{_y-1}-{_y}', 'c': _w.get('c', 'V'), 'h': _w['h'], 'o': _w['o'],
+              'n': (f"VVV - {_w['o']}" if _w['h'] else f"{_w['o']} - VVV"), 'gf': _w['gf'], 'ga': _w['ga'],
+              'a': _w.get('a'), 'tr': '', 'src': {'m': 'oefen', 'b': 'delpher'}, 'note': _w.get('note', ''), 'lu': [], 'ev': None}
+        for _k in ('ht', 'rf', 'plaats', 'stadion'):
+            if _w.get(_k): _r[_k] = _w[_k]
+        M.append(_r)
+    for _w in _OK.get('corrigeren', []):
+        _mm = [m for m in M if f"{m['d']}|{m['o']}" == _w['van']]
+        assert len(_mm) == 1, f"oefen_kranten: {_w['van']} niet gevonden"
+        for _k in ('d', 'plaats', 'note', 'stadion', 'a', 'rf', 'ht'):
+            if _w.get(_k): _mm[0][_k] = _w[_k]
+        if _w.get('d'): _mm[0]['s'] = (lambda y, mo: f'{y}-{y+1}' if mo >= 7 else f'{y-1}-{y}')(int(_w['d'][:4]), int(_w['d'][5:7]))
 REN = {'PSV 2': 'Jong PSV', 'Feyenoord 2': 'Jong Feyenoord'}
 for m in M:
     for a_, b_ in REN.items():
@@ -1391,6 +1409,38 @@ for _s0, _t0 in _d['tables'].items(): _punten(_t0['rows'], _s0)
 for _s0, _delen in _d.get('seizoen_delen', {}).items():
     for _dl in _delen:
         if isinstance(_dl.get('stand'), dict): _punten(_dl['stand']['rows'], _s0)
+# ---------- aanvangstijden (pipeline/aftraptijden.json, twee bronnen per tijd) ----------
+# Zet t bij wedstrijden en programmaduels die nog geen t hebben; een andere t (match_fix, fx_override) wint en wordt gemeld.
+# Bronnen komen later in de bronnenlijst met het veld 'aftrap'. Niet gevonden sleutels (bijv. verplaatst duel) geven alleen
+# een melding, zodat de automatische bouw niet stukgaat.
+_AFT, _AFT_BR = {}, {}
+_aft_pad = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'aftraptijden.json')
+if os.path.exists(_aft_pad):
+    _aj = json.load(open(_aft_pad, encoding='utf-8'))
+    _AFT_BR = _aj['bronnen']
+    for _k, _v in _aj['wedstrijden'].items():
+        assert re.match(r'^([01]\d|2[0-3]):[0-5]\d$', _v['t']), f'aftraptijden.json {_k}: tijd {_v["t"]}'
+        assert len(set(_v['bronnen'])) >= 2 and all(b in _AFT_BR for b in _v['bronnen']), f'aftraptijden.json {_k}: minstens twee bekende bronnen nodig'
+        _AFT[_k] = _v
+_aft_gebruikt, _aft_n = set(), 0
+for _x in _d['matches'] + _d['fixtures']:
+    _k = f"{_x['d']}|{_x['o']}"
+    if _k not in _AFT: continue
+    _aft_gebruikt.add(_k)
+    if _x.get('t') and _x['t'] != _AFT[_k]['t']:
+        print(f"  let op: aanvangstijd {_k}: {_x['t']} in de data, {_AFT[_k]['t']} in aftraptijden.json (data blijft)")
+        continue
+    if not _x.get('t'): _x['t'] = _AFT[_k]['t']; _aft_n += 1
+print('aanvangstijden:', _aft_n, 'gezet;', 'niet gevonden:', sorted(set(_AFT) - _aft_gebruikt) or 'geen')
+# ESPN (één bron) vult alleen wat aftraptijden.json (twee bronnen), match_fix en fx_override leeg laten; bij een verschil wint de
+# verificatie en komt er een melding, zodat een verplaatsing (die ESPN eerder weet) niet ongezien blijft: zet die dan in fx_override.txt
+_espn_n = 0
+for _x in _d['fixtures']:
+    _te = _AFT_ESPN.get(_x['d'])
+    if not _te: continue
+    if not _x.get('t'): _x['t'] = _te; _espn_n += 1
+    elif _x['t'] != _te: print(f"  let op: aanvangstijd {_x['d']} {_x['o']}: {_x['t']} in de data, {_te} bij ESPN (data blijft; verplaatst? zet het in fx_override.txt)")
+print('aanvangstijden uit ESPN:', _espn_n, 'gezet')
 # ---------- bronnenlijst per wedstrijd ----------
 # Eén lijst per wedstrijd met welke bron welke gegevens levert: afgeleid uit src (per veld) en bronnen
 # (krantenverslagen), aangevuld met pipeline/wedstrijd_bronnen.json (handmatig, met verschillen per bron).
@@ -1402,6 +1452,9 @@ _VELD = {'m': 'uitslag', 'b': 'uitslag', 'd': 'datum', 'h': 'thuis/uit', 'a': 't
          'rf': 'scheidsrechter', 'ht': 'ruststand', 'pv': 'penalty\'s'}
 _WB = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wedstrijd_bronnen.json'), encoding='utf-8'))
 _wb_gebruikt = set()
+for _w in (_OK.get('toevoegen', []) + _OK.get('corrigeren', [])):   # bronnen van oefen_kranten.json horen bij de wedstrijd (nieuwe datum)
+    if _w.get('bronnen'):
+        _WB.setdefault(_w.get('sleutel') or f"{_w.get('d') or _w['van'].split('|')[0]}|{_w.get('o') or _w['van'].split('|')[1]}", []).extend(_w['bronnen'])
 _AMLINK = {}
 for _w in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'amateur', 'wedstrijden.json'), encoding='utf-8'))['wedstrijden']:
     for _b in _w.get('bronnen', []):
@@ -1459,7 +1512,7 @@ for _m in _d['matches']:
         if _v.startswith('voetbalarchieven'): _voeg(*_BRNAAM['voetbalarchieven'], veld=_veld)
         if _v == 'oefen' and _k == 'm':   # oefenduels: src.b zegt waar de wedstrijd vandaan komt (site of WP)
             _ob = (_m.get('src') or {}).get('b', 'site')
-            _voeg(*_BRNAAM.get(_ob, _BRNAAM['site']), veld='uitslag')
+            if _ob != 'delpher': _voeg(*_BRNAAM.get(_ob, _BRNAAM['site']), veld='uitslag')   # 'delpher': bronnen via oefen_kranten.json
         if re.match(r'(kranten|krant|krantenverslag|Dagblad|Gazet|Krantenknipsel|Limburg)', _v):
             _voeg('Krantenverslagen (Delpher)', 'https://www.delpher.nl', veld=_veld)
         if _v.startswith('nl.wikipedia'): _voeg(*_BRNAAM['WP'], veld=_veld)
@@ -1493,6 +1546,12 @@ for _m in _d['matches']:
         _bl[_nm] = {k: v for k, v in {'naam': _nm, 'link': _link, 'velden': _e.get('velden', []),
                                        'verschillen': _e.get('verschillen'), 'notitie': _e.get('notitie')}.items() if v}
         _wb_gebruikt.add(_sl[0])
+    for _bk in (_AFT.get(f"{_m['d']}|{_m['o']}") or {}).get('bronnen', []):   # bronnen van de aanvangstijd
+        _bn = _AFT_BR[_bk]['naam']
+        if _bn.startswith('Wikipedia') and _bn not in _bl:   # Wikipedia staat er al onder een andere naam
+            _bn = next((k for k in _bl if k.startswith('Wikipedia')), _bn)
+        if _bn in _bl: _bl[_bn]['velden'] = list(_bl[_bn].get('velden') or [])   # kopie: lijst uit wedstrijd_bronnen.json niet wijzigen
+        _voeg(_bn, _AFT_BR[_bk].get('link'), veld='aftrap')
     if any(k.startswith('RSSSF (') for k in _bl):   # handmatige RSSSF-regel gaat voor de automatische
         for k in [k for k in _bl if k.startswith('RSSSF – ')]: _bl.pop(k)
     if _bl:
