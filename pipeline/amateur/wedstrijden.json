@@ -64,6 +64,15 @@
      "datum": "1905-05-31",
      "rubriek": "Uitslag T.H.O.R. – V.V.V. 5–1",
      "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000004761:mpeg21:a0008"
+    },
+    {
+     "naam": "Venloosch Nieuwsblad",
+     "datum": "1905-05-31",
+     "rubriek": "Uitslag T.H.O.R. – V.V.V. 5-1",
+     "delpher": "MMGAVL01:000031887:mpeg21:a0013",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
    "status": "bevestigd"
@@ -189,7 +198,7 @@
    "d": "1905-08-20",
    "tp": "A",
    "c": null,
-   "c_notitie": "Competitie of vriendschappelijk staat niet in de berichten.",
+   "c_notitie": "Competitie of vriendschappelijk staat niet in de berichten. In Delpher is geen competitie in 1905-06 gevonden; de eerste bondscompetitie van VVV was 1906-07 (Noord-Brabantsche Voetbalbond, 2e klasse).",
    "h": 1,
    "o": "Wilhelmina (Roermond)",
    "plaats": "Venlo",
@@ -230,7 +239,7 @@
    "datum_notitie": "Afgeleid: de Venloosche Courant van zaterdag 30-12-1905 spreekt van 'Zondagnamiddag jl.', dus zondag 24-12-1905. Gespeeld op een terrein aan Mijnheerkens.",
    "tp": "A",
    "c": null,
-   "c_notitie": "Competitie of vriendschappelijk staat niet in het verslag.",
+   "c_notitie": "Competitie of vriendschappelijk staat niet in de berichten. In Delpher is geen competitie in 1905-06 gevonden; de eerste bondscompetitie van VVV was 1906-07 (Noord-Brabantsche Voetbalbond, 2e klasse).",
    "h": 0,
    "o": "Wilhelmina (Roermond)",
    "plaats": "Roermond",
@@ -436,6 +445,450 @@
      "naam": "Limburger Koerier",
      "datum": "1906-04-25",
      "rubriek": "Voetbalmatch Venlo – H. Sp. V. Duisburg tegen V.V.V."
+    },
+    {
+     "naam": "Venloosch Nieuwsblad",
+     "datum": "1906-04-21",
+     "rubriek": "Aankondiging: H.Sp.V. Duisburg – V.V.V. achter café de Kraal",
+     "delpher": "MMGAVL01:000030686:mpeg21:a0005",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1906-04-22",
+     "rubriek": "Aankondiging: groote voetbalmatch H.Sp.V. Duisburg – V.V.V. achter café de Kraal",
+     "delpher": "MMGAVL01:000005350:mpeg21:a0004",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Venloosch Nieuwsblad",
+     "datum": "1906-04-24",
+     "rubriek": "Voetbalwedstrijd V.V.V. – H.Sp.V. Duisburg 4-5",
+     "delpher": "MMGAVL01:000030689:mpeg21:a0011",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1906-04-25",
+     "rubriek": "Duisburgsche club won van V.V.V. met 5-4",
+     "delpher": "MMGAVL01:000005351:mpeg21:a0007",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1906-1907",
+   "d": "1906-11-11",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Helmond 2 (HVV Helmond)",
+   "plaats": "Helmond",
+   "gf": 0,
+   "ga": 3,
+   "ht": "0-0",
+   "note": "Opening van het seizoen van VVV: het eerste elftal van VVV speelde tegen het tweede elftal van de Helmondse voetbalvereniging. Volgens de kranten een 'match'; een bond of competitie wordt niet genoemd. Vrij weinig toeschouwers.",
+   "bronnen": [
+    {
+     "naam": "Venloosch Nieuwsblad",
+     "datum": "1906-11-10",
+     "rubriek": "Aankondiging: VVV opent het seizoen te Helmond tegen H.V.V. Helmond",
+     "delpher": "MMGAVL01:000030891:mpeg21:a0004",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1906-11-11",
+     "rubriek": "Aankondiging: VVV opent het seizoen te Helmond",
+     "delpher": "MMGAVL01:000005440:mpeg21:a0003",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1906-11-14",
+     "rubriek": "Voetbal: Helmond 2 – V.V.V. 3-0, rust 0-0",
+     "delpher": "MMRHCE01:000045064:mpeg21:a0006",
+     "velden": [
+      "uitslag",
+      "ruststand"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1906-1907",
+   "d": "1907-01-06",
+   "tp": "A",
+   "competitie": "2e klasse Noord-Brabantsche Voetbalbond",
+   "c": "C",
+   "h": 1,
+   "o": "Sparta (Eindhoven)",
+   "plaats": "Venlo",
+   "gf": 5,
+   "ga": 5,
+   "note": "Eerste competitiewedstrijd van VVV in de 2e klasse van de Noord-Brabantsche Voetbalbond (de Venloosche Courant spreekt van 'competitie C'). Gespeeld te Venlo; de krant noemt de uitslag niet schitterend maar veelbelovend.",
+   "bronnen": [
+    {
+     "naam": "De Noord Brabanter",
+     "datum": "1907-01-09",
+     "rubriek": "Eindhoven: uitslag competitiewedstrijd te Venlo, E.V.V. Sparta – V.V.V. 5-5",
+     "delpher": "MMUBTB04:210839008:mpeg21:a00034",
+     "velden": [
+      "uitslag",
+      "speelplaats"
+     ]
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-01-13",
+     "rubriek": "Stadsnieuws: V.V.V. – Sparta Eindhoven 5-5, eerste competitiewedstrijd",
+     "delpher": "MMGAVL01:000005470:mpeg21:a0003",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1906-1907",
+   "d": "1907-01-13",
+   "tp": "A",
+   "competitie": "2e klasse Noord-Brabantsche Voetbalbond",
+   "c": "C",
+   "h": 0,
+   "o": "Helmond 2 (HVV Helmond)",
+   "plaats": "Helmond",
+   "gf": 5,
+   "ga": 1,
+   "ht": "0-4",
+   "note": "Bondswedstrijd op het terrein van HVV Helmond (een losse, natte weide), tijdens de staking in Helmond. VVV stond bij rust met 4-0 voor; Helmond scoorde na rust één keer, VVV maakte vlak voor tijd de vijfde. Een ingezonden stuk van de secretaris/2e captain van VVV noemt dit de mooiste wedstrijd die VVV ooit speelde. Hij schreef ook dat een groepje van ongeveer elf man in groen-wit meereisde als supporters (kleur van VVV niet met zekerheid; niet overgenomen).",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1907-01-16",
+     "rubriek": "Voetbal: bondswedstrijd Helmond 2 – V.V.V., rust 0-4, eind 1-5",
+     "delpher": "MMRHCE01:000046125:mpeg21:a0006",
+     "velden": [
+      "uitslag",
+      "ruststand"
+     ]
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-01-16",
+     "rubriek": "Stadsnieuws: Helmond – V.V.V. 1-5",
+     "delpher": "MMGAVL01:000005471:mpeg21:a0008",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Venloosch Nieuwsblad",
+     "datum": "1907-01-15",
+     "rubriek": "Ingezonden: De V.V.V. in Helmond (verslag door de secretaris)",
+     "delpher": "MMGAVL01:000029966:mpeg21:a0017",
+     "velden": [
+      "verslag",
+      "ruststand",
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1906-1907",
+   "d": "1907-01-20",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Germania (Ratingen)",
+   "plaats": "Venlo",
+   "gf": 1,
+   "ga": 0,
+   "note": "Vriendschappelijk duel met Germania uit Ratingen (bij Düsseldorf). Volgens het ingezonden stuk bestond het elftal van Germania uit negen Engelsen; de wedstrijd werd matig bezocht. De aankondiging van 19-1 zei ten onrechte dat VVV naar Ratingen zou gaan. Het stuk noemt ook een eerdere nederlaag van VVV tegen de Hildener Fussballclub (waarschijnlijk 2-12-1906, uitslag niet gevonden).",
+   "bronnen": [
+    {
+     "naam": "Venloosch Nieuwsblad",
+     "datum": "1907-01-19",
+     "rubriek": "Aankondiging: wedstrijd tegen Ratingen",
+     "delpher": "MMGAVL01:000029985:mpeg21:a0009",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Venloosch Nieuwsblad",
+     "datum": "1907-01-22",
+     "rubriek": "Ingezonden: De Engelschen verslagen (Germania Ratingen – V.V.V. 0-1)",
+     "delpher": "MMGAVL01:000029990:mpeg21:a0019",
+     "velden": [
+      "uitslag",
+      "speelplaats"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1906-1907",
+   "d": "1907-02-24",
+   "tp": "A",
+   "competitie": "2e klasse Noord-Brabantsche Voetbalbond",
+   "c": "C",
+   "h": 0,
+   "o": "Sparta (Eindhoven)",
+   "plaats": "Eindhoven",
+   "gf": 6,
+   "ga": 1,
+   "note": "Competitiewedstrijd op het nieuwe terrein van Sparta te Stratum (Eindhoven). De Venloosche Courant geeft 6-0, de andere kranten 6-1 (6-1 aangehouden). Spelers noemt geen bron.",
+   "bronnen": [
+    {
+     "naam": "De Noord Brabanter",
+     "datum": "1907-02-22",
+     "rubriek": "Eindhoven: Sparta – V.V.V. voor het kampioenschap 2e klasse, aangekondigd",
+     "delpher": "MMUBTB04:210839048:mpeg21:a00026",
+     "velden": [
+      "aankondiging",
+      "speelplaats"
+     ]
+    },
+    {
+     "naam": "De Noord Brabanter",
+     "datum": "1907-02-26",
+     "rubriek": "Eindhoven: uitslag Sparta – V.V.V. 1-6",
+     "delpher": "MMUBTB04:210839051:mpeg21:a00024",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Peel- en Kempenbode",
+     "datum": "1907-02-27",
+     "rubriek": "Voetbal: V.V.V. wint met 6-1",
+     "delpher": "MMRHCE01:000050285:mpeg21:a0018",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Venloosch Nieuwsblad",
+     "datum": "1907-02-28",
+     "rubriek": "Venlosche Voetbal-Vereeniging won te Eindhoven met 6-1",
+     "delpher": "MMGAVL01:000030098:mpeg21:a0011",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-02-27",
+     "rubriek": "Stadsnieuws: V.V.V. wint van Sparta met 6-0",
+     "delpher": "MMGAVL01:000005490:mpeg21:a0005",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1906-1907",
+   "d": "1907-03-10",
+   "tp": "A",
+   "competitie": "2e klasse Noord-Brabantsche Voetbalbond",
+   "c": "C",
+   "h": 1,
+   "o": "Helmond 2 (HVV Helmond)",
+   "plaats": "Venlo",
+   "gf": 1,
+   "ga": 1,
+   "note": "Competitiewedstrijd te Venlo. VVV nam na een kwartier de leiding; Helmond kwam gelijk uit een strafschop (Konings, Helmond). Datum afgeleid uit 'verleden Zondag' in de Zuid-Willemsvaart van woensdag 13-3-1907.",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1907-03-13",
+     "rubriek": "Voetbal: V.V.V. – Helmond 2 1-1, bondswedstrijd te Venlo",
+     "delpher": "MMRHCE01:000046141:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "scoreverloop",
+      "speelplaats"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1906-1907",
+   "d": "1907-03-24",
+   "tp": "A",
+   "competitie": "Kampioenschap 2e klasse Brabantsche Voetbalbond (finale afdelingen)",
+   "c": "P",
+   "h": 0,
+   "o": "Vriendenschaar (Tiel)",
+   "plaats": "Nijmegen",
+   "gf": 4,
+   "ga": 1,
+   "note": "Beslissingswedstrijd om het kampioenschap van een afdeling van de 2e klasse van de Brabantsche Voetbalbond, op onzijdig terrein (terrein van Quick, Nijmegen; aanvang kwart voor elf, entree 10 en 5 cent). VVV won en werd kampioen van zijn afdeling; de Venloosche Courant noemt het 'kampioen 2e klasse van Brabant en Limburg'. Daarna volgde de finale tegen Willem II 2 (14-4-1907, niet gespeeld).",
+   "bronnen": [
+    {
+     "naam": "Provinciale Geldersche en Nijmeegsche Courant",
+     "datum": "1907-03-23",
+     "rubriek": "Voetbalwedstrijden: Vriendenschaar – V.V.V. (Venlo) om het kampioenschap 2e klasse Brabantsche V.B.",
+     "delpher": "MMRANM02:000007935:mpeg21:a0005",
+     "velden": [
+      "aankondiging",
+      "speelplaats"
+     ]
+    },
+    {
+     "naam": "Arnhemsche Courant",
+     "datum": "1907-03-25",
+     "rubriek": "Sport: V.V.V. (Venlo) won te Nijmegen met 4-1 van Vriendenschaar (Tiel)",
+     "delpher": "MMKB08:000097629:mpeg21:a0024",
+     "velden": [
+      "uitslag",
+      "speelplaats"
+     ]
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-03-27",
+     "rubriek": "Ingezonden: Venlosche Voetbal-Vereeniging, kampioen 2e klasse, 4-1",
+     "delpher": "MMGAVL01:000005503:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "speelplaats"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1906-1907",
+   "d": "1907-04-01",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Rhenania (Krefeld)",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 5,
+   "note": "Internationaal duel op tweede paasdag, aangekondigd door VVV voor Venlo (aanvang 4 uur). Het Venloosch Nieuwsblad vermeldt de uitslag zonder plaats; 'alhier' slaat op VVV, 'te Crefeld' op Rhenania. Plaats Venlo is dus afgeleid.",
+   "bronnen": [
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-03-27",
+     "rubriek": "Ingezonden: internationale wedstrijd op Paaschmaandag tegen Rhenania uit Crefeld, aanvang 4 uur",
+     "delpher": "MMGAVL01:000005503:mpeg21:a0009",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Venloosch Nieuwsblad",
+     "datum": "1907-04-03",
+     "rubriek": "Stads- en Provinciaal Nieuws: V.V.V. – Rhenania (Crefeld) 3-5",
+     "delpher": "MMGAVL01:000030280:mpeg21:a0014",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1906-1907",
+   "d": "1907-04-14",
+   "tp": "A",
+   "competitie": "Kampioenschap 2e klasse Brabantsche Voetbalbond (finale)",
+   "c": "X",
+   "h": 0,
+   "o": "Willem II 2 (Tilburg)",
+   "plaats": "Helmond",
+   "gf": 0,
+   "ga": 5,
+   "note": "Finale om het kampioenschap van de 2e klasse, op het terrein van HVV Helmond (onzijdig terrein), aangekondigd voor half drie. VVV kwam niet opdagen; de bond kende Willem II 2 de wedstrijd toe met 5-0 (op papier) en daarmee het kampioenschap. Niet gespeeld, dus niet meegeteld (type X). De reden voor het wegblijven noemen de kranten niet.",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1907-04-13",
+     "rubriek": "Voetbal: aankondiging Willem II – V.V.V. voor de 2e klas, te Helmond",
+     "delpher": "MMRHCE01:000046150:mpeg21:a0005",
+     "velden": [
+      "aankondiging",
+      "speelplaats"
+     ]
+    },
+    {
+     "naam": "Nieuwe Tilburgsche Courant",
+     "datum": "1907-04-15",
+     "rubriek": "Brabantsche Voetbalbond: Willem II 2 – V.V.V. 5-0 wegens niet opkomen",
+     "delpher": "ddd:010158626:mpeg21:a0008",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-04-20",
+     "rubriek": "Verleden Zondag: V.V.V. kwam niet opdagen, Willem II won met 5-0",
+     "delpher": "MMGAVL01:000005514:mpeg21:a0007",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1906-1907",
+   "d": "1907-04-14",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Helmond (HVV Helmond)",
+   "plaats": "Helmond",
+   "gf": 3,
+   "ga": 4,
+   "note": "Vriendschappelijk duel op het terrein waar VVV die dag de kampioensfinale tegen Willem II 2 had moeten spelen. Volgens de Venloosche Courant werd het gespeeld 'om hun niet een vergeefsche reis te laten maken' en won Helmond met 4-3. De krant zegt niet met zoveel woorden dat VVV zelf speelde (VVV was niet opgekomen voor de finale): vraag aan Dave, zie STATUS.md.",
+   "bronnen": [
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-04-20",
+     "rubriek": "Vriendschappelijke wedstrijd tegen H.V.V. Helmond, 4-3 voor Helmond",
+     "delpher": "MMGAVL01:000005514:mpeg21:a0007",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1907-04-17",
+     "rubriek": "Voetbal: vriendschappelijke wedstrijd tegen H.V.V. Helmond",
+     "delpher": "MMRHCE01:000046151:mpeg21:a0007",
+     "velden": [
+      "verslag"
+     ]
     }
    ],
    "status": "één bron",
