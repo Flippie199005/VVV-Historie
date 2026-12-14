@@ -114,6 +114,10 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
   Voor de twee-bronnenregel telt voetbalarchieven.nl als één van de bronnen. Alleen ontbrekende
   toeschouwers en scheidsrechters bij profwedstrijden mag deze bron in zijn eentje aanvullen,
   zonder markering voor één bron (besluit 06-12-2026).
+- **Toeschouwers en doelpuntminuten** (besluit Dave 15-12-2026): de site volgt Transfermarkt en het clubarchief,
+  tenzij twee bronnen iets anders aangeven. Een afwijkend aantal toeschouwers of een afwijkende doelpuntminuut in
+  één bron geldt als beoordeeld; `build_data.py` zet die beoordeling automatisch. Geven twee bronnen een andere
+  waarde, dan volgt de site die twee (in `match_fix.json`, met de bronnen in `wedstrijd_bronnen.json`).
 - Elke bron die een wedstrijd met gegevens noemt, telt mee.
 - **Clubarchief** (historie.vvv-venlo.nl) telt alleen als bron voor wedstrijden die echt van de
   historiesite komen. Op termijn verdwijnt het als bron, omdat deze site de historiesite opvolgt.

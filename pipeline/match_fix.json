@@ -2526,5 +2526,47 @@
   ],
   "a": 3700,
   "_bron": "Hartman Kok en Roosblad, 3.700 toeschouwers: Algemeen Dagblad, Het Vrije Volk, NRC Handelsblad, Wikipedia (Het Parool: twee keer Royé)"
+ },
+ "1982-10-09|Rohda Raalte": {
+  "a": 1400,
+  "ev": [
+   {
+    "m": "16",
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Willy Bothmer"
+   },
+   {
+    "m": "42",
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "pn": "Heinz Mostert"
+   },
+   {
+    "m": "76",
+    "v": 1,
+    "s": [
+     3,
+     0
+    ],
+    "pn": "John Taihuttu"
+   },
+   {
+    "m": "83",
+    "v": 1,
+    "s": [
+     4,
+     0
+    ],
+    "pn": "John Taihuttu"
+   }
+  ],
+  "_bron": "1.400 toeschouwers en 4-0 in de 83e minuut: Algemeen Dagblad en Leeuwarder Courant (regel toeschouwers/minuten, besluit Dave 15-12-2026; was 1.600 en 84e volgens Transfermarkt)"
  }
 }

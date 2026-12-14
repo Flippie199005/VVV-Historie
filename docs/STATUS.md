@@ -135,6 +135,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Blum"), de selectielijsten in de Wikipedia-seizoensartikelen en worldfootball.net/Wikipedia, steeds naast de plek in
     de opstellingen gelegd.
   - `check.py` 0 fouten, `node test.js` zonder fouten.
+- **Regel toeschouwers en doelpuntminuten** (besluit Dave 15-12-2026, in `AFSPRAKEN.md`): `build_data.py` beoordeelt
+  een bron automatisch als al haar verschillen toeschouwers ("4.700 toeschouwers (site: 5.000)") of doelpuntminuten
+  ("doelpunt X in minuut 43 (site: 25)") zijn en geen tweede bron hetzelfde gegeven anders geeft. 163 bronnen
+  beoordeeld; CONTROLE 220 → 57. Twee kranten tegen de site: VVV – Rohda Raalte 9-10-1982 is nu 1.400 toeschouwers
+  en 4-0 in de 83e minuut (Algemeen Dagblad + Leeuwarder Courant; was 1.600 en 84e).
 
 **Openstaand**
   - **2026-27, aanvangstijden:** VVV – Fortuna Sittard (22-9, besloten, Horst) heeft geen tijd: geen enkele bron noemt
@@ -165,8 +170,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **557 oefenduels** (55 seizoenen) met een uitslag die alleen uit het clubarchief komt (was 777). Ruim 350
     daarvan gaf Delpher geen treffer (vooral amateurtegenstanders en alles na 1995, waar Delpher bijna geen kranten
     meer heeft). Voor 1996-2025 is een andere bron nodig (clubsite, voetbal.com, Transfermarkt).
-  - **220 bronnen die afwijken van de site** (was 241). Wat overblijft is vooral **toeschouwers** (ca. 135) en
-    **doelpuntminuten** (ca. 75) uit Wikipedia. Zie *Voorstel aan Dave* hieronder.
+  - **57 bronnen die afwijken van de site** (was 241). Toeschouwers en doelpuntminuten die in één bron afwijken,
+    worden nu automatisch beoordeeld (zie *Af*). Wat overblijft zijn bronnen met ook een ander soort verschil
+    (scheidsrechter, basisspeler, doelpuntenmaker) of met een eigen tekst. VVV – Heracles 27-1-2008 (5.860
+    toeschouwers bij voetbal.com en Wikipedia, site 6.000) blijft open: dat punt staat al in `ONDERZOEK.md`.
   - 27 scoreverlopen van voetbalarchieven.nl die afwijken van de opstelling;
   - 25 duels waarvan de doelpunten in de opstelling niet kloppen met de uitslag;
   - **6 officiële duels zonder opstelling** (was 8): RCH 23-6 en 26-6-1968 en de Intertoto-duels van 6-5, 16-5,
@@ -175,11 +182,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Hay Nijholt, Dieter Janssen, Mat van Tienen, Peter Thonen, Rini van den Bergh, Piet Vossen, Karel Faasen
     (staat 3× op plek 1 in de opstelling, dus vermoedelijk doelman, maar geen bron gevonden) en Boban Lazic.
     Delpher-zoekacties op achternaam geven bij veelvoorkomende namen te veel ruis.
-- **Voorstel aan Dave (toeschouwers en minuten):** de ca. 210 resterende verschillen met Wikipedia gaan bijna allemaal
-  over afgeronde toeschouwersaantallen (bijv. 4.700 tegen 5.000) en doelpuntminuten die 1 à 5 minuten afwijken. Per
-  duel uitzoeken kost veel Delpher-werk en levert vaak alleen een derde schatting op. Mogelijke regel: *bij toeschouwers
-  en minuten volgt de site Transfermarkt/het clubarchief, tenzij twee kranten iets anders geven; een afwijkend getal
-  in één bron telt dan als beoordeeld.* Graag een besluit; dan zet A die beoordelingen in één keer.
 - **Gevonden afwijkingen in oefenduels (krant ≠ clubarchief), nog niet aangepast** (één krant, tweede bron nodig):
   - Rot-Weiss Essen 12-3-1958: Algemeen Dagblad 3-1 (site 3-0);
   - Borussia Mönchengladbach – VVV 25-7-1964: De Telegraaf 3-0 (site 5-0);

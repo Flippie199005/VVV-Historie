@@ -1,7 +1,7 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-14",
- "gebouwd_met": "2026-12-14",
+ "peildatum": "2026-12-15",
+ "gebouwd_met": "2026-12-15",
  "club": {
   "oprichting": "1903-02-07",
   "jaren_sinds_oprichting": 123
@@ -166,7 +166,7 @@
    "voor": 21,
    "tegen": 13
   },
-  "dagen": 5,
+  "dagen": 4,
   "feiten": [
    {
     "kop": "Stand",

@@ -1566,6 +1566,22 @@ for _m in _d['matches']:
         _voeg(_bn, _AFT_BR[_bk].get('link'), veld='aftrap')
     if any(k.startswith('RSSSF (') for k in _bl):   # handmatige RSSSF-regel gaat voor de automatische
         for k in [k for k in _bl if k.startswith('RSSSF – ')]: _bl.pop(k)
+    # Regel toeschouwers en doelpuntminuten (besluit Dave 15-12-2026): de site volgt Transfermarkt en het clubarchief,
+    # tenzij twee bronnen iets anders aangeven. Een bron waarvan alle verschillen zulke afwijkingen zijn, en die daarin
+    # niet door een tweede bron wordt gesteund, krijgt automatisch een beoordeling. Geven twee bronnen bij hetzelfde
+    # gegeven een andere waarde dan de site, dan blijft het verschil open (CONTROLE.md) en beslist een datachat.
+    _RA = re.compile(r'^[\d.]+ toeschouwers \(site: [\d.]+\)$')
+    _RM = re.compile(r'^doelpunt (.+) in minuut \S+ \(site: (\S+)\)$')
+    def _regelsleutel(v):
+        if _RA.match(v): return 'toeschouwers'
+        _x = _RM.match(v)
+        return ('minuut', _x.group(1).split()[-1].lower(), _x.group(2)) if _x else None
+    _rtel = collections.Counter(_regelsleutel(v) for e in _bl.values() for v in (e.get('verschillen') or []) if _regelsleutel(v))
+    for _e in _bl.values():
+        _vs = _e.get('verschillen') or []
+        if _vs and not _e.get('beoordeling') and all(_regelsleutel(v) and _rtel[_regelsleutel(v)] < 2 for v in _vs):
+            _e['beoordeling'] = ('Regel toeschouwers en doelpuntminuten (besluit Dave 15-12-2026): de site volgt '
+                                 'Transfermarkt en het clubarchief, tenzij twee bronnen iets anders aangeven.')
     if _bl:
         _bc = collections.Counter(v for e in _bl.values() for v in e.get('velden', []))
         _m['broncontrole'] = {k: v for k, v in {'uitslag': _bc.get('uitslag', 0), 'opstelling': _bc.get('opstelling', 0),
