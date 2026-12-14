@@ -29,6 +29,8 @@ pipeline/                    bronbestanden en bouwscripts (data)
   knvb_najaar1954.json       9 KNVB-duels najaar 1954 (amateur)
   wedstrijd_bronnen.json     bronnen per wedstrijd: wat elke bron bevestigt en waar ze afwijkt
   personen_ids.tsv           vaste persoons-ID's: alleen aanvullen, nooit wijzigen
+  wedstrijd_ids.json         vaste wedstrijd-ID's op dagen met meer dan één duel: alleen aanvullen (door de bouw)
+  aftrap.json                aanvangstijden van komende duels (ESPN, door scripts/aftrap_ophalen.py; niet met de hand)
   beelden/catalogus.json     de beeldbank (records, koppelingen)
   beheer/wijzigingen.json    wachtrij uit het beheerscherm
 site/                        wat gepubliceerd wordt
@@ -57,7 +59,9 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
   `bronnenlijst` = alle bronnen van een wedstrijd.
 - Een ontbrekend veld betekent *onbekend*, niet 0.
 - Vaste ID's: persoon `id` (bijv. `huub-vercoulen`), wedstrijd = datum (`-2` voor een tweede duel
-  op dezelfde dag).
+  op dezelfde dag), als veld `wid` in `data.json`. Een wedstrijd-ID verandert nooit: dagen met meer dan één
+  duel liggen vast in `pipeline/wedstrijd_ids.json` en de volgorde in de brondata doet er niet meer toe
+  (besluit Dave 14-12-2026).
 
 ## Telregels
 
@@ -216,11 +220,17 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
 - **`site/claude/`:** de alternatieve frontend van Claude, naast het ontwerp van ChatGPT.
 - **Dave:** eindredactie, keuzes, contact met de club en het beheerscherm.
 - Er is **één automatisch updatemechanisme** (besluit Dave 12-12-2026): na elke wedstrijd voert
-  `wedstrijd-invoeren.yml` het duel in uit twee bronnen (ESPN + Wikipedia, alleen wat beide gelijk
-  geven) als item in de wachtrij van het beheerscherm; `beheer-bouwen.yml` verwerkt, bouwt en
+  `wedstrijd-invoeren.yml` het duel in uit twee bronnen (ESPN + het clubverslag op vvv-venlo.nl, of
+  ESPN + Wikipedia als die er eerder is; alleen wat beide gelijk geven; Wikipedia vult kaarten, scheidsrechter en toeschouwers
+  daarna aan) als item in de wachtrij van het beheerscherm; `beheer-bouwen.yml` verwerkt, bouwt en
   publiceert. Dezelfde weg dus als Daves eigen invoer. Wat de automatische invoer openlaat
   (één bron, verschil tussen bronnen), vult Dave of een datachat aan via het beheerscherm of
   [`UPDATE.md`](UPDATE.md) (handmatige terugvaloptie). Er komt geen tweede route bij.
+  **Moment van invoer** (besluit Dave 14-12-2026): een uur na afloop van het duel. Afloop = aanvang
+  + 115 minuten; de aanvangstijden komen uit ESPN (`pipeline/aftrap.json`, `scripts/aftrap_ophalen.py`)
+  of uit `pipeline/fx_override.txt`. De regels staan op één plek: `pipeline/aftrap.py`.
+  **Tweede bron** (besluit Dave 14-12-2026, "club tweede en dan wiki aanvulling"): het clubverslag op vvv-venlo.nl/nieuws is de
+  tweede bron bij de eerste invoer (sneller dan Wikipedia); Wikipedia vult daarna aan (`wedstrijd_invoeren.aanvulling`).
 
 ### Chatverdeling
 

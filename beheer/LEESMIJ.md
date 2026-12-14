@@ -108,6 +108,8 @@ Afspraken voor de datachat:
 
 ## Automatisch ingevoerde wedstrijden
 Na elke wedstrijd zet `wedstrijd-invoeren.yml` een item `nieuwe_wedstrijd` (en zo nodig `nieuwe_persoon`) in
-de wachtrij met `door: automatisch`, bronnen ESPN en Wikipedia. In `samenvatting` staat welke velden erin
-zitten en wat er ontbreekt omdat maar één bron het gaf of de bronnen verschilden. Dat vul je aan met een
-gewone wijziging op die wedstrijd.
+de wachtrij met `door: automatisch`, bronnen ESPN en het clubverslag van vvv-venlo.nl (ligt Wikipedia er al eerder, dan ESPN en
+Wikipedia). In `samenvatting` staat welke velden erin zitten en wat er ontbreekt omdat maar één bron het gaf of de bronnen
+verschilden. Het clubverslag geeft geen kaarten, toeschouwers of scheidsrechter: zodra Wikipedia het duel heeft, volgt vanzelf één
+tweede item (`wedstrijd`, `door: automatisch`) met wat ESPN en Wikipedia gelijk geven. Wat dan nog ontbreekt, vul je aan met een
+gewone wijziging op die wedstrijd; jouw invoer wint altijd.

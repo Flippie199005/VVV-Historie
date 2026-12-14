@@ -1,14 +1,27 @@
 # Bijwerken na een VVV-wedstrijd
 
-**Normaal gaat dit automatisch** (besluit Dave 12-12-2026): `wedstrijd-invoeren.yml` draait 's avonds en
-overdag. Voor elk gespeeld duel uit het programma dat nog niet in de data staat, haalt
-`pipeline/wedstrijd_invoeren.py` de gegevens uit **ESPN** en **Wikipedia** (de seizoenspagina van VVV) en
+**Normaal gaat dit automatisch** (besluit Dave 12-12-2026): `wedstrijd-invoeren.yml` voert het duel
+**een uur na afloop** in (besluit Dave 14-12-2026; afloop = aanvang + 115 minuten). De aanvangstijden haalt
+`scripts/aftrap_ophalen.py` elke ochtend bij ESPN (naar `pipeline/aftrap.json`, daarna in `data.json` → `fixtures[].t`);
+een tijd in `pipeline/fx_override.txt` wint. Elk kwartier 's middags en 's avonds kijkt een kleine poort-job (alleen
+`data.json` en `pipeline/aftrap.py`) of een duel aan de beurt is; alleen dan draait de invoer. Niet klaar (ESPN meldt het
+duel nog niet als afgelopen, of het clubverslag staat er nog niet)? Dan volgt elk kwartier een nieuwe poging tot 6 uur na de
+invoertijd, daarna nog drie keer per dag, tot 7 dagen na de speeldatum; daarna geldt het duel als verplaatst of afgelast
+(zet het in `fx_override.txt`; `scripts/check.py` meldt het). Voor elk gespeeld duel uit het programma dat nog niet in de data staat, haalt
+`pipeline/wedstrijd_invoeren.py` de gegevens uit **ESPN** en het **clubverslag** op vvv-venlo.nl/nieuws
+(besluit Dave 14-12-2026; de club plaatst het verslag veel sneller dan Wikipedia bijwerkt) en
 zet alleen wat beide gelijk geven als item `nieuwe_wedstrijd` in de wachtrij
 (`pipeline/beheer/wijzigingen.json`). `beheer-bouwen.yml` verwerkt de wachtrij, bouwt en publiceert.
-Staat Wikipedia nog niet bij, dan probeert hij het de volgende run opnieuw; tot dan toont het
-startscherm "uitslag volgt". Wat maar in één bron staat of verschilt (vaak toeschouwers of
-scheidsrechter), staat in de `samenvatting` van het wachtrij-item (tabblad Wachtrij in het
-beheerscherm) en vult Dave daar aan.
+Het clubverslag geeft uitslag, ruststand, doelpunten (met minuut en stand) en de opstelling met wissels van VVV, maar geen
+kaarten, toeschouwers of scheidsrechter. Die vult de invoer daarna zelf aan (**fase 2**): zodra Wikipedia het duel heeft,
+zet hij een tweede item `wedstrijd` in de wachtrij met wat ESPN en Wikipedia gelijk geven (kaarten, scheidsrechter, toeschouwers,
+en de kaarten in de opstelling); hoogstens één keer per duel, om het uur, tot 3 dagen na de speeldatum
+(`aftrap.aanvullend`). Staat het clubverslag er nog niet, maar Wikipedia wel, dan gaat het duel in één keer in met ESPN + Wikipedia.
+Het clubverslag telt voor de tweede-bronregel als onafhankelijke bron (club zelf; ESPN is een databureau). Kan het
+verslag niet worden gelezen of klopt de stand niet (doelpuntenlijst ≠ eindstand), dan wordt het genegeerd en wacht de invoer op
+Wikipedia: zo wordt het nooit slechter dan voorheen. Tot er een tweede bron is, toont het startscherm "uitslag volgt". Wat maar
+in één bron staat of verschilt, staat in de `samenvatting` van het wachtrij-item (tabblad Wachtrij in het
+beheerscherm) en vult Dave daar aan. De parser staat in `club_parse` en wordt getest met `python3 pipeline/test_club.py`.
 
 De stappen hieronder zijn de **handmatige terugvaloptie** (bijv. een bekerduel dat ESPN niet heeft, of als
 een bron langer dan een paar dagen niets geeft).
@@ -19,6 +32,7 @@ scheidsrechters, tijdlijn, stadions) en `site/week.json` (`build_week.py`: jubil
 weetjes, volgende wedstrijd). Frontends rekenen die niet zelf uit. Er is geen tweede updatebestand.
 
 ## 0. Werkmap
+`pipeline/base_v1.xlsx` is een tussenbestand van `build.py` voor `build_data.py` (niet in git; draai dus altijd eerst `build.py`).
 Werk in een clone van deze repository. Alle bronbestanden staan in `pipeline/`;
 `pipeline/site` verwijst naar `../site`, dus de scripts schrijven direct naar de site.
 `pip install openpyxl --break-system-packages` en `cd pipeline && npm i` (jsdom) als ze ontbreken.
@@ -97,7 +111,7 @@ andere bouwt of haalt op en start daarna `pages.yml`.
 | `beelden-inbox.yml` – Beelden-inbox verwerken | elke nacht 03:17 UTC of met de hand | nieuwe beelden uit de R2-inbox, slaat op en start `pages.yml` |
 | `onedrive-inbox.yml` – OneDrive-link naar inbox | met de hand (deellink) | kopieert naar de R2-inbox en start `beelden-inbox.yml` |
 | `archieffotos.yml` – Archieffoto's ophalen | met de hand (archief: Gemeentearchief Venlo of Nationaal Archief) | foto's naar R2 en catalogus, slaat op en start `pages.yml` |
-| `wedstrijd-invoeren.yml` – Wedstrijd automatisch invoeren | 's avonds 22:37–00:37 en overdag (Venlo-tijd, ongeveer) of met de hand (datum, proefrun) | gespeeld duel uit ESPN + Wikipedia in de wachtrij, daarna `beheer-bouwen.yml` |
+| `wedstrijd-invoeren.yml` – Wedstrijd automatisch invoeren | elk kwartier van 14:00/15:00 tot middernacht (Venlo-tijd; poort-job kijkt of een duel een uur na afloop aan de beurt is), 3x per dag 's ochtends voor achterstand en aanvangstijden, of met de hand (datum, proefrun) | gespeeld duel uit ESPN + clubverslag (daarna aangevuld met Wikipedia) in de wachtrij, aanvangstijden van komende duels uit ESPN; daarna `beheer-bouwen.yml` |
 | `bronnen-ophalen.yml` – Bronpagina's ophalen | maandag 03:47 UTC (Wikipedia, lopend seizoen) of met de hand (Wikipedia/RSSSF, seizoenen) | slaat de pagina's op en start `beheer-bouwen.yml` |
 
 Opslaan vanuit een workflow gaat via `scripts/opslaan.sh` (bij een gelijktijdige push tot 3 pogingen).

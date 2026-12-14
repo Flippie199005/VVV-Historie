@@ -19,7 +19,7 @@ const TRAINERS=()=>SS().trainers||[];
 const trVan=id=>TRAINERS().find(x=>x.id===id)||null;
 const taVan=id=>(SS().trainers_amateur||[]).find(x=>x.id===id)||null;
 function buildIds(){
-  const seen={};for(const m of M){const k=m.d;seen[k]=(seen[k]||0)+1;m.wid=seen[k]>1?k+'-'+seen[k]:k;MID[m.wid]=m}
+  for(const m of M)MID[m.wid]=m
   const add=(id,n)=>PERS[id]||(PERS[id]={id,n,st:[]});
   for(const p of P){add(p.id,p.n).p=p}
   for(const x of ST){add(x.id,x.n).st.push(x);if(x.f==='T')TID[x.n]=x.id}

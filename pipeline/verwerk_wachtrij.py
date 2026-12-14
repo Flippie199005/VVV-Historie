@@ -12,6 +12,7 @@ Formaat van de wachtrij: beheer/LEESMIJ.md. Formaat van beheer_data.json: docs/D
 import json, os, re, sys
 from datetime import datetime
 from zoneinfo import ZoneInfo
+import wedstrijd_ids as _wid
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WACHTRIJ = os.path.join(HERE, 'beheer', 'wijzigingen.json')
@@ -53,12 +54,8 @@ def schrijf(pad, obj):
 
 
 def wedstrijd_ids(M):
-    """Zelfde regel als build_stats.wedstrijd_ids: datum, en bij meer duels op één dag datum-2, -3, …"""
-    tel, out = {}, []
-    for m in M:
-        tel[m['d']] = tel.get(m['d'], 0) + 1
-        out.append(m['d'] if tel[m['d']] == 1 else f"{m['d']}-{tel[m['d']]}")
-    return out
+    """Vaste wedstrijd-ID's: het veld `wid` uit data.json (zie wedstrijd_ids.py)."""
+    return _wid.ids_van(M)
 
 
 def main():

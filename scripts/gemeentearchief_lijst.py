@@ -65,13 +65,13 @@ for gid, (media, dt, wh, col, besch) in sorted(rec.items(), key=lambda x: int(x[
         kand = []
         for delta in (0, -1, 1):
             dd = (date.fromisoformat(dt) + timedelta(days=delta)).isoformat()
-            for j, mm in enumerate(perdag.get(dd, [])):
-                if any(tk in norm(besch) for tk in tokens(mm['o'])): kand.append((abs(delta), dd if j == 0 else f'{dd}-{j+1}'))
+            for mm in perdag.get(dd, []):
+                if any(tk in norm(besch) for tk in tokens(mm['o'])): kand.append((abs(delta), mm['wid']))
         if kand: wed = sorted(kand)[0][1]
         else: print('GEEN WEDSTRIJD', gid, dt, besch[:60], file=sys.stderr)
     mt = None
     if wed:
-        dd = wed[:10]; j = int(wed[11:]) - 1 if len(wed) > 10 else 0; mt = perdag[dd][j]
+        dd = wed[:10]; mt = next(m for m in perdag[dd] if m['wid'] == wed)
     sz = zs or (mt.get('s') if mt and mt.get('s') else (seizoen(mt['d']) if mt else (seizoen(dt) if dt and len(dt) >= 7 else None)))
     if not sz and dt and len(dt) == 4 and gid in ('172866', '634307', '633542', '1056798', '2046155', '890041', '890087', '1134547', '1097233', '1412351', '4171342', '4147817', '3711052', '3711128', '3956009', '4010185', '4010239', '4033525', '3848636', '3677912', '3678032', '3678074', '9128519', '9128633', '4908368', '4328262', '4328413', '4339561'):
         sz = {'172866': '1958-1959', '634307': '1977-1978', '633542': '1943-1944'}.get(gid)

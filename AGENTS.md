@@ -19,6 +19,7 @@ Alle vaste afspraken van de opdrachtgever staan in [`docs/AFSPRAKEN.md`](docs/AF
   club alle beelden te tonen (galerij), en `hoofd` voor de hoofdfoto. Clublogo's (ook per periode)
   staan in `site/clublogos.json`.
   Wil je een andere uitsnede of extra foto? Zet het in `docs/VERZOEKEN.md`.
+- `site/claude/` – de alternatieve frontend van Claude (chat D).
 - `pipeline/`, `scripts/`, `.github/`, `docs/DATAMODEL.md`, `docs/UPDATE.md`.
 
 ## Hoe je met de data omgaat
@@ -33,7 +34,7 @@ Alle vaste afspraken van de opdrachtgever staan in [`docs/AFSPRAKEN.md`](docs/AF
 3. `null`, een ontbrekend veld of een lege lijst betekent **onbekend**, niet nul.
    Toon dan "onbekend" of laat het weg; toon nooit 0.
 4. Gebruik vaste ID's in URL's: het veld `id` van een persoon (bijv. `#/speler/huub-vercoulen`)
-   en de wedstrijd-ID (datum). Niet de index in `players`; die kan verschuiven.
+   en het wedstrijd-ID: het veld `wid` van een wedstrijd (de datum, bij een tweede duel op één dag `-2`; verandert nooit, zie `docs/DATAMODEL.md`). Niet de index in `players` of `matches`, en gebruik niet het veld `id`; die kunnen verschuiven.
 
 ## Kant-en-klare statistieken
 `site/stats.json` bevat debuut, afscheid en eerste doelpunt per speler, resultaten per trainer,

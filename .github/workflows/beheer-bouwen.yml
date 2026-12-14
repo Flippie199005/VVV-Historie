@@ -50,10 +50,9 @@ jobs:
             python3 build_week.py
             python3 build_beelden.py
             python3 build_controle.py
-            git checkout base_v1.xlsx
             cd ..
             python3 scripts/check.py
-            git add site docs pipeline/personen_ids.tsv pipeline/controle_bronnen.json pipeline/beheer
+            git add site docs pipeline/personen_ids.tsv pipeline/wedstrijd_ids.json pipeline/controle_bronnen.json pipeline/beheer
             if git diff --cached --quiet; then echo "niets gewijzigd"; exit 0; fi
             VERWERKT=$(python3 -c "import json;w=json.load(open('pipeline/beheer/wijzigingen.json'))['wijzigingen'];print(', '.join(x['id']+' '+x.get('label',x.get('doel',''))+' ('+x['status']+')' for x in w if x.get('verwerkt_op','')>='$(date -u +%Y-%m-%d)'))" | head -c 900)
             git commit -q -m "Beheer: wachtrij verwerkt en site opnieuw gebouwd" -m "${VERWERKT:-wijziging in de brondata}"

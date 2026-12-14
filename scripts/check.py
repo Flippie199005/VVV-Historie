@@ -40,6 +40,46 @@ if data:
     if version and data.get("generated") != version.get("generated"):
         warnings.append("version.json en data.json hebben een verschillende 'generated'-datum")
 
+    # Vaste wedstrijd-ID's (besluit Dave 14-12-2026): elk duel heeft `wid`; op dagen met meer dan één duel staat
+    # elk duel vast in pipeline/wedstrijd_ids.json, zodat een ID nooit verschuift (beelden, verwijzingen).
+    _ms = data.get("matches", [])
+    _wids = [m.get("wid") for m in _ms]
+    if None in _wids:
+        errors.append(f"{_wids.count(None)} wedstrijden zonder 'wid' (draai pipeline/build_data.py)")
+    else:
+        if len(set(_wids)) != len(_wids):
+            errors.append("wedstrijd-ID's (wid) zijn niet uniek")
+        _regp = os.path.join(ROOT, "pipeline", "wedstrijd_ids.json")
+        try:
+            _reg = json.load(open(_regp, encoding="utf-8")).get("ids", {}) if os.path.exists(_regp) else {}
+        except Exception as e:  # noqa: BLE001
+            _reg = {}
+            errors.append(f"pipeline/wedstrijd_ids.json is geen geldige JSON: {e}")
+        _dag = {}
+        for _m in _ms:
+            _dag.setdefault(_m["d"], []).append(_m)
+        _zonder, _anders, _volgorde = [], [], []
+        for _dt, _lst in _dag.items():
+            if len(_lst) < 2:
+                continue
+            for _m in _lst:
+                _k = f"{_dt}|{_m['o']}"
+                if _k not in _reg:
+                    _zonder.append(_k)
+                elif _reg[_k] != _m["wid"]:
+                    _anders.append(f"{_k}: register {_reg[_k]}, data {_m['wid']}")
+            _nrs = [1 if x["wid"] == _dt else int(x["wid"].rsplit("-", 1)[1]) for x in _lst]
+            if _nrs != sorted(_nrs) or _nrs != list(range(1, len(_nrs) + 1)):
+                _volgorde.append(_dt)
+        if _zonder:
+            errors.append(f"{len(_zonder)} duel(s) op een dag met meer dan één duel staan niet in pipeline/wedstrijd_ids.json "
+                          f"({', '.join(_zonder[:3])}): draai pipeline/build_data.py en commit dat bestand mee")
+        if _anders:
+            errors.append(f"wedstrijd-ID wijkt af van pipeline/wedstrijd_ids.json: {'; '.join(_anders[:3])}")
+        if _volgorde:
+            warnings.append(f"duels op {', '.join(_volgorde[:3])} hebben ID's die niet 1, 2, 3 volgen op volgorde "
+                            f"(een duel is weggehaald?); de frontend die ID's nog zelf afleidt, wijkt daar af van 'wid'")
+
 # minuten na de speelduur (veld duur, standaard 90; verlenging 30 als de notitie het noemt)
 if data:
     import re as _re
@@ -96,6 +136,23 @@ if week:
             errors.append(f"week.json mist veld '{key}'")
     for a in week.get("achterstand", []):
         warnings.append(f"programma: {a['n']} ({a['d']}) is gespeeld maar staat nog niet in data.json (UPDATE.md)")
+
+if data:
+    # Programma en automatische invoer (pipeline/aftrap.py): de invoer start een uur na afloop = aanvang + 115 min.
+    import datetime as _dt
+    _vandaag = _dt.date.today()
+    _gespeeld = {(m["d"], m["o"]) for m in data.get("matches", [])}
+    _zonder_tijd = [f"{f['n']} ({f['d']})" for f in data.get("fixtures", [])
+                    if not f.get("af") and not f.get("t") and (f["d"], f["o"]) not in _gespeeld
+                    and _vandaag.isoformat() <= f["d"] <= (_vandaag + _dt.timedelta(days=14)).isoformat()]
+    if _zonder_tijd:
+        warnings.append(f"aanvangstijd onbekend voor {', '.join(_zonder_tijd[:3])}: de invoer rekent met 20:00 "
+                        "(scripts/aftrap_ophalen.py haalt hem bij ESPN; anders een regel in pipeline/fx_override.txt)")
+    _vervallen = [f"{f['n']} ({f['d']})" for f in data.get("fixtures", [])
+                  if f.get("af") and (f["d"], f["o"]) not in _gespeeld and f["d"] >= (data.get("squad", {}).get("s") or "2000")[:4] + "-07-01"]
+    if _vervallen:
+        warnings.append(f"programma: {len(_vervallen)} duel(s) niet ingevoerd en al meer dan 7 dagen voorbij ({', '.join(_vervallen[:3])}): "
+                        "verplaatst of afgelast? Zet een regel in pipeline/fx_override.txt")
 
 if media:
     def paths(x):

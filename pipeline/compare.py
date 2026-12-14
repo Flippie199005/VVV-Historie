@@ -322,6 +322,5 @@ for u in unmatched_h:
         still.append(u)
 unmatched_h = still
 unmatched_tm = [t for t in TM if not t['used']]
-json.dump(dict(stats=stats), open('stats.json', 'w'), default=str)
 if __name__ == '__main__':
     print(stats, 'afw', len(afw), collections.Counter(a['cat'] for a in afw), 'aan_tsch', len(aan_tsch), 'aan_sv', len(aan_sv), 'aan_kaart', len(aan_kaart), 'unmatched_tm', len(unmatched_tm))

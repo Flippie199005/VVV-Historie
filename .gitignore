@@ -5,3 +5,4 @@ __pycache__/
 Thumbs.db
 pipeline/out/
 originelen/
+pipeline/base_v1.xlsx

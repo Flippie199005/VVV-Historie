@@ -10,6 +10,7 @@ Gemaakt in opdracht van VVV-Venlo.
 |---|---|---|
 | **Claude** | onderzoek, brondata, telregels, berekeningen, beeldendatabank | `pipeline/`, `site/data.json`, `site/version.json`, `site/beelden.json`, `site/media.json`, `site/foto/`, `site/logos/`, `docs/` |
 | **ChatGPT / Codex** | indeling, ontwerp, navigatie, weergave | `site/index.html` en nieuwe bestanden onder `site/assets/` |
+| **Claude (chat D)** | alternatieve frontend | `site/claude/` |
 | **Dave** | eindredactie, keuzes, contact met de club | alles |
 
 De precieze regels staan in [`AGENTS.md`](AGENTS.md) (voor ChatGPT/Codex) en
@@ -32,6 +33,7 @@ site/            de website zoals hij gepubliceerd wordt (GitHub Pages)
   beelden.json   beeldendatabank: alle beelden met koppelingen (Claude, gegenereerd)
   media.json     hoofdbeeld per onderwerp, oud formaat (Claude, gegenereerd)
   clublogos.json logo per club, ook per periode (Claude, gegenereerd)
+  claude/        alternatieve frontend van Claude (chat D), naast het ontwerp van ChatGPT
   foto/          spelers- en selectiefoto's, webformaat (Claude)
   logos/         clublogo's (Claude)
 docs/            datamodel, updateprocedure, beeldendatabank, beeldbank op R2
@@ -48,6 +50,7 @@ Open daarna http://localhost:8000.
 
 ## Bijwerken na een wedstrijd
 
-Gaat automatisch: na elke wedstrijd voert de workflow `wedstrijd-invoeren.yml` het duel in uit twee
-bronnen (ESPN + Wikipedia) via de wachtrij van het beheerscherm; daarna bouwt en publiceert de site zichzelf.
+Gaat automatisch: een uur na afloop van elke wedstrijd voert de workflow `wedstrijd-invoeren.yml` het duel in uit twee
+bronnen (ESPN + het clubverslag op vvv-venlo.nl) via de wachtrij van het beheerscherm; Wikipedia vult daarna kaarten,
+scheidsrechter en toeschouwers aan. Daarna bouwt en publiceert de site zichzelf.
 Zie [`docs/UPDATE.md`](docs/UPDATE.md), ook voor de handmatige terugvaloptie.

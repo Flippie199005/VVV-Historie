@@ -25,6 +25,7 @@ import json, os, sys, collections
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 from build_stats import OFFICIEEL, seizoen_van, wedstrijd_ids, tijdperk, uitslag, wedstrijd_naam, stand, ref
+import aftrap as _aftrap
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, '..', 'site')
@@ -213,7 +214,7 @@ def main():
 
     # ---------- mijlpalen bij de komende wedstrijden ----------
     gespeeld = {(m['d'], m['o']) for m in M}
-    def aftrap(f): return datetime.fromisoformat(f"{f['d']}T{f.get('t') or '20:00'}").replace(tzinfo=ZoneInfo('Europe/Amsterdam'))
+    aftrap = _aftrap.aanvang
     # komend = nog niet afgetrapt; is de aftrap voorbij en staat het duel nog niet in data.json: "uitslag volgt"
     fx = sorted([f for f in d.get('fixtures', []) if not f.get('af') and aftrap(f) > nu and (f['d'], f['o']) not in gespeeld],
                 key=lambda f: f['d'] + (f.get('t') or ''))

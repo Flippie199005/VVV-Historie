@@ -1,6 +1,6 @@
 """Build one consistent dataset (data.json) for the VVV history website."""
-import sys, re, json, collections, unicodedata
-from datetime import date, datetime
+import sys, os, re, json, collections, unicodedata
+from datetime import date, datetime, timedelta
 import openpyxl
 
 sys.argv = ['x', 'hist_all.txt']
@@ -10,6 +10,7 @@ judge, confirm_att, confirm_sv, WF = setup(H, TM, same_person, surname, parse_sv
 for a in afw:
     a['wf'], a['oordeel'] = judge(a)
 
+if not os.path.exists('base_v1.xlsx'): sys.exit('base_v1.xlsx ontbreekt: draai eerst build.py (UPDATE.md, 0. Werkmap)')
 wb = openpyxl.load_workbook('base_v1.xlsx')
 LEVEL = {r[0]: r[1] for r in wb['Controle per seizoen'].iter_rows(min_row=2, values_only=True) if r[0] and '-' in str(r[0])}
 LEVEL.setdefault('2026-2027', 'Eerste Divisie')
@@ -333,6 +334,7 @@ for m in M:
 # ---------- fixtures (rest of current season, Transfermarkt) ----------
 FX = []
 today = date.today()
+import aftrap as _aftrap
 for t in TM:
     if t['y'] == 2026 and t['date'] and not t['score'] and t['date'] >= date(2026, 11, 27):
         vh = t['vvv_home']; opp = t['away'] if vh else t['home']
@@ -342,7 +344,9 @@ for f in FX:
     if f['o'] not in ALLO:
         k = next((o for o in ALLO if o.startswith(f['o']) or f['o'].startswith(o)), None)
         if k: f['o'] = k
-    if f['d'] < today.isoformat(): f['af'] = 1
+    # een duel dat nog niet is ingevoerd blijft AF_NA_DAGEN dagen 'aan de beurt' (automatische invoer, "uitslag volgt"); daarna
+    # geldt het als verplaatst/afgelast en vraagt het om een regel in fx_override.txt (scripts/check.py meldt het)
+    if f['d'] < (today - timedelta(days=_aftrap.AF_NA_DAGEN)).isoformat(): f['af'] = 1
 # verplaatste/afgelaste duels: fx_override.txt  (oude datum|nieuwe datum|aftrap|deel van tegenstandernaam|notitie)
 if os.path.exists('fx_override.txt'):
     for _l in open('fx_override.txt', encoding='utf-8'):
@@ -353,6 +357,10 @@ if os.path.exists('fx_override.txt'):
                 f['d'] = _n; f.pop('af', None)
                 if _t: f['t'] = _t
                 if _note: f['note'] = _note
+# aanvangstijd van komende duels uit ESPN (scripts/aftrap_ophalen.py); een tijd uit fx_override.txt wint
+_AFT = _aftrap.lees_aftrap()
+for f in FX:
+    if not f.get('t') and f['d'] in _AFT: f['t'] = _AFT[f['d']]
 FX.sort(key=lambda x: x['d'])
 
 # ---------- friendlies ----------
@@ -1324,9 +1332,11 @@ def _selectie(ms):
             else: r['oefen'] += 1
     return sorted(sel.values(), key=lambda r: ({'K': 0, 'V': 1, 'M': 2, 'A': 3}.get(r['pos'], 4), -r['officieel'], r['naam']))
 _d['seizoen_delen'] = {}
-_seen_w = collections.Counter(); _WID = {}
-for _m in _d['matches']:
-    _seen_w[_m['d']] += 1; _WID[id(_m)] = _m['d'] if _seen_w[_m['d']] == 1 else f"{_m['d']}-{_seen_w[_m['d']]}"
+# Vaste wedstrijd-ID's (chat C, 14-12-2026): veld `wid` per duel, vastgelegd in wedstrijd_ids.json; duels van
+# dezelfde dag staan in de volgorde van hun ID. Nieuwe duels via het beheerscherm komen verderop (zie onderaan).
+import wedstrijd_ids
+wedstrijd_ids.zet(_d['matches'])
+_WID = {id(_m): _m['wid'] for _m in _d['matches']}
 if os.path.exists('sportclub_venlo54.json'):
     _SV = json.load(open('sportclub_venlo54.json', encoding='utf-8'))
     _sz0 = '1954-1955'
@@ -1508,8 +1518,7 @@ for _fn, _key in (('extra_competitie.json', 'extra_competitie'), ('periodetitels
                 for _v in _e.get('vvv', []):
                     _mm = [m for m in _d['matches'] if m['d'] == _v['d'] and m['o'] == _v['o']]
                     assert len(_mm) == 1, f'extra_competitie: wedstrijd {_v} niet gevonden'
-                    _v['w'] = _v['d'] if sum(1 for m in _d['matches'] if m['d'] == _v['d']) == 1 else None   # wedstrijd-ID
-                    assert _v['w'], f'extra_competitie: twee wedstrijden op {_v["d"]}'
+                    _v['w'] = _mm[0]['wid']   # wedstrijd-ID (vast, zie wedstrijd_ids.py)
         _d[_key] = _x
 # ---------- nacompetitie (poules) ----------
 # Bron: pipeline/nacompetitie.json (uitslagen per groep, twee bronnen per seizoen). De stand wordt hier
@@ -1536,7 +1545,7 @@ for _s, _nc in sorted(_NC.items()):
             if len(_m) != 1:
                 _ncfout.append(f'{_s}: geen eigen duel voor {a}-{b}' if not _m else
                                f'{_s}: meer eigen duels voor {a}-{b} ({", ".join(m["d"] for m in _m)}); geef de datum als 5e element'); continue
-            _m = _m[0]; _ids.append(_m['d'])
+            _m = _m[0]; _ids.append(_m['wid'])
             if (_m['gf'], _m['ga']) != (_gf, _ga): _ncfout.append(f"{_s} {_m['d']}: bron {_gf}-{_ga}, eigen {_m['gf']}-{_m['ga']}")
         _gr = {'naam': _g['naam'], 'uitslagen': _u, 'wedstrijden': sorted(_ids)}
         if _g.get('finale'):
@@ -1557,7 +1566,7 @@ for _s, _nc in sorted(_NC.items()):
             _gr['stand'] = {'src': 'berekend uit de uitslagen; ' + ', '.join(_nc['bronnen']), 'rows': _rows}
         _groepen.append(_gr)
     _alle = sorted(i for g in _groepen for i in g['wedstrijden'])
-    _los = [m['d'] for m in _pm if m['d'] not in _alle]
+    _los = [m['wid'] for m in _pm if m['wid'] not in _alle]
     if _los: _ncfout.append(f'{_s}: eigen P-duels niet in nacompetitie: {_los}')
     _d['nacompetitie'][_s] = {k: v for k, v in {
         'naam': _nc['naam'], 'opzet': _nc['opzet'], 'punten_winst': _pw, 'groepen': _groepen,
@@ -1604,6 +1613,12 @@ for _sn, _lst in list(_d['squads']['s'].items()):
                                                 'via': 'opstelling'} for i in _extra]
         _aangevuld[_sn] = len(_extra)
 print('selecties aangevuld uit opstellingen:', _aangevuld)
+# ---------- vaste wedstrijd-ID's: duels die de beheerlaag nog toevoegde ----------
+# Eerder gegeven ID's mogen niet verschuiven (beelden en verwijzingen hangen eraan); een nieuw duel op een dag
+# met al een duel krijgt het volgende nummer en wordt vastgelegd in wedstrijd_ids.json.
+wedstrijd_ids.zet(_d['matches'])
+for _m in _d['matches']:
+    assert id(_m) not in _WID or _m['wid'] == _WID[id(_m)], f"wedstrijd-ID verschoven: {_WID[id(_m)]} -> {_m['wid']}"
 _s = json.dumps(_d, ensure_ascii=False, separators=(',', ':'))
 open('site/data.json', 'w', encoding='utf-8').write(_s)
 import hashlib

@@ -1,0 +1,27 @@
+{
+ "_uitleg": "Vaste wedstrijd-ID's voor dagen met meer dan één duel (chat C, besluit Dave 14-12-2026). Sleutel: \"datum|tegenstander\" zoals in data.json; waarde: het ID (de datum, of datum-2, datum-3). Alleen aanvullen, nooit wijzigen: build_data.py (wedstrijd_ids.py) doet dat vanzelf bij een nieuw tweede duel op een dag. Een duel dat niet in dit bestand staat, krijgt het eerstvolgende vrije nummer van die dag. Staan duels op een dag in een andere volgorde dan hun ID, dan zet de bouw ze op volgorde van het ID.",
+ "ids": {
+  "1907-04-14|Helmond (HVV Helmond)": "1907-04-14-2",
+  "1907-04-14|Willem II 2 (Tilburg)": "1907-04-14",
+  "1927-05-08|Bleijerheide": "1927-05-08",
+  "1927-05-08|NOAD": "1927-05-08-2",
+  "1954-08-22|DOS": "1954-08-22",
+  "1954-08-22|Feyenoord": "1954-08-22-2",
+  "1954-09-12|De Graafschap": "1954-09-12",
+  "1954-09-12|Limburgia": "1954-09-12-2",
+  "1954-09-26|BVV": "1954-09-26-2",
+  "1954-09-26|Fortuna '54": "1954-09-26",
+  "1954-10-10|BVC Den Haag": "1954-10-10",
+  "1954-10-10|PSV": "1954-10-10-2",
+  "1954-10-31|BVC Utrecht": "1954-10-31",
+  "1954-10-31|NAC Breda": "1954-10-31-2",
+  "1954-11-07|Rapid '54": "1954-11-07",
+  "1954-11-07|Sittardia": "1954-11-07-2",
+  "1954-11-14|Alkmaar '54": "1954-11-14",
+  "1954-11-14|Excelsior": "1954-11-14-2",
+  "1965-08-15|Helmond Sport": "1965-08-15",
+  "1965-08-15|Montagnards": "1965-08-15-2",
+  "2007-07-28|FC Eindhoven": "2007-07-28",
+  "2007-07-28|Helmond Sport": "2007-07-28-2"
+ }
+}

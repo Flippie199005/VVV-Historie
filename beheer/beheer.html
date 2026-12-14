@@ -172,8 +172,8 @@ async function laadAlles(){
   for(const s of ST.data.staff||[]){zet(s.id,s.n,{T:'trainer',Z:'voorzitter',B:'bestuur'}[s.f]||'clubmens')}
   ST.persMap=pm;ST.personen=Object.values(pm).sort((a,b)=>a.n.localeCompare(b.n,'nl'));
   // wedstrijden met vaste ID (datum, tweede op dezelfde dag: datum-2), zoals op de site
-  const K=['VVV-Venlo','VVV','FC VVV'];const gezien={};
-  ST.wed=ST.data.matches.map((m,i)=>{gezien[m.d]=(gezien[m.d]||0)+1;const wid=gezien[m.d]>1?`${m.d}-${gezien[m.d]}`:m.d;
+  const K=['VVV-Venlo','VVV','FC VVV'];
+  ST.wed=ST.data.matches.map((m,i)=>{const wid=m.wid;
     const n=m.n||(m.h?`${K[m.k||0]} - ${m.o}`:`${m.o} - ${K[m.k||0]}`);return {wid,i,m,n,s:m.s||seizoenVan(m.d)}});
   ST.wedMap=Object.fromEntries(ST.wed.map(w=>[w.wid,w]));
   ST.seizoenen=[...new Set([...ST.wed.map(w=>w.s),...Object.keys(ST.data.tables||{})])].sort();

@@ -16,6 +16,8 @@ Alle vaste afspraken (telregels, bronnen, taak- en chatverdeling A–F) staan in
 - beeldendatabank: `pipeline/beelden/catalogus.json` → `site/beelden.json` en `site/media.json`
   (zie `docs/BEELDEN.md`), bestanden in `site/foto/` en `site/logos/` (zie `docs/MEDIA.md`)
 - `pipeline/personen_ids.tsv` – vaste persoons-ID's: alleen aanvullen, nooit wijzigen
+- `pipeline/wedstrijd_ids.json` – vaste wedstrijd-ID's (`wid`) op dagen met meer dan één duel: wordt door de bouw aangevuld, nooit wijzigen
+- `pipeline/aftrap.json` – aanvangstijden van komende duels (ESPN): gegenereerd door `scripts/aftrap_ophalen.py`, nooit met de hand (een tijd met de hand komt in `fx_override.txt`)
 - `docs/` en `scripts/`
 
 ## Beelden uit de inbox
@@ -25,9 +27,9 @@ tweede bron ze noemt. Haal dan `status` weg en draai `build_beelden.py`. Records
 beschreven en wachten alleen nog op toestemming voor publicatie; die komen niet in `beelden.json`.
 
 ## Werkwijze
-- Bijwerken na een wedstrijd gaat automatisch (`wedstrijd-invoeren.yml`, ESPN + Wikipedia via de wachtrij);
+- Bijwerken na een wedstrijd gaat automatisch, een uur na afloop (`wedstrijd-invoeren.yml`, ESPN + clubverslag vvv-venlo.nl via de wachtrij, Wikipedia vult daarna aan; tijdregels in `pipeline/aftrap.py`, parser getest met `pipeline/test_club.py`);
   `docs/UPDATE.md` beschrijft dat en de handmatige terugvaloptie. Er is geen andere updateprocedure.
-- Gegevens alleen opnemen als twee onafhankelijke bronnen ze bevestigen. Uitzondering: voor de
+- Gegevens alleen opnemen als twee onafhankelijke bronnen ze bevestigen (voetbalarchieven.nl is een volwaardige bron en telt als één van de twee; video's mogen heel of als fragment op de site, zie AFSPRAKEN). Uitzondering: voor de
   amateurtijd (vóór 1954) is één bron genoeg; zulke duels krijgen `een_bron: true`. Brondata:
   `pipeline/amateur/wedstrijden.json`.
 - Telregels:

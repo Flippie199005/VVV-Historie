@@ -115,8 +115,8 @@ def main():
             kand = []
             for delta in (0, -1, 1):
                 dd = (date.fromisoformat(d) + timedelta(days=delta)).isoformat()
-                for j, m in enumerate(perdag.get(dd, [])):
-                    wid = dd if j == 0 else f'{dd}-{j + 1}'
+                for m in perdag.get(dd, []):
+                    wid = m['wid']
                     if any(t in norm(besch) for t in tokens(m['o'])): kand.append((abs(delta), wid, m))
             if not kand and len(perdag.get(d, [])) == 1 and re.search(r'tegen|wedstrijd|spelmoment|doelpunt', besch, re.I):
                 kand = [(0, d, perdag[d][0])]

@@ -11,8 +11,12 @@ Algemene afspraken
   `players` (`i`). Die index kan verschuiven als er een oude wedstrijd met een nieuwe speler
   bijkomt. Gebruik daarom in URL's en koppelingen het vaste veld **`id`** van de persoon
   (bijv. `huub-vercoulen`); dat verandert nooit.
-- Wedstrijden zijn gesorteerd op datum. Vaste wedstrijd-ID: de datum; een tweede wedstrijd
-  op dezelfde dag krijgt `-2` (bijv. `1965-08-15-2`).
+- Wedstrijden zijn gesorteerd op datum, en binnen één dag op volgorde van hun ID. Vaste wedstrijd-ID: de datum;
+  een tweede wedstrijd op dezelfde dag krijgt `-2` (bijv. `1965-08-15-2`), een derde `-3`. Dat ID staat als veld
+  **`wid`** bij elke wedstrijd in `data.json`; gebruik dat veld en leid het niet af uit de volgorde. Voor dagen met meer
+  dan één duel liggen de ID's vast in `pipeline/wedstrijd_ids.json` (sleutel `datum|tegenstander`, alleen aanvullen,
+  gedaan door `pipeline/wedstrijd_ids.py` bij de bouw), zodat een ID nooit verschuift (besluit Dave 14-12-2026).
+  Let op: gebruik niet `id` voor een wedstrijd; de frontends zetten `m.id` bij het laden op de index in de lijst.
 
 ## Top-level
 
@@ -73,10 +77,11 @@ Algemene afspraken
 | Veld | Voorbeeld | Betekenis |
 |---|---|---|
 | `d` | `"1954-11-28"` | datum |
+| `wid` | `"1965-08-15-2"` | vast wedstrijd-ID: de datum, bij een tweede duel op dezelfde dag `-2`, enz. Verandert nooit; ook de verwijzingen `w` in `stats.json`, `week.json` en de beeldbank gebruiken dit ID. Zie *Algemene afspraken* (besluit Dave 14-12-2026) |
 | `c` | `"C"` | wedstrijdtype |
 | `tp` | `"A"` | tijdperk: `A` = amateurtijd (vóór het betaald voetbal, 1903–1954, plus de 9 duels van VVV in de afgebroken KNVB-amateurcompetitie najaar 1954 en de Zilveren Bal 1954). Ontbreekt = betaald voetbal |
 | `bronnen` | `["Limburger Koerier 1905-12-29"]` | bronnen van een amateurduel, of krantenverslagen (Delpher) bij een profduel uit 1954-55 |
-| `bronnenlijst` | lijst | per wedstrijd welke bronnen welke gegevens leveren: `[{naam, link?, velden[], verschillen?[], beoordeling?, notitie?}]`. `beoordeling` = uitkomst van het nazoeken van de verschillen van die bron (bijv. 'drie andere bronnen geven de 18e minuut; Wikipedia wijkt af'); zo'n verschil telt niet meer als open. `velden` in gewone woorden: welke gegevens met deze bron gecontroleerd zijn (uitslag, doelpunten, opstelling, wissels, kaarten, toeschouwers, scheidsrechter, ruststand, verslag). `verschillen` = waar deze bron afwijkt van wat op de site staat. Afgeleid uit `src` en `bronnen`, aangevuld met `pipeline/wedstrijd_bronnen.json` en, voor competitieduels in het betaald voetbal, de RSSSF-seizoenspagina's in `pipeline/rsssf/` (bron `RSSSF – Nederland JJJJ/JJ`, veld uitslag; verschil als de uitslag afwijkt; zie `pipeline/rsssf.py`) en Wikipedia in `pipeline/wikipedia/` (bron `Wikipedia – <paginatitel>`; per wedstrijd veld voor veld vergeleken: uitslag, ruststand, doelpunten met maker en minuut, toeschouwers, scheidsrechter en basisopstelling; zie `pipeline/wikipedia.py`). Minuten die één minuut verschillen en toeschouwersaantallen die minder dan 1% verschillen gelden niet als verschil. `link` kan `beeld:<id>` zijn (een beeld uit de beeldbank). Clubarchief/historiesite heeft nooit een link. Een bron die een wedstrijd met gegevens noemt (Transfermarkt, voetbal.com, Wikipedia …) telt altijd ook voor de uitslag. Het clubarchief staat alleen bij wedstrijden die echt van de historiesite komen: niet bij `src.m = "toegevoegd"`, en bij oefenduels alleen als `src.b = "site"` (bij `"WP"` is Wikipedia de bron) |
+| `bronnenlijst` | lijst | per wedstrijd welke bronnen welke gegevens leveren: `[{naam, link?, velden[], verschillen?[], beoordeling?, notitie?}]`. `beoordeling` = uitkomst van het nazoeken van de verschillen van die bron (bijv. 'drie andere bronnen geven de 18e minuut; Wikipedia wijkt af'); zo'n verschil telt niet meer als open. `velden` in gewone woorden: welke gegevens met deze bron gecontroleerd zijn (uitslag, doelpunten, opstelling, wissels, kaarten, toeschouwers, scheidsrechter, ruststand, verslag). `verschillen` = waar deze bron afwijkt van wat op de site staat. Afgeleid uit `src` en `bronnen`, aangevuld met `pipeline/wedstrijd_bronnen.json` en, voor competitieduels in het betaald voetbal, de RSSSF-seizoenspagina's in `pipeline/rsssf/` (bron `RSSSF – Nederland JJJJ/JJ`, veld uitslag; verschil als de uitslag afwijkt; zie `pipeline/rsssf.py`) en Wikipedia in `pipeline/wikipedia/` (bron `Wikipedia – <paginatitel>`; per wedstrijd veld voor veld vergeleken: uitslag, ruststand, doelpunten met maker en minuut, toeschouwers, scheidsrechter en basisopstelling; zie `pipeline/wikipedia.py`). Minuten die één minuut verschillen en toeschouwersaantallen die minder dan 1% verschillen gelden niet als verschil. `link` kan `beeld:<id>` zijn (een beeld uit de beeldbank). Clubarchief/historiesite heeft nooit een link. Automatisch ingevoerde duels (`wedstrijd-invoeren.yml`) hebben de bronnen `ESPN <datum>` en `vvv-venlo.nl – <titel van het verslag>` (of `Wikipedia – <paginatitel>` als die er eerder was); het clubverslag geeft uitslag, ruststand, doelpunten en de opstelling van VVV, geen kaarten, toeschouwers of scheidsrechter. Een bron die een wedstrijd met gegevens noemt (Transfermarkt, voetbal.com, Wikipedia …) telt altijd ook voor de uitslag. Het clubarchief staat alleen bij wedstrijden die echt van de historiesite komen: niet bij `src.m = "toegevoegd"`, en bij oefenduels alleen als `src.b = "site"` (bij `"WP"` is Wikipedia de bron) |
 | `broncontrole` | object | samenvatting van `bronnenlijst`: per gegeven het aantal bronnen dat het bevestigt (`uitslag`, `opstelling`, `doelpunten`), `verschillen` (aantal open afwijkingen), `verschillen_beoordeeld` (aantal nagezochte afwijkingen) en `alleen_clubarchief` (gegevens die nog alleen uit het clubarchief komen). Het clubarchief (historiesite) verdwijnt op termijn als bron, omdat deze site de opvolger wordt; `docs/CONTROLE.md` telt per seizoen de duels waarvan de uitslag nog alleen uit het clubarchief komt |
 | `een_bron` | `true` | gebaseerd op één bron (toegestaan voor de amateurtijd); toon bijv. "bron: één krantenverslag" |
 | `plaats` | `"Roermond"` | speelplaats, als bekend |
@@ -196,7 +201,18 @@ Na 1994-95 ontbreekt plek 10.
 Amateurseizoenen 1911-12 t/m 1953-54 (bron voetbalarchieven.nl) hebben daarnaast `competitie` (bijv. `"2e klasse B"`) en `amateur: true`; VVV staat daar als `"VVV"`. Voor 1911-13, 1914-15 en 1922-23 t/m 1943-44 bestaan wel standen maar (nog) geen duels.
 
 ## Programma `fixtures[]`
-`{ "d": datum, "t": "18:45", "h": 1, "o": tegenstander, "n": wedstrijdnaam, "c": type, "note": tekst }`
+`{ "d": datum, "t": "18:45", "h": 1, "o": tegenstander, "n": wedstrijdnaam, "c": type, "note": tekst, "af": 1 }`
+
+`t` = aanvangstijd in Nederlandse tijd, `HH:MM`; ontbreekt als die nog niet bekend is (de automatische invoer rekent dan met
+20:00). Bron, in volgorde van voorrang: `pipeline/fx_override.txt` (met de hand, bijv. bij een verplaatst duel),
+`pipeline/aftrap.json` (opgehaald bij ESPN door `scripts/aftrap_ophalen.py`, sleutel = speeldatum, niet met de hand te bewerken).
+`af: 1` = duel dat nog niet is ingevoerd en al meer dan 7 dagen voorbij is (verplaatst of afgelast; zet een regel in
+`fx_override.txt`; `scripts/check.py` meldt het). Tot 7 dagen na de speeldatum blijft een nog niet ingevoerd duel gewoon in het
+programma staan: de automatische invoer (`wedstrijd-invoeren.yml`) en "uitslag volgt" gebruiken dat.
+
+**Moment van invoer** (besluit Dave 14-12-2026): een uur na afloop. Afloop = aanvang + 115 minuten, invoertijd = afloop + 60 minuten
+(`pipeline/aftrap.py` is de enige plek met die regels). Een verlenging of strafschoppenserie hoeft er niet in: de invoer wacht tot ESPN het
+duel als afgelopen meldt en probeert het anders bij de volgende poging opnieuw.
 
 ## Clubs
 `clubs[naam] = [land, status, notitie?]` — status `b` betaald voetbal, `o` opgeheven/amateur, `?` onbekend.
@@ -255,7 +271,7 @@ datum een officieel duel zonder opstelling is; toon dan bijv. "volgens bekende o
 
 Een wedstrijdverwijzing (`debuut`, `eerste`, enz.) is `{w: wedstrijd-ID, d: datum, naam, uitslag, c, strafschoppen?}`; `strafschoppen` staat er alleen bij een serie, in dezelfde volgorde als `uitslag` (thuis-uit).
 
-Afgeleide waarden worden niet in een frontend berekend (besluit 10-12-2026). Nog over te zetten naar de pipeline: reeksen en minuten (in `stats.json`).
+Afgeleide waarden worden niet in een frontend berekend (besluit 10-12-2026). Alles wat de frontends vroeger zelf telden staat nu in `stats.json` en `week.json` (o.a. `ranglijsten.*.reeksen`, `meeste_minuten` en `minuten_per_wedstrijd`); er is niets meer over te zetten.
 
 ### Stadions (bron `pipeline/stadions.json`, rekenregels `pipeline/stadions.py`)
 Ruwe gegevens (chat A en B): het register `stadions` (vaste ID, naam, plaats, sponsornamen per periode, aliassen), `thuisstadions` (per club in welke periode welk stadion) en `wedstrijden` (afwijkende speelplaats per wedstrijd, met `bron`, eventueel `neutraal`). Voorrang per wedstrijd: `wedstrijden` in stadions.json > veld `stadion` in data.json > thuisstadion van de thuisclub op die datum (dan `afgeleid`). Een stadion-ID verandert nooit.
@@ -284,7 +300,7 @@ moet werken zolang ze ontbreken.
 
 | Veld | Waar | Inhoud |
 |---|---|---|
-| `seizoensinfo` | top-level | `{seizoen: {shirtsponsor, kledingmerk, logo: beeld-ID, tenue: beeld-ID}}` |
+| `seizoensinfo` | top-level | `{seizoen: {shirtsponsor, kledingmerk, logo: beeld-ID, tenue: beeld-ID}}`. Sponsors worden voorlopig niet geregistreerd (besluit Dave 14-12-2026); het veld blijft gepland en leeg |
 | `van`, `naar` | speler | lijst `[{seizoen, club, soort: "transfer"/"huur"/"jeugd"/"einde loopbaan"}]` |
 
 ## Beheerlaag `pipeline/beheer/beheer_data.json` (besluit Dave 10-12-2026)

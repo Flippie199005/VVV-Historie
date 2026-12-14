@@ -47,8 +47,8 @@ def zoek_wedstrijd(dt, hint):
     kand = []
     for delta in (0, -1, 1):
         dd = (date.fromisoformat(dt) + timedelta(days=delta)).isoformat()
-        for j, m in enumerate(perdag.get(dd, [])):
-            mid = dd if j == 0 else f'{dd}-{j + 1}'
+        for m in perdag.get(dd, []):
+            mid = m['wid']
             toks = [t for t in norm(m['o']).split() if len(t) >= 3 and t not in ('vvv', 'venlo')]
             score = sum(t in norm(hint) for t in toks)
             kand.append((-score, abs(delta), mid, m))

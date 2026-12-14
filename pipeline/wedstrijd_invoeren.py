@@ -22,9 +22,11 @@ Wacht op Wikipedia zolang daar de uitslag nog niet staat. Draaien vanuit pipelin
   python3 wedstrijd_invoeren.py --datum 2026-12-08 --droog   ook een al ingevoerd duel (ter controle)
 """
 import difflib, glob, json, os, re, sys, unicodedata, urllib.request
+from html.parser import HTMLParser
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import wikipedia as wp
+import aftrap
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, '..', 'site', 'data.json')
@@ -185,6 +187,137 @@ def kaarten_van(tekst, naam, uit, vvv=True):
                 uit['kaarten'].append({'m': minuut(a[-1]), 'naam': naam, 'vvv': vvv, 'k': 'r'})
 
 
+# ---------------------------------------------------------------- clubverslag (vvv-venlo.nl)
+CLUB = 'https://www.vvv-venlo.nl'
+MAANDEN = {m: i + 1 for i, m in enumerate('januari februari maart april mei juni juli augustus september oktober november december'.split())}
+
+
+class _Tekst(HTMLParser):
+    """HTML → platte tekst met een regel per blok (p, br, li, h1-h6, div)."""
+    BLOK = {'p', 'br', 'li', 'div', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'tr', 'section', 'article'}
+
+    def __init__(self):
+        super().__init__(); self.d = []; self.skip = 0
+    def handle_starttag(self, tag, a):
+        if tag in ('script', 'style'): self.skip += 1
+        if tag in self.BLOK: self.d.append('\n')
+    def handle_endtag(self, tag):
+        if tag in ('script', 'style'): self.skip = max(0, self.skip - 1)
+        if tag in self.BLOK: self.d.append('\n')
+    def handle_data(self, s):
+        if not self.skip: self.d.append(s)
+
+
+def html_tekst(h):
+    p = _Tekst(); p.feed(h)
+    return [re.sub(r'\s+', ' ', r.replace('\xa0', ' ')).strip() for r in ''.join(p.d).split('\n') if r.strip()]
+
+
+def haal_tekst(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+        return r.read().decode('utf-8', 'replace')
+
+
+def _min(s, extra):
+    """Minuut uit het clubverslag: een kaal getal; de schrijfwijze (90+2) komt van de andere bron."""
+    return (None, int(s) + int(extra or 0))
+
+
+def _splits(s, scheiders):
+    """Splitst op de tekens in scheiders, maar niet binnen haakjes."""
+    delen, diep, huidig = [], 0, ''
+    for ch in s:
+        if ch == '(': diep += 1
+        elif ch == ')': diep -= 1
+        if diep == 0 and ch in scheiders: delen.append(huidig); huidig = ''
+        else: huidig += ch
+    return delen + [huidig]
+
+
+def _speler(tok):
+    """'Naam' of 'Naam (59. Invaller)' of 'Naam (59. Invaller (80. Tweede))' → (basis, [(minuut, in, uit), ...])."""
+    m = re.match(r'^(.*?)\s*\((.*)\)\s*$', tok.strip())
+    if not m: return tok.strip(), []
+    naam, inner = m.group(1).strip(), m.group(2)
+    w = re.match(r'^(\d+)(?:\+(\d+))?\.\s*(.+)$', inner.strip())
+    if not w: return naam, []
+    nxt_naam, vervolg = _speler(w.group(3))
+    return naam, [(_min(w.group(1), w.group(2)), nxt_naam, naam)] + vervolg
+
+
+def club_parse(regels, url, titel=''):
+    """Regels van een clubverslag → dezelfde vorm als espn()/wikipedia(); None als de vaste blokken ontbreken.
+    Blokken: kopregel 'Thuis – Uit: 6-2 (2-1)', doelpuntenlijst 'minuut. Naam stand', 'Opstelling VVV-Venlo: ...'."""
+    kop = None
+    for k, r in enumerate(regels):
+        m = re.match(r'^\**\s*(.+?)\s+[–—]\s+(.+?)\s*:\s*(\d+)\s*-\s*(\d+)\s*(?:\(\s*(\d+)\s*-\s*(\d+)\s*\))?\s*\**$', r)
+        if m: kop = (k, m); break
+    if not kop: return None
+    k0, m = kop
+    thuis, uit, sh, su = m.group(1).strip(' *'), m.group(2).strip(' *'), int(m.group(3)), int(m.group(4))
+    vvv_thuis = 'vvv' in thuis.lower()
+    if vvv_thuis == ('vvv' in uit.lower()): return None
+    out = {'bron': 'vvv-venlo.nl', 'url': url, 'titel': titel, 'thuis_naam': thuis, 'uit_naam': uit, 'vvv_thuis': vvv_thuis,
+           'thuis': sh, 'uit': su, 'ht': (int(m.group(5)), int(m.group(6))) if m.group(5) else (None, None),
+           'a': None, 'rf': None, 'goals': [], 'kaarten': [], 'wissels': [], 'basis': [], 'bank': []}
+    ph = pu = 0
+    for r in regels[k0 + 1:]:
+        g = re.match(r'^(\d{1,3})(?:\+(\d{1,2}))?\.\s+(.+?)\s+(\d+)-(\d+)$', r)
+        if not g: continue
+        h, a = int(g.group(4)), int(g.group(5))
+        if (h, a) == (ph + 1, pu): thuis_scoort = True
+        elif (h, a) == (ph, pu + 1): thuis_scoort = False
+        else: return None                                   # stand loopt niet netjes op: niet vertrouwen
+        ph, pu = h, a
+        out['goals'].append({'m': _min(g.group(1), g.group(2)), 'naam': g.group(3).strip(), 'vvv': thuis_scoort == vvv_thuis, 'f': None})
+    if (ph, pu) != (sh, su): return None
+    for k, r in enumerate(regels[k0 + 1:]):
+        if re.match(r'^\**\s*Opstelling\s+VVV', r, re.I):
+            tekst = r.split(':', 1)[1].strip() if ':' in r else ''
+            if not tekst.strip(' *'):
+                rest = regels[k0 + 1 + k + 1:]; tekst = rest[0] if rest else ''
+            tekst = tekst.strip(' *.')
+            for groep in _splits(tekst, ';'):
+                if ':' in re.sub(r'\([^)]*\)', '', groep): groep = groep.rsplit(':', 1)[1]
+                for tok in _splits(groep, ','):
+                    if not tok.strip(): continue
+                    naam, wissels = _speler(tok)
+                    out['basis'].append({'naam': naam})
+                    for mm, i, u in wissels: out['wissels'].append({'m': mm, 'in': i, 'uit': u})
+            break
+    return out
+
+
+def club(fix):
+    """Zoekt het verslag van dit duel op vvv-venlo.nl/nieuws. Een verslag telt alleen als de kop de juiste tegenstander en de
+    juiste thuis/uit-verdeling heeft en de datum boven het verslag 0 tot 3 dagen na de speeldatum ligt (voorkomt het verslag van
+    de heen- of terugwedstrijd). None als het er niet staat, niet te lezen is of niet klopt."""
+    try: index = haal_tekst(f'{CLUB}/nieuws')
+    except Exception as ex: print(f'  club: nieuwsoverzicht niet bereikbaar ({ex})'); return None
+    links = []
+    for u in re.findall(r'href="((?:https://www\.vvv-venlo\.nl)?/nieuws/[^"#?]+)"', index):
+        u = u if u.startswith('http') else CLUB + u
+        if u.rstrip('/') != f'{CLUB}/nieuws' and u not in links: links.append(u)
+    speel = datetime.fromisoformat(fix['d']).date()
+    for u in links[:12]:
+        try: h = haal_tekst(u)
+        except Exception: continue
+        regels = html_tekst(h)
+        dag = next((datetime(int(m.group(3)), MAANDEN[m.group(2).lower()], int(m.group(1))).date() for r in regels[:40]
+                    for m in [re.search(r'(?:maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag)\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})', r, re.I)]
+                    if m and m.group(2).lower() in MAANDEN), None)
+        if not dag or not (0 <= (dag - speel).days <= 3): continue
+        tm = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
+        titel = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', tm.group(1))).strip() if tm else ''
+        c = club_parse(regels, u, titel)
+        if not c: continue
+        tegen = c['uit_naam'] if c['vvv_thuis'] else c['thuis_naam']
+        a, b = kaal(tegen), kaal(fix['o'])
+        if c['vvv_thuis'] != bool(fix['h']) or not (a in b or b in a or difflib.SequenceMatcher(None, a, b).ratio() >= 0.8): continue
+        return c
+    return None
+
+
 # ---------------------------------------------------------------- personen
 class Personen:
     def __init__(self, d):
@@ -222,23 +355,23 @@ def gelijk_min(a, b, marge=1):
 def samenvoegen(fix, e, w, pers):
     h = 1 if e['vvv_thuis'] else 0
     if (e['thuis'], e['uit']) != (w['thuis'], w['uit']) or e['vvv_thuis'] != w['vvv_thuis']:
-        meld(f"{fix['d']} {fix['o']}: uitslag verschilt (ESPN {e['thuis']}-{e['uit']}, Wikipedia {w['thuis']}-{w['uit']}); niets ingevoerd")
+        meld(f"{fix['d']} {fix['o']}: uitslag verschilt (ESPN {e['thuis']}-{e['uit']}, {w['bron']} {w['thuis']}-{w['uit']}); niets ingevoerd")
         return None, []
     gf, ga = (e['thuis'], e['uit']) if h else (e['uit'], e['thuis'])
     v = {'d': fix['d'], 'c': fix['c'], 'h': h, 'o': fix['o'], 'gf': gf, 'ga': ga}
     if fix.get('t'): v['t'] = fix['t']
     if None not in e['ht'] and tuple(e['ht']) == tuple(w['ht']): v['ht'] = f"{e['ht'][0]}-{e['ht'][1]}"
-    elif None not in w['ht'] or None not in e['ht']: meld(f"{fix['d']}: ruststand alleen in één bron of verschillend (ESPN {e['ht']}, Wikipedia {w['ht']})")
+    elif None not in w['ht'] or None not in e['ht']: meld(f"{fix['d']}: ruststand alleen in één bron of verschillend (ESPN {e['ht']}, {w['bron']} {w['ht']})")
     # toeschouwers: één bron is genoeg (besluit Dave 12-12-2026); bij verschil wint ESPN
     if e['a'] or w['a']:
         v['a'] = e['a'] or w['a']
-        if e['a'] and w['a'] and e['a'] != w['a']: meld(f"{fix['d']}: toeschouwers ESPN {e['a']}, Wikipedia {w['a']}; ESPN ingevoerd")
-        elif not (e['a'] and w['a']): meld(f"{fix['d']}: toeschouwers alleen bij {'ESPN' if e['a'] else 'Wikipedia'} ({v['a']}); ingevoerd (één bron is genoeg)")
+        if e['a'] and w['a'] and e['a'] != w['a']: meld(f"{fix['d']}: toeschouwers ESPN {e['a']}, {w['bron']} {w['a']}; ESPN ingevoerd")
+        elif not (e['a'] and w['a']): meld(f"{fix['d']}: toeschouwers alleen bij {'ESPN' if e['a'] else w['bron']} ({v['a']}); ingevoerd (één bron is genoeg)")
     # scheidsrechter: één bron is genoeg (besluit Dave 14-12-2026); Wikipedia geeft meestal de volledige naam
     if e['rf'] or w['rf']:
         v['rf'] = w['rf'] or e['rf']
-        if e['rf'] and w['rf'] and kaal(e['rf']) != kaal(w['rf']): meld(f"{fix['d']}: scheidsrechter ESPN {e['rf']}, Wikipedia {w['rf']}; Wikipedia ingevoerd")
-        elif not (e['rf'] and w['rf']): meld(f"{fix['d']}: scheidsrechter alleen bij {'Wikipedia' if w['rf'] else 'ESPN'} ({v['rf']}); ingevoerd (één bron is genoeg)")
+        if e['rf'] and w['rf'] and kaal(e['rf']) != kaal(w['rf']): meld(f"{fix['d']}: scheidsrechter ESPN {e['rf']}, {w['bron']} {w['rf']}; {w['bron']} ingevoerd")
+        elif not (e['rf'] and w['rf']): meld(f"{fix['d']}: scheidsrechter alleen bij {w['bron'] if w['rf'] else 'ESPN'} ({v['rf']}); ingevoerd (één bron is genoeg)")
     nieuwe = []
 
     def pid(naam_e, naam_w):
@@ -288,7 +421,7 @@ def samenvoegen(fix, e, w, pers):
         v['ev'] = ev
     else:
         meld(f"{fix['d']}: doelpunten niet in beide bronnen gelijk (ESPN {[(g['m'][0], g['naam']) for g in e['goals']]}, "
-             f"Wikipedia {[(g['m'][0], g['naam']) for g in w['goals']]}); niet ingevoerd")
+             f"{w['bron']} {[(g['m'][0], g['naam']) for g in w['goals']]}); niet ingevoerd")
 
     # opstelling
     def zelfde(a, b):
@@ -314,7 +447,7 @@ def samenvoegen(fix, e, w, pers):
             lu[inn]['wissel'] = (f"I{mw}/" + lu[inn]['wissel']).rstrip('/') if lu[inn]['wissel'] else f"I{mw}"
         if len(e['wissels']) != len(w['wissels']): wissels_ok = False
         if not wissels_ok: meld(f"{fix['d']}: wissels niet in beide bronnen gelijk (ESPN {[(x['m'][0], x['in'], x['uit']) for x in e['wissels']]}, "
-                                f"Wikipedia {[(x['m'][0], x['in'], x['uit']) for x in w['wissels']]}); alleen de basis (zonder wissels) ingevoerd")
+                                f"{w['bron']} {[(x['m'][0], x['in'], x['uit']) for x in w['wissels']]}); alleen de basis (zonder wissels) ingevoerd")
         if not wissels_ok:
             lu = {i: x for i, x in lu.items() if x['basis']}
             for x in lu.values(): x['wissel'] = ''
@@ -347,8 +480,58 @@ def samenvoegen(fix, e, w, pers):
         cd.append(item)
     if cd: v['cd'] = cd
     if len(cd) < max(len(e['kaarten']), len(w['kaarten'])):
-        meld(f"{fix['d']}: {max(len(e['kaarten']), len(w['kaarten'])) - len(cd)} kaart(en) niet in beide bronnen; niet ingevoerd")
+        meld(f"{fix['d']}: {max(len(e['kaarten']), len(w['kaarten'])) - len(cd)} kaart(en) niet in beide bronnen; niet ingevoerd"
+             + (' (het clubverslag noemt geen kaarten; ze volgen met Wikipedia)' if w['bron'] == aftrap.CLUB_BRON else ''))
     return v, nieuwe
+
+
+# ---------------------------------------------------------------- aanvullen met Wikipedia
+def _lu_dicts(m, players):
+    """Opstelling uit data.json ([speler-index, basis, goals, geel, rood, wissel]) → de vorm van de wachtrij (persoons-ID's)."""
+    uit = []
+    for r in m.get('lu') or []:
+        r = list(r) + [None, 0, 0, 0, 0, ''][len(r):]
+        uit.append({'id': players[r[0]]['id'], 'basis': r[1], 'goals': r[2], 'geel': r[3], 'rood': r[4], 'wissel': r[5]})
+    return uit
+
+
+def aanvulling(m, d, pers):
+    """Duel dat met het clubverslag is ingevoerd: haal wat het verslag niet geeft (kaarten, toeschouwers, scheidsrechter, en wat
+    ESPN en het verslag niet gelijk hadden) uit ESPN + Wikipedia, alleen wat die twee gelijk geven. → (velden, nieuwe personen,
+    bronnen) of None als er nog niets te halen valt."""
+    fix = {'d': m['d'], 'o': m['o'], 'h': m['h'], 'c': m['c'], 't': m.get('t'),
+           'n': f"VVV-Venlo - {m['o']}" if m['h'] else f"{m['o']} - VVV-Venlo"}
+    w = wikipedia(fix)
+    if not w: print('  Wikipedia: nog niet bijgewerkt'); return None
+    e = espn(fix)
+    if not e: return None
+    del MELDINGEN[:]
+    v, nieuwe = samenvoegen(fix, e, w, pers)
+    if not v: return None
+    vel = {k: v[k] for k in ('a', 'rf', 'ht') if v.get(k) and not m.get(k)}
+    if v.get('ev') and not m.get('ev'): vel['ev'] = v['ev']
+    if v.get('cd') and not m.get('cd'): vel['cd'] = v['cd']
+    if m.get('lu') and ('cd' in vel or 'ev' in vel):          # kaarten en doelpunten ook in de opstelling
+        lu = _lu_dicts(m, d['players']); per = {x['id']: x for x in lu}
+        if 'cd' in vel:
+            for x in lu: x['geel'] = x['rood'] = 0
+            for k in vel['cd']:
+                if k['v'] == 1 and k.get('id') in per:
+                    if k['k'] in ('y', 'yr'): per[k['id']]['geel'] += 1
+                    else: per[k['id']]['rood'] = 1
+        if 'ev' in vel:
+            for x in lu: x['goals'] = 0
+            for g in vel['ev']:
+                if g.get('id') in per: per[g['id']]['goals'] += 1
+        vel['lu'] = lu
+    if not vel: return None
+    bronnen = [{'naam': f"ESPN {fix['d']}", 'url': e['url']}, bron_van(w)]
+    return vel, nieuwe, bronnen, fix
+
+
+def bron_van(x):
+    if x['bron'] == 'Wikipedia': return {'naam': f"Wikipedia – {os.path.basename(x['url']).replace('_', ' ')}", 'url': x['url']}
+    return {'naam': f"{aftrap.CLUB_BRON} – {x.get('titel') or 'wedstrijdverslag'}", 'url': x['url']}
 
 
 # ---------------------------------------------------------------- hoofdprogramma
@@ -357,50 +540,64 @@ def main():
     forceer = sys.argv[sys.argv.index('--datum') + 1] if '--datum' in sys.argv else None
     d = json.load(open(DATA, encoding='utf-8'))
     rij = json.load(open(WACHTRIJ, encoding='utf-8'))
-    al = {f"{w['velden'].get('d')}|{w['velden'].get('o')}" for w in rij['wijzigingen']
-          if w.get('type') == 'nieuwe_wedstrijd' and w.get('status') in ('nieuw', 'verwerkt')}
-    gespeeld = {(m['d'], m['o']) for m in d['matches']}
     nu = datetime.now(TZ)
-    te_doen = []
-    for f in d.get('fixtures', []):
-        if f.get('af'): continue
-        if forceer:
-            if f['d'] == forceer: te_doen.append(f)
-            continue
-        aftrap = datetime.fromisoformat(f"{f['d']}T{f.get('t') or '20:00'}").replace(tzinfo=TZ)
-        if nu < aftrap + timedelta(hours=2, minutes=15): continue          # nog niet afgelopen
-        if (f['d'], f['o']) in gespeeld or f"{f['d']}|{f['o']}" in al: continue
-        te_doen.append(f)
+    if forceer: te_doen = [f for f in d.get('fixtures', []) if f['d'] == forceer and not f.get('af')]
+    else: te_doen = aftrap.wachtend(d, rij, nu)          # invoertijd = een uur na afloop (aftrap.py)
+    aan_te_vullen = [] if forceer else aftrap.aanvullend(d, rij, nu)
     if forceer and not te_doen:          # al gespeeld en uit het programma: maak het programma-item na (controle)
         m = next((m for m in d['matches'] if m['d'] == forceer), None)
         if m: te_doen.append({'d': m['d'], 'o': m['o'], 'h': m['h'], 'c': m['c'], 't': m.get('t'),
                               'n': f"VVV-Venlo - {m['o']}" if m['h'] else f"{m['o']} - VVV-Venlo"})
-    if not te_doen: print('geen gespeelde, nog niet ingevoerde wedstrijden'); return
+    if not te_doen and not aan_te_vullen: print('geen gespeelde, nog niet ingevoerde wedstrijden'); return
     pers = Personen(d)
     nieuw_items = []
     nr = max((int(w['id'][1:]) for w in rij['wijzigingen'] if re.match(r'w\d+$', w['id'])), default=0)
-    for f in te_doen:
-        print(f"{f['d']} {f['n']}")
-        e = espn(f)
-        if not e: print('  ESPN: nog geen eindstand'); continue
-        w = wikipedia(f)
-        if not w: print('  Wikipedia: nog geen uitslag; volgende run opnieuw'); continue
-        v, nieuwe = samenvoegen(f, e, w, pers)
-        if not v: continue
-        bronnen = [{'naam': f"ESPN {f['d']}", 'url': e['url']}, {'naam': f"Wikipedia – {os.path.basename(w['url']).replace('_', ' ')}", 'url': w['url']}]
-        op = nu.strftime('%Y-%m-%dT%H:%M')
+    op = nu.strftime('%Y-%m-%dT%H:%M')
+
+    def personen_items(nieuwe, bronnen, f):
+        nonlocal nr
         for nid, naam in nieuwe:
             nr += 1
             nieuw_items.append({'id': f'w{nr:04d}', 'type': 'nieuwe_persoon', 'doel': nid, 'label': naam,
                                 'velden': {'n': naam, 'rol': 'speler'}, 'bronnen': bronnen, 'door': 'automatisch',
                                 'samenvatting': [f'nieuwe speler, in beide bronnen bij {f["n"]} ({f["d"]})'], 'op': op, 'status': 'nieuw'})
+
+    # fase 1: ESPN + clubverslag (snel); staat Wikipedia er al, dan ESPN + Wikipedia in één keer (die geeft ook kaarten)
+    for f in te_doen:
+        print(f"{f['d']} {f['n']}")
+        del MELDINGEN[:]
+        e = espn(f)
+        if not e: print('  ESPN: nog geen eindstand'); continue
+        w = wikipedia(f)
+        c = None if w else club(f)
+        if c and (c['thuis'], c['uit'], c['vvv_thuis']) != (e['thuis'], e['uit'], e['vvv_thuis']):
+            meld(f"{f['d']} {f['o']}: clubverslag geeft {c['thuis']}-{c['uit']}, ESPN {e['thuis']}-{e['uit']}; clubverslag genegeerd"); c = None
+        tweede = w or c
+        if not tweede: print('  noch Wikipedia noch clubverslag geeft de uitslag; volgende run opnieuw'); continue
+        v, nieuwe = samenvoegen(f, e, tweede, pers)
+        if not v: continue
+        bronnen = [{'naam': f"ESPN {f['d']}", 'url': e['url']}, bron_van(tweede)]
+        personen_items(nieuwe, bronnen, f)
         nr += 1
-        sam = [f"{f['n']} {v['gf'] if v['h'] else v['ga']}-{v['ga'] if v['h'] else v['gf']}"] + \
+        sam = [f"{f['n']} {v['gf'] if v['h'] else v['ga']}-{v['ga'] if v['h'] else v['gf']} (tweede bron: {tweede['bron']})"] + \
               [f"{k}: {'ja' if k in v else 'nee'}" for k in ('ht', 'a', 'rf', 'ev', 'lu', 'cd')]
         nieuw_items.append({'id': f'w{nr:04d}', 'type': 'nieuwe_wedstrijd', 'doel': f"{f['d']}|{f['o']}", 'label': f['n'],
                             'velden': v, 'bronnen': bronnen, 'door': 'automatisch', 'samenvatting': sam + MELDINGEN[:],
                             'op': op, 'status': 'nieuw'})
         print('  ingevoerd:', ', '.join(sam))
+
+    # fase 2: een duel dat met het clubverslag is ingevoerd, aanvullen zodra Wikipedia is bijgewerkt
+    for m in aan_te_vullen:
+        print(f"aanvullen {m['d']} {m['o']}")
+        r = aanvulling(m, d, pers)
+        if not r: continue
+        vel, nieuwe, bronnen, f = r
+        personen_items(nieuwe, bronnen, f)
+        nr += 1
+        sam = [f"aanvulling na het clubverslag: {', '.join(k for k in vel if k != 'lu')}"] + MELDINGEN[:]
+        nieuw_items.append({'id': f'w{nr:04d}', 'type': 'wedstrijd', 'doel': m['wid'], 'label': f['n'], 'velden': vel,
+                            'bronnen': bronnen, 'door': 'automatisch', 'samenvatting': sam, 'op': op, 'status': 'nieuw'})
+        print('  aangevuld:', ', '.join(vel))
     if droog:
         print(json.dumps(nieuw_items, ensure_ascii=False, indent=1)); return
     if nieuw_items:

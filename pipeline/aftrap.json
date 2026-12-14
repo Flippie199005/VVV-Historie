@@ -1,0 +1,4 @@
+{
+ "_uitleg": "Aanvangstijden van komende duels, opgehaald bij ESPN door scripts/aftrap_ophalen.py. Sleutel = speeldatum. Niet met de hand bewerken: een tijd met de hand komt in fx_override.txt en wint hiervan.",
+ "tijden": {}
+}

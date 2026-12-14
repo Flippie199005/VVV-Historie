@@ -20,6 +20,7 @@ Draaien vanuit pipeline/:  python3 build_stats.py
 import json, os, re, collections
 from datetime import date
 from stadions import Stadions
+import wedstrijd_ids as _wid
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, '..', 'site')
@@ -34,11 +35,8 @@ def seizoen_van(m):
 
 
 def wedstrijd_ids(matches):
-    seen = collections.Counter(); out = []
-    for m in matches:
-        seen[m['d']] += 1
-        out.append(m['d'] if seen[m['d']] == 1 else f"{m['d']}-{seen[m['d']]}")
-    return out
+    """Vaste wedstrijd-ID's: het veld `wid` uit data.json (pipeline/wedstrijd_ids.py, besluit Dave 14-12-2026)."""
+    return _wid.ids_van(matches)
 
 
 GRENS_BETAALD = '1954-08-01'   # start betaald voetbal; de negen duels van najaar 1954 volgen nog (Dave)

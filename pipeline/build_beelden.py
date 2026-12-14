@@ -9,6 +9,7 @@ een bestaande persoon, wedstrijd, seizoen of club wijzen. Bij een fout stopt het
 Draaien vanuit pipeline/:  python3 build_beelden.py
 """
 import json, os, re, sys, collections
+import wedstrijd_ids as _wid
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, '..', 'site')
@@ -28,12 +29,8 @@ TYPES = ('persoon', 'wedstrijd', 'seizoen', 'club')   # vaste volgorde: uitvoer 
 
 
 def wedstrijd_ids(matches):
-    """Vaste wedstrijd-ID: de datum; een tweede wedstrijd op dezelfde dag krijgt '-2', enz."""
-    seen = collections.Counter(); out = []
-    for m in matches:
-        seen[m['d']] += 1
-        out.append(m['d'] if seen[m['d']] == 1 else f"{m['d']}-{seen[m['d']]}")
-    return out
+    """Vaste wedstrijd-ID's: het veld `wid` uit data.json (zie wedstrijd_ids.py en docs/DATAMODEL.md)."""
+    return _wid.ids_van(matches)
 
 
 def main():

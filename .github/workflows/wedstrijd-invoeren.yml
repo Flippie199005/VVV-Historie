@@ -1,14 +1,20 @@
 name: Wedstrijd automatisch invoeren
 
-# Voert een gespeelde wedstrijd automatisch in uit twee bronnen (ESPN + Wikipedia), alleen wat beide gelijk
-# geven, via de wachtrij van het beheerscherm (besluit Dave 12-12-2026). Daarna bouwt en publiceert
+# Voert een gespeelde wedstrijd automatisch in uit twee bronnen (ESPN + het clubverslag op vvv-venlo.nl; ligt Wikipedia er
+# eerder, dan ESPN + Wikipedia), alleen wat beide gelijk geven, via de wachtrij van het beheerscherm (besluit Dave 12-12-2026,
+# clubverslag als tweede bron 14-12-2026). Wikipedia vult kaarten, scheidsrechter en toeschouwers daarna aan (fase 2, om het uur,
+# tot 3 dagen na de wedstrijd; daarom draait de wikipedia_ophalen-stap ook dan). Daarna bouwt en publiceert
 # beheer-bouwen.yml de site. Script: pipeline/wedstrijd_invoeren.py.
-# Draait 's avonds na de wedstrijden en overdag; doet niets als er geen gespeeld duel op invoer wacht.
-# Staat Wikipedia nog niet bij, dan probeert hij het de volgende run opnieuw.
+#
+# Timing (besluit Dave 14-12-2026): een uur na afloop van het duel. Afloop = aanvang + 115 minuten; de aanvangstijden
+# staan in data.json (fixtures, bron ESPN via scripts/aftrap_ophalen.py of fx_override.txt). De regels staan op één plek:
+# pipeline/aftrap.py. Elk kwartier 's middags en 's avonds kijkt de poort-job (een paar seconden, alleen data.json)
+# of een duel aan de beurt is (of aangevuld moet worden); alleen dan draait de invoer-job. Staat ESPN of het verslag nog niet klaar, dan probeert
+# hij het elk kwartier opnieuw, tot 6 uur na de invoertijd; daarna nog 3x per dag (07:07, 10:07, 13:07 Venlo-tijd).
 on:
   schedule:
-    - cron: "37 21,22,23 * * *"     # 's avonds (UTC; 22:37–00:37 in Venlo)
-    - cron: "37 7,11,15,19 * * *"   # overdag
+    - cron: "*/15 13-23 * * *"      # UTC; elk kwartier van 14:00/15:00 tot middernacht in Venlo
+    - cron: "7 5,8,11 * * *"        # UTC; 's ochtends: achterstand opnieuw proberen en aanvangstijden ophalen
   workflow_dispatch:
     inputs:
       datum:
@@ -29,42 +35,76 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  poort:
+    runs-on: ubuntu-latest
+    outputs:
+      ja: ${{ steps.nodig.outputs.ja }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            site/data.json
+            pipeline/aftrap.py
+            pipeline/aftrap.json
+            pipeline/beheer/wijzigingen.json
+          sparse-checkout-cone-mode: false
+      - name: Is er een duel aan de beurt (een uur na afloop)?
+        id: nodig
+        env:
+          SCHEMA: ${{ github.event.schedule }}
+          DATUM: ${{ github.event.inputs.datum }}
+        run: |
+          if [ -n "$DATUM" ]; then echo "ja=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          VERS=""
+          [ "$SCHEMA" = "*/15 13-23 * * *" ] && VERS="--vers"        # elk kwartier: alleen duels die minder dan 6 uur wachten
+          python3 pipeline/aftrap.py poort $VERS
+
   invoeren:
+    needs: poort
+    if: needs.poort.outputs.ja == '1'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Wacht er een gespeeld duel op invoer?
-        id: nodig
-        run: |
-          if [ -n "${{ github.event.inputs.datum }}" ]; then echo "ja=1" >> "$GITHUB_OUTPUT"; exit 0; fi
-          cd pipeline && python3 - <<'PY'
-          import json, os
-          from datetime import datetime, timedelta
-          from zoneinfo import ZoneInfo
-          d = json.load(open('../site/data.json')); nu = datetime.now(ZoneInfo('Europe/Amsterdam'))
-          gespeeld = {(m['d'], m['o']) for m in d['matches']}
-          wacht = [f for f in d.get('fixtures', []) if not f.get('af') and (f['d'], f['o']) not in gespeeld
-                   and nu >= datetime.fromisoformat(f"{f['d']}T{f.get('t') or '20:00'}").replace(tzinfo=ZoneInfo('Europe/Amsterdam')) + timedelta(hours=2, minutes=15)]
-          print('wacht op invoer:', [f['n'] + ' ' + f['d'] for f in wacht])
-          open(os.environ['GITHUB_OUTPUT'], 'a').write(f"ja={1 if wacht else 0}\n")
-          PY
       - name: Wikipedia (lopend seizoen) ophalen
-        if: steps.nodig.outputs.ja == '1'
         run: python3 scripts/wikipedia_ophalen.py
       - name: Uit twee bronnen invoeren
-        if: steps.nodig.outputs.ja == '1'
+        env:
+          DATUM: ${{ github.event.inputs.datum }}
+          DROOG: ${{ github.event.inputs.droog }}
         run: |
           cd pipeline
           ARGS=""
-          [ -n "${{ github.event.inputs.datum }}" ] && ARGS="--datum ${{ github.event.inputs.datum }}"
-          [ "${{ github.event.inputs.droog }}" = "1" ] && ARGS="$ARGS --droog"
+          [ -n "$DATUM" ] && ARGS="--datum $DATUM"
+          [ "$DROOG" = "1" ] && ARGS="$ARGS --droog"
           python3 wedstrijd_invoeren.py $ARGS
       - name: Opslaan en bouwen
-        if: steps.nodig.outputs.ja == '1' && github.event.inputs.droog != '1'
+        if: github.event.inputs.droog != '1'
         env:
           GH_TOKEN: ${{ github.token }}
           GIT_NAAM: wedstrijd-invoeren
-        run: bash scripts/opslaan.sh "Wedstrijd automatisch ingevoerd (ESPN + Wikipedia)" bouwen pipeline/beheer/wijzigingen.json pipeline/wikipedia
+        run: bash scripts/opslaan.sh "Wedstrijd automatisch ingevoerd of aangevuld (ESPN, clubverslag, Wikipedia)" bouwen pipeline/beheer/wijzigingen.json pipeline/wikipedia
+
+  aanvangstijden:
+    if: github.event.schedule == '7 5,8,11 * * *' || (github.event_name == 'workflow_dispatch' && github.event.inputs.datum == '')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Aanvangstijden van de komende duels ophalen (ESPN)
+        env:
+          DROOG: ${{ github.event.inputs.droog }}
+        run: |
+          ARGS=""
+          [ "$DROOG" = "1" ] && ARGS="--droog"
+          python3 scripts/aftrap_ophalen.py $ARGS
+      - name: Opslaan en bouwen
+        if: github.event.inputs.droog != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIT_NAAM: wedstrijd-invoeren
+        run: bash scripts/opslaan.sh "Aanvangstijden bijgewerkt (ESPN)" bouwen pipeline/aftrap.json

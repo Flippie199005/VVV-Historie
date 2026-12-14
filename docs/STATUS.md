@@ -850,18 +850,81 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   kwamen in beide overeen; minuten van 3 tegengoals verschillen 1–2 min (clubsite gevolgd). Kaarten en
   toeschouwers niet ingevoerd. Schmidt klopt (Dave: hij heet Leon Gino Schmidt; `fn` toegevoegd).
   Toeschouwers 3281 (ESPN) toegevoegd. **Chat A:** vul kaarten aan zodra een tweede bron ze heeft. De workflow slaat deze wedstrijd nu over (staat al in de data).
+- **Vaste wedstrijd-ID's** (14-12-2026, akkoord Dave): elk duel heeft nu het veld `wid` in `data.json`
+  (DATAMODEL bijgewerkt). Voor dagen met meer dan één duel (nu 11) liggen de ID's vast in
+  `pipeline/wedstrijd_ids.json`; `pipeline/wedstrijd_ids.py` vult dat bestand bij de bouw vanzelf aan en
+  zet duels van één dag in de volgorde van hun ID. Een bestaand ID verandert dus nooit, ook niet bij een
+  andere wedstrijdnaam, een andere volgorde in een bronbestand of een hernoemde tegenstander.
+  `nacompetitie`, `extra_competitie` en `seizoen_delen` nemen het ID uit `wid` (eerst: de datum, wat fout
+  was bij een tweede duel op een dag); `build_stats.py` en `verwerk_wachtrij.py` lezen `wid`.
+  `check.py` geeft een FOUT als een duel op zo'n dag niet in het register staat; `beheer-bouwen.yml`
+  commit het register mee. Veldnaam `wid` en niet `id`: beide frontends zetten `m.id` bij het laden op de
+  index. Gecontroleerd tegen de bouw van vóór de wijziging: `stats.json`, `week.json`, `beelden.json`,
+  `media.json`, `clublogos.json` en `docs/` zijn identiek, `data.json` verschilt alleen door `wid`;
+  `check.py` 0 fouten, `node test.js` en `test_claude.js` (260/260) zonder fouten. Nagespeeld in een
+  kopie: een tweede duel via de wachtrij op een dag met al een duel krijgt `-2`, geen bestaand ID
+  verschuift en een tweede bouw voegt niets toe. `test_upd.js` (oud test-script) is bij de opruiming vervallen.
+- **Invoer een uur na afloop** (14-12-2026, opdracht Dave): `pipeline/aftrap.py` is de enige plek met de tijdregels (afloop =
+  aanvang + 115 min, invoer = afloop + 60 min); `build_data.py` (fixtures), `build_week.py` ("uitslag volgt") en
+  `wedstrijd_invoeren.py` gebruiken het. `wedstrijd-invoeren.yml` heeft nu een poort-job (elk kwartier, alleen `data.json`),
+  de invoer-job (alleen als een duel aan de beurt is) en een job voor de aanvangstijden (`scripts/aftrap_ophalen.py` → ESPN →
+  `pipeline/aftrap.json` → `fixtures[].t`; een tijd in `fx_override.txt` wint). Gevonden en opgelost: alleen 2 van de 28 duels
+  dit seizoen hadden een aanvangstijd in `data.json`, en `build_data.py` zette een duel van een voorbije dag meteen op `af`,
+  waarna de automatische invoer het oversloeg als Wikipedia er pas de dag erna bij stond. `af` geldt nu pas 7 dagen na de
+  speeldatum; `check.py` meldt een duel zonder tijd binnen 14 dagen en een duel dat te lang niet is ingevoerd. Daarvoor: de
+  oude vaste momenten (7 per dag, 2u15 na aftrap met een standaardtijd van 20:00) zijn vervallen.
+- **Clubverslag als tweede bron** (14-12-2026, Dave: "club tweede en dan wiki aanvulling"): `wedstrijd_invoeren.py` leest het
+  verslag op vvv-venlo.nl/nieuws (`club()`, parser `club_parse()`: kopregel `Thuis – Uit: 6-2 (2-1)`, doelpuntenlijst `minuut. Naam stand`,
+  `Opstelling VVV-Venlo:` met wissels) en voert het duel in uit ESPN + clubverslag, zodra de invoertijd er is. Een verslag telt alleen als
+  de datum 0-3 dagen na de speeldatum ligt, de tegenstander en thuis/uit kloppen, de stand in de lijst netjes oploopt en de eindstand
+  haalt; anders wordt het genegeerd en geldt als vroeger: wachten op Wikipedia. Fase 2 (`aanvulling()`, `aftrap.aanvullend()`): zodra
+  Wikipedia het duel heeft, volgt één automatisch item `wedstrijd` met kaarten, scheidsrechter, toeschouwers en de kaarten in de
+  opstelling (om het uur, tot 3 dagen na de speeldatum, alleen voor duels die automatisch met het clubverslag zijn ingevoerd;
+  Daves eigen invoer wint altijd). `samenvoegen()` is bronnaam-neutraal. Test: `python3 pipeline/test_club.py` (12 controles, geen
+  netwerk). **Nog niet live getest**: mijn omgeving komt niet bij vvv-venlo.nl of ESPN; de eerste echte run
+  (workflow *Wedstrijd automatisch invoeren*, `datum` + `droog=1`) moet laten zien of de HTML-opbouw van de club-pagina klopt
+  (datumregel boven het verslag, `<h1>`, links `/nieuws/<slug>`).
+- **Opruiming** (14-12-2026, opdracht Dave): verwijderd uit `pipeline/`: `build2.py`, `gaps.py`, `extract.py`, `espn_match.py`
+  (losse analyse-scripts), `test2.js`, `test_chk.js`, `test_live.js`, `test_upd.js` en `pipeline/test/` (testen van het
+  uitgeschakelde `updates.json`), `card_ids.json`, `lu_need.json`, `wf_refetch.json`, `tm.tsv`, `hist_A-D.txt`,
+  `VVV_historie_controle_aanvullingen.xlsx` (door niets gelezen) en `stats.json` (bijproduct van `compare.py` met dezelfde naam als
+  `site/stats.json`). `base_v1.xlsx` (tussenbestand van `build.py`, veranderde bij elke bouw) staat niet meer in git; de workflow
+  hoeft het niet meer terug te zetten. Gecontroleerd: `data.json`, `stats.json`, `week.json`, `beelden.json`, `media.json`,
+  `clublogos.json` en `docs/` zijn na de opruiming gelijk aan de bouw ervoor.
+- **Sponsors** (besluit Dave 14-12-2026): voorlopig niet registreren. `seizoensinfo` blijft "gepland" in
+  DATAMODEL; er is niets voor gebouwd.
 
 **Openstaand**
-- Toeschouwers en scheidsrechter bij automatische invoer: één bron is genoeg (besluit Dave 12-12 en 14-12-2026), ingebouwd.
-  Mogelijke extra bron scheidsrechter: de wekelijkse aanstellingen op knvb.nl (nog niet ingebouwd; vooraf gepubliceerd,
-  vaak alleen de achternaam).
-- Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
-- Reeksen en minuten nog naar `stats.json` (verzoek 1).
-- `README.md` en `AGENTS.md` noemen `site/claude/` nog niet bij de mappen en verantwoordelijkheden.
-- `CLAUDE.md` noemt bij de bronnen nog niet dat voetbalarchieven.nl een volwaardige bron is en dat
-  video's heel mogen (besluiten 10-12-2026).
+- **Eerste run van `scripts/aftrap_ophalen.py`** (ESPN-aanvangstijden): ESPN is vanuit de werkruimte van Claude niet
+  bereikbaar, dus de verwerking is getest op voorbeeldgegevens (UTC → Nederlandse tijd, placeholdertijden, zomer/winter)
+  en de koppeling `aftrap.json` → `data.json` → `week.json` met een proefbestand, maar nog niet op echte ESPN-uitvoer.
+  Start de workflow *Wedstrijd automatisch invoeren* één keer met de hand (zonder datum, `droog` = 1 om alleen te zien;
+  daarna zonder). `aftrap.json` moet dan de tijd van 19-12-2026 krijgen; tot dan meldt `check.py` "aanvangstijd onbekend".
+- **Eerste echte run met het clubverslag** (`club()` / `club_parse()`): getest op nagemaakte verslagen in de opmaak van de twee
+  verslagen die ik las (Almere 6-2, RKC 0-3), niet op de live pagina (vvv-venlo.nl is vanuit de werkruimte van Claude niet bereikbaar).
+  Controleer na het eerstvolgende duel (19-12-2026) in de uitvoer van de workflow of het verslag is gevonden; zo niet, dan valt de
+  invoer terug op wachten op Wikipedia en staat de reden in de log ("clubverslag"). De kopregel, de datumregel boven het verslag en de
+  links `/nieuws/<slug>` zijn de punten die kunnen afwijken.
+- **Aanvulling met Wikipedia** (fase 2) vult kaarten, scheidsrechter en toeschouwers één keer aan: staat Wikipedia dan nog maar
+  half bij, dan komt de rest niet vanzelf meer (Dave of een datachat vult aan, zie de `samenvatting`).
+- Uitbreidingen, één voor één met Dave: **personen op teamfoto's** is de volgende (voorstel volgt). Sponsors: voorlopig niet
+  (besluit Dave 14-12-2026).
+- **Twee frontends** (keuze van Dave): `site/index.html` (ChatGPT) rekent nog zelf (`unpack`, `applyUpdates` is dode code
+  sinds `updates.json` uit staat), toont nog geen `week.json` en linkt op 4 plekken naar historie.vvv-venlo.nl (`check.py`
+  meldt dat); `site/claude/` doet dat allemaal wel (VERZOEKEN: "site/index.html nog open"). Zolang beide bestaan moet elke
+  nieuwe afgeleide waarde twee keer worden aangesloten.
 
 **Klaar voor andere chat**
+- **A en B – tweede duel op één dag:** niets bijzonders meer te doen. `build_data.py` legt het ID vast in
+  `pipeline/wedstrijd_ids.json`; commit dat bestand mee als je lokaal bouwt (de workflow doet het zelf). De
+  volgorde in de brondata doet er niet meer toe: het promotieduel van 8-5-1927 hoeft niet meer vóór het
+  bekerduel te staan.
+- **D, E en F – wedstrijd-ID (gedaan door C op opdracht van Dave, 14-12-2026):** niemand leidt het ID nog uit de volgorde af;
+  allemaal lezen ze `matches[].wid` uit `data.json`. Aangepast: `site/claude/assets/app.js` (`buildIds`; BUILD in
+  `site/claude/index.html` is `2026-12-14-1`), `pipeline/build_beelden.py` (`wedstrijd_ids()` roept `wedstrijd_ids.ids_van()`
+  aan, ook voor `verwerk_inbox.py`), `pipeline/na_fotos.py`, `scripts/onedrive_beschrijf.py`, `scripts/gemeentearchief_lijst.py`
+  en `beheer/beheer.html`. `site/index.html` (ChatGPT) is niet aangeraakt; die gebruikt de plek in `matches` (`m.id`) als wedstrijdverwijzing en dus geen vast ID (zie Openstaand). Nieuwe code:
+  gebruik `wid`, leid het niet opnieuw af.
 - **A – wedstrijden na de laatste speelronde:** worden voortaan automatisch ingevoerd (zie AFSPRAKEN,
   UPDATE.md). Voer een gespeeld duel niet meer met de hand in, tenzij `week.json` → `achterstand` het na
   een paar dagen nog noemt; vul wel aan wat de automatische invoer openliet (zie de `samenvatting` van het
