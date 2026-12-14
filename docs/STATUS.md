@@ -481,6 +481,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     een competitieduel (staat in de `note`).
   - Nog open: VVV–Kolping SDW 11-0 (thuis, 1943-44) ontbreekt; `node test.js` en `test_claude.js` niet gedraaid.
 
+- Blok Promotiecompetitie 1942 (14-12-2026), via RSSSF en de krantenbronnen bij de vijf duels:
+  - `pipeline/nacompetitie.json` 1941-1942: groep A (Helmond, Baronie-DNL, Vlissingen), groep B (Maurits, VVV,
+    Bleijerheide; alle drie 4 punten, Maurits eerste op doelgemiddelde), beslissingsronde en finale (Helmond–Maurits
+    1-5, Roermond); de berekende standen kloppen met RSSSF. Maurits promoveerde, VVV bleef in de 2e klasse C.
+  - De vijf VVV-duels heten nu "Promotiecompetitie naar de 1e klasse Zuid"; de twee Maurits-duels zijn met een datum
+    als 5e element gekoppeld (zie DATAMODEL). Tijdlijn 8-4-1942: krant meldde de promotie al na het kampioenschap.
+  - Nog open: datum en speelplaats van de duels zonder VVV (alleen RSSSF); de krantenbron van 8-4-1942 is als
+    "Venlosche Courant" opgenomen (exacte krantennaam en pagina bevestigen).
+
 - Blok 1938-1944 (twijfelgevallen; boeken en knipsels kunnen dit beslechten):
   - **1942-43: doelpuntensom 51-15, eindstand zegt 50-15.** Een uitslag in de tweede seizoenshelft
     (of Tivoli–VVV 25-10-1942, 3-6) is waarschijnlijk één doelpunt te hoog gelezen door OCR.
@@ -506,7 +515,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     – VVV 22-9-1940 is competitie, geen oefenduel. De bij `plaats` onbekende uitduels hebben geen speelplaats.
   - **Opstellingen en doelpuntenmakers** van 1938-44 ontbreken (alleen uitslagen); namen als Heger,
     Holthuysen/Holthuijzen, Grosveld/Grosfeld, van Leersum, Tusveld en Weber moeten bij invoer tegen
-    de bestaande spelers worden gecontroleerd. Ook de promotie 1942 staat nog niet in `nacompetitie.json`.
+    de bestaande spelers worden gecontroleerd. De promotie 1942 staat nu in `nacompetitie.json` (zie blok Promotiecompetitie 1942).
 
 **Klaar voor andere chat**
 - **A, `build_data.py`, geboortedatum via voorletter (11-12-2026):** Wiel Heger (`wiel-heger`, alleen amateurduels

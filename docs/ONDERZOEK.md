@@ -72,3 +72,4 @@ Lijst contractspelers FC VVV met woonplaats en geboortedatum. Alle 17 geboorteda
   - Delpher-sleutels en krantentekst van de 8 groepsduels controleren zodra Delpher bereikbaar is;
   - VVV–Kolping SDW 1943-44 (thuis, volgens de eindstand 11-0) ontbreekt nog;
   - 4-11-1945 VVV–Roermond 0-2: venlonaren.net noemt het vriendschappelijk, RSSSF en voetbalarchieven.nl competitie; Dave's boeken/knipsels kunnen dit beslechten.
+- Promotiecompetitie 1942: data en speelplaatsen van groep A, Maurits–Bleijerheide en de finale Helmond–Maurits (alleen RSSSF); exacte krantnaam en pagina van het knipsel van 8-4-1942 ("V.V.V. kampioen") bevestigen.

@@ -1,31 +1,40 @@
 {
-  "_uitleg": [
-    "Losse gebeurtenissen voor de tijdlijn die niet uit de wedstrijddata af te leiden zijn (bijv. bestuurscrisis, brand, licentie, nieuwe tribune, opheffing van een elftal).",
-    "Structuur: chat C (zie docs/DATAMODEL.md, tijdlijn). Inhoud: chat A (betaald voetbal) en B (amateurtijd), altijd met bron.",
-    "Per gebeurtenis: {d, soort, tekst, bronnen[], w?, zeker?, notitie?}. d = JJJJ-MM-DD, JJJJ-MM, JJJJ of een seizoen JJJJ-JJJJ.",
-    "soort: een van de soorten uit DATAMODEL (bijv. club, stadion, bestuur, prijs) of 'overig'. w = wedstrijd-ID als de gebeurtenis bij een wedstrijd hoort.",
-    "Wat al automatisch in de tijdlijn komt (promotie, degradatie, kampioenschap, clubnamen, trainers, stadions, jubilea uit de oprichtingsgegevens) hier NIET nog eens zetten."
-  ],
-  "gebeurtenissen": [
-    {
-      "d": "1944-09",
-      "soort": "club",
-      "tekst": "De competitie 1944-45 wordt stilgelegd voordat VVV één duel heeft gespeeld: het eerste duel, Geel-Bruin–VVV (2e klasse C, 3-9-1944), wordt uitgesteld. Na het afkondigen van de uitzonderingstoestand op 5-9-1944 legt de NVB de competities stil, en halverwege september verbiedt de bezetter het voetbal. VVV speelt tot november 1945 geen officiële wedstrijd meer.",
-      "bronnen": [
-        "Voetbalkroniek – Tweede Klasse NVB 1944-'45",
-        "RSSSF – Netherlands 1944/45"
-      ]
-    },
-    {
-      "d": "1945-11-04",
-      "soort": "club",
-      "w": "1945-11-04",
-      "tekst": "Eerste officiële wedstrijd na de oorlog: VVV–RFC Roermond 0-2 op De Kraal, in de 1e klasse Zuid II. Het was de eerste wedstrijd sinds VVV–Sittardsche Boys (2-2) in het pinksterweekend van 1944.",
-      "bronnen": [
-        "voetbalarchieven.nl – 1e Klasse Zuid II 1945-1946",
-        "RSSSF – Netherlands 1945/46",
-        "venlonaren.net – Geschiedenis van VVV-Venlo"
-      ]
-    }
-  ]
+ "_uitleg": [
+  "Losse gebeurtenissen voor de tijdlijn die niet uit de wedstrijddata af te leiden zijn (bijv. bestuurscrisis, brand, licentie, nieuwe tribune, opheffing van een elftal).",
+  "Structuur: chat C (zie docs/DATAMODEL.md, tijdlijn). Inhoud: chat A (betaald voetbal) en B (amateurtijd), altijd met bron.",
+  "Per gebeurtenis: {d, soort, tekst, bronnen[], w?, zeker?, notitie?}. d = JJJJ-MM-DD, JJJJ-MM, JJJJ of een seizoen JJJJ-JJJJ.",
+  "soort: een van de soorten uit DATAMODEL (bijv. club, stadion, bestuur, prijs) of 'overig'. w = wedstrijd-ID als de gebeurtenis bij een wedstrijd hoort.",
+  "Wat al automatisch in de tijdlijn komt (promotie, degradatie, kampioenschap, clubnamen, trainers, stadions, jubilea uit de oprichtingsgegevens) hier NIET nog eens zetten."
+ ],
+ "gebeurtenissen": [
+  {
+   "d": "1944-09",
+   "soort": "club",
+   "tekst": "De competitie 1944-45 wordt stilgelegd voordat VVV één duel heeft gespeeld: het eerste duel, Geel-Bruin–VVV (2e klasse C, 3-9-1944), wordt uitgesteld. Na het afkondigen van de uitzonderingstoestand op 5-9-1944 legt de NVB de competities stil, en halverwege september verbiedt de bezetter het voetbal. VVV speelt tot november 1945 geen officiële wedstrijd meer.",
+   "bronnen": [
+    "Voetbalkroniek – Tweede Klasse NVB 1944-'45",
+    "RSSSF – Netherlands 1944/45"
+   ]
+  },
+  {
+   "d": "1945-11-04",
+   "soort": "club",
+   "w": "1945-11-04",
+   "tekst": "Eerste officiële wedstrijd na de oorlog: VVV–RFC Roermond 0-2 op De Kraal, in de 1e klasse Zuid II. Het was de eerste wedstrijd sinds VVV–Sittardsche Boys (2-2) in het pinksterweekend van 1944.",
+   "bronnen": [
+    "voetbalarchieven.nl – 1e Klasse Zuid II 1945-1946",
+    "RSSSF – Netherlands 1945/46",
+    "venlonaren.net – Geschiedenis van VVV-Venlo"
+   ]
+  },
+  {
+   "d": "1942-04-08",
+   "soort": "club",
+   "tekst": "VVV viert het kampioenschap van de 2e klasse C (beslist op 5-4-1942 met VVV–SVB 2-1). De krant spreekt van \"de intrede in de Zuidelijke 1ste klasse\", maar de promotie wordt pas beslist in de promotiecompetitie van mei en juni: VVV, Maurits en Bleijerheide eindigen alle drie op 4 punten, Maurits gaat door op doelgemiddelde en promoveert. VVV blijft in de 2e klasse C.",
+   "bronnen": [
+    "Venlosche Courant 08-04-1942",
+    "RSSSF – Netherlands 1941/42"
+   ]
+  }
+ ]
 }

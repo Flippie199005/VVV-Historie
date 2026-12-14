@@ -1404,6 +1404,90 @@
   ],
   "notitie": "Geen Intertoto maar een nacompetitie om één plaats in de UEFA Cup 1988-89. Periodekampioenen waren PSV, Ajax, FC Twente en FC Groningen; omdat PSV en Ajax al geplaatst waren, namen Willem II en VVV hun plaats in. FC Groningen won."
  },
+ "1941-1942": {
+  "naam": "Promotiecompetitie 1942",
+  "opzet": "Eén plaats in de 1e klasse Zuid. In groep B speelden de kampioenen van 2e klasse A, B en C, Bleijerheide, Maurits en VVV, heen en terug. Alle drie eindigden op 4 punten; Maurits werd eerste op doelgemiddelde en een beslissingsronde bevestigde dat. Maurits speelde daarna de finale tegen Helmond (de winnaar van groep A met Helmond, Baronie-DNL en Vlissingen, dat hier niet is opgenomen) en promoveerde; VVV bleef in de 2e klasse C.",
+  "groepen": [
+   {
+    "naam": "Groep B (Maurits, VVV, Bleijerheide)",
+    "uitslagen": [
+     [
+      "Maurits",
+      "VVV",
+      1,
+      2,
+      "1942-05-10"
+     ],
+     [
+      "Maurits",
+      "Bleijerheide",
+      2,
+      2
+     ],
+     [
+      "VVV",
+      "Maurits",
+      0,
+      0
+     ],
+     [
+      "VVV",
+      "Bleijerheide",
+      1,
+      3
+     ],
+     [
+      "Bleijerheide",
+      "Maurits",
+      0,
+      4
+     ],
+     [
+      "Bleijerheide",
+      "VVV",
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "naam": "Beslissingsronde groep B",
+    "uitslagen": [
+     [
+      "Maurits",
+      "Bleijerheide",
+      1,
+      0
+     ],
+     [
+      "Maurits",
+      "VVV",
+      0,
+      0,
+      "1942-06-24"
+     ]
+    ]
+   },
+   {
+    "naam": "Finale",
+    "finale": true,
+    "uitslagen": [
+     [
+      "Helmond",
+      "Maurits",
+      1,
+      5
+     ]
+    ]
+   }
+  ],
+  "bronnen": [
+   "Noordbrabantsche Courant 11-05-1942 en Dordrechtsche Courant 11-05-1942 (Maurits–VVV 1-2); Twentsch Dagblad Tubantia 15-05-1942 (VVV–Bleijerheide 1-3); Nieuwsblad van Friesland 08-06-1942 en Het Volk 08-06-1942 (Bleijerheide–VVV 2-2); Nieuwsblad van Friesland 15-06-1942 en De Nieuwe Koerier 15-06-1942 (VVV–Maurits 0-0); Het Nieuws van den Dag 25-06-1942 en Dagblad van Noord-Brabant 25-06-1942 (beslissing in Roermond 0-0)",
+   "RSSSF – Netherlands 1941/42 (promotiecompetitie District Zuid)",
+   "RSSSF – B.V.V. Den Bosch 1941/42 (promotion/relegation competition)"
+  ],
+  "notitie": "De uitslagen zonder VVV (Maurits–Bleijerheide, de finale) komen alleen uit RSSSF; datum en speelplaats zijn daarvoor niet bekend (de finale was in Roermond). VVV–Bleijerheide in de beslissingsronde is niet gespeeld. De Venlosche Courant van 8-4-1942 meldde na het kampioenschap al 'de intrede in de Zuidelijke 1ste klasse', maar de promotie viel pas in de promotiecompetitie; Maurits ging door op doelgemiddelde."
+ },
  "1943-1944": {
   "naam": "Promotiecompetitie 1944",
   "opzet": "Eerst twee beslissingswedstrijden tegen De Valk, kampioen van 2e klasse C in 1942-43 (dat seizoen kende geen promotie). Daarna een groep van vijf kampioenen van de 2e klasse in district IV (Limburgia, Sittardsche Boys, VVV, Goes en TSC), heen en terug, om één plaats in de 1e klasse Zuid. Limburgia promoveerde; VVV werd derde.",
