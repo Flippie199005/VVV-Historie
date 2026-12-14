@@ -144,6 +144,14 @@ for w in W:
 
 # ---------- nieuwe duels ----------
 bestaand = {(w.get('d'), w.get('o')) for w in W}
+# zonder datum (of met een later toegevoegde datum) herkennen we een bestaand duel aan seizoen + soort + thuis/uit
+# + tegenstander + uitslag, bijv. VVV–Stein 1935-36 (bij ons 13-10-1935, bij voetbalarchieven.nl zonder datum)
+_zonder_datum = lambda w: (w.get('seizoen'), w.get('c'), int(bool(w.get('h'))), w.get('o'), w.get('gf'), w.get('ga'))
+bestaand_zd = {_zonder_datum(w) for w in W}
+# met datum: VVV speelt één duel per dag, dus dezelfde datum + soort + thuis/uit + uitslag is hetzelfde duel, ook
+# als de clubnaam anders gespeld is (Fortuna / Fortuna (Vlaardingen), Maurits / Staatsmijn Maurits, Palemig (nw.))
+_op_datum = lambda w: (w.get('d'), w.get('c'), int(bool(w.get('h'))), w.get('gf'), w.get('ga'))
+bestaand_od = {_op_datum(w) for w in W if w.get('d')}
 for i, x in enumerate(rijen):
     if i in gebruikt: continue
     thuis = schoon(x['h']) == 'VVV' or x['h'].startswith('VVV')
@@ -172,7 +180,11 @@ for i, x in enumerate(rijen):
     rec['bronnen'] = [bron_va(x['slug'])]
     rec['status'] = 'één bron' if dd and sc else 'datum ontbreekt'
     if (rec.get('d'), rec['o']) in bestaand: continue
-    W.append(rec); bestaand.add((rec.get('d'), rec['o'])); stats['nieuw ' + rec['c']] += 1
+    if not rec.get('d') and _zonder_datum(rec) in bestaand_zd: stats['al bekend (zonder datum)'] += 1; continue
+    if rec.get('d') and _op_datum(rec) in bestaand_od: stats['al bekend (andere clubnaam)'] += 1; continue
+    W.append(rec); bestaand.add((rec.get('d'), rec['o'])); bestaand_zd.add(_zonder_datum(rec))
+    if rec.get('d'): bestaand_od.add(_op_datum(rec))
+    stats['nieuw ' + rec['c']] += 1
 
 # ---------- eindstanden ----------
 def stand_rijen(tab):

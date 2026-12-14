@@ -544,6 +544,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **B zelf / C, `scripts/merge_voetbalarchieven.py`:** het bekerduel VVV–Stein (1935-36) heeft nu de datum 13-10-1935.
   Bij voetbalarchieven.nl staat het zonder datum. Het script herkent bestaande duels aan (datum, tegenstander). Een nieuwe run
   zou dit duel dus opnieuw toevoegen, met status "datum ontbreekt". Nog niet aangepast; let erop bij een nieuwe run.
+  **→ C, klaar (14-12-2026):** het script herkent een bestaand duel nu ook zonder datum (seizoen + soort + thuis/uit +
+  tegenstander + uitslag) en bij dezelfde datum met een andere clubnaam (datum + soort + thuis/uit + uitslag). Proefrun: VVV–Stein
+  en vijf bekerduels uit 1927/1938 (o.a. Fortuna/Fortuna (Vlaardingen), Maurits/Staatsmijn Maurits) komen niet meer dubbel; 0 nieuwe duels.
 - **C, niveau 1910-1911:** VVV speelde dit seizoen in de 1e klasse van de Limburgsche Voetbalbond, niet
   in de NVB. Zodra B de eindstand in `standen` zet, is mogelijk een niveaulabel voor regionale bonden
   nodig (ook voor de Brabantsche Voetbalbond in 1905-06).
