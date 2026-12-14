@@ -207,6 +207,30 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Amateurduels in `pipeline/amateur/wedstrijden.json`, aangevuld met voetbalarchieven.nl
   (eindstanden 1911-12 t/m 1953-54). De 9 KNVB-duels van najaar 1954 als amateurduel.
 
+- Blok VVV – Southall, 10-6-1946 (14-12-2026):
+  - **Klaargezet, nog niet op de site.** Het duel staat in `amateur/wedstrijden.json` met status `uitslag ontbreekt`
+    (oefenduel `V`, thuis, Pinkstermaandag, stadion De Kraal, `een_bron: true`). Bron: Gemeentearchief Venlo,
+    fotoarchief Dagblad voor Noord-Limburg (5 foto's: opkomst VVV, beide elftallen, aftrap door burgemeester Berger,
+    spelmoment, afscheid van Jan Idink); in de notitie. `build_data.py` laat het duel nog weg; `check.py` 0 fouten,
+    gegenereerde bestanden onveranderd.
+  - **Delpher geeft niets:** de Venlose krant van 1946 staat er niet in, en ook Limburgsch Dagblad, Gazet van Limburg,
+    Eindhovensch Dagblad en de landelijke bladen (8–14 juni 1946) noemen Southall of VVV – Southall niet (ook niet met
+    OCR-varianten). Engelse bronnen over de tournee van Southall ook niet gevonden.
+  - **Nodig van Dave:** het knipsel (Noord-Limburgs Dagblad of Venlosche Courant van 11-6-1946) of de gegevens uit
+    "75 jaar V.V.V. '03" / "Van Gijs tot Mikan": uitslag, ruststand, opstelling, doelpuntenmakers, eventueel
+    toeschouwers en scheidsrechter. Daarna gaat de status naar `één bron`.
+  - Jan Idink staat niet in de opstelling: de foto noemt alleen zijn afscheid, niet dat hij meespeelde.
+  - **Engelse bronnen (aanvulling 14-12-2026):** twee aankondigingen erbij als bron: Evening News (Londen) 10-5-1946
+    (Southall uitgenodigd voor **twee** wedstrijden in Venlo met Pinksteren; tegenbezoek begin volgend seizoen) en
+    Middlesex County Times 1-6-1946 (vertrek vrijdag, wedstrijd in Venlo op **zondag** 9-6, terug woensdag).
+    **Open: de datum.** De foto's zijn gedateerd 10-6 (Pinkstermaandag), de aankondiging noemt zondag. Mogelijk speelde
+    Southall op beide dagen; welke van de twee tegen VVV was (of beide), is nog niet vastgesteld. `d` blijft 1946-06-10 (foto's).
+  - **Tegenbezoek VVV in Engeland:** volgens de Evening News van 11-9-1946 was "Southall's match with the Dutch team,
+    Venlo" uitgesteld (Southall speelde toen tegen Dulwich Hamlet). Of en wanneer VVV later in 1946-47 alsnog bij Southall
+    speelde, is onbekend. Zoektip: BNA op "Southall" + "Dutch"/"Venlo", seizoen 1946-47.
+  - Zoektip voor het verslag: Middlesex County Times van za 15-6-1946 en Evening News van 10/11-6-1946 (BNA, gratis
+    zoeken; zoek ook op "Southall" + "Holland"/"Dutch", want de OCR mist "Venlo" soms).
+
 - Blok 1936-1938 (10-12-2026):
   - speelplaats (`plaats`) ingevuld bij 9 duels uit 1936-37, op basis van de krantenkoppen en
     verslagen (Venlo, Tilburg, Eindhoven, Breda, Valkenswaard);
@@ -391,7 +415,65 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     werd besproken; de VVV-jaarvergadering verwierp die fusie (Limburger Koerier 22-5-1929);
   - `check.py` 0 fouten, `node test.js` en `test_claude.js` (260/260) zonder fouten.
 
+- Blok "ontbrekende duels 1937-38" (14-12-2026, opgave Dave), via Delpher. Er waren nog geen knipsels of boekgegevens; die gaan
+  bij binnenkomst voor. 8 duels erbij, allemaal type `V`; per bron staan krant, datum en Delpher-sleutel erbij:
+  - **VVV–Juliana 4-3** (27-6-1937, seizoen 1936-37, De Kraal; rust 2-2). Volledig scoreverloop met Bakhuys 2, Pannemans en
+    Holthuysen. Bronnen: NVC 25, 26 en 28-6 en LK 30-6;
+  - **Theole–VVV 1-8** (4-7-1937, Tiel; jubileumduel 25 jaar Theole). VVV-doelpunten: Bakhuys 4, Holthuysen 2, Pannemans 1 en
+    Bouten 1. Alleen de eerste drie doelpunten staan in `ev`, want de volgorde daarna is onbekend; de rest staat in de notitie.
+    Bronnen: NVC 5-7, De Graafschap-bode 5-7 en Nieuwe Winterswijksche Courant 6-7;
+  - **PSV–VVV 6-2** (Eindhoven; rust 3-2; afscheid van Jan van den Broek). Ingevoerd op **21-8-1937**, niet 22-8: zie
+    Openstaand. Het scoreverloop is compleet, maar de makers van de twee VVV-doelpunten zijn niet bekend. Opstelling: alleen
+    Simons en Everaerts (NVC 25-8);
+  - **VVV–MGS 5-1** (5-9-1937, De Kraal, LVB-wisselschild): `soort: "toernooi"`, `rd: "3e ronde"` zoals in de bondsuitslagen
+    (LK 15-9); de voorbeschouwingen noemen het de 2e ronde (staat in de notitie). Er is geen verslag; de uitslag staat in
+    NVC 11-9 en LK 15-9;
+  - **VVV–VOS 7-0** (12-9-1937, De Kraal; rust 3-0). Volledig scoreverloop: Schreurs, Holthuysen 4 en Jans 2. Twee
+    strafschoppen werden bewust niet benut (`mp`). Bronnen: NVC 11-9 (opstelling), NVC 13-9 en LK 14-9;
+  - **VVV–Rest van Venlo** (31-10-1937, combinatie VOS–MGS): alleen de aankondiging met beide opstellingen (NVC 30-10). Er is
+    geen uitslag gevonden: op 1-11 (Allerheiligen) verscheen geen krant, en die van 2 en 3-11 zwijgen. Het duel staat met de
+    nieuwe status `uitslag ontbreekt` in de brondata (uitgelegd in `_uitleg`) en gaat daardoor nog niet naar de site;
+  - **VOS-bokaal 1938** (jubileumtoernooi 25 jaar VOS, `soort: "toernooi"`, `toernooi: "VOS-bokaal"`). De halve finale
+    **VVV–Tegelen 4-2** (26-5-1938, Hemelvaart, scheidsrechter Van der Veer: alle vier de VVV-doelpunten van Jans) was niet
+    opgegeven, maar is bij het zoeken gevonden. De finale **VVV–Picus 9-1** (29-5-1938, rust 4-0) heeft een volledig
+    scoreverloop: Holthuysen 4, Nass 2, Jans, Jan Heger en een eigen doelpunt van Picus (`f: "ed"`). De finale heeft
+    `prijs: "VOS-bokaal"` en staat nu in de erelijst (amateurtijd);
+  - `stadions.json`: nieuw stadion `oude-wielerbaan-venlo` (terrein van VOS) en de finale van 29-5-1938 bij `wedstrijden`
+    (`neutraal`). Bij de halve finale staat de speelplaats niet in het verslag, dus daar is geen stadion ingevuld (afgeleid:
+    De Kraal);
+  - **LVB-wisselschild juni 1938** (RFC Roermond, Staatsmijn Emma en Willem I): deze duels staan al als toernooiduel in de
+    brondata en in `data.json` (`soort: "toernooi"`, `toernooi: "LVB-wisselschild"`, type `V` volgens de afspraak). De
+    `site/claude/`-frontend toont ze zo, maar `site/index.html` (ChatGPT) toont elk `V`-duel als "oefen". Zie *Gemeld aan het
+    ontwerp*;
+  - nieuwe speler **Beb Bakhuys** (de "nationale midvoor"; de NVC van 6-9-1937 noemt "E. H. Bakhuijs, wonende te Venlo"). Gijs Nass
+    heeft nu als eerste wedstrijd VVV–Juliana van 27-6-1937;
+  - `check.py` 0 fouten, `node test.js` zonder fouten. `test_claude.js` geeft 258/260: twee vaste verwachtingen kloppen niet meer
+    door de nieuwe data (zie *Klaar voor andere chat*, D). Per speler is `totaal` = `betaald` + `amateur` (759 spelers, geen
+    afwijkingen).
+  - **Besluiten Dave (14-12-2026), verwerkt:**
+    - De doelman Weber van 1937 is dezelfde als Weber uit 1935-36 (`weber`). Hij staat nu in `spelers` bij Juliana (27-6),
+      Theole (4-7) en PSV (15-8-1937) en niet meer in `genoemd`.
+    - De Bouten van 1937-38 is P. Bouten, Pierre Bouten. Alle 28 duels (1933-10-01 en de 27 uit 1937-38) staan nu op
+      "Pierre Bouten" (nieuwe ID `pierre-bouten`), ook zijn doelpunten in `ev`. Hetzelfde gebeurde eerder met Nass → Gijs Nass.
+      De oude ID's `bouten` en `p-bouten` staan nog in `personen_ids.tsv`, maar zijn niet meer in gebruik en worden niet
+      hergebruikt. H. (Herman) Bouten blijft apart. Een "Bouten" zonder voorletter uit 1934-36 in `genoemd` is niet aangepast.
+    - `check.py` 0 fouten; per speler `totaal` = `betaald` + `amateur` (758 spelers, geen afwijkingen); `test_claude.js` 258/260
+      (dezelfde twee vaste verwachtingen als hierboven).
+
 **Openstaand**
+- Blok ontbrekende duels 1937-38 (vragen aan Dave; knipsels en boeken kunnen dit beslechten):
+  - **Datum PSV–VVV:** opgegeven als 22-8-1937. Het Eindhovensch Dagblad (23-8) schrijft "Zaterdagnamiddag", De Telegraaf
+    (zondag 22-8) schrijft "gisteravond", en Holthuysen speelde op zondag 22-8 met het Limburgse elftal tegen Feyenoord. Daarom
+    is 21-8-1937 ingevoerd. Komt 22-8 uit een van de boeken, dan graag de bron; dan beslist Dave.
+  - **Rest van Venlo 31-10-1937:** dit duel komt uit eerder onderzoek naar Gijs Nass (Dave, 14-12-2026); er is geen knipsel of
+    boekgegeven. De uitslag is in Delpher niet te vinden (NVC en LK van 30-10 t/m 13-11-1937 doorzocht, ook op Nass/Jansen).
+    Daarom blijft de status `uitslag ontbreekt`. Wordt de uitslag gevonden, dan gaat de status naar `één bron`.
+  - **Schreurs:** in 1937 speelt er ook een Schreurs bij VOS (linksbuiten; ook in de combinatie Rest van Venlo). De maker van de
+    1-0 tegen VOS is volgens beide verslagen de VVV-er Schreurs (`schreurs`).
+  - **Bakhuys als trainer:** de NVC van 25-6-1937 zegt dat "de training door Bakhuys" gebeurt. Is hij in 1936-37/1937-38 trainer
+    van VVV geweest? `trainers` is voor beide seizoenen leeg; niets ingevuld.
+  - **Niet gezocht:** de overige duels van het VOS-toernooi (Roermond–Picus, 22-5-1938) en verdere oefenduels in de zomer van 1937
+    (de NVC van 25-6 noemt ook NOAD, Eindhoven en Borussia als tegenstanders).
 - Blok 1931-1935 (twijfelgevallen; boeken en knipsels kunnen dit beslechten):
   - **VVV–Picus, twee keer thuis (vraag aan Dave).** Op 13-5-1934 (2-4, "laatste competitiewedstrijd" volgens de Limburger
     Koerier) en op tweede pinksterdag 21-5-1934 (1-3). De NVC kondigt het tweede duel aan met "Nog eens: VVV–Picus". Picus–VVV
@@ -405,9 +487,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Van de Ven** (1930-1935, aanvaller, ook back) is als nieuwe speler ingevoerd, naast H. van de Ven uit 1926-27. Mogelijk
     is het dezelfde persoon. **Pannemans** (spil/binnenspeler 1931-1935) is gekoppeld aan "Pannemans" uit 1937-38, niet aan
     H. Pannemans (1926-27). **Bouten**: H. (Herman) en P. (Pierre) Bouten zijn broers. Een "Bouten" zonder voorletter staat in
-    `genoemd`. Of een van beiden de Bouten uit 1937-38 is, is onbekend.
-  - **Weber** (doelman 1935-36) is ingevoerd als speler. De doelman Weber uit het oefenduel tegen PSV (1937) staat nog in
-    `genoemd` en is vermoedelijk dezelfde.
+    `genoemd`. De Bouten uit 1937-38 is Pierre (P.) Bouten (besluit Dave 14-12-2026, verwerkt).
+  - **Weber** (doelman 1935-36) is ingevoerd als speler. De doelman Weber van 1937 is dezelfde (besluit Dave 14-12-2026,
+    verwerkt).
   - **Spellingen:** Alberts/Albers, Ruijssenaars/Ruyssenaers/Rijssenaars, Raijmakers/Raaymakers/Damakers (OCR), Van
     Deursen/Van Deurzen, Van Wijlick/Van Wylick, Tiggelers/Tiggelaars, Haenen/Haanen. In `spelers` staat steeds één naam.
   - **Makers en opstellingen:** bij veel duels geeft het verslag de makers alleen als positie, of het verslag is in
@@ -597,7 +679,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
       voorjaar van 1938 zijn nog niet gevonden.
     - Spellingen in de bronnen: Everaerts/Everaerdts/Everaets/Everarts, Grosveld/Grosfeld(t),
       Holthuysen/Holthuyzen/Holthuijzen. In `spelers` staat steeds één naam.
-    - Doelman Weber (oefenduel PSV) staat alleen in `genoemd`.
+    - Doelman Weber (oefenduel PSV) staat nu in `spelers` (besluit Dave 14-12-2026).
   - Spellingvarianten in dit blok: Grosfeld/Grosveld, Van der Horst/v.d. Horst,
     Holthuysen/Holthuijzen. In `spelers` steeds de bestaande naam gebruiken.
 - Blok 1910-1911 (twijfelgevallen; boeken/knipsels kunnen dit beslechten):
@@ -704,6 +786,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **E / A, VVV – Southall 10-6-1946 (14-12-2026):** het duel staat nu in `amateur/wedstrijden.json` (status
+  `uitslag ontbreekt`, dus nog niet in `data.json`). Zodra de uitslag erin staat: E kan de vijf foto's (b0560 e.v.,
+  nu alleen gekoppeld aan seizoen 1945-1946) aan de wedstrijd `1946-06-10` koppelen en het punt uit "Duels die
+  (nog) niet in onze data staan" in `GEMEENTEARCHIEF.md` halen; A het punt 16(b) in `ONDERZOEK.md` bijwerken
+  (voor de amateurtijd is één bron genoeg, een tweede bron is niet nodig).
 - **A/C, `personen_ids.tsv` (blok 1927-1930, 14-12-2026):** `build.py` heeft de nieuwe spelers Laumen, Maquiné en Veroliemeulen
   toegevoegd (alleen aanvullingen). Of ze al in een ander blok onder een andere spelling staan, is niet nagegaan.
 - **C, `build_controle.py`:** de bekerwedstrijd Heerlen Sport–VVV (15-4-1928) staat onder "doelpunten in de opstelling kloppen niet
@@ -776,6 +863,21 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (bijv. `["Maurits", "VVV", 1, 2, "1942-05-10"]` en `["Maurits", "VVV", 0, 0, "1942-06-24"]`). Alleen nodig bij meer
   treffers; zonder datum komt er dan de melding "meer eigen duels … geef de datum als 5e element". Getest met de vijf
   duels van 1942: alle vijf gekoppeld. **B:** 1941-1942 kan nu in `nacompetitie.json`. Zie DATAMODEL (`nacompetitie`).
+- **D, `pipeline/test_claude.js` (blok 1937-38, 14-12-2026):** twee vaste verwachtingen passen niet meer bij de aangevulde data,
+  waardoor het resultaat 258/260 is. De data zelf kloppen:
+  - regel 72, Gijs Nass: "2 duels (LVB-wisselschild)". Nass heeft nu ook niet-officiële duels in 1936-37 (Juliana) en 1937-38
+    (oefenduel VOS, VOS-bokaal);
+  - regel 94, zoeken op "LVB wisselbeker": 4 verwacht, nu 5 (VVV–MGS 5-9-1937 erbij).
+- **C, spelers met alleen niet-officiële duels:** `stats.json` → `spelers` geeft geen blok voor spelers zonder officieel duel. Daardoor
+  hebben ze geen `carriere` met `overig` en geen `eerste_wedstrijd`. Het gaat nu om 8 spelers, onder wie de nieuwe Beb Bakhuys
+  (alleen Juliana en Theole 1937), v. Gasselt, Faassen en Goudt. Voorstel: ook voor hen een blok met alleen `carriere.overig` en
+  `eerste_wedstrijd`.
+- **C, brondata-status `uitslag ontbreekt`:** nieuw in `amateur/wedstrijden.json` (uitleg in `_uitleg`). `build_data.py` laat zo'n duel al
+  weg, omdat alleen `één bron` en `bevestigd` meegaan. Graag in `DATAMODEL.md` (brondata amateurtijd) noemen als dat gewenst is, en
+  nagaan of `scripts/merge_voetbalarchieven.py` er niets mee doet (het script kijkt alleen naar `datum ontbreekt`).
+- **A, `een_bron` (aanvulling op het bestaande punt):** PSV–VVV (21-8-1937) en VVV–Picus (29-5-1938) hebben in de brondata
+  `een_bron: true`, maar elk meer bronregels (datum of aankondiging uit een andere krant). Daardoor krijgen ze op de site geen
+  markering. VVV–Tegelen (26-5-1938) heeft hetzelfde: aankondiging plus verslag.
 
 ## C – Schema & automatisering
 
@@ -1319,5 +1421,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - de bronregel in de voettekst (regel ~205);
   - het spelersprofiel (regel ~730);
   - Clubmensen (regel ~780).
+- **Toernooiduels als "oefen" (B, 14-12-2026):** `site/index.html` zet bij elk duel met `fr` het label "oefen" en leest
+  `soort`/`toernooi` niet. Daardoor staan de toernooiduels (LVB-wisselschild 1936 en 1937-38, VOS-bokaal 1938, Venlo-beker
+  1936, Zilveren Bal 1954) als oefenduel op de site, terwijl `data.json` ze als toernooi geeft (`soort: "toernooi"`, naam in
+  `toernooi`, type `V`). Wens van Dave: tonen als toernooiduel, zoals `site/claude/` al doet.
 - Verzoeken 2 t/m 16 in `docs/VERZOEKEN.md` staan open. Besluit 10-12-2026: ook `site/index.html` mag
   niets meer zelf tellen; alle getallen komen uit `stats.json` en `week.json` (verzoeken 11 en 16).

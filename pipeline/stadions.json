@@ -144,6 +144,15 @@
         "De Telegraaf 1988-05-30"
       ],
       "notitie": "Stadion van Willem II in 1988. Transfermarkt noemt bij dit duel de latere naam Koning Willem II Stadion."
+    },
+    "oude-wielerbaan-venlo": {
+      "naam": "Oude Wielerbaan",
+      "plaats": "Venlo",
+      "bronnen": [
+        "Limburger Koerier 1938-05-21",
+        "Limburger Koerier 1938-05-30"
+      ],
+      "notitie": "Speelveld van VOS (Venlo) in 1938; hier speelde VVV de finale om de VOS-bokaal."
     }
   },
   "thuisstadions": {
@@ -183,6 +192,12 @@
     "1905-12-24": {
       "st": "terrein-mijnheerkens-roermond",
       "bron": "Venloosche Courant 1905-12-30"
+    },
+    "1938-05-29": {
+      "st": "oude-wielerbaan-venlo",
+      "neutraal": true,
+      "bron": "Limburger Koerier 1938-05-30",
+      "notitie": "Finale om de VOS-bokaal op het terrein van VOS."
     },
     "1987-06-10": {
       "st": "kaalheide",

@@ -1,5 +1,5 @@
 {
- "_uitleg": "Brondata amateurtijd (voor het betaald voetbal, tp=A). Zelfde veldnamen als matches in data.json (zie docs/DATAMODEL.md); ev-stand als [thuis, uit]. status: 'één bron' = nog niet naar de site (regel: twee onafhankelijke bronnen), 'bevestigd' = gaat mee in de export. Spelers alleen met naam opnemen als de bron ze noemt; initialen staan in 'genoemd'. Status 'datum ontbreekt' = uitslag bekend maar nog geen datum; gaat pas mee als d is ingevuld.",
+ "_uitleg": "Brondata amateurtijd (voor het betaald voetbal, tp=A). Zelfde veldnamen als matches in data.json (zie docs/DATAMODEL.md); ev-stand als [thuis, uit]. status: 'één bron' = nog niet naar de site (regel: twee onafhankelijke bronnen), 'bevestigd' = gaat mee in de export. Spelers alleen met naam opnemen als de bron ze noemt; initialen staan in 'genoemd'. Status 'datum ontbreekt' = uitslag bekend maar nog geen datum; gaat pas mee als d is ingevuld. Status 'uitslag ontbreekt' = wedstrijd staat vast (aankondiging) maar de uitslag is nog niet gevonden; gaat pas mee als gf/ga zijn ingevuld en de status op 'één bron' of 'bevestigd' staat.",
  "wedstrijden": [
   {
    "seizoen": "1904-1905",
@@ -19669,7 +19669,7 @@
     "H. Bouten",
     "Beerenschot",
     "Jan Heger",
-    "P. Bouten",
+    "Pierre Bouten",
     "Van de Ven"
    ],
    "spelers_notitie": "Opstelling volgens het verslag (Nieuwe Venlosche Courant 1933-10-02). H. Bouten en zijn broer Pierre (P.) Bouten."
@@ -23191,6 +23191,204 @@
    "plaats": "Venlo"
   },
   {
+   "seizoen": "1936-1937",
+   "d": "1937-06-27",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Juliana",
+   "gf": 4,
+   "ga": 3,
+   "ht": "2-2",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-06-25",
+     "rubriek": "V.V.V.—Juliana: aankondiging (nakermis-zondag, Bakhuys en Holthuizen spelen mee)",
+     "delpher": "MMGAVL01:000025827:mpeg21:a0061"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-06-26",
+     "rubriek": "V.V.V.—Juliana: aangekondigde opstelling",
+     "delpher": "MMGAVL01:000025828:mpeg21:a0114"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-06-28",
+     "rubriek": "Voetbal. V.V.V.—Juliana 4—3 (verslag)",
+     "delpher": "MMGAVL01:000025829:mpeg21:a0059",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-06-30",
+     "rubriek": "Voetballen. V.V.V.—Juliana 4—3 (Vriendschappelijk)",
+     "delpher": "ddd:011025870:mpeg21:a0100",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Weber",
+    "Simons",
+    "Everaerts",
+    "Jans",
+    "Pierre Bouten",
+    "Gijs Nass",
+    "Beb Bakhuys",
+    "Holthuysen",
+    "Pannemans"
+   ],
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Juliana"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ],
+     "p": "Juliana"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "p": "Beb Bakhuys"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "m": "43",
+     "p": "Pannemans"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      2
+     ],
+     "p": "Beb Bakhuys"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      2
+     ],
+     "p": "Holthuysen"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      3
+     ],
+     "p": "Juliana"
+    }
+   ],
+   "note": "Oefenduel aan De Kraal op nakermis-zondag, ter voorbereiding op 1937-38, met veel publiek ondanks de warmte. Juliana kwam 0-2 voor; Bakhuys (de 'nationale midvoor', die VVV toen ook trainde) maakte 1-2 en gaf kort voor rust de 2-2 aan Pannemans. Na rust kopte Bakhuys de 3-2 in uit een voorzet van Pannemans, Holthuysen maakte 4-2; Juliana maakte daarna nog 4-3. Aangekondigde opstelling VVV (NVC 26-6): Weber; Simons, Everaerts; Grosfeldt, v.d. Horst, J. Heger; P. Bouten, \"Ras\" (OCR, vermoedelijk Nass), Bakhuys, Holthuysen, Pannemans. Volgens het verslag speelde Jans in de middenlinie en Nass in de voorhoede.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. Bakhuys is Beb (E.H.) Bakhuys: de NVC van 6-9-1937 noemt \"E. H. Bakhuijs, wonende te Venlo\"."
+  },
+  {
+   "seizoen": "1937-1938",
+   "d": "1937-07-04",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Theole",
+   "gf": 8,
+   "ga": 1,
+   "plaats": "Tiel",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-07-05",
+     "rubriek": "Theole—V.V.V. 1—8 (verslag, ook veteranenwedstrijd)",
+     "delpher": "MMGAVL01:000022916:mpeg21:a0061",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Graafschap-bode",
+     "datum": "1937-07-05",
+     "rubriek": "25-jarig jubileum van Theole: eerewedstrijd tegen V.V.V. Venlo, 8—1",
+     "delpher": "ddd:011153448:mpeg21:a0161",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Winterswijksche Courant",
+     "datum": "1937-07-06",
+     "rubriek": "Theole: eerewedstrijd tegen V.V.V. Venlo, 8—1",
+     "delpher": "MMECAL02:180027053:mpeg21:a00007",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Weber",
+    "Beb Bakhuys",
+    "Holthuysen",
+    "Pannemans",
+    "Pierre Bouten",
+    "Jans"
+   ],
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Theole"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "p": "Beb Bakhuys"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "m": "10",
+     "p": "Beb Bakhuys"
+    }
+   ],
+   "note": "Jubileumwedstrijd bij het 25-jarig bestaan van Theole in Tiel, voor ongeveer duizend toeschouwers; vooraf speelden de veteranen van beide clubs (3-1 voor VVV). Theole kwam op voorsprong, binnen tien minuten maakte Bakhuys er 1-2 van. Doelpunten VVV: Bakhuys 4, Holthuysen 2, Pannemans 1 en rechtsbuiten Bouten 1; de volgorde na de 1-2 staat niet in het verslag, daarom bevat het scoreverloop alleen de eerste drie doelpunten. Minuut van de 1-2 bij benadering.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig."
+  },
+  {
    "seizoen": "1937-1938",
    "tp": "A",
    "c": "V",
@@ -23226,20 +23424,131 @@
       0,
       1
      ],
-     "p": "Bouten"
+     "p": "Pierre Bouten"
     }
    ],
-   "genoemd": {
-    "VVV": [
-     "doelman Weber"
-    ]
-   },
    "note": "Oefenduel aan De Kraal tegen het complete eerste elftal van PSV, in stromende regen, zonder Bakhuys. Ook huldigings- en afscheidswedstrijd van de oude linkshalf S. Heger. Keeper Weber hield PSV lang van scoren af; Bouten zette VVV na rust op voorsprong, PSV maakte gelijk. Aangekondigde opstelling VVV (NVC 14-8): Weber; Simons, Everaerdts; Grosfeldt, v.d. Horst, S. Heger; J. Heger, Bakhuys, Holthuyzen, Bouten, Pannemans (Bakhuys speelde niet).",
    "spelers": [
+    "Weber",
     "S. Heger",
-    "Bouten"
+    "Pierre Bouten"
    ],
-   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt (afscheidnemer S. Heger en doelpuntenmaker Bouten); de aangekondigde opstelling staat in de notitie. De oudere linkshalf S. Heger (\"Mondje\", door de NVC ook \"M. Heger\" genoemd) is dezelfde als S. Heger uit 1926-27 (bevestigd door Dave, 11-12-2026)."
+   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt (doelman Weber, afscheidnemer S. Heger en doelpuntenmaker Bouten); de aangekondigde opstelling staat in de notitie. De oudere linkshalf S. Heger (\"Mondje\", door de NVC ook \"M. Heger\" genoemd) is dezelfde als S. Heger uit 1926-27 (bevestigd door Dave, 11-12-2026). Doelman Weber is dezelfde als de doelman Weber uit 1935-36 en Bouten is Pierre (P.) Bouten (besluit Dave 14-12-2026)."
+  },
+  {
+   "seizoen": "1937-1938",
+   "d": "1937-08-21",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "PSV",
+   "gf": 2,
+   "ga": 6,
+   "ht": "3-2",
+   "plaats": "Eindhoven",
+   "bronnen": [
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1937-08-23",
+     "rubriek": "P.S.V.—V.V.V. 6—2. Afscheidshulde aan J. v. d. Broek (verslag)",
+     "delpher": "MMKB27:017812046:mpeg21:a00067",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Telegraaf",
+     "datum": "1937-08-22",
+     "rubriek": "Van den Broek sluit zijn voetballoopbaan af (gisteravond te Eindhoven P.S.V.—V.V.V.)",
+     "delpher": "ddd:110577541:mpeg21:a0354",
+     "velden": [
+      "datum"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-08-25",
+     "rubriek": "V.V.V.—Longa: voorbeschouwing (backlinie Simons—Everaets speelde te Eindhoven tegen Philips)",
+     "delpher": "MMGAVL01:000023527:mpeg21:a0049",
+     "velden": [
+      "opstelling"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "Simons",
+    "Everaerts"
+   ],
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Drouen"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Oomens"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "p": "Drouen"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      2
+     ],
+     "m": "46",
+     "p": "Van den Broek",
+     "f": "pen"
+    },
+    {
+     "v": 0,
+     "s": [
+      5,
+      2
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      6,
+      2
+     ]
+    }
+   ],
+   "note": "Oefenduel in Eindhoven, op zaterdagmiddag 21-8-1937 (Eindhovensch Dagblad: 'Zaterdagnamiddag'; De Telegraaf van zondag 22-8: 'gisteravond'). Afscheidswedstrijd van PSV-international Jan van den Broek, die vooraf werd gehuldigd en direct na rust een strafschop benutte (minuut bij benadering). VVV kwam van 2-0 terug tot 2-2; de makers worden niet genoemd. De Venlose doelman voorkwam een hogere uitslag. Holthuysen speelde de dag erna (22-8) met het Limburgse K.N.V.B.-elftal tegen Feyenoord (NVC 23-8).",
+   "datum_notitie": "Ook opgegeven als zondag 22-8-1937; de kranten geven zaterdag 21-8-1937.",
+   "spelers_notitie": "Alleen de backs Simons en Everaerts, die de NVC van 25-8 noemt; verder geen VVV-spelers bekend."
   },
   {
    "seizoen": "1937-1938",
@@ -23280,6 +23589,181 @@
    ],
    "status": "bevestigd",
    "note": "Oefenduel aan De Kraal tegen de Tilburgse eersteklasser Longa met oud-international Pelikaan, zonder Bakhuys (door de KNVB tot beroepsspeler verklaard). Aangekondigde opstelling VVV (NVC 28-8): Weber; Simons, Everaerdts; Grosfeldt, Schreurs, v.d. Horst; J. Heger, Sjef Heger, Holthuijzen, Bouten, Pannemans."
+  },
+  {
+   "seizoen": "1937-1938",
+   "d": "1937-09-05",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "MGS",
+   "gf": 5,
+   "ga": 1,
+   "plaats": "Venlo",
+   "rd": "3e ronde",
+   "competitie": "LVB-wisselschild",
+   "soort": "toernooi",
+   "toernooi": "LVB-wisselschild",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-09-04",
+     "rubriek": "V.V.V.—M.G.S.: aankondiging (morgen aan de Kraal, om het L.V.B.-wisselschild)",
+     "delpher": "MMGAVL01:000023913:mpeg21:a0056"
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1937-09-04",
+     "rubriek": "Om het wisselschild. De tweede ronde (VOS—MGS 1—2, MGS tegen VVV)",
+     "delpher": "ddd:010934931:mpeg21:a0212"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-09-11",
+     "rubriek": "V.V.V.—V.O.S.: voorbeschouwing ('na haar 5—1 overwinning op M.G.S.')",
+     "delpher": "MMGAVL01:000023946:mpeg21:a0067",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-09-15",
+     "rubriek": "L.V.B. wisselschild: uitslagen (V.V.V.—M.G.S. 5—1)",
+     "delpher": "ddd:010988941:mpeg21:a0157",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Om het wisselschild van de Limburgse Voetbalbond, aan De Kraal: Venlose derby tegen de derdeklasser MGS, die in de eerste ronde VOS met 2-1 had verslagen. Verslag, opstelling en makers zijn niet gevonden. De voorbeschouwingen (NVC en Limburgsch Dagblad 4-9) noemen het de 2e ronde; de Limburger Koerier van 15-9 zet de uitslag bij de 3e ronde, en de volgende ronde van VVV (RFC Roermond, 12-6-1938) heette de 4e ronde."
+  },
+  {
+   "seizoen": "1937-1938",
+   "d": "1937-09-12",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "VOS",
+   "gf": 7,
+   "ga": 0,
+   "ht": "3-0",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-09-11",
+     "rubriek": "V.V.V.—V.O.S.: voorbeschouwing met opstelling VVV",
+     "delpher": "MMGAVL01:000023946:mpeg21:a0067"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-09-13",
+     "rubriek": "V.V.V.—V.O.S. 7—0 (verslag)",
+     "delpher": "MMGAVL01:000023959:mpeg21:a0070",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-09-14",
+     "rubriek": "V.V.V—V.O.S. 7—0 (verslag)",
+     "delpher": "ddd:010988940:mpeg21:a0161",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "v.d. Horst",
+    "Jans",
+    "Gijs Nass",
+    "Jan Heger",
+    "Schreurs",
+    "Holthuysen"
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Schreurs"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "m": "55",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      0
+     ],
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      6,
+      0
+     ],
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      7,
+      0
+     ],
+     "m": "88",
+     "p": "Holthuysen"
+    }
+   ],
+   "mp": [
+    {
+     "v": 1,
+     "k": "m",
+     "p": "v.d. Horst",
+     "notitie": "strafschop in de eerste helft, door v.d. Horst bewust niet benut"
+    },
+    {
+     "v": 0,
+     "k": "m",
+     "p": "Pannemans",
+     "notitie": "strafschop VOS in de eerste helft, door Pannemans (VOS) bewust in handen van Niessen geschoten"
+    }
+   ],
+   "note": "Oefenduel aan De Kraal, kort voor de competitie, met een K.N.V.B.-scheidsrechter (naam niet genoemd). Schreurs kopte de 1-0 in uit een voorzet van Nass, Holthuysen maakte voor rust 2-0 en 3-0. Beide ploegen kregen voor rust een strafschop die bewust niet werd benut. Na rust: Holthuysen 4-0 (na tien minuten), Jans (na een plaatswissel met J. Heger) 5-0 en twee minuten later 6-0, Holthuysen kort voor het einde 7-0 uit een voorzet van Nass. Minuten bij benadering. Aangekondigde opstelling VVV (NVC 11-9): Niessen; Simons, Everaerdts; Grosfeldt, v.d. Horst, Jans; Nass, J. Heger, Schreurs, Holthuyzen, Cox; volgens de NVC het debuut van de jonge buitenspelers (Nass en Cox).",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. Simons, Everaerts, Grosveld en Cox staan alleen in de aangekondigde opstelling (zie notitie). VOS had ook een Schreurs (linksbuiten); de maker van de 1-0 is volgens beide verslagen de VVV-er Schreurs. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
   },
   {
    "seizoen": "1937-1938",
@@ -23378,7 +23862,7 @@
    "spelers": [
     "Simons",
     "Holthuysen",
-    "Bouten",
+    "Pierre Bouten",
     "Jans",
     "Schreurs"
    ],
@@ -23496,7 +23980,7 @@
     "Holthuysen",
     "Schreurs",
     "Jans",
-    "Bouten"
+    "Pierre Bouten"
    ],
    "genoemd": {
     "VVV": [
@@ -23511,7 +23995,7 @@
       0
      ],
      "m": "15",
-     "p": "Bouten"
+     "p": "Pierre Bouten"
     },
     {
      "v": 1,
@@ -23538,7 +24022,7 @@
       0
      ],
      "m": "60",
-     "p": "Bouten"
+     "p": "Pierre Bouten"
     },
     {
      "v": 0,
@@ -23556,7 +24040,7 @@
       1
      ],
      "m": "82",
-     "p": "Bouten"
+     "p": "Pierre Bouten"
     }
    ],
    "note": "Voor veel publiek en bij zonnig weer de eerste zege ooit van VVV op Picus. Opstelling VVV volgens de Nieuwe Venlosche Courant: Niessen; Everaerts, Simons; Heger, Van der Horst, Grosfeld; Pannemans, Holthuysen, Schreurs, Jans, Bouten. Bouten scoorde driemaal; de Picus-treffer viel na een fout van Niessen. Minuten deels geschat.",
@@ -23609,7 +24093,7 @@
     "Johan Niessen",
     "Simons",
     "Jans",
-    "Bouten"
+    "Pierre Bouten"
    ],
    "genoemd": {
     "VVV": [
@@ -23668,7 +24152,7 @@
       3
      ],
      "m": "80",
-     "p": "Bouten"
+     "p": "Pierre Bouten"
     }
    ],
    "note": "Op het veld won Helmond met 3-2 (eerste nederlaag van VVV). Een doelpunt van J. Heger werd wegens buitenspel afgekeurd; VVV protesteerde. De protestcommissie (Eindhoven, 27-11-1937) oordeelde dat het doelpunt zuiver was en kende het toe: de uitslag werd 3-3. Volgorde van de VVV-doelpunten bij benadering; minuten geschat.",
@@ -23717,7 +24201,7 @@
     "v.d. Horst",
     "Holthuysen",
     "Jans",
-    "Bouten",
+    "Pierre Bouten",
     "Sef Heger",
     "S. Heger"
    ],
@@ -23825,7 +24309,7 @@
     "Holthuysen",
     "Jan Heger",
     "Jans",
-    "Bouten"
+    "Pierre Bouten"
    ],
    "genoemd": {
     "VVV": [
@@ -23893,6 +24377,25 @@
   },
   {
    "seizoen": "1937-1938",
+   "d": "1937-10-31",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Rest van Venlo",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-10-30",
+     "rubriek": "V.V.V.—Rest van Venlo (V.O.S.—M.G.S. comb.): aankondiging met beide opstellingen",
+     "delpher": "MMGAVL01:000024297:mpeg21:a0138"
+    }
+   ],
+   "status": "uitslag ontbreekt",
+   "note": "Oefenwedstrijd aan De Kraal om 12 uur (vanwege het radioverslag van Nederland–Frankrijk) tegen een combinatie van VOS en MGS. Proefwedstrijd voor de nieuwe midvoor Jansen, die in Indië voor Wilhelmina (Malang) speelde. Aangekondigde opstelling VVV (NVC 30-10): Niessen; Simons, Nuchter; v. Oyen, v.d. Horst, Schreurs; Bouten, J. Heger, Jansen, S. Heger, Pannemans. Uitslag en verslag niet gevonden: maandag 1-11-1937 (Allerheiligen) verscheen geen NVC en de kranten van 2 en 3 november noemen de wedstrijd niet."
+  },
+  {
+   "seizoen": "1937-1938",
    "tp": "A",
    "competitie": "2e Klasse B Zuid",
    "c": "C",
@@ -23944,7 +24447,7 @@
     "Sef Heger",
     "Schreurs",
     "Jans",
-    "Bouten",
+    "Pierre Bouten",
     "S. Heger"
    ],
    "ev": [
@@ -24057,7 +24560,7 @@
     "Everaerts",
     "Grosveld",
     "v.d. Horst",
-    "Bouten",
+    "Pierre Bouten",
     "Jans",
     "Schreurs",
     "Holthuysen",
@@ -24149,7 +24652,7 @@
     "Sef Heger",
     "Jan Heger",
     "Jans",
-    "Bouten"
+    "Pierre Bouten"
    ],
    "ev": [
     {
@@ -24270,7 +24773,7 @@
    "status": "bevestigd",
    "spelers": [
     "Holthuysen",
-    "Bouten"
+    "Pierre Bouten"
    ],
    "ev": [
     {
@@ -24372,7 +24875,7 @@
     "v.d. Horst",
     "Grosveld",
     "Jans",
-    "Bouten",
+    "Pierre Bouten",
     "Holthuysen",
     "Jan Heger",
     "Sef Heger"
@@ -24547,7 +25050,7 @@
     "Schreurs",
     "Jans",
     "Holthuysen",
-    "Bouten"
+    "Pierre Bouten"
    ],
    "ev": [
     {
@@ -24655,7 +25158,7 @@
     "Jan Heger",
     "Sef Heger",
     "Jans",
-    "Bouten"
+    "Pierre Bouten"
    ],
    "ev": [
     {
@@ -24907,7 +25410,7 @@
     "Schreurs",
     "Jan Heger",
     "Holthuysen",
-    "Bouten",
+    "Pierre Bouten",
     "Jans",
     "Sef Heger"
    ],
@@ -24919,7 +25422,7 @@
       1
      ],
      "m": "6",
-     "p": "Bouten"
+     "p": "Pierre Bouten"
     },
     {
      "v": 1,
@@ -25058,7 +25561,7 @@
     "Sef Heger",
     "Jan Heger",
     "Jans",
-    "Bouten"
+    "Pierre Bouten"
    ],
    "ev": [
     {
@@ -25215,7 +25718,7 @@
    "spelers": [
     "Johan Niessen",
     "Jans",
-    "Bouten",
+    "Pierre Bouten",
     "Jan Heger",
     "Holthuysen"
    ],
@@ -25323,7 +25826,7 @@
     "Jan Heger",
     "Jans",
     "Jan Hofstede",
-    "Bouten",
+    "Pierre Bouten",
     "Holthuysen"
    ],
    "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag noemt (wissels bestonden nog niet, dus zij speelden de hele wedstrijd of vielen uit); opstelling onvolledig. Voornamen onbekend tenzij genoemd."
@@ -25457,7 +25960,7 @@
     "Jans",
     "Jan Heger",
     "Jan Hofstede",
-    "Bouten",
+    "Pierre Bouten",
     "Holthuysen"
    ],
    "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag noemt (wissels bestonden nog niet, dus zij speelden de hele wedstrijd of vielen uit); opstelling onvolledig. Voornamen onbekend tenzij genoemd."
@@ -25576,7 +26079,7 @@
       6
      ],
      "m": "70",
-     "p": "Bouten",
+     "p": "Pierre Bouten",
      "notitie": "\"er is dan nog 20 minuten te spelen\""
     },
     {
@@ -25629,7 +26132,7 @@
     "Jan Heger",
     "Jans",
     "Jan Hofstede",
-    "Bouten",
+    "Pierre Bouten",
     "Holthuysen"
    ],
    "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag noemt (wissels bestonden nog niet, dus zij speelden de hele wedstrijd of vielen uit); opstelling onvolledig. Voornamen onbekend tenzij genoemd."
@@ -25769,7 +26272,7 @@
     "Jan Heger",
     "Jans",
     "Jan Hofstede",
-    "Bouten",
+    "Pierre Bouten",
     "Holthuysen"
    ],
    "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag noemt (Jans viel uit, minuut onbekend; vervangen werd hij niet); opstelling onvolledig. Voornamen onbekend tenzij genoemd.",
@@ -25778,6 +26281,244 @@
      "naam": "Jans"
     }
    ]
+  },
+  {
+   "seizoen": "1937-1938",
+   "d": "1938-05-26",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Tegelen",
+   "gf": 4,
+   "ga": 2,
+   "ht": "2-1",
+   "plaats": "Venlo",
+   "rd": "halve finale",
+   "rf": "Van der Veer",
+   "competitie": "VOS-bokaal",
+   "soort": "toernooi",
+   "toernooi": "VOS-bokaal",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1938-05-21",
+     "rubriek": "Jubileum-tournooi V.O.S. Om den V.O.S.-bokaal (opzet; V.V.V.—Tegelen op Hemelvaartsdag)",
+     "delpher": "ddd:010362685:mpeg21:a0325"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-05-27",
+     "rubriek": "V.O.S.-bokaal: V.V.V.—Tegelen 4—2 (verslag)",
+     "delpher": "MMGAVL01:000015178:mpeg21:a0046",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "Johan Niessen",
+    "Jans",
+    "Holthuysen",
+    "Pierre Bouten",
+    "Grosveld",
+    "Gijs Nass"
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "10",
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Jans"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "p": "Huys"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      1
+     ],
+     "p": "Jans"
+    },
+    {
+     "v": 0,
+     "s": [
+      4,
+      2
+     ],
+     "m": "85",
+     "p": "Van Rhee"
+    }
+   ],
+   "note": "Halve finale van het jubileumtoernooi om de VOS-bokaal (25-jarig bestaan van VOS), op Hemelvaartsdag. Jans maakte alle vier de VVV-doelpunten: 1-0 na tien minuten uit een voorzet van Holthuysen, 2-0 na een aanval van Bouten, na rust 3-1 (voorzet Bouten na een pass van Grosfeld) en vijf minuten later 4-1. Voor Tegelen scoorden Huys en vijf minuten voor tijd Van Rhee. De speelplaats staat niet in het verslag; het toernooi werd georganiseerd door VOS, de openingswedstrijd en de finale werden aan de Oude Wielerbaan gespeeld.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig."
+  },
+  {
+   "seizoen": "1937-1938",
+   "d": "1938-05-29",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Picus",
+   "gf": 9,
+   "ga": 1,
+   "ht": "4-0",
+   "plaats": "Venlo",
+   "rd": "finale",
+   "competitie": "VOS-bokaal",
+   "soort": "toernooi",
+   "toernooi": "VOS-bokaal",
+   "prijs": "VOS-bokaal",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-05-30",
+     "rubriek": "Voetbaluitslagen: V.V.V.—Picus 9—1 (verslag finale V.O.S.-bokaal)",
+     "delpher": "MMGAVL01:000015182:mpeg21:a0020",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1938-05-30",
+     "rubriek": "Het zilveren jubileum van V.O.S. (finale om den V.O.S.-bokaal aan de Oude Wielerbaan)",
+     "delpher": "ddd:010362691:mpeg21:a0241"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-05-27",
+     "rubriek": "V.V.V. plaatst zich in de finale (prijzen: bokaal, gouden en zilveren Vosjes)",
+     "delpher": "MMGAVL01:000015178:mpeg21:a0046"
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "Johan Niessen",
+    "Holthuysen",
+    "Pierre Bouten",
+    "Jans",
+    "Gijs Nass",
+    "Jan Heger"
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "m": "32",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "m": "43",
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      0
+     ],
+     "m": "47",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      6,
+      0
+     ],
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      7,
+      0
+     ],
+     "p": "Jan Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      8,
+      0
+     ],
+     "f": "ed",
+     "p": "achterspeler van Picus"
+    },
+    {
+     "v": 0,
+     "s": [
+      8,
+      1
+     ],
+     "p": "rechtsbinnen van Picus"
+    },
+    {
+     "v": 1,
+     "s": [
+      9,
+      1
+     ],
+     "p": "Holthuysen"
+    }
+   ],
+   "note": "Finale van het jubileumtoernooi om de VOS-bokaal, aan de Oude Wielerbaan (terrein van VOS), op de dag van de jubileumreceptie van VOS. VVV won de bokaal; de spelers kregen een gouden dasspeld in de vorm van een vossenkop. Picus had in de eerste halve finale Roermond verslagen. Holthuysen (linksbuiten) maakte vier doelpunten en gaf meerdere voorzetten; 'Gijsje' Nass scoorde twee keer, de 8-0 was een eigen doelpunt van een Picus-achterspeler. Een doelpunt van Heger werd vóór de 1-0 afgekeurd wegens buitenspel. Minuten bij benadering (3-0 'ruim een half uur', 4-0 kort voor rust, 5-0 twee minuten na rust). De OCR van het verslag is deels onleesbaar.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. De doelman (Niessen) is in de OCR maar half leesbaar."
   },
   {
    "seizoen": "1937-1938",
@@ -25810,7 +26551,7 @@
    "spelers": [
     "Jans",
     "Holthuysen",
-    "Bouten",
+    "Pierre Bouten",
     "Gijs Nass",
     "Johan Niessen"
    ],
@@ -25848,7 +26589,7 @@
    "een_bron": true,
    "spelers": [
     "Jans",
-    "Bouten"
+    "Pierre Bouten"
    ],
    "genoemd": {
     "VVV": [
@@ -25930,7 +26671,7 @@
    "status": "één bron",
    "een_bron": true,
    "spelers": [
-    "Bouten",
+    "Pierre Bouten",
     "Jans",
     "Gijs Nass",
     "Holthuysen",
@@ -31289,6 +32030,48 @@
    "src": {
     "ev": "voetbalarchieven.nl"
    }
+  },
+  {
+   "seizoen": "1945-1946",
+   "d": "1946-06-10",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Southall",
+   "plaats": "Venlo",
+   "stadion": "De Kraal",
+   "bronnen": [
+    {
+     "naam": "Gemeentearchief Venlo – fotoarchief Dagblad voor Noord-Limburg",
+     "datum": "1946-06-10",
+     "rubriek": "Vijf foto's van VVV – Southall in De Kraal: opkomst van VVV, beide elftallen, aftrap door burgemeester Berger, spelmoment, afscheid van Jan Idink (records 940408, 940674, 940772, 941144, 941223)",
+     "url": "https://collecties.venlo.nl/detail.php?id=941144",
+     "velden": [
+      "datum",
+      "tegenstander",
+      "stadion"
+     ]
+    },
+    {
+     "naam": "Evening News (Londen)",
+     "datum": "1946-05-10",
+     "rubriek": "Sports Notebook: Southall uitgenodigd voor twee wedstrijden in Venlo met Pinksteren; tegenbezoek van de Venlonaren begin volgend seizoen (aankondiging)",
+     "velden": [
+      "tegenstander"
+     ]
+    },
+    {
+     "naam": "Middlesex County Times",
+     "datum": "1946-06-01",
+     "rubriek": "Southall Football Club naar Holland: vertrek vrijdagavond, wedstrijd in Venlo op zondag, terug op woensdag (aankondiging)",
+     "velden": [
+      "tegenstander"
+     ]
+    }
+   ],
+   "status": "uitslag ontbreekt",
+   "een_bron": true,
+   "note": "Vriendschappelijke wedstrijd met Pinksteren tegen de Engelse amateurclub Southall (Athenian League) in De Kraal. Burgemeester Berger verrichtte de aftrap; Jan Idink nam bij deze gelegenheid afscheid als actief voetballer van VVV (begroet door voorzitter Jo van Daalen). Datum: de foto's van het Gemeentearchief zijn gedateerd 10-6-1946 (Pinkstermaandag); de Middlesex County Times (1-6) kondigde een wedstrijd in Venlo op zondag (9-6) aan, en de Evening News (10-5) sprak van twee wedstrijden in Venlo. Mogelijk speelde Southall op beide Pinksterdagen; welke wedstrijd tegen VVV was, is nog niet vastgesteld. Het afgesproken tegenbezoek van VVV aan Southall (begin seizoen 1946-47) werd uitgesteld (Evening News 11-9-1946). Uitslag, opstelling en doelpuntenmakers nog niet gevonden: Delpher heeft geen verslag (de Venlose krant van 1946 staat er niet in)."
   },
   {
    "seizoen": "1946-1947",
