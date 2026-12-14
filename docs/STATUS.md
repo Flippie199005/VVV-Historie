@@ -1060,6 +1060,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   93 spelers hebben daardoor een volledige minutentelling (geen `*` meer in `site/claude`); `stats.json` is het enige bestand dat
   verandert. Nog onbekend omdat de kaartminuut in `cd` ontbreekt: Sandro Calabro (FC Twente, 15-12-2007), Roel en Simon Janssen
   (MVV Maastricht, 13-10-2024) — voor A: kaartminuut aanvullen.
+- **`test_claude.js`, twee vaste getallen bijgewerkt** (14-12-2026): na de nieuwe duels van chat B (VOS-bokaal 1938, 8 duels 1937-38)
+  gaf Gijs Nass "5 duels (LVB-wisselschild, VOS-bokaal, oefenduel)" bij 1937-1938 en leverde "LVB wisselbeker" 5 in plaats van 4
+  zoekresultaten. Het is datagroei, geen fout in `site/claude/`; het testbestand is van D. Bij nieuwe amateurduels kunnen zulke
+  vaste aantallen weer verschuiven.
 - **Opruiming** (14-12-2026, opdracht Dave): verwijderd uit `pipeline/`: `build2.py`, `gaps.py`, `extract.py`, `espn_match.py`
   (losse analyse-scripts), `test2.js`, `test_chk.js`, `test_live.js`, `test_upd.js` en `pipeline/test/` (testen van het
   uitgeschakelde `updates.json`), `card_ids.json`, `lu_need.json`, `wf_refetch.json`, `tm.tsv`, `hist_A-D.txt`,
