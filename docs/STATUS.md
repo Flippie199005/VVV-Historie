@@ -406,6 +406,72 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     gevonden; datum onbekend.
   - **Vitesse–VVV 11-6-1905:** eindstand 7-1 afgeleid uit het verloop (zie *Af*); een tweede bron met de
     uitslag zou welkom zijn.
+- Blok 1905-1906 (proef, 14-12-2026): kranten uit Delpher (Venloosche Courant, Venloosch Nieuwsblad, Limburger Koerier per
+  maand/kwartaal, plus Brabantse en Gelderse bladen voor 1906-07). Nu 11 duels erbij in 1906-07 (seizoen stond leeg);
+  in 1905 en 1906 tot 1-11 zijn geen nieuwe VVV-duels gevonden.
+  - **Belangrijk: de eerste competitie was 1906-07, niet 1905-06.** VVV speelde in de 2e klasse van de
+    Noord-Brabantsche (Brabantsche) Voetbalbond: Helmond 2, Sparta (Eindhoven), daarna de beslissing om het kampioenschap
+    van de 2e klasse. In 1905-06 is in drie kranten geen competitie gevonden. Het jubileumboek en de krantenstukken van Dave
+    noemen 1905-06; bij tegenspraak gaan zijn boeken voor, maar de krantenstukken uit 1907 zijn eenduidig (Venloosche Courant
+    1907-01-13: "eersten competitie-wedstrijd"; 1907-03-27: kampioen 2e klasse). Dave beslist; `oprichting.json` is niet aangepast.
+  - **Ingevoerd 1906-07:** 11-11-1906 Helmond 2–VVV 3-0 (oefen); 6-1-1907 VVV–Sparta 5-5 (competitie, eerste); 13-1 Helmond 2–VVV 1-5;
+    20-1 VVV–Germania Ratingen 1-0 (oefen); 24-2 Sparta–VVV 1-6 (kranten 6-1, Venloosche Courant 6-0); 10-3 VVV–Helmond 2 1-1;
+    24-3 Vriendenschaar (Tiel)–VVV 1-4 te Nijmegen (afdelingsfinale, type P); 1-4 VVV–Rhenania Krefeld 3-5 (oefen, plaats Venlo afgeleid);
+    14-4 Willem II 2–VVV 0-5 (VVV kwam niet opdagen, type X) en dezelfde dag Helmond–VVV 4-3 (oefen, zie vraag hieronder).
+  - **Aangevuld 1905-06:** Hochfelder SpV–VVV (22-4-1906) nu met vier extra krantenverslagen (4-5 bevestigd, geen `een_bron` meer);
+    THOR–VVV 5-1 (28-5-1905) met Venloosch Nieuwsblad 1905-05-31. Vitesse–VVV 11-6-1905 (1-7): nog steeds alleen Limburger Koerier.
+  - **Concordia (antwoord op vraag aan Dave):** Venloosche Courant 1905-03-19: voetbalclub Concordia is gereorganiseerd tot
+    voetbalclub T.H.O.R. (bestuur Jean Enis, K. de Heer, Math. Op de Laak). Concordia is dus THOR en niet VVV; niet ingevoerd. VVV en THOR spelen in mei 1905 als aparte clubs.
+  - **Krefeld, beenbreuk:** Venloosch Nieuwsblad 1907-05-22: bij een voetbalwedstrijd in de diergaarde te Krefeld brak "J. D.", lid van de
+    Venlosche Voetbal Vereeniging, "verleden Zondag" (19-5-1907) een been. Waarschijnlijk Jac. Drost, maar hij is niet met naam genoemd en
+    de oprichtingsverhalen plaatsen het in de beginjaren: Dave, klopt dit? Tegenstander en uitslag niet genoemd, dus niet ingevoerd.
+  - **Vitos:** Venlose club Vitos (ontbonden 4-11-1906) speelde tegen het 2e elftal van VVV (25-2-1906 aangekondigd, 29-4-1906 2-2); tweede elftal, niet ingevoerd.
+    Tonido/Sparta/Wilhelmina (Venlo) zijn eigen Venlose clubs; Wilhelmina Roermond is een andere club.
+  - **Niet onze VVV:** Villaparksche V.V. Maastricht (Patronaat–V.V.V. 1-3 op 3-9-1905; V.V.V.–S.V.C. Sittard 5-0 op 22-4-1906).
+  - **Lacunes (aangekondigd, geen uitslag gevonden):** 2-12-1906 Hildener FC (Hilden); 23-12-1906 Neudorfer Duisburger FK; 26-12-1906 Helmond
+    (bij VVV); 19-5-1907 Krefeld; 20-5-1907 (2e Pinksterdag) bij RVV Roermond; 21-7-1907 Cadetten bij De Kraal. Geen opstellingen en geen
+    spelersnamen in 1906-07 (alleen "Konings" van Helmond). Twijfel: Helmond–VVV 14-4-1907 (4-3): speelde VVV zelf mee?
+  - **Stand:** geen volledige stand 1906-07 gevonden, dus niets in `standen`.
+  - **Terrein:** in 1905 en 1906 speelt VVV bij café De Kraal (terrein aan de Kaldenkerkerweg/kleine heide); Vitos had er ook een terrein. Kleuren: alleen
+    een mogelijke vermelding "groen-wit" bij supporters in 1907 (niet ingevoerd).
+- Bronnen getest 1905-1906:
+  - Delpher kranten (KB SRU, DDD_artikel): Venloosche Courant, Venloosch Nieuwsblad, Limburger Koerier: hoofdbron, alle duels hierboven; ook
+    De Zuid-Willemsvaart, De Noord Brabanter, De Peel- en Kempenbode, Provinciale Geldersche en Nijmeegsche Courant, Arnhemsche Courant,
+    Nieuwe Tilburgsche Courant: elk een of enkele uitslagen 1907. Het Nieuws van den Dag, De Tijd, De Maasbode, Algemeen Handelsblad, Telegraaf: wel treffers op "VVV" maar alleen andere clubs; niets voor Venlo.
+  - Delpher tijdschriften (DTS_document): Sportkroniek, Officiële mededeelingen NVB, De Sport Illustratie bestaan voor 1905-07; treffers niet per datum
+    doorzocht (de SRU geeft hier geen datum), dus nog niets opgeleverd.
+  - voetbalarchieven.nl, RSSSF (rsssf.org), archief.venlo.nl: niet bereikbaar in deze sessie (403 van de proxy). RSSSF via zoekresultaat: alleen kampioenen Tweede Klasse Zuid van de NVB (1906-07 N.O.A.D.), niet de Brabantsche Voetbalbond.
+  - Wikipedia: niets voor de Brabantsche Voetbalbond 1906-07 gevonden.
+  - Duitse bronnen (Zeitungsportal), Stadsarchief Duisburg/Krefeld, Gemeentearchief Roermond, RHCL, Regionaal Archief Tilburg, BHIC, jubileumboeken van de tegenstanders: niet geprobeerd/niet bereikbaar; tip voor Dave: de uitslagen van de Duitse duels en Hildener FC.
+- Blok 1907-1913 (14-12-2026): Venloosche Courant (1907-08), Nieuwe Venlosche Courant en Limburger Koerier (1908-13) uit Delpher.
+  Nu 79 duels erbij (1907-08: 5, 1908-09: 8, 1909-10: 20, 1910-11: 1, 1911-12: 25, 1912-13: 20); 36 met twee kranten (`bevestigd`),
+  43 met één krant (`een_bron: true`, amateurtijd). Tweede en derde elftallen zijn niet ingevoerd.
+  - **1907-08:** VVV was nauwelijks actief (Venloosche Courant 14-12-1907, ingezonden: "Bestaat er dan nog een V.V.V.?"). Vijf duels, onder meer het
+    seriewedstrijden-toernooi van de Limburgsche Voetbalbond in Roermond (20-4-1908, `soort: toernooi`) en de eerste wedstrijden in nieuwe kleuren (26-4-1908).
+  - **1909-10, eerste competitie van de Limburgsche Voetbalbond (1e klasse, vijf clubs):** 8 duels, 3 gewonnen, 5 verloren, 17-28, 6 punten.
+    Dat komt uit met de standen in het Limburger Koerier. De wedstrijd Patronaat–VVV 20-2-1910 (0-5) is door de bond toegewezen "wegens niet
+    opkomen"; ingevoerd als type X (niet gespeeld, niet geteld). In de bondsstand telt hij wel mee. Zonder dit duel telt de site dus 7 duels, 17-23.
+  - **1911-12 en 1912-13 (NVB, 2e klasse Zuid B):** de ingevoerde duels sluiten aan op `standen`: 1911-12 8 gespeeld, 2-2-4, 16-24; 1912-13 10 gespeeld, 5-1-4, 13-11.
+    De beker-1e ronde tegen AFC (3-9-1911) is type B. Uitgestelde wedstrijden staan met hun werkelijke speeldatum (Helmond–VVV 28-1-1912; VVV–Valkenburg 30-3-1913).
+  - **Vragen aan Dave:**
+    1. VVV–Roermond 8-8-1909: Nieuwe Venlosche Courant 3-2, Limburger Koerier 4-2 en "Onafhankelijke I" als tegenstander. Nu 3-2 gevolgd; wat zeggen de boeken?
+    2. Rolduc 2-2 (zaterdagverslag 1-8-1908): de krant noemt de dag niet; zondag 26-7-1908 aangenomen. Klopt dat?
+    3. Rhenania (Krefeld) 3-5-1908 (0-7) en Wilhelmina (Roermond) 31-5-1908 (4-3): de plaats staat niet in de krant; Krefeld is afgeleid uit de krant van 4-6-1910, Venlo is aangenomen.
+    4. VVV–Kleve 3-10-1909: OCR "5--8", gelezen als 3-5 voor Kleve (kop NVC 5-10-1909). Klopt dat met de boeken?
+    5. Patronaat–VVV 20-2-1910: waarom bleef VVV weg? De kranten noemen het niet.
+    6. Kerst 1911: de drie duels (24, 25 en 26 december) staan alleen in de NVC van 28-12-1911.
+  - **Lacunes (aangekondigd of gemeld, geen uitslag gevonden of OCR onleesbaar):** 1907-05-20 KVV Roermond (2e Pinksterdag); 1907-07-21 Cadetten; 1908-10-25 Roermond (serie van Wilhelmina);
+    1908-11-29 Patronaat; 1909-03-21 Kleve; 1909-04-25 Gladbach BK; 1909-09-12 Krefeld (sportfeesten, 1e prijs; geen uitslag per duel); 1909-12-26 Wesel (OCR "B—1");
+    1910-02-13 VV Gladbach (bij de rust gestaakt na een beenbreuk van een VVV-speler); 1910-06-05 Rhenania Krefeld (door Rhenania gestaakt na een geschil); 1910-07-31 Eintracht Gladbach (OCR "B—2");
+    1911-08-27 Eintracht Gladbach; 1912-06-02 Borussia Gladbach (VVV won "4-?"); 1913-05-18 Helmond. Aanvullen kan met de bondsbladen of Dave's knipsels.
+  - **Eerste wedstrijd op het nieuwe terrein:** VVV–Germania Hilden 9-6-1912 (0-3; NVC 11-6-1912) is wel ingevoerd; de officiële opening was op 21-7-1912 (Ajax).
+- Bronnen getest 1907-1913:
+  - Delpher kranten (KB SRU, DDD_artikel): Nieuwe Venlosche Courant en Limburger Koerier zijn de hoofdbronnen; per week is er één verslag in de NVC (rubriek "Sport" of "Sport en Spel").
+    Venloosche Courant alleen 1907-08. Het Venloosch Nieuwsblad bestaat voor deze jaren niet meer in Delpher. Andere kranten (Zuid-Willemsvaart, Peel- en Kempenbode, De Tijd, Het Nieuws van den Dag):
+    alleen losse treffers voor andere clubs.
+  - Delpher tijdschrift Sportkroniek (DTS_document, 15 afleveringen 1906-1913 doorzocht via de pagina-OCR): niets over VVV Venlo (treffers zijn de Amsterdamse V.V.V.). De stand 2e klasse Zuid B van 15-4-1913 was al bekend.
+  - Het Sportblad en Officiële mededeelingen NVB: niet uitputtend doorzocht; kunnen standen en beslissingen over uitgestelde wedstrijden bevatten.
+  - voetbalarchieven.nl, RSSSF, archief.venlo.nl: nog steeds 403 van de proxy; niet opnieuw geprobeerd.
 - Werklijst amateurtijd in `docs/SEIZOENSTATUS.md` (meeste winst eerst). Het profvoetbal gaat voor.
 - Seizoenen zonder stand: 1911-13, 1914-15 en 1922-23 t/m 1943-44 (zie `DATAMODEL.md`, *Stand*).
 - Blok 1936-1938:
