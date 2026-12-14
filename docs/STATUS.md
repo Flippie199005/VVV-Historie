@@ -138,7 +138,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **Regel toeschouwers en doelpuntminuten** (besluit Dave 15-12-2026, in `AFSPRAKEN.md`): `build_data.py` beoordeelt
   een bron automatisch als al haar verschillen toeschouwers ("4.700 toeschouwers (site: 5.000)") of doelpuntminuten
   ("doelpunt X in minuut 43 (site: 25)") zijn en geen tweede bron hetzelfde gegeven anders geeft. 163 bronnen
-  beoordeeld; CONTROLE 220 → 57. Twee kranten tegen de site: VVV – Rohda Raalte 9-10-1982 is nu 1.400 toeschouwers
+  beoordeeld; CONTROLE 220 → 55. Twee kranten tegen de site: VVV – Rohda Raalte 9-10-1982 is nu 1.400 toeschouwers
   en 4-0 in de 83e minuut (Algemeen Dagblad + Leeuwarder Courant; was 1.600 en 84e).
 
 **Openstaand**
@@ -170,7 +170,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **557 oefenduels** (55 seizoenen) met een uitslag die alleen uit het clubarchief komt (was 777). Ruim 350
     daarvan gaf Delpher geen treffer (vooral amateurtegenstanders en alles na 1995, waar Delpher bijna geen kranten
     meer heeft). Voor 1996-2025 is een andere bron nodig (clubsite, voetbal.com, Transfermarkt).
-  - **57 bronnen die afwijken van de site** (was 241). Toeschouwers en doelpuntminuten die in één bron afwijken,
+  - **55 bronnen die afwijken van de site** (was 241). Toeschouwers en doelpuntminuten die in één bron afwijken,
     worden nu automatisch beoordeeld (zie *Af*). Wat overblijft zijn bronnen met ook een ander soort verschil
     (scheidsrechter, basisspeler, doelpuntenmaker) of met een eigen tekst. VVV – Heracles 27-1-2008 (5.860
     toeschouwers bij voetbal.com en Wikipedia, site 6.000) blijft open: dat punt staat al in `ONDERZOEK.md`.
