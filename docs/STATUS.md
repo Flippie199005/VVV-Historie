@@ -64,6 +64,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     bij 2-0 voor VVV gestaakt (datum nog onbekend; staat in de notitie);
   - nieuwe spelers: Delsing, Paes, Spreeuwenberg, Klarenbeek, Vallen, Ramaekers, Mansvelders.
 
+- **Kaarten en doelpunten bij spelers met dezelfde achternaam (14-12-2026, melding Dave):** bij MVV – VVV (13-10-2024)
+  stonden geel en rood bij Roel én Simon Janssen; beide kaarten waren van Roel (Transfermarkt, voetbal.com). Oorzaak:
+  `build_data.py` zette de kaarten/doelpunten van Transfermarkt/voetbal.com op achternaam in de opstelling. Nu
+  eerst op de volledige naam. Daardoor kloppen ook 23 andere duels, waar een Janssen of Van Crooij de kaart van een
+  ploeggenoot kreeg (o.a. 2023-24 en 2024-25, 2016-17, 2006-03-31); bij Go Ahead Eagles – VVV (17-12-1977) staat
+  het doelpunt nu bij Huib in plaats van Henk Janssen (voetbal.com).
+  Dezelfde achternaam-fout zat ook bij het koppelen van doelpuntenmakers aan de opstelling en bij de kaartminuten:
+  `build_data.py` gebruikt nu overal `zoek_exact_eerst()` (volledige naam eerst). Nog eens 21 duels kregen daardoor de
+  juiste doelpuntenmaker: Wiel (niet Jan) Teeuwen 1962, Frans (niet Ed) Derix 1968-69, Hay (niet Joop) Hendrickx 1972,
+  Vito (niet Delano) van Crooij 2016-20 en Simon (niet Roel) Janssen 2023 en 2024.
 - **Profseizoenen 1955-56 t/m 1964-65: volledigheidscontrole (14-12-2026, opdracht Dave).** Alle officiële duels
   zijn compleet: de competitiedelen kloppen met de stand van elk seizoen (34 of 30 duels), de beker- en
   Intertoto-duels (1956-57 t/m 1965-66) met voetbalarchieven.nl en RSSSF (in 1955-56 en 1959-60 was er geen

@@ -55,6 +55,13 @@ for line in open('players_bd.txt', encoding='utf-8').read().splitlines():
 players = {}      # name -> id
 plist = []
 PKEY = {}
+def zoek_exact_eerst(items, naam_van, who):
+    """Eerste item waarvan de naam gelijk is aan `who` (volledige naam); anders eerste met dezelfde achternaam/overeenkomst.
+    Voorkomt dat bij twee spelers met dezelfde achternaam (twee Janssens) steeds de eerste de kaart of het doelpunt krijgt."""
+    n = ' '.join(norm(who))
+    ex = next((x for x in items if ' '.join(norm(naam_van(x))) == n), None)
+    return ex if ex is not None else next((x for x in items if same_person(naam_van(x), who)), None)
+
 def _pkey(n):
     import unicodedata
     return re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD', n).encode('ascii', 'ignore').decode().lower())
@@ -214,6 +221,10 @@ for h in H:
     if ev is None and raw and raw != '--':
         rec['raw'] = re.sub(r'\s+', ' ', raw)
     # lineup
+    def _lu_idx(lu, who):   # volledige naam eerst (twee Janssens in één opstelling), anders achternaam/overeenkomst
+        _n = ' '.join(norm(who))
+        j = next((i for i, l in enumerate(lu) if ' '.join(norm(plist[l[0]]['n'])) == _n), None)
+        return j if j is not None else next((i for i, l in enumerate(lu) if same_person(plist[l[0]]['n'], who)), None)
     lu = []
     for p in h['players']:
         sub = p['sub'] if p['sub'] not in ('0', '') else ''
@@ -226,7 +237,7 @@ for h in H:
         newg = {i: 0 for i in range(len(lu))}
         okc = True
         for who, n in tmc.items():
-            j = next((i for i, l in enumerate(lu) if same_person(plist[l[0]]['n'], who)), None)
+            j = _lu_idx(lu, who)
             if j is None: okc = False; break
             newg[j] += n
         if okc:
@@ -241,10 +252,11 @@ for h in H:
             if c['type'] == 'gelbrot': tmap[c['who']][0] = 2
             elif c['type'] == 'gelb': tmap[c['who']][0] += 1
             else: tmap[c['who']][1] += 1
-        okc = all(any(same_person(plist[l[0]]['n'], k) for l in lu) for k in tmap)
+        okc = all(_lu_idx(lu, k) is not None for k in tmap)
         if okc:
-            for l in lu:
-                k = next((k for k in tmap if same_person(plist[l[0]]['n'], k)), None)
+            _kj = {k: _lu_idx(lu, k) for k in tmap}   # elke kaart bij precies één speler van de opstelling
+            for i, l in enumerate(lu):
+                k = next((k for k in tmap if _kj[k] == i), None)
                 l[3], l[4] = (tmap[k] if k else [0, 0])
             rec['src']['lu_k'] = 'TM+VB'; corr(mid, 'Kaarten gecorrigeerd (Transfermarkt + voetbal.com)')
     rec['lu'] = lu
@@ -252,7 +264,7 @@ for h in H:
     if rec['ev']:
         for e in rec['ev']:
             if e['v'] == 1 and e.get('f') != 'ed':
-                j = next((l[0] for l in lu if same_person(plist[l[0]]['n'], e['p'])), None)
+                _l = zoek_exact_eerst(lu, lambda l: plist[l[0]]['n'], e['p']); j = _l[0] if _l else None
                 if j is not None: e['i'] = j
     M.append(rec)
 
@@ -315,7 +327,7 @@ for m in M:
         if m.get('ev'):
             for e in m['ev']:
                 if e['v'] == 1:
-                    j = next((l[0] for l in lu if same_person(plist[l[0]]['n'], e['p'])), None)
+                    _l = zoek_exact_eerst(lu, lambda l: plist[l[0]]['n'], e['p']); j = _l[0] if _l else None
                     if j is not None: e['i'] = j
                     else:
                         e.pop('i', None)
@@ -676,10 +688,10 @@ for m in M:
         _mi = ''
         if _t:
             _tk = {'y': 'gelb', 'yr': 'gelbrot', 'r': 'rot'}[_k]
-            _c = next((c for c in _t['cards'] if c['side'] == _vs and c['type'] == _tk and same_person(plist[_i]['n'], c['who'])), None)
+            _c = zoek_exact_eerst([c for c in _t['cards'] if c['side'] == _vs and c['type'] == _tk], lambda c: c['who'], plist[_i]['n'])
             if _c and _c.get('min') and not str(_c['min']).startswith('121'): _mi = str(_c['min']).split('.')[0]
         if not _mi:
-            _w = next((x for x in _WFK.get(m['d'], []) if x[1] == _k and same_person(plist[_i]['n'], x[2])), None)
+            _w = zoek_exact_eerst([x for x in _WFK.get(m['d'], []) if x[1] == _k], lambda x: x[2], plist[_i]['n'])
             if _w: _mi = _w[0]
         _cd.append({'m': _mi, 'v': 1, 'k': _k, 'i': _i}); _ntm_min += bool(_mi)
     m['cd'] = _cd; m.setdefault('src', {})['cd'] = 'opstelling' + ('+minuut TM/voetbal.com' if any(x['m'] for x in _cd) else ''); _ntm += 1
