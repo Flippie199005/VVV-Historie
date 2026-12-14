@@ -25,7 +25,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Doelpunten in de opstelling kloppen niet met de uitslag | 25 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 6 |
-| Spelers zonder positie | 70 |
+| Spelers zonder positie | 34 |
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 27 |
 | Meerdere voorzitters in één seizoen | 15 |
 | Seizoenen zonder voorzitter | 15 |
@@ -115,80 +115,44 @@ Niets gevonden.
 - 1978-05-20 Foggia - VVV 3-0
 - 1978-05-28 Ferencváros - VVV 2-1
 
-## Spelers zonder positie (70)
+## Spelers zonder positie (34)
 
 Spelers met minstens één officieel duel in het betaald voetbal. Aanvullen in pipeline/pos_fix.txt.
 
 - -- Marilia
 - Boban Lazic
-- Boy Nijholt
-- Bèr Brueren
 - Cees van den Boogaart
 - Dennis van der Zwan
 - Dick Hoogendorp
 - Dieter Janssen
 - Eddy Beckers
-- Elia Soriano
-- Emil Riis Jakobsen
 - Eric de Krijger
-- Erik Sorga
-- Etienne Amenyido
 - Geert Wijers
-- Gerard van Tankeren
-- Gerrit Akkermans
 - Gerrit Schencke
-- Gert Blum
-- Gunnar Einarsson
 - Hans Mulder
 - Hans Pelzer
-- Harrie Winkelmolen
 - Hay Gaal
 - Hay Nijholt
 - Henk Speijcken
-- Henk Verheezen
 - Huub Boots
 - Huub Keijbets
-- Jacques Ewalts
-- Jan Gitmans
 - Janus van Rooij
 - John Wolter
-- Jos Hermkes
 - Karel Faasen
 - Kees Jansen
-- Kelechi Nwakali
 - Klaus Berkigt
-- Leo Steegs
-- Lex van Brakel
-- Ludo Doensen
 - Marcel van 't Hek
-- Marcos Vampeta
-- Martin Samuelsen
 - Mat van Tienen
 - Michael van Grunsven
-- Michel Langerak
-- Mink Peeters
 - Ogechukwu Wilson Ajah
-- Peter Kepser
 - Peter Thonen
-- Peter van den Bergh
-- Piet Kowcz
 - Piet Vossen
 - Rini van den Bergh
 - Rob van Soest
-- Robert Böhm
-- Ruud Bovee
-- Samuel Scheimann
 - Sef Kersten
-- Sveinung Aarnseth
-- Tarik Tissoudali
-- Terry Antonis
-- Theo Peeters
-- Werner Linssen
 - Willy van de Beek
 - Wim Nabben
-- Wim Verhoeven
 - Wolfgang Anderheggen
-- Yannick Leliendal
 
 ## Scoreverloop voetbalarchieven.nl wijkt af van de opstelling (27)
 

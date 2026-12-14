@@ -111,6 +111,31 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Jong AZ ma 15-3 20:00. `week.json` → `volgende_wedstrijd` heeft nu `t`.
   - `check.py` 0 fouten; stats ongewijzigd.
 
+- **CONTROLE-lijst, ronde 15-12-2026 (opdracht Dave).** Alles via de Delpher-API; bronnen per duel in
+  `wedstrijd_bronnen.json`, correcties in `match_fix.json`.
+  - **Uitslagen alleen uit het clubarchief:** 220 oefenduels 1955-1995 bevestigd met krantenuitslagen (167 automatisch
+    gevonden met VVV, tegenstander en de juiste stand in hetzelfde zinsdeel, 53 met de hand nagelezen). 777 → 557.
+  - **Uitslagverschillen met Wikipedia/RSSSF:** alle 16 officiële duels beoordeeld. In elk geval geven twee kranten
+    (of Transfermarkt + RSSSF) de uitslag van de site; Wikipedia (meestal de kruistabel) wijkt af.
+  - **Doelpuntenmakers aangepast** (meerderheid van de kranten tegen Transfermarkt/voetbalarchieven): Xerxes – VVV
+    12-12-1954 2-2 van Middeldorp (was Van Bommel); VVV – SC Amersfoort 26-8-1981 0-1 van Piet Struik (was Visee) en
+    6.500 toeschouwers (was 5.500); VVV – FC Amsterdam 26-9-1981 Hartman Kok en Roosblad (was twee keer Royé) en
+    3.700 toeschouwers (was 4.100); RKC – VVV 6-11-2015 0-1 is een eigen doelpunt van Maikel Verkoelen (Transfermarkt +
+    Wikipedia; clubarchief: Opoku). Bevestigd en beoordeeld: Tubantia 1966, Haarlem 1966, Hermes DVS 1969, Fortuna
+    1981 en acht duels 2012-2023 (Transfermarkt + voetbal.com of clubarchief); bij vier duels was Wikipedia alleen
+    onvolledig (Elinkwijk 1964, Veendam 1966, Tubantia 1967, AZ 1995).
+  - **RCH – VVV 1968 (beslissingswedstrijden):** gespeeld op het HVC-terrein in Amersfoort (23-6) en het
+    Vitesseterrein in Arnhem (26-6), in de notitie. 26-6: 2.500 toeschouwers (Limburgsch Dagblad, De Volkskrant, De Tijd;
+    was 2.000). Geen volledige opstelling in de kranten; de aangekondigde opstelling van 26-6 staat in de notitie.
+  - **Intertoto 1978:** opstellingen VVV – Foggia (13-5) en VVV – Olympique Lyon (23-5) uit het Limburgsch Dagblad
+    (één bron; Harrie Wolter staat er als "Wolters"). VVV – Ferencváros/Vasas (6-5): scoreverloop, ruststand 1-1 en
+    2.500 toeschouwers (Limburgsch Dagblad + Het Vrije Volk; was 1.700); interim-trainer Jan Reker bevestigd. Bij alle
+    zes duels staan nu krantenbronnen voor de uitslag (er was er maar één: Transfermarkt).
+  - **Posities:** 36 spelers in `pos_fix.txt` (70 → 34), uit krantenverslagen ("doelman Van Tankeren", "rechtsbinnen
+    Blum"), de selectielijsten in de Wikipedia-seizoensartikelen en worldfootball.net/Wikipedia, steeds naast de plek in
+    de opstellingen gelegd.
+  - `check.py` 0 fouten, `node test.js` zonder fouten.
+
 **Openstaand**
   - **2026-27, aanvangstijden:** VVV – Fortuna Sittard (22-9, besloten, Horst) heeft geen tijd: geen enkele bron noemt
     er een. Wijzigt de KNVB later een tijd in het programma, dan `aftraptijden.json` bijwerken (of `fx_override.txt`).
@@ -136,13 +161,47 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1922-23, twee spelers Delsing? De verslagen noemen een doelman Delsing en een aanvaller Delsing
     die scoort. In `spelers` staat alleen de doelpuntenmaker als "Delsing". Graag voornamen.
   - 1922-23: opstellingen ontbreken nog bij alle duels; alleen genoemde doelpuntenmakers staan erin.
-- Punten uit `docs/CONTROLE.md`, onder andere:
-  - 56 uitslagen die alleen uit het clubarchief komen;
-  - 240 bronnen die afwijken van de site;
+- Punten uit `docs/CONTROLE.md` (stand 15-12-2026, na de ronde hieronder):
+  - **557 oefenduels** (55 seizoenen) met een uitslag die alleen uit het clubarchief komt (was 777). Ruim 350
+    daarvan gaf Delpher geen treffer (vooral amateurtegenstanders en alles na 1995, waar Delpher bijna geen kranten
+    meer heeft). Voor 1996-2025 is een andere bron nodig (clubsite, voetbal.com, Transfermarkt).
+  - **220 bronnen die afwijken van de site** (was 241). Wat overblijft is vooral **toeschouwers** (ca. 135) en
+    **doelpuntminuten** (ca. 75) uit Wikipedia. Zie *Voorstel aan Dave* hieronder.
   - 27 scoreverlopen van voetbalarchieven.nl die afwijken van de opstelling;
-  - 9 duels waarvan de doelpunten in de opstelling niet kloppen met de uitslag;
-  - 8 officiële duels zonder opstelling;
-  - 70 spelers zonder positie.
+  - 25 duels waarvan de doelpunten in de opstelling niet kloppen met de uitslag;
+  - **6 officiële duels zonder opstelling** (was 8): RCH 23-6 en 26-6-1968 en de Intertoto-duels van 6-5, 16-5,
+    20-5 en 28-5-1978. Delpher heeft geen volledige opstelling (zie *Af*).
+  - **34 spelers zonder positie** (was 70), onder wie Henk Speijcken, Kees Jansen, Hans Mulder, Gerrit Schencke,
+    Hay Nijholt, Dieter Janssen, Mat van Tienen, Peter Thonen, Rini van den Bergh, Piet Vossen, Karel Faasen
+    (staat 3× op plek 1 in de opstelling, dus vermoedelijk doelman, maar geen bron gevonden) en Boban Lazic.
+    Delpher-zoekacties op achternaam geven bij veelvoorkomende namen te veel ruis.
+- **Voorstel aan Dave (toeschouwers en minuten):** de ca. 210 resterende verschillen met Wikipedia gaan bijna allemaal
+  over afgeronde toeschouwersaantallen (bijv. 4.700 tegen 5.000) en doelpuntminuten die 1 à 5 minuten afwijken. Per
+  duel uitzoeken kost veel Delpher-werk en levert vaak alleen een derde schatting op. Mogelijke regel: *bij toeschouwers
+  en minuten volgt de site Transfermarkt/het clubarchief, tenzij twee kranten iets anders geven; een afwijkend getal
+  in één bron telt dan als beoordeeld.* Graag een besluit; dan zet A die beoordelingen in één keer.
+- **Gevonden afwijkingen in oefenduels (krant ≠ clubarchief), nog niet aangepast** (één krant, tweede bron nodig):
+  - Rot-Weiss Essen 12-3-1958: Algemeen Dagblad 3-1 (site 3-0);
+  - Borussia Mönchengladbach – VVV 25-7-1964: De Telegraaf 3-0 (site 5-0);
+  - VVV – Reuver 26-7-1972: De Waarheid 1-0 (site 4-0);
+  - De Treffers – VVV 9-8-1978: NRC Handelsblad 0-1, dus VVV won (site 1-0 voor De Treffers);
+  - Sint-Truiden – VVV 31-10-1978: Limburgsch Dagblad schrijft dat VVV met 2-0 won (site: Sint-Truiden won 2-0);
+  - Wilhelmina '08 – VVV 1-8-1990: Algemeen Dagblad 0-4 (site 0-5).
+  - Thuis/uit anders dan op de site (uitslag klopt; staat als verschil in de bronnenlijst): Alkmaar '54 15-6-1958,
+    PSV 8-2-1987, Slavia Sofia 31-7-1988, Berchem Sport 28-10-1989, Fortuna Sittard 25-7-1992 (Limburg Cup).
+- **Nog open bij de nagekeken verschillen:**
+  - VVV – PEC Zwolle 13-10-1968, 4-3: Carelsz (De Volkskrant, Het Parool, Limburgsch Dagblad, Wikipedia) of Van der
+    Horst (Algemeen Dagblad, De nieuwe Limburger, De Tijd; site)? Kranten 3-3 verdeeld; site niet gewijzigd.
+  - Seizoen 1954-55: verschillen in de basisploeg met Wikipedia (Klaassens/Sijbers/Schencke bij DFC 13-3 en De
+    Volewijckers 11-4-1955, Heger sr./Lamberts bij Ajax 6-3-1955). De kranten noemen Klaassens én Sijbers bij DFC en
+    Lamberts bij Ajax; een volledige opstelling heb ik niet gevonden. Scheidsrechter De Graafschap – VVV 12-6-1955:
+    "Kiewiet uit Winschoten" (Deventer Dagblad, Zutphens Dagblad, Wikipedia) tegen "Keeweek" (Dagblad voor
+    Noord-Limburg, site); niet gewijzigd omdat de andere verschillen bij die bron nog open zijn.
+  - FC Den Bosch – VVV 1983: Het Parool van **zaterdag 4-6-1983** heeft het verslag al; de speeldatum was mogelijk
+    vrijdag 3-6. Nakijken.
+  - Wikipedia-oefenduels zonder derde bron: Maccabi Tel Aviv 19-7-2008 en Fortuna Sittard 14-7-2012 (thuis/uit),
+    KSV Horn 23-7-2016 (1-20 of 1-21).
+  - AZ – VVV 17-6-1995: de site schrijft "Bernard Ayree"; juist is Aryee.
 - Ontbrekende gegevens: toeschouwers (52 duels), scheidsrechter (80), compleet scoreverloop (37)
   en ruststand (291).
 - Geen enkel seizoen staat nog op "gecontroleerd" (`docs/SEIZOENSTATUS.md`). Werk de seizoenen af
