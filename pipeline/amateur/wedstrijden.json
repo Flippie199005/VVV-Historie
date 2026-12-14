@@ -32032,6 +32032,32 @@
    }
   },
   {
+   "seizoen": "1945-1946",
+   "d": "1946-06-10",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Southall",
+   "plaats": "Venlo",
+   "stadion": "De Kraal",
+   "bronnen": [
+    {
+     "naam": "Gemeentearchief Venlo – fotoarchief Dagblad voor Noord-Limburg",
+     "datum": "1946-06-10",
+     "rubriek": "Vijf foto's van VVV – Southall in De Kraal: opkomst van VVV, beide elftallen, aftrap door burgemeester Berger, spelmoment, afscheid van Jan Idink (records 940408, 940674, 940772, 941144, 941223)",
+     "url": "https://collecties.venlo.nl/detail.php?id=941144",
+     "velden": [
+      "datum",
+      "tegenstander",
+      "stadion"
+     ]
+    }
+   ],
+   "status": "uitslag ontbreekt",
+   "een_bron": true,
+   "note": "Vriendschappelijke wedstrijd op Pinkstermaandag tegen de Engelse amateurclub Southall in De Kraal. Burgemeester Berger verrichtte de aftrap; Jan Idink nam bij deze gelegenheid afscheid als actief voetballer van VVV (begroet door voorzitter Jo van Daalen). Uitslag, opstelling en doelpuntenmakers nog niet gevonden: Delpher heeft geen verslag (de Venlose krant van 1946 staat er niet in)."
+  },
+  {
    "seizoen": "1946-1947",
    "competitie": "1e Klasse Zuid I",
    "tp": "A",

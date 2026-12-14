@@ -207,6 +207,20 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Amateurduels in `pipeline/amateur/wedstrijden.json`, aangevuld met voetbalarchieven.nl
   (eindstanden 1911-12 t/m 1953-54). De 9 KNVB-duels van najaar 1954 als amateurduel.
 
+- Blok VVV – Southall, 10-6-1946 (14-12-2026):
+  - **Klaargezet, nog niet op de site.** Het duel staat in `amateur/wedstrijden.json` met status `uitslag ontbreekt`
+    (oefenduel `V`, thuis, Pinkstermaandag, stadion De Kraal, `een_bron: true`). Bron: Gemeentearchief Venlo,
+    fotoarchief Dagblad voor Noord-Limburg (5 foto's: opkomst VVV, beide elftallen, aftrap door burgemeester Berger,
+    spelmoment, afscheid van Jan Idink); in de notitie. `build_data.py` laat het duel nog weg; `check.py` 0 fouten,
+    gegenereerde bestanden onveranderd.
+  - **Delpher geeft niets:** de Venlose krant van 1946 staat er niet in, en ook Limburgsch Dagblad, Gazet van Limburg,
+    Eindhovensch Dagblad en de landelijke bladen (8–14 juni 1946) noemen Southall of VVV – Southall niet (ook niet met
+    OCR-varianten). Engelse bronnen over de tournee van Southall ook niet gevonden.
+  - **Nodig van Dave:** het knipsel (Noord-Limburgs Dagblad of Venlosche Courant van 11-6-1946) of de gegevens uit
+    "75 jaar V.V.V. '03" / "Van Gijs tot Mikan": uitslag, ruststand, opstelling, doelpuntenmakers, eventueel
+    toeschouwers en scheidsrechter. Daarna gaat de status naar `één bron`.
+  - Jan Idink staat niet in de opstelling: de foto noemt alleen zijn afscheid, niet dat hij meespeelde.
+
 - Blok 1936-1938 (10-12-2026):
   - speelplaats (`plaats`) ingevuld bij 9 duels uit 1936-37, op basis van de krantenkoppen en
     verslagen (Venlo, Tilburg, Eindhoven, Breda, Valkenswaard);
@@ -762,6 +776,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **E / A, VVV – Southall 10-6-1946 (14-12-2026):** het duel staat nu in `amateur/wedstrijden.json` (status
+  `uitslag ontbreekt`, dus nog niet in `data.json`). Zodra de uitslag erin staat: E kan de vijf foto's (b0560 e.v.,
+  nu alleen gekoppeld aan seizoen 1945-1946) aan de wedstrijd `1946-06-10` koppelen en het punt uit "Duels die
+  (nog) niet in onze data staan" in `GEMEENTEARCHIEF.md` halen; A het punt 16(b) in `ONDERZOEK.md` bijwerken
+  (voor de amateurtijd is één bron genoeg, een tweede bron is niet nodig).
 - **A/C, `personen_ids.tsv` (blok 1927-1930, 14-12-2026):** `build.py` heeft de nieuwe spelers Laumen, Maquiné en Veroliemeulen
   toegevoegd (alleen aanvullingen). Of ze al in een ander blok onder een andere spelling staan, is niet nagegaan.
 - **C, `build_controle.py`:** de bekerwedstrijd Heerlen Sport–VVV (15-4-1928) staat onder "doelpunten in de opstelling kloppen niet
