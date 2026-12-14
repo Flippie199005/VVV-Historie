@@ -1345,6 +1345,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## E – Beeldbank
 
 **Af**
+- **Bekerfoto 1958-59 (`b0065`) gecorrigeerd** (14-12-2026, melding Dave): zittend derde van links ("..") is Willy
+  Erkens; uiterst rechts (stond als Erkens) is keeper Jacky Cordang (geen Jac Cordang: die speelde alleen in
+  1963-64). Koppeling `jacky-cordang` toegevoegd; het Gemeentearchief noemt "J. Cordang" ook op de Esso-foto van
+  dit elftal (172866).
 - **Portretten van de oude historiesite** (14-12-2026, verzoek Dave): `pipeline/historie_portretten.py`,
   workflow "Archieffoto's ophalen" → archief `historie-vvv-venlo`. Leest alle spelers (A–Z) en clubmensen,
   haalt per persoon het grote portret (anders de thumbnail), zet het op R2 en koppelt het aan een persoon:
