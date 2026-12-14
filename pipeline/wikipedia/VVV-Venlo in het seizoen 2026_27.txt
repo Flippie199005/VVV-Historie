@@ -796,7 +796,7 @@ Speelronde 11:
 | thuisspeler11        =[[Nassim Ait Mouhou|Ait Mouhou]]
 | reservebankthuisploeg=[[Trevor Doornbusch|Doornbusch]], [[Zidane Taylan|Taylan]], [[Tijn Joosten|Joosten]], [[Michael Davis (voetballer)|Davis]], [[Yousri El Anbri|El Anbri]], [[Devy Hendrikx|Hendrikx]], [[Maarten van Grootel|Van Grootel]]
 | uitspeler1           =[[Ismail Ka|Ka]]
-| uitspeler2           =Zwart {{Gele kaart|90|90}}
+| uitspeler2           =[[Jesper Zwart|Zwart]] {{Gele kaart|90|90}}
 | uitspeler3           =[[Andrea Natali|Natali]]
 | uitspeler4           =[[Frej Elkjær|Elkjær]]
 | uitspeler5           =[[Kiani Inge|Inge]]
@@ -1082,7 +1082,7 @@ Inhaalwedstrijd:
 | ruststand            =0-1
 | eindstand            =0-3
 | stadion              =[[Seacon Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
-| toeschouwers         =4.306
+| toeschouwers         =4.305
 | scheidsrechter       =Arbiter: [[Niels Boel|Boel]]
 | doelpuntenthuis      =
 | doelpuntenuit        ={{Goal|24}} [[Jordy de Wijs|De Wijs]]<br>{{Goal|81}} [[Finn Stokkers|Stokkers]]<br>{{Goal|83}} [[Keyan Varela|Varela]]
@@ -1099,7 +1099,7 @@ Inhaalwedstrijd:
 | thuisspeler10        =[[Gino Schmidt|Schmidt]] {{Wissel uit-in|67}} [[Mattheos Tsigkas|Tsigkas]])
 | thuisspeler11        =[[Nassim Ait Mouhou|Ait Mouhou]] {{Wissel uit-in|46}} [[Thomas Janssen|Janssen]])
 | reservebankthuisploeg=[[Trevor Doornbusch|Doornbusch]], [[Zidane Taylan|Taylan]], [[Luis Görlich|Görlich]], [[Michael Davis (voetballer)|Davis]], [[Philip Heise|Heise]], [[Tristan Schenkhuizen|Schenkhuizen]], [[Amir Rais|Rais]]
-| uitspeler1           =[[Niek Schiks|Schoonderwaldt]]
+| uitspeler1           =[[Niek Schiks|Schiks]]
 | uitspeler2           =[[Navajo Bakboord|Bakboord]]
 | uitspeler3           =[[Liam van Gelderen|Van Gelderen]] {{Gele kaart|38|38}}
 | uitspeler4           =[[Jordy de Wijs|De Wijs]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|30}} [[Sven van der Plas|Van der Plas]])
@@ -1112,45 +1112,45 @@ Inhaalwedstrijd:
 | uitspeler11          =[[Yoram van der Veen|Van der Veen]]
 | reservebankuitploeg  =[[Mark Spenkelink|Spenkelink]], [[Xander Mulder|Mulder]], [[Faissal Al Mazyani|Al Mazyani]], [[Bart Kemmeren|Kemmeren]], [[Haye van Gemert|Van Gemert]], [[Azzedine Dkidak|Dkidak]]
 }}
-==== Nog te spelen ====
 Speelronde 19:
 {{Tabel voetbalwedstrijd
 | datum                =Vrijdag<br />11 december 2026, 20:00
 | thuisploeg           =[[Almere City FC|Almere City]]
 | uitploeg             =[[VVV-Venlo]]
-| ruststand            =
-| eindstand            =
+| ruststand            =2-1
+| eindstand            =6-2
 | stadion              =[[Yanmar Hanasaka Stadion]], [[Almere]]
-| toeschouwers         =
+| toeschouwers         =3.281
 | scheidsrechter       =Arbiter: [[Marc Nagtegaal|Nagtegaal]]
-| doelpuntenthuis      =
-| doelpuntenuit        =
+| doelpuntenthuis      =[[Marley Dors|Dors]] {{Goal|19}}<br>[[Ferdy Druijf|Druijf]] {{Goal|38}}<br>[[Emanuel Poku|Poku]] {{Goal|48}}<br>[[Marley Dors|Dors]] {{Goal|61}}<br>[[Olivier de Nijs|De Nijs]] {{Goal|80}}<br>[[Jamie Jacobs]] {{Goal|87}}
+| doelpuntenuit        ={{Goal|11}} [[Edhy Zuliani|Zuliani]]<br>{{Goal|90}} [[Alex Schalk|Schalk]]
 | bijzonderheden       =[[Éanna Clancy|Clancy]] automatisch geschorst vanwege rode kaart in de competitiewedstrijd VVV – RKC Waalwijk.
-| thuisspeler1         =
-| thuisspeler2         =
-| thuisspeler3         =
-| thuisspeler4         =
-| thuisspeler5         =
-| thuisspeler6         =
-| thuisspeler7         =
-| thuisspeler8         =
-| thuisspeler9         =
-| thuisspeler10        =
-| thuisspeler11        =
-| reservebankthuisploeg=
-| uitspeler1           =
-| uitspeler2           =
-| uitspeler3           =
-| uitspeler4           =
-| uitspeler5           =
-| uitspeler6           =
-| uitspeler7           =
-| uitspeler8           =
-| uitspeler9           =
-| uitspeler10          =
-| uitspeler11          =
-| reservebankuitploeg  =
+| thuisspeler1         =[[Wessel Speel|Speel]]
+| thuisspeler2         =[[Martin Wasinski|Wasinski]]
+| thuisspeler3         =[[Joey Jacobs]]
+| thuisspeler4         =[[Damian van Bruggen|Van Bruggen]] {{Wissel uit-in|46}} [[Emmanuel van de Blaak|Van de Blaak]])
+| thuisspeler5         =[[Tiziano Vianello|Vianello]] {{Wissel uit-in|70}} [[Teun Bijleveld|Bijleveld]])
+| thuisspeler6         =[[Milan de Haan|De Haan]]
+| thuisspeler7         =[[Jochem Ritmeester van de Kamp|Ritmeester van de Kamp]] {{Wissel uit-in|76}} [[Olivier de Nijs|De Nijs]])
+| thuisspeler8         =[[Mees Hoedemakers|Hoedemakers]] {{Wissel uit-in|46}} [[Enzo Cornelisse|Cornelisse]])
+| thuisspeler9         =[[Emanuel Poku|Poku]]
+| thuisspeler10        =[[Ferdy Druijf|Druijf]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|70}} [[Jamie Jacobs]])
+| thuisspeler11        =[[Marley Dors|Dors]]
+| reservebankthuisploeg=[[Joël van der Wilt|Van der Wilt]], [[Malcolm Mateyo|Mateyo]], [[Job Kalisvaart|Kalisvaart]], [[Twan van der Zeeuwe|Van der Zeeuw]], [[Quentin van Beekveld|Van Beekveld]], [[Sebastiaan Hagedoorn|Hagedoorn]]
+| uitspeler1           =[[Youri Schoonderwaldt|Schoonderwaldt]]
+| uitspeler2           =[[Raf Vullers|Vullers]]
+| uitspeler3           =[[Yousri El Anbri|El Anbri]] {{Wissel uit-in|81}} [[Philip Heise|Heise]])
+| uitspeler4           =[[Gabin Blancquart|Blancquart]]
+| uitspeler5           =[[Lars de Blok|De Blok]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Wissel uit-in|59}} [[Luis Görlich|Görlich]])
+| uitspeler6           =[[Tristan Schenkhuizen|Schenkhuizen]]
+| uitspeler7           =[[Ismail Oulad M'Hand|Oulad M'Hand]]
+| uitspeler8           =[[Andreas Verstraeten|Verstraeten]] {{Wissel uit-in|81}} [[Mohammed Odriss|Odriss]])
+| uitspeler9           =[[Edhy Zuliani|Zuliani]]
+| uitspeler10          =[[Gino Schmidt|Schmidt]] {{Wissel uit-in|59}} [[Alex Schalk|Schalk]])
+| uitspeler11          =[[Amir Rais|Rais]] {{Wissel uit-in|59}} [[Nassim Ait Mouhou|Ait Mouhou]])
+| reservebankuitploeg  =[[Trevor Doornbusch|Doornbusch]], [[Zidane Taylan|Taylan]], [[Michael Davis (voetballer)|Davis]], [[Thomas Janssen|Janssen]], [[Mattheos Tsigkas|Tsigkas]], [[Devy Hendrikx|Hendrikx]]
 }}
+==== Nog te spelen ====
 Speelronde 20:
 {{Tabel voetbalwedstrijd
 | datum                =Zaterdag<br />19 december 2026, 16:30
@@ -2268,14 +2268,14 @@ Eerste ronde:
 ! align=center|Gele kaarten<br />[[Bestand:Yellow card.svg|15px]]
 ! align=center|Rode kaarten<br />[[Bestand:Red card.svg|15px]]
 |-
-| align=center|3e
-| align=center|18
+| align=center|4e
+| align=center|19
 | align=center|10
 | align=center|2
-| align=center|6
+| align=center|7
 | align=center|32
-| align=center|41
-| align=center|30
+| align=center|43
+| align=center|36
 | align=center|39
 | align=center|1
 |}
@@ -2343,7 +2343,7 @@ Eerste ronde:
 | align=center | 0
 | align=center | 3
 | align=center | 0
-| align=center | 
+| align=center | 0
 | align=center | 
 | align=center | 
 | align=center | 
@@ -2384,7 +2384,7 @@ Eerste ronde:
 | align=center | 29
 | align=center | 32
 | align=center | 32
-| align=center | 
+| align=center | 32
 | align=center | 
 | align=center | 
 | align=center | 
@@ -2425,6 +2425,7 @@ Eerste ronde:
 | align=center | 4e
 | align=center | 3e
 | align=center | 3e
+| align=center | 4e
 | align=center | 
 | align=center | 
 | align=center | 
@@ -2444,8 +2445,7 @@ Eerste ronde:
 | align=center | 
 | align=center | 
 | align=center | 
-| align=center | 
-! align=center | '''3e'''
+! align=center | '''4e'''
 |-
 ! align=center | Aantal doelpunten per speelronde
 | align=center | 3
@@ -2466,6 +2466,7 @@ Eerste ronde:
 | align=center | 0
 | align=center | 3
 | align=center | 0
+| align=center | 2
 | align=center | 
 | align=center | 
 | align=center | 
@@ -2485,8 +2486,7 @@ Eerste ronde:
 | align=center | 
 | align=center | 
 | align=center | 
-| align=center | 
-! align=center | '''41'''
+! align=center | '''43'''
 |-
 ! align=center | Aantal tegendoelpunten per speelronde
 | align=center | 4
@@ -2507,6 +2507,7 @@ Eerste ronde:
 | align=center | 1
 | align=center | 2
 | align=center | 3
+| align=center | 6
 | align=center | 
 | align=center | 
 | align=center | 
@@ -2526,8 +2527,7 @@ Eerste ronde:
 | align=center | 
 | align=center | 
 | align=center | 
-| align=center | 
-! align=center | '''30'''
+! align=center | '''36'''
 |-
 ! align=center | Aantal gele kaarten per speelronde
 | align=center | 1
@@ -2548,7 +2548,7 @@ Eerste ronde:
 | align=center | 2
 | align=center | 3
 | align=center | 3
-| align=center | 
+| align=center | 0
 | align=center | 
 | align=center | 
 | align=center | 
@@ -2579,7 +2579,7 @@ Eerste ronde:
 ! Totaal
 |-
 ! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;" | Wedstrijden
-|align=center|18 van 38||align=center|'''18 van 38'''
+|align=center|19 van 38||align=center|'''19 van 38'''
 |- style="font-size:100%;"
 ! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;" | Gewonnen
 |align=center|10 van 38||align=center|'''10 van 38'''
@@ -2588,13 +2588,13 @@ Eerste ronde:
 |align=center|2 van 38||align=center|'''2 van 38'''
 |- style="font-size:100%;" valign="top"
 ! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Verloren
-|align=center|6 van 38||align=center|'''6 van 38'''
+|align=center|7 van 38||align=center|'''7 van 38'''
 |- style="font-size:100%;" valign="bottom"
 ! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;" | Thuis
 |align=center|9 van 19||align=center|'''9 van 19'''
 |- style="font-size:100%;" valign="top"
 ! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Uit
-|align=center|9 van 19||align=center|'''9 van 19'''
+|align=center|10 van 19||align=center|'''10 van 19'''
 |- style="font-size:100%;" valign="bottom"
 ! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;padding-bottom:10px;" | Gele kaarten [[Bestand:Yellow card.svg|12px]]
 |align=center|39||align=center|'''39'''
@@ -2606,16 +2606,16 @@ Eerste ronde:
 |align=center|1||align=center|'''1'''
 |- style="font-size:100%;" valign="bottom"
 ! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;padding-bottom:10px;" | Aantal wissels toegepast [[Bestand:Green Arrow Up.svg|10px]][[Bestand:Red Arrow Down.svg|10px]]
-|align=center|77||align=center|'''77'''
+|align=center|86||align=center|'''86'''
 |- style="font-size:100%;" valign="bottom"
 ! style="border-right:1px solid #B5B7CF;text-align:right;padding-top:10px;"| Doelpunten voor [[Bestand:Soccer.png|15px]]
-|align=center|41||align=center|'''41'''
+|align=center|43||align=center|'''43'''
 |- style="font-size:100%;" valign="top"
 ! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Doelpunten tegen [[Bestand:Soccerball-red.svg|15px|Doelpunten tegen]]
-|align=center|30||align=center|'''30'''
+|align=center|36||align=center|'''36'''
 |-style="font-size:100%;" valign="bottom"
 ! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | Doelsaldo [[Bestand:Soccer.png|15px]]
-|align=center|+11||align=center|'''+11'''
+|align=center|+7||align=center|'''+7'''
 |-style="font-size:100%;" valign="bottom"
 ! style="border-right:1px solid #B5B7CF;text-align:right;padding-bottom:10px;" | De nul gehouden [[Bestand:Soccerball-red-cross.JPG|15px|De nul gehouden]]
 |align=center|4||align=center|'''4'''
@@ -2648,7 +2648,7 @@ Eerste ronde:
 |- bgcolor="#EBF1F6"
 |align="left"|{{CW-VLAG}} ||[[Trevor Doornbusch]] ||0||0||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''1'''||'''0'''||'''0'''||'''0'''||'''0'''
 |-
-|align="left"|{{NL-VLAG}} ||[[Youri Schoonderwaldt]] ||18||0||1||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''18'''||'''0'''||'''1'''||'''0'''||'''0'''
+|align="left"|{{NL-VLAG}} ||[[Youri Schoonderwaldt]] ||19||0||1||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''19'''||'''0'''||'''1'''||'''0'''||'''0'''
 |- bgcolor="#EBF1F6"
 |align="left"|{{DE-VLAG}} ||[[Zidane Taylan]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
 |-
@@ -2656,21 +2656,21 @@ Eerste ronde:
 |-align="left"
 ! colspan="8" style="padding-top: 1em"| Verdediging
 |- bgcolor="#EBF1F6"
-|align="left"|{{FR-VLAG}} ||[[Gabin Blancquart]] ||17||0||0||0||0|| ||1||0||1||0||0|| ||0||0||0||0||0|| ||'''18'''||'''0'''||'''1'''||'''0'''||'''0'''
+|align="left"|{{FR-VLAG}} ||[[Gabin Blancquart]] ||18||0||0||0||0|| ||1||0||1||0||0|| ||0||0||0||0||0|| ||'''19'''||'''0'''||'''1'''||'''0'''||'''0'''
 |-
-|align="left"|{{NL-VLAG}} ||[[Lars de Blok]] ||16||3||3||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''17'''||'''3'''||'''3'''||'''0'''||'''0'''
+|align="left"|{{NL-VLAG}} ||[[Lars de Blok]] ||17||3||3||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''18'''||'''3'''||'''3'''||'''0'''||'''0'''
 |- bgcolor="#EBF1F6"
 |align="left"|{{IE-VLAG}} ||[[Éanna Clancy]] ||18||5||4||1||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''18'''||'''5'''||'''4'''||'''1'''||'''0'''
 |-
 |align="left"|{{BE-VLAG}} ||[[Michael Davis (voetballer)|Michael Davis]] ||4||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''4'''||'''0'''||'''0'''||'''0'''||'''0'''
 |- bgcolor="#EBF1F6"
-|align="left"|{{NL-VLAG}} ||[[Yousri El Anbri]] ||6||0||1||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''6'''||'''0'''||'''1'''||'''0'''||'''0'''
+|align="left"|{{NL-VLAG}} ||[[Yousri El Anbri]] ||7||0||1||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''7'''||'''0'''||'''1'''||'''0'''||'''0'''
 |-
-|align="left"|{{DE-VLAG}} ||[[Luis Görlich]] ||9||1||4||0||0|| ||1||0||1||0||0|| ||0||0||0||0||0|| ||'''10'''||'''1'''||'''5'''||'''0'''||'''0'''
+|align="left"|{{DE-VLAG}} ||[[Luis Görlich]] ||10||1||4||0||0|| ||1||0||1||0||0|| ||0||0||0||0||0|| ||'''11'''||'''1'''||'''5'''||'''0'''||'''0'''
 |- bgcolor="#EBF1F6"
 |align="left"|{{NL-VLAG}} ||[[Jay de Graef]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
 |-
-|align="left"|{{DE-VLAG}} ||[[Philip Heise]] ||9||1||1||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''9'''||'''1'''||'''1'''||'''0'''||'''0'''
+|align="left"|{{DE-VLAG}} ||[[Philip Heise]] ||10||1||1||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''10'''||'''1'''||'''1'''||'''0'''||'''0'''
 |- bgcolor="#EBF1F6"
 |align="left"|{{CZ-VLAG}} ||[[Milan Hendericks]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
 |-
@@ -2686,21 +2686,21 @@ Eerste ronde:
 |-
 |align="left"|{{NL-VLAG}} ||[[Jari Horsten]] ||0||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''0'''||'''0'''||'''0'''||'''0'''||'''0'''
 |- bgcolor="#EBF1F6"
-|align="left"|{{NL-VLAG}} ||[[Mohammed Odriss]] ||16||1||3||0||0|| ||1||0||0||0||1|| ||0||0||0||0||0|| ||'''17'''||'''1'''||'''3'''||'''0'''||'''1'''
+|align="left"|{{NL-VLAG}} ||[[Mohammed Odriss]] ||17||1||3||0||0|| ||1||0||0||0||1|| ||0||0||0||0||0|| ||'''18'''||'''1'''||'''3'''||'''0'''||'''1'''
 |-
-|align="left"|{{MA-VLAG}} ||[[Ismail Oulad M'Hand]] ||13||2||5||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''14'''||'''2'''||'''5'''||'''0'''||'''0'''
+|align="left"|{{MA-VLAG}} ||[[Ismail Oulad M'Hand]] ||14||2||5||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''15'''||'''2'''||'''5'''||'''0'''||'''0'''
 |- bgcolor="#EBF1F6"
-|align="left"|{{NL-VLAG}} ||[[Alex Schalk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] ||6||2||1||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''6'''||'''2'''||'''1'''||'''0'''||'''0'''
+|align="left"|{{NL-VLAG}} ||[[Alex Schalk]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] ||7||3||1||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''7'''||'''3'''||'''1'''||'''0'''||'''0'''
 |-
-|align="left"|{{NL-VLAG}} ||[[Tristan Schenkhuizen]] ||15||1||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''16'''||'''1'''||'''0'''||'''0'''||'''0'''
+|align="left"|{{NL-VLAG}} ||[[Tristan Schenkhuizen]] ||16||1||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''17'''||'''1'''||'''0'''||'''0'''||'''0'''
 |- bgcolor="#EBF1F6"
-|align="left"|{{BE-VLAG}} ||[[Andreas Verstraeten]] ||13||1||2||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''14'''||'''2'''||'''2'''||'''0'''||'''0'''
+|align="left"|{{BE-VLAG}} ||[[Andreas Verstraeten]] ||14||1||2||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''15'''||'''2'''||'''2'''||'''0'''||'''0'''
 |-
-|align="left"|{{NL-VLAG}} ||[[Raf Vullers]] ||18||1||2||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''19'''||'''1'''||'''2'''||'''0'''||'''0'''
+|align="left"|{{NL-VLAG}} ||[[Raf Vullers]] ||19||1||2||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''20'''||'''1'''||'''2'''||'''0'''||'''0'''
 |-align="left"
 ! colspan="8" style="padding-top: 1em"| Aanval
 |- bgcolor="#EBF1F6"
-|align="left"|{{MA-VLAG}} ||[[Nassim Ait Mouhou]] ||14||3||1||0||0|| ||1||0||1||0||0|| ||0||0||0||0||0|| ||'''15'''||'''3'''||'''2'''||'''0'''||'''0'''
+|align="left"|{{MA-VLAG}} ||[[Nassim Ait Mouhou]] ||15||3||1||0||0|| ||1||0||1||0||0|| ||0||0||0||0||0|| ||'''16'''||'''3'''||'''2'''||'''0'''||'''0'''
 |- 
 |align="left"|{{NL-VLAG}} ||[[Maarten van Grootel]] ||2||0||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''2'''||'''0'''||'''0'''||'''0'''||'''0'''
 |- bgcolor="#EBF1F6"
@@ -2708,15 +2708,15 @@ Eerste ronde:
 |-
 |align="left"|{{NL-VLAG}} ||[[Thomas Janssen]] ||16||1||4||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''17'''||'''1'''||'''4'''||'''0'''||'''0'''
 |- bgcolor="#EBF1F6"
-|align="left"|{{NL-VLAG}} ||[[Amir Rais]] ||9||1||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''10'''||'''1'''||'''0'''||'''0'''||'''0'''
+|align="left"|{{NL-VLAG}} ||[[Amir Rais]] ||10||1||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''11'''||'''1'''||'''0'''||'''0'''||'''0'''
 |-
-|align="left"|{{DE-VLAG}} ||[[Gino Schmidt]] ||11||5||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''12'''||'''5'''||'''0'''||'''0'''||'''0'''
+|align="left"|{{DE-VLAG}} ||[[Gino Schmidt]] ||12||5||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''13'''||'''5'''||'''0'''||'''0'''||'''0'''
 |- bgcolor="#EBF1F6"
 |align="left"|{{GR-VLAG}} ||[[Mattheos Tsigkas]] ||14||2||0||0||0|| ||1||0||0||0||0|| ||0||0||0||0||0|| ||'''15'''||'''2'''||'''0'''||'''0'''||'''0'''
 |-
 |align="left"|{{NL-VLAG}} ||<s>[[Dean Zandbergen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]</s> ||4||4||0||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''4'''||'''4'''||'''0'''||'''0'''||'''0'''
 |- bgcolor="#EBF1F6"
-|align="left"|{{DZ-VLAG}} ||[[Edhy Zuliani]] ||16||4||4||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''16'''||'''4'''||'''4'''||'''0'''||'''0'''
+|align="left"|{{DZ-VLAG}} ||[[Edhy Zuliani]] ||17||5||4||0||0|| ||0||0||0||0||0|| ||0||0||0||0||0|| ||'''17'''||'''5'''||'''4'''||'''0'''||'''0'''
 |-align="left"
 |-bgcolor="#D7E5EF"
 ! valign="top" rowspan="2"| Nat.
@@ -2746,12 +2746,12 @@ Eerste ronde:
 | {{IE-VLAG}} [[Éanna Clancy]]
 | style="text-align:center" | 5
 |- style="vertical-align:top"
-| rowspan=1 style="text-align:center" | 3.
-| <s>{{NL-VLAG}} [[Dean Zandbergen]]</s>
-| style="text-align:center" | 4
-|- style="vertical-align:top"
 | rowspan=1 style="text-align:center" | 
 | {{DZ-VLAG}} [[Edhy Zuliani]]
+| style="text-align:center" | 5
+|- style="vertical-align:top"
+| rowspan=1 style="text-align:center" | 4.
+| <s>{{NL-VLAG}} [[Dean Zandbergen]]</s>
 | style="text-align:center" | 4
 |- style="vertical-align:top"
 | rowspan=1 style="text-align:center" | 5.
@@ -2762,7 +2762,11 @@ Eerste ronde:
 | {{NL-VLAG}} [[Lars de Blok]]
 | style="text-align:center" | 3
 |- style="vertical-align:top"
-| rowspan=1 style="text-align:center" | 7.
+| rowspan=1 style="text-align:center" | 
+| {{NL-VLAG}} [[Alex Schalk]]
+| style="text-align:center" | 3
+|- style="vertical-align:top"
+| rowspan=1 style="text-align:center" | 8.
 | {{GR-VLAG}} [[Mattheos Tsigkas]]
 | style="text-align:center" | 2
 |- style="vertical-align:top"
@@ -2772,10 +2776,6 @@ Eerste ronde:
 |- style="vertical-align:top"
 | rowspan=1 style="text-align:center" | 
 | {{NL-VLAG}} [[Devy Hendrikx]]
-| style="text-align:center" | 2
-|- style="vertical-align:top"
-| rowspan=1 style="text-align:center" | 
-| {{NL-VLAG}} [[Alex Schalk]]
 | style="text-align:center" | 2
 |- style="vertical-align:top"
 | rowspan=1 style="text-align:center" | 11.
@@ -2815,7 +2815,7 @@ Eerste ronde:
 | style="text-align:center" | 1
 |- style="vertical-align:top"
 | colspan=2 | '''Totaal'''
-| style="text-align:center" | '''41'''
+| style="text-align:center" | '''43'''
 |}
 
 '''{{NL-VLAG}} KNVB beker'''
@@ -2920,8 +2920,9 @@ Vanaf het seizoen 2020/21 komen de beloftenteams van alle betaaldvoetbalclubs ui
 |-
 | '''13''' || 04-12-2026, 17:00 || [[sc Heerenveen]] O21 – [[VVV-Venlo]] O21 || style="background:#ccffcc"| 0 – 1
 |-
-| '''14''' || 12-12-2026, 15:00 || [[VVV-Venlo]] O21 – [[Voetbal Academie N.E.C.]] O21 || 
+| '''14''' || 12-12-2026, 15:00 || [[VVV-Venlo]] O21 – [[Voetbal Academie N.E.C.]] O21 || style="background:#ccffcc"| 5 – 1*
 |}
+''*'' VVV-Venlo O21 eindigt als 2e en promoveert naar Divisie 2
 
 ====KNVB Beker====
 {{Sticky header}}
@@ -2968,7 +2969,7 @@ Vanaf het seizoen 2020/21 komen de beloftenteams van alle betaaldvoetbalclubs ui
 |-
 | [[David Dailoski]] || {{NL}} / {{MK}} || 26-02-2005 || O21 || 
 |-
-| [[Aassim Farah]] || {{NL}} || 03-01-2006 || O21 || 
+| [[Aassim Farah]] || {{NL}} || 03-01-2006 || O21 || 1 
 |-
 | [[Jay de Graef]] <sup>'''*1'''</sup> || {{NL}} || 15-01-2007 || O21 ||
 |-
@@ -2988,7 +2989,7 @@ Vanaf het seizoen 2020/21 komen de beloftenteams van alle betaaldvoetbalclubs ui
 |-
 | [[Jari Horsten]] <sup>'''*1'''</sup> || {{NL}} || 07-02-2007 || {{NL-VLAG}} VVV-Venlo O19 || 8
 |-
-| [[Yannick Keijser]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] || {{NL}} || 21-03-2005 || O21 || 4
+| [[Yannick Keijser]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] || {{NL}} || 21-03-2005 || O21 || 5
 |-
 | [[Kyan Korsten]] || {{NL}} || 11-04-2007 || O21 || 3
 |-
@@ -3004,11 +3005,11 @@ Vanaf het seizoen 2020/21 komen de beloftenteams van alle betaaldvoetbalclubs ui
 |-
 | style="background:transparent; color:inherit;" colspan="7" | '''Aanvallers'''
 |-
-| [[Lars David]] || {{NL}} || 20-06-2006 || O21 || 2
+| [[Lars David]] || {{NL}} || 20-06-2006 || O21 || 3
 |-
 | [[Maarten van Grootel]] <sup>'''*1'''</sup> || {{NL}} || 20-09-2007 || {{NL-VLAG}} VVV-Venlo O19 || 1
 |-
-| [[Devy Hendrikx]] <sup>'''*1'''</sup> || {{NL}} || 15-08-2006 || O21 || 4
+| [[Devy Hendrikx]] <sup>'''*1'''</sup> || {{NL}} || 15-08-2006 || O21 || 5
 |-
 | [[Filip Janssen]] || {{NL}} || 02-06-2005 || {{NL-VLAG}} [[Roda JC Kerkrade]] || 6
 |-
@@ -3020,7 +3021,7 @@ Vanaf het seizoen 2020/21 komen de beloftenteams van alle betaaldvoetbalclubs ui
 |-
 | [[Consrich Sprenger]] || {{TZ}} / {{DE}} || 27-02-2007 || {{NL-VLAG}} VVV-Venlo O19 || 2
 |-
-| [[Luca van der Velden]] || {{NL}} || 03-05-2007 || {{NL-VLAG}} VVV-Venlo O19 || 1
+| [[Luca van der Velden]] || {{NL}} || 03-05-2007 || {{NL-VLAG}} VVV-Venlo O19 || 2
 |}
 <sup>'''*1'''</sup> <small>Betreft een speler die ook tot de selectie van het eerste elftal behoort.</small>
 <br />

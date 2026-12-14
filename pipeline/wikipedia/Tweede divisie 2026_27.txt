@@ -188,31 +188,31 @@ In het ''algemeen'' werden wedstrijden tussen twee zaterdagploegen op zaterdagmi
 |source=[https://www.hollandsevelden.nl/competities/2026-2027/landelijk/tweede-divisie/ Hollandse Velden]
 
 <!--Update team positions here-->
-|team_order=QUI, IJS, HHC, KOZ, GVV, TRE, VOL, SPA, BVV, JAL, HFC, HOE, AFC, RIJ, KAT, JSP, KLO, ROH
+|team_order=QUI, HHC, IJS, TRE, KOZ, GVV, VOL, SPA, BVV, JAL, HFC, AFC, JSP, HOE, RIJ, KAT, KLO, ROH
 
 <!--Update team qualifications here (defined below)-->
-|result1=KAM |result2=BEK |result3=BEK |result4=BEK |result15=DPO |result16=DU21 |result17=DPO |result18=D3D
+|result1=KAM |result2=BEK |result3=BEK |result4=BEK |result13=DU21 |result16=DPO |result17=DPO |result18=D3D
 
 <!--Update team results here and then (if needed positions above). Don't forget to update the date above (update parameter)-->
-|update={{datum|05-12-2026}}
-|win_AFC= 5 |draw_AFC= 2 |loss_AFC= 8 |gf_AFC=23 |ga_AFC=27
-|win_BVV= 7 |draw_BVV= 2 |loss_BVV= 7 |gf_BVV=28 |ga_BVV=27
-|win_GVV= 9 |draw_GVV= 1 |loss_GVV= 6 |gf_GVV=35 |ga_GVV=28
-|win_HHC= 9 |draw_HHC= 3 |loss_HHC= 3 |gf_HHC=25 |ga_HHC=18
-|win_HOE= 4 |draw_HOE= 6 |loss_HOE= 6 |gf_HOE=20 |ga_HOE=27
-|win_IJS=10 |draw_IJS= 1 |loss_IJS= 5 |gf_IJS=24 |ga_IJS=18
-|win_JAL= 7 |draw_JAL= 1 |loss_JAL= 8 |gf_JAL=36 |ga_JAL=33
-|win_JSP= 3 |draw_JSP= 6 |loss_JSP= 7 |gf_JSP=36 |ga_JSP=36
-|win_KAT= 4 |draw_KAT= 3 |loss_KAT= 8 |gf_KAT=17 |ga_KAT=30
-|win_KLO= 2 |draw_KLO= 5 |loss_KLO= 9 |gf_KLO=25 |ga_KLO=45
-|win_HFC= 5 |draw_HFC= 3 |loss_HFC= 7 |gf_HFC=23 |ga_HFC=24
-|win_KOZ= 8 |draw_KOZ= 4 |loss_KOZ= 2 |gf_KOZ=35 |ga_KOZ=17
-|win_QUI=14 |draw_QUI= 1 |loss_QUI= 1 |gf_QUI=40 |ga_QUI=10
-|win_RIJ= 5 |draw_RIJ= 1 |loss_RIJ= 9 |gf_RIJ=21 |ga_RIJ=35
-|win_ROH= 0 |draw_ROH= 3 |loss_ROH=13 |gf_ROH=14 |ga_ROH=46
-|win_SPA= 7 |draw_SPA= 2 |loss_SPA= 6 |gf_SPA=24 |ga_SPA=21
-|win_TRE= 7 |draw_TRE= 5 |loss_TRE= 4 |gf_TRE=36 |ga_TRE=23
-|win_VOL= 7 |draw_VOL= 3 |loss_VOL= 4 |gf_VOL=26 |ga_VOL=23
+|update={{datum|12-12-2026}}
+|win_AFC= 5 |draw_AFC= 3 |loss_AFC= 8 |gf_AFC=25 |ga_AFC=29
+|win_BVV= 8 |draw_BVV= 2 |loss_BVV= 7 |gf_BVV=31 |ga_BVV=29
+|win_GVV= 9 |draw_GVV= 1 |loss_GVV= 7 |gf_GVV=37 |ga_GVV=31
+|win_HHC=10 |draw_HHC= 3 |loss_HHC= 3 |gf_HHC=29 |ga_HHC=18
+|win_HOE= 4 |draw_HOE= 6 |loss_HOE= 7 |gf_HOE=20 |ga_HOE=31
+|win_IJS=10 |draw_IJS= 2 |loss_IJS= 5 |gf_IJS=26 |ga_IJS=20
+|win_JAL= 7 |draw_JAL= 1 |loss_JAL= 9 |gf_JAL=36 |ga_JAL=34
+|win_JSP= 4 |draw_JSP= 6 |loss_JSP= 7 |gf_JSP=39 |ga_JSP=38
+|win_KAT= 4 |draw_KAT= 3 |loss_KAT= 9 |gf_KAT=18 |ga_KAT=32
+|win_KLO= 2 |draw_KLO= 5 |loss_KLO=10 |gf_KLO=26 |ga_KLO=49
+|win_HFC= 5 |draw_HFC= 3 |loss_HFC= 8 |gf_HFC=24 |ga_HFC=27
+|win_KOZ= 8 |draw_KOZ= 4 |loss_KOZ= 3 |gf_KOZ=35 |ga_KOZ=18
+|win_QUI=15 |draw_QUI= 1 |loss_QUI= 1 |gf_QUI=41 |ga_QUI=10
+|win_RIJ= 5 |draw_RIJ= 1 |loss_RIJ=10 |gf_RIJ=23 |ga_RIJ=38
+|win_ROH= 1 |draw_ROH= 3 |loss_ROH=13 |gf_ROH=15 |ga_ROH=46
+|win_SPA= 8 |draw_SPA= 2 |loss_SPA= 6 |gf_SPA=27 |ga_SPA=22
+|win_TRE= 8 |draw_TRE= 5 |loss_TRE= 4 |gf_TRE=40 |ga_TRE=24
+|win_VOL= 8 |draw_VOL= 3 |loss_VOL= 4 |gf_VOL=28 |ga_VOL=24
 
 <!--Team definitions (wikilinks in table)-->
 |name_AFC=[[Amsterdamsche Football Club|AFC]]
@@ -266,14 +266,14 @@ Colors =
 PlotData=
  bar:Leaders width:15 mark:(line,white) align:center fontsize:S
  from:00 till:02 shift:(0,15) text:"[[Jong Sparta Rotterdam|Jong Sparta]]" color:JongSparta
- from:02 till:18 shift:(0,15) text:"[[K.v.v. Quick Boys|Quick Boys]]" color:QuickBoys
+ from:02 till:20 shift:(0,15) text:"[[K.v.v. Quick Boys|Quick Boys]]" color:QuickBoys
 </timeline>
 
 == Programma/uitslagen ==
 {{#invoke:Sports results|main|matches_style=FBR
 |source=[https://www.hollandsevelden.nl/competities/2026-2027/landelijk/tweede-divisie/ Hollandse Velden]
 |solid_cell=grey
-|update={{datum|05-12-2026}}
+|update={{datum|12-12-2026}}
 
 <!--Team list order-->
 | team1 = AFC
@@ -358,7 +358,7 @@ PlotData=
 | match_GVV_HOE = 
 | match_GVV_IJS = 
 | match_GVV_JAL = 
-| match_GVV_JSP = 
+| match_GVV_JSP = 2–3
 | match_GVV_KAT = 
 | match_GVV_KLO = 3–0
 | match_GVV_HFC = 2–0
@@ -373,7 +373,7 @@ PlotData=
 | match_HHC_AFC = 
 | match_HHC_BVV = 
 | match_HHC_GVV = 2–1
-| match_HHC_HOE = 
+| match_HHC_HOE = 4–0
 | match_HHC_IJS = 2–1
 | match_HHC_JAL = 2–1
 | match_HHC_JSP = 
@@ -406,7 +406,7 @@ PlotData=
 | match_HOE_TRE = 3–1
 | match_HOE_VOL = 
 
-| match_IJS_AFC = 
+| match_IJS_AFC = 2–2
 | match_IJS_BVV = 2–1
 | match_IJS_GVV = 0–3
 | match_IJS_HHC = 
@@ -493,7 +493,7 @@ PlotData=
 | match_KLO_RIJ = 
 | match_KLO_ROH = 3–3
 | match_KLO_SPA = 
-| match_KLO_TRE = 
+| match_KLO_TRE = 1–4
 | match_KLO_VOL = 1–1
 
 | match_HFC_AFC = 1–3
@@ -510,6 +510,7 @@ PlotData=
 | match_HFC_QUI = 2–3
 | match_HFC_RIJ = 
 | match_HFC_ROH = 4–1
+| match_HFC_SPA = 1–3
 | match_HFC_TRE = 
 | match_HFC_VOL = {{small|6 feb}}
 
@@ -542,7 +543,7 @@ PlotData=
 | match_QUI_KAT = [[Katwijkse derby|6–0]]
 | match_QUI_KLO = 4–0
 | match_QUI_HFC = 
-| match_QUI_KOZ = 
+| match_QUI_KOZ = 1–0
 | match_QUI_RIJ = 
 | match_QUI_ROH = 3–1
 | match_QUI_SPA = 
@@ -550,7 +551,7 @@ PlotData=
 | match_QUI_VOL = 5–0
 
 | match_RIJ_AFC = 3–0
-| match_RIJ_BVV = 
+| match_RIJ_BVV = 2–3
 | match_RIJ_GVV = 
 | match_RIJ_HHC = 
 | match_RIJ_HOE = 
@@ -573,7 +574,7 @@ PlotData=
 | match_ROH_HHC = 0–1
 | match_ROH_HOE = 2–2
 | match_ROH_IJS = 0–1
-| match_ROH_JAL = 
+| match_ROH_JAL = 1–0
 | match_ROH_JSP = 
 | match_ROH_KAT = 1–1
 | match_ROH_KLO = 
@@ -629,7 +630,7 @@ PlotData=
 | match_VOL_IJS = 
 | match_VOL_JAL = 1–4
 | match_VOL_JSP = 2–1
-| match_VOL_KAT = 
+| match_VOL_KAT = 2–1
 | match_VOL_KLO = 
 | match_VOL_HFC = 
 | match_VOL_KOZ = 
