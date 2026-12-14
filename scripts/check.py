@@ -88,7 +88,8 @@ if data:
         _duur = int(_m.get("duur") or 90)
         _verl = _m.get("verlenging")
         if _verl is None:
-            _verl = 30 if _re.search(r"verlenging|n\.v\.", _m.get("note") or "", _re.I) else 0
+            # dezelfde regel als VERLENGING_NOTITIE in pipeline/build_stats.py
+            _verl = 30 if _re.search(r"(?<![\w.])(?-i:n\.v\.)(?!\w)|(?<!geen )(?<!zonder )\bverlenging", _m.get("note") or "", _re.I) else 0
         _grens = _duur + int(_verl) + 5          # +5: blessuretijd zonder '+'-notatie
         for _e in (_m.get("ev") or []) + (_m.get("cd") or []):
             _r = _re.match(r"\s*(\d+)", str(_e.get("m") or ""))

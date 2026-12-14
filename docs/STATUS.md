@@ -892,12 +892,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   `een_bron: true`, maar elk meer bronregels (datum of aankondiging uit een andere krant). Daardoor krijgen ze op de site geen
   markering. VVV–Tegelen (26-5-1938) heeft hetzelfde: aankondiging plus verslag.
 
-- **C, `build_stats.py` → `speelminuten` (14-12-2026, melding Dave):** de terugval "verlenging = 30 als de notitie
-  'verlenging'/'n.v.' noemt" geeft valse verlengingen. `n\.v\.` (hoofdletterongevoelig) vindt ook "K.N.V.B.", en "verlenging"
-  vindt ook een verlenging in een ander duel van hetzelfde toernooi. Zo kreeg v. Dijck bij VVV–Alemannia (24-8-1913) 120 minuten.
-  B heeft bij de vier getroffen amateurduels `verlenging: 0` gezet (24-8-1913, 26-5-1927, 21-8-1937, 12-9-1937). Voorstel: `n.v.`
-  alleen als los woord tellen (niet hoofdletterongevoelig), of alleen het veld `verlenging` en de minuten gebruiken.
-
 ## C – Schema & automatisering
 
 **Af**
@@ -1083,6 +1077,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   gaf Gijs Nass "5 duels (LVB-wisselschild, VOS-bokaal, oefenduel)" bij 1937-1938 en leverde "LVB wisselbeker" 5 in plaats van 4
   zoekresultaten. Het is datagroei, geen fout in `site/claude/`; het testbestand is van D. Bij nieuwe amateurduels kunnen zulke
   vaste aantallen weer verschuiven.
+- **Valse verlenging in `speelminuten`** (14-12-2026, melding B/Dave): de notitieterugval gaf bij VVV–Alemannia (24-8-1913) 120 minuten
+  omdat `n\.v\.` hoofdletterongevoelig ook "K.N.V.B." vond en "verlenging" ook een verlenging in een ander toernooiduel. Nu telt alleen
+  het losse woord "verlenging" (niet na "geen"/"zonder") of het losse "n.v." in kleine letters (`VERLENGING_NOTITIE` in
+  `build_stats.py`; `scripts/check.py` gebruikt dezelfde regel; DATAMODEL bijgewerkt). `stats.json` en `data.json` veranderen er niet
+  door: B had de vier getroffen duels al op `verlenging: 0` gezet, en de negen duels waar de notitie een echte verlenging noemt blijven op
+  30. Blijft de notitie van een duel een verlenging noemen die er niet was (bijv. over een ander duel), zet dan `verlenging: 0` in de brondata.
+- **Nagekeken voor E** (14-12-2026): `archieffotos.yml` met de keuze `historie-vvv-venlo` klopt (script, `HS_DROOG`, uitvoer `nieuw`, het
+  extra bestand `historie_portretten.json` wordt mee opgeslagen). Het script zet geen link naar historie.vvv-venlo.nl in `catalogus.json`,
+  `beelden.json` of `media.json` (0 treffers). Oude punten voor C bij E/F (wedstrijd-ID's, DATAMODEL/CLAUDE.md voor `wacht_op_rechten`,
+  tekst van `onedrive-inbox.yml`) waren al gedaan en zijn uit "Klaar voor andere chat" gehaald.
 - **Opruiming** (14-12-2026, opdracht Dave): verwijderd uit `pipeline/`: `build2.py`, `gaps.py`, `extract.py`, `espn_match.py`
   (losse analyse-scripts), `test2.js`, `test_chk.js`, `test_live.js`, `test_upd.js` en `pipeline/test/` (testen van het
   uitgeschakelde `updates.json`), `card_ids.json`, `lu_need.json`, `wf_refetch.json`, `tm.tsv`, `hist_A-D.txt`,
@@ -1405,24 +1409,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
-- **C:** in `.github/workflows/archieffotos.yml` is de keuze `historie-vvv-venlo` toegevoegd (draait
-  `pipeline/historie_portretten.py`; slaat ook `pipeline/beelden/historie_portretten.json` op). Graag nakijken.
 - **A:** de lijst "Nog koppelen" van de portrettenrun laat zien welke spelers van de historiesite nog niet in
   `data.json` staan (eerste voorbeeld: Petteri Korkala, geb. 19-12-1966).
-- **C – koppeltabel, wedstrijd-ID's:** de beeldbank koppelt aan wedstrijden met de ID "datum" of
-  "datum-2", afgeleid uit de **volgorde** van `data.json` → `matches` (`build_beelden.py`,
-  `wedstrijd_ids`). Voegt A of B een duel toe op een dag waarop al een duel staat, en komt dat eerder in de
-  lijst, dan schuiven de ID's en wijzen beelden naar het verkeerde duel zonder foutmelding. Voorstel: een
-  vast veld `id` per wedstrijd in `data.json` (zoals bij personen), of in `check.py` controleren dat de
-  volgorde binnen een dag niet verandert. Graag laten weten welke van de twee; ik pas `build_beelden.py` aan.
-- **C – `DATAMODEL.md`, beelden:** nieuw in `beelden.json` is niets, wel in de catalogus: status
-  `wacht_op_rechten` (komt niet in `beelden.json`), `bron_url` (gaat nu ook in de uitvoer), `delpher_id` en
-  `fragment_uit` (niet gepubliceerd). Zie `BEELDEN.md`.
-- **C – `.github/workflows/onedrive-inbox.yml`:** de omschrijving van invoer `alleen` noemt nog "videos (naar
-  archief)". Voorstel: "fotos (naar inbox) | overig (naar archief) | alles. Video's alleen via pad, met een
-  .txt met Fragment: van-tot". Het script slaat video's zonder `pad` nu over.
-- **C – `CLAUDE.md`, kopje "Beelden uit de inbox":** toevoegen dat records met `wacht_op_rechten` al
-  beschreven zijn en alleen nog op de rechten wachten.
 - **Ontwerp (ChatGPT), `site/index.html`:** de clubbadge haalt één logo per club uit `media.json` →
   `clubs[club].logo` en kent geen periodes. Oude logo's (ADO Den Haag, MVV Maastricht, Ajax) verschijnen daar
   dus niet. Voorstel: bij een wedstrijd of seizoen het logo uit `stats.json` → `logo_per_seizoen[seizoen][club]`
