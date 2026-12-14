@@ -28,7 +28,7 @@ Omgevingsvariabelen: zie verwerk_inbox.py. HS_DROOG=1 = alleen lezen en koppelen
 """
 import collections, hashlib, html, io, json, os, re, sys, time, unicodedata
 from datetime import date
-from urllib.parse import unquote, urljoin
+from urllib.parse import quote, unquote, urljoin
 from urllib.request import Request, urlopen
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -49,10 +49,15 @@ ADRES = re.compile(r'/nl/(spelers|club)/([^/"\s?#]+)/([^/"\s?#]+)/(\d{2}-\d{2}-\
 
 
 # ---------- ophalen ----------
+def veilig(url):
+    """Adres met é, ö, spaties enz. omzetten naar %-codes (anders weigert urllib het)."""
+    return quote(url, safe=':/?=&%#~+-._,')
+
+
 def haal(url, pogingen=3):
     for p in range(pogingen):
         try:
-            with urlopen(Request(url.replace(' ', '%20'), headers={'User-Agent': UA}), timeout=60) as r:
+            with urlopen(Request(veilig(url), headers={'User-Agent': UA}), timeout=60) as r:
                 return r.read()
         except Exception as e:
             if getattr(e, 'code', 0) == 404 or p == pogingen - 1: raise
@@ -64,29 +69,69 @@ def pagina(url):
     return haal(url).decode('utf-8', 'replace')
 
 
+# een beeldadres in de html, hoe het ook geschreven staat (src, href, data-src, style="background:url(..)")
+BEELD = re.compile(r'((?:https?://[^\s"\'()<>]+)?/?(?:\.\./)*assets/image/[^"\'()<>\n]+?\.(?:jpe?g|png|gif|webp))', re.I)
+ICOON_IN = re.compile(r'(?:speler|persoon)-icon\.png', re.I)
+
+
+def crop_in(stuk, basis):
+    """Eerste _300crop-beeld in een stuk html (of None)."""
+    for b in BEELD.findall(html.unescape(stuk)):
+        if '_300crop' in b.lower(): return urljoin(basis, b.strip())
+    return None
+
+
 def personen_op_site():
-    """Alle persoonsadressen: {(soort, achternaam, voornaam, datum)}."""
-    gevonden = set()
-    for letter in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
-        try: t = pagina(f'{BASIS}/nl/spelers/zoeken/{letter}')
-        except Exception as e: print('letter', letter, 'niet gelezen:', e); continue
-        gevonden |= {(s, unquote(a), unquote(v), d) for s, a, v, d in ADRES.findall(t) if s == 'spelers'}
-    t = pagina(f'{BASIS}/nl/club')
-    gevonden |= {(s, unquote(a), unquote(v), d) for s, a, v, d in ADRES.findall(t) if s == 'club'}
-    return sorted(gevonden)
+    """{(soort, achternaam, voornaam, datum): thumbnail-adres of None} uit de lijsten A-Z en /nl/club.
+    De thumbnail staat in de lijst binnen de eerste <a> van elke persoon."""
+    gevonden = {}
+
+    def lees(t, soort, basis):
+        for m in ADRES.finditer(t):
+            s, a, v, d = m.groups()
+            if s != soort: continue
+            sleutel = (s, unquote(a), unquote(v), d)
+            dicht = t.find('</a>', m.end())
+            stuk = t[m.end(): dicht if dicht != -1 else m.end() + 800][:1500]
+            c = crop_in(stuk, basis) or ('ICOON' if ICOON_IN.search(stuk) else None)
+            if sleutel not in gevonden or (c and gevonden[sleutel] in (None, 'ICOON')): gevonden[sleutel] = c
+
+    for letter in 'ABCDEFGHIJKLMNOPQRSTUVWYZ':
+        u = f'{BASIS}/nl/spelers/zoeken/{letter}'
+        try: lees(pagina(u), 'spelers', u)
+        except Exception as e: print('letter', letter, 'niet gelezen:', e)
+    u = f'{BASIS}/nl/club'
+    lees(pagina(u), 'club', u)
+    return gevonden
 
 
 def portret_url(t, paginaurl):
-    """Groot portret op een persoonspagina (link rond de _300crop-thumbnail), anders de thumbnail."""
+    """(groot, thumbnail) op een persoonspagina: de link rond de _300crop-thumbnail, anders de thumbnail."""
     t = html.unescape(t)
-    crops = [s for s in re.findall(r'<img[^>]+src="([^"]+)"', t) if '_300crop' in s and not ICOON.search(s)]
+    alles = [b.strip() for b in BEELD.findall(t)]
+    crops = [b for b in alles if '_300crop' in b.lower()]
     if not crops: return None, None
     crop = crops[0]
-    groot = None
-    stam = os.path.basename(crop).replace('_300crop', '').lower()
-    for h in re.findall(r'<a[^>]+href="([^"]*assets/image/[^"]+)"', t):
-        if os.path.basename(h).lower() == stam: groot = h; break
+    stam = os.path.basename(crop).lower().replace('_300crop', '')
+    groot = next((b for b in alles if os.path.basename(b).lower() == stam), None)
     return (urljoin(paginaurl, groot) if groot else None), urljoin(paginaurl, crop)
+
+
+def zonder_crop(crop):
+    """Mogelijke adressen van de grote versie bij een thumbnail (met en zonder hoofdletters)."""
+    d, n = crop.rsplit('/', 1)
+    n2 = re.sub(r'_300crop', '', n, flags=re.I)
+    return list(dict.fromkeys([f'{d}/{n2}', f'{d}/{n2.lower()}']))
+
+
+def debug_pagina(slug, t):
+    """In de log laten zien hoe een pagina zonder gevonden portret eruitziet (voor het verbeteren van dit script)."""
+    titel = re.search(r'<title>([^<]*)', t, re.I)
+    print(f'DEBUG {slug}: {len(t)} tekens, titel {titel.group(1).strip() if titel else "-"}, '
+          f"'assets/image' {t.count('assets/image')}x, '300crop' {t.count('300crop')}x, '<img' {t.lower().count('<img')}x")
+    for w in ('300crop', 'assets/image', '<img'):
+        i = t.find(w)
+        if i != -1: print('   ', w, '→', re.sub(r'\s+', ' ', t[max(0, i - 250): i + 150]))
 
 
 # ---------- koppelen ----------
@@ -191,8 +236,11 @@ def main():
         json.dump(cat, open(CAT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         json.dump(staat, open(STAAT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
-    stats = collections.Counter(); open_lijst = []; regels = []
-    for soort, achter, voor, datum in personen_op_site():
+    stats = collections.Counter(); open_lijst = []; regels = []; debug = 0; getest = 0
+    lijst = personen_op_site()
+    print(f"{len(lijst)} personen op de historiesite; in de lijsten: {sum(1 for c in lijst.values() if c and c != 'ICOON')} "
+          f"met portret, {sum(1 for c in lijst.values() if c == 'ICOON')} met icoon, {sum(1 for c in lijst.values() if not c)} onbekend")
+    for (soort, achter, voor, datum), thumb in sorted(lijst.items()):
         slug = f'{soort}/{achter}/{voor}/{datum}'
         weergave = f"{'' if voor == '--' else voor + ' '}{achter} ({'?' if datum.endswith('1900') else datum})"
         st = staat['personen'].get(slug)
@@ -214,24 +262,43 @@ def main():
             else:
                 stats['al in beeldbank'] += 1
             continue
-        if st and st.get('geen_portret'): stats['geen portret'] += 1; continue
         if hoe == 'overslaan': stats['overgeslagen (koppeltabel)'] += 1; continue
         if MAX and stats['nieuw'] >= MAX: continue
 
         url = f'{BASIS}/nl/{soort}/{achter}/{voor}/{datum}'
-        try: t = pagina(url)
-        except Exception as e: print('MISLUKT pagina', slug, e); stats['mislukt'] += 1; continue
-        groot, klein = portret_url(t, url)
-        if not klein:
-            staat['personen'][slug] = {'geen_portret': True}; stats['geen portret'] += 1; continue
-        raw = None
-        for u in (groot, klein):
-            if not u: continue
+        if thumb == 'ICOON':
+            stats['geen portret'] += 1; continue
+        t = None
+        if not thumb:                       # niet in de lijst te zien: de persoonspagina lezen
+            try: t = pagina(url)
+            except Exception as e: print('MISLUKT pagina', slug, e); stats['mislukt'] += 1; continue
+            groot, thumb = portret_url(t, url)
+            if not thumb:
+                stats['geen portret'] += 1
+                if debug < 5: debug_pagina(slug, t); debug += 1
+                continue
+            kandidaten = [groot] + zonder_crop(thumb)
+        else:
+            kandidaten = zonder_crop(thumb)
+        if DROOG and getest >= 15:          # proefrun: alleen de eerste 15 beelden echt ophalen
+            stats['zou nieuw zijn'] += 1; stats[f'koppeling: {hoe}'] += 1
+            (regels.append(f'| {weergave} | {pers.p[pid][0]} (`{pid}`) | {hoe} | |') if pid
+             else open_lijst.append(f'| `{slug}` | {weergave} | {hoe} |'))
+            continue
+        getest += 1
+        raw = None; groot_ok = False
+        for i, u in enumerate(list(dict.fromkeys(k for k in kandidaten if k)) + ['PAGINA', thumb]):
+            if u == 'PAGINA':               # grote versie niet geraden: de link op de persoonspagina proberen
+                if t is None:
+                    try: t = pagina(url)
+                    except Exception: continue
+                u = portret_url(t, url)[0]
+                if not u: continue
             try:
-                raw = haal(u)
-                if raw[:2] == b'\xff\xd8' or raw[:4] == b'\x89PNG': break
-                raw = None
-            except Exception: raw = None
+                r = haal(u)
+                if r[:2] == b'\xff\xd8' or r[:4] == b'\x89PNG': raw = r; groot_ok = u != thumb; break
+            except Exception: pass
+        if raw: stats['groot' if groot_ok else 'alleen thumbnail'] += 1
         if not raw: print('MISLUKT beeld', slug); stats['mislukt'] += 1; continue
         sha = hashlib.sha256(raw).hexdigest()
         if sha in shas:
