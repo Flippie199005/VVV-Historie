@@ -220,6 +220,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     "75 jaar V.V.V. '03" / "Van Gijs tot Mikan": uitslag, ruststand, opstelling, doelpuntenmakers, eventueel
     toeschouwers en scheidsrechter. Daarna gaat de status naar `één bron`.
   - Jan Idink staat niet in de opstelling: de foto noemt alleen zijn afscheid, niet dat hij meespeelde.
+  - **Engelse bronnen (aanvulling 14-12-2026):** twee aankondigingen erbij als bron: Evening News (Londen) 10-5-1946
+    (Southall uitgenodigd voor **twee** wedstrijden in Venlo met Pinksteren; tegenbezoek begin volgend seizoen) en
+    Middlesex County Times 1-6-1946 (vertrek vrijdag, wedstrijd in Venlo op **zondag** 9-6, terug woensdag).
+    **Open: de datum.** De foto's zijn gedateerd 10-6 (Pinkstermaandag), de aankondiging noemt zondag. Mogelijk speelde
+    Southall op beide dagen; welke van de twee tegen VVV was (of beide), is nog niet vastgesteld. `d` blijft 1946-06-10 (foto's).
+  - **Tegenbezoek VVV in Engeland:** volgens de Evening News van 11-9-1946 was "Southall's match with the Dutch team,
+    Venlo" uitgesteld (Southall speelde toen tegen Dulwich Hamlet). Of en wanneer VVV later in 1946-47 alsnog bij Southall
+    speelde, is onbekend. Zoektip: BNA op "Southall" + "Dutch"/"Venlo", seizoen 1946-47.
+  - Zoektip voor het verslag: Middlesex County Times van za 15-6-1946 en Evening News van 10/11-6-1946 (BNA, gratis
+    zoeken; zoek ook op "Southall" + "Holland"/"Dutch", want de OCR mist "Venlo" soms).
 
 - Blok 1936-1938 (10-12-2026):
   - speelplaats (`plaats`) ingevuld bij 9 duels uit 1936-37, op basis van de krantenkoppen en
