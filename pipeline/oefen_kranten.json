@@ -1,0 +1,494 @@
+{
+ "_uitleg": "Oefenduels 1955-1965 die uit Delpher-kranten komen (Dagblad voor Noord-Limburg, De nieuwe Limburger, Limburgsch dagblad, Nijmeegsch dagblad, Arnhemsche courant, Ons Noorden e.a.). 'toevoegen' = duels die niet op de clubsite of in Wikipedia staan (type V, of X voor een afgebroken duel dat niet meetelt); 'corrigeren' = oefenduels van de clubsite waarvan de krant een andere datum of plaats geeft (sleutel 'datum|tegenstander', zoals in data.json). 'bronnen' volgt het formaat van wedstrijd_bronnen.json. ht = ruststand thuis-uit. Toegepast in build_data.py (blok krantenverslagen oefenduels).",
+ "toevoegen": [
+  {
+   "d": "1956-05-10",
+   "h": 0,
+   "o": "Duisburger SpV",
+   "gf": 3,
+   "ga": 4,
+   "ht": "2-0",
+   "a": 2000,
+   "note": "Oefenduel in het kader van een sportweek in Schwemmingsdorf (Duitsland); het ANP-bericht draagt de plaatsnaam Herford en noemt de tegenstander Duisburger S.V., de aankondiging Duisburger Spielverein (Oberliga). Klaassens en Koopal waren die dag bij het Nederlands elftal (tegen Ierland) en speelden niet mee.",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1956-05-09",
+     "delpher": "MMCC02:211174032:mpeg21:a00146",
+     "velden": [],
+     "notitie": "aankondiging"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1956-05-11",
+     "delpher": "MMCC02:211174033:mpeg21:a00041",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "toeschouwers"
+     ],
+     "notitie": "ANP-bericht"
+    },
+    {
+     "naam": "Limburgsch dagblad",
+     "datum": "1956-05-12",
+     "delpher": "ddd:011027969:mpeg21:a0179",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nijmeegsch dagblad",
+     "datum": "1956-05-11",
+     "delpher": "MMRANM03:048404032:mpeg21:a00055",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "De Zuid-Limburger",
+     "datum": "1956-05-14",
+     "delpher": "MMCC02:211223056:mpeg21:a00025",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ]
+  },
+  {
+   "d": "1956-08-26",
+   "h": 0,
+   "o": "Vitesse",
+   "gf": 0,
+   "ga": 4,
+   "ht": "2-0",
+   "a": 10000,
+   "plaats": "Arnhem",
+   "stadion": "Monnikenhuizen, Arnhem",
+   "note": "Oefenduel voor ongeveer 10.000 toeschouwers. Van Lent scoorde de 1-0 (24e minuut) en de 2-0 (28e minuut); Veentjer maakte het derde doelpunt. Faas Wilkes speelde mee bij VVV; de oud-VVV'er Schatorjé speelde bij Vitesse en werd na rust gewisseld. In de tweede helft kreeg Swinkels een opvolger in doel.",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1956-08-25",
+     "delpher": "MMCC02:211175047:mpeg21:a00029",
+     "velden": [],
+     "notitie": "aankondiging"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1956-08-27",
+     "delpher": "MMCC02:211175048:mpeg21:a00067",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "toeschouwers"
+     ]
+    },
+    {
+     "naam": "Arnhemsche courant",
+     "datum": "1956-08-27",
+     "delpher": "MMKB19:000304101:mpeg21:a00038",
+     "velden": [
+      "uitslag",
+      "doelpunten"
+     ]
+    }
+   ]
+  },
+  {
+   "d": "1956-11-18",
+   "c": "X",
+   "h": 1,
+   "o": "SC Enschede",
+   "gf": 1,
+   "ga": 3,
+   "a": 15000,
+   "rf": "Bronkhorst",
+   "plaats": "Venlo",
+   "note": "Competitieduel dat tien minuten voor het einde bij een 1-3 stand werd gestaakt wegens mist; het telt niet mee in de competitie en niet als wedstrijd van VVV. Het duel werd op 26 december 1956 opnieuw gespeeld (0-1). Doelpunten: Lenstra 0-1, Van der Wel 0-2, Lenstra 0-3, Sleven 1-3. Met 15.000 toeschouwers een publiekrecord voor Venlo.",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1956-11-19",
+     "delpher": "MMCC02:211176042:mpeg21:a00041",
+     "velden": [
+      "uitslag",
+      "doelpunten",
+      "toeschouwers",
+      "scheidsrechter"
+     ]
+    },
+    {
+     "naam": "De nieuwe Limburger",
+     "datum": "1956-11-19",
+     "delpher": "MMCC01:048041015:mpeg21:a00055",
+     "velden": [
+      "uitslag",
+      "doelpunten",
+      "toeschouwers"
+     ]
+    },
+    {
+     "naam": "Limburgsch dagblad",
+     "datum": "1956-11-20",
+     "delpher": "ddd:011027672:mpeg21:a0111",
+     "velden": [
+      "uitslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "De Tijd",
+     "datum": "1956-11-19",
+     "delpher": "ddd:011207916:mpeg21:a0146",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ]
+  },
+  {
+   "d": "1957-05-12",
+   "h": 0,
+   "o": "Marburg",
+   "gf": 1,
+   "ga": 1,
+   "plaats": "Marburg",
+   "note": "Oefenduel tegen de Hessische amateurvereniging Marburg tijdens een tocht door Duitsland. Teeuwen scoorde; Klaassens en Wilkes speelden een uitstekende wedstrijd (ANP-bericht).",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1957-05-08",
+     "delpher": "MMCC02:211178032:mpeg21:a00103",
+     "velden": [],
+     "notitie": "aankondiging"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1957-05-13",
+     "delpher": "MMCC02:211178036:mpeg21:a00069",
+     "velden": [
+      "uitslag",
+      "doelpunten"
+     ],
+     "notitie": "ANP-bericht"
+    },
+    {
+     "naam": "Limburgsch dagblad",
+     "datum": "1957-05-13",
+     "delpher": "MMKB23:001917036:mpeg21:a00092",
+     "velden": [
+      "uitslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "De Tijd",
+     "datum": "1957-05-13",
+     "delpher": "ddd:011208036:mpeg21:a0142",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nijmeegsch dagblad",
+     "datum": "1957-05-13",
+     "delpher": "MMRANM03:048408034:mpeg21:a00132",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ]
+  },
+  {
+   "d": "1960-07-30",
+   "h": 0,
+   "o": "VfB Wissen",
+   "gf": 2,
+   "ga": 3,
+   "ht": "3-2",
+   "note": "Eerste dag van een tweedaagse tocht door het Westerwald. VVV was bekerhouder; de eindstand was al bij de rust bereikt. Erkens en Schatorjé scoorden voor VVV (ANP-bericht).",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1960-07-26",
+     "delpher": "MMCC02:211191022:mpeg21:a00088",
+     "velden": [],
+     "notitie": "aankondiging van de tocht naar Wissen en Siegen"
+    },
+    {
+     "naam": "De nieuwe Limburger",
+     "datum": "1960-08-01",
+     "delpher": "MMCC01:048063027:mpeg21:a00042",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten"
+     ],
+     "notitie": "ANP-bericht"
+    },
+    {
+     "naam": "Limburgsch dagblad",
+     "datum": "1960-08-01",
+     "delpher": "MMKB23:001933027:mpeg21:a00068",
+     "velden": [
+      "uitslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Provinciale Overijsselsche en Zwolsche courant",
+     "datum": "1960-08-01",
+     "delpher": "MMHCO02:163883027:mpeg21:a00078",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten"
+     ]
+    }
+   ]
+  },
+  {
+   "d": "1960-07-31",
+   "h": 0,
+   "o": "Sportfreunde Siegen",
+   "gf": 3,
+   "ga": 7,
+   "ht": "3-2",
+   "note": "Tweede dag van de tocht door het Westerwald, tegen de Duitse amateurkampioen van 1959. Doelpunten voor VVV: De Meulemeester, Teeuwen en Heynen. In de tweede helft kon VVV het tempo niet volgen (ANP-bericht).",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1960-07-26",
+     "delpher": "MMCC02:211191022:mpeg21:a00088",
+     "velden": [],
+     "notitie": "aankondiging van de tocht naar Wissen en Siegen"
+    },
+    {
+     "naam": "De nieuwe Limburger",
+     "datum": "1960-08-01",
+     "delpher": "MMCC01:048063027:mpeg21:a00042",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten"
+     ],
+     "notitie": "ANP-bericht"
+    },
+    {
+     "naam": "Limburgsch dagblad",
+     "datum": "1960-08-01",
+     "delpher": "MMKB23:001933027:mpeg21:a00068",
+     "velden": [
+      "uitslag",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Provinciale Overijsselsche en Zwolsche courant",
+     "datum": "1960-08-01",
+     "delpher": "MMHCO02:163883027:mpeg21:a00078",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten"
+     ]
+    }
+   ]
+  },
+  {
+   "d": "1962-08-04",
+   "h": 0,
+   "o": "FC Bad Neuenahr",
+   "gf": 1,
+   "ga": 4,
+   "ht": "1-1",
+   "plaats": "Bad Neuenahr",
+   "note": "Oefenduel op zaterdag in Bad Neuenahr, de eerste van twee uitwedstrijden in Duitsland voor de competitie begon.",
+   "bronnen": [
+    {
+     "naam": "De nieuwe Limburger",
+     "datum": "1962-08-03",
+     "delpher": "MMCC01:048081018:mpeg21:a00144",
+     "velden": [],
+     "notitie": "aankondiging"
+    },
+    {
+     "naam": "Limburgsch dagblad",
+     "datum": "1962-08-06",
+     "delpher": "ddd:011027813:mpeg21:a0137",
+     "velden": [
+      "uitslag",
+      "ruststand"
+     ]
+    },
+    {
+     "naam": "Het vrije volk",
+     "datum": "1962-08-06",
+     "delpher": "ddd:010953902:mpeg21:a0368",
+     "velden": [
+      "uitslag",
+      "ruststand"
+     ]
+    }
+   ]
+  },
+  {
+   "d": "1962-08-12",
+   "h": 0,
+   "o": "Rot-Weiss Essen",
+   "gf": 4,
+   "ga": 8,
+   "ht": "4-1",
+   "plaats": "Essen",
+   "note": "Oefenduel op eigen terrein van Rot-Weiss Essen.",
+   "bronnen": [
+    {
+     "naam": "De nieuwe Limburger",
+     "datum": "1962-08-03",
+     "delpher": "MMCC01:048081018:mpeg21:a00144",
+     "velden": [],
+     "notitie": "aankondiging"
+    },
+    {
+     "naam": "De nieuwe Limburger",
+     "datum": "1962-08-13",
+     "delpher": "MMCC01:048081026:mpeg21:a00072",
+     "velden": [
+      "uitslag",
+      "ruststand"
+     ]
+    },
+    {
+     "naam": "Ons Noorden",
+     "datum": "1962-08-13",
+     "delpher": "MMRHCG04:235406037:mpeg21:a00085",
+     "velden": [
+      "uitslag",
+      "ruststand"
+     ]
+    }
+   ]
+  }
+ ],
+ "corrigeren": [
+  {
+   "van": "1957-06-30|Helmondia '55",
+   "sleutel": "1957-06-29|Helmond Sport",
+   "d": "1957-06-29",
+   "plaats": "Venray",
+   "note": "Jubileumduel van de kring Horst-Venray van de KNVB, zaterdagavond op het SVV-terrein in Venray (ongeveer 3000 toeschouwers). VVV speelde zonder Wilkes en Klaassens en met twee Surinaamse gastspelers. Stallen (40e), Jetten (54e), Doeda en Jetten scoorden voor Helmondia tot 0-4. Het clubarchief noemt 30 juni als datum.",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1957-06-28",
+     "delpher": "MMCC02:211178074:mpeg21:a00064",
+     "velden": [],
+     "notitie": "aankondiging: zaterdag te Venray"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1957-07-01",
+     "delpher": "MMCC02:211179001:mpeg21:a00097",
+     "velden": [
+      "datum",
+      "doelpunten",
+      "toeschouwers"
+     ],
+     "verschillen": [
+      "gespeeld op zaterdag 29 juni (clubarchief: 30 juni)"
+     ]
+    },
+    {
+     "bron": "Dagblad voor Noord-Limburg 1957-07-01",
+     "beoordeling": "De krant van maandag 1 juli meldt de wedstrijd van 'zaterdagavond' en kondigde hem op 28 juni voor zaterdag aan; de datum in de data is daarom 29 juni."
+    }
+   ]
+  },
+  {
+   "van": "1957-08-15|Feyenoord",
+   "plaats": "Nijmegen",
+   "note": "Gespeeld donderdagavond in het Goffertstadion in Nijmegen, als laatste krachtmeting voor de competitie. Sleven verkleinde tien minuten voor tijd de achterstand tot 3-4 (afstandsschot uit een hoekschop van Spikofski).",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1957-08-16",
+     "delpher": "MMCC02:211179040:mpeg21:a00029",
+     "velden": [
+      "uitslag",
+      "doelpunten"
+     ],
+     "verschillen": [
+      "gespeeld in Nijmegen (clubarchief: thuisduel)"
+     ]
+    },
+    {
+     "bron": "Dagblad voor Noord-Limburg 1957-08-16",
+     "beoordeling": "De krant van de volgende dag meldt de wedstrijd van donderdagavond in het Nijmeegse Goffertstadion; de datum klopt, de plaats is aangevuld."
+    }
+   ]
+  },
+  {
+   "van": "1958-08-14|SV Blerick",
+   "d": "1958-08-09",
+   "plaats": "Blerick",
+   "note": "Gespeeld zaterdagavond op het terrein van SVB in Blerick. Spikofski scoorde vlak voor rust; na rust maakten Spikofski en tweemaal Sleven de andere doelpunten. Koopal scoorde namens SVB uit een strafschop. Het clubarchief noemt 14 augustus als datum.",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1958-08-11",
+     "delpher": "MMCC02:211183036:mpeg21:a00051",
+     "velden": [
+      "datum",
+      "uitslag",
+      "doelpunten"
+     ],
+     "verschillen": [
+      "gespeeld op zaterdag 9 augustus (clubarchief: 14 augustus)"
+     ]
+    },
+    {
+     "bron": "Dagblad voor Noord-Limburg 1958-08-11",
+     "beoordeling": "De krant van maandag 11 augustus meldt de wedstrijd van 'zaterdagavond'; de datum in de data is daarom 9 augustus."
+    }
+   ]
+  },
+  {
+   "van": "1959-03-18|Comb. Venray - Wittenhorst",
+   "d": "1959-03-17",
+   "plaats": "Venray",
+   "note": "Lichtwedstrijd op dinsdagavond 17 maart (aanvang 19.30 uur) op het SVV-terrein in Venray, onder schijnwerpers, tegen een combinatie van Venray- en Wittenhorst-spelers (ongeveer duizend toeschouwers). Konings (Venray) scoorde na minder dan een minuut, daarna Lucassen (Venray); VVV scoorde via De Meulemeester (tweemaal na rust ook), Sleven, Teeuwen en een eigen doelpunt van Philipsen. Het clubarchief noemt 18 maart als datum.",
+   "bronnen": [
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1959-03-17",
+     "delpher": "MMCC02:211185064:mpeg21:a00021",
+     "velden": [],
+     "notitie": "aankondiging met opstellingen: vanavond te Venray"
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1959-03-18",
+     "delpher": "MMCC02:211185065:mpeg21:a00033",
+     "velden": [
+      "datum",
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "toeschouwers"
+     ],
+     "verschillen": [
+      "gespeeld op dinsdag 17 maart (clubarchief: 18 maart)"
+     ]
+    },
+    {
+     "bron": "Dagblad voor Noord-Limburg 1959-03-18",
+     "beoordeling": "De krant van woensdag 18 maart meldt de wedstrijd van dinsdag 17 maart (verslag Venray, 17 maart) en kondigde hem op 17 maart voor die avond aan; de datum in de data is daarom 17 maart."
+    }
+   ],
+   "ht": "1-3",
+   "a": 1000
+  }
+ ]
+}

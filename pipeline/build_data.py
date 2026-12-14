@@ -365,6 +365,27 @@ for f in fs:
     if f['d'] in OFF and 'Intertoto' in f['note']: continue   # Intertoto 1978 counted as official (type E)
     M.append({'d': f['d'], 's': f['s'], 'c': 'V', 'h': f['h'], 'o': f['o'], 'n': f['n'], 'gf': f['gf'], 'ga': f['ga'],
               'a': None, 'tr': '', 'src': {'m': 'oefen', 'b': f['src']}, 'note': f['note'], 'lu': [], 'ev': None})
+# ---------- krantenverslagen oefenduels 1955-1965 (oefen_kranten.json): ontbrekende duels toevoegen, datums rechtzetten ----------
+# 'toevoegen': duels die niet op de clubsite of in Wikipedia staan, alleen uit Delpher-kranten (minimaal twee kranten);
+# 'corrigeren': oefenduels van de clubsite waarvan de krant een andere datum/plaats/notitie geeft (sleutel 'datum|tegenstander').
+_OK = {}
+if os.path.exists('oefen_kranten.json'):
+    _OK = json.load(open('oefen_kranten.json', encoding='utf-8'))
+    for _w in _OK.get('toevoegen', []):
+        _y, _mo = int(_w['d'][:4]), int(_w['d'][5:7])
+        assert not any(m['d'] == _w['d'] and m['o'] == _w['o'] for m in M), f"oefen_kranten: {_w['d']} {_w['o']} staat al in de data"
+        _r = {'d': _w['d'], 's': f'{_y}-{_y+1}' if _mo >= 7 else f'{_y-1}-{_y}', 'c': _w.get('c', 'V'), 'h': _w['h'], 'o': _w['o'],
+              'n': (f"VVV - {_w['o']}" if _w['h'] else f"{_w['o']} - VVV"), 'gf': _w['gf'], 'ga': _w['ga'],
+              'a': _w.get('a'), 'tr': '', 'src': {'m': 'oefen', 'b': 'delpher'}, 'note': _w.get('note', ''), 'lu': [], 'ev': None}
+        for _k in ('ht', 'rf', 'plaats', 'stadion'):
+            if _w.get(_k): _r[_k] = _w[_k]
+        M.append(_r)
+    for _w in _OK.get('corrigeren', []):
+        _mm = [m for m in M if f"{m['d']}|{m['o']}" == _w['van']]
+        assert len(_mm) == 1, f"oefen_kranten: {_w['van']} niet gevonden"
+        for _k in ('d', 'plaats', 'note', 'stadion', 'a', 'rf', 'ht'):
+            if _w.get(_k): _mm[0][_k] = _w[_k]
+        if _w.get('d'): _mm[0]['s'] = (lambda y, mo: f'{y}-{y+1}' if mo >= 7 else f'{y-1}-{y}')(int(_w['d'][:4]), int(_w['d'][5:7]))
 REN = {'PSV 2': 'Jong PSV', 'Feyenoord 2': 'Jong Feyenoord'}
 for m in M:
     for a_, b_ in REN.items():
@@ -1392,6 +1413,9 @@ _VELD = {'m': 'uitslag', 'b': 'uitslag', 'd': 'datum', 'h': 'thuis/uit', 'a': 't
          'rf': 'scheidsrechter', 'ht': 'ruststand', 'pv': 'penalty\'s'}
 _WB = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wedstrijd_bronnen.json'), encoding='utf-8'))
 _wb_gebruikt = set()
+for _w in (_OK.get('toevoegen', []) + _OK.get('corrigeren', [])):   # bronnen van oefen_kranten.json horen bij de wedstrijd (nieuwe datum)
+    if _w.get('bronnen'):
+        _WB.setdefault(_w.get('sleutel') or f"{_w.get('d') or _w['van'].split('|')[0]}|{_w.get('o') or _w['van'].split('|')[1]}", []).extend(_w['bronnen'])
 _AMLINK = {}
 for _w in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'amateur', 'wedstrijden.json'), encoding='utf-8'))['wedstrijden']:
     for _b in _w.get('bronnen', []):
@@ -1449,7 +1473,7 @@ for _m in _d['matches']:
         if _v.startswith('voetbalarchieven'): _voeg(*_BRNAAM['voetbalarchieven'], veld=_veld)
         if _v == 'oefen' and _k == 'm':   # oefenduels: src.b zegt waar de wedstrijd vandaan komt (site of WP)
             _ob = (_m.get('src') or {}).get('b', 'site')
-            _voeg(*_BRNAAM.get(_ob, _BRNAAM['site']), veld='uitslag')
+            if _ob != 'delpher': _voeg(*_BRNAAM.get(_ob, _BRNAAM['site']), veld='uitslag')   # 'delpher': bronnen via oefen_kranten.json
         if re.match(r'(kranten|krant|krantenverslag|Dagblad|Gazet|Krantenknipsel|Limburg)', _v):
             _voeg('Krantenverslagen (Delpher)', 'https://www.delpher.nl', veld=_veld)
         if _v.startswith('nl.wikipedia'): _voeg(*_BRNAAM['WP'], veld=_veld)

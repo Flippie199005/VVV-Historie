@@ -277,8 +277,8 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 
 - 1955-1956: 3 duels
 - 1956-1957: 9 duels
-- 1957-1958: 11 duels
-- 1958-1959: 10 duels
+- 1957-1958: 10 duels
+- 1958-1959: 8 duels
 - 1959-1960: 12 duels
 - 1960-1961: 3 duels
 - 1961-1962: 2 duels

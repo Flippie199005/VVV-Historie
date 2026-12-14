@@ -64,6 +64,27 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     bij 2-0 voor VVV gestaakt (datum nog onbekend; staat in de notitie);
   - nieuwe spelers: Delsing, Paes, Spreeuwenberg, Klarenbeek, Vallen, Ramaekers, Mansvelders.
 
+- **Profseizoenen 1955-56 t/m 1964-65: volledigheidscontrole (14-12-2026, opdracht Dave).** Alle officiële duels
+  zijn compleet: de competitiedelen kloppen met de stand van elk seizoen (34 of 30 duels), de beker- en
+  Intertoto-duels (1956-57 t/m 1965-66) met voetbalarchieven.nl en RSSSF (in 1955-56 en 1959-60 was er geen
+  beker). Voor de oefenduels zijn de Delpher-kranten doorzocht (Dagblad voor Noord-Limburg tot dec 1960, daarna De
+  nieuwe Limburger/Limburgsch dagblad, plus landelijke kranten). Nieuw in `pipeline/oefen_kranten.json`
+  (toegepast in `build_data.py`; geen nieuw veld in `data.json`, `DATAMODEL.md` bij `bronnenlijst` aangevuld):
+  - **1955-56:** Duisburger SpV – VVV 4-3 (10-5-1956, rust 2-0, 2.000 toeschouwers; 5 kranten).
+  - **1956-57:** Vitesse – VVV 4-0 (26-8-1956, rust 2-0, ca. 10.000; 2 kranten + aankondiging); het
+    **afgebroken competitieduel VVV – SC Enschede op 18-11-1956** (mist, gestaakt bij 1-3, 15.000 toeschouwers,
+    scheidsrechter Bronkhorst; 4 kranten) als type `X` (telt niet mee; het herspeelde duel van 26-12 staat al
+    als competitie); Marburg – VVV 1-1 (12-5-1957; 5 kranten).
+  - **1960-61:** VfB Wissen – VVV 3-2 (30-7-1960) en Sportfreunde Siegen – VVV 7-3 (31-7-1960); beide uit het ANP-bericht
+    in drie kranten + aankondiging van de tocht.
+  - **1962-63:** FC Bad Neuenahr – VVV 4-1 (4-8-1962, rust 1-1) en Rot-Weiss Essen – VVV 8-4 (12-8-1962, rust 4-1).
+  - **Datums/plaatsen rechtgezet** (clubarchief-datum afwijkend; krant is leidend, met `beoordeling` bij de bron):
+    Helmondia (30-6 → **29-6-1957**, in Venray, ca. 3.000), SV Blerick (14-8 → **9-8-1958**, in Blerick), combinatie
+    Venray–Wittenhorst (18-3 → **17-3-1959**, ruststand 1-3, ca. 1.000); Feyenoord 15-8-1957 werd in Nijmegen
+    (Goffert) gespeeld, datum klopt.
+  - 1957-58, 1958-59, 1959-60, 1961-62, 1963-64, 1964-65: geen ontbrekende duels gevonden. Selecties van deze
+    seizoenen zijn niet gewijzigd: de nieuwe duels hebben geen opstelling, dus geen nieuwe spelers.
+
 **Openstaand**
   - 1922-23, promotiecompetitie en oefenduels ingevoerd (10-12-2026): RFC Roermond–VVV 2-1
     (29-4), Alliance–VVV 0-3 (21-5, ongeldig verklaard omdat Mansfelders toen geschorst was; VVV
@@ -109,7 +130,32 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Jubilea, mijlpalen, weetjes, reeksen en minuten verhuizen van `site/index.html` naar de pipeline
   (verzoek 1).
 
+- **Profseizoenen 1955-65, nog uit te zoeken:**
+  - Patro Eisden – VVV 2-0 (oefenduel in België, 24-8-1960, rust 1-0): staat alleen in het Dagblad voor
+    Noord-Limburg van 25-8-1960; nog niet ingevoerd (tweede bron ontbreekt).
+  - VVV – Schaag/Grenzland-Auswahl (14-8-1955): alleen aangekondigd (Sp. VVV '03), uitslag niet gevonden.
+  - Vitesse – VVV (cup, 3e ronde 1961-62): voetbalarchieven.nl zegt 28-4-1962, onze data 29-4-1962 (zelfde
+    uitslag 1-2); derde bron nodig. Ronde-aanduidingen verschillen ook (Roda Sport 29-4-1961 "1e ronde" bij ons,
+    "2e ronde" bij voetbalarchieven.nl).
+  - Helmondia 29-6-1957: het krantenverslag breekt af bij 0-4; de eindstand 1-4 staat alleen in het clubarchief.
+  - De ANP-berichten (Wissen/Siegen, Marburg, Duisburg) zijn geen onafhankelijke verslagen; de aankondigingen
+    in het Dagblad voor Noord-Limburg zijn de tweede bron voor het bestaan van het duel.
+  - Doelpunten met minuut, opstellingen en scheidsrechters ontbreken bij vrijwel alle oefenduels 1955-65:
+    de kranten hebben ze alleen bij Vitesse 1956, Enschede 1956 en Venray 1959 (staan in de `note`).
+  - Voorbereiding 1957-58 t/m 1964-65 is met woordzoekacties gescand (trefwoorden als oefenwedstrijd/
+    vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
+
 **Klaar voor andere chat**
+- **D – afgebroken duel type `X`:** VVV – SC Enschede van 18-11-1956 (`c: "X"`, 1-3 bij staking, 15.000 toeschouwers)
+  staat nu in `data.json` en moet als "niet meegeteld" getoond worden (zoals `TYPENAME`). Graag controleren dat
+  het niet in seizoenstotalen of recordlijsten opduikt. Oefenduels met `plaats` (Venray, Nijmegen, Blerick)
+  hebben `h` 1 of 0 zoals het clubarchief, ook als het duel op neutraal terrein werd gespeeld; de plaats staat
+  in `plaats` en in de `note`.
+- **C – `bronnenlijst`:** oefenduels met `src.b = "delpher"` (nieuw, alleen `pipeline/oefen_kranten.json`) krijgen geen
+  clubarchief-bron; de afleiding staat in `build_data.py` bij de bronnenlijst.
+- **C – `node test.js`:** in een verse clone ontbreekt jsdom; `cd pipeline && npm i` is nodig vóór de test.
+- **C – `base_v1.xlsx`:** `build.py` schrijft het bestand elke keer opnieuw (alleen metadata verandert); dat vervuilt
+  de diff. Overweeg het bestand niet meer te laten wegschrijven als de inhoud gelijk is.
 - **C – nacompetitie 1987 en 1988 (12-12-2026):** `DATAMODEL.md` → `nacompetitie` noemt de seizoenen; 1986-87 en
   1987-88 (UEFA-nacompetitie, geen promotie) horen erbij. In `build_data.py` staat nog
   `'Nacompetitie Europees voetbal': 'E'` (overschreven door `match_fix.json`, kan `'P'` worden) en in `build.py`
