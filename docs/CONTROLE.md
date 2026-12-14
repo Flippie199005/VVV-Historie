@@ -30,8 +30,8 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Meerdere voorzitters in één seizoen | 15 |
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 2 |
-| Uitslag alleen uit het clubarchief | 56 |
-| Bronnen die afwijken van de site | 215 |
+| Uitslag alleen uit het clubarchief | 55 |
+| Bronnen die afwijken van de site | 220 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -269,50 +269,49 @@ Per kalenderjaar.
 - 1993: 1 duels
 - 2026: 1 duels
 
-## Uitslag alleen uit het clubarchief (56)
+## Uitslag alleen uit het clubarchief (55)
 
 Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvolger. Per seizoen het aantal duels waarvan de uitslag nog door geen andere bron is bevestigd.
 
-- 1955-1956: 3 duels
-- 1956-1957: 9 duels
-- 1957-1958: 10 duels
-- 1958-1959: 8 duels
-- 1959-1960: 12 duels
-- 1960-1961: 3 duels
-- 1961-1962: 2 duels
-- 1962-1963: 4 duels
-- 1963-1964: 8 duels
-- 1964-1965: 14 duels
-- 1965-1966: 10 duels
-- 1966-1967: 6 duels
-- 1967-1968: 6 duels
-- 1968-1969: 6 duels
-- 1969-1970: 16 duels
-- 1970-1971: 14 duels
-- 1971-1972: 7 duels
-- 1972-1973: 12 duels
-- 1973-1974: 23 duels
-- 1974-1975: 17 duels
-- 1975-1976: 12 duels
-- 1976-1977: 14 duels
-- 1977-1978: 15 duels
-- 1978-1979: 32 duels
-- 1979-1980: 23 duels
-- 1980-1981: 14 duels
-- 1981-1982: 21 duels
+- 1955-1956: 1 duels
+- 1956-1957: 3 duels
+- 1957-1958: 3 duels
+- 1959-1960: 3 duels
+- 1960-1961: 2 duels
+- 1961-1962: 1 duels
+- 1962-1963: 3 duels
+- 1963-1964: 2 duels
+- 1964-1965: 8 duels
+- 1965-1966: 5 duels
+- 1966-1967: 3 duels
+- 1967-1968: 3 duels
+- 1968-1969: 3 duels
+- 1969-1970: 13 duels
+- 1970-1971: 10 duels
+- 1971-1972: 5 duels
+- 1972-1973: 10 duels
+- 1973-1974: 18 duels
+- 1974-1975: 13 duels
+- 1975-1976: 7 duels
+- 1976-1977: 9 duels
+- 1977-1978: 11 duels
+- 1978-1979: 24 duels
+- 1979-1980: 17 duels
+- 1980-1981: 11 duels
+- 1981-1982: 16 duels
 - 1982-1983: 11 duels
-- 1983-1984: 28 duels
-- 1984-1985: 26 duels
-- 1985-1986: 29 duels
-- 1986-1987: 19 duels
-- 1987-1988: 12 duels
-- 1988-1989: 21 duels
-- 1989-1990: 23 duels
-- 1990-1991: 18 duels
-- 1991-1992: 19 duels
-- 1992-1993: 20 duels
-- 1993-1994: 21 duels
-- 1994-1995: 17 duels
+- 1983-1984: 19 duels
+- 1984-1985: 13 duels
+- 1985-1986: 14 duels
+- 1986-1987: 9 duels
+- 1987-1988: 3 duels
+- 1988-1989: 10 duels
+- 1989-1990: 19 duels
+- 1990-1991: 12 duels
+- 1991-1992: 18 duels
+- 1992-1993: 15 duels
+- 1993-1994: 6 duels
+- 1994-1995: 12 duels
 - 1995-1996: 13 duels
 - 1996-1997: 25 duels
 - 1997-1998: 17 duels
@@ -330,7 +329,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (215)
+## Bronnen die afwijken van de site (220)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -353,6 +352,7 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - De Graafschap - VVV: Wikipedia – VVV-Venlo in het seizoen 1954/55: 11.000 toeschouwers (site: 12.000); scheidsrechter Kiewiet (site: Keeweek (Winschoten))
 - FC Eindhoven - VVV: Wikipedia – VVV-Venlo in het seizoen 1954/55: 22.000 toeschouwers (site: 25.000)
 - VVV - FC Eindhoven: Wikipedia – VVV-Venlo in het seizoen 1954/55: doelpunt Akkermans in minuut 25 (site: 29); doelpunt Akkermans in minuut 20 (site: 84); 1.200 toeschouwers (site: 1.000)
+- Alkmaar '54 - VVV: Nieuwe provinciale Groninger courant 1958-06-16: noemt VVV als thuisploeg (VVV—Alkmaar 2-3) (site: uitduel)
 - VVV - Feyenoord: Jubileumboek 75 jaar V.V.V. '03 1978: fotobijschrift noemt 1960 ('Cor de Meulemeester kopt VVV naar 1-0 overwinning'); de wedstrijd was op 6 mei 1962
 - VVV - SC Veendam: Wikipedia – Eerste divisie 1962/63/Wedstrijden: 4.000 toeschouwers (site: 4.500)
 - SC Heerenveen - VVV: Wikipedia – Tweede divisie 1966/67/Wedstrijden: doelpunt Hans Sleven in minuut 20 (site: 22)
@@ -472,14 +472,18 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - De Graafschap - VVV: Wikipedia – Eerste divisie 1983/84 (nacompetitie)/Wedstrijden: 5.000 toeschouwers (site: 6.000)
 - VVV - NEC: Wikipedia – Eerste divisie 1983/84 (nacompetitie)/Wedstrijden: doelpunt Remy Reijnierse in minuut 69 (site: 71)
 - NEC - VVV: Wikipedia – Eerste divisie 1983/84 (nacompetitie)/Wedstrijden: 4.000 toeschouwers (site: 3.000)
+- VVV - PSV: De Volkskrant 1987-02-09: noemt PSV als thuisploeg (PSV - VVV 1-0) (site: thuisduel VVV)
 - PEC Zwolle - VVV: Wikipedia – Eredivisie 1986/87/Wedstrijden: 3.800 toeschouwers (site: 3.400)
 - FC Twente - VVV: Limburgsch Dagblad 1987-06-29: wissel Coort–De Krijger in de 55e minuut (site: 62e)
 - FC Twente - VVV: Algemeen Dagblad 1987-06-29: 0-1 en 1-1 in de 48e en 60e minuut (site: 49e en 61e); wissel Coort–De Krijger in de 58e minuut (site: 62e)
+- FK. Slavia Sofia - VVV: Limburgsch Dagblad 1988-08-01: noemt VVV als thuisploeg (VVV-Slavia Sofia 2-4) (site: uitduel)
 - PEC Zwolle - VVV: Wikipedia – Eerste divisie 1989/90/Wedstrijden: 2.000 toeschouwers (site: 1.600)
+- Berchem Sport - VVV: NRC Handelsblad 1989-10-30: speelde in Venlo (VVV - Berchem Sport 3-1) (site: uitduel)
 - VVV - PEC Zwolle: Wikipedia – Eerste divisie 1989/90/Wedstrijden: 3.219 toeschouwers (site: 2.500)
 - PEC Zwolle - VVV: Wikipedia – Eerste divisie 1990/91/Wedstrijden: 2.750 toeschouwers (site: 1.500)
 - VVV - PEC Zwolle: Wikipedia – Eerste divisie 1990/91/Wedstrijden: 1.600 toeschouwers (site: 1.500)
 - FC Dordrecht - VVV: Wikipedia – Eerste divisie 1990/91 (nacompetitie)/Wedstrijden: doelpunt Maurice Graef in minuut 70 (site: 68); 3.500 toeschouwers (site: 2.600)
+- VVV - Fortuna Sittard: Limburgsch Dagblad 1992-07-27: noemt Fortuna Sittard als thuisploeg (Fortuna Sittard-VVV 6-1, Limburg Cup) (site: thuisduel VVV)
 - VVV - Feyenoord: Wikipedia – Eredivisie 1993/94/Wedstrijden: doelpunt Mike Obiku in minuut 62 (site: 67)
 - NEC - VVV: Wikipedia – Eerste divisie 1993/94 (nacompetitie)/Wedstrijden: doelpunt Hans Vincent in minuut 58 (site: 61)
 - Excelsior - VVV: Wikipedia – Eerste divisie 1994/95 (nacompetitie)/Wedstrijden: 2.500 toeschouwers (site: 1.200)

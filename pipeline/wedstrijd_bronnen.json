@@ -3117,5 +3117,2900 @@
     "4-3 van Carelsz (site: Van der Horst)"
    ]
   }
+ ],
+ "1955-08-21|Union Krefeld": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1955-08-22",
+   "delpher": "ddd:011027595:mpeg21:a0065",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Gazet van Limburg",
+   "datum": "1955-08-23",
+   "delpher": "MMCC01:047992045:mpeg21:a00060",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1956-08-15|Wacker Wien": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1956-08-16",
+   "delpher": "MMCC01:048039039:mpeg21:a00111",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1956-08-16",
+   "delpher": "ddd:010614484:mpeg21:a0158",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1956-06-27|Zagreb": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1956-06-28",
+   "delpher": "MMCC01:048038049:mpeg21:a00128",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1956-06-28",
+   "delpher": "ABCDDD:010842852:mpeg21:a0195",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1956-10-12|SV Blerick": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1956-10-13",
+   "delpher": "MMCC02:211176012:mpeg21:a00043",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1957-05-03|Blackburn Rovers": [
+  {
+   "naam": "Het Parool",
+   "datum": "1957-05-04",
+   "delpher": "ABCDDD:010831488:mpeg21:a0267",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Provinciale Noord-Brabantsche courant Het huisgezin",
+   "datum": "1957-05-04",
+   "delpher": "MMUBTB04:210880004:mpeg21:a00139",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1957-05-25|Bahia": [
+  {
+   "naam": "De Maasbode",
+   "datum": "1957-05-27",
+   "delpher": "MMKB15:000575047:mpeg21:a00047",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1957-05-27",
+   "delpher": "MMCC01:048044023:mpeg21:a00064",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1957-05-30|Derby County": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1957-05-31",
+   "delpher": "MMCC01:048044026:mpeg21:a00155",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1957-05-18|Bahia": [
+  {
+   "naam": "Overijsselsch dagblad",
+   "datum": "1957-05-20",
+   "delpher": "MMKB23:001293037:mpeg21:a00075",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Provinciale Drentsche en Asser courant",
+   "datum": "1957-05-20",
+   "delpher": "MMKB23:001577117:mpeg21:a00040",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1957-08-18|Leeuwarden": [
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1957-08-19",
+   "delpher": "ddd:010614791:mpeg21:a0054",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1957-08-19",
+   "delpher": "MMCC01:048045042:mpeg21:a00061",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1957-08-03|Ajax": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1957-08-05",
+   "delpher": "MMKB23:001918030:mpeg21:a00075",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1958-01-26|Willem II": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1958-01-27",
+   "delpher": "MMCC01:048048022:mpeg21:a00088",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1958-01-27",
+   "delpher": "MMKB19:000354022:mpeg21:a00122",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1958-03-02|Bayer Leverkusen": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1958-03-03",
+   "delpher": "ABCDDD:010876922:mpeg21:a0158",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Waarheid",
+   "datum": "1958-03-03",
+   "delpher": "ddd:010370721:mpeg21:a0061",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1958-05-04|Fortuna Düsseldorf": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1958-05-05",
+   "delpher": "MMCC01:048050004:mpeg21:a00064",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1958-05-05",
+   "delpher": "MMCC02:211182029:mpeg21:a00039",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1957-12-29|1. FC Köln": [
+  {
+   "naam": "Eindhovensch dagblad",
+   "datum": "1957-12-30",
+   "delpher": "MMRHCE02:163626075:mpeg21:a00053",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1957-12-30",
+   "delpher": "MMKB23:001916075:mpeg21:a00055",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1958-08-17|THOR Waterschei": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1958-08-19",
+   "delpher": "MMCC01:048051042:mpeg21:a00071",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1959-02-15|SC Irene": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1959-02-16",
+   "delpher": "MMCC01:048054039:mpeg21:a00072",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1958-09-27|Roda Sport": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1958-09-29",
+   "delpher": "MMCC01:048052025:mpeg21:a00060",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Zuid-Limburger",
+   "datum": "1958-09-29",
+   "delpher": "MMCC02:211225112:mpeg21:a00033",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1959-06-14|Limburgse amateurs": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1959-06-15",
+   "delpher": "MMCC02:211186063:mpeg21:a00055",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1959-06-13|Borussia Mönchengladbach": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1959-06-15",
+   "delpher": "MMCC02:211186063:mpeg21:a00057",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Emmer Courant",
+   "datum": "1959-06-15",
+   "delpher": "MMGEM01:163360062:mpeg21:a00075",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1959-08-04|Wormatia Worms": [
+  {
+   "naam": "Provinciale Drentsche en Asser courant",
+   "datum": "1959-08-05",
+   "delpher": "MMKB23:001574031:mpeg21:a00112",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Eindhovensch dagblad",
+   "datum": "1959-08-05",
+   "delpher": "MMRHCE02:163633031:mpeg21:a00083",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1959-05-14|Viktoria Berlijn": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1959-05-15",
+   "delpher": "MMCC01:048056012:mpeg21:a00034",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1959-08-09|Wormatia Worms": [
+  {
+   "naam": "Arnhemsche Courant",
+   "datum": "1959-08-10",
+   "delpher": "MMKB19:000320008:mpeg21:a00073",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Friese Koerier",
+   "datum": "1959-08-10",
+   "delpher": "ddd:010688199:mpeg21:a0076",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1959-06-20|Sittardia": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1959-06-22",
+   "delpher": "MMKB23:001925069:mpeg21:a00066",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1959-06-22",
+   "delpher": "MMCC02:211186069:mpeg21:a00047",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1959-08-08|Kreis Koblenz": [
+  {
+   "naam": "Nieuwe Tilburgsche Courant",
+   "datum": "1959-08-10",
+   "delpher": "MMKB19:000273035:mpeg21:a00094",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1959-08-10",
+   "delpher": "MMSARO02:164906035:mpeg21:a00068",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1959-08-15|1. FC Köln": [
+  {
+   "naam": "Zutphens dagblad",
+   "datum": "1959-08-17",
+   "delpher": "MMRAZ03:179324041:mpeg21:a00022",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Deventer dagblad",
+   "datum": "1959-08-17",
+   "delpher": "MMHCO02:163931041:mpeg21:a00083",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1960-06-06|Cruzeiro": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1960-06-07",
+   "delpher": "MMCC01:048062029:mpeg21:a00048",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1960-08-06|Kreis Elftal Moers": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1960-08-08",
+   "delpher": "MMCC01:048063033:mpeg21:a00048",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1962-08-18|FC Wageningen": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1962-08-20",
+   "delpher": "MMCC01:048081031:mpeg21:a00064",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1962-08-20",
+   "delpher": "ddd:011027824:mpeg21:a0173",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1963-08-10|Wilhelmina '08": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1963-08-12",
+   "delpher": "MMCC01:048091015:mpeg21:a00047",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1963-08-15|SV Blerick": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1963-08-16",
+   "delpher": "ddd:010525935:mpeg21:a0154",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1963-08-18|DOS": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1963-08-19",
+   "delpher": "MMCC01:048091020:mpeg21:a00051",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Nieuwe Tilburgsche Courant",
+   "datum": "1963-08-19",
+   "delpher": "MMKB19:002063042:mpeg21:a00104",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1960-04-05|Blackburn Rovers": [
+  {
+   "naam": "Provinciale Overijsselsche en Zwolsche courant",
+   "datum": "1960-04-06",
+   "delpher": "MMHCO02:163886005:mpeg21:a00045",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Ons Noorden",
+   "datum": "1960-04-07",
+   "delpher": "MMRHCG04:235400083:mpeg21:a00126",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1964-02-08|SV Blerick": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1964-02-10",
+   "delpher": "MMCC01:048096034:mpeg21:a00081",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1964-02-10",
+   "delpher": "ddd:010525983:mpeg21:a0145",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1964-03-08|MVV Maastricht": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1964-03-09",
+   "delpher": "MMCC01:048097024:mpeg21:a00048",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1964-03-09",
+   "delpher": "ddd:010526007:mpeg21:a0120",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1964-08-02|KFC": [
+  {
+   "naam": "De Gooi- en Eemlander",
+   "datum": "1964-08-03",
+   "delpher": "MMGAGM01:234862029:mpeg21:a00052",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1964-08-03",
+   "delpher": "MMCC01:048103002:mpeg21:a00043",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1964-08-05|Kaldenkirchen I": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1964-08-06",
+   "delpher": "MMCC01:048103005:mpeg21:a00065",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1964-08-15|Limburgia": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1964-08-17",
+   "delpher": "ddd:010525866:mpeg21:a0153",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1964-08-17",
+   "delpher": "MMCC01:048103013:mpeg21:a00065",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1964-08-16|Limburgia": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1964-08-17",
+   "delpher": "MMCC01:048103013:mpeg21:a00059",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1965-05-23|FC Neuss 2": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1965-05-24",
+   "delpher": "MMCC01:048112019:mpeg21:a00055",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1965-05-24",
+   "delpher": "ddd:010526325:mpeg21:a0165",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1965-07-24|Roda JC Kerkrade": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1965-07-26",
+   "delpher": "ddd:010526478:mpeg21:a0216",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1965-08-15|Helmond Sport": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1965-08-16",
+   "delpher": "MMCC01:048115013:mpeg21:a00059",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Waarheid",
+   "datum": "1965-08-16",
+   "delpher": "ddd:010373000:mpeg21:a0071",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1965-08-15|Montagnards": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1965-08-16",
+   "delpher": "MMCC01:048115013:mpeg21:a00058",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1965-10-16|Heer": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1965-10-18",
+   "delpher": "MMCC01:048117015:mpeg21:a00068",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1965-11-13|Tiglieja": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1965-11-16",
+   "delpher": "MMCC01:048118013:mpeg21:a00219",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1966-07-24|Vitesse": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1966-07-25",
+   "delpher": "MMCC01:048126021:mpeg21:a00074",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1966-07-31|FC Den Bosch": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1966-08-01",
+   "delpher": "MMCC01:048127001:mpeg21:a00064",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1966-11-03|RFC": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1966-11-04",
+   "delpher": "MMCC01:048130003:mpeg21:a00155",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1960-04-06|Blackpool": [
+  {
+   "naam": "Nijmeegsch Dagblad",
+   "datum": "1960-04-07",
+   "delpher": "MMRANM03:048420006:mpeg21:a00169",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Zuiden",
+   "datum": "1960-04-07",
+   "delpher": "MMKB19:000647006:mpeg21:a00099",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1967-07-29|PSV": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1967-07-31",
+   "delpher": "MMCC01:048137026:mpeg21:a00112",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1967-07-31",
+   "delpher": "ddd:010538620:mpeg21:a0228",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1967-08-06|MVV Maastricht": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1967-08-07",
+   "delpher": "ddd:010538626:mpeg21:a0200",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Waarheid",
+   "datum": "1967-08-07",
+   "delpher": "ddd:010373914:mpeg21:a0083",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1967-08-08|Roda JC Kerkrade": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1967-08-09",
+   "delpher": "MMCC01:048138008:mpeg21:a00143",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1963-12-12|Fortuna '54": [
+  {
+   "naam": "Nieuwe Tilburgsche Courant",
+   "datum": "1963-12-13",
+   "delpher": "MMKB19:002060063:mpeg21:a00159",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1968-08-11|FC Eindhoven": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1968-08-12",
+   "delpher": "MMCC01:048150010:mpeg21:a00061",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1968-08-12",
+   "delpher": "ddd:010538887:mpeg21:a0173",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1969-07-27|Fortuna Sittard": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1969-07-28",
+   "delpher": "MMCC01:048161024:mpeg21:a00097",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1969-08-10|Helmond Sport": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1969-08-11",
+   "delpher": "ddd:010539957:mpeg21:a0137",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1969-08-21|Egchel": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1969-08-22",
+   "delpher": "MMCC01:048162019:mpeg21:a00167",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1970-08-02|Caesar": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1970-08-03",
+   "delpher": "MMCC01:048174002:mpeg21:a00105",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1970-08-06|Belfeldia": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1970-08-07",
+   "delpher": "MMCC01:048174006:mpeg21:a00164",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1970-11-08|Schijndel": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1970-11-10",
+   "delpher": "MMCC01:048177008:mpeg21:a00190",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1971-04-04|Helmond Sport": [
+  {
+   "naam": "De Tijd",
+   "datum": "1971-04-05",
+   "delpher": "ddd:011235792:mpeg21:a0168",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "NRC Handelsblad",
+   "datum": "1971-04-05",
+   "delpher": "KBNRC01:000033367:mpeg21:a0167",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1971-08-05|Almania": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1971-08-06",
+   "delpher": "ddd:010555966:mpeg21:a0242",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1968-07-28|FC Wageningen": [
+  {
+   "naam": "De Waarheid",
+   "datum": "1968-07-29",
+   "delpher": "ddd:010373751:mpeg21:a0079",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1968-07-29",
+   "delpher": "ddd:011015347:mpeg21:a0178",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1972-07-30|RVC": [
+  {
+   "naam": "Trouw",
+   "datum": "1972-07-31",
+   "delpher": "ABCDDD:010824579:mpeg21:a0170",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1972-04-30|MSV Duisburg": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1972-05-01",
+   "delpher": "ddd:010555709:mpeg21:a0226",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1973-07-25|Roda JC Kerkrade": [
+  {
+   "naam": "De Tijd",
+   "datum": "1973-07-26",
+   "delpher": "ddd:011236498:mpeg21:a0101",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1973-07-26",
+   "delpher": "ddd:010560984:mpeg21:a0259",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1973-07-27|Caesar": [
+  {
+   "naam": "De Telegraaf",
+   "datum": "1973-07-28",
+   "delpher": "ddd:011197460:mpeg21:a0473",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Tubantia",
+   "datum": "1973-07-28",
+   "delpher": "KBPERS01:003424024:mpeg21:a00161",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1973-08-01|FC Utrecht": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1973-08-01",
+   "delpher": "ddd:011016695:mpeg21:a0249",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Trouw",
+   "datum": "1973-08-01",
+   "delpher": "ABCDDD:010825506:mpeg21:a0184",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1973-08-05|Cercle Brugge": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1973-08-06",
+   "delpher": "ddd:010561013:mpeg21:a0184",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Waarheid",
+   "datum": "1973-08-06",
+   "delpher": "ddd:010375309:mpeg21:a0052",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1973-08-08|SC Irene": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1973-08-09",
+   "delpher": "ddd:010561016:mpeg21:a0263",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1974-07-30|FC Utrecht": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1974-07-31",
+   "delpher": "KBPERS01:002985027:mpeg21:a00158",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1974-08-11|Go Ahead Eagles": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1974-08-12",
+   "delpher": "ddd:010560813:mpeg21:a0155",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1975-05-06|Duits Militair Elftal": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1975-05-07",
+   "delpher": "ddd:010560607:mpeg21:a0292",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1975-07-27|ADO Den Haag": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1975-07-28",
+   "delpher": "ddd:010560344:mpeg21:a0133",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Waarheid",
+   "datum": "1975-07-28",
+   "delpher": "ddd:010375607:mpeg21:a0072",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1975-08-03|Roda JC Kerkrade": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1975-08-04",
+   "delpher": "ddd:010560306:mpeg21:a0165",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1976-12-29|Swift": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1976-12-30",
+   "delpher": "ddd:010563605:mpeg21:a0250",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1977-03-27|Lierse SK": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1977-03-28",
+   "delpher": "KBPERS01:002933024:mpeg21:a00168",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1977-08-06|Panningen": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1977-08-08",
+   "delpher": "ABCDDD:010881630:mpeg21:a0084",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1978-07-26|SVN": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1978-07-27",
+   "delpher": "ddd:010563220:mpeg21:a0294",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1978-08-10|Tottenham Hotspur": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1978-08-11",
+   "delpher": "ddd:011018237:mpeg21:a0311",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1972-08-09|SC Irene": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1972-08-10",
+   "delpher": "ddd:010556148:mpeg21:a0282",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1978-08-13|Paris Saint-Germain": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1978-08-14",
+   "delpher": "ABCDDD:010882243:mpeg21:a0102",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1979-07-20|Ingolstadt": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1979-07-23",
+   "delpher": "ddd:011018773:mpeg21:a0245",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1979-09-27|Chicago Sting": [
+  {
+   "naam": "Het Parool",
+   "datum": "1979-09-28",
+   "delpher": "ABCDDD:010847601:mpeg21:a0352",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1979-09-28",
+   "delpher": "ddd:011018855:mpeg21:a0394",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1980-02-16|EHC": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1980-02-18",
+   "delpher": "ddd:010570589:mpeg21:a0165",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1980-08-05|Veritas": [
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1980-08-06",
+   "delpher": "ddd:010621472:mpeg21:a0219",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1980-08-07",
+   "delpher": "ABCDDD:010879946:mpeg21:a0185",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1981-03-21|RFC": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1981-03-23",
+   "delpher": "ddd:010570903:mpeg21:a0272",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1981-04-28|MVV Maastricht": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1981-04-29",
+   "delpher": "ddd:010570957:mpeg21:a0346",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1981-07-26|Haarlem": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1981-07-27",
+   "delpher": "ddd:010570345:mpeg21:a0161",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1981-08-02|AZ": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1981-08-03",
+   "delpher": "ddd:010570298:mpeg21:a0171",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1981-08-08|KV Mechelen": [
+  {
+   "naam": "De Waarheid",
+   "datum": "1981-08-10",
+   "delpher": "ddd:010377613:mpeg21:a0112",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1982-01-03|Feyenoord": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1982-01-04",
+   "delpher": "KBPERS01:002996002:mpeg21:a00171",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1983-07-16|Roggel": [
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1983-07-18",
+   "delpher": "ddd:010961430:mpeg21:a0238",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1983-07-26|Ajax": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1983-07-27",
+   "delpher": "ddd:010646791:mpeg21:a0275",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Trouw",
+   "datum": "1983-07-27",
+   "delpher": "ABCDDD:010820727:mpeg21:a0158",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1983-07-30|EHC": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1983-08-01",
+   "delpher": "ddd:010593767:mpeg21:a0213",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1983-08-01",
+   "delpher": "ddd:010622381:mpeg21:a0205",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1983-08-04|Roda JC Kerkrade": [
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1983-08-05",
+   "delpher": "ddd:010622385:mpeg21:a0214",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1983-08-06|Fortuna Sittard": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1983-08-08",
+   "delpher": "ddd:010593772:mpeg21:a0161",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1983-08-08",
+   "delpher": "ddd:010622387:mpeg21:a0271",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1983-08-11|MVV Maastricht": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1983-08-12",
+   "delpher": "ddd:010593776:mpeg21:a0337",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1979-08-08|VOS": [
+  {
+   "naam": "De Waarheid",
+   "datum": "1979-08-10",
+   "delpher": "ddd:010377535:mpeg21:a0112",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1984-07-22|Grashoek": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1984-07-23",
+   "delpher": "KBPERS01:003021019:mpeg21:a00118",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1984-07-23",
+   "delpher": "ABCDDD:010967117:mpeg21:a0160",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1984-07-31|Roda JC Kerkrade": [
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1984-08-01",
+   "delpher": "ddd:010565491:mpeg21:a0199",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1984-08-02|Feyenoord": [
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1984-08-03",
+   "delpher": "ddd:010961784:mpeg21:a0275",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1984-08-03",
+   "delpher": "ABCDDD:010832829:mpeg21:a0237",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1984-08-08|MVV Maastricht": [
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1984-08-09",
+   "delpher": "ddd:010565498:mpeg21:a0308",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1984-08-11|Ajax": [
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1984-08-13",
+   "delpher": "ddd:010565501:mpeg21:a0236",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1984-08-13",
+   "delpher": "ABCDDD:010832837:mpeg21:a0226",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1984-08-12|Fortuna Sittard": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1984-08-13",
+   "delpher": "KBPERS01:003015011:mpeg21:a00090",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1985-01-20|Sparta (Sevenum)": [
+  {
+   "naam": "Trouw",
+   "datum": "1985-01-21",
+   "delpher": "ABCDDD:010821537:mpeg21:a0171",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1985-01-21",
+   "delpher": "ABCDDD:010831373:mpeg21:a0268",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1985-01-26|MVV Maastricht": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1985-01-28",
+   "delpher": "ddd:010593511:mpeg21:a0182",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1984-07-20|Roggel": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1984-07-21",
+   "delpher": "ddd:010593260:mpeg21:a0467",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1985-02-23|Roda JC Kerkrade": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1985-02-25",
+   "delpher": "KBPERS01:003026023:mpeg21:a00187",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Trouw",
+   "datum": "1985-02-25",
+   "delpher": "ABCDDD:010820090:mpeg21:a0174",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1985-07-30|Limburgia": [
+  {
+   "naam": "De Telegraaf",
+   "datum": "1985-07-31",
+   "delpher": "ddd:011206954:mpeg21:a0296",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Trouw",
+   "datum": "1985-08-01",
+   "delpher": "ABCDDD:010820480:mpeg21:a0207",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1985-08-04|Inter Bratislava": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1985-08-05",
+   "delpher": "ddd:010593810:mpeg21:a0156",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1985-08-05",
+   "delpher": "ddd:010565801:mpeg21:a0219",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1985-08-07|Fortuna Sittard": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1985-08-08",
+   "delpher": "ddd:010593813:mpeg21:a0269",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1985-08-08",
+   "delpher": "KBPERS01:003025007:mpeg21:a00267",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1985-08-11|MVV Maastricht": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1985-08-12",
+   "delpher": "ddd:010593816:mpeg21:a0154",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1985-08-12",
+   "delpher": "ddd:011011421:mpeg21:a0231",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1985-02-20|Nederlands Elftal": [
+  {
+   "naam": "Trouw",
+   "datum": "1985-02-21",
+   "delpher": "ABCDDD:010820087:mpeg21:a0294",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-01-22|Viktoria Goch": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1986-01-23",
+   "delpher": "ddd:010610868:mpeg21:a0357",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1986-01-23",
+   "delpher": "ddd:011207102:mpeg21:a0303",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-01-12|Excelsior (4e kl. am.)": [
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1986-01-13",
+   "delpher": "ddd:010565936:mpeg21:a0229",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-02-15|Vitesse": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1986-02-17",
+   "delpher": "KBPERS01:003041014:mpeg21:a00087",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1986-02-17",
+   "delpher": "ABCDDD:010831673:mpeg21:a0181",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-02-18|RKC Waalwijk": [
+  {
+   "naam": "Het Parool",
+   "datum": "1986-02-19",
+   "delpher": "ABCDDD:010831675:mpeg21:a0213",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-02-23|De Graafschap": [
+  {
+   "naam": "Het Parool",
+   "datum": "1986-02-24",
+   "delpher": "ABCDDD:010831679:mpeg21:a0217",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "NRC Handelsblad",
+   "datum": "1986-02-24",
+   "delpher": "KBNRC01:000029413:mpeg21:a0082",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-03-01|De Treffers": [
+  {
+   "naam": "Het Parool",
+   "datum": "1986-03-03",
+   "delpher": "ABCDDD:010832419:mpeg21:a0213",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1986-03-03",
+   "delpher": "ABCDDD:010878768:mpeg21:a0183",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-02-06|Roda JC Kerkrade": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1986-02-07",
+   "delpher": "ABCDDD:010878792:mpeg21:a0215",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-07-19|Roggel": [
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1986-07-21",
+   "delpher": "ddd:010948854:mpeg21:a0261",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1986-07-21",
+   "delpher": "ddd:011207252:mpeg21:a0267",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-07-20|Volharding": [
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1986-07-21",
+   "delpher": "ddd:010566094:mpeg21:a0202",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1986-07-21",
+   "delpher": "ABCDDD:010831802:mpeg21:a0168",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-07-29|Vroomshoopse Boys": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1986-07-30",
+   "delpher": "ABCDDD:010878662:mpeg21:a0123",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "NRC Handelsblad",
+   "datum": "1986-07-30",
+   "delpher": "KBNRC01:000028825:mpeg21:a0086",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-08-05|Anderlecht": [
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1986-08-06",
+   "delpher": "ddd:010566108:mpeg21:a0210",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1986-08-06",
+   "delpher": "ABCDDD:010832523:mpeg21:a0224",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-08-08|Fortuna Sittard": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1986-08-09",
+   "delpher": "ddd:010611058:mpeg21:a0414",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-08-12|Nuenen": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1986-08-13",
+   "delpher": "ABCDDD:010879236:mpeg21:a0161",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1986-08-13",
+   "delpher": "KBPERS01:003057011:mpeg21:a00089",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1987-02-01|MVV Maastricht": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1987-02-02",
+   "delpher": "ddd:010611180:mpeg21:a0206",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1987-02-02",
+   "delpher": "ABCDDD:010829772:mpeg21:a0153",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1987-07-20|Roggel": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1987-07-21",
+   "delpher": "KBPERS01:003058018:mpeg21:a00080",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1987-07-23|Wilhelmina '08": [
+  {
+   "naam": "NRC Handelsblad",
+   "datum": "1987-07-24",
+   "delpher": "KBNRC01:000028767:mpeg21:a0083",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1987-07-26|Rheydter SV": [
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1987-07-27",
+   "delpher": "ddd:010962470:mpeg21:a0266",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1987-07-27",
+   "delpher": "ABCDDD:010856736:mpeg21:a0115",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1987-07-28|SC Heerenveen": [
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1987-07-29",
+   "delpher": "ddd:010566408:mpeg21:a0248",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1987-07-29",
+   "delpher": "ABCDDD:010856738:mpeg21:a0110",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-08-10|Roda JC Kerkrade": [
+  {
+   "naam": "Het Parool",
+   "datum": "1986-08-11",
+   "delpher": "ABCDDD:010832527:mpeg21:a0216",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1987-08-11|ODC": [
+  {
+   "naam": "Het Parool",
+   "datum": "1987-08-12",
+   "delpher": "ABCDDD:010830239:mpeg21:a0213",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1987-08-12",
+   "delpher": "ddd:010611623:mpeg21:a0237",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1988-01-10|Beerschot": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1988-01-11",
+   "delpher": "ddd:010611492:mpeg21:a0229",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1988-01-11",
+   "delpher": "KBDDD02:000199852:mpeg21:a0235",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1988-07-17|SV Lottum": [
+  {
+   "naam": "De Telegraaf",
+   "datum": "1988-07-18",
+   "delpher": "KBDDD02:000199800:mpeg21:a0202",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1988-07-18",
+   "delpher": "ABCDDD:010832685:mpeg21:a0193",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1988-07-23|Wilhelmina '08": [
+  {
+   "naam": "Het Parool",
+   "datum": "1988-07-25",
+   "delpher": "ABCDDD:010832691:mpeg21:a0260",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1988-07-24|Volharding": [
+  {
+   "naam": "Het Parool",
+   "datum": "1988-07-25",
+   "delpher": "ABCDDD:010832691:mpeg21:a0260",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1988-07-25",
+   "delpher": "KBDDD02:000199809:mpeg21:a0225",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1988-07-27|Geldrop": [
+  {
+   "naam": "Het Parool",
+   "datum": "1988-07-28",
+   "delpher": "ABCDDD:010832694:mpeg21:a0179",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1988-07-28",
+   "delpher": "ABCDDD:010856583:mpeg21:a0160",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1988-08-03|SVV": [
+  {
+   "naam": "Trouw",
+   "datum": "1988-08-04",
+   "delpher": "ABCDDD:010826716:mpeg21:a0181",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1988-08-13|Athletic de Bilbao": [
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1988-08-15",
+   "delpher": "ddd:010962867:mpeg21:a0181",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1988-08-15",
+   "delpher": "ddd:010566729:mpeg21:a0158",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1989-01-08|Waregem": [
+  {
+   "naam": "Het Parool",
+   "datum": "1989-01-09",
+   "delpher": "ABCDDD:010832962:mpeg21:a0263",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1989-01-09",
+   "delpher": "ddd:010963166:mpeg21:a0231",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1989-08-01|FC Twente": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1989-08-02",
+   "delpher": "ddd:010624275:mpeg21:a0271",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1989-08-02",
+   "delpher": "ddd:011018490:mpeg21:a0289",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1990-08-04|KFC Turnhout": [
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1990-08-06",
+   "delpher": "ddd:010567334:mpeg21:a0268",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1990-08-06",
+   "delpher": "ddd:011019406:mpeg21:a0216",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1991-01-22|SVN": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1991-01-23",
+   "delpher": "ABCDDD:010867450:mpeg21:a0160",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1991-02-09|TOP Oss": [
+  {
+   "naam": "Het Parool",
+   "datum": "1991-02-11",
+   "delpher": "ABCDDD:010833401:mpeg21:a0339",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1991-02-11",
+   "delpher": "ddd:011019552:mpeg21:a0205",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1991-02-26|Fortuna Sittard": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1991-02-27",
+   "delpher": "ddd:010623918:mpeg21:a0343",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1987-08-01|FC Utrecht": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1987-08-03",
+   "delpher": "ddd:010611615:mpeg21:a0175",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1991-12-29|Sint Niklaas SK": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1991-12-30",
+   "delpher": "KBPERS01:003099023:mpeg21:a00093",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1992-07-21|Reuver": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1992-07-22",
+   "delpher": "ddd:010637466:mpeg21:a0315",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1992-08-01|Besiktas": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1992-08-03",
+   "delpher": "ddd:011020009:mpeg21:a0301",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1992-08-03",
+   "delpher": "KBPERS01:003106002:mpeg21:a00149",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1993-07-13|Reuver": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1993-07-14",
+   "delpher": "ddd:011020310:mpeg21:a0321",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1993-07-14",
+   "delpher": "ABCDDD:010842436:mpeg21:a0185",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1993-07-17|FC Den Bosch": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1993-07-19",
+   "delpher": "ddd:011020314:mpeg21:a0191",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1993-07-19",
+   "delpher": "KBPERS01:003116016:mpeg21:a00155",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1993-07-18|FC Dordrecht": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1993-07-19",
+   "delpher": "ddd:011020314:mpeg21:a0191",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1993-07-19",
+   "delpher": "KBPERS01:003116016:mpeg21:a00155",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1993-07-21|Neeroeteren": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1993-07-22",
+   "delpher": "ddd:011020317:mpeg21:a0292",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1993-07-22",
+   "delpher": "ABCDDD:010866421:mpeg21:a0142",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1993-07-24|Lokomotiv Plovdiv": [
+  {
+   "naam": "De Telegraaf",
+   "datum": "1993-07-26",
+   "delpher": "ddd:010691670:mpeg21:a0362",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1993-07-26",
+   "delpher": "ddd:011020320:mpeg21:a0247",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1993-07-28|TOP Oss": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1993-07-29",
+   "delpher": "KBPERS01:003116025:mpeg21:a00167",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1993-07-31|Sporting Lissabon": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1993-08-02",
+   "delpher": "ddd:010637606:mpeg21:a0175",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1993-08-01|Wilhelmina '08": [
+  {
+   "naam": "Het Parool",
+   "datum": "1993-08-02",
+   "delpher": "ABCDDD:010842399:mpeg21:a0154",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "NRC Handelsblad",
+   "datum": "1993-08-02",
+   "delpher": "KBNRC01:000030985:mpeg21:a0134",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1993-08-03|FC Eindhoven": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1993-08-04",
+   "delpher": "ddd:010637607:mpeg21:a0218",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1993-08-04",
+   "delpher": "ABCDDD:010842401:mpeg21:a0188",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1993-08-08|Patro Eisden": [
+  {
+   "naam": "NRC Handelsblad",
+   "datum": "1993-08-09",
+   "delpher": "KBNRC01:000030991:mpeg21:a0135",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1993-08-10|SSS '18": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1993-08-11",
+   "delpher": "ddd:010637613:mpeg21:a0242",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1993-08-11",
+   "delpher": "ABCDDD:010842407:mpeg21:a0188",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1994-01-08|MVV Maastricht": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1994-01-10",
+   "delpher": "ddd:010637689:mpeg21:a0191",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1994-01-11|RBC Roosendaal": [
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1994-01-12",
+   "delpher": "ddd:010623135:mpeg21:a0310",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1994-01-12",
+   "delpher": "ddd:011020461:mpeg21:a0266",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1994-07-26|TOP Oss": [
+  {
+   "naam": "Het Parool",
+   "datum": "1994-07-27",
+   "delpher": "ABCDDD:010841853:mpeg21:a0174",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1994-08-02|Botev Plodviv": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1994-08-03",
+   "delpher": "KBPERS01:003246003:mpeg21:a00156",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1994-08-03",
+   "delpher": "ddd:010692059:mpeg21:a0521",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1994-08-10|MVV Maastricht": [
+  {
+   "naam": "Het Parool",
+   "datum": "1994-08-11",
+   "delpher": "ABCDDD:010842244:mpeg21:a0139",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1994-08-12|Roda JC Kerkrade": [
+  {
+   "naam": "Nieuwsblad van Friesland",
+   "datum": "1994-08-13",
+   "delpher": "ddd:011005140:mpeg21:a0381",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1958-06-15|Alkmaar '54": [
+  {
+   "naam": "Nieuwe provinciale Groninger courant",
+   "datum": "1958-06-16",
+   "delpher": "MMRHCG04:235050039:mpeg21:a00022",
+   "velden": [
+    "uitslag"
+   ],
+   "verschillen": [
+    "noemt VVV als thuisploeg (VVV—Alkmaar 2-3) (site: uitduel)"
+   ]
+  }
+ ],
+ "1958-08-15|THOR Waterschei": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1958-08-16",
+   "delpher": "MMCC01:048051040:mpeg21:a00173",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1959-10-03|Wilhelmina '08": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1959-10-05",
+   "delpher": "MMCC02:211188004:mpeg21:a00057",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1960-05-28|SV Blerick": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-05-30",
+   "delpher": "MMCC02:211190048:mpeg21:a00059",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1961-08-15|BVV": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1961-08-16",
+   "delpher": "MMKB23:001932038:mpeg21:a00103",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1964-08-12|Sittardia": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1964-08-13",
+   "delpher": "MMCC01:048103011:mpeg21:a00140",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1968-08-03|Egchel": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1968-08-05",
+   "delpher": "MMCC01:048150004:mpeg21:a00055",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1975-03-18|Horn": [
+  {
+   "naam": "Limburger Koerier",
+   "datum": "1975-03-19",
+   "delpher": "ddd:010560694:mpeg21:a0241",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1975-07-30|KEV": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1975-07-31",
+   "delpher": "ddd:010560347:mpeg21:a0273",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1975-08-07|SV Blerick": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1975-08-08",
+   "delpher": "ddd:010560310:mpeg21:a0245",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1975-12-07|MVV Maastricht": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1975-12-08",
+   "delpher": "KBPERS01:002918007:mpeg21:a00137",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1976-07-28|ADO Den Haag": [
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1976-07-29",
+   "delpher": "ddd:010959294:mpeg21:a0245",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1976-08-01|Fortuna Düsseldorf": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1976-08-02",
+   "delpher": "ddd:011017612:mpeg21:a0306",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1976-08-15|FC Wageningen": [
+  {
+   "naam": "Trouw",
+   "datum": "1976-08-16",
+   "delpher": "ABCDDD:010819472:mpeg21:a0147",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1977-07-22|Wit Groen (Vaals)": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1977-07-23",
+   "delpher": "KBPERS01:002938020:mpeg21:a00313",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1977-07-29|Nieuw Weerdinge": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1977-07-30",
+   "delpher": "KBPERS01:002938026:mpeg21:a00314",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1977-10-25|Susteren": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1977-10-26",
+   "delpher": "KBPERS01:002937018:mpeg21:a00148",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1978-10-10|THOR Waterschei": [
+  {
+   "naam": "Amigoe",
+   "datum": "1978-10-11",
+   "delpher": "ddd:010639422:mpeg21:a0105",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1979-01-27|MVC": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1979-01-29",
+   "delpher": "KBPERS01:002952024:mpeg21:a00144",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1979-01-30|Wuppertaler SV": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1979-02-01",
+   "delpher": "ABCDDD:010882087:mpeg21:a0248",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1979-02-22|Haelen": [
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1979-02-23",
+   "delpher": "ddd:010960084:mpeg21:a0381",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1979-07-28|Fortuna Sittard": [
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1979-07-30",
+   "delpher": "ddd:010960215:mpeg21:a0200",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1979-02-04|Montagnards": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1979-02-05",
+   "delpher": "ddd:011018674:mpeg21:a0245",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1979-10-16|EHC": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1979-10-17",
+   "delpher": "ddd:010570709:mpeg21:a0308",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1981-07-11|Laar": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1981-07-13",
+   "delpher": "ddd:010570333:mpeg21:a0179",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1983-10-01|Rood Wit (St. Willebrord)": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1983-10-03",
+   "delpher": "ddd:010592956:mpeg21:a0214",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1983-12-31|Roda JC Kerkrade": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1984-01-03",
+   "delpher": "ddd:010593109:mpeg21:a0361",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1984-07-19|Lierse SK": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1984-07-20",
+   "delpher": "ddd:010593259:mpeg21:a0265",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1984-03-03|Achilles '29": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1984-03-05",
+   "delpher": "ddd:010593084:mpeg21:a0157",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1985-01-02|Born": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1985-01-03",
+   "delpher": "ddd:010593490:mpeg21:a0248",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1985-08-03|SV Herkenbosch '39": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1985-08-05",
+   "delpher": "KBPERS01:003025004:mpeg21:a00130",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-01-18|EWC": [
+  {
+   "naam": "Het Parool",
+   "datum": "1986-01-20",
+   "delpher": "ABCDDD:010832383:mpeg21:a0203",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-02-08|FC Eindhoven": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1986-02-10",
+   "delpher": "ddd:010610881:mpeg21:a0138",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1986-03-11|PSV (comb.)": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1986-03-12",
+   "delpher": "ddd:010610918:mpeg21:a0309",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1987-01-27|RKC Waalwijk": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1987-01-29",
+   "delpher": "ddd:010611177:mpeg21:a0351",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1987-02-08|PSV": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1987-02-09",
+   "delpher": "ABCDDD:010856848:mpeg21:a0112",
+   "velden": [
+    "uitslag"
+   ],
+   "verschillen": [
+    "noemt PSV als thuisploeg (PSV - VVV 1-0) (site: thuisduel VVV)"
+   ]
+  }
+ ],
+ "1987-07-31|Helderse Amateur Selectie": [
+  {
+   "naam": "Trouw",
+   "datum": "1987-08-01",
+   "delpher": "ABCDDD:010826205:mpeg21:a0392",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1987-08-09|Real Madrid": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1987-08-10",
+   "delpher": "ABCDDD:010856691:mpeg21:a0136",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1988-07-16|Roggel": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1988-07-18",
+   "delpher": "KBPERS01:003059015:mpeg21:a00061",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1988-07-31|FK. Slavia Sofia": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1988-08-01",
+   "delpher": "ddd:010611767:mpeg21:a0231",
+   "velden": [
+    "uitslag"
+   ],
+   "verschillen": [
+    "noemt VVV als thuisploeg (VVV-Slavia Sofia 2-4) (site: uitduel)"
+   ]
+  }
+ ],
+ "1988-09-11|Telstar": [
+  {
+   "naam": "Het Parool",
+   "datum": "1988-09-12",
+   "delpher": "ABCDDD:010832733:mpeg21:a0345",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1989-05-22|Patro Eisden": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1989-05-23",
+   "delpher": "ddd:010624215:mpeg21:a0371",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1989-07-22|MVC": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1989-07-24",
+   "delpher": "ddd:010624267:mpeg21:a0244",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1989-10-28|Berchem Sport": [
+  {
+   "naam": "NRC Handelsblad",
+   "datum": "1989-10-30",
+   "delpher": "KBNRC01:000036332:mpeg21:a0135",
+   "velden": [
+    "uitslag"
+   ],
+   "verschillen": [
+    "speelde in Venlo (VVV - Berchem Sport 3-1) (site: uitduel)"
+   ]
+  }
+ ],
+ "1990-01-07|SV Venray": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1990-01-08",
+   "delpher": "ddd:010624049:mpeg21:a0239",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1990-08-07|MVC": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1990-08-08",
+   "delpher": "ddd:010623824:mpeg21:a0270",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1991-01-07|Fortuna Sittard": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1991-01-08",
+   "delpher": "ddd:010623875:mpeg21:a0282",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1992-07-22|Go Ahead Eagles": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1992-07-23",
+   "delpher": "ddd:010637467:mpeg21:a0212",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1992-07-25|Fortuna Sittard": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1992-07-27",
+   "delpher": "ddd:010637470:mpeg21:a0289",
+   "velden": [
+    "uitslag"
+   ],
+   "verschillen": [
+    "noemt Fortuna Sittard als thuisploeg (Fortuna Sittard-VVV 6-1, Limburg Cup) (site: thuisduel VVV)"
+   ]
+  }
+ ],
+ "1993-01-07|Roda JC Kerkrade": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1993-01-08",
+   "delpher": "ddd:010637841:mpeg21:a0372",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1993-09-27|Fortuna Sittard": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1993-09-28",
+   "delpher": "ddd:010637654:mpeg21:a0287",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1994-02-12|Belfeldia": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1994-02-14",
+   "delpher": "ddd:010637972:mpeg21:a0212",
+   "velden": [
+    "uitslag"
+   ]
+  }
+ ],
+ "1994-12-30|Willem II": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1994-12-31",
+   "delpher": "ddd:010638153:mpeg21:a0536",
+   "velden": [
+    "uitslag"
+   ]
+  }
  ]
 }
