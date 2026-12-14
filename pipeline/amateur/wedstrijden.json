@@ -895,6 +895,1087 @@
    "een_bron": true
   },
   {
+   "seizoen": "1907-1908",
+   "d": "1907-12-15",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Borussia (Mönchengladbach)",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 3,
+   "note": "Gespeeld op het terrein achter café De Kraal. Het ingezonden stuk van 14-12 vraagt of er 'nog een V.V.V.' bestaat: in 1907-08 was het stil geworden rond de club. Scheidsrechter en publiek worden in het verslag (ingezonden door de 2e captain) kritisch besproken.",
+   "bronnen": [
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-12-14",
+     "rubriek": "Ingezonden: aankondiging match Borussia M.-Gladbach – V.V.V. op De Kraal",
+     "delpher": "MMGAVL01:000005617:mpeg21:a0005",
+     "velden": [
+      "aankondiging",
+      "speelplaats"
+     ]
+    },
+    {
+     "naam": "Venloosche Courant",
+     "datum": "1907-12-18",
+     "rubriek": "Ingezonden verslag: Match Borussia M.-Gladbach – V.V.V. 3-2",
+     "delpher": "MMGAVL01:000005619:mpeg21:a0005",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1907-1908",
+   "d": "1908-04-20",
+   "tp": "A",
+   "c": "V",
+   "soort": "toernooi",
+   "toernooi": "Seriewedstrijden Limburgsche Voetbalbond (Roermond)",
+   "competitie": "Seriewedstrijden Limburgsche Voetbalbond (Roermond)",
+   "h": 0,
+   "o": "Wilhelmina (Roermond)",
+   "plaats": "Roermond",
+   "gf": 1,
+   "ga": 3,
+   "note": "Tweede Paasdag, seriewedstrijden op het terrein van Wilhelmina in Roermond, uitgeschreven door de Limburgsche Voetbalbond (zes elftallen; MVV won het toernooi, Germanicus 2e, Wilhelmina 3e). Loting: VVV 1 tegen Wilhelmina 1. Het Limburger Koerier geeft het cijfer slecht leesbaar (OCR); de Nieuwe Venlosche Courant noemt 3-1 voor Wilhelmina.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1908-04-22",
+     "rubriek": "Roermond: Paaschmaandag voetbalmatch, V.V.V. Venlo – Wilhelmina 1-3",
+     "delpher": "MMGAVL01:000003801:mpeg21:a0005",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1908-04-23",
+     "rubriek": "Nieuws uit Roermond: seriewedstrijden Limburgschen Voetbal-Bond, Wilhelmina I – V.V.V. I",
+     "delpher": "MMKB23:001164036:mpeg21:a00019",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1907-1908",
+   "d": "1908-04-26",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "GRVC Rolduc",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 0,
+   "note": "VVV speelde voor het eerst in de nieuwe kleuren (Nieuwe Venlosche Courant: de nieuwe kleuren werden ingewijd). Slecht weer hield het publiek weg.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1908-04-30",
+     "rubriek": "Sport: V.V.V. – G.R.V.C. (Rolduc) 3-0",
+     "delpher": "MMGAVL01:000003806:mpeg21:a0009",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1907-1908",
+   "d": "1908-05-03",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Rhenania (Krefeld)",
+   "plaats": "Krefeld",
+   "gf": 0,
+   "ga": 7,
+   "note": "Rhenania won met 7-0 (rust 2-0, twee goals voor de rust waarvan één penalty). VVV speelde 'out of form'. Het 2e elftal won dezelfde dag van Rhenania 2 met 5-1. Plaats afgeleid uit de krant van 1910: Rhenania versloeg VVV 'op eigen veld' met 7-0 in 1908.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1908-05-05",
+     "rubriek": "Sport: le en 2e elftal V.V.V. tegen Rhenania uit Crefeld, 0-7 (2e elftal 5-1)",
+     "delpher": "MMGAVL01:000003810:mpeg21:a0011",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-06-04",
+     "rubriek": "Voetbal: terugblik, Rhenania sloeg VVV in 1907 met 5-3 en in 1908 met 7-0 op eigen veld",
+     "delpher": "MMGAVL01:000012557:mpeg21:a0014",
+     "velden": [
+      "speelplaats"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1907-1908",
+   "d": "1908-05-31",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Wilhelmina (Roermond)",
+   "plaats": "Venlo",
+   "gf": 4,
+   "ga": 3,
+   "note": "Plaats niet in de krant vermeld; als thuiswedstrijd aangenomen (de krant meldt de wedstrijd onder Venlo).",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1908-06-04",
+     "rubriek": "Sport: V.V.V. (Venlo) – Wilhelmina (Roermond) 4-3",
+     "delpher": "MMGAVL01:000003842:mpeg21:a0013",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1908-1909",
+   "d": "1908-07-26",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "GRVC Rolduc",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 2,
+   "note": "Gespeeld vanaf kwart over vijf, entree vrij. Rolduc kwam voor de tweede keer in Venlo (de eerste ontmoeting was op 26-4). Rust 1-0 voor VVV (penalty); VVV had een invaller als linkerback. Datum afgeleid uit het verslag van zaterdag 1-8 ('Match G.R.V.C. Rolduc, V.V.V. alhier'); de krant noemt de dag niet: vermoedelijk zondag 26-7 (vraag aan Dave, zie STATUS.md).",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1908-08-01",
+     "rubriek": "Sport: Match G.R.V.C. Rolduc – V.V.V. alhier, 2-2 (verslag)",
+     "delpher": "MMGAVL01:000003922:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1908-1909",
+   "d": "1908-09-13",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Cadetten (garnizoen Venlo)",
+   "plaats": "Venlo",
+   "gf": 4,
+   "ga": 1,
+   "note": "Tegen een militair elftal van de in Venlo gedetacheerde cadetten en enkele wachtmeesters der huzaren. VVV kwam via een voorzet en een penalty tot 4-1. Het Limburger Koerier noemt het cijfer slecht leesbaar (OCR).",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1908-09-15",
+     "rubriek": "Provinciaal Nieuws: voetbalwedstrijd V.V.V. – militair elftal",
+     "delpher": "MMGAVL01:000003966:mpeg21:a0007",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1908-09-15",
+     "rubriek": "Nieuws uit Venlo: V.V.V. tegen de cadetten",
+     "delpher": "MMKB23:001163114:mpeg21:a00023",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1908-1909",
+   "d": "1908-11-15",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Germanicus (Roermond)",
+   "plaats": "Venlo",
+   "gf": 5,
+   "ga": 4,
+   "note": "Slecht weer, toch veel toeschouwers. VVV had twee invallers, Germanicus geen.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1908-11-17",
+     "rubriek": "Sport: V.V.V. – Germanicus 5-4",
+     "delpher": "MMGAVL01:000004043:mpeg21:a0016",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1908-1909",
+   "d": "1909-01-17",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Helmondia",
+   "plaats": "Venlo",
+   "gf": 4,
+   "ga": 1,
+   "note": "Helmondia speelde in de 1e klasse van de Zuidelijke Nederlandsche Voetbalbond, maar kwam met een gemengd elftal; VVV was op twee spelers na compleet. Scheidsrechter Snep.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-01-19",
+     "rubriek": "Provinciaal Nieuws: V.V.V. – Helmond 4-1 (verslag)",
+     "delpher": "MMGAVL01:000004459:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1909-01-19",
+     "rubriek": "Nieuws uit Venlo: V.V.V. – Helmondia, uitslag 4-1",
+     "delpher": "MMKB23:001167030:mpeg21:a00025",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1908-1909",
+   "d": "1909-03-28",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Bismarck (Krefeld)",
+   "plaats": "Krefeld",
+   "gf": 7,
+   "ga": 3,
+   "note": "Sportfeesten in Krefeld, uitgeschreven door Hohenzollern. Naast deze match won VVV in de seriewedstrijden (eerste afdeling) de 1e prijs en de 2e eereprijs; de leden haalden ook 7 prijzen in andere onderdelen (o.a. J. Ebus en Snep hardlopen).",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-04-01",
+     "rubriek": "Provinciaal Nieuws: V.V.V. overwinnaar bij de sportfeesten te Crefeld, 7-3 op Bismarck",
+     "delpher": "MMGAVL01:000004866:mpeg21:a0008",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1909-03-30",
+     "rubriek": "Nieuws uit Venlo: Voetbalclub V.V.V. te Crefeld, 7-3",
+     "delpher": "MMKB23:001167142:mpeg21:a00025",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1908-1909",
+   "d": "1909-05-23",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Wilhelmina (Roermond)",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 1,
+   "note": "Stand bij de rust 3-1; in de tweede helft staakte de wedstrijd door regen (Wilhelmina weigerde door te spelen). De Venlose kranten rekenen 3-1 als uitslag; een bestuurslid van Wilhelmina betwistte dit in een ingezonden stuk (Limburger Koerier 28-5) en verwees naar de ongeschikte toestand van het veld.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-05-29",
+     "rubriek": "Sport: De match van 23 Mei V.V.V. – R.V.V. Wilhelmina 3-1 (verslag)",
+     "delpher": "MMGAVL01:000004938:mpeg21:a0046",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1909-05-25",
+     "rubriek": "Nieuws uit Venlo: Wilhelmina (Roermond) – V.V.V., 3-1 beslist",
+     "delpher": "MMKB23:001166080:mpeg21:a00021",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1909-05-28",
+     "rubriek": "Ingezonden (Wilhelmina): betwisting van de uitslag",
+     "delpher": "MMKB23:001166084:mpeg21:a00030",
+     "velden": [
+      "opmerking"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1908-1909",
+   "d": "1909-05-30",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Rhenania (Duisburg)",
+   "plaats": "Venlo",
+   "gf": 8,
+   "ga": 1,
+   "note": "Eerste Pinksterdag, op het terrein achter De Kraal. Aangekondigd als Rhenania uit Duisburg.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-06-05",
+     "rubriek": "Sport: V.V.V. op hare Pinksterwedstrijden, Rhenania 1 – V.V.V. 1 1-8",
+     "delpher": "MMGAVL01:000004966:mpeg21:a0049",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1908-1909",
+   "d": "1909-05-31",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Bismarck (Krefeld)",
+   "plaats": "Venlo",
+   "gf": 10,
+   "ga": 2,
+   "note": "Tweede Pinksterdag; het 2e elftal won dezelfde dag van Bismarck 2 met 5-0.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-06-05",
+     "rubriek": "Sport: V.V.V. op hare Pinksterwedstrijden, Bismarck 1 – V.V.V. 1 2-10",
+     "delpher": "MMGAVL01:000004966:mpeg21:a0049",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1909-08-01",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "GRVC Rolduc",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 2,
+   "note": "Eerste wedstrijd op het nieuw omheinde terrein achter De Kraal; muziek, meer dan 1000 toeschouwers. Het 2e elftal speelde tegen Rolduc 2 (1-1).",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-08-03",
+     "rubriek": "Provinciaal Nieuws: eerste wedstrijd op het nieuwe terrein, V.V.V. – Rolduc 2-2",
+     "delpher": "MMGAVL01:000005142:mpeg21:a0007",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1909-08-03",
+     "rubriek": "Nieuws uit Venlo: eerste wedstrijd op het nieuw omheind terrein",
+     "delpher": "MMKB23:001162050:mpeg21:a00021",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1909-08-08",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Roermond (Germanicus-combinatie)",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 2,
+   "note": "Tegen een combinatie uit Roermond (Nieuwe Venlosche Courant: 'een sterke combinatie van Germanicus, kampioen van Limburg'). Het Limburger Koerier noemt de tegenstander 'Onafhankelijke I uit Roermond' en de uitslag 4-2; de Nieuwe Venlosche Courant noemt 3-2 (hier gevolgd). Verschil voorgelegd aan Dave, zie STATUS.md.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-08-10",
+     "rubriek": "Provinciaal Nieuws: V.V.V. – Roermond 3-2",
+     "delpher": "MMGAVL01:000005149:mpeg21:a0005",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1909-08-10",
+     "rubriek": "Nieuws uit Venlo: V.V.V. I – Onafhankelijke I (Roermond) 4-2",
+     "delpher": "MMKB23:001162060:mpeg21:a00018",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1909-08-22",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Duisburger SpV",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 0,
+   "note": "Het 2e elftal verloor dezelfde dag van Duisburg 2. Vermoedelijk dezelfde club als op 5-9 (Duisburger Sport- und Spielverein).",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-08-24",
+     "rubriek": "Provinciaal Nieuws: V.V.V. 1 – Duisburg 1 (verslag)",
+     "delpher": "MMGAVL01:000005160:mpeg21:a0007",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1909-08-24",
+     "rubriek": "Nieuws uit Venlo: V.V.V. 1 – Duisburg 1, 3-0",
+     "delpher": "MMKB23:001162081:mpeg21:a00018",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1909-09-05",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Duisburger SpV",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 1,
+   "note": "Het 2e elftal speelde dezelfde dag 2-2 tegen Tegelen.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-09-07",
+     "rubriek": "Provinciaal Nieuws: uitslag voetbalwedstrijd Duisburger Sport- und Spielverein – V.V.V. 3-1",
+     "delpher": "MMGAVL01:000005171:mpeg21:a0007",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-09-11",
+     "rubriek": "Provinciaal Nieuws: in den vorigen wedstrijd won V.V.V. met 3-1 van Duisburg",
+     "delpher": "MMGAVL01:000005173:mpeg21:a0007",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1909-09-07",
+     "rubriek": "Nieuws uit Venlo: V.V.V. I – Duisburg, 3-1 voor V.V.V.",
+     "delpher": "MMKB23:001162101:mpeg21:a00021",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1909-10-03",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "VfB 1903 Kleve",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 5,
+   "note": "Regen en wind deden afbreuk aan het spel; een van de beste VVV-spelers moest uitvallen. De uitslag staat in de OCR als '5--8' en is als 5-3 voor Kleve gelezen.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-10-05",
+     "rubriek": "Sport: V.V.V. I – Verein 1903 Cleve, 3-5 (OCR niet helemaal leesbaar)",
+     "delpher": "MMGAVL01:000005193:mpeg21:a0025",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-10-02",
+     "rubriek": "Sport: aankondiging V.V.V. – Verein für Bewegungsspiele 1903 Cleve",
+     "delpher": "MMGAVL01:000005188:mpeg21:a0011",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1909-10-31",
+   "tp": "A",
+   "c": "C",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "h": 0,
+   "o": "Concordia (Maastricht)",
+   "plaats": "Maastricht",
+   "gf": 1,
+   "ga": 7,
+   "note": "Eerste competitiewedstrijd van VVV in de 1e klasse van de Limburgsche Voetbalbond (terrein aan de Scharnderweg). VVV miste de trein, kwam per autocar en begon met 8 man; ook 2e-klassers speelden mee. Concordia won na 1-0 met 7-1.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-11-06",
+     "rubriek": "Sport: Limburgsche competitiewedstrijden, Concordia I – V.V.V. 7-1 (verslag)",
+     "delpher": "MMGAVL01:000005218:mpeg21:a0088",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1909-11-21",
+   "tp": "A",
+   "c": "C",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "h": 1,
+   "o": "MVV",
+   "plaats": "Venlo",
+   "gf": 1,
+   "ga": 6,
+   "note": "MVV gold als sterkste club van Limburg. Weinig publiek door het slechte weer.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1909-11-23",
+     "rubriek": "Voetbal: V.V.V. I – M.V.V. 1-6",
+     "delpher": "MMKB23:001169071:mpeg21:a00019",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-11-18",
+     "rubriek": "Provinciaal Nieuws: aankondiging 3e competitiematch tegen M.V.V.",
+     "delpher": "MMGAVL01:000005229:mpeg21:a0007",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1909-11-28",
+   "tp": "A",
+   "c": "C",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "h": 1,
+   "o": "Patronaat (Maastricht)",
+   "plaats": "Venlo",
+   "gf": 4,
+   "ga": 1,
+   "note": "Scheidsrechter Gielissen; Patronaat won de toss en koos de wind mee.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-11-30",
+     "rubriek": "Sport: V.V.V. I – Patronaat I 4-1 (verslag)",
+     "delpher": "MMGAVL01:000005239:mpeg21:a0011",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1909-12-05",
+   "tp": "A",
+   "c": "C",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "h": 1,
+   "o": "HBS (Maastricht)",
+   "plaats": "Venlo",
+   "gf": 4,
+   "ga": 0,
+   "note": "HBS stond onderaan in de 1e klasse.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1909-12-07",
+     "rubriek": "Voetbal: V.V.V. – R.H.B.S. I (Maastricht) 4-0",
+     "delpher": "MMKB23:001169092:mpeg21:a00023",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1909-12-07",
+     "rubriek": "Provinciaal Nieuws: V.V.V. – H.B.S. 4-0",
+     "delpher": "MMGAVL01:000005245:mpeg21:a0007",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1910-01-02",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "NES (Nijmegen)",
+   "plaats": "Venlo",
+   "gf": 5,
+   "ga": 2,
+   "ht": "4-0",
+   "note": "Rust 4-0; 'veel belangstelling' volgens de Nieuwe Venlosche Courant.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-01-04",
+     "rubriek": "Sport: V.V.V. I – N.E.S. I (Nijmegen) 5-2 (verslag)",
+     "delpher": "MMGAVL01:000005275:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1910-01-05",
+     "rubriek": "Voetbal: V.V.V. I – N.E.S. I uit Nijmegen, 5-2",
+     "delpher": "MMKB23:001168004:mpeg21:a00018",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1910-01-09",
+   "tp": "A",
+   "c": "C",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "h": 1,
+   "o": "Concordia (Maastricht)",
+   "plaats": "Venlo",
+   "gf": 4,
+   "ga": 5,
+   "note": "Op het terrein achter De Kraal; Concordia won met 5-4.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1910-01-11",
+     "rubriek": "Voetbal: Concordia I (Maastricht) – V.V.V., 5-4 voor Concordia",
+     "delpher": "MMKB23:001168013:mpeg21:a00015",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-01-08",
+     "rubriek": "Provinciaal Nieuws: aankondiging competitie 1e klas V.V.V. – Concordia",
+     "delpher": "MMGAVL01:000005277:mpeg21:a0011",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1910-02-20",
+   "tp": "A",
+   "c": "X",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "h": 0,
+   "o": "Patronaat (Maastricht)",
+   "plaats": "Maastricht",
+   "gf": 0,
+   "ga": 5,
+   "note": "VVV kwam niet opdagen; Patronaat kreeg de wedstrijd toegewezen met 5-0 (Limburgsche Voetbalbond: 'wegens niet opkomen'). Niet gespeeld, dus niet meegeteld (type X); in de bondsstand telt de 0-5 wel mee (VVV 6 gespeeld, 14-24 doelpunten). De reden voor het wegblijven noemen de kranten niet.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1910-02-23",
+     "rubriek": "Limb. Voetbalbond: uitslag 20 Februari, Patronaat I – V.V.V. 5-0 wegens niet opkomen",
+     "delpher": "MMKB23:001168083:mpeg21:a00017",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1910-02-26",
+     "rubriek": "Limb. Voetbalbond: stand der competities (V.V.V. 6 gespeeld, 14-24)",
+     "delpher": "MMKB23:001168091:mpeg21:a00065",
+     "velden": [
+      "stand"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1910-03-27",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Benrath (Düsseldorf)",
+   "plaats": "Venlo",
+   "gf": 9,
+   "ga": 0,
+   "note": "Eerste Paasdag. Het 2e elftal zou op Tweede Paasdag tegen Wesel spelen, maar de Duitsers kwamen niet.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1910-03-30",
+     "rubriek": "Provincie Nieuws: V.V.V. – Benrath-Düsseldorf 9-0",
+     "delpher": "MMKB23:001168142:mpeg21:a00018",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-03-26",
+     "rubriek": "Sport: aankondiging V.V.V. II – Benrath-Düsseldorf",
+     "delpher": "MMGAVL01:000012510:mpeg21:a0006",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1910-03-28",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Borussia (Mönchengladbach)",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 4,
+   "note": "Tweede Paasdag. Veel publiek, dat 'hoera's en handgeklap' liet horen.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-03-30",
+     "rubriek": "Sport: Borussia I – V.V.V. 4-2",
+     "delpher": "MMGAVL01:000012513:mpeg21:a0009",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1910-03-30",
+     "rubriek": "Provincie Nieuws: V.V.V. I – Borussia I uit Gladbach, 4-2",
+     "delpher": "MMKB23:001168142:mpeg21:a00018",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1910-04-03",
+   "tp": "A",
+   "c": "C",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "h": 0,
+   "o": "HBS (Maastricht)",
+   "plaats": "Maastricht",
+   "gf": 2,
+   "ga": 0,
+   "note": "Uitwedstrijd in Maastricht.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1910-04-07",
+     "rubriek": "Limb. Voetbalbond: uitslag wedstrijden 3 April, H.B.S. – Venlo 0-2",
+     "delpher": "MMKB23:001170011:mpeg21:a00044",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-04-05",
+     "rubriek": "Provinciaal Nieuws: competitiematch V.V.V. – H.B.S. te Maastricht 2-0",
+     "delpher": "MMGAVL01:000012517:mpeg21:a0006",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1910-04-10",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Barmer FK",
+   "plaats": "Venlo",
+   "gf": 10,
+   "ga": 4,
+   "ht": "4-3",
+   "note": "Barmer Fussballklub speelde in de 1e klasse van de Duitsche Voetbalbond. Rust 4-3, na rust scoorde VVV zes keer. Scheidsrechter Snep.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-04-14",
+     "rubriek": "Sport: V.V.V. 1 – Barmer Fuszballklub 1, 10-4 (verslag)",
+     "delpher": "MMGAVL01:000012524:mpeg21:a0010",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1910-04-17",
+   "tp": "A",
+   "c": "C",
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "h": 0,
+   "o": "MVV",
+   "plaats": "Maastricht",
+   "gf": 1,
+   "ga": 4,
+   "note": "VVV speelde met 9 man.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-04-19",
+     "rubriek": "Sport: Maastricht, M.V.V. – V.V.V. I 4-1, VVV met 9 man",
+     "delpher": "MMGAVL01:000012519:mpeg21:a0007",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1910-05-15",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Barmer FV",
+   "plaats": "Barmen",
+   "gf": 1,
+   "ga": 2,
+   "note": "Pinksterzondag. Bezoek aan Barmen; 2-1 voor Barmen.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1910-05-19",
+     "rubriek": "Provincie Nieuws: uitslag voetbalwedstrijden V.V.V. te Barmen 2-1 voor Barmen",
+     "delpher": "MMKB23:001170078:mpeg21:a00022",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-05-21",
+     "rubriek": "Sport: uitslag Pinksterwedstrijden V.V.V., Barmen 2-1",
+     "delpher": "MMGAVL01:000012547:mpeg21:a0013",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1910-05-16",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Sportverein Gelsenkirchen",
+   "plaats": "Gelsenkirchen",
+   "gf": 0,
+   "ga": 5,
+   "note": "Tweede Pinksterdag. De terugwedstrijd in Venlo werd op 28-5 uitgesteld en op 3-7-1910 gespeeld (5-2 voor VVV). Limburger Koerier van 12-5 noemde als plaats Essen; de latere berichten zeggen Gelsenkirchen.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1910-05-19",
+     "rubriek": "Provincie Nieuws: uitslag Pinksterwedstrijden V.V.V., Gelsenkirchen 5-0",
+     "delpher": "MMKB23:001170078:mpeg21:a00022",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-05-21",
+     "rubriek": "Sport: uitslag Pinksterwedstrijden V.V.V., Gelsenkirchen 5-0",
+     "delpher": "MMGAVL01:000012547:mpeg21:a0013",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1909-1910",
+   "d": "1910-05-22",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Limburgsch elftal",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 4,
+   "note": "Wedstrijd onder leiding van J. Wijnmalen van de Nederlandsche Voetbalbond (secretaris Propaganda- en Prijscommissie). Het Limburgsch elftal bestond vooral uit spelers van andere Maastrichtse clubs omdat MVV-spelers bedankt hadden; de VVV-spelers Faassen en Buskes speelden in het Limburgse elftal. Toebosch scoorde 'een fraai doelpunt' voor VVV.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-05-24",
+     "rubriek": "Sport: Limburgsch elftal – eerste elftal V.V.V. 4-3",
+     "delpher": "MMGAVL01:000012550:mpeg21:a0013",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1910-05-21",
+     "rubriek": "Sport en advertentie: aankondiging V.V.V. 1 – officieel Limburgsch elftal",
+     "delpher": "MMGAVL01:000012547:mpeg21:a0013",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1910-1911",
+   "d": "1910-07-03",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Sportverein Gelsenkirchen",
+   "plaats": "Venlo",
+   "gf": 5,
+   "ga": 2,
+   "note": "Revanche voor de 0-5 in Gelsenkirchen van 16 mei 1910.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1910-07-05",
+     "rubriek": "Voetbal: V.V.V. – Sportverein Gelsenkirchen 5-2",
+     "delpher": "MMKB23:001171008:mpeg21:a00019",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
    "seizoen": "1910-1911",
    "d": "1910-08-28",
    "tp": "A",
@@ -2547,6 +3628,900 @@
    "een_bron": true
   },
   {
+   "seizoen": "1911-1912",
+   "d": "1911-09-03",
+   "tp": "A",
+   "c": "B",
+   "competitie": "NVB-beker (1e ronde)",
+   "h": 1,
+   "o": "AFC (Amsterdam)",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 5,
+   "note": "Eerste ronde van de Nederlandsche Voetbalbeker (NVB). VVV scoorde volgens het Limburger Koerier vroeg tweemaal en leek een mooie kans te hebben, maar AFC draaide de wedstrijd om en won met 5-2; daarmee plaatste AFC zich voor de tweede ronde. Beide elftallen hadden invallers.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-09-05",
+     "rubriek": "Sport: V.V.V. – A.F.C. 2-5, beker 1e ronde",
+     "delpher": "MMGAVL01:000004565:mpeg21:a0009",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1911-09-05",
+     "rubriek": "Nieuws uit Venlo: V.V.V. – A.F.C. Amsterdam om den zilveren beker",
+     "delpher": "MMKB23:001184110:mpeg21:a00028",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1911-10-01",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Willem II",
+   "plaats": "Tilburg",
+   "gf": 1,
+   "ga": 5,
+   "note": "Vriendschappelijk in slecht weer; VVV speelde met 9 man omdat Vullings en Parren niet opkwamen.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-10-03",
+     "rubriek": "Sport: Willem II – V.V.V. 1 5-1",
+     "delpher": "MMGAVL01:000004616:mpeg21:a0017",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1911-10-15",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 0,
+   "o": "MVV",
+   "plaats": "Maastricht",
+   "gf": 0,
+   "ga": 2,
+   "note": "Eerste competitiewedstrijd 2e klasse Zuid B (NVB). Scheidsrechter van Ewijk.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-10-19",
+     "rubriek": "Sport: M.V.V. I – V.V.V. I 2-0 (verslag)",
+     "delpher": "MMGAVL01:000004643:mpeg21:a0012",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1911-10-16",
+     "rubriek": "Nieuws: M.V.V. – V.V.V. 2-0",
+     "delpher": "MMKB23:001187030:mpeg21:a00039",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1911-10-22",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 1,
+   "o": "GSC (Roermond)",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 4,
+   "note": "Eerste thuiswedstrijd in de competitie; door twee zwakke momenten van de keeper verloor VVV.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-10-24",
+     "rubriek": "Sport: V.V.V. – G.S.C. 3-4 (verslag)",
+     "delpher": "MMGAVL01:000004650:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1911-10-24",
+     "rubriek": "Voetbal: G.S.C. met 4-3 de baas op V.V.V.",
+     "delpher": "MMKB23:001187046:mpeg21:a00020",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1911-10-29",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 0,
+   "o": "GSC (Roermond)",
+   "plaats": "Roermond",
+   "gf": 4,
+   "ga": 4,
+   "note": "Gespeeld op het nieuwe, kleine terrein van GSC. Na de rust kwam GSC terug tot 3-2 en 3-3; VVV maakte de vierde goal en GSC zorgde vlak voor tijd voor de gelijkmaker.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-10-31",
+     "rubriek": "Sport: G.S.C. I – V.V.V. 4-4 (verslag)",
+     "delpher": "MMGAVL01:000004683:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1911-11-05",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 1,
+   "o": "Wilhelmina 2",
+   "plaats": "Venlo",
+   "gf": 3,
+   "ga": 2,
+   "note": "VVV begon met 10 man (Parren ontbrak). Scheidsrechter van Boxtel.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-11-07",
+     "rubriek": "Sport: V.V.V. I – Wilhelmina II (Den Bosch) 3-2 (verslag)",
+     "delpher": "MMGAVL01:000004693:mpeg21:a0012",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1911-11-07",
+     "rubriek": "Provincie Nieuws: 3-2 overwinning van Venlo op Wilhelmina II",
+     "delpher": "MMKB23:001187071:mpeg21:a00015",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1911-11-19",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 1,
+   "o": "Helmond",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 1,
+   "note": "",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-11-21",
+     "rubriek": "Sport: V.V.V. – Helmond 2-1",
+     "delpher": "MMGAVL01:000004724:mpeg21:a0011",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1911-12-03",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 1,
+   "o": "MVV",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 2,
+   "note": "Spannende wedstrijd tussen twee concurrenten voor het kampioenschap; Buskes (na een corner van Drost) maakte de gelijkmaker. Scheidsrechter van Ewijk.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-12-05",
+     "rubriek": "Sport: V.V.V. I – M.V.V. 1 2-2 (verslag)",
+     "delpher": "MMGAVL01:000004771:mpeg21:a0016",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1911-12-05",
+     "rubriek": "Voetbal: M.V.V. – V.V.V. 2-2",
+     "delpher": "MMKB23:001187124:mpeg21:a00019",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1911-12-10",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 0,
+   "o": "Wilhelmina 2",
+   "plaats": "'s-Hertogenbosch",
+   "gf": 1,
+   "ga": 6,
+   "ht": "3-0",
+   "note": "Rust 3-0 voor Wilhelmina; het terrein in Den Bosch was groot. Het Limburger Koerier meldt een 'nederlaag' van 6-1 (OCR slecht leesbaar).",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-12-12",
+     "rubriek": "Sport: Wilhelmina II – V.V.V. 6-1 (verslag)",
+     "delpher": "MMGAVL01:000004784:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1911-12-12",
+     "rubriek": "Provincie Nieuws: Wilhelmina II – V.V.V.",
+     "delpher": "MMKB23:001187139:mpeg21:a00015",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1911-12-24",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Quick (Amersfoort)",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 7,
+   "ht": "2-1",
+   "note": "Zondag voor Kerst, onder aanhoudende regen. Rust 2-1 voor VVV; Quick maakte daarna zes keer. Over de Kerstdagen speelde VVV drie wedstrijden; de kosten overtroffen de ontvangsten met f 8.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-12-28",
+     "rubriek": "Sport: V.V.V. I – Quick I (Amersfoort) 2-7",
+     "delpher": "MMGAVL01:000004823:mpeg21:a0010",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-12-23",
+     "rubriek": "Sport: aankondiging Quick I uit Amersfoort, Union Düsseldorf en V.V.A.",
+     "delpher": "MMGAVL01:000004810:mpeg21:a0016",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1911-12-25",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Düsseldorf SV",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 2,
+   "ht": "1-0",
+   "note": "Eerste Kerstdag (maandag). Rust 1-0 voor VVV; Düsseldorf kwam daarna op 2-1, Buskes maakte de gelijkmaker.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-12-28",
+     "rubriek": "Sport: V.V.V. I – Düsseldorf S.V. I 2-2",
+     "delpher": "MMGAVL01:000004823:mpeg21:a0010",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1911-12-26",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "VVA (Amsterdam)",
+   "plaats": "Venlo",
+   "gf": 1,
+   "ga": 4,
+   "ht": "0-2",
+   "note": "Tweede Kerstdag. VVA, bovenaan in de Westelijke 2e klasse. Rust 0-2; Dielen scoorde voor VVV.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1911-12-28",
+     "rubriek": "Sport: V.V.V. I – V.V.A. I 1-4",
+     "delpher": "MMGAVL01:000004823:mpeg21:a0010",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1912-01-28",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 0,
+   "o": "Helmond",
+   "plaats": "Helmond",
+   "gf": 1,
+   "ga": 3,
+   "note": "Driemaal afgelast wegens het weer (oorspronkelijk 12-11-1911). Voor de rust gelijk opgaand, daarna twee Helmondse goals; VVV was ontevreden over scheidsrechter Wertenbroek. Hiermee was de competitie afgelopen: MVV kampioen, VVV 4e (8 gespeeld, 6 punten, 16-24).",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-01-30",
+     "rubriek": "Sport: Zuidelijke 2e klasse B, Helmond – V.V.V. 3-1 (verslag)",
+     "delpher": "MMGAVL01:000005733:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1912-01-30",
+     "rubriek": "Uitslagen 28 Januari: Helmond – V.V.V. I 3-1",
+     "delpher": "MMKB23:001188057:mpeg21:a00018",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1912-02-04",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "VfB 1903 Kleve",
+   "plaats": "Kleve",
+   "gf": 2,
+   "ga": 7,
+   "note": "VVV had niet verwacht dat de wedstrijd door zou gaan; er werd haastig een elftal bijeengeschraapt (met een aspirant). Het terrein achter De Kraal was afgekeurd.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-02-06",
+     "rubriek": "Sport: V.V.V. – Cleve 1903, 7-2 nederlaag",
+     "delpher": "MMGAVL01:000005738:mpeg21:a0020",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1912-02-18",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Meidericher SpV",
+   "plaats": "Meiderich",
+   "gf": 5,
+   "ga": 7,
+   "note": "VVV had 3 invallers. Het Duitse sportblad (geciteerd) meldt twee omstreden beslissingen van de scheidsrechter.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-02-24",
+     "rubriek": "Sport: V.V.V. in Meiderich, 7-5 voor Meiderich",
+     "delpher": "MMGAVL01:000005756:mpeg21:a0049",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-02-27",
+     "rubriek": "Sport: Meiderich – V.V.V., verslag uit de Duitsche Sportzeitung",
+     "delpher": "MMGAVL01:000005763:mpeg21:a0014",
+     "velden": [
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1912-03-10",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Willem II",
+   "plaats": "Venlo",
+   "gf": 4,
+   "ga": 4,
+   "note": "Willem II (Tilburg) stond tweede in de Zuidelijke 2e klasse A. Scheidsrechter Snep. Aangekondigd als 'Willem Twee'.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-03-14",
+     "rubriek": "Sport: V.V.V. – Willem II 4-4 (verslag)",
+     "delpher": "MMGAVL01:000005790:mpeg21:a0012",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-03-12",
+     "rubriek": "Sport: V.V.V. – Willem II 4-4 (kort bericht)",
+     "delpher": "MMGAVL01:000005785:mpeg21:a0014",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1912-03-17",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Hochfelder FC",
+   "plaats": "Venlo",
+   "gf": 5,
+   "ga": 2,
+   "note": "Hochfelder FC uit Duisburg speelde in de 1e klasse van de Duitsche bond. Het sterke elftal van VVV vloog uit de startblokken.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-03-19",
+     "rubriek": "Sport: V.V.V. – Hochfelder Fussbalclub 5-2 (verslag)",
+     "delpher": "MMGAVL01:000005796:mpeg21:a0011",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1912-03-31",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Preussen (Krefeld)",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 10,
+   "note": "Zware nederlaag; volgens de krant lieten sommige spelers het eind van de wedstrijd afweten ('een lolletje').",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-04-02",
+     "rubriek": "Sport: V.V.V. lijdt een gevoelige nederlaag, 2-10",
+     "delpher": "MMGAVL01:000005829:mpeg21:a0015",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1912-04-02",
+     "rubriek": "Nieuws uit Venlo: V.V.V. I – Preussen I uit Crefeld 10-2",
+     "delpher": "MMKB23:001185002:mpeg21:a00022",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1912-04-07",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Essener TV",
+   "plaats": "Essen",
+   "gf": 3,
+   "ga": 1,
+   "note": "Eerste Paasdag; VVV won na een slechte wedstrijd een week eerder.",
+   "bronnen": [
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1912-04-10",
+     "rubriek": "Voetbal: V.V.V. I in Essen, Essener Turn Verein 3-1",
+     "delpher": "MMKB23:001185017:mpeg21:a00016",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-04-10",
+     "rubriek": "Sport: V.V.V. boekt 2 mooie overwinningen, in Essen",
+     "delpher": "MMGAVL01:000005848:mpeg21:a0009",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1912-04-08",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Spiel und Sport (Bochum)",
+   "plaats": "Bochum",
+   "gf": 3,
+   "ga": 0,
+   "note": "Tweede Paasdag; een voorlopig bericht van De Telegraaf meldde dat VVV voor de rust één keer scoorde en na de rust twee keer (Nieuwe Venlosche Courant).",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-04-10",
+     "rubriek": "Sport: V.V.V. boekt 2 mooie overwinningen, in Bochum 3-0",
+     "delpher": "MMGAVL01:000005848:mpeg21:a0009",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1912-04-10",
+     "rubriek": "Voetbal: V.V.V. in Essen en Bochum",
+     "delpher": "MMKB23:001185017:mpeg21:a00016",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1912-04-14",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Preussen (Krefeld)",
+   "plaats": "Krefeld",
+   "gf": 3,
+   "ga": 1,
+   "note": "Revanche voor de 2-10 van 31 maart. Preussen kwam na een corner op 1-0, VVV maakte voor rust gelijk en won.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-04-18",
+     "rubriek": "Sport: V.V.V. I – Crefeld Preussen 3-1 (verslag)",
+     "delpher": "MMGAVL01:000005889:mpeg21:a0012",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1912-04-16",
+     "rubriek": "Nieuws uit Venlo: VVV won te Crefeld met 3-1",
+     "delpher": "MMKB23:001185030:mpeg21:a00029",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1912-04-28",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "FC München-Gladbach",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 1,
+   "note": "München-Gladbach speelde in een hogere afdeling van de Duitsche bond; de gasten hadden veel invallers.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-04-30",
+     "rubriek": "Sport: V.V.V. – M. Gladbach 2-1 (verslag)",
+     "delpher": "MMGAVL01:000005899:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1912-04-30",
+     "rubriek": "Provincie Nieuws: V.V.V. I – M. Gladbach I 2-1",
+     "delpher": "MMKB23:001185060:mpeg21:a00009",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1912-05-05",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Helmond",
+   "plaats": "Helmond",
+   "gf": 1,
+   "ga": 2,
+   "note": "VVV had vier invallers; de uitslag had volgens de krant ook andersom kunnen uitvallen.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-05-07",
+     "rubriek": "Sport: Helmond I – V.V.V. I 2-1 (verslag)",
+     "delpher": "MMGAVL01:000005904:mpeg21:a0015",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1912-05-06",
+     "rubriek": "Voetbal: V.V.V. (Venlo) – Helmond 1-2",
+     "delpher": "MMKB23:001185071:mpeg21:a00018",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1912-05-16",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Meidericher SpV",
+   "plaats": "Venlo",
+   "gf": 6,
+   "ga": 0,
+   "note": "Hemelvaartsdag; Meiderich speelde in de 1e klasse van de West-Duitsche bond en had invallers. Keeper Van Dijk.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-05-18",
+     "rubriek": "Sport: een stevige 6-0 overwinning van V.V.V. op Meiderich",
+     "delpher": "MMGAVL01:000005912:mpeg21:a0010",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1912-05-18",
+     "rubriek": "Voetbal: V.V.V. – Meiderich 6-0",
+     "delpher": "MMKB23:001185097:mpeg21:a00022",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1911-1912",
+   "d": "1912-06-09",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Germania (Hilden)",
+   "plaats": "Venlo",
+   "gf": 0,
+   "ga": 3,
+   "ht": "0-1",
+   "note": "Eerste wedstrijd op het nieuwe terrein (nog niet geheel gereed; de officiële opening volgde op 21-7-1912). VVV had drie invallers, Hilden was vrijwel compleet. Rust 0-1; volgens de krant een onverdiende nederlaag. Genoemd als beste spelers: Vullinghs, Berensse, Van Gasselt, Faessen en Drost.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-06-11",
+     "rubriek": "Sport, Voetbal: Een onverdiende nederlaag van V.V.V., V.V.V. – Germania Hilden 0-3 (verslag)",
+     "delpher": "MMGAVL01:000005941:mpeg21:a0025",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1912-07-21",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Ajax",
+   "plaats": "Venlo",
+   "gf": 1,
+   "ga": 1,
+   "note": "Officiële opening van het nieuwe terrein aan De Kraal; wethouder Schrijnen deed de aftrap. Ajax (Westelijke 1e klasse) kwam met invallers (o.a. Fortgens); gelijkmaker een minuut voor tijd. Scheidsrechter Snep.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-07-23",
+     "rubriek": "Sport: V.V.V.'s terrein officieel geopend, 1-1 tegen Ajax (verslag)",
+     "delpher": "MMGAVL01:000005972:mpeg21:a0011",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1912-07-23",
+     "rubriek": "Sport: opening nieuwe terrein, V.V.V. I – Ajax 1-1",
+     "delpher": "MMKB23:001189044:mpeg21:a00040",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1912-08-04",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "VfB 1903 Kleve",
+   "plaats": "Venlo",
+   "gf": 4,
+   "ga": 4,
+   "note": "Regendreiging; weinig publiek.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-08-06",
+     "rubriek": "Sport: V.V.V. I – Verein für Bewegungsspiel I 4-4 (verslag)",
+     "delpher": "MMGAVL01:000005983:mpeg21:a0011",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1912-08-06",
+     "rubriek": "Sport: V.V.V. I – Cleve 4-4",
+     "delpher": "MMKB23:001189065:mpeg21:a00030",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1912-08-25",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Preussen (Krefeld)",
+   "plaats": "Venlo",
+   "gf": 7,
+   "ga": 4,
+   "note": "Revanche voor de 2-10 van het voorjaar. Het Limburger Koerier noemt 7-3, de Nieuwe Venlosche Courant 7-4 (gevolgd; tussenstanden 5-2, 5-3, 6-3, 6-4).",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-08-27",
+     "rubriek": "Sport en Spel: een mooie overwinning van V.V.V., Preussen met 7-4 geslagen (verslag)",
+     "delpher": "MMGAVL01:000005999:mpeg21:a0008",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1912-08-27",
+     "rubriek": "Sport: V.V.V. – Preussen I 7-3",
+     "delpher": "MMKB23:001189095:mpeg21:a00028",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
    "seizoen": "1912-1913",
    "competitie": "KNVB-beker",
    "tp": "A",
@@ -2563,6 +4538,402 @@
     }
    ],
    "status": "één bron"
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1912-09-15",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "GSC (Roermond)",
+   "plaats": "Venlo",
+   "gf": 4,
+   "ga": 0,
+   "note": "Oefenwedstrijd vóór het begin van de competitie.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-09-17",
+     "rubriek": "Sport en Spel: V.V.V. – G.S.C. I 4-0 (verslag)",
+     "delpher": "MMGAVL01:000006015:mpeg21:a0010",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1912-10-06",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 0,
+   "o": "MVV",
+   "plaats": "Maastricht",
+   "gf": 0,
+   "ga": 3,
+   "note": "Eerste competitiewedstrijd 1912-13 (2e klasse Zuid B: MVV, MSV, Helmond, GSC, VVV en Valkenburg). VVV met een invaller.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-10-08",
+     "rubriek": "Sport en Spel: M.V.V. – V.V.V. 3-0",
+     "delpher": "MMGAVL01:000006032:mpeg21:a0013",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1912-10-08",
+     "rubriek": "Sport: M.V.V. – V.V.V. 3-0 (verslag)",
+     "delpher": "MMKB23:001191015:mpeg21:a00045",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1912-10-13",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 1,
+   "o": "Helmond",
+   "plaats": "Venlo",
+   "gf": 0,
+   "ga": 2,
+   "note": "Weinig publiek; de voorhoede schoot tekort. Eerste thuiswedstrijd in de competitie.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-10-15",
+     "rubriek": "Sport en Spel: V.V.V. – Helmond 0-2 (verslag)",
+     "delpher": "MMGAVL01:000006037:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1912-10-20",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 0,
+   "o": "GSC (Roermond)",
+   "plaats": "Roermond",
+   "gf": 1,
+   "ga": 2,
+   "note": "VVV met drie invallers.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-10-22",
+     "rubriek": "Sport en Spel: G.S.C. I – V.V.V. 1 2-1 (verslag)",
+     "delpher": "MMGAVL01:000006043:mpeg21:a0021",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1912-10-27",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 0,
+   "o": "Valkenburg",
+   "plaats": "Valkenburg",
+   "gf": 5,
+   "ga": 2,
+   "note": "Eerste overwinning van het seizoen; VVV speelde 'beter dan ooit', na de koninklijke goedkeuring van de statuten.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-10-29",
+     "rubriek": "Sport en Spel: Valkenberg – V.V.V. 2-5",
+     "delpher": "MMGAVL01:000006049:mpeg21:a0018",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1912-10-30",
+     "rubriek": "Sport: V.V.V. eerste overwinning, met 5-2 bij Valkenburg",
+     "delpher": "MMKB23:001191060:mpeg21:a00037",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1912-11-17",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 1,
+   "o": "MSV",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 0,
+   "note": "Wélverdiende overwinning; vrijwel de hele tweede helft was VVV de baas.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-11-21",
+     "rubriek": "Sport en Spel: V.V.V. – M.S.V. 2-0, een wélverdiende overwinning (verslag)",
+     "delpher": "MMGAVL01:000006072:mpeg21:a0051",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-11-19",
+     "rubriek": "Sport en Spel: V.V.V. – M.S.V. uitslag 2-0",
+     "delpher": "MMGAVL01:000006067:mpeg21:a0006",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1912-11-24",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 1,
+   "o": "GSC (Roermond)",
+   "plaats": "Venlo",
+   "gf": 0,
+   "ga": 1,
+   "note": "VVV speelde volgens de krant goed, maar een ongeschikte scheidsrechter beïnvloedde de wedstrijd ('5-0 had verdiend geweest').",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-11-26",
+     "rubriek": "Sport en Spel: V.V.V. – G.S.C. 0-1",
+     "delpher": "MMGAVL01:000006076:mpeg21:a0011",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1912-11-26",
+     "rubriek": "Binnenland: G.S.C. wint van V.V.V. met 1-0",
+     "delpher": "MMKB23:001191114:mpeg21:a00006",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1912-12-01",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Limburgsch bondselftal",
+   "plaats": "Venlo",
+   "gf": 0,
+   "ga": 0,
+   "note": "Het Limburgsche bondselftal speelde aan De Kraal tegen het eerste elftal; VVV was de betere ploeg, Faessen was de beste speler van het veld.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-12-05",
+     "rubriek": "Sport en Spel: Limb. Bonds Elftal – V.V.V. I 0-0 (verslag)",
+     "delpher": "MMGAVL01:000006087:mpeg21:a0010",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1912-12-25",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Robur et Velocitas",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 4,
+   "note": "Eerste Kerstdag, bij zeer slecht weer. Tweede Kerstdag speelde het 2e elftal 1-0 gewonnen tegen Spielverein Gladbach.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1912-12-28",
+     "rubriek": "Sport en Spel: V.V.V. – Robur et Velocitas 2-4 (verslag)",
+     "delpher": "MMGAVL01:000006103:mpeg21:a0019",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1913-01-05",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 1,
+   "o": "MVV",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 1,
+   "ht": "1-1",
+   "note": "MVV (kampioen van de afdeling) won uit een penalty (Colenbrander) de 0-1; Drost maakte de gelijkmaker, en na de rust maakte VVV de 2-1. Scheidsrechter Van Rooij. Eerste thuiszege van VVV op MVV in de competitie.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-01-07",
+     "rubriek": "Sport en Spel: V.V.V. klopt M.V.V. in een prachtwedstrijd, 2-1 (verslag)",
+     "delpher": "MMGAVL01:000032289:mpeg21:a0010",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1913-01-08",
+     "rubriek": "Sport: V.V.V. een 2-1 overwinning op M.V.V.",
+     "delpher": "MMKB23:001190013:mpeg21:a00047",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd"
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1913-02-02",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 0,
+   "o": "MSV",
+   "plaats": "Maastricht",
+   "gf": 1,
+   "ga": 0,
+   "note": "Uitwedstrijd, door de concurrentie een week uitgesteld. VVV had drie invallers; het enige doelpunt viel na de rust (linksbinnen, uit een voorzet van rechts). Terrein aan de Meerssenerweg.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-02-04",
+     "rubriek": "Sport en Spel: V.V.V. klopt M.S.V. met 1-0 (verslag)",
+     "delpher": "MMGAVL01:000032316:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1913-02-23",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 0,
+   "o": "Helmond",
+   "plaats": "Helmond",
+   "gf": 2,
+   "ga": 0,
+   "note": "VVV won met 2-0 (de kop in de Nieuwe Venlosche Courant leest door OCR '8-0', de tekst zegt 2-0). De overwinning bracht VVV op de tweede plaats.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-02-25",
+     "rubriek": "Sport en Spel: V.V.V. wint in Helmond met 2-0 (verslag)",
+     "delpher": "MMGAVL01:000032336:mpeg21:a0012",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-02-22",
+     "rubriek": "Sport: aankondiging Helmond I – V.V.V. I",
+     "delpher": "MMGAVL01:000032332:mpeg21:a0006",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1913-03-02",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "NEC",
+   "plaats": "Venlo",
+   "gf": 1,
+   "ga": 2,
+   "note": "Weinig spectaculair; VVV had drie invallers en was de meerdere, maar scoorde niet genoeg. NEC speelde in de Oostelijke 2e klasse.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-03-06",
+     "rubriek": "Sport en Spel: V.V.V. – N.E.C. 1-2 (verslag)",
+     "delpher": "MMGAVL01:000032342:mpeg21:a0016",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
   },
   {
    "seizoen": "1912-1913",
@@ -2612,6 +4983,120 @@
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1913-03-26",
      "rubriek": "Tienjarig bestaan V.V.V. – verslag"
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1913-03-30",
+   "tp": "A",
+   "c": "C",
+   "competitie": "2e klasse Zuid B",
+   "h": 1,
+   "o": "Valkenburg",
+   "plaats": "Venlo",
+   "gf": 0,
+   "ga": 0,
+   "note": "Uitgesteld van 29-12-1912 (terrein afgekeurd). Scheidsrechter Verstappen. Daarmee was de competitie afgelopen: VVV tweede met 10 gespeeld, 11 punten, 13-11.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-04-01",
+     "rubriek": "Sport en Spel: V.V.V. 1 – Valkenburg 1 0-0 (verslag)",
+     "delpher": "MMGAVL01:000032367:mpeg21:a0014",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-03-29",
+     "rubriek": "Sport en Spel: aankondiging V.V.V. I – Valkenburg I",
+     "delpher": "MMGAVL01:000032363:mpeg21:a0006",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1913-04-27",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Germania (Hilden)",
+   "plaats": "Venlo",
+   "gf": 8,
+   "ga": 1,
+   "note": "In iedere helft vier goals voor VVV, Germania scoorde één keer na de rust. Warm weer.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-04-30",
+     "rubriek": "Sport en Spel: V.V.V. I – Germania I 8-1 (verslag)",
+     "delpher": "MMGAVL01:000032391:mpeg21:a0005",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1913-05-01",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Helmond",
+   "plaats": "Helmond",
+   "gf": 3,
+   "ga": 1,
+   "note": "Hemelvaartsdag; VVV met zes invallers.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-05-03",
+     "rubriek": "Sport en Spel: Helmond – V.V.V. 1-3 (verslag)",
+     "delpher": "MMGAVL01:000032393:mpeg21:a0009",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true
+  },
+  {
+   "seizoen": "1912-1913",
+   "d": "1913-05-04",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "VfB 1903 Kleve",
+   "plaats": "Venlo",
+   "gf": 2,
+   "ga": 1,
+   "note": "Kleve (in witte tricots) kwam voor de rust op 0-0; na rust 0-1, Vullinghs maakte gelijk, Van Gasselt (uit een voorzet van Paes) maakte vijf minuten voor het einde de winnende goal. De kop in de krant leest door OCR '3-1', de tekst volgt 2-1.",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1913-05-06",
+     "rubriek": "Sport en Spel: V.V.V. wint van Cleve met 2-1 (verslag)",
+     "delpher": "MMGAVL01:000032396:mpeg21:a0006",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
     }
    ],
    "status": "één bron",
