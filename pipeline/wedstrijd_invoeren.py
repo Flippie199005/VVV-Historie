@@ -11,7 +11,7 @@ een item `nieuwe_persoon`.
 Regels per veld:
   uitslag      moet in beide gelijk zijn, anders wordt er niets ingevoerd (melding)
   ruststand    als beide hem geven en hij gelijk is
-  toeschouwers: één bron is genoeg (besluit Dave 12-12-2026); geven beide een ander aantal, dan ESPN + melding
+  toeschouwers en scheidsrechter: één bron is genoeg (besluit Dave 12/14-12-2026); geven beide een ander aantal, dan ESPN + melding
   scheidsrechter  als beide hem geven (ESPN geeft hem meestal niet) en hij gelijk is
   doelpunten   alleen als elk doelpunt in beide bronnen staat (zelfde minuut ±1, zelfde VVV-speler); anders leeg
   opstelling   alleen als de basiself van VVV in beide gelijk is; wissels met minuut als beide ze geven
@@ -234,8 +234,11 @@ def samenvoegen(fix, e, w, pers):
         v['a'] = e['a'] or w['a']
         if e['a'] and w['a'] and e['a'] != w['a']: meld(f"{fix['d']}: toeschouwers ESPN {e['a']}, Wikipedia {w['a']}; ESPN ingevoerd")
         elif not (e['a'] and w['a']): meld(f"{fix['d']}: toeschouwers alleen bij {'ESPN' if e['a'] else 'Wikipedia'} ({v['a']}); ingevoerd (één bron is genoeg)")
-    if e['rf'] and w['rf'] and kaal(e['rf']) == kaal(w['rf']): v['rf'] = w['rf']
-    elif w['rf'] or e['rf']: meld(f"{fix['d']}: scheidsrechter alleen bij {'Wikipedia' if w['rf'] else 'ESPN'} ({w['rf'] or e['rf']}); niet ingevoerd")
+    # scheidsrechter: één bron is genoeg (besluit Dave 14-12-2026); Wikipedia geeft meestal de volledige naam
+    if e['rf'] or w['rf']:
+        v['rf'] = w['rf'] or e['rf']
+        if e['rf'] and w['rf'] and kaal(e['rf']) != kaal(w['rf']): meld(f"{fix['d']}: scheidsrechter ESPN {e['rf']}, Wikipedia {w['rf']}; Wikipedia ingevoerd")
+        elif not (e['rf'] and w['rf']): meld(f"{fix['d']}: scheidsrechter alleen bij {'Wikipedia' if w['rf'] else 'ESPN'} ({v['rf']}); ingevoerd (één bron is genoeg)")
     nieuwe = []
 
     def pid(naam_e, naam_w):

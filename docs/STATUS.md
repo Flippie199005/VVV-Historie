@@ -700,8 +700,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   Toeschouwers 3281 (ESPN) toegevoegd. **Chat A:** vul kaarten aan zodra een tweede bron ze heeft. De workflow slaat deze wedstrijd nu over (staat al in de data).
 
 **Openstaand**
-- Scheidsrechter bij automatische invoer: staat vaak maar in één bron (ESPN geeft hem niet). Nu niet
-  ingevoerd; besluit Dave nodig of één bron hier genoeg is. (Toeschouwers: één bron is genoeg, besluit 12-12-2026, ingebouwd.)
+- Toeschouwers en scheidsrechter bij automatische invoer: één bron is genoeg (besluit Dave 12-12 en 14-12-2026), ingebouwd.
+  Mogelijke extra bron scheidsrechter: de wekelijkse aanstellingen op knvb.nl (nog niet ingebouwd; vooraf gepubliceerd,
+  vaak alleen de achternaam).
 - Uitbreidingen, één voor één met Dave: sponsors (`seizoensinfo`), personen op teamfoto's, het ene automatische updatemechanisme.
 - Reeksen en minuten nog naar `stats.json` (verzoek 1).
 - `README.md` en `AGENTS.md` noemen `site/claude/` nog niet bij de mappen en verantwoordelijkheden.
