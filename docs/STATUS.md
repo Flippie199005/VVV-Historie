@@ -305,6 +305,24 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     geen opstellingen, doelpuntenmakers, scheidsrechters of ruststanden ingevoerd (verslagen niet
     stuk voor stuk gelezen).
 
+- Blok 1927-1930 (14-12-2026), via Delpher (nog geen knipsels of boekgegevens ontvangen; die gaan bij binnenkomst voor):
+  - 49 competitieduels 2e klasse B Zuid (plus het gestaakte HEC-duel, zie onder) ingevoerd, telkens met uitslag, thuis/uit, speelplaats en minstens twee kranten
+    (krant + datum + Delpher-sleutel; vooral Limburger Koerier, Nieuwe Venlosche Courant, Nieuwe Tilburgsche Courant,
+    De Zuid-Willemsvaart): 1927-28 (18: 11-1-6, 44-35), 1928-29 (15: 10-2-3, 41-15) en 1929-30 (16: 11-4-1, 61-16).
+    Voor elk seizoen klopt de som met de eindstand in `standen`;
+  - ruststand, scheidsrechter en (waar de verslagen die geven) het scoreverloop met makers en geschatte minuten
+    ingevoerd; waar de volgorde van de doelpunten niet is te achterhalen (bijv. Helmond–VVV 4-1, 16-10-1927, en VVV–Boxtel 8-1,
+    28-4-1929) staan de bekende makers in de notitie en is geen `ev` ingevoerd;
+  - **HEC–VVV 3-3 (31-3-1929)** staat als type X: de uitslagenlijsten van 2-4-1929 melden "gest." (gestaakt), de eindstand
+    telt het duel niet mee (VVV 15 gespeeld) en het is niet overgespeeld;
+  - **bekerduels gecorrigeerd:** voetbalarchieven.nl had de twee bekerduels van april 1928 een week te laat. Heerlen Sport–VVV
+    2-3 is gespeeld op 15-4-1928 (derde ronde, NVC 16-4; opstelling en scoreverloop ingevoerd) en Eindhoven–VVV 7-2 op 22-4-1928
+    (meerdere kranten 23-4); daarmee vervalt de botsing met de competitiewedstrijd VVV–Gudok van 29-4-1928. Palemig–VVV 0-2
+    (30-3-1930, tweede ronde) is met Het Volk bevestigd;
+  - vriendschappelijk VVV–VOS 3-2 (19-5-1929, Limburger Koerier 21-5, `één bron`), gespeeld toen de fusie VVV–VOS ("VV Venlo")
+    werd besproken; de VVV-jaarvergadering verwierp die fusie (Limburger Koerier 22-5-1929);
+  - `check.py` 0 fouten, `node test.js` en `test_claude.js` (260/260) zonder fouten.
+
 **Openstaand**
 - Blok 1931-1935 (twijfelgevallen; boeken en knipsels kunnen dit beslechten):
   - **VVV–Picus, twee keer thuis (vraag aan Dave).** Op 13-5-1934 (2-4, "laatste competitiewedstrijd" volgens de Limburger
@@ -592,7 +610,37 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Holthuysen/Holthuijzen, Grosveld/Grosfeld, van Leersum, Tusveld en Weber moeten bij invoer tegen
     de bestaande spelers worden gecontroleerd. De promotie 1942 staat nu in `nacompetitie.json` (zie blok Promotiecompetitie 1942).
 
+- Blok 1927-1930 (aanvullingen; knipsels en boeken kunnen dit beslechten):
+  - **Opstellingen** ontbreken bij alle competitieduels (alleen uitslag, scoreverloop en soms namen in de notitie);
+    alleen bij Heerlen Sport–VVV (15-4-1928) staat de opstelling erin. Daar zijn maar twee van de drie VVV-doelpunten aan
+    een speler toe te wijzen (Vallen, Tax); het derde (na een actie van Brüll) heeft geen maker, daarom staat dit duel in
+    `docs/CONTROLE.md` onder "doelpunten in de opstelling kloppen niet met de uitslag". "Tax" komt uit het OCR-verslag;
+    Alberts, Laumen, Veroliemeulen en Maquiné zijn nieuwe namen in het amateurblok.
+  - **Namen uit OCR:** Driessen ("Duissen"), A. Nagtzaem, Van Stiphout, Julicher, Stikkelbroek (bij VOS; in 1928 als doelman,
+    in 1929 als doelpuntenmaker) en "de oudste Heger" (welke Heger is niet vastgelegd). Scheidsrechters staan zoals de krant
+    ze noemt (v.d. Dungen, v.d. Hove); P. Straus, H.W.J. Colen en J.A. Plasmeijer komen uit het programma.
+  - **Van de Perre en Heger** gingen begin 1928 naar Staatsmijn Emma (verslag VVV–Tegelen 29-1-1928); Van de Perre ontbrak
+    ook in de verslagen van 16-9-1928 en 24-3-1929 en speelde in 1929-30 weer mee. Dit staat alleen in de notities; de
+    seizoenselftallen zijn niet aangepast.
+  - **Rode kaart:** Pannemans werd op 14-10-1928 (VVV–Sittard 6-1) na een trap uit het veld gestuurd; staat alleen in de notitie.
+  - **Toeschouwers** staan alleen in de notities (Tegelen 29-1-1928 ca. 3000, Tegelen 24-3-1929 ca. 2800, De Valk 8-12-1929 ruim
+    1000), want het amateurblok geeft `a` niet door (zie hieronder).
+  - **HEC–VVV 3-3 (31-3-1929, gestaakt):** reden niet gevonden; een verslag uit een Waalwijkse of Tilburgse krant van 1-4-1929
+    kan de reden aanvullen en zeggen of de 3-3 bij de staking al telde.
+  - **Oefenduels niet ingevoerd** (alleen Limburger Koerier, één bron): RFC–VVV 3-1 en VVV–RFC 3-2 (zomer 1927), VVV–Quick
+    (Nijmegen) 2-7 (circa 23-8-1927), het Heidsieck-toernooi in Tilburg (mei 1928; "ADO–VVV 4-1", onduidelijk of het VVV Venlo
+    is). De zomerprogramma's van 1928 en 1929 en overige vriendschappelijke duels zijn niet doorzocht.
+  - **Bekerduels:** van Eindhoven–VVV (22-4-1928) en Palemig–VVV (30-3-1930) is alleen de uitslag uit lijsten bekend (geen verslag
+    gelezen); de ronde van het Eindhoven-duel is niet vastgesteld.
+  - Noord-Limburgs Dagblad staat niet in Delpher; verslagen daaruit (vooral voor de volgorde van doelpunten en opstellingen)
+    kunnen de gegevens van dit blok aanvullen of corrigeren.
+
 **Klaar voor andere chat**
+- **A/C, `personen_ids.tsv` (blok 1927-1930, 14-12-2026):** `build.py` heeft de nieuwe spelers Laumen, Maquiné en Veroliemeulen
+  toegevoegd (alleen aanvullingen). Of ze al in een ander blok onder een andere spelling staan, is niet nagegaan.
+- **C, `build_controle.py`:** de bekerwedstrijd Heerlen Sport–VVV (15-4-1928) staat onder "doelpunten in de opstelling kloppen niet
+  met de uitslag" omdat de maker van het derde doelpunt niet bekend is. Een manier om "maker onbekend" aan te geven zou die
+  melding kunnen onderdrukken.
 - **A, `build_data.py`, geboortedatum via voorletter (11-12-2026):** Wiel Heger (`wiel-heger`, alleen amateurduels
   najaar 1954) krijgt in `data.json` de geboorte- en sterfdatum van Willy Heger (1928-08-26 / 2004-06-21). Oorzaak: de
   terugval in het blok *overlijdensdata spelers* koppelt bij een speler zonder geboortedatum op achternaam + eerste
