@@ -435,6 +435,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **PSV–VVV 6-2** (Eindhoven; rust 3-2; afscheid van Jan van den Broek). Ingevoerd op **21-8-1937**, niet 22-8: zie
     Openstaand. Het scoreverloop is compleet, maar de makers van de twee VVV-doelpunten zijn niet bekend. Opstelling: alleen
     Simons en Everaerts (NVC 25-8);
+    **Aangevuld (14-12-2026, opgave Dave):** het verslag in de NVC van 24-8-1937 (`MMGAVL01:000023523:mpeg21:a0051`, onder
+    het wielerartikel "Van de Vijver's kampioenschap") geeft de volledige opstelling: Johan Niessen; Simons, Everaerts; Grosveld,
+    v.d. Horst, S. Heger; Pannemans, Jan Heger, Schreurs, Jans, Pierre Bouten (de krant schrijft "Pannemens", "Everaedts",
+    "Grosfeldt"). Schreurs was invaller-midvoor, Jans–Bouten één vleugel, S. Heger ("Mondje", na zijn afscheid van 15-8 "nog gauw
+    even van stal gehaald") linkshalf. Scoreverloop nu met makers: 1-0 Oomens (15'), 2-0 Drouen (16'), 2-1 en 2-2 Schreurs
+    (2-1 uit een pass van Jan Heger), 3-2 Drouen (40', buitenspel), 4-2 Van den Broek (strafschop, 46'), 5-2 Oomens, 6-2 Drouen
+    (89'); minuten bij benadering. Scheidsrechter Geenen. VVV speelde met 4 reserves, zonder Bakhuys en Holthuysen; voor Niessen
+    was het zijn eerste wedstrijd voor VVV (`stats.json` → `eerste_wedstrijd` is nu 21-8-1937). Ruststand 3-2 klopt.
+    Status `bevestigd` (uitslag in twee bronnen), `een_bron` weg. Verschil met het Eindhovensch Dagblad: dat noemt "Drouen en
+    Oomens" voor de eerste twee doelpunten zonder volgorde; de NVC-volgorde (1-0 Oomens, 2-0 Drouen) is gevolgd. De NVC schrijft
+    "Dronen", het ED "Drouen"; in `ev` blijft "Drouen" staan (beide in de notitie). `check.py` 0 fouten, `node test.js` en
+    `test_claude.js` (260/260) zonder fouten.
   - **VVV–MGS 5-1** (5-9-1937, De Kraal, LVB-wisselschild): `soort: "toernooi"`, `rd: "3e ronde"` zoals in de bondsuitslagen
     (LK 15-9); de voorbeschouwingen noemen het de 2e ronde (staat in de notitie). Er is geen verslag; de uitslag staat in
     NVC 11-9 en LK 15-9;
@@ -477,7 +489,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Blok ontbrekende duels 1937-38 (vragen aan Dave; knipsels en boeken kunnen dit beslechten):
   - **Datum PSV–VVV:** opgegeven als 22-8-1937. Het Eindhovensch Dagblad (23-8) schrijft "Zaterdagnamiddag", De Telegraaf
     (zondag 22-8) schrijft "gisteravond", en Holthuysen speelde op zondag 22-8 met het Limburgse elftal tegen Feyenoord. Daarom
-    is 21-8-1937 ingevoerd. Komt 22-8 uit een van de boeken, dan graag de bron; dan beslist Dave.
+    is 21-8-1937 ingevoerd. Komt 22-8 uit een van de boeken, dan graag de bron; dan beslist Dave. (De NVC van 24-8 noemt geen
+    dag, maar meldt wel dat Holthuysen ontbrak.)
+  - **Drouen of Dronen (PSV):** het Eindhovensch Dagblad schrijft "Drouen", de NVC "Dronen"; beide consequent. Nu "Drouen"
+    (krant van PSV's eigen stad). Een PSV-bron of opstelling uit 1937 kan dit beslechten.
   - **Rest van Venlo 31-10-1937:** dit duel komt uit eerder onderzoek naar Gijs Nass (Dave, 14-12-2026); er is geen knipsel of
     boekgegeven. De uitslag is in Delpher niet te vinden (NVC en LK van 30-10 t/m 13-11-1937 doorzocht, ook op Nass/Jansen).
     Daarom blijft de status `uitslag ontbreekt`. Wordt de uitslag gevonden, dan gaat de status naar `één bron`.
@@ -888,9 +903,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **C, brondata-status `uitslag ontbreekt`:** nieuw in `amateur/wedstrijden.json` (uitleg in `_uitleg`). `build_data.py` laat zo'n duel al
   weg, omdat alleen `één bron` en `bevestigd` meegaan. Graag in `DATAMODEL.md` (brondata amateurtijd) noemen als dat gewenst is, en
   nagaan of `scripts/merge_voetbalarchieven.py` er niets mee doet (het script kijkt alleen naar `datum ontbreekt`).
-- **A, `een_bron` (aanvulling op het bestaande punt):** PSV–VVV (21-8-1937) en VVV–Picus (29-5-1938) hebben in de brondata
-  `een_bron: true`, maar elk meer bronregels (datum of aankondiging uit een andere krant). Daardoor krijgen ze op de site geen
-  markering. VVV–Tegelen (26-5-1938) heeft hetzelfde: aankondiging plus verslag.
+- **A, `een_bron` (aanvulling op het bestaande punt):** VVV–Picus (29-5-1938) heeft in de brondata `een_bron: true`, maar meer
+  bronregels (aankondiging uit een andere krant). Daardoor krijgt het duel op de site geen markering. VVV–Tegelen (26-5-1938) heeft
+  hetzelfde: aankondiging plus verslag. (PSV–VVV 21-8-1937 is afgehandeld: de uitslag staat nu in twee verslagen, status
+  `bevestigd`.)
 
 ## C – Schema & automatisering
 

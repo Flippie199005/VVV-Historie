@@ -23456,6 +23456,7 @@
      "delpher": "MMKB27:017812046:mpeg21:a00067",
      "velden": [
       "uitslag",
+      "doelpunten",
       "verslag"
      ]
     },
@@ -23470,6 +23471,20 @@
     },
     {
      "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-08-24",
+     "rubriek": "P.S.V.—V.V.V. 6—2 (verslag, onder \"Van de Vijver's kampioenschap\")",
+     "delpher": "MMGAVL01:000023523:mpeg21:a0051",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "opstelling",
+      "doelpunten",
+      "scheidsrechter",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
      "datum": "1937-08-25",
      "rubriek": "V.V.V.—Longa: voorbeschouwing (backlinie Simons—Everaets speelde te Eindhoven tegen Philips)",
      "delpher": "MMGAVL01:000023527:mpeg21:a0049",
@@ -23478,11 +23493,19 @@
      ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true,
+   "status": "bevestigd",
    "spelers": [
+    "Johan Niessen",
     "Simons",
-    "Everaerts"
+    "Everaerts",
+    "Grosveld",
+    "v.d. Horst",
+    "S. Heger",
+    "Pannemans",
+    "Jan Heger",
+    "Schreurs",
+    "Jans",
+    "Pierre Bouten"
    ],
    "ev": [
     {
@@ -23491,7 +23514,8 @@
       1,
       0
      ],
-     "p": "Drouen"
+     "m": "15",
+     "p": "Oomens"
     },
     {
      "v": 0,
@@ -23499,21 +23523,24 @@
       2,
       0
      ],
-     "p": "Oomens"
+     "m": "16",
+     "p": "Drouen"
     },
     {
      "v": 1,
      "s": [
       2,
       1
-     ]
+     ],
+     "p": "Schreurs"
     },
     {
      "v": 1,
      "s": [
       2,
       2
-     ]
+     ],
+     "p": "Schreurs"
     },
     {
      "v": 0,
@@ -23521,6 +23548,7 @@
       3,
       2
      ],
+     "m": "40",
      "p": "Drouen"
     },
     {
@@ -23538,20 +23566,24 @@
      "s": [
       5,
       2
-     ]
+     ],
+     "p": "Oomens"
     },
     {
      "v": 0,
      "s": [
       6,
       2
-     ]
+     ],
+     "m": "89",
+     "p": "Drouen"
     }
    ],
-   "note": "Oefenduel in Eindhoven, op zaterdagmiddag 21-8-1937 (Eindhovensch Dagblad: 'Zaterdagnamiddag'; De Telegraaf van zondag 22-8: 'gisteravond'). Afscheidswedstrijd van PSV-international Jan van den Broek, die vooraf werd gehuldigd en direct na rust een strafschop benutte (minuut bij benadering). VVV kwam van 2-0 terug tot 2-2; de makers worden niet genoemd. De Venlose doelman voorkwam een hogere uitslag. Holthuysen speelde de dag erna (22-8) met het Limburgse K.N.V.B.-elftal tegen Feyenoord (NVC 23-8).",
+   "note": "Oefenduel in Eindhoven, op zaterdagmiddag 21-8-1937 (Eindhovensch Dagblad: 'Zaterdagnamiddag'; De Telegraaf van zondag 22-8: 'gisteravond'). Afscheidswedstrijd van PSV-international Jan van den Broek, die vooraf werd gehuldigd. Revanche van PSV voor het gelijke spel aan De Kraal (15-8). VVV speelde met 4 reserves, zonder Bakhuys en Holthuysen (die de dag erna, 22-8, met het Limburgse K.N.V.B.-elftal tegen Feyenoord speelde; NVC 23-8). Doelman Johan Niessen speelde zijn eerste wedstrijd voor VVV ('krijgt zijn eerste pil in V.V.V. dienst'); S. Heger ('Mondje') werd na zijn afscheid van 15-8 'nog gauw even van stal gehaald'. Scoreverloop volgens de NVC (24-8): 1-0 Oomens na een kwartier, direct daarna 2-0 Drouen, dan twee keer invaller-midvoor Schreurs (2-1 uit een pass van Jan Heger, 2-2 met een hoog schot), 3-2 Drouen 5 minuten voor rust uit buitenspelpositie, 4-2 strafschop Van den Broek direct na rust (voor een schouderduwtje), 5-2 Oomens, 6-2 Drouen aan het eind (minuten bij benadering). Het Eindhovensch Dagblad noemt 'Drouen en Oomens' als makers van de eerste twee doelpunten, zonder volgorde; de NVC geeft de volgorde 1-0 Oomens, 2-0 Drouen. De NVC schrijft de PSV-speler steeds 'Dronen', het Eindhovensch Dagblad 'Drouen'. De NVC noemt de uitslag geflatteerd; de Venlose doelman voorkwam een hogere uitslag.",
    "datum_notitie": "Ook opgegeven als zondag 22-8-1937; de kranten geven zaterdag 21-8-1937.",
-   "spelers_notitie": "Alleen de backs Simons en Everaerts, die de NVC van 25-8 noemt; verder geen VVV-spelers bekend.",
-   "verlenging": 0
+   "spelers_notitie": "Volledige opstelling uit het verslag van de NVC (24-8): Niessen; Simons, Everaerts; Grosveld, v.d. Horst, S. Heger; Pannemans, Jan Heger, Schreurs, Jans, Bouten. Schreurs speelde als invaller-midvoor, Jans en Bouten vormden één vleugel en S. Heger was linkshalf; Grosveld dwaalde voortdurend af naar de spil- en linkshalfplaats. J. Heger is Jan Heger (het verslag noemt hem bij naam); S. Heger is de oudere linkshalf 'Mondje'. De krant schrijft 'Pannemens', 'Everaedts' en 'Grosfeldt'. De NVC van 25-8 noemt de backs Simons en Everaerts ook.",
+   "verlenging": 0,
+   "rf": "Geenen"
   },
   {
    "seizoen": "1937-1938",
