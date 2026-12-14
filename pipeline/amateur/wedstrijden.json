@@ -23478,7 +23478,7 @@
   },
   {
    "seizoen": "1943-1944",
-   "competitie": "Promotie 2e klasse",
+   "competitie": "Beslissingswedstrijden 2e klasse C",
    "tp": "A",
    "c": "P",
    "h": 0,
@@ -23487,7 +23487,7 @@
    "gf": 4,
    "ga": 2,
    "plaats": "Valkenswaard",
-   "note": "Eerste promotieduel 2e klasse. Bronnen wijken af: De Zuid-Willemsvaart (13-3-1944) en Nieuwe Venlosche Courant melden 2-4; De Telegraaf (13-3-1944) meldt 2-1 (rust 1-1), vermoedelijk een misgelezen of afwijkende uitslag. Voetbalarchieven.nl noemt \"3-1 en 4-1\" voor beide duels met De Valk; 4-1 komt niet overeen met de kranten (4-2). Uitslag 4-2 overgenomen uit De Zuid-Willemsvaart en de Nieuwe Venlosche Courant.",
+   "note": "Eerste beslissingswedstrijd tegen De Valk, kampioen van 2e klasse C in 1942-43 (dat seizoen kende geen promotie). De winnaar ging naar de promotiecompetitie voor de 1e klasse Zuid. Bronnen wijken af: De Zuid-Willemsvaart (13-3-1944) en Nieuwe Venlosche Courant melden 2-4; De Telegraaf (13-3-1944) meldt 2-1 (rust 1-1), vermoedelijk een misgelezen of afwijkende uitslag. Voetbalarchieven.nl noemt \"3-1 en 4-1\" voor beide duels met De Valk; 4-1 komt niet overeen met de kranten (4-2). Uitslag 4-2 overgenomen uit De Zuid-Willemsvaart en de Nieuwe Venlosche Courant.",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant",
@@ -23510,7 +23510,7 @@
   },
   {
    "seizoen": "1943-1944",
-   "competitie": "Promotie 2e klasse",
+   "competitie": "Beslissingswedstrijden 2e klasse C",
    "tp": "A",
    "c": "P",
    "h": 1,
@@ -23541,6 +23541,270 @@
    "status": "bevestigd"
   },
   {
+   "d": "1944-03-26",
+   "h": 0,
+   "o": "Sittardsche Boys",
+   "gf": 4,
+   "ga": 1,
+   "plaats": "Sittard",
+   "bronnen": [
+    {
+     "naam": "Schiedamsch Dagblad",
+     "datum": "1944-03-27",
+     "url": "https://schiedam.courant.nu/issue/SD/1944-03-27/edition/0/page/3",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "RSSSF – Netherlands 1943/44 (kruistabel promotiecompetitie District Zuid)",
+     "url": "https://rsssf.org/tablesn/ned1944.html",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Eerste duel van VVV in de promotiecompetitie om één plaats in de 1e klasse Zuid (met Limburgia, Sittardsche Boys, Goes en TSC).",
+   "seizoen": "1943-1944",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "tp": "A",
+   "c": "P"
+  },
+  {
+   "d": "1944-04-02",
+   "h": 1,
+   "o": "TSC",
+   "gf": 4,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1943/44 (kruistabel promotiecompetitie District Zuid)",
+     "url": "https://rsssf.org/tablesn/ned1944.html",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Datum afgeleid: het duel valt tussen 27-3 en 15-4-1944; op 9-4 speelde TSC thuis tegen Sittardsche Boys (volgens de PZC van 8-4 het tweede thuisduel van TSC), dus vermoedelijk zondag 2-4-1944 (2e paasdag 10-4 kan ook). Uitslag uit RSSSF; past bij de standen in het Twentsch Nieuwsblad van 17-4 (VVV 3 duels, 4 punten) en het Dagblad voor Leiden van 1-5 (VVV 4 duels, 11-4).",
+   "seizoen": "1943-1944",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "tp": "A",
+   "c": "P"
+  },
+  {
+   "d": "1944-04-16",
+   "h": 0,
+   "o": "Goes",
+   "gf": 1,
+   "ga": 2,
+   "plaats": "Goes",
+   "bronnen": [
+    {
+     "naam": "Twentsch nieuwsblad",
+     "datum": "1944-04-17",
+     "delpher": "MMSAEN01:000061168:mpeg21:p002",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Zuidhollandsch Dagblad",
+     "datum": "1944-04-17",
+     "url": "https://leiden.courant.nu/issue/ZHD/1944-04-17/edition/0/page/2",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "RSSSF – Netherlands 1943/44 (kruistabel promotiecompetitie District Zuid)",
+     "url": "https://rsssf.org/tablesn/ned1944.html",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Volgens het Twentsch Nieuwsblad een onverwachte nederlaag.",
+   "seizoen": "1943-1944",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "tp": "A",
+   "c": "P"
+  },
+  {
+   "d": "1944-04-23",
+   "h": 1,
+   "o": "Goes",
+   "gf": 2,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Haarlemsche Courant",
+     "datum": "1944-04-24",
+     "url": "https://nha.courant.nu/issue/HC/1944-04-24/edition/0/page/3",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Dagblad voor Leiden en Omstreken",
+     "datum": "1944-04-24",
+     "url": "https://leiden.courant.nu/issue/DLO/1944-04-24/edition/0/page/3",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "RSSSF – Netherlands 1943/44 (kruistabel promotiecompetitie District Zuid)",
+     "url": "https://rsssf.org/tablesn/ned1944.html",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "seizoen": "1943-1944",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "tp": "A",
+   "c": "P"
+  },
+  {
+   "d": "1944-05-06",
+   "h": 0,
+   "o": "Limburgia",
+   "gf": 2,
+   "ga": 3,
+   "plaats": "Brunssum",
+   "bronnen": [
+    {
+     "naam": "RSSSF – Netherlands 1943/44 (kruistabel promotiecompetitie District Zuid)",
+     "url": "https://rsssf.org/tablesn/ned1944.html",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Twentsch nieuwsblad",
+     "datum": "1944-05-03",
+     "delpher": "MMSAEN01:000061218:mpeg21:p002",
+     "velden": [
+      "datum"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Gespeeld op zaterdag 6-5-1944 om 18.00 uur (aankondiging Twentsch Nieuwsblad 3-5 en PZC 6-5). Uitslag uit RSSSF; past bij de stand in het Algemeen Handelsblad van 15-5 (VVV na 6 duels 7 punten, 14-8). VVV was op 30-4 vrij.",
+   "seizoen": "1943-1944",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "tp": "A",
+   "c": "P"
+  },
+  {
+   "d": "1944-05-14",
+   "h": 1,
+   "o": "Limburgia",
+   "gf": 1,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Algemeen Handelsblad",
+     "datum": "1944-05-15",
+     "delpher": "KBNRC01:000047322:mpeg21:p002",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Zuidhollandsch Dagblad",
+     "datum": "1944-05-15",
+     "url": "https://leiden.courant.nu/issue/ZHD/1944-05-15/edition/0/page/2",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "RSSSF – Netherlands 1943/44 (kruistabel promotiecompetitie District Zuid)",
+     "url": "https://rsssf.org/tablesn/ned1944.html",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "seizoen": "1943-1944",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "tp": "A",
+   "c": "P"
+  },
+  {
+   "d": "1944-05-21",
+   "h": 0,
+   "o": "TSC",
+   "gf": 5,
+   "ga": 2,
+   "plaats": "Oosterhout",
+   "bronnen": [
+    {
+     "naam": "Zuidhollandsch Dagblad",
+     "datum": "1944-05-22",
+     "url": "https://leiden.courant.nu/issue/ZHD/1944-05-22/edition/0/page/2",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "RSSSF – Netherlands 1943/44 (kruistabel promotiecompetitie District Zuid)",
+     "url": "https://rsssf.org/tablesn/ned1944.html",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "VVV hield hiermee nog een kleine kans op promotie (Zuidhollandsch Dagblad 22-5).",
+   "seizoen": "1943-1944",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "tp": "A",
+   "c": "P"
+  },
+  {
+   "d": "1944-05-28",
+   "h": 1,
+   "o": "Sittardsche Boys",
+   "gf": 2,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Dagblad Noord-Holland (Schager editie)",
+     "datum": "1944-05-30",
+     "url": "https://kranten.archiefalkmaar.nl/issue/DNHS/1944-05-30/edition/0/page/1",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "RSSSF – Netherlands 1943/44 (kruistabel promotiecompetitie District Zuid)",
+     "url": "https://rsssf.org/tablesn/ned1944.html",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Laatste wedstrijd van VVV vóór de oorlogsstop; daarna volgde pas op 4-11-1945 weer een officieel duel. Gespeeld in het pinksterweekend; de precieze dag (zondag 28-5 of 2e pinksterdag 29-5) is niet gevonden. Dagblad Noord-Holland (30-5) meldt het gelijke spel en de eindstand (Limburgia 12, Sittardsche Boys 11, VVV 10, Goes 6, TSC 1); de 2-2 komt uit RSSSF. VVV eindigde als derde; Limburgia promoveerde.",
+   "seizoen": "1943-1944",
+   "competitie": "Promotiecompetitie 1e klasse Zuid",
+   "tp": "A",
+   "c": "P"
+  },
+  {
    "seizoen": "1945-1946",
    "competitie": "1e Klasse Zuid II",
    "tp": "A",
@@ -23560,7 +23824,9 @@
     }
    ],
    "status": "bevestigd",
-   "d": "1945-11-04"
+   "d": "1945-11-04",
+   "plaats": "Venlo",
+   "note": "Eerste officiële wedstrijd na de oorlog (de competitie 1945-46 begon op de eerste zondag van november). Gespeeld op De Kraal, dat in de oorlog zwaar beschadigd was; venlonaren.net noemt dit de eerste naoorlogse wedstrijd op De Kraal (0-2 tegen Roermond), maar spreekt van een vriendschappelijk duel. Volgens RSSSF en voetbalarchieven.nl was het de eerste competitiewedstrijd."
   },
   {
    "seizoen": "1945-1946",

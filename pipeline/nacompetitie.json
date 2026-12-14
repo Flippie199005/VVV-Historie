@@ -1406,10 +1406,10 @@
  },
  "1943-1944": {
   "naam": "Promotiecompetitie 1944",
-  "opzet": "Promotie naar de 2e klasse (district IV, 1944): VVV, kampioen van 2e klasse C, speelde tegen De Valk. Alleen de duels van VVV zijn bekend; de overige groepsduels zijn niet uitgezocht, dus er is geen stand.",
+  "opzet": "Eerst twee beslissingswedstrijden tegen De Valk, kampioen van 2e klasse C in 1942-43 (dat seizoen kende geen promotie). Daarna een groep van vijf kampioenen van de 2e klasse in district IV (Limburgia, Sittardsche Boys, VVV, Goes en TSC), heen en terug, om één plaats in de 1e klasse Zuid. Limburgia promoveerde; VVV werd derde.",
   "groepen": [
    {
-    "naam": "Duels met De Valk",
+    "naam": "Beslissingswedstrijden 2e klasse C",
     "finale": true,
     "uitslagen": [
      [
@@ -1425,12 +1425,138 @@
       1
      ]
     ]
+   },
+   {
+    "naam": "Promotiecompetitie 1e klasse Zuid",
+    "uitslagen": [
+     [
+      "Sittardsche Boys",
+      "VVV",
+      1,
+      4
+     ],
+     [
+      "TSC",
+      "Goes",
+      0,
+      0
+     ],
+     [
+      "Limburgia",
+      "Sittardsche Boys",
+      4,
+      4
+     ],
+     [
+      "VVV",
+      "TSC",
+      4,
+      1
+     ],
+     [
+      "Goes",
+      "Limburgia",
+      1,
+      2
+     ],
+     [
+      "TSC",
+      "Sittardsche Boys",
+      3,
+      8
+     ],
+     [
+      "Goes",
+      "VVV",
+      2,
+      1
+     ],
+     [
+      "Sittardsche Boys",
+      "Limburgia",
+      3,
+      2
+     ],
+     [
+      "VVV",
+      "Goes",
+      2,
+      0
+     ],
+     [
+      "Limburgia",
+      "TSC",
+      4,
+      1
+     ],
+     [
+      "TSC",
+      "Limburgia",
+      0,
+      3
+     ],
+     [
+      "Sittardsche Boys",
+      "Goes",
+      0,
+      0
+     ],
+     [
+      "Limburgia",
+      "VVV",
+      3,
+      2
+     ],
+     [
+      "Goes",
+      "TSC",
+      6,
+      1
+     ],
+     [
+      "VVV",
+      "Limburgia",
+      1,
+      1
+     ],
+     [
+      "Sittardsche Boys",
+      "TSC",
+      8,
+      0
+     ],
+     [
+      "Goes",
+      "Sittardsche Boys",
+      1,
+      2
+     ],
+     [
+      "TSC",
+      "VVV",
+      2,
+      5
+     ],
+     [
+      "Limburgia",
+      "Goes",
+      5,
+      0
+     ],
+     [
+      "VVV",
+      "Sittardsche Boys",
+      2,
+      2
+     ]
+    ]
    }
   ],
   "bronnen": [
-   "De Zuid-Willemsvaart 13-03-1944 (De Valk–VVV 2-4) en 20-03-1944 (VVV–De Valk 3-1)",
-   "Nieuwe Venlosche Courant 13-03-1944 en 20-03-1944; Het Volk 20-03-1944"
+   "De Zuid-Willemsvaart 13-03-1944 (De Valk–VVV 2-4) en 20-03-1944 (VVV–De Valk 3-1); Nieuwe Venlosche Courant 13-03-1944 en 20-03-1944; Het Volk 20-03-1944",
+   "RSSSF – Netherlands 1943/44 (kruistabel promotiecompetitie District Zuid)",
+   "Schiedamsch Dagblad 27-03-1944; Provinciale Zeeuwsche Courant 08-04-1944 en 11-04-1944; Twentsch Nieuwsblad 17-04-1944 en 03-05-1944; Haarlemsche Courant 24-04-1944; Dagblad voor Leiden en Omstreken 24-04-1944 en 01-05-1944; Algemeen Handelsblad 15-05-1944; Zuidhollandsch Dagblad 15-05-1944 en 22-05-1944; De Gooi- en Eemlander 19-05-1944 (Goes–Sittardsche Boys 1-2, Hemelvaartsdag 18-05); Dagblad Noord-Holland 30-05-1944 (eindstand)"
   ],
-  "notitie": "Voor het eerste duel meldt De Telegraaf 2-1 (rust 1-1); de overige kranten 2-4. Voetbalarchieven.nl noemt '3-1 en 4-1'."
+  "notitie": "Eindstand volgens Dagblad Noord-Holland (30-05-1944): Limburgia 12 (24-12), Sittardsche Boys 11 (28-16), VVV 10 (21-12), Goes 6 (10-13), TSC 1 (8-38); klopt met de 20 uitslagen. Limburgia stelde de promotie veilig met 5-0 tegen Goes op pinksterzaterdag 27-05-1944. Voor het eerste duel met De Valk meldt De Telegraaf 2-1 (rust 1-1); de overige kranten 2-4. Voetbalarchieven.nl noemt '3-1 en 4-1'."
  }
 }

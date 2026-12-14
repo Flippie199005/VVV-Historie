@@ -466,6 +466,21 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - Gevonden buiten het blok (1909-10): VVV – SV Gelsenkirchen 5-2 op 3-7-1910 (Limburger Koerier
     5-7-1910), en een eerdere 0-5-nederlaag in Gelsenkirchen.
 
+- Blok Promotie 1944 en oorlogsjaren (14-12-2026), via RSSSF, voetbalarchieven.nl, Voetbalkroniek en krantenzoekresultaten
+  (Delpher-SRU was niet bereikbaar, dus Delpher-sleutels en OCR zijn niet allemaal gecontroleerd):
+  - 8 duels in de promotiecompetitie 1e klasse Zuid ingevoerd (26-3 t/m 28-5-1944: Sittardsche Boys, TSC, Goes,
+    Limburgia, elk thuis en uit; VVV werd 3e met 10 punten, 21-12). Ze zijn `tp: "A"`, `c: "P"`; 2 duels
+    (2-4 en 6-5) hebben één bron (RSSSF).
+  - `pipeline/nacompetitie.json` 1943-1944: twee groepen, de beslissingswedstrijden tegen De Valk (`finale`) en de
+    poule met alle 20 uitslagen; de berekende stand klopt met Dagblad Noord-Holland 30-5-1944. Label van de twee
+    De Valk-duels is nu "Beslissingswedstrijden 2e klasse C".
+  - Seizoen 1944-45: VVV speelde geen officiële duels (Geel-Bruin–VVV 3-9-1944 uitgesteld, competitie stilgelegd,
+    voetbal verboden); tijdlijn-gebeurtenis 1944-09 toegevoegd.
+  - 4-11-1945 VVV–Roermond 0-2: gespeeld op De Kraal in Venlo (`plaats`), eerste officiële duel na de oorlog;
+    gebeurtenis in `tijdlijn.json`. venlonaren.net noemt het een vriendschappelijk duel, RSSSF en voetbalarchieven.nl
+    een competitieduel (staat in de `note`).
+  - Nog open: VVV–Kolping SDW 11-0 (thuis, 1943-44) ontbreekt; `node test.js` en `test_claude.js` niet gedraaid.
+
 - Blok 1938-1944 (twijfelgevallen; boeken en knipsels kunnen dit beslechten):
   - **1942-43: doelpuntensom 51-15, eindstand zegt 50-15.** Een uitslag in de tweede seizoenshelft
     (of Tivoli–VVV 25-10-1942, 3-6) is waarschijnlijk één doelpunt te hoog gelezen door OCR.
@@ -477,7 +492,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Promotie 1944:** De Valk–VVV 12-3-1944 (4-2 voor VVV) en VVV–De Valk 19-3-1944 (3-1) zijn ingevoerd.
     Tegenspraak (staat ook in de `note` van het duel): De Telegraaf meldt 2-1 (rust 1-1) voor het eerste duel,
     voetbalarchieven.nl noemt "3-1 en 4-1"; De Zuid-Willemsvaart en de Nieuwe Venlosche Courant melden 2-4 uit.
-    Of er daarna nog groepsduels waren (o.a. VVV–TSC 4-1, 2-4-1944) is niet uitgezocht en niet ingevoerd.
+    De 8 groepsduels daarna zijn ingevoerd (zie blok Promotie 1944 hieronder). Onzeker blijft de exacte datum van
+    VVV–TSC 4-1 (2-4-1944, afgeleid; ook 10-4 is mogelijk, één bron: RSSSF) en van VVV–Sittardsche Boys 2-2
+    (28-5-1944, pinksterweekend; 28 of 29 mei).
   - **Beker 1943 (NVB):** Roermond–VVV 2-2 (7-3-1943), SVB–VVV 2-3 (4-4) en VVV–Wit-Zwart 3-2 (11-4) zijn
     in kranten gezien maar niet ingevoerd (herhaling tegen Roermond niet opgezocht); "VVV–Wit Zwart 2-3"
     (30-5-1943) is onduidelijk.

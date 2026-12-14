@@ -66,3 +66,9 @@ Lijst contractspelers FC VVV met woonplaats en geboortedatum. Alle 17 geboorteda
 - Periodetitels: per seizoen in `labels` nagaan welke periode het was (`pipeline/periodetitels.json`, nu alleen 1982-83).
 - Verzoeken #7–#10 in `docs/VERZOEKEN.md` liggen bij de ontwerpkant.
 - Open vragen: naam Ton van den Hurk (bronnen schrijven 'van der Hurk'); wissel Heger–Driessen bij Ajax–VVV 28-11-1954; toeschouwers Excelsior–VVV 26-9-2007 en VVV–Heracles 27-1-2008; spellingen Francken/Oostrom/Rettkowski/Sobczak (seizoensgids 1977-78).
+- Promotie 1944 / oorlogsjaren (stand 14-12-2026, Delpher-SRU was niet bereikbaar):
+  - datum VVV–TSC 4-1 (nu 2-4-1944, afgeleid; 10-4 tweede paasdag is ook mogelijk) en VVV–Sittardsche Boys 2-2 (28 of 29-5-1944, pinksterweekend) in een krant of knipsel bevestigen;
+  - TSC–VVV 2-4-1944 en Limburgia–VVV 2-3 (6-5-1944) hebben alleen RSSSF als bron (`een_bron`): tweede bron zoeken;
+  - Delpher-sleutels en krantentekst van de 8 groepsduels controleren zodra Delpher bereikbaar is;
+  - VVV–Kolping SDW 1943-44 (thuis, volgens de eindstand 11-0) ontbreekt nog;
+  - 4-11-1945 VVV–Roermond 0-2: venlonaren.net noemt het vriendschappelijk, RSSSF en voetbalarchieven.nl competitie; Dave's boeken/knipsels kunnen dit beslechten.
