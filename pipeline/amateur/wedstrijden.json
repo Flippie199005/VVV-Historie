@@ -42109,6 +42109,76 @@
     "naam": "voetbalarchieven.nl – 1e Klasse C 1953-1954",
     "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-c-1953-1954/"
    }
+  },
+  "1909-1910": {
+   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "rows": [
+    [
+     "1",
+     "MVV",
+     8,
+     5,
+     3,
+     0,
+     29,
+     10,
+     "13",
+     0
+    ],
+    [
+     "2",
+     "Patronaat (Maastricht)",
+     8,
+     4,
+     2,
+     2,
+     20,
+     11,
+     "10",
+     0
+    ],
+    [
+     "3",
+     "Concordia (Maastricht)",
+     8,
+     3,
+     3,
+     2,
+     25,
+     20,
+     "9",
+     0
+    ],
+    [
+     "4",
+     "VVV",
+     8,
+     3,
+     0,
+     5,
+     17,
+     28,
+     "6",
+     1
+    ],
+    [
+     "5",
+     "HBS (Maastricht)",
+     8,
+     0,
+     2,
+     6,
+     4,
+     26,
+     "2",
+     0
+    ]
+   ],
+   "bron": {
+    "naam": "Limburger Koerier 7-5-1910, Stand der competities (Limburgsche Voetbalbond)",
+    "delpher": "MMKB23:001170062:mpeg21:a00052"
+   },
+   "notitie": "Eindstand na 8 duels per club (dubbele competitie van vijf clubs). Het cijfer van VVV bevat de toegewezen 0-5 tegen Patronaat (20-2-1910, niet opgekomen); op de site telt die wedstrijd als type X niet mee, in de bondsstand wel. Alleen deze krant gevonden; de tussenstanden van 12-4 en 21-4-1910 in hetzelfde blad komen overeen."
   }
  }
 }
