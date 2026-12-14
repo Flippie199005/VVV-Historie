@@ -85,7 +85,29 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - 1957-58, 1958-59, 1959-60, 1961-62, 1963-64, 1964-65: geen ontbrekende duels gevonden. Selecties van deze
     seizoenen zijn niet gewijzigd: de nieuwe duels hebben geen opstelling, dus geen nieuwe spelers.
 
+- **Aanvangstijden seizoen 2026-27** (14-12-2026, opdracht Dave). Nieuw bronbestand `pipeline/aftraptijden.json`
+  (sleutel `datum|tegenstander`, per tijd minstens twee bronnen), toegepast in `build_data.py` op `matches` én
+  `fixtures` (veld `t`, bestond al); de bronnen komen in `bronnenlijst` met het veld `aftrap` (`DATAMODEL.md` bijgewerkt).
+  Een tijd die al in de data staat (match_fix, fx_override, beheerscherm) wint; een verschil wordt bij de bouw gemeld,
+  een niet gevonden sleutel (bijv. verplaatst duel) ook, zonder dat de bouw stopt.
+  - **Oefenduels** (7): Gladbach U23 12:00, Bochum U23 16:00, De Treffers 12:00 (eerst 15:00 gepland), OH Leuven U23
+    13:00, Viktoria Köln 14:00, Fortuna Köln 19:00, KAS Eupen 18:00. Bronnen: Wikipedia + FR12 matchcenter / Sports Mole /
+    KAS Eupen.
+  - **Competitie en beker** (20): alle duels t/m Almere City (11-12); Wikipedia + KNVB definitief competitieprogramma,
+    beker (28-10, 20:00) Wikipedia + Pouletips + Sport-Flash, RKC inhaalduel (8-12, 18:45) Wikipedia + Futbol24.
+    Vitesse–VVV (4-12) staat op de geplande 20:00; de ca. 45 minuten vertraging staat al in de notitie.
+  - **Programma** (19 duels vanaf 19-12): Wikipedia + vvv-venlo.nl/wedstrijden + KNVB-programma, alle drie gelijk.
+    Afwijkend van vrijdag 20:00: Jong FC Utrecht za 19-12 16:30, MVV za 17-4 16:30, Helmond Sport za 1-5 16:30,
+    Jong AZ ma 15-3 20:00. `week.json` → `volgende_wedstrijd` heeft nu `t`.
+  - `check.py` 0 fouten; stats ongewijzigd.
+
 **Openstaand**
+  - **2026-27, aanvangstijden:** VVV – Fortuna Sittard (22-9, besloten, Horst) heeft geen tijd: geen enkele bron noemt
+    er een. Wijzigt de KNVB later een tijd in het programma, dan `aftraptijden.json` bijwerken (of `fx_override.txt`).
+  - **2026-27, ontbrekend oefenduel:** Wikipedia noemt VVV – MVV Maastricht 2-0 op ma 23-11-2026 (besloten, Sportpark
+    't Ven, Kelpen-Oler); staat nog niet in de data. Tweede bron zoeken.
+  - **2026-27, thuis/uit:** Viktoria Köln – VVV (21-7, 5-3) staat als uitduel; FR12 noemt VVV als thuisploeg, VI en
+    oddslot Viktoria Köln. Data niet gewijzigd.
   - 1922-23, promotiecompetitie en oefenduels ingevoerd (10-12-2026): RFC Roermond–VVV 2-1
     (29-4), Alliance–VVV 0-3 (21-5, ongeldig verklaard omdat Mansfelders toen geschorst was; VVV
     kwam niet op bij de overspeling op 17-6 en Alliance promoveerde; staat als type X, niet

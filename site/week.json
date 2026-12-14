@@ -153,6 +153,7 @@
  },
  "volgende_wedstrijd": {
   "d": "2026-12-19",
+  "t": "16:30",
   "h": 1,
   "o": "Jong FC Utrecht",
   "n": "VVV-Venlo - Jong FC Utrecht",
@@ -300,7 +301,8 @@
    "bij": {
     "d": "2026-12-19",
     "n": "VVV-Venlo - Jong FC Utrecht",
-    "o": "Jong FC Utrecht"
+    "o": "Jong FC Utrecht",
+    "t": "16:30"
    },
    "id": "michael-davis"
   },
@@ -312,7 +314,8 @@
    "bij": {
     "d": "2027-01-08",
     "n": "Roda JC - VVV-Venlo",
-    "o": "Roda JC Kerkrade"
+    "o": "Roda JC Kerkrade",
+    "t": "20:00"
    },
    "id": "gabin-blancquart"
   },
@@ -324,7 +327,8 @@
    "bij": {
     "d": "2027-02-19",
     "n": "VVV-Venlo - Almere City",
-    "o": "Almere City FC"
+    "o": "Almere City FC",
+    "t": "20:00"
    },
    "club": "Almere City FC"
   },
@@ -336,7 +340,8 @@
    "bij": {
     "d": "2027-03-05",
     "n": "VVV-Venlo - Jong Ajax",
-    "o": "Jong Ajax"
+    "o": "Jong Ajax",
+    "t": "20:00"
    },
    "club": "Jong Ajax"
   }

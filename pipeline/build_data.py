@@ -1402,6 +1402,29 @@ for _s0, _t0 in _d['tables'].items(): _punten(_t0['rows'], _s0)
 for _s0, _delen in _d.get('seizoen_delen', {}).items():
     for _dl in _delen:
         if isinstance(_dl.get('stand'), dict): _punten(_dl['stand']['rows'], _s0)
+# ---------- aanvangstijden (pipeline/aftraptijden.json, twee bronnen per tijd) ----------
+# Zet t bij wedstrijden en programmaduels die nog geen t hebben; een andere t (match_fix, fx_override) wint en wordt gemeld.
+# Bronnen komen later in de bronnenlijst met het veld 'aftrap'. Niet gevonden sleutels (bijv. verplaatst duel) geven alleen
+# een melding, zodat de automatische bouw niet stukgaat.
+_AFT, _AFT_BR = {}, {}
+_aft_pad = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'aftraptijden.json')
+if os.path.exists(_aft_pad):
+    _aj = json.load(open(_aft_pad, encoding='utf-8'))
+    _AFT_BR = _aj['bronnen']
+    for _k, _v in _aj['wedstrijden'].items():
+        assert re.match(r'^([01]\d|2[0-3]):[0-5]\d$', _v['t']), f'aftraptijden.json {_k}: tijd {_v["t"]}'
+        assert len(set(_v['bronnen'])) >= 2 and all(b in _AFT_BR for b in _v['bronnen']), f'aftraptijden.json {_k}: minstens twee bekende bronnen nodig'
+        _AFT[_k] = _v
+_aft_gebruikt, _aft_n = set(), 0
+for _x in _d['matches'] + _d['fixtures']:
+    _k = f"{_x['d']}|{_x['o']}"
+    if _k not in _AFT: continue
+    _aft_gebruikt.add(_k)
+    if _x.get('t') and _x['t'] != _AFT[_k]['t']:
+        print(f"  let op: aanvangstijd {_k}: {_x['t']} in de data, {_AFT[_k]['t']} in aftraptijden.json (data blijft)")
+        continue
+    if not _x.get('t'): _x['t'] = _AFT[_k]['t']; _aft_n += 1
+print('aanvangstijden:', _aft_n, 'gezet;', 'niet gevonden:', sorted(set(_AFT) - _aft_gebruikt) or 'geen')
 # ---------- bronnenlijst per wedstrijd ----------
 # Eén lijst per wedstrijd met welke bron welke gegevens levert: afgeleid uit src (per veld) en bronnen
 # (krantenverslagen), aangevuld met pipeline/wedstrijd_bronnen.json (handmatig, met verschillen per bron).
@@ -1507,6 +1530,12 @@ for _m in _d['matches']:
         _bl[_nm] = {k: v for k, v in {'naam': _nm, 'link': _link, 'velden': _e.get('velden', []),
                                        'verschillen': _e.get('verschillen'), 'notitie': _e.get('notitie')}.items() if v}
         _wb_gebruikt.add(_sl[0])
+    for _bk in (_AFT.get(f"{_m['d']}|{_m['o']}") or {}).get('bronnen', []):   # bronnen van de aanvangstijd
+        _bn = _AFT_BR[_bk]['naam']
+        if _bn.startswith('Wikipedia') and _bn not in _bl:   # Wikipedia staat er al onder een andere naam
+            _bn = next((k for k in _bl if k.startswith('Wikipedia')), _bn)
+        if _bn in _bl: _bl[_bn]['velden'] = list(_bl[_bn].get('velden') or [])   # kopie: lijst uit wedstrijd_bronnen.json niet wijzigen
+        _voeg(_bn, _AFT_BR[_bk].get('link'), veld='aftrap')
     if any(k.startswith('RSSSF (') for k in _bl):   # handmatige RSSSF-regel gaat voor de automatische
         for k in [k for k in _bl if k.startswith('RSSSF – ')]: _bl.pop(k)
     if _bl:
