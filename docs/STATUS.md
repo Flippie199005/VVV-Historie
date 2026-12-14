@@ -471,6 +471,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Wel een bondscompetitie, geen eindstand gevonden:** 1906-07 (Brabantsche Voetbalbond, 2e klasse; VVV kampioen) en 1910-11 (1e klasse LVB, 6 clubs; laatste stand die we hebben is 11-2-1911: Concordia 8 gesp.,
     VVV 8 gesp. 11 punten). Voor 1910-11 staat VVV zelf op 10 competitieduels, 6-1-3, 30-20, 13 punten; de uitslagen van de andere clubs in maart-mei 1911 ontbreken in Delpher
     (Limburger Koerier maart-juni 1911 nauwelijks doorzoekbaar). Tip: bondsorgaan of knipsels van Dave.
+  - **Nagezocht (14-12-2026, tweede ronde):** nog steeds geen eindstand voor 1906-07 en 1910-11. Geprobeerd: Delpher-kranten per datum (Limburger Koerier, Nieuwe Venlosche Courant, De Maasbode,
+    Brabantse en Gelderse bladen), de lagere-klassenpagina 1910-11 van voetbalarchieven.nl (alleen West/Oost/Zuid-NVB, geen Limburgse bondscompetitie) en RSSSF (alleen NVB). Wat we wel weten over 1910-11: de
+    Limburgsche Voetbalbond had zes clubs in de 1e klasse (Concordia Maastricht, GSC Roermond, HBS, Patronaat, Wilhelmina Maastricht (militairen), VVV); Concordia werd kampioen door VVV op 21-5-1911 met 2-1
+    te verslaan in de beslissingswedstrijd, VVV is dus vermoedelijk tweede (niet met een stand bevestigd). De laatste gevonden stand is van 14-2-1911 (zonder de latere uitslagen van de andere clubs).
+    Voor 1906-07 zijn er vier competitieduels van VVV (twee tegen Sparta Eindhoven, twee tegen Helmond 2) en de afdelingsfinale; de uitslagen Helmond 2 – Sparta ontbreken. Om dit af te maken zijn nodig:
+    het Sportblad/Officiële mededeelingen NVB (1911) of knipsels van Dave, en voor 1906-07 de Brabantse kranten (Het Nieuws van Helmond/Eindhoven niet in Delpher gevonden).
   - **Geen competitie, dus geen stand:** 1904-05, 1905-06, 1907-08 en 1908-09 (alleen vriendschappelijke duels en toernooien).
   - **Oprichtingsseizoen en 1903-04:** VVV is opgericht op 7-2-1903, maar er is geen duel gevonden vóór 14-5-1905. `build_stats.py` maakt seizoenen alleen uit duels, daarom beginnen de seizoenen
     in `stats.json` pas bij 1904-05. Wil Dave 1902-03 en 1903-04 ook in het overzicht (zonder duels, met tekst), dan is dat een aanpassing van chat C.
