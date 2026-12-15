@@ -8,6 +8,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Persoonsgegevens via de wachtrij** (15-12-2026, opgave Dave): w0015 Hans Soentjens (algemeen directeur), geboren
+  24-02-1956 (bron: Dave; Dave schreef "Soentjes"). w0016 Peter Thonen (speler 1969-71) overleden 08-10-2025, 74 jaar,
+  volgens de overlijdensadvertentie op Belfeld.nu (16-10-2025); leeftijd klopt met geboortedatum 02-03-1951.
+  Overlijdensplaats staat niet in de advertentie en is niet ingevuld. Proefbouw: beide komen goed in `data.json`.
 - 2814 officiële duels betaald voetbal in `site/data.json` (fmt 2), met `stats.json` (debuut,
   afscheid, eerste doelpunt, trainers, scheidsrechters, tijdlijn).
 - Seizoen 1954-55 in drie delen, de extra competitie van 1983 als oefenduels, nacompetities en

@@ -1048,6 +1048,47 @@
    "status": "verwerkt",
    "reactie": "Automatisch verwerkt op 12-12-2026 10:09 (beheer_data.json); staat na de bouw op de site.",
    "verwerkt_op": "2026-12-12T10:09"
+  },
+  {
+   "id": "w0015",
+   "type": "persoon",
+   "doel": "hans-soentjens",
+   "label": "Hans Soentjens",
+   "velden": {
+    "b": "1956-02-24"
+   },
+   "bronnen": [
+    {
+     "naam": "Dave (beheerder)"
+    }
+   ],
+   "door": "chat A op verzoek van Dave (15-12-2026)",
+   "samenvatting": [
+    "geboortedatum 24-02-1956 (opgave Dave; Dave schreef 'Soentjes', bedoeld is algemeen directeur Hans Soentjens)"
+   ],
+   "op": "2026-12-15T20:40",
+   "status": "nieuw"
+  },
+  {
+   "id": "w0016",
+   "type": "persoon",
+   "doel": "peter-thonen",
+   "label": "Peter Thonen",
+   "velden": {
+    "dd": "2025-10-08"
+   },
+   "bronnen": [
+    {
+     "naam": "Overlijdensadvertentie Peter Thonen (Belfeld.nu, 16-10-2025)",
+     "url": "https://belfeld.nu/nieuws/in-memoriam-peter-thonen/"
+    }
+   ],
+   "door": "chat A op verzoek van Dave (15-12-2026)",
+   "samenvatting": [
+    "overleden 8 oktober 2025, 74 jaar (klopt met geboortedatum 02-03-1951); overlijdensplaats staat niet in de advertentie"
+   ],
+   "op": "2026-12-15T20:40",
+   "status": "nieuw"
   }
  ]
 }
