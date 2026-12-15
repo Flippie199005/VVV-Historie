@@ -1670,7 +1670,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **A – datum Roda Sport – VVV:** het Limburgsch Dagblad van **26-1-1956** (twee edities) meldt al "Rodasport zette tegen VVV
   bliksemopmars voort (2-1)"; in de data staat het duel op 29-1-1956. Datum nakijken (de foto `b1631` hangt aan `1956-01-29`).
 - **A – personen zonder ID op de VI-posters** (15-12-2026): Leslie Gilkes, Pieter Berkers en Wil van den Beek (1985-86), Hugo
-  Lenskens (1989-90), Alex Nkume (2010-11) en Jozef Teuws (elftal 1958-59). Speelden ze een officieel duel, dan horen ze in
+  Lenskens (1989-90) en Alex Nkume (2010-11). Speelden ze een officieel duel, dan horen ze in
   `data.json`; anders blijven ze alleen in het bijschrift. Clubmensen zonder ID: masseur Ton van Veggel (op 7 posters,
   1977-1990), leider Ger Janssen (1985-86), grensrechter Mon Heger (Ajax – VVV 1954). Uit de tweede pdf: Joop Hendriks
   (elftal 1970-71). (Jozef Theuws staat er wel in als `jozef-theuws`; gekoppeld.)
