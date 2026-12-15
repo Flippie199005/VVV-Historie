@@ -554,6 +554,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Janus van Rooij (16-12-2026, opgave Dave: bidprentje): geboren en overleden in Venlo (`personen_extra.json`). Geboorte- en
   sterfdatum (7-10-1930, 4-8-1996) stonden er al en kloppen; de geboortedatum ook bij Wikipedia (seizoen 1954/55).
   Volledige naam Janus van Rooij: Janus was zijn echte voornaam, geen roepnaam (bevestigd door Dave).
+- Jan van Overdijk (bestuur, 16-12-2026, opgave Dave: bidprentje) in `pipeline/club.txt`: geboren 30-11-1923 en overleden
+  18-3-2011, beide in Venlo; notitie: begin jaren zestig penningmeester van VVV, daarna 44 jaar lid van VVV'03. Bestuursseizoenen
+  (1964-1967, historiesite) ongewijzigd.
 
 - Blok 1938-1944 (13-12-2026), via Delpher:
   - 113 competitieduels ingevoerd, alleen uitslag en bron(nen) (krant + datum + Delpher-sleutel):
