@@ -29,6 +29,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   omroepen; de eerder toegevoegde records `b2660`–`b2663` (Omroep Flevoland, interviews KKD Interviews) zijn weer weggehaald
   (ID's niet hergebruiken). Het kanaal Keuken Kampioen Divisie plaatst sinds juni 2026 geen samenvattingen meer.
   `build_beelden.py` en `check.py` zonder fouten.
+- **Insluitbaarheid ESPN-video's nagekeken** (15-12-2026, opdracht Dave): alle 90 ESPN-samenvattingen op YouTube opgevraagd
+  (`playableInEmbed`). Alle 90 staan nog online bij ESPN NL; 89 hadden de juiste `insluitbaar`. Fout was alleen `b1725`
+  (VVV – RKC, 8-12-2026): ESPN staat insluiten niet toe → nu `insluitbaar: false`, met duur en uploaddatum. Stand: 58 spelen
+  op de site, 32 alleen als link. `b1363` (Helmond Sport – VVV 2024, clipro.tv) is altijd een link; die pagina werkt nog.
+  ESPN kan dit per video later veranderen; een periodieke controle zou bij E of C passen.
 - **Persoonsgegevens via de wachtrij** (15-12-2026, opgave Dave): w0015 Hans Soentjens (algemeen directeur), geboren
   24-02-1956 (bron: Dave; Dave schreef "Soentjes"). w0016 Peter Thonen (speler 1969-71) overleden 08-10-2025, 74 jaar,
   volgens de overlijdensadvertentie op Belfeld.nu (16-10-2025); leeftijd klopt met geboortedatum 02-03-1951.

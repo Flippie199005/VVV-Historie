@@ -47735,9 +47735,12 @@
    "soort": "video",
    "url": "https://www.youtube.com/watch?v=Whg2f1uyHg0",
    "datum": "2026-12-08",
-   "bijschrift": "Samenvatting van VVV-Venlo – RKC Waalwijk (0-3), competitie, 8 december 2026.",
-   "bron": "YouTube, kanaal ESPN NL",
-   "toestemming": "Ingesloten via YouTube; de video blijft bij ESPN.",
+   "bijschrift": "Samenvatting (5 min. 57) van VVV-Venlo – RKC Waalwijk (0-3), competitie, 8 december 2026. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 9 december 2026)",
+   "toestemming": "Link naar YouTube; ESPN staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 357
+   },
    "toegevoegd": "2026-12-11",
    "tags": [
     "samenvatting",
@@ -47752,7 +47755,8 @@
      "type": "seizoen",
      "id": "2026-2027"
     }
-   ]
+   ],
+   "insluitbaar": false
   },
   {
    "id": "b1726",
