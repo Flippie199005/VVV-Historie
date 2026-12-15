@@ -1544,6 +1544,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Harrie Schreurs, Jacques Cordang → Jacky Cordang (keeper 1958-59), Jos Hutten → Jos Rutten (poster 1986-87), Marcel
     Peeters → Marcel Peters, Antoon/Toon van der Hurk → Ton van den Hurk, Luwama → Luwamo Garcia, Josue → Pesqueira Josué.
   - Niet gekoppeld: "Jan Herkens" op de poster 1986-87 (Jos Hermkes?) en "Van Veggo" (masseur Ton van Veggel).
+  - Bevestigd door Dave (15-12-2026): "Huub Schreurs" op het elftal 1970-71 (pakket deel 2) is Huub Schuurs; gekoppeld. Joop
+    Hendriks en verzorger Jan van Beek op die foto hebben geen ID.
 - **Dave:** `delpher-2.zip` in `inbox/` van `vvv-historie-orginelen` slepen (één bestand, 108 MB) en "Beelden-inbox verwerken"
   starten. Daarna komen er ±302 krantenfoto's op de site.
 - Twee foto's uit dat pakket blijven `te_beschrijven` tot Dave beslist: een portret van Bart Carlier (januari 1962; hij staat in
