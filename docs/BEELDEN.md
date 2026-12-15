@@ -78,7 +78,7 @@ publiceert de site niet.
 |---|---|
 | `type` | `persoon`, `wedstrijd`, `seizoen` of `club` |
 | `id` | persoon: ID uit `personen_ids.tsv` (bijv. `huub-vercoulen`); wedstrijd: datum, een tweede wedstrijd op dezelfde dag `datum-2`; seizoen: `1975-1976`; club: naam zoals in `data.json` |
-| `hoofd` | `true` = dit is het hoofdbeeld voor dit onderwerp (max. één per onderwerp) |
+| `hoofd` | `true` = dit is het hoofdbeeld voor dit onderwerp (max. één per onderwerp). Heeft een persoon geen hoofdbeeld, dan kiest `build_beelden.py` zelf zijn mooiste portret: een gepubliceerd beeld met soort `portret` waarop alleen hij gekoppeld is, het grootste eerst (wens Dave 15-12-2026). Een met de hand gekozen `hoofd: true` gaat altijd voor |
 | `positie` | waar de persoon staat, bijv. `staand, 3e van links` |
 | `rol` | `clublogo`: dit beeld is het VVV-logo in een periode. Alleen bij type `club` met id `VVV-Venlo`, met `van` en optioneel `tot` als seizoen (`"1966-1967"`; zonder `tot` = tot nu). Periodes mogen niet overlappen. Uitvoer: `site/clublogos.json` |
 | `bijschrift`, `thumb` | afwijkend bijschrift of uitsnede voor dit onderwerp |

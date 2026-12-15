@@ -1461,6 +1461,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## E – Beeldbank
 
 **Af**
+- **Portret als hoofdbeeld van een persoon** (15-12-2026, wens Dave): heeft een persoon geen `hoofd: true`, dan kiest
+  `build_beelden.py` zijn grootste gepubliceerde portret (soort `portret`, alleen hij gekoppeld) als hoofdbeeld, in
+  `beelden.json` → `hoofd.persoon` en `media.json` → `persons`. Met de hand gekozen hoofdbeelden gaan voor. Nu 32 personen
+  extra met een foto (94 in totaal), o.a. Harrie Heijnen, Jan Verbong en Josef Gesell (VI-posters), Coy Koopal, Dick Schenkel.
+  Frontends hoeven niets te veranderen.
+- **Jozef Theuws gekoppeld** op de elftalfoto's 1958-59 in de VI-artikelen `b2134` (zittend, 1e van links) en `b2108`
+  (gehurkt, 1e van links); eerder ten onrechte als "geen ID" gemeld.
 - **383 → 6 te beschrijven** (15-12-2026, verzoek Dave). Oorzaak: Daves zips "Delpher knipsels VVV tot/vanaf 1955" (alleen
   beelden) kwamen in dezelfde run vóór `delpher-2.zip`; de beschreven .txt's van dat pakket hoorden bij al bekende beelden en
   belandden alleen in `aanlevering`. Nu:
@@ -1666,7 +1673,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   Lenskens (1989-90), Alex Nkume (2010-11) en Jozef Teuws (elftal 1958-59). Speelden ze een officieel duel, dan horen ze in
   `data.json`; anders blijven ze alleen in het bijschrift. Clubmensen zonder ID: masseur Ton van Veggel (op 7 posters,
   1977-1990), leider Ger Janssen (1985-86), grensrechter Mon Heger (Ajax – VVV 1954). Uit de tweede pdf: Joop Hendriks
-  (elftal 1970-71) en Jozef Theuws/Teuws (1958-59).
+  (elftal 1970-71). (Jozef Theuws staat er wel in als `jozef-theuws`; gekoppeld.)
 - **A/B – personen zonder ID op teamfoto's:** `b0567` (VVV – Limburgia, 2-10-1949) noemt Bèr Schreurs, Jan Sampers, Leon Deckers,
   Bart Carlier, Sjraar Brinkman, Jan Holthuysen en Boy Joosten; `b0066`/`b0067` (1970-72) noemen A. Burhenne, S. Jacobs en een
   J. Simons (Jos of Jan?). Zodra ze een persoons-ID hebben, koppelt `koppel_teamfoto.py --alle --schrijf` ze.

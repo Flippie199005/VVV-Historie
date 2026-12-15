@@ -63083,6 +63083,11 @@
      "type": "persoon",
      "id": "willy-erkens",
      "positie": "gehurkt, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jozef-theuws",
+     "positie": "gehurkt, 1e van links"
     }
    ],
    "aanlevering": {
@@ -64834,6 +64839,11 @@
      "type": "persoon",
      "id": "willy-erkens",
      "positie": "zittend, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jozef-theuws",
+     "positie": "zittend, 1e van links"
     }
    ],
    "aanlevering": {

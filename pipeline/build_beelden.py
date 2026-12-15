@@ -139,6 +139,23 @@ def main():
     if errors:
         print('\n'.join('FOUT: ' + e for e in errors)); sys.exit(1)
 
+    # Portret als hoofdbeeld (wens Dave 15-12-2026): heeft een persoon geen hoofdbeeld met `hoofd: true`, dan wordt
+    # zijn mooiste portret het hoofdbeeld: een gepubliceerd beeld met soort `portret` waarop alleen hij gekoppeld is,
+    # het grootste (breed x hoog) eerst. Een met de hand gekozen hoofdbeeld gaat altijd voor.
+    auto_hoofd = 0
+    kandidaat = {}
+    for b in publiek:
+        if b.get('soort') != 'portret' or not b.get('bestand'): continue
+        ps = [k for k in b.get('koppelingen', []) if k.get('type') == 'persoon']
+        if len(ps) != 1: continue
+        f = b.get('formaat') or {}
+        score = (f.get('breed', 0) * f.get('hoog', 0), b['id'])
+        i = ps[0]['id']
+        if i not in hoofd['persoon'] and (i not in kandidaat or score > kandidaat[i][0]):
+            kandidaat[i] = (score, b['id'], ps[0])
+    for i, (_, bid_, k) in kandidaat.items():
+        hoofd['persoon'][i] = (bid_, k); auto_hoofd += 1
+
     def afspeel_url(x):
         """Kant-en-klaar adres om (een fragment van) een video af te spelen.
         YouTube -> embed-adres met start/end; eigen mp4 op R2 -> media fragment '#t=van,tot'."""
@@ -207,7 +224,7 @@ def main():
               ensure_ascii=False, separators=(',', ':'))
     json.dump(media, open(os.path.join(SITE, 'media.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     n = collections.Counter(b['soort'] for b in pub)
-    print(f"beelden: {len(pub)} gepubliceerd, {te_doen} nog te beschrijven, {wacht} wachten op rechten, {afgewezen} afgewezen {dict(n)}; koppelingen: " +
+    print(f"beelden: {len(pub)} gepubliceerd, {te_doen} nog te beschrijven, {wacht} wachten op rechten, {afgewezen} afgewezen, {auto_hoofd} portretten als hoofdbeeld {dict(n)}; koppelingen: " +
           ', '.join(f'{t} {sum(len(v) for v in index[t].values())}' for t in sorted(TYPES)))
 
 
