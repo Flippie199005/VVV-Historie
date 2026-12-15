@@ -553,6 +553,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   `catalogus.json` en de gemeentearchieflijst ('Jozef'/'Josef Theuws') ook naar Jos Theuws. Volledige bouw: alleen de naam verandert.
 - Janus van Rooij (16-12-2026, opgave Dave: bidprentje): geboren en overleden in Venlo (`personen_extra.json`). Geboorte- en
   sterfdatum (7-10-1930, 4-8-1996) stonden er al en kloppen; de geboortedatum ook bij Wikipedia (seizoen 1954/55).
+  Volledige naam Janus van Rooij: Janus was zijn echte voornaam, geen roepnaam (bevestigd door Dave).
 
 - Blok 1938-1944 (13-12-2026), via Delpher:
   - 113 competitieduels ingevoerd, alleen uitslag en bron(nen) (krant + datum + Delpher-sleutel):
