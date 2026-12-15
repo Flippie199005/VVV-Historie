@@ -1406,6 +1406,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## E – Beeldbank
 
 **Af**
+- **Inboxrun 15-12-2026** (Dave): 410 nieuw (o.a. de Delpher-pakketten en beide scanpakketten), 4 vervangen (`b0057`, `b0058`,
+  `b0071`, `b0067` nu op R2 met de scans), 0 fouten. Dave had de pakketversies van vóór zijn besluit "alles is VI" gebruikt:
+  12 scans stonden daardoor op `wacht_op_rechten`. Rechtgezet in de catalogus: bron en toestemming Voetbal International,
+  `status` weg (gepubliceerd), ook bij de 4 `te_beschrijven`-scans de bron VI, en Huub Schuurs gekoppeld op het elftal 1970-71
+  (`b2104`, staand 3e van links). Nu 0 beelden die op rechten wachten.
 - **Scans van VI-posters en tijdschriftartikelen** (15-12-2026, PDF van Dave, 19 pagina's): per scan gesplitst (300 dpi, zodat
   de onderschriften scherp blijven). Pagina 8 en 13 waren dubbel gescand. Pagina 3, 11 en 12 zijn dezelfde VI-posters als
   `b0057` (1984-85), `b0058` (1985-86) en `b0071` (1983-84): die kregen het volledige onderschrift met rijen in het bijschrift,
@@ -1535,8 +1540,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 **Openstaand**
 - **Dave:** `scans-vi-2026-12-15.zip` (de nieuwste versie, 42 MB), `scans-vi-2026-12-15-deel2.zip` (33 MB) en
   `vervang-selectiefotos-2026-12-15.zip` in `inbox/` slepen. Daarna staan 28 nieuwe VI-stukken op de site.
-- Na de inbox (E): `site/foto/selectie-1971-1972*.jpg`, `selectie-1983-1984*.jpg`, `selectie-1984-1985*.jpg` en
-  `selectie-1985-1986*.jpg` uit de repo halen zodra `b0067`, `b0071`, `b0057` en `b0058` op `opslag: r2` staan.
+- (gedaan 15-12-2026) De oude selectiefoto's 1971-72, 1983-84, 1984-85 en 1985-86 zijn uit `site/foto/` gehaald; `b0067`, `b0071`,
+  `b0057` en `b0058` staan op R2 met de scans.
 - **Vragen bij de scans (Dave):**
   - Herkomst opgelost: alles is Voetbal International (Dave, 15-12-2026). Nog onbekend: nummer en jaargang van de artikelen
     (Teeuwen, "40 jaar geleden", "Clubhelden", "Vergeten voetballers", "We are the champions"); welkom, niet nodig.

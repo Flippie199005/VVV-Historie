@@ -57531,7 +57531,6 @@
    "thumb": "thumb/b2104.jpg",
    "origineel": "originelen/b2104.jpg",
    "soort": "teamfoto",
-   "status": "wacht_op_rechten",
    "aangeleverd_als": "scans-vi-2026-12-15-deel2/1970-1971 VVV-Venlo tijdschrift 1-0.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "2b7f974f18dcabe7b3a317db2776833f8f2a491cb4b0fb53b9102547c121cd1f",
@@ -57603,6 +57602,11 @@
      "type": "persoon",
      "id": "piet-vossen",
      "positie": "geknield, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-schuurs",
+     "positie": "staand, 3e van links"
     }
    ],
    "aanlevering": {
@@ -57611,8 +57615,9 @@
     "koppelingen": "seizoen:1970-1971; persoon:jan-erdkamp (staand, 1e van links); persoon:wiel-smets (staand, 2e van links); persoon:huub-vercoulen (staand, 4e van links); persoon:jacques-hermans (staand, 5e van links); persoon:jos-simons (staand, 6e van links); persoon:andre-orval (staand, 7e van links); persoon:mat-teeuwen (staand, 9e van links); persoon:ves-jacobs (geknield, 1e van links); persoon:jan-verbong (geknield, 2e van links); persoon:piet-schroemges (geknield, 3e van links); persoon:don-burhenne (geknield, 4e van links); persoon:piet-vossen (geknield, 6e van links)",
     "status": "wacht_op_rechten"
    },
-   "bijschrift": "VVV Venlo 1970-1971 (elftalfoto uit een tijdschrift, logo '1-0', p. 27). Staand v.l.n.r.: Jan Erdkamp, Wil Smets, Huub Schreurs, Huub Vercoulen, Jacques Hermans, Jos Simons, André Orval, Jan van Beek (verzorger) en Mat Teeuwen. Geknield v.l.n.r.: Ves Jacobs, Jan Verbong, Piet Schroemgens, Don Burhenne, Joop Hendriks en Piet Vossen.",
-   "bron": "Tijdschrift met logo '1-0', titel nog aan te vullen"
+   "bijschrift": "VVV Venlo 1970-1971 (elftalfoto uit Voetbal International, p. 27). Staand v.l.n.r.: Jan Erdkamp, Wil Smets, Huub Schreurs, Huub Vercoulen, Jacques Hermans, Jos Simons, André Orval, Jan van Beek (verzorger) en Mat Teeuwen. Geknield v.l.n.r.: Ves Jacobs, Jan Verbong, Piet Schroemgens, Don Burhenne, Joop Hendriks en Piet Vossen.",
+   "bron": "Voetbal International",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2105",
@@ -57797,7 +57802,6 @@
    "thumb": "thumb/b2107.jpg",
    "origineel": "originelen/b2107.jpg",
    "soort": "krantenknipsel",
-   "status": "wacht_op_rechten",
    "aangeleverd_als": "scans-vi-2026-12-15-deel2/Artikel Vergeten voetballers Stefan Kurcinak.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "8cb53c0a1d0ffae2bbe68e46361937212b6654f32ad29dbe2a6ba59d9c605e35",
@@ -57818,9 +57822,10 @@
     "koppelingen": "persoon:stefan-kurcinac",
     "status": "wacht_op_rechten"
    },
-   "bijschrift": "Tijdschriftartikel 'Vergeten voetballers' over Stefan Kurcinak (48), tekst Bert Nederlof",
-   "bron": "Tijdschriftartikel, titel en datum nog aan te vullen",
-   "fotograaf": "Robert Collette"
+   "bijschrift": "Artikel uit Voetbal International 'Vergeten voetballers' over Stefan Kurcinak (48), tekst Bert Nederlof",
+   "bron": "Voetbal International",
+   "fotograaf": "Robert Collette",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2108",
@@ -57829,7 +57834,6 @@
    "thumb": "thumb/b2108.jpg",
    "origineel": "originelen/b2108.jpg",
    "soort": "krantenknipsel",
-   "status": "wacht_op_rechten",
    "aangeleverd_als": "scans-vi-2026-12-15-deel2/Artikel We are the champions bekerfinale 1959.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "a416d236a51079d0c1370e9da2d0bc1a2b9cefee360b08fd4318eec64f6edd0c",
@@ -57909,8 +57913,9 @@
     "koppelingen": "seizoen:1958-1959; persoon:hans-sleven (staand, 1e van links); persoon:herman-teeuwen (staand, 2e van links); persoon:ton-van-den-hurk (staand, 3e van links); persoon:jan-klaassens (staand, 4e van links); persoon:harrie-steegh (staand, 5e van links); persoon:jan-schatorje (staand, 6e van links); persoon:gijs-nass (staand, 7e van links); persoon:karl-heinz-spikofski (gehurkt, 2e van links); persoon:jacky-cordang (gehurkt, 3e van links); persoon:hay-lamberts (gehurkt, 4e van links); persoon:piet-gubbels (gehurkt, 5e van links); persoon:willy-erkens (gehurkt, 6e van links)",
     "status": "wacht_op_rechten"
    },
-   "bijschrift": "Tijdschriftartikel 'We are the champions' (tekst Peter Wekking) over de bekerwinst van 1959: spits Herman Teeuwen scoort en stopt een strafschop in de bekerfinale. Elftalfoto; op de foto ontbreekt doelman Frans Swinkels. Staand v.l.n.r.: Hans Sleven, Herman Teeuwen, Antoon van der Hurk, Jan Klaassens, Harrie Steegh, Jan Schatorjé en Gijs Nass. Gehurkt v.l.n.r.: Jozef Theuws, Karl-Heinz Spikofski, Jacob Cordang, Henri Lamberts, Piet Gubbels en Willy Erkens.",
-   "bron": "Tijdschriftartikel, titel en datum nog aan te vullen"
+   "bijschrift": "Artikel uit Voetbal International 'We are the champions' (tekst Peter Wekking) over de bekerwinst van 1959: spits Herman Teeuwen scoort en stopt een strafschop in de bekerfinale. Elftalfoto; op de foto ontbreekt doelman Frans Swinkels. Staand v.l.n.r.: Hans Sleven, Herman Teeuwen, Antoon van der Hurk, Jan Klaassens, Harrie Steegh, Jan Schatorjé en Gijs Nass. Gehurkt v.l.n.r.: Jozef Theuws, Karl-Heinz Spikofski, Jacob Cordang, Henri Lamberts, Piet Gubbels en Willy Erkens.",
+   "bron": "Voetbal International",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2109",
@@ -57933,7 +57938,8 @@
     "bron": "Privécollectie, herkomst nog aan te vullen"
    },
    "bijschrift": "Deel van een elftalfoto VVV (jaren vijftig?) met een handtekening; namen onbekend",
-   "bron": "Privécollectie, herkomst nog aan te vullen"
+   "bron": "Voetbal International",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2110",
@@ -57956,7 +57962,8 @@
     "bron": "Privécollectie, herkomst nog aan te vullen"
    },
    "bijschrift": "Elftalfoto VVV (begin jaren zestig?) in een collage; namen met pen op de shirts geschreven (o.a. Teeuwen, Sleven, Orval, Lamberts)",
-   "bron": "Privécollectie, herkomst nog aan te vullen"
+   "bron": "Voetbal International",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2111",
@@ -57979,7 +57986,8 @@
     "bron": "Privécollectie, herkomst nog aan te vullen"
    },
    "bijschrift": "Elftalfoto VVV op een kaart met geel kader en het VVV-schild; jaar en namen onbekend",
-   "bron": "Privécollectie, herkomst nog aan te vullen"
+   "bron": "Voetbal International",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2112",
@@ -57988,7 +57996,6 @@
    "thumb": "thumb/b2112.jpg",
    "origineel": "originelen/b2112.jpg",
    "soort": "portret",
-   "status": "wacht_op_rechten",
    "aangeleverd_als": "scans-vi-2026-12-15-deel2/Jan Gesell portretposter.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "303949a2a640bb3082b6221800d33cbc0f53a751dac8ceb3eb409ec7c840dc98",
@@ -58008,8 +58015,9 @@
     "koppelingen": "persoon:josef-gesell",
     "status": "wacht_op_rechten"
    },
-   "bijschrift": "Trainer Gesell van VVV (de poster noemt hem 'Jan Gesell'), portretposter uit een tijdschrift",
-   "bron": "Tijdschriftposter, titel nog aan te vullen"
+   "bijschrift": "Trainer Gesell van VVV (de poster noemt hem 'Jan Gesell'), portretposter uit Voetbal International",
+   "bron": "Voetbal International",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2113",
@@ -58018,7 +58026,6 @@
    "thumb": "thumb/b2113.jpg",
    "origineel": "originelen/b2113.jpg",
    "soort": "portret",
-   "status": "wacht_op_rechten",
    "aangeleverd_als": "scans-vi-2026-12-15-deel2/Jan Verbong portretposter.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "12cbf515c29288dc5127d0f9a3563e294046bf46cfaf9a707530cedfc57b6a81",
@@ -58038,8 +58045,9 @@
     "koppelingen": "persoon:jan-verbong",
     "status": "wacht_op_rechten"
    },
-   "bijschrift": "Jan Verbong (FC VVV), portretposter uit een tijdschrift",
-   "bron": "Tijdschriftposter, titel nog aan te vullen"
+   "bijschrift": "Jan Verbong (FC VVV), portretposter uit Voetbal International",
+   "bron": "Voetbal International",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2114",
@@ -58062,7 +58070,8 @@
     "bron": "Privécollectie, herkomst nog aan te vullen"
    },
    "bijschrift": "Oude elftalfoto (kaartje) met een geel-zwart gestreept schildje; elftal en jaar onbekend",
-   "bron": "Privécollectie, herkomst nog aan te vullen"
+   "bron": "Voetbal International",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2115",
@@ -58243,7 +58252,6 @@
    "thumb": "thumb/b2119.jpg",
    "origineel": "originelen/b2119.jpg",
    "soort": "portret",
-   "status": "wacht_op_rechten",
    "aangeleverd_als": "scans-vi-2026-12-15-deel2/Voetbalplaatje Mikan Jovanovic.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "5010f524cf45f48f072d42a3c7f57e656a34a14e4333ac479303c6da06728f96",
@@ -58264,7 +58272,8 @@
     "status": "wacht_op_rechten"
    },
    "bijschrift": "Voetbalplaatje: Mikan Jovanovic (FC VVV)",
-   "bron": "Voetbalplaatje, serie nog aan te vullen"
+   "bron": "Voetbal International",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2120",
@@ -58273,7 +58282,6 @@
    "thumb": "thumb/b2120.jpg",
    "origineel": "originelen/b2120.jpg",
    "soort": "portret",
-   "status": "wacht_op_rechten",
    "aangeleverd_als": "scans-vi-2026-12-15-deel2/Voetbalplaatje Piet Pala.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "106b752b0bf708ef49552f1b4d575baf7f1fa422cac4750b9488644f923df665",
@@ -58294,7 +58302,8 @@
     "status": "wacht_op_rechten"
    },
    "bijschrift": "Voetbalplaatje: Piet Pala (FC VVV)",
-   "bron": "Voetbalplaatje, serie nog aan te vullen"
+   "bron": "Voetbal International",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2121",
@@ -58303,7 +58312,6 @@
    "thumb": "thumb/b2121.jpg",
    "origineel": "originelen/b2121.jpg",
    "soort": "portret",
-   "status": "wacht_op_rechten",
    "aangeleverd_als": "scans-vi-2026-12-15-deel2/Voetbalplaatje Wil Bothmer en Mario Verlijsdonk.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "98cb29afd9c8102968298d4c2ac93fac0cab9464a8a4910dc96b33fd1374ba92",
@@ -58330,7 +58338,8 @@
     "status": "wacht_op_rechten"
    },
    "bijschrift": "Voetbalplaatje FC VVV: Wil Bothmer en Mario Verlijsdonk",
-   "bron": "Voetbalplaatje, album nog aan te vullen"
+   "bron": "Voetbal International",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2122",
@@ -59422,7 +59431,6 @@
    "thumb": "thumb/b2132.jpg",
    "origineel": "originelen/b2132.jpg",
    "soort": "krantenknipsel",
-   "status": "wacht_op_rechten",
    "aangeleverd_als": "scans-vi-2026-12-15/Artikel 40 jaar geleden Venlo 54 met elftal Ajax-VVV 1954.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "f1af8c7ae8b5422f9b37e2904382d588143affe45872df188639581854facffb",
@@ -59507,9 +59515,10 @@
     "koppelingen": "wedstrijd:1954-11-28; seizoen:1954-1955; persoon:jeu-sijbers (staand, 2e van links); persoon:gijs-nass (staand, 3e van links); persoon:willy-heger (staand, 4e van links); persoon:piet-gubbels (staand, 5e van links); persoon:coy-koopal (staand, 6e van links); persoon:jan-schatorje (staand, 7e van links); persoon:jan-klaassens (staand, 8e van links); persoon:ferdi-silz (staand, 9e van links); persoon:ton-van-den-hurk (gehurkt, 1e van links); persoon:frans-swinkels (gehurkt, 2e van links); persoon:herman-teeuwen (gehurkt, 3e van links); persoon:jenne-smit (gehurkt, 4e van links)",
     "status": "wacht_op_rechten"
    },
-   "bijschrift": "Tijdschriftartikel '40 jaar geleden (14)': 'Op de zaterdag voor de ouverture werd ik 's nachts ontvoerd' (tekst Frank Snoeks), over Sportclub Venlo '54 en VVV, met de elftalfoto van VVV bij Ajax – VVV (2-3) op 28-11-1954, de eerste wedstrijd na de fusie. Staand v.l.n.r.: Mon Heger (grensrechter), Jeu Sijbers, Gijs Nass, Willy Heger, Piet Gubbels, Coy Koopal, Jan Schatorjé, Jan Klaassens en Ferdi Silz (trainer). Gehurkt v.l.n.r.: Antoon van der Hurk, Frans Swinkels, Herman Teeuwen en Jenne Smit.",
-   "bron": "Tijdschriftartikel, titel en datum nog aan te vullen",
-   "fotograaf": "Nationaal Persbureau"
+   "bijschrift": "Artikel uit Voetbal International '40 jaar geleden (14)': 'Op de zaterdag voor de ouverture werd ik 's nachts ontvoerd' (tekst Frank Snoeks), over Sportclub Venlo '54 en VVV, met de elftalfoto van VVV bij Ajax – VVV (2-3) op 28-11-1954, de eerste wedstrijd na de fusie. Staand v.l.n.r.: Mon Heger (grensrechter), Jeu Sijbers, Gijs Nass, Willy Heger, Piet Gubbels, Coy Koopal, Jan Schatorjé, Jan Klaassens en Ferdi Silz (trainer). Gehurkt v.l.n.r.: Antoon van der Hurk, Frans Swinkels, Herman Teeuwen en Jenne Smit.",
+   "bron": "Voetbal International",
+   "fotograaf": "Nationaal Persbureau",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2133",
@@ -59518,7 +59527,6 @@
    "thumb": "thumb/b2133.jpg",
    "origineel": "originelen/b2133.jpg",
    "soort": "krantenknipsel",
-   "status": "wacht_op_rechten",
    "aangeleverd_als": "scans-vi-2026-12-15/Artikel Clubhelden Huub Vercoulen.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "a09bbd8a7ce2bfe7612c492c7ce5b7afd7f445489340eaecddaccbca7a9e95eb",
@@ -59565,9 +59573,10 @@
     "koppelingen": "persoon:gerrit-kramer (1e van links); persoon:marty-van-den-tillaar (2e van links); persoon:mikan-jovanovic (3e van links); persoon:albert-van-der-weide (4e van links); persoon:marinus-van-dinter (5e van links); persoon:huub-vercoulen (6e van links)",
     "status": "wacht_op_rechten"
    },
-   "bijschrift": "Tijdschriftartikel 'Clubhelden (11)' over Huub Vercoulen: 'Voor elke wedstrijd móest ik op stap' (tekst Bert Nederlof), met een foto van Vercoulen (geheel rechts) in 1976 in de muur van VVV. V.l.n.r.: Gerrit Kramer, Marty van de Tillaar, Mikan Jovanovic, Albert van der Weide, Marinus van Dinter en Huub Vercoulen.",
-   "bron": "Tijdschriftartikel, titel en datum nog aan te vullen",
-   "fotograaf": "Ton Poortvliet"
+   "bijschrift": "Artikel uit Voetbal International 'Clubhelden (11)' over Huub Vercoulen: 'Voor elke wedstrijd móest ik op stap' (tekst Bert Nederlof), met een foto van Vercoulen (geheel rechts) in 1976 in de muur van VVV. V.l.n.r.: Gerrit Kramer, Marty van de Tillaar, Mikan Jovanovic, Albert van der Weide, Marinus van Dinter en Huub Vercoulen.",
+   "bron": "Voetbal International",
+   "fotograaf": "Ton Poortvliet",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2134",
@@ -59576,7 +59585,6 @@
    "thumb": "thumb/b2134.jpg",
    "origineel": "originelen/b2134.jpg",
    "soort": "krantenknipsel",
-   "status": "wacht_op_rechten",
    "aangeleverd_als": "scans-vi-2026-12-15/Artikel Herman Teeuwen met elftal 1958-1959.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "f86f5ef87b44ed71f02b8cc15f8326dcb4615c4ed95dc93198b83ada1ae1b26b",
@@ -59657,9 +59665,10 @@
     "koppelingen": "seizoen:1958-1959; persoon:hans-sleven (staand, 1e van links); persoon:herman-teeuwen (staand, 2e van links); persoon:ton-van-den-hurk (staand, 3e van links); persoon:jan-klaassens (staand, 4e van links); persoon:harrie-steegh (staand, 5e van links); persoon:jan-schatorje (staand, 6e van links); persoon:gijs-nass (staand, 7e van links); persoon:karl-heinz-spikofski (zittend, 2e van links); persoon:jacky-cordang (zittend, 3e van links); persoon:hay-lamberts (zittend, 4e van links); persoon:piet-gubbels (zittend, 5e van links); persoon:willy-erkens (zittend, 6e van links)",
     "status": "wacht_op_rechten"
    },
-   "bijschrift": "Tijdschriftartikel over Herman Teeuwen: 'Als ik 'n keer niét mee naar voren ging werd er boe geroepen' (tekst Wim Raucamp), met een elftalfoto van VVV van 25 jaar eerder. Staand v.l.n.r.: Hans Sleven, Herman Teeuwen, Toon van den Hurk, Jan Klaassens, Harry Steegh, Jan Schatorjé en Gijs Nass. Zittend v.l.n.r.: Jozef Teuws, Karl-Heinz Spikofski, Jacques Cordang, Harry Lamberts, Piet Gubbels en Willy Erkens.",
-   "bron": "Tijdschriftartikel, titel en datum nog aan te vullen",
-   "fotograaf": "ANP en Robert Collette"
+   "bijschrift": "Artikel uit Voetbal International over Herman Teeuwen: 'Als ik 'n keer niét mee naar voren ging werd er boe geroepen' (tekst Wim Raucamp), met een elftalfoto van VVV van 25 jaar eerder. Staand v.l.n.r.: Hans Sleven, Herman Teeuwen, Toon van den Hurk, Jan Klaassens, Harry Steegh, Jan Schatorjé en Gijs Nass. Zittend v.l.n.r.: Jozef Teuws, Karl-Heinz Spikofski, Jacques Cordang, Harry Lamberts, Piet Gubbels en Willy Erkens.",
+   "bron": "Voetbal International",
+   "fotograaf": "ANP en Robert Collette",
+   "toestemming": "toestemming Voetbal International"
   },
   {
    "id": "b2135",
@@ -59668,7 +59677,6 @@
    "thumb": "thumb/b2135.jpg",
    "origineel": "originelen/b2135.jpg",
    "soort": "portret",
-   "status": "wacht_op_rechten",
    "aangeleverd_als": "scans-vi-2026-12-15/Harrie Heijnen portretposter.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "3fe6ef18c8347999b370430c31baa4445b5018c31cce0b0af9011e6d9458355a",
@@ -59688,8 +59696,9 @@
     "koppelingen": "persoon:harrie-heijnen",
     "status": "wacht_op_rechten"
    },
-   "bijschrift": "Harrie Heijnen (VVV), portretposter uit een tijdschrift",
-   "bron": "Tijdschriftposter, titel nog aan te vullen"
+   "bijschrift": "Harrie Heijnen (VVV), portretposter uit Voetbal International",
+   "bron": "Voetbal International",
+   "toestemming": "toestemming Voetbal International"
   }
  ]
 }
