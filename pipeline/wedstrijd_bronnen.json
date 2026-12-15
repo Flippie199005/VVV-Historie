@@ -6163,10 +6163,6 @@
     "kaarten",
     "toeschouwers",
     "scheidsrechter"
-   ],
-   "verschillen": [
-    "doelpunt Honda in minuut 77 (site: 76)",
-    "doelpunt El Gaaouiri in minuut 85 (site: 83)"
    ]
   },
   {
@@ -6177,11 +6173,21 @@
     "doelpunten",
     "opstelling",
     "wissels"
-   ],
-   "verschillen": [
-    "doelpunt Honda in minuut 77 (site: 76)",
-    "doelpunt El Gaaouiri in minuut 85 (site: 83)"
    ]
+  },
+  {
+   "naam": "RTL7 – tv-beelden (samenvatting op YouTube)",
+   "link": "beeld:b2664",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling"
+   ],
+   "notitie": "opstellingsgrafiek van RTL7 toont de basis; commentaar noemt El Gaaouiri als maker van de 3-4 (85e, aangever Kantelberg). De beschrijving bij de video noemt ten onrechte Kantelberg."
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2008/09",
+   "beoordeling": "El Gaaouiri in de 85e minuut: Transfermarkt, ESPN, Wikipedia en de RTL7-beelden; de site is aangepast (was 83 uit het clubarchief)."
   }
  ]
 }

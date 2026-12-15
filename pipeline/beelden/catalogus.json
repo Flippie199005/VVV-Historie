@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 2663,
+ "_hoogste_id_ooit": 2664,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -78069,6 +78069,33 @@
     }
    ],
    "insluitbaar": false
+  },
+  {
+   "id": "b2664",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=wqyZzljEpZI",
+   "datum": "2008-10-31",
+   "bijschrift": "Samenvatting (7 min. 25) van FC Omniworld – VVV-Venlo (3-5), competitie, 31 oktober 2008, met de opstellingsgrafiek en alle acht doelpunten.",
+   "bron": "YouTube, kanaal azwsxedc153 (geüpload 1 november 2008); tv-beelden RTL7",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 445
+   },
+   "toegevoegd": "2026-12-15",
+   "tags": [
+    "samenvatting",
+    "RTL7"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-10-31"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
   }
  ]
 }

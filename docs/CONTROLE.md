@@ -33,7 +33,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 55 |
-| Bronnen die afwijken van de site | 63 |
+| Bronnen die afwijken van de site | 60 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -1014,7 +1014,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (63)
+## Bronnen die afwijken van de site (60)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -1063,9 +1063,6 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - FC Dordrecht: Wikipedia – VVV-Venlo in het seizoen 2006/07: basis: Wikipedia noemt Soltani, site Leon Kantelberg
 - VVV - Heracles Almelo: voetbal.com: 5.860 toeschouwers (site: 6.000)
 - Maccabi Tel Aviv - VVV: Wikipedia – VVV-Venlo in het seizoen 2008/09: uitslag 2-2 (VVV thuis) (site: 2-2)
-- Almere City FC - VVV: Wikipedia – VVV-Venlo in het seizoen 2008/09: doelpunt El Gaaouiri in minuut 85 (site: 83)
-- Almere City FC - VVV: Transfermarkt – wedstrijdverslag: doelpunt Honda in minuut 77 (site: 76); doelpunt El Gaaouiri in minuut 85 (site: 83)
-- Almere City FC - VVV: ESPN: doelpunt Honda in minuut 77 (site: 76); doelpunt El Gaaouiri in minuut 85 (site: 83)
 - VVV - NAC Breda: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Timisela, site Ferry de Regt
 - FC Groningen - VVV: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Van Kouwen, site Michael Timisela
 - VVV - NEC: Wikipedia – VVV-Venlo in het seizoen 2009/10: 7.220 toeschouwers (site: 7.500); basis: Wikipedia noemt Boffin, De Regt, site Kevin Begois, Sjors Verdellen

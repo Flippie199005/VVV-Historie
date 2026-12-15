@@ -2708,6 +2708,80 @@
     "p": "Renee Troost"
    }
   ],
-  "_bron": "Opstelling en wissels: Transfermarkt (918729), ESPN (248887) en Wikipedia geven alle drie De Regt, Fleuren en Verbeek in de basis en Kantelberg, Auassar en Ofrany als invaller (clubarchief had basis en wissels omgedraaid). Wisselminuten 63/65/77 volgens Transfermarkt en ESPN (Wikipedia 64/67/77). Kaarten: alleen Almere, vier keer geel volgens Transfermarkt en Wikipedia (voetbal.com noemt Hollart, Van Toor en Faria); minuten van Transfermarkt; VVV kreeg geen kaart."
+  "ev": [
+   {
+    "m": "27",
+    "p": "Reginald Faria",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "29",
+    "p": "Sander Duits",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "41",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Sandro Calabro"
+   },
+   {
+    "m": "51",
+    "s": [
+     2,
+     2
+    ],
+    "v": 1,
+    "pn": "Frank van Kouwen"
+   },
+   {
+    "m": "71",
+    "p": "Genéro Zeefuik",
+    "s": [
+     3,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "77",
+    "s": [
+     3,
+     3
+    ],
+    "v": 1,
+    "pn": "Keisuke Honda"
+   },
+   {
+    "m": "85",
+    "s": [
+     3,
+     4
+    ],
+    "v": 1,
+    "pn": "Samir El Gaaouiri"
+   },
+   {
+    "m": "87",
+    "s": [
+     3,
+     5
+    ],
+    "v": 1,
+    "pn": "Sandro Calabro"
+   }
+  ],
+  "_bron": "Opstelling en wissels: Transfermarkt (918729), ESPN (248887) en Wikipedia geven alle drie De Regt, Fleuren en Verbeek in de basis en Kantelberg, Auassar en Ofrany als invaller (clubarchief had basis en wissels omgedraaid). Wisselminuten 63/65/77 volgens Transfermarkt en ESPN (Wikipedia 64/67/77). Kaarten: alleen Almere, vier keer geel volgens Transfermarkt en Wikipedia (voetbal.com noemt Hollart, Van Toor en Faria); minuten van Transfermarkt; VVV kreeg geen kaart. Basisopstelling bevestigd door de opstellingsgrafiek van RTL7 (tv-uitzending). Doelpunten: 3-3 Honda in de 77e en 3-4 El Gaaouiri (aangever Kantelberg) in de 85e minuut volgens Transfermarkt, ESPN, Wikipedia en de RTL7-beelden (clubarchief: 76 en 83); de videobeschrijving op YouTube noemt Kantelberg als maker van de 3-4, maar het tv-verslag geeft El Gaaouiri."
  }
 }
