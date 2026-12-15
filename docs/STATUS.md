@@ -664,6 +664,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Waterschei 15-8-1958; invaller bij Bahia 18-5-1957 en Ajax 3-8-1957; 4 doelpunten), Nee 2 (TSV 11-8-1957, Limburgse amateurs
     14-6-1959), alleen aangekondigd 7, onbekend 15. Delpher-bronnen in `wedstrijd_bronnen.json`. Nass t/m 8-11-1959 nu 533.
     De foto in de beeldbank met '8 okt 1959' hoort bij 8-11-1959 (alle kranten).
+  - **77 onbekende officiële amateurduels opnieuw nagezocht (16-12-2026)**, nu in alle kranten in Delpher (niet alleen de regionale):
+    Ja 5 (Helmond 7-11-1943, Helmond 16-1-1949, LONGA 16-9-1951, LONGA 19-4-1954, Bleijerheide 25-4-1954), Nee 1 (Helmondia 15-5-1938,
+    opstelling in de Helmondsche Courant zonder Nass), en bij 9 duels uit 1940-43 alleen de aangekondigde opstelling met Nass (notitie,
+    niet ingevoerd). Helmond–VVV 16-1-1949: de 1-3 staat bij Schreurs (voetbalarchieven), het DvNL geeft hem aan Nass (notitie bij het
+    doelpunt, niet aangepast). Nass t/m 8-11-1959 nu 538 duels in de data.
   - **Open:** Kolping–VVV 31-10-1943: NVC 0-6, database 0-5 (niet aangepast). Datum bij benadering: Merthyr Tydfil 1951, ADO 1952,
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
