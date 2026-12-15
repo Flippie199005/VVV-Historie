@@ -19,8 +19,10 @@ CLUBLOGOS = os.path.join(HERE, 'clublogos.json')
 NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag', 'aanlevering', 'fragment_uit', 'vervangen'}
 # status: 'te_beschrijven' = net uit de inbox, niet gecontroleerd, niet publiceren;
 #         'wacht_op_rechten' = beschreven en gecontroleerd, maar de rechten zijn nog niet geregeld: wel
-#         alle controles, niet publiceren (zie docs/BEELDEN.md, Rechten en bronvermelding)
-STATUSSEN = {'te_beschrijven', 'wacht_op_rechten'}
+#         alle controles, niet publiceren (zie docs/BEELDEN.md, Rechten en bronvermelding);
+#         'afgewezen' = hoort niet in de beeldbank (geen VVV, of dubbel: `dubbel_van`); met `reden`. Blijft in de
+#         catalogus zodat de inbox hetzelfde bestand herkent en niet opnieuw opneemt; nooit gepubliceerd
+STATUSSEN = {'te_beschrijven', 'wacht_op_rechten', 'afgewezen'}
 PRIVENAAM = re.compile(r'\bDave\b', re.I)   # geen persoonlijke naam in bron of bijschrift (AFSPRAKEN, Bronvermelding)
 
 SOORTEN = {'portret', 'teamfoto', 'wedstrijdfoto', 'poster', 'logo', 'krantenknipsel',
@@ -53,7 +55,7 @@ def main():
     hoofd = {t: {} for t in TYPES}
     clublogo = {}   # club -> [{beeld, van, tot}] logo's per periode
     publiek = []
-    te_doen = wacht = 0
+    te_doen = wacht = afgewezen = 0
     for b in cat['beelden']:
         bid = b.get('id', '?')
         if not re.fullmatch(r'b\d{4,}', bid): errors.append(f'{bid}: id moet b0001-vorm hebben')
@@ -65,6 +67,13 @@ def main():
         if st and st not in STATUSSEN: errors.append(f'{bid}: onbekende status {st}')
         if st == 'te_beschrijven':
             te_doen += 1; continue          # nog niet beschreven: niet controleren, niet publiceren
+        if st == 'afgewezen':
+            afgewezen += 1
+            if not b.get('reden'): errors.append(f'{bid}: afgewezen zonder reden')
+            dv = b.get('dubbel_van')
+            if dv and dv not in {x.get('id') for x in cat['beelden'] if x.get('status') != 'afgewezen'}:
+                errors.append(f'{bid}: dubbel_van {dv} bestaat niet of is zelf afgewezen')
+            continue
         if st == 'wacht_op_rechten': wacht += 1
         else: publiek.append(b)
         # namen van gekoppelde personen tellen niet (speler Dave Joosten is geen persoonlijke naam)
@@ -198,7 +207,7 @@ def main():
               ensure_ascii=False, separators=(',', ':'))
     json.dump(media, open(os.path.join(SITE, 'media.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     n = collections.Counter(b['soort'] for b in pub)
-    print(f"beelden: {len(pub)} gepubliceerd, {te_doen} nog te beschrijven, {wacht} wachten op rechten {dict(n)}; koppelingen: " +
+    print(f"beelden: {len(pub)} gepubliceerd, {te_doen} nog te beschrijven, {wacht} wachten op rechten, {afgewezen} afgewezen {dict(n)}; koppelingen: " +
           ', '.join(f'{t} {sum(len(v) for v in index[t].values())}' for t in sorted(TYPES)))
 
 

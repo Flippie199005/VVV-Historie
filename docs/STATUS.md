@@ -1406,6 +1406,19 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## E – Beeldbank
 
 **Af**
+- **383 → 6 te beschrijven** (15-12-2026, verzoek Dave). Oorzaak: Daves zips "Delpher knipsels VVV tot/vanaf 1955" (alleen
+  beelden) kwamen in dezelfde run vóór `delpher-2.zip`; de beschreven .txt's van dat pakket hoorden bij al bekende beelden en
+  belandden alleen in `aanlevering`. Nu:
+  - 302 Delpher-foto's beschreven en gepubliceerd met hun eigen aanlevering (`toepassen`, zoals de inbox had moeten doen);
+  - `b2041` (Jong Oranje – Jong IJsland in De Koel, 1983) gepubliceerd als stadionfoto;
+  - 74 op de nieuwe status `afgewezen` (met `reden`, bij dubbelen `dubbel_van`): 9 geen VVV (besluiten in
+    `delpher_besluiten.json`), 9 hetzelfde Delpher-artikel als een bestaand record, 56 dezelfde persfoto uit een andere krant
+    (onderschrift via de KB-resolver vergeleken met de foto's van dezelfde wedstrijd; grensgevallen op de tekst nagelezen).
+    `afgewezen` blijft in de catalogus, zodat de inbox die bestanden herkent; nooit gepubliceerd. De bestanden staan nog op
+    R2 (`originelen/`, `web/`, `thumb/` met die ID's) en mogen daar weg.
+  - Over: `b1601` (doelman Kraay, kop over VVV én Limburgia, 15-11-1954: is dit VVV – Excelsior 2-3 of een duel van
+    Limburgia?), `b1833` (portret Bart Carlier, 1962: uit de VVV-jeugd, nooit in het eerste; houden of afwijzen?) en de 4
+    VI-scans zonder namen (`b2109`, `b2110`, `b2111`, `b2114`). Allemaal vragen aan Dave (zie *Openstaand*).
 - **Inboxrun 15-12-2026** (Dave): 410 nieuw (o.a. de Delpher-pakketten en beide scanpakketten), 4 vervangen (`b0057`, `b0058`,
   `b0071`, `b0067` nu op R2 met de scans), 0 fouten. Dave had de pakketversies van vóór zijn besluit "alles is VI" gebruikt:
   12 scans stonden daardoor op `wacht_op_rechten`. Rechtgezet in de catalogus: bron en toestemming Voetbal International,
@@ -1538,6 +1551,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
+- **Vragen aan Dave over de laatste 6 te beschrijven:** `b1601` (welke wedstrijd: VVV – Excelsior 2-3 op 14-11-1954 of een
+  duel van Limburgia; "doelman Kraay"), `b1833` (Bart Carlier: houden als oud-jeugdspeler of afwijzen), en wie/wanneer op de 4
+  VI-scans zonder namen (oud elftalkaartje met gestreept tenue, kaart met geel kader en VVV-schild, elftalfoto jaren vijftig
+  met handtekening, collage met namen in pen op de shirts).
 - **Dave:** `scans-vi-2026-12-15.zip` (de nieuwste versie, 42 MB), `scans-vi-2026-12-15-deel2.zip` (33 MB) en
   `vervang-selectiefotos-2026-12-15.zip` in `inbox/` slepen. Daarna staan 28 nieuwe VI-stukken op de site.
 - (gedaan 15-12-2026) De oude selectiefoto's 1971-72, 1983-84, 1984-85 en 1985-86 zijn uit `site/foto/` gehaald; `b0067`, `b0071`,

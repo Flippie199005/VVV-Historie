@@ -50,7 +50,7 @@ publiceert de site niet.
 |---|---|---|
 | `id` | ja | `b0001`, `b0002`, … oplopend; nooit hergebruiken |
 | `opslag` | nee | `r2` = bestand staat op Cloudflare R2 (`bestand`/`thumb` zijn dan sleutels als `web/b0201.jpg`); weggelaten = in `site/` |
-| `status` | nee | `te_beschrijven` = net uit de inbox, nog niet gecontroleerd: geen controles, niet gepubliceerd. `wacht_op_rechten` = beschreven en gecontroleerd (alle controles van `build_beelden.py`), maar de rechten zijn nog niet geregeld: niet gepubliceerd, niet in de index. Geen status = gepubliceerd |
+| `status` | nee | `te_beschrijven` = net uit de inbox, nog niet gecontroleerd: geen controles, niet gepubliceerd. `wacht_op_rechten` = beschreven en gecontroleerd (alle controles van `build_beelden.py`), maar de rechten zijn nog niet geregeld: niet gepubliceerd, niet in de index. `afgewezen` = hoort niet in de beeldbank (geen VVV, of dubbel); verplicht `reden`, bij een dubbel ook `dubbel_van` (het record dat blijft, zelf gepubliceerd). Blijft in de catalogus zodat de inbox hetzelfde bestand herkent en niet opnieuw opneemt; nooit gepubliceerd. Geen status = gepubliceerd |
 | `vervangen` | automatisch | eerdere bestanden van dit record, nieuwste laatst: `[{datum, bestand, thumb?, opslag?, origineel?, sha256?}]`. Gezet door de inbox bij `Vervangt: <id>` (betere scan van hetzelfde beeld); niet gepubliceerd |
 | `datum_exif`, `formaat`, `sha256`, `aangeleverd_als`, `toegevoegd` | automatisch | ingevuld door de inbox-verwerking; `sha256` voorkomt dubbele beelden |
 | `bestand` | ja (behalve video) | pad binnen `site/` |
