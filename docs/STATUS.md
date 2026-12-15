@@ -669,6 +669,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     opstelling in de Helmondsche Courant zonder Nass), en bij 9 duels uit 1940-43 alleen de aangekondigde opstelling met Nass (notitie,
     niet ingevoerd). Helmond–VVV 16-1-1949: de 1-3 staat bij Schreurs (voetbalarchieven), het DvNL geeft hem aan Nass (notitie bij het
     doelpunt, niet aangepast). Nass t/m 8-11-1959 nu 538 duels in de data.
+  - **Besluit Dave 16-12-2026: alleen aangekondigd telt voorlopig als gespeeld** (vastgelegd in AFSPRAKEN). Gijs Nass toegevoegd aan
+    `spelers` bij 19 amateurduels (14 officieel, waaronder ESV 19-2-1939 'VVV stelde zich volledig op', en 5 oefen/toernooi 1940) en
+    aan 7 oefenduels 1957-59 in `kranten_oefen_1955_59.json`. Nass t/m 8-11-1959 nu 564 duels; amateur 295 officieel, totaal 560.
   - **Open:** Kolping–VVV 31-10-1943: NVC 0-6, database 0-5 (niet aangepast). Datum bij benadering: Merthyr Tydfil 1951, ADO 1952,
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 

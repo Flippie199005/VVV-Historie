@@ -93,6 +93,9 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
   officiële duels (type `V`, `soort: "toernooi"`). Gewonnen toernooien en de kampioenschappen uit
   de amateurtijd horen wel in de prijzenkast (erelijst/palmares), gemarkeerd als amateurtijd
   (besluit 10-12-2026).
+- Staat een speler alleen in de aangekondigde opstelling (voorbeschouwing) en noemt het verslag hem
+  niet, dan geldt hij voorlopig als speler van die wedstrijd, tot een bron iets anders zegt. Dat staat
+  dan in `spelers_notitie` (besluit Dave 16-12-2026, bij het onderzoek naar Gijs Nass).
 
 ### Selecties en jubilea
 - Iedereen die in een seizoen voor VVV speelde, hoort bij de selectie van dat seizoen, ook als

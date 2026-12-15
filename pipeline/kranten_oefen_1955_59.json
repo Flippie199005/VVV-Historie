@@ -1,5 +1,5 @@
 {
- "_uitleg": "Krantenverslagen (Delpher) bij oefenduels van VVV 1955-1959 zonder opstelling, uitgezocht voor het aantal wedstrijden van Gijs Nass (600 volgens de club op 8-11-1959). Zelfde vorm als kranten_1954_55.json (sleutel 'datum|tegenstander'): lu = opstelling (naam of [naam, basis, wissel]); lu_doelpunten; note. Veld nass = {status, bewijs, delpher}: verantwoording per duel (Ja / Waarschijnlijk wel / Nee / Onbekend), wordt niet in de data opgenomen; alleen 'Ja' krijgt een opstelling. Toegepast in build_data.py (blok krantenverslagen).",
+ "_uitleg": "Krantenverslagen (Delpher) bij oefenduels van VVV 1955-1959 zonder opstelling, uitgezocht voor het aantal wedstrijden van Gijs Nass (600 volgens de club op 8-11-1959). Zelfde vorm als kranten_1954_55.json (sleutel 'datum|tegenstander'): lu = opstelling (naam of [naam, basis, wissel]); lu_doelpunten; note. Veld nass = {status, bewijs, delpher}: verantwoording per duel (Ja / Waarschijnlijk wel / Nee / Onbekend), wordt niet in de data opgenomen; 'Ja' en 'Waarschijnlijk wel' (alleen aangekondigd; besluit Dave 16-12-2026: telt als gespeeld tot een bron iets anders zegt) krijgen een opstelling. Toegepast in build_data.py (blok krantenverslagen).",
  "wedstrijden": {
   "1955-02-27|Fortuna '54": {
    "nass": {
@@ -280,20 +280,26 @@
   "1958-01-26|Willem II": {
    "nass": {
     "status": "Waarschijnlijk wel",
-    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet.",
+    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet. Voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026).",
     "delpher": [
      "MMCC02:211181021:mpeg21:a00118"
     ]
-   }
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
   },
   "1958-03-02|Bayer Leverkusen": {
    "nass": {
     "status": "Waarschijnlijk wel",
-    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet.",
+    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet. Voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026).",
     "delpher": [
      "MMCC02:211181051:mpeg21:a00019"
     ]
-   }
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
   },
   "1958-03-12|Rot-Weiss Essen": {
    "nass": {
@@ -310,11 +316,14 @@
   "1958-05-04|Fortuna Düsseldorf": {
    "nass": {
     "status": "Waarschijnlijk wel",
-    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet.",
+    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet. Voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026).",
     "delpher": [
      "MMCC02:211182028:mpeg21:a00039"
     ]
-   }
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
   },
   "1958-06-15|Alkmaar '54": {
    "nass": {
@@ -326,11 +335,14 @@
   "1958-08-09|SV Blerick": {
    "nass": {
     "status": "Waarschijnlijk wel",
-    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet.",
+    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet. Voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026).",
     "delpher": [
      "MMCC02:211183034:mpeg21:a00033"
     ]
-   }
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
   },
   "1958-08-15|THOR Waterschei": {
    "nass": {
@@ -411,11 +423,14 @@
   "1959-03-17|Comb. Venray - Wittenhorst": {
    "nass": {
     "status": "Waarschijnlijk wel",
-    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet.",
+    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet. Voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026).",
     "delpher": [
      "MMCC02:211185064:mpeg21:a00021"
     ]
-   }
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
   },
   "1959-05-14|Viktoria Berlijn": {
    "nass": {
@@ -455,11 +470,14 @@
   "1959-06-20|Sittardia": {
    "nass": {
     "status": "Waarschijnlijk wel",
-    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet.",
+    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet. Voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026).",
     "delpher": [
      "MMCC02:211186068:mpeg21:a00114"
     ]
-   }
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
   },
   "1959-08-04|Wormatia Worms": {
    "nass": {
@@ -485,11 +503,14 @@
   "1959-08-13|SV Blerick": {
    "nass": {
     "status": "Waarschijnlijk wel",
-    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet.",
+    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet. Voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026).",
     "delpher": [
      "MMCC02:211187036:mpeg21:a00113"
     ]
-   }
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
   },
   "1959-08-15|1. FC Köln": {
    "nass": {
