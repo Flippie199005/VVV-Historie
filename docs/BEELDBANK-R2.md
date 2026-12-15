@@ -157,3 +157,12 @@ inbox: bijschrift met het onderschrift per rij, `Koppelingen` met seizoen (of we
 `Bron`, `Fotograaf`, `Rechten` en `Status`. Een scan van een poster die al in de catalogus staat (bijv. als selectiefoto in
 `site/foto/`), gaat niet nog eens de inbox in: dan krijgt het bestaande record de personen en de fotograaf. Eerste pakket:
 `scans-vi-2026-12-15.zip` (14 scans, zie STATUS.md, E).
+
+## Een beeld vervangen door een betere versie (15-12-2026)
+Is er een betere scan van een beeld dat al in de beeldbank staat (hoger opgelost, completer, zonder beschadiging), zet
+dan in het `.txt` ernaast alleen `Vervangt: b0057` (eventueel met `Fotograaf:`). De inbox zet het nieuwe origineel op
+`originelen/<id>`, maakt nieuwe web- en thumbversies, en het record houdt zijn ID, bijschrift en koppelingen; het oude
+bestand komt in `vervangen`. Stond het record al op R2, dan krijgen de nieuwe bestanden een nieuwe naam
+(`web/<id>-v2.jpg`), omdat de oude in caches als onveranderlijk staan. Een onbekende ID blijft in de inbox staan en
+wordt gemeld. Een oud bestand in `site/foto/` dat nergens meer gebruikt wordt, mag daarna uit de repository.
+Eerste gebruik: `vervang-selectiefotos-2026-12-15.zip` (VI-posters 1983-84, 1984-85 en 1985-86, `b0071`, `b0057`, `b0058`).

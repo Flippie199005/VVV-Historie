@@ -8,6 +8,10 @@
 # Alleen "Bijschrift" is handig om altijd in te vullen; de rest is extra.
 # Claude controleert alles nog voordat een foto online komt.
 
+Vervangt:
+# alleen bij een BETERE versie van een foto die al op de site staat: het beeldnummer, bijv. b0057.
+# Dan wordt alleen het bestand vervangen; beschrijving en koppelingen blijven. Verder hoeft er niets in.
+
 Soort:
 # teamfoto | portret | wedstrijdfoto | poster | krantenknipsel | programmaboekje | logo | stadion | document | overig
 

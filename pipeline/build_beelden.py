@@ -16,7 +16,7 @@ SITE = os.path.join(HERE, '..', 'site')
 CAT = os.path.join(HERE, 'beelden', 'catalogus.json')
 OPSLAG = os.path.join(HERE, 'beelden', 'opslag.json')
 CLUBLOGOS = os.path.join(HERE, 'clublogos.json')
-NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag', 'aanlevering', 'fragment_uit'}
+NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag', 'aanlevering', 'fragment_uit', 'vervangen'}
 # status: 'te_beschrijven' = net uit de inbox, niet gecontroleerd, niet publiceren;
 #         'wacht_op_rechten' = beschreven en gecontroleerd, maar de rechten zijn nog niet geregeld: wel
 #         alle controles, niet publiceren (zie docs/BEELDEN.md, Rechten en bronvermelding)

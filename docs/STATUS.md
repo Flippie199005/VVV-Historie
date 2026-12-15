@@ -1418,6 +1418,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   spelers samen speelden; 2005-06 door Luwamo Garcia, die alleen tot dat seizoen speelde). Getest op een kopie van de
   catalogus: alle 14 komen goed binnen, 182 personen met positie, `build_beelden.py` 0 fouten. Een positie telt iedereen uit
   het onderschrift mee, ook wie geen ID heeft (gecontroleerd tegen `koppel_teamfoto.py`: gelijk).
+- **Selectiefoto's 1983-84, 1984-85 en 1985-86 worden vervangen door Daves scans** (15-12-2026, wens Dave): de scans tonen de
+  hele poster met onderschrift, hebben ±30% meer pixels en bij 1984-85 geen nietjesgaten (de oude foto had er twee door een
+  shirt en een hoofd); ze zijn iets donkerder. Nieuw in de inbox: `Vervangt: <id>` in het .txt vervangt alleen het bestand van
+  een bestaand record (origineel + web + thumb op R2; ID, bijschrift en koppelingen blijven; oud bestand in `vervangen`). Getest
+  met een nagebootste R2 (moto): 3 vervangen, een gewone foto ernaast normaal verwerkt, een onbekende ID gemeld en in de inbox
+  gelaten. Pakket `vervang-selectiefotos-2026-12-15.zip` (bijgesneden tot de posterrand) staat bij Dave.
 - **Inbox: `Fotograaf:` uit het .txt komt nu in het record** (`fotograaf`), niet alleen in `aanlevering`.
 - **Delpher-concept van 15-12-2026** (588 foto's, vervangt dat van 11-12). Alle records gelezen (onderschrift, koppelingen),
   twijfelgevallen op het beeld zelf bekeken. 219 stonden al in de catalogus; van de 369 nieuwe:
@@ -1507,6 +1513,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Openstaand**
 - **Dave:** `scans-vi-2026-12-15.zip` in `inbox/` slepen (één bestand, 41 MB). Daarna staan de 9 VI-posters op de site.
+- **Dave:** ook `vervang-selectiefotos-2026-12-15.zip` in `inbox/` slepen. Daarna (E): `site/foto/selectie-1983-1984*.jpg`,
+  `selectie-1984-1985*.jpg` en `selectie-1985-1986*.jpg` uit de repo halen als `b0071`, `b0057` en `b0058` op `opslag: r2` staan.
 - **Vragen bij de scans (Dave):**
   - In welk tijdschrift en welk nummer stonden de drie artikelen? Het gaat om Herman Teeuwen (tekst Wim Raucamp, p. 32-33),
     "40 jaar geleden (14)" over Venlo '54 (tekst Frank Snoeks, p. 42-43) en "Clubhelden (11)" over Huub Vercoulen (tekst Bert

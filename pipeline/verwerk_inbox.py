@@ -23,6 +23,10 @@ Per beeld in inbox/:
     bestaat; anders blijft het record 'te_beschrijven'. 'Status: gecontroleerd' (alleen foto's met bron,
     rechten, bijschrift en koppelingen, vooraf door Claude gemaakt) publiceert meteen; 'Status:
     wacht_op_rechten' bewaart zonder te publiceren. Zonder Status-regel blijft het 'te_beschrijven'.
+  - 'Vervangt: b0057' in het .txt: het beeld vervangt het bestand van dat bestaande record (bijv. een betere scan
+    van dezelfde poster). ID, beschrijving en koppelingen blijven; origineel, web- en thumbversie worden nieuw
+    (op R2), het oude bestand staat in `vervangen`. Andere velden uit het .txt worden dan niet gebruikt, behalve
+    een Fotograaf als het record er nog geen heeft.
   - een .zip (bijv. een OneDrive-download van een hele map) wordt eerst uitgepakt in inbox/,
     met behoud van de mappenstructuur; daarna verdwijnt de zip
 Daarna beschrijft Claude het beeld en legt de koppelingen.
@@ -111,7 +115,8 @@ VELDEN = {'soort': 'soort', 'datum': 'datum', 'seizoen': 'seizoen', 'wedstrijd':
           'bron': 'bron', 'fotograaf': 'fotograaf', 'rechten': 'rechten', 'publiceren': 'publiceren',
           'bijschrift': 'bijschrift', 'omschrijving': 'bijschrift', 'opmerking': 'opmerking', 'plaats': 'plaats',
           'fragment': 'fragment', 'van-tot': 'fragment', 'fragmenten': 'fragment',
-          'koppelingen': 'koppelingen', 'bron-url': 'bron-url', 'status': 'status', 'delpher-id': 'delpher-id'}
+          'koppelingen': 'koppelingen', 'bron-url': 'bron-url', 'status': 'status', 'delpher-id': 'delpher-id',
+          'vervangt': 'vervangt'}
 RIJEN = ('staand', 'zittend', 'gehurkt', 'liggend', 'boven', 'midden', 'onder', 'achter', 'voor', 'v.l.n.r')
 SOORT_OK = {'portret', 'teamfoto', 'wedstrijdfoto', 'poster', 'logo', 'krantenknipsel', 'document',
             'programmaboekje', 'stadion', 'video', 'audio', 'overig'}
@@ -268,7 +273,8 @@ def main():
     for k in objs:
         if os.path.basename(k).lower() == 'map.txt':
             mappen[os.path.dirname(k)] = lees_txt(s3.get_object(Bucket=b_org, Key=k)['Body'].read().decode('utf-8', 'replace'))
-    nieuw, dubbel, overgeslagen = 0, 0, []
+    nieuw, dubbel, overgeslagen, vervangen = 0, 0, [], 0
+    per_id = {b['id']: b for b in cat['beelden']}
     def opslaan():
         json.dump(cat, open(CAT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
@@ -338,6 +344,30 @@ def main():
             overgeslagen.append(f'{key} ({e})'); continue
         web, size = verklein(img, WEB_MAX)
         thumb, _ = verklein(img, THUMB_MAX)
+        doel = per_id.get(velden.get('vervangt', '').strip())
+        if velden.get('vervangt'):
+            # betere versie van een bestaand beeld: zelfde ID en koppelingen, nieuw bestand (docs/BEELDBANK-R2.md)
+            if not doel or doel.get('soort') in ('video', 'audio') or not doel.get('bestand'):
+                overgeslagen.append(f"{key} (Vervangt: {velden['vervangt']} bestaat niet of is geen beeld)"); continue
+            bid = doel['id']
+            n = len(doel.get('vervangen', [])) + 1
+            sfx = f'-v{n + 1}' if doel.get('opslag') == 'r2' else ''   # nieuwe sleutel: oude versie staat 'immutable' in caches
+            s3.put_object(Bucket=b_org, Key=f'originelen/{bid}{sfx}{ext.lower()}', Body=raw)
+            s3.put_object(Bucket=b_web, Key=f'web/{bid}{sfx}.jpg', Body=web, ContentType='image/jpeg',
+                          CacheControl='public, max-age=31536000, immutable')
+            s3.put_object(Bucket=b_web, Key=f'thumb/{bid}{sfx}.jpg', Body=thumb, ContentType='image/jpeg',
+                          CacheControl='public, max-age=31536000, immutable')
+            doel.setdefault('vervangen', []).append({k: v for k, v in (
+                ('datum', date.today().isoformat()), ('bestand', doel.get('bestand')), ('thumb', doel.get('thumb')),
+                ('opslag', doel.get('opslag')), ('origineel', doel.get('origineel')), ('sha256', doel.get('sha256'))) if v})
+            doel.update({'opslag': 'r2', 'bestand': f'web/{bid}{sfx}.jpg', 'thumb': f'thumb/{bid}{sfx}.jpg',
+                         'origineel': f'originelen/{bid}{sfx}{ext.lower()}', 'sha256': sha,
+                         'aangeleverd_als': key[len('inbox/'):], 'formaat': {'breed': img.width, 'hoog': img.height}})
+            if velden.get('fotograaf') and not doel.get('fotograaf'): doel['fotograaf'] = velden['fotograaf']
+            bekend[sha] = doel; vervangen += 1
+            if stam in teksten: s3.delete_object(Bucket=b_org, Key=teksten[stam])
+            s3.delete_object(Bucket=b_org, Key=key)
+            opslaan(); continue
         nr += 1; bid = f'b{nr:04d}'
         s3.put_object(Bucket=b_org, Key=f'originelen/{bid}{ext.lower()}', Body=raw)
         s3.put_object(Bucket=b_web, Key=f'web/{bid}.jpg', Body=web, ContentType='image/jpeg',
@@ -363,10 +393,10 @@ def main():
         rest = [o['Key'] for page in s3.get_paginator('list_objects_v2').paginate(Bucket=b_org, Prefix=m + '/') for o in page.get('Contents', [])
                 if os.path.dirname(o['Key']) == m and os.path.splitext(o['Key'])[1].lower() in BEELD_EXT | VIDEO_EXT]
         if not rest: s3.delete_object(Bucket=b_org, Key=m + '/map.txt')
-    print(f'nieuw: {nieuw}, dubbel (al bekend): {dubbel}, overgeslagen: {len(overgeslagen)}')
+    print(f'nieuw: {nieuw}, vervangen: {vervangen}, dubbel (al bekend): {dubbel}, overgeslagen: {len(overgeslagen)}')
     for o in overgeslagen: print('  overgeslagen:', o)
     if os.environ.get('GITHUB_OUTPUT'):
-        open(os.environ['GITHUB_OUTPUT'], 'a').write(f'nieuw={nieuw}\n')
+        open(os.environ['GITHUB_OUTPUT'], 'a').write(f'nieuw={nieuw + vervangen}\n')   # >0 = catalogus opslaan
 
 
 if __name__ == '__main__':
