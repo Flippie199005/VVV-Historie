@@ -23,13 +23,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     inmiddels rechtgezet; alleen de RKC-wissels 71'/87' wijken daar nog af (beoordeeld).
   - Bouw: `check.py` 0 fouten, `node test.js` zonder fouten, `week.json` → `achterstand` 0. CONTROLE: zonder scheidsrechter
     80 → 79, zonder trainer 2 → 1, afwijkende bronnen 55 → 59 (de vier Almere-bronnen hieronder bij *Openstaand*).
-- **YouTube-beelden Almere City – VVV (11-12-2026)** (15-12-2026, in opdracht van Dave; terrein van E): vijf records in de
-  beeldbank, gekoppeld aan wedstrijd `2026-12-11` en seizoen 2026-2027: `b2659` samenvatting ESPN NL (5:49, insluiten niet
-  toegestaan → `insluitbaar: false`), `b2660` verslag Omroep Flevoland (2:42), en drie ESPN-interviews van het kanaal
-  KKD Interviews: `b2661` Dijkhuizen vooraf (3:44) en `b2662` na afloop (2:03), `b2663` Lars de Blok (1:35), ook gekoppeld aan
-  die personen. Niet opgenomen: herplaatsingen (SPORT HD, "Tiktok Videos"), een live-scorestream, de voorbeschouwing van Omroep
-  Flevoland en de interviews met Almere-spelers en -trainer. Het kanaal Keuken Kampioen Divisie plaatst sinds juni 2026 geen
-  samenvattingen meer. `build_beelden.py` en `check.py` zonder fouten.
+- **YouTube-beelden Almere City – VVV (11-12-2026)** (15-12-2026, in opdracht van Dave; terrein van E): `b2659` samenvatting
+  ESPN NL (5:49, insluiten niet toegestaan → `insluitbaar: false`), gekoppeld aan wedstrijd `2026-12-11` en seizoen 2026-2027.
+  **Besluit Dave (15-12-2026): bij een wedstrijd alleen de ESPN-samenvatting**, geen interviews en geen verslagen van regionale
+  omroepen; de eerder toegevoegde records `b2660`–`b2663` (Omroep Flevoland, interviews KKD Interviews) zijn weer weggehaald
+  (ID's niet hergebruiken). Het kanaal Keuken Kampioen Divisie plaatst sinds juni 2026 geen samenvattingen meer.
+  `build_beelden.py` en `check.py` zonder fouten.
 - **Persoonsgegevens via de wachtrij** (15-12-2026, opgave Dave): w0015 Hans Soentjens (algemeen directeur), geboren
   24-02-1956 (bron: Dave; Dave schreef "Soentjes"). w0016 Peter Thonen (speler 1969-71) overleden 08-10-2025, 74 jaar,
   volgens de overlijdensadvertentie op Belfeld.nu (16-10-2025); leeftijd klopt met geboortedatum 02-03-1951.
