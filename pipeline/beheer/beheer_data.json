@@ -880,6 +880,35 @@
     "w0014"
    ],
    "op": "2026-12-12T10:10"
+  },
+  "hans-soentjens": {
+   "velden": {
+    "b": "1956-02-24"
+   },
+   "bronnen": [
+    {
+     "naam": "Dave (beheerder)"
+    }
+   ],
+   "wijzigingen": [
+    "w0015"
+   ],
+   "op": "2026-12-15T20:40"
+  },
+  "peter-thonen": {
+   "velden": {
+    "dd": "2025-10-08"
+   },
+   "bronnen": [
+    {
+     "naam": "Overlijdensadvertentie Peter Thonen (Belfeld.nu, 16-10-2025)",
+     "url": "https://belfeld.nu/nieuws/in-memoriam-peter-thonen/"
+    }
+   ],
+   "wijzigingen": [
+    "w0016"
+   ],
+   "op": "2026-12-15T20:40"
   }
  },
  "nieuwe_personen": {},
