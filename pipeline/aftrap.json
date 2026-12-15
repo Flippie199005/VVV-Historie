@@ -1,4 +1,13 @@
 {
  "_uitleg": "Aanvangstijden van komende duels, opgehaald bij ESPN door scripts/aftrap_ophalen.py. Sleutel = speeldatum. Niet met de hand bewerken: een tijd met de hand komt in fx_override.txt en wint hiervan.",
- "tijden": {}
+ "tijden": {
+  "2026-12-19": {
+   "t": "16:30",
+   "bron": "ESPN"
+  },
+  "2027-01-08": {
+   "t": "20:00",
+   "bron": "ESPN"
+  }
+ }
 }
