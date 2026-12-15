@@ -1810,7 +1810,7 @@
    "bestand": "foto/selectie-1980-1981.jpg",
    "thumb": "foto/selectie-1980-1981_t.jpg",
    "soort": "teamfoto",
-   "bijschrift": "FC VVV 1980-1981. Staand v.l.n.r.: Ton van Veggel (masseur), Hans Coort, Ger van Rosmalen, Harrie Schreurs, Heinz Mostert, Tom Tullemans, Jos Strijkers, Hans Billekens, Henk Janssen, Frans Nijssen, Mario Verlijsdonk. Zittend v.l.n.r.: Stanley Bish, Mat Bours, Wil Bothmer, Huub van Aken (manager), Jan Morsing (hoofdtrainer), Stefan Kurcinak, Isaak Nunumete en Klaus Zedler · Foto: Piet van der Klooster / Voetbal International",
+   "bijschrift": "FC VVV 1980-1981. Staand v.r.n.l.: Ton van Veggel (masseur), Hans Coort, Ger van Rosmalen, Harrie Schreurs, Heinz Mostert, Tom Tullemans, Jos Strijkers, Hans Billekens, Henk Janssen, Frans Nijssen, Mario Verlijsdonk. Zittend v.r.n.l.: Stanley Bish, Mat Bours, Wil Bothmer, Huub van Aken (manager), Jan Morsing (hoofdtrainer), Stefan Kurcinak, Isaak Nunumete en Klaus Zedler · Foto: Piet van der Klooster / Voetbal International",
    "bron": "Piet van der Klooster / Voetbal International",
    "koppelingen": [
     {
@@ -1821,22 +1821,22 @@
     {
      "type": "persoon",
      "id": "hans-coort",
-     "positie": "staand, 2e van links"
+     "positie": "staand, 10e van links"
     },
     {
      "type": "persoon",
      "id": "ger-van-rosmalen",
-     "positie": "staand, 3e van links"
+     "positie": "staand, 9e van links"
     },
     {
      "type": "persoon",
      "id": "harrie-schreurs",
-     "positie": "staand, 4e van links"
+     "positie": "staand, 8e van links"
     },
     {
      "type": "persoon",
      "id": "heinz-mostert",
-     "positie": "staand, 5e van links"
+     "positie": "staand, 7e van links"
     },
     {
      "type": "persoon",
@@ -1846,67 +1846,67 @@
     {
      "type": "persoon",
      "id": "jos-strijkers",
-     "positie": "staand, 7e van links"
+     "positie": "staand, 5e van links"
     },
     {
      "type": "persoon",
      "id": "hans-billekens",
-     "positie": "staand, 8e van links"
+     "positie": "staand, 4e van links"
     },
     {
      "type": "persoon",
      "id": "henk-janssen",
-     "positie": "staand, 9e van links"
+     "positie": "staand, 3e van links"
     },
     {
      "type": "persoon",
      "id": "frans-nijssen",
-     "positie": "staand, 10e van links"
+     "positie": "staand, 2e van links"
     },
     {
      "type": "persoon",
      "id": "mario-verlijsdonk",
-     "positie": "staand, 11e van links"
+     "positie": "staand, 1e van links"
     },
     {
      "type": "persoon",
      "id": "stanley-bish",
-     "positie": "zittend, 1e van links"
+     "positie": "zittend, 8e van links"
     },
     {
      "type": "persoon",
      "id": "mat-bours",
-     "positie": "zittend, 2e van links"
-    },
-    {
-     "type": "persoon",
-     "id": "willy-bothmer",
-     "positie": "zittend, 3e van links"
-    },
-    {
-     "type": "persoon",
-     "id": "huub-van-aken",
-     "positie": "zittend, 4e van links"
-    },
-    {
-     "type": "persoon",
-     "id": "jan-morsing",
-     "positie": "zittend, 5e van links"
-    },
-    {
-     "type": "persoon",
-     "id": "stefan-kurcinac",
-     "positie": "zittend, 6e van links"
-    },
-    {
-     "type": "persoon",
-     "id": "izac-nunumete",
      "positie": "zittend, 7e van links"
     },
     {
      "type": "persoon",
+     "id": "willy-bothmer",
+     "positie": "zittend, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "huub-van-aken",
+     "positie": "zittend, 5e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-morsing",
+     "positie": "zittend, 4e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "stefan-kurcinac",
+     "positie": "zittend, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "izac-nunumete",
+     "positie": "zittend, 2e van links"
+    },
+    {
+     "type": "persoon",
      "id": "klaus-zedler",
-     "positie": "zittend, 8e van links"
+     "positie": "zittend, 1e van links"
     }
    ]
   },

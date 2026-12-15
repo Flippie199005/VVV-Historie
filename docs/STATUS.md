@@ -1465,6 +1465,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## E – Beeldbank
 
 **Af**
+- **Teamfoto 1980-81 (`b0074`) gespiegeld rechtgezet** (15-12-2026, melding Dave): de VI-poster benoemt "Staand v.r.n.l." en
+  "Zittend v.r.n.l." (masseur Van Veggel staat helemaal rechts), het bijschrift zei "v.l.n.r."; bijschrift en 17 posities
+  gecorrigeerd (bijv. Verlijsdonk staand 1e van links, Zedler zittend 1e van links). `koppel_teamfoto.py` herkent nu
+  "v.r.n.l.", "van rechts naar links" en "vanaf rechts" (en "van links naar rechts", "vanaf links") en rekent om naar "van links".
+  Alle andere posters waarvan het beeld hier beschikbaar is (scans en `site/foto/`) met OCR en op het oog nagelopen: die
+  benoemen van links naar rechts. Beelden die alleen op R2 staan kon ik niet bekijken; hun bijschriften (uit Delpher en het
+  Gemeentearchief) noemen nergens "v.r.n.l.".
 - **Portret als hoofdbeeld van een persoon** (15-12-2026, wens Dave): heeft een persoon geen `hoofd: true`, dan kiest
   `build_beelden.py` zijn grootste gepubliceerde portret (soort `portret`, alleen hij gekoppeld) als hoofdbeeld, in
   `beelden.json` → `hoofd.persoon` en `media.json` → `persons`. Met de hand gekozen hoofdbeelden gaan voor. Nu 32 personen

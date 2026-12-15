@@ -104,6 +104,8 @@ onderwerp) en `hoofd[type][id]` (het hoofdbeeld).
 | `club` | naam zoals in `data.json` | `clubs`, tegenstanders | alleen VVV heeft logo's in de beeldbank |
 
 **Personen op teamfoto's.** Elke persoon op de foto krijgt een eigen koppeling, met `positie`:
+
+Let op de leesrichting: sommige onderschriften benoemen **van rechts naar links** ("v.r.n.l.", bijv. de VI-poster 1980-81). Neem die richting over in het bijschrift; `koppel_teamfoto.py` rekent de positie dan om naar "van links". Een positie is altijd geteld van links.
 `"<rij>, <n>e van links"`; rij is `staand`, `zittend`, `gehurkt` of `liggend` (bij één rij alleen
 `"<n>e van links"`). Bij wedstrijdfoto's mag `positie` vrij zijn (`"links"`, `"op de grond"`). Een persoon die
 niet met naam in de bron staat, wordt niet gekoppeld; wie op de foto staat zonder ID in `data.json`

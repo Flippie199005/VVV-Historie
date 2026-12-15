@@ -9,7 +9,8 @@ Alleen een eenduidige match wordt gekoppeld; twijfelgevallen worden gemeld en ni
 Zonder --schrijf wordt alleen getoond wat er zou gebeuren.
 
 Rijen: Staand/Staande, Achter/Boven, Midden, Zittend, Gehurkt/Knielend, Voor/Beneden/Onder, met of zonder
-"v.l.n.r." (ook "vlnr."). Een rij eindigt bij de volgende rij of bij een zin die geen naam meer is
+"v.l.n.r." (ook "vlnr.", "van links naar rechts", "vanaf links"). "v.r.n.l.", "van rechts naar links" en
+"vanaf rechts" tellen van rechts; de positie wordt omgerekend naar "van links". Een rij eindigt bij de volgende rij of bij een zin die geen naam meer is
 ("Rob Monnée ontbreekt.").
 
 --alle (met of zonder --schrijf): alle teamfoto's met zo'n bijschrift. Een persoon die al gekoppeld is maar
@@ -43,21 +44,28 @@ def variant(a, b):
     return f(a) == f(b)
 
 
+RICHTING = (r'(?:v\.?\s*(?P<a>[lr])\.?\s*n\.?\s*(?P<b>[lr])\.?|van\s+(?P<c>links|rechts)\s+naar\s+(?:links|rechts)'
+            r'|vanaf\s+(?P<d>links|rechts))?\s*:')
+
+
 def rijen(tekst):
+    """(rij, [namen], van_rechts) per rij. 'v.r.n.l.', 'van rechts naar links' en 'vanaf rechts' tellen van rechts
+    (poster 1980-81 'Staand v.r.n.l.: ...', melding Dave 15-12-2026); de positie wordt dan omgerekend naar 'van links'."""
     tekst = tekst.split(' · ')[0]
-    pat = (r'\b(' + '|'.join(sorted(RIJEN, key=len, reverse=True)) +
-           r')\s*(?:v\.?\s*l\.?\s*n\.?\s*r\.?\s*:?|:)')
-    delen = re.split(pat, tekst, flags=re.I)
-    for i in range(1, len(delen) - 1, 2):
-        rij, inhoud = RIJEN[delen[i].lower()], delen[i + 1]
+    pat = re.compile(r'\b(?P<rij>' + '|'.join(sorted(RIJEN, key=len, reverse=True)) + r')\s*' + RICHTING, re.I)
+    koppen = list(pat.finditer(tekst))
+    for n, m in enumerate(koppen):
+        rij = RIJEN[m.group('rij').lower()]
+        richting = (m.group('a') or m.group('c') or m.group('d') or 'l').lower()[0]
+        inhoud = tekst[m.end(): koppen[n + 1].start() if n + 1 < len(koppen) else len(tekst)]
         # einde van de rij: een punt na een gewoon woord (geen voorletter, geen 'v.d.') gevolgd door een nieuwe zin
-        for m in re.finditer(r'\.\s+(?=[A-ZÀ-Ý])', inhoud):
-            woord = re.search(r'(\S+)$', inhoud[:m.start()]).group(1)
+        for e in re.finditer(r'\.\s+(?=[A-ZÀ-Ý])', inhoud):
+            woord = re.search(r'(\S+)$', inhoud[:e.start()]).group(1)
             if len(woord) >= 2 and '.' not in woord:
-                inhoud = inhoud[:m.start()]; break
+                inhoud = inhoud[:e.start()]; break
         inhoud = inhoud.strip().rstrip('.;')
-        namen = [n.strip() for n in re.split(r',\s*|;\s*|\s+en\s+', inhoud) if n.strip()]
-        yield rij, namen
+        namen = [x.strip() for x in re.split(r',\s*|;\s*|\s+en\s+', inhoud) if x.strip()]
+        yield rij, namen, richting == 'r'
 
 
 def seizoen_van(m):
@@ -81,8 +89,9 @@ def koppel(b, d, alle, kand_cache):
         kand_cache[seizoen] = kand
     kand = kand_cache[seizoen]
     gekoppeld, twijfel = [], []
-    for rij, namen in rijen(b.get('bijschrift', '')):
+    for rij, namen, van_rechts in rijen(b.get('bijschrift', '')):
         for pos, ruw in enumerate(namen, 1):
+            if van_rechts: pos = len(namen) + 1 - pos   # omrekenen naar 'van links'
             naam = re.sub(r'\(.*?\)', '', FUNCTIE.sub('', ruw)).strip()
             tok = norm(naam)
             if not tok: continue
