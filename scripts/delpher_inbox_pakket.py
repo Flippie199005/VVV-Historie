@@ -12,6 +12,11 @@ vvv-historie-orginelen; pipeline/verwerk_inbox.py zet de records dan meteen besc
 de catalogus (Status: gecontroleerd; Delpher gaf toestemming, 11-12-2026).
 
 Dezelfde persfoto in meerdere kranten gaat er één keer in: de grootste scan. De rest staat in het rapport.
+Staat dezelfde persfoto (andere krant) al in de catalogus, dan gaat hij er niet nog eens in.
+
+Koppelingen in 'aanpassen' (delpher_besluiten.json): 'wedstrijd:1959-06-17; seizoen:1958-1959;
+persoon:gijs-nass (staand, 6e van links)'. De positie tussen haakjes is optioneel (zie BEELDEN.md).
+Een persoon die bij een wedstrijdfoto niet in de opstelling van die wedstrijd staat, wordt in het rapport gemeld.
 
 Gebruik:  python3 scripts/delpher_inbox_pakket.py CONCEPT.json FOTOMAP UIT.zip [RAPPORT.md]
 """
@@ -65,23 +70,35 @@ def main(concept, map_, uit, rapport=None):
         w = [k['id'] for k in r['koppelingen'] if k['type'] == 'wedstrijd']
         return w[0] if w else r['datum']
 
+    def zelfde_foto(a, b):
+        return sleutel(a) == sleutel(b) and difflib.SequenceMatcher(
+            None, norm(a['onderschrift_ocr']), norm(b['onderschrift_ocr'])).ratio() > 0.55
+
+    los = bes.get('los_houden', {})
+    in_cat = [r for r in con if r['delpher_id'] in al]
+    cat_id = {b['delpher_id']: b['id'] for b in cat if b.get('delpher_id')}
+    opstelling = {w: {data['players'][e[0]]['id'] for e in m.get('lu', [])} for w, m in W.items()}
+
     rap = collections.defaultdict(list)
     kandidaten = []
     for r in con:
         did = r['delpher_id']
         if did in bes['afwijzen']: rap['afgewezen'].append((did, r['bron'], bes['afwijzen'][did])); continue
-        if did in al: rap['al in de catalogus'].append((did, r['bron'], '')); continue
+        if did in al: rap['al in de catalogus'].append((did, r['bron'], cat_id[did])); continue
         if not px(r): rap['geen beeldbestand (nog ophalen)'].append((did, r['bron'], r.get('bron_url', ''))); continue
+        al_dubbel = next((x for x in in_cat if did not in los and x['delpher_id'] not in los and zelfde_foto(x, r)), None)
+        if al_dubbel:
+            rap['dubbel (zelfde foto staat al in de catalogus)'].append(
+                (did, r['bron'], f"{cat_id[al_dubbel['delpher_id']]} ({al_dubbel['bron']})")); continue
         kandidaten.append(r)
     # zelfde persfoto in meerdere kranten: zelfde wedstrijd/datum en vrijwel hetzelfde onderschrift
     groepen = []
     for r in kandidaten:
-        if r['delpher_id'] in bes.get('los_houden', {}):
+        if r['delpher_id'] in los:
             groepen.append([r]); continue
         for g in groepen:
-            if g[0]['delpher_id'] in bes.get('los_houden', {}): continue
-            if sleutel(g[0]) == sleutel(r) and difflib.SequenceMatcher(
-                    None, norm(g[0]['onderschrift_ocr']), norm(r['onderschrift_ocr'])).ratio() > 0.55:
+            if g[0]['delpher_id'] in los: continue
+            if zelfde_foto(g[0], r):
                 g.append(r); break
         else:
             groepen.append([r])
@@ -101,14 +118,22 @@ def main(concept, map_, uit, rapport=None):
             did, aan = r['delpher_id'], bes['aanpassen'].get(r['delpher_id'], {})
             soort = aan.get('soort', r['soort'])
             if 'koppelingen' in aan:
-                kop = [tuple(x.strip().split(':', 1)) for x in aan['koppelingen'].split(';') if x.strip()]
+                kop = []
+                for x in aan['koppelingen'].split(';'):
+                    if not x.strip(): continue
+                    t, i = x.strip().split(':', 1)
+                    m_pos = re.match(r'^(.*?)\s*\((.+)\)$', i)
+                    kop.append((t, m_pos.group(1), m_pos.group(2)) if m_pos else (t, i.strip(), ''))
             else:
-                kop = [(k['type'], k['id']) for k in r['koppelingen']]
-            fout = [f'{t}:{i}' for t, i in kop if not ((t == 'wedstrijd' and i in W) or (t == 'persoon' and i in P)
-                                                       or (t == 'seizoen' and i in seizoenen))]
+                kop = [(k['type'], k['id'], '') for k in r['koppelingen']]
+            fout = [f'{t}:{i}' for t, i, _ in kop if not ((t == 'wedstrijd' and i in W) or (t == 'persoon' and i in P)
+                                                          or (t == 'seizoen' and i in seizoenen))]
             if fout: raise SystemExit(f'{did}: onbekende koppeling {fout}')
-            ws = [i for t, i in kop if t == 'wedstrijd']
-            pers = [P[i] for t, i in kop if t == 'persoon']
+            ws = [i for t, i, _ in kop if t == 'wedstrijd']
+            pers = [P[i] for t, i, _ in kop if t == 'persoon']
+            for t, i, _ in kop:
+                if t == 'persoon' and ws and opstelling.get(ws[0]) and i not in opstelling[ws[0]]:
+                    rap['persoon niet in de opstelling (nakijken)'].append((did, ws[0], i))
             if aan.get('bijschrift'):
                 bijschrift = aan['bijschrift']
             elif ws:
@@ -118,15 +143,15 @@ def main(concept, map_, uit, rapport=None):
                 if pers: bijschrift += ' Op de foto onder anderen ' + (', '.join(pers[:-1]) + ' en ' + pers[-1] if len(pers) > 1 else pers[0]) + '.'
             else:
                 raise SystemExit(f'{did}: geen wedstrijd en geen bijschrift in delpher_besluiten.json')
-            seizoen = next((i for t, i in kop if t == 'seizoen'), 'zonder-seizoen')
+            seizoen = next((i for t, i, _ in kop if t == 'seizoen'), 'zonder-seizoen')
             controleren = did in bes['controleren']
-            regels = [f'Soort: {soort}', f'Datum: {r["datum"]}', f'Bijschrift: {bijschrift}',
+            regels = [f'Soort: {soort}', f'Datum: {aan.get("datum", r["datum"])}', f'Bijschrift: {bijschrift}',
                       f'Bron: {krant(r["bron"])} (via Delpher)', f'Bron-url: {r["bron_url"]}', f'Delpher-id: {did}',
                       'Rechten: toestemming via Delpher (KB), 11-12-2026',
-                      'Koppelingen: ' + '; '.join(f'{t}:{i}' for t, i in kop)]
+                      'Koppelingen: ' + '; '.join(f'{t}:{i}' + (f' ({p})' if p else '') for t, i, p in kop)]
             if controleren: regels.append(f'Opmerking: controleren: {bes["controleren"][did]}')
             else: regels.append('Status: gecontroleerd')
-            stam = f"delpher-1926-1958/{seizoen}/{os.path.splitext(r['bestand_lokaal'])[0]}"
+            stam = f"delpher/{seizoen}/{os.path.splitext(r['bestand_lokaal'])[0]}"
             z.write(os.path.join(map_, r['bestand_lokaal']), stam + os.path.splitext(r['bestand_lokaal'])[1])
             z.writestr(stam + '.txt', '\n'.join(regels) + '\n')
             n['controleren' if controleren else 'gecontroleerd'] += 1

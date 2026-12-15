@@ -11893,87 +11893,108 @@
     },
     {
      "type": "persoon",
-     "id": "jan-verbong"
+     "id": "jan-verbong",
+     "positie": "achter, 4e van links"
     },
     {
      "type": "persoon",
-     "id": "huub-vercoulen"
+     "id": "huub-vercoulen",
+     "positie": "achter, 8e van links"
     },
     {
      "type": "persoon",
-     "id": "jacques-hermans"
+     "id": "jacques-hermans",
+     "positie": "achter, 12e van links"
     },
     {
      "type": "persoon",
-     "id": "piet-pala"
+     "id": "piet-pala",
+     "positie": "voor, 3e van links"
     },
     {
      "type": "persoon",
-     "id": "joop-de-klerk"
+     "id": "joop-de-klerk",
+     "positie": "voor, 2e van links"
     },
     {
      "type": "persoon",
-     "id": "gerrit-kramer"
+     "id": "gerrit-kramer",
+     "positie": "voor, 6e van links"
     },
     {
      "type": "persoon",
-     "id": "albert-van-der-weide"
+     "id": "albert-van-der-weide",
+     "positie": "voor, 9e van links"
     },
     {
      "type": "persoon",
-     "id": "mikan-jovanovic"
+     "id": "mikan-jovanovic",
+     "positie": "achter, 7e van links"
     },
     {
      "type": "persoon",
-     "id": "marinus-van-dinter"
+     "id": "marinus-van-dinter",
+     "positie": "voor, 1e van links"
     },
     {
      "type": "persoon",
-     "id": "stefan-kurcinac"
+     "id": "stefan-kurcinac",
+     "positie": "voor, 4e van links"
     },
     {
      "type": "persoon",
-     "id": "leo-cordang"
+     "id": "leo-cordang",
+     "positie": "achter, 5e van links"
     },
     {
      "type": "persoon",
-     "id": "hennie-ardesch"
+     "id": "hennie-ardesch",
+     "positie": "achter, 10e van links"
     },
     {
      "type": "persoon",
-     "id": "kurt-rettkowski"
+     "id": "kurt-rettkowski",
+     "positie": "voor, 8e van links"
     },
     {
      "type": "persoon",
-     "id": "rob-monnee"
+     "id": "rob-monnee",
+     "positie": "achter, 9e van links"
     },
     {
      "type": "persoon",
-     "id": "gerrie-de-jonge"
+     "id": "gerrie-de-jonge",
+     "positie": "voor, 10e van links"
     },
     {
      "type": "persoon",
-     "id": "jochen-vieten"
+     "id": "jochen-vieten",
+     "positie": "achter, 3e van links"
     },
     {
      "type": "persoon",
-     "id": "willy-bothmer"
+     "id": "willy-bothmer",
+     "positie": "voor, 7e van links"
     },
     {
      "type": "persoon",
-     "id": "rob-baan"
+     "id": "rob-baan",
+     "positie": "achter, 2e van links"
     },
     {
      "type": "persoon",
-     "id": "jan-van-dijk"
+     "id": "jan-van-dijk",
+     "positie": "achter, 14e van links"
     },
     {
      "type": "persoon",
-     "id": "eddy-sobczak"
+     "id": "eddy-sobczak",
+     "positie": "voor, 5e van links"
     },
     {
      "type": "persoon",
-     "id": "ger-van-rosmalen"
+     "id": "ger-van-rosmalen",
+     "positie": "achter, 6e van links"
     }
    ]
   },
@@ -12470,19 +12491,23 @@
     },
     {
      "type": "persoon",
-     "id": "jan-klaassens"
+     "id": "jan-klaassens",
+     "positie": "staand, 5e van links"
     },
     {
      "type": "persoon",
-     "id": "willy-heger"
+     "id": "willy-heger",
+     "positie": "zittend, 1e van links"
     },
     {
      "type": "persoon",
-     "id": "gijs-nass"
+     "id": "gijs-nass",
+     "positie": "staand, 4e van links"
     },
     {
      "type": "persoon",
-     "id": "nol-verbruggen"
+     "id": "nol-verbruggen",
+     "positie": "staand, 1e van links"
     }
    ]
   },
@@ -18459,51 +18484,63 @@
     },
     {
      "type": "persoon",
-     "id": "jan-verbong"
+     "id": "jan-verbong",
+     "positie": "gehurkt, 6e van links"
     },
     {
      "type": "persoon",
-     "id": "huub-vercoulen"
+     "id": "huub-vercoulen",
+     "positie": "staand, 3e van links"
     },
     {
      "type": "persoon",
-     "id": "jacques-hermans"
+     "id": "jacques-hermans",
+     "positie": "staand, 5e van links"
     },
     {
      "type": "persoon",
-     "id": "piet-pala"
+     "id": "piet-pala",
+     "positie": "gehurkt, 5e van links"
     },
     {
      "type": "persoon",
-     "id": "joop-de-klerk"
+     "id": "joop-de-klerk",
+     "positie": "gehurkt, 4e van links"
     },
     {
      "type": "persoon",
-     "id": "gerrit-kramer"
+     "id": "gerrit-kramer",
+     "positie": "staand, 11e van links"
     },
     {
      "type": "persoon",
-     "id": "albert-van-der-weide"
+     "id": "albert-van-der-weide",
+     "positie": "staand, 6e van links"
     },
     {
      "type": "persoon",
-     "id": "mikan-jovanovic"
+     "id": "mikan-jovanovic",
+     "positie": "staand, 4e van links"
     },
     {
      "type": "persoon",
-     "id": "eddy-sobczak"
+     "id": "eddy-sobczak",
+     "positie": "staand, 7e van links"
     },
     {
      "type": "persoon",
-     "id": "marinus-van-dinter"
+     "id": "marinus-van-dinter",
+     "positie": "gehurkt, 7e van links"
     },
     {
      "type": "persoon",
-     "id": "jos-klingen"
+     "id": "jos-klingen",
+     "positie": "gehurkt, 2e van links"
     },
     {
      "type": "persoon",
-     "id": "kurt-rettkowski"
+     "id": "kurt-rettkowski",
+     "positie": "staand, 10e van links"
     },
     {
      "type": "persoon",
@@ -18511,31 +18548,38 @@
     },
     {
      "type": "persoon",
-     "id": "gerrie-de-jonge"
+     "id": "gerrie-de-jonge",
+     "positie": "gehurkt, 8e van links"
     },
     {
      "type": "persoon",
-     "id": "jochen-vieten"
+     "id": "jochen-vieten",
+     "positie": "staand, 8e van links"
     },
     {
      "type": "persoon",
-     "id": "rob-baan"
+     "id": "rob-baan",
+     "positie": "staand, 12e van links"
     },
     {
      "type": "persoon",
-     "id": "jan-van-dijk"
+     "id": "jan-van-dijk",
+     "positie": "staand, 1e van links"
     },
     {
      "type": "persoon",
-     "id": "marty-van-den-tillaar"
+     "id": "marty-van-den-tillaar",
+     "positie": "gehurkt, 1e van links"
     },
     {
      "type": "persoon",
-     "id": "stefan-kurcinac"
+     "id": "stefan-kurcinac",
+     "positie": "gehurkt, 3e van links"
     },
     {
      "type": "persoon",
-     "id": "ger-van-rosmalen"
+     "id": "ger-van-rosmalen",
+     "positie": "staand, 9e van links"
     }
    ]
   },
@@ -24234,71 +24278,92 @@
     },
     {
      "type": "persoon",
-     "id": "jan-verbong"
+     "id": "jan-verbong",
+     "positie": "staand, 2e van links"
     },
     {
      "type": "persoon",
-     "id": "albert-van-der-weide"
+     "id": "albert-van-der-weide",
+     "positie": "staand, 3e van links"
     },
     {
      "type": "persoon",
-     "id": "jos-bax"
+     "id": "jos-bax",
+     "positie": "staand, 4e van links"
     },
     {
      "type": "persoon",
-     "id": "jos-klingen"
+     "id": "jos-klingen",
+     "positie": "staand, 5e van links"
     },
     {
      "type": "persoon",
-     "id": "mikan-jovanovic"
+     "id": "mikan-jovanovic",
+     "positie": "staand, 6e van links"
     },
     {
      "type": "persoon",
-     "id": "jacques-hermans"
+     "id": "jacques-hermans",
+     "positie": "staand, 7e van links"
     },
     {
      "type": "persoon",
-     "id": "ger-van-rosmalen"
+     "id": "ger-van-rosmalen",
+     "positie": "staand, 8e van links"
     },
     {
      "type": "persoon",
-     "id": "huub-vercoulen"
+     "id": "huub-vercoulen",
+     "positie": "staand, 9e van links"
     },
     {
      "type": "persoon",
-     "id": "rob-baan"
+     "id": "rob-baan",
+     "positie": "staand, 10e van links"
     },
     {
      "type": "persoon",
-     "id": "gerrit-kramer"
+     "id": "gerrit-kramer",
+     "positie": "staand, 11e van links"
     },
     {
      "type": "persoon",
-     "id": "marinus-van-dinter"
+     "id": "marinus-van-dinter",
+     "positie": "gehurkt, 1e van links"
     },
     {
      "type": "persoon",
-     "id": "joop-de-klerk"
+     "id": "joop-de-klerk",
+     "positie": "gehurkt, 2e van links"
     },
     {
      "type": "persoon",
-     "id": "piet-pala"
+     "id": "piet-pala",
+     "positie": "gehurkt, 3e van links"
     },
     {
      "type": "persoon",
-     "id": "stefan-kurcinac"
+     "id": "stefan-kurcinac",
+     "positie": "gehurkt, 4e van links"
     },
     {
      "type": "persoon",
-     "id": "marty-van-den-tillaar"
+     "id": "marty-van-den-tillaar",
+     "positie": "gehurkt, 5e van links"
     },
     {
      "type": "persoon",
-     "id": "eddy-sobczak"
+     "id": "eddy-sobczak",
+     "positie": "gehurkt, 6e van links"
     },
     {
      "type": "persoon",
      "id": "kees-jansen"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-van-dijk",
+     "positie": "staand, 1e van links"
     }
    ],
    "datum": "1975",
@@ -43074,7 +43139,7 @@
    "koppelingen": [
     {
      "type": "wedstrijd",
-     "id": "1956-01-22"
+     "id": "1956-01-29"
     },
     {
      "type": "seizoen",
@@ -43091,7 +43156,7 @@
     "koppelingen": "wedstrijd:1956-01-22; seizoen:1955-1956",
     "status": "gecontroleerd"
    },
-   "bijschrift": "Spelmoment uit VVV – Limburgia (1-0), 22 januari 1956.",
+   "bijschrift": "Spelmoment uit Roda Sport – VVV (2-1), januari 1956: Essers, Weber en Timmermans houden de bal voor het doel van Roda Sport tegen.",
    "datum": "1956-01-26",
    "bron": "Limburgsch dagblad 1956-01-26 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:011028109:mpeg21:a0257",

@@ -1406,6 +1406,28 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## E – Beeldbank
 
 **Af**
+- **Delpher-concept van 15-12-2026** (588 foto's, vervangt dat van 11-12). Alle records gelezen (onderschrift, koppelingen),
+  twijfelgevallen op het beeld zelf bekeken. 219 stonden al in de catalogus; van de 369 nieuwe:
+  - **304 in een nieuw inboxpakket** (`delpher-2.zip`, 108 MB, buiten de repo): 302 komen direct beschreven en gepubliceerd
+    binnen (`Status: gecontroleerd`), 2 als `te_beschrijven` (zie *Openstaand*);
+  - 7 afgewezen, geen VVV: Venlosche Boys – RKTVV (1934), de VVV (toeristenbureau) van Roermond, SVB – Sittard (1941), DWS/A –
+    Elinkwijk, volleybal in het VVV-gebouw in Drachten, Blauw Wit – SHS en Alkmaar – Sittardia onder een kop over VVV;
+  - 41 dubbel: dezelfde persfoto uit een andere krant staat al in de catalogus; 15 dubbel binnen het concept (kleinere scan).
+  - **Koppelingen nagelopen tegen de opstellingen.** Portretten, huwelijken, afscheid, trainingen en persdagen hangen nu aan
+    persoon en seizoen in plaats van aan een willekeurige wedstrijd in de buurt; 4 wedstrijden rechtgezet (VVV – De Valk
+    7-4-1940, VVV – SC Enschede 18-11-1956 (gestaakt), Ajax – VVV 29-10-1977, MVV – VVV 29-7-1978) en een herdrukte foto van
+    Alkmaar – Venlo (14-8-1954) aan die wedstrijd. Personen uit het onderschrift die niet in de opstelling staan eruit gehaald
+    (Seelen speelde bij Ajax, Koopal in 1957 bij Willem II, Swinkels bij DOS – VVV 20-11-1960 waar Cordang keepte, een Driessen,
+    Nijssen en Arie de Oude); Teeuwen 1961-62 is Wiel, niet Herman; doelman Schroemges en clubmensen (Kment, Horesj, Rob Baan,
+    Croon, Reker, Körver, Vlaminckx, voorzitter Tjen Tjauw Min) gekoppeld waar het onderschrift ze noemt. Drie teamfoto's met
+    posities (VVV 1964-65, nieuwe spelers 1963, Sportclub Venlo '54).
+  - Besluiten in `pipeline/beelden/delpher_besluiten.json`; `scripts/delpher_inbox_pakket.py` kan nu ook een datum aanpassen,
+    posities meegeven, slaat dubbelen met de catalogus over en meldt personen die niet in de opstelling staan.
+- **`b1631` rechtgezet:** de foto toont Roda Sport – VVV (2-1), niet VVV – Limburgia; nu gekoppeld aan `1956-01-29`.
+- **Personen op teamfoto's** (koppeltabel, afgestemd met C, zie *Klaar voor andere chat*): `koppel_teamfoto.py` leest nu ook
+  "Gehurkt:" zonder v.l.n.r., Boven/Beneden, Staande/Knielend, "vlnr." en een slotzin als "Rob Monnée ontbreekt."; nieuwe optie
+  `--alle`. Daarmee 60 posities aangevuld en 1 persoon gekoppeld op de 10 teamfoto's met rijen in het bijschrift. De inbox leest
+  `persoon:<id> (staand, 2e van links)`. Uitleg en contract voor de frontends in `docs/BEELDEN.md`.
 - **Bekerfoto 1958-59 (`b0065`) gecorrigeerd** (14-12-2026, melding Dave): zittend derde van links ("..") is Willy
   Erkens; uiterst rechts (stond als Erkens) is keeper Jacky Cordang (geen Jac Cordang: die speelde alleen in
   1963-64). Koppeling `jacky-cordang` toegevoegd; het Gemeentearchief noemt "J. Cordang" ook op de Esso-foto van
@@ -1471,6 +1493,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
+- **Dave:** `delpher-2.zip` in `inbox/` van `vvv-historie-orginelen` slepen (één bestand, 108 MB) en "Beelden-inbox verwerken"
+  starten. Daarna komen er ±302 krantenfoto's op de site.
+- Twee foto's uit dat pakket blijven `te_beschrijven` tot Dave beslist: een portret van Bart Carlier (januari 1962; hij staat in
+  1949 op de VVV-teamfoto `b0567` maar heeft geen persoons-ID) en de interland Jong Oranje – Jong IJsland in De Koel (1983;
+  alleen houden als stadionfoto?).
+- **19 gepubliceerde Delpher-foto's staan niet meer in het concept van 15-12** (`b1492`, `b1509`, `b1532`, `b1546`, `b1549`,
+  `b1551`, `b1609`, `b1614`, `b1616`, `b1624`, `b1652`, `b1656`, `b1664`, `b1673`, `b1712`, `b1714`, `b1715`, `b1719`, `b1721`).
+  Bewust weggelaten, of alleen niet meegekomen? Niets verwijderd; Dave beslist.
+- Eigen domein voor de publieke bucket: `opslag.json` wijst nog naar het r2.dev-testadres (afgeremd bij veel verkeer).
+- Teamfoto's: 117 van de 139 hebben nog geen personen, omdat het bijschrift geen namen per rij geeft. Koppelen kan pas als een
+  bron (poster, boek, krant) de namen noemt.
 - Delpher-record `b1601` (`te_beschrijven`): welke wedstrijd toont de foto (kop over VVV en Limburgia,
   november 1954)? Daarna koppelen en `status` weghalen.
 - Rechten geregeld (11-12-2026, in AFSPRAKEN en `BEELDEN.md`): Delpher-krantenfoto's (toestemming via
@@ -1480,8 +1513,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   vanuit hier te zien). Dave kiest per film de fragmenten; daarna knip ik ze opnieuw via de inbox en gaan de
   hele bestanden weg.
 - De OneDrive-collectie per seizoensmap overzetten volgens het migratieplan (`BEELDBANK-R2.md`) en beschrijven.
-- De csv bij de Delpher-zip is niet bij mij aangekomen (alleen de zip en het concept-JSON). Als er meer in
-  staat dan in het concept, graag opnieuw aanleveren.
 - YouTube-samenvattingen toevoegen bij duels zonder ESPN- of KKD-samenvatting:
   - van `@TheOfficialVVVVenlo` liggen 157 kandidaten klaar;
   - van `@EredivisieArchiefVVVVenlo` nog 2 video's;
@@ -1490,6 +1521,21 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
+- **C – personen op teamfoto's (afstemming koppeltabel):** voorstel van E, graag bevestigen of aanvullen. De structuur staat in de
+  beeldbank en niet in `data.json`: per persoon een koppeling `{type: "persoon", id, positie?}` in `site/beelden.json` →
+  `beelden[].koppelingen`, met `positie` als `"<rij>, <n>e van links"` (rijen staand/zittend/gehurkt/liggend of
+  achter/midden/voor; bij één rij alleen `"<n>e van links"`), en alle beelden van een persoon via `index.persoon[id]`. Geen
+  afgeleide waarden nodig in `stats.json`. Graag in `DATAMODEL.md` (kopje *Beelden*) `koppelingen[].positie` noemen. Wil je
+  toch iets afleiden (bijv. "teamfoto per seizoen per speler"), dan lees je het uit `beelden.json`, niet uit het bijschrift.
+- **D – posities tonen:** bij een teamfoto in `site/claude/` de gekoppelde personen per rij tonen (uit `koppelingen[].positie`),
+  met een link naar de persoon; nu gevuld bij 8 teamfoto's (11 na het Delpher-pakket).
+- **A – datum Roda Sport – VVV:** het Limburgsch Dagblad van **26-1-1956** (twee edities) meldt al "Rodasport zette tegen VVV
+  bliksemopmars voort (2-1)"; in de data staat het duel op 29-1-1956. Datum nakijken (de foto `b1631` hangt aan `1956-01-29`).
+- **A/B – personen zonder ID op teamfoto's:** `b0567` (VVV – Limburgia, 2-10-1949) noemt Bèr Schreurs, Jan Sampers, Leon Deckers,
+  Bart Carlier, Sjraar Brinkman, Jan Holthuysen en Boy Joosten; `b0066`/`b0067` (1970-72) noemen A. Burhenne, S. Jacobs en een
+  J. Simons (Jos of Jan?). Zodra ze een persoons-ID hebben, koppelt `koppel_teamfoto.py --alle --schrijf` ze.
+- **C/D – `test_claude.js`:** in deze stand 259/260; "trainer: periodes, meest gebruikt, debutanten" faalt, ook zonder de
+  wijzigingen van E (commit `c573ef1`).
 - **A:** de lijst "Nog koppelen" van de portrettenrun laat zien welke spelers van de historiesite nog niet in
   `data.json` staan (eerste voorbeeld: Petteri Korkala, geb. 19-12-1966).
 - **Ontwerp (ChatGPT), `site/index.html`:** de clubbadge haalt één logo per club uit `media.json` →

@@ -176,13 +176,19 @@ def geldige_ids():
 
 
 def lees_koppelingen(t):
-    """'wedstrijd:1937-04-18; seizoen:1936-1937; persoon:faas-wilkes' -> (koppelingen, onbekend)."""
+    """'wedstrijd:1937-04-18; seizoen:1936-1937; persoon:faas-wilkes (staand, 2e van links)' -> (koppelingen, onbekend).
+    Een positie tussen haakjes achter een persoon komt in de koppeling als `positie`."""
     kop, mis = [], []
     for deel in (t or '').split(';'):
         typ, _, i = deel.strip().partition(':')
         typ, i = typ.strip().lower(), i.strip()
         if not typ or not i: continue
-        if i in geldige_ids().get(typ, ()): kop.append({'type': typ, 'id': i})
+        pos = re.match(r'^(.*?)\s*\((.+)\)$', i)
+        if pos: i = pos.group(1).strip()
+        if i in geldige_ids().get(typ, ()):
+            k = {'type': typ, 'id': i}
+            if pos and typ == 'persoon': k['positie'] = pos.group(2).strip()
+            kop.append(k)
         else: mis.append(f'{typ}:{i}')
     return kop, mis
 

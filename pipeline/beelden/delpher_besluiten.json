@@ -1,5 +1,5 @@
 {
- "_uitleg": "Besluiten van chat E (beeldbank) over de Delpher-krantenfoto's die Dave als VVV heeft aangemerkt (concept 11-12-2026). Gebruikt door scripts/delpher_inbox_pakket.py. 'afwijzen' = niet in de beeldbank (foto toont geen VVV), met reden. 'controleren' = wel aanleveren, maar zonder status wacht_op_rechten: Dave of Claude kijkt nog. 'aanpassen' = afwijkende soort, koppelingen (vervangen de voorgestelde) en/of bijschrift. Overige foto's krijgen een bijschrift uit de wedstrijdgegevens. Bekeken op het beeld zelf, niet alleen op de OCR. 'los_houden' = niet samenvoegen met dezelfde persfoto uit een andere krant.",
+ "_uitleg": "Besluiten van chat E (beeldbank) over de Delpher-krantenfoto's die Dave als VVV heeft aangemerkt (concepten 11-12-2026 en 15-12-2026). Gebruikt door scripts/delpher_inbox_pakket.py. 'afwijzen' = niet in de beeldbank (foto toont geen VVV), met reden. 'controleren' = wel aanleveren, maar zonder status wacht_op_rechten: Dave of Claude kijkt nog. 'aanpassen' = afwijkende soort, koppelingen (vervangen de voorgestelde) en/of bijschrift. Overige foto's krijgen een bijschrift uit de wedstrijdgegevens. Bekeken op het beeld zelf, niet alleen op de OCR. 'los_houden' = niet samenvoegen met dezelfde persfoto uit een andere krant.",
  "afwijzen": {
   "MMKB19:000845025:mpeg21:a00020": "Haagse VVV (toeristenbureau), geen voetbal",
   "MMCC01:048000077:mpeg21:a00429": "jaaroverzicht Peeldorpen, foto zonder VVV",
@@ -10,10 +10,19 @@
   "ddd:110612744:mpeg21:a0156": "kop over VVV, foto toont Haarlem – Ajax",
   "ddd:110586713:mpeg21:a0186": "kop over VVV, foto's tonen Eindhoven – EBOH",
   "ddd:010953278:mpeg21:a0090": "foto toont Sparta – NOAD",
-  "ddd:110587143:mpeg21:a0253": "kop over VVV, foto toont Hans Kraay (geen VVV)"
+  "ddd:110587143:mpeg21:a0253": "kop over VVV, foto toont Hans Kraay (geen VVV)",
+  "MMGAVL01:000034127:mpeg21:a0003": "foto toont Venlosche Boys – RKTVV (1934), geen VVV",
+  "ddd:010362415:mpeg21:a0044": "beker van de VVV (Vereniging voor Vreemdelingenverkeer) in Roermond, geen voetbalclub VVV",
+  "MMGAVL01:000026923:mpeg21:a0020": "foto toont SVB – Sittard (1941), geen VVV",
+  "ddd:011234533:mpeg21:a0131": "foto bij DWS/A – Elinkwijk (strafschoppen op doelman Kraak), geen VVV",
+  "ddd:010689119:mpeg21:a0157": "volleybal in het VVV-gebouw in Drachten, geen voetbal",
+  "ddd:110588858:mpeg21:a0204": "kop over Velox – VVV, foto toont Blauw Wit – SHS",
+  "ddd:110589973:mpeg21:a0227": "kop over DHC – VVV, foto toont Alkmaar '54 – Sittardia"
  },
  "controleren": {
-  "ddd:010418260:mpeg21:a0126": "kop over VVV en Limburgia; uit het onderschrift blijkt niet welke wedstrijd de foto toont"
+  "ddd:010418260:mpeg21:a0126": "kop over VVV en Limburgia; uit het onderschrift blijkt niet welke wedstrijd de foto toont",
+  "MMCC01:048076001:mpeg21:a00050": "portret van Bart Carlier (Fortuna, AS Monaco); hij staat niet als VVV-speler in de data",
+  "ddd:010593842:mpeg21:a0122": "interland Jong Oranje – Jong IJsland in het VVV-stadion (september 1983), geen VVV-duel; alleen houden als stadionfoto"
  },
  "aanpassen": {
   "MMGAVL01:000026690:mpeg21:a0011": {
@@ -163,6 +172,364 @@
   },
   "ddd:010418260:mpeg21:a0126": {
    "bijschrift": "Krantenfoto bij een verslag over VVV en Limburgia, november 1954: doelman Kraay drukt vallend de bal tegen zich aan (welke wedstrijd, nog vast te stellen)."
+  },
+  "MMGAVL01:000032833:mpeg21:a0006": {
+   "bijschrift": "VVV – Sittard (5-5), oefenduel in Venlo, augustus 1938: momenten voor het doel van Sittard."
+  },
+  "ddd:010941106:mpeg21:a0095": {
+   "bijschrift": "VVV – RFC Roermond (7-1), oefenduel, september 1938: een aanval op het doel van RFC."
+  },
+  "MMGAVL01:000038215:mpeg21:a0006": {
+   "bijschrift": "VVV – Quick Nijmegen (4-2), oefenduel, september 1939: twee momenten uit de wedstrijd."
+  },
+  "ddd:010327233:mpeg21:a0223": {
+   "koppelingen": "wedstrijd:1940-04-07; seizoen:1939-1940"
+  },
+  "ddd:010416021:mpeg21:a0082": {
+   "soort": "teamfoto",
+   "koppelingen": "seizoen:1947-1948; persoon:gijs-nass (staand, 6e van links)",
+   "bijschrift": "Het Limburgs elftal na de 4-1-zege op Twente in Almelo, mei 1948, met de VVV-spelers Schreurs, Nass en Joosten."
+  },
+  "MMCC02:211156029:mpeg21:a00038": {
+   "soort": "overig",
+   "bijschrift": "Spotprent in het Dagblad voor Noord-Limburg over de 15.000 bezoekers aan De Kraal bij VVV – Emma (3-1), oktober 1951."
+  },
+  "ddd:010371548:mpeg21:a0103": {
+   "soort": "portret",
+   "koppelingen": "seizoen:1953-1954; persoon:jan-klaassens",
+   "bijschrift": "Jan Klaassens (VVV), beste speler van Zuid-Nederland, november 1953."
+  },
+  "ABCDDD:010843784:mpeg21:a0313": {
+   "soort": "stadion",
+   "bijschrift": "De Kraal met prikkeldraad afgesloten na het aflopen van het huurcontract, juli 1954."
+  },
+  "MMCC01:047995021:mpeg21:a00077": {
+   "soort": "teamfoto",
+   "koppelingen": "seizoen:1954-1955; persoon:jan-van-den-heuvel (knielend, 1e van links); persoon:jacques-hovens (knielend, 2e van links); persoon:heini-schreurs (knielend, 3e van links); persoon:frans-swinkels (knielend, 4e van links); persoon:dick-snoek (staand, 1e van links)",
+   "bijschrift": "Training met publiek van de spelers van Sportclub Venlo '54 bij Ons Buiten in Venlo, juli 1954."
+  },
+  "MMKB19:000850102:mpeg21:a00051": {
+   "bijschrift": "Bok de Korver reikt de Zilveren Bal uit aan de aanvoerder van VVV, augustus 1954."
+  },
+  "MMCC02:211167057:mpeg21:a00101": {
+   "soort": "stadion",
+   "koppelingen": "seizoen:1954-1955",
+   "bijschrift": "Sportpark De Berckt in Baarlo, verbouwd tot speelveld van Sportclub Venlo '54 (4.500 zitplaatsen), september 1954."
+  },
+  "ddd:110586349:mpeg21:a0198": {
+   "koppelingen": "wedstrijd:1956-03-18; seizoen:1955-1956"
+  },
+  "MMKB19:000644059:mpeg21:a00058": {
+   "koppelingen": "wedstrijd:1957-03-10; seizoen:1956-1957; persoon:jan-klaassens; persoon:faas-wilkes; persoon:herman-teeuwen; persoon:gijs-nass; persoon:ton-van-den-hurk; persoon:piet-gubbels"
+  },
+  "ddd:110588060:mpeg21:a0208": {
+   "koppelingen": "wedstrijd:1960-11-20; seizoen:1960-1961"
+  },
+  "ddd:010955233:mpeg21:a0214": {
+   "koppelingen": "wedstrijd:1964-08-23; seizoen:1964-1965; persoon:jan-klaassens"
+  },
+  "MMCC02:211176017:mpeg21:a00050": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1956-1957; persoon:coy-koopal",
+   "bijschrift": "Huwelijk van Coy Koopal in Venlo, oktober 1956."
+  },
+  "MMKB19:000340016:mpeg21:a00095": {
+   "koppelingen": "wedstrijd:1956-11-18; seizoen:1956-1957",
+   "bijschrift": "Abe Lenstra scoort in de mist bij VVV – SC Enschede, 18 november 1956; het duel werd bij 1-3 gestaakt."
+  },
+  "MMKB19:000389042:mpeg21:a00053": {
+   "koppelingen": "wedstrijd:1956-11-18; seizoen:1956-1957",
+   "bijschrift": "Abe Lenstra scoort in de mist bij VVV – SC Enschede, 18 november 1956; het duel werd bij 1-3 gestaakt."
+  },
+  "ddd:011027703:mpeg21:a0118": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1956-1957; persoon:jan-klaassens",
+   "bijschrift": "Burgerlijk huwelijk van Jan Klaassens in het stadhuis van Venlo, december 1956."
+  },
+  "MMCC02:211180065:mpeg21:a00071": {
+   "bijschrift": "Bezoek van ezel Lambiek van de schutterij St.-Lambertus uit Helden bij VVV – DOS (0-0) aan De Kraal, 15 december 1957."
+  },
+  "MMKB19:000643071:mpeg21:a00040": {
+   "koppelingen": "wedstrijd:1957-12-22; seizoen:1957-1958; persoon:faas-wilkes"
+  },
+  "MMCC02:211182035:mpeg21:a00054": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1957-1958; persoon:gijs-nass",
+   "bijschrift": "Gijs Nass krijgt een bondsonderscheiding bij het gouden jubileum van de afdeling Limburg van de KNVB, mei 1958."
+  },
+  "MMHCO02:163881041:mpeg21:a00065": {
+   "bijschrift": "Onderste foto: Feyenoord-doelman Eddie Pieters Graafland bij Feyenoord – VVV (2-0), 16 november 1958."
+  },
+  "MMKB23:001926040:mpeg21:a00107": {
+   "bijschrift": "Onderste foto: Feyenoord-doelman Eddie Pieters Graafland bij Feyenoord – VVV (2-0), 16 november 1958."
+  },
+  "MMCC02:211184046:mpeg21:a00045": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1958-1959; persoon:willy-kment",
+   "bijschrift": "VVV-trainer Willy Kment bij de training, november 1958."
+  },
+  "MMKB23:001572125:mpeg21:a00036": {
+   "bijschrift": "Onderste foto: SC Enschede in de aanval bij VVV – SC Enschede (3-0), 23 november 1958."
+  },
+  "MMKB19:000278046:mpeg21:a00074": {
+   "bijschrift": "Onderste foto: SC Enschede in de aanval bij VVV – SC Enschede (3-0), 23 november 1958."
+  },
+  "MMKB23:001926047:mpeg21:a00083": {
+   "bijschrift": "Onderste foto: SC Enschede in de aanval bij VVV – SC Enschede (3-0), 23 november 1958."
+  },
+  "MMHCO02:163881053:mpeg21:a00058": {
+   "bijschrift": "Onderste foto: Spikofski (geheel rechts) maakt het tweede doelpunt van VVV bij Blauw Wit – VVV (5-2), 30 november 1958."
+  },
+  "MMKB23:001926053:mpeg21:a00062": {
+   "bijschrift": "Onderste foto: Spikofski (geheel rechts) maakt het tweede doelpunt van VVV bij Blauw Wit – VVV (5-2), 30 november 1958."
+  },
+  "MMKB19:000638064:mpeg21:a00037": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1958-1959",
+   "bijschrift": "In Tilburg werd het veld van het gemeentelijk sportpark afgekeurd toen VVV er al was, december 1958."
+  },
+  "MMKB19:000642063:mpeg21:a00130": {
+   "koppelingen": "wedstrijd:1959-03-15; seizoen:1958-1959; persoon:jacky-cordang; persoon:hay-lamberts"
+  },
+  "MMGEM01:163360055:mpeg21:a00003": {
+   "soort": "overig",
+   "bijschrift": "Spotprent bij de aankondiging van de bekerwedstrijd VVV – Zwartemeer (SC Drente) in Venlo, 6 juni 1959."
+  },
+  "MMCC02:211186057:mpeg21:a00048": {
+   "bijschrift": "Huldiging van Karl-Heinz Spikofski voor zijn laatste wedstrijd aan De Kraal, VVV – SC Drente (5-1), 6 juni 1959."
+  },
+  "MMCC02:211186066:mpeg21:a00008": {
+   "soort": "teamfoto",
+   "bijschrift": "Het elftal van VVV dat op 17 juni 1959 de KNVB-beker won (4-1 tegen ADO)."
+  },
+  "MMRANM03:048416065:mpeg21:a00165": {
+   "bijschrift": "Aanvoerder Gijs Nass met de KNVB-beker na de finale tegen ADO (4-1) in Den Haag, 17 juni 1959."
+  },
+  "MMHCO02:165890065:mpeg21:a00101": {
+   "bijschrift": "Aanvoerder Gijs Nass met de KNVB-beker na de finale tegen ADO (4-1) in Den Haag, 17 juni 1959."
+  },
+  "MMKB19:000319065:mpeg21:a00188": {
+   "bijschrift": "Aanvoerder Gijs Nass met de KNVB-beker na de finale tegen ADO (4-1) in Den Haag, 17 juni 1959."
+  },
+  "ABCDDD:010838957:mpeg21:a0204": {
+   "bijschrift": "Aanvoerder Gijs Nass met de KNVB-beker na de finale tegen ADO (4-1) in Den Haag, 17 juni 1959."
+  },
+  "ABCDDD:010875894:mpeg21:a0189": {
+   "bijschrift": "Aanvoerder Gijs Nass met de KNVB-beker na de finale tegen ADO (4-1) in Den Haag, 17 juni 1959."
+  },
+  "MMCC01:048056041:mpeg21:a00157": {
+   "bijschrift": "Aanvoerder Gijs Nass met de KNVB-beker na de finale tegen ADO (4-1) in Den Haag, 17 juni 1959."
+  },
+  "MMKB23:001925067:mpeg21:a00103": {
+   "bijschrift": "Aanvoerder Gijs Nass met de KNVB-beker na de finale tegen ADO (4-1) in Den Haag, 17 juni 1959."
+  },
+  "MMCC02:211187061:mpeg21:a00127": {
+   "soort": "portret",
+   "koppelingen": "seizoen:1959-1960; persoon:pico-tjen-tjauw-min",
+   "bijschrift": "Bestuurslid dr. Tjen Tjauw Min, voorgedragen als voorzitter van VVV in opvolging van Jo van Dalen, september 1959."
+  },
+  "MMCC02:211188077:mpeg21:a00278": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1959-1960; persoon:jan-klaassens",
+   "bijschrift": "Spotprent in het jaaroverzicht van 1959: VVV won de beker, maar raakte Jan Klaassens kwijt."
+  },
+  "MMCC01:048061012:mpeg21:a00081": {
+   "koppelingen": "wedstrijd:1960-03-13; seizoen:1959-1960; persoon:josef-horesj (links); persoon:willy-kment (rechts)",
+   "bijschrift": "De nieuwe trainer Josef Horesj (links) en de vertrekkende Willy Kment als toeschouwers bij Fortuna '54 – VVV (4-1), 13 maart 1960."
+  },
+  "MMCC02:211189068:mpeg21:a00068": {
+   "bijschrift": "Herman Teeuwen en Jan Klaassens (toen bij Feyenoord), allebei geblesseerd, op de bank bij VVV – Ajax (1-2), 20 maart 1960."
+  },
+  "MMCC02:211190003:mpeg21:a00086": {
+   "soort": "teamfoto",
+   "koppelingen": "seizoen:1959-1960",
+   "bijschrift": "Spelers en leiders van VVV bij het vertrek naar Engeland voor twee wedstrijden, april 1960."
+  },
+  "MMCC02:211190023:mpeg21:a00135": {
+   "soort": "overig",
+   "bijschrift": "Gijs Nass en zijn zoon bij de ingegooide etalageruit van zijn elektriciteitszaak aan de Kaldenkerkerweg, april 1960."
+  },
+  "MMKB23:001931049:mpeg21:a00044": {
+   "koppelingen": "wedstrijd:1961-02-26; seizoen:1960-1961; persoon:herman-teeuwen; persoon:jan-schatorje; persoon:hans-sleven"
+  },
+  "ddd:110588158:mpeg21:a0192": {
+   "koppelingen": "wedstrijd:1961-04-16; seizoen:1960-1961; persoon:frans-swinkels"
+  },
+  "ddd:010953591:mpeg21:a0217": {
+   "koppelingen": "wedstrijd:1961-07-22; seizoen:1960-1961; persoon:gijs-nass; persoon:pico-tjen-tjauw-min",
+   "bijschrift": "Afscheid van aanvoerder Gijs Nass, toegesproken door voorzitter Tjen Tjauw Min, voor het Intertoto-duel VVV – FC Grenchen (1-0), 22 juli 1961."
+  },
+  "ABCDDD:010877446:mpeg21:a0160": {
+   "koppelingen": "wedstrijd:1961-07-22; seizoen:1960-1961; persoon:gijs-nass; persoon:pico-tjen-tjauw-min",
+   "bijschrift": "Afscheid van aanvoerder Gijs Nass, toegesproken door voorzitter Tjen Tjauw Min, voor het Intertoto-duel VVV – FC Grenchen (1-0), 22 juli 1961."
+  },
+  "MMHCO02:163789020:mpeg21:a00143": {
+   "koppelingen": "wedstrijd:1961-07-22; seizoen:1960-1961; persoon:gijs-nass; persoon:pico-tjen-tjauw-min",
+   "bijschrift": "Afscheid van aanvoerder Gijs Nass, toegesproken door voorzitter Tjen Tjauw Min, voor het Intertoto-duel VVV – FC Grenchen (1-0), 22 juli 1961."
+  },
+  "MMCC01:048075006:mpeg21:a00057": {
+   "koppelingen": "wedstrijd:1961-11-26; seizoen:1961-1962; persoon:jan-van-der-meij (1e van links); persoon:wiel-teeuwen (2e van links); persoon:piet-schroemges (3e van links); persoon:ton-van-den-hurk (5e van links)"
+  },
+  "MMKB19:000276048:mpeg21:a00093": {
+   "koppelingen": "wedstrijd:1961-11-26; seizoen:1961-1962; persoon:jan-schatorje; persoon:ton-van-den-hurk; persoon:piet-schroemges"
+  },
+  "MMRHCG04:235405056:mpeg21:a00100": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1961-1962; persoon:jan-klaassens",
+   "bijschrift": "De auto van Jan Klaassens (toen Feyenoord) na zijn ongeluk bij Veghel, maart 1962."
+  },
+  "MMCOLO01:280580050:mpeg21:a00087": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1961-1962; persoon:jan-klaassens",
+   "bijschrift": "De auto van Jan Klaassens (toen Feyenoord) na zijn ongeluk bij Veghel, maart 1962."
+  },
+  "MMRHCE02:163645047:mpeg21:a00064": {
+   "koppelingen": "wedstrijd:1962-12-26; seizoen:1962-1963; persoon:willy-heesakkers (1e van links); persoon:evert-lafaire (2e van links); persoon:jan-van-den-heuvel (3e van links)",
+   "bijschrift": "Drie oud-PSV'ers in het VVV-tenue bij FC Eindhoven – VVV (1-1) op tweede kerstdag 1962: Heesakkers, Lafaire en Van den Heuvel."
+  },
+  "MMCC01:048091025:mpeg21:a00298": {
+   "soort": "teamfoto",
+   "koppelingen": "seizoen:1963-1964; persoon:dick-schenkel (1e van links); persoon:hans-gobbels (2e van links); persoon:fritz-kleinheuer (3e van links); persoon:leo-van-stokkum (4e van links); persoon:arie-de-oude (5e van links)",
+   "bijschrift": "Voorzitter L. van Stokkum met de nieuwe spelers aan De Kraal, augustus 1963: v.l.n.r. Dick Schenkel, Hans Göbbels, trainer Kleinheuer, Van Stokkum, Arie de Oude en Friedhelm Frotzeck."
+  },
+  "ABCDDD:010876567:mpeg21:a0221": {
+   "datum": "1954-08-14",
+   "koppelingen": "wedstrijd:1954-08-14; seizoen:1954-1955",
+   "bijschrift": "Alkmaar – Venlo (3-0), 14 augustus 1954, de eerste wedstrijd van de NBVB: Peggeman en doelman Schnabilie houden een aanval van Venlo tegen. Herdrukt in De Volkskrant van 3 december 1963."
+  },
+  "MMCC01:048102023:mpeg21:a00056": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1964-1965",
+   "bijschrift": "Ed. Hermans overhandigt VVV-voorzitter Van Daelen een envelop met geld: het voortbestaan van VVV is verzekerd, juli 1964."
+  },
+  "MMCC01:048103015:mpeg21:a00215": {
+   "soort": "teamfoto",
+   "koppelingen": "seizoen:1964-1965; persoon:frans-derix (staand, 1e van links); persoon:jan-klaassens (staand, 2e van links); persoon:ton-van-den-hurk (staand, 3e van links); persoon:wiel-van-elderen (staand, 4e van links); persoon:andre-orval (staand, 5e van links); persoon:frans-swinkels (staand, 6e van links); persoon:jan-van-der-meij (knielend, 1e van links); persoon:cor-de-meulemeester (knielend, 2e van links); persoon:frans-de-bruin (knielend, 3e van links); persoon:bennie-slaats (knielend, 4e van links); persoon:dick-schenkel (knielend, 5e van links)",
+   "bijschrift": "Het elftal van VVV, augustus 1964. Staand v.l.n.r.: Derix, Klaassens, Van der Hurk, Van Elderen, Orval en Swinkels; knielend: Van der Meij, De Meulemeester, De Bruin, Slaats en Schenkel."
+  },
+  "MMCC01:048116015:mpeg21:a00176": {
+   "soort": "portret",
+   "koppelingen": "seizoen:1965-1966; persoon:dick-schenkel",
+   "bijschrift": "Dick Schenkel, die bij VVV – Xerxes op 12 september 1965 zwaar geblesseerd raakte."
+  },
+  "MMCC01:048140011:mpeg21:a00175": {
+   "soort": "krantenknipsel",
+   "koppelingen": "seizoen:1967-1968",
+   "bijschrift": "Bij het bericht over de aanstelling van Bram Appel als technisch adviseur van FC VVV, oktober 1967."
+  },
+  "MMCC01:048141005:mpeg21:a00024": {
+   "koppelingen": "wedstrijd:1967-11-05; seizoen:1967-1968"
+  },
+  "MMCC01:048150013:mpeg21:a00084": {
+   "soort": "portret",
+   "koppelingen": "seizoen:1968-1969; persoon:don-burhenne",
+   "bijschrift": "Don Burhenne, bij een artikel over de trainer van FC VVV, augustus 1968."
+  },
+  "ddd:010539903:mpeg21:a0155": {
+   "soort": "overig",
+   "bijschrift": "Uitvaart van VVV-speler Leo Raats in Sittard, januari 1969."
+  },
+  "MMSARO03:259077014:mpeg21:a00080": {
+   "koppelingen": "wedstrijd:1970-08-16; seizoen:1970-1971; persoon:piet-schroemges"
+  },
+  "MMCC01:048174016:mpeg21:a00323": {
+   "soort": "teamfoto",
+   "koppelingen": "seizoen:1970-1971; persoon:josef-gesell",
+   "bijschrift": "De spelersgroep van FC VVV onder trainer Joseph Gesell, augustus 1970 (zonder Wim Janssen, Leo Vervoort en Huub Schuurs)."
+  },
+  "KBPERS01:002870010:mpeg21:a00147": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1971-1972; persoon:huub-vercoulen",
+   "bijschrift": "Aanvoerder Huub Vercoulen neemt de Fair Play Cup van de KNVB in ontvangst, augustus 1971."
+  },
+  "ddd:010556134:mpeg21:a0225": {
+   "koppelingen": "wedstrijd:1972-09-24; seizoen:1972-1973; persoon:gerrit-van-tilburg; persoon:piet-schroemges"
+  },
+  "ddd:010556215:mpeg21:a0265": {
+   "koppelingen": "wedstrijd:1973-03-25; seizoen:1972-1973; persoon:piet-schroemges"
+  },
+  "ddd:010561028:mpeg21:a0313": {
+   "koppelingen": "wedstrijd:1973-08-22; seizoen:1973-1974; persoon:joop-de-klerk; persoon:gerrit-kramer"
+  },
+  "ddd:010958565:mpeg21:a0243": {
+   "koppelingen": "wedstrijd:1974-09-15; seizoen:1974-1975; persoon:eddy-sobczak"
+  },
+  "KBPERS01:002918019:mpeg21:a00122": {
+   "koppelingen": "wedstrijd:1975-12-21; seizoen:1975-1976; persoon:mikan-jovanovic",
+   "bijschrift": "Haarlem-doelman Rob Boersma tikt een schot van Mikan Jovanovic naast, VVV – Haarlem (2-3), 21 december 1975."
+  },
+  "ddd:010375876:mpeg21:a0007": {
+   "koppelingen": "wedstrijd:1976-06-07; seizoen:1975-1976; persoon:rob-baan",
+   "bijschrift": "Feest na VVV – Vitesse (2-0) en de promotie naar de eredivisie: trainer Rob Baan in de bloemen, juni 1976."
+  },
+  "KBNRC01:000026315:mpeg21:a0138": {
+   "bijschrift": "Feest bij FC Amsterdam na FC Amsterdam – VVV (8-3), 15 mei 1977."
+  },
+  "ddd:010959655:mpeg21:a0230": {
+   "koppelingen": "wedstrijd:1977-10-29; seizoen:1977-1978; persoon:jochen-vieten; persoon:peter-franken"
+  },
+  "ddd:010563438:mpeg21:a0170": {
+   "koppelingen": "wedstrijd:1977-12-11; seizoen:1977-1978; persoon:rob-baan",
+   "bijschrift": "Trainer Rob Baan na VVV – Roda JC (0-5), 11 december 1977."
+  },
+  "ddd:010563223:mpeg21:a0138": {
+   "koppelingen": "wedstrijd:1978-07-29; seizoen:1978-1979; persoon:lorenz-hilkes"
+  },
+  "ddd:010563181:mpeg21:a0578": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1978-1979; persoon:hans-croon",
+   "bijschrift": "De nieuwe trainer Hans Croon klimt over het hek van het trainingsveld bij De Koel, augustus 1978."
+  },
+  "ddd:010960929:mpeg21:a0268": {
+   "koppelingen": "wedstrijd:1981-08-22; seizoen:1981-1982; persoon:gerrit-vooys"
+  },
+  "KBPERS01:003047001:mpeg21:a00003": {
+   "koppelingen": "wedstrijd:1986-11-28; seizoen:1986-1987; persoon:jan-reker (rechts)",
+   "bijschrift": "Trainer Jan Reker (rechts) lost na de zege op Feyenoord (3-0) zijn weddenschap in: te voet naar Vessem, november 1986."
+  },
+  "ddd:010623662:mpeg21:a0237": {
+   "soort": "teamfoto",
+   "bijschrift": "Persdag van VVV in De Koel, juli 1991."
+  },
+  "ddd:010637950:mpeg21:a0052": {
+   "bijschrift": "Champagne in de kleedkamer na VVV – RBC (4-1) en het kampioenschap van de Eerste divisie, 16 mei 1993."
+  },
+  "ddd:010637959:mpeg21:a0538": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1992-1993; persoon:jan-vlaminckx; persoon:juno-verberne",
+   "bijschrift": "Voorzitter Jan Vlaminckx en aanvoerder Juno Verberne krijgen een geschenk van PTT Telecom bij de promotie naar de eredivisie, mei 1993."
+  },
+  "ddd:010637585:mpeg21:a0386": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1993-1994; persoon:frans-korver; persoon:juno-verberne; persoon:carlos-hasselbaink; persoon:nico-van-der-meer",
+   "bijschrift": "Eerste training van VVV onder Frans Körver, juli 1993, met de nieuwelingen Carlos Hasselbaink en Nico van der Meer."
+  },
+  "ddd:010637595:mpeg21:a0274": {
+   "soort": "teamfoto",
+   "koppelingen": "seizoen:1993-1994",
+   "bijschrift": "Persdag van VVV, juli 1993: trainer Frans Körver ging niet mee op de foto."
+  },
+  "ddd:010637611:mpeg21:a0183": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1993-1994; persoon:john-roox",
+   "bijschrift": "Doelman John Roox met een jonge supporter op de open dag van VVV in De Koel, augustus 1993."
+  },
+  "ddd:010638185:mpeg21:a0341": {
+   "soort": "overig",
+   "koppelingen": "seizoen:1993-1994; persoon:remy-reynierse",
+   "bijschrift": "Remy Reynierse, aangesteld als hoofdtrainer van VVV, juni 1994."
+  },
+  "MMCC01:048076001:mpeg21:a00050": {
+   "soort": "portret",
+   "bijschrift": "Bart Carlier, bij een serie kandidaten (voor de sportman van het jaar), januari 1962."
+  },
+  "ddd:010593842:mpeg21:a0122": {
+   "soort": "stadion",
+   "koppelingen": "seizoen:1983-1984",
+   "bijschrift": "De interland Jong Oranje – Jong IJsland (1-1) in het VVV-stadion De Koel, september 1983."
+  },
+  "ddd:010956376:mpeg21:a0185": {
+   "bijschrift": "Afscheid van Jan Klaassens voor VVV – PSV (0-6), 29 juli 1967."
   }
  },
  "los_houden": {

@@ -98,7 +98,7 @@ onderwerp) en `hoofd[type][id]` (het hoofdbeeld).
 | type | id | komt uit | let op |
 |---|---|---|---|
 | `persoon` | `huub-vercoulen` | `data.json` → `players[].id` / `staff[].id` (vast, `pipeline/personen_ids.tsv`) | een persoons-ID verandert nooit |
-| `wedstrijd` | `1976-08-07`, tweede duel op die dag `1976-08-07-2` | volgorde van `data.json` → `matches` | zie *Klaar voor C* in STATUS.md |
+| `wedstrijd` | `1976-08-07`, tweede duel op die dag `1976-08-07-2` | `data.json` → `matches[].wid` (vast, `pipeline/wedstrijd_ids.json`) | een wedstrijd-ID verandert nooit (besluit Dave 14-12-2026) |
 | `seizoen` | `1975-1976` | `levels`, `squads.s`, `tables` | |
 | `club` | naam zoals in `data.json` | `clubs`, tegenstanders | alleen VVV heeft logo's in de beeldbank |
 
@@ -108,6 +108,22 @@ onderwerp) en `hoofd[type][id]` (het hoofdbeeld).
 niet met naam in de bron staat, wordt niet gekoppeld; wie op de foto staat zonder ID in `data.json`
 (bijv. een bestuurslid), komt alleen in het bijschrift. Een afwijkend bijschrift per persoon (bijv. een
 uitsnede) gaat in de koppeling zelf (`bijschrift`, `thumb`).
+
+Rijen heten `staand`, `zittend`, `gehurkt`, `liggend`, of bij drie rijen `achter`, `midden`, `voor`. De telling
+"<n>e van links" telt iedereen die het bijschrift in die rij noemt, ook wie niet gekoppeld is (een verzorger, een
+onbekende). Zo blijft de plek kloppen met de foto.
+
+Invullen gaat op drie manieren:
+- **Bijschrift met rijen** ("Staand v.l.n.r.: …. Gehurkt: …"): `cd pipeline && python3 koppel_teamfoto.py <id>`
+  (of `--alle` voor alle teamfoto's), eerst zonder en dan met `--schrijf`. Het script zoekt elke naam onder de
+  spelers en clubmensen van dat seizoen en koppelt alleen een eenduidige match; een al gekoppelde persoon zonder
+  positie krijgt de positie erbij. Twijfelgevallen (twee Simonsen, iemand zonder ID) worden gemeld, niet gekoppeld.
+- **Inbox** (`.txt` naast de foto, ook het Delpher-pakket): `Koppelingen: seizoen:1964-1965; persoon:frans-derix
+  (staand, 1e van links); persoon:jan-klaassens (staand, 2e van links)`. De positie tussen haakjes is optioneel.
+- **Met de hand** in `catalogus.json`, zoals in het voorbeeld hieronder.
+
+Het contract voor de frontends: `site/beelden.json` → `beelden[].koppelingen[]` met `type: "persoon"`, `id` en
+eventueel `positie`; alle beelden van een persoon via `index.persoon[id]`. Er komt niets bij in `data.json`.
 
 Voorbeeld teamfoto:
 ```json

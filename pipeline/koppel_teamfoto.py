@@ -7,15 +7,23 @@ Achter, Midden, Voor). Elke naam wordt gezocht onder de mensen die in DAT seizoe
 spelers met een opstelling in dat seizoen, de selectielijst, en clubmensen met dat seizoen.
 Alleen een eenduidige match wordt gekoppeld; twijfelgevallen worden gemeld en niet gekoppeld.
 Zonder --schrijf wordt alleen getoond wat er zou gebeuren.
+
+Rijen: Staand/Staande, Achter/Boven, Midden, Zittend, Gehurkt/Knielend, Voor/Beneden/Onder, met of zonder
+"v.l.n.r." (ook "vlnr."). Een rij eindigt bij de volgende rij of bij een zin die geen naam meer is
+("Rob Monnée ontbreekt.").
+
+--alle (met of zonder --schrijf): alle teamfoto's met zo'n bijschrift. Een persoon die al gekoppeld is maar
+nog geen positie heeft, krijgt de positie erbij; nieuwe personen alleen bij een eenduidige match.
 """
 import json, os, re, sys, unicodedata, collections
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, '..', 'site')
 CAT = os.path.join(HERE, 'beelden', 'catalogus.json')
-RIJEN = ['Staand', 'Achter', 'Midden', 'Zittend', 'Gehurkt', 'Voor']
-FUNCTIE = re.compile(r'\b(oefenmeester|trainer|hoofdtrainer|verzorger|masseur|manager|elftalleider|reserve-doelman|aanvoerder)\b', re.I)
-TUSSEN = {'van', 'de', 'der', 'den', 'dén', 'het', 'ter', 'te', 'la', 'le', 'du'}
+RIJEN = {'staande': 'staand', 'staand': 'staand', 'achter': 'achter', 'boven': 'achter', 'midden': 'midden',
+         'zittend': 'zittend', 'gehurkt': 'gehurkt', 'knielend': 'gehurkt', 'voor': 'voor', 'beneden': 'voor', 'onder': 'voor'}
+FUNCTIE = re.compile(r'\b(keeper|doelman|oefenmeester|trainer|hoofdtrainer|verzorger|masseur|manager|elftalleider|reserve-doelman|aanvoerder)\b', re.I)
+TUSSEN = {'van', 'de', 'der', 'den', 'dén', 'het', 'ter', 'te', 'la', 'le', 'du', 'v', 'd', 'vd'}
 
 
 def norm(s):
@@ -37,12 +45,19 @@ def variant(a, b):
 
 def rijen(tekst):
     tekst = tekst.split(' · ')[0]
-    pat = r'(' + '|'.join(RIJEN) + r')(?:end)? v\.l\.n\.r\.:'
-    delen = re.split(pat, tekst)
+    pat = (r'\b(' + '|'.join(sorted(RIJEN, key=len, reverse=True)) +
+           r')\s*(?:v\.?\s*l\.?\s*n\.?\s*r\.?\s*:?|:)')
+    delen = re.split(pat, tekst, flags=re.I)
     for i in range(1, len(delen) - 1, 2):
-        rij, inhoud = delen[i], delen[i + 1].strip().rstrip('.')
-        namen = [n.strip() for n in re.split(r',\s*|\s+en\s+', inhoud) if n.strip()]
-        yield rij.lower(), namen
+        rij, inhoud = RIJEN[delen[i].lower()], delen[i + 1]
+        # einde van de rij: een punt na een gewoon woord (geen voorletter, geen 'v.d.') gevolgd door een nieuwe zin
+        for m in re.finditer(r'\.\s+(?=[A-ZÀ-Ý])', inhoud):
+            woord = re.search(r'(\S+)$', inhoud[:m.start()]).group(1)
+            if len(woord) >= 2 and '.' not in woord:
+                inhoud = inhoud[:m.start()]; break
+        inhoud = inhoud.strip().rstrip('.;')
+        namen = [n.strip() for n in re.split(r',\s*|;\s*|\s+en\s+', inhoud) if n.strip()]
+        yield rij, namen
 
 
 def seizoen_van(m):
@@ -51,21 +66,20 @@ def seizoen_van(m):
     return f'{y}-{y + 1}' if mo >= 7 else f'{y - 1}-{y}'
 
 
-def main():
-    bid = sys.argv[1]; schrijf = '--schrijf' in sys.argv
-    d = json.load(open(os.path.join(SITE, 'data.json'), encoding='utf-8'))
-    cat = json.load(open(CAT, encoding='utf-8'))
-    b = next(x for x in cat['beelden'] if x['id'] == bid)
-    seizoen = next(k['id'] for k in b['koppelingen'] if k['type'] == 'seizoen')
-    alle = {p['id']: p['n'] for p in d['players']} | {s['id']: s['n'] for s in d['staff']}
-    kand = {}   # persoon-id -> naam
-    for m in d['matches']:
-        if seizoen_van(m) == seizoen:
-            for l in m.get('lu', []): kand[d['players'][l[0]]['id']] = d['players'][l[0]]['n']
-    for p in d['squads']['s'].get(seizoen, []): kand[d['players'][p['i']]['id']] = d['players'][p['i']]['n']
-    for s in d['staff']:
-        if seizoen in s.get('s', []): kand[s['id']] = s['n']
-
+def koppel(b, d, alle, kand_cache):
+    """Geeft (gekoppeld, twijfel) voor beeld b: [(pid, plek, ruw, naam)], [(ruw, plek, kandidaten)]."""
+    seizoen = next((k['id'] for k in b['koppelingen'] if k['type'] == 'seizoen'), None)
+    if not seizoen: return [], []
+    if seizoen not in kand_cache:
+        kand = {}   # persoon-id -> naam
+        for m in d['matches']:
+            if seizoen_van(m) == seizoen:
+                for l in m.get('lu', []): kand[d['players'][l[0]]['id']] = d['players'][l[0]]['n']
+        for p in d['squads']['s'].get(seizoen, []): kand[d['players'][p['i']]['id']] = d['players'][p['i']]['n']
+        for s in d['staff']:
+            if seizoen in s.get('s', []): kand[s['id']] = s['n']
+        kand_cache[seizoen] = kand
+    kand = kand_cache[seizoen]
     gekoppeld, twijfel = [], []
     for rij, namen in rijen(b.get('bijschrift', '')):
         for pos, ruw in enumerate(namen, 1):
@@ -85,20 +99,47 @@ def main():
                 # in de hele database zo heet (bijv. selectiespeler zonder officieel duel dat seizoen)
                 hits = [pid for pid, n in alle.items() if variant(achternaam(norm(n)), an) and variant(norm(n)[0], tok[0])]
                 buiten_seizoen = bool(hits)
-            plek = f'{rij}, {pos}e van links'
+            plek = f'{rij}, {pos}e van links' if len(namen) > 1 or rij != 'staand' else f'{pos}e van links'
             if len(hits) == 1:
                 gekoppeld.append((hits[0], plek, ruw, alle[hits[0]] + (' [niet in seizoensdata]' if buiten_seizoen else '')))
             else:
                 twijfel.append((ruw, plek, [alle[h] for h in hits]))
-    for pid, plek, ruw, n in gekoppeld: print(f'  OK   {ruw:32s} -> {n} ({pid}), {plek}')
-    for ruw, plek, h in twijfel: print(f'  ??   {ruw:32s} {plek}: {"geen kandidaat" if not h else "meerdere: " + ", ".join(h)}')
+    return gekoppeld, twijfel
+
+
+def toepassen(b, gekoppeld):
+    """Nieuwe personen erbij; bestaande koppeling zonder positie krijgt de positie. Geeft (nieuw, positie)."""
+    nieuw = pos = 0
+    bestaand = {k['id']: k for k in b['koppelingen'] if k['type'] == 'persoon'}
+    for pid, plek, _, _ in gekoppeld:
+        if pid not in bestaand:
+            b['koppelingen'].append({'type': 'persoon', 'id': pid, 'positie': plek}); nieuw += 1
+        elif not bestaand[pid].get('positie'):
+            bestaand[pid]['positie'] = plek; pos += 1
+    return nieuw, pos
+
+
+def main():
+    schrijf = '--schrijf' in sys.argv
+    d = json.load(open(os.path.join(SITE, 'data.json'), encoding='utf-8'))
+    cat = json.load(open(CAT, encoding='utf-8'))
+    alle = {p['id']: p['n'] for p in d['players']} | {s['id']: s['n'] for s in d['staff']}
+    if '--alle' in sys.argv:
+        doel = [b for b in cat['beelden'] if b.get('soort') == 'teamfoto' and list(rijen(b.get('bijschrift', '')))]
+    else:
+        doel = [next(x for x in cat['beelden'] if x['id'] == sys.argv[1])]
+    cache, tot = {}, [0, 0]
+    for b in doel:
+        gekoppeld, twijfel = koppel(b, d, alle, cache)
+        print(f"{b['id']} ({next((k['id'] for k in b['koppelingen'] if k['type'] == 'seizoen'), '?')})")
+        for pid, plek, ruw, n in gekoppeld: print(f'  OK   {ruw:32s} -> {n} ({pid}), {plek}')
+        for ruw, plek, h in twijfel: print(f'  ??   {ruw:32s} {plek}: {"geen kandidaat" if not h else "meerdere: " + ", ".join(h)}')
+        if schrijf:
+            n, p = toepassen(b, gekoppeld); tot[0] += n; tot[1] += p
+            print(f"  -> {n} personen nieuw gekoppeld, {p} kregen een positie, {len(twijfel)} niet gekoppeld")
     if schrijf:
-        bestaand = {(k['type'], k['id']) for k in b['koppelingen']}
-        for pid, plek, _, _ in gekoppeld:
-            if ('persoon', pid) not in bestaand:
-                b['koppelingen'].append({'type': 'persoon', 'id': pid, 'positie': plek})
         json.dump(cat, open(CAT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-        print(f'{bid}: {len(gekoppeld)} personen gekoppeld, {len(twijfel)} niet')
+        print(f'totaal: {tot[0]} nieuwe koppelingen, {tot[1]} posities aangevuld')
 
 
 if __name__ == '__main__':

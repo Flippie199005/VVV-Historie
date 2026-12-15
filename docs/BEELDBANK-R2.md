@@ -144,3 +144,9 @@ maakt `scripts/delpher_inbox_pakket.py` uit het concept (buiten de repo, want he
 bij met soort, datum, bijschrift, bron, `Bron-url`, `Delpher-id` en `Koppelingen`; de inbox zet ze direct
 beschreven in de catalogus (`Status: gecontroleerd`) en ze verschijnen na de verwerking op de site:
 Delpher gaf toestemming (11-12-2026).
+
+Tweede concept (15-12-2026, 588 foto's, vervangt dat van 11-12): `delpher_besluiten.json` is aangevuld en het script
+slaat nu ook een persfoto over die in een andere krant al in de catalogus staat. Bij een wedstrijdfoto meldt het
+een gekoppelde persoon die niet in de opstelling van die wedstrijd staat (vaak een fout in het krantenonderschrift).
+De koppelingen mogen een positie hebben (`persoon:<id> (staand, 2e van links)`, zie `BEELDEN.md`). Het pakket
+heet `delpher/<seizoen>/<bestand>` in de zip.
