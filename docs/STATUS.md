@@ -1435,6 +1435,7 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
     ("Venlosche Courant 1954-09-06", "Van Gijs tot Mikan (1980), p. 112", "De Sloef 1982-83 nr. 9"). Krant zonder datum
     en De Sloef zonder uitgave worden geweigerd. Geldt voor wedstrijden, personen en selecties.
   - *Wedstrijden*: invoervakken `duur` en `verlenging` (verzoek van C).
+  - *Bronnenteller* bij een wedstrijd telt nu zelf uit `bronnenlijst`; hij stond op "uitslag 0×" bij duels die via de wachtrij zijn ingevoerd (zie het punt voor C).
   - Teksten "de datachat verwerkt…" vervangen door "wordt automatisch verwerkt" (verzoek van C).
   - Getest met een nagebootste GitHub-API in Chrome: opslaan, wachtrij en catalogus; daarna de wachtrij door
     `verwerk_wachtrij.py`, `build.py`, `build_data.py`, `build_stats.py`, `build_week.py`, `build_beelden.py` en
@@ -1456,6 +1457,12 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   overgeslagen, en `verwerk_wachtrij.py` meldt toch "verwerkt". Het scherm stuurt voor zulke spelers nu `toevoegen`
   (met nummer en positie) en daarna `vertrokken`, dus het werkt, maar oude items en andere invoer kunnen nog vastlopen.
   Voorstel: selecties ná het aanvullen toepassen, of een actie zonder effect als afgewezen/waarschuwing melden.
+- **C – `broncontrole` ontbreekt bij duels uit de beheerlaag:** `build_data.py` maakt `broncontrole` (regel ~1589) vóór
+  `beheer_laag.toepassen` (regel ~1669). Bij een duel dat via de wachtrij binnenkomt (automatische invoer, nieuwe wedstrijd)
+  komt de `bronnenlijst` er pas daarna bij, dus `broncontrole` ontbreekt. Voorbeeld: VVV – Almere City FC (11-12-2026) heeft
+  ESPN en het clubverslag voor uitslag, doelpunten en opstelling, maar geen `broncontrole`. Het beheerscherm telt nu zelf,
+  maar `CONTROLE.md`, `SEIZOENSTATUS.md` en de frontends die `broncontrole` lezen, zien zulke duels nog als zonder bronnen.
+  Voorstel: `broncontrole` opnieuw berekenen na de beheerlaag (ook voor wedstrijden waarvan het beheer de `bronnenlijst` aanvult).
 - **C – amateurduels via de wachtrij?** Dave wil dat de beheersite via het ene updatemechanisme schrijft. Beelden gaan
   rechtstreeks naar `catalogus.json` (zo afgesproken met E); amateurduels gaan rechtstreeks naar
   `pipeline/amateur/wedstrijden.json`, buiten de beheerlaag om (een push start wel `beheer-bouwen.yml`). Als dat ook via

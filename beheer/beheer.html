@@ -685,7 +685,10 @@ function wedFormulier(x){const nieuw=!x;const m=nieuw?{}:x.m;
   <div class="veld"><label for="wv-corr">Toelichting (optioneel)</label><textarea id="wv-corr" placeholder="bijv. Transfermarkt geeft de 67e, het krantenverslag de 68e">${esc(w.corr||'')}</textarea></div>
   <div class="veld"><label>Bron (één is genoeg; meer mag)</label>${bronnenEditor('wv-bron',w.bronnen||[{}])}</div>
   <p class="rij" style="flex-wrap:nowrap"><button type="button" class="btn" id="wv-ok">In de wachtrij zetten</button><button type="button" class="btn licht" id="wv-reset">Wijzigingen wissen</button></p></div>`}
-function bronnenKader(m){const L=m.bronnenlijst||[],bc=m.broncontrole||{};if(!L.length)return '<div class="kader waarsch">Nog geen bronnen bekend voor deze wedstrijd.</div>';
+function bronnenKader(m){const L=m.bronnenlijst||[];
+  // tel zelf uit de bronnenlijst: broncontrole wordt bij de bouw gemaakt vóór de beheerlaag, dus mist bij wedstrijden die via het
+  // beheerscherm of de automatische invoer zijn ingevoerd (melding aan C in STATUS.md)
+  const bc={...(m.broncontrole||{})};for(const k of ['uitslag','doelpunten','opstelling']){const n=L.filter(b=>(b.velden||[]).includes(k)).length;if(n>(bc[k]||0))bc[k]=n}if(!L.length)return '<div class="kader waarsch">Nog geen bronnen bekend voor deze wedstrijd.</div>';
   const nodig=m.tp==='A'?1:2;const tel=(k,l)=>k in bc||k==='uitslag'?`<span class="${(bc[k]||0)>=nodig?'goed':'fout'}"><b>${l}</b> ${bc[k]||0}×</span>`:'';
   const v=L.flatMap(b=>(b.verschillen||[]).map(x=>`<li><b>${esc(b.naam)}:</b> ${esc(x)}</li>`));
   return `<details class="kader${v.length||(bc.uitslag||0)<nodig?' waarsch':''}"${v.length?' open':''}><summary><b>Bronnen</b> · ${[tel('uitslag','uitslag'),tel('doelpunten','doelpunten'),tel('opstelling','opstelling')].filter(Boolean).join(' · ')}${v.length?` · <span class="fout">${v.length} verschil${v.length>1?'len':''}</span>`:''}</summary>
