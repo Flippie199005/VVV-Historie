@@ -151,6 +151,11 @@ Schrijfwijze van `bron`: herkomst zonder persoonlijke namen of bestandsnamen (AF
 | Nationaal Archief (Anefo) | `Nationaal Archief …` + `na_url` | CC0 | ja |
 | YouTube, Beeld en Geluid | kanaal / programma + datum | alleen insluiten of linken | ja (gelinkt, niet opgeslagen) |
 | Privécollectie, herkomst onbekend | `Privécollectie, herkomst nog aan te vullen` | onbekend | tijdelijk ja; herkomst aanvullen |
+| Tijdschrift, titel nog onbekend (poster of artikel zonder VI-logo) | `Tijdschriftposter, titel nog aan te vullen` / `Tijdschriftartikel, titel en datum nog aan te vullen` | onbekend | nee: `wacht_op_rechten` tot de titel bekend is |
+
+De fotograaf of het fotobureau van een poster of persfoto ("Charles Ruys jr.", "VI Images/Jeroen Putmans", "Pro Shots",
+"ANP") gaat in `fotograaf`, niet in `bron`. In het inbox-.txt: regel `Fotograaf:`. Schrijf in een bijschrift met rijen een
+rol zonder komma ("Ton van Veggel (verzorger/masseur)"): `koppel_teamfoto.py` splitst namen op komma's, ook binnen haakjes.
 
 Zijn de rechten van een record geregeld, dan: `toestemming` invullen, `status` weghalen, `build_beelden.py`
 draaien.

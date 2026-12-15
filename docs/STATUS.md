@@ -1406,6 +1406,19 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## E – Beeldbank
 
 **Af**
+- **Scans van VI-posters en tijdschriftartikelen** (15-12-2026, PDF van Dave, 19 pagina's): per scan gesplitst (300 dpi, zodat
+  de onderschriften scherp blijven). Pagina 8 en 13 waren dubbel gescand. Pagina 3, 11 en 12 zijn dezelfde VI-posters als
+  `b0057` (1984-85), `b0058` (1985-86) en `b0071` (1983-84): die kregen het volledige onderschrift met rijen in het bijschrift,
+  de fotograaf (Charles Ruys jr., Allart Blaauboer) en 67 personen met positie (`koppel_teamfoto.py --schrijf`, plus Piet
+  Hogenhout met de hand: de poster schrijft "Hoogenhout"). De andere 14 staan beschreven in het inboxpakket
+  `scans-vi-2026-12-15.zip` (41 MB, buiten de repo, bij Dave), in hetzelfde formaat als het Delpher-pakket: bijschrift met rijen,
+  `Koppelingen: seizoen:…; persoon:<id> (rij, n-e van links)`, fotograaf. Daarvan 9 VI-posters (1977-78, 1988-89, 1989-90,
+  2005-06, 2006-07, 2008-09, 2010-11, 2011-12, 2012-13) met `Status: gecontroleerd` en 5 stukken met `wacht_op_rechten`, omdat
+  het tijdschrift onbekend is. Seizoen per poster bepaald uit de opstellingen in `data.json` (het seizoen waarin alle genoemde
+  spelers samen speelden; 2005-06 door Luwamo Garcia, die alleen tot dat seizoen speelde). Getest op een kopie van de
+  catalogus: alle 14 komen goed binnen, 182 personen met positie, `build_beelden.py` 0 fouten. Een positie telt iedereen uit
+  het onderschrift mee, ook wie geen ID heeft (gecontroleerd tegen `koppel_teamfoto.py`: gelijk).
+- **Inbox: `Fotograaf:` uit het .txt komt nu in het record** (`fotograaf`), niet alleen in `aanlevering`.
 - **Delpher-concept van 15-12-2026** (588 foto's, vervangt dat van 11-12). Alle records gelezen (onderschrift, koppelingen),
   twijfelgevallen op het beeld zelf bekeken. 219 stonden al in de catalogus; van de 369 nieuwe:
   - **304 in een nieuw inboxpakket** (`delpher-2.zip`, 108 MB, buiten de repo): 302 komen direct beschreven en gepubliceerd
@@ -1493,6 +1506,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
+- **Dave:** `scans-vi-2026-12-15.zip` in `inbox/` slepen (één bestand, 41 MB). Daarna staan de 9 VI-posters op de site.
+- **Vragen bij de scans (Dave):**
+  - In welk tijdschrift en welk nummer stonden de drie artikelen? Het gaat om Herman Teeuwen (tekst Wim Raucamp, p. 32-33),
+    "40 jaar geleden (14)" over Venlo '54 (tekst Frank Snoeks, p. 42-43) en "Clubhelden (11)" over Huub Vercoulen (tekst Bert
+    Nederlof, p. 40-41). En waar komen de portretposter van Harrie Heijnen en de teamposter 1986-87 (Sony-bord, Centurion akku,
+    coach Jan Reker) vandaan? Is het Voetbal International, dan de bron aanpassen en `status` weghalen.
+  - Gekoppeld bij een andere schrijfwijze in het onderschrift, graag bevestigen: Harry Lamberts → Hay Lamberts, Hay Schreurs →
+    Harrie Schreurs, Jacques Cordang → Jacky Cordang (keeper 1958-59), Jos Hutten → Jos Rutten (poster 1986-87), Marcel
+    Peeters → Marcel Peters, Antoon/Toon van der Hurk → Ton van den Hurk, Luwama → Luwamo Garcia, Josue → Pesqueira Josué.
+  - Niet gekoppeld: "Jan Herkens" op de poster 1986-87 (Jos Hermkes?) en "Van Veggo" (masseur Ton van Veggel).
 - **Dave:** `delpher-2.zip` in `inbox/` van `vvv-historie-orginelen` slepen (één bestand, 108 MB) en "Beelden-inbox verwerken"
   starten. Daarna komen er ±302 krantenfoto's op de site.
 - Twee foto's uit dat pakket blijven `te_beschrijven` tot Dave beslist: een portret van Bart Carlier (januari 1962; hij staat in
@@ -1502,7 +1525,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   `b1551`, `b1609`, `b1614`, `b1616`, `b1624`, `b1652`, `b1656`, `b1664`, `b1673`, `b1712`, `b1714`, `b1715`, `b1719`, `b1721`).
   Bewust weggelaten, of alleen niet meegekomen? Niets verwijderd; Dave beslist.
 - Eigen domein voor de publieke bucket: `opslag.json` wijst nog naar het r2.dev-testadres (afgeremd bij veel verkeer).
-- Teamfoto's: 117 van de 139 hebben nog geen personen, omdat het bijschrift geen namen per rij geeft. Koppelen kan pas als een
+- Teamfoto's: 114 van de 139 hebben nog geen personen (na het scanpakket 9 meer met personen), omdat het bijschrift geen namen per rij geeft. Koppelen kan pas als een
   bron (poster, boek, krant) de namen noemt.
 - Delpher-record `b1601` (`te_beschrijven`): welke wedstrijd toont de foto (kop over VVV en Limburgia,
   november 1954)? Daarna koppelen en `status` weghalen.
@@ -1528,9 +1551,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   afgeleide waarden nodig in `stats.json`. Graag in `DATAMODEL.md` (kopje *Beelden*) `koppelingen[].positie` noemen. Wil je
   toch iets afleiden (bijv. "teamfoto per seizoen per speler"), dan lees je het uit `beelden.json`, niet uit het bijschrift.
 - **D – posities tonen:** bij een teamfoto in `site/claude/` de gekoppelde personen per rij tonen (uit `koppelingen[].positie`),
-  met een link naar de persoon; nu gevuld bij 8 teamfoto's (11 na het Delpher-pakket).
+  met een link naar de persoon; nu gevuld bij 11 teamfoto's (14 na het Delpher-pakket, 23 na het scanpakket). Toon ook
+  `fotograaf` naast de `bron` ("Foto: Charles Ruys jr. / Voetbal International").
 - **A – datum Roda Sport – VVV:** het Limburgsch Dagblad van **26-1-1956** (twee edities) meldt al "Rodasport zette tegen VVV
   bliksemopmars voort (2-1)"; in de data staat het duel op 29-1-1956. Datum nakijken (de foto `b1631` hangt aan `1956-01-29`).
+- **A – personen zonder ID op de VI-posters** (15-12-2026): Leslie Gilkes, Pieter Berkers en Wil van den Beek (1985-86), Hugo
+  Lenskens (1989-90), Alex Nkume (2010-11) en Jozef Teuws (elftal 1958-59). Speelden ze een officieel duel, dan horen ze in
+  `data.json`; anders blijven ze alleen in het bijschrift. Clubmensen zonder ID: masseur Ton van Veggel (op 7 posters,
+  1977-1990), leider Ger Janssen (1985-86), grensrechter Mon Heger (Ajax – VVV 1954).
 - **A/B – personen zonder ID op teamfoto's:** `b0567` (VVV – Limburgia, 2-10-1949) noemt Bèr Schreurs, Jan Sampers, Leon Deckers,
   Bart Carlier, Sjraar Brinkman, Jan Holthuysen en Boy Joosten; `b0066`/`b0067` (1970-72) noemen A. Burhenne, S. Jacobs en een
   J. Simons (Jos of Jan?). Zodra ze een persoons-ID hebben, koppelt `koppel_teamfoto.py --alle --schrijf` ze.

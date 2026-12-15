@@ -150,3 +150,10 @@ slaat nu ook een persfoto over die in een andere krant al in de catalogus staat.
 een gekoppelde persoon die niet in de opstelling van die wedstrijd staat (vaak een fout in het krantenonderschrift).
 De koppelingen mogen een positie hebben (`persoon:<id> (staand, 2e van links)`, zie `BEELDEN.md`). Het pakket
 heet `delpher/<seizoen>/<bestand>` in de zip.
+
+## Scans van posters en artikelen (december 2026)
+Gescande VI-posters en tijdschriftartikelen gaan net als het Delpher-pakket als één zip met per scan een `.txt` naar de
+inbox: bijschrift met het onderschrift per rij, `Koppelingen` met seizoen (of wedstrijd) en `persoon:<id> (positie)`,
+`Bron`, `Fotograaf`, `Rechten` en `Status`. Een scan van een poster die al in de catalogus staat (bijv. als selectiefoto in
+`site/foto/`), gaat niet nog eens de inbox in: dan krijgt het bestaande record de personen en de fotograaf. Eerste pakket:
+`scans-vi-2026-12-15.zip` (14 scans, zie STATUS.md, E).

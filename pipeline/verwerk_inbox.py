@@ -200,7 +200,8 @@ def toepassen(rec, velden, bijschrift):
     if s in SOORT_OK and rec.get('soort') != 'video': rec['soort'] = s
     # machinevelden: direct in het record (de inbox publiceert nooit zelf, zie status)
     if re.fullmatch(r'\d{4}(-\d{2}(-\d{2})?)?', velden.get('datum', '')): rec['datum'] = velden['datum']
-    for veld, doel in (('bron', 'bron'), ('bron-url', 'bron_url'), ('rechten', 'toestemming'), ('delpher-id', 'delpher_id')):
+    for veld, doel in (('bron', 'bron'), ('bron-url', 'bron_url'), ('rechten', 'toestemming'), ('delpher-id', 'delpher_id'),
+                      ('fotograaf', 'fotograaf')):
         if velden.get(veld): rec[doel] = velden[veld]
     if velden.get('koppelingen'):
         kop, mis = lees_koppelingen(velden['koppelingen'])
