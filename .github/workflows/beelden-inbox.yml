@@ -49,7 +49,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GIT_NAAM: beelden-inbox
+          OPNIEUW_BOUWEN: cd pipeline && python3 build_beelden.py
         run: |
-          cd pipeline && python3 build_beelden.py && cd ..
+          (cd pipeline && python3 build_beelden.py)
           bash scripts/opslaan.sh "Beelden-inbox: ${{ steps.run.outputs.nieuw }} nieuw beeld/beelden (te beschrijven)" publiceren \
             pipeline/beelden/catalogus.json site/beelden.json site/media.json
