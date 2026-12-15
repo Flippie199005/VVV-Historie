@@ -544,6 +544,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   en kloppen met de opgave. De geboorteplaatsen worden bevestigd door worldfootball.net/statscrew. De overlijdensplaatsen
   komen uit de bidprentjes (bron "bidprentje"). Het zijn spelers uit het betaald voetbal (terrein van A); ingevoerd
   in opdracht van Dave.
+- Jozef Theuws (16-12-2026, opgave Dave: bidprentje) in `pipeline/personen_extra.json`: volledige naam Joseph Marie
+  Lambertus Theuws (roepnaam Jos, 'Juupke'), geboren in Blerick (ook voetbal.com), overleden in Venlo. Geboorte- en
+  sterfdatum (15-12-1934, 4-5-2006) stonden er al en kloppen met het bidprentje; Wikidata (15-09-1934) wijkt af en is fout.
 
 - Blok 1938-1944 (13-12-2026), via Delpher:
   - 113 competitieduels ingevoerd, alleen uitslag en bron(nen) (krant + datum + Delpher-sleutel):
