@@ -65,7 +65,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      for(const w of v.wedstrijden||[])ok(nw.document.querySelector('a[href="#/wedstrijd/'+w+'"]'),'verhaal '+v.id+': link naar '+w)}}
   await go(nw,'#/');{const J=WK.jarigen||[];const t=txt(nw,'#main');ok(J.every(j=>t.includes(j.naam)),'ontdek: jarig deze week ('+J.length+')');const o=J.find(j=>j.overleden);if(o)ok(t.includes('zou '+o.jaren+' jaar zijn geworden'),'jarig: overleden')}
   ok(txt(nw,'.ux-upcoming').includes(WK.tellers.volgende_officiele_wedstrijd.toLocaleString('nl-NL')),'ontdek: officieel duel nummer uit tellers');
-  await go(nw,'#/speler/rob-baan');ok(/Periodes/.test(txt(nw,'#main'))&&/Meest gebruikte spelers/.test(txt(nw,'#main'))&&/41 spelers debuteerden/.test(txt(nw,'#main')),'trainer: periodes, meest gebruikt, debutanten');
+  await go(nw,'#/speler/rob-baan');ok(/Periodes/.test(txt(nw,'#main'))&&/Meest gebruikte spelers/.test(txt(nw,'#main'))&&txt(nw,'#main').includes(ST.trainers.find(x=>x.id==='rob-baan').debutanten+' spelers debuteerden'),'trainer: periodes, meest gebruikt, debutanten');
   await go(nw,'#/speler/frans-swinkels');ok(new RegExp('\\('+ST.overlijdensleeftijd['frans-swinkels'].jaren+' jaar\\)').test(txt(nw,'.hero')),'overlijdensleeftijd');
   await go(nw,'#/vvv');ok(new RegExp(WK.club.jaren_sinds_oprichting+'\\s*jaar sinds de oprichting').test(txt(nw,'#main')),'clubfeiten: jaren sinds oprichting');
   // punten uit STATUS voor D (10-12-2026)

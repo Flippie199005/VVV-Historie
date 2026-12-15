@@ -127,6 +127,10 @@ stadionregister (`pipeline/stadions.json`). Een onbekende naam wordt een eigen s
 (`uit_wedstrijddata`); zet het dan in het register. De link naar een krantenartikel (Delpher) staat al bij
 `bronnenlijst[].link` (uit `bronnen[].url` in de brondata).
 
+**Status in de brondata van de amateurtijd:** `build_data.py` neemt alleen duels met status `bevestigd` of `één bron` op. Duels met
+`datum ontbreekt` of `uitslag ontbreekt` (uitslag nog niet gevonden) blijven weg uit `data.json` en staan alleen in de brondata;
+`scripts/merge_voetbalarchieven.py` behandelt alleen `datum ontbreekt` (zet die op `bevestigd` zodra er een datum is).
+
 **Wissels in de brondata van de amateurtijd** (`pipeline/amateur/wedstrijden.json`, besluit 10-12-2026).
 Naast `spelers` (de basisspelers) kan een wedstrijd hebben:
 - `invallers`: `[{"naam": "Jan Hofstede", "voor": "Jan Heger", "m": "60"}]`. `voor` en `m` zijn optioneel.

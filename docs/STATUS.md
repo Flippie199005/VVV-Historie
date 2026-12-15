@@ -1011,18 +1011,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (bijv. `["Maurits", "VVV", 1, 2, "1942-05-10"]` en `["Maurits", "VVV", 0, 0, "1942-06-24"]`). Alleen nodig bij meer
   treffers; zonder datum komt er dan de melding "meer eigen duels … geef de datum als 5e element". Getest met de vijf
   duels van 1942: alle vijf gekoppeld. **B:** 1941-1942 kan nu in `nacompetitie.json`. Zie DATAMODEL (`nacompetitie`).
-- **D, `pipeline/test_claude.js` (blok 1937-38, 14-12-2026):** twee vaste verwachtingen passen niet meer bij de aangevulde data,
-  waardoor het resultaat 258/260 is. De data zelf kloppen:
-  - regel 72, Gijs Nass: "2 duels (LVB-wisselschild)". Nass heeft nu ook niet-officiële duels in 1936-37 (Juliana) en 1937-38
-    (oefenduel VOS, VOS-bokaal);
-  - regel 94, zoeken op "LVB wisselbeker": 4 verwacht, nu 5 (VVV–MGS 5-9-1937 erbij).
-- **C, spelers met alleen niet-officiële duels:** `stats.json` → `spelers` geeft geen blok voor spelers zonder officieel duel. Daardoor
-  hebben ze geen `carriere` met `overig` en geen `eerste_wedstrijd`. Het gaat nu om 8 spelers, onder wie de nieuwe Beb Bakhuys
-  (alleen Juliana en Theole 1937), v. Gasselt, Faassen en Goudt. Voorstel: ook voor hen een blok met alleen `carriere.overig` en
-  `eerste_wedstrijd`.
-- **C, brondata-status `uitslag ontbreekt`:** nieuw in `amateur/wedstrijden.json` (uitleg in `_uitleg`). `build_data.py` laat zo'n duel al
-  weg, omdat alleen `één bron` en `bevestigd` meegaan. Graag in `DATAMODEL.md` (brondata amateurtijd) noemen als dat gewenst is, en
-  nagaan of `scripts/merge_voetbalarchieven.py` er niets mee doet (het script kijkt alleen naar `datum ontbreekt`).
 - **A, `een_bron` (aanvulling op het bestaande punt):** VVV–Picus (29-5-1938) heeft in de brondata `een_bron: true`, maar meer
   bronregels (aankondiging uit een andere krant). Daardoor krijgt het duel op de site geen markering. VVV–Tegelen (26-5-1938) heeft
   hetzelfde: aankondiging plus verslag. (PSV–VVV 21-8-1937 is afgehandeld: de uitslag staat nu in twee verslagen, status
@@ -1030,365 +1018,87 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 ## C – Schema & automatisering
 
-**Af**
-- `DATAMODEL.md` (fmt 2), `UPDATE.md` als enige updateprocedure, en de controle bij elke push
-  (`pages.yml`, `scripts/check.py`).
-- Workflows voor de beelden-inbox (elke nacht), OneDrive, Gemeentearchief, Nationaal Archief,
-  Wikipedia, RSSSF en het beheerscherm.
-- Verwijzing naar `docs/AFSPRAKEN.md` in `CLAUDE.md`, `AGENTS.md` en `README.md` (10-12-2026).
-- **C beheert alle afgeleide waarden** (besluit 10-12-2026, in AFSPRAKEN.md): `build_stats.py` →
-  `stats.json`, nieuw `build_week.py` → `week.json`, nieuw `stadions.py`. Frontends rekenen niets
-  meer zelf uit.
-- **Stadion per wedstrijd definitief** (10-12-2026): bronbestand `pipeline/stadions.json` (register,
-  thuisstadions per periode, afwijkende speelplaatsen), afleiding in `stadions.py`, uitvoer in
-  `stats.json` → `stadions` en `stadion_per_wedstrijd`. Gevuld: De Kraal (t/m 6-2-1972), De Koel
-  (vanaf 19-3-1972, met de sponsornamen Seacon/Covebo per jaar) en de 13 stadions bij Sportclub
-  Venlo '54. Stand: 1978 duels met stadion; 1406 officiële profduels nog zonder (uitduels).
-- **Jubilea en mijlpalen in de pipeline** (10-12-2026): `site/week.json` met jubilea (8 weken
-  vooruit), mijlpalen bij de komende duels, deze week in de geschiedenis, weetjes, volgende wedstrijd
-  en `achterstand` (gespeelde duels uit het programma die nog niet in data.json staan). Telt alleen
-  officiële profduels, persoonlijk alleen huidige selectie en trainer. De oude frontendcode telde
-  ook amateurduels en type `O` mee.
-- **Debuut, afscheid en eerste doelpunt uitgebreid** (10-12-2026, akkoord Dave): bij debuut en
-  afscheid nu `rol`, `erin`/`eruit` (ontleed uit de wisselcode), `goals` en `leeftijd`; bij het eerste
-  doelpunt `leeftijd` en `strafschop`; nieuw `eerste_per_type` (eerste beker-, Europese en
-  play-offwedstrijd) en `records` (jongste/oudste debutanten, oudste spelers, jongste
-  doelpuntenmakers). `week.json` haalt de leeftijdsweetjes nu uit `records`. DATAMODEL beschrijft
-  ook de wisselcode in `lu[5]` correct (was: "wisselminuut").
-- `pages.yml`: publiceert niet als `stats.json` niet klopt met `build_stats.py`; bouwt `week.json`
-  bij elke publicatie en elke maandag om 04:23 UTC. `check.py` controleert stats.json en week.json.
+Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), alle afgeleide waarden (`stats.json`,
+`week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
+eerdere rondes staan in de git-geschiedenis van dit bestand.
 
-- **Delpher-afspraken** staan nu in `AFSPRAKEN.md` (*Bronnen → Delpher (via de shell)*), getest
-  op 10-12-2026: de SRU-API van de KB werkt vanuit de shell. Data-chats mogen Delpher zo gebruiken.
-
-- **Tijdlijn over beide tijdperken** (10-12-2026, akkoord Dave): 151 momenten in `stats.json` →
-  `tijdlijn` (was 66, alleen betaald voetbal). Erbij: oprichting en vroege geschiedenis en de
-  lustra (uit `oprichting`, met leesbare bronnen), promotie/degradatie en kampioenschappen in de
-  amateurtijd (uit de eindstanden), stadions, het begin van elke trainersperiode (ook amateur), en
-  de spelers die van de amateurtijd meegingen naar het betaald voetbal. Elk moment heeft `tijdperk`.
-  Nieuw bronbestand `pipeline/tijdlijn.json` voor losse gebeurtenissen (met bron).
-- **Spelers in beide tijdperken:** `stats.json` → `amateur_en_betaald` en `beide_tijdperken: true`
-  per speler. Nu 10 spelers (o.a. Jan Klaassens: 8 amateurduels vanaf 1948, 261 profduels); dat
-  aantal groeit met elke opstelling uit de amateurtijd.
-
-- **Clublogo's per seizoen definitief** (10-12-2026, akkoord Dave): `clublogos.json` staat in
-  DATAMODEL als vast schema met de regel `van` ≤ seizoen ≤ `tot`, anders `standaard`. `stats.json` →
-  `logo_per_seizoen` geeft per seizoen het logo van VVV en van elke tegenstander. `check.py` meldt
-  wat er ontbreekt (`dekking.logo`).
-
-- **Wissels in amateurduels** (10-12-2026, op verzoek van B, in opdracht van Dave): in
-  `amateur/wedstrijden.json` kunnen nu `invallers` (`{naam, voor?, m?}`) en `uitgevallen`
-  (`{naam, m?}`) staan; `build_data.py` zet die om naar `I60`/`U60` in `lu`. Getest met Picus–VVV
-  (5-12-1937): Jan Hofstede telt dan als invaller. Schema in DATAMODEL (*Opstelling `lu`*).
-
-- **Toernooien en prijzenkast amateurtijd** (10-12-2026, overdracht van B, besluit in AFSPRAKEN):
-  `build_data.py` geeft `soort`, `toernooi` en `prijs` van amateurduels door (LVB-wisselschild,
-  Venlo-beker) en de Zilveren Bal 1954 krijgt `tp: "A"`. `stats.json` → `erelijst` heeft nu een veld
-  `tijdperk` en bevat ook de 7 amateurkampioenschappen en het LVB-wisselschild 1938. In de tijdlijn
-  geldt bij een moment met een wedstrijd het tijdperk van die wedstrijd (Zilveren Bal = A), en het
-  is "VVV wint **het** LVB-wisselschild".
-
-- **Geen tellingen in de html-site** (besluit Dave 10-12-2026, in AFSPRAKEN): alles wat de
-  frontends zelf telden staat nu in de scripts. `stats.json`: per speler `minuten`, `geel`, `rood`,
-  `per_seizoen`, `per_tegenstander`; nieuw `seizoenen`, `ranglijsten` (alle + per niveau, met
-  reeksen en trainers), `niveaus`, `totalen`, `minuten_per_wedstrijd`. `week.json` →
-  `volgende_wedstrijd.feiten` (weetjes over de tegenstander). Nagerekend tegen de huidige site
-  (o.a. 1958-59: 41 duels 20-10-11, 111-71; Frans Swinkels 31.996 minuten). `stats.json` is nu
-  3,2 MB (347 kB gecomprimeerd).
-
-- **Beheerscherm automatisch verwerkt** (10-12-2026, besluit Dave: zijn invoer wint): de wachtrij
-  gaat bij elke opslag via `beheer-bouwen.yml` door `verwerk_wachtrij.py` naar
-  `pipeline/beheer/beheer_data.json`; `build_data.py` past die laag als laatste toe (`beheer_laag.py`).
-  Afgewezen items krijgen een reden. De 9 wachtende items zijn verwerkt (w0003–w0011); w0009 en
-  w0011 hadden geen bron (`check.py` waarschuwt). Afwijkingen van andere bronnen staan in
-  `pipeline/beheer/overschreven.json`. De workflow probeert het bij een gelijktijdige push tot 3 keer.
-- **Uitzondering filterlijsten** (besluit Dave 10-12-2026): een frontend mag bij een door de bezoeker
-  gefilterde lijst de zichtbare rijen optellen (aantal, W-G-V, doelpunten). In AFSPRAKEN.
-
-- **Getallen die D miste** (10-12-2026): trainers met `per_seizoen`, `periodes` (met `interim`),
-  `meest_gebruikt`, `topscorers`, `debutanten`, grootste zege/zwaarste nederlaag; `seizoenen[1954-1955].delen`
-  (W-G-V en topscorers per deel); `overlijdensleeftijd`; `week.json` → `club` (jaren sinds de
-  oprichting), `tellers` (volgende officiële wedstrijd nr., doelpunt nr. …) en `jarigen`.
-- **Besluiten Dave 10-12-2026:** jarig deze week voor iedereen; persoonlijke jubilea/mijlpalen alleen
-  huidige selectie en staf; jeugdploegen krijgen het logo van de moederclub (in `logo_per_seizoen`;
-  nu nog 87 tegenstanders zonder logo). In AFSPRAKEN en CLAUDE.md.
-- Werkaantekeningen in `stadions.json` staan nu in een apart veld `open` (niet op de site).
-
-- **Speelduur per wedstrijd** (10-12-2026, besluit Dave): velden `duur` (standaard 90) en
-  `verlenging` in `data.json`; de speelminuten rekenen ermee, `check.py` meldt minuten na de
-  speelduur. Doorgegeven vanuit `amateur/wedstrijden.json`, `knvb_najaar1954.json` (Zilveren Bal) en
-  het beheerscherm. Eenmalig in opdracht van Dave ingevuld: `duur: 60` bij de Zilveren Bal 1954
-  voorronde t/m halve finale (finale 90).
-
-- **Eerste wedstrijd naast het debuut** (10-12-2026, besluit Dave): `spelers[id].eerste_wedstrijd`
-  bij 31 spelers die eerder in een oefen- of toernooiduel speelden (o.a. Zilveren Bal 1954, Sportclub
-  Venlo '54 op 14-8-1954). Het debuut blijft het eerste officiële duel. In AFSPRAKEN.
-
-- **Carrière per seizoen compleet** (10-12-2026, besluit Dave): `spelers[id].carriere` met elk seizoen
-  waarin iemand in een opstelling staat, ook seizoenen met alleen oefen- of toernooiduels (bijv. Gijs
-  Nass 1937-1938, LVB-wisselschild). Officieel en overig apart; de officiële cijfers veranderen niet.
-
-- **Punten voor C uit STATUS afgehandeld** (11-12-2026):
-  - `clubnamen[].kleuren` weggehaald (D leest `clubkleuren`). `fmt` blijft 2: beide frontends ontleden
-    `data.json` alleen bij `fmt` 2, en geen enkele frontend las het veld; toegelicht in DATAMODEL.
-  - `scripts/wikipedia_ophalen.py` ververst het lopende seizoen altijd (optie `--opnieuw` voor alles);
-    `wikipedia.yml` haalt het lopende seizoen elke maandag om 03:47 UTC vanzelf op.
-  - Stadion bij amateurduels: veld `stadion` in `amateur/wedstrijden.json` wordt doorgegeven en aan het
-    stadionregister gekoppeld (DATAMODEL). De Delpher-link stond al in `bronnenlijst[].link`.
-  - `build_controle.py`: scoreverloop alleen op minuut sorteren als elk doelpunt een minuut heeft;
-    6 valse meldingen weg (1911-05-21, 1913-10-19, 1913-11-23, 1914-03-01, 1914-04-19, 1977-01-16).
-  - DATAMODEL `nacompetitie`: geen vast aantal seizoenen meer (al op 10-12-2026).
-
-- **Geboortedatum via voorletter** (11-12-2026, opdracht Dave, melding van B): de terugval in
-  `build_data.py` (blok *overlijdensdata spelers*) koppelt niet meer als de bronnaam exact de naam van een
-  andere speler is, als de geboortedatum al bij een andere speler met dezelfde achternaam hoort, of als het
-  paar in `VOORLETTER_NIET` staat. Wiel Heger heeft daardoor geen datums meer van Willy Heger (ook niet via
-  "Wilhelmus J. Heger" bij voetbal.com). Nagekeken: alle 16 paren met dezelfde achternaam en voorletter
-  delen verder geen datums; de enige andere terugvalkoppeling op een andere voornaam, Arie de Oude ←
-  "Age de Oude" (voetbal.com), klopt (zelfde geboorte- en overlijdensdatum). Log: `VOORLETTER_LOG=1`.
-
-- **Workflows opgeruimd** (12-12-2026, opdracht Dave): van 8 naar 6. `gav-fotos.yml` + `na-fotos.yml` →
-  `archieffotos.yml` (keuze archief); `wikipedia.yml` + `rsssf.yml` → `bronnen-ophalen.yml` (keuze bron;
-  maandag vanzelf Wikipedia lopend seizoen, daarna volledige bouw). Opslaan via één script
-  `scripts/opslaan.sh` met 3 pogingen. `pages.yml` slaat pushes over die alleen `pipeline/`, `docs/`,
-  `beheer/` of `.md` raken (minder dubbele runs) en zet de cacheversie over alle jsonbestanden.
-  `beheer-bouwen.yml` start bij elke wijziging in `pipeline/` (niet alleen een vaste lijst bestanden).
-  Overzicht in `docs/UPDATE.md` (*Workflows*). Ook afgehandeld: omschrijving `alleen` in
-  `onedrive-inbox.yml`, `wacht_op_rechten` in `CLAUDE.md` en DATAMODEL, cacheversie (`version.json`).
-
-- **Wedstrijden automatisch invoeren** (12-12-2026, besluit Dave): `wedstrijd-invoeren.yml` +
-  `pipeline/wedstrijd_invoeren.py`. Bronnen ESPN (API) en Wikipedia (seizoenspagina); getest welke bronnen
-  vanuit GitHub bereikbaar zijn: FotMob (401), Sofascore, voetbal.com/worldfootball en TheSportsDB (403)
-  niet. Alleen wat beide gelijk geven gaat als `nieuwe_wedstrijd` in de wachtrij; daarna `beheer-bouwen.yml`.
-  Proefrun op VVV–RKC (8-12) gaf exact de opgeslagen gegevens (uitslag, rust, doelpunten, 16 spelers met
-  wissels, kaarten); toeschouwers en scheidsrechter stonden maar in één bron. Almere–VVV (11-12): ESPN
-  heeft hem, Wikipedia nog niet; de workflow probeert het vanzelf opnieuw. Startscherm: `uitslag_volgt`
-  na de aftrap, en het wordt elke ochtend en avond opnieuw gebouwd.
-- Almere City–VVV (11-12-2026, 6-2, rust 2-1) eenmalig op verzoek van Dave via de wachtrij ingevoerd (w0012),
-  bronnen ESPN + clubsite vvv-venlo.nl (Wikipedia was nog leeg). Uitslag, doelpunten, VVV-opstelling en wissels
-  kwamen in beide overeen; minuten van 3 tegengoals verschillen 1–2 min (clubsite gevolgd). Kaarten en
-  toeschouwers niet ingevoerd. Schmidt klopt (Dave: hij heet Leon Gino Schmidt; `fn` toegevoegd).
-  Toeschouwers 3281 (ESPN) toegevoegd. **Chat A:** vul kaarten aan zodra een tweede bron ze heeft. De workflow slaat deze wedstrijd nu over (staat al in de data).
-- **Vaste wedstrijd-ID's** (14-12-2026, akkoord Dave): elk duel heeft nu het veld `wid` in `data.json`
-  (DATAMODEL bijgewerkt). Voor dagen met meer dan één duel (nu 11) liggen de ID's vast in
-  `pipeline/wedstrijd_ids.json`; `pipeline/wedstrijd_ids.py` vult dat bestand bij de bouw vanzelf aan en
-  zet duels van één dag in de volgorde van hun ID. Een bestaand ID verandert dus nooit, ook niet bij een
-  andere wedstrijdnaam, een andere volgorde in een bronbestand of een hernoemde tegenstander.
-  `nacompetitie`, `extra_competitie` en `seizoen_delen` nemen het ID uit `wid` (eerst: de datum, wat fout
-  was bij een tweede duel op een dag); `build_stats.py` en `verwerk_wachtrij.py` lezen `wid`.
-  `check.py` geeft een FOUT als een duel op zo'n dag niet in het register staat; `beheer-bouwen.yml`
-  commit het register mee. Veldnaam `wid` en niet `id`: beide frontends zetten `m.id` bij het laden op de
-  index. Gecontroleerd tegen de bouw van vóór de wijziging: `stats.json`, `week.json`, `beelden.json`,
-  `media.json`, `clublogos.json` en `docs/` zijn identiek, `data.json` verschilt alleen door `wid`;
-  `check.py` 0 fouten, `node test.js` en `test_claude.js` (260/260) zonder fouten. Nagespeeld in een
-  kopie: een tweede duel via de wachtrij op een dag met al een duel krijgt `-2`, geen bestaand ID
-  verschuift en een tweede bouw voegt niets toe. `test_upd.js` (oud test-script) is bij de opruiming vervallen.
-- **Invoer een uur na afloop** (14-12-2026, opdracht Dave): `pipeline/aftrap.py` is de enige plek met de tijdregels (afloop =
-  aanvang + 115 min, invoer = afloop + 60 min); `build_data.py` (fixtures), `build_week.py` ("uitslag volgt") en
-  `wedstrijd_invoeren.py` gebruiken het. `wedstrijd-invoeren.yml` heeft nu een poort-job (elk kwartier, alleen `data.json`),
-  de invoer-job (alleen als een duel aan de beurt is) en een job voor de aanvangstijden (`scripts/aftrap_ophalen.py` → ESPN →
-  `pipeline/aftrap.json` → `fixtures[].t`; een tijd in `fx_override.txt` wint). Gevonden en opgelost: alleen 2 van de 28 duels
-  dit seizoen hadden een aanvangstijd in `data.json`, en `build_data.py` zette een duel van een voorbije dag meteen op `af`,
-  waarna de automatische invoer het oversloeg als Wikipedia er pas de dag erna bij stond. `af` geldt nu pas 7 dagen na de
-  speeldatum; `check.py` meldt een duel zonder tijd binnen 14 dagen en een duel dat te lang niet is ingevoerd. Daarvoor: de
-  oude vaste momenten (7 per dag, 2u15 na aftrap met een standaardtijd van 20:00) zijn vervallen.
-- **Clubverslag als tweede bron** (14-12-2026, Dave: "club tweede en dan wiki aanvulling"): `wedstrijd_invoeren.py` leest het
-  verslag op vvv-venlo.nl/nieuws (`club()`, parser `club_parse()`: kopregel `Thuis – Uit: 6-2 (2-1)`, doelpuntenlijst `minuut. Naam stand`,
-  `Opstelling VVV-Venlo:` met wissels) en voert het duel in uit ESPN + clubverslag, zodra de invoertijd er is. Een verslag telt alleen als
-  de datum 0-3 dagen na de speeldatum ligt, de tegenstander en thuis/uit kloppen, de stand in de lijst netjes oploopt en de eindstand
-  haalt; anders wordt het genegeerd en geldt als vroeger: wachten op Wikipedia. Fase 2 (`aanvulling()`, `aftrap.aanvullend()`): zodra
-  Wikipedia het duel heeft, volgt één automatisch item `wedstrijd` met kaarten, scheidsrechter, toeschouwers en de kaarten in de
-  opstelling (om het uur, tot 3 dagen na de speeldatum, alleen voor duels die automatisch met het clubverslag zijn ingevoerd;
-  Daves eigen invoer wint altijd). `samenvoegen()` is bronnaam-neutraal. Test: `python3 pipeline/test_club.py` (12 controles, geen
-  netwerk). **Nog niet live getest**: mijn omgeving komt niet bij vvv-venlo.nl of ESPN; de eerste echte run
-  (workflow *Wedstrijd automatisch invoeren*, `datum` + `droog=1`) moet laten zien of de HTML-opbouw van de club-pagina klopt
-  (datumregel boven het verslag, `<h1>`, links `/nieuws/<slug>`).
-- **Speelminuten bij rood** (14-12-2026, melding Dave: sterretje bleef staan bij spelers met alleen rode kaarten): een speler die rood
-  (of een tweede gele) kreeg zonder te worden gewisseld, telde als "minuten onbekend", ook als de minuut van de kaart in `cd` stond.
-  `build_stats.speelminuten()` neemt nu de minuut van die kaart (`k` r/yr, `v` 1; blessuretijd 90+2 = 92) als moment van eruit.
-  93 spelers hebben daardoor een volledige minutentelling (geen `*` meer in `site/claude`); `stats.json` is het enige bestand dat
-  verandert. Nog onbekend omdat de kaartminuut in `cd` ontbreekt: Sandro Calabro (FC Twente, 15-12-2007), Roel en Simon Janssen
-  (MVV Maastricht, 13-10-2024) — voor A: kaartminuut aanvullen.
-- **`test_claude.js`, twee vaste getallen bijgewerkt** (14-12-2026): na de nieuwe duels van chat B (VOS-bokaal 1938, 8 duels 1937-38)
-  gaf Gijs Nass "5 duels (LVB-wisselschild, VOS-bokaal, oefenduel)" bij 1937-1938 en leverde "LVB wisselbeker" 5 in plaats van 4
-  zoekresultaten. Het is datagroei, geen fout in `site/claude/`; het testbestand is van D. Bij nieuwe amateurduels kunnen zulke
-  vaste aantallen weer verschuiven.
-- **Valse verlenging in `speelminuten`** (14-12-2026, melding B/Dave): de notitieterugval gaf bij VVV–Alemannia (24-8-1913) 120 minuten
-  omdat `n\.v\.` hoofdletterongevoelig ook "K.N.V.B." vond en "verlenging" ook een verlenging in een ander toernooiduel. Nu telt alleen
-  het losse woord "verlenging" (niet na "geen"/"zonder") of het losse "n.v." in kleine letters (`VERLENGING_NOTITIE` in
-  `build_stats.py`; `scripts/check.py` gebruikt dezelfde regel; DATAMODEL bijgewerkt). `stats.json` en `data.json` veranderen er niet
-  door: B had de vier getroffen duels al op `verlenging: 0` gezet, en de negen duels waar de notitie een echte verlenging noemt blijven op
-  30. Blijft de notitie van een duel een verlenging noemen die er niet was (bijv. over een ander duel), zet dan `verlenging: 0` in de brondata.
-- **Nagekeken voor E** (14-12-2026): `archieffotos.yml` met de keuze `historie-vvv-venlo` klopt (script, `HS_DROOG`, uitvoer `nieuw`, het
-  extra bestand `historie_portretten.json` wordt mee opgeslagen). Het script zet geen link naar historie.vvv-venlo.nl in `catalogus.json`,
-  `beelden.json` of `media.json` (0 treffers). Oude punten voor C bij E/F (wedstrijd-ID's, DATAMODEL/CLAUDE.md voor `wacht_op_rechten`,
-  tekst van `onedrive-inbox.yml`) waren al gedaan en zijn uit "Klaar voor andere chat" gehaald.
-- **Opruiming** (14-12-2026, opdracht Dave): verwijderd uit `pipeline/`: `build2.py`, `gaps.py`, `extract.py`, `espn_match.py`
-  (losse analyse-scripts), `test2.js`, `test_chk.js`, `test_live.js`, `test_upd.js` en `pipeline/test/` (testen van het
-  uitgeschakelde `updates.json`), `card_ids.json`, `lu_need.json`, `wf_refetch.json`, `tm.tsv`, `hist_A-D.txt`,
-  `VVV_historie_controle_aanvullingen.xlsx` (door niets gelezen) en `stats.json` (bijproduct van `compare.py` met dezelfde naam als
-  `site/stats.json`). `base_v1.xlsx` (tussenbestand van `build.py`, veranderde bij elke bouw) staat niet meer in git; de workflow
-  hoeft het niet meer terug te zetten. Gecontroleerd: `data.json`, `stats.json`, `week.json`, `beelden.json`, `media.json`,
-  `clublogos.json` en `docs/` zijn na de opruiming gelijk aan de bouw ervoor.
-- **Sponsors** (besluit Dave 14-12-2026): voorlopig niet registreren. `seizoensinfo` blijft "gepland" in
-  DATAMODEL; er is niets voor gebouwd.
+**Af (stand 15-12-2026)**
+- **Schema en controle:** `DATAMODEL.md` (fmt 2), `UPDATE.md` als enige updateprocedure, `scripts/check.py` bij elke push (`pages.yml`).
+  Verwijzing naar `AFSPRAKEN.md` in `CLAUDE.md`, `AGENTS.md` en `README.md`. Delpher via de shell staat in `AFSPRAKEN.md`.
+- **Afgeleide waarden (besluit 10-12-2026):** frontends rekenen niets zelf uit. `build_stats.py` → `stats.json` (spelers met
+  `betaald`/`amateur`/`totaal`/`carriere`/`eerste_wedstrijd`, trainers, seizoenen, ranglijsten, records, tijdlijn met beide tijdperken,
+  erelijst met `tijdperk`, `logo_per_seizoen`, stadions, `amateur_en_betaald`) en `build_week.py` → `week.json` (jubilea, mijlpalen,
+  deze week, weetjes, volgende wedstrijd, `uitslag_volgt`, `achterstand`, `club`, `tellers`, `jarigen`). Alleen filterlijsten mogen
+  de zichtbare rijen zelf optellen. Telregels: `CLAUDE.md` en `AFSPRAKEN.md`.
+- **Stadion per wedstrijd:** `pipeline/stadions.json` + `stadions.py` (De Kraal, De Koel, Sportclub Venlo '54 en afwijkende speelplaatsen).
+- **Speelduur:** velden `duur` en `verlenging` in `data.json`; `speelminuten()` rekent ermee. Bij een rode kaart (of tweede gele) zonder
+  wissel geldt de kaartminuut uit `cd` als moment van eruit (14-12). Verlenging uit de notitie alleen via het losse woord "verlenging"
+  of "n.v." (`VERLENGING_NOTITIE`, ook in `check.py`).
+- **Vaste wedstrijd-ID's:** `wid` in `data.json`, register `pipeline/wedstrijd_ids.json` (alleen aanvullen). Alle frontends en scripts
+  lezen `wid`; nieuwe code leidt het niet af.
+- **Beheerscherm:** de wachtrij (`pipeline/beheer/wijzigingen.json`) wordt automatisch verwerkt (`beheer-bouwen.yml` →
+  `verwerk_wachtrij.py` → `beheer_data.json`); Daves invoer wint, afwijkingen staan in `pipeline/beheer/overschreven.json`.
+- **Automatische wedstrijdinvoer** (`wedstrijd-invoeren.yml`, `wedstrijd_invoeren.py`, `aftrap.py`): invoer één uur na afloop
+  (aanvang + 115 min + 60 min). Fase 1: ESPN + clubverslag vvv-venlo.nl (of ESPN + Wikipedia als die er al staat). Fase 2: Wikipedia vult
+  kaarten, scheidsrechter en toeschouwers aan (tot 3 dagen na het duel). Aanvangstijden: `fx_override.txt` > `aftraptijden.json` (chat A,
+  twee bronnen) > `aftrap.json` (ESPN, alleen gaten). `test_club.py` heeft 12 controles zonder netwerk.
+- **Workflows (8):** `pages.yml`, `beheer-bouwen.yml`, `wedstrijd-invoeren.yml`, `bronnen-ophalen.yml`, `archieffotos.yml`,
+  `beelden-inbox.yml`, `onedrive-inbox.yml`, `beelden-draaien.yml` (chat E). Opslaan via `scripts/opslaan.sh` (3 pogingen,
+  `OPNIEUW_BOUWEN` bij conflicten in gegenereerde json). `pages.yml` zet de cacheversie over alle `site/*.json`. Overzicht: `UPDATE.md`.
+- **Opruiming (14-12-2026):** losse analyse- en oude testscripts uit `pipeline/` weg, `base_v1.xlsx` niet meer in git.
+- **Tests (15-12-2026):** `test_claude.js` 260/260. Vaste aantallen in de test volgen de data: de aantallen voor "LVB wisselbeker" en
+  Gijs Nass (datagroei van chat B) en de debutanten van Rob Baan (nu uit `stats.json` gelezen) zijn bijgewerkt.
+- **Sponsors:** voorlopig niet registreren (besluit Dave 14-12-2026); `seizoensinfo` blijft "gepland" in DATAMODEL.
 
 **Openstaand**
-- **Aanvangstijden, twee mechanismen** (14-12-2026): chat A zette `pipeline/aftraptijden.json` neer (twee bronnen per tijd, ook
-  19-12 = 16:30); dat gaat voor op mijn ESPN-tijden (`aftrap.json`), die alleen gaten vullen en bij een verschil een "let op" in de bouw
-  geven (`build_data.py`, blok "aanvangstijden"). Zo geldt de tweebronnenregel ook voor tijden.
-- **Eerste run van `scripts/aftrap_ophalen.py`** (ESPN-aanvangstijden): ESPN is vanuit de werkruimte van Claude niet
-  bereikbaar, dus de verwerking is getest op voorbeeldgegevens (UTC → Nederlandse tijd, placeholdertijden, zomer/winter)
-  en de koppeling `aftrap.json` → `data.json` → `week.json` met een proefbestand, maar nog niet op echte ESPN-uitvoer.
-  Start de workflow *Wedstrijd automatisch invoeren* één keer met de hand (zonder datum, `droog` = 1 om alleen te zien;
-  daarna zonder). `aftrap.json` vult dan de duels die `aftraptijden.json` nog mist (bijv. een nieuwe bekerronde).
-- **Eerste echte run met het clubverslag** (`club()` / `club_parse()`): getest op nagemaakte verslagen in de opmaak van de twee
-  verslagen die ik las (Almere 6-2, RKC 0-3), niet op de live pagina (vvv-venlo.nl is vanuit de werkruimte van Claude niet bereikbaar).
-  Controleer na het eerstvolgende duel (19-12-2026) in de uitvoer van de workflow of het verslag is gevonden; zo niet, dan valt de
-  invoer terug op wachten op Wikipedia en staat de reden in de log ("clubverslag"). De kopregel, de datumregel boven het verslag en de
-  links `/nieuws/<slug>` zijn de punten die kunnen afwijken.
-- **Aanvulling met Wikipedia** (fase 2) vult kaarten, scheidsrechter en toeschouwers één keer aan: staat Wikipedia dan nog maar
-  half bij, dan komt de rest niet vanzelf meer (Dave of een datachat vult aan, zie de `samenvatting`).
-- Uitbreidingen, één voor één met Dave: **personen op teamfoto's** is de volgende (voorstel volgt). Sponsors: voorlopig niet
-  (besluit Dave 14-12-2026).
-- **Twee frontends** (keuze van Dave): `site/index.html` (ChatGPT) rekent nog zelf (`unpack`, `applyUpdates` is dode code
-  sinds `updates.json` uit staat), toont nog geen `week.json` en linkt op 4 plekken naar historie.vvv-venlo.nl (`check.py`
-  meldt dat); `site/claude/` doet dat allemaal wel (VERZOEKEN: "site/index.html nog open"). Zolang beide bestaan moet elke
-  nieuwe afgeleide waarde twee keer worden aangesloten.
+- **Eerste echte run met het clubverslag** (`club()` / `club_parse()`): getest op nagemaakte verslagen, niet op de live pagina
+  (vvv-venlo.nl is vanuit de werkruimte van Claude niet bereikbaar). Controleer na het eerstvolgende duel (19-12-2026) in de uitvoer van
+  de workflow of het verslag is gevonden; zo niet, dan wacht de invoer op Wikipedia en staat de reden in de log ("clubverslag"). Kritieke
+  punten: kopregel, datumregel boven het verslag, links `/nieuws/<slug>`.
+- **ESPN-aanvangstijden**: `aftrap_ophalen.py` heeft live gedraaid (`aftrap.json`: 19-12-2026 16:30 en 8-1-2027 20:00); een afwijking met
+  `aftraptijden.json` verschijnt als "let op" in de bouw.
+- **Aanvulling met Wikipedia** (fase 2) gebeurt één keer; staat Wikipedia dan maar half bij, dan vult Dave of een datachat de rest aan
+  (zie de `samenvatting` van het wachtrij-item).
+- **Voorstellen, nog niet goedgekeurd door Dave:** tests (`test.js`, `test_claude.js`, `test_club.py`) in de controle van `pages.yml`;
+  de Wikipedia-aanvulling 2-3 keer proberen; de verlengingsregel op één plek (nu dubbel in `build_stats.py` en `check.py`);
+  invoer `max` voor `archieffotos.yml` (`HS_MAX` kent het script al); `actions/checkout@v4` en `setup-python@v5` bijwerken (Node 20).
+  Uitbreiding **personen op teamfoto's**: voorstel volgt, wacht op Dave.
+- **Twee frontends** (keuze van Dave): `site/index.html` (ChatGPT) rekent nog zelf (`unpack`; `applyUpdates` is dode code), toont geen
+  `week.json` en linkt op 4 plekken naar historie.vvv-venlo.nl (`check.py` meldt dat); `site/claude/` doet dat allemaal wel. Zolang beide
+  bestaan moet elke nieuwe afgeleide waarde twee keer worden aangesloten.
 
-**Klaar voor andere chat**
-- **A en B – tweede duel op één dag:** niets bijzonders meer te doen. `build_data.py` legt het ID vast in
-  `pipeline/wedstrijd_ids.json`; commit dat bestand mee als je lokaal bouwt (de workflow doet het zelf). De
-  volgorde in de brondata doet er niet meer toe: het promotieduel van 8-5-1927 hoeft niet meer vóór het
-  bekerduel te staan.
-- **D, E en F – wedstrijd-ID (gedaan door C op opdracht van Dave, 14-12-2026):** niemand leidt het ID nog uit de volgorde af;
-  allemaal lezen ze `matches[].wid` uit `data.json`. Aangepast: `site/claude/assets/app.js` (`buildIds`; BUILD in
-  `site/claude/index.html` is `2026-12-14-1`), `pipeline/build_beelden.py` (`wedstrijd_ids()` roept `wedstrijd_ids.ids_van()`
-  aan, ook voor `verwerk_inbox.py`), `pipeline/na_fotos.py`, `scripts/onedrive_beschrijf.py`, `scripts/gemeentearchief_lijst.py`
-  en `beheer/beheer.html`. `site/index.html` (ChatGPT) is niet aangeraakt; die gebruikt de plek in `matches` (`m.id`) als wedstrijdverwijzing en dus geen vast ID (zie Openstaand). Nieuwe code:
-  gebruik `wid`, leid het niet opnieuw af.
-- **A – wedstrijden na de laatste speelronde:** worden voortaan automatisch ingevoerd (zie AFSPRAKEN,
-  UPDATE.md). Voer een gespeeld duel niet meer met de hand in, tenzij `week.json` → `achterstand` het na
-  een paar dagen nog noemt; vul wel aan wat de automatische invoer openliet (zie de `samenvatting` van het
-  wachtrij-item).
-- **D – startscherm:** nieuw veld `week.json` → `uitslag_volgt` (afgetrapt, nog niet ingevoerd): toon
-  "uitslag volgt" in plaats van het duel als komende wedstrijd. `volgende_wedstrijd` is al het eerste duel
-  dat nog niet is afgetrapt.
-- **E – workflows:** "Foto's Gemeentearchief Venlo ophalen" en "Foto's Nationaal Archief ophalen" zijn nu
-  één workflow, "Archieffoto's ophalen", met een keuze voor het archief. Een proefrun (droog = 1) slaat
-  niets meer op (dat deed de oude workflow voor het Gemeentearchief wel). Je punten voor C over
-  `onedrive-inbox.yml`, `CLAUDE.md`, `DATAMODEL` (beelden) en de cacheversie zijn afgehandeld.
-- **A – Wikipedia/RSSSF:** de workflows heten nu samen "Bronpagina's ophalen" (keuze bron). Na het
-  ophalen start de volledige bouw vanzelf, zodat de vergelijking in `CONTROLE.md` bijblijft.
-- **A en B – geboortedatum via voorletter:** afgehandeld door C in opdracht van Dave (zie *Af* bij C);
-  het punt in het kopje van B kan weg. Een nieuwe uitzondering zet je in `VOORLETTER_NIET` in
-  `build_data.py`.
-- **A – punten voor C afgehandeld** (zie *Af* bij C): `clubnamen[].kleuren` is weg (ook uit
-  `pipeline/clubnamen.json`), de Wikipedia-kopie van het lopende seizoen wordt voortaan elke maandag
-  ververst. Je mag de handmatige Wikipedia-regel voor VVV–RKC in `wedstrijd_bronnen.json` laten staan tot
-  de kopie is ververst. In `build_data.py` (amateurblok) geeft C nu ook `stadion` door; `a` en `een_bron`
-  uit de brondata blijven jouw punt. In `build_controle.py` heeft C de sortering van het scoreverloop
-  aangepast (melding van B).
-- **B – punten voor C afgehandeld:** stadion bij amateurduels mag nu als `stadion` in de brondata (wordt
-  doorgegeven en gekoppeld aan `stadions.json`); de Delpher-link komt al door als `bronnenlijst[].link`;
-  de valse meldingen over het scoreverloop zijn weg; de tekst over de nacompetitie in DATAMODEL noemt
-  geen aantal meer. Je punten "voor C" kunnen weg.
-- **B – nacompetitie in DATAMODEL:** aangepast (geen vast aantal seizoenen meer; 1922-23 staat erbij als
-  voorbeeld). Je punt "voor C" hierover kan weg.
-- **D – carrière per seizoen:** bouw de tabel uit `spelers[id].carriere` in plaats van uit
-  `per_seizoen`: elk seizoen waarin de speler speelde, ook met alleen oefen- of toernooiduels (Gijs
-  Nass 1937-1938). Toon `overig` apart (bijv. een kolom of regel "2 toernooiduels (LVB-wisselschild)"),
-  niet opgeteld bij de officiële cijfers.
-- **D – eerste wedstrijd:** toon `spelers[id].eerste_wedstrijd` (als die er is) naast het debuut,
-  bijv. "Eerste wedstrijd: oefenduel 14-8-1954 · officieel debuut: 12-9-1954".
-- **A – verlenging vastleggen** (veld `verlenging: 30` in de brondata) bij 10 bekerduels met een
-  doelpunt of kaart na de 90e minuut: 1977-11-20 FC Wageningen, 1980-09-07 Heracles, 1988-04-26 Roda
-  JC, 1988-11-19 FC Groningen, 1989-12-09 FC Den Bosch, 1992-01-05 Rheden, 1992-02-26 Sparta,
-  1993-11-10 NAC, 2012-09-25 Go Ahead Eagles, 2019-10-30 RKSV Groene Ster. De speelminuten leiden het
-  nu al af; `check.py` blijft waarschuwen tot het veld er staat.
-- **B – speelduur:** je wens is afgehandeld (veld `duur`, zie DATAMODEL); de Zilveren Bal heeft
-  `duur: 60` (eenmalig door C, opdracht Dave). Gebruik `duur` voortaan zelf bij amateurduels met een
-  afwijkende speelduur; het punt in jouw kopje kan weg.
-- **D – speelduur tonen:** bij `duur` ≠ 90 bijv. "Speelduur 2x30"; bij `verlenging` "na verlenging".
-- **F – beheerscherm:** invoervakken `duur` en `verlenging` bij een wedstrijd (het verwerkscript
-  accepteert ze al: `duur` 10–120, `verlenging` 0–30).
-- **D – je lijst "getallen die de frontend nu mist"** is afgehandeld (zie hierboven en DATAMODEL):
-  `trainers[].per_seizoen/periodes/meest_gebruikt/topscorers/debutanten/grootste_zege/zwaarste_nederlaag`,
-  `seizoenen['1954-1955'].delen`, `overlijdensleeftijd`, `week.json` → `club`, `tellers`, `jarigen`
-  (iedereen; bij `overleden` "zou … jaar zijn geworden"). Jeugdploegen hebben nu een logo via
-  `logo_per_seizoen`. Je punt in jouw kopje kan weg.
-- **A en B – wachtrij:** de wachtrij van het beheerscherm wordt niet meer met de hand verwerkt; dat
-  gebeurt automatisch. Daves invoer wint van alle andere bronnen. Vind je een afwijkende bron,
-  overschrijf het dan niet maar meld het hier (zie `pipeline/beheer/overschreven.json`).
-  `personen_extra.json` blijft bestaan voor jullie eigen aanvullingen met twee bronnen.
-- **A – let op bij een volledige bouw:** draai altijd eerst `build.py` en dan `build_data.py` (zoals
-  UPDATE.md en de workflow doen); `build_data.py` alleen geeft een foutmelding over het duel van
-  8-12-2026.
-- **D – filterlijsten:** bij een door de bezoeker gefilterde lijst mag je de zichtbare rijen optellen
-  (aantal, W-G-V, doelpunten voor en tegen); zie AFSPRAKEN.
-- **F – beheerscherm:** `LEESMIJ.md` is bijgewerkt (automatische verwerking, bronregel). In het scherm
-  zelf hoeft niets te veranderen; de tekst "de datachat verwerkt…" kan, als die er staat, worden
-  vervangen door "wordt automatisch verwerkt".
-- **D – geen tellingen meer in `site/claude/`:** verzoek 16 in VERZOEKEN.md (welk veld vervangt
-  welke functie). Let op: de frontend telde ook amateurduels en type `O` mee als officieel; de
-  scriptcijfers volgen de telregels, dus sommige getallen veranderen een beetje.
-- **B – toernooien/prijzenkast:** je overdracht (A/C, toernooien uit de amateurtijd) is
-  afgehandeld; dat punt in jouw kopje kan weg. Let op: amateurduels hebben geen `k`, dus de
-  wedstrijdnaam wordt "VVV-Venlo - Willem I" (1938). Zet `k: 1` ("VVV") in de brondata als je de
-  naam van toen wilt.
-- **D – prijzenkast:** `erelijst` heeft nu `tijdperk` (A/B): toon de amateurprijzen apart of
-  gemarkeerd als amateurtijd.
-- **B – wissels amateurduels:** het veld is er (zie DATAMODEL, *Wissels in de brondata van de
-  amateurtijd*). Zet bij Picus–VVV (5-12-1937) `"invallers": [{"naam": "Jan Hofstede", "voor": "Jan
-  Heger", "m": "60"}]` en haal hem uit `genoemd`; vul ook het `_uitleg`-blok van
-  `amateur/wedstrijden.json` aan. Je verzoek hierover in jouw kopje kan weg.
-- **A – `build_data.py`:** in het amateurblok staat nu de omzetting van `invallers`/`uitgevallen`
-  naar wisselcodes (gedaan door C in opdracht van Dave). Zonder die velden verandert er niets aan
-  `data.json`.
-- **E – logo's** (werklijst, ook in `stats.json` → `dekking.logo`):
-  1. VVV-logo's per periode in de beeldbank (soort `logo`, rol clublogo, met `van`/`tot` als
-     seizoen). Nu is er één VVV-logo zonder periode.
-  2. Tegenstanders zonder logo: 93 van de 127 in het betaald voetbal. Meeste duels eerst: SC Veendam
-     (68), Haarlem (57), FC Wageningen (30), SVV (27), SC Amersfoort (26), FC Vlaardingen (24),
-     AGOVV Apeldoorn (21), De Volewijckers, Elinkwijk en Jong PSV (20), Jong Ajax (19), NOAD (18),
-     Fortuna '54 (17), Blauw Wit (16).
-  3. Oude logo's van bestaande clubs als `periodes` (nu alleen Ajax 1991-2025).
-- **B – spelers in beide tijdperken:** pas 10 spelers staan zowel in de amateurtijd als in het
-  betaald voetbal, omdat de meeste amateuropstellingen nog ontbreken. Vooral opstellingen uit
-  1946-47 t/m 1953-54 (en de 9 KNVB-duels najaar 1954) laten zien wie als amateur begon. Delpher
-  kan daarbij helpen.
-- **A en B – tijdlijn:** losse gebeurtenissen die niet uit de data volgen (bestuur, tribune, brand,
-  licentie, bijzondere besluiten) in `pipeline/tijdlijn.json`, altijd met bron. Voorzitters komen
-  er nog niet automatisch in: in `club.txt` overlappen de periodes van de voorzitters (bijv. Jeu
-  Sprengers 1977-1990 naast Jan Gerits, Jan Hovers en Jan Vlaminckx). Graag nakijken (chat A).
-- **A en B – Delpher:** is vanuit de shell bereikbaar via de SRU-API; zie `AFSPRAKEN.md` →
-  *Delpher (via de shell)*. B: daarmee kan het wachten op knipsels voor 1937-38 deels vervallen
-  (zoek met `VVV`, niet met `"V.V.V."`).
-- **A – stadions (betaald voetbal)** in `pipeline/stadions.json`:
-  - `thuisstadions` voor elke tegenstander in het betaald voetbal (stadion-ID + periode), zodat
-    uitduels een stadion krijgen. Nu ontbreekt het bij 1406 officiële profduels;
-  - `wedstrijden`: afwijkende speelplaatsen met bron, vooral in 1954-55 na de fusie (VVV speelde
-    om beurten op De Kraal en De Berckt), bekerfinales, neutrale terreinen en uitgeweken duels;
-  - exacte datums van de naamswissels van De Koel (nu alleen jaartallen 2005, 2019 en 2025).
-- **A – opschonen:** in jouw kopje kan "Jubilea, mijlpalen, weetjes, reeksen en minuten verhuizen
-  (verzoek 1)" weg. Dat is nu werk van C. `build_stats.py` is van C: geef ruwe gegevens aan, geen
-  rekenregels.
-- **A – geboortedatums** van 10 profspelers (staan in `stats.json` → `records.zonder_geboortedatum`:
-  Gert Blum, Harry Kleijntjes, Jo van den Wildenberg, John Janssen, Lex van Brakel, Nico Burhenne,
-  Peter Kepser, Theo Peeters, Werner Linssen, Wolfgang Anderheggen). Zonder datum tellen ze niet mee
-  in de leeftijdsrecords.
-- **A – vreemde wisselcodes** in `lu[5]`: `Iu2` (2015-04-10), `U*1` (2022-02-04), `I/U`
-  (1969-11-16), `I46, U` (1954-10-10), en op 1994-06-02 lijken `I21` en `U21` verwisseld (de
-  basisspeler heeft `I21`, de invaller `U21`). Verder hebben 36 eerste doelpunten nog geen minuut, en
-  16 debuten staan op `zeker: false` door de 8 officiële duels zonder opstelling.
-- **A – achterstand:** VVV-Venlo – RKC Waalwijk (8-12-2026) staat in het programma maar nog niet in
-  `data.json` (zie `week.json` → `achterstand`).
-- **B – stadions (amateurtijd):** vanaf wanneer VVV op De Kraal speelde en waar daarvoor
-  (`thuisstadions` → `VVV-Venlo`), en de thuisvelden van tegenstanders vóór 1954. Nu zijn 202
-  officiële amateurduels zonder stadion.
-- **D – frontend:** verzoek 11 (startscherm uit `week.json`, eigen rekenregels eruit) en verzoek 12
-  (stadion per wedstrijd en stadionpagina) verzoek 13 (debuutdetails en leeftijdsrecords) en verzoek 14 (tijdlijn en spelers in beide tijdperken) en verzoek 15 (logo per seizoen) in
-  `docs/VERZOEKEN.md`.
+**Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **A – verlenging vastleggen** (`verlenging: 30` in de brondata) bij 10 bekerduels met een doelpunt of kaart na de 90e minuut: 1977-11-20
+  FC Wageningen, 1980-09-07 Heracles, 1988-04-26 Roda JC, 1988-11-19 FC Groningen, 1989-12-09 FC Den Bosch, 1992-01-05 Rheden,
+  1992-02-26 Sparta, 1993-11-10 NAC, 2012-09-25 Go Ahead Eagles, 2019-10-30 RKSV Groene Ster. `check.py` waarschuwt (18 minuten) tot het
+  veld er staat.
+- **A – stadions betaald voetbal** (`pipeline/stadions.json`): `thuisstadions` per tegenstander (stadion-ID + periode) voor 1401
+  officiële profduels zonder stadion; `wedstrijden` met afwijkende speelplaatsen (1954-55, bekerfinales, neutrale terreinen); exacte
+  datums van de naamswissels van De Koel (nu alleen 2005, 2019, 2025).
+- **A – geboortedatums** van 10 profspelers (`stats.json` → `records.zonder_geboortedatum`); zonder datum tellen ze niet mee in de
+  leeftijdsrecords.
+- **A – vreemde wisselcodes** in `lu[5]`: `Iu2` (2015-04-10), `U*1` (2022-02-04), `I/U` (1969-11-16), `I46, U` (1954-10-10); op 1994-06-02
+  lijken `I21` en `U21` verwisseld. Verder hebben 36 eerste doelpunten geen minuut en staan 16 debuten op `zeker: false` door 8
+  officiële duels zonder opstelling.
+- **A – kaartminuut ontbreekt in `cd`**: Sandro Calabro (FC Twente, 15-12-2007), Roel en Simon Janssen (MVV Maastricht, 13-10-2024);
+  daardoor houden zij een `*` bij de speelminuten.
+- **A en B – tijdlijn:** losse gebeurtenissen in `pipeline/tijdlijn.json`, altijd met bron. Voorzitters komen er nog niet automatisch in:
+  in `club.txt` overlappen de periodes (bijv. Jeu Sprengers 1977-1990 naast Jan Gerits, Jan Hovers en Jan Vlaminckx). Graag nakijken.
+- **B – stadions amateurtijd:** vanaf wanneer VVV op De Kraal speelde en waar daarvoor (`thuisstadions` → `VVV-Venlo`), en de
+  thuisvelden van tegenstanders vóór 1954 (202 officiële amateurduels zonder stadion).
+- **B – spelers in beide tijdperken:** pas 10 spelers staan in beide tijdperken, omdat veel amateuropstellingen ontbreken (vooral 1946-47
+  t/m 1953-54 en de 9 KNVB-duels najaar 1954). Delpher kan helpen.
+- **B – amateurduels:** `a` en `een_bron` blijven jouw punt; gebruik `duur`, `verlenging` en `invallers`/`uitgevallen` zelf waar nodig
+  (zie DATAMODEL). Zet `k: 1` bij een amateurtoernooiduel als de wedstrijdnaam van toen "VVV" moet zijn.
+- **E – logo's** (`stats.json` → `dekking.logo`): VVV-logo's per periode (nu één zonder periode); 87 van de 127 profclubs zonder logo,
+  met de meeste duels eerst: SC Veendam (68), Haarlem (57), FC Wageningen (30), SVV (27), SC Amersfoort (26), FC Vlaardingen (24),
+  AGOVV Apeldoorn (21); oude logo's van bestaande clubs als `periodes` (nu alleen Ajax 1991-2025).
+- **F – beheerscherm:** invoervakken `duur` en `verlenging` bij een wedstrijd (het verwerkscript accepteert ze al: `duur` 10–120,
+  `verlenging` 0–30); twee beheerinvoeren zonder bron (1982-05-20 FC Volendam, 1972-01-09 MVV Maastricht). De tekst "de datachat
+  verwerkt…" kan vervangen worden door "wordt automatisch verwerkt".
+- **Alle chats:** draai bij een volledige bouw eerst `build.py` en dan `build_data.py` (zoals UPDATE.md); commit `pipeline/wedstrijd_ids.json`
+  mee als je lokaal bouwt. Voer gespeelde duels niet met de hand in (automatisch), tenzij `week.json` → `achterstand` ze na een paar dagen
+  nog noemt. Daves invoer wint van alle bronnen; wijkt een bron af, meld het in `pipeline/beheer/overschreven.json`.
 
 ## D – Frontend site/claude
 
@@ -1700,11 +1410,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   Toon daar ook de oude logo's met hun periode, uit `clublogos.json` → `[club].periodes` (`bestand`, `van`,
   `tot`; zonder `van` = vanaf het begin) plus `standaard` als huidig logo. Nu gevuld bij ADO Den Haag (5 oude),
   MVV Maastricht (3) en Ajax (1).
-- **C – versie voor de browsercache:** `site/version.json` → `v` is alleen een hash van `data.json`
-  (`build_data.py`, regel ~1593). Beide frontends laden `stats.json`, `clublogos.json`, `beelden.json` enz. met
-  `?v=<v>`; verandert alleen `stats.json` of `clublogos.json` (zoals bij de oude logo's van ADO en MVV), dan blijft
-  `v` gelijk en toont de browser de oude versie uit de cache. Voorstel: `v` over alle gepubliceerde jsonbestanden
-  berekenen (of bij de publicatie in `pages.yml` opnieuw zetten).
 
 ## F – Beheersite
 

@@ -30,7 +30,11 @@ pipeline/                    bronbestanden en bouwscripts (data)
   wedstrijd_bronnen.json     bronnen per wedstrijd: wat elke bron bevestigt en waar ze afwijkt
   personen_ids.tsv           vaste persoons-ID's: alleen aanvullen, nooit wijzigen
   wedstrijd_ids.json         vaste wedstrijd-ID's op dagen met meer dan één duel: alleen aanvullen (door de bouw)
+  aftraptijden.json          aanvangstijden, twee bronnen per tijd (chat A)
   aftrap.json                aanvangstijden van komende duels die aftraptijden.json nog mist (ESPN, door scripts/aftrap_ophalen.py; niet met de hand)
+  aftrap.py                  tijdregels voor de automatische invoer: afloop = aanvang + 115 min, invoer een uur later; aanvullen met Wikipedia
+  wedstrijd_invoeren.py      voert een gespeeld duel in uit ESPN + clubverslag (of Wikipedia) via de wachtrij; test: test_club.py
+  verwerk_wachtrij.py        verwerkt de wachtrij in de brondata (beheer-bouwen.yml)
   beelden/catalogus.json     de beeldbank (records, koppelingen)
   beheer/wijzigingen.json    wachtrij uit het beheerscherm
 site/                        wat gepubliceerd wordt
@@ -44,7 +48,8 @@ site/                        wat gepubliceerd wordt
 beheer/beheer.html           beheerscherm van Dave (schrijft alleen naar pipeline/)
 docs/                        afspraken, datamodel, updateprocedure, controlelijsten
 scripts/                     controles en ophaalscripts
-.github/workflows/           publiceren, beelden-inbox, ophalen van Wikipedia, RSSSF en archieven
+.github/workflows/           publiceren (pages), beheer bouwen, wedstrijd automatisch invoeren, beelden-inbox, OneDrive-inbox,
+                             beelden draaien, ophalen van Wikipedia/RSSSF en archieffoto's (zie UPDATE.md)
 ```
 
 Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tussen de data

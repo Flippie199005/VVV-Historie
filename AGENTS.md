@@ -12,7 +12,7 @@ Alle vaste afspraken van de opdrachtgever staan in [`docs/AFSPRAKEN.md`](docs/AF
 - nieuwe of bestaande bestanden onder `site/assets/` (css, js, iconen, lettertypes)
 
 ## Wat je nooit aanpast
-- `site/data.json`, `site/version.json` – gegenereerd door `pipeline/`. Handmatige wijzigingen
+- `site/data.json`, `site/version.json`, `site/stats.json`, `site/week.json` – gegenereerd door `pipeline/`. Handmatige wijzigingen
   worden bij de volgende update overschreven en breken de controle tussen bronnen.
 - `site/beelden.json`, `site/media.json`, `site/foto/`, `site/logos/` – de beeldendatabank is van
   Claude (zie `docs/BEELDEN.md`). Gebruik `beelden.json` om per speler, wedstrijd, seizoen of
@@ -38,7 +38,9 @@ Alle vaste afspraken van de opdrachtgever staan in [`docs/AFSPRAKEN.md`](docs/AF
 
 ## Kant-en-klare statistieken
 `site/stats.json` bevat debuut, afscheid en eerste doelpunt per speler, resultaten per trainer,
-scheidsrechters en een tijdlijn (zie `docs/DATAMODEL.md`). Gebruik die in plaats van zelf te rekenen.
+scheidsrechters, een tijdlijn, jubilea, mijlpalen, records en reeksen (zie `docs/DATAMODEL.md`). `site/week.json` is het
+startscherm van deze week (volgende wedstrijd, "uitslag volgt", weetjes; wordt elke ochtend en avond opnieuw gebouwd). Gebruik die
+in plaats van zelf te rekenen.
 Toon bij `zeker: false` een voorbehoud ("volgens bekende opstellingen").
 Amateurtijd (vóór 1954) en betaald voetbal staan bij spelers apart (`amateur`, `betaald`) met een
 gecombineerd `totaal`; laat de bezoeker kunnen schakelen. Standaard: betaald voetbal.
@@ -50,13 +52,14 @@ De huidige `site/index.html` rekent nog zelf: functies als `unpack`, `prep`, `mi
 Tot Claude die berekeningen naar de pipeline heeft verplaatst geldt:
 - verander de **uitkomst** van die functies niet; je mag wel bepalen hoe en waar het
   resultaat getoond wordt;
-- herschrijf je de pagina volledig, neem die functies dan ongewijzigd over in
-  `site/assets/logic.js`.
+- herschrijf je de pagina volledig, lees dan de uitkomsten uit `site/stats.json` en `site/week.json`
+  (zoals `site/claude/` doet) in plaats van de functies opnieuw te schrijven.
 
 ## Inhoudelijke regels van de opdrachtgever
 - Geen links naar historie.vvv-venlo.nl (deze site gaat die vervangen).
-  *Let op:* de huidige `index.html` linkt er nog naar op twee plekken (bronvermelding bij Clubmensen en
-  bij personen). Vervang ze door platte tekst "Bron: VVV-Venlo clubarchief" of verwijder ze.
+  *Let op:* de huidige `index.html` linkt er nog naar op vier plekken (de bronregel in de voettekst, de spelersprofiel-link,
+  de bron bij personen en bij Clubmensen; `scripts/check.py` meldt ze). Vervang ze door platte tekst "Bron: VVV-Venlo
+  clubarchief" of verwijder ze.
 - Foto's van VVV-Venlo en Voetbal International mogen gebruikt worden (toestemming is er).
 - Taal: Nederlands.
 
