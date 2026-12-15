@@ -26737,7 +26737,8 @@
      "delpher": "MMGAVL01:000025254:mpeg21:a0090",
      "velden": [
       "uitslag",
-      "opstelling"
+      "opstelling",
+      "doelpunten"
      ]
     },
     {
@@ -26767,9 +26768,100 @@
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Everaerts",
+    "Simons",
+    "Schreurs",
+    "v.d. Horst",
+    "Grosveld",
+    "Holthuysen",
+    "Jan Heger",
+    "Gijs Nass",
+    "Jans",
+    "Pierre Bouten"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Volledige opstelling volgens het krantenverslag. Heger in de opstelling is Jan Heger: het verslag noemt hem bij de 9-0. Nass maakte vijf doelpunten ('met zijn vijfde doelpunt van dezen wedstrijd').",
+   "ht": "5-0",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "5",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "10",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "m": "11",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "p": "Pierre Bouten"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      0
+     ],
+     "m": "32",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      6,
+      0
+     ],
+     "m": "46",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      7,
+      0
+     ],
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      8,
+      0
+     ],
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      9,
+      0
+     ],
+     "m": "80",
+     "p": "Jan Heger"
+    }
+   ]
   },
   {
    "seizoen": "1938-1939",
@@ -26835,9 +26927,23 @@
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Everaerts",
+    "Simons",
+    "Schreurs",
+    "v.d. Horst",
+    "Grosveld",
+    "Holthuysen",
+    "Gijs Nass",
+    "Jans",
+    "Pierre Bouten"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling onvolledig.",
+   "genoemd": {
+    "VVV": [
+     "Heger (binnenspeler; voornaam niet genoemd)"
+    ]
+   }
   },
   {
    "seizoen": "1938-1939",
@@ -26871,9 +26977,21 @@
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Simons",
+    "Everaerts",
+    "Schreurs",
+    "Holthuysen",
+    "Jans",
+    "Gijs Nass",
+    "Pierre Bouten"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling onvolledig.",
+   "genoemd": {
+    "VVV": [
+     "Heger (binnenspeler; voornaam niet genoemd)"
+    ]
+   }
   },
   {
    "seizoen": "1938-1939",
@@ -26893,16 +27011,56 @@
      "delpher": "MMGAVL01:000025635:mpeg21:a0060",
      "velden": [
       "uitslag",
-      "opstelling"
+      "opstelling",
+      "doelpunten"
      ]
     }
    ],
    "status": "één bron",
    "een_bron": true,
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Simons",
+    "Gijs Nass",
+    "Jans",
+    "Pierre Bouten",
+    "Holthuysen"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling onvolledig. Maker van de 1-0 en de 2-1 niet in het verslag.",
+   "ht": "2-0",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "30",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      1
+     ],
+     "p": "Gijs Nass"
+    }
+   ]
   },
   {
    "seizoen": "1938-1939",
@@ -27010,15 +27168,46 @@
      "rubriek": "Verslag noemt meerdere acties van Nass",
      "delpher": "MMGAVL01:000025671:mpeg21:a0067",
      "velden": [
-      "opstelling"
+      "opstelling",
+      "doelpunten"
      ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Everaerts",
+    "Simons",
+    "Grosveld",
+    "Schreurs",
+    "v.d. Horst",
+    "Jan Heger",
+    "Holthuysen",
+    "Jans",
+    "Gijs Nass",
+    "Pierre Bouten"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Volledige opstelling volgens het krantenverslag. Opstelling samengesteld uit het verslag: alle elf VVV-spelers worden genoemd; 'de volledige ploegen' stonden op.",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Gijs Nass",
+     "notitie": "Na een vrije trap van Grosveld zit Nass de doelman op de huid; beiden rollen met de bal in het doel."
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "p": "Pierre Bouten",
+     "notitie": "Hoog schot van Bouten; de doelman valt met bal en al in het doel."
+    }
+   ]
   },
   {
    "seizoen": "1938-1939",
@@ -27083,9 +27272,21 @@
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Everaerts",
+    "Schreurs",
+    "v.d. Horst",
+    "Holthuysen",
+    "Jans",
+    "Gijs Nass",
+    "Pierre Bouten"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling onvolledig.",
+   "genoemd": {
+    "VVV": [
+     "Heger (binnenspeler; voornaam niet genoemd)"
+    ]
+   }
   },
   {
    "seizoen": "1938-1939",
@@ -27113,15 +27314,52 @@
      "delpher": "MMGAVL01:000025687:mpeg21:a0058",
      "velden": [
       "uitslag",
-      "opstelling"
+      "opstelling",
+      "doelpunten"
      ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Holthuysen",
+    "Jans",
+    "Gijs Nass",
+    "Pierre Bouten"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling onvolledig.",
+   "genoemd": {
+    "VVV": [
+     "Heger (binnenspeler; voornaam niet genoemd)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "notitie": "Hard schot van de VVV-rechtsbinnen, via de handen van de doelman."
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "20",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ],
+     "notitie": "Met de hand gescoord door de midvoor van Helmondia uit een hoekschop."
+    }
+   ]
   },
   {
    "seizoen": "1938-1939",
@@ -27157,15 +27395,68 @@
      "rubriek": "Verslag: Nass speelt tijdelijk linksbinnen",
      "delpher": "MMGAVL01:000025698:mpeg21:a0059",
      "velden": [
-      "opstelling"
+      "opstelling",
+      "doelpunten"
      ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Simons",
+    "Schreurs",
+    "Jan Heger",
+    "Munten",
+    "Jans",
+    "Gijs Nass",
+    "Pierre Bouten"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling onvolledig. VVV begon met drie invallers: Heger linksbuiten, Nass linksbinnen en reserve Munten middenvoor. Schreurs raakte geblesseerd en werd vervangen door Van Leersum; later viel Munten uit en kwam Sef Heger linksbuiten, waarna J. Heger en Nass weer op hun eigen plaats speelden.",
+   "invallers": [
+    {
+     "naam": "Van Leersum",
+     "voor": "Schreurs"
+    },
+    {
+     "naam": "Sef Heger",
+     "voor": "Munten"
+    }
+   ],
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "10"
+    },
+    {
+     "v": 0,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "m": "75",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      3
+     ],
+     "p": "Johan Niessen",
+     "f": "ed"
+    }
+   ]
   },
   {
    "seizoen": "1938-1939",
@@ -27201,15 +27492,61 @@
      "rubriek": "Verslag: Nass geeft de pass voor de 0-1 van Heger",
      "delpher": "MMGAVL01:000025706:mpeg21:a0025",
      "velden": [
-      "opstelling"
+      "opstelling",
+      "doelpunten"
      ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Grosveld",
+    "Schreurs",
+    "v.d. Horst",
+    "Jan Heger",
+    "Jans",
+    "Gijs Nass",
+    "Pierre Bouten"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling onvolledig.",
+   "ht": "0-3",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "p": "Jan Heger"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "m": "16",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      3
+     ],
+     "m": "30",
+     "p": "Jans",
+     "notitie": "Schot van Jans, van richting veranderd door de linksback van ESV."
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      4
+     ],
+     "notitie": "Ingeschoten door 'de aanvoerder der V.V.V.ers' na een voorzet over links."
+    }
+   ]
   },
   {
    "seizoen": "1938-1939",
@@ -27253,15 +27590,78 @@
      "rubriek": "Verslag noemt passes van Nass",
      "delpher": "MMGAVL01:000025711:mpeg21:a0074",
      "velden": [
-      "opstelling"
+      "opstelling",
+      "doelpunten"
      ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Simons",
+    "Everaerts",
+    "Grosveld",
+    "v.d. Horst",
+    "Schreurs",
+    "Jans",
+    "Gijs Nass",
+    "Jan Heger",
+    "Pierre Bouten",
+    "Holthuysen"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Volledige opstelling volgens het krantenverslag. De opstelling in de Bossche krant noemt 'Heger'; het verslag in de NVC noemt Jan Heger.",
+   "ht": "2-1",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "m": "15",
+     "p": "Pierre Bouten"
+    },
+    {
+     "v": 0,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "m": "50",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 0,
+     "s": [
+      3,
+      2
+     ],
+     "m": "65"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      3
+     ],
+     "m": "70",
+     "p": "Holthuysen"
+    }
+   ]
   },
   {
    "seizoen": "1938-1939",
@@ -27297,15 +27697,74 @@
      "rubriek": "Opstelling in het verslag, met Nass ('Nas')",
      "delpher": "MMGAVL01:000025717:mpeg21:a0048",
      "velden": [
-      "opstelling"
+      "opstelling",
+      "doelpunten"
      ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Simons",
+    "Van Leersum",
+    "Grosveld",
+    "v.d. Horst",
+    "Schreurs",
+    "Pierre Bouten",
+    "Gijs Nass",
+    "Jans",
+    "Holthuysen"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling onvolledig.",
+   "genoemd": {
+    "VVV": [
+     "Heger (binnenspeler; voornaam niet genoemd)"
+    ]
+   },
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "20",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "30",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "notitie": "Uit samenspel tussen Holthuysen en Bouten."
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "p": "Pierre Bouten"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      0
+     ],
+     "p": "Gijs Nass"
+    }
+   ]
   },
   {
    "seizoen": "1938-1939",
@@ -27339,9 +27798,23 @@
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Simons",
+    "Schreurs",
+    "Grosveld",
+    "v.d. Horst",
+    "Van Leersum",
+    "Pierre Bouten",
+    "Jans",
+    "Gijs Nass",
+    "Holthuysen"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling onvolledig.",
+   "genoemd": {
+    "VVV": [
+     "Heger (binnenspeler; voornaam niet genoemd)"
+    ]
+   }
   },
   {
    "seizoen": "1938-1939",
@@ -27362,10 +27835,33 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-01-16",
+     "rubriek": "Verslag met opstelling; 'het gemis van Nass'",
+     "delpher": "MMGAVL01:000030412:mpeg21:a0045",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "spelers": [
+    "Johan Niessen",
+    "Everaerts",
+    "Simons",
+    "Schreurs",
+    "v.d. Horst",
+    "Grosveld",
+    "Holthuysen",
+    "Jans",
+    "Tusveld",
+    "Van Leersum",
+    "Pierre Bouten"
+   ],
+   "spelers_notitie": "Volledige opstelling volgens het krantenverslag. Nass speelde niet mee ('het gemis van Nass')."
   },
   {
    "seizoen": "1938-1939",
@@ -27400,15 +27896,83 @@
      "rubriek": "Opstelling in het verslag, met Nass",
      "delpher": "MMGAVL01:000030483:mpeg21:a0040",
      "velden": [
-      "opstelling"
+      "opstelling",
+      "doelpunten"
      ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Simons",
+    "Everaerts",
+    "Van Oyen",
+    "v.d. Horst",
+    "Sef Heger",
+    "Pierre Bouten",
+    "Gijs Nass",
+    "Tusveld",
+    "Jans",
+    "Holthuysen"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Volledige opstelling volgens het krantenverslag.",
+   "ht": "0-3",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      0,
+      1
+     ],
+     "m": "10",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      2
+     ],
+     "m": "15",
+     "p": "Tusveld"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      3
+     ],
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      4
+     ],
+     "m": "51",
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      5
+     ],
+     "m": "60",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      0,
+      6
+     ],
+     "m": "75",
+     "p": "rechtsback van WSC",
+     "f": "ed"
+    }
+   ]
   },
   {
    "seizoen": "1938-1939",
@@ -27451,9 +28015,19 @@
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Simons",
+    "Everaerts",
+    "Van Oyen",
+    "v.d. Horst",
+    "Schreurs",
+    "Pierre Bouten",
+    "Gijs Nass",
+    "Tusveld",
+    "Jans",
+    "Holthuysen"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Volledige opstelling volgens het krantenverslag."
   },
   {
    "seizoen": "1938-1939",
@@ -27473,7 +28047,8 @@
      "delpher": "MMGAVL01:000030514:mpeg21:a0046",
      "velden": [
       "uitslag",
-      "opstelling"
+      "opstelling",
+      "doelpunten"
      ]
     },
     {
@@ -27489,9 +28064,106 @@
    "status": "één bron",
    "een_bron": true,
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Everaerts",
+    "Simons",
+    "Schreurs",
+    "v.d. Horst",
+    "Van Oyen",
+    "Holthuysen",
+    "Jans",
+    "Tusveld",
+    "Gijs Nass",
+    "Pierre Bouten"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Volledige opstelling volgens het krantenverslag.",
+   "ht": "6-0",
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "3",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "6",
+     "p": "Pierre Bouten"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "m": "15",
+     "p": "Pierre Bouten"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "p": "Tusveld"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      0
+     ],
+     "p": "Tusveld"
+    },
+    {
+     "v": 1,
+     "s": [
+      6,
+      0
+     ],
+     "p": "Tusveld"
+    },
+    {
+     "v": 1,
+     "s": [
+      7,
+      0
+     ],
+     "m": "51",
+     "p": "Jans"
+    },
+    {
+     "v": 0,
+     "s": [
+      7,
+      1
+     ],
+     "m": "55"
+    },
+    {
+     "v": 0,
+     "s": [
+      7,
+      2
+     ],
+     "f": "pen"
+    },
+    {
+     "v": 1,
+     "s": [
+      8,
+      2
+     ],
+     "p": "Holthuysen"
+    }
+   ]
   },
   {
    "seizoen": "1938-1939",
@@ -27520,9 +28192,28 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-02-20",
+     "rubriek": "Verslag: 'V.V.V. stelde zich volledig op'",
+     "delpher": "MMGAVL01:000032987:mpeg21:a0041",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Johan Niessen",
+    "Simons",
+    "Grosveld",
+    "Holthuysen",
+    "Jans",
+    "Tusveld",
+    "Pierre Bouten"
+   ],
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling onvolledig. Volgens het verslag stelde VVV zich volledig op; Gijs Nass wordt niet bij naam genoemd en staat daarom niet in de opstelling."
   },
   {
    "seizoen": "1938-1939",
@@ -27557,15 +28248,69 @@
      "rubriek": "Verslag: 'Nass speelt een goede wedstrijd'",
      "delpher": "MMGAVL01:000033005:mpeg21:a0064",
      "velden": [
-      "opstelling"
+      "opstelling",
+      "doelpunten"
      ]
     }
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Everaerts",
+    "Schreurs",
+    "Grosveld",
+    "v.d. Horst",
+    "Holthuysen",
+    "Jans",
+    "Tusveld",
+    "Gijs Nass",
+    "Pierre Bouten"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling onvolledig.",
+   "ht": "1-0",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "m": "46",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      2
+     ],
+     "m": "70",
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      3
+     ],
+     "p": "Tusveld"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      4
+     ],
+     "p": "Holthuysen"
+    }
+   ]
   },
   {
    "seizoen": "1938-1939",
@@ -27594,9 +28339,19 @@
    ],
    "status": "één bron",
    "spelers": [
+    "Johan Niessen",
+    "Van Leersum",
+    "Sef Heger",
+    "Jans",
+    "Tusveld",
     "Gijs Nass"
    ],
-   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling onvolledig.",
+   "genoemd": {
+    "VVV": [
+     "Heger (binnenspeler; voornaam niet genoemd)"
+    ]
+   }
   },
   {
    "seizoen": "1939-1940",
