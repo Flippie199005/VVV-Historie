@@ -547,6 +547,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Jozef Theuws (16-12-2026, opgave Dave: bidprentje) in `pipeline/personen_extra.json`: volledige naam Joseph Marie
   Lambertus Theuws (roepnaam Jos, 'Juupke'), geboren in Blerick (ook voetbal.com), overleden in Venlo. Geboorte- en
   sterfdatum (15-12-1934, 4-5-2006) stonden er al en kloppen met het bidprentje; Wikidata (15-09-1934) wijkt af en is fout.
+- Weergavenaam (16-12-2026, besluit Dave): `jozef-theuws` heet op de site **Jos Theuws** (roepnaam volgens het bidprentje).
+  Nieuw veld `naam` in `personen_extra.json`; `build_data.py` zet die naam pas aan het eind (spelers, staf en de
+  doelpuntentekst `raw`), zodat bronnen nog op 'Jozef Theuws' koppelen en het ID gelijk blijft. Bijschriften in
+  `catalogus.json` en de gemeentearchieflijst ('Jozef'/'Josef Theuws') ook naar Jos Theuws. Volledige bouw: alleen de naam verandert.
 
 - Blok 1938-1944 (13-12-2026), via Delpher:
   - 113 competitieduels ingevoerd, alleen uitslag en bron(nen) (krant + datum + Delpher-sleutel):
