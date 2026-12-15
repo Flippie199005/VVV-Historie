@@ -16,7 +16,7 @@ SITE = os.path.join(HERE, '..', 'site')
 CAT = os.path.join(HERE, 'beelden', 'catalogus.json')
 OPSLAG = os.path.join(HERE, 'beelden', 'opslag.json')
 CLUBLOGOS = os.path.join(HERE, 'clublogos.json')
-NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag', 'aanlevering', 'fragment_uit', 'vervangen'}
+NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag', 'aanlevering', 'fragment_uit', 'vervangen', 'draai'}
 # status: 'te_beschrijven' = net uit de inbox, niet gecontroleerd, niet publiceren;
 #         'wacht_op_rechten' = beschreven en gecontroleerd, maar de rechten zijn nog niet geregeld: wel
 #         alle controles, niet publiceren (zie docs/BEELDEN.md, Rechten en bronvermelding);
@@ -63,6 +63,7 @@ def main():
         ids.add(bid)
         if b.get('soort') == 'logo' and not any(k.get('id') == 'VVV-Venlo' for k in b.get('koppelingen', [])):
             errors.append(f'{bid}: logo van een tegenstander hoort in pipeline/clublogos.json, niet in de beeldbank')
+        if b.get('draai') not in (None, 0, 90, 180, 270): errors.append(f"{bid}: draai moet 90, 180 of 270 zijn (graden met de klok mee)")
         st = b.get('status')
         if st and st not in STATUSSEN: errors.append(f'{bid}: onbekende status {st}')
         if st == 'te_beschrijven':

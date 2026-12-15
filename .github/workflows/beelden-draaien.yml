@@ -1,0 +1,49 @@
+name: Beelden draaien
+
+# Draait beelden waarbij in pipeline/beelden/catalogus.json `"draai": 90|180|270` staat (graden met de klok
+# mee): nieuwe webversie + thumbnail uit het origineel op R2. Start vanzelf als de catalogus op main verandert
+# (een push vanuit een andere workflow start hem niet; dan met de hand). Script: pipeline/beelden_draaien.py.
+on:
+  push:
+    branches: [main]
+    paths: [pipeline/beelden/catalogus.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: beelden-inbox          # niet tegelijk met inbox/archieffoto's: alle drie schrijven catalogus.json
+  cancel-in-progress: false
+
+jobs:
+  draaien:
+    runs-on: ubuntu-latest
+    env:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET_ORIGINELEN: ${{ vars.R2_BUCKET_ORIGINELEN || 'vvv-historie-orginelen' }}
+      R2_BUCKET_WEB: ${{ vars.R2_BUCKET_WEB || 'vvv-historie-beelden' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Draaien
+        id: run
+        run: |
+          pip install -q boto3 pillow pillow-heif
+          python3 pipeline/beelden_draaien.py
+      - name: Opslaan en publiceren
+        if: steps.run.outputs.nieuw != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIT_NAAM: beelden-draaien
+          OPNIEUW_BOUWEN: cd pipeline && python3 build_beelden.py
+        run: |
+          (cd pipeline && python3 build_beelden.py)
+          bash scripts/opslaan.sh "Beelden gedraaid: ${{ steps.run.outputs.nieuw }}" publiceren \
+            pipeline/beelden/catalogus.json site/beelden.json site/media.json
