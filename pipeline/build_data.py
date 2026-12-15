@@ -1289,7 +1289,9 @@ if os.path.exists(_AM):
         _notes = [x for x in (_w.get('note'), _w.get('datum_notitie'), _w.get('c_notitie')) if x]
         if _notes: _r['note'] = ' '.join(_notes)
         _r['bronnen'] = [f"{b['naam']} {b.get('datum', '')}".strip() for b in _w.get('bronnen', [])]
-        if len(_r['bronnen']) < 2: _r['een_bron'] = True
+        # één bron: minder dan twee bronregels, of zo gemarkeerd in de brondata (een_bron/status), ook als
+        # er twee regels uit dezelfde krant zijn (aankondiging + verslag)
+        if len(_r['bronnen']) < 2 or _w.get('een_bron') or _w.get('status') == 'één bron': _r['een_bron'] = True
         _r.setdefault('src', {})
         _am.append(_r)
     if _am:

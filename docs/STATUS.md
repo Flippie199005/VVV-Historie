@@ -284,8 +284,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Drie correcties na de merge: **WSC–VVV 22-1-1939** "Sef Heger" → **S. Heger** (de NVC schrijft "S. Heger" en in het verslag
     "de oude Heger", invaller-kanthalf; dat is "Mondje", niet de jonge Sef); **Helmondia–VVV 29-1-1939** "Heger" viel in voor
     Schreurs (De Zuid-Willemsvaart) → in `genoemd`; **RFC Roermond 30-4-1939** de losse "Heger" uit `genoemd` gehaald (de enige
-    Heger in het verslag is Sef Heger, al in `spelers`). Kleine opmerking zonder actie: bij een deel van de duels staat de ruststand
-    (`ht`) zonder bron met `ruststand` in `velden`.
+    Heger in het verslag is Sef Heger, al in `spelers`). Bij 6 duels uit de PR en bij Willem I 7-5-1939 staat
+    nu `ruststand` in `velden` van de NVC (nagekeken in de OCR); bij WSC–VVV 22-1-1939 volgt de ruststand alleen uit het scoreverloop.
   - **Correctie beker 30-4-1939:** VVV–RFC Roermond 1-2 is een **thuisduel** aan De Kraal (NVC 1-5-1939), `h: 1`, `plaats` Venlo,
     stadion in `stadions.json`. Scoreverloop toegevoegd (0-1 52', 1-1 Tusveld 82', 1-2 83', minuten bij benadering). voetbalarchieven.nl
     zet het duel als uitduel; dat staat in de notitie. Status `bevestigd` (voetbalarchieven.nl + NVC).
@@ -920,16 +920,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
-- **C, `build_stats.py` → `lidwoord()` (15-12-2026):** de nieuwe prijs `"MGS-toernooi"` (finale 29-5-1939) geeft in de tijdlijn
-  "VVV wint **de** MGS-toernooi". Voorstel: ook "het" bij een prijs die op "toernooi" eindigt.
-- **C, spelers met alleen niet-officiële duels (aanvulling 15-12-2026):** ook de nieuwe Huskens en Gaal hebben geen blok in
-  `stats.json` → `spelers`.
-- **A, `een_bron` (aanvulling 15-12-2026):** ook VVV–Willem I (7-5-1939), VVV–Longa (20-5-1939) en VVV–Helmondia (29-5-1939) hebben in
-  de brondata `een_bron: true` met twee bronregels uit dezelfde krant, en krijgen op de site dus geen markering.
-- **D, `pipeline/test_claude.js` (15-12-2026):** twee vaste verwachtingen kloppen niet meer bij de aangevulde data (de data kloppen):
-  regel 72, Gijs Nass "5 duels (LVB-wisselschild, VOS-bokaal, oefenduel)": hij heeft nu ook niet-officiële duels tegen PSV,
-  Eindhoven, Rheden, Sittard (LVB-wisselschild), Longa en twee MGS-toernooiduels; regel 94, zoeken op "LVB wisselbeker": nu 6
-  (Sittard–VVV 11-9-1938 erbij). Resultaat nu 257/260 (de trainertest faalde al).
+- **Afgehandeld door B in opdracht van Dave (15-12-2026), buiten het eigen terrein:**
+  - **C, `build_stats.py`:** `lidwoord()` geeft nu ook "het" bij een prijs op "toernooi" (tijdlijn: "VVV wint het MGS-toernooi").
+    Spelers met alleen niet-officiële duels krijgen nu een blok in `stats.json` → `spelers` met `naam`, `eerste_wedstrijd`,
+    `carriere` (`overig`) en het nieuwe veld `alleen_niet_officieel: true`, zonder `betaald`/`amateur`/`totaal` (10 spelers, o.a.
+    Beb Bakhuys, Huskens, Gaal). `DATAMODEL.md` bijgewerkt. Daarmee is ook het oudere punt hieronder afgehandeld.
+  - **A, `build_data.py`:** het amateurblok zet `een_bron` nu ook als de brondata `een_bron: true` of status `één bron` hebben,
+    niet alleen bij minder dan twee bronregels (o.a. VVV–Sittard 30-1-1938, VOS-bokaal 1938, MGS-toernooi en Longa 1939; 290
+    amateurduels met markering). `DATAMODEL.md` bijgewerkt. De twee oudere `een_bron`-punten hieronder zijn daarmee afgehandeld.
+  - **D, `pipeline/test_claude.js`:** de twee vaste verwachtingen (Nass "overig apart", zoeken op "LVB wisselbeker") lezen het
+    aantal nu uit `stats.json`/`data.json`. Resultaat 259/260; alleen de al bestaande trainertest faalt nog.
 - **E / A, VVV – Southall 10-6-1946 (14-12-2026):** het duel staat nu in `amateur/wedstrijden.json` (status
   `uitslag ontbreekt`, dus nog niet in `data.json`). Zodra de uitslag erin staat: E kan de vijf foto's (b0560 e.v.,
   nu alleen gekoppeld aan seizoen 1945-1946) aan de wedstrijd `1946-06-10` koppelen en het punt uit "Duels die

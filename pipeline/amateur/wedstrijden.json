@@ -26901,7 +26901,8 @@
      "velden": [
       "uitslag",
       "opstelling",
-      "doelpunten"
+      "doelpunten",
+      "ruststand"
      ]
     },
     {
@@ -27175,7 +27176,8 @@
      "velden": [
       "uitslag",
       "opstelling",
-      "doelpunten"
+      "doelpunten",
+      "ruststand"
      ]
     }
    ],
@@ -27656,7 +27658,8 @@
      "delpher": "MMGAVL01:000025706:mpeg21:a0025",
      "velden": [
       "opstelling",
-      "doelpunten"
+      "doelpunten",
+      "ruststand"
      ]
     }
    ],
@@ -27754,7 +27757,8 @@
      "delpher": "MMGAVL01:000025711:mpeg21:a0074",
      "velden": [
       "opstelling",
-      "doelpunten"
+      "doelpunten",
+      "ruststand"
      ]
     }
    ],
@@ -28216,7 +28220,8 @@
      "velden": [
       "uitslag",
       "opstelling",
-      "doelpunten"
+      "doelpunten",
+      "ruststand"
      ]
     },
     {
@@ -28417,7 +28422,8 @@
      "delpher": "MMGAVL01:000033005:mpeg21:a0064",
      "velden": [
       "opstelling",
-      "doelpunten"
+      "doelpunten",
+      "ruststand"
      ]
     }
    ],
@@ -28595,7 +28601,8 @@
       "opstelling",
       "doelpunten",
       "scheidsrechter",
-      "speelplaats"
+      "speelplaats",
+      "ruststand"
      ]
     }
    ],

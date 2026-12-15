@@ -69,8 +69,8 @@ def ref(m, wid):
 
 
 def lidwoord(prijs):
-    """'het' bij een schild (het LVB-wisselschild), anders 'de' (de Zilveren Bal, de beker)."""
-    return 'het' if prijs.lower().endswith('schild') else 'de'
+    """'het' bij een schild of toernooi (het LVB-wisselschild, het MGS-toernooi), anders 'de' (de Zilveren Bal, de beker)."""
+    return 'het' if prijs.lower().endswith(('schild', 'toernooi')) else 'de'   # het MGS-toernooi
 
 
 # notitie die een verlenging noemt: het losse woord "verlenging" (niet na "geen"/"zonder") of het losse "n.v." (kleine letters, dus niet
@@ -258,6 +258,14 @@ def main():
             bron_blok = rec['betaald'] if tp.get('B') else rec['amateur']
             rec['totaal'] = {k: v for k, v in bron_blok.items() if k not in ('per_seizoen', 'per_tegenstander')}
         spelers[p['id']] = rec
+
+    # spelers die alleen in oefen-, toernooi- of niet-meegetelde duels staan: geen betaald/amateur/totaal,
+    # wel naam, eerste_wedstrijd en carriere (overig), gemarkeerd met alleen_niet_officieel (B, 15-12-2026)
+    for m in M:
+        if m['c'] in OFFICIEEL: continue
+        for l in m.get('lu') or []:
+            if P[l[0]]['id'] not in spelers:
+                spelers[P[l[0]]['id']] = {'naam': P[l[0]]['n'], 'alleen_niet_officieel': True}
 
     # ---------- eerste wedstrijd ooit (ook oefen- en toernooiduels; besluit Dave 10-12-2026) ----------
     # Het debuut blijft het eerste officiële duel (telt voor jubilea/records). Staat een speler eerder in de
