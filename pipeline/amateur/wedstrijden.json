@@ -23143,6 +23143,16 @@
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-04-24",
+     "rubriek": "V.V.V.—U.V.V.: aangekondigde opstelling",
+     "delpher": "MMGAVL01:000025775:mpeg21:a0063",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000025775:mpeg21:a0063",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
      "datum": "1937-04-26",
      "rubriek": "Vriendschappelijk: V.V.V.—U.V.V. 2—1",
      "delpher": "MMGAVL01:000025776:mpeg21:a0065",
@@ -23158,7 +23168,7 @@
     }
    ],
    "status": "bevestigd",
-   "note": "Vriendschappelijke wedstrijd aan De Kraal tegen U.V.V. uit Utrecht, een 2e klasser uit de westelijke afdeling.",
+   "note": "Vriendschappelijke wedstrijd aan De Kraal tegen U.V.V. uit Utrecht, een 2e klasser uit de westelijke afdeling. Aangekondigde opstelling VVV (NVC 24-4): Weber; Simons, Everaets; Grosveldt, v.d. Horst, W. van Beek; Jans, Bakhuijs, J. Heger, Bouten, Pannemans (Bakhuys en Everaerts voor het eerst bij VVV). Een foto uit het album van Gijs Nass noemt dit duel zijn debuut, maar de aangekondigde opstelling en het verslag (NVC 26-4) noemen hem niet; daarom staat hij niet in de opstelling.",
    "plaats": "Venlo"
   },
   {
@@ -23413,6 +23423,20 @@
     },
     {
      "naam": "Nieuwe Venlosche Courant",
+     "datum": "1937-08-16",
+     "rubriek": "V.V.V.—P.S.V. 1—1 (verslag: Hofstede voor rust, \"Nash\" na rust midvoor)",
+     "delpher": "MMGAVL01:000023439:mpeg21:a0058",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000023439:mpeg21:a0058",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling",
+      "wissel",
+      "doelpunten"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
      "datum": "1937-08-14",
      "rubriek": "voorbeschouwing V.V.V.—P.S.V. met opstelling",
      "delpher": "MMGAVL01:000023423:mpeg21:a0120"
@@ -23423,19 +23447,39 @@
     {
      "v": 1,
      "s": [
-      0,
+      1,
+      0
+     ],
+     "m": "74",
+     "p": "Pierre Bouten"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
       1
      ],
-     "p": "Pierre Bouten"
+     "m": "85",
+     "p": "PSV"
     }
    ],
-   "note": "Oefenduel aan De Kraal tegen het complete eerste elftal van PSV, in stromende regen, zonder Bakhuys. Ook huldigings- en afscheidswedstrijd van de oude linkshalf S. Heger. Keeper Weber hield PSV lang van scoren af; Bouten zette VVV na rust op voorsprong, PSV maakte gelijk. Aangekondigde opstelling VVV (NVC 14-8): Weber; Simons, Everaerdts; Grosfeldt, v.d. Horst, S. Heger; J. Heger, Bakhuys, Holthuyzen, Bouten, Pannemans (Bakhuys speelde niet).",
+   "note": "Oefenduel aan De Kraal tegen het complete eerste elftal van PSV, in stromende regen, zonder Bakhuys. Ook huldigings- en afscheidswedstrijd van de oude linkshalf S. Heger. Keeper Weber hield PSV lang van scoren af; Bouten zette VVV na rust op voorsprong, PSV maakte gelijk. Aangekondigde opstelling VVV (NVC 14-8): Weber; Simons, Everaerdts; Grosfeldt, v.d. Horst, S. Heger; J. Heger, Bakhuys, Holthuyzen, Bouten, Pannemans (Bakhuys speelde niet). Volgens de NVC van 16-8 speelde Hofstede voor rust middenvoor en \"Nash\" (Gijs Nass) na rust; de huldiging van S. Heger was voor het begin van de tweede helft. Bouten scoorde na bijna een half uur in de tweede helft, PSV maakte vijf minuten voor tijd gelijk.",
    "spelers": [
     "Weber",
+    "Simons",
+    "Everaerts",
     "S. Heger",
+    "Jan Hofstede",
     "Pierre Bouten"
    ],
-   "spelers_notitie": "Alleen de VVV-spelers die het verslag met zekerheid noemt (doelman Weber, afscheidnemer S. Heger en doelpuntenmaker Bouten); de aangekondigde opstelling staat in de notitie. De oudere linkshalf S. Heger (\"Mondje\", door de NVC ook \"M. Heger\" genoemd) is dezelfde als S. Heger uit 1926-27 (bevestigd door Dave, 11-12-2026). Doelman Weber is dezelfde als de doelman Weber uit 1935-36 en Bouten is Pierre (P.) Bouten (besluit Dave 14-12-2026)."
+   "spelers_notitie": "Alleen de VVV-spelers die de verslagen met zekerheid noemen (Limburger Koerier en NVC 16-8); de aangekondigde opstelling staat in de notitie. Hofstede (middenvoor voor rust) is Jan Hofstede; Gijs Nass (\"Nash\" in de NVC) nam na rust zijn plaats in. De oudere linkshalf S. Heger (\"Mondje\", door de NVC ook \"M. Heger\" genoemd) is dezelfde als S. Heger uit 1926-27 (bevestigd door Dave, 11-12-2026). Doelman Weber is dezelfde als de doelman Weber uit 1935-36 en Bouten is Pierre (P.) Bouten (besluit Dave 14-12-2026).",
+   "invallers": [
+    {
+     "naam": "Gijs Nass",
+     "voor": "Jan Hofstede",
+     "m": "46"
+    }
+   ]
   },
   {
    "seizoen": "1937-1938",
@@ -24792,8 +24836,11 @@
      "delpher": "MMGAVL01:000024579:mpeg21:a0015",
      "velden": [
       "uitslag",
-      "verslag"
-     ]
+      "verslag",
+      "opstelling",
+      "doelpunten"
+     ],
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000024579:mpeg21:a0015"
     },
     {
      "naam": "Limburger Koerier",
@@ -24808,7 +24855,13 @@
    ],
    "status": "bevestigd",
    "spelers": [
+    "Johan Niessen",
+    "v.d. Horst",
+    "Van Oyen",
     "Holthuysen",
+    "Jans",
+    "Gijs Nass",
+    "Sef Heger",
     "Pierre Bouten"
    ],
    "ev": [
@@ -24827,7 +24880,8 @@
       1,
       1
      ],
-     "m": "46"
+     "m": "46",
+     "p": "Sef Heger"
     },
     {
      "v": 1,
@@ -24853,12 +24907,12 @@
       3,
       2
      ],
-     "m": "70",
+     "m": "85",
      "p": "Eindhoven"
     }
    ],
-   "note": "Oefenduel aan De Kraal tegen de zuidelijke eersteklasser Eindhoven op een vrije competitiezondag. De 1-1 viel direct na rust uit een hoekschop; Holthuysen maakte daarna twee doelpunten. Minuten geschat.",
-   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+   "note": "Oefenduel aan De Kraal tegen de zuidelijke eersteklasser Eindhoven (met doelman Van Veggel) op een vrije competitiezondag. VVV miste Jan Heger en Schreurs; volgens de NVC waren Van Oyen en Nass \"behoorlijke plaatsvervangers\", verder speelde VVV in de bekende formatie. Eindhoven scoorde na 25 minuten. Kort na rust kopte Sef Heger uit een voorzet van Bouten de 1-1 in; Holthuysen maakte 2-1 en drie minuten later 3-1. Vijf minuten voor tijd 3-2. Minuten deels geschat.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag (NVC 29-11) met zekerheid noemt; de rest speelde \"in de bekende formatie\", opstelling dus onvolledig. Van Oyen en Gijs Nass waren invallers voor Jan Heger en Schreurs (in de basis)."
   },
   {
    "seizoen": "1937-1938",
@@ -24881,8 +24935,12 @@
      "delpher": "MMGAVL01:000024604:mpeg21:a0062",
      "velden": [
       "uitslag",
-      "verslag"
-     ]
+      "verslag",
+      "opstelling",
+      "wissel",
+      "scheidsrechter"
+     ],
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000024604:mpeg21:a0062"
     },
     {
      "naam": "Nieuwe Venlosche Courant",
@@ -24901,6 +24959,18 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1937-12-06",
+     "rubriek": "Meer productiviteit van Picus. Een verdiende 3—1-zege (verslag)",
+     "delpher": "MMKB27:017806056:mpeg21:a00116",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB27:017806056:mpeg21:a00116",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "wissel"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -24914,7 +24984,8 @@
     "Pierre Bouten",
     "Holthuysen",
     "Jan Heger",
-    "Sef Heger"
+    "Sef Heger",
+    "Van Oyen"
    ],
    "ev": [
     {
@@ -24954,8 +25025,8 @@
      "p": "Picus"
     }
    ],
-   "note": "Op een zwaar veld. Picus kwam na tien minuten voor door een fout van Niessen; Holthuysen maakte in dezelfde minuut gelijk. Volgens de Nieuwe Venlosche Courant verloor VVV ongelukkig. Na ongeveer een uur viel Jan Heger geblesseerd uit en kwam Jan Hofstede in het veld; minuut bij benadering.",
-   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd.",
+   "note": "Op een zwaar veld. Picus kwam na tien minuten voor door een fout van Niessen; Holthuysen maakte in dezelfde minuut gelijk. Volgens de Nieuwe Venlosche Courant verloor VVV ongelukkig. Na ongeveer een uur viel Jan Heger geblesseerd uit en kwam Jan Hofstede in het veld; minuut bij benadering. Wie Jan Heger verving, verschilt per bron: volgens het Eindhovensch Dagblad (6-12) werd de geblesseerde linksbinnen J. Heger vervangen door \"Nas\" (Gijs Nass), volgens de Nieuwe Venlosche Courant (7-12) door Jan Hofstede, die met Holthuysen van plaats wisselde en daarna nog een kans kreeg. De NVC (de Venlose krant) is gevolgd; Nass staat niet in de opstelling.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd. Van Oyen speelde volgens de NVC als invaller voor Schreurs linkshalf (in de basis).",
    "invallers": [
     {
      "naam": "Jan Hofstede",
@@ -25641,14 +25712,22 @@
      "delpher": "MMGAVL01:000015054:mpeg21:a0020",
      "velden": [
       "uitslag",
-      "verslag"
-     ]
+      "verslag",
+      "opstelling",
+      "wissel",
+      "doelpunten",
+      "ruststand"
+     ],
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000015054:mpeg21:a0020"
     }
    ],
    "status": "één bron",
    "een_bron": true,
    "spelers": [
-    "Jans"
+    "Johan Niessen",
+    "Holthuysen",
+    "Jans",
+    "Gijs Nass"
    ],
    "ev": [
     {
@@ -25657,6 +25736,7 @@
       0,
       1
      ],
+     "m": "20",
      "p": "Rheden"
     },
     {
@@ -25665,6 +25745,7 @@
       0,
       2
      ],
+     "m": "25",
      "p": "Rheden"
     },
     {
@@ -25681,18 +25762,28 @@
      "s": [
       2,
       2
-     ]
+     ],
+     "p": "Holthuysen"
     },
     {
      "v": 1,
      "s": [
       3,
       2
-     ]
+     ],
+     "p": "Jans",
+     "f": "pen"
     }
    ],
-   "note": "Oefenduel aan De Kraal voor matige belangstelling tegen het Oostelijke Rheden. VVV kwam 0-2 achter, Jans verkleinde voor rust; na rust boog VVV de achterstand om in een 3-2 zege.",
-   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd."
+   "note": "Oefenduel aan De Kraal voor matige belangstelling tegen het Oostelijke Rheden. Na ongeveer 20 en 25 minuten scoorde de linksbinnen van Rheden (0-2), Jans verkleinde voor rust. Begin tweede helft raakte Gijs Nass geblesseerd; Sef Heger viel voor hem in. Holthuysen maakte 2-2, Jans benutte de strafschop na hands (3-2). Minuten bij benadering.",
+   "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling onvolledig. Gijs Nass begon in de basis en werd begin tweede helft geblesseerd vervangen door Sef Heger (minuut bij benadering).",
+   "invallers": [
+    {
+     "naam": "Sef Heger",
+     "voor": "Gijs Nass",
+     "m": "47"
+    }
+   ]
   },
   {
    "seizoen": "1937-1938",
@@ -26718,6 +26809,78 @@
    "soort": "toernooi",
    "toernooi": "LVB-wisselschild",
    "prijs": "LVB-wisselschild"
+  },
+  {
+   "seizoen": "1938-1939",
+   "d": "1938-08-21",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Sittard",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-08-20",
+     "rubriek": "V.V.V. 1—Sittard 1: aankondiging met opstelling (morgen aan de Kraal, 3 uur)",
+     "delpher": "MMGAVL01:000022910:mpeg21:a0024",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000022910:mpeg21:a0024",
+     "velden": [
+      "aankondiging",
+      "opstelling",
+      "speelplaats"
+     ]
+    }
+   ],
+   "status": "uitslag ontbreekt",
+   "spelers": [
+    "Johan Niessen",
+    "Simons",
+    "Everaerts",
+    "Grosveld",
+    "v.d. Horst",
+    "Schreurs",
+    "Pierre Bouten",
+    "Jans",
+    "Gijs Nass",
+    "Holthuysen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Heger (linksbinnen in de aangekondigde opstelling; voornaam niet genoemd)"
+    ]
+   },
+   "spelers_notitie": "Alleen aangekondigd (NVC 20-8): Niessen; Simons, Everaerts; Grosveld, v.d. Horst, Schreurs; Bouten, Jans, Nass, Heger, Holthuysen. Of VVV zo gespeeld heeft, is niet bekend.",
+   "note": "Eerste oefenwedstrijd van het seizoen, aan De Kraal om 3 uur, tegen de zuidelijke 2e klasser Sittard. VVV speelde volgens de aankondiging met het ongewijzigde elftal dat het VOS-toernooi en het LVB-wisselschild had gewonnen. Vooraf speelde een veteranenelftal van VVV tegen dat van Preussen Duisburg. Uitslag en verslag nog niet gevonden."
+  },
+  {
+   "seizoen": "1938-1939",
+   "d": "1938-09-11",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Sittard",
+   "gf": 0,
+   "ga": 3,
+   "plaats": "Sittard",
+   "competitie": "LVB-wisselschild",
+   "soort": "toernooi",
+   "toernooi": "LVB-wisselschild",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-09-12",
+     "rubriek": "Om het wisselschild: Sittard—V.V.V. 3—0 (uitslag)",
+     "delpher": "MMGAVL01:000025227:mpeg21:a0068",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000025227:mpeg21:a0068",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Om het wisselschild van de Limburgse Voetbalbond, dat VVV in juni 1938 had gewonnen. Alleen de uitslag is bekend (NVC 12-9); ronde, opstelling en verslag niet gevonden."
   },
   {
    "seizoen": "1938-1939",
@@ -27908,14 +28071,14 @@
     "Everaerts",
     "Van Oyen",
     "v.d. Horst",
-    "Sef Heger",
+    "S. Heger",
     "Pierre Bouten",
     "Gijs Nass",
     "Tusveld",
     "Jans",
     "Holthuysen"
    ],
-   "spelers_notitie": "Volledige opstelling volgens het krantenverslag.",
+   "spelers_notitie": "Volledige opstelling volgens het krantenverslag. De NVC noemt in de opstelling \"S. Heger\" en in het verslag \"de oude Heger\", die als invaller op een kanthalfplaats speelde (Van Oyen verving Grosveld): dat is de oudere S./\"Mondje\" Heger, niet de jonge voorhoedespeler Sef Heger.",
    "ht": "0-3",
    "ev": [
     {
@@ -28027,7 +28190,12 @@
     "Jans",
     "Holthuysen"
    ],
-   "spelers_notitie": "Volledige opstelling volgens het krantenverslag."
+   "spelers_notitie": "Volledige opstelling volgens het krantenverslag. Volgens De Zuid-Willemsvaart werd Schreurs nog door \"Heger\" vervangen (voornaam niet genoemd, staat in genoemd).",
+   "genoemd": {
+    "VVV": [
+     "Heger (viel in voor Schreurs; voornaam niet genoemd)"
+    ]
+   }
   },
   {
    "seizoen": "1938-1939",
@@ -28317,7 +28485,7 @@
    "competitie": "KNVB-beker",
    "tp": "A",
    "c": "B",
-   "h": 0,
+   "h": 1,
    "o": "RFC Roermond",
    "d": "1939-04-30",
    "gf": 1,
@@ -28325,19 +28493,27 @@
    "bronnen": [
     {
      "naam": "voetbalarchieven.nl – KNVB-beker 1938-1939",
-     "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1938-1939/"
+     "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1938-1939/",
+     "velden": [
+      "uitslag"
+     ]
     },
     {
      "naam": "Nieuwe Venlosche Courant",
      "datum": "1939-05-01",
-     "rubriek": "Verslag: Nass kopt net over de lat",
+     "rubriek": "K.N.V.B.-beker: V.V.V.—Roermond 1—2 (verslag, \"aan de Kraal\")",
      "delpher": "MMGAVL01:000033046:mpeg21:a0044",
      "velden": [
-      "opstelling"
-     ]
+      "opstelling",
+      "uitslag",
+      "speelplaats",
+      "doelpunten",
+      "verslag"
+     ],
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033046:mpeg21:a0044"
     }
    ],
-   "status": "één bron",
+   "status": "bevestigd",
    "spelers": [
     "Johan Niessen",
     "Van Leersum",
@@ -28347,11 +28523,333 @@
     "Gijs Nass"
    ],
    "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling onvolledig.",
-   "genoemd": {
-    "VVV": [
-     "Heger (binnenspeler; voornaam niet genoemd)"
-    ]
-   }
+   "plaats": "Venlo",
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "52",
+     "p": "RFC Roermond"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "m": "82",
+     "p": "Tusveld"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ],
+     "m": "83",
+     "p": "RFC Roermond"
+    }
+   ],
+   "note": "KNVB-beker aan De Kraal (Nieuwe Venlosche Courant 1-5-1939: \"gisteren aan de Kraal\"; in de uitslagen \"V.V.V.—Roermond 1—2\"). voetbalarchieven.nl zet het duel als RFC Roermond–VVV (uit); de NVC is gevolgd. Roermond nam zeven minuten na rust de leiding, Tusveld maakte acht minuten voor tijd gelijk, direct daarna scoorde Roermond uit een vrije trap de 1-2. Sef Heger speelde in de voorhoede op de plaats van Jans, Van Leersum linksback. Minuten bij benadering."
+  },
+  {
+   "seizoen": "1938-1939",
+   "d": "1939-05-07",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Willem I",
+   "gf": 6,
+   "ga": 0,
+   "ht": "2-0",
+   "plaats": "Venlo",
+   "rd": "eerste ronde",
+   "rf": "Polak",
+   "competitie": "MGS-toernooi",
+   "soort": "toernooi",
+   "toernooi": "MGS-toernooi",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-05-01",
+     "rubriek": "M.G.S. Venlo viert haar tweede lustrum met een voetbaltoernooi (programma, terrein aan den Casinoweg)",
+     "delpher": "MMGAVL01:000033046:mpeg21:a0044",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033046:mpeg21:a0044",
+     "velden": [
+      "programma",
+      "speelplaats"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-05-08",
+     "rubriek": "M.G.S.-tournooi: V.V.V.—Willem I 6—0 (verslag met opstellingen)",
+     "delpher": "MMGAVL01:000033052:mpeg21:a0045",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033052:mpeg21:a0045",
+     "velden": [
+      "uitslag",
+      "verslag",
+      "opstelling",
+      "doelpunten",
+      "scheidsrechter",
+      "speelplaats"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "Johan Niessen",
+    "Schreurs",
+    "Simons",
+    "Huskens",
+    "v.d. Horst",
+    "Grosveld",
+    "Holthuysen",
+    "Jans",
+    "Tusveld",
+    "Gijs Nass",
+    "Pierre Bouten"
+   ],
+   "ev": [
+    {
+     "v": 1,
+     "s": [
+      1,
+      0
+     ],
+     "m": "15",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      0
+     ],
+     "m": "43",
+     "p": "Pierre Bouten"
+    },
+    {
+     "v": 1,
+     "s": [
+      3,
+      0
+     ],
+     "m": "65",
+     "p": "Jans"
+    },
+    {
+     "v": 1,
+     "s": [
+      4,
+      0
+     ],
+     "p": "Holthuysen"
+    },
+    {
+     "v": 1,
+     "s": [
+      5,
+      0
+     ],
+     "p": "Tusveld"
+    },
+    {
+     "v": 1,
+     "s": [
+      6,
+      0
+     ],
+     "p": "Pierre Bouten"
+    }
+   ],
+   "spelers_notitie": "Volledige opstelling volgens het krantenverslag. Huskens (in het verslag ook \"Huskes\") was invaller in de middenlinie.",
+   "note": "Eerste ronde van het toernooi bij het tweede lustrum van MGS, op het MGS-terrein aan de Casinoweg, tegen de zuidelijke 2e klasser Willem I uit Maastricht. Nass kopte na ongeveer een kwartier de 1-0 in, Bouten maakte kort voor rust 2-0. Na rust: Jans (na 20 minuten) 3-0, Holthuysen uit een hoekschop 4-0, daarna Tusveld en Bouten. Minuten bij benadering."
+  },
+  {
+   "seizoen": "1938-1939",
+   "d": "1939-05-20",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Longa",
+   "gf": 4,
+   "ga": 6,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-05-20",
+     "rubriek": "V.V.V.—Longa: opstellingen (hedenmiddag om 6 uur aan de Kraal)",
+     "delpher": "MMGAVL01:000033081:mpeg21:a0062",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033081:mpeg21:a0062",
+     "velden": [
+      "aankondiging",
+      "opstelling",
+      "speelplaats"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-05-22",
+     "rubriek": "Vriendschappelijk: V.V.V.—Longa 4—6 (uitslag)",
+     "delpher": "MMGAVL01:000033082:mpeg21:a0060",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033082:mpeg21:a0060",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "Johan Niessen",
+    "Simons",
+    "Gaal",
+    "Grosveld",
+    "v.d. Horst",
+    "Schreurs",
+    "Pierre Bouten",
+    "Gijs Nass",
+    "Tusveld",
+    "Jans",
+    "Holthuysen"
+   ],
+   "spelers_notitie": "Aangekondigde opstelling (NVC 20-5), geen verslag gevonden; of VVV zo gespeeld heeft, is niet bekend.",
+   "note": "Oefenduel op zaterdag om 6 uur aan De Kraal tegen de Tilburgse eersteklasser Longa, met de oud-internationals Pelikaan en v.d. Hoven. Alleen de uitslag is bekend (NVC 22-5)."
+  },
+  {
+   "seizoen": "1938-1939",
+   "d": "1939-05-29",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Helmondia",
+   "gf": 2,
+   "ga": 1,
+   "ht": "0-0",
+   "plaats": "Venlo",
+   "rd": "finale",
+   "competitie": "MGS-toernooi",
+   "soort": "toernooi",
+   "toernooi": "MGS-toernooi",
+   "prijs": "MGS-toernooi",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-05-30",
+     "rubriek": "Het M.G.S.-tournooi: V.V.V.—Helmondia 2—1 (verslag finale; kop: \"V.V.V.—Helmond\")",
+     "delpher": "MMGAVL01:000033091:mpeg21:a0022",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033091:mpeg21:a0022",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "verslag",
+      "opstelling",
+      "doelpunten",
+      "speelplaats"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-05-22",
+     "rubriek": "M.G.S.-tournooi: Helmondia—Philips 2—1 (halve finale)",
+     "delpher": "MMGAVL01:000033082:mpeg21:a0060",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033082:mpeg21:a0060",
+     "velden": [
+      "tegenstander"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "spelers": [
+    "Johan Niessen",
+    "Idink",
+    "Simons",
+    "Schreurs",
+    "v.d. Horst",
+    "Grosveld",
+    "Holthuysen",
+    "Jans",
+    "Tusveld",
+    "Gijs Nass",
+    "Pierre Bouten"
+   ],
+   "ev": [
+    {
+     "v": 0,
+     "s": [
+      0,
+      1
+     ],
+     "m": "60",
+     "p": "middenvoor Helmondia"
+    },
+    {
+     "v": 1,
+     "s": [
+      1,
+      1
+     ],
+     "m": "75",
+     "p": "Gijs Nass"
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      1
+     ],
+     "m": "80",
+     "p": "Gijs Nass"
+    }
+   ],
+   "spelers_notitie": "Volledige opstelling volgens het krantenverslag. Idink was invaller in de achterhoede.",
+   "note": "Finale van het MGS-toernooi op Pinkstermaandag; zoals aangekondigd gespeeld aan De Kraal, niet op het MGS-terrein. Helmondia had in de halve finale PSV (\"Philips\") met 2-1 verslagen. VVV was veel sterker, maar Helmondia-doelman Van de Reek hield de 0-0 tot de rust vast. Na rust scoorde de Helmondia-midvoor uit een snelle uitval; Nass maakte gelijk en kort daarna met een hoog schot 2-1. VVV won het toernooi. De kop van het verslag zegt \"V.V.V.—Helmond\", de tekst steeds Helmondia. Minuten bij benadering."
+  },
+  {
+   "seizoen": "1939-1940",
+   "d": "1939-07-22",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Combinatie VOS/Tegelen",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-07-22",
+     "rubriek": "V.O.S.-Tegelen combinatie contra V.V.V.: aankondiging met opstellingen (Oude Wielerbaan, 7 uur)",
+     "delpher": "MMGAVL01:000026566:mpeg21:a0078",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000026566:mpeg21:a0078",
+     "velden": [
+      "aankondiging",
+      "opstelling",
+      "speelplaats"
+     ]
+    }
+   ],
+   "status": "uitslag ontbreekt",
+   "spelers": [
+    "Johan Niessen",
+    "Simons",
+    "Schreurs",
+    "Van Leersum",
+    "v.d. Horst",
+    "Huskens",
+    "Pierre Bouten",
+    "Gijs Nass",
+    "Tusveld",
+    "Jan Hofstede",
+    "Holthuysen"
+   ],
+   "spelers_notitie": "Alleen aangekondigd (NVC 22-7); of VVV zo gespeeld heeft, is niet bekend. \"Huskes\" in de krant is Huskens; Hofstede is Jan Hofstede.",
+   "note": "Oefenduel op zaterdagavond om 7 uur aan de Oude Wielerbaan (terrein van VOS) tegen een combinatie van VOS en Tegelen; de opbrengst was voor VOS. De krant zet de combinatie voorop (\"V.O.S.-Tegelen combinatie contra V.V.V.\"), daarom als uitduel. Voorbereiding op 1939-40. Uitslag nog niet gevonden."
   },
   {
    "seizoen": "1939-1940",

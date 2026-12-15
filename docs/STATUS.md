@@ -278,6 +278,40 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Amateurduels in `pipeline/amateur/wedstrijden.json`, aangevuld met voetbalarchieven.nl
   (eindstanden 1911-12 t/m 1953-54). De 9 KNVB-duels van najaar 1954 als amateurduel.
 
+- Blok Gijs Nass 1937-38 en 1938-39 (15-12-2026), bron Nieuwe Venlosche Courant (NVC) via Delpher:
+  - **PR #3 (1938-39) gecontroleerd en gemerged.** Geen botsing met eerdere wijzigingen (main had `amateur/` sinds de basis van
+    de PR niet aangeraakt). Nagekeken tegen de OCR: Nass 17 officiële duels, 16 doelpunten (5 tegen Hero 18-9-1938) klopt.
+    Drie correcties na de merge: **WSC–VVV 22-1-1939** "Sef Heger" → **S. Heger** (de NVC schrijft "S. Heger" en in het verslag
+    "de oude Heger", invaller-kanthalf; dat is "Mondje", niet de jonge Sef); **Helmondia–VVV 29-1-1939** "Heger" viel in voor
+    Schreurs (De Zuid-Willemsvaart) → in `genoemd`; **RFC Roermond 30-4-1939** de losse "Heger" uit `genoemd` gehaald (de enige
+    Heger in het verslag is Sef Heger, al in `spelers`). Kleine opmerking zonder actie: bij een deel van de duels staat de ruststand
+    (`ht`) zonder bron met `ruststand` in `velden`.
+  - **Correctie beker 30-4-1939:** VVV–RFC Roermond 1-2 is een **thuisduel** aan De Kraal (NVC 1-5-1939), `h: 1`, `plaats` Venlo,
+    stadion in `stadions.json`. Scoreverloop toegevoegd (0-1 52', 1-1 Tusveld 82', 1-2 83', minuten bij benadering). voetbalarchieven.nl
+    zet het duel als uitduel; dat staat in de notitie. Status `bevestigd` (voetbalarchieven.nl + NVC).
+  - **Nass in 1937-38:** VVV–PSV 15-8-1937: opstelling aangevuld uit het verslag (NVC 16-8: Simons, Everaerts, Jan Hofstede) en
+    `invallers` Gijs Nass voor Jan Hofstede (46'); scoreverloop met PSV-gelijkmaker. VVV–Eindhoven 28-11-1937: Gijs Nass en Van Oyen
+    (vervangers van Jan Heger en Schreurs), plus Niessen, Van der Horst, Jans, Sef Heger (maker van de 1-1); 3-2 viel in de 85e
+    minuut. VVV–Rheden 27-3-1938: Nass in de basis, `invallers` Sef Heger voor Gijs Nass (47', bij benadering); makers 2-2 Holthuysen
+    en 3-2 Jans (strafschop). Picus–VVV 5-12-1937: Nass **niet** in de opstelling; beide lezingen in de notitie (Eindhovensch Dagblad:
+    "Nas" verving J. Heger; NVC: Jan Hofstede), ED als bron toegevoegd. Uit hetzelfde NVC-verslag ook Van Oyen (invaller-linkshalf voor
+    Schreurs) in `spelers`. VVV–UVV 25-4-1937: Nass niet in de opstelling; de albumfoto, de aangekondigde opstelling (NVC 24-4, als
+    bron toegevoegd) en het verslag staan in de notitie.
+  - **Zes nieuwe duels:** VVV–Sittard 21-8-1938 (oefenduel De Kraal, alleen aangekondigde opstelling, "Heger" in `genoemd`; status
+    `uitslag ontbreekt`); Sittard–VVV 3-0 11-9-1938 (LVB-wisselschild, `soort: "toernooi"`, alleen de uitslag); **MGS-toernooi**
+    (tweede lustrum MGS): VVV–Willem I 6-0 7-5-1939 (eerste ronde, op het MGS-terrein aan de Casinoweg, scheidsrechter Polak, volledige
+    opstelling, scoreverloop Nass, Bouten 2, Jans, Holthuysen, Tusveld) en de finale VVV–Helmondia 2-1 29-5-1939 (Pinkstermaandag, aan
+    De Kraal, rust 0-0, beide VVV-doelpunten van Nass, `prijs: "MGS-toernooi"`, staat in de erelijst); VVV–Longa 4-6 20-5-1939
+    (zaterdag 18 uur, De Kraal, aangekondigde opstelling); combinatie VOS/Tegelen–VVV 22-7-1939 (Oude Wielerbaan, aangekondigde
+    opstelling, `uitslag ontbreekt`). Het duel van 22-7-1939 staat bij **seizoen 1939-1940** (juli = voorbereiding, zoals Theole
+    4-7-1937) en als **uitduel**, omdat de krant de combinatie voorop zet en op het VOS-terrein speelde.
+  - `stadions.json`: nieuw terrein `terrein-mgs-casinoweg`; `wedstrijden` 1939-04-30 en 1939-05-29 (De Kraal) en 1939-05-07 (MGS-terrein).
+  - Nieuwe personen (door de bouw in `personen_ids.tsv`): **Huskens** (ook "Huskes") en **Gaal**. Gaal is niet gekoppeld aan Hay Gaal
+    (geb. 1947). Hofstede is Jan Hofstede, Idink de bestaande Idink.
+  - Gijs Nass nu: amateur 24 officiële duels (17 in 1938-39), 17 doelpunten; debuut VVV–Hero 18-9-1938, eerste wedstrijd 27-6-1937.
+    Lokaal gebouwd: `check.py` 0 fouten; per speler `totaal` = `betaald` + `amateur` (762 spelers, geen afwijkingen); `node test.js`
+    zonder fouten; `test_claude.js` 257/260 (twee vaste verwachtingen van D, zie *Klaar voor andere chat*; de trainertest faalde al).
+
 - Blok VVV – Southall, 10-6-1946 (14-12-2026):
   - **Klaargezet, nog niet op de site.** Het duel staat in `amateur/wedstrijden.json` met status `uitslag ontbreekt`
     (oefenduel `V`, thuis, Pinkstermaandag, stadion De Kraal, `een_bron: true`). Bron: Gemeentearchief Venlo,
@@ -547,6 +581,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
       (dezelfde twee vaste verwachtingen als hierboven).
 
 **Openstaand**
+- Blok Gijs Nass 1937-39 (15-12-2026, voor Dave):
+  - **S. Heger en Sef Heger samenvoegen? (besluit Dave).** In `personen_ids.tsv` zijn het twee personen (`s-heger`, `sef-heger`);
+    in de opdracht stond dat het waarschijnlijk dezelfde speler is. **Niet samengevoegd.** De bronnen wijzen op twee spelers: ze
+    staan samen in de opstelling van ESV–VVV 17-10-1937 en VVV–Wilhelmina 7-11-1937 (zie *Drie Hegers* hieronder, bevestigd
+    11-12-2026), de NVC noemt Sef "de jongste Heger" (Picus–VVV 5-12-1937), en bij WSC–VVV 22-1-1939 is "S. Heger" volgens het
+    verslag "de oude Heger". De regel "S. Heger wordt Sef Heger" is daarom bij 22-1-1939 niet toegepast.
+  - **Nog niet gevonden:** de uitslagen van VVV–Sittard 21-8-1938 en VOS/Tegelen–VVV 22-7-1939 (Delpher 21–24-8-1938 en 22–26-7-1939
+    opnieuw doorzocht, niets), en de opstellingen van VVV–SCH 6-5-1937, Theole–VVV 4-7-1937, VVV–MGS 5-9-1937 en Staatsmijn Emma
+    19-6-1938. Een knipsel of de boeken kunnen dit aanvullen.
+  - **Kleine twijfels:** de ronde van Sittard–VVV 11-9-1938 (LVB-wisselschild) is niet bekend. Gaal (Longa 20-5-1939, en in die maand
+    in VVV 2) en Huskens hebben geen voornaam.
 - Blok ontbrekende duels 1937-38 (vragen aan Dave; knipsels en boeken kunnen dit beslechten):
   - **Datum PSV–VVV:** opgegeven als 22-8-1937. Het Eindhovensch Dagblad (23-8) schrijft "Zaterdagnamiddag", De Telegraaf
     (zondag 22-8) schrijft "gisteravond", en Holthuysen speelde op zondag 22-8 met het Limburgse elftal tegen Feyenoord. Daarom
@@ -875,6 +920,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **C, `build_stats.py` → `lidwoord()` (15-12-2026):** de nieuwe prijs `"MGS-toernooi"` (finale 29-5-1939) geeft in de tijdlijn
+  "VVV wint **de** MGS-toernooi". Voorstel: ook "het" bij een prijs die op "toernooi" eindigt.
+- **C, spelers met alleen niet-officiële duels (aanvulling 15-12-2026):** ook de nieuwe Huskens en Gaal hebben geen blok in
+  `stats.json` → `spelers`.
+- **A, `een_bron` (aanvulling 15-12-2026):** ook VVV–Willem I (7-5-1939), VVV–Longa (20-5-1939) en VVV–Helmondia (29-5-1939) hebben in
+  de brondata `een_bron: true` met twee bronregels uit dezelfde krant, en krijgen op de site dus geen markering.
+- **D, `pipeline/test_claude.js` (15-12-2026):** twee vaste verwachtingen kloppen niet meer bij de aangevulde data (de data kloppen):
+  regel 72, Gijs Nass "5 duels (LVB-wisselschild, VOS-bokaal, oefenduel)": hij heeft nu ook niet-officiële duels tegen PSV,
+  Eindhoven, Rheden, Sittard (LVB-wisselschild), Longa en twee MGS-toernooiduels; regel 94, zoeken op "LVB wisselbeker": nu 6
+  (Sittard–VVV 11-9-1938 erbij). Resultaat nu 257/260 (de trainertest faalde al).
 - **E / A, VVV – Southall 10-6-1946 (14-12-2026):** het duel staat nu in `amateur/wedstrijden.json` (status
   `uitslag ontbreekt`, dus nog niet in `data.json`). Zodra de uitslag erin staat: E kan de vijf foto's (b0560 e.v.,
   nu alleen gekoppeld aan seizoen 1945-1946) aan de wedstrijd `1946-06-10` koppelen en het punt uit "Duels die

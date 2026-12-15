@@ -153,6 +153,15 @@
         "Limburger Koerier 1938-05-30"
       ],
       "notitie": "Speelveld van VOS (Venlo) in 1938; hier speelde VVV de finale om de VOS-bokaal."
+    },
+    "terrein-mgs-casinoweg": {
+      "naam": "Terrein van MGS (Casinoweg)",
+      "plaats": "Venlo",
+      "bronnen": [
+        "Nieuwe Venlosche Courant 1939-05-01",
+        "Nieuwe Venlosche Courant 1939-05-08"
+      ],
+      "notitie": "Speelveld van MGS (Venlo) aan de Casinoweg in 1939; hier speelde VVV de eerste ronde van het MGS-toernooi bij het tweede lustrum van MGS."
     }
   },
   "thuisstadions": {
@@ -198,6 +207,22 @@
       "neutraal": true,
       "bron": "Limburger Koerier 1938-05-30",
       "notitie": "Finale om de VOS-bokaal op het terrein van VOS."
+    },
+    "1939-04-30": {
+      "st": "de-kraal",
+      "bron": "Nieuwe Venlosche Courant 1939-05-01",
+      "notitie": "KNVB-beker tegen RFC Roermond 'gisteren aan de Kraal'; voetbalarchieven.nl zet het duel als uitduel."
+    },
+    "1939-05-07": {
+      "st": "terrein-mgs-casinoweg",
+      "neutraal": true,
+      "bron": "Nieuwe Venlosche Courant 1939-05-08",
+      "notitie": "Eerste ronde van het MGS-toernooi op het terrein van MGS."
+    },
+    "1939-05-29": {
+      "st": "de-kraal",
+      "bron": "Nieuwe Venlosche Courant 1939-05-30",
+      "notitie": "Finale van het MGS-toernooi, zoals aangekondigd aan De Kraal en niet op het MGS-terrein."
     },
     "1987-06-10": {
       "st": "kaalheide",
