@@ -146,9 +146,10 @@ def kern(achternaam):
 
 
 def naam_delen(n):
-    w = norm(n).split()
-    if len(w) == 1: return '', w[0]
-    return w[0], kern(' '.join(w[1:]))
+    """(voornaam, achternaam-kern); een dubbele voornaam met streepje (Dirk-Jan, Jay-Roy) blijft één voornaam."""
+    w = (n or '').split()
+    if len(w) == 1: return '', kern(w[0])
+    return norm(w[0]).replace(' ', ''), kern(' '.join(w[1:]))
 
 
 def iso(d):

@@ -67,8 +67,12 @@ def main():
             te_doen += 1; continue          # nog niet beschreven: niet controleren, niet publiceren
         if st == 'wacht_op_rechten': wacht += 1
         else: publiek.append(b)
+        # namen van gekoppelde personen tellen niet (speler Dave Joosten is geen persoonlijke naam)
+        eigen = [personen[k['id']] for k in b.get('koppelingen', []) if k.get('type') == 'persoon' and k.get('id') in personen]
         for veld in ('bron', 'bijschrift'):
-            if PRIVENAAM.search(b.get(veld) or ''): errors.append(f'{bid}: persoonlijke naam in {veld} (zie AFSPRAKEN, Bronvermelding)')
+            tekst = b.get(veld) or ''
+            for n in eigen: tekst = tekst.replace(n, '')
+            if PRIVENAAM.search(tekst): errors.append(f'{bid}: persoonlijke naam in {veld} (zie AFSPRAKEN, Bronvermelding)')
         r2 = b.get('opslag') == 'r2'
         if r2 and not r2_url: errors.append(f'{bid}: staat op R2 maar web_basis_url in opslag.json is leeg')
         if b.get('soort') not in SOORTEN: errors.append(f"{bid}: onbekende soort {b.get('soort')}")
