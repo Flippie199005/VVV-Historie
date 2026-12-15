@@ -20139,6 +20139,10 @@
     {
      "type": "club",
      "id": "VVV-Venlo"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1908-05-31"
     }
    ],
    "datum": "1908-05-31",
@@ -20738,7 +20742,7 @@
    "koppelingen": [
     {
      "type": "seizoen",
-     "id": "1953-1954"
+     "id": "1954-1955"
     }
    ],
    "datum": "1954",
@@ -37530,6 +37534,10 @@
     {
      "type": "seizoen",
      "id": "1928-1929"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1928-09-30"
     }
    ],
    "aanlevering": {
@@ -37567,6 +37575,10 @@
     {
      "type": "seizoen",
      "id": "1928-1929"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1928-10-14"
     }
    ],
    "aanlevering": {
@@ -37641,6 +37653,10 @@
     {
      "type": "seizoen",
      "id": "1933-1934"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1933-11-19"
     }
    ],
    "aanlevering": {
@@ -37678,6 +37694,10 @@
     {
      "type": "seizoen",
      "id": "1933-1934"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1934-01-07"
     }
    ],
    "aanlevering": {
@@ -37715,6 +37735,10 @@
     {
      "type": "seizoen",
      "id": "1933-1934"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1934-03-18"
     }
    ],
    "aanlevering": {
@@ -37752,6 +37776,10 @@
     {
      "type": "seizoen",
      "id": "1934-1935"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1935-01-27"
     }
    ],
    "aanlevering": {
@@ -37789,6 +37817,10 @@
     {
      "type": "seizoen",
      "id": "1934-1935"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1935-02-24"
     }
    ],
    "aanlevering": {
@@ -37826,6 +37858,10 @@
     {
      "type": "seizoen",
      "id": "1935-1936"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1936-03-22"
     }
    ],
    "aanlevering": {
@@ -37863,6 +37899,10 @@
     {
      "type": "seizoen",
      "id": "1935-1936"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1936-04-05"
     }
    ],
    "aanlevering": {
@@ -38544,6 +38584,10 @@
     {
      "type": "seizoen",
      "id": "1937-1938"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1938-05-29"
     }
    ],
    "aanlevering": {
@@ -38667,6 +38711,10 @@
     {
      "type": "seizoen",
      "id": "1937-1938"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1937-09-05"
     }
    ],
    "aanlevering": {
@@ -38704,6 +38752,10 @@
     {
      "type": "seizoen",
      "id": "1937-1938"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1937-09-12"
     }
    ],
    "aanlevering": {
@@ -38905,6 +38957,10 @@
     {
      "type": "seizoen",
      "id": "1938-1939"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1938-09-18"
     }
    ],
    "aanlevering": {
@@ -38950,6 +39006,10 @@
     {
      "type": "persoon",
      "id": "johan-niessen"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1938-10-02"
     }
    ],
    "aanlevering": {
@@ -38987,6 +39047,10 @@
     {
      "type": "seizoen",
      "id": "1938-1939"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1938-11-13"
     }
    ],
    "aanlevering": {
@@ -39024,6 +39088,10 @@
     {
      "type": "seizoen",
      "id": "1938-1939"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1938-11-20"
     }
    ],
    "aanlevering": {
@@ -39061,6 +39129,10 @@
     {
      "type": "seizoen",
      "id": "1938-1939"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1938-12-11"
     }
    ],
    "aanlevering": {
@@ -39102,6 +39174,10 @@
     {
      "type": "persoon",
      "id": "johan-niessen"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1940-03-10"
     }
    ],
    "aanlevering": {
@@ -39143,6 +39219,10 @@
     {
      "type": "persoon",
      "id": "sef-heger"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1940-03-31"
     }
    ],
    "aanlevering": {
@@ -44908,6 +44988,10 @@
     {
      "type": "persoon",
      "id": "frans-swinkels"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1956-11-18"
     }
    ],
    "aanlevering": {
