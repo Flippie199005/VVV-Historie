@@ -1424,6 +1424,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   een bestaand record (origineel + web + thumb op R2; ID, bijschrift en koppelingen blijven; oud bestand in `vervangen`). Getest
   met een nagebootste R2 (moto): 3 vervangen, een gewone foto ernaast normaal verwerkt, een onbekende ID gemeld en in de inbox
   gelaten. Pakket `vervang-selectiefotos-2026-12-15.zip` (bijgesneden tot de posterrand) staat bij Dave.
+- **Alle scans van 15-12-2026 komen uit Voetbal International** (besluit Dave 15-12-2026): beide pakketten opnieuw gemaakt;
+  alle 28 beschreven scans hebben nu bron en toestemming Voetbal International en komen direct gepubliceerd binnen
+  (`Status: gecontroleerd`), ook de artikelen, portretposters, de elftalfoto 1970-71 en de voetbalplaatjes. De 4 scans zonder
+  namen komen binnen als `te_beschrijven` (bron VI). Getest (moto): 32 nieuw, 4 vervangen, 28 gepubliceerd, 0 fouten.
 - **Tweede en derde scan-pdf** (15-12-2026, 11 + 18 pagina's): nieuw pakket `scans-vi-2026-12-15-deel2.zip` (bij Dave) met
   - 6 stukken van VI, direct gepubliceerd: elftalposters 2007-08 (Orange Pictures) en 2009-10 (Pro Shots), de spelersposters
     Stevan Kurcinak en PSV – FC VVV met Mikan Jovanovic (Piet van der Klooster), het VI-artikel "Piepjong VVV snakt naar
@@ -1530,21 +1534,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Openstaand**
 - **Dave:** `scans-vi-2026-12-15.zip` (de nieuwste versie, 42 MB), `scans-vi-2026-12-15-deel2.zip` (33 MB) en
-  `vervang-selectiefotos-2026-12-15.zip` in `inbox/` slepen. Daarna staan 16 nieuwe VI-stukken op de site.
+  `vervang-selectiefotos-2026-12-15.zip` in `inbox/` slepen. Daarna staan 28 nieuwe VI-stukken op de site.
 - Na de inbox (E): `site/foto/selectie-1971-1972*.jpg`, `selectie-1983-1984*.jpg`, `selectie-1984-1985*.jpg` en
   `selectie-1985-1986*.jpg` uit de repo halen zodra `b0067`, `b0071`, `b0057` en `b0058` op `opslag: r2` staan.
 - **Vragen bij de scans (Dave):**
-  - In welk tijdschrift en welk nummer stonden de drie artikelen? Het gaat om Herman Teeuwen (tekst Wim Raucamp, p. 32-33),
-    "40 jaar geleden (14)" over Venlo '54 (tekst Frank Snoeks, p. 42-43) en "Clubhelden (11)" over Huub Vercoulen (tekst Bert
-    Nederlof, p. 40-41), en ook "Vergeten voetballers" (Kurcinak, Bert Nederlof) en "We are the champions" (Peter Wekking)?
-    Uit welk blad komen de portretposters Harrie Heijnen, Jan Verbong en "Jan Gesell" (zelfde opmaak), de elftalfoto 1970-71
-    met het logo "1-0", en de voetbalplaatjes? Is het Voetbal International, dan de bron aanpassen en `status` weghalen.
-    (De teamposter 1986-87 is opgelost: VI.)
-  - Elftalfoto 1970-71: "Huub Schreurs" niet gekoppeld (Huub Schuurs?), net als Joop Hendriks en verzorger Jan van Beek.
-  - Wedstrijd bij de VI-poster PSV – FC VVV (Jovanovic tegen Adrie van Kraay) en bij de Kurcinak-poster: welk duel/seizoen?
-  - Voor betere versies van `b0074` (1980-81) en `b0073` (1981-82): opnieuw scannen met de linkerrand erbij. Van de poster
-    1976-77 (groen tenue, Rob Baan) is alleen de rechterhelft gescand; de linkerhelft erbij maakt hem compleet.
-  - De 4 stukken zonder namen (`te_beschrijven`): wie staan erop en wanneer?
+  - Herkomst opgelost: alles is Voetbal International (Dave, 15-12-2026). Nog onbekend: nummer en jaargang van de artikelen
+    (Teeuwen, "40 jaar geleden", "Clubhelden", "Vergeten voetballers", "We are the champions"); welkom, niet nodig.
   - Gekoppeld bij een andere schrijfwijze in het onderschrift, graag bevestigen: Harry Lamberts → Hay Lamberts, Hay Schreurs →
     Harrie Schreurs, Jacques Cordang → Jacky Cordang (keeper 1958-59), Jos Hutten → Jos Rutten (poster 1986-87), Marcel
     Peeters → Marcel Peters, Antoon/Toon van der Hurk → Ton van den Hurk, Luwama → Luwamo Garcia, Josue → Pesqueira Josué.
