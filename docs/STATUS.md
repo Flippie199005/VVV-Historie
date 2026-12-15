@@ -636,6 +636,30 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     - `check.py` 0 fouten; per speler `totaal` = `betaald` + `amateur` (758 spelers, geen afwijkingen); `test_claude.js` 258/260
       (dezelfde twee vaste verwachtingen als hierboven).
 
+- Blok Gijs Nass 1939-40 t/m 1953-54 (16-12-2026, opdracht Dave: "voer alle wedstrijden en opstellingen in, ook de oefenwedstrijden").
+  Bron: het seizoensonderzoek in Dave's Sheet (Delpher, SRU-API; per duel het bewijs en de krant), alle seizoenen 1939-40 t/m 1953-54.
+  - **Nass in 294 duels ingevoerd** (252 officieel, 42 oefen/toernooi), alleen waar de krant bevestigt dat hij speelde ("Ja").
+    Alleen aangekondigd ("waarschijnlijk wel", 11 duels) of onbekend: niet in `spelers`, wel in `spelers_notitie`. Niet gespeeld
+    (7 duels, bijv. Sittardsche Boys 17-11-1940, De Valk 21-9-1941, BVV 1-12-1946): reden in `spelers_notitie`.
+  - **Opstellingen** uit 32 verslagen (vooral 1939-44). Namen die niet eenduidig bij één persoon horen (`Heger`, `J. Heger`, `Jos. Heger`,
+    `W. Heger`, alle Holthuysens, `Berg`/`v.d. Berg`, `Van Rooij`/`Van Roy` in de jaren '40, `Jansen`, `Willems`) staan in `genoemd`.
+    Koppelingen: Bouten = Pierre Bouten, Brinkman = Hay Brinkman, Verbruggen = Nol Verbruggen, Tilmans (1951) = Sef Tilmans,
+    Lommen/Sijbers (M.) = Jeu Lommen/Jeu Sijbers. Nieuwe personen (alleen achternaam): Backus, Carlier, Groenendaal, Grothausen, Huys,
+    Joosten, Keizers, Kliphuis, Kluitenberg, Lamberights, Palmen, Pleunis, Pollux, Van der Veen, en Leen Deckers.
+  - **Doelpunten:** bestaand scoreverloop (voetbalarchieven) met maker "Nass"/"Nas"/"Nan" gekoppeld aan Gijs Nass. Bij 89 duels zonder
+    scoreverloop staan alleen de doelpunten van Nass in `ev` (stand en minuut waar de krant ze geeft; in `spelers_notitie` vermeld).
+    **Drie verschillen** met voetbalarchieven niet aangepast, alleen als `notitie` bij het doelpunt: Limburgia–VVV 23-9-1951 (0-1
+    Carlier; De Tijd: Nass), NEC–VVV 4-11-1951 (1-1 Van Rhee; Het Huisgezin: Nass), BVV–VVV 12-10-1952 (1-1 De Meulemeester;
+    Limburgsch Dagblad: Nass). Besluit Dave.
+  - **55 nieuwe duels:** KNVB-beker 1943 voorcompetitie (Roermond, Weert, SVB, Wit-Zwart) en 1948 (Wilhelmina'08, De Valk, Eindhoven,
+    Velocitas); toernooien VVV-Cup 1946, Zilveren Bal 1947/1949/1951, Gouden Bleijerheide-beker 1948, Zilveren Steen 1949 (prijs),
+    VDZ-toernooi 1949 (prijs), Festival of Britain 1951 (Wales), Mgr. Simons-toernooi 1953; en oefenduels 1941-1953. Negen zonder
+    uitslag (`uitslag ontbreekt`). Waubachse Boys (beker) kreeg de datum 7-5-1950.
+  - Nass nu: amateur 276 officiële duels, 148 doelpunten; totaal 541 duels, 161 doelpunten. `check.py` 0 fouten; `test_claude.js`
+    260/260 (de vaste verwachting "4 duels Zilveren Bal" leest nu het aantal uit de data).
+  - **Open:** Kolping–VVV 31-10-1943: NVC 0-6, database 0-5 (niet aangepast). Datum bij benadering: Merthyr Tydfil 1951, ADO 1952,
+    Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
+
 **Openstaand**
 - Blok Gijs Nass 1937-39 (15-12-2026, voor Dave):
   - **S. Heger en Sef Heger samenvoegen? (besluit Dave).** In `personen_ids.tsv` zijn het twee personen (`s-heger`, `sef-heger`);
