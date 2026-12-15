@@ -139,15 +139,15 @@ Totaal 1434 spelers in 520 duels. reserve zonder wissel in de opstelling: 712. w
 - 1955-06-22 FC Eindhoven - VVV 3-1: Hay Lamberts (wisselminuut ontbreekt); Gerrit Akkermans (reserve zonder wissel in de opstelling)
 - 1955-09-04 Limburgia - VVV 2-1: Frans Swinkels (wisselminuut ontbreekt); Hay Lamberts (wisselminuut ontbreekt); Pierre Janse (reserve zonder wissel in de opstelling); Jacky Cordang (reserve zonder wissel in de opstelling)
 - 1955-09-18 Fortuna '54 - VVV 2-3: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
-- 1956-01-29 Roda Sport - VVV 2-1: Ton van den Hurk (wisselminuut ontbreekt); Jozef Theuws (reserve zonder wissel in de opstelling)
+- 1956-01-29 Roda Sport - VVV 2-1: Ton van den Hurk (wisselminuut ontbreekt); Jos Theuws (reserve zonder wissel in de opstelling)
 - 1956-02-05 VVV - Fortuna '54 2-2: Herman Teeuwen (wisselminuut ontbreekt); Hay Nijholt (reserve zonder wissel in de opstelling)
 - 1956-03-25 VVV - Excelsior 3-3: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
 - 1956-04-15 VVV - Ajax 1-0: Piet Gubbels (wisselminuut ontbreekt); Hay Lamberts (reserve zonder wissel in de opstelling)
-- 1956-05-21 VVV - Sparta Rotterdam 0-1: Jan Klaassens (wisselminuut ontbreekt); Jozef Theuws (reserve zonder wissel in de opstelling)
+- 1956-05-21 VVV - Sparta Rotterdam 0-1: Jan Klaassens (wisselminuut ontbreekt); Jos Theuws (reserve zonder wissel in de opstelling)
 - 1956-09-16 VVV - TOP Oss 3-1: Gijs Nass (wisselminuut ontbreekt); Jan van der Meij (reserve zonder wissel in de opstelling)
 - 1956-09-23 VVV - MVV Maastricht 1-3: Willy Heger (wisselminuut ontbreekt); Hay Lamberts (reserve zonder wissel in de opstelling)
 - 1956-09-30 Rapid JC - VVV 2-0: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
-- 1956-12-16 DOS - VVV 1-3: Leo Snijders (wisselminuut ontbreekt); Jozef Theuws (reserve zonder wissel in de opstelling)
+- 1956-12-16 DOS - VVV 1-3: Leo Snijders (wisselminuut ontbreekt); Jos Theuws (reserve zonder wissel in de opstelling)
 - 1957-01-01 Oldenzaal - VVV 0-4: Leo Snijders (wisselminuut ontbreekt); Harrie Steegh (reserve zonder wissel in de opstelling)
 - 1957-02-03 MVV Maastricht - VVV 1-0: Piet Gubbels (wisselminuut ontbreekt); Harrie Steegh (reserve zonder wissel in de opstelling)
 - 1957-02-24 VVV - Feyenoord 2-2: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
@@ -158,19 +158,19 @@ Totaal 1434 spelers in 520 duels. reserve zonder wissel in de opstelling: 712. w
 - 1957-10-20 NOAD - VVV 2-1: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
 - 1957-12-15 VVV - DOS 0-0: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
 - 1958-04-07 VVV - NOAD 2-2: Herman Teeuwen (wisselminuut ontbreekt); Willy Erkens (reserve zonder wissel in de opstelling)
-- 1958-11-23 VVV - SC Enschede 3-0: Ton van den Hurk (wisselminuut ontbreekt); Jozef Theuws (reserve zonder wissel in de opstelling)
+- 1958-11-23 VVV - SC Enschede 3-0: Ton van den Hurk (wisselminuut ontbreekt); Jos Theuws (reserve zonder wissel in de opstelling)
 - 1958-12-07 VVV - DOS 0-0: Ton van den Hurk (wisselminuut ontbreekt); Jan Schatorjé (reserve zonder wissel in de opstelling)
 - 1958-12-21 VVV - Rapid JC 1-1: Ton van den Hurk (wisselminuut ontbreekt); Piet Gubbels (reserve zonder wissel in de opstelling)
-- 1959-01-01 Tiglieja - VVV 2-14: Hans Sleven (wisselminuut ontbreekt); Jozef Theuws (reserve zonder wissel in de opstelling)
+- 1959-01-01 Tiglieja - VVV 2-14: Hans Sleven (wisselminuut ontbreekt); Jos Theuws (reserve zonder wissel in de opstelling)
 - 1959-03-15 Ajax - VVV 3-0: Harrie Steegh (wisselminuut ontbreekt); Willy Erkens (reserve zonder wissel in de opstelling)
 - 1959-04-30 NOAD - VVV 2-3: Herman Teeuwen (wisselminuut ontbreekt); Frans de Bruin (reserve zonder wissel in de opstelling)
-- 1959-05-03 VVV - Blauw Wit 6-2: Frans de Bruin (wisselminuut ontbreekt); Jozef Theuws (reserve zonder wissel in de opstelling)
-- 1959-05-10 VVV - OSS '20 3-0: Frans Swinkels (wisselminuut ontbreekt); Frans de Bruin (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling); Jozef Theuws (reserve zonder wissel in de opstelling)
+- 1959-05-03 VVV - Blauw Wit 6-2: Frans de Bruin (wisselminuut ontbreekt); Jos Theuws (reserve zonder wissel in de opstelling)
+- 1959-05-10 VVV - OSS '20 3-0: Frans Swinkels (wisselminuut ontbreekt); Frans de Bruin (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling); Jos Theuws (reserve zonder wissel in de opstelling)
 - 1959-05-18 DOS - VVV 1-1: Willy Erkens (wisselminuut ontbreekt); Frans de Bruin (reserve zonder wissel in de opstelling)
 - 1959-05-24 VVV - NOAD 5-4: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
 - 1959-11-01 Ajax - VVV 5-2: Willy Erkens (wisselminuut ontbreekt); Frans de Bruin (reserve zonder wissel in de opstelling)
 - 1959-11-29 Willem II - VVV 0-2: Harrie Heijnen (wisselminuut ontbreekt); Cor de Meulemeester (reserve zonder wissel in de opstelling)
-- 1960-05-08 DWS - VVV 1-0: Jozef Theuws (wisselminuut ontbreekt); Cor de Meulemeester (reserve zonder wissel in de opstelling)
+- 1960-05-08 DWS - VVV 1-0: Jos Theuws (wisselminuut ontbreekt); Cor de Meulemeester (reserve zonder wissel in de opstelling)
 - 1960-09-04 Willem II - VVV 2-3: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
 - 1960-09-18 VVV - Sittardia 1-1: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
 - 1960-09-25 SC Enschede - VVV 0-1: Graham Edwards (wisselminuut ontbreekt); Bennie Slaats (reserve zonder wissel in de opstelling)
@@ -699,7 +699,7 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Rini van den Bergh (9): 1971-08-15 FC Vlaardingen; 1971-08-18 PEC Zwolle; 1971-08-22 FC Eindhoven; 1971-09-19 FC Dordrecht; 1971-09-26 SC Amersfoort; 1971-10-03 Haarlem; 1971-10-09 Helmond Sport; 1971-10-17 AZ; 1971-10-31 SVV
 - Hans Leushuis (8): 1978-09-03 Haarlem; 1978-09-09 Go Ahead Eagles; 1978-09-17 PSV; 1978-10-29 FC Volendam; 1978-11-05 FC Twente; 1978-12-17 NEC; 1979-03-24 PSV; 1979-04-08 Vitesse
 - Henri Brunenberg (8): 1977-01-09 Roda JC Kerkrade; 1977-01-30 AZ; 1977-02-06 Haarlem; 1977-02-12 PSV; 1977-03-06 Sparta Rotterdam; 1977-03-19 NAC Breda; 1977-11-20 FC Wageningen; 1977-12-17 Go Ahead Eagles
-- Jozef Theuws (8): 1956-01-29 Roda Sport; 1956-05-21 Sparta Rotterdam; 1956-12-16 DOS; 1958-11-23 SC Enschede; 1959-01-01 Tiglieja; 1959-05-03 Blauw Wit; 1959-05-10 OSS '20; 1960-05-08 DWS
+- Jos Theuws (8): 1956-01-29 Roda Sport; 1956-05-21 Sparta Rotterdam; 1956-12-16 DOS; 1958-11-23 SC Enschede; 1959-01-01 Tiglieja; 1959-05-03 Blauw Wit; 1959-05-10 OSS '20; 1960-05-08 DWS
 - Ton Gubbels (8): 1977-12-11 Roda JC Kerkrade; 1979-04-08 Vitesse; 1979-04-24 AZ; 1979-04-29 FC Volendam; 1979-05-06 Feyenoord; 1979-05-13 FC Twente; 1979-05-19 NAC Breda; 1979-05-27 PEC Zwolle
 - Eddy Beckers (7): 1975-04-06 FC Dordrecht; 1975-05-04 SVV; 1976-03-28 Helmond Sport; 1976-04-04 Fortuna Sittard; 1976-04-11 FC Dordrecht; 1976-04-19 FC Vlaardingen; 1976-05-09 SC Cambuur
 - Harrie Schreurs (7): 1977-04-03 FC Eindhoven; 1977-05-01 Go Ahead Eagles; 1977-11-13 Vitesse; 1977-11-27 NAC Breda; 1977-12-11 Roda JC Kerkrade; 1978-03-22 ADO Den Haag; 1978-12-03 FC Utrecht
