@@ -1424,6 +1424,23 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   een bestaand record (origineel + web + thumb op R2; ID, bijschrift en koppelingen blijven; oud bestand in `vervangen`). Getest
   met een nagebootste R2 (moto): 3 vervangen, een gewone foto ernaast normaal verwerkt, een onbekende ID gemeld en in de inbox
   gelaten. Pakket `vervang-selectiefotos-2026-12-15.zip` (bijgesneden tot de posterrand) staat bij Dave.
+- **Tweede en derde scan-pdf** (15-12-2026, 11 + 18 pagina's): nieuw pakket `scans-vi-2026-12-15-deel2.zip` (bij Dave) met
+  - 6 stukken van VI, direct gepubliceerd: elftalposters 2007-08 (Orange Pictures) en 2009-10 (Pro Shots), de spelersposters
+    Stevan Kurcinak en PSV – FC VVV met Mikan Jovanovic (Piet van der Klooster), het VI-artikel "Piepjong VVV snakt naar
+    routinier" (week 42, 2002; aan VVV – FC Eindhoven 1-0, Amstel Cup, 11-10-2002) en de VI-reportage "Venlo is weer trots op
+    VVV" (week 41, 2004; aan VVV – FC Eindhoven 5-2, 1-10-2004);
+  - 8 met `wacht_op_rechten` (tijdschrift of plaatjesalbum onbekend): elftal 1970-71 uit een blad met logo "1-0", de artikelen
+    "Vergeten voetballers" (Kurcinak) en "We are the champions" (beker 1959), portretposters Jan Verbong en "Jan Gesell", en
+    drie voetbalplaatjes (Bothmer/Verlijsdonk, Piet Pala, Jovanovic);
+  - 4 als `te_beschrijven`, zonder koppelingen: een oud elftalkaartje met gestreept tenue, een kaart met geel kader en
+    VVV-schild, een elftalfoto uit de jaren vijftig met handtekening en een collage met namen in pen op de shirts;
+  - `Vervangt: b0067`: de VI/Goal-poster 1971-72 stond erin als scheve foto uit een plakboek; nu de platte scan.
+  Niet opgenomen: dubbel gescande pagina's (Heijnen, Verbong, Kurcinak, PSV – VVV, de posters 1983-84 en 1985-86), de posters
+  1980-81 en 1981-82 (de scans missen de linkerrand; `b0074` en `b0073` blijven) en een halve poster 1976-77 (alleen de
+  rechterhelft).
+  Pakket 1 is opnieuw gemaakt: de teamposter 1986-87 blijkt van VI (logo en "Foto: Focko van Dantzig" op de tweede scan) en
+  komt nu met die betere scan direct gepubliceerd binnen. Beide pakketten samen getest op een kopie van de catalogus (moto):
+  32 nieuw, 4 vervangen, 0 onbekende koppelingen, `build_beelden.py` 0 fouten.
 - **Inbox: `Fotograaf:` uit het .txt komt nu in het record** (`fotograaf`), niet alleen in `aanlevering`.
 - **Delpher-concept van 15-12-2026** (588 foto's, vervangt dat van 11-12). Alle records gelezen (onderschrift, koppelingen),
   twijfelgevallen op het beeld zelf bekeken. 219 stonden al in de catalogus; van de 369 nieuwe:
@@ -1512,14 +1529,22 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
-- **Dave:** `scans-vi-2026-12-15.zip` in `inbox/` slepen (één bestand, 41 MB). Daarna staan de 9 VI-posters op de site.
-- **Dave:** ook `vervang-selectiefotos-2026-12-15.zip` in `inbox/` slepen. Daarna (E): `site/foto/selectie-1983-1984*.jpg`,
-  `selectie-1984-1985*.jpg` en `selectie-1985-1986*.jpg` uit de repo halen als `b0071`, `b0057` en `b0058` op `opslag: r2` staan.
+- **Dave:** `scans-vi-2026-12-15.zip` (de nieuwste versie, 42 MB), `scans-vi-2026-12-15-deel2.zip` (33 MB) en
+  `vervang-selectiefotos-2026-12-15.zip` in `inbox/` slepen. Daarna staan 16 nieuwe VI-stukken op de site.
+- Na de inbox (E): `site/foto/selectie-1971-1972*.jpg`, `selectie-1983-1984*.jpg`, `selectie-1984-1985*.jpg` en
+  `selectie-1985-1986*.jpg` uit de repo halen zodra `b0067`, `b0071`, `b0057` en `b0058` op `opslag: r2` staan.
 - **Vragen bij de scans (Dave):**
   - In welk tijdschrift en welk nummer stonden de drie artikelen? Het gaat om Herman Teeuwen (tekst Wim Raucamp, p. 32-33),
     "40 jaar geleden (14)" over Venlo '54 (tekst Frank Snoeks, p. 42-43) en "Clubhelden (11)" over Huub Vercoulen (tekst Bert
-    Nederlof, p. 40-41). En waar komen de portretposter van Harrie Heijnen en de teamposter 1986-87 (Sony-bord, Centurion akku,
-    coach Jan Reker) vandaan? Is het Voetbal International, dan de bron aanpassen en `status` weghalen.
+    Nederlof, p. 40-41), en ook "Vergeten voetballers" (Kurcinak, Bert Nederlof) en "We are the champions" (Peter Wekking)?
+    Uit welk blad komen de portretposters Harrie Heijnen, Jan Verbong en "Jan Gesell" (zelfde opmaak), de elftalfoto 1970-71
+    met het logo "1-0", en de voetbalplaatjes? Is het Voetbal International, dan de bron aanpassen en `status` weghalen.
+    (De teamposter 1986-87 is opgelost: VI.)
+  - Elftalfoto 1970-71: "Huub Schreurs" niet gekoppeld (Huub Schuurs?), net als Joop Hendriks en verzorger Jan van Beek.
+  - Wedstrijd bij de VI-poster PSV – FC VVV (Jovanovic tegen Adrie van Kraay) en bij de Kurcinak-poster: welk duel/seizoen?
+  - Voor betere versies van `b0074` (1980-81) en `b0073` (1981-82): opnieuw scannen met de linkerrand erbij. Van de poster
+    1976-77 (groen tenue, Rob Baan) is alleen de rechterhelft gescand; de linkerhelft erbij maakt hem compleet.
+  - De 4 stukken zonder namen (`te_beschrijven`): wie staan erop en wanneer?
   - Gekoppeld bij een andere schrijfwijze in het onderschrift, graag bevestigen: Harry Lamberts → Hay Lamberts, Hay Schreurs →
     Harrie Schreurs, Jacques Cordang → Jacky Cordang (keeper 1958-59), Jos Hutten → Jos Rutten (poster 1986-87), Marcel
     Peeters → Marcel Peters, Antoon/Toon van der Hurk → Ton van den Hurk, Luwama → Luwamo Garcia, Josue → Pesqueira Josué.
@@ -1566,7 +1591,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **A – personen zonder ID op de VI-posters** (15-12-2026): Leslie Gilkes, Pieter Berkers en Wil van den Beek (1985-86), Hugo
   Lenskens (1989-90), Alex Nkume (2010-11) en Jozef Teuws (elftal 1958-59). Speelden ze een officieel duel, dan horen ze in
   `data.json`; anders blijven ze alleen in het bijschrift. Clubmensen zonder ID: masseur Ton van Veggel (op 7 posters,
-  1977-1990), leider Ger Janssen (1985-86), grensrechter Mon Heger (Ajax – VVV 1954).
+  1977-1990), leider Ger Janssen (1985-86), grensrechter Mon Heger (Ajax – VVV 1954). Uit de tweede pdf: Joop Hendriks
+  (elftal 1970-71) en Jozef Theuws/Teuws (1958-59).
 - **A/B – personen zonder ID op teamfoto's:** `b0567` (VVV – Limburgia, 2-10-1949) noemt Bèr Schreurs, Jan Sampers, Leon Deckers,
   Bart Carlier, Sjraar Brinkman, Jan Holthuysen en Boy Joosten; `b0066`/`b0067` (1970-72) noemen A. Burhenne, S. Jacobs en een
   J. Simons (Jos of Jan?). Zodra ze een persoons-ID hebben, koppelt `koppel_teamfoto.py --alle --schrijf` ze.
