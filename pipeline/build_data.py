@@ -1102,6 +1102,8 @@ if os.path.exists('oprichting.json'):
 # ---------- krantenverslagen 1954-55 (kranten_1954_55.json): alleen lege velden vullen ----------
 if os.path.exists('kranten_1954_55.json'):
     _KR = json.load(open('kranten_1954_55.json', encoding='utf-8'))['wedstrijden']
+    if os.path.exists('kranten_oefen_1955_59.json'):   # oefenduels 1955-59 (opstellingen voor Gijs Nass, 16-12-2026)
+        _KR = {**_KR, **json.load(open('kranten_oefen_1955_59.json', encoding='utf-8'))['wedstrijden']}
     _PN = {p['n']: i for i, p in enumerate(_d['players'])}
     _nkr = 0
     for _m in _d['matches']:
@@ -1115,7 +1117,9 @@ if os.path.exists('kranten_1954_55.json'):
             _t = f"{_e['s'][0]}-{_e['s'][1]}"
             if _t in _w.get('m', {}) and not _e.get('m'): _e['m'] = _w['m'][_t]
         if _w.get('lu') and not _m.get('lu'):
-            _m['lu'] = [[_PN[_n], 1] for _n in _w['lu']]; _src['lu'] = 'kranten (onvolledig)'
+            # naam, of [naam, basis, wissel] (bijv. ["Gijs Nass", 0, "I46"])
+            _m['lu'] = [[_PN[_n], 1] if isinstance(_n, str) else [_PN[_n[0]], _n[1], 0, 0, 0, _n[2]] if len(_n) > 2 and _n[2] else [_PN[_n[0]], _n[1]] for _n in _w['lu']]
+            _src['lu'] = 'kranten (onvolledig)'
         if _w.get('ev') and not _m.get('ev'):
             _ev, _st = [], [0, 0]
             for _g in _w['ev']:

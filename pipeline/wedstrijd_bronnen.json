@@ -3232,7 +3232,9 @@
    "datum": "1955-08-23",
    "delpher": "MMCC01:047992045:mpeg21:a00060",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "opstelling",
+    "doelpunten"
    ]
   }
  ],
@@ -3270,6 +3272,15 @@
    "velden": [
     "uitslag"
    ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1956-06-28",
+   "delpher": "MMCC02:211174073:mpeg21:a00015",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
   }
  ],
  "1956-10-12|SV Blerick": [
@@ -3278,8 +3289,20 @@
    "datum": "1956-10-13",
    "delpher": "MMCC02:211176012:mpeg21:a00043",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "opstelling",
+    "doelpunten"
    ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1956-10-12",
+   "delpher": "MMCC02:211176011:mpeg21:a00127",
+   "velden": [
+    "opstelling",
+    "doelpunten"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
   }
  ],
  "1957-05-03|Blackburn Rovers": [
@@ -3298,6 +3321,15 @@
    "velden": [
     "uitslag"
    ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-05-04",
+   "delpher": "MMCC02:211178029:mpeg21:a00016",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
   }
  ],
  "1957-05-25|Bahia": [
@@ -3314,8 +3346,20 @@
    "datum": "1957-05-27",
    "delpher": "MMCC01:048044023:mpeg21:a00064",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "opstelling",
+    "doelpunten"
    ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-05-27",
+   "delpher": "MMCC02:211178048:mpeg21:a00051",
+   "velden": [
+    "opstelling",
+    "doelpunten"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
   }
  ],
  "1957-05-30|Derby County": [
@@ -3326,6 +3370,15 @@
    "velden": [
     "uitslag"
    ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-05-31",
+   "delpher": "MMCC02:211178051:mpeg21:a00020",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
   }
  ],
  "1957-05-18|Bahia": [
@@ -3344,6 +3397,36 @@
    "velden": [
     "uitslag"
    ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1957-05-20",
+   "delpher": "MMCC01:048044017:mpeg21:a00069",
+   "velden": [
+    "opstelling",
+    "doelpunten"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-05-20",
+   "delpher": "MMCC02:211178042:mpeg21:a00043",
+   "velden": [
+    "opstelling",
+    "doelpunten"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1957-05-20",
+   "delpher": "MMKB19:000347042:mpeg21:a00123",
+   "velden": [
+    "opstelling",
+    "doelpunten"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
   }
  ],
  "1957-08-18|Leeuwarden": [
@@ -3352,7 +3435,8 @@
    "datum": "1957-08-19",
    "delpher": "ddd:010614791:mpeg21:a0054",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "opstelling"
    ]
   },
   {
@@ -3362,6 +3446,15 @@
    "velden": [
     "uitslag"
    ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-08-19",
+   "delpher": "MMCC02:211179042:mpeg21:a00063",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
   }
  ],
  "1957-08-03|Ajax": [
@@ -3372,6 +3465,24 @@
    "velden": [
     "uitslag"
    ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1957-08-05",
+   "delpher": "MMCC01:048045031:mpeg21:a00049",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-08-05",
+   "delpher": "MMCC02:211179031:mpeg21:a00029",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
   }
  ],
  "1958-01-26|Willem II": [
@@ -3444,6 +3555,24 @@
    "velden": [
     "uitslag"
    ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1957-12-30",
+   "delpher": "MMCC01:048047048:mpeg21:a00063",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-12-30",
+   "delpher": "MMCC02:211180075:mpeg21:a00066",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
   }
  ],
  "1958-08-17|THOR Waterschei": [
@@ -3454,6 +3583,15 @@
    "velden": [
     "uitslag"
    ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1958-08-18",
+   "delpher": "MMCC02:211183041:mpeg21:a00059",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
   }
  ],
  "1959-02-15|SC Irene": [
@@ -3462,7 +3600,8 @@
    "datum": "1959-02-16",
    "delpher": "MMCC01:048054039:mpeg21:a00072",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "opstelling"
    ]
   }
  ],
@@ -3472,7 +3611,8 @@
    "datum": "1958-09-29",
    "delpher": "MMCC01:048052025:mpeg21:a00060",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "opstelling"
    ]
   },
   {
@@ -3492,6 +3632,15 @@
    "velden": [
     "uitslag"
    ]
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1959-06-15",
+   "delpher": "MMKB23:001925063:mpeg21:a00055",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (nee)"
   }
  ],
  "1959-06-13|Borussia Mönchengladbach": [
@@ -3500,7 +3649,8 @@
    "datum": "1959-06-15",
    "delpher": "MMCC02:211186063:mpeg21:a00057",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "opstelling"
    ]
   },
   {
@@ -3536,8 +3686,18 @@
    "datum": "1959-05-15",
    "delpher": "MMCC01:048056012:mpeg21:a00034",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "opstelling"
    ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1959-05-15",
+   "delpher": "MMCC02:211186038:mpeg21:a00026",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
   }
  ],
  "1959-08-09|Wormatia Worms": [
@@ -5589,6 +5749,15 @@
    "velden": [
     "uitslag"
    ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1958-08-16",
+   "delpher": "MMCC02:211183040:mpeg21:a00114",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
   }
  ],
  "1959-10-03|Wilhelmina '08": [
@@ -6190,6 +6359,92 @@
   {
    "bron": "Wikipedia – VVV-Venlo in het seizoen 2008/09",
    "beoordeling": "El Gaaouiri in de 85e minuut: Transfermarkt, ESPN, Wikipedia en de RTL7-beelden; de site is aangepast (was 83 uit het clubarchief)."
+  }
+ ],
+ "1956-02-26|Noord-Limburgs Elftal": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1956-02-27",
+   "delpher": "MMCC02:211173049:mpeg21:a00047",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
+  }
+ ],
+ "1956-08-26|Vitesse": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1956-08-27",
+   "delpher": "MMCC02:211175048:mpeg21:a00067",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
+  },
+  {
+   "naam": "Nijmeegsch dagblad",
+   "datum": "1956-08-27",
+   "delpher": "MMRANM03:048405049:mpeg21:a00045",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
+  }
+ ],
+ "1956-11-18|SC Enschede": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1956-11-19",
+   "delpher": "MMKB19:000340016:mpeg21:a00089",
+   "velden": [
+    "opstelling",
+    "doelpunten"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1956-11-19",
+   "delpher": "MMCC02:211176042:mpeg21:a00041",
+   "velden": [
+    "opstelling",
+    "doelpunten"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
+  }
+ ],
+ "1957-04-10|Fortuna Düsseldorf": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-04-11",
+   "delpher": "MMCC02:211178010:mpeg21:a00026",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
+  }
+ ],
+ "1957-08-11|TSV": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-08-10",
+   "delpher": "MMCC02:211179036:mpeg21:a00032",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (nee)"
+  }
+ ],
+ "1958-03-12|Rot-Weiss Essen": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1958-03-13",
+   "delpher": "MMCC02:211181061:mpeg21:a00020",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "opstelling/Gijs Nass (ja)"
   }
  ]
 }
