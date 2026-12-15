@@ -25,6 +25,8 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Doelpunten in de opstelling kloppen niet met de uitslag | 29 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 6 |
+| Speelminuten onbekend (sterretje bij de minuten) | 524 |
+| Speelminuten onbekend per speler | 186 |
 | Spelers zonder positie | 34 |
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 27 |
 | Meerdere voorzitters in één seizoen | 15 |
@@ -118,6 +120,726 @@ Niets gevonden.
 - 1978-05-16 Olympique Lyon - VVV 1-0
 - 1978-05-20 Foggia - VVV 3-0
 - 1978-05-28 Ferencváros - VVV 2-1
+
+## Speelminuten onbekend (sterretje bij de minuten) (524)
+
+Per duel de spelers waarvan de speelminuten niet te bepalen zijn; hun totaal op de spelerspagina krijgt daardoor een sterretje ("bekend van x duels"). Oplossen: de minuut van de rode kaart bij `cd` aanvullen, of de wissels (`I`/`U` met minuut) bij de opstelling zetten. Een duel waarvan de opstelling ontbreekt staat hierboven. Per speler: zie de sectie hieronder.
+
+Totaal 1438 spelers in 522 duels. reserve zonder wissel in de opstelling: 715. wisselminuut ontbreekt: 693. rode kaart zonder minuut in de kaartgegevens: 30.
+
+- 1954-10-02 Alkmaar '54 - VVV 3-3: Pierre Driessen (wisselminuut ontbreekt); Bèr Brueren (reserve zonder wissel in de opstelling)
+- 1954-10-10 VVV - BVC Den Haag 0-0: Jenne Smit (wisselminuut ontbreekt); Heini Schreurs (reserve zonder wissel in de opstelling)
+- 1954-12-12 Xerxes - VVV 2-2: Piet Gubbels (wisselminuut ontbreekt); Willy Heger (reserve zonder wissel in de opstelling)
+- 1955-04-24 VVV - FC Dordrecht 1-2: Jenne Smit (wisselminuut ontbreekt); Jan Schatorjé (reserve zonder wissel in de opstelling)
+- 1955-05-28 VVV - SC Enschede 1-1: Piet Gubbels (wisselminuut ontbreekt); Gerrit Akkermans (reserve zonder wissel in de opstelling)
+- 1955-05-30 SC Enschede - VVV 2-2: Coy Koopal (wisselminuut ontbreekt); Gerrit Akkermans (reserve zonder wissel in de opstelling)
+- 1955-06-05 VVV - VSV 2-0: Jan Schatorjé (wisselminuut ontbreekt); Jenne Smit (reserve zonder wissel in de opstelling)
+- 1955-06-08 FC Den Bosch - VVV 2-1: Frans Swinkels (wisselminuut ontbreekt); Harrie Steegh (reserve zonder wissel in de opstelling)
+- 1955-06-12 De Graafschap - VVV 1-0: Piet Gubbels (wisselminuut ontbreekt); Gerrit Akkermans (reserve zonder wissel in de opstelling)
+- 1955-06-22 FC Eindhoven - VVV 3-1: Hay Lamberts (wisselminuut ontbreekt); Gerrit Akkermans (reserve zonder wissel in de opstelling)
+- 1955-09-04 Limburgia - VVV 2-1: Frans Swinkels (wisselminuut ontbreekt); Hay Lamberts (wisselminuut ontbreekt); Pierre Janse (reserve zonder wissel in de opstelling); Jacky Cordang (reserve zonder wissel in de opstelling)
+- 1955-09-18 Fortuna '54 - VVV 2-3: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
+- 1956-01-29 Roda Sport - VVV 2-1: Ton van den Hurk (wisselminuut ontbreekt); Jozef Theuws (reserve zonder wissel in de opstelling)
+- 1956-02-05 VVV - Fortuna '54 2-2: Herman Teeuwen (wisselminuut ontbreekt); Hay Nijholt (reserve zonder wissel in de opstelling)
+- 1956-03-25 VVV - Excelsior 3-3: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
+- 1956-04-15 VVV - Ajax 1-0: Piet Gubbels (wisselminuut ontbreekt); Hay Lamberts (reserve zonder wissel in de opstelling)
+- 1956-05-21 VVV - Sparta Rotterdam 0-1: Jan Klaassens (wisselminuut ontbreekt); Jozef Theuws (reserve zonder wissel in de opstelling)
+- 1956-09-16 VVV - TOP Oss 3-1: Gijs Nass (wisselminuut ontbreekt); Jan van der Meij (reserve zonder wissel in de opstelling)
+- 1956-09-23 VVV - MVV Maastricht 1-3: Willy Heger (wisselminuut ontbreekt); Hay Lamberts (reserve zonder wissel in de opstelling)
+- 1956-09-30 Rapid JC - VVV 2-0: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
+- 1956-12-16 DOS - VVV 1-3: Leo Snijders (wisselminuut ontbreekt); Jozef Theuws (reserve zonder wissel in de opstelling)
+- 1957-01-01 Oldenzaal - VVV 0-4: Leo Snijders (wisselminuut ontbreekt); Harrie Steegh (reserve zonder wissel in de opstelling)
+- 1957-02-03 MVV Maastricht - VVV 1-0: Piet Gubbels (wisselminuut ontbreekt); Harrie Steegh (reserve zonder wissel in de opstelling)
+- 1957-02-24 VVV - Feyenoord 2-2: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
+- 1957-03-03 VVV - ZFC 6-1: Frans Swinkels (wisselminuut ontbreekt); Jan van der Meij (wisselminuut ontbreekt); Herman Teeuwen (reserve zonder wissel in de opstelling); Jacky Cordang (reserve zonder wissel in de opstelling)
+- 1957-04-14 VVV - Amsterdam 3-2: Faas Wilkes (wisselminuut ontbreekt); Leo Snijders (reserve zonder wissel in de opstelling)
+- 1957-05-05 Ajax - VVV 1-1: Gijs Nass (wisselminuut ontbreekt); Pierre Janse (reserve zonder wissel in de opstelling)
+- 1957-06-02 VVV - Sparta Rotterdam 2-1: Leo Snijders (wisselminuut ontbreekt); Pierre Janse (reserve zonder wissel in de opstelling)
+- 1957-10-20 NOAD - VVV 2-1: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
+- 1957-12-15 VVV - DOS 0-0: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
+- 1958-04-07 VVV - NOAD 2-2: Herman Teeuwen (wisselminuut ontbreekt); Willy Erkens (reserve zonder wissel in de opstelling)
+- 1958-11-23 VVV - SC Enschede 3-0: Ton van den Hurk (wisselminuut ontbreekt); Jozef Theuws (reserve zonder wissel in de opstelling)
+- 1958-12-07 VVV - DOS 0-0: Ton van den Hurk (wisselminuut ontbreekt); Jan Schatorjé (reserve zonder wissel in de opstelling)
+- 1958-12-21 VVV - Rapid JC 1-1: Ton van den Hurk (wisselminuut ontbreekt); Piet Gubbels (reserve zonder wissel in de opstelling)
+- 1959-01-01 Tiglieja - VVV 2-14: Hans Sleven (wisselminuut ontbreekt); Jozef Theuws (reserve zonder wissel in de opstelling)
+- 1959-03-15 Ajax - VVV 3-0: Harrie Steegh (wisselminuut ontbreekt); Willy Erkens (reserve zonder wissel in de opstelling)
+- 1959-04-30 NOAD - VVV 2-3: Herman Teeuwen (wisselminuut ontbreekt); Frans de Bruin (reserve zonder wissel in de opstelling)
+- 1959-05-03 VVV - Blauw Wit 6-2: Frans de Bruin (wisselminuut ontbreekt); Jozef Theuws (reserve zonder wissel in de opstelling)
+- 1959-05-10 VVV - OSS '20 3-0: Frans Swinkels (wisselminuut ontbreekt); Frans de Bruin (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling); Jozef Theuws (reserve zonder wissel in de opstelling)
+- 1959-05-18 DOS - VVV 1-1: Willy Erkens (wisselminuut ontbreekt); Frans de Bruin (reserve zonder wissel in de opstelling)
+- 1959-05-24 VVV - NOAD 5-4: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
+- 1959-11-01 Ajax - VVV 5-2: Willy Erkens (wisselminuut ontbreekt); Frans de Bruin (reserve zonder wissel in de opstelling)
+- 1959-11-29 Willem II - VVV 0-2: Harrie Heijnen (wisselminuut ontbreekt); Cor de Meulemeester (reserve zonder wissel in de opstelling)
+- 1960-05-08 DWS - VVV 1-0: Jozef Theuws (wisselminuut ontbreekt); Cor de Meulemeester (reserve zonder wissel in de opstelling)
+- 1960-09-04 Willem II - VVV 2-3: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
+- 1960-09-18 VVV - Sittardia 1-1: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
+- 1960-09-25 SC Enschede - VVV 0-1: Graham Edwards (wisselminuut ontbreekt); Bennie Slaats (reserve zonder wissel in de opstelling)
+- 1960-10-23 VVV - Sparta Rotterdam 1-1: Herman Teeuwen (wisselminuut ontbreekt); Harrie Steegh (reserve zonder wissel in de opstelling)
+- 1961-05-25 VVV - PSV 2-1: Ton van den Hurk (wisselminuut ontbreekt); Frans de Bruin (reserve zonder wissel in de opstelling)
+- 1961-06-01 SC Amersfoort - VVV 3-2: Frans Swinkels (wisselminuut ontbreekt); Jacky Cordang (reserve zonder wissel in de opstelling)
+- 1961-07-02 Borussia Neunkirchen - VVV 5-3: Willy Erkens (wisselminuut ontbreekt); Frans de Bruin (reserve zonder wissel in de opstelling)
+- 1961-07-16 Örgryte IS - VVV 2-1: Ton van den Hurk (wisselminuut ontbreekt); Frans de Bruin (reserve zonder wissel in de opstelling)
+- 1961-09-17 Rapid JC - VVV 3-0: Dieter Janssen (wisselminuut ontbreekt); Bennie Slaats (reserve zonder wissel in de opstelling)
+- 1961-12-03 VVV - Willem II 2-4: Ton van den Hurk (wisselminuut ontbreekt); Theo Appeldoorn (reserve zonder wissel in de opstelling)
+- 1961-12-17 VVV - NAC Breda 1-0: Harrie Steegh (wisselminuut ontbreekt); Hans Sleven (reserve zonder wissel in de opstelling)
+- 1962-02-18 VVV - Rapid JC 2-0: André Orval (wisselminuut ontbreekt); Wiel Teeuwen (reserve zonder wissel in de opstelling)
+- 1962-03-04 VVV - DOS 3-2: Piet Schroemges (wisselminuut ontbreekt); Frans Swinkels (reserve zonder wissel in de opstelling)
+- 1962-04-15 FC Volendam - VVV 5-0: Jan Schatorjé (wisselminuut ontbreekt); Victor Janssen (reserve zonder wissel in de opstelling)
+- 1962-04-21 VVV - Ajax 1-0: Cor de Meulemeester (wisselminuut ontbreekt); Victor Janssen (reserve zonder wissel in de opstelling)
+- 1962-08-26 Excelsior - VVV 0-6: Evert Lafaire (wisselminuut ontbreekt)
+- 1962-09-02 VVV - Go Ahead Eagles 2-2: Evert Lafaire (wisselminuut ontbreekt); Harry Crompvoets (reserve zonder wissel in de opstelling)
+- 1962-10-21 Roda JC Kerkrade - VVV 1-1: Jan Schatorjé (wisselminuut ontbreekt); Herman Geraats (reserve zonder wissel in de opstelling)
+- 1962-12-26 FC Eindhoven - VVV 1-1: Frans Swinkels (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling)
+- 1963-04-07 FC Vlaardingen - VVV 2-2: Frans Koppers (wisselminuut ontbreekt); Evert Lafaire (reserve zonder wissel in de opstelling)
+- 1963-04-13 VVV - DHC 1-1: Willy Heesakkers (wisselminuut ontbreekt); Theo Appeldoorn (reserve zonder wissel in de opstelling)
+- 1963-05-23 VVV - DWS 0-1: Harrie Steegh (wisselminuut ontbreekt); Wiel van Elderen (reserve zonder wissel in de opstelling)
+- 1963-05-26 Velox - VVV 1-0: Willy Heesakkers (wisselminuut ontbreekt); Werner Linssen (reserve zonder wissel in de opstelling)
+- 1963-06-01 VVV - Elinkwijk 2-1: Evert Lafaire (wisselminuut ontbreekt); Frans Koppers (reserve zonder wissel in de opstelling)
+- 1963-06-03 Limburgia - VVV 5-0: Jan van den Heuvel (wisselminuut ontbreekt); Jan Teeuwen (reserve zonder wissel in de opstelling)
+- 1963-06-09 VVV - FC Eindhoven 2-1: Bennie Slaats (wisselminuut ontbreekt); Hans Sleven (reserve zonder wissel in de opstelling)
+- 1963-08-25 VVV - Telstar 1-1: Friedhelm Frontzeck (wisselminuut ontbreekt); André Orval (reserve zonder wissel in de opstelling)
+- 1963-09-08 VVV - RBC Roosendaal 1-2: Geert Valentijn (wisselminuut ontbreekt); Wiel van Elderen (reserve zonder wissel in de opstelling)
+- 1963-09-22 VVV - Sittardia 1-1: Harrie Steegh (wisselminuut ontbreekt); Jac Verheijden (reserve zonder wissel in de opstelling)
+- 1963-10-13 VVV - Excelsior 1-1: Frans Derix (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling)
+- 1963-11-03 VVV - De Volewijckers 2-2: Frans Swinkels (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling)
+- 1963-12-01 SC Veendam - VVV 4-0: Harry Crompvoets (wisselminuut ontbreekt); André Orval (reserve zonder wissel in de opstelling)
+- 1964-02-02 VVV - Holland Sport 0-1: Friedhelm Frontzeck (wisselminuut ontbreekt); Arie de Oude (reserve zonder wissel in de opstelling)
+- 1964-03-15 Excelsior - VVV 0-2: Hay Lamberts (wisselminuut ontbreekt); Friedhelm Frontzeck (reserve zonder wissel in de opstelling)
+- 1964-03-30 VVV - FC Vlaardingen 1-0: Frans Swinkels (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling)
+- 1964-05-10 Velox - VVV 3-0: Frans Swinkels (wisselminuut ontbreekt); Jan van den Heuvel (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling); Friedhelm Frontzeck (reserve zonder wissel in de opstelling)
+- 1964-05-18 VVV - Willem II 3-6: Frans Swinkels (wisselminuut ontbreekt); Frans Derix (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling); Friedhelm Frontzeck (reserve zonder wissel in de opstelling)
+- 1964-08-23 Blauw Wit - VVV 4-2: Frans Swinkels (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling)
+- 1964-09-20 RBC Roosendaal - VVV 1-1: Frans Swinkels (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling)
+- 1964-11-08 SC Veendam - VVV 5-2: Frans Swinkels (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling)
+- 1964-12-06 VVV - Roda JC Kerkrade 1-2: Harrie Steegh (wisselminuut ontbreekt); Wiel van Elderen (reserve zonder wissel in de opstelling)
+- 1965-01-24 NEC - VVV 3-3: Frans Swinkels (wisselminuut ontbreekt); Karel Faasen (reserve zonder wissel in de opstelling)
+- 1965-01-31 FC Volendam - VVV 4-4: Frans de Bruin (wisselminuut ontbreekt); Jan van der Meij (reserve zonder wissel in de opstelling)
+- 1965-02-21 FC Eindhoven - VVV 2-1: Frans Swinkels (wisselminuut ontbreekt); Karel Faasen (reserve zonder wissel in de opstelling)
+- 1965-03-07 VVV - Alkmaar '54 1-3: Bennie Slaats (wisselminuut ontbreekt); Jan van der Meij (reserve zonder wissel in de opstelling)
+- 1965-03-28 VVV - SC Veendam 0-2: Harry Crompvoets (wisselminuut ontbreekt); Wim Nabben (reserve zonder wissel in de opstelling)
+- 1965-04-04 Excelsior - VVV 0-0: Frans Swinkels (wisselminuut ontbreekt); Huub Vercoulen (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling); Pierre Brueren (reserve zonder wissel in de opstelling)
+- 1965-08-22 Alkmaar '54 - VVV 2-1: Frans Derix (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling)
+- 1965-12-12 DHC - VVV 5-0: Jan Verbong (wisselminuut ontbreekt); Harry Crompvoets (reserve zonder wissel in de opstelling)
+- 1965-12-26 VVV - De Volewijckers 3-2: Frans Swinkels (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling)
+- 1966-01-16 VVV - NAC Breda 0-1: Piet Schroemges (wisselminuut ontbreekt); Frans Swinkels (reserve zonder wissel in de opstelling)
+- 1966-03-13 Xerxes - VVV 7-0: Harrie Steegh (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling)
+- 1966-04-03 VVV - Sittardia 0-0: Frans Swinkels (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling)
+- 1966-04-11 VVV - SC Cambuur 2-3: Lex van Brakel (wisselminuut ontbreekt); Jean Thans (reserve zonder wissel in de opstelling)
+- 1966-08-27 Baronie - VVV 1-0: Frans Swinkels (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling)
+- 1966-09-04 Helmond Sport - VVV 0-0: Leo Raats (wisselminuut ontbreekt); Sef Horsels (reserve zonder wissel in de opstelling)
+- 1966-10-23 Roda JC Kerkrade - VVV 2-2: Frans Swinkels (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling)
+- 1966-10-30 VVV - Limburgia 1-3: Frans Swinkels (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling)
+- 1967-01-08 SC Amersfoort - VVV 0-0: Frans Swinkels (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling)
+- 1967-01-29 VVV - Baronie 2-0: Frans Derix (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1967-02-05 ZFC - VVV 0-0: Huub Vercoulen (wisselminuut ontbreekt); Bob Vousden (reserve zonder wissel in de opstelling)
+- 1967-03-12 VVV - Helmond Sport 1-0: Frans Swinkels (wisselminuut ontbreekt); Hans Sleven (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1967-03-19 AGOVV Apeldoorn - VVV 3-2: Mat van Tienen (wisselminuut ontbreekt); Boy Nijholt (reserve zonder wissel in de opstelling)
+- 1967-05-04 Haarlem - VVV 0-0: Huub Vercoulen (wisselminuut ontbreekt); André Orval (reserve zonder wissel in de opstelling)
+- 1967-05-28 VVV - Excelsior 3-2: Huub Vercoulen (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling)
+- 1967-08-27 VVV - Blauw Wit 1-1: Frans Swinkels (wisselminuut ontbreekt); Leon Segers (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling); Huub Keijbets (reserve zonder wissel in de opstelling)
+- 1967-09-10 SVV - VVV 4-1: Huub Vercoulen (wisselminuut ontbreekt); Leon Segers (reserve zonder wissel in de opstelling)
+- 1967-09-24 Heracles Almelo - VVV 3-0: Huub Keijbets (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling)
+- 1967-10-08 FC Eindhoven - VVV 3-2: Jean Thans (wisselminuut ontbreekt); Mat van Tienen (reserve zonder wissel in de opstelling)
+- 1967-10-22 VVV - Holland Sport 0-0: Leo Raats (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling)
+- 1967-11-12 RBC Roosendaal - VVV 1-0: Jan van 't Hek (wisselminuut ontbreekt); Wiel Rouleaux (reserve zonder wissel in de opstelling)
+- 1967-11-19 VVV - Willem II 0-2: Jan van 't Hek (wisselminuut ontbreekt); Wiel Rouleaux (reserve zonder wissel in de opstelling)
+- 1967-11-26 AZ - VVV 7-0: Frans Swinkels (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling)
+- 1967-12-03 VVV - Haarlem 1-0: Jo Pepels (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1967-12-17 Elinkwijk - VVV 2-0: Karel Zwiggelaar (wisselminuut ontbreekt); Jan van 't Hek (reserve zonder wissel in de opstelling)
+- 1967-12-30 VVV - FC Eindhoven 1-0: Sef Horsels (wisselminuut ontbreekt); Karel Zwiggelaar (reserve zonder wissel in de opstelling)
+- 1968-02-04 SC Cambuur - VVV 1-0: Loek Huibers (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1968-02-11 VVV - SVV 0-0: Frans Swinkels (wisselminuut ontbreekt); Ton van Elst (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1968-02-24 VVV - Helmond Sport 0-0: Frans Swinkels (wisselminuut ontbreekt); Jan van 't Hek (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling); Karel Zwiggelaar (reserve zonder wissel in de opstelling)
+- 1968-03-03 VVV - Heracles Almelo 7-1: Huub Vercoulen (wisselminuut ontbreekt); Jan van 't Hek (reserve zonder wissel in de opstelling)
+- 1968-03-17 Racing Club Heemstede - VVV 1-0: Frans Derix (wisselminuut ontbreekt); Leon Segers (reserve zonder wissel in de opstelling)
+- 1968-03-24 PSV - VVV 4-0: Karel Zwiggelaar (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling)
+- 1968-03-31 VVV - FC Eindhoven 2-2: Jo Pepels (reserve zonder wissel in de opstelling)
+- 1968-04-07 SC Amersfoort - VVV 3-1: Frans Swinkels (wisselminuut ontbreekt); Loek Huibers (wisselminuut ontbreekt); Piet Schroemges (reserve zonder wissel in de opstelling); Don Burhenne (reserve zonder wissel in de opstelling)
+- 1968-05-12 De Volewijckers - VVV 3-0: Ger Deenen (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling)
+- 1968-05-19 VVV - RBC Roosendaal 2-0: André Orval (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling)
+- 1968-05-23 Velox - VVV 0-3: Loek Huibers (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling)
+- 1968-05-26 Willem II - VVV 4-0: Loek Huibers (wisselminuut ontbreekt); Leo Raats (reserve zonder wissel in de opstelling)
+- 1968-06-03 VVV - AZ 1-3: Leo Raats (wisselminuut ontbreekt); Loek Huibers (reserve zonder wissel in de opstelling)
+- 1968-06-09 Haarlem - VVV 3-2: Loek Huibers (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1968-06-16 VVV - Elinkwijk 3-2: Huub Vercoulen (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling)
+- 1968-08-25 Baronie - VVV 1-0: Frans Swinkels (wisselminuut ontbreekt); Piet Kooiman (wisselminuut ontbreekt); Piet Kowcz (reserve zonder wissel in de opstelling); Wim Wijnands (reserve zonder wissel in de opstelling)
+- 1968-09-08 VVV - Velox 1-1: Frans Swinkels (wisselminuut ontbreekt); Wim Wijnands (wisselminuut ontbreekt); Ed Derix (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1968-10-13 VVV - PEC Zwolle 5-3: Jan van 't Hek (wisselminuut ontbreekt); Ger Deenen (reserve zonder wissel in de opstelling)
+- 1968-11-17 FC Vlaardingen - VVV 2-0: Huub Schuurs (wisselminuut ontbreekt); Sef Horsels (reserve zonder wissel in de opstelling)
+- 1968-11-24 VVV - Roda JC Kerkrade 1-2: Jan van 't Hek (wisselminuut ontbreekt); Jo Pepels (reserve zonder wissel in de opstelling)
+- 1968-12-01 ZFC - VVV 4-1: Frans Swinkels (wisselminuut ontbreekt); Piet Kowcz (reserve zonder wissel in de opstelling)
+- 1968-12-08 VVV - EDO 1-0: Frans Swinkels (wisselminuut ontbreekt); Heinz Lowin (wisselminuut ontbreekt); Piet Kowcz (reserve zonder wissel in de opstelling); Huub Vercoulen (reserve zonder wissel in de opstelling)
+- 1969-03-09 VVV - Limburgia 0-1: André Orval (wisselminuut ontbreekt); Wim Wijnands (reserve zonder wissel in de opstelling)
+- 1969-04-07 VVV - NOAD 2-2: Ton van Elst (wisselminuut ontbreekt); Loek Huibers (reserve zonder wissel in de opstelling)
+- 1969-04-20 VVV - FC Vlaardingen 2-2: Don Burhenne (wisselminuut ontbreekt); Piet Kooiman (reserve zonder wissel in de opstelling)
+- 1969-04-27 Roda JC Kerkrade - VVV 6-2: Henk Speijcken (wisselminuut ontbreekt); Piet Kooiman (reserve zonder wissel in de opstelling)
+- 1969-05-27 AGOVV Apeldoorn - VVV 4-2: Piet Kooiman (wisselminuut ontbreekt); Tiny van Elst (reserve zonder wissel in de opstelling)
+- 1969-06-01 VVV - Zwolsche Boys 0-3: Frans Swinkels (wisselminuut ontbreekt); Piet Kowcz (reserve zonder wissel in de opstelling)
+- 1969-08-31 VVV - Limburgia 0-1: Jac Weeres (wisselminuut ontbreekt); Henk Speijcken (reserve zonder wissel in de opstelling)
+- 1969-09-07 FC Eindhoven - VVV 3-0: Jacques Hermans (wisselminuut ontbreekt); Loek Huibers (reserve zonder wissel in de opstelling)
+- 1969-09-14 VVV - SC Heerenveen 0-4: Jacques Hermans (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling)
+- 1969-09-28 VVV - Baronie 2-2: Loek Huibers (wisselminuut ontbreekt); Leo Steegs (reserve zonder wissel in de opstelling)
+- 1969-10-19 VVV - ADO Den Haag 0-6: Jan Verbong (wisselminuut ontbreekt); Piet Kooiman (reserve zonder wissel in de opstelling)
+- 1969-11-16 AGOVV Apeldoorn - VVV 2-2: Jos Simons (wisselminuut ontbreekt); Henk Speijcken (reserve zonder wissel in de opstelling); Wiel Rouleaux (reserve zonder wissel in de opstelling)
+- 1969-12-28 ZFC - VVV 2-1: Jac Weeres (wisselminuut ontbreekt); Ves Jacobs (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling); Wiel Rouleaux (reserve zonder wissel in de opstelling)
+- 1970-01-18 Limburgia - VVV 5-4: Don Burhenne (wisselminuut ontbreekt); Peter Thonen (reserve zonder wissel in de opstelling)
+- 1970-02-22 VVV - EDO 2-0: Jos Simons (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling); Wiel Rouleaux (reserve zonder wissel in de opstelling)
+- 1970-03-08 VVV - RBC Roosendaal 1-1: Wiel Rouleaux (wisselminuut ontbreekt); Peter Thonen (reserve zonder wissel in de opstelling)
+- 1970-03-15 Baronie - VVV 2-1: Jac Weeres (wisselminuut ontbreekt); Ves Jacobs (wisselminuut ontbreekt); Henk Speijcken (reserve zonder wissel in de opstelling); Wiel Rouleaux (reserve zonder wissel in de opstelling)
+- 1970-03-22 SC Heerenveen - VVV 2-1: Henk Speijcken (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling)
+- 1970-03-30 VVV - FC Wageningen 3-1: Leo Vervoort (wisselminuut ontbreekt); Mat Teeuwen (reserve zonder wissel in de opstelling)
+- 1970-04-05 SC Drente - VVV 2-3: Leo Vervoort (wisselminuut ontbreekt); Mat Teeuwen (reserve zonder wissel in de opstelling)
+- 1970-04-12 NOAD - VVV 3-0: Jos Simons (wisselminuut ontbreekt); Henk Speijcken (reserve zonder wissel in de opstelling)
+- 1970-04-26 Roda JC Kerkrade - VVV 1-0: Piet Kooiman (wisselminuut ontbreekt); Ves Jacobs (wisselminuut ontbreekt); Peter Thonen (reserve zonder wissel in de opstelling); Wiel Rouleaux (reserve zonder wissel in de opstelling)
+- 1970-05-10 PEC Zwolle - VVV 3-1: Leo Vervoort (wisselminuut ontbreekt); Wiel Rouleaux (wisselminuut ontbreekt); Mat Teeuwen (reserve zonder wissel in de opstelling); Leo Steegs (reserve zonder wissel in de opstelling)
+- 1970-05-31 VVV - SC Gooiland 1-4: Jacques Hermans (wisselminuut ontbreekt); Henk Speijcken (wisselminuut ontbreekt); Harald Stoter (reserve zonder wissel in de opstelling); Wiel Rouleaux (reserve zonder wissel in de opstelling)
+- 1970-08-16 Sparta Rotterdam - VVV 2-1: Jan Verbong (wisselminuut ontbreekt); Jac Weeres (wisselminuut ontbreekt); Hay Holthuijsen (reserve zonder wissel in de opstelling); Jan Erdkamp (reserve zonder wissel in de opstelling)
+- 1970-08-23 RBC Roosendaal - VVV 3-2: Jacques Hermans (wisselminuut ontbreekt); Jos Simons (wisselminuut ontbreekt); Ves Jacobs (reserve zonder wissel in de opstelling); Hay Holthuijsen (reserve zonder wissel in de opstelling)
+- 1970-08-30 VVV - FC Eindhoven 1-1: Harald Stoter (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Hay Holthuijsen (reserve zonder wissel in de opstelling); Jan Erdkamp (reserve zonder wissel in de opstelling)
+- 1970-09-06 Baronie - VVV 3-1: Hay Holthuijsen (wisselminuut ontbreekt); Jac Weeres (wisselminuut ontbreekt); Jan Erdkamp (reserve zonder wissel in de opstelling); Peter Thonen (reserve zonder wissel in de opstelling)
+- 1970-09-13 VVV - Limburgia 0-0: Jac Weeres (wisselminuut ontbreekt); Piet Kooiman (reserve zonder wissel in de opstelling)
+- 1970-09-20 De Volewijckers - VVV 5-1: Harald Stoter (wisselminuut ontbreekt); Piet Kooiman (wisselminuut ontbreekt); Wiel Rouleaux (reserve zonder wissel in de opstelling); Jac Weeres (reserve zonder wissel in de opstelling)
+- 1970-09-27 VVV - EDO 3-1: Peter Thonen (wisselminuut ontbreekt); Wiel Smets (reserve zonder wissel in de opstelling)
+- 1970-10-04 Racing Club Heemstede - VVV 0-2: Jan Erdkamp (wisselminuut ontbreekt); Piet Pala (reserve zonder wissel in de opstelling)
+- 1970-10-18 VVV - ZFC 2-1: Ves Jacobs (wisselminuut ontbreekt); Jan Erdkamp (reserve zonder wissel in de opstelling)
+- 1970-10-25 SC Gooiland - VVV 2-3: André Orval (wisselminuut ontbreekt); Piet Vossen (reserve zonder wissel in de opstelling)
+- 1970-11-01 VVV - AGOVV Apeldoorn 0-1: Jos Simons (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling)
+- 1970-11-15 PEC Zwolle - VVV 1-2: André Orval (wisselminuut ontbreekt); Wiel Smets (reserve zonder wissel in de opstelling)
+- 1970-11-22 VVV - NOAD 0-0: Jan Verbong (wisselminuut ontbreekt); Jac Weeres (wisselminuut ontbreekt); Ves Jacobs (reserve zonder wissel in de opstelling); Jan Erdkamp (reserve zonder wissel in de opstelling)
+- 1970-11-29 Roda JC Kerkrade - VVV 1-0: Jacques Hermans (wisselminuut ontbreekt); Wim Janssen (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling); Jan Erdkamp (reserve zonder wissel in de opstelling)
+- 1970-12-06 VVV - SC Drente 1-1: Jan Verbong (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling)
+- 1970-12-20 FC Vlaardingen - VVV 3-3: Ves Jacobs (wisselminuut ontbreekt); Wiel Smets (reserve zonder wissel in de opstelling)
+- 1971-01-17 FC Eindhoven - VVV 2-0: Piet Schroemges (wisselminuut ontbreekt); Huub Schuurs (wisselminuut ontbreekt); Mat Teeuwen (reserve zonder wissel in de opstelling); Joop Hendricks (reserve zonder wissel in de opstelling)
+- 1971-01-24 VVV - Baronie 1-0: Jos Simons (wisselminuut ontbreekt); Ves Jacobs (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling); Jan Erdkamp (reserve zonder wissel in de opstelling)
+- 1971-01-31 Limburgia - VVV 1-0: Piet Vossen (wisselminuut ontbreekt); Harald Stoter (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling); Ves Jacobs (reserve zonder wissel in de opstelling)
+- 1971-02-07 VVV - Hermes DVS 1-2: Harald Stoter (wisselminuut ontbreekt); Ves Jacobs (reserve zonder wissel in de opstelling)
+- 1971-03-14 VVV - RBC Roosendaal 2-1: Wiel Smets (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling); Wim Janssen (reserve zonder wissel in de opstelling)
+- 1971-03-28 VVV - SC Gooiland 1-1: Jos Simons (wisselminuut ontbreekt); Harrie Heijnen (wisselminuut ontbreekt); Wiel Smets (reserve zonder wissel in de opstelling); Joop Hendricks (reserve zonder wissel in de opstelling)
+- 1971-05-09 VVV - Roda JC Kerkrade 1-1: Huub Schuurs (wisselminuut ontbreekt); Wiel Smets (reserve zonder wissel in de opstelling)
+- 1971-05-16 SC Drente - VVV 0-2: André Orval (wisselminuut ontbreekt); Harrie Heijnen (wisselminuut ontbreekt); Wiel Smets (reserve zonder wissel in de opstelling); Piet Kooiman (reserve zonder wissel in de opstelling)
+- 1971-05-31 VVV - FC Vlaardingen 0-2: Jacques Hermans (wisselminuut ontbreekt); Harald Stoter (wisselminuut ontbreekt); Piet Kooiman (reserve zonder wissel in de opstelling); Jan Erdkamp (reserve zonder wissel in de opstelling)
+- 1971-08-15 VVV - FC Vlaardingen 1-2: Jos Simons (wisselminuut ontbreekt); Rini van den Bergh (reserve zonder wissel in de opstelling)
+- 1971-08-18 PEC Zwolle - VVV 3-3: Jacques Hermans (wisselminuut ontbreekt); Wim Verhoeven (wisselminuut ontbreekt); André Orval (reserve zonder wissel in de opstelling); Rini van den Bergh (reserve zonder wissel in de opstelling)
+- 1971-08-22 FC Eindhoven - VVV 2-1: Jan van 't Hek (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); André Orval (reserve zonder wissel in de opstelling); Rini van den Bergh (reserve zonder wissel in de opstelling)
+- 1971-08-25 VVV - SC Veendam 3-1: Harrie Heijnen (wisselminuut ontbreekt); Ves Jacobs (reserve zonder wissel in de opstelling)
+- 1971-08-29 VVV - Fortuna Sittard 2-0: Jos Simons (wisselminuut ontbreekt); Jan van 't Hek (reserve zonder wissel in de opstelling)
+- 1971-09-05 SC Cambuur - VVV 0-2: Jos Simons (wisselminuut ontbreekt); Ves Jacobs (reserve zonder wissel in de opstelling)
+- 1971-09-12 VVV - Blauw Wit 0-0: Jacques Hermans (wisselminuut ontbreekt); Jan van 't Hek (reserve zonder wissel in de opstelling)
+- 1971-09-19 FC Dordrecht - VVV 1-1: Jan Verbong (wisselminuut ontbreekt); Jos Simons (wisselminuut ontbreekt); Rini van den Bergh (reserve zonder wissel in de opstelling); Jan van 't Hek (reserve zonder wissel in de opstelling)
+- 1971-09-26 VVV - SC Amersfoort 1-0: André Orval (wisselminuut ontbreekt); Wim Verhoeven (wisselminuut ontbreekt); Rini van den Bergh (reserve zonder wissel in de opstelling); Jan van 't Hek (reserve zonder wissel in de opstelling)
+- 1971-10-03 Haarlem - VVV 1-0: Jan Verbong (wisselminuut ontbreekt); Wim Verhoeven (wisselminuut ontbreekt); Ves Jacobs (reserve zonder wissel in de opstelling); Rini van den Bergh (reserve zonder wissel in de opstelling)
+- 1971-10-09 VVV - Helmond Sport 4-0: André Orval (wisselminuut ontbreekt); Rini van den Bergh (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling); Wim Verhoeven (reserve zonder wissel in de opstelling)
+- 1971-10-17 VVV - AZ 0-0: Ves Jacobs (wisselminuut ontbreekt); Boy Politiek (reserve zonder wissel in de opstelling); Rini van den Bergh (reserve zonder wissel in de opstelling)
+- 1971-10-31 SVV - VVV 2-0: Jacques Hermans (wisselminuut ontbreekt); Wim Verhoeven (wisselminuut ontbreekt); Harald Stoter (reserve zonder wissel in de opstelling); Rini van den Bergh (reserve zonder wissel in de opstelling)
+- 1971-11-14 Roda JC Kerkrade - VVV 2-1: Wim Verhoeven (wisselminuut ontbreekt); Ves Jacobs (reserve zonder wissel in de opstelling)
+- 1971-11-21 VVV - SC Heerenveen 0-1: Jos Simons (wisselminuut ontbreekt); Ves Jacobs (wisselminuut ontbreekt); Boy Politiek (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1971-11-28 De Volewijckers - VVV 0-0: Jacques Hermans (wisselminuut ontbreekt); Boy Politiek (wisselminuut ontbreekt); Ves Jacobs (reserve zonder wissel in de opstelling); Wim Verhoeven (reserve zonder wissel in de opstelling)
+- 1971-12-05 VVV - De Graafschap 1-0: Boy Politiek (wisselminuut ontbreekt); Harald Stoter (reserve zonder wissel in de opstelling)
+- 1971-12-12 Heracles Almelo - VVV 3-0: Harald Stoter (wisselminuut ontbreekt); Joop de Klerk (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling); Wim Verhoeven (reserve zonder wissel in de opstelling)
+- 1971-12-19 VVV - Willem II 3-1: André Orval (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1971-12-26 Willem II - VVV 0-0: Wim Verhoeven (wisselminuut ontbreekt); Harrie Heijnen (reserve zonder wissel in de opstelling)
+- 1972-01-09 VVV - MVV Maastricht 0-1: André Orval (wisselminuut ontbreekt); Ves Jacobs (reserve zonder wissel in de opstelling)
+- 1972-01-16 VVV - PEC Zwolle 1-2: André Orval (wisselminuut ontbreekt); Ves Jacobs (reserve zonder wissel in de opstelling)
+- 1972-02-06 VVV - FC Eindhoven 1-0: Jos Simons (wisselminuut ontbreekt); Ves Jacobs (reserve zonder wissel in de opstelling)
+- 1972-02-27 Helmond Sport - VVV 3-1: Huub Schuurs (wisselminuut ontbreekt); Wim Verhoeven (reserve zonder wissel in de opstelling)
+- 1972-03-05 FC Vlaardingen - VVV 1-0: Boy Politiek (wisselminuut ontbreekt); Don Burhenne (wisselminuut ontbreekt); Piet Pala (reserve zonder wissel in de opstelling); Jos Simons (reserve zonder wissel in de opstelling)
+- 1972-03-12 Fortuna Sittard - VVV 2-0: André Orval (wisselminuut ontbreekt); Jos Simons (wisselminuut ontbreekt); Boy Politiek (reserve zonder wissel in de opstelling); Harrie Heijnen (reserve zonder wissel in de opstelling)
+- 1972-03-19 VVV - SC Cambuur 1-1: Huub Schuurs (wisselminuut ontbreekt); Jac Weeres (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling); Don Burhenne (reserve zonder wissel in de opstelling)
+- 1972-04-03 VVV - FC Dordrecht 1-1: Wim Verhoeven (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1972-04-09 SC Amersfoort - VVV 2-0: André Orval (wisselminuut ontbreekt); Don Burhenne (wisselminuut ontbreekt); Wiel Smets (reserve zonder wissel in de opstelling); Jan van 't Hek (reserve zonder wissel in de opstelling)
+- 1972-04-16 VVV - Haarlem 1-3: Piet Pala (wisselminuut ontbreekt); Jac Weeres (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling); Wim Verhoeven (reserve zonder wissel in de opstelling)
+- 1972-04-23 AZ - VVV 4-0: Jacques Hermans (wisselminuut ontbreekt); Henk Rayer (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling); André Orval (reserve zonder wissel in de opstelling)
+- 1972-05-07 VVV - SVV 0-2: Jacques Hermans (wisselminuut ontbreekt); André Orval (wisselminuut ontbreekt); Jos Simons (reserve zonder wissel in de opstelling); Ves Jacobs (reserve zonder wissel in de opstelling)
+- 1972-05-11 VVV - Heracles Almelo 1-1: Huub Schuurs (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling)
+- 1972-05-14 FC Wageningen - VVV 1-1: Wim Verhoeven (wisselminuut ontbreekt); Ves Jacobs (reserve zonder wissel in de opstelling)
+- 1972-05-22 VVV - Roda JC Kerkrade 2-2: Wim Verhoeven (wisselminuut ontbreekt); Wiel Smets (reserve zonder wissel in de opstelling)
+- 1972-06-04 VVV - De Volewijckers 2-0: Ves Jacobs (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling)
+- 1972-08-13 VVV - Roda JC Kerkrade 1-1: Huub Vercoulen (wisselminuut ontbreekt); Hans Pelzer (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling); Jos Simons (reserve zonder wissel in de opstelling)
+- 1972-08-16 FC Vlaardingen - VVV 2-0: Piet Pala (wisselminuut ontbreekt); Jos Simons (wisselminuut ontbreekt); Wim Verhoeven (reserve zonder wissel in de opstelling); Jac Weeres (reserve zonder wissel in de opstelling)
+- 1972-08-20 De Graafschap - VVV 0-0: Joop de Klerk (wisselminuut ontbreekt); Gerrit Kramer (wisselminuut ontbreekt); Harrie Heijnen (reserve zonder wissel in de opstelling); Wim Verhoeven (reserve zonder wissel in de opstelling)
+- 1972-08-23 VVV - Heracles Almelo 1-2: Joop Hendricks (wisselminuut ontbreekt); Gerrit van Tilburg (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Wiel Smets (reserve zonder wissel in de opstelling)
+- 1972-08-27 VVV - FC Wageningen 0-5: Henk Rayer (wisselminuut ontbreekt); Wim Verhoeven (reserve zonder wissel in de opstelling)
+- 1972-09-03 SC Cambuur - VVV 1-0: Piet Pala (wisselminuut ontbreekt); Jos Simons (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling); Hay Hendrickx (reserve zonder wissel in de opstelling)
+- 1972-09-10 VVV - FC Volendam 1-4: Wiel Smets (wisselminuut ontbreekt); Gerrit van Tilburg (wisselminuut ontbreekt); Gerrit Kramer (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1972-09-17 PEC Zwolle - VVV 0-0: Jos Simons (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1972-09-24 Fortuna Sittard - VVV 0-0: Jan Verbong (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1972-10-01 VVV - SVV 0-0: Jos Simons (wisselminuut ontbreekt); Harrie Heijnen (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling); Jac Weeres (reserve zonder wissel in de opstelling)
+- 1972-10-08 Helmond Sport - VVV 1-1: Jos Simons (wisselminuut ontbreekt); Harrie Heijnen (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling); Ves Jacobs (reserve zonder wissel in de opstelling)
+- 1972-10-15 VVV - FC Eindhoven 1-0: Joop Hendricks (wisselminuut ontbreekt); Harrie Heijnen (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling); Jos Simons (reserve zonder wissel in de opstelling)
+- 1972-10-22 SC Amersfoort - VVV 1-1: Piet Pala (wisselminuut ontbreekt); Harrie Heijnen (wisselminuut ontbreekt); Jos Simons (reserve zonder wissel in de opstelling); Jac Weeres (reserve zonder wissel in de opstelling)
+- 1972-10-29 VVV - FC Wageningen 2-0: Jos Simons (wisselminuut ontbreekt); Joop de Klerk (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling); Hay Hendrickx (reserve zonder wissel in de opstelling)
+- 1972-11-05 VVV - FC Dordrecht 3-0: Joop Hendricks (wisselminuut ontbreekt); Hay Hendrickx (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling); Hans Mulder (reserve zonder wissel in de opstelling)
+- 1972-11-12 Vitesse - VVV 4-0: Jos Simons (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling); Harrie Heijnen (reserve zonder wissel in de opstelling)
+- 1972-11-19 VVV - De Volewijckers 0-0: Joop Hendricks (wisselminuut ontbreekt); Hay Hendrickx (wisselminuut ontbreekt); Harrie Heijnen (reserve zonder wissel in de opstelling); Jac Weeres (reserve zonder wissel in de opstelling)
+- 1972-11-26 VVV - SC Heerenveen 1-1: Huub Vercoulen (wisselminuut ontbreekt); Harrie Heijnen (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Jac Weeres (reserve zonder wissel in de opstelling)
+- 1972-12-03 SC Veendam - VVV 0-0: Joop Hendricks (wisselminuut ontbreekt); Harrie Heijnen (wisselminuut ontbreekt); Hans Mulder (reserve zonder wissel in de opstelling); Jos Simons (reserve zonder wissel in de opstelling)
+- 1972-12-10 Elinkwijk - VVV 2-0: Piet Pala (wisselminuut ontbreekt); Jos Simons (wisselminuut ontbreekt); Hay Hendrickx (reserve zonder wissel in de opstelling); Harrie Heijnen (reserve zonder wissel in de opstelling)
+- 1972-12-17 VVV - Willem II 3-0: Wiel Smets (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Hans Mulder (reserve zonder wissel in de opstelling); Wim Janssen (reserve zonder wissel in de opstelling)
+- 1972-12-24 Willem II - VVV 2-1: Don Burhenne (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Hans Mulder (reserve zonder wissel in de opstelling); Huub Vercoulen (reserve zonder wissel in de opstelling)
+- 1973-01-07 De Volewijckers - VVV 2-0: Huub Vercoulen (wisselminuut ontbreekt); Hans Mulder (wisselminuut ontbreekt); Gerrit van Tilburg (reserve zonder wissel in de opstelling); Wiel Smets (reserve zonder wissel in de opstelling)
+- 1973-01-14 VVV - FC Vlaardingen 0-0: Huub Schuurs (wisselminuut ontbreekt); Hay Hendrickx (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling); Huub Vercoulen (reserve zonder wissel in de opstelling)
+- 1973-01-21 Heracles Almelo - VVV 1-0: Wiel Smets (wisselminuut ontbreekt); Don Burhenne (wisselminuut ontbreekt); Jac Weeres (reserve zonder wissel in de opstelling); Wim Verhoeven (reserve zonder wissel in de opstelling)
+- 1973-02-11 VVV - De Graafschap 1-1: Piet Pala (wisselminuut ontbreekt); Harrie Heijnen (wisselminuut ontbreekt); Wiel Smets (reserve zonder wissel in de opstelling); Wim Verhoeven (reserve zonder wissel in de opstelling)
+- 1973-02-25 FC Wageningen - VVV 2-0: Gerrit van Tilburg (wisselminuut ontbreekt); Piet Pala (reserve zonder wissel in de opstelling)
+- 1973-03-03 VVV - SC Cambuur 1-2: Piet Schroemges (wisselminuut ontbreekt); Don Burhenne (wisselminuut ontbreekt); Mat Teeuwen (reserve zonder wissel in de opstelling); Harrie Heijnen (reserve zonder wissel in de opstelling)
+- 1973-03-11 FC Volendam - VVV 3-1: Mat Teeuwen (wisselminuut ontbreekt); Huub Vercoulen (wisselminuut ontbreekt); Jacques Ewalts (reserve zonder wissel in de opstelling); Ves Jacobs (reserve zonder wissel in de opstelling)
+- 1973-03-18 VVV - PEC Zwolle 2-1: Wiel Smets (wisselminuut ontbreekt); Harrie Heijnen (wisselminuut ontbreekt); Don Burhenne (reserve zonder wissel in de opstelling); Wim Verhoeven (reserve zonder wissel in de opstelling)
+- 1973-03-25 VVV - Fortuna Sittard 2-1: Piet Pala (wisselminuut ontbreekt); Harrie Heijnen (wisselminuut ontbreekt); Wiel Smets (reserve zonder wissel in de opstelling); Wim Verhoeven (reserve zonder wissel in de opstelling)
+- 1973-04-01 SVV - VVV 2-0: Wim Verhoeven (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1973-04-08 VVV - Helmond Sport 0-0: Dick Hoogendorp (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1973-04-15 FC Eindhoven - VVV 1-0: Joop Hendricks (wisselminuut ontbreekt); Wiel Smets (wisselminuut ontbreekt); Wim Janssen (reserve zonder wissel in de opstelling); Dick Hoogendorp (reserve zonder wissel in de opstelling)
+- 1973-04-23 VVV - SC Amersfoort 1-1: Don Burhenne (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Wiel Smets (reserve zonder wissel in de opstelling)
+- 1973-04-29 FC Dordrecht - VVV 0-1: Jan Verbong (wisselminuut ontbreekt); Harrie Heijnen (reserve zonder wissel in de opstelling)
+- 1973-05-06 VVV - Vitesse 0-1: Joop de Klerk (wisselminuut ontbreekt); Don Burhenne (wisselminuut ontbreekt); Wim Verhoeven (reserve zonder wissel in de opstelling); Harrie Heijnen (reserve zonder wissel in de opstelling)
+- 1973-05-13 SC Heerenveen - VVV 1-0: Wim Verhoeven (wisselminuut ontbreekt); Wim Janssen (reserve zonder wissel in de opstelling)
+- 1973-05-20 VVV - SC Veendam 2-2: Huub Vercoulen (wisselminuut ontbreekt); Jacques Hermans (wisselminuut ontbreekt); Wiel Smets (reserve zonder wissel in de opstelling); Harrie Heijnen (reserve zonder wissel in de opstelling)
+- 1973-08-12 SC Amersfoort - VVV 2-0: Piet Pala (wisselminuut ontbreekt); Hans Mulder (reserve zonder wissel in de opstelling)
+- 1973-08-19 VVV - FC Den Bosch 2-2: Jan Verbong (wisselminuut ontbreekt); Hans Mulder (reserve zonder wissel in de opstelling)
+- 1973-08-22 Fortuna Sittard - VVV 3-1: Huub Vercoulen (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Wiel Smets (reserve zonder wissel in de opstelling); Joop Hendricks (reserve zonder wissel in de opstelling)
+- 1973-08-26 VVV - SVV 4-1: Kees Jansen (wisselminuut ontbreekt); Gerrit van Tilburg (wisselminuut ontbreekt); Wiel Smets (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1973-09-02 VVV - FC Dordrecht 1-2: Joop de Klerk (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1973-09-09 SVV - VVV 0-0: Jacques Hermans (wisselminuut ontbreekt); Gerrit Kramer (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1973-09-16 VVV - PEC Zwolle 0-2: Piet Pala (wisselminuut ontbreekt); Albert van der Weide (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling); Hay Hendrickx (reserve zonder wissel in de opstelling)
+- 1973-09-23 SC Veendam - VVV 2-2: Piet Schroemges (wisselminuut ontbreekt); Piet Pala (wisselminuut ontbreekt); Jacques Ewalts (reserve zonder wissel in de opstelling); Kees Jansen (reserve zonder wissel in de opstelling)
+- 1973-09-30 VVV - Vitesse 1-0: Kees Jansen (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1973-10-07 Heracles Almelo - VVV 0-1: Albert van der Weide (wisselminuut ontbreekt); Hay Hendrickx (reserve zonder wissel in de opstelling)
+- 1973-10-14 VVV - SC Cambuur 1-0: Piet Pala (wisselminuut ontbreekt); Huub Schuurs (reserve zonder wissel in de opstelling)
+- 1973-10-28 VVV - Excelsior 1-1: Piet Pala (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Gerrit Kramer (reserve zonder wissel in de opstelling); Hay Hendrickx (reserve zonder wissel in de opstelling)
+- 1973-11-03 FC Volendam - VVV 1-1: Piet Pala (wisselminuut ontbreekt); Albert van der Weide (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Hay Hendrickx (reserve zonder wissel in de opstelling)
+- 1973-11-10 FC Twente - VVV 2-0: Joop Hendricks (wisselminuut ontbreekt); Hay Hendrickx (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling); Gerrit Kramer (reserve zonder wissel in de opstelling)
+- 1973-11-17 FC Wageningen - VVV 1-0: Wiel Smets (wisselminuut ontbreekt); Hay Hendrickx (wisselminuut ontbreekt); Gerrit Kramer (reserve zonder wissel in de opstelling); Albert van der Weide (reserve zonder wissel in de opstelling)
+- 1973-11-24 VVV - FC Vlaardingen 0-1: Huub Schuurs (wisselminuut ontbreekt); Joop de Klerk (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling); Hay Hendrickx (reserve zonder wissel in de opstelling)
+- 1973-12-09 VVV - Helmond Sport 1-1: Huub Vercoulen (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1973-12-23 VVV - FC Wageningen 0-1: Huub Vercoulen (wisselminuut ontbreekt); Mikan Jovanovic (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling); Gerrit Kramer (reserve zonder wissel in de opstelling)
+- 1973-12-26 FC Eindhoven - VVV 1-1: Kees Jansen (wisselminuut ontbreekt); Albert van der Weide (reserve zonder wissel in de opstelling)
+- 1973-12-30 Willem II - VVV 2-1: Wim Janssen (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling); Albert van der Weide (reserve zonder wissel in de opstelling)
+- 1974-01-05 SC Heerenveen - VVV 2-0: Piet Pala (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1974-01-13 VVV - Fortuna Sittard 0-0: Wiel Smets (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling)
+- 1974-01-20 De Volewijckers - VVV 0-2: Huub Vercoulen (wisselminuut ontbreekt); Lorenz Hilkes (wisselminuut ontbreekt); Wiel Smets (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1974-01-27 VVV - SC Amersfoort 2-2: Huub Vercoulen (wisselminuut ontbreekt); Lorenz Hilkes (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Gerrit Kramer (reserve zonder wissel in de opstelling)
+- 1974-02-03 FC Den Bosch - VVV 1-1: Jacques Hermans (wisselminuut ontbreekt); Albert van der Weide (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Gerrit Kramer (reserve zonder wissel in de opstelling)
+- 1974-02-10 FC Dordrecht - VVV 3-3: Piet Schroemges (wisselminuut ontbreekt); Jacques Ewalts (reserve zonder wissel in de opstelling)
+- 1974-02-17 VVV - SVV 2-0: Joop de Klerk (wisselminuut ontbreekt); Gerrit Kramer (reserve zonder wissel in de opstelling)
+- 1974-03-03 PEC Zwolle - VVV 3-3: Lorenz Hilkes (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1974-03-10 VVV - SC Veendam 3-3: Marty van den Tillaar (wisselminuut ontbreekt); Joop Hendricks (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling); Gerrit Kramer (reserve zonder wissel in de opstelling)
+- 1974-03-17 Vitesse - VVV 4-3: Piet Pala (wisselminuut ontbreekt); Lorenz Hilkes (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1974-03-24 VVV - Heracles Almelo 5-1: Huub Schuurs (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1974-03-31 SC Cambuur - VVV 3-0: Jacques Hermans (wisselminuut ontbreekt); Marty van den Tillaar (reserve zonder wissel in de opstelling)
+- 1974-04-07 VVV - Willem II 1-1: Piet Schroemges (wisselminuut ontbreekt); Jacques Ewalts (reserve zonder wissel in de opstelling)
+- 1974-04-15 Excelsior - VVV 2-0: Gerrit Kramer (wisselminuut ontbreekt); Joop Hendricks (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1974-04-21 VVV - FC Volendam 0-0: Joop Hendricks (wisselminuut ontbreekt); Gerrit Kramer (reserve zonder wissel in de opstelling)
+- 1974-04-28 FC Vlaardingen - VVV 1-1: Joop Hendricks (wisselminuut ontbreekt); Albert van der Weide (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1974-05-05 VVV - FC Eindhoven 2-1: Gerrit van Tilburg (wisselminuut ontbreekt); Piet Pala (reserve zonder wissel in de opstelling)
+- 1974-05-12 Helmond Sport - VVV 2-1: Lorenz Hilkes (wisselminuut ontbreekt); Gerrit Kramer (reserve zonder wissel in de opstelling)
+- 1974-05-19 VVV - De Volewijckers 1-1: Jacques Hermans (wisselminuut ontbreekt); Hans Mulder (wisselminuut ontbreekt); Gerrit Kramer (reserve zonder wissel in de opstelling); Joop Hendricks (reserve zonder wissel in de opstelling)
+- 1974-08-18 Willem II - VVV 3-0: Jacques Hermans (wisselminuut ontbreekt); Marty van den Tillaar (wisselminuut ontbreekt); Gerrit Kramer (reserve zonder wissel in de opstelling); Kees Jansen (reserve zonder wissel in de opstelling)
+- 1974-08-21 FC Volendam - VVV 3-2: Marty van den Tillaar (wisselminuut ontbreekt); Hans Mulder (reserve zonder wissel in de opstelling)
+- 1974-09-01 Vitesse - VVV 1-1: Huub Vercoulen (wisselminuut ontbreekt); Huub Schuurs (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling); Gerrit Kramer (reserve zonder wissel in de opstelling)
+- 1974-09-08 VVV - Fortuna Sittard 1-2: Piet Driessen (wisselminuut ontbreekt); Hans Mulder (reserve zonder wissel in de opstelling)
+- 1974-09-15 FC Vlaardingen - VVV 0-3: Piet Pala (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Hans Mulder (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1974-09-22 VVV - Heracles Almelo 1-0: Kees Jansen (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1974-09-29 FC Eindhoven - VVV 0-0: Hans Mulder (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Kees Jansen (reserve zonder wissel in de opstelling)
+- 1974-10-06 VVV - Vitesse 5-1: Jan Verbong (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Marty van den Tillaar (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1974-10-13 VVV - Helmond Sport 4-0: Jan Verbong (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Marty van den Tillaar (reserve zonder wissel in de opstelling)
+- 1974-10-20 SC Heerenveen - VVV 3-1: Piet Pala (wisselminuut ontbreekt); Albert van der Weide (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Marty van den Tillaar (reserve zonder wissel in de opstelling)
+- 1974-10-27 VVV - FC Den Bosch 0-0: Marinus van Dinter (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Marty van den Tillaar (reserve zonder wissel in de opstelling)
+- 1974-11-03 FC Dordrecht - VVV 1-1: Piet Pala (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Piet Driessen (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1974-11-10 VVV - SC Veendam 4-0: Gerrit Kramer (wisselminuut ontbreekt); Joop de Klerk (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1974-11-17 PEC Zwolle - VVV 0-0: Eddy Sobczak (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Jacques Ewalts (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1974-11-24 AZ - VVV 2-0: Joop de Klerk (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Piet Driessen (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1974-12-01 VVV - SC Amersfoort 0-0: Marty van den Tillaar (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling); Piet Driessen (reserve zonder wissel in de opstelling)
+- 1974-12-08 SVV - VVV 2-3: Jan Verbong (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Piet Driessen (reserve zonder wissel in de opstelling)
+- 1974-12-15 VVV - FC Volendam 1-0: Huub Vercoulen (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Marty van den Tillaar (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1975-01-05 SC Cambuur - VVV 2-1: Huub Vercoulen (wisselminuut ontbreekt); Marty van den Tillaar (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Klaus Berkigt (reserve zonder wissel in de opstelling)
+- 1975-01-12 VVV - Willem II 2-0: Jan Verbong (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Piet Driessen (reserve zonder wissel in de opstelling)
+- 1975-01-19 FC Groningen - VVV 2-0: Huub Schuurs (wisselminuut ontbreekt); Marty van den Tillaar (wisselminuut ontbreekt); Piet Pala (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1975-01-26 VVV - Vitesse 0-0: Huub Vercoulen (wisselminuut ontbreekt); Piet Driessen (wisselminuut ontbreekt); Piet Pala (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1975-02-02 Fortuna Sittard - VVV 1-1: Joop de Klerk (wisselminuut ontbreekt); Piet Driessen (reserve zonder wissel in de opstelling)
+- 1975-02-16 VVV - FC Vlaardingen 1-0: Albert van der Weide (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling); Piet Driessen (reserve zonder wissel in de opstelling)
+- 1975-03-02 VVV - FC Eindhoven 5-0: Kees Jansen (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1975-03-09 Helmond Sport - VVV 1-1: Kees Jansen (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1975-03-23 FC Den Bosch - VVV 0-0: Joop de Klerk (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Piet Driessen (reserve zonder wissel in de opstelling); Huub Boots (reserve zonder wissel in de opstelling)
+- 1975-03-29 VVV - NEC 1-1: Piet Driessen (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1975-03-31 NEC - VVV 1-1: Marty van den Tillaar (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1975-04-06 VVV - FC Dordrecht 5-0: Gerrit Kramer (wisselminuut ontbreekt); Albert van der Weide (wisselminuut ontbreekt); Huub Boots (reserve zonder wissel in de opstelling); Eddy Beckers (reserve zonder wissel in de opstelling)
+- 1975-04-13 SC Veendam - VVV 0-3: Mikan Jovanovic (wisselminuut ontbreekt); Piet Driessen (reserve zonder wissel in de opstelling)
+- 1975-04-20 VVV - PEC Zwolle 1-1: Joop de Klerk (wisselminuut ontbreekt); Piet Driessen (reserve zonder wissel in de opstelling)
+- 1975-04-27 SC Amersfoort - VVV 2-1: Jan Verbong (wisselminuut ontbreekt); Piet Driessen (reserve zonder wissel in de opstelling)
+- 1975-05-04 VVV - SVV 2-0: Gerrit Kramer (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Eddy Beckers (reserve zonder wissel in de opstelling); Piet Driessen (reserve zonder wissel in de opstelling)
+- 1975-05-11 VVV - SC Cambuur 4-0: Kees Jansen (wisselminuut ontbreekt); Piet Driessen (reserve zonder wissel in de opstelling)
+- 1975-08-24 SC Heerenveen - VVV 0-0: Jan Verbong (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1975-08-27 VVV - Willem II 1-0: Albert van der Weide (wisselminuut ontbreekt); Stefan Kurcinac (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Marty van den Tillaar (reserve zonder wissel in de opstelling)
+- 1975-08-31 VVV - Helmond Sport 1-0: Mikan Jovanovic (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling); Marty van den Tillaar (reserve zonder wissel in de opstelling)
+- 1975-09-07 SC Cambuur - VVV 2-2: Huub Vercoulen (wisselminuut ontbreekt); Ger van Rosmalen (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling); Marty van den Tillaar (reserve zonder wissel in de opstelling)
+- 1975-09-14 FC Den Bosch - VVV 2-1: Jan Verbong (wisselminuut ontbreekt); Marty van den Tillaar (reserve zonder wissel in de opstelling)
+- 1975-09-21 VVV - FC Groningen 3-1: Jan Verbong (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling); Albert van der Weide (reserve zonder wissel in de opstelling)
+- 1975-09-28 FC Volendam - VVV 0-1: Stefan Kurcinac (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1975-10-05 VVV - SC Amersfoort 3-1: Kees Jansen (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1975-10-11 Go Ahead Eagles - VVV 2-0: Ger van Rosmalen (wisselminuut ontbreekt); Joop de Klerk (wisselminuut ontbreekt); Stefan Kurcinac (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1975-10-19 Fortuna Sittard - VVV 0-1: Marinus van Dinter (wisselminuut ontbreekt); Joop de Klerk (wisselminuut ontbreekt); Stefan Kurcinac (reserve zonder wissel in de opstelling); Jos Klingen (reserve zonder wissel in de opstelling)
+- 1975-10-26 VVV - FC Dordrecht 2-1: Marty van den Tillaar (wisselminuut ontbreekt); Albert van der Weide (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling); Jos Klingen (reserve zonder wissel in de opstelling)
+- 1975-11-02 Vitesse - VVV 1-1: Jacques Hermans (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1975-11-09 VVV - SC Cambuur 4-0: Jos Klingen (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Jacques Hermans (reserve zonder wissel in de opstelling)
+- 1975-11-16 PEC Zwolle - VVV 3-1: Huub Vercoulen (wisselminuut ontbreekt); Ger van Rosmalen (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Gerrit Kramer (reserve zonder wissel in de opstelling)
+- 1975-11-23 VVV - SVV 2-1: Huub Vercoulen (wisselminuut ontbreekt); Stefan Kurcinac (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Gerrit Kramer (reserve zonder wissel in de opstelling)
+- 1975-11-30 VVV - Heracles Almelo 5-0: Stefan Kurcinac (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling)
+- 1975-12-14 SC Veendam - VVV 1-1: Henk Verheezen (wisselminuut ontbreekt); Stefan Kurcinac (reserve zonder wissel in de opstelling)
+- 1975-12-21 VVV - Haarlem 2-3: Albert van der Weide (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling)
+- 1976-01-04 SVV - VVV 1-1: Jan Verbong (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Albert van der Weide (reserve zonder wissel in de opstelling); Henk Verheezen (reserve zonder wissel in de opstelling)
+- 1976-01-18 Willem II - VVV 2-0: Ger van Rosmalen (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Albert van der Weide (reserve zonder wissel in de opstelling); Henk Verheezen (reserve zonder wissel in de opstelling)
+- 1976-01-25 FC Wageningen - VVV 1-1: Jan Verbong (wisselminuut ontbreekt); Stefan Kurcinac (reserve zonder wissel in de opstelling)
+- 1976-02-15 VVV - FC Den Bosch 3-0: Piet Pala (wisselminuut ontbreekt); Henk Verheezen (reserve zonder wissel in de opstelling)
+- 1976-02-22 FC Groningen - VVV 0-2: Jan Verbong (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling)
+- 1976-03-07 VVV - FC Volendam 3-1: Eddy Sobczak (wisselminuut ontbreekt); Jos Bax (reserve zonder wissel in de opstelling)
+- 1976-03-14 SC Amersfoort - VVV 0-1: Jan Verbong (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling)
+- 1976-03-21 VVV - SC Heerenveen 1-0: Jos Klingen (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling)
+- 1976-03-28 Helmond Sport - VVV 0-1: Ger van Rosmalen (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Eddy Beckers (reserve zonder wissel in de opstelling); Henk Verheezen (reserve zonder wissel in de opstelling)
+- 1976-04-04 VVV - Fortuna Sittard 0-0: Huub Vercoulen (wisselminuut ontbreekt); Jacques Hermans (wisselminuut ontbreekt); Marty van den Tillaar (reserve zonder wissel in de opstelling); Eddy Beckers (reserve zonder wissel in de opstelling)
+- 1976-04-11 FC Dordrecht - VVV 4-2: Huub Vercoulen (wisselminuut ontbreekt); Marty van den Tillaar (wisselminuut ontbreekt); Eddy Beckers (reserve zonder wissel in de opstelling); Kees Jansen (reserve zonder wissel in de opstelling)
+- 1976-04-17 FC Vlaardingen - VVV 2-4: Ger van Rosmalen (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1976-04-19 VVV - FC Vlaardingen 3-1: Huub Vercoulen (wisselminuut ontbreekt); Jos Klingen (wisselminuut ontbreekt); Eddy Beckers (reserve zonder wissel in de opstelling); Leo Cordang (reserve zonder wissel in de opstelling)
+- 1976-04-24 Haarlem - VVV 1-0: Jos Klingen (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling); Marty van den Tillaar (reserve zonder wissel in de opstelling)
+- 1976-05-02 VVV - PEC Zwolle 3-1: Marty van den Tillaar (wisselminuut ontbreekt); Kees Jansen (wisselminuut ontbreekt); Ger van Rosmalen (reserve zonder wissel in de opstelling); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1976-05-09 SC Cambuur - VVV 0-3: Eddy Beckers (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling); Kees Jansen (reserve zonder wissel in de opstelling)
+- 1976-05-16 VVV - Vitesse 1-2: Gerrit Kramer (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Marty van den Tillaar (reserve zonder wissel in de opstelling); Kees Jansen (reserve zonder wissel in de opstelling)
+- 1976-05-23 Heracles Almelo - VVV 2-1: Jacques Hermans (wisselminuut ontbreekt); Mikan Jovanovic (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Kees Jansen (reserve zonder wissel in de opstelling)
+- 1976-05-27 VVV - SC Veendam 1-1: Piet Pala (wisselminuut ontbreekt); Gerrit Kramer (wisselminuut ontbreekt); Jos Klingen (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1976-05-30 VVV - FC Wageningen 2-0: Albert van der Weide (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling)
+- 1976-06-02 Fortuna Sittard - VVV 2-0: Huub Vercoulen (wisselminuut ontbreekt); Marty van den Tillaar (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1976-06-05 Vitesse - VVV 0-0: Kees Jansen (wisselminuut ontbreekt); Albert van der Weide (reserve zonder wissel in de opstelling)
+- 1976-06-07 VVV - Vitesse 2-0: Albert van der Weide (wisselminuut ontbreekt); Marty van den Tillaar (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling); Jacques Hermans (reserve zonder wissel in de opstelling)
+- 1976-06-13 FC Wageningen - VVV 1-2: Albert van der Weide (wisselminuut ontbreekt); Ger van Rosmalen (wisselminuut ontbreekt); Kees Jansen (reserve zonder wissel in de opstelling); Marty van den Tillaar (reserve zonder wissel in de opstelling)
+- 1976-08-22 VVV - Roda JC Kerkrade 1-2: Jacques Hermans (wisselminuut ontbreekt); Ger van Rosmalen (wisselminuut ontbreekt); Rob Monnee (reserve zonder wissel in de opstelling); Gerrie de Jonge (reserve zonder wissel in de opstelling)
+- 1976-08-25 NEC - VVV 7-1: Rob Monnee (wisselminuut ontbreekt); Joop de Klerk (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling); Gerrie de Jonge (reserve zonder wissel in de opstelling)
+- 1976-09-05 Haarlem - VVV 1-1: Ger van Rosmalen (wisselminuut ontbreekt); Gerrie de Jonge (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1976-09-12 VVV - PSV 2-0: Albert van der Weide (wisselminuut ontbreekt); Ger van Rosmalen (wisselminuut ontbreekt); Jos Klingen (reserve zonder wissel in de opstelling); Gerrie de Jonge (reserve zonder wissel in de opstelling)
+- 1976-09-19 ADO Den Haag - VVV 3-1: Marinus van Dinter (wisselminuut ontbreekt); Ger van Rosmalen (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1976-09-26 VVV - Sparta Rotterdam 1-2: Eddy Sobczak (wisselminuut ontbreekt); Huub Vercoulen (wisselminuut ontbreekt); Hennie Ardesch (reserve zonder wissel in de opstelling); Marty van den Tillaar (reserve zonder wissel in de opstelling)
+- 1976-10-17 VVV - NAC Breda 1-1: Huub Vercoulen (wisselminuut ontbreekt); Ger van Rosmalen (wisselminuut ontbreekt); Gerrie de Jonge (reserve zonder wissel in de opstelling); Jos Klingen (reserve zonder wissel in de opstelling)
+- 1976-10-24 VVV - FC Eindhoven 0-0: Gerrie de Jonge (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1976-10-31 FC Twente - VVV 3-1: Kurt Rettkowski (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Jacques Hermans (reserve zonder wissel in de opstelling); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1976-11-14 Telstar - VVV 3-1: Huub Vercoulen (wisselminuut ontbreekt); Gerrie de Jonge (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1976-11-28 VVV - Go Ahead Eagles 2-0: Jan Verbong (wisselminuut ontbreekt); Stefan Kurcinac (reserve zonder wissel in de opstelling)
+- 1976-12-12 VVV - FC Amsterdam 3-1: Jan Verbong (wisselminuut ontbreekt); Albert van der Weide (wisselminuut ontbreekt); Ger van Rosmalen (reserve zonder wissel in de opstelling); Joop de Klerk (reserve zonder wissel in de opstelling)
+- 1976-12-19 Feyenoord - VVV 1-1: Jan Verbong (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1977-01-09 Roda JC Kerkrade - VVV 1-0: Ger van Rosmalen (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Joop de Klerk (reserve zonder wissel in de opstelling); Henri Brunenberg (reserve zonder wissel in de opstelling)
+- 1977-01-16 VVV - NEC 1-1: Marinus van Dinter (wisselminuut ontbreekt); Gerrie de Jonge (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1977-01-23 VVV - De Graafschap 1-1: Gerrit Kramer (wisselminuut ontbreekt); Gerrie de Jonge (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling); Huub Vercoulen (reserve zonder wissel in de opstelling)
+- 1977-01-30 AZ - VVV 6-0: Marinus van Dinter (wisselminuut ontbreekt); Albert van der Weide (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling); Henri Brunenberg (reserve zonder wissel in de opstelling)
+- 1977-02-06 VVV - Haarlem 0-0: Albert van der Weide (wisselminuut ontbreekt); Henri Brunenberg (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1977-02-12 PSV - VVV 1-0: Piet Pala (wisselminuut ontbreekt); Henri Brunenberg (wisselminuut ontbreekt); Albert van der Weide (reserve zonder wissel in de opstelling); Gerrie de Jonge (reserve zonder wissel in de opstelling)
+- 1977-02-27 VVV - ADO Den Haag 2-0: Piet Pala (wisselminuut ontbreekt); Mikan Jovanovic (wisselminuut ontbreekt); Ger van Rosmalen (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1977-03-06 Sparta Rotterdam - VVV 3-2: Piet Pala (wisselminuut ontbreekt); Dick Advocaat (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling); Henri Brunenberg (reserve zonder wissel in de opstelling)
+- 1977-03-13 VVV - Ajax 2-2: Mikan Jovanovic (wisselminuut ontbreekt); Marinus van Dinter (reserve zonder wissel in de opstelling)
+- 1977-03-19 NAC Breda - VVV 2-1: Henri Brunenberg (wisselminuut ontbreekt); Albert van der Weide (wisselminuut ontbreekt); Ger van Rosmalen (reserve zonder wissel in de opstelling); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1977-04-03 FC Eindhoven - VVV 1-1: Harrie Schreurs (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Leo Cordang (reserve zonder wissel in de opstelling); Ger van Rosmalen (reserve zonder wissel in de opstelling)
+- 1977-04-11 VVV - FC Twente 1-0: Piet Pala (wisselminuut ontbreekt); Jan Verbong (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling); Ger van Rosmalen (reserve zonder wissel in de opstelling)
+- 1977-04-17 FC Utrecht - VVV 1-1: Gerrie de Jonge (wisselminuut ontbreekt); Jan Verbong (reserve zonder wissel in de opstelling)
+- 1977-04-24 VVV - Telstar 0-0: Piet Pala (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling)
+- 1977-05-01 Go Ahead Eagles - VVV 3-1: Harrie Schreurs (wisselminuut ontbreekt); Gerrie de Jonge (reserve zonder wissel in de opstelling)
+- 1977-05-08 VVV - Feyenoord 2-0: Albert van der Weide (wisselminuut ontbreekt); Gerrie de Jonge (reserve zonder wissel in de opstelling)
+- 1977-05-15 FC Amsterdam - VVV 8-3: Marinus van Dinter (wisselminuut ontbreekt); Huub Vercoulen (reserve zonder wissel in de opstelling)
+- 1977-08-14 VVV - Go Ahead Eagles 1-1: Rob Monnee (wisselminuut ontbreekt); Piet Pala (wisselminuut ontbreekt); Lorenz Hilkes (reserve zonder wissel in de opstelling); Jacques Hermans (reserve zonder wissel in de opstelling)
+- 1977-08-17 Telstar - VVV 1-3: Gerrie de Jonge (wisselminuut ontbreekt); Stefan Kurcinac (reserve zonder wissel in de opstelling)
+- 1977-08-21 FC Volendam - VVV 2-0: Piet Pala (wisselminuut ontbreekt); Gerrie de Jonge (reserve zonder wissel in de opstelling)
+- 1977-08-24 VVV - FC Amsterdam 3-0: Gerrie de Jonge (wisselminuut ontbreekt); Stefan Kurcinac (reserve zonder wissel in de opstelling)
+- 1977-08-28 VVV - AZ 2-2: Lorenz Hilkes (wisselminuut ontbreekt); Stefan Kurcinac (reserve zonder wissel in de opstelling); Henk Janssen (reserve zonder wissel in de opstelling)
+- 1977-09-03 NEC - VVV 1-0: Gerrie de Jonge (wisselminuut ontbreekt); Stefan Kurcinac (reserve zonder wissel in de opstelling)
+- 1977-09-11 VVV - ADO Den Haag 5-1: Gerrie de Jonge (wisselminuut ontbreekt); Henk Janssen (reserve zonder wissel in de opstelling)
+- 1977-09-18 Sparta Rotterdam - VVV 2-1: Gerrie de Jonge (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1977-09-25 VVV - PSV 0-4: André Oostrom (wisselminuut ontbreekt); Mikan Jovanovic (wisselminuut ontbreekt); Peter Franken (reserve zonder wissel in de opstelling); Gerrie de Jonge (reserve zonder wissel in de opstelling)
+- 1977-10-02 FC Twente - VVV 2-0: Piet Pala (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1977-10-16 VVV - Haarlem 0-0: Gerrie de Jonge (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1977-10-29 Ajax - VVV 5-0: Piet Pala (wisselminuut ontbreekt); Gerrie de Jonge (reserve zonder wissel in de opstelling)
+- 1977-11-06 VVV - FC Utrecht 3-0: Lorenz Hilkes (wisselminuut ontbreekt); Gerrie de Jonge (reserve zonder wissel in de opstelling)
+- 1977-11-13 Vitesse - VVV 4-1: Harrie Schreurs (wisselminuut ontbreekt); Mikan Jovanovic (wisselminuut ontbreekt); Albert van der Weide (reserve zonder wissel in de opstelling); Henk Janssen (reserve zonder wissel in de opstelling)
+- 1977-11-20 FC Wageningen - VVV 2-0: Stefan Kurcinac (wisselminuut ontbreekt); Gerrie de Jonge (wisselminuut ontbreekt); Willy Bothmer (reserve zonder wissel in de opstelling); Henri Brunenberg (reserve zonder wissel in de opstelling)
+- 1977-11-27 VVV - NAC Breda 1-1: Willy Bothmer (wisselminuut ontbreekt); Henk Janssen (wisselminuut ontbreekt); Frans Nijssen (reserve zonder wissel in de opstelling); Harrie Schreurs (reserve zonder wissel in de opstelling)
+- 1977-12-04 Feyenoord - VVV 6-0: Piet Pala (wisselminuut ontbreekt); Mikan Jovanovic (wisselminuut ontbreekt); Jacques Hermans (reserve zonder wissel in de opstelling); Henk Janssen (reserve zonder wissel in de opstelling)
+- 1977-12-11 VVV - Roda JC Kerkrade 0-5: Dick Advocaat (wisselminuut ontbreekt); Gerrie de Jonge (wisselminuut ontbreekt); Harrie Schreurs (reserve zonder wissel in de opstelling); Ton Gubbels (reserve zonder wissel in de opstelling)
+- 1977-12-17 Go Ahead Eagles - VVV 2-1: Piet Pala (wisselminuut ontbreekt); Henri Brunenberg (wisselminuut ontbreekt); Henk Janssen (reserve zonder wissel in de opstelling); Huib Janssen (reserve zonder wissel in de opstelling)
+- 1978-01-08 VVV - Telstar 3-2: Stefan Kurcinac (wisselminuut ontbreekt); Gerrie de Jonge (reserve zonder wissel in de opstelling)
+- 1978-01-15 VVV - FC Volendam 4-2: Lorenz Hilkes (wisselminuut ontbreekt); Huib Janssen (reserve zonder wissel in de opstelling)
+- 1978-01-22 FC Amsterdam - VVV 3-0: Gerrie de Jonge (wisselminuut ontbreekt); Henk Janssen (reserve zonder wissel in de opstelling)
+- 1978-01-29 AZ - VVV 4-1: Jacques Hermans (wisselminuut ontbreekt); Dick Advocaat (wisselminuut ontbreekt); Kurt Rettkowski (reserve zonder wissel in de opstelling); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1978-02-26 VVV - Sparta Rotterdam 1-1: Eddy Sobczak (wisselminuut ontbreekt); Henk Janssen (wisselminuut ontbreekt); Jochen Vieten (reserve zonder wissel in de opstelling); Stefan Kurcinac (reserve zonder wissel in de opstelling)
+- 1978-03-04 PSV - VVV 1-1: Stefan Kurcinac (wisselminuut ontbreekt); Lorenz Hilkes (reserve zonder wissel in de opstelling)
+- 1978-03-12 VVV - FC Twente 1-1: Gerrie de Jonge (wisselminuut ontbreekt); Willy Bothmer (reserve zonder wissel in de opstelling)
+- 1978-03-19 Haarlem - VVV 2-1: Frans Nijssen (wisselminuut ontbreekt); Jacques Hermans (reserve zonder wissel in de opstelling)
+- 1978-03-22 ADO Den Haag - VVV 1-2: Piet Pala (wisselminuut ontbreekt); Harrie Schreurs (reserve zonder wissel in de opstelling)
+- 1978-03-27 VVV - Ajax 2-2: Piet Pala (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1978-04-01 FC Utrecht - VVV 1-1: Stefan Kurcinac (wisselminuut ontbreekt); Harrie Wolter (reserve zonder wissel in de opstelling)
+- 1978-04-09 VVV - Vitesse 0-1: Frans Nijssen (wisselminuut ontbreekt); André Oostrom (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling); Harrie Wolter (reserve zonder wissel in de opstelling)
+- 1978-04-16 NAC Breda - VVV 0-2: Lorenz Hilkes (wisselminuut ontbreekt); André Oostrom (wisselminuut ontbreekt); Gerrie de Jonge (reserve zonder wissel in de opstelling); Piet Pala (reserve zonder wissel in de opstelling)
+- 1978-04-23 VVV - Feyenoord 4-3: Mikan Jovanovic (wisselminuut ontbreekt); Lorenz Hilkes (wisselminuut ontbreekt); Piet Pala (reserve zonder wissel in de opstelling); Jacques Hermans (reserve zonder wissel in de opstelling)
+- 1978-04-30 Roda JC Kerkrade - VVV 2-1: André Oostrom (wisselminuut ontbreekt); Henk Janssen (wisselminuut ontbreekt); Piet Pala (reserve zonder wissel in de opstelling); Gerrie de Jonge (reserve zonder wissel in de opstelling)
+- 1978-08-26 VVV - ADO Den Haag 1-0: Henk Janssen (wisselminuut ontbreekt); Frans Nijssen (reserve zonder wissel in de opstelling)
+- 1978-08-30 AZ - VVV 8-1: Jacques Hermans (wisselminuut ontbreekt); Henk Janssen (wisselminuut ontbreekt); Frans Nijssen (reserve zonder wissel in de opstelling); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1978-09-03 Haarlem - VVV 2-0: Ger van Rosmalen (wisselminuut ontbreekt); Stefan Kurcinac (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling); Hans Leushuis (reserve zonder wissel in de opstelling)
+- 1978-09-06 VVV - Haarlem 1-0: Henk Janssen (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1978-09-09 Go Ahead Eagles - VVV 2-0: Albert van der Weide (wisselminuut ontbreekt); Stefan Kurcinac (wisselminuut ontbreekt); Frans Nijssen (reserve zonder wissel in de opstelling); Hans Leushuis (reserve zonder wissel in de opstelling)
+- 1978-09-17 VVV - PSV 0-5: Willy Bothmer (wisselminuut ontbreekt); Lorenz Hilkes (wisselminuut ontbreekt); Henk Janssen (reserve zonder wissel in de opstelling); Hans Leushuis (reserve zonder wissel in de opstelling)
+- 1978-09-23 Ajax - VVV 4-0: Huib Janssen (wisselminuut ontbreekt); Cees van den Boogaart (reserve zonder wissel in de opstelling)
+- 1978-10-01 Vitesse - VVV 1-1: Cees van den Boogaart (wisselminuut ontbreekt); Henk Janssen (wisselminuut ontbreekt); Stefan Kurcinac (reserve zonder wissel in de opstelling); Lorenz Hilkes (reserve zonder wissel in de opstelling)
+- 1978-10-08 VVV - Feyenoord 0-0: Henk Janssen (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling)
+- 1978-10-25 Sparta Rotterdam - VVV 4-1: Frans Nijssen (wisselminuut ontbreekt); Willy Bothmer (wisselminuut ontbreekt); Izac Nunumete (reserve zonder wissel in de opstelling); Peter Franken (reserve zonder wissel in de opstelling)
+- 1978-10-29 VVV - FC Volendam 1-1: Willy Bothmer (wisselminuut ontbreekt); Henk Janssen (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling); Hans Leushuis (reserve zonder wissel in de opstelling)
+- 1978-11-05 FC Twente - VVV 2-0: Albert van der Weide (wisselminuut ontbreekt); Henk Janssen (wisselminuut ontbreekt); Hans Leushuis (reserve zonder wissel in de opstelling); Cees van den Boogaart (reserve zonder wissel in de opstelling)
+- 1978-11-12 VVV - NAC Breda 0-1: Frans Nijssen (wisselminuut ontbreekt); Henk Janssen (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling); André Oostrom (reserve zonder wissel in de opstelling)
+- 1978-11-25 PEC Zwolle - VVV 3-2: Kurt Rettkowski (wisselminuut ontbreekt); Willy Bothmer (wisselminuut ontbreekt); Peter Franken (reserve zonder wissel in de opstelling); Henk Janssen (reserve zonder wissel in de opstelling)
+- 1978-12-03 VVV - FC Utrecht 1-2: Kurt Rettkowski (wisselminuut ontbreekt); Willy Bothmer (wisselminuut ontbreekt); Albert van der Weide (reserve zonder wissel in de opstelling); Harrie Schreurs (reserve zonder wissel in de opstelling)
+- 1978-12-09 MVV Maastricht - VVV 1-1: Albert van der Weide (wisselminuut ontbreekt); Frans Nijssen (reserve zonder wissel in de opstelling)
+- 1978-12-17 VVV - NEC 1-1: Eddy Krieger (wisselminuut ontbreekt); Stefan Kurcinac (wisselminuut ontbreekt); Henk Janssen (reserve zonder wissel in de opstelling); Hans Leushuis (reserve zonder wissel in de opstelling)
+- 1979-03-11 ADO Den Haag - VVV 3-1: Stanley Bish (wisselminuut ontbreekt); Henk Janssen (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling); Albert van der Weide (reserve zonder wissel in de opstelling)
+- 1979-03-18 VVV - Go Ahead Eagles 1-4: Albert van der Weide (wisselminuut ontbreekt); Stanley Bish (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling); Stefan Kurcinac (reserve zonder wissel in de opstelling)
+- 1979-03-24 PSV - VVV 2-0: Stanley Bish (wisselminuut ontbreekt); Henk Janssen (wisselminuut ontbreekt); Izac Nunumete (reserve zonder wissel in de opstelling); Hans Leushuis (reserve zonder wissel in de opstelling)
+- 1979-04-01 VVV - Ajax 1-3: Dick Advocaat (wisselminuut ontbreekt); Stanley Bish (wisselminuut ontbreekt); Henk Janssen (reserve zonder wissel in de opstelling); André Oostrom (reserve zonder wissel in de opstelling)
+- 1979-04-08 VVV - Vitesse 1-2: André Oostrom (wisselminuut ontbreekt); Henk Janssen (wisselminuut ontbreekt); Hans Leushuis (reserve zonder wissel in de opstelling); Ton Gubbels (reserve zonder wissel in de opstelling)
+- 1979-04-14 Sparta Rotterdam - VVV 3-0: Willy Bothmer (wisselminuut ontbreekt); Stanley Bish (reserve zonder wissel in de opstelling)
+- 1979-04-16 VVV - Sparta Rotterdam 2-0: Eddy Krieger (wisselminuut ontbreekt); Peter Franken (reserve zonder wissel in de opstelling)
+- 1979-04-22 VVV - Roda JC Kerkrade 1-0: Stanley Bish (wisselminuut ontbreekt); Willy Bothmer (reserve zonder wissel in de opstelling)
+- 1979-04-24 VVV - AZ 1-1: Mikan Jovanovic (wisselminuut ontbreekt); Stanley Bish (wisselminuut ontbreekt); Willy Bothmer (reserve zonder wissel in de opstelling); Ton Gubbels (reserve zonder wissel in de opstelling)
+- 1979-04-29 FC Volendam - VVV 4-0: Peter Franken (wisselminuut ontbreekt); Willy Bothmer (wisselminuut ontbreekt); Stanley Bish (reserve zonder wissel in de opstelling); Ton Gubbels (reserve zonder wissel in de opstelling)
+- 1979-05-06 Feyenoord - VVV 5-0: Willy Bothmer (wisselminuut ontbreekt); Henk Janssen (wisselminuut ontbreekt); Stanley Bish (reserve zonder wissel in de opstelling); Ton Gubbels (reserve zonder wissel in de opstelling)
+- 1979-05-13 VVV - FC Twente 1-4: Albert van der Weide (wisselminuut ontbreekt); Mikan Jovanovic (wisselminuut ontbreekt); Willy Bothmer (reserve zonder wissel in de opstelling); Ton Gubbels (reserve zonder wissel in de opstelling)
+- 1979-05-19 NAC Breda - VVV 2-0: Stanley Bish (wisselminuut ontbreekt); Ton Gubbels (wisselminuut ontbreekt); Huib Janssen (reserve zonder wissel in de opstelling); Frans Nijssen (reserve zonder wissel in de opstelling)
+- 1979-05-27 VVV - PEC Zwolle 2-3: Izac Nunumete (wisselminuut ontbreekt); Stanley Bish (wisselminuut ontbreekt); Ton Gubbels (reserve zonder wissel in de opstelling); Frans Nijssen (reserve zonder wissel in de opstelling)
+- 1979-06-02 FC Utrecht - VVV 2-0: Willy Bothmer (wisselminuut ontbreekt); Jo Levels (reserve zonder wissel in de opstelling)
+- 1979-06-04 VVV - MVV Maastricht 0-2: Willy Bothmer (wisselminuut ontbreekt); André Oostrom (wisselminuut ontbreekt); Jo Levels (reserve zonder wissel in de opstelling); Izac Nunumete (reserve zonder wissel in de opstelling)
+- 1979-06-09 NEC - VVV 4-1: André Oostrom (wisselminuut ontbreekt); Albert van der Weide (wisselminuut ontbreekt); Hans Coort (reserve zonder wissel in de opstelling); Izac Nunumete (reserve zonder wissel in de opstelling)
+- 1984-12-11 FC Den Bosch - VVV 2-0: Henk Janssen (reserve zonder wissel in de opstelling)
+- 1991-05-18 VVV - FC Eindhoven 1-1: Jos van Aerts (rode kaart zonder minuut in de kaartgegevens)
+- 1991-08-21 Willem II - VVV 4-0: Bert Spee (rode kaart zonder minuut in de kaartgegevens)
+- 1991-09-25 RKC Waalwijk - VVV 3-3: Michel Langerak (reserve zonder wissel in de opstelling)
+- 1992-02-19 VVV - PSV 0-2: Saeed Janfada (reserve zonder wissel in de opstelling)
+- 1992-03-14 VVV - De Graafschap 1-2: Geert Braem (rode kaart zonder minuut in de kaartgegevens)
+- 1992-08-22 FC Eindhoven - VVV 3-0: Maurice Rayer (rode kaart zonder minuut in de kaartgegevens)
+- 1992-10-17 VVV - Excelsior 2-0: Maurice Rayer (rode kaart zonder minuut in de kaartgegevens)
+- 1994-06-02 Heracles Almelo - VVV 0-4: Werner Smits (reserve zonder wissel in de opstelling)
+- 1995-05-13 ADO Den Haag - VVV 5-0: Gerald Sibon (rode kaart zonder minuut in de kaartgegevens)
+- 1995-08-19 VVV - RBC Roosendaal 0-1: Maurice Koenen (rode kaart zonder minuut in de kaartgegevens)
+- 1995-09-08 PEC Zwolle - VVV 1-1: Maurice Rayer (rode kaart zonder minuut in de kaartgegevens)
+- 1996-08-31 Bennekom - VVV 0-4: Winston Bakboord (rode kaart zonder minuut in de kaartgegevens)
+- 1996-09-18 VVV - BVV 4-0: Menno van Appelen (reserve zonder wissel in de opstelling)
+- 1996-09-28 RBC Roosendaal - VVV 1-0: Nico van der Meer (rode kaart zonder minuut in de kaartgegevens)
+- 1997-06-07 SC Cambuur - VVV 3-2: Winston Bakboord (rode kaart zonder minuut in de kaartgegevens)
+- 1997-10-10 ADO Den Haag - VVV 4-0: Benito Kemble (rode kaart zonder minuut in de kaartgegevens)
+- 1999-08-17 VVV - Gemert 2-2: Lennart Nederkoorn (rode kaart zonder minuut in de kaartgegevens)
+- 1999-11-27 FC Eindhoven - VVV 2-3: Maurice Rayer (rode kaart zonder minuut in de kaartgegevens)
+- 2000-02-07 Telstar - VVV 5-0: Maurice Rayer (rode kaart zonder minuut in de kaartgegevens)
+- 2000-09-21 TOP Oss - VVV 0-0: Edwin Linssen (rode kaart zonder minuut in de kaartgegevens)
+- 2000-10-14 SC Cambuur - VVV 3-1: Jan van Raalte (rode kaart zonder minuut in de kaartgegevens)
+- 2000-11-25 VVV - MVV Maastricht 2-0: Maurice Graef (reserve zonder wissel in de opstelling)
+- 2001-02-24 Haarlem - VVV 3-1: Niki Leferink (reserve zonder wissel in de opstelling)
+- 2001-08-11 TOP Oss - VVV 2-1: Nick Hoekstra (rode kaart zonder minuut in de kaartgegevens)
+- 2001-08-21 TOP Oss - VVV 1-1: Roy Grootaert (rode kaart zonder minuut in de kaartgegevens)
+- 2001-10-25 FC Den Bosch - VVV 4-3: Remco Evers (rode kaart zonder minuut in de kaartgegevens)
+- 2002-02-15 VVV - Excelsior 1-6: Edwin Linssen (rode kaart zonder minuut in de kaartgegevens)
+- 2003-02-18 VVV - Telstar 2-1: Ken Leemans (rode kaart zonder minuut in de kaartgegevens)
+- 2003-04-25 VVV - FC Den Bosch 2-2: Nico Leijsten (rode kaart zonder minuut in de kaartgegevens)
+- 2003-12-19 Telstar - VVV 3-1: Paul Jans (rode kaart zonder minuut in de kaartgegevens)
+- 2006-04-21 De Graafschap - VVV 1-1: Dirk-Jan Derksen (rode kaart zonder minuut in de kaartgegevens)
+- 2006-08-25 SC Veendam - VVV 2-1: Niels Fleuren (rode kaart zonder minuut in de kaartgegevens)
+- 2007-05-09 FC Den Bosch - VVV 1-2: Ferry de Regt (rode kaart zonder minuut in de kaartgegevens)
+- 2007-12-15 FC Twente - VVV 1-1: Sandro Calabro (rode kaart zonder minuut in de kaartgegevens)
+- 2008-10-31 Almere City FC - VVV 3-5: Rick Verbeek (reserve zonder wissel in de opstelling); Niels Fleuren (reserve zonder wissel in de opstelling); Ferry de Regt (reserve zonder wissel in de opstelling)
+- 2014-11-09 NEC - VVV 2-1: Vito van Crooij (rode kaart zonder minuut in de kaartgegevens)
+- 2015-04-10 VVV - FC Eindhoven 2-1: Vitalijs Maksimenko (reserve zonder wissel in de opstelling)
+- 2016-01-22 VVV - Jong PSV 1-2: Johnatan Opoku (rode kaart zonder minuut in de kaartgegevens)
+- 2019-02-22 VVV - Heracles Almelo 0-1: Damian van Bruggen (reserve zonder wissel in de opstelling); Johnatan Opoku (reserve zonder wissel in de opstelling); Jay-Roy Grot (reserve zonder wissel in de opstelling)
+- 2021-11-05 VVV - Jong Ajax 1-3: Carl Johansson (reserve zonder wissel in de opstelling); Wassim Essanoussi (reserve zonder wissel in de opstelling); Danny Post (reserve zonder wissel in de opstelling)
+- 2022-04-08 NAC Breda - VVV 3-1: Carl Johansson (reserve zonder wissel in de opstelling); Sven Braken (reserve zonder wissel in de opstelling)
+
+## Speelminuten onbekend per speler (186)
+
+Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (meeste eerst).
+
+- Jan Verbong (91): 1965-12-12 DHC; 1967-01-29 Baronie; 1967-03-12 Helmond Sport; 1967-12-03 Haarlem; 1968-02-04 SC Cambuur; 1968-02-11 SVV; 1968-06-09 Haarlem; 1968-09-08 Velox; 1969-10-19 ADO Den Haag; 1969-12-28 ZFC; 1970-02-22 EDO; 1970-08-16 Sparta Rotterdam; 1970-08-30 FC Eindhoven; 1970-11-22 NOAD; 1970-12-06 SC Drente; 1971-03-14 RBC Roosendaal; 1971-08-22 FC Eindhoven; 1971-09-19 FC Dordrecht; 1971-10-03 Haarlem; 1971-10-09 Helmond Sport; 1971-12-12 Heracles Almelo; 1971-12-19 Willem II; 1972-03-19 SC Cambuur; 1972-04-23 AZ; 1972-09-17 PEC Zwolle; 1972-09-24 Fortuna Sittard; 1972-10-08 Helmond Sport; 1972-11-12 Vitesse; 1972-12-17 Willem II; 1972-12-24 Willem II; 1973-04-01 SVV; 1973-04-08 Helmond Sport; 1973-04-23 SC Amersfoort; 1973-04-29 FC Dordrecht; 1973-08-19 FC Den Bosch; 1973-08-22 Fortuna Sittard; 1973-08-26 SVV; 1973-09-02 FC Dordrecht; 1973-09-09 SVV; 1973-09-16 PEC Zwolle; 1973-10-28 Excelsior; 1973-12-09 Helmond Sport; 1974-09-01 Vitesse; 1974-09-15 FC Vlaardingen; 1974-09-29 FC Eindhoven; 1974-10-06 Vitesse; 1974-10-13 Helmond Sport; 1974-11-03 FC Dordrecht; 1974-11-10 SC Veendam; 1974-11-24 AZ; 1974-12-01 SC Amersfoort; 1974-12-08 SVV; 1974-12-15 FC Volendam; 1975-01-12 Willem II; 1975-02-16 FC Vlaardingen; 1975-03-29 NEC; 1975-04-27 SC Amersfoort; 1975-08-24 SC Heerenveen; 1975-08-31 Helmond Sport; 1975-09-14 FC Den Bosch; 1975-09-21 FC Groningen; 1975-10-11 Go Ahead Eagles; 1975-10-26 FC Dordrecht; 1976-01-04 SVV; 1976-01-25 FC Wageningen; 1976-02-22 FC Groningen; 1976-03-14 SC Amersfoort; 1976-03-28 Helmond Sport; 1976-04-17 FC Vlaardingen; 1976-04-24 Haarlem; 1976-05-09 SC Cambuur; 1976-05-16 Vitesse; 1976-05-27 SC Veendam; 1976-06-07 Vitesse; 1976-09-19 ADO Den Haag; 1976-10-31 FC Twente; 1976-11-14 Telstar; 1976-11-28 Go Ahead Eagles; 1976-12-12 FC Amsterdam; 1976-12-19 Feyenoord; 1977-01-09 Roda JC Kerkrade; 1977-01-16 NEC; 1977-01-23 De Graafschap; 1977-01-30 AZ; 1977-02-06 Haarlem; 1977-02-27 ADO Den Haag; 1977-03-06 Sparta Rotterdam; 1977-03-19 NAC Breda; 1977-04-03 FC Eindhoven; 1977-04-11 FC Twente; 1977-04-17 FC Utrecht
+- Joop de Klerk (64): 1971-11-21 SC Heerenveen; 1971-12-12 Heracles Almelo; 1972-04-03 FC Dordrecht; 1972-08-20 De Graafschap; 1972-08-23 Heracles Almelo; 1972-09-10 FC Volendam; 1972-09-17 PEC Zwolle; 1972-09-24 Fortuna Sittard; 1972-10-29 FC Wageningen; 1972-11-26 SC Heerenveen; 1973-04-23 SC Amersfoort; 1973-05-06 Vitesse; 1973-09-02 FC Dordrecht; 1973-09-30 Vitesse; 1973-11-03 FC Volendam; 1973-11-24 FC Vlaardingen; 1973-12-09 Helmond Sport; 1974-01-20 De Volewijckers; 1974-01-27 SC Amersfoort; 1974-02-03 FC Den Bosch; 1974-02-17 SVV; 1974-04-15 Excelsior; 1974-09-15 FC Vlaardingen; 1974-09-22 Heracles Almelo; 1974-09-29 FC Eindhoven; 1974-10-06 Vitesse; 1974-10-13 Helmond Sport; 1974-10-20 SC Heerenveen; 1974-10-27 FC Den Bosch; 1974-11-10 SC Veendam; 1974-11-17 PEC Zwolle; 1974-11-24 AZ; 1974-12-08 SVV; 1974-12-15 FC Volendam; 1975-01-05 SC Cambuur; 1975-01-12 Willem II; 1975-01-19 FC Groningen; 1975-01-26 Vitesse; 1975-02-02 Fortuna Sittard; 1975-03-02 FC Eindhoven; 1975-03-09 Helmond Sport; 1975-03-23 FC Den Bosch; 1975-03-29 NEC; 1975-03-31 NEC; 1975-04-20 PEC Zwolle; 1975-08-24 SC Heerenveen; 1975-08-27 Willem II; 1975-09-28 FC Volendam; 1975-10-05 SC Amersfoort; 1975-10-11 Go Ahead Eagles; 1975-10-19 Fortuna Sittard; 1975-11-02 Vitesse; 1975-11-09 SC Cambuur; 1975-11-16 PEC Zwolle; 1975-11-23 SVV; 1976-04-17 FC Vlaardingen; 1976-05-23 Heracles Almelo; 1976-06-02 Fortuna Sittard; 1976-08-25 NEC; 1976-09-05 Haarlem; 1976-09-19 ADO Den Haag; 1976-10-24 FC Eindhoven; 1976-12-12 FC Amsterdam; 1977-01-09 Roda JC Kerkrade
+- Huub Vercoulen (51): 1965-04-04 Excelsior; 1965-08-22 Alkmaar '54; 1967-02-05 ZFC; 1967-05-04 Haarlem; 1967-05-28 Excelsior; 1967-09-10 SVV; 1967-09-24 Heracles Almelo; 1967-10-22 Holland Sport; 1968-03-03 Heracles Almelo; 1968-06-16 Elinkwijk; 1968-12-08 EDO; 1972-08-13 Roda JC Kerkrade; 1972-11-26 SC Heerenveen; 1972-12-24 Willem II; 1973-01-07 De Volewijckers; 1973-01-14 FC Vlaardingen; 1973-03-11 FC Volendam; 1973-05-20 SC Veendam; 1973-08-22 Fortuna Sittard; 1973-09-09 SVV; 1973-12-09 Helmond Sport; 1973-12-23 FC Wageningen; 1974-01-13 Fortuna Sittard; 1974-01-20 De Volewijckers; 1974-01-27 SC Amersfoort; 1974-03-10 SC Veendam; 1974-03-17 Vitesse; 1974-09-01 Vitesse; 1974-12-15 FC Volendam; 1975-01-05 SC Cambuur; 1975-01-26 Vitesse; 1975-09-07 SC Cambuur; 1975-11-16 PEC Zwolle; 1975-11-23 SVV; 1976-03-14 SC Amersfoort; 1976-03-21 SC Heerenveen; 1976-04-04 Fortuna Sittard; 1976-04-11 FC Dordrecht; 1976-04-19 FC Vlaardingen; 1976-04-24 Haarlem; 1976-06-02 Fortuna Sittard; 1976-08-25 NEC; 1976-09-26 Sparta Rotterdam; 1976-10-17 NAC Breda; 1976-11-14 Telstar; 1977-01-16 NEC; 1977-01-23 De Graafschap; 1977-02-06 Haarlem; 1977-04-11 FC Twente; 1977-04-24 Telstar; 1977-05-15 FC Amsterdam
+- Kees Jansen (51): 1973-08-26 SVV; 1973-09-23 SC Veendam; 1973-09-30 Vitesse; 1973-11-10 FC Twente; 1973-11-24 FC Vlaardingen; 1973-12-09 Helmond Sport; 1973-12-23 FC Wageningen; 1973-12-26 FC Eindhoven; 1973-12-30 Willem II; 1974-04-15 Excelsior; 1974-04-28 FC Vlaardingen; 1974-08-18 Willem II; 1974-09-22 Heracles Almelo; 1974-09-29 FC Eindhoven; 1974-10-06 Vitesse; 1974-10-13 Helmond Sport; 1974-10-27 FC Den Bosch; 1974-11-03 FC Dordrecht; 1974-11-10 SC Veendam; 1974-11-17 PEC Zwolle; 1974-11-24 AZ; 1974-12-01 SC Amersfoort; 1974-12-08 SVV; 1975-01-12 Willem II; 1975-02-16 FC Vlaardingen; 1975-03-02 FC Eindhoven; 1975-03-09 Helmond Sport; 1975-03-23 FC Den Bosch; 1975-03-29 NEC; 1975-05-04 SVV; 1975-05-11 SC Cambuur; 1975-08-31 Helmond Sport; 1975-09-07 SC Cambuur; 1975-09-21 FC Groningen; 1975-10-05 SC Amersfoort; 1975-11-09 SC Cambuur; 1975-11-30 Heracles Almelo; 1975-12-21 Haarlem; 1976-01-04 SVV; 1976-01-18 Willem II; 1976-02-22 FC Groningen; 1976-04-11 FC Dordrecht; 1976-04-17 FC Vlaardingen; 1976-05-02 PEC Zwolle; 1976-05-09 SC Cambuur; 1976-05-16 Vitesse; 1976-05-23 Heracles Almelo; 1976-05-30 FC Wageningen; 1976-06-02 Fortuna Sittard; 1976-06-05 Vitesse; 1976-06-13 FC Wageningen
+- Frans Swinkels (44): 1955-06-08 FC Den Bosch; 1955-09-04 Limburgia; 1955-09-18 Fortuna '54; 1956-03-25 Excelsior; 1956-09-30 Rapid JC; 1957-02-24 Feyenoord; 1957-03-03 ZFC; 1957-10-20 NOAD; 1957-12-15 DOS; 1959-05-10 OSS '20; 1959-05-24 NOAD; 1960-09-04 Willem II; 1960-09-18 Sittardia; 1961-06-01 SC Amersfoort; 1962-03-04 DOS; 1962-12-26 FC Eindhoven; 1963-11-03 De Volewijckers; 1964-03-30 FC Vlaardingen; 1964-05-10 Velox; 1964-05-18 Willem II; 1964-08-23 Blauw Wit; 1964-09-20 RBC Roosendaal; 1964-11-08 SC Veendam; 1965-01-24 NEC; 1965-02-21 FC Eindhoven; 1965-04-04 Excelsior; 1965-12-26 De Volewijckers; 1966-01-16 NAC Breda; 1966-04-03 Sittardia; 1966-08-27 Baronie; 1966-10-23 Roda JC Kerkrade; 1966-10-30 Limburgia; 1967-01-08 SC Amersfoort; 1967-03-12 Helmond Sport; 1967-08-27 Blauw Wit; 1967-11-26 AZ; 1968-02-11 SVV; 1968-02-24 Helmond Sport; 1968-04-07 SC Amersfoort; 1968-08-25 Baronie; 1968-09-08 Velox; 1968-12-01 ZFC; 1968-12-08 EDO; 1969-06-01 Zwolsche Boys
+- Piet Pala (42): 1970-10-04 Racing Club Heemstede; 1972-03-05 FC Vlaardingen; 1972-04-16 Haarlem; 1972-08-16 FC Vlaardingen; 1972-09-03 SC Cambuur; 1972-10-22 SC Amersfoort; 1972-12-10 Elinkwijk; 1973-02-11 De Graafschap; 1973-02-25 FC Wageningen; 1973-03-25 Fortuna Sittard; 1973-08-12 SC Amersfoort; 1973-09-16 PEC Zwolle; 1973-09-23 SC Veendam; 1973-10-14 SC Cambuur; 1973-10-28 Excelsior; 1973-11-03 FC Volendam; 1974-01-05 SC Heerenveen; 1974-03-17 Vitesse; 1974-05-05 FC Eindhoven; 1974-09-15 FC Vlaardingen; 1974-10-20 SC Heerenveen; 1974-11-03 FC Dordrecht; 1975-01-19 FC Groningen; 1975-01-26 Vitesse; 1976-02-15 FC Den Bosch; 1976-05-27 SC Veendam; 1977-02-12 PSV; 1977-02-27 ADO Den Haag; 1977-03-06 Sparta Rotterdam; 1977-04-11 FC Twente; 1977-04-24 Telstar; 1977-08-14 Go Ahead Eagles; 1977-08-21 FC Volendam; 1977-10-02 FC Twente; 1977-10-29 Ajax; 1977-12-04 Feyenoord; 1977-12-17 Go Ahead Eagles; 1978-03-22 ADO Den Haag; 1978-03-27 Ajax; 1978-04-16 NAC Breda; 1978-04-23 Feyenoord; 1978-04-30 Roda JC Kerkrade
+- Mikan Jovanovic (39): 1973-12-23 FC Wageningen; 1973-12-30 Willem II; 1974-01-05 SC Heerenveen; 1974-03-03 PEC Zwolle; 1974-03-17 Vitesse; 1974-03-24 Heracles Almelo; 1974-04-28 FC Vlaardingen; 1975-04-13 SC Veendam; 1975-08-31 Helmond Sport; 1975-09-21 FC Groningen; 1976-05-02 PEC Zwolle; 1976-05-09 SC Cambuur; 1976-05-23 Heracles Almelo; 1976-09-05 Haarlem; 1976-10-31 FC Twente; 1976-11-14 Telstar; 1976-12-19 Feyenoord; 1977-02-27 ADO Den Haag; 1977-03-13 Ajax; 1977-09-18 Sparta Rotterdam; 1977-09-25 PSV; 1977-10-02 FC Twente; 1977-10-16 Haarlem; 1977-11-13 Vitesse; 1977-12-04 Feyenoord; 1978-01-29 AZ; 1978-03-27 Ajax; 1978-04-09 Vitesse; 1978-04-23 Feyenoord; 1978-08-30 AZ; 1978-09-03 Haarlem; 1978-09-06 Haarlem; 1978-10-08 Feyenoord; 1978-10-29 FC Volendam; 1978-11-12 NAC Breda; 1979-03-11 ADO Den Haag; 1979-03-18 Go Ahead Eagles; 1979-04-24 AZ; 1979-05-13 FC Twente
+- Albert van der Weide (37): 1973-09-16 PEC Zwolle; 1973-10-07 Heracles Almelo; 1973-11-03 FC Volendam; 1973-11-17 FC Wageningen; 1973-12-26 FC Eindhoven; 1973-12-30 Willem II; 1974-02-03 FC Den Bosch; 1974-04-28 FC Vlaardingen; 1974-10-20 SC Heerenveen; 1975-02-16 FC Vlaardingen; 1975-04-06 FC Dordrecht; 1975-08-27 Willem II; 1975-09-21 FC Groningen; 1975-10-26 FC Dordrecht; 1975-12-21 Haarlem; 1976-01-04 SVV; 1976-01-18 Willem II; 1976-05-30 FC Wageningen; 1976-06-05 Vitesse; 1976-06-07 Vitesse; 1976-06-13 FC Wageningen; 1976-09-12 PSV; 1976-12-12 FC Amsterdam; 1977-01-30 AZ; 1977-02-06 Haarlem; 1977-02-12 PSV; 1977-03-19 NAC Breda; 1977-05-08 Feyenoord; 1977-11-13 Vitesse; 1978-09-09 Go Ahead Eagles; 1978-11-05 FC Twente; 1978-12-03 FC Utrecht; 1978-12-09 MVV Maastricht; 1979-03-11 ADO Den Haag; 1979-03-18 Go Ahead Eagles; 1979-05-13 FC Twente; 1979-06-09 NEC
+- Jac Weeres (31): 1969-08-31 Limburgia; 1969-12-28 ZFC; 1970-02-22 EDO; 1970-03-15 Baronie; 1970-03-22 SC Heerenveen; 1970-08-16 Sparta Rotterdam; 1970-09-06 Baronie; 1970-09-13 Limburgia; 1970-09-20 De Volewijckers; 1970-11-01 AGOVV Apeldoorn; 1970-11-22 NOAD; 1970-11-29 Roda JC Kerkrade; 1970-12-06 SC Drente; 1971-01-24 Baronie; 1971-03-14 RBC Roosendaal; 1972-03-19 SC Cambuur; 1972-04-16 Haarlem; 1972-05-11 Heracles Almelo; 1972-08-13 Roda JC Kerkrade; 1972-08-16 FC Vlaardingen; 1972-09-03 SC Cambuur; 1972-09-17 PEC Zwolle; 1972-10-01 SVV; 1972-10-15 FC Eindhoven; 1972-10-22 SC Amersfoort; 1972-10-29 FC Wageningen; 1972-11-05 FC Dordrecht; 1972-11-12 Vitesse; 1972-11-19 De Volewijckers; 1972-11-26 SC Heerenveen; 1973-01-21 Heracles Almelo
+- Jacques Hermans (31): 1969-09-07 FC Eindhoven; 1969-09-14 SC Heerenveen; 1970-05-31 SC Gooiland; 1970-08-23 RBC Roosendaal; 1970-11-29 Roda JC Kerkrade; 1971-05-31 FC Vlaardingen; 1971-08-18 PEC Zwolle; 1971-09-12 Blauw Wit; 1971-10-31 SVV; 1971-11-28 De Volewijckers; 1972-04-23 AZ; 1972-05-07 SVV; 1973-05-20 SC Veendam; 1973-09-09 SVV; 1974-02-03 FC Den Bosch; 1974-03-31 SC Cambuur; 1974-05-19 De Volewijckers; 1974-08-18 Willem II; 1975-11-02 Vitesse; 1975-11-09 SC Cambuur; 1976-04-04 Fortuna Sittard; 1976-05-23 Heracles Almelo; 1976-06-07 Vitesse; 1976-08-22 Roda JC Kerkrade; 1976-10-31 FC Twente; 1977-08-14 Go Ahead Eagles; 1977-12-04 Feyenoord; 1978-01-29 AZ; 1978-03-19 Haarlem; 1978-04-23 Feyenoord; 1978-08-30 AZ
+- Gerrie de Jonge (30): 1976-08-22 Roda JC Kerkrade; 1976-08-25 NEC; 1976-09-05 Haarlem; 1976-09-12 PSV; 1976-10-17 NAC Breda; 1976-10-24 FC Eindhoven; 1976-11-14 Telstar; 1977-01-16 NEC; 1977-01-23 De Graafschap; 1977-02-12 PSV; 1977-04-17 FC Utrecht; 1977-05-01 Go Ahead Eagles; 1977-05-08 Feyenoord; 1977-08-17 Telstar; 1977-08-21 FC Volendam; 1977-08-24 FC Amsterdam; 1977-09-03 NEC; 1977-09-11 ADO Den Haag; 1977-09-18 Sparta Rotterdam; 1977-09-25 PSV; 1977-10-16 Haarlem; 1977-10-29 Ajax; 1977-11-06 FC Utrecht; 1977-11-20 FC Wageningen; 1977-12-11 Roda JC Kerkrade; 1978-01-08 Telstar; 1978-01-22 FC Amsterdam; 1978-03-12 FC Twente; 1978-04-16 NAC Breda; 1978-04-30 Roda JC Kerkrade
+- Jos Simons (28): 1969-11-16 AGOVV Apeldoorn; 1970-02-22 EDO; 1970-04-12 NOAD; 1970-08-23 RBC Roosendaal; 1970-11-01 AGOVV Apeldoorn; 1971-01-24 Baronie; 1971-03-28 SC Gooiland; 1971-08-15 FC Vlaardingen; 1971-08-29 Fortuna Sittard; 1971-09-05 SC Cambuur; 1971-09-19 FC Dordrecht; 1971-11-21 SC Heerenveen; 1972-02-06 FC Eindhoven; 1972-03-05 FC Vlaardingen; 1972-03-12 Fortuna Sittard; 1972-05-07 SVV; 1972-08-13 Roda JC Kerkrade; 1972-08-16 FC Vlaardingen; 1972-09-03 SC Cambuur; 1972-09-17 PEC Zwolle; 1972-10-01 SVV; 1972-10-08 Helmond Sport; 1972-10-15 FC Eindhoven; 1972-10-22 SC Amersfoort; 1972-10-29 FC Wageningen; 1972-11-12 Vitesse; 1972-12-03 SC Veendam; 1972-12-10 Elinkwijk
+- Piet Schroemges (28): 1962-03-04 DOS; 1962-12-26 FC Eindhoven; 1963-11-03 De Volewijckers; 1964-03-30 FC Vlaardingen; 1964-05-10 Velox; 1964-05-18 Willem II; 1964-08-23 Blauw Wit; 1964-09-20 RBC Roosendaal; 1964-11-08 SC Veendam; 1965-04-04 Excelsior; 1965-12-26 De Volewijckers; 1966-01-16 NAC Breda; 1966-04-03 Sittardia; 1966-08-27 Baronie; 1966-10-23 Roda JC Kerkrade; 1966-10-30 Limburgia; 1967-01-08 SC Amersfoort; 1967-03-12 Helmond Sport; 1967-08-27 Blauw Wit; 1967-11-26 AZ; 1968-02-11 SVV; 1968-02-24 Helmond Sport; 1968-04-07 SC Amersfoort; 1971-01-17 FC Eindhoven; 1973-03-03 SC Cambuur; 1973-09-23 SC Veendam; 1974-02-10 FC Dordrecht; 1974-04-07 Willem II
+- Marty van den Tillaar (27): 1974-03-10 SC Veendam; 1974-03-31 SC Cambuur; 1974-08-18 Willem II; 1974-08-21 FC Volendam; 1974-10-06 Vitesse; 1974-10-13 Helmond Sport; 1974-10-20 SC Heerenveen; 1974-10-27 FC Den Bosch; 1974-12-01 SC Amersfoort; 1974-12-15 FC Volendam; 1975-01-05 SC Cambuur; 1975-01-19 FC Groningen; 1975-03-31 NEC; 1975-08-27 Willem II; 1975-08-31 Helmond Sport; 1975-09-07 SC Cambuur; 1975-09-14 FC Den Bosch; 1975-10-26 FC Dordrecht; 1976-04-04 Fortuna Sittard; 1976-04-11 FC Dordrecht; 1976-04-24 Haarlem; 1976-05-02 PEC Zwolle; 1976-05-16 Vitesse; 1976-06-02 Fortuna Sittard; 1976-06-07 Vitesse; 1976-06-13 FC Wageningen; 1976-09-26 Sparta Rotterdam
+- Don Burhenne (26): 1963-10-13 Excelsior; 1966-03-13 Xerxes; 1967-05-28 Excelsior; 1968-03-24 PSV; 1968-04-07 SC Amersfoort; 1968-05-12 De Volewijckers; 1968-05-19 RBC Roosendaal; 1968-05-23 Velox; 1968-06-16 Elinkwijk; 1969-04-20 FC Vlaardingen; 1969-09-14 SC Heerenveen; 1970-01-18 Limburgia; 1971-01-31 Limburgia; 1972-03-05 FC Vlaardingen; 1972-03-19 SC Cambuur; 1972-04-09 SC Amersfoort; 1972-04-16 Haarlem; 1972-06-04 De Volewijckers; 1972-10-01 SVV; 1972-12-24 Willem II; 1973-01-14 FC Vlaardingen; 1973-01-21 Heracles Almelo; 1973-03-03 SC Cambuur; 1973-03-18 PEC Zwolle; 1973-04-23 SC Amersfoort; 1973-05-06 Vitesse
+- Henk Janssen (26): 1977-08-28 AZ; 1977-09-11 ADO Den Haag; 1977-11-13 Vitesse; 1977-11-27 NAC Breda; 1977-12-04 Feyenoord; 1977-12-17 Go Ahead Eagles; 1978-01-22 FC Amsterdam; 1978-02-26 Sparta Rotterdam; 1978-04-30 Roda JC Kerkrade; 1978-08-26 ADO Den Haag; 1978-08-30 AZ; 1978-09-06 Haarlem; 1978-09-17 PSV; 1978-10-01 Vitesse; 1978-10-08 Feyenoord; 1978-10-29 FC Volendam; 1978-11-05 FC Twente; 1978-11-12 NAC Breda; 1978-11-25 PEC Zwolle; 1978-12-17 NEC; 1979-03-11 ADO Den Haag; 1979-03-24 PSV; 1979-04-01 Ajax; 1979-04-08 Vitesse; 1979-05-06 Feyenoord; 1984-12-11 FC Den Bosch
+- Gerrit Kramer (25): 1972-08-20 De Graafschap; 1972-09-10 FC Volendam; 1973-09-09 SVV; 1973-10-28 Excelsior; 1973-11-10 FC Twente; 1973-11-17 FC Wageningen; 1973-12-23 FC Wageningen; 1974-01-27 SC Amersfoort; 1974-02-03 FC Den Bosch; 1974-02-17 SVV; 1974-03-10 SC Veendam; 1974-04-15 Excelsior; 1974-04-21 FC Volendam; 1974-05-12 Helmond Sport; 1974-05-19 De Volewijckers; 1974-08-18 Willem II; 1974-09-01 Vitesse; 1974-11-10 SC Veendam; 1975-04-06 FC Dordrecht; 1975-05-04 SVV; 1975-11-16 PEC Zwolle; 1975-11-23 SVV; 1976-05-16 Vitesse; 1976-05-27 SC Veendam; 1977-01-23 De Graafschap
+- Ves Jacobs (25): 1969-12-28 ZFC; 1970-03-15 Baronie; 1970-04-26 Roda JC Kerkrade; 1970-08-23 RBC Roosendaal; 1970-10-18 ZFC; 1970-11-22 NOAD; 1970-12-20 FC Vlaardingen; 1971-01-24 Baronie; 1971-01-31 Limburgia; 1971-02-07 Hermes DVS; 1971-08-25 SC Veendam; 1971-09-05 SC Cambuur; 1971-10-03 Haarlem; 1971-10-17 AZ; 1971-11-14 Roda JC Kerkrade; 1971-11-21 SC Heerenveen; 1971-11-28 De Volewijckers; 1972-01-09 MVV Maastricht; 1972-01-16 PEC Zwolle; 1972-02-06 FC Eindhoven; 1972-05-07 SVV; 1972-05-14 FC Wageningen; 1972-06-04 De Volewijckers; 1972-10-08 Helmond Sport; 1973-03-11 FC Volendam
+- Wiel Smets (25): 1970-09-27 EDO; 1970-11-15 PEC Zwolle; 1970-12-20 FC Vlaardingen; 1971-03-14 RBC Roosendaal; 1971-03-28 SC Gooiland; 1971-05-09 Roda JC Kerkrade; 1971-05-16 SC Drente; 1972-04-09 SC Amersfoort; 1972-05-22 Roda JC Kerkrade; 1972-08-23 Heracles Almelo; 1972-09-10 FC Volendam; 1972-12-17 Willem II; 1973-01-07 De Volewijckers; 1973-01-21 Heracles Almelo; 1973-02-11 De Graafschap; 1973-03-18 PEC Zwolle; 1973-03-25 Fortuna Sittard; 1973-04-15 FC Eindhoven; 1973-04-23 SC Amersfoort; 1973-05-20 SC Veendam; 1973-08-22 Fortuna Sittard; 1973-08-26 SVV; 1973-11-17 FC Wageningen; 1974-01-13 Fortuna Sittard; 1974-01-20 De Volewijckers
+- Wim Verhoeven (24): 1971-08-18 PEC Zwolle; 1971-09-26 SC Amersfoort; 1971-10-03 Haarlem; 1971-10-09 Helmond Sport; 1971-10-31 SVV; 1971-11-14 Roda JC Kerkrade; 1971-11-28 De Volewijckers; 1971-12-12 Heracles Almelo; 1971-12-26 Willem II; 1972-02-27 Helmond Sport; 1972-04-03 FC Dordrecht; 1972-04-16 Haarlem; 1972-05-14 FC Wageningen; 1972-05-22 Roda JC Kerkrade; 1972-08-16 FC Vlaardingen; 1972-08-20 De Graafschap; 1972-08-27 FC Wageningen; 1973-01-21 Heracles Almelo; 1973-02-11 De Graafschap; 1973-03-18 PEC Zwolle; 1973-03-25 Fortuna Sittard; 1973-04-01 SVV; 1973-05-06 Vitesse; 1973-05-13 SC Heerenveen
+- Harrie Heijnen (23): 1959-11-29 Willem II; 1971-03-28 SC Gooiland; 1971-05-16 SC Drente; 1971-08-25 SC Veendam; 1971-12-26 Willem II; 1972-03-12 Fortuna Sittard; 1972-08-20 De Graafschap; 1972-10-01 SVV; 1972-10-08 Helmond Sport; 1972-10-15 FC Eindhoven; 1972-10-22 SC Amersfoort; 1972-11-12 Vitesse; 1972-11-19 De Volewijckers; 1972-11-26 SC Heerenveen; 1972-12-03 SC Veendam; 1972-12-10 Elinkwijk; 1973-02-11 De Graafschap; 1973-03-03 SC Cambuur; 1973-03-18 PEC Zwolle; 1973-03-25 Fortuna Sittard; 1973-04-29 FC Dordrecht; 1973-05-06 Vitesse; 1973-05-20 SC Veendam
+- Stefan Kurcinac (23): 1975-08-27 Willem II; 1975-09-28 FC Volendam; 1975-10-11 Go Ahead Eagles; 1975-10-19 Fortuna Sittard; 1975-11-23 SVV; 1975-11-30 Heracles Almelo; 1975-12-14 SC Veendam; 1976-01-25 FC Wageningen; 1976-11-28 Go Ahead Eagles; 1977-08-17 Telstar; 1977-08-24 FC Amsterdam; 1977-08-28 AZ; 1977-09-03 NEC; 1977-11-20 FC Wageningen; 1978-01-08 Telstar; 1978-02-26 Sparta Rotterdam; 1978-03-04 PSV; 1978-04-01 FC Utrecht; 1978-09-03 Haarlem; 1978-09-09 Go Ahead Eagles; 1978-10-01 Vitesse; 1978-12-17 NEC; 1979-03-18 Go Ahead Eagles
+- André Orval (20): 1962-02-18 Rapid JC; 1963-08-25 Telstar; 1963-12-01 SC Veendam; 1967-05-04 Haarlem; 1968-05-19 RBC Roosendaal; 1969-03-09 Limburgia; 1970-10-25 SC Gooiland; 1970-11-15 PEC Zwolle; 1971-05-16 SC Drente; 1971-08-18 PEC Zwolle; 1971-08-22 FC Eindhoven; 1971-09-26 SC Amersfoort; 1971-10-09 Helmond Sport; 1971-12-19 Willem II; 1972-01-09 MVV Maastricht; 1972-01-16 PEC Zwolle; 1972-03-12 Fortuna Sittard; 1972-04-09 SC Amersfoort; 1972-04-23 AZ; 1972-05-07 SVV
+- Ger van Rosmalen (20): 1975-09-07 SC Cambuur; 1975-10-11 Go Ahead Eagles; 1975-11-16 PEC Zwolle; 1976-01-18 Willem II; 1976-03-28 Helmond Sport; 1976-04-17 FC Vlaardingen; 1976-05-02 PEC Zwolle; 1976-06-13 FC Wageningen; 1976-08-22 Roda JC Kerkrade; 1976-09-05 Haarlem; 1976-09-12 PSV; 1976-09-19 ADO Den Haag; 1976-10-17 NAC Breda; 1976-12-12 FC Amsterdam; 1977-01-09 Roda JC Kerkrade; 1977-02-27 ADO Den Haag; 1977-03-19 NAC Breda; 1977-04-03 FC Eindhoven; 1977-04-11 FC Twente; 1978-09-03 Haarlem
+- Piet Driessen (16): 1974-09-08 Fortuna Sittard; 1974-11-03 FC Dordrecht; 1974-11-24 AZ; 1974-12-01 SC Amersfoort; 1974-12-08 SVV; 1975-01-12 Willem II; 1975-01-26 Vitesse; 1975-02-02 Fortuna Sittard; 1975-02-16 FC Vlaardingen; 1975-03-23 FC Den Bosch; 1975-03-29 NEC; 1975-04-13 SC Veendam; 1975-04-20 PEC Zwolle; 1975-04-27 SC Amersfoort; 1975-05-04 SVV; 1975-05-11 SC Cambuur
+- Willy Bothmer (16): 1977-11-20 FC Wageningen; 1977-11-27 NAC Breda; 1978-03-12 FC Twente; 1978-09-17 PSV; 1978-10-25 Sparta Rotterdam; 1978-10-29 FC Volendam; 1978-11-25 PEC Zwolle; 1978-12-03 FC Utrecht; 1979-04-14 Sparta Rotterdam; 1979-04-22 Roda JC Kerkrade; 1979-04-24 AZ; 1979-04-29 FC Volendam; 1979-05-06 Feyenoord; 1979-05-13 FC Twente; 1979-06-02 FC Utrecht; 1979-06-04 MVV Maastricht
+- Joop Hendricks (15): 1971-01-17 FC Eindhoven; 1971-03-28 SC Gooiland; 1972-08-23 Heracles Almelo; 1972-10-15 FC Eindhoven; 1972-11-05 FC Dordrecht; 1972-11-19 De Volewijckers; 1972-12-03 SC Veendam; 1973-04-15 FC Eindhoven; 1973-08-22 Fortuna Sittard; 1973-11-10 FC Twente; 1974-03-10 SC Veendam; 1974-04-15 Excelsior; 1974-04-21 FC Volendam; 1974-04-28 FC Vlaardingen; 1974-05-19 De Volewijckers
+- Lorenz Hilkes (14): 1974-01-20 De Volewijckers; 1974-01-27 SC Amersfoort; 1974-03-03 PEC Zwolle; 1974-03-17 Vitesse; 1974-05-12 Helmond Sport; 1977-08-14 Go Ahead Eagles; 1977-08-28 AZ; 1977-11-06 FC Utrecht; 1978-01-15 FC Volendam; 1978-03-04 PSV; 1978-04-16 NAC Breda; 1978-04-23 Feyenoord; 1978-09-17 PSV; 1978-10-01 Vitesse
+- Hay Hendrickx (13): 1972-09-03 SC Cambuur; 1972-10-29 FC Wageningen; 1972-11-05 FC Dordrecht; 1972-11-19 De Volewijckers; 1972-12-10 Elinkwijk; 1973-01-14 FC Vlaardingen; 1973-09-16 PEC Zwolle; 1973-10-07 Heracles Almelo; 1973-10-28 Excelsior; 1973-11-03 FC Volendam; 1973-11-10 FC Twente; 1973-11-17 FC Wageningen; 1973-11-24 FC Vlaardingen
+- Jacky Cordang (13): 1955-09-04 Limburgia; 1955-09-18 Fortuna '54; 1956-03-25 Excelsior; 1956-09-30 Rapid JC; 1957-02-24 Feyenoord; 1957-03-03 ZFC; 1957-10-20 NOAD; 1957-12-15 DOS; 1959-05-10 OSS '20; 1959-05-24 NOAD; 1960-09-04 Willem II; 1960-09-18 Sittardia; 1961-06-01 SC Amersfoort
+- Jan van 't Hek (13): 1967-11-12 RBC Roosendaal; 1967-11-19 Willem II; 1967-12-17 Elinkwijk; 1968-02-24 Helmond Sport; 1968-03-03 Heracles Almelo; 1968-10-13 PEC Zwolle; 1968-11-24 Roda JC Kerkrade; 1971-08-22 FC Eindhoven; 1971-08-29 Fortuna Sittard; 1971-09-12 Blauw Wit; 1971-09-19 FC Dordrecht; 1971-09-26 SC Amersfoort; 1972-04-09 SC Amersfoort
+- Hans Mulder (12): 1972-11-05 FC Dordrecht; 1972-12-03 SC Veendam; 1972-12-17 Willem II; 1972-12-24 Willem II; 1973-01-07 De Volewijckers; 1973-08-12 SC Amersfoort; 1973-08-19 FC Den Bosch; 1974-05-19 De Volewijckers; 1974-08-21 FC Volendam; 1974-09-08 Fortuna Sittard; 1974-09-15 FC Vlaardingen; 1974-09-29 FC Eindhoven
+- Huub Schuurs (12): 1968-11-17 FC Vlaardingen; 1971-01-17 FC Eindhoven; 1971-05-09 Roda JC Kerkrade; 1972-02-27 Helmond Sport; 1972-03-19 SC Cambuur; 1972-05-11 Heracles Almelo; 1973-01-14 FC Vlaardingen; 1973-10-14 SC Cambuur; 1973-11-24 FC Vlaardingen; 1974-03-24 Heracles Almelo; 1974-09-01 Vitesse; 1975-01-19 FC Groningen
+- Frans Nijssen (11): 1977-11-27 NAC Breda; 1978-03-19 Haarlem; 1978-04-09 Vitesse; 1978-08-26 ADO Den Haag; 1978-08-30 AZ; 1978-09-09 Go Ahead Eagles; 1978-10-25 Sparta Rotterdam; 1978-11-12 NAC Breda; 1978-12-09 MVV Maastricht; 1979-05-19 NAC Breda; 1979-05-27 PEC Zwolle
+- Stanley Bish (11): 1979-03-11 ADO Den Haag; 1979-03-18 Go Ahead Eagles; 1979-03-24 PSV; 1979-04-01 Ajax; 1979-04-14 Sparta Rotterdam; 1979-04-22 Roda JC Kerkrade; 1979-04-24 AZ; 1979-04-29 FC Volendam; 1979-05-06 Feyenoord; 1979-05-19 NAC Breda; 1979-05-27 PEC Zwolle
+- Wiel Rouleaux (11): 1967-11-12 RBC Roosendaal; 1967-11-19 Willem II; 1969-11-16 AGOVV Apeldoorn; 1969-12-28 ZFC; 1970-02-22 EDO; 1970-03-08 RBC Roosendaal; 1970-03-15 Baronie; 1970-04-26 Roda JC Kerkrade; 1970-05-10 PEC Zwolle; 1970-05-31 SC Gooiland; 1970-09-20 De Volewijckers
+- Harrie Steegh (10): 1955-06-08 FC Den Bosch; 1957-01-01 Oldenzaal; 1957-02-03 MVV Maastricht; 1959-03-15 Ajax; 1960-10-23 Sparta Rotterdam; 1961-12-17 NAC Breda; 1963-05-23 DWS; 1963-09-22 Sittardia; 1964-12-06 Roda JC Kerkrade; 1966-03-13 Xerxes
+- Piet Kooiman (10): 1968-08-25 Baronie; 1969-04-20 FC Vlaardingen; 1969-04-27 Roda JC Kerkrade; 1969-05-27 AGOVV Apeldoorn; 1969-10-19 ADO Den Haag; 1970-04-26 Roda JC Kerkrade; 1970-09-13 Limburgia; 1970-09-20 De Volewijckers; 1971-05-16 SC Drente; 1971-05-31 FC Vlaardingen
+- André Oostrom (9): 1977-09-25 PSV; 1978-04-09 Vitesse; 1978-04-16 NAC Breda; 1978-04-30 Roda JC Kerkrade; 1978-11-12 NAC Breda; 1979-04-01 Ajax; 1979-04-08 Vitesse; 1979-06-04 MVV Maastricht; 1979-06-09 NEC
+- Frans de Bruin (9): 1959-04-30 NOAD; 1959-05-03 Blauw Wit; 1959-05-10 OSS '20; 1959-05-18 DOS; 1959-11-01 Ajax; 1961-05-25 PSV; 1961-07-02 Borussia Neunkirchen; 1961-07-16 Örgryte IS; 1965-01-31 FC Volendam
+- Harald Stoter (9): 1970-05-31 SC Gooiland; 1970-08-30 FC Eindhoven; 1970-09-20 De Volewijckers; 1971-01-31 Limburgia; 1971-02-07 Hermes DVS; 1971-05-31 FC Vlaardingen; 1971-10-31 SVV; 1971-12-05 De Graafschap; 1971-12-12 Heracles Almelo
+- Jan Erdkamp (9): 1970-08-16 Sparta Rotterdam; 1970-08-30 FC Eindhoven; 1970-09-06 Baronie; 1970-10-04 Racing Club Heemstede; 1970-10-18 ZFC; 1970-11-22 NOAD; 1970-11-29 Roda JC Kerkrade; 1971-01-24 Baronie; 1971-05-31 FC Vlaardingen
+- Jos Klingen (9): 1975-10-19 Fortuna Sittard; 1975-10-26 FC Dordrecht; 1975-11-09 SC Cambuur; 1976-03-21 SC Heerenveen; 1976-04-19 FC Vlaardingen; 1976-04-24 Haarlem; 1976-05-27 SC Veendam; 1976-09-12 PSV; 1976-10-17 NAC Breda
+- Loek Huibers (9): 1968-02-04 SC Cambuur; 1968-04-07 SC Amersfoort; 1968-05-23 Velox; 1968-05-26 Willem II; 1968-06-03 AZ; 1968-06-09 Haarlem; 1969-04-07 NOAD; 1969-09-07 FC Eindhoven; 1969-09-28 Baronie
+- Rini van den Bergh (9): 1971-08-15 FC Vlaardingen; 1971-08-18 PEC Zwolle; 1971-08-22 FC Eindhoven; 1971-09-19 FC Dordrecht; 1971-09-26 SC Amersfoort; 1971-10-03 Haarlem; 1971-10-09 Helmond Sport; 1971-10-17 AZ; 1971-10-31 SVV
+- Hans Leushuis (8): 1978-09-03 Haarlem; 1978-09-09 Go Ahead Eagles; 1978-09-17 PSV; 1978-10-29 FC Volendam; 1978-11-05 FC Twente; 1978-12-17 NEC; 1979-03-24 PSV; 1979-04-08 Vitesse
+- Henri Brunenberg (8): 1977-01-09 Roda JC Kerkrade; 1977-01-30 AZ; 1977-02-06 Haarlem; 1977-02-12 PSV; 1977-03-06 Sparta Rotterdam; 1977-03-19 NAC Breda; 1977-11-20 FC Wageningen; 1977-12-17 Go Ahead Eagles
+- Jozef Theuws (8): 1956-01-29 Roda Sport; 1956-05-21 Sparta Rotterdam; 1956-12-16 DOS; 1958-11-23 SC Enschede; 1959-01-01 Tiglieja; 1959-05-03 Blauw Wit; 1959-05-10 OSS '20; 1960-05-08 DWS
+- Ton Gubbels (8): 1977-12-11 Roda JC Kerkrade; 1979-04-08 Vitesse; 1979-04-24 AZ; 1979-04-29 FC Volendam; 1979-05-06 Feyenoord; 1979-05-13 FC Twente; 1979-05-19 NAC Breda; 1979-05-27 PEC Zwolle
+- Eddy Beckers (7): 1975-04-06 FC Dordrecht; 1975-05-04 SVV; 1976-03-28 Helmond Sport; 1976-04-04 Fortuna Sittard; 1976-04-11 FC Dordrecht; 1976-04-19 FC Vlaardingen; 1976-05-09 SC Cambuur
+- Harrie Schreurs (7): 1977-04-03 FC Eindhoven; 1977-05-01 Go Ahead Eagles; 1977-11-13 Vitesse; 1977-11-27 NAC Breda; 1977-12-11 Roda JC Kerkrade; 1978-03-22 ADO Den Haag; 1978-12-03 FC Utrecht
+- Henk Speijcken (7): 1969-04-27 Roda JC Kerkrade; 1969-08-31 Limburgia; 1969-11-16 AGOVV Apeldoorn; 1970-03-15 Baronie; 1970-03-22 SC Heerenveen; 1970-04-12 NOAD; 1970-05-31 SC Gooiland
+- Marinus van Dinter (7): 1974-10-27 FC Den Bosch; 1975-10-19 Fortuna Sittard; 1976-09-19 ADO Den Haag; 1977-01-16 NEC; 1977-01-30 AZ; 1977-03-13 Ajax; 1977-05-15 FC Amsterdam
+- Ton van den Hurk (7): 1956-01-29 Roda Sport; 1958-11-23 SC Enschede; 1958-12-07 DOS; 1958-12-21 Rapid JC; 1961-05-25 PSV; 1961-07-16 Örgryte IS; 1961-12-03 Willem II
+- Boy Politiek (6): 1971-10-17 AZ; 1971-11-21 SC Heerenveen; 1971-11-28 De Volewijckers; 1971-12-05 De Graafschap; 1972-03-05 FC Vlaardingen; 1972-03-12 Fortuna Sittard
+- Gerrit van Tilburg (6): 1972-08-23 Heracles Almelo; 1972-09-10 FC Volendam; 1973-01-07 De Volewijckers; 1973-02-25 FC Wageningen; 1973-08-26 SVV; 1974-05-05 FC Eindhoven
+- Mat Teeuwen (6): 1970-03-30 FC Wageningen; 1970-04-05 SC Drente; 1970-05-10 PEC Zwolle; 1971-01-17 FC Eindhoven; 1973-03-03 SC Cambuur; 1973-03-11 FC Volendam
+- Piet Gubbels (6): 1954-12-12 Xerxes; 1955-05-28 SC Enschede; 1955-06-12 De Graafschap; 1956-04-15 Ajax; 1957-02-03 MVV Maastricht; 1958-12-21 Rapid JC
+- Wim Janssen (6): 1970-11-29 Roda JC Kerkrade; 1971-03-14 RBC Roosendaal; 1972-12-17 Willem II; 1973-04-15 FC Eindhoven; 1973-05-13 SC Heerenveen; 1973-12-30 Willem II
+- Frans Derix (5): 1963-10-13 Excelsior; 1964-05-18 Willem II; 1965-08-22 Alkmaar '54; 1967-01-29 Baronie; 1968-03-17 Racing Club Heemstede
+- Friedhelm Frontzeck (5): 1963-08-25 Telstar; 1964-02-02 Holland Sport; 1964-03-15 Excelsior; 1964-05-10 Velox; 1964-05-18 Willem II
+- Hay Lamberts (5): 1955-06-22 FC Eindhoven; 1955-09-04 Limburgia; 1956-04-15 Ajax; 1956-09-23 MVV Maastricht; 1964-03-15 Excelsior
+- Henk Verheezen (5): 1975-12-14 SC Veendam; 1976-01-04 SVV; 1976-01-18 Willem II; 1976-02-15 FC Den Bosch; 1976-03-28 Helmond Sport
+- Herman Teeuwen (5): 1956-02-05 Fortuna '54; 1957-03-03 ZFC; 1958-04-07 NOAD; 1959-04-30 NOAD; 1960-10-23 Sparta Rotterdam
+- Izac Nunumete (5): 1978-10-25 Sparta Rotterdam; 1979-03-24 PSV; 1979-05-27 PEC Zwolle; 1979-06-04 MVV Maastricht; 1979-06-09 NEC
+- Jacques Ewalts (5): 1973-03-11 FC Volendam; 1973-09-23 SC Veendam; 1974-02-10 FC Dordrecht; 1974-04-07 Willem II; 1974-11-17 PEC Zwolle
+- Jan Schatorjé (5): 1955-04-24 FC Dordrecht; 1955-06-05 VSV; 1958-12-07 DOS; 1962-04-15 FC Volendam; 1962-10-21 Roda JC Kerkrade
+- Maurice Rayer (5): 1992-08-22 FC Eindhoven; 1992-10-17 Excelsior; 1995-09-08 PEC Zwolle; 1999-11-27 FC Eindhoven; 2000-02-07 Telstar
+- Peter Franken (5): 1977-09-25 PSV; 1978-10-25 Sparta Rotterdam; 1978-11-25 PEC Zwolle; 1979-04-16 Sparta Rotterdam; 1979-04-29 FC Volendam
+- Peter Thonen (5): 1970-01-18 Limburgia; 1970-03-08 RBC Roosendaal; 1970-04-26 Roda JC Kerkrade; 1970-09-06 Baronie; 1970-09-27 EDO
+- Willy Erkens (5): 1958-04-07 NOAD; 1959-03-15 Ajax; 1959-05-18 DOS; 1959-11-01 Ajax; 1961-07-02 Borussia Neunkirchen
+- Bennie Slaats (4): 1960-09-25 SC Enschede; 1961-09-17 Rapid JC; 1963-06-09 FC Eindhoven; 1965-03-07 Alkmaar '54
+- Dick Advocaat (4): 1977-03-06 Sparta Rotterdam; 1977-12-11 Roda JC Kerkrade; 1978-01-29 AZ; 1979-04-01 Ajax
+- Eddy Sobczak (4): 1974-11-17 PEC Zwolle; 1976-03-07 FC Volendam; 1976-09-26 Sparta Rotterdam; 1978-02-26 Sparta Rotterdam
+- Evert Lafaire (4): 1962-08-26 Excelsior; 1962-09-02 Go Ahead Eagles; 1963-04-07 FC Vlaardingen; 1963-06-01 Elinkwijk
+- Gerrit Akkermans (4): 1955-05-28 SC Enschede; 1955-05-30 SC Enschede; 1955-06-12 De Graafschap; 1955-06-22 FC Eindhoven
+- Hans Sleven (4): 1959-01-01 Tiglieja; 1961-12-17 NAC Breda; 1963-06-09 FC Eindhoven; 1967-03-12 Helmond Sport
+- Harry Crompvoets (4): 1962-09-02 Go Ahead Eagles; 1963-12-01 SC Veendam; 1965-03-28 SC Veendam; 1965-12-12 DHC
+- Hay Holthuijsen (4): 1970-08-16 Sparta Rotterdam; 1970-08-23 RBC Roosendaal; 1970-08-30 FC Eindhoven; 1970-09-06 Baronie
+- Huib Janssen (4): 1977-12-17 Go Ahead Eagles; 1978-01-15 FC Volendam; 1978-09-23 Ajax; 1979-05-19 NAC Breda
+- Jan van der Meij (4): 1956-09-16 TOP Oss; 1957-03-03 ZFC; 1965-01-31 FC Volendam; 1965-03-07 Alkmaar '54
+- Karel Zwiggelaar (4): 1967-12-17 Elinkwijk; 1967-12-30 FC Eindhoven; 1968-02-24 Helmond Sport; 1968-03-24 PSV
+- Kurt Rettkowski (4): 1976-10-31 FC Twente; 1978-01-29 AZ; 1978-11-25 PEC Zwolle; 1978-12-03 FC Utrecht
+- Leo Raats (4): 1966-09-04 Helmond Sport; 1967-10-22 Holland Sport; 1968-05-26 Willem II; 1968-06-03 AZ
+- Leo Snijders (4): 1956-12-16 DOS; 1957-01-01 Oldenzaal; 1957-04-14 Amsterdam; 1957-06-02 Sparta Rotterdam
+- Piet Kowcz (4): 1968-08-25 Baronie; 1968-12-01 ZFC; 1968-12-08 EDO; 1969-06-01 Zwolsche Boys
+- Cees van den Boogaart (3): 1978-09-23 Ajax; 1978-10-01 Vitesse; 1978-11-05 FC Twente
+- Cor de Meulemeester (3): 1959-11-29 Willem II; 1960-05-08 DWS; 1962-04-21 Ajax
+- Jenne Smit (3): 1954-10-10 BVC Den Haag; 1955-04-24 FC Dordrecht; 1955-06-05 VSV
+- Jo Pepels (3): 1967-12-03 Haarlem; 1968-03-31 FC Eindhoven; 1968-11-24 Roda JC Kerkrade
+- Leo Vervoort (3): 1970-03-30 FC Wageningen; 1970-04-05 SC Drente; 1970-05-10 PEC Zwolle
+- Leon Segers (3): 1967-08-27 Blauw Wit; 1967-09-10 SVV; 1968-03-17 Racing Club Heemstede
+- Pierre Janse (3): 1955-09-04 Limburgia; 1957-05-05 Ajax; 1957-06-02 Sparta Rotterdam
+- Rob Monnee (3): 1976-08-22 Roda JC Kerkrade; 1976-08-25 NEC; 1977-08-14 Go Ahead Eagles
+- Sef Horsels (3): 1966-09-04 Helmond Sport; 1967-12-30 FC Eindhoven; 1968-11-17 FC Vlaardingen
+- Wiel van Elderen (3): 1963-05-23 DWS; 1963-09-08 RBC Roosendaal; 1964-12-06 Roda JC Kerkrade
+- Wim Wijnands (3): 1968-08-25 Baronie; 1968-09-08 Velox; 1969-03-09 Limburgia
+- Carl Johansson (2): 2021-11-05 Jong Ajax; 2022-04-08 NAC Breda
+- Dick Hoogendorp (2): 1973-04-08 Helmond Sport; 1973-04-15 FC Eindhoven
+- Eddy Krieger (2): 1978-12-17 NEC; 1979-04-16 Sparta Rotterdam
+- Edwin Linssen (2): 2000-09-21 TOP Oss; 2002-02-15 Excelsior
+- Ferry de Regt (2): 2007-05-09 FC Den Bosch; 2008-10-31 Almere City FC
+- Frans Koppers (2): 1963-04-07 FC Vlaardingen; 1963-06-01 Elinkwijk
+- Ger Deenen (2): 1968-05-12 De Volewijckers; 1968-10-13 PEC Zwolle
+- Gijs Nass (2): 1956-09-16 TOP Oss; 1957-05-05 Ajax
+- Harrie Wolter (2): 1978-04-01 FC Utrecht; 1978-04-09 Vitesse
+- Henk Rayer (2): 1972-04-23 AZ; 1972-08-27 FC Wageningen
+- Huub Boots (2): 1975-03-23 FC Den Bosch; 1975-04-06 FC Dordrecht
+- Huub Keijbets (2): 1967-08-27 Blauw Wit; 1967-09-24 Heracles Almelo
+- Jan van den Heuvel (2): 1963-06-03 Limburgia; 1964-05-10 Velox
+- Jean Thans (2): 1966-04-11 SC Cambuur; 1967-10-08 FC Eindhoven
+- Jo Levels (2): 1979-06-02 FC Utrecht; 1979-06-04 MVV Maastricht
+- Johnatan Opoku (2): 2016-01-22 Jong PSV; 2019-02-22 Heracles Almelo
+- Karel Faasen (2): 1965-01-24 NEC; 1965-02-21 FC Eindhoven
+- Leo Cordang (2): 1976-04-19 FC Vlaardingen; 1977-04-03 FC Eindhoven
+- Leo Steegs (2): 1969-09-28 Baronie; 1970-05-10 PEC Zwolle
+- Mat van Tienen (2): 1967-03-19 AGOVV Apeldoorn; 1967-10-08 FC Eindhoven
+- Niels Fleuren (2): 2006-08-25 SC Veendam; 2008-10-31 Almere City FC
+- Piet Vossen (2): 1970-10-25 SC Gooiland; 1971-01-31 Limburgia
+- Theo Appeldoorn (2): 1961-12-03 Willem II; 1963-04-13 DHC
+- Ton van Elst (2): 1968-02-11 SVV; 1969-04-07 NOAD
+- Victor Janssen (2): 1962-04-15 FC Volendam; 1962-04-21 Ajax
+- Willy Heesakkers (2): 1963-04-13 DHC; 1963-05-26 Velox
+- Willy Heger (2): 1954-12-12 Xerxes; 1956-09-23 MVV Maastricht
+- Winston Bakboord (2): 1996-08-31 Bennekom; 1997-06-07 SC Cambuur
+- Arie de Oude (1): 1964-02-02 Holland Sport
+- Benito Kemble (1): 1997-10-10 ADO Den Haag
+- Bert Spee (1): 1991-08-21 Willem II
+- Bob Vousden (1): 1967-02-05 ZFC
+- Boy Nijholt (1): 1967-03-19 AGOVV Apeldoorn
+- Bèr Brueren (1): 1954-10-02 Alkmaar '54
+- Coy Koopal (1): 1955-05-30 SC Enschede
+- Damian van Bruggen (1): 2019-02-22 Heracles Almelo
+- Danny Post (1): 2021-11-05 Jong Ajax
+- Dieter Janssen (1): 1961-09-17 Rapid JC
+- Dirk-Jan Derksen (1): 2006-04-21 De Graafschap
+- Ed Derix (1): 1968-09-08 Velox
+- Faas Wilkes (1): 1957-04-14 Amsterdam
+- Geert Braem (1): 1992-03-14 De Graafschap
+- Geert Valentijn (1): 1963-09-08 RBC Roosendaal
+- Gerald Sibon (1): 1995-05-13 ADO Den Haag
+- Graham Edwards (1): 1960-09-25 SC Enschede
+- Hans Coort (1): 1979-06-09 NEC
+- Hans Pelzer (1): 1972-08-13 Roda JC Kerkrade
+- Hay Nijholt (1): 1956-02-05 Fortuna '54
+- Heini Schreurs (1): 1954-10-10 BVC Den Haag
+- Heinz Lowin (1): 1968-12-08 EDO
+- Hennie Ardesch (1): 1976-09-26 Sparta Rotterdam
+- Herman Geraats (1): 1962-10-21 Roda JC Kerkrade
+- Jac Verheijden (1): 1963-09-22 Sittardia
+- Jan Klaassens (1): 1956-05-21 Sparta Rotterdam
+- Jan Teeuwen (1): 1963-06-03 Limburgia
+- Jan van Raalte (1): 2000-10-14 SC Cambuur
+- Jay-Roy Grot (1): 2019-02-22 Heracles Almelo
+- Jochen Vieten (1): 1978-02-26 Sparta Rotterdam
+- Jos Bax (1): 1976-03-07 FC Volendam
+- Jos van Aerts (1): 1991-05-18 FC Eindhoven
+- Ken Leemans (1): 2003-02-18 Telstar
+- Klaus Berkigt (1): 1975-01-05 SC Cambuur
+- Lennart Nederkoorn (1): 1999-08-17 Gemert
+- Lex van Brakel (1): 1966-04-11 SC Cambuur
+- Maurice Graef (1): 2000-11-25 MVV Maastricht
+- Maurice Koenen (1): 1995-08-19 RBC Roosendaal
+- Menno van Appelen (1): 1996-09-18 BVV
+- Michel Langerak (1): 1991-09-25 RKC Waalwijk
+- Nick Hoekstra (1): 2001-08-11 TOP Oss
+- Nico Leijsten (1): 2003-04-25 FC Den Bosch
+- Nico van der Meer (1): 1996-09-28 RBC Roosendaal
+- Niki Leferink (1): 2001-02-24 Haarlem
+- Paul Jans (1): 2003-12-19 Telstar
+- Pierre Brueren (1): 1965-04-04 Excelsior
+- Pierre Driessen (1): 1954-10-02 Alkmaar '54
+- Remco Evers (1): 2001-10-25 FC Den Bosch
+- Rick Verbeek (1): 2008-10-31 Almere City FC
+- Roy Grootaert (1): 2001-08-21 TOP Oss
+- Saeed Janfada (1): 1992-02-19 PSV
+- Sandro Calabro (1): 2007-12-15 FC Twente
+- Sven Braken (1): 2022-04-08 NAC Breda
+- Tiny van Elst (1): 1969-05-27 AGOVV Apeldoorn
+- Vitalijs Maksimenko (1): 2015-04-10 FC Eindhoven
+- Vito van Crooij (1): 2014-11-09 NEC
+- Wassim Essanoussi (1): 2021-11-05 Jong Ajax
+- Werner Linssen (1): 1963-05-26 Velox
+- Werner Smits (1): 1994-06-02 Heracles Almelo
+- Wiel Teeuwen (1): 1962-02-18 Rapid JC
+- Wim Nabben (1): 1965-03-28 SC Veendam
 
 ## Spelers zonder positie (34)
 

@@ -84,6 +84,34 @@ offB = [m for m in M if m['c'] in OFF and m.get('tp') != 'A']
 zonder = lambda f: [m for m in offB if not f(m)]
 r = [f"- {m['d']} {naam(m)} {uitslag(m)}" for m in zonder(lambda m: m.get('lu'))]
 secties.append(('Officiële duels zonder opstelling', '', r))
+
+# speelminuten onbekend: veroorzaakt het sterretje bij de minuten van een speler (stats.json -> minuten_per_wedstrijd)
+_pad = os.path.join(ROOT, 'site', 'stats.json')
+r = []
+if os.path.exists(_pad):
+    _mpw = json.load(open(_pad, encoding='utf-8')).get('minuten_per_wedstrijd') or {}
+    _n = 0; _per = collections.defaultdict(list); _red = collections.Counter()
+    for m in sorted(offB, key=lambda x: x['d']):
+        mins = _mpw.get(m.get('wid'))
+        if not mins: continue
+        _d = []
+        for l, x in zip(m.get('lu') or [], mins):
+            if x is not None: continue
+            t = str(l[5]) if len(l) > 5 and l[5] else ''
+            basis = (l[1] if len(l) > 1 else 0) == 1
+            rood = (l[4] if len(l) > 4 else 0) > 0 or (l[3] if len(l) > 3 else 0) >= 2
+            if rood and 'U' not in t: why = 'rode kaart zonder minuut in de kaartgegevens'
+            elif not basis and not re.search(r'I\s*\*?\d', t): why = 'reserve zonder wissel in de opstelling'
+            else: why = 'wisselminuut ontbreekt'
+            _d.append(f"{P[l[0]]['n']} ({why})"); _per[P[l[0]]['n']].append(f"{m['d']} {m['o']}"); _red[why] += 1
+        if _d:
+            _n += len(_d)
+            r.append(f"- {m['d']} {naam(m)} {uitslag(m)}: " + '; '.join(_d))
+_tel = ' '.join(f'{k}: {v}.' for k, v in _red.most_common())
+r = [f"Totaal {sum(_red.values())} spelers in {len(r)} duels. {_tel}", ''] + r
+secties.append(('Speelminuten onbekend (sterretje bij de minuten)', 'Per duel de spelers waarvan de speelminuten niet te bepalen zijn; hun totaal op de spelerspagina krijgt daardoor een sterretje ("bekend van x duels"). Oplossen: de minuut van de rode kaart bij `cd` aanvullen, of de wissels (`I`/`U` met minuut) bij de opstelling zetten. Een duel waarvan de opstelling ontbreekt staat hierboven. Per speler: zie de sectie hieronder.', r))
+secties.append(('Speelminuten onbekend per speler', 'Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (meeste eerst).',
+                [f"- {n} ({len(v)}): " + '; '.join(v) for n, v in sorted(_per.items(), key=lambda kv: (-len(kv[1]), kv[0]))] if os.path.exists(_pad) else []))
 r = [f"- {p['n']}" for p in sorted(P, key=lambda p: p['n']) if not p.get('pos')
      and any(l[0] == i for i, p2 in [(P.index(p), p)] for m in offB for l in m.get('lu', []))]
 secties.append(('Spelers zonder positie', 'Spelers met minstens één officieel duel in het betaald voetbal. Aanvullen in pipeline/pos_fix.txt.', r))

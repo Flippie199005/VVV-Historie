@@ -1080,6 +1080,8 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Workflows (8):** `pages.yml`, `beheer-bouwen.yml`, `wedstrijd-invoeren.yml`, `bronnen-ophalen.yml`, `archieffotos.yml`,
   `beelden-inbox.yml`, `onedrive-inbox.yml`, `beelden-draaien.yml` (chat E). Opslaan via `scripts/opslaan.sh` (3 pogingen,
   `OPNIEUW_BOUWEN` bij conflicten in gegenereerde json). `pages.yml` zet de cacheversie over alle `site/*.json`. Overzicht: `UPDATE.md`.
+- **Sterretje bij speelminuten (15-12-2026):** `docs/CONTROLE.md` heeft de secties *Speelminuten onbekend* (per duel, met reden) en *per speler*
+  (welke duels het sterretje bij een speler veroorzaken). Gegenereerd door `build_controle.py` uit `stats.json` → `minuten_per_wedstrijd`.
 - **Opruiming (14-12-2026):** losse analyse- en oude testscripts uit `pipeline/` weg, `base_v1.xlsx` niet meer in git.
 - **Tests (15-12-2026):** `test_claude.js` 260/260. Vaste aantallen in de test volgen de data: de aantallen voor "LVB wisselbeker" en
   Gijs Nass (datagroei van chat B) en de debutanten van Rob Baan (nu uit `stats.json` gelezen) zijn bijgewerkt.
