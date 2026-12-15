@@ -26736,7 +26736,8 @@
      "datum": "1938-09-19",
      "delpher": "MMGAVL01:000025254:mpeg21:a0090",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "opstelling"
      ]
     },
     {
@@ -26764,7 +26765,11 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -26791,7 +26796,8 @@
      "datum": "1938-10-03",
      "delpher": "MMGAVL01:000025271:mpeg21:a0077",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "opstelling"
      ]
     },
     {
@@ -26827,7 +26833,11 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -26846,7 +26856,8 @@
      "datum": "1938-10-10",
      "delpher": "MMGAVL01:000025592:mpeg21:a0053",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "opstelling"
      ]
     },
     {
@@ -26858,7 +26869,11 @@
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -26877,12 +26892,17 @@
      "datum": "1938-10-17",
      "delpher": "MMGAVL01:000025635:mpeg21:a0060",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "opstelling"
      ]
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -26983,9 +27003,22 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-10-31",
+     "rubriek": "Verslag noemt meerdere acties van Nass",
+     "delpher": "MMGAVL01:000025671:mpeg21:a0067",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -27037,9 +27070,22 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-11-07",
+     "rubriek": "Verslag: Bouten geeft af aan Nass, die juist over de lat schiet",
+     "delpher": "MMGAVL01:000025681:mpeg21:a0058",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -27066,11 +27112,16 @@
      "datum": "1938-11-14",
      "delpher": "MMGAVL01:000025687:mpeg21:a0058",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "opstelling"
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -27099,9 +27150,22 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-11-21",
+     "rubriek": "Verslag: Nass speelt tijdelijk linksbinnen",
+     "delpher": "MMGAVL01:000025698:mpeg21:a0059",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -27130,9 +27194,22 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-11-29",
+     "rubriek": "Verslag: Nass geeft de pass voor de 0-1 van Heger",
+     "delpher": "MMGAVL01:000025706:mpeg21:a0025",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -27160,9 +27237,31 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1938-12-05",
+     "rubriek": "Opstelling van beide ploegen, met Nass",
+     "delpher": "MMSADB01:000016752:mpeg21:a0067",
+     "velden": [
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-12-05",
+     "rubriek": "Verslag noemt passes van Nass",
+     "delpher": "MMGAVL01:000025711:mpeg21:a0074",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -27191,9 +27290,22 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-12-12",
+     "rubriek": "Opstelling in het verslag, met Nass ('Nas')",
+     "delpher": "MMGAVL01:000025717:mpeg21:a0048",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -27220,11 +27332,16 @@
      "datum": "1938-12-19",
      "delpher": "MMRHCE01:000045961:mpeg21:a0042",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "opstelling"
      ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -27276,9 +27393,22 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-01-23",
+     "rubriek": "Opstelling in het verslag, met Nass",
+     "delpher": "MMGAVL01:000030483:mpeg21:a0040",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -27297,7 +27427,8 @@
      "datum": "1939-01-30",
      "delpher": "MMGAVL01:000030503:mpeg21:a0050",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "opstelling"
      ]
     },
     {
@@ -27307,9 +27438,22 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1939-01-30",
+     "rubriek": "Opstelling van beide ploegen, met Nass",
+     "delpher": "MMRHCE01:000045973:mpeg21:a0040",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -27328,12 +27472,26 @@
      "datum": "1939-02-06",
      "delpher": "MMGAVL01:000030514:mpeg21:a0046",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Provinciale Noordbrabantsche en 's Hertogenbossche courant",
+     "datum": "1939-02-06",
+     "rubriek": "Opstelling VVV, met Nass",
+     "delpher": "MMSADB01:000018093:mpeg21:a0075",
+     "velden": [
+      "opstelling"
      ]
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -27392,9 +27550,22 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-03-13",
+     "rubriek": "Verslag: 'Nass speelt een goede wedstrijd'",
+     "delpher": "MMGAVL01:000033005:mpeg21:a0064",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
-   "status": "bevestigd"
+   "status": "bevestigd",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1938-1939",
@@ -27410,9 +27581,22 @@
     {
      "naam": "voetbalarchieven.nl – KNVB-beker 1938-1939",
      "url": "https://www.voetbalarchieven.nl/competitie/knvb-beker-1938-1939/"
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-05-01",
+     "rubriek": "Verslag: Nass kopt net over de lat",
+     "delpher": "MMGAVL01:000033046:mpeg21:a0044",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Gijs Nass toegevoegd op grond van het krantenverslag (15-12-2026); de overige spelers zijn nog niet ingevoerd, opstelling onvolledig."
   },
   {
    "seizoen": "1939-1940",
