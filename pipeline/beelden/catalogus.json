@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 2646,
+ "_hoogste_id_ooit": 2658,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -64910,20 +64910,8 @@
      "type": "persoon",
      "id": "mohammed-allach",
      "hoofd": true
-    },
-    {
-     "type": "persoon",
-     "id": "hans-de-koning",
-     "hoofd": true
-    },
-    {
-     "type": "persoon",
-     "id": "robert-maaskant",
-     "hoofd": true
     }
-   ],
-   "status": "te_beschrijven",
-   "opmerking": "Op de oude historiesite stond dit ene bestand bij meerdere personen; wacht op Dave wie erop staat (15-12-2026). Koppelingen zijn de kandidaten."
+   ]
   },
   {
    "id": "b2137",
@@ -65501,7 +65489,7 @@
    "thumb": "thumb/b2160.jpg",
    "origineel": "originelen/b2160.jpg",
    "soort": "portret",
-   "bijschrift": "Ferdi Silz · Foto: VVV-Venlo",
+   "bijschrift": "Peter Corbijn · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
    "toestemming": "VVV-Venlo",
    "aanlevering": "clubarchief (oude historiesite)",
@@ -65514,17 +65502,10 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "ferdi-silz",
-     "hoofd": true
-    },
-    {
-     "type": "persoon",
      "id": "peter-corbijn",
      "hoofd": true
     }
-   ],
-   "status": "te_beschrijven",
-   "opmerking": "Op de oude historiesite stond dit ene bestand bij meerdere personen; wacht op Dave wie erop staat (15-12-2026). Koppelingen zijn de kandidaten."
+   ]
   },
   {
    "id": "b2161",
@@ -66831,7 +66812,7 @@
    "thumb": "thumb/b2213.jpg",
    "origineel": "originelen/b2213.jpg",
    "soort": "portret",
-   "bijschrift": "Jan de Boer · Foto: VVV-Venlo",
+   "bijschrift": "Simon Janssen · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
    "toestemming": "VVV-Venlo",
    "aanlevering": "clubarchief (oude historiesite)",
@@ -66844,25 +66825,10 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "jan-de-boer"
-    },
-    {
-     "type": "persoon",
-     "id": "kees-de-boer"
-    },
-    {
-     "type": "persoon",
      "id": "simon-janssen",
      "hoofd": true
-    },
-    {
-     "type": "persoon",
-     "id": "elias-sierra",
-     "hoofd": true
     }
-   ],
-   "status": "te_beschrijven",
-   "opmerking": "Op de oude historiesite stond dit ene bestand bij meerdere personen; wacht op Dave wie erop staat (15-12-2026). Koppelingen zijn de kandidaten."
+   ]
   },
   {
    "id": "b2214",
@@ -67319,7 +67285,7 @@
    "thumb": "thumb/b2232.jpg",
    "origineel": "originelen/b2232.jpg",
    "soort": "portret",
-   "bijschrift": "Thomas Bruns · Foto: VVV-Venlo",
+   "bijschrift": "Thorsten Kirschbaum · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
    "toestemming": "VVV-Venlo",
    "aanlevering": "clubarchief (oude historiesite)",
@@ -67332,42 +67298,10 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "thomas-bruns",
-     "hoofd": true
-    },
-    {
-     "type": "persoon",
-     "id": "lee-cattermole",
-     "hoofd": true
-    },
-    {
-     "type": "persoon",
-     "id": "oussama-darfalou",
-     "hoofd": true
-    },
-    {
-     "type": "persoon",
-     "id": "roy-gelmi",
-     "hoofd": true
-    },
-    {
-     "type": "persoon",
      "id": "thorsten-kirschbaum",
      "hoofd": true
-    },
-    {
-     "type": "persoon",
-     "id": "haji-wright",
-     "hoofd": true
-    },
-    {
-     "type": "persoon",
-     "id": "john-yeboah",
-     "hoofd": true
     }
-   ],
-   "status": "te_beschrijven",
-   "opmerking": "Op de oude historiesite stond dit ene bestand bij meerdere personen; wacht op Dave wie erop staat (15-12-2026). Koppelingen zijn de kandidaten."
+   ]
   },
   {
    "id": "b2233",
@@ -77694,6 +77628,304 @@
     {
      "type": "persoon",
      "id": "dennis-van-der-zwan",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b2647",
+   "opslag": "r2",
+   "bestand": "web/b2647.jpg",
+   "thumb": "thumb/b2647.jpg",
+   "origineel": "originelen/b2647.png",
+   "soort": "portret",
+   "bijschrift": "Hans de Koning · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
+   "aanlevering": "clubarchief (oude historiesite)",
+   "sha256": "0b7172d86c4b215023f6f372d55e40b84d99a51133a1b3ee1fed6aa6ed7ce7c3",
+   "formaat": {
+    "breed": 440,
+    "hoog": 520
+   },
+   "toegevoegd": "2026-12-15",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "hans-de-koning",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b2648",
+   "opslag": "r2",
+   "bestand": "web/b2648.jpg",
+   "thumb": "thumb/b2648.jpg",
+   "origineel": "originelen/b2648.jpg",
+   "soort": "portret",
+   "bijschrift": "Robert Maaskant · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
+   "aanlevering": "clubarchief (oude historiesite)",
+   "sha256": "9fa67bbd79a991e8444b448f6677ef451ac9c921188b8d539597f4eb5ff292ce",
+   "formaat": {
+    "breed": 510,
+    "hoog": 729
+   },
+   "toegevoegd": "2026-12-15",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "robert-maaskant",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b2649",
+   "opslag": "r2",
+   "bestand": "web/b2649.jpg",
+   "thumb": "thumb/b2649.jpg",
+   "origineel": "originelen/b2649.png",
+   "soort": "portret",
+   "bijschrift": "Jan de Boer · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
+   "aanlevering": "clubarchief (oude historiesite)",
+   "sha256": "c99e7166fb243c0c6a8783dd8739affae7df330b70c6005914887b6f288818c3",
+   "formaat": {
+    "breed": 604,
+    "hoog": 873
+   },
+   "toegevoegd": "2026-12-15",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "jan-de-boer"
+    }
+   ]
+  },
+  {
+   "id": "b2650",
+   "opslag": "r2",
+   "bestand": "web/b2650.jpg",
+   "thumb": "thumb/b2650.jpg",
+   "origineel": "originelen/b2650.jpg",
+   "soort": "portret",
+   "bijschrift": "Kees de Boer · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
+   "aanlevering": "clubarchief (oude historiesite)",
+   "sha256": "09081ccb8b10ec650161168393a1e83b89604603d37d80ba7ea9d67535856ff8",
+   "formaat": {
+    "breed": 551,
+    "hoog": 763
+   },
+   "toegevoegd": "2026-12-15",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "kees-de-boer"
+    }
+   ]
+  },
+  {
+   "id": "b2651",
+   "opslag": "r2",
+   "bestand": "web/b2651.jpg",
+   "thumb": "thumb/b2651.jpg",
+   "origineel": "originelen/b2651.png",
+   "soort": "portret",
+   "bijschrift": "Thomas Bruns · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
+   "aanlevering": "clubarchief (oude historiesite)",
+   "sha256": "620875f4060fc2d84a9a9526c247ecb3bee61106e0e01a040db867ec1d3a7722",
+   "formaat": {
+    "breed": 448,
+    "hoog": 540
+   },
+   "toegevoegd": "2026-12-15",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "thomas-bruns",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b2652",
+   "opslag": "r2",
+   "bestand": "web/b2652.jpg",
+   "thumb": "thumb/b2652.jpg",
+   "origineel": "originelen/b2652.png",
+   "soort": "portret",
+   "bijschrift": "Lee Cattermole · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
+   "aanlevering": "clubarchief (oude historiesite)",
+   "sha256": "d9b361cd59623824243661bf97efd78896f3414a2114717014084559c27bf1c9",
+   "formaat": {
+    "breed": 500,
+    "hoog": 651
+   },
+   "toegevoegd": "2026-12-15",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "lee-cattermole",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b2653",
+   "opslag": "r2",
+   "bestand": "web/b2653.jpg",
+   "thumb": "thumb/b2653.jpg",
+   "origineel": "originelen/b2653.png",
+   "soort": "portret",
+   "bijschrift": "Oussama Darfalou · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
+   "aanlevering": "clubarchief (oude historiesite)",
+   "sha256": "7887042ca19ce37395e6c8669166e6b650db773cc402f6502b9d06ded2657b68",
+   "formaat": {
+    "breed": 541,
+    "hoog": 656
+   },
+   "toegevoegd": "2026-12-15",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "oussama-darfalou",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b2654",
+   "opslag": "r2",
+   "bestand": "web/b2654.jpg",
+   "thumb": "thumb/b2654.jpg",
+   "origineel": "originelen/b2654.png",
+   "soort": "portret",
+   "bijschrift": "Roy Gelmi · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
+   "aanlevering": "clubarchief (oude historiesite)",
+   "sha256": "7a36c9fca884362820acf1da20bb3f3ed2e7051b0e18649eebc337d88b8c21ea",
+   "formaat": {
+    "breed": 393,
+    "hoog": 520
+   },
+   "toegevoegd": "2026-12-15",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "roy-gelmi",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b2655",
+   "opslag": "r2",
+   "bestand": "web/b2655.jpg",
+   "thumb": "thumb/b2655.jpg",
+   "origineel": "originelen/b2655.png",
+   "soort": "portret",
+   "bijschrift": "Tobias Pachonik · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
+   "aanlevering": "clubarchief (oude historiesite)",
+   "sha256": "b8beece84dec63ccb74e69c2643cc9f52e1d3bb070d42bfb81ff910828d06e30",
+   "formaat": {
+    "breed": 564,
+    "hoog": 662
+   },
+   "toegevoegd": "2026-12-15",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "tobias-pachonik",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b2656",
+   "opslag": "r2",
+   "bestand": "web/b2656.jpg",
+   "thumb": "thumb/b2656.jpg",
+   "origineel": "originelen/b2656.png",
+   "soort": "portret",
+   "bijschrift": "Elias Sierra · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
+   "aanlevering": "clubarchief (oude historiesite)",
+   "sha256": "aa4deda92202649474886c2d8ab0f818c0b0cb8a53bb39e267ee4c083d340353",
+   "formaat": {
+    "breed": 591,
+    "hoog": 843
+   },
+   "toegevoegd": "2026-12-15",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "elias-sierra",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b2657",
+   "opslag": "r2",
+   "bestand": "web/b2657.jpg",
+   "thumb": "thumb/b2657.jpg",
+   "origineel": "originelen/b2657.png",
+   "soort": "portret",
+   "bijschrift": "Haji Wright · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
+   "aanlevering": "clubarchief (oude historiesite)",
+   "sha256": "6ff2d2107111a50a8047d510dcb21ee9ca302c656c1ab6b9b3236c03539b50e8",
+   "formaat": {
+    "breed": 611,
+    "hoog": 698
+   },
+   "toegevoegd": "2026-12-15",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "haji-wright",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b2658",
+   "opslag": "r2",
+   "bestand": "web/b2658.jpg",
+   "thumb": "thumb/b2658.jpg",
+   "origineel": "originelen/b2658.png",
+   "soort": "portret",
+   "bijschrift": "John Yeboah · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
+   "aanlevering": "clubarchief (oude historiesite)",
+   "sha256": "001b2914cca4071d5fb50d452ccf685931cce53adbfef0e80d4c95ca1a2675d0",
+   "formaat": {
+    "breed": 472,
+    "hoog": 577
+   },
+   "toegevoegd": "2026-12-15",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "john-yeboah",
      "hoofd": true
     }
    ]
