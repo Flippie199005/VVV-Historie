@@ -23402,6 +23402,54 @@
   },
   {
    "seizoen": "1937-1938",
+   "d": "1937-08-08",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Sittard",
+   "gf": 6,
+   "ga": 5,
+   "plaats": "Sittard",
+   "bronnen": [
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1937-08-09",
+     "rubriek": "K.N.V.B. Sittard—V.V.V. 5—6 (verslag)",
+     "delpher": "ddd:010933899:mpeg21:a0145",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010933899:mpeg21:a0145",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Limburger",
+     "datum": "1937-08-09",
+     "rubriek": "K.N.V.B. Sittard—V.V.V. 5—6 (verslag)",
+     "delpher": "MMKB23:001230040:mpeg21:a00100",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001230040:mpeg21:a00100",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1937-08-09",
+     "rubriek": "Sittard—V.V.V. 5—6 (verslag)",
+     "delpher": "ddd:011025904:mpeg21:a0066",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011025904:mpeg21:a0066",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Oefenduel in Sittard bij grote hitte. VVV kwam compleet met Bakhuys als midvoor; na rust gaf zijn spel de doorslag. Volgens de Limburger Koerier wist vooral Holthuysen in de laatste twintig minuten zijn kansen te benutten. Volgens de NVC (11-8-1937) het vijfde duel van de voorbereiding, na UVV, SCH, Juliana en Theole."
+  },
+  {
+   "seizoen": "1937-1938",
    "tp": "A",
    "c": "V",
    "h": 1,
@@ -25580,6 +25628,33 @@
   },
   {
    "seizoen": "1937-1938",
+   "d": "1938-02-13",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Enschede",
+   "gf": 1,
+   "ga": 1,
+   "plaats": "Enschede",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-02-14",
+     "rubriek": "Enschede—V.V.V. (vriendschappelijk, verslag)",
+     "delpher": "MMGAVL01:000015013:mpeg21:a0065",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000015013:mpeg21:a0065",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel op een vrije competitiezondag tegen de Oostelijke eersteklasser Enschede. Enschede kwam op 1-0 na een fout bij een voorzet van Nagels; Jan Hofstede maakte na rust met een dribbel en schot in de bovenhoek gelijk. De uitslag (1-1) staat alleen in de slotzin van het verslag."
+  },
+  {
+   "seizoen": "1937-1938",
    "tp": "A",
    "competitie": "2e Klasse B Zuid",
    "c": "C",
@@ -26852,6 +26927,65 @@
    },
    "spelers_notitie": "Alleen aangekondigd (NVC 20-8): Niessen; Simons, Everaerts; Grosveld, v.d. Horst, Schreurs; Bouten, Jans, Nass, Heger, Holthuysen. Of VVV zo gespeeld heeft, is niet bekend.",
    "note": "Eerste oefenwedstrijd van het seizoen, aan De Kraal om 3 uur, tegen de zuidelijke 2e klasser Sittard. VVV speelde volgens de aankondiging met het ongewijzigde elftal dat het VOS-toernooi en het LVB-wisselschild had gewonnen. Vooraf speelde een veteranenelftal van VVV tegen dat van Preussen Duisburg. Uitslag en verslag nog niet gevonden."
+  },
+  {
+   "seizoen": "1938-1939",
+   "d": "1938-08-28",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Palemig",
+   "gf": 6,
+   "ga": 2,
+   "plaats": "Palemig",
+   "bronnen": [
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1938-08-30",
+     "rubriek": "Palemig I—V.V.V. (Venlo) 2—6 (verslag)",
+     "delpher": "ddd:010934018:mpeg21:a0167",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010934018:mpeg21:a0167",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel bij Palemig (Heerlen); volgens de krant de eerste ontmoeting van Palemig met VVV. VVV was technisch beter."
+  },
+  {
+   "seizoen": "1938-1939",
+   "d": "1938-09-04",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "VOS",
+   "gf": 5,
+   "ga": 2,
+   "plaats": "Venlo",
+   "ht": "0-4",
+   "competitie": "LVB-wisselschild",
+   "rd": "1e ronde",
+   "soort": "toernooi",
+   "toernooi": "LVB-wisselschild",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1938-09-05",
+     "rubriek": "Om het L.V.B.-schild V.O.S.—V.V.V. 2—5 (verslag)",
+     "delpher": "MMGAVL01:000024827:mpeg21:a0068",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000024827:mpeg21:a0068",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Eerste ronde van het LVB-wisselschild 1938-39 aan de Oude Wielerbaan (VOS-terrein), tegen stadgenoot VOS. VVV leidde bij rust met 4-0; VOS kwam daarna terug tot 2-4."
   },
   {
    "seizoen": "1938-1939",
@@ -28488,6 +28622,86 @@
   },
   {
    "seizoen": "1938-1939",
+   "d": "1939-04-08",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "HVV (Den Haag)",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-03-31",
+     "rubriek": "H.V.V. (Den Haag) naar Venlo (aankondiging: 1e en 2e elftal op zaterdag 8 april)",
+     "delpher": "MMGAVL01:000033021:mpeg21:a0048",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033021:mpeg21:a0048",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-04-06",
+     "rubriek": "V.V.V.—H.V.V. (Den Haag): voorbeschouwing",
+     "delpher": "MMGAVL01:000033026:mpeg21:a0024",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033026:mpeg21:a0024",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-04-07",
+     "rubriek": "V.V.V.—H.V.V. (Den Haag): opstelling H.V.V.",
+     "delpher": "MMGAVL01:000033027:mpeg21:a0112",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033027:mpeg21:a0112",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "uitslag ontbreekt",
+   "note": "Oefenduel op zaterdag 8 april 1939 om 16 uur aan De Kraal tegen het Haagse HVV (\"de Groote Haagsche\"), dat met het eerste en tweede elftal naar Venlo kwam. Uitslag en verslag niet gevonden (geen NVC-verslag op 10/11 april teruggevonden)."
+  },
+  {
+   "seizoen": "1938-1939",
+   "d": "1939-04-16",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "BVV",
+   "gf": 2,
+   "ga": 4,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Provinciale Noordbrabantsche en 's-Hertogenbossche Courant",
+     "datum": "1939-04-17",
+     "rubriek": "V.V.V.—B.V.V. 2—4 (verslag)",
+     "delpher": "MMSADB01:000018398:mpeg21:a0060",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSADB01:000018398:mpeg21:a0060",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-04-14",
+     "rubriek": "V.V.V.—B.V.V. (Den Bosch): aankondiging",
+     "delpher": "MMGAVL01:000033032:mpeg21:a0061",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000033032:mpeg21:a0061",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel aan De Kraal tegen de eersteklasser BVV, als vervanging van het verzette duel tegen PSV. VVV leidde voor rust met 2-0; Nulkes verkleinde met een fraai schot, waarna BVV in de tweede helft de overhand kreeg."
+  },
+  {
+   "seizoen": "1938-1939",
    "competitie": "KNVB-beker",
    "tp": "A",
    "c": "B",
@@ -28857,6 +29071,272 @@
    ],
    "spelers_notitie": "Alleen aangekondigd (NVC 22-7); of VVV zo gespeeld heeft, is niet bekend. \"Huskes\" in de krant is Huskens; Hofstede is Jan Hofstede.",
    "note": "Oefenduel op zaterdagavond om 7 uur aan de Oude Wielerbaan (terrein van VOS) tegen een combinatie van VOS en Tegelen; de opbrengst was voor VOS. De krant zet de combinatie voorop (\"V.O.S.-Tegelen combinatie contra V.V.V.\"), daarom als uitduel. Voorbereiding op 1939-40. Uitslag nog niet gevonden."
+  },
+  {
+   "seizoen": "1939-1940",
+   "d": "1939-08-13",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Preussen (Krefeld)",
+   "gf": 4,
+   "ga": 7,
+   "plaats": "Venlo",
+   "ht": "1-3",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-08-11",
+     "rubriek": "Internationale ontmoeting aan de Kraal V.V.V. I—Preussen I (Crefeld) (aankondiging)",
+     "delpher": "MMGAVL01:000026583:mpeg21:a0087",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000026583:mpeg21:a0087",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-08-12",
+     "rubriek": "V.V.V. I—Preussen I (Crefeld): opstellingen",
+     "delpher": "MMGAVL01:000026584:mpeg21:a0029",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000026584:mpeg21:a0029",
+     "velden": [
+      "aankondiging",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-08-14",
+     "rubriek": "V.V.V. I—Preussen I 4—7 (verslag)",
+     "delpher": "MMGAVL01:000026585:mpeg21:a0060",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000026585:mpeg21:a0060",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Eerste oefenduel van het seizoen en het eerste duel met een Duitse club sinds de sportbetrekkingen na de interland Nederland–Duitsland waren verbroken. Keeper Weber verving Niessen. De Duitse midvoor (volgens het verslag Otten) maakte zes van de zeven Krefeldse doelpunten, onder meer de 1-3 vijf minuten voor rust."
+  },
+  {
+   "seizoen": "1939-1940",
+   "d": "1939-08-15",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Staatsmijn Maurits",
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-08-14",
+     "rubriek": "V.V.V. I—St. Maurits I (aankondiging: tweede oefenwedstrijd, morgen)",
+     "delpher": "MMGAVL01:000026585:mpeg21:a0025",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000026585:mpeg21:a0025",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-08-14",
+     "rubriek": "Advertentie: morgen om half drie aan de Kraal V.V.V. I – St. Maurits I",
+     "delpher": "MMGAVL01:000026585:mpeg21:a0066",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000026585:mpeg21:a0066",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "uitslag ontbreekt",
+   "note": "Oefenduel op dinsdag 15 augustus 1939 (Maria-Hemelvaart) om half drie aan De Kraal tegen de Zuidelijke tweedeklasser Staatsmijn Maurits. Uitslag niet gevonden."
+  },
+  {
+   "seizoen": "1939-1940",
+   "d": "1939-08-20",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Sittard",
+   "gf": 2,
+   "ga": 3,
+   "plaats": "Sittard",
+   "bronnen": [
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1939-08-23",
+     "rubriek": "Sittard—V.V.V. 3—2 (verslag)",
+     "delpher": "ddd:010933808:mpeg21:a0151",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010933808:mpeg21:a0151",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-08-26",
+     "rubriek": "Uit het V.V.V.-kamp: oefenwedstrijd tegen Sittard onverdiend met 3—2 verloren",
+     "delpher": "MMGAVL01:000026595:mpeg21:a0138",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000026595:mpeg21:a0138",
+     "velden": [
+      "uitslag"
+     ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1939-08-19",
+     "rubriek": "V.V. Sittard I—V.V.V. I Venlo (aankondiging)",
+     "delpher": "ddd:010986019:mpeg21:a0362",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010986019:mpeg21:a0362",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Oefenduel in Sittard; beide ploegen niet compleet. Volgens de NVC een onverdiende nederlaag. Dezelfde dag speelde het tweede elftal 1-1 tegen MGS."
+  },
+  {
+   "seizoen": "1939-1940",
+   "d": "1939-08-27",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "MVV",
+   "gf": 1,
+   "ga": 0,
+   "plaats": "Nijmegen",
+   "rf": "Ridder van Rappard",
+   "competitie": "Zilveren Vos-toernooi",
+   "rd": "1e ronde",
+   "soort": "toernooi",
+   "toernooi": "Zilveren Vos-toernooi",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-08-26",
+     "rubriek": "Zilveren Vos-wedstrijden: programma (2.50 uur M.V.V.—V.V.V., scheidsrechter Ridder van Rappard)",
+     "delpher": "MMGAVL01:000026595:mpeg21:a0138",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000026595:mpeg21:a0138",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-08-28",
+     "rubriek": "V.V.V. in het zilveren vos tournooi: V.V.V.—M.V.V. 1—0 (verslag)",
+     "delpher": "MMGAVL01:000026596:mpeg21:a0023",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000026596:mpeg21:a0023",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Provinciale Geldersche en Nijmeegsche Courant",
+     "datum": "1939-08-28",
+     "rubriek": "Zilvervoswedstrijden: M.V.V.—V.V.V. 0-1 (verslag)",
+     "delpher": "MMRANM02:000034651:mpeg21:a0053",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRANM02:000034651:mpeg21:a0053",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Eerste ronde van het Zilveren Vos-toernooi van Quick op het Quick-terrein in Nijmegen. In het programma staat MVV als eerste genoemd. De tweede ronde (3 september 1939) is niet teruggevonden; vermoedelijk ging die niet door vanwege de mobilisatie."
+  },
+  {
+   "seizoen": "1939-1940",
+   "d": "1939-09-10",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Quick (Nijmegen)",
+   "gf": 6,
+   "ga": 6,
+   "plaats": "Nijmegen",
+   "bronnen": [
+    {
+     "naam": "Provinciale Geldersche en Nijmeegsche Courant",
+     "datum": "1939-09-11",
+     "rubriek": "Quick—V.V.V. 6—6 (verslag)",
+     "delpher": "MMRANM02:000034641:mpeg21:a0023",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRANM02:000034641:mpeg21:a0023",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-09-12",
+     "rubriek": "Quick Nijm.—V.V.V. 6—6 (verslag)",
+     "delpher": "MMGAVL01:000026609:mpeg21:a0024",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000026609:mpeg21:a0024",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Oefenduel in Nijmegen tijdens de mobilisatie, tegen de Oostelijke eersteklasser Quick."
+  },
+  {
+   "seizoen": "1939-1940",
+   "d": "1939-09-17",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Quick (Nijmegen)",
+   "gf": 4,
+   "ga": 2,
+   "plaats": "Venlo",
+   "rf": "Joosten",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-09-15",
+     "rubriek": "V.V.V. I—Quick I (Nijmegen): aankondiging",
+     "delpher": "MMGAVL01:000026612:mpeg21:a0030",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000026612:mpeg21:a0030",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-09-16",
+     "rubriek": "V.V.V. I—Quick I (Nijmegen): opstellingen",
+     "delpher": "MMGAVL01:000026613:mpeg21:a0010",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000026613:mpeg21:a0010",
+     "velden": [
+      "aankondiging",
+      "opstelling"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1939-09-19",
+     "rubriek": "V.V.V.—Quick 4—2 (verslag)",
+     "delpher": "MMGAVL01:000026615:mpeg21:a0068",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000026615:mpeg21:a0068",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Opening van het seizoen aan De Kraal, laatste oefenduel voor de noodcompetitie. Quick had twee invallers; bij VVV verving Van Oyen de ontbrekende Grosfeld. Scheidsrechter Joosten."
   },
   {
    "seizoen": "1939-1940",
@@ -29389,6 +29869,340 @@
     }
    ],
    "status": "bevestigd"
+  },
+  {
+   "seizoen": "1939-1940",
+   "d": "1940-06-02",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Helmond",
+   "gf": 2,
+   "ga": 4,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-06-03",
+     "rubriek": "V.V.V.—Helmond 2—4 (ten bate van het Roode Kruis, verslag)",
+     "delpher": "MMGAVL01:000032105:mpeg21:a0029",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032105:mpeg21:a0029",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Vriendschappelijk duel ten bate van het Nederlandse Rode Kruis, na de oorlogsdagen van mei 1940; de belangstelling viel tegen. Holthuysen maakte 2-4."
+  },
+  {
+   "seizoen": "1940-1941",
+   "d": "1940-07-13",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Helmond",
+   "gf": 2,
+   "ga": 4,
+   "plaats": "Helmond",
+   "ht": "1-1",
+   "bronnen": [
+    {
+     "naam": "De Zuid-Willemsvaart",
+     "datum": "1940-07-15",
+     "rubriek": "H.V.V. Helmond: Helmond—V.V.V. 4—2 (verslag)",
+     "delpher": "MMRHCE01:000050181:mpeg21:a0022",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMRHCE01:000050181:mpeg21:a0022",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-07-13",
+     "rubriek": "V.V.V. blijft in training: hedenmiddag uitwedstrijd tegen Helmond (aankondiging)",
+     "delpher": "MMGAVL01:000032139:mpeg21:a0070",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032139:mpeg21:a0070",
+     "velden": [
+      "aankondiging"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel op zaterdagavond in Helmond, de eerste van een reeks duels tegen eersteklassers na het kampioenschap van 1939-40. VVV nam de leiding met een kopbal van de linksbinnen uit een voorzet van Holthuysen; Van der Reek maakte 1-1 (ruststand), Kornuyt 2-1, VVV maakte gelijk, daarna liep Helmond uit."
+  },
+  {
+   "seizoen": "1940-1941",
+   "d": "1940-07-28",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "MVV",
+   "gf": 1,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-07-29",
+     "rubriek": "V.V.V.—M.V.V. 1—2 (verslag)",
+     "delpher": "MMGAVL01:000032152:mpeg21:a0024",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032152:mpeg21:a0024",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1940-07-31",
+     "rubriek": "V.V.V.—M.V.V. 1—2 (verslag)",
+     "delpher": "ddd:010948305:mpeg21:a0147",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010948305:mpeg21:a0147",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Opening van het thuisseizoen aan De Kraal tegen de eersteklasser MVV. VVV miste Tusveld en beide backs (Simons en Holthuysen); Van Leersum, Gaal en Huskens vielen in."
+  },
+  {
+   "seizoen": "1940-1941",
+   "d": "1940-08-04",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Bleijerheide",
+   "gf": 2,
+   "ga": 3,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-08-02",
+     "rubriek": "Ontmoeting van twee kampioenen aan de Kraal V.V.V.—Bleijerheide (aankondiging)",
+     "delpher": "MMGAVL01:000032156:mpeg21:a0074",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032156:mpeg21:a0074",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-08-06",
+     "rubriek": "V.V.V.—Bleijerheide 2—3 (verslag)",
+     "delpher": "MMGAVL01:000032159:mpeg21:a0071",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032159:mpeg21:a0071",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel aan De Kraal tussen twee kampioenen, bij grote hitte. Bleijerheide was technisch beter; de VVV-verdediging hield lang stand."
+  },
+  {
+   "seizoen": "1940-1941",
+   "d": "1940-08-11",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Eindhoven",
+   "gf": 1,
+   "ga": 4,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-08-09",
+     "rubriek": "Treffen tusschen Eindhoven en V.V.V. (aankondiging)",
+     "delpher": "MMGAVL01:000032162:mpeg21:a0029",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032162:mpeg21:a0029",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-08-13",
+     "rubriek": "V.V.V.—Eindhoven 1—4 (verslag)",
+     "delpher": "MMGAVL01:000032165:mpeg21:a0023",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032165:mpeg21:a0023",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel aan De Kraal tegen de eersteklasser Eindhoven; verdiende zege voor de gasten. Hofstede speelde midvoor."
+  },
+  {
+   "seizoen": "1940-1941",
+   "d": "1940-08-15",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Tegelen",
+   "gf": 5,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-08-14",
+     "rubriek": "Derby aan de Kraal V.V.V.—Tegelen (aankondiging)",
+     "delpher": "MMGAVL01:000032166:mpeg21:a0022",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032166:mpeg21:a0022",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-08-16",
+     "rubriek": "V.V.V.—Tegelen 5—2 (verslag)",
+     "delpher": "MMGAVL01:000032167:mpeg21:a0027",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032167:mpeg21:a0027",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel op donderdag 15 augustus 1940 (Maria-Hemelvaart) aan De Kraal; VVV speelde met vijf invallers. Vooraf speelden de reserves van beide clubs."
+  },
+  {
+   "seizoen": "1940-1941",
+   "d": "1940-08-18",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "PSV",
+   "gf": 6,
+   "ga": 7,
+   "plaats": "Eindhoven",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-08-20",
+     "rubriek": "Philips—V.V.V. 7—6 (verslag)",
+     "delpher": "MMGAVL01:000032170:mpeg21:a0051",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032170:mpeg21:a0051",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-08-23",
+     "rubriek": "V.V.V.—P.S.V. (voorbeschouwing; Wilbrink scoorde vier keer tegen Niessen)",
+     "delpher": "MMGAVL01:000032173:mpeg21:a0070",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032173:mpeg21:a0070",
+     "velden": [
+      "doelpunten"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Oefenduel op het Philips-terrein in Eindhoven; VVV verloor met één doelpunt verschil. Wilbrink scoorde vier keer voor PSV; volgens de voorbeschouwing van 23-8 was Hofstede bij VVV goed op schot."
+  },
+  {
+   "seizoen": "1940-1941",
+   "d": "1940-08-25",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "PSV",
+   "gf": 3,
+   "ga": 4,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-08-23",
+     "rubriek": "V.V.V.—P.S.V. (aankondiging: hoogtepunt van het oefenprogramma)",
+     "delpher": "MMGAVL01:000032173:mpeg21:a0070",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032173:mpeg21:a0070",
+     "velden": [
+      "aankondiging"
+     ]
+    },
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-08-26",
+     "rubriek": "V.V.V.—P.S.V. 3—4 (verslag)",
+     "delpher": "MMGAVL01:000032175:mpeg21:a0024",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032175:mpeg21:a0024",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Return tegen PSV aan De Kraal; vooral voor rust een fraaie wedstrijd. Volgens de krant verloor VVV door een verkeerde opstelling."
+  },
+  {
+   "seizoen": "1940-1941",
+   "d": "1940-09-01",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "MVV",
+   "gf": 3,
+   "ga": 7,
+   "plaats": "Maastricht",
+   "bronnen": [
+    {
+     "naam": "Nieuwe Venlosche Courant",
+     "datum": "1940-09-03",
+     "rubriek": "M.V.V.—V.V.V. 7—3 (verslag)",
+     "delpher": "MMGAVL01:000032182:mpeg21:a0069",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMGAVL01:000032182:mpeg21:a0069",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1940-09-02",
+     "rubriek": "M.V.V.—V.V.V. 7—3 (verslag)",
+     "delpher": "ddd:010948332:mpeg21:a0159",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010948332:mpeg21:a0159",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    },
+    {
+     "naam": "De Limburger",
+     "datum": "1940-09-02",
+     "rubriek": "M.V.V.—V.V.V. 7—3",
+     "delpher": "MMKB23:001235054:mpeg21:a00140",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001235054:mpeg21:a00140",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "bevestigd",
+   "note": "Oefenduel in Maastricht; MVV zonder Den Hoed (Feenstra viel in). Kaanen maakte na 25 minuten 1-0. Volgens de NVC ontbrak het aan strijd, 'omdat het toch maar een vriendschappelijke wedstrijd was'."
   },
   {
    "seizoen": "1940-1941",

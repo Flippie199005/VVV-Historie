@@ -317,6 +317,23 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Amateurduels in `pipeline/amateur/wedstrijden.json`, aangevuld met voetbalarchieven.nl
   (eindstanden 1911-12 t/m 1953-54). De 9 KNVB-duels van najaar 1954 als amateurduel.
 
+- Oefen- en toernooiduels 1937–1940 (15-12-2026, opdracht Dave, uit het onderzoek "alle oefenwedstrijden 1937 t/m 1940"
+  via de KB SRU-API: NVC, Limburgsch Dagblad, De Limburger, Limburger Koerier, De Zuid-Willemsvaart, Prov. Geldersche,
+  Prov. Noordbrabantsche). **21 nieuwe duels** in `amateur/wedstrijden.json`, alle `c: "V"`, zonder opstellingen (alleen
+  uitslag, ruststand waar bekend, notitie en Delpher-bronnen):
+  - oefenduels: Sittard–VVV 5-6 (8-8-1937), Enschede–VVV 1-1 (13-2-1938), Palemig–VVV 2-6 (28-8-1938), VVV–HVV Den Haag
+    (8-4-1939, `uitslag ontbreekt`), VVV–BVV 2-4 (16-4-1939), VVV–Preussen Krefeld 4-7 (13-8-1939), VVV–Staatsmijn Maurits
+    (15-8-1939, `uitslag ontbreekt`), Sittard–VVV 3-2 (20-8-1939), Quick–VVV 6-6 (10-9-1939), VVV–Quick 4-2 (17-9-1939),
+    VVV–Helmond 2-4 (2-6-1940, Rode Kruis), Helmond–VVV 4-2 (za 13-7-1940), VVV–MVV 1-2 (28-7-1940), VVV–Bleijerheide 2-3
+    (4-8-1940), VVV–Eindhoven 1-4 (11-8-1940), VVV–Tegelen 5-2 (15-8-1940), PSV–VVV 7-6 (18-8-1940), VVV–PSV 3-4 (25-8-1940),
+    MVV–VVV 7-3 (1-9-1940);
+  - toernooiduels (`soort: "toernooi"`): VOS–VVV 2-5 (4-9-1938, LVB-wisselschild 1e ronde) en MVV–VVV 0-1 (27-8-1939,
+    Zilveren Vos-toernooi Nijmegen; 2e ronde 3-9-1939 niet gevonden, mobilisatie).
+  - **Open voor B:** opstellingen en doelpuntenmakers uit de genoemde verslagen; uitslagen van VVV–HVV en VVV–Staatsmijn
+    Maurits; aankondigde maar niet teruggevonden duels: VVV–PSV en VVV–Eindhoven (april 1939, verzet), Zilvervostoernooi 1940.
+    Twijfel: VVV–VOS 7-0 (12-9-1937) heet in de NVC "oefenwedstrijd", maar de NVC van 10-6-1938 noemt VOS als vorige
+    tegenstander in het LVB-wisselschild 1937-38.
+
 - Blok Gijs Nass 1937-38 en 1938-39 (15-12-2026), bron Nieuwe Venlosche Courant (NVC) via Delpher:
   - **PR #3 (1938-39) gecontroleerd en gemerged.** Geen botsing met eerdere wijzigingen (main had `amateur/` sinds de basis van
     de PR niet aangeraakt). Nagekeken tegen de OCR: Nass 17 officiële duels, 16 doelpunten (5 tegen Hero 18-9-1938) klopt.
