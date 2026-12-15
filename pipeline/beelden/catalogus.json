@@ -64921,7 +64921,9 @@
      "id": "robert-maaskant",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "te_beschrijven",
+   "opmerking": "Op de oude historiesite stond dit ene bestand bij meerdere personen; wacht op Dave wie erop staat (15-12-2026). Koppelingen zijn de kandidaten."
   },
   {
    "id": "b2137",
@@ -65520,7 +65522,9 @@
      "id": "peter-corbijn",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "te_beschrijven",
+   "opmerking": "Op de oude historiesite stond dit ene bestand bij meerdere personen; wacht op Dave wie erop staat (15-12-2026). Koppelingen zijn de kandidaten."
   },
   {
    "id": "b2161",
@@ -66856,7 +66860,9 @@
      "id": "elias-sierra",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "te_beschrijven",
+   "opmerking": "Op de oude historiesite stond dit ene bestand bij meerdere personen; wacht op Dave wie erop staat (15-12-2026). Koppelingen zijn de kandidaten."
   },
   {
    "id": "b2214",
@@ -67359,7 +67365,9 @@
      "id": "john-yeboah",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "te_beschrijven",
+   "opmerking": "Op de oude historiesite stond dit ene bestand bij meerdere personen; wacht op Dave wie erop staat (15-12-2026). Koppelingen zijn de kandidaten."
   },
   {
    "id": "b2233",
@@ -73486,7 +73494,7 @@
    "thumb": "thumb/b2478.jpg",
    "origineel": "originelen/b2478.jpg",
    "soort": "portret",
-   "bijschrift": "Tobias Pachonik · Foto: VVV-Venlo",
+   "bijschrift": "Danny Post · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
    "toestemming": "VVV-Venlo",
    "aanlevering": "clubarchief (oude historiesite)",
@@ -73497,11 +73505,6 @@
    },
    "toegevoegd": "2026-12-15",
    "koppelingen": [
-    {
-     "type": "persoon",
-     "id": "tobias-pachonik",
-     "hoofd": true
-    },
     {
      "type": "persoon",
      "id": "danny-post",

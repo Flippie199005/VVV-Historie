@@ -4,7 +4,7 @@
   "club/Allach/Mohammed/20-09-1973": {
    "beeld": "b2136",
    "persoon": "mohammed-allach",
-   "match": "adres"
+   "match": "zelfde foto bij meerdere personen"
   },
   "club/Baan/Rob/01-04-1943": {
    "beeld": "b2137",
@@ -74,7 +74,7 @@
   "club/Koning/Hans/05-04-1960": {
    "beeld": "b2136",
    "persoon": "hans-de-koning",
-   "match": "adres"
+   "match": "zelfde foto bij meerdere personen"
   },
   "club/Koster/Adrie/18-11-1954": {
    "beeld": "b2150",
@@ -94,7 +94,7 @@
   "club/Maaskant/Robert/10-01-1969": {
    "beeld": "b2136",
    "persoon": "robert-maaskant",
-   "match": "adres"
+   "match": "zelfde foto bij meerdere personen"
   },
   "club/Neumann/Herbert/14-11-1953": {
    "beeld": "b2153",
@@ -134,7 +134,7 @@
   "club/Silz/Ferdi/01-01-1900": {
    "beeld": "b2160",
    "persoon": "ferdi-silz",
-   "match": "naam"
+   "match": "zelfde foto bij meerdere personen"
   },
   "club/Soentjens/Hans/01-01-1900": {
    "beeld": "b2161",
@@ -219,7 +219,7 @@
   "spelers/Allach/Mohammed/20-09-1973": {
    "beeld": "b2136",
    "persoon": "mohammed-allach",
-   "match": "geboortedatum"
+   "match": "zelfde foto bij meerdere personen"
   },
   "spelers/Allouch/Soulyman/26-01-2002": {
    "beeld": "b2177",
@@ -404,12 +404,12 @@
   "spelers/Boer/Jan/20-05-2000": {
    "beeld": "b2213",
    "persoon": "jan-de-boer",
-   "match": "geboortedatum"
+   "match": "zelfde foto bij meerdere personen"
   },
   "spelers/Boer/Kees/13-05-2000": {
    "beeld": "b2213",
    "persoon": "kees-de-boer",
-   "match": "geboortedatum"
+   "match": "zelfde foto bij meerdere personen"
   },
   "spelers/Boer/Pascal/18-08-1976": {
    "beeld": "b2214",
@@ -504,7 +504,7 @@
   "spelers/Bruns/Thomas/07-01-1992": {
    "beeld": "b2232",
    "persoon": "thomas-bruns",
-   "match": "geboortedatum"
+   "match": "zelfde foto bij meerdere personen"
   },
   "spelers/Buikema/Roel/22-03-1976": {
    "beeld": "b2233",
@@ -549,7 +549,7 @@
   "spelers/Cattermole/Lee/21-03-1988": {
    "beeld": "b2232",
    "persoon": "lee-cattermole",
-   "match": "geboortedatum"
+   "match": "zelfde foto bij meerdere personen"
   },
   "spelers/Chula/Jorge/13-02-1990": {
    "beeld": "b2241",
@@ -569,7 +569,7 @@
   "spelers/Corbijn/Peter/15-12-1964": {
    "beeld": "b2160",
    "persoon": "peter-corbijn",
-   "match": "geboortedatum"
+   "match": "zelfde foto bij meerdere personen"
   },
   "spelers/Cordang/Jacky/08-04-1932": {
    "beeld": "b2244",
@@ -619,7 +619,7 @@
   "spelers/Darfalou/Oussama/29-09-1993": {
    "beeld": "b2232",
    "persoon": "oussama-darfalou",
-   "match": "geboortedatum"
+   "match": "zelfde foto bij meerdere personen"
   },
   "spelers/Deckers/Jordy/20-06-1989": {
    "beeld": "b2253",
@@ -829,7 +829,7 @@
   "spelers/Gelmi/Roy/01-03-1995": {
    "beeld": "b2232",
    "persoon": "roy-gelmi",
-   "match": "geboortedatum"
+   "match": "zelfde foto bij meerdere personen"
   },
   "spelers/Gentenaar/Dennis/30-09-1975": {
    "beeld": "b2294",
@@ -1154,7 +1154,7 @@
   "spelers/Janssen/Simon/25-09-2000": {
    "beeld": "b2213",
    "persoon": "simon-janssen",
-   "match": "geboortedatum"
+   "match": "zelfde foto bij meerdere personen"
   },
   "spelers/Janssen/Willem/04-07-1986": {
    "beeld": "b2358",
@@ -1254,7 +1254,7 @@
   "spelers/Kirschbaum/Thorsten/20-04-1987": {
    "beeld": "b2232",
    "persoon": "thorsten-kirschbaum",
-   "match": "geboortedatum"
+   "match": "zelfde foto bij meerdere personen"
   },
   "spelers/Klaasen/Robert/06-09-1993": {
    "beeld": "b2377",
@@ -1763,8 +1763,8 @@
   },
   "spelers/Pachonik/Tobias/04-01-1995": {
    "beeld": "b2478",
-   "persoon": "tobias-pachonik",
-   "match": "geboortedatum"
+   "persoon": null,
+   "match": "zelfde foto, niet deze persoon (Dave 15-12-2026)"
   },
   "spelers/Pala/Piet/04-10-1950": {
    "beeld": "b2479",
@@ -1829,7 +1829,7 @@
   "spelers/Post/Danny/07-04-1989": {
    "beeld": "b2478",
    "persoon": "danny-post",
-   "match": "geboortedatum"
+   "match": "zelfde foto, bevestigd door Dave 15-12-2026"
   },
   "spelers/Promes/Jerold/09-03-1984": {
    "beeld": "b2491",
@@ -2104,7 +2104,7 @@
   "spelers/Sierra/Elias/25-08-2001": {
    "beeld": "b2213",
    "persoon": "elias-sierra",
-   "match": "geboortedatum"
+   "match": "zelfde foto bij meerdere personen"
   },
   "spelers/Sijbers/Jeu/27-10-1929": {
    "beeld": "b2545",
@@ -2579,7 +2579,7 @@
   "spelers/Wright/Haji/27-03-1998": {
    "beeld": "b2232",
    "persoon": "haji-wright",
-   "match": "geboortedatum"
+   "match": "zelfde foto bij meerdere personen"
   },
   "spelers/Yasar/Özcan/13-01-2002": {
    "beeld": "b2639",
@@ -2589,7 +2589,7 @@
   "spelers/Yeboah/John/23-06-2000": {
    "beeld": "b2232",
    "persoon": "john-yeboah",
-   "match": "geboortedatum"
+   "match": "zelfde foto bij meerdere personen"
   },
   "spelers/Yoshida/Maya/24-08-1988": {
    "beeld": "b2640",

@@ -255,7 +255,8 @@ def main():
         # al eerder opgeslagen: alleen een nieuwe handmatige koppeling verwerken
         if st and st.get('beeld'):
             b = per_id.get(st['beeld'])
-            if b and b.get('status') == 'te_beschrijven' and pid:
+            gedeeld = (st.get('match') or '').startswith('zelfde foto') and hoe != 'handmatig'
+            if b and b.get('status') == 'te_beschrijven' and pid and not gedeeld:
                 b['koppelingen'] = [koppeling(pid)]; b.pop('status', None)
                 b['bijschrift'] = f'{pers.p[pid][0]} · Foto: VVV-Venlo'
                 st.update(persoon=pid, match=hoe); stats['alsnog gekoppeld'] += 1
@@ -304,6 +305,13 @@ def main():
         sha = hashlib.sha256(raw).hexdigest()
         if sha in shas:
             b = shas[sha]
+            anderen = [k['id'] for k in b.get('koppelingen', []) if k['type'] == 'persoon' and k['id'] != pid]
+            if pid and anderen and hoe != 'handmatig':
+                # de oude site gebruikte dit bestand ook bij iemand anders: één van beiden klopt niet (bijv.
+                # Pachonik/Post). Niet automatisch koppelen; Dave beslist via de koppeltabel.
+                staat['personen'][slug] = {'beeld': b['id'], 'persoon': None, 'match': 'zelfde foto bij meerdere personen'}
+                open_lijst.append(f"| `{slug}` | {weergave} | zelfde foto als {', '.join(pers.p[a][0] for a in anderen if a in pers.p)} ({b['id']}) |")
+                stats['zelfde foto als iemand anders'] += 1; bewaar(); continue
             if pid and not any(k['type'] == 'persoon' and k['id'] == pid for k in b.get('koppelingen', [])) and not b.get('status'):
                 b.setdefault('koppelingen', []).append(koppeling(pid)); stats['bestaand beeld extra gekoppeld'] += 1
             else:
