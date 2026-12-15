@@ -11,7 +11,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | zonder scheidsrechter | 79 |
 | zonder compleet scoreverloop | 36 |
 | zonder ruststand | 290 |
-| zonder kaarten-gegevens | 1317 |
+| zonder kaarten-gegevens | 1316 |
 
 ## Overzicht
 
@@ -25,15 +25,15 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Doelpunten in de opstelling kloppen niet met de uitslag | 29 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 6 |
-| Speelminuten onbekend (sterretje bij de minuten) | 524 |
-| Speelminuten onbekend per speler | 186 |
+| Speelminuten onbekend (sterretje bij de minuten) | 522 |
+| Speelminuten onbekend per speler | 184 |
 | Spelers zonder positie | 34 |
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 27 |
 | Meerdere voorzitters in één seizoen | 15 |
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 55 |
-| Bronnen die afwijken van de site | 59 |
+| Bronnen die afwijken van de site | 63 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -121,11 +121,11 @@ Niets gevonden.
 - 1978-05-20 Foggia - VVV 3-0
 - 1978-05-28 Ferencváros - VVV 2-1
 
-## Speelminuten onbekend (sterretje bij de minuten) (524)
+## Speelminuten onbekend (sterretje bij de minuten) (522)
 
 Per duel de spelers waarvan de speelminuten niet te bepalen zijn; hun totaal op de spelerspagina krijgt daardoor een sterretje ("bekend van x duels"). Oplossen: de minuut van de rode kaart bij `cd` aanvullen, of de wissels (`I`/`U` met minuut) bij de opstelling zetten. Een duel waarvan de opstelling ontbreekt staat hierboven. Per speler: zie de sectie hieronder.
 
-Totaal 1438 spelers in 522 duels. reserve zonder wissel in de opstelling: 715. wisselminuut ontbreekt: 693. rode kaart zonder minuut in de kaartgegevens: 30.
+Totaal 1434 spelers in 520 duels. reserve zonder wissel in de opstelling: 712. wisselminuut ontbreekt: 693. rode kaart zonder minuut in de kaartgegevens: 29.
 
 - 1954-10-02 Alkmaar '54 - VVV 3-3: Pierre Driessen (wisselminuut ontbreekt); Bèr Brueren (reserve zonder wissel in de opstelling)
 - 1954-10-10 VVV - BVC Den Haag 0-0: Jenne Smit (wisselminuut ontbreekt); Heini Schreurs (reserve zonder wissel in de opstelling)
@@ -639,10 +639,8 @@ Totaal 1438 spelers in 522 duels. reserve zonder wissel in de opstelling: 715. w
 - 2003-04-25 VVV - FC Den Bosch 2-2: Nico Leijsten (rode kaart zonder minuut in de kaartgegevens)
 - 2003-12-19 Telstar - VVV 3-1: Paul Jans (rode kaart zonder minuut in de kaartgegevens)
 - 2006-04-21 De Graafschap - VVV 1-1: Dirk-Jan Derksen (rode kaart zonder minuut in de kaartgegevens)
-- 2006-08-25 SC Veendam - VVV 2-1: Niels Fleuren (rode kaart zonder minuut in de kaartgegevens)
 - 2007-05-09 FC Den Bosch - VVV 1-2: Ferry de Regt (rode kaart zonder minuut in de kaartgegevens)
 - 2007-12-15 FC Twente - VVV 1-1: Sandro Calabro (rode kaart zonder minuut in de kaartgegevens)
-- 2008-10-31 Almere City FC - VVV 3-5: Rick Verbeek (reserve zonder wissel in de opstelling); Niels Fleuren (reserve zonder wissel in de opstelling); Ferry de Regt (reserve zonder wissel in de opstelling)
 - 2014-11-09 NEC - VVV 2-1: Vito van Crooij (rode kaart zonder minuut in de kaartgegevens)
 - 2015-04-10 VVV - FC Eindhoven 2-1: Vitalijs Maksimenko (reserve zonder wissel in de opstelling)
 - 2016-01-22 VVV - Jong PSV 1-2: Johnatan Opoku (rode kaart zonder minuut in de kaartgegevens)
@@ -650,7 +648,7 @@ Totaal 1438 spelers in 522 duels. reserve zonder wissel in de opstelling: 715. w
 - 2021-11-05 VVV - Jong Ajax 1-3: Carl Johansson (reserve zonder wissel in de opstelling); Wassim Essanoussi (reserve zonder wissel in de opstelling); Danny Post (reserve zonder wissel in de opstelling)
 - 2022-04-08 NAC Breda - VVV 3-1: Carl Johansson (reserve zonder wissel in de opstelling); Sven Braken (reserve zonder wissel in de opstelling)
 
-## Speelminuten onbekend per speler (186)
+## Speelminuten onbekend per speler (184)
 
 Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (meeste eerst).
 
@@ -755,7 +753,6 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Dick Hoogendorp (2): 1973-04-08 Helmond Sport; 1973-04-15 FC Eindhoven
 - Eddy Krieger (2): 1978-12-17 NEC; 1979-04-16 Sparta Rotterdam
 - Edwin Linssen (2): 2000-09-21 TOP Oss; 2002-02-15 Excelsior
-- Ferry de Regt (2): 2007-05-09 FC Den Bosch; 2008-10-31 Almere City FC
 - Frans Koppers (2): 1963-04-07 FC Vlaardingen; 1963-06-01 Elinkwijk
 - Ger Deenen (2): 1968-05-12 De Volewijckers; 1968-10-13 PEC Zwolle
 - Gijs Nass (2): 1956-09-16 TOP Oss; 1957-05-05 Ajax
@@ -771,7 +768,6 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Leo Cordang (2): 1976-04-19 FC Vlaardingen; 1977-04-03 FC Eindhoven
 - Leo Steegs (2): 1969-09-28 Baronie; 1970-05-10 PEC Zwolle
 - Mat van Tienen (2): 1967-03-19 AGOVV Apeldoorn; 1967-10-08 FC Eindhoven
-- Niels Fleuren (2): 2006-08-25 SC Veendam; 2008-10-31 Almere City FC
 - Piet Vossen (2): 1970-10-25 SC Gooiland; 1971-01-31 Limburgia
 - Theo Appeldoorn (2): 1961-12-03 Willem II; 1963-04-13 DHC
 - Ton van Elst (2): 1968-02-11 SVV; 1969-04-07 NOAD
@@ -792,6 +788,7 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Dirk-Jan Derksen (1): 2006-04-21 De Graafschap
 - Ed Derix (1): 1968-09-08 Velox
 - Faas Wilkes (1): 1957-04-14 Amsterdam
+- Ferry de Regt (1): 2007-05-09 FC Den Bosch
 - Geert Braem (1): 1992-03-14 De Graafschap
 - Geert Valentijn (1): 1963-09-08 RBC Roosendaal
 - Gerald Sibon (1): 1995-05-13 ADO Den Haag
@@ -827,7 +824,6 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Pierre Brueren (1): 1965-04-04 Excelsior
 - Pierre Driessen (1): 1954-10-02 Alkmaar '54
 - Remco Evers (1): 2001-10-25 FC Den Bosch
-- Rick Verbeek (1): 2008-10-31 Almere City FC
 - Roy Grootaert (1): 2001-08-21 TOP Oss
 - Saeed Janfada (1): 1992-02-19 PSV
 - Sandro Calabro (1): 2007-12-15 FC Twente
@@ -1018,7 +1014,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (59)
+## Bronnen die afwijken van de site (63)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -1061,11 +1057,15 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - Fortuna Sittard: Limburgsch Dagblad 1992-07-27: noemt Fortuna Sittard als thuisploeg (Fortuna Sittard-VVV 6-1, Limburg Cup) (site: thuisduel VVV)
 - Telstar - VVV: Wikipedia – VVV-Venlo in het seizoen 2004/05: basis: Wikipedia noemt Van Loenhout, site Djimmie van Putten
 - MVV Maastricht - VVV: Wikipedia – VVV-Venlo in het seizoen 2006/07: basis: Wikipedia noemt Marilia, site Niels Fleuren
+- SC Veendam - VVV: kicker: doelpunten Bizimana in minuut 86 en 89 (site: 84 en 88)
+- SC Veendam - VVV: ESPN: doelpunten Bizimana in minuut 86 en 89 (site: 84 en 88)
 - VVV - Helmond Sport: Wikipedia – VVV-Venlo in het seizoen 2006/07: basis: Wikipedia noemt Broers, Platvoet, Hughes, site Niels Fleuren, Karim Soltani, Dirk-Jan Derksen
 - VVV - FC Dordrecht: Wikipedia – VVV-Venlo in het seizoen 2006/07: basis: Wikipedia noemt Soltani, site Leon Kantelberg
 - VVV - Heracles Almelo: voetbal.com: 5.860 toeschouwers (site: 6.000)
 - Maccabi Tel Aviv - VVV: Wikipedia – VVV-Venlo in het seizoen 2008/09: uitslag 2-2 (VVV thuis) (site: 2-2)
-- Almere City FC - VVV: Wikipedia – VVV-Venlo in het seizoen 2008/09: doelpunt El Gaaouiri in minuut 85 (site: 83); basis: Wikipedia noemt De Regt, Fleuren, Verbeek, site Rachid Ofrany, Adil Auassar, Leon Kantelberg
+- Almere City FC - VVV: Wikipedia – VVV-Venlo in het seizoen 2008/09: doelpunt El Gaaouiri in minuut 85 (site: 83)
+- Almere City FC - VVV: Transfermarkt – wedstrijdverslag: doelpunt Honda in minuut 77 (site: 76); doelpunt El Gaaouiri in minuut 85 (site: 83)
+- Almere City FC - VVV: ESPN: doelpunt Honda in minuut 77 (site: 76); doelpunt El Gaaouiri in minuut 85 (site: 83)
 - VVV - NAC Breda: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Timisela, site Ferry de Regt
 - FC Groningen - VVV: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Van Kouwen, site Michael Timisela
 - VVV - NEC: Wikipedia – VVV-Venlo in het seizoen 2009/10: 7.220 toeschouwers (site: 7.500); basis: Wikipedia noemt Boffin, De Regt, site Kevin Begois, Sjors Verdellen

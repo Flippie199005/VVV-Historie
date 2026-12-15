@@ -6112,5 +6112,76 @@
     "uitslag"
    ]
   }
+ ],
+ "2006-08-25|SC Veendam": [
+  {
+   "naam": "kicker",
+   "link": "https://www.kicker.de/sc-veendam-gegen-venlo-2006-eerste-divisie-770241/schema",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "kaarten"
+   ],
+   "verschillen": [
+    "doelpunten Bizimana in minuut 86 en 89 (site: 84 en 88)"
+   ],
+   "notitie": "geeft alleen de gele-rode kaart van Fleuren (69e minuut)"
+  },
+  {
+   "naam": "RTV Noord – Bizimana goudhaantje van BV Veendam",
+   "datum": "2006-08-26",
+   "link": "https://www.rtvnoord.nl/nieuws/59820/bizimana-goudhaantje-van-bv-veendam",
+   "velden": [
+    "uitslag",
+    "kaarten"
+   ],
+   "notitie": "Veendam speelde de laatste 20 minuten met een man meer na het uitsturen van Fleuren"
+  },
+  {
+   "naam": "ESPN",
+   "link": "https://www.espn.nl/voetbal/wedstrijd/_/wedstrijdId/209482",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunten Bizimana in minuut 86 en 89 (site: 84 en 88)"
+   ]
+  }
+ ],
+ "2008-10-31|Almere City FC": [
+  {
+   "naam": "Transfermarkt – wedstrijdverslag",
+   "link": "https://www.transfermarkt.nl/spielbericht/index/spielbericht/918729",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "doelpunt Honda in minuut 77 (site: 76)",
+    "doelpunt El Gaaouiri in minuut 85 (site: 83)"
+   ]
+  },
+  {
+   "naam": "ESPN",
+   "link": "https://www.espn.nl/voetbal/wedstrijd/_/wedstrijdId/248887",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels"
+   ],
+   "verschillen": [
+    "doelpunt Honda in minuut 77 (site: 76)",
+    "doelpunt El Gaaouiri in minuut 85 (site: 83)"
+   ]
+  }
  ]
 }
