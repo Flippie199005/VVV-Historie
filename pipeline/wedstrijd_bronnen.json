@@ -848,15 +848,123 @@
     "scheidsrechter"
    ],
    "verschillen": [
-    "toeschouwers 4.306 (site: 4.305)",
     "wissel Familia-Castillo–Held in de 87e minuut (site: 88e)",
-    "wissel Van de Loo–Nap in de 71e minuut (site: 70e)",
-    "noemt Schoonderwaldt als doelman van RKC (site: Niek Schiks)"
-   ]
+    "wissel Van de Loo–Nap in de 71e minuut (site: 70e)"
+   ],
+   "notitie": "Nagekeken 15-12-2026: toeschouwers (4.305) en de doelman van RKC zijn op Wikipedia inmiddels rechtgezet."
   },
   {
    "bron": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
-   "beoordeling": "Transfermarkt en voetbal.com geven allebei 4.305 toeschouwers, de wissels van RKC in de 70e en 88e minuut en Niek Schiks in het doel van RKC; Wikipedia wijkt daar op kleine punten af (de doelman is een kopieerfout)."
+   "beoordeling": "Transfermarkt, voetbal.com en ESPN geven de wissels van RKC in de 70e en 88e minuut; Wikipedia wijkt daar één minuut af."
+  },
+  {
+   "naam": "ESPN",
+   "datum": "2026-12-08",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401876061",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten"
+   ],
+   "notitie": "Wissels in de rust staan bij ESPN als 45e minuut; geen toeschouwersaantal."
+  },
+  {
+   "naam": "vvv-venlo.nl – VVV-Venlo met tien man onderuit tegen RKC Waalwijk",
+   "link": "https://www.vvv-venlo.nl/nieuws/vvv-venlo-met-tien-man-onderuit-tegen-rkc-waalwijk",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten"
+   ],
+   "verschillen": [
+    "wissel De Blok–Hendrikx in de 74e minuut (site: 75e)"
+   ]
+  },
+  {
+   "bron": "vvv-venlo.nl – VVV-Venlo met tien man onderuit tegen RKC Waalwijk",
+   "beoordeling": "voetbal.com, ESPN en Wikipedia geven de wissel De Blok–Hendrikx in de 75e minuut; het clubverslag wijkt één minuut af."
+  }
+ ],
+ "2026-12-11|Almere City FC": [
+  {
+   "naam": "Transfermarkt",
+   "link": "https://www.transfermarkt.nl/spielbericht/index/spielbericht/4914223",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "doelpunt Ferdy Druijf in minuut 38 (site: 40)",
+    "doelpunt Olivier de Nijs in minuut 80 (site: 81)",
+    "doelpunt Jamie Jacobs in minuut 87 (site: 88)"
+   ],
+   "notitie": "Geen kaarten. Noemt de spits Gino Schmidt: dat is Leon (Gino) Schmidt."
+  },
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com/match-report/co50/nederland-eerste-divisie/ma12136438/almere-city-fc_vvv-venlo/",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "doelpunt Ferdy Druijf in minuut 38 (site: 40)",
+    "doelpunt Olivier de Nijs in minuut 80 (site: 81)"
+   ]
+  },
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2026/27",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "doelpunt Ferdy Druijf in minuut 38 (site: 40)",
+    "doelpunt Olivier de Nijs in minuut 80 (site: 81)",
+    "doelpunt Jamie Jacobs in minuut 87 (site: 88)"
+   ],
+   "notitie": "Geen kaarten; Clancy geschorst na zijn rode kaart tegen RKC Waalwijk."
+  },
+  {
+   "naam": "ESPN 2026-12-11",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401875487",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "doelpunt Ferdy Druijf in minuut 38 (site: 40)",
+    "doelpunt Olivier de Nijs in minuut 80 (site: 81)",
+    "doelpunt Jamie Jacobs in minuut 87 (site: 88)"
+   ],
+   "notitie": "Geen kaarten."
   }
  ],
  "1987-06-10": [

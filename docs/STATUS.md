@@ -8,6 +8,21 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Blok VVV – RKC (8-12) en Almere City – VVV (11-12-2026)** (15-12-2026, opdracht Dave). Bronnen naast elkaar:
+  Transfermarkt, voetbal.com, ESPN, Wikipedia (live pagina via Chrome) en het clubverslag op vvv-venlo.nl.
+  - **Almere City – VVV 6-2 (2-1)**: stond er al via de wachtrij (w0012/w0013, ESPN + clubverslag). Nu ook langs de gewone
+    route ingevoerd (`build.py`, `tm.txt`, `wf.txt`, `lu_vb.txt`, stand na 19 duels in `standings_vb.txt`, VVV 4e), zodat
+    het duel de velden krijgt die de wachtrij openliet: **scheidsrechter Marc Nagtegaal** (Transfermarkt, voetbal.com,
+    Wikipedia), **trainer Marinus Dijkhuizen** (Transfermarkt, voetbal.com), toeschouwers 3.281 nu door vier bronnen
+    bevestigd. **Geen kaarten** (Transfermarkt, ESPN en Wikipedia hebben er geen); in `match_fix.json` een notitie, ook over de
+    schorsing van Clancy (clubverslag + Wikipedia). Opstelling, wissels (59' en 81') en doelpuntenmakers in alle vijf bronnen
+    gelijk. "Gino Schmidt" (Transfermarkt, clubsite) is Leon Gino Schmidt: `leon-schmidt` klopt. Bronnen per duel in
+    `wedstrijd_bronnen.json`. Selectie 2026-27 compleet (alle spelers uit de officiële duels staan erin, geen nieuwe).
+  - **VVV – RKC 0-3**: ESPN en het clubverslag als vierde en vijfde bron toegevoegd; alles gelijk, op één wissel na (clubverslag
+    De Blok–Hendrikx 74', de andere drie 75'; beoordeeld). Wikipedia heeft de toeschouwers (4.305) en de doelman van RKC
+    inmiddels rechtgezet; alleen de RKC-wissels 71'/87' wijken daar nog af (beoordeeld).
+  - Bouw: `check.py` 0 fouten, `node test.js` zonder fouten, `week.json` → `achterstand` 0. CONTROLE: zonder scheidsrechter
+    80 → 79, zonder trainer 2 → 1, afwijkende bronnen 55 → 59 (de vier Almere-bronnen hieronder bij *Openstaand*).
 - **Persoonsgegevens via de wachtrij** (15-12-2026, opgave Dave): w0015 Hans Soentjens (algemeen directeur), geboren
   24-02-1956 (bron: Dave; Dave schreef "Soentjes"). w0016 Peter Thonen (speler 1969-71) overleden 08-10-2025, 74 jaar,
   volgens de overlijdensadvertentie op Belfeld.nu (16-10-2025); leeftijd klopt met geboortedatum 02-03-1951.
@@ -146,6 +161,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   en 4-0 in de 83e minuut (Algemeen Dagblad + Leeuwarder Courant; was 1.600 en 84e).
 
 **Openstaand**
+  - **Almere City – VVV 11-12-2026, doelpuntminuten (beslissing Dave):** de wachtrij-invoer (w0012) nam de minuten van het
+    clubverslag: Druijf 40', De Nijs 81', Jacobs 88'. Transfermarkt, ESPN en Wikipedia geven 38', 80', 87'; voetbal.com 38',
+    80', 88'. Volgens de regel van 15-12-2026 (twee bronnen tegen → die volgen) wordt het 38', 80', 87', maar beheerinvoer wint
+    en een datachat overschrijft die niet. Dave: aanpassen in het beheerscherm (doelpunten bij dit duel)? Staat in
+    `overschreven.json` en als 4 open bronnen in CONTROLE. Klein punt: de wachtrij schrijft "Emanuel Poku" (ESPN, voetbal.com),
+    Transfermarkt "Emmanuel Poku".
   - **2026-27, aanvangstijden:** VVV – Fortuna Sittard (22-9, besloten, Horst) heeft geen tijd: geen enkele bron noemt
     er een. Wijzigt de KNVB later een tijd in het programma, dan `aftraptijden.json` bijwerken (of `fx_override.txt`).
   - **2026-27, ontbrekend oefenduel:** Wikipedia noemt VVV – MVV Maastricht 2-0 op ma 23-11-2026 (besloten, Sportpark
@@ -275,6 +296,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   lopende seizoen nooit. Voorstel: het lopende seizoen altijd opnieuw ophalen (of een optie
   `--opnieuw`). Tot dan staat Wikipedia bij dit duel handmatig in `wedstrijd_bronnen.json` onder
   dezelfde naam, zodat het samenvalt met de automatische vergelijking zodra de kopie ververst is.
+  Aanvulling 15-12-2026: ook bij Almere City – VVV (11-12) heeft fase 2 van de automatische invoer niets aangevuld, terwijl de
+  live Wikipedia-pagina scheidsrechter, toeschouwers en (geen) kaarten had; scheidsrechter en trainer zijn nu via de gewone route
+  ingevoerd (zie A → *Af*). Graag nakijken of fase 2 dezelfde verouderde kopie gebruikt.
 
 ## B – Data-amateur
 

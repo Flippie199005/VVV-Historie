@@ -3,6 +3,20 @@
  "afwijkingen": [
   {
    "soort": "wedstrijd",
+   "sleutel": "2026-12-11|Almere City FC",
+   "veld": "ev",
+   "was": "lijst van 8",
+   "nu": "lijst van 8"
+  },
+  {
+   "soort": "wedstrijd",
+   "sleutel": "2026-12-11|Almere City FC",
+   "veld": "lu",
+   "was": "lijst van 16",
+   "nu": "lijst van 16"
+  },
+  {
+   "soort": "wedstrijd",
    "sleutel": "1976-08-29|De Graafschap",
    "veld": "lu",
    "was": "lijst van 13",
