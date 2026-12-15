@@ -1415,16 +1415,56 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 
 **Af**
 - `beheer/beheer.html` beheert beelden, amateurduels, profwedstrijden, selecties en personen.
-  Profwedstrijden, selecties en personen gaan via de wachtrij. De bronregel staat erin: wat Dave
-  invoert, mag op één bron rusten.
+  Profwedstrijden, selecties en personen gaan via de wachtrij (`verwerk_wachtrij.py`, `beheer-bouwen.yml`). De bronregel
+  staat erin: wat Dave invoert, mag op één bron rusten, maar de bron moet wel worden vastgelegd.
+- **15-12-2026 – beelden, selecties, datums en bronnen** (uitleg in `beheer/LEESMIJ.md`):
+  - *Datums*: alle datumvelden (beeld, persoon, amateurduel, bron, vertrokken per) nemen Nederlandse schrijfwijzen aan
+    (`12-3-1971`, `12 maart 1971`, `mrt 1971`, `1971`); het scherm toont hoe het gelezen is en slaat JJJJ-MM-DD op.
+    Onmogelijke datums (31-2) en tweecijferige jaren worden geweigerd. Bij een beeld: knop "datum van de gekoppelde
+    wedstrijd". Dit was de klacht "datum invoeren werkte niet lekker" (het oude veld nam alleen JJJJ-MM-DD aan).
+  - *Beelden draaien*: ↺/↻/180°/origineel met voorbeeld, ook als bulkactie; zet het bestaande veld `draai`, waarna
+    `beelden-draaien.yml` de webversie maakt (alleen R2). Filters "Zonder datum" en "Gedraaid of te draaien".
+  - *Beelden koppelen*: één zoekveld voor persoon, wedstrijd (op datum of tegenstander), seizoen en club, met personen
+    uit het seizoen van het beeld bovenaan; voorstellen uit datum en bijschrift (personen alleen als het bijschrift ze
+    noemt); knop "Bewaren en volgende". De veldvolgorde van een record blijft gelijk (kleine diff).
+  - *Selecties*: elk seizoen, ook zonder lijst en in de amateurtijd. Nieuwe spelers meteen aanmaken (item
+    `nieuwe_persoon` vóór het selectie-item), een lijst uit de bron plakken (herkent voorletter + achternaam en alleen
+    achternaam rond het seizoen), voorstel voor wie alleen oefenduels speelde, weghalen uitgeschakeld bij wie een
+    officieel duel speelde. Bron verplicht.
+  - *Bronnen*: titel (keuzelijst kranten, boeken, De Sloef, websites) + datum/uitgave/pagina → schone naam
+    ("Venlosche Courant 1954-09-06", "Van Gijs tot Mikan (1980), p. 112", "De Sloef 1982-83 nr. 9"). Krant zonder datum
+    en De Sloef zonder uitgave worden geweigerd. Geldt voor wedstrijden, personen en selecties.
+  - *Wedstrijden*: invoervakken `duur` en `verlenging` (verzoek van C).
+  - Teksten "de datachat verwerkt…" vervangen door "wordt automatisch verwerkt" (verzoek van C).
+  - Getest met een nagebootste GitHub-API in Chrome: opslaan, wachtrij en catalogus; daarna de wachtrij door
+    `verwerk_wachtrij.py`, `build.py`, `build_data.py`, `build_stats.py`, `build_week.py`, `build_beelden.py` en
+    `scripts/check.py` gehaald (0 fouten): nieuwe spelers en selecties 1938-1939 en 1982-1983 kwamen goed in `data.json`.
 
 **Openstaand**
-- Het scherm moet de workflow `beheer-bouwen.yml` starten. Volgens `LEESMIJ.md` bestond die nog
-  niet, maar het bestand staat nu in `.github/workflows/`. Nagaan of starten werkt. (C, 10-12-2026: de
-  workflow start ook vanzelf bij elke push van `wijzigingen.json`.)
+- Het starten van `beheer-bouwen.yml` vanuit het scherm is alleen tegen een nagebootste API getest; de workflow start
+  volgens C ook vanzelf bij elke push van `wijzigingen.json`. Bij de eerste echte opslag nakijken.
+- Amateurduels schrijft het scherm nog rechtstreeks in `pipeline/amateur/wedstrijden.json` (bestand van B), niet via de
+  wachtrij. Zie de vraag aan C hieronder.
 
 **Klaar voor andere chat**
-- —
+- **C – bron van een selectie op de site (veld nodig):** de bronnen van een selectie-item komen wel in
+  `pipeline/beheer/beheer_data.json` → `selecties[seizoen].bronnen`, maar niet in `data.json`. Dave wil dat de bron
+  (krant + datum, boek, De Sloef) vastligt en zichtbaar kan zijn. Voorstel: `squads.bronnen[seizoen]` (lijst namen) of
+  `bron` per selectieregel met `via: "beheer"`, plus een regel in DATAMODEL.
+- **C – selectieacties die niets doen:** `beheer_laag.py` past selecties toe vóór het aanvullen uit de opstellingen.
+  Een `wijzigen`/`vertrokken` voor een speler die (nog) alleen via een opstelling in de lijst komt, wordt daardoor stil
+  overgeslagen, en `verwerk_wachtrij.py` meldt toch "verwerkt". Het scherm stuurt voor zulke spelers nu `toevoegen`
+  (met nummer en positie) en daarna `vertrokken`, dus het werkt, maar oude items en andere invoer kunnen nog vastlopen.
+  Voorstel: selecties ná het aanvullen toepassen, of een actie zonder effect als afgewezen/waarschuwing melden.
+- **C – amateurduels via de wachtrij?** Dave wil dat de beheersite via het ene updatemechanisme schrijft. Beelden gaan
+  rechtstreeks naar `catalogus.json` (zo afgesproken met E); amateurduels gaan rechtstreeks naar
+  `pipeline/amateur/wedstrijden.json`, buiten de beheerlaag om (een push start wel `beheer-bouwen.yml`). Als dat ook via
+  de wachtrij moet: `verwerk_wachtrij.py`/`beheer_laag.py` moeten `tp: "A"`-duels aankunnen (wijzigen en nieuw). Dave
+  beslist; daarna past F het scherm aan.
+- **E (schema via C) – beelden uitsnijden:** Dave wil foto's in het beheerscherm kunnen bewerken. Draaien werkt nu
+  (`draai`). Voor uitsnijden is een veld nodig, bijv. `uitsnede: {x, y, b, h}` (fracties van het origineel, na het
+  draaien), en verwerking in `beelden_draaien.py` (webversie + thumbnail). Zodra het veld er is, maakt F het
+  uitsnijvak in het scherm. Ook: 91 beelden staan nog in `site/foto/` (niet op R2) en zijn daardoor niet te draaien.
 
 ## Gemeld aan het ontwerp (ChatGPT, buiten de chats A–F)
 - `site/index.html` bevat nog 4 links naar historie.vvv-venlo.nl (melding van `scripts/check.py`), onder andere:

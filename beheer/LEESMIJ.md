@@ -20,11 +20,11 @@ de browser.
 
 | Onderdeel | Schrijft naar | Hoe |
 |---|---|---|
-| Beelden | `pipeline/beelden/catalogus.json` | Rechtstreeks: soort, datum, bijschrift, bron, fotograaf, toestemming, **tags**, koppelingen (persoon, wedstrijd, seizoen, club, hoofd, positie). Je kunt ook de status `te_beschrijven` weghalen. Er is een bulkactie om een tag of koppeling aan een selectie toe te voegen. |
+| Beelden | `pipeline/beelden/catalogus.json` | Rechtstreeks: soort, datum, bijschrift, bron, fotograaf, toestemming, **tags**, koppelingen (persoon, wedstrijd, seizoen, club, hoofd, positie) en **draaien** (`draai`). Je kunt ook de status `te_beschrijven` weghalen. Koppelen gaat met één zoekveld (naam, datum, tegenstander of seizoen) en met **voorstellen** uit de datum en het bijschrift. **Bewaren en volgende** opent meteen het volgende beeld uit de lijst. Bulkacties: tag, koppeling of een kwartslag draaien voor alle geselecteerde beelden. |
 | Beelden verwijderen | `pipeline/beelden/catalogus.json` + `pipeline/beheer/verwijderde_beelden.json` | Knop **Beeld verwijderen…** in het beeldformulier: reden, en bij een dubbel het beeld dat blijft (tags en koppelingen gaan daarheen mee). Het record verdwijnt uit de catalogus; het volledige oude record komt in het logboek, zodat je het kunt terugzetten. Het filter **Mogelijk dubbel** zet beelden met hetzelfde bijschrift en dezelfde afmeting of datum naast elkaar. |
 | Amateurduels | `pipeline/amateur/wedstrijden.json` | Rechtstreeks: duels wijzigen of toevoegen, met doelpunten (de stand rekent het scherm zelf uit), spelers die de bron noemt, bronnen, status en `een_bron`. |
 | Wedstrijden betaald voetbal | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: deze duels komen uit veel bronbestanden (`build.py`, `tm.txt`, `lu_vb.txt`, …). Je bewerkt de algemene gegevens, de doelpunten, de kaarten en de opstelling rij voor rij (minuut, speler, soort, wissels). Je kunt ook een nieuwe wedstrijd invoeren. Het scherm zet alleen de gewijzigde onderdelen in de wachtrij, met een leesbare samenvatting. Eén bron is genoeg (besluit Dave 07-12-2026: wat de beheerder zelf invoert, mag met één bron). |
-| Selectie | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: per seizoen spelers toevoegen, rugnummer of positie wijzigen, tussentijds vertrokken markeren (met datum) of uit de selectie halen. Eén bron is genoeg. Alle seizoenen zijn te kiezen, ook zonder selectielijst; dan staan de spelers uit bekende opstellingen en doelpuntenmakers er al, en krijgt het item `velden.geen_selectielijst: true`. |
+| Selectie | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: per seizoen spelers toevoegen, rugnummer of positie wijzigen, tussentijds vertrokken markeren (met datum) of uit de selectie halen. Eén bron is genoeg, maar wel verplicht. Alle seizoenen zijn te kiezen, ook zonder selectielijst; dan staan de spelers die een officieel duel speelden er al, en krijgt het item `velden.geen_selectielijst: true`. Spelers die alleen oefen- of toernooiduels speelden, staan als voorstel. Een speler die nog niet in de data staat, maak je hier meteen aan (zie *Selectie invullen*). Je kunt ook een lijst uit de bron plakken. |
 | Personen | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: gegevens aanvullen of een nieuwe persoon voorstellen. Eén bron is genoeg (besluit Dave 07-12-2026: wat de beheerder zelf invoert, mag met één bron). |
 
 `site/data.json`, `site/beelden.json` en de andere sitebestanden past het scherm **nooit** aan.
@@ -43,6 +43,40 @@ Daarna start de workflow `beheer-bouwen.yml` (ook vanzelf bij elke opslag). Die 
 **automatisch** (`pipeline/verwerk_wachtrij.py`, besluit Dave 10-12-2026), bouwt de site opnieuw en publiceert.
 Na een paar minuten staat de wijziging op de site, met alle tellingen. Er komt geen datachat meer aan te pas.
 In het tabblad Wachtrij zie je per item `verwerkt` of `afgewezen`, met de reden.
+
+## Datums
+Alle datumvelden nemen de gewone Nederlandse schrijfwijze aan: `12-3-1971`, `12/3/1971`, `12 maart 1971`, `mrt 1971`,
+`3-1971` of `1971`. Onder het veld staat hoe de datum gelezen is ("= 12 maart 1971"); bij het verlaten van het veld wordt
+hij omgezet naar `1971-03-12`, zoals hij wordt opgeslagen. Een tweecijferig jaar (`12-3-71`) wordt niet geraden. Bij een
+beeld mag de datum zo precies zijn als bekend (jaar, maand of dag); de knoppen onder het veld nemen de datum van een
+gekoppelde wedstrijd over (of die uit het bestand, maar dat is vaak de scandatum).
+
+## Bronnen invullen
+Een bron bestaat uit een titel (keuzelijst met de bekende kranten, boeken, De Sloef en websites; vrij typen mag), een
+vak voor datum, uitgave of pagina, en eventueel een link. Het scherm maakt er één schone bronnaam van, zoals de
+afspraken vragen: `Venlosche Courant 1954-09-06`, `Van Gijs tot Mikan (1980), p. 112`, `De Sloef 1982-83 nr. 9`.
+Een krant zonder datum en De Sloef zonder uitgave worden niet aangenomen. Geen eigen naam of bestandsnaam in de bron.
+
+## Beelden draaien
+Met ↺/↻/180° onder het beeld draai je het in kwartslagen; "origineel" zet het terug. Het scherm zet dan `draai` (graden met
+de klok mee ten opzichte van het origineel) in de catalogus. Na **Opslaan naar GitHub** maakt de workflow *Beelden
+draaien* (`beelden-draaien.yml`, start vanzelf bij een wijziging van de catalogus) een nieuwe webversie en thumbnail;
+het origineel blijft ongewijzigd. Dat kan alleen bij beelden op R2 (niet bij de oudere beelden in `site/foto/`).
+Uitsnijden kan nog niet (aangevraagd bij chat E).
+
+## Selectie invullen
+- **Zoek een speler**: typ een naam; spelers uit dit seizoen en de seizoenen eromheen staan bovenaan. Staat hij er niet
+  in, kies dan *Nieuwe speler aanmaken*. Geef voor- en achternaam (of voorletter en achternaam), en als je het weet het
+  geboortejaar of de geboortedatum. Bestaat de naam al als iemand anders, dan maakt het geboortejaar de ID uniek.
+- **Lijst plakken**: één speler per regel (of met komma's), rugnummer vooraan en positie erachter mogen
+  (`1 Jan Jansen (keeper)`, `J. Heger, achter`). Het scherm herkent bekende spelers, ook op voorletter + achternaam of
+  alleen achternaam (dan alleen bij spelers rond dat seizoen). Zijn er meer kandidaten, dan kies je zelf; onbekende
+  namen worden nieuwe spelers die je nog kunt nakijken.
+- Een nieuwe speler komt als `nieuwe_persoon` (rol speler) in de wachtrij, vóór het selectie-item, met dezelfde bron.
+- Spelers die in het seizoen een officieel duel speelden, kun je niet weghalen (telregel: wie speelde, hoort bij de
+  selectie).
+- Een speler die alleen "via opstelling" in de lijst staat, krijgt bij een wijziging (nummer, positie, vertrokken)
+  een `toevoegen` in de wachtrij in plaats van `wijzigen`: de beheerlaag draait vóór het aanvullen uit de opstellingen.
 
 ## Bronregel
 Wat de beheerder zelf invoert, mag met **één bron** (besluit Dave 07-12-2026) en **wint van alle andere bronnen**
@@ -77,10 +111,10 @@ De verwerking staat in `pipeline/beheer/beheer_data.json`; zie `docs/DATAMODEL.m
   - `wedstrijd`: `doel` is de wedstrijd-ID (datum, of `datum-2` voor de tweede wedstrijd op die dag).
   - `nieuwe_wedstrijd`: `doel` is de datum; `velden` bevat ook `d`, `c`, `h`, `o`, `gf`, `ga`.
   - `persoon`: `doel` is de persoons-ID.
-  - `selectie`: `doel` is het seizoen; `velden` kan bevatten: `toevoegen` [{id, nr, pos}], `wijzigen` [{id, nr?, pos?, vertrokken: false?}], `vertrokken` [{id, per?}], `weghalen` [id].
+  - `selectie`: `doel` is het seizoen; `velden` kan bevatten: `toevoegen` [{id, nr, pos}], `wijzigen` [{id, nr?, pos?, vertrokken: false?}], `vertrokken` [{id, per?}], `weghalen` [id], `geen_selectielijst: true`. Nieuwe spelers staan als aparte items `nieuwe_persoon` vóór het selectie-item.
   - `nieuwe_persoon`: `doel` is een voorgestelde ID (slug van de naam; nog niet in `personen_ids.tsv`).
 - `velden` gebruikt de veldnamen uit `docs/DATAMODEL.md`:
-  - wedstrijd: `a`, `rf`, `tr`, `t`, `ht`, `stadion`, `rd`, `note`. De waarde `null` betekent: veld leegmaken.
+  - wedstrijd: `a`, `rf`, `tr`, `t`, `ht`, `stadion`, `rd`, `note`, `duur` (10–120), `verlenging` (0–30). De waarde `null` betekent: veld leegmaken.
   - `ev`, `cd` en `lu` staan er alleen in als ze gewijzigd zijn, en dan als **complete nieuwe lijst** voor die wedstrijd:
     - VVV-spelers staan als persoons-ID (`id`) in plaats van speler-index (`i`), want indexen kunnen bij een bouw verschuiven.
     - `ev`: `m`, `v` (ploeg die het doelpunt krijgt), `s` (stand als [thuis, uit], door het scherm berekend), `id` of `p`, `f` (`pen` of `ed`).
