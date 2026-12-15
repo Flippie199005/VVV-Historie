@@ -70,7 +70,8 @@ def pagina(url):
 
 
 # een beeldadres in de html, hoe het ook geschreven staat (src, href, data-src, style="background:url(..)")
-BEELD = re.compile(r'((?:https?://[^\s"\'()<>]+)?/?(?:\.\./)*assets/image/[^"\'()<>\n]+?\.(?:jpe?g|png|gif|webp))', re.I)
+BEELD = re.compile(r'((?:https?://[^\s"\'()<>]+)?/?(?:\.\./)*assets/image/[^"\'<>\n]+?\.(?:jpe?g|png|gif|webp))', re.I)
+# haakjes mogen in de naam ("Schermopname (121)_300crop.png"); een afsluitend ')' van url(...) valt buiten de match
 ICOON_IN = re.compile(r'(?:speler|persoon)-icon\.png', re.I)
 
 
@@ -106,15 +107,15 @@ def personen_op_site():
 
 
 def portret_url(t, paginaurl):
-    """(groot, thumbnail) op een persoonspagina: de link rond de _300crop-thumbnail, anders de thumbnail."""
+    """(groot, thumbnail) op een persoonspagina. Het portret is de thumbnail waarvan de grote versie als link op
+    de pagina staat; de rij "andere spelers" onderaan heeft die niet (die linkt naar spelerspagina's)."""
     t = html.unescape(t)
     alles = [b.strip() for b in BEELD.findall(t)]
-    crops = [b for b in alles if '_300crop' in b.lower()]
-    if not crops: return None, None
-    crop = crops[0]
-    stam = os.path.basename(crop).lower().replace('_300crop', '')
-    groot = next((b for b in alles if os.path.basename(b).lower() == stam), None)
-    return (urljoin(paginaurl, groot) if groot else None), urljoin(paginaurl, crop)
+    namen = {os.path.basename(b).lower(): b for b in alles}
+    for crop in (b for b in alles if '_300crop' in b.lower()):
+        stam = os.path.basename(crop).lower().replace('_300crop', '')
+        if stam in namen: return urljoin(paginaurl, namen[stam]), urljoin(paginaurl, crop)
+    return None, None
 
 
 def zonder_crop(crop):
@@ -213,6 +214,20 @@ def main():
     shas = {b.get('sha256'): b for b in cat['beelden'] if b.get('sha256')}
     per_id = {b['id']: b for b in cat['beelden']}
     nr = max([int(b['id'][1:]) for b in cat['beelden']] + [cat.get('_hoogste_id_ooit', 0)])
+    # herstel (15-12-2026): door de haakjesfout kregen sommige personen de foto van een ander. Elk beeld dat bij
+    # meer dan één persoon van de oude site hoort, wordt losgemaakt en die personen worden opnieuw opgehaald.
+    telling = collections.Counter(v.get('beeld') for v in staat['personen'].values() if v.get('beeld'))
+    herstel = {bid for bid, n in telling.items() if n > 1}
+    herstel |= {v['beeld'] for v in staat['personen'].values() if v.get('beeld') and (v.get('match') or '').startswith('zelfde foto')}
+    for slug in [s_ for s_, v in staat['personen'].items() if v.get('beeld') in herstel]:
+        del staat['personen'][slug]
+    for bid in herstel:
+        b = per_id.get(bid)
+        if not b: continue
+        b['koppelingen'] = [k for k in b.get('koppelingen', []) if k['type'] != 'persoon']
+        b.pop('opmerking', None); b.pop('status', None)
+    if herstel: print('opnieuw ophalen voor beelden', sorted(herstel))
+
     hoofd = {}
     for b in cat['beelden']:
         for k in b.get('koppelingen', []):
@@ -345,6 +360,13 @@ def main():
         stats['nieuw'] += 1; stats[f'koppeling: {hoe}'] += 1
         print(bid, slug, '→', pid or 'NOG KOPPELEN', f'({hoe})')
         bewaar()
+    for bid in herstel:
+        b = per_id.get(bid)
+        if b and not any(k['type'] == 'persoon' for k in b.get('koppelingen', [])):
+            b['status'] = 'te_beschrijven'
+            b['opmerking'] = 'Stond op de oude historiesite bij de verkeerde persoon; niemand meer aan gekoppeld.'
+        elif b:
+            b['bijschrift'] = f"{pers.p[next(k['id'] for k in b['koppelingen'] if k['type'] == 'persoon')][0]} · Foto: VVV-Venlo"
     bewaar()
 
     # samenvatting (zichtbaar in de run op GitHub)
