@@ -33,7 +33,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 55 |
-| Bronnen die afwijken van de site | 60 |
+| Bronnen die afwijken van de site | 58 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -1014,7 +1014,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (60)
+## Bronnen die afwijken van de site (58)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -1057,8 +1057,6 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - Fortuna Sittard: Limburgsch Dagblad 1992-07-27: noemt Fortuna Sittard als thuisploeg (Fortuna Sittard-VVV 6-1, Limburg Cup) (site: thuisduel VVV)
 - Telstar - VVV: Wikipedia – VVV-Venlo in het seizoen 2004/05: basis: Wikipedia noemt Van Loenhout, site Djimmie van Putten
 - MVV Maastricht - VVV: Wikipedia – VVV-Venlo in het seizoen 2006/07: basis: Wikipedia noemt Marilia, site Niels Fleuren
-- SC Veendam - VVV: kicker: doelpunten Bizimana in minuut 86 en 89 (site: 84 en 88)
-- SC Veendam - VVV: ESPN: doelpunten Bizimana in minuut 86 en 89 (site: 84 en 88)
 - VVV - Helmond Sport: Wikipedia – VVV-Venlo in het seizoen 2006/07: basis: Wikipedia noemt Broers, Platvoet, Hughes, site Niels Fleuren, Karim Soltani, Dirk-Jan Derksen
 - VVV - FC Dordrecht: Wikipedia – VVV-Venlo in het seizoen 2006/07: basis: Wikipedia noemt Soltani, site Leon Kantelberg
 - VVV - Heracles Almelo: voetbal.com: 5.860 toeschouwers (site: 6.000)

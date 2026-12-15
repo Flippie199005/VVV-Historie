@@ -6123,9 +6123,6 @@
     "doelpunten",
     "kaarten"
    ],
-   "verschillen": [
-    "doelpunten Bizimana in minuut 86 en 89 (site: 84 en 88)"
-   ],
    "notitie": "geeft alleen de gele-rode kaart van Fleuren (69e minuut)"
   },
   {
@@ -6144,10 +6141,15 @@
    "velden": [
     "uitslag",
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunten Bizimana in minuut 86 en 89 (site: 84 en 88)"
    ]
+  },
+  {
+   "bron": "Transfermarkt",
+   "beoordeling": "Bizimana in de 86e en 89e minuut volgens kicker, ESPN en Wikipedia; de site is aangepast (was 84 en 88 volgens Transfermarkt en het clubarchief)."
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2006/07",
+   "beoordeling": "Bizimana in de 86e en 89e minuut: Wikipedia, kicker en ESPN; de site volgt dat (besluit Dave 15-12-2026)."
   }
  ],
  "2008-10-31|Almere City FC": [

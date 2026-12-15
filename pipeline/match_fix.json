@@ -2593,7 +2593,37 @@
     "pn": "Niels Fleuren"
    }
   ],
-  "_bron": "Tweede gele kaart Fleuren in de 69e minuut: kicker (spielschema/ticker 770241); Wikipedia noemt 68, RTV Noord (26-08-2006) zegt dat Veendam de laatste 20 minuten met een man meer speelde. Kaarten zelf: clubarchief, Transfermarkt en Wikipedia. Minuut van de gele kaart van Ammi en de eerste gele van Fleuren staat in geen enkele gevonden bron (Transfermarkt, voetbal.com, ESPN, kicker)."
+  "ev": [
+   {
+    "m": "47",
+    "p": "Luizinho",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "-- Luizinho"
+   },
+   {
+    "m": "86",
+    "p": "Kassim Bizimana",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "89",
+    "p": "Kassim Bizimana",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_bron": "Tweede gele kaart Fleuren in de 69e minuut: kicker (spielschema/ticker 770241); Wikipedia noemt 68, RTV Noord (26-08-2006) zegt dat Veendam de laatste 20 minuten met een man meer speelde. Kaarten zelf: clubarchief, Transfermarkt en Wikipedia. Minuut van de gele kaart van Ammi en de eerste gele van Fleuren staat in geen enkele gevonden bron (Transfermarkt, voetbal.com, ESPN, kicker). Doelpunten Bizimana in de 86e en 89e minuut: kicker, ESPN en Wikipedia (Transfermarkt en clubarchief: 84 en 88); regel doelpuntminuten, besluit Dave 15-12-2026."
  },
  "2008-10-31|Almere City FC": {
   "lu": [
