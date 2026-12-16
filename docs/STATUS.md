@@ -1189,6 +1189,8 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
      chat invoert op een uitdrukkelijk besluit van Dave blijven winnen. Items met `door: "automatisch"` (en een chat die zelf tussen
      bronnen kiest) komen in een eigen laag die **onder** de twee-bronnenregel valt. Bedenk een vast kenmerk voor "besluit van Dave"
      (bijv. `besluit_dave: true` of een vaste `door`-waarde), zodat het niet van vrije tekst afhangt.
+  **Verduidelijking Dave (16-12-2026 13:07):** de automatische invoer mag wel winnen, namelijk als twee of meer bronnen hem bevestigen. Hij verliest alleen
+  als twee andere bronnen iets anders geven; één afwijkende bron verandert niets. Nog niet opgepakt (Dave wil dit nu niet).
   2. **Twee-bronnenregel automatisch toepassen** voor doelpuntminuten en toeschouwers: geven twee onafhankelijke bronnen in
      `wedstrijd_bronnen.json` dezelfde andere waarde dan de site (en rust de sitewaarde niet op Daves eigen invoer), dan neemt de bouw
      die waarde over en zet hij de beoordeling bij de afwijkende bron, zonder dat een datachat `match_fix.json` hoeft aan te passen.
