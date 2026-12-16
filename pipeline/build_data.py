@@ -1488,7 +1488,7 @@ for _w in (_OK.get('toevoegen', []) + _OK.get('corrigeren', [])):   # bronnen va
     if _w.get('bronnen'):
         _WB.setdefault(_w.get('sleutel') or f"{_w.get('d') or _w['van'].split('|')[0]}|{_w.get('o') or _w['van'].split('|')[1]}", []).extend(_w['bronnen'])
 _AMLINK = {}
-for _w in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'amateur', 'wedstrijden.json'), encoding='utf-8'))['wedstrijden']:
+for _w in beheer_laag.amateur_overlay(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'amateur', 'wedstrijden.json'), encoding='utf-8')))['wedstrijden']:   # met de beheerlaag: bronnen uit de wachtrij houden link en velden
     for _b in _w.get('bronnen', []):
         _nm = f"{_b['naam']} {_b.get('datum', '')}".strip()
         _ln = _b.get('url') or (f"https://resolver.kb.nl/resolve?urn={_b['delpher']}" if _b.get('delpher') else None)

@@ -135,7 +135,9 @@ def amateur_overlay(brondata):
         namen = {b.get('naam') for b in w.get('bronnen') or []}
         for b in rec.get('bronnen', []):
             if b['naam'] != 'beheerder (geen bron opgegeven)' and b['naam'] not in namen:
-                w.setdefault('bronnen', []).append({'naam': b['naam'], **({'link': b['url']} if b.get('url') else {})}); namen.add(b['naam'])
+                # velden: wat de bron levert (uit de wachtrij, anders afgeleid); een bron die het duel met uitslag noemt telt ook voor de uitslag
+                vl = [v for v in (b.get('velden') or []) if isinstance(v, str)] or (['uitslag', 'verslag'] if isinstance(w.get('gf'), int) and isinstance(w.get('ga'), int) else ['verslag'])
+                w.setdefault('bronnen', []).append({'naam': b['naam'], **({'url': b['url']} if b.get('url') else {}), 'velden': vl}); namen.add(b['naam'])
         w['via_beheer'] = True
     return brondata
 

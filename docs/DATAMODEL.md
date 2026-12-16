@@ -336,7 +336,7 @@ toe (`pipeline/beheer_laag.py`), dus Daves invoer wint van alle andere bronnen. 
 
 Gevolgen in `data.json`: een veld uit de laag krijgt `src[veld] = "beheer"`; de bronnen komen in `bronnenlijst`
 met `beheer: true`; een nieuwe wedstrijd krijgt `src.beheer = "nieuw"`. Zonder bron verwerkt het script het
-item toch, met de bron `beheerder (geen bron opgegeven)`; `check.py` waarschuwt daarvoor.
+item toch, met de bron `beheerder (geen bron opgegeven)`; `check.py` waarschuwt daarvoor. Een latere echte bron voor hetzelfde duel haalt die vaste tekst weg. Bij `amateur` mag een bron `velden` hebben (zie `beheer/LEESMIJ.md`); `build_data.py` zet de bron met `link` en `velden` in `bronnenlijst`.
 
 **Controle en afwijzing** (status `afgewezen` + reden in de wachtrij): onbekende wedstrijd of persoon, onbekende
 velden, doelpunten die niet optellen tot de uitslag, een onbekende VVV-speler in de opstelling of dubbel,

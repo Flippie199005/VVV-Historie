@@ -1170,7 +1170,10 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Verbeterpunten (16-12-2026, akkoord Dave):** tests in `pages.yml` (`scripts/tests.sh`; faalt een test dan geen publicatie); Wikipedia-aanvulling tot 3 keer
   per duel zolang toeschouwers of scheidsrechter ontbreken; verlengingsregel op één plek (`pipeline/speelduur.py`); `checkout@v7` en `setup-python@v7`. Nog op de oude versie: `configure-pages@v5`, `upload-pages-artifact@v3`, `deploy-pages@v4`.
 - **Amateurduels via de wachtrij (16-12-2026, besluit Dave):** `amateur_wedstrijd` / `nieuwe_amateur_wedstrijd` → `beheer_data.json` → `amateur`, over het bronbestand
-  gelegd door `beheer_laag.amateur_overlay` (DATAMODEL, *Beheerlaag*). Scherm van F nog om te zetten (zie *Klaar voor andere chat*).
+  gelegd door `beheer_laag.amateur_overlay` (DATAMODEL, *Beheerlaag*). Het tabblad *Amateurduels* van F gebruikt dit sinds 16-12-2026.
+- **Bronnen uit de wachtrij (16-12-2026, punten van F):** een echte bron vervangt `beheerder (geen bron opgegeven)` (`samenvoegen`, ook voor oudere invoer);
+  bij een nieuw of gewijzigd amateurduel krijgt een bron uit de wachtrij `url` en `velden` (zelf meegestuurd, anders `uitslag` + `verslag` als het duel een uitslag heeft, anders
+  `verslag`); `build_data.py` leest de bronkoppelingen van amateurduels nu ook via de beheerlaag, zodat de link en velden in `bronnenlijst` komen.
 - **Opruiming (14-12-2026):** losse analyse- en oude testscripts uit `pipeline/` weg, `base_v1.xlsx` niet meer in git.
 - **Tests (15-12-2026):** `test_claude.js` 260/260. Vaste aantallen in de test volgen de data: de aantallen voor "LVB wisselbeker" en
   Gijs Nass (datagroei van chat B) en de debutanten van Rob Baan (nu uit `stats.json` gelezen) zijn bijgewerkt.
@@ -1233,17 +1236,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **E – logo's** (`stats.json` → `dekking.logo`): VVV-logo's per periode (nu één zonder periode); 87 van de 127 profclubs zonder logo,
   met de meeste duels eerst: SC Veendam (68), Haarlem (57), FC Wageningen (30), SVV (27), SC Amersfoort (26), FC Vlaardingen (24),
   AGOVV Apeldoorn (21); oude logo's van bestaande clubs als `periodes` (nu alleen Ajax 1991-2025).
-- **F – amateurduels via de wachtrij (besluit Dave 16-12-2026, kant van C klaar):** items `amateur_wedstrijd` (wijzigen; `doel` = `datum|tegenstander`) en
-  `nieuwe_amateur_wedstrijd`; `velden` zijn de velden van het bronbestand `pipeline/amateur/wedstrijden.json` (alleen wat verandert, `null` = veld weg;
-  lijsten als `spelers`, `ev`, `bronnen` als complete lijst). Het verwerkscript valideert (status, datum, seizoen, bron, doelpunten) en `beheer_laag.amateur_overlay`
-  legt de invoer over het bronbestand vóór het amateurblok (Daves invoer wint, afwijkingen in `overschreven.json`). Graag het tabblad *Amateurduels* omzetten:
-  niet meer in `wedstrijden.json` schrijven maar een wachtrij-item maken zoals bij de profwedstrijden; sleutel is `datum|tegenstander` (niet meer met uitslag). Zolang het
-  scherm nog rechtstreeks schrijft, werkt dat gewoon door (de laag is dan leeg).
-- **F – beheerscherm (nieuw, 16-12-2026):** bij een nieuwe persoon de rol `ondersteunend` (soort S);
-  het verwerkscript accepteert die al. Het scherm kan ook de acties-zonder-effect uit `overschreven.json` tonen.
-- **F – beheerscherm:** invoervakken `duur` en `verlenging` bij een wedstrijd (het verwerkscript accepteert ze al: `duur` 10–120,
-  `verlenging` 0–30); twee beheerinvoeren zonder bron (1982-05-20 FC Volendam, 1972-01-09 MVV Maastricht). De tekst "de datachat
-  verwerkt…" kan vervangen worden door "wordt automatisch verwerkt".
+
+
+
 - **Alle chats:** draai bij een volledige bouw eerst `build.py` en dan `build_data.py` (zoals UPDATE.md); commit `pipeline/wedstrijd_ids.json`
   mee als je lokaal bouwt. Voer gespeelde duels niet met de hand in (automatisch), tenzij `week.json` → `achterstand` ze na een paar dagen
   nog noemt. Daves invoer wint van alle bronnen; wijkt een bron af, meld het in `pipeline/beheer/overschreven.json`.
@@ -1620,13 +1615,7 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   bron invullen, in de wachtrij zetten.
 
 **Klaar voor andere chat**
-- **C – bron aanvullen bij invoer zonder bron:** een later item met een echte bron voor dezelfde wedstrijd zet die bron
-  erbij, maar `beheerder (geen bron opgegeven)` blijft in `beheer_data.json` staan, dus `check.py` blijft waarschuwen.
-  Voorstel: in `samenvoegen` (verwerk_wachtrij.py) de vaste tekst weghalen zodra er een echte bron bij komt.
-- **C – bron bij een nieuw amateurduel:** een bron uit het beheerscherm zonder `velden` komt in `bronnenlijst` als alleen
-  `verslag` (proef: nieuw duel 1935-03-03 kreeg `velden: ['verslag']`). Volgens de bronregel telt een bron die het duel
-  met uitslag noemt ook voor de uitslag; graag `uitslag` erbij als het duel een uitslag heeft (of zeg welke `velden` het
-  scherm moet meesturen).
+
 - **E:** 91 beelden staan nog in `site/foto/` (niet op R2) en zijn daardoor niet te draaien of uit te snijden.
 
 ## Gemeld aan het ontwerp (ChatGPT, buiten de chats A–F)

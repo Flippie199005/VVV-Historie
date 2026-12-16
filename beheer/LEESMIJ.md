@@ -92,6 +92,9 @@ het beeld al uitgesneden, dan zie je alleen dat deel en kun je alleen verder ink
 Wat de beheerder zelf invoert, mag met **één bron** (besluit Dave 07-12-2026) en **wint van alle andere bronnen**
 (besluit Dave 10-12-2026). Staat er geen bron bij, dan wordt het item toch verwerkt, met de bron
 "beheerder (geen bron opgegeven)" en een opmerking in de reactie; vul de bron later aan.
+Zodra een later item voor hetzelfde duel een echte bron meegeeft, verdwijnt die vaste tekst vanzelf.
+Bij een amateurduel mag een bron `velden` meekrijgen (wat de bron levert, bijv. `["uitslag","verslag"]`); ontbreekt dat, dan
+zet de bouw `uitslag` en `verslag` als het duel een uitslag heeft, anders alleen `verslag`.
 De verwerking staat in `pipeline/beheer/beheer_data.json`; zie `docs/DATAMODEL.md` (Beheerlaag).
 
 ## Formaat van de wachtrij (`pipeline/beheer/wijzigingen.json`)

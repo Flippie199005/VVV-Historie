@@ -143,7 +143,9 @@ def main():
         doel.setdefault('velden', {}).update(velden)          # latere wijziging van hetzelfde veld wint
         lijst = doel.setdefault('bronnen', [])
         for b in bronnen:
-            if not any(x['naam'] == b['naam'] for x in lijst): lijst.append({k: b[k] for k in ('naam', 'url') if b.get(k)})
+            if not any(x['naam'] == b['naam'] for x in lijst): lijst.append({k: b[k] for k in ('naam', 'url', 'velden') if b.get(k)})
+        if any(x['naam'] != ZONDER_BRON for x in lijst):      # een echte bron vervangt de vaste tekst "geen bron opgegeven"
+            lijst[:] = [x for x in lijst if x['naam'] != ZONDER_BRON]
         doel.setdefault('wijzigingen', []).append(w['id'])
         doel['op'] = w.get('op') or nu.strftime('%Y-%m-%dT%H:%M')
 
@@ -239,6 +241,11 @@ def main():
             w['reactie'] = f'Afgewezen: {e}. Pas het aan en zet het opnieuw in de wachtrij.'
             afgewezen += 1
         w['verwerkt_op'] = nu.strftime('%Y-%m-%dT%H:%M')
+    for deel in laag.values():                                # ook oudere invoer: een echte bron vervangt "geen bron opgegeven"
+        if not isinstance(deel, dict): continue
+        for rec in deel.values():
+            bl = rec.get('bronnen') if isinstance(rec, dict) else None
+            if bl and any(x.get('naam') != ZONDER_BRON for x in bl): rec['bronnen'] = [x for x in bl if x.get('naam') != ZONDER_BRON]
     schrijf(LAAG, laag)
     schrijf(WACHTRIJ, rij)
     print(f'wachtrij: {verwerkt} verwerkt, {afgewezen} afgewezen')
