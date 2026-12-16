@@ -1324,7 +1324,7 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 
 - Bestuur zoekbaar (16-12-2026): zoekveld (naam, geboortedatum), filter op functie en periode, kolom
   Functie (veld `rollen`, anders voorzitter/bestuur); meerdere functies per persoon in één rij met periodes;
-  tijdlijn "Loopbaan bij VVV" op de persoonspagina (speler, trainer, bestuur, staf); ondersteunende staf (`f: "S"`)
+  tijdpad "Loopbaan bij VVV" op de persoonspagina: beschrijving op volgorde van tijd (speler, trainer, bestuur, staf), geen balken; ondersteunende staf (`f: "S"`)
   krijgt een eigen blok onder Trainers en staf zodra de data er is.
 
 **Openstaand**

@@ -594,21 +594,19 @@ function mijlLijst(s){if(!s)return '';const L=[];
   for(const [k,l] of Object.entries(TYPEN)){const r=(s.eerste_per_type||{})[k];if(r)L.push([l,`${wref(r)} op ${fds(r.d)}${deedTxt(r)?' · '+deedTxt(r):''}`])}
   if(s.afscheid)L.push(['Laatste duel',`${wref(s.afscheid)} op ${fds(s.afscheid.d)}${deedTxt(s.afscheid)?' · '+deedTxt(s.afscheid):''}${zekerNoot(s.afscheid)}`]);
   return L.length?`<dl class="info mijl">${L.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>`:''}
-/* tijdlijn "Loopbaan bij VVV": alle functies van een persoon naast elkaar (speler, trainer, bestuur, staf), per seizoen */
+/* tijdpad "Loopbaan bij VVV": alle functies van een persoon als beschrijving op volgorde van tijd (speler, trainer, bestuur, staf) */
 function loopbaan(id,S,st,ta){
   const rows=[];const sp=[...((S.betaald||{}).seizoenen||[]),...((S.amateur||{}).seizoenen||[])];
-  if(sp.length)rows.push({rol:'Speler',s:sp,k:'sp'});
+  if(sp.length)rows.push({rol:'Speler',s:sp});
   const tr=[...st.filter(s=>s.f==='T').flatMap(s=>s.s||[]),...((ta&&ta.seizoenen)||[])];
-  if(tr.length)rows.push({rol:'Trainer',s:tr,k:'tr'});
-  for(const s of st.filter(s=>s.f!=='T'))for(const r of rollenVan(s))if(r.s.length)rows.push({rol:r.rol,s:r.s,k:r.f==='Z'?'vz':r.f==='S'?'st':'bs'});
+  if(tr.length)rows.push({rol:'Trainer',s:tr});
+  for(const s of st.filter(s=>s.f!=='T'))for(const r of rollenVan(s))if(r.s.length)rows.push({rol:r.rol,s:r.s});
   if(!rows.length||(rows.length<2&&!st.some(s=>s.f!=='T')))return '';
-  const ys=rows.flatMap(r=>r.s.map(s=>+String(s).slice(0,4)));let a=Math.min(...ys),b=Math.max(...ys)+1;a=Math.floor(a/5)*5;b=Math.ceil(b/5)*5;if(b-a<10)b=a+10;
-  const pc=y=>((y-a)/(b-a)*100).toFixed(2);
-  const blok=ss=>{const yy=[...new Set(ss.map(s=>+String(s).slice(0,4)))].sort((x,y)=>x-y);const out=[];for(const y of yy){const l=out[out.length-1];if(l&&l[1]===y)l[1]=y+1;else out.push([y,y+1])}return out};
-  const ticks=[];for(let y=a;y<=b;y+=(b-a>40?10:5))ticks.push(y);
-  rows.sort((x,y)=>Math.min(...x.s.map(s=>+s.slice(0,4)))-Math.min(...y.s.map(s=>+s.slice(0,4))));
-  return `<section class="sec"><h2>Loopbaan bij VVV</h2><div class="lb" role="img" aria-label="Tijdlijn van de functies bij VVV">${rows.map(r=>`<div class="lb-r"><div class="lb-l">${esc(r.rol)}</div><div class="lb-t">${blok(r.s).map(([x,y])=>`<span class="lb-b lb-${r.k}" style="left:${pc(x)}%;width:${pc(a+(y-x))}%" title="${esc(r.rol)} ${x}–${y}"></span>`).join('')}</div></div>`).join('')}<div class="lb-r lb-as"><div class="lb-l"></div><div class="lb-t">${ticks.map(y=>`<span style="left:${pc(y)}%">${y}</span>`).join('')}</div></div></div>
-  <ul class="lb-lijst">${rows.map(r=>`<li><strong>${esc(r.rol)}</strong> · ${rng(r.s)}</li>`).join('')}</ul><p class="small muted">Een periode als 1977–1990 betekent van seizoen 1977-1978 tot en met 1989-1990.</p></section>`}
+  const sz=y=>`${y}-${y+1}`;const stap=[];
+  for(const r of rows){const yy=[...new Set(r.s.map(s=>+String(s).slice(0,4)))].sort((x,y)=>x-y);let cur=null;
+    for(const y of yy){if(cur&&cur.tot===y-1)cur.tot=y;else stap.push(cur={rol:r.rol,van:y,tot:y})}}
+  stap.sort((x,y)=>x.van-y.van||x.tot-y.tot);
+  return `<section class="sec"><h2>Loopbaan bij VVV</h2><ol class="tijdpad">${stap.map(x=>`<li><span class="tp-j">${x.van===x.tot?`seizoen ${sz(x.van)}`:`${sz(x.van)} t/m ${sz(x.tot)}`}</span> <span class="tp-r">${esc(x.rol[0].toUpperCase()+x.rol.slice(1))}</span></li>`).join('')}</ol></section>`}
 function pPersoon(id){
   const x=PERS[id];if(!x)return notFound();const p=x.p,st=x.st;const t=x.t,ta=x.ta;const info=st.find(s=>s.f==='T')||st[0]||{};
   const S=SPL(id)||{};const B=S.betaald,A=S.amateur;

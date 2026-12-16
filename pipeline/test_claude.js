@@ -115,9 +115,9 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    await go(R.w,'#/personen/bestuur');const rij=[...R.w.document.querySelectorAll('#bf-res tbody tr')].filter(r=>/Huub van Aken/.test(r.textContent));
    ok(rij.length===1&&/Secretaris/.test(rij[0].textContent)&&/Voorzitter/.test(rij[0].textContent),'rollen: één rij met alle functies');
    const sel=R.w.document.querySelector('#bf-rol');ok(sel&&[...sel.options].some(o=>o.value==='Secretaris'),'rollen: functiefilter kent Secretaris');
-   await go(R.w,'#/speler/'+vA.id);const lb=txt(R.w,'.lb-lijst');ok(/Secretaris · 1974–1976/.test(lb)&&/Voorzitter · 1976–1979/.test(lb)&&R.w.document.querySelectorAll('.lb-b').length===2,'rollen: tijdlijn op persoonspagina: '+lb);
+   await go(R.w,'#/speler/'+vA.id);const lb=txt(R.w,'.tijdpad');ok(/1974-1975 t\/m 1975-1976 Secretaris ?1976-1977 t\/m 1978-1979 Voorzitter/.test(lb),'rollen: tijdpad op persoonspagina: '+lb);
    ok(!R.errs.length,'rollen: geen scriptfouten '+R.errs.join(';'))}
-  await go(nw,'#/speler/'+DD.staff.find(x=>x.n==='Huub van Aken').id);ok(/Bestuur en management · 1974–1981/.test(txt(nw,'.lb-lijst')),'tijdlijn zonder rollen');
+  await go(nw,'#/speler/'+DD.staff.find(x=>x.n==='Huub van Aken').id);ok(/1974-1975 t\/m 1980-1981 Bestuur en management/.test(txt(nw,'.tijdpad')),'tijdpad zonder rollen');
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);
