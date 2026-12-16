@@ -956,21 +956,24 @@ function vLink(t,id,lab){id=String(id).trim();
   if(t==='st'){const s=(SS().stadions||{})[id];return s?`<a href="${U.stadion(id)}">${esc(lab||s.naam)}</a>`:esc(lab||id)}
   return esc(lab||id)}
 function vInline(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[\[(w|p|s|c|st):([^\]|]+)(?:\|([^\]]+))?\]\]/g,(a,t,id,lab)=>vLink(t,id.replace(/&#39;/g,"'").replace(/&amp;/g,'&'),lab&&lab.replace(/&#39;/g,"'").replace(/&amp;/g,'&')))}
-function vTekst(txt){return String(txt||'').split(/\n\s*\n/).map(bl=>{bl=bl.trim();if(!bl)return '';
+function vBeeld(x,id){const b=BV(id),cap=x&&x.beeldbijschriften&&x.beeldbijschriften[id];return b&&cap?{...b,cap}:b}
+function vBronnen(L){if(!(L||[]).length)return '';const matched=L.map(s=>String(s).match(/^(.*?) \| (https?:\/\/[^\s]+)$/));if(!matched.some(Boolean))return `<p class="small muted">Bronnen: ${L.map(esc).join('; ')}</p>`;
+  return `<section class="sec"><h2>Bronnen</h2><ul class="small">${L.map((s,i)=>`<li>${matched[i]?`<a href="${esc(matched[i][2])}" target="_blank" rel="noopener noreferrer">${esc(matched[i][1])}</a>`:esc(s)}</li>`).join('')}</ul></section>`}
+function vTekst(txt,x){return String(txt||'').split(/\n\s*\n/).map(bl=>{bl=bl.trim();if(!bl)return '';
   const yt=bl.match(/^\[\[yt:([\w-]{11})\|([^\]\n]+)\]\]$/);
   if(yt)return `<p><a href="https://www.youtube.com/watch?v=${yt[1]}" target="_blank" rel="noopener noreferrer">▶ ${esc(yt[2])} (YouTube)</a></p>`;
-  const bm=bl.match(/^\[\[b:([^\]|]+)\]\]$/);if(bm){const b=BV(bm[1]);return b?`<div class="vbeeld">${fig(b)}</div>`:''}
+  const bm=bl.match(/^\[\[b:([^\]|]+)\]\]$/);if(bm){const b=vBeeld(x,bm[1]);return b?`<div class="vbeeld">${fig(b)}</div>`:''}
   if(bl.startsWith('## '))return `<h2>${vInline(bl.slice(3))}</h2>`;
   if(/^- /.test(bl))return `<ul>${bl.split('\n').map(l=>`<li>${vInline(l.replace(/^- /,''))}</li>`).join('')}</ul>`;
   return `<p>${vInline(bl).replace(/\n/g,'<br>')}</p>`}).join('')}
 function pVerhalen(){const L=VERH.filter(x=>!x.concept);
   return head('Verhalen','Artikelen over mooie momenten uit de historie van VVV, met de wedstrijden, mensen en beelden erbij.')+`<section class="sec wrap">${L.length?`<div class="ux-cards">${L.map(verhaalKaart).join('')}</div>`:'<p class="empty">Nog geen verhalen.</p>'}</section>`}
 function pVerhaal(id){const x=VERH.find(v=>v.id===id);if(!x)return notFound();
-  const hb=BV(x.beeld);
+  const hb=vBeeld(x,x.beeld);
   const ms=(x.wedstrijden||[]).map(w=>MID[w]).filter(Boolean).sort((a,b)=>a.d<b.d?-1:1);
   const pers=(x.personen||[]).filter(i=>PERS[i]);
   /* beelden: eigen keuze, anders alles wat aan de gekoppelde wedstrijden, seizoenen en stadions hangt */
-  let bs=[];if(x.beelden)bs=x.beelden.map(BV).filter(Boolean);else{const seen=new Set([x.beeld,...((x.tekst||'').match(/\[\[b:[^\]]+\]\]/g)||[]).map(s=>s.slice(4,-2))]);
+  let bs=[];if(x.beelden)bs=x.beelden.map(id=>vBeeld(x,id)).filter(Boolean);else{const seen=new Set([x.beeld,...((x.tekst||'').match(/\[\[b:[^\]]+\]\]/g)||[]).map(s=>s.slice(4,-2))]);
     for(const [t,L] of [['wedstrijd',x.wedstrijden],['stadion',x.stadions],['seizoen',x.seizoenen]])for(const k of L||[])for(const b of beeldenVan(t,k))if(!seen.has(b.id)){seen.add(b.id);bs.push(b)}}
   /* kantlijn: kerncijfers uit stats.json van de koppelingen */
   const side=[];
@@ -981,7 +984,7 @@ function pVerhaal(id){const x=VERH.find(v=>v.id===id);if(!x)return notFound();
   const ander=VERH.filter(v=>v.id!==x.id&&!v.concept).slice(0,3);
   return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/verhalen">Verhalen</a></p>${x.kop?`<p class="eyebrow">${esc(x.kop)}</p>`:''}<h1 tabindex="-1">${esc(x.titel)}</h1>${x.samenvatting?`<p class="sub">${esc(x.samenvatting)}</p>`:''}${x.concept?'<p><span class="tag k">concept</span></p>':''}</div></section>
   <div class="wrap">${hb?`<section class="sec vhoofd">${fig(hb)}</section>`:''}
-   <section class="sec vh-grid"><article class="vh-tekst">${vTekst(x.tekst)}${meta?`<p class="small muted">${meta}</p>`:''}${(x.bronnen||[]).length?`<p class="small muted">Bronnen: ${x.bronnen.map(esc).join('; ')}</p>`:''}</article><aside>${side.join('')}</aside></section>
+   <section class="sec vh-grid"><article class="vh-tekst">${vTekst(x.tekst,x)}${meta?`<p class="small muted">${meta}</p>`:''}${vBronnen(x.bronnen)}</article><aside>${side.join('')}</aside></section>
    ${pers.length?`<section class="sec"><h2>Mensen in dit verhaal</h2><ul class="ux-chips">${pers.map(i=>`<li>${idlink(i)}</li>`).join('')}</ul></section>`:''}
    ${ms.length>1?`<section class="sec"><h2>De wedstrijden</h2>${matchTable(ms)}</section>`:''}
    ${gallery(bs,'Beelden bij dit verhaal')}
