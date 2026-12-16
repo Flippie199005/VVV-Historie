@@ -30,7 +30,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Spelers zonder positie | 34 |
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 27 |
 | Meerdere voorzitters in één seizoen | 15 |
-| Seizoenen zonder voorzitter | 15 |
+| Seizoenen zonder voorzitter | 14 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 55 |
 | Bronnen die afwijken van de site | 54 |
@@ -1106,11 +1106,10 @@ Kan kloppen bij een wissel halverwege het seizoen; anders staan de seizoenen in 
 - 2002-2003: Hai Berden, Gerard Geraeds
 - 2003-2004: Hai Berden, Gerard Geraeds
 
-## Seizoenen zonder voorzitter (15)
+## Seizoenen zonder voorzitter (14)
 
 Betaald voetbal. Aanvullen in pipeline/club.txt.
 
-- 1954-1955
 - 2008-2009
 - 2014-2015
 - 2015-2016
