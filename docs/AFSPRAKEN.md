@@ -212,6 +212,10 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
 - Eigen video's (wedstrijdbeelden, dvd's) worden alleen als **fragment** opgeslagen, nooit heel: de inbox
   knipt elk fragment los en bewaart de rest niet. YouTube en Beeld en Geluid worden alleen gelinkt
   (besluit Dave 11-12-2026).
+- Interviews en reacties na een duel (tag `interview`) worden altijd aan de wedstrijd gekoppeld, ook als
+  die al een samenvatting heeft: meer beelden kan geen kwaad (besluit Dave 16-12-2026). Voor
+  samenvattingen blijft gelden: één per duel; heeft een duel al een ESPN- of KKD-samenvatting, dan geen
+  tweede (besluit 15-12-2026).
 - Foto's waarvan de rechten nog niet geregeld zijn, staan beschreven in
   de beeldbank met status `wacht_op_rechten` en komen pas op de site als de toestemming er is
   (Dave, Delpher-concept 11-12-2026: lege toestemming = rechten nog niet geregeld).

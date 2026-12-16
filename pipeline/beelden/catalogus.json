@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 2979,
+ "_hoogste_id_ooit": 3100,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -86564,6 +86564,3281 @@
     {
      "type": "seizoen",
      "id": "2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "b2980",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=qZR-lPIht4s",
+   "datum": "2014-04-18",
+   "bijschrift": "Reacties en interviews (12 min. 52) na VVV-Venlo – Almere City FC (3-3), competitie, 18 april 2014.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 22 april 2014)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 772
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2014-04-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2981",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9jgKxPOcZL8",
+   "datum": "2014-04-11",
+   "bijschrift": "Reacties en interviews (11 min. 25) na Fortuna Sittard – VVV-Venlo (2-1), competitie, 11 april 2014.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 15 april 2014)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 685
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2014-04-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2982",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=iX5b8IzazUg",
+   "datum": "2014-03-21",
+   "bijschrift": "Reacties en interviews (11 min. 01) na VVV-Venlo – TOP Oss (3-2), competitie, 21 maart 2014.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 25 maart 2014)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 661
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2014-03-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2983",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=qkNrlAMx0HM",
+   "datum": "2014-03-14",
+   "bijschrift": "Reacties en interviews (15 min. 15) na VVV-Venlo – FC Dordrecht (0-2), competitie, 14 maart 2014.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 17 maart 2014)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 915
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2014-03-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2984",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=oukvaUgTXYs",
+   "datum": "2014-03-09",
+   "bijschrift": "Reacties en interviews (11 min. 10) na Achilles '29 – VVV-Venlo (0-3), competitie, 9 maart 2014.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 10 maart 2014)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 670
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2014-03-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2985",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=i14dof_1kmY",
+   "datum": "2014-02-21",
+   "bijschrift": "Reacties en interviews (9 min. 25) na VVV-Venlo – Excelsior (0-2), competitie, 21 februari 2014.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 25 februari 2014)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 565
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2014-02-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2986",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=M2KzA7g-Rhk",
+   "datum": "2014-02-14",
+   "bijschrift": "Reacties en interviews (13 min. 34) na VVV-Venlo – Jong FC Twente (3-0), competitie, 14 februari 2014.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 18 februari 2014)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 814
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2014-02-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2987",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Bj9cg2iocAI",
+   "datum": "2014-02-10",
+   "bijschrift": "Reacties en interviews (11 min. 38) na Jong Ajax – VVV-Venlo (4-1), competitie, 10 februari 2014.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 11 februari 2014)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 698
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2014-02-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2988",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9vyp2HsSGK0",
+   "datum": "2014-01-31",
+   "bijschrift": "Reacties en interviews (11 min. 51) na VVV-Venlo – FC Eindhoven (2-1), competitie, 31 januari 2014.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 3 februari 2014)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 711
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2014-01-31"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2989",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=1mwM6xAtY90",
+   "datum": "2014-01-24",
+   "bijschrift": "Reacties en interviews (12 min. 07) na Willem II – VVV-Venlo (0-1), competitie, 24 januari 2014.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 27 januari 2014)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 727
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2014-01-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2990",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=xQZQ_rwEF1Q",
+   "datum": "2013-12-15",
+   "bijschrift": "Reacties en interviews (11 min. 18) na VVV-Venlo – MVV Maastricht (2-0), competitie, 15 december 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 16 december 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 678
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-12-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2991",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=WfaX7_bGsf8",
+   "datum": "2013-12-07",
+   "bijschrift": "Reacties en interviews (8 min. 29) na FC Den Bosch – VVV-Venlo (1-0), competitie, 7 december 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 9 december 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 509
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-12-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2992",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=jZNJcsTD7S4",
+   "datum": "2013-11-30",
+   "bijschrift": "Reacties en interviews (9 min. 32) na VVV-Venlo – Achilles '29 (2-0), competitie, 30 november 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 2 december 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 572
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-11-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2993",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=o5SAJbtSv94",
+   "datum": "2013-11-22",
+   "bijschrift": "Reacties en interviews (9 min. 54) na VVV-Venlo – Telstar (1-1), competitie, 22 november 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 25 november 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 594
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-11-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2994",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=cQdFfriTYEo",
+   "datum": "2013-11-16",
+   "bijschrift": "Reacties en interviews (9 min. 08) na Excelsior – VVV-Venlo (0-1), competitie, 16 november 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 18 november 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 548
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-11-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2995",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=F3GrhAOTx9Y",
+   "datum": "2013-11-10",
+   "bijschrift": "Reacties en interviews (9 min. 22) na FC Volendam – VVV-Venlo (1-1), competitie, 10 november 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 11 november 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 562
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-11-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2996",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ixUqm7Nl-Ao",
+   "datum": "2013-11-03",
+   "bijschrift": "Reacties en interviews (12 min. 04) na VVV-Venlo – Jong PSV (0-2), competitie, 3 november 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 4 november 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 724
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-11-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2997",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Ooi-slrj0-0",
+   "datum": "2013-10-28",
+   "bijschrift": "Reacties en interviews (9 min. 51) na Jong FC Twente – VVV-Venlo (1-1), competitie, 28 oktober 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 29 oktober 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 591
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-10-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2998",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ITxSdTI7Ilc",
+   "datum": "2013-10-21",
+   "bijschrift": "Reacties en interviews (11 min. 15) na VVV-Venlo – Jong Ajax (5-1), competitie, 21 oktober 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 22 oktober 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 675
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-10-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b2999",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=rFhJb4t_IvU",
+   "datum": "2013-10-12",
+   "bijschrift": "Reacties en interviews (3 min. 37) na TOP Oss – VVV-Venlo (1-2), competitie, 12 oktober 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 15 oktober 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 217
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-10-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b3000",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=QyVX_0IXZ0I",
+   "datum": "2013-09-29",
+   "bijschrift": "Reacties en interviews (11 min. 59) na VVV-Venlo – Fortuna Sittard (1-1), competitie, 29 september 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 30 september 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 719
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-09-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b3001",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=quBARLlmFTs",
+   "datum": "2013-09-24",
+   "bijschrift": "Reacties en interviews (6 min. 33) na TOP Oss – VVV-Venlo (1-2), KNVB-beker, 24 september 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 25 september 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 393
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-09-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b3002",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=fHMEHIAQKBQ",
+   "datum": "2013-09-20",
+   "bijschrift": "Reacties en interviews (9 min. 27) na FC Emmen – VVV-Venlo (2-0), competitie, 20 september 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 24 september 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 567
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-09-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b3003",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=lbZQdfuoXZU",
+   "datum": "2013-09-13",
+   "bijschrift": "Reacties en interviews (10 min. 31) na VVV-Venlo – De Graafschap (0-4), competitie, 13 september 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 16 september 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 631
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-09-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b3004",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=JH9eut7i7yI",
+   "datum": "2013-08-23",
+   "bijschrift": "Reacties en interviews (16 min. 39) na VVV-Venlo – Helmond Sport (3-2), competitie, 23 augustus 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 26 augustus 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 999
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-08-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b3005",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=jEBOsQJgliE",
+   "datum": "2013-08-17",
+   "bijschrift": "Reacties en interviews (7 min. 30) na Sparta Rotterdam – VVV-Venlo (1-0), competitie, 17 augustus 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 19 augustus 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 450
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-08-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b3006",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=uaRLhUumpwM",
+   "datum": "2013-08-09",
+   "bijschrift": "Reacties en interviews (11 min. 33) na VVV-Venlo – Willem II (2-0), competitie, 9 augustus 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 12 augustus 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 693
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-08-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b3007",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=gkl6RiRF-Tc",
+   "datum": "2013-08-02",
+   "bijschrift": "Reacties en interviews (6 min. 28) na FC Eindhoven – VVV-Venlo (0-0), competitie, 2 augustus 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 5 augustus 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 388
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-08-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b3008",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=IAhVUkGcZfA",
+   "datum": "2013-04-05",
+   "bijschrift": "Reacties en interviews (9 min. 49) na Feyenoord – VVV-Venlo (1-0), competitie, 5 april 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 8 april 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 589
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-04-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ]
+  },
+  {
+   "id": "b3009",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=otrGqlQ-cms",
+   "datum": "2013-02-15",
+   "bijschrift": "Reacties en interviews (9 min. 26) na NEC – VVV-Venlo (1-2), competitie, 15 februari 2013.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 18 februari 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 566
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-02-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ]
+  },
+  {
+   "id": "b3010",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=icqmuoVSjow",
+   "datum": "2013-01-19",
+   "bijschrift": "Reacties en interviews (7 min. 18) na NAC Breda – VVV-Venlo (1-0), competitie, 19 januari 2013. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 21 januari 2013)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 438
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2013-01-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b3011",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=HK8BecGijT4",
+   "datum": "2012-12-15",
+   "bijschrift": "Reacties en interviews (10 min. 12) na FC Groningen – VVV-Venlo (0-0), competitie, 15 december 2012. Met Röseler en Van Haaren.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 17 december 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 612
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-12-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ]
+  },
+  {
+   "id": "b3012",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=vvl_Mrot6Xw",
+   "datum": "2012-12-09",
+   "bijschrift": "Reacties en interviews (9 min. 51) na VVV-Venlo – Vitesse (3-1), competitie, 9 december 2012. Met Seip, Linssen en Lokhoff. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 10 december 2012)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 591
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-12-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b3013",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=UZAwrZDmMJw",
+   "datum": "2012-11-24",
+   "bijschrift": "Reacties en interviews (9 min. 40) na VVV-Venlo – SC Heerenveen (1-1), competitie, 24 november 2012. Met Linssen, Seip en Lokhoff. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 28 november 2012)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 580
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-11-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b3014",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=JTeAidyX2oU",
+   "datum": "2012-11-17",
+   "bijschrift": "Reacties en interviews (6 min. 55) na Ajax – VVV-Venlo (2-0), competitie, 17 november 2012. Met Wildschut, Lokhoff en Linssen. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 19 november 2012)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 415
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-11-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b3015",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=VBTAcjV8rhQ",
+   "datum": "2012-11-04",
+   "bijschrift": "Reacties en interviews (11 min. 13) na AZ – VVV-Venlo (1-2), competitie, 4 november 2012. Met Maguire, Radosavljevic en Lokhoff. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 5 november 2012)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 673
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-11-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b3016",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=axmfg_WaYHQ",
+   "datum": "2012-09-25",
+   "bijschrift": "Reacties en interviews (7 min. 08) na Go Ahead Eagles – VVV-Venlo (4-4), KNVB-beker, 25 september 2012. Met Lokhoff en Linssen. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 26 september 2012)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 428
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-09-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b3017",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=gJNlb034fdw",
+   "datum": "2012-09-22",
+   "bijschrift": "Reacties en interviews (8 min. 51) na RKC Waalwijk – VVV-Venlo (1-1), competitie, 22 september 2012. Met Lokhoff en Leiwakabessy. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 24 september 2012)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 531
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-09-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b3018",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Lihkk-HtRYI",
+   "datum": "2012-08-25",
+   "bijschrift": "Reacties en interviews (3 min. 41) na VVV-Venlo – ADO Den Haag (2-4), competitie, 25 augustus 2012. Met Ton Lokhoff.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 26 augustus 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 221
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-08-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ]
+  },
+  {
+   "id": "b3019",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=nV-uUAfa3ao",
+   "datum": "2012-08-11",
+   "bijschrift": "Reacties en interviews (1 min. 14) na Heracles Almelo – VVV-Venlo (1-1), competitie, 11 augustus 2012. Met Bryan Linssen. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 14 augustus 2012)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 74
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-08-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b3020",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ExX_n6QIOZY",
+   "datum": "2012-05-20",
+   "bijschrift": "Reacties en interviews (15 min. 00) na VVV-Venlo – Helmond Sport (2-2), nacompetitie, 20 mei 2012.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 31 mei 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 900
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-05-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3021",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=wcmYDva0l7Q",
+   "datum": "2012-05-17",
+   "bijschrift": "Reacties en interviews (6 min. 43) na Helmond Sport – VVV-Venlo (1-2), nacompetitie, 17 mei 2012.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 31 mei 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 403
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-05-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3022",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=-n_TofWPkcE",
+   "datum": "2020-10-24",
+   "bijschrift": "Reacties en interviews (2 min. 04) na VVV-Venlo – Ajax (0-13), competitie, 24 oktober 2020. Met Ten Hag, De Koning, Blind en Swinkels.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 24 oktober 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 124
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-10-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b3023",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=TMZ38gJzHMw",
+   "datum": "2011-08-13",
+   "bijschrift": "Interview (1 min. 00) na Vitesse – VVV-Venlo (4-0), competitie, 13 augustus 2011. Met Büttner.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 15 augustus 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 60
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3024",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=tGCnnw9aZWM",
+   "datum": "2010-10-27",
+   "bijschrift": "Interview (1 min. 21) na Feyenoord – VVV-Venlo (3-0), competitie, 27 oktober 2010. Met Paauwe.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 28 oktober 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 81
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-10-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3025",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ofzzI7xvZ0k",
+   "datum": "2009-10-24",
+   "bijschrift": "Interview (3 min. 44) na Feyenoord – VVV-Venlo (1-0), competitie, 24 oktober 2009. Met Been.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 26 oktober 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 224
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-10-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3026",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=RnRc9VZDvTk",
+   "datum": "2009-08-02",
+   "bijschrift": "Interview (2 min. 46) na PSV – VVV-Venlo (3-3), competitie, 2 augustus 2009. Met Rutten.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 4 augustus 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 166
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3027",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=u_gdWJSNg1c",
+   "datum": "2011-08-06",
+   "bijschrift": "Interview (1 min. 25) na VVV-Venlo – FC Utrecht (0-0), competitie, 6 augustus 2011. Met Meeuwis.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 8 augustus 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 85
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3028",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=duN42MBMwzo",
+   "datum": "2011-07-30",
+   "bijschrift": "Interview (1 min. 49) na VVV-Venlo – Getafe (2-0), oefenduel, 30 juli 2011. Met Linssen.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 30 juli 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 109
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-07-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3029",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=LKVHdrHgEd0",
+   "datum": "2011-07-30",
+   "bijschrift": "Interview (1 min. 14) na VVV-Venlo – Getafe (2-0), oefenduel, 30 juli 2011. Met Meeuwis.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 30 juli 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 74
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-07-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3030",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=F7mXsp32Ck8",
+   "datum": "2011-01-19",
+   "bijschrift": "Interview (3 min. 03) na VVV-Venlo – FC Utrecht (1-2), competitie, 19 januari 2011. Met Du Chatinier.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 20 januari 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 183
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-01-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3031",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=eO_7I3YPakc",
+   "datum": "2010-08-14",
+   "bijschrift": "Interview (2 min. 08) na VVV-Venlo – Heracles Almelo (1-0), competitie, 14 augustus 2010. Met Bosz.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 16 augustus 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 128
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-08-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3032",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=R7n_oS01pr8",
+   "datum": "2009-11-07",
+   "bijschrift": "Interview (4 min. 22) na Vitesse – VVV-Venlo (2-0), competitie, 7 november 2009. Met Bos.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 11 november 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 262
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-11-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3033",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9AWvJFv6EIA",
+   "datum": "2010-08-22",
+   "bijschrift": "Interview (1 min. 05) na VVV-Venlo – ADO Den Haag (2-3), competitie, 22 augustus 2010. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 24 augustus 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 65
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-08-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3034",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=7EyEBcZFnE8",
+   "datum": "2011-08-13",
+   "bijschrift": "Interview (1 min. 08) na Vitesse – VVV-Venlo (4-0), competitie, 13 augustus 2011. Met Meeuwis.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 15 augustus 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 68
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3035",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=RXQ_ky0kbrE",
+   "datum": "2009-08-22",
+   "bijschrift": "Interview (2 min. 18) na VVV-Venlo – FC Groningen (2-2), competitie, 22 augustus 2009. Met Jans.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 24 augustus 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 138
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3036",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=2jmcR6GOwoU",
+   "datum": "2011-08-06",
+   "bijschrift": "Interview (4 min. 41) na VVV-Venlo – FC Utrecht (0-0), competitie, 6 augustus 2011. Met Vorm.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 8 augustus 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 281
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3037",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=nIwwv-_dYoY",
+   "datum": "2010-02-07",
+   "bijschrift": "Interview (2 min. 53) na VVV-Venlo – Vitesse (2-0), competitie, 7 februari 2010. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 8 februari 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 173
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-02-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3038",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=vK4Zu4vD028",
+   "datum": "2009-09-13",
+   "bijschrift": "Interview (2 min. 16) na VVV-Venlo – Heracles Almelo (1-0), competitie, 13 september 2009. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 14 september 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 136
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-09-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3039",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=b2478YmpxMs",
+   "datum": "2011-02-12",
+   "bijschrift": "Interview (3 min. 23) na ADO Den Haag – VVV-Venlo (3-0), competitie, 12 februari 2011. Met Boessen.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 14 februari 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 203
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-02-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3040",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=DCFEP72Hztg",
+   "datum": "2011-03-05",
+   "bijschrift": "Interview (3 min. 16) na Vitesse – VVV-Venlo (2-0), competitie, 5 maart 2011. Met Boessen.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 7 maart 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 196
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-03-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3041",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=EDkobsLmygU",
+   "datum": "2010-04-03",
+   "bijschrift": "Interview (1 min. 53) na VVV-Venlo – FC Twente (0-2), competitie, 3 april 2010. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 5 april 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 113
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-04-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3042",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=kMYP7nRPvrw",
+   "datum": "2011-03-19",
+   "bijschrift": "Interview (3 min. 00) na VVV-Venlo – Willem II (0-0), competitie, 19 maart 2011. Met Heerkes.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 21 maart 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 180
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-03-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3043",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=L18B_6_3avo",
+   "datum": "2011-02-20",
+   "bijschrift": "Interview (1 min. 33) na Ajax – VVV-Venlo (1-0), competitie, 20 februari 2011. Met Boessen.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 21 februari 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 93
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-02-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3044",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=b-DxV1kArE4",
+   "datum": "2010-03-21",
+   "bijschrift": "Interview (2 min. 35) na ADO Den Haag – VVV-Venlo (0-0), competitie, 21 maart 2010. Met Atteveld.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 22 maart 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 155
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-03-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3045",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=11ZF8WNJjso",
+   "datum": "2010-02-02",
+   "bijschrift": "Interview (3 min. 56) na VVV-Venlo – SC Heerenveen (3-1), competitie, 2 februari 2010. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 4 februari 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 236
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-02-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3046",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6t4Hhvu7Oqw",
+   "datum": "2010-04-18",
+   "bijschrift": "Interview (2 min. 21) na VVV-Venlo – NEC (2-0), competitie, 18 april 2010. Met Vloet.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 19 april 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 141
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-04-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3047",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=15g1ogiOYoo",
+   "datum": "2009-08-02",
+   "bijschrift": "Interview (3 min. 12) na PSV – VVV-Venlo (3-3), competitie, 2 augustus 2009. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 4 augustus 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 192
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3048",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9UbEiGjDUIg",
+   "datum": "2011-08-21",
+   "bijschrift": "Interview (2 min. 34) na VVV-Venlo – Ajax (2-2), competitie, 21 augustus 2011. Met De Boeck.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 22 augustus 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 154
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3049",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=4LoNTkn5g0c",
+   "datum": "2010-01-30",
+   "bijschrift": "Interview (1 min. 32) na NAC Breda – VVV-Venlo (2-0), competitie, 30 januari 2010. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 1 februari 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 92
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-01-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3050",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Cy6vlUNH3CM",
+   "datum": "2010-08-14",
+   "bijschrift": "Interview (2 min. 11) na VVV-Venlo – Heracles Almelo (1-0), competitie, 14 augustus 2010. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 16 augustus 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 131
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-08-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3051",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=8WuhDobhblU",
+   "datum": "2010-08-28",
+   "bijschrift": "Interview (2 min. 41) na NAC Breda – VVV-Venlo (2-0), competitie, 28 augustus 2010. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 30 augustus 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 161
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-08-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3052",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=3k5t2lw1f4E",
+   "datum": "2010-02-07",
+   "bijschrift": "Interview (2 min. 49) na VVV-Venlo – Vitesse (2-0), competitie, 7 februari 2010. Met Bos.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 8 februari 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 169
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-02-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3053",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=rYUbFZQEI0M",
+   "datum": "2009-12-18",
+   "bijschrift": "Interview (1 min. 45) na Heracles Almelo – VVV-Venlo (1-0), competitie, 18 december 2009. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 21 december 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 105
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-12-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3054",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9v--GyKzPdI",
+   "datum": "2009-11-22",
+   "bijschrift": "Interview (2 min. 31) na VVV-Venlo – Sparta Rotterdam (5-0), competitie, 22 november 2009. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 24 november 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 151
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-11-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3055",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=TiF9NL3zen8",
+   "datum": "2009-08-09",
+   "bijschrift": "Interview (2 min. 35) na VVV-Venlo – ADO Den Haag (2-2), competitie, 9 augustus 2009. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 12 augustus 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 155
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3056",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=NtuGUY1_zD4",
+   "datum": "2009-08-29",
+   "bijschrift": "Interview (2 min. 54) na NEC – VVV-Venlo (1-1), competitie, 29 augustus 2009. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 4 september 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 174
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3057",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=e8M4MncE0F0",
+   "datum": "2010-02-14",
+   "bijschrift": "Interview (2 min. 49) na Sparta Rotterdam – VVV-Venlo (2-0), competitie, 14 februari 2010. Met Adelaar.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 15 februari 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 169
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-02-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3058",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=DWwoHSjyqaE",
+   "datum": "2011-08-06",
+   "bijschrift": "Interview (2 min. 12) na VVV-Venlo – FC Utrecht (0-0), competitie, 6 augustus 2011. Met Koeman.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 8 augustus 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 132
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3059",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=FsFdoyEgZeU",
+   "datum": "2009-09-20",
+   "bijschrift": "Interview (2 min. 23) na VVV-Venlo – Ajax (0-4), competitie, 20 september 2009. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 22 september 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 143
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-09-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3060",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=7AcJ4huiZGs",
+   "datum": "2010-02-02",
+   "bijschrift": "Interview (3 min. 06) na VVV-Venlo – SC Heerenveen (3-1), competitie, 2 februari 2010. Met Heerkes.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 4 februari 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 186
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-02-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3061",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=QzeCRjfm_y0",
+   "datum": "2010-02-27",
+   "bijschrift": "Interview (1 min. 32) na Willem II – VVV-Venlo (2-1), competitie, 27 februari 2010. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 1 maart 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 92
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-02-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3062",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=_oCVwG9wVuw",
+   "datum": "2010-12-10",
+   "bijschrift": "Interview (3 min. 35) na Heracles Almelo – VVV-Venlo (2-2), competitie, 10 december 2010. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 13 december 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 215
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-12-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3063",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=r2MCvo7Nn5A",
+   "datum": "2011-08-13",
+   "bijschrift": "Interview (2 min. 56) na Vitesse – VVV-Venlo (4-0), competitie, 13 augustus 2011. Met Van den Brom.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 15 augustus 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 176
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3064",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=qya3_q4qLZc",
+   "datum": "2010-03-28",
+   "bijschrift": "Interview (2 min. 15) na VVV-Venlo – PSV (2-4), competitie, 28 maart 2010. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 29 maart 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 135
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-03-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3065",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=PAGEG2aNnco",
+   "datum": "2011-08-06",
+   "bijschrift": "Interview (1 min. 28) na VVV-Venlo – FC Utrecht (0-0), competitie, 6 augustus 2011. Met Schut.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 8 augustus 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 88
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3066",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=eoBcH2tOiMs",
+   "datum": "2009-11-07",
+   "bijschrift": "Interview (2 min. 37) na Vitesse – VVV-Venlo (2-0), competitie, 7 november 2009. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 11 november 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 157
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-11-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3067",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Lrwhp5fJwRk",
+   "datum": "2011-08-06",
+   "bijschrift": "Interview (2 min. 08) na VVV-Venlo – FC Utrecht (0-0), competitie, 6 augustus 2011. Met De Boeck.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 8 augustus 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 128
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3068",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Nb6MN-G5IkQ",
+   "datum": "2009-12-12",
+   "bijschrift": "Interview (2 min. 31) na VVV-Venlo – RKC Waalwijk (3-0), competitie, 12 december 2009. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 14 december 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 151
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-12-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3069",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=hXdvt9649CQ",
+   "datum": "2010-04-14",
+   "bijschrift": "Interview (3 min. 46) na Roda JC Kerkrade – VVV-Venlo (4-2), competitie, 14 april 2010. Met Van Veldhoven.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 15 april 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 226
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-04-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3070",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=1JQCc1BLXOE",
+   "datum": "2011-03-13",
+   "bijschrift": "Interview (2 min. 59) na FC Twente – VVV-Venlo (2-1), competitie, 13 maart 2011. Met Willy Boessen.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 14 maart 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 179
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-03-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3071",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=D0Y4NGGRNEo",
+   "datum": "2009-11-28",
+   "bijschrift": "Interview (2 min. 40) na AZ – VVV-Venlo (2-0), competitie, 28 november 2009. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 30 november 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 160
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-11-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3072",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=AGTxA73kIh8",
+   "datum": "2010-10-03",
+   "bijschrift": "Interview (3 min. 41) na PSV – VVV-Venlo (3-0), competitie, 3 oktober 2010. Met Rutten.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 4 oktober 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 221
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-10-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3073",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=u-kCSYtpmr8",
+   "datum": "2011-05-01",
+   "bijschrift": "Interview (3 min. 16) na VVV-Venlo – Feyenoord (3-2), competitie, 1 mei 2011. Met Boessen.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 2 mei 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 196
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-05-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3074",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=7_z1rvS4CV8",
+   "datum": "2010-03-13",
+   "bijschrift": "Interview (2 min. 42) na VVV-Venlo – FC Utrecht (0-1), competitie, 13 maart 2010. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 15 maart 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 162
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-03-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3075",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Cd2i8Pv7Fjc",
+   "datum": "2009-08-09",
+   "bijschrift": "Interview (5 min. 41) na VVV-Venlo – ADO Den Haag (2-2), competitie, 9 augustus 2009. Met Atteveld.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 12 augustus 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 341
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3076",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=r5HiiH2eedQ",
+   "datum": "2009-10-04",
+   "bijschrift": "Interview (2 min. 06) na SC Heerenveen – VVV-Venlo (1-1), competitie, 4 oktober 2009. Met De Jonge.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 5 oktober 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 126
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-10-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3077",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=u3GD2pvhHww",
+   "datum": "2011-04-23",
+   "bijschrift": "Interview (2 min. 48) na VVV-Venlo – SC Heerenveen (2-2), competitie, 23 april 2011. Met Boessen.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 25 april 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 168
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-04-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3078",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=AVHd16iSZ9A",
+   "datum": "2011-08-21",
+   "bijschrift": "Interview (2 min. 15) na VVV-Venlo – Ajax (2-2), competitie, 21 augustus 2011. Met Janssen.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 22 augustus 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 135
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3079",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=DIhpo2Fz3uk",
+   "datum": "2010-08-22",
+   "bijschrift": "Interview (3 min. 36) na VVV-Venlo – ADO Den Haag (2-3), competitie, 22 augustus 2010. Met Van den Brom.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 24 augustus 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 216
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-08-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3080",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=VATvyIM6VxM",
+   "datum": "2009-08-22",
+   "bijschrift": "Interview (2 min. 06) na VVV-Venlo – FC Groningen (2-2), competitie, 22 augustus 2009. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 24 augustus 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 126
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3081",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=GivTf6GfR2I",
+   "datum": "2009-09-26",
+   "bijschrift": "Interview (2 min. 37) na FC Twente – VVV-Venlo (2-1), competitie, 26 september 2009. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 29 september 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 157
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-09-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3082",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=yKBuWbFe6Q8",
+   "datum": "2010-04-18",
+   "bijschrift": "Interview (3 min. 12) na VVV-Venlo – NEC (2-0), competitie, 18 april 2010. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 19 april 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 192
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-04-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3083",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ymz4AXXNMc0",
+   "datum": "2010-04-11",
+   "bijschrift": "Interview (3 min. 24) na Ajax – VVV-Venlo (7-0), competitie, 11 april 2010. Met Jol.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 12 april 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 204
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-04-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3084",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=y6IrrQJjumk",
+   "datum": "2011-03-05",
+   "bijschrift": "Interview (3 min. 52) na Vitesse – VVV-Venlo (2-0), competitie, 5 maart 2011. Met Ferrer.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 7 maart 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 232
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-03-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3085",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ZzqhoplOf8w",
+   "datum": "2011-04-23",
+   "bijschrift": "Interview (2 min. 11) na VVV-Venlo – SC Heerenveen (2-2), competitie, 23 april 2011. Met Jans.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 25 april 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 131
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-04-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3086",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=No3amPwiNxo",
+   "datum": "2009-10-04",
+   "bijschrift": "Interview (1 min. 40) na SC Heerenveen – VVV-Venlo (1-1), competitie, 4 oktober 2009. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 5 oktober 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 100
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-10-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3087",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Hn9nH58rRLI",
+   "datum": "2011-07-30",
+   "bijschrift": "Interview (2 min. 41) na VVV-Venlo – Getafe (2-0), oefenduel, 30 juli 2011. Met De Boeck.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 30 juli 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 161
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-07-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3088",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=kBmVo3ngId0",
+   "datum": "2009-09-20",
+   "bijschrift": "Interview (3 min. 38) na VVV-Venlo – Ajax (0-4), competitie, 20 september 2009. Met Jol.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 22 september 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 218
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-09-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3089",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=kWxfY7qlpa0",
+   "datum": "2010-10-23",
+   "bijschrift": "Interview (2 min. 48) na SC Heerenveen – VVV-Venlo (2-0), competitie, 23 oktober 2010. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 25 oktober 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 168
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-10-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3090",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=c0kyivP9JeY",
+   "datum": "2010-10-30",
+   "bijschrift": "Interview (2 min. 24) na VVV-Venlo – FC Groningen (3-5), competitie, 30 oktober 2010. Met Huistra.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 1 november 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 144
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-10-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3091",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=e8z49rKNta8",
+   "datum": "2010-09-11",
+   "bijschrift": "Interview (3 min. 10) na VVV-Venlo – FC Twente (1-2), competitie, 11 september 2010. Met Preud'homme.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 13 september 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 190
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-09-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3092",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=O09MTvjku9U",
+   "datum": "2010-04-14",
+   "bijschrift": "Interview (2 min. 06) na Roda JC Kerkrade – VVV-Venlo (4-2), competitie, 14 april 2010. Met Van Dijk.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 15 april 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 126
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-04-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3093",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=nLgogA78Hn8",
+   "datum": "2011-08-21",
+   "bijschrift": "Interview (3 min. 34) na VVV-Venlo – Ajax (2-2), competitie, 21 augustus 2011. Met De Boer.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 22 augustus 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 214
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-08-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3094",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=-lHKOOHEsd0",
+   "datum": "2009-12-12",
+   "bijschrift": "Interview (3 min. 08) na VVV-Venlo – RKC Waalwijk (3-0), competitie, 12 december 2009. Met Brood.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 14 december 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 188
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-12-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3095",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=4bbS08F3lHg",
+   "datum": "2010-01-30",
+   "bijschrift": "Interview (4 min. 38) na NAC Breda – VVV-Venlo (2-0), competitie, 30 januari 2010. Met Maaskant.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 1 februari 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 278
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-01-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3096",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=7gpE63h-pPU",
+   "datum": "2010-10-23",
+   "bijschrift": "Interview (3 min. 33) na SC Heerenveen – VVV-Venlo (2-0), competitie, 23 oktober 2010. Met Jans.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 25 oktober 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 213
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-10-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3097",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=pqyZ0ceIEc8",
+   "datum": "2010-10-27",
+   "bijschrift": "Interview (1 min. 00) na Feyenoord – VVV-Venlo (3-0), competitie, 27 oktober 2010. Met Been.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 28 oktober 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 60
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-10-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3098",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=GG0zFdYQo5k",
+   "datum": "2010-01-24",
+   "bijschrift": "Interview (1 min. 42) na VVV-Venlo – Feyenoord (1-1), competitie, 24 januari 2010. Met Been.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 25 januari 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 102
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-01-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3099",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=f_sap8ij9ws",
+   "datum": "2011-04-16",
+   "bijschrift": "Interview (4 min. 10) na Roda JC Kerkrade – VVV-Venlo (5-2), competitie, 16 april 2011. Met Kah.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 18 april 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 250
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-04-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3100",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Mh0Sq1w8Vuc",
+   "datum": "2009-09-26",
+   "bijschrift": "Interview (2 min. 24) na FC Twente – VVV-Venlo (2-1), competitie, 26 september 2009. Met McClaren.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 29 september 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 144
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-09-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
     }
    ]
   }
