@@ -78386,13 +78386,12 @@
   },
   {
    "id": "b2677",
-   "status": "wacht_op_rechten",
    "bestand": "foto/tim-schrick.jpg",
    "thumb": "foto/tim-schrick_t.jpg",
    "soort": "portret",
-   "bijschrift": "Tim Schrick",
-   "bron": "onbekend",
-   "toestemming": "nog niet geregeld",
+   "bijschrift": "Tim Schrick · Foto: PSV",
+   "bron": "PSV",
+   "toestemming": "PSV",
    "toegevoegd": "2026-12-16",
    "koppelingen": [
     {
