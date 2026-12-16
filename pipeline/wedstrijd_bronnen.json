@@ -6675,5 +6675,47 @@
     "kaarten"
    ]
   }
+ ],
+ "1956-01-29": [
+  {
+   "naam": "De Zuid-Limburger",
+   "datum": "1956-01-27",
+   "delpher": "MMCC02:211223012:mpeg21:a00017",
+   "velden": [],
+   "notitie": "voorbeschouwing: Roda Sport – VVV op zondag (29-1-1956)"
+  },
+  {
+   "naam": "De Zuid-Limburger",
+   "datum": "1956-01-30",
+   "delpher": "MMCC02:211223013:mpeg21:a00032",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1956-01-30",
+   "delpher": "MMCC02:211173025:mpeg21:a00058",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "De Tijd",
+   "datum": "1956-01-30",
+   "delpher": "ddd:011207821:mpeg21:a0135",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1956-01-26",
+   "delpher": "ddd:010419137:mpeg21:a0282",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "Delpher dateert dit verslag op 26-1-1956 (twee edities), maar het beschrijft het duel van 29-1: de voorbeschouwing van 27-1 en de verslagen van 30-1 bevestigen die datum."
+  }
  ]
 }
