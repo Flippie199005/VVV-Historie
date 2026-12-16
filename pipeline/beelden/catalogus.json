@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 3185,
+ "_hoogste_id_ooit": 3186,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -92138,6 +92138,33 @@
     {
      "type": "seizoen",
      "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b3186",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=n5qB4r8P2yw",
+   "datum": "1979-11-18",
+   "bijschrift": "Wedstrijdbeelden (6 min. 18) van FC Dordrecht – VVV-Venlo (3-1), competitie, 18 november 1979. De video heet '1979, DS '79 - V.V.V. op tv'; dit is het enige duel tussen beide clubs in 1979.",
+   "bron": "YouTube, kanaal Lillian de Jager (geüpload 1 juni 2014)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 378
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1979-11-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "1979-1980"
     }
    ]
   }
