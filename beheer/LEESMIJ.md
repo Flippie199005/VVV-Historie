@@ -20,12 +20,12 @@ de browser.
 
 | Onderdeel | Schrijft naar | Hoe |
 |---|---|---|
-| Beelden | `pipeline/beelden/catalogus.json` | Rechtstreeks: soort, datum, bijschrift, bron, fotograaf, toestemming, **tags**, koppelingen (persoon, wedstrijd, seizoen, club, hoofd, positie) en **draaien** (`draai`). Je kunt ook de status `te_beschrijven` weghalen. Koppelen gaat met één zoekveld (naam, datum, tegenstander of seizoen) en met **voorstellen** uit de datum en het bijschrift. **Bewaren en volgende** opent meteen het volgende beeld uit de lijst. Bulkacties: tag, koppeling of een kwartslag draaien voor alle geselecteerde beelden. |
+| Beelden | `pipeline/beelden/catalogus.json` | Rechtstreeks (afgesproken met chat E): soort, datum, bijschrift, bron, fotograaf, toestemming, **tags**, koppelingen (persoon, wedstrijd, seizoen, club, hoofd, positie), **draaien** (`draai`) en **uitsnijden** (`uitsnede`). Je kunt ook de status `te_beschrijven` weghalen. Koppelen gaat met één zoekveld (naam, datum, tegenstander of seizoen) en met **voorstellen** uit de datum en het bijschrift. **Bewaren en volgende** opent meteen het volgende beeld uit de lijst. Bulkacties: tag, koppeling of een kwartslag draaien voor alle geselecteerde beelden. |
 | Beelden verwijderen | `pipeline/beelden/catalogus.json` + `pipeline/beheer/verwijderde_beelden.json` | Knop **Beeld verwijderen…** in het beeldformulier: reden, en bij een dubbel het beeld dat blijft (tags en koppelingen gaan daarheen mee). Het record verdwijnt uit de catalogus; het volledige oude record komt in het logboek, zodat je het kunt terugzetten. Het filter **Mogelijk dubbel** zet beelden met hetzelfde bijschrift en dezelfde afmeting of datum naast elkaar. |
-| Amateurduels | wachtrij → `pipeline/beheer/beheer_data.json` → `amateur` | Sinds 16-12-2026 via de wachtrij (items `amateur_wedstrijd` en `nieuwe_amateur_wedstrijd`, zie `docs/DATAMODEL.md`, *Beheerlaag*); het scherm schrijft nog (tot F het aanpast) rechtstreeks in het bronbestand `pipeline/amateur/wedstrijden.json`. |
+| Amateurduels | wachtrij → `pipeline/beheer/beheer_data.json` → `amateur` | Via de **wachtrij** (besluit Dave 16-12-2026; items `amateur_wedstrijd` en `nieuwe_amateur_wedstrijd`, zie `docs/DATAMODEL.md`, *Beheerlaag*). Het bronbestand `pipeline/amateur/wedstrijden.json` leest het scherm alleen. Je ziet het duel zoals het nu is: bronbestand + verwerkte beheerinvoer + wat nog in de wachtrij staat. Datum en tegenstander zijn de sleutel en zijn bij een bestaand duel niet te wijzigen. Alleen wat je verandert gaat mee; bij een wijziging hoort een bron (een nieuwe bron bij het duel telt ook). |
 | Wedstrijden betaald voetbal | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: deze duels komen uit veel bronbestanden (`build.py`, `tm.txt`, `lu_vb.txt`, …). Je bewerkt de algemene gegevens, de doelpunten, de kaarten en de opstelling rij voor rij (minuut, speler, soort, wissels). Je kunt ook een nieuwe wedstrijd invoeren. Het scherm zet alleen de gewijzigde onderdelen in de wachtrij, met een leesbare samenvatting. Eén bron is genoeg (besluit Dave 07-12-2026: wat de beheerder zelf invoert, mag met één bron). |
 | Selectie | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: per seizoen spelers toevoegen, rugnummer of positie wijzigen, tussentijds vertrokken markeren (met datum) of uit de selectie halen. Eén bron is genoeg, maar wel verplicht. Alle seizoenen zijn te kiezen, ook zonder selectielijst; dan staan de spelers die een officieel duel speelden er al, en krijgt het item `velden.geen_selectielijst: true`. Spelers die alleen oefen- of toernooiduels speelden, staan als voorstel. Een speler die nog niet in de data staat, maak je hier meteen aan (zie *Selectie invullen*). Je kunt ook een lijst uit de bron plakken. |
-| Personen | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: gegevens aanvullen of een nieuwe persoon voorstellen. Eén bron is genoeg (besluit Dave 07-12-2026: wat de beheerder zelf invoert, mag met één bron). |
+| Personen | `pipeline/beheer/wijzigingen.json` | Via de **wachtrij**: gegevens aanvullen of een nieuwe persoon voorstellen (rol speler, trainer, ondersteunend, voorzitter, bestuur of overig). Eén bron is genoeg (besluit Dave 07-12-2026: wat de beheerder zelf invoert, mag met één bron). |
 
 `site/data.json`, `site/beelden.json` en de andere sitebestanden past het scherm **nooit** aan.
 Die maakt de bouwstap (`build_data.py`, `build_beelden.py`, `build_stats.py`).
@@ -42,7 +42,12 @@ zodat Git alleen de echte wijziging laat zien.
 Daarna start de workflow `beheer-bouwen.yml` (ook vanzelf bij elke opslag). Die verwerkt de wachtrij
 **automatisch** (`pipeline/verwerk_wachtrij.py`, besluit Dave 10-12-2026), bouwt de site opnieuw en publiceert.
 Na een paar minuten staat de wijziging op de site, met alle tellingen. Er komt geen datachat meer aan te pas.
-In het tabblad Wachtrij zie je per item `verwerkt` of `afgewezen`, met de reden.
+In het tabblad Wachtrij zie je per item `verwerkt` of `afgewezen`, met de reden. Daaronder staat wat de laatste bouw in
+`pipeline/beheer/overschreven.json` heeft gezet: **acties zonder effect** (een selectie-actie voor een speler die niet in
+die selectie staat; met een knop naar die selectie) en waar **jouw invoer afwijkt** van de andere bronnen (ter controle).
+
+Heeft een eerdere invoer bij een wedstrijd nog geen bron (`check.py`: "beheerinvoer zonder bron"), dan meldt het
+wedstrijdformulier dat. Vul dan alleen de bron in en zet het in de wachtrij; verder hoeft er niets te veranderen.
 
 ## Datums
 Alle datumvelden nemen de gewone Nederlandse schrijfwijze aan: `12-3-1971`, `12/3/1971`, `12 maart 1971`, `mrt 1971`,
@@ -57,12 +62,17 @@ vak voor datum, uitgave of pagina, en eventueel een link. Het scherm maakt er é
 afspraken vragen: `Venlosche Courant 1954-09-06`, `Van Gijs tot Mikan (1980), p. 112`, `De Sloef 1982-83 nr. 9`.
 Een krant zonder datum en De Sloef zonder uitgave worden niet aangenomen. Geen eigen naam of bestandsnaam in de bron.
 
-## Beelden draaien
+## Beelden draaien en uitsnijden
 Met ↺/↻/180° onder het beeld draai je het in kwartslagen; "origineel" zet het terug. Het scherm zet dan `draai` (graden met
 de klok mee ten opzichte van het origineel) in de catalogus. Na **Opslaan naar GitHub** maakt de workflow *Beelden
 draaien* (`beelden-draaien.yml`, start vanzelf bij een wijziging van de catalogus) een nieuwe webversie en thumbnail;
 het origineel blijft ongewijzigd. Dat kan alleen bij beelden op R2 (niet bij de oudere beelden in `site/foto/`).
-Uitsnijden kan nog niet (aangevraagd bij chat E).
+
+**Uitsnijden**: klik ✂ *uitsnijden* en sleep een kader over het deel dat je wilt houden (binnen het kader slepen
+verschuift het); *Uitsnede klaar* sluit af, *hele beeld* haalt de uitsnede weg. Het scherm zet `uitsnede` `{x, y, b, h}`
+(fracties van het beeld **na** het draaien, zie `docs/BEELDEN.md`). Draai je daarna nog, dan draait de uitsnede mee. Is
+het beeld al uitgesneden, dan zie je alleen dat deel en kun je alleen verder inkorten; wil je weer ruimer, kies dan eerst
+*hele beeld*, sla op en wacht tot de workflow het hele beeld terugzet.
 
 ## Selectie invullen
 - **Zoek een speler**: typ een naam; spelers uit dit seizoen en de seizoenen eromheen staan bovenaan. Staat hij er niet

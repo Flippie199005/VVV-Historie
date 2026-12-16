@@ -1592,17 +1592,42 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
     `verwerk_wachtrij.py`, `build.py`, `build_data.py`, `build_stats.py`, `build_week.py`, `build_beelden.py` en
     `scripts/check.py` gehaald (0 fouten): nieuwe spelers en selecties 1938-1939 en 1982-1983 kwamen goed in `data.json`.
 
+- **16-12-2026 – punten van C en E voor F afgehandeld** (uitleg in `beheer/LEESMIJ.md`):
+  - *Amateurduels via de wachtrij* (besluit Dave 16-12-2026): het tabblad maakt items `amateur_wedstrijd` (alleen wat
+    verandert; `null` = veld weg; `spelers`, `ev`, `bronnen` compleet) en `nieuwe_amateur_wedstrijd`, met `doel` =
+    `datum|tegenstander`. Het scherm schrijft niet meer in `pipeline/amateur/wedstrijden.json`; het toont bronbestand +
+    `beheer_data.json` → `amateur` + open wachtrij-items. Datum en tegenstander zijn bij een bestaand duel niet te wijzigen.
+    Bij een wijziging is een bron verplicht (vak "Bron van deze wijziging", of een nieuwe bron bij het duel). Ook vakken
+    `duur` en `verlenging`. Nu gaat alles via de wachtrij behalve beelden (rechtstreeks in de catalogus, afgesproken met E).
+  - *Uitsnijden*: sleepbaar kader op het beeld; zet `uitsnede` in het assenstelsel na het draaien, draait mee bij een
+    latere draai, werkt ook op een al uitgesneden webversie (alleen verder inkorten; "hele beeld" haalt het weg).
+    `draaiToegepast` herkent nu ook `-r90-u<hash>`.
+  - *Rol `ondersteunend`* bij een nieuwe persoon.
+  - *overschreven.json* in het tabblad Wachtrij: acties zonder effect (met knop naar de selectie) en afwijkingen van jouw
+    invoer t.o.v. de andere bronnen.
+  - *Beheerinvoer zonder bron*: het wedstrijdformulier meldt het en laat een item met alleen een bron toe
+    (correctie "Bron aangevuld bij eerdere invoer"). Zie het punt voor C hieronder.
+  - De punten voor F in de sectie van C (amateurduels via de wachtrij, rol ondersteunend en overschreven.json, `duur` en
+    `verlenging`, tekst "de datachat verwerkt") en het uitsnijpunt zijn hiermee klaar; C kan ze daar weghalen.
+  - Getest met een nagebootste GitHub-API in Chrome; de wachtrij daarna door `verwerk_wachtrij.py`, `build.py`,
+    `build_data.py`, `build_stats.py`, `build_week.py`, `build_beelden.py` en `scripts/check.py` (0 fouten): gewijzigd
+    duel 1912-03-31 en nieuw duel 1935 kwamen goed in `data.json`; `uitsnede` + `draai` geven `web/b0116-r90-u….jpg`.
+
 **Openstaand**
 - Het starten van `beheer-bouwen.yml` vanuit het scherm is alleen tegen een nagebootste API getest; de workflow start
   volgens C ook vanzelf bij elke push van `wijzigingen.json`. Bij de eerste echte opslag nakijken.
-- Amateurduels schrijft het scherm nog rechtstreeks in `pipeline/amateur/wedstrijden.json` (bestand van B), niet via de
-  wachtrij. Zie de vraag aan C hieronder.
+- Dave: twee eerdere invoeren zonder bron (1982-05-20 FC Volendam, 1972-01-09 MVV Maastricht). Openen in Wedstrijden,
+  bron invullen, in de wachtrij zetten.
 
 **Klaar voor andere chat**
-- **F – beelden uitsnijden:** het veld bestaat nu: `uitsnede: {x, y, b, h}` (fracties van het beeld na het draaien) in
-  `pipeline/beelden/catalogus.json`; `beelden_draaien.py` maakt de uitgesneden webversie en thumbnail (`-u<hash>`), zet `formaat` op de
-  nieuwe afmetingen en `build_beelden.py` controleert het veld. Het uitsnijvak in het beheerscherm kan erbij. Nog open: 91 beelden staan in
-  `site/foto/` (niet op R2) en zijn daardoor niet te draaien of uit te snijden (E).
+- **C – bron aanvullen bij invoer zonder bron:** een later item met een echte bron voor dezelfde wedstrijd zet die bron
+  erbij, maar `beheerder (geen bron opgegeven)` blijft in `beheer_data.json` staan, dus `check.py` blijft waarschuwen.
+  Voorstel: in `samenvoegen` (verwerk_wachtrij.py) de vaste tekst weghalen zodra er een echte bron bij komt.
+- **C – bron bij een nieuw amateurduel:** een bron uit het beheerscherm zonder `velden` komt in `bronnenlijst` als alleen
+  `verslag` (proef: nieuw duel 1935-03-03 kreeg `velden: ['verslag']`). Volgens de bronregel telt een bron die het duel
+  met uitslag noemt ook voor de uitslag; graag `uitslag` erbij als het duel een uitslag heeft (of zeg welke `velden` het
+  scherm moet meesturen).
+- **E:** 91 beelden staan nog in `site/foto/` (niet op R2) en zijn daardoor niet te draaien of uit te snijden.
 
 ## Gemeld aan het ontwerp (ChatGPT, buiten de chats A–F)
 - `site/index.html` bevat nog 4 links naar historie.vvv-venlo.nl (melding van `scripts/check.py`), onder andere:
