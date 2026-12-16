@@ -957,6 +957,8 @@ function vLink(t,id,lab){id=String(id).trim();
   return esc(lab||id)}
 function vInline(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[\[(w|p|s|c|st):([^\]|]+)(?:\|([^\]]+))?\]\]/g,(a,t,id,lab)=>vLink(t,id.replace(/&#39;/g,"'").replace(/&amp;/g,'&'),lab&&lab.replace(/&#39;/g,"'").replace(/&amp;/g,'&')))}
 function vTekst(txt){return String(txt||'').split(/\n\s*\n/).map(bl=>{bl=bl.trim();if(!bl)return '';
+  const yt=bl.match(/^\[\[yt:([\w-]{11})\|([^\]\n]+)\]\]$/);
+  if(yt)return `<p><a href="https://www.youtube.com/watch?v=${yt[1]}" target="_blank" rel="noopener noreferrer">▶ ${esc(yt[2])} (YouTube)</a></p>`;
   const bm=bl.match(/^\[\[b:([^\]|]+)\]\]$/);if(bm){const b=BV(bm[1]);return b?`<div class="vbeeld">${fig(b)}</div>`:''}
   if(bl.startsWith('## '))return `<h2>${vInline(bl.slice(3))}</h2>`;
   if(/^- /.test(bl))return `<ul>${bl.split('\n').map(l=>`<li>${vInline(l.replace(/^- /,''))}</li>`).join('')}</ul>`;
