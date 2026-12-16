@@ -2,8 +2,9 @@
 # Kolommen: sleutel¦naam¦volledige naam¦geboren¦geboorteplaats¦overleden¦overlijdensplaats¦functie¦land¦seizoenen¦notitie geboorte¦notitie¦opmerking naam¦bronnen
 #  - sleutel: Achternaam/Voornaam/dd-mm-jjjj zoals op de historiesite (leeg voor mensen die daar niet staan)
 #  - geboren/overleden: jjjj-mm-dd, of alleen jjjj als de dag onbekend is
-#  - functie: Trainer, Voorzitter of Bestuur & Management; seizoenen: komma-gescheiden (trainerseizoenen worden bij de bouw aangevuld uit de wedstrijden)
+#  - functie: Trainer, Voorzitter, Bestuur & Management of Ondersteunende staf (assistent-trainer, keeperstrainer, masseur, verzorger, teammanager, arts; alleen met twee bronnen); seizoenen: komma-gescheiden (trainerseizoenen worden bij de bouw aangevuld uit de wedstrijden)
 #  - bronnen: naam | url, meerdere gescheiden door ;;
+#  - rollen (optionele 15e kolom, na de bronnen): één of meer functies, gescheiden door ' ;; ', elk als rol|soort|seizoenen (soort T, Z, B of S; seizoenen komma-gescheiden), bijv. secretaris|B|1974-1975,1975-1976 ;; voorzitter|Z|1976-1977; rol is vrije tekst in vaste schrijfwijze (voorzitter, secretaris, penningmeester, technisch directeur, algemeen directeur, elftalleider, masseur …)
 #  - de vaste persoons-ID staat in personen_ids.tsv (op naam)
 Aken/Huub/01-01-1900¦Huub van Aken¦¦1935-11-01¦Venlo¦2003-09-22¦Tegelen¦Bestuur & Management¦Nederland¦1974-1975,1975-1976,1976-1977,1977-1978,1978-1979,1979-1980,1980-1981¦¦Geboortedatum, geboorteplaats, overlijdensplaats volgens bidprentje Gemeentearchief Venlo (van Aken_20030922_35512.pdf).¦¦Gemeentearchief Venlo, bidprentje | 
 Allach/Mohammed/20-09-1973¦Mohammed Allach¦¦1973-09-20¦¦¦¦Bestuur & Management¦Nederland¦2006-2007,2007-2008¦¦¦¦

@@ -586,17 +586,24 @@ json.dump({'geboorte': [list(x) for x in BCONF if x[1] and x[2] and x[1] != x[2]
 
 # ---------- clubmensen (pipeline/club.txt: alle trainers, voorzitters en bestuur op één plek) ----------
 STAFF = []
-FMAP = {'Trainer': 'T', 'Voorzitter': 'Z', 'Bestuur & Management': 'B'}
+FMAP = {'Trainer': 'T', 'Voorzitter': 'Z', 'Bestuur & Management': 'B', 'Ondersteunende staf': 'S'}
 for line in open('club.txt', encoding='utf-8').read().splitlines():
     if not line.strip() or line.startswith('#'): continue
     f = line.split('¦')
-    assert len(f) == 14, f'club.txt: verwacht 14 kolommen: {line[:80]}'
-    u, n, fn, geb, gp, ovl, dp, fu, land, sz, bnote, notitie, note, src = f
+    assert len(f) in (14, 15), f'club.txt: verwacht 14 of 15 kolommen: {line[:80]}'
+    u, n, fn, geb, gp, ovl, dp, fu, land, sz, bnote, notitie, note, src = f[:14]
+    rollen = f[14].strip() if len(f) > 14 else ''
     rec = {'n': n, 'b': geb if len(geb) == 10 else '', 'dd': ovl, 'f': FMAP.get(fu, fu), 'l': land,
            's': [x for x in sz.split(',') if x], 'u': u}
     if len(geb) == 4: rec['by'] = geb
     for k, v in (('fn', fn), ('gp', gp), ('dp', dp), ('bnote', bnote), ('notitie', notitie), ('note', note)):
         if v: rec[k] = v
+    if rollen:    # 15e kolom: rol|soort|seizoen,seizoen ;; rol|soort|seizoenen
+        rec['rollen'] = []
+        for x in rollen.split(' ;; '):
+            r_, f_, s_ = (x.split('|') + ['', ''])[:3]
+            assert r_.strip() and f_.strip() in ('T', 'Z', 'B', 'S') and s_.strip(), f'club.txt: rollen "{x}" klopt niet (rol|soort T/Z/B/S|seizoenen): {n}'
+            rec['rollen'].append({'rol': r_.strip(), 'f': f_.strip(), 's': [z for z in s_.split(',') if z.strip()]})
     if src:
         rec['src'] = [tuple((x.split(' | ', 1) + [''])[:2]) for x in src.split(' ;; ')]
     STAFF.append(rec)
@@ -1712,6 +1719,7 @@ for _sn, _lst in list(_d['squads']['s'].items()):
                                                 'via': 'opstelling'} for i in _extra]
         _aangevuld[_sn] = len(_extra)
 print('selecties aangevuld uit opstellingen:', _aangevuld)
+beheer_laag.selecties_na_aanvullen(_d)   # acties voor spelers die alleen via een opstelling in de lijst staan
 # ---------- vaste wedstrijd-ID's: duels die de beheerlaag nog toevoegde ----------
 # Eerder gegeven ID's mogen niet verschuiven (beelden en verwijzingen hangen eraan); een nieuw duel op een dag
 # met al een duel krijgt het volgende nummer en wordt vastgelegd in wedstrijd_ids.json.

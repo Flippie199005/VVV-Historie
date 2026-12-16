@@ -115,6 +115,10 @@ if stats:
     if not dl.get("vvv_periodes"):
         warnings.append("VVV-Venlo heeft nog geen logo's per periode (beeldbank, rol clublogo, chat E)")
 
+# ondersteunende staf (f S) mag alleen met twee bronnen (AFSPRAKEN); bij een persoon van beheer telt de beheerbron
+_s2 = [x['n'] for x in data.get('staff', []) if x.get('f') == 'S' and len(x.get('src') or []) < 2 and not x.get('pbron')]
+if _s2:
+    warnings.append(f"ondersteunende staf met minder dan twee bronnen ({len(_s2)}): {', '.join(_s2[:5])}")
 try:
     import json as _j, os as _o
     _lp = _o.path.join(_o.path.dirname(__file__), "..", "pipeline", "beheer", "beheer_data.json")
@@ -124,6 +128,11 @@ try:
                for k, v in _laag.get(deel, {}).items() if any(b.get("naam") == "beheerder (geen bron opgegeven)" for b in v.get("bronnen", []))]
         if _zb:
             warnings.append(f"beheerinvoer zonder bron ({len(_zb)}): {', '.join(_zb[:5])}{' …' if len(_zb) > 5 else ''} (bron aanvullen in het beheerscherm)")
+    _ov = _o.path.join(_o.path.dirname(__file__), "..", "pipeline", "beheer", "overschreven.json")
+    if _o.path.exists(_ov):
+        _ze = _j.load(open(_ov, encoding="utf-8")).get("zonder_effect") or []
+        if _ze:
+            warnings.append(f"selectie-acties zonder effect ({len(_ze)}): " + ", ".join(f"{z['speler']} {z['actie']} {z['seizoen']}" for z in _ze[:5]))
     _wp = _o.path.join(_o.path.dirname(__file__), "..", "pipeline", "beheer", "wijzigingen.json")
     if _o.path.exists(_wp):
         _nw = [w["id"] for w in _j.load(open(_wp, encoding="utf-8"))["wijzigingen"] if w.get("status") == "nieuw"]

@@ -204,9 +204,12 @@ dan `pipeline/beelden/historie_portretten_koppel.tsv` aan (`<sleutel><TAB><perso
 draai de workflow opnieuw. Eerst draaien met droog = 1: dan zie je alleen wat er zou gebeuren. De voortgang staat
 in `pipeline/beelden/historie_portretten.json` (niet gepubliceerd); er komt geen link naar de oude site in de beeldbank.
 
-## Beelden draaien
+## Beelden draaien en uitsnijden
 Staat een beeld op zijn kant of op zijn kop, zet dan in `pipeline/beelden/catalogus.json` bij dat beeld
-`"draai": 90` (graden met de klok mee: 90, 180 of 270). De workflow "Beelden draaien" (start vanzelf bij een
-push van de catalogus naar main) maakt uit het origineel op R2 een gedraaide webversie en thumbnail onder een
-nieuwe naam (`web/<id>-r90.jpg`) en publiceert de site. Het origineel blijft ongewijzigd; `draai` weghalen of op
-0 zetten zet het beeld terug. Alleen voor beelden op R2.
+`"draai": 90` (graden met de klok mee: 90, 180 of 270). Wil je een beeld bijsnijden, zet dan
+`"uitsnede": {"x": 0.1, "y": 0.05, "b": 0.8, "h": 0.9}`: linkerbovenhoek `x`,`y` en breedte `b`, hoogte `h`, allemaal als
+fractie (0 tot 1) van het beeld **na het draaien**. De workflow "Beelden draaien" (start vanzelf bij een
+push van de catalogus naar main) maakt uit het origineel op R2 een gedraaide en uitgesneden webversie en thumbnail onder een
+nieuwe naam (`web/<id>-r90-u1a2b3c4d.jpg`), zet `formaat.breed/hoog` op de nieuwe afmetingen en publiceert de site. Het
+origineel blijft ongewijzigd; `draai` en `uitsnede` weghalen (of `draai` op 0) zet het beeld terug. Alleen voor beelden op R2.
+`draai` en `uitsnede` worden niet gepubliceerd in `beelden.json`.

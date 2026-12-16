@@ -181,7 +181,8 @@ Bron: `pipeline/club.txt` – alle clubmensen op één plek, één regel per per
 |---|---|
 | `id` | vaste persoons-ID |
 | `n` | naam |
-| `f` | functie: `T` trainer, `Z` voorzitter, `B` bestuur & management |
+| `f` | hoofdfunctie: `T` trainer, `Z` voorzitter, `B` bestuur & management, `S` ondersteunende staf (assistent-trainer, keeperstrainer, masseur, verzorger, teammanager, arts; alleen met twee bronnen, `check.py` waarschuwt anders) |
+| `rollen` | lijst `{rol, f, s}`: de functies van deze persoon, per functie de soort (`T`, `Z`, `B`, `S`) en de seizoenen. `rol` is vrije tekst in een vaste schrijfwijze (voorzitter, secretaris, penningmeester, technisch directeur, algemeen directeur, elftalleider, masseur, …). `f` en `s` op de persoon zelf blijven het totaal. Ontbreekt als de functie niet bekend is. Bron: 15e kolom van `club.txt` (`rol\|soort\|seizoenen`, meerdere gescheiden door ` ;; `) |
 | `s` | lijst seizoenen in functie |
 | `b`, `dd` | geboorte- en overlijdensdatum |
 | `gp`, `dp` | geboorte- en overlijdensplaats |
@@ -194,7 +195,7 @@ Bron: `pipeline/club.txt` – alle clubmensen op één plek, één regel per per
 ## Selecties
 - `squad`: `{ "s": seizoen, "src": bron, "p": [ {"i": speler, "nr": rugnummer, "pos": positie, "k": 1 als keeper} ] }`
 - `squads.s[seizoen]`: dezelfde lijst per seizoen; `squads.cur` is het huidige seizoen;
-  `squads.srcs[seizoen]` geeft een afwijkende bron. Spelers die in dat seizoen een officieel duel speelden maar niet
+  `squads.srcs[seizoen]` geeft een afwijkende bron. `squads.bronnen[seizoen]` = lijst `{naam, link?}` met de bronnen die Dave in het beheerscherm bij de selectie opgaf (krant en datum, boek, De Sloef); ontbreekt als er geen bron is opgegeven. Spelers die in dat seizoen een officieel duel speelden maar niet
   in de bronlijst stonden, worden automatisch toegevoegd met `via: "opstelling"` (telregel: wie speelde, hoort bij de selectie).
 - `staff[].s` van trainers wordt automatisch aangevuld met elk seizoen waarin ze bij een officieel duel als trainer (`tr`) staan.
 
@@ -229,6 +230,11 @@ Alle foto's, posters, logo's en video's met hun koppelingen aan personen, wedstr
 seizoenen en clubs. Zie `docs/BEELDEN.md`. Sinds 11-12-2026 staat ook `bron_url` (link naar de bron van het beeld) in
 de uitvoer. Alleen in de catalogus (niet gepubliceerd): status `wacht_op_rechten` (beschreven, wacht op
 toestemming; zo'n record komt niet in `beelden.json`), `delpher_id` en `fragment_uit`.
+Koppelingen: `koppelingen[] = {type, id, hoofd?, positie?}`. Bij `type: "persoon"` is `positie` de plek op een groepsfoto:
+`"<rij>, <n>e van links"` (rij `staand`, `zittend`, `gehurkt` of `liggend`; bij één rij alleen `"<n>e van links"`), bij een
+wedstrijdfoto vrije tekst (`"links"`). Alle beelden van een persoon staan in `index.persoon[id]`. Wat daaruit af te leiden
+is (bijv. "teamfoto per seizoen per speler") lees je uit `beelden.json`, niet uit het bijschrift; `stats.json` heeft er
+geen afgeleide waarden voor. Draaien en uitsnijden (`draai`, `uitsnede`, alleen in de catalogus): zie `docs/BEELDEN.md`.
 
 ## Clublogo's `site/clublogos.json` (gebouwd door `build_beelden.py`, inhoud chat E)
 `{club: {standaard?, periodes?: [{bestand, van?, tot?}]}}` voor VVV-Venlo én tegenstanders; clubnaam zoals in

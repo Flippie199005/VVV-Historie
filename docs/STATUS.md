@@ -1179,6 +1179,13 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   `OPNIEUW_BOUWEN` bij conflicten in gegenereerde json). `pages.yml` zet de cacheversie over alle `site/*.json`. Overzicht: `UPDATE.md`.
 - **Sterretje bij speelminuten (15-12-2026):** `docs/CONTROLE.md` heeft de secties *Speelminuten onbekend* (per duel, met reden) en *per speler*
   (welke duels het sterretje bij een speler veroorzaken). Gegenereerd door `build_controle.py` uit `stats.json` → `minuten_per_wedstrijd`.
+- **Verzoeken van D, E en F afgehandeld (16-12-2026):**
+  - functies van clubmensen: `rollen` en soort `S` (zie *Klaar voor andere chat*, A/B); beheer: rol `ondersteunend`;
+  - `broncontrole` wordt na de beheerlaag opnieuw berekend (`beheer_laag._broncontrole`), dus ook voor duels uit de wachtrij;
+  - selectie-acties draaien voor én na het aanvullen uit de opstellingen; een actie die dan nog niets doet staat in
+    `pipeline/beheer/overschreven.json` → `zonder_effect` en geeft een waarschuwing in `check.py`;
+  - `squads.bronnen[seizoen]` = bronnen van een selectie uit het beheerscherm;
+  - beelden: `uitsnede` naast `draai`; `koppelingen[].positie` in DATAMODEL.
 - **Opruiming (14-12-2026):** losse analyse- en oude testscripts uit `pipeline/` weg, `base_v1.xlsx` niet meer in git.
 - **Tests (15-12-2026):** `test_claude.js` 260/260. Vaste aantallen in de test volgen de data: de aantallen voor "LVB wisselbeker" en
   Gijs Nass (datagroei van chat B) en de debutanten van Rob Baan (nu uit `stats.json` gelezen) zijn bijgewerkt.
@@ -1243,6 +1250,8 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **E – logo's** (`stats.json` → `dekking.logo`): VVV-logo's per periode (nu één zonder periode); 87 van de 127 profclubs zonder logo,
   met de meeste duels eerst: SC Veendam (68), Haarlem (57), FC Wageningen (30), SVV (27), SC Amersfoort (26), FC Vlaardingen (24),
   AGOVV Apeldoorn (21); oude logo's van bestaande clubs als `periodes` (nu alleen Ajax 1991-2025).
+- **F – beheerscherm (nieuw, 16-12-2026):** bij een nieuwe persoon de rol `ondersteunend` (soort S);
+  het verwerkscript accepteert die al. Het scherm kan ook de acties-zonder-effect uit `overschreven.json` tonen.
 - **F – beheerscherm:** invoervakken `duur` en `verlenging` bij een wedstrijd (het verwerkscript accepteert ze al: `duur` 10–120,
   `verlenging` 0–30); twee beheerinvoeren zonder bron (1982-05-20 FC Volendam, 1972-01-09 MVV Maastricht). De tekst "de datachat
   verwerkt…" kan vervangen worden door "wordt automatisch verwerkt".
@@ -1326,16 +1335,11 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   dezelfde als in het KNVB-najaar 1954: Arend Koolen. Graag `tr: "Arend Koolen"` bij de vier duels van
   de Zilveren Bal (15, 22 (2x) en 29 augustus 1954). De palmares van `site/claude/` toont hem nu al via
   het deel KNVB-najaar; met het veld erbij staat hij ook bij de wedstrijden.
-- **A/C – functies van clubmensen (wens Dave 16-12-2026):** `site/claude` toont bij bestuur en staf een kolom
-  Functie, een filter erop en op de persoonspagina een tijdlijn "Loopbaan bij VVV". Omdat mensen in verschillende
-  periodes verschillende functies hadden: graag in `staff[]` een lijst **`rollen`** per persoon (één regel per
-  persoon blijft), bv. `"rollen": [{"rol": "secretaris", "f": "B", "s": ["1974-1975"]}, {"rol": "voorzitter",
-  "f": "Z", "s": ["1976-1977", "1977-1978"]}]`. `rol` vrije tekst in vaste schrijfwijze (voorzitter, secretaris,
-  penningmeester, technisch directeur, algemeen directeur, elftalleider, …), `f` de soort (Z, B, S), `s` de seizoenen
-  in die functie. `f` en `s` op de persoon zelf blijven het totaal. Nieuwe soort `f: "S"` voor **ondersteunende staf**
-  (assistent-trainer, keeperstrainer, masseur, verzorger, teammanager, arts). Alleen met twee bronnen (bv.
-  teamfoto-bijschriften: Huub van Aken staat er als "voorzitter" en "elftalleider"). Graag in `DATAMODEL.md`; de site
-  pakt het vanzelf op.
+- **A/B – functies van clubmensen (wens Dave 16-12-2026, schema klaar):** `staff[].rollen` = lijst `{rol, f, s}` (functie als vrije tekst in
+  vaste schrijfwijze, soort Z/B/S, seizoenen in die functie) en soort `f: "S"` (ondersteunende staf) bestaan nu: `club.txt` heeft de functie
+  "Ondersteunende staf" en een optionele 15e kolom `rollen` (`secretaris|B|1974-1975,1975-1976 ;; voorzitter|Z|1976-1977`); DATAMODEL, *Clubmens*.
+  Nog te vullen: de rollen bij bestuursleden en de ondersteunende staf (assistent-trainer, keeperstrainer, masseur, verzorger, teammanager,
+  arts), alleen met twee bronnen (`check.py` waarschuwt bij minder). `f` en `s` op de persoon blijven het totaal. `site/claude` pakt het op.
 
 
 ## E – Beeldbank
@@ -1545,12 +1549,8 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
-- **C – personen op teamfoto's (afstemming koppeltabel):** voorstel van E, graag bevestigen of aanvullen. De structuur staat in de
-  beeldbank en niet in `data.json`: per persoon een koppeling `{type: "persoon", id, positie?}` in `site/beelden.json` →
-  `beelden[].koppelingen`, met `positie` als `"<rij>, <n>e van links"` (rijen staand/zittend/gehurkt/liggend of
-  achter/midden/voor; bij één rij alleen `"<n>e van links"`), en alle beelden van een persoon via `index.persoon[id]`. Geen
-  afgeleide waarden nodig in `stats.json`. Graag in `DATAMODEL.md` (kopje *Beelden*) `koppelingen[].positie` noemen. Wil je
-  toch iets afleiden (bijv. "teamfoto per seizoen per speler"), dan lees je het uit `beelden.json`, niet uit het bijschrift.
+- **D/E – `koppelingen[].positie`:** staat nu in DATAMODEL (*Beelden*); er zijn geen afgeleide waarden nodig in `stats.json`. Lees
+  teamfoto-gegevens uit `beelden.json` (`index.persoon[id]`), niet uit het bijschrift.
 - **D – posities tonen:** bij een teamfoto in `site/claude/` de gekoppelde personen per rij tonen (uit `koppelingen[].positie`),
   met een link naar de persoon; nu gevuld bij 11 teamfoto's (14 na het Delpher-pakket, 23 na het scanpakket). Toon ook
   `fotograaf` naast de `bron` ("Foto: Charles Ruys jr. / Voetbal International").
@@ -1614,30 +1614,15 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   wachtrij. Zie de vraag aan C hieronder.
 
 **Klaar voor andere chat**
-- **C – bron van een selectie op de site (veld nodig):** de bronnen van een selectie-item komen wel in
-  `pipeline/beheer/beheer_data.json` → `selecties[seizoen].bronnen`, maar niet in `data.json`. Dave wil dat de bron
-  (krant + datum, boek, De Sloef) vastligt en zichtbaar kan zijn. Voorstel: `squads.bronnen[seizoen]` (lijst namen) of
-  `bron` per selectieregel met `via: "beheer"`, plus een regel in DATAMODEL.
-- **C – selectieacties die niets doen:** `beheer_laag.py` past selecties toe vóór het aanvullen uit de opstellingen.
-  Een `wijzigen`/`vertrokken` voor een speler die (nog) alleen via een opstelling in de lijst komt, wordt daardoor stil
-  overgeslagen, en `verwerk_wachtrij.py` meldt toch "verwerkt". Het scherm stuurt voor zulke spelers nu `toevoegen`
-  (met nummer en positie) en daarna `vertrokken`, dus het werkt, maar oude items en andere invoer kunnen nog vastlopen.
-  Voorstel: selecties ná het aanvullen toepassen, of een actie zonder effect als afgewezen/waarschuwing melden.
-- **C – `broncontrole` ontbreekt bij duels uit de beheerlaag:** `build_data.py` maakt `broncontrole` (regel ~1589) vóór
-  `beheer_laag.toepassen` (regel ~1669). Bij een duel dat via de wachtrij binnenkomt (automatische invoer, nieuwe wedstrijd)
-  komt de `bronnenlijst` er pas daarna bij, dus `broncontrole` ontbreekt. Voorbeeld: VVV – Almere City FC (11-12-2026) heeft
-  ESPN en het clubverslag voor uitslag, doelpunten en opstelling, maar geen `broncontrole`. Het beheerscherm telt nu zelf,
-  maar `CONTROLE.md`, `SEIZOENSTATUS.md` en de frontends die `broncontrole` lezen, zien zulke duels nog als zonder bronnen.
-  Voorstel: `broncontrole` opnieuw berekenen na de beheerlaag (ook voor wedstrijden waarvan het beheer de `bronnenlijst` aanvult).
 - **C – amateurduels via de wachtrij?** Dave wil dat de beheersite via het ene updatemechanisme schrijft. Beelden gaan
   rechtstreeks naar `catalogus.json` (zo afgesproken met E); amateurduels gaan rechtstreeks naar
   `pipeline/amateur/wedstrijden.json`, buiten de beheerlaag om (een push start wel `beheer-bouwen.yml`). Als dat ook via
   de wachtrij moet: `verwerk_wachtrij.py`/`beheer_laag.py` moeten `tp: "A"`-duels aankunnen (wijzigen en nieuw). Dave
   beslist; daarna past F het scherm aan.
-- **E (schema via C) – beelden uitsnijden:** Dave wil foto's in het beheerscherm kunnen bewerken. Draaien werkt nu
-  (`draai`). Voor uitsnijden is een veld nodig, bijv. `uitsnede: {x, y, b, h}` (fracties van het origineel, na het
-  draaien), en verwerking in `beelden_draaien.py` (webversie + thumbnail). Zodra het veld er is, maakt F het
-  uitsnijvak in het scherm. Ook: 91 beelden staan nog in `site/foto/` (niet op R2) en zijn daardoor niet te draaien.
+- **F – beelden uitsnijden:** het veld bestaat nu: `uitsnede: {x, y, b, h}` (fracties van het beeld na het draaien) in
+  `pipeline/beelden/catalogus.json`; `beelden_draaien.py` maakt de uitgesneden webversie en thumbnail (`-u<hash>`), zet `formaat` op de
+  nieuwe afmetingen en `build_beelden.py` controleert het veld. Het uitsnijvak in het beheerscherm kan erbij. Nog open: 91 beelden staan in
+  `site/foto/` (niet op R2) en zijn daardoor niet te draaien of uit te snijden (E).
 
 ## Gemeld aan het ontwerp (ChatGPT, buiten de chats A–F)
 - `site/index.html` bevat nog 4 links naar historie.vvv-venlo.nl (melding van `scripts/check.py`), onder andere:

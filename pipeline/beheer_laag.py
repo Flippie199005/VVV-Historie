@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LAAG = os.path.join(HERE, 'beheer', 'beheer_data.json')
 OVERSCHREVEN = os.path.join(HERE, 'beheer', 'overschreven.json')
 REG = os.path.join(HERE, 'personen_ids.tsv')
-ROL_F = {'trainer': 'T', 'voorzitter': 'Z', 'bestuur': 'B', 'overig': 'B'}
+ROL_F = {'trainer': 'T', 'voorzitter': 'Z', 'bestuur': 'B', 'ondersteunend': 'S', 'overig': 'B'}
 VELDLABEL = {'a': 'toeschouwers', 'rf': 'scheidsrechter', 'tr': 'trainer', 't': 'aftrap', 'ht': 'ruststand',
              'stadion': 'stadion', 'rd': 'ronde', 'note': 'bijzonderheden', 'ev': 'doelpunten', 'cd': 'kaarten',
              'lu': 'opstelling', 'duur': 'speelduur', 'verlenging': 'speelduur', 'gf': 'uitslag', 'ga': 'uitslag', 'c': 'type', 'h': 'thuis/uit', 'o': 'tegenstander'}
@@ -41,6 +41,71 @@ def _bronnenlijst(m, bronnen, velden):
             bestaand['velden'] = sorted(set(bestaand.get('velden', [])) | set(labels))
         else:
             bl.append({'naam': b['naam'], **({'link': b['url']} if b.get('url') else {}), 'velden': labels, 'beheer': True})
+    _broncontrole(m)
+
+
+def _broncontrole(m):
+    """Telt de bronnen van een duel opnieuw (zelfde regels als build_data.py bij 'broncontrole'), ook voor bronnen die de
+    beheerlaag erbij zet. Zonder dit mist een duel dat via de wachtrij binnenkomt `broncontrole` en lijkt het zonder bronnen."""
+    bl = m.get('bronnenlijst') or []
+    if not bl: return
+    tel = {}
+    for e in bl:
+        for v in e.get('velden') or []: tel[v] = tel.get(v, 0) + 1
+    alle = list(dict.fromkeys(v for e in bl for v in e.get('velden') or []))
+    bc = {'uitslag': tel.get('uitslag', 0), 'opstelling': tel.get('opstelling', 0), 'doelpunten': tel.get('doelpunten', 0),
+          'verschillen': sum(len(e.get('verschillen') or []) for e in bl if not e.get('beoordeling')),
+          'verschillen_beoordeeld': sum(len(e.get('verschillen') or []) for e in bl if e.get('beoordeling')),
+          'alleen_clubarchief': [k for k in alle if all((k not in (e.get('velden') or [])) or str(e.get('naam', '')).startswith('Clubarchief') for e in bl)]}
+    bc = {k: v for k, v in bc.items() if v}
+    if bc: m['broncontrole'] = bc
+    else: m.pop('broncontrole', None)
+
+
+def _selecties(_d, laag, idx, zonder_effect=None):
+    """Past de selectie-acties uit de beheerlaag toe op `squads.s[seizoen]` en de huidige selectie. Idempotent: het draait
+    vóór en na het aanvullen uit de opstellingen, zodat een actie voor een speler die alleen via een opstelling in de lijst
+    komt (`via: "opstelling"`) ook werkt. `zonder_effect` krijgt acties die niets deden (speler staat niet in de lijst)."""
+    P = _d['players']
+    huidig = _d.get('squad') or {}
+    for sz, rec in laag.get('selecties', {}).items():
+        lijsten = [_d['squads']['s'].setdefault(sz, [])]
+        if huidig.get('s') == sz: lijsten.append(huidig['p'])
+        for lst in lijsten:
+            for a in rec['acties']:
+                i = idx.get(a['id'])
+                if i is None: continue
+                x = next((y for y in lst if y['i'] == i), None)
+                if a['actie'] == 'toevoegen' and x is None:
+                    lst.append({'i': i, 'nr': str(a.get('nr') or ''), 'pos': a.get('pos') or P[i].get('pos', ''),
+                                'k': 1 if (a.get('pos') or P[i].get('pos')) == 'K' else 0, 'via': 'beheer'})
+                elif a['actie'] == 'wijzigen' and x is not None:
+                    if 'nr' in a: x['nr'] = str(a['nr'] or '')
+                    if 'pos' in a: x['pos'] = a['pos']; x['k'] = 1 if a['pos'] == 'K' else 0
+                    if a.get('vertrokken') is False: x.pop('vertrokken', None)
+                elif a['actie'] == 'vertrokken' and x is not None:
+                    x['vertrokken'] = a.get('per') or True
+                elif a['actie'] == 'weghalen' and x is not None:
+                    lst.remove(x)
+                elif zonder_effect is not None and lst is lijsten[0] and a['actie'] in ('wijzigen', 'vertrokken', 'weghalen'):
+                    zonder_effect.append({'seizoen': sz, 'speler': a['id'], 'actie': a['actie']})
+
+
+def selecties_na_aanvullen(_d):
+    """Tweede ronde van de selectie-acties, na het aanvullen uit de opstellingen (build_data.py). Acties die dan nog niets doen,
+    komen in `overschreven.json` → `zonder_effect` en geven een waarschuwing in `scripts/check.py`."""
+    if not os.path.exists(LAAG):
+        return
+    laag = json.load(open(LAAG, encoding='utf-8'))
+    idx = {p['id']: i for i, p in enumerate(_d['players'])}
+    zonder = []
+    _selecties(_d, laag, idx, zonder)
+    if os.path.exists(OVERSCHREVEN):
+        o = json.load(open(OVERSCHREVEN, encoding='utf-8'))
+        o['zonder_effect'] = zonder
+        with open(OVERSCHREVEN, 'w', encoding='utf-8') as f:
+            json.dump(o, f, ensure_ascii=False, indent=1); f.write('\n')
+    print(f"selectie-acties zonder effect: {len(zonder)}")
 
 
 def toepassen(_d):
@@ -118,27 +183,13 @@ def toepassen(_d):
         weg = set(rec['velden'].get('bronnen_weg') or [])
         if weg: m['bronnenlijst'] = [b for b in m.get('bronnenlijst', []) if b.get('naam') not in weg]
         _bronnenlijst(m, rec['bronnen'], rec['velden'])
-    # selecties
-    huidig = _d.get('squad') or {}
+    # selecties (nogmaals na het aanvullen uit de opstellingen: selecties_na_aanvullen)
+    _selecties(_d, laag, idx)
+    # bronnen van een selectie (krant + datum, boek, De Sloef): `squads.bronnen[seizoen]` = [{naam, link?}]
     for sz, rec in laag.get('selecties', {}).items():
-        lijsten = [_d['squads']['s'].setdefault(sz, [])]
-        if huidig.get('s') == sz: lijsten.append(huidig['p'])
-        for lst in lijsten:
-            for a in rec['acties']:
-                i = idx.get(a['id'])
-                if i is None: continue
-                x = next((y for y in lst if y['i'] == i), None)
-                if a['actie'] == 'toevoegen' and x is None:
-                    lst.append({'i': i, 'nr': str(a.get('nr') or ''), 'pos': a.get('pos') or P[i].get('pos', ''),
-                                'k': 1 if (a.get('pos') or P[i].get('pos')) == 'K' else 0, 'via': 'beheer'})
-                elif a['actie'] == 'wijzigen' and x is not None:
-                    if 'nr' in a: x['nr'] = str(a['nr'] or '')
-                    if 'pos' in a: x['pos'] = a['pos']; x['k'] = 1 if a['pos'] == 'K' else 0
-                    if a.get('vertrokken') is False: x.pop('vertrokken', None)
-                elif a['actie'] == 'vertrokken' and x is not None:
-                    x['vertrokken'] = a.get('per') or True
-                elif a['actie'] == 'weghalen' and x is not None:
-                    lst.remove(x)
+        br = [{'naam': b['naam'], **({'link': b['url']} if b.get('url') else {})} for b in rec.get('bronnen', [])
+              if b.get('naam') and b['naam'] != 'beheerder (geen bron opgegeven)']
+        if br: _d['squads'].setdefault('bronnen', {})[sz] = br
 
     with open(OVERSCHREVEN, 'w', encoding='utf-8') as f:
         json.dump({'_uitleg': 'Gegenereerd door beheer_laag.py: waar Daves invoer (beheer_data.json) afwijkt van wat de andere '
