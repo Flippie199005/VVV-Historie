@@ -17,11 +17,10 @@
   "ddd:011234533:mpeg21:a0131": "foto bij DWS/A – Elinkwijk (strafschoppen op doelman Kraak), geen VVV",
   "ddd:010689119:mpeg21:a0157": "volleybal in het VVV-gebouw in Drachten, geen voetbal",
   "ddd:110588858:mpeg21:a0204": "kop over Velox – VVV, foto toont Blauw Wit – SHS",
-  "ddd:110589973:mpeg21:a0227": "kop over DHC – VVV, foto toont Alkmaar '54 – Sittardia"
+  "ddd:110589973:mpeg21:a0227": "kop over DHC – VVV, foto toont Alkmaar '54 – Sittardia",
+  "ddd:010418260:mpeg21:a0126": "kop over VVV en Limburgia, foto toont Willem II tegen een Sittardse ploeg (doelman Kraay)"
  },
  "controleren": {
-  "ddd:010418260:mpeg21:a0126": "kop over VVV en Limburgia; uit het onderschrift blijkt niet welke wedstrijd de foto toont",
-  "MMCC01:048076001:mpeg21:a00050": "portret van Bart Carlier (Fortuna, AS Monaco); hij staat niet als VVV-speler in de data",
   "ddd:010593842:mpeg21:a0122": "interland Jong Oranje – Jong IJsland in het VVV-stadion (september 1983), geen VVV-duel; alleen houden als stadionfoto"
  },
  "aanpassen": {
@@ -521,7 +520,7 @@
   },
   "MMCC01:048076001:mpeg21:a00050": {
    "soort": "portret",
-   "bijschrift": "Bart Carlier, bij een serie kandidaten (voor de sportman van het jaar), januari 1962."
+   "bijschrift": "Bart Carlier, speler van AS Monaco en oud-speler van Fortuna, in een serie kandidaten voor de sportman van het jaar. Hij liep als jeugdspeler bij VVV 'school', januari 1962."
   },
   "ddd:010593842:mpeg21:a0122": {
    "soort": "stadion",

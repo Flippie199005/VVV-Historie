@@ -1371,6 +1371,21 @@
      "type": "persoon",
      "id": "piet-schroemges",
      "positie": "gehurkt, 5e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jos-simons",
+     "positie": "gehurkt, 4e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "don-burhenne",
+     "positie": "gehurkt, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "ves-jacobs",
+     "positie": "gehurkt, 7e van links"
     }
    ]
   },
@@ -1456,6 +1471,11 @@
      "type": "persoon",
      "id": "wim-janssen",
      "positie": "zittend, 7e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jos-simons",
+     "positie": "zittend, 1e van links"
     }
    ],
    "vervangen": [
@@ -42292,7 +42312,7 @@
    "thumb": "thumb/b1601.jpg",
    "origineel": "originelen/b1601.jpg",
    "soort": "krantenknipsel",
-   "status": "te_beschrijven",
+   "status": "afgewezen",
    "aangeleverd_als": "delpher-1926-1958/1954-1955/ddd_010418260_mpeg21_a0126.jpg",
    "toegevoegd": "2026-12-11",
    "sha256": "ce4b2525286ea6916baf6703e168cbaaf8f30e5dc41fa2c4ec7770b03dd8c3d5",
@@ -42300,12 +42320,7 @@
     "breed": 1277,
     "hoog": 1076
    },
-   "koppelingen": [
-    {
-     "type": "seizoen",
-     "id": "1954-1955"
-    }
-   ],
+   "koppelingen": [],
    "aanlevering": {
     "soort": "krantenknipsel",
     "datum": "1954-11-15",
@@ -42316,12 +42331,12 @@
     "koppelingen": "seizoen:1954-1955",
     "opmerking": "controleren: kop over VVV en Limburgia; uit het onderschrift blijkt niet welke wedstrijd de foto toont"
    },
-   "bijschrift": "Krantenfoto bij een verslag over VVV en Limburgia, november 1954: doelman Kraay drukt vallend de bal tegen zich aan (welke wedstrijd, nog vast te stellen).",
    "datum": "1954-11-15",
    "bron": "Limburgsch dagblad 1954-11-15 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:010418260:mpeg21:a0126",
    "toestemming": "toestemming via Delpher (KB), 11-12-2026",
-   "delpher_id": "ddd:010418260:mpeg21:a0126"
+   "delpher_id": "ddd:010418260:mpeg21:a0126",
+   "reden": "geen VVV: de foto hoort bij \"Sittardse scherpschutters hadden pech bij Willem II\" (doelman Kraay, Willem II – Sittardse ploeg), onder een paginakop over VVV en Limburgia"
   },
   {
    "id": "b1602",
@@ -43659,8 +43674,8 @@
     "status": "gecontroleerd"
    },
    "bijschrift": "Spelmoment uit Roda Sport – VVV (2-1), januari 1956: Essers, Weber en Timmermans houden de bal voor het doel van Roda Sport tegen.",
-   "datum": "1956-01-26",
-   "bron": "Limburgsch dagblad 1956-01-26 (via Delpher)",
+   "datum": "1956-01-29",
+   "bron": "Limburgsch dagblad 1956-01-30 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:011028109:mpeg21:a0257",
    "toestemming": "toestemming via Delpher (KB), 11-12-2026",
    "delpher_id": "ddd:011028109:mpeg21:a0257"
@@ -51530,7 +51545,6 @@
    "thumb": "thumb/b1833.jpg",
    "origineel": "originelen/b1833.jpg",
    "soort": "portret",
-   "status": "te_beschrijven",
    "aangeleverd_als": "Delpher knipsels VVV vanaf 1955/MMCC01_048076001_mpeg21_a00050.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "048319476887849081ca736d87bc4dfbb8b7e4d1ab7b71d32d9b0af8f628de3c",
@@ -51554,7 +51568,7 @@
     "koppelingen": "seizoen:1961-1962",
     "opmerking": "controleren: portret van Bart Carlier (Fortuna, AS Monaco); hij staat niet als VVV-speler in de data"
    },
-   "bijschrift": "Bart Carlier, bij een serie kandidaten (voor de sportman van het jaar), januari 1962.",
+   "bijschrift": "Bart Carlier, speler van AS Monaco en oud-speler van Fortuna, in een serie kandidaten voor de sportman van het jaar. Hij liep als jeugdspeler bij VVV 'school', januari 1962.",
    "datum": "1962-01-02",
    "bron": "De nieuwe Limburger 1962-01-02 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=MMCC01:048076001:mpeg21:a00050",
@@ -62897,6 +62911,11 @@
      "type": "persoon",
      "id": "huub-schuurs",
      "positie": "staand, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "joop-hendricks",
+     "positie": "geknield, 5e van links"
     }
    ],
    "aanlevering": {
@@ -63219,7 +63238,6 @@
    "thumb": "thumb/b2109.jpg",
    "origineel": "originelen/b2109.jpg",
    "soort": "teamfoto",
-   "status": "te_beschrijven",
    "aangeleverd_als": "scans-vi-2026-12-15-deel2/Elftalfoto jaren 50 met handtekening.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "b7b990a63909e2ac608e120b79a1033c2fa412c83e7fe95944d8816996cd5c62",
@@ -63227,12 +63245,17 @@
     "breed": 2395,
     "hoog": 2309
    },
-   "koppelingen": [],
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ],
    "aanlevering": {
     "soort": "teamfoto",
     "bron": "Privécollectie, herkomst nog aan te vullen"
    },
-   "bijschrift": "Deel van een elftalfoto VVV (jaren vijftig?) met een handtekening; namen onbekend",
+   "bijschrift": "Deel van een elftalfoto van VVV in geel shirt met zwarte V, voor een volle tribune, met een handtekening op een shirt; jaar (jaren vijftig of zestig) en namen onbekend · Foto: Voetbal International",
    "bron": "Voetbal International",
    "toestemming": "toestemming Voetbal International"
   },
@@ -63243,7 +63266,6 @@
    "thumb": "thumb/b2110.jpg",
    "origineel": "originelen/b2110.jpg",
    "soort": "teamfoto",
-   "status": "te_beschrijven",
    "aangeleverd_als": "scans-vi-2026-12-15-deel2/Elftalfoto jaren 60 met handgeschreven namen.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "2d6ec6fdc8c5bdf65f7f4f3529f0420a757e3288a443fb0fdbb7de5057b9325b",
@@ -63251,12 +63273,32 @@
     "breed": 3506,
     "hoog": 4960
    },
-   "koppelingen": [],
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    },
+    {
+     "type": "persoon",
+     "id": "hans-sleven",
+     "positie": "staand, 4e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "andre-orval",
+     "positie": "staand, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "hay-lamberts",
+     "positie": "staand, 7e van links"
+    }
+   ],
    "aanlevering": {
     "soort": "teamfoto",
     "bron": "Privécollectie, herkomst nog aan te vullen"
    },
-   "bijschrift": "Elftalfoto VVV (begin jaren zestig?) in een collage; namen met pen op de shirts geschreven (o.a. Teeuwen, Sleven, Orval, Lamberts)",
+   "bijschrift": "Elftalfoto VVV uit het begin van de jaren zestig, in een collage; namen met pen op de shirts: Teeuwen, Sleven, Orval en Lamberts (bovenste rij, naast een man in jas en de doelman in blauwe trui). Seizoen niet vast te stellen; Teeuwen is niet te koppelen (Herman, Jan of Wiel) · Foto: Voetbal International",
    "bron": "Voetbal International",
    "toestemming": "toestemming Voetbal International"
   },
@@ -63267,7 +63309,6 @@
    "thumb": "thumb/b2111.jpg",
    "origineel": "originelen/b2111.jpg",
    "soort": "teamfoto",
-   "status": "te_beschrijven",
    "aangeleverd_als": "scans-vi-2026-12-15-deel2/Elftalkaart geel kader met VVV-schild.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "4d8401726f916a6c0c4c78afcabc6cc95ef7dd16583319071b4e8ca0ccb4b9ef",
@@ -63275,12 +63316,17 @@
     "breed": 1087,
     "hoog": 749
    },
-   "koppelingen": [],
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ],
    "aanlevering": {
     "soort": "teamfoto",
     "bron": "Privécollectie, herkomst nog aan te vullen"
    },
-   "bijschrift": "Elftalfoto VVV op een kaart met geel kader en het VVV-schild; jaar en namen onbekend",
+   "bijschrift": "Elftalfoto VVV op een kaart met geel kader en het VVV-schild, voor een overdekte tribune; jaar (jaren vijftig of zestig) en namen onbekend · Foto: Voetbal International",
    "bron": "Voetbal International",
    "toestemming": "toestemming Voetbal International"
   },
@@ -63351,7 +63397,6 @@
    "thumb": "thumb/b2114.jpg",
    "origineel": "originelen/b2114.jpg",
    "soort": "teamfoto",
-   "status": "te_beschrijven",
    "aangeleverd_als": "scans-vi-2026-12-15-deel2/Oud elftalplaatje gestreept tenue.jpg",
    "toegevoegd": "2026-12-15",
    "sha256": "d60fca06ec94e5a62ea14897a3fd5496bfaea70bef33a8373257454c99e895df",
@@ -63359,12 +63404,17 @@
     "breed": 787,
     "hoog": 510
    },
-   "koppelingen": [],
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ],
    "aanlevering": {
     "soort": "teamfoto",
     "bron": "Privécollectie, herkomst nog aan te vullen"
    },
-   "bijschrift": "Oude elftalfoto (kaartje) met een geel-zwart gestreept schildje; elftal en jaar onbekend",
+   "bijschrift": "Oude elftalfoto van VVV op een kaartje, spelers in gestreept shirt en een geel-zwart gestreept schildje; elftal en jaar onbekend · Foto: Voetbal International",
    "bron": "Voetbal International",
    "toestemming": "toestemming Voetbal International"
   },
@@ -64528,6 +64578,11 @@
      "type": "persoon",
      "id": "pesqueira-josue",
      "positie": "voor, 4e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "alexander-emenike",
+     "positie": "voor, 5e van links"
     }
    ],
    "aanlevering": {
@@ -65330,8 +65385,8 @@
    "bestand": "web/b2149.jpg",
    "thumb": "thumb/b2149.jpg",
    "origineel": "originelen/b2149.jpg",
-   "soort": "portret",
-   "bijschrift": "Mascotte Koelie (?) · Foto: VVV-Venlo",
+   "soort": "overig",
+   "bijschrift": "Koelie, de mascotte van VVV-Venlo, in een geel shirt met Seacon Logistics langs het veld; jaar onbekend · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
    "toestemming": "VVV-Venlo",
    "aanlevering": "clubarchief (oude historiesite)",
@@ -65341,8 +65396,12 @@
     "hoog": 963
    },
    "toegevoegd": "2026-12-15",
-   "koppelingen": [],
-   "status": "te_beschrijven"
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
   },
   {
    "id": "b2150",

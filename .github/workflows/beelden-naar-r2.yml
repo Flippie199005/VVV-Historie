@@ -1,0 +1,60 @@
+name: Beelden uit site/foto naar R2
+
+# Zet de beelden die nog in site/foto/ staan op Cloudflare R2 (zelfde opzet als de inbox, zie docs/BEELDBANK-R2.md),
+# zodat ze ook in het beheerscherm te draaien en uit te snijden zijn. Eerst met droog = 1 bekijken wat er gebeurt.
+# Daarna zonder droog: uploaden en de catalogus aanpassen (de bestanden in site/foto/ blijven staan).
+# Is de site gecontroleerd, dan nog eens met verwijder = 1: de verhuisde bestanden gaan uit de repository.
+# Script: pipeline/foto_naar_r2.py.
+on:
+  workflow_dispatch:
+    inputs:
+      droog:
+        description: "1 = alleen tonen wat er zou gebeuren"
+        default: "1"
+      verwijder:
+        description: "1 = verhuisde bestanden uit site/foto/ halen (pas na controle van de site)"
+        default: "0"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: beelden-inbox          # niet tegelijk met inbox/archieffoto's/draaien: ze schrijven allemaal catalogus.json
+  cancel-in-progress: false
+
+jobs:
+  naar-r2:
+    runs-on: ubuntu-latest
+    env:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET_ORIGINELEN: ${{ vars.R2_BUCKET_ORIGINELEN || 'vvv-historie-orginelen' }}
+      R2_BUCKET_WEB: ${{ vars.R2_BUCKET_WEB || 'vvv-historie-beelden' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: .github/workflows/beelden-naar-r2.yml
+      - name: Verhuizen
+        id: run
+        run: |
+          pip install -q boto3 pillow
+          args=""
+          [ "${{ inputs.droog }}" = "1" ] && args="$args --droog"
+          [ "${{ inputs.verwijder }}" = "1" ] && args="$args --verwijder"
+          python3 pipeline/foto_naar_r2.py $args
+      - name: Opslaan en publiceren
+        if: inputs.droog != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIT_NAAM: beelden-naar-r2
+          OPNIEUW_BOUWEN: cd pipeline && python3 build_beelden.py
+        run: |
+          (cd pipeline && python3 build_beelden.py)
+          git add -A site/foto
+          bash scripts/opslaan.sh "Beelden uit site/foto naar R2: ${{ steps.run.outputs.nieuw }} verhuisd" publiceren \
+            pipeline/beelden/catalogus.json site/beelden.json site/media.json site/foto

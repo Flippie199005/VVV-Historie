@@ -1373,6 +1373,25 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 ## E – Beeldbank
 
 **Af**
+- **Laatste 7 `te_beschrijven` afgehandeld** (16-12-2026, beelden bekeken): `b1601` is geen VVV-foto (de foto staat onder de kop "Sittardse
+  scherpschutters hadden pech bij Willem II"; doelman Kraay hoort bij die wedstrijd, de paginakop over VVV en Limburgia hoort bij een ander
+  stuk): `afgewezen` met reden, besluit in `delpher_besluiten.json`. `b1833` (Bart Carlier, De nieuwe Limburger 2-1-1962) blijft als portret:
+  de krant zegt dat hij bij VVV "school" liep, speelde bij Fortuna en nu bij AS Monaco; gekoppeld aan seizoen 1961-62, niet aan een
+  persoon (de `carlier` in `data.json` is een speler uit 1943-44, of dat dezelfde man is, is niet vast te stellen). `b2149` (mascotte Koelie,
+  shirt Seacon Logistics) is soort `overig`, jaar onbekend. De vier VI-scans (`b2109` handtekening, `b2110` collage met namen op de shirts,
+  `b2111` kaart met geel kader, `b2114` oud kaartje met gestreept tenue) zijn beschreven en aan `club:VVV-Venlo` gehangen, jaar onbekend
+  (zelfde werkwijze als de andere ongedateerde elftalfoto's). Op `b2110` staan met pen Teeuwen, Sleven, Orval en Lamberts: Sleven, Orval
+  en Lamberts gekoppeld met positie; Teeuwen niet (Herman, Jan of Wiel), en het seizoen is niet vast te stellen (alle vier samen in de
+  opstelling van 1960-61 t/m 1962-63). Nu 2588 records: 2513 gepubliceerd, 75 afgewezen, 0 `te_beschrijven`.
+- **`b1631`:** foto aan `1956-01-29` (Roda Sport – VVV; A bevestigde de datum met vijf krantenbronnen); `datum` van het beeld nu `1956-01-29`.
+  Delpher dateert het Limburgsch Dagblad op 26-1, dat kan niet; `bron` is de krant van maandag 30-1 (Delpher-datum afgeleid van A, niet in Delpher
+  gecontroleerd).
+- **Personen aangevuld op teamfoto's** (A meldde de ID's): `b0066` Jos Simons, Don Burhenne en Ves Jacobs (de Simons uit 1970-71 is Jos; het
+  elftal 1970-71 in `b2104` noemt ze met hun voornaam); `b0067` Simons = Jos Simons; `b2104` Joop Hendriks = `joop-hendricks`; `b2129`
+  "Alex Nkume" = `alexander-emenike`. `koppel_teamfoto.py --alle` vond verder niets nieuws te koppelen.
+- **Verhuizing van `site/foto/` naar R2 klaargezet** (nog niet gedraaid: R2 is vanuit mijn werkomgeving niet bereikbaar en de
+  geheimen staan alleen in GitHub): `pipeline/foto_naar_r2.py` en workflow `beelden-naar-r2.yml` (zie `BEELDBANK-R2.md`). Getest met een
+  nagebootste R2 (moto) op de echte catalogus: 91 records verhuisd, 182 objecten, tweede run doet niets, `build_beelden.py` 0 fouten.
 - **Teamfoto 1980-81 (`b0074`) gespiegeld rechtgezet** (15-12-2026, melding Dave): de VI-poster benoemt "Staand v.r.n.l." en
   "Zittend v.r.n.l." (masseur Van Veggel staat helemaal rechts), het bijschrift zei "v.l.n.r."; bijschrift en 17 posities
   gecorrigeerd (bijv. Verlijsdonk staand 1e van links, Zedler zittend 1e van links). `koppel_teamfoto.py` herkent nu
@@ -1473,8 +1492,7 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   dit elftal (172866).
 - **Portretten van de oude historiesite** (14-12-2026, verzoek Dave): opgehaald en gekoppeld; op 16-12-2026 is de bron uit de
   automatisering gehaald (script, voortgangsbestand en workflow-optie weg; Dave: er komt niets meer bij).
-- 1414 beelden in `pipeline/beelden/catalogus.json`, waarvan 410 video's. Geen records meer met
-  `te_beschrijven`.
+- 2588 beelden in `pipeline/beelden/catalogus.json` (2513 gepubliceerd, 75 afgewezen, 413 video's). Geen records meer met `te_beschrijven`.
 - Beeldbank op Cloudflare R2 met een inbox, logo's per periode (`clublogos.json`) en de inventaris
   van het Gemeentearchief.
 - **Oude logo's ADO Den Haag** (11-12-2026, aangeleverd door Dave): site-assets, niet in de beeldbank.
@@ -1525,10 +1543,19 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
-- **Vragen aan Dave over de laatste 6 te beschrijven:** `b1601` (welke wedstrijd: VVV – Excelsior 2-3 op 14-11-1954 of een
-  duel van Limburgia; "doelman Kraay"), `b1833` (Bart Carlier: houden als oud-jeugdspeler of afwijzen), en wie/wanneer op de 4
-  VI-scans zonder namen (oud elftalkaartje met gestreept tenue, kaart met geel kader en VVV-schild, elftalfoto jaren vijftig
-  met handtekening, collage met namen in pen op de shirts).
+- **Dave – verhuizing `site/foto/` naar R2:** Actions → "Beelden uit site/foto naar R2" → eerst met `droog = 1`, dan met `droog = 0`, de site
+  bekijken en daarna met `verwijder = 1`. Let op: de portretten gaan dan via het r2.dev-testadres (zie hieronder, eigen domein).
+- **Dave – logo's** (87 van de 127 profclubs hebben er geen; ik kan ze vanuit hier niet ophalen en clublogo's zijn niet vrij te gebruiken, dus
+  aanleveren als svg/png): met de meeste duels eerst SC Veendam (68), Haarlem (57), FC Wageningen (30), SVV (27), SC Amersfoort (26), FC
+  Vlaardingen (24), AGOVV Apeldoorn (21), De Volewijckers (20), Elinkwijk (20), NOAD (18), Fortuna '54 (17), Blauw Wit (16), SC Enschede (15),
+  DOS (14), Velox (14). Het volledige lijstje staat in `stats.json` → `dekking.logo`. Ook het VVV-logo per periode: nu één zonder periode
+  (`b0079`, standaard) en `b1486` voor 1982-83 t/m 1985-86; ontbrekend zijn de andere periodes. Oude logo's van bestaande clubs
+  komen als `periodes` in `pipeline/clublogos.json` (nu ADO Den Haag 5, MVV Maastricht 3, Ajax 1).
+- **Southall (A/B):** het duel VVV – Southall (10-6-1946) staat nog niet in `data.json` (status `uitslag ontbreekt`). Zodra de uitslag erin
+  staat koppel ik de vijf foto's (`b0559`–`b0563`) aan `1946-06-10` en haal ik het punt uit
+  `GEMEENTEARCHIEF.md`.
+- **Teamfoto's zonder persoons-ID:** `b0567` wacht op A/B (zie *Klaar voor andere chat*). Op `b0067` blijft "reserve-doelman Teeuwen" ongekoppeld:
+  vermoedelijk Mat Teeuwen, maar er is geen selectielijst 1971-72 om dat te bevestigen.
 - **Dave:** `scans-vi-2026-12-15.zip` (de nieuwste versie, 42 MB), `scans-vi-2026-12-15-deel2.zip` (33 MB) en
   `vervang-selectiefotos-2026-12-15.zip` in `inbox/` slepen. Daarna staan 28 nieuwe VI-stukken op de site.
 - (gedaan 15-12-2026) De oude selectiefoto's 1971-72, 1983-84, 1984-85 en 1985-86 zijn uit `site/foto/` gehaald; `b0067`, `b0071`,
@@ -1544,17 +1571,12 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
     Hendriks en verzorger Jan van Beek op die foto hebben geen ID.
 - **Dave:** `delpher-2.zip` in `inbox/` van `vvv-historie-orginelen` slepen (één bestand, 108 MB) en "Beelden-inbox verwerken"
   starten. Daarna komen er ±302 krantenfoto's op de site.
-- Twee foto's uit dat pakket blijven `te_beschrijven` tot Dave beslist: een portret van Bart Carlier (januari 1962; hij staat in
-  1949 op de VVV-teamfoto `b0567` maar heeft geen persoons-ID) en de interland Jong Oranje – Jong IJsland in De Koel (1983;
-  alleen houden als stadionfoto?).
 - **19 gepubliceerde Delpher-foto's staan niet meer in het concept van 15-12** (`b1492`, `b1509`, `b1532`, `b1546`, `b1549`,
   `b1551`, `b1609`, `b1614`, `b1616`, `b1624`, `b1652`, `b1656`, `b1664`, `b1673`, `b1712`, `b1714`, `b1715`, `b1719`, `b1721`).
   Bewust weggelaten, of alleen niet meegekomen? Niets verwijderd; Dave beslist.
 - Eigen domein voor de publieke bucket: `opslag.json` wijst nog naar het r2.dev-testadres (afgeremd bij veel verkeer).
 - Teamfoto's: 114 van de 139 hebben nog geen personen (na het scanpakket 9 meer met personen), omdat het bijschrift geen namen per rij geeft. Koppelen kan pas als een
   bron (poster, boek, krant) de namen noemt.
-- Delpher-record `b1601` (`te_beschrijven`): welke wedstrijd toont de foto (kop over VVV en Limburgia,
-  november 1954)? Daarna koppelen en `status` weghalen.
 - Rechten geregeld (11-12-2026, in AFSPRAKEN en `BEELDEN.md`): Delpher-krantenfoto's (toestemming via
   Delpher) en het jubileumboek "75 jaar V.V.V. '03" (goedgekeurd door VVV '03).
 - **Hele video's die al op R2 staan:** `b0140` (8:49 min), `b1258` (2:35), `b1259` (5:56) en `b1260` (6:36)
@@ -1575,9 +1597,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **D – posities tonen:** bij een teamfoto in `site/claude/` de gekoppelde personen per rij tonen (uit `koppelingen[].positie`),
   met een link naar de persoon; nu gevuld bij 11 teamfoto's (14 na het Delpher-pakket, 23 na het scanpakket). Toon ook
   `fotograaf` naast de `bron` ("Foto: Charles Ruys jr. / Voetbal International").
-- **A/B – personen zonder ID op teamfoto's:** `b0567` (VVV – Limburgia, 2-10-1949) noemt Bèr Schreurs, Jan Sampers, Leon Deckers,
-  Bart Carlier, Sjraar Brinkman, Jan Holthuysen en Boy Joosten; `b0066`/`b0067` (1970-72) noemen A. Burhenne, S. Jacobs en een
-  J. Simons (Jos of Jan?). Zodra ze een persoons-ID hebben, koppelt `koppel_teamfoto.py --alle --schrijf` ze.
+- **A/B – personen zonder ID op teamfoto's:** alleen `b0567` (VVV – Limburgia, 2-10-1949) wacht nog: Bèr Schreurs, Jan Sampers, Leon Deckers,
+  Bart Carlier, Sjraar Brinkman, Jan Holthuysen, Boy Joosten en Tij Kimmel (verzorger) hebben geen ID of alleen een achternaam-ID. Zodra ze
+  een volledig ID hebben, koppelt `koppel_teamfoto.py --alle --schrijf` ze. (`b0066`/`b0067`: opgelost via de VI-poster, zie *Af*.)
 - **C/D – `test_claude.js`:** in deze stand 259/260; "trainer: periodes, meest gebruikt, debutanten" faalt, ook zonder de
   wijzigingen van E (commit `c573ef1`).
 - **Ontwerp (ChatGPT), `site/index.html`:** de clubbadge haalt één logo per club uit `media.json` →

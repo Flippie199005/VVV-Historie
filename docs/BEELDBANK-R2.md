@@ -127,9 +127,16 @@ geen kosten voor dataverkeer naar bezoekers) betaal je niets. Daarboven kost ops
 ongeveer $0,015 per GB per maand: 100 GB originelen is zo'n $1,35 per maand.
 
 ## Bestaande beelden
-De 193 beelden die nu in `site/foto/` en `site/logos/` staan, blijven voorlopig in de
-repository (samen ±20 MB). Ze kunnen later met één script naar R2 verhuizen; de
-koppelingen veranderen daarbij niet.
+De beelden die nog in `site/foto/` staan (91 records, ±13 MB: spelersportretten, teamfoto's, een paar documenten) verhuizen met de
+workflow "Beelden uit site/foto naar R2" (`beelden-naar-r2.yml`, script `pipeline/foto_naar_r2.py`). Het bestand uit de repository
+wordt origineel (`originelen/<id>.jpg`) en webversie (`web/<id>.jpg`); de bestaande thumb wordt `thumb/<id>.jpg`. Het record krijgt
+`opslag: r2`, `origineel`, `sha256` en `formaat`, en het oude pad komt in `aangeleverd_als`. ID's en koppelingen veranderen niet.
+Daarna zijn ze ook te draaien en uit te snijden in het beheerscherm (`beelden_draaien.py` werkt alleen met beelden op R2).
+De echte originelen staan buiten Git; er is dus niets beters om als origineel te bewaren.
+
+Volgorde: (1) workflow met `droog = 1` (toont alleen wat er zou gebeuren), (2) met `droog = 0` (uploaden, catalogus aanpassen, site
+publiceren; de bestanden in `site/foto/` blijven staan), (3) de site bekijken, (4) met `droog = 0` en `verwijder = 1`: de verhuisde
+bestanden gaan uit `site/foto/`. Logo's (`site/logos/`) blijven sitebestanden.
 
 ## OneDrive-collectie beschrijven (december 2026)
 De beelden uit Daves OneDrive zijn beschreven met `scripts/onedrive_beschrijf.py`: mapnamen geven seizoen en
