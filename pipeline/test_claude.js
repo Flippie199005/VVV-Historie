@@ -124,6 +124,11 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
     ok(/Bron/.test(txt(nw,'.tijdpad.ll'))&&(!jd.levensloop.some(e=>e.een_bron)||nw.document.querySelector('.tijdpad.ll .eenbron')),'levensloop: bronnen en één bron zichtbaar')}
    const BBj=JSON.parse(files['beelden.json']);const bk=BBj.beelden.find(b=>(b.koppelingen||[]).some(k=>k.type==='persoon'&&k.positie));
    if(bk){const kk=bk.koppelingen.find(k=>k.type==='persoon'&&k.positie);await go(nw,'#/speler/'+kk.id);ok(txt(nw,'#main').includes('Op de foto: '+kk.positie),'positie op teamfoto bij '+kk.id)}}
+  // verhaal met veel bronnen: voetnoten en een dichtgeklapte, gegroepeerde bronnenlijst
+  {const VJ=JSON.parse(files['verhalen.json']||rd('site/claude/verhalen/verhalen.json'));const vl=(VJ.verhalen||VJ).find(v=>(v.bronnen||[]).some(b=>/^\[\d+\]/.test(b)));
+   if(vl){await go(nw,'#/verhaal/'+vl.id);const d=nw.document.querySelector('details.vbron');ok(d&&!d.open,'verhaal: bronnen dichtgeklapt');
+    ok(!/\[\d+\]/.test(txt(nw,'#main').replace(txt(nw,'details.vbron'),'')),'verhaal: geen losse [n] in de tekst');
+    const s=nw.document.querySelector('[data-vb]');ok(s,'verhaal: voetnoot');if(s){s.click();ok(d.open,'verhaal: voetnoot opent de bronnen')}}}
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);

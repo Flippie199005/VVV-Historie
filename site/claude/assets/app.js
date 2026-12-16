@@ -955,10 +955,16 @@ function vLink(t,id,lab){id=String(id).trim();
   if(t==='c')return TEG(id)?`<a href="${U.club(id)}">${esc(lab||id)}</a>`:esc(lab||id);
   if(t==='st'){const s=(SS().stadions||{})[id];return s?`<a href="${U.stadion(id)}">${esc(lab||s.naam)}</a>`:esc(lab||id)}
   return esc(lab||id)}
-function vInline(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[\[(w|p|s|c|st):([^\]|]+)(?:\|([^\]]+))?\]\]/g,(a,t,id,lab)=>vLink(t,id.replace(/&#39;/g,"'").replace(/&amp;/g,'&'),lab&&lab.replace(/&#39;/g,"'").replace(/&amp;/g,'&')))}
+function vInline(s){return esc(s).replace(/\s?\[(\d{1,2})\](?!\])/g,(a,n)=>`<sup class="vnoot"><button type="button" data-vb="${n}" aria-label="Bron ${n}">${n}</button></sup>`).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[\[(w|p|s|c|st):([^\]|]+)(?:\|([^\]]+))?\]\]/g,(a,t,id,lab)=>vLink(t,id.replace(/&#39;/g,"'").replace(/&amp;/g,'&'),lab&&lab.replace(/&#39;/g,"'").replace(/&amp;/g,'&')))}
 function vBeeld(x,id){const b=BV(id),cap=x&&x.beeldbijschriften&&x.beeldbijschriften[id];return b&&cap?{...b,cap}:b}
-function vBronnen(L){if(!(L||[]).length)return '';const matched=L.map(s=>String(s).match(/^(.*?) \| (https?:\/\/[^\s]+)$/));if(!matched.some(Boolean))return `<p class="small muted">Bronnen: ${L.map(esc).join('; ')}</p>`;
-  return `<section class="sec"><h2>Bronnen</h2><ul class="small">${L.map((s,i)=>`<li>${matched[i]?`<a href="${esc(matched[i][2])}" target="_blank" rel="noopener noreferrer">${esc(matched[i][1])}</a>`:esc(s)}</li>`).join('')}</ul></section>`}
+/* bronnen bij een verhaal: "[n] Vermelding | https://…" wordt gegroepeerd per voetnoot n; de lijst staat standaard dicht */
+function vBronnen(L){if(!(L||[]).length)return '';
+  const it=L.map(s=>{s=String(s);const n=(s.match(/^\[(\d+)\]\s*/)||[])[1];s=s.replace(/^\[\d+\]\s*/,'');const m=s.match(/^(.*?) \| (https?:\/\/\S+)$/);
+    const t=m?m[1]:s;const h=m&&!/historie\.vvv-venlo\.nl/.test(m[2])?m[2]:'';return {n,html:h?`<a href="${esc(h)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`:esc(t)}});
+  if(L.length<=3&&!it.some(x=>x.n))return `<p class="small muted">Bron${L.length>1?'nen':''}: ${it.map(x=>x.html).join('; ')}</p>`;
+  const groepen=[];for(const x of it){const g=groepen.find(g=>g.n===x.n);if(g)g.l.push(x.html);else groepen.push({n:x.n,l:[x.html]})}
+  groepen.sort((a,b)=>(+a.n||0)-(+b.n||0));
+  return `<section class="sec"><details class="vbron"><summary>Bronnen bekijken</summary>${groepen.some(g=>g.n)?`<ol class="vbron-l">${groepen.map(g=>`<li id="vb-${esc(g.n||'x')}" value="${esc(g.n||'')}">${g.l.join('<span class="sep"> · </span>')}</li>`).join('')}</ol>`:`<ul class="vbron-l">${groepen[0].l.map(h=>`<li>${h}</li>`).join('')}</ul>`}</details></section>`}
 function vTekst(txt,x){return String(txt||'').split(/\n\s*\n/).map(bl=>{bl=bl.trim();if(!bl)return '';
   const yt=bl.match(/^\[\[yt:([\w-]{11})\|([^\]\n]+)\]\]$/);
   if(yt)return `<p><a href="https://www.youtube.com/watch?v=${yt[1]}" target="_blank" rel="noopener noreferrer">▶ ${esc(yt[2])} (YouTube)</a></p>`;
@@ -1079,3 +1085,7 @@ document.addEventListener('submit',e=>{const f=e.target.closest('[data-zoek]');i
     route();
   }catch(err){console.error(err);$('#main').innerHTML='<div class="wrap loading">De gegevens konden niet worden geladen. Probeer het later opnieuw.</div>'}
 })();
+
+/* voetnoot in een verhaal: bronnenlijst openen en naar de bron springen */
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-vb]');if(!b)return;const li=document.getElementById('vb-'+b.dataset.vb);if(!li)return;
+  const d=li.closest('details');if(d)d.open=true;if(li.scrollIntoView)li.scrollIntoView({behavior:'smooth',block:'center'});li.classList.add('vb-hl');setTimeout(()=>li.classList.remove('vb-hl'),1600)});
