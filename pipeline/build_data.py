@@ -956,10 +956,14 @@ if os.path.exists('personen_extra.json'):
     _onb = [k for k in _PX if k not in _byid]
     assert not _onb, f'personen_extra.json: onbekende persoons-ID {_onb}'
     for _k, _v in _PX.items():
-        assert len(_v.get('bronnen', [])) >= 2, f'personen_extra.json: {_k} heeft minder dan twee bronnen'
+        # minstens twee bronnen; een_bron: true = bewust op één (primaire) bron, bijv. een bidprentje (zie DATAMODEL)
+        assert len(_v.get('bronnen', [])) >= (1 if _v.get('een_bron') else 2), f'personen_extra.json: {_k} heeft te weinig bronnen'
         for _f in ('fn', 'gp', 'dp', 'l'):
             if _v.get(_f) and not _byid[_k].get(_f): _byid[_k][_f] = _v[_f]
+        if _v.get('dd') and not _byid[_k].get('dd'):   # overlijdensdatum alleen aanvullen, nooit overschrijven
+            _byid[_k]['dd'] = _v['dd']; _byid[_k]['ds'] = _v.get('ds', _v['bronnen'][0]['naam'])
         _byid[_k]['pbron'] = [b['naam'] for b in _v['bronnen']]
+        if _v.get('een_bron'): _byid[_k]['pbron_een'] = 1
     print('personen_extra:', len(_PX))
 with open(_REG, 'w', encoding='utf-8') as _f:
     _f.write('# id\tnaam  (alleen aanvullen, nooit een bestaande id wijzigen of hergebruiken)\n')

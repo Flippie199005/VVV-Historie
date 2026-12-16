@@ -83,3 +83,33 @@ Om deze duels op te nemen is nog een tweede bron nodig (Delpher).
 ## Kranten
 De lokale kranten tot 1940 staan in Delpher. Het *Dagblad voor Noord-Limburg* (1945–1995) is er alleen op
 microfiche, in de studiezaal (op afspraak, di–do).
+
+
+## Bidprentjes (e-depot) – persoonsgegevens (16-12-2026)
+
+Het Gemeentearchief Venlo heeft een doorzoekbare collectie bidprentjes (website.venlo.nl, formulier *bidprent*). Per
+prentje staan gestructureerd: voornamen, achternaam, partner, geboorte- en overlijdensdatum met plaats. Werkwijze
+(alleen via de browser; de shell kan de site niet bereiken):
+
+- **Bekende sterfdatum:** zoek in het tekstveld op `achternaam_JJJJMMDD*` (de bestandsnaam is `Achternaam_overlijdensdatum_nr.pdf`);
+  met `OR` kunnen tientallen personen in één zoekopdracht. Geen voorloop-`*` gebruiken (dan komt alles terug).
+- **Alleen geboortedatum bekend:** velden *Familienaam overledene* + *Geboortedatum van/tot* (dezelfde dag).
+- **Tekst "VVV"** in het zoekveld vindt prentjes waarin VVV genoemd wordt (43 op 16-12-2026; ook VVV'03 en de VVV van toerisme).
+- Gegevens gaan naar `pipeline/personen_extra.json` (spelers; `een_bron: true`, bron "Gemeentearchief Venlo, bidprentje")
+  of `pipeline/club.txt` (clubmensen). Een sterfdatum wordt alleen aangevuld als die ontbrak, nooit overschreven.
+
+Verwerkt op 16-12-2026: plaatsen bij 22 overleden spelers/clubmensen, 9 nieuwe sterfdatums (Faessen, P. Driessen,
+H. Schreurs, J. Hovens, P. van Rhee, M. Kessels, H. Swinkels, H. Wolters) en 2 nieuwe geboortedatums (Theo Janssen,
+Huub van Aken).
+
+Open punten:
+- **Willy Heger:** archief geeft geboren 26-08-**1920** te Blerick, onze data 26-08-**1928** (zelfde sterfdatum 21-06-2004). Op het prentje zelf nakijken.
+- Prentjes zonder plaatsen in de metadata (plaats staat mogelijk wel op het prentje): Jan Klaassens, Wim Wijnands, Leo Brueren, Bert Riether,
+  Jeu Sprengers, Johnny (John) Taihuttu, Pierre Faessen, Jacques Hovens, Martien Kessels, Theo Janssen.
+- Niet gevonden (geen prentje op die sterfdatum): o.a. Coy Koopal, Jeu Sijbers, Ton van den Hurk en de meeste spelers van buiten de regio.
+- Nog niet nagelopen: spelers/clubmensen geboren 1945-1949 zonder sterfdatum, en mensen zonder geboorte- én sterfdatum
+  (vooral amateurs met alleen een achternaam: zonder datum is een match niet zeker).
+- Prentjes met "VVV" in de tekst die (nog) niet aan iemand gekoppeld zijn, mogelijk VVV-mensen: Twan Hendrix † 1996-10-05
+  (clubmens "Twan Hendrix (I)"?), Rob Holthuysen † 2010-10-11 (speler "Holthuysen" 1937?), Wiel Gaal † 1985-12-20
+  (speler "Gaal"?), Jac Driessen † 1986-09-20, Jo Grothauzen, Wiel Punt, Bèr van Deuzen, Joep van Rijt, Leo van den Berg,
+  Sjeng Backus, Karel Gelden, Huub Hermans, Ben Pelzer, Frans Wientjens. Tekst van het prentje lezen voor koppelen.

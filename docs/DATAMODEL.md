@@ -71,6 +71,7 @@ Algemene afspraken
 | `du` | `1` | overlijdensdatum onzeker |
 | `fn`, `gp`, `dp`, `l` | `"Jos"`, `"Nigeria"` | volledige naam, geboorte- en overlijdensplaats, land (uit `pipeline/personen_extra.json`, o.a. via het beheerscherm; ook bij `staff` als die het veld nog niet had) |
 | `pbron` | `["Wikipedia", "Transfermarkt"]` | bronnen van die aanvullende persoonsgegevens |
+| `pbron_een` | `1` | die aanvullende persoonsgegevens rusten bewust op één primaire bron (bijv. een bidprentje van het Gemeentearchief Venlo); `personen_extra.json` kan dan ook een ontbrekende overlijdensdatum `dd` aanvullen (`ds` = die bron) |
 
 ## Wedstrijd (`matches[id]`)
 
