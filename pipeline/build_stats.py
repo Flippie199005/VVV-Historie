@@ -666,18 +666,22 @@ def main():
             ev2(sz, 'prijs', f"Kampioen van de {comp} ({sz})", 'A', bron=['voetbalarchieven.nl'])
         vorige = k or vorige
 
-    # stadions (pipeline/stadions.json)
+    # stadions (pipeline/stadions.json): alleen wat bij de VVV-geschiedenis hoort. Een VVV-stadion (thuisstadions["VVV-Venlo"], of een
+    # stadion waar VVV op de datum van de opening/sluiting speelde) krijgt een tijdlijnmoment; openings- en sluitdatums van andere
+    # stadions staan dan in het register (geopend/gesloten) zonder dat ze de tijdlijn van VVV vullen. Naamswissels: alleen VVV-stadions.
+    vvv_st = {r['st'] for r in ST.thuis.get('VVV-Venlo', [])}
     for sid, s_ in ST.reg.items():
         if s_.get('uit_wedstrijddata'): continue
         tp = lambda dd: 'A' if dd[:4] < '1954' else 'B'
-        if s_.get('geopend'):
-            ev2(s_['geopend'], 'stadion', f"Eerste wedstrijd in {s_['naam']} ({s_['plaats']})", tp(s_['geopend']),
-                w=wid_op(s_['geopend']), bron=s_.get('bronnen'), stadion=sid)
-        if s_.get('gesloten'):
-            ev2(s_['gesloten'], 'stadion', f"Laatste wedstrijd in {s_['naam']} ({s_['plaats']})", tp(s_['gesloten']),
-                w=wid_op(s_['gesloten']), bron=s_.get('bronnen'), stadion=sid)
-        for n in s_.get('namen', []):
-            ev2(n['van'], 'stadion', f"{s_['naam']} heet voortaan {n['naam']}", tp(n['van']), bron=s_.get('bronnen'), stadion=sid)
+        for veld, tekst in (('geopend', 'Eerste wedstrijd in'), ('gesloten', 'Laatste wedstrijd in')):
+            dd = s_.get(veld)
+            if not dd: continue
+            w_ = wid_op(dd)
+            if sid in vvv_st or w_:
+                ev2(dd, 'stadion', f"{tekst} {s_['naam']} ({s_['plaats']})", tp(dd), w=w_, bron=s_.get('bronnen'), stadion=sid)
+        if sid in vvv_st:
+            for n in s_.get('namen', []):
+                ev2(n['van'], 'stadion', f"{s_['naam']} heet voortaan {n['naam']}", tp(n['van']), bron=s_.get('bronnen'), stadion=sid)
 
     # trainers: begin van elke periode (aaneengesloten reeks officiële duels onder dezelfde trainer)
     staff_id = {x['n']: x['id'] for x in d.get('staff', []) if x.get('f') == 'T'}

@@ -336,10 +336,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
-- **C – tijdlijn en stadions:** `build_stats.py` maakt van `geopend`/`gesloten` van elk stadion in `stadions.json` een
-  tijdlijnmoment ("Eerste wedstrijd in …"), ook bij stadions van tegenstanders. Daarom staan die datums bij tegenstanders nu in
-  de `notitie`. Voorstel: alleen VVV-stadions (`thuisstadions["VVV-Venlo"]`) of stadions met een VVV-duel op die datum in de
-  tijdlijn; dan kunnen de velden terug.
+
 - **E – VI-posters:** "Alex Nkume" = `alexander-emenike`, "Joop Hendriks" (1970-71) = `joop-hendricks`; kan gekoppeld worden.
   De andere namen op de posters hebben geen officieel duel en blijven in het bijschrift. Foto `b1631` hoort bij 1956-01-29 (klopt).
 - ✅ (site/claude, 16-12-2026) **D en ontwerp – levensloop tonen:** `levensloop` bij een persoon (zie DATAMODEL, *Spelers/Clubmens*) als tijdlijn op de profielpagina;
@@ -1240,6 +1237,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   ESPN voorlopig, beide waarden in de `samenvatting`, `waarnemingen` in het item (ook in fase 2 met Wikipedia, ook als er verder niets aan te vullen valt).
   Getest: `pipeline/test_bronnen.py` (21 controles, in `scripts/tests.sh`) en een proef met testitems (2 bronnen verbeteren een minuut, één tegen één
   laat de bestaande waarde staan, Daves toeschouwersaantal blijft staan); `data.json` bleef identiek.
+- **Tijdlijn en stadions (16-12-2026, punt van A):** `build_stats.py` zet alleen voor VVV-stadions (`thuisstadions["VVV-Venlo"]`) of een stadion met een VVV-duel op de datum
+  een moment in de tijdlijn ("Eerste/Laatste wedstrijd in …"); naamswissels alleen bij VVV-stadions. A kan `geopend`/`gesloten` van stadions van tegenstanders dus weer als
+  veld zetten in `stadions.json` (nu staan ze in de `notitie`). `stats.json` bleef identiek; getest met tijdelijke datums.
 - **Opruiming (14-12-2026):** losse analyse- en oude testscripts uit `pipeline/` weg, `base_v1.xlsx` niet meer in git.
 - **Tests (15-12-2026):** `test_claude.js` 260/260. Vaste aantallen in de test volgen de data: de aantallen voor "LVB wisselbeker" en
   Gijs Nass (datagroei van chat B) en de debutanten van Rob Baan (nu uit `stats.json` gelezen) zijn bijgewerkt.
