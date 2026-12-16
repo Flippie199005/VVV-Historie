@@ -336,6 +336,22 @@
    ],
    "een_bron": true,
    "notitie": "Bidprentje Gemeentearchief Venlo (VAN RHEE_19891116_126667.pdf): PIERRE VAN RHEE, geboren 1923-11-10 te Tegelen, overleden 1989-11-16 te Venlo. Gevonden op achternaam en geboortedatum; overlijdensdatum alleen uit het bidprentje."
+  },
+  "grothausen": {
+   "naam": "Jo Grothauzen",
+   "b": "1919-03-27",
+   "gp": "Venlo",
+   "dd": "1996-03-20",
+   "dp": "Venlo",
+   "ds": "Gemeentearchief Venlo (bidprentje)",
+   "bronnen": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje",
+     "bestand": "Grothauzen_19960320_110409.pdf"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Gekoppeld op besluit Dave (16-12-2026): de krant schrijft 'Grothausen' / 'J. Grothausen' (1940-41); het bidprentje (Gemeentearchief Venlo, Grothauzen_19960320_110409.pdf) van Jo Grothauzen, geboren 27-03-1919 te Venlo en overleden 20-03-1996 te Venlo, zegt dat hij 'vroeger actief gevoetbald bij V.V.V.' had en voorzitter was van Ald V.V.V. Op de site als Jo Grothauzen, de spelling van het prentje."
   }
  }
 }

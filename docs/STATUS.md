@@ -561,6 +561,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   aangevuld (spelers in `personen_extra.json` met `een_bron: true`, clubmensen in `club.txt`). `build_data.py`: `personen_extra`
   accepteert nu `een_bron` en vult een ontbrekende `dd` aan (nieuw veld `pbron_een`). Werkwijze en open punten: `docs/GEMEENTEARCHIEF.md`.
 
+- Grothausen = Jo Grothauzen (besluit Dave 16-12-2026, bidprentje: * Venlo 27-03-1919, † Venlo 20-03-1996, 'vroeger actief gevoetbald bij
+  V.V.V.'); weergavenaam via `personen_extra.json`, dat nu ook een ontbrekende geboortedatum `b` aanvult. Willy Heger: prentje bevestigt 1928.
 - Blok 1938-1944 (13-12-2026), via Delpher:
   - 113 competitieduels ingevoerd, alleen uitslag en bron(nen) (krant + datum + Delpher-sleutel):
     1938-39 (2e klasse B, 18: 13-2-3, 65-25), 1939-40 (Afdeling D, 18: 16-1-1, 76-25),

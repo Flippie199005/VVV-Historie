@@ -960,6 +960,8 @@ if os.path.exists('personen_extra.json'):
         assert len(_v.get('bronnen', [])) >= (1 if _v.get('een_bron') else 2), f'personen_extra.json: {_k} heeft te weinig bronnen'
         for _f in ('fn', 'gp', 'dp', 'l'):
             if _v.get(_f) and not _byid[_k].get(_f): _byid[_k][_f] = _v[_f]
+        if _v.get('b') and not _byid[_k].get('b'):     # geboortedatum alleen aanvullen, nooit overschrijven
+            _byid[_k]['b'] = _v['b']
         if _v.get('dd') and not _byid[_k].get('dd'):   # overlijdensdatum alleen aanvullen, nooit overschrijven
             _byid[_k]['dd'] = _v['dd']; _byid[_k]['ds'] = _v.get('ds', _v['bronnen'][0]['naam'])
         _byid[_k]['pbron'] = [b['naam'] for b in _v['bronnen']]
