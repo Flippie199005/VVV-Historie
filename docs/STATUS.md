@@ -351,8 +351,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     minuut. VVV–Rheden 27-3-1938: Nass in de basis, `invallers` Sef Heger voor Gijs Nass (47', bij benadering); makers 2-2 Holthuysen
     en 3-2 Jans (strafschop). Picus–VVV 5-12-1937: Nass **niet** in de opstelling; beide lezingen in de notitie (Eindhovensch Dagblad:
     "Nas" verving J. Heger; NVC: Jan Hofstede), ED als bron toegevoegd. Uit hetzelfde NVC-verslag ook Van Oyen (invaller-linkshalf voor
-    Schreurs) in `spelers`. VVV–UVV 25-4-1937: Nass niet in de opstelling; de albumfoto, de aangekondigde opstelling (NVC 24-4, als
-    bron toegevoegd) en het verslag staan in de notitie.
+    Schreurs) in `spelers`. VVV–UVV 25-4-1937: Nass niet in de opstelling; de aangekondigde opstelling (NVC 24-4, als bron toegevoegd)
+    en het verslag staan in de notitie. (16-12-2026: de eerder genoemde "albumfoto" is uit de notitie gehaald; de bron
+    daarvan is niet terug te vinden en de club heeft zo'n album niet.)
   - **Zes nieuwe duels:** VVV–Sittard 21-8-1938 (oefenduel De Kraal, alleen aangekondigde opstelling, "Heger" in `genoemd`; status
     `uitslag ontbreekt`); Sittard–VVV 3-0 11-9-1938 (LVB-wisselschild, `soort: "toernooi"`, alleen de uitslag); **MGS-toernooi**
     (tweede lustrum MGS): VVV–Willem I 6-0 7-5-1939 (eerste ronde, op het MGS-terrein aan de Casinoweg, scheidsrechter Polak, volledige
@@ -690,6 +691,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Besluit Dave 16-12-2026: alleen aangekondigd telt voorlopig als gespeeld** (vastgelegd in AFSPRAKEN). Gijs Nass toegevoegd aan
     `spelers` bij 19 amateurduels (14 officieel, waaronder ESV 19-2-1939 'VVV stelde zich volledig op', en 5 oefen/toernooi 1940) en
     aan 7 oefenduels 1957-59 in `kranten_oefen_1955_59.json`. Nass t/m 8-11-1959 nu 564 duels; amateur 295 officieel, totaal 560.
+  - **Ontbrekende oefenduels gezocht (16-12-2026)**: Delpher per seizoen 1940-41 t/m 1955-56 (VVV + Venlo + vriendschappelijk/toernooi/
+    ten bate e.d.). Zeven nieuwe duels: VVV–Helmondia 0-2 (14-9-1941, Verheggen-trofee, Blerick), MVV–VVV 6-1 (29-4-1945, ten bate van
+    Venlo), Helmond–VVV 6-3 (30-9-1945, om een beker), VVV–Sportclub Emma 1-3 (15-5-1949), RFC Roermond–VVV 0-0 (za 26-8-1950),
+    Hereford United–VVV 5-1 (14-5-1951, Festival of Britain; Nass speelde) en Stormvogels–VVV 4-1 (16-8-1953, Zilveren Bal). Alleen bij
+    Hereford is Nass bevestigd; bij de andere zes is de opstelling onbekend. Jeugdtoernooien (1942, 1946, 1948, 1951, 1952) niet
+    ingevoerd. Voor 1954-56 geen ontbrekende oefenduels gevonden. Nass t/m 8-11-1959: 565.
+  - VVV–UVV 25-4-1937: de 'foto uit het album van Gijs Nass' is uit de notitie gehaald (bron niet terug te vinden; Dave: zo'n album
+    is er niet bij de club).
   - **Open:** Kolping–VVV 31-10-1943: NVC 0-6, database 0-5 (niet aangepast). Datum bij benadering: Merthyr Tydfil 1951, ADO 1952,
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
