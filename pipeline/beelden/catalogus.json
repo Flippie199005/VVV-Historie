@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 2671,
+ "_hoogste_id_ooit": 2672,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -78284,18 +78284,34 @@
   },
   {
    "id": "b2671",
-   "status": "wacht_op_rechten",
    "bestand": "foto/maarten-van-grootel.jpg",
    "thumb": "foto/maarten-van-grootel_t.jpg",
    "soort": "wedstrijdfoto",
-   "bijschrift": "Maarten van Grootel",
-   "bron": "onbekend",
-   "toestemming": "nog niet geregeld",
+   "bijschrift": "Maarten van Grootel · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
    "toegevoegd": "2026-12-16",
    "koppelingen": [
     {
      "type": "persoon",
      "id": "maarten-van-grootel",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b2672",
+   "bestand": "foto/thomas-reinders.jpg",
+   "thumb": "foto/thomas-reinders_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Thomas Reinders · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-16",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "thomas-reinders",
      "hoofd": true
     }
    ]
