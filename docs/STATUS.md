@@ -1160,6 +1160,22 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Sponsors:** voorlopig niet registreren (besluit Dave 14-12-2026); `seizoensinfo` blijft "gepland" in DATAMODEL.
 
 **Openstaand**
+- **Verzoek van Dave (16-12-2026): automatische invoer niet laten winnen van twee bronnen.** Aanleiding: Almere City – VVV
+  (11-12-2026) kwam via de wachtrij binnen (w0012, ESPN + clubverslag). Bij het verschil in doelpuntminuten koos die invoer de clubsite
+  (40', 81', 88'). Daarna gaven Transfermarkt, Wikipedia, ESPN en voetbal.com 38', 80' (en 87'), maar omdat beheerinvoer wint, kon de
+  regel van 15-12-2026 (twee bronnen anders → site volgt die) niet werken; het verschil bleef alleen in CONTROLE.md staan. Met de hand
+  rechtgezet via w0017. Besluit Dave (staat nu ook in AFSPRAKEN.md): "beheer wint" alleen voor Daves eigen invoer. Graag:
+  1. **Onderscheid op herkomst** in `verwerk_wachtrij.py` / `beheer_laag.py`: items met `door: "Dave"` (beheer.html) en items die een
+     chat invoert op een uitdrukkelijk besluit van Dave blijven winnen. Items met `door: "automatisch"` (en een chat die zelf tussen
+     bronnen kiest) komen in een eigen laag die **onder** de twee-bronnenregel valt. Bedenk een vast kenmerk voor "besluit van Dave"
+     (bijv. `besluit_dave: true` of een vaste `door`-waarde), zodat het niet van vrije tekst afhangt.
+  2. **Twee-bronnenregel automatisch toepassen** voor doelpuntminuten en toeschouwers: geven twee onafhankelijke bronnen in
+     `wedstrijd_bronnen.json` dezelfde andere waarde dan de site (en rust de sitewaarde niet op Daves eigen invoer), dan neemt de bouw
+     die waarde over en zet hij de beoordeling bij de afwijkende bron, zonder dat een datachat `match_fix.json` hoeft aan te passen.
+  3. **`wedstrijd_invoeren.py`**: bij een verschil tussen ESPN en het clubverslag niet vast voor één bron kiezen; beide in de
+     `samenvatting` noemen en de keuze aan stap 2 laten zodra Transfermarkt/Wikipedia/voetbal.com er zijn.
+  4. `overschreven.json` alleen voor Daves eigen invoer laten tellen; bestaande items nalopen (nu alleen w0012 en w0017 voor Almere).
+  5. `UPDATE.md`, `DATAMODEL.md` (als er een veld bijkomt) en een test (bijv. in `test_club.py` of een nieuwe test zonder netwerk) bijwerken.
 - **Eerste echte run met het clubverslag** (`club()` / `club_parse()`): getest op nagemaakte verslagen, niet op de live pagina
   (vvv-venlo.nl is vanuit de werkruimte van Claude niet bereikbaar). Controleer na het eerstvolgende duel (19-12-2026) in de uitvoer van
   de workflow of het verslag is gevonden; zo niet, dan wacht de invoer op Wikipedia en staat de reden in de log ("clubverslag"). Kritieke

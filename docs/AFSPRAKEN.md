@@ -278,6 +278,11 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
   datachat een bron die afwijkt van Daves invoer, dan overschrijft hij die niet, maar meldt hij het
   verschil in STATUS.md; Dave beslist. Welke invoer van Dave afwijkt van de andere bronnen, staat in
   `pipeline/beheer/overschreven.json` (gegenereerd).
+  **Aanscherping (besluit Dave 16-12-2026):** "beheer wint" geldt alleen voor wat Dave zelf invoert (`door: "Dave"`,
+  via `beheer.html`) en voor items die een chat invoert op een uitdrukkelijk besluit van Dave over die waarde.
+  Automatische invoer (`door: "automatisch"`, `wedstrijd_invoeren.py`) en items waarbij een chat zelf tussen bronnen
+  kiest, zijn gewone brondata: daarvoor geldt de regel voor toeschouwers en doelpuntminuten hierboven (twee bronnen
+  anders → de site volgt die twee). Uitvoering: chat C (zie STATUS.md, C → Openstaand).
 - Elke chat wijzigt alleen zijn eigen terrein. Heeft hij iets nodig van een ander terrein, dan
   meldt hij dat onder "Klaar voor andere chat" in [`STATUS.md`](STATUS.md). Voor verzoeken van het
   ontwerp aan de data blijft [`VERZOEKEN.md`](VERZOEKEN.md) bestaan.
