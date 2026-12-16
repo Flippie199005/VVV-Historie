@@ -21,8 +21,8 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Overlijdensdatum verschilt per bron | 6 |
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
-| Scoreverloop onvolledig of tegenstrijdig | 0 |
-| Doelpunten in de opstelling kloppen niet met de uitslag | 29 |
+| Scoreverloop onvolledig of tegenstrijdig | 69 |
+| Doelpunten in de opstelling kloppen niet met de uitslag | 139 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 6 |
 | Speelminuten onbekend (sterretje bij de minuten) | 522 |
@@ -66,13 +66,81 @@ De ruststand komt uit een bron; het scoreverloop zegt iets anders.
 
 - 1976-09-26 VVV - Sparta Rotterdam 1-2: ruststand 1-1, volgens het scoreverloop 0-1
 
-## Scoreverloop onvolledig of tegenstrijdig (0)
+## Scoreverloop onvolledig of tegenstrijdig (69)
 
 Officiële duels. Bij deze duels kan geen ruststand berekend worden.
 
-Niets gevonden.
+- 1939-10-29 TOP - VVV 2-4: 1 doelpunten in het scoreverloop, uitslag telt 6
+- 1939-11-12 Picus - VVV 1-2: 1 doelpunten in het scoreverloop, uitslag telt 3
+- 1940-03-17 VVV - Tegelen 6-1: 1 doelpunten in het scoreverloop, uitslag telt 7
+- 1940-03-31 VVV - WSC 3-1: 2 doelpunten in het scoreverloop, uitslag telt 4
+- 1940-04-14 WSC - VVV 0-5: 1 doelpunten in het scoreverloop, uitslag telt 5
+- 1940-05-05 VVV - Helmondia 5-1: 2 doelpunten in het scoreverloop, uitslag telt 6
+- 1940-09-22 Wilhelmina'08 - VVV 2-4: 1 doelpunten in het scoreverloop, uitslag telt 6
+- 1941-02-16 VVV - Willem I 2-0: 1 doelpunten in het scoreverloop, uitslag telt 2
+- 1941-02-23 MVV 2 - VVV 2-6: 1 doelpunten in het scoreverloop, uitslag telt 8
+- 1941-04-27 Venlosche Boys - VVV 1-2: 1 doelpunten in het scoreverloop, uitslag telt 3
+- 1941-05-11 Maurits - VVV 7-3: 3 doelpunten in het scoreverloop, uitslag telt 10
+- 1941-05-18 Standaard - VVV 8-3: 1 doelpunten in het scoreverloop, uitslag telt 11
+- 1941-10-05 VVV - Nevelo 3-0: 1 doelpunten in het scoreverloop, uitslag telt 3
+- 1941-10-12 Tegelen - VVV 0-6: 1 doelpunten in het scoreverloop, uitslag telt 6
+- 1941-10-19 VVV - Brabantia 3-2: 1 doelpunten in het scoreverloop, uitslag telt 5
+- 1941-10-26 Weert'08 - VVV 2-4: 1 doelpunten in het scoreverloop, uitslag telt 6
+- 1941-12-21 VVV - Helmondia 2-2: 1 doelpunten in het scoreverloop, uitslag telt 4
+- 1941-12-28 Kolping SDW - VVV 1-4: 2 doelpunten in het scoreverloop, uitslag telt 5
+- 1942-01-04 VIOST - VVV 2-7: 1 doelpunten in het scoreverloop, uitslag telt 9
+- 1942-04-19 VVV - Weert'08 6-2: 3 doelpunten in het scoreverloop, uitslag telt 8
+- 1942-06-07 Bleijerheide - VVV 2-2: 1 doelpunten in het scoreverloop, uitslag telt 4
+- 1942-09-06 VVV - Kolping SDW 3-1: 2 doelpunten in het scoreverloop, uitslag telt 4
+- 1942-10-04 VVV - Nevelo 8-0: 2 doelpunten in het scoreverloop, uitslag telt 8
+- 1942-11-29 Kolping SDW - VVV 0-5: 1 doelpunten in het scoreverloop, uitslag telt 5
+- 1942-12-13 VVV - SVB 1-2: 1 doelpunten in het scoreverloop, uitslag telt 3
+- 1943-01-24 VVV - Helmondia 4-1: 1 doelpunten in het scoreverloop, uitslag telt 5
+- 1943-01-31 Brabantia - VVV 0-6: 2 doelpunten in het scoreverloop, uitslag telt 6
+- 1943-02-14 VVV - Tivoli 6-0: 2 doelpunten in het scoreverloop, uitslag telt 6
+- 1943-02-21 VIOST - VVV 0-5: 2 doelpunten in het scoreverloop, uitslag telt 5
+- 1943-03-07 Roermond - VVV 2-2: 1 doelpunten in het scoreverloop, uitslag telt 4
+- 1943-04-04 SVB - VVV 2-3: 2 doelpunten in het scoreverloop, uitslag telt 5
+- 1943-05-16 VVV - Sevenum 5-0: 2 doelpunten in het scoreverloop, uitslag telt 5
+- 1943-05-23 Weert'08 - VVV 0-2: 1 doelpunten in het scoreverloop, uitslag telt 2
+- 1943-09-12 Helmondia - VVV 1-1: 1 doelpunten in het scoreverloop, uitslag telt 2
+- 1943-09-19 VVV - VIOST 3-1: 1 doelpunten in het scoreverloop, uitslag telt 4
+- 1943-09-26 Nevelo - VVV 1-4: 1 doelpunten in het scoreverloop, uitslag telt 5
+- 1943-10-17 VVV - Tivoli 3-0: 1 doelpunten in het scoreverloop, uitslag telt 3
+- 1943-10-24 SVB - VVV 2-6: 1 doelpunten in het scoreverloop, uitslag telt 8
+- 1943-10-31 Kolping SDW - VVV 0-5: 1 doelpunten in het scoreverloop, uitslag telt 5
+- 1943-11-28 VVV - Helmondia 5-3: 2 doelpunten in het scoreverloop, uitslag telt 8
+- 1943-12-05 Helmond - VVV 1-1: 1 doelpunten in het scoreverloop, uitslag telt 2
+- 1943-12-12 VVV - SVB 5-2: 2 doelpunten in het scoreverloop, uitslag telt 7
+- 1944-01-09 VVV - Nevelo 10-0: 1 doelpunten in het scoreverloop, uitslag telt 10
+- 1944-02-06 VVV - Brabantia 3-0: 1 doelpunten in het scoreverloop, uitslag telt 3
+- 1944-03-12 De Valk - VVV 2-4: 1 doelpunten in het scoreverloop, uitslag telt 6
+- 1944-03-19 VVV - De Valk 3-1: 1 doelpunten in het scoreverloop, uitslag telt 4
+- 1944-03-26 Sittardsche Boys - VVV 1-4: 2 doelpunten in het scoreverloop, uitslag telt 5
+- 1944-04-02 VVV - TSC 4-1: 2 doelpunten in het scoreverloop, uitslag telt 5
+- 1944-04-23 VVV - Goes 2-0: 1 doelpunten in het scoreverloop, uitslag telt 2
+- 1944-05-14 VVV - Limburgia 1-1: 1 doelpunten in het scoreverloop, uitslag telt 2
+- 1944-05-21 TSC - VVV 2-5: 1 doelpunten in het scoreverloop, uitslag telt 7
+- 1946-03-17 Limburgia - VVV 7-4: 1 doelpunten in het scoreverloop, uitslag telt 11
+- 1946-09-29 Baronie-DNL - VVV 0-4: 2 doelpunten in het scoreverloop, uitslag telt 4
+- 1946-10-13 VVV - Helmondia 4-1: 2 doelpunten in het scoreverloop, uitslag telt 5
+- 1947-04-20 Helmondia - VVV 1-1: 1 doelpunten in het scoreverloop, uitslag telt 2
+- 1947-05-11 VVV - Helmond 3-3: 1 doelpunten in het scoreverloop, uitslag telt 6
+- 1947-09-14 NAC Breda - VVV 4-2: 1 doelpunten in het scoreverloop, uitslag telt 6
+- 1947-10-05 Vlissingen - VVV 1-7: 2 doelpunten in het scoreverloop, uitslag telt 8
+- 1947-10-19 PSV - VVV 2-1: 1 doelpunten in het scoreverloop, uitslag telt 3
+- 1947-11-23 VVV - Bleijerheide 3-0: 1 doelpunten in het scoreverloop, uitslag telt 3
+- 1947-12-07 MVV Maastricht - VVV 4-2: 1 doelpunten in het scoreverloop, uitslag telt 6
+- 1947-12-21 Bleijerheide - VVV 5-4: 1 doelpunten in het scoreverloop, uitslag telt 9
+- 1948-01-04 Helmondia - VVV 1-3: 1 doelpunten in het scoreverloop, uitslag telt 4
+- 1948-01-18 NOAD - VVV 2-1: 1 doelpunten in het scoreverloop, uitslag telt 3
+- 1948-01-25 VVV - Vlissingen 1-2: 1 doelpunten in het scoreverloop, uitslag telt 3
+- 1948-02-15 VVV - MVV Maastricht 2-1: 1 doelpunten in het scoreverloop, uitslag telt 3
+- 1948-05-02 VVV - Velocitas 2-1: 1 doelpunten in het scoreverloop, uitslag telt 3
+- 1948-11-28 VVV - NAC Breda 1-3: 1 doelpunten in het scoreverloop, uitslag telt 4
+- 1949-05-08 Hoensbroek - VVV 5-2: 1 doelpunten in het scoreverloop, uitslag telt 7
 
-## Doelpunten in de opstelling kloppen niet met de uitslag (29)
+## Doelpunten in de opstelling kloppen niet met de uitslag (139)
 
 Officiële duels met compleet scoreverloop.
 
@@ -98,10 +166,120 @@ Officiële duels met compleet scoreverloop.
 - 1938-11-13 VVV - Helmondia 2-1: spelers samen 1 doelpunten, VVV scoorde 2
 - 1938-11-27 ESV - VVV 0-4: spelers samen 3 doelpunten, VVV scoorde 4
 - 1938-12-11 VVV - Tegelen 5-0: spelers samen 4 doelpunten, VVV scoorde 5
-- 1948-09-19 Juliana - VVV 1-2: spelers samen 1 doelpunten, VVV scoorde 2
+- 1945-11-25 VVV - Emma (Treebeek) 1-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1945-12-23 VVV - Juliana 4-1: spelers samen 1 doelpunten, VVV scoorde 4
+- 1945-12-30 VVV - Limburgia 1-3: spelers samen 0 doelpunten, VVV scoorde 1
+- 1946-01-13 Maurits - VVV 0-3: spelers samen 2 doelpunten, VVV scoorde 3
+- 1946-02-10 PSV - VVV 2-4: spelers samen 2 doelpunten, VVV scoorde 4
+- 1946-03-10 VVV - De Spechten 1-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1946-03-31 VVV - MVV Maastricht 3-3: spelers samen 1 doelpunten, VVV scoorde 3
+- 1946-04-22 VVV - Maurits 4-2: spelers samen 3 doelpunten, VVV scoorde 4
+- 1946-05-05 Emma (Treebeek) - VVV 1-4: spelers samen 0 doelpunten, VVV scoorde 4
+- 1946-05-19 VVV - Bleijerheide 3-2: spelers samen 1 doelpunten, VVV scoorde 3
+- 1948-09-12 VVV - Brabantia 5-0: spelers samen 1 doelpunten, VVV scoorde 5
+- 1948-09-26 VVV - Helmond 3-0: spelers samen 0 doelpunten, VVV scoorde 3
+- 1948-10-03 TSC - VVV 1-1: spelers samen 0 doelpunten, VVV scoorde 1
 - 1948-11-14 VVV - De Spechten 3-0: spelers samen 1 doelpunten, VVV scoorde 3
 - 1948-12-12 VVV - Juliana 2-0: spelers samen 0 doelpunten, VVV scoorde 2 (waarvan 1 eigen doelpunt tegenstander)
-- 1949-03-06 De Spechten - VVV 1-4: spelers samen 1 doelpunten, VVV scoorde 4
+- 1949-01-16 Helmond - VVV 1-3: spelers samen 0 doelpunten, VVV scoorde 3
+- 1949-01-30 NAC Breda - VVV 1-2: spelers samen 1 doelpunten, VVV scoorde 2
+- 1949-03-06 De Spechten - VVV 1-4: spelers samen 2 doelpunten, VVV scoorde 4
+- 1949-03-20 Limburgia - VVV 1-2: spelers samen 1 doelpunten, VVV scoorde 2
+- 1949-03-27 Brabantia - VVV 1-4: spelers samen 2 doelpunten, VVV scoorde 4
+- 1949-09-11 VVV - RBC Roosendaal 2-1: spelers samen 0 doelpunten, VVV scoorde 2
+- 1949-09-18 Kerkrade - VVV 4-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1949-09-25 VVV - Brabantia 4-2: spelers samen 2 doelpunten, VVV scoorde 4
+- 1949-10-02 VVV - Limburgia 1-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1949-10-30 Helmondia - VVV 2-3: spelers samen 1 doelpunten, VVV scoorde 3
+- 1949-11-13 NOAD - VVV 0-3: spelers samen 0 doelpunten, VVV scoorde 3 (waarvan 1 eigen doelpunt tegenstander)
+- 1949-11-27 VVV - Sittardsche Boys 3-3: spelers samen 0 doelpunten, VVV scoorde 3
+- 1949-12-18 VVV - Helmondia 2-1: spelers samen 0 doelpunten, VVV scoorde 2
+- 1950-01-08 VVV - Kerkrade 8-4: spelers samen 1 doelpunten, VVV scoorde 8
+- 1950-03-05 VVV - MVV Maastricht 3-2: spelers samen 1 doelpunten, VVV scoorde 3
+- 1950-03-12 Brabantia - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1950-04-02 VVV - NOAD 1-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1950-04-23 Sittardsche Boys - VVV 0-3: spelers samen 0 doelpunten, VVV scoorde 3
+- 1950-09-10 Bleijerheide - VVV 0-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1950-09-17 VVV - PSV 1-2: spelers samen 0 doelpunten, VVV scoorde 1
+- 1950-09-24 Limburgia - VVV 4-4: spelers samen 0 doelpunten, VVV scoorde 4
+- 1950-10-01 VVV - Helmondia 6-0: spelers samen 1 doelpunten, VVV scoorde 6
+- 1950-10-08 Maurits - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1950-10-22 VVV - Brabantia 1-0: spelers samen 0 doelpunten, VVV scoorde 1
+- 1950-10-29 VV Chevremont - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1950-11-05 VVV - MVV Maastricht 3-1: spelers samen 0 doelpunten, VVV scoorde 3
+- 1950-11-19 Emma (Treebeek) - VVV 3-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1950-11-26 VVV - FC Eindhoven 2-3: spelers samen 0 doelpunten, VVV scoorde 2
+- 1950-12-03 Sittardia - VVV 4-3: spelers samen 0 doelpunten, VVV scoorde 3
+- 1951-01-14 VVV - Bleijerheide 1-0: spelers samen 0 doelpunten, VVV scoorde 1
+- 1951-01-21 PSV - VVV 4-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1951-01-28 VVV - Limburgia 2-1: spelers samen 1 doelpunten, VVV scoorde 2
+- 1951-02-11 Helmondia - VVV 0-4: spelers samen 0 doelpunten, VVV scoorde 4
+- 1951-02-18 VVV - Maurits 1-2: spelers samen 0 doelpunten, VVV scoorde 1
+- 1951-02-25 Brabantia - VVV 0-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1951-03-04 VVV - VV Chevremont 3-1: spelers samen 0 doelpunten, VVV scoorde 3
+- 1951-03-18 VVV - Emma (Treebeek) 3-3: spelers samen 0 doelpunten, VVV scoorde 3
+- 1951-04-22 VVV - Sittardia 1-2: spelers samen 0 doelpunten, VVV scoorde 1
+- 1951-09-02 VVV - VV Chevremont 4-0: spelers samen 0 doelpunten, VVV scoorde 4
+- 1951-09-09 Brabantia - VVV 0-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1951-09-16 VVV - LONGA 1-0: spelers samen 0 doelpunten, VVV scoorde 1
+- 1951-09-23 Limburgia - VVV 1-4: spelers samen 0 doelpunten, VVV scoorde 4
+- 1951-09-30 VVV - HBS 5-1: spelers samen 0 doelpunten, VVV scoorde 5
+- 1951-10-07 PSV - VVV 0-2: spelers samen 0 doelpunten, VVV scoorde 2 (waarvan 1 eigen doelpunt tegenstander)
+- 1951-10-14 VVV - Sparta Rotterdam 3-0: spelers samen 0 doelpunten, VVV scoorde 3
+- 1951-10-21 NOAD - VVV 1-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1951-10-28 VVV - Emma (Dordrecht) 3-1: spelers samen 0 doelpunten, VVV scoorde 3
+- 1951-11-04 NEC - VVV 1-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1951-12-02 Hermes DVS - VVV 3-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1951-12-16 VV Chevremont - VVV 2-4: spelers samen 0 doelpunten, VVV scoorde 4
+- 1951-12-23 VVV - Brabantia 4-1: spelers samen 1 doelpunten, VVV scoorde 4
+- 1952-01-06 LONGA - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1952-03-16 Emma (Dordrecht) - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1952-04-20 Xerxes - VVV 1-3: spelers samen 0 doelpunten, VVV scoorde 3
+- 1952-04-27 VVV - Hermes DVS 1-4: spelers samen 0 doelpunten, VVV scoorde 1
+- 1952-05-04 Maurits - VVV 0-5: spelers samen 0 doelpunten, VVV scoorde 5
+- 1952-05-11 VVV - NEC 3-2: spelers samen 0 doelpunten, VVV scoorde 3 (waarvan 1 eigen doelpunt tegenstander)
+- 1952-09-07 VVV - SVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1952-09-14 VVV - Theole 2-1: spelers samen 0 doelpunten, VVV scoorde 2
+- 1952-10-12 BVV - VVV 1-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1952-10-26 VVV - HBS 3-1: spelers samen 2 doelpunten, VVV scoorde 3
+- 1952-11-02 Brabantia - VVV 1-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1952-11-09 VVV - LONGA 1-0: spelers samen 0 doelpunten, VVV scoorde 1
+- 1952-11-23 Sparta Rotterdam - VVV 2-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1952-11-30 Emma (Dordrecht) - VVV 1-4: spelers samen 0 doelpunten, VVV scoorde 4
+- 1952-12-07 VVV - Excelsior 1-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1952-12-21 MVV Maastricht - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1953-01-25 SVV - VVV 4-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1953-02-22 Theole - VVV 0-2: spelers samen 1 doelpunten, VVV scoorde 2
+- 1953-03-08 Juliana - VVV 4-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1953-03-15 VVV - BVV 2-0: spelers samen 0 doelpunten, VVV scoorde 2
+- 1953-04-12 VVV - Brabantia 3-2: spelers samen 0 doelpunten, VVV scoorde 3
+- 1953-04-26 LONGA - VVV 1-2: spelers samen 1 doelpunten, VVV scoorde 2
+- 1953-05-03 VVV - Sparta Rotterdam 1-2: spelers samen 0 doelpunten, VVV scoorde 1
+- 1953-05-10 VVV - Emma (Dordrecht) 1-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1953-05-25 VVV - MVV Maastricht 3-1: spelers samen 0 doelpunten, VVV scoorde 3
+- 1953-09-06 Brabantia - VVV 2-2: spelers samen 1 doelpunten, VVV scoorde 2
+- 1953-09-13 VV Heerlen '16 - VVV 2-7: spelers samen 0 doelpunten, VVV scoorde 7
+- 1953-09-20 VVV - NAC Breda 3-2: spelers samen 0 doelpunten, VVV scoorde 3
+- 1953-10-04 Sparta Rotterdam - VVV 2-3: spelers samen 0 doelpunten, VVV scoorde 3
+- 1953-10-11 VVV - Sittardia 1-0: spelers samen 0 doelpunten, VVV scoorde 1
+- 1953-10-18 PSV - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1953-11-08 VVV - Emma (Dordrecht) 3-3: spelers samen 0 doelpunten, VVV scoorde 3
+- 1953-11-22 LONGA - VVV 1-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1953-11-29 VVV - Bleijerheide 2-2: spelers samen 1 doelpunten, VVV scoorde 2
+- 1953-12-13 Xerxes - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2 (waarvan 1 eigen doelpunt tegenstander)
+- 1953-12-20 VVV - HBS 2-0: spelers samen 0 doelpunten, VVV scoorde 2
+- 1953-12-27 SVV - VVV 2-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1954-01-17 VVV - VV Heerlen '16 1-0: spelers samen 0 doelpunten, VVV scoorde 1
+- 1954-01-24 NAC Breda - VVV 0-2: spelers samen 1 doelpunten, VVV scoorde 2
+- 1954-02-28 VVV - Brabantia 1-1: spelers samen 0 doelpunten, VVV scoorde 1
+- 1954-03-14 VVV - Sparta Rotterdam 1-0: spelers samen 0 doelpunten, VVV scoorde 1
+- 1954-03-21 Sittardia - VVV 2-2: spelers samen 0 doelpunten, VVV scoorde 2
+- 1954-03-28 VVV - PSV 3-2: spelers samen 0 doelpunten, VVV scoorde 3
+- 1954-04-11 Emma (Dordrecht) - VVV 4-4: spelers samen 0 doelpunten, VVV scoorde 4
+- 1954-04-19 VVV - LONGA 1-0: spelers samen 0 doelpunten, VVV scoorde 1
+- 1954-05-09 VVV - Xerxes 5-1: spelers samen 1 doelpunten, VVV scoorde 5
+- 1954-05-16 HBS - VVV 2-6: spelers samen 1 doelpunten, VVV scoorde 6 (waarvan 2 eigen doelpunt tegenstander)
+- 1954-05-23 VVV - SVV 2-1: spelers samen 0 doelpunten, VVV scoorde 2
 - 1985-12-15 Feyenoord - VVV 2-3: spelers samen 2 doelpunten, VVV scoorde 3
 - 2023-04-14 VVV - FC Eindhoven 2-2: spelers samen 1 doelpunten, VVV scoorde 2
 - 2023-12-22 VVV - Telstar 2-1: spelers samen 3 doelpunten, VVV scoorde 2
@@ -958,10 +1136,10 @@ Per kalenderjaar.
 
 Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvolger. Per seizoen het aantal duels waarvan de uitslag nog door geen andere bron is bevestigd.
 
-- 1955-1956: 1 duels
-- 1956-1957: 3 duels
-- 1957-1958: 3 duels
-- 1959-1960: 3 duels
+- 1954-1955: 1 duels
+- 1956-1957: 2 duels
+- 1957-1958: 2 duels
+- 1959-1960: 2 duels
 - 1960-1961: 2 duels
 - 1961-1962: 1 duels
 - 1962-1963: 3 duels
