@@ -20067,6 +20067,10 @@
     {
      "type": "club",
      "id": "VVV-Venlo"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1906-11-11"
     }
    ],
    "datum": "1906-11-11",
@@ -20091,6 +20095,10 @@
     {
      "type": "club",
      "id": "VVV-Venlo"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1907-02-24"
     }
    ],
    "datum": "1907-02-28",
@@ -20115,6 +20123,10 @@
     {
      "type": "club",
      "id": "VVV-Venlo"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1907-03-24"
     }
    ],
    "datum": "1907-03-24",
@@ -20167,6 +20179,10 @@
     {
      "type": "club",
      "id": "VVV-Venlo"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1910-02-20"
     }
    ],
    "datum": "1908",
@@ -20191,6 +20207,14 @@
     {
      "type": "club",
      "id": "VVV-Venlo"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1909-05-30"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1909-05-31"
     }
    ],
    "datum": "1909-05-30",
@@ -20718,7 +20742,7 @@
    "koppelingen": [
     {
      "type": "seizoen",
-     "id": "1953-1954"
+     "id": "1954-1955"
     }
    ],
    "datum": "1954-11",
