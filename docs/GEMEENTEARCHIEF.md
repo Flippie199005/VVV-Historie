@@ -103,7 +103,7 @@ H. Schreurs, J. Hovens, P. van Rhee, M. Kessels, H. Swinkels, H. Wolters) en 2 n
 Huub van Aken).
 
 Open punten:
-- **Willy Heger:** archief geeft geboren 26-08-**1920** te Blerick, onze data 26-08-**1928** (zelfde sterfdatum 21-06-2004). Op het prentje zelf nakijken.
+- **Willy Heger:** opgelost: de archiefgegevens zeggen 1920, maar het prentje zelf zegt 26 augustus 1928 te Bliërick (gem. Maasbree); onze datum klopt (tikfout in het archief).
 - Prentjes zonder plaatsen in de metadata (plaats staat mogelijk wel op het prentje): Jan Klaassens, Wim Wijnands, Leo Brueren, Bert Riether,
   Jeu Sprengers, Johnny (John) Taihuttu, Pierre Faessen, Jacques Hovens, Martien Kessels, Theo Janssen.
 - Niet gevonden (geen prentje op die sterfdatum): o.a. Coy Koopal, Jeu Sijbers, Ton van den Hurk en de meeste spelers van buiten de regio.
@@ -113,3 +113,15 @@ Open punten:
   (clubmens "Twan Hendrix (I)"?), Rob Holthuysen † 2010-10-11 (speler "Holthuysen" 1937?), Wiel Gaal † 1985-12-20
   (speler "Gaal"?), Jac Driessen † 1986-09-20, Jo Grothauzen, Wiel Punt, Bèr van Deuzen, Joep van Rijt, Leo van den Berg,
   Sjeng Backus, Karel Gelden, Huub Hermans, Ben Pelzer, Frans Wientjens. Tekst van het prentje lezen voor koppelen.
+
+### VVV-prentjes gelezen (16-12-2026)
+Link naar een prentje: `https://website.venlo.nl/forms/document/show/<id>`.
+- Willy Heger (398053): prentje zegt geboren Bliërick (gem. Maasbree) 26-08-1928; "ruim 50 jaar actief als speler en trainer, hart bij VVV".
+- Jo Grothauzen (370022): geb. Venlo 27-03-1919, † Venlo 20-03-1996; "had vroeger actief gevoetbald bij V.V.V.", voorzitter van Ald V.V.V. Mogelijk speler `grothausen` (J. Grothausen, 1940-41).
+- Sjeng Backus (401924): geb. Venlo 20-11-1916, † Venlo 13-01-1997; "heeft gevoetbald bij V.V.V.". Mogelijk speler `backus` (1942-43), maar krantenopstellingen noemen "K. Backus".
+- Leo van den Berg (357378): geb. Hardinxveld 13-10-1921, † Venlo 20-03-1995; "hielp jarenlang als masseur bij VVV" (clubmens, staat niet in club.txt).
+- Twan Hendrix (406536/406535): † Venlo 5-10-1996, kort voor zijn 57e verjaardag; actief "in inkele vereiniginge en Sportclub VVV". Mogelijk `Twan Hendrix (I)` (bestuur 1983-1993); zijn zoon heet ook Twan (`Twan Hendrix (II)`, 1994-1999?).
+- Wiel Punt (407279): geb. Venlo 29-05-1913, † 24-10-1979; stond tientallen jaren aan de kassa van FC VVV (vrijwilliger).
+- Frans Wientjens (354237): * 29-11-1943, † 13-08-1998; vrijwilliger bij voetbalclub VVV.
+- Karel Gelden (361800): * Maashees 17-05-1937, † Venlo 12-01-2001; jarenlang suppoost, zette zich in voor de jeugd.
+- Alleen supporter: Wiel Gaal (362944), Jac Driessen (386930), Bèr van Deuzen (364083), Joep van Rijt (378656), Huub Hermans (410029), Ben Pelzer (404839), Rob Holthuysen (411564, 1971-2010).
