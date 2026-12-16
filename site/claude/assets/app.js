@@ -946,7 +946,7 @@ function pZoeken(q){q=String(q||'').trim();const ql=q.toLowerCase(),qn=NRM(q);
 /* ---------- VERHALEN (site/claude/verhalen/verhalen.json; zie LEESMIJ.md daar) ---------- */
 let VERH=[];
 const verhaalHref=x=>'#/verhaal/'+encodeURIComponent(x.id);
-function verhaalKaart(x){const b=BV(x.beeld);return `<article class="ux-card"><a href="${verhaalHref(x)}">${b?`<img loading="lazy" src="${esc(bsrc(b.thumb||b.bestand))}" alt="">`:''}<div><p class="eyebrow">${esc(x.kop||'')}</p><h3>${esc(x.titel)}</h3><p>${esc(x.samenvatting||'')}</p><span class="ux-more">Lees het verhaal →</span></div></a>${b?`<p class="ux-credit">Foto: ${esc(b.bron||'onbekend')}</p>`:''}</article>`}
+function verhaalKaart(x){const b=BV(x.beeld);return `<article class="ux-card"><a href="${verhaalHref(x)}">${b?`<img loading="lazy" src="${esc(bsrc(b.thumb||b.bestand))}" alt="">`:''}<div><p class="eyebrow">${esc(x.kop||'')}</p><h3>${esc(x.titel)}</h3><p>${esc(x.samenvatting||'')}</p><span class="ux-more">${x.audio&&x.audio.bestand?'♪ Lees of beluister het verhaal':'Lees het verhaal'} →</span></div></a>${b?`<p class="ux-credit">Foto: ${esc(b.bron||'onbekend')}</p>`:''}</article>`}
 /* links en beelden in de tekst: [[w:id|tekst]] [[p:id]] [[s:seizoen]] [[c:club]] [[st:stadion]] [[b:beeld]] */
 function vLink(t,id,lab){id=String(id).trim();
   if(t==='w'){const m=MID[id];return m?`<a href="${U.match(m)}">${esc(lab||m.n+' '+sc(m))}</a>`:esc(lab||id)}
@@ -972,6 +972,24 @@ function vTekst(txt,x){return String(txt||'').split(/\n\s*\n/).map(bl=>{bl=bl.tr
   if(bl.startsWith('## '))return `<h2>${vInline(bl.slice(3))}</h2>`;
   if(/^- /.test(bl))return `<ul>${bl.split('\n').map(l=>`<li>${vInline(l.replace(/^- /,''))}</li>`).join('')}</ul>`;
   return `<p>${vInline(bl).replace(/\n/g,'<br>')}</p>`}).join('')}
+/* luisterverhaal: verhaal.audio = {bestand, duur, hoofdstukken:[seconden | {t,titel}]} (zie LEESMIJ.md); de speler staat boven de tekst */
+function vLuister(x){const a=x.audio;if(!a||!a.bestand)return '';
+  const hs=(a.hoofdstukken||[]).map(h=>h&&typeof h==='object'?h:{t:h});const min=a.duur?Math.round(a.duur/60):0;
+  return `<section class="vluister" aria-label="Luisterverhaal" data-vl="${esc(x.id)}"><div class="vl-kop"><span class="vl-ico" aria-hidden="true">♪</span><div><h2>Luister naar dit verhaal</h2><p>${['Luisterverhaal',min?min+' minuten':'',hs.length>1?hs.length+' hoofdstukken':''].filter(Boolean).join(' · ')}</p></div></div>
+  <audio controls preload="none" src="${esc(a.bestand)}">Je browser kan dit luisterverhaal niet afspelen. <a href="${esc(a.bestand)}">Download het luisterverhaal</a>.</audio>
+  ${hs.length>1?`<div class="vl-hs" role="group" aria-label="Hoofdstukken"><span class="vl-lab">Hoofdstuk</span>${hs.map((h,i)=>`<button type="button" data-vt="${+h.t||0}" title="${esc(h.titel||'Hoofdstuk '+(i+1))} · vanaf ${tijd(h.t)}" aria-label="Hoofdstuk ${i+1}${h.titel?': '+esc(h.titel):''}, vanaf ${tijd(h.t)}">${h.titel?(i+1)+'. '+esc(h.titel):i+1}</button>`).join('')}</div>`:''}</section>`}
+/* hoofdstuk kiezen; het huidige hoofdstuk markeren; onthouden waar de luisteraar bleef (alleen in deze browser) */
+const vlKey=box=>'vvv-luister-'+box.dataset.vl;
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-vt]');if(!b)return;const au=b.closest('.vluister').querySelector('audio');if(!au)return;
+  const t=+b.dataset.vt,zet=()=>{au.currentTime=t};if(au.readyState>=1)zet();else au.addEventListener('loadedmetadata',zet,{once:true});
+  const pr=au.play();if(pr&&pr.catch)pr.catch(()=>{})});
+document.addEventListener('loadedmetadata',e=>{const au=e.target,box=au.closest&&au.closest('.vluister');if(!box||au.currentTime>1)return;
+  try{const t=+localStorage.getItem(vlKey(box));if(t>10&&t<au.duration-15)au.currentTime=t}catch(err){}},true);
+document.addEventListener('timeupdate',e=>{const au=e.target,box=au.closest&&au.closest('.vluister');if(!box)return;
+  let k=-1;const bs=[...box.querySelectorAll('[data-vt]')];bs.forEach((b,i)=>{if(au.currentTime>=+b.dataset.vt)k=i});
+  bs.forEach((b,i)=>{if(i===k)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});
+  if(!au.paused&&Math.floor(au.currentTime)%5===0)try{localStorage.setItem(vlKey(box),Math.floor(au.currentTime))}catch(err){}},true);
+document.addEventListener('ended',e=>{const au=e.target,box=au.closest&&au.closest('.vluister');if(box)try{localStorage.removeItem(vlKey(box))}catch(err){}},true);
 function pVerhalen(){const L=VERH.filter(x=>!x.concept);
   return head('Verhalen','Artikelen over mooie momenten uit de historie van VVV, met de wedstrijden, mensen en beelden erbij.')+`<section class="sec wrap">${L.length?`<div class="ux-cards">${L.map(verhaalKaart).join('')}</div>`:'<p class="empty">Nog geen verhalen.</p>'}</section>`}
 function pVerhaal(id){const x=VERH.find(v=>v.id===id);if(!x)return notFound();
@@ -990,7 +1008,7 @@ function pVerhaal(id){const x=VERH.find(v=>v.id===id);if(!x)return notFound();
   const ander=VERH.filter(v=>v.id!==x.id&&!v.concept).slice(0,3);
   return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/verhalen">Verhalen</a></p>${x.kop?`<p class="eyebrow">${esc(x.kop)}</p>`:''}<h1 tabindex="-1">${esc(x.titel)}</h1>${x.samenvatting?`<p class="sub">${esc(x.samenvatting)}</p>`:''}${x.concept?'<p><span class="tag k">concept</span></p>':''}</div></section>
   <div class="wrap">${hb?`<section class="sec vhoofd">${fig(hb)}</section>`:''}
-   <section class="sec vh-grid"><article class="vh-tekst">${vTekst(x.tekst,x)}${meta?`<p class="small muted">${meta}</p>`:''}${vBronnen(x.bronnen)}</article><aside>${side.join('')}</aside></section>
+   <section class="sec vh-grid"><article class="vh-tekst">${vLuister(x)}${vTekst(x.tekst,x)}${meta?`<p class="small muted">${meta}</p>`:''}${vBronnen(x.bronnen)}</article><aside>${side.join('')}</aside></section>
    ${pers.length?`<section class="sec"><h2>Mensen in dit verhaal</h2><ul class="ux-chips">${pers.map(i=>`<li>${idlink(i)}</li>`).join('')}</ul></section>`:''}
    ${ms.length>1?`<section class="sec"><h2>De wedstrijden</h2>${matchTable(ms)}</section>`:''}
    ${gallery(bs,'Beelden bij dit verhaal')}
@@ -1029,7 +1047,7 @@ function route(){
     case 'stadion':html=pStadion(a);break;
     default:html=notFound();
   }
-  const main=$('#main');main.innerHTML=fixLinks(html);LOGOSEASON='';
+  const main=$('#main');main.querySelectorAll('audio,video').forEach(m=>{if(!m.paused)m.pause()});main.innerHTML=fixLinks(html);LOGOSEASON='';
   for(const f of main.querySelectorAll('form.filters[id]'))runFilter(f.id);
   const nv=NAVOF[v||'']||'';document.querySelectorAll('[data-nav]').forEach(x=>{if(x.dataset.nav===nv||(nv==='palmares'&&x.dataset.nav==='records'&&x.closest('.mainnav')))x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')});
   const h1=main.querySelector('h1');document.title=(h1&&v?h1.textContent.replace(/\s+/g,' ').trim()+' · ':'')+'Historie VVV-Venlo';

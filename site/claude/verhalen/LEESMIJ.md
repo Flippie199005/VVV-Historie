@@ -17,6 +17,7 @@ Zet een nieuw object bovenaan in `verhalen` (de volgorde in het bestand is de vo
 | `samenvatting` | ja | één of twee zinnen voor de kaart en het overzicht |
 | `beeld` | nee | beeld-ID uit `beelden.json` voor de kaart en bovenaan de pagina |
 | `tekst` | ja | het artikel (zie hieronder) |
+| `audio` | nee | luisterverhaal bij het artikel (zie hieronder); de speler staat boven de tekst |
 | `wedstrijden` | nee | wedstrijd-ID's (`1959-06-17`); komen als lijst onder het artikel |
 | `personen` | nee | persoons-ID's; komen als namenrij onder het artikel |
 | `seizoenen`, `stadions`, `clubs` | nee | koppelingen; geven ook de kerncijfers in de kantlijn |
@@ -34,6 +35,24 @@ Zet een nieuw object bovenaan in `verhalen` (de volgorde in het bestand is de vo
   `[[s:1958-1959]]` (seizoen), `[[c:ADO Den Haag]]` (club), `[[st:de-kraal|De Kraal]]` (stadion).
   Zonder `|tekst` verschijnt de naam zelf.
 - Een beeld op een eigen regel: `[[b:b0065]]` (met bijschrift en bron).
+
+## Luisterverhaal (`audio`)
+
+Een voorgelezen versie van het artikel. De speler ("Luister naar dit verhaal") staat boven de tekst; op de
+kaart in het overzicht staat dan "Lees of beluister het verhaal".
+
+```json
+"audio": {"bestand": "verhalen/audio/jo-van-daalen.mp3", "duur": 1774, "hoofdstukken": [0, 90, 193]}
+```
+
+| veld | verplicht | betekenis |
+|---|---|---|
+| `bestand` | ja | het mp3-bestand: een pad vanaf `site/claude/` (`verhalen/audio/<id>.mp3`) of een volledig adres (`https://…`) |
+| `duur` | nee | lengte in seconden, voor de regel "30 minuten" |
+| `hoofdstukken` | nee | begin van elk hoofdstuk in seconden; de speler toont een knop per hoofdstuk. Met een titel: `{"t": 90, "titel": "De voetballende zeeman"}` |
+
+Het bestand: mp3, mono, 64 kbps (gesproken stem; een half uur is ongeveer 14 MB). De site onthoudt in de
+browser van de luisteraar waar hij bleef. Bij het wisselen van pagina stopt het geluid.
 
 ## Regels
 

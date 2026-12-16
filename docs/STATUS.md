@@ -1402,6 +1402,11 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - Verhalen (16-12-2026): bronnen als voetnoten (`[n]` in de tekst wordt een klikbaar cijfer); de bronnenlijst staat
   dicht onder "Bronnen bekijken", gegroepeerd per voetnoot (bronnen in `verhalen.json` als `"[n] Vermelding | url"`).
 
+- Luisterverhaal (16-12-2026, opdracht Dave, gedaan in een losse chat buiten A–F): een verhaal kan een veld `audio` hebben
+  (`bestand`, `duur`, `hoofdstukken`; uitleg in `site/claude/verhalen/LEESMIJ.md`). De speler staat boven de tekst, met een
+  knop per hoofdstuk. Eerste: Jo van Daalen (`site/claude/verhalen/audio/jo-van-daalen.mp3`, 30 minuten, 12 hoofdstukken,
+  14 MB). Het bestand staat in de repository; wil E het later op R2, dan hoeft alleen `bestand` een volledig adres te worden.
+
 **Openstaand**
 - —
 

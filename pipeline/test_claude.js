@@ -129,6 +129,11 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    if(vl){await go(nw,'#/verhaal/'+vl.id);const d=nw.document.querySelector('details.vbron');ok(d&&!d.open,'verhaal: bronnen dichtgeklapt');
     ok(!/\[\d+\]/.test(txt(nw,'#main').replace(txt(nw,'details.vbron'),'')),'verhaal: geen losse [n] in de tekst');
     const s=nw.document.querySelector('[data-vb]');ok(s,'verhaal: voetnoot');if(s){s.click();ok(d.open,'verhaal: voetnoot opent de bronnen')}}}
+  // luisterverhaal: speler boven de tekst met een knop per hoofdstuk; het geluidsbestand bestaat
+  {const VJ=JSON.parse(files['verhalen.json']);const va=(VJ.verhalen||VJ).find(v=>v.audio&&v.audio.bestand);
+   if(va){await go(nw,'#/verhaal/'+va.id);const au=nw.document.querySelector('.vh-tekst .vluister audio');ok(au&&au.getAttribute('src')===va.audio.bestand,'luisterverhaal: speler bij '+va.id);
+    ok(nw.document.querySelectorAll('.vluister [data-vt]').length===(va.audio.hoofdstukken||[]).length,'luisterverhaal: knop per hoofdstuk');
+    ok(/^https?:/.test(va.audio.bestand)||fs.existsSync(path.join(ROOT,'site/claude',va.audio.bestand)),'luisterverhaal: bestand '+va.audio.bestand+' bestaat')}}
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);
