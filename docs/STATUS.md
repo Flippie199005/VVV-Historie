@@ -1399,6 +1399,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   label "één bron"); "Loopbaan bij VVV" als lijst van functies op volgorde van tijd (geen balken, wens Dave);
   `koppelingen[].positie` als "Op de foto: …" in de fotogalerij van de persoon; `squads.bronnen` onder de selectie.
 
+- Verhalen (16-12-2026): bronnen als voetnoten (`[n]` in de tekst wordt een klikbaar cijfer); de bronnenlijst staat
+  dicht onder "Bronnen bekijken", gegroepeerd per voetnoot (bronnen in `verhalen.json` als `"[n] Vermelding | url"`).
+
 **Openstaand**
 - —
 
