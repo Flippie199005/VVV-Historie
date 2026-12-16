@@ -1556,10 +1556,6 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   `GEMEENTEARCHIEF.md`.
 - **Teamfoto's zonder persoons-ID:** `b0567` wacht op A/B (zie *Klaar voor andere chat*). Op `b0067` blijft "reserve-doelman Teeuwen" ongekoppeld:
   vermoedelijk Mat Teeuwen, maar er is geen selectielijst 1971-72 om dat te bevestigen.
-- **Dave:** `scans-vi-2026-12-15.zip` (de nieuwste versie, 42 MB), `scans-vi-2026-12-15-deel2.zip` (33 MB) en
-  `vervang-selectiefotos-2026-12-15.zip` in `inbox/` slepen. Daarna staan 28 nieuwe VI-stukken op de site.
-- (gedaan 15-12-2026) De oude selectiefoto's 1971-72, 1983-84, 1984-85 en 1985-86 zijn uit `site/foto/` gehaald; `b0067`, `b0071`,
-  `b0057` en `b0058` staan op R2 met de scans.
 - **Vragen bij de scans (Dave):**
   - Herkomst opgelost: alles is Voetbal International (Dave, 15-12-2026). Nog onbekend: nummer en jaargang van de artikelen
     (Teeuwen, "40 jaar geleden", "Clubhelden", "Vergeten voetballers", "We are the champions"); welkom, niet nodig.
@@ -1569,8 +1565,6 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   - Niet gekoppeld: "Jan Herkens" op de poster 1986-87 (Jos Hermkes?) en "Van Veggo" (masseur Ton van Veggel).
   - Bevestigd door Dave (15-12-2026): "Huub Schreurs" op het elftal 1970-71 (pakket deel 2) is Huub Schuurs; gekoppeld. Joop
     Hendriks en verzorger Jan van Beek op die foto hebben geen ID.
-- **Dave:** `delpher-2.zip` in `inbox/` van `vvv-historie-orginelen` slepen (één bestand, 108 MB) en "Beelden-inbox verwerken"
-  starten. Daarna komen er ±302 krantenfoto's op de site.
 - **19 gepubliceerde Delpher-foto's staan niet meer in het concept van 15-12** (`b1492`, `b1509`, `b1532`, `b1546`, `b1549`,
   `b1551`, `b1609`, `b1614`, `b1616`, `b1624`, `b1652`, `b1656`, `b1664`, `b1673`, `b1712`, `b1714`, `b1715`, `b1719`, `b1721`).
   Bewust weggelaten, of alleen niet meegekomen? Niets verwijderd; Dave beslist.
