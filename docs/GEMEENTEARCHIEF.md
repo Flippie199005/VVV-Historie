@@ -120,7 +120,7 @@ Link naar een prentje: `https://website.venlo.nl/forms/document/show/<id>`.
 - Jo Grothauzen (370022): geb. Venlo 27-03-1919, † Venlo 20-03-1996; "had vroeger actief gevoetbald bij V.V.V.", voorzitter van Ald V.V.V. Gekoppeld aan speler `grothausen` (besluit Dave 16-12-2026), op de site Jo Grothauzen.
 - Sjeng Backus (401924): geb. Venlo 20-11-1916, † Venlo 13-01-1997; "heeft gevoetbald bij V.V.V.". Mogelijk speler `backus` (1942-43), maar krantenopstellingen noemen "K. Backus".
 - Leo van den Berg (357378): geb. Hardinxveld 13-10-1921, † Venlo 20-03-1995; "hielp jarenlang als masseur bij VVV" (niet opnemen, besluit Dave).
-- Twan Hendrix (406536/406535): † Venlo 5-10-1996, kort voor zijn 57e verjaardag; actief "in inkele vereiniginge en Sportclub VVV". Mogelijk `Twan Hendrix (I)` (bestuur 1983-1993); zijn zoon heet ook Twan (`Twan Hendrix (II)`, 1994-1999?).
+- Twan Hendrix (406536/406535): † Venlo 5-10-1996, kort voor zijn 57e verjaardag; actief "in inkele vereiniginge en Sportclub VVV". Ingevuld bij `Twan Hendrix (I)` (bestuur 1983-1993, besluit Dave): * Venlo 6-10-1939 (dag voor zijn 57e verjaardag), † Venlo 5-10-1996; `Twan Hendrix (II)` (1994-1999) is waarschijnlijk zijn zoon.
 - Wiel Punt (407279): geb. Venlo 29-05-1913, † 24-10-1979; stond tientallen jaren aan de kassa van FC VVV (vrijwilliger).
 - Frans Wientjens (354237): * 29-11-1943, † 13-08-1998; vrijwilliger bij voetbalclub VVV.
 - Karel Gelden (361800): * Maashees 17-05-1937, † Venlo 12-01-2001; jarenlang suppoost, zette zich in voor de jeugd.
