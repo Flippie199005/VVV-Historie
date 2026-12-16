@@ -630,7 +630,8 @@ function pPersoon(id){
   else if(A){html+=`<div class="kpis">${kpi(A.wedstrijden,`officiële amateurduels bekend (${A.basis} basis${A.invaller?`, ${A.invaller} ingevallen`:''})`)}${kpi(A.goals,'doelpunten')}${(A.seizoenen||[]).length?kpi(rng(A.seizoenen),'seizoenen'):''}</div><p class="sub">Speelde in de amateurtijd (vóór het betaald voetbal).</p>`}
   else if(inSq)html+=`<p class="sub">Speler van de selectie ${esc(D.squad.s)}; nog geen officieel duel voor VVV gespeeld.</p>`;
   html+='</div></div></section><div class="wrap">';
-  html+=levensloop((p&&p.levensloop&&p.levensloop.length?p.levensloop:(st.find(s=>s.levensloop&&s.levensloop.length)||{}).levensloop)||[]);
+  const LL=(p&&p.levensloop&&p.levensloop.length?p.levensloop:(st.find(s=>s.levensloop&&s.levensloop.length)||{}).levensloop)||[];
+  html+=levensloop(LL);
   html+=loopbaan(id,S,st,ta);
   const EW=S.eerste_wedstrijd;const ewTxt=EW?`<dl class="info mijl"><dt>Eerste wedstrijd</dt><dd>${wref(EW)} op ${fds(EW.d)} · ${EW.soort==='toernooi'&&EW.toernooi?esc(EW.toernooi):'oefenduel'}${deedTxt(EW)?' · '+deedTxt(EW):''}${EW.tijdperk==='A'?' (amateurtijd)':''}<br><span class="small muted">Telt niet mee; het officiële debuut staat hieronder.</span></dd></dl>`:'';
   if(B||A)html+=`<section class="sec"><h2>Mijlpalen als speler</h2>${ewTxt}${B?mijlLijst(B):''}${A?`${B?'<h3>Amateurtijd</h3>':''}${mijlLijst(A)}`:''}${!B&&!A?'':`<p class="small muted">Alleen officiële duels.${p&&!p.b?' Geboortedatum onbekend, dus geen leeftijden.':''}</p>`}</section>`;
@@ -638,8 +639,8 @@ function pPersoon(id){
   if(B||A)html+=playerSections(p,S);
   if(t)html+=trainerSections(t,id);
   if(ta)html+=trainerAmateur(ta);
-  for(const x2 of st.filter(s=>s.f==='T'&&!t))html+=staffSection(x2);
-  for(const s of st.filter(s=>s.f!=='T'))html+=staffSection(s);
+  for(const x2 of st.filter(s=>s.f==='T'&&!t))html+=staffSection(x2,LL.length>0);
+  for(const s of st.filter(s=>s.f!=='T'))html+=staffSection(s,LL.length>0);
   html+=gallery(rest,'Fotogalerij',id)+'</div>';
   return html;
 }
@@ -696,8 +697,8 @@ function trainerSections(t,id){
   ${(t.meest_gebruikt||[]).length||(t.topscorers||[]).length?`<section class="sec grid2">${rank(t.meest_gebruikt,'wedstrijden','Meest gebruikte spelers')}${rank(t.topscorers,'goals','Topscorers onder deze trainer')}</section>`:''}
   ${ms.length?`<section class="sec"><h3>Wedstrijden als trainer</h3><details><summary>Toon de wedstrijden</summary>${matchTable([...ms].reverse())}</details></section>`:''}`;
 }
-function staffSection(x){const fn=esc(rolVan(x));
-  return `<section class="sec"><h2>${fn}${x.s.length?' · '+rng(x.s):''}</h2>${x.s.length?`<div class="scroll"><table><thead><tr><th scope="col">Seizoen</th><th scope="col">Niveau</th><th scope="col" class="hide-s">Bijzonder</th><th scope="col">Trainer(s)</th><th scope="col" class="n">W-G-V</th></tr></thead><tbody>${x.s.map(sn=>{const z=SZN(sn)||{};return `<tr><td class="nw"><a href="${U.season(sn)}">${esc(sn)}</a></td><td class="small">${esc(lvS(sn))}</td><td class="hide-s">${labTags(labS(sn))}</td><td class="small">${(z.trainers||[]).map(tlink).join(', ')}</td><td class="n">${z.betaald?blk(z.betaald):z.amateur?`<span class="muted">${blk(z.amateur)}</span>`:''}</td></tr>`}).join('')}</tbody></table></div>`:'<p class="muted">Seizoenen in functie onbekend.</p>'}${x.notitie?`<p>${esc(x.notitie)}</p>`:''}${x.f==='T'?'':'<p class="small muted">Bron: VVV-Venlo clubarchief.</p>'}</section>`}
+function staffSection(x,metLevensloop){const fn=esc(rolVan(x));
+  return `<section class="sec"><h2>${fn}${x.s.length?' · '+rng(x.s):''}</h2>${x.s.length?`<div class="scroll"><table><thead><tr><th scope="col">Seizoen</th><th scope="col">Niveau</th><th scope="col" class="hide-s">Bijzonder</th><th scope="col">Trainer(s)</th><th scope="col" class="n">W-G-V</th></tr></thead><tbody>${x.s.map(sn=>{const z=SZN(sn)||{};return `<tr><td class="nw"><a href="${U.season(sn)}">${esc(sn)}</a></td><td class="small">${esc(lvS(sn))}</td><td class="hide-s">${labTags(labS(sn))}</td><td class="small">${(z.trainers||[]).map(tlink).join(', ')}</td><td class="n">${z.betaald?blk(z.betaald):z.amateur?`<span class="muted">${blk(z.amateur)}</span>`:''}</td></tr>`}).join('')}</tbody></table></div>`:'<p class="muted">Seizoenen in functie onbekend.</p>'}${x.notitie&&!metLevensloop?`<p>${esc(x.notitie)}</p>`:''}${x.f==='T'?'':'<p class="small muted">Bron: VVV-Venlo clubarchief.</p>'}</section>`}
 
 /* ---------- TEGENSTANDERS (stats.json → tegenstanders) ---------- */
 function pTegenstanders(){
