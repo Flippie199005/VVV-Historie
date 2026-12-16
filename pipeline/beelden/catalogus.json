@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 3101,
+ "_hoogste_id_ooit": 3104,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -89866,6 +89866,87 @@
     {
      "type": "seizoen",
      "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3102",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=YTLKtKq5TG4",
+   "datum": "1987-02-15",
+   "bijschrift": "Wedstrijdbeelden (7 min. 45) van VVV – Ajax (3-0), competitie, 15 februari 1987: de legendarische zege in de sneeuw.",
+   "bron": "YouTube, kanaal venlonaren1903 (geüpload 1 november 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 465
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-02-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3103",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6dmSKTU-ERQ",
+   "datum": "1987-02-15",
+   "bijschrift": "Beelden (2 min. 30) van VVV – Ajax in de sneeuw, vrijwel zeker de 3-0 van 15 februari 1987.",
+   "bron": "YouTube, kanaal venlonaren (geüpload 27 maart 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 150
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-02-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3104",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6U1xts7SIdc",
+   "datum": "1987-12-13",
+   "bijschrift": "Wedstrijdbeelden (11 min. 08) van VVV – Ajax (3-1), competitie, 13 december 1987.",
+   "bron": "YouTube, kanaal venlonaren1903 (geüpload 5 januari 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 668
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-12-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
     }
    ]
   }
