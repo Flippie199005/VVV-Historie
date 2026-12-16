@@ -125,7 +125,11 @@ if os.path.exists(_vaf):
 # ---------- clubmensen ----------
 _vz = collections.defaultdict(list)
 for _st in d['staff']:
-    if _st.get('f') == 'Z':
+    if _st.get('rollen'):    # per functie bekend: alleen de seizoenen als voorzitter tellen
+        for _r in _st['rollen']:
+            if _r.get('f') == 'Z':
+                for _x in _r.get('s') or []: _vz[_x].append(_st['n'])
+    elif _st.get('f') == 'Z':
         for _x in _st.get('s') or []: _vz[_x].append(_st['n'])
 r = [f"- {k}: {', '.join(v)}" for k, v in sorted(_vz.items()) if len(v) > 1]
 secties.append(('Meerdere voorzitters in één seizoen', 'Kan kloppen bij een wissel halverwege het seizoen; anders staan de seizoenen in pipeline/club.txt verkeerd.', r))

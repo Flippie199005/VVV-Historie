@@ -30,7 +30,7 @@
       "namen": [
         {
           "naam": "Seacon Stadion – De Koel",
-          "van": "2005",
+          "van": "2005-03",
           "tot": "2019-01-13"
         },
         {
@@ -57,7 +57,7 @@
         "Voetbal International – Kortom: naam stadion VVV gewijzigd (januari 2019)"
       ],
       "notitie": "Kaldenkerkerweg 182. Eerste wedstrijd 19 maart 1972: FC VVV - SC Cambuur 1-1.",
-      "open": "Exacte datum van de naam Seacon Stadion (2005) nazoeken. Covebo sinds 14-1-2019 (Wikipedia, VI: \"per direct\"); terugkeer van Seacon aangekondigd in juni 2025 voor de seizoenen 2025-26 en 2026-27 (Wikipedia), ingangsdatum hier op 1-7-2025 gezet."
+      "open": "Naam Seacon Stadion bekendgemaakt in de week van 14–20 maart 2005, voor vier jaar (Algemeen Dagblad 2005-03-20); de dag zelf is niet gevonden. Covebo sinds 14-1-2019 (Wikipedia, VI: \"per direct\"); terugkeer van Seacon aangekondigd in juni 2025 voor de seizoenen 2025-26 en 2026-27 (Wikipedia), ingangsdatum hier op 1-7-2025 gezet."
     },
     "de-berckt": {
       "naam": "Sportpark De Berckt",
@@ -494,7 +494,7 @@
         "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
         "Transfermarkt"
       ],
-      "notitie": "Opvolger van het Gemeentelijk Sportpark."
+      "notitie": "Opvolger van het Gemeentelijk Sportpark; geopend op 31-5-1995 (Wikipedia)."
     },
     "nieuw-monnikenhuize": {
       "naam": "Nieuw-Monnikenhuize",
@@ -973,6 +973,209 @@
         "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
         "Transfermarkt"
       ]
+    },
+    "floreslaan": {
+      "naam": "Sportpark Floreslaan",
+      "plaats": "Vlaardingen",
+      "bronnen": [
+        "Nieuwe Vlaardingsche Courant 1963-04-05",
+        "Wikipedia (Engelstalig clubartikel)"
+      ],
+      "notitie": "Terrein van Fortuna Vlaardingen tot de verhuizing naar de Marathonweg (tussen mei 1964 en oktober 1965)."
+    },
+    "marathonweg": {
+      "naam": "Sportpark Marathonweg",
+      "plaats": "Vlaardingen",
+      "bronnen": [
+        "Transfermarkt",
+        "Nieuwe Vlaardingsche Courant 1972-08-17",
+        "Limburgsch Dagblad 1980-12-01"
+      ],
+      "aliassen": [
+        "Marathonweg",
+        "Terrein aan de Marathonweg"
+      ],
+      "notitie": "Terrein van Fortuna Vlaardingen/FC Vlaardingen; in de agenda van de Nieuwe Vlaardingsche Courant vanaf oktober 1965."
+    },
+    "bijveld-olympisch-stadion": {
+      "naam": "Bijveld Olympisch Stadion",
+      "plaats": "Amsterdam",
+      "bronnen": [
+        "Transfermarkt",
+        "De nieuwe Limburger 1968-03-11",
+        "Het Parool 1972-03-27",
+        "De Volkskrant 1982-03-29"
+      ],
+      "aliassen": [
+        "bijveld Olympisch Stadion Amsterdam"
+      ]
+    },
+    "de-blauwe-kei": {
+      "naam": "De Blauwe Kei",
+      "plaats": "Breda",
+      "bronnen": [
+        "Transfermarkt",
+        "Wikipedia (Engelstalig clubartikel)"
+      ]
+    },
+    "panhuis": {
+      "naam": "Sportpark Panhuis",
+      "plaats": "Veenendaal",
+      "bronnen": [
+        "Transfermarkt",
+        "Wikipedia (Engelstalig clubartikel)"
+      ]
+    },
+    "de-westmaat": {
+      "naam": "Sportpark De Westmaat",
+      "plaats": "Spakenburg",
+      "bronnen": [
+        "Transfermarkt",
+        "Wikipedia (Engelstalig clubartikel)"
+      ],
+      "notitie": "IJsselmeervogels speelt hier sinds ongeveer 1970 (Wikipedia)."
+    },
+    "de-wetering-genemuiden": {
+      "naam": "Sportpark De Wetering",
+      "plaats": "Genemuiden",
+      "bronnen": [
+        "Transfermarkt",
+        "Wikipedia (Engelstalig clubartikel)"
+      ]
+    },
+    "jaap-riedijk": {
+      "naam": "Sportpark Jaap Riedijk",
+      "plaats": "Spijkenisse",
+      "bronnen": [
+        "Transfermarkt",
+        "Wikipedia (Engelstalig clubartikel)"
+      ]
+    },
+    "gemeentelijk-sportpark-hilversum": {
+      "naam": "Gemeentelijk Sportpark",
+      "plaats": "Hilversum",
+      "bronnen": [
+        "Transfermarkt",
+        "Algemeen Dagblad 1969-12-15"
+      ]
+    },
+    "veldwijk": {
+      "naam": "Veldwijk",
+      "plaats": "Hengelo",
+      "bronnen": [
+        "Tubantia 1966-08-08",
+        "Transfermarkt"
+      ],
+      "aliassen": [
+        "FBK Stadion"
+      ],
+      "notitie": "Later Fanny Blankers-Koen Stadion."
+    },
+    "noordersportpark": {
+      "naam": "Noordersportpark",
+      "plaats": "Haarlem",
+      "bronnen": [
+        "Transfermarkt"
+      ]
+    },
+    "de-vrolijkheid": {
+      "naam": "Sportpark De Vrolijkheid",
+      "plaats": "Zwolle",
+      "bronnen": [
+        "Transfermarkt"
+      ]
+    },
+    "heemsteedse-sportpark": {
+      "naam": "Heemsteedse Sportpark",
+      "plaats": "Heemstede",
+      "bronnen": [
+        "Transfermarkt"
+      ]
+    },
+    "westzanerdijk": {
+      "naam": "Terrein aan de Westzanerdijk",
+      "plaats": "Zaandam",
+      "bronnen": [
+        "Transfermarkt"
+      ]
+    },
+    "hoornseveld": {
+      "naam": "Sportpark Hoornseveld",
+      "plaats": "Zaandam",
+      "bronnen": [
+        "Transfermarkt"
+      ]
+    },
+    "de-wolfsdonken": {
+      "naam": "De Wolfsdonken",
+      "plaats": "'s-Hertogenbosch",
+      "bronnen": [
+        "Transfermarkt"
+      ]
+    },
+    "prins-willem-alexander-sportpark": {
+      "naam": "Prins Willem Alexander Sportpark",
+      "plaats": "Veghel",
+      "bronnen": [
+        "Wikipedia (Engelstalig clubartikel)"
+      ]
+    },
+    "dijkpolder": {
+      "naam": "Sportpark Dijkpolder",
+      "plaats": "Maassluis",
+      "bronnen": [
+        "Wikipedia (Engelstalig clubartikel)"
+      ]
+    },
+    "molenbroek": {
+      "naam": "Sportpark Molenbroek",
+      "plaats": "Gemert",
+      "bronnen": [
+        "Wikipedia (Engelstalig clubartikel)"
+      ]
+    },
+    "de-groote-wielen": {
+      "naam": "Sportpark De Groote Wielen",
+      "plaats": "Rosmalen",
+      "bronnen": [
+        "Wikipedia (Engelstalig clubartikel)"
+      ]
+    },
+    "pronsebroek": {
+      "naam": "Sportpark Pronsebroek",
+      "plaats": "Heerlerheide",
+      "bronnen": [
+        "Wikipedia (Engelstalig clubartikel)"
+      ]
+    },
+    "middelmors": {
+      "naam": "Sportpark Middelmors",
+      "plaats": "Rijnsburg",
+      "bronnen": [
+        "Wikipedia (Engelstalig clubartikel)"
+      ],
+      "notitie": "Rijnsburgse Boys speelt hier sinds 1957 (Wikipedia)."
+    },
+    "de-biezen": {
+      "naam": "Sportpark De Biezen",
+      "plaats": "Dongen",
+      "bronnen": [
+        "Wikipedia (Engelstalig clubartikel)"
+      ]
+    },
+    "industriestraat-tilburg": {
+      "naam": "Terrein aan de Industriestraat",
+      "plaats": "Tilburg",
+      "bronnen": [
+        "Nieuwsblad van het Zuiden 1956-12-31"
+      ]
+    },
+    "gemeentelijk-sportpark-klazienaveen": {
+      "naam": "Gemeentelijk Sportpark",
+      "plaats": "Klazienaveen",
+      "bronnen": [
+        "Limburgsch Dagblad 1968-10-07"
+      ]
     }
   },
   "thuisstadions": {
@@ -1094,6 +1297,24 @@
         "st": "oosterenkstadion",
         "van": "1970-07",
         "open": "Datum van het eerste duel in het Oosterenkstadion nazoeken; Transfermarkt geeft voor 1966–1970 Sportpark De Vrolijkheid (één bron)."
+      },
+      {
+        "st": "de-vrolijkheid",
+        "van": "1966-11-06",
+        "tot": "1966-11-06",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
+      },
+      {
+        "st": "de-vrolijkheid",
+        "van": "1969-03-02",
+        "tot": "1969-03-02",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
+      },
+      {
+        "st": "de-vrolijkheid",
+        "van": "1970-05-10",
+        "tot": "1970-05-10",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
       }
     ],
     "De Graafschap": [
@@ -1118,8 +1339,7 @@
       },
       {
         "st": "koning-willem-ii-stadion",
-        "van": "1996-07",
-        "open": "Openingsdatum Koning Willem II Stadion (1995?) nazoeken; daarna kan ook VVV-duel 1995-08-12 een stadion krijgen."
+        "van": "1995-06"
       }
     ],
     "NOAD": [
@@ -1127,19 +1347,31 @@
         "st": "gemeentelijk-sportpark-tilburg",
         "van": "1957-07",
         "tot": "1960-06"
+      },
+      {
+        "st": "industriestraat-tilburg",
+        "van": "1956-12-30",
+        "tot": "1956-12-30",
+        "notitie": "Vermoedelijk (één bron: Nieuwsblad van het Zuiden 1956-12-31; Transfermarkt noemt het Gemeentelijk Sportpark); besluit Dave 16-12-2026."
+      },
+      {
+        "st": "gemeentelijk-sportpark-tilburg",
+        "van": "1961-05-07",
+        "tot": "1961-05-07",
+        "notitie": "Vermoedelijk (één bron: Nieuwe Tilburgsche Courant 1961-05-08; Transfermarkt noemt Sportpark Longa); besluit Dave 16-12-2026."
       }
     ],
     "Vitesse": [
       {
         "st": "nieuw-monnikenhuize",
-        "van": "1967-07",
-        "tot": "1997-06",
-        "open": "Nieuw-Monnikenhuize vóór 1967 (duels 1956, 1962) nazoeken."
+        "van": "1950",
+        "tot": "1998-03-24",
+        "notitie": "Vitesse speelde hier 1950–1997 (Wikipedia)."
       },
       {
         "st": "gelredome",
-        "van": "1998-07",
-        "open": "Exacte verhuisdatum nazoeken; de grenzen liggen nu tussen de laatste en eerste bekende VVV-duels in beide stadions."
+        "van": "1998-03-25",
+        "notitie": "Geopend op 25-3-1998 met Vitesse – NAC 4-1 (Wikipedia)."
       }
     ],
     "SC Heerenveen": [
@@ -1241,8 +1473,7 @@
       {
         "st": "de-meer",
         "van": "1956-07",
-        "tot": "1994-06",
-        "open": "Duels 1954-11-28 en 1955-10-23: speelplaats nazoeken (De Meer of Olympisch Stadion)."
+        "tot": "1994-06"
       },
       {
         "st": "amsterdam-arena",
@@ -1331,6 +1562,12 @@
       {
         "st": "birkhoven",
         "van": "1966-07"
+      },
+      {
+        "st": "birkhoven",
+        "van": "1955-11-13",
+        "tot": "1955-11-13",
+        "notitie": "Vermoedelijk (één bron: afgeleid uit de duels van mei 1955 en juni 1961); besluit Dave 16-12-2026."
       }
     ],
     "SVV": [
@@ -1400,8 +1637,7 @@
     "Blauw Wit": [
       {
         "st": "olympisch-stadion-amsterdam",
-        "tot": "1966-06",
-        "open": "Transfermarkt noemt bij 1968 en 1972 het bijveld van het Olympisch Stadion."
+        "tot": "1966-06"
       }
     ],
     "DWS": [
@@ -1420,8 +1656,13 @@
     "FC Amsterdam": [
       {
         "st": "olympisch-stadion-amsterdam",
-        "tot": "1980-06",
-        "open": "Transfermarkt noemt bij 1981 en 1982 het bijveld van het Olympisch Stadion."
+        "tot": "1980-06"
+      },
+      {
+        "st": "bijveld-olympisch-stadion",
+        "van": "1981-04-20",
+        "tot": "1981-04-20",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
       }
     ],
     "Limburgia": [
@@ -1439,6 +1680,12 @@
       {
         "st": "de-heikant",
         "van": "2013-07"
+      },
+      {
+        "st": "de-heikant",
+        "van": "1986-11-16",
+        "tot": "1986-11-16",
+        "notitie": "Vermoedelijk (één bron: Wikipedia; Transfermarkt noemt \"Sportpark Noord\"); besluit Dave 16-12-2026."
       }
     ],
     "DHC": [
@@ -1456,6 +1703,172 @@
     "VCV Zeeland": [
       {
         "st": "irislaan"
+      }
+    ],
+    "FC Vlaardingen": [
+      {
+        "st": "floreslaan",
+        "van": "1963-10-27",
+        "tot": "1963-10-27",
+        "notitie": "Vermoedelijk (één bron: Nieuwe Vlaardingsche Courant: Fortuna speelde in mei 1964 nog aan de Floreslaan); besluit Dave 16-12-2026."
+      }
+    ],
+    "SC Drente": [
+      {
+        "st": "gemeentelijk-sportpark-klazienaveen",
+        "van": "1968-10-06",
+        "tot": "1968-10-06",
+        "notitie": "Vermoedelijk (één bron: Limburgsch Dagblad 1968-10-07; Transfermarkt noemt \"Mr. Ovingstraat\"); besluit Dave 16-12-2026."
+      }
+    ],
+    "VSV": [
+      {
+        "st": "schoonenberg",
+        "van": "1955-01-30",
+        "tot": "1955-01-30",
+        "notitie": "Vermoedelijk (één bron: De Telegraaf 1955-01-31); besluit Dave 16-12-2026."
+      }
+    ],
+    "EDO": [
+      {
+        "st": "noordersportpark",
+        "van": "1967-02-19",
+        "tot": "1967-02-19",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
+      },
+      {
+        "st": "noordersportpark",
+        "van": "1969-05-04",
+        "tot": "1969-05-04",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
+      },
+      {
+        "st": "noordersportpark",
+        "van": "1969-08-24",
+        "tot": "1969-08-24",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
+      },
+      {
+        "st": "noordersportpark",
+        "van": "1971-02-28",
+        "tot": "1971-02-28",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
+      },
+      {
+        "st": "noordersportpark",
+        "van": "1987-10-10",
+        "tot": "1987-10-10",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
+      }
+    ],
+    "Racing Club Heemstede": [
+      {
+        "st": "heemsteedse-sportpark",
+        "van": "1968-03-17",
+        "tot": "1968-03-17",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
+      },
+      {
+        "st": "heemsteedse-sportpark",
+        "van": "1970-10-04",
+        "tot": "1970-10-04",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
+      }
+    ],
+    "ZFC": [
+      {
+        "st": "hoornseveld",
+        "van": "1971-03-21",
+        "tot": "1971-03-21",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
+      },
+      {
+        "st": "westzanerdijk",
+        "van": "1967-02-05",
+        "tot": "1967-02-05",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
+      },
+      {
+        "st": "westzanerdijk",
+        "van": "1968-12-01",
+        "tot": "1968-12-01",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
+      },
+      {
+        "st": "westzanerdijk",
+        "van": "1969-12-28",
+        "tot": "1969-12-28",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
+      }
+    ],
+    "Wilhelmina": [
+      {
+        "st": "de-wolfsdonken",
+        "van": "1966-11-13",
+        "tot": "1966-11-13",
+        "notitie": "Vermoedelijk (één bron: Transfermarkt); besluit Dave 16-12-2026."
+      }
+    ],
+    "Blauw Geel '38": [
+      {
+        "st": "prins-willem-alexander-sportpark",
+        "van": "2017-09-21",
+        "tot": "2017-09-21",
+        "notitie": "Vermoedelijk (één bron: Wikipedia); besluit Dave 16-12-2026."
+      }
+    ],
+    "Excelsior Maassluis": [
+      {
+        "st": "dijkpolder",
+        "van": "2005-09-20",
+        "tot": "2005-09-20",
+        "notitie": "Vermoedelijk (één bron: Wikipedia); besluit Dave 16-12-2026."
+      }
+    ],
+    "Gemert": [
+      {
+        "st": "molenbroek",
+        "van": "2002-08-10",
+        "tot": "2002-08-10",
+        "notitie": "Vermoedelijk (één bron: Wikipedia); besluit Dave 16-12-2026."
+      }
+    ],
+    "OJC Rosmalen": [
+      {
+        "st": "de-groote-wielen",
+        "van": "2003-08-09",
+        "tot": "2003-08-09",
+        "notitie": "Vermoedelijk (één bron: Wikipedia); besluit Dave 16-12-2026."
+      },
+      {
+        "st": "de-groote-wielen",
+        "van": "2005-08-09",
+        "tot": "2005-08-09",
+        "notitie": "Vermoedelijk (één bron: Wikipedia); besluit Dave 16-12-2026."
+      }
+    ],
+    "RKSV Groene Ster": [
+      {
+        "st": "pronsebroek",
+        "van": "2019-10-30",
+        "tot": "2019-10-30",
+        "notitie": "Vermoedelijk (één bron: Wikipedia); besluit Dave 16-12-2026."
+      }
+    ],
+    "Rijnsburgse Boys": [
+      {
+        "st": "middelmors",
+        "van": "2004-08-07",
+        "tot": "2004-08-07",
+        "notitie": "Vermoedelijk (één bron: Wikipedia); besluit Dave 16-12-2026."
+      }
+    ],
+    "VV Dongen": [
+      {
+        "st": "de-biezen",
+        "van": "2022-10-20",
+        "tot": "2022-10-20",
+        "notitie": "Vermoedelijk (één bron: Wikipedia); besluit Dave 16-12-2026."
       }
     ]
   },
@@ -1561,6 +1974,221 @@
       "st": "polman-stadion",
       "bron": "Transfermarkt, Wikipedia – VVV-Venlo in het seizoen 2020/21",
       "notitie": "Bekerduel van NEC, gespeeld in Almelo (zonder publiek)."
+    },
+    "1954-11-28": {
+      "st": "de-meer",
+      "bron": "De Tijd 1954-11-29, Wikipedia"
+    },
+    "1955-10-23": {
+      "st": "de-meer",
+      "bron": "Dagblad voor Noord-Limburg 1955-10-24, Wikipedia"
+    },
+    "1956-05-06": {
+      "st": "olympisch-stadion-amsterdam",
+      "bron": "Het Parool 1956-05-07, Dagblad voor Noord-Limburg 1956-05-07"
+    },
+    "1958-08-31": {
+      "st": "olympisch-stadion-amsterdam",
+      "bron": "De Tijd 1958-09-01",
+      "notitie": "Transfermarkt noemt Sportpark Spieringhorn; De Tijd: Olympisch Stadion (DWS speelde er ook in 1959–1962)."
+    },
+    "1962-11-04": {
+      "st": "olympisch-stadion-amsterdam",
+      "bron": "De nieuwe Limburger 1962-11-05, Het Parool 1962-11-05",
+      "notitie": "Transfermarkt noemt Sportpark Spieringhorn."
+    },
+    "1968-03-09": {
+      "st": "bijveld-olympisch-stadion",
+      "bron": "Transfermarkt, De nieuwe Limburger 1968-03-11"
+    },
+    "1972-03-26": {
+      "st": "bijveld-olympisch-stadion",
+      "bron": "Transfermarkt, De Waarheid 1972-03-27, Het Parool 1972-03-27"
+    },
+    "1982-03-28": {
+      "st": "bijveld-olympisch-stadion",
+      "bron": "Transfermarkt, De Volkskrant 1982-03-29, Het Parool 1982-03-29"
+    },
+    "1963-04-07": {
+      "st": "floreslaan",
+      "bron": "Nieuwe Vlaardingsche Courant 1963-04-05 (agenda), Wikipedia"
+    },
+    "1972-08-16": {
+      "st": "marathonweg",
+      "bron": "Transfermarkt, Nieuwe Vlaardingsche Courant 1972-08-17"
+    },
+    "1980-11-30": {
+      "st": "marathonweg",
+      "bron": "Transfermarkt, Limburgsch Dagblad 1980-12-01"
+    },
+    "1966-09-18": {
+      "st": "marathonweg",
+      "bron": "Transfermarkt, Nieuwe Vlaardingsche Courant (agenda: Fortuna vanaf oktober 1965 aan de Marathonweg)"
+    },
+    "1968-11-17": {
+      "st": "marathonweg",
+      "bron": "Transfermarkt, Nieuwe Vlaardingsche Courant (agenda: Fortuna vanaf oktober 1965 aan de Marathonweg)"
+    },
+    "1970-12-20": {
+      "st": "marathonweg",
+      "bron": "Transfermarkt, Nieuwe Vlaardingsche Courant (agenda: Fortuna vanaf oktober 1965 aan de Marathonweg)"
+    },
+    "1972-03-05": {
+      "st": "marathonweg",
+      "bron": "Transfermarkt, Nieuwe Vlaardingsche Courant (agenda: Fortuna vanaf oktober 1965 aan de Marathonweg)"
+    },
+    "1974-04-28": {
+      "st": "marathonweg",
+      "bron": "Transfermarkt, Nieuwe Vlaardingsche Courant (agenda: Fortuna vanaf oktober 1965 aan de Marathonweg)"
+    },
+    "1974-09-15": {
+      "st": "marathonweg",
+      "bron": "Transfermarkt, Nieuwe Vlaardingsche Courant (agenda: Fortuna vanaf oktober 1965 aan de Marathonweg)"
+    },
+    "1976-04-17": {
+      "st": "marathonweg",
+      "bron": "Transfermarkt, Nieuwe Vlaardingsche Courant (agenda: Fortuna vanaf oktober 1965 aan de Marathonweg)"
+    },
+    "1980-01-27": {
+      "st": "marathonweg",
+      "bron": "Transfermarkt, Nieuwe Vlaardingsche Courant (agenda: Fortuna vanaf oktober 1965 aan de Marathonweg)"
+    },
+    "1967-04-30": {
+      "st": "harga",
+      "bron": "Transfermarkt, Het Vrije Volk 1968-12-16, Het Rotterdamsch Parool 1968-12-16 en 1971-06-07"
+    },
+    "1968-12-15": {
+      "st": "harga",
+      "bron": "Transfermarkt, Het Vrije Volk 1968-12-16, Het Rotterdamsch Parool 1968-12-16 en 1971-06-07"
+    },
+    "1969-10-26": {
+      "st": "harga",
+      "bron": "Transfermarkt, Het Vrije Volk 1968-12-16, Het Rotterdamsch Parool 1968-12-16 en 1971-06-07"
+    },
+    "1971-06-06": {
+      "st": "harga",
+      "bron": "Transfermarkt, Het Vrije Volk 1968-12-16, Het Rotterdamsch Parool 1968-12-16 en 1971-06-07"
+    },
+    "1955-05-15": {
+      "st": "birkhoven",
+      "bron": "De Gooi- en Eemlander 1955-05-16, De Maasbode 1955-05-16",
+      "notitie": "Transfermarkt noemt Sportpark Zielhorst."
+    },
+    "1961-06-01": {
+      "st": "birkhoven",
+      "bron": "Limburgsch Dagblad 1961-06-01, De Gooi- en Eemlander 1961-06-02",
+      "notitie": "Transfermarkt noemt Sportpark Zielhorst."
+    },
+    "1966-09-25": {
+      "st": "gemeentelijk-sportpark-tilburg",
+      "bron": "Transfermarkt (onder de naam Koning Willem II Stadion), Limburgsch Dagblad 1968-10-21"
+    },
+    "1968-10-20": {
+      "st": "gemeentelijk-sportpark-tilburg",
+      "bron": "Transfermarkt (onder de naam Koning Willem II Stadion), Limburgsch Dagblad 1968-10-21"
+    },
+    "1970-04-12": {
+      "st": "gemeentelijk-sportpark-tilburg",
+      "bron": "Transfermarkt (onder de naam Koning Willem II Stadion), Limburgsch Dagblad 1968-10-21"
+    },
+    "1971-05-02": {
+      "st": "gemeentelijk-sportpark-tilburg",
+      "bron": "Transfermarkt (onder de naam Koning Willem II Stadion), Limburgsch Dagblad 1968-10-21"
+    },
+    "1960-05-22": {
+      "st": "de-baandert",
+      "bron": "Transfermarkt, Dagblad voor Noord-Limburg 1960-05-23, De nieuwe Limburger 1964-02-17"
+    },
+    "1963-06-16": {
+      "st": "de-baandert",
+      "bron": "Transfermarkt, Dagblad voor Noord-Limburg 1960-05-23, De nieuwe Limburger 1964-02-17"
+    },
+    "1964-02-16": {
+      "st": "de-baandert",
+      "bron": "Transfermarkt, Dagblad voor Noord-Limburg 1960-05-23, De nieuwe Limburger 1964-02-17"
+    },
+    "1966-08-07": {
+      "st": "veldwijk",
+      "bron": "Tubantia 1966-08-08, Transfermarkt (onder de naam FBK Stadion)"
+    },
+    "1964-10-04": {
+      "st": "oosterenkstadion",
+      "bron": "Limburgsch Dagblad 1964-10-05 en 1968-12-30 (gemeentelijk sportpark aan de Ceintuurbaan), Wikipedia (Zwolsche Boys 1957–1970)",
+      "notitie": "Transfermarkt noemt in 1964 Sportpark Jo van Marle en in 1966 en 1968 het IJsseldelta Stadion (latere naam van dezelfde plek)."
+    },
+    "1966-10-09": {
+      "st": "oosterenkstadion",
+      "bron": "Limburgsch Dagblad 1964-10-05 en 1968-12-30 (gemeentelijk sportpark aan de Ceintuurbaan), Wikipedia (Zwolsche Boys 1957–1970)",
+      "notitie": "Transfermarkt noemt in 1964 Sportpark Jo van Marle en in 1966 en 1968 het IJsseldelta Stadion (latere naam van dezelfde plek)."
+    },
+    "1968-12-29": {
+      "st": "oosterenkstadion",
+      "bron": "Limburgsch Dagblad 1964-10-05 en 1968-12-30 (gemeentelijk sportpark aan de Ceintuurbaan), Wikipedia (Zwolsche Boys 1957–1970)",
+      "notitie": "Transfermarkt noemt in 1964 Sportpark Jo van Marle en in 1966 en 1968 het IJsseldelta Stadion (latere naam van dezelfde plek)."
+    },
+    "1967-03-05": {
+      "st": "gemeentelijk-sportpark-hilversum",
+      "bron": "Transfermarkt, Algemeen Dagblad 1969-12-15"
+    },
+    "1968-09-22": {
+      "st": "gemeentelijk-sportpark-hilversum",
+      "bron": "Transfermarkt, Algemeen Dagblad 1969-12-15"
+    },
+    "1969-12-14": {
+      "st": "gemeentelijk-sportpark-hilversum",
+      "bron": "Transfermarkt, Algemeen Dagblad 1969-12-15"
+    },
+    "1970-10-25": {
+      "st": "gemeentelijk-sportpark-hilversum",
+      "bron": "Transfermarkt, Algemeen Dagblad 1969-12-15"
+    },
+    "1967-06-04": {
+      "st": "gemeentelijk-sportpark-hilversum",
+      "bron": "Transfermarkt, Algemeen Dagblad 1969-12-15 (Gooiland in het Hilversumse sportpark)"
+    },
+    "1995-08-12": {
+      "st": "koning-willem-ii-stadion",
+      "bron": "Transfermarkt, Wikipedia (geopend 31-5-1995)"
+    },
+    "1963-09-29": {
+      "st": "de-blauwe-kei",
+      "bron": "Transfermarkt, Wikipedia"
+    },
+    "1966-08-27": {
+      "st": "de-blauwe-kei",
+      "bron": "Transfermarkt, Wikipedia"
+    },
+    "1968-08-25": {
+      "st": "de-blauwe-kei",
+      "bron": "Transfermarkt, Wikipedia"
+    },
+    "1970-03-15": {
+      "st": "de-blauwe-kei",
+      "bron": "Transfermarkt, Wikipedia"
+    },
+    "1970-09-06": {
+      "st": "de-blauwe-kei",
+      "bron": "Transfermarkt, Wikipedia"
+    },
+    "1988-10-01": {
+      "st": "panhuis",
+      "bron": "Transfermarkt, Wikipedia"
+    },
+    "1999-08-07": {
+      "st": "panhuis",
+      "bron": "Transfermarkt, Wikipedia"
+    },
+    "1984-10-20": {
+      "st": "de-westmaat",
+      "bron": "Transfermarkt, Wikipedia"
+    },
+    "1989-09-02": {
+      "st": "de-wetering-genemuiden",
+      "bron": "Transfermarkt, Wikipedia"
+    },
+    "1990-10-13": {
+      "st": "jaap-riedijk",
+      "bron": "Transfermarkt, Wikipedia"
     }
   }
 }

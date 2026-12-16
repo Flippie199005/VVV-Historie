@@ -576,7 +576,7 @@
      0,
      0,
      0,
-     "I46, U"
+     "I46, U83"
     ],
     [
      "Heini Schreurs",
@@ -584,12 +584,14 @@
      0,
      0,
      0,
-     "I"
+     "I83"
     ]
    ],
    "kranten": [
-    "Dagblad voor Noord-Limburg 1954-10-12"
-   ]
+    "Dagblad voor Noord-Limburg 1954-10-12",
+    "Gazet van Limburg 1954-10-11"
+   ],
+   "note": "Jenne Smit verving na rust Van den Wildenberg en viel zeven minuten voor tijd uit na een val (Gazet van Limburg 1954-10-11, één bron voor de minuut); Schreurs kwam voor hem in het veld."
   },
   {
    "d": "1954-10-17",

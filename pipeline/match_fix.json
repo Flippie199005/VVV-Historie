@@ -2123,7 +2123,68 @@
  },
  "1968-06-26|Racing Club Heemstede": {
   "a": 2500,
-  "note": "Beslissingswedstrijd degradatie (overgespeeld duel), gespeeld op het Vitesseterrein in Arnhem; RCH won in de derde verlenging (4-3), VVV degradeerde. Transfermarkt noemt VVV als thuisploeg, Wikipedia RCH. Volgens Limburgsch Dagblad maakte Horsels de 2-2 door een schot van De Goede van richting te veranderen. Aangekondigde opstelling (De nieuwe Limburger 26-6-1968): Swinkels; Van 't Hek, Pepels, Deenen, Raats; Löwin, Orval, Horsels; Verbong, Derix, Van Elst."
+  "note": "Beslissingswedstrijd degradatie (overgespeeld duel), gespeeld op het Vitesseterrein in Arnhem; RCH won in de derde verlenging (4-3), VVV degradeerde. Transfermarkt noemt VVV als thuisploeg, Wikipedia RCH. Volgens Limburgsch Dagblad maakte Horsels de 2-2 door een schot van De Goede van richting te veranderen. Aangekondigde opstelling (De nieuwe Limburger 26-6-1968): Swinkels; Van 't Hek, Pepels, Deenen, Raats; Löwin, Orval, Horsels; Verbong, Derix, Van Elst.",
+  "lu": [
+   [
+    "Frans Swinkels",
+    1
+   ],
+   [
+    "Jan van 't Hek",
+    1
+   ],
+   [
+    "Jo Pepels",
+    1
+   ],
+   [
+    "Ger Deenen",
+    1
+   ],
+   [
+    "Leo Raats",
+    1
+   ],
+   [
+    "Heinz Lowin",
+    1
+   ],
+   [
+    "André Orval",
+    1
+   ],
+   [
+    "Sef Horsels",
+    1
+   ],
+   [
+    "Jan Verbong",
+    1,
+    1
+   ],
+   [
+    "Frans Derix",
+    1,
+    1
+   ],
+   [
+    "Ton van Elst",
+    1
+   ],
+   [
+    "Don Burhenne",
+    0,
+    1,
+    0,
+    0,
+    "I"
+   ]
+  ],
+  "src_lu": 1,
+  "_lu_bron": "Voorlopige opstelling (besluit Dave 16-12-2026): de aangekondigde elf uit De nieuwe Limburger 1968-06-26. Don Burhenne maakte de 3-2 (De nieuwe Limburger 1968-06-28) en staat niet in de aankondiging; hij is als invaller zonder minuut toegevoegd. Wie hij verving of dat hij in de basis stond, is niet bekend.",
+  "een_bron_velden": [
+   "opstelling"
+  ]
  },
  "1978-05-06|Ferencváros": {
   "a": 2500,
@@ -3467,5 +3528,1331 @@
    }
   ],
   "_doelpunt_bron": "Doelpunten 23e en 55e minuut van Ahmed Ammi voor VVV (opstelling: Ammi 2 doelpunten); het clubarchief zette het duel als thuisduel van VVV, waardoor de doelpunten aan de verkeerde ploeg hingen."
+ },
+ "1991-05-18|FC Eindhoven": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Jos van Aerts"
+   },
+   {
+    "v": 1,
+    "k": "yr",
+    "pn": "Jos van Aerts",
+    "m": "44"
+   }
+  ],
+  "_kaart_bron": "Tweede gele kaart Van Aerts in de 44e minuut: Limburgsch Dagblad 1991-05-21 (geel in de 41e en 44e); 'pal voor rust' in Leeuwarder Courant, Het Parool, Trouw, De Telegraaf en Algemeen Dagblad 1991-05-21. Het uitslagenblok (De Volkskrant, Trouw, NRC, Nieuwsblad van het Noorden) geeft 54; besluit Dave 16-12-2026: 44, 54 is een typefout."
+ },
+ "1992-03-14|De Graafschap": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Geert Braem"
+   },
+   {
+    "v": 1,
+    "k": "yr",
+    "pn": "Geert Braem",
+    "m": "58"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Rob van der Kaay"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Jack Weerts"
+   }
+  ],
+  "_kaart_bron": "Tweede gele kaart Braem in de 58e minuut: Limburgsch Dagblad 1992-03-16 (één bron, besluit Dave 16-12-2026); Trouw en De Volkskrant 1992-03-16: na de 0-2 (57e).",
+  "een_bron_velden": [
+   "kaarten"
+  ]
+ },
+ "1995-05-13|ADO Den Haag": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Gerald Sibon"
+   },
+   {
+    "v": 1,
+    "k": "yr",
+    "pn": "Gerald Sibon",
+    "m": "43"
+   }
+  ],
+  "_kaart_bron": "Tweede gele kaart Sibon in de 43e minuut: De Volkskrant en Het Parool 1995-05-15."
+ },
+ "1995-09-08|PEC Zwolle": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Mendel Witzenhausen"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Maurice Rayer"
+   },
+   {
+    "v": 1,
+    "k": "yr",
+    "pn": "Maurice Rayer",
+    "m": "62"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Pol van Boekel"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Nico van der Meer"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Dogan Corneille"
+   }
+  ],
+  "_kaart_bron": "Tweede gele kaart Rayer in de 62e minuut: De Volkskrant, Trouw en Het Parool 1995-09-09."
+ },
+ "1996-09-28|RBC Roosendaal": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Nico van der Meer"
+   },
+   {
+    "v": 1,
+    "k": "yr",
+    "pn": "Nico van der Meer",
+    "m": "51"
+   }
+  ],
+  "_kaart_bron": "Tweede gele kaart Van der Meer in de 51e minuut: Algemeen Dagblad 1996-09-30 (één bron, besluit Dave 16-12-2026).",
+  "een_bron_velden": [
+   "kaarten"
+  ]
+ },
+ "1997-06-07|SC Cambuur": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "r",
+    "pn": "Winston Bakboord",
+    "m": "33"
+   }
+  ],
+  "_kaart_bron": "Rode kaart Bakboord in de 33e minuut: Algemeen Dagblad 1997-06-09 (één bron, besluit Dave 16-12-2026); het verslag: 'bijna een uur met tien man'.",
+  "een_bron_velden": [
+   "kaarten"
+  ]
+ },
+ "1999-08-17|Gemert": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Rein Baart"
+   },
+   {
+    "v": 1,
+    "k": "r",
+    "pn": "Rob Zegers",
+    "m": "61"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Lennart Nederkoorn"
+   },
+   {
+    "v": 1,
+    "k": "yr",
+    "pn": "Lennart Nederkoorn",
+    "m": "70"
+   }
+  ],
+  "_kaart_bron": "Tweede gele kaart Nederkoorn in de 70e minuut: Algemeen Dagblad 1999-08-18 (één bron, besluit Dave 16-12-2026).",
+  "een_bron_velden": [
+   "kaarten"
+  ]
+ },
+ "1999-11-27|FC Eindhoven": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Dave Joosten"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Maurice Rayer"
+   },
+   {
+    "v": 1,
+    "k": "yr",
+    "pn": "Maurice Rayer",
+    "m": "79"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Gerrie Schaap"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Maurice Hofman"
+   }
+  ],
+  "_kaart_bron": "Tweede gele kaart Rayer: het verslag in het Algemeen Dagblad van 1999-11-29 zegt 'na 79 minuten', het uitslagenblok in dezelfde krant 82; besluit Dave 16-12-2026: 79 (één bron).",
+  "een_bron_velden": [
+   "kaarten"
+  ]
+ },
+ "2000-10-14|SC Cambuur": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Rein Baart"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Jan van Raalte"
+   },
+   {
+    "v": 1,
+    "k": "yr",
+    "pn": "Jan van Raalte",
+    "m": "90"
+   }
+  ],
+  "_kaart_bron": "Tweede gele kaart Van Raalte in de 90e minuut: Algemeen Dagblad 2000-10-16 (één bron, besluit Dave 16-12-2026).",
+  "een_bron_velden": [
+   "kaarten"
+  ]
+ },
+ "2003-04-25|FC Den Bosch": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Nico Leijsten"
+   },
+   {
+    "v": 1,
+    "k": "yr",
+    "pn": "Nico Leijsten",
+    "m": "88"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Marcel Meeuwis"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Roy Grootaert"
+   }
+  ],
+  "_kaart_bron": "Tweede gele kaart Leijsten in de 88e minuut: Algemeen Dagblad 2003-04-26 (één bron, besluit Dave 16-12-2026).",
+  "een_bron_velden": [
+   "kaarten"
+  ]
+ },
+ "2006-04-21|De Graafschap": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Frank Broers"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Dirk-Jan Derksen"
+   },
+   {
+    "v": 1,
+    "k": "yr",
+    "pn": "Dirk-Jan Derksen",
+    "m": "55"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Karim Soltani"
+   }
+  ],
+  "_kaart_bron": "Rode kaart Derksen in de 55e minuut: Wikipedia – VVV-Venlo in het seizoen 2005/06 (één bron, besluit Dave 16-12-2026; Wikipedia noemt het een directe rode kaart, de opstelling heeft twee keer geel).",
+  "een_bron_velden": [
+   "kaarten"
+  ]
+ },
+ "2007-05-09|FC Den Bosch": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Karim Soltani"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Ferry de Regt"
+   },
+   {
+    "v": 1,
+    "k": "yr",
+    "pn": "Ferry de Regt",
+    "m": "90"
+   }
+  ],
+  "_kaart_bron": "Rode kaart De Regt in de 90e minuut: Wikipedia – VVV-Venlo in het seizoen 2006/07 (één bron, besluit Dave 16-12-2026).",
+  "een_bron_velden": [
+   "kaarten"
+  ]
+ },
+ "1954-11-28|Ajax": {
+  "ev": [
+   {
+    "m": "30",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Ton van den Hurk",
+    "f": "pen"
+   },
+   {
+    "m": null,
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Van der Wel"
+   },
+   {
+    "m": null,
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Burgers"
+   },
+   {
+    "m": "65",
+    "s": [
+     2,
+     2
+    ],
+    "v": 1,
+    "pn": "Gijs Nass"
+   },
+   {
+    "m": "80",
+    "s": [
+     2,
+     3
+    ],
+    "v": 1,
+    "pn": "Jan Schatorjé"
+   }
+  ],
+  "_ev_bron": "0-1 na 30 minuten (Het Parool, De Maasbode; Algemeen Handelsblad 28), 2-2 na 20 minuten in de tweede helft (Dagblad voor Noord-Limburg, De Gooi- en Eemlander, De Maasbode), 2-3 tien minuten voor het einde (Gazet van Limburg, Dagblad voor Noord-Limburg; De Gooi- en Eemlander: een kwartier). Besluit Dave 16-12-2026: 80."
+ },
+ "1954-12-05|FC Den Bosch": {
+  "ev": [
+   {
+    "m": null,
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Gijs Nass"
+   },
+   {
+    "m": "17",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Gijs Nass"
+   },
+   {
+    "m": "35",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Coy Koopal"
+   },
+   {
+    "m": null,
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Gerrit Akkermans"
+   }
+  ],
+  "_ev_bron": "2-0 in de 17e en 3-0 na 35 minuten: Limburgsch Dagblad (één bron). De 1-0: Limburgsch Dagblad 11e, Dagblad De Stem 14e minuut; niet ingevuld.",
+  "een_bron_velden": [
+   "doelpunten"
+  ]
+ },
+ "1955-01-02|RBC Roosendaal": {
+  "ev": [
+   {
+    "m": "69",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Coy Koopal"
+   },
+   {
+    "m": "82",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jeu Sijbers"
+   },
+   {
+    "m": "88",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Jan Klaassens"
+   }
+  ],
+  "_ev_bron": "Limburgsch Dagblad: 1-0 na 24 minuten, 2-0 dertien minuten later, 3-0 twee minuten voor het einde; De Telegraaf: rust 0-0, dus geteld vanaf de rust (één bron voor de minuten).",
+  "een_bron_velden": [
+   "doelpunten"
+  ]
+ },
+ "1955-01-30|VSV": {
+  "ev": [
+   {
+    "m": "48",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Gerrit Schencke"
+   },
+   {
+    "m": "75",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Gerrit Schencke"
+   }
+  ],
+  "_ev_bron": "0-1 drie minuten na de hervatting: Dagblad voor Noord-Limburg (één bron; De Volkskrant: na rust; Nieuwe Haarlemsche Courant: 'zesde minuut'). 0-2 een kwartier voor tijd: Dagblad voor Noord-Limburg, Het Parool, Nieuwe Haarlemsche Courant.",
+  "een_bron_velden": [
+   "doelpunten"
+  ]
+ },
+ "1955-02-06|De Graafschap": {
+  "ev": [
+   {
+    "m": "17",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Coy Koopal"
+   },
+   {
+    "m": "42",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Gerrit Akkermans"
+   },
+   {
+    "m": null,
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Faber"
+   },
+   {
+    "m": null,
+    "s": [
+     2,
+     2
+    ],
+    "v": 0,
+    "p": "Epi Jansen"
+   },
+   {
+    "m": "87",
+    "s": [
+     3,
+     2
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   }
+  ],
+  "_ev_bron": "1-0 in de 17e minuut: Twentsch dagblad Tubantia; 2-0 in de 42e en 3-2 drie minuten voor tijd: Gazet van Limburg (elk één bron).",
+  "een_bron_velden": [
+   "doelpunten"
+  ]
+ },
+ "1955-11-13|SC Amersfoort": {
+  "ev": [
+   {
+    "m": "20",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Coy Koopal"
+   },
+   {
+    "m": "65",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Jozef Theuws"
+   }
+  ],
+  "_ev_bron": "0-1 in de 20e minuut (Dagblad voor Noord-Limburg, De Gooi- en Eemlander; Limburgsch Dagblad 19e), 0-2 twintig minuten na rust (alle drie)."
+ },
+ "1956-04-22|NOAD": {
+  "ev": [
+   {
+    "m": "1",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": "30",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Coy Koopal"
+   },
+   {
+    "m": "31",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   },
+   {
+    "m": "62",
+    "s": [
+     0,
+     4
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   },
+   {
+    "m": "65",
+    "s": [
+     0,
+     5
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": "89",
+    "s": [
+     0,
+     6
+    ],
+    "v": 1,
+    "pn": "Gijs Nass"
+   }
+  ],
+  "_ev_bron": "Scoreverloop volgens Limburgsch Dagblad en De nieuwe Limburger; Teeuwen twee doelpunten en Koopal één (ook Nieuwsblad van het Zuiden; de Nieuwe Tilburgsche Courant schrijft de 0-5 aan Koopal toe). Besluit Dave 16-12-2026.",
+  "lu": [
+   [
+    "Frans Swinkels",
+    1
+   ],
+   [
+    "Piet Gubbels",
+    1
+   ],
+   [
+    "Hay Lamberts",
+    1
+   ],
+   [
+    "Willy Heger",
+    1
+   ],
+   [
+    "Ton van den Hurk",
+    1
+   ],
+   [
+    "Jan Klaassens",
+    1
+   ],
+   [
+    "Hans Sleven",
+    1,
+    2
+   ],
+   [
+    "Herman Teeuwen",
+    1,
+    2
+   ],
+   [
+    "Coy Koopal",
+    1,
+    1
+   ],
+   [
+    "Gijs Nass",
+    1,
+    1
+   ],
+   [
+    "Jan Schatorjé",
+    1
+   ]
+  ]
+ },
+ "1956-08-19|SC Irene": {
+  "ev": [
+   {
+    "m": "54",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Leo Snijders"
+   }
+  ],
+  "_ev_bron": "Negen minuten na rust: De nieuwe Limburger (één bron; Dagblad voor Noord-Limburg: na tien minuten).",
+  "een_bron_velden": [
+   "doelpunten"
+  ]
+ },
+ "1956-11-25|PSV": {
+  "ev": [
+   {
+    "m": "35",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Willy Heger"
+   }
+  ],
+  "_ev_bron": "35e minuut: De Maasbode en Het Vrije Volk; De Telegraaf zegt 38e."
+ },
+ "1957-01-01|Oldenzaal": {
+  "ev": [
+   {
+    "m": "20",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans de Bruin"
+   },
+   {
+    "m": "40",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Faas Wilkes"
+   },
+   {
+    "m": "60",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Jozef Theuws"
+   },
+   {
+    "m": "78",
+    "s": [
+     0,
+     4
+    ],
+    "v": 1,
+    "pn": "Jozef Theuws"
+   }
+  ],
+  "_ev_bron": "Scoreverloop: Het Rotterdamsch Parool (één bron; Dagblad voor Noord-Limburg: 0-1 na een kwartier).",
+  "een_bron_velden": [
+   "doelpunten"
+  ]
+ },
+ "1957-09-22|PSV": {
+  "ev": [
+   {
+    "m": "26",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Willy Erkens"
+   },
+   {
+    "m": "35",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Willy Erkens"
+   },
+   {
+    "m": "50",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Faas Wilkes"
+   },
+   {
+    "m": "65",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Jan Seelen"
+   },
+   {
+    "m": "74",
+    "s": [
+     4,
+     1
+    ],
+    "v": 0,
+    "p": "Piet Fransen"
+   }
+  ],
+  "_ev_bron": "Spelbeloop Algemeen Dagblad: 26 en 35 Erkens (ook Limburgsch Dagblad resp. De Maasbode), 50 Wilkes, 65 Seelen, 74 Fransen 4-1 (één bron). Volgorde aangepast aan de kranten (besluit Dave 16-12-2026).",
+  "een_bron_velden": [
+   "doelpunten"
+  ]
+ },
+ "1957-10-06|Elinkwijk": {
+  "ev": [
+   {
+    "m": null,
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Michel Kruin"
+   },
+   {
+    "m": "5",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Sveinung Aarnseth"
+   },
+   {
+    "m": "37",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Sveinung Aarnseth"
+   },
+   {
+    "m": null,
+    "s": [
+     2,
+     2
+    ],
+    "v": 0,
+    "p": "Bertus van Beek"
+   },
+   {
+    "m": null,
+    "s": [
+     3,
+     2
+    ],
+    "v": 1,
+    "pn": "Sveinung Aarnseth"
+   }
+  ],
+  "_ev_bron": "Elinkwijk scoorde in de eerste minuten 0-1; 1-1 vier minuten later (Limburgsch Dagblad; Dagblad voor Noord-Limburg: na vier minuten), 2-1 in de 37e (Limburgsch Dagblad; De nieuwe Limburger 36e), daarna 2-2 Van Beek en 3-2. Volgorde aangepast aan de kranten (besluit Dave 16-12-2026); welke Utrechter de 0-1 maakte, noemen de verslagen niet met zekerheid.",
+  "een_bron_velden": [
+   "doelpunten"
+  ]
+ },
+ "1957-11-03|Fortuna '54": {
+  "ev": [
+   {
+    "m": null,
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Jean Munsters"
+   },
+   {
+    "m": "54",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Karl-Heinz Spikofski"
+   },
+   {
+    "m": "61",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Jan Seelen"
+   },
+   {
+    "m": "74",
+    "s": [
+     2,
+     2
+    ],
+    "v": 0,
+    "p": "Bob Jongen"
+   }
+  ],
+  "_ev_bron": "Rust 1-0; 1-1 negen minuten na rust, 1-2 in de zestiende en 2-2 in de negenentwintigste minuut van de tweede helft (Nieuwe Haarlemsche Courant en De Tijd, zelfde tekst; Dagblad voor Noord-Limburg: 1-1 in de zesde minuut). Volgorde aangepast aan de kranten (besluit Dave 16-12-2026); welke Fortuna-speler welk doelpunt maakte, is niet nagezocht.",
+  "een_bron_velden": [
+   "doelpunten"
+  ]
+ },
+ "1959-09-27|FC Volendam": {
+  "ev": [
+   {
+    "m": "24",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Harrie Heijnen"
+   },
+   {
+    "m": "48",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Harmen 'Poes' Veerman"
+   },
+   {
+    "m": "55",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   }
+  ],
+  "_ev_bron": "Spelbeloop Algemeen Dagblad: 24 Heijnen 0-1, 48 Veerman 1-1, 55 Sleven 1-2 (De nieuwe Limburger: 1-2 in de tiende minuut na rust; De Volkskrant dezelfde volgorde). Volgorde aangepast aan de kranten (besluit Dave 16-12-2026).",
+  "een_bron_velden": [
+   "doelpunten"
+  ]
+ },
+ "1960-03-13|Fortuna '54": {
+  "ev": [
+   {
+    "m": null,
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Bram Appel"
+   },
+   {
+    "m": "40",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Graham Edwards"
+   },
+   {
+    "m": null,
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Spitz Kohn"
+   },
+   {
+    "m": "68",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0,
+    "p": "Henk Angenent"
+   },
+   {
+    "m": "84",
+    "s": [
+     4,
+     1
+    ],
+    "v": 0,
+    "p": "Faas Wilkes"
+   }
+  ],
+  "_ev_bron": "Volgorde Appel, Edwards, Kohn, Angenent, Wilkes (Algemeen Dagblad, Nieuwsblad van het Zuiden, De Telegraaf); 40, 68 en 84 in beide scoreverlopen. Appel (10 of 9) en Kohn (67 of 66) verschillen een minuut en zijn niet ingevuld. Volgorde aangepast aan de kranten (besluit Dave 16-12-2026)."
+ },
+ "1960-08-14|De Valk": {
+  "ev": [
+   {
+    "m": null,
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jan Schatorjé"
+   },
+   {
+    "m": "60",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Bennie Slaats"
+   },
+   {
+    "m": null,
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": null,
+    "s": [
+     0,
+     4
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   }
+  ],
+  "_ev_bron": "0-2 een kwartier na rust: Dagblad voor Noord-Limburg (één bron); rust 0-1: Het Vrije Volk.",
+  "een_bron_velden": [
+   "doelpunten"
+  ]
+ },
+ "1962-08-26|Excelsior": {
+  "ev": [
+   {
+    "m": "8",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jac Verheijden"
+   },
+   {
+    "m": "23",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "f": "ed"
+   },
+   {
+    "m": "24",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Jan van den Heuvel"
+   },
+   {
+    "m": "29",
+    "s": [
+     0,
+     4
+    ],
+    "v": 1,
+    "pn": "Willy Heesakkers"
+   },
+   {
+    "m": "66",
+    "s": [
+     0,
+     5
+    ],
+    "v": 1,
+    "f": "ed"
+   },
+   {
+    "m": "84",
+    "s": [
+     0,
+     6
+    ],
+    "v": 1,
+    "pn": "Jac Verheijden"
+   }
+  ],
+  "_ev_bron": "De nieuwe Limburger: 8e, 23e (eigen doelpunt Lagerwaard), een minuut later 0-3, 21 minuten na rust (eigen doelpunt Visser), zes minuten voor het einde; Het Vrije Volk: 0-4 vijf minuten na de 0-3 (elk één bron).",
+  "een_bron_velden": [
+   "doelpunten"
+  ]
+ },
+ "1962-09-02|Go Ahead Eagles": {
+  "ev": [
+   {
+    "m": "35",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Joop Butter"
+   },
+   {
+    "m": "37",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "André Orval"
+   },
+   {
+    "m": null,
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Jan van den Heuvel"
+   },
+   {
+    "m": null,
+    "s": [
+     2,
+     2
+    ],
+    "v": 0,
+    "p": "Joop Butter"
+   }
+  ],
+  "_ev_bron": "0-1 in de 35e minuut (De nieuwe Limburger), 1-1 twee minuten later (De nieuwe Limburger, Nieuwe Haarlemsche Courant)."
+ },
+ "1963-09-08|RBC Roosendaal": {
+  "ev": [
+   {
+    "m": "21",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Gerard Désar"
+   },
+   {
+    "m": "41",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0,
+    "p": "Kees Vermunt"
+   },
+   {
+    "m": "60",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Dick Schenkel"
+   }
+  ],
+  "_ev_bron": "Doelpunten De nieuwe Limburger: 21, 41, 60; De Tijd De Maasbode: 1-2 een kwartier na rust."
+ },
+ "1963-09-15|Holland Sport": {
+  "ev": [
+   {
+    "m": null,
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Piet van der Maas"
+   },
+   {
+    "m": null,
+    "s": [
+     2,
+     0
+    ],
+    "v": 0,
+    "p": "Henk de Visser"
+   },
+   {
+    "m": "75",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Arie de Oude"
+   }
+  ],
+  "_ev_bron": "2-1 een kwartier voor het einde: Het Vrije Volk, Algemeen Dagblad; De nieuwe Limburger: na ongeveer dertig minuten in de tweede helft."
+ },
+ "1964-10-11|FC Eindhoven": {
+  "ev": [
+   {
+    "m": "30",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Dick Schenkel"
+   },
+   {
+    "m": "45",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Thieu Soers"
+   },
+   {
+    "m": "49",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Jan Verbong"
+   },
+   {
+    "m": "74",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Bennie Slaats"
+   },
+   {
+    "m": "81",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Dick Schenkel"
+   }
+  ],
+  "_ev_bron": "Score De nieuwe Limburger: 30, 45, 49, 74, 81; Limburgsch Dagblad: 2-1 vier minuten na rust."
+ },
+ "1965-01-31|FC Volendam": {
+  "ev": [
+   {
+    "m": "17",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Derix"
+   },
+   {
+    "m": "36",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Dick Tol",
+    "f": "pen"
+   },
+   {
+    "m": "50",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Jannie Schilder"
+   },
+   {
+    "m": "56",
+    "s": [
+     2,
+     2
+    ],
+    "v": 1,
+    "pn": "Jan van der Meij"
+   },
+   {
+    "m": "61",
+    "s": [
+     2,
+     3
+    ],
+    "v": 1,
+    "pn": "Jan Verbong"
+   },
+   {
+    "m": "64",
+    "s": [
+     2,
+     4
+    ],
+    "v": 1,
+    "pn": "Jan Verbong"
+   },
+   {
+    "m": "80",
+    "s": [
+     3,
+     4
+    ],
+    "v": 0,
+    "p": "Jannie Schilder",
+    "f": "pen"
+   },
+   {
+    "m": "86",
+    "s": [
+     4,
+     4
+    ],
+    "v": 0,
+    "p": "Dick Tol"
+   }
+  ],
+  "_ev_bron": "0-1 in de 17e minuut (De nieuwe Limburger; Limburgsch Dagblad: na een kwartier), 1-1 strafschop in de 36e (Nieuwe Haarlemsche Courant), 2-1 vijf minuten na rust (Limburgsch Dagblad), 2-2 zes minuten later, 2-3 vijf en 2-4 nog drie minuten later (Nieuwe Haarlemsche Courant), 3-4 strafschop tien en 4-4 vier minuten voor tijd (De nieuwe Limburger). Elk één bron.",
+  "een_bron_velden": [
+   "doelpunten"
+  ]
+ },
+ "1977-12-17|Go Ahead Eagles": {
+  "ev": [
+   {
+    "m": null,
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Cees van Kooten"
+   },
+   {
+    "m": "71",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Huib Janssen"
+   },
+   {
+    "m": "76",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Jan Groeneweg"
+   }
+  ],
+  "_ev_bron": "71 en 76: Algemeen Dagblad en Trouw; de 1-0 (45 of 44) verschilt en is niet ingevuld."
  }
 }

@@ -214,7 +214,40 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   beoordeeld; CONTROLE 220 → 55. Twee kranten tegen de site: VVV – Rohda Raalte 9-10-1982 is nu 1.400 toeschouwers
   en 4-0 in de 83e minuut (Algemeen Dagblad + Leeuwarder Courant; was 1.600 en 84e).
 
+- **Open punten nagezocht en ingevoerd op besluit van Dave (16-12-2026, tweede ronde):**
+  - **Voorzitters** (`club.txt`): Van Daalen tot 28-9-1959, Tjen Tjauw Min 1959-60 t/m 1962-63 (was 1955–1959 commissaris amateurvoetbal),
+    Van Stokkum vanaf 2-2-1963, Vlaminckx t/m 1994-95, Wintels 1995-96 t/m 1997-98, Van Knippenberg waarnemend 1998-99, Geraeds
+    1999-2000 t/m 2002-03, Berden 2003-04 t/m 2017-18 (25-6-2003 tot 1-7-2018). Vanaf 2018 geldt de voorzitter van de raad van
+    commissarissen als voorzitter: Gutterswijk-Luiten (1-7-2018 tot maart 2024), Oehlen (tot en met 2025-26), Van Knippenberg (2026-27,
+    één bron: clubsite; datum van de wissel onbekend). Sprengers begint nu in 1981-82, Beusker houdt 1980-81 (alleen Wikipedia).
+    Van Knippenberg heeft `rollen`; `build_controle.py` telt bij iemand met `rollen` alleen de seizoenen met soort `Z` als voorzitter.
+  - **Rode kaarten** (`match_fix.json`): 12 minuten ingevuld, 23 → 11 zonder minuut. Twee kranten: Sibon 43' (1995), Rayer 62' (1995),
+    Van Aerts 44' (1991, besluit Dave). Eén bron (`een_bron_velden: ["kaarten"]`): Braem 58', Van der Meer 51', Bakboord 33' (1997),
+    Nederkoorn 70', Rayer 79' (1999, besluit Dave), Van Raalte 90', Leijsten 88', Derksen 55', De Regt 90'.
+  - **Scoreverlopen met minuten** (`match_fix.json`, 23 duels 1954–1977): eerste doelpunt zonder minuut 31 → 4. Volgorde aangepast aan de
+    kranten bij VVV–PSV 1957, VVV–Elinkwijk 1957, Fortuna '54–VVV 1957 en 1960, Volendam–VVV 1959; NOAD–VVV 1956: Teeuwen 2, Koopal 1
+    (kranten en voetbalarchieven.nl). Minuten uit één krant hebben `een_bron_velden: ["doelpunten"]`; de bron per duel staat in `_ev_bron`.
+  - **Stadions** (`stadions.json`): zonder stadion 130 → 45. Per duel vastgelegd (twee bronnen) in `wedstrijden`; voorstellen uit één bron
+    als periode van één dag in `thuisstadions` (komt als `afgeleid`, "vermoedelijk"). 25 stadions erbij in het register. Vitesse: Nieuw-Monnikenhuize
+    vanaf 1950, GelreDome vanaf 25-3-1998; Koning Willem II Stadion geopend 31-5-1995; naam Seacon Stadion bekendgemaakt in de week van 14–20-3-2005.
+  - **Wissels en opstelling:** NBVB 10-10-1954: Smit `I46, U83`, Schreurs `I83` (Gazet van Limburg, één bron). VVV–RCH 26-6-1968: de aangekondigde
+    elf als voorlopige opstelling, Don Burhenne (maker 3-2) als invaller zonder minuut (`een_bron_velden: ["opstelling"]`).
+  - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
+
 **Openstaand**
+  - **Na de tweede ronde van 16-12-2026 nog open:**
+    - Stadions: 45 profduels. Tegenstrijdig: FC Dordrecht 1967/1971 (Transfermarkt Reeweg-Oost, Wikipedia Krommedijk) en Velox 1963–65
+      (Transfermarkt Galgenwaard/Koningsweg, geen krant). Alleen Transfermarkt of niets: zie de lijst van `check.py`.
+    - Rode kaart zonder minuut (11): Bakboord 1996, Kemble 1997, Rayer 2000, Linssen 2000 en 2002, Hoekstra 2001, Grootaert 2001, Leemans 2003,
+      Jans 2003, Opoku 2016 en Evers 25-10-2001 (Algemeen Dagblad tegenstrijdig: rood in de 58e, doelpunt in de 67e; Dave: open laten).
+    - Eerste doelpunt zonder minuut (4): Zorgvliet (Tiglieja 1957), Koppers (Standaard 1962: 48' in twee kranten, maar het scoreverloop is niet
+      compleet te maken en daarom niet ingevoerd), Derix (Sittardia 1964), Van Elst (AGOVV 27-5-1969).
+    - Niet ingevoerd: scoreverloop VVV–Ferencváros/Vasas 6-5-1978 (Limburgsch Dagblad en Het Vrije Volk 8-5-1978; de minuten verschillen
+      deels en er is geen opstelling). Opstellingen RCH 23-6-1968 en Intertoto 1978 (4 duels): niet gevonden; 16 debuten blijven `zeker: false`.
+    - Wisselminuten AGOVV–VVV 16-11-1969: geen verslag. Geboortedatums van de 10 profspelers: niets gevonden (Anderheggen: 23 jaar in augustus 1965).
+    - Voorzitters: begin van Sprengers/1980-81 en de datum Oehlen → Van Knippenberg.
+    - De voorzitterslijst en de kaartminuten van Derksen en De Regt uit de Nederlandse Wikipedia zijn overgenomen uit zoekresultaten (de pagina
+      was niet te openen); nog op de pagina zelf nalopen.
   - **Uit de ronde van 16-12-2026:**
     - Stadions: 130 profduels zonder stadion, vooral bekerduels bij amateurclubs (één bron: Transfermarkt) en vroege seizoenen
       (Ajax 1954/55, Vitesse 1956/62, RBC 1955, Helmond 1958/66, Dordrecht 1967/71 (Transfermarkt: Reeweg-Oost), PEC 1966–70,
@@ -336,6 +369,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **C, D en ontwerp (16-12-2026): veld `een_bron_velden`** bij profduels in `data.json` (`["kaarten"]`, `["doelpunten"]`, `["opstelling"]`; zie DATAMODEL): gegevens die op besluit van Dave op één bron rusten. Graag bij dat gegeven "één bron" tonen. **C:** mag dit zo blijven, of hoort het in de beheerlaag? En `rollen` met soort `Z` bij Nico van Knippenberg (waarnemend voorzitter 1998-99, voorzitter raad van commissarissen 2026-27): `stats.json`/de frontends tonen hem nu niet als voorzitter omdat zijn hoofdfunctie `B` is.
 
 - **E – VI-posters:** "Alex Nkume" = `alexander-emenike`, "Joop Hendriks" (1970-71) = `joop-hendricks`; kan gekoppeld worden.
   De andere namen op de posters hebben geen officieel duel en blijven in het bijschrift. Foto `b1631` hoort bij 1956-01-29 (klopt).

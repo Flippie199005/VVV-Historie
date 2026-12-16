@@ -801,6 +801,41 @@
     "noemt 'Antoon van der Hurk' (site: Ton van den Hurk)"
    ],
    "notitie": "Bijschrift: het elftal dat in de eerste wedstrijd na de fusie Ajax in Amsterdam met 2-3 versloeg. Staand: Mon Heger (grensrechter), Jeu Sijbers, Gijs Nass, Willy Heger, Piet Gubbels, Coy Koopal, Jan Schatorjé, Jan Klaassens en trainer Ferdi Silz; gehurkt: Antoon van der Hurk, Frans Swinkels, Herman Teeuwen en Jenne Smit."
+  },
+  {
+   "naam": "Gazet van Limburg",
+   "datum": "1954-11-29",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1954-11-29",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De Gooi- en Eemlander",
+   "datum": "1954-11-29",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De Maasbode",
+   "datum": "1954-11-29",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1954-11-29",
+   "velden": [
+    "doelpunten"
+   ]
   }
  ],
  "2008-09-24|FC Volendam": [
@@ -2301,6 +2336,14 @@
    "delpher": "MMCC01:048148021:mpeg21:a00207",
    "velden": [],
    "notitie": "aangekondigde opstelling (voor de wedstrijd)"
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1968-06-26",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "aangekondigde opstelling"
   }
  ],
  "1978-05-06|Ferencváros": [
@@ -6716,6 +6759,555 @@
     "uitslag"
    ],
    "notitie": "Delpher dateert dit verslag op 26-1-1956 (twee edities), maar het beschrijft het duel van 29-1: de voorbeschouwing van 27-1 en de verslagen van 30-1 bevestigen die datum."
+  }
+ ],
+ "1991-05-18|FC Eindhoven": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "1991-05-21"
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "1991-05-21"
+  },
+  {
+   "naam": "Het Parool",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "1991-05-21"
+  }
+ ],
+ "1992-03-14|De Graafschap": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "1992-03-16"
+  }
+ ],
+ "1995-05-13|ADO Den Haag": [
+  {
+   "naam": "De Volkskrant",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "1995-05-15"
+  },
+  {
+   "naam": "Het Parool",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "1995-05-15"
+  }
+ ],
+ "1995-09-08|PEC Zwolle": [
+  {
+   "naam": "De Volkskrant",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "1995-09-09"
+  },
+  {
+   "naam": "Trouw",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "1995-09-09"
+  },
+  {
+   "naam": "Het Parool",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "1995-09-09"
+  }
+ ],
+ "1996-09-28|RBC Roosendaal": [
+  {
+   "naam": "Algemeen Dagblad",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "1996-09-30"
+  }
+ ],
+ "1997-06-07|SC Cambuur": [
+  {
+   "naam": "Algemeen Dagblad",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "1997-06-09"
+  }
+ ],
+ "1999-08-17|Gemert": [
+  {
+   "naam": "Algemeen Dagblad",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "1999-08-18"
+  }
+ ],
+ "1999-11-27|FC Eindhoven": [
+  {
+   "naam": "Algemeen Dagblad",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "1999-11-29"
+  }
+ ],
+ "2000-10-14|SC Cambuur": [
+  {
+   "naam": "Algemeen Dagblad",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "2000-10-16"
+  }
+ ],
+ "2003-04-25|FC Den Bosch": [
+  {
+   "naam": "Algemeen Dagblad",
+   "velden": [
+    "kaarten"
+   ],
+   "datum": "2003-04-26"
+  }
+ ],
+ "2006-04-21|De Graafschap": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2005/06",
+   "velden": [
+    "kaarten"
+   ]
+  }
+ ],
+ "2007-05-09|FC Den Bosch": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2006/07",
+   "velden": [
+    "kaarten"
+   ]
+  }
+ ],
+ "1954-12-05|FC Den Bosch": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1954-12-06",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1955-01-02|RBC Roosendaal": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1955-01-03",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1955-01-03",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1955-01-30|VSV": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1955-01-31",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1955-01-31",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Nieuwe Haarlemsche Courant",
+   "datum": "1955-01-31",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1955-02-06|De Graafschap": [
+  {
+   "naam": "Gazet van Limburg",
+   "datum": "1955-02-07",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Twentsch dagblad Tubantia",
+   "datum": "1955-02-07",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1955-11-13|SC Amersfoort": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1955-11-14",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De Gooi- en Eemlander",
+   "datum": "1955-11-14",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1955-11-14",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1956-04-22|NOAD": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1956-04-23",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1956-04-23",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Zuiden",
+   "datum": "1956-04-23",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1956-08-19|SC Irene": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1956-08-20",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1956-08-20",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1956-11-25|PSV": [
+  {
+   "naam": "De Maasbode",
+   "datum": "1956-11-26",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1956-11-26",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1957-01-01|Oldenzaal": [
+  {
+   "naam": "Het Rotterdamsch Parool",
+   "datum": "1957-01-02",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1957-09-22|PSV": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1957-09-23",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1957-09-23",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De Maasbode",
+   "datum": "1957-09-23",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1957-10-06|Elinkwijk": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1957-10-07",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1957-10-07",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-10-07",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1957-11-03|Fortuna '54": [
+  {
+   "naam": "Nieuwe Haarlemsche Courant",
+   "datum": "1957-11-04",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De Tijd",
+   "datum": "1957-11-04",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-11-04",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1959-09-27|FC Volendam": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1959-09-28",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1959-09-28",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1959-09-28",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1960-03-13|Fortuna '54": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1960-03-14",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Nieuwsblad van het Zuiden",
+   "datum": "1960-03-14",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1960-03-14",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1960-08-14|De Valk": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1960-08-16",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1960-08-15",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1962-08-26|Excelsior": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1962-08-27",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1962-08-27",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1962-09-02|Go Ahead Eagles": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1962-09-03",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Nieuwe Haarlemsche Courant",
+   "datum": "1962-09-03",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1963-09-08|RBC Roosendaal": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1963-09-09",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De Tijd De Maasbode",
+   "datum": "1963-09-09",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1963-09-15|Holland Sport": [
+  {
+   "naam": "Het Vrije Volk",
+   "datum": "1963-09-16",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1963-09-16",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1963-09-16",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1964-10-11|FC Eindhoven": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1964-10-12",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1964-10-12",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1965-01-31|FC Volendam": [
+  {
+   "naam": "Nieuwe Haarlemsche Courant",
+   "datum": "1965-02-01",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1965-02-01",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1965-02-01",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1977-12-17|Go Ahead Eagles": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1977-12-19",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "Trouw",
+   "datum": "1977-12-19",
+   "velden": [
+    "doelpunten"
+   ]
   }
  ]
 }
