@@ -108,6 +108,16 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   // bestuur: zoeken en filteren zoals bij spelers en trainers
   await go(nw,'#/personen/bestuur');{const q=nw.document.querySelector('#bf input[type=search]');ok(q&&nw.document.querySelector('#bf-dec'),'bestuur: zoekveld en periodefilter');const nB=DD.staff.filter(x=>x.f==='Z'||x.f==='B').length;ok(nw.document.querySelectorAll('#bf-res tbody tr').length===nB,'bestuur: alle '+nB);
    q.value='van aken';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);ok(/Huub van Aken/.test(txt(nw,'#bf-res'))&&nw.document.querySelectorAll('#bf-res tbody tr').length<5,'bestuur: zoeken op naam')}
+  // meerdere functies per persoon (staff[].rollen) en de tijdlijn Loopbaan bij VVV
+  {const vA=DD.staff.find(x=>x.n==='Huub van Aken');const D2=JSON.parse(files['data.json']);const h2=D2.staff.find(x=>x.id===vA.id);
+   h2.rollen=[{rol:'Secretaris',f:'B',s:['1974-1975','1975-1976']},{rol:'Voorzitter',f:'Z',s:['1976-1977','1977-1978','1978-1979']}];
+   const keep=files['data.json'];files['data.json']=JSON.stringify(D2);const R=loadNew('#/');await sleep(1500);files['data.json']=keep;
+   await go(R.w,'#/personen/bestuur');const rij=[...R.w.document.querySelectorAll('#bf-res tbody tr')].filter(r=>/Huub van Aken/.test(r.textContent));
+   ok(rij.length===1&&/Secretaris/.test(rij[0].textContent)&&/Voorzitter/.test(rij[0].textContent),'rollen: één rij met alle functies');
+   const sel=R.w.document.querySelector('#bf-rol');ok(sel&&[...sel.options].some(o=>o.value==='Secretaris'),'rollen: functiefilter kent Secretaris');
+   await go(R.w,'#/speler/'+vA.id);const lb=txt(R.w,'.lb-lijst');ok(/Secretaris · 1974–1976/.test(lb)&&/Voorzitter · 1976–1979/.test(lb)&&R.w.document.querySelectorAll('.lb-b').length===2,'rollen: tijdlijn op persoonspagina: '+lb);
+   ok(!R.errs.length,'rollen: geen scriptfouten '+R.errs.join(';'))}
+  await go(nw,'#/speler/'+DD.staff.find(x=>x.n==='Huub van Aken').id);ok(/Bestuur en management · 1974–1981/.test(txt(nw,'.lb-lijst')),'tijdlijn zonder rollen');
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);

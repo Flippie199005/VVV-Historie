@@ -556,19 +556,23 @@ function renderTrainers(rows){rows=[...rows].sort((a,b)=>a.van<b.van?1:a.van>b.v
     return `<tr data-href="${U.person(r.id)}"><td>${idlink(r.id,r.n)}${!t&&r.ta?' <span class="tag k">amateur</span>':''}</td><td class="small hide-s nw">${b.b?fds(b.b):b.by?esc(String(b.by)):'<span class="muted">onbekend</span>'}</td><td class="small">${ss.length?rng(ss):(b.s&&b.s.length?rng(b.s):'')}</td><td class="n">${t?t.wedstrijden:''}</td><td class="n">${t?blk(t):''}</td><td class="n hide-s">${t&&t.winst_pct!=null?String(t.winst_pct).replace('.',',')+'%':''}</td><td class="n hide-s">${t?dsl(t):''}</td></tr>`}).join('')}</tbody></table></div>`}
 /* bestuur en ondersteunende staf: data.json → staff (f Z/B, en S voor ondersteunende staf), rol als die bekend is (veld rol) */
 const FUNCT={Z:'Voorzitter',B:'Bestuur en management',S:'Ondersteunende staf',T:'Trainer'};
-const rolVan=x=>x.rol||FUNCT[x.f]||x.f;
+/* meerdere functies per persoon: staff[].rollen = [{rol, f, s:[seizoenen]}]; zonder rollen telt de regel zelf (rol of f, s) */
+const rollenVan=x=>(x.rollen&&x.rollen.length?x.rollen.map(r=>({rol:r.rol||FUNCT[r.f||x.f]||x.f,f:r.f||x.f,s:r.s||[]})):[{rol:x.rol||FUNCT[x.f]||x.f,f:x.f,s:x.s||[]}]);
+const rolVan=x=>[...new Set(rollenVan(x).map(r=>r.rol))].join(', ');
+const sVan=x=>x.s&&x.s.length?x.s:[...new Set(rollenVan(x).flatMap(r=>r.s))].sort();
+const isBestuur=x=>x.f==='Z'||x.f==='B'||rollenVan(x).some(r=>r.f==='Z'||r.f==='B');
 function clubmensFilter(id,items,uitleg){
-  const decs=[...new Set(items.flatMap(x=>(x.s||[]).map(s=>Math.floor(+s.slice(0,4)/10)*10)))].sort();
-  const rollen=[...new Set(items.map(rolVan))].sort();
-  const first=x=>x.s.length?x.s[0]:'9999';
+  const decs=[...new Set(items.flatMap(x=>sVan(x).map(s=>Math.floor(+s.slice(0,4)/10)*10)))].sort();
+  const rollen=[...new Set(items.flatMap(x=>rollenVan(x).map(r=>r.rol)))].sort();
+  const first=x=>sVan(x)[0]||'9999';const heeft=(x,r)=>rollenVan(x).some(y=>y.rol===r);
   return filterBlock(id,{key:id,label:'Clubmensen zoeken',items,
-    preds:{rol:(x,v)=>rolVan(x)===v,dec:(x,v)=>(x.s||[]).some(s=>Math.floor(+s.slice(0,4)/10)*10===+v),q:(x,v)=>{const q=v.trim().toLowerCase().replace(/[./]/g,'-').replace(/\s+/g,' ');return x.n.toLowerCase().includes(q)||bmatch(x,q)||(!x.b&&x.by&&String(x.by)===q)}},
-    facets:[...(rollen.length>1?[{key:'rol',label:'Functie',opts:()=>[['','Alle functies'],...rollen.map(r=>[r,r,x=>rolVan(x)===r])]}]:[]),{key:'dec',label:'Actief in',opts:()=>[['','Alle periodes'],...decs.map(d=>[String(d),`jaren ${String(d).slice(2)}`,x=>(x.s||[]).some(s=>Math.floor(+s.slice(0,4)/10)*10===d)])]}],
+    preds:{rol:(x,v)=>heeft(x,v),dec:(x,v)=>sVan(x).some(s=>Math.floor(+s.slice(0,4)/10)*10===+v),q:(x,v)=>{const q=v.trim().toLowerCase().replace(/[./]/g,'-').replace(/\s+/g,' ');return x.n.toLowerCase().includes(q)||bmatch(x,q)||(!x.b&&x.by&&String(x.by)===q)}},
+    facets:[...(rollen.length>1?[{key:'rol',label:'Functie',opts:()=>[['','Alle functies'],...rollen.map(r=>[r,r,x=>heeft(x,r)])]}]:[]),{key:'dec',label:'Actief in',opts:()=>[['','Alle periodes'],...decs.map(d=>[String(d),`jaren ${String(d).slice(2)}`,x=>sVan(x).some(s=>Math.floor(+s.slice(0,4)/10)*10===d)])]}],
     search:{label:'Zoek op naam of geboortedatum',ph:'bijv. Hovers of 1935'},
     render:rows=>{rows=[...rows].sort((a,b)=>first(a)<first(b)?-1:first(a)>first(b)?1:a.n.localeCompare(b.n));
-      return `${rijen(rows.length,'persoon','personen')}${uitleg}<div class="scroll"><table><thead><tr><th scope="col">Naam</th><th scope="col">Functie</th><th scope="col">Periode</th><th scope="col" class="hide-s">Geboren – overleden</th></tr></thead><tbody>${rows.map(x=>`<tr data-href="${U.person(x.id)}"><td>${slink(x)}</td><td class="small">${esc(rolVan(x))}</td><td class="small">${x.s.length?rng(x.s):'<span class="muted">onbekend</span>'}</td><td class="small hide-s">${x.b?fds(x.b):x.by?esc(String(x.by)):''}${x.dd?(x.b||x.by?' – ':'† ')+fds(x.dd):''}</td></tr>`).join('')}</tbody></table></div>`}})}
+      return `${rijen(rows.length,'persoon','personen')}${uitleg}<div class="scroll"><table><thead><tr><th scope="col">Naam</th><th scope="col">Functie</th><th scope="col">Periode</th><th scope="col" class="hide-s">Geboren – overleden</th></tr></thead><tbody>${rows.map(x=>`<tr data-href="${U.person(x.id)}"><td>${slink(x)}</td><td class="small">${rollenVan(x).length>1?rollenVan(x).map(r=>`${esc(r.rol)}${r.s.length?` <span class="muted nw">${rng(r.s)}</span>`:''}`).join('<br>'):esc(rolVan(x))}</td><td class="small">${sVan(x).length?rng(sVan(x)):'<span class="muted">onbekend</span>'}</td><td class="small hide-s">${x.b?fds(x.b):x.by?esc(String(x.by)):''}${x.dd?(x.b||x.by?' – ':'† ')+fds(x.dd):''}</td></tr>`).join('')}</tbody></table></div>`}})}
 function bestuurBody(){
-  return clubmensFilter('bf',ST.filter(x=>x.f==='Z'||x.f==='B'),'<p class="small muted">Voorzitters en bestuur en management. De functie staat erbij als die bekend is; anders alleen voorzitter of bestuur. Bron: VVV-Venlo clubarchief, tot en met 2013-2014. Een periode als 1977–1990 betekent van seizoen 1977-1978 tot en met 1989-1990.</p>')}
+  return clubmensFilter('bf',ST.filter(isBestuur),'<p class="small muted">Voorzitters en bestuur en management. De functie staat erbij als die bekend is; anders alleen voorzitter of bestuur. Wie meerdere functies had, staat één keer in de lijst met alle functies en hun periodes. Bron: VVV-Venlo clubarchief, tot en met 2013-2014. Een periode als 1977–1990 betekent van seizoen 1977-1978 tot en met 1989-1990.</p>')}
 /* spelers in beide tijdperken: stats.json → amateur_en_betaald */
 function amateurProfBody(){const L=SS().amateur_en_betaald||[];
   const per=x=>x?`${fds(x.van)}${x.tot&&x.tot!==x.van?' – '+fds(x.tot):''}`:'';
@@ -590,6 +594,21 @@ function mijlLijst(s){if(!s)return '';const L=[];
   for(const [k,l] of Object.entries(TYPEN)){const r=(s.eerste_per_type||{})[k];if(r)L.push([l,`${wref(r)} op ${fds(r.d)}${deedTxt(r)?' · '+deedTxt(r):''}`])}
   if(s.afscheid)L.push(['Laatste duel',`${wref(s.afscheid)} op ${fds(s.afscheid.d)}${deedTxt(s.afscheid)?' · '+deedTxt(s.afscheid):''}${zekerNoot(s.afscheid)}`]);
   return L.length?`<dl class="info mijl">${L.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>`:''}
+/* tijdlijn "Loopbaan bij VVV": alle functies van een persoon naast elkaar (speler, trainer, bestuur, staf), per seizoen */
+function loopbaan(id,S,st,ta){
+  const rows=[];const sp=[...((S.betaald||{}).seizoenen||[]),...((S.amateur||{}).seizoenen||[])];
+  if(sp.length)rows.push({rol:'Speler',s:sp,k:'sp'});
+  const tr=[...st.filter(s=>s.f==='T').flatMap(s=>s.s||[]),...((ta&&ta.seizoenen)||[])];
+  if(tr.length)rows.push({rol:'Trainer',s:tr,k:'tr'});
+  for(const s of st.filter(s=>s.f!=='T'))for(const r of rollenVan(s))if(r.s.length)rows.push({rol:r.rol,s:r.s,k:r.f==='Z'?'vz':r.f==='S'?'st':'bs'});
+  if(!rows.length||(rows.length<2&&!st.some(s=>s.f!=='T')))return '';
+  const ys=rows.flatMap(r=>r.s.map(s=>+String(s).slice(0,4)));let a=Math.min(...ys),b=Math.max(...ys)+1;a=Math.floor(a/5)*5;b=Math.ceil(b/5)*5;if(b-a<10)b=a+10;
+  const pc=y=>((y-a)/(b-a)*100).toFixed(2);
+  const blok=ss=>{const yy=[...new Set(ss.map(s=>+String(s).slice(0,4)))].sort((x,y)=>x-y);const out=[];for(const y of yy){const l=out[out.length-1];if(l&&l[1]===y)l[1]=y+1;else out.push([y,y+1])}return out};
+  const ticks=[];for(let y=a;y<=b;y+=(b-a>40?10:5))ticks.push(y);
+  rows.sort((x,y)=>Math.min(...x.s.map(s=>+s.slice(0,4)))-Math.min(...y.s.map(s=>+s.slice(0,4))));
+  return `<section class="sec"><h2>Loopbaan bij VVV</h2><div class="lb" role="img" aria-label="Tijdlijn van de functies bij VVV">${rows.map(r=>`<div class="lb-r"><div class="lb-l">${esc(r.rol)}</div><div class="lb-t">${blok(r.s).map(([x,y])=>`<span class="lb-b lb-${r.k}" style="left:${pc(x)}%;width:${pc(a+(y-x))}%" title="${esc(r.rol)} ${x}–${y}"></span>`).join('')}</div></div>`).join('')}<div class="lb-r lb-as"><div class="lb-l"></div><div class="lb-t">${ticks.map(y=>`<span style="left:${pc(y)}%">${y}</span>`).join('')}</div></div></div>
+  <ul class="lb-lijst">${rows.map(r=>`<li><strong>${esc(r.rol)}</strong> · ${rng(r.s)}</li>`).join('')}</ul><p class="small muted">Een periode als 1977–1990 betekent van seizoen 1977-1978 tot en met 1989-1990.</p></section>`}
 function pPersoon(id){
   const x=PERS[id];if(!x)return notFound();const p=x.p,st=x.st;const t=x.t,ta=x.ta;const info=st.find(s=>s.f==='T')||st[0]||{};
   const S=SPL(id)||{};const B=S.betaald,A=S.amateur;
@@ -601,12 +620,13 @@ function pPersoon(id){
   const ol=(SS().overlijdensleeftijd||{})[id];if(dead)life.push(dd?`Overleden ${fds(dd)}${dp?' in '+esc(dp):''}${ol?` (${ol.jaren} jaar)`:''}${p&&p.du?' (datum onzeker)':''}`:'Overleden (datum onbekend)');
   if(p&&p.pos)life.push(POS[p.pos]);if(ll)life.push(esc(ll.replace('/',', ')));
   const inSq=p&&D.squad&&(D.squad.p||[]).some(q=>q.i===p.i);
-  const roles=[];if(p&&(B||A||inSq))roles.push('Speler');if(t||ta||st.some(s=>s.f==='T'))roles.push('Trainer');if(st.some(s=>s.f==='Z'))roles.push('Voorzitter');for(const s of st.filter(s=>s.f==='B'||s.f==='S'))if(!roles.includes(rolVan(s)))roles.push(rolVan(s));
+  const roles=[];if(p&&(B||A||inSq))roles.push('Speler');if(t||ta||st.some(s=>s.f==='T'))roles.push('Trainer');if(st.some(s=>s.f==='Z'))roles.push('Voorzitter');for(const s of st.filter(s=>s.f!=='T'))for(const r of rollenVan(s))if(!roles.includes(r.rol))roles.push(r.rol);
   let html=`<section class="hero person"><div class="wrap phead">${por?`<figure class="portrait"><button type="button" class="imgbtn" data-beeld="${esc(por.id)}" aria-label="Vergroot portret"><img src="${esc(bsrc(por.kthumb||por.thumb||por.bestand))}" alt="${esc(x.n)}"></button><figcaption>${bron(por)}</figcaption></figure>`:''}<div><p class="crumb"><a href="#/personen">Spelers en clubmensen</a></p><h1 tabindex="-1">${esc(x.n)}${dead?' <span aria-hidden="true">†</span>':''}</h1>${fn?`<p class="small">Volledige naam: ${esc(fn)}</p>`:''}<p class="labels">${roles.map(r=>`<span class="tag">${r}</span>`).join(' ')}${S.beide_tijdperken?' <span class="tag k">amateur en prof</span>':''}</p><p class="sub">${life.join(' · ')}</p>${p&&p.dn?`<p class="small">${esc(p.dn)}</p>`:''}${info.bnote?`<p class="small">${esc(info.bnote)}</p>`:''}`;
   if(B){html+=`<div class="kpis">${kpi(B.wedstrijden,`officiële duels${A?' betaald voetbal':''} (${B.basis} basis, ${B.invaller} ingevallen)`)}${kpi(B.minuten_bekend?nf(B.minuten):'?',`speelminuten${B.minuten_bekend&&B.minuten_bekend<B.wedstrijden?` (bekend van ${B.minuten_bekend} duels)`:''}`)}${kpi(B.goals,'doelpunten')}${kpi(`${B.geel} / ${B.rood}`,'gele / rode kaarten')}${(B.seizoenen||[]).length?kpi(rng(B.seizoenen),'seizoenen'):''}${A?kpi(`${A.wedstrijden} / ${A.goals}`,'amateurduels / goals (tellen apart)'):''}</div>`}
   else if(A){html+=`<div class="kpis">${kpi(A.wedstrijden,`officiële amateurduels bekend (${A.basis} basis${A.invaller?`, ${A.invaller} ingevallen`:''})`)}${kpi(A.goals,'doelpunten')}${(A.seizoenen||[]).length?kpi(rng(A.seizoenen),'seizoenen'):''}</div><p class="sub">Speelde in de amateurtijd (vóór het betaald voetbal).</p>`}
   else if(inSq)html+=`<p class="sub">Speler van de selectie ${esc(D.squad.s)}; nog geen officieel duel voor VVV gespeeld.</p>`;
   html+='</div></div></section><div class="wrap">';
+  html+=loopbaan(id,S,st,ta);
   const EW=S.eerste_wedstrijd;const ewTxt=EW?`<dl class="info mijl"><dt>Eerste wedstrijd</dt><dd>${wref(EW)} op ${fds(EW.d)} · ${EW.soort==='toernooi'&&EW.toernooi?esc(EW.toernooi):'oefenduel'}${deedTxt(EW)?' · '+deedTxt(EW):''}${EW.tijdperk==='A'?' (amateurtijd)':''}<br><span class="small muted">Telt niet mee; het officiële debuut staat hieronder.</span></dd></dl>`:'';
   if(B||A)html+=`<section class="sec"><h2>Mijlpalen als speler</h2>${ewTxt}${B?mijlLijst(B):''}${A?`${B?'<h3>Amateurtijd</h3>':''}${mijlLijst(A)}`:''}${!B&&!A?'':`<p class="small muted">Alleen officiële duels.${p&&!p.b?' Geboortedatum onbekend, dus geen leeftijden.':''}</p>`}</section>`;
   if(B&&A)html+=splitSection(S);
@@ -671,7 +691,7 @@ function trainerSections(t,id){
   ${(t.meest_gebruikt||[]).length||(t.topscorers||[]).length?`<section class="sec grid2">${rank(t.meest_gebruikt,'wedstrijden','Meest gebruikte spelers')}${rank(t.topscorers,'goals','Topscorers onder deze trainer')}</section>`:''}
   ${ms.length?`<section class="sec"><h3>Wedstrijden als trainer</h3><details><summary>Toon de wedstrijden</summary>${matchTable([...ms].reverse())}</details></section>`:''}`;
 }
-function staffSection(x){const fn=x.rol||FUNCT[x.f]||x.f;
+function staffSection(x){const fn=esc(rolVan(x));
   return `<section class="sec"><h2>${fn}${x.s.length?' · '+rng(x.s):''}</h2>${x.s.length?`<div class="scroll"><table><thead><tr><th scope="col">Seizoen</th><th scope="col">Niveau</th><th scope="col" class="hide-s">Bijzonder</th><th scope="col">Trainer(s)</th><th scope="col" class="n">W-G-V</th></tr></thead><tbody>${x.s.map(sn=>{const z=SZN(sn)||{};return `<tr><td class="nw"><a href="${U.season(sn)}">${esc(sn)}</a></td><td class="small">${esc(lvS(sn))}</td><td class="hide-s">${labTags(labS(sn))}</td><td class="small">${(z.trainers||[]).map(tlink).join(', ')}</td><td class="n">${z.betaald?blk(z.betaald):z.amateur?`<span class="muted">${blk(z.amateur)}</span>`:''}</td></tr>`}).join('')}</tbody></table></div>`:'<p class="muted">Seizoenen in functie onbekend.</p>'}${x.notitie?`<p>${esc(x.notitie)}</p>`:''}${x.f==='T'?'':'<p class="small muted">Bron: VVV-Venlo clubarchief.</p>'}</section>`}
 
 /* ---------- TEGENSTANDERS (stats.json → tegenstanders) ---------- */

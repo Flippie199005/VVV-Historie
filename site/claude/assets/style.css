@@ -580,3 +580,18 @@ tr.k-rw td:first-child{box-shadow:inset 5px 0 0 var(--rood)}
 tr.k-bw td:first-child{box-shadow:inset 5px 0 0 #1f4fa3}
 .kkey{display:inline-block;width:6px;height:13px;vertical-align:middle;margin:0 2px 0 8px}
 .kkey.k-gz{background:var(--geel)}.kkey.k-rw{background:var(--rood)}.kkey.k-bw{background:#1f4fa3}
+
+/* loopbaan bij VVV (persoonspagina) */
+.lb{margin:.5rem 0 1rem}
+.lb-r{display:grid;grid-template-columns:minmax(7rem,11rem) 1fr;gap:.75rem;align-items:center;margin:.3rem 0}
+.lb-l{font-size:.9rem;font-weight:600}
+.lb-t{position:relative;height:1.1rem;background:#f1f1f1;border-radius:3px}
+.lb-b{position:absolute;top:0;bottom:0;border-radius:3px;background:#ffd000;border:1px solid #c9a500}
+.lb-tr{background:#1a1a1a;border-color:#1a1a1a}
+.lb-vz{background:var(--rood);border-color:var(--rood)}
+.lb-bs{background:#9a9a9a;border-color:#7a7a7a}
+.lb-st{background:#5b8bd6;border-color:#3f6fba}
+.lb-as .lb-t{background:none;height:1.2rem}
+.lb-as span{position:absolute;transform:translateX(-50%);font-size:.75rem;color:#555}
+.lb-lijst{margin:.25rem 0 .5rem;padding-left:1.1rem}
+@media (max-width:600px){.lb-r{grid-template-columns:6rem 1fr}}
