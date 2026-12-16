@@ -46,4 +46,19 @@ eis('eindstand ≠ doelpuntenlijst → None', w.club_parse(['A – VVV-Venlo: 2-
 eis('geen VVV in de kop → None', w.club_parse(['A – B: 1-0', '10. X 1-0'], 'u') is None)
 eis('geen kopregel → None', w.club_parse(['Gewoon nieuws zonder uitslag'], 'u') is None)
 eis('0-0 zonder doelpunten', (w.club_parse(['VVV-Venlo – Roda JC: 0-0 (0-0)'], 'u') or {}).get('goals') == [])
+# aanvullen met Wikipedia: meerdere pogingen zolang toeschouwers of scheidsrechter ontbreken
+import aftrap
+from datetime import datetime
+nu = datetime(2026, 12, 12, 10, 5, tzinfo=aftrap.TZ)
+def rijen(n, status='verwerkt'):
+    r = [{'id': 'w1', 'type': 'nieuwe_wedstrijd', 'door': 'automatisch', 'status': 'verwerkt', 'doel': '2026-12-11|Almere City FC',
+          'bronnen': [{'naam': f'{aftrap.CLUB_BRON} – verslag'}]}]
+    return {'wijzigingen': r + [{'id': f'w{i + 2}', 'type': 'wedstrijd', 'door': 'automatisch', 'status': status, 'doel': '2026-12-11'} for i in range(n)]}
+def duel(**v): return {'matches': [dict({'d': '2026-12-11', 'o': 'Almere City FC', 'wid': '2026-12-11'}, **v)]}
+eis('aanvullen: nog geen aanvulling → ja', len(aftrap.aanvullend(duel(), rijen(0), nu)) == 1)
+eis('aanvullen: één aanvulling, toeschouwers en scheidsrechter gevuld → klaar', aftrap.aanvullend(duel(a=3000, rf='X'), rijen(1), nu) == [])
+eis('aanvullen: één aanvulling, scheidsrechter nog leeg → opnieuw', len(aftrap.aanvullend(duel(a=3000), rijen(1), nu)) == 1)
+eis('aanvullen: drie aanvullingen gehad → stop', aftrap.aanvullend(duel(a=3000), rijen(3), nu) == [])
+eis('aanvullen: te laat (meer dan drie dagen) → stop', aftrap.aanvullend(duel(), rijen(0), datetime(2026, 12, 15, 10, 5, tzinfo=aftrap.TZ)) == [])
+eis('aanvullen: buiten het eerste kwartier → niets', aftrap.aanvullend(duel(), rijen(0), datetime(2026, 12, 12, 10, 30, tzinfo=aftrap.TZ)) == [])
 sys.exit(1 if fouten else 0)

@@ -16,8 +16,8 @@ zet alleen wat beide gelijk geven als item `nieuwe_wedstrijd` in de wachtrij
 Het clubverslag geeft uitslag, ruststand, doelpunten (met minuut en stand) en de opstelling met wissels van VVV, maar geen
 kaarten, toeschouwers of scheidsrechter. Die vult de invoer daarna zelf aan (**fase 2**): zodra Wikipedia het duel heeft,
 zet hij een tweede item `wedstrijd` in de wachtrij met wat ESPN en Wikipedia gelijk geven (kaarten, scheidsrechter, toeschouwers,
-en de kaarten in de opstelling); hoogstens één keer per duel, om het uur, tot 3 dagen na de speeldatum
-(`aftrap.aanvullend`). Staat het clubverslag er nog niet, maar Wikipedia wel, dan gaat het duel in één keer in met ESPN + Wikipedia.
+en de kaarten in de opstelling); om het uur, tot 3 dagen na de speeldatum, hoogstens 3 keer per duel (`aftrap.aanvullend`); na de eerste
+keer alleen zolang toeschouwers of scheidsrechter nog ontbreken (een aanvulling zet alleen in wat er nog niet staat). Staat het clubverslag er nog niet, maar Wikipedia wel, dan gaat het duel in één keer in met ESPN + Wikipedia.
 Het clubverslag telt voor de tweede-bronregel als onafhankelijke bron (club zelf; ESPN is een databureau). Kan het
 verslag niet worden gelezen of klopt de stand niet (doelpuntenlijst ≠ eindstand), dan wordt het genegeerd en wacht de invoer op
 Wikipedia: zo wordt het nooit slechter dan voorheen. Tot er een tweede bron is, toont het startscherm "uitslag volgt". Wat maar
@@ -36,7 +36,7 @@ weetjes, volgende wedstrijd). Frontends rekenen die niet zelf uit. Er is geen tw
 `pipeline/base_v1.xlsx` is een tussenbestand van `build.py` voor `build_data.py` (niet in git; draai dus altijd eerst `build.py`).
 Werk in een clone van deze repository. Alle bronbestanden staan in `pipeline/`;
 `pipeline/site` verwijst naar `../site`, dus de scripts schrijven direct naar de site.
-`pip install openpyxl --break-system-packages` en `cd pipeline && npm i` (jsdom) als ze ontbreken.
+`pip install openpyxl --break-system-packages` en `cd pipeline && npm i` (jsdom) als ze ontbreken. Alle tests samen: `bash scripts/tests.sh` (draait ook in `pages.yml`; faalt een test, dan wordt er niet gepubliceerd).
 Alle commando's hieronder draaien vanuit `pipeline/`.
 
 ## 1. Is er iets nieuws?
@@ -107,11 +107,11 @@ andere bouwt of haalt op en start daarna `pages.yml`.
 
 | Workflow | Start | Wat |
 |---|---|---|
-| `pages.yml` – Controleren en publiceren | push die `site/` raakt, elke ochtend 04:23 en avond 19:53 UTC, met de hand, of vanuit een andere workflow | controleert (beelden, stats, `check.py`), bouwt `week.json`, zet de cacheversie, **publiceert de site** |
+| `pages.yml` – Controleren en publiceren | push die `site/` raakt, elke ochtend 04:23 en avond 19:53 UTC, met de hand, of vanuit een andere workflow | controleert (beelden, stats, `check.py`, de tests via `scripts/tests.sh`), bouwt `week.json`, zet de cacheversie, **publiceert de site** |
 | `beheer-bouwen.yml` – Beheer bouwen | elke push in `pipeline/` (brondata, beheerscherm, wachtrij) of `scripts/check.py`, of met de hand | verwerkt de wachtrij, bouwt alles opnieuw, slaat op en start `pages.yml` |
 | `beelden-inbox.yml` – Beelden-inbox verwerken | elke nacht 03:17 UTC of met de hand | nieuwe beelden uit de R2-inbox, slaat op en start `pages.yml` |
 | `onedrive-inbox.yml` – OneDrive-link naar inbox | met de hand (deellink) | kopieert naar de R2-inbox en start `beelden-inbox.yml` |
-| `archieffotos.yml` – Archieffoto's ophalen | met de hand (archief: Gemeentearchief Venlo, Nationaal Archief of de oude historiesite `historie-vvv-venlo`; proefrun met `droog` = 1) | foto's naar R2 en catalogus (bij de historiesite ook `historie_portretten.json`), slaat op en start `pages.yml` |
+| `archieffotos.yml` – Archieffoto's ophalen | met de hand (archief: Gemeentearchief Venlo, Nationaal Archief of de oude historiesite `historie-vvv-venlo`; proefrun met `droog` = 1; voor de historiesite beperkt `max` het aantal nieuwe beelden) | foto's naar R2 en catalogus (bij de historiesite ook `historie_portretten.json`), slaat op en start `pages.yml` |
 | `beelden-draaien.yml` – Beelden draaien | vanzelf als `pipeline/beelden/catalogus.json` op `main` verandert (een push vanuit een andere workflow start hem niet), of met de hand | beelden met `"draai": 90/180/270` krijgen een gedraaide webversie en thumbnail op R2, slaat op en start `pages.yml` (`docs/BEELDEN.md`) |
 | `wedstrijd-invoeren.yml` – Wedstrijd automatisch invoeren | elk kwartier van 14:00/15:00 tot middernacht (Venlo-tijd; poort-job kijkt of een duel een uur na afloop aan de beurt is), 3x per dag 's ochtends voor achterstand en aanvangstijden, of met de hand (datum, proefrun) | gespeeld duel uit ESPN + clubverslag (daarna aangevuld met Wikipedia) in de wachtrij, aanvangstijden van komende duels uit ESPN; daarna `beheer-bouwen.yml` |
 | `bronnen-ophalen.yml` – Bronpagina's ophalen | maandag 03:47 UTC (Wikipedia, lopend seizoen) of met de hand (Wikipedia/RSSSF, seizoenen) | slaat de pagina's op en start `beheer-bouwen.yml` |

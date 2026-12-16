@@ -2,6 +2,7 @@
 import sys, os, re, json, collections, unicodedata
 from datetime import date, datetime, timedelta
 import openpyxl
+import beheer_laag   # beheerlaag (chat C): amateur_overlay voor de brondata van de amateurtijd, toepassen() later
 
 sys.argv = ['x', 'hist_all.txt']
 exec(open('compare.py').read().split("if __name__")[0])
@@ -924,7 +925,7 @@ print('selecties ESPN:', {k: len(v) for k, v in SQUADS.items()})
 # ---------- spelers uit krantenverslagen in de amateurtijd (amateur/wedstrijden.json, veld spelers) ----------
 # Vooraf registreren, zodat ze een vaste persoons-ID krijgen; de opstelling zelf wordt in het amateurblok gemaakt.
 if os.path.exists('amateur/wedstrijden.json'):
-    for _w in json.load(open('amateur/wedstrijden.json', encoding='utf-8'))['wedstrijden']:
+    for _w in beheer_laag.amateur_overlay(json.load(open('amateur/wedstrijden.json', encoding='utf-8')))['wedstrijden']:
         if _w.get('status') in ('één bron', 'bevestigd') and _w.get('d'):
             for _n in _w.get('spelers', []): pid(_n)
             for _x in _w.get('invallers', []): pid(_x['naam'])
@@ -1262,7 +1263,7 @@ if os.path.exists(_VPF):
 _AM = 'amateur/wedstrijden.json'
 if os.path.exists(_AM):
     _am = []
-    _AMJ = json.load(open(_AM, encoding='utf-8'))
+    _AMJ = beheer_laag.amateur_overlay(json.load(open(_AM, encoding='utf-8')))   # Daves invoer uit het beheerscherm gaat voor
     for _w in _AMJ['wedstrijden']:
         if _w.get('status') not in ('één bron', 'bevestigd'): continue
         if not _w.get('d'): continue

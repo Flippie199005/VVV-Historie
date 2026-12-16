@@ -75,8 +75,7 @@ def lidwoord(prijs):
 
 # notitie die een verlenging noemt: het losse woord "verlenging" (niet na "geen"/"zonder") of het losse "n.v." (kleine letters, dus niet
 # "K.N.V.B."); wijkt een notitie af (bijv. een verlenging in een ander duel van hetzelfde toernooi), zet dan `verlenging: 0` in de brondata.
-# scripts/check.py gebruikt dezelfde regel.
-VERLENGING_NOTITIE = re.compile(r"(?<![\w.])(?-i:n\.v\.)(?!\w)|(?<!geen )(?<!zonder )\bverlenging", re.I)
+from speelduur import VERLENGING_NOTITIE, noemt_verlenging   # de regel staat in pipeline/speelduur.py (ook voor scripts/check.py)
 
 
 def speelminuten(m):
@@ -94,7 +93,7 @@ def speelminuten(m):
     duur = int(m.get('duur') or 90)
     verl = m.get('verlenging')
     if verl is None:
-        verl = 30 if VERLENGING_NOTITIE.search(m.get('note') or '') else 0
+        verl = 30 if noemt_verlenging(m.get('note')) else 0
         for l in lu:
             if (num(code(l), 'I') or 0) > duur + 5 or (num(code(l), 'U') or 0) > duur + 5: verl = 30
         for e in (m.get('ev') or []) + (m.get('cd') or []):      # doelpunt of kaart na de reguliere tijd + 5

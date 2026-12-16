@@ -108,6 +108,38 @@ def selecties_na_aanvullen(_d):
     print(f"selectie-acties zonder effect: {len(zonder)}")
 
 
+AM_AFWIJKINGEN = {}      # (sleutel, veld) → afwijking; toepassen() zet ze in overschreven.json
+
+
+def amateur_overlay(brondata):
+    """Legt de amateurinvoer uit de beheerlaag (`beheer_data.json` → `amateur`) over de brondata van de amateurtijd
+    (`pipeline/amateur/wedstrijden.json`, al ingelezen als `brondata`). Daves invoer wint: een veld uit de laag vervangt het veld in
+    het bronbestand (een lijst als `spelers` of `bronnen` helemaal); `None` haalt het veld weg. Nieuwe duels (`nieuw`) komen erbij met
+    `tp: "A"`. Bronnen van de wachtrij zonder eigen bronregel komen als `{naam, link?}` in `bronnen`. Het bronbestand zelf blijft ongewijzigd."""
+    if not os.path.exists(LAAG): return brondata
+    laag = json.load(open(LAAG, encoding='utf-8')).get('amateur') or {}
+    if not laag: return brondata
+    W = brondata['wedstrijden']
+    per = {f"{w.get('d')}|{w['o']}": w for w in W if w.get('d')}
+    for sleutel, rec in laag.items():
+        w = per.get(sleutel)
+        if w is None:
+            d, o = sleutel.split('|', 1)
+            w = {'d': d, 'o': o, 'tp': 'A', 'c': 'O', 'bronnen': []}
+            W.append(w); per[sleutel] = w
+        for k, v in rec['velden'].items():
+            if w.get(k) not in (None, '') and w.get(k) != v and not rec.get('nieuw'):
+                AM_AFWIJKINGEN[(sleutel, k)] = {'soort': 'amateurduel', 'sleutel': sleutel, 'veld': k, 'was': w.get(k), 'nu': v}
+            if v is None: w.pop(k, None)
+            else: w[k] = v
+        namen = {b.get('naam') for b in w.get('bronnen') or []}
+        for b in rec.get('bronnen', []):
+            if b['naam'] != 'beheerder (geen bron opgegeven)' and b['naam'] not in namen:
+                w.setdefault('bronnen', []).append({'naam': b['naam'], **({'link': b['url']} if b.get('url') else {})}); namen.add(b['naam'])
+        w['via_beheer'] = True
+    return brondata
+
+
 def toepassen(_d):
     if not os.path.exists(LAAG):
         return
@@ -191,6 +223,7 @@ def toepassen(_d):
               if b.get('naam') and b['naam'] != 'beheerder (geen bron opgegeven)']
         if br: _d['squads'].setdefault('bronnen', {})[sz] = br
 
+    overschreven.extend(AM_AFWIJKINGEN.values())
     with open(OVERSCHREVEN, 'w', encoding='utf-8') as f:
         json.dump({'_uitleg': 'Gegenereerd door beheer_laag.py: waar Daves invoer (beheer_data.json) afwijkt van wat de andere '
                               'bronnen gaven. Daves invoer wint (besluit 10-12-2026). Datachats overschrijven dit niet; '

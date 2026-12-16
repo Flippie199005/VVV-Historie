@@ -31,7 +31,8 @@ WACHT_MIN = 60                  # zo lang na afloop wordt het duel ingevoerd
 STANDAARD_AANVANG = '20:00'     # als de aanvangstijd niet bekend is
 VERS_UREN = 6                   # een duel dat langer dan dit op invoer wacht, wordt alleen nog 3x per dag geprobeerd
 CLUB_BRON = 'vvv-venlo.nl'      # naam van het clubverslag als bron (voorvoegsel van bronnenlijst[].naam)
-AANVUL_DAGEN = 3                # een duel dat met het clubverslag is ingevoerd, wordt zo lang aangevuld met Wikipedia
+AANVUL_DAGEN = 3          # een duel dat met het clubverslag is ingevoerd, wordt zo lang aangevuld met Wikipedia
+AANVUL_POGINGEN = 3       # hoogstens zoveel automatische aanvullingen per duel
 AF_NA_DAGEN = 7                 # een duel dat zo lang na de speeldatum nog niet is ingevoerd, geldt als verplaatst/afgelast
 
 
@@ -73,17 +74,25 @@ def wachtend(data, wachtrij, nu=None, vers=False):
 
 def aanvullend(data, wachtrij, nu=None):
     """Duels die automatisch met ESPN + clubverslag zijn ingevoerd en nog moeten worden aangevuld met wat alleen Wikipedia geeft
-    (kaarten, scheidsrechter, toeschouwers). Hoogstens één automatische aanvulling per duel en alleen binnen AANVUL_DAGEN;
-    om het uur geprobeerd (de poort draait elk kwartier, dit alleen in het eerste kwartier van het uur)."""
+    (kaarten, scheidsrechter, toeschouwers). Hoogstens AANVUL_POGINGEN automatische aanvullingen per duel, alleen binnen AANVUL_DAGEN,
+    en na de eerste alleen zolang toeschouwers of scheidsrechter nog ontbreken (Wikipedia vult een pagina soms in delen aan; een
+    aanvulling zet alleen in wat er nog niet staat). Om het uur geprobeerd (de poort draait elk kwartier, dit alleen in het eerste
+    kwartier van het uur)."""
     nu = nu or datetime.now(TZ)
     if nu.minute >= 15: return []
     rij = wachtrij.get('wijzigingen', [])
     levend = ('nieuw', 'verwerkt')
     met_club = {w.get('doel') for w in rij if w.get('type') == 'nieuwe_wedstrijd' and w.get('door') == 'automatisch' and w.get('status') in levend
                 and any((b.get('naam') or '').startswith(CLUB_BRON) for b in w.get('bronnen') or [])}
-    klaar = {w.get('doel') for w in rij if w.get('type') == 'wedstrijd' and w.get('door') == 'automatisch' and w.get('status') in levend}
+    pogingen = {}
+    for w in rij:
+        if w.get('type') == 'wedstrijd' and w.get('door') == 'automatisch' and w.get('status') in levend:
+            pogingen[w.get('doel')] = pogingen.get(w.get('doel'), 0) + 1
+    def nog_open(m):
+        n = pogingen.get(m.get('wid'), 0)
+        return n == 0 or (n < AANVUL_POGINGEN and not (m.get('a') and m.get('rf')))
     return [m for m in data['matches']
-            if f"{m['d']}|{m['o']}" in met_club and m.get('wid') not in klaar
+            if f"{m['d']}|{m['o']}" in met_club and nog_open(m)
             and 0 <= (nu.date() - date.fromisoformat(m['d'])).days <= AANVUL_DAGEN]
 
 

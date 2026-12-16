@@ -23,6 +23,13 @@ REG = os.path.join(HERE, 'personen_ids.tsv')
 WEDSTRIJDVELDEN = {'a', 'rf', 'tr', 't', 'ht', 'stadion', 'rd', 'note', 'ev', 'cd', 'lu', 'gf', 'ga', 'bronnen_weg', 'duur', 'verlenging'}
 NIEUWE_WEDSTRIJD_VERPLICHT = {'d', 'c', 'h', 'o', 'gf', 'ga'}
 PERSOONSVELDEN = {'n', 'fn', 'b', 'gp', 'dd', 'dp', 'pos', 'l'}
+AMATEUR = os.path.join(HERE, 'amateur', 'wedstrijden.json')
+# velden van een duel in de brondata van de amateurtijd (zie `_uitleg` in amateur/wedstrijden.json en DATAMODEL); tp en src zet de bouw zelf
+AMATEURVELDEN = {'seizoen', 'd', 'c', 'h', 'o', 'plaats', 'gf', 'ga', 'ht', 'rf', 'rd', 'competitie', 'note', 'spelers', 'spelers_notitie', 'genoemd',
+                 'ev', 'een_bron', 'status', 'soort', 'toernooi', 'prijs', 'duur', 'verlenging', 'stadion', 'invallers', 'uitgevallen', 'bronnen',
+                 'datum_notitie', 'mp', 'c_notitie'}
+AMATEUR_NIEUW_VERPLICHT = {'d', 'o', 'h', 'seizoen', 'status'}
+AMATEURSTATUS = {'één bron', 'bevestigd', 'datum ontbreekt', 'uitslag ontbreekt'}
 ROLLEN = {'speler', 'trainer', 'voorzitter', 'bestuur', 'ondersteunend', 'overig'}
 WISSEL = re.compile(r'^([IU](\d+(\+\d+)?)?)(/[IU](\d+(\+\d+)?)?)?$')
 DATUM = re.compile(r'^\d{4}(-\d{2}(-\d{2})?)?$')
@@ -34,7 +41,7 @@ LEEG_LAAG = {
                 'build_data.py past dit als laatste laag toe (beheer_laag.py): Daves invoer wint van alle andere bronnen (besluit 10-12-2026).',
                 'Niet met de hand bewerken behalve om een fout te herstellen; schema in docs/DATAMODEL.md (Beheerlaag).',
                 'Sleutel wedstrijden: "datum|tegenstander" (zoals in data.json). Personen: persoons-ID. Selecties: seizoen.'],
-    'wedstrijden': {}, 'nieuwe_wedstrijden': {}, 'personen': {}, 'nieuwe_personen': {}, 'selecties': {}}
+    'wedstrijden': {}, 'nieuwe_wedstrijden': {}, 'amateur': {}, 'personen': {}, 'nieuwe_personen': {}, 'selecties': {}}
 
 
 class Afgewezen(Exception):
@@ -69,6 +76,8 @@ def main():
     M = d['matches']
     per_wid = dict(zip(wedstrijd_ids(M), M))
     bestaand_dko = {f"{m['d']}|{m['o']}" for m in M}
+    am_bron = lees(AMATEUR, {'wedstrijden': []})['wedstrijden']
+    am_sleutels = {f"{x.get('d')}|{x['o']}" for x in am_bron if x.get('d')}
     ids_reg = set()
     for regel in open(REG, encoding='utf-8'):
         if regel.startswith('#') or not regel.strip(): continue
@@ -110,6 +119,26 @@ def main():
             if l.get('wissel') and not WISSEL.match(str(l['wissel'])):
                 raise Afgewezen(f"opstelling {l['id']}: wisselcode \"{l['wissel']}\" klopt niet (bijv. U62, I62, I30/U75)")
 
+    def check_amateur(v, nieuw):
+        onbekend = set(v) - AMATEURVELDEN
+        if onbekend: raise Afgewezen(f"onbekende velden: {', '.join(sorted(onbekend))}")
+        if not nieuw and ({'d', 'o'} & set(v)): raise Afgewezen('datum en tegenstander wijzig je niet (die vormen de sleutel); voer het duel opnieuw in als ze niet kloppen')
+        if v.get('d') is not None and not (DATUM.match(v['d']) and len(v['d']) == 10): raise Afgewezen(f"datum {v['d']} klopt niet (JJJJ-MM-DD)")
+        if v.get('seizoen') is not None and not re.match(r'^\d{4}-\d{4}$', v['seizoen']): raise Afgewezen(f"seizoen {v['seizoen']} klopt niet (JJJJ-JJJJ)")
+        if v.get('status') is not None and v['status'] not in AMATEURSTATUS: raise Afgewezen(f"status moet een van {', '.join(sorted(AMATEURSTATUS))} zijn")
+        if v.get('h') is not None and v['h'] not in (0, 1): raise Afgewezen('thuis/uit (h) moet 0 of 1 zijn')
+        if v.get('c') is not None and v['c'] not in TYPES: raise Afgewezen(f"onbekend wedstrijdtype {v['c']}")
+        for k in ('gf', 'ga'):
+            if v.get(k) is not None and not (isinstance(v[k], int) and v[k] >= 0): raise Afgewezen(f'{k} moet een geheel getal zijn')
+        for k in ('spelers', 'genoemd'):
+            if v.get(k) is not None and not (isinstance(v[k], list) and all(isinstance(x, str) and x.strip() for x in v[k])): raise Afgewezen(f'{k} moet een lijst namen zijn')
+        for e in v.get('ev') or []:
+            if not isinstance(e, dict) or e.get('v') not in (0, 1): raise Afgewezen('doelpunten (ev): elk doelpunt is een object met v = 0 of 1')
+        for b in v.get('bronnen') or []:
+            if not isinstance(b, dict) or not b.get('naam'): raise Afgewezen('bronnen: elke bron heeft een naam (en liefst datum en rubriek)')
+        if v.get('duur') is not None and not (isinstance(v['duur'], int) and 10 <= v['duur'] <= 120): raise Afgewezen('speelduur (duur) moet 10 tot 120 minuten zijn')
+        if v.get('verlenging') is not None and not (isinstance(v['verlenging'], int) and 0 <= v['verlenging'] <= 30): raise Afgewezen('verlenging moet 0 tot 30 minuten zijn')
+
     def samenvoegen(doel, w, velden, bronnen):
         doel.setdefault('velden', {}).update(velden)          # latere wijziging van hetzelfde veld wint
         lijst = doel.setdefault('bronnen', [])
@@ -137,6 +166,22 @@ def main():
                 if v.get('verlenging') is not None and not (isinstance(v['verlenging'], int) and 0 <= v['verlenging'] <= 30):
                     raise Afgewezen(f"verlenging {v['verlenging']} klopt niet (0 tot 30 minuten)")
                 samenvoegen(laag['wedstrijden'].setdefault(sleutel, {}), w, v, bronnen)
+            elif typ == 'amateur_wedstrijd':          # wijziging in een duel uit de brondata van de amateurtijd; doel = "datum|tegenstander"
+                if doel not in am_sleutels and not laag['amateur'].get(doel, {}).get('nieuw'): raise Afgewezen(f'amateurduel {doel} staat niet in de brondata (datum|tegenstander)')
+                check_amateur(v, False)
+                samenvoegen(laag['amateur'].setdefault(doel, {}), w, v, bronnen)
+            elif typ == 'nieuwe_amateur_wedstrijd':   # nieuw duel in de amateurtijd (tp A); doel = "datum|tegenstander"
+                mis = AMATEUR_NIEUW_VERPLICHT - set(k for k in v if v[k] not in (None, ''))
+                if mis: raise Afgewezen(f"nieuw amateurduel mist: {', '.join(sorted(mis))}")
+                if doel != f"{v['d']}|{v['o']}": raise Afgewezen(f"doel moet \"{v['d']}|{v['o']}\" zijn (datum|tegenstander)")
+                if doel in am_sleutels and not laag['amateur'].get(doel, {}).get('nieuw'):
+                    raise Afgewezen(f"amateurduel {doel} bestaat al; wijzig het in plaats van het nieuw in te voeren")
+                if v['d'] >= '1955-01-01': raise Afgewezen('na 1954 is dit geen amateurduel meer; voer het in als gewone wedstrijd')
+                check_amateur(v, True)
+                if not v.get('bronnen') and not [b for b in (w.get('bronnen') or []) if re.search(r'[A-Za-z0-9]', b.get('naam') or '')]:
+                    raise Afgewezen('een nieuw amateurduel heeft minstens één bron nodig (krant en datum)')
+                laag['amateur'].setdefault(doel, {})['nieuw'] = True
+                samenvoegen(laag['amateur'][doel], w, v, bronnen)
             elif typ == 'nieuwe_wedstrijd':
                 mis = NIEUWE_WEDSTRIJD_VERPLICHT - set(k for k in v if v[k] not in (None, ''))
                 if mis: raise Afgewezen(f"nieuwe wedstrijd mist: {', '.join(sorted(mis))}")

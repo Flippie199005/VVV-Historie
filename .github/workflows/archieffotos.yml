@@ -16,6 +16,10 @@ on:
         description: "Alleen tonen, niets opslaan (1 = ja)"
         required: false
         default: "0"
+      max:
+        description: "Alleen historie-vvv-venlo: hoogstens zoveel nieuwe beelden ophalen (leeg of 0 = alles); handig voor een korte proefrun"
+        required: false
+        default: "0"
 
 permissions:
   contents: write
@@ -37,9 +41,10 @@ jobs:
       GAV_DROOG: ${{ github.event.inputs.droog }}
       NA_DROOG: ${{ github.event.inputs.droog }}
       HS_DROOG: ${{ github.event.inputs.droog }}
+      HS_MAX: ${{ github.event.inputs.max }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip

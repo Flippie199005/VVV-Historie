@@ -329,6 +329,7 @@ toe (`pipeline/beheer_laag.py`), dus Daves invoer wint van alle andere bronnen. 
 |---|---|---|
 | `wedstrijden` | `"datum\|tegenstander"` (zoals in `data.json`, na het gelijktrekken van clubnamen) | `{velden, bronnen[{naam, url?}], wijzigingen[], op}`. `velden` zoals in de wachtrij: `a`, `rf`, `tr`, `t`, `ht`, `stadion`, `rd`, `note`, `gf`, `ga`, `ev`, `cd`, `lu` (met persoons-ID's), `bronnen_weg`. `null` = veld leegmaken. Een latere wijziging van hetzelfde veld overschrijft de eerdere; `ev`, `cd` en `lu` worden als complete lijst vervangen |
 | `nieuwe_wedstrijden` | `"datum\|tegenstander"` | idem, `velden` bevat ook `d`, `c`, `h`, `o`, `gf`, `ga` |
+| `amateur` | `"datum\|tegenstander"` (zoals in `pipeline/amateur/wedstrijden.json`) | `{velden, bronnen[{naam, url?}], nieuw?, wijzigingen[], op}` (16-12-2026). Wachtrij-items `amateur_wedstrijd` (wijzigen, doel = sleutel) en `nieuwe_amateur_wedstrijd` (doel = sleutel, `velden` met minstens `d`, `o`, `h`, `seizoen`, `status` en een bron). `velden` zijn de velden van de **brondata** van de amateurtijd (zie *Status in de brondata van de amateurtijd*): `seizoen`, `c`, `h`, `plaats`, `gf`, `ga`, `ht`, `rf`, `rd`, `competitie`, `note`, `spelers`, `spelers_notitie`, `genoemd`, `ev`, `een_bron`, `status`, `soort`, `toernooi`, `prijs`, `duur`, `verlenging`, `stadion`, `invallers`, `uitgevallen`, `bronnen`, `datum_notitie`, `mp`, `c_notitie`; een waarde `null` haalt het veld weg; `d` en `o` wijzig je niet (sleutel). `build_data.py` legt de laag over het bronbestand (`beheer_laag.amateur_overlay`) vóór het amateurblok, dus alle regels van de amateurtijd (status, `een_bron`, wisselcodes, spelers-ID's) blijven gelden; het bronbestand zelf verandert niet. Een nieuw duel krijgt `tp: "A"` en moet vóór 1955 liggen |
 | `personen` | persoons-ID | `velden`: `n`, `fn`, `b`, `gp`, `dd`, `dp`, `pos`, `l` |
 | `nieuwe_personen` | persoons-ID | `velden` plus `rol` (`speler` → `players`; `trainer`/`voorzitter`/`bestuur`/`overig` → `staff`); de ID komt ook in `personen_ids.tsv` |
 | `selecties` | seizoen | `acties[]` in volgorde: `toevoegen {id, nr?, pos?}` (krijgt `via: "beheer"`), `wijzigen {id, nr?, pos?, vertrokken: false?}`, `vertrokken {id, per?}` (zet `vertrokken` = datum of `true` in de selectieregel), `weghalen {id}`. Geldt ook voor `squad` als het het huidige seizoen is |
@@ -339,7 +340,7 @@ item toch, met de bron `beheerder (geen bron opgegeven)`; `check.py` waarschuwt 
 
 **Controle en afwijzing** (status `afgewezen` + reden in de wachtrij): onbekende wedstrijd of persoon, onbekende
 velden, doelpunten die niet optellen tot de uitslag, een onbekende VVV-speler in de opstelling of dubbel,
-een ongeldige wisselcode, een ongeldige datum of wedstrijdtype, een nieuwe wedstrijd of persoon die al bestaat.
+een ongeldige wisselcode, een ongeldige datum of wedstrijdtype, een nieuwe wedstrijd of persoon die al bestaat, een amateurduel dat niet in de brondata staat of geen bron heeft.
 Een doelpunt zonder speler of minuut mag (onbekend).
 
 `pipeline/beheer/overschreven.json` (gegenereerd): waar Daves invoer afwijkt van wat de andere bronnen gaven

@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Draait alle testscripts (ook in pages.yml). Stopt met een foutmelding zodra er één faalt.
+# Vereist: node en `cd pipeline && npm ci` (jsdom).
+set -u
+cd "$(dirname "$0")/../pipeline"
+fout=0
+echo "== test_club.py (clubverslag, geen netwerk)"
+python3 test_club.py || fout=1
+echo "== test_claude.js (site/claude)"
+node test_claude.js > /tmp/test_claude.log 2>&1 || { tail -25 /tmp/test_claude.log; fout=1; }
+tail -1 /tmp/test_claude.log
+echo "== test.js (site/index.html: elke pagina moet laden)"
+node test.js > /tmp/test.log 2>&1
+n=$(grep -c "^#.* OK " /tmp/test.log || true)
+slecht=$(grep -v "^#.* OK " /tmp/test.log || true)
+echo "$n pagina's OK"
+if [ -n "$slecht" ] || [ "$n" -lt 20 ]; then echo "FOUT in test.js:"; echo "$slecht" | head -10; fout=1; fi
+exit $fout

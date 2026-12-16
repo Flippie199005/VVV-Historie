@@ -31,9 +31,9 @@ jobs:
           if [ -z "$R2_ACCOUNT_ID" ] || [ -z "$R2_ACCESS_KEY_ID" ] || [ -z "$R2_SECRET_ACCESS_KEY" ]; then
             echo "R2-geheimen ontbreken nog; zie docs/BEELDBANK-R2.md. Niets te doen."; echo "klaar=0" >> "$GITHUB_OUTPUT"
           else echo "klaar=1" >> "$GITHUB_OUTPUT"; fi
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         if: steps.cfg.outputs.klaar == '1'
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         if: steps.cfg.outputs.klaar == '1'
         with:
           python-version: "3.12"

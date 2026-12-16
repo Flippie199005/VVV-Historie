@@ -6,6 +6,8 @@ LET OP -> wordt gemeld, maar blokkeert niet
 import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "pipeline"))
+from speelduur import noemt_verlenging   # dezelfde regel als build_stats.py
 SITE = os.path.join(ROOT, "site")
 errors, warnings = [], []
 
@@ -88,8 +90,7 @@ if data:
         _duur = int(_m.get("duur") or 90)
         _verl = _m.get("verlenging")
         if _verl is None:
-            # dezelfde regel als VERLENGING_NOTITIE in pipeline/build_stats.py
-            _verl = 30 if _re.search(r"(?<![\w.])(?-i:n\.v\.)(?!\w)|(?<!geen )(?<!zonder )\bverlenging", _m.get("note") or "", _re.I) else 0
+            _verl = 30 if noemt_verlenging(_m.get("note")) else 0
         _grens = _duur + int(_verl) + 5          # +5: blessuretijd zonder '+'-notatie
         for _e in (_m.get("ev") or []) + (_m.get("cd") or []):
             _r = _re.match(r"\s*(\d+)", str(_e.get("m") or ""))
@@ -124,7 +125,7 @@ try:
     _lp = _o.path.join(_o.path.dirname(__file__), "..", "pipeline", "beheer", "beheer_data.json")
     if _o.path.exists(_lp):
         _laag = _j.load(open(_lp, encoding="utf-8"))
-        _zb = [k for deel in ("wedstrijden", "nieuwe_wedstrijden", "personen", "nieuwe_personen", "selecties")
+        _zb = [k for deel in ("wedstrijden", "nieuwe_wedstrijden", "amateur", "personen", "nieuwe_personen", "selecties")
                for k, v in _laag.get(deel, {}).items() if any(b.get("naam") == "beheerder (geen bron opgegeven)" for b in v.get("bronnen", []))]
         if _zb:
             warnings.append(f"beheerinvoer zonder bron ({len(_zb)}): {', '.join(_zb[:5])}{' …' if len(_zb) > 5 else ''} (bron aanvullen in het beheerscherm)")
