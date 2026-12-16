@@ -1,6 +1,6 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-15",
+ "peildatum": "2026-12-16",
  "gebouwd_met": "2026-12-15",
  "club": {
   "oprichting": "1903-02-07",
@@ -39,7 +39,7 @@
   },
   {
    "id": "jozef-theuws",
-   "naam": "Jozef Theuws",
+   "naam": "Jos Theuws",
    "d": "2026-12-15",
    "jaren": 92,
    "rol": "speler",
@@ -166,7 +166,7 @@
    "voor": 21,
    "tegen": 13
   },
-  "dagen": 4,
+  "dagen": 3,
   "feiten": [
    {
     "kop": "Stand",

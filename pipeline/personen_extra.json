@@ -1,5 +1,5 @@
 {
- "_uitleg": "Aanvullende persoonsgegevens per persoons-ID (uit personen_ids.tsv), vooral uit het beheerscherm (pipeline/beheer/wijzigingen.json, type persoon). Velden zoals in docs/DATAMODEL.md: fn (volledige naam), gp (geboorteplaats), dp (overlijdensplaats), l (land). build_data.py zet ze bij de speler of het clubmens met die ID; een veld dat al uit een andere bron komt wordt niet overschreven. 'bronnen' = [{naam, url?}], minstens twee; 'wijziging' = id in de wachtrij.",
+ "_uitleg": "Aanvullende persoonsgegevens per persoons-ID (uit personen_ids.tsv), vooral uit het beheerscherm (pipeline/beheer/wijzigingen.json, type persoon). Velden zoals in docs/DATAMODEL.md: fn (volledige naam), gp (geboorteplaats), dp (overlijdensplaats), l (land); naam = weergavenaam op de site (vervangt de naam uit de bronnen, het ID blijft gelijk). build_data.py zet ze bij de speler of het clubmens met die ID; een veld dat al uit een andere bron komt wordt niet overschreven. 'bronnen' = [{naam, url?}], minstens twee; 'wijziging' = id in de wachtrij.",
  "personen": {
   "ahmed-musa": {
    "gp": "Jos",
@@ -71,6 +71,35 @@
     }
    ],
    "notitie": "Overlijdensplaats volgens het bidprentje; geboorteplaats ook bij worldfootball.net/statscrew."
+  },
+  "jozef-theuws": {
+   "naam": "Jos Theuws",
+   "fn": "Joseph Marie Lambertus Theuws",
+   "gp": "Blerick",
+   "dp": "Venlo",
+   "bronnen": [
+    {
+     "naam": "bidprentje"
+    },
+    {
+     "naam": "voetbal.com (geboorteplaats)"
+    }
+   ],
+   "notitie": "Volgens het bidprentje heette hij voluit Joseph Marie Lambertus Theuws, roepnaam Jos, in het Venloos 'Juupke'; geboren 15-12-1934 in Blerick (Bliërick), overleden 4-5-2006 in Venlo. Geboorteplaats ook bij voetbal.com. Op de site 'Jos Theuws' (besluit Dave 16-12-2026); de oude historiesite en voetbalarchieven.nl noemen hem Jozef Theuws."
+  },
+  "janus-van-rooij": {
+   "fn": "Janus van Rooij",
+   "gp": "Venlo",
+   "dp": "Venlo",
+   "bronnen": [
+    {
+     "naam": "bidprentje"
+    },
+    {
+     "naam": "Wikipedia (geboortedatum)"
+    }
+   ],
+   "notitie": "Janus was zijn echte voornaam (bidprentje, bevestigd door Dave 16-12-2026), geen roepnaam. Geboorte- en overlijdensplaats volgens het bidprentje (geboren te Venlo 7-10-1930, overleden te Venlo 4-8-1996); geboortedatum ook bij Wikipedia (VVV-Venlo in het seizoen 1954/55). De oude historiesite had als geboortedatum 1-1-1900 (onbekend)."
   }
  }
 }

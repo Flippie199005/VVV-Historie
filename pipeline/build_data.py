@@ -1712,6 +1712,20 @@ print('selecties aangevuld uit opstellingen:', _aangevuld)
 wedstrijd_ids.zet(_d['matches'])
 for _m in _d['matches']:
     assert id(_m) not in _WID or _m['wid'] == _WID[id(_m)], f"wedstrijd-ID verschoven: {_WID[id(_m)]} -> {_m['wid']}"
+# ---------- weergavenaam (personen_extra.json, veld 'naam'): de naam waaronder iemand op de site staat ----------
+# Pas helemaal aan het eind: tijdens de bouw koppelen de bronnen nog op de oude naam (bijv. 'Jozef Theuws' bij
+# voetbalarchieven.nl); het persoons-ID blijft gelijk. Ook de doelpuntentekst (`raw`) gaat mee.
+if os.path.exists('personen_extra.json'):
+    _WN = {_k: _v['naam'] for _k, _v in json.load(open('personen_extra.json', encoding='utf-8'))['personen'].items() if _v.get('naam')}
+    _oud = {}
+    for _p in list(_d['players']) + list(_d['staff']):
+        if _p.get('id') in _WN and _p['n'] != _WN[_p['id']]:
+            _oud[_p['n']] = _WN[_p['id']]; _p['n'] = _WN[_p['id']]
+    if _oud:
+        _pat = re.compile(r'\b(' + '|'.join(re.escape(_o) for _o in _oud) + r')\b')
+        for _m in _d['matches']:
+            if _m.get('raw'): _m['raw'] = _pat.sub(lambda x: _oud[x.group(1)], _m['raw'])
+    print('weergavenamen:', _oud)
 _s = json.dumps(_d, ensure_ascii=False, separators=(',', ':'))
 open('site/data.json', 'w', encoding='utf-8').write(_s)
 import hashlib

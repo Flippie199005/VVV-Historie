@@ -544,6 +544,19 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   en kloppen met de opgave. De geboorteplaatsen worden bevestigd door worldfootball.net/statscrew. De overlijdensplaatsen
   komen uit de bidprentjes (bron "bidprentje"). Het zijn spelers uit het betaald voetbal (terrein van A); ingevoerd
   in opdracht van Dave.
+- Jozef Theuws (16-12-2026, opgave Dave: bidprentje) in `pipeline/personen_extra.json`: volledige naam Joseph Marie
+  Lambertus Theuws (roepnaam Jos, 'Juupke'), geboren in Blerick (ook voetbal.com), overleden in Venlo. Geboorte- en
+  sterfdatum (15-12-1934, 4-5-2006) stonden er al en kloppen met het bidprentje; Wikidata (15-09-1934) wijkt af en is fout.
+- Weergavenaam (16-12-2026, besluit Dave): `jozef-theuws` heet op de site **Jos Theuws** (roepnaam volgens het bidprentje).
+  Nieuw veld `naam` in `personen_extra.json`; `build_data.py` zet die naam pas aan het eind (spelers, staf en de
+  doelpuntentekst `raw`), zodat bronnen nog op 'Jozef Theuws' koppelen en het ID gelijk blijft. Bijschriften in
+  `catalogus.json` en de gemeentearchieflijst ('Jozef'/'Josef Theuws') ook naar Jos Theuws. Volledige bouw: alleen de naam verandert.
+- Janus van Rooij (16-12-2026, opgave Dave: bidprentje): geboren en overleden in Venlo (`personen_extra.json`). Geboorte- en
+  sterfdatum (7-10-1930, 4-8-1996) stonden er al en kloppen; de geboortedatum ook bij Wikipedia (seizoen 1954/55).
+  Volledige naam Janus van Rooij: Janus was zijn echte voornaam, geen roepnaam (bevestigd door Dave).
+- Jan van Overdijk (bestuur, 16-12-2026, opgave Dave: bidprentje) in `pipeline/club.txt`: geboren 30-11-1923 en overleden
+  18-3-2011, beide in Venlo; notitie: begin jaren zestig penningmeester van VVV, daarna 44 jaar lid van VVV'03. Bestuursseizoenen
+  (1964-1967, historiesite) ongewijzigd.
 
 - Blok 1938-1944 (13-12-2026), via Delpher:
   - 113 competitieduels ingevoerd, alleen uitslag en bron(nen) (krant + datum + Delpher-sleutel):

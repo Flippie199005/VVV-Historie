@@ -62,7 +62,7 @@ Algemene afspraken
 | Veld | Voorbeeld | Betekenis |
 |---|---|---|
 | `id` | `"frans-swinkels"` | vaste persoons-ID (dezelfde als bij `staff` als iemand ook clubmens was) |
-| `n` | `"Frans Swinkels"` | naam |
+| `n` | `"Frans Swinkels"` | naam; een weergavenaam uit `pipeline/personen_extra.json` (veld `naam`) gaat voor de naam uit de bronnen (het `id` blijft gelijk, de doelpuntentekst `raw` gaat mee) |
 | `b` | `"1931-11-02"` | geboortedatum (`""` = onbekend) |
 | `pos` | `"K"` | positie: `K` keeper, `V` verdediger, `M` middenvelder, `A` aanvaller |
 | `dd` | `"1994-05-03"` | overlijdensdatum |
