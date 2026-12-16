@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 2669,
+ "_hoogste_id_ooit": 2670,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -78261,6 +78261,23 @@
     {
      "type": "persoon",
      "id": "yousri-sbai",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b2670",
+   "bestand": "foto/diego-van-oorschot.jpg",
+   "thumb": "foto/diego-van-oorschot_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Diego van Oorschot · Foto: VVV-Venlo",
+   "bron": "VVV-Venlo",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-16",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "diego-van-oorschot",
      "hoofd": true
     }
    ]
