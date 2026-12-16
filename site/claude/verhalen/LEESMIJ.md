@@ -21,7 +21,8 @@ Zet een nieuw object bovenaan in `verhalen` (de volgorde in het bestand is de vo
 | `personen` | nee | persoons-ID's; komen als namenrij onder het artikel |
 | `seizoenen`, `stadions`, `clubs` | nee | koppelingen; geven ook de kerncijfers in de kantlijn |
 | `beelden` | nee | eigen keuze van beeld-ID's; zonder dit veld toont de pagina de beelden die aan de gekoppelde wedstrijden, seizoenen en stadions hangen |
-| `bronnen` | ja | waar de tekst op steunt |
+| `bronnen` | ja | waar de tekst op steunt, als lijst van teksten. Met `Bronvermelding \| https://…` (zonder de escape voor de tabel) wordt de vermelding een klikbare bron; gewone tekst blijft ondersteund. |
+| `beeldbijschriften` | nee | per beeld-ID een historisch specifiek bijschrift voor dit verhaal; de oorspronkelijke beeldcatalogus blijft ongewijzigd |
 | `auteur` | nee | naam van de schrijver |
 | `gepubliceerd`, `bijgewerkt` | nee | datums (`jjjj-mm-dd`) |
 | `concept` | nee | `true`: alleen te zien via de directe link, niet in het overzicht |
