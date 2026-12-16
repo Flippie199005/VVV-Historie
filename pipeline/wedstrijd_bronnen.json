@@ -6447,5 +6447,162 @@
    ],
    "notitie": "opstelling/Gijs Nass (ja)"
   }
+ ],
+ "1977-11-20|FC Wageningen": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1977-11-21",
+   "delpher": "ddd:010563393:mpeg21:a0205",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "noemt de verlenging (120 minuten)"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1977-11-21",
+   "delpher": "ABCDDD:010881514:mpeg21:a0153",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "noemt de verlenging (120 minuten)"
+  }
+ ],
+ "1980-09-07|Heracles Almelo": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1980-09-08",
+   "delpher": "ddd:010570657:mpeg21:a0243",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "noemt de verlenging (120 minuten)"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1980-09-08",
+   "delpher": "ddd:011204875:mpeg21:a0245",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "noemt de verlenging (120 minuten)"
+  }
+ ],
+ "1988-04-26|Roda JC Kerkrade": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1988-04-27",
+   "delpher": "ddd:010611711:mpeg21:a0076",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "noemt de verlenging (120 minuten)"
+  },
+  {
+   "naam": "Trouw",
+   "datum": "1988-04-27",
+   "delpher": "ABCDDD:010825806:mpeg21:a0271",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "noemt de verlenging (120 minuten)"
+  }
+ ],
+ "1988-11-19|FC Groningen": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1988-11-21",
+   "delpher": "ddd:010624344:mpeg21:a0256",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "noemt de verlenging (120 minuten)"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1988-11-21",
+   "delpher": "ABCDDD:010832922:mpeg21:a0255",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "noemt de verlenging (120 minuten)"
+  }
+ ],
+ "1989-12-09|FC Den Bosch": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1989-12-11",
+   "delpher": "ddd:010624031:mpeg21:a0249",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "noemt de verlenging (120 minuten)"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1989-12-11",
+   "delpher": "ABCDDD:010857156:mpeg21:a0184",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "noemt de verlenging (120 minuten)"
+  }
+ ],
+ "1992-01-05|Rheden": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1992-01-06",
+   "delpher": "ddd:011019843:mpeg21:a0205",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "\"na twee uur voetbal\" gelijk, daarna strafschoppen"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1992-02-27",
+   "delpher": "ABCDDD:010846146:mpeg21:a0254",
+   "notitie": "noemt in het verslag van VVV – Sparta dat dit duel na verlenging en strafschoppen werd gewonnen"
+  }
+ ],
+ "1992-02-26|Sparta Rotterdam": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1992-02-27",
+   "delpher": "ddd:010637295:mpeg21:a0321",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "noemt de verlenging (120 minuten)"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1992-02-27",
+   "delpher": "ABCDDD:010846146:mpeg21:a0254",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "noemt de verlenging (120 minuten)"
+  }
+ ],
+ "1993-11-10|NAC Breda": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1993-11-11",
+   "delpher": "ddd:010637717:mpeg21:a0329",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "noemt de verlenging (120 minuten)"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1993-11-11",
+   "delpher": "ABCDDD:010866544:mpeg21:a0212",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "noemt de verlenging (120 minuten)"
+  }
  ]
 }

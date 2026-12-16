@@ -31,16 +31,16 @@
         {
           "naam": "Seacon Stadion – De Koel",
           "van": "2005",
-          "tot": "2019"
+          "tot": "2019-01-13"
         },
         {
           "naam": "Covebo Stadion – De Koel",
-          "van": "2019",
-          "tot": "2025"
+          "van": "2019-01-14",
+          "tot": "2025-06"
         },
         {
           "naam": "Seacon Stadion – De Koel",
-          "van": "2025"
+          "van": "2025-07"
         }
       ],
       "aliassen": [
@@ -53,10 +53,11 @@
       "bronnen": [
         "Wikipedia – De Koel",
         "stadiumguide.com – De Koel",
-        "stadiumdb.com – De Koel"
+        "stadiumdb.com – De Koel",
+        "Voetbal International – Kortom: naam stadion VVV gewijzigd (januari 2019)"
       ],
       "notitie": "Kaldenkerkerweg 182. Eerste wedstrijd 19 maart 1972: FC VVV - SC Cambuur 1-1.",
-      "open": "Exacte datums van de naamswissels nazoeken (chat A)."
+      "open": "Exacte datum van de naam Seacon Stadion (2005) nazoeken. Covebo sinds 14-1-2019 (Wikipedia, VI: \"per direct\"); terugkeer van Seacon aangekondigd in juni 2025 voor de seizoenen 2025-26 en 2026-27 (Wikipedia), ingangsdatum hier op 1-7-2025 gezet."
     },
     "de-berckt": {
       "naam": "Sportpark De Berckt",
@@ -91,24 +92,31 @@
       "plaats": "Kerkrade",
       "aliassen": [
         "Sportpark Kaalheide",
-        "Gemeentelijk Sportpark Kaalheide"
+        "Gemeentelijk Sportpark Kaalheide",
+        "Gemeentelijk Sportpark \"Kaalheide\"",
+        "Gemeentelijk Sportpark Kaalheide, Kerkrade"
       ],
       "bronnen": [
         "Limburgsch Dagblad 1987-06-11",
-        "Transfermarkt"
-      ]
+        "Transfermarkt",
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Wikipedia – Gemeentelijk Sportpark Kaalheide"
+      ],
+      "notitie": "Thuishaven van Rapid JC (1954–1962) en Roda JC (1962–2000)."
     },
     "galgenwaard": {
       "naam": "Galgenwaard",
       "plaats": "Utrecht",
       "aliassen": [
         "Stadion Galgenwaard",
-        "Nieuw Galgenwaard"
+        "Nieuw Galgenwaard",
+        "Stadion \"Galgenwaard\""
       ],
       "bronnen": [
         "Algemeen Dagblad 1987-06-25",
         "Limburgsch Dagblad 1987-06-25",
-        "Transfermarkt"
+        "Transfermarkt",
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie"
       ]
     },
     "het-diekman": {
@@ -116,12 +124,14 @@
       "plaats": "Enschede",
       "aliassen": [
         "Diekmanstadion",
-        "Stadion Het Diekman"
+        "Stadion Het Diekman",
+        "Stadion \"Het Diekman\""
       ],
       "bronnen": [
         "Algemeen Dagblad 1987-06-29",
         "Het Parool 1988-05-18",
-        "Transfermarkt"
+        "Transfermarkt",
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie"
       ]
     },
     "oosterpark": {
@@ -129,21 +139,30 @@
       "plaats": "Groningen",
       "aliassen": [
         "Oosterparkstadion",
-        "Stadion Oosterpark"
+        "Stadion Oosterpark",
+        "Stadion \"Oosterpark\""
       ],
       "bronnen": [
         "Nieuwsblad van het Noorden 1988-05-21",
         "De Telegraaf 1988-05-21",
-        "Transfermarkt"
-      ]
+        "Transfermarkt",
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "stadiumguide.com – Stadion Oosterpark"
+      ],
+      "notitie": "Geopend op 30 september 1933; laatste duel op 22 december 2005 (FC Groningen – FC Volendam, beker)."
     },
     "gemeentelijk-sportpark-tilburg": {
       "naam": "Gemeentelijk Sportpark",
       "plaats": "Tilburg",
       "bronnen": [
-        "De Telegraaf 1988-05-30"
+        "De Telegraaf 1988-05-30",
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
       ],
-      "notitie": "Stadion van Willem II in 1988. Transfermarkt noemt bij dit duel de latere naam Koning Willem II Stadion."
+      "notitie": "Stadion van Willem II in 1988. Transfermarkt noemt bij dit duel de latere naam Koning Willem II Stadion.",
+      "aliassen": [
+        "Gemeentelijk Sportpark Tilburg"
+      ]
     },
     "oude-wielerbaan-venlo": {
       "naam": "Oude Wielerbaan",
@@ -162,6 +181,798 @@
         "Nieuwe Venlosche Courant 1939-05-08"
       ],
       "notitie": "Speelveld van MGS (Venlo) aan de Casinoweg in 1939; hier speelde VVV de eerste ronde van het MGS-toernooi bij het tweede lustrum van MGS."
+    },
+    "jan-louwers-stadion": {
+      "naam": "Jan Louwers Stadion",
+      "plaats": "Eindhoven",
+      "aliassen": [
+        "Stadion Aalsterweg",
+        "Aalsterweg",
+        "Jan Louwersstadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ],
+      "notitie": "Aan de Aalsterweg; thuishaven van (FC) Eindhoven."
+    },
+    "de-vliert": {
+      "naam": "De Vliert",
+      "plaats": "'s-Hertogenbosch",
+      "aliassen": [
+        "Stadion De Vliert",
+        "Stadion \"De Vliert\"",
+        "Sportpark De Vliert"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "zuiderpark": {
+      "naam": "Zuiderparkstadion",
+      "plaats": "Den Haag",
+      "aliassen": [
+        "Zuiderpark",
+        "Zuiderpark Stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt",
+        "stadiumdb.com – Zuiderparkstadion",
+        "Wikipedia – Zuiderpark Stadium"
+      ],
+      "notitie": "Geopend op 18 oktober 1925; laatste thuisduel van ADO op 22 april 2007."
+    },
+    "ado-den-haag-stadion": {
+      "naam": "ADO Den Haag Stadion",
+      "plaats": "Den Haag",
+      "aliassen": [
+        "Kyocera Stadion",
+        "Cars Jeans Stadion",
+        "Bingoal Stadion",
+        "WerkTalent Stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – ADO Den Haag Stadium",
+        "stadiumdb.com – Bingoal Stadion",
+        "stadiumguide.com – Cars Jeans Stadion",
+        "Wikipedia – seizoensartikelen VVV-Venlo",
+        "Transfermarkt"
+      ],
+      "notitie": "Geopend op 28 juli 2007. Sponsornamen: Kyocera Stadion (2010–2017), Cars Jeans Stadion (2017–2022), Bingoal Stadion, WerkTalent Stadion."
+    },
+    "krommedijk": {
+      "naam": "De Krommedijk",
+      "plaats": "Dordrecht",
+      "aliassen": [
+        "Stadion Krommedijk",
+        "Sportpark \"Krommedijk\"",
+        "GN Bouw Stadion",
+        "Riwal Hoogwerkers Stadion",
+        "Matchoholic Stadion",
+        "M-Scores Stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt",
+        "Wikipedia – Stadion Krommedijk",
+        "stadiumdb.com – M-Scores Stadion"
+      ],
+      "notitie": "In gebruik sinds 1948. Sponsornamen: GN Bouw Stadion (1998–2014), Riwal Hoogwerkers Stadion (2014–2022), Matchoholic Stadion, M-Scores Stadion."
+    },
+    "de-braak": {
+      "naam": "De Braak",
+      "plaats": "Helmond",
+      "aliassen": [
+        "Stadion De Braak",
+        "Lavans Stadion",
+        "SolarUnie Stadion",
+        "GS Staalwerken Stadion",
+        "MySteel Stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ],
+      "notitie": "Sponsornamen o.a. Lavans Stadion, SolarUnie Stadion, GS Staalwerken Stadion, MySteel Stadion."
+    },
+    "bornsestraat": {
+      "naam": "Sportpark Bornsestraat",
+      "plaats": "Almelo",
+      "aliassen": [
+        "Gemeentelijk Sportpark Bornsestraat",
+        "Sportpark aan de Bornsestraat"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt",
+        "stadiumguide.com – Erve Asito"
+      ],
+      "notitie": "Thuishaven van Heracles tot de verhuizing naar het Polman Stadion in september 1999."
+    },
+    "polman-stadion": {
+      "naam": "Polman Stadion",
+      "plaats": "Almelo",
+      "aliassen": [
+        "Erve Asito",
+        "Asito Stadion",
+        "Asito stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – Asito Stadion",
+        "stadiumdb.com – Asito stadion",
+        "Transfermarkt",
+        "Wikipedia – seizoensartikelen VVV-Venlo"
+      ],
+      "notitie": "Geopend op 10 september 1999 met Heracles – FC Zwolle. Later Erve Asito (2019) en Asito Stadion (2024)."
+    },
+    "woudestein": {
+      "naam": "Woudestein",
+      "plaats": "Rotterdam",
+      "aliassen": [
+        "Stadion Woudestein",
+        "Stadion \"Woudestein\"",
+        "Van Donge & De Roo Stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "nac-stadion-beatrixstraat": {
+      "naam": "NAC-stadion",
+      "plaats": "Breda",
+      "aliassen": [
+        "NAC-stadion (Beatrixstraat)",
+        "NAC-stadion aan de Beatrixstraat"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ],
+      "notitie": "Aan de Beatrixstraat."
+    },
+    "rat-verlegh-stadion": {
+      "naam": "Rat Verlegh Stadion",
+      "plaats": "Breda",
+      "aliassen": [
+        "Rat Verlegh Stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "schoonenberg": {
+      "naam": "Sportpark Schoonenberg",
+      "plaats": "Velsen-Zuid",
+      "aliassen": [
+        "Rabobank IJmond Stadion",
+        "BUKO Stadion",
+        "711 Stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ],
+      "notitie": "Thuishaven van Telstar; sponsornamen o.a. Rabobank IJmond Stadion, BUKO Stadion, 711 Stadion."
+    },
+    "julianaweg-volendam": {
+      "naam": "Sportterrein aan de Julianaweg",
+      "plaats": "Volendam",
+      "aliassen": [
+        "Sportterrein aan de Julianaweg",
+        "Sportpark Volendam"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie"
+      ],
+      "notitie": "Thuishaven van FC Volendam tot 1975. Transfermarkt noemt bij duels uit 1965–1974 de naam van het latere Kras Stadion."
+    },
+    "volendamstadion": {
+      "naam": "Volendamstadion",
+      "plaats": "Volendam",
+      "aliassen": [
+        "Kras Stadion",
+        "Veronicastadion",
+        "Krasstadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ],
+      "notitie": "Sinds 1975; ook Veronicastadion en Kras Stadion."
+    },
+    "cambuurstadion": {
+      "naam": "Cambuurstadion",
+      "plaats": "Leeuwarden",
+      "aliassen": [
+        "Cambuurstadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "kooi-stadion": {
+      "naam": "Kooi Stadion",
+      "plaats": "Leeuwarden",
+      "aliassen": [
+        "Kooi Stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ],
+      "notitie": "Nieuw stadion van SC Cambuur (seizoen 2024-25)."
+    },
+    "de-boschpoort": {
+      "naam": "De Boschpoort",
+      "plaats": "Maastricht",
+      "aliassen": [
+        "Stadion De Boschpoort"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie"
+      ],
+      "notitie": "Thuishaven van MVV tot 1961. Transfermarkt noemt bij duels uit 1957–1960 al De Geusselt."
+    },
+    "de-geusselt": {
+      "naam": "De Geusselt",
+      "plaats": "Maastricht",
+      "aliassen": [
+        "Stadion De Geusselt",
+        "Stadion \"De Geusselt\"",
+        "Geusselt (stadion)"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "oosterenkstadion": {
+      "naam": "Oosterenkstadion",
+      "plaats": "Zwolle",
+      "aliassen": [
+        "FC Zwolle Stadion",
+        "IJsseldeltastadion",
+        "IJsseldelta Stadion",
+        "MAC³PARK stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ],
+      "notitie": "Thuishaven van PEC Zwolle sinds 1970-71; in 2008–2009 op dezelfde plek vernieuwd (FC Zwolle Stadion, IJsseldeltastadion, MAC³PARK stadion)."
+    },
+    "de-vijverberg": {
+      "naam": "De Vijverberg",
+      "plaats": "Doetinchem",
+      "aliassen": [
+        "Stadion De Vijverberg",
+        "Stadion \"De Vijverberg\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "langeleegte": {
+      "naam": "De Langeleegte",
+      "plaats": "Veendam",
+      "aliassen": [
+        "Sportpark De Langeleegte",
+        "Gjaltema Stadion aan de Langeleegte",
+        "Gjaltema-stadion aan de Langeleegte"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "het-kasteel": {
+      "naam": "Het Kasteel",
+      "plaats": "Rotterdam",
+      "aliassen": [
+        "Spartastadion Het Kasteel",
+        "Sparta-stadion \"Het Kasteel\"",
+        "Sparta-stadion Het Kasteel, Rotterdam"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "koning-willem-ii-stadion": {
+      "naam": "Koning Willem II Stadion",
+      "plaats": "Tilburg",
+      "aliassen": [
+        "Koning Willem II-stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ],
+      "notitie": "Opvolger van het Gemeentelijk Sportpark."
+    },
+    "nieuw-monnikenhuize": {
+      "naam": "Nieuw-Monnikenhuize",
+      "plaats": "Arnhem",
+      "aliassen": [
+        "Stadion \"Nieuw Monnikenhuize\"",
+        "Nieuw Monnikenhuize",
+        "Vitesseterrein"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "gelredome": {
+      "naam": "GelreDome",
+      "plaats": "Arnhem",
+      "aliassen": [
+        "GelreDome"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "sportpark-noord-heerenveen": {
+      "naam": "Sportpark Noord",
+      "plaats": "Heerenveen",
+      "aliassen": [
+        "Sportpark \"Noord\" J.H. Kruisstraat",
+        "Sportpark Noord"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "abe-lenstra-stadion": {
+      "naam": "Abe Lenstra Stadion",
+      "plaats": "Heerenveen",
+      "aliassen": [
+        "Abe Lenstra Stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "frans-heesen-stadion": {
+      "naam": "Frans Heesen Stadion",
+      "plaats": "Oss",
+      "aliassen": [
+        "Frans Heesenstadion",
+        "Heesen Yachts Stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "parkstad-limburg-stadion": {
+      "naam": "Parkstad Limburg Stadion",
+      "plaats": "Kerkrade",
+      "bronnen": [
+        "Wikipedia – Parkstad Limburg Stadion",
+        "stadiumguide.com – Parkstad Limburg Stadion",
+        "Transfermarkt",
+        "Wikipedia – seizoensartikelen VVV-Venlo"
+      ],
+      "notitie": "Geopend op 15 augustus 2000 met Roda JC – Real Zaragoza."
+    },
+    "de-adelaarshorst": {
+      "naam": "De Adelaarshorst",
+      "plaats": "Deventer",
+      "aliassen": [
+        "De Adelaarshorst"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "haarlemstadion": {
+      "naam": "Haarlemstadion",
+      "plaats": "Haarlem",
+      "aliassen": [
+        "Haarlem-Stadion Jan Gijzenkade"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "alkmaarderhout": {
+      "naam": "Alkmaarderhout",
+      "plaats": "Alkmaar",
+      "aliassen": [
+        "Alkmaarderhout (stadion)"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "afas-stadion": {
+      "naam": "AFAS Stadion",
+      "plaats": "Alkmaar",
+      "aliassen": [
+        "DSB Stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "de-baandert": {
+      "naam": "De Baandert",
+      "plaats": "Sittard",
+      "aliassen": [
+        "De Baandert (stadion)",
+        "Stadion \"De Baandert\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "fortuna-sittard-stadion": {
+      "naam": "Fortuna Sittard Stadion",
+      "plaats": "Sittard",
+      "aliassen": [
+        "Fortuna Stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "de-oude-meerdijk": {
+      "naam": "De Oude Meerdijk",
+      "plaats": "Emmen",
+      "aliassen": [
+        "Stadion Meerdijk",
+        "Univé Stadion",
+        "JENS Vesting",
+        "De JENS Vesting"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "philips-stadion": {
+      "naam": "Philips Stadion",
+      "plaats": "Eindhoven",
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "euroborg": {
+      "naam": "Euroborg",
+      "plaats": "Groningen",
+      "bronnen": [
+        "stadiumguide.com – Euroborg",
+        "eredivisie.nl – 70 jaar ons voetbal",
+        "Transfermarkt",
+        "Wikipedia – seizoensartikelen VVV-Venlo"
+      ],
+      "notitie": "Geopend op 13 januari 2006 met FC Groningen – SC Heerenveen."
+    },
+    "de-meer": {
+      "naam": "De Meer",
+      "plaats": "Amsterdam",
+      "aliassen": [
+        "Stadion De Meer",
+        "Ajax-stadion \"De Meer\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "amsterdam-arena": {
+      "naam": "Amsterdam ArenA",
+      "plaats": "Amsterdam",
+      "aliassen": [
+        "Johan Cruijff ArenA"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "de-luiten": {
+      "naam": "De Luiten",
+      "plaats": "Roosendaal",
+      "aliassen": [
+        "Sportpark De Luiten",
+        "Sportpark \"De Luiten\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "rosada-stadion": {
+      "naam": "Rosada Stadion",
+      "plaats": "Roosendaal",
+      "aliassen": [
+        "Atik Stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "de-kuip": {
+      "naam": "De Kuip",
+      "plaats": "Rotterdam",
+      "aliassen": [
+        "Stadion Feijenoord",
+        "Stadion Feijenoord \"De Kuip\"",
+        "Stadion Feijenoord, Rotterdam"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "goffertstadion": {
+      "naam": "Goffertstadion",
+      "plaats": "Nijmegen",
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "arke-stadion": {
+      "naam": "Arke Stadion",
+      "plaats": "Enschede",
+      "aliassen": [
+        "De Grolsch Veste"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "wageningse-berg": {
+      "naam": "De Wageningse Berg",
+      "plaats": "Wageningen",
+      "aliassen": [
+        "Stadion de Wageningse Berg",
+        "Stadion \"De Wageningse Berg\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "sportpark-olympia": {
+      "naam": "Sportpark Olympia",
+      "plaats": "Waalwijk",
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "mandemakers-stadion": {
+      "naam": "Mandemakers Stadion",
+      "plaats": "Waalwijk",
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "birkhoven": {
+      "naam": "Sportpark Birkhoven",
+      "plaats": "Amersfoort",
+      "aliassen": [
+        "Sportpark \"Birkhoven\"",
+        "HVC-terrein"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ],
+      "notitie": "Terrein van HVC/SC Amersfoort."
+    },
+    "harga": {
+      "naam": "Sportpark Harga",
+      "plaats": "Schiedam",
+      "aliassen": [
+        "Sportpark \"Harga\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "yanmar-stadion": {
+      "naam": "Yanmar Stadion",
+      "plaats": "Almere",
+      "aliassen": [
+        "Mitsubishi Forklift-Stadion",
+        "Yanmar Hanasaka Stadion",
+        "Almere City Stadion"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "mosveld": {
+      "naam": "Sportpark Mosveld",
+      "plaats": "Amsterdam",
+      "aliassen": [
+        "Gemeentelijk Sportterrein aan het Mosveld"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "buiksloterbanne": {
+      "naam": "Sportpark Buiksloterbanne",
+      "plaats": "Amsterdam",
+      "aliassen": [
+        "Sportpark \"Buiksloterbanne\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "berg-en-bos": {
+      "naam": "Sportpark Berg en Bos",
+      "plaats": "Apeldoorn",
+      "aliassen": [
+        "Sportpark Berg & Bos",
+        "Sportpark \"Berg en Bos\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "amsterdamsestraatweg": {
+      "naam": "Sportterrein aan de Amsterdamsestraatweg",
+      "plaats": "Utrecht",
+      "aliassen": [
+        "Elinkwijkterrein Amsterdamsestraatweg",
+        "Sportpark \"Elinkwijk\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "de-herdgang": {
+      "naam": "De Herdgang",
+      "plaats": "Eindhoven",
+      "aliassen": [
+        "PSV Campus De Herdgang",
+        "TenCate Stadion De Herdgang",
+        "TenCate Stadion \"De Herdgang\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "de-toekomst": {
+      "naam": "Sportpark De Toekomst",
+      "plaats": "Amsterdam",
+      "aliassen": [
+        "Sportpark \"De Toekomst\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "kalverhoek": {
+      "naam": "Kalverhoek",
+      "plaats": "Wijdewormer",
+      "aliassen": [
+        "Sportpark \"De Kalverhoek\" (AFAS Trainingscomplex)",
+        "AFAS Trainingscomplex"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "mauritsstadion": {
+      "naam": "Mauritsstadion",
+      "plaats": "Geleen",
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "olympisch-stadion-amsterdam": {
+      "naam": "Olympisch Stadion",
+      "plaats": "Amsterdam",
+      "aliassen": [
+        "Olympisch Stadion (Amsterdam)",
+        "Olympisch Stadion Amsterdam"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "venweg": {
+      "naam": "Sportterrein aan de Venweg",
+      "plaats": "Brunssum",
+      "aliassen": [
+        "Sportpark Venweg"
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "houtrust": {
+      "naam": "Sportpark Houtrust",
+      "plaats": "Den Haag",
+      "aliassen": [
+        "Sportpark \"Houtrust\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "de-heikant": {
+      "naam": "Sportpark De Heikant",
+      "plaats": "Groesbeek",
+      "aliassen": [
+        "Sportpark \"De Heikant\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "brasserskade": {
+      "naam": "Gemeentelijk Sportpark Brasserskade",
+      "plaats": "Delft",
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "zoudenbalch": {
+      "naam": "Sportcomplex Zoudenbalch",
+      "plaats": "Utrecht",
+      "aliassen": [
+        "Sportpark \"Zoudenbalch\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
+    },
+    "irislaan": {
+      "naam": "Sportpark Irislaan",
+      "plaats": "Vlissingen",
+      "aliassen": [
+        "Sportpark \"Irislaan\""
+      ],
+      "bronnen": [
+        "Wikipedia – seizoensartikelen Eredivisie/Eerste divisie",
+        "Transfermarkt"
+      ]
     }
   },
   "thuisstadions": {
@@ -175,6 +986,476 @@
       {
         "st": "de-koel",
         "van": "1972-03-19"
+      }
+    ],
+    "FC Eindhoven": [
+      {
+        "st": "jan-louwers-stadion"
+      }
+    ],
+    "FC Den Bosch": [
+      {
+        "st": "de-vliert"
+      }
+    ],
+    "ADO Den Haag": [
+      {
+        "st": "zuiderpark",
+        "tot": "2007-06"
+      },
+      {
+        "st": "ado-den-haag-stadion",
+        "van": "2007-07-28"
+      }
+    ],
+    "FC Dordrecht": [
+      {
+        "st": "krommedijk",
+        "tot": "1967-06"
+      },
+      {
+        "st": "krommedijk",
+        "van": "1972-07",
+        "open": "Transfermarkt noemt bij de duels van 1967-08 en 1971-09 Sportpark Reeweg-Oost; Wikipedia en stadiumdb.com geven De Krommedijk (sinds 1948). Nazoeken."
+      }
+    ],
+    "Helmond Sport": [
+      {
+        "st": "de-braak",
+        "van": "1971-07",
+        "open": "Openingsjaar De Braak en het terrein van Helmondia '55 (1958, 1966) nazoeken."
+      }
+    ],
+    "Heracles Almelo": [
+      {
+        "st": "bornsestraat",
+        "tot": "1999-08"
+      },
+      {
+        "st": "polman-stadion",
+        "van": "1999-09-10"
+      }
+    ],
+    "Excelsior": [
+      {
+        "st": "woudestein"
+      }
+    ],
+    "NAC Breda": [
+      {
+        "st": "nac-stadion-beatrixstraat",
+        "tot": "1993-12"
+      },
+      {
+        "st": "rat-verlegh-stadion",
+        "van": "1999-07",
+        "open": "Exacte verhuisdatum nazoeken; de grenzen liggen nu tussen de laatste en eerste bekende VVV-duels in beide stadions."
+      }
+    ],
+    "Telstar": [
+      {
+        "st": "schoonenberg",
+        "van": "1963-07"
+      }
+    ],
+    "FC Volendam": [
+      {
+        "st": "julianaweg-volendam",
+        "tot": "1975-06"
+      },
+      {
+        "st": "volendamstadion",
+        "van": "1975-07"
+      }
+    ],
+    "SC Cambuur": [
+      {
+        "st": "cambuurstadion",
+        "tot": "2024-06"
+      },
+      {
+        "st": "kooi-stadion",
+        "van": "2025-01",
+        "open": "Verhuisdatum (seizoen 2024-25) nazoeken."
+      }
+    ],
+    "MVV Maastricht": [
+      {
+        "st": "de-boschpoort",
+        "tot": "1961-06"
+      },
+      {
+        "st": "de-geusselt",
+        "van": "1961-07"
+      }
+    ],
+    "PEC Zwolle": [
+      {
+        "st": "oosterenkstadion",
+        "van": "1970-07",
+        "open": "Datum van het eerste duel in het Oosterenkstadion nazoeken; Transfermarkt geeft voor 1966–1970 Sportpark De Vrolijkheid (één bron)."
+      }
+    ],
+    "De Graafschap": [
+      {
+        "st": "de-vijverberg"
+      }
+    ],
+    "SC Veendam": [
+      {
+        "st": "langeleegte"
+      }
+    ],
+    "Sparta Rotterdam": [
+      {
+        "st": "het-kasteel"
+      }
+    ],
+    "Willem II": [
+      {
+        "st": "gemeentelijk-sportpark-tilburg",
+        "tot": "1994-06"
+      },
+      {
+        "st": "koning-willem-ii-stadion",
+        "van": "1996-07",
+        "open": "Openingsdatum Koning Willem II Stadion (1995?) nazoeken; daarna kan ook VVV-duel 1995-08-12 een stadion krijgen."
+      }
+    ],
+    "NOAD": [
+      {
+        "st": "gemeentelijk-sportpark-tilburg",
+        "van": "1957-07",
+        "tot": "1960-06"
+      }
+    ],
+    "Vitesse": [
+      {
+        "st": "nieuw-monnikenhuize",
+        "van": "1967-07",
+        "tot": "1997-06",
+        "open": "Nieuw-Monnikenhuize vóór 1967 (duels 1956, 1962) nazoeken."
+      },
+      {
+        "st": "gelredome",
+        "van": "1998-07",
+        "open": "Exacte verhuisdatum nazoeken; de grenzen liggen nu tussen de laatste en eerste bekende VVV-duels in beide stadions."
+      }
+    ],
+    "SC Heerenveen": [
+      {
+        "st": "sportpark-noord-heerenveen",
+        "tot": "1994-06"
+      },
+      {
+        "st": "abe-lenstra-stadion",
+        "van": "2005-07",
+        "open": "Exacte verhuisdatum nazoeken; de grenzen liggen nu tussen de laatste en eerste bekende VVV-duels in beide stadions."
+      }
+    ],
+    "TOP Oss": [
+      {
+        "st": "frans-heesen-stadion",
+        "van": "1992-07"
+      }
+    ],
+    "Roda JC Kerkrade": [
+      {
+        "st": "kaalheide",
+        "tot": "2000-06"
+      },
+      {
+        "st": "parkstad-limburg-stadion",
+        "van": "2000-08-15"
+      }
+    ],
+    "Rapid JC": [
+      {
+        "st": "kaalheide"
+      }
+    ],
+    "Go Ahead Eagles": [
+      {
+        "st": "de-adelaarshorst"
+      }
+    ],
+    "Haarlem": [
+      {
+        "st": "haarlemstadion"
+      }
+    ],
+    "AZ": [
+      {
+        "st": "alkmaarderhout",
+        "tot": "1998-06"
+      },
+      {
+        "st": "afas-stadion",
+        "van": "2007-07",
+        "open": "Exacte verhuisdatum nazoeken; de grenzen liggen nu tussen de laatste en eerste bekende VVV-duels in beide stadions."
+      }
+    ],
+    "Alkmaar '54": [
+      {
+        "st": "alkmaarderhout"
+      }
+    ],
+    "Fortuna Sittard": [
+      {
+        "st": "de-baandert",
+        "tot": "1995-06"
+      },
+      {
+        "st": "fortuna-sittard-stadion",
+        "van": "2002-07",
+        "open": "Exacte verhuisdatum nazoeken; de grenzen liggen nu tussen de laatste en eerste bekende VVV-duels in beide stadions."
+      }
+    ],
+    "Sittardia": [
+      {
+        "st": "de-baandert",
+        "van": "1965-07"
+      }
+    ],
+    "FC Emmen": [
+      {
+        "st": "de-oude-meerdijk"
+      }
+    ],
+    "PSV": [
+      {
+        "st": "philips-stadion"
+      }
+    ],
+    "FC Groningen": [
+      {
+        "st": "oosterpark",
+        "tot": "2005-12-22"
+      },
+      {
+        "st": "euroborg",
+        "van": "2006-01-13"
+      }
+    ],
+    "Ajax": [
+      {
+        "st": "de-meer",
+        "van": "1956-07",
+        "tot": "1994-06",
+        "open": "Duels 1954-11-28 en 1955-10-23: speelplaats nazoeken (De Meer of Olympisch Stadion)."
+      },
+      {
+        "st": "amsterdam-arena",
+        "van": "2007-07",
+        "open": "Exacte verhuisdatum nazoeken; de grenzen liggen nu tussen de laatste en eerste bekende VVV-duels in beide stadions."
+      }
+    ],
+    "RBC Roosendaal": [
+      {
+        "st": "de-luiten",
+        "van": "1962-07",
+        "tot": "2000-05",
+        "open": "Terrein van RBC vóór 1962 (duel 1955-05) nazoeken."
+      },
+      {
+        "st": "rosada-stadion",
+        "van": "2001-07",
+        "open": "Exacte verhuisdatum nazoeken; de grenzen liggen nu tussen de laatste en eerste bekende VVV-duels in beide stadions."
+      }
+    ],
+    "Feyenoord": [
+      {
+        "st": "de-kuip"
+      }
+    ],
+    "NEC": [
+      {
+        "st": "goffertstadion"
+      }
+    ],
+    "FC Twente": [
+      {
+        "st": "het-diekman",
+        "tot": "1994-06"
+      },
+      {
+        "st": "arke-stadion",
+        "van": "1998-07",
+        "open": "Exacte verhuisdatum nazoeken; de grenzen liggen nu tussen de laatste en eerste bekende VVV-duels in beide stadions."
+      }
+    ],
+    "SC Enschede": [
+      {
+        "st": "het-diekman",
+        "van": "1956-07"
+      }
+    ],
+    "Jong FC Twente": [
+      {
+        "st": "arke-stadion"
+      }
+    ],
+    "FC Utrecht": [
+      {
+        "st": "galgenwaard"
+      }
+    ],
+    "DOS": [
+      {
+        "st": "galgenwaard"
+      }
+    ],
+    "Velox": [
+      {
+        "st": "galgenwaard",
+        "van": "1967-07"
+      }
+    ],
+    "FC Wageningen": [
+      {
+        "st": "wageningse-berg"
+      }
+    ],
+    "RKC Waalwijk": [
+      {
+        "st": "sportpark-olympia",
+        "tot": "1994-06"
+      },
+      {
+        "st": "mandemakers-stadion",
+        "van": "2007-01",
+        "open": "Exacte verhuisdatum nazoeken; de grenzen liggen nu tussen de laatste en eerste bekende VVV-duels in beide stadions."
+      }
+    ],
+    "SC Amersfoort": [
+      {
+        "st": "birkhoven",
+        "van": "1966-07"
+      }
+    ],
+    "SVV": [
+      {
+        "st": "harga"
+      }
+    ],
+    "Almere City FC": [
+      {
+        "st": "yanmar-stadion"
+      }
+    ],
+    "De Volewijckers": [
+      {
+        "st": "mosveld",
+        "van": "1961-07",
+        "tot": "1963-06"
+      },
+      {
+        "st": "buiksloterbanne",
+        "van": "1963-07"
+      }
+    ],
+    "AGOVV Apeldoorn": [
+      {
+        "st": "berg-en-bos"
+      }
+    ],
+    "Elinkwijk": [
+      {
+        "st": "amsterdamsestraatweg"
+      }
+    ],
+    "Jong PSV": [
+      {
+        "st": "de-herdgang",
+        "van": "2013-07"
+      }
+    ],
+    "Jong Ajax": [
+      {
+        "st": "de-toekomst"
+      }
+    ],
+    "Jong AZ": [
+      {
+        "st": "kalverhoek"
+      }
+    ],
+    "Jong FC Utrecht": [
+      {
+        "st": "galgenwaard",
+        "van": "2016-07",
+        "tot": "2017-06"
+      },
+      {
+        "st": "zoudenbalch",
+        "van": "2021-07",
+        "open": "Exacte verhuisdatum nazoeken; de grenzen liggen nu tussen de laatste en eerste bekende VVV-duels in beide stadions."
+      }
+    ],
+    "Fortuna '54": [
+      {
+        "st": "mauritsstadion"
+      }
+    ],
+    "Blauw Wit": [
+      {
+        "st": "olympisch-stadion-amsterdam",
+        "tot": "1966-06",
+        "open": "Transfermarkt noemt bij 1968 en 1972 het bijveld van het Olympisch Stadion."
+      }
+    ],
+    "DWS": [
+      {
+        "st": "olympisch-stadion-amsterdam",
+        "van": "1959-07",
+        "tot": "1962-06"
+      }
+    ],
+    "Amsterdam": [
+      {
+        "st": "olympisch-stadion-amsterdam",
+        "van": "1956-07"
+      }
+    ],
+    "FC Amsterdam": [
+      {
+        "st": "olympisch-stadion-amsterdam",
+        "tot": "1980-06",
+        "open": "Transfermarkt noemt bij 1981 en 1982 het bijveld van het Olympisch Stadion."
+      }
+    ],
+    "Limburgia": [
+      {
+        "st": "venweg",
+        "van": "1962-07"
+      }
+    ],
+    "Holland Sport": [
+      {
+        "st": "houtrust"
+      }
+    ],
+    "Achilles '29": [
+      {
+        "st": "de-heikant",
+        "van": "2013-07"
+      }
+    ],
+    "DHC": [
+      {
+        "st": "brasserskade"
+      }
+    ],
+    "Xerxes": [
+      {
+        "st": "het-kasteel",
+        "van": "1965-07",
+        "tot": "1966-06"
+      }
+    ],
+    "VCV Zeeland": [
+      {
+        "st": "irislaan"
       }
     ]
   },
@@ -224,6 +1505,23 @@
       "bron": "Nieuwe Venlosche Courant 1939-05-30",
       "notitie": "Finale van het MGS-toernooi, zoals aangekondigd aan De Kraal en niet op het MGS-terrein."
     },
+    "1959-06-17": {
+      "st": "zuiderpark",
+      "bron": "Dagblad voor Noord-Limburg 1959-06-18, Arnhemsche Courant 1959-06-18, Nijmeegsch Dagblad 1959-06-18",
+      "notitie": "Bekerfinale tegen ADO, gespeeld in het ADO-stadion in het Zuiderpark in Den Haag."
+    },
+    "1968-06-23": {
+      "st": "birkhoven",
+      "neutraal": true,
+      "bron": "Algemeen Dagblad 1968-06-24, Limburgsch Dagblad 1968-06-24, Transfermarkt",
+      "notitie": "Beslissingswedstrijd tegen RCH op het veld van HVC in Amersfoort."
+    },
+    "1968-06-26": {
+      "st": "nieuw-monnikenhuize",
+      "neutraal": true,
+      "bron": "Limburgsch Dagblad 1968-06-27, De Volkskrant 1968-06-27",
+      "notitie": "Tweede beslissingswedstrijd tegen RCH op het Vitesseterrein in Arnhem."
+    },
     "1987-06-10": {
       "st": "kaalheide",
       "bron": "Limburgsch Dagblad 1987-06-11, Trouw 1987-06-11, Transfermarkt"
@@ -248,6 +1546,21 @@
       "st": "gemeentelijk-sportpark-tilburg",
       "bron": "De Telegraaf 1988-05-30",
       "notitie": "Transfermarkt noemt de latere stadionnaam (Koning Willem II Stadion)."
+    },
+    "2014-04-21": {
+      "st": "philips-stadion",
+      "bron": "Transfermarkt, Wikipedia – VVV-Venlo in het seizoen 2013/14",
+      "notitie": "Jong PSV speelde dit duel in het Philips Stadion."
+    },
+    "2019-12-01": {
+      "st": "ado-den-haag-stadion",
+      "bron": "Transfermarkt, Wikipedia – VVV-Venlo in het seizoen 2019/20",
+      "notitie": "AZ speelde na het instorten van het dak van het AFAS Stadion (augustus 2019) zijn thuisduels in Den Haag."
+    },
+    "2021-02-17": {
+      "st": "polman-stadion",
+      "bron": "Transfermarkt, Wikipedia – VVV-Venlo in het seizoen 2020/21",
+      "notitie": "Bekerduel van NEC, gespeeld in Almelo (zonder publiek)."
     }
   }
 }
