@@ -1093,6 +1093,114 @@
    "status": "verwerkt",
    "reactie": "Automatisch verwerkt op 15-12-2026 20:35 (beheer_data.json); staat na de bouw op de site.",
    "verwerkt_op": "2026-12-15T20:35"
+  },
+  {
+   "id": "w0017",
+   "type": "wedstrijd",
+   "doel": "2026-12-11",
+   "label": "Almere City - VVV-Venlo",
+   "velden": {
+    "ev": [
+     {
+      "m": 11,
+      "v": 1,
+      "s": [
+       0,
+       1
+      ],
+      "id": "edhy-zuliani"
+     },
+     {
+      "m": 19,
+      "v": 0,
+      "s": [
+       1,
+       1
+      ],
+      "p": "Marley Dors"
+     },
+     {
+      "m": 38,
+      "v": 0,
+      "s": [
+       2,
+       1
+      ],
+      "p": "Ferdy Druijf"
+     },
+     {
+      "m": 48,
+      "v": 0,
+      "s": [
+       3,
+       1
+      ],
+      "p": "Emanuel Poku"
+     },
+     {
+      "m": 61,
+      "v": 0,
+      "s": [
+       4,
+       1
+      ],
+      "p": "Marley Dors"
+     },
+     {
+      "m": 80,
+      "v": 0,
+      "s": [
+       5,
+       1
+      ],
+      "p": "Olivier de Nijs"
+     },
+     {
+      "m": 87,
+      "v": 0,
+      "s": [
+       6,
+       1
+      ],
+      "p": "Jamie Jacobs"
+     },
+     {
+      "m": 90,
+      "v": 1,
+      "s": [
+       6,
+       2
+      ],
+      "id": "alex-schalk"
+     }
+    ]
+   },
+   "bronnen": [
+    {
+     "naam": "Transfermarkt",
+     "url": "https://www.transfermarkt.nl/spielbericht/index/spielbericht/4914223"
+    },
+    {
+     "naam": "voetbal.com",
+     "url": "https://www.voetbal.com/match-report/co50/nederland-eerste-divisie/ma12136438/almere-city-fc_vvv-venlo/"
+    },
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
+     "url": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2026/27"
+    },
+    {
+     "naam": "ESPN 2026-12-11",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401875487"
+    }
+   ],
+   "door": "chat op verzoek van Dave (16-12-2026)",
+   "samenvatting": [
+    "doelpuntminuten Almere: Druijf 40'→38', De Nijs 81'→80', Jacobs 88'→87'",
+    "Transfermarkt, Wikipedia en ESPN geven 38', 80' en 87'; voetbal.com 38' en 80' (regel 15-12-2026: twee bronnen anders → site volgt die)",
+    "alleen het clubverslag op vvv-venlo.nl gaf 40', 81' en 88'; overige doelpunten ongewijzigd"
+   ],
+   "op": "2026-12-16T01:30",
+   "status": "nieuw"
   }
  ]
 }

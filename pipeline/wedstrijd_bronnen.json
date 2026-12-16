@@ -904,11 +904,6 @@
     "toeschouwers",
     "scheidsrechter"
    ],
-   "verschillen": [
-    "doelpunt Ferdy Druijf in minuut 38 (site: 40)",
-    "doelpunt Olivier de Nijs in minuut 80 (site: 81)",
-    "doelpunt Jamie Jacobs in minuut 87 (site: 88)"
-   ],
    "notitie": "Geen kaarten. Noemt de spits Gino Schmidt: dat is Leon (Gino) Schmidt."
   },
   {
@@ -922,10 +917,6 @@
     "wissels",
     "toeschouwers",
     "scheidsrechter"
-   ],
-   "verschillen": [
-    "doelpunt Ferdy Druijf in minuut 38 (site: 40)",
-    "doelpunt Olivier de Nijs in minuut 80 (site: 81)"
    ]
   },
   {
@@ -941,11 +932,6 @@
     "toeschouwers",
     "scheidsrechter"
    ],
-   "verschillen": [
-    "doelpunt Ferdy Druijf in minuut 38 (site: 40)",
-    "doelpunt Olivier de Nijs in minuut 80 (site: 81)",
-    "doelpunt Jamie Jacobs in minuut 87 (site: 88)"
-   ],
    "notitie": "Geen kaarten; Clancy geschorst na zijn rode kaart tegen RKC Waalwijk."
   },
   {
@@ -959,12 +945,27 @@
     "kaarten",
     "toeschouwers"
    ],
-   "verschillen": [
-    "doelpunt Ferdy Druijf in minuut 38 (site: 40)",
-    "doelpunt Olivier de Nijs in minuut 80 (site: 81)",
-    "doelpunt Jamie Jacobs in minuut 87 (site: 88)"
-   ],
    "notitie": "Geen kaarten."
+  },
+  {
+   "naam": "vvv-venlo.nl – VVV-Venlo lijdt ruime nederlaag tegen Almere City",
+   "link": "https://www.vvv-venlo.nl/nieuws/vvv-venlo-lijdt-ruime-nederlaag-tegen-almere-city",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels"
+   ],
+   "verschillen": [
+    "doelpunt Ferdy Druijf in minuut 40 (site: 38)",
+    "doelpunt Olivier de Nijs in minuut 81 (site: 80)",
+    "doelpunt Jamie Jacobs in minuut 88 (site: 87)"
+   ]
+  },
+  {
+   "bron": "vvv-venlo.nl – VVV-Venlo lijdt ruime nederlaag tegen Almere City",
+   "beoordeling": "Transfermarkt, Wikipedia en ESPN geven 38', 80' en 87', voetbal.com 38' en 80'; alleen het clubverslag geeft 40', 81' en 88'. Site aangepast op 16-12-2026 (w0017)."
   }
  ],
  "1987-06-10": [
