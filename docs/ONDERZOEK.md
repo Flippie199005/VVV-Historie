@@ -59,8 +59,8 @@ Lijst contractspelers FC VVV met woonplaats en geboortedatum. Alle 17 geboorteda
 
 ## Openstaand werk (stand 10-12-2026, voor een nieuwe chat)
 - YouTube-kanalen nalopen op samenvattingen; alleen toevoegen bij duels zonder ESPN- of KKD-samenvatting (zie de bronnen in `pipeline/beelden/catalogus.json`):
-  - officieel kanaal `@TheOfficialVVVVenlo`: samenvattingen van duels zonder video verwerkt (16-12-2026, `b2678`–`b2727`); nog na te lopen: zoektermen recap/wedstrijd/beker, oudere uploads (2011-2016) en `VVV-Venlo de golde jaore`;
-  - `@EredivisieArchiefVVVVenlo`: AHHwCfD4B4A (VVV–Feyenoord 22-1-2012) en 9kYkWyBp8i8 (VVV–SC Cambuur 13-5-2012) nog toevoegen;
+  - officieel kanaal `@TheOfficialVVVVenlo`: samenvattingen van duels zonder video verwerkt (16-12-2026, `b2678`–`b2733`); nog na te lopen: zoektermen recap/wedstrijd/beker, oudere uploads (2011-2016) en `VVV-Venlo de golde jaore`;
+  - `@EredivisieArchiefVVVVenlo`: beide video's gekoppeld (16-12-2026, `b2728`, `b2729`);
   - daarna mogelijk `VVV-Venlo de golde jaore`, Eredivisie, KNVB Beker, L1.
 - Wikipedia-verschillen per seizoen nalopen (werkwijze zoals 2007-08: voetbal.com/Transfermarkt/ESPN erbij, uitkomst als `beoordeling` in `pipeline/wedstrijd_bronnen.json`).
 - Periodetitels: per seizoen in `labels` nagaan welke periode het was (`pipeline/periodetitels.json`, nu alleen 1982-83).

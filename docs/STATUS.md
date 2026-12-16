@@ -66,11 +66,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     inmiddels rechtgezet; alleen de RKC-wissels 71'/87' wijken daar nog af (beoordeeld).
   - Bouw: `check.py` 0 fouten, `node test.js` zonder fouten, `week.json` → `achterstand` 0. CONTROLE: zonder scheidsrechter
     80 → 79, zonder trainer 2 → 1, afwijkende bronnen 55 → 59 (de vier Almere-bronnen hieronder bij *Openstaand*).
-- **Samenvattingen officieel kanaal `@TheOfficialVVVVenlo` gekoppeld** (16-12-2026, opdracht Dave: "je mag alles koppelen"): 50 video's
-  `b2678`–`b2727` bij duels uit 2017-18 t/m 2022-23 (en 2023-09-09) die nog geen enkele video hadden; alle insluitbaar
+- **Samenvattingen officieel kanaal `@TheOfficialVVVVenlo` gekoppeld** (16-12-2026, opdracht Dave: "je mag alles koppelen"): 56 video's
+  `b2678`–`b2733` bij duels uit 2017-18 t/m 2022-23 (en 2023-09-09) die nog geen enkele video hadden; alle insluitbaar
   (`playableInEmbed`). Duel bepaald op tegenstander, thuis/uit en uploaddatum (alle uploads 0–3 dagen na het duel, behalve
   Telstar – VVV 9-9-2023, `b2697`, 11 dagen: enige Telstar-uitduel in die periode zonder video, dus waarschijnlijk juist).
-  Overgeslagen: video's bij duels die al een ESPN- of KKD-samenvatting hebben (besluit 15-12-2026). Bewust niet gekoppeld
+  Overgeslagen: video's bij duels die al een ESPN- of KKD-samenvatting hebben (besluit 15-12-2026). Wel toegevoegd bij duels met alleen een Beeld en Geluid-link (`b2728`–`b2733`, o.a. de twee van `@EredivisieArchiefVVVVenlo`: VVV – Feyenoord 22-1-2012 en VVV – Cambuur 13-5-2012); `b2730` (VVV – PSV 2012) staat insluiten niet toe → `insluitbaar: false`. Bewust niet gekoppeld
   omdat die duels al een video hebben: o.a. VVV – Jong FC Utrecht 2-9-2022, ADO – VVV 27-10-2023. Nagelopen: de kanaalzoekopdracht "samenvatting" (61 resultaten) en de eerste ± 30 van "highlights"; de
   "highlights"-video's uit 2023-24 hebben vrijwel allemaal al een KKD-samenvatting. Nog niet nagelopen: andere zoektermen (recap, wedstrijd, beker), de kanaaltab Video's en andere kanalen (*Openstaand*).
 - **YouTube-beelden Almere City – VVV (11-12-2026)** (15-12-2026, in opdracht van Dave; terrein van E): `b2659` samenvatting

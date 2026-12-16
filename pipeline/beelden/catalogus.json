@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 2727,
+ "_hoogste_id_ooit": 2733,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -79744,6 +79744,169 @@
     {
      "type": "wedstrijd",
      "id": "2020-01-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2728",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=AHHwCfD4B4A",
+   "datum": "2012-01-22",
+   "bijschrift": "Samenvatting (7 min. 09) van VVV-Venlo – Feyenoord (2-1), competitie, 22 januari 2012.",
+   "bron": "YouTube, kanaal VVV-Venlo • Eredivisie Archief (geüpload 31 augustus 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 429
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-01-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b2729",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9kYkWyBp8i8",
+   "datum": "2012-05-13",
+   "bijschrift": "Hoogtepunten (4 min. 49) van VVV-Venlo – SC Cambuur (4-3), nacompetitie, 13 mei 2012.",
+   "bron": "YouTube, kanaal VVV-Venlo • Eredivisie Archief (geüpload 31 augustus 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 289
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "hoogtepunten",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-05-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b2730",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=DiNtgUMsfoo",
+   "datum": "2012-09-30",
+   "bijschrift": "Samenvatting (5 min. 43) van VVV-Venlo – PSV (0-6), competitie, 30 september 2012. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 30 september 2012)",
+   "toestemming": "Link naar YouTube; VVV-Venlo staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 343
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-09-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b2731",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=JgnK87cMnPA",
+   "datum": "2012-10-27",
+   "bijschrift": "Samenvatting (3 min. 59) van VVV-Venlo – NAC Breda (1-4), competitie, 27 oktober 2012.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 28 oktober 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 239
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-10-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ]
+  },
+  {
+   "id": "b2732",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ORZQGIDVsGk",
+   "datum": "2018-01-27",
+   "bijschrift": "Samenvatting (5 min. 18) van NAC Breda – VVV-Venlo (0-1), competitie, 27 januari 2018.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 28 januari 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 318
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-01-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2733",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=tCGfR4JVAD8",
+   "datum": "2019-08-25",
+   "bijschrift": "Samenvatting (12 min. 31) van FC Utrecht – VVV-Venlo (1-2), competitie, 25 augustus 2019.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 25 augustus 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 751
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-08-25"
     },
     {
      "type": "seizoen",
