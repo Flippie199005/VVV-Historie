@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 2819,
+ "_hoogste_id_ooit": 2979,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -82236,6 +82236,4334 @@
     {
      "type": "seizoen",
      "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b2820",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=KJn0oFKPrrw",
+   "datum": "2006-09-29",
+   "bijschrift": "Beelden (8 min. 12) van PEC Zwolle – VVV-Venlo (1-2), competitie, 29 september 2006. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal huntelaar15 (geüpload 3 oktober 2006)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 492
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2006-09-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "2006-2007"
+    }
+   ]
+  },
+  {
+   "id": "b2821",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=_hUiLUR--Es",
+   "datum": "2007-02-23",
+   "bijschrift": "Beelden (9 min. 41) van VVV-Venlo – FC Dordrecht (1-3), competitie, 23 februari 2007. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal barryftdordrecht (geüpload 24 februari 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 581
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-02-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2006-2007"
+    }
+   ]
+  },
+  {
+   "id": "b2822",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=EuCPYnPOHHk",
+   "datum": "2007-05-09",
+   "bijschrift": "Beelden (2 min. 19) van FC Den Bosch – VVV-Venlo (1-2), nacompetitie, 9 mei 2007. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal orthen22 (geüpload 9 mei 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 139
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-05-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2006-2007"
+    }
+   ]
+  },
+  {
+   "id": "b2823",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=lGr769VYswY",
+   "datum": "2007-05-17",
+   "bijschrift": "Beelden (0 min. 56) van VVV-Venlo – FC Den Bosch (1-0), nacompetitie, 17 mei 2007. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal MetHeelMijnHart (geüpload 18 mei 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 56
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-05-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2006-2007"
+    }
+   ]
+  },
+  {
+   "id": "b2824",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ftvwRglR7AU",
+   "datum": "2007-05-27",
+   "bijschrift": "Beelden (1 min. 29) van VVV-Venlo – RKC Waalwijk (3-0), nacompetitie, 27 mei 2007. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal vvvrkc (geüpload 28 mei 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 89
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-05-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2006-2007"
+    }
+   ]
+  },
+  {
+   "id": "b2825",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9_tZZKqbMpg",
+   "datum": "2007-08-18",
+   "bijschrift": "Beelden (10 min. 24) van AZ – VVV-Venlo (4-0), competitie, 18 augustus 2007. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal dennisvoolstra3 (geüpload 20 augustus 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 624
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-08-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2826",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ueaHrJFKXi0",
+   "datum": "2007-09-02",
+   "bijschrift": "Beelden (8 min. 58) van VVV-Venlo – Roda JC Kerkrade (3-5), competitie, 2 september 2007. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal Annemarie Peters (geüpload 4 september 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 538
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-09-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2827",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=NQYNzdU3kcQ",
+   "datum": "2007-09-21",
+   "bijschrift": "Beelden (5 min. 53) van VVV-Venlo – NAC Breda (1-3), competitie, 21 september 2007. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal 4bluf (geüpload 22 september 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 353
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-09-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2828",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=rDbL7h_LIwM",
+   "datum": "2007-09-30",
+   "bijschrift": "Beelden (1 min. 05) van Ajax – VVV-Venlo (6-1), competitie, 30 september 2007. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal Danny Buitenhuis (geüpload 30 september 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 65
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-09-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2829",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=vfJ1W-F00dE",
+   "datum": "2007-10-05",
+   "bijschrift": "Beelden (1 min. 04) van VVV-Venlo – FC Utrecht (1-2), competitie, 5 oktober 2007. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal 4dito (geüpload 8 oktober 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 64
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-10-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2830",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ccImnTBcdow",
+   "datum": "2007-10-20",
+   "bijschrift": "Beelden (2 min. 41) van PSV – VVV-Venlo (3-1), competitie, 20 oktober 2007. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal diepinho (geüpload 20 oktober 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 161
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-10-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2831",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=C9WBGMwCnnk",
+   "datum": "2007-11-10",
+   "bijschrift": "Beelden (1 min. 04) van VVV-Venlo – Sparta Rotterdam (2-0), competitie, 10 november 2007. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal sb (geüpload 12 november 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 64
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-11-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2832",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=WT3c0Oh6Nuk",
+   "datum": "2007-12-09",
+   "bijschrift": "Beelden (1 min. 12) van VVV-Venlo – Feyenoord (0-0), competitie, 9 december 2007. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal AthleticHolanda (geüpload 9 december 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 72
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-12-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2833",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=4YqsSfK_kMc",
+   "datum": "2007-12-26",
+   "bijschrift": "Beelden (9 min. 07) van NEC – VVV-Venlo (2-2), competitie, 26 december 2007. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal OudeGoffert (geüpload 2 januari 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 547
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-12-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2834",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=rzTIGWsLhik",
+   "datum": "2007-12-30",
+   "bijschrift": "Samenvatting (7 min. 31) van VVV-Venlo – Ajax (2-2), competitie, 30 december 2007.",
+   "bron": "YouTube, kanaal AFC Ajax (geüpload 2 januari 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 451
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-12-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2835",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=dcuUaFRHumY",
+   "datum": "2008-01-12",
+   "bijschrift": "Beelden (2 min. 39) van NAC Breda – VVV-Venlo (0-0), competitie, 12 januari 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal 4bluf1 (geüpload 13 januari 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 159
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-01-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2836",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=rphjOi4TSOE",
+   "datum": "2008-01-20",
+   "bijschrift": "Beelden (1 min. 36) van VVV-Venlo – PSV (1-1), competitie, 20 januari 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal diepinho (geüpload 20 januari 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 96
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-01-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2837",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=02xM6PYHqBA",
+   "datum": "2008-01-23",
+   "bijschrift": "Beelden (1 min. 06) van SC Heerenveen – VVV-Venlo (5-1), competitie, 23 januari 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal remcovdp (geüpload 24 januari 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 66
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-01-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2838",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=LLtpfGky1mo",
+   "datum": "2008-02-03",
+   "bijschrift": "Beelden (1 min. 56) van Sparta Rotterdam – VVV-Venlo (2-0), competitie, 3 februari 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal forzAspArtA38 (geüpload 8 februari 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 116
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-02-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2839",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ll4DgQaj2EA",
+   "datum": "2008-02-17",
+   "bijschrift": "Beelden (1 min. 29) van FC Utrecht – VVV-Venlo (1-4), competitie, 17 februari 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal LG014 (geüpload 17 februari 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 89
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-02-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2840",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Mxc_9Ek3s9w",
+   "datum": "2008-03-11",
+   "bijschrift": "Beelden (3 min. 01) van VVV-Venlo – FC Twente (0-2), competitie, 11 maart 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal fct1974 (geüpload 15 maart 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 181
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-03-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2841",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ISVVeJarMKI",
+   "datum": "2008-03-15",
+   "bijschrift": "Beelden (8 min. 12) van Feyenoord – VVV-Venlo (4-1), competitie, 15 maart 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal Egelmeer (geüpload 16 maart 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 492
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-03-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2842",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=KarixRlgB4s",
+   "datum": "2008-03-23",
+   "bijschrift": "Beelden (7 min. 53) van VVV-Venlo – NEC (1-2), competitie, 23 maart 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal Jeffrey NEC (geüpload 27 maart 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 473
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-03-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2843",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=SmjS2pgaGLg",
+   "datum": "2008-03-29",
+   "bijschrift": "Beelden (1 min. 37) van Excelsior – VVV-Venlo (2-1), competitie, 29 maart 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal tomygun123 (geüpload 29 maart 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 97
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-03-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2844",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=lX0fVFCoRtA",
+   "datum": "2008-04-20",
+   "bijschrift": "Beelden (0 min. 58) van VVV-Venlo – De Graafschap (3-0), competitie, 20 april 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal joeri21994 (geüpload 20 april 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 58
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-04-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2845",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=uc5mVTrV-MA",
+   "datum": "2008-05-01",
+   "bijschrift": "Beelden (1 min. 19) van ADO Den Haag – VVV-Venlo (1-0), nacompetitie, 1 mei 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal Adofans2007 (geüpload 2 mei 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 79
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-05-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2846",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=pzGzcnke57U",
+   "datum": "2008-05-04",
+   "bijschrift": "Beelden (6 min. 20) van VVV-Venlo – ADO Den Haag (1-0), nacompetitie, 4 mei 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal haguhnees (geüpload 5 mei 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 380
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-05-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2847",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9R5pR2yc_GE",
+   "datum": "2008-05-07",
+   "bijschrift": "Beelden (2 min. 12) van ADO Den Haag – VVV-Venlo (2-0), nacompetitie, 7 mei 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal Adofans2007 (geüpload 8 mei 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 132
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-05-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b2848",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=yW3MJcoGtgM",
+   "datum": "2008-09-15",
+   "bijschrift": "Beelden (0 min. 48) van VVV-Venlo – TOP Oss (3-1), competitie, 15 september 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal W@llie (geüpload 17 september 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 48
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-09-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2849",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6d-igNi1D2A",
+   "datum": "2008-09-24",
+   "bijschrift": "Beelden (9 min. 02) van VVV-Venlo – FC Volendam (2-3), KNVB-beker, 24 september 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal Marijn06 (geüpload 25 september 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 542
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-09-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2850",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=BYKK0LIOhGE",
+   "datum": "2008-09-27",
+   "bijschrift": "Samenvatting (4 min. 34) van VVV-Venlo – Excelsior (3-1), competitie, 27 september 2008. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ExcelsiorScholl2 (geüpload 28 september 2008)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 274
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-09-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b2851",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=BC_4e_Q2HEQ",
+   "datum": "2008-10-03",
+   "bijschrift": "Beelden (2 min. 43) van RBC Roosendaal – VVV-Venlo (1-4), competitie, 3 oktober 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal munhorst (geüpload 4 oktober 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 163
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-10-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2852",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=1U27BBqr4DM",
+   "datum": "2008-10-10",
+   "bijschrift": "Beelden (5 min. 29) van Haarlem – VVV-Venlo (0-4), competitie, 10 oktober 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal venloontour (geüpload 16 oktober 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 329
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-10-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2853",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=RGm-Etv6i7M",
+   "datum": "2008-11-07",
+   "bijschrift": "Beelden (7 min. 35) van VVV-Venlo – AGOVV Apeldoorn (3-1), competitie, 7 november 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal tuchinoko5624 (geüpload 8 november 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 455
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-11-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2854",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=OJg3wmHrr2A",
+   "datum": "2008-11-15",
+   "bijschrift": "Nieuwsreportage (5 min. 28) van FC Emmen – VVV-Venlo (2-4), competitie, 15 november 2008.",
+   "bron": "YouTube, kanaal RTV Drenthe (geüpload 17 november 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 328
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "nieuwsreportage",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-11-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2855",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=7yyPGfQhvZ4",
+   "datum": "2008-11-21",
+   "bijschrift": "Beelden (4 min. 16) van Helmond Sport – VVV-Venlo (3-2), competitie, 21 november 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal pimgubbels (geüpload 22 november 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 256
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-11-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2856",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=nRon-pjgmF8",
+   "datum": "2008-12-04",
+   "bijschrift": "Beelden (3 min. 05) van VVV-Venlo – MVV Maastricht (2-2), competitie, 4 december 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal MVVvooraltijd (geüpload 8 december 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 185
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-12-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2857",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=7R_qvcptf9E",
+   "datum": "2008-12-12",
+   "bijschrift": "Beelden (9 min. 58) van Go Ahead Eagles – VVV-Venlo (1-0), competitie, 12 december 2008. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal GAEagle74 (geüpload 13 december 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 598
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-12-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2858",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ZL51T-qPHp0",
+   "datum": "2008-12-19",
+   "bijschrift": "Samenvatting (2 min. 12) van Excelsior – VVV-Venlo (1-2), competitie, 19 december 2008.",
+   "bron": "YouTube, kanaal ExcelsiorScholl2 (geüpload 21 december 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 132
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2008-12-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2859",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=J9jKZkH9kVY",
+   "datum": "2009-02-13",
+   "bijschrift": "Samenvatting (1 min. 17) van VVV-Venlo – SC Cambuur (1-2), competitie, 13 februari 2009.",
+   "bron": "YouTube, kanaal Ruppert Cambuur (geüpload 14 februari 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 77
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-02-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2860",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Plx7gxChYG0",
+   "datum": "2009-02-20",
+   "bijschrift": "Beelden (2 min. 02) van TOP Oss – VVV-Venlo (4-2), competitie, 20 februari 2009. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal ForzaOss2007 (geüpload 21 februari 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 122
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-02-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2861",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=axsEhkwMNvA",
+   "datum": "2009-03-20",
+   "bijschrift": "Samenvatting (1 min. 40) van Fortuna Sittard – VVV-Venlo (0-1), competitie, 20 maart 2009.",
+   "bron": "YouTube, kanaal fiat500r33 (geüpload 20 maart 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 100
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-03-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2862",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=P2604PeeJ8g",
+   "datum": "2009-03-27",
+   "bijschrift": "Beelden (4 min. 33) van MVV Maastricht – VVV-Venlo (2-0), competitie, 27 maart 2009. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal squash2002 (geüpload 3 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 273
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-03-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2863",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=xf3KV6tVIVc",
+   "datum": "2009-04-10",
+   "bijschrift": "Beelden (1 min. 09) van FC Den Bosch – VVV-Venlo (0-5), competitie, 10 april 2009. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal beleefshertogenbosch (geüpload 11 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 69
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-04-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2864",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=C-gEZZ2hCRg",
+   "datum": "2009-04-17",
+   "bijschrift": "Beelden (1 min. 11) van VVV-Venlo – FC Emmen (4-0), competitie, 17 april 2009. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal ExQlusive (geüpload 17 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 71
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-04-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2865",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=KXsyE3wLuks",
+   "datum": "2009-04-24",
+   "bijschrift": "Samenvatting (3 min. 33) van VVV-Venlo – Haarlem (1-0), competitie, 24 april 2009.",
+   "bron": "YouTube, kanaal HaarlemTV (geüpload 26 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 213
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-04-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b2866",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=c7u89yO-VIc",
+   "datum": "2009-09-23",
+   "bijschrift": "Samenvatting (8 min. 57) van VVV-Venlo – ADO Den Haag (3-0), KNVB-beker, 23 september 2009.",
+   "bron": "YouTube, kanaal tgqewina (geüpload 26 september 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 537
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-09-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b2867",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=jPaLim4cR-A",
+   "datum": "2009-10-27",
+   "bijschrift": "Beelden (2 min. 57) van Sparta Rotterdam – VVV-Venlo (1-1), KNVB-beker, 27 oktober 2009. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal Koen Lijnkamp (geüpload 28 oktober 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 177
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-10-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b2868",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=le4UDKM0Vw4",
+   "datum": "2009-12-04",
+   "bijschrift": "Samenvatting (5 min. 54) van VVV-Venlo – Willem II (2-1), competitie, 4 december 2009.",
+   "bron": "YouTube, kanaal Willem II (geüpload 6 december 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 354
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-12-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b2869",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=D5RS7nD_6rs",
+   "datum": "2011-05-26",
+   "bijschrift": "Samenvatting (2 min. 14) van PEC Zwolle – VVV-Venlo (1-2), nacompetitie, 26 mei 2011.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 26 mei 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 134
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-05-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b2870",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Ae7qLZyMJDw",
+   "datum": "2011-05-29",
+   "bijschrift": "Beelden (1 min. 21) van VVV-Venlo – PEC Zwolle (2-2), nacompetitie, 29 mei 2011. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal iFahru (geüpload 29 mei 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 81
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-05-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b2871",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=2SHlUTYvVqM",
+   "datum": "2011-10-28",
+   "bijschrift": "Samenvatting (5 min. 50) van NAC Breda – VVV-Venlo (3-1), competitie, 28 oktober 2011. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 30 oktober 2011)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 350
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-10-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b2872",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=t20Y8TAkWjY",
+   "datum": "2011-11-04",
+   "bijschrift": "Samenvatting (5 min. 48) van VVV-Venlo – Excelsior (0-0), competitie, 4 november 2011. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 5 november 2011)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 348
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-11-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b2873",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=XPUIr1MXp0k",
+   "datum": "2011-12-02",
+   "bijschrift": "Samenvatting (5 min. 47) van Heracles Almelo – VVV-Venlo (7-0), competitie, 2 december 2011. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 5 december 2011)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 347
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-12-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b2874",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=mNTQ0S5dnJw",
+   "datum": "2012-05-10",
+   "bijschrift": "Samenvatting (1 min. 53) van SC Cambuur – VVV-Venlo (0-0), nacompetitie, 10 mei 2012.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 10 mei 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 113
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-05-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b2875",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=g2vVAw1-qVA",
+   "datum": "2017-08-12",
+   "bijschrift": "Samenvatting (4 min. 06) van VVV-Venlo – Sparta Rotterdam (3-0), competitie, 12 augustus 2017.",
+   "bron": "YouTube, kanaal Sparta Rotterdam (geüpload 14 augustus 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 246
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-08-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2876",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=631RGnM8Yf4",
+   "datum": "2017-08-19",
+   "bijschrift": "Samenvatting (5 min. 47) van FC Twente – VVV-Venlo (1-2), competitie, 19 augustus 2017.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 19 augustus 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 347
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-08-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2877",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=y0jhhaNfMlQ",
+   "datum": "2017-08-27",
+   "bijschrift": "Samenvatting (6 min. 13) van VVV-Venlo – Ajax (0-2), competitie, 27 augustus 2017. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal AFC Ajax (geüpload 27 augustus 2017)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 373
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-08-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b2878",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ZHKuk1pNqu0",
+   "datum": "2017-09-17",
+   "bijschrift": "Samenvatting (6 min. 59) van Vitesse – VVV-Venlo (1-1), competitie, 17 september 2017.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 18 september 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 419
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-09-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2879",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=T1vWtU3HPbU",
+   "datum": "2017-09-24",
+   "bijschrift": "Samenvatting (6 min. 47) van VVV-Venlo – PEC Zwolle (1-1), competitie, 24 september 2017.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 24 september 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 407
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-09-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2880",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=qziyYhUQ4oE",
+   "datum": "2017-09-30",
+   "bijschrift": "Samenvatting (4 min. 58) van Excelsior – VVV-Venlo (0-2), competitie, 30 september 2017.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 1 oktober 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 298
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-09-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2881",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=GVdsFXSMFqU",
+   "datum": "2017-10-15",
+   "bijschrift": "Samenvatting (6 min. 12) van VVV-Venlo – PSV (2-5), competitie, 15 oktober 2017.",
+   "bron": "YouTube, kanaal PSV (geüpload 16 oktober 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 372
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-10-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2882",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=qtND4WkGeME",
+   "datum": "2017-10-25",
+   "bijschrift": "Samenvatting (3 min. 13) van VVV-Venlo – FC Utrecht (3-1), KNVB-beker, 25 oktober 2017.",
+   "bron": "YouTube, kanaal K.N.V.B. (geüpload 27 oktober 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 193
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-10-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2883",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=RedQYbZhvyE",
+   "datum": "2017-11-04",
+   "bijschrift": "Samenvatting (5 min. 10) van VVV-Venlo – NAC Breda (0-0), competitie, 4 november 2017.",
+   "bron": "YouTube, kanaal NAC Breda (geüpload 6 november 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 310
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-11-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2884",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=A8-1OrXDQJA",
+   "datum": "2017-11-18",
+   "bijschrift": "Samenvatting (7 min. 24) van Feyenoord – VVV-Venlo (1-1), competitie, 18 november 2017.",
+   "bron": "YouTube, kanaal Feyenoord (geüpload 20 november 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 444
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-11-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2885",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=vCqQGZ0cC8U",
+   "datum": "2017-11-25",
+   "bijschrift": "Samenvatting (6 min. 01) van VVV-Venlo – Willem II (3-3), competitie, 25 november 2017.",
+   "bron": "YouTube, kanaal Willem II (geüpload 27 november 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 361
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-11-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2886",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=2owtxdiPgm4",
+   "datum": "2017-12-13",
+   "bijschrift": "Samenvatting (4 min. 45) van VVV-Venlo – FC Utrecht (0-1), competitie, 13 december 2017.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 15 december 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 285
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-12-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2887",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=y6xr1gvDFQs",
+   "datum": "2017-12-16",
+   "bijschrift": "Samenvatting (6 min. 01) van Roda JC Kerkrade – VVV-Venlo (0-1), competitie, 16 december 2017.",
+   "bron": "YouTube, kanaal Roda JC Kerkrade (geüpload 17 december 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 361
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-12-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2888",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9fgzlbvAtiw",
+   "datum": "2017-12-20",
+   "bijschrift": "Samenvatting (9 min. 26) van PSV – VVV-Venlo (4-1), KNVB-beker, 20 december 2017.",
+   "bron": "YouTube, kanaal K.N.V.B. (geüpload 22 december 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 566
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-12-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2889",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=RWNwphyZhtc",
+   "datum": "2017-12-24",
+   "bijschrift": "Samenvatting (5 min. 27) van VVV-Venlo – Heracles Almelo (3-1), competitie, 24 december 2017.",
+   "bron": "YouTube, kanaal Heracles Almelo (geüpload 25 december 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 327
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-12-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2890",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=diX6CWzfbSk",
+   "datum": "2018-01-20",
+   "bijschrift": "Samenvatting (5 min. 17) van ADO Den Haag – VVV-Venlo (1-1), competitie, 20 januari 2018.",
+   "bron": "YouTube, kanaal ADO Den Haag (geüpload 22 januari 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 317
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-01-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2891",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=SbiWuPI6bYc",
+   "datum": "2018-02-04",
+   "bijschrift": "Samenvatting (7 min. 24) van VVV-Venlo – Feyenoord (1-0), competitie, 4 februari 2018.",
+   "bron": "YouTube, kanaal Feyenoord (geüpload 5 februari 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 444
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-02-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2892",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=8Sqw8iurjy4",
+   "datum": "2018-02-07",
+   "bijschrift": "Samenvatting (5 min. 05) van Willem II – VVV-Venlo (3-0), competitie, 7 februari 2018.",
+   "bron": "YouTube, kanaal Willem II (geüpload 9 februari 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 305
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-02-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2893",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=eyEumK_dJio",
+   "datum": "2018-02-10",
+   "bijschrift": "Samenvatting (5 min. 18) van AZ – VVV-Venlo (0-0), competitie, 10 februari 2018.",
+   "bron": "YouTube, kanaal AZ Alkmaar (geüpload 12 februari 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 318
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-02-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2894",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=rS7u7FlQIGI",
+   "datum": "2018-03-04",
+   "bijschrift": "Samenvatting (6 min. 57) van PEC Zwolle – VVV-Venlo (1-1), competitie, 4 maart 2018.",
+   "bron": "YouTube, kanaal PEC Zwolle (geüpload 5 maart 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 417
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-03-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2895",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Dh8lvpIQl0Q",
+   "datum": "2018-03-10",
+   "bijschrift": "Samenvatting (5 min. 10) van VVV-Venlo – Excelsior (2-3), competitie, 10 maart 2018.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 11 maart 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 310
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-03-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2896",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Y0sxTqTIPkU",
+   "datum": "2018-03-17",
+   "bijschrift": "Samenvatting (8 min. 18) van PSV – VVV-Venlo (3-0), competitie, 17 maart 2018.",
+   "bron": "YouTube, kanaal PSV (geüpload 19 maart 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 498
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-03-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2897",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=QU_8OYAg-SQ",
+   "datum": "2018-04-01",
+   "bijschrift": "Samenvatting (4 min. 58) van VVV-Venlo – FC Twente (0-0), competitie, 1 april 2018.",
+   "bron": "YouTube, kanaal FC Twente (geüpload 3 april 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 298
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-04-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2898",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=sGSWW6xNsBE",
+   "datum": "2018-04-07",
+   "bijschrift": "Samenvatting (6 min. 54) van Sparta Rotterdam – VVV-Venlo (3-2), competitie, 7 april 2018.",
+   "bron": "YouTube, kanaal Sparta Rotterdam (geüpload 9 april 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 414
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-04-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2899",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ee5wM-bCzRA",
+   "datum": "2018-04-14",
+   "bijschrift": "Samenvatting (5 min. 18) van VVV-Venlo – SC Heerenveen (0-2), competitie, 14 april 2018.",
+   "bron": "YouTube, kanaal scHeerenveen (geüpload 17 april 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 318
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-04-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2900",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=JSoWccFuh80",
+   "datum": "2018-04-19",
+   "bijschrift": "Samenvatting (5 min. 02) van Ajax – VVV-Venlo (4-1), competitie, 19 april 2018. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal AFC Ajax (geüpload 19 april 2018)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 302
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-04-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b2901",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=V7AEDTn7X9s",
+   "datum": "2018-05-06",
+   "bijschrift": "Samenvatting (5 min. 10) van FC Utrecht – VVV-Venlo (1-0), competitie, 6 mei 2018.",
+   "bron": "YouTube, kanaal FC Utrecht (geüpload 8 mei 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 310
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-05-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2902",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=3IN6_kfpENw",
+   "datum": "2018-08-11",
+   "bijschrift": "Samenvatting (12 min. 37) van Willem II – VVV-Venlo (0-1), competitie, 11 augustus 2018.",
+   "bron": "YouTube, kanaal Willem II (geüpload 13 augustus 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 757
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-08-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2903",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=pH2kuSqAGLM",
+   "datum": "2018-08-26",
+   "bijschrift": "Samenvatting (7 min. 54) van FC Utrecht – VVV-Venlo (1-1), competitie, 26 augustus 2018.",
+   "bron": "YouTube, kanaal FC Utrecht (geüpload 27 augustus 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 474
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-08-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2904",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=o_eeEvOT8Xs",
+   "datum": "2018-09-22",
+   "bijschrift": "Samenvatting (6 min. 28) van VVV-Venlo – NAC Breda (3-0), competitie, 22 september 2018.",
+   "bron": "YouTube, kanaal NAC Breda (geüpload 24 september 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 388
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-09-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2905",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=MSoT-6vj2Wc",
+   "datum": "2018-09-25",
+   "bijschrift": "Samenvatting (1 min. 09) van Westlandia – VVV-Venlo (0-3), KNVB-beker, 25 september 2018.",
+   "bron": "YouTube, kanaal K.N.V.B. (geüpload 27 september 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 69
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-09-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2906",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=8HJRlx0n9AU",
+   "datum": "2018-09-29",
+   "bijschrift": "Samenvatting (13 min. 00) van Excelsior – VVV-Venlo (1-0), competitie, 29 september 2018.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 30 september 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 780
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-09-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2907",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=8HpO7BwmDjE",
+   "datum": "2018-10-21",
+   "bijschrift": "Samenvatting (9 min. 41) van VVV-Venlo – ADO Den Haag (2-0), competitie, 21 oktober 2018.",
+   "bron": "YouTube, kanaal ADO Den Haag (geüpload 22 oktober 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 581
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-10-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2908",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=iodBCAfTTW8",
+   "datum": "2018-10-26",
+   "bijschrift": "Samenvatting (13 min. 48) van FC Emmen – VVV-Venlo (1-1), competitie, 26 oktober 2018.",
+   "bron": "YouTube, kanaal FC Emmen (geüpload 28 oktober 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 828
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-10-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2909",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=1mFwSTENQQA",
+   "datum": "2018-10-31",
+   "bijschrift": "Samenvatting (2 min. 49) van AZ – VVV-Venlo (2-0), KNVB-beker, 31 oktober 2018. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 1 november 2018)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 169
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-10-31"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b2910",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=sGlUXE7q7ck",
+   "datum": "2018-11-25",
+   "bijschrift": "Samenvatting (12 min. 27) van VVV-Venlo – AZ (2-2), competitie, 25 november 2018.",
+   "bron": "YouTube, kanaal AZ Alkmaar (geüpload 26 november 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 747
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-11-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2911",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=AjgXiCikHXc",
+   "datum": "2018-12-02",
+   "bijschrift": "Samenvatting (13 min. 32) van Heracles Almelo – VVV-Venlo (4-1), competitie, 2 december 2018.",
+   "bron": "YouTube, kanaal Heracles Almelo (geüpload 2 december 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 812
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-12-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2912",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=5J6xBpoV23E",
+   "datum": "2018-12-06",
+   "bijschrift": "Samenvatting (12 min. 57) van Feyenoord – VVV-Venlo (4-1), competitie, 6 december 2018.",
+   "bron": "YouTube, kanaal Feyenoord (geüpload 6 december 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 777
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-12-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2913",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=AfZ8IvBe0mU",
+   "datum": "2018-12-09",
+   "bijschrift": "Samenvatting (12 min. 29) van VVV-Venlo – FC Groningen (0-0), competitie, 9 december 2018.",
+   "bron": "YouTube, kanaal FC Groningen (geüpload 10 december 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 749
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-12-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2914",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=pGbGD1qSpiM",
+   "datum": "2019-01-26",
+   "bijschrift": "Samenvatting (12 min. 49) van VVV-Venlo – FC Emmen (2-3), competitie, 26 januari 2019.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 28 januari 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 769
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-01-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2915",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=htrJf8yZBMY",
+   "datum": "2019-02-02",
+   "bijschrift": "Samenvatting (5 min. 47) van Ajax – VVV-Venlo (6-0), competitie, 2 februari 2019.",
+   "bron": "YouTube, kanaal AFC Ajax (geüpload 3 februari 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 347
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-02-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2916",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=o8f-EH_yXw0",
+   "datum": "2019-03-03",
+   "bijschrift": "Samenvatting (12 min. 39) van FC Groningen – VVV-Venlo (3-2), competitie, 3 maart 2019.",
+   "bron": "YouTube, kanaal FC Groningen (geüpload 4 maart 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 759
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-03-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2917",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=FRA9EqYEgR4",
+   "datum": "2019-03-09",
+   "bijschrift": "Samenvatting (11 min. 43) van VVV-Venlo – Excelsior (1-0), competitie, 9 maart 2019.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 10 maart 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 703
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-03-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2918",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=TWxw_QTm3Zk",
+   "datum": "2019-03-17",
+   "bijschrift": "Samenvatting (12 min. 03) van VVV-Venlo – PSV (0-1), competitie, 17 maart 2019.",
+   "bron": "YouTube, kanaal PSV (geüpload 18 maart 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 723
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-03-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2919",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=APL896UUPp0",
+   "datum": "2019-03-31",
+   "bijschrift": "Samenvatting (11 min. 54) van NAC Breda – VVV-Venlo (1-1), competitie, 31 maart 2019.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 31 maart 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 714
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-03-31"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2920",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=SRZ5ZsuMfHA",
+   "datum": "2019-04-07",
+   "bijschrift": "Samenvatting (11 min. 53) van VVV-Venlo – Feyenoord (0-3), competitie, 7 april 2019.",
+   "bron": "YouTube, kanaal Feyenoord (geüpload 7 april 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 713
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-04-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2921",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=WemGg9GArbI",
+   "datum": "2019-04-13",
+   "bijschrift": "Samenvatting (11 min. 51) van Fortuna Sittard – VVV-Venlo (1-1), competitie, 13 april 2019.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 15 april 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 711
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-04-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2922",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=yE99PrH_nfo",
+   "datum": "2019-04-23",
+   "bijschrift": "Samenvatting (12 min. 16) van SC Heerenveen – VVV-Venlo (2-2), competitie, 23 april 2019.",
+   "bron": "YouTube, kanaal scHeerenveen (geüpload 24 april 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 736
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-04-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2923",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=CJ21aCoH_6o",
+   "datum": "2019-05-12",
+   "bijschrift": "Samenvatting (11 min. 47) van PEC Zwolle – VVV-Venlo (2-4), competitie, 12 mei 2019.",
+   "bron": "YouTube, kanaal PEC Zwolle (geüpload 13 mei 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 707
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-05-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2924",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=3fqiBM3hwas",
+   "datum": "2019-05-15",
+   "bijschrift": "Samenvatting (13 min. 58) van VVV-Venlo – Vitesse (1-3), competitie, 15 mei 2019.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 16 mei 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 838
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-05-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2925",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=_gnT8lYz3zM",
+   "datum": "2019-08-03",
+   "bijschrift": "Samenvatting (11 min. 28) van VVV-Venlo – RKC Waalwijk (3-1), competitie, 3 augustus 2019.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 4 augustus 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 688
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-08-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2926",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=0h4-VSXRkRo",
+   "datum": "2019-09-14",
+   "bijschrift": "Samenvatting (11 min. 56) van VVV-Venlo – FC Groningen (2-1), competitie, 14 september 2019.",
+   "bron": "YouTube, kanaal FC Groningen (geüpload 16 september 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 716
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-09-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2927",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=HWMBfM8WM5M",
+   "datum": "2019-10-30",
+   "bijschrift": "Beelden (12 min. 01) van RKSV Groene Ster – VVV-Venlo (2-2), KNVB-beker, 30 oktober 2019. Amateuropname van een supporter.",
+   "bron": "YouTube, kanaal Roger Moonen (geüpload 2 november 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 721
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "supportersbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-10-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2928",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=BCZHftQKBhc",
+   "datum": "2019-12-01",
+   "bijschrift": "Samenvatting (12 min. 12) van AZ – VVV-Venlo (1-0), competitie, 1 december 2019.",
+   "bron": "YouTube, kanaal AZ Alkmaar (geüpload 2 december 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 732
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-12-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2929",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=TQFXun9mrWc",
+   "datum": "2019-12-07",
+   "bijschrift": "Samenvatting (13 min. 02) van VVV-Venlo – FC Emmen (2-0), competitie, 7 december 2019.",
+   "bron": "YouTube, kanaal FC Emmen (geüpload 8 december 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 782
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-12-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2930",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=xBmE6yUujL8",
+   "datum": "2019-12-14",
+   "bijschrift": "Samenvatting (10 min. 33) van VVV-Venlo – PEC Zwolle (1-2), competitie, 14 december 2019.",
+   "bron": "YouTube, kanaal PEC Zwolle (geüpload 16 december 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 633
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-12-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2931",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=SBFQvQ7Od7c",
+   "datum": "2019-12-22",
+   "bijschrift": "Samenvatting (11 min. 02) van Vitesse – VVV-Venlo (3-0), competitie, 22 december 2019.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 23 december 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 662
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-12-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2932",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=-1vX-VkZNJQ",
+   "datum": "2020-01-19",
+   "bijschrift": "Samenvatting (12 min. 24) van VVV-Venlo – PSV (1-1), competitie, 19 januari 2020.",
+   "bron": "YouTube, kanaal PSV (geüpload 20 januari 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 744
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-01-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2933",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=bUYUvofWmls",
+   "datum": "2020-02-02",
+   "bijschrift": "Samenvatting (12 min. 11) van VVV-Venlo – FC Utrecht (1-1), competitie, 2 februari 2020.",
+   "bron": "YouTube, kanaal FC Utrecht (geüpload 2 februari 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 731
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-02-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2934",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=cRGFq-1HK9Q",
+   "datum": "2020-02-08",
+   "bijschrift": "Samenvatting (11 min. 59) van SC Heerenveen – VVV-Venlo (1-1), competitie, 8 februari 2020.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 9 februari 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 719
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-02-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2935",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Mw4W7NpqLn8",
+   "datum": "2020-02-22",
+   "bijschrift": "Samenvatting (12 min. 29) van FC Groningen – VVV-Venlo (0-1), competitie, 22 februari 2020.",
+   "bron": "YouTube, kanaal FC Groningen (geüpload 24 februari 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 749
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-02-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2936",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=pzTv-04bHc4",
+   "datum": "2020-09-13",
+   "bijschrift": "Samenvatting (12 min. 11) van FC Emmen – VVV-Venlo (3-5), competitie, 13 september 2020.",
+   "bron": "YouTube, kanaal FC Emmen (geüpload 13 september 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 731
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-09-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2937",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=_r77HSYXP8Y",
+   "datum": "2020-09-26",
+   "bijschrift": "Samenvatting (12 min. 42) van SC Heerenveen – VVV-Venlo (1-0), competitie, 26 september 2020.",
+   "bron": "YouTube, kanaal scHeerenveen (geüpload 28 september 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 762
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-09-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2938",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=UDZLk7uqyD4",
+   "datum": "2020-10-03",
+   "bijschrift": "Samenvatting (10 min. 57) van VVV-Venlo – ADO Den Haag (1-2), competitie, 3 oktober 2020.",
+   "bron": "YouTube, kanaal ADO Den Haag (geüpload 4 oktober 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 657
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-10-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2939",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=HuSbznuvUPw",
+   "datum": "2020-10-17",
+   "bijschrift": "Samenvatting (12 min. 22) van AZ – VVV-Venlo (2-2), competitie, 17 oktober 2020.",
+   "bron": "YouTube, kanaal AZ Alkmaar (geüpload 18 oktober 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 742
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-10-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2940",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=YjdpYVkfYI8",
+   "datum": "2020-10-27",
+   "bijschrift": "Samenvatting (5 min. 00) van VVV-Venlo – FC Den Bosch (4-2), KNVB-beker, 27 oktober 2020.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 29 oktober 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 300
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-10-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2941",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=4NvAokdPLlE",
+   "datum": "2020-12-13",
+   "bijschrift": "Samenvatting (11 min. 51) van VVV-Venlo – Feyenoord (0-3), competitie, 13 december 2020.",
+   "bron": "YouTube, kanaal Feyenoord (geüpload 13 december 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 711
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-12-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2942",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=2boCAET2sRk",
+   "datum": "2020-12-16",
+   "bijschrift": "Samenvatting (12 min. 07) van Almere City FC – VVV-Venlo (1-4), KNVB-beker, 16 december 2020.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 18 december 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 727
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-12-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2943",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=g1IvugMmq6w",
+   "datum": "2020-12-19",
+   "bijschrift": "Samenvatting (12 min. 55) van VVV-Venlo – FC Twente (1-2), competitie, 19 december 2020.",
+   "bron": "YouTube, kanaal FC Twente (geüpload 20 december 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 775
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-12-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2944",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=HxmXEEsCmMc",
+   "datum": "2021-01-10",
+   "bijschrift": "Samenvatting (12 min. 37) van VVV-Venlo – Willem II (2-1), competitie, 10 januari 2021.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 11 januari 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 757
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-01-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2945",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=200ooiHZvew",
+   "datum": "2021-01-17",
+   "bijschrift": "Samenvatting (12 min. 05) van VVV-Venlo – SC Heerenveen (1-1), competitie, 17 januari 2021.",
+   "bron": "YouTube, kanaal scHeerenveen (geüpload 18 januari 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 725
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-01-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2946",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=01IOhST95m4",
+   "datum": "2021-01-21",
+   "bijschrift": "Samenvatting (11 min. 45) van VVV-Venlo – Go Ahead Eagles (1-0), KNVB-beker, 21 januari 2021.",
+   "bron": "YouTube, kanaal Go Ahead Eagles (geüpload 21 januari 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 705
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-01-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2947",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=JrWoJBFdBsk",
+   "datum": "2021-01-24",
+   "bijschrift": "Samenvatting (12 min. 07) van FC Twente – VVV-Venlo (0-1), competitie, 24 januari 2021.",
+   "bron": "YouTube, kanaal FC Twente (geüpload 24 januari 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 727
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-01-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2948",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=GAzEUC1qdTc",
+   "datum": "2021-01-27",
+   "bijschrift": "Samenvatting (12 min. 44) van VVV-Venlo – Vitesse (4-1), competitie, 27 januari 2021.",
+   "bron": "YouTube, kanaal Vitesse (geüpload 29 januari 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 764
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-01-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2949",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=qYtW92WluxQ",
+   "datum": "2021-01-30",
+   "bijschrift": "Samenvatting (12 min. 14) van Fortuna Sittard – VVV-Venlo (3-2), competitie, 30 januari 2021.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 31 januari 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 734
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-01-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2950",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=CNV6WwgMVOA",
+   "datum": "2021-02-17",
+   "bijschrift": "Samenvatting (12 min. 27) van NEC – VVV-Venlo (1-2), KNVB-beker, 17 februari 2021.",
+   "bron": "YouTube, kanaal K.N.V.B. (geüpload 18 februari 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 747
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-02-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2951",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=MAhv5t9PNf8",
+   "datum": "2021-02-20",
+   "bijschrift": "Samenvatting (12 min. 23) van VVV-Venlo – AZ (1-4), competitie, 20 februari 2021.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 21 februari 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 743
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-02-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2952",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=033vSCdsz0k",
+   "datum": "2021-03-02",
+   "bijschrift": "Samenvatting (12 min. 16) van Vitesse – VVV-Venlo (2-0), KNVB-beker, 2 maart 2021.",
+   "bron": "YouTube, kanaal Vitesse (geüpload 4 maart 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 736
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-03-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2953",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=QSPkZlnB63c",
+   "datum": "2021-03-06",
+   "bijschrift": "Samenvatting (11 min. 56) van Feyenoord – VVV-Venlo (6-0), competitie, 6 maart 2021.",
+   "bron": "YouTube, kanaal Feyenoord (geüpload 7 maart 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 716
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-03-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2954",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=3naSBvqhuMo",
+   "datum": "2021-03-14",
+   "bijschrift": "Samenvatting (11 min. 47) van VVV-Venlo – Fortuna Sittard (1-3), competitie, 14 maart 2021.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 15 maart 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 707
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-03-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2955",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=lCJQfrBG1Xs",
+   "datum": "2021-03-21",
+   "bijschrift": "Samenvatting (11 min. 42) van PEC Zwolle – VVV-Venlo (2-1), competitie, 21 maart 2021.",
+   "bron": "YouTube, kanaal PEC Zwolle (geüpload 21 maart 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 702
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-03-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2956",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Z4dAa5qlXPA",
+   "datum": "2021-04-11",
+   "bijschrift": "Samenvatting (12 min. 04) van VVV-Venlo – PSV (0-2), competitie, 11 april 2021.",
+   "bron": "YouTube, kanaal PSV (geüpload 11 april 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 724
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-04-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2957",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ZnoGJFDXE48",
+   "datum": "2021-04-24",
+   "bijschrift": "Samenvatting (12 min. 48) van Sparta Rotterdam – VVV-Venlo (2-0), competitie, 24 april 2021.",
+   "bron": "YouTube, kanaal Sparta Rotterdam (geüpload 26 april 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 768
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-04-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2958",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=-JgDGBKfKJY",
+   "datum": "2021-05-16",
+   "bijschrift": "Samenvatting (14 min. 56) van VVV-Venlo – FC Emmen (0-4), competitie, 16 mei 2021.",
+   "bron": "YouTube, kanaal FC Emmen (geüpload 16 mei 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 896
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-05-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2959",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=nVjVmkLiWSc",
+   "datum": "2021-08-13",
+   "bijschrift": "Samenvatting (2 min. 41) van TOP Oss – VVV-Venlo (2-1), competitie, 13 augustus 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 17 augustus 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 161
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-08-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b2960",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=NO9cVmcrnbE",
+   "datum": "2021-08-27",
+   "bijschrift": "Samenvatting (5 min. 10) van VVV-Venlo – Jong AZ (0-1), competitie, 27 augustus 2021.",
+   "bron": "YouTube, kanaal AZ Alkmaar (geüpload 28 augustus 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 310
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-08-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b2961",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=BiY2xffOiYk",
+   "datum": "2021-09-05",
+   "bijschrift": "Samenvatting (2 min. 24) van FC Dordrecht – VVV-Venlo (0-1), competitie, 5 september 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 6 september 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 144
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-09-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b2962",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=rFhQExPIsR8",
+   "datum": "2021-09-17",
+   "bijschrift": "Samenvatting (2 min. 30) van FC Volendam – VVV-Venlo (2-1), competitie, 17 september 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 21 september 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 150
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-09-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b2963",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=7dxFMPnTa5I",
+   "datum": "2021-10-15",
+   "bijschrift": "Samenvatting (2 min. 42) van Excelsior – VVV-Venlo (3-0), competitie, 15 oktober 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 18 oktober 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 162
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-10-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b2964",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=1-w6y92mmkU",
+   "datum": "2021-10-22",
+   "bijschrift": "Samenvatting (2 min. 46) van VVV-Venlo – De Graafschap (1-2), competitie, 22 oktober 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 24 oktober 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 166
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-10-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b2965",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=2zlUbfMD4F8",
+   "datum": "2021-11-14",
+   "bijschrift": "Samenvatting (11 min. 59) van ADO Den Haag – VVV-Venlo (2-0), competitie, 14 november 2021.",
+   "bron": "YouTube, kanaal ADO Den Haag (geüpload 15 november 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 719
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-11-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b2966",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=5T7knx85VAE",
+   "datum": "2021-11-19",
+   "bijschrift": "Samenvatting (2 min. 41) van VVV-Venlo – FC Eindhoven (2-0), competitie, 19 november 2021.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 20 november 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 161
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-11-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b2967",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ffsYma3QkBw",
+   "datum": "2022-02-04",
+   "bijschrift": "Samenvatting (3 min. 04) van MVV Maastricht – VVV-Venlo (0-5), competitie, 4 februari 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 8 februari 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 184
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-02-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b2968",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=fwjc2_6SZng",
+   "datum": "2022-02-13",
+   "bijschrift": "Samenvatting (4 min. 07) van VVV-Venlo – Roda JC Kerkrade (1-1), competitie, 13 februari 2022.",
+   "bron": "YouTube, kanaal Roda JC Kerkrade (geüpload 16 februari 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 247
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-02-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b2969",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=oAMVBgeYQvI",
+   "datum": "2022-04-01",
+   "bijschrift": "Samenvatting (4 min. 56) van VVV-Venlo – ADO Den Haag (0-5), competitie, 1 april 2022.",
+   "bron": "YouTube, kanaal ADO Den Haag (geüpload 2 april 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 296
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-04-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b2970",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Fsdv87WinUE",
+   "datum": "2022-04-08",
+   "bijschrift": "Sfeerbeelden (2 min. 03) van NAC Breda – VVV-Venlo (3-1), competitie, 8 april 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 9 april 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 123
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "sfeerbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-04-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b2971",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=qeU0oKT2C98",
+   "datum": "2022-10-28",
+   "bijschrift": "Samenvatting (5 min. 08) van VVV-Venlo – Jong AZ (1-2), competitie, 28 oktober 2022.",
+   "bron": "YouTube, kanaal AZ Alkmaar (geüpload 31 oktober 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 308
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-10-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b2972",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ESFOsurmjlk",
+   "datum": "2022-11-11",
+   "bijschrift": "Samenvatting (2 min. 08) van VVV-Venlo – Willem II (0-0), competitie, 11 november 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 14 november 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 128
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-11-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b2973",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=gsAbvTjfVvE",
+   "datum": "2022-11-19",
+   "bijschrift": "Samenvatting (2 min. 37) van FC Den Bosch – VVV-Venlo (0-2), competitie, 19 november 2022.",
+   "bron": "YouTube, kanaal Keuken Kampioen Divisie (geüpload 20 november 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 157
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-11-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b2974",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=4VIYeKsJVpM",
+   "datum": "2023-10-14",
+   "bijschrift": "Samenvatting (9 min. 09) van VVV-Venlo – Roda JC Kerkrade (1-1), competitie, 14 oktober 2023.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 19 oktober 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 549
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-10-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b2975",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=qeBE-PJFR_s",
+   "datum": "2023-10-31",
+   "bijschrift": "Samenvatting (8 min. 11) van SC Heerenveen – VVV-Venlo (5-1), KNVB-beker, 31 oktober 2023.",
+   "bron": "YouTube, kanaal scHeerenveen (geüpload 2 november 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 491
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-10-31"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b2976",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Kg03DfxIjZQ",
+   "datum": "2023-11-24",
+   "bijschrift": "Samenvatting (6 min. 08) van VVV-Venlo – SC Cambuur (1-2), competitie, 24 november 2023.",
+   "bron": "YouTube, kanaal SC Cambuur (geüpload 27 november 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 368
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-11-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b2977",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=2-IleRQ4FjE",
+   "datum": "2024-10-29",
+   "bijschrift": "Samenvatting (5 min. 55) van Excelsior – VVV-Venlo (2-1), KNVB-beker, 29 oktober 2024. Deze video is alleen op YouTube zelf te bekijken.",
+   "bron": "YouTube, kanaal ESPN NL (geüpload 29 oktober 2024)",
+   "toestemming": "Link naar YouTube; de uploader staat insluiten op andere sites niet toe.",
+   "formaat": {
+    "duur_s": 355
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2024-10-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ],
+   "insluitbaar": false
+  },
+  {
+   "id": "b2978",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=-nJ6byFh6ok",
+   "datum": "2025-01-17",
+   "bijschrift": "Samenvatting (6 min. 12) van VVV-Venlo – Telstar (1-0), competitie, 17 januari 2025.",
+   "bron": "YouTube, kanaal Telstar (geüpload 20 januari 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 372
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2025-01-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    }
+   ]
+  },
+  {
+   "id": "b2979",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=RTYkiJy2A9E",
+   "datum": "2026-08-30",
+   "bijschrift": "Samenvatting (6 min. 00) van VVV-Venlo – FC Emmen (4-0), competitie, 30 augustus 2026.",
+   "bron": "YouTube, kanaal VVV-VenloEdits (geüpload 30 augustus 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 360
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2026-08-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2026-2027"
     }
    ]
   }
