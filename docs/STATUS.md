@@ -8,6 +8,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Jo van Daalen, oud-voorzitter** (16-12-2026, opdracht Dave). Onderzoek in archieven en Delpher; `pipeline/club.txt`
+  bijgewerkt: volledige naam Johannes Wilhelmus Albertus van Daalen, geboren **15-12-1895 te Rhenen** (geboorteakte Rhenen,
+  gezinskaart Rotterdam, comportementboeken Kweekschool voor de Zeevaart; overlijdensadvertentie 'bijna 84 jaar'),
+  overleden 06-12-1979 in het ziekenhuis van Venlo (Limburgsch Dagblad 1979-12-07; enige bron voor de plaats).
+  Voorzitterseizoenen nu 1936-1937 t/m 1958-1959 en 1964-1965, 1965-1966 (was alleen 1955-59 en 1964-66). Schorsingen
+  1937-38 en 30-11-1953 t/m okt. 1954 (D. Barendsen nam waar) staan in de notitie; de seizoenen tellen mee omdat hij in
+  die seizoenen voorzitter was. Acht bestuursgebeurtenissen (1936–1966) in `pipeline/tijdlijn.json`, elk met twee
+  bronnen. Levensloop voor het profiel in het nieuwe bestand `pipeline/personen_tijdlijn.json` (nog niet in de bouw,
+  zie C hieronder). Bouw: `check.py` 0 fouten, `node test.js` zonder fouten; in `data.json` verandert alleen dit clubmens.
+  *Open:* D. Barendsen (waarnemend voorzitter 1953-54) en Delsing (voorzitter tot 1936) staan nog niet in `club.txt`.
 - **Blok VVV – RKC (8-12) en Almere City – VVV (11-12-2026)** (15-12-2026, opdracht Dave). Bronnen naast elkaar:
   Transfermarkt, voetbal.com, ESPN, Wikipedia (live pagina via Chrome) en het clubverslag op vvv-venlo.nl.
   - **Almere City – VVV 6-2 (2-1)**: stond er al via de wachtrij (w0012/w0013, ESPN + clubverslag). Nu ook langs de gewone
@@ -275,6 +285,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **C – levensloop op het profiel** (16-12-2026, wens Dave): nieuw bronbestand `pipeline/personen_tijdlijn.json`
+  (per persoons-ID een lijst `{d, tekst, bronnen[], een_bron?, notitie?}`; uitleg bovenin het bestand). Graag inlezen in
+  `build_data.py` als nieuw veld `levensloop` bij `players` en `staff`, en in `DATAMODEL.md` beschrijven. Eerste persoon:
+  `jo-van-daalen`. Daarna D en het ontwerp: tonen als tijdlijn op de profielpagina.
 - **D – afgebroken duel type `X`:** VVV – SC Enschede van 18-11-1956 (`c: "X"`, 1-3 bij staking, 15.000 toeschouwers)
   staat nu in `data.json` en moet als "niet meegeteld" getoond worden (zoals `TYPENAME`). Graag controleren dat
   het niet in seizoenstotalen of recordlijsten opduikt. Oefenduels met `plaats` (Venray, Nijmegen, Blerick)

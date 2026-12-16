@@ -63,6 +63,14 @@
    "wedstrijden": 34
   },
   {
+   "id": "jo-van-daalen",
+   "naam": "Jo van Daalen",
+   "d": "2026-12-15",
+   "jaren": 131,
+   "rol": "voorzitter",
+   "overleden": true
+  },
+  {
    "id": "melvin-platje",
    "naam": "Melvin Platje",
    "d": "2026-12-16",
