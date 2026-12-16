@@ -2853,5 +2853,224 @@
  "2019-10-30|RKSV Groene Ster": {
   "verlenging": 30,
   "_verlenging_bron": "Transfermarkt en Wikipedia – VVV-Venlo in het seizoen 2019/20 (\"2-2 na verlenging\")"
+ },
+ "2007-12-15|FC Twente": {
+  "lu": [
+   [
+    "Danny Wintjens",
+    1
+   ],
+   [
+    "Ferry de Regt",
+    1
+   ],
+   [
+    "Sjors Verdellen",
+    1
+   ],
+   [
+    "Peter Reekers",
+    1
+   ],
+   [
+    "Niels Fleuren",
+    1
+   ],
+   [
+    "Edwin Linssen",
+    1,
+    0,
+    1
+   ],
+   [
+    "Ekrem Kahya",
+    1,
+    0,
+    1
+   ],
+   [
+    "Adil Auassar",
+    1
+   ],
+   [
+    "Nordin Amrabat",
+    1,
+    1
+   ],
+   [
+    "Jason Oost",
+    1,
+    0,
+    0,
+    0,
+    "U79"
+   ],
+   [
+    "Rachid Ofrany",
+    1,
+    0,
+    1,
+    0,
+    "U70"
+   ],
+   [
+    "Karim Soltani",
+    0,
+    0,
+    0,
+    1,
+    "I70"
+   ],
+   [
+    "Sandro Calabro",
+    0,
+    0,
+    0,
+    0,
+    "I79"
+   ]
+  ],
+  "_bron": "Rode kaart in de 90e minuut voor Karim Soltani (invaller 70e), niet voor Sandro Calabro: Wikipedia – VVV-Venlo in het seizoen 2007/08 en de kaartgegevens (90rSoltani); Transfermarkt zet in de 90+1e minuut een kaart (geel) bij Soltani en geen bij Calabro; voetbal.com noemt geen kaart voor VVV na de 40e minuut. Het clubarchief zette de rode kaart bij Calabro."
+ },
+ "1991-08-21|Willem II": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Frank Verbeek"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Michel Langerak"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Bert Spee"
+   },
+   {
+    "v": 1,
+    "k": "yr",
+    "pn": "Bert Spee",
+    "m": "88"
+   }
+  ],
+  "_kaart_bron": "Tweede gele kaart Spee in de 88e minuut: Het Parool, Limburgsch Dagblad en De Volkskrant 1991-08-22."
+ },
+ "1992-08-22|FC Eindhoven": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "John Roox"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Tijjani Babangida"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Marcel van 't Hek"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Maurice Rayer"
+   },
+   {
+    "v": 1,
+    "k": "r",
+    "pn": "Maurice Rayer",
+    "m": "74"
+   }
+  ],
+  "_kaart_bron": "Rode kaart Rayer in de 74e minuut: De Telegraaf 1992-08-24 (uitslagenblok); Limburgsch Dagblad 1992-08-24: invaller in de 73e minuut, binnen een minuut weer van het veld."
+ },
+ "1992-10-17|Excelsior": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "r",
+    "pn": "Maurice Rayer",
+    "m": "20"
+   }
+  ],
+  "_kaart_bron": "Rode kaart Rayer in de 20e minuut: Nieuwsblad van het Noorden 1992-10-19; Limburgsch Dagblad 1992-10-19 (VVV speelde daarna nog zeventig minuten met tien man)."
+ },
+ "1995-08-19|RBC Roosendaal": {
+  "cd": [
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Maurice Rayer"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Maurice Koenen"
+   },
+   {
+    "v": 1,
+    "k": "yr",
+    "pn": "Maurice Koenen",
+    "m": "39"
+   },
+   {
+    "v": 1,
+    "k": "y",
+    "pn": "Nico van der Meer"
+   }
+  ],
+  "_kaart_bron": "Tweede gele kaart Koenen in de 39e minuut: Het Parool en De Volkskrant 1995-08-21."
+ },
+ "2014-11-09|NEC": {
+  "cd": [
+   {
+    "m": "50",
+    "v": 0,
+    "k": "y",
+    "p": "Kevin Conboy"
+   },
+   {
+    "m": "74",
+    "v": 0,
+    "k": "y",
+    "p": "Gregor Breinburg"
+   },
+   {
+    "m": "55",
+    "v": 1,
+    "k": "y",
+    "pn": "Niels Fleuren"
+   },
+   {
+    "m": "74",
+    "v": 1,
+    "k": "y",
+    "pn": "Melvin Platje"
+   },
+   {
+    "m": "26",
+    "v": 1,
+    "k": "y",
+    "pn": "Randy Wolters"
+   },
+   {
+    "m": "60",
+    "v": 1,
+    "k": "yr",
+    "pn": "Vito van Crooij"
+   },
+   {
+    "m": "12",
+    "v": 1,
+    "k": "y",
+    "pn": "Vito van Crooij"
+   }
+  ],
+  "_kaart_bron": "Vito van Crooij geel in de 12e en tweede geel in de 60e minuut: Transfermarkt en Wikipedia – VVV-Venlo in het seizoen 2014/15; voetbal.com 60e minuut geel-rood."
  }
 }

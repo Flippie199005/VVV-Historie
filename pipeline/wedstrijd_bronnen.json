@@ -6604,5 +6604,76 @@
    ],
    "notitie": "noemt de verlenging (120 minuten)"
   }
+ ],
+ "1991-08-21|Willem II": [
+  {
+   "naam": "Het Parool",
+   "datum": "1991-08-22",
+   "velden": [
+    "kaarten"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1991-08-22",
+   "velden": [
+    "kaarten"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1991-08-22",
+   "velden": [
+    "kaarten"
+   ]
+  }
+ ],
+ "1992-08-22|FC Eindhoven": [
+  {
+   "naam": "De Telegraaf",
+   "datum": "1992-08-24",
+   "velden": [
+    "kaarten"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1992-08-24",
+   "velden": [
+    "kaarten"
+   ]
+  }
+ ],
+ "1992-10-17|Excelsior": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1992-10-19",
+   "velden": [
+    "kaarten"
+   ]
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1992-10-19",
+   "velden": [
+    "kaarten"
+   ]
+  }
+ ],
+ "1995-08-19|RBC Roosendaal": [
+  {
+   "naam": "Het Parool",
+   "datum": "1995-08-21",
+   "velden": [
+    "kaarten"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1995-08-21",
+   "velden": [
+    "kaarten"
+   ]
+  }
  ]
 }
