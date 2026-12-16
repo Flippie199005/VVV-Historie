@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 2677,
+ "_hoogste_id_ooit": 2703,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -78398,6 +78398,708 @@
      "type": "persoon",
      "id": "tim-schrick",
      "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b2678",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=OYpGbTvbvF8",
+   "datum": "2022-09-30",
+   "bijschrift": "Samenvatting (4 min. 51) van NAC Breda – VVV-Venlo (1-2), competitie, 30 september 2022.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 2 oktober 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 291
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-09-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b2679",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=4Xf8MSfxGB0",
+   "datum": "2022-08-12",
+   "bijschrift": "Samenvatting (4 min. 58) van De Graafschap – VVV-Venlo (1-2), competitie, 12 augustus 2022.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 15 augustus 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 298
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-08-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b2680",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=AJtFJyu2Rx8",
+   "datum": "2022-04-29",
+   "bijschrift": "Samenvatting (5 min. 18) van VVV-Venlo – Excelsior (2-2), competitie, 29 april 2022.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 1 mei 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 318
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-04-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "2021-2022"
+    }
+   ]
+  },
+  {
+   "id": "b2681",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=nVE06zj7hDg",
+   "datum": "2019-02-16",
+   "bijschrift": "Samenvatting (11 min. 50) van AZ – VVV-Venlo (3-0), competitie, 16 februari 2019.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 17 februari 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 710
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-02-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2682",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=eKmOnyPwZEU",
+   "datum": "2022-08-05",
+   "bijschrift": "Samenvatting (4 min. 49) van VVV-Venlo – Almere City FC (3-0), competitie, 5 augustus 2022.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 8 augustus 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 289
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-08-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b2683",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9iQxjPu6RDA",
+   "datum": "2023-02-17",
+   "bijschrift": "Samenvatting (5 min. 09) van FC Dordrecht – VVV-Venlo (1-2), competitie, 17 februari 2023.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 21 februari 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 309
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-02-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b2684",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ODX0i7RsiKk",
+   "datum": "2019-10-19",
+   "bijschrift": "Samenvatting (13 min. 15) van VVV-Venlo – Vitesse (0-4), competitie, 19 oktober 2019.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 20 oktober 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 795
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-10-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2685",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=kiJCW20uQt4",
+   "datum": "2018-12-15",
+   "bijschrift": "Samenvatting (12 min. 08) van Vitesse – VVV-Venlo (2-1), competitie, 15 december 2018.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 16 december 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 728
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-12-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2686",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=IY1LZx5Kwq4",
+   "datum": "2019-08-09",
+   "bijschrift": "Samenvatting (12 min. 13) van Sparta Rotterdam – VVV-Venlo (4-1), competitie, 9 augustus 2019.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 11 augustus 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 733
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-08-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2687",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=kAotAS9K5Eo",
+   "datum": "2023-03-03",
+   "bijschrift": "Samenvatting (5 min. 05) van MVV Maastricht – VVV-Venlo (0-1), competitie, 3 maart 2023.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 6 maart 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 305
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-03-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b2688",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=TCc338mUmPY",
+   "datum": "2018-08-18",
+   "bijschrift": "Samenvatting (13 min. 56) van VVV-Venlo – Ajax (0-1), competitie, 18 augustus 2018.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 19 augustus 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 836
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-08-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2689",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=_Jbc-Mo00D4",
+   "datum": "2023-04-28",
+   "bijschrift": "Samenvatting (4 min. 58) van VVV-Venlo – Jong Ajax (0-1), competitie, 28 april 2023.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 1 mei 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 298
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-04-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b2690",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=JlbqZm4__rE",
+   "datum": "2018-12-21",
+   "bijschrift": "Samenvatting (12 min. 00) van VVV-Venlo – PEC Zwolle (2-0), competitie, 21 december 2018.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 23 december 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 720
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-12-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2691",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Zm-YPSQita8",
+   "datum": "2022-11-04",
+   "bijschrift": "Samenvatting (4 min. 57) van ADO Den Haag – VVV-Venlo (2-3), competitie, 4 november 2022.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 7 november 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 297
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-11-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b2692",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=kJrVkKhZfQo",
+   "datum": "2017-12-09",
+   "bijschrift": "Samenvatting (5 min. 20) van SC Heerenveen – VVV-Venlo (2-2), competitie, 9 december 2017.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 10 december 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 320
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-12-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2693",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=4yuWjsicnhw",
+   "datum": "2020-03-07",
+   "bijschrift": "Samenvatting (11 min. 20) van FC Emmen – VVV-Venlo (3-0), competitie, 7 maart 2020.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 8 maart 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 680
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-03-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b2694",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=rpxKBHsQKA0",
+   "datum": "2017-09-10",
+   "bijschrift": "Samenvatting (6 min. 03) van FC Groningen – VVV-Venlo (1-1), competitie, 10 september 2017.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 10 september 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 363
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-09-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2695",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=TTkcH9tI21g",
+   "datum": "2022-09-09",
+   "bijschrift": "Samenvatting (4 min. 24) van Heracles Almelo – VVV-Venlo (5-3), competitie, 9 september 2022.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 11 september 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 264
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2022-09-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b2696",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=RgJNiUAkqnk",
+   "datum": "2017-10-28",
+   "bijschrift": "Samenvatting (5 min. 13) van Heracles Almelo – VVV-Venlo (3-0), competitie, 28 oktober 2017.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 29 oktober 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 313
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-10-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2697",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=aKAjx5_40VA",
+   "datum": "2023-09-09",
+   "bijschrift": "Highlights (9 min. 50) van Telstar – VVV-Venlo (1-2), competitie, 9 september 2023.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 20 september 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 590
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "highlights",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-09-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b2698",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=jJma7u60YrM",
+   "datum": "2021-05-01",
+   "bijschrift": "Samenvatting (16 min. 27) van Heracles Almelo – VVV-Venlo (4-0), competitie, 1 mei 2021.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 2 mei 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 987
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-05-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2699",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=OSfJ_ZG7OfE",
+   "datum": "2017-12-03",
+   "bijschrift": "Samenvatting (6 min. 59) van VVV-Venlo – AZ (0-2), competitie, 3 december 2017.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 3 december 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 419
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-12-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b2700",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=j_92UJ-OKKI",
+   "datum": "2020-12-05",
+   "bijschrift": "Samenvatting (12 min. 00) van RKC Waalwijk – VVV-Venlo (3-2), competitie, 5 december 2020.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 6 december 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 720
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-12-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b2701",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=cemizV3H5v4",
+   "datum": "2018-09-15",
+   "bijschrift": "Samenvatting (11 min. 55) van De Graafschap – VVV-Venlo (1-2), competitie, 15 september 2018.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 16 september 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 715
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-09-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2702",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=AiaZgTgaWOg",
+   "datum": "2018-11-10",
+   "bijschrift": "Samenvatting (11 min. 51) van VVV-Venlo – Fortuna Sittard (3-2), competitie, 10 november 2018.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 11 november 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 711
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-11-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b2703",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=apwc2HL_yBM",
+   "datum": "2020-11-28",
+   "bijschrift": "Samenvatting (13 min. 30) van VVV-Venlo – PEC Zwolle (2-2), competitie, 28 november 2020.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 29 november 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 810
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "samenvatting",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-11-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
     }
    ]
   }
