@@ -49,6 +49,13 @@
    "veld": "a",
    "was": 2500,
    "nu": 1400
+  },
+  {
+   "soort": "wedstrijd",
+   "sleutel": "2026-12-11|Almere City FC",
+   "veld": "ev",
+   "was": "lijst van 8",
+   "nu": "lijst van 8"
   }
  ]
 }

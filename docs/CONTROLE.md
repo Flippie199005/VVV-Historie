@@ -33,7 +33,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 15 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 55 |
-| Bronnen die afwijken van de site | 58 |
+| Bronnen die afwijken van de site | 54 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -1192,7 +1192,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (58)
+## Bronnen die afwijken van de site (54)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -1250,7 +1250,3 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - Go Ahead Eagles: Wikipedia – VVV-Venlo in het seizoen 2020/21: scheidsrechter Martens (site: Erwin Blank)
 - Roda JC Kerkrade - VVV: Wikipedia – VVV-Venlo in het seizoen 2023/24: basis: Wikipedia noemt Verheijen, site Pepijn Doesburg
 - SC Cambuur - VVV: Wikipedia – VVV-Venlo in het seizoen 2025/26: scheidsrechter Van den Kerkhof (site: Joey Kooij)
-- Almere City FC - VVV: Transfermarkt: doelpunt Ferdy Druijf in minuut 38 (site: 40); doelpunt Olivier de Nijs in minuut 80 (site: 81); doelpunt Jamie Jacobs in minuut 87 (site: 88)
-- Almere City FC - VVV: voetbal.com: doelpunt Ferdy Druijf in minuut 38 (site: 40); doelpunt Olivier de Nijs in minuut 80 (site: 81)
-- Almere City FC - VVV: Wikipedia – VVV-Venlo in het seizoen 2026/27: doelpunt Ferdy Druijf in minuut 38 (site: 40); doelpunt Olivier de Nijs in minuut 80 (site: 81); doelpunt Jamie Jacobs in minuut 87 (site: 88)
-- Almere City FC - VVV: ESPN 2026-12-11: doelpunt Ferdy Druijf in minuut 38 (site: 40); doelpunt Olivier de Nijs in minuut 80 (site: 81); doelpunt Jamie Jacobs in minuut 87 (site: 88)

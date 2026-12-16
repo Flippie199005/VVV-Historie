@@ -1200,7 +1200,9 @@
     "alleen het clubverslag op vvv-venlo.nl gaf 40', 81' en 88'; overige doelpunten ongewijzigd"
    ],
    "op": "2026-12-16T01:30",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "reactie": "Automatisch verwerkt op 16-12-2026 01:18 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-16T01:18"
   }
  ]
 }

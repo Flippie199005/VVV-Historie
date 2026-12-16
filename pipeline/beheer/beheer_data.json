@@ -606,18 +606,105 @@
   },
   "2026-12-11|Almere City FC": {
    "velden": {
-    "a": 3281
+    "a": 3281,
+    "ev": [
+     {
+      "m": 11,
+      "v": 1,
+      "s": [
+       0,
+       1
+      ],
+      "id": "edhy-zuliani"
+     },
+     {
+      "m": 19,
+      "v": 0,
+      "s": [
+       1,
+       1
+      ],
+      "p": "Marley Dors"
+     },
+     {
+      "m": 38,
+      "v": 0,
+      "s": [
+       2,
+       1
+      ],
+      "p": "Ferdy Druijf"
+     },
+     {
+      "m": 48,
+      "v": 0,
+      "s": [
+       3,
+       1
+      ],
+      "p": "Emanuel Poku"
+     },
+     {
+      "m": 61,
+      "v": 0,
+      "s": [
+       4,
+       1
+      ],
+      "p": "Marley Dors"
+     },
+     {
+      "m": 80,
+      "v": 0,
+      "s": [
+       5,
+       1
+      ],
+      "p": "Olivier de Nijs"
+     },
+     {
+      "m": 87,
+      "v": 0,
+      "s": [
+       6,
+       1
+      ],
+      "p": "Jamie Jacobs"
+     },
+     {
+      "m": 90,
+      "v": 1,
+      "s": [
+       6,
+       2
+      ],
+      "id": "alex-schalk"
+     }
+    ]
    },
    "bronnen": [
     {
      "naam": "ESPN 2026-12-11",
      "url": "https://www.espn.com/soccer/match/_/gameId/401875487"
+    },
+    {
+     "naam": "Transfermarkt",
+     "url": "https://www.transfermarkt.nl/spielbericht/index/spielbericht/4914223"
+    },
+    {
+     "naam": "voetbal.com",
+     "url": "https://www.voetbal.com/match-report/co50/nederland-eerste-divisie/ma12136438/almere-city-fc_vvv-venlo/"
+    },
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
+     "url": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2026/27"
     }
    ],
    "wijzigingen": [
-    "w0013"
+    "w0013",
+    "w0017"
    ],
-   "op": "2026-12-12T10:10"
+   "op": "2026-12-16T01:30"
   }
  },
  "nieuwe_wedstrijden": {
