@@ -8,6 +8,39 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Takenlijst A, ronde 16-12-2026 (opdracht Dave).** Bouw: `check.py` 0 fouten (4 waarschuwingen; die over minuten na de
+  speelduur is weg), `scripts/tests.sh` alles groen.
+  - **Verlenging** (`verlenging: 30` in `match_fix.json`) bij de 10 bekerduels: Wageningen 1977, Heracles 1980, Roda JC en
+    FC Groningen 1988, FC Den Bosch 1989, Rheden en Sparta 1992, NAC 1993 (Transfermarkt "n.v." + twee krantenverslagen
+    via Delpher per duel, in `wedstrijd_bronnen.json`), Go Ahead Eagles 2012 en Groene Ster 2019 (Transfermarkt + Wikipedia).
+  - **Stadions** (`stadions.json`): 65 tegenstanders met `thuisstadions`, 66 nieuwe stadions in het register; zonder stadion
+    1401 → 130 officiële profduels. Bron per periode: de clubtabel in de Wikipedia-seizoensartikelen Eredivisie/Eerste divisie
+    plus het stadion in het Transfermarkt-verslag per duel (bij 2003+ ook de VVV-seizoensartikelen); waar Transfermarkt een
+    latere naam van hetzelfde terrein noemt, telt dat als hetzelfde stadion. Verhuizingen met datum: ADO (28-7-2007),
+    Heracles (10-9-1999), Roda JC (15-8-2000), FC Groningen (22-12-2005/13-1-2006), MVV (1961), Volendam (1975); bij de andere
+    verhuizingen liggen de grenzen tussen de laatste en eerste bekende VVV-duels, met een `open`-notitie. Afwijkende
+    speelplaatsen: bekerfinale ADO – VVV 17-6-1959 in het Zuiderpark (zes kranten; in de data staat VVV als thuisploeg),
+    RCH 23-6-1968 (HVC-terrein Amersfoort) en 26-6-1968 (Vitesseterrein Arnhem), AZ 1-12-2019 (Den Haag), NEC 17-2-2021
+    (Almelo), Jong PSV 21-4-2014 (Philips Stadion). Openings- en sluitdatums van stadions van tegenstanders staan in de
+    `notitie`, niet in `geopend`/`gesloten`: die velden worden in `stats.json` VVV-tijdlijnmomenten (zie C hieronder).
+    **De Koel:** Covebo vanaf 14-1-2019 (Wikipedia, VI), Seacon weer vanaf 1-7-2025 (aangekondigd juni 2025); 2005 nog zonder dag.
+  - **Kaarten:** FC Twente – VVV 15-12-2007: de rode kaart (90e) was van Karim Soltani, niet van Sandro Calabro (Wikipedia en
+    de kaartgegevens; Transfermarkt zet in de 90+1e een kaart bij Soltani); `lu` via `match_fix.json`. Minuut aangevuld (twee
+    kranten of meer): Spee 88' (1991-08-21), Rayer 74' (1992-08-22) en 20' (1992-10-17), Koenen 39' (1995-08-19), Vito van
+    Crooij 12' geel en 60' tweede geel (2014-11-09). MVV 2024 (Janssen), Veendam 2006 en Almere 2008 (Fleuren) waren al
+    opgelost. Speelminuten onbekend: 522 → 514 duels; rode kaart zonder minuut 29 → 23.
+  - **Wisselcodes:** Maksimenko `I82` (2015-04-10), El Azrak `U81` (2022-02-04), Polman `U21`/Smits `I21` (1994-06-02,
+    codes waren verwisseld). **Doelpunten:** 3-0 van Ogechukwu Wilson Ajah (1993-02-27, naam stond omgedraaid), Ammi
+    23' en 55' voor VVV (Gemert 2002, hingen aan de tegenstander), 2-1 van Emenike (Roda JC 2010; "Alex Nkume").
+  - **Roda Sport – VVV:** 29-1-1956 klopt: voorbeschouwing De Zuid-Limburger 27-1 en verslagen 30-1 (Zuid-Limburger,
+    Dagblad voor Noord-Limburg, De Tijd). Delpher dateert het LD-verslag ten onrechte op 26-1. Foto `b1631` blijft goed.
+  - **Personen op de VI-posters:** "Alex Nkume" = `alexander-emenike` (zelfde geboortedatum, Wikipedia-naam); "Joop Hendriks"
+    (1970-71) = `joop-hendricks`. Gilkes, Berkers, Van den Beek, Lenskens en de clubmensen Van Veggel, Ger Janssen en Mon
+    Heger hebben geen officieel duel in de bronnen: geen persoon in `data.json`. Petteri Korkala (Finse doelman, geb. 19-12-1966
+    Tampere, Alemannia Aachen 1988-89; statscrew) staat alleen in de selectielijst van voetbal.com, zonder officieel duel: niet opgenomen.
+  - **Voorzitters** (`club.txt`, Delpher): Hovers tot 1-8-1978 en weer vanaf juni 1979; Gerits alleen aug. 1978 – jan. 1979
+    (was 1978-83); Sprengers t/m 1989-90 (1977-80 eraf); Vlaminckx vanaf 1-7-1990 (was secretaris; 1987-90 eraf). Vier
+    bestuursmomenten in `tijdlijn.json`. Meerdere voorzitters in één seizoen: 15 → 7.
 - **Jo van Daalen, oud-voorzitter** (16-12-2026, opdracht Dave). Onderzoek in archieven en Delpher; `pipeline/club.txt`
   bijgewerkt: volledige naam Johannes Wilhelmus Albertus van Daalen, geboren **15-12-1895 te Rhenen** (geboorteakte Rhenen,
   gezinskaart Rotterdam, comportementboeken Kweekschool voor de Zeevaart; overlijdensadvertentie 'bijna 84 jaar'),
@@ -182,6 +215,24 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   en 4-0 in de 83e minuut (Algemeen Dagblad + Leeuwarder Courant; was 1.600 en 84e).
 
 **Openstaand**
+  - **Uit de ronde van 16-12-2026:**
+    - Stadions: 130 profduels zonder stadion, vooral bekerduels bij amateurclubs (één bron: Transfermarkt) en vroege seizoenen
+      (Ajax 1954/55, Vitesse 1956/62, RBC 1955, Helmond 1958/66, Dordrecht 1967/71 (Transfermarkt: Reeweg-Oost), PEC 1966–70,
+      Velox 1963–65, FC Vlaardingen (Wikipedia Floreslaan, Transfermarkt Marathonweg), Willem II 1995-08). Exacte verhuisdatums
+      staan als `open` in `stadions.json`.
+    - Rode kaart zonder minuut (23), o.a. Braem 1992-03-14 (geen minuut in de kranten), Sibon 1995-05-13 en Rayer 1995-09-08
+      (alleen De Volkskrant: 43' en 62'), De Regt 2007-05-09 (alleen Wikipedia: 90'), Derksen 2006-04-21 (alleen Wikipedia: 55').
+      **Beslissing Dave:** Van Aerts 1991-05-18: uitslagenblokken (Volkskrant, Telegraaf, Transfermarkt) 54', de verslagen
+      (Parool/Leeuwarder Courant, Telegraaf) "pal voor rust", bij 1-0 (gelijkmaker 47'). Opoku 2016-01-22: twee keer geel, maar
+      volgens Wikipedia vergat de scheidsrechter rood te geven (Transfermarkt: geel-rood 90+5); de data kunnen "twee gele, geen
+      rood" niet uitdrukken.
+    - Wisselcodes 1969-11-16 (`I/U`, AGOVV) en 1954-10-10 (`I46, U`, NBVB, alleen Wikipedia): geen wisselminuten in de kranten.
+    - 32 eerste doelpunten zonder minuut (1954–1965, plus 1969 en 1977 zonder scoreverloop) en 16 debuten `zeker: false`
+      (RCH 1968 en Intertoto 1978 zonder opstelling): per duel Delpher nodig.
+    - 10 profspelers zonder geboortedatum (Burhenne, Kepser, Linssen, Blum, Anderheggen, Van Brakel, Peeters, John Janssen,
+      Kleijntjes, Van den Wildenberg): webzoeken leverde niets; familieberichten in Delpher of het gemeentearchief nodig.
+    - Voorzitters: begin van Sprengers (1980-81 naast Beusker), Van Daalen/Tjen Tjauw Min (1955-59), Geraeds/Wintels (1997-98)
+      en Berden/Geraeds (2002-04); 14 seizoenen zonder voorzitter (2008-09, 2014-15 t/m nu).
   - **Almere City – VVV 11-12-2026, doelpuntminuten (beslissing Dave):** de wachtrij-invoer (w0012) nam de minuten van het
     clubverslag: Druijf 40', De Nijs 81', Jacobs 88'. Transfermarkt, ESPN en Wikipedia geven 38', 80', 87'; voetbal.com 38',
     80', 88'. Volgens de regel van 15-12-2026 (twee bronnen tegen → die volgen) wordt het 38', 80', 87', maar beheerinvoer wint
@@ -285,6 +336,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **C – tijdlijn en stadions:** `build_stats.py` maakt van `geopend`/`gesloten` van elk stadion in `stadions.json` een
+  tijdlijnmoment ("Eerste wedstrijd in …"), ook bij stadions van tegenstanders. Daarom staan die datums bij tegenstanders nu in
+  de `notitie`. Voorstel: alleen VVV-stadions (`thuisstadions["VVV-Venlo"]`) of stadions met een VVV-duel op die datum in de
+  tijdlijn; dan kunnen de velden terug.
+- **E – VI-posters:** "Alex Nkume" = `alexander-emenike`, "Joop Hendriks" (1970-71) = `joop-hendricks`; kan gekoppeld worden.
+  De andere namen op de posters hebben geen officieel duel en blijven in het bijschrift. Foto `b1631` hoort bij 1956-01-29 (klopt).
 - ✅ (site/claude, 16-12-2026) **D en ontwerp – levensloop tonen:** `levensloop` bij een persoon (zie DATAMODEL, *Spelers/Clubmens*) als tijdlijn op de profielpagina;
   toon `een_bron` ("één bron") en `bronnen` per gebeurtenis, en `notitie` als die er is. `d` kan een jaar, periode of "± 1934" zijn.
 - **D – afgebroken duel type `X`:** VVV – SC Enschede van 18-11-1956 (`c: "X"`, 1-3 bij staking, 15.000 toeschouwers)
@@ -1205,22 +1262,11 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   bestaan moet elke nieuwe afgeleide waarde twee keer worden aangesloten.
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **A – verlenging vastleggen** (`verlenging: 30` in de brondata) bij 10 bekerduels met een doelpunt of kaart na de 90e minuut: 1977-11-20
-  FC Wageningen, 1980-09-07 Heracles, 1988-04-26 Roda JC, 1988-11-19 FC Groningen, 1989-12-09 FC Den Bosch, 1992-01-05 Rheden,
-  1992-02-26 Sparta, 1993-11-10 NAC, 2012-09-25 Go Ahead Eagles, 2019-10-30 RKSV Groene Ster. `check.py` waarschuwt (18 minuten) tot het
-  veld er staat.
-- **A – stadions betaald voetbal** (`pipeline/stadions.json`): `thuisstadions` per tegenstander (stadion-ID + periode) voor 1401
-  officiële profduels zonder stadion; `wedstrijden` met afwijkende speelplaatsen (1954-55, bekerfinales, neutrale terreinen); exacte
-  datums van de naamswissels van De Koel (nu alleen 2005, 2019, 2025).
+- **A – stadions betaald voetbal:** nog 130 officiële profduels zonder stadion (was 1401); zie A *Openstaand*.
 - **A – geboortedatums** van 10 profspelers (`stats.json` → `records.zonder_geboortedatum`); zonder datum tellen ze niet mee in de
   leeftijdsrecords.
-- **A – vreemde wisselcodes** in `lu[5]`: `Iu2` (2015-04-10), `U*1` (2022-02-04), `I/U` (1969-11-16), `I46, U` (1954-10-10); op 1994-06-02
-  lijken `I21` en `U21` verwisseld. Verder hebben 36 eerste doelpunten geen minuut en staan 16 debuten op `zeker: false` door 8
-  officiële duels zonder opstelling.
-- **A – kaartminuut ontbreekt in `cd`**: Sandro Calabro (FC Twente, 15-12-2007), Roel en Simon Janssen (MVV Maastricht, 13-10-2024);
-  daardoor houden zij een `*` bij de speelminuten.
-- **A en B – tijdlijn:** losse gebeurtenissen in `pipeline/tijdlijn.json`, altijd met bron. Voorzitters komen er nog niet automatisch in:
-  in `club.txt` overlappen de periodes (bijv. Jeu Sprengers 1977-1990 naast Jan Gerits, Jan Hovers en Jan Vlaminckx). Graag nakijken.
+- **A – eerste doelpunten en debuten:** 32 eerste doelpunten zonder minuut (vooral 1954–1965) en 16 debuten op `zeker: false` door 6 officiële duels zonder opstelling; zie A *Openstaand*.
+- **B – tijdlijn, voorzitters:** A heeft de periodes van Gerits, Hovers, Sprengers en Vlaminckx rechtgezet (zie A *Af*). Nog open: Van Daalen en Tjen Tjauw Min (1955-56, 1956-57, 1958-59) en de amateurtijd.
 - **B – stadions amateurtijd:** vanaf wanneer VVV op De Kraal speelde en waar daarvoor (`thuisstadions` → `VVV-Venlo`), en de
   thuisvelden van tegenstanders vóór 1954 (202 officiële amateurduels zonder stadion).
 - **B – spelers in beide tijdperken:** pas 10 spelers staan in beide tijdperken, omdat veel amateuropstellingen ontbreken (vooral 1946-47
@@ -1529,19 +1575,11 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **D – posities tonen:** bij een teamfoto in `site/claude/` de gekoppelde personen per rij tonen (uit `koppelingen[].positie`),
   met een link naar de persoon; nu gevuld bij 11 teamfoto's (14 na het Delpher-pakket, 23 na het scanpakket). Toon ook
   `fotograaf` naast de `bron` ("Foto: Charles Ruys jr. / Voetbal International").
-- **A – datum Roda Sport – VVV:** het Limburgsch Dagblad van **26-1-1956** (twee edities) meldt al "Rodasport zette tegen VVV
-  bliksemopmars voort (2-1)"; in de data staat het duel op 29-1-1956. Datum nakijken (de foto `b1631` hangt aan `1956-01-29`).
-- **A – personen zonder ID op de VI-posters** (15-12-2026): Leslie Gilkes, Pieter Berkers en Wil van den Beek (1985-86), Hugo
-  Lenskens (1989-90) en Alex Nkume (2010-11). Speelden ze een officieel duel, dan horen ze in
-  `data.json`; anders blijven ze alleen in het bijschrift. Clubmensen zonder ID: masseur Ton van Veggel (op 7 posters,
-  1977-1990), leider Ger Janssen (1985-86), grensrechter Mon Heger (Ajax – VVV 1954). Uit de tweede pdf: Joop Hendriks
-  (elftal 1970-71). (Jozef Theuws staat er wel in als `jozef-theuws`; gekoppeld.)
 - **A/B – personen zonder ID op teamfoto's:** `b0567` (VVV – Limburgia, 2-10-1949) noemt Bèr Schreurs, Jan Sampers, Leon Deckers,
   Bart Carlier, Sjraar Brinkman, Jan Holthuysen en Boy Joosten; `b0066`/`b0067` (1970-72) noemen A. Burhenne, S. Jacobs en een
   J. Simons (Jos of Jan?). Zodra ze een persoons-ID hebben, koppelt `koppel_teamfoto.py --alle --schrijf` ze.
 - **C/D – `test_claude.js`:** in deze stand 259/260; "trainer: periodes, meest gebruikt, debutanten" faalt, ook zonder de
   wijzigingen van E (commit `c573ef1`).
-- **A:** Petteri Korkala (geb. 19-12-1966) staat op de oude historiesite maar nog niet in `data.json`; controleren of hij erbij moet.
 - **Ontwerp (ChatGPT), `site/index.html`:** de clubbadge haalt één logo per club uit `media.json` →
   `clubs[club].logo` en kent geen periodes. Oude logo's (ADO Den Haag, MVV Maastricht, Ajax) verschijnen daar
   dus niet. Voorstel: bij een wedstrijd of seizoen het logo uit `stats.json` → `logo_per_seizoen[seizoen][club]`
