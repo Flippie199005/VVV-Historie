@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 3122,
+ "_hoogste_id_ooit": 3123,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -90433,6 +90433,37 @@
     {
      "type": "seizoen",
      "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3123",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=RSRP6kNHemA",
+   "datum": "1987-10-31",
+   "bijschrift": "Wedstrijdbeelden (4 min. 11) van Fortuna Sittard – VVV-Venlo (1-1), competitie, 31 oktober 1987, met de omhaal van John Lammers. De videotitel noemt seizoen 1986-1987, maar alleen in dit duel scoorde Lammers bij een 1-1 in Sittard.",
+   "bron": "YouTube, kanaal venlonaren1903 (geüpload 2 november 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 251
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-10-31"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    },
+    {
+     "type": "persoon",
+     "id": "john-lammers"
     }
    ]
   }
