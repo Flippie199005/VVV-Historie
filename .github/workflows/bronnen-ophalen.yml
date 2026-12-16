@@ -39,7 +39,7 @@ jobs:
     env:
       BRON: ${{ github.event.inputs.bron || 'wikipedia' }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Ophalen
         run: |
           if [ "$BRON" = "rsssf" ]; then

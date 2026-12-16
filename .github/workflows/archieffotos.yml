@@ -3,21 +3,17 @@ name: Archieffoto's ophalen
 # Haalt vrije VVV-foto's uit een archief, zet ze op R2 en beschrijft/koppelt ze in
 # pipeline/beelden/catalogus.json. Vervangt de losse workflows voor het Gemeentearchief Venlo en het
 # Nationaal Archief (samengevoegd 12-12-2026). Scripts: pipeline/gav_fotos.py, pipeline/na_fotos.py.
-# historie-vvv-venlo (14-12-2026): portretten van de oude historiesite (clubarchief), pipeline/historie_portretten.py.
+# De oude historiesite is niet meer als bron aanwezig (16-12-2026): alles is al opgehaald, er komt niets bij.
 on:
   workflow_dispatch:
     inputs:
       archief:
         description: "Welk archief"
         type: choice
-        options: [gemeentearchief-venlo, nationaal-archief, historie-vvv-venlo]
+        options: [gemeentearchief-venlo, nationaal-archief]
         default: gemeentearchief-venlo
       droog:
         description: "Alleen tonen, niets opslaan (1 = ja)"
-        required: false
-        default: "0"
-      max:
-        description: "Alleen historie-vvv-venlo: hoogstens zoveel nieuwe beelden ophalen (leeg of 0 = alles); handig voor een korte proefrun"
         required: false
         default: "0"
 
@@ -40,11 +36,9 @@ jobs:
       R2_BUCKET_WEB: ${{ vars.R2_BUCKET_WEB || 'vvv-historie-beelden' }}
       GAV_DROOG: ${{ github.event.inputs.droog }}
       NA_DROOG: ${{ github.event.inputs.droog }}
-      HS_DROOG: ${{ github.event.inputs.droog }}
-      HS_MAX: ${{ github.event.inputs.max }}
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -59,7 +53,6 @@ jobs:
           pip install -q boto3 pillow pillow-heif
           case "${{ github.event.inputs.archief }}" in
             nationaal-archief)  python3 pipeline/na_fotos.py ;;
-            historie-vvv-venlo) python3 pipeline/historie_portretten.py ;;
             *)                  python3 pipeline/gav_fotos.py ;;
           esac
       - name: Opslaan en publiceren
@@ -71,5 +64,4 @@ jobs:
         run: |
           (cd pipeline && python3 build_beelden.py)
           bash scripts/opslaan.sh "${{ github.event.inputs.archief }}: ${{ steps.run.outputs.nieuw }} foto's toegevoegd en gekoppeld" publiceren \
-            pipeline/beelden/catalogus.json site/beelden.json site/media.json \
-            $( [ -f pipeline/beelden/historie_portretten.json ] && echo pipeline/beelden/historie_portretten.json )
+            pipeline/beelden/catalogus.json site/beelden.json site/media.json

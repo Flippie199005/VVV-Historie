@@ -1168,8 +1168,7 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   `players` en `staff` (op datum gesorteerd, `een_bron` automatisch bij minder dan twee bronnen; onbekende ID of ontbrekende bron stopt de bouw).
   Eerste persoon: `jo-van-daalen` (21 gebeurtenissen). DATAMODEL bijgewerkt.
 - **Verbeterpunten (16-12-2026, akkoord Dave):** tests in `pages.yml` (`scripts/tests.sh`; faalt een test dan geen publicatie); Wikipedia-aanvulling tot 3 keer
-  per duel zolang toeschouwers of scheidsrechter ontbreken; verlengingsregel op één plek (`pipeline/speelduur.py`); invoer `max` bij `archieffotos.yml`
-  (alleen historiesite); `checkout@v6` en `setup-python@v6` (Node 24). Nog op de oude versie: `configure-pages@v5`, `upload-pages-artifact@v3`, `deploy-pages@v4`.
+  per duel zolang toeschouwers of scheidsrechter ontbreken; verlengingsregel op één plek (`pipeline/speelduur.py`); `checkout@v7` en `setup-python@v7`. Nog op de oude versie: `configure-pages@v5`, `upload-pages-artifact@v3`, `deploy-pages@v4`.
 - **Amateurduels via de wachtrij (16-12-2026, besluit Dave):** `amateur_wedstrijd` / `nieuwe_amateur_wedstrijd` → `beheer_data.json` → `amateur`, over het bronbestand
   gelegd door `beheer_laag.amateur_overlay` (DATAMODEL, *Beheerlaag*). Scherm van F nog om te zetten (zie *Klaar voor andere chat*).
 - **Opruiming (14-12-2026):** losse analyse- en oude testscripts uit `pipeline/` weg, `base_v1.xlsx` niet meer in git.
@@ -1433,15 +1432,8 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   Erkens; uiterst rechts (stond als Erkens) is keeper Jacky Cordang (geen Jac Cordang: die speelde alleen in
   1963-64). Koppeling `jacky-cordang` toegevoegd; het Gemeentearchief noemt "J. Cordang" ook op de Esso-foto van
   dit elftal (172866).
-- **Portretten van de oude historiesite** (14-12-2026, verzoek Dave): `pipeline/historie_portretten.py`,
-  workflow "Archieffoto's ophalen" → archief `historie-vvv-venlo`. Leest alle spelers (A–Z) en clubmensen,
-  haalt per persoon het grote portret (anders de thumbnail), zet het op R2 en koppelt het aan een persoon:
-  clubmens via `u`, verder op geboortedatum + naam, of op unieke volledige naam. Niet te koppelen = toch
-  opgeslagen met `te_beschrijven` en vermeld onder "Nog koppelen" in de samenvatting van de run; koppelen via
-  `pipeline/beelden/historie_portretten_koppel.tsv` en de workflow opnieuw draaien. Voortgang in
-  `beelden/historie_portretten.json`; een tweede run doet niets dubbel. Bron/toestemming `VVV-Venlo`. Getest
-  met een nagebootste site; de echte run (eerst met droog = 1) moet nog. Personen die op de historiesite staan
-  maar niet in `data.json` (bijv. Petteri Korkala) verschijnen in "Nog koppelen": zie *Klaar voor andere chat*.
+- **Portretten van de oude historiesite** (14-12-2026, verzoek Dave): opgehaald en gekoppeld; op 16-12-2026 is de bron uit de
+  automatisering gehaald (script, voortgangsbestand en workflow-optie weg; Dave: er komt niets meer bij).
 - 1414 beelden in `pipeline/beelden/catalogus.json`, waarvan 410 video's. Geen records meer met
   `te_beschrijven`.
 - Beeldbank op Cloudflare R2 met een inbox, logo's per periode (`clublogos.json`) en de inventaris
@@ -1556,8 +1548,7 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   J. Simons (Jos of Jan?). Zodra ze een persoons-ID hebben, koppelt `koppel_teamfoto.py --alle --schrijf` ze.
 - **C/D – `test_claude.js`:** in deze stand 259/260; "trainer: periodes, meest gebruikt, debutanten" faalt, ook zonder de
   wijzigingen van E (commit `c573ef1`).
-- **A:** de lijst "Nog koppelen" van de portrettenrun laat zien welke spelers van de historiesite nog niet in
-  `data.json` staan (eerste voorbeeld: Petteri Korkala, geb. 19-12-1966).
+- **A:** Petteri Korkala (geb. 19-12-1966) staat op de oude historiesite maar nog niet in `data.json`; controleren of hij erbij moet.
 - **Ontwerp (ChatGPT), `site/index.html`:** de clubbadge haalt één logo per club uit `media.json` →
   `clubs[club].logo` en kent geen periodes. Oude logo's (ADO Den Haag, MVV Maastricht, Ajax) verschijnen daar
   dus niet. Voorstel: bij een wedstrijd of seizoen het logo uit `stats.json` → `logo_per_seizoen[seizoen][club]`

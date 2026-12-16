@@ -27,8 +27,8 @@ jobs:
       R2_BUCKET_ORIGINELEN: ${{ vars.R2_BUCKET_ORIGINELEN || 'vvv-historie-orginelen' }}
       R2_BUCKET_WEB: ${{ vars.R2_BUCKET_WEB || 'vvv-historie-beelden' }}
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip

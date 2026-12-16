@@ -40,7 +40,7 @@ jobs:
     outputs:
       ja: ${{ steps.nodig.outputs.ja }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           sparse-checkout: |
             site/data.json
@@ -64,8 +64,8 @@ jobs:
     if: needs.poort.outputs.ja == '1'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Wikipedia (lopend seizoen) ophalen
@@ -91,8 +91,8 @@ jobs:
     if: github.event.schedule == '7 5,8,11 * * *' || (github.event_name == 'workflow_dispatch' && github.event.inputs.datum == '')
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Aanvangstijden van de komende duels ophalen (ESPN)
