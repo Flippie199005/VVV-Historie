@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 3123,
+ "_hoogste_id_ooit": 3185,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -90464,6 +90464,1680 @@
     {
      "type": "persoon",
      "id": "john-lammers"
+    }
+   ]
+  },
+  {
+   "id": "b3124",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=8tYntJkwRJs",
+   "datum": "1987-02-15",
+   "bijschrift": "Uitgebreide wedstrijdbeelden (58 min. 46) van VVV-Venlo – Ajax (3-0), competitie, 15 februari 1987. De videotitel noemt 1986; het gaat om de 3-0 in de sneeuw.",
+   "bron": "YouTube, kanaal Hay Cuijpers (geüpload 23 juli 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 3526
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-02-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3125",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=OpLDcobOb-k",
+   "datum": "1979-04-01",
+   "bijschrift": "Wedstrijdbeelden (1 min. 56) van VVV-Venlo – Ajax (1-3), competitie, 1 april 1979.",
+   "bron": "YouTube, kanaal alessiafromcetona (geüpload 7 juni 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 116
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1979-04-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "1978-1979"
+    }
+   ]
+  },
+  {
+   "id": "b3126",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=IWkEz1ch0sM",
+   "datum": "1987-09-20",
+   "bijschrift": "Wedstrijdbeelden (11 min. 42) van VVV-Venlo – PSV (0-1), competitie, 20 september 1987.",
+   "bron": "YouTube, kanaal PSV in Beeld (geüpload 4 mei 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 702
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-09-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3127",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=G_IMF8CHu2I",
+   "datum": "1977-09-03",
+   "bijschrift": "Wedstrijdbeelden (1 min. 49) van NEC – VVV-Venlo (1-0), competitie, 3 september 1977.",
+   "bron": "YouTube, kanaal alessiafromcetona (geüpload 23 november 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 109
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-09-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ]
+  },
+  {
+   "id": "b3128",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=0kuYzfARyX0",
+   "datum": "1990-01-20",
+   "bijschrift": "Wedstrijdbeelden (5 min. 53) van FC Dordrecht – VVV-Venlo (1-2), competitie, 20 januari 1990.",
+   "bron": "YouTube, kanaal Woodsport (geüpload 13 februari 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 353
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1990-01-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "1989-1990"
+    }
+   ]
+  },
+  {
+   "id": "b3129",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=0mCFZujMvcE",
+   "datum": "1988-12-09",
+   "bijschrift": "Wedstrijdbeelden (8 min. 00) van PEC Zwolle – VVV-Venlo (2-2), competitie, 9 december 1988.",
+   "bron": "YouTube, kanaal Rob Zegeling (geüpload 16 januari 2016)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 480
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-12-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "1988-1989"
+    }
+   ]
+  },
+  {
+   "id": "b3130",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=XiEurXTcL48",
+   "datum": "1988-08-20",
+   "bijschrift": "Wedstrijdbeelden (10 min. 00) van VVV-Venlo – Roda JC Kerkrade (2-2), competitie, 20 augustus 1988.",
+   "bron": "YouTube, kanaal rodatvnl (geüpload 29 september 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 600
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-08-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "1988-1989"
+    }
+   ]
+  },
+  {
+   "id": "b3131",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=t0PpFuxa2gQ",
+   "datum": "1986-10-04",
+   "bijschrift": "Wedstrijdbeelden (8 min. 48) van VVV-Venlo – Roda JC Kerkrade (0-4), competitie, 4 oktober 1986.",
+   "bron": "YouTube, kanaal rodatvnl (geüpload 29 september 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 528
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1986-10-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3132",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=J4ezvomQv4A",
+   "datum": "1985-04-13",
+   "bijschrift": "Wedstrijdbeelden (3 min. 58) van VVV-Venlo – RKC Waalwijk (4-1), competitie, 13 april 1985.",
+   "bron": "YouTube, kanaal Theo van Rensen (geüpload 25 januari 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 238
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1985-04-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1984-1985"
+    }
+   ]
+  },
+  {
+   "id": "b3133",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Ego5S_DZOAg",
+   "datum": "1986-04-12",
+   "bijschrift": "Wedstrijdbeelden (7 min. 53) van VVV-Venlo – PSV (0-3), competitie, 12 april 1986.",
+   "bron": "YouTube, kanaal PSV in Beeld (geüpload 11 april 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 473
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1986-04-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3134",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=pMdWwk9hnac",
+   "datum": "1985-10-26",
+   "bijschrift": "Wedstrijdbeelden (11 min. 13) van PSV – VVV-Venlo (3-0), competitie, 26 oktober 1985.",
+   "bron": "YouTube, kanaal PSV in Beeld (geüpload 11 april 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 673
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1985-10-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3135",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=hzy-9AetB1k",
+   "datum": "1986-09-24",
+   "bijschrift": "Wedstrijdbeelden (9 min. 25) van PSV – VVV-Venlo (3-0), competitie, 24 september 1986.",
+   "bron": "YouTube, kanaal PSV in Beeld (geüpload 11 april 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 565
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1986-09-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3136",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=BqTTRezszhw",
+   "datum": "1987-09-05",
+   "bijschrift": "Wedstrijdbeelden (8 min. 28) van VVV-Venlo – Sparta Rotterdam (2-1), competitie, 5 september 1987.",
+   "bron": "YouTube, kanaal inthewinningmood (geüpload 2 september 2016)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 508
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-09-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3137",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=xKDW30zGOIA",
+   "datum": "1987-03-28",
+   "bijschrift": "Wedstrijdbeelden (5 min. 04) van VVV-Venlo – Sparta Rotterdam (1-1), competitie, 28 maart 1987.",
+   "bron": "YouTube, kanaal inthewinningmood (geüpload 1 september 2016)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 304
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-03-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3138",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=og5eGyzwK5A",
+   "datum": "1987-06-21",
+   "bijschrift": "Wedstrijdbeelden (11 min. 57) van VVV-Venlo – Roda JC Kerkrade (1-3), nacompetitie, 21 juni 1987.",
+   "bron": "YouTube, kanaal Incognitum (geüpload 22 november 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 717
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-06-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3139",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ccvD3-JlljI",
+   "datum": "1987-06-24",
+   "bijschrift": "Wedstrijdbeelden (7 min. 27) van FC Utrecht – VVV-Venlo (3-0), nacompetitie, 24 juni 1987.",
+   "bron": "YouTube, kanaal galgenwaard1 (geüpload 22 augustus 2014)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 447
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-06-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3140",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=0-RAhtdkSyE",
+   "datum": "1987-12-18",
+   "bijschrift": "Wedstrijdbeelden (9 min. 28) van VVV-Venlo – PEC Zwolle (5-0), competitie, 18 december 1987.",
+   "bron": "YouTube, kanaal Rob Zegeling (geüpload 18 januari 2016)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 568
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-12-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3141",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=FJXtAmMTrUs",
+   "datum": "1988-03-05",
+   "bijschrift": "Wedstrijdbeelden (7 min. 45) van PSV – VVV-Venlo (5-0), competitie, 5 maart 1988.",
+   "bron": "YouTube, kanaal PSV in Beeld (geüpload 21 mei 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 465
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-03-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3142",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=tcMv-D6NXc8",
+   "datum": "1988-08-31",
+   "bijschrift": "Wedstrijdbeelden (8 min. 09) van VVV-Venlo – PSV (0-2), competitie, 31 augustus 1988.",
+   "bron": "YouTube, kanaal PSV in Beeld (geüpload 21 mei 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 489
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-08-31"
+    },
+    {
+     "type": "seizoen",
+     "id": "1988-1989"
+    }
+   ]
+  },
+  {
+   "id": "b3143",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=s9nXatFRCes",
+   "datum": "1989-02-18",
+   "bijschrift": "Wedstrijdbeelden (10 min. 10) van PSV – VVV-Venlo (5-2), competitie, 18 februari 1989.",
+   "bron": "YouTube, kanaal PSV in Beeld (geüpload 29 mei 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 610
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1989-02-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "1988-1989"
+    }
+   ]
+  },
+  {
+   "id": "b3144",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=bhiL92GUY8o",
+   "datum": "1990-03-10",
+   "bijschrift": "Wedstrijdbeelden (7 min. 19) van VVV-Venlo – NAC Breda (1-2), competitie, 10 maart 1990.",
+   "bron": "YouTube, kanaal Fanzine De Rat (geüpload 27 februari 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 439
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1990-03-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1989-1990"
+    }
+   ]
+  },
+  {
+   "id": "b3145",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=3X2urgLsxO0",
+   "datum": "1991-08-17",
+   "bijschrift": "Wedstrijdbeelden (10 min. 45) van VVV-Venlo – Roda JC Kerkrade (1-3), competitie, 17 augustus 1991.",
+   "bron": "YouTube, kanaal rodatvnl (geüpload 2 oktober 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 645
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-08-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "1991-1992"
+    }
+   ]
+  },
+  {
+   "id": "b3146",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=vv0J-xT0Pes",
+   "datum": "1992-02-26",
+   "bijschrift": "Wedstrijdbeelden (11 min. 34) van VVV-Venlo – Sparta Rotterdam (2-2), KNVB-beker, 26 februari 1992.",
+   "bron": "YouTube, kanaal inthewinningmood (geüpload 16 september 2016)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 694
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-02-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "1991-1992"
+    }
+   ]
+  },
+  {
+   "id": "b3147",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=DlV_4PrgM98",
+   "datum": "1992-04-04",
+   "bijschrift": "Samenvatting (4 min. 31) van VVV-Venlo – Fortuna Sittard (1-4), competitie, 4 april 1992.",
+   "bron": "YouTube, kanaal Fortuna Sittard • Eredivisie Archief (geüpload 31 augustus 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 271
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-04-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "1991-1992"
+    }
+   ]
+  },
+  {
+   "id": "b3148",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=kdvGodRQgOo",
+   "datum": "1997-06-11",
+   "bijschrift": "Wedstrijdbeelden (1 min. 11) van VVV-Venlo – NEC (2-3), nacompetitie, 11 juni 1997.",
+   "bron": "YouTube, kanaal DTHblog (geüpload 22 december 2011)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 71
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1997-06-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "1996-1997"
+    }
+   ]
+  },
+  {
+   "id": "b3149",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=vqP451qPVZ4",
+   "datum": "1998-04-25",
+   "bijschrift": "Wedstrijdbeelden (5 min. 14) van VVV-Venlo – SC Cambuur (2-1), competitie, 25 april 1998.",
+   "bron": "YouTube, kanaal Ruppert Cambuur (geüpload 24 juni 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 314
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1998-04-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "1997-1998"
+    }
+   ]
+  },
+  {
+   "id": "b3150",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=pRVhHyoHnlo",
+   "datum": "1983-03-05",
+   "bijschrift": "Wedstrijdbeelden (7 min. 18) van SC Cambuur – VVV-Venlo (0-2), competitie, 5 maart 1983.",
+   "bron": "YouTube, kanaal MediaArchiefCambuur (geüpload 10 september 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 438
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1983-03-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1982-1983"
+    }
+   ]
+  },
+  {
+   "id": "b3151",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=E05PGopKxdI",
+   "datum": "1997-11-29",
+   "bijschrift": "Wedstrijdbeelden (9 min. 39) van SC Cambuur – VVV-Venlo (2-1), competitie, 29 november 1997.",
+   "bron": "YouTube, kanaal MediaArchiefCambuur (geüpload 19 december 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 579
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1997-11-29"
+    },
+    {
+     "type": "seizoen",
+     "id": "1997-1998"
+    }
+   ]
+  },
+  {
+   "id": "b3152",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=j8Q6veLX7QU",
+   "datum": "1994-10-01",
+   "bijschrift": "Wedstrijdbeelden (1 min. 31) van VVV-Venlo – SC Cambuur (3-0), competitie, 1 oktober 1994.",
+   "bron": "YouTube, kanaal MediaArchiefCambuur (geüpload 13 december 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 91
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1994-10-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "1994-1995"
+    }
+   ]
+  },
+  {
+   "id": "b3153",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Q-mtWRdB5kk",
+   "datum": "1996-12-21",
+   "bijschrift": "Wedstrijdbeelden (1 min. 27) van VVV-Venlo – SC Cambuur (0-3), competitie, 21 december 1996.",
+   "bron": "YouTube, kanaal MediaArchiefCambuur (geüpload 16 december 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 87
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1996-12-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "1996-1997"
+    }
+   ]
+  },
+  {
+   "id": "b3154",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=fNwAwhTsCj4",
+   "datum": "1997-06-07",
+   "bijschrift": "Wedstrijdbeelden (8 min. 27) van SC Cambuur – VVV-Venlo (3-2), nacompetitie, 7 juni 1997.",
+   "bron": "YouTube, kanaal MediaArchiefCambuur (geüpload 16 december 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 507
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1997-06-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "1996-1997"
+    }
+   ]
+  },
+  {
+   "id": "b3155",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=7XXIByIWV3c",
+   "datum": "1995-10-14",
+   "bijschrift": "Wedstrijdbeelden (1 min. 35) van SC Cambuur – VVV-Venlo (1-1), competitie, 14 oktober 1995.",
+   "bron": "YouTube, kanaal MediaArchiefCambuur (geüpload 14 december 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 95
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1995-10-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "1995-1996"
+    }
+   ]
+  },
+  {
+   "id": "b3156",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ALQVvV_8wns",
+   "datum": "2005-08-26",
+   "bijschrift": "Wedstrijdbeelden (9 min. 54) van VVV-Venlo – SC Cambuur (1-1), competitie, 26 augustus 2005.",
+   "bron": "YouTube, kanaal cambuurvideoarchief (geüpload 5 mei 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 594
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2005-08-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2005-2006"
+    }
+   ]
+  },
+  {
+   "id": "b3157",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=MsZBt4SoLbs",
+   "datum": "1995-10-21",
+   "bijschrift": "Wedstrijdbeelden (1 min. 10) van VVV-Venlo – AZ (1-3), competitie, 21 oktober 1995.",
+   "bron": "YouTube, kanaal AZ Video Archief (geüpload 21 oktober 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 70
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1995-10-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "1995-1996"
+    }
+   ]
+  },
+  {
+   "id": "b3158",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=8gQ2iDxFfGE",
+   "datum": "1994-05-08",
+   "bijschrift": "Wedstrijdbeelden (8 min. 55) van VVV-Venlo – RKC Waalwijk (0-2), competitie, 8 mei 1994.",
+   "bron": "YouTube, kanaal Sander Kraneveld (geüpload 3 oktober 2016)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 535
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1994-05-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "1993-1994"
+    }
+   ]
+  },
+  {
+   "id": "b3159",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=4gxm5rGc_gk",
+   "datum": "1962-02-04",
+   "bijschrift": "Samenvatting (3 min. 18) van De Volewijckers – VVV-Venlo (1-0), competitie, 4 februari 1962.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 31 augustus 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 198
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1962-02-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ]
+  },
+  {
+   "id": "b3160",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=n7AO-I2fDVY",
+   "datum": "1993-10-16",
+   "bijschrift": "Samenvatting (5 min. 23) van VVV-Venlo – MVV Maastricht (1-7), competitie, 16 oktober 1993.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 1 juli 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 323
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-10-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "1993-1994"
+    }
+   ]
+  },
+  {
+   "id": "b3161",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=tZO9vCFypOE",
+   "datum": "2007-12-30",
+   "bijschrift": "Volledige wedstrijd (1 uur 45 min.) van VVV-Venlo – Ajax (2-2), competitie, 30 december 2007.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 7 juni 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 6354
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "volledige wedstrijd",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-12-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b3162",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=2_4VQjWZt0o",
+   "datum": "2011-12-02",
+   "bijschrift": "Volledige wedstrijd (1 uur 39 min.) van Heracles Almelo – VVV-Venlo (7-0), competitie, 2 december 2011.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 29 maart 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 5957
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "volledige wedstrijd",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-12-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3163",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=btoriPHEDbc",
+   "datum": "2020-10-24",
+   "bijschrift": "Volledige wedstrijd (1 uur 36 min.) van VVV-Venlo – Ajax (0-13), competitie, 24 oktober 2020.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 12 juni 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 5771
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "volledige wedstrijd",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-10-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b3164",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Kh4Rb1J6anQ",
+   "datum": "2011-09-11",
+   "bijschrift": "Volledige wedstrijd (1 uur 40 min.) van VVV-Venlo – PSV (3-3), competitie, 11 september 2011.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 16 mei 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 6044
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "volledige wedstrijd",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-09-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3165",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=0mvFCCTm46Y",
+   "datum": "2012-09-30",
+   "bijschrift": "Volledige wedstrijd (1 uur 34 min.) van VVV-Venlo – PSV (0-6), competitie, 30 september 2012.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 26 januari 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 5659
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "volledige wedstrijd",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-09-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ]
+  },
+  {
+   "id": "b3166",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=WF7MGUpQiE0",
+   "datum": "2009-08-02",
+   "bijschrift": "Volledige wedstrijd (1 uur 44 min.) van PSV – VVV-Venlo (3-3), competitie, 2 augustus 2009.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 13 september 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 6255
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "volledige wedstrijd",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3167",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=A65wvGclvl0",
+   "datum": "2012-04-15",
+   "bijschrift": "Volledige wedstrijd (1 uur 41 min.) van FC Utrecht – VVV-Venlo (4-2), competitie, 15 april 2012.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 25 april 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 6083
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "volledige wedstrijd",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-04-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3168",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=y7ZmCgdV1hU",
+   "datum": "2021-01-27",
+   "bijschrift": "Doelpunt (1 min. 05) uit VVV-Venlo – Vitesse (4-1), competitie, 27 januari 2021.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 24 juli 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 65
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-01-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b3169",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Bz5cq0-lYAg",
+   "datum": "2011-09-11",
+   "bijschrift": "Doelpunt (1 min. 10) uit VVV-Venlo – PSV (3-3), competitie, 11 september 2011.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 1 april 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 70
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-09-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
+    }
+   ]
+  },
+  {
+   "id": "b3170",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=5ruSo8ECMnI",
+   "datum": "2011-04-16",
+   "bijschrift": "Doelpunt (1 min. 51) uit Roda JC Kerkrade – VVV-Venlo (5-2), competitie, 16 april 2011.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 31 juli 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 111
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-04-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3171",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Y7E0AAG-35E",
+   "datum": "2009-08-16",
+   "bijschrift": "Doelpunt (1 min. 28) uit FC Utrecht – VVV-Venlo (2-2), competitie, 16 augustus 2009.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 10 april 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 88
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3172",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6M4SZQY_j5Q",
+   "datum": "2017-08-19",
+   "bijschrift": "Doelpunt (0 min. 50) uit FC Twente – VVV-Venlo (1-2), competitie, 19 augustus 2017.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 24 juli 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 50
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2017-08-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b3173",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=g8gmRGQaLDE",
+   "datum": "2019-10-26",
+   "bijschrift": "Doelpunt (1 min. 09) uit Fortuna Sittard – VVV-Venlo (4-1), competitie, 26 oktober 2019.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 8 januari 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 69
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-10-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b3174",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=xhtS7-ogy0c",
+   "datum": "2021-03-06",
+   "bijschrift": "Doelpunt (0 min. 56) uit Feyenoord – VVV-Venlo (6-0), competitie, 6 maart 2021.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 10 juli 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 56
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-03-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b3175",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=hfwy7Wa6xJg",
+   "datum": "2007-12-30",
+   "bijschrift": "Doelpunt (1 min. 24) uit VVV-Venlo – Ajax (2-2), competitie, 30 december 2007.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 26 augustus 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 84
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2007-12-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2007-2008"
+    }
+   ]
+  },
+  {
+   "id": "b3176",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=3Vx4HPay5Ws",
+   "datum": "2020-11-28",
+   "bijschrift": "Doelpunt (1 min. 30) uit VVV-Venlo – PEC Zwolle (2-2), competitie, 28 november 2020.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 10 april 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 90
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-11-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b3177",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=AQ67aBR42GQ",
+   "datum": "2019-04-07",
+   "bijschrift": "Doelpunt (1 min. 10) uit VVV-Venlo – Feyenoord (0-3), competitie, 7 april 2019.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 30 november 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 70
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-04-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b3178",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=yGHsMIt0mTs",
+   "datum": "2021-03-06",
+   "bijschrift": "Doelpunt (1 min. 02) uit Feyenoord – VVV-Venlo (6-0), competitie, 6 maart 2021.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 6 december 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 62
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2021-03-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b3179",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=lAryCeb4ALo",
+   "datum": "2019-04-03",
+   "bijschrift": "Doelpunt (0 min. 57) uit VVV-Venlo – FC Utrecht (2-6), competitie, 3 april 2019.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 27 november 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 57
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-04-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b3180",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=TFQjIW6F9Zg",
+   "datum": "2019-01-19",
+   "bijschrift": "Doelpunt (0 min. 52) uit ADO Den Haag – VVV-Venlo (2-4), competitie, 19 januari 2019.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 23 december 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 52
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-01-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b3181",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ChxQNnEPSG0",
+   "datum": "2018-08-26",
+   "bijschrift": "Doelpunt (1 min. 13) uit FC Utrecht – VVV-Venlo (1-1), competitie, 26 augustus 2018.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 4 september 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 73
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2018-08-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b3182",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6hlkSWzlDK8",
+   "datum": "2019-02-02",
+   "bijschrift": "Doelpunt (0 min. 53) uit Ajax – VVV-Venlo (6-0), competitie, 2 februari 2019.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 15 juni 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 53
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-02-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b3183",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=7L1t6fgt4uU",
+   "datum": "2020-11-07",
+   "bijschrift": "Doelpunt (0 min. 51) uit VVV-Venlo – Heracles Almelo (3-2), competitie, 7 november 2020.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 8 maart 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 51
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-11-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b3184",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ePnTofhQYwI",
+   "datum": "2010-02-27",
+   "bijschrift": "Doelpunt (2 min. 11) uit Willem II – VVV-Venlo (2-1), competitie, 27 februari 2010.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 24 april 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 131
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2010-02-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3185",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=RE_ADzzJlLA",
+   "datum": "2020-10-03",
+   "bijschrift": "Doelpunt (0 min. 50) uit VVV-Venlo – ADO Den Haag (1-2), competitie, 3 oktober 2020. De videotitel noemt 04-10-2020.",
+   "bron": "YouTube, kanaal VriendenLoterij Eredivisie Archief (geüpload 16 november 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 50
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2020-10-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
     }
    ]
   }
