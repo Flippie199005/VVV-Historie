@@ -1740,6 +1740,23 @@ if os.path.exists('personen_extra.json'):
         for _m in _d['matches']:
             if _m.get('raw'): _m['raw'] = _pat.sub(lambda x: _oud[x.group(1)], _m['raw'])
     print('weergavenamen:', _oud)
+# ---------- levensloop per persoon (pipeline/personen_tijdlijn.json): gebeurtenissen uit het leven, ook buiten VVV ----------
+# Schema: {d, tekst, bronnen[], een_bron?, notitie?} per persoons-ID; komt als `levensloop` bij `players` en `staff`, op datum gesorteerd.
+if os.path.exists('personen_tijdlijn.json'):
+    _PT = json.load(open('personen_tijdlijn.json', encoding='utf-8')).get('personen', {})
+    _byid = {_p['id']: _p for _p in list(_d['players']) + list(_d['staff']) if _p.get('id')}
+    def _lsleutel(g):
+        _r = re.search(r'\d{4}(?:-\d{2})?(?:-\d{2})?', g['d']); return (_r.group(0) + '-00-00')[:10] if _r else '9999-99-99'
+    _LS = {}
+    for _pid, _evs in _PT.items():
+        assert _pid in _byid, f'personen_tijdlijn.json: onbekende persoon {_pid}'
+        for _g in _evs:
+            assert _g.get('d') and _g.get('tekst'), f'personen_tijdlijn.json {_pid}: elke gebeurtenis heeft d en tekst nodig'
+            assert _g.get('bronnen'), f'personen_tijdlijn.json {_pid} {_g["d"]}: bronnen ontbreken'
+        _byid[_pid]['levensloop'] = [{k: v for k, v in dict(_g, een_bron=True if (_g.get('een_bron') or len(_g['bronnen']) < 2) else None).items() if v not in (None, '', [])}
+                                     for _g in sorted(_evs, key=_lsleutel)]
+        _LS[_pid] = len(_evs)
+    print('levensloop:', _LS)
 _s = json.dumps(_d, ensure_ascii=False, separators=(',', ':'))
 open('site/data.json', 'w', encoding='utf-8').write(_s)
 import hashlib

@@ -285,26 +285,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
-- **C – levensloop op het profiel** (16-12-2026, wens Dave): nieuw bronbestand `pipeline/personen_tijdlijn.json`
-  (per persoons-ID een lijst `{d, tekst, bronnen[], een_bron?, notitie?}`; uitleg bovenin het bestand). Graag inlezen in
-  `build_data.py` als nieuw veld `levensloop` bij `players` en `staff`, en in `DATAMODEL.md` beschrijven. Eerste persoon:
-  `jo-van-daalen`. Daarna D en het ontwerp: tonen als tijdlijn op de profielpagina.
+- **D en ontwerp – levensloop tonen:** `levensloop` bij een persoon (zie DATAMODEL, *Spelers/Clubmens*) als tijdlijn op de profielpagina;
+  toon `een_bron` ("één bron") en `bronnen` per gebeurtenis, en `notitie` als die er is. `d` kan een jaar, periode of "± 1934" zijn.
 - **D – afgebroken duel type `X`:** VVV – SC Enschede van 18-11-1956 (`c: "X"`, 1-3 bij staking, 15.000 toeschouwers)
   staat nu in `data.json` en moet als "niet meegeteld" getoond worden (zoals `TYPENAME`). Graag controleren dat
   het niet in seizoenstotalen of recordlijsten opduikt. Oefenduels met `plaats` (Venray, Nijmegen, Blerick)
   hebben `h` 1 of 0 zoals het clubarchief, ook als het duel op neutraal terrein werd gespeeld; de plaats staat
   in `plaats` en in de `note`.
-- **C – `bronnenlijst`:** oefenduels met `src.b = "delpher"` (nieuw, alleen `pipeline/oefen_kranten.json`) krijgen geen
-  clubarchief-bron; de afleiding staat in `build_data.py` bij de bronnenlijst.
 - **C – `node test.js`:** in een verse clone ontbreekt jsdom; `cd pipeline && npm i` is nodig vóór de test.
-- **C – `base_v1.xlsx`:** `build.py` schrijft het bestand elke keer opnieuw (alleen metadata verandert); dat vervuilt
-  de diff. Overweeg het bestand niet meer te laten wegschrijven als de inhoud gelijk is.
-- **C – nacompetitie 1987 en 1988 (12-12-2026):** `DATAMODEL.md` → `nacompetitie` noemt de seizoenen; 1986-87 en
-  1987-88 (UEFA-nacompetitie, geen promotie) horen erbij. In `build_data.py` staat nog
-  `'Nacompetitie Europees voetbal': 'E'` (overschreven door `match_fix.json`, kan `'P'` worden) en in `build.py`
-  (regel 62 en 209) de tekst "Intertoto 1986-88". De tegenstanders hebben nog geen `thuisstadions`; de 6 uitduels
-  staan daarom per wedstrijd onder `stadions.json` → `wedstrijden` (de uitleg noemt dat blok alleen voor afwijkende
-  speelplaatsen).
 - **D – nacompetitie:** 1986-87 en 1987-88 hebben nu een `nacompetitie` om de UEFA Cup (niet om promotie). Graag
   controleren of de weergave dat goed toont (naam en opzet staan in de data).
 - **D – kleur per seizoen uit `clubkleuren`:** laat `kleurS` in `site/claude/assets/app.js` de kleur halen uit
@@ -312,18 +300,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   `const kleurS=sn=>{const c=(D.clubkleuren||[]).find(x=>(x.seizoenen||[]).includes(sn));return c?c.tekst:''};`
   Rood-wit geldt dan alleen voor 1967-68 t/m 1981-82; een seizoen zonder periode heeft geen vastgelegde
   kleur (standaard geel-zwart). Pas ook het commentaar op regel 283 aan. De naamtabel is weer één rij FC VVV.
-- **C – na D:** `clubnamen[].kleuren` weghalen (verdwijnend veld, dus `fmt` verhogen volgens de regels).
 - **E – logo's:** het VVV-logo voor 1982-83 t/m 1985-86 staat er nu (`b1486`, zie *Af*). Bij punt 1 van je
   logo-werklijst ontbreken dus nog de andere periodes; het bestaande logo `b0079` heeft nog geen periode.
-- **C – Wikipedia-kopie verouderd:** in `pipeline/wikipedia/VVV-Venlo in het seizoen 2026_27.txt` staat
-  VVV–RKC (8-12-2026) nog als "Nog te spelen", zonder uitslag. `scripts/wikipedia_ophalen.py` slaat
-  bestaande bestanden over (`if os.path.exists(pad): continue`), dus `wikipedia.yml` ververst het
-  lopende seizoen nooit. Voorstel: het lopende seizoen altijd opnieuw ophalen (of een optie
-  `--opnieuw`). Tot dan staat Wikipedia bij dit duel handmatig in `wedstrijd_bronnen.json` onder
-  dezelfde naam, zodat het samenvalt met de automatische vergelijking zodra de kopie ververst is.
-  Aanvulling 15-12-2026: ook bij Almere City – VVV (11-12) heeft fase 2 van de automatische invoer niets aangevuld, terwijl de
-  live Wikipedia-pagina scheidsrechter, toeschouwers en (geen) kaarten had; scheidsrechter en trainer zijn nu via de gewone route
-  ingevoerd (zie A → *Af*). Graag nakijken of fase 2 dezelfde verouderde kopie gebruikt.
 
 ## B – Data-amateur
 
@@ -1186,6 +1164,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
     `pipeline/beheer/overschreven.json` → `zonder_effect` en geeft een waarschuwing in `check.py`;
   - `squads.bronnen[seizoen]` = bronnen van een selectie uit het beheerscherm;
   - beelden: `uitsnede` naast `draai`; `koppelingen[].positie` in DATAMODEL.
+- **Levensloop per persoon (16-12-2026, wens Dave):** `pipeline/personen_tijdlijn.json` wordt ingelezen; `data.json` krijgt `levensloop` bij
+  `players` en `staff` (op datum gesorteerd, `een_bron` automatisch bij minder dan twee bronnen; onbekende ID of ontbrekende bron stopt de bouw).
+  Eerste persoon: `jo-van-daalen` (21 gebeurtenissen). DATAMODEL bijgewerkt.
 - **Opruiming (14-12-2026):** losse analyse- en oude testscripts uit `pipeline/` weg, `base_v1.xlsx` niet meer in git.
 - **Tests (15-12-2026):** `test_claude.js` 260/260. Vaste aantallen in de test volgen de data: de aantallen voor "LVB wisselbeker" en
   Gijs Nass (datagroei van chat B) en de debutanten van Rob Baan (nu uit `stats.json` gelezen) zijn bijgewerkt.

@@ -3,7 +3,7 @@
   "Levensloop per persoon voor de profielpagina: gebeurtenissen uit het leven van een speler of clubmens, ook buiten VVV. Sleutel = vaste persoons-ID uit personen_ids.tsv.",
   "Per gebeurtenis: {d, tekst, bronnen[], een_bron?, notitie?}. d = JJJJ-MM-DD, JJJJ-MM, JJJJ of een vrije aanduiding ('± 1934'). bronnen = leesbare bronvermeldingen (krant + datum, archief).",
   "Gebeurtenissen van de club zelf (bestuurswissels, schorsingen) staan ook in tijdlijn.json; hier staan ze vanuit de persoon beschreven.",
-  "een_bron: true = rust op één bron. Nog niet in data.json: de bouw leest dit bestand nog niet (verzoek aan chat C, zie STATUS.md)."
+  "een_bron: true = rust op één bron. In data.json als `levensloop` bij de persoon (build_data.py; zie DATAMODEL.md). Bij minder dan twee bronnen zet de bouw `een_bron: true`."
  ],
  "personen": {
   "jo-van-daalen": [
