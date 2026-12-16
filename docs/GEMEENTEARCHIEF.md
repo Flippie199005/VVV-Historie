@@ -98,7 +98,7 @@ prentje staan gestructureerd: voornamen, achternaam, partner, geboorte- en overl
 - Gegevens gaan naar `pipeline/personen_extra.json` (spelers; `een_bron: true`, bron "Gemeentearchief Venlo, bidprentje")
   of `pipeline/club.txt` (clubmensen). Een sterfdatum wordt alleen aangevuld als die ontbrak, nooit overschreven.
 
-Verwerkt op 16-12-2026: plaatsen bij 22 overleden spelers/clubmensen, 9 nieuwe sterfdatums (Faessen, P. Driessen,
+Verwerkt op 16-12-2026: plaatsen bij 22 overleden spelers/clubmensen, 8 nieuwe sterfdatums (P. Faessen, P. Driessen,
 H. Schreurs, J. Hovens, P. van Rhee, M. Kessels, H. Swinkels, H. Wolters) en 2 nieuwe geboortedatums (Theo Janssen,
 Huub van Aken).
 

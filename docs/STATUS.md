@@ -557,7 +557,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Jan van Overdijk (bestuur, 16-12-2026, opgave Dave: bidprentje) in `pipeline/club.txt`: geboren 30-11-1923 en overleden
   18-3-2011, beide in Venlo; notitie: begin jaren zestig penningmeester van VVV, daarna 44 jaar lid van VVV'03. Bestuursseizoenen
   (1964-1967, historiesite) ongewijzigd.
-- Bidprentjes Gemeentearchief Venlo (16-12-2026, verzoek Dave): 36 personen gevonden; plaatsen, 9 sterfdatums en 2 geboortedatums
+- Bidprentjes Gemeentearchief Venlo (16-12-2026, verzoek Dave): 35 personen gevonden; plaatsen, 8 sterfdatums en 2 geboortedatums
   aangevuld (spelers in `personen_extra.json` met `een_bron: true`, clubmensen in `club.txt`). `build_data.py`: `personen_extra`
   accepteert nu `een_bron` en vult een ontbrekende `dd` aan (nieuw veld `pbron_een`). Werkwijze en open punten: `docs/GEMEENTEARCHIEF.md`.
 
