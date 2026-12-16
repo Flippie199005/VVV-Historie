@@ -1,0 +1,537 @@
+{
+ "_uitleg": "Krantenverslagen (Delpher) bij oefenduels van VVV 1955-1959 zonder opstelling, uitgezocht voor het aantal wedstrijden van Gijs Nass (600 volgens de club op 8-11-1959). Zelfde vorm als kranten_1954_55.json (sleutel 'datum|tegenstander'): lu = opstelling (naam of [naam, basis, wissel]); lu_doelpunten; note. Veld nass = {status, bewijs, delpher}: verantwoording per duel (Ja / Waarschijnlijk wel / Nee / Onbekend), wordt niet in de data opgenomen; 'Ja' en 'Waarschijnlijk wel' (alleen aangekondigd; besluit Dave 16-12-2026: telt als gespeeld tot een bron iets anders zegt) krijgen een opstelling. Toegepast in build_data.py (blok krantenverslagen).",
+ "wedstrijden": {
+  "1955-02-27|Fortuna '54": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Geen opstelling gevonden en Nass niet genoemd in de verslagen (Delpher, 16-12-2026).",
+    "delpher": []
+   }
+  },
+  "1955-08-21|Union Krefeld": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Een schot van Schatorjé ketste via een Duitse verdediger voor de voeten van Nass, die alleen nog hoefde in te schieten: 2-1.",
+    "delpher": [
+     "MMCC01:047992045:mpeg21:a00060"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ],
+   "lu_doelpunten": {
+    "Gijs Nass": 1
+   }
+  },
+  "1956-02-26|Noord-Limburgs Elftal": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Na 24 minuten kreeg Gijs Nass een geheide kans (schot over).",
+    "delpher": [
+     "MMCC02:211173049:mpeg21:a00047"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1956-05-10|Duisburger SpV": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Geen opstelling gevonden en Nass niet genoemd in de verslagen (Delpher, 16-12-2026).",
+    "delpher": []
+   }
+  },
+  "1956-06-27|Zagreb": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Pass van Nass, 'die als linkshalf stond opgesteld', op Teeuwen.",
+    "delpher": [
+     "MMCC02:211174073:mpeg21:a00015"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1956-08-15|Wacker Wien": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Verslag noemt Nass niet; Piet Gubbels ontbrak (DvNL 16-8-1956). Op 18-8 meldt de krant dat Nass en Gubbels ook de volgende wedstrijd missen.",
+    "delpher": []
+   }
+  },
+  "1956-08-26|Vitesse": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "'Rechtsbuiten Nass kon de goede richting maar niet vinden'; Wilkes en Nass gaven zuivere passes.",
+    "delpher": [
+     "MMCC02:211175048:mpeg21:a00067",
+     "MMRANM03:048405049:mpeg21:a00045"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1956-10-12|SV Blerick": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Na 30 minuten schoot Nass van grote afstand de 3-0 in.",
+    "delpher": [
+     "MMCC02:211176012:mpeg21:a00043",
+     "MMCC02:211176011:mpeg21:a00127"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ],
+   "lu_doelpunten": {
+    "Gijs Nass": 1
+   }
+  },
+  "1956-11-18|SC Enschede": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Opstelling in het Algemeen Dagblad (19-11-1956); schot van Nass op de paal; aanvoerder Nass vroeg in de mist om staken.",
+    "delpher": [
+     "MMKB19:000340016:mpeg21:a00089",
+     "MMCC02:211176042:mpeg21:a00041"
+    ]
+   },
+   "lu": [
+    "Frans Swinkels",
+    "Harrie Steegh",
+    "Piet Gubbels",
+    "Jan Klaassens",
+    "Ton van den Hurk",
+    "Gijs Nass",
+    "Leo Snijders",
+    "Hans Sleven",
+    "Faas Wilkes",
+    "Herman Teeuwen",
+    "Jozef Theuws"
+   ],
+   "lu_doelpunten": {
+    "Hans Sleven": 1
+   }
+  },
+  "1957-04-10|Fortuna Düsseldorf": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Hofman schoot uit een voorzet van Gijs Nass tegen de paal.",
+    "delpher": [
+     "MMCC02:211178010:mpeg21:a00026"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1957-04-30|Noord-Limburgse Selectie": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Geen opstelling gevonden en Nass niet genoemd in de verslagen (Delpher, 16-12-2026).",
+    "delpher": []
+   }
+  },
+  "1957-05-03|Blackburn Rovers": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Klaassens en Nass voedden de voorhoede met lange passes; 'de veteranen Piet Gubbels en Gijs Nass, beiden 36 jaar'.",
+    "delpher": [
+     "MMCC02:211178029:mpeg21:a00016"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1957-05-12|Marburg": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Korte berichten noemen alleen Teeuwen, Klaassens en Wilkes; op 17-5 heet Nass geblesseerd.",
+    "delpher": []
+   }
+  },
+  "1957-05-18|Bahia": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Na rust in een gewijzigde voorhoede (Nass, Snijders en debutant Seelen erin); Nass gaf VVV met een onhoudbare kogel de leiding (1-0).",
+    "delpher": [
+     "MMCC01:048044017:mpeg21:a00069",
+     "MMCC02:211178042:mpeg21:a00043",
+     "MMKB19:000347042:mpeg21:a00123"
+    ]
+   },
+   "lu": [
+    [
+     "Gijs Nass",
+     0,
+     "I46"
+    ]
+   ],
+   "lu_doelpunten": {
+    "Gijs Nass": 1
+   }
+  },
+  "1957-05-25|Bahia": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Na ruim een kwartier schoot Gijs Nass de 1-0 in uit een pass van Theuws.",
+    "delpher": [
+     "MMCC02:211178048:mpeg21:a00051",
+     "MMCC01:048044023:mpeg21:a00064"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ],
+   "lu_doelpunten": {
+    "Gijs Nass": 1
+   }
+  },
+  "1957-05-30|Derby County": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Het winnende doelpunt van Seelen kwam uit een hoekschop van aanvoerder Nass.",
+    "delpher": [
+     "MMCC02:211178051:mpeg21:a00020"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1957-06-29|Helmond Sport": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Geen opstelling gevonden en Nass niet genoemd in de verslagen (Delpher, 16-12-2026).",
+    "delpher": []
+   }
+  },
+  "1957-08-03|Ajax": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Na de hervatting kwam Nass in de ploeg voor Erkens; na een botsing met een Ajax-verdediger (wond bij het oog) werd hij vervangen door Janssen.",
+    "delpher": [
+     "MMCC01:048045031:mpeg21:a00049",
+     "MMCC02:211179031:mpeg21:a00029"
+    ]
+   },
+   "lu": [
+    [
+     "Gijs Nass",
+     0,
+     "I46/U"
+    ]
+   ]
+  },
+  "1957-08-11|TSV": {
+   "nass": {
+    "status": "Nee",
+    "bewijs": "Volgens de aankondiging (DvNL 10-8-1957) waren Klaassens, Nass en Seelen nog geblesseerd.",
+    "delpher": [
+     "MMCC02:211179036:mpeg21:a00032"
+    ]
+   },
+   "note": "Gijs Nass, Jan Klaassens en Jan Seelen ontbraken wegens blessures."
+  },
+  "1957-08-15|Feyenoord": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Geen opstelling gevonden en Nass niet genoemd in de verslagen (Delpher, 16-12-2026).",
+    "delpher": []
+   }
+  },
+  "1957-08-18|Leeuwarden": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Kopbal van linksbinnen Nass; na rust ging Gijs Nass half spelen.",
+    "delpher": [
+     "ddd:010614791:mpeg21:a0054",
+     "MMCC02:211179042:mpeg21:a00063"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1957-11-19|Holland Sport": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Geen opstelling gevonden en Nass niet genoemd in de verslagen (Delpher, 16-12-2026).",
+    "delpher": []
+   }
+  },
+  "1957-12-29|1. FC Köln": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Gijs Nass dwong doelman Klemm tot een redding; Klaassens en Nass beheersten het middenveld.",
+    "delpher": [
+     "MMCC01:048047048:mpeg21:a00063",
+     "MMCC02:211180075:mpeg21:a00066"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1958-01-26|Willem II": {
+   "nass": {
+    "status": "Waarschijnlijk wel",
+    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet. Voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026).",
+    "delpher": [
+     "MMCC02:211181021:mpeg21:a00118"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1958-03-02|Bayer Leverkusen": {
+   "nass": {
+    "status": "Waarschijnlijk wel",
+    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet. Voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026).",
+    "delpher": [
+     "MMCC02:211181051:mpeg21:a00019"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1958-03-12|Rot-Weiss Essen": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Gijs Nass schoot tweemaal precies over de lat.",
+    "delpher": [
+     "MMCC02:211181061:mpeg21:a00020"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1958-05-04|Fortuna Düsseldorf": {
+   "nass": {
+    "status": "Waarschijnlijk wel",
+    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet. Voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026).",
+    "delpher": [
+     "MMCC02:211182028:mpeg21:a00039"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1958-06-15|Alkmaar '54": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Geen opstelling gevonden en Nass niet genoemd in de verslagen (Delpher, 16-12-2026).",
+    "delpher": []
+   }
+  },
+  "1958-08-09|SV Blerick": {
+   "nass": {
+    "status": "Waarschijnlijk wel",
+    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet. Voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026).",
+    "delpher": [
+     "MMCC02:211183034:mpeg21:a00033"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1958-08-15|THOR Waterschei": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Opstelling in het verslag (Dagblad voor Noord-Limburg 16-8-1958).",
+    "delpher": [
+     "MMCC02:211183040:mpeg21:a00114"
+    ]
+   },
+   "lu": [
+    [
+     "Frans Swinkels",
+     1,
+     "U46"
+    ],
+    [
+     "Jacky Cordang",
+     0,
+     "I46"
+    ],
+    [
+     "Hay Lamberts",
+     1,
+     "U46"
+    ],
+    [
+     "Piet Gubbels",
+     0,
+     "I46"
+    ],
+    "Harrie Steegh",
+    "Gijs Nass",
+    "Ton van den Hurk",
+    "Jan Klaassens",
+    "Jozef Theuws",
+    "Karl-Heinz Spikofski",
+    "Hans Sleven",
+    "Herman Teeuwen",
+    "Jan Schatorjé"
+   ]
+  },
+  "1958-08-17|THOR Waterschei": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Nass gaf de aanval het goede voorbeeld; een schot van Nass bleef zonder resultaat (0-0).",
+    "delpher": [
+     "MMCC02:211183041:mpeg21:a00059"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1958-09-27|Roda Sport": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "Gijs Nass kogelde eenmaal tegen de paal.",
+    "delpher": [
+     "MMCC01:048052025:mpeg21:a00060"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1959-02-15|SC Irene": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "'Nass c.s. kwamen herhaaldelijk heel dicht bij een doelpunt'.",
+    "delpher": [
+     "MMCC01:048054039:mpeg21:a00072"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1959-03-17|Comb. Venray - Wittenhorst": {
+   "nass": {
+    "status": "Waarschijnlijk wel",
+    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet. Voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026).",
+    "delpher": [
+     "MMCC02:211185064:mpeg21:a00021"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1959-05-14|Viktoria Berlijn": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "De 1-0 kwam uit een pass van aanvoerder Nass; Nass en Van den Hurk blonken uit.",
+    "delpher": [
+     "MMCC01:048056012:mpeg21:a00034",
+     "MMCC02:211186038:mpeg21:a00026"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1959-06-13|Borussia Mönchengladbach": {
+   "nass": {
+    "status": "Ja",
+    "bewijs": "'In de Venlose middenlinie was Nass de grote strateeg'.",
+    "delpher": [
+     "MMCC02:211186063:mpeg21:a00057"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1959-06-14|Limburgse amateurs": {
+   "nass": {
+    "status": "Nee",
+    "bewijs": "'Bij VVV ontbraken internationaal Jan Klaassens en Gijs Nass' (Limburgsch Dagblad 15-6-1959).",
+    "delpher": [
+     "MMKB23:001925063:mpeg21:a00055"
+    ]
+   },
+   "note": "Bij VVV ontbraken Jan Klaassens en Gijs Nass."
+  },
+  "1959-06-20|Sittardia": {
+   "nass": {
+    "status": "Waarschijnlijk wel",
+    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet. Voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026).",
+    "delpher": [
+     "MMCC02:211186068:mpeg21:a00114"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1959-08-04|Wormatia Worms": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Geen opstelling gevonden en Nass niet genoemd in de verslagen (Delpher, 16-12-2026).",
+    "delpher": []
+   }
+  },
+  "1959-08-08|Kreis Koblenz": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Geen opstelling gevonden en Nass niet genoemd in de verslagen (Delpher, 16-12-2026).",
+    "delpher": []
+   }
+  },
+  "1959-08-09|Wormatia Worms": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Geen opstelling gevonden en Nass niet genoemd in de verslagen (Delpher, 16-12-2026).",
+    "delpher": []
+   }
+  },
+  "1959-08-13|SV Blerick": {
+   "nass": {
+    "status": "Waarschijnlijk wel",
+    "bewijs": "Aangekondigd met Nass; het verslag noemt hem niet. Voorlopig als gespeeld ingevoerd (besluit Dave 16-12-2026).",
+    "delpher": [
+     "MMCC02:211187036:mpeg21:a00113"
+    ]
+   },
+   "lu": [
+    "Gijs Nass"
+   ]
+  },
+  "1959-08-15|1. FC Köln": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Geen opstelling gevonden en Nass niet genoemd in de verslagen (Delpher, 16-12-2026).",
+    "delpher": []
+   }
+  },
+  "1959-08-16|Limburgia": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Geen opstelling gevonden en Nass niet genoemd in de verslagen (Delpher, 16-12-2026).",
+    "delpher": []
+   }
+  },
+  "1959-10-03|Wilhelmina '08": {
+   "nass": {
+    "status": "Onbekend",
+    "bewijs": "Geen opstelling gevonden en Nass niet genoemd in de verslagen (Delpher, 16-12-2026).",
+    "delpher": []
+   }
+  }
+ }
+}
