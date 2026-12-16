@@ -285,7 +285,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
-- **D en ontwerp – levensloop tonen:** `levensloop` bij een persoon (zie DATAMODEL, *Spelers/Clubmens*) als tijdlijn op de profielpagina;
+- ✅ (site/claude, 16-12-2026) **D en ontwerp – levensloop tonen:** `levensloop` bij een persoon (zie DATAMODEL, *Spelers/Clubmens*) als tijdlijn op de profielpagina;
   toon `een_bron` ("één bron") en `bronnen` per gebeurtenis, en `notitie` als die er is. `d` kan een jaar, periode of "± 1934" zijn.
 - **D – afgebroken duel type `X`:** VVV – SC Enschede van 18-11-1956 (`c: "X"`, 1-3 bij staking, 15.000 toeschouwers)
   staat nu in `data.json` en moet als "niet meegeteld" getoond worden (zoals `TYPENAME`). Graag controleren dat
@@ -1315,6 +1315,10 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   Functie (veld `rollen`, anders voorzitter/bestuur); meerdere functies per persoon in één rij met periodes;
   tijdpad "Loopbaan bij VVV" op de persoonspagina: beschrijving op volgorde van tijd (speler, trainer, bestuur, staf), geen balken; ondersteunende staf (`f: "S"`)
   krijgt een eigen blok onder Trainers en staf zodra de data er is.
+
+- Levensloop (16-12-2026): `levensloop` als beschreven tijdpad op de profielpagina (datum, tekst, noot, bronnen,
+  label "één bron"); "Loopbaan bij VVV" als lijst van functies op volgorde van tijd (geen balken, wens Dave);
+  `koppelingen[].positie` als "Op de foto: …" in de fotogalerij van de persoon; `squads.bronnen` onder de selectie.
 
 **Openstaand**
 - —

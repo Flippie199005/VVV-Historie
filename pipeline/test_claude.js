@@ -118,6 +118,12 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    await go(R.w,'#/speler/'+vA.id);const lb=txt(R.w,'.tijdpad');ok(/1974-1975 t\/m 1975-1976 Secretaris ?1976-1977 t\/m 1978-1979 Voorzitter/.test(lb),'rollen: tijdpad op persoonspagina: '+lb);
    ok(!R.errs.length,'rollen: geen scriptfouten '+R.errs.join(';'))}
   await go(nw,'#/speler/'+DD.staff.find(x=>x.n==='Huub van Aken').id);ok(/1974-1975 t\/m 1980-1981 Bestuur en management/.test(txt(nw,'.tijdpad')),'tijdpad zonder rollen');
+  // levensloop (data.json → staff/players[].levensloop) en positie op teamfoto's
+  {const jd=[...DD.staff,...DD.players].find(x=>x.levensloop&&x.levensloop.length);
+   if(jd){await go(nw,'#/speler/'+jd.id);const L=nw.document.querySelectorAll('.tijdpad.ll li');ok(L.length===jd.levensloop.length,'levensloop: alle '+jd.levensloop.length+' gebeurtenissen');
+    ok(/Bron/.test(txt(nw,'.tijdpad.ll'))&&(!jd.levensloop.some(e=>e.een_bron)||nw.document.querySelector('.tijdpad.ll .eenbron')),'levensloop: bronnen en één bron zichtbaar')}
+   const BBj=JSON.parse(files['beelden.json']);const bk=BBj.beelden.find(b=>(b.koppelingen||[]).some(k=>k.type==='persoon'&&k.positie));
+   if(bk){const kk=bk.koppelingen.find(k=>k.type==='persoon'&&k.positie);await go(nw,'#/speler/'+kk.id);ok(txt(nw,'#main').includes('Op de foto: '+kk.positie),'positie op teamfoto bij '+kk.id)}}
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);

@@ -127,9 +127,9 @@ function videoPlayer(b){const v=videoInfo(b);
 const tijd=x=>{x=Math.round(+x||0);return `${Math.floor(x/60)}:${String(x%60).padStart(2,'0')}`};
 /* eigen video/audio met fragment: stoppen op 'tot' (niet elke browser doet dat bij #t=van,tot) */
 document.addEventListener('timeupdate',e=>{const v=e.target;if(v&&v.dataset&&v.dataset.tot!=null&&v.currentTime>=+v.dataset.tot&&!v.paused){v.pause();v.currentTime=+v.dataset.tot}},true);
-function fig(b,cls=''){if(isMedia(b))return videoTile(b,cls);
-  return `<figure class="${cls}"><button type="button" class="imgbtn" data-beeld="${esc(b.id)}" aria-label="Vergroot: ${esc(b.cap||b.soort)}"><img loading="lazy" src="${esc(bsrc(b.kthumb||b.thumb||b.bestand))}" alt="${esc(b.cap||b.soort)}"></button><figcaption>${b.cap?esc(b.cap)+' ':''}${b.datum?`<span class="muted">${datumTxt(b.datum)}</span> `:''}${bron(b)}</figcaption></figure>`}
-function gallery(list,title='Foto’s'){if(!list.length)return '';return `<section class="sec"><h2>${title}</h2><div class="gal">${list.map(b=>fig(b)).join('')}</div></section>`}
+function fig(b,cls='',pid){if(isMedia(b))return videoTile(b,cls);const pos=pid&&((b.koppelingen||[]).find(k=>k.type==='persoon'&&k.id===pid)||{}).positie;
+  return `<figure class="${cls}"><button type="button" class="imgbtn" data-beeld="${esc(b.id)}" aria-label="Vergroot: ${esc(b.cap||b.soort)}"><img loading="lazy" src="${esc(bsrc(b.kthumb||b.thumb||b.bestand))}" alt="${esc(b.cap||b.soort)}"></button><figcaption>${pos?`<strong>Op de foto: ${esc(pos)}.</strong> `:''}${b.cap?esc(b.cap)+' ':''}${b.datum?`<span class="muted">${datumTxt(b.datum)}</span> `:''}${bron(b)}</figcaption></figure>`}
+function gallery(list,title='Foto’s',pid){if(!list.length)return '';return `<section class="sec"><h2>${title}</h2><div class="gal">${list.map(b=>fig(b,'',pid)).join('')}</div></section>`}
 
 /* ---------- clublogo's ---------- */
 const LALIAS={'AZ Alkmaar':'AZ','AFC Ajax':'Ajax','Heerenveen':'SC Heerenveen','Sc Heerenveen':'SC Heerenveen','sc Heerenveen':'SC Heerenveen','Cambuur Leeuwarden':'SC Cambuur','SC Cambuur-Leeuwarden':'SC Cambuur','Stormvogels Telstar':'Telstar','PSV 2':'PSV'};
@@ -392,7 +392,7 @@ function selectieBody(sn){const z=SZN(sn)||{};const rows=z.selectie||[];const is
   const lines=LINIES.map(([k,l])=>{const r=rows.filter(x=>!gone(x)&&pos(x)===k);return r.length?`<h3 class="sqh">${l}</h3><div class="sqgrid">${r.map(card).join('')}</div>`:''}).join('');
   const weg=rows.filter(gone);
   if(!rows.length)return `<section class="sec"><h2>Selectie ${esc(sn)}</h2><p class="muted">Van dit seizoen is geen selectie bekend.</p></section>`;
-  return `<section class="sec"><h2>Selectie ${esc(sn)}</h2><p class="small muted">${z.selectie_officieel?(isCur?'De officiële selectie per linie, met rugnummers. Spelers die dit seizoen speelden maar niet meer in de selectie staan, staan onder ‘Vertrokken’.':'De selectie per linie, aangevuld met alle spelers die dit seizoen een officieel duel speelden.'):'Van dit seizoen is geen officiële selectielijst ingevoerd; hier staan alle spelers die in een officieel duel speelden.'}</p>${lines}${weg.length&&isCur?`<h3 class="sqh">Vertrokken</h3><div class="sqgrid">${weg.map(card).join('')}</div>`:''}${z.selectie_officieel?`<p class="small muted">Bron selectie: ${isCur?esc((D.squad||{}).src||''):esc(((D.squads&&D.squads.srcs)||{})[sn]||'ESPN')}. Posities: voetbal.com.</p>`:''}</section>`}
+  return `<section class="sec"><h2>Selectie ${esc(sn)}</h2><p class="small muted">${z.selectie_officieel?(isCur?'De officiële selectie per linie, met rugnummers. Spelers die dit seizoen speelden maar niet meer in de selectie staan, staan onder ‘Vertrokken’.':'De selectie per linie, aangevuld met alle spelers die dit seizoen een officieel duel speelden.'):'Van dit seizoen is geen officiële selectielijst ingevoerd; hier staan alle spelers die in een officieel duel speelden.'}</p>${lines}${weg.length&&isCur?`<h3 class="sqh">Vertrokken</h3><div class="sqgrid">${weg.map(card).join('')}</div>`:''}${z.selectie_officieel?`<p class="small muted">Bron selectie: ${isCur?esc((D.squad||{}).src||''):esc(((D.squads&&D.squads.srcs)||{})[sn]||'ESPN')}.${(((D.squads||{}).bronnen||{})[sn]||[]).length?` Aanvullende bron${D.squads.bronnen[sn].length>1?'nen':''}: ${D.squads.bronnen[sn].map(b=>b.link&&/^https?:/.test(b.link)&&!/historie\.vvv-venlo\.nl/.test(b.link)?`<a href="${esc(b.link)}" rel="noopener" target="_blank">${esc(b.naam)}</a>`:esc(b.naam)).join('; ')}.`:''} Posities: voetbal.com.</p>`:''}</section>`}
 
 /* ---------- WEDSTRIJDEN ---------- */
 function pWedstrijden(){return head('Wedstrijden','Alle wedstrijden, nieuwste eerst. De keuzes tonen tussen haakjes hoeveel wedstrijden er overblijven.')+`<section class="sec wrap">${matchFilter('mf',M,{season:1,newest:1,bron:1,ph:'bijv. Roda, Graef of 1959'})}</section>`}
@@ -594,6 +594,12 @@ function mijlLijst(s){if(!s)return '';const L=[];
   for(const [k,l] of Object.entries(TYPEN)){const r=(s.eerste_per_type||{})[k];if(r)L.push([l,`${wref(r)} op ${fds(r.d)}${deedTxt(r)?' · '+deedTxt(r):''}`])}
   if(s.afscheid)L.push(['Laatste duel',`${wref(s.afscheid)} op ${fds(s.afscheid.d)}${deedTxt(s.afscheid)?' · '+deedTxt(s.afscheid):''}${zekerNoot(s.afscheid)}`]);
   return L.length?`<dl class="info mijl">${L.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>`:''}
+/* levensloop: data.json → players[]/staff[].levensloop {d, tekst, bronnen[], een_bron?, notitie?}, al op datum gesorteerd */
+const LMAAND=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'];
+function llDatum(d){d=String(d||'');if(/^\d{4}-\d{2}-\d{2}$/.test(d))return fds(d);const m=d.match(/^(\d{4})-(\d{2})$/);if(m&&+m[2]>=1&&+m[2]<=12)return LMAAND[+m[2]-1]+' '+m[1];
+  const r=d.match(/^(\d{4})-(\d{4})$/);if(r)return r[1]+'–'+r[2];return esc(d)||'datum onbekend'}
+function levensloop(L){if(!L.length)return '';
+  return `<section class="sec"><h2>Levensloop</h2><ol class="tijdpad ll">${L.map(e=>`<li><span class="tp-j">${llDatum(e.d)}</span><div class="ll-t">${esc(e.tekst||'')}${e.notitie?`<div class="small muted">Noot: ${esc(e.notitie)}</div>`:''}<div class="small muted">Bron${(e.bronnen||[]).length>1?'nen':''}: ${(e.bronnen||[]).map(esc).join('; ')||'onbekend'}${e.een_bron?' <span class="eenbron">één bron</span>':''}</div></div></li>`).join('')}</ol></section>`}
 /* tijdpad "Loopbaan bij VVV": alle functies van een persoon als beschrijving op volgorde van tijd (speler, trainer, bestuur, staf) */
 function loopbaan(id,S,st,ta){
   const rows=[];const sp=[...((S.betaald||{}).seizoenen||[]),...((S.amateur||{}).seizoenen||[])];
@@ -624,6 +630,7 @@ function pPersoon(id){
   else if(A){html+=`<div class="kpis">${kpi(A.wedstrijden,`officiële amateurduels bekend (${A.basis} basis${A.invaller?`, ${A.invaller} ingevallen`:''})`)}${kpi(A.goals,'doelpunten')}${(A.seizoenen||[]).length?kpi(rng(A.seizoenen),'seizoenen'):''}</div><p class="sub">Speelde in de amateurtijd (vóór het betaald voetbal).</p>`}
   else if(inSq)html+=`<p class="sub">Speler van de selectie ${esc(D.squad.s)}; nog geen officieel duel voor VVV gespeeld.</p>`;
   html+='</div></div></section><div class="wrap">';
+  html+=levensloop((p&&p.levensloop&&p.levensloop.length?p.levensloop:(st.find(s=>s.levensloop&&s.levensloop.length)||{}).levensloop)||[]);
   html+=loopbaan(id,S,st,ta);
   const EW=S.eerste_wedstrijd;const ewTxt=EW?`<dl class="info mijl"><dt>Eerste wedstrijd</dt><dd>${wref(EW)} op ${fds(EW.d)} · ${EW.soort==='toernooi'&&EW.toernooi?esc(EW.toernooi):'oefenduel'}${deedTxt(EW)?' · '+deedTxt(EW):''}${EW.tijdperk==='A'?' (amateurtijd)':''}<br><span class="small muted">Telt niet mee; het officiële debuut staat hieronder.</span></dd></dl>`:'';
   if(B||A)html+=`<section class="sec"><h2>Mijlpalen als speler</h2>${ewTxt}${B?mijlLijst(B):''}${A?`${B?'<h3>Amateurtijd</h3>':''}${mijlLijst(A)}`:''}${!B&&!A?'':`<p class="small muted">Alleen officiële duels.${p&&!p.b?' Geboortedatum onbekend, dus geen leeftijden.':''}</p>`}</section>`;
@@ -633,7 +640,7 @@ function pPersoon(id){
   if(ta)html+=trainerAmateur(ta);
   for(const x2 of st.filter(s=>s.f==='T'&&!t))html+=staffSection(x2);
   for(const s of st.filter(s=>s.f!=='T'))html+=staffSection(s);
-  html+=gallery(rest,'Fotogalerij')+'</div>';
+  html+=gallery(rest,'Fotogalerij',id)+'</div>';
   return html;
 }
 /* betaald voetbal en amateurtijd naast elkaar, met het gecombineerde totaal (stats.json → betaald, amateur, totaal) */
