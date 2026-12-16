@@ -1299,6 +1299,10 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   weghalen.** De degradatiecompetitie 1914 is gecontroleerd: de tab heet nu naar de naam
   ("Degradatiecompetitie", "Promotiecompetitie", anders "Nacompetitie"), met stand en de 4 duels van VVV.
 
+- Bestuur zoekbaar (16-12-2026): zoekveld (naam, geboortedatum), filter op functie en periode, kolom
+  Functie (veld `rol`, anders voorzitter/bestuur); ondersteunende staf (`f: "S"`) krijgt een eigen blok
+  onder Trainers en staf zodra de data er is.
+
 **Openstaand**
 - —
 
@@ -1307,6 +1311,14 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   dezelfde als in het KNVB-najaar 1954: Arend Koolen. Graag `tr: "Arend Koolen"` bij de vier duels van
   de Zilveren Bal (15, 22 (2x) en 29 augustus 1954). De palmares van `site/claude/` toont hem nu al via
   het deel KNVB-najaar; met het veld erbij staat hij ook bij de wedstrijden.
+- **A/C – functies van clubmensen (wens Dave 16-12-2026):** `site/claude` toont bij bestuur en staf al een
+  kolom Functie en een filter erop. Graag in `staff[]` een veld `rol` als de functie bekend is
+  (bv. "penningmeester", "secretaris", "technisch directeur", "algemeen directeur"; vrije tekst, zelfde
+  schrijfwijze per functie) en een nieuwe soort `f: "S"` voor **ondersteunende staf** (assistent-trainer,
+  keeperstrainer, masseur, verzorger, teammanager, arts), met `rol` en seizoenen `s`, alleen met twee
+  bronnen (bv. teamfoto-bijschriften, seizoensgidsen). Beide velden in `DATAMODEL.md` opnemen; de site
+  pakt ze dan vanzelf op (tab Trainers en staf → Ondersteunende staf, persoonspagina, bestuurlijst).
+
 
 ## E – Beeldbank
 

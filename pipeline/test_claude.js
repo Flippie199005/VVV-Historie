@@ -105,6 +105,9 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/seizoen/1913-1914');ok([...nw.document.querySelectorAll('.tabs a')].some(a=>/Degradatiecompetitie/.test(a.textContent)),'1913-1914: tab Degradatiecompetitie');
   await go(nw,'#/seizoen/1913-1914/nacompetitie');{const t=txt(nw,'#main');ok(/Degradatiecompetitie 1914/.test(t)&&!/Promotiecompetitie/.test(t)&&nw.document.querySelectorAll('#sfnc-res tbody tr').length===4,'1913-1914: degradatiecompetitie met 4 duels van VVV')}
   await go(nw,'#/seizoen/1922-1923');ok([...nw.document.querySelectorAll('.tabs a')].some(a=>/Promotiecompetitie/.test(a.textContent)),'1922-1923: tab Promotiecompetitie');
+  // bestuur: zoeken en filteren zoals bij spelers en trainers
+  await go(nw,'#/personen/bestuur');{const q=nw.document.querySelector('#bf input[type=search]');ok(q&&nw.document.querySelector('#bf-dec'),'bestuur: zoekveld en periodefilter');const nB=DD.staff.filter(x=>x.f==='Z'||x.f==='B').length;ok(nw.document.querySelectorAll('#bf-res tbody tr').length===nB,'bestuur: alle '+nB);
+   q.value='van aken';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);ok(/Huub van Aken/.test(txt(nw,'#bf-res'))&&nw.document.querySelectorAll('#bf-res tbody tr').length<5,'bestuur: zoeken op naam')}
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);
