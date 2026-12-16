@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 3100,
+ "_hoogste_id_ooit": 3101,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -89839,6 +89839,33 @@
     {
      "type": "seizoen",
      "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3101",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=B4M0xEqTS-I",
+   "datum": "2012-05-13",
+   "bijschrift": "Reacties en interviews (19 min. 58) na VVV-Venlo – SC Cambuur (4-3), nacompetitie, 13 mei 2012. De videotitel noemt 27-05-2012; volgens Dave hoort de video bij dit duel van 13 mei 2012.",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 1 juni 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 1198
+   },
+   "toegevoegd": "2026-12-16",
+   "tags": [
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2012-05-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "2011-2012"
     }
    ]
   }
