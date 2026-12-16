@@ -83,7 +83,12 @@
    "wijzigingen": [
     "w0003"
    ],
-   "op": "2026-12-07T14:53"
+   "op": "2026-12-07T14:53",
+   "gezag": {
+    "a": "dave",
+    "note": "dave",
+    "ev": "dave"
+   }
   },
   "1976-08-29|De Graafschap": {
    "velden": {
@@ -202,7 +207,10 @@
    "wijzigingen": [
     "w0005"
    ],
-   "op": "2026-12-07T17:11"
+   "op": "2026-12-07T17:11",
+   "gezag": {
+    "lu": "dave"
+   }
   },
   "1976-10-03|Ajax": {
    "velden": {
@@ -321,7 +329,10 @@
    "wijzigingen": [
     "w0006"
    ],
-   "op": "2026-12-07T17:15"
+   "op": "2026-12-07T17:15",
+   "gezag": {
+    "lu": "dave"
+   }
   },
   "1976-11-07|FC Utrecht": {
    "velden": {
@@ -440,7 +451,10 @@
    "wijzigingen": [
     "w0007"
    ],
-   "op": "2026-12-07T17:29"
+   "op": "2026-12-07T17:29",
+   "gezag": {
+    "lu": "dave"
+   }
   },
   "1976-11-21|ADO Den Haag": {
    "velden": {
@@ -559,7 +573,10 @@
    "wijzigingen": [
     "w0008"
    ],
-   "op": "2026-12-07T17:32"
+   "op": "2026-12-07T17:32",
+   "gezag": {
+    "lu": "dave"
+   }
   },
   "1982-05-20|FC Volendam": {
    "velden": {
@@ -573,7 +590,10 @@
    "wijzigingen": [
     "w0009"
    ],
-   "op": "2026-12-07T19:13"
+   "op": "2026-12-07T19:13",
+   "gezag": {
+    "a": "dave"
+   }
   },
   "1972-01-16|PEC Zwolle": {
    "velden": {
@@ -588,7 +608,11 @@
    "wijzigingen": [
     "w0010"
    ],
-   "op": "2026-12-08T14:30"
+   "op": "2026-12-08T14:30",
+   "gezag": {
+    "stadion": "dave",
+    "note": "dave"
+   }
   },
   "1972-01-09|MVV Maastricht": {
    "velden": {
@@ -602,7 +626,10 @@
    "wijzigingen": [
     "w0011"
    ],
-   "op": "2026-12-08T14:30"
+   "op": "2026-12-08T14:30",
+   "gezag": {
+    "stadion": "dave"
+   }
   },
   "2026-12-11|Almere City FC": {
    "velden": {
@@ -704,7 +731,11 @@
     "w0013",
     "w0017"
    ],
-   "op": "2026-12-16T01:30"
+   "op": "2026-12-16T01:30",
+   "gezag": {
+    "a": "dave",
+    "ev": "bron"
+   }
   }
  },
  "nieuwe_wedstrijden": {
@@ -936,7 +967,19 @@
    "wijzigingen": [
     "w0012"
    ],
-   "op": "2026-12-12T10:00"
+   "op": "2026-12-12T10:00",
+   "gezag": {
+    "d": "bron",
+    "c": "bron",
+    "h": "bron",
+    "o": "bron",
+    "gf": "bron",
+    "ga": "bron",
+    "t": "bron",
+    "ht": "bron",
+    "ev": "bron",
+    "lu": "bron"
+   }
   }
  },
  "personen": {

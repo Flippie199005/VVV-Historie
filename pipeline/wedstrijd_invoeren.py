@@ -36,6 +36,7 @@ ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/{wat}'
 LIGA = ['ned.2', 'ned.1', 'ned.cup']
 UA = {'User-Agent': 'VVV-Historie/1.0 (https://github.com/Flippie199005/VVV-Historie; wedstrijd_invoeren.py)'}
 MELDINGEN = []
+WAARN = {}          # per bron wat die gaf (toeschouwers, doelpuntminuten), door samenvoegen() gevuld; gaat als `waarnemingen` mee in het item (gezag.py)
 
 
 def meld(t): MELDINGEN.append(t); print('  !', t)
@@ -353,7 +354,9 @@ def gelijk_min(a, b, marge=1):
 
 
 def samenvoegen(fix, e, w, pers):
+    WAARN.clear()
     h = 1 if e['vvv_thuis'] else 0
+    bron_e, bron_w = f"ESPN {fix['d']}", bron_van(w)['naam']
     if (e['thuis'], e['uit']) != (w['thuis'], w['uit']) or e['vvv_thuis'] != w['vvv_thuis']:
         meld(f"{fix['d']} {fix['o']}: uitslag verschilt (ESPN {e['thuis']}-{e['uit']}, {w['bron']} {w['thuis']}-{w['uit']}); niets ingevoerd")
         return None, []
@@ -362,10 +365,12 @@ def samenvoegen(fix, e, w, pers):
     if fix.get('t'): v['t'] = fix['t']
     if None not in e['ht'] and tuple(e['ht']) == tuple(w['ht']): v['ht'] = f"{e['ht'][0]}-{e['ht'][1]}"
     elif None not in w['ht'] or None not in e['ht']: meld(f"{fix['d']}: ruststand alleen in één bron of verschillend (ESPN {e['ht']}, {w['bron']} {w['ht']})")
-    # toeschouwers: één bron is genoeg (besluit Dave 12-12-2026); bij verschil wint ESPN
+    # toeschouwers: één bron is genoeg (besluit Dave 12-12-2026); bij verschil staat ESPN er voorlopig in en beslist de bouw
+    # (twee bronnen met dezelfde waarde winnen, zie gezag.py), zodra er meer bronnen zijn
     if e['a'] or w['a']:
         v['a'] = e['a'] or w['a']
-        if e['a'] and w['a'] and e['a'] != w['a']: meld(f"{fix['d']}: toeschouwers ESPN {e['a']}, {w['bron']} {w['a']}; ESPN ingevoerd")
+        WAARN['a'] = [{'bron': b, 'w': x} for b, x in ((bron_e, e['a']), (bron_w, w['a'])) if x]
+        if e['a'] and w['a'] and e['a'] != w['a']: meld(f"{fix['d']}: toeschouwers verschillen: ESPN {e['a']}, {w['bron']} {w['a']}; voorlopig ESPN, de bouw kiest de waarde die twee bronnen geven")
         elif not (e['a'] and w['a']): meld(f"{fix['d']}: toeschouwers alleen bij {'ESPN' if e['a'] else w['bron']} ({v['a']}); ingevoerd (één bron is genoeg)")
     # scheidsrechter: één bron is genoeg (besluit Dave 14-12-2026); Wikipedia geeft meestal de volledige naam
     if e['rf'] or w['rf']:
@@ -399,11 +404,18 @@ def samenvoegen(fix, e, w, pers):
     # doelpunten
     eg, wg = sorted(e['goals'], key=lambda x: x['m'][1] or 0), list(w['goals'])
     ev, ok = [], len(eg) == len(wg) == gf + ga
+    paren = []                         # (minuut ESPN, minuut andere bron) per doelpunt, in volgorde van ESPN
     for g in eg:
         kand = [x for x in wg if x['vvv'] == g['vvv'] and gelijk_min(x['m'], g['m'])]
+        voorlopig = False
+        if not kand:                   # minuut verschilt 2-3 minuten: ESPN voorlopig, de bouw beslist met meer bronnen (gezag.py)
+            kand = sorted((x for x in wg if x['vvv'] == g['vvv'] and gelijk_min(x['m'], g['m'], marge=3)), key=lambda x: abs(x['m'][1] - g['m'][1]))
+            voorlopig = bool(kand)
         if not kand: ok = False; break
         x = kand[0]; wg.remove(x)
-        item = {'m': x['m'][0] or g['m'][0], 'v': 1 if g['vvv'] else 0}
+        paren.append((g['m'][1], x['m'][1]))
+        if voorlopig: meld(f"{fix['d']}: doelpunt {len(paren)} ({g['naam'] or x['naam']}): minuut verschilt, ESPN {g['m'][1]}', {w['bron']} {x['m'][1]}'; voorlopig ESPN, de bouw kiest de minuut die twee bronnen geven")
+        item = {'m': (g['m'][0] or x['m'][0]) if voorlopig else (x['m'][0] or g['m'][0]), 'v': 1 if g['vvv'] else 0}
         if g['f'] or x['f']: item['f'] = g['f'] or x['f']
         if g['vvv'] and item.get('f') != 'ed':
             i = pid(g['naam'], x['naam'])
@@ -419,6 +431,7 @@ def samenvoegen(fix, e, w, pers):
             else: ui += 1
             item['s'] = [th, ui]
         v['ev'] = ev
+        WAARN['ev'] = [{'bron': bron_e, 'w': [p[0] for p in paren]}, {'bron': bron_w, 'w': [p[1] for p in paren]}]
     else:
         meld(f"{fix['d']}: doelpunten niet in beide bronnen gelijk (ESPN {[(g['m'][0], g['naam']) for g in e['goals']]}, "
              f"{w['bron']} {[(g['m'][0], g['naam']) for g in w['goals']]}); niet ingevoerd")
@@ -524,9 +537,10 @@ def aanvulling(m, d, pers):
             for g in vel['ev']:
                 if g.get('id') in per: per[g['id']]['goals'] += 1
         vel['lu'] = lu
-    if not vel: return None
+    waarn = {k: [dict(x) for x in lijst] for k, lijst in WAARN.items()}
+    if not vel and not waarn: return None
     bronnen = [{'naam': f"ESPN {fix['d']}", 'url': e['url']}, bron_van(w)]
-    return vel, nieuwe, bronnen, fix
+    return vel, nieuwe, bronnen, fix, waarn
 
 
 def bron_van(x):
@@ -583,6 +597,7 @@ def main():
               [f"{k}: {'ja' if k in v else 'nee'}" for k in ('ht', 'a', 'rf', 'ev', 'lu', 'cd')]
         nieuw_items.append({'id': f'w{nr:04d}', 'type': 'nieuwe_wedstrijd', 'doel': f"{f['d']}|{f['o']}", 'label': f['n'],
                             'velden': v, 'bronnen': bronnen, 'door': 'automatisch', 'samenvatting': sam + MELDINGEN[:],
+                            **({'waarnemingen': {k: [dict(x) for x in lijst] for k, lijst in WAARN.items()}} if WAARN else {}),
                             'op': op, 'status': 'nieuw'})
         print('  ingevoerd:', ', '.join(sam))
 
@@ -591,13 +606,14 @@ def main():
         print(f"aanvullen {m['d']} {m['o']}")
         r = aanvulling(m, d, pers)
         if not r: continue
-        vel, nieuwe, bronnen, f = r
+        vel, nieuwe, bronnen, f, waarn = r
         personen_items(nieuwe, bronnen, f)
         nr += 1
-        sam = [f"aanvulling na het clubverslag: {', '.join(k for k in vel if k != 'lu')}"] + MELDINGEN[:]
+        sam = [f"aanvulling na het clubverslag: {', '.join(k for k in vel if k != 'lu') or 'alleen waarnemingen van de bronnen (twee-bronnenregel)'}"] + MELDINGEN[:]
         nieuw_items.append({'id': f'w{nr:04d}', 'type': 'wedstrijd', 'doel': m['wid'], 'label': f['n'], 'velden': vel,
-                            'bronnen': bronnen, 'door': 'automatisch', 'samenvatting': sam, 'op': op, 'status': 'nieuw'})
-        print('  aangevuld:', ', '.join(vel))
+                            'bronnen': bronnen, 'door': 'automatisch', 'samenvatting': sam,
+                            **({'waarnemingen': waarn} if waarn else {}), 'op': op, 'status': 'nieuw'})
+        print('  aangevuld:', ', '.join(vel) or 'alleen waarnemingen')
     if droog:
         print(json.dumps(nieuw_items, ensure_ascii=False, indent=1)); return
     if nieuw_items:

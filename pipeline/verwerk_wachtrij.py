@@ -4,7 +4,8 @@ Leest pipeline/beheer/wijzigingen.json (items met status 'nieuw'), controleert e
 in pipeline/beheer/beheer_data.json. Daarna:
   goedgekeurd → status 'verwerkt', reactie "Automatisch verwerkt …"
   fout        → status 'afgewezen', reactie met de reden (Dave ziet die in het tabblad Wachtrij)
-build_data.py past beheer_data.json als laatste laag toe (beheer_laag.py): Daves invoer wint.
+build_data.py past beheer_data.json als laatste laag toe (beheer_laag.py): Daves eigen invoer wint; automatische invoer en invoer
+uit bronnen (gezag 'bron', zie gezag.py) valt onder de twee-bronnenregel voor toeschouwers en doelpuntminuten.
 
 Draaien vanuit pipeline/ vóór build_data.py:  python3 verwerk_wachtrij.py
 Formaat van de wachtrij: beheer/LEESMIJ.md. Formaat van beheer_data.json: docs/DATAMODEL.md (Beheerlaag).
@@ -13,6 +14,7 @@ import json, os, re, sys
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import wedstrijd_ids as _wid
+import gezag as _gezag
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WACHTRIJ = os.path.join(HERE, 'beheer', 'wijzigingen.json')
@@ -65,11 +67,37 @@ def wedstrijd_ids(M):
     return _wid.ids_van(M)
 
 
+def herbereken_gezag(laag, items):
+    """Zet bij elk duel in de laag per veld het gezag (`rec['gezag']`) en de samengevoegde `waarnemingen`, afgeleid uit de items
+    die erbij horen (`rec['wijzigingen']`, in volgorde: een later item over hetzelfde veld bepaalt het gezag). Draait elke keer
+    opnieuw, dus ook oudere invoer krijgt het goed."""
+    per_id = {x['id']: x for x in items}
+    for deel in ('wedstrijden', 'nieuwe_wedstrijden'):
+        for rec in laag.get(deel, {}).values():
+            gz, wn = {}, []
+            for i in rec.get('wijzigingen', []):
+                it = per_id.get(i)
+                if not it: continue
+                g = _gezag.gezag_van(it)
+                for k in (it.get('velden') or {}):
+                    if k not in (it.get('overgeslagen') or []): gz[k] = g
+                if it.get('waarnemingen'): wn.append(it['waarnemingen'])
+            rec['gezag'] = gz
+            if wn: rec['waarnemingen'] = _gezag.voeg_waarnemingen_samen(*wn)
+            else: rec.pop('waarnemingen', None)
+
+
 def main():
     rij = lees(WACHTRIJ)
     if not rij: print('geen wachtrij'); return
     nieuw = [w for w in rij['wijzigingen'] if w.get('status') == 'nieuw']
-    if not nieuw: print('wachtrij: niets nieuw'); return
+    if not nieuw:
+        laag = lees(LAAG)
+        if laag:                                   # ook zonder nieuwe items: gezag en waarnemingen bijwerken (oudere invoer)
+            voor = json.dumps(laag, sort_keys=True)
+            herbereken_gezag(laag, rij['wijzigingen'])
+            if json.dumps(laag, sort_keys=True) != voor: schrijf(LAAG, laag); print('wachtrij: niets nieuw; gezag in de laag bijgewerkt'); return
+        print('wachtrij: niets nieuw'); return
     laag = lees(LAAG) or json.loads(json.dumps(LEEG_LAAG))
     for k, v in LEEG_LAAG.items(): laag.setdefault(k, json.loads(json.dumps(v)))
     d = lees(DATA)
@@ -149,11 +177,33 @@ def main():
         doel.setdefault('wijzigingen', []).append(w['id'])
         doel['op'] = w.get('op') or nu.strftime('%Y-%m-%dT%H:%M')
 
+    def wedstrijd_samenvoegen(rec, w, v, bronnen):
+        """Voegt een wedstrijd-item samen met het duel in de laag. Een item uit bronnen (gezag 'bron') overschrijft nooit een veld dat
+        Daves eigen invoer is (gezag 'dave'): zo'n veld blijft staan en wordt in `overgeslagen` en de reactie genoemd."""
+        g = _gezag.gezag_van(w)
+        if g == 'bron':
+            dave = {k for k, x in (rec.get('gezag') or {}).items() if x == 'dave' and k in (rec.get('velden') or {})}
+            weg = sorted(k for k in v if k in dave)
+            if weg:
+                v = {k: x for k, x in v.items() if k not in dave}
+                w['overgeslagen'] = weg
+                w.setdefault('samenvatting', []).append(f"niet overgenomen, want Daves eigen invoer: {', '.join(weg)}")
+        samenvoegen(rec, w, v, bronnen)
+        rec.setdefault('gezag', {}).update({k: g for k in v})
+
     verwerkt = afgewezen = 0
+    herbereken_gezag(laag, rij['wijzigingen'])
     for w in nieuw:
         try:
             typ, doel, v = w.get('type'), w.get('doel'), dict(w.get('velden') or {})
             bronnen = bronnen_van(w)
+            if w.get('gezag') not in (None, *_gezag.GEZAGEN): raise Afgewezen('gezag moet "dave" of "bron" zijn')
+            if w.get('besluit_dave') not in (None, True, False): raise Afgewezen('besluit_dave moet true of false zijn')
+            if w.get('waarnemingen') is not None:
+                if typ not in ('wedstrijd', 'nieuwe_wedstrijd'): raise Afgewezen('waarnemingen kan alleen bij een wedstrijd')
+                fout = _gezag.check_waarnemingen(w['waarnemingen'])
+                if fout: raise Afgewezen(fout)
+            w['gezag'] = _gezag.gezag_van(w)
             if typ == 'wedstrijd':
                 m = per_wid.get(doel)
                 if not m: raise Afgewezen(f'wedstrijd {doel} bestaat niet (meer)')
@@ -167,7 +217,7 @@ def main():
                     raise Afgewezen(f"speelduur {v['duur']} klopt niet (minuten reguliere speeltijd, bijv. 60 of 90)")
                 if v.get('verlenging') is not None and not (isinstance(v['verlenging'], int) and 0 <= v['verlenging'] <= 30):
                     raise Afgewezen(f"verlenging {v['verlenging']} klopt niet (0 tot 30 minuten)")
-                samenvoegen(laag['wedstrijden'].setdefault(sleutel, {}), w, v, bronnen)
+                wedstrijd_samenvoegen(laag['wedstrijden'].setdefault(sleutel, {}), w, v, bronnen)
             elif typ == 'amateur_wedstrijd':          # wijziging in een duel uit de brondata van de amateurtijd; doel = "datum|tegenstander"
                 if doel not in am_sleutels and not laag['amateur'].get(doel, {}).get('nieuw'): raise Afgewezen(f'amateurduel {doel} staat niet in de brondata (datum|tegenstander)')
                 check_amateur(v, False)
@@ -193,7 +243,7 @@ def main():
                 if sleutel in bestaand_dko and sleutel not in laag['nieuwe_wedstrijden']:
                     raise Afgewezen(f"deze wedstrijd ({v['d']} tegen {v['o']}) bestaat al; wijzig hem in plaats van hem nieuw in te voeren")
                 check_lijsten(v, v['gf'], v['ga'])
-                samenvoegen(laag['nieuwe_wedstrijden'].setdefault(sleutel, {}), w, v, bronnen)
+                wedstrijd_samenvoegen(laag['nieuwe_wedstrijden'].setdefault(sleutel, {}), w, v, bronnen)
             elif typ == 'persoon':
                 check_persoon_id(doel, 'persoon')
                 onbekend = set(v) - PERSOONSVELDEN
@@ -233,6 +283,8 @@ def main():
                 raise Afgewezen(f'onbekend type "{typ}"')
             w['status'] = 'verwerkt'
             w['reactie'] = f"Automatisch verwerkt op {nu.strftime('%d-%m-%Y %H:%M')} (beheer_data.json); staat na de bouw op de site."
+            if w.get('overgeslagen'):
+                w['reactie'] += f" Niet overgenomen, want Daves eigen invoer wint: {', '.join(w['overgeslagen'])}."
             if bronnen == [{'naam': ZONDER_BRON}]:
                 w['reactie'] += ' Er stond geen bron bij: vul die nog aan als je hem hebt.'
             verwerkt += 1
@@ -241,6 +293,7 @@ def main():
             w['reactie'] = f'Afgewezen: {e}. Pas het aan en zet het opnieuw in de wachtrij.'
             afgewezen += 1
         w['verwerkt_op'] = nu.strftime('%Y-%m-%dT%H:%M')
+    herbereken_gezag(laag, rij['wijzigingen'])
     for deel in laag.values():                                # ook oudere invoer: een echte bron vervangt "geen bron opgegeven"
         if not isinstance(deel, dict): continue
         for rec in deel.values():

@@ -1025,7 +1025,8 @@
    "op": "2026-12-12T10:10",
    "status": "verwerkt",
    "reactie": "Automatisch verwerkt op 12-12-2026 10:09 (beheer_data.json); staat na de bouw op de site.",
-   "verwerkt_op": "2026-12-12T10:09"
+   "verwerkt_op": "2026-12-12T10:09",
+   "besluit_dave": true
   },
   {
    "id": "w0014",

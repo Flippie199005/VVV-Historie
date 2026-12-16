@@ -6,6 +6,7 @@ verwerk_wachtrij.py). Schrijft pipeline/beheer/overschreven.json: waar Daves inv
 andere bronnen gaven (voor de datachats; die overschrijven dat niet, maar melden het aan Dave).
 """
 import bisect, json, os
+import gezag as _gz
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LAAG = os.path.join(HERE, 'beheer', 'beheer_data.json')
@@ -109,6 +110,7 @@ def selecties_na_aanvullen(_d):
 
 
 AM_AFWIJKINGEN = {}      # (sleutel, veld) → afwijking; toepassen() zet ze in overschreven.json
+ZONDER_BRON = 'beheerder (geen bron opgegeven)'
 
 
 def amateur_overlay(brondata):
@@ -183,13 +185,47 @@ def toepassen(_d):
     # wedstrijden
     M = _d['matches']
     per_sleutel = {f"{m['d']}|{m['o']}": m for m in M}
-    def zet_velden(m, velden, sleutel):
+    bron_keuzes, onbeslist = [], []
+
+    def twee_bronnen(m, k, waarde, rec, sleutel):
+        """Twee-bronnenregel (gezag.py) voor `a` en `ev` bij invoer uit bronnen: bevestigen twee of meer bronnen een andere waarde dan
+        het item, dan staat die; staat er al een waarde uit andere brondata, dan wint het item alleen met twee bronnen.
+        → de waarde die erin komt, of None als de bestaande waarde blijft."""
+        wn = (rec.get('waarnemingen') or {}).get(k) or []
+        n_rec = len([b for b in rec.get('bronnen', []) if b['naam'] != ZONDER_BRON])
+        if k == 'ev':
+            waarde, wijz = _gz.besluit_ev(waarde, wn, n_rec)
+            for w in wijz:
+                (bron_keuzes if w['reden'] == 'twee_bronnen' else onbeslist).append(
+                    {'sleutel': sleutel, 'veld': f"ev (doelpunt {w['nr']})", 'was': w['was'], 'nu': w['nu'],
+                     **({'bronnen': w['bronnen']} if w['reden'] == 'twee_bronnen' else {'waarnemingen': [{'bron': x['bron'], 'w': x['w'][w['nr'] - 1]} for x in wn if len(x['w']) == len(waarde)]})})
+            n_item = n_rec if not wn else sum(1 for x in wn if _gz.minuten(waarde) == x['w'])
+        else:
+            nieuw, reden = _gz.besluit_getal(waarde, wn, n_rec)
+            if reden:
+                (bron_keuzes if reden == 'twee_bronnen' else onbeslist).append(
+                    {'sleutel': sleutel, 'veld': k, 'was': waarde, 'nu': nieuw,
+                     **({'bronnen': sorted(x['bron'] for x in wn if x['w'] == nieuw)} if reden == 'twee_bronnen' else {'waarnemingen': wn})})
+            waarde = nieuw
+            n_item = n_rec if not wn else _gz.tel(waarde, wn)
+        oud = m.get(k)
+        if oud not in (None, '', []) and oud != waarde and n_item < 2:
+            onbeslist.append({'sleutel': sleutel, 'veld': k, 'was': 'andere brondata (blijft staan)', 'nu': waarde if not isinstance(waarde, list) else f'lijst van {len(waarde)}'})
+            return None
+        return waarde
+
+    def zet_velden(m, velden, sleutel, rec=None):
+        gz = (rec or {}).get('gezag') or {}
         for k, waarde in velden.items():
             if k in ('bronnen_weg', 'geen_selectielijst'): continue
             if k == 'lu' and waarde is not None: waarde = [_lu_regel(l, idx) for l in waarde]
             elif k in ('ev', 'cd') and waarde is not None: waarde = [_gebeurtenis(e, idx) for e in waarde]
+            van_dave = gz.get(k, 'dave') == 'dave'          # zonder gezag (oude invoer) geldt het als Daves invoer
+            if not van_dave and k in _gz.TWEEBRONNEN_VELDEN and waarde is not None:
+                waarde = twee_bronnen(m, k, waarde, rec, sleutel)
+                if waarde is None: continue
             oud = m.get(k)
-            if oud not in (None, '', []) and oud != waarde:
+            if van_dave and oud not in (None, '', []) and oud != waarde:
                 overschreven.append({'soort': 'wedstrijd', 'sleutel': sleutel, 'veld': k,
                                      'was': oud if not isinstance(oud, list) else f'lijst van {len(oud)}',
                                      'nu': waarde if not isinstance(waarde, list) else f'lijst van {len(waarde)}'})
@@ -207,13 +243,13 @@ def toepassen(_d):
             if pos and M[pos - 1].get('k') is not None: m['k'] = M[pos - 1]['k']   # clubnaam van toen
             M.insert(pos, m); per_sleutel[sleutel] = m
             m['src'] = {'beheer': 'nieuw'}
-        zet_velden(m, {k: x for k, x in rec['velden'].items() if k not in ('d', 'o')}, sleutel)
+        zet_velden(m, {k: x for k, x in rec['velden'].items() if k not in ('d', 'o')}, sleutel, rec)
         _bronnenlijst(m, rec['bronnen'], rec['velden'])
 
     for sleutel, rec in laag.get('wedstrijden', {}).items():
         m = per_sleutel.get(sleutel)
         if not m: raise SystemExit(f'beheer_data.json: wedstrijd {sleutel} bestaat niet meer (tegenstander of datum gewijzigd?)')
-        zet_velden(m, rec['velden'], sleutel)
+        zet_velden(m, rec['velden'], sleutel, rec)
         weg = set(rec['velden'].get('bronnen_weg') or [])
         if weg: m['bronnenlijst'] = [b for b in m.get('bronnenlijst', []) if b.get('naam') not in weg]
         _bronnenlijst(m, rec['bronnen'], rec['velden'])
@@ -228,10 +264,14 @@ def toepassen(_d):
     overschreven.extend(AM_AFWIJKINGEN.values())
     with open(OVERSCHREVEN, 'w', encoding='utf-8') as f:
         json.dump({'_uitleg': 'Gegenereerd door beheer_laag.py: waar Daves invoer (beheer_data.json) afwijkt van wat de andere '
-                              'bronnen gaven. Daves invoer wint (besluit 10-12-2026). Datachats overschrijven dit niet; '
+                              'bronnen gaven. Daves eigen invoer (beheerscherm, of een chat op uitdrukkelijk besluit van Dave) wint (besluit 10-12-2026; '
+                              'aangescherpt 16-12-2026). `afwijkingen` = alleen die invoer. Automatische invoer en invoer uit bronnen valt onder de '
+                              'twee-bronnenregel voor toeschouwers en doelpuntminuten (pipeline/gezag.py): `bron_keuzes` = waar twee of meer bronnen '
+                              'een andere waarde gaven en de site die volgt, `onbeslist` = één bron tegen één bron. Datachats overschrijven dit niet; '
                               'twijfel je, meld het in STATUS.md.',
-                   'afwijkingen': overschreven}, f, ensure_ascii=False, indent=1)
+                   'afwijkingen': overschreven, 'bron_keuzes': bron_keuzes, 'onbeslist': onbeslist}, f, ensure_ascii=False, indent=1)
         f.write('\n')
     print(f"beheerlaag: {len(laag.get('wedstrijden', {}))} wedstrijden, {len(laag.get('nieuwe_wedstrijden', {}))} nieuwe wedstrijden, "
           f"{len(laag.get('personen', {}))} personen, {len(laag.get('nieuwe_personen', {}))} nieuwe personen, "
-          f"{len(laag.get('selecties', {}))} selecties; {len(overschreven)} afwijkingen van andere bronnen")
+          f"{len(laag.get('selecties', {}))} selecties; {len(overschreven)} afwijkingen van andere bronnen door Daves invoer, "
+          f"{len(bron_keuzes)} bronkeuzes, {len(onbeslist)} onbeslist")

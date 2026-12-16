@@ -18,6 +18,13 @@ kaarten, toeschouwers of scheidsrechter. Die vult de invoer daarna zelf aan (**f
 zet hij een tweede item `wedstrijd` in de wachtrij met wat ESPN en Wikipedia gelijk geven (kaarten, scheidsrechter, toeschouwers,
 en de kaarten in de opstelling); om het uur, tot 3 dagen na de speeldatum, hoogstens 3 keer per duel (`aftrap.aanvullend`); na de eerste
 keer alleen zolang toeschouwers of scheidsrechter nog ontbreken (een aanvulling zet alleen in wat er nog niet staat). Staat het clubverslag er nog niet, maar Wikipedia wel, dan gaat het duel in één keer in met ESPN + Wikipedia.
+**Twee-bronnenregel (besluit Dave 16-12-2026):** de automatische invoer is gewone brondata, geen "beheerinvoer van Dave". Bij een verschil in
+toeschouwers of doelpuntminuten tussen ESPN en het clubverslag kiest hij niet voor één bron: hij zet ESPN er voorlopig in, noemt beide waarden in de
+`samenvatting` en legt per bron vast wat die gaf (`waarnemingen`, ook in fase 2 voor Wikipedia). De bouw (`beheer_laag.py`, `gezag.py`) laat de
+waarde staan die twee of meer bronnen geven; bevestigen twee bronnen de automatische waarde, dan blijft die. Eén bron tegen één blijft
+onbeslist (`overschreven.json` → `onbeslist`, waarschuwing in `check.py`) tot er een derde bron bij komt, bijvoorbeeld Transfermarkt of voetbal.com via een
+chat-item met `waarnemingen`. Alleen wat Dave zelf invoert (beheerscherm) of een chat op zijn uitdrukkelijk besluit (`besluit_dave: true`) wint van alle bronnen;
+zie `beheer/LEESMIJ.md` en `docs/DATAMODEL.md` (Beheerlaag). `scripts/tests.sh` draait ook `test_bronnen.py`.
 Het clubverslag telt voor de tweede-bronregel als onafhankelijke bron (club zelf; ESPN is een databureau). Kan het
 verslag niet worden gelezen of klopt de stand niet (doelpuntenlijst ≠ eindstand), dan wordt het genegeerd en wacht de invoer op
 Wikipedia: zo wordt het nooit slechter dan voorheen. Tot er een tweede bron is, toont het startscherm "uitslag volgt". Wat maar

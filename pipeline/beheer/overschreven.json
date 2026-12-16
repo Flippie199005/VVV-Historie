@@ -1,20 +1,6 @@
 {
- "_uitleg": "Gegenereerd door beheer_laag.py: waar Daves invoer (beheer_data.json) afwijkt van wat de andere bronnen gaven. Daves invoer wint (besluit 10-12-2026). Datachats overschrijven dit niet; twijfel je, meld het in STATUS.md.",
+ "_uitleg": "Gegenereerd door beheer_laag.py: waar Daves invoer (beheer_data.json) afwijkt van wat de andere bronnen gaven. Daves eigen invoer (beheerscherm, of een chat op uitdrukkelijk besluit van Dave) wint (besluit 10-12-2026; aangescherpt 16-12-2026). `afwijkingen` = alleen die invoer. Automatische invoer en invoer uit bronnen valt onder de twee-bronnenregel voor toeschouwers en doelpuntminuten (pipeline/gezag.py): `bron_keuzes` = waar twee of meer bronnen een andere waarde gaven en de site die volgt, `onbeslist` = één bron tegen één bron. Datachats overschrijven dit niet; twijfel je, meld het in STATUS.md.",
  "afwijkingen": [
-  {
-   "soort": "wedstrijd",
-   "sleutel": "2026-12-11|Almere City FC",
-   "veld": "ev",
-   "was": "lijst van 8",
-   "nu": "lijst van 8"
-  },
-  {
-   "soort": "wedstrijd",
-   "sleutel": "2026-12-11|Almere City FC",
-   "veld": "lu",
-   "was": "lijst van 16",
-   "nu": "lijst van 16"
-  },
   {
    "soort": "wedstrijd",
    "sleutel": "1976-08-29|De Graafschap",
@@ -49,14 +35,9 @@
    "veld": "a",
    "was": 2500,
    "nu": 1400
-  },
-  {
-   "soort": "wedstrijd",
-   "sleutel": "2026-12-11|Almere City FC",
-   "veld": "ev",
-   "was": "lijst van 8",
-   "nu": "lijst van 8"
   }
  ],
+ "bron_keuzes": [],
+ "onbeslist": [],
  "zonder_effect": []
 }

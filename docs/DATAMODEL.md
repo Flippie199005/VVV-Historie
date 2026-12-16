@@ -343,5 +343,15 @@ velden, doelpunten die niet optellen tot de uitslag, een onbekende VVV-speler in
 een ongeldige wisselcode, een ongeldige datum of wedstrijdtype, een nieuwe wedstrijd of persoon die al bestaat, een amateurduel dat niet in de brondata staat of geen bron heeft.
 Een doelpunt zonder speler of minuut mag (onbekend).
 
-`pipeline/beheer/overschreven.json` (gegenereerd): waar Daves invoer afwijkt van wat de andere bronnen gaven
-(`{soort, sleutel, veld, was, nu}`). Datachats overschrijven dit niet; twijfel → melden in STATUS.md.
+`pipeline/beheer/overschreven.json` (gegenereerd): waar Daves **eigen** invoer afwijkt van wat de andere bronnen gaven
+(`afwijkingen`: `{soort, sleutel, veld, was, nu}`). Datachats overschrijven dit niet; twijfel → melden in STATUS.md.
+Daarnaast (16-12-2026): `bron_keuzes` = waar twee of meer bronnen een andere waarde gaven dan een item uit bronnen en de site die volgt
+(`{sleutel, veld, was, nu, bronnen}`), en `onbeslist` = één bron tegen één (`check.py` waarschuwt).
+
+**Gezag en twee-bronnenregel (16-12-2026, besluit Dave; `pipeline/gezag.py`).** Elk wachtrij-item heeft een gezag: `dave` (invoer via het
+beheerscherm, `door` = naam van de beheerder, of `besluit_dave: true`) wint van alle bronnen; `bron` (`door` begint met `automatisch` of
+`chat`, of `gezag: "bron"`) is gewone brondata. Bij een duel in de laag (`wedstrijden`, `nieuwe_wedstrijden`) staat per veld het gezag in
+`gezag` (`{veld: "dave"|"bron"}`) en de samengevoegde `waarnemingen` (`{a: [{bron, w}], ev: [{bron, w: [minuten]}]}`); beide worden bij elke
+run van `verwerk_wachtrij.py` opnieuw uit de items afgeleid. Voor `a` en `ev` van invoer uit bronnen geldt: bevestigen twee of meer bronnen
+dezelfde andere waarde, dan staat die; staat het item er met twee bronnen, dan blijft het staan (ook boven bestaande brondata); één tegen één
+is `onbeslist`. Een item uit bronnen overschrijft nooit een veld met gezag `dave` (veld `overgeslagen` in het item).

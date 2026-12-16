@@ -1,0 +1,67 @@
+"""Test van gezag en de twee-bronnenregel (pipeline/gezag.py), de herkomst van wachtrij-items (verwerk_wachtrij.herbereken_gezag)
+en het vastleggen van waarnemingen bij de automatische invoer (wedstrijd_invoeren.samenvoegen). Geen netwerk nodig.
+Draaien: python3 pipeline/test_bronnen.py"""
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gezag as g
+import verwerk_wachtrij as vw
+import wedstrijd_invoeren as wi
+
+fouten = []
+def eis(naam, ok, extra=''):
+    print(('ok   ' if ok else 'FOUT ') + naam + (f'  {extra}' if not ok else ''))
+    if not ok: fouten.append(naam)
+
+W = lambda *x: [{'bron': f'b{i}', 'w': v} for i, v in enumerate(x)]
+# gezag van een item
+eis('gezag: beheerscherm (naam) = dave', g.gezag_van({'door': 'Dave'}) == 'dave' and g.gezag_van({'door': 'Dave Joosten'}) == 'dave')
+eis('gezag: automatisch = bron', g.gezag_van({'door': 'automatisch'}) == 'bron')
+eis('gezag: chat = bron, met besluit_dave = dave', g.gezag_van({'door': 'chat C'}) == 'bron' and g.gezag_van({'door': 'chat C', 'besluit_dave': True}) == 'dave')
+eis('gezag: uitdrukkelijk gezag wint', g.gezag_van({'door': 'automatisch', 'gezag': 'dave'}) == 'dave')
+# twee-bronnenregel, één getal
+eis('twee bronnen tegen één: andere waarde wint', g.besluit_getal(40, W(40, 38, 38)) == (38, 'twee_bronnen'))
+eis('item bevestigd door twee, één afwijkende bron: blijft', g.besluit_getal(38, W(38, 38, 40)) == (38, None))
+eis('één tegen één: onbeslist', g.besluit_getal(38, W(38, 40)) == (38, 'onbeslist'))
+eis('twee tegen twee: onbeslist', g.besluit_getal(38, W(38, 38, 40, 40)) == (38, 'onbeslist'))
+eis('zonder waarnemingen: niets te beslissen', g.besluit_getal(38, [], 2) == (38, None))
+# doelpuntminuten (Almere: club 40/81/88, ESPN en Wikipedia 38/80/87)
+ev, wijz = g.besluit_ev([{'m': '40'}, {'m': '81'}, {'m': '88'}], [{'bron': 'E', 'w': [38, 80, 87]}, {'bron': 'W', 'w': [38, 80, 87]}, {'bron': 'C', 'w': [40, 81, 88]}], 1)
+eis('ev: twee bronnen verbeteren alle drie de minuten', [x['m'] for x in ev] == ['38', '80', '87'] and len(wijz) == 3)
+ev, wijz = g.besluit_ev([{'m': 38}, {'m': '90+2'}], [{'bron': 'E', 'w': [38, 92]}, {'bron': 'W', 'w': [38, 92]}], 2)
+eis('ev: minuut met extra tijd blijft staan', [x['m'] for x in ev] == [38, '90+2'] and not wijz)
+ev, wijz = g.besluit_ev([{'m': 38}], [{'bron': 'E', 'w': [38, 50]}, {'bron': 'W', 'w': [40, 50]}], 1)
+eis('ev: bron met een ander aantal doelpunten telt niet mee', [x['m'] for x in ev] == [38] and wijz == [])
+eis('waarnemingen: onbekend veld wordt afgewezen', g.check_waarnemingen({'xx': []}) is not None)
+eis('waarnemingen: geldig', g.check_waarnemingen({'a': [{'bron': 'ESPN', 'w': 3000}], 'ev': [{'bron': 'ESPN', 'w': [11, 90]}]}) is None)
+eis('waarnemingen: negatief aantal wordt afgewezen', g.check_waarnemingen({'a': [{'bron': 'ESPN', 'w': -1}]}) is not None)
+# gezag per veld uit de items (herbereken_gezag): een later item bepaalt het veld, een overgeslagen veld telt niet
+items = [{'id': 'w1', 'door': 'automatisch', 'velden': {'ev': [], 'a': 1}, 'waarnemingen': {'a': [{'bron': 'E', 'w': 1}]}},
+         {'id': 'w2', 'door': 'chat C', 'besluit_dave': True, 'velden': {'a': 2}},
+         {'id': 'w3', 'door': 'automatisch', 'velden': {'a': 3, 'rf': 'X'}, 'overgeslagen': ['a'], 'waarnemingen': {'a': [{'bron': 'F', 'w': 3}]}}]
+laag = {'wedstrijden': {'2026-12-11|X': {'wijzigingen': ['w1', 'w2', 'w3']}}, 'nieuwe_wedstrijden': {}}
+vw.herbereken_gezag(laag, items)
+r = laag['wedstrijden']['2026-12-11|X']
+eis('gezag per veld: a blijft dave na een overgeslagen bron-item', r['gezag'] == {'ev': 'bron', 'a': 'dave', 'rf': 'bron'}, r['gezag'])
+eis('waarnemingen van alle items samengevoegd', [x['bron'] for x in r['waarnemingen']['a']] == ['E', 'F'])
+# automatische invoer: waarnemingen van ESPN en het clubverslag, minuut 2 minuten anders → ESPN voorlopig
+class Pers:
+    P = {}; nieuw = {}
+    def zoek(self, n): return None
+fix = {'d': '2026-12-11', 'o': 'Almere City FC', 'h': 0, 'c': 'C', 't': '20:00', 'n': 'Almere City - VVV-Venlo'}
+espn_g = lambda m, v, n: {'m': (str(m), m), 'naam': n, 'vvv': v, 'f': None}
+club_g = lambda m, v, n: {'m': (None, m), 'naam': n, 'vvv': v, 'f': None}
+e = {'vvv_thuis': False, 'thuis': 2, 'uit': 1, 'ht': (2, 0), 'a': 3281, 'rf': None, 'url': 'u', 'bron': 'ESPN', 'kaarten': [], 'wissels': [], 'basis': [],
+     'goals': [espn_g(11, True, 'Edhy Zuliani'), espn_g(19, False, 'Marley Dors'), espn_g(38, False, 'Ferdy Druijf')]}
+c = {'vvv_thuis': False, 'thuis': 2, 'uit': 1, 'ht': (2, 0), 'a': 3300, 'rf': None, 'url': 'https://x/nieuws/y', 'bron': 'vvv-venlo.nl', 'titel': 't', 'kaarten': [], 'wissels': [], 'basis': [],
+     'goals': [club_g(11, True, 'Edhy Zuliani'), club_g(19, False, 'Marley Dors'), club_g(40, False, 'Ferdy Druijf')]}
+v, _ = wi.samenvoegen(fix, e, c, Pers())
+eis('invoer: bij 2 minuten verschil staat ESPN er voorlopig in', v and [x['m'] for x in v['ev']] == ['11', '19', '38'] and v['a'] == 3281)
+eis('invoer: waarnemingen per bron voor ev en a', wi.WAARN.get('ev') == [{'bron': 'ESPN 2026-12-11', 'w': [11, 19, 38]}, {'bron': 'vvv-venlo.nl – t', 'w': [11, 19, 40]}]
+    and [x['w'] for x in wi.WAARN.get('a', [])] == [3281, 3300], wi.WAARN)
+eis('invoer: beide waarden staan in de meldingen', any('38' in m and '40' in m for m in wi.MELDINGEN) and any('3281' in m and '3300' in m for m in wi.MELDINGEN))
+c['goals'][2] = club_g(45, False, 'Ferdy Druijf')
+v, _ = wi.samenvoegen(fix, e, c, Pers())
+eis('invoer: 7 minuten verschil → doelpunten niet ingevoerd', v and 'ev' not in v)
+
+print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
+sys.exit(1 if fouten else 0)

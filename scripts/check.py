@@ -131,7 +131,11 @@ try:
             warnings.append(f"beheerinvoer zonder bron ({len(_zb)}): {', '.join(_zb[:5])}{' …' if len(_zb) > 5 else ''} (bron aanvullen in het beheerscherm)")
     _ov = _o.path.join(_o.path.dirname(__file__), "..", "pipeline", "beheer", "overschreven.json")
     if _o.path.exists(_ov):
-        _ze = _j.load(open(_ov, encoding="utf-8")).get("zonder_effect") or []
+        _ovj = _j.load(open(_ov, encoding="utf-8"))
+        _ob = _ovj.get("onbeslist") or []
+        if _ob:
+            warnings.append(f"twee-bronnenregel onbeslist ({len(_ob)}): " + ", ".join(f"{z['sleutel']} {z['veld']}" for z in _ob[:4]) + " (één bron tegen één; meer bronnen nodig, zie overschreven.json)")
+        _ze = _ovj.get("zonder_effect") or []
         if _ze:
             warnings.append(f"selectie-acties zonder effect ({len(_ze)}): " + ", ".join(f"{z['speler']} {z['actie']} {z['seizoen']}" for z in _ze[:5]))
     _wp = _o.path.join(_o.path.dirname(__file__), "..", "pipeline", "beheer", "wijzigingen.json")

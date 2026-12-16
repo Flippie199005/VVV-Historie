@@ -120,6 +120,19 @@ De verwerking staat in `pipeline/beheer/beheer_data.json`; zie `docs/DATAMODEL.m
 }
 ```
 
+**Gezag (16-12-2026).** `door` bepaalt wie er gezag heeft over de velden van een item: een naam (het beheerscherm zet de naam van de
+beheerder, bijv. `Dave`) = **Daves eigen invoer**, die wint van alle bronnen. `door` die begint met `automatisch` (de automatische
+invoer) of `chat` (een datachat die zelf uit bronnen invoert) = **invoer uit bronnen**: gewone brondata, voor `a` (toeschouwers) en
+`ev` (doelpuntminuten) geldt de twee-bronnenregel (zie hieronder). Een chat die iets invoert op een uitdrukkelijk besluit van Dave over
+precies die waarde, zet `"besluit_dave": true` bij het item; dan geldt het als Daves eigen invoer. Een item uit bronnen overschrijft nooit
+een veld dat Daves eigen invoer is (de reactie noemt het veld; `overgeslagen` in het item). `gezag` (`dave` of `bron`) mag ook uitdrukkelijk.
+
+Een item uit bronnen mag `waarnemingen` hebben: wat elke bron afzonderlijk gaf, zodat de bouw kan tellen:
+`"waarnemingen": {"a": [{"bron": "ESPN 2026-12-11", "w": 3281}, …], "ev": [{"bron": "ESPN 2026-12-11", "w": [11, 19, 38, …]}, …]}`
+(`ev`: minuten van alle doelpunten in volgorde; een bron met een ander aantal doelpunten telt niet mee). Bevestigen twee of meer bronnen
+dezelfde andere waarde dan het item, dan staat die waarde (`overschreven.json` → `bron_keuzes`); staat het item er met twee bronnen, dan
+blijft het staan. Eén bron tegen één blijft onbeslist (`onbeslist`, een waarschuwing in `check.py`).
+
 - `type`:
   - `wedstrijd`: `doel` is de wedstrijd-ID (datum, of `datum-2` voor de tweede wedstrijd op die dag).
   - `nieuwe_wedstrijd`: `doel` is de datum; `velden` bevat ook `d`, `c`, `h`, `o`, `gf`, `ga`.
@@ -161,4 +174,5 @@ de wachtrij met `door: automatisch`, bronnen ESPN en het clubverslag van vvv-ven
 Wikipedia). In `samenvatting` staat welke velden erin zitten en wat er ontbreekt omdat maar één bron het gaf of de bronnen
 verschilden. Het clubverslag geeft geen kaarten, toeschouwers of scheidsrechter: zodra Wikipedia het duel heeft, volgt vanzelf één
 tweede item (`wedstrijd`, `door: automatisch`) met wat ESPN en Wikipedia gelijk geven. Wat dan nog ontbreekt, vul je aan met een
-gewone wijziging op die wedstrijd; jouw invoer wint altijd.
+gewone wijziging op die wedstrijd; jouw eigen invoer wint altijd. De automatische invoer legt bij elke bron vast wat die gaf
+(`waarnemingen`) en kiest bij een verschil niet tussen ESPN en het clubverslag: de bouw volgt de waarde die twee of meer bronnen geven.
