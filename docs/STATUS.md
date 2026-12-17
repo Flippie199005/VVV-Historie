@@ -1410,6 +1410,10 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   (`bestand`, `duur`, `hoofdstukken`; uitleg in `site/claude/verhalen/LEESMIJ.md`). De speler staat boven de tekst, met een
   knop per hoofdstuk. Eerste: Jo van Daalen (`site/claude/verhalen/audio/jo-van-daalen.mp3`, 30 minuten, 12 hoofdstukken,
   14 MB). Het bestand staat in de repository; wil E het later op R2, dan hoeft alleen `bestand` een volledig adres te worden.
+- Luisterverhalen (17-12-2026, opdracht Dave): ook de bekerwinst van 1959 en de promotie op de Wageningse Berg in 1976
+  hebben een luisterverhaal met dezelfde vertelstem en subtiel gereconstrueerde sfeergeluiden (geen originele archiefopnamen).
+  `bekerjaar-1959.mp3` (9:57, 10 hoofdstukken) en `wageningen-1976.mp3` (24:42, 16 hoofdstukken) staan naast Jo van Daalen
+  in `site/claude/verhalen/audio/`, als mono MP3 (64 kbps). De tussenstand 2–1 in de bekerfinale is in de opname gecorrigeerd.
 
 **Openstaand**
 - —
