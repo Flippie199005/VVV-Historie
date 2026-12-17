@@ -98,6 +98,78 @@
      "naam": "Dagblad voor Noord-Limburg 1954-08-23"
     }
    ]
+  },
+  "1992-02-26": {
+   "begin": "tegen",
+   "vvv": [
+    {
+     "p": "Jay Driessen",
+     "r": 1
+    },
+    {
+     "p": "Werner Smits",
+     "r": 1
+    },
+    {
+     "p": "Stefan Venetiaan",
+     "r": 1
+    },
+    {
+     "p": "Geert Braem",
+     "r": 0
+    },
+    {
+     "p": "Michel Haan",
+     "r": 0,
+     "hoe": "gestopt"
+    }
+   ],
+   "tegen": [
+    {
+     "p": "Vurens",
+     "r": 1
+    },
+    {
+     "p": "Michel Valke",
+     "r": 1
+    },
+    {
+     "p": "Michel van der Gaag",
+     "r": 0,
+     "hoe": "naast/over"
+    },
+    {
+     "p": "Dennis de Nooijer",
+     "r": 1
+    },
+    {
+     "p": "Ron van den Berg",
+     "r": 1
+    }
+   ],
+   "bronnen": [
+    {
+     "naam": "Limburgsch Dagblad 1992-02-27 – Ontgoocheling in Venlo",
+     "url": "http://resolver.kb.nl/resolve?urn=ddd:010637295:mpeg21:a0321"
+    },
+    {
+     "naam": "NRC Handelsblad 1992-02-27 – Scorebord betaald voetbal",
+     "url": "http://resolver.kb.nl/resolve?urn=KBNRC01:000029497:mpeg21:a0220"
+    },
+    {
+     "naam": "Nieuwsblad van het Noorden 1992-02-27",
+     "url": "http://resolver.kb.nl/resolve?urn=ddd:011019888:mpeg21:a0303"
+    },
+    {
+     "naam": "Algemeen Dagblad 1992-02-27 – Geluk met Sparta",
+     "url": "http://resolver.kb.nl/resolve?urn=KBPERS01:003549023:mpeg21:a00160"
+    },
+    {
+     "naam": "Het Parool 1992-02-27 – VVV strandt na strafschoppen",
+     "url": "http://resolver.kb.nl/resolve?urn=ABCDDD:010846146:mpeg21:a0254"
+    }
+   ],
+   "notitie": "In de uitslagenblokken staat \"Van der Gaaf\" (= Michel van der Gaag). Braem schoot volgens LD, NRC en NvhN op de lat (LD: onderkant van de lat), volgens het Parool kon hij net als Haan doelman Metgod niet passeren; daarom zonder \"hoe\". Voornaam van Vurens staat niet in de bronnen."
   }
  }
 }
