@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 3214,
+ "_hoogste_id_ooit": 3215,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -92921,6 +92921,34 @@
     {
      "type": "seizoen",
      "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b3215",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=VY6hHdJEBt0",
+   "datum": "1985-06-02",
+   "bijschrift": "Beelden van het doelpunt van Remy Reynierse in FC VVV – Eindhoven (2-1), competitie, 2 juni 1985: de strafschop in de slotminuut waarmee FC VVV naar de eredivisie promoveerde.",
+   "bron": "YouTube, kanaal venlonaren (geüpload 1 september 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1985-06-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1984-1985"
+    },
+    {
+     "type": "persoon",
+     "id": "remy-reynierse"
     }
    ]
   }
