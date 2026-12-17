@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 3213,
+ "_hoogste_id_ooit": 3214,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -92894,6 +92894,33 @@
     {
      "type": "seizoen",
      "id": "2003-2004"
+    }
+   ]
+  },
+  {
+   "id": "b3214",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=zYAsxW54Fm8",
+   "datum": "2019-01-15",
+   "bijschrift": "Wedstrijdbeelden (25 min. 16) van VVV-Venlo – SV Straelen (2-0), oefenduel, 15 januari 2019. Opname van een spelersmakelaar, gericht op twee Japanse spelers van Straelen; de video noemt het duel SV Straelen – VVV.",
+   "bron": "YouTube, kanaal Ducoffre Sports Management (geüpload 16 januari 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 1516
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2019-01-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
     }
    ]
   }
