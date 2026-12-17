@@ -51167,6 +51167,863 @@
     "Gijs Nass"
    ],
    "spelers_notitie": "Gijs Nass volgens de krant: Nass kan het doel niet vinden uit een afgemeten voorzet. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+  },
+  {
+   "seizoen": "1916-1917",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "MSV",
+   "d": "1916-09-03",
+   "gf": 0,
+   "ga": 7,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1916-09-05",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1916&minr=1974301&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Voor de start van de competitie (8-10-1916), dus vermoedelijk vriendschappelijk. Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 05-09-1916 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 03-09-1916."
+  },
+  {
+   "seizoen": "1916-1917",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "RVV",
+   "d": "1916-09-17",
+   "gf": 2,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1916-09-19",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1916&minr=1974325&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Voor de start van de competitie (8-10-1916), dus vermoedelijk vriendschappelijk. Het krantenverslag spreekt van de Roermondse achterhoede. Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 19-09-1916 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 17-09-1916."
+  },
+  {
+   "seizoen": "1916-1917",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "EVV",
+   "d": "1916-09-24",
+   "gf": 3,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1916-09-26",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1916&minr=1974337&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Staat in de lijst onder Vriendschappelijk. De OCR leest \"E.V.V.\"; de tegenstander is niet nader aangeduid. Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 26-09-1916 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 24-09-1916."
+  },
+  {
+   "seizoen": "1916-1917",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Helmond",
+   "d": "1917-04-22",
+   "gf": 3,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1917-04-24",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1917&minr=1974873&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Vermoedelijk vriendschappelijk: Helmond speelde niet in de 1e klasse Zuid en VVV won dat seizoen in de competitie geen enkel duel. Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 24-04-1917 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 22-04-1917."
+  },
+  {
+   "seizoen": "1923-1924",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Boxtel",
+   "d": "1923-09-23",
+   "gf": 1,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1923-09-25",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1923&minr=1978125&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 25-09-1923 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 23-09-1923."
+  },
+  {
+   "seizoen": "1923-1924",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Longa",
+   "d": "1923-09-30",
+   "gf": 0,
+   "ga": 3,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1923-10-02",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1923&minr=1978141&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 02-10-1923 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 30-09-1923."
+  },
+  {
+   "seizoen": "1923-1924",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "VOS",
+   "d": "1923-10-21",
+   "gf": 3,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1923-10-23",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1923&minr=1978199&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 23-10-1923 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 21-10-1923."
+  },
+  {
+   "seizoen": "1923-1924",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "TAC (Tegelen)",
+   "d": "1923-12-09",
+   "gf": 1,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1923-12-11",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1923&minr=1978327&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "De krant noemt dit \"Tweede klasse C\". Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 11-12-1923 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 09-12-1923."
+  },
+  {
+   "seizoen": "1923-1924",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Longa",
+   "d": "1924-03-16",
+   "gf": 0,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1924-03-18",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1924&minr=1978739&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "De krant noemt dit \"Tweede klas C\". Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 18-03-1924 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 16-03-1924."
+  },
+  {
+   "seizoen": "1923-1924",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "De Valk",
+   "d": "1924-03-23",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1924-03-25",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1924&minr=1978759&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "De krant noemt dit \"Tweede klas C\". Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 25-03-1924 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 23-03-1924."
+  },
+  {
+   "seizoen": "1923-1924",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "RFC Roermond",
+   "d": "1924-04-13",
+   "gf": 1,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1924-04-17",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1924&minr=1978826&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Datum afgeleid uit een donderdagkrant (zondag 13-04-1924); de returnwedstrijd in Venlo staat in de krant van 3-5-1924. Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 17-04-1924 (pagina 2, donderdag); de wedstrijd is gespeeld op zondag 13-04-1924."
+  },
+  {
+   "seizoen": "1923-1924",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "RFC Roermond",
+   "d": "1924-04-27",
+   "gf": 2,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1924-05-03",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1924&minr=1978871&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "De krant van zaterdag 3-5-1924 meldt dat de returnwedstrijd \"Zondag\" in Venlo is gespeeld; dat is zondag 27-04-1924. Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 03-05-1924 (pagina 3, zaterdag); de wedstrijd is gespeeld op zondag 27-04-1924."
+  },
+  {
+   "seizoen": "1924-1925",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "RFC Roermond",
+   "d": "1924-08-10",
+   "gf": 1,
+   "ga": 3,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1924-08-12",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1924&minr=1979067&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 12-08-1924 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 10-08-1924."
+  },
+  {
+   "seizoen": "1924-1925",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Juliana",
+   "d": "1924-09-14",
+   "gf": 1,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1924-09-16",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1924&minr=1979151&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Staat in de uitslagenlijst van vriendschappelijke wedstrijden aan het begin van het seizoen. Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 16-09-1924 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 14-09-1924."
+  },
+  {
+   "seizoen": "1924-1925",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "VOS",
+   "d": "1924-10-19",
+   "gf": 1,
+   "ga": 1,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1924-10-23",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1924&minr=1979259&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Datum afgeleid uit een donderdagkrant (zondag 19-10-1924). Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 23-10-1924 (pagina 2, donderdag); de wedstrijd is gespeeld op zondag 19-10-1924."
+  },
+  {
+   "seizoen": "1924-1925",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "PSV 2",
+   "d": "1924-10-26",
+   "gf": 3,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1924-10-31",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1924&minr=1979289&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Datum afgeleid uit een vrijdagkrant (zondag 26-10-1924). Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 31-10-1924 (pagina 11, vrijdag); de wedstrijd is gespeeld op zondag 26-10-1924."
+  },
+  {
+   "seizoen": "1924-1925",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "PSV 2",
+   "d": "1925-01-11",
+   "gf": 0,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1925-01-13",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1925&minr=1979556&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 13-01-1925 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 11-01-1925."
+  },
+  {
+   "seizoen": "1924-1925",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Roodborstjes",
+   "d": "1925-02-22",
+   "gf": 2,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1925-02-26",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1925&minr=1979676&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Datum afgeleid uit een donderdagkrant (zondag 22-02-1925). Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 26-02-1925 (pagina 1, donderdag); de wedstrijd is gespeeld op zondag 22-02-1925."
+  },
+  {
+   "seizoen": "1924-1925",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "RFC Roermond",
+   "d": "1925-05-10",
+   "gf": 1,
+   "ga": 7,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1925-05-12",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1925&minr=1979889&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 12-05-1925 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 10-05-1925."
+  },
+  {
+   "seizoen": "1925-1926",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "VSC (Tilburg)",
+   "d": "1925-11-15",
+   "gf": 1,
+   "ga": 1,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1925-11-17",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1925&minr=1980360&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "De OCR leest de tegenstander als \"V.S.C.\". Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 17-11-1925 (pagina 3, dinsdag); de wedstrijd is gespeeld op zondag 15-11-1925."
+  },
+  {
+   "seizoen": "1925-1926",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "VSC (Tilburg)",
+   "d": "1926-01-31",
+   "gf": 2,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1926-02-02",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1926&minr=1980676&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 02-02-1926 (pagina 2, dinsdag); de wedstrijd is gespeeld op zondag 31-01-1926."
+  },
+  {
+   "seizoen": "1925-1926",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "VOS",
+   "d": "1926-02-21",
+   "gf": 1,
+   "ga": 0,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1926-02-23",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1926&minr=1980746&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 23-02-1926 (pagina 6, dinsdag); de wedstrijd is gespeeld op zondag 21-02-1926."
+  },
+  {
+   "seizoen": "1925-1926",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 0,
+   "o": "Helmond",
+   "d": "1926-02-28",
+   "gf": 0,
+   "ga": 4,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1926-03-02",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1926&minr=1980778&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 02-03-1926 (pagina 2, dinsdag); de wedstrijd is gespeeld op zondag 28-02-1926."
+  },
+  {
+   "seizoen": "1925-1926",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Zaltbommel",
+   "d": "1926-03-07",
+   "gf": 5,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1926-03-09",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1926&minr=1980816&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 09-03-1926 (pagina 6, dinsdag); de wedstrijd is gespeeld op zondag 07-03-1926."
+  },
+  {
+   "seizoen": "1925-1926",
+   "tp": "A",
+   "competitie": "2e Klasse B Zuid",
+   "c": "C",
+   "h": 1,
+   "o": "Gudok",
+   "d": "1926-03-14",
+   "gf": 3,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1926-03-16",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1926&minr=1980851&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 16-03-1926 (pagina 5, dinsdag); de wedstrijd is gespeeld op zondag 14-03-1926."
+  },
+  {
+   "seizoen": "1925-1926",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "NOAD",
+   "d": "1926-06-06",
+   "gf": 0,
+   "ga": 0,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1926-06-08",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1926&minr=1981139&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Staat in de lijst van vriendschappelijke wedstrijden van zondag 6 juni; de OCR leest de tegenstander als \"N.Q.A.D.\". Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 08-06-1926 (pagina 4, dinsdag); de wedstrijd is gespeeld op zondag 06-06-1926."
+  },
+  {
+   "seizoen": "1927-1928",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "Roermond",
+   "d": "1927-07-31",
+   "gf": 1,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1927-08-01",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NKO_1927&minr=2208575&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 01-08-1927 (pagina 3, maandag); de wedstrijd is gespeeld op zondag 31-07-1927."
+  },
+  {
+   "seizoen": "1927-1928",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Roermond",
+   "d": "1927-08-07",
+   "gf": 3,
+   "ga": 2,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1927-08-08",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NKO_1927&minr=2208605&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 08-08-1927 (pagina 3, maandag); de wedstrijd is gespeeld op zondag 07-08-1927."
+  },
+  {
+   "seizoen": "1927-1928",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "Quick (Nijmegen)",
+   "d": "1927-08-21",
+   "gf": 2,
+   "ga": 7,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1927-08-23",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NKO_1927&minr=2208670&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 23-08-1927 (pagina 6, dinsdag); de wedstrijd is gespeeld op zondag 21-08-1927."
+  },
+  {
+   "seizoen": "1929-1930",
+   "tp": "A",
+   "c": "V",
+   "h": 1,
+   "o": "FC Neuss",
+   "d": "1929-09-08",
+   "gf": 2,
+   "ga": 3,
+   "plaats": "Venlo",
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1929-09-10",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NMR_1929&minr=1984881&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 10-09-1929 (pagina 6, dinsdag); de wedstrijd is gespeeld op zondag 08-09-1929."
+  },
+  {
+   "seizoen": "1931-1932",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "De Valk",
+   "d": "1931-12-27",
+   "gf": 3,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1931-12-30",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NKO_1931&minr=2094800&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "De Valk zat in 1931-32 niet in de klasse van VVV en de competitie van VVV staat al volledig in de data, dus vermoedelijk vriendschappelijk (tweede kerstdag-weekend). De OCR leest \"Da Valk\". Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 30-12-1931 (pagina 4, woensdag); de wedstrijd is gespeeld op zondag 27-12-1931."
+  },
+  {
+   "seizoen": "1932-1933",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "RFC Roermond",
+   "d": "1932-07-31",
+   "gf": 2,
+   "ga": 2,
+   "bronnen": [
+    {
+     "naam": "De Nieuwe Koerier",
+     "datum": "1932-08-01",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=NKO_1932&minr=2096668&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in De Nieuwe Koerier van 01-08-1932 (pagina 5, maandag); de wedstrijd is gespeeld op zondag 31-07-1932."
+  },
+  {
+   "seizoen": "1947-1948",
+   "tp": "A",
+   "c": "O",
+   "h": 0,
+   "o": "Blerick",
+   "d": "1948-04-25",
+   "gf": 1,
+   "ga": 3,
+   "bronnen": [
+    {
+     "naam": "Maas- en Roerbode",
+     "datum": "1948-04-26",
+     "rubriek": "Uitslagenlijst",
+     "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=MAR_1948&minr=2130127&miview=ldt",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in Maas- en Roerbode van 26-04-1948 (pagina 4, maandag); de wedstrijd is gespeeld op zondag 25-04-1948."
   }
  ],
  "trainers": {

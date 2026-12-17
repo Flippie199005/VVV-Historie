@@ -412,6 +412,24 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Amateurduels in `pipeline/amateur/wedstrijden.json`, aangevuld met voetbalarchieven.nl
   (eindstanden 1911-12 t/m 1953-54). De 9 KNVB-duels van najaar 1954 als amateurduel.
 
+- Krantenarchief Gemeentearchief Roermond (17-12-2026, opdracht Dave): de uitslagen van VVV in de Roermondse kranten 1903-1950
+  (De Nieuwe Koerier, Maas- en Roerbode; OCR "V V V", "V.V.V." enz.) doorzocht en vergeleken met de brondata. **33 nieuwe duels** in
+  `amateur/wedstrijden.json`, allemaal alleen uitslag, `één bron`, met de krantendatum en de archiefscan als bron. De datum van
+  de wedstrijd is afgeleid (de krant van maandag/dinsdag meldt de uitslag van de zondag ervoor; bij donderdag- en vrijdagkranten staat
+  dat in `datum_notitie`). Gaten die hiermee zijn gevuld: seizoen 1923-24 en 1924-25 (competitie 2e klasse B, nog bijna leeg),
+  1925-26 (6 duels), vriendschappelijke duels 1916-17, 1924-1927, 1929, 1932 en Blerick–VVV 25-4-1948.
+  Gecontroleerd tegen de eindstanden: 1915-16, 1916-17 en 1931-32 waren al volledig (een duel dat daar niet in paste is
+  vriendschappelijk ingevoerd of weggelaten); 1923-24, 1924-25 en 1925-26 blijven binnen de punten en doelpunten van de eindstand.
+  - **Niet ingevoerd (twijfel over datum, opponent of soort), open voor B:** TSV–VVV 0-1 (krant 16-2-1924, zaterdag; datum
+    onzeker), MVV II–VVV 2-2 (7-9-1924), VVV–Middelburg 0-0 gestaakt (15-3-1925) en VVV–Preussen Duisburg 2-0 (15-3-1925),
+    VVV–De Valk 3-1 (krant donderdag 26-3-1925), VVV–ZAC 1-5 (29-3-1925), L. Spielverein–VVV 1-4 (12-4-1925, Pasen),
+    Alliance–VVV 1-0 (26-4-1925), toernooi 12-8-1923 (VVV–Lobberich 1-0, finale VVV–TAC 2-1 n.v.), ADO–VVV 4-1 (13-5-1928),
+    VVV–Wilhelmina 1-1 (19-12-1915), VVV–R.T.V. 8-0 (20-2-1916), VVV–Willem II 2-2 (krant 3-11-1921), VVV–Noad 0-0 (krant 9-2-1922),
+    Vlissingen–VVV 0-1 en VVV–Vlissingen 0-0 (mei 1917), juni-toernooi 1947 (Sparta, finale Theole 7-2). Voor deze duels is een
+    tweede bron of de scan nodig.
+  - **Afwijkingen die niet zijn aangepast:** TAC–VVV 4-1 (krant 19-2-1934) tegenover 1-1 op 18-2-1934 in de brondata; Feyenoord–VVV
+    2-2 (25-8-1947) staat in de brondata als thuisduel; de OCR van VVV–Wilhelmina 1-9 (25-11-1940) is waarschijnlijk 1-3.
+
 - Oefen- en toernooiduels 1937–1940 (15-12-2026, opdracht Dave, uit het onderzoek "alle oefenwedstrijden 1937 t/m 1940"
   via de KB SRU-API: NVC, Limburgsch Dagblad, De Limburger, Limburger Koerier, De Zuid-Willemsvaart, Prov. Geldersche,
   Prov. Noordbrabantsche). **21 nieuwe duels** in `amateur/wedstrijden.json`, alle `c: "V"`, zonder opstellingen (alleen
