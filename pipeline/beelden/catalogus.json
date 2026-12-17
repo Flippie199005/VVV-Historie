@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 3215,
+ "_hoogste_id_ooit": 3269,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -92949,6 +92949,1272 @@
     {
      "type": "persoon",
      "id": "remy-reynierse"
+    }
+   ]
+  },
+  {
+   "id": "b3216",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=QWAGA9kDM1w",
+   "datum": "2020-03-28",
+   "bijschrift": "Documentaire over het kampioenschap van VVV-Venlo in de Jupiler League 2008-2009 (45 min. 22).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 28 maart 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 2722
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "documentaire",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3217",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=hIDE0XMVRbo",
+   "datum": "2020-04-04",
+   "bijschrift": "Documentaire over de promotie van VVV-Venlo naar de Eredivisie in 2007 (32 min. 11).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 4 april 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 1931
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "documentaire",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2006-2007"
+    }
+   ]
+  },
+  {
+   "id": "b3218",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Zkewv02qB38",
+   "datum": "2017-06-22",
+   "bijschrift": "De huldiging van VVV-Venlo als kampioen van de Jupiler League 2016-2017 (27 min. 31).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 22 juni 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 1651
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b3219",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=pZyNkmo34nI",
+   "datum": "2017-08-30",
+   "bijschrift": "Film van een supporter over het kampioenschap van VVV-Venlo in de Jupiler League 2016-2017 (20 min. 18).",
+   "bron": "YouTube, kanaal Teun Paulussen (geüpload 30 augustus 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 1218
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b3220",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6bJttodBhsA",
+   "datum": "2016-12-30",
+   "bijschrift": "Halfjaaroverzicht van VVV-Venlo in seizoen 2016-2017 (7 min. 07).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 30 december 2016)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 427
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "seizoensoverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b3221",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=5576Koj-6gQ",
+   "datum": "2017-04-23",
+   "bijschrift": "Aankomst van de spelers bij de huldiging van het kampioenschap 2016-2017; amateuropname van een supporter (4 min. 12).",
+   "bron": "YouTube, kanaal Kenny Peeters (geüpload 23 april 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 252
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b3222",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=5QL9yEIRvC4",
+   "datum": "2017-04-23",
+   "bijschrift": "De huldiging van het kampioenschap 2016-2017; amateuropname van een supporter (10 min. 14).",
+   "bron": "YouTube, kanaal Chefdoek (geüpload 23 april 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 614
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b3223",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=tlFjeBLploM",
+   "datum": "2020-01-04",
+   "bijschrift": "Kampioen 2016-2017: de spelers komen aan met de joeksmobiel; amateuropname van een supporter (3 min. 20).",
+   "bron": "YouTube, kanaal Lucas (geüpload 4 januari 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 200
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b3224",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=bJhld1dRmto",
+   "datum": "2017-04-22",
+   "bijschrift": "Aankomst en huldiging van VVV-Venlo na het kampioenschap van 21 april 2017; amateuropname van een supporter (15 min. 33).",
+   "bron": "YouTube, kanaal djens4me (geüpload 22 april 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 933
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b3225",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6S_rI3Zy9VE",
+   "datum": "2017-04-29",
+   "bijschrift": "Onderweg naar de huldiging vanuit de Baekmobiel, kampioenschap 2016-2017, amateuropname van een supporter (16 min. 01).",
+   "bron": "YouTube, supporterskanaal (geüpload 29 april 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 961
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    }
+   ]
+  },
+  {
+   "id": "b3226",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=VAlIlRKcBt0",
+   "datum": "2007-03-30",
+   "bijschrift": "Beelden van het kampioenschap van VVV in 1993 (2 min. 21).",
+   "bron": "YouTube, kanaal venlonaren (geüpload 30 maart 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 141
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1992-1993"
+    }
+   ]
+  },
+  {
+   "id": "b3227",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=fdpYYVdTbX8",
+   "datum": "2007-09-01",
+   "bijschrift": "Beelden van de promotie van VVV in 1985 (6 min. 17).",
+   "bron": "YouTube, kanaal venlonaren (geüpload 1 september 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 377
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "promotie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1984-1985"
+    }
+   ]
+  },
+  {
+   "id": "b3228",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=cmH6wLGYtN8",
+   "datum": "2007-05-29",
+   "bijschrift": "Feest in Venlo na de promotie naar de Eredivisie in 2007; amateuropname van een supporter (4 min. 32).",
+   "bron": "YouTube, kanaal MAKOL86 (geüpload 29 mei 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 272
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "promotie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2006-2007"
+    }
+   ]
+  },
+  {
+   "id": "b3229",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=8misT6LQLQY",
+   "datum": "2008-10-30",
+   "bijschrift": "Filmpje van een supporter over de promotie van VVV in 2007 (3 min. 35).",
+   "bron": "YouTube, kanaal 51tffl (geüpload 30 oktober 2008)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 215
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "promotie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2006-2007"
+    }
+   ]
+  },
+  {
+   "id": "b3230",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=NFK90nEgrwo",
+   "datum": "2007-05-28",
+   "bijschrift": "Sfeer op de Markt na de promotie in 2007; amateuropname van een supporter (2 min. 22).",
+   "bron": "YouTube, kanaal SSevyy (geüpload 28 mei 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 142
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "promotie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2006-2007"
+    }
+   ]
+  },
+  {
+   "id": "b3231",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=q1VW5WqcpZ0",
+   "datum": "2007-05-29",
+   "bijschrift": "Promotiefeest in Venlo in 2007; amateuropname van een supporter (3 min. 02).",
+   "bron": "YouTube, kanaal bartvdijck (geüpload 29 mei 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 182
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "promotie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2006-2007"
+    }
+   ]
+  },
+  {
+   "id": "b3232",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=OZBaVZk9lUk",
+   "datum": "2009-05-11",
+   "bijschrift": "De huldiging van VVV-Venlo als kampioen 2008-2009; amateuropname van een supporter (6 min. 52).",
+   "bron": "YouTube, kanaal Geert-Jan van Helden (geüpload 11 mei 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 412
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3233",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=zrRRTJg2rkw",
+   "datum": "2009-05-05",
+   "bijschrift": "Feest na afloop van de kampioenswedstrijd van 2009; amateuropname van een supporter (6 min. 08).",
+   "bron": "YouTube, kanaal Geert-Jan van Helden (geüpload 5 mei 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 368
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3234",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Wn-O-sog5iE",
+   "datum": "2009-04-25",
+   "bijschrift": "Kampioensfeest 2009; amateuropname van een supporter (1 min. 27).",
+   "bron": "YouTube, kanaal timied (geüpload 25 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 87
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3235",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=-o0uc9HEw-w",
+   "datum": "2009-04-25",
+   "bijschrift": "Opkomst van de spelers in De Koel bij het kampioenschap 2009; amateuropname van een supporter (2 min. 38).",
+   "bron": "YouTube, kanaal loeketoek (geüpload 25 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 158
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3236",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Jtno7dIFQKE",
+   "datum": "2009-04-26",
+   "bijschrift": "Kampioensfeest op de Markt in Venlo, 2009; amateuropname van een supporter (2 min. 37).",
+   "bron": "YouTube, kanaal Remco Lamboo (geüpload 26 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 157
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3237",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=A0OZVFi_gJs",
+   "datum": "2009-04-25",
+   "bijschrift": "Topscorer Sandro Calabro viert het kampioenschap van 2009; amateuropname van een supporter (1 min. 07).",
+   "bron": "YouTube, kanaal epica333 (geüpload 25 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 67
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3238",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=FLnswwdopXA",
+   "datum": "2009-04-26",
+   "bijschrift": "Compilatie van een supporter over het kampioenschap 2008-2009 (3 min. 10).",
+   "bron": "YouTube, kanaal 14BRIGATE14 (geüpload 26 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 190
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3239",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=EK3d8Knm8Oc",
+   "datum": "2010-02-26",
+   "bijschrift": "Beelden van het kampioenschap op 24 april 2009; amateuropname van een supporter (4 min. 21).",
+   "bron": "YouTube, kanaal sellebella (geüpload 26 februari 2010)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 261
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3240",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=cNE7yXymeZM",
+   "datum": "2009-04-25",
+   "bijschrift": "Kampioensfeest 2009; amateuropname van een supporter (2 min. 15).",
+   "bron": "YouTube, kanaal lljmberden (geüpload 25 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 135
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3241",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=9EJ7-Q2R9SM",
+   "datum": "2009-04-25",
+   "bijschrift": "Kampioensfeest 2009; amateuropname van een supporter (1 min. 03).",
+   "bron": "YouTube, kanaal lljmberden (geüpload 25 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 63
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3242",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6meJcaojAlQ",
+   "datum": "2009-04-25",
+   "bijschrift": "De spelers op de joeksmobiel onderweg naar de huldiging bij het stadhuis, 2009; amateuropname (1 min. 19).",
+   "bron": "YouTube, kanaal botjeti (geüpload 25 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 79
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3243",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=kNZyfavxPQ8",
+   "datum": "2009-04-28",
+   "bijschrift": "Kampioensfeest 2009 (deel 1); amateuropname van een supporter (1 min. 24).",
+   "bron": "YouTube, kanaal rickky002 (geüpload 28 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 84
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3244",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=yoEuj-KBsCQ",
+   "datum": "2009-04-28",
+   "bijschrift": "Kampioensfeest 2009 (deel 2); amateuropname van een supporter (2 min. 14).",
+   "bron": "YouTube, kanaal rickky002 (geüpload 28 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 134
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3245",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=k439wtGsB8I",
+   "datum": "2009-04-26",
+   "bijschrift": "De huldiging van 2009; amateuropname van een supporter (1 min. 51).",
+   "bron": "YouTube, kanaal hansjasen (geüpload 26 april 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 111
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3246",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=IovIgcenqpI",
+   "datum": "2009-12-24",
+   "bijschrift": "Alle doelpunten van VVV-Venlo uit de eerste seizoenshelft 2009-2010, compilatie van een supporter (9 min. 53).",
+   "bron": "YouTube, kanaal timied (geüpload 24 december 2009)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 593
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "seizoensoverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3247",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=GDJ_roZS2IQ",
+   "datum": "2014-06-11",
+   "bijschrift": "VVV wint een periodetitel in seizoen 2013-2014, gefilmd vanaf de tribune (3 min. 30).",
+   "bron": "YouTube, kanaal Fanpage VVV (geüpload 11 juni 2014)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 210
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "periodetitel",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2013-2014"
+    }
+   ]
+  },
+  {
+   "id": "b3248",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=CIk5dnUQO_4",
+   "datum": "2015-05-10",
+   "bijschrift": "VVV haalt alsnog de play-offs: feest in Venlo (L1 Nieuws) (1 min. 20).",
+   "bron": "YouTube, kanaal L1 Nieuws Archief (geüpload 10 mei 2015)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 80
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "nieuwsreportage",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2014-2015"
+    }
+   ]
+  },
+  {
+   "id": "b3249",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=i_DxK-YB1PU",
+   "datum": "2013-03-07",
+   "bijschrift": "Club TV van VVV-Venlo, uitgezonden op Eredivisie Live op 7 maart 2013 (15 min. 00).",
+   "bron": "YouTube, kanaal EyeMovement Media Producties (geüpload 7 maart 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 900
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "clubtv",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ]
+  },
+  {
+   "id": "b3250",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=dP5BROM2ZUw",
+   "datum": "2013-03-02",
+   "bijschrift": "Club TV van VVV-Venlo, uitgezonden op Eredivisie Live op 28 februari 2013 (15 min. 00).",
+   "bron": "YouTube, kanaal EyeMovement Media Producties (geüpload 2 maart 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 900
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "clubtv",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ]
+  },
+  {
+   "id": "b3251",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=tOhRpOqNNBE",
+   "datum": "2013-05-17",
+   "bijschrift": "Club TV: seizoensoverzicht 2012-2013 (15 min. 04).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 17 mei 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 904
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "seizoensoverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ]
+  },
+  {
+   "id": "b3252",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6n_8lAZvq1k",
+   "datum": "2013-05-23",
+   "bijschrift": "Club TV: terugblik op de play-offs van 2013 en de leukste momenten (15 min. 04).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 23 mei 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 904
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "seizoensoverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2012-2013"
+    }
+   ]
+  },
+  {
+   "id": "b3253",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=4a3lO0bIWCE",
+   "datum": "2016-09-06",
+   "bijschrift": "Seizoensoverzicht 2015-2016 (10 min. 04).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 6 september 2016)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 604
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "seizoensoverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2015-2016"
+    }
+   ]
+  },
+  {
+   "id": "b3254",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=lnDZ5daPDcE",
+   "datum": "2019-05-27",
+   "bijschrift": "Seizoensoverzicht 2018-2019 (4 min. 23).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 27 mei 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 263
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "seizoensoverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b3255",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=0_XcyqlpZgM",
+   "datum": "2019-05-31",
+   "bijschrift": "VVV TV: terugblik op seizoen 2018-2019 met trainer Maurice Steijn (41 min. 04).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 31 mei 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 2464
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "seizoensoverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b3256",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=mcD9S_iwEZA",
+   "datum": "2019-05-30",
+   "bijschrift": "Terugblik op seizoen 2018-2019, gemaakt door een supporter (1 min. 28).",
+   "bron": "YouTube, kanaal Unne Venlonaer (geüpload 30 mei 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 88
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "seizoensoverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b3257",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=-czUXBqcNlE",
+   "datum": "2021-05-22",
+   "bijschrift": "Alle doelpunten van VVV-Venlo in seizoen 2020-2021 (5 min. 15).",
+   "bron": "YouTube, kanaal TL Comps (geüpload 22 mei 2021)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 315
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "seizoensoverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2020-2021"
+    }
+   ]
+  },
+  {
+   "id": "b3258",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=V3DVw7sV-FQ",
+   "datum": "2024-03-06",
+   "bijschrift": "Alle doelpunten van VVV-Venlo in seizoen 2023-2024 tot maart 2024 (4 min. 26).",
+   "bron": "YouTube, kanaal Jamwinga (geüpload 6 maart 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 266
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "seizoensoverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2023-2024"
+    }
+   ]
+  },
+  {
+   "id": "b3259",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=1hCStkCIlsU",
+   "datum": "2018-03-15",
+   "bijschrift": "De doelpunten van Lennart Thy voor VVV-Venlo in seizoen 2017-2018 (3 min. 12).",
+   "bron": "YouTube, kanaal EFKES Eredivisie (geüpload 15 maart 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 192
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "seizoensoverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    },
+    {
+     "type": "persoon",
+     "id": "lennart-thy"
+    }
+   ]
+  },
+  {
+   "id": "b3260",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=8p8r4VJcLcI",
+   "datum": "2019-01-07",
+   "bijschrift": "Jaaroverzicht van VVV-Venlo over 2018 (3 min. 03).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 7 januari 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 183
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "jaaroverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    },
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    }
+   ]
+  },
+  {
+   "id": "b3261",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=eIB-h9qJKlw",
+   "datum": "2019-12-24",
+   "bijschrift": "Jaaroverzicht van VVV-Venlo over 2019 (3 min. 43).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 24 december 2019)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 223
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "jaaroverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2018-2019"
+    },
+    {
+     "type": "seizoen",
+     "id": "2019-2020"
+    }
+   ]
+  },
+  {
+   "id": "b3262",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=NPMZawYozJg",
+   "datum": "2017-12-21",
+   "bijschrift": "Jaaroverzicht van VVV-Venlo over 2017: van kampioen naar de Eredivisie (2 min. 44).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 21 december 2017)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 164
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "jaaroverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2016-2017"
+    },
+    {
+     "type": "seizoen",
+     "id": "2017-2018"
+    }
+   ]
+  },
+  {
+   "id": "b3263",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=d5YLz7fhVgs",
+   "datum": "2025-12-28",
+   "bijschrift": "Jaaroverzicht 2025 van VVV-Venlo (L1 Nieuws) (2 min. 22).",
+   "bron": "YouTube, kanaal L1 Nieuws Archief (geüpload 28 december 2025)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 142
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "jaaroverzicht",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2024-2025"
+    },
+    {
+     "type": "seizoen",
+     "id": "2025-2026"
+    }
+   ]
+  },
+  {
+   "id": "b3264",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=K-MuMqesz5Q",
+   "datum": "2007-08-31",
+   "bijschrift": "VVV 100 jaar (1903-2003) (6 min. 19).",
+   "bron": "YouTube, kanaal venlonaren (geüpload 31 augustus 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 379
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "historie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2002-2003"
+    }
+   ]
+  },
+  {
+   "id": "b3265",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=1kbne2qBCdM",
+   "datum": "2023-02-07",
+   "bijschrift": "VVV-Venlo viert zijn 120ste verjaardag (L1 Nieuws) (2 min. 11).",
+   "bron": "YouTube, kanaal L1 Nieuws Archief (geüpload 7 februari 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 131
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "historie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b3266",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=HFski1MYedU",
+   "datum": "2023-02-14",
+   "bijschrift": "Recap van de jubileumwedstrijd bij 120 jaar VVV (2 min. 05).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 14 februari 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 125
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "historie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2023-02-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "2022-2023"
+    }
+   ]
+  },
+  {
+   "id": "b3267",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=cZ9nDJYJpOk",
+   "datum": "2007-09-01",
+   "bijschrift": "Herman Teeuwen over de bekerwinst van 1959 op ADO (1 min. 39).",
+   "bron": "YouTube, kanaal venlonaren (geüpload 1 september 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 99
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "historie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    }
+   ]
+  },
+  {
+   "id": "b3268",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=fng4va2ydIc",
+   "datum": "2012-08-22",
+   "bijschrift": "Bekerwinnaars van 1959 terug in De Koel (2 min. 02).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 22 augustus 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 122
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "historie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    }
+   ]
+  },
+  {
+   "id": "b3269",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ECAGEm72aKI",
+   "datum": "2022-03-22",
+   "bijschrift": "Documentaire over 50 jaar De Koel, het stadion dat in 1972 in gebruik werd genomen (44 min. 02).",
+   "bron": "YouTube, kanaal VVV-Venlo (geüpload 22 maart 2022)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 2642
+   },
+   "toegevoegd": "2026-12-18",
+   "tags": [
+    "documentaire",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1972-1973"
     }
    ]
   }
