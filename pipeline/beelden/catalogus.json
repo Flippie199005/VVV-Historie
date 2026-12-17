@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 3186,
+ "_hoogste_id_ooit": 3213,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -92165,6 +92165,735 @@
     {
      "type": "seizoen",
      "id": "1979-1980"
+    }
+   ]
+  },
+  {
+   "id": "b3187",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=D5A5pQ7ybfQ",
+   "datum": "2004-03-19",
+   "bijschrift": "Wedstrijdbeelden (1 min. 35) van SC Cambuur – VVV-Venlo (0-2), competitie, 19 maart 2004.",
+   "bron": "YouTube, kanaal Ruppert Cambuur (geüpload 24 juni 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 95
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2004-03-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2003-2004"
+    }
+   ]
+  },
+  {
+   "id": "b3188",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=kKSWpng0SPc",
+   "datum": "1999-02-20",
+   "bijschrift": "Wedstrijdbeelden (11 min. 08) van FC Den Bosch – VVV-Venlo (3-0), competitie, 20 februari 1999.",
+   "bron": "YouTube, kanaal SFCANK1981 (geüpload 5 februari 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 668
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1999-02-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "1998-1999"
+    }
+   ]
+  },
+  {
+   "id": "b3189",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=N4_mRArTRTA",
+   "datum": "2001-08-24",
+   "bijschrift": "Wedstrijdbeelden (6 min. 18) van RBC Roosendaal – VVV-Venlo (2-0), competitie, 24 augustus 2001.",
+   "bron": "YouTube, kanaal Podcast de Luiten (geüpload 27 november 2024)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 378
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2001-08-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "2001-2002"
+    }
+   ]
+  },
+  {
+   "id": "b3190",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=XFp-qjlk3SU",
+   "datum": "1992-02-08",
+   "bijschrift": "Wedstrijdbeelden (1 min. 23) van VVV-Venlo – FC Dordrecht (3-2), competitie, 8 februari 1992.",
+   "bron": "YouTube, kanaal FC Dordrecht (geüpload 31 oktober 2016)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 83
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-02-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "1991-1992"
+    }
+   ]
+  },
+  {
+   "id": "b3191",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ivm2QCRKwsw",
+   "datum": "1999-03-13",
+   "bijschrift": "Wedstrijdbeelden (2 min. 33) van VVV-Venlo – FC Dordrecht (1-2), competitie, 13 maart 1999.",
+   "bron": "YouTube, kanaal FC Dordrecht (geüpload 31 oktober 2016)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 153
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1999-03-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1998-1999"
+    }
+   ]
+  },
+  {
+   "id": "b3192",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=slsHLMi6GAo",
+   "datum": "1997-10-18",
+   "bijschrift": "Wedstrijdbeelden (1 min. 18) van FC Dordrecht – VVV-Venlo (1-0), competitie, 18 oktober 1997.",
+   "bron": "YouTube, kanaal FC Dordrecht (geüpload 25 maart 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 78
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1997-10-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "1997-1998"
+    }
+   ]
+  },
+  {
+   "id": "b3193",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=1_0f-fn_oz4",
+   "datum": "2005-10-26",
+   "bijschrift": "Wedstrijdbeelden (7 min. 26) van FC Utrecht – VVV-Venlo (1-2), KNVB-beker, 26 oktober 2005.",
+   "bron": "YouTube, kanaal venlonaren (geüpload 30 maart 2007)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 446
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2005-10-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2005-2006"
+    }
+   ]
+  },
+  {
+   "id": "b3194",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=w-keILYGNLI",
+   "datum": "1991-11-03",
+   "bijschrift": "Wedstrijdbeelden (0 min. 56) van Sparta Rotterdam – VVV-Venlo (1-1), competitie, 3 november 1991.",
+   "bron": "YouTube, kanaal inthewinningmood (geüpload 14 september 2016)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 56
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-11-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "1991-1992"
+    }
+   ]
+  },
+  {
+   "id": "b3195",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Y1lOXVLQWHU",
+   "datum": "2004-04-12",
+   "bijschrift": "Wedstrijdbeelden (2 min. 26) van VVV-Venlo – Sparta Rotterdam (5-2), competitie, 12 april 2004.",
+   "bron": "YouTube, kanaal Sparta Rotterdam (geüpload 16 februari 2023)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 146
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2004-04-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "2003-2004"
+    }
+   ]
+  },
+  {
+   "id": "b3196",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=8cw7Xe_7qT4",
+   "datum": "2003-05-23",
+   "bijschrift": "Volledige wedstrijd (1 uur 36 min.) van VVV-Venlo – ADO Den Haag (0-3), competitie, 23 mei 2003. De kampioenswedstrijd van ADO Den Haag.",
+   "bron": "YouTube, kanaal Omroep West (geüpload 23 mei 2020)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 5762
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "volledige wedstrijd",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2003-05-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2002-2003"
+    }
+   ]
+  },
+  {
+   "id": "b3197",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=_Mfnd8FiIPU",
+   "datum": "2003-05-23",
+   "bijschrift": "Doelpunt (0 min. 16) uit VVV-Venlo – ADO Den Haag (0-3), competitie, 23 mei 2003.",
+   "bron": "YouTube, kanaal ADOfans (geüpload 24 augustus 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 16
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2003-05-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2002-2003"
+    }
+   ]
+  },
+  {
+   "id": "b3198",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=z0qHa9Dw3og",
+   "datum": "2003-05-23",
+   "bijschrift": "Doelpunt (0 min. 19) uit VVV-Venlo – ADO Den Haag (0-3), competitie, 23 mei 2003.",
+   "bron": "YouTube, kanaal ADOfans (geüpload 24 augustus 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 19
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2003-05-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2002-2003"
+    }
+   ]
+  },
+  {
+   "id": "b3199",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=ouyOntyOp1w",
+   "datum": "2003-05-23",
+   "bijschrift": "Doelpunt (0 min. 23) uit VVV-Venlo – ADO Den Haag (0-3), competitie, 23 mei 2003.",
+   "bron": "YouTube, kanaal ADOfans (geüpload 24 augustus 2012)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 23
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2003-05-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2002-2003"
+    }
+   ]
+  },
+  {
+   "id": "b3200",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=KjpVjMnlzXQ",
+   "datum": "1994-03-13",
+   "bijschrift": "Wedstrijdbeelden (7 min. 30) van VVV-Venlo – Ajax (0-1), competitie, 13 maart 1994.",
+   "bron": "YouTube, kanaal Gert-Jan Lagas (geüpload 20 april 2015)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 450
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1994-03-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1993-1994"
+    }
+   ]
+  },
+  {
+   "id": "b3201",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=cXUMcNRyJX8",
+   "datum": "1996-03-16",
+   "bijschrift": "Wedstrijdbeelden (0 min. 18) van AZ – VVV-Venlo (1-0), competitie, 16 maart 1996.",
+   "bron": "YouTube, kanaal AZ Video Archief (geüpload 16 maart 2026)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 18
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1996-03-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "1995-1996"
+    }
+   ]
+  },
+  {
+   "id": "b3202",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=BjYWEdfkHIo",
+   "datum": "2000-10-14",
+   "bijschrift": "Wedstrijdbeelden (4 min. 46) van SC Cambuur – VVV-Venlo (3-1), competitie, 14 oktober 2000.",
+   "bron": "YouTube, kanaal Ruppert Cambuur (geüpload 24 juni 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 286
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2000-10-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "2000-2001"
+    }
+   ]
+  },
+  {
+   "id": "b3203",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=jwI4whjA-FI",
+   "datum": "2001-11-23",
+   "bijschrift": "Wedstrijdbeelden (6 min. 16) van SC Cambuur – VVV-Venlo (3-1), competitie, 23 november 2001.",
+   "bron": "YouTube, kanaal Ruppert Cambuur (geüpload 24 juni 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 376
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2001-11-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "2001-2002"
+    }
+   ]
+  },
+  {
+   "id": "b3204",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=X3YKJt68xto",
+   "datum": "2002-04-19",
+   "bijschrift": "Wedstrijdbeelden (3 min. 56) van VVV-Venlo – SC Cambuur (2-1), competitie, 19 april 2002.",
+   "bron": "YouTube, kanaal Ruppert Cambuur (geüpload 24 juni 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 236
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2002-04-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "2001-2002"
+    }
+   ]
+  },
+  {
+   "id": "b3205",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=T9t0ydxY254",
+   "datum": "2002-08-30",
+   "bijschrift": "Wedstrijdbeelden (4 min. 49) van SC Cambuur – VVV-Venlo (4-1), competitie, 30 augustus 2002.",
+   "bron": "YouTube, kanaal Ruppert Cambuur (geüpload 24 juni 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 289
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2002-08-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "2002-2003"
+    }
+   ]
+  },
+  {
+   "id": "b3206",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=QLgLLEcLZj8",
+   "datum": "2003-10-03",
+   "bijschrift": "Wedstrijdbeelden (4 min. 41) van VVV-Venlo – SC Cambuur (4-0), competitie, 3 oktober 2003.",
+   "bron": "YouTube, kanaal Ruppert Cambuur (geüpload 24 juni 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 281
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2003-10-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "2003-2004"
+    }
+   ]
+  },
+  {
+   "id": "b3207",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=LDMeMFoZa_g",
+   "datum": "2003-02-26",
+   "bijschrift": "Wedstrijdbeelden (1 min. 37) van VVV-Venlo – SC Cambuur (1-1), competitie, 26 februari 2003.",
+   "bron": "YouTube, kanaal Ruppert Cambuur (geüpload 24 juni 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 97
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2003-02-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2002-2003"
+    }
+   ]
+  },
+  {
+   "id": "b3208",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=uRBLi7r0WF0",
+   "datum": "2004-11-01",
+   "bijschrift": "Wedstrijdbeelden (2 min. 14) van SC Cambuur – VVV-Venlo (0-1), competitie, 1 november 2004.",
+   "bron": "YouTube, kanaal Ruppert Cambuur (geüpload 24 juni 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 134
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2004-11-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2004-2005"
+    }
+   ]
+  },
+  {
+   "id": "b3209",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=Ea4MG_tL51g",
+   "datum": "2005-02-25",
+   "bijschrift": "Wedstrijdbeelden (7 min. 36) van VVV-Venlo – SC Cambuur (0-2), competitie, 25 februari 2005.",
+   "bron": "YouTube, kanaal Ruppert Cambuur (geüpload 24 juni 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 456
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2005-02-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "2004-2005"
+    }
+   ]
+  },
+  {
+   "id": "b3210",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=6-DQ_d_GCh8",
+   "datum": "2005-12-02",
+   "bijschrift": "Wedstrijdbeelden (12 min. 55) van SC Cambuur – VVV-Venlo (1-1), competitie, 2 december 2005.",
+   "bron": "YouTube, kanaal Ruppert Cambuur (geüpload 24 juni 2018)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 775
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2005-12-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2005-2006"
+    }
+   ]
+  },
+  {
+   "id": "b3211",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=cM0WCVUmfBI",
+   "datum": "2005-03-21",
+   "bijschrift": "Wedstrijdbeelden (1 min. 48) van MVV Maastricht – VVV-Venlo (0-0), competitie, 21 maart 2005.",
+   "bron": "YouTube, kanaal MVV Maastricht Fans (geüpload 26 februari 2016)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 108
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2005-03-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "2004-2005"
+    }
+   ]
+  },
+  {
+   "id": "b3212",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=oh_LClmaSRk",
+   "datum": "2004-03-26",
+   "bijschrift": "Doelpunt (0 min. 18) uit Fortuna Sittard – VVV-Venlo (1-4), competitie, 26 maart 2004. Doelpunt van Tom Timmermans.",
+   "bron": "YouTube, kanaal venlonaren1903 (geüpload 13 mei 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 18
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2004-03-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2003-2004"
+    }
+   ]
+  },
+  {
+   "id": "b3213",
+   "soort": "video",
+   "url": "https://www.youtube.com/watch?v=IwMtDApIq2A",
+   "datum": "2004-03-26",
+   "bijschrift": "Doelpunt (0 min. 28) uit Fortuna Sittard – VVV-Venlo (1-4), competitie, 26 maart 2004. Doelpunt van Martijn van Galen.",
+   "bron": "YouTube, kanaal venlonaren1903 (geüpload 13 mei 2013)",
+   "toestemming": "Ingesloten via YouTube; de video blijft bij de uploader.",
+   "formaat": {
+    "duur_s": 28
+   },
+   "toegevoegd": "2026-12-17",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2004-03-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "2003-2004"
     }
    ]
   }
