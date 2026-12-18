@@ -2511,6 +2511,29 @@
     "scheidsrechter"
    ],
    "notitie": "enige bron met de volledige opstelling; noemt geen bron"
+  },
+  {
+   "naam": "Haarlem's Dagblad",
+   "datum": "1968-06-22",
+   "link": "https://nha.courant.nu/issue/HD/1968-06-22/edition/null/page/13",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "aangekondigde opstelling (voor de wedstrijd): Swinkels - Van 't Hek, Pepels, Deenen (\"Beenen\"), Raats - Vercoulen, Horsels, Lowin - Orval, Derix, Van Elst"
+  },
+  {
+   "naam": "Haarlem's Dagblad",
+   "datum": "1968-06-24",
+   "link": "https://nha.courant.nu/issue/HD/1968-06-24/edition/null/page/9",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "doelpunt Frans Derix in minuut 32 (site: 42)"
+   ],
+   "notitie": "noemt linksbuiten Van Elst, Swinkels, Derix, Lowin, Verbong (invaller); 3-2 van Derix in de 41e minuut van de tweede helft"
   }
  ],
  "1968-06-26|Racing Club Heemstede": [
@@ -2526,7 +2549,8 @@
    "verschillen": [
     "3-2 van Burhenne in de 18e minuut na rust (site: 57e)",
     "2-2 door Horsels, die een schot van De Goede van richting veranderde (site: De Goede)"
-   ]
+   ],
+   "notitie": "noemt Burhenne \"invaller\"; ook Van 't Hek, Verbong, Derix, Swinkels, Horsels en Deenen"
   },
   {
    "naam": "De Volkskrant",
@@ -2574,9 +2598,35 @@
     "scheidsrechter"
    ],
    "verschillen": [
-    "Don Burhenne in de basis en Ton van Elst niet (site: aangekondigde opstelling met Van Elst, Burhenne invaller)"
+    "Don Burhenne in de basis, Ton van Elst niet (site: aangekondigde opstelling met Van Elst; Limburgsch Dagblad noemt Burhenne invaller)",
+    "doelpunt Jan Verbong in minuut 12 (site: 8)",
+    "doelpunt Frans Derix in minuut 16 (site: 14)",
+    "doelpunt Dick Meijer in minuut 49 (site: 48)",
+    "doelpunt Gerrie de Goede in minuut 53 (site: 55)",
+    "doelpunt Don Burhenne in minuut 64 (site: 57)",
+    "doelpunt Gerrie de Goede in minuut 78 (site: 85)"
    ],
-   "notitie": "geeft als opstelling Swinkels, Van 't Hek, Pepels, Deenen, Raats, Orval, Horsels, Lowin, Verbong, Derix, Burhenne; doelpunten VVV 12', 16', 64' (site: 8', 14', 57')"
+   "notitie": "geeft als opstelling Swinkels, Van 't Hek, Pepels, Deenen, Raats, Orval, Horsels, Lowin, Verbong, Derix, Burhenne"
+  },
+  {
+   "naam": "Haarlem's Dagblad",
+   "datum": "1968-06-27",
+   "link": "https://nha.courant.nu/issue/HD/1968-06-27/edition/null/page/27",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "doelpunt Jan Verbong in minuut 12 (site: 8)",
+    "doelpunt Frans Derix in minuut 16 (site: 14)",
+    "doelpunt Dick Meijer in minuut 49 (site: 48)",
+    "doelpunt Gerrie de Goede in minuut 53 (site: 55)",
+    "3-2 door Vercoulen in de 64e minuut (site: Burhenne, 57e)",
+    "doelpunt Gerrie de Goede in minuut 79 (site: 85)",
+    "2.000 toeschouwers (site: 2.500)"
+   ],
+   "notitie": "geen opstelling; noemt Horsels, Swinkels, Derix, Vercoulen"
   }
  ],
  "1978-05-06|Ferencváros": [

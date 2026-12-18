@@ -33,7 +33,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 0 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 55 |
-| Bronnen die afwijken van de site | 52 |
+| Bronnen die afwijken van de site | 53 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -1125,7 +1125,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (52)
+## Bronnen die afwijken van de site (53)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -1138,7 +1138,8 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - Alkmaar '54 - VVV: Nieuwe provinciale Groninger courant 1958-06-16: noemt VVV als thuisploeg (VVV—Alkmaar 2-3) (site: uitduel)
 - VVV - Feyenoord: Jubileumboek 75 jaar V.V.V. '03 1978: fotobijschrift noemt 1960 ('Cor de Meulemeester kopt VVV naar 1-0 overwinning'); de wedstrijd was op 6 mei 1962
 - VVV - Racing Club Heemstede: Limburgsch Dagblad 1968-06-27: 3-2 van Burhenne in de 18e minuut na rust (site: 57e); 2-2 door Horsels, die een schot van De Goede van richting veranderde (site: De Goede)
-- VVV - Racing Club Heemstede: Wikipedia – FC VVV in het seizoen 1967/68: Don Burhenne in de basis en Ton van Elst niet (site: aangekondigde opstelling met Van Elst, Burhenne invaller)
+- VVV - Racing Club Heemstede: Wikipedia – FC VVV in het seizoen 1967/68: Don Burhenne in de basis, Ton van Elst niet (site: aangekondigde opstelling met Van Elst; Limburgsch Dagblad noemt Burhenne invaller); doelpunt Jan Verbong in minuut 12 (site: 8); doelpunt Frans Derix in minuut 16 (site: 14); doelpunt Dick Meijer in minuut 49 (site: 48); doelpunt Gerrie de Goede in minuut 53 (site: 55); doelpunt Don Burhenne in minuut 64 (site: 57); doelpunt Gerrie de Goede in minuut 78 (site: 85)
+- VVV - Racing Club Heemstede: Haarlem's Dagblad 1968-06-27: doelpunt Jan Verbong in minuut 12 (site: 8); doelpunt Frans Derix in minuut 16 (site: 14); doelpunt Dick Meijer in minuut 49 (site: 48); doelpunt Gerrie de Goede in minuut 53 (site: 55); 3-2 door Vercoulen in de 64e minuut (site: Burhenne, 57e); doelpunt Gerrie de Goede in minuut 79 (site: 85); 2.000 toeschouwers (site: 2.500)
 - VVV - PEC Zwolle: Wikipedia – Tweede divisie 1968/69/Wedstrijden: doelpunten PEC Zwolle: Theo Kok, Jan Fiechter, Benny Carelsz (site: Theo Kok, Jan Fiechter, Puck van der Horst)
 - VVV - PEC Zwolle: De Volkskrant 1968-10-14: 4-3 van Carelsz (site: Van der Horst)
 - VVV - PEC Zwolle: Het Parool 1968-10-14: 4-3 van Carelsz (site: Van der Horst)
