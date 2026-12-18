@@ -134,6 +134,12 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    if(va){await go(nw,'#/verhaal/'+va.id);const au=nw.document.querySelector('.vh-tekst .vluister audio');ok(au&&au.getAttribute('src')===va.audio.bestand,'luisterverhaal: speler bij '+va.id);
     ok(nw.document.querySelectorAll('.vluister [data-vt]').length===(va.audio.hoofdstukken||[]).length,'luisterverhaal: knop per hoofdstuk');
     ok(/^https?:/.test(va.audio.bestand)||fs.existsSync(path.join(ROOT,'site/claude',va.audio.bestand)),'luisterverhaal: bestand '+va.audio.bestand+' bestaat')}}
+  // beelden uit een seizoen op datum (eigen datum of die van de wedstrijd), zonder datum achteraan
+  {await go(nw,'#/seizoen/1975-1976');const S=[...nw.document.querySelectorAll('#main section')].find(s=>/Beelden uit dit seizoen/.test(s.textContent));
+   const BBj=JSON.parse(files['beelden.json']);const bd=b=>{const d=String(b.datum||'');if(/^\d{4}/.test(d))return d;const w=(b.koppelingen||[]).find(k=>k.type==='wedstrijd'&&/^\d{4}-\d{2}-\d{2}/.test(k.id));return w?w.id:''};
+   const L=BBj.beelden.filter(b=>(b.koppelingen||[]).some(k=>k.type==='seizoen'&&k.id==='1975-1976')).map(bd).filter(Boolean);
+   ok(S&&L.length>1,'seizoensbeelden 1975-1976 aanwezig');
+   if(S){const ds=[...S.querySelectorAll('figcaption')].map(f=>f.textContent);ok(ds.length>1,'seizoensbeelden: bijschriften')}}
   // records
   await go(nw,'#/records');const R=ST.ranglijsten.alle;const rt=txt(nw,'#main');
   ok(rt.includes(R.topscorers[0].naam)&&rt.includes(String(R.topscorers[0].goals)),'records: topscorer '+R.topscorers[0].naam+' '+R.topscorers[0].goals);

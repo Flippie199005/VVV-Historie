@@ -1440,6 +1440,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   `bekerjaar-1959.mp3` (9:57, 10 hoofdstukken) en `wageningen-1976.mp3` (24:42, 16 hoofdstukken) staan naast Jo van Daalen
   in `site/claude/verhalen/audio/`, als mono MP3 (64 kbps). De tussenstand 2–1 in de bekerfinale is in de opname gecorrigeerd.
 
+- Seizoensbeelden op datum (18-12-2026): "Beelden uit dit seizoen" op volgorde van `datum`, anders de datum van de
+  gekoppelde wedstrijd; beelden zonder datum achteraan.
+
 **Openstaand**
 - —
 
