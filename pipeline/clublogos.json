@@ -530,6 +530,21 @@
    {
     "bestand": "logos/sveb.png"
    }
+  ],
+  "Haarlem": [
+   {
+    "bestand": "logos/haarlem.png"
+   }
+  ],
+  "Tiglieja": [
+   {
+    "bestand": "logos/tiglieja.png"
+   }
+  ],
+  "Patro Eisden": [
+   {
+    "bestand": "logos/patro-eisden.png"
+   }
   ]
  }
 }

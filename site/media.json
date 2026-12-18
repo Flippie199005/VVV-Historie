@@ -282,6 +282,15 @@
   },
   "SVEB": {
    "logo": "logos/sveb.png"
+  },
+  "Haarlem": {
+   "logo": "logos/haarlem.png"
+  },
+  "Tiglieja": {
+   "logo": "logos/tiglieja.png"
+  },
+  "Patro Eisden": {
+   "logo": "logos/patro-eisden.png"
   }
  },
  "persons": {
