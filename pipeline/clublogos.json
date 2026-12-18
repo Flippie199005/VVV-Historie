@@ -460,6 +460,31 @@
    {
     "bestand": "logos/fortuna-dusseldorf.png"
    }
+  ],
+  "VfL Wolfsburg": [
+   {
+    "bestand": "logos/vfl-wolfsburg.png"
+   },
+   {
+    "bestand": "logos/vfl-wolfsburg-1945-1969.png",
+    "van": "1945-1946",
+    "tot": "1968-1969"
+   },
+   {
+    "bestand": "logos/vfl-wolfsburg-1969-2002.png",
+    "van": "1969-1970",
+    "tot": "2001-2002"
+   },
+   {
+    "bestand": "logos/vfl-wolfsburg-2002-2026.png",
+    "van": "2002-2003",
+    "tot": "2025-2026"
+   }
+  ],
+  "Sint-Truiden": [
+   {
+    "bestand": "logos/sint-truidense-vv.png"
+   }
   ]
  }
 }
