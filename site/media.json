@@ -168,6 +168,12 @@
   },
   "MSV Duisburg": {
    "logo": "logos/msv-duisburg.svg"
+  },
+  "KVC Westerlo": {
+   "logo": "logos/kvc-westerlo.png"
+  },
+  "SC Verl": {
+   "logo": "logos/sc-verl.png"
   }
  },
  "persons": {
