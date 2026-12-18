@@ -6254,5 +6254,71 @@
    ]
   ],
   "_wissel_bron": "Wissels: 46e Johansson voor Roemer, 59e Braken voor De Boer (worldfootball.net, thefishy.co.uk)."
+ },
+ "1957-03-31|PSV": {
+  "ev": [
+   {
+    "m": "1",
+    "p": "Coen Dillen",
+    "v": 0,
+    "s": [
+     0,
+     1
+    ]
+   },
+   {
+    "m": "5",
+    "p": "Coen Dillen",
+    "v": 0,
+    "s": [
+     0,
+     2
+    ]
+   },
+   {
+    "m": "34",
+    "p": "Coen Dillen",
+    "v": 0,
+    "s": [
+     0,
+     3
+    ]
+   },
+   {
+    "m": "59",
+    "pn": "Hans Sleven",
+    "v": 1,
+    "s": [
+     1,
+     3
+    ]
+   },
+   {
+    "m": "70",
+    "p": "Piet Fransen",
+    "v": 0,
+    "s": [
+     1,
+     4
+    ]
+   },
+   {
+    "m": "75",
+    "p": "Theo Buenen",
+    "v": 0,
+    "s": [
+     1,
+     5
+    ]
+   }
+  ],
+  "ht": "0-3",
+  "a": 12000,
+  "_bron": "Volgorde en minuten: Algemeen Dagblad 1-4-1957 (1, 5, 34; na rust 14, 25, 30), Nieuwsblad van het Zuiden (1, 5, 35; na rust 14, 25, 30), Eindhovensch Dagblad en De Nieuwe Limburger (1, ±5, ±31; na rust 14, 25, 10 min. voor tijd), psvstats.nl (1, 6, 32, 70, 75). 3-0: alleen AD noemt 34. Toeschouwers ruim/ongeveer 12.000 in AD, DvNL, LD, NvhZ, ED en Nieuwe Limburger (TM 11.000, psvstats 14.000).",
+  "src": {
+   "a": "kranten",
+   "ev": "kranten",
+   "rf": "TM"
+  }
  }
 }

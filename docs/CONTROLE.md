@@ -10,7 +10,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | zonder toeschouwers | 52 |
 | zonder scheidsrechter | 78 |
 | zonder compleet scoreverloop | 34 |
-| zonder ruststand | 279 |
+| zonder ruststand | 278 |
 | zonder kaarten-gegevens | 1316 |
 
 ## Overzicht

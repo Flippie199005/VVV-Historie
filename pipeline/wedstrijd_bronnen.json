@@ -8104,5 +8104,111 @@
     "wissels"
    ]
   }
+ ],
+ "1957-03-31|PSV": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1957-04-01",
+   "delpher": "MMKB19:000347001:mpeg21:a00113",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "toeschouwers",
+    "opstelling"
+   ],
+   "notitie": "spelbeloop met minuten (na rust geteld vanaf de hervatting); opstelling VVV en PSV"
+  },
+  {
+   "naam": "Nieuwsblad van het Zuiden",
+   "datum": "1957-04-01",
+   "delpher": "MMKB19:000640001:mpeg21:a00046",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "toeschouwers"
+   ],
+   "notitie": "3-0 in de 35e minuut (AD: 34e)"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-04-01",
+   "delpher": "MMCC02:211178001:mpeg21:a00029",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "toeschouwers",
+    "scheidsrechter",
+    "verslag"
+   ],
+   "notitie": "noemt de 1-3 een schot van Sleven dat via Van Tuijl in het eigen doel ging; de andere kranten geven het doelpunt aan Sleven"
+  },
+  {
+   "naam": "Eindhovensch Dagblad",
+   "datum": "1957-04-01",
+   "delpher": "MMRHCE02:163624001:mpeg21:a00038",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "doelpunt Theo Buenen in minuut 80 (site: 75)"
+   ],
+   "notitie": "3-0 \"nauwelijks vijf minuten\" na de 26e minuut; Buenen \"10 min. voor tijd\""
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1957-04-01",
+   "delpher": "MMCC01:048043027:mpeg21:a00048",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "doelpunt Theo Buenen in minuut 80 (site: 75)"
+   ],
+   "notitie": "zelfde verslag als het Eindhovensch Dagblad"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1957-04-01",
+   "delpher": "MMKB23:001917001:mpeg21:a00059",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ]
+  },
+  {
+   "naam": "psvstats.nl",
+   "url": "https://www.psvstats.nl/nl/detail/98/02",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "doelpunt Coen Dillen in minuut 32 (site: 34)",
+    "14.000 toeschouwers (site: 12.000)"
+   ],
+   "notitie": "minuten 1, 6, 32, 70 en 75; aangewezen door Dave"
+  },
+  {
+   "bron": "Eindhovensch Dagblad 1957-04-01",
+   "beoordeling": "\"10 min. voor tijd\" is een schatting in het verslag; AD en Nieuwsblad van het Zuiden geven de 30e minuut na rust (75'), psvstats.nl ook 75."
+  },
+  {
+   "bron": "De Nieuwe Limburger 1957-04-01",
+   "beoordeling": "Hetzelfde verslag als het Eindhovensch Dagblad; AD, Nieuwsblad van het Zuiden en psvstats.nl geven 75."
+  },
+  {
+   "bron": "psvstats.nl",
+   "beoordeling": "3-0: AD 34, Nieuwsblad van het Zuiden 35, psvstats 32; de site volgt het AD. Toeschouwers: zes kranten noemen (ruim/ongeveer) 12.000."
+  }
  ]
 }
