@@ -485,6 +485,31 @@
    {
     "bestand": "logos/sint-truidense-vv.png"
    }
+  ],
+  "SHH Herten": [
+   {
+    "bestand": "logos/shh-herten.png"
+   }
+  ],
+  "MVC '19": [
+   {
+    "bestand": "logos/mvc-19.png"
+   }
+  ],
+  "SHH": [
+   {
+    "bestand": "logos/shh-herten.png"
+   }
+  ],
+  "MVC": [
+   {
+    "bestand": "logos/mvc-19.png"
+   }
+  ],
+  "VV Chevremont": [
+   {
+    "bestand": "logos/vv-chevremont.png"
+   }
   ]
  }
 }
