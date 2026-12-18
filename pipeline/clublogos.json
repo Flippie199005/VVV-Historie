@@ -64,6 +64,10 @@
   "FC Den Bosch": [
    {
     "bestand": "logos/fc-den-bosch.svg"
+   },
+   {
+    "bestand": "logos/bvv.png",
+    "tot": "1964-1965"
    }
   ],
   "FC Dordrecht": [
@@ -544,6 +548,11 @@
   "Patro Eisden": [
    {
     "bestand": "logos/patro-eisden.png"
+   }
+  ],
+  "BVV": [
+   {
+    "bestand": "logos/bvv.png"
    }
   ]
  }
