@@ -24,16 +24,16 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Scoreverloop onvolledig of tegenstrijdig | 69 |
 | Doelpunten in de opstelling kloppen niet met de uitslag | 139 |
 | Geen 11 basisspelers | 0 |
-| Officiële duels zonder opstelling | 1 |
+| Officiële duels zonder opstelling | 0 |
 | Speelminuten onbekend (sterretje bij de minuten) | 503 |
 | Speelminuten onbekend per speler | 169 |
-| Spelers zonder positie | 35 |
+| Spelers zonder positie | 34 |
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 25 |
 | Meerdere voorzitters in één seizoen | 3 |
 | Seizoenen zonder voorzitter | 0 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 55 |
-| Bronnen die afwijken van de site | 54 |
+| Bronnen die afwijken van de site | 53 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -290,9 +290,9 @@ Officiële duels in het betaald voetbal.
 
 Niets gevonden.
 
-## Officiële duels zonder opstelling (1)
+## Officiële duels zonder opstelling (0)
 
-- 1968-06-23 Racing Club Heemstede - VVV 3-3
+Niets gevonden.
 
 ## Speelminuten onbekend (sterretje bij de minuten) (503)
 
@@ -976,7 +976,7 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Wim Nabben (1): 1965-03-28 SC Veendam
 - Winston Bakboord (1): 1996-08-31 Bennekom
 
-## Spelers zonder positie (35)
+## Spelers zonder positie (34)
 
 Spelers met minstens één officieel duel in het betaald voetbal. Aanvullen in pipeline/pos_fix.txt.
 
@@ -1011,7 +1011,6 @@ Spelers met minstens één officieel duel in het betaald voetbal. Aanvullen in p
 - Rini van den Bergh
 - Rob van Soest
 - Sef Kersten
-- T. Hol
 - Willy van de Beek
 - Wim Nabben
 - Wolfgang Anderheggen
@@ -1126,7 +1125,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (54)
+## Bronnen die afwijken van de site (53)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -1138,9 +1137,8 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - De Graafschap - VVV: Wikipedia – VVV-Venlo in het seizoen 1954/55: 11.000 toeschouwers (site: 12.000); scheidsrechter Kiewiet (site: Keeweek (Winschoten))
 - Alkmaar '54 - VVV: Nieuwe provinciale Groninger courant 1958-06-16: noemt VVV als thuisploeg (VVV—Alkmaar 2-3) (site: uitduel)
 - VVV - Feyenoord: Jubileumboek 75 jaar V.V.V. '03 1978: fotobijschrift noemt 1960 ('Cor de Meulemeester kopt VVV naar 1-0 overwinning'); de wedstrijd was op 6 mei 1962
-- Racing Club Heemstede - VVV: Limburgsch Dagblad 1968-06-24: 1-1 van Derix kort voor rust (site: 32e minuut)
-- Racing Club Heemstede - VVV: Algemeen Dagblad 1968-06-24: 1-1 van Derix drie minuten voor rust (site: 32e minuut); 1-2 van Verbong tien minuten na rust (site: 57e)
 - VVV - Racing Club Heemstede: Limburgsch Dagblad 1968-06-27: 3-2 van Burhenne in de 18e minuut na rust (site: 57e); 2-2 door Horsels, die een schot van De Goede van richting veranderde (site: De Goede)
+- VVV - Racing Club Heemstede: Wikipedia – FC VVV in het seizoen 1967/68: Don Burhenne in de basis en Ton van Elst niet (site: aangekondigde opstelling met Van Elst, Burhenne invaller)
 - VVV - PEC Zwolle: Wikipedia – Tweede divisie 1968/69/Wedstrijden: doelpunten PEC Zwolle: Theo Kok, Jan Fiechter, Benny Carelsz (site: Theo Kok, Jan Fiechter, Puck van der Horst)
 - VVV - PEC Zwolle: De Volkskrant 1968-10-14: 4-3 van Carelsz (site: Van der Horst)
 - VVV - PEC Zwolle: Het Parool 1968-10-14: 4-3 van Carelsz (site: Van der Horst)

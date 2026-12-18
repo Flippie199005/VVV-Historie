@@ -2119,7 +2119,123 @@
   "note": "Nacompetitie om één plaats in de UEFA Cup 1988-89."
  },
  "1968-06-23|Racing Club Heemstede": {
-  "note": "Beslissingswedstrijd degradatie (eerste duel), gespeeld op het HVC-terrein (Berkhoven) in Amersfoort; 3-3 na verlenging (4 x 7,5 minuut). Jan Verbong viel in de tweede helft in voor Huub Vercoulen. De volledige opstelling staat niet in de krantenverslagen."
+  "note": "Beslissingswedstrijd degradatie (eerste duel), gespeeld op het HVC-terrein (Birkhoven) in Amersfoort; 3-3 na verlenging (4 x 7,5 minuut). Jan Verbong viel na rust in voor Huub Vercoulen. Volledige opstelling alleen uit Wikipedia (één bron); Swinkels, Pepels, Deenen, Lowin, Orval, Derix, Vercoulen, Van Elst en invaller Verbong staan ook in De nieuwe Limburger en De Tijd (24-6-1968), Van 't Hek, Raats en Horsels niet. Doelpuntminuten 29 (De Goede), 42 en 86 (Derix) volgens De nieuwe Limburger en Wikipedia (Algemeen Dagblad: 1-1 drie minuten voor rust); Transfermarkt gaf 30, 32 en 87.",
+  "lu": [
+   [
+    "Frans Swinkels",
+    1
+   ],
+   [
+    "Jan van 't Hek",
+    1
+   ],
+   [
+    "Jo Pepels",
+    1
+   ],
+   [
+    "Ger Deenen",
+    1
+   ],
+   [
+    "Leo Raats",
+    1
+   ],
+   [
+    "Huub Vercoulen",
+    1,
+    0,
+    0,
+    0,
+    "U46"
+   ],
+   [
+    "Sef Horsels",
+    1
+   ],
+   [
+    "Heinz Lowin",
+    1
+   ],
+   [
+    "André Orval",
+    1
+   ],
+   [
+    "Frans Derix",
+    1,
+    2
+   ],
+   [
+    "Ton van Elst",
+    1
+   ],
+   [
+    "Jan Verbong",
+    0,
+    1,
+    0,
+    0,
+    "I46"
+   ]
+  ],
+  "src_lu": 1,
+  "ev": [
+   {
+    "m": "29",
+    "p": "Gerrie de Goede",
+    "v": 0,
+    "s": [
+     1,
+     0
+    ]
+   },
+   {
+    "m": "42",
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Frans Derix"
+   },
+   {
+    "m": "57",
+    "v": 1,
+    "s": [
+     1,
+     2
+    ],
+    "pn": "Jan Verbong"
+   },
+   {
+    "m": "65",
+    "p": "Gerrie de Goede",
+    "v": 0,
+    "s": [
+     2,
+     2
+    ]
+   },
+   {
+    "m": "86",
+    "v": 1,
+    "s": [
+     2,
+     3
+    ],
+    "pn": "Frans Derix"
+   },
+   {
+    "m": "90",
+    "p": "Herman Seegers",
+    "v": 0,
+    "s": [
+     3,
+     3
+    ]
+   }
+  ]
  },
  "1968-06-26|Racing Club Heemstede": {
   "a": 2500,

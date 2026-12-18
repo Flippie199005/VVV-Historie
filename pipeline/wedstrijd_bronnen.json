@@ -2264,9 +2264,6 @@
     "toeschouwers",
     "scheidsrechter",
     "wissels"
-   ],
-   "verschillen": [
-    "1-1 van Derix kort voor rust (site: 32e minuut)"
    ]
   },
   {
@@ -2279,8 +2276,7 @@
     "toeschouwers"
    ],
    "verschillen": [
-    "1-1 van Derix drie minuten voor rust (site: 32e minuut)",
-    "1-2 van Verbong tien minuten na rust (site: 57e)"
+    "doelpunt Jan Verbong in minuut 55 (site: 57)"
    ]
   },
   {
@@ -2292,6 +2288,44 @@
     "doelpunten",
     "toeschouwers"
    ]
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1968-06-24",
+   "delpher": "MMCC01:048148019:mpeg21:a00099",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "wissels",
+    "scheidsrechter"
+   ],
+   "notitie": "noemt Swinkels, Pepels, Deenen, Lowin, Orval, Derix, Verbong (in voor Vercoulen); 1-0 in de 29e, 1-1 drie minuten voor rust, 3-2 met nog vier minuten te spelen"
+  },
+  {
+   "naam": "De Tijd",
+   "datum": "1968-06-24",
+   "delpher": "ddd:011238014:mpeg21:a0103",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "wissels",
+    "scheidsrechter"
+   ],
+   "notitie": "noemt Swinkels, Deenen, Lowin, Orval, Derix, Van Elst, Verbong (in voor Vercoulen); 2-2 in de 65e"
+  },
+  {
+   "naam": "Wikipedia – FC VVV in het seizoen 1967/68",
+   "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1967/68",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "notitie": "enige bron met de volledige opstelling; noemt geen bron"
   }
  ],
  "1968-06-26|Racing Club Heemstede": [
@@ -2344,6 +2378,20 @@
     "opstelling"
    ],
    "notitie": "aangekondigde opstelling"
+  },
+  {
+   "naam": "Wikipedia – FC VVV in het seizoen 1967/68",
+   "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1967/68",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "Don Burhenne in de basis en Ton van Elst niet (site: aangekondigde opstelling met Van Elst, Burhenne invaller)"
+   ],
+   "notitie": "geeft als opstelling Swinkels, Van 't Hek, Pepels, Deenen, Raats, Orval, Horsels, Lowin, Verbong, Derix, Burhenne; doelpunten VVV 12', 16', 64' (site: 8', 14', 57')"
   }
  ],
  "1978-05-06|Ferencváros": [

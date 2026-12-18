@@ -920,6 +920,10 @@ if os.path.exists('own_squads.txt'):
         _i = pid(nm)
         SQUADS.setdefault(sn, []).append({'i': _i, 'nr': nr, 'pos': ps or plist[_i].get('pos', ''), 'k': 1 if (ps or plist[_i].get('pos')) == 'K' else 0})
 SQUADS['2026-2027'] = SQUAD
+# handmatige posities (pos_fix.txt) ook voor spelers die pas na de koppeling hierboven zijn geregistreerd
+# (via match_fix.json of own_squads.txt, bijv. T. Hol)
+for p in plist:
+    if not p.get('pos') and p['n'] in _pf: p['pos'] = _pf[p['n']]
 print('selecties ESPN:', {k: len(v) for k, v in SQUADS.items()})
 
 # ---------- spelers uit krantenverslagen in de amateurtijd (amateur/wedstrijden.json, veld spelers) ----------
