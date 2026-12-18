@@ -674,6 +674,13 @@
    {
     "bestand": "logos/rkvv-haelen.png"
    }
+  ],
+  "SC Veendam": [
+   {
+    "bestand": "logos/bv-veendam.png",
+    "van": "1997-1998",
+    "tot": "2010-2011"
+   }
   ]
  }
 }
