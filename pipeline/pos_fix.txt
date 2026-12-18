@@ -54,3 +54,6 @@ Tarik Tissoudali|A
 
 # 18-12-2026 (chat A): selectielijst Wikipedia "FC VVV in het seizoen 1977/78" (verdediging, Twan Hol) en invaller voor verdediger Bours (20-5-1978)
 T. Hol|V
+# 18-12-2026 (chat A): Marilia (Reginaldo de Santana), centrale verdediger volgens Transfermarkt, Wikipedia (nl/en) en BDFutbol;
+# de clubsite noemt hem "de Braziliaanse verdediger". Naam zoals in de bronbestanden (weergavenaam "Marilia" via personen_extra.json).
+-- Marilia|V

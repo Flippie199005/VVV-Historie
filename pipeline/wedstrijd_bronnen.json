@@ -8210,5 +8210,24 @@
    "bron": "psvstats.nl",
    "beoordeling": "3-0: AD 34, Nieuwsblad van het Zuiden 35, psvstats 32; de site volgt het AD. Toeschouwers: zes kranten noemen (ruim/ongeveer) 12.000."
   }
+ ],
+ "2006-08-18|MVV Maastricht": [
+  {
+   "naam": "Transfermarkt",
+   "link": "https://www.transfermarkt.nl/spielbericht/index/spielbericht/56221",
+   "velden": [
+    "uitslag",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "notitie": "Basisopstelling met Niels Fleuren (linksback); Marilia op de bank en in de 77e minuut ingevallen voor Fleuren, zoals ook de oude historiesite het geeft."
+  },
+  {
+   "bron": "Wikipedia – VVV-Venlo in het seizoen 2006/07",
+   "beoordeling": "Wie begon: Transfermarkt (wedstrijdverslag) en de oude historiesite geven Niels Fleuren in de basis en Marilia als invaller voor Fleuren in de 77e minuut; Wikipedia draait die wissel om (Marilia in de basis, Fleuren in de 77e erin). De site volgt de twee bronnen (onderzoek naar Marilia, opdracht Dave 18-12-2026). Gescoord werd er niet (0-0)."
+  }
  ]
 }

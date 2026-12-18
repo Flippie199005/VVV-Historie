@@ -8,6 +8,25 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **"-- Luizinho" en "-- Marilia" opgeschoond (opdracht Dave 18-12-2026).** Op de oude historiesite betekent "-- " "voornaam
+  onbekend"; de jarigenlijst toonde het rechtstreeks (Luizinho is op 21-12 jarig). Het waren de enige twee namen met "-- " (ook
+  gezocht in staf, scheidsrechters, tegenstanders, beeldbank). Persoons-ID's `luizinho` en `marilia` en de gescrapete bronbestanden
+  (`hist_all.txt`, `players_bd.txt`, `personen_ids.tsv`, `match_fix.json`) blijven ongewijzigd; de weergavenaam loopt via
+  `personen_extra.json` (veld `naam`, zoals bij Jos Theuws), dus overal gelijk in data, stats, week en media.
+  - **Luizinho** = Luiz Fernando Pontes Ribeiro, geboren 21-12-1982 in Rio de Janeiro, Braziliaans middenvelder (Transfermarkt,
+    Wikipedia nl; naam en datum ook worldfootball.net). De Engelse Wikipedia zegt nu 21-12-1977 en geeft een verkeerde loopbaan
+    (in de notitie). 34 officiële duels, 5 doelpunten (2005-06: 22 competitie + 3 beker, 4 goals; 2006-07: 8 + 1, 1 goal): klopt met
+    clubarchief, worldfootball.net en Wikipedia; de vijf doelpunten en zijn wissels ook in de Transfermarkt-verslagen. Kleine
+    wisselminuten wijken af (21-8-2006 TM 46, site 45; 1-9-2006 TM 8, site 7), niet aangepast.
+  - **Marilia** = Reginaldo de Santana, geboren 22-07-1975 in Umuarama, Braziliaans verdediger (Transfermarkt, Wikipedia nl/en,
+    BDFutbol; 11v11 zegt São Paulo). Positie **V** in `pos_fix.txt`; spelers zonder positie 34 → 33. 7 duels, 1 doelpunt (RBC 6-10-2006,
+    77'): alle zeven duels met wissels gelijk bij Transfermarkt.
+  - **MVV – VVV 18-8-2006:** Transfermarkt en de oude historiesite: Fleuren in de basis, Marilia in de 77e voor Fleuren; Wikipedia draait
+    het om. De site volgt de twee bronnen; beoordeling in `wedstrijd_bronnen.json`. Bronnen die afwijken 50 → 49.
+  - Geboorteplaats, volledige naam en land (`gp`, `fn`, `l`) erbij; geen nieuw veld, DATAMODEL ongewijzigd.
+  - Bouw groen (`check.py` 0 fouten), `scripts/tests.sh` alles ok; `grep -- '"-- ' site/*.json` geeft niets meer.
+  - **E:** bijschriften van portretten b2430 en b2436 in `catalogus.json` aangepast ("-- Luizinho/Marilia · Foto: VVV-Venlo" →
+    zonder "-- "); koppelingen wezen al naar de juiste persoon.
 - **VVV – PSV 1-5, 31-3-1957** (18-12-2026, tip Dave: psvstats.nl). Volgorde gecorrigeerd (de data had Buenen 0-4 en Fransen 0-5 vóór de 1-5 van Sleven; werkelijk: Dillen 1, 5, 34 – Sleven 59 – Fransen 70 – Buenen 75), minuten erbij, rust 0-3, toeschouwers 11.000 → 12.000 (zes kranten). Bronnen: AD, Nieuwsblad van het Zuiden, DvNL, Eindhovensch Dagblad, De Nieuwe Limburger, Limburgsch Dagblad (Delpher) en psvstats.nl. DvNL noemt de 1-3 via Van Tuijl; de rest geeft hem aan Sleven.
 - **Clublogo's van Dave (18-12-2026, terrein E, rechtstreeks aangeleverd in chat A):** Haarlem (`logos/haarlem.png`), Tiglieja
   (`logos/tiglieja.png`, witte achtergrond transparant gemaakt) en Patro Eisden (`logos/patro-eisden.png`), elk zonder periode in
