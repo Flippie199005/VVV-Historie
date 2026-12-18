@@ -8,6 +8,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Clublogo's van Dave (18-12-2026, terrein E, rechtstreeks aangeleverd in chat A):** Haarlem (`logos/haarlem.png`), Tiglieja
+  (`logos/tiglieja.png`, witte achtergrond transparant gemaakt) en Patro Eisden (`logos/patro-eisden.png`), elk zonder periode in
+  `pipeline/clublogos.json`. Profclubs zonder logo 83 → 81. **E:** graag nagaan of Haarlem en Tiglieja andere logo's per periode hadden.
 - **Intertoto 1978: opstellingen van de laatste vier duels (opdracht Dave 18-12-2026, aanleiding Ger van Rosmalen 399 vs
   404 op de clubsite).** Ger van Rosmalen speelde alle zes Intertoto-duels; zijn totaal is nu **403** (de clubsite zegt 404;
   het laatste verschil zit niet in deze duels). Bronnen: Wikipedia "FC VVV in het seizoen 1977/78" (opstellingen van alle
