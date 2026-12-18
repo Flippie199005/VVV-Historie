@@ -1563,11 +1563,88 @@
      0
     ],
     "v": 0,
-    "m": "60",
+    "m": "75",
     "p": "Johan Groote"
    }
   ],
-  "note": "Duel in de extra competitie van de eerste divisie (voorjaar 1983). De eerste divisie had een oneven aantal clubs nadat SC Amersfoort was weggevallen; clubs die in een weekend vrij waren, speelden in deze competitie tegen elkaar, en voor elk doelpunt kregen de clubs een punt, om aanvallend voetbal te belonen. Cambuur won verdiend; VVV miste onder anderen Ressel en Mostert."
+  "note": "Duel in de extra competitie van de eerste divisie (voorjaar 1983). De eerste divisie had een oneven aantal clubs nadat SC Amersfoort was weggevallen; clubs die in een weekend vrij waren, speelden in deze competitie tegen elkaar, en voor elk doelpunt kregen de clubs een punt, om aanvallend voetbal te belonen. Na elk duel werd een serie van vijf strafschoppen per ploeg genomen; die telde alleen bij een gelijk puntentotaal in de eindstand. Cambuur won verdiend. Bij VVV ontbraken de geschorste Peter Ressel en Heinz Mostert en de geblesseerde Frans Nijssen, Hans Coort en Bert Riether; de amateur John Versleeuwen speelde mee. Opstelling en wissels komen uit één bron (Leeuwarder Courant 31-1-1983, die 'Isaac Nunumete' en 'Glenn Golding' schrijft); Henk Janssen werd in de tweede helft vervangen, de wisselminuten staan er niet in. De 2-0 viel volgens het persbureauverslag (o.a. Trouw, De Volkskrant, NRC Handelsblad) in de 75e minuut; uit het verslag van de Leeuwarder Courant volgt de 60e. Strafschoppenserie 2-4 voor VVV (volgorde onbekend): voor VVV scoorden Mario Verlijsdonk, Ger van Rosmalen, Pleun Strik en John Taihuttu, John Versleeuwen schoot op de paal; voor Cambuur scoorden Dick Bults en Mark Payne, Gerrit Vooys stopte de strafschoppen van Jaap Bos en Johan Groote en Henk Veldmate schoot op de lat (alleen Leeuwarder Courant). De kranten noemen 3.000 (Leeuwarder Courant, Nieuwsblad van het Noorden) of 2.500 toeschouwers (persbureau; het Algemeen Dagblad spreekt van ruim 2.500 betalende).",
+  "rf": "Hobe",
+  "tr": "Sef Vergoossen",
+  "pen": [
+   4,
+   2
+  ],
+  "lu": [
+   [
+    "Gerrit Vooys",
+    1
+   ],
+   [
+    "Mat Bours",
+    1
+   ],
+   [
+    "Pleun Strik",
+    1
+   ],
+   [
+    "Mario Verlijsdonk",
+    1
+   ],
+   [
+    "Jos Rutten",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Willy Bothmer",
+    1
+   ],
+   [
+    "Ger van Rosmalen",
+    1
+   ],
+   [
+    "John Versleeuwen",
+    1
+   ],
+   [
+    "John Taihuttu",
+    1
+   ],
+   [
+    "Frank Verbeek",
+    1
+   ],
+   [
+    "Henk Janssen",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Izac Nunumete",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ],
+   [
+    "Glenn Goulding",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ]
+  ],
+  "src_lu": 1
  },
  "1983-05-03|SVV": {
   "a": 500,
@@ -1620,10 +1697,11 @@
      2
     ],
     "v": 1,
-    "pn": "Mario Verlijsdonk"
+    "pn": "Mario Verlijsdonk",
+    "m": "87"
    }
   ],
-  "note": "Duel in de extra competitie van de eerste divisie (oorspronkelijk gepland op 26 maart 1983). Na afloop werden strafschoppen genomen; die serie eindigde in 4-4."
+  "note": "Duel in de extra competitie van de eerste divisie, oorspronkelijk gepland op zaterdag 26 maart 1983 en die dag afgelast; ingehaald op dinsdagavond 3 mei 1983. Mostert scoorde voor rust, Bothmer twee keer na rust; Verlijsdonk maakte de 4-2 drie minuten voor tijd (minuut alleen uit het Limburgsch Dagblad), Könemann was invaller. Na afloop werd een serie strafschoppen genomen; die eindigde in 4-4. Voor SVV scoorden Warnaar, Koevermans, Könemann en Dercks, Gerrit Vooys stopte de strafschop van Henk Salari (Het Vrije Volk); wie bij VVV schoten, staat in geen van de gevonden bronnen. De opstelling van VVV is onbekend. Het Vrije Volk noemt 600 toeschouwers."
  },
  "1982-11-13|Sparta Rotterdam": {
   "note": "VVV won na strafschoppen (de stand van de serie staat niet in de kranten). Gele kaarten voor George en Van Gaal (Sparta).",

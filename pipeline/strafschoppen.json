@@ -1,5 +1,5 @@
 {
- "_uitleg": "Verloop van strafschoppenseries per wedstrijd (sleutel = datum, eventueel met -2). Per ploeg de nemers in volgorde; r = 1 benut, 0 gemist/gestopt; hoe = 'gestopt' of 'naast/over' als bekend. begin = welke ploeg de eerste strafschop nam ('vvv', 'tegen' of null als onbekend). De eindstand zelf komt uit de bijzonderheden (veld pen in data.json); de telling hier moet daarmee kloppen.",
+ "_uitleg": "Verloop van strafschoppenseries per wedstrijd (sleutel = datum, eventueel met -2). Per ploeg de nemers in volgorde; r = 1 benut, 0 gemist/gestopt; hoe = 'gestopt' of 'naast/over' als bekend. begin = welke ploeg de eerste strafschop nam ('vvv', 'tegen' of null als onbekend). De eindstand zelf komt uit de bijzonderheden (veld pen in data.json); de telling hier moet daarmee kloppen. notitie? = toelichting voor de brondata (bijv. volgorde onbekend); gaat niet mee naar data.json.",
  "series": {
   "2023-06-03": {
    "begin": null,
@@ -170,6 +170,66 @@
     }
    ],
    "notitie": "In de uitslagenblokken staat \"Van der Gaaf\" (= Michel van der Gaag). Braem schoot volgens LD, NRC en NvhN op de lat (LD: onderkant van de lat), volgens het Parool kon hij net als Haan doelman Metgod niet passeren; daarom zonder \"hoe\". Voornaam van Vurens staat niet in de bronnen."
+  },
+  "1983-01-29": {
+   "begin": null,
+   "vvv": [
+    {
+     "p": "Mario Verlijsdonk",
+     "r": 1
+    },
+    {
+     "p": "Ger van Rosmalen",
+     "r": 1
+    },
+    {
+     "p": "Pleun Strik",
+     "r": 1
+    },
+    {
+     "p": "John Taihuttu",
+     "r": 1
+    },
+    {
+     "p": "John Versleeuwen",
+     "r": 0
+    }
+   ],
+   "tegen": [
+    {
+     "p": "Dick Bults",
+     "r": 1
+    },
+    {
+     "p": "Mark Payne",
+     "r": 1
+    },
+    {
+     "p": "Jaap Bos",
+     "r": 0,
+     "hoe": "gestopt"
+    },
+    {
+     "p": "Johan Groote",
+     "r": 0,
+     "hoe": "gestopt"
+    },
+    {
+     "p": "Henk Veldmate",
+     "r": 0
+    }
+   ],
+   "notitie": "Volgorde van de nemers onbekend (de krant noemt eerst de benutte, dan de gemiste). Versleeuwen schoot op de paal, Veldmate op de lat; de strafschop van Bos ging via Vooys op de paal. Serie telde alleen bij gelijk eindigen in de extra competitie.",
+   "bronnen": [
+    {
+     "naam": "Leeuwarder Courant 1983-01-31 (Penalty-serie zwak)",
+     "url": "https://resolver.kb.nl/resolve?urn=ddd:010622228:mpeg21:a0246"
+    },
+    {
+     "naam": "Nieuwsblad van het Noorden 1983-01-31 (uitslag strafschoppen 2-4)",
+     "url": "https://resolver.kb.nl/resolve?urn=ddd:011010622:mpeg21:a0196"
+    }
+   ]
   }
  }
 }

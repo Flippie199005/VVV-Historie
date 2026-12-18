@@ -386,8 +386,101 @@
    "velden": [
     "uitslag",
     "doelpunten",
+    "opstelling",
+    "wissels",
     "toeschouwers",
+    "ruststand",
     "verslag"
+   ],
+   "verschillen": [
+    "doelpunt Johan Groote in minuut 60 (site: 75)"
+   ],
+   "notitie": "enige bron met de opstelling (\"Isaac Nunumete\", \"Glenn Golding\", \"Gerry van Rosmalen\"); de minuut van de 2-0 volgt uit het verslag (vier minuten na de 56e)"
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1983-01-31 (strafschoppen)",
+   "delpher": "ddd:010622228:mpeg21:a0246",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "strafschoppenserie 2-4 met alle nemers"
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1983-01-31",
+   "delpher": "ddd:011010622:mpeg21:a0210",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
+   ],
+   "notitie": "Veldmate (voor rust) en Groote; strafschoppen 4-2 voor VVV"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1983-01-31",
+   "delpher": "KBPERS01:003002025:mpeg21:a00063",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "ruim 2.500 betalende toeschouwers, recette 15.000 à 17.000 gulden"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1983-01-31",
+   "delpher": "ABCDDD:010878636:mpeg21:a0131",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "2.500 toeschouwers (site: 3.000)"
+   ],
+   "notitie": "persbureauverslag: 35. Veldmate, 75. Groote, strafschoppen 2-4, scheidsrechter Hobe"
+  },
+  {
+   "naam": "Trouw",
+   "datum": "1983-01-31",
+   "delpher": "ABCDDD:010820855:mpeg21:a0196",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "2.500 toeschouwers (site: 3.000)"
+   ]
+  },
+  {
+   "naam": "NRC Handelsblad",
+   "datum": "1983-01-31",
+   "delpher": "KBNRC01:000027595:mpeg21:a0100",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "2.500 toeschouwers (site: 3.000)"
+   ]
+  },
+  {
+   "naam": "De Waarheid",
+   "datum": "1983-01-31",
+   "delpher": "ddd:010377937:mpeg21:a0092",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "2.500 toeschouwers (site: 3.000)"
    ]
   },
   {
@@ -403,6 +496,22 @@
     "datum"
    ],
    "notitie": "programma extra competitie: SC Cambuur – VVV op 29/30 januari 1983; VVV speelde mee omdat de eerste divisie een oneven aantal clubs had (SC Amersfoort was weggevallen) en clubs die vrij waren tegen elkaar speelden"
+  },
+  {
+   "bron": "De Volkskrant 1983-01-31",
+   "beoordeling": "Het persbureau noemt 2.500: volgens het Algemeen Dagblad 31-1-1983 het aantal betalende toeschouwers (ruim 2.500). De Leeuwarder Courant en het Nieuwsblad van het Noorden noemen elk 3.000 aanwezigen; de site houdt 3.000 aan."
+  },
+  {
+   "bron": "Trouw 1983-01-31",
+   "beoordeling": "Het persbureau noemt 2.500: volgens het Algemeen Dagblad 31-1-1983 het aantal betalende toeschouwers (ruim 2.500). De Leeuwarder Courant en het Nieuwsblad van het Noorden noemen elk 3.000 aanwezigen; de site houdt 3.000 aan."
+  },
+  {
+   "bron": "NRC Handelsblad 1983-01-31",
+   "beoordeling": "Het persbureau noemt 2.500: volgens het Algemeen Dagblad 31-1-1983 het aantal betalende toeschouwers (ruim 2.500). De Leeuwarder Courant en het Nieuwsblad van het Noorden noemen elk 3.000 aanwezigen; de site houdt 3.000 aan."
+  },
+  {
+   "bron": "De Waarheid 1983-01-31",
+   "beoordeling": "Het persbureau noemt 2.500: volgens het Algemeen Dagblad 31-1-1983 het aantal betalende toeschouwers (ruim 2.500). De Leeuwarder Courant en het Nieuwsblad van het Noorden noemen elk 3.000 aanwezigen; de site houdt 3.000 aan."
   }
  ],
  "1983-05-03|SVV": [
@@ -416,7 +525,8 @@
     "ruststand",
     "scheidsrechter",
     "toeschouwers"
-   ]
+   ],
+   "notitie": "\"gisteravond\" gespeeld (krant van woensdag 4 mei); strafschoppen 4-4"
   },
   {
    "naam": "Leeuwarder Courant",
@@ -424,15 +534,86 @@
    "delpher": "ddd:010622307:mpeg21:a0303",
    "velden": [
     "uitslag"
-   ]
+   ],
+   "notitie": "\"dinsdagavond\" (bij Veendam – De Graafschap, op dezelfde avond); strafschoppen 4-4"
   },
   {
    "naam": "Het Vrije Volk",
    "datum": "1983-05-04",
    "delpher": "ddd:010961371:mpeg21:a0353",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "scheidsrechter",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "600 toeschouwers (site: 500)"
+   ],
+   "notitie": "strafschoppen 4-4; nemers van SVV (Warnaar, Koevermans, Könemann, Dercks raak; Salari gestopt door Vooys)"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1983-05-04",
+   "delpher": "ddd:010593255:mpeg21:a0369",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "Mostert voor rust, Bothmer twee keer na rust, Könemann invaller, Verlijsdonk drie minuten voor tijd"
+  },
+  {
+   "naam": "Trouw",
+   "datum": "1983-05-05",
+   "delpher": "ABCDDD:010820784:mpeg21:a0276",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "ruststand",
+    "scheidsrechter",
+    "toeschouwers"
    ]
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1983-05-04",
+   "delpher": "ddd:011010701:mpeg21:a0378",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "strafschoppen 4-4"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1983-05-02",
+   "delpher": "ABCDDD:010846461:mpeg21:a0196",
+   "velden": [
+    "datum"
+   ],
+   "notitie": "programma: \"woensdag 3 mei\" (3 mei 1983 was een dinsdag)"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1983-03-26",
+   "delpher": "KBPERS01:002999023:mpeg21:a00165",
+   "velden": [],
+   "notitie": "programma: FC VVV – SVV vanavond (zaterdag 26 maart), 19.30 uur"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1983-03-28",
+   "delpher": "ddd:010593611:mpeg21:a0188",
+   "velden": [],
+   "notitie": "\"Extra comp. FC VVV – SVV afg.\" (afgelast op 26 maart)"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1983-03-28",
+   "delpher": "ddd:011205610:mpeg21:a0272",
+   "velden": [],
+   "notitie": "\"VVV-SVV afgelast\""
   },
   {
    "naam": "Wedstrijdboekje \"De Sloef\" (VVV – Vitesse, 23-01-1983)",
@@ -441,6 +622,10 @@
     "gepland op 26 maart 1983 (gespeeld op 3 mei 1983)"
    ],
    "notitie": "programma extra competitie: VVV – SVV op 26 maart 1983"
+  },
+  {
+   "bron": "Wedstrijdboekje \"De Sloef\" (VVV – Vitesse, 23-01-1983)",
+   "beoordeling": "Geen echt verschil: het duel stond op 26 maart 1983 (ook Algemeen Dagblad en Het Parool 19-3, Limburgsch Dagblad 26-3), werd die dag afgelast (Limburgsch Dagblad en De Telegraaf 28-3) en op 3 mei ingehaald."
   }
  ],
  "1982-10-09|Rohda Raalte": [

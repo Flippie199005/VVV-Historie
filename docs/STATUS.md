@@ -35,6 +35,25 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - Geprobeerd zonder resultaat voor de opstellingen: Delpher (Limburgsch Dagblad, Het Parool, De Volkskrant, Leeuwarder
     Courant, NRC, Trouw, De Telegraaf, Nieuwsblad van het Noorden, 8–30 mei), it.wikipedia (Foggia), olweb/ol.fr, clubarchief
     (alleen uitslagen). Delpher gaf deze middag een tijd lang HTTP 429 (Retry-After 30 min).
+- **Extra competitie eerste divisie 1983: SC Cambuur – VVV 2-0 (29-1) en VVV – SVV 4-2 (3-5)** (18-12-2026, opdracht Dave). Beide blijven
+  `c: "V"` (`telt_mee: false`); geen bron noemt ze officieel. Bronnen via Delpher in `wedstrijd_bronnen.json`.
+  - **Cambuur – VVV:** opstelling uit de Leeuwarder Courant 31-1 (enige bron, `src_lu` → `lu_k: "krant"`, in de notitie): Vooys; Bours, Strik,
+    Verlijsdonk, Rutten (Nunumete); Bothmer, **Ger van Rosmalen**, Versleeuwen; Taihuttu, Verbeek, Henk Janssen (Goulding). Wisselminuten onbekend.
+    "Glenn Golding" = `glenn-goulding`, "Isaac Nunumete" = `izac-nunumete`, "Gerry van Rosmalen" = `ger-van-rosmalen`; geen nieuwe personen.
+    Ressel en Mostert geschorst, Nijssen, Coort en Riether geblesseerd. Scheidsrechter **Hobe** (persbureau: Volkskrant, Trouw, NRC, Waarheid),
+    trainer Vergoossen. **Strafschoppenserie 2-4 voor VVV** (LC, NvhN, persbureau) als `pen` [4, 2] + nemers in `strafschoppen.json`
+    (alleen LC; volgorde onbekend). **2-0 van Groote: 60 → 75** (persbureau in vier kranten; uit het LC-verslag volgt de 60e, beoordeeld via de regel).
+    Toeschouwers blijven 3.000 (LC, NvhN); het persbureau noemt 2.500, volgens het AD de betalende: handmatig beoordeeld.
+  - **VVV – SVV:** gepland za. 26-3-1983 19.30 uur (AD, Parool 19-3, LD 26-3), **afgelast** (LD en Telegraaf 28-3), gespeeld di. 3-5-1983 (AD "gisteravond",
+    LC "dinsdagavond"; Parool 2-5 noemt het "woensdag 3 mei"). Doelpunten in volgorde bevestigd door AD, LD, Het Vrije Volk en Trouw; minuut alleen
+    Verlijsdonk 87' (LD, "drie minuten voor tijd", in de notitie). Strafschoppen 4-4 (AD, LC, HVV, NvhN); SVV-nemers uit HVV in de notitie, VVV-nemers
+    nergens gevonden. **Opstelling niet gevonden** (geen verslag met opstelling in Delpher; Noord-Limburgs Dagblad zit er niet in). HVV: 600
+    toeschouwers (site 500, beoordeeld). Het ene verschil uit de broncontrole was de Sloef-datum (gepland 26 maart): geen echt verschil, beoordeeld.
+  - **Twee duels klopt:** VVV staat twee keer in het programma, alle krantenprogramma's en uitslagen van jan.–mei 1983 noemen geen ander VVV-duel.
+    `extra_competitie.json`: strafschoppen bij Cambuur – VVV, "afgelast" bij VVV – SVV, Wageningen – Vitesse 6-6 (AD 2-5 en HVV 4-5) in het programma,
+    uitleg: na élk duel vijf strafschoppen (NvhN 31-1). Een volledige eindstand is niet gevonden (AD 16-5 noemt alleen Veendam 11 en Eindhoven 9).
+  - Bouw groen (`check.py` 0 fouten, `scripts/tests.sh` alles ok). `stats.json`: alleen `overig` (oefenduels) en `eerste_wedstrijd` (Versleeuwen)
+    veranderen; Ger van Rosmalen betaald blijft **403** (stand na het Intertoto-werk van vandaag; deze duels tellen niet mee).
 - **VVV – SC Cambuur 4-3 en SC Cambuur – VVV 0-0, play-offs 2012 (besluit Dave 18-12-2026).** Winnend doelpunt Uchebo
   90 → 90+3 (beelden b1426/b2729, Venlonaren; FCUpdate, Wikipedia en soccerpunter geven 90+2, beoordeeld). Alle zeven
   doelpunten niet langer alleen clubarchief: NOS, Venlonaren, FCUpdate, VI en Wikipedia in `wedstrijd_bronnen.json`.
@@ -283,6 +302,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
+  - **Extra competitie 1983 (18-12-2026):** opstelling en VVV-strafschopnemers van VVV – SVV 3-5-1983 ontbreken (niet in Delpher; mogelijk in een
+    knipsel van het Noord-Limburgs Dagblad 4-5-1983 of de Sloef van het volgende thuisduel). Tweede bron voor de opstelling van Cambuur – VVV
+    29-1-1983 ontbreekt ook (alleen Leeuwarder Courant).
   - **Na de tweede ronde van 16-12-2026 nog open:**
     - Stadions: 45 profduels. Tegenstrijdig: FC Dordrecht 1967/1971 (Transfermarkt Reeweg-Oost, Wikipedia Krommedijk) en Velox 1963–65
       (Transfermarkt Galgenwaard/Koningsweg, geen krant). Alleen Transfermarkt of niets: zie de lijst van `check.py`.
@@ -421,6 +443,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **C (18-12-2026): strafschoppenserie zonder winnaar.** VVV – SVV 3-5-1983 (extra competitie) eindigde in een serie van 4-4. `pen` kent geen
+  gelijke serie (site/claude toont dan "VVV verliest de serie"), dus staat die 4-4 nu alleen in de notitie en in `extra_competitie`. Graag beslissen
+  of `pen` een gelijke stand mag hebben; dan zet A hem erin.
 - **C, D en ontwerp (16-12-2026): veld `een_bron_velden`** bij profduels in `data.json` (`["kaarten"]`, `["doelpunten"]`, `["opstelling"]`; zie DATAMODEL): gegevens die op besluit van Dave op één bron rusten. Graag bij dat gegeven "één bron" tonen. **C:** mag dit zo blijven, of hoort het in de beheerlaag? En `rollen` met soort `Z` bij Nico van Knippenberg (waarnemend voorzitter 1998-99, voorzitter raad van commissarissen 2026-27): `stats.json`/de frontends tonen hem nu niet als voorzitter omdat zijn hoofdfunctie `B` is.
 
 - **E – VI-posters:** "Alex Nkume" = `alexander-emenike`, "Joop Hendriks" (1970-71) = `joop-hendricks`; kan gekoppeld worden.
