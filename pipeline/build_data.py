@@ -1393,7 +1393,7 @@ if os.path.exists('sportclub_venlo54.json'):
     _ms_sv = [m for m in _d['matches'] if m.get('ploeg') == _SV['ploeg']]
     _KN = json.load(open('knvb_najaar1954.json', encoding='utf-8')) if os.path.exists('knvb_najaar1954.json') else None
     _kn_d = {w['d'] for w in _KN['wedstrijden']} if _KN else set()
-    _ms_kn = [m for m in _d['matches'] if not m.get('ploeg') and ((m['d'] in _kn_d and m.get('competitie', '').startswith('Eerste Klasse C')) or m.get('competitie') == 'Zilveren Bal 1954')]
+    _ms_kn = [m for m in _d['matches'] if not m.get('ploeg') and ((m['d'] in _kn_d and m.get('competitie', '').startswith('Eerste Klasse C')) or (m.get('src') or {}).get('m') == 'zilveren_bal_1954')]
     _ms_vvv = [m for m in _d['matches'] if not m.get('ploeg') and _sz(m) == _sz0 and m not in _ms_kn and m['d'] >= '1954-11-26']
     _rows = []
     for _r in _SV['stand']['rijen']:
