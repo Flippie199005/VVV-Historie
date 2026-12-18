@@ -10,9 +10,12 @@
     "EUPEN": {"naam": "KAS Eupen – oefenprogramma 2026/27", "link": "https://www.as-eupen.be/en/nine-friendly-matches-in-preparation-for-the-2026-27-season/"},
     "PT": {"naam": "Pouletips", "link": "https://pouletips.nl/knvb-beker/wedstrijd/vvv-venlo-vitesse/"},
     "SF": {"naam": "Sport-Flash", "link": "https://www.sport-flash.com/sports/football/nl/events/knvb-beker-2026-2027/vvv-venlo-vitesse"},
-    "F24": {"naam": "Futbol24", "link": "https://www.futbol24.com/betting-tips/preview/08-12-2026-vvv-venlo-rkc-waalwijk-betting-tip/"}
+    "F24": {"naam": "Futbol24", "link": "https://www.futbol24.com/betting-tips/preview/08-12-2026-vvv-venlo-rkc-waalwijk-betting-tip/"},
+    "WP25": {"naam": "Wikipedia – VVV-Venlo in het seizoen 2025/26", "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2025/26"},
+    "VVVA25": {"naam": "VVV-Venlo – aankondiging 1ste oefenwedstrijd 2025/26"}
   },
   "wedstrijden": {
+    "2025-07-02|RKSV Nuenen": {"t": "20:00", "bronnen": ["WP25", "VVVA25"]},
     "2026-07-04|Borussia Mönchengladbach U23": {"t": "12:00", "bronnen": ["WP", "SM"]},
     "2026-07-07|VfL Bochum U23": {"t": "16:00", "bronnen": ["WP", "FR12"]},
     "2026-07-11|De Treffers": {"t": "12:00", "bronnen": ["WP", "FR12"], "notitie": "oorspronkelijk gepland om 15:00 (Wikipedia; Sports Mole noemt nog die tijd)"},

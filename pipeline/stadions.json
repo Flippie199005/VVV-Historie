@@ -1176,6 +1176,14 @@
       "bronnen": [
         "Limburgsch Dagblad 1968-10-07"
       ]
+    },
+    "de-houwakker-ospel": {
+      "naam": "Sportpark De Houwakker",
+      "plaats": "Ospel",
+      "bronnen": [
+        "Wikipedia – VVV-Venlo in het seizoen 2025/26",
+        "VVV-Venlo – aankondiging 1ste oefenwedstrijd 2025/26"
+      ]
     }
   },
   "thuisstadions": {
@@ -2189,6 +2197,12 @@
     "1990-10-13": {
       "st": "jaap-riedijk",
       "bron": "Transfermarkt, Wikipedia"
+    },
+    "2025-07-02": {
+      "st": "de-houwakker-ospel",
+      "neutraal": true,
+      "bron": "Wikipedia – VVV-Venlo in het seizoen 2025/26, VVV-Venlo – aankondiging 1ste oefenwedstrijd 2025/26",
+      "notitie": "Eerste oefenwedstrijd van seizoen 2025/26, gespeeld in Ospel."
     }
   }
 }
