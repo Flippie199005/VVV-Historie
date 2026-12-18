@@ -30,7 +30,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   Limburger en De Tijd (24-6-1968). Doelpuntminuten 30 → 29 (De Goede), 32 → 42 en 87 → 86 (Derix): De nieuwe Limburger en
   Wikipedia (AD ook "drie minuten voor rust") tegen Transfermarkt. Officiële duels zonder opstelling 1 → 0, debuten
   `zeker: false` 8 → 0. Aanvulling: Haarlem's Dagblad 22-6-1968 (Noord-Hollands Archief, nha.courant.nu) geeft dezelfde elf als
-  aangekondigde opstelling, dus 23-6 rust nu op twee bronnen. T. Hol: positie V (`pos_fix.txt`; selectielijst Wikipedia 1977/78 en invaller voor verdediger Bours);
+  aangekondigde opstelling, dus 23-6 rust nu op twee bronnen. **26-6-1968, doelpuntminuten (besluit Dave 18-12-2026, meerderheid
+  telt):** 8, 14 en 48 blijven (Limburgsch Dagblad, De Volkskrant, Transfermarkt tegen Haarlem's Dagblad en Wikipedia); 55 → 53
+  en 57 → 64 (Haarlem's Dagblad, Wikipedia); 85 → 79 (Haarlem's Dagblad; Wikipedia 78). T. Hol: positie V (`pos_fix.txt`; selectielijst Wikipedia 1977/78 en invaller voor verdediger Bours);
   `build_data.py` past `pos_fix.txt` nu ook toe op spelers die pas later in de bouw geregistreerd worden. Spelers zonder
   positie 35 → 34.
   - Geprobeerd zonder resultaat voor de opstellingen: Delpher (Limburgsch Dagblad, Het Parool, De Volkskrant, Leeuwarder
@@ -316,12 +318,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     - Opstellingen RCH 23-6-1968 en Intertoto 1978: ingevoerd 18-12-2026 (zie *Af*). RCH 23-6-1968 heeft nu twee bronnen (Wikipedia +
       aankondiging Haarlem's Dagblad 22-6). Intertoto 6-5, 16-5 en 20-5 rusten op één bron (Wikipedia) voor de volledige elf; tweede bron gezocht (Dagblad voor Noord-Limburg, knipsels Dave,
       Népsport 8-5-1978 in Arcanum, Franse/Italiaanse kranten). Niet in Delpher (alle beschikbare kranten nagelopen).
-    - **Beslissing Dave, RCH – VVV 26-6-1968 (bijgewerkt 18-12-2026, Haarlem's Dagblad):** de site houdt de aangekondigde elf (De nieuwe
-      Limburger) met Van Elst en Burhenne als invaller zonder minuut. Steun: Limburgsch Dagblad 27-6 noemt Burhenne "invaller". Tegen:
-      Wikipedia zet Burhenne in de basis (zonder Van Elst en Vercoulen); Haarlem's Dagblad 27-6 noemt Vercoulen als maker van de 3-2
-      (alle andere kranten: Burhenne). Van Elst wordt in geen verslag genoemd. Doelpuntminuten: Haarlem's Dagblad en Wikipedia
-      geven 12', 16', 49', 53', 64' en 78/79'; site (Transfermarkt) 8', 14', 48', 55', 57', 85'; Limburgsch Dagblad 8', 14', 48',
-      52', 63'. Niet gewijzigd (bronnen verdeeld); open in CONTROLE. Haarlem's Dagblad: 2.000 toeschouwers (site 2.500).
+    - **RCH – VVV 26-6-1968, opstelling (open voor Dave):** de site houdt de aangekondigde elf (De nieuwe Limburger) met Van Elst
+      en Burhenne als invaller zonder minuut; Limburgsch Dagblad 27-6 noemt Burhenne "invaller". Wikipedia zet Burhenne in de basis
+      (zonder Van Elst en Vercoulen); Haarlem's Dagblad 27-6 noemt Vercoulen als maker van de 3-2 (vijf andere kranten: Burhenne).
+      Van Elst staat in geen verslag. Doelpuntminuten: opgelost, zie *Af*.
     - Wisselminuten AGOVV–VVV 16-11-1969: geen verslag. Geboortedatums van de 10 profspelers: niets gevonden (Anderheggen: 23 jaar in augustus 1965).
     - Voorzitters: begin van Sprengers/1980-81 en de datum Oehlen → Van Knippenberg.
     - De voorzitterslijst en de kaartminuten van Derksen en De Regt uit de Nederlandse Wikipedia zijn overgenomen uit zoekresultaten (de pagina

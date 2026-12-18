@@ -2547,7 +2547,8 @@
     "toeschouwers"
    ],
    "verschillen": [
-    "3-2 van Burhenne in de 18e minuut na rust (site: 57e)",
+    "doelpunt Gerrie de Goede in minuut 52 (site: 53)",
+    "doelpunt Don Burhenne in minuut 63 (site: 64)",
     "2-2 door Horsels, die een schot van De Goede van richting veranderde (site: De Goede)"
    ],
    "notitie": "noemt Burhenne \"invaller\"; ook Van 't Hek, Verbong, Derix, Swinkels, Horsels en Deenen"
@@ -2561,7 +2562,8 @@
     "doelpunten",
     "toeschouwers",
     "scheidsrechter"
-   ]
+   ],
+   "notitie": "1-0 in de 8e, 2-0 in de 14e, 2-1 in de 3e minuut na rust; 4-3 in de 2e minuut van de derde verlenging"
   },
   {
    "naam": "De Tijd",
@@ -2602,9 +2604,7 @@
     "doelpunt Jan Verbong in minuut 12 (site: 8)",
     "doelpunt Frans Derix in minuut 16 (site: 14)",
     "doelpunt Dick Meijer in minuut 49 (site: 48)",
-    "doelpunt Gerrie de Goede in minuut 53 (site: 55)",
-    "doelpunt Don Burhenne in minuut 64 (site: 57)",
-    "doelpunt Gerrie de Goede in minuut 78 (site: 85)"
+    "doelpunt Gerrie de Goede in minuut 78 (site: 79)"
    ],
    "notitie": "geeft als opstelling Swinkels, Van 't Hek, Pepels, Deenen, Raats, Orval, Horsels, Lowin, Verbong, Derix, Burhenne"
   },
@@ -2621,12 +2621,22 @@
     "doelpunt Jan Verbong in minuut 12 (site: 8)",
     "doelpunt Frans Derix in minuut 16 (site: 14)",
     "doelpunt Dick Meijer in minuut 49 (site: 48)",
-    "doelpunt Gerrie de Goede in minuut 53 (site: 55)",
-    "3-2 door Vercoulen in de 64e minuut (site: Burhenne, 57e)",
-    "doelpunt Gerrie de Goede in minuut 79 (site: 85)",
+    "3-2 door Vercoulen (site: Burhenne, zoals alle andere kranten)",
     "2.000 toeschouwers (site: 2.500)"
    ],
    "notitie": "geen opstelling; noemt Horsels, Swinkels, Derix, Vercoulen"
+  },
+  {
+   "bron": "Haarlem's Dagblad 1968-06-27",
+   "beoordeling": "Doelpuntminuten per doelpunt volgens de meerderheid van de bronnen (besluit Dave 18-12-2026). Vercoulen als maker van de 3-2 staat alleen in Haarlem's Dagblad; vijf kranten noemen Burhenne. 2.500 toeschouwers volgens Limburgsch Dagblad, De Volkskrant, De Tijd en Het Vrije Volk."
+  },
+  {
+   "bron": "Wikipedia – FC VVV in het seizoen 1967/68",
+   "beoordeling": "Doelpuntminuten per doelpunt volgens de meerderheid van de bronnen (besluit Dave 18-12-2026). De opstelling blijft de aangekondigde elf; Limburgsch Dagblad noemt Burhenne invaller (open punt voor Dave: Van Elst wordt in geen verslag genoemd)."
+  },
+  {
+   "bron": "Limburgsch Dagblad 1968-06-27",
+   "beoordeling": "Doelpuntminuten per doelpunt volgens de meerderheid van de bronnen (besluit Dave 18-12-2026): 53 en 64 (Haarlem's Dagblad, Wikipedia). De 2-2 blijft op naam van De Goede; Haarlem's Dagblad schrijft ook dat zijn schot via een tegenstander ging."
   }
  ],
  "1978-05-06|Ferencváros": [

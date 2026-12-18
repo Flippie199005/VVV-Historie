@@ -2317,7 +2317,7 @@
  },
  "1968-06-26|Racing Club Heemstede": {
   "a": 2500,
-  "note": "Beslissingswedstrijd degradatie (overgespeeld duel), gespeeld op het Vitesseterrein in Arnhem; RCH won in de derde verlenging (4-3), VVV degradeerde. Transfermarkt noemt VVV als thuisploeg, Wikipedia RCH. Volgens Limburgsch Dagblad maakte Horsels de 2-2 door een schot van De Goede van richting te veranderen. Aangekondigde opstelling (De nieuwe Limburger 26-6-1968): Swinkels; Van 't Hek, Pepels, Deenen, Raats; Löwin, Orval, Horsels; Verbong, Derix, Van Elst. Limburgsch Dagblad (27-6) noemt Burhenne uitdrukkelijk invaller; Wikipedia zet hem in de basis zonder Van Elst en Vercoulen, Haarlem's Dagblad (27-6) noemt Vercoulen als maker van de 3-2. Wie Burhenne verving, staat nergens.",
+  "note": "Beslissingswedstrijd degradatie (overgespeeld duel), gespeeld op het Vitesseterrein in Arnhem; RCH won in de derde verlenging (4-3), VVV degradeerde. Transfermarkt noemt VVV als thuisploeg, Wikipedia RCH. Volgens Limburgsch Dagblad maakte Horsels de 2-2 door een schot van De Goede van richting te veranderen. Aangekondigde opstelling (De nieuwe Limburger 26-6-1968): Swinkels; Van 't Hek, Pepels, Deenen, Raats; Löwin, Orval, Horsels; Verbong, Derix, Van Elst. Limburgsch Dagblad (27-6) noemt Burhenne uitdrukkelijk invaller; Wikipedia zet hem in de basis zonder Van Elst en Vercoulen, Haarlem's Dagblad (27-6) noemt Vercoulen als maker van de 3-2. Wie Burhenne verving, staat nergens. Doelpuntminuten per doelpunt volgens de meerderheid van de bronnen (besluit Dave 18-12-2026): 8, 14 en 48 (Limburgsch Dagblad, De Volkskrant, Transfermarkt; Haarlem's Dagblad en Wikipedia 12, 16 en 49), 53 (Haarlem's Dagblad, Wikipedia; Limburgsch Dagblad 52, Transfermarkt 55), 64 (Haarlem's Dagblad, Wikipedia; Limburgsch Dagblad 63, Transfermarkt 57) en 79 (Haarlem's Dagblad; Wikipedia 78, Transfermarkt 85).",
   "lu": [
    [
     "Frans Swinkels",
@@ -2378,6 +2378,71 @@
   "_lu_bron": "Voorlopige opstelling (besluit Dave 16-12-2026): de aangekondigde elf uit De nieuwe Limburger 1968-06-26. Don Burhenne maakte de 3-2 (De nieuwe Limburger 1968-06-28) en staat niet in de aankondiging; hij is als invaller zonder minuut toegevoegd. Wie hij verving of dat hij in de basis stond, is niet bekend.",
   "een_bron_velden": [
    "opstelling"
+  ],
+  "ev": [
+   {
+    "m": "8",
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Jan Verbong"
+   },
+   {
+    "m": "14",
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "pn": "Frans Derix"
+   },
+   {
+    "m": "48",
+    "p": "Dick Meijer",
+    "v": 0,
+    "s": [
+     2,
+     1
+    ]
+   },
+   {
+    "m": "53",
+    "p": "Gerrie de Goede",
+    "v": 0,
+    "s": [
+     2,
+     2
+    ]
+   },
+   {
+    "m": "64",
+    "v": 1,
+    "s": [
+     3,
+     2
+    ],
+    "pn": "Don Burhenne"
+   },
+   {
+    "m": "79",
+    "p": "Gerrie de Goede",
+    "v": 0,
+    "s": [
+     3,
+     3
+    ]
+   },
+   {
+    "m": "107",
+    "p": "Dick Meijer",
+    "v": 0,
+    "s": [
+     3,
+     4
+    ]
+   }
   ]
  },
  "1978-05-06|Ferencváros": {
