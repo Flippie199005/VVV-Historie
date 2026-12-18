@@ -144,6 +144,53 @@
    "wedstrijden": 20
   }
  ],
+ "jarigen_nu": [
+  {
+   "id": "edwin-van-berge-henegouwen",
+   "naam": "Edwin van Berge Henegouwen",
+   "d": "2026-12-17",
+   "jaren": 65,
+   "rol": "speler",
+   "overleden": true,
+   "wedstrijden": 212,
+   "dag": "gisteren"
+  },
+  {
+   "id": "henk-speijcken",
+   "naam": "Henk Speijcken",
+   "d": "2026-12-17",
+   "jaren": 80,
+   "rol": "speler",
+   "overleden": true,
+   "wedstrijden": 29,
+   "dag": "gisteren"
+  },
+  {
+   "id": "henk-van-stee",
+   "naam": "Henk van Stee",
+   "d": "2026-12-17",
+   "jaren": 65,
+   "rol": "trainer",
+   "dag": "gisteren"
+  },
+  {
+   "id": "eelco-schattorie",
+   "naam": "Eelco Schattorie",
+   "d": "2026-12-18",
+   "jaren": 55,
+   "rol": "trainer",
+   "dag": "vandaag"
+  },
+  {
+   "id": "steven-berghuis",
+   "naam": "Steven Berghuis",
+   "d": "2026-12-19",
+   "jaren": 35,
+   "rol": "speler",
+   "wedstrijden": 20,
+   "dag": "morgen"
+  }
+ ],
  "uitleg": "Startscherm van de week. Alleen officiële duels uit het betaald voetbal. Persoonlijke jubilea alleen voor de huidige selectie en de huidige trainer. Teksten zonder HTML; links via w, id, club, seizoen.",
  "week": {
   "jaar": 2026,

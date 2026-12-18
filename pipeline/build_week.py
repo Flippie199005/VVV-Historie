@@ -7,7 +7,8 @@ voor de week van de peildatum:
   mijlpalen      wat er bij de komende wedstrijden te halen valt (duels, goals, ranglijsten, clubtellers)
   deze_week      officiële wedstrijden uit deze kalenderweek in eerdere jaren
   weetjes        een vaste lijst feiten + drie voor deze week (vaste keuze per weeknummer)
-  jarigen        iedereen (spelers en clubmensen, ook oud-spelers) die deze week jarig is
+  jarigen        iedereen (spelers en clubmensen, ook oud-spelers) die deze week (ma-zo) jarig is
+  jarigen_nu     dezelfde mensen, alleen gisteren, vandaag en morgen (korte lijst voor het startscherm; `dag` = label)
   club, tellers  jaren sinds de oprichting; tellers officiële profduels (volgende wedstrijd nr. N, doelpunt nr. N …)
   achterstand    duels uit het programma met een datum vóór de peildatum die nog niet in data.json staan
   uitslag_volgt  duels waarvan de aftrap voorbij is maar die nog niet in data.json staan ("uitslag volgt")
@@ -31,6 +32,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, '..', 'site')
 OPRICHTING = date(1903, 2, 7)
 VENSTER_WEKEN = 8
+JARIGEN_TERUG = 1      # jarigen_nu: dagen terug (1 = gisteren erbij; 0 = alleen vandaag en morgen)
+JARIGEN_VOORUIT = 1    # jarigen_nu: dagen vooruit (1 = morgen erbij)
+DAGLABEL = {-2: 'eergisteren', -1: 'gisteren', 0: 'vandaag', 1: 'morgen', 2: 'overmorgen'}
 DREMPEL_DUELS = [25, 50, 75, 100, 125, 150, 175, 200, 250, 300, 350, 400, 450, 500]
 DREMPEL_GOALS = [10, 25, 50, 75, 100, 125, 150]
 DREMPEL_TRAINER = [25, 50, 75, 100, 150, 200, 250, 300]
@@ -364,22 +368,32 @@ def main():
         volgende['feiten'] = feiten_tegenstander(f, d, st, M, wids, cm, sel_ids, P)
 
     # ---------- jarig deze week: iedereen (spelers en clubmensen), ook oud-spelers (besluit Dave 10-12-2026) ----------
-    sel_set = set(sel_ids); jarigen = []
+    sel_set = set(sel_ids)
     staf_rol = {'T': 'trainer', 'Z': 'voorzitter', 'B': 'bestuur'}
-    for p in list(P) + list(d.get('staff', [])):
-        b = p.get('b') or ''
-        if len(b) != 10 or not p.get('id'): continue
-        for k in range(7):
-            dag = maandag + timedelta(days=k)
-            if op_jaar(b[5:], dag.year) == dag and dag.year > int(b[:4]):
-                x = {'id': p['id'], 'naam': p['n'], 'd': dag.isoformat(), 'jaren': dag.year - int(b[:4]),
-                     'rol': staf_rol.get(p.get('f'), 'speler') if 'f' in p else 'speler'}
-                if p.get('dd'): x['overleden'] = True
-                if p['id'] in sel_set: x['huidige_selectie'] = True
-                if x['rol'] == 'speler' and betaald(p['id']).get('wedstrijden'): x['wedstrijden'] = betaald(p['id'])['wedstrijden']
-                jarigen.append(x)
-    jarigen = list({(x['id'], x['d']): x for x in jarigen}.values())
-    jarigen.sort(key=lambda x: (x['d'], -x.get('wedstrijden', 0), x['naam']))
+
+    def jarigen_van(dagen):
+        """Iedereen die op een van `dagen` jarig is: [{id, naam, d, jaren, rol, ...}], per dag gesorteerd op aantal duels."""
+        uit = []
+        for p in list(P) + list(d.get('staff', [])):
+            b = p.get('b') or ''
+            if len(b) != 10 or not p.get('id'): continue
+            for dag in dagen:
+                if op_jaar(b[5:], dag.year) == dag and dag.year > int(b[:4]):
+                    x = {'id': p['id'], 'naam': p['n'], 'd': dag.isoformat(), 'jaren': dag.year - int(b[:4]),
+                         'rol': staf_rol.get(p.get('f'), 'speler') if 'f' in p else 'speler'}
+                    if p.get('dd'): x['overleden'] = True
+                    if p['id'] in sel_set: x['huidige_selectie'] = True
+                    if x['rol'] == 'speler' and betaald(p['id']).get('wedstrijden'): x['wedstrijden'] = betaald(p['id'])['wedstrijden']
+                    uit.append(x)
+        uit = list({(x['id'], x['d']): x for x in uit}.values())
+        uit.sort(key=lambda x: (x['d'], -x.get('wedstrijden', 0), x['naam']))
+        return uit
+
+    jarigen = jarigen_van([maandag + timedelta(days=k) for k in range(7)])
+    # korte lijst voor het startscherm: gisteren, vandaag en morgen (JARIGEN_TERUG/JARIGEN_VOORUIT), met `dag` als label
+    jarigen_nu = jarigen_van([peil + timedelta(days=k) for k in range(-JARIGEN_TERUG, JARIGEN_VOORUIT + 1)])
+    for x in jarigen_nu:
+        x['dag'] = DAGLABEL.get((date.fromisoformat(x['d']) - peil).days, x['d'])
 
     # ---------- club: jaren sinds de oprichting en tellers (officiële profduels) ----------
     opr = pd((d.get('oprichting') or {}).get('datum') or OPRICHTING.isoformat())
@@ -394,7 +408,7 @@ def main():
     tellers['volgend_competitieduel_niveau'] = tellers['competitieduels_niveau'] + 1
 
     out = {'fmt': 1, 'peildatum': peil.isoformat(), 'gebouwd_met': d['generated'],
-           'club': {'oprichting': opr.isoformat(), 'jaren_sinds_oprichting': jaren_opr}, 'tellers': tellers, 'jarigen': jarigen,
+           'club': {'oprichting': opr.isoformat(), 'jaren_sinds_oprichting': jaren_opr}, 'tellers': tellers, 'jarigen': jarigen, 'jarigen_nu': jarigen_nu,
            'uitleg': 'Startscherm van de week. Alleen officiële duels uit het betaald voetbal. Persoonlijke jubilea '
                      'alleen voor de huidige selectie en de huidige trainer. Teksten zonder HTML; links via w, id, club, seizoen.',
            'week': {'jaar': jaar, 'nr': weeknr, 'van': maandag.isoformat(), 'tot': zondag.isoformat(), 'venster_tot': eind.isoformat()},
@@ -404,7 +418,7 @@ def main():
            'uitslag_volgt': uitslag_volgt}
     json.dump(out, open(os.path.join(SITE, 'week.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f"week {jaar}-{weeknr} (peil {peil}): {len(jubilea)} jubilea, {len(mijlpalen)} mijlpalen, "
-          f"{len(deze_week)} duels deze week, {len(W)} weetjes, {len(jarigen)} jarigen; achterstand {len(achterstand)}")
+          f"{len(deze_week)} duels deze week, {len(W)} weetjes, {len(jarigen)} jarigen ({len(jarigen_nu)} nu); achterstand {len(achterstand)}")
 
 
 if __name__ == '__main__':

@@ -149,6 +149,13 @@ if week:
     for key in ["peildatum", "jubilea", "mijlpalen", "weetjes", "achterstand"]:
         if key not in week:
             errors.append(f"week.json mist veld '{key}'")
+    from datetime import date as _d, timedelta as _td
+    _peil = _d.fromisoformat(week["peildatum"])
+    if "jarigen_nu" not in week:
+        errors.append("week.json mist veld 'jarigen_nu'")
+    for j in week.get("jarigen_nu", []):
+        if abs((_d.fromisoformat(j["d"]) - _peil).days) > 1 or j.get("dag") not in ("gisteren", "vandaag", "morgen"):
+            errors.append(f"week.json jarigen_nu: {j.get('naam')} ({j.get('d')}) valt buiten gisteren/vandaag/morgen")
     for a in week.get("achterstand", []):
         warnings.append(f"programma: {a['n']} ({a['d']}) is gespeeld maar staat nog niet in data.json (UPDATE.md)")
 

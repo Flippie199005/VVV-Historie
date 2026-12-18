@@ -1322,6 +1322,9 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 18-12-2026:** `week.json` heeft naast `jarigen` (hele week) nu `jarigen_nu`: alleen gisteren, vandaag en morgen, met `dag` als label
+(venster in `build_week.py`: `JARIGEN_TERUG`/`JARIGEN_VOORUIT`; 0 terug = alleen vandaag en morgen). Wordt elke ochtend en avond gebouwd. Frontend: VERZOEKEN 18 (chat D).
+
 **Af (stand 15-12-2026)**
 - **Schema en controle:** `DATAMODEL.md` (fmt 2), `UPDATE.md` als enige updateprocedure, `scripts/check.py` bij elke push (`pages.yml`).
   Verwijzing naar `AFSPRAKEN.md` in `CLAUDE.md`, `AGENTS.md` en `README.md`. Delpher via de shell staat in `AFSPRAKEN.md`.
