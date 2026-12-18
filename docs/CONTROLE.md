@@ -25,8 +25,8 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Doelpunten in de opstelling kloppen niet met de uitslag | 139 |
 | Geen 11 basisspelers | 0 |
 | Officiële duels zonder opstelling | 0 |
-| Speelminuten onbekend (sterretje bij de minuten) | 503 |
-| Speelminuten onbekend per speler | 169 |
+| Speelminuten onbekend (sterretje bij de minuten) | 494 |
+| Speelminuten onbekend per speler | 158 |
 | Spelers zonder positie | 34 |
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 25 |
 | Meerdere voorzitters in één seizoen | 3 |
@@ -294,11 +294,11 @@ Niets gevonden.
 
 Niets gevonden.
 
-## Speelminuten onbekend (sterretje bij de minuten) (503)
+## Speelminuten onbekend (sterretje bij de minuten) (494)
 
 Per duel de spelers waarvan de speelminuten niet te bepalen zijn; hun totaal op de spelerspagina krijgt daardoor een sterretje ("bekend van x duels"). Oplossen: de minuut van de rode kaart bij `cd` aanvullen, of de wissels (`I`/`U` met minuut) bij de opstelling zetten. Een duel waarvan de opstelling ontbreekt staat hierboven. Per speler: zie de sectie hieronder.
 
-Totaal 1417 spelers in 501 duels. reserve zonder wissel in de opstelling: 712. wisselminuut ontbreekt: 694. rode kaart zonder minuut in de kaartgegevens: 11.
+Totaal 1403 spelers in 492 duels. reserve zonder wissel in de opstelling: 698. wisselminuut ontbreekt: 694. rode kaart zonder minuut in de kaartgegevens: 11.
 
 - 1954-10-02 Alkmaar '54 - VVV 3-3: Pierre Driessen (wisselminuut ontbreekt); Bèr Brueren (reserve zonder wissel in de opstelling)
 - 1954-12-12 Xerxes - VVV 2-2: Piet Gubbels (wisselminuut ontbreekt); Willy Heger (reserve zonder wissel in de opstelling)
@@ -781,16 +781,10 @@ Totaal 1417 spelers in 501 duels. reserve zonder wissel in de opstelling: 712. w
 - 1979-06-02 FC Utrecht - VVV 2-0: Willy Bothmer (wisselminuut ontbreekt); Jo Levels (reserve zonder wissel in de opstelling)
 - 1979-06-04 VVV - MVV Maastricht 0-2: Willy Bothmer (wisselminuut ontbreekt); André Oostrom (wisselminuut ontbreekt); Jo Levels (reserve zonder wissel in de opstelling); Izac Nunumete (reserve zonder wissel in de opstelling)
 - 1979-06-09 NEC - VVV 4-1: André Oostrom (wisselminuut ontbreekt); Albert van der Weide (wisselminuut ontbreekt); Hans Coort (reserve zonder wissel in de opstelling); Izac Nunumete (reserve zonder wissel in de opstelling)
-- 1984-12-11 FC Den Bosch - VVV 2-0: Henk Janssen (reserve zonder wissel in de opstelling)
-- 1991-09-25 RKC Waalwijk - VVV 3-3: Michel Langerak (reserve zonder wissel in de opstelling)
-- 1992-02-19 VVV - PSV 0-2: Saeed Janfada (reserve zonder wissel in de opstelling)
 - 1996-08-31 Bennekom - VVV 0-4: Winston Bakboord (rode kaart zonder minuut in de kaartgegevens)
-- 1996-09-18 VVV - BVV 4-0: Menno van Appelen (reserve zonder wissel in de opstelling)
 - 1997-10-10 ADO Den Haag - VVV 4-0: Benito Kemble (rode kaart zonder minuut in de kaartgegevens)
 - 2000-02-07 Telstar - VVV 5-0: Maurice Rayer (rode kaart zonder minuut in de kaartgegevens)
 - 2000-09-21 TOP Oss - VVV 0-0: Edwin Linssen (rode kaart zonder minuut in de kaartgegevens)
-- 2000-11-25 VVV - MVV Maastricht 2-0: Maurice Graef (reserve zonder wissel in de opstelling)
-- 2001-02-24 Haarlem - VVV 3-1: Niki Leferink (reserve zonder wissel in de opstelling)
 - 2001-08-11 TOP Oss - VVV 2-1: Nick Hoekstra (rode kaart zonder minuut in de kaartgegevens)
 - 2001-08-21 TOP Oss - VVV 1-1: Roy Grootaert (rode kaart zonder minuut in de kaartgegevens)
 - 2001-10-25 FC Den Bosch - VVV 4-3: Remco Evers (rode kaart zonder minuut in de kaartgegevens)
@@ -798,11 +792,8 @@ Totaal 1417 spelers in 501 duels. reserve zonder wissel in de opstelling: 712. w
 - 2003-02-18 VVV - Telstar 2-1: Ken Leemans (rode kaart zonder minuut in de kaartgegevens)
 - 2003-12-19 Telstar - VVV 3-1: Paul Jans (rode kaart zonder minuut in de kaartgegevens)
 - 2016-01-22 VVV - Jong PSV 1-2: Johnatan Opoku (rode kaart zonder minuut in de kaartgegevens)
-- 2019-02-22 VVV - Heracles Almelo 0-1: Damian van Bruggen (reserve zonder wissel in de opstelling); Johnatan Opoku (reserve zonder wissel in de opstelling); Jay-Roy Grot (reserve zonder wissel in de opstelling)
-- 2021-11-05 VVV - Jong Ajax 1-3: Carl Johansson (reserve zonder wissel in de opstelling); Wassim Essanoussi (reserve zonder wissel in de opstelling); Danny Post (reserve zonder wissel in de opstelling)
-- 2022-04-08 NAC Breda - VVV 3-1: Carl Johansson (reserve zonder wissel in de opstelling); Sven Braken (reserve zonder wissel in de opstelling)
 
-## Speelminuten onbekend per speler (169)
+## Speelminuten onbekend per speler (158)
 
 Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (meeste eerst).
 
@@ -821,8 +812,8 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Piet Schroemges (28): 1962-03-04 DOS; 1962-12-26 FC Eindhoven; 1963-11-03 De Volewijckers; 1964-03-30 FC Vlaardingen; 1964-05-10 Velox; 1964-05-18 Willem II; 1964-08-23 Blauw Wit; 1964-09-20 RBC Roosendaal; 1964-11-08 SC Veendam; 1965-04-04 Excelsior; 1965-12-26 De Volewijckers; 1966-01-16 NAC Breda; 1966-04-03 Sittardia; 1966-08-27 Baronie; 1966-10-23 Roda JC Kerkrade; 1966-10-30 Limburgia; 1967-01-08 SC Amersfoort; 1967-03-12 Helmond Sport; 1967-08-27 Blauw Wit; 1967-11-26 AZ; 1968-02-11 SVV; 1968-02-24 Helmond Sport; 1968-04-07 SC Amersfoort; 1971-01-17 FC Eindhoven; 1973-03-03 SC Cambuur; 1973-09-23 SC Veendam; 1974-02-10 FC Dordrecht; 1974-04-07 Willem II
 - Don Burhenne (27): 1963-10-13 Excelsior; 1966-03-13 Xerxes; 1967-05-28 Excelsior; 1968-03-24 PSV; 1968-04-07 SC Amersfoort; 1968-05-12 De Volewijckers; 1968-05-19 RBC Roosendaal; 1968-05-23 Velox; 1968-06-16 Elinkwijk; 1968-06-26 Racing Club Heemstede; 1969-04-20 FC Vlaardingen; 1969-09-14 SC Heerenveen; 1970-01-18 Limburgia; 1971-01-31 Limburgia; 1972-03-05 FC Vlaardingen; 1972-03-19 SC Cambuur; 1972-04-09 SC Amersfoort; 1972-04-16 Haarlem; 1972-06-04 De Volewijckers; 1972-10-01 SVV; 1972-12-24 Willem II; 1973-01-14 FC Vlaardingen; 1973-01-21 Heracles Almelo; 1973-03-03 SC Cambuur; 1973-03-18 PEC Zwolle; 1973-04-23 SC Amersfoort; 1973-05-06 Vitesse
 - Marty van den Tillaar (27): 1974-03-10 SC Veendam; 1974-03-31 SC Cambuur; 1974-08-18 Willem II; 1974-08-21 FC Volendam; 1974-10-06 Vitesse; 1974-10-13 Helmond Sport; 1974-10-20 SC Heerenveen; 1974-10-27 FC Den Bosch; 1974-12-01 SC Amersfoort; 1974-12-15 FC Volendam; 1975-01-05 SC Cambuur; 1975-01-19 FC Groningen; 1975-03-31 NEC; 1975-08-27 Willem II; 1975-08-31 Helmond Sport; 1975-09-07 SC Cambuur; 1975-09-14 FC Den Bosch; 1975-10-26 FC Dordrecht; 1976-04-04 Fortuna Sittard; 1976-04-11 FC Dordrecht; 1976-04-24 Haarlem; 1976-05-02 PEC Zwolle; 1976-05-16 Vitesse; 1976-06-02 Fortuna Sittard; 1976-06-07 Vitesse; 1976-06-13 FC Wageningen; 1976-09-26 Sparta Rotterdam
-- Henk Janssen (26): 1977-08-28 AZ; 1977-09-11 ADO Den Haag; 1977-11-13 Vitesse; 1977-11-27 NAC Breda; 1977-12-04 Feyenoord; 1977-12-17 Go Ahead Eagles; 1978-01-22 FC Amsterdam; 1978-02-26 Sparta Rotterdam; 1978-04-30 Roda JC Kerkrade; 1978-08-26 ADO Den Haag; 1978-08-30 AZ; 1978-09-06 Haarlem; 1978-09-17 PSV; 1978-10-01 Vitesse; 1978-10-08 Feyenoord; 1978-10-29 FC Volendam; 1978-11-05 FC Twente; 1978-11-12 NAC Breda; 1978-11-25 PEC Zwolle; 1978-12-17 NEC; 1979-03-11 ADO Den Haag; 1979-03-24 PSV; 1979-04-01 Ajax; 1979-04-08 Vitesse; 1979-05-06 Feyenoord; 1984-12-11 FC Den Bosch
 - Gerrit Kramer (25): 1972-08-20 De Graafschap; 1972-09-10 FC Volendam; 1973-09-09 SVV; 1973-10-28 Excelsior; 1973-11-10 FC Twente; 1973-11-17 FC Wageningen; 1973-12-23 FC Wageningen; 1974-01-27 SC Amersfoort; 1974-02-03 FC Den Bosch; 1974-02-17 SVV; 1974-03-10 SC Veendam; 1974-04-15 Excelsior; 1974-04-21 FC Volendam; 1974-05-12 Helmond Sport; 1974-05-19 De Volewijckers; 1974-08-18 Willem II; 1974-09-01 Vitesse; 1974-11-10 SC Veendam; 1975-04-06 FC Dordrecht; 1975-05-04 SVV; 1975-11-16 PEC Zwolle; 1975-11-23 SVV; 1976-05-16 Vitesse; 1976-05-27 SC Veendam; 1977-01-23 De Graafschap
+- Henk Janssen (25): 1977-08-28 AZ; 1977-09-11 ADO Den Haag; 1977-11-13 Vitesse; 1977-11-27 NAC Breda; 1977-12-04 Feyenoord; 1977-12-17 Go Ahead Eagles; 1978-01-22 FC Amsterdam; 1978-02-26 Sparta Rotterdam; 1978-04-30 Roda JC Kerkrade; 1978-08-26 ADO Den Haag; 1978-08-30 AZ; 1978-09-06 Haarlem; 1978-09-17 PSV; 1978-10-01 Vitesse; 1978-10-08 Feyenoord; 1978-10-29 FC Volendam; 1978-11-05 FC Twente; 1978-11-12 NAC Breda; 1978-11-25 PEC Zwolle; 1978-12-17 NEC; 1979-03-11 ADO Den Haag; 1979-03-24 PSV; 1979-04-01 Ajax; 1979-04-08 Vitesse; 1979-05-06 Feyenoord
 - Ves Jacobs (25): 1969-12-28 ZFC; 1970-03-15 Baronie; 1970-04-26 Roda JC Kerkrade; 1970-08-23 RBC Roosendaal; 1970-10-18 ZFC; 1970-11-22 NOAD; 1970-12-20 FC Vlaardingen; 1971-01-24 Baronie; 1971-01-31 Limburgia; 1971-02-07 Hermes DVS; 1971-08-25 SC Veendam; 1971-09-05 SC Cambuur; 1971-10-03 Haarlem; 1971-10-17 AZ; 1971-11-14 Roda JC Kerkrade; 1971-11-21 SC Heerenveen; 1971-11-28 De Volewijckers; 1972-01-09 MVV Maastricht; 1972-01-16 PEC Zwolle; 1972-02-06 FC Eindhoven; 1972-05-07 SVV; 1972-05-14 FC Wageningen; 1972-06-04 De Volewijckers; 1972-10-08 Helmond Sport; 1973-03-11 FC Volendam
 - Wiel Smets (25): 1970-09-27 EDO; 1970-11-15 PEC Zwolle; 1970-12-20 FC Vlaardingen; 1971-03-14 RBC Roosendaal; 1971-03-28 SC Gooiland; 1971-05-09 Roda JC Kerkrade; 1971-05-16 SC Drente; 1972-04-09 SC Amersfoort; 1972-05-22 Roda JC Kerkrade; 1972-08-23 Heracles Almelo; 1972-09-10 FC Volendam; 1972-12-17 Willem II; 1973-01-07 De Volewijckers; 1973-01-21 Heracles Almelo; 1973-02-11 De Graafschap; 1973-03-18 PEC Zwolle; 1973-03-25 Fortuna Sittard; 1973-04-15 FC Eindhoven; 1973-04-23 SC Amersfoort; 1973-05-20 SC Veendam; 1973-08-22 Fortuna Sittard; 1973-08-26 SVV; 1973-11-17 FC Wageningen; 1974-01-13 Fortuna Sittard; 1974-01-20 De Volewijckers
 - Stefan Kurcinac (24): 1975-08-27 Willem II; 1975-09-28 FC Volendam; 1975-10-11 Go Ahead Eagles; 1975-10-19 Fortuna Sittard; 1975-11-23 SVV; 1975-11-30 Heracles Almelo; 1975-12-14 SC Veendam; 1976-01-25 FC Wageningen; 1976-11-28 Go Ahead Eagles; 1977-08-17 Telstar; 1977-08-24 FC Amsterdam; 1977-08-28 AZ; 1977-09-03 NEC; 1977-11-20 FC Wageningen; 1978-01-08 Telstar; 1978-02-26 Sparta Rotterdam; 1978-03-04 PSV; 1978-04-01 FC Utrecht; 1978-05-16 Olympique Lyon; 1978-09-03 Haarlem; 1978-09-09 Go Ahead Eagles; 1978-10-01 Vitesse; 1978-12-17 NEC; 1979-03-18 Go Ahead Eagles
@@ -901,7 +892,6 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Sef Horsels (3): 1966-09-04 Helmond Sport; 1967-12-30 FC Eindhoven; 1968-11-17 FC Vlaardingen
 - Wiel van Elderen (3): 1963-05-23 DWS; 1963-09-08 RBC Roosendaal; 1964-12-06 Roda JC Kerkrade
 - Wim Wijnands (3): 1968-08-25 Baronie; 1968-09-08 Velox; 1969-03-09 Limburgia
-- Carl Johansson (2): 2021-11-05 Jong Ajax; 2022-04-08 NAC Breda
 - Dick Hoogendorp (2): 1973-04-08 Helmond Sport; 1973-04-15 FC Eindhoven
 - Eddy Krieger (2): 1978-12-17 NEC; 1979-04-16 Sparta Rotterdam
 - Edwin Linssen (2): 2000-09-21 TOP Oss; 2002-02-15 Excelsior
@@ -916,7 +906,6 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Jean Thans (2): 1966-04-11 SC Cambuur; 1967-10-08 FC Eindhoven
 - Jenne Smit (2): 1955-04-24 FC Dordrecht; 1955-06-05 VSV
 - Jo Levels (2): 1979-06-02 FC Utrecht; 1979-06-04 MVV Maastricht
-- Johnatan Opoku (2): 2016-01-22 Jong PSV; 2019-02-22 Heracles Almelo
 - Karel Faasen (2): 1965-01-24 NEC; 1965-02-21 FC Eindhoven
 - Leo Cordang (2): 1976-04-19 FC Vlaardingen; 1977-04-03 FC Eindhoven
 - Leo Steegs (2): 1969-09-28 Baronie; 1970-05-10 PEC Zwolle
@@ -933,8 +922,6 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Boy Nijholt (1): 1967-03-19 AGOVV Apeldoorn
 - Bèr Brueren (1): 1954-10-02 Alkmaar '54
 - Coy Koopal (1): 1955-05-30 SC Enschede
-- Damian van Bruggen (1): 2019-02-22 Heracles Almelo
-- Danny Post (1): 2021-11-05 Jong Ajax
 - Dieter Janssen (1): 1961-09-17 Rapid JC
 - Ed Derix (1): 1968-09-08 Velox
 - Faas Wilkes (1): 1957-04-14 Amsterdam
@@ -949,28 +936,21 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Jac Verheijden (1): 1963-09-22 Sittardia
 - Jan Klaassens (1): 1956-05-21 Sparta Rotterdam
 - Jan Teeuwen (1): 1963-06-03 Limburgia
-- Jay-Roy Grot (1): 2019-02-22 Heracles Almelo
 - Jochen Vieten (1): 1978-02-26 Sparta Rotterdam
+- Johnatan Opoku (1): 2016-01-22 Jong PSV
 - Jos Bax (1): 1976-03-07 FC Volendam
 - Ken Leemans (1): 2003-02-18 Telstar
 - Klaus Berkigt (1): 1975-01-05 SC Cambuur
 - Lex van Brakel (1): 1966-04-11 SC Cambuur
 - Mat Bours (1): 1978-05-16 Olympique Lyon
-- Maurice Graef (1): 2000-11-25 MVV Maastricht
 - Maurice Rayer (1): 2000-02-07 Telstar
-- Menno van Appelen (1): 1996-09-18 BVV
-- Michel Langerak (1): 1991-09-25 RKC Waalwijk
 - Nick Hoekstra (1): 2001-08-11 TOP Oss
-- Niki Leferink (1): 2001-02-24 Haarlem
 - Paul Jans (1): 2003-12-19 Telstar
 - Pierre Brueren (1): 1965-04-04 Excelsior
 - Pierre Driessen (1): 1954-10-02 Alkmaar '54
 - Remco Evers (1): 2001-10-25 FC Den Bosch
 - Roy Grootaert (1): 2001-08-21 TOP Oss
-- Saeed Janfada (1): 1992-02-19 PSV
-- Sven Braken (1): 2022-04-08 NAC Breda
 - Tiny van Elst (1): 1969-05-27 AGOVV Apeldoorn
-- Wassim Essanoussi (1): 2021-11-05 Jong Ajax
 - Werner Linssen (1): 1963-05-26 Velox
 - Wiel Teeuwen (1): 1962-02-18 Rapid JC
 - Wim Nabben (1): 1965-03-28 SC Veendam

@@ -7925,5 +7925,184 @@
    ],
    "notitie": "6.743 toeschouwers, scheidsrechter Liesveld"
   }
+ ],
+ "1984-12-11|FC Den Bosch": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1984-12-12",
+   "delpher": "ddd:010593450:mpeg21:a0272",
+   "velden": [
+    "uitslag",
+    "opstelling",
+    "wissels"
+   ]
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1984-12-12",
+   "delpher": "ABCDDD:010879305:mpeg21:a0153",
+   "velden": [
+    "uitslag",
+    "opstelling"
+   ],
+   "notitie": "wissel zonder minuut"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1984-12-12",
+   "delpher": "ABCDDD:010833426:mpeg21:a0246",
+   "velden": [
+    "uitslag",
+    "opstelling"
+   ],
+   "notitie": "wissel zonder minuut"
+  }
+ ],
+ "1991-09-25|RKC Waalwijk": [
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1991-09-26",
+   "delpher": "ddd:010623712:mpeg21:a0301",
+   "velden": [
+    "opstelling",
+    "wissels"
+   ],
+   "notitie": "Langerak in de 85e minuut (site 86e; één minuut verschil telt niet)"
+  }
+ ],
+ "1992-02-19|PSV": [
+  {
+   "naam": "Trouw",
+   "datum": "1992-02-20",
+   "delpher": "ABCDDD:010826324:mpeg21:a0218",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "notitie": "ANP-verslag; wissels in de 80e minuut (site 81e; één minuut verschil telt niet)"
+  },
+  {
+   "naam": "Limburgsch Dagblad",
+   "datum": "1992-02-20",
+   "delpher": "ddd:010637289:mpeg21:a0293",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "notitie": "zelfde ANP-tekst als Trouw"
+  },
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "opstelling",
+    "wissels"
+   ]
+  }
+ ],
+ "1996-09-18|BVV": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels"
+   ]
+  }
+ ],
+ "2000-11-25|MVV Maastricht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "opstelling",
+    "wissels"
+   ]
+  }
+ ],
+ "2001-02-24|Haarlem": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "opstelling",
+    "wissels"
+   ]
+  }
+ ],
+ "2019-02-22|Heracles Almelo": [
+  {
+   "naam": "fcupdate.nl",
+   "link": "https://www.fcupdate.nl/voetbalcompetities/nederland/eredivisie/programma-uitslagen/2018-2019/vvv-venlo-heracles-almelo-22-02/opstellingen",
+   "velden": [
+    "opstelling",
+    "wissels"
+   ]
+  },
+  {
+   "naam": "voetbalkrant.com",
+   "link": "https://www.voetbalkrant.com/nederland/nederlandse-eredivisie/2018-2019/kalender/speeldag-23/vvv-venlo/heracles",
+   "velden": [
+    "uitslag",
+    "wissels"
+   ]
+  },
+  {
+   "naam": "livesoccertv.com",
+   "link": "https://www.livesoccertv.com/nl/match/3019998/vvv-vs-heracles/",
+   "velden": [
+    "wissels"
+   ]
+  }
+ ],
+ "2021-11-05|Jong Ajax": [
+  {
+   "naam": "fcupdate.nl",
+   "link": "https://www.fcupdate.nl/voetbalcompetities/nederland/keuken-kampioen-divisie/programma-uitslagen/2021-2022/vvv-venlo-jong-ajax-05-11/opstellingen",
+   "velden": [
+    "opstelling",
+    "wissels"
+   ]
+  },
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "wissels"
+   ]
+  }
+ ],
+ "2022-04-08|NAC Breda": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "wissels"
+   ]
+  },
+  {
+   "naam": "thefishy.co.uk",
+   "link": "https://thefishy.co.uk/livematch2/nac-breda-v-vvv-venlo-707821",
+   "velden": [
+    "uitslag",
+    "wissels"
+   ]
+  }
  ]
 }
