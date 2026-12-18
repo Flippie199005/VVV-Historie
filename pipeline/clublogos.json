@@ -239,6 +239,31 @@
    {
     "bestand": "logos/rksv-groene-ster.png"
    }
+  ],
+  "SC Fortuna Köln": [
+   {
+    "bestand": "logos/sc-fortuna-koln.png"
+   }
+  ],
+  "KAS Eupen": [
+   {
+    "bestand": "logos/kas-eupen.png"
+   }
+  ],
+  "Viktoria Köln": [
+   {
+    "bestand": "logos/viktoria-koln.png"
+   }
+  ],
+  "De Treffers": [
+   {
+    "bestand": "logos/de-treffers.png"
+   }
+  ],
+  "Alemannia Aachen": [
+   {
+    "bestand": "logos/alemannia-aachen.png"
+   }
   ]
  }
 }

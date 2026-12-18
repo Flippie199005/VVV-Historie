@@ -120,6 +120,21 @@
   },
   "RKSV Groene Ster": {
    "logo": "logos/rksv-groene-ster.png"
+  },
+  "SC Fortuna Köln": {
+   "logo": "logos/sc-fortuna-koln.png"
+  },
+  "KAS Eupen": {
+   "logo": "logos/kas-eupen.png"
+  },
+  "Viktoria Köln": {
+   "logo": "logos/viktoria-koln.png"
+  },
+  "De Treffers": {
+   "logo": "logos/de-treffers.png"
+  },
+  "Alemannia Aachen": {
+   "logo": "logos/alemannia-aachen.png"
   }
  },
  "persons": {
