@@ -318,7 +318,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     - Opstellingen RCH 23-6-1968 en Intertoto 1978: ingevoerd 18-12-2026 (zie *Af*). RCH 23-6-1968 heeft nu twee bronnen (Wikipedia +
       aankondiging Haarlem's Dagblad 22-6). Intertoto 6-5, 16-5 en 20-5 rusten op één bron (Wikipedia) voor de volledige elf; tweede bron gezocht (Dagblad voor Noord-Limburg, knipsels Dave,
       Népsport 8-5-1978 in Arcanum, Franse/Italiaanse kranten). Niet in Delpher (alle beschikbare kranten nagelopen).
-    - **RCH – VVV 26-6-1968, opstelling (open voor Dave):** de site houdt de aangekondigde elf (De nieuwe Limburger) met Van Elst
+    - **RCH – VVV 26-6-1968, opstelling (besluit Dave 18-12-2026: laten staan tot er echte bronnen zijn):** de site houdt de aangekondigde elf (De nieuwe Limburger) met Van Elst
       en Burhenne als invaller zonder minuut; Limburgsch Dagblad 27-6 noemt Burhenne "invaller". Wikipedia zet Burhenne in de basis
       (zonder Van Elst en Vercoulen); Haarlem's Dagblad 27-6 noemt Vercoulen als maker van de 3-2 (vijf andere kranten: Burhenne).
       Van Elst staat in geen verslag. Doelpuntminuten: opgelost, zie *Af*.
