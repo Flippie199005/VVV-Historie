@@ -501,6 +501,23 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Amateurduels in `pipeline/amateur/wedstrijden.json`, aangevuld met voetbalarchieven.nl
   (eindstanden 1911-12 t/m 1953-54). De 9 KNVB-duels van najaar 1954 als amateurduel.
 
+- Stand 1906-07 (19-12-2026, opdracht Dave: "publiceer deze stand, zodat we een ranglijst hebben"): in `standen` van
+  `amateur/wedstrijden.json` staat nu de stand van de afdeling van VVV in de 2e klasse van de Noord-Brabantsche Voetbalbond,
+  opgemaakt uit de uitslagen (een stand is in de kranten niet gevonden): VVV 4 duels 6 punten (17-8), Helmond 2 3 duels 3 punten (7-8),
+  Sparta (Eindhoven) 3 duels 1 punt (8-16). Op de site: eindstand bij het seizoen, plek 1 van 3, en via `build_stats.py` een regel in de
+  erelijst en de tijdlijn ("Kampioen afdeling 2e klasse Noord-Brabantsche Voetbalbond").
+  - **Nieuw gevonden (Delpher):** Helmond 2 – Sparta 5-2 op 3-3-1907 (De Zuid-Willemsvaart 6-3-1907, Provinciale Noordbrabantsche en
+    's Hertogenbossche Courant 5-3-1907, Het Nieuws van den Dag 11-3-1907). Sparta – Helmond 2 was aangekondigd voor 17-3-1907
+    (De Noord Brabanter 18-3-1907); **uitslag niet gevonden**, dus plaats 2 en 3 zijn voorlopig. De eerste plaats van VVV staat vast.
+  - **Opzet van de 2e klasse:** drie afdelingen (Nieuwe Tilburgsche Courant 16-4-1907: Willem II 2 won zijn afdeling ongeslagen met 31-8 en
+    sloeg daarna "Tiel en Venlo, die de eerste plaats in de andere afdeelingen innamen" met 12-4 en 5-0; totaal 48-12). VVV was dus al
+    afdelingskampioen na 10-3-1907; Vriendenschaar (Tiel) was de kampioen van de derde afdeling en 24-3-1907 was een duel tussen twee
+    afdelingskampioenen, geen beslissing binnen de afdeling van VVV. De notitie en het veld `competitie` bij 24-3-1907 zijn **niet** aangepast
+    (vraag aan Dave/B). Datum en plaats van Willem II 2 – Vriendenschaar 12-4 niet gevonden.
+  - De naam van de competitie in de stand begint met "afdeling" en niet met "2e": anders maakt `build_stats.py` van 1909-10 (1e klasse
+    Limburgsche Voetbalbond) ten onrechte een promotie. De wedstrijden houden "2e klasse Noord-Brabantsche Voetbalbond".
+  - Bouw: `check.py` 0 fouten. Geen bouwscript aangepast; zie *Klaar voor andere chat* (A en C).
+
 - Krantenarchief Gemeentearchief Roermond (17-12-2026, opdracht Dave): de uitslagen van VVV in de Roermondse kranten 1903-1950
   (De Nieuwe Koerier, Maas- en Roerbode; OCR "V V V", "V.V.V." enz.) doorzocht en vergeleken met de brondata. **33 nieuwe duels** in
   `amateur/wedstrijden.json`, allemaal alleen uitslag, `één bron`, met de krantendatum en de archiefscan als bron. De datum van
@@ -1335,6 +1352,20 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   bronregels (aankondiging uit een andere krant). Daardoor krijgt het duel op de site geen markering. VVV–Tegelen (26-5-1938) heeft
   hetzelfde: aankondiging plus verslag. (PSV–VVV 21-8-1937 is afgehandeld: de uitslag staat nu in twee verslagen, status
   `bevestigd`.)
+- **A, `build_data.py` (bron en notitie bij een stand uit de krant, 19-12-2026):** het amateurblok zet bij elke stand uit `standen`
+  vast `src: "voetbalarchieven.nl"` en geeft `bron` en `notitie` niet door. Bij 1906-1907 (opgemaakt uit krantenuitslagen) en
+  1909-1910 (Limburger Koerier 7-5-1910) staat daardoor op de site "Stand: voetbalarchieven.nl", en de uitleg dat bij 1906-07 één uitslag
+  ontbreekt is niet zichtbaar. Voorstel: `src` = `bron.naam` als de bron niet voetbalarchieven.nl is, en `notitie` doorgeven
+  (`tables[s].notitie`, nieuw veld → **C**, DATAMODEL; **D**/ontwerp: tonen onder de stand, zoals `standBlock` al doet bij `seizoen_delen`).
+- **C, `build_stats.py` (tijdlijn en erelijst uit de eindstanden van de amateurtijd, 19-12-2026):** (1) de bron van "Kampioen van de …"
+  en van promotie/degradatie is vast `voetbalarchieven.nl`; bij 1906-1907 klopt dat niet (kranten, zie de stand). Voorstel: de bron
+  van de stand gebruiken. (2) Promotie/degradatie wordt afgeleid uit "1e"/"2e" aan het begin van de competitienaam, ook als VVV van bond
+  wisselt: 1911-1912 staat nu als **degradatie** (van 1e klasse Limburgsche Voetbalbond naar 2e klasse Zuid B van de NVB), terwijl dat de
+  overstap naar de NVB was. (3) De tijdlijn heeft nu twee regels over hetzelfde kampioenschap: "1905-1906: eerste competitie … kampioen van
+  de tweede klasse" (uit `oprichting.json`, boeken) en "Kampioen van de afdeling 2e klasse … (1906-1907)" (uit de stand). Welk seizoen
+  geldt, is nog een besluit van Dave (zie *Af*, blok 1905-1906).
+- **B, `scripts/merge_voetbalarchieven.py`:** het script vervangt `standen` in zijn geheel door wat voetbalarchieven.nl heeft; de standen
+  uit kranten (1906-1907, 1909-1910) verdwijnen dan. Niet draaien zonder die twee te bewaren.
 
 ## C – Schema & automatisering
 

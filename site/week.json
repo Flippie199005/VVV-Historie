@@ -1,6 +1,6 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-18",
+ "peildatum": "2026-12-19",
  "gebouwd_met": "2026-12-18",
  "club": {
   "oprichting": "1903-02-07",
@@ -146,40 +146,12 @@
  ],
  "jarigen_nu": [
   {
-   "id": "edwin-van-berge-henegouwen",
-   "naam": "Edwin van Berge Henegouwen",
-   "d": "2026-12-17",
-   "jaren": 65,
-   "rol": "speler",
-   "overleden": true,
-   "wedstrijden": 212,
-   "dag": "gisteren"
-  },
-  {
-   "id": "henk-speijcken",
-   "naam": "Henk Speijcken",
-   "d": "2026-12-17",
-   "jaren": 80,
-   "rol": "speler",
-   "overleden": true,
-   "wedstrijden": 29,
-   "dag": "gisteren"
-  },
-  {
-   "id": "henk-van-stee",
-   "naam": "Henk van Stee",
-   "d": "2026-12-17",
-   "jaren": 65,
-   "rol": "trainer",
-   "dag": "gisteren"
-  },
-  {
    "id": "eelco-schattorie",
    "naam": "Eelco Schattorie",
    "d": "2026-12-18",
    "jaren": 55,
    "rol": "trainer",
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "steven-berghuis",
@@ -188,7 +160,7 @@
    "jaren": 35,
    "rol": "speler",
    "wedstrijden": 20,
-   "dag": "morgen"
+   "dag": "vandaag"
   }
  ],
  "uitleg": "Startscherm van de week. Alleen officiële duels uit het betaald voetbal. Persoonlijke jubilea alleen voor de huidige selectie en de huidige trainer. Teksten zonder HTML; links via w, id, club, seizoen.",
@@ -221,7 +193,7 @@
    "voor": 21,
    "tegen": 13
   },
-  "dagen": 1,
+  "dagen": 0,
   "feiten": [
    {
     "kop": "Stand",
