@@ -917,7 +917,7 @@ function pHome(){
   const themas=vk.length?`<section class="ux-band ux-light"><div class="wrap"><div class="ux-title"><div><p class="eyebrow">De verhalen achter de cijfers</p><h2>Duik in een verhaal</h2></div><a href="#/verhalen">Alle verhalen</a></div><div class="ux-cards">${vk.map(verhaalKaart).join('')}</div></div></section>`:'';
   const dag=dagBeelden(3);
   const kast=dag.length?`<section class="ux-band"><div class="wrap"><div class="ux-title"><div><p class="eyebrow">Elke dag iets te ontdekken</p><h2>Uit de archiefkast</h2></div><a href="#/beeldbank">Alle beelden</a></div><div class="gal ux-gal">${dag.map(b=>fig(b)).join('')}</div></div></section>`:'';
-  const week=`<section class="ux-band ux-light"><div class="wrap grid2"><div class="panel">${jarigenBlok(W.jarigen)||'<h2>Jarig deze week</h2><p class="muted">Deze week is er niemand jarig.</p>'}</div>
+  const week=`<section class="ux-band ux-light"><div class="wrap grid2"><div class="panel">${W.jarigen_nu?(jarigenBlok(W.jarigen_nu,'Jarig')||'<h2>Jarig</h2><p class="muted">Gisteren, vandaag en morgen is niemand jarig.</p>'):(jarigenBlok(W.jarigen)||'<h2>Jarig deze week</h2><p class="muted">Deze week is er niemand jarig.</p>')}</div>
     <div class="ux-side"><div><p class="eyebrow">Ontdek een andere kant</p><h2>Hoe begon het allemaal?</h2><p>Ontmoet de oprichters, blader door de clubgeschiedenis en ontdek hoe VVV door de jaren veranderde.</p><a class="ux-button dark" href="#/vvv/oprichting">Het verhaal van VVV</a></div>
      <div><p class="eyebrow">Toeval bestaat</p><h2>Een duel dat je nog niet kende</h2><p>Laat je verrassen door een wedstrijd uit het archief.</p><button type="button" class="ux-button dark" data-verras>Verras me</button></div>
      </div></div></section>`;
@@ -1014,10 +1014,10 @@ function pVerhaal(id){const x=VERH.find(v=>v.id===id);if(!x)return notFound();
    ${ms.length>1?`<section class="sec"><h2>De wedstrijden</h2>${matchTable(ms)}</section>`:''}
    ${gallery(bs,'Beelden bij dit verhaal')}
    ${ander.length?`<section class="sec"><h2>Meer verhalen</h2><div class="ux-cards">${ander.map(verhaalKaart).join('')}</div></section>`:''}</div>`}
-/* jarig deze week (week.json → jarigen): iedereen, ook oud-spelers; leeftijd uit de data */
+/* jarig (week.json → jarigen_nu: gisteren, vandaag, morgen met label dag; anders jarigen = hele week): iedereen, ook oud-spelers; leeftijd uit de data */
 const ROLW={speler:'speler',trainer:'trainer',voorzitter:'voorzitter',bestuur:'bestuurder'};
-function jarigenBlok(L){if(!(L||[]).length)return '';
-  return `<h2>Jarig deze week</h2><ul class="list">${L.map(j=>`<li><span class="yr sm">${fdk(j.d)}</span><span>${idlink(j.id,j.naam)}<br><span class="muted small">${esc(ROLW[j.rol]||j.rol||'')}${j.wedstrijden?` · ${j.wedstrijden} officiële duels`:''}${j.huidige_selectie?' · huidige selectie':''}</span></span><span class="r">${j.overleden?`<span class="small muted">zou ${j.jaren} jaar zijn geworden</span>`:`<span class="tag">${j.jaren} jaar</span>`}</span></li>`).join('')}</ul>`}
+function jarigenBlok(L,kop='Jarig deze week'){if(!(L||[]).length)return '';
+  return `<h2>${kop}</h2><ul class="list">${L.map(j=>`<li><span class="yr sm"${j.dag?` title="${fdk(j.d)}"`:''}>${j.dag?esc(j.dag[0].toUpperCase()+j.dag.slice(1)):fdk(j.d)}</span><span>${idlink(j.id,j.naam)}<br><span class="muted small">${esc(ROLW[j.rol]||j.rol||'')}${j.wedstrijden?` · ${j.wedstrijden} officiële duels`:''}${j.huidige_selectie?' · huidige selectie':''}</span></span><span class="r">${j.overleden?`<span class="small muted">zou ${j.jaren} jaar zijn geworden</span>`:`<span class="tag">${j.jaren} jaar</span>`}</span></li>`).join('')}</ul>`}
 
 /* ---------- router ---------- */
 const NAVOF={'':'home',seizoenen:'seizoenen',seizoen:'seizoenen',wedstrijden:'wedstrijden',wedstrijd:'wedstrijden',personen:'personen',speler:'personen',tegenstanders:'tegenstanders',club:'tegenstanders',records:'records',palmares:'palmares',beeldbank:'beeldbank',vvv:'vvv',stadion:'vvv',zoeken:'home',verhalen:'verhalen',verhaal:'verhalen'};

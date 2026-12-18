@@ -1512,6 +1512,10 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - Voorpagina (18-12-2026): blok "Deze week in de historie" weg (wens Dave); "Jarig deze week" blijft op die plek.
   `week.json → deze_week` wordt op de voorpagina niet meer gebruikt.
 
+- Verzoek 18 (18-12-2026): voorpagina toont `jarigen_nu` (gisteren, vandaag, morgen) onder de kop "Jarig", met `dag`
+  als label (datum als tooltip); lege lijst: "Gisteren, vandaag en morgen is niemand jarig". Zonder `jarigen_nu` valt
+  de site terug op `jarigen` (Jarig deze week).
+
 **Openstaand**
 - —
 

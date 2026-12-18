@@ -52,7 +52,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   for(const i of WK.weetjes_week)ok(home.includes(WK.weetjes[i].kop),'weetje '+WK.weetjes[i].kop);
   for(const j of WK.jubilea)ok(home.includes(j.jaren+' jaar'),'jubileum '+j.tekst);
   for(const m of WK.mijlpalen)ok(home.includes(m.label),'mijlpaal '+m.label);
-  ok(!/Deze week in de historie/.test(home),'deze week in de historie niet meer op de voorpagina (wens Dave 18-12-2026)');ok(/Jarig deze week/.test(home),'jarig deze week blijft');
+  ok(!/Deze week in de historie/.test(home),'deze week in de historie niet meer op de voorpagina (wens Dave 18-12-2026)');ok(/Jarig/.test(home),'jarig blijft op de voorpagina');
   ok(!/achterstand/i.test(home),'achterstand niet getoond');
   // ontdekpagina als startpagina
   await go(nw,'#/');ok(/Onze club/i.test(txt(nw,'.ux-hero h1'))&&nw.document.querySelector('form[data-zoek]'),'ontdekpagina: hero met zoekveld');
@@ -63,7 +63,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   {const VH=JSON.parse(files['verhalen.json']).verhalen;await go(nw,'#/verhalen');ok(nw.document.querySelectorAll('.ux-card').length===VH.filter(v=>!v.concept).length,'verhalen: overzicht');
    for(const v of VH){await go(nw,'#/verhaal/'+v.id);const t=txt(nw,'#main');ok(t.includes(v.titel)&&!/\[\[/.test(t),'verhaal '+v.id+': tekst zonder losse [[codes]]');
      for(const w of v.wedstrijden||[])ok(nw.document.querySelector('a[href="#/wedstrijd/'+w+'"]'),'verhaal '+v.id+': link naar '+w)}}
-  await go(nw,'#/');{const J=WK.jarigen||[];const t=txt(nw,'#main');ok(J.every(j=>t.includes(j.naam)),'ontdek: jarig deze week ('+J.length+')');const o=J.find(j=>j.overleden);if(o)ok(t.includes('zou '+o.jaren+' jaar zijn geworden'),'jarig: overleden')}
+  await go(nw,'#/');{const J=WK.jarigen_nu||WK.jarigen||[];const t=txt(nw,'#main');ok(J.every(j=>t.includes(j.naam)),'ontdek: jarig ('+J.length+', verzoek 18: jarigen_nu)');if(WK.jarigen_nu){const extra=(WK.jarigen||[]).filter(j=>!WK.jarigen_nu.some(k=>k.id===j.id));ok(extra.every(j=>!t.includes(j.naam)||WK.jarigen_nu.some(k=>k.naam===j.naam)),'jarig: alleen gisteren, vandaag en morgen');if(WK.jarigen_nu.some(j=>j.dag==='vandaag'))ok(/Vandaag/.test(t),'jarig: label Vandaag')}const o=J.find(j=>j.overleden);if(o)ok(t.includes('zou '+o.jaren+' jaar zijn geworden'),'jarig: overleden')}
   ok(txt(nw,'.ux-upcoming').includes(WK.tellers.volgende_officiele_wedstrijd.toLocaleString('nl-NL')),'ontdek: officieel duel nummer uit tellers');
   await go(nw,'#/speler/rob-baan');ok(/Periodes/.test(txt(nw,'#main'))&&/Meest gebruikte spelers/.test(txt(nw,'#main'))&&txt(nw,'#main').includes(ST.trainers.find(x=>x.id==='rob-baan').debutanten+' spelers debuteerden'),'trainer: periodes, meest gebruikt, debutanten');
   await go(nw,'#/speler/frans-swinkels');ok(new RegExp('\\('+ST.overlijdensleeftijd['frans-swinkels'].jaren+' jaar\\)').test(txt(nw,'.hero')),'overlijdensleeftijd');
