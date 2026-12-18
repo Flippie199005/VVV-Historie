@@ -7309,5 +7309,147 @@
     "doelpunten"
    ]
   }
+ ],
+ "2012-05-13|SC Cambuur": [
+  {
+   "naam": "Samenvatting Keuken Kampioen Divisie (YouTube)",
+   "link": "beeld:b1426",
+   "velden": [
+    "doelpunten"
+   ],
+   "notitie": "Het winnende doelpunt van Uchebo valt in de 93e minuut."
+  },
+  {
+   "naam": "Hoogtepunten VVV-Venlo (YouTube)",
+   "link": "beeld:b2729",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "NOS",
+   "datum": "2012-05-13",
+   "link": "https://nos.nl/artikel/372667-vvv-ontsnapt-tegen-cambuur",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "doelpuntenmakers en volgorde, geen minuten"
+  },
+  {
+   "naam": "Venlonaren",
+   "datum": "2012-05-14",
+   "link": "https://www.venlonaren.net/vvv-cambuur-4-3/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "kaarten"
+   ],
+   "notitie": "minuten, opstellingen en wissels; Uchebo 90+3e min (in het verslag: 93e minuut)"
+  },
+  {
+   "naam": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalcompetities/nederland/play-offs-12/programma-uitslagen/2011-2012/vvv-venlo-cambuur-13-05",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "doelpunt Michael Uchebo in minuut 90+2 (site: 90+3)"
+   ],
+   "notitie": "minuten en aangevers: Maguire 25', Barto 59' en 86', Nwofor 82', Linssen 90+2'"
+  },
+  {
+   "naam": "Voetbal International",
+   "datum": "2012-05-13",
+   "link": "https://www.vi.nl/nieuws/uchebo-redt-vvvvenlo-in-blessuretijd-tegen-cambuur",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Türk, Berghuis 2x, Holla 82', Van der Heide, Uchebo in de laatste minuut"
+  },
+  {
+   "naam": "Wikipedia – Play-offs om promotie/degradatie 2012",
+   "link": "https://nl.wikipedia.org/wiki/Play-offs_Nederlands_voetbal_2012",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "verschillen": [
+    "doelpunt Michael Uchebo in minuut 90+2 (site: 90+3)"
+   ],
+   "notitie": "minuten, 7.500 toeschouwers, scheidsrechter Makkelie"
+  },
+  {
+   "naam": "soccerpunter.com",
+   "link": "https://www.soccerpunter.com",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Michael Uchebo in minuut 90+2 (site: 90+3)"
+   ]
+  },
+  {
+   "bron": "FCUpdate",
+   "beoordeling": "Winnend doelpunt Uchebo in de 90+3e minuut: besluit Dave 18-12-2026 op basis van de beelden (samenvatting Keuken Kampioen Divisie en hoogtepunten VVV-Venlo: 93e minuut), bevestigd door Venlonaren (90+3e min); FCUpdate, Wikipedia en soccerpunter (90+2) wijken af."
+  },
+  {
+   "bron": "Wikipedia – Play-offs om promotie/degradatie 2012",
+   "beoordeling": "Winnend doelpunt Uchebo in de 90+3e minuut: besluit Dave 18-12-2026 op basis van de beelden (samenvatting Keuken Kampioen Divisie en hoogtepunten VVV-Venlo: 93e minuut), bevestigd door Venlonaren (90+3e min); FCUpdate, Wikipedia en soccerpunter (90+2) wijken af."
+  },
+  {
+   "bron": "soccerpunter.com",
+   "beoordeling": "Winnend doelpunt Uchebo in de 90+3e minuut: besluit Dave 18-12-2026 op basis van de beelden (samenvatting Keuken Kampioen Divisie en hoogtepunten VVV-Venlo: 93e minuut), bevestigd door Venlonaren (90+3e min); FCUpdate, Wikipedia en soccerpunter (90+2) wijken af."
+  }
+ ],
+ "2012-05-10|SC Cambuur": [
+  {
+   "naam": "Venlonaren",
+   "link": "https://www.venlonaren.net/cambuur-vvv-0-0/",
+   "velden": [
+    "uitslag",
+    "opstelling",
+    "wissels",
+    "kaarten"
+   ],
+   "notitie": "Timisela (Fleuren -80)"
+  },
+  {
+   "naam": "FCUpdate",
+   "link": "https://www.fcupdate.nl/voetbalcompetities/nederland/play-offs-12/programma-uitslagen/2011-2012/cambuur-vvv-venlo-10-05",
+   "velden": [
+    "uitslag",
+    "wissels",
+    "scheidsrechter"
+   ],
+   "notitie": "80': N. Fleuren voor M. Timisela"
+  },
+  {
+   "naam": "worldfootball.net",
+   "link": "https://www.worldfootball.net/report/playoffs-eredivisie-2011-2012-relegation-2-runde-cambuur-leeuwarden-vvv-venlo/",
+   "velden": [
+    "uitslag",
+    "wissels"
+   ],
+   "notitie": "zelfde database als voetbal.com; Fleuren in voor Timisela"
+  },
+  {
+   "naam": "Wikipedia – Play-offs om promotie/degradatie 2012",
+   "link": "https://nl.wikipedia.org/wiki/Play-offs_Nederlands_voetbal_2012",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "notitie": "6.743 toeschouwers, scheidsrechter Liesveld"
+  }
  ]
 }

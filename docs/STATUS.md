@@ -8,6 +8,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **VVV – SC Cambuur 4-3 en SC Cambuur – VVV 0-0, play-offs 2012 (besluit Dave 18-12-2026).** Winnend doelpunt Uchebo
+  90 → 90+3 (beelden b1426/b2729, Venlonaren; FCUpdate, Wikipedia en soccerpunter geven 90+2, beoordeeld). Alle zeven
+  doelpunten niet langer alleen clubarchief: NOS, Venlonaren, FCUpdate, VI en Wikipedia in `wedstrijd_bronnen.json`.
+  Heenduel: Fleuren kwam in de 80e in voor Timisela, niet voor Leiwakabessy (Venlonaren, FCUpdate en worldfootball.net);
+  `lu` via `match_fix.json`.
 - **Takenlijst A, ronde 16-12-2026 (opdracht Dave).** Bouw: `check.py` 0 fouten (4 waarschuwingen; die over minuten na de
   speelduur is weg), `scripts/tests.sh` alles groen.
   - **Verlenging** (`verlenging: 30` in `match_fix.json`) bij de 10 bekerduels: Wageningen 1977, Heracles 1980, Roda JC en

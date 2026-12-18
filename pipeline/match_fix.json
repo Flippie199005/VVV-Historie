@@ -4854,5 +4854,160 @@
    }
   ],
   "_ev_bron": "71 en 76: Algemeen Dagblad en Trouw; de 1-0 (45 of 44) verschilt en is niet ingevuld."
+ },
+ "2012-05-13|SC Cambuur": {
+  "ev": [
+   {
+    "m": "11",
+    "p": "Oguzhan Türk",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "12",
+    "pn": "Steven Berghuis",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1
+   },
+   {
+    "m": "25",
+    "pn": "Steven Berghuis",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1
+   },
+   {
+    "m": "59",
+    "p": "Oguzhan Türk",
+    "s": [
+     2,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "82",
+    "pn": "Danny Holla",
+    "s": [
+     3,
+     2
+    ],
+    "v": 1
+   },
+   {
+    "m": "86",
+    "p": "Marco van der Heide",
+    "s": [
+     3,
+     3
+    ],
+    "v": 0
+   },
+   {
+    "m": "90+3",
+    "pn": "Michael Uchebo",
+    "s": [
+     4,
+     3
+    ],
+    "v": 1
+   }
+  ],
+  "_bron": "Winnend doelpunt Uchebo in de 90+3e minuut (besluit Dave 18-12-2026 op basis van de beelden: samenvatting b1426 en hoogtepunten b2729; ook Venlonaren 14-05-2012). FCUpdate, Wikipedia en soccerpunter geven 90+2. De 90 kwam van de oude historiesite, die geen extra tijd kende. Overige doelpunten en minuten ongewijzigd, bevestigd door NOS, Venlonaren, FCUpdate, VI en Wikipedia."
+ },
+ "2012-05-10|SC Cambuur": {
+  "lu": [
+   [
+    "Dennis Gentenaar",
+    1
+   ],
+   [
+    "Michael Timisela",
+    1,
+    0,
+    0,
+    0,
+    "U80"
+   ],
+   [
+    "Ismo Vorstermans",
+    1
+   ],
+   [
+    "Maya Yoshida",
+    1
+   ],
+   [
+    "Jeffrey Leiwakabessy",
+    1
+   ],
+   [
+    "Marcel Meeuwis",
+    1
+   ],
+   [
+    "Danny Holla",
+    1
+   ],
+   [
+    "Quin Kruijsen",
+    1,
+    0,
+    0,
+    0,
+    "U56"
+   ],
+   [
+    "Steven Berghuis",
+    1,
+    0,
+    1
+   ],
+   [
+    "Uche Nwofor",
+    1,
+    0,
+    0,
+    0,
+    "U56"
+   ],
+   [
+    "Yanic Wildschut",
+    1
+   ],
+   [
+    "Barry Maguire",
+    0,
+    0,
+    0,
+    0,
+    "I56"
+   ],
+   [
+    "Michael Uchebo",
+    0,
+    0,
+    0,
+    0,
+    "I56"
+   ],
+   [
+    "Niels Fleuren",
+    0,
+    0,
+    0,
+    0,
+    "I80"
+   ]
+  ],
+  "_bron": "Niels Fleuren kwam in de 80e minuut in voor Michael Timisela (niet voor Jeffrey Leiwakabessy): Venlonaren ('Timisela (Fleuren -80)'), FCUpdate en worldfootball.net/voetbal.com. Leiwakabessy speelde de hele wedstrijd (controle op verzoek van Dave 18-12-2026)."
  }
 }
