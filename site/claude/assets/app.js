@@ -917,12 +917,10 @@ function pHome(){
   const themas=vk.length?`<section class="ux-band ux-light"><div class="wrap"><div class="ux-title"><div><p class="eyebrow">De verhalen achter de cijfers</p><h2>Duik in een verhaal</h2></div><a href="#/verhalen">Alle verhalen</a></div><div class="ux-cards">${vk.map(verhaalKaart).join('')}</div></div></section>`:'';
   const dag=dagBeelden(3);
   const kast=dag.length?`<section class="ux-band"><div class="wrap"><div class="ux-title"><div><p class="eyebrow">Elke dag iets te ontdekken</p><h2>Uit de archiefkast</h2></div><a href="#/beeldbank">Alle beelden</a></div><div class="gal ux-gal">${dag.map(b=>fig(b)).join('')}</div></div></section>`:'';
-  const dw=(W.deze_week||[]).slice().sort((x,y)=>x.d.slice(5)<y.d.slice(5)?-1:x.d.slice(5)>y.d.slice(5)?1:x.d<y.d?-1:1).map(r=>{const m=MID[r.w];return `<li><span class="yr">${r.d.slice(0,4)}</span><span>${wref(r,r.naam)}<br><span class="muted small">${fdk(r.d)} · ${esc(m?tname(m):(D.types[r.c]||''))}</span></span><span class="r">${r.rond?`<span class="tag">${r.jaren} jaar</span> `:''}<span class="score">${esc(r.uitslag||'')}</span></span></li>`}).join('');
-  const wk=W.week;
-  const week=`<section class="ux-band ux-light"><div class="wrap grid2"><div class="panel"><h2>Deze week in de historie</h2>${wk?`<p class="kicker">Week ${wk.nr} · ${fdk(wk.van)} – ${fdk(wk.tot)} ${wk.jaar}</p>`:''}${dw?`<ul class="list">${dw}</ul>`:'<p class="muted">Geen officiële wedstrijden op deze kalenderdagen.</p>'}${jarigenBlok(W.jarigen)}</div>
+  const week=`<section class="ux-band ux-light"><div class="wrap grid2"><div class="panel">${jarigenBlok(W.jarigen)||'<h2>Jarig deze week</h2><p class="muted">Deze week is er niemand jarig.</p>'}</div>
     <div class="ux-side"><div><p class="eyebrow">Ontdek een andere kant</p><h2>Hoe begon het allemaal?</h2><p>Ontmoet de oprichters, blader door de clubgeschiedenis en ontdek hoe VVV door de jaren veranderde.</p><a class="ux-button dark" href="#/vvv/oprichting">Het verhaal van VVV</a></div>
      <div><p class="eyebrow">Toeval bestaat</p><h2>Een duel dat je nog niet kende</h2><p>Laat je verrassen door een wedstrijd uit het archief.</p><button type="button" class="ux-button dark" data-verras>Verras me</button></div>
-     <p class="small muted">De weekhistorie wisselt elke week mee met de kalender.</p></div></div></section>`;
+     </div></div></section>`;
   const nw=nieuwsteBeelden(3);
   const nieuw=nw.length?`<section class="ux-band"><div class="wrap"><div class="ux-title"><h2>Onlangs toegevoegd</h2><a href="#/beeldbank">Alle beelden</a></div><div class="gal ux-gal">${nw.map(b=>fig(b)).join('')}</div></div></section>`:'';
   const meer=`<details class="ux-details wrap"><summary>Meer weekweetjes, mijlpalen en seizoenstatistieken</summary>${homeMeer()}</details>`;
@@ -1019,7 +1017,7 @@ function pVerhaal(id){const x=VERH.find(v=>v.id===id);if(!x)return notFound();
 /* jarig deze week (week.json → jarigen): iedereen, ook oud-spelers; leeftijd uit de data */
 const ROLW={speler:'speler',trainer:'trainer',voorzitter:'voorzitter',bestuur:'bestuurder'};
 function jarigenBlok(L){if(!(L||[]).length)return '';
-  return `<h3 class="ux-sub">Jarig deze week</h3><ul class="list">${L.map(j=>`<li><span class="yr sm">${fdk(j.d)}</span><span>${idlink(j.id,j.naam)}<br><span class="muted small">${esc(ROLW[j.rol]||j.rol||'')}${j.wedstrijden?` · ${j.wedstrijden} officiële duels`:''}${j.huidige_selectie?' · huidige selectie':''}</span></span><span class="r">${j.overleden?`<span class="small muted">zou ${j.jaren} jaar zijn geworden</span>`:`<span class="tag">${j.jaren} jaar</span>`}</span></li>`).join('')}</ul>`}
+  return `<h2>Jarig deze week</h2><ul class="list">${L.map(j=>`<li><span class="yr sm">${fdk(j.d)}</span><span>${idlink(j.id,j.naam)}<br><span class="muted small">${esc(ROLW[j.rol]||j.rol||'')}${j.wedstrijden?` · ${j.wedstrijden} officiële duels`:''}${j.huidige_selectie?' · huidige selectie':''}</span></span><span class="r">${j.overleden?`<span class="small muted">zou ${j.jaren} jaar zijn geworden</span>`:`<span class="tag">${j.jaren} jaar</span>`}</span></li>`).join('')}</ul>`}
 
 /* ---------- router ---------- */
 const NAVOF={'':'home',seizoenen:'seizoenen',seizoen:'seizoenen',wedstrijden:'wedstrijden',wedstrijd:'wedstrijden',personen:'personen',speler:'personen',tegenstanders:'tegenstanders',club:'tegenstanders',records:'records',palmares:'palmares',beeldbank:'beeldbank',vvv:'vvv',stadion:'vvv',zoeken:'home',verhalen:'verhalen',verhaal:'verhalen'};

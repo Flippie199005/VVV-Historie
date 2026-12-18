@@ -1506,6 +1506,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - Seizoensbeelden op datum (18-12-2026): "Beelden uit dit seizoen" op volgorde van `datum`, anders de datum van de
   gekoppelde wedstrijd; beelden zonder datum achteraan.
 
+- Voorpagina (18-12-2026): blok "Deze week in de historie" weg (wens Dave); "Jarig deze week" blijft op die plek.
+  `week.json → deze_week` wordt op de voorpagina niet meer gebruikt.
+
 **Openstaand**
 - —
 

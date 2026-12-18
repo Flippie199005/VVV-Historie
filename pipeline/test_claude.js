@@ -52,7 +52,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   for(const i of WK.weetjes_week)ok(home.includes(WK.weetjes[i].kop),'weetje '+WK.weetjes[i].kop);
   for(const j of WK.jubilea)ok(home.includes(j.jaren+' jaar'),'jubileum '+j.tekst);
   for(const m of WK.mijlpalen)ok(home.includes(m.label),'mijlpaal '+m.label);
-  const dw=[...nw.document.querySelectorAll('.panel')].find(p=>/Deze week in de historie/.test(p.textContent));ok(dw&&dw.querySelector('ul.list').querySelectorAll('li').length===WK.deze_week.length,'deze week: '+WK.deze_week.length+' duels uit week.json');
+  ok(!/Deze week in de historie/.test(home),'deze week in de historie niet meer op de voorpagina (wens Dave 18-12-2026)');ok(/Jarig deze week/.test(home),'jarig deze week blijft');
   ok(!/achterstand/i.test(home),'achterstand niet getoond');
   // ontdekpagina als startpagina
   await go(nw,'#/');ok(/Onze club/i.test(txt(nw,'.ux-hero h1'))&&nw.document.querySelector('form[data-zoek]'),'ontdekpagina: hero met zoekveld');
