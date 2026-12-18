@@ -2357,6 +2357,11 @@
     "doelpunten",
     "toeschouwers",
     "scheidsrechter"
+   ],
+   "verschillen": [
+    "doelpunt Henk Janssen in minuut 49 (site: 50)",
+    "doelpunt Albert van der Weide in minuut 66 (site: 65)",
+    "doelpunt Magyar in minuut 74 (site: 73)"
    ]
   },
   {
@@ -2367,10 +2372,65 @@
     "uitslag",
     "doelpunten",
     "toeschouwers"
+   ]
+  },
+  {
+   "naam": "Wikipedia – FC VVV in het seizoen 1977/78",
+   "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1977/78",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "notitie": "enige bron met de volledige opstelling; noemt geen bron"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1978-05-08",
+   "delpher": "ABCDDD:010841527:mpeg21:a0193",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers"
    ],
    "verschillen": [
-    "2-1 in de 50e, 4-1 in de 65e en 4-2 in de 73e minuut (site: 49e, 66e en 74e, zoals Limburgsch Dagblad)"
+    "doelpunt Lorenz Hilkes in minuut 23 (site: 24)"
+   ],
+   "notitie": "noemt doelman Sobczak"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1978-05-08",
+   "delpher": "ABCDDD:010882289:mpeg21:a0254",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "toeschouwers"
+   ],
+   "notitie": "noemt doelman Sobczak en eigen doelpunt Van Rosmalen, geen minuten; noemt de tegenstander abusievelijk Ferencvaros/Honved"
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1978-05-08",
+   "delpher": "ddd:010620816:mpeg21:a0271",
+   "velden": [
+    "uitslag",
+    "doelpunten"
    ]
+  },
+  {
+   "naam": "Tempó, Fradi! (Hongaars krantenknipsel)",
+   "link": "https://tempofradi.hu/1978-v-6-fc-venlo-ferencvaros-vasas-vegyes-43",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "toeschouwers"
+   ],
+   "notitie": "Magyar twee doelpunten, het derde een eigen doelpunt; ook de selectie van Ferencváros/Vasas (Népsport 29-4 en 6-5-1978)"
   }
  ],
  "1978-05-13|Foggia": [
@@ -2398,6 +2458,19 @@
    "verschillen": [
     "2-0 in de 52e, 2-1 in de 58e en 2-2 in de 65e minuut (site: 47e, 78e en 80e); 3.000 toeschouwers (site: 3.300, zoals Limburgsch Dagblad)"
    ]
+  },
+  {
+   "naam": "Wikipedia – FC VVV in het seizoen 1977/78",
+   "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1977/78",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "notitie": "zelfde opstelling als het Limburgsch Dagblad"
   }
  ],
  "1978-05-16|Olympique Lyon": [
@@ -2420,6 +2493,22 @@
     "doelpunten",
     "toeschouwers"
    ]
+  },
+  {
+   "naam": "Wikipedia – FC VVV in het seizoen 1977/78",
+   "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1977/78",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "toeschouwers"
+   ],
+   "verschillen": [
+    "doelpunt Serge Chiesa in minuut 53 (site: 54)"
+   ],
+   "notitie": "enige bron met de opstelling; wissels zonder minuut; scheidsrechter \"Michele\" (niet overgenomen); stadion Gerland"
   }
  ],
  "1978-05-20|Foggia": [
@@ -2427,6 +2516,46 @@
    "naam": "Limburgsch Dagblad",
    "datum": "1978-05-22",
    "delpher": "ddd:010563266:mpeg21:a0181",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Wikipedia – FC VVV in het seizoen 1977/78",
+   "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1977/78",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "opstelling",
+    "wissels"
+   ],
+   "verschillen": [
+    "doelpunten Bordon 25' en 81', Genzano 89' (site, Transfermarkt: Bergamaschi 20' en 79', Delneri 89')",
+    "7.000 toeschouwers (site: 3.000)",
+    "scheidsrechter Affatato (site: Carlo Longhi)"
+   ],
+   "notitie": "enige bron met de opstelling; stadion Pino Zaccheria"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1978-05-22",
+   "delpher": "ABCDDD:010882301:mpeg21:a0242",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "Leeuwarder Courant",
+   "datum": "1978-05-22",
+   "delpher": "ddd:010620827:mpeg21:a0259",
+   "velden": [
+    "uitslag"
+   ]
+  },
+  {
+   "naam": "NRC Handelsblad",
+   "datum": "1978-05-22",
+   "delpher": "KBNRC01:000026470:mpeg21:a0103",
    "velden": [
     "uitslag"
    ]
@@ -2468,6 +2597,20 @@
     "uitslag",
     "doelpunten"
    ]
+  },
+  {
+   "naam": "Wikipedia – FC VVV in het seizoen 1977/78",
+   "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1977/78",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "notitie": "zelfde opstelling en wissels als het Limburgsch Dagblad"
   }
  ],
  "1978-05-28|Ferencváros": [
@@ -2484,6 +2627,44 @@
    "naam": "NRC Handelsblad",
    "datum": "1978-05-29",
    "delpher": "KBNRC01:000026488:mpeg21:a0083",
+   "velden": [
+    "uitslag",
+    "ruststand"
+   ]
+  },
+  {
+   "naam": "Népsport",
+   "datum": "1978-05-29",
+   "link": "https://tempofradi.hu/1978-v-28-ferencvaros-vasas-vegyes-fc-venlo-21",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "notitie": "verslag met beide opstellingen (knipsel op Tempó, Fradi!); stadion Üllői út"
+  },
+  {
+   "naam": "Wikipedia – FC VVV in het seizoen 1977/78",
+   "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1977/78",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "doelpunten",
+    "opstelling",
+    "wissels",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "notitie": "zelfde opstelling als de Népsport"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1978-05-29",
+   "delpher": "ddd:011199128:mpeg21:a0250",
    "velden": [
     "uitslag",
     "ruststand"

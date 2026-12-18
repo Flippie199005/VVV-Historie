@@ -1184,6 +1184,31 @@
         "Wikipedia – VVV-Venlo in het seizoen 2025/26",
         "VVV-Venlo – aankondiging 1ste oefenwedstrijd 2025/26"
       ]
+    },
+    "stade-de-gerland": {
+      "naam": "Stade de Gerland",
+      "plaats": "Lyon",
+      "bronnen": [
+        "Wikipedia – FC VVV in het seizoen 1977/78"
+      ],
+      "notitie": "Thuisstadion van Olympique Lyon tot 2015."
+    },
+    "stadio-pino-zaccheria": {
+      "naam": "Stadio Pino Zaccheria",
+      "plaats": "Foggia",
+      "bronnen": [
+        "Wikipedia – FC VVV in het seizoen 1977/78",
+        "Wikipedia (it) – Unione Sportiva Foggia 1977-1978"
+      ]
+    },
+    "ulloi-uti-stadion": {
+      "naam": "Üllői úti stadion",
+      "plaats": "Boedapest",
+      "bronnen": [
+        "Népsport 1978-05-29",
+        "Wikipedia – FC VVV in het seizoen 1977/78"
+      ],
+      "notitie": "Stadion van Ferencváros aan de Üllői út."
     }
   },
   "thuisstadions": {
@@ -2203,6 +2228,18 @@
       "neutraal": true,
       "bron": "Wikipedia – VVV-Venlo in het seizoen 2025/26, VVV-Venlo – aankondiging 1ste oefenwedstrijd 2025/26",
       "notitie": "Eerste oefenwedstrijd van seizoen 2025/26, gespeeld in Ospel."
+    },
+    "1978-05-16": {
+      "st": "stade-de-gerland",
+      "bron": "Wikipedia – FC VVV in het seizoen 1977/78; Limburgsch Dagblad 1978-05-18 (in Lyon)"
+    },
+    "1978-05-20": {
+      "st": "stadio-pino-zaccheria",
+      "bron": "Wikipedia – FC VVV in het seizoen 1977/78; Wikipedia (it) – Unione Sportiva Foggia 1977-1978 (thuisstadion)"
+    },
+    "1978-05-28": {
+      "st": "ulloi-uti-stadion",
+      "bron": "Népsport 1978-05-29 (Üllői út); Wikipedia – FC VVV in het seizoen 1977/78"
     }
   }
 }

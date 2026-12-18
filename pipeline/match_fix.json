@@ -2210,7 +2210,7 @@
     "pn": "Lorenz Hilkes"
    },
    {
-    "m": "49",
+    "m": "50",
     "v": 1,
     "s": [
      2,
@@ -2228,7 +2228,7 @@
     "pn": "Mikan Jovanovic"
    },
    {
-    "m": "66",
+    "m": "65",
     "v": 1,
     "s": [
      4,
@@ -2237,7 +2237,7 @@
     "pn": "Albert van der Weide"
    },
    {
-    "m": "74",
+    "m": "73",
     "v": 0,
     "s": [
      4,
@@ -2255,7 +2255,58 @@
     "p": "Magyar"
    }
   ],
-  "note": "Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie). De tegenstander was een combinatie van Ferencváros en Vasas (zes Vasas- en vijf Ferencváros-spelers). Jan Reker verving trainer Rob Baan, die op vakantie was. Advocaat, Oostrom en Schreurs ontbraken."
+  "note": "Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie). De tegenstander was een combinatie van Ferencváros en Vasas (zes Vasas- en vijf Ferencváros-spelers). Jan Reker verving trainer Rob Baan, die op vakantie was. Advocaat, Oostrom en Schreurs ontbraken. Opstelling alleen uit Wikipedia (één bron; geen wissels vermeld). Dat Ger van Rosmalen, doelman Sobczak, Hilkes, Henk Janssen, Jovanovic en Van der Weide speelden, staat ook in het Limburgsch Dagblad, Het Parool, De Volkskrant en de Leeuwarder Courant (8-5-1978); geen krant geeft de volledige elf. Doelpuntminuten 50, 65 en 73 volgens Het Vrije Volk, Het Parool en Wikipedia; het Limburgsch Dagblad geeft 49, 66 en 74.",
+  "lu": [
+   [
+    "Eddy Sobczak",
+    1
+   ],
+   [
+    "Frans Nijssen",
+    1
+   ],
+   [
+    "Peter Franken",
+    1
+   ],
+   [
+    "Jacques Hermans",
+    1
+   ],
+   [
+    "Ger van Rosmalen",
+    1
+   ],
+   [
+    "Piet Pala",
+    1
+   ],
+   [
+    "Albert van der Weide",
+    1,
+    1
+   ],
+   [
+    "Lorenz Hilkes",
+    1,
+    1
+   ],
+   [
+    "Stefan Kurcinac",
+    1
+   ],
+   [
+    "Mikan Jovanovic",
+    1,
+    1
+   ],
+   [
+    "Henk Janssen",
+    1,
+    1
+   ]
+  ],
+  "src_lu": 1
  },
  "1978-05-13|Foggia": {
   "lu": [
@@ -2306,7 +2357,7 @@
    ]
   ],
   "src_lu": 1,
-  "note": "Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie). Debuut van Mat Bours; Piet Pala en Albert van der Weide ontbraken (griep). Opstelling uit het Limburgsch Dagblad (16-5-1978); wissels van VVV niet vermeld."
+  "note": "Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie). Debuut van Mat Bours; Piet Pala en Albert van der Weide ontbraken (griep). Opstelling uit het Limburgsch Dagblad (16-5-1978); wissels van VVV niet vermeld. Wikipedia geeft dezelfde elf."
  },
  "1978-05-23|Olympique Lyon": {
   "lu": [
@@ -2380,7 +2431,7 @@
    ]
   ],
   "src_lu": 1,
-  "note": "Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie). Opstelling uit het Limburgsch Dagblad (24-5-1978), dat \"Wolters\" schrijft; bedoeld is voorstopper Harrie Wolter (zie de opstelling tegen Foggia). Scheidsrechter: Geurts (ANP)."
+  "note": "Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie). Opstelling uit het Limburgsch Dagblad (24-5-1978), dat \"Wolters\" schrijft; bedoeld is voorstopper Harrie Wolter (zie de opstelling tegen Foggia). Scheidsrechter: Geurts (ANP). Wikipedia geeft dezelfde opstelling en wissels."
  },
  "2015-11-06|RKC Waalwijk": {
   "ev": [
@@ -5009,5 +5060,217 @@
    ]
   ],
   "_bron": "Niels Fleuren kwam in de 80e minuut in voor Michael Timisela (niet voor Jeffrey Leiwakabessy): Venlonaren ('Timisela (Fleuren -80)'), FCUpdate en worldfootball.net/voetbal.com. Leiwakabessy speelde de hele wedstrijd (controle op verzoek van Dave 18-12-2026)."
+ },
+ "1978-05-16|Olympique Lyon": {
+  "lu": [
+   [
+    "Eddy Sobczak",
+    1
+   ],
+   [
+    "Frans Nijssen",
+    1
+   ],
+   [
+    "Peter Franken",
+    1
+   ],
+   [
+    "Harrie Wolter",
+    1
+   ],
+   [
+    "Mat Bours",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Willy Bothmer",
+    1
+   ],
+   [
+    "Ger van Rosmalen",
+    1
+   ],
+   [
+    "Lorenz Hilkes",
+    1
+   ],
+   [
+    "Stefan Kurcinac",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Mikan Jovanovic",
+    1
+   ],
+   [
+    "Henk Janssen",
+    1
+   ],
+   [
+    "Ton Gubbels",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ],
+   [
+    "Gerrie de Jonge",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ]
+  ],
+  "src_lu": 1,
+  "note": "Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie). Gespeeld in het Stade de Gerland. Opstelling alleen uit Wikipedia (één bron): Gubbels kwam in voor Bours en De Jonge voor Kurcinac, minuten onbekend; reserves Vieten, Hermans, Oostrom en Hol. De kranten (Limburgsch Dagblad en De Volkskrant 18-5-1978) noemen geen VVV-spelers."
+ },
+ "1978-05-20|Foggia": {
+  "lu": [
+   [
+    "Jochen Vieten",
+    1
+   ],
+   [
+    "Jacques Hermans",
+    1
+   ],
+   [
+    "Peter Franken",
+    1
+   ],
+   [
+    "Harrie Wolter",
+    1
+   ],
+   [
+    "Mat Bours",
+    1,
+    0,
+    0,
+    0,
+    "U55"
+   ],
+   [
+    "Willy Bothmer",
+    1
+   ],
+   [
+    "Lorenz Hilkes",
+    1
+   ],
+   [
+    "Ger van Rosmalen",
+    1
+   ],
+   [
+    "Henk Janssen",
+    1
+   ],
+   [
+    "Mikan Jovanovic",
+    1
+   ],
+   [
+    "Gerrie de Jonge",
+    1,
+    0,
+    0,
+    0,
+    "U80"
+   ],
+   [
+    "T. Hol",
+    0,
+    0,
+    0,
+    0,
+    "I55"
+   ],
+   [
+    "Ton Gubbels",
+    0,
+    0,
+    0,
+    0,
+    "I80"
+   ]
+  ],
+  "src_lu": 1,
+  "note": "Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie). Gespeeld in het Stadio Pino Zaccheria. Opstelling alleen uit Wikipedia (één bron), met \"Hol\" (Twan Hol) als invaller voor Bours; reserves Sobczak en Oostrom. De kranten noemen alleen de uitslag. Wikipedia geeft andere doelpuntenmakers (Bordon 25' en 81', Genzano 89'), 7.000 toeschouwers en scheidsrechter Affatato; de site volgt Transfermarkt."
+ },
+ "1978-05-28|Ferencváros": {
+  "rf": "Kuti",
+  "lu": [
+   [
+    "Eddy Sobczak",
+    1
+   ],
+   [
+    "Piet Pala",
+    1
+   ],
+   [
+    "Peter Franken",
+    1
+   ],
+   [
+    "Jacques Hermans",
+    1
+   ],
+   [
+    "Ger van Rosmalen",
+    1
+   ],
+   [
+    "Frans Nijssen",
+    1
+   ],
+   [
+    "Albert van der Weide",
+    1
+   ],
+   [
+    "Lorenz Hilkes",
+    1,
+    1
+   ],
+   [
+    "Gerrie de Jonge",
+    1,
+    0,
+    0,
+    0,
+    "U78"
+   ],
+   [
+    "Mikan Jovanovic",
+    1
+   ],
+   [
+    "Henk Janssen",
+    1
+   ],
+   [
+    "Willy Bothmer",
+    0,
+    0,
+    0,
+    0,
+    "I78"
+   ]
+  ],
+  "src_lu": 1,
+  "note": "Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie). Gespeeld in het stadion aan de Üllői út in Boedapest, tegen de combinatie van Ferencváros en Vasas. Opstelling, wissel (Bothmer voor De Jonge, 78e minuut), doelpunten en scheidsrechter Kuti uit de Népsport (29-5-1978) en Wikipedia; die twee geven dezelfde elf."
  }
 }

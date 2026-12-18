@@ -8,6 +8,26 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Intertoto 1978: opstellingen van de laatste vier duels (opdracht Dave 18-12-2026, aanleiding Ger van Rosmalen 399 vs
+  404 op de clubsite).** Ger van Rosmalen speelde alle zes Intertoto-duels; zijn totaal is nu **403** (de clubsite zegt 404;
+  het laatste verschil zit niet in deze duels). Bronnen: Wikipedia "FC VVV in het seizoen 1977/78" (opstellingen van alle
+  zes duels, noemt zelf geen bron) en de Népsport van 29-5-1978 (knipsel op tempofradi.hu, met beide opstellingen).
+  - **28-5 Ferencváros/Vasas – VVV 2-1:** opstelling, wissel Bothmer voor De Jonge (78'), doelpunten, scheidsrechter Kuti en
+    2.500 toeschouwers in de Népsport en op Wikipedia, gelijk: **twee bronnen**. Stadion Üllői út.
+  - **6-5 VVV – Ferencváros/Vasas 4-3:** volledige elf alleen op Wikipedia (één bron, in de notitie). Dat Van Rosmalen (eigen
+    doelpunt), Sobczak, Hilkes, Henk Janssen, Jovanovic en Van der Weide speelden, staat ook in Limburgsch Dagblad, Het
+    Parool, De Volkskrant en de Leeuwarder Courant (8-5-1978). Doelpuntminuten Janssen 49 → 50, Van der Weide 66 → 65,
+    Magyar 74 → 73 (Het Vrije Volk, Het Parool, Wikipedia tegen alleen het Limburgsch Dagblad; regel 15-12-2026).
+  - **16-5 Olympique Lyon – VVV 1-0** en **20-5 Foggia – VVV 3-0:** opstelling alleen op Wikipedia (één bron, in de notitie);
+    de kranten noemen geen VVV-spelers. Wissels 16-5 zonder minuut. 20-5: Wikipedia geeft andere doelpuntenmakers (Bordon 25'
+    en 81', Genzano 89'), 7.000 toeschouwers en scheidsrechter Affatato; de site houdt Transfermarkt aan (open punt in CONTROLE).
+    Invaller "Hol" (20-5) gekoppeld aan de bestaande `t-hol` (T. Hol, selectie 1976-77; Wikipedia: Twan Hol, 5-12-1958, één bron).
+  - 13-5 en 23-5: Wikipedia geeft dezelfde opstelling als het Limburgsch Dagblad (nu twee bronnen).
+  - Stadions Gerland (16-5), Pino Zaccheria (20-5) en Üllői út (28-5) in `stadions.json`; profduels zonder stadion 45 → 42.
+  - Officiële duels zonder opstelling 5 → 1 (RCH 23-6-1968); debuten `zeker: false` 16 → 8.
+  - Geprobeerd zonder resultaat voor de opstellingen: Delpher (Limburgsch Dagblad, Het Parool, De Volkskrant, Leeuwarder
+    Courant, NRC, Trouw, De Telegraaf, Nieuwsblad van het Noorden, 8–30 mei), it.wikipedia (Foggia), olweb/ol.fr, clubarchief
+    (alleen uitslagen). Delpher gaf deze middag een tijd lang HTTP 429 (Retry-After 30 min).
 - **VVV – SC Cambuur 4-3 en SC Cambuur – VVV 0-0, play-offs 2012 (besluit Dave 18-12-2026).** Winnend doelpunt Uchebo
   90 → 90+3 (beelden b1426/b2729, Venlonaren; FCUpdate, Wikipedia en soccerpunter geven 90+2, beoordeeld). Alle zeven
   doelpunten niet langer alleen clubarchief: NOS, Venlonaren, FCUpdate, VI en Wikipedia in `wedstrijd_bronnen.json`.
@@ -263,8 +283,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
       Jans 2003, Opoku 2016 en Evers 25-10-2001 (Algemeen Dagblad tegenstrijdig: rood in de 58e, doelpunt in de 67e; Dave: open laten).
     - Eerste doelpunt zonder minuut (4): Zorgvliet (Tiglieja 1957), Koppers (Standaard 1962: 48' in twee kranten, maar het scoreverloop is niet
       compleet te maken en daarom niet ingevoerd), Derix (Sittardia 1964), Van Elst (AGOVV 27-5-1969).
-    - Niet ingevoerd: scoreverloop VVV–Ferencváros/Vasas 6-5-1978 (Limburgsch Dagblad en Het Vrije Volk 8-5-1978; de minuten verschillen
-      deels en er is geen opstelling). Opstellingen RCH 23-6-1968 en Intertoto 1978 (4 duels): niet gevonden; 16 debuten blijven `zeker: false`.
+    - Opstelling RCH 23-6-1968: niet gevonden. Intertoto 1978: opgelost 18-12-2026 (zie *Af*); 6-5, 16-5 en 20-5 rusten nog op
+      één bron (Wikipedia), tweede bron gezocht (bijv. Dagblad voor Noord-Limburg, knipsels Dave, Franse/Italiaanse kranten).
     - Wisselminuten AGOVV–VVV 16-11-1969: geen verslag. Geboortedatums van de 10 profspelers: niets gevonden (Anderheggen: 23 jaar in augustus 1965).
     - Voorzitters: begin van Sprengers/1980-81 en de datum Oehlen → Van Knippenberg.
     - De voorzitterslijst en de kaartminuten van Derksen en De Regt uit de Nederlandse Wikipedia zijn overgenomen uit zoekresultaten (de pagina
@@ -281,8 +301,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
       volgens Wikipedia vergat de scheidsrechter rood te geven (Transfermarkt: geel-rood 90+5); de data kunnen "twee gele, geen
       rood" niet uitdrukken.
     - Wisselcodes 1969-11-16 (`I/U`, AGOVV) en 1954-10-10 (`I46, U`, NBVB, alleen Wikipedia): geen wisselminuten in de kranten.
-    - 32 eerste doelpunten zonder minuut (1954–1965, plus 1969 en 1977 zonder scoreverloop) en 16 debuten `zeker: false`
-      (RCH 1968 en Intertoto 1978 zonder opstelling): per duel Delpher nodig.
+    - 32 eerste doelpunten zonder minuut (1954–1965, plus 1969 en 1977 zonder scoreverloop) en 8 debuten `zeker: false`
+      (was 16; RCH 23-6-1968 zonder opstelling): per duel Delpher nodig.
     - 10 profspelers zonder geboortedatum (Burhenne, Kepser, Linssen, Blum, Anderheggen, Van Brakel, Peeters, John Janssen,
       Kleijntjes, Van den Wildenberg): webzoeken leverde niets; familieberichten in Delpher of het gemeentearchief nodig.
     - Voorzitters: begin van Sprengers (1980-81 naast Beusker), Van Daalen/Tjen Tjauw Min (1955-59), Geraeds/Wintels (1997-98)
@@ -327,8 +347,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     toeschouwers bij voetbal.com en Wikipedia, site 6.000) blijft open: dat punt staat al in `ONDERZOEK.md`.
   - 27 scoreverlopen van voetbalarchieven.nl die afwijken van de opstelling;
   - 25 duels waarvan de doelpunten in de opstelling niet kloppen met de uitslag;
-  - **6 officiële duels zonder opstelling** (was 8): RCH 23-6 en 26-6-1968 en de Intertoto-duels van 6-5, 16-5,
-    20-5 en 28-5-1978. Delpher heeft geen volledige opstelling (zie *Af*).
+  - **1 officieel duel zonder opstelling** (was 8, stand 18-12-2026): RCH 23-6-1968. De Intertoto-duels van 1978 hebben er
+    nu een (Wikipedia; 28-5 ook Népsport), zie *Af*.
   - **34 spelers zonder positie** (was 70), onder wie Henk Speijcken, Kees Jansen, Hans Mulder, Gerrit Schencke,
     Hay Nijholt, Dieter Janssen, Mat van Tienen, Peter Thonen, Rini van den Bergh, Piet Vossen, Karel Faasen
     (staat 3× op plek 1 in de opstelling, dus vermoedelijk doelman, maar geen bron gevonden) en Boban Lazic.

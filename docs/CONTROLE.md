@@ -8,7 +8,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 |---|---|
 | officiële duels (betaald voetbal) | 2816 |
 | zonder toeschouwers | 52 |
-| zonder scheidsrechter | 79 |
+| zonder scheidsrechter | 78 |
 | zonder compleet scoreverloop | 34 |
 | zonder ruststand | 279 |
 | zonder kaarten-gegevens | 1316 |
@@ -24,10 +24,10 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Scoreverloop onvolledig of tegenstrijdig | 69 |
 | Doelpunten in de opstelling kloppen niet met de uitslag | 139 |
 | Geen 11 basisspelers | 0 |
-| Officiële duels zonder opstelling | 5 |
-| Speelminuten onbekend (sterretje bij de minuten) | 502 |
-| Speelminuten onbekend per speler | 168 |
-| Spelers zonder positie | 34 |
+| Officiële duels zonder opstelling | 1 |
+| Speelminuten onbekend (sterretje bij de minuten) | 503 |
+| Speelminuten onbekend per speler | 169 |
+| Spelers zonder positie | 35 |
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 25 |
 | Meerdere voorzitters in één seizoen | 3 |
 | Seizoenen zonder voorzitter | 0 |
@@ -290,19 +290,15 @@ Officiële duels in het betaald voetbal.
 
 Niets gevonden.
 
-## Officiële duels zonder opstelling (5)
+## Officiële duels zonder opstelling (1)
 
 - 1968-06-23 Racing Club Heemstede - VVV 3-3
-- 1978-05-06 VVV - Ferencváros 4-3
-- 1978-05-16 Olympique Lyon - VVV 1-0
-- 1978-05-20 Foggia - VVV 3-0
-- 1978-05-28 Ferencváros - VVV 2-1
 
-## Speelminuten onbekend (sterretje bij de minuten) (502)
+## Speelminuten onbekend (sterretje bij de minuten) (503)
 
 Per duel de spelers waarvan de speelminuten niet te bepalen zijn; hun totaal op de spelerspagina krijgt daardoor een sterretje ("bekend van x duels"). Oplossen: de minuut van de rode kaart bij `cd` aanvullen, of de wissels (`I`/`U` met minuut) bij de opstelling zetten. Een duel waarvan de opstelling ontbreekt staat hierboven. Per speler: zie de sectie hieronder.
 
-Totaal 1413 spelers in 500 duels. reserve zonder wissel in de opstelling: 710. wisselminuut ontbreekt: 692. rode kaart zonder minuut in de kaartgegevens: 11.
+Totaal 1417 spelers in 501 duels. reserve zonder wissel in de opstelling: 712. wisselminuut ontbreekt: 694. rode kaart zonder minuut in de kaartgegevens: 11.
 
 - 1954-10-02 Alkmaar '54 - VVV 3-3: Pierre Driessen (wisselminuut ontbreekt); Bèr Brueren (reserve zonder wissel in de opstelling)
 - 1954-12-12 Xerxes - VVV 2-2: Piet Gubbels (wisselminuut ontbreekt); Willy Heger (reserve zonder wissel in de opstelling)
@@ -750,6 +746,7 @@ Totaal 1413 spelers in 500 duels. reserve zonder wissel in de opstelling: 710. w
 - 1978-04-16 NAC Breda - VVV 0-2: Lorenz Hilkes (wisselminuut ontbreekt); André Oostrom (wisselminuut ontbreekt); Gerrie de Jonge (reserve zonder wissel in de opstelling); Piet Pala (reserve zonder wissel in de opstelling)
 - 1978-04-23 VVV - Feyenoord 4-3: Mikan Jovanovic (wisselminuut ontbreekt); Lorenz Hilkes (wisselminuut ontbreekt); Piet Pala (reserve zonder wissel in de opstelling); Jacques Hermans (reserve zonder wissel in de opstelling)
 - 1978-04-30 Roda JC Kerkrade - VVV 2-1: André Oostrom (wisselminuut ontbreekt); Henk Janssen (wisselminuut ontbreekt); Piet Pala (reserve zonder wissel in de opstelling); Gerrie de Jonge (reserve zonder wissel in de opstelling)
+- 1978-05-16 Olympique Lyon - VVV 1-0: Mat Bours (wisselminuut ontbreekt); Stefan Kurcinac (wisselminuut ontbreekt); Ton Gubbels (reserve zonder wissel in de opstelling); Gerrie de Jonge (reserve zonder wissel in de opstelling)
 - 1978-08-26 VVV - ADO Den Haag 1-0: Henk Janssen (wisselminuut ontbreekt); Frans Nijssen (reserve zonder wissel in de opstelling)
 - 1978-08-30 AZ - VVV 8-1: Jacques Hermans (wisselminuut ontbreekt); Henk Janssen (wisselminuut ontbreekt); Frans Nijssen (reserve zonder wissel in de opstelling); Mikan Jovanovic (reserve zonder wissel in de opstelling)
 - 1978-09-03 Haarlem - VVV 2-0: Ger van Rosmalen (wisselminuut ontbreekt); Stefan Kurcinac (wisselminuut ontbreekt); Mikan Jovanovic (reserve zonder wissel in de opstelling); Hans Leushuis (reserve zonder wissel in de opstelling)
@@ -805,7 +802,7 @@ Totaal 1413 spelers in 500 duels. reserve zonder wissel in de opstelling: 710. w
 - 2021-11-05 VVV - Jong Ajax 1-3: Carl Johansson (reserve zonder wissel in de opstelling); Wassim Essanoussi (reserve zonder wissel in de opstelling); Danny Post (reserve zonder wissel in de opstelling)
 - 2022-04-08 NAC Breda - VVV 3-1: Carl Johansson (reserve zonder wissel in de opstelling); Sven Braken (reserve zonder wissel in de opstelling)
 
-## Speelminuten onbekend per speler (168)
+## Speelminuten onbekend per speler (169)
 
 Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (meeste eerst).
 
@@ -817,9 +814,9 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Piet Pala (42): 1970-10-04 Racing Club Heemstede; 1972-03-05 FC Vlaardingen; 1972-04-16 Haarlem; 1972-08-16 FC Vlaardingen; 1972-09-03 SC Cambuur; 1972-10-22 SC Amersfoort; 1972-12-10 Elinkwijk; 1973-02-11 De Graafschap; 1973-02-25 FC Wageningen; 1973-03-25 Fortuna Sittard; 1973-08-12 SC Amersfoort; 1973-09-16 PEC Zwolle; 1973-09-23 SC Veendam; 1973-10-14 SC Cambuur; 1973-10-28 Excelsior; 1973-11-03 FC Volendam; 1974-01-05 SC Heerenveen; 1974-03-17 Vitesse; 1974-05-05 FC Eindhoven; 1974-09-15 FC Vlaardingen; 1974-10-20 SC Heerenveen; 1974-11-03 FC Dordrecht; 1975-01-19 FC Groningen; 1975-01-26 Vitesse; 1976-02-15 FC Den Bosch; 1976-05-27 SC Veendam; 1977-02-12 PSV; 1977-02-27 ADO Den Haag; 1977-03-06 Sparta Rotterdam; 1977-04-11 FC Twente; 1977-04-24 Telstar; 1977-08-14 Go Ahead Eagles; 1977-08-21 FC Volendam; 1977-10-02 FC Twente; 1977-10-29 Ajax; 1977-12-04 Feyenoord; 1977-12-17 Go Ahead Eagles; 1978-03-22 ADO Den Haag; 1978-03-27 Ajax; 1978-04-16 NAC Breda; 1978-04-23 Feyenoord; 1978-04-30 Roda JC Kerkrade
 - Mikan Jovanovic (39): 1973-12-23 FC Wageningen; 1973-12-30 Willem II; 1974-01-05 SC Heerenveen; 1974-03-03 PEC Zwolle; 1974-03-17 Vitesse; 1974-03-24 Heracles Almelo; 1974-04-28 FC Vlaardingen; 1975-04-13 SC Veendam; 1975-08-31 Helmond Sport; 1975-09-21 FC Groningen; 1976-05-02 PEC Zwolle; 1976-05-09 SC Cambuur; 1976-05-23 Heracles Almelo; 1976-09-05 Haarlem; 1976-10-31 FC Twente; 1976-11-14 Telstar; 1976-12-19 Feyenoord; 1977-02-27 ADO Den Haag; 1977-03-13 Ajax; 1977-09-18 Sparta Rotterdam; 1977-09-25 PSV; 1977-10-02 FC Twente; 1977-10-16 Haarlem; 1977-11-13 Vitesse; 1977-12-04 Feyenoord; 1978-01-29 AZ; 1978-03-27 Ajax; 1978-04-09 Vitesse; 1978-04-23 Feyenoord; 1978-08-30 AZ; 1978-09-03 Haarlem; 1978-09-06 Haarlem; 1978-10-08 Feyenoord; 1978-10-29 FC Volendam; 1978-11-12 NAC Breda; 1979-03-11 ADO Den Haag; 1979-03-18 Go Ahead Eagles; 1979-04-24 AZ; 1979-05-13 FC Twente
 - Albert van der Weide (37): 1973-09-16 PEC Zwolle; 1973-10-07 Heracles Almelo; 1973-11-03 FC Volendam; 1973-11-17 FC Wageningen; 1973-12-26 FC Eindhoven; 1973-12-30 Willem II; 1974-02-03 FC Den Bosch; 1974-04-28 FC Vlaardingen; 1974-10-20 SC Heerenveen; 1975-02-16 FC Vlaardingen; 1975-04-06 FC Dordrecht; 1975-08-27 Willem II; 1975-09-21 FC Groningen; 1975-10-26 FC Dordrecht; 1975-12-21 Haarlem; 1976-01-04 SVV; 1976-01-18 Willem II; 1976-05-30 FC Wageningen; 1976-06-05 Vitesse; 1976-06-07 Vitesse; 1976-06-13 FC Wageningen; 1976-09-12 PSV; 1976-12-12 FC Amsterdam; 1977-01-30 AZ; 1977-02-06 Haarlem; 1977-02-12 PSV; 1977-03-19 NAC Breda; 1977-05-08 Feyenoord; 1977-11-13 Vitesse; 1978-09-09 Go Ahead Eagles; 1978-11-05 FC Twente; 1978-12-03 FC Utrecht; 1978-12-09 MVV Maastricht; 1979-03-11 ADO Den Haag; 1979-03-18 Go Ahead Eagles; 1979-05-13 FC Twente; 1979-06-09 NEC
+- Gerrie de Jonge (31): 1976-08-22 Roda JC Kerkrade; 1976-08-25 NEC; 1976-09-05 Haarlem; 1976-09-12 PSV; 1976-10-17 NAC Breda; 1976-10-24 FC Eindhoven; 1976-11-14 Telstar; 1977-01-16 NEC; 1977-01-23 De Graafschap; 1977-02-12 PSV; 1977-04-17 FC Utrecht; 1977-05-01 Go Ahead Eagles; 1977-05-08 Feyenoord; 1977-08-17 Telstar; 1977-08-21 FC Volendam; 1977-08-24 FC Amsterdam; 1977-09-03 NEC; 1977-09-11 ADO Den Haag; 1977-09-18 Sparta Rotterdam; 1977-09-25 PSV; 1977-10-16 Haarlem; 1977-10-29 Ajax; 1977-11-06 FC Utrecht; 1977-11-20 FC Wageningen; 1977-12-11 Roda JC Kerkrade; 1978-01-08 Telstar; 1978-01-22 FC Amsterdam; 1978-03-12 FC Twente; 1978-04-16 NAC Breda; 1978-04-30 Roda JC Kerkrade; 1978-05-16 Olympique Lyon
 - Jac Weeres (31): 1969-08-31 Limburgia; 1969-12-28 ZFC; 1970-02-22 EDO; 1970-03-15 Baronie; 1970-03-22 SC Heerenveen; 1970-08-16 Sparta Rotterdam; 1970-09-06 Baronie; 1970-09-13 Limburgia; 1970-09-20 De Volewijckers; 1970-11-01 AGOVV Apeldoorn; 1970-11-22 NOAD; 1970-11-29 Roda JC Kerkrade; 1970-12-06 SC Drente; 1971-01-24 Baronie; 1971-03-14 RBC Roosendaal; 1972-03-19 SC Cambuur; 1972-04-16 Haarlem; 1972-05-11 Heracles Almelo; 1972-08-13 Roda JC Kerkrade; 1972-08-16 FC Vlaardingen; 1972-09-03 SC Cambuur; 1972-09-17 PEC Zwolle; 1972-10-01 SVV; 1972-10-15 FC Eindhoven; 1972-10-22 SC Amersfoort; 1972-10-29 FC Wageningen; 1972-11-05 FC Dordrecht; 1972-11-12 Vitesse; 1972-11-19 De Volewijckers; 1972-11-26 SC Heerenveen; 1973-01-21 Heracles Almelo
 - Jacques Hermans (31): 1969-09-07 FC Eindhoven; 1969-09-14 SC Heerenveen; 1970-05-31 SC Gooiland; 1970-08-23 RBC Roosendaal; 1970-11-29 Roda JC Kerkrade; 1971-05-31 FC Vlaardingen; 1971-08-18 PEC Zwolle; 1971-09-12 Blauw Wit; 1971-10-31 SVV; 1971-11-28 De Volewijckers; 1972-04-23 AZ; 1972-05-07 SVV; 1973-05-20 SC Veendam; 1973-09-09 SVV; 1974-02-03 FC Den Bosch; 1974-03-31 SC Cambuur; 1974-05-19 De Volewijckers; 1974-08-18 Willem II; 1975-11-02 Vitesse; 1975-11-09 SC Cambuur; 1976-04-04 Fortuna Sittard; 1976-05-23 Heracles Almelo; 1976-06-07 Vitesse; 1976-08-22 Roda JC Kerkrade; 1976-10-31 FC Twente; 1977-08-14 Go Ahead Eagles; 1977-12-04 Feyenoord; 1978-01-29 AZ; 1978-03-19 Haarlem; 1978-04-23 Feyenoord; 1978-08-30 AZ
-- Gerrie de Jonge (30): 1976-08-22 Roda JC Kerkrade; 1976-08-25 NEC; 1976-09-05 Haarlem; 1976-09-12 PSV; 1976-10-17 NAC Breda; 1976-10-24 FC Eindhoven; 1976-11-14 Telstar; 1977-01-16 NEC; 1977-01-23 De Graafschap; 1977-02-12 PSV; 1977-04-17 FC Utrecht; 1977-05-01 Go Ahead Eagles; 1977-05-08 Feyenoord; 1977-08-17 Telstar; 1977-08-21 FC Volendam; 1977-08-24 FC Amsterdam; 1977-09-03 NEC; 1977-09-11 ADO Den Haag; 1977-09-18 Sparta Rotterdam; 1977-09-25 PSV; 1977-10-16 Haarlem; 1977-10-29 Ajax; 1977-11-06 FC Utrecht; 1977-11-20 FC Wageningen; 1977-12-11 Roda JC Kerkrade; 1978-01-08 Telstar; 1978-01-22 FC Amsterdam; 1978-03-12 FC Twente; 1978-04-16 NAC Breda; 1978-04-30 Roda JC Kerkrade
 - Jos Simons (28): 1969-11-16 AGOVV Apeldoorn; 1970-02-22 EDO; 1970-04-12 NOAD; 1970-08-23 RBC Roosendaal; 1970-11-01 AGOVV Apeldoorn; 1971-01-24 Baronie; 1971-03-28 SC Gooiland; 1971-08-15 FC Vlaardingen; 1971-08-29 Fortuna Sittard; 1971-09-05 SC Cambuur; 1971-09-19 FC Dordrecht; 1971-11-21 SC Heerenveen; 1972-02-06 FC Eindhoven; 1972-03-05 FC Vlaardingen; 1972-03-12 Fortuna Sittard; 1972-05-07 SVV; 1972-08-13 Roda JC Kerkrade; 1972-08-16 FC Vlaardingen; 1972-09-03 SC Cambuur; 1972-09-17 PEC Zwolle; 1972-10-01 SVV; 1972-10-08 Helmond Sport; 1972-10-15 FC Eindhoven; 1972-10-22 SC Amersfoort; 1972-10-29 FC Wageningen; 1972-11-12 Vitesse; 1972-12-03 SC Veendam; 1972-12-10 Elinkwijk
 - Piet Schroemges (28): 1962-03-04 DOS; 1962-12-26 FC Eindhoven; 1963-11-03 De Volewijckers; 1964-03-30 FC Vlaardingen; 1964-05-10 Velox; 1964-05-18 Willem II; 1964-08-23 Blauw Wit; 1964-09-20 RBC Roosendaal; 1964-11-08 SC Veendam; 1965-04-04 Excelsior; 1965-12-26 De Volewijckers; 1966-01-16 NAC Breda; 1966-04-03 Sittardia; 1966-08-27 Baronie; 1966-10-23 Roda JC Kerkrade; 1966-10-30 Limburgia; 1967-01-08 SC Amersfoort; 1967-03-12 Helmond Sport; 1967-08-27 Blauw Wit; 1967-11-26 AZ; 1968-02-11 SVV; 1968-02-24 Helmond Sport; 1968-04-07 SC Amersfoort; 1971-01-17 FC Eindhoven; 1973-03-03 SC Cambuur; 1973-09-23 SC Veendam; 1974-02-10 FC Dordrecht; 1974-04-07 Willem II
 - Don Burhenne (27): 1963-10-13 Excelsior; 1966-03-13 Xerxes; 1967-05-28 Excelsior; 1968-03-24 PSV; 1968-04-07 SC Amersfoort; 1968-05-12 De Volewijckers; 1968-05-19 RBC Roosendaal; 1968-05-23 Velox; 1968-06-16 Elinkwijk; 1968-06-26 Racing Club Heemstede; 1969-04-20 FC Vlaardingen; 1969-09-14 SC Heerenveen; 1970-01-18 Limburgia; 1971-01-31 Limburgia; 1972-03-05 FC Vlaardingen; 1972-03-19 SC Cambuur; 1972-04-09 SC Amersfoort; 1972-04-16 Haarlem; 1972-06-04 De Volewijckers; 1972-10-01 SVV; 1972-12-24 Willem II; 1973-01-14 FC Vlaardingen; 1973-01-21 Heracles Almelo; 1973-03-03 SC Cambuur; 1973-03-18 PEC Zwolle; 1973-04-23 SC Amersfoort; 1973-05-06 Vitesse
@@ -828,9 +825,9 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Gerrit Kramer (25): 1972-08-20 De Graafschap; 1972-09-10 FC Volendam; 1973-09-09 SVV; 1973-10-28 Excelsior; 1973-11-10 FC Twente; 1973-11-17 FC Wageningen; 1973-12-23 FC Wageningen; 1974-01-27 SC Amersfoort; 1974-02-03 FC Den Bosch; 1974-02-17 SVV; 1974-03-10 SC Veendam; 1974-04-15 Excelsior; 1974-04-21 FC Volendam; 1974-05-12 Helmond Sport; 1974-05-19 De Volewijckers; 1974-08-18 Willem II; 1974-09-01 Vitesse; 1974-11-10 SC Veendam; 1975-04-06 FC Dordrecht; 1975-05-04 SVV; 1975-11-16 PEC Zwolle; 1975-11-23 SVV; 1976-05-16 Vitesse; 1976-05-27 SC Veendam; 1977-01-23 De Graafschap
 - Ves Jacobs (25): 1969-12-28 ZFC; 1970-03-15 Baronie; 1970-04-26 Roda JC Kerkrade; 1970-08-23 RBC Roosendaal; 1970-10-18 ZFC; 1970-11-22 NOAD; 1970-12-20 FC Vlaardingen; 1971-01-24 Baronie; 1971-01-31 Limburgia; 1971-02-07 Hermes DVS; 1971-08-25 SC Veendam; 1971-09-05 SC Cambuur; 1971-10-03 Haarlem; 1971-10-17 AZ; 1971-11-14 Roda JC Kerkrade; 1971-11-21 SC Heerenveen; 1971-11-28 De Volewijckers; 1972-01-09 MVV Maastricht; 1972-01-16 PEC Zwolle; 1972-02-06 FC Eindhoven; 1972-05-07 SVV; 1972-05-14 FC Wageningen; 1972-06-04 De Volewijckers; 1972-10-08 Helmond Sport; 1973-03-11 FC Volendam
 - Wiel Smets (25): 1970-09-27 EDO; 1970-11-15 PEC Zwolle; 1970-12-20 FC Vlaardingen; 1971-03-14 RBC Roosendaal; 1971-03-28 SC Gooiland; 1971-05-09 Roda JC Kerkrade; 1971-05-16 SC Drente; 1972-04-09 SC Amersfoort; 1972-05-22 Roda JC Kerkrade; 1972-08-23 Heracles Almelo; 1972-09-10 FC Volendam; 1972-12-17 Willem II; 1973-01-07 De Volewijckers; 1973-01-21 Heracles Almelo; 1973-02-11 De Graafschap; 1973-03-18 PEC Zwolle; 1973-03-25 Fortuna Sittard; 1973-04-15 FC Eindhoven; 1973-04-23 SC Amersfoort; 1973-05-20 SC Veendam; 1973-08-22 Fortuna Sittard; 1973-08-26 SVV; 1973-11-17 FC Wageningen; 1974-01-13 Fortuna Sittard; 1974-01-20 De Volewijckers
+- Stefan Kurcinac (24): 1975-08-27 Willem II; 1975-09-28 FC Volendam; 1975-10-11 Go Ahead Eagles; 1975-10-19 Fortuna Sittard; 1975-11-23 SVV; 1975-11-30 Heracles Almelo; 1975-12-14 SC Veendam; 1976-01-25 FC Wageningen; 1976-11-28 Go Ahead Eagles; 1977-08-17 Telstar; 1977-08-24 FC Amsterdam; 1977-08-28 AZ; 1977-09-03 NEC; 1977-11-20 FC Wageningen; 1978-01-08 Telstar; 1978-02-26 Sparta Rotterdam; 1978-03-04 PSV; 1978-04-01 FC Utrecht; 1978-05-16 Olympique Lyon; 1978-09-03 Haarlem; 1978-09-09 Go Ahead Eagles; 1978-10-01 Vitesse; 1978-12-17 NEC; 1979-03-18 Go Ahead Eagles
 - Wim Verhoeven (24): 1971-08-18 PEC Zwolle; 1971-09-26 SC Amersfoort; 1971-10-03 Haarlem; 1971-10-09 Helmond Sport; 1971-10-31 SVV; 1971-11-14 Roda JC Kerkrade; 1971-11-28 De Volewijckers; 1971-12-12 Heracles Almelo; 1971-12-26 Willem II; 1972-02-27 Helmond Sport; 1972-04-03 FC Dordrecht; 1972-04-16 Haarlem; 1972-05-14 FC Wageningen; 1972-05-22 Roda JC Kerkrade; 1972-08-16 FC Vlaardingen; 1972-08-20 De Graafschap; 1972-08-27 FC Wageningen; 1973-01-21 Heracles Almelo; 1973-02-11 De Graafschap; 1973-03-18 PEC Zwolle; 1973-03-25 Fortuna Sittard; 1973-04-01 SVV; 1973-05-06 Vitesse; 1973-05-13 SC Heerenveen
 - Harrie Heijnen (23): 1959-11-29 Willem II; 1971-03-28 SC Gooiland; 1971-05-16 SC Drente; 1971-08-25 SC Veendam; 1971-12-26 Willem II; 1972-03-12 Fortuna Sittard; 1972-08-20 De Graafschap; 1972-10-01 SVV; 1972-10-08 Helmond Sport; 1972-10-15 FC Eindhoven; 1972-10-22 SC Amersfoort; 1972-11-12 Vitesse; 1972-11-19 De Volewijckers; 1972-11-26 SC Heerenveen; 1972-12-03 SC Veendam; 1972-12-10 Elinkwijk; 1973-02-11 De Graafschap; 1973-03-03 SC Cambuur; 1973-03-18 PEC Zwolle; 1973-03-25 Fortuna Sittard; 1973-04-29 FC Dordrecht; 1973-05-06 Vitesse; 1973-05-20 SC Veendam
-- Stefan Kurcinac (23): 1975-08-27 Willem II; 1975-09-28 FC Volendam; 1975-10-11 Go Ahead Eagles; 1975-10-19 Fortuna Sittard; 1975-11-23 SVV; 1975-11-30 Heracles Almelo; 1975-12-14 SC Veendam; 1976-01-25 FC Wageningen; 1976-11-28 Go Ahead Eagles; 1977-08-17 Telstar; 1977-08-24 FC Amsterdam; 1977-08-28 AZ; 1977-09-03 NEC; 1977-11-20 FC Wageningen; 1978-01-08 Telstar; 1978-02-26 Sparta Rotterdam; 1978-03-04 PSV; 1978-04-01 FC Utrecht; 1978-09-03 Haarlem; 1978-09-09 Go Ahead Eagles; 1978-10-01 Vitesse; 1978-12-17 NEC; 1979-03-18 Go Ahead Eagles
 - André Orval (20): 1962-02-18 Rapid JC; 1963-08-25 Telstar; 1963-12-01 SC Veendam; 1967-05-04 Haarlem; 1968-05-19 RBC Roosendaal; 1969-03-09 Limburgia; 1970-10-25 SC Gooiland; 1970-11-15 PEC Zwolle; 1971-05-16 SC Drente; 1971-08-18 PEC Zwolle; 1971-08-22 FC Eindhoven; 1971-09-26 SC Amersfoort; 1971-10-09 Helmond Sport; 1971-12-19 Willem II; 1972-01-09 MVV Maastricht; 1972-01-16 PEC Zwolle; 1972-03-12 Fortuna Sittard; 1972-04-09 SC Amersfoort; 1972-04-23 AZ; 1972-05-07 SVV
 - Ger van Rosmalen (20): 1975-09-07 SC Cambuur; 1975-10-11 Go Ahead Eagles; 1975-11-16 PEC Zwolle; 1976-01-18 Willem II; 1976-03-28 Helmond Sport; 1976-04-17 FC Vlaardingen; 1976-05-02 PEC Zwolle; 1976-06-13 FC Wageningen; 1976-08-22 Roda JC Kerkrade; 1976-09-05 Haarlem; 1976-09-12 PSV; 1976-09-19 ADO Den Haag; 1976-10-17 NAC Breda; 1976-12-12 FC Amsterdam; 1977-01-09 Roda JC Kerkrade; 1977-02-27 ADO Den Haag; 1977-03-19 NAC Breda; 1977-04-03 FC Eindhoven; 1977-04-11 FC Twente; 1978-09-03 Haarlem
 - Piet Driessen (16): 1974-09-08 Fortuna Sittard; 1974-11-03 FC Dordrecht; 1974-11-24 AZ; 1974-12-01 SC Amersfoort; 1974-12-08 SVV; 1975-01-12 Willem II; 1975-01-26 Vitesse; 1975-02-02 Fortuna Sittard; 1975-02-16 FC Vlaardingen; 1975-03-23 FC Den Bosch; 1975-03-29 NEC; 1975-04-13 SC Veendam; 1975-04-20 PEC Zwolle; 1975-04-27 SC Amersfoort; 1975-05-04 SVV; 1975-05-11 SC Cambuur
@@ -854,10 +851,10 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Jos Klingen (9): 1975-10-19 Fortuna Sittard; 1975-10-26 FC Dordrecht; 1975-11-09 SC Cambuur; 1976-03-21 SC Heerenveen; 1976-04-19 FC Vlaardingen; 1976-04-24 Haarlem; 1976-05-27 SC Veendam; 1976-09-12 PSV; 1976-10-17 NAC Breda
 - Loek Huibers (9): 1968-02-04 SC Cambuur; 1968-04-07 SC Amersfoort; 1968-05-23 Velox; 1968-05-26 Willem II; 1968-06-03 AZ; 1968-06-09 Haarlem; 1969-04-07 NOAD; 1969-09-07 FC Eindhoven; 1969-09-28 Baronie
 - Rini van den Bergh (9): 1971-08-15 FC Vlaardingen; 1971-08-18 PEC Zwolle; 1971-08-22 FC Eindhoven; 1971-09-19 FC Dordrecht; 1971-09-26 SC Amersfoort; 1971-10-03 Haarlem; 1971-10-09 Helmond Sport; 1971-10-17 AZ; 1971-10-31 SVV
+- Ton Gubbels (9): 1977-12-11 Roda JC Kerkrade; 1978-05-16 Olympique Lyon; 1979-04-08 Vitesse; 1979-04-24 AZ; 1979-04-29 FC Volendam; 1979-05-06 Feyenoord; 1979-05-13 FC Twente; 1979-05-19 NAC Breda; 1979-05-27 PEC Zwolle
 - Hans Leushuis (8): 1978-09-03 Haarlem; 1978-09-09 Go Ahead Eagles; 1978-09-17 PSV; 1978-10-29 FC Volendam; 1978-11-05 FC Twente; 1978-12-17 NEC; 1979-03-24 PSV; 1979-04-08 Vitesse
 - Henri Brunenberg (8): 1977-01-09 Roda JC Kerkrade; 1977-01-30 AZ; 1977-02-06 Haarlem; 1977-02-12 PSV; 1977-03-06 Sparta Rotterdam; 1977-03-19 NAC Breda; 1977-11-20 FC Wageningen; 1977-12-17 Go Ahead Eagles
 - Jos Theuws (8): 1956-01-29 Roda Sport; 1956-05-21 Sparta Rotterdam; 1956-12-16 DOS; 1958-11-23 SC Enschede; 1959-01-01 Tiglieja; 1959-05-03 Blauw Wit; 1959-05-10 OSS '20; 1960-05-08 DWS
-- Ton Gubbels (8): 1977-12-11 Roda JC Kerkrade; 1979-04-08 Vitesse; 1979-04-24 AZ; 1979-04-29 FC Volendam; 1979-05-06 Feyenoord; 1979-05-13 FC Twente; 1979-05-19 NAC Breda; 1979-05-27 PEC Zwolle
 - Eddy Beckers (7): 1975-04-06 FC Dordrecht; 1975-05-04 SVV; 1976-03-28 Helmond Sport; 1976-04-04 Fortuna Sittard; 1976-04-11 FC Dordrecht; 1976-04-19 FC Vlaardingen; 1976-05-09 SC Cambuur
 - Harrie Schreurs (7): 1977-04-03 FC Eindhoven; 1977-05-01 Go Ahead Eagles; 1977-11-13 Vitesse; 1977-11-27 NAC Breda; 1977-12-11 Roda JC Kerkrade; 1978-03-22 ADO Den Haag; 1978-12-03 FC Utrecht
 - Henk Speijcken (7): 1969-04-27 Roda JC Kerkrade; 1969-08-31 Limburgia; 1969-11-16 AGOVV Apeldoorn; 1970-03-15 Baronie; 1970-03-22 SC Heerenveen; 1970-04-12 NOAD; 1970-05-31 SC Gooiland
@@ -958,6 +955,7 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Ken Leemans (1): 2003-02-18 Telstar
 - Klaus Berkigt (1): 1975-01-05 SC Cambuur
 - Lex van Brakel (1): 1966-04-11 SC Cambuur
+- Mat Bours (1): 1978-05-16 Olympique Lyon
 - Maurice Graef (1): 2000-11-25 MVV Maastricht
 - Maurice Rayer (1): 2000-02-07 Telstar
 - Menno van Appelen (1): 1996-09-18 BVV
@@ -978,7 +976,7 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Wim Nabben (1): 1965-03-28 SC Veendam
 - Winston Bakboord (1): 1996-08-31 Bennekom
 
-## Spelers zonder positie (34)
+## Spelers zonder positie (35)
 
 Spelers met minstens één officieel duel in het betaald voetbal. Aanvullen in pipeline/pos_fix.txt.
 
@@ -1013,6 +1011,7 @@ Spelers met minstens één officieel duel in het betaald voetbal. Aanvullen in p
 - Rini van den Bergh
 - Rob van Soest
 - Sef Kersten
+- T. Hol
 - Willy van de Beek
 - Wim Nabben
 - Wolfgang Anderheggen
@@ -1154,8 +1153,8 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - Roda JC Kerkrade: Wikipedia – Eerste divisie 1971/72/Wedstrijden: scheidsrechter Henk Geurens (site: Arie van Gemert)
 - VVV - FC Barcelona: Het Parool 1976-08-09: 0-1 van Cruijff in de 7e minuut (site: 6e); noemt bij VVV maar tien spelers: Jovanovic ontbreekt, en de wissel staat als 'Kurcinac (De Klerk)'
 - VVV - FC Barcelona: Krantenknipsel met opstellingen (krant onbekend): 0-1 van Cruijff in de 8e minuut (site: 6e); 1-2 van Hermans in de 60e minuut (site: 59e); 18.000 toeschouwers (site: 20.000)
-- VVV - Ferencváros: Het Vrije Volk 1978-05-08: 2-1 in de 50e, 4-1 in de 65e en 4-2 in de 73e minuut (site: 49e, 66e en 74e, zoals Limburgsch Dagblad)
 - VVV - Foggia: Nieuwsblad van het Noorden 1978-05-16: 2-0 in de 52e, 2-1 in de 58e en 2-2 in de 65e minuut (site: 47e, 78e en 80e); 3.000 toeschouwers (site: 3.300, zoals Limburgsch Dagblad)
+- Foggia - VVV: Wikipedia – FC VVV in het seizoen 1977/78: doelpunten Bordon 25' en 81', Genzano 89' (site, Transfermarkt: Bergamaschi 20' en 79', Delneri 89'); 7.000 toeschouwers (site: 3.000); scheidsrechter Affatato (site: Carlo Longhi)
 - Caesar - VVV: Het Parool 1982-08-02: noemt de uitslag 6-3 (vermoedelijk een leesfout voor 0-3)
 - VVV - Roda JC Kerkrade: Leeuwarder Courant 1982-08-16: toeschouwers onleesbaar in de OCR; minuut van 0-2 ontbreekt
 - VVV - PSV: Leeuwarder Courant 1983-01-10: 0-1 door Koolhof in de 9e minuut (site: Poortvliet, 5e); 0-2 door Thoresen in de 16e minuut, terwijl de ruststand 0-1 is en het verslag zelf zegt dat Thoresen kort na rust scoorde (site: 46e)
