@@ -579,6 +579,21 @@
    {
     "bestand": "logos/veritas.png"
    }
+  ],
+  "RKVB": [
+   {
+    "bestand": "logos/rkvb.png"
+   }
+  ],
+  "Baexem": [
+   {
+    "bestand": "logos/rkvb.png"
+   }
+  ],
+  "Panningen": [
+   {
+    "bestand": "logos/panningen.png"
+   }
   ]
  }
 }
