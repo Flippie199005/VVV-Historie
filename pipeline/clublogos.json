@@ -439,6 +439,22 @@
    {
     "bestand": "logos/vv-reuver.png"
    }
+  ],
+  "Sporting ST": [
+   {
+    "bestand": "logos/sporting-st.png"
+   }
+  ],
+  "EVV": [
+   {
+    "bestand": "logos/evv-echt.png",
+    "van": "1926-1927"
+   }
+  ],
+  "KV Kortrijk": [
+   {
+    "bestand": "logos/kv-kortrijk.png"
+   }
   ]
  }
 }
