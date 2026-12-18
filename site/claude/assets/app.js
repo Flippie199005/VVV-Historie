@@ -1014,10 +1014,10 @@ function pVerhaal(id){const x=VERH.find(v=>v.id===id);if(!x)return notFound();
    ${ms.length>1?`<section class="sec"><h2>De wedstrijden</h2>${matchTable(ms)}</section>`:''}
    ${gallery(bs,'Beelden bij dit verhaal')}
    ${ander.length?`<section class="sec"><h2>Meer verhalen</h2><div class="ux-cards">${ander.map(verhaalKaart).join('')}</div></section>`:''}</div>`}
-/* jarig (week.json → jarigen_nu: gisteren, vandaag, morgen met label dag; anders jarigen = hele week): iedereen, ook oud-spelers; leeftijd uit de data */
+/* jarig (week.json → jarigen_nu: gisteren, vandaag, morgen, altijd met de datum (wens Dave, geen label dag); anders jarigen = hele week): iedereen, ook oud-spelers; leeftijd uit de data */
 const ROLW={speler:'speler',trainer:'trainer',voorzitter:'voorzitter',bestuur:'bestuurder'};
 function jarigenBlok(L,kop='Jarig deze week'){if(!(L||[]).length)return '';
-  return `<h2>${kop}</h2><ul class="list">${L.map(j=>`<li><span class="yr sm"${j.dag?` title="${fdk(j.d)}"`:''}>${j.dag?esc(j.dag[0].toUpperCase()+j.dag.slice(1)):fdk(j.d)}</span><span>${idlink(j.id,j.naam)}<br><span class="muted small">${esc(ROLW[j.rol]||j.rol||'')}${j.wedstrijden?` · ${j.wedstrijden} officiële duels`:''}${j.huidige_selectie?' · huidige selectie':''}</span></span><span class="r">${j.overleden?`<span class="small muted">zou ${j.jaren} jaar zijn geworden</span>`:`<span class="tag">${j.jaren} jaar</span>`}</span></li>`).join('')}</ul>`}
+  return `<h2>${kop}</h2><ul class="list">${L.map(j=>`<li><span class="yr sm">${fdk(j.d)}</span><span>${idlink(j.id,j.naam)}<br><span class="muted small">${esc(ROLW[j.rol]||j.rol||'')}${j.wedstrijden?` · ${j.wedstrijden} officiële duels`:''}${j.huidige_selectie?' · huidige selectie':''}</span></span><span class="r">${j.overleden?`<span class="small muted">zou ${j.jaren} jaar zijn geworden</span>`:`<span class="tag">${j.jaren} jaar</span>`}</span></li>`).join('')}</ul>`}
 
 /* ---------- router ---------- */
 const NAVOF={'':'home',seizoenen:'seizoenen',seizoen:'seizoenen',wedstrijden:'wedstrijden',wedstrijd:'wedstrijden',personen:'personen',speler:'personen',tegenstanders:'tegenstanders',club:'tegenstanders',records:'records',palmares:'palmares',beeldbank:'beeldbank',vvv:'vvv',stadion:'vvv',zoeken:'home',verhalen:'verhalen',verhaal:'verhalen'};
