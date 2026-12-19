@@ -8,6 +8,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Besluiten Dave 19-12-2026 (be945a0; herbouw door C in 4eb1687: check 0 FOUT, tests groen):**
+  - VVV – SVV 3-5-1983 (extra competitie): `pen` [4, 4] als gelijke serie, alleen voor dit duel; notitie aangepast,
+    `extra_competitie` klopte al.
+  - Nico van Knippenberg: in 2026-27 lid raad van bestuur (Finance), soort B, in plaats van voorzitter raad van
+    commissarissen. De rol waarnemend voorzitter 1998-99 blijft. De zin over Van Knippenberg als voorzitter is weg uit de
+    notitie van Jeroen Oehlen.
 - **Ronde 1 en 2 van 19-12-2026 (87aaeb2, b9067eb; herbouw door C in e47223a: check 0 FOUT, tests groen):**
   - Naam van Dave uit de bronvermeldingen: periodetitels 1982-1983 (tweede bron nu nl.wikipedia – Eerste divisie 1982/83
     (nacompetitie), die bevestigt dat VVV een van de vier periodekampioenen was), `wedstrijd_bronnen.json` (Helmond Sport
@@ -337,6 +343,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
+  - **Wacht op Dave: voorzitter 2026-27.** Na het besluit over Van Knippenberg (19-12-2026) staat er voor 2026-27 niemand als
+    voorzitter (van de raad van commissarissen). Wie is het?
   - **Wacht op Dave: periodetitel 1982-83.** Het nummer (3e periode) en de datum (5-3-1983) rusten alleen op de Leeuwarder
     Courant van 7-3-1983; Wikipedia bevestigt alleen het periodekampioenschap. Een tweede krant zoeken in Delpher (was in de
     sessie van 19-12-2026 niet bereikbaar), of is dit genoeg?
@@ -360,7 +368,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
       (zonder Van Elst en Vercoulen); Haarlem's Dagblad 27-6 noemt Vercoulen als maker van de 3-2 (vijf andere kranten: Burhenne).
       Van Elst staat in geen verslag. Doelpuntminuten: opgelost, zie *Af*.
     - Wisselminuten AGOVV–VVV 16-11-1969: geen verslag. Geboortedatums van de 10 profspelers: niets gevonden (Anderheggen: 23 jaar in augustus 1965).
-    - Voorzitters: begin van Sprengers/1980-81 en de datum Oehlen → Van Knippenberg.
+    - Voorzitters: begin van Sprengers/1980-81 (de opvolger van Oehlen: zie "voorzitter 2026-27" hierboven).
     - De voorzitterslijst en de kaartminuten van Derksen en De Regt uit de Nederlandse Wikipedia zijn overgenomen uit zoekresultaten (de pagina
       was niet te openen); nog op de pagina zelf nalopen.
   - **Uit de ronde van 16-12-2026:**
@@ -477,12 +485,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
-- **C (18-12-2026): strafschoppenserie zonder winnaar.** VVV – SVV 3-5-1983 (extra competitie) eindigde in een serie van 4-4. `pen` kent geen
-  gelijke serie (site/claude toont dan "VVV verliest de serie"), dus staat die 4-4 nu alleen in de notitie en in `extra_competitie`. Graag beslissen
-  (met Dave) of `pen` een gelijke stand mag hebben; dan zet A hem erin.
 - **C, D en ontwerp (16-12-2026): veld `een_bron_velden`** bij profduels in `data.json` (`["kaarten"]`, `["doelpunten"]`, `["opstelling"]`; zie DATAMODEL): gegevens die op besluit van Dave op één bron rusten. Graag bij dat gegeven "één bron" tonen. **C (met Dave):** mag dit zo blijven, of hoort het in de beheerlaag?
-- **C: Nico van Knippenberg.** `rollen` met soort `Z` (waarnemend voorzitter 1998-99, voorzitter raad van commissarissen 2026-27): `stats.json` en de
-  frontends tonen hem niet als voorzitter, omdat zijn hoofdfunctie `B` is.
 - **D – controlepunten:** het afgebroken duel VVV – SC Enschede 18-11-1956 (`c: "X"`) moet op de wedstrijdpagina als "niet meegeteld" staan;
   de nacompetitie van 1986-87 en 1987-88 ging om de UEFA Cup, niet om promotie (naam via `ncLabel`).
 - **E – logo's:** het VVV-logo voor 1982-83 t/m 1985-86 staat er (`b1486`, met periode). De andere periodes ontbreken nog; het bestaande logo
