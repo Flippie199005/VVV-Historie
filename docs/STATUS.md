@@ -1330,6 +1330,17 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 19-12-2026 (clubverslag: datum op de nieuwe clubsite; b28d413 en 42ab6ff):**
+- De nieuwe log (droge run 50545767284 op de branch) liet zien dat bij alle 12 berichten "geen datum boven het bericht" stond: de clubsite
+  zet de datum nu in `<div class="title-date"><span>19 December 2026</span>`, zonder weekdag en ná een lang menu. `club_datum()` leest nu
+  meta `article:published_time`/`datePublished`, JSON-LD `datePublished`, `<time datetime>`, een element met "date" in de klasse, en tekst
+  als "19 december 2026", "19 dec. 2026" of "19-12-2026" (ook de oude vorm). Zonder datum zet de log bij het eerste bericht een kort beeld
+  van de opmaak (`club_opmaak`: alleen tags met klassen). Tests in `test_club.py`.
+- **Bewezen op de branch** (droge run 50546382897, datum 19-12-2026): "ESPN: eindstand 2-3", "club: 12 van 12 nieuwsberichten bekeken",
+  "vvv-venlo-verliest-laatste-thuiswedstrijd-van-2026-tegen-jon: verslag gevonden (2-3)"; het item zou ingaan met ruststand 1-0, 4934
+  toeschouwers (alleen ESPN), 5 doelpunten (Schalk 2', 60'), opstelling met 11 basisspelers en 5 wissels; kaarten (6, alleen ESPN) en
+  scheidsrechter volgen met Wikipedia. Niets opgeslagen (droog).
+
 **Af 19-12-2026 (invoer robuuster, akkoord Dave; 2927301):**
 - **Duel 19-12-2026 (VVV – Jong FC Utrecht):** GitHub sloeg de kwartierruns tussen 17:55 en 21:01 UTC over; de run van 21:01 UTC had een
   ESPN-eindstand, maar geen clubverslag en Wikipedia nog niet bijgewerkt, dus niets ingevoerd (twee-bronnenregel). Waarom het clubverslag
@@ -1444,9 +1455,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 **Openstaand**
 
 - **Eerste echte run met het clubverslag** (`club()` / `club_parse()`): getest op nagemaakte verslagen, niet op de live pagina
-  (vvv-venlo.nl is vanuit de werkruimte van Claude niet bereikbaar). **Nog te bewijzen.** Bij het duel van 19-12-2026 telde het verslag niet
-  (run 50539203555, 21:01 UTC; reden niet gelogd). Na samenvoegen met `main` noemt de log per bericht de reden: kijk dat na bij de
-  volgende run voor dit duel en bij het volgende duel (8-1-2027). Kritieke punten: kopregel, datumregel boven het verslag, links `/nieuws/<slug>`.
+  (vvv-venlo.nl is vanuit de werkruimte van Claude niet bereikbaar). Op de branch bewezen met een droge run (50546382897: verslag
+  gevonden, 2-3, klopt met ESPN). **Nog te bewijzen op `main`:** de echte invoer na samenvoegen (voor 19-12 via de ochtendruns, daarna bij
+  8-1-2027). Kritieke punten: kopregel, datumregel boven het verslag, links `/nieuws/<slug>`.
 - **ESPN-aanvangstijden**: `aftrap_ophalen.py` heeft live gedraaid (`aftrap.json`: 19-12-2026 16:30 en 8-1-2027 20:00); een afwijking met
   `aftraptijden.json` verschijnt als "let op" in de bouw.
 - **Aanvulling met Wikipedia** (fase 2): tot 3 pogingen per duel zolang toeschouwers of scheidsrechter ontbreken; blijft er daarna iets leeg, dan vult Dave
