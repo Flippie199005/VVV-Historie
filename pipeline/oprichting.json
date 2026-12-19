@@ -197,8 +197,8 @@
    ]
   },
   {
-   "kop": "Limburgse Voetbalbond",
-   "tekst": "VVV-voorzitter H.C. van Grinsven en secretaris Th. Buskes waren medeoprichters van de Limburgse Voetbalbond, opgericht in Roermond in hotel Du Lion d'Or. VVV was bij de oprichting vertegenwoordigd; J. de Heer uit Venlo werd penningmeester. In de eerste LVB-competitie werd VVV tweede achter Concordia (Maastricht).",
+   "kop": "Limburgsche Voetbalbond (LVB)",
+   "tekst": "VVV-voorzitter H.C. van Grinsven en secretaris Th. Buskes waren medeoprichters van de Limburgsche Voetbalbond (LVB), opgericht in Roermond in hotel Du Lion d'Or. VVV was bij de oprichting vertegenwoordigd; J. de Heer uit Venlo werd penningmeester. In de eerste LVB-competitie werd VVV tweede achter Concordia (Maastricht).",
    "bronnen": [
     "gvl-1953-03-09",
     "dvnl-1953-04-20",
@@ -248,7 +248,7 @@
   },
   {
    "datum": "1908 of 1909",
-   "tekst": "Oprichting van de Limburgse Voetbalbond in Roermond, met VVV als een van de oprichters (de bronnen noemen 8 maart 1908 en maart 1909; het jubileumboek van 1978 noemt maart 1909).",
+   "tekst": "Oprichting van de Limburgsche Voetbalbond (LVB) in Roermond, met VVV als een van de oprichters (de bronnen noemen 8 maart 1908 en maart 1909; het jubileumboek van 1978 noemt maart 1909).",
    "bronnen": [
     "gvl-1953-03-09",
     "dvnl-1953-04-20",
@@ -257,7 +257,7 @@
   },
   {
    "datum": "1911-1912",
-   "tekst": "VVV en MVV als eerste Limburgse clubs naar de NVB, de voorloper van de KNVB (2e klasse B Zuid). Daarvoor speelde VVV in de Limburgse Voetbalbond.",
+   "tekst": "VVV en MVV als eerste Limburgse clubs naar de NVB, de voorloper van de KNVB (2e klasse B Zuid). Daarvoor speelde VVV in de Limburgsche Voetbalbond (LVB).",
    "bronnen": [
     "dvnl-1953-04-20",
     "jb-1978"
@@ -402,7 +402,7 @@
   "Concordia: in 1904 speelt in Venlo de club Concordia, die de Venloosche Courant van 21-12-1904 'de V. V. V. Concordia' noemt. Was dat VVV onder een andere naam? De naam V.V.V. staat pas vanaf mei 1905 in de kranten. Het Dagblad voor Noord-Limburg van 10-05-1958 zegt dat de Venlose voetballers zich pas een jaar na 1903 als VVV verenigden.",
   "Broederschool: de Gazet van Limburg (1953) noemt dat als eerste naam; het Dagblad voor Noord-Limburg (1958) noemt De Broederschool een club van vóór VVV.",
   "Vitos en THOR: volgens de jubileumartikelen sloten ze zich kort na de oprichting aan, maar in 1905-1906 speelden ze nog als eigen clubs (clubnamen.json noemt 1909).",
-  "Oprichtingsjaar Limburgse Voetbalbond: 8 maart 1908 (Gazet van Limburg 09-03-1953) of maart 1909 (jubileumartikelen VVV).",
+  "Oprichtingsjaar Limburgsche Voetbalbond (LVB): 8 maart 1908 (Gazet van Limburg 09-03-1953) of maart 1909 (jubileumartikelen VVV).",
   "Koppeling roepnamen en voorletters van de oprichters (zie koppeling_onzeker), en waarom eerste voorzitter M. van Gasselt niet bij de oprichters staat.",
   "De gedenkboeken van 1923, 1928 en 1953 bevatten de chronologie, bestuurslijsten en foto's van de eerste elftallen; ze staan niet in Delpher maar liggen in het clubarchief (Dave bekijkt ze)."
  ],
@@ -798,7 +798,7 @@
    "naam": "H.C. van Grinsven",
    "rollen": [
     {
-     "rol": "voorzitter, onder meer bij de oprichting van de Limburgse Voetbalbond (medeoprichter) en de promotie naar de eerste klasse",
+     "rol": "voorzitter, onder meer bij de oprichting van de Limburgsche Voetbalbond (LVB) (medeoprichter) en de promotie naar de eerste klasse",
      "periode": "ca. 1909-1913",
      "bronnen": [
       "nvc-1928-02-13",
@@ -833,7 +833,7 @@
    "naam": "Th. Buskes",
    "rollen": [
     {
-     "rol": "secretaris, medeoprichter van de Limburgse Voetbalbond",
+     "rol": "secretaris, medeoprichter van de Limburgsche Voetbalbond (LVB)",
      "periode": "ca. 1909",
      "bronnen": [
       "dvnl-1953-04-20"
@@ -1238,7 +1238,7 @@
    "naam": "J. de Heer",
    "rollen": [
     {
-     "rol": "namens Venlo penningmeester van de nieuw opgerichte Limburgse Voetbalbond",
+     "rol": "namens Venlo penningmeester van de nieuw opgerichte Limburgsche Voetbalbond (LVB)",
      "periode": "1908/1909",
      "bronnen": [
       "gvl-1953-03-09"
