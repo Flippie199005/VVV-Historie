@@ -256,7 +256,7 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
 |---|---|
 | **A** Data-prof | profwedstrijden vanaf 1954: `pipeline/` (bronbestanden, `build_data.py`, `build_controle.py`), `wedstrijd_bronnen.json`, `docs/CONTROLE.md`, `docs/SEIZOENSTATUS.md`, `docs/ONDERZOEK.md` |
 | **B** Data-amateur | amateurtijd vóór 1954 en KNVB najaar 1954: `pipeline/amateur/`, `knvb_najaar1954.json`, `scripts/merge_voetbalarchieven.py` |
-| **C** Schema & automatisering | `docs/DATAMODEL.md`, `docs/UPDATE.md`, `.github/workflows/`, `scripts/check.py`, `fmt`, de regelbestanden (`CLAUDE.md`, `AGENTS.md`, `README.md`), en alle afgeleide waarden: `build_stats.py` → `site/stats.json`, `build_week.py` → `site/week.json` (jubilea, mijlpalen, weetjes), `stadions.py` (stadion per wedstrijd), de automatische verwerking van het beheerscherm (`verwerk_wachtrij.py`, `beheer_laag.py`, `pipeline/beheer/beheer_data.json`, `beheer-bouwen.yml`) |
+| **C** Schema & automatisering | `docs/DATAMODEL.md`, `docs/UPDATE.md`, `.github/workflows/`, `scripts/check.py`, `fmt`, de regelbestanden (`CLAUDE.md`, `AGENTS.md`, `README.md`, de rolbestanden in `.claude/agents/` en de teamopdracht in `.claude/skills/team/`), en alle afgeleide waarden: `build_stats.py` → `site/stats.json`, `build_week.py` → `site/week.json` (jubilea, mijlpalen, weetjes), `stadions.py` (stadion per wedstrijd), de automatische verwerking van het beheerscherm (`verwerk_wachtrij.py`, `beheer_laag.py`, `pipeline/beheer/beheer_data.json`, `beheer-bouwen.yml`) |
 | **D** Frontend site/claude | `site/claude/` |
 | **E** Beeldbank | `pipeline/beelden/`, `build_beelden.py`, `site/foto/`, `site/logos/`, `site/clublogos.json`, R2-inbox, `docs/BEELDEN.md`, `docs/MEDIA.md`, `docs/BEELDBANK-R2.md`, `docs/GEMEENTEARCHIEF.md` |
 | **F** Beheersite | `beheer/`, `pipeline/beheer/` (formaat van de wachtrij) |
@@ -294,3 +294,26 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
   ontwerp aan de data blijft [`VERZOEKEN.md`](VERZOEKEN.md) bestaan.
 - Ieder werkt alleen zijn eigen kopje in `STATUS.md` bij. Iedereen leest `AFSPRAKEN.md`, maar
   alleen Dave (of een chat in zijn opdracht) past het aan.
+
+### Rollen als team (besluit Dave 19-12-2026)
+
+De zes chats werken ook als team: een coördinator verdeelt het werk over de rollen en zet
+meldingen door naar de juiste rol. Je start het team in een sessie op claude.ai/code met
+`/team <opdracht>` (zonder opdracht pakt het team de open punten uit `STATUS.md` op); de
+coördinator staat in `.claude/skills/team/SKILL.md`. Zodra Projects op claude.ai/code beschikbaar
+is, kan hetzelfde team daar als project draaien. Elke rol heeft een rolbestand in
+`.claude/agents/`:
+
+| Rol | Rolbestand |
+|---|---|
+| A Data-prof | `data-prof` |
+| B Data-amateur | `data-amateur` |
+| C Schema & automatisering | `schema-automatisering` |
+| D Frontend site/claude | `frontend-claude` |
+| E Beeldbank | `beeldbank` |
+| F Beheersite | `beheersite` |
+
+- De rolbestanden vatten samen en verwijzen hierheen. Dit document blijft leidend; het terrein
+  per rol is de tabel onder *Chatverdeling*.
+- Een thread of subagent neemt precies één rol en houdt zich aan dat terrein.
+- De overdracht blijft lopen via "Klaar voor andere chat" in [`STATUS.md`](STATUS.md).
