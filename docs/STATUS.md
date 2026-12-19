@@ -1567,9 +1567,10 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
     notitie; de uitslagregel zei nog "VVV verliest" en zegt nu "telt niet mee". De nacompetitie 1986-87 en 1987-88: de tab
     heet "Nacompetitie", de kop op de pagina is de volledige naam ("Nacompetitie UEFA Cup 1987"); dat volstaat.
 
-  - Gelijke strafschoppenserie (besluit Dave 19-12-2026: `pen` mag gelijk zijn, alleen bij VVV – SVV 3-5-1983, extra
-    competitie): staat als "strafschoppen 4-4, geen winnaar", zonder winst of verlies, op de wedstrijdpagina en bij het
-    kenmerk n.s. in de lijsten. Na de herbouw (4eb1687) gecontroleerd op `#/wedstrijd/1983-05-03`.
+  - Strafschoppen in de extra competitie 1983 (correctie Dave 19-12-2026): Cambuur–VVV 29-1 en VVV–SVV 3-5 (herkend via
+    `extra_competitie[s].vvv[].w`) staan als "Strafschoppen na afloop: x-y (extra doelpunten, geen invloed op de uitslag)"
+    naast de gewone uitslag, op de wedstrijdpagina en in verwijzingen uit `stats.json` (zoals de eerste wedstrijd); geen
+    "n.s." in de lijsten. Gewone series ongewijzigd.
 
 **Openstaand**
 - Wacht op Dave: `een_bron_velden` ("één bron" tonen bij het gegeven, of naar de beheerlaag).
