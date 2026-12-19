@@ -7,18 +7,18 @@
   "jaren_sinds_oprichting": 123
  },
  "tellers": {
-  "officiele_duels": 2816,
-  "volgende_officiele_wedstrijd": 2817,
-  "competitieduels_niveau": 1503,
+  "officiele_duels": 2817,
+  "volgende_officiele_wedstrijd": 2818,
+  "competitieduels_niveau": 1504,
   "niveau": "Eerste Divisie",
-  "thuisduels": 1404,
-  "doelpunten": 4211,
+  "thuisduels": 1405,
+  "doelpunten": 4213,
   "volgend_rond_doelpunt": 4300,
-  "doelpunten_nog": 89,
+  "doelpunten_nog": 87,
   "overwinningen": 1022,
   "volgende_ronde_overwinning": 1050,
   "overwinningen_nog": 28,
-  "volgend_competitieduel_niveau": 1504
+  "volgend_competitieduel_niveau": 1505
  },
  "jarigen": [
   {
@@ -172,10 +172,10 @@
   "venster_tot": "2027-02-14"
  },
  "laatste_wedstrijd": {
-  "w": "2026-12-11",
-  "d": "2026-12-11",
-  "naam": "Almere City FC - VVV-Venlo",
-  "uitslag": "6-2",
+  "w": "2026-12-19",
+  "d": "2026-12-19",
+  "naam": "VVV-Venlo - Jong FC Utrecht",
+  "uitslag": "2-3",
   "c": "C"
  },
  "volgende_wedstrijd": {
@@ -319,19 +319,6 @@
   }
  ],
  "mijlpalen": [
-  {
-   "afstand": 0,
-   "soort": "duels",
-   "label": "25 duels",
-   "tekst": "Michael Davis kan zijn 25e officiële duel voor VVV spelen (nu 24).",
-   "bij": {
-    "d": "2027-01-08",
-    "n": "Roda JC - VVV-Venlo",
-    "o": "Roda JC Kerkrade",
-    "t": "20:00"
-   },
-   "id": "michael-davis"
-  },
   {
    "afstand": 1,
    "soort": "goals",
@@ -597,14 +584,5 @@
   10
  ],
  "achterstand": [],
- "uitslag_volgt": [
-  {
-   "d": "2026-12-19",
-   "t": "16:30",
-   "h": 1,
-   "o": "Jong FC Utrecht",
-   "n": "VVV-Venlo - Jong FC Utrecht",
-   "c": "C"
-  }
- ]
+ "uitslag_volgt": []
 }

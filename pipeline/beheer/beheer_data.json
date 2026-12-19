@@ -980,6 +980,253 @@
     "ev": "bron",
     "lu": "bron"
    }
+  },
+  "2026-12-19|Jong FC Utrecht": {
+   "velden": {
+    "d": "2026-12-19",
+    "c": "C",
+    "h": 1,
+    "o": "Jong FC Utrecht",
+    "gf": 2,
+    "ga": 3,
+    "t": "16:30",
+    "ht": "1-0",
+    "a": 4934,
+    "ev": [
+     {
+      "m": "2",
+      "v": 1,
+      "id": "alex-schalk",
+      "s": [
+       1,
+       0
+      ]
+     },
+     {
+      "m": "46",
+      "v": 0,
+      "p": "Massien Ghaddari",
+      "s": [
+       1,
+       1
+      ]
+     },
+     {
+      "m": "49",
+      "v": 0,
+      "p": "Yousri Sbai",
+      "s": [
+       1,
+       2
+      ]
+     },
+     {
+      "m": "60",
+      "v": 1,
+      "id": "alex-schalk",
+      "s": [
+       2,
+       2
+      ]
+     },
+     {
+      "m": "70",
+      "v": 0,
+      "p": "Jaygo van Ommeren",
+      "s": [
+       2,
+       3
+      ]
+     }
+    ],
+    "lu": [
+     {
+      "id": "eanna-clancy",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "mohammed-odriss",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "youri-schoonderwaldt",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "raf-vullers",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "nassim-ait-mouhou",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U58"
+     },
+     {
+      "id": "tristan-schenkhuizen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U58"
+     },
+     {
+      "id": "alex-schalk",
+      "basis": 1,
+      "goals": 2,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U76"
+     },
+     {
+      "id": "lars-de-blok",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U75"
+     },
+     {
+      "id": "ismail-oulad-m-hand",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U83"
+     },
+     {
+      "id": "edhy-zuliani",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "gabin-blancquart",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "michael-davis",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I58"
+     },
+     {
+      "id": "thomas-janssen",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I58"
+     },
+     {
+      "id": "devy-hendrikx",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I75"
+     },
+     {
+      "id": "matheos-tsigkas",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I76"
+     },
+     {
+      "id": "philip-heise",
+      "basis": 0,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "I83"
+     }
+    ]
+   },
+   "bronnen": [
+    {
+     "naam": "ESPN 2026-12-19",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401876077"
+    },
+    {
+     "naam": "vvv-venlo.nl – VVV-Venlo verliest laatste thuiswedstrijd van 2026 tegen Jong FC Utrecht",
+     "url": "https://www.vvv-venlo.nl/nieuws/vvv-venlo-verliest-laatste-thuiswedstrijd-van-2026-tegen-jong-fc-utrecht"
+    }
+   ],
+   "wijzigingen": [
+    "w0018"
+   ],
+   "op": "2026-12-19T23:18",
+   "gezag": {
+    "d": "bron",
+    "c": "bron",
+    "h": "bron",
+    "o": "bron",
+    "gf": "bron",
+    "ga": "bron",
+    "t": "bron",
+    "ht": "bron",
+    "a": "bron",
+    "ev": "bron",
+    "lu": "bron"
+   },
+   "waarnemingen": {
+    "a": [
+     {
+      "bron": "ESPN 2026-12-19",
+      "w": 4934
+     }
+    ],
+    "ev": [
+     {
+      "bron": "ESPN 2026-12-19",
+      "w": [
+       2,
+       46,
+       49,
+       60,
+       70
+      ]
+     },
+     {
+      "bron": "vvv-venlo.nl – VVV-Venlo verliest laatste thuiswedstrijd van 2026 tegen Jong FC Utrecht",
+      "w": [
+       2,
+       46,
+       49,
+       60,
+       70
+      ]
+     }
+    ]
+   }
   }
  },
  "personen": {
@@ -1042,5 +1289,6 @@
   }
  },
  "nieuwe_personen": {},
- "selecties": {}
+ "selecties": {},
+ "amateur": {}
 }

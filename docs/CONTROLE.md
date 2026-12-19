@@ -6,12 +6,12 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 
 | | aantal |
 |---|---|
-| officiële duels (betaald voetbal) | 2816 |
+| officiële duels (betaald voetbal) | 2817 |
 | zonder toeschouwers | 52 |
-| zonder scheidsrechter | 78 |
+| zonder scheidsrechter | 79 |
 | zonder compleet scoreverloop | 34 |
 | zonder ruststand | 278 |
-| zonder kaarten-gegevens | 1316 |
+| zonder kaarten-gegevens | 1317 |
 
 ## Overzicht
 
@@ -31,7 +31,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 25 |
 | Meerdere voorzitters in één seizoen | 3 |
 | Seizoenen zonder voorzitter | 1 |
-| Officiële duels zonder trainer | 1 |
+| Officiële duels zonder trainer | 2 |
 | Uitslag alleen uit het clubarchief | 55 |
 | Bronnen die afwijken van de site | 49 |
 
@@ -1038,11 +1038,12 @@ Betaald voetbal. Aanvullen in pipeline/club.txt.
 
 - 1998-1999
 
-## Officiële duels zonder trainer (1)
+## Officiële duels zonder trainer (2)
 
 Per kalenderjaar.
 
 - 1993: 1 duels
+- 2026: 1 duels
 
 ## Uitslag alleen uit het clubarchief (55)
 
