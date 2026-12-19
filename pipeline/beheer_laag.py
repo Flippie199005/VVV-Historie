@@ -221,6 +221,23 @@ def toepassen(_d):
         → de waarde die erin komt, of None als de bestaande waarde blijft."""
         wn = (rec.get('waarnemingen') or {}).get(k) or []
         n_rec = len([b for b in rec.get('bronnen', []) if b['naam'] != ZONDER_BRON])
+        if k == 'cd':
+            # kaarten: één bron is genoeg (besluit Dave 19-12-2026); de waarde blijft, latere bronnen controleren. Eén bron → markering
+            # `een_bron_velden: ["kaarten"]`; twee bronnen met dezelfde kaarten → markering weg; andere kaarten → melding in overschreven.json
+            if not wn: return waarde
+            n_item, reden = _gz.besluit_cd(rec['velden'].get('cd') or [], wn)      # de kaarten van het item (met persoons-ID's)
+            if reden:
+                onbeslist.append({'sleutel': sleutel, 'veld': 'cd (kaarten)', 'was': f'{len(waarde)} kaart(en) op de site',
+                                  'nu': 'twee bronnen geven andere kaarten' if reden == 'twee_bronnen' else 'een andere bron geeft andere kaarten',
+                                  'waarnemingen': [{'bron': x['bron'], 'w': x['w']} for x in wn]})
+            if m.get('cd') not in (None, [], '') and m.get('cd') != waarde and n_item < 2:   # andere brondata blijft staan
+                onbeslist.append({'sleutel': sleutel, 'veld': 'cd (kaarten)', 'was': 'andere brondata (blijft staan)', 'nu': f'lijst van {len(waarde)}'})
+                return None
+            ebv = [x for x in m.get('een_bron_velden') or [] if x != 'kaarten']
+            if n_item < 2: ebv.append('kaarten')
+            if ebv: m['een_bron_velden'] = ebv
+            else: m.pop('een_bron_velden', None)
+            return waarde
         if k == 'ev':
             waarde, wijz = _gz.besluit_ev(waarde, wn, n_rec)
             for w in wijz:

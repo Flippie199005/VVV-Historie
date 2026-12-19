@@ -10,13 +10,16 @@ Het gezag staat per veld in de laag (`rec['gezag']`); een later item over hetzel
 
 `waarnemingen` bij een item: wat elke bron afzonderlijk gaf, zodat de bouw de bronnen kan tellen:
   {'a':  [{'bron': 'ESPN 2026-12-11', 'w': 3281}, …],
-   'ev': [{'bron': 'ESPN 2026-12-11', 'w': [11, 19, 38, …]}, …]}     (minuten van alle doelpunten, in volgorde)
+   'ev': [{'bron': 'ESPN 2026-12-11', 'w': [11, 19, 38, …]}, …],    (minuten van alle doelpunten, in volgorde)
+   'cd': [{'bron': 'ESPN 2026-12-19', 'w': ['0|geel|44|ghaddari', '1|geel|58|alex-schalk', …]}, …]}
+        (kaarten als vaste sleutels "VVV?|geel/rood|minuut|persoons-ID of achternaam", gesorteerd; besluit Dave 19-12-2026:
+         kaarten mogen op één bron rusten, latere bronnen controleren; zie besluit_cd)
 """
-import re
+import re, unicodedata
 from collections import Counter
 
 GEZAGEN = ('dave', 'bron')
-TWEEBRONNEN_VELDEN = ('a', 'ev')           # velden waarvoor de twee-bronnenregel geldt (AFSPRAKEN, besluit Dave 15-12-2026)
+TWEEBRONNEN_VELDEN = ('a', 'ev', 'cd')     # velden met waarnemingen per bron (AFSPRAKEN, besluit Dave 15-12-2026; kaarten 19-12-2026)
 
 
 def gezag_van(item):
@@ -80,6 +83,40 @@ def besluit_ev(item_ev, waarnemingen, item_bronnen=0):
     return nieuw, wijz
 
 
+def _achternaam(t):
+    t = unicodedata.normalize('NFKD', str(t or '')).encode('ascii', 'ignore').decode().lower()
+    w = re.findall(r'[a-z]+', t)
+    return w[-1] if w else ''
+
+
+def kaart_sleutel(k):
+    """Vaste sleutel van één kaart voor de vergelijking tussen bronnen: VVV (1/0), geel of rood (tweede geel = rood), minuut,
+    persoons-ID (VVV) of achternaam (tegenstander)."""
+    v = 1 if k.get('v') else 0
+    soort = 'geel' if k.get('k') == 'y' else 'rood'
+    wie = k.get('id') if v and k.get('id') else _achternaam(k.get('p') or k.get('naam'))
+    return f"{v}|{soort}|{minuut_getal(k.get('m'))}|{wie}"
+
+
+def kaarten_w(cd):
+    return sorted(kaart_sleutel(k) for k in cd or [])
+
+
+def besluit_cd(item_cd, waarnemingen):
+    """Kaarten (besluit Dave 19-12-2026): één bron is genoeg; latere bronnen controleren. → (aantal bronnen dat precies deze kaarten
+    geeft, reden). reden None = geen tegenspraak; 'onbeslist' = een andere bron geeft andere kaarten en geen van beide heeft er twee;
+    'twee_bronnen' = twee of meer bronnen geven samen andere kaarten dan de site (de site past dat niet zelf aan: melden)."""
+    fp = kaarten_w(item_cd)
+    waarn = [x for x in waarnemingen if isinstance(x.get('w'), list)]
+    n_item = sum(1 for x in waarn if x['w'] == fp)
+    anders = Counter(tuple(x['w']) for x in waarn if x['w'] != fp)
+    if not anders: return n_item, None
+    n = max(anders.values())
+    if n >= 2 and n_item < 2: return n_item, 'twee_bronnen'
+    if n_item >= 2: return n_item, None
+    return n_item, 'onbeslist'
+
+
 def voeg_waarnemingen_samen(*delen):
     """Voegt waarnemingen van meerdere items samen; per veld één regel per bron (de latere vervangt de eerdere)."""
     uit = {}
@@ -102,4 +139,6 @@ def check_waarnemingen(w):
             if veld == 'a' and not (isinstance(x.get('w'), int) and x['w'] >= 0): return 'waarnemingen.a: w is een aantal toeschouwers'
             if veld == 'ev' and not (isinstance(x.get('w'), list) and all(isinstance(m, int) and 0 <= m <= 150 for m in x['w'])):
                 return 'waarnemingen.ev: w is een lijst minuten'
+            if veld == 'cd' and not (isinstance(x.get('w'), list) and all(isinstance(m, str) for m in x['w'])):
+                return 'waarnemingen.cd: w is een lijst kaartsleutels'
     return None

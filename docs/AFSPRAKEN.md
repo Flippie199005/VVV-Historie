@@ -111,7 +111,7 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 
 ## Bronnen
 
-- **Profvoetbal:** gegevens altijd controleren met minimaal twee onafhankelijke bronnen. Uitzondering: het aantal toeschouwers (besluit Dave 12-12-2026) en de scheidsrechter (14-12-2026) mogen uit één bron komen.
+- **Profvoetbal:** gegevens altijd controleren met minimaal twee onafhankelijke bronnen. Uitzondering: het aantal toeschouwers (besluit Dave 12-12-2026), de scheidsrechter (14-12-2026) en de kaarten (besluit Dave 19-12-2026) mogen uit één bron komen; latere bronnen dienen als controle (bij kaarten uit één bron toont de site "één bron", `een_bron_velden`).
   Voorbeelden: Wikipedia, Delpher, voetbal.com, Transfermarkt, RSSSF, voetbalarchieven.nl,
   kranten en boeken.
 - **Amateurtijd:** één bron mag (`een_bron: true`).

@@ -63,5 +63,71 @@ c['goals'][2] = club_g(45, False, 'Ferdy Druijf')
 v, _ = wi.samenvoegen(fix, e, c, Pers())
 eis('invoer: 7 minuten verschil → doelpunten niet ingevoerd', v and 'ev' not in v)
 
+# kaarten uit één bron (besluit Dave 19-12-2026)
+class Pers2:
+    P = [{'id': 'alex-schalk', 'n': 'Alex Schalk'}]; nieuw = {}
+    def zoek(self, n): return 0 if 'schalk' in (n or '').lower() else None
+fx = {'d': '2026-12-19', 'o': 'Jong FC Utrecht', 'h': 1, 'c': 'C', 't': '16:30', 'n': 'VVV-Venlo - Jong FC Utrecht'}
+kaart = lambda m, v, n, k='y': {'m': (str(m), m), 'naam': n, 'vvv': v, 'k': k}
+e2 = {'vvv_thuis': True, 'thuis': 2, 'uit': 3, 'ht': (1, 0), 'a': 4934, 'rf': None, 'url': 'u', 'bron': 'ESPN', 'goals': [], 'wissels': [], 'basis': [],
+      'kaarten': [kaart(44, False, 'Massien Ghaddari'), kaart(58, True, 'Alex Schalk')]}
+club2 = {'vvv_thuis': True, 'thuis': 2, 'uit': 3, 'ht': (1, 0), 'a': None, 'rf': None, 'url': 'https://x/nieuws/y', 'bron': 'vvv-venlo.nl', 'titel': 't',
+         'goals': [], 'wissels': [], 'basis': [], 'kaarten': []}
+v, _ = wi.samenvoegen(fx, e2, club2, Pers2())
+eis('kaarten: ESPN alleen (clubverslag noemt ze niet) → toch ingevoerd', v and len(v.get('cd') or []) == 2 and v['cd'][1].get('id') == 'alex-schalk', v and v.get('cd'))
+eis('kaarten: één waarneming (ESPN)', [x['bron'] for x in wi.WAARN.get('cd', [])] == ['ESPN 2026-12-19'], wi.WAARN.get('cd'))
+eis('kaarten: melding "één bron is genoeg"', any('kaart(en) alleen bij ESPN' in m and 'één bron is genoeg' in m for m in wi.MELDINGEN), wi.MELDINGEN)
+een = wi.WAARN['cd']
+wiki2 = dict(club2, bron='Wikipedia', url='https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2026/27',
+             kaarten=[{'m': ('45', 45), 'naam': 'M. Ghaddari', 'vvv': False, 'k': 'y'}, {'m': ('58', 58), 'naam': 'Alex Schalk', 'vvv': True, 'k': 'y'}])
+v, _ = wi.samenvoegen(fx, e2, wiki2, Pers2())
+eis('kaarten: Wikipedia bevestigt (minuut ±1) → twee gelijke waarnemingen', len(wi.WAARN['cd']) == 2 and wi.WAARN['cd'][0]['w'] == wi.WAARN['cd'][1]['w'], wi.WAARN.get('cd'))
+eis('kaarten: bevestigd → besluit_cd telt twee bronnen', g.besluit_cd(v['cd'], wi.WAARN['cd']) == (2, None))
+wiki3 = dict(wiki2, kaarten=wiki2['kaarten'][:1])
+v3, _ = wi.samenvoegen(fx, e2, wiki3, Pers2())
+eis('kaarten: afwijking → ESPN voorlopig, beide waarnemingen', len(v3['cd']) == 2 and len(wi.WAARN['cd']) == 2 and wi.WAARN['cd'][0]['w'] != wi.WAARN['cd'][1]['w'])
+eis('kaarten: één tegen één → onbeslist', g.besluit_cd(v3['cd'], wi.WAARN['cd']) == (1, 'onbeslist'))
+eis('kaarten: melding bij afwijking', any('kaarten verschillen' in m for m in wi.MELDINGEN), wi.MELDINGEN)
+eis('waarnemingen: cd geldig', g.check_waarnemingen({'cd': een}) is None)
+
+# de bouw (beheer_laag): markering een_bron_velden ["kaarten"] bij één bron, weg na bevestiging
+import json, tempfile, beheer_laag as bl
+def bouw(waarnemingen):
+    tmp = tempfile.mkdtemp()
+    bl.LAAG, bl.OVERSCHREVEN, bl.REG = (os.path.join(tmp, x) for x in ('laag.json', 'over.json', 'reg.tsv'))
+    open(bl.REG, 'w').write('alex-schalk\tAlex Schalk\n')
+    velden = {'d': '2026-12-19', 'c': 'C', 'h': 1, 'o': 'Jong FC Utrecht', 'gf': 2, 'ga': 3, 'cd': v['cd']}
+    json.dump({'nieuwe_wedstrijden': {'2026-12-19|Jong FC Utrecht': {'velden': velden, 'bronnen': [{'naam': 'ESPN 2026-12-19'}, {'naam': 'vvv-venlo.nl – t'}],
+               'gezag': {k: 'bron' for k in velden}, 'waarnemingen': {'cd': waarnemingen}, 'wijzigingen': ['w1']}}}, open(bl.LAAG, 'w'))
+    d = {'players': [{'id': 'alex-schalk', 'n': 'Alex Schalk'}], 'staff': [], 'matches': [], 'squads': {}}
+    bl.toepassen(d)
+    return d['matches'][0], json.load(open(bl.OVERSCHREVEN))
+v, _ = wi.samenvoegen(fx, e2, club2, Pers2())
+m1, o1 = bouw(wi.WAARN['cd'])
+eis('bouw: kaarten uit één bron → een_bron_velden ["kaarten"]', m1.get('een_bron_velden') == ['kaarten'] and len(m1.get('cd') or []) == 2, m1)
+v2, _ = wi.samenvoegen(fx, e2, wiki2, Pers2())
+m2, o2 = bouw(wi.WAARN['cd'])
+eis('bouw: bevestigd door een tweede bron → markering weg', 'een_bron_velden' not in m2 and len(m2['cd']) == 2, m2)
+wi.samenvoegen(fx, e2, wiki3, Pers2())
+m3, o3 = bouw(wi.WAARN['cd'])
+eis('bouw: afwijking → kaarten blijven, markering blijft, onbeslist', m3.get('een_bron_velden') == ['kaarten'] and len(m3['cd']) == 2
+    and any(x['veld'] == 'cd (kaarten)' for x in o3.get('onbeslist', [])), o3.get('onbeslist'))
+
+# aanvulling (fase 2) van een duel dat al zonder kaarten is ingevoerd: ESPN alleen is genoeg; met Wikipedia een controle
+oud_wiki, oud_espn = wi.wikipedia, wi.espn
+wi.wikipedia, wi.espn = (lambda f: None), (lambda f: e2)
+dd = {'players': [{'id': 'alex-schalk', 'n': 'Alex Schalk'}]}
+m0 = {'d': '2026-12-19', 'o': 'Jong FC Utrecht', 'h': 1, 'c': 'C', 'wid': '2026-12-19', 'lu': [[0, 1, 0, 0, 0, '']]}
+r = wi.aanvulling(m0, dd, Pers2())
+eis('aanvulling zonder Wikipedia: kaarten van ESPN', r and len(r[0].get('cd') or []) == 2 and r[4].get('cd') and r[0]['lu'][0]['geel'] == 1, r and r[0])
+m1 = dict(m0, cd=[{'m': '44', 'v': 0, 'k': 'y', 'p': 'Massien Ghaddari'}, {'m': '58', 'v': 1, 'k': 'y', 'i': 0}], een_bron_velden=['kaarten'])
+eis('aanvulling zonder Wikipedia: kaarten staan er al → niets', wi.aanvulling(m1, dd, Pers2()) is None)
+wi.wikipedia = lambda f: wiki2
+r = wi.aanvulling(dict(m1, a=4934, rf='X'), dd, Pers2())
+eis('aanvulling met Wikipedia: controle van de kaarten (site + twee waarnemingen, opstelling ongemoeid)', r and len(r[0].get('cd') or []) == 2
+    and 'lu' not in r[0] and len(r[4]['cd']) == 2 and r[4]['cd'][0]['w'] == r[4]['cd'][1]['w'], r and (r[0], r[4]))
+eis('aanvulling: geen kaarten zonder markering één bron (bijv. invoer van Dave)', 'cd' not in (wi.aanvulling(dict(m1, a=1, rf='X', een_bron_velden=[]), dd, Pers2()) or [{}])[0])
+wi.wikipedia, wi.espn = oud_wiki, oud_espn
+
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)

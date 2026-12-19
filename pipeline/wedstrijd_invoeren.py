@@ -15,7 +15,8 @@ Regels per veld:
   scheidsrechter  als beide hem geven (ESPN geeft hem meestal niet) en hij gelijk is
   doelpunten   alleen als elk doelpunt in beide bronnen staat (zelfde minuut ±1, zelfde VVV-speler); anders leeg
   opstelling   alleen als de basiself van VVV in beide gelijk is; wissels met minuut als beide ze geven
-  kaarten      die in beide staan (zelfde speler, minuut ±1)
+  kaarten      één bron is genoeg (besluit Dave 19-12-2026): ESPN, anders de tweede bron; latere bronnen controleren (waarnemingen 'cd';
+               de bouw zet `een_bron_velden: ["kaarten"]` zolang maar één bron ze geeft); bij Wikipedia-aanvulling ook zonder Wikipedia
 Wacht op Wikipedia zolang daar de uitslag nog niet staat. Draaien vanuit pipeline/:
   python3 wedstrijd_invoeren.py            alle gespeelde, nog niet ingevoerde duels
   python3 wedstrijd_invoeren.py --droog    alleen tonen wat er ingevoerd zou worden
@@ -27,6 +28,7 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import wikipedia as wp
 import aftrap
+import gezag as gz
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, '..', 'site', 'data.json')
@@ -565,32 +567,62 @@ def samenvoegen(fix, e, w, pers):
     else:
         meld(f"{fix['d']}: basiself van VVV niet in beide bronnen gelijk; opstelling niet ingevoerd")
 
-    # kaarten
-    cd = []
-    for x in e['kaarten']:
-        y = next((y for y in w['kaarten'] if y['vvv'] == x['vvv'] and gelijk_min(y['m'], x['m'])
-                  and (pers.zoek(y['naam']) == pers.zoek(x['naam']) if x['vvv'] else kaal(y['naam']).split()[-1:] == kaal(x['naam']).split()[-1:])), None)
-        if not y: continue
-        k = y['k'] if x['k'] == 'r' and y['k'] == 'yr' else x['k']
-        item = {'m': y['m'][0] or x['m'][0], 'v': 1 if x['vvv'] else 0, 'k': k}
-        if x['vvv']:
-            i = pid(x['naam'], y['naam'])
-            if not i: continue
-            item['id'] = i
-            if 'lu' in v:
-                r = next((l for l in v['lu'] if l['id'] == i), None)
-                if r:
-                    if k == 'y': r['geel'] += 1
-                    elif k == 'yr': r['geel'] += 1
-                    else: r['rood'] = 1
-        else:
-            item['p'] = y['naam']
-        cd.append(item)
-    if cd: v['cd'] = cd
-    if len(cd) < max(len(e['kaarten']), len(w['kaarten'])):
-        meld(f"{fix['d']}: {max(len(e['kaarten']), len(w['kaarten'])) - len(cd)} kaart(en) niet in beide bronnen; niet ingevoerd"
-             + (' (het clubverslag noemt geen kaarten; ze volgen met Wikipedia)' if w['bron'] == aftrap.CLUB_BRON else ''))
+    # kaarten: één bron is genoeg (besluit Dave 19-12-2026); de andere bron controleert via de waarnemingen
+    cd, waarn = kaarten(fix, e, w, pers)
+    if cd:
+        v['cd'] = cd
+        if 'lu' in v:
+            per = {l['id']: l for l in v['lu']}
+            for k in cd:
+                r = per.get(k.get('id'))
+                if not r: continue
+                if k['k'] in ('y', 'yr'): r['geel'] += 1
+                else: r['rood'] = 1
+    if waarn: WAARN['cd'] = waarn
     return v, nieuwe
+
+
+def _kaart_item(x, pers, fix):
+    """Kaart van een bron ({m, naam, vvv, k}) → de vorm van de wachtrij ({m, v, k, id|p}); None bij een onbekende VVV-speler."""
+    item = {'m': x['m'][0] or (str(x['m'][1]) if x['m'][1] is not None else None), 'v': 1 if x['vvv'] else 0, 'k': x['k']}
+    if x['vvv']:
+        i = pers.zoek(x['naam'] or '')
+        if i is None: meld(f"{fix['d']}: kaart van {x['naam']} ({x['m'][1]}'): speler niet gevonden; niet ingevoerd"); return None
+        item['id'] = pers.P[i]['id']
+    else:
+        item['p'] = x['naam']
+    return item
+
+
+def kaarten(fix, e, w, pers):
+    """Kaarten uit ESPN (e) en de tweede bron (w). Besluit Dave 19-12-2026: kaarten mogen op één bron rusten, net als toeschouwers en
+    scheidsrechter; latere bronnen dienen als controle. ESPN gaat voor; geeft ESPN geen kaarten, dan de tweede bron. Een kaart van de
+    tweede bron die bij een kaart van ESPN past (zelfde ploeg, minuut ±1, zelfde speler), krijgt dezelfde sleutel, zodat beide bronnen
+    in de waarnemingen gelijk tellen. Een bron zonder kaarten (het clubverslag noemt ze nooit) is geen waarneming.
+    → (kaarten in de vorm van de wachtrij, waarnemingen [{bron, w: kaartsleutels}])"""
+    bron_e = f"ESPN {fix['d']}"
+    e_cd = [c for c in (_kaart_item(x, pers, fix) for x in e['kaarten']) if c]
+    # tweede bron: pas elke kaart aan een kaart van ESPN als die erbij past, anders in eigen vorm
+    w_items, gebruikt = [], set()
+    for y in (w or {}).get('kaarten') or []:
+        eigen = _kaart_item(y, pers, fix) if not y['vvv'] or pers.zoek(y['naam'] or '') is not None else None
+        paar = next((c for n, c in enumerate(e_cd) if n not in gebruikt and c['v'] == (1 if y['vvv'] else 0)
+                     and gelijk_min((None, gz.minuut_getal(c['m'])), y['m'])
+                     and ((eigen or {}).get('id') == c.get('id') if y['vvv'] else gz._achternaam(y['naam']) == gz._achternaam(c.get('p')))), None)
+        if paar is not None:
+            gebruikt.add(next(n for n, c in enumerate(e_cd) if c is paar))
+            if paar['k'] == 'r' and y['k'] == 'yr': paar['k'] = 'yr'          # de tweede bron noemt het een tweede gele kaart
+        w_items.append(paar or eigen or {'m': y['m'][0], 'v': 1 if y['vvv'] else 0, 'k': y['k'], 'p': y['naam']})
+    waarn = []
+    if e_cd: waarn.append({'bron': bron_e, 'w': gz.kaarten_w(e_cd)})
+    if w_items: waarn.append({'bron': bron_van(w)['naam'], 'w': gz.kaarten_w(w_items)})
+    cd = e_cd or [c for c in w_items if c.get('id') or not c['v']]
+    if cd and len(waarn) == 1:
+        meld(f"{fix['d']}: {len(cd)} kaart(en) alleen bij {'ESPN' if e_cd else w['bron']}; ingevoerd (één bron is genoeg, besluit Dave 19-12-2026)")
+    elif len(waarn) == 2 and waarn[0]['w'] != waarn[1]['w']:
+        meld(f"{fix['d']}: kaarten verschillen (ESPN {len(e_cd)}, {w['bron']} {len(w_items)}); voorlopig ESPN, latere bronnen controleren")
+    return cd, waarn
+
 
 
 # ---------------------------------------------------------------- aanvullen met Wikipedia
@@ -603,6 +635,16 @@ def _lu_dicts(m, players):
     return uit
 
 
+def _cd_dicts(m, players):
+    """Kaarten uit data.json ({m, v, k, i?, p?}) → de vorm van de wachtrij (persoons-ID's)."""
+    uit = []
+    for k in m.get('cd') or []:
+        x = {a: b for a, b in k.items() if a != 'i'}
+        if 'i' in k: x['id'] = players[k['i']]['id']
+        uit.append(x)
+    return uit
+
+
 def aanvulling(m, d, pers):
     """Duel dat met het clubverslag is ingevoerd: haal wat het verslag niet geeft (kaarten, toeschouwers, scheidsrechter, en wat
     ESPN en het verslag niet gelijk hadden) uit ESPN + Wikipedia, alleen wat die twee gelijk geven. → (velden, nieuwe personen,
@@ -610,18 +652,31 @@ def aanvulling(m, d, pers):
     fix = {'d': m['d'], 'o': m['o'], 'h': m['h'], 'c': m['c'], 't': m.get('t'),
            'n': f"VVV-Venlo - {m['o']}" if m['h'] else f"{m['o']} - VVV-Venlo"}
     w = wikipedia(fix)
-    if not w: print('  Wikipedia: nog niet bijgewerkt'); return None
     e = espn(fix)
-    if not e: return None
-    del MELDINGEN[:]
-    v, nieuwe = samenvoegen(fix, e, w, pers)
-    if not v: return None
+    if not w:
+        print('  Wikipedia: nog niet bijgewerkt')
+        # kaarten mogen op één bron rusten (besluit Dave 19-12-2026): ontbreken ze nog, neem dan die van ESPN alvast
+        if not e or m.get('cd') or not e['kaarten']: return None
+        del MELDINGEN[:]; WAARN.clear()
+        cd, wn = kaarten(fix, e, None, pers)
+        if not cd: return None
+        WAARN['cd'] = wn
+        v, nieuwe, w = {'cd': cd}, [], None
+    else:
+        if not e: return None
+        del MELDINGEN[:]
+        v, nieuwe = samenvoegen(fix, e, w, pers)
+        if not v: return None
     vel = {k: v[k] for k in ('a', 'rf', 'ht') if v.get(k) and not m.get(k)}
     if v.get('ev') and not m.get('ev'): vel['ev'] = v['ev']
+    controle = False
     if v.get('cd') and not m.get('cd'): vel['cd'] = v['cd']
-    if m.get('lu') and ('cd' in vel or 'ev' in vel):          # kaarten en doelpunten ook in de opstelling
+    elif m.get('cd') and 'kaarten' in (m.get('een_bron_velden') or []) and len(WAARN.get('cd') or []) == 2:
+        # controle van kaarten uit één bron: de kaarten van de site, met wat ESPN en Wikipedia elk gaven (de bouw telt de bronnen)
+        vel['cd'] = _cd_dicts(m, d['players']); controle = True
+    if m.get('lu') and (('cd' in vel and not controle) or 'ev' in vel):          # kaarten en doelpunten ook in de opstelling
         lu = _lu_dicts(m, d['players']); per = {x['id']: x for x in lu}
-        if 'cd' in vel:
+        if 'cd' in vel and not controle:
             for x in lu: x['geel'] = x['rood'] = 0
             for k in vel['cd']:
                 if k['v'] == 1 and k.get('id') in per:
@@ -634,7 +689,7 @@ def aanvulling(m, d, pers):
         vel['lu'] = lu
     waarn = {k: [dict(x) for x in lijst] for k, lijst in WAARN.items()}
     if not vel and not waarn: return None
-    bronnen = [{'naam': f"ESPN {fix['d']}", 'url': e['url']}, bron_van(w)]
+    bronnen = [{'naam': f"ESPN {fix['d']}", 'url': e['url']}] + ([bron_van(w)] if w else [])
     return vel, nieuwe, bronnen, fix, waarn
 
 
@@ -652,7 +707,8 @@ def main():
     nu = datetime.now(TZ)
     if forceer: te_doen = [f for f in d.get('fixtures', []) if f['d'] == forceer and not f.get('af')]
     else: te_doen = aftrap.wachtend(d, rij, nu)          # invoertijd = een uur na afloop (aftrap.py)
-    aan_te_vullen = [] if forceer else aftrap.aanvullend(d, rij, nu)
+    aan_te_vullen = aftrap.aanvullend(d, rij, nu) if not forceer else \
+        ([m for m in d['matches'] if m['d'] == forceer] if droog else [])    # --datum --droog: ook de aanvulling tonen (ter controle)
     if forceer and not te_doen:          # al gespeeld en uit het programma: maak het programma-item na (controle)
         m = next((m for m in d['matches'] if m['d'] == forceer), None)
         if m: te_doen.append({'d': m['d'], 'o': m['o'], 'h': m['h'], 'c': m['c'], 't': m.get('t'),

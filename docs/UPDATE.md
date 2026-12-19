@@ -26,7 +26,7 @@ zet alleen wat beide gelijk geven als item `nieuwe_wedstrijd` in de wachtrij
 (`pipeline/beheer/wijzigingen.json`). `beheer-bouwen.yml` verwerkt de wachtrij, bouwt en publiceert.
 Het clubverslag geeft uitslag, ruststand, doelpunten (met minuut en stand) en de opstelling met wissels van VVV, maar geen
 kaarten, toeschouwers of scheidsrechter. Die vult de invoer daarna zelf aan (**fase 2**): zodra Wikipedia het duel heeft,
-zet hij een tweede item `wedstrijd` in de wachtrij met wat ESPN en Wikipedia gelijk geven (kaarten, scheidsrechter, toeschouwers,
+zet hij een tweede item `wedstrijd` in de wachtrij met wat ESPN en Wikipedia gelijk geven (scheidsrechter, toeschouwers,
 en de kaarten in de opstelling); om het uur, tot 3 dagen na de speeldatum, hoogstens 3 keer per duel (`aftrap.aanvullend`); na de eerste
 keer alleen zolang toeschouwers of scheidsrechter nog ontbreken (een aanvulling zet alleen in wat er nog niet staat). Staat het clubverslag er nog niet, maar Wikipedia wel, dan gaat het duel in één keer in met ESPN + Wikipedia.
 **Twee-bronnenregel (besluit Dave 16-12-2026):** de automatische invoer is gewone brondata, geen "beheerinvoer van Dave". Bij een verschil in
@@ -36,6 +36,14 @@ waarde staan die twee of meer bronnen geven; bevestigen twee bronnen de automati
 onbeslist (`overschreven.json` → `onbeslist`, waarschuwing in `check.py`) tot er een derde bron bij komt, bijvoorbeeld Transfermarkt of voetbal.com via een
 chat-item met `waarnemingen`. Alleen wat Dave zelf invoert (beheerscherm) of een chat op zijn uitdrukkelijk besluit (`besluit_dave: true`) wint van alle bronnen;
 zie `beheer/LEESMIJ.md` en `docs/DATAMODEL.md` (Beheerlaag). `scripts/tests.sh` draait ook `test_bronnen.py`.
+**Kaarten uit één bron (besluit Dave 19-12-2026):** kaarten mogen, net als toeschouwers en scheidsrechter, op één bron rusten. Fase 1 zet de
+kaarten van ESPN er meteen in, ook als het clubverslag ze niet noemt ("kaart(en) alleen bij ESPN; ingevoerd (één bron is genoeg)"); geeft ESPN
+geen kaarten, dan die van de tweede bron. Fase 2 neemt de kaarten van ESPN ook zonder Wikipedia, als het duel nog geen kaarten heeft. Elke bron
+legt zijn kaarten vast in `waarnemingen.cd` (vaste sleutels, `gezag.kaart_sleutel`; een kaart die op ±1 minuut bij ESPN past, telt als dezelfde).
+De bouw zet `een_bron_velden: ["kaarten"]` zolang maar één bron de kaarten geeft; bevestigt een latere bron (Wikipedia in fase 2, of een chat-item
+met `waarnemingen`) dezelfde kaarten, dan vervalt die markering. Geeft een bron andere kaarten, dan blijven die van de site staan en volgt een
+melding (`overschreven.json` → `onbeslist`, veld `cd (kaarten)`, waarschuwing in `check.py`). Fase 2 controleert alleen kaarten met de markering
+"één bron"; kaarten van Dave of uit andere brondata worden nooit overschreven.
 Het clubverslag telt voor de tweede-bronregel als onafhankelijke bron (club zelf; ESPN is een databureau). Kan het
 verslag niet worden gelezen of klopt de stand niet (doelpuntenlijst ≠ eindstand), dan wordt het genegeerd en wacht de invoer op
 Wikipedia: zo wordt het nooit slechter dan voorheen. Tot er een tweede bron is, toont het startscherm "uitslag volgt". Wat maar
