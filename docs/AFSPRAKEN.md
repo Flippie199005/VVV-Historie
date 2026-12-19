@@ -261,6 +261,10 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
 | **E** Beeldbank | `pipeline/beelden/`, `build_beelden.py`, `site/foto/`, `site/logos/`, `site/clublogos.json`, R2-inbox, `docs/BEELDEN.md`, `docs/MEDIA.md`, `docs/BEELDBANK-R2.md`, `docs/GEMEENTEARCHIEF.md` |
 | **F** Beheersite | `beheer/`, `pipeline/beheer/` (formaat van de wachtrij) |
 
+Los van A–F werkt een **videoteam** (besluit Dave 19-12-2026) aan films over de VVV-historie, met
+als terrein `video/`, `.claude/agents/video-*.md` en `.claude/skills/videoteam/`. Het raakt de
+historiesite niet aan en start met `/videoteam` (zie `video/vvv-1903/README.md`).
+
 - **Ruwe data en afgeleide waarden zijn gescheiden** (besluit 10-12-2026). A en B leveren de
   ruwe gegevens (wedstrijden, opstellingen, personen, stadions). C rekent daar alles uit af:
   tellingen, debuut/afscheid, jubilea, mijlpalen, records, weetjes, trainers, scheidsrechters,
