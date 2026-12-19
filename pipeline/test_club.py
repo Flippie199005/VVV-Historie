@@ -108,6 +108,24 @@ eis('binnenkort: 2 uur te vroeg → niet wachten', aftrap.binnenkort(data, leeg,
 eis('binnenkort: al aan de beurt → geen wachttijd', aftrap.binnenkort(data, leeg, it + aftrap.timedelta(minutes=1)) is None)
 eis('binnenkort: al gespeeld → niets', aftrap.binnenkort({'matches': [{'d': f['d'], 'o': f['o']}], 'fixtures': [f]}, leeg, it - aftrap.timedelta(minutes=30)) is None)
 eis('extra pogingen begrensd', 1 <= aftrap.NAPOGINGEN <= 12 and aftrap.NAPOGINGEN * aftrap.NAPOGING_PAUZE_MIN + aftrap.VOORUIT_MIN < 240)
+# datum van een bericht in de nieuwe opmaak van de clubsite (19-12-2026: de oude vorm met weekdag werkte niet meer)
+from datetime import date as _date
+D19 = _date(2026, 12, 19)
+eis('datum: meta article:published_time', w.club_datum('<meta property="article:published_time" content="2026-12-19T18:40:00+01:00">', []) == D19)
+eis('datum: JSON-LD datePublished', w.club_datum('<script type="application/ld+json">{"@type":"NewsArticle","datePublished":"2026-12-19T18:40:00+01:00"}</script>', []) == D19)
+eis('datum: time-element', w.club_datum('<h1>Kop</h1><time class="date" datetime="2026-12-19">19 dec</time>', []) == D19)
+eis('datum: tekst zonder weekdag', w.club_datum('', ['19 december 2026']) == D19)
+eis('datum: tekst met afkorting', w.club_datum('', ['za 19 dec. 2026']) == D19)
+eis('datum: tekst als 19-12-2026', w.club_datum('', ['Gepubliceerd op 19-12-2026']) == D19)
+eis('datum: oude vorm met weekdag', w.club_datum('', ['Zaterdag 19 December 2026']) == D19)
+eis('datum: geen datum → None', w.club_datum('<h1>Kop</h1>', ['Geen datum hier', 'decent 2026']) is None)
+NIEUW = ('<html><head><meta property="article:published_time" content="2026-12-19T19:10:00+01:00"></head><body>'
+         '<h1 class="article__title">VVV-Venlo verliest laatste thuiswedstrijd van 2026 tegen Jong FC Utrecht</h1>'
+         '<p>VVV-Venlo – Jong FC Utrecht: 2-3 (1-1)</p><p>12. A 1-0</p><p>30. B 1-1</p><p>55. C 1-2</p><p>70. D 2-2</p><p>88. E 2-3</p></body></html>')
+c3, log3 = w.club_kies({'d': '2026-12-19', 'o': 'Jong FC Utrecht', 'h': 1}, '<a href="/nieuws/vvv-venlo-verliest-laatste-thuiswedstrijd">x</a>', lambda u: NIEUW)
+eis('club_kies: verslag in de nieuwe opmaak (datum uit meta) gevonden, 2-3', c3 is not None and (c3['thuis'], c3['uit']) == (2, 3), log3)
+c4, log4 = w.club_kies({'d': '2026-12-19', 'o': 'Jong FC Utrecht', 'h': 1}, '<a href="/nieuws/x">x</a>', lambda u: '<div class="kop"><h1>Kop</h1></div>', opmaak=True)
+eis('club_kies: opmaak in de log bij een bericht zonder datum', any('opmaak: ' in r for r in log4) and not any('Kop' in r for r in log4 if 'opmaak' in r), log4)
 # hoofdprogramma: ESPN-eindstand zonder tweede bron → niets in de wachtrij, exitcode 75 (de workflow probeert het opnieuw)
 import json, tempfile
 from datetime import timedelta

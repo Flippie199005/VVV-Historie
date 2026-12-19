@@ -295,6 +295,61 @@ def club_parse(regels, url, titel='', reden=None):
 
 
 CLUB_MAX_LINKS = 12      # zoveel nieuwsberichten van het overzicht worden hoogstens bekeken
+_MND_KORT = {'jan': 1, 'feb': 2, 'mrt': 3, 'maa': 3, 'apr': 4, 'mei': 5, 'jun': 6, 'jul': 7, 'aug': 8, 'sep': 9, 'okt': 10, 'oct': 10,
+             'nov': 11, 'dec': 12}
+_ISO = r'(\d{4})-(\d{2})-(\d{2})'
+
+
+def _iso_dag(t):
+    m = re.search(_ISO, t or '')
+    try: return datetime(int(m.group(1)), int(m.group(2)), int(m.group(3))).date() if m else None
+    except ValueError: return None
+
+
+def club_datum(h, regels):
+    """Publicatiedatum van een nieuwsbericht op vvv-venlo.nl, in volgorde van betrouwbaarheid:
+    1. <meta property="article:published_time"> (of itemprop/name datePublished, name="date");
+    2. JSON-LD "datePublished";
+    3. <time datetime="..."> (het eerste);
+    4. tekst in de eerste 60 regels: "zaterdag 19 december 2026", "19 december 2026", "19 dec. 2026", "19-12-2026", "19/12/2026", "19.12.2026".
+    None als niets te vinden is. (De oude opmaak had alleen vorm 4 met een weekdag; 19-12-2026 bleek die niet meer te werken.)"""
+    for m in re.finditer(r'<meta\b[^>]*>', h, re.I):
+        tag = m.group(0)
+        if re.search(r'(?:property|name|itemprop)\s*=\s*["\'](?:article:published_time|datePublished|date|og:published_time|pubdate)["\']', tag, re.I):
+            c = re.search(r'content\s*=\s*["\']([^"\']+)', tag, re.I)
+            dag = _iso_dag(c.group(1) if c else '')
+            if dag: return dag
+    m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', h)
+    if m and _iso_dag(m.group(1)): return _iso_dag(m.group(1))
+    m = re.search(r'<time\b[^>]*\bdatetime\s*=\s*["\']([^"\']+)', h, re.I)
+    if m and _iso_dag(m.group(1)): return _iso_dag(m.group(1))
+    for r in regels[:60]:
+        m = re.search(r'\b(\d{1,2})\s+([A-Za-z]{3,9})\.?\s+(\d{4})\b', r)
+        if m:
+            w_ = m.group(2).lower(); mnd = MAANDEN.get(w_) or _MND_KORT.get(w_) or (9 if w_ == 'sept' else None)
+            if mnd:
+                try: return datetime(int(m.group(3)), mnd, int(m.group(1))).date()
+                except ValueError: pass
+        m = re.search(r'\b(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})\b', r)
+        if m:
+            try: return datetime(int(m.group(3)), int(m.group(2)), int(m.group(1))).date()
+            except ValueError: pass
+    return None
+
+
+def club_opmaak(h):
+    """Kort, veilig beeld van de opmaak rond de kop van een bericht, voor de log als er geen datum te vinden is: alleen tagnamen met
+    class/datetime/property/itemprop/name (geen tekst), en de vorm (niet de inhoud) van datum-achtige stukjes tekst."""
+    i = max(0, h.lower().find('<h1') - 1500)
+    stuk = h[i:i + 4000]
+    tags = []
+    for m in re.finditer(r'<([a-zA-Z][a-zA-Z0-9]*)\b([^>]*)>', stuk):
+        at = ' '.join(f'{a}="{v[:40]}"' for a, v in re.findall(r'\b(class|datetime|property|itemprop|name)\s*=\s*["\']([^"\']*)', m.group(2)))
+        tags.append(f'<{m.group(1)}{" " + at if at else ""}>')
+    metas = sorted({x for x in re.findall(r'<meta\b[^>]*(?:property|name|itemprop)\s*=\s*["\']([^"\']+)', h, re.I) if 'date' in x.lower() or 'time' in x.lower()})
+    vormen = sorted({re.sub(r'\d', '9', x) for x in re.findall(r'\b\d{1,4}[-/. ][0-9A-Za-z]{1,9}\.?[-/. ]\d{2,4}\b', re.sub(r'<[^>]+>', ' ', stuk))})[:8]
+    return [f'opmaak: {" ".join(tags[:40])[:900]}', f'meta met datum/tijd: {metas or "geen"}', f'datum-achtige tekst (vorm): {vormen or "geen"}',
+            f'time-element: {"ja" if "<time" in h.lower() else "nee"}, JSON-LD datePublished: {"ja" if "datePublished" in h else "nee"}']
 
 
 def club_links(index):
@@ -306,7 +361,7 @@ def club_links(index):
     return links
 
 
-def club_kies(fix, index, haal):
+def club_kies(fix, index, haal, opmaak=False):
     """Kiest het verslag van dit duel uit het nieuwsoverzicht (`index` = html, `haal(url)` → html). Een verslag telt alleen als de
     kop de juiste tegenstander en de juiste thuis/uit-verdeling heeft en de datum boven het verslag 0 tot 3 dagen na de speeldatum ligt
     (voorkomt het verslag van de heen- of terugwedstrijd). Geeft (verslag of None, logregels): per bekeken link waarom hij wel of niet
@@ -314,15 +369,17 @@ def club_kies(fix, index, haal):
     links = club_links(index)
     log = [f'club: {min(len(links), CLUB_MAX_LINKS)} van {len(links)} nieuwsberichten bekeken']
     speel = datetime.fromisoformat(fix['d']).date()
+    opmaak_getoond = False          # opmaak=True: bij het eerste bericht zonder datum de opmaak rond de kop in de log (club_opmaak)
     for u in links[:CLUB_MAX_LINKS]:
         kort = u.rstrip('/').rsplit('/', 1)[-1][:60]
         try: h = haal(u)
         except Exception as ex: log.append(f'  {kort}: niet op te halen ({type(ex).__name__})'); continue
         regels = html_tekst(h)
-        dag = next((datetime(int(m.group(3)), MAANDEN[m.group(2).lower()], int(m.group(1))).date() for r in regels[:40]
-                    for m in [re.search(r'(?:maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag)\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})', r, re.I)]
-                    if m and m.group(2).lower() in MAANDEN), None)
-        if not dag: log.append(f'  {kort}: geen datum boven het bericht'); continue
+        dag = club_datum(h, regels)
+        if not dag:
+            log.append(f'  {kort}: geen datum boven het bericht')
+            if opmaak and not opmaak_getoond: opmaak_getoond = True; log.extend('    ' + x for x in club_opmaak(h))
+            continue
         if not (0 <= (dag - speel).days <= 3): log.append(f'  {kort}: datum {dag:%d-%m-%Y} niet 0-3 dagen na het duel'); continue
         tm = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
         titel = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', tm.group(1))).strip() if tm else ''
@@ -345,7 +402,7 @@ def club(fix):
     waarom ze wel of niet tellen. None als het er niet staat, niet te lezen is of niet klopt."""
     try: index = haal_tekst(f'{CLUB}/nieuws')
     except Exception as ex: print(f'  club: nieuwsoverzicht niet bereikbaar ({type(ex).__name__})'); return None
-    c, log = club_kies(fix, index, haal_tekst)
+    c, log = club_kies(fix, index, haal_tekst, opmaak=True)
     for r in log: print('  ' + r)
     return c
 
