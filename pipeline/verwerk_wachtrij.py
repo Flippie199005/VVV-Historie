@@ -15,6 +15,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 import wedstrijd_ids as _wid
 import gezag as _gezag
+from beheer_laag import naamloos   # geen naam van de beheerder in een bron (AFSPRAKEN): "Dave (beheerder)" → "beheerder"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WACHTRIJ = os.path.join(HERE, 'beheer', 'wijzigingen.json')
@@ -117,6 +118,7 @@ def main():
 
     def bronnen_van(w):
         b = [x for x in (w.get('bronnen') or []) if re.search(r'[A-Za-z0-9]', x.get('naam') or '')]   # '-' of "'" telt niet als bron
+        b = [{**x, 'naam': naamloos(x['naam'])} if isinstance(x, dict) else x for x in b]   # kopie: de wachtrij zelf blijft ongewijzigd
         # Geen bron: toch verwerken (Daves invoer wint), met een vaste bronvermelding en een waarschuwing
         return b or [{'naam': ZONDER_BRON}]
 

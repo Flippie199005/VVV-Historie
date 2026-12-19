@@ -649,7 +649,8 @@ def main():
         ev2(j['datum'][:10], 'jubileum', f"VVV {j['bestaan']} jaar: {j['tekst']}", 'A' if j['jaar'] < 1954 else 'B',
             w=wid_op(w['d'], w.get('o')) if w.get('d') else None, bron=bronnen(j.get('bronnen')))
 
-    # amateurtijd: afdeling, klasse en kampioenschappen uit de eindstanden (voetbalarchieven.nl)
+    # amateurtijd: afdeling, klasse en kampioenschappen uit de eindstanden; bron = de bron van die stand (tables[s].src,
+    # meestal voetbalarchieven.nl, soms een krant), met voetbalarchieven.nl als terugval als src ontbreekt
     def klasse(comp):
         c = (comp or '').lower()
         return 1 if c.startswith('1e') else 2 if c.startswith('2e') else None
@@ -658,12 +659,13 @@ def main():
         t = d['tables'][sz]; comp = t.get('competitie'); k = klasse(comp)
         rij = next((r for r in t['rows'] if r[9]), None)
         jaar = sz[:4]
+        tbron = [t.get('src') or 'voetbalarchieven.nl']
         if k and vorige and k != vorige:
             ev2(sz, 'promotie' if k < vorige else 'degradatie',
                 f"Seizoen {sz}: VVV speelt in de {comp}" + (' (promotie)' if k < vorige else ' (degradatie)'), 'A',
-                bron=['voetbalarchieven.nl'])
+                bron=tbron)
         if rij and str(rij[0]) == '1':
-            ev2(sz, 'prijs', f"Kampioen van de {comp} ({sz})", 'A', bron=['voetbalarchieven.nl'])
+            ev2(sz, 'prijs', f"Kampioen van de {comp} ({sz})", 'A', bron=tbron)
         vorige = k or vorige
 
     # stadions (pipeline/stadions.json): alleen wat bij de VVV-geschiedenis hoort. Een VVV-stadion (thuisstadions["VVV-Venlo"], of een
@@ -959,7 +961,7 @@ def main():
     for i, m in enumerate(M):
         if m.get('prijs'):
             erelijst.append({'seizoen': seizoen_van(m), 'prijs': m['prijs'] + ' ' + m['d'][:4], 'soort': 'toernooi', 'wedstrijd': ref(M[i], wids[i]), 'tijdperk': tijdperk(m)})
-    # kampioenschappen uit de amateurtijd: eindstand met VVV op plaats 1 (bron voetbalarchieven.nl; besluit 10-12-2026)
+    # kampioenschappen uit de amateurtijd: eindstand met VVV op plaats 1 (bron: die van de stand, tables[s].src; besluit 10-12-2026)
     for sz in sorted(t for t in d['tables'] if d['tables'][t].get('amateur')):
         tab = d['tables'][sz]; rij = next((r for r in tab['rows'] if r[9]), None)
         if rij and str(rij[0]) == '1':

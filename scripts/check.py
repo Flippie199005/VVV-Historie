@@ -120,6 +120,24 @@ if stats:
 _s2 = [x['n'] for x in data.get('staff', []) if x.get('f') == 'S' and len(x.get('src') or []) < 2 and not x.get('pbron')]
 if _s2:
     warnings.append(f"ondersteunende staf met minder dan twee bronnen ({len(_s2)}): {', '.join(_s2[:5])}")
+# bronvermeldingen zonder naam van Dave (AFSPRAKEN, "Houd bronvermeldingen schoon"); notities en beoordelingen tellen niet mee
+import re as _re
+_BRONSLEUTELS = {"bronnen", "bronnenlijst", "pbron", "src", "srcs", "bron"}
+_dave = set()
+def _bronteksten(x, in_bron=False):
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if in_bron and k == "naam" and isinstance(v, str): yield v
+            elif k in _BRONSLEUTELS or in_bron and k not in ("notitie", "beoordeling", "link", "url"): yield from _bronteksten(v, True)
+            elif not in_bron: yield from _bronteksten(v, False)
+    elif isinstance(x, list):
+        for v in x: yield from _bronteksten(v, in_bron)
+    elif in_bron and isinstance(x, str): yield x
+for _t in _bronteksten(data):
+    if _re.search(r"\bDave\b", _t): _dave.add(_t)
+if _dave:
+    warnings.append(f"naam van Dave in een bronvermelding ({len(_dave)}): " + "; ".join(sorted(_dave)[:4]) + (" …" if len(_dave) > 4 else "")
+                    + " (AFSPRAKEN: noem de bron zelf, bijv. de krant met datum, of \"beheerder\")")
 try:
     import json as _j, os as _o
     _lp = _o.path.join(_o.path.dirname(__file__), "..", "pipeline", "beheer", "beheer_data.json")

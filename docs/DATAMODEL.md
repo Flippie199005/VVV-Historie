@@ -202,11 +202,18 @@ Bron: `pipeline/club.txt` – alle clubmensen op één plek, één regel per per
 - `staff[].s` van trainers wordt automatisch aangevuld met elk seizoen waarin ze bij een officieel duel als trainer (`tr`) staan.
 
 ## Stand `tables[seizoen]`
-`{ "src": bron, "rows": [ [plaats, club, gespeeld, W, G, V, voor, tegen, punten, isVVV, verliespunten?] ] }`
+`{ "src": bron, "notitie"?: tekst, "link"?: url, "rows": [ [plaats, club, gespeeld, W, G, V, voor, tegen, punten, isVVV, verliespunten?] ] }`
 `punten` is tekst met alleen het aantal punten (bijv. `"39"`), in alle seizoenen. In de tweepuntentijd (t/m 1994-95)
 staat op plek 10 het aantal verliespunten als getal (2 × gespeeld − punten); oude bronnen schreven `39:13`.
 Na 1994-95 ontbreekt plek 10.
-Amateurseizoenen 1911-12 t/m 1953-54 (bron voetbalarchieven.nl) hebben daarnaast `competitie` (bijv. `"2e klasse B"`) en `amateur: true`; VVV staat daar als `"VVV"`. Voor 1911-13, 1914-15 en 1922-23 t/m 1943-44 bestaan wel standen maar (nog) geen duels.
+`src` is de naam van de bron van de stand (tekst): `"voetbal.com"`, `"Wikipedia"`, `"voetbalarchieven.nl"`, of bij een
+stand uit de krant de krant met de datum (bijv. `"Limburger Koerier 7-5-1910, Stand der competities (Limburgsche Voetbalbond)"`);
+bij een stand die uit losse uitslagen is opgemaakt een korte beschrijving van de bronnen. Bij de amateurstanden is dit de
+`bron.naam` uit de brondata. `stats.json` gebruikt `src` als bron van de tijdlijnmomenten "Kampioen van de …" en promotie/degradatie.
+`notitie`? = vrije tekst bij de eindstand (hoe de stand is opgemaakt, ontbrekende uitslagen, verschil met de bondsstand); de site
+toont hem bij de stand. `link`? = url van de bron van de stand (bijv. de Delpher-link van het krantenartikel; uit `bron.url` of
+`bron.delpher` in de brondata), alleen als die er is; een `notitie` kan ernaar verwijzen ("de Delpher-link bij deze stand").
+Amateurseizoenen (1906-07, 1909-10 en 1911-12 t/m 1953-54) hebben daarnaast `competitie` (bijv. `"2e klasse B"`) en `amateur: true`; VVV staat daar als `"VVV"`. Voor 1911-13, 1914-15 en 1922-23 t/m 1943-44 bestaan wel standen maar (nog) geen duels.
 
 ## Programma `fixtures[]`
 `{ "d": datum, "t": "18:45", "h": 1, "o": tegenstander, "n": wedstrijdnaam, "c": type, "note": tekst, "af": 1 }`
@@ -233,8 +240,13 @@ seizoenen en clubs. Zie `docs/BEELDEN.md`. Sinds 11-12-2026 staat ook `bron_url`
 de uitvoer. Alleen in de catalogus (niet gepubliceerd): status `wacht_op_rechten` (beschreven, wacht op
 toestemming; zo'n record komt niet in `beelden.json`), `delpher_id` en `fragment_uit`.
 Koppelingen: `koppelingen[] = {type, id, hoofd?, positie?}`. Bij `type: "persoon"` is `positie` de plek op een groepsfoto:
-`"<rij>, <n>e van links"` (rij `staand`, `zittend`, `gehurkt` of `liggend`; bij één rij alleen `"<n>e van links"`), bij een
-wedstrijdfoto vrije tekst (`"links"`). Alle beelden van een persoon staan in `index.persoon[id]`. Wat daaruit af te leiden
+`"<rij>, <n>e van links"` (bij één rij alleen `"<n>e van links"`), bij een wedstrijdfoto of een los portret vrije tekst
+(`"links"`, `"rechts"`, `"midden"`, `"doelman, links"`, `"op de schouders, met de beker"`). Een frontend toont de tekst zoals hij
+is en sorteert hooguit op `<n>`; er komt altijd `van links`, nooit `van rechts`. Waarden voor `<rij>` die in `beelden.json`
+voorkomen (telling 19-12-2026): naar houding `staand`, `zittend`, `gehurkt`, `geknield`, `knielend`; naar plek `achter`,
+`midden`, `voor`, `"2e rij van achteren"`; gecombineerd `"zittend, voorste rij"`, `"zittend, 1e rij van achteren"`,
+`"zittend, 2e rij van achteren"`. `liggend` mag, maar komt nog niet voor. De lijst is niet gesloten: nieuwe beschrijvingen kunnen
+een andere rijnaam geven. Alle beelden van een persoon staan in `index.persoon[id]`. Wat daaruit af te leiden
 is (bijv. "teamfoto per seizoen per speler") lees je uit `beelden.json`, niet uit het bijschrift; `stats.json` heeft er
 geen afgeleide waarden voor. Draaien en uitsnijden (`draai`, `uitsnede`, alleen in de catalogus): zie `docs/BEELDEN.md`.
 

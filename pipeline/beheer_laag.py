@@ -5,7 +5,7 @@ dus nadat alle andere bronnen verwerkt zijn. Bron: pipeline/beheer/beheer_data.j
 verwerk_wachtrij.py). Schrijft pipeline/beheer/overschreven.json: waar Daves invoer afwijkt van wat de
 andere bronnen gaven (voor de datachats; die overschrijven dat niet, maar melden het aan Dave).
 """
-import bisect, json, os
+import bisect, json, os, re
 import gezag as _gz
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -16,6 +16,34 @@ ROL_F = {'trainer': 'T', 'voorzitter': 'Z', 'bestuur': 'B', 'ondersteunend': 'S'
 VELDLABEL = {'a': 'toeschouwers', 'rf': 'scheidsrechter', 'tr': 'trainer', 't': 'aftrap', 'ht': 'ruststand',
              'stadion': 'stadion', 'rd': 'ronde', 'note': 'bijzonderheden', 'ev': 'doelpunten', 'cd': 'kaarten',
              'lu': 'opstelling', 'duur': 'speelduur', 'verlenging': 'speelduur', 'gf': 'uitslag', 'ga': 'uitslag', 'c': 'type', 'h': 'thuis/uit', 'o': 'tegenstander'}
+
+
+# AFSPRAKEN (bronvermeldingen): geen naam van Dave in een bron. Het beheerscherm en oudere wachtrij-items geven soms
+# "Dave (beheerder)" of "Dave" als bron; in data.json wordt dat "beheerder". De wachtrij (wijzigingen.json) blijft zoals hij is.
+_DAVE = re.compile(r"\bDave\b(\s*\(beheerder\))?")
+
+
+def naamloos(naam):
+    """Bronnaam zonder de naam van de beheerder: "Dave (beheerder)" en "Dave" → "beheerder"."""
+    if not isinstance(naam, str) or 'Dave' not in naam: return naam
+    return re.sub(r'\s+', ' ', _DAVE.sub('beheerder', naam)).strip()
+
+
+def _naamloze_bronnen(x):
+    """Zet in de hele beheerlaag elke `bronnen`-lijst met `{naam}` om met naamloos()."""
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if k == 'bronnen' and isinstance(v, list):
+                for b in v:
+                    if isinstance(b, dict) and 'naam' in b: b['naam'] = naamloos(b['naam'])
+            else: _naamloze_bronnen(v)
+    elif isinstance(x, list):
+        for v in x: _naamloze_bronnen(v)
+    return x
+
+
+def _lees_laag():
+    return _naamloze_bronnen(json.load(open(LAAG, encoding='utf-8')))
 
 
 def _lu_regel(l, idx):
@@ -97,7 +125,7 @@ def selecties_na_aanvullen(_d):
     komen in `overschreven.json` → `zonder_effect` en geven een waarschuwing in `scripts/check.py`."""
     if not os.path.exists(LAAG):
         return
-    laag = json.load(open(LAAG, encoding='utf-8'))
+    laag = _lees_laag()
     idx = {p['id']: i for i, p in enumerate(_d['players'])}
     zonder = []
     _selecties(_d, laag, idx, zonder)
@@ -119,7 +147,7 @@ def amateur_overlay(brondata):
     het bronbestand (een lijst als `spelers` of `bronnen` helemaal); `None` haalt het veld weg. Nieuwe duels (`nieuw`) komen erbij met
     `tp: "A"`. Bronnen van de wachtrij zonder eigen bronregel komen als `{naam, link?}` in `bronnen`. Het bronbestand zelf blijft ongewijzigd."""
     if not os.path.exists(LAAG): return brondata
-    laag = json.load(open(LAAG, encoding='utf-8')).get('amateur') or {}
+    laag = _lees_laag().get('amateur') or {}
     if not laag: return brondata
     W = brondata['wedstrijden']
     per = {f"{w.get('d')}|{w['o']}": w for w in W if w.get('d')}
@@ -147,7 +175,7 @@ def amateur_overlay(brondata):
 def toepassen(_d):
     if not os.path.exists(LAAG):
         return
-    laag = json.load(open(LAAG, encoding='utf-8'))
+    laag = _lees_laag()
     overschreven = []
     P = _d['players']
 
@@ -180,7 +208,7 @@ def toepassen(_d):
                 overschreven.append({'soort': 'persoon', 'sleutel': pid, 'veld': k, 'was': p[k], 'nu': waarde})
             if waarde in (None, ''): p.pop(k, None)
             else: p[k] = waarde
-        p['pbron'] = sorted(set(p.get('pbron', [])) | {b['naam'] for b in rec['bronnen']})
+        p['pbron'] = sorted({naamloos(x) for x in p.get('pbron', [])} | {b['naam'] for b in rec['bronnen']})
 
     # wedstrijden
     M = _d['matches']
