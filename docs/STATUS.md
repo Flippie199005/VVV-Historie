@@ -1334,8 +1334,10 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Gelijke strafschoppenserie** (besluit Dave 19-12-2026): `pen` mag alleen bij VVV – SVV 3-5-1983 (extra competitie, ging niet om de winst)
   gelijk zijn (`[4, 4]`, door A ingevoerd): geen winnaar van de serie. DATAMODEL bijgewerkt; `build_stats.py` telt een gelijke serie niet als
   `W_ns`/`V_ns`; `scripts/check.py` geeft een FOUT bij een gelijke `pen` bij elk ander duel (`PEN_GELIJK_TOEGESTAAN`).
-- **Nico van Knippenberg** (besluit Dave): in 2026-27 lid raad van bestuur (Finance), rol B (door A). De rol waarnemend voorzitter 1998-99 is weg (geen bron, besluit Dave 19-12-2026; A cc01d98).
+- **Raad van commissarissen 2026-27** (correctie Dave): voorzitter Nico van Knippenberg (hoofdfunctie B, rol `voorzitter raad van commissarissen|Z|2026-2027`), leden Jeroen Oehlen, Jos Rutten, Jan Peters en Niki Benders (A 1f3846e). De rol waarnemend voorzitter 1998-99 is weg (geen bron, besluit Dave 19-12-2026; A cc01d98).
   Hij staat niet in `stats.json`; in `week.json` alleen als jarige (rol "bestuur").
+- **Voorzitters per seizoen in `stats.json`** (4e0f9d1): `voorzitters[seizoen] = [{id, naam, rol}]`, uit de Z-rollen in `rollen` (zoals
+  `build_controle.py`), anders `f: "Z"` met `s`. DATAMODEL bijgewerkt. Herbouw: 2026-2027 niet meer onder *Seizoenen zonder voorzitter*; check 0 FOUT, tests groen.
 - **Herbouw na het verwijderen van de rol waarnemend voorzitter 1998-99** (A cc01d98): alleen `docs/CONTROLE.md` veranderde (1998-1999 nu
   onder *Seizoenen zonder voorzitter*); `check.py` 0 FOUT, `scripts/tests.sh` groen.
 - **Correctie Dave (fb0316a):** in de extra competitie van 1983 (Cambuur – VVV 29-1-1983, VVV – SVV 3-5-1983) werd na elk duel een serie
@@ -1441,9 +1443,8 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Tijdlijn amateurtijd (wacht op Dave):** het label van de bondswissel 1911-12 (staat nu als "degradatie", terwijl het de overstap van de
   Limburgsche Voetbalbond naar de NVB was) en de dubbele kampioensregel 1905-06 (oprichting.json) / 1906-07 (stand). Zie ook het punt bij B.
 - **Wacht op Dave:** `een_bron_velden` zo laten of naar de beheerlaag (zie het punt voor C onder A *Klaar voor andere chat*).
-- **Wacht op Dave: voorzitter 2026-27 en 1998-99.** Beide seizoenen staan in `docs/CONTROLE.md` → *Seizoenen zonder voorzitter*. 2026-27: Van Knippenberg
-  heeft een B-rol (Finance); wie is nu voorzitter (van de raad van bestuur of de raad van commissarissen)? 1998-99: de rol waarnemend voorzitter van
-  Van Knippenberg is weg (geen bron); wie was toen voorzitter, met bron? A voert het in.
+- **Wacht op Dave: voorzitter 1998-99.** Staat in `docs/CONTROLE.md` → *Seizoenen zonder voorzitter*: de rol waarnemend voorzitter van
+  Van Knippenberg is weg (geen bron); wie was toen voorzitter, met bron? A voert het in. (2026-27 is opgelost: Van Knippenberg, voorzitter RvC.)
 - **Zwakke plek in `pipeline/test_claude.js`:** na een paginawissel wacht de test maar 5 ms (`sleep(5)` in `go()`). Op een trage runner kan een
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 - **Twee frontends** (keuze van Dave): `site/index.html` (ChatGPT) rekent nog zelf (`unpack`; `applyUpdates` is dode code), toont geen
@@ -1451,6 +1452,8 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   bestaan moet elke nieuwe afgeleide waarde twee keer worden aangesloten.
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – voorzitter per seizoen** lezen uit `stats.json` → `voorzitters[seizoen]` (`[{id, naam, rol}]`, ook Z-rollen uit `rollen`), niet uit
+  `staff[].f === 'Z'` (`app.js`, `pSeizoen`). Daarmee verschijnt Van Knippenberg als voorzitter RvC in 2026-27.
 - **A – stadions betaald voetbal:** nog 130 officiële profduels zonder stadion (was 1401); zie A *Openstaand*.
 - **A – geboortedatums** van 10 profspelers (`stats.json` → `records.zonder_geboortedatum`); zonder datum tellen ze niet mee in de
   leeftijdsrecords.
