@@ -1,7 +1,7 @@
 {
  "fmt": 1,
  "peildatum": "2026-12-19",
- "gebouwd_met": "2026-12-18",
+ "gebouwd_met": "2026-12-19",
  "club": {
   "oprichting": "1903-02-07",
   "jaren_sinds_oprichting": 123
@@ -179,99 +179,98 @@
   "c": "C"
  },
  "volgende_wedstrijd": {
-  "d": "2026-12-19",
-  "t": "16:30",
-  "h": 1,
-  "o": "Jong FC Utrecht",
-  "n": "VVV-Venlo - Jong FC Utrecht",
+  "d": "2027-01-08",
+  "t": "20:00",
+  "h": 0,
+  "o": "Roda JC Kerkrade",
+  "n": "Roda JC - VVV-Venlo",
   "c": "C",
   "eerdere": {
-   "wedstrijden": 13,
-   "W": 6,
-   "G": 5,
-   "V": 2,
-   "voor": 21,
-   "tegen": 13
+   "wedstrijden": 62,
+   "W": 7,
+   "G": 22,
+   "V": 33,
+   "voor": 67,
+   "tegen": 123
   },
-  "dagen": 0,
+  "dagen": 20,
   "feiten": [
    {
     "kop": "Stand",
-    "tekst": "VVV staat 4e met 32 punten, Jong FC Utrecht 20e met 17 punten (15 punten voorsprong)."
+    "tekst": "VVV staat 4e met 32 punten, Roda JC Kerkrade 5e met 31 punten (1 punt voorsprong)."
    },
    {
-    "kop": "14e duel",
-    "tekst": "Het wordt de 14e officiële ontmoeting. Tot nu toe 6 keer gewonnen, 5 keer gelijk en 2 keer verloren (21-13)."
+    "kop": "63e duel",
+    "tekst": "Het wordt de 63e officiële ontmoeting. Tot nu toe 7 keer gewonnen, 22 keer gelijk en 33 keer verloren (67-123)."
    },
    {
-    "kop": "In Venlo",
-    "tekst": "Thuis tegen Jong FC Utrecht: 6 duels, 4 gewonnen, 0 gelijk, 2 verloren."
+    "kop": "Uit",
+    "tekst": "Bij Roda JC Kerkrade: 30 duels, 2 gewonnen, 9 gelijk, 19 verloren."
    },
    {
     "kop": "Vorige keer",
-    "tekst": "Jong FC Utrecht - VVV-Venlo 1-3 op 18 september 2026 (Competitie).",
-    "w": "2026-09-18"
+    "tekst": "VVV-Venlo - Roda JC Kerkrade 2-0 op 4 oktober 2026 (Competitie).",
+    "w": "2026-10-04"
    },
    {
     "kop": "Laatste duels",
     "tekst": "Uitslagen van de laatste officiële duels (oudste eerst).",
     "ws": [
      {
-      "w": "2024-09-13",
-      "uitslag": "3-2",
-      "resultaat": "W"
-     },
-     {
-      "w": "2025-04-01",
-      "uitslag": "0-0",
+      "w": "2024-08-25",
+      "uitslag": "1-1",
       "resultaat": "G"
      },
      {
-      "w": "2025-10-21",
-      "uitslag": "0-1",
-      "resultaat": "V"
+      "w": "2025-03-29",
+      "uitslag": "1-4",
+      "resultaat": "W"
      },
      {
-      "w": "2026-02-02",
+      "w": "2025-08-24",
+      "uitslag": "3-1",
+      "resultaat": "W"
+     },
+     {
+      "w": "2026-01-26",
       "uitslag": "2-2",
       "resultaat": "G"
      },
      {
-      "w": "2026-09-18",
-      "uitslag": "1-3",
+      "w": "2026-10-04",
+      "uitslag": "2-0",
       "resultaat": "W"
      }
     ]
    },
    {
+    "kop": "Reeks",
+    "tekst": "VVV is al 5 officiële duels ongeslagen tegen Roda JC Kerkrade."
+   },
+   {
     "kop": "Grootste zege",
-    "tekst": "VVV-Venlo - Jong FC Utrecht 4-1 (2023).",
-    "w": "2023-08-25"
+    "tekst": "Roda JC Kerkrade - VVV-Venlo 1-4 (2025).",
+    "w": "2025-03-29"
    },
    {
     "kop": "Zwaarste nederlaag",
-    "tekst": "VVV-Venlo - Jong FC Utrecht 1-2 (2021).",
-    "w": "2021-12-10"
+    "tekst": "FC VVV - Roda JC 0-5 (1977).",
+    "w": "1977-12-11"
    },
    {
     "kop": "Topscorer",
-    "tekst": "Sven Braken scoorde het vaakst tegen Jong FC Utrecht: 4 keer.",
-    "id": "sven-braken"
+    "tekst": "Harrie Heijnen scoorde het vaakst tegen Roda JC Kerkrade: 3 keer.",
+    "id": "harrie-heijnen"
    },
    {
     "kop": "Huidige selectie",
-    "tekst": "Nassim Ait Mouhou scoorde al 2 keer tegen Jong FC Utrecht.",
-    "id": "nassim-ait-mouhou"
+    "tekst": "Philip Heise scoorde al 2 keer tegen Roda JC Kerkrade.",
+    "id": "philip-heise"
    },
    {
     "kop": "Eerste keer",
-    "tekst": "VVV-Venlo - Jong FC Utrecht 2-0 op 23 september 2016.",
-    "w": "2016-09-23"
-   },
-   {
-    "kop": "Publiek",
-    "tekst": "Best bezocht thuisduel tegen Jong FC Utrecht: 5.451 toeschouwers (2023).",
-    "w": "2023-08-25"
+    "tekst": "Roda JC - VVV 1-1 op 21 oktober 1962.",
+    "w": "1962-10-21"
    }
   ]
  },
@@ -326,10 +325,10 @@
    "label": "25 duels",
    "tekst": "Michael Davis kan zijn 25e officiële duel voor VVV spelen (nu 24).",
    "bij": {
-    "d": "2026-12-19",
-    "n": "VVV-Venlo - Jong FC Utrecht",
-    "o": "Jong FC Utrecht",
-    "t": "16:30"
+    "d": "2027-01-08",
+    "n": "Roda JC - VVV-Venlo",
+    "o": "Roda JC Kerkrade",
+    "t": "20:00"
    },
    "id": "michael-davis"
   },
@@ -339,15 +338,15 @@
    "label": "10 goals",
    "tekst": "Gabin Blancquart staat op 8 goals voor VVV: nog 2 tot 10.",
    "bij": {
-    "d": "2027-01-08",
-    "n": "Roda JC - VVV-Venlo",
-    "o": "Roda JC Kerkrade",
+    "d": "2027-01-15",
+    "n": "VVV-Venlo - FC Volendam",
+    "o": "FC Volendam",
     "t": "20:00"
    },
    "id": "gabin-blancquart"
   },
   {
-   "afstand": 7,
+   "afstand": 6,
    "soort": "ontmoeting",
    "label": "25e ontmoeting",
    "tekst": "De 25e ontmoeting met Almere City FC: VVV-Venlo - Almere City (tot nu 16 gewonnen, 5 gelijk, 3 verloren).",
@@ -360,7 +359,7 @@
    "club": "Almere City FC"
   },
   {
-   "afstand": 9,
+   "afstand": 8,
    "soort": "ontmoeting",
    "label": "20e ontmoeting",
    "tekst": "De 20e ontmoeting met Jong Ajax: VVV-Venlo - Jong Ajax (tot nu 9 gewonnen, 2 gelijk, 8 verloren).",
@@ -598,5 +597,14 @@
   10
  ],
  "achterstand": [],
- "uitslag_volgt": []
+ "uitslag_volgt": [
+  {
+   "d": "2026-12-19",
+   "t": "16:30",
+   "h": 1,
+   "o": "Jong FC Utrecht",
+   "n": "VVV-Venlo - Jong FC Utrecht",
+   "c": "C"
+  }
+ ]
 }
