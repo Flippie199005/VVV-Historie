@@ -183,10 +183,12 @@ function matchTable(ms,o={}){
 /* strafschoppenserie (m.pen = [VVV, tegenstander]); uitslag gf/ga blijft de stand na 90/120 min */
 const penSc=m=>m.pen?(m.h?m.pen[0]+'-'+m.pen[1]:m.pen[1]+'-'+m.pen[0]):'';
 const penWin=m=>m.pen?m.pen[0]>m.pen[1]:null;
+const penGelijk=m=>!!m.pen&&m.pen[0]===m.pen[1]; /* gelijke serie zonder winnaar (alleen VVV – SVV 3-5-1983, besluit Dave 19-12-2026) */
+const penUit=m=>penGelijk(m)?'geen winnaar':penWin(m)?'VVV wint de serie':'VVV verliest de serie';
 /* bolletjes per ploeg (groen = benut, rood = gemist), alleen als het verloop (pv) bekend is */
 const penDots=(m,vvvSide)=>{if(!m.pv)return '';const L=(vvvSide?m.pv.vvv:m.pv.tegen)||[];if(!L.length)return '';
   return `<div class="pdots" role="img" aria-label="Strafschoppen: ${L.map(x=>(x.p?x.p+' ':'')+(x.r?'benut':'gemist')).join(', ')}">${L.map(x=>`<span class="pd ${x.r?'ok':'mis'}" title="${esc((x.p?x.p+': ':'')+(x.r?'benut':(x.hoe||'gemist')))}"></span>`).join('')}</div>`};
-const penTag=m=>m.pen?` <span class="ns" title="na strafschoppen ${penSc(m)}${penWin(m)?', VVV wint de serie':', VVV verliest de serie'}">n.s. ${penSc(m)}</span>`:'';
+const penTag=m=>m.pen?` <span class="ns" title="na strafschoppen ${penSc(m)}, ${penUit(m)}">n.s. ${penSc(m)}</span>`:'';
 
 /* ---------- filters (dynamisch; de aantallen zijn rijen van de gefilterde lijst) ---------- */
 function filterBlock(id,cfg){REG[id]=cfg;if(!FS[id]||FS[id]._k!==cfg.key)FS[id]={_k:cfg.key,_lim:cfg.lim||300,...(cfg.init||{})};const st=FS[id];
@@ -491,7 +493,7 @@ function pWedstrijd(wid){
    <p class="crumb"><a href="${U.season(m.s)}">${esc(m.s)}</a> · ${esc(soortTxt(m))} · ${fd(m.d)}</p>
    <h1 tabindex="-1" class="sr">${esc(m.n)} ${m.gf==null?'':sc(m)}</h1>
    <div class="mh"><div class="side">${badge(m.h?home:m.o,'xl',cs)}${penDots(m,!!m.h)}<div class="tn">${m.h?esc(home):clink(home)}</div>${scorers('home')}</div>
-    <div class="mid">${ht?`<div class="ht">rust ${esc(ht)}</div>`:''}${m.pen?`<div class="ht pens">(strafschoppen ${penSc(m)})</div>`:''}<div class="big" aria-hidden="true">${m.gf==null?'–':sc(m)}</div>${m.c==='X'&&m.res?`<div class="rl k">telt niet mee</div>`:m.res?`<div class="rl ${m.res}">${m.res==='W'?'VVV wint':m.res==='V'?'VVV verliest':m.pen?(penWin(m)?'VVV wint na strafschoppen':'VVV verliest na strafschoppen'):'gelijkspel'}</div>${m.pen&&m.res!=='G'?`<div class="rl k">serie ${penWin(m)?'gewonnen':'verloren'}</div>`:''}`:''}${m.fr?`<div class="rl fr">${m.soort==='toernooi'?esc(m.toernooi||'toernooi'):'oefenduel'} · telt niet mee</div>`:''}${m.am?'<div class="rl fr">amateurduel · telt apart</div>':''}</div>
+    <div class="mid">${ht?`<div class="ht">rust ${esc(ht)}</div>`:''}${m.pen?`<div class="ht pens">(strafschoppen ${penSc(m)})</div>`:''}<div class="big" aria-hidden="true">${m.gf==null?'–':sc(m)}</div>${m.c==='X'&&m.res?`<div class="rl k">telt niet mee</div>`:m.res?`<div class="rl ${m.res}">${m.res==='W'?'VVV wint':m.res==='V'?'VVV verliest':m.pen&&!penGelijk(m)?(penWin(m)?'VVV wint na strafschoppen':'VVV verliest na strafschoppen'):'gelijkspel'}</div>${m.pen&&penGelijk(m)?`<div class="rl k">strafschoppen ${penSc(m)}, geen winnaar</div>`:m.pen&&m.res!=='G'?`<div class="rl k">serie ${penWin(m)?'gewonnen':'verloren'}</div>`:''}`:''}${m.fr?`<div class="rl fr">${m.soort==='toernooi'?esc(m.toernooi||'toernooi'):'oefenduel'} · telt niet mee</div>`:''}${m.am?'<div class="rl fr">amateurduel · telt apart</div>':''}</div>
     <div class="side">${badge(m.h?m.o:away,'xl',cs)}${penDots(m,!m.h)}<div class="tn">${m.h?clink(away):esc(away)}</div>${scorers('away')}</div></div>
    ${track}</div></section>
   <div class="wrap"><section class="sec grid2">
@@ -506,7 +508,7 @@ const mnum=x=>{const a=String(x||'').match(/(\d+)(?:\+(\d+))?/);return a?+a[1]+(
 const cardTxt=k=>k==='r'?'rode kaart':k==='yr'?'tweede gele kaart (rood)':'gele kaart';
 const cardIco=k=>`<i class="card ${k==='r'?'r':k==='yr'?'yr':'y'}" aria-hidden="true"></i>`;
 function penSerie(m,home,away){if(!m.pen)return '';const pv=m.pv;
-  const res=`<p>${penWin(m)?'VVV wint':'VVV verliest'} de strafschoppenserie: <b class="ts">${esc(home)} ${penSc(m)} ${esc(away)}</b>.${m.res&&m.res!=='G'?' De wedstrijd zelf eindigde '+sc(m)+'; de serie volgde op de tweede wedstrijd van het tweeluik.':''}</p>`;
+  const res=penGelijk(m)?`<p>De strafschoppenserie eindigde gelijk, zonder winnaar: <b class="ts">${esc(home)} ${penSc(m)} ${esc(away)}</b>.${m.res&&m.res!=='G'?' De wedstrijd zelf eindigde '+sc(m)+'.':''}</p>`:`<p>${penWin(m)?'VVV wint':'VVV verliest'} de strafschoppenserie: <b class="ts">${esc(home)} ${penSc(m)} ${esc(away)}</b>.${m.res&&m.res!=='G'?' De wedstrijd zelf eindigde '+sc(m)+'; de serie volgde op de tweede wedstrijd van het tweeluik.':''}</p>`;
   if(!pv)return `<h2>Strafschoppen</h2>${res}<p class="small muted">Nemers en volgorde onbekend.</p>`;
   const who=x=>{const l=(m.lu||[]).find(l=>P[l[0]].n===x.p);return l?plink(P[l[0]]):esc(x.p)};
   const uit=x=>x.r?'<span class="pk ok"><span aria-hidden="true">✓</span> benut</span>':`<span class="pk mis"><span aria-hidden="true">✕</span> ${esc(x.hoe||'gemist')}</span>`;
