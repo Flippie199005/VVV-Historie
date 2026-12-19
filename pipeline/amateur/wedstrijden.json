@@ -942,7 +942,7 @@
    "plaats": "Roermond",
    "gf": 1,
    "ga": 3,
-   "note": "Tweede Paasdag, seriewedstrijden op het terrein van Wilhelmina in Roermond, uitgeschreven door de Limburgsche Voetbalbond (zes elftallen; MVV won het toernooi, Germanicus 2e, Wilhelmina 3e). Loting: VVV 1 tegen Wilhelmina 1. Het Limburger Koerier geeft het cijfer slecht leesbaar (OCR); de Nieuwe Venlosche Courant noemt 3-1 voor Wilhelmina.",
+   "note": "Tweede Paasdag, seriewedstrijden op het terrein van Wilhelmina in Roermond, uitgeschreven door de Limburgsche Voetbalbond (LVB; zes elftallen; MVV won het toernooi, Germanicus 2e, Wilhelmina 3e). Loting: VVV 1 tegen Wilhelmina 1. Het Limburger Koerier geeft het cijfer slecht leesbaar (OCR); de Nieuwe Venlosche Courant noemt 3-1 voor Wilhelmina.",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant",
@@ -1473,13 +1473,13 @@
    "d": "1909-10-31",
    "tp": "A",
    "c": "C",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "h": 0,
    "o": "Concordia (Maastricht)",
    "plaats": "Maastricht",
    "gf": 1,
    "ga": 7,
-   "note": "Eerste competitiewedstrijd van VVV in de 1e klasse van de Limburgsche Voetbalbond (terrein aan de Scharnderweg). VVV miste de trein, kwam per autocar en begon met 8 man; ook 2e-klassers speelden mee. Concordia won na 1-0 met 7-1.",
+   "note": "Eerste competitiewedstrijd van VVV in de 1e klasse van de Limburgsche Voetbalbond (LVB; terrein aan de Scharnderweg). VVV miste de trein, kwam per autocar en begon met 8 man; ook 2e-klassers speelden mee. Concordia won na 1-0 met 7-1.",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant",
@@ -1500,7 +1500,7 @@
    "d": "1909-11-21",
    "tp": "A",
    "c": "C",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "h": 1,
    "o": "MVV",
    "plaats": "Venlo",
@@ -1535,7 +1535,7 @@
    "d": "1909-11-28",
    "tp": "A",
    "c": "C",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "h": 1,
    "o": "Patronaat (Maastricht)",
    "plaats": "Venlo",
@@ -1562,7 +1562,7 @@
    "d": "1909-12-05",
    "tp": "A",
    "c": "C",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "h": 1,
    "o": "HBS (Maastricht)",
    "plaats": "Venlo",
@@ -1631,7 +1631,7 @@
    "d": "1910-01-09",
    "tp": "A",
    "c": "C",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "h": 1,
    "o": "Concordia (Maastricht)",
    "plaats": "Venlo",
@@ -1666,13 +1666,13 @@
    "d": "1910-02-20",
    "tp": "A",
    "c": "X",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "h": 0,
    "o": "Patronaat (Maastricht)",
    "plaats": "Maastricht",
    "gf": 0,
    "ga": 5,
-   "note": "VVV kwam niet opdagen; Patronaat kreeg de wedstrijd toegewezen met 5-0 (Limburgsche Voetbalbond: 'wegens niet opkomen'). Niet gespeeld, dus niet meegeteld (type X); in de bondsstand telt de 0-5 wel mee (VVV 6 gespeeld, 14-24 doelpunten). De reden voor het wegblijven noemen de kranten niet.",
+   "note": "VVV kwam niet opdagen; Patronaat kreeg de wedstrijd toegewezen met 5-0 (LVB: 'wegens niet opkomen'). Niet gespeeld, dus niet meegeteld (type X); in de bondsstand telt de 0-5 wel mee (VVV 6 gespeeld, 14-24 doelpunten). De reden voor het wegblijven noemen de kranten niet.",
    "bronnen": [
     {
      "naam": "Limburger Koerier",
@@ -1768,7 +1768,7 @@
    "d": "1910-04-03",
    "tp": "A",
    "c": "C",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "h": 0,
    "o": "HBS (Maastricht)",
    "plaats": "Maastricht",
@@ -1829,7 +1829,7 @@
    "d": "1910-04-17",
    "tp": "A",
    "c": "C",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "h": 0,
    "o": "MVV",
    "plaats": "Maastricht",
@@ -2004,7 +2004,7 @@
    "seizoen": "1910-1911",
    "d": "1910-10-09",
    "tp": "A",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "c": "C",
    "h": 1,
    "o": "Concordia (Maastricht)",
@@ -2095,7 +2095,7 @@
      "notitie": "uit een corner, even voor tijd"
     }
    ],
-   "note": "Eerste competitieduel van VVV in de 1e klasse van de Limburgsche Voetbalbond, op het terrein achter De Kraal. Vijf minuten voor tijd stond Concordia nog met 5-4 voor; aangemoedigd door het publiek maakte VVV gelijk en won uit een corner. Beide ploegen hadden meerdere invallers. Volgens de Nieuwe Venlosche Courant had VVV in eerdere competities twee keer van Concordia verloren. Scheidsrechter volgens de OCR van het Sportblad 'Nedoikorver' (vermoedelijk Nederkoorn, niet ingevuld). Minuten bij benadering.",
+   "note": "Eerste competitieduel van VVV in de 1e klasse van de Limburgsche Voetbalbond (LVB), op het terrein achter De Kraal. Vijf minuten voor tijd stond Concordia nog met 5-4 voor; aangemoedigd door het publiek maakte VVV gelijk en won uit een corner. Beide ploegen hadden meerdere invallers. Volgens de Nieuwe Venlosche Courant had VVV in eerdere competities twee keer van Concordia verloren. Scheidsrechter volgens de OCR van het Sportblad 'Nedoikorver' (vermoedelijk Nederkoorn, niet ingevuld). Minuten bij benadering.",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant",
@@ -2137,7 +2137,7 @@
    "seizoen": "1910-1911",
    "d": "1910-10-23",
    "tp": "A",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "c": "C",
    "h": 1,
    "o": "GSC (Roermond)",
@@ -2194,7 +2194,7 @@
    "seizoen": "1910-1911",
    "d": "1910-10-30",
    "tp": "A",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "c": "C",
    "h": 0,
    "o": "HBS (Maastricht)",
@@ -2280,7 +2280,7 @@
    "seizoen": "1910-1911",
    "d": "1910-11-06",
    "tp": "A",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "c": "C",
    "h": 1,
    "o": "Patronaat (Maastricht)",
@@ -2316,7 +2316,7 @@
    "seizoen": "1910-1911",
    "d": "1910-11-13",
    "tp": "A",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "c": "C",
    "h": 0,
    "o": "Wilhelmina (Maastricht)",
@@ -2364,7 +2364,7 @@
    "seizoen": "1910-1911",
    "d": "1910-11-27",
    "tp": "A",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "c": "C",
    "h": 1,
    "o": "Wilhelmina (Maastricht)",
@@ -2557,7 +2557,7 @@
    "seizoen": "1910-1911",
    "d": "1910-12-18",
    "tp": "A",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "c": "C",
    "h": 1,
    "o": "HBS (Maastricht)",
@@ -2624,7 +2624,7 @@
    "seizoen": "1910-1911",
    "d": "1911-01-08",
    "tp": "A",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "c": "C",
    "h": 0,
    "o": "Patronaat (Maastricht)",
@@ -2812,7 +2812,7 @@
    "seizoen": "1910-1911",
    "d": "1911-02-12",
    "tp": "A",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "c": "X",
    "h": 0,
    "o": "Concordia (Maastricht)",
@@ -2867,7 +2867,7 @@
    "seizoen": "1910-1911",
    "d": "1911-02-19",
    "tp": "A",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "c": "C",
    "h": 0,
    "o": "GSC (Roermond)",
@@ -3355,7 +3355,7 @@
    "seizoen": "1910-1911",
    "d": "1911-05-21",
    "tp": "A",
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "c": "C",
    "h": 0,
    "o": "Concordia (Maastricht)",
@@ -22003,7 +22003,7 @@
     }
    ],
    "status": "bevestigd",
-   "note": "Wedstrijd om het wisselschild van de Limburgse Voetbalbond. RFC stond binnen tien minuten met 0-2 voor en ging verdiend door naar de volgende ronde. De Nieuwe Venlosche Courant vond dat VVV slap speelde en meer enthousiasme nodig had om zich in de 2e klasse te handhaven.",
+   "note": "Wedstrijd om het wisselschild van de Limburgsche Voetbalbond (LVB). RFC stond binnen tien minuten met 0-2 voor en ging verdiend door naar de volgende ronde. De Nieuwe Venlosche Courant vond dat VVV slap speelde en meer enthousiasme nodig had om zich in de 2e klasse te handhaven.",
    "soort": "toernooi",
    "toernooi": "LVB-wisselschild"
   },
@@ -23764,7 +23764,7 @@
     }
    ],
    "status": "bevestigd",
-   "note": "Om het wisselschild van de Limburgse Voetbalbond, aan De Kraal: Venlose derby tegen de derdeklasser MGS, die in de eerste ronde VOS met 2-1 had verslagen. Verslag, opstelling en makers zijn niet gevonden. De voorbeschouwingen (NVC en Limburgsch Dagblad 4-9) noemen het de 2e ronde; de Limburger Koerier van 15-9 zet de uitslag bij de 3e ronde, en de volgende ronde van VVV (RFC Roermond, 12-6-1938) heette de 4e ronde."
+   "note": "Om het wisselschild van de Limburgsche Voetbalbond (LVB), aan De Kraal: Venlose derby tegen de derdeklasser MGS, die in de eerste ronde VOS met 2-1 had verslagen. Verslag, opstelling en makers zijn niet gevonden. De voorbeschouwingen (NVC en Limburgsch Dagblad 4-9) noemen het de 2e ronde; de Limburger Koerier van 15-9 zet de uitslag bij de 3e ronde, en de volgende ronde van VVV (RFC Roermond, 12-6-1938) heette de 4e ronde."
   },
   {
    "seizoen": "1937-1938",
@@ -26766,7 +26766,7 @@
     "Gijs Nass",
     "Johan Niessen"
    ],
-   "note": "Om het wisselschild van de Limburgse Voetbalbond, aan De Kraal. Roermond speelde volgens de Nieuwe Venlosche Courant ruw; Huyzer werd van het veld gestuurd. Ruststand 1-2 (maker van de VVV-treffer voor rust niet genoemd); na rust maakte Jans gelijk uit een voorzet van Holthuijsen en zette Nass een voorzet van Bouten om in 3-2.",
+   "note": "Om het wisselschild van de Limburgsche Voetbalbond (LVB), aan De Kraal. Roermond speelde volgens de Nieuwe Venlosche Courant ruw; Huyzer werd van het veld gestuurd. Ruststand 1-2 (maker van de VVV-treffer voor rust niet genoemd); na rust maakte Jans gelijk uit een voorzet van Holthuijsen en zette Nass een voorzet van Bouten om in 3-2.",
    "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd.",
    "soort": "toernooi",
    "toernooi": "LVB-wisselschild"
@@ -26888,7 +26888,7 @@
     "Holthuysen",
     "Johan Niessen"
    ],
-   "note": "Finale om het schild van de Limburgse Voetbalbond aan De Kraal; VVV won het schild. VVV in de bekende opstelling, Willem I (Maastricht) met een invaller. Bouten was de beste aanvaller; Nass maakte de 3-0 en Holthuysen de 4-1. De overige makers staan niet in het verslag.",
+   "note": "Finale om het schild van de Limburgsche Voetbalbond (LVB) aan De Kraal; VVV won het schild. VVV in de bekende opstelling, Willem I (Maastricht) met een invaller. Bouten was de beste aanvaller; Nass maakte de 3-0 en Holthuysen de 4-1. De overige makers staan niet in het verslag.",
    "spelers_notitie": "Alleen de VVV-spelers die het krantenverslag met zekerheid noemt; opstelling mogelijk onvolledig. In dit seizoen spelen drie Hegers (Jan Heger, de jonge Sef/Jos Heger en de oudere linkshalf S./\"Mondje\" Heger); een Heger zonder duidelijke voornaam staat alleen in genoemd.",
    "soort": "toernooi",
    "toernooi": "LVB-wisselschild",
@@ -27023,7 +27023,7 @@
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Om het wisselschild van de Limburgse Voetbalbond, dat VVV in juni 1938 had gewonnen. Alleen de uitslag is bekend (NVC 12-9); ronde, opstelling en verslag niet gevonden."
+   "note": "Om het wisselschild van de Limburgsche Voetbalbond (LVB), dat VVV in juni 1938 had gewonnen. Alleen de uitslag is bekend (NVC 12-9); ronde, opstelling en verslag niet gevonden."
   },
   {
    "seizoen": "1938-1939",
@@ -57410,7 +57410,7 @@
    }
   },
   "1909-1910": {
-   "competitie": "1e klasse Limburgsche Voetbalbond",
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "rows": [
     [
      "1",
