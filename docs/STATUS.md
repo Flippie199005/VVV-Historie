@@ -1852,15 +1852,28 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
     `build_data.py`, `build_stats.py`, `build_week.py`, `build_beelden.py` en `scripts/check.py` (0 fouten): gewijzigd
     duel 1912-03-31 en nieuw duel 1935 kwamen goed in `data.json`; `uitsnede` + `draai` geven `web/b0116-r90-u….jpg`.
 
+- **19-12-2026 – ronde 1 (inventaris, geen wijziging aan het scherm):**
+  - De wachtrij `pipeline/beheer/wijzigingen.json` is leeg: alle 17 items zijn verwerkt.
+  - C zet bronnen "Dave (beheerder)" nu zonder naam als "beheerder" in `data.json` (`beheer_laag.py`/`verwerk_wachtrij.py`,
+    commit c4e4bd0); het wachtrijformaat is niet veranderd. Nagekeken: het beheerscherm stelt "Dave (beheerder)" nergens
+    voor als bron en vult het niet in. De naam uit de instellingen (`CFG.naam`) komt alleen in `door` (wachtrij-item,
+    logboek van de catalogus) en in het commitbericht; `door` is nodig voor het gezag (`pipeline/gezag.py`). Geen actie voor F.
+
 **Openstaand**
 - Het starten van `beheer-bouwen.yml` vanuit het scherm is alleen tegen een nagebootste API getest; de workflow start
   volgens C ook vanzelf bij elke push van `wijzigingen.json`. Bij de eerste echte opslag nakijken.
-- Dave: twee eerdere invoeren zonder bron (1982-05-20 FC Volendam, 1972-01-09 MVV Maastricht). Openen in Wedstrijden,
-  bron invullen, in de wachtrij zetten.
+- Het scherm kan functies van clubmensen (`staff[].rollen`, soort Z/B/S met seizoenen) en `een_bron_velden` niet invoeren;
+  bij een nieuwe persoon kies je alleen één rol. Pas na besluit van Dave en afstemming met C over een itemsoort in de wachtrij.
+
+**Wacht op Dave**
+- Twee eerdere invoeren zonder bron (1982-05-20 FC Volendam, 1972-01-09 MVV Maastricht): openen in Wedstrijden, bron
+  invullen, in de wachtrij zetten.
+- Moeten `rollen` en `een_bron_velden` via het beheerscherm ingevoerd worden? Dat kan pas na afstemming met C (wachtrijformaat).
 
 **Klaar voor andere chat**
 
-- **E:** 91 beelden staan nog in `site/foto/` (niet op R2) en zijn daardoor niet te draaien of uit te snijden.
+- **E:** 104 beelden staan nog in `site/foto/` (niet op R2) en zijn daardoor niet te draaien of uit te snijden; ze wachten op
+  de R2-workflow van Dave.
 
 ## Gemeld aan het ontwerp (ChatGPT, buiten de chats A–F)
 - `site/index.html` bevat nog 4 links naar historie.vvv-venlo.nl (melding van `scripts/check.py`), onder andere:
