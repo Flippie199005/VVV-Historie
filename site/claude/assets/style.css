@@ -612,3 +612,17 @@ tr.k-bw td:first-child{box-shadow:inset 5px 0 0 #1f4fa3}
 .vbron-l .sep{color:#999}
 .vbron-l li.vb-hl{background:#fff3b0}
 .vnoot button{border:0;background:none;padding:0 .1rem;font-size:.8em;color:#444;cursor:pointer;text-decoration:underline;vertical-align:super;line-height:0}
+
+/* groepsfoto: personen per rij */
+.oprij{margin:6px 0 10px}
+.oprij dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;margin:4px 0 0;font-size:14px}
+.oprij dt{font-weight:600}
+.oprij dd{margin:0}
+@media (max-width:520px){.oprij dl{grid-template-columns:1fr}.oprij dd{margin-bottom:6px}}
+/* clubpagina: logo's door de jaren heen */
+.logohist{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}
+.logohist figure{margin:0;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:8px;text-align:center}
+.logohist figure.nu{border-color:var(--geel,#fdd000);border-width:2px}
+.logohist img{width:100%;height:90px;object-fit:contain;display:block}
+.logohist figcaption{font-size:13px;margin-top:8px;line-height:1.3}
+@media (max-width:520px){.logohist{grid-template-columns:repeat(2,1fr)}}

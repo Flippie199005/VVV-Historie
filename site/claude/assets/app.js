@@ -303,7 +303,7 @@ function standTable(sn){const t=(D.tables||{})[sn];if(!t)return '';const cur=sn=
 function standBlock(t,title,noot,sn){return `<section class="sec"><h2>${title}</h2><div class="scroll"><table class="stand">${STANDKOP}<tbody>${standRows(t.rows,sn)}</tbody></table></div>${noot!=null?noot:puntenNoot(t.rows)}${t.src?`<p class="small muted">Stand: ${esc(t.src)}</p>`:''}${t.notitie?`<p class="small muted">${esc(t.notitie)}</p>`:''}</section>`}
 /* hoofdfoto van een seizoen: eerste teamfoto (hoofdbeeld eerst), anders het eerste beeld dat geen audio/video is */
 const HTF={};function hoofdTeamfoto(sn){if(!(sn in HTF)){const tf=beeldenVan('seizoen',sn);HTF[sn]=tf.find(b=>b.soort==='teamfoto')||tf.find(b=>!isMedia(b))||null}return HTF[sn]}
-function teamFoto(sn){const main=hoofdTeamfoto(sn);if(!main)return '';return `<section class="sec">${fig(main,'teamfoto')}</section>`}
+function teamFoto(sn){const main=hoofdTeamfoto(sn);if(!main)return '';return `<section class="sec">${fig(main,'teamfoto')}${rijenHtml(main)}</section>`}
 const persoonOpNaam=n=>{if(!n)return null;if(PERS[slug(n)])return slug(n);const t=Object.values(PERS).filter(x=>x.n===n);return t.length===1?t[0].id:null};
 /* ---------- seizoen in delen (seizoen_delen: alleen 1954-1955) ---------- */
 const delenVan=sn=>{const d=(D.seizoen_delen||{})[sn];return d&&d.length?d:null};
@@ -726,11 +726,19 @@ function clubBlok(name,b,am){if(!b)return '';const th=b.thuis,ui=b.uit;
 /* beelden bij een tegenstander: gekoppeld aan de club zelf of aan een wedstrijd tegen die club (geen logo's), nieuwste eerst */
 function clubBeelden(name){const seen=new Set(),L=[];const add=b=>{if(b&&!seen.has(b.id)&&b.soort!=='logo'){seen.add(b.id);L.push(b)}};
   beeldenVan('club',name).forEach(add);for(const m of [...M].reverse())if(m.o===name)beeldenVan('wedstrijd',m.wid).forEach(add);return L}
+/* logo's door de jaren: clublogos.json → [club].periodes ({bestand,van?,tot?}; zonder van = vanaf het begin) en standaard (huidig) */
+function clubLogoKey(n){const ck=vvvKey(n);const base=ck.replace(/^Jong /,'').replace(/ 2$/,'');return [ck,LALIAS[ck],base,LALIAS[base]].filter(Boolean).find(k=>CLOGO[k])}
+function clubLogos(name){const k=clubLogoKey(name);const c=k&&CLOGO[k];if(!c||!(c.periodes||[]).length)return '';
+  const P=c.periodes.slice().sort((a,b)=>(a.van||'').localeCompare(b.van||''));
+  const per=x=>x.van&&x.tot?`${esc(x.van)} t/m ${esc(x.tot)}`:x.van?`vanaf ${esc(x.van)}`:x.tot?`tot en met ${esc(x.tot)}`:'periode onbekend';
+  const tegel=(f,t,nu)=>`<figure class="${nu?'nu':''}"><img loading="lazy" src="${esc(bsrc(f))}" alt="Logo ${esc(name)}, ${t.replace(/<[^>]+>/g,'')}"><figcaption>${t}</figcaption></figure>`;
+  const L=[...P.map(x=>tegel(x.bestand,per(x),!x.tot&&!c.standaard)),...(c.standaard&&!P.some(x=>x.bestand===c.standaard)?[tegel(c.standaard,'huidig logo',true)]:[])];
+  return `<section class="sec"><h2>Logo's door de jaren heen</h2><div class="logohist">${L.join('')}</div><p class="small muted">Periodes in seizoenen. Bij een wedstrijd staat het logo van dat seizoen.</p></section>`}
 function pClub(name){
   const tg=TEG(name);const all=M.filter(m=>m.o===name);if(!all.length&&!tg)return notFound();
   const [l,s,nt]=cmeta(name);
   return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/tegenstanders">Tegenstanders</a></p><h1 tabindex="-1" class="clubh">${badge(name,'lg')}<span>VVV tegen ${esc(name)}</span></h1>${l?`<p class="sub">${esc(l)} · ${s==='b'?'bestaat nog':s==='o'?'bestaat niet meer onder deze naam':'status onbekend'}${nt?' · '+esc(nt):''}</p>`:''}${tg&&tg.betaald?`<div class="kpis">${kpi(tg.betaald.wedstrijden,'officiële duels')}${kpi(blk(tg.betaald),'W-G-V')}${kpi(dsl(tg.betaald),'doelsaldo')}</div>`:!tg?'<p class="sub">Nog geen officiële wedstrijd tegen deze club; alleen oefenduels.</p>':''}</div></section>
-  <div class="wrap">${tg?clubBlok(name,tg.betaald,false)+clubBlok(name,tg.amateur,true):''}<section class="sec"><h2>Alle duels</h2>${matchFilter('cf',all,{key:'c'+name,newest:1,lim:1000})}</section>${(()=>{const L=clubBeelden(name);return gallery(L,L.some(isMedia)?`Beeld en geluid van duels tegen ${esc(name)}`:`Beelden van duels tegen ${esc(name)}`)})()}</div>`;
+  <div class="wrap">${clubLogos(name)}${tg?clubBlok(name,tg.betaald,false)+clubBlok(name,tg.amateur,true):''}<section class="sec"><h2>Alle duels</h2>${matchFilter('cf',all,{key:'c'+name,newest:1,lim:1000})}</section>${(()=>{const L=clubBeelden(name);return gallery(L,L.some(isMedia)?`Beeld en geluid van duels tegen ${esc(name)}`:`Beelden van duels tegen ${esc(name)}`)})()}</div>`;
 }
 
 /* ---------- RECORDS (stats.json → ranglijsten, records, doelpunten) ---------- */
@@ -808,7 +816,18 @@ function pBeeldbank(){
     search:{label:'Zoek in bijschrift, bron of tag',ph:'bijv. beker of Cruijff'},
     render:(rows,lim,id)=>rows.length?`<p class="summary" role="status">${rows.length} beeld${rows.length>1?'en':''}</p><div class="gal bank">${rows.slice(0,lim).map(b=>fig({...b,cap:b.bijschrift||''},'mini')).join('')}</div>${rows.length>lim?`<p><button type="button" class="btn" data-more="${id}">Toon alle ${rows.length} beelden</button></p>`:''}`:'<p class="empty">Geen beelden met deze keuze.</p>'})}</section>`;
 }
-function koppelLinks(b){return (b.koppelingen||[]).map(k=>k.type==='persoon'&&PERS[k.id]?`<a href="${U.person(k.id)}">${esc(PERS[k.id].n)}</a>${k.positie?` <span class="muted">(${esc(k.positie)})</span>`:''}`:k.type==='wedstrijd'&&MID[k.id]?mlink(MID[k.id],MID[k.id].n+' '+(MID[k.id].gf==null?'':sc(MID[k.id]))):k.type==='seizoen'?`<a href="${U.season(k.id)}">seizoen ${esc(k.id)}</a>`:k.type==='club'?clink(k.id):'').filter(Boolean)}
+/* groepsfoto: personen per rij uit koppelingen[].positie ("<rij>, <n>e van links" of alleen "<n>e van links"; DATAMODEL, Beelden).
+   Rijen van achter naar voor; binnen een rij van links naar rechts. Vrije posities ("links") blijven bij de gewone koppelingen. */
+const POSRE=/^(?:(.*?),\s*)?(\d+)e van links$/i;
+const rijRang=l=>{l=l.toLowerCase();let m=l.match(/(\d+)e rij van achteren/);if(m)return 10+ +m[1];m=l.match(/(\d+)e rij van voren/);if(m)return 90-m[1];
+  if(/voorste|liggend/.test(l))return 85;if(/voor/.test(l))return 80;if(/gehurkt|geknield|knielend/.test(l))return 70;if(/zittend/.test(l))return 60;if(/midden/.test(l))return 50;if(/achter|staand/.test(l))return 10;return 55};
+function fotoRijen(b){const R=new Map();for(const k of b.koppelingen||[]){if(k.type!=='persoon'||!PERS[k.id]||!k.positie)continue;const m=String(k.positie).trim().match(POSRE);if(!m)continue;
+    const l=(m[1]||'').trim();if(!R.has(l))R.set(l,[]);R.get(l).push({id:k.id,n:+m[2]})}
+  return [...R].map(([l,p],i)=>({l,i,p:p.sort((a,b)=>a.n-b.n)})).sort((a,b)=>rijRang(a.l)-rijRang(b.l)||a.i-b.i)}
+const inRij=(b,k)=>k.type==='persoon'&&PERS[k.id]&&k.positie&&POSRE.test(String(k.positie).trim());
+function rijenHtml(b){const R=fotoRijen(b);if(!R.length)return '';
+  return `<div class="oprij"><p class="small"><b>Op de foto</b> <span class="muted">(van links naar rechts; alleen wie in de beeldbank is gekoppeld)</span></p><dl>${R.map(r=>`<dt>${r.l?esc(r.l[0].toUpperCase()+r.l.slice(1)):'Van links naar rechts'}</dt><dd>${r.p.map(x=>`<a href="${U.person(x.id)}">${esc(PERS[x.id].n)}</a>`).join(', ')}</dd>`).join('')}</dl></div>`}
+function koppelLinks(b){return (b.koppelingen||[]).filter(k=>!inRij(b,k)).map(k=>k.type==='persoon'&&PERS[k.id]?`<a href="${U.person(k.id)}">${esc(PERS[k.id].n)}</a>${k.positie?` <span class="muted">(${esc(k.positie)})</span>`:''}`:k.type==='wedstrijd'&&MID[k.id]?mlink(MID[k.id],MID[k.id].n+' '+(MID[k.id].gf==null?'':sc(MID[k.id]))):k.type==='seizoen'?`<a href="${U.season(k.id)}">seizoen ${esc(k.id)}</a>`:k.type==='club'?clink(k.id):'').filter(Boolean)}
 /* bladeren in de vergroting: lijst = de beelden van dezelfde galerij (of van de hele pagina) in schermvolgorde */
 let VLIST=[],VIDX=-1;
 function viewerLijst(el){const box=el.closest('.gal')||$('#main');
@@ -817,7 +836,7 @@ function viewerStap(d){if(VLIST.length<2)return;VIDX=(VIDX+d+VLIST.length)%VLIST
 function openViewer(id,blader){const b=BMAP[id];if(!b)return;const dlg=$('#viewer');const links=koppelLinks(b);
   if(!blader){VIDX=VLIST.indexOf(id);if(VIDX<0){VLIST=[id];VIDX=0}}
   const nav=VLIST.length>1?`<button type="button" class="vnav prev" id="viewerprev" aria-label="Vorige">‹</button><button type="button" class="vnav next" id="viewernext" aria-label="Volgende">›</button><p class="vteller" aria-live="polite">${VIDX+1} / ${VLIST.length}</p>`:'';
-  $('#viewerbody').innerHTML=`${isMedia(b)?videoPlayer(b):`<img src="${esc(bsrc(b.bestand))}" alt="${esc(b.bijschrift||b.soort)}">`}<p>${esc(b.bijschrift||'')}</p><p class="small">${b.datum?datumTxt(b.datum)+' · ':''}${esc(b.soort)} · ${bron(b)}</p>${links.length?`<p class="small">Gekoppeld aan: ${links.join(', ')}</p>`:''}${(b.tags||[]).length?`<p class="small">Tags: ${b.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join(' ')}</p>`:''}`;
+  $('#viewerbody').innerHTML=`${isMedia(b)?videoPlayer(b):`<img src="${esc(bsrc(b.bestand))}" alt="${esc(b.bijschrift||b.soort)}">`}<p>${esc(b.bijschrift||'')}</p><p class="small">${b.datum?datumTxt(b.datum)+' · ':''}${esc(b.soort)} · ${bron(b)}</p>${rijenHtml(b)}${links.length?`<p class="small">${fotoRijen(b).length?'Verder gekoppeld aan':'Gekoppeld aan'}: ${links.join(', ')}</p>`:''}${(b.tags||[]).length?`<p class="small">Tags: ${b.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join(' ')}</p>`:''}`;
   $('#viewerbody').insertAdjacentHTML('afterbegin',nav);
   if(!dlg.open){if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}}
 
