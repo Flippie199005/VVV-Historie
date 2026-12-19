@@ -1537,14 +1537,24 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   (niet het label `dag`, wens Dave); lege lijst: "Gisteren, vandaag en morgen is niemand jarig". Zonder `jarigen_nu` valt
   de site terug op `jarigen` (Jarig deze week).
 
+- Ronde 1 (19-12-2026):
+  - **Personen per rij bij teamfoto's** uit `koppelingen[].positie`: rijen van achter naar voor, binnen een rij van links
+    naar rechts, met een link per persoon; in de vergroting en onder de teamfoto van het seizoen. Vrije posities ("links")
+    blijven bij de gewone koppelingen.
+  - **Oude logo's op de clubpagina** (wens Dave 11-12-2026): "Logo's door de jaren heen" uit `clublogos.json` → `periodes`
+    (met periode in seizoenen) plus `standaard` als huidig logo; alleen bij clubs met periodes.
+  - **Notitie bij de stand** (`tables[s].notitie`) onder de eindstand; een lange bronregel (krantentekst) breekt netjes af.
+  - **Link bij de bron van de stand** (`tables[s].link`): de bronregel wordt een link als het veld er is (alleen http(s),
+    nooit historie.vvv-venlo.nl). Na de herbouw (e47223a) gecontroleerd bij 1906-1907.
+  - Controlepunten van A: het afgebroken duel VVV – SC Enschede 18-11-1956 (type X) stond al als "Niet meegeteld" met de
+    notitie; de uitslagregel zei nog "VVV verliest" en zegt nu "telt niet mee". De nacompetitie 1986-87 en 1987-88: de tab
+    heet "Nacompetitie", de kop op de pagina is de volledige naam ("Nacompetitie UEFA Cup 1987"); dat volstaat.
+
 **Openstaand**
-- —
+- Wacht op Dave: `een_bron_velden` ("één bron" tonen bij het gegeven, of naar de beheerlaag) en `pen` bij een
+  gelijke serie (VVV – SVV 3-5-1983); mag dat, dan moet site/claude een gelijke serie apart tonen.
 
 **Klaar voor andere chat**
-- **A – trainer Zilveren Bal 1954:** volgens Dave (10-12-2026) was de trainer bij de Zilveren Bal
-  dezelfde als in het KNVB-najaar 1954: Arend Koolen. Graag `tr: "Arend Koolen"` bij de vier duels van
-  de Zilveren Bal (15, 22 (2x) en 29 augustus 1954). De palmares van `site/claude/` toont hem nu al via
-  het deel KNVB-najaar; met het veld erbij staat hij ook bij de wedstrijden.
 - **A/B – functies van clubmensen (wens Dave 16-12-2026, schema klaar):** `staff[].rollen` = lijst `{rol, f, s}` (functie als vrije tekst in
   vaste schrijfwijze, soort Z/B/S, seizoenen in die functie) en soort `f: "S"` (ondersteunende staf) bestaan nu: `club.txt` heeft de functie
   "Ondersteunende staf" en een optionele 15e kolom `rollen` (`secretaris|B|1974-1975,1975-1976 ;; voorzitter|Z|1976-1977`); DATAMODEL, *Clubmens*.
