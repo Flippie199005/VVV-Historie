@@ -491,7 +491,7 @@ if os.path.exists('knvb_najaar1954.json'):
         # Zilveren Bal 1954: VVV was nog amateur (vóór de fusie van 26-11-1954) -> tp A (besluit 10-12-2026)
         _rec = {'d': _w['d'], 's': '1954-1955', 'c': 'V', 'tp': 'A', 'h': _w['h'], 'o': _w['o'],
                 'n': f"VVV - {_w['o']}" if _w['h'] else f"{_w['o']} - VVV", 'gf': _w['gf'], 'ga': _w['ga'],
-                'a': _w.get('a'), 'tr': '', 'src': {'m': 'zilveren_bal_1954'}, 'note': _w.get('note', ''), 'lu': [[pid(_n), 1] + ([sum(1 for _g in _w['goals'] if _g[1] == 1 and _g[2] == _n)] if any(_g[1] == 1 and _g[2] == _n for _g in _w['goals']) else []) for _n in _w.get('lu', [])], 'ev': _ev or None,
+                'a': _w.get('a'), 'tr': _w.get('tr', ''), 'src': {'m': 'zilveren_bal_1954'}, 'note': _w.get('note', ''), 'lu': [[pid(_n), 1] + ([sum(1 for _g in _w['goals'] if _g[1] == 1 and _g[2] == _n)] if any(_g[1] == 1 and _g[2] == _n for _g in _w['goals']) else []) for _n in _w.get('lu', [])], 'ev': _ev or None,
                 'rd': _w['rd'], 'competitie': _ZB['competitie'], 'bronnen': _ZB['bronnen'][:1] if _w.get('een_bron') else _ZB['bronnen']}
         _rec['soort'] = _ZB.get('soort', 'toernooi'); _rec['toernooi'] = 'Zilveren Bal'
         for _k in ('ht', 'rf', 'stadion', 'prijs', 'pen', 'duur', 'verlenging'):   # duur/verlenging: speelduur (besluit 10-12-2026)
@@ -1271,7 +1271,7 @@ if os.path.exists(_AM):
     for _w in _AMJ['wedstrijden']:
         if _w.get('status') not in ('één bron', 'bevestigd'): continue
         if not _w.get('d'): continue
-        _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'rd', 'plaats', 'stadion', 'competitie', 'soort', 'toernooi', 'prijs', 'duur', 'verlenging') if _w.get(k) not in (None, '')}   # soort/toernooi/prijs: toernooien (besluit 10-12-2026)
+        _r = {k: _w[k] for k in ('d', 'h', 'o', 'gf', 'ga', 'ht', 'rf', 'rd', 'a', 'plaats', 'stadion', 'competitie', 'soort', 'toernooi', 'prijs', 'duur', 'verlenging') if _w.get(k) not in (None, '')}   # soort/toernooi/prijs: toernooien (besluit 10-12-2026)
         _r['o'] = clubnaam(_r['o'], _w.get('seizoen'))
         _trn = _AMJ.get('trainers', {}).get(_w.get('seizoen', ''))
         if _w.get('seizoen') == '1947-1948' and _w.get('d', '') >= '1948-01-01': _trn = 'Toon van Beek'   # vermoedelijk opvolger van Davis
@@ -1320,11 +1320,14 @@ if os.path.exists(_AM):
         _d['types'].setdefault('O', 'Type onbekend')
         _d['matches'] = sorted(_am, key=lambda m: m['d']) + _d['matches']
         print('amateurduels:', len(_am))
-    # eindstanden amateurtijd (voetbalarchieven.nl, via scripts/merge_voetbalarchieven.py)
+    # eindstanden amateurtijd (meestal voetbalarchieven.nl, via scripts/merge_voetbalarchieven.py; anders de krant uit bron.naam)
     for _s, _st in _AMJ.get('standen', {}).items():
         if _s in _d['tables']: continue
-        _d['tables'][_s] = {'src': 'voetbalarchieven.nl', 'competitie': _st['competitie'], 'amateur': True,
+        _bn = (_st.get('bron') or {}).get('naam', '')
+        _d['tables'][_s] = {'src': _bn if _bn and not _bn.startswith('voetbalarchieven.nl') else 'voetbalarchieven.nl',
+                            'competitie': _st['competitie'], 'amateur': True,
                             'rows': [[_r[0], _r[1] if _r[9] else clubnaam(_r[1], _s)] + _r[2:] for _r in _st['rows']]}
+        if _st.get('notitie'): _d['tables'][_s]['notitie'] = _st['notitie']
 # ---------- eigen doelpunten van VVV-spelers ----------
 # Staat een doelpunt van de tegenstander op naam van een VVV-speler uit de opstelling, en heeft die speler in
 # de opstelling een doelpunt dat de uitslag te hoog maakt, dan is het een eigen doelpunt: niet meetellen bij
