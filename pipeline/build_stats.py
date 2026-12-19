@@ -134,6 +134,18 @@ def bond_amateur(comp):
     return 'NVB'
 
 
+# De NVB kreeg in 1929 het predicaat Koninklijk en heet sindsdien KNVB. De repo heeft geen bron voor de precieze datum binnen 1929;
+# daarom is 1929-30 het eerste KNVB-seizoen (vraag aan Dave in docs/STATUS.md, chat C). De namen van voetbalarchieven.nl
+# ("KNVB-beker 1912-1913") gebruiken de huidige naam en zijn dus geen bron voor de grens.
+EERSTE_KNVB_SEIZOEN = '1929-1930'
+
+
+def bond_seizoen(sz, comp):
+    """Bond voor het seizoensoverzicht van een amateurseizoen: 'LVB', 'NBVB', 'NVB' (tot en met 1928-29) of 'KNVB' (vanaf 1929-30)."""
+    b = bond_amateur(comp)
+    return 'KNVB' if b == 'NVB' and sz >= EERSTE_KNVB_SEIZOEN else b
+
+
 def leeg_resultaat():
     return {'wedstrijden': 0, 'W': 0, 'G': 0, 'V': 0, 'W_ns': 0, 'V_ns': 0, 'voor': 0, 'tegen': 0}
 
@@ -814,6 +826,8 @@ def main():
         if t:
             r9 = next((r for r in t['rows'] if r[9]), None)
             if r9: rec['plek'] = {'plaats': r9[0], 'van': sum(1 for r in t['rows'] if r[0])}
+            # bond van de amateurstand (1954-55 niet: daar staat de bond per deel in seizoen_delen)
+            if sz < '1954-1955': rec['bond'] = bond_seizoen(sz, t.get('competitie'))
         # selectie: officiële lijst (squads) aangevuld met wie speelde (zelfde regel als voorheen in de frontend)
         agg = {}
         for i, m in offi:
