@@ -1583,6 +1583,10 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
     `extra_competitie[s].vvv[].w`) staan als "Strafschoppen na afloop: x-y (extra doelpunten, geen invloed op de uitslag)"
     naast de gewone uitslag, op de wedstrijdpagina en in verwijzingen uit `stats.json` (zoals de eerste wedstrijd); geen
     "n.s." in de lijsten. Gewone series ongewijzigd.
+  - Voorzitters per seizoen (19-12-2026) uit `stats.json` → `voorzitters[seizoen]` (`{id, naam, rol}`) in plaats van een eigen
+    afleiding uit `staff[].f`/`s`; de rol staat erbij als die niet "voorzitter" is (bijv. 2026-2027: Nico van Knippenberg,
+    voorzitter raad van commissarissen). De bestuurslijst en de functies op de persoonspagina lezen `f` en `rollen` per
+    persoon en tellen niets per seizoen; die blijven zo.
 
 **Openstaand**
 - Wacht op Dave: `een_bron_velden` ("één bron" tonen bij het gegeven, of naar de beheerlaag).
