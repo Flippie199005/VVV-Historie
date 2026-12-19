@@ -358,7 +358,7 @@ function prijzenTrainers(sn,ploeg){
 function pSeizoen(sn,tab){
   if(!allSeasons().includes(sn))return notFound();
   const z=SZN(sn)||{};const b=z.betaald,a=z.amateur;const p=z.plek;const coaches=z.trainers||trainersOf(M.filter(m=>m.s===sn&&(m.cnt||m.am)));
-  const zv=ST.filter(x=>x.f==='Z'&&x.s.includes(sn));
+  const zv=(SS().voorzitters||{})[sn]||[]; /* stats.json → voorzitters[seizoen] = [{id,naam,rol}] */
   const NC=(D.nacompetitie||{})[sn];if(tab==='nacompetitie'&&!NC)tab='';const XC=(D.extra_competitie||{})[sn];if(tab==='extra'&&!XC)tab='';const PT=(D.periodetitels||{})[sn]||[];
   const k=[];
   if(b){k.push(kpi(b.wedstrijden,'officiële duels'),kpi(blk(b),`W-G-V${b.competitie?' · competitie '+blk(b.competitie):''}`),kpi(dsl(b),'doelsaldo'))}
@@ -367,7 +367,7 @@ function pSeizoen(sn,tab){
   if(a)k.push(kpi(a.wedstrijden,`amateurduel${a.wedstrijden>1?'s':''} (${blk(a)}, ${dsl(a)})${b?' · tellen apart':''}`));
   if(z.thuispubliek&&z.thuispubliek.gemiddeld)k.push(kpi(nf(z.thuispubliek.gemiddeld),'gemiddeld thuispubliek (competitie)'));
   const cn=(D.clubnamen||[]).find(c=>(c.seizoenen||[]).includes(sn));
-  const sub=`${cn?'Clubnaam: '+esc(cn.naam)+' · ':''}${isAmS(sn)?'Amateurtijd · ':''}${esc(lvS(sn))}${coaches.length?' · Trainer'+(coaches.length>1?'s':'')+': '+coaches.map(tlink).join(', '):''}${zv.length?' · Voorzitter: '+zv.map(slink).join(', '):''}${z.oefenduels?` · ${z.oefenduels} oefenduel${z.oefenduels>1?'s (tellen':' (telt'} niet mee)`:''}`;
+  const sub=`${cn?'Clubnaam: '+esc(cn.naam)+' · ':''}${isAmS(sn)?'Amateurtijd · ':''}${esc(lvS(sn))}${coaches.length?' · Trainer'+(coaches.length>1?'s':'')+': '+coaches.map(tlink).join(', '):''}${zv.length?' · '+(zv.length>1?'Voorzitters':'Voorzitter')+': '+zv.map(x=>idlink(x.id,x.naam)+(x.rol&&x.rol!=='voorzitter'?` <span class="muted">(${esc(x.rol)})</span>`:'')).join(', '):''}${z.oefenduels?` · ${z.oefenduels} oefenduel${z.oefenduels>1?'s (tellen':' (telt'} niet mee)`:''}`;
   let body='';
   if(tab==='selectie')body=selectieBody(sn);
   else if(tab==='nacompetitie')body=nacompBody(sn,NC);
