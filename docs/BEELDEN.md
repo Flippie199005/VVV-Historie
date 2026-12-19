@@ -105,16 +105,42 @@ onderwerp) en `hoofd[type][id]` (het hoofdbeeld).
 
 **Personen op teamfoto's.** Elke persoon op de foto krijgt een eigen koppeling, met `positie`:
 
-Let op de leesrichting: sommige onderschriften benoemen **van rechts naar links** ("v.r.n.l.", bijv. de VI-poster 1980-81). Neem die richting over in het bijschrift; `koppel_teamfoto.py` rekent de positie dan om naar "van links". Een positie is altijd geteld van links.
-`"<rij>, <n>e van links"`; rij is `staand`, `zittend`, `gehurkt` of `liggend` (bij één rij alleen
-`"<n>e van links"`). Bij wedstrijdfoto's mag `positie` vrij zijn (`"links"`, `"op de grond"`). Een persoon die
-niet met naam in de bron staat, wordt niet gekoppeld; wie op de foto staat zonder ID in `data.json`
-(bijv. een bestuurslid), komt alleen in het bijschrift. Een afwijkend bijschrift per persoon (bijv. een
-uitsnede) gaat in de koppeling zelf (`bijschrift`, `thumb`).
+`"<rij>, <n>e van links"`, bij één rij alleen `"<n>e van links"`. Bij wedstrijdfoto's en losse portretten mag
+`positie` vrije tekst zijn (`"links"`, `"op de grond"`, `"op de schouders, met de beker"`); die eindigt niet op
+`e van links` en valt buiten de vaste vorm. Een persoon die niet met naam in de bron staat, wordt niet gekoppeld; wie
+op de foto staat zonder ID in `data.json` (bijv. een bestuurslid), komt alleen in het bijschrift. Een afwijkend
+bijschrift per persoon (bijv. een uitsnede) gaat in de koppeling zelf (`bijschrift`, `thumb`).
 
-Rijen heten `staand`, `zittend`, `gehurkt`, `liggend`, of bij drie rijen `achter`, `midden`, `voor`. De telling
-"<n>e van links" telt iedereen die het bijschrift in die rij noemt, ook wie niet gekoppeld is (een verzorger, een
-onbekende). Zo blijft de plek kloppen met de foto.
+Let op de leesrichting: sommige onderschriften benoemen **van rechts naar links** ("v.r.n.l.", bijv. de VI-poster
+1980-81). Neem die richting over in het bijschrift; `koppel_teamfoto.py` rekent de positie dan om naar "van links".
+Een positie is altijd geteld van links, nooit `van rechts`.
+
+**Vaste rijnamen (19-12-2026).** `<rij>` volgt het woord dat het bijschrift voor die rij gebruikt, altijd in kleine
+letters en uit deze lijst:
+
+| Soort | Rijnaam | Wanneer |
+|---|---|---|
+| houding | `staand`, `zittend`, `gehurkt`, `geknield`, `liggend` | het bijschrift noemt de houding ("Staand v.l.n.r.", "Gehurkt", "Knielend") |
+| plek | `achter`, `midden`, `voor` | het bijschrift noemt de plek ("Achter", "Midden", "Voor") |
+| plek, meer dan drie rijen | `<n>e rij van achteren`, `voorste rij` | het bijschrift telt de rijen |
+| houding en plek | `<houding>, <plek>` (bijv. `zittend, voorste rij`) | het bijschrift noemt beide |
+
+Schrijfwijzen in het bijschrift worden zo omgezet: `Staande` → `staand`, `Boven` → `achter`, `Beneden`/`Onder` → `voor`,
+`Knielend` → `geknield`. Het bijschrift zelf blijft de tekst van de bron, ook in de spelling van namen (VI-poster
+1984-85: "Stans Valckx", "Guido Köpp"); de koppeling gaat naar de persoon en de weergave toont diens naam zoals op de site. Een houding en een plek worden niet
+tegen elkaar ingeruild: zegt de poster "Zittend" voor de voorste rij, dan blijft het `zittend` (dat kost anders
+informatie), en noemt hij "Voor" zonder houding, dan wordt het geen `gehurkt`. `build_beelden.py` weigert een positie
+`"…, <n>e van links"` met een rijnaam buiten deze lijst.
+
+Volgorde van achter naar voor (zo sorteert ook de weergave): `achter`/`staand` → `<n>e rij van achteren` → `midden` →
+`zittend` → `gehurkt`/`geknield` → `voor` → `voorste rij`/`liggend`. De volgorde van de koppelingen in het record doet
+er niet toe. Uitzondering in twijfel: b2122 (1977-78, tribune) heeft `achter`, `2e rij van achteren` en drie zittende
+rijen (`zittend, 1e rij van achteren`, `zittend, 2e rij van achteren`, `zittend, voorste rij`), zoals het bijschrift ze
+noemt; of de zittende rijen vóór de staande rijen liggen of ertussen zitten, is zonder de foto niet te zeggen en ligt
+bij Dave (STATUS).
+
+De telling "<n>e van links" telt iedereen die het bijschrift in die rij noemt, ook wie niet gekoppeld is (een
+verzorger, een onbekende). Zo blijft de plek kloppen met de foto.
 
 Invullen gaat op drie manieren:
 - **Bijschrift met rijen** ("Staand v.l.n.r.: …. Gehurkt: …"): `cd pipeline && python3 koppel_teamfoto.py <id>`

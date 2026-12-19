@@ -23,7 +23,11 @@ NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag',
 #         'afgewezen' = hoort niet in de beeldbank (geen VVV, of dubbel: `dubbel_van`); met `reden`. Blijft in de
 #         catalogus zodat de inbox hetzelfde bestand herkent en niet opnieuw opneemt; nooit gepubliceerd
 STATUSSEN = {'te_beschrijven', 'wacht_op_rechten', 'afgewezen'}
-PRIVENAAM = re.compile(r'\bDave\b', re.I)   # geen persoonlijke naam in bron of bijschrift (AFSPRAKEN, Bronvermelding)
+PRIVENAAM = re.compile(r'\bDave\b', re.I)
+# vaste rijnamen in koppelingen[].positie "<rij>, <n>e van links" (docs/BEELDEN.md, Personen op teamfoto's)
+HOUDING, PLEK = r'(?:staand|zittend|gehurkt|geknield|liggend)', r'(?:achter|midden|voor|\d+e rij van achteren|voorste rij)'
+RIJNAAM = re.compile(rf'{HOUDING}|{PLEK}|{HOUDING}, {PLEK}')
+POSITIE_RIJ = re.compile(r'^(?:(.+), )?\d+e van links$')   # geen persoonlijke naam in bron of bijschrift (AFSPRAKEN, Bronvermelding)
 
 SOORTEN = {'portret', 'teamfoto', 'wedstrijdfoto', 'poster', 'logo', 'krantenknipsel',
            'document', 'programmaboekje', 'stadion', 'video', 'audio', 'overig'}
@@ -116,6 +120,9 @@ def main():
                  (t == 'seizoen' and i in seizoenen) or (t == 'club' and i in clubs)
             if not ok:
                 errors.append(f'{bid}: koppeling {t}:{i} bestaat niet'); continue
+            m_ = POSITIE_RIJ.match(k.get('positie') or '')
+            if m_ and m_.group(1) and not RIJNAAM.fullmatch(m_.group(1)):
+                errors.append(f"{bid}: positie {k['positie']!r} heeft geen vaste rijnaam (zie docs/BEELDEN.md)")
             if st: continue                 # wacht op rechten: wel controleren, niet in de index
             index[t][i].append(bid)
             if k.get('rol') == 'clublogo':

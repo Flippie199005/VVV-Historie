@@ -8,7 +8,7 @@ spelers met een opstelling in dat seizoen, de selectielijst, en clubmensen met d
 Alleen een eenduidige match wordt gekoppeld; twijfelgevallen worden gemeld en niet gekoppeld.
 Zonder --schrijf wordt alleen getoond wat er zou gebeuren.
 
-Rijen: Staand/Staande, Achter/Boven, Midden, Zittend, Gehurkt/Knielend, Voor/Beneden/Onder, met of zonder
+Rijen: Staand/Staande, Achter/Boven, Midden, Zittend, Gehurkt, Geknield/Knielend, Voor/Beneden/Onder, met of zonder
 "v.l.n.r." (ook "vlnr.", "van links naar rechts", "vanaf links"). "v.r.n.l.", "van rechts naar links" en
 "vanaf rechts" tellen van rechts; de positie wordt omgerekend naar "van links". Een rij eindigt bij de volgende rij of bij een zin die geen naam meer is
 ("Rob Monnée ontbreekt.").
@@ -22,7 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, '..', 'site')
 CAT = os.path.join(HERE, 'beelden', 'catalogus.json')
 RIJEN = {'staande': 'staand', 'staand': 'staand', 'achter': 'achter', 'boven': 'achter', 'midden': 'midden',
-         'zittend': 'zittend', 'gehurkt': 'gehurkt', 'knielend': 'gehurkt', 'voor': 'voor', 'beneden': 'voor', 'onder': 'voor'}
+         'zittend': 'zittend', 'gehurkt': 'gehurkt', 'geknield': 'geknield', 'knielend': 'geknield', 'voor': 'voor', 'beneden': 'voor', 'onder': 'voor'}
 FUNCTIE = re.compile(r'\b(keeper|doelman|oefenmeester|trainer|hoofdtrainer|verzorger|masseur|manager|elftalleider|reserve-doelman|aanvoerder)\b', re.I)
 TUSSEN = {'van', 'de', 'der', 'den', 'dén', 'het', 'ter', 'te', 'la', 'le', 'du', 'v', 'd', 'vd'}
 
