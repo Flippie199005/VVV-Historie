@@ -311,7 +311,8 @@ def club_datum(h, regels):
     1. <meta property="article:published_time"> (of itemprop/name datePublished, name="date");
     2. JSON-LD "datePublished";
     3. <time datetime="..."> (het eerste);
-    4. tekst in de eerste 60 regels: "zaterdag 19 december 2026", "19 december 2026", "19 dec. 2026", "19-12-2026", "19/12/2026", "19.12.2026".
+    4. een element met "date" in de klasse (nu: <div class="title-date"><span>19 December 2026</span>, ná het menu, dus voorbij
+       de eerste regels), en anders tekst in de eerste 60 regels: "zaterdag 19 december 2026", "19 december 2026", "19 dec. 2026", "19-12-2026", "19/12/2026", "19.12.2026".
     None als niets te vinden is. (De oude opmaak had alleen vorm 4 met een weekdag; 19-12-2026 bleek die niet meer te werken.)"""
     for m in re.finditer(r'<meta\b[^>]*>', h, re.I):
         tag = m.group(0)
@@ -323,7 +324,13 @@ def club_datum(h, regels):
     if m and _iso_dag(m.group(1)): return _iso_dag(m.group(1))
     m = re.search(r'<time\b[^>]*\bdatetime\s*=\s*["\']([^"\']+)', h, re.I)
     if m and _iso_dag(m.group(1)): return _iso_dag(m.group(1))
-    for r in regels[:60]:
+    # een element met "date" in de klasse (clubsite 19-12-2026: <div class="title-date"><span>19 December 2026</span>), dan de tekst
+    blok = [re.sub(r'<[^>]+>', ' ', b) for b in re.findall(r'<(?:div|span|p|small|time)\b[^>]*class\s*=\s*["\'][^"\']*date[^"\']*["\'][^>]*>(.*?)</(?:div|span|p|small|time)>', h, re.I | re.S)]
+    return _tekst_datum([re.sub(r'\s+', ' ', b).strip() for b in blok] + regels[:60])
+
+
+def _tekst_datum(regels):
+    for r in regels:
         m = re.search(r'\b(\d{1,2})\s+([A-Za-z]{3,9})\.?\s+(\d{4})\b', r)
         if m:
             w_ = m.group(2).lower(); mnd = MAANDEN.get(w_) or _MND_KORT.get(w_) or (9 if w_ == 'sept' else None)

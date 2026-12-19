@@ -118,6 +118,9 @@ eis('datum: tekst zonder weekdag', w.club_datum('', ['19 december 2026']) == D19
 eis('datum: tekst met afkorting', w.club_datum('', ['za 19 dec. 2026']) == D19)
 eis('datum: tekst als 19-12-2026', w.club_datum('', ['Gepubliceerd op 19-12-2026']) == D19)
 eis('datum: oude vorm met weekdag', w.club_datum('', ['Zaterdag 19 December 2026']) == D19)
+MENU = ''.join(f'<li><a>menu {i}</a></li>' for i in range(80))
+eis('datum: clubsite 19-12-2026 (title-date na een lang menu)', w.club_datum(f'<ul>{MENU}</ul><article class="news-header"><div class="title-date"><span>19 December 2026</span></div></article><h1>Kop</h1>',
+    w.html_tekst(f'<ul>{MENU}</ul><div class="title-date"><span>19 December 2026</span></div><h1>Kop</h1>')) == D19)
 eis('datum: geen datum → None', w.club_datum('<h1>Kop</h1>', ['Geen datum hier', 'decent 2026']) is None)
 NIEUW = ('<html><head><meta property="article:published_time" content="2026-12-19T19:10:00+01:00"></head><body>'
          '<h1 class="article__title">VVV-Venlo verliest laatste thuiswedstrijd van 2026 tegen Jong FC Utrecht</h1>'
