@@ -8,6 +8,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Ronde 1 en 2 van 19-12-2026 (87aaeb2, b9067eb; herbouw door C in e47223a: check 0 FOUT, tests groen):**
+  - Naam van Dave uit de bronvermeldingen: periodetitels 1982-1983 (tweede bron nu nl.wikipedia – Eerste divisie 1982/83
+    (nacompetitie), die bevestigt dat VVV een van de vier periodekampioenen was), `wedstrijd_bronnen.json` (Helmond Sport
+    1-3-2024 "volgens de beelden", FC Volendam 24-9-2008, PSV 31-3-1957), `sportclub_venlo54.json`, `clubnamen.json`
+    (seizoensgids 1977-78) en `own_squads.txt` (`#src` 1977-1978).
+  - Amateurblok in `build_data.py` (verzoeken B): toeschouwers `a` gaan mee; bij standen is `src` de `bron.naam` als die
+    bron niet voetbalarchieven.nl is, met `tables[s].notitie` en `tables[s].link` (uit `bron.url` of `bron.delpher`). De
+    Delpher-link per wedstrijdbron ging al via `bronnenlijst[].link`.
+  - Zilveren Bal 1954: trainer `tr` uit de brondata (Arend Koolen bij de vier duels, besluit Dave 10-12-2026; melding B).
 - **"-- Luizinho" en "-- Marilia" opgeschoond (opdracht Dave 18-12-2026).** Op de oude historiesite betekent "-- " "voornaam
   onbekend"; de jarigenlijst toonde het rechtstreeks (Luizinho is op 21-12 jarig). Het waren de enige twee namen met "-- " (ook
   gezocht in staf, scheidsrechters, tegenstanders, beeldbank). Persoons-ID's `luizinho` en `marilia` en de gescrapete bronbestanden
@@ -328,6 +337,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
+  - **Wacht op Dave: periodetitel 1982-83.** Het nummer (3e periode) en de datum (5-3-1983) rusten alleen op de Leeuwarder
+    Courant van 7-3-1983; Wikipedia bevestigt alleen het periodekampioenschap. Een tweede krant zoeken in Delpher (was in de
+    sessie van 19-12-2026 niet bereikbaar), of is dit genoeg?
+  - **Persoonsnaam `remy-reynierse` (melding E, 19-12-2026):** de site schrijft "Reynierse", voetbalarchieven.nl,
+    Transfermarkt en de VI-poster "Reijnierse" (120 keer). Nakijken; bij twijfel aan Dave voorleggen.
   - **Extra competitie 1983 (18-12-2026):** opstelling en VVV-strafschopnemers van VVV – SVV 3-5-1983 ontbreken (niet in Delpher; mogelijk in een
     knipsel van het Noord-Limburgs Dagblad 4-5-1983 of de Sloef van het volgende thuisduel). Tweede bron voor de opstelling van Cambuur – VVV
     29-1-1983 ontbreekt ook (alleen Leeuwarder Courant).
@@ -361,8 +375,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
       volgens Wikipedia vergat de scheidsrechter rood te geven (Transfermarkt: geel-rood 90+5); de data kunnen "twee gele, geen
       rood" niet uitdrukken.
     - Wisselcodes 1969-11-16 (`I/U`, AGOVV) en 1954-10-10 (`I46, U`, NBVB, alleen Wikipedia): geen wisselminuten in de kranten.
-    - 32 eerste doelpunten zonder minuut (1954–1965, plus 1969 en 1977 zonder scoreverloop) en 8 debuten `zeker: false`
-      (was 16; nu 0): per duel Delpher nodig.
+    - 32 eerste doelpunten zonder minuut (1954–1965, plus 1969 en 1977 zonder scoreverloop): per duel Delpher nodig.
     - 10 profspelers zonder geboortedatum (Burhenne, Kepser, Linssen, Blum, Anderheggen, Van Brakel, Peeters, John Janssen,
       Kleijntjes, Van den Wildenberg): webzoeken leverde niets; familieberichten in Delpher of het gemeentearchief nodig.
     - Voorzitters: begin van Sprengers (1980-81 naast Beusker), Van Daalen/Tjen Tjauw Min (1955-59), Geraeds/Wintels (1997-98)
@@ -445,14 +458,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - de wissel Heger–Driessen bij Ajax–VVV op 28-11-1954;
   - de toeschouwers bij Excelsior–VVV (26-9-2007) en VVV–Heracles (27-1-2008);
   - de spellingen uit de seizoensgids 1977-78.
-- Persoonlijke naam uit de bronvermelding halen: `data.json` bevat "Dave (beheerder)" en
-  "beelden bekeken door Dave". Vervangen door een schone bron (krant + datum, of "beheerscherm").
-- 9 nieuwe wedstrijdwijzigingen en 1 nieuwe persoon in de wachtrij `pipeline/beheer/wijzigingen.json`
-  verwerken.
 - Voetbalarchieven.nl is nu een volwaardige bron (besluit 10-12-2026). Ook de gegevens van deze
   bron die nu niet gebruikt worden, mogen als bronvermelding in `bronnenlijst` worden opgenomen.
-- Jubilea, mijlpalen, weetjes, reeksen en minuten verhuizen van `site/index.html` naar de pipeline
-  (verzoek 1).
 
 - **Profseizoenen 1955-65, nog uit te zoeken:**
   - Patro Eisden – VVV 2-0 (oefenduel in België, 24-8-1960, rust 1-0): staat alleen in het Dagblad voor
@@ -472,28 +479,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 **Klaar voor andere chat**
 - **C (18-12-2026): strafschoppenserie zonder winnaar.** VVV – SVV 3-5-1983 (extra competitie) eindigde in een serie van 4-4. `pen` kent geen
   gelijke serie (site/claude toont dan "VVV verliest de serie"), dus staat die 4-4 nu alleen in de notitie en in `extra_competitie`. Graag beslissen
-  of `pen` een gelijke stand mag hebben; dan zet A hem erin.
-- **C, D en ontwerp (16-12-2026): veld `een_bron_velden`** bij profduels in `data.json` (`["kaarten"]`, `["doelpunten"]`, `["opstelling"]`; zie DATAMODEL): gegevens die op besluit van Dave op één bron rusten. Graag bij dat gegeven "één bron" tonen. **C:** mag dit zo blijven, of hoort het in de beheerlaag? En `rollen` met soort `Z` bij Nico van Knippenberg (waarnemend voorzitter 1998-99, voorzitter raad van commissarissen 2026-27): `stats.json`/de frontends tonen hem nu niet als voorzitter omdat zijn hoofdfunctie `B` is.
-
-- **E – VI-posters:** "Alex Nkume" = `alexander-emenike`, "Joop Hendriks" (1970-71) = `joop-hendricks`; kan gekoppeld worden.
-  De andere namen op de posters hebben geen officieel duel en blijven in het bijschrift. Foto `b1631` hoort bij 1956-01-29 (klopt).
-- ✅ (site/claude, 16-12-2026) **D en ontwerp – levensloop tonen:** `levensloop` bij een persoon (zie DATAMODEL, *Spelers/Clubmens*) als tijdlijn op de profielpagina;
-  toon `een_bron` ("één bron") en `bronnen` per gebeurtenis, en `notitie` als die er is. `d` kan een jaar, periode of "± 1934" zijn.
-- **D – afgebroken duel type `X`:** VVV – SC Enschede van 18-11-1956 (`c: "X"`, 1-3 bij staking, 15.000 toeschouwers)
-  staat nu in `data.json` en moet als "niet meegeteld" getoond worden (zoals `TYPENAME`). Graag controleren dat
-  het niet in seizoenstotalen of recordlijsten opduikt. Oefenduels met `plaats` (Venray, Nijmegen, Blerick)
-  hebben `h` 1 of 0 zoals het clubarchief, ook als het duel op neutraal terrein werd gespeeld; de plaats staat
-  in `plaats` en in de `note`.
-- **C – `node test.js`:** in een verse clone ontbreekt jsdom; `cd pipeline && npm i` is nodig vóór de test.
-- **D – nacompetitie:** 1986-87 en 1987-88 hebben nu een `nacompetitie` om de UEFA Cup (niet om promotie). Graag
-  controleren of de weergave dat goed toont (naam en opzet staan in de data).
-- **D – kleur per seizoen uit `clubkleuren`:** laat `kleurS` in `site/claude/assets/app.js` de kleur halen uit
-  `data.json` → `clubkleuren` in plaats van `clubnamen[].kleuren`, met dezelfde vorm:
-  `const kleurS=sn=>{const c=(D.clubkleuren||[]).find(x=>(x.seizoenen||[]).includes(sn));return c?c.tekst:''};`
-  Rood-wit geldt dan alleen voor 1967-68 t/m 1981-82; een seizoen zonder periode heeft geen vastgelegde
-  kleur (standaard geel-zwart). Pas ook het commentaar op regel 283 aan. De naamtabel is weer één rij FC VVV.
-- **E – logo's:** het VVV-logo voor 1982-83 t/m 1985-86 staat er nu (`b1486`, zie *Af*). Bij punt 1 van je
-  logo-werklijst ontbreken dus nog de andere periodes; het bestaande logo `b0079` heeft nog geen periode.
+  (met Dave) of `pen` een gelijke stand mag hebben; dan zet A hem erin.
+- **C, D en ontwerp (16-12-2026): veld `een_bron_velden`** bij profduels in `data.json` (`["kaarten"]`, `["doelpunten"]`, `["opstelling"]`; zie DATAMODEL): gegevens die op besluit van Dave op één bron rusten. Graag bij dat gegeven "één bron" tonen. **C (met Dave):** mag dit zo blijven, of hoort het in de beheerlaag?
+- **C: Nico van Knippenberg.** `rollen` met soort `Z` (waarnemend voorzitter 1998-99, voorzitter raad van commissarissen 2026-27): `stats.json` en de
+  frontends tonen hem niet als voorzitter, omdat zijn hoofdfunctie `B` is.
+- **D – controlepunten:** het afgebroken duel VVV – SC Enschede 18-11-1956 (`c: "X"`) moet op de wedstrijdpagina als "niet meegeteld" staan;
+  de nacompetitie van 1986-87 en 1987-88 ging om de UEFA Cup, niet om promotie (naam via `ncLabel`).
+- **E – logo's:** het VVV-logo voor 1982-83 t/m 1985-86 staat er (`b1486`, met periode). De andere periodes ontbreken nog; het bestaande logo
+  `b0079` heeft nog geen periode.
 
 ## B – Data-amateur
 
