@@ -1330,6 +1330,19 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 19-12-2026 (kaarten uit één bron, besluit Dave 19-12-2026; 3706012):**
+- AFSPRAKEN (Bronnen, Profvoetbal): kaarten mogen, net als toeschouwers en scheidsrechter, uit één bron komen; latere bronnen controleren.
+  UPDATE.md en DATAMODEL (`een_bron_velden`, `waarnemingen.cd`) bijgewerkt.
+- `wedstrijd_invoeren.py`: fase 1 zet de kaarten van ESPN meteen in (anders die van de tweede bron), met `waarnemingen.cd` per bron
+  (`gezag.kaart_sleutel`; ±1 minuut telt als dezelfde kaart). Fase 2 neemt de kaarten van ESPN ook zonder Wikipedia als het duel er nog geen
+  heeft, en controleert kaarten met de markering "één bron" tegen Wikipedia. De bouw (`beheer_laag.py`, `gezag.besluit_cd`) zet
+  `een_bron_velden: ["kaarten"]` bij één bron, haalt die weg na bevestiging, en meldt andere kaarten als `onbeslist` (`cd (kaarten)`);
+  invoer van Dave en andere brondata blijven staan. Tests in `test_bronnen.py`.
+- **Duel 19-12-2026:** staat sinds fb0702a op `main`, zonder kaarten. Droge run op de branch (50548134595): de aanvulling zou de 6 kaarten van
+  ESPN invoeren (Goes 7', Schalk 8', Oulad M'Hand 19', Schenkhuizen 40', Plantinga 86', Blancquart 90'; geel in de opstelling bij 4 VVV-spelers),
+  met de melding "6 kaart(en) alleen bij ESPN; ingevoerd (één bron is genoeg, besluit Dave 19-12-2026)". **Werkt pas na samenvoegen met
+  `main`**; daarna doet de eerstvolgende aanvulrun (elk heel uur, tot 22-12) dat vanzelf.
+
 **Af 19-12-2026 (clubverslag: datum op de nieuwe clubsite; b28d413 en 42ab6ff):**
 - De nieuwe log (droge run 50545767284 op de branch) liet zien dat bij alle 12 berichten "geen datum boven het bericht" stond: de clubsite
   zet de datum nu in `<div class="title-date"><span>19 December 2026</span>`, zonder weekdag en ná een lang menu. `club_datum()` leest nu
