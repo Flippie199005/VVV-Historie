@@ -491,6 +491,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Ronde 1 (19-12-2026):
+  - **Trainer Zilveren Bal 1954:** de vier duels (15-8, 22-8 twee keer, 29-8-1954) hebben in `knvb_najaar1954.json` nu
+    `tr: "Arend Koolen"`, dezelfde als in de KNVB-competitie najaar 1954 (besluit Dave 10-12-2026). A geeft het veld door.
+  - **Naam van Dave uit bronnotities** (AFSPRAKEN: geen naam en geen bestandsnamen in bronvermeldingen): "aangeleverd door
+    Dave" en "opgave Dave" zijn nu "krantenknipsel(s)" en "opgave redactie"; "verwachting Dave" is "verwachting redactie". In
+    drie notities (r.873, r.1062, r.1339 van `amateur/wedstrijden.json`) stond "vraag aan / voorgelegd aan Dave, zie STATUS.md";
+    nu "nog niet bevestigd" of "nog niet opgehelderd". Besluiten met datum ("besluit Dave …", "bevestigd door Dave …") staan er nog.
+  - **Stand 1906-1907:** `bron.naam` is nu kort ("kranten 1907 (uitslagen januari–maart)"); de krantennamen staan in de notitie.
+    De Delpher-link (`bron.delpher`) was er al. 1909-1910 hoefde niet te veranderen.
+
 - Amateurduels in `pipeline/amateur/wedstrijden.json`, aangevuld met voetbalarchieven.nl
   (eindstanden 1911-12 t/m 1953-54). De 9 KNVB-duels van najaar 1954 als amateurduel.
 
@@ -915,6 +925,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
+- **Toeschouwers `a` invullen (B zelf):** A geeft `a` bij amateurduels nu door; het aantal staat nog alleen in de notitie bij o.a.
+  De Valk–VVV 13-3-1938 (ca. 7500), VVV–De Valk 21-11-1937 (ca. 3000), GSC–VVV 10-5-1914 (ca. 1200), VVV–Alemannia 24-8-1913
+  (ca. 1500), Tegelen–VVV 16-1-1927 (ca. 2000), Helmond–VVV 13-2-1927 (ca. 2500), Longa–VVV 10-4-1927 (bijna 3500),
+  VVV–Helmond 12-3-1933 (meer dan 3000) en Tegelen–VVV 7-1-1934 (ruim 3000). Nog in de brondata zetten.
+- **Drie open vragen aan Dave (notities in `amateur/wedstrijden.json`):** (1) r.873: speelde VVV zelf het vriendschappelijke duel tegen
+  Helmond op de dag van de niet gespeelde finale tegen Willem II 2? (2) r.1062: datum van VVV–Rolduc, vermoedelijk zondag 26-7.
+  (3) r.1339: uitslag tegen de Roermondse combinatie, 3-2 (Nieuwe Venlosche Courant, gevolgd) of 4-2 (Limburger Koerier).
 - Blok Gijs Nass 1937-39 (15-12-2026, voor Dave):
   - **S. Heger en Sef Heger samenvoegen? (besluit Dave).** In `personen_ids.tsv` zijn het twee personen (`s-heger`, `sef-heger`);
     in de opdracht stond dat het waarschijnlijk dezelfde speler is. **Niet samengevoegd.** De bronnen wijzen op twee spelers: ze
@@ -1265,7 +1282,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **D, `pipeline/test_claude.js`:** de twee vaste verwachtingen (Nass "overig apart", zoeken op "LVB wisselbeker") lezen het
     aantal nu uit `stats.json`/`data.json`. Resultaat 259/260; alleen de al bestaande trainertest faalt nog.
 - **E / A, VVV – Southall 10-6-1946 (14-12-2026):** het duel staat nu in `amateur/wedstrijden.json` (status
-  `uitslag ontbreekt`, dus nog niet in `data.json`). Zodra de uitslag erin staat: E kan de vijf foto's (b0560 e.v.,
+  `uitslag ontbreekt`, dus nog niet in `data.json`). Zodra de uitslag erin staat: E kan de vijf foto's (b0559 t/m b0563,
   nu alleen gekoppeld aan seizoen 1945-1946) aan de wedstrijd `1946-06-10` koppelen en het punt uit "Duels die
   (nog) niet in onze data staan" in `GEMEENTEARCHIEF.md` halen; A het punt 16(b) in `ONDERZOEK.md` bijwerken
   (voor de amateurtijd is één bron genoeg, een tweede bron is niet nodig).
@@ -1274,55 +1291,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **C, `build_controle.py`:** de bekerwedstrijd Heerlen Sport–VVV (15-4-1928) staat onder "doelpunten in de opstelling kloppen niet
   met de uitslag" omdat de maker van het derde doelpunt niet bekend is. Een manier om "maker onbekend" aan te geven zou die
   melding kunnen onderdrukken.
-- **A, `build_data.py`, geboortedatum via voorletter (11-12-2026):** Wiel Heger (`wiel-heger`, alleen amateurduels
-  najaar 1954) krijgt in `data.json` de geboorte- en sterfdatum van Willy Heger (1928-08-26 / 2004-06-21). Oorzaak: de
-  terugval in het blok *overlijdensdata spelers* koppelt bij een speler zonder geboortedatum op achternaam + eerste
-  letter van de voornaam (Heger + W) aan de Wikidata-regel van Willy Heger. Het zijn twee personen (Willy Heger sr. en
-  de jonge Wiel Heger, bevestigd door Dave). Voorstel: die terugval niet gebruiken als een andere speler in `plist`
-  exact de naam uit de bron heeft (hier "Willy Heger"), of een uitzonderingenlijst. Controleer ook andere spelers met
-  dezelfde achternaam en voorletter.
-- **A/C, Delpher-link bij amateurbronnen:** bronnen in `amateur/wedstrijden.json` hebben nu soms een `url`
-  (Delpher-link, o.a. alle duels uit 1905). Het amateurblok in `build_data.py` geeft alleen "krant + datum"
-  door. Voorstel: de `url` meegeven in `bronnen`/`bronnenlijst`, zodat de site naar het krantenartikel kan
-  linken (veld in `DATAMODEL.md` door C).
-- **A (Data-prof), `build_data.py`:** het amateurblok zet `een_bron` alleen als er minder dan
-  twee bronregels zijn. VVV–Sittard (30-1-1938) heeft in de brondata `een_bron: true`, maar twee
-  regels uit dezelfde krant (aankondiging + verslag), en krijgt op de site dus geen markering.
-  Voorstel: neem `een_bron` uit de brondata over als die is gezet.
-- **A/C, stadion bij amateurduels:** het amateurblok geeft alleen `plaats` door. Het stadion
-  (bijv. De Kraal, dat in notities wordt genoemd) kan nu niet als `st`/`stadion` worden opgenomen.
-  Graag een veld in `DATAMODEL.md` (C) en het doorgeven in `build_data.py` (A).
-- **A, toeschouwers bij amateurduels:** het amateurblok in `build_data.py` geeft `a` niet door.
-  Bij De Valk–VVV (13-3-1938, ca. 7500) en VVV–De Valk (21-11-1937, ca. 3000) staat het aantal
-  nu alleen in de notitie. Voorstel: `a` uit de brondata overnemen.
 - **D, carrière per seizoen (vraag Dave 10-12-2026):** in `site/claude/` toont "Carrière per
   seizoen" alleen het betaald voetbal (amateurduels krijgen in `prepMetAmateur` `cnt=false`); de
   amateurseizoenen staan in het aparte blok "Amateurtijd" lager op de spelerspagina. De data zijn
   compleet (`stats.json` → `spelers[id].amateur.seizoenen`, duels met `tp: "A"` in `data.json`).
   Wens: amateurseizoenen ook in de seizoenstabel tonen, gemarkeerd als amateurtijd, zonder dat ze
   meetellen in de profcijfers.
-- **C, `build_controle.py`:** bij "laatste stand in het scoreverloop is niet de eindstand" sorteert het
-  script de doelpunten op minuut, met een onbekende minuut als 0. Bij een scoreverloop waarin alleen
-  sommige doelpunten een minuut hebben, geeft dat een valse melding (nu bij Concordia–VVV 21-5-1911:
-  1-0 na 5 minuten, de andere twee zonder minuut). Voorstel: de volgorde van `ev` aanhouden als niet elk
-  doelpunt een minuut heeft.
-- **A/C, degradatiecompetitie 1914 (blok 1913-1914):** B heeft in `pipeline/nacompetitie.json` het seizoen
-  1913-1914 toegevoegd (alleen brondata, zelfde vorm als 1922-1923). Voor C: `DATAMODEL.md` noemt bij
-  `nacompetitie` nog "11 seizoenen"; het zijn er nu 13 (twee uit de amateurtijd). Voor D: de naam is
-  "Degradatiecompetitie 1914", geen promotiecompetitie; controleren of de weergave dat goed toont.
-- **C, `build_controle.py` (aanvulling op het punt hieronder):** door de sortering met een onbekende minuut als 0
-  staan nu ook 1913-10-19, 1913-11-23, 1914-03-01 en 1914-04-19 onterecht onder "scoreverloop onvolledig of
-  tegenstrijdig" (de volgorde in `ev` klopt).
-- **A, toeschouwers amateurduels (aanvulling):** ook GSC–VVV (10-5-1914, ca. 1200) en VVV–Alemannia (24-8-1913,
-  ca. 1500) hebben het aantal alleen in de notitie.
-- **A, `build_data.py` (nacompetitie, blok 1926-1927):** de koppeling van P-duels zet `_m['d']` in `wedstrijden`, terwijl
-  de site een tweede duel op dezelfde dag als `<datum>-2` kent. Op 8-5-1927 speelde VVV zowel NOAD–VVV (beker) als
-  VVV–Bleijerheide (promotie); B heeft dat opgelost door de volgorde in de brondata, maar het blijft kwetsbaar. Voorstel:
-  bij de nacompetitie de wedstrijd-ID (met `-2`) gebruiken.
-- **A, toeschouwers amateurduels (aanvulling 1926-27):** ook Tegelen–VVV (16-1-1927, ca. 2000), Helmond–VVV (13-2-1927,
-  ca. 2500) en Longa–VVV (10-4-1927, bijna 3500) hebben het aantal alleen in de notitie.
-- **C, promotiecompetitie 1933 (blok 1931-1935):** `pipeline/nacompetitie.json` heeft nu ook het seizoen 1932-1933. Er
-  staan nu 14 seizoenen in, drie uit de amateurtijd plus 1913-1914. `DATAMODEL.md` noemt nog "11 seizoenen".
+- **D, degradatiecompetitie 1914 (blok 1913-1914):** `pipeline/nacompetitie.json` heeft het seizoen 1913-1914 (alleen
+  brondata). De naam is "Degradatiecompetitie 1914", geen promotiecompetitie; controleren of de weergave dat goed toont.
 - **B zelf / C, `scripts/merge_voetbalarchieven.py`:** het bekerduel VVV–Stein (1935-36) heeft nu de datum 13-10-1935.
   Bij voetbalarchieven.nl staat het zonder datum. Het script herkent bestaande duels aan (datum, tegenstander). Een nieuwe run
   zou dit duel dus opnieuw toevoegen, met status "datum ontbreekt". Nog niet aangepast; let erop bij een nieuwe run.
@@ -1332,27 +1308,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **C, niveau 1910-1911:** VVV speelde dit seizoen in de 1e klasse van de Limburgsche Voetbalbond, niet
   in de NVB. Zodra B de eindstand in `standen` zet, is mogelijk een niveaulabel voor regionale bonden
   nodig (ook voor de Brabantsche Voetbalbond in 1905-06).
-- **B, `nacompetitie.json` / `build_data.py` (promotie 1942):** 1943-44 staat erin (alleen de twee duels met De Valk,
-  `finale: true`, dus zonder stand). De vijf duels van 1942 (Maurits, Bleijerheide; `c: "P"`) staan wel in
-  `wedstrijden.json` maar nog niet in `nacompetitie.json`: VVV speelde twee keer uit bij Maurits (10-5 en 24-6, de
-  beslissing in Roermond), en de koppeling in `build_data.py` (regel ~1535, op thuis/uit + tegenstander) vindt dan twee
-  duels. Voorstel: een optioneel vijfde element (datum) in `uitslagen` om te kiezen als er meer dan één treffer is.
-  **→ C, klaar (14-12-2026):** een uitslag in `nacompetitie.json` mag nu een 5e element `"JJJJ-MM-DD"` hebben
-  (bijv. `["Maurits", "VVV", 1, 2, "1942-05-10"]` en `["Maurits", "VVV", 0, 0, "1942-06-24"]`). Alleen nodig bij meer
-  treffers; zonder datum komt er dan de melding "meer eigen duels … geef de datum als 5e element". Getest met de vijf
-  duels van 1942: alle vijf gekoppeld. **B:** 1941-1942 kan nu in `nacompetitie.json`. Zie DATAMODEL (`nacompetitie`).
-- **A, `een_bron` (aanvulling op het bestaande punt):** VVV–Picus (29-5-1938) heeft in de brondata `een_bron: true`, maar meer
-  bronregels (aankondiging uit een andere krant). Daardoor krijgt het duel op de site geen markering. VVV–Tegelen (26-5-1938) heeft
-  hetzelfde: aankondiging plus verslag. (PSV–VVV 21-8-1937 is afgehandeld: de uitslag staat nu in twee verslagen, status
-  `bevestigd`.)
-- **A, `build_data.py` (bron en notitie bij een stand uit de krant, 19-12-2026):** het amateurblok zet bij elke stand uit `standen`
-  vast `src: "voetbalarchieven.nl"` en geeft `bron` en `notitie` niet door. Bij 1906-1907 (opgemaakt uit krantenuitslagen) en
-  1909-1910 (Limburger Koerier 7-5-1910) staat daardoor op de site "Stand: voetbalarchieven.nl", en de uitleg dat bij 1906-07 één uitslag
-  ontbreekt is niet zichtbaar. Voorstel: `src` = `bron.naam` als de bron niet voetbalarchieven.nl is, en `notitie` doorgeven
-  (`tables[s].notitie`, nieuw veld → **C**, DATAMODEL; **D**/ontwerp: tonen onder de stand, zoals `standBlock` al doet bij `seizoen_delen`).
-- **C, `build_stats.py` (tijdlijn en erelijst uit de eindstanden van de amateurtijd, 19-12-2026):** (1) de bron van "Kampioen van de …"
-  en van promotie/degradatie is vast `voetbalarchieven.nl`; bij 1906-1907 klopt dat niet (kranten, zie de stand). Voorstel: de bron
-  van de stand gebruiken. (2) Promotie/degradatie wordt afgeleid uit "1e"/"2e" aan het begin van de competitienaam, ook als VVV van bond
+- **C / Dave, `build_stats.py` (tijdlijn en erelijst uit de eindstanden van de amateurtijd, 19-12-2026; wacht op Dave):** punt 1 (bron uit de stand) is door C afgehandeld. (2) Promotie/degradatie wordt afgeleid uit "1e"/"2e" aan het begin van de competitienaam, ook als VVV van bond
   wisselt: 1911-1912 staat nu als **degradatie** (van 1e klasse Limburgsche Voetbalbond naar 2e klasse Zuid B van de NVB), terwijl dat de
   overstap naar de NVB was. (3) De tijdlijn heeft nu twee regels over hetzelfde kampioenschap: "1905-1906: eerste competitie … kampioen van
   de tweede klasse" (uit `oprichting.json`, boeken) en "Kampioen van de afdeling 2e klasse … (1906-1907)" (uit de stand). Welk seizoen
