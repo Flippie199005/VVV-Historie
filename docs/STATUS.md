@@ -1563,9 +1563,12 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
     notitie; de uitslagregel zei nog "VVV verliest" en zegt nu "telt niet mee". De nacompetitie 1986-87 en 1987-88: de tab
     heet "Nacompetitie", de kop op de pagina is de volledige naam ("Nacompetitie UEFA Cup 1987"); dat volstaat.
 
+  - Gelijke strafschoppenserie (besluit Dave 19-12-2026: `pen` mag gelijk zijn, alleen bij VVV – SVV 3-5-1983, extra
+    competitie): staat als "strafschoppen 4-4, geen winnaar", zonder winst of verlies, op de wedstrijdpagina en bij het
+    kenmerk n.s. in de lijsten. Na de herbouw (4eb1687) gecontroleerd op `#/wedstrijd/1983-05-03`.
+
 **Openstaand**
-- Wacht op Dave: `een_bron_velden` ("één bron" tonen bij het gegeven, of naar de beheerlaag) en `pen` bij een
-  gelijke serie (VVV – SVV 3-5-1983); mag dat, dan moet site/claude een gelijke serie apart tonen.
+- Wacht op Dave: `een_bron_velden` ("één bron" tonen bij het gegeven, of naar de beheerlaag).
 
 **Klaar voor andere chat**
 - **A/B – functies van clubmensen (wens Dave 16-12-2026, schema klaar):** `staff[].rollen` = lijst `{rol, f, s}` (functie als vrije tekst in
