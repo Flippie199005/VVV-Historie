@@ -970,6 +970,21 @@ def main():
             erelijst.append({'seizoen': sz, 'prijs': f"Kampioen {tab.get('competitie') or ''}".strip(), 'soort': 'kampioen', 'tijdperk': 'A'})
     erelijst.sort(key=lambda x: (x['seizoen'], x.get('wedstrijd', {}).get('d', '')))
 
+    # voorzitters per seizoen: bij iemand met `rollen` tellen alleen de seizoenen van een rol met f "Z" (zoals build_controle.py),
+    # anders de hoofdfunctie f "Z" met s. Volgorde binnen een seizoen = volgorde in data.json → staff.
+    voorzitters = collections.defaultdict(list)
+    for x in d.get('staff', []):
+        if x.get('rollen'):
+            paren = [(sz, r.get('rol') or 'voorzitter') for r in x['rollen'] if r.get('f') == 'Z' for sz in r.get('s') or []]
+        elif x.get('f') == 'Z':
+            paren = [(sz, 'voorzitter') for sz in x.get('s') or []]
+        else:
+            paren = []
+        for sz, rol in paren:
+            if not any(v['id'] == x['id'] for v in voorzitters[sz]):
+                voorzitters[sz].append({'id': x['id'], 'naam': x['n'], 'rol': rol})
+    voorzitters = dict(sorted(voorzitters.items()))
+
     out = {'fmt': 2, 'generated': d['generated'],
            'uitleg': 'Officiële duels = competitie, KNVB-beker, play-offs/nacompetitie en Europees. '
                      'zeker=false: rond deze datum ontbreekt van een officieel duel de opstelling.',
@@ -983,7 +998,7 @@ def main():
            'stadions': stadions, 'stadion_per_wedstrijd': stadion_per_wedstrijd,
            'spelers': dict(sorted(spelers.items())), 'trainers': trainers, 'trainers_amateur': trainers_amateur,
            'scheidsrechters': scheidsrechters, 'tijdlijn': tl, 'records': records, 'amateur_en_betaald': beide,
-           'doelpunten': doelpunten, 'tegenstanders': tegenstanders, 'erelijst': erelijst}
+           'doelpunten': doelpunten, 'tegenstanders': tegenstanders, 'erelijst': erelijst, 'voorzitters': voorzitters}
     json.dump(out, open(os.path.join(SITE, 'stats.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f"stats: {len(spelers)} spelers, {len(trainers)} trainers, {len(scheidsrechters)} scheidsrechters, "
           f"{len(tl)} tijdlijnmomenten; officieel {len(off)}, zonder opstelling {len(zonder_lu)}")
