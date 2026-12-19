@@ -18,8 +18,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Volgens de clubsite (december 2026; één bron, besluit Dave) is Nico van Knippenberg voorzitter van de raad van
     commissarissen (rol Z, 2026-27) en zijn Jeroen Oehlen, Jos Rutten, Jan Peters en Niki Benders lid (rol B, 2026-27).
     Oehlen kreeg rollen (voorzitter RvC 2023-24 t/m 2025-26, lid 2026-27); de zin over Van Knippenberg als voorzitter staat
-    weer in zijn notitie. Nieuwe ID's: `jan-peters`, `niki-benders` en `jos-rutten-ii` ("Jos Rutten (II)"), dat laatste
-    bewust niet gekoppeld aan oud-speler `jos-rutten` (geboren 1962): niet uitgezocht of het dezelfde persoon is.
+    weer in zijn notitie. Nieuwe ID's: `jan-peters` en `niki-benders`. Jos Rutten is dezelfde als de oud-speler
+    `jos-rutten` (bevestigd door Dave 19-12-2026): de clubmensregel hangt nu aan dat ID, één profiel. Het eerder
+    aangemaakte `jos-rutten-ii` blijft ongebruikt in `personen_ids.tsv` (ID's worden nooit gewijzigd of hergebruikt).
+    Zijn officiële duels lopen volgens de opstellingen van 1981-82 tot en met 1992-93 (laatste duel 26-8-1992), niet t/m 1993-94.
 - **Ronde 1 en 2 van 19-12-2026 (87aaeb2, b9067eb; herbouw door C in e47223a: check 0 FOUT, tests groen):**
   - Naam van Dave uit de bronvermeldingen: periodetitels 1982-1983 (tweede bron nu nl.wikipedia – Eerste divisie 1982/83
     (nacompetitie), die bevestigt dat VVV een van de vier periodekampioenen was), `wedstrijd_bronnen.json` (Helmond Sport
@@ -350,8 +352,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Openstaand**
   - **Voorzitter 1998-99 onbekend** (na het verwijderen van Van Knippenberg als waarnemend voorzitter, 19-12-2026).
-  - **Jos Rutten (RvC 2026-27) = oud-speler Jos Rutten (geboren 11-11-1962)?** Nu twee personen (`jos-rutten-ii`). Is het
-    dezelfde, dan de clubmensregel op naam "Jos Rutten" zetten (dan één profiel); vraag aan Dave.
   - **Wacht op Dave: periodetitel 1982-83.** Het nummer (3e periode) en de datum (5-3-1983) rusten alleen op de Leeuwarder
     Courant van 7-3-1983; Wikipedia bevestigt alleen het periodekampioenschap. Een tweede krant zoeken in Delpher (was in de
     sessie van 19-12-2026 niet bereikbaar), of is dit genoeg?
