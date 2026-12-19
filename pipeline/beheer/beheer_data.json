@@ -1041,14 +1041,6 @@
     ],
     "lu": [
      {
-      "id": "eanna-clancy",
-      "basis": 1,
-      "goals": 0,
-      "geel": 0,
-      "rood": 0,
-      "wissel": ""
-     },
-     {
       "id": "mohammed-odriss",
       "basis": 1,
       "goals": 0,
@@ -1081,38 +1073,6 @@
       "wissel": "U58"
      },
      {
-      "id": "tristan-schenkhuizen",
-      "basis": 1,
-      "goals": 0,
-      "geel": 0,
-      "rood": 0,
-      "wissel": "U58"
-     },
-     {
-      "id": "alex-schalk",
-      "basis": 1,
-      "goals": 2,
-      "geel": 0,
-      "rood": 0,
-      "wissel": "U76"
-     },
-     {
-      "id": "lars-de-blok",
-      "basis": 1,
-      "goals": 0,
-      "geel": 0,
-      "rood": 0,
-      "wissel": "U75"
-     },
-     {
-      "id": "ismail-oulad-m-hand",
-      "basis": 1,
-      "goals": 0,
-      "geel": 0,
-      "rood": 0,
-      "wissel": "U83"
-     },
-     {
       "id": "edhy-zuliani",
       "basis": 1,
       "goals": 0,
@@ -1124,9 +1084,49 @@
       "id": "gabin-blancquart",
       "basis": 1,
       "goals": 0,
+      "geel": 1,
+      "rood": 0,
+      "wissel": ""
+     },
+     {
+      "id": "ismail-oulad-m-hand",
+      "basis": 1,
+      "goals": 0,
+      "geel": 1,
+      "rood": 0,
+      "wissel": "U83"
+     },
+     {
+      "id": "tristan-schenkhuizen",
+      "basis": 1,
+      "goals": 0,
+      "geel": 1,
+      "rood": 0,
+      "wissel": "U58"
+     },
+     {
+      "id": "lars-de-blok",
+      "basis": 1,
+      "goals": 0,
+      "geel": 0,
+      "rood": 0,
+      "wissel": "U75"
+     },
+     {
+      "id": "eanna-clancy",
+      "basis": 1,
+      "goals": 0,
       "geel": 0,
       "rood": 0,
       "wissel": ""
+     },
+     {
+      "id": "alex-schalk",
+      "basis": 1,
+      "goals": 2,
+      "geel": 1,
+      "rood": 0,
+      "wissel": "U76"
      },
      {
       "id": "michael-davis",
@@ -1168,6 +1168,44 @@
       "rood": 0,
       "wissel": "I83"
      }
+    ],
+    "cd": [
+     {
+      "m": "7",
+      "v": 0,
+      "k": "y",
+      "p": "Kenji Goes"
+     },
+     {
+      "m": "8",
+      "v": 1,
+      "k": "y",
+      "id": "alex-schalk"
+     },
+     {
+      "m": "19",
+      "v": 1,
+      "k": "y",
+      "id": "ismail-oulad-m-hand"
+     },
+     {
+      "m": "40",
+      "v": 1,
+      "k": "y",
+      "id": "tristan-schenkhuizen"
+     },
+     {
+      "m": "86",
+      "v": 0,
+      "k": "y",
+      "p": "Viggo Plantinga"
+     },
+     {
+      "m": "90",
+      "v": 1,
+      "k": "y",
+      "id": "gabin-blancquart"
+     }
     ]
    },
    "bronnen": [
@@ -1181,9 +1219,10 @@
     }
    ],
    "wijzigingen": [
-    "w0018"
+    "w0018",
+    "w0019"
    ],
-   "op": "2026-12-19T23:18",
+   "op": "2026-12-19T23:42",
    "gezag": {
     "d": "bron",
     "c": "bron",
@@ -1195,7 +1234,8 @@
     "ht": "bron",
     "a": "bron",
     "ev": "bron",
-    "lu": "bron"
+    "lu": "bron",
+    "cd": "bron"
    },
    "waarnemingen": {
     "a": [
@@ -1223,6 +1263,19 @@
        49,
        60,
        70
+      ]
+     }
+    ],
+    "cd": [
+     {
+      "bron": "ESPN 2026-12-19",
+      "w": [
+       "0|geel|7|goes",
+       "0|geel|86|plantinga",
+       "1|geel|19|ismail-oulad-m-hand",
+       "1|geel|40|tristan-schenkhuizen",
+       "1|geel|8|alex-schalk",
+       "1|geel|90|gabin-blancquart"
       ]
      }
     ]

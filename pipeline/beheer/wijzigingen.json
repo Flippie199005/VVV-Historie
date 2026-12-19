@@ -1753,7 +1753,10 @@
     ]
    },
    "op": "2026-12-19T23:42",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "gezag": "bron",
+   "reactie": "Automatisch verwerkt op 19-12-2026 23:43 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-19T23:43"
   }
  ]
 }

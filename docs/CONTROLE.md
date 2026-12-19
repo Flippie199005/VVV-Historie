@@ -11,7 +11,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | zonder scheidsrechter | 79 |
 | zonder compleet scoreverloop | 34 |
 | zonder ruststand | 278 |
-| zonder kaarten-gegevens | 1317 |
+| zonder kaarten-gegevens | 1316 |
 
 ## Overzicht
 
