@@ -1466,6 +1466,8 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Bondswissel (19-12-2026, besluit Dave):** een wissel van bond (LVB, NBVB, NVB) is geen promotie of degradatie (`build_stats.py`
   `bond_amateur()`, e5460ff; getest in `pipeline/test_stats.py`, in `scripts/tests.sh`). De regel "degradatie 1911-12" is weg; na de herbouw
   staat "Limburgsche Voetbalbond (LVB)" in de competitienamen en teksten. Het niveaulabel heeft geen actie nodig (geen `levels` vóór 1954).
+- **Bond per amateurseizoen (19-12-2026, wens Dave):** `seizoenen[s].bond` in `stats.json` voor het seizoensoverzicht "(A)" plus bond
+  (weergave door D): NBVB 1906-07, LVB 1909-10, NVB 1911-12 t/m 1928-29, KNVB 1929-30 t/m 1953-54; seizoenen zonder stand krijgen geen bond.
 - **Eerste kampioenschap (19-12-2026, besluit Dave):** alleen 1906-07 is het eerste kampioenschap; de regel 1905-06 is weg (A, 7134b02,
   herbouwd). Geen wijziging in `build_stats.py` nodig.
 - **Opruiming (14-12-2026):** losse analyse- en oude testscripts uit `pipeline/` weg, `base_v1.xlsx` niet meer in git.
@@ -1484,6 +1486,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Aanvulling met Wikipedia** (fase 2): tot 3 pogingen per duel zolang toeschouwers of scheidsrechter ontbreken; blijft er daarna iets leeg, dan vult Dave
   of een datachat de rest aan (zie de `samenvatting` van het wachtrij-item).
 - **Wacht op Dave:** `een_bron_velden` zo laten of naar de beheerlaag (zie het punt voor C onder A *Klaar voor andere chat*).
+- **Vraag aan Dave: grens NVB/KNVB.** `seizoenen[s].bond` in `stats.json` geeft `NVB` tot en met 1928-29 en `KNVB` vanaf 1929-30
+  (predicaat Koninklijk in 1929). De repo heeft geen bron voor de datum binnen 1929; klopt 1929-30 als eerste KNVB-seizoen? Grens staat in
+  `EERSTE_KNVB_SEIZOEN` in `build_stats.py`.
 - **Wacht op Dave: voorzitter 1998-99.** Staat in `docs/CONTROLE.md` → *Seizoenen zonder voorzitter*: de rol waarnemend voorzitter van
   Van Knippenberg is weg (geen bron); wie was toen voorzitter, met bron? A voert het in. (2026-27 is opgelost: Van Knippenberg, voorzitter RvC.)
 - **Zwakke plek in `pipeline/test_claude.js`:** na een paginawissel wacht de test maar 5 ms (`sleep(5)` in `go()`). Op een trage runner kan een
