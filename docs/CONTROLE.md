@@ -30,7 +30,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Spelers zonder positie | 33 |
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 25 |
 | Meerdere voorzitters in één seizoen | 3 |
-| Seizoenen zonder voorzitter | 1 |
+| Seizoenen zonder voorzitter | 2 |
 | Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 55 |
 | Bronnen die afwijken van de site | 49 |
@@ -1032,10 +1032,11 @@ Kan kloppen bij een wissel halverwege het seizoen; anders staan de seizoenen in 
 - 1962-1963: Leo van Stokkum, Pico Tjen Tjauw Min
 - 2023-2024: Ineke Gutterswijk-Luiten, Jeroen Oehlen
 
-## Seizoenen zonder voorzitter (1)
+## Seizoenen zonder voorzitter (2)
 
 Betaald voetbal. Aanvullen in pipeline/club.txt.
 
+- 1998-1999
 - 2026-2027
 
 ## Officiële duels zonder trainer (1)
