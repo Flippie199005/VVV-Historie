@@ -5,8 +5,8 @@
  "beelden": [
   {
    "id": "b0001",
-   "bestand": "foto/theo-breukers.jpg",
-   "thumb": "foto/theo-breukers_t.jpg",
+   "bestand": "web/b0001.jpg",
+   "thumb": "thumb/b0001.jpg",
    "soort": "portret",
    "bijschrift": "Theo Breukers · foto via Wikipedia (Wikimedia Commons)",
    "bron": "Wikipedia (Wikimedia Commons)",
@@ -16,12 +16,20 @@
      "id": "theo-breukers",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0001.jpg",
+   "sha256": "097cda610c8b938048cbc37ec1b0d2a5e355a0051d2a5e947dc6d866efecf9b8",
+   "formaat": {
+    "breed": 960,
+    "hoog": 1280
+   },
+   "aangeleverd_als": "foto/theo-breukers.jpg"
   },
   {
    "id": "b0002",
-   "bestand": "foto/trevor-doornbusch.jpg",
-   "thumb": "foto/trevor-doornbusch_t.jpg",
+   "bestand": "web/b0002.jpg",
+   "thumb": "thumb/b0002.jpg",
    "soort": "portret",
    "bijschrift": "Trevor Doornbusch · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -31,12 +39,20 @@
      "id": "trevor-doornbusch",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0002.jpg",
+   "sha256": "950a9ab7e2b45603e02f30fc8aec984c1fe872d5d74daa1a8fde84aee60e0aaf",
+   "formaat": {
+    "breed": 899,
+    "hoog": 1200
+   },
+   "aangeleverd_als": "foto/trevor-doornbusch.jpg"
   },
   {
    "id": "b0003",
-   "bestand": "foto/edhy-zuliani.jpg",
-   "thumb": "foto/edhy-zuliani_t.jpg",
+   "bestand": "web/b0003.jpg",
+   "thumb": "thumb/b0003.jpg",
    "soort": "portret",
    "bijschrift": "Edhy Zuliani · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -46,12 +62,20 @@
      "id": "edhy-zuliani",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0003.jpg",
+   "sha256": "ba03c765da5ab72292b2e3dc8262ff5e6236ee8fa735bcd2cf0b32e79dd81032",
+   "formaat": {
+    "breed": 900,
+    "hoog": 1200
+   },
+   "aangeleverd_als": "foto/edhy-zuliani.jpg"
   },
   {
    "id": "b0004",
-   "bestand": "foto/michael-davis.jpg",
-   "thumb": "foto/michael-davis_t.jpg",
+   "bestand": "web/b0004.jpg",
+   "thumb": "thumb/b0004.jpg",
    "soort": "portret",
    "bijschrift": "Michael Davis · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -61,12 +85,20 @@
      "id": "michael-davis",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0004.jpg",
+   "sha256": "a15cb19670c4afa596512a07817ebc6b11016e78af7c668c5231300df1bcc417",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/michael-davis.jpg"
   },
   {
    "id": "b0005",
-   "bestand": "foto/gabin-blancquart.jpg",
-   "thumb": "foto/gabin-blancquart_t.jpg",
+   "bestand": "web/b0005.jpg",
+   "thumb": "thumb/b0005.jpg",
    "soort": "portret",
    "bijschrift": "Gabin Blancquart · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -76,12 +108,20 @@
      "id": "gabin-blancquart",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0005.jpg",
+   "sha256": "619e48d91ba56f974cc237c7393a211f019ee75ffd78ddb7494217d3e93b5c31",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/gabin-blancquart.jpg"
   },
   {
    "id": "b0006",
-   "bestand": "foto/amir-rais.jpg",
-   "thumb": "foto/amir-rais_t.jpg",
+   "bestand": "web/b0006.jpg",
+   "thumb": "thumb/b0006.jpg",
    "soort": "portret",
    "bijschrift": "Amir Rais · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -91,12 +131,20 @@
      "id": "amir-rais",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0006.jpg",
+   "sha256": "d84ba5661378673d30c3d79ff25e8a2ae331ef59452253258ac65be63e0b06c4",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/amir-rais.jpg"
   },
   {
    "id": "b0007",
-   "bestand": "foto/yousri-el-anbri.jpg",
-   "thumb": "foto/yousri-el-anbri_t.jpg",
+   "bestand": "web/b0007.jpg",
+   "thumb": "thumb/b0007.jpg",
    "soort": "portret",
    "bijschrift": "Yousri El Anbri · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -106,12 +154,20 @@
      "id": "yousri-el-anbri",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0007.jpg",
+   "sha256": "f97115d10d816f1b1584238ee9e5caaf1c3db0abaa075db6401342976442a5b9",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/yousri-el-anbri.jpg"
   },
   {
    "id": "b0008",
-   "bestand": "foto/tristan-schenkhuizen.jpg",
-   "thumb": "foto/tristan-schenkhuizen_t.jpg",
+   "bestand": "web/b0008.jpg",
+   "thumb": "thumb/b0008.jpg",
    "soort": "portret",
    "bijschrift": "Tristan Schenkhuizen · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -121,12 +177,20 @@
      "id": "tristan-schenkhuizen",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0008.jpg",
+   "sha256": "c8a2f2d2670378ef47751d92bf3638c924683413ad59df1c8291eb579767beab",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/tristan-schenkhuizen.jpg"
   },
   {
    "id": "b0009",
-   "bestand": "foto/devy-hendrikx.jpg",
-   "thumb": "foto/devy-hendrikx_t.jpg",
+   "bestand": "web/b0009.jpg",
+   "thumb": "thumb/b0009.jpg",
    "soort": "portret",
    "bijschrift": "Devy Hendrikx · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -136,12 +200,20 @@
      "id": "devy-hendrikx",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0009.jpg",
+   "sha256": "86bcc94e0e447a9e5ce3a747007b03b8d96249358df46b2064ed2c124480bb25",
+   "formaat": {
+    "breed": 899,
+    "hoog": 1200
+   },
+   "aangeleverd_als": "foto/devy-hendrikx.jpg"
   },
   {
    "id": "b0010",
-   "bestand": "foto/youri-schoonderwaldt.jpg",
-   "thumb": "foto/youri-schoonderwaldt_t.jpg",
+   "bestand": "web/b0010.jpg",
+   "thumb": "thumb/b0010.jpg",
    "soort": "portret",
    "bijschrift": "Youri Schoonderwaldt · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -151,12 +223,20 @@
      "id": "youri-schoonderwaldt",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0010.jpg",
+   "sha256": "8daea84bdb9e6b842ce876c404f9ff2b3848d33f1cd3c78dbd25c18dfe3110b2",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/youri-schoonderwaldt.jpg"
   },
   {
    "id": "b0011",
-   "bestand": "foto/raf-vullers.jpg",
-   "thumb": "foto/raf-vullers_t.jpg",
+   "bestand": "web/b0011.jpg",
+   "thumb": "thumb/b0011.jpg",
    "soort": "portret",
    "bijschrift": "Raf Vullers · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -166,12 +246,20 @@
      "id": "raf-vullers",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0011.jpg",
+   "sha256": "481a0a5bc6e3e483ab5ee33c66588b12540c5d9a7e9fe23795ba3311b7429696",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/raf-vullers.jpg"
   },
   {
    "id": "b0012",
-   "bestand": "foto/tijn-joosten.jpg",
-   "thumb": "foto/tijn-joosten_t.jpg",
+   "bestand": "web/b0012.jpg",
+   "thumb": "thumb/b0012.jpg",
    "soort": "portret",
    "bijschrift": "Tijn Joosten · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -181,12 +269,20 @@
      "id": "tijn-joosten",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0012.jpg",
+   "sha256": "4bbd5868f0f0696837290b986cf196a1f05fd7bc523730bf3705688892e30c3e",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/tijn-joosten.jpg"
   },
   {
    "id": "b0013",
-   "bestand": "foto/philip-heise.jpg",
-   "thumb": "foto/philip-heise_t.jpg",
+   "bestand": "web/b0013.jpg",
+   "thumb": "thumb/b0013.jpg",
    "soort": "portret",
    "bijschrift": "Philip Heise · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -196,12 +292,20 @@
      "id": "philip-heise",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0013.jpg",
+   "sha256": "1ce0b7abeb935a954ab3fa0d6492625d95f66587ee9e374122f76084e3a39134",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/philip-heise.jpg"
   },
   {
    "id": "b0014",
-   "bestand": "foto/thomas-janssen.jpg",
-   "thumb": "foto/thomas-janssen_t.jpg",
+   "bestand": "web/b0014.jpg",
+   "thumb": "thumb/b0014.jpg",
    "soort": "portret",
    "bijschrift": "Thomas Janssen · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -211,12 +315,20 @@
      "id": "thomas-janssen",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0014.jpg",
+   "sha256": "441144a6d2d40ad8fbdc2f831a69b280af9b470da034de08077eef0bed2eac95",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/thomas-janssen.jpg"
   },
   {
    "id": "b0015",
-   "bestand": "foto/luis-gorlich.jpg",
-   "thumb": "foto/luis-gorlich_t.jpg",
+   "bestand": "web/b0015.jpg",
+   "thumb": "thumb/b0015.jpg",
    "soort": "portret",
    "bijschrift": "Luis Görlich · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -226,12 +338,20 @@
      "id": "luis-gorlich",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0015.jpg",
+   "sha256": "c706626a7d3bb800304674f44094557d16d3a54f1c9cc15cc09fdbb501fc085e",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/luis-gorlich.jpg"
   },
   {
    "id": "b0016",
-   "bestand": "foto/zidane-taylan.jpg",
-   "thumb": "foto/zidane-taylan_t.jpg",
+   "bestand": "web/b0016.jpg",
+   "thumb": "thumb/b0016.jpg",
    "soort": "portret",
    "bijschrift": "Zidane Taylan · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -241,12 +361,20 @@
      "id": "zidane-taylan",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0016.jpg",
+   "sha256": "610122ac25a512baf63d29e0f7a3bab5c2d837dc6960e742375711d9664903bd",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/zidane-taylan.jpg"
   },
   {
    "id": "b0017",
-   "bestand": "foto/mohammed-odriss.jpg",
-   "thumb": "foto/mohammed-odriss_t.jpg",
+   "bestand": "web/b0017.jpg",
+   "thumb": "thumb/b0017.jpg",
    "soort": "portret",
    "bijschrift": "Mohammed Odriss · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -256,12 +384,20 @@
      "id": "mohammed-odriss",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0017.jpg",
+   "sha256": "005fc63dc4d8b5745b5d81da944bb513ad286915fc5f6278421b6f64772ed891",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/mohammed-odriss.jpg"
   },
   {
    "id": "b0018",
-   "bestand": "foto/matheos-tsigkas.jpg",
-   "thumb": "foto/matheos-tsigkas_t.jpg",
+   "bestand": "web/b0018.jpg",
+   "thumb": "thumb/b0018.jpg",
    "soort": "portret",
    "bijschrift": "Matheos Tsigkas · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -271,12 +407,20 @@
      "id": "matheos-tsigkas",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0018.jpg",
+   "sha256": "e70f3254f78e62ad44bb748576eb41232f613f1240a5c0241683f05b55159753",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/matheos-tsigkas.jpg"
   },
   {
    "id": "b0019",
-   "bestand": "foto/alex-schalk.jpg",
-   "thumb": "foto/alex-schalk_t.jpg",
+   "bestand": "web/b0019.jpg",
+   "thumb": "thumb/b0019.jpg",
    "soort": "portret",
    "bijschrift": "Alex Schalk · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -286,12 +430,20 @@
      "id": "alex-schalk",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0019.jpg",
+   "sha256": "ba52806ba1a1314bca859e30ac3e85a442e7a8dc8364dd91f20fb318db98890c",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/alex-schalk.jpg"
   },
   {
    "id": "b0020",
-   "bestand": "foto/nassim-ait-mouhou.jpg",
-   "thumb": "foto/nassim-ait-mouhou_t.jpg",
+   "bestand": "web/b0020.jpg",
+   "thumb": "thumb/b0020.jpg",
    "soort": "portret",
    "bijschrift": "Nassim Ait Mouhou · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -301,12 +453,20 @@
      "id": "nassim-ait-mouhou",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0020.jpg",
+   "sha256": "66f9a11a3023d20fe6142fbbdfd4b702653cb75ceb74d8e647ffab80bbaa590c",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/nassim-ait-mouhou.jpg"
   },
   {
    "id": "b0021",
-   "bestand": "foto/eanna-clancy.jpg",
-   "thumb": "foto/eanna-clancy_t.jpg",
+   "bestand": "web/b0021.jpg",
+   "thumb": "thumb/b0021.jpg",
    "soort": "portret",
    "bijschrift": "Éanna Clancy · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -316,12 +476,20 @@
      "id": "eanna-clancy",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0021.jpg",
+   "sha256": "9407aef6068864e1f5eff0351bdca91b9f3b4a9acd86ee0aa46bc27cee32426c",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/eanna-clancy.jpg"
   },
   {
    "id": "b0022",
-   "bestand": "foto/lars-de-blok.jpg",
-   "thumb": "foto/lars-de-blok_t.jpg",
+   "bestand": "web/b0022.jpg",
+   "thumb": "thumb/b0022.jpg",
    "soort": "portret",
    "bijschrift": "Lars de Blok · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -331,12 +499,20 @@
      "id": "lars-de-blok",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0022.jpg",
+   "sha256": "81a2678bbc3b904615e7f644f253b74e4290892ed2049964f5c90ca8fc1a3cee",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/lars-de-blok.jpg"
   },
   {
    "id": "b0023",
-   "bestand": "foto/andreas-verstraeten.jpg",
-   "thumb": "foto/andreas-verstraeten_t.jpg",
+   "bestand": "web/b0023.jpg",
+   "thumb": "thumb/b0023.jpg",
    "soort": "portret",
    "bijschrift": "Andreas Verstraeten · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -346,12 +522,20 @@
      "id": "andreas-verstraeten",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0023.jpg",
+   "sha256": "cbbc5e4929ce865173fd8758fda839ad0365070649cb9ba34e564b157a539d62",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/andreas-verstraeten.jpg"
   },
   {
    "id": "b0024",
-   "bestand": "foto/ismail-oulad-m-hand.jpg",
-   "thumb": "foto/ismail-oulad-m-hand_t.jpg",
+   "bestand": "web/b0024.jpg",
+   "thumb": "thumb/b0024.jpg",
    "soort": "portret",
    "bijschrift": "Ismail Oulad M'Hand · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -361,12 +545,20 @@
      "id": "ismail-oulad-m-hand",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0024.jpg",
+   "sha256": "f07c7d33fe122697f852c848b6b572ad18aea34ddfac08531271c89dbbbeca3e",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/ismail-oulad-m-hand.jpg"
   },
   {
    "id": "b0025",
-   "bestand": "foto/leon-schmidt.jpg",
-   "thumb": "foto/leon-schmidt_t.jpg",
+   "bestand": "web/b0025.jpg",
+   "thumb": "thumb/b0025.jpg",
    "soort": "portret",
    "bijschrift": "Leon Schmidt · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -376,12 +568,20 @@
      "id": "leon-schmidt",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0025.jpg",
+   "sha256": "63e5678b9f20eb5c5bd99c69e8d11b975a9dff8b5629bfcc5c380f2623162a69",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/leon-schmidt.jpg"
   },
   {
    "id": "b0026",
-   "bestand": "foto/jay-de-graef.jpg",
-   "thumb": "foto/jay-de-graef_t.jpg",
+   "bestand": "web/b0026.jpg",
+   "thumb": "thumb/b0026.jpg",
    "soort": "portret",
    "bijschrift": "Jay de Graef · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -391,12 +591,20 @@
      "id": "jay-de-graef",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0026.jpg",
+   "sha256": "fa08d6861c5c2c42321f29da2ce9a15df4a864a5c22f56c886113e723b10017b",
+   "formaat": {
+    "breed": 247,
+    "hoog": 330
+   },
+   "aangeleverd_als": "foto/jay-de-graef.jpg"
   },
   {
    "id": "b0027",
-   "bestand": "foto/dean-zandbergen.jpg",
-   "thumb": "foto/dean-zandbergen_t.jpg",
+   "bestand": "web/b0027.jpg",
+   "thumb": "thumb/b0027.jpg",
    "soort": "portret",
    "bijschrift": "Dean Zandbergen · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -406,12 +614,20 @@
      "id": "dean-zandbergen",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0027.jpg",
+   "sha256": "06464414cc6b060d0f2b33599e714942deb5fc94bc69e30f4aab244c9da228cc",
+   "formaat": {
+    "breed": 375,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/dean-zandbergen.jpg"
   },
   {
    "id": "b0028",
-   "bestand": "foto/bjorn-van-zijl.jpg",
-   "thumb": "foto/bjorn-van-zijl_t.jpg",
+   "bestand": "web/b0028.jpg",
+   "thumb": "thumb/b0028.jpg",
    "soort": "portret",
    "bijschrift": "Bjorn van Zijl · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -421,12 +637,20 @@
      "id": "bjorn-van-zijl",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0028.jpg",
+   "sha256": "02bf28511b71f66e58d1de250ac080fa79de3745b2dacf073b8b0becf622c9ae",
+   "formaat": {
+    "breed": 375,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/bjorn-van-zijl.jpg"
   },
   {
    "id": "b0029",
-   "bestand": "foto/lasse-wehmeyer.jpg",
-   "thumb": "foto/lasse-wehmeyer_t.jpg",
+   "bestand": "web/b0029.jpg",
+   "thumb": "thumb/b0029.jpg",
    "soort": "portret",
    "bijschrift": "Lasse Wehmeyer · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -436,12 +660,20 @@
      "id": "lasse-wehmeyer",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0029.jpg",
+   "sha256": "dbe7cb4f09e05e50407f7ae259c4e01d3191c5495e45ace78c4abf2bd84e84b0",
+   "formaat": {
+    "breed": 375,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/lasse-wehmeyer.jpg"
   },
   {
    "id": "b0030",
-   "bestand": "foto/joshua-eijgenraam.jpg",
-   "thumb": "foto/joshua-eijgenraam_t.jpg",
+   "bestand": "web/b0030.jpg",
+   "thumb": "thumb/b0030.jpg",
    "soort": "portret",
    "bijschrift": "Joshua Eijgenraam · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -451,12 +683,20 @@
      "id": "joshua-eijgenraam",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0030.jpg",
+   "sha256": "eb645cd1fc6adc3c739195085e3b2079963f1cd9640a27a40bce2680b1829de1",
+   "formaat": {
+    "breed": 375,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/joshua-eijgenraam.jpg"
   },
   {
    "id": "b0031",
-   "bestand": "foto/navarone-foor.jpg",
-   "thumb": "foto/navarone-foor_t.jpg",
+   "bestand": "web/b0031.jpg",
+   "thumb": "thumb/b0031.jpg",
    "soort": "portret",
    "bijschrift": "Navarone Foor · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -466,12 +706,20 @@
      "id": "navarone-foor",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0031.jpg",
+   "sha256": "6b4083542b6dd746f65bd8c78b5d985436c34871775d32b3e2b31f064c451bdc",
+   "formaat": {
+    "breed": 270,
+    "hoog": 360
+   },
+   "aangeleverd_als": "foto/navarone-foor.jpg"
   },
   {
    "id": "b0032",
-   "bestand": "foto/stefan-kurcinac.jpg",
-   "thumb": "foto/stefan-kurcinac_t.jpg",
+   "bestand": "web/b0032.jpg",
+   "thumb": "thumb/b0032.jpg",
    "soort": "portret",
    "bijschrift": "Stefan Kurcinac · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -481,12 +729,20 @@
      "id": "stefan-kurcinac",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0032.jpg",
+   "sha256": "bc5e914edb70b3b51bec6ac74f98ec0dc5cf17ce26009f18030d033d6e4818d5",
+   "formaat": {
+    "breed": 197,
+    "hoog": 262
+   },
+   "aangeleverd_als": "foto/stefan-kurcinac.jpg"
   },
   {
    "id": "b0033",
-   "bestand": "foto/ger-van-rosmalen.jpg",
-   "thumb": "foto/ger-van-rosmalen_t.jpg",
+   "bestand": "web/b0033.jpg",
+   "thumb": "thumb/b0033.jpg",
    "soort": "portret",
    "bijschrift": "Ger van Rosmalen · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -496,12 +752,20 @@
      "id": "ger-van-rosmalen",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0033.jpg",
+   "sha256": "05e0e3a954d01ec46ee33cbc3ebb9372934fe335df2fc8b083622984b518e95a",
+   "formaat": {
+    "breed": 393,
+    "hoog": 508
+   },
+   "aangeleverd_als": "foto/ger-van-rosmalen.jpg"
   },
   {
    "id": "b0034",
-   "bestand": "foto/dick-advocaat.jpg",
-   "thumb": "foto/dick-advocaat_t.jpg",
+   "bestand": "web/b0034.jpg",
+   "thumb": "thumb/b0034.jpg",
    "soort": "portret",
    "bijschrift": "Dick Advocaat · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -511,12 +775,20 @@
      "id": "dick-advocaat",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0034.jpg",
+   "sha256": "5998fdd5072be8b2ef5d2c2d3dc3387fabb99801ee1e821b0a1067201e2d5fa4",
+   "formaat": {
+    "breed": 382,
+    "hoog": 535
+   },
+   "aangeleverd_als": "foto/dick-advocaat.jpg"
   },
   {
    "id": "b0035",
-   "bestand": "foto/piet-pala.jpg",
-   "thumb": "foto/piet-pala_t.jpg",
+   "bestand": "web/b0035.jpg",
+   "thumb": "thumb/b0035.jpg",
    "soort": "portret",
    "bijschrift": "Piet Pala · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -525,12 +797,20 @@
      "type": "persoon",
      "id": "piet-pala"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0035.jpg",
+   "sha256": "8624322cf90a0065871c98e584dd7d6fd1d43d57b1f60ab00121ad4eac3ff71d",
+   "formaat": {
+    "breed": 427,
+    "hoog": 468
+   },
+   "aangeleverd_als": "foto/piet-pala.jpg"
   },
   {
    "id": "b0036",
-   "bestand": "foto/gijs-nass.jpg",
-   "thumb": "foto/gijs-nass_t.jpg",
+   "bestand": "web/b0036.jpg",
+   "thumb": "thumb/b0036.jpg",
    "soort": "portret",
    "bijschrift": "Gijs Nass · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -540,12 +820,20 @@
      "id": "gijs-nass",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0036.jpg",
+   "sha256": "4e8675a0c6e064e7ea64be65fbfbadeca95282ff24752b34b871e1658c311373",
+   "formaat": {
+    "breed": 426,
+    "hoog": 719
+   },
+   "aangeleverd_als": "foto/gijs-nass.jpg"
   },
   {
    "id": "b0037",
-   "bestand": "foto/jan-klaassens.jpg",
-   "thumb": "foto/jan-klaassens_t.jpg",
+   "bestand": "web/b0037.jpg",
+   "thumb": "thumb/b0037.jpg",
    "soort": "portret",
    "bijschrift": "Jan Klaassens · Foto via Wikimedia Commons",
    "bron": "Wikimedia Commons",
@@ -555,12 +843,20 @@
      "id": "jan-klaassens",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0037.jpg",
+   "sha256": "73fd973b6994da6832dfac5fa79d530687cfca48976025f01d66e50f6801ec96",
+   "formaat": {
+    "breed": 300,
+    "hoog": 390
+   },
+   "aangeleverd_als": "foto/jan-klaassens.jpg"
   },
   {
    "id": "b0038",
-   "bestand": "foto/herman-teeuwen.jpg",
-   "thumb": "foto/herman-teeuwen_t.jpg",
+   "bestand": "web/b0038.jpg",
+   "thumb": "thumb/b0038.jpg",
    "soort": "portret",
    "bijschrift": "Herman Teeuwen · uit ‘Herman, Herman!’ (Gerrit van der Vorst, 2019) · archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -570,12 +866,20 @@
      "id": "herman-teeuwen",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0038.jpg",
+   "sha256": "4d6b049cdcaf2ae4a9b3b447f211f07a8737aee4db16d6eb6305c765132c84fd",
+   "formaat": {
+    "breed": 588,
+    "hoog": 840
+   },
+   "aangeleverd_als": "foto/herman-teeuwen.jpg"
   },
   {
    "id": "b0039",
-   "bestand": "foto/faas-wilkes.jpg",
-   "thumb": "foto/faas-wilkes_t.jpg",
+   "bestand": "web/b0039.jpg",
+   "thumb": "thumb/b0039.jpg",
    "soort": "portret",
    "bijschrift": "Faas Wilkes · Foto via Wikimedia Commons",
    "bron": "Wikimedia Commons",
@@ -585,12 +889,20 @@
      "id": "faas-wilkes",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0039.jpg",
+   "sha256": "ffeb26c5044ae18daa4e55692fef25b2d6dc69f79a8c8aeb651024e11c355459",
+   "formaat": {
+    "breed": 900,
+    "hoog": 1200
+   },
+   "aangeleverd_als": "foto/faas-wilkes.jpg"
   },
   {
    "id": "b0040",
-   "bestand": "foto/willy-kment.jpg",
-   "thumb": "foto/willy-kment_t.jpg",
+   "bestand": "web/b0040.jpg",
+   "thumb": "thumb/b0040.jpg",
    "soort": "portret",
    "bijschrift": "Willy Kment · Foto via Wikimedia Commons",
    "bron": "Wikimedia Commons",
@@ -600,12 +912,20 @@
      "id": "willy-kment",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0040.jpg",
+   "sha256": "397dc7b2ea5669170df1bf9a14b33a78be7029cd1d5c3dfb20ae87b054613be7",
+   "formaat": {
+    "breed": 355,
+    "hoog": 482
+   },
+   "aangeleverd_als": "foto/willy-kment.jpg"
   },
   {
    "id": "b0041",
-   "bestand": "foto/luuk-verheij.jpg",
-   "thumb": "foto/luuk-verheij_t.jpg",
+   "bestand": "web/b0041.jpg",
+   "thumb": "thumb/b0041.jpg",
    "soort": "portret",
    "bijschrift": "Luuk Verheij · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -615,12 +935,20 @@
      "id": "luuk-verheij",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0041.jpg",
+   "sha256": "f813a17246485a2189724788e51d4757bdfc84bb920cfcf2e8596afcf46bb12e",
+   "formaat": {
+    "breed": 900,
+    "hoog": 1125
+   },
+   "aangeleverd_als": "foto/luuk-verheij.jpg"
   },
   {
    "id": "b0042",
-   "bestand": "foto/mikan-jovanovic.jpg",
-   "thumb": "foto/mikan-jovanovic_t.jpg",
+   "bestand": "web/b0042.jpg",
+   "thumb": "thumb/b0042.jpg",
    "soort": "portret",
    "bijschrift": "Mikan Jovanovic (staand, eerste van links)",
    "bron": "archief VVV-Venlo",
@@ -629,12 +957,20 @@
      "type": "persoon",
      "id": "mikan-jovanovic"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0042.jpg",
+   "sha256": "01927734627efeff74977314b75ad95e3ea6f2a706cee4f261af53882c0a44fc",
+   "formaat": {
+    "breed": 399,
+    "hoog": 501
+   },
+   "aangeleverd_als": "foto/mikan-jovanovic.jpg"
   },
   {
    "id": "b0043",
-   "bestand": "foto/jan-de-boer.jpg",
-   "thumb": "foto/jan-de-boer_t.jpg",
+   "bestand": "web/b0043.jpg",
+   "thumb": "thumb/b0043.jpg",
    "soort": "portret",
    "bijschrift": "Jan de Boer · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -644,12 +980,20 @@
      "id": "jan-de-boer",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0043.jpg",
+   "sha256": "184c73b15f692cc12b650fb37e6a816c14d77106991fbb3c2b103b8910485ecd",
+   "formaat": {
+    "breed": 375,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/jan-de-boer.jpg"
   },
   {
    "id": "b0044",
-   "bestand": "foto/delano-van-crooy.jpg",
-   "thumb": "foto/delano-van-crooy_t.jpg",
+   "bestand": "web/b0044.jpg",
+   "thumb": "thumb/b0044.jpg",
    "soort": "portret",
    "bijschrift": "Delano van Crooij · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -659,12 +1003,20 @@
      "id": "delano-van-crooij",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0044.jpg",
+   "sha256": "1968dbf3e57d1a54cdd6a0060f8a83ae64a1ce77ca8c26b11de3a76b8b8d173c",
+   "formaat": {
+    "breed": 375,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/delano-van-crooy.jpg"
   },
   {
    "id": "b0045",
-   "bestand": "foto/pepijn-doesburg.jpg",
-   "thumb": "foto/pepijn-doesburg_t.jpg",
+   "bestand": "web/b0045.jpg",
+   "thumb": "thumb/b0045.jpg",
    "soort": "portret",
    "bijschrift": "Pepijn Doesburg · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -674,12 +1026,20 @@
      "id": "pepijn-doesburg",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0045.jpg",
+   "sha256": "e3bfecc42b97f867a62809ce1666a3970c4bf27cfe5d65c5dd8e547f4bf7ecaf",
+   "formaat": {
+    "breed": 375,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/pepijn-doesburg.jpg"
   },
   {
    "id": "b0046",
-   "bestand": "foto/levi-smans.jpg",
-   "thumb": "foto/levi-smans_t.jpg",
+   "bestand": "web/b0046.jpg",
+   "thumb": "thumb/b0046.jpg",
    "soort": "portret",
    "bijschrift": "Levi Smans · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -689,12 +1049,20 @@
      "id": "levi-smans",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0046.jpg",
+   "sha256": "2bda71c74ecb2f24acb751e77e08862da31915f044c33c8a9f88dee8cdfbef23",
+   "formaat": {
+    "breed": 270,
+    "hoog": 360
+   },
+   "aangeleverd_als": "foto/levi-smans.jpg"
   },
   {
    "id": "b0047",
-   "bestand": "foto/konstantinos-doumtsios.jpg",
-   "thumb": "foto/konstantinos-doumtsios_t.jpg",
+   "bestand": "web/b0047.jpg",
+   "thumb": "thumb/b0047.jpg",
    "soort": "portret",
    "bijschrift": "Konstantinos Doumtsios · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -704,12 +1072,20 @@
      "id": "konstantinos-doumtsios",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0047.jpg",
+   "sha256": "24d59e2bce0f8f83709b2cf9d67b14439ab7a5f047c972747c16dc3c49111dac",
+   "formaat": {
+    "breed": 375,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/konstantinos-doumtsios.jpg"
   },
   {
    "id": "b0048",
-   "bestand": "foto/paul-popperl.jpg",
-   "thumb": "foto/paul-popperl_t.jpg",
+   "bestand": "web/b0048.jpg",
+   "thumb": "thumb/b0048.jpg",
    "soort": "portret",
    "bijschrift": "Paul Pöpperl (rechts) bij zijn presentatie · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -719,12 +1095,20 @@
      "id": "paul-popperl",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0048.jpg",
+   "sha256": "d618bf9283c4eb2c49e22c56b621aa0ae9fe2e4b2e5b0312d3c22ee89f2a5a8c",
+   "formaat": {
+    "breed": 1400,
+    "hoog": 885
+   },
+   "aangeleverd_als": "foto/paul-popperl.jpg"
   },
   {
    "id": "b0049",
-   "bestand": "foto/emmanuel-gyamfi.jpg",
-   "thumb": "foto/emmanuel-gyamfi_t.jpg",
+   "bestand": "web/b0049.jpg",
+   "thumb": "thumb/b0049.jpg",
    "soort": "portret",
    "bijschrift": "Emmanuel Gyamfi · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -734,12 +1118,20 @@
      "id": "emmanuel-gyamfi",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0049.jpg",
+   "sha256": "c8b37d56d941b0bfdf99b743d392d52d544ad083369d462a9e4e234090670a15",
+   "formaat": {
+    "breed": 375,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/emmanuel-gyamfi.jpg"
   },
   {
    "id": "b0050",
-   "bestand": "foto/brian-koglin.jpg",
-   "thumb": "foto/brian-koglin_t.jpg",
+   "bestand": "web/b0050.jpg",
+   "thumb": "thumb/b0050.jpg",
    "soort": "portret",
    "bijschrift": "Brian Koglin · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -749,12 +1141,20 @@
      "id": "brian-koglin",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0050.jpg",
+   "sha256": "0809012f0a1595d4805f344a35038057adcb4a0e04778beea6dca7f03c6434f7",
+   "formaat": {
+    "breed": 270,
+    "hoog": 360
+   },
+   "aangeleverd_als": "foto/brian-koglin.jpg"
   },
   {
    "id": "b0051",
-   "bestand": "foto/kees-de-boer.jpg",
-   "thumb": "foto/kees-de-boer_t.jpg",
+   "bestand": "web/b0051.jpg",
+   "thumb": "thumb/b0051.jpg",
    "soort": "portret",
    "bijschrift": "Kees de Boer · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -763,12 +1163,20 @@
      "type": "persoon",
      "id": "kees-de-boer"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0051.jpg",
+   "sha256": "750e76ee02e4e8a51790cef1fc506a7d5ec6444c6474aa935ec4574f2880c62d",
+   "formaat": {
+    "breed": 375,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/kees-de-boer.jpg"
   },
   {
    "id": "b0052",
-   "bestand": "foto/frans-swinkels.jpg",
-   "thumb": "foto/frans-swinkels_t.jpg",
+   "bestand": "web/b0052.jpg",
+   "thumb": "thumb/b0052.jpg",
    "soort": "portret",
    "bijschrift": "Frans Swinkels",
    "bron": "archief VVV-Venlo",
@@ -778,12 +1186,20 @@
      "id": "frans-swinkels",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0052.jpg",
+   "sha256": "7df8b95abd3c67ca3995e70fd8639001c88e2e38a7966ec7f70863afb3d23a7f",
+   "formaat": {
+    "breed": 330,
+    "hoog": 365
+   },
+   "aangeleverd_als": "foto/frans-swinkels.jpg"
   },
   {
    "id": "b0053",
-   "bestand": "foto/eddy-sobczak.jpg",
-   "thumb": "foto/eddy-sobczak_t.jpg",
+   "bestand": "web/b0053.jpg",
+   "thumb": "thumb/b0053.jpg",
    "soort": "portret",
    "bijschrift": "Eddy Sobczak",
    "bron": "archief VVV-Venlo",
@@ -793,12 +1209,20 @@
      "id": "eddy-sobczak",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0053.jpg",
+   "sha256": "9f27dc4a0006835b53df71774cdd3f83df2a9eb3ed021a2ccf92232b58358319",
+   "formaat": {
+    "breed": 387,
+    "hoog": 516
+   },
+   "aangeleverd_als": "foto/eddy-sobczak.jpg"
   },
   {
    "id": "b0054",
-   "bestand": "foto/huub-vercoulen.jpg",
-   "thumb": "foto/huub-vercoulen_t.jpg",
+   "bestand": "web/b0054.jpg",
+   "thumb": "thumb/b0054.jpg",
    "soort": "wedstrijdfoto",
    "bijschrift": "Huub Vercoulen (rechts) en Johan Cruijff voor het oefenduel FC VVV – FC Barcelona (7 augustus 1976)",
    "bron": "archief VVV-Venlo",
@@ -815,12 +1239,20 @@
      "bijschrift": "Johan Cruijff (links) en Huub Vercoulen voor de aftrap"
     }
    ],
-   "datum": "1976-08-07"
+   "datum": "1976-08-07",
+   "opslag": "r2",
+   "origineel": "originelen/b0054.jpg",
+   "sha256": "e1a997fc7814b6840700191802ef4489851dea1bacef6b0edc492c2e37695212",
+   "formaat": {
+    "breed": 1800,
+    "hoog": 1350
+   },
+   "aangeleverd_als": "foto/huub-vercoulen.jpg"
   },
   {
    "id": "b0055",
-   "bestand": "foto/juul-respen.jpg",
-   "thumb": "foto/juul-respen_t.jpg",
+   "bestand": "web/b0055.jpg",
+   "thumb": "thumb/b0055.jpg",
    "soort": "portret",
    "bijschrift": "Juul Respen · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -830,12 +1262,20 @@
      "id": "juul-respen",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0055.jpg",
+   "sha256": "0975b64cd4a17f1ff72159540c580d009241b6fc38ebb3a1a8a7366e98fe2e1e",
+   "formaat": {
+    "breed": 526,
+    "hoog": 789
+   },
+   "aangeleverd_als": "foto/juul-respen.jpg"
   },
   {
    "id": "b0056",
-   "bestand": "foto/selectie-2026-2027.jpg",
-   "thumb": "foto/selectie-2026-2027_t.jpg",
+   "bestand": "web/b0056.jpg",
+   "thumb": "thumb/b0056.jpg",
    "soort": "teamfoto",
    "bijschrift": "Selectie VVV-Venlo 2026-2027 in het Seacon Stadion - De Koel · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -845,7 +1285,15 @@
      "id": "2026-2027",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0056.jpg",
+   "sha256": "1a87414a09aa72ee2e14ab201db9c3b53db95c3cd16e4e36c21892f3683ddfe4",
+   "formaat": {
+    "breed": 1554,
+    "hoog": 764
+   },
+   "aangeleverd_als": "foto/selectie-2026-2027.jpg"
   },
   {
    "id": "b0057",
@@ -1136,8 +1584,8 @@
   },
   {
    "id": "b0059",
-   "bestand": "foto/selectie-1986-1987.jpg",
-   "thumb": "foto/selectie-1986-1987_t.jpg",
+   "bestand": "web/b0059.jpg",
+   "thumb": "thumb/b0059.jpg",
    "soort": "teamfoto",
    "bijschrift": "Selectie VVV 1986-1987 · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -1147,12 +1595,20 @@
      "id": "1986-1987",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0059.jpg",
+   "sha256": "155bb8a9042588ff1aff8804e48751becdb633dafa32c3a902f1d8e95e94719b",
+   "formaat": {
+    "breed": 1920,
+    "hoog": 1080
+   },
+   "aangeleverd_als": "foto/selectie-1986-1987.jpg"
   },
   {
    "id": "b0060",
-   "bestand": "foto/selectie-1987-1988.jpg",
-   "thumb": "foto/selectie-1987-1988_t.jpg",
+   "bestand": "web/b0060.jpg",
+   "thumb": "thumb/b0060.jpg",
    "soort": "teamfoto",
    "bijschrift": "Selectie VVV 1987-1988 · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -1162,12 +1618,20 @@
      "id": "1987-1988",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0060.jpg",
+   "sha256": "f77248b22abde0dae19966a22f2b7605b017c3cda710fbafe05bdab2c287fe48",
+   "formaat": {
+    "breed": 1920,
+    "hoog": 1080
+   },
+   "aangeleverd_als": "foto/selectie-1987-1988.jpg"
   },
   {
    "id": "b0061",
-   "bestand": "foto/selectie-1988-1989.jpg",
-   "thumb": "foto/selectie-1988-1989_t.jpg",
+   "bestand": "web/b0061.jpg",
+   "thumb": "thumb/b0061.jpg",
    "soort": "teamfoto",
    "bijschrift": "Selectie VVV 1988-1989 · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -1177,12 +1641,20 @@
      "id": "1988-1989",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0061.jpg",
+   "sha256": "79608c141df147b590f4a021081876f2d3317c54341a2f9a34595a650d378f83",
+   "formaat": {
+    "breed": 1920,
+    "hoog": 1080
+   },
+   "aangeleverd_als": "foto/selectie-1988-1989.jpg"
   },
   {
    "id": "b0062",
-   "bestand": "foto/selectie-1989-1990.jpg",
-   "thumb": "foto/selectie-1989-1990_t.jpg",
+   "bestand": "web/b0062.jpg",
+   "thumb": "thumb/b0062.jpg",
    "soort": "teamfoto",
    "bijschrift": "Selectie VVV 1989-1990 · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -1192,12 +1664,20 @@
      "id": "1989-1990",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0062.jpg",
+   "sha256": "72584cd84556801e76443aaacd15bdceff47838964ea4e1f6a3278094c7bc3b2",
+   "formaat": {
+    "breed": 1920,
+    "hoog": 1080
+   },
+   "aangeleverd_als": "foto/selectie-1989-1990.jpg"
   },
   {
    "id": "b0063",
-   "bestand": "foto/selectie-1994-1995.jpg",
-   "thumb": "foto/selectie-1994-1995_t.jpg",
+   "bestand": "web/b0063.jpg",
+   "thumb": "thumb/b0063.jpg",
    "soort": "teamfoto",
    "bijschrift": "Selectie VVV 1994-1995 · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -1207,12 +1687,20 @@
      "id": "1994-1995",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0063.jpg",
+   "sha256": "ffce55054159204981d631542e31f8759556b3cfb869fed71e3dd488f16d767f",
+   "formaat": {
+    "breed": 1920,
+    "hoog": 1080
+   },
+   "aangeleverd_als": "foto/selectie-1994-1995.jpg"
   },
   {
    "id": "b0064",
-   "bestand": "foto/selectie-1955-1956.jpg",
-   "thumb": "foto/selectie-1955-1956_t.jpg",
+   "bestand": "web/b0064.jpg",
+   "thumb": "thumb/b0064.jpg",
    "soort": "teamfoto",
    "bijschrift": "Elftal VVV 1955-1956 · Foto: Anefo / Nationaal Archief (bestanddeel 157-0521)",
    "bron": "Anefo / Nationaal Archief (bestanddeel 157-0521)",
@@ -1222,12 +1710,20 @@
      "id": "1955-1956",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0064.jpg",
+   "sha256": "f513c90be6960bc5191d31cc981104b75210957b48d067de024e9d1ac125d48b",
+   "formaat": {
+    "breed": 1024,
+    "hoog": 738
+   },
+   "aangeleverd_als": "foto/selectie-1955-1956.jpg"
   },
   {
    "id": "b0065",
-   "bestand": "foto/selectie-1958-1959.jpg",
-   "thumb": "foto/selectie-1958-1959_t.jpg",
+   "bestand": "web/b0065.jpg",
+   "thumb": "thumb/b0065.jpg",
    "soort": "teamfoto",
    "bijschrift": "Elftal VVV 1958-1959 met de gewonnen KNVB beker\nstaand van links naar rechts: Graadje Smeets (bestuurslid), Willy Kment (trainer), Karl-Heinz Spikofski, Hans Sleven, Jan Klaassens, Herman Teeuwen, Ton van den Hurk, Hay Steegh, Jan Schatorjé, een bestuurslid, en Jo van Daalen (voorzitter)\nzittend van links naar rechts: Frans Swinkels, Hay Lamberts, Willy Erkens, Gijs Nass, Piet Gubbels, Jos Theuws, Frans de Bruin en keeper Jacky Cordang",
    "bron": "archief VVV-Venlo",
@@ -1302,12 +1798,20 @@
      "type": "persoon",
      "id": "jacky-cordang"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0065.jpg",
+   "sha256": "11738aaa308eca3df786bcf3478ae87eaa48a1ce10334eab2848ba57d7a3153b",
+   "formaat": {
+    "breed": 1150,
+    "hoog": 774
+   },
+   "aangeleverd_als": "foto/selectie-1958-1959.jpg"
   },
   {
    "id": "b0066",
-   "bestand": "foto/selectie-1970-1971.jpg",
-   "thumb": "foto/selectie-1970-1971_t.jpg",
+   "bestand": "web/b0066.jpg",
+   "thumb": "thumb/b0066.jpg",
    "soort": "teamfoto",
    "bijschrift": "FC VVV 1970-1971. Staand v.l.n.r.: J. van Dijk (verzorger), J. Verbong, H. Schuurs, H. Vercoulen, J. Hermans, W. Smets, M. Teeuwen en J. Hendriks. Gehurkt v.l.n.r.: W. Janssen, H. Heynen, H. Stoter, J. Simons, P. Schroemges, A. Burhenne en S. Jacobs",
    "bron": "archief VVV-Venlo",
@@ -1387,7 +1891,15 @@
      "id": "ves-jacobs",
      "positie": "gehurkt, 7e van links"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0066.jpg",
+   "sha256": "53a864b534e4561f742ce66360cbc2afc9b10a0eaa22d0938092932ed2c4a68a",
+   "formaat": {
+    "breed": 2000,
+    "hoog": 1414
+   },
+   "aangeleverd_als": "foto/selectie-1970-1971.jpg"
   },
   {
    "id": "b0067",
@@ -1496,8 +2008,8 @@
   },
   {
    "id": "b0068",
-   "bestand": "foto/selectie-1972-1973.jpg",
-   "thumb": "foto/selectie-1972-1973_t.jpg",
+   "bestand": "web/b0068.jpg",
+   "thumb": "thumb/b0068.jpg",
    "soort": "teamfoto",
    "bijschrift": "Selectie FC VVV 1972-1973 op de trappen van De Koel · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -1507,12 +2019,20 @@
      "id": "1972-1973",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0068.jpg",
+   "sha256": "6ae55de1f9aa4f716c0c59c9ccd1d6d677cf2d9d4b7afc21aa16cbbff6fec976",
+   "formaat": {
+    "breed": 1358,
+    "hoog": 1920
+   },
+   "aangeleverd_als": "foto/selectie-1972-1973.jpg"
   },
   {
    "id": "b0069",
-   "bestand": "foto/selectie-1974-1975.jpg",
-   "thumb": "foto/selectie-1974-1975_t.jpg",
+   "bestand": "web/b0069.jpg",
+   "thumb": "thumb/b0069.jpg",
    "soort": "teamfoto",
    "bijschrift": "Selectie VVV 1974-1975 · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -1522,12 +2042,20 @@
      "id": "1974-1975",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0069.jpg",
+   "sha256": "6c74eec04725ba0b77ab0c739a8c242f03ed3759d8d97a3b900e4ab7d3e85814",
+   "formaat": {
+    "breed": 1484,
+    "hoog": 1092
+   },
+   "aangeleverd_als": "foto/selectie-1974-1975.jpg"
   },
   {
    "id": "b0070",
-   "bestand": "foto/selectie-1975-1976.jpg",
-   "thumb": "foto/selectie-1975-1976_t.jpg",
+   "bestand": "web/b0070.jpg",
+   "thumb": "thumb/b0070.jpg",
    "soort": "teamfoto",
    "bijschrift": "Selectie VVV 1975-1976 · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -1537,7 +2065,15 @@
      "id": "1975-1976",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0070.jpg",
+   "sha256": "2f1cf748a1b19bb651e79d235a29b265b7a08c8134401b54e4d788e3900d33b2",
+   "formaat": {
+    "breed": 1216,
+    "hoog": 1092
+   },
+   "aangeleverd_als": "foto/selectie-1975-1976.jpg"
   },
   {
    "id": "b0071",
@@ -1682,8 +2218,8 @@
   },
   {
    "id": "b0072",
-   "bestand": "foto/selectie-1982-1983.jpg",
-   "thumb": "foto/selectie-1982-1983_t.jpg",
+   "bestand": "web/b0072.jpg",
+   "thumb": "thumb/b0072.jpg",
    "soort": "teamfoto",
    "bijschrift": "Selectie FC VVV 1982-1983 · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -1693,12 +2229,20 @@
      "id": "1982-1983",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0072.jpg",
+   "sha256": "a66012fe6dcff8d22d2c779353ad73d5c5ff8921bb27d49266f98b886a65ded7",
+   "formaat": {
+    "breed": 1458,
+    "hoog": 866
+   },
+   "aangeleverd_als": "foto/selectie-1982-1983.jpg"
   },
   {
    "id": "b0073",
-   "bestand": "foto/selectie-1981-1982.jpg",
-   "thumb": "foto/selectie-1981-1982_t.jpg",
+   "bestand": "web/b0073.jpg",
+   "thumb": "thumb/b0073.jpg",
    "soort": "teamfoto",
    "bijschrift": "FC VVV 1981-1982. Achter v.l.n.r.: Sef Vergoossen (trainer), Mario Verlijsdonk, Gé de Renett, Tom Tullemans, Jos Strijkers, Henk Janssen, Mat Bours, Ton van Veggel (masseur). Midden v.l.n.r.: Theo Janssen (manager), Isaac Nunumete, Heinz Mostert, Hans Billekens, Jo Levels, Bert Riether, Frans Nijssen, Wiel Teeuwen (elftalleider). Voor v.l.n.r.: Jos Luhukay, Peter Ressel, Jos Rutten, Glenn Goulding, Ger van Rosmalen, Hans Mewiss, Wil Bothmer, Hans Coort · Foto: Piet van der Klooster / Voetbal International",
    "bron": "Piet van der Klooster / Voetbal International",
@@ -1823,12 +2367,20 @@
      "id": "hans-coort",
      "positie": "voor, 8e van links"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0073.jpg",
+   "sha256": "daeb15c39c90c3d5c6481ce3b680e31015ecf56103fb8821144251e7d67ce480",
+   "formaat": {
+    "breed": 1191,
+    "hoog": 768
+   },
+   "aangeleverd_als": "foto/selectie-1981-1982.jpg"
   },
   {
    "id": "b0074",
-   "bestand": "foto/selectie-1980-1981.jpg",
-   "thumb": "foto/selectie-1980-1981_t.jpg",
+   "bestand": "web/b0074.jpg",
+   "thumb": "thumb/b0074.jpg",
    "soort": "teamfoto",
    "bijschrift": "FC VVV 1980-1981. Staand v.r.n.l.: Ton van Veggel (masseur), Hans Coort, Ger van Rosmalen, Harrie Schreurs, Heinz Mostert, Tom Tullemans, Jos Strijkers, Hans Billekens, Henk Janssen, Frans Nijssen, Mario Verlijsdonk. Zittend v.r.n.l.: Stanley Bish, Mat Bours, Wil Bothmer, Huub van Aken (manager), Jan Morsing (hoofdtrainer), Stefan Kurcinak, Isaak Nunumete en Klaus Zedler · Foto: Piet van der Klooster / Voetbal International",
    "bron": "Piet van der Klooster / Voetbal International",
@@ -1928,12 +2480,20 @@
      "id": "klaus-zedler",
      "positie": "zittend, 1e van links"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0074.jpg",
+   "sha256": "b5e1ede7c14424fee69dd41f562905b867f4cbb92a1ae19945f19aa8f613ab13",
+   "formaat": {
+    "breed": 1189,
+    "hoog": 768
+   },
+   "aangeleverd_als": "foto/selectie-1980-1981.jpg"
   },
   {
    "id": "b0075",
-   "bestand": "foto/selectie-1978-1979.jpg",
-   "thumb": "foto/selectie-1978-1979_t.jpg",
+   "bestand": "web/b0075.jpg",
+   "thumb": "thumb/b0075.jpg",
    "soort": "teamfoto",
    "bijschrift": "Selectie FC VVV 1978-1979 · Foto: ANP (archief VVV-Venlo)",
    "bron": "ANP (archief VVV-Venlo)",
@@ -1943,12 +2503,20 @@
      "id": "1978-1979",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0075.jpg",
+   "sha256": "5fa0f1281779171947d8c87e5fd871bc98b20f919ca551e5fbbeb34efb3a324d",
+   "formaat": {
+    "breed": 1458,
+    "hoog": 900
+   },
+   "aangeleverd_als": "foto/selectie-1978-1979.jpg"
   },
   {
    "id": "b0076",
-   "bestand": "foto/selectie-1979-1980.jpg",
-   "thumb": "foto/selectie-1979-1980_t.jpg",
+   "bestand": "web/b0076.jpg",
+   "thumb": "thumb/b0076.jpg",
    "soort": "teamfoto",
    "bijschrift": "Selectie FC VVV 1979-1980 · Foto: archief VVV-Venlo",
    "bron": "archief VVV-Venlo",
@@ -1958,12 +2526,20 @@
      "id": "1979-1980",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0076.jpg",
+   "sha256": "e736d21dd7a078ef07abed876a2ab0cb460f3ec6c4a1aae046f48945a454e225",
+   "formaat": {
+    "breed": 1816,
+    "hoog": 1169
+   },
+   "aangeleverd_als": "foto/selectie-1979-1980.jpg"
   },
   {
    "id": "b0077",
-   "bestand": "foto/selectie-2016-2017.jpg",
-   "thumb": "foto/selectie-2016-2017_t.jpg",
+   "bestand": "web/b0077.jpg",
+   "thumb": "thumb/b0077.jpg",
    "soort": "teamfoto",
    "bijschrift": "Selectie VVV-Venlo 2016-2017 in De Koel · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -1973,12 +2549,20 @@
      "id": "2016-2017",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0077.jpg",
+   "sha256": "fcc71e1b7e06ae537563a252ea441fd393fbb3a730803152db6e496e820ffffc",
+   "formaat": {
+    "breed": 960,
+    "hoog": 508
+   },
+   "aangeleverd_als": "foto/selectie-2016-2017.jpg"
   },
   {
    "id": "b0078",
-   "bestand": "foto/selectie-2019-2020.jpg",
-   "thumb": "foto/selectie-2019-2020_t.jpg",
+   "bestand": "web/b0078.jpg",
+   "thumb": "thumb/b0078.jpg",
    "soort": "teamfoto",
    "bijschrift": "Selectie VVV-Venlo 2019-2020 in De Koel · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -1988,7 +2572,15 @@
      "id": "2019-2020",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0078.jpg",
+   "sha256": "8fad67a553aabe51e4efbd5a03a41b647eb5db0e6d4f3ce0d71819f07738085a",
+   "formaat": {
+    "breed": 365,
+    "hoog": 243
+   },
+   "aangeleverd_als": "foto/selectie-2019-2020.jpg"
   },
   {
    "id": "b0079",
@@ -2665,8 +3257,8 @@
   },
   {
    "id": "b0137",
-   "bestand": "foto/joe-julian.jpg",
-   "thumb": "foto/joe-julian_t.jpg",
+   "bestand": "web/b0137.jpg",
+   "thumb": "thumb/b0137.jpg",
    "soort": "portret",
    "bijschrift": "Joe Julian (Joseph William Julian), trainer van VVV in 1930-31. Portret uit zijn tijd als speler in Engeland.",
    "bron": "oud gedrukt portret (herkomst nog aan te vullen, vermoedelijk via Wikipedia)",
@@ -2677,12 +3269,20 @@
      "id": "joe-julian",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0137.jpg",
+   "sha256": "75b721e917c2a517ce1a633e08b7145d9393b079bf29058fd4fc031d28f8f716",
+   "formaat": {
+    "breed": 310,
+    "hoog": 441
+   },
+   "aangeleverd_als": "foto/joe-julian.jpg"
   },
   {
    "id": "b0138",
-   "bestand": "foto/limburgia-vvv-1954.jpg",
-   "thumb": "foto/limburgia-vvv-1954_t.jpg",
+   "bestand": "web/b0138.jpg",
+   "thumb": "thumb/b0138.jpg",
    "soort": "wedstrijdfoto",
    "bijschrift": "Limburgia – VVV (3-1), KNVB-competitie, 12 september 1954, in Brunssum. Doelman Sef Tilmans vangt de bal; in het midden Harrie Steegh, rechts Gijs Nass (nummer 6). Op de achtergrond de schachttoren van de Staatsmijn Hendrik.",
    "datum": "1954-09-12",
@@ -2713,7 +3313,15 @@
      "type": "seizoen",
      "id": "1954-1955"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0138.jpg",
+   "sha256": "a61ef0848d25aedfe41fb8d3f1bb55cfffd24e5d0e64e285de992d19f840584d",
+   "formaat": {
+    "breed": 1144,
+    "hoog": 738
+   },
+   "aangeleverd_als": "foto/limburgia-vvv-1954.jpg"
   },
   {
    "id": "b0139",
@@ -19946,8 +20554,8 @@
   },
   {
    "id": "b0804",
-   "bestand": "foto/kees-de-boer-portret.jpg",
-   "thumb": "foto/kees-de-boer-portret_t.jpg",
+   "bestand": "web/b0804.jpg",
+   "thumb": "thumb/b0804.jpg",
    "soort": "portret",
    "bijschrift": "Kees de Boer · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -19957,12 +20565,20 @@
      "id": "kees-de-boer",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0804.jpg",
+   "sha256": "96b7a17caf6aa2dfa18776f6960fa88c1da2393157dfea7e90760b01415b58ea",
+   "formaat": {
+    "breed": 300,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/kees-de-boer-portret.jpg"
   },
   {
    "id": "b0805",
-   "bestand": "foto/sven-braken.jpg",
-   "thumb": "foto/sven-braken_t.jpg",
+   "bestand": "web/b0805.jpg",
+   "thumb": "thumb/b0805.jpg",
    "soort": "portret",
    "bijschrift": "Sven Braken · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -19972,7 +20588,15 @@
      "id": "sven-braken",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b0805.jpg",
+   "sha256": "6da191bfc6fcc0eedaad5b2cd4057a65526d8c636771d30e9b2daf92bed42a41",
+   "formaat": {
+    "breed": 300,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/sven-braken.jpg"
   },
   {
    "id": "b0806",
@@ -31474,8 +32098,8 @@
   },
   {
    "id": "b1261",
-   "bestand": "foto/marinus-dijkhuizen.jpg",
-   "thumb": "foto/marinus-dijkhuizen_t.jpg",
+   "bestand": "web/b1261.jpg",
+   "thumb": "thumb/b1261.jpg",
    "soort": "portret",
    "bijschrift": "Marinus Dijkhuizen, trainer van VVV-Venlo · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -31485,7 +32109,15 @@
      "id": "marinus-dijkhuizen",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b1261.jpg",
+   "sha256": "2f2743ee76686e953f73af423376fc11642859431ea78da761f308711422bb07",
+   "formaat": {
+    "breed": 900,
+    "hoog": 1200
+   },
+   "aangeleverd_als": "foto/marinus-dijkhuizen.jpg"
   },
   {
    "id": "b1262",
@@ -33915,8 +34547,8 @@
   },
   {
    "id": "b1351",
-   "bestand": "foto/vvv-1930-1931-sigarettenplaatje.jpg",
-   "thumb": "foto/vvv-1930-1931-sigarettenplaatje_t.jpg",
+   "bestand": "web/b1351.jpg",
+   "thumb": "thumb/b1351.jpg",
    "soort": "teamfoto",
    "bijschrift": "Het elftal van V.V.V. Venlo (zuidelijke tweede klasse) in het seizoen 1930-31, op een sigarettenplaatje met het geel-zwarte clubschild. Op de achterkant staan als spelers: Ruisenaars, J. Heger, Holla, Albers, Odermat, H. Heger, Haenen, P. Annemans, v.d. Perre, Vijgeboom en Driessen; wie wie is op de foto staat er niet bij.",
    "bron": "Sigarettenplaatje nr. 364, serie 'Voetbal Competitie 1930/31' van N.V. The Vittoria Egyptian Cigarette Company (Rotterdam); privécollectie",
@@ -33930,12 +34562,20 @@
      "id": "1930-1931",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b1351.jpg",
+   "sha256": "673779d709af0b1331db3acadacbbe5f55c99c7a7b274cf8b5e80288d915cbed",
+   "formaat": {
+    "breed": 1600,
+    "hoog": 868
+   },
+   "aangeleverd_als": "foto/vvv-1930-1931-sigarettenplaatje.jpg"
   },
   {
    "id": "b1352",
-   "bestand": "foto/vvv-1930-1931-sigarettenplaatje-achterkant.jpg",
-   "thumb": "foto/vvv-1930-1931-sigarettenplaatje-achterkant_t.jpg",
+   "bestand": "web/b1352.jpg",
+   "thumb": "thumb/b1352.jpg",
    "soort": "document",
    "bijschrift": "Achterkant van sigarettenplaatje nr. 364 (zie b1351): 'Voetbal Competitie 1930/31 – V.V.V. Venlo, Venlo, zuid. 2e kl.' met de namen Ruisenaars, J. Heger, Holla, Albers, Odermat, H. Heger, Haenen, P. Annemans, v.d. Perre, Vijgeboom en Driessen. De serie is genummerd van 241 tot 396.",
    "bron": "Sigarettenplaatje nr. 364, serie 'Voetbal Competitie 1930/31' van N.V. The Vittoria Egyptian Cigarette Company (Rotterdam); privécollectie",
@@ -33948,12 +34588,20 @@
      "type": "seizoen",
      "id": "1930-1931"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b1352.jpg",
+   "sha256": "a6ca61e46f227711f7cff2253215bc32f81c1aa0393f2da94deaec8418d8f6a1",
+   "formaat": {
+    "breed": 1587,
+    "hoog": 981
+   },
+   "aangeleverd_als": "foto/vvv-1930-1931-sigarettenplaatje-achterkant.jpg"
   },
   {
    "id": "b1353",
-   "bestand": "foto/piet-pala-voetbalplaatje.jpg",
-   "thumb": "foto/piet-pala-voetbalplaatje_t.jpg",
+   "bestand": "web/b1353.jpg",
+   "thumb": "thumb/b1353.jpg",
    "soort": "portret",
    "bijschrift": "Piet Pala in het rood-witte shirt van FC VVV, op een voetbalplaatje (tweede helft jaren zeventig)",
    "bron": "voetbalplaatje \"Piet Pala – FC VVV\"; privécollectie",
@@ -33967,12 +34615,20 @@
      "id": "piet-pala",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b1353.jpg",
+   "sha256": "32b41f35fa794940133027efde5686f22d317a33da2d6ce62260d1b066ea58ee",
+   "formaat": {
+    "breed": 900,
+    "hoog": 1200
+   },
+   "aangeleverd_als": "foto/piet-pala-voetbalplaatje.jpg"
   },
   {
    "id": "b1354",
-   "bestand": "foto/mario-verlijsdonk-voetbalplaatje.jpg",
-   "thumb": "foto/mario-verlijsdonk-voetbalplaatje_t.jpg",
+   "bestand": "web/b1354.jpg",
+   "thumb": "thumb/b1354.jpg",
    "soort": "portret",
    "bijschrift": "Mario Verlijsdonk in het rood-witte shirt van FC VVV, op een voetbalplaatje (begin jaren tachtig)",
    "bron": "voetbalplaatje \"Mario Verlijsdonk – FC VVV\"; privécollectie",
@@ -33986,12 +34642,20 @@
      "id": "mario-verlijsdonk",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b1354.jpg",
+   "sha256": "98c7fea01afab0a72ef087ed1dbedbf4b77283b5230af6978e8ea4de53c030e5",
+   "formaat": {
+    "breed": 900,
+    "hoog": 1200
+   },
+   "aangeleverd_als": "foto/mario-verlijsdonk-voetbalplaatje.jpg"
   },
   {
    "id": "b1355",
-   "bestand": "foto/willy-bothmer-voetbalplaatje.jpg",
-   "thumb": "foto/willy-bothmer-voetbalplaatje_t.jpg",
+   "bestand": "web/b1355.jpg",
+   "thumb": "thumb/b1355.jpg",
    "soort": "portret",
    "bijschrift": "Willy Bothmer (op het plaatje: Wil Bothmer) in het rood-witte shirt van FC VVV, op een voetbalplaatje (begin jaren tachtig)",
    "bron": "voetbalplaatje \"Willy Bothmer – FC VVV\"; privécollectie",
@@ -34005,12 +34669,20 @@
      "id": "willy-bothmer",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b1355.jpg",
+   "sha256": "264398bb89b410986fcdcc18ab93b327cbaa5b2faaab470c5bb17e56fb15570c",
+   "formaat": {
+    "breed": 900,
+    "hoog": 1200
+   },
+   "aangeleverd_als": "foto/willy-bothmer-voetbalplaatje.jpg"
   },
   {
    "id": "b1356",
-   "bestand": "foto/mikan-jovanovic-voetbalplaatje.jpg",
-   "thumb": "foto/mikan-jovanovic-voetbalplaatje_t.jpg",
+   "bestand": "web/b1356.jpg",
+   "thumb": "thumb/b1356.jpg",
    "soort": "portret",
    "bijschrift": "Mikan Jovanovic in het rood-witte shirt van FC VVV, op een voetbalplaatje (tweede helft jaren zeventig)",
    "bron": "voetbalplaatje \"Mikan Jovanovic – FC VVV\"; privécollectie",
@@ -34024,12 +34696,20 @@
      "id": "mikan-jovanovic",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b1356.jpg",
+   "sha256": "96318d083ad746e8f86f791745ebaf3589833766bf7440c96ce8ab52f50b9a81",
+   "formaat": {
+    "breed": 900,
+    "hoog": 1200
+   },
+   "aangeleverd_als": "foto/mikan-jovanovic-voetbalplaatje.jpg"
   },
   {
    "id": "b1357",
-   "bestand": "foto/vvv-1955-elftal.jpg",
-   "thumb": "foto/vvv-1955-elftal_t.jpg",
+   "bestand": "web/b1357.jpg",
+   "thumb": "thumb/b1357.jpg",
    "soort": "teamfoto",
    "datum": "1955",
    "bijschrift": "Elftalfoto van V.V.V. uit 1955 (op de voorkant 'V.V.V.', op de achterkant alleen '1955'), in het witte shirt met de zwarte V en geringde kousen. Namen staan er niet bij.",
@@ -34044,12 +34724,20 @@
      "type": "seizoen",
      "id": "1955-1956"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b1357.jpg",
+   "sha256": "b54dd684af945ca0ba9b51542ba115a06767a868009486070b2310a97448bdb8",
+   "formaat": {
+    "breed": 1600,
+    "hoog": 1050
+   },
+   "aangeleverd_als": "foto/vvv-1955-elftal.jpg"
   },
   {
    "id": "b1358",
-   "bestand": "foto/vvv-1960-1961-plaatje.jpg",
-   "thumb": "foto/vvv-1960-1961-plaatje_t.jpg",
+   "bestand": "web/b1358.jpg",
+   "thumb": "thumb/b1358.jpg",
    "soort": "teamfoto",
    "bijschrift": "Elftal van V.V.V. op een voetbalplaatje, vermoedelijk seizoen 1960-61 (Slaats kwam in 1960 en Teeuwen vertrok in 1961). Op de achterkant genoemd: Swinkels, Teeuwen, Nass, v.d. Hurk, Lamberts, Orval, Schatorjé, Slaats, de Meulemeester, Heinen en de Bruin; wie wie is staat er niet bij.",
    "bron": "voetbalplaatje \"V.V.V. – Holland\" uit een serie van 56 internationaal bekende elftallen (Printed in Holland); privécollectie",
@@ -34106,12 +34794,20 @@
      "type": "persoon",
      "id": "frans-de-bruin"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b1358.jpg",
+   "sha256": "2d352e3392d5522ed83404e0675f74a60979d0fcc77a92e98501f4d5a6b6c3ac",
+   "formaat": {
+    "breed": 1600,
+    "hoog": 1038
+   },
+   "aangeleverd_als": "foto/vvv-1960-1961-plaatje.jpg"
   },
   {
    "id": "b1359",
-   "bestand": "foto/vvv-1960-1961-plaatje-achterkant.jpg",
-   "thumb": "foto/vvv-1960-1961-plaatje-achterkant_t.jpg",
+   "bestand": "web/b1359.jpg",
+   "thumb": "thumb/b1359.jpg",
    "soort": "document",
    "bijschrift": "Achterkant van het voetbalplaatje b1358: 'V.V.V. – Holland / Hollande / Holland' met de namen Swinkels, Teeuwen, Nass, v.d. Hurk, Lamberts, Orval, Schatorjé, Slaats, de Meulemeester, Heinen en de Bruin; de serie bestaat uit 56 internationaal bekende elftallen.",
    "bron": "voetbalplaatje \"V.V.V. – Holland\" uit een serie van 56 internationaal bekende elftallen (Printed in Holland); privécollectie",
@@ -34124,12 +34820,20 @@
      "type": "seizoen",
      "id": "1960-1961"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b1359.jpg",
+   "sha256": "fd9da64391213c37e045282dcb89a3124eb876a9e9bedc066020d0f9381dea0f",
+   "formaat": {
+    "breed": 1600,
+    "hoog": 1067
+   },
+   "aangeleverd_als": "foto/vvv-1960-1961-plaatje-achterkant.jpg"
   },
   {
    "id": "b1360",
-   "bestand": "foto/kwartet-dik-herman-teeuwen.jpg",
-   "thumb": "foto/kwartet-dik-herman-teeuwen_t.jpg",
+   "bestand": "web/b1360.jpg",
+   "thumb": "thumb/b1360.jpg",
    "soort": "overig",
    "bijschrift": "Karikatuur van Herman Teeuwen op een kwartetkaart (kwartet 'V.V.V.': Piet Gubbels, Jan Klaassens, Herman Teeuwen en Faas Wilkes), getekend door Dik Duyvensteijn. Uit de tijd dat Faas Wilkes bij VVV speelde (1956-1958).",
    "bron": "kwartetspel met tekeningen van Dik Duyvensteijn (gesigneerd \"Dik\"); privécollectie",
@@ -34144,12 +34848,20 @@
      "type": "persoon",
      "id": "herman-teeuwen"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b1360.jpg",
+   "sha256": "ff2280ae24b522dabc725b2560f60139c80468d3919560c12da0ba68b8fe6263",
+   "formaat": {
+    "breed": 750,
+    "hoog": 1200
+   },
+   "aangeleverd_als": "foto/kwartet-dik-herman-teeuwen.jpg"
   },
   {
    "id": "b1361",
-   "bestand": "foto/kwartet-dik-faas-wilkes.jpg",
-   "thumb": "foto/kwartet-dik-faas-wilkes_t.jpg",
+   "bestand": "web/b1361.jpg",
+   "thumb": "thumb/b1361.jpg",
    "soort": "overig",
    "bijschrift": "Karikatuur van Faas Wilkes op een kwartetkaart (kwartet 'V.V.V.': Piet Gubbels, Jan Klaassens, Herman Teeuwen en Faas Wilkes), getekend door Dik Duyvensteijn. Uit de tijd dat Faas Wilkes bij VVV speelde (1956-1958).",
    "bron": "kwartetspel met tekeningen van Dik Duyvensteijn (gesigneerd \"Dik\"); privécollectie",
@@ -34164,12 +34876,20 @@
      "type": "persoon",
      "id": "faas-wilkes"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b1361.jpg",
+   "sha256": "114e453200f6610e4432135bc57610532bb1733e01cd5639c3f0ad4b0f5bf314",
+   "formaat": {
+    "breed": 750,
+    "hoog": 1200
+   },
+   "aangeleverd_als": "foto/kwartet-dik-faas-wilkes.jpg"
   },
   {
    "id": "b1362",
-   "bestand": "foto/kwartet-dik-piet-gubbels.jpg",
-   "thumb": "foto/kwartet-dik-piet-gubbels_t.jpg",
+   "bestand": "web/b1362.jpg",
+   "thumb": "thumb/b1362.jpg",
    "soort": "overig",
    "bijschrift": "Karikatuur van Piet Gubbels op een kwartetkaart (kwartet 'V.V.V.': Piet Gubbels, Jan Klaassens, Herman Teeuwen en Faas Wilkes), getekend door Dik Duyvensteijn. Uit de tijd dat Faas Wilkes bij VVV speelde (1956-1958).",
    "bron": "kwartetspel met tekeningen van Dik Duyvensteijn (gesigneerd \"Dik\"); privécollectie",
@@ -34184,7 +34904,15 @@
      "type": "persoon",
      "id": "piet-gubbels"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b1362.jpg",
+   "sha256": "2c0cc5ed14fdb3c161a83cbadd756da6b795b16698b8c2a2d1cc8c37a71b61db",
+   "formaat": {
+    "breed": 731,
+    "hoog": 1200
+   },
+   "aangeleverd_als": "foto/kwartet-dik-piet-gubbels.jpg"
   },
   {
    "id": "b1363",
@@ -78182,8 +78910,8 @@
   },
   {
    "id": "b2665",
-   "bestand": "foto/sylian-mokono.jpg",
-   "thumb": "foto/sylian-mokono_t.jpg",
+   "bestand": "web/b2665.jpg",
+   "thumb": "thumb/b2665.jpg",
    "soort": "portret",
    "bijschrift": "Sylian Mokono · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -78195,12 +78923,20 @@
      "id": "sylian-mokono",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b2665.jpg",
+   "sha256": "ff6cbbc1b80496aeea5661c945580552c9d80ebad9ff5fee0344ffc786ec333a",
+   "formaat": {
+    "breed": 400,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/sylian-mokono.jpg"
   },
   {
    "id": "b2666",
-   "bestand": "foto/diego-van-zutphen.jpg",
-   "thumb": "foto/diego-van-zutphen_t.jpg",
+   "bestand": "web/b2666.jpg",
+   "thumb": "thumb/b2666.jpg",
    "soort": "portret",
    "bijschrift": "Diego van Zutphen · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -78212,12 +78948,20 @@
      "id": "diego-van-zutphen",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b2666.jpg",
+   "sha256": "b65685c97ca688a47d7faecd6171a77e9786f0ea35c7b63ca2defe3bab4ebdcf",
+   "formaat": {
+    "breed": 730,
+    "hoog": 726
+   },
+   "aangeleverd_als": "foto/diego-van-zutphen.jpg"
   },
   {
    "id": "b2667",
-   "bestand": "foto/driess-saddiki.jpg",
-   "thumb": "foto/driess-saddiki_t.jpg",
+   "bestand": "web/b2667.jpg",
+   "thumb": "thumb/b2667.jpg",
    "soort": "portret",
    "bijschrift": "Driess Saddiki · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -78229,12 +78973,20 @@
      "id": "driess-saddiki",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b2667.jpg",
+   "sha256": "0eef07cbbe7ad29016274811c2e7f795eca10242761bbf21e3a3b0dd146a7d93",
+   "formaat": {
+    "breed": 400,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/driess-saddiki.jpg"
   },
   {
    "id": "b2668",
-   "bestand": "foto/jorn-triep.jpg",
-   "thumb": "foto/jorn-triep_t.jpg",
+   "bestand": "web/b2668.jpg",
+   "thumb": "thumb/b2668.jpg",
    "soort": "portret",
    "bijschrift": "Jorn Triep · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -78246,12 +78998,20 @@
      "id": "jorn-triep",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b2668.jpg",
+   "sha256": "68d96b3c94edbc4ad4360ef03f3ec53d4d9353952339259d8bdc3b67b8878bf4",
+   "formaat": {
+    "breed": 399,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/jorn-triep.jpg"
   },
   {
    "id": "b2669",
-   "bestand": "foto/yousri-sbai.jpg",
-   "thumb": "foto/yousri-sbai_t.jpg",
+   "bestand": "web/b2669.jpg",
+   "thumb": "thumb/b2669.jpg",
    "soort": "portret",
    "bijschrift": "Yousri Sbai · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -78263,12 +79023,20 @@
      "id": "yousri-sbai",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b2669.jpg",
+   "sha256": "58e39106f13e40e532acb90260feec2bf153312023c0743254301f9b496b0edd",
+   "formaat": {
+    "breed": 495,
+    "hoog": 619
+   },
+   "aangeleverd_als": "foto/yousri-sbai.jpg"
   },
   {
    "id": "b2670",
-   "bestand": "foto/diego-van-oorschot.jpg",
-   "thumb": "foto/diego-van-oorschot_t.jpg",
+   "bestand": "web/b2670.jpg",
+   "thumb": "thumb/b2670.jpg",
    "soort": "portret",
    "bijschrift": "Diego van Oorschot · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -78280,12 +79048,20 @@
      "id": "diego-van-oorschot",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b2670.jpg",
+   "sha256": "8376124b7db2862ff0bd6f9420755821f08da32c17e51ac711e019e98ee008c0",
+   "formaat": {
+    "breed": 595,
+    "hoog": 1000
+   },
+   "aangeleverd_als": "foto/diego-van-oorschot.jpg"
   },
   {
    "id": "b2671",
-   "bestand": "foto/maarten-van-grootel.jpg",
-   "thumb": "foto/maarten-van-grootel_t.jpg",
+   "bestand": "web/b2671.jpg",
+   "thumb": "thumb/b2671.jpg",
    "soort": "wedstrijdfoto",
    "bijschrift": "Maarten van Grootel · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -78297,12 +79073,20 @@
      "id": "maarten-van-grootel",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b2671.jpg",
+   "sha256": "07d5599452d08b880597f423882c3a0f583bd598bd7aeb3cb8396728ebc22748",
+   "formaat": {
+    "breed": 486,
+    "hoog": 614
+   },
+   "aangeleverd_als": "foto/maarten-van-grootel.jpg"
   },
   {
    "id": "b2672",
-   "bestand": "foto/thomas-reinders.jpg",
-   "thumb": "foto/thomas-reinders_t.jpg",
+   "bestand": "web/b2672.jpg",
+   "thumb": "thumb/b2672.jpg",
    "soort": "portret",
    "bijschrift": "Thomas Reinders · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -78314,12 +79098,20 @@
      "id": "thomas-reinders",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b2672.jpg",
+   "sha256": "6050f5fd398aa43072eddd0104e1d1739d41eb672e82fb3cf486acf4bc6bbdb7",
+   "formaat": {
+    "breed": 520,
+    "hoog": 941
+   },
+   "aangeleverd_als": "foto/thomas-reinders.jpg"
   },
   {
    "id": "b2673",
-   "bestand": "foto/layee-kromah.jpg",
-   "thumb": "foto/layee-kromah_t.jpg",
+   "bestand": "web/b2673.jpg",
+   "thumb": "thumb/b2673.jpg",
    "soort": "portret",
    "bijschrift": "Layee Kromah · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -78331,12 +79123,20 @@
      "id": "layee-kromah",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b2673.jpg",
+   "sha256": "92dbcabc097dd02c2dcdc5ca3c4e464169db82e59d98e9fc7fa2190f5446d928",
+   "formaat": {
+    "breed": 400,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/layee-kromah.jpg"
   },
   {
    "id": "b2674",
-   "bestand": "foto/naim-matoug.jpg",
-   "thumb": "foto/naim-matoug_t.jpg",
+   "bestand": "web/b2674.jpg",
+   "thumb": "thumb/b2674.jpg",
    "soort": "portret",
    "bijschrift": "Naïm Matoug · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -78348,12 +79148,20 @@
      "id": "naim-matoug",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b2674.jpg",
+   "sha256": "0f6f483d8f9cc3ddd7d7a756d5ad0260105cfad7ce8bef1ab03aee2ee0cecef4",
+   "formaat": {
+    "breed": 270,
+    "hoog": 405
+   },
+   "aangeleverd_als": "foto/naim-matoug.jpg"
   },
   {
    "id": "b2675",
-   "bestand": "foto/tim-braem.jpg",
-   "thumb": "foto/tim-braem_t.jpg",
+   "bestand": "web/b2675.jpg",
+   "thumb": "thumb/b2675.jpg",
    "soort": "portret",
    "bijschrift": "Tim Braem · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -78365,12 +79173,20 @@
      "id": "tim-braem",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b2675.jpg",
+   "sha256": "6454b2622d4a9130ef160c57cd30a76513ffa2536846605161e3edc789aff440",
+   "formaat": {
+    "breed": 400,
+    "hoog": 500
+   },
+   "aangeleverd_als": "foto/tim-braem.jpg"
   },
   {
    "id": "b2676",
-   "bestand": "foto/max-de-waal.jpg",
-   "thumb": "foto/max-de-waal_t.jpg",
+   "bestand": "web/b2676.jpg",
+   "thumb": "thumb/b2676.jpg",
    "soort": "portret",
    "bijschrift": "Max de Waal · Foto: VVV-Venlo",
    "bron": "VVV-Venlo",
@@ -78382,12 +79198,20 @@
      "id": "max-de-waal",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b2676.jpg",
+   "sha256": "2af9029597c1f107991751c7435ce81619ec5d09e6fe9ec393aa2bc80e4cc4df",
+   "formaat": {
+    "breed": 960,
+    "hoog": 1200
+   },
+   "aangeleverd_als": "foto/max-de-waal.jpg"
   },
   {
    "id": "b2677",
-   "bestand": "foto/tim-schrick.jpg",
-   "thumb": "foto/tim-schrick_t.jpg",
+   "bestand": "web/b2677.jpg",
+   "thumb": "thumb/b2677.jpg",
    "soort": "portret",
    "bijschrift": "Tim Schrick · Foto: PSV",
    "bron": "PSV",
@@ -78399,7 +79223,15 @@
      "id": "tim-schrick",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b2677.jpg",
+   "sha256": "49241b62254be30b27cf20eb9ff0cb783eee4ebabe67295a200aa23cd856547f",
+   "formaat": {
+    "breed": 300,
+    "hoog": 390
+   },
+   "aangeleverd_als": "foto/tim-schrick.jpg"
   },
   {
    "id": "b2678",
