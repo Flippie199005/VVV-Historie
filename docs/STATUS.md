@@ -1581,6 +1581,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 ## E – Beeldbank
 
 **Af**
+- **Verhuizing `site/foto/` naar R2 gedraaid** (19-12-2026, workflow "Beelden uit site/foto naar R2"): droge run 104 beelden, 0 fouten;
+  echte run 104 verhuisd, 0 mislukt, commit `c0fb947` op main. De catalogus wijst nu voor alle 104 naar R2 (`web/`, `thumb/`);
+  `site/foto/` staat nog in de repository. main samengevoegd in de branch, beelden.json opnieuw gebouwd.
 - **Rijnamen op groepsfoto's vastgelegd** (19-12-2026, melding C en D): vaste lijst in `BEELDEN.md` (*Vaste rijnamen*): houding
   `staand|zittend|gehurkt|geknield|liggend`, plek `achter|midden|voor|<n>e rij van achteren|voorste rij`, of `<houding>, <plek>`.
   `knielend` → `geknield` (9 posities, `b1727` en `b1840`); `koppel_teamfoto.py` doet hetzelfde (eerst werd "knielend" `gehurkt` en
@@ -1762,8 +1765,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
-- **Dave – verhuizing `site/foto/` naar R2:** Actions → "Beelden uit site/foto naar R2" → eerst met `droog = 1`, dan met `droog = 0`, de site
-  bekijken en daarna met `verwijder = 1`. Nu 104 foto's die nog niet op R2 staan (telling 19-12-2026). Let op: de portretten gaan dan via het r2.dev-testadres (zie hieronder, eigen domein).
+- **Dave – na de R2-verhuizing:** de site nakijken (portretten en teamfoto's komen nu via het r2.dev-testadres), daarna de workflow
+  "Beelden uit site/foto naar R2" nog eens draaien met `verwijder = 1`, zodat de verhuisde bestanden uit `site/foto/` gaan. Eigen domein
+  voor de bucket blijft open.
 - **Dave – logo's** (76 van de 127 profclubs hebben er geen (telling 19-12-2026); ik kan ze vanuit hier niet ophalen en clublogo's zijn niet vrij te gebruiken, dus
   aanleveren als svg/png): met de meeste duels eerst SC Veendam (68), Haarlem (57), FC Wageningen (30), SVV (27), SC Amersfoort (26), FC
   Vlaardingen (24), AGOVV Apeldoorn (21), De Volewijckers (20), Elinkwijk (20), NOAD (18), Fortuna '54 (17), Blauw Wit (16), SC Enschede (15),
