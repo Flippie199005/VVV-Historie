@@ -1565,6 +1565,17 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 ## E – Beeldbank
 
 **Af**
+- **Rijnamen op groepsfoto's vastgelegd** (19-12-2026, melding C en D): vaste lijst in `BEELDEN.md` (*Vaste rijnamen*): houding
+  `staand|zittend|gehurkt|geknield|liggend`, plek `achter|midden|voor|<n>e rij van achteren|voorste rij`, of `<houding>, <plek>`.
+  `knielend` → `geknield` (9 posities, `b1727` en `b1840`); `koppel_teamfoto.py` doet hetzelfde (eerst werd "knielend" `gehurkt` en
+  kende het script "Geknield" niet). `build_beelden.py` weigert nu een onbekende rijnaam. Een houding en een plek worden niet tegen
+  elkaar ingeruild. Het bijschrift houdt de tekst van de bron.
+- **`b0057` (1984-85) nagekeken** (melding D): de koppelingen gaan naar de juiste ID's (`jack-lenssen`, `piet-hogenhout`, `guido-kopp`,
+  `stan-valckx`, `remy-reynierse`). Het bijschrift volgt de VI-poster ("Stans", "Jac", "Köpp", "Hoogenhout"; die spellingen komen
+  nergens anders in de pipeline voor) en blijft staan; de weergave toont de namen zoals op de site.
+- **Inventaris 19-12-2026, correcties:** de VI-posters zijn al gekoppeld (`alexander-emenike` op `b2129`, `joop-hendricks` op `b2104` en
+  `b0066`); logo's: 76 van de 127 clubs nog zonder (niet 87); 104 foto's nog niet op R2 (niet 91), wacht op de R2-workflow van Dave;
+  Southall = `b0559` t/m `b0563`.
 - **Laatste 7 `te_beschrijven` afgehandeld** (16-12-2026, beelden bekeken): `b1601` is geen VVV-foto (de foto staat onder de kop "Sittardse
   scherpschutters hadden pech bij Willem II"; doelman Kraay hoort bij die wedstrijd, de paginakop over VVV en Limburgia hoort bij een ander
   stuk): `afgewezen` met reden, besluit in `delpher_besluiten.json`. `b1833` (Bart Carlier, De nieuwe Limburger 2-1-1962) blijft als portret:
@@ -1736,8 +1747,8 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 
 **Openstaand**
 - **Dave – verhuizing `site/foto/` naar R2:** Actions → "Beelden uit site/foto naar R2" → eerst met `droog = 1`, dan met `droog = 0`, de site
-  bekijken en daarna met `verwijder = 1`. Let op: de portretten gaan dan via het r2.dev-testadres (zie hieronder, eigen domein).
-- **Dave – logo's** (87 van de 127 profclubs hebben er geen; ik kan ze vanuit hier niet ophalen en clublogo's zijn niet vrij te gebruiken, dus
+  bekijken en daarna met `verwijder = 1`. Nu 104 foto's die nog niet op R2 staan (telling 19-12-2026). Let op: de portretten gaan dan via het r2.dev-testadres (zie hieronder, eigen domein).
+- **Dave – logo's** (76 van de 127 profclubs hebben er geen (telling 19-12-2026); ik kan ze vanuit hier niet ophalen en clublogo's zijn niet vrij te gebruiken, dus
   aanleveren als svg/png): met de meeste duels eerst SC Veendam (68), Haarlem (57), FC Wageningen (30), SVV (27), SC Amersfoort (26), FC
   Vlaardingen (24), AGOVV Apeldoorn (21), De Volewijckers (20), Elinkwijk (20), NOAD (18), Fortuna '54 (17), Blauw Wit (16), SC Enschede (15),
   DOS (14), Velox (14). Het volledige lijstje staat in `stats.json` → `dekking.logo`. Ook het VVV-logo per periode: nu één zonder periode
@@ -1748,6 +1759,10 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   `GEMEENTEARCHIEF.md`.
 - **Teamfoto's zonder persoons-ID:** `b0567` wacht op A/B (zie *Klaar voor andere chat*). Op `b0067` blijft "reserve-doelman Teeuwen" ongekoppeld:
   vermoedelijk Mat Teeuwen, maar er is geen selectielijst 1971-72 om dat te bevestigen.
+- **Dave – `b2122` (1977-78, tribune):** het bijschrift noemt "Achter", "2e rij van achteren" en drie zittende rijen ("Zittend, 1e rij
+  van achteren", "Zittend, 2e rij van achteren", "Zittend, voorste rij"). Liggen de zittende rijen vóór de staande rijen, of zitten ze
+  ertussen? Niet te zien zonder de foto; niets veranderd (de weergave sorteert ze nu als "ertussen").
+- **Dave – `b0057`:** staan "Stans Valckx", "Guido Köpp" en "Piet Hoogenhout" echt zo op de poster? Zo niet, dan zet ik het bijschrift recht.
 - **Vragen bij de scans (Dave):**
   - Herkomst opgelost: alles is Voetbal International (Dave, 15-12-2026). Nog onbekend: nummer en jaargang van de artikelen
     (Teeuwen, "40 jaar geleden", "Clubhelden", "Vergeten voetballers", "We are the champions"); welkom, niet nodig.
@@ -1778,24 +1793,13 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
-- **D/E – `koppelingen[].positie`:** staat nu in DATAMODEL (*Beelden*); er zijn geen afgeleide waarden nodig in `stats.json`. Lees
-  teamfoto-gegevens uit `beelden.json` (`index.persoon[id]`), niet uit het bijschrift.
-- **D – posities tonen:** bij een teamfoto in `site/claude/` de gekoppelde personen per rij tonen (uit `koppelingen[].positie`),
-  met een link naar de persoon; nu gevuld bij 11 teamfoto's (14 na het Delpher-pakket, 23 na het scanpakket). Toon ook
-  `fotograaf` naast de `bron` ("Foto: Charles Ruys jr. / Voetbal International").
 - **A/B – personen zonder ID op teamfoto's:** alleen `b0567` (VVV – Limburgia, 2-10-1949) wacht nog: Bèr Schreurs, Jan Sampers, Leon Deckers,
   Bart Carlier, Sjraar Brinkman, Jan Holthuysen, Boy Joosten en Tij Kimmel (verzorger) hebben geen ID of alleen een achternaam-ID. Zodra ze
   een volledig ID hebben, koppelt `koppel_teamfoto.py --alle --schrijf` ze. (`b0066`/`b0067`: opgelost via de VI-poster, zie *Af*.)
-- **C/D – `test_claude.js`:** in deze stand 259/260; "trainer: periodes, meest gebruikt, debutanten" faalt, ook zonder de
-  wijzigingen van E (commit `c573ef1`).
 - **Ontwerp (ChatGPT), `site/index.html`:** de clubbadge haalt één logo per club uit `media.json` →
   `clubs[club].logo` en kent geen periodes. Oude logo's (ADO Den Haag, MVV Maastricht, Ajax) verschijnen daar
   dus niet. Voorstel: bij een wedstrijd of seizoen het logo uit `stats.json` → `logo_per_seizoen[seizoen][club]`
   nemen, zoals `site/claude/` al doet (verzoek 15).
-- **D – logo's op de clubpagina (wens Dave 11-12-2026):** `#/club/<naam>` toont nu alleen het huidige logo.
-  Toon daar ook de oude logo's met hun periode, uit `clublogos.json` → `[club].periodes` (`bestand`, `van`,
-  `tot`; zonder `van` = vanaf het begin) plus `standaard` als huidig logo. Nu gevuld bij ADO Den Haag (5 oude),
-  MVV Maastricht (3) en Ajax (1).
 
 ## F – Beheersite
 
