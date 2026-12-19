@@ -1466,6 +1466,8 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Bondswissel (19-12-2026, besluit Dave):** een wissel van bond (LVB, NBVB, NVB) is geen promotie of degradatie (`build_stats.py`
   `bond_amateur()`, e5460ff; getest in `pipeline/test_stats.py`, in `scripts/tests.sh`). De regel "degradatie 1911-12" is weg; na de herbouw
   staat "Limburgsche Voetbalbond (LVB)" in de competitienamen en teksten. Het niveaulabel heeft geen actie nodig (geen `levels` vóór 1954).
+- **Eerste kampioenschap (19-12-2026, besluit Dave):** alleen 1906-07 is het eerste kampioenschap; de regel 1905-06 is weg (A, 7134b02,
+  herbouwd). Geen wijziging in `build_stats.py` nodig.
 - **Opruiming (14-12-2026):** losse analyse- en oude testscripts uit `pipeline/` weg, `base_v1.xlsx` niet meer in git.
 - **Tests (15-12-2026):** `test_claude.js` 260/260. Vaste aantallen in de test volgen de data: de aantallen voor "LVB wisselbeker" en
   Gijs Nass (datagroei van chat B) en de debutanten van Rob Baan (nu uit `stats.json` gelezen) zijn bijgewerkt.
@@ -1481,8 +1483,6 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   `aftraptijden.json` verschijnt als "let op" in de bouw.
 - **Aanvulling met Wikipedia** (fase 2): tot 3 pogingen per duel zolang toeschouwers of scheidsrechter ontbreken; blijft er daarna iets leeg, dan vult Dave
   of een datachat de rest aan (zie de `samenvatting` van het wachtrij-item).
-- **Wacht op Dave: kampioenschap 1905-06.** B vond geen bron uit dat seizoen zelf; de kampioensregels 1905-06 (oprichting.json) en
-  1906-07 (stand) blijven allebei staan tot Dave beslist.
 - **Wacht op Dave:** `een_bron_velden` zo laten of naar de beheerlaag (zie het punt voor C onder A *Klaar voor andere chat*).
 - **Wacht op Dave: voorzitter 1998-99.** Staat in `docs/CONTROLE.md` → *Seizoenen zonder voorzitter*: de rol waarnemend voorzitter van
   Van Knippenberg is weg (geen bron); wie was toen voorzitter, met bron? A voert het in. (2026-27 is opgelost: Van Knippenberg, voorzitter RvC.)
