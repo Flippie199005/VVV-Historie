@@ -12,8 +12,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - VVV – SVV 3-5-1983 (extra competitie): `pen` [4, 4], alleen voor dit duel. **Correctie Dave 19-12-2026 (aa5e2a7):**
     de strafschoppen na elk duel van de extra competitie 1983 waren voor extra doelpunten, zonder invloed op de uitslag;
     VVV won van SVV met 4-2. Notities bij SVV en Cambuur – VVV 29-1-1983 en `extra_competitie` aangepast.
+  - Nico van Knippenberg: rol waarnemend voorzitter 1998-99 verwijderd (geen bron, besluit Dave 19-12-2026; cc01d98), ook uit de
+    notitie, met de bron die alleen die rol droeg (Wikipedia, voorzitterslijst 1998–1999). Seizoen 1998-99 heeft nu geen voorzitter.
   - Nico van Knippenberg: in 2026-27 lid raad van bestuur (Finance), soort B, in plaats van voorzitter raad van
-    commissarissen. De rol waarnemend voorzitter 1998-99 blijft. De zin over Van Knippenberg als voorzitter is weg uit de
+    commissarissen. De zin over Van Knippenberg als voorzitter is weg uit de
     notitie van Jeroen Oehlen.
 - **Ronde 1 en 2 van 19-12-2026 (87aaeb2, b9067eb; herbouw door C in e47223a: check 0 FOUT, tests groen):**
   - Naam van Dave uit de bronvermeldingen: periodetitels 1982-1983 (tweede bron nu nl.wikipedia – Eerste divisie 1982/83
@@ -325,7 +327,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 - **Open punten nagezocht en ingevoerd op besluit van Dave (16-12-2026, tweede ronde):**
   - **Voorzitters** (`club.txt`): Van Daalen tot 28-9-1959, Tjen Tjauw Min 1959-60 t/m 1962-63 (was 1955–1959 commissaris amateurvoetbal),
-    Van Stokkum vanaf 2-2-1963, Vlaminckx t/m 1994-95, Wintels 1995-96 t/m 1997-98, Van Knippenberg waarnemend 1998-99, Geraeds
+    Van Stokkum vanaf 2-2-1963, Vlaminckx t/m 1994-95, Wintels 1995-96 t/m 1997-98, Van Knippenberg waarnemend 1998-99 (later verwijderd, zie *Af* 19-12-2026), Geraeds
     1999-2000 t/m 2002-03, Berden 2003-04 t/m 2017-18 (25-6-2003 tot 1-7-2018). Vanaf 2018 geldt de voorzitter van de raad van
     commissarissen als voorzitter: Gutterswijk-Luiten (1-7-2018 tot maart 2024), Oehlen (tot en met 2025-26), Van Knippenberg (2026-27,
     één bron: clubsite; datum van de wissel onbekend). Sprengers begint nu in 1981-82, Beusker houdt 1980-81 (alleen Wikipedia).
@@ -344,6 +346,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
+  - **Voorzitter 1998-99 onbekend** (na het verwijderen van Van Knippenberg als waarnemend voorzitter, 19-12-2026).
   - **Wacht op Dave: voorzitter 2026-27.** Na het besluit over Van Knippenberg (19-12-2026) staat er voor 2026-27 niemand als
     voorzitter (van de raad van commissarissen). Wie is het?
   - **Wacht op Dave: periodetitel 1982-83.** Het nummer (3e periode) en de datum (5-3-1983) rusten alleen op de Leeuwarder
