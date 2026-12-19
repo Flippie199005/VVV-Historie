@@ -1322,6 +1322,15 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 19-12-2026 (besluiten Dave, c9e4a61 en 4eb1687):**
+- **Gelijke strafschoppenserie** (besluit Dave 19-12-2026): `pen` mag alleen bij VVV – SVV 3-5-1983 (extra competitie, ging niet om de winst)
+  gelijk zijn (`[4, 4]`, door A ingevoerd): geen winnaar van de serie. DATAMODEL bijgewerkt; `build_stats.py` telt een gelijke serie niet als
+  `W_ns`/`V_ns`; `scripts/check.py` geeft een FOUT bij een gelijke `pen` bij elk ander duel (`PEN_GELIJK_TOEGESTAAN`).
+- **Nico van Knippenberg** (besluit Dave): in 2026-27 lid raad van bestuur (Finance), rol B (door A); waarnemend voorzitter 1998-99 (Z) blijft.
+  Hij staat niet in `stats.json`; in `week.json` alleen als jarige (rol "bestuur").
+- **Herbouw** na A (be945a0) en D (67ac47e): alleen `docs/CONTROLE.md` veranderde (2026-2027 onder "Seizoenen zonder voorzitter").
+  `check.py` 0 FOUT, `scripts/tests.sh` groen (349/349, 29 pagina's).
+
 **Af 19-12-2026 (ronde 1 van het team, c4e4bd0 en e47223a):**
 - **Tijdlijn amateurtijd:** "Kampioen van de …" en promotie/degradatie krijgen als bron de bron van de stand (`tables[s].src`, terugval
   voetbalarchieven.nl); bij 1906-07 nu "kranten 1907 (uitslagen januari–maart)".
@@ -1416,8 +1425,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   of een datachat de rest aan (zie de `samenvatting` van het wachtrij-item).
 - **Tijdlijn amateurtijd (wacht op Dave):** het label van de bondswissel 1911-12 (staat nu als "degradatie", terwijl het de overstap van de
   Limburgsche Voetbalbond naar de NVB was) en de dubbele kampioensregel 1905-06 (oprichting.json) / 1906-07 (stand). Zie ook het punt bij B.
-- **Wacht op Dave:** `pen` bij een gelijke strafschoppenserie (VVV – SVV 3-5-1983, 4-4); `een_bron_velden` zo laten of naar de beheerlaag;
-  Nico van Knippenberg (`rollen` met soort `Z`). Zie de punten voor C onder A *Klaar voor andere chat*.
+- **Wacht op Dave:** `een_bron_velden` zo laten of naar de beheerlaag (zie het punt voor C onder A *Klaar voor andere chat*).
+- **Wacht op Dave: voorzitter 2026-27.** Sinds Van Knippenberg in 2026-27 een B-rol heeft, heeft dat seizoen geen voorzitter
+  (`docs/CONTROLE.md` → *Seizoenen zonder voorzitter*). Wie is nu voorzitter (van de raad van bestuur of de raad van commissarissen)? A voert het in.
 - **Zwakke plek in `pipeline/test_claude.js`:** na een paginawissel wacht de test maar 5 ms (`sleep(5)` in `go()`). Op een trage runner kan een
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 - **Twee frontends** (keuze van Dave): `site/index.html` (ChatGPT) rekent nog zelf (`unpack`; `applyUpdates` is dode code), toont geen
