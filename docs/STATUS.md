@@ -1468,7 +1468,7 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   staat "Limburgsche Voetbalbond (LVB)" in de competitienamen en teksten. Het niveaulabel heeft geen actie nodig (geen `levels` vóór 1954).
 - **Bond per amateurseizoen (19-12-2026, wens Dave):** `seizoenen[s].bond` in `stats.json` voor het seizoensoverzicht "(A)" plus bond
   (weergave door D): NBVB 1906-07, LVB 1909-10, NVB 1911-12 t/m 1928-29, KNVB 1929-30 t/m 1953-54; seizoenen zonder stand krijgen geen bond.
-  Daarbij `seizoenen[s].niveau` voor amateurseizoenen met een stand: de klasse zonder bondsnaam (`niveau_amateur`; 1906-07 "afdeling 2e klasse",
+  Daarbij `seizoenen[s].niveau` voor amateurseizoenen met een stand: de klasse zonder bondsnaam (`niveau_amateur`; 1906-07 "2e klasse" ("afdeling" weg, besluit Dave 19-12),
   1909-10 "1e klasse", andere namen ongewijzigd); `tables[s].competitie` houdt de volledige naam (kop van de stand op de seizoenspagina).
 - **Eerste kampioenschap (19-12-2026, besluit Dave):** alleen 1906-07 is het eerste kampioenschap; de regel 1905-06 is weg (A, 7134b02,
   herbouwd). Geen wijziging in `build_stats.py` nodig.

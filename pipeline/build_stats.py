@@ -151,8 +151,9 @@ BONDSNAAM = re.compile(r'\s*(?:(?:Noord-)?Brabantsche|Limburgsche) Voetbalbond(?
 
 def niveau_amateur(comp):
     """Klasse van een amateurstand zonder de bondsnaam (de bond staat apart in seizoenen[s].bond): "afdeling 2e klasse Noord-Brabantsche
-    Voetbalbond" -> "afdeling 2e klasse", "1e klasse Limburgsche Voetbalbond (LVB)" -> "1e klasse"; "2e klasse Zuid B" blijft gelijk."""
-    return BONDSNAAM.sub('', comp or '').strip() or None
+    Voetbalbond" -> "2e klasse", "1e klasse Limburgsche Voetbalbond (LVB)" -> "1e klasse"; "2e klasse Zuid B" blijft gelijk."""
+    # "afdeling " voor een klasse valt weg (besluit Dave 19-12-2026); "Afdeling D" en "Zuid - afdeling D" (geen klasse erna) blijven staan
+    return re.sub(r'^afdeling\s+(?=\d)', '', BONDSNAAM.sub('', comp or '').strip(), flags=re.I) or None
 
 
 def leeg_resultaat():
