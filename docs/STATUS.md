@@ -1633,6 +1633,10 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
     afleiding uit `staff[].f`/`s`; de rol staat erbij als die niet "voorzitter" is (bijv. 2026-2027: Nico van Knippenberg,
     voorzitter raad van commissarissen). De bestuurslijst en de functies op de persoonspagina lezen `f` en `rollen` per
     persoon en tellen niets per seizoen; die blijven zo.
+  - Seizoensoverzicht (19-12-2026, wens Dave): de tag "amateur" is vervangen door "(A) <bond>" uit `stats.json` →
+    `seizoenen[s].bond` (bijv. 1909-10 "(A) LVB", 1920-21 "(A) NVB", 1935-36 "(A) KNVB"); zonder `bond` alleen "(A)" (1944-45
+    e.d.). Title-attribuut "amateurtijd, <bond voluit>". 1954-55 houdt de bonden uit `seizoen_delen`; na 1954 geen tag. Uitleg
+    onder de tabel: "(A): amateurtijd, met de bond waarin VVV speelde".
 
 **Openstaand**
 - Wacht op Dave: `een_bron_velden` ("één bron" tonen bij het gegeven, of naar de beheerlaag).
