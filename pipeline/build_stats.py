@@ -125,8 +125,9 @@ def leeg_resultaat():
 
 def tel(r, m):
     r['wedstrijden'] += 1; r[uitslag(m)] += 1; r['voor'] += m['gf']; r['tegen'] += m['ga']
-    # strafschoppen: de wedstrijd blijft officieel gelijk (G); W_ns/V_ns zeggen hoe de serie afliep
-    if m.get('pen') and m['gf'] == m['ga']:
+    # strafschoppen: de wedstrijd blijft officieel gelijk (G); W_ns/V_ns zeggen hoe de serie afliep. Een gelijke serie (alleen
+    # VVV – SVV 3-5-1983, extra competitie, besluit Dave 19-12-2026) heeft geen winnaar en telt dus niet als W_ns of V_ns
+    if m.get('pen') and m['gf'] == m['ga'] and m['pen'][0] != m['pen'][1]:
         r['W_ns' if m['pen'][0] > m['pen'][1] else 'V_ns'] += 1
 
 

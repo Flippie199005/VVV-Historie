@@ -11,6 +11,9 @@ from speelduur import noemt_verlenging   # dezelfde regel als build_stats.py
 SITE = os.path.join(ROOT, "site")
 errors, warnings = [], []
 
+# duels waar `pen` gelijk mag zijn (geen winnaar van de serie); zie DATAMODEL, veld `pen`
+PEN_GELIJK_TOEGESTAAN = {("1983-05-03", "SVV")}
+
 def load(name):
     try:
         with open(os.path.join(SITE, name), encoding="utf-8") as f:
@@ -36,6 +39,11 @@ if data:
                 errors.append(f"wedstrijd {mi} ({m.get('d')}): opstelling verwijst naar onbekende speler {l[0]}")
         if m.get("c") not in data.get("types", {}):
             errors.append(f"wedstrijd {mi} ({m.get('d')}): onbekend type {m.get('c')}")
+        # gelijke strafschoppenserie alleen bij VVV – SVV 3-5-1983 (extra competitie, besluit Dave 19-12-2026); elders heeft de serie een winnaar
+        _pen = m.get("pen")
+        if _pen and len(_pen) == 2 and _pen[0] == _pen[1] and (m.get("d"), m.get("o")) not in PEN_GELIJK_TOEGESTAAN:
+            errors.append(f"wedstrijd {m.get('wid') or mi} ({m.get('o')}): strafschoppenserie {_pen[0]}-{_pen[1]} zonder winnaar; "
+                          "een gelijke serie mag alleen bij VVV – SVV 3-5-1983 (besluit Dave 19-12-2026)")
     dates = [m["d"] for m in data.get("matches", [])]
     if dates != sorted(dates):
         errors.append("matches zijn niet op datum gesorteerd")

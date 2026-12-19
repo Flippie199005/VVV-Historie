@@ -104,7 +104,7 @@ Algemene afspraken
 | `ev` | zie onder | doelpunten in volgorde |
 | `cd` | zie onder | kaarten |
 | `mp` | zie onder | gemiste/gestopte strafschoppen |
-| `pen` | `[VVV, tegenstander]` | strafschoppenserie na de wedstrijd, bijv. `[4, 3]` = VVV wint na strafschoppen. De uitslag `gf`/`ga` blijft de stand na 90/120 minuten (officieel gelijk). Bij een tweeluik (bijv. play-offs 2008) kan de wedstrijd zelf gewonnen zijn en de serie verloren |
+| `pen` | `[VVV, tegenstander]` | strafschoppenserie na de wedstrijd, bijv. `[4, 3]` = VVV wint na strafschoppen. De uitslag `gf`/`ga` blijft de stand na 90/120 minuten (officieel gelijk). Bij een tweeluik (bijv. play-offs 2008) kan de wedstrijd zelf gewonnen zijn en de serie verloren. In de extra competitie van 1983 (oefenduels, `c: "V"`) volgde na élk duel een serie, ook na winst of verlies. **Een gelijke stand** (bijv. `[4, 4]`) mag alleen bij VVV – SVV 3-5-1983 (besluit Dave 19-12-2026: extra competitie, de serie ging niet om de winst): de serie heeft dan geen winnaar en telt niet als gewonnen of verloren serie (`W_ns`/`V_ns` in `stats.json`). Bij alle andere duels heeft de serie een winnaar; `scripts/check.py` geeft een FOUT bij een gelijke stand elders |
 | `pv` | zie onder | verloop van de strafschoppenserie, alleen als bekend |
 | `raw` | tekst | doelpuntenmakers zoals letterlijk in de oude bron (als er geen `ev` is) |
 | `note` | tekst | bijzonderheid |
