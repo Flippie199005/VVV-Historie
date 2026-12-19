@@ -1,6 +1,6 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-19",
+ "peildatum": "2026-12-20",
  "gebouwd_met": "2026-12-19",
  "club": {
   "oprichting": "1903-02-07",
@@ -146,21 +146,31 @@
  ],
  "jarigen_nu": [
   {
-   "id": "eelco-schattorie",
-   "naam": "Eelco Schattorie",
-   "d": "2026-12-18",
-   "jaren": 55,
-   "rol": "trainer",
-   "dag": "gisteren"
-  },
-  {
    "id": "steven-berghuis",
    "naam": "Steven Berghuis",
    "d": "2026-12-19",
    "jaren": 35,
    "rol": "speler",
    "wedstrijden": 20,
-   "dag": "vandaag"
+   "dag": "gisteren"
+  },
+  {
+   "id": "luizinho",
+   "naam": "Luizinho",
+   "d": "2026-12-21",
+   "jaren": 44,
+   "rol": "speler",
+   "wedstrijden": 34,
+   "dag": "morgen"
+  },
+  {
+   "id": "travis-cooper",
+   "naam": "Travis Cooper",
+   "d": "2026-12-21",
+   "jaren": 33,
+   "rol": "speler",
+   "wedstrijden": 15,
+   "dag": "morgen"
   }
  ],
  "uitleg": "Startscherm van de week. Alleen officiële duels uit het betaald voetbal. Persoonlijke jubilea alleen voor de huidige selectie en de huidige trainer. Teksten zonder HTML; links via w, id, club, seizoen.",
@@ -193,7 +203,7 @@
    "voor": 67,
    "tegen": 123
   },
-  "dagen": 20,
+  "dagen": 19,
   "feiten": [
    {
     "kop": "Stand",

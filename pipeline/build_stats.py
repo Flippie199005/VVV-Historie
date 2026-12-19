@@ -119,6 +119,21 @@ def speelminuten(m):
     return out
 
 
+def klasse_amateur(comp):
+    """Klasse uit de competitienaam van een amateurstand: "1e …" → 1, "2e …" (ook "afdeling 2e klasse …") → 2, anders None."""
+    c = (comp or '').lower().removeprefix('afdeling ').strip()
+    return 1 if c.startswith('1e') else 2 if c.startswith('2e') else None
+
+
+def bond_amateur(comp):
+    """Bond uit de competitienaam van een amateurstand: 'LVB' (Limburgsche Voetbalbond), 'NBVB' (Brabantsche of Noord-Brabantsche
+    Voetbalbond) of 'NVB' (alles zonder regionale bond in de naam, zoals "2e klasse Zuid B" van voetbalarchieven.nl)."""
+    c = (comp or '').lower()
+    if 'limburg' in c or 'lvb' in c: return 'LVB'
+    if 'brabant' in c: return 'NBVB'
+    return 'NVB'
+
+
 def leeg_resultaat():
     return {'wedstrijden': 0, 'W': 0, 'G': 0, 'V': 0, 'W_ns': 0, 'V_ns': 0, 'voor': 0, 'tegen': 0}
 
@@ -653,15 +668,16 @@ def main():
 
     # amateurtijd: afdeling, klasse en kampioenschappen uit de eindstanden; bron = de bron van die stand (tables[s].src,
     # meestal voetbalarchieven.nl, soms een krant), met voetbalarchieven.nl als terugval als src ontbreekt
-    def klasse(comp):
-        c = (comp or '').lower()
-        return 1 if c.startswith('1e') else 2 if c.startswith('2e') else None
-    vorige = None
+    # Een wissel van bond (Brabantsche/Noord-Brabantsche Voetbalbond, Limburgsche Voetbalbond (LVB), NVB) is geen promotie of degradatie
+    # (besluit Dave 19-12-2026): dan geen regel; de overstap zelf staat in de tijdlijn (tijdlijn.json/oprichting.json, bijv. 1911-12 naar de NVB).
+    vorige = vorige_bond = None
     for sz in sorted(t for t in d['tables'] if d['tables'][t].get('amateur')):
-        t = d['tables'][sz]; comp = t.get('competitie'); k = klasse(comp)
+        t = d['tables'][sz]; comp = t.get('competitie'); k = klasse_amateur(comp); bnd = bond_amateur(comp)
         rij = next((r for r in t['rows'] if r[9]), None)
         jaar = sz[:4]
         tbron = [t.get('src') or 'voetbalarchieven.nl']
+        if vorige_bond and bnd != vorige_bond: vorige = None          # andere bond: niveaus niet te vergelijken
+        vorige_bond = bnd
         if k and vorige and k != vorige:
             ev2(sz, 'promotie' if k < vorige else 'degradatie',
                 f"Seizoen {sz}: VVV speelt in de {comp}" + (' (promotie)' if k < vorige else ' (degradatie)'), 'A',
