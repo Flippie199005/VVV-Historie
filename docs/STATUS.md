@@ -8,6 +8,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **1906-07 eerste competitie en eerste kampioenschap (besluit Dave 19-12-2026):** in `oprichting.json` (samenvatting, verhaal
+  "Eerste wedstrijden en competitie", tijdlijn) staat niet meer 1905-06 maar 1906-07: afdeling 2e klasse van de Noord-Brabantsche
+  Voetbalbond, eerste competitiewedstrijd VVV – Sparta (Eindhoven) 6-1-1907 (Venloosche Courant 1907-01-13), afdelingskampioen
+  (Venloosche Courant 1907-03-27; beide als bron toegevoegd). De tijdlijnregel "1905-1906: eerste competitie … kampioen" is vervangen
+  door de eerste competitiewedstrijd; het kampioenschap 1906-07 komt alleen nog uit de stand. Notitie: latere terugblikken (1943, 1953,
+  jubileumboek 1978) noemen 1905-06; volgens de kranten van 1907 was het 1906-07.
 - **Besluiten Dave 19-12-2026 (be945a0; herbouw door C in 4eb1687: check 0 FOUT, tests groen):**
   - VVV – SVV 3-5-1983 (extra competitie): `pen` [4, 4], alleen voor dit duel. **Correctie Dave 19-12-2026 (aa5e2a7):**
     de strafschoppen na elk duel van de extra competitie 1983 waren voor extra doelpunten, zonder invloed op de uitslag;

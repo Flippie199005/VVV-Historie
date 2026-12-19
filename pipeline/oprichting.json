@@ -10,7 +10,7 @@
    "gvl-1953-04-20"
   ]
  },
- "samenvatting": "Op zaterdag 7 februari 1903 richtte een groep Venlose jongens van twaalf tot vijftien jaar, veel van hen leerlingen van de HBS, op de beugelbaan bij café Joechem Goud aan de Kaldenkerkerweg de Venlosche Voetbal Vereeniging op. Het eerste bestuur bestond uit M. van Gasselt (voorzitter), Jac. Winters (secretaris) en H. Drost (penningmeester). Voetbal gold toen als een ruw spel voor kwajongens: ouders en omgeving keken er op neer, de doelpalen werden verstopt op het kerkhof en een gebroken been van speler Jac. Drost in Krefeld bracht de club bijna tot stilstand. De jongens vonden een thuis bij caféhouder Karel van der Weyden van De Kraal. De eerste jaren speelde VVV alleen vriendschappelijke wedstrijden; in 1905-06 volgde de eerste competitie in de Brabantsche Voetbalbond.",
+ "samenvatting": "Op zaterdag 7 februari 1903 richtte een groep Venlose jongens van twaalf tot vijftien jaar, veel van hen leerlingen van de HBS, op de beugelbaan bij café Joechem Goud aan de Kaldenkerkerweg de Venlosche Voetbal Vereeniging op. Het eerste bestuur bestond uit M. van Gasselt (voorzitter), Jac. Winters (secretaris) en H. Drost (penningmeester). Voetbal gold toen als een ruw spel voor kwajongens: ouders en omgeving keken er op neer, de doelpalen werden verstopt op het kerkhof en een gebroken been van speler Jac. Drost in Krefeld bracht de club bijna tot stilstand. De jongens vonden een thuis bij caféhouder Karel van der Weyden van De Kraal. De eerste jaren speelde VVV alleen vriendschappelijke wedstrijden; in 1906-07 volgde de eerste competitie, in de 2e klasse van de Noord-Brabantsche Voetbalbond, met meteen het eerste kampioenschap (van de afdeling).",
  "eerste_bestuur": [
   {
    "functie": "voorzitter",
@@ -188,12 +188,14 @@
   },
   {
    "kop": "Eerste wedstrijden en competitie",
-   "tekst": "De eerste jaren speelde VVV alleen vriendschappelijke wedstrijden, want er was voor Limburg nog geen bond. De oudste gevonden wedstrijd is VVV – Vitesse (Maastricht) op 14 mei 1905 (0-5). In 1905-06 speelde VVV voor het eerst competitie, in de Brabantsche Voetbalbond, en werd volgens latere terugblikken meteen kampioen van de tweede klasse. De lange reizen en de kosten maakten dat VVV daarna weer een tijd zonder bond speelde; 1907-08 was het moeilijkste jaar, toen goede spelers naar Rhenania Krefeld vertrokken.",
+   "tekst": "De eerste jaren speelde VVV alleen vriendschappelijke wedstrijden, want er was voor Limburg nog geen bond. De oudste gevonden wedstrijd is VVV – Vitesse (Maastricht) op 14 mei 1905 (0-5). In 1906-07 speelde VVV voor het eerst competitie, in een afdeling van de 2e klasse van de Noord-Brabantsche Voetbalbond: de Venloosche Courant noemt VVV – Sparta (Eindhoven) van 6 januari 1907 'den eersten competitie-wedstrijd'. VVV werd kampioen van zijn afdeling, het eerste kampioenschap; op 27 maart 1907 meldt dezelfde krant VVV als kampioen van de 2e klasse. Latere terugblikken (1943, 1953, jubileumboek 1978) noemen 1905-06 als eerste competitie- en kampioensjaar; volgens de kranten van 1907 waren dat 1906-07 (besluit Dave 19-12-2026). De lange reizen en de kosten maakten dat VVV daarna weer een tijd zonder bond speelde; 1907-08 was het moeilijkste jaar, toen goede spelers naar Rhenania Krefeld vertrokken.",
    "bronnen": [
     "lk-1905-05-17",
     "nvc-1943-01-26",
     "gvl-1953-04-20",
-    "dvnl-1953-04-20"
+    "dvnl-1953-04-20",
+    "vc-1907-01-13",
+    "vc-1907-03-27"
    ]
   },
   {
@@ -238,9 +240,10 @@
    ]
   },
   {
-   "datum": "1905-1906",
-   "tekst": "Eerste competitie, in de Brabantsche Voetbalbond; kampioen van de tweede klasse.",
+   "datum": "1907-01-06",
+   "tekst": "Eerste competitiewedstrijd: VVV – Sparta (Eindhoven), in de afdeling 2e klasse van de Noord-Brabantsche Voetbalbond ('den eersten competitie-wedstrijd', Venloosche Courant). Latere terugblikken (1943, 1953, jubileumboek 1978) noemen 1905-06 als eerste competitie- en kampioensjaar; volgens de kranten van 1907 waren dat 1906-07 (besluit Dave 19-12-2026).",
    "bronnen": [
+    "vc-1907-01-13",
     "nvc-1943-01-26",
     "dvnl-1953-04-20",
     "jb-1978"
@@ -686,6 +689,20 @@
    "datum": "1928-01-07",
    "titel": "Huldiging oud-aanvoerder Tilmans",
    "urn": "MMGAVL01:000010006:mpeg21:a0011"
+  },
+  {
+   "id": "vc-1907-01-13",
+   "krant": "Venloosche Courant",
+   "datum": "1907-01-13",
+   "titel": "Stadsnieuws: V.V.V. – Sparta Eindhoven, eerste competitiewedstrijd",
+   "urn": "MMGAVL01:000005470:mpeg21:a0003"
+  },
+  {
+   "id": "vc-1907-03-27",
+   "krant": "Venloosche Courant",
+   "datum": "1907-03-27",
+   "titel": "Ingezonden: Venlosche Voetbal-Vereeniging, kampioen 2e klasse",
+   "urn": "MMGAVL01:000005503:mpeg21:a0009"
   }
  ],
  "personen_notitie": "Leden, bestuurders en spelers uit de beginjaren en rond de jubilea, met hun rol voor zover de kranten die noemen. Periode = het jaar of de jaren waarin de bron de rol vermeldt, niet per se de volledige ambtstermijn. Namen zoals de bron ze schrijft.",
