@@ -1330,6 +1330,17 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 19-12-2026 (invoer robuuster, akkoord Dave; 2927301):**
+- **Duel 19-12-2026 (VVV – Jong FC Utrecht):** GitHub sloeg de kwartierruns tussen 17:55 en 21:01 UTC over; de run van 21:01 UTC had een
+  ESPN-eindstand, maar geen clubverslag en Wikipedia nog niet bijgewerkt, dus niets ingevoerd (twee-bronnenregel). Waarom het clubverslag
+  niet telde, stond niet in de log.
+- **Extra pogingen:** een kwartierrun tot 45 min vóór de invoertijd wacht tot die tijd; de invoer-job probeert het in dezelfde run opnieuw
+  (exitcode 75) tot 8 keer elke 15 min, alleen tot 6 uur na de invoertijd en niet bij `datum`/`droog`; daarna stopt de run. Getallen in
+  `pipeline/aftrap.py` (`NAPOGINGEN`, `NAPOGING_PAUZE_MIN`, `VOORUIT_MIN`); `timeout-minutes: 240`. Zonder twee bronnen gaat er niets in.
+- **Log bij het clubverslag:** `club_kies()` schrijft per bekeken nieuwsbericht de reden (niet op te halen, geen datum, datum buiten 0-3
+  dagen, geen uitslagregel, doelpuntenlijst klopt niet, thuis/uit of tegenstander past niet, verslag gevonden); de ESPN-eindstand staat in de log.
+- Tests zonder netwerk in `test_club.py` (o.a. `club_kies`, `binnenkort`, exitcode 75); UPDATE.md bijgewerkt. **Werkt pas na samenvoegen met `main`.**
+
 **Af 19-12-2026 (besluiten Dave, c9e4a61 en 4eb1687):**
 - **Gelijke strafschoppenserie** (besluit Dave 19-12-2026): `pen` mag alleen bij VVV – SVV 3-5-1983 (extra competitie, ging niet om de winst)
   gelijk zijn (`[4, 4]`, door A ingevoerd): geen winnaar van de serie. DATAMODEL bijgewerkt; `build_stats.py` telt een gelijke serie niet als
@@ -1433,9 +1444,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 **Openstaand**
 
 - **Eerste echte run met het clubverslag** (`club()` / `club_parse()`): getest op nagemaakte verslagen, niet op de live pagina
-  (vvv-venlo.nl is vanuit de werkruimte van Claude niet bereikbaar). Het duel van 19-12-2026 wordt rond 19:25 NL ingevoerd: kijk run
-  50466464571 en volgende na (stap `club_parse`, wachtrij-item, `beheer-bouwen.yml` en `pages.yml`) of het verslag is gevonden; zo niet, dan wacht de invoer op Wikipedia en staat de reden in de log ("clubverslag"). Kritieke
-  punten: kopregel, datumregel boven het verslag, links `/nieuws/<slug>`.
+  (vvv-venlo.nl is vanuit de werkruimte van Claude niet bereikbaar). **Nog te bewijzen.** Bij het duel van 19-12-2026 telde het verslag niet
+  (run 50539203555, 21:01 UTC; reden niet gelogd). Na samenvoegen met `main` noemt de log per bericht de reden: kijk dat na bij de
+  volgende run voor dit duel en bij het volgende duel (8-1-2027). Kritieke punten: kopregel, datumregel boven het verslag, links `/nieuws/<slug>`.
 - **ESPN-aanvangstijden**: `aftrap_ophalen.py` heeft live gedraaid (`aftrap.json`: 19-12-2026 16:30 en 8-1-2027 20:00); een afwijking met
   `aftraptijden.json` verschijnt als "let op" in de bouw.
 - **Aanvulling met Wikipedia** (fase 2): tot 3 pogingen per duel zolang toeschouwers of scheidsrechter ontbreken; blijft er daarna iets leeg, dan vult Dave
