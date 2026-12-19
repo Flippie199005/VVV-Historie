@@ -240,13 +240,12 @@ seizoenen en clubs. Zie `docs/BEELDEN.md`. Sinds 11-12-2026 staat ook `bron_url`
 de uitvoer. Alleen in de catalogus (niet gepubliceerd): status `wacht_op_rechten` (beschreven, wacht op
 toestemming; zo'n record komt niet in `beelden.json`), `delpher_id` en `fragment_uit`.
 Koppelingen: `koppelingen[] = {type, id, hoofd?, positie?}`. Bij `type: "persoon"` is `positie` de plek op een groepsfoto:
-`"<rij>, <n>e van links"` (bij één rij alleen `"<n>e van links"`), bij een wedstrijdfoto of een los portret vrije tekst
-(`"links"`, `"rechts"`, `"midden"`, `"doelman, links"`, `"op de schouders, met de beker"`). Een frontend toont de tekst zoals hij
-is en sorteert hooguit op `<n>`; er komt altijd `van links`, nooit `van rechts`. Waarden voor `<rij>` die in `beelden.json`
-voorkomen (telling 19-12-2026): naar houding `staand`, `zittend`, `gehurkt`, `geknield`, `knielend`; naar plek `achter`,
-`midden`, `voor`, `"2e rij van achteren"`; gecombineerd `"zittend, voorste rij"`, `"zittend, 1e rij van achteren"`,
-`"zittend, 2e rij van achteren"`. `liggend` mag, maar komt nog niet voor. De lijst is niet gesloten: nieuwe beschrijvingen kunnen
-een andere rijnaam geven. Alle beelden van een persoon staan in `index.persoon[id]`. Wat daaruit af te leiden
+`"<rij>, <n>e van links"` (bij één rij alleen `"<n>e van links"`). `<rij>` komt uit een vaste lijst (`docs/BEELDEN.md`,
+19-12-2026; `build_beelden.py` geeft een FOUT bij een andere rijnaam): een houding `staand`, `zittend`, `gehurkt`, `geknield`,
+`liggend`; een plek `achter`, `midden`, `voor`, `<n>e rij van achteren`, `voorste rij`; of beide als `"<houding>, <plek>"`
+(bijv. `"zittend, voorste rij, 3e van links"`). Er staat altijd `van links`, nooit `van rechts`. Vrije tekst mag alleen bij een
+positie die niet op `e van links` eindigt, bijv. bij een wedstrijdfoto (`"links"`, `"rechts"`, `"midden"`, `"doelman, links"`,
+`"op de schouders, met de beker"`); een frontend toont die tekst zoals hij is. Alle beelden van een persoon staan in `index.persoon[id]`. Wat daaruit af te leiden
 is (bijv. "teamfoto per seizoen per speler") lees je uit `beelden.json`, niet uit het bijschrift; `stats.json` heeft er
 geen afgeleide waarden voor. Draaien en uitsnijden (`draai`, `uitsnede`, alleen in de catalogus): zie `docs/BEELDEN.md`.
 
