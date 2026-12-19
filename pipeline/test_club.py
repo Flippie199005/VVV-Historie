@@ -61,4 +61,75 @@ eis('aanvullen: één aanvulling, scheidsrechter nog leeg → opnieuw', len(aftr
 eis('aanvullen: drie aanvullingen gehad → stop', aftrap.aanvullend(duel(a=3000), rijen(3), nu) == [])
 eis('aanvullen: te laat (meer dan drie dagen) → stop', aftrap.aanvullend(duel(), rijen(0), datetime(2026, 12, 15, 10, 5, tzinfo=aftrap.TZ)) == [])
 eis('aanvullen: buiten het eerste kwartier → niets', aftrap.aanvullend(duel(), rijen(0), datetime(2026, 12, 12, 10, 30, tzinfo=aftrap.TZ)) == [])
+# redenen bij een afgewezen verslag (log van club())
+r = []; w.club_parse(['Gewoon nieuws zonder uitslag'], 'u', '', r)
+eis('reden: geen uitslagregel', r and 'uitslagregel' in r[0], r)
+r = []; w.club_parse(['A – VVV-Venlo: 2-0', '10. X 1-0'], 'u', '', r)
+eis('reden: doelpuntenlijst klopt niet met de uitslag', r and 'klopt niet' in r[0], r)
+
+# club_kies: kiezen uit het nieuwsoverzicht, zonder netwerk
+def pagina(datum, kop, extra=''):
+    return f"<html><body><h1>Verslag</h1><p>{datum}</p><p>{kop}</p>{extra}</body></html>"
+INDEX = ('<a href="/nieuws/transfer-x">x</a><a href="/nieuws/heen-almere">x</a><a href="/nieuws/oud">x</a>'
+         '<a href="/nieuws/stuk">x</a><a href="/nieuws/fout-ploeg">x</a><a href="/nieuws/verslag-almere">x</a><a href="/nieuws/">x</a>')
+PAG = {'transfer-x': pagina('Zaterdag 12 December 2026', 'Nieuwe spits tekent contract'),
+       'heen-almere': pagina('Vrijdag 11 December 2026', 'VVV-Venlo – Almere City: 1-0', '<p>10. A 1-0</p>'),
+       'oud': pagina('Vrijdag 1 December 2026', 'Almere City – VVV-Venlo: 6-2'),
+       'fout-ploeg': pagina('Zaterdag 12 December 2026', 'Roda JC – VVV-Venlo: 1-0', '<p>10. A 1-0</p>'),
+       'verslag-almere': pagina('Zaterdag 12 December 2026', 'Almere City – VVV-Venlo: 1-0 (0-0)', '<p>50. B 1-0</p>')}
+def haal(u):
+    k = u.rstrip('/').rsplit('/', 1)[-1]
+    if k == 'stuk': raise OSError('weg')
+    return PAG[k]
+fx = {'d': '2026-12-11', 'o': 'Almere City FC', 'h': 0}
+c, log = w.club_kies(fx, INDEX, haal)
+eis('club_kies: juiste verslag gekozen', c is not None and (c['thuis'], c['uit']) == (1, 0) and c['url'].endswith('verslag-almere'), log)
+tekst = '\n'.join(log)
+eis('club_kies: log noemt het aantal bekeken links', '6 van 6' in log[0], log[0])
+eis('club_kies: log bij een bericht zonder uitslag', 'transfer-x: geen verslag te lezen (geen uitslagregel' in tekst, tekst)
+eis('club_kies: log bij thuis/uit verkeerd', 'heen-almere: thuis/uit past niet' in tekst, tekst)
+eis('club_kies: log bij datum buiten 0-3 dagen', 'oud: datum 01-12-2026 niet 0-3 dagen' in tekst, tekst)
+eis('club_kies: log bij een link die niet te halen is', 'stuk: niet op te halen' in tekst, tekst)
+eis('club_kies: log bij een andere tegenstander', 'fout-ploeg: tegenstander' in tekst, tekst)
+c2, log2 = w.club_kies(dict(fx, o='NAC Breda'), INDEX, haal)
+eis('club_kies: geen passend verslag → None', c2 is None and log2[-1].strip() == 'geen passend verslag', log2)
+
+# extra pogingen (aftrap.py): venster, wachten tot de invoertijd, en geen lus buiten het venster
+f = {'d': '2026-12-19', 't': '16:30', 'o': 'Jong FC Utrecht', 'h': 1, 'n': 'VVV-Venlo - Jong FC Utrecht'}
+it = aftrap.invoertijd(f)                                   # 19:25
+eis('invoertijd 16:30 → 19:25', it.strftime('%H:%M') == '19:25', it)
+eis('opnieuw: vlak na de invoertijd → ja', aftrap.opnieuw_proberen(f, it + aftrap.timedelta(minutes=5)))
+eis('opnieuw: vóór de invoertijd → nee', not aftrap.opnieuw_proberen(f, it - aftrap.timedelta(minutes=5)))
+eis('opnieuw: na het verse venster → nee', not aftrap.opnieuw_proberen(f, it + aftrap.timedelta(hours=aftrap.VERS_UREN, minutes=1)))
+leeg = {'wijzigingen': []}
+data = {'matches': [], 'fixtures': [f]}
+eis('binnenkort: 30 min te vroeg → wachten tot de invoertijd', aftrap.binnenkort(data, leeg, it - aftrap.timedelta(minutes=30)) == 31 * 60)
+eis('binnenkort: 2 uur te vroeg → niet wachten', aftrap.binnenkort(data, leeg, it - aftrap.timedelta(hours=2)) is None)
+eis('binnenkort: al aan de beurt → geen wachttijd', aftrap.binnenkort(data, leeg, it + aftrap.timedelta(minutes=1)) is None)
+eis('binnenkort: al gespeeld → niets', aftrap.binnenkort({'matches': [{'d': f['d'], 'o': f['o']}], 'fixtures': [f]}, leeg, it - aftrap.timedelta(minutes=30)) is None)
+eis('extra pogingen begrensd', 1 <= aftrap.NAPOGINGEN <= 12 and aftrap.NAPOGINGEN * aftrap.NAPOGING_PAUZE_MIN + aftrap.VOORUIT_MIN < 240)
+# hoofdprogramma: ESPN-eindstand zonder tweede bron → niets in de wachtrij, exitcode 75 (de workflow probeert het opnieuw)
+import json, tempfile
+from datetime import timedelta
+nu2 = datetime.now(aftrap.TZ) - timedelta(minutes=aftrap.DUUR_MIN + aftrap.WACHT_MIN + 10)
+fx2 = {'d': nu2.strftime('%Y-%m-%d'), 't': nu2.strftime('%H:%M'), 'o': 'Jong FC Utrecht', 'h': 1, 'c': 'C', 'n': 'VVV-Venlo - Jong FC Utrecht'}
+tmp = tempfile.mkdtemp()
+w.DATA, w.WACHTRIJ = os.path.join(tmp, 'data.json'), os.path.join(tmp, 'wijzigingen.json')
+json.dump({'matches': [], 'fixtures': [fx2], 'players': [], 'squad': {'s': '2026-2027', 'p': []}}, open(w.DATA, 'w'))
+json.dump({'wijzigingen': []}, open(w.WACHTRIJ, 'w'))
+w.espn = lambda f: {'thuis': 2, 'uit': 1, 'vvv_thuis': True, 'url': 'espn'}
+w.wikipedia = lambda f: None
+w.club = lambda f: None
+def draai():
+    oud = sys.argv; sys.argv = ['wedstrijd_invoeren.py']
+    try: w.main(); return 0
+    except SystemExit as ex: return ex.code
+    finally: sys.argv = oud
+eis('main: ESPN zonder tweede bron → exitcode 75', draai() == w.OPNIEUW)
+eis('main: zonder tweede bron niets in de wachtrij', json.load(open(w.WACHTRIJ))['wijzigingen'] == [])
+w.espn = lambda f: None
+eis('main: nog geen ESPN-eindstand → exitcode 75', draai() == w.OPNIEUW)
+fx2['d'] = (nu2 - timedelta(hours=aftrap.VERS_UREN + 1)).strftime('%Y-%m-%d'); fx2['t'] = (nu2 - timedelta(hours=aftrap.VERS_UREN + 1)).strftime('%H:%M')
+json.dump({'matches': [], 'fixtures': [fx2], 'players': [], 'squad': {'s': '2026-2027', 'p': []}}, open(w.DATA, 'w'))
+eis('main: buiten het verse venster → geen extra pogingen (exitcode 0)', draai() == 0)
 sys.exit(1 if fouten else 0)

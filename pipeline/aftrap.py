@@ -18,7 +18,15 @@ Bron van de aanvangstijd van een komend duel, in volgorde van voorrang:
 (1-3 worden door build_data.py in data.json gezet; dit bestand leest alleen fixtures[].t uit data.json.)
 
 Draaien als poort in de workflow (vanuit pipeline/ of de hoofdmap):
-  python3 pipeline/aftrap.py poort [--nu 2026-12-19T22:55] [--vers]     schrijft ja=0/1 naar $GITHUB_OUTPUT
+  python3 pipeline/aftrap.py poort [--nu 2026-12-19T22:55] [--vers]     schrijft ja=0/1, wacht (seconden), pogingen en pauze
+                                                                        (minuten) naar $GITHUB_OUTPUT
+
+Extra pogingen (19-12-2026, akkoord Dave "maak de invoer robuuster"): GitHub slaat geplande runs soms uren over. Daarom
+  - wacht een kwartierrun die minder dan VOORUIT_MIN te vroeg is tot de invoertijd (binnenkort()), en
+  - probeert de invoer-job het binnen dezelfde run opnieuw (NAPOGINGEN keer, elke NAPOGING_PAUZE_MIN minuten) zolang
+    wedstrijd_invoeren.py met exitcode 75 meldt dat ESPN of de tweede bron nog ontbreekt en het duel in het verse venster
+    valt (opnieuw_proberen()). Zonder twee bronnen wordt niets ingevoerd; na NAPOGINGEN stopt de run (geen lus), daarna
+    gelden weer de geplande pogingen tot het duel na AF_NA_DAGEN `af` krijgt.
 """
 import json, os, sys
 from datetime import date, datetime, timedelta
@@ -33,6 +41,9 @@ VERS_UREN = 6                   # een duel dat langer dan dit op invoer wacht, w
 CLUB_BRON = 'vvv-venlo.nl'      # naam van het clubverslag als bron (voorvoegsel van bronnenlijst[].naam)
 AANVUL_DAGEN = 3          # een duel dat met het clubverslag is ingevoerd, wordt zo lang aangevuld met Wikipedia
 AANVUL_POGINGEN = 3       # hoogstens zoveel automatische aanvullingen per duel
+NAPOGINGEN = 8                  # extra pogingen binnen één run van de workflow als ESPN of de tweede bron nog ontbreekt (19-12-2026)
+NAPOGING_PAUZE_MIN = 15         # pauze tussen die pogingen; samen ± 2 uur, zodat het overslaan van geplande runs door GitHub minder uitmaakt
+VOORUIT_MIN = 45                # een kwartierrun waarin de invoertijd binnen zoveel minuten valt, wacht tot die tijd en gaat dan door
 AF_NA_DAGEN = 7                 # een duel dat zo lang na de speeldatum nog niet is ingevoerd, geldt als verplaatst/afgelast
 
 
@@ -96,6 +107,20 @@ def aanvullend(data, wachtrij, nu=None):
             and 0 <= (nu.date() - date.fromisoformat(m['d'])).days <= AANVUL_DAGEN]
 
 
+def opnieuw_proberen(f, nu):
+    """Mag de invoer van dit duel binnen dezelfde run nog eens geprobeerd worden? Alleen in het verse venster (invoertijd tot
+    invoertijd + VERS_UREN); daarna blijven alleen de geplande pogingen (3x per dag) over, tot het duel `af` krijgt."""
+    return invoertijd(f) <= nu < invoertijd(f) + timedelta(hours=VERS_UREN)
+
+
+def binnenkort(data, wachtrij, nu):
+    """Seconden tot de eerstvolgende invoertijd als die binnen VOORUIT_MIN valt (duel nog niet ingevoerd en niet in de wachtrij),
+    anders None. Zo hoeft een kwartierrun die net te vroeg is niet op een volgende geplande run te wachten."""
+    toekomst = nu + timedelta(minutes=VOORUIT_MIN)
+    kandidaten = [invoertijd(f) for f in wachtend(data, wachtrij, toekomst) if invoertijd(f) > nu]
+    return int((min(kandidaten) - nu).total_seconds()) + 60 if kandidaten else None
+
+
 def poort(argv):
     nu = datetime.fromisoformat(argv[argv.index('--nu') + 1]).replace(tzinfo=TZ) if '--nu' in argv else datetime.now(TZ)
     data = json.load(open(os.path.join(HERE, '..', 'site', 'data.json'), encoding='utf-8'))
@@ -104,8 +129,13 @@ def poort(argv):
     aan = aanvullend(data, rij, nu)
     print(nu.strftime('%Y-%m-%d %H:%M'), '- wacht op invoer:', [f"{f['n']} {f['d']} (invoertijd {invoertijd(f):%H:%M})" for f in te] or 'niets',
           '- aan te vullen met Wikipedia:', [f"{m['o']} {m['d']}" for m in aan] or 'niets')
+    wacht = 0
+    if not te and not aan and '--vers' in argv:
+        wacht = binnenkort(data, rij, nu) or 0
+        if wacht: print(f'invoertijd over {wacht // 60} min: deze run wacht en gaat dan door')
     if os.environ.get('GITHUB_OUTPUT'):
-        open(os.environ['GITHUB_OUTPUT'], 'a').write(f"ja={1 if te or aan else 0}\n")
+        open(os.environ['GITHUB_OUTPUT'], 'a').write(f"ja={1 if te or aan or wacht else 0}\nwacht={wacht}\n"
+                                                     f"pogingen={NAPOGINGEN}\npauze={NAPOGING_PAUZE_MIN}\n")
 
 
 if __name__ == '__main__':

@@ -190,6 +190,7 @@ def kaarten_van(tekst, naam, uit, vvv=True):
 
 # ---------------------------------------------------------------- clubverslag (vvv-venlo.nl)
 CLUB = 'https://www.vvv-venlo.nl'
+OPNIEUW = 75             # exitcode: nog geen (tweede) bron, binnen het venster; de workflow probeert het in dezelfde run opnieuw
 MAANDEN = {m: i + 1 for i, m in enumerate('januari februari maart april mei juni juli augustus september oktober november december'.split())}
 
 
@@ -246,18 +247,22 @@ def _speler(tok):
     return naam, [(_min(w.group(1), w.group(2)), nxt_naam, naam)] + vervolg
 
 
-def club_parse(regels, url, titel=''):
+def club_parse(regels, url, titel='', reden=None):
     """Regels van een clubverslag → dezelfde vorm als espn()/wikipedia(); None als de vaste blokken ontbreken.
-    Blokken: kopregel 'Thuis – Uit: 6-2 (2-1)', doelpuntenlijst 'minuut. Naam stand', 'Opstelling VVV-Venlo: ...'."""
+    Blokken: kopregel 'Thuis – Uit: 6-2 (2-1)', doelpuntenlijst 'minuut. Naam stand', 'Opstelling VVV-Venlo: ...'.
+    reden: lijst waarin bij None kort de reden komt (voor de log van club())."""
+    def nee(t):
+        if reden is not None: reden.append(t)
+        return None
     kop = None
     for k, r in enumerate(regels):
         m = re.match(r'^\**\s*(.+?)\s+[–—]\s+(.+?)\s*:\s*(\d+)\s*-\s*(\d+)\s*(?:\(\s*(\d+)\s*-\s*(\d+)\s*\))?\s*\**$', r)
         if m: kop = (k, m); break
-    if not kop: return None
+    if not kop: return nee('geen uitslagregel "Thuis – Uit: x-y"')
     k0, m = kop
     thuis, uit, sh, su = m.group(1).strip(' *'), m.group(2).strip(' *'), int(m.group(3)), int(m.group(4))
     vvv_thuis = 'vvv' in thuis.lower()
-    if vvv_thuis == ('vvv' in uit.lower()): return None
+    if vvv_thuis == ('vvv' in uit.lower()): return nee('VVV niet (of twee keer) in de uitslagregel')
     out = {'bron': 'vvv-venlo.nl', 'url': url, 'titel': titel, 'thuis_naam': thuis, 'uit_naam': uit, 'vvv_thuis': vvv_thuis,
            'thuis': sh, 'uit': su, 'ht': (int(m.group(5)), int(m.group(6))) if m.group(5) else (None, None),
            'a': None, 'rf': None, 'goals': [], 'kaarten': [], 'wissels': [], 'basis': [], 'bank': []}
@@ -268,10 +273,10 @@ def club_parse(regels, url, titel=''):
         h, a = int(g.group(4)), int(g.group(5))
         if (h, a) == (ph + 1, pu): thuis_scoort = True
         elif (h, a) == (ph, pu + 1): thuis_scoort = False
-        else: return None                                   # stand loopt niet netjes op: niet vertrouwen
+        else: return nee(f'doelpuntenlijst loopt niet op bij {h}-{a}')   # stand loopt niet netjes op: niet vertrouwen
         ph, pu = h, a
         out['goals'].append({'m': _min(g.group(1), g.group(2)), 'naam': g.group(3).strip(), 'vvv': thuis_scoort == vvv_thuis, 'f': None})
-    if (ph, pu) != (sh, su): return None
+    if (ph, pu) != (sh, su): return nee(f'doelpuntenlijst ({ph}-{pu}) klopt niet met de uitslag ({sh}-{su})')
     for k, r in enumerate(regels[k0 + 1:]):
         if re.match(r'^\**\s*Opstelling\s+VVV', r, re.I):
             tekst = r.split(':', 1)[1].strip() if ':' in r else ''
@@ -289,34 +294,60 @@ def club_parse(regels, url, titel=''):
     return out
 
 
-def club(fix):
-    """Zoekt het verslag van dit duel op vvv-venlo.nl/nieuws. Een verslag telt alleen als de kop de juiste tegenstander en de
-    juiste thuis/uit-verdeling heeft en de datum boven het verslag 0 tot 3 dagen na de speeldatum ligt (voorkomt het verslag van
-    de heen- of terugwedstrijd). None als het er niet staat, niet te lezen is of niet klopt."""
-    try: index = haal_tekst(f'{CLUB}/nieuws')
-    except Exception as ex: print(f'  club: nieuwsoverzicht niet bereikbaar ({ex})'); return None
+CLUB_MAX_LINKS = 12      # zoveel nieuwsberichten van het overzicht worden hoogstens bekeken
+
+
+def club_links(index):
+    """Links naar nieuwsberichten uit het nieuwsoverzicht van vvv-venlo.nl, in volgorde, zonder dubbele."""
     links = []
     for u in re.findall(r'href="((?:https://www\.vvv-venlo\.nl)?/nieuws/[^"#?]+)"', index):
         u = u if u.startswith('http') else CLUB + u
         if u.rstrip('/') != f'{CLUB}/nieuws' and u not in links: links.append(u)
+    return links
+
+
+def club_kies(fix, index, haal):
+    """Kiest het verslag van dit duel uit het nieuwsoverzicht (`index` = html, `haal(url)` → html). Een verslag telt alleen als de
+    kop de juiste tegenstander en de juiste thuis/uit-verdeling heeft en de datum boven het verslag 0 tot 3 dagen na de speeldatum ligt
+    (voorkomt het verslag van de heen- of terugwedstrijd). Geeft (verslag of None, logregels): per bekeken link waarom hij wel of niet
+    telt. Zonder netwerk te testen (test_club.py)."""
+    links = club_links(index)
+    log = [f'club: {min(len(links), CLUB_MAX_LINKS)} van {len(links)} nieuwsberichten bekeken']
     speel = datetime.fromisoformat(fix['d']).date()
-    for u in links[:12]:
-        try: h = haal_tekst(u)
-        except Exception: continue
+    for u in links[:CLUB_MAX_LINKS]:
+        kort = u.rstrip('/').rsplit('/', 1)[-1][:60]
+        try: h = haal(u)
+        except Exception as ex: log.append(f'  {kort}: niet op te halen ({type(ex).__name__})'); continue
         regels = html_tekst(h)
         dag = next((datetime(int(m.group(3)), MAANDEN[m.group(2).lower()], int(m.group(1))).date() for r in regels[:40]
                     for m in [re.search(r'(?:maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag)\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})', r, re.I)]
                     if m and m.group(2).lower() in MAANDEN), None)
-        if not dag or not (0 <= (dag - speel).days <= 3): continue
+        if not dag: log.append(f'  {kort}: geen datum boven het bericht'); continue
+        if not (0 <= (dag - speel).days <= 3): log.append(f'  {kort}: datum {dag:%d-%m-%Y} niet 0-3 dagen na het duel'); continue
         tm = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
         titel = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', tm.group(1))).strip() if tm else ''
-        c = club_parse(regels, u, titel)
-        if not c: continue
+        reden = []
+        c = club_parse(regels, u, titel, reden)
+        if not c: log.append(f'  {kort}: geen verslag te lezen ({reden[0] if reden else "onbekend"})'); continue
         tegen = c['uit_naam'] if c['vvv_thuis'] else c['thuis_naam']
         a, b = kaal(tegen), kaal(fix['o'])
-        if c['vvv_thuis'] != bool(fix['h']) or not (a in b or b in a or difflib.SequenceMatcher(None, a, b).ratio() >= 0.8): continue
-        return c
-    return None
+        if c['vvv_thuis'] != bool(fix['h']): log.append(f'  {kort}: thuis/uit past niet ({c["thuis_naam"]} – {c["uit_naam"]})'); continue
+        if not (a in b or b in a or difflib.SequenceMatcher(None, a, b).ratio() >= 0.8):
+            log.append(f'  {kort}: tegenstander "{tegen}" past niet bij "{fix["o"]}"'); continue
+        log.append(f'  {kort}: verslag gevonden ({c["thuis"]}-{c["uit"]})')
+        return c, log
+    log.append('  geen passend verslag')
+    return None, log
+
+
+def club(fix):
+    """Zoekt het verslag van dit duel op vvv-venlo.nl/nieuws (zie club_kies) en schrijft in de log welke links zijn bekeken en
+    waarom ze wel of niet tellen. None als het er niet staat, niet te lezen is of niet klopt."""
+    try: index = haal_tekst(f'{CLUB}/nieuws')
+    except Exception as ex: print(f'  club: nieuwsoverzicht niet bereikbaar ({type(ex).__name__})'); return None
+    c, log = club_kies(fix, index, haal_tekst)
+    for r in log: print('  ' + r)
+    return c
 
 
 # ---------------------------------------------------------------- personen
@@ -577,17 +608,25 @@ def main():
                                 'samenvatting': [f'nieuwe speler, in beide bronnen bij {f["n"]} ({f["d"]})'], 'op': op, 'status': 'nieuw'})
 
     # fase 1: ESPN + clubverslag (snel); staat Wikipedia er al, dan ESPN + Wikipedia in één keer (die geeft ook kaarten)
+    opnieuw = []          # duels zonder (tweede) bron die nog binnen het venster voor extra pogingen vallen (aftrap.opnieuw_proberen)
     for f in te_doen:
         print(f"{f['d']} {f['n']}")
         del MELDINGEN[:]
         e = espn(f)
-        if not e: print('  ESPN: nog geen eindstand'); continue
+        if not e:
+            print('  ESPN: nog geen eindstand')
+            if not forceer and aftrap.opnieuw_proberen(f, nu): opnieuw.append(f)
+            continue
+        print(f"  ESPN: eindstand {e['thuis']}-{e['uit']}")
         w = wikipedia(f)
         c = None if w else club(f)
         if c and (c['thuis'], c['uit'], c['vvv_thuis']) != (e['thuis'], e['uit'], e['vvv_thuis']):
             meld(f"{f['d']} {f['o']}: clubverslag geeft {c['thuis']}-{c['uit']}, ESPN {e['thuis']}-{e['uit']}; clubverslag genegeerd"); c = None
         tweede = w or c
-        if not tweede: print('  noch Wikipedia noch clubverslag geeft de uitslag; volgende run opnieuw'); continue
+        if not tweede:
+            print('  noch Wikipedia noch clubverslag geeft de uitslag; niets ingevoerd (twee-bronnenregel)')
+            if not forceer and aftrap.opnieuw_proberen(f, nu): opnieuw.append(f)
+            continue
         v, nieuwe = samenvoegen(f, e, tweede, pers)
         if not v: continue
         bronnen = [{'naam': f"ESPN {f['d']}", 'url': e['url']}, bron_van(tweede)]
@@ -621,6 +660,9 @@ def main():
         with open(WACHTRIJ, 'w', encoding='utf-8') as fh:
             json.dump(rij, fh, ensure_ascii=False, indent=1); fh.write('\n')
         print(f'{len(nieuw_items)} item(s) in de wachtrij gezet')
+    if opnieuw:      # de workflow probeert het binnen dezelfde run opnieuw (aftrap.NAPOGINGEN, aftrap.NAPOGING_PAUZE_MIN)
+        print('opnieuw proberen:', ', '.join(f"{f['n']} {f['d']}" for f in opnieuw))
+        sys.exit(OPNIEUW)
 
 
 if __name__ == '__main__':

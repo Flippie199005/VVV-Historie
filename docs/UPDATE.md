@@ -8,7 +8,18 @@ bouw); alles komt in `data.json` → `fixtures[].t`. Een tijd in `pipeline/fx_ov
 `data.json` en `pipeline/aftrap.py`) of een duel aan de beurt is; alleen dan draait de invoer. Niet klaar (ESPN meldt het
 duel nog niet als afgelopen, of het clubverslag staat er nog niet)? Dan volgt elk kwartier een nieuwe poging tot 6 uur na de
 invoertijd, daarna nog drie keer per dag, tot 7 dagen na de speeldatum; daarna geldt het duel als verplaatst of afgelast
-(zet het in `fx_override.txt`; `scripts/check.py` meldt het). Voor elk gespeeld duel uit het programma dat nog niet in de data staat, haalt
+(zet het in `fx_override.txt`; `scripts/check.py` meldt het).
+**Extra pogingen (19-12-2026, akkoord Dave "maak de invoer robuuster"):** GitHub slaat geplande runs soms uren over (19-12-2026: geen run
+tussen 18:55 en 22:01 NL). Daarom wacht een kwartierrun die tot 45 minuten vóór de invoertijd valt tot die tijd, en probeert de invoer-job
+het in dezelfde run opnieuw zolang ESPN of de tweede bron ontbreekt: tot 8 keer, elke 15 minuten (samen ± 2 uur; `NAPOGINGEN`,
+`NAPOGING_PAUZE_MIN` en `VOORUIT_MIN` in `pipeline/aftrap.py`). `wedstrijd_invoeren.py` meldt dat met exitcode 75, alleen binnen het verse
+venster (tot 6 uur na de invoertijd) en niet bij een run met `datum` of `droog`. Zonder twee bronnen gaat er niets in; na de laatste poging
+stopt de run en gelden weer de geplande pogingen hierboven. Elke poging haalt Wikipedia opnieuw op. Een poging zonder tweede bron zet
+de ESPN-eindstand in de log. Werkt pas als de workflow op `main` staat.
+**Log bij het clubverslag:** de log van de invoer-job noemt hoeveel nieuwsberichten zijn bekeken en per bericht waarom het wel of niet als
+verslag telt (niet op te halen, geen datum, datum niet 0-3 dagen na het duel, geen uitslagregel, doelpuntenlijst klopt niet, thuis/uit of
+tegenstander past niet, of "verslag gevonden"). Getest zonder netwerk in `pipeline/test_club.py` (`club_kies`).
+Voor elk gespeeld duel uit het programma dat nog niet in de data staat, haalt
 `pipeline/wedstrijd_invoeren.py` de gegevens uit **ESPN** en het **clubverslag** op vvv-venlo.nl/nieuws
 (besluit Dave 14-12-2026; de club plaatst het verslag veel sneller dan Wikipedia bijwerkt) en
 zet alleen wat beide gelijk geven als item `nieuwe_wedstrijd` in de wachtrij

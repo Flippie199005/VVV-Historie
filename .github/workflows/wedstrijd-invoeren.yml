@@ -11,6 +11,9 @@ name: Wedstrijd automatisch invoeren
 # pipeline/aftrap.py. Elk kwartier 's middags en 's avonds kijkt de poort-job (een paar seconden, alleen data.json)
 # of een duel aan de beurt is (of aangevuld moet worden); alleen dan draait de invoer-job. Staat ESPN of het verslag nog niet klaar, dan probeert
 # hij het elk kwartier opnieuw, tot 6 uur na de invoertijd; daarna nog 3x per dag (07:07, 10:07, 13:07 Venlo-tijd).
+# Extra pogingen (19-12-2026, akkoord Dave): GitHub slaat geplande runs soms uren over. Een kwartierrun die tot 45 minuten te
+# vroeg is, wacht tot de invoertijd; en zolang ESPN of de tweede bron ontbreekt (exitcode 75) probeert de invoer-job het in
+# dezelfde run opnieuw, tot 8 keer met 15 minuten pauze (getallen in pipeline/aftrap.py). Zonder twee bronnen wordt niets ingevoerd.
 on:
   schedule:
     - cron: "*/15 13-23 * * *"      # UTC; elk kwartier van 14:00/15:00 tot middernacht in Venlo
@@ -39,6 +42,9 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       ja: ${{ steps.nodig.outputs.ja }}
+      wacht: ${{ steps.nodig.outputs.wacht }}
+      pogingen: ${{ steps.nodig.outputs.pogingen }}
+      pauze: ${{ steps.nodig.outputs.pauze }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -63,23 +69,42 @@ jobs:
     needs: poort
     if: needs.poort.outputs.ja == '1'
     runs-on: ubuntu-latest
+    timeout-minutes: 240           # wachten (max. 45 min) + 8 pogingen met 15 min pauze; ruim
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - name: Wikipedia (lopend seizoen) ophalen
-        run: python3 scripts/wikipedia_ophalen.py
-      - name: Uit twee bronnen invoeren
+      - name: Uit twee bronnen invoeren (met extra pogingen)
         env:
           DATUM: ${{ github.event.inputs.datum }}
           DROOG: ${{ github.event.inputs.droog }}
+          WACHT: ${{ needs.poort.outputs.wacht }}
+          POGINGEN: ${{ needs.poort.outputs.pogingen }}
+          PAUZE: ${{ needs.poort.outputs.pauze }}
         run: |
-          cd pipeline
           ARGS=""
-          [ -n "$DATUM" ] && ARGS="--datum $DATUM"
-          [ "$DROOG" = "1" ] && ARGS="$ARGS --droog"
-          python3 wedstrijd_invoeren.py $ARGS
+          if [ -n "$DATUM" ]; then ARGS="--datum $DATUM"; fi
+          if [ "$DROOG" = "1" ]; then ARGS="$ARGS --droog"; fi
+          if [ "${WACHT:-0}" -gt 0 ]; then echo "wacht $WACHT s tot de invoertijd"; sleep "$WACHT"; fi
+          n=0
+          while true; do
+            n=$((n + 1))
+            echo "== poging $n"
+            python3 scripts/wikipedia_ophalen.py || echo "Wikipedia ophalen mislukt; verder met de vorige versie"
+            set +e
+            (cd pipeline && python3 wedstrijd_invoeren.py $ARGS)
+            rc=$?
+            set -e
+            if [ "$rc" -ne 75 ]; then break; fi
+            if [ "$n" -ge "${POGINGEN:-1}" ]; then
+              echo "na $n pogingen nog geen twee bronnen: niets ingevoerd; de volgende geplande run probeert het opnieuw"
+              rc=0; break
+            fi
+            echo "nog geen twee bronnen: over ${PAUZE:-15} minuten opnieuw"
+            sleep $(( ${PAUZE:-15} * 60 ))
+          done
+          exit $rc
       - name: Opslaan en bouwen
         if: github.event.inputs.droog != '1'
         env:
