@@ -9,8 +9,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Af**
 - **Besluiten Dave 19-12-2026 (be945a0; herbouw door C in 4eb1687: check 0 FOUT, tests groen):**
-  - VVV – SVV 3-5-1983 (extra competitie): `pen` [4, 4] als gelijke serie, alleen voor dit duel; notitie aangepast,
-    `extra_competitie` klopte al.
+  - VVV – SVV 3-5-1983 (extra competitie): `pen` [4, 4], alleen voor dit duel. **Correctie Dave 19-12-2026 (aa5e2a7):**
+    de strafschoppen na elk duel van de extra competitie 1983 waren voor extra doelpunten, zonder invloed op de uitslag;
+    VVV won van SVV met 4-2. Notities bij SVV en Cambuur – VVV 29-1-1983 en `extra_competitie` aangepast.
   - Nico van Knippenberg: in 2026-27 lid raad van bestuur (Finance), soort B, in plaats van voorzitter raad van
     commissarissen. De rol waarnemend voorzitter 1998-99 blijft. De zin over Van Knippenberg als voorzitter is weg uit de
     notitie van Jeroen Oehlen.
@@ -486,8 +487,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Klaar voor andere chat**
 - **C, D en ontwerp (16-12-2026): veld `een_bron_velden`** bij profduels in `data.json` (`["kaarten"]`, `["doelpunten"]`, `["opstelling"]`; zie DATAMODEL): gegevens die op besluit van Dave op één bron rusten. Graag bij dat gegeven "één bron" tonen. **C (met Dave):** mag dit zo blijven, of hoort het in de beheerlaag?
-- **D – controlepunten:** het afgebroken duel VVV – SC Enschede 18-11-1956 (`c: "X"`) moet op de wedstrijdpagina als "niet meegeteld" staan;
-  de nacompetitie van 1986-87 en 1987-88 ging om de UEFA Cup, niet om promotie (naam via `ncLabel`).
 - **E – logo's:** het VVV-logo voor 1982-83 t/m 1985-86 staat er (`b1486`, met periode). De andere periodes ontbreken nog; het bestaande logo
   `b0079` heeft nog geen periode.
 
