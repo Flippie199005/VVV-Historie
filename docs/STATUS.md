@@ -514,6 +514,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     nu "nog niet bevestigd" of "nog niet opgehelderd". Besluiten met datum ("besluit Dave …", "bevestigd door Dave …") staan er nog.
   - **Stand 1906-1907:** `bron.naam` is nu kort ("kranten 1907 (uitslagen januari–maart)"); de krantennamen staan in de notitie.
     De Delpher-link (`bron.delpher`) was er al. 1909-1910 hoefde niet te veranderen.
+  - **Limburgsche Voetbalbond (LVB) als vaste naam** (opmerking Dave 19-12-2026): competitienaam nu "1e klasse Limburgsche Voetbalbond
+    (LVB)" (duels 1909-10 en 1910-11, stand 1909-1910); "Limburgse Voetbalbond" in notities is "Limburgsche Voetbalbond (LVB)". Brontitels
+    en krantenrubrieken ("L.V.B.-schild", "Stand der competities (Limburgsche Voetbalbond)") ongewijzigd. Plekken in `oprichting.json` en
+    `tijdlijn.json` doorgegeven aan A.
+  - **Eerste kampioenschap:** in de bronnen uit 1905-06 zelf geen competitie of kampioenschap (drie vriendschappelijke duels); de
+    kranten van 1907 noemen 1906-07 de eerste competitie. Besluit Dave 19-12-2026: alleen 1906-07 is het eerste kampioenschap
+    (verwerkt door A). De tijdlijnpunten over de bondswissel 1911-12 (C) en de dubbele kampioensregel (A) zijn afgehandeld.
 
 - Amateurduels in `pipeline/amateur/wedstrijden.json`, aangevuld met voetbalarchieven.nl
   (eindstanden 1911-12 t/m 1953-54). De 9 KNVB-duels van najaar 1954 als amateurduel.
@@ -1066,9 +1073,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Niet onze VVV:** de V.V.V. in Maastricht (Villaparksche Voetbal Vereeniging) speelde in 1905 o.a.
     Patronaat St. Mathias–V.V.V. 3-1 (3-9-1905) en een duel op 31-12-1905; in Den Haag/Amsterdam bestond ook
     een V.V.V. Niet ingevoerd.
-  - **Brabantsche Voetbalbond 1905-06:** volgens `oprichting.json` speelde VVV dit seizoen voor het eerst
-    competitie (en werd kampioen 2e klasse). In Delpher geen enkele uitslag gevonden van augustus t/m december
-    1905; de duels met Wilhelmina (20-8 en 24-12) noemen geen competitie. Knipsels of de boeken nodig.
   - **Krefeld:** de wedstrijd in Krefeld waarin Jac. Drost een been brak (uit de jubileumartikelen) is niet
     gevonden; datum onbekend.
   - **Vitesse–VVV 11-6-1905:** eindstand 7-1 afgeleid uit het verloop (zie *Af*); een tweede bron met de
@@ -1080,7 +1084,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Noord-Brabantsche (Brabantsche) Voetbalbond: Helmond 2, Sparta (Eindhoven), daarna de beslissing om het kampioenschap
     van de 2e klasse. In 1905-06 is in drie kranten geen competitie gevonden. Het jubileumboek en de krantenstukken van Dave
     noemen 1905-06; bij tegenspraak gaan zijn boeken voor, maar de krantenstukken uit 1907 zijn eenduidig (Venloosche Courant
-    1907-01-13: "eersten competitie-wedstrijd"; 1907-03-27: kampioen 2e klasse). Dave beslist; `oprichting.json` is niet aangepast.
+    1907-01-13: "eersten competitie-wedstrijd"; 1907-03-27: kampioen 2e klasse). **Afgehandeld:** besluit Dave 19-12-2026: alleen 1906-07 is het eerste kampioenschap; A heeft
+    `oprichting.json` en de tijdlijn aangepast (eerste competitie en eerste kampioenschap bij 1906-07, met een notitie over de terugblikken).
   - **Ingevoerd 1906-07:** 11-11-1906 Helmond 2–VVV 3-0 (oefen); 6-1-1907 VVV–Sparta 5-5 (competitie, eerste); 13-1 Helmond 2–VVV 1-5;
     20-1 VVV–Germania Ratingen 1-0 (oefen); 24-2 Sparta–VVV 1-6 (kranten 6-1, Venloosche Courant 6-0); 10-3 VVV–Helmond 2 1-1;
     24-3 Vriendenschaar (Tiel)–VVV 1-4 te Nijmegen (afdelingsfinale, type P); 1-4 VVV–Rhenania Krefeld 3-5 (oefen, plaats Venlo afgeleid);
@@ -1322,11 +1327,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - **C, niveau 1910-1911:** VVV speelde dit seizoen in de 1e klasse van de Limburgsche Voetbalbond, niet
   in de NVB. Zodra B de eindstand in `standen` zet, is mogelijk een niveaulabel voor regionale bonden
   nodig (ook voor de Brabantsche Voetbalbond in 1905-06).
-- **C / Dave, `build_stats.py` (tijdlijn en erelijst uit de eindstanden van de amateurtijd, 19-12-2026; wacht op Dave):** punt 1 (bron uit de stand) is door C afgehandeld. (2) Promotie/degradatie wordt afgeleid uit "1e"/"2e" aan het begin van de competitienaam, ook als VVV van bond
-  wisselt: 1911-1912 staat nu als **degradatie** (van 1e klasse Limburgsche Voetbalbond naar 2e klasse Zuid B van de NVB), terwijl dat de
-  overstap naar de NVB was. (3) De tijdlijn heeft nu twee regels over hetzelfde kampioenschap: "1905-1906: eerste competitie … kampioen van
-  de tweede klasse" (uit `oprichting.json`, boeken) en "Kampioen van de afdeling 2e klasse … (1906-1907)" (uit de stand). Welk seizoen
-  geldt, is nog een besluit van Dave (zie *Af*, blok 1905-1906).
 - **B, `scripts/merge_voetbalarchieven.py`:** het script vervangt `standen` in zijn geheel door wat voetbalarchieven.nl heeft; de standen
   uit kranten (1906-1907, 1909-1910) verdwijnen dan. Niet draaien zonder die twee te bewaren.
 
