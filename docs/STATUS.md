@@ -1331,6 +1331,11 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   `W_ns`/`V_ns`; `scripts/check.py` geeft een FOUT bij een gelijke `pen` bij elk ander duel (`PEN_GELIJK_TOEGESTAAN`).
 - **Nico van Knippenberg** (besluit Dave): in 2026-27 lid raad van bestuur (Finance), rol B (door A); waarnemend voorzitter 1998-99 (Z) blijft.
   Hij staat niet in `stats.json`; in `week.json` alleen als jarige (rol "bestuur").
+- **Correctie Dave (fb0316a):** in de extra competitie van 1983 (Cambuur – VVV 29-1-1983, VVV – SVV 3-5-1983) werd na elk duel een serie
+  genomen voor extra doelpunten; de serie had geen invloed op de uitslag (`gf`/`ga`). De gelijke serie bij VVV – SVV heeft geen winnaar,
+  het duel wel (VVV won 4-2). DATAMODEL bij `pen` aangepast; `build_stats.py` telde dit al goed (`W_ns`/`V_ns` alleen bij een gelijke reguliere stand).
+- **Herbouw** na A (aa5e2a7), D (f350fe8) en de R2-merge van E (c0b5263): geen gegenereerd bestand veranderde; `check.py` 0 FOUT,
+  `scripts/tests.sh` groen (349/349, 29 pagina's).
 - **Herbouw** na A (be945a0) en D (67ac47e): alleen `docs/CONTROLE.md` veranderde (2026-2027 onder "Seizoenen zonder voorzitter").
   `check.py` 0 FOUT, `scripts/tests.sh` groen (349/349, 29 pagina's).
 
