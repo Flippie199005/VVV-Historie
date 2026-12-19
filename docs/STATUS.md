@@ -1331,8 +1331,10 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Gelijke strafschoppenserie** (besluit Dave 19-12-2026): `pen` mag alleen bij VVV – SVV 3-5-1983 (extra competitie, ging niet om de winst)
   gelijk zijn (`[4, 4]`, door A ingevoerd): geen winnaar van de serie. DATAMODEL bijgewerkt; `build_stats.py` telt een gelijke serie niet als
   `W_ns`/`V_ns`; `scripts/check.py` geeft een FOUT bij een gelijke `pen` bij elk ander duel (`PEN_GELIJK_TOEGESTAAN`).
-- **Nico van Knippenberg** (besluit Dave): in 2026-27 lid raad van bestuur (Finance), rol B (door A); waarnemend voorzitter 1998-99 (Z) blijft.
+- **Nico van Knippenberg** (besluit Dave): in 2026-27 lid raad van bestuur (Finance), rol B (door A). De rol waarnemend voorzitter 1998-99 is weg (geen bron, besluit Dave 19-12-2026; A cc01d98).
   Hij staat niet in `stats.json`; in `week.json` alleen als jarige (rol "bestuur").
+- **Herbouw na het verwijderen van de rol waarnemend voorzitter 1998-99** (A cc01d98): alleen `docs/CONTROLE.md` veranderde (1998-1999 nu
+  onder *Seizoenen zonder voorzitter*); `check.py` 0 FOUT, `scripts/tests.sh` groen.
 - **Correctie Dave (fb0316a):** in de extra competitie van 1983 (Cambuur – VVV 29-1-1983, VVV – SVV 3-5-1983) werd na elk duel een serie
   genomen voor extra doelpunten; de serie had geen invloed op de uitslag (`gf`/`ga`). De gelijke serie bij VVV – SVV heeft geen winnaar,
   het duel wel (VVV won 4-2). DATAMODEL bij `pen` aangepast; `build_stats.py` telde dit al goed (`W_ns`/`V_ns` alleen bij een gelijke reguliere stand).
@@ -1436,8 +1438,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Tijdlijn amateurtijd (wacht op Dave):** het label van de bondswissel 1911-12 (staat nu als "degradatie", terwijl het de overstap van de
   Limburgsche Voetbalbond naar de NVB was) en de dubbele kampioensregel 1905-06 (oprichting.json) / 1906-07 (stand). Zie ook het punt bij B.
 - **Wacht op Dave:** `een_bron_velden` zo laten of naar de beheerlaag (zie het punt voor C onder A *Klaar voor andere chat*).
-- **Wacht op Dave: voorzitter 2026-27.** Sinds Van Knippenberg in 2026-27 een B-rol heeft, heeft dat seizoen geen voorzitter
-  (`docs/CONTROLE.md` → *Seizoenen zonder voorzitter*). Wie is nu voorzitter (van de raad van bestuur of de raad van commissarissen)? A voert het in.
+- **Wacht op Dave: voorzitter 2026-27 en 1998-99.** Beide seizoenen staan in `docs/CONTROLE.md` → *Seizoenen zonder voorzitter*. 2026-27: Van Knippenberg
+  heeft een B-rol (Finance); wie is nu voorzitter (van de raad van bestuur of de raad van commissarissen)? 1998-99: de rol waarnemend voorzitter van
+  Van Knippenberg is weg (geen bron); wie was toen voorzitter, met bron? A voert het in.
 - **Zwakke plek in `pipeline/test_claude.js`:** na een paginawissel wacht de test maar 5 ms (`sleep(5)` in `go()`). Op een trage runner kan een
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 - **Twee frontends** (keuze van Dave): `site/index.html` (ChatGPT) rekent nog zelf (`unpack`; `applyUpdates` is dode code), toont geen
