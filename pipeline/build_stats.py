@@ -146,6 +146,15 @@ def bond_seizoen(sz, comp):
     return 'KNVB' if b == 'NVB' and sz >= EERSTE_KNVB_SEIZOEN else b
 
 
+BONDSNAAM = re.compile(r'\s*(?:(?:Noord-)?Brabantsche|Limburgsche) Voetbalbond(?:\s*\((?:N?BVB|LVB)\))?|\s*\((?:LVB|N?BVB|K?NVB)\)')
+
+
+def niveau_amateur(comp):
+    """Klasse van een amateurstand zonder de bondsnaam (de bond staat apart in seizoenen[s].bond): "afdeling 2e klasse Noord-Brabantsche
+    Voetbalbond" -> "afdeling 2e klasse", "1e klasse Limburgsche Voetbalbond (LVB)" -> "1e klasse"; "2e klasse Zuid B" blijft gelijk."""
+    return BONDSNAAM.sub('', comp or '').strip() or None
+
+
 def leeg_resultaat():
     return {'wedstrijden': 0, 'W': 0, 'G': 0, 'V': 0, 'W_ns': 0, 'V_ns': 0, 'voor': 0, 'tegen': 0}
 
@@ -827,7 +836,10 @@ def main():
             r9 = next((r for r in t['rows'] if r[9]), None)
             if r9: rec['plek'] = {'plaats': r9[0], 'van': sum(1 for r in t['rows'] if r[0])}
             # bond van de amateurstand (1954-55 niet: daar staat de bond per deel in seizoen_delen)
-            if sz < '1954-1955': rec['bond'] = bond_seizoen(sz, t.get('competitie'))
+            if sz < '1954-1955':
+                rec['bond'] = bond_seizoen(sz, t.get('competitie'))
+                # niveau voor de kolom Niveau: de klasse zonder bondsnaam (tables[s].competitie houdt de volledige naam)
+                if not rec.get('niveau'): rec['niveau'] = niveau_amateur(t.get('competitie'))
         # selectie: officiële lijst (squads) aangevuld met wie speelde (zelfde regel als voorheen in de frontend)
         agg = {}
         for i, m in offi:

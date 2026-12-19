@@ -20,6 +20,9 @@ eis('bond: NVB (voetbalarchieven.nl)', b.bond_amateur('2e klasse Zuid B') == 'NV
 eis('seizoensbond: NVB tot en met 1928-29', b.bond_seizoen('1928-1929', '2e klasse B') == 'NVB')
 eis('seizoensbond: KNVB vanaf 1929-30', b.bond_seizoen('1929-1930', '2e klasse B') == 'KNVB')
 eis('seizoensbond: LVB blijft LVB', b.bond_seizoen('1909-1910', '1e klasse Limburgsche Voetbalbond (LVB)') == 'LVB')
+eis('niveau: zonder NBVB-naam', b.niveau_amateur('afdeling 2e klasse Noord-Brabantsche Voetbalbond') == 'afdeling 2e klasse')
+eis('niveau: zonder LVB-naam', b.niveau_amateur('1e klasse Limburgsche Voetbalbond (LVB)') == '1e klasse')
+eis('niveau: zonder bond ongewijzigd', b.niveau_amateur('2e klasse Zuid B') == '2e klasse Zuid B')
 st = json.load(open(os.path.join(HERE, '..', 'site', 'stats.json'), encoding='utf-8'))
 pd = [(e['d'], e['soort']) for e in st['tijdlijn'] if e.get('tijdperk') == 'A' and e['soort'] in ('promotie', 'degradatie')]
 eis('tijdlijn: geen degradatie bij de overstap naar de NVB (1911-12)', ('1911-1912', 'degradatie') not in pd, pd)
