@@ -1324,9 +1324,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   **→ C, klaar (14-12-2026):** het script herkent een bestaand duel nu ook zonder datum (seizoen + soort + thuis/uit +
   tegenstander + uitslag) en bij dezelfde datum met een andere clubnaam (datum + soort + thuis/uit + uitslag). Proefrun: VVV–Stein
   en vijf bekerduels uit 1927/1938 (o.a. Fortuna/Fortuna (Vlaardingen), Maurits/Staatsmijn Maurits) komen niet meer dubbel; 0 nieuwe duels.
-- **C, niveau 1910-1911:** VVV speelde dit seizoen in de 1e klasse van de Limburgsche Voetbalbond, niet
-  in de NVB. Zodra B de eindstand in `standen` zet, is mogelijk een niveaulabel voor regionale bonden
-  nodig (ook voor de Brabantsche Voetbalbond in 1905-06).
 - **B, `scripts/merge_voetbalarchieven.py`:** het script vervangt `standen` in zijn geheel door wat voetbalarchieven.nl heeft; de standen
   uit kranten (1906-1907, 1909-1910) verdwijnen dan. Niet draaien zonder die twee te bewaren.
 
