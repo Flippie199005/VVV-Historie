@@ -384,7 +384,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Openstaand**
   - **Voorzitter 1998-99 onbekend** (na het verwijderen van Van Knippenberg als waarnemend voorzitter, 19-12-2026).
-  - **Wacht op Dave: periodetitel 1982-83.** Het nummer (3e periode) en de datum (5-3-1983) rusten alleen op de Leeuwarder
+  - **Wacht op Dave: Twan Hol (`t-hol`, 20-12-2026).** Dave gaf "Twan Hol, geboren 5 december 1958 in Venlo" uit Wikipedia (artikel
+  Twan Hol). Niet ingevoerd: het is één bron, en voor geboortedata en namen van profspelers vraagt AFSPRAKEN er twee
+  (`personen_extra.json`: minstens twee bronnen, of `een_bron: true` op besluit van Dave). Het seizoensartikel "FC VVV in het seizoen
+  1977/78" noemt hem ook Twan Hol, maar is ook Wikipedia en dus geen onafhankelijke tweede bron; de seizoensgids 1976-77
+  (`own_squads.txt`) geeft alleen "T. Hol". Delpher en nl.wikipedia zijn vanuit deze sessie niet bereikbaar, dus een krant kon ik
+  niet zoeken. Dave kiest: (a) een tweede bron aanleveren (krant, Transfermarkt, voetbal.com, voetbalarchieven.nl), of
+  (b) besluiten dat Wikipedia hier genoeg is; dan komt in `personen_extra.json` bij `t-hol`: `naam` "Twan Hol", `gp` "Venlo",
+  `b` "1958-12-05", bron "Wikipedia – Twan Hol" (nl.wikipedia.org/wiki/Twan_Hol), `een_bron: true`.
+- **Wacht op Dave: periodetitel 1982-83.** Het nummer (3e periode) en de datum (5-3-1983) rusten alleen op de Leeuwarder
     Courant van 7-3-1983; Wikipedia bevestigt alleen het periodekampioenschap. Een tweede krant zoeken in Delpher (was in de
     sessie van 19-12-2026 niet bereikbaar), of is dit genoeg?
   - **Persoonsnaam `remy-reynierse` (melding E, 19-12-2026):** de site schrijft "Reynierse", voetbalarchieven.nl,
