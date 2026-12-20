@@ -1,6 +1,6 @@
 """Controle (alleen lezen): laden alle beelden die de site via R2 serveert?
 
-Draait in GitHub Actions (beelden-naar-r2.yml met controle = 1), omdat het r2.dev-adres niet overal bereikbaar is.
+Draait in GitHub Actions (beelden-naar-r2.yml met controle = 1), omdat het publieke beeldadres (opslag.json) niet overal bereikbaar is.
 Schrijft niets, uploadt niets en verwijdert niets.
 
 1. Elk R2-adres in site/beelden.json (bestand, thumb, ook in koppelingen) en site/media.json wordt opgevraagd (HEAD,
@@ -42,7 +42,7 @@ def vraag(url, pogingen=4):
                 break
             except Exception as e:                       # time-out, verbinding
                 fout = type(e).__name__; break
-        time.sleep(2 * (n + 1))                          # r2.dev remt af bij veel verkeer
+        time.sleep(2 * (n + 1))                          # afremmen bij veel verkeer
     return 0, fout, None
 
 

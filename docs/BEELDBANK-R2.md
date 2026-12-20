@@ -15,7 +15,7 @@ R2-bucket vvv-historie-orginelen   (PRIVÉ, nooit publiek)
   inbox/<map>/<bestand>          hier komt nieuw materiaal binnen (+ optioneel <bestand>.txt of map.txt)
   originelen/<id>.<ext>          het origineel in volle kwaliteit, ongewijzigd (video: alleen het fragment)
   archief/<map>/<bestand>        overige stukken uit OneDrive (pdf, docx) die (nog) geen beeld zijn
-R2-bucket vvv-historie-beelden     (PUBLIEK, via eigen domein; nu nog het r2.dev-testadres)
+R2-bucket vvv-historie-beelden     (PUBLIEK, via eigen domein https://beeld.goodoldvenlo.nl)
   web/<id>.jpg                   webversie, JPEG q82, langste zijde max. 2000 px
   web/<id>.mp4                   videofragment, H.264, max. 1280 px
   thumb/<id>.jpg                 thumbnail, max. 480 px
@@ -105,6 +105,8 @@ kan dus geen kwaad.
    `beelden.<jouwdomein>.nl` (bucket → Settings → Public access → Custom Domains).
    Het domein moet in hetzelfde Cloudflare-account staan. Het gratis `r2.dev`-adres is
    alleen bedoeld om te testen en wordt bij veel verkeer afgeremd.
+   Ingesteld: `https://beeld.goodoldvenlo.nl` (20-12-2026). Het adres staat op één plek,
+   `pipeline/beelden/opslag.json` → `web_basis_url`; wijzigen = daar aanpassen en opnieuw bouwen.
    Laat `vvv-historie-orginelen` privé.
 5. R2 → **Manage API tokens** → Create API token, rechten *Object Read & Write*,
    beperkt tot de twee buckets. Noteer: Account ID, Access Key ID, Secret Access Key.

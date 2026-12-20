@@ -1795,6 +1795,10 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Eigen domein voor de publieke bucket** (20-12-2026, opdracht Dave): `pipeline/beelden/opslag.json` → `web_basis_url` is nu
+  `https://beeld.goodoldvenlo.nl` (was het r2.dev-testadres); paden gelijk (bv. `/web/b0001.jpg`). Dat is de enige plek van het
+  adres: `build_beelden.py`, `r2_controle.py` en het beheerscherm lezen het daar. `media.json`/`beelden.json` opnieuw gebouwd: alleen
+  het adres veranderde. Nog het oude adres: 3 bronregels in `site/verhalen/verhalen.json` (r. 307, 309, 310; handwerk, rol D).
 - **Koppelingen na aanvulling B** (20-12-2026, B commit `3d16f8a`): Sjraar Brinkman (`sjraar-brinkman`: `b0567` zittend 2e, `b0568`),
   Jan Holthuysen (`jan-holthuysen`: `b0567` zittend 3e, `b0569`), Leon Deckers = Leen Deckers (`leen-deckers`: `b0567` staand 6e, `b0570`),
   "Albers" = `alberts` (`b1351`, zonder plek), "Holthuijzen scoort" = `holthuysen` (`b1527`). Op `b0567` zijn nu alle elf spelers
@@ -2045,7 +2049,6 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 - **19 gepubliceerde Delpher-foto's staan niet meer in het concept van 15-12** (`b1492`, `b1509`, `b1532`, `b1546`, `b1549`,
   `b1551`, `b1609`, `b1614`, `b1616`, `b1624`, `b1652`, `b1656`, `b1664`, `b1673`, `b1712`, `b1714`, `b1715`, `b1719`, `b1721`).
   Bewust weggelaten, of alleen niet meegekomen? Niets verwijderd; Dave beslist.
-- Eigen domein voor de publieke bucket: `opslag.json` wijst nog naar het r2.dev-testadres (afgeremd bij veel verkeer).
 - Teamfoto's: 114 van de 139 hebben nog geen personen (na het scanpakket 9 meer met personen), omdat het bijschrift geen namen per rij geeft. Koppelen kan pas als een
   bron (poster, boek, krant) de namen noemt.
 - Rechten geregeld (11-12-2026, in AFSPRAKEN en `BEELDEN.md`): Delpher-krantenfoto's (toestemming via
@@ -2063,6 +2066,8 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
+- **D – oud beeldadres in `site/verhalen/verhalen.json`** (20-12-2026): r. 307 (b0974), 309 (b0972) en 310 (b0977)
+  linken nog naar `https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/...`; vervangen door `https://beeld.goodoldvenlo.nl/web/...`.
 - **B – namen op amateurfoto's (20-12-2026):** afgehandeld door B (commit `3d16f8a`), koppelingen verwerkt (zie *Af*). Nog open bij B:
   of `schreurs` één persoon is (voorletters L. en H. in de kranten; "Bèr" op `b0567`), "P. Annemans" en "Ommen".
 - **Ontwerp (ChatGPT), `site/index.html`:** de clubbadge haalt één logo per club uit `media.json` →
