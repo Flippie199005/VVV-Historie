@@ -785,14 +785,22 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401876077"
     },
     {
-     "naam": "Wikipedia – 27",
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
      "url": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2026/27"
+    },
+    {
+     "naam": "De Stentor (verslag VVV-Venlo – Jong FC Utrecht, december 2026)",
+     "velden": [
+      "kaarten"
+     ],
+     "notitie": "De Stentor noemt de gele kaart van Oulad M'Hand (19'), die Wikipedia mist (besluit Dave 20-12-2026)"
     }
    ],
    "wijzigingen": [
-    "w0020"
+    "w0020",
+    "w0022"
    ],
-   "op": "2026-12-20T11:06",
+   "op": "2026-12-20T12:00",
    "gezag": {
     "rf": "bron",
     "cd": "bron"
@@ -804,7 +812,7 @@
       "w": 4934
      },
      {
-      "bron": "Wikipedia – 27",
+      "bron": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
       "w": 4934
      }
     ],
@@ -820,7 +828,7 @@
       ]
      },
      {
-      "bron": "Wikipedia – 27",
+      "bron": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
       "w": [
        2,
        46,
@@ -843,7 +851,7 @@
       ]
      },
      {
-      "bron": "Wikipedia – 27",
+      "bron": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
       "w": [
        "0|geel|7|goes",
        "0|geel|86|plantinga",
@@ -851,6 +859,13 @@
        "1|geel|8|alex-schalk",
        "1|geel|90|gabin-blancquart"
       ]
+     },
+     {
+      "bron": "De Stentor (verslag VVV-Venlo – Jong FC Utrecht, december 2026)",
+      "w": [
+       "1|geel|19|ismail-oulad-m-hand"
+      ],
+      "deel": true
      }
     ]
    }

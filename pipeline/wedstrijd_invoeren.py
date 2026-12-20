@@ -22,7 +22,7 @@ Wacht op Wikipedia zolang daar de uitslag nog niet staat. Draaien vanuit pipelin
   python3 wedstrijd_invoeren.py --droog    alleen tonen wat er ingevoerd zou worden
   python3 wedstrijd_invoeren.py --datum 2026-12-08 --droog   ook een al ingevoerd duel (ter controle)
 """
-import difflib, glob, json, os, re, sys, unicodedata, urllib.request
+import difflib, glob, json, os, re, sys, unicodedata, urllib.parse, urllib.request
 from html.parser import HTMLParser
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -694,7 +694,9 @@ def aanvulling(m, d, pers):
 
 
 def bron_van(x):
-    if x['bron'] == 'Wikipedia': return {'naam': f"Wikipedia – {os.path.basename(x['url']).replace('_', ' ')}", 'url': x['url']}
+    if x['bron'] == 'Wikipedia':     # paginatitel uit de url (na /wiki/; de titel kan zelf een / bevatten, bijv. "… 2026/27")
+        titel = urllib.parse.unquote(x['url'].split('/wiki/', 1)[-1]).replace('_', ' ')
+        return {'naam': f"Wikipedia – {titel}", 'url': x['url']}
     return {'naam': f"{aftrap.CLUB_BRON} – {x.get('titel') or 'wedstrijdverslag'}", 'url': x['url']}
 
 

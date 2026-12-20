@@ -129,5 +129,21 @@ eis('aanvulling met Wikipedia: controle van de kaarten (site + twee waarnemingen
 eis('aanvulling: geen kaarten zonder markering één bron (bijv. invoer van Dave)', 'cd' not in (wi.aanvulling(dict(m1, a=1, rf='X', een_bron_velden=[]), dd, Pers2()) or [{}])[0])
 wi.wikipedia, wi.espn = oud_wiki, oud_espn
 
+# deelwaarneming (20-12-2026): een bron die alleen één kaart bevestigt (krantenverslag), geen volledige lijst
+_site = [{'m': '7', 'v': 0, 'k': 'y', 'p': 'Goes'}, {'m': '19', 'v': 1, 'k': 'y', 'id': 'ismail-oulad-m-hand'}]
+_fp = g.kaarten_w(_site)
+_wn = [{'bron': 'ESPN', 'w': _fp}, {'bron': 'Wikipedia', 'w': [_fp[0]]}]
+eis('kaarten: volledige lijst mist een kaart → onbeslist', g.besluit_cd(_site, _wn) == (1, 'onbeslist'))
+_k19 = [x for x in _fp if '|19|' in x]
+eis('kaarten: deelbron bevestigt de ontbrekende kaart → beslist, twee bronnen per kaart',
+    g.besluit_cd(_site, _wn + [{'bron': 'De Stentor', 'w': _k19, 'deel': True}]) == (2, None))
+eis('kaarten: deelbron alleen telt niet als volledige lijst',
+    g.besluit_cd(_site, [{'bron': 'ESPN', 'w': _fp}, {'bron': 'De Stentor', 'w': _k19, 'deel': True}]) == (1, None))
+eis('kaarten: extra kaart in een andere bron blijft een tegenspraak',
+    g.besluit_cd(_site, [{'bron': 'ESPN', 'w': _fp}, {'bron': 'Wikipedia', 'w': _fp + ['0|geel|50|x']}, {'bron': 'S', 'w': _k19, 'deel': True}])[1] == 'onbeslist')
+eis('waarnemingen: deel alleen bij cd', g.check_waarnemingen({'a': [{'bron': 'x', 'w': 1, 'deel': True}]}) is not None)
+eis('bron_van: Wikipedia-titel met / in de url',
+    wi.bron_van({'bron': 'Wikipedia', 'url': 'https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2026/27'})['naam'] == 'Wikipedia – VVV-Venlo in het seizoen 2026/27')
+
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)

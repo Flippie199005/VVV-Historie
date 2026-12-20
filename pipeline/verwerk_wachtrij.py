@@ -190,7 +190,7 @@ def main():
         doel.setdefault('velden', {}).update(velden)          # latere wijziging van hetzelfde veld wint
         lijst = doel.setdefault('bronnen', [])
         for b in bronnen:
-            if not any(x['naam'] == b['naam'] for x in lijst): lijst.append({k: b[k] for k in ('naam', 'url', 'velden') if b.get(k)})
+            if not any(x['naam'] == b['naam'] for x in lijst): lijst.append({k: b[k] for k in ('naam', 'url', 'velden', 'notitie') if b.get(k)})
         if any(x['naam'] != ZONDER_BRON for x in lijst):      # een echte bron vervangt de vaste tekst "geen bron opgegeven"
             lijst[:] = [x for x in lijst if x['naam'] != ZONDER_BRON]
         doel.setdefault('wijzigingen', []).append(w['id'])

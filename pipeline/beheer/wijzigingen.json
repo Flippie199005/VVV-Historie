@@ -1810,7 +1810,7 @@
      "url": "https://www.espn.com/soccer/match/_/gameId/401876077"
     },
     {
-     "naam": "Wikipedia – 27",
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
      "url": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2026/27"
     }
    ],
@@ -1827,7 +1827,7 @@
       "w": 4934
      },
      {
-      "bron": "Wikipedia – 27",
+      "bron": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
       "w": 4934
      }
     ],
@@ -1843,7 +1843,7 @@
       ]
      },
      {
-      "bron": "Wikipedia – 27",
+      "bron": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
       "w": [
        2,
        46,
@@ -1866,7 +1866,7 @@
       ]
      },
      {
-      "bron": "Wikipedia – 27",
+      "bron": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
       "w": [
        "0|geel|7|goes",
        "0|geel|86|plantinga",
@@ -2132,6 +2132,43 @@
    "gezag": "bron",
    "reactie": "Automatisch verwerkt op 20-12-2026 11:06 (beheer_data.json); staat na de bouw op de site.",
    "verwerkt_op": "2026-12-20T11:06"
+  },
+  {
+   "id": "w0022",
+   "type": "wedstrijd",
+   "doel": "2026-12-19",
+   "label": "VVV-Venlo - Jong FC Utrecht",
+   "velden": {},
+   "bronnen": [
+    {
+     "naam": "De Stentor (verslag VVV-Venlo – Jong FC Utrecht, december 2026)",
+     "velden": [
+      "kaarten"
+     ],
+     "notitie": "De Stentor noemt de gele kaart van Oulad M'Hand (19'), die Wikipedia mist (besluit Dave 20-12-2026)"
+    }
+   ],
+   "waarnemingen": {
+    "cd": [
+     {
+      "bron": "De Stentor (verslag VVV-Venlo – Jong FC Utrecht, december 2026)",
+      "w": [
+       "1|geel|19|ismail-oulad-m-hand"
+      ],
+      "deel": true
+     }
+    ]
+   },
+   "door": "chat C (op besluit van Dave)",
+   "besluit_dave": true,
+   "samenvatting": [
+    "De Stentor bevestigt de gele kaart van Oulad M'Hand (19'); ESPN geeft hem ook, Wikipedia mist hem. Kaart blijft staan (besluit Dave 20-12-2026). De Stentor telt alleen voor deze kaart (deel: true), niet als volledige kaartlijst."
+   ],
+   "op": "2026-12-20T12:00",
+   "status": "verwerkt",
+   "gezag": "dave",
+   "reactie": "Automatisch verwerkt op 20-12-2026 11:30 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-20T11:30"
   }
  ]
 }

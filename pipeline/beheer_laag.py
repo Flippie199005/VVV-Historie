@@ -65,11 +65,15 @@ def _bronnenlijst(m, bronnen, velden):
     labels = sorted({VELDLABEL.get(k, k) for k in velden if k not in ('bronnen_weg', 'geen_selectielijst', 'd')})
     bl = m.setdefault('bronnenlijst', [])
     for b in bronnen:
+        # een bron met eigen `velden` (gewone woorden, bijv. ["kaarten"]) bevestigt alleen die; anders alle velden van het duel in de laag
+        lb = sorted(b['velden']) if isinstance(b.get('velden'), list) and all(isinstance(x, str) for x in b['velden']) else labels
         bestaand = next((x for x in bl if x.get('naam') == b['naam']), None)
         if bestaand:
-            bestaand['velden'] = sorted(set(bestaand.get('velden', [])) | set(labels))
+            bestaand['velden'] = sorted(set(bestaand.get('velden', [])) | set(lb))
+            if b.get('notitie'): bestaand['notitie'] = b['notitie']
         else:
-            bl.append({'naam': b['naam'], **({'link': b['url']} if b.get('url') else {}), 'velden': labels, 'beheer': True})
+            bl.append({'naam': b['naam'], **({'link': b['url']} if b.get('url') else {}), 'velden': lb,
+                       **({'notitie': b['notitie']} if b.get('notitie') else {}), 'beheer': True})
     _broncontrole(m)
 
 

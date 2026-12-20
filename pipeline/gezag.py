@@ -103,18 +103,25 @@ def kaarten_w(cd):
 
 
 def besluit_cd(item_cd, waarnemingen):
-    """Kaarten (besluit Dave 19-12-2026): één bron is genoeg; latere bronnen controleren. → (aantal bronnen dat precies deze kaarten
-    geeft, reden). reden None = geen tegenspraak; 'onbeslist' = een andere bron geeft andere kaarten en geen van beide heeft er twee;
-    'twee_bronnen' = twee of meer bronnen geven samen andere kaarten dan de site (de site past dat niet zelf aan: melden)."""
+    """Kaarten (besluit Dave 19-12-2026): één bron is genoeg; latere bronnen controleren. → (aantal bronnen dat elke kaart van de site
+    bevestigt, reden). reden None = geen tegenspraak; 'onbeslist' = een andere bron geeft andere kaarten en geen van beide heeft er twee;
+    'twee_bronnen' = twee of meer bronnen geven samen andere kaarten dan de site (de site past dat niet zelf aan: melden).
+    Een waarneming met `deel: true` (20-12-2026) bevestigt alleen de kaarten die erin staan (bijv. een krantenverslag dat één kaart noemt),
+    geen volledige kaartlijst. Een volledige lijst die alleen kaarten mist die elk door twee bronnen bevestigd zijn, telt niet als tegenspraak."""
     fp = kaarten_w(item_cd)
     waarn = [x for x in waarnemingen if isinstance(x.get('w'), list)]
-    n_item = sum(1 for x in waarn if x['w'] == fp)
-    anders = Counter(tuple(x['w']) for x in waarn if x['w'] != fp)
+    vol = [x for x in waarn if not x.get('deel')]
+    conf = {k: sum(1 for x in waarn if k in x['w']) for k in fp}
+    n_vol = sum(1 for x in vol if x['w'] == fp)
+    n_item = min(conf.values()) if fp else n_vol
+    def verklaard(x):        # mist alleen kaarten die elk twee bronnen hebben, en noemt geen kaart die niet op de site staat
+        return set(x['w']) <= set(fp) and all(conf[k] >= 2 for k in fp if k not in x['w'])
+    anders = Counter(tuple(x['w']) for x in vol if x['w'] != fp and not verklaard(x))
     if not anders: return n_item, None
     n = max(anders.values())
-    if n >= 2 and n_item < 2: return n_item, 'twee_bronnen'
-    if n_item >= 2: return n_item, None
-    return n_item, 'onbeslist'
+    if n >= 2 and n_vol < 2: return n_vol, 'twee_bronnen'
+    if n_vol >= 2: return n_vol, None
+    return n_vol, 'onbeslist'
 
 
 def voeg_waarnemingen_samen(*delen):
@@ -141,4 +148,6 @@ def check_waarnemingen(w):
                 return 'waarnemingen.ev: w is een lijst minuten'
             if veld == 'cd' and not (isinstance(x.get('w'), list) and all(isinstance(m, str) for m in x['w'])):
                 return 'waarnemingen.cd: w is een lijst kaartsleutels'
+            if x.get('deel') not in (None, True, False): return f'waarnemingen.{veld}: deel moet true of false zijn'
+            if x.get('deel') and veld != 'cd': return 'waarnemingen: deel (bron bevestigt alleen enkele gebeurtenissen) kan alleen bij cd'
     return None

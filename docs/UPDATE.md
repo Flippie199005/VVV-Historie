@@ -44,6 +44,11 @@ De bouw zet `een_bron_velden: ["kaarten"]` zolang maar één bron de kaarten gee
 met `waarnemingen`) dezelfde kaarten, dan vervalt die markering. Geeft een bron andere kaarten, dan blijven die van de site staan en volgt een
 melding (`overschreven.json` → `onbeslist`, veld `cd (kaarten)`, waarschuwing in `check.py`). Fase 2 controleert alleen kaarten met de markering
 "één bron"; kaarten van Dave of uit andere brondata worden nooit overschreven.
+**Bron die één kaart bevestigt (20-12-2026, besluit Dave):** mist Wikipedia een kaart die ESPN wel geeft, en noemt een andere bron (bijv. een
+krant) alleen die kaart, dan zet een chat een item `wedstrijd` (doel = wedstrijd-ID, `velden: {}`) met die bron (`velden: ["kaarten"]`, `notitie`, geen
+naam van Dave) en `waarnemingen.cd` = `[{bron, w: [kaartsleutel], deel: true}]`, plus `besluit_dave: true` als Dave het besloot. `gezag.besluit_cd`
+telt per kaart de bronnen; de melding in `onbeslist` en de markering "één bron" verdwijnen zodra elke kaart twee bronnen heeft. Voorbeeld:
+VVV – Jong FC Utrecht 19-12-2026, De Stentor bevestigt de gele kaart van Oulad M'Hand (19').
 Het clubverslag telt voor de tweede-bronregel als onafhankelijke bron (club zelf; ESPN is een databureau). Kan het
 verslag niet worden gelezen of klopt de stand niet (doelpuntenlijst ≠ eindstand), dan wordt het genegeerd en wacht de invoer op
 Wikipedia: zo wordt het nooit slechter dan voorheen. Tot er een tweede bron is, toont het startscherm "uitslag volgt". Wat maar
