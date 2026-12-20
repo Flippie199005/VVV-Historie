@@ -1543,6 +1543,8 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   wachtrij-item `stand` → `beheer_data.json` `standen` → `beheer_laag.standen()` over `tables[s]` zolang `standings_vb.txt` niet verder is
   (`src` "ESPN, Wikipedia", nieuw veld `bijgewerkt`). Droge run op de branch (50610579900): ESPN en Wikipedia gelijk na 20 duels, VVV 5e
   met 32 punten. Live na samenvoegen met `main` (eerste ochtendrun of een handmatige run zonder datum). Test: `pipeline/test_stand.py`.
+- **`een_bron_velden` (besluit Dave 20-12-2026):** blijft in `data.json`, gaat niet naar de beheerlaag, en de site hoeft het niet te tonen
+  (A 7ae9027).
 - **Controleronde voetbalarchieven.nl (20-12-2026, akkoord Dave):** `pipeline/controle_va.py`, job `controle` in `wedstrijd-invoeren.yml`
   (maandag 05:41 NL, of met de hand `controle = 1`). Toeschouwers → waarneming, rode kaarten → deelwaarneming, uitslag/scheidsrechter
   (achternaam)/doelpuntenmakers → melding; alleen een item als het iets toevoegt, geen dubbele. `beheer_laag` gebruikt nu de waarnemingen van
@@ -1582,7 +1584,6 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Bronnenlijst bij automatische invoer:** `beheer_laag._bronnenlijst` geeft elke bron van een duel in de laag alle velden van dat duel
   (bijv. vvv-venlo.nl krijgt `kaarten` en `toeschouwers`, die het clubverslag niet geeft). Beter: `wedstrijd_invoeren.py` zet per bron `velden`
   (kan sinds 20-12-2026). Nog te doen door C.
-- **Wacht op Dave:** `een_bron_velden` zo laten of naar de beheerlaag (zie het punt voor C onder A *Klaar voor andere chat*).
 - **Zwakke plek in `pipeline/test_claude.js`:** na een paginawissel wacht de test maar 5 ms (`sleep(5)` in `go()`). Op een trage runner kan een
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 - **Twee frontends** (keuze van Dave): `site/index.html` (ChatGPT) rekent nog zelf (`unpack`; `applyUpdates` is dode code), toont geen
