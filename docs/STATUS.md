@@ -1735,9 +1735,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 ## E – Beeldbank
 
 **Af**
-- **Samenvatting VVV-Venlo – Jong FC Utrecht (2-3, 19-12-2026)** (link Dave, 20-12-2026): `b3270`, YouTube `bvLM8VPvI7A`, aan de wedstrijd
-  `2026-12-19` en seizoen 2026-27. YouTube is vanaf hier niet bereikbaar: kanaal, uploaddatum en duur onbekend (`bron` "YouTube, kanaal
-  nog aan te vullen"; de recente samenvattingen zijn bijna allemaal ESPN NL, één VVV-VenloEdits). Staat ESPN insluiten niet toe, dan
+- **Samenvatting VVV-Venlo – Jong FC Utrecht (2-3, 19-12-2026)** (link Dave, 20-12-2026): `b3270`, YouTube `bvLM8VPvI7A`, kanaal ESPN NL
+  (Dave), aan de wedstrijd `2026-12-19` en seizoen 2026-27. Uploaddatum en duur niet ingevuld (YouTube is vanaf hier niet bereikbaar).
+  Of ESPN insluiten toestaat verschilt per video (b1262, b1725, b2659 niet); staat nu als insluitbaar. Werkt de speler niet, dan
   `insluitbaar: false` erbij.
 - **Namen op foto's uit de amateurtijd gekoppeld** (20-12-2026, vraag Dave): alle beelden van vóór 1955 nagelopen (274 met datum, plus
   het sigarettenplaatje 1930-31 `b1351`). Bij 16 beelden 40 personen erbij gekoppeld en 5 posities aangevuld (nu 1861 persoonskoppelingen).
