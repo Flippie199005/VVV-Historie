@@ -237,11 +237,18 @@ def toepassen(_d):
     per_sleutel = {f"{m['d']}|{m['o']}": m for m in M}
     bron_keuzes, onbeslist = [], []
 
+    # waarnemingen per duel uit alle records van dat duel (nieuwe_wedstrijden + wedstrijden): een latere controle (aanvulling,
+    # controleronde voetbalarchieven.nl) staat in `wedstrijden`, het veld vaak in `nieuwe_wedstrijden` (20-12-2026)
+    wn_alle = {}
+    for _deel in ('nieuwe_wedstrijden', 'wedstrijden'):
+        for _s, _r in laag.get(_deel, {}).items():
+            if _r.get('waarnemingen'): wn_alle[_s] = _gz.voeg_waarnemingen_samen(wn_alle.get(_s), _r['waarnemingen'])
+
     def twee_bronnen(m, k, waarde, rec, sleutel):
         """Twee-bronnenregel (gezag.py) voor `a` en `ev` bij invoer uit bronnen: bevestigen twee of meer bronnen een andere waarde dan
         het item, dan staat die; staat er al een waarde uit andere brondata, dan wint het item alleen met twee bronnen.
         → de waarde die erin komt, of None als de bestaande waarde blijft."""
-        wn = (rec.get('waarnemingen') or {}).get(k) or []
+        wn = ((wn_alle.get(sleutel) if sleutel in wn_alle else rec.get('waarnemingen')) or {}).get(k) or []
         n_rec = len([b for b in rec.get('bronnen', []) if b['naam'] != ZONDER_BRON])
         if k == 'cd':
             # kaarten: één bron is genoeg (besluit Dave 19-12-2026); de waarde blijft, latere bronnen controleren. Eén bron → markering

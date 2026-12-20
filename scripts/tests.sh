@@ -15,6 +15,9 @@ tail -1 /tmp/test_stats.log
 echo "== test_stand.py (stand uit ESPN + Wikipedia, beheerlaag; geen netwerk)"
 python3 test_stand.py > /tmp/test_stand.log 2>&1 || { grep "^FOUT" /tmp/test_stand.log; fout=1; }
 tail -1 /tmp/test_stand.log
+echo "== test_controle_va.py (controleronde voetbalarchieven.nl; geen netwerk)"
+python3 test_controle_va.py > /tmp/test_controle_va.log 2>&1 || { grep "^FOUT" /tmp/test_controle_va.log; fout=1; }
+tail -1 /tmp/test_controle_va.log
 echo "== test_claude.js (site/claude)"
 node test_claude.js > /tmp/test_claude.log 2>&1 || { tail -25 /tmp/test_claude.log; fout=1; }
 tail -1 /tmp/test_claude.log

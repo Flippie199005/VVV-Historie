@@ -67,6 +67,21 @@ verliespunten, doelsaldo, doelpunten voor); wijkt de volgorde van een bron af, d
 bronnen, of is een clubnaam niet te koppelen, dan gebeurt er niets en staat de reden in de log; de volgende run probeert het opnieuw
 (Wikipedia wordt vaak een paar uur na het duel bijgewerkt). Getest zonder netwerk in `pipeline/test_stand.py`.
 
+**Controleronde voetbalarchieven.nl (20-12-2026, akkoord Dave):** elke maandag (cron `41 4 * * 1`, of met de hand: "Wedstrijd automatisch
+invoeren" met `controle = 1`) leest `pipeline/controle_va.py` de competitiepagina van het lopende seizoen op voetbalarchieven.nl (robots.txt
+gevolgd, één pagina, minstens 1 s tussen verzoeken, user-agent `VVV-Historie-controle/1.0`). Die site loopt weken tot maanden achter; de ronde
+vult dus niets nieuws in maar controleert achteraf. Per ingevuld competitieduel van VVV:
+- **Toeschouwers:** de bron geeft ze als waarneming `a`. Twee bronnen tegen één beslissen dan een onbesliste waarde (`gezag.besluit_getal`).
+- **Rode kaarten:** een rode kaart die ook op de site staat, wordt een deelwaarneming `cd` (`deel: true`), met de sleutel van de site, want
+  de bron geeft geen minuut.
+- **Uitslag, scheidsrechter en doelpuntenmakers:** de uitslag, de scheidsrechter (alleen op achternaam, met een kleine spellingsmarge) en
+  de volgorde van de doelpuntenmakers worden vergeleken. Bij verschil volgt een melding in de `samenvatting`.
+
+Alleen als het iets toevoegt, komt er een item `wedstrijd` (velden leeg, `door: "automatisch (controle voetbalarchieven.nl)"`, `controle` =
+vingerafdruk) in de wachtrij. Dat is zo bij een waarneming die de bouw gebruikt (het veld staat in de beheerlaag met gezag `bron`, en heeft nog
+geen twee gelijke bronnen of de bron geeft iets anders) of bij een melding. Hetzelfde item komt bij een volgende run niet opnieuw.
+Daves invoer wordt nooit geraakt. De bron komt in `bronnenlijst` met wat hij bevestigt. Getest in `pipeline/test_controle_va.py`.
+
 De stappen hieronder zijn de **handmatige terugvaloptie** (bijv. een bekerduel dat ESPN niet heeft, of als
 een bron langer dan een paar dagen niets geeft).
 

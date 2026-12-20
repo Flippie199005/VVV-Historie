@@ -122,6 +122,9 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
   Voor de twee-bronnenregel telt voetbalarchieven.nl als één van de bronnen. Alleen ontbrekende
   toeschouwers en scheidsrechters bij profwedstrijden mag deze bron in zijn eentje aanvullen,
   zonder markering voor één bron (besluit 06-12-2026).
+  Elke week controleert de automatische invoer achteraf de duels van het lopende seizoen met voetbalarchieven.nl
+  (`pipeline/controle_va.py`): die bron mag dan een onbesliste waarde beslissen, en bij verschil volgt een melding.
+  Invoer van Dave blijft winnen (besluit Dave 20-12-2026).
 - **Toeschouwers en doelpuntminuten** (besluit Dave 15-12-2026): de site volgt Transfermarkt en het clubarchief,
   tenzij twee bronnen iets anders aangeven. Een afwijkend aantal toeschouwers of een afwijkende doelpuntminuut in
   één bron geldt als beoordeeld; `build_data.py` zet die beoordeling automatisch. Geven twee bronnen een andere
