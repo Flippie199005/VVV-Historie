@@ -9,7 +9,7 @@ Alleen een eenduidige match wordt gekoppeld; twijfelgevallen worden gemeld en ni
 Zonder --schrijf wordt alleen getoond wat er zou gebeuren.
 
 Rijen: Staand/Staande, Achter/Boven, Midden, Zittend, Gehurkt, Geknield/Knielend, Voor/Beneden/Onder, met of zonder
-"v.l.n.r." (ook "vlnr.", "van links naar rechts", "vanaf links"). "v.r.n.l.", "van rechts naar links" en
+"v.l.n.r." (ook "vlnr.", "van l.n.r.", "van links naar rechts", "vanaf links"). "v.r.n.l.", "van rechts naar links" en
 "vanaf rechts" tellen van rechts; de positie wordt omgerekend naar "van links". Een rij eindigt bij de volgende rij of bij een zin die geen naam meer is
 ("Rob Monnée ontbreekt.").
 
@@ -44,7 +44,7 @@ def variant(a, b):
     return f(a) == f(b)
 
 
-RICHTING = (r'(?:v\.?\s*(?P<a>[lr])\.?\s*n\.?\s*(?P<b>[lr])\.?|van\s+(?P<c>links|rechts)\s+naar\s+(?:links|rechts)'
+RICHTING = (r'(?:(?:v|van)\.?\s*(?P<a>[lr])\.?\s*n\.?\s*(?P<b>[lr])\.?|van\s+(?P<c>links|rechts)\s+naar\s+(?:links|rechts)'
             r'|vanaf\s+(?P<d>links|rechts))?\s*:')
 
 

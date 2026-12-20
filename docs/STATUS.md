@@ -1714,6 +1714,27 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 ## E – Beeldbank
 
 **Af**
+- **Namen op foto's uit de amateurtijd gekoppeld** (20-12-2026, vraag Dave): alle beelden van vóór 1955 nagelopen (274 met datum, plus
+  het sigarettenplaatje 1930-31 `b1351`). Bij 16 beelden 40 personen erbij gekoppeld en 5 posities aangevuld (nu 1861 persoonskoppelingen).
+  Alleen een eenduidige naam in `data.json`; een achternaam-ID (`schreurs`, `sampers`, `carlier`, `joosten`, `idink`) alleen als in die
+  jaren maar één speler zo heet. Geen nieuwe personen: wie geen ID heeft, blijft in het bijschrift.
+  - `b0544` (elftal 1913): Vullinghs, v.d. Water, M. van Gasselt (staand), Ebus, v. Dijck, Buskes (geknield), Faessen, Leenen (zittend).
+  - `b0546` (1943-44): Grothauzen, Kliphuis, Kluitenberg, Van Oyen ("P. van Ooyen"), Jo van Daalen, Joosten, Van Leersum, Schreurs, Carlier.
+  - `b0567` (VVV – Limburgia 2-10-1949): Bèr Schreurs, Jan Sampers, Bart Carlier (staand), Boy Joosten (zittend); en dezelfde in de
+    uitsneden `b0569`–`b0571`.
+  - `b0551` J. Tilmans, `b0559` Jan Idink, `b1491` Van Wylick (`van-wijlick`), `b1508`/`b1509` Bep Bakhuys, `b1522` voorzitter Van Daalen,
+    `b1786` (Limburgs elftal 1948) Schreurs en Joosten, `b1351` (plaatje 1930-31) Ruisenaars (`ruijssenaars`), Holla, Haenen, v.d. Perre,
+    Vijgeboom (`vijgenboom`) en Driessen.
+  - `b1763`: "de aanvoerder van VVV" bij de Zilveren Bal 1954 is volgens `b0392` (zelfde uitreiking) Gijs Nass; gekoppeld, naam in het bijschrift.
+  - `b0385` (BVV – VVV 1952): posities 1e–5e van links bij de vijf al gekoppelde VVV'ers.
+  - `koppel_teamfoto.py` herkent nu ook "Staande van l.n.r." (`b0544`); `--alle` geeft verder hetzelfde resultaat.
+  - Bewust niet gekoppeld (dubbelzinnig of geen ID): Heger zonder voornaam (`b0546`, 3x) en J. Heger (`b0556`, `b1351`: Jan of Jos),
+    H. Heger (`b1351`), Holthuysen (`b0569` Jan, `b1527` "Holthuijzen scoort" 11-12-1938, `b1530` Th.), Leon Deckers (`b0567`/`b0570`:
+    in de data Leen Deckers, er is ook een H. Deckers), Sjraar Brinkman (`b0567`/`b0568`: in de data alleen Hay Brinkman) en dus ook
+    Brinkman op `b0546`, J. Dielen (`b0544`) en Wielke Dielen (`b0634`, de data hebben één Dielen zonder voornaam), de eerste Van Gasselt
+    (`b0544`) en Paes (`b0544`), Van Rooij en M. Driessen (`b0546`), Albers, Odermat en P. Annemans (`b1351`), "Ommen" (`b0385`),
+    Mathieu Jans (`b0823`, overlijdensadvertentie 1940: niet vast te stellen of hij de speler Jans is), verzorger Tij/Th. Kimmel,
+    grensrechter Mon Heger (`b2132`) en burgemeester Berger (`b0562`).
 - **Verhuizing `site/foto/` naar R2 gedraaid** (19-12-2026, workflow "Beelden uit site/foto naar R2"): droge run 104 beelden, 0 fouten;
   echte run 104 verhuisd, 0 mislukt, commit `c0fb947` op main. De catalogus wijst nu voor alle 104 naar R2 (`web/`, `thumb/`);
   `site/foto/` staat nog in de repository. main samengevoegd in de branch, beelden.json opnieuw gebouwd.
@@ -1910,7 +1931,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Southall (A/B):** het duel VVV – Southall (10-6-1946) staat nog niet in `data.json` (status `uitslag ontbreekt`). Zodra de uitslag erin
   staat koppel ik de vijf foto's (`b0559`–`b0563`) aan `1946-06-10` en haal ik het punt uit
   `GEMEENTEARCHIEF.md`.
-- **Teamfoto's zonder persoons-ID:** `b0567` wacht op A/B (zie *Klaar voor andere chat*). Op `b0067` blijft "reserve-doelman Teeuwen" ongekoppeld:
+- **Dave – `b0385` (BVV – VVV 12-10-1952):** het bijschrift zegt alleen "Gubbels"; de koppeling stond al op `piet-gubbels`, maar in
+  1952-53 kan het ook Jacques Gubbels zijn. Laten staan of weghalen?
+- **Teamfoto's zonder persoons-ID:** `b0567` deels (zie *Klaar voor andere chat*, B). Op `b0067` blijft "reserve-doelman Teeuwen" ongekoppeld:
   vermoedelijk Mat Teeuwen, maar er is geen selectielijst 1971-72 om dat te bevestigen.
 - **Dave – `b2122` (1977-78, tribune):** het bijschrift noemt "Achter", "2e rij van achteren" en drie zittende rijen ("Zittend, 1e rij
   van achteren", "Zittend, 2e rij van achteren", "Zittend, voorste rij"). Liggen de zittende rijen vóór de staande rijen, of zitten ze
@@ -1946,9 +1969,22 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
-- **A/B – personen zonder ID op teamfoto's:** alleen `b0567` (VVV – Limburgia, 2-10-1949) wacht nog: Bèr Schreurs, Jan Sampers, Leon Deckers,
-  Bart Carlier, Sjraar Brinkman, Jan Holthuysen, Boy Joosten en Tij Kimmel (verzorger) hebben geen ID of alleen een achternaam-ID. Zodra ze
-  een volledig ID hebben, koppelt `koppel_teamfoto.py --alle --schrijf` ze. (`b0066`/`b0067`: opgelost via de VI-poster, zie *Af*.)
+- **B – namen op amateurfoto's (20-12-2026):**
+  - Voornamen uit de bijschriften voor achternaam-ID's (ID blijft, alleen de naam): `schreurs` = Bèr Schreurs, `sampers` = Jan Sampers,
+    `carlier` = Bart Carlier, `joosten` = Boy Joosten (alle vier `b0567`, 1949), `idink` = Jan Idink (`b0559`, 1946), `j-tilmans` (afscheid
+    1928, `b0551`), `van-oyen` heet op `b0546` "P. van Ooyen". Graag nakijken of `carlier` (1943-44 t/m 1951-52) en `schreurs` (1937-38 t/m
+    1950-51) telkens één persoon zijn.
+  - Geen of geen eenduidige ID (niet gekoppeld): Leon Deckers (= Leen Deckers?), Sjraar Brinkman (naast Hay Brinkman), Jan en Th. Holthuysen
+    (`b0569`, `b1530`; `b1527` "Holthuijzen scoort" hoort bij `holthuysen`, die in de data die middag twee keer scoort: bevestig je dat,
+    dan koppel ik), J. Heger in 1930-31 en 1946 (Jan of Jos), H. Heger en Odermat (plaatje 1930-31), Albers (= Alberts?), P. Annemans
+    (= Pannemans?), J. Dielen (1913) en Wielke Dielen (1920) tegenover één `dielen`, Van Rooij en M. Driessen (1943-44), verzorger Tij/Th.
+    Kimmel, grensrechter Mon Heger, "Ommen" bij BVV – VVV 12-10-1952 (Lommen?).
+  - Op een foto, maar niet in de opstellingen van dat seizoen (heeft een duel ze?): 1912-13 het hele elftal van `b0544` (Vullinghs, v.d. Water,
+    M. van Gasselt, Ebus, v. Dijck, Buskes, Faessen, Leenen; 1912-13 heeft geen opstellingen); 1930-31 het plaatje `b1351` (Ruijssenaars,
+    Holla, Haenen, Van de Perre, Vijgenboom, Driessen; ook geen opstellingen); 1927-28 J. Tilmans; 1945-46 Jan Idink (afscheid juni 1946);
+    1947-48 Herman Teeuwen (in het doel bij VVV – PSV 7-3-1948, `b0575`); 1949-50 Willy Heger, Bèr Schreurs en Boy Joosten (`b0567`);
+    1952-53 Sef Tilmans en Gubbels (`b0385`).
+  - (`b0066`/`b0067`: opgelost via de VI-poster.)
 - **Ontwerp (ChatGPT), `site/index.html`:** de clubbadge haalt één logo per club uit `media.json` →
   `clubs[club].logo` en kent geen periodes. Oude logo's (ADO Den Haag, MVV Maastricht, Ajax) verschijnen daar
   dus niet. Voorstel: bij een wedstrijd of seizoen het logo uit `stats.json` → `logo_per_seizoen[seizoen][club]`

@@ -7552,23 +7552,28 @@
     },
     {
      "type": "persoon",
-     "id": "jan-klaassens"
+     "id": "jan-klaassens",
+     "positie": "4e van links"
     },
     {
      "type": "persoon",
-     "id": "pierre-van-rhee"
+     "id": "pierre-van-rhee",
+     "positie": "1e van links"
     },
     {
      "type": "persoon",
-     "id": "jeu-sijbers"
+     "id": "jeu-sijbers",
+     "positie": "2e van links"
     },
     {
      "type": "persoon",
-     "id": "sef-tilmans"
+     "id": "sef-tilmans",
+     "positie": "3e van links"
     },
     {
      "type": "persoon",
-     "id": "piet-gubbels"
+     "id": "piet-gubbels",
+     "positie": "5e van links"
     }
    ],
    "sha256": "76af1c205fa579cc2b559569061b0be1f10bdf86b7428ce8984232fba10dc634",
@@ -12785,6 +12790,46 @@
     {
      "type": "seizoen",
      "id": "1912-1913"
+    },
+    {
+     "type": "persoon",
+     "id": "vullinghs",
+     "positie": "staand, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "v-d-water",
+     "positie": "staand, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "m-van-gasselt",
+     "positie": "staand, 5e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "ebus",
+     "positie": "geknield, 1e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "v-dijck",
+     "positie": "geknield, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "buskes",
+     "positie": "geknield, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "faessen",
+     "positie": "zittend, 1e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "leenen",
+     "positie": "zittend, 2e van links"
     }
    ]
   },
@@ -12840,6 +12885,42 @@
     {
      "type": "persoon",
      "id": "gijs-nass"
+    },
+    {
+     "type": "persoon",
+     "id": "grothausen"
+    },
+    {
+     "type": "persoon",
+     "id": "kliphuis"
+    },
+    {
+     "type": "persoon",
+     "id": "kluitenberg"
+    },
+    {
+     "type": "persoon",
+     "id": "van-oyen"
+    },
+    {
+     "type": "persoon",
+     "id": "jo-van-daalen"
+    },
+    {
+     "type": "persoon",
+     "id": "joosten"
+    },
+    {
+     "type": "persoon",
+     "id": "van-leersum"
+    },
+    {
+     "type": "persoon",
+     "id": "schreurs"
+    },
+    {
+     "type": "persoon",
+     "id": "carlier"
     }
    ]
   },
@@ -13072,6 +13153,10 @@
     {
      "type": "seizoen",
      "id": "1927-1928"
+    },
+    {
+     "type": "persoon",
+     "id": "j-tilmans"
     }
    ]
   },
@@ -13292,6 +13377,10 @@
     {
      "type": "persoon",
      "id": "jo-van-daalen"
+    },
+    {
+     "type": "persoon",
+     "id": "idink"
     }
    ]
   },
@@ -13534,6 +13623,26 @@
      "type": "persoon",
      "id": "nol-verbruggen",
      "positie": "staand, 1e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "schreurs",
+     "positie": "staand, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "sampers",
+     "positie": "staand, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "carlier",
+     "positie": "staand, 7e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "joosten",
+     "positie": "zittend, 4e van links"
     }
    ]
   },
@@ -13598,6 +13707,10 @@
     {
      "type": "seizoen",
      "id": "1949-1950"
+    },
+    {
+     "type": "persoon",
+     "id": "joosten"
     }
    ]
   },
@@ -13628,6 +13741,10 @@
     {
      "type": "seizoen",
      "id": "1949-1950"
+    },
+    {
+     "type": "persoon",
+     "id": "carlier"
     }
    ]
   },
@@ -13662,6 +13779,14 @@
     {
      "type": "persoon",
      "id": "nol-verbruggen"
+    },
+    {
+     "type": "persoon",
+     "id": "schreurs"
+    },
+    {
+     "type": "persoon",
+     "id": "sampers"
     }
    ]
   },
@@ -34561,6 +34686,30 @@
      "type": "seizoen",
      "id": "1930-1931",
      "hoofd": true
+    },
+    {
+     "type": "persoon",
+     "id": "ruijssenaars"
+    },
+    {
+     "type": "persoon",
+     "id": "holla"
+    },
+    {
+     "type": "persoon",
+     "id": "p-haenen"
+    },
+    {
+     "type": "persoon",
+     "id": "van-de-perre"
+    },
+    {
+     "type": "persoon",
+     "id": "vijgenboom"
+    },
+    {
+     "type": "persoon",
+     "id": "driessen"
     }
    ],
    "opslag": "r2",
@@ -38429,6 +38578,10 @@
     {
      "type": "wedstrijd",
      "id": "1933-11-19"
+    },
+    {
+     "type": "persoon",
+     "id": "van-wijlick"
     }
    ],
    "aanlevering": {
@@ -39114,6 +39267,10 @@
     {
      "type": "seizoen",
      "id": "1936-1937"
+    },
+    {
+     "type": "persoon",
+     "id": "beb-bakhuys"
     }
    ],
    "aanlevering": {
@@ -39151,6 +39308,10 @@
     {
      "type": "seizoen",
      "id": "1936-1937"
+    },
+    {
+     "type": "persoon",
+     "id": "beb-bakhuys"
     }
    ],
    "aanlevering": {
@@ -39692,6 +39853,10 @@
     {
      "type": "seizoen",
      "id": "1937-1938"
+    },
+    {
+     "type": "persoon",
+     "id": "jo-van-daalen"
     }
    ],
    "aanlevering": {
@@ -49689,6 +49854,10 @@
     {
      "type": "seizoen",
      "id": "1954-1955"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass"
     }
    ],
    "aanlevering": {
@@ -49701,7 +49870,7 @@
     "koppelingen": "wedstrijd:1954-08-29; seizoen:1954-1955",
     "status": "gecontroleerd"
    },
-   "bijschrift": "Bok de Korver reikt de Zilveren Bal uit aan de aanvoerder van VVV, augustus 1954.",
+   "bijschrift": "Bok de Korver reikt de Zilveren Bal uit aan de aanvoerder van VVV, Gijs Nass, augustus 1954.",
    "datum": "1954-08-30",
    "bron": "Het vaderland 1954-08-30 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=MMKB19:000850102:mpeg21:a00051",
@@ -50283,6 +50452,14 @@
      "type": "persoon",
      "id": "gijs-nass",
      "positie": "staand, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "schreurs"
+    },
+    {
+     "type": "persoon",
+     "id": "joosten"
     }
    ],
    "aanlevering": {
