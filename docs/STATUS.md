@@ -1798,10 +1798,18 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Lijst clubs zonder logo** (20-12-2026, vraag Dave, stap 1 zonder internet): `docs/LOGOS-ONTBREKEND.md`, gemaakt door het nieuwe
+  `pipeline/beelden/logos_ontbrekend.py` (leest `data.json` en `clublogos.json`; zelfde regel als `stats.json` → `dekking.logo`).
+  Tabel 1: 76 van de 127 tegenstanders in officiële profduels zonder logo (491 duels); tabel 2: 431 andere tegenstanders zonder logo
+  (amateurtijd, oefenduels, overig; 1158 duels). Per club aantal duels, eerste/laatste seizoen, plaats (alleen uit de naam of de
+  speelplaats van minstens twee uitduels), land en status (alleen uit `clubs_meta.txt`), een signaal "naamovereenkomst met logo"
+  (bijv. MVV → MVV Maastricht, NAC → NAC Breda: mogelijk dezelfde club onder een andere naam, niet nagegaan) en een lege kolom
+  *Gevonden (bron/licentie)*. **Stap 2** (opzoeken op Wikimedia Commons / nl.wikipedia, alleen vrije licentie met naamsvermelding)
+  wacht op netwerktoegang tot die sites; die zijn vanaf hier niet bereikbaar.
 - **Eigen domein voor de publieke bucket** (20-12-2026, opdracht Dave): `pipeline/beelden/opslag.json` → `web_basis_url` is nu
   `https://beeld.goodoldvenlo.nl` (was het r2.dev-testadres); paden gelijk (bv. `/web/b0001.jpg`). Dat is de enige plek van het
   adres: `build_beelden.py`, `r2_controle.py` en het beheerscherm lezen het daar. `media.json`/`beelden.json` opnieuw gebouwd: alleen
-  het adres veranderde. Nog het oude adres: 3 bronregels in `site/verhalen/verhalen.json` (r. 307, 309, 310; handwerk, rol D).
+  het adres veranderde. De drie bronregels in `site/verhalen/verhalen.json` met het oude adres heeft D aangepast (commit `6da8f77`).
 - **Koppelingen na aanvulling B** (20-12-2026, B commit `3d16f8a`): Sjraar Brinkman (`sjraar-brinkman`: `b0567` zittend 2e, `b0568`),
   Jan Holthuysen (`jan-holthuysen`: `b0567` zittend 3e, `b0569`), Leon Deckers = Leen Deckers (`leen-deckers`: `b0567` staand 6e, `b0570`),
   "Albers" = `alberts` (`b1351`, zonder plek), "Holthuijzen scoort" = `holthuysen` (`b1527`). Op `b0567` zijn nu alle elf spelers
@@ -2023,6 +2031,10 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
+- **Logo's van tegenstanders, stap 2** (`docs/LOGOS-ONTBREKEND.md`): opzoeken op Wikimedia Commons / nl.wikipedia zodra die sites
+  bereikbaar zijn (Dave regelt toegang); alleen vrije licentie, met naamsvermelding, anders aanleveren door Dave. **Dave:** bij
+  "naamovereenkomst met logo" (MVV, NAC, ADO, TOP, Helmond, Sparta, Wilhelmina, MSV, KFC, KVC) beslissen of het dezelfde club is;
+  zo ja, dan is een alias (rol A/B) of een logoperiode genoeg en hoeft er niets opgezocht te worden.
 - **Dave – opruimrun R2:** de controle is groen (zie *Af*, 20-12-2026). Workflow "Beelden uit site/foto naar R2" met `droog = 0`,
   `verwijder = 1` haalt de 208 verhuisde bestanden uit `site/foto/`. Eigen domein voor de bucket blijft open.
 - **Dave – logo's** (76 van de 127 profclubs hebben er geen (telling 19-12-2026); ik kan ze vanuit hier niet ophalen en clublogo's zijn niet vrij te gebruiken, dus
@@ -2069,8 +2081,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
-- **D – oud beeldadres in `site/verhalen/verhalen.json`** (20-12-2026): r. 307 (b0974), 309 (b0972) en 310 (b0977)
-  linken nog naar `https://pub-162a370855f34660adaddfe49d51be04.r2.dev/web/...`; vervangen door `https://beeld.goodoldvenlo.nl/web/...`.
+- **C – volledige logolijst in `stats.json` (voorstel, 20-12-2026):** `dekking.logo.zonder_logo_meeste_duels` geeft alleen de top 25.
+  Voorstel: de hele lijst opnemen (of `[:25]` weghalen), dan kan het beheerscherm of `docs/LOGOS-ONTBREKEND.md` die direct lezen.
+  Nu rekent `pipeline/beelden/logos_ontbrekend.py` dezelfde telling na (importeert de regels uit `build_stats.py`, verandert niets).
 - **B – namen op amateurfoto's (20-12-2026):** afgehandeld door B (commit `3d16f8a`), koppelingen verwerkt (zie *Af*). Nog open bij B:
   of `schreurs` één persoon is (voorletters L. en H. in de kranten; "Bèr" op `b0567`), "P. Annemans" en "Ommen".
 - **Ontwerp (ChatGPT), `site/index.html`:** de clubbadge haalt één logo per club uit `media.json` →
