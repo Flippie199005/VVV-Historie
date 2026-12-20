@@ -8,6 +8,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Geboorte Hai Berden (aangeleverd 20-12-2026; één bron):** geboren 21-1-1950 in Hout-Blerick (gemeente Venlo), bron
+  "Wikipedia – Hai Berden" (nl.wikipedia.org/wiki/Hai_Berden). De VI-bronnen bij hem en Geraeds noemen geen geboortedatum; geen tweede bron
+  in de repo. Sleutel `01-01-1900` en ID `hai-berden` ongewijzigd.
 - **Twan Hol (`t-hol`, één bron, besluit Dave 20-12-2026):** in `personen_extra.json` weergavenaam "Twan Hol" (was "T. Hol"),
   geboren 5-12-1958 in Venlo, bron "Wikipedia – Twan Hol" (nl.wikipedia.org/wiki/Twan_Hol), `een_bron: true`. ID ongewijzigd.
 - **Geboorte en overlijden Chris Wekking (aangeleverd door Dave 20-12-2026; één bron):** geboren 26-5-1914, overleden 31-5-2004
