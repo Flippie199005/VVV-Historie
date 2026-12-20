@@ -1,12 +1,9 @@
 name: Bronnen onderzoeken (alleen lezen)
 
 # Onderzoek naar extra bronnen voor de automatische invoer (chat C, 20-12-2026; toestemming Dave).
-# Slaat niets op en pusht niets: de bevindingen staan alleen in de log. Draait bij een push van het
-# onderzoeksscript op de werkbranch, of met de hand.
+# Slaat niets op en pusht niets: de bevindingen staan alleen in de log. Alleen met de hand
+# (workflow_dispatch); bevindingen in docs/BRONNEN-ONDERZOEK.md.
 on:
-  push:
-    branches: [claude/festive-feynman-g8ukrj]
-    paths: [scripts/bronnen_onderzoek.py]
   workflow_dispatch:
 
 permissions:
@@ -25,4 +22,4 @@ jobs:
         with:
           python-version: "3.12"
       - name: Bronnen bekijken
-        run: python3 scripts/bronnen_onderzoek.py --extra
+        run: python3 scripts/bronnen_onderzoek.py

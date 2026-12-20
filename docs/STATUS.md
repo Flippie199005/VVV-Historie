@@ -1540,6 +1540,10 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   wachtrij-item `stand` → `beheer_data.json` `standen` → `beheer_laag.standen()` over `tables[s]` zolang `standings_vb.txt` niet verder is
   (`src` "ESPN, Wikipedia", nieuw veld `bijgewerkt`). Droge run op de branch (50610579900): ESPN en Wikipedia gelijk na 20 duels, VVV 5e
   met 32 punten. Live na samenvoegen met `main` (eerste ochtendrun of een handmatige run zonder datum). Test: `pipeline/test_stand.py`.
+- **Onderzoek extra bronnen (20-12-2026, toestemming Dave):** zie `docs/BRONNEN-ONDERZOEK.md`. voetbalarchieven.nl is bereikbaar maar loopt
+  maanden achter (2026-27: alleen ronde 1-3) en heeft geen minuten, opstellingen of gele kaarten: voorstel = wekelijkse controleronde die
+  onbesliste waarden beslist (wacht op akkoord Dave). Competitiesite (keukenkampioendivisie.nl) geeft 429 op alles en voetbal.com 403: niet
+  automatisch bruikbaar; toegang vragen is een keuze van Dave.
 - **Kaart Oulad M'Hand, VVV – Jong FC Utrecht 19-12-2026 (besluit Dave 20-12-2026; punt van A onder A *Klaar voor andere chat*, 324dfd4,
   afgehandeld):** wachtrij-item w0022 met bron "De Stentor (verslag VVV-Venlo – Jong FC Utrecht, december 2026)" (geen url, `velden: ["kaarten"]`,
   notitie) en een deelwaarneming (`waarnemingen.cd` met `deel: true`): De Stentor bevestigt alleen die kaart. `gezag.besluit_cd` telt nu per
