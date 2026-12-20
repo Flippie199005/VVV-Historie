@@ -1538,6 +1538,13 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   wachtrij-item `stand` → `beheer_data.json` `standen` → `beheer_laag.standen()` over `tables[s]` zolang `standings_vb.txt` niet verder is
   (`src` "ESPN, Wikipedia", nieuw veld `bijgewerkt`). Droge run op de branch (50610579900): ESPN en Wikipedia gelijk na 20 duels, VVV 5e
   met 32 punten. Live na samenvoegen met `main` (eerste ochtendrun of een handmatige run zonder datum). Test: `pipeline/test_stand.py`.
+- **Kaart Oulad M'Hand, VVV – Jong FC Utrecht 19-12-2026 (besluit Dave 20-12-2026; punt van A onder A *Klaar voor andere chat*, 324dfd4,
+  afgehandeld):** wachtrij-item w0022 met bron "De Stentor (verslag VVV-Venlo – Jong FC Utrecht, december 2026)" (geen url, `velden: ["kaarten"]`,
+  notitie) en een deelwaarneming (`waarnemingen.cd` met `deel: true`): De Stentor bevestigt alleen die kaart. `gezag.besluit_cd` telt nu per
+  kaart; `onbeslist` is leeg, de waarschuwing in `check.py` weg, en `een_bron_velden` is weg (elke kaart twee bronnen: 5 via ESPN + Wikipedia,
+  Oulad M'Hand via ESPN + De Stentor). Herbruikbaar: zie UPDATE.md (*Bron die één kaart bevestigt*) en DATAMODEL (*Beheerlaag*).
+- **Bronnaam "Wikipedia – 27" (20-12-2026):** `bron_van()` nam het laatste stuk van de url; de paginatitel "2026/27" bevat een `/`. Nu de titel
+  na `/wiki/` ("Wikipedia – VVV-Venlo in het seizoen 2026/27"); bestaande items en de laag hersteld.
 - **Grens NVB/KNVB (20-12-2026, besluit Dave):** de NVB kreeg op 8-12-1929 het predicaat Koninklijk; 1929-30 blijft het eerste
   KNVB-seizoen (`EERSTE_KNVB_SEIZOEN`, commentaar in `build_stats.py` en DATAMODEL bijgewerkt).
 - **Voorzitter 1998-99:** opgelost door A (6222199: Van Knippenberg waarnemend tot 25-3-1999, daarna Geraeds).
@@ -1558,6 +1565,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   `aftraptijden.json` verschijnt als "let op" in de bouw.
 - **Aanvulling met Wikipedia** (fase 2): tot 3 pogingen per duel zolang toeschouwers of scheidsrechter ontbreken; blijft er daarna iets leeg, dan vult Dave
   of een datachat de rest aan (zie de `samenvatting` van het wachtrij-item).
+- **Bronnenlijst bij automatische invoer:** `beheer_laag._bronnenlijst` geeft elke bron van een duel in de laag alle velden van dat duel
+  (bijv. vvv-venlo.nl krijgt `kaarten` en `toeschouwers`, die het clubverslag niet geeft). Beter: `wedstrijd_invoeren.py` zet per bron `velden`
+  (kan sinds 20-12-2026). Nog te doen door C.
 - **Wacht op Dave:** `een_bron_velden` zo laten of naar de beheerlaag (zie het punt voor C onder A *Klaar voor andere chat*).
 - **Zwakke plek in `pipeline/test_claude.js`:** na een paginawissel wacht de test maar 5 ms (`sleep(5)` in `go()`). Op een trage runner kan een
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
