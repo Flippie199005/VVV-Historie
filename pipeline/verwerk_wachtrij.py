@@ -44,7 +44,7 @@ LEEG_LAAG = {
                 'build_data.py past dit als laatste laag toe (beheer_laag.py): Daves invoer wint van alle andere bronnen (besluit 10-12-2026).',
                 'Niet met de hand bewerken behalve om een fout te herstellen; schema in docs/DATAMODEL.md (Beheerlaag).',
                 'Sleutel wedstrijden: "datum|tegenstander" (zoals in data.json). Personen: persoons-ID. Selecties: seizoen.'],
-    'wedstrijden': {}, 'nieuwe_wedstrijden': {}, 'amateur': {}, 'personen': {}, 'nieuwe_personen': {}, 'selecties': {}}
+    'wedstrijden': {}, 'nieuwe_wedstrijden': {}, 'amateur': {}, 'personen': {}, 'nieuwe_personen': {}, 'selecties': {}, 'standen': {}}
 
 
 class Afgewezen(Exception):
@@ -169,6 +169,23 @@ def main():
         if v.get('duur') is not None and not (isinstance(v['duur'], int) and 10 <= v['duur'] <= 120): raise Afgewezen('speelduur (duur) moet 10 tot 120 minuten zijn')
         if v.get('verlenging') is not None and not (isinstance(v['verlenging'], int) and 0 <= v['verlenging'] <= 30): raise Afgewezen('verlenging moet 0 tot 30 minuten zijn')
 
+    def check_stand(v):
+        """Item `stand` (stand_ophalen.py: ESPN + Wikipedia gelijk): rows = [plaats, club, gespeeld, W, G, V, voor, tegen, punten]."""
+        onbekend = set(v) - {'rows', 'bijgewerkt'}
+        if onbekend: raise Afgewezen(f"onbekende velden: {', '.join(sorted(onbekend))}")
+        rows = v.get('rows')
+        if not isinstance(rows, list) or len(rows) < 2: raise Afgewezen('stand: rows ontbreekt')
+        clubs = set()
+        for i, r in enumerate(rows):
+            if not (isinstance(r, list) and len(r) == 9 and str(r[0]) == str(i + 1) and isinstance(r[1], str) and r[1].strip()
+                    and all(isinstance(x, int) and x >= 0 for x in r[2:9])):
+                raise Afgewezen(f'stand: regel {i + 1} klopt niet (plaats, club, gespeeld, W, G, V, voor, tegen, punten)')
+            if r[3] + r[4] + r[5] != r[2]: raise Afgewezen(f'stand: {r[1]} W+G+V is niet gelijk aan het aantal duels')
+            if r[1] in clubs: raise Afgewezen(f'stand: {r[1]} staat er twee keer in')
+            clubs.add(r[1])
+        if v.get('bijgewerkt') is not None and not (DATUM.match(v['bijgewerkt']) and len(v['bijgewerkt']) == 10):
+            raise Afgewezen(f"bijgewerkt {v['bijgewerkt']} klopt niet (JJJJ-MM-DD)")
+
     def samenvoegen(doel, w, velden, bronnen):
         doel.setdefault('velden', {}).update(velden)          # latere wijziging van hetzelfde veld wint
         lijst = doel.setdefault('bronnen', [])
@@ -281,6 +298,15 @@ def main():
                 s = laag['selecties'].setdefault(doel, {'acties': []})
                 s['acties'].extend(acties)
                 samenvoegen(s, w, {}, bronnen); s.pop('velden', None)
+            elif typ == 'stand':                      # stand van een seizoen uit twee bronnen; vervangt de vorige stand in de laag
+                if not re.match(r'^\d{4}-\d{4}$', doel or ''): raise Afgewezen(f'seizoen "{doel}" klopt niet (JJJJ-JJJJ)')
+                check_stand(v)
+                oud = laag['standen'].get(doel, {})
+                if w['gezag'] == 'bron' and oud.get('gezag') == 'dave' and sum(r[2] for r in v['rows']) <= sum(r[2] for r in oud['velden']['rows']):
+                    raise Afgewezen('de stand van Dave is even ver of verder; niet overschreven')
+                laag['standen'][doel] = {'velden': v, 'bronnen': [{k: b[k] for k in ('naam', 'url') if b.get(k)} for b in bronnen],
+                                         'gezag': w['gezag'], 'wijzigingen': oud.get('wijzigingen', []) + [w['id']],
+                                         'op': w.get('op') or nu.strftime('%Y-%m-%dT%H:%M')}
             else:
                 raise Afgewezen(f'onbekend type "{typ}"')
             w['status'] = 'verwerkt'

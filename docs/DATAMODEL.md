@@ -202,7 +202,7 @@ Bron: `pipeline/club.txt` – alle clubmensen op één plek, één regel per per
 - `staff[].s` van trainers wordt automatisch aangevuld met elk seizoen waarin ze bij een officieel duel als trainer (`tr`) staan.
 
 ## Stand `tables[seizoen]`
-`{ "src": bron, "notitie"?: tekst, "link"?: url, "rows": [ [plaats, club, gespeeld, W, G, V, voor, tegen, punten, isVVV, verliespunten?] ] }`
+`{ "src": bron, "notitie"?: tekst, "link"?: url, "bijgewerkt"?: datum, "rows": [ [plaats, club, gespeeld, W, G, V, voor, tegen, punten, isVVV, verliespunten?] ] }`
 `punten` is tekst met alleen het aantal punten (bijv. `"39"`), in alle seizoenen. In de tweepuntentijd (t/m 1994-95)
 staat op plek 10 het aantal verliespunten als getal (2 × gespeeld − punten); oude bronnen schreven `39:13`.
 Na 1994-95 ontbreekt plek 10.
@@ -210,6 +210,10 @@ Na 1994-95 ontbreekt plek 10.
 stand uit de krant de krant met de datum (bijv. `"Limburger Koerier 7-5-1910, Stand der competities (Limburgsche Voetbalbond)"`);
 bij een stand die uit losse uitslagen is opgemaakt een korte beschrijving van de bronnen. Bij de amateurstanden is dit de
 `bron.naam` uit de brondata. `stats.json` gebruikt `src` als bron van de tijdlijnmomenten "Kampioen van de …" en promotie/degradatie.
+Stand van het lopende seizoen (20-12-2026): na elke invoer en 's ochtends haalt `pipeline/stand_ophalen.py` de stand bij ESPN en
+Wikipedia; zijn ze voor elke club gelijk (twee-bronnenregel), dan komt hij via de wachtrij (item `stand`) in de beheerlaag (`standen`)
+en over `tables[s]`, zolang `standings_vb.txt` niet verder is. Dan is `src` `"ESPN, Wikipedia"`, `link` de ESPN-stand en
+`bijgewerkt` de datum van de Wikipedia-stand (`JJJJ-MM-DD`). De plaats volgt uit de getallen (punten, verliespunten, doelsaldo, doelpunten voor).
 `notitie`? = vrije tekst bij de eindstand (hoe de stand is opgemaakt, ontbrekende uitslagen, verschil met de bondsstand); de site
 toont hem bij de stand. `link`? = url van de bron van de stand (bijv. de Delpher-link van het krantenartikel; uit `bron.url` of
 `bron.delpher` in de brondata), alleen als die er is; een `notitie` kan ernaar verwijzen ("de Delpher-link bij deze stand").
@@ -346,6 +350,7 @@ toe (`pipeline/beheer_laag.py`), dus Daves invoer wint van alle andere bronnen. 
 | `amateur` | `"datum\|tegenstander"` (zoals in `pipeline/amateur/wedstrijden.json`) | `{velden, bronnen[{naam, url?}], nieuw?, wijzigingen[], op}` (16-12-2026). Wachtrij-items `amateur_wedstrijd` (wijzigen, doel = sleutel) en `nieuwe_amateur_wedstrijd` (doel = sleutel, `velden` met minstens `d`, `o`, `h`, `seizoen`, `status` en een bron). `velden` zijn de velden van de **brondata** van de amateurtijd (zie *Status in de brondata van de amateurtijd*): `seizoen`, `c`, `h`, `plaats`, `gf`, `ga`, `ht`, `rf`, `rd`, `competitie`, `note`, `spelers`, `spelers_notitie`, `genoemd`, `ev`, `een_bron`, `status`, `soort`, `toernooi`, `prijs`, `duur`, `verlenging`, `stadion`, `invallers`, `uitgevallen`, `bronnen`, `datum_notitie`, `mp`, `c_notitie`; een waarde `null` haalt het veld weg; `d` en `o` wijzig je niet (sleutel). `build_data.py` legt de laag over het bronbestand (`beheer_laag.amateur_overlay`) vóór het amateurblok, dus alle regels van de amateurtijd (status, `een_bron`, wisselcodes, spelers-ID's) blijven gelden; het bronbestand zelf verandert niet. Een nieuw duel krijgt `tp: "A"` en moet vóór 1955 liggen |
 | `personen` | persoons-ID | `velden`: `n`, `fn`, `b`, `gp`, `dd`, `dp`, `pos`, `l` |
 | `nieuwe_personen` | persoons-ID | `velden` plus `rol` (`speler` → `players`; `trainer`/`voorzitter`/`bestuur`/`overig` → `staff`); de ID komt ook in `personen_ids.tsv` |
+| `standen` | seizoen | `{velden: {rows, bijgewerkt?}, bronnen[{naam, url}], gezag, wijzigingen[], op}` (20-12-2026). Wachtrij-item `stand` (doel = seizoen, van `stand_ophalen.py`, ESPN + Wikipedia gelijk): `rows` = `[plaats, club, gespeeld, W, G, V, voor, tegen, punten]` met de clubnamen van `data.json`; een nieuw item vervangt de vorige stand. `beheer_laag.standen()` legt hem over `tables[seizoen]` als hij minstens zo ver is als de brondata. |
 | `selecties` | seizoen | `acties[]` in volgorde: `toevoegen {id, nr?, pos?}` (krijgt `via: "beheer"`), `wijzigen {id, nr?, pos?, vertrokken: false?}`, `vertrokken {id, per?}` (zet `vertrokken` = datum of `true` in de selectieregel), `weghalen {id}`. Geldt ook voor `squad` als het het huidige seizoen is |
 
 Gevolgen in `data.json`: een veld uit de laag krijgt `src[veld] = "beheer"`; de bronnen komen in `bronnenlijst`

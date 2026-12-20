@@ -50,6 +50,18 @@ Wikipedia: zo wordt het nooit slechter dan voorheen. Tot er een tweede bron is, 
 in één bron staat of verschilt, staat in de `samenvatting` van het wachtrij-item (tabblad Wachtrij in het
 beheerscherm) en vult Dave daar aan. De parser staat in `club_parse` en wordt getest met `python3 pipeline/test_club.py`.
 
+**Stand van het lopende seizoen (20-12-2026):** tot 20-12-2026 werd de stand alleen met de hand bijgewerkt (stap 5 hieronder,
+`standings_vb.txt`); de automatische invoer raakte hem niet, dus na VVV – Jong FC Utrecht (19-12-2026) bleef de stand op 19 duels staan.
+Nu draait `pipeline/stand_ophalen.py` aan het eind van elke invoer-job en 's ochtends in de job `stand` (als de invoer-job niet draaide).
+Bronnen: de standings-API van **ESPN** (`site.api.espn.com/apis/v2/sports/soccer/ned.2/standings`) en de tabel onder "Stand" op de
+**Wikipedia**-pagina van de competitie (opgehaald door `scripts/wikipedia_ophalen.py`). Twee-bronnenregel: alleen als beide voor elke club
+dezelfde gespeeld/W/G/V/voor/tegen/punten geven, komt de stand als item `stand` in de wachtrij; `verwerk_wachtrij.py` zet hem in
+`beheer_data.json` → `standen`, en `beheer_laag.standen()` legt hem over `tables[seizoen]` zolang `standings_vb.txt` niet verder is
+(`src` "ESPN, Wikipedia", `bijgewerkt` = datum van de Wikipedia-stand). De plaats volgt uit de getallen (meeste punten, minste
+verliespunten, doelsaldo, doelpunten voor); wijkt de volgorde van een bron af, dan staat dat in de `samenvatting`. Verschillen de
+bronnen, of is een clubnaam niet te koppelen, dan gebeurt er niets en staat de reden in de log; de volgende run probeert het opnieuw
+(Wikipedia wordt vaak een paar uur na het duel bijgewerkt). Getest zonder netwerk in `pipeline/test_stand.py`.
+
 De stappen hieronder zijn de **handmatige terugvaloptie** (bijv. een bekerduel dat ESPN niet heeft, of als
 een bron langer dan een paar dagen niets geeft).
 
@@ -91,7 +103,8 @@ geldt voetbal.com, voor de rest het clubverslag; noem het verschil in de samenva
    aan elkaar, en de ruststand (zie de regel van FC Den Bosch als voorbeeld).
 4. `lu_vb.txt`: nieuwe regel `datum¦THUIS¦UIT`, per speler `S~naam~goalminuten~yellow~wisselminuut`
    (`B~` voor wissels; ongebruikte wissels mogen erbij).
-5. `standings_vb.txt`: vervang het blok `#2026-2027` door de actuele stand van voetbal.com.
+5. `standings_vb.txt`: vervang het blok `#2026-2027` door de actuele stand van voetbal.com (alleen nodig als de automatische stand uit
+   ESPN + Wikipedia niet kwam; een stand in `standings_vb.txt` die verder is, wint).
 6. `match_fix.json` (sleutel "datum|tegenstander"): strafschop (`"f":"pen"` in ev), bijzonderheden in "note".
 7. `mp.txt`: gemiste/gestopte strafschoppen.
 8. `cards_raw.txt` (één regel, tokens met spatie ertussen): voeg `JJMMDD:` toe met per kaart `minuut[p+extra]` +

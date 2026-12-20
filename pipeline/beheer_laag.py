@@ -172,6 +172,24 @@ def amateur_overlay(brondata):
     return brondata
 
 
+def standen(_d, laag):
+    """Stand uit de wachtrij (`standen[seizoen]`, uit stand_ophalen.py: ESPN en Wikipedia gelijk) over tables[seizoen].
+    Alleen als die stand minstens zo ver is als de brondata (som van het aantal gespeelde duels); is standings_vb.txt
+    verder, dan wint die. VVV-rij (kolom 10) volgt de naam van VVV in de bestaande stand."""
+    for sz, rec in sorted(laag.get('standen', {}).items()):
+        rows = rec['velden']['rows']
+        t = _d['tables'].get(sz)
+        if t and sum(int(r[2]) for r in t['rows']) > sum(r[2] for r in rows): continue
+        vvv = {r[1] for r in (t or {}).get('rows', []) if len(r) > 9 and r[9]}
+        nieuw = {'src': ', '.join(b['naam'] for b in rec['bronnen']),
+                 'rows': [[str(r[0]), r[1], *r[2:8], str(r[8]), 1 if (r[1] in vvv or re.match(r'^(FC )?VVV(-Venlo)?$', r[1])) else 0] for r in rows]}
+        if rec['velden'].get('bijgewerkt'): nieuw['bijgewerkt'] = rec['velden']['bijgewerkt']
+        links = [b['url'] for b in rec['bronnen'] if b.get('url')]
+        if links: nieuw['link'] = links[0]
+        if t and t.get('notitie'): nieuw['notitie'] = t['notitie']
+        _d['tables'][sz] = nieuw
+
+
 def toepassen(_d):
     if not os.path.exists(LAAG):
         return
@@ -305,6 +323,8 @@ def toepassen(_d):
         br = [{'naam': b['naam'], **({'link': b['url']} if b.get('url') else {})} for b in rec.get('bronnen', [])
               if b.get('naam') and b['naam'] != 'beheerder (geen bron opgegeven)']
         if br: _d['squads'].setdefault('bronnen', {})[sz] = br
+
+    standen(_d, laag)
 
     overschreven.extend(AM_AFWIJKINGEN.values())
     with open(OVERSCHREVEN, 'w', encoding='utf-8') as f:
