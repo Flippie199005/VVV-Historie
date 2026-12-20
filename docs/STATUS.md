@@ -1774,6 +1774,10 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 ## E – Beeldbank
 
 **Af**
+- **Koppelingen na aanvulling B** (20-12-2026, B commit `3d16f8a`): Sjraar Brinkman (`sjraar-brinkman`: `b0567` zittend 2e, `b0568`),
+  Jan Holthuysen (`jan-holthuysen`: `b0567` zittend 3e, `b0569`), Leon Deckers = Leen Deckers (`leen-deckers`: `b0567` staand 6e, `b0570`),
+  "Albers" = `alberts` (`b1351`, zonder plek), "Holthuijzen scoort" = `holthuysen` (`b1527`). Op `b0567` zijn nu alle elf spelers
+  gekoppeld; alleen verzorger Tij Kimmel niet (geen ID).
 - **Controle R2 vóór de opruimrun** (20-12-2026, toestemming Dave): `pipeline/r2_controle.py`, in `beelden-naar-r2.yml` met
   `controle = 1` (alleen lezen: geen upload, geen push, niets verwijderd). Vraagt elk R2-adres uit `beelden.json` en `media.json` op
   (status 200, content-type image/video), kijkt of elk bestand van de opruimlijst (alle 208 bestanden in `site/foto/`) op R2 staat en even
@@ -2038,22 +2042,8 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
-- **B – namen op amateurfoto's (20-12-2026):**
-  - Voornamen uit de bijschriften voor achternaam-ID's (ID blijft, alleen de naam): `schreurs` = Bèr Schreurs, `sampers` = Jan Sampers,
-    `carlier` = Bart Carlier, `joosten` = Boy Joosten (alle vier `b0567`, 1949), `idink` = Jan Idink (`b0559`, 1946), `j-tilmans` (afscheid
-    1928, `b0551`), `van-oyen` heet op `b0546` "P. van Ooyen". Graag nakijken of `carlier` (1943-44 t/m 1951-52) en `schreurs` (1937-38 t/m
-    1950-51) telkens één persoon zijn.
-  - Geen of geen eenduidige ID (niet gekoppeld): Leon Deckers (= Leen Deckers?), Sjraar Brinkman (naast Hay Brinkman), Jan en Th. Holthuysen
-    (`b0569`, `b1530`; `b1527` "Holthuijzen scoort" hoort bij `holthuysen`, die in de data die middag twee keer scoort: bevestig je dat,
-    dan koppel ik), J. Heger in 1930-31 en 1946 (Jan of Jos), H. Heger en Odermat (plaatje 1930-31), Albers (= Alberts?), P. Annemans
-    (= Pannemans?), J. Dielen (1913) en Wielke Dielen (1920) tegenover één `dielen`, Van Rooij en M. Driessen (1943-44), verzorger Tij/Th.
-    Kimmel, grensrechter Mon Heger, "Ommen" bij BVV – VVV 12-10-1952 (Lommen?).
-  - Op een foto, maar niet in de opstellingen van dat seizoen (heeft een duel ze?): 1912-13 het hele elftal van `b0544` (Vullinghs, v.d. Water,
-    M. van Gasselt, Ebus, v. Dijck, Buskes, Faessen, Leenen; 1912-13 heeft geen opstellingen); 1930-31 het plaatje `b1351` (Ruijssenaars,
-    Holla, Haenen, Van de Perre, Vijgenboom, Driessen; ook geen opstellingen); 1927-28 J. Tilmans; 1945-46 Jan Idink (afscheid juni 1946);
-    1947-48 Herman Teeuwen (in het doel bij VVV – PSV 7-3-1948, `b0575`); 1949-50 Willy Heger, Bèr Schreurs en Boy Joosten (`b0567`);
-    1952-53 Sef Tilmans en Gubbels (`b0385`).
-  - (`b0066`/`b0067`: opgelost via de VI-poster.)
+- **B – namen op amateurfoto's (20-12-2026):** afgehandeld door B (commit `3d16f8a`), koppelingen verwerkt (zie *Af*). Nog open bij B:
+  of `schreurs` één persoon is (voorletters L. en H. in de kranten; "Bèr" op `b0567`), "P. Annemans" en "Ommen".
 - **Ontwerp (ChatGPT), `site/index.html`:** de clubbadge haalt één logo per club uit `media.json` →
   `clubs[club].logo` en kent geen periodes. Oude logo's (ADO Den Haag, MVV Maastricht, Ajax) verschijnen daar
   dus niet. Voorstel: bij een wedstrijd of seizoen het logo uit `stats.json` → `logo_per_seizoen[seizoen][club]`

@@ -13643,6 +13643,21 @@
      "type": "persoon",
      "id": "joosten",
      "positie": "zittend, 4e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "leen-deckers",
+     "positie": "staand, 6e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "sjraar-brinkman",
+     "positie": "zittend, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-holthuysen",
+     "positie": "zittend, 3e van links"
     }
    ]
   },
@@ -13677,6 +13692,10 @@
     {
      "type": "persoon",
      "id": "willy-heger"
+    },
+    {
+     "type": "persoon",
+     "id": "sjraar-brinkman"
     }
    ]
   },
@@ -13711,6 +13730,10 @@
     {
      "type": "persoon",
      "id": "joosten"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-holthuysen"
     }
    ]
   },
@@ -13745,6 +13768,10 @@
     {
      "type": "persoon",
      "id": "carlier"
+    },
+    {
+     "type": "persoon",
+     "id": "leen-deckers"
     }
    ]
   },
@@ -34710,6 +34737,10 @@
     {
      "type": "persoon",
      "id": "driessen"
+    },
+    {
+     "type": "persoon",
+     "id": "alberts"
     }
    ],
    "opslag": "r2",
@@ -40070,6 +40101,10 @@
     {
      "type": "wedstrijd",
      "id": "1938-12-11"
+    },
+    {
+     "type": "persoon",
+     "id": "holthuysen"
     }
    ],
    "aanlevering": {
