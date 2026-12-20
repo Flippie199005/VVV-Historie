@@ -1742,6 +1742,10 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   (status 200, content-type image/video), kijkt of elk bestand van de opruimlijst (alle 208 bestanden in `site/foto/`) op R2 staat en even
   groot is, en zoekt in de site naar verwijzingen naar een lokaal `foto/`-pad. Lokaal al nagegaan: geen verwijzingen naar `site/foto/`
   in `beelden.json`, `media.json`, `data.json`, `site/claude/` en `index.html`; alle 208 bestanden horen bij een record op R2.
+  **Uitkomst** (run 50627447115 op de branch, 20-12-2026): 4134 R2-adressen (web en thumb, uit `beelden.json` en `media.json`) allemaal
+  200 met content-type image/video; de 208 bestanden van de opruimlijst staan alle op R2, met precies dezelfde grootte; 0 verwijzingen
+  naar een lokaal `foto/`-pad. De opruimrun (`verwijder = 1`) is daarmee veilig; draaien is aan Dave (niet gedaan). Werkt pas op main
+  als deze branch daar is samengevoegd (de opruimrun zelf verandert daar niets aan).
 - **Samenvatting VVV-Venlo – Jong FC Utrecht (2-3, 19-12-2026)** (link Dave, 20-12-2026): `b3270`, YouTube `bvLM8VPvI7A`, kanaal ESPN NL
   (Dave), aan de wedstrijd `2026-12-19` en seizoen 2026-27. Uploaddatum en duur niet ingevuld (YouTube is vanaf hier niet bereikbaar).
   Insluitbaar: Dave bevestigt dat de video op de site afspeelt (20-12-2026).
@@ -1950,9 +1954,8 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
-- **Dave – na de R2-verhuizing:** de site nakijken (portretten en teamfoto's komen nu via het r2.dev-testadres), daarna de workflow
-  "Beelden uit site/foto naar R2" nog eens draaien met `verwijder = 1`, zodat de verhuisde bestanden uit `site/foto/` gaan. Eigen domein
-  voor de bucket blijft open.
+- **Dave – opruimrun R2:** de controle is groen (zie *Af*, 20-12-2026). Workflow "Beelden uit site/foto naar R2" met `droog = 0`,
+  `verwijder = 1` haalt de 208 verhuisde bestanden uit `site/foto/`. Eigen domein voor de bucket blijft open.
 - **Dave – logo's** (76 van de 127 profclubs hebben er geen (telling 19-12-2026); ik kan ze vanuit hier niet ophalen en clublogo's zijn niet vrij te gebruiken, dus
   aanleveren als svg/png): met de meeste duels eerst SC Veendam (68), Haarlem (57), FC Wageningen (30), SVV (27), SC Amersfoort (26), FC
   Vlaardingen (24), AGOVV Apeldoorn (21), De Volewijckers (20), Elinkwijk (20), NOAD (18), Fortuna '54 (17), Blauw Wit (16), SC Enschede (15),
