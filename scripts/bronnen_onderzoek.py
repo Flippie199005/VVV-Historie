@@ -133,7 +133,29 @@ def va_html():
         time.sleep(2)
 
 
+def va_vulling():
+    """Per speelronde: hoeveel duels hebben uitslag, scheidsrechter, toeschouwers en details (hoe snel vult de site bij?)."""
+    kop('voetbalarchieven.nl: vulling per speelronde')
+    st, h, dt, _ = haal('https://www.voetbalarchieven.nl/competitie/eerste-divisie-2026-2027/', 2000000)
+    rijen = re.findall(r'<tr class="row-\d+">(.*?)</tr>', h, re.S)
+    per = {}
+    for r in rijen:
+        c = dict(re.findall(r'<td class="column-(\d+)">(.*?)</td>', r, re.S))
+        if not c.get('2', '').strip().isdigit(): continue
+        rd = int(c['2']); x = per.setdefault(rd, [0, 0, 0, 0, 0, c.get('3')])
+        x[0] += 1
+        for i, k in enumerate(('6', '7', '8', '9')):
+            if c.get(k, '').strip(): x[i + 1] += 1
+        if 'VVV' in c.get('4', '') + c.get('5', '') and rd >= 14:
+            print('VVV', rd, c.get('3'), c.get('4'), '-', c.get('5'), '|', c.get('6'), '|', c.get('7'), '|', c.get('8'), '|', re.sub('<[^>]+>', ' ', c.get('9', ''))[:200])
+    for rd, x in sorted(per.items()):
+        print(f'ronde {rd:2d} (vanaf {x[5]}): {x[0]} duels, uitslag {x[1]}, scheidsrechter {x[2]}, toeschouwers {x[3]}, details {x[4]}')
+    m = re.search(r'(dateModified|article:modified_time)["\s:=content]*"?([0-9T:+\-]{10,25})', h)
+    print('pagina laatst gewijzigd:', m.group(2) if m else '?')
+
+
 if __name__ == '__main__':
+    if '--vulling' in sys.argv: va_vulling(); sys.exit()
     if '--va' in sys.argv: va_html(); sys.exit()
     voetbalarchieven()
     kkd()
