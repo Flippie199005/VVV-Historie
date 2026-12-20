@@ -8,6 +8,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Geboorte en overlijden Wiel Bruens (aangeleverd door Dave 20-12-2026; één bron):** geboren 27-1-1913, overleden 4-11-1971
+  (bron "Grafgegevens begraafplaats Venlo (Wiel Bruens)"). Geen plaatsen ingevuld: een graf in Venlo zegt niets zeker over geboorte- of
+  overlijdensplaats. Sleutel `01-01-1900` en ID `wiel-bruens` ongewijzigd. Koppeling aan het bestuurslid: besluit Dave (20-12-2026).
 - **Geboorte en overlijden Sef Schreurs (aangeleverd door Dave 20-12-2026; één bron):** geboren 10-3-1927 te Maastricht, overleden
   8-7-2023 te Venlo (bron "mensenlinq.nl, overlijdensbericht Sef Schreurs (2023)", zonder URL). De sleutel `Schreurs/Sef/01-01-1900`
   bleef staan, zoals bij andere regels met een later gevonden datum (Van Aken, Bogers, Hendrix (I)); ID `sef-schreurs` ongewijzigd.
