@@ -29,8 +29,8 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Speelminuten onbekend per speler | 158 |
 | Spelers zonder positie | 33 |
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 25 |
-| Meerdere voorzitters in één seizoen | 3 |
-| Seizoenen zonder voorzitter | 1 |
+| Meerdere voorzitters in één seizoen | 4 |
+| Seizoenen zonder voorzitter | 0 |
 | Officiële duels zonder trainer | 2 |
 | Uitslag alleen uit het clubarchief | 55 |
 | Bronnen die afwijken van de site | 49 |
@@ -1024,19 +1024,20 @@ Het scoreverloop is niet overgenomen omdat de VVV-doelpuntenmakers niet kloppen 
 - 1978-03-04 PSV: voetbalarchieven 1-0 Gerrie Deijkers, 1-1 (e.d)
 - 1980-03-30 SC Veendam: voetbalarchieven 1-0 Jan Korte, 1-1 Henk Janssen, 2-1 Jurrie Koolhof, 2-2 Henk Janssen
 
-## Meerdere voorzitters in één seizoen (3)
+## Meerdere voorzitters in één seizoen (4)
 
 Kan kloppen bij een wissel halverwege het seizoen; anders staan de seizoenen in pipeline/club.txt verkeerd.
 
 - 1959-1960: Jo van Daalen, Pico Tjen Tjauw Min
 - 1962-1963: Leo van Stokkum, Pico Tjen Tjauw Min
+- 1998-1999: Nico van Knippenberg, Gerard Geraeds
 - 2023-2024: Ineke Gutterswijk-Luiten, Jeroen Oehlen
 
-## Seizoenen zonder voorzitter (1)
+## Seizoenen zonder voorzitter (0)
 
 Betaald voetbal. Aanvullen in pipeline/club.txt.
 
-- 1998-1999
+Niets gevonden.
 
 ## Officiële duels zonder trainer (2)
 

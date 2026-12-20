@@ -8,6 +8,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Bestuur 1998-99 uit het clubarchief (aangeleverd door Dave 20-12-2026; één bron):** het kopje *Bestuur & management* van seizoen
+  1998-1999 in het clubarchief. Bron als naam zonder link: "Clubarchief VVV-Venlo, seizoen 1998-1999 (bestuur & management)".
+  - Nico van Knippenberg: rollen `waarnemend voorzitter|Z|1998-1999` (notitie: tot 25-3-1999) en `juridische zaken|B|1998-1999` terug/erbij.
+    De Wikipedia-bron (voorzitterslijst 1998–1999) is niet teruggezet: nl.wikipedia is vanuit deze sessie niet bereikbaar en de lijst
+    die bij Geraeds als bron staat, laat Geraeds in 1999 beginnen; dat Wikipedia Van Knippenberg noemt, is dus niet bevestigd.
+  - Gerard Geraeds: seizoen 1998-1999 erbij, rollen `voorzitter|Z|1998-1999 … 2002-2003` en `commerciële zaken|B|1998-1999`; notitie
+    "voorzitter vanaf 25-3-1999" (datum uit één bron; Wikipedia noemt 1999).
+  - Rol 1998-1999 (alleen dat seizoen, verder niets gewijzigd): Jos Daanen secretaris, Louis Maessen penningmeester, Marco Bogers sponsor en
+    marketing support (per 1-6-1999, in de notitie), Wim Snijders bestuursadviseur, Frans Nijssen algemeen manager, Twan Hendrix (II)
+    commercieel manager (tot 1-4-1999, in de notitie). Bij Bogers is de beheer-invoer van Dave alleen aangevuld, niet overschreven.
+  - `stats.json` → `voorzitters["1998-1999"]`: Van Knippenberg (waarnemend voorzitter) en Geraeds. `CONTROLE.md`: 0 seizoenen zonder
+    voorzitter; 1998-99 staat nu bij *Meerdere voorzitters in één seizoen* (wissel 25-3-1999, klopt). Check 0 FOUT, tests groen.
 - **1906-07 eerste competitie en eerste kampioenschap (besluit Dave 19-12-2026):** in `oprichting.json` (samenvatting, verhaal
   "Eerste wedstrijden en competitie", tijdlijn) staat niet meer 1905-06 maar 1906-07: afdeling 2e klasse van de Noord-Brabantsche
   Voetbalbond, eerste competitiewedstrijd VVV – Sparta (Eindhoven) 6-1-1907 (Venloosche Courant 1907-01-13), afdelingskampioen
@@ -1491,8 +1503,6 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Vraag aan Dave: grens NVB/KNVB.** `seizoenen[s].bond` in `stats.json` geeft `NVB` tot en met 1928-29 en `KNVB` vanaf 1929-30
   (predicaat Koninklijk in 1929). De repo heeft geen bron voor de datum binnen 1929; klopt 1929-30 als eerste KNVB-seizoen? Grens staat in
   `EERSTE_KNVB_SEIZOEN` in `build_stats.py`.
-- **Wacht op Dave: voorzitter 1998-99.** Staat in `docs/CONTROLE.md` → *Seizoenen zonder voorzitter*: de rol waarnemend voorzitter van
-  Van Knippenberg is weg (geen bron); wie was toen voorzitter, met bron? A voert het in. (2026-27 is opgelost: Van Knippenberg, voorzitter RvC.)
 - **Zwakke plek in `pipeline/test_claude.js`:** na een paginawissel wacht de test maar 5 ms (`sleep(5)` in `go()`). Op een trage runner kan een
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 - **Twee frontends** (keuze van Dave): `site/index.html` (ChatGPT) rekent nog zelf (`unpack`; `applyUpdates` is dode code), toont geen
