@@ -1744,8 +1744,8 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   in `beelden.json`, `media.json`, `data.json`, `site/claude/` en `index.html`; alle 208 bestanden horen bij een record op R2.
   **Uitkomst** (run 50627447115 op de branch, 20-12-2026): 4134 R2-adressen (web en thumb, uit `beelden.json` en `media.json`) allemaal
   200 met content-type image/video; de 208 bestanden van de opruimlijst staan alle op R2, met precies dezelfde grootte; 0 verwijzingen
-  naar een lokaal `foto/`-pad. De opruimrun (`verwijder = 1`) is daarmee veilig; draaien is aan Dave (niet gedaan). Werkt pas op main
-  als deze branch daar is samengevoegd (de opruimrun zelf verandert daar niets aan).
+  naar een lokaal `foto/`-pad. De opruimrun (`verwijder = 1`) is daarmee veilig; draaien is aan Dave (niet gedaan). De keuze `controle = 1`
+  staat op main zodra deze branch is samengevoegd; de opruimrun werkt daar al.
 - **Samenvatting VVV-Venlo – Jong FC Utrecht (2-3, 19-12-2026)** (link Dave, 20-12-2026): `b3270`, YouTube `bvLM8VPvI7A`, kanaal ESPN NL
   (Dave), aan de wedstrijd `2026-12-19` en seizoen 2026-27. Uploaddatum en duur niet ingevuld (YouTube is vanaf hier niet bereikbaar).
   Insluitbaar: Dave bevestigt dat de video op de site afspeelt (20-12-2026).
