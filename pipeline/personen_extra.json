@@ -408,6 +408,61 @@
    ],
    "een_bron": true,
    "notitie": "Volgens Wikipedia (artikel Twan Hol) geboren op 5-12-1958 in Venlo; voornaam ook in Wikipedia 'FC VVV in het seizoen 1977/78', de seizoensgids 1976-77 noemt hem T. Hol. Eén bron (besluit Dave 20-12-2026)."
+  },
+  "carlier": {
+   "naam": "Bart Carlier",
+   "bronnen": [
+    {
+     "naam": "Gemeentearchief Venlo, fotocollectie (bijschrift beeld b0567)",
+     "url": "https://collecties.venlo.nl/detail.php?id=1077520"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voornaam uit het bijschrift van de teamfoto van VVV – Limburgia 2-10-1949 (beeld b0567, Gemeentearchief Venlo); de kranten noemen hem Carlier of B. Carlier (1948, 1951). Eén bron (amateurtijd)."
+  },
+  "sampers": {
+   "naam": "Jan Sampers",
+   "bronnen": [
+    {
+     "naam": "Gemeentearchief Venlo, fotocollectie (bijschrift beeld b0567)",
+     "url": "https://collecties.venlo.nl/detail.php?id=1077520"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voornaam uit het bijschrift van de teamfoto van VVV – Limburgia 2-10-1949 (beeld b0567, Gemeentearchief Venlo). Eén bron (amateurtijd)."
+  },
+  "joosten": {
+   "naam": "Boy Joosten",
+   "bronnen": [
+    {
+     "naam": "Gemeentearchief Venlo, fotocollectie (bijschrift beeld b0567)",
+     "url": "https://collecties.venlo.nl/detail.php?id=1077520"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voornaam uit het bijschrift van de teamfoto van VVV – Limburgia 2-10-1949 (beeld b0567) en van beeld b0569 (Gemeentearchief Venlo); de kranten (1942-1949) noemen alleen Joosten. Eén bron (amateurtijd)."
+  },
+  "idink": {
+   "naam": "Jan Idink",
+   "bronnen": [
+    {
+     "naam": "Gemeentearchief Venlo, fotocollectie (bijschrift beeld b0559)",
+     "url": "https://collecties.venlo.nl/detail.php?id=940408"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voornaam uit het bijschrift van een foto van zijn afscheid als actief voetballer, 10-6-1946 (beeld b0559, Gemeentearchief Venlo); de kranten (1936-1940) noemen alleen Idink. Eén bron (amateurtijd)."
+  },
+  "van-oyen": {
+   "naam": "P. van Oyen",
+   "bronnen": [
+    {
+     "naam": "Gemeentearchief Venlo, fotocollectie (bijschrift beeld b0546)",
+     "url": "https://collecties.venlo.nl/detail.php?id=633542"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voorletter uit het bijschrift van de teamfoto 1943-44 (beeld b0546, Gemeentearchief Venlo: 'P. van Ooyen') en de opstelling van NOAD–VVV 22-8-1943 ('P. van Oyen'); de kranten spellen ook Van Oijen/Van Ooijen. Voornaam onbekend."
   }
  }
 }

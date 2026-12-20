@@ -547,6 +547,22 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Namen en opstellingen uit fotobijschriften (20-12-2026, opdracht Dave; klaargezet door E onder *Klaar voor andere chat*, daarmee afgehandeld):
+  - **Weergavenamen** in `personen_extra.json` (ID ongewijzigd, `een_bron: true`, bron = bijschrift met beeld-id): `carlier` = Bart Carlier
+    (b0567; kranten "B. Carlier" 1948 en 1951, verder geen andere voorletter in 1943-52), `sampers` = Jan Sampers (b0567), `joosten` = Boy
+    Joosten (b0567, b0569), `idink` = Jan Idink (b0559), `van-oyen` = "P. van Oyen" (b0546 "P. van Ooyen" en NOAD–VVV 22-8-1943 "P. van Oyen").
+  - **`schreurs` niet aangevuld (twijfel):** de kranten geven twee keer de voorletter **L.** (Almania–VVV 29-9-1940, FC Eindhoven–VVV
+    8-4-1951) en voetbalarchieven.nl heeft bij Kerkrade–VVV 18-9-1949 een doelpunt van "H Schreurs". "Bèr" (b0567) kan Lambèr zijn,
+    maar dat blijkt nergens uit; ook of de Schreurs van 1937-38 dezelfde is als die van 1950-51 staat niet vast. Vraag aan Dave.
+  - **Opstellingen uit een foto bij een met name genoemd duel** (foto als extra bron met `velden: ["opstelling"]`, in `spelers_notitie`
+    "één bron"): VVV–Limburgia 2-10-1949 volledig (b0567, 11 namen; Leon Deckers = Leen Deckers, nieuwe personen `sjraar-brinkman` en
+    `jan-holthuysen`), VVV–PSV 7-3-1948 Herman Teeuwen in het doel (b0575), BVV–VVV 12-10-1952 Van Rhee, Sijbers, Sef Tilmans, Jan
+    Klaassens, Piet Gubbels (b0385; Gubbels = Piet, besluit Dave), "Ommen" in `genoemd` (mogelijk Lommen). Het duel zelf kreeg geen
+    `een_bron: true`: de uitslag heeft al meerdere bronnen en dat veld geldt voor het hele duel.
+  - **Bewust niet:** Jan Idink bij VVV–Southall 10-6-1946 (de foto toont zijn afscheid, niet dat hij speelde; duel heeft nog geen uitslag),
+    J. Tilmans 1927-28 (b0551, geen duel), teamfoto's zonder duel (b0544 1913, b0546 1943-44, b1351 1930-31).
+  - **Spelfouten:** "Albers" op b1351 is `alberts` (de NVC van 24-10-1931 schrijft ook Albers bij dezelfde ploeg, in de data Alberts);
+    "P. Annemans" (b1351) niet eenduidig (data: H. Pannemans 1926-28, Pannemans 1931-37); "Ommen" niet eenduidig; Leon/Leen Deckers zie boven.
 - Sjeng Backus (bidprentje, geb. 1916) niet gekoppeld: de krant van 7-4-1951 noemt K. Backus (Dave, 20-12-2026).
 - Opstellingen amateurtijd aangevuld (20-12-2026, vraag Dave: "in de krant van Eindhoven staan meer namen dan in de selectie").
   Oorzaak: bij het onderzoek naar Gijs Nass is per duel alleen Nass in `spelers` gezet; de aangekondigde opstellingen stonden
@@ -1357,6 +1373,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **E – koppelingen op foto's (20-12-2026):** nieuwe persoons-ID's `sjraar-brinkman` en `jan-holthuysen` (b0567, b0569 "Jan Holthuysen");
+  "Albers" op b1351 = `alberts`; b1527 "Holthuijzen scoort" (VVV–Tegelen 11-12-1938) = `holthuysen`, die in de data de 1-0 en 2-0 maakt.
+  `schreurs` heeft (nog) geen voornaam; "Bèr Schreurs" op b0567 blijft wel `schreurs`.
 - **Afgehandeld door B in opdracht van Dave (15-12-2026), buiten het eigen terrein:**
   - **C, `build_stats.py`:** `lidwoord()` geeft nu ook "het" bij een prijs op "toernooi" (tijdlijn: "VVV wint het MGS-toernooi").
     Spelers met alleen niet-officiële duels krijgen nu een blok in `stats.json` → `spelers` met `naam`, `eerste_wedstrijd`,

@@ -39665,14 +39665,24 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+     "datum": "1948-03-08",
+     "rubriek": "Wedstrijdfoto (beeld b0575): 'VVV – PSV in De Kraal, met in het doel Herman Teeuwen'",
+     "url": "https://collecties.venlo.nl/detail.php?id=1156414",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
    "status": "bevestigd",
    "d": "1948-03-07",
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Herman Teeuwen"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'De gevaarlijkste Venlose schutter Nass werd zwaar bewaakt'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'De gevaarlijkste Venlose schutter Nass werd zwaar bewaakt'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Herman Teeuwen stond in het doel volgens het bijschrift van een wedstrijdfoto (beeld b0575; één bron)."
   },
   {
    "seizoen": "1947-1948",
@@ -42062,6 +42072,15 @@
      "velden": [
       "opstelling"
      ]
+    },
+    {
+     "naam": "Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie",
+     "datum": "1949-10-02",
+     "rubriek": "Teamfoto (beeld b0567): 'Elftal van VVV bij VVV – Limburgia in De Kraal'",
+     "url": "https://collecties.venlo.nl/detail.php?id=1077520",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -42089,9 +42108,18 @@
    },
    "spelers": [
     "Gijs Nass",
-    "Carlier"
+    "Carlier",
+    "Nol Verbruggen",
+    "Schreurs",
+    "Sampers",
+    "Jan Klaassens",
+    "Leen Deckers",
+    "Willy Heger",
+    "Sjraar Brinkman",
+    "Jan Holthuysen",
+    "Joosten"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Doelman Jacobs belet linksbinnen Nass twee minuten voor tijd de 2-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier."
+   "spelers_notitie": "Gijs Nass volgens de krant: Doelman Jacobs belet linksbinnen Nass twee minuten voor tijd de 2-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier. Volledige opstelling uit het bijschrift van de teamfoto 'Elftal van VVV bij VVV – Limburgia' (beeld b0567; één bron): Nol Verbruggen, Bèr Schreurs, Jan Sampers, Gijs Nass, Jan Klaassens, Leon Deckers, Bart Carlier; zittend Willy Heger, Sjraar Brinkman, Jan Holthuysen, Boy Joosten. Leon Deckers is ingevoerd als Leen Deckers (de kranten van 1947-1951: Leen Deckers, L. Deckers). Sjraar Brinkman en Jan Holthuysen staan apart van Hay Brinkman en de Holthuysens zonder voornaam."
   },
   {
    "seizoen": "1949-1950",
@@ -47868,6 +47896,15 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Nationaal Archief, Spaarnestad (ANP)",
+     "datum": "1952-10-12",
+     "rubriek": "Wedstrijdfoto (beeld b0385): 'van Rhee, Sijbers, keeper Tilmans, Jan Klaassens, Gubbels en Ommen (allen VVV)'",
+     "url": "http://hdl.handle.net/10648/35429da5-e537-a382-e063-6df0900a6686",
+     "velden": [
+      "opstelling"
+     ]
     }
    ],
    "status": "bevestigd",
@@ -47897,9 +47934,19 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Jeu Sijbers",
+    "Sef Tilmans",
+    "Jan Klaassens",
+    "Piet Gubbels"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 1-1 (60e minuut volgens de doelpuntenlijst). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 1-1 (60e minuut volgens de doelpuntenlijst). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Van Rhee, Sijbers, keeper Tilmans, Jan Klaassens en Gubbels uit het bijschrift van een wedstrijdfoto (beeld b0385; één bron); Gubbels is Piet Gubbels (besluit Dave 20-12-2026). 'Ommen' uit hetzelfde bijschrift staat in genoemd (mogelijk Lommen; niet eenduidig).",
+   "genoemd": {
+    "VVV": [
+     "Ommen (bijschrift beeld b0385; mogelijk Lommen)"
+    ]
+   }
   },
   {
    "seizoen": "1952-1953",
