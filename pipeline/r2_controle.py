@@ -99,7 +99,8 @@ def main(argv=None):
     te_vragen = set(urls) | {u for _, _, u in opruim if u}
     print(f'{len(urls)} R2-adressen uit beelden.json/media.json, {len(opruim)} bestanden in site/foto/ op de opruimlijst')
     with cf.ThreadPoolExecutor(8) as pool:
-        antw = dict(zip(te_vragen, pool.map(vraag, sorted(te_vragen))))
+        lijst = sorted(te_vragen)
+        antw = dict(zip(lijst, pool.map(vraag, lijst)))
     fout = []
     for u, herkomst in sorted(urls.items()):
         st, ct, _ = antw[u]
