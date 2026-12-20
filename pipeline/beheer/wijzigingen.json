@@ -1878,7 +1878,10 @@
     ]
    },
    "op": "2026-12-20T11:06",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "gezag": "bron",
+   "reactie": "Automatisch verwerkt op 20-12-2026 11:06 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-20T11:06"
   },
   {
    "id": "w0021",
@@ -2125,7 +2128,10 @@
     "stand na 20 duels, ESPN en Wikipedia gelijk; VVV 5e met 32 punten"
    ],
    "op": "2026-12-20T11:06",
-   "status": "nieuw"
+   "status": "verwerkt",
+   "gezag": "bron",
+   "reactie": "Automatisch verwerkt op 20-12-2026 11:06 (beheer_data.json); staat na de bouw op de site.",
+   "verwerkt_op": "2026-12-20T11:06"
   }
  ]
 }

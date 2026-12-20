@@ -736,6 +736,124 @@
     "a": "dave",
     "ev": "bron"
    }
+  },
+  "2026-12-19|Jong FC Utrecht": {
+   "velden": {
+    "rf": "Laurens Gerrets",
+    "cd": [
+     {
+      "m": "7",
+      "v": 0,
+      "k": "y",
+      "p": "Kenji Goes"
+     },
+     {
+      "m": "8",
+      "v": 1,
+      "k": "y",
+      "id": "alex-schalk"
+     },
+     {
+      "m": "19",
+      "v": 1,
+      "k": "y",
+      "id": "ismail-oulad-m-hand"
+     },
+     {
+      "m": "40",
+      "v": 1,
+      "k": "y",
+      "id": "tristan-schenkhuizen"
+     },
+     {
+      "m": "86",
+      "v": 0,
+      "k": "y",
+      "p": "Viggo Plantinga"
+     },
+     {
+      "m": "90",
+      "v": 1,
+      "k": "y",
+      "id": "gabin-blancquart"
+     }
+    ]
+   },
+   "bronnen": [
+    {
+     "naam": "ESPN 2026-12-19",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401876077"
+    },
+    {
+     "naam": "Wikipedia – 27",
+     "url": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2026/27"
+    }
+   ],
+   "wijzigingen": [
+    "w0020"
+   ],
+   "op": "2026-12-20T11:06",
+   "gezag": {
+    "rf": "bron",
+    "cd": "bron"
+   },
+   "waarnemingen": {
+    "a": [
+     {
+      "bron": "ESPN 2026-12-19",
+      "w": 4934
+     },
+     {
+      "bron": "Wikipedia – 27",
+      "w": 4934
+     }
+    ],
+    "ev": [
+     {
+      "bron": "ESPN 2026-12-19",
+      "w": [
+       2,
+       46,
+       49,
+       60,
+       70
+      ]
+     },
+     {
+      "bron": "Wikipedia – 27",
+      "w": [
+       2,
+       46,
+       49,
+       60,
+       70
+      ]
+     }
+    ],
+    "cd": [
+     {
+      "bron": "ESPN 2026-12-19",
+      "w": [
+       "0|geel|7|goes",
+       "0|geel|86|plantinga",
+       "1|geel|19|ismail-oulad-m-hand",
+       "1|geel|40|tristan-schenkhuizen",
+       "1|geel|8|alex-schalk",
+       "1|geel|90|gabin-blancquart"
+      ]
+     },
+     {
+      "bron": "Wikipedia – 27",
+      "w": [
+       "0|geel|7|goes",
+       "0|geel|86|plantinga",
+       "1|geel|40|tristan-schenkhuizen",
+       "1|geel|8|alex-schalk",
+       "1|geel|90|gabin-blancquart"
+      ]
+     }
+    ]
+   }
   }
  },
  "nieuwe_wedstrijden": {
@@ -1343,5 +1461,249 @@
  },
  "nieuwe_personen": {},
  "selecties": {},
- "amateur": {}
+ "amateur": {},
+ "standen": {
+  "2026-2027": {
+   "velden": {
+    "rows": [
+     [
+      "1",
+      "Heracles Almelo",
+      20,
+      16,
+      3,
+      1,
+      66,
+      21,
+      51
+     ],
+     [
+      "2",
+      "NAC Breda",
+      20,
+      12,
+      4,
+      4,
+      43,
+      27,
+      40
+     ],
+     [
+      "3",
+      "Almere City FC",
+      20,
+      11,
+      1,
+      8,
+      44,
+      27,
+      34
+     ],
+     [
+      "4",
+      "RKC Waalwijk",
+      20,
+      8,
+      8,
+      4,
+      44,
+      25,
+      32
+     ],
+     [
+      "5",
+      "VVV-Venlo",
+      20,
+      10,
+      2,
+      8,
+      45,
+      39,
+      32
+     ],
+     [
+      "6",
+      "Roda JC Kerkrade",
+      20,
+      9,
+      4,
+      7,
+      25,
+      24,
+      31
+     ],
+     [
+      "7",
+      "FC Volendam",
+      20,
+      9,
+      2,
+      9,
+      41,
+      34,
+      29
+     ],
+     [
+      "8",
+      "TOP Oss",
+      20,
+      9,
+      2,
+      9,
+      33,
+      26,
+      29
+     ],
+     [
+      "9",
+      "FC Emmen",
+      20,
+      9,
+      2,
+      9,
+      35,
+      43,
+      29
+     ],
+     [
+      "10",
+      "Jong Ajax",
+      20,
+      7,
+      6,
+      7,
+      38,
+      44,
+      27
+     ],
+     [
+      "11",
+      "De Graafschap",
+      20,
+      8,
+      3,
+      9,
+      27,
+      36,
+      27
+     ],
+     [
+      "12",
+      "MVV Maastricht",
+      20,
+      8,
+      2,
+      10,
+      26,
+      47,
+      26
+     ],
+     [
+      "13",
+      "Vitesse",
+      20,
+      7,
+      3,
+      10,
+      26,
+      29,
+      24
+     ],
+     [
+      "14",
+      "Helmond Sport",
+      20,
+      7,
+      3,
+      10,
+      38,
+      45,
+      24
+     ],
+     [
+      "15",
+      "FC Den Bosch",
+      20,
+      6,
+      6,
+      8,
+      31,
+      39,
+      24
+     ],
+     [
+      "16",
+      "Jong AZ",
+      20,
+      7,
+      2,
+      11,
+      38,
+      41,
+      23
+     ],
+     [
+      "17",
+      "Jong PSV",
+      20,
+      6,
+      5,
+      9,
+      29,
+      36,
+      23
+     ],
+     [
+      "18",
+      "FC Eindhoven",
+      20,
+      7,
+      2,
+      11,
+      26,
+      41,
+      23
+     ],
+     [
+      "19",
+      "Jong FC Utrecht",
+      20,
+      6,
+      2,
+      12,
+      34,
+      45,
+      20
+     ],
+     [
+      "20",
+      "FC Dordrecht",
+      20,
+      5,
+      4,
+      11,
+      26,
+      46,
+      19
+     ]
+    ],
+    "bijgewerkt": "2026-12-19"
+   },
+   "bronnen": [
+    {
+     "naam": "ESPN",
+     "url": "https://www.espn.com/soccer/standings/_/league/NED.2"
+    },
+    {
+     "naam": "Wikipedia",
+     "url": "https://nl.wikipedia.org/wiki/Eerste_divisie_2026/27"
+    }
+   ],
+   "gezag": "bron",
+   "wijzigingen": [
+    "w0021"
+   ],
+   "op": "2026-12-20T11:06"
+  }
+ }
 }
