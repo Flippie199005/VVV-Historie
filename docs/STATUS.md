@@ -1521,6 +1521,12 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   (weergave door D): NBVB 1906-07, LVB 1909-10, NVB 1911-12 t/m 1928-29, KNVB 1929-30 t/m 1953-54; seizoenen zonder stand krijgen geen bond.
   Daarbij `seizoenen[s].niveau` voor amateurseizoenen met een stand: de klasse zonder bondsnaam (`niveau_amateur`; 1906-07 "2e klasse" ("afdeling" weg, besluit Dave 19-12),
   1909-10 "1e klasse", andere namen ongewijzigd); `tables[s].competitie` houdt de volledige naam (kop van de stand op de seizoenspagina).
+- **Stand lopend seizoen automatisch (20-12-2026, melding Dave):** oorzaak: de automatische invoer werkte alleen het duel bij, de stand
+  kwam alleen met de hand (`standings_vb.txt`), dus na VVV – Jong FC Utrecht bleef hij op 19 duels. Nu `pipeline/stand_ophalen.py`
+  (na elke invoer-job en 's ochtends in job `stand`): ESPN-standings + Wikipedia-tabel, alleen bij volledige gelijkheid (twee-bronnenregel)
+  wachtrij-item `stand` → `beheer_data.json` `standen` → `beheer_laag.standen()` over `tables[s]` zolang `standings_vb.txt` niet verder is
+  (`src` "ESPN, Wikipedia", nieuw veld `bijgewerkt`). Droge run op de branch (50610579900): ESPN en Wikipedia gelijk na 20 duels, VVV 5e
+  met 32 punten. Live na samenvoegen met `main` (eerste ochtendrun of een handmatige run zonder datum). Test: `pipeline/test_stand.py`.
 - **Eerste kampioenschap (19-12-2026, besluit Dave):** alleen 1906-07 is het eerste kampioenschap; de regel 1905-06 is weg (A, 7134b02,
   herbouwd). Geen wijziging in `build_stats.py` nodig.
 - **Opruiming (14-12-2026):** losse analyse- en oude testscripts uit `pipeline/` weg, `base_v1.xlsx` niet meer in git.
@@ -1565,6 +1571,11 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **E – logo's** (`stats.json` → `dekking.logo`): VVV-logo's per periode (nu één zonder periode); 76 van de 127 profclubs zonder logo
   (was 87; SC Veendam en Haarlem hebben er nu een), met de meeste duels eerst: FC Wageningen (30), SVV (27), SC Amersfoort (26),
   FC Vlaardingen (24), AGOVV Apeldoorn (21); oude logo's van bestaande clubs als `periodes` (nu alleen Ajax 1991-2025).
+- **F – wachtrij-item `stand`** (20-12-2026): `stand_ophalen.py` zet items met `type: "stand"`, `doel` = seizoen, `velden.rows` (20 regels
+  `[plaats, club, gespeeld, W, G, V, voor, tegen, punten]`) en `bijgewerkt`. Graag in het tabblad Wachtrij netjes tonen (label + samenvatting
+  volstaat) en in `beheer/LEESMIJ.md` opnemen; het beheerscherm hoeft zelf geen stand in te voeren.
+- **A – stand lopend seizoen:** `standings_vb.txt` per speelronde bijwerken is niet meer nodig (de automatische stand wint zolang hij verder is);
+  een blok dat verder is, wint wel. Aan het eind van het seizoen de eindstand zoals gewoonlijk in `standings_vb.txt`.
 - **Alle chats:** draai bij een volledige bouw eerst `build.py` en dan `build_data.py` (zoals UPDATE.md); commit `pipeline/wedstrijd_ids.json`
   mee als je lokaal bouwt. Voer gespeelde duels niet met de hand in (automatisch), tenzij `week.json` → `achterstand` ze na een paar dagen
   nog noemt. Daves invoer wint van alle bronnen; wijkt een bron af, meld het in `pipeline/beheer/overschreven.json`.
