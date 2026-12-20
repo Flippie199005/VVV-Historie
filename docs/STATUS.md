@@ -1540,6 +1540,11 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   wachtrij-item `stand` → `beheer_data.json` `standen` → `beheer_laag.standen()` over `tables[s]` zolang `standings_vb.txt` niet verder is
   (`src` "ESPN, Wikipedia", nieuw veld `bijgewerkt`). Droge run op de branch (50610579900): ESPN en Wikipedia gelijk na 20 duels, VVV 5e
   met 32 punten. Live na samenvoegen met `main` (eerste ochtendrun of een handmatige run zonder datum). Test: `pipeline/test_stand.py`.
+- **Controleronde voetbalarchieven.nl (20-12-2026, akkoord Dave):** `pipeline/controle_va.py`, job `controle` in `wedstrijd-invoeren.yml`
+  (maandag 05:41 NL, of met de hand `controle = 1`). Toeschouwers → waarneming, rode kaarten → deelwaarneming, uitslag/scheidsrechter
+  (achternaam)/doelpuntenmakers → melding; alleen een item als het iets toevoegt, geen dubbele. `beheer_laag` gebruikt nu de waarnemingen van
+  alle records van een duel samen (data.json bleef gelijk). Droge run op de branch (50630436768): 3 van 20 duels ingevuld bij voetbalarchieven.nl,
+  1 item (VVV – Heracles 7-8-2026: toeschouwers 6.309 tegen 6.500 op de site). AFSPRAKEN, UPDATE.md, DATAMODEL bijgewerkt; test `test_controle_va.py`.
 - **Onderzoek extra bronnen (20-12-2026, toestemming Dave):** zie `docs/BRONNEN-ONDERZOEK.md`. voetbalarchieven.nl is bereikbaar maar loopt
   maanden achter (2026-27: alleen ronde 1-3) en heeft geen minuten, opstellingen of gele kaarten: voorstel = wekelijkse controleronde die
   onbesliste waarden beslist (wacht op akkoord Dave). Competitiesite (keukenkampioendivisie.nl) geeft 429 op alles en voetbal.com 403: niet
@@ -1598,6 +1603,11 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **E – logo's** (`stats.json` → `dekking.logo`): VVV-logo's per periode (nu één zonder periode); 76 van de 127 profclubs zonder logo
   (was 87; SC Veendam en Haarlem hebben er nu een), met de meeste duels eerst: FC Wageningen (30), SVV (27), SC Amersfoort (26),
   FC Vlaardingen (24), AGOVV Apeldoorn (21); oude logo's van bestaande clubs als `periodes` (nu alleen Ajax 1991-2025).
+- **F – items van de controleronde** (20-12-2026): type `wedstrijd` met `velden: {}`, `door: "automatisch (controle voetbalarchieven.nl)"`,
+  alleen `waarnemingen` en meldingen in `samenvatting`, een extra veld `controle` (vingerafdruk) en een bron met `velden` (wat hij bevestigt).
+  Graag zo tonen dat de meldingen in de `samenvatting` opvallen (Dave beslist), en in `beheer/LEESMIJ.md` opnemen.
+- **A – toeschouwers VVV – Heracles Almelo 7-8-2026:** site 6.500, voetbalarchieven.nl 6.309 (melding van de controleronde). Graag nazoeken
+  met een derde bron.
 - **F – wachtrij-item `stand`** (20-12-2026): `stand_ophalen.py` zet items met `type: "stand"`, `doel` = seizoen, `velden.rows` (20 regels
   `[plaats, club, gespeeld, W, G, V, voor, tegen, punten]`) en `bijgewerkt`. Graag in het tabblad Wachtrij netjes tonen (label + samenvatting
   volstaat) en in `beheer/LEESMIJ.md` opnemen; het beheerscherm hoeft zelf geen stand in te voeren.
