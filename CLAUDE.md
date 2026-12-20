@@ -1,8 +1,8 @@
 # Regels voor Claude
 
-Claude is verantwoordelijk voor de **inhoud**: onderzoek, brondata, telregels,
-berekeningen en het fotobeheer. Het ontwerp (`site/index.html`, `site/assets/`) is van
-ChatGPT/Codex; dat pas je niet aan, behalve als Dave daar uitdrukkelijk om vraagt.
+Claude maakt de hele site: onderzoek, brondata, telregels, berekeningen, het fotobeheer en de
+weergave. Er is één site (besluit Dave 20-12-2026); de weergave (`site/index.html`, `site/assets/`,
+`site/verhalen/`) is van rol D. `site/claude/` is alleen nog een doorverwijzing voor oude links.
 
 Alle vaste afspraken (telregels, bronnen, taak- en chatverdeling A–F) staan in
 [`docs/AFSPRAKEN.md`](docs/AFSPRAKEN.md); de voortgang per chat in [`docs/STATUS.md`](docs/STATUS.md).
@@ -45,7 +45,7 @@ beschreven en wachten alleen nog op toestemming voor publicatie; die komen niet 
 - Verandert `data.json`? Werk altijd eerst `docs/DATAMODEL.md` bij. Een nieuw veld erbij is
   toegestaan zonder meer; verdwijnt of verandert de betekenis van een veld, verhoog dan `fmt`
   en meld het in de commit.
-- Verzoeken van de ontwerpkant staan in `docs/VERZOEKEN.md`; handel ze af in de pipeline.
+- Verzoeken van de site (rol D) voor nieuwe of andere waarden staan in `docs/VERZOEKEN.md`; handel ze af in de pipeline.
 - Geen links naar historie.vvv-venlo.nl in data of media.
 
 ## Afgeleide waarden

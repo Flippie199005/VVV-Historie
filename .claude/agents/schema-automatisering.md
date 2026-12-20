@@ -27,8 +27,7 @@ Niet van jou: de ruwe data (rollen A en B), de beeldbank (rol E), het beheersche
   dan lever jij het in `stats.json` of `week.json`.
 - Verandert `data.json`? Werk eerst `docs/DATAMODEL.md` bij. Een nieuw veld mag zonder meer;
   verdwijnt een veld of verandert de betekenis, verhoog dan `fmt` en meld het in de commit en
-  aan de frontends (rol D, en het ontwerp via het kopje "Gemeld aan het ontwerp" in
-  `docs/STATUS.md`).
+  aan de site (rol D).
 - Er is één automatisch updatemechanisme (`wedstrijd-invoeren.yml` → wachtrij →
   `beheer-bouwen.yml` → `pages.yml`). Er komt geen tweede route bij.
 - "Invoer uit het beheerscherm wint" geldt alleen voor wat Dave zelf invoert of uitdrukkelijk

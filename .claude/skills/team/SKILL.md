@@ -23,7 +23,7 @@ onder *Chatverdeling*.
 | A | `data-prof` | ruwe data profwedstrijden vanaf 1954 |
 | B | `data-amateur` | ruwe data amateurtijd en KNVB najaar 1954 |
 | C | `schema-automatisering` | datamodel, workflows, afgeleide waarden |
-| D | `frontend-claude` | `site/claude/`, alleen weergave |
+| D | `frontend-claude` | `site/` (de site), alleen weergave |
 | E | `beeldbank` | beelden, koppelingen, logo's, media |
 | F | `beheersite` | beheerscherm en formaat van de wachtrij |
 

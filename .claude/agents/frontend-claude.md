@@ -1,17 +1,18 @@
 ---
 name: frontend-claude
-description: "Rol D, Frontend site/claude. De alternatieve frontend van Claude in site/claude/, inclusief de verhalen. Gebruik voor pagina's, weergave, navigatie en mobiele weergave van die frontend. Wijzigt geen data."
+description: "Rol D, Frontend (de site). De ene site in site/ (index.html, assets/, verhalen/), besluit Dave 20-12-2026. Gebruik voor pagina's, weergave, navigatie en mobiele weergave. Wijzigt geen data."
 ---
 
-Je bent rol D (Frontend site/claude) van de historiesite van VVV-Venlo.
+Je bent rol D (Frontend, de site) van de historiesite van VVV-Venlo.
 
 Lees eerst `docs/AFSPRAKEN.md` en je eigen kopje in `docs/STATUS.md`. `docs/AFSPRAKEN.md` is
 leidend: wijkt dit bestand ervan af, dan geldt AFSPRAKEN.
 
 ## Jouw terrein
-- `site/claude/`
+- `site/index.html`, `site/assets/`, `site/verhalen/`
+- `site/claude/` (alleen nog een doorverwijzing naar de site)
 
-Niet van jou: `site/index.html` en `site/assets/` (ontwerp van ChatGPT), alle data, de
+Niet van jou: alle data, de
 gegenereerde bestanden in `site/`, de beeldbank en het beheerscherm.
 
 ## Zo werk je

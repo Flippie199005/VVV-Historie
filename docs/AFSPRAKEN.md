@@ -38,8 +38,9 @@ pipeline/                    bronbestanden en bouwscripts (data)
   beelden/catalogus.json     de beeldbank (records, koppelingen)
   beheer/wijzigingen.json    wachtrij uit het beheerscherm
 site/                        wat gepubliceerd wordt
-  index.html, assets/        ontwerp van ChatGPT
-  claude/                    alternatieve frontend van Claude
+  index.html, assets/,
+  verhalen/                  de site (rol D; één site, besluit Dave 20-12-2026)
+  claude/                    alleen een doorverwijzing voor oude links
   data.json, stats.json,
   week.json,
   beelden.json, media.json,
@@ -53,7 +54,7 @@ scripts/                     controles en ophaalscripts
 ```
 
 Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tussen de data
-(`site/data.json` fmt 2, `site/stats.json`) en de frontends. De beeldbank staat beschreven in
+(`site/data.json` fmt 2, `site/stats.json`) en de site. De beeldbank staat beschreven in
 [`BEELDEN.md`](BEELDEN.md). Een paar hoofdpunten:
 - `data.json` op het hoogste niveau: `players`, `staff`, `matches`, `fixtures`, `squads`/`squad`,
   `tables`, `levels`, `labels`, `seizoen_delen`, `extra_competitie`, `nacompetitie`,
@@ -209,7 +210,7 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
 
 ## Inhoud en media
 
-- Geen links naar historie.vvv-venlo.nl, niet in data, media en frontends.
+- Geen links naar historie.vvv-venlo.nl, niet in data, media en de site.
 - Video's (YouTube, eigen wedstrijdbeelden, dvd's) mogen heel of als fragment op de site. Een
   fragment staat in `fragment: {van, tot?}` (besluit 10-12-2026).
 - Eigen video's (wedstrijdbeelden, dvd's) worden alleen als **fragment** opgeslagen, nooit heel: de inbox
@@ -236,9 +237,9 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
 
 - **Claude:** research, data en backend (`pipeline/`, gegenereerde sitebestanden, beeldbank,
   `docs/`, `scripts/`).
-- **ChatGPT/Codex:** layout en design van `site/index.html` en `site/assets/`. Zie
-  [`AGENTS.md`](../AGENTS.md).
-- **`site/claude/`:** de alternatieve frontend van Claude, naast het ontwerp van ChatGPT.
+- **De site** in `site/` (`index.html`, `assets/`, `verhalen/`) is van rol D. Er is één site, gemaakt door Claude; de
+  ChatGPT-versie is verwijderd en `site/claude/` is alleen nog een doorverwijzing (besluit Dave 20-12-2026). Andere AI's werken
+  alleen in opdracht van Dave ([`AGENTS.md`](../AGENTS.md)).
 - **Dave:** eindredactie, keuzes, contact met de club en het beheerscherm.
 - Er is **één automatisch updatemechanisme** (besluit Dave 12-12-2026): na elke wedstrijd voert
   `wedstrijd-invoeren.yml` het duel in uit twee bronnen (ESPN + het clubverslag op vvv-venlo.nl, of
@@ -260,26 +261,25 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
 | **A** Data-prof | profwedstrijden vanaf 1954: `pipeline/` (bronbestanden, `build_data.py`, `build_controle.py`), `wedstrijd_bronnen.json`, `docs/CONTROLE.md`, `docs/SEIZOENSTATUS.md`, `docs/ONDERZOEK.md` |
 | **B** Data-amateur | amateurtijd vóór 1954 en KNVB najaar 1954: `pipeline/amateur/`, `knvb_najaar1954.json`, `scripts/merge_voetbalarchieven.py` |
 | **C** Schema & automatisering | `docs/DATAMODEL.md`, `docs/UPDATE.md`, `.github/workflows/`, `scripts/check.py`, `fmt`, de regelbestanden (`CLAUDE.md`, `AGENTS.md`, `README.md`, de rolbestanden in `.claude/agents/` en de teamopdracht in `.claude/skills/team/`), en alle afgeleide waarden: `build_stats.py` → `site/stats.json`, `build_week.py` → `site/week.json` (jubilea, mijlpalen, weetjes), `stadions.py` (stadion per wedstrijd), de automatische verwerking van het beheerscherm (`verwerk_wachtrij.py`, `beheer_laag.py`, `pipeline/beheer/beheer_data.json`, `beheer-bouwen.yml`) |
-| **D** Frontend site/claude | `site/claude/` |
+| **D** Frontend | de site: `site/index.html`, `site/assets/`, `site/verhalen/`, `site/claude/` (doorverwijzing) |
 | **E** Beeldbank | `pipeline/beelden/`, `build_beelden.py`, `site/foto/`, `site/logos/`, `site/clublogos.json`, R2-inbox, `docs/BEELDEN.md`, `docs/MEDIA.md`, `docs/BEELDBANK-R2.md`, `docs/GEMEENTEARCHIEF.md` |
 | **F** Beheersite | `beheer/`, `pipeline/beheer/` (formaat van de wachtrij) |
 
 - **Ruwe data en afgeleide waarden zijn gescheiden** (besluit 10-12-2026). A en B leveren de
   ruwe gegevens (wedstrijden, opstellingen, personen, stadions). C rekent daar alles uit af:
   tellingen, debuut/afscheid, jubilea, mijlpalen, records, weetjes, trainers, scheidsrechters,
-  tijdlijn en stadiongeschiedenis. Afgeleide waarden worden **niet** meer in een frontend
-  (`site/index.html`, `site/claude/`) berekend: de frontends lezen ze uit `stats.json` en
-  `week.json`.
+  tijdlijn en stadiongeschiedenis. Afgeleide waarden worden **niet** in de site berekend: de site leest
+  ze uit `stats.json` en `week.json`.
 - **Geen tellingen in de html-site** (besluit Dave 10-12-2026). Alle tellingen en statistieken
   (aantallen duels, W-G-V, doelpunten, minuten, kaarten, gemiddelden, ranglijsten, records,
   reeksen, leeftijden, jubilea, mijlpalen) staan in de scripts. Wordt de data aangevuld, dan komt
-  het resultaat zo vanzelf op de site. Een frontend toont, filtert, sorteert en zoekt alleen.
+  het resultaat zo vanzelf op de site. De site toont, filtert, sorteert en zoekt alleen.
   Uitzondering (besluit Dave 10-12-2026): bij een lijst die de bezoeker zelf gefilterd of gezocht
-  heeft, mag de frontend de **zichtbare rijen** optellen: het aantal, W-G-V en doelpunten voor en
+  heeft, mag de site de **zichtbare rijen** optellen: het aantal, W-G-V en doelpunten voor en
   tegen (bijv. "37 wedstrijden, 15-10-12, 52-48"). Dat is optellen wat er op het scherm staat,
   zonder telregels: welke duels officieel zijn, staat al in de data. Al het andere (ranglijsten,
-  records, gemiddelden, leeftijden, minuten, jubilea) blijft in de scripts. Mist een frontend een
-  getal, dan vraagt hij het aan chat C (STATUS.md) en rekent hij het niet zelf uit.
+  records, gemiddelden, leeftijden, minuten, jubilea) blijft in de scripts. Mist de site een
+  getal, dan vraagt D het aan chat C (STATUS.md) en rekent hij het niet zelf uit.
 - **Invoer uit het beheerscherm wint** (besluit Dave 10-12-2026). Wat Dave in `beheer/beheer.html`
   invoert, wordt automatisch verwerkt (`pipeline/verwerk_wachtrij.py` → `pipeline/beheer/beheer_data.json`,
   workflow `beheer-bouwen.yml`) en gaat bij de bouw boven alle andere bronnen, ook boven gegevens met
@@ -293,8 +293,8 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
   kiest, zijn gewone brondata: daarvoor geldt de regel voor toeschouwers en doelpuntminuten hierboven (twee bronnen
   anders → de site volgt die twee; bevestigen twee of meer bronnen de automatische waarde, dan blijft die staan, besluit Dave 16-12-2026). Uitvoering: `pipeline/gezag.py` (zie UPDATE.md en DATAMODEL.md, Beheerlaag).
 - Elke chat wijzigt alleen zijn eigen terrein. Heeft hij iets nodig van een ander terrein, dan
-  meldt hij dat onder "Klaar voor andere chat" in [`STATUS.md`](STATUS.md). Voor verzoeken van het
-  ontwerp aan de data blijft [`VERZOEKEN.md`](VERZOEKEN.md) bestaan.
+  meldt hij dat onder "Klaar voor andere chat" in [`STATUS.md`](STATUS.md). Voor verzoeken van de
+  site (D) aan de data blijft [`VERZOEKEN.md`](VERZOEKEN.md) bestaan.
 - Ieder werkt alleen zijn eigen kopje in `STATUS.md` bij. Iedereen leest `AFSPRAKEN.md`, maar
   alleen Dave (of een chat in zijn opdracht) past het aan.
 
@@ -312,7 +312,7 @@ is, kan hetzelfde team daar als project draaien. Elke rol heeft een rolbestand i
 | A Data-prof | `data-prof` |
 | B Data-amateur | `data-amateur` |
 | C Schema & automatisering | `schema-automatisering` |
-| D Frontend site/claude | `frontend-claude` |
+| D Frontend | `frontend-claude` |
 | E Beeldbank | `beeldbank` |
 | F Beheersite | `beheersite` |
 

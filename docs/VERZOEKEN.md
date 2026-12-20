@@ -1,7 +1,8 @@
-# Verzoeken van ontwerp aan data
+# Verzoeken van de site (rol D) aan de data
 
-Heeft het ontwerp een gegeven, telling of foto nodig die nog niet in `data.json` of
-`media.json` staat? Zet hem hier. Claude handelt hem af in de pipeline en zet de status op ✅.
+Heeft de site een gegeven, telling of foto nodig die nog niet in `data.json`, `stats.json`, `week.json` of
+`beelden.json` staat? Zet hem hier. (Sinds 20-12-2026 is er één site, besluit Dave; "site/index.html nog open" in
+oudere regels sloeg op de verwijderde ChatGPT-versie en vervalt.) Claude handelt hem af in de pipeline en zet de status op ✅.
 
 | # | Gevraagd door | Wat is nodig | Waarvoor (pagina/onderdeel) | Status |
 |---|---|---|---|---|

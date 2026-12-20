@@ -9,12 +9,11 @@ Gemaakt in opdracht van VVV-Venlo.
 | Wie | Verantwoordelijk voor | Mappen / bestanden |
 |---|---|---|
 | **Claude** | onderzoek, brondata, telregels, berekeningen, beeldendatabank, beheerscherm | `pipeline/`, `scripts/`, `beheer/`, `site/data.json`, `site/version.json`, `site/stats.json`, `site/week.json`, `site/beelden.json`, `site/media.json`, `site/clublogos.json`, `site/foto/`, `site/logos/`, `docs/` |
-| **ChatGPT / Codex** | indeling, ontwerp, navigatie, weergave | `site/index.html` en nieuwe bestanden onder `site/assets/` |
-| **Claude (chat D)** | alternatieve frontend | `site/claude/` |
+| **Claude (chat D)** | de site: indeling, ontwerp, navigatie, weergave (één site, besluit Dave 20-12-2026) | `site/index.html`, `site/assets/`, `site/verhalen/` |
 | **Dave** | eindredactie, keuzes, contact met de club | alles |
 
-De precieze regels staan in [`AGENTS.md`](AGENTS.md) (voor ChatGPT/Codex) en
-[`CLAUDE.md`](CLAUDE.md) (voor Claude). Het datamodel staat in
+De precieze regels staan in [`CLAUDE.md`](CLAUDE.md) (voor Claude) en [`AGENTS.md`](AGENTS.md) (voor andere AI's,
+alleen in opdracht van Dave). Het datamodel staat in
 [`docs/DATAMODEL.md`](docs/DATAMODEL.md).
 Alle vaste afspraken (telregels, bronnen, taak- en chatverdeling) staan in
 [`docs/AFSPRAKEN.md`](docs/AFSPRAKEN.md), de voortgang per chat in [`docs/STATUS.md`](docs/STATUS.md).
@@ -25,8 +24,9 @@ Alle vaste afspraken (telregels, bronnen, taak- en chatverdeling) staan in
 pipeline/        bronbestanden + scripts die site/data.json en site/beelden.json bouwen (Claude)
   beelden/catalogus.json   de beeldendatabank
 site/            de website zoals hij gepubliceerd wordt (GitHub Pages)
-  index.html     de pagina (ChatGPT)
-  assets/        css/js/afbeeldingen van het ontwerp (ChatGPT)
+  index.html     de site (Claude, chat D)
+  assets/        css/js/afbeeldingen van de site (chat D)
+  verhalen/      verhalen en luisterverhalen (chat D)
   data.json      alle data, gegenereerd door de pipeline (Claude, nooit met de hand)
   version.json   versie van data.json (Claude)
   stats.json     kant-en-klare statistieken: debuut/afscheid, trainers, scheidsrechters, tijdlijn, jubilea, mijlpalen, records (Claude, gegenereerd)
@@ -34,8 +34,8 @@ site/            de website zoals hij gepubliceerd wordt (GitHub Pages)
   beelden.json   beeldendatabank: alle beelden met koppelingen (Claude, gegenereerd)
   media.json     hoofdbeeld per onderwerp, oud formaat (Claude, gegenereerd)
   clublogos.json logo per club, ook per periode (Claude, gegenereerd)
-  claude/        alternatieve frontend van Claude (chat D), naast het ontwerp van ChatGPT
-  foto/          spelers- en selectiefoto's, webformaat (Claude)
+  claude/        alleen een doorverwijzing voor oude links naar site/claude/
+  foto/          leeg: alle beelden staan op R2 (docs/BEELDBANK-R2.md)
   logos/         clublogo's (Claude)
 beheer/          het beheerscherm (beheer.html): wijzigingen, beelden en amateurduels invoeren via de wachtrij
 docs/            afspraken, status per chat, datamodel, updateprocedure, beeldendatabank, beeldbank op R2
