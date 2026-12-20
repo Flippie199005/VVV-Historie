@@ -8,6 +8,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Geboorte en overlijden Chris Wekking (aangeleverd door Dave 20-12-2026; één bron):** geboren 26-5-1914, overleden 31-5-2004
+  (bron "Gemeentearchief Venlo, bidprentje (via openarchieven.nl)"). Geen plaatsen: het record noemt ze niet. Sleutel `01-01-1900` en
+  ID `chris-wekking` ongewijzigd. Koppeling aan het bestuurslid: besluit Dave (20-12-2026).
 - **Geboorte en overlijden Wiel Bruens (aangeleverd door Dave 20-12-2026; één bron):** geboren 27-1-1913, overleden 4-11-1971
   (bron "Grafgegevens begraafplaats Venlo (Wiel Bruens)"). Geen plaatsen ingevuld: een graf in Venlo zegt niets zeker over geboorte- of
   overlijdensplaats. Sleutel `01-01-1900` en ID `wiel-bruens` ongewijzigd. Koppeling aan het bestuurslid: besluit Dave (20-12-2026).
