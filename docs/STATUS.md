@@ -1641,9 +1641,6 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   volstaat) en in `beheer/LEESMIJ.md` opnemen; het beheerscherm hoeft zelf geen stand in te voeren.
 - **A – stand lopend seizoen:** `standings_vb.txt` per speelronde bijwerken is niet meer nodig (de automatische stand wint zolang hij verder is);
   een blok dat verder is, wint wel. Aan het eind van het seizoen de eindstand zoals gewoonlijk in `standings_vb.txt`.
-- **F – `beheer/LEESMIJ.md` r.161** noemt nog "De nieuwe site (`site/claude/`)"; sinds 20-12-2026 is dat `site/` (één site, besluit Dave).
-- **D – `een_bron_velden`:** het punt "Wacht op Dave" in je kopje is beslist (20-12-2026): het veld blijft in `data.json` en de site hoeft
-  het niet te tonen; kan van je lijst.
 - **Alle chats:** draai bij een volledige bouw eerst `build.py` en dan `build_data.py` (zoals UPDATE.md); commit `pipeline/wedstrijd_ids.json`
   mee als je lokaal bouwt. Voer gespeelde duels niet met de hand in (automatisch), tenzij `week.json` → `achterstand` ze na een paar dagen
   nog noemt. Daves invoer wint van alle bronnen; wijkt een bron af, meld het in `pipeline/beheer/overschreven.json`.
@@ -2149,15 +2146,3 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 
 **Klaar voor andere chat**
 - Niets.
-
-## Gemeld aan het ontwerp (ChatGPT, buiten de chats A–F)
-- `site/index.html` bevat nog 4 links naar historie.vvv-venlo.nl (melding van `scripts/check.py`), onder andere:
-  - de bronregel in de voettekst (regel ~205);
-  - het spelersprofiel (regel ~730);
-  - Clubmensen (regel ~780).
-- **Toernooiduels als "oefen" (B, 14-12-2026):** `site/index.html` zet bij elk duel met `fr` het label "oefen" en leest
-  `soort`/`toernooi` niet. Daardoor staan de toernooiduels (LVB-wisselschild 1936 en 1937-38, VOS-bokaal 1938, Venlo-beker
-  1936, Zilveren Bal 1954) als oefenduel op de site, terwijl `data.json` ze als toernooi geeft (`soort: "toernooi"`, naam in
-  `toernooi`, type `V`). Wens van Dave: tonen als toernooiduel, zoals `site/claude/` al doet.
-- Verzoeken 2 t/m 16 in `docs/VERZOEKEN.md` staan open. Besluit 10-12-2026: ook `site/index.html` mag
-  niets meer zelf tellen; alle getallen komen uit `stats.json` en `week.json` (verzoeken 11 en 16).
