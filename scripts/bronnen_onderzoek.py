@@ -154,7 +154,24 @@ def va_vulling():
     print('pagina laatst gewijzigd:', m.group(2) if m else '?')
 
 
+def extra():
+    """voetbal.com (al bron in de repo) en een tweede poging bij keukenkampioendivisie.nl na een minuut."""
+    kop('voetbal.com')
+    robots('www.voetbal.com')
+    h, links, _ = toon('https://www.voetbal.com/match-report/co50/nederland-eerste-divisie/ma12136438/almere-city-fc_vvv-venlo/',
+                       zoek=('VVV', 'Scheids', 'Toeschouw', 'Gele', 'Rode', "'", 'Wissel', 'Opstelling'), regels=70, rond=0)
+    ml = sorted({l for l in links if '/match-report/' in l})
+    print('   match-report-links:', len(ml), ml[:5])
+    time.sleep(3)
+    toon('https://www.voetbal.com/teams/vvv-venlo/2027/3/', zoek=('Utrecht', '19.12', '19/12'), regels=20, rond=1)
+    kop('keukenkampioendivisie.nl (na 60 s opnieuw)')
+    time.sleep(60)
+    for u in ('https://keukenkampioendivisie.nl/robots.txt', 'https://keukenkampioendivisie.nl/klassement'):
+        st, h, dt, ct = haal(u); print(u, st, f'{dt:.1f}s', len(h))
+
+
 if __name__ == '__main__':
+    if '--extra' in sys.argv: extra(); sys.exit()
     if '--vulling' in sys.argv: va_vulling(); sys.exit()
     if '--va' in sys.argv: va_html(); sys.exit()
     voetbalarchieven()

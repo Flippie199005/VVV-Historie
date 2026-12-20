@@ -25,4 +25,4 @@ jobs:
         with:
           python-version: "3.12"
       - name: Bronnen bekijken
-        run: python3 scripts/bronnen_onderzoek.py --vulling
+        run: python3 scripts/bronnen_onderzoek.py --extra
