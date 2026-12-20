@@ -8,6 +8,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Overlijden Wil Dusch (aangeleverd door Dave 20-12-2026; één bron):** overlijdensdatum 29-6-2015 uit een overlijdensbericht
+  (bron "Overlijdensbericht Wil Dusch (2015)"). Belfeld staat niet als overlijdensplaats maar in de notitie ("woonde in Belfeld"):
+  het is de plaats in de kop van het bericht. Geen geboortedatum; notitie: 90 jaar, dus geboren 1924 of 1925. Het bericht noemt
+  VVV niet; de koppeling aan de oud-voorzitter (1966-1973) is een besluit van Dave (20-12-2026).
 - **Bestuur 1998-99 uit het clubarchief (aangeleverd door Dave 20-12-2026; één bron):** het kopje *Bestuur & management* van seizoen
   1998-1999 in het clubarchief. Bron als naam zonder link: "Clubarchief VVV-Venlo, seizoen 1998-1999 (bestuur & management)".
   - Nico van Knippenberg: rollen `waarnemend voorzitter|Z|1998-1999` (notitie: tot 25-3-1999) en `juridische zaken|B|1998-1999` terug/erbij.
