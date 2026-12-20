@@ -88,7 +88,7 @@ een bron langer dan een paar dagen niets geeft).
 `site/data.json` is de enige databron van de site. Alle afgeleide waarden worden daaruit door de
 pipeline berekend: `site/stats.json` (`build_stats.py`: tellingen, debuut/afscheid, trainers,
 scheidsrechters, tijdlijn, stadions) en `site/week.json` (`build_week.py`: jubilea, mijlpalen,
-weetjes, volgende wedstrijd). Frontends rekenen die niet zelf uit. Er is geen tweede updatebestand.
+weetjes, volgende wedstrijd). De site rekent die niet zelf uit. Er is geen tweede updatebestand.
 
 ## 0. Werkmap
 `pipeline/base_v1.xlsx` is een tussenbestand van `build.py` voor `build_data.py` (niet in git; draai dus altijd eerst `build.py`).
@@ -149,7 +149,7 @@ speelplaats dan in `stadions.json` → `wedstrijden` (met bron).
 3. Push naar `main`. GitHub Pages publiceert de site automatisch (`pages.yml`). Die workflow
    weigert te publiceren als `stats.json` niet overeenkomt met `build_stats.py`, en bouwt
    `week.json` bij elke publicatie en elke maandagochtend opnieuw voor de actuele week.
-Nooit `site/index.html` of `site/assets/` wijzigen in een automatische run (dat is het ontwerp).
+Nooit `site/index.html`, `site/assets/` of `site/verhalen/` wijzigen in een automatische run (dat is de site, rol D).
 
 ### Overgang
 Zolang de site nog niet via GitHub Pages live staat, wordt dezelfde `data.json` en `version.json`

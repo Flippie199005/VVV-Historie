@@ -1,6 +1,6 @@
 # Datamodel `site/data.json` (fmt 2)
 
-Dit is het contract tussen de data (Claude) en het ontwerp (ChatGPT/Codex).
+Dit is het contract tussen de data (pipeline) en de site (rol D; sinds 20-12-2026 is er één site, besluit Dave).
 `data.json` wordt gebouwd door `pipeline/build_data.py`; nooit met de hand bewerken.
 
 Algemene afspraken
@@ -16,7 +16,7 @@ Algemene afspraken
   **`wid`** bij elke wedstrijd in `data.json`; gebruik dat veld en leid het niet af uit de volgorde. Voor dagen met meer
   dan één duel liggen de ID's vast in `pipeline/wedstrijd_ids.json` (sleutel `datum|tegenstander`, alleen aanvullen,
   gedaan door `pipeline/wedstrijd_ids.py` bij de bouw), zodat een ID nooit verschuift (besluit Dave 14-12-2026).
-  Let op: gebruik niet `id` voor een wedstrijd; de frontends zetten `m.id` bij het laden op de index in de lijst.
+  Let op: gebruik niet `id` voor een wedstrijd; de site zet `m.id` bij het laden op de index in de lijst.
 
 ## Top-level
 
@@ -26,7 +26,7 @@ Algemene afspraken
 | `clubnamen` | lijst | officiële namen van VVV door de jaren: `{naam, volledig, van, tot, seizoenen, bronnen, notitie?, datum_notitie?, zeker?, oprichting?}`. (Het veld `kleuren` is op 11-12-2026 vervallen; de tenuekleur staat in `clubkleuren`.) |
 | `clubkleuren` | lijst | clubkleuren (tenue) van VVV per periode, los van de clubnaam: `{van, tot?, tekst, bronnen[], notitie?, seizoenen}`. `van`/`tot` = eerste en laatste seizoen (`JJJJ-JJJJ`, inclusief; zonder `tot` = tot nu). `seizoenen` = alle seizoenen in die periode (gegenereerd). Bron: `pipeline/clubkleuren.json`. Seizoen zonder periode = kleur niet vastgelegd |
 | `oprichting` | object | oprichting van VVV en de jubilea, voor een pagina/artikel (bron: `pipeline/oprichting.json`, Delpher): `{titel, datum, plaats{naam,adres,bronnen}, samenvatting, eerste_bestuur[{functie,naam}], oprichters[{naam, naam_1953?, woonplaats_1953?, in_leven_1953, koppeling_onzeker?, notitie?}], oprichters_notitie, verhaal[{kop,tekst,bronnen}], tijdlijn[{datum,tekst,bronnen}], jubilea[{jaar, bestaan, datum, tekst, wedstrijd{d,o,uitslag}, bronnen}], personen[{naam, rollen[{rol, periode, bronnen}], notitie?}], personen_notitie, onderscheiden_1953{tekst, namen[], bronnen}, eerste_nvb_elftal{seizoen, spelers[], notitie, bronnen}, open_vragen[], bronnen[{id,krant,datum,titel,urn,url}], boeken[{id,titel,jaar,notitie?}]}`. Ids in de `bronnen` van de onderdelen kunnen ook naar `boeken[].id` verwijzen (gedrukte bronnen, bijv. `jb-1978` = jubileumboek 75 jaar V.V.V. '03). `bronnen` in de onderdelen verwijzen naar `bronnen[].id`; `url` opent het artikel in Delpher. `wedstrijd.d` + `o` vindt de wedstrijd in `matches` |
-| `fmt` | getal | formaatversie van dit bestand (nu 2). Let op: beide frontends ontleden `data.json` alleen bij `fmt` 2 (`if(d.fmt!==2)return`). Verhoog `fmt` dus pas als D en het ontwerp het nieuwe nummer accepteren. Een veld dat aantoonbaar door geen enkele frontend wordt gelezen, mag zonder verhoging verdwijnen (zo `clubnamen[].kleuren`, 11-12-2026) |
+| `fmt` | getal | formaatversie van dit bestand (nu 2). Let op: de site ontleedt `data.json` alleen bij `fmt` 2. Verhoog `fmt` dus pas als D het nieuwe nummer accepteert. Een veld dat aantoonbaar niet door de site wordt gelezen, mag zonder verhoging verdwijnen (zo `clubnamen[].kleuren`, 11-12-2026) |
 | `types` | object | wedstrijdtypes, zie *Wedstrijdtype* |
 | `levels` | object seizoen → tekst | competitieniveau, bijv. `"1955-1956": "Hoofdklasse A"` |
 | `labels` | object seizoen → tekst | bijzonderheid van het seizoen: `Kampioen`, `Promotie`, `Degradatie`, `Bekerwinnaar`, `Periodetitel`; meerdere gescheiden door `|` (bijv. `"Promotie|Periodetitel"`) |
@@ -303,7 +303,7 @@ datum een officieel duel zonder opstelling is; toon dan bijv. "volgens bekende o
 
 Een wedstrijdverwijzing (`debuut`, `eerste`, enz.) is `{w: wedstrijd-ID, d: datum, naam, uitslag, c, strafschoppen?}`; `strafschoppen` staat er alleen bij een serie, in dezelfde volgorde als `uitslag` (thuis-uit).
 
-Afgeleide waarden worden niet in een frontend berekend (besluit 10-12-2026). Alles wat de frontends vroeger zelf telden staat nu in `stats.json` en `week.json` (o.a. `ranglijsten.*.reeksen`, `meeste_minuten` en `minuten_per_wedstrijd`); er is niets meer over te zetten.
+Afgeleide waarden worden niet in de site berekend (besluit 10-12-2026). Alles wat de sites vroeger zelf telden staat nu in `stats.json` en `week.json` (o.a. `ranglijsten.*.reeksen`, `meeste_minuten` en `minuten_per_wedstrijd`); er is niets meer over te zetten.
 
 ### Stadions (bron `pipeline/stadions.json`, rekenregels `pipeline/stadions.py`)
 Ruwe gegevens (chat A en B): het register `stadions` (vaste ID, naam, plaats, sponsornamen per periode, aliassen), `thuisstadions` (per club in welke periode welk stadion) en `wedstrijden` (afwijkende speelplaats per wedstrijd, met `bron`, eventueel `neutraal`). Voorrang per wedstrijd: `wedstrijden` in stadions.json > veld `stadion` in data.json > thuisstadion van de thuisclub op die datum (dan `afgeleid`). Een stadion-ID verandert nooit.
@@ -328,7 +328,7 @@ Wordt bij elke publicatie en elke ochtend en avond opnieuw gebouwd door `pages.y
 | `uitslag_volgt[]` | duels uit `fixtures` waarvan de aftrap voorbij is maar die nog niet in `matches` staan (`{d, t?, h, o, n, c}`): tonen als "uitslag volgt". `volgende_wedstrijd` is het eerste duel dat nog niet is afgetrapt. Het startscherm wordt elke ochtend en avond opnieuw gebouwd |
 
 ## Gepland (velden bestaan nog niet; zie `docs/ONDERZOEK.md`)
-Deze velden zijn afgesproken maar nog leeg. Het ontwerp mag er rekening mee houden, maar
+Deze velden zijn afgesproken maar nog leeg. De site mag er rekening mee houden, maar
 moet werken zolang ze ontbreken.
 
 | Veld | Waar | Inhoud |

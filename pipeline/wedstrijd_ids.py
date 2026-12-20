@@ -10,7 +10,7 @@ bij elk duel in `data.json`.
 Eigenschappen:
 - Een bestaand ID verandert nooit: het bestand wordt alleen aangevuld (nooit gewijzigd of opgeruimd).
 - Duels van dezelfde dag staan in `matches` altijd in de volgorde van hun ID. De oude afleiding uit de
-  volgorde (die `site/claude/` en `build_beelden.py` nog gebruiken) geeft dus hetzelfde ID als `wid`.
+  volgorde (die de site en `build_beelden.py` nog gebruiken) geeft dus hetzelfde ID als `wid`.
 - Een nieuw duel op een dag waar al een duel staat, krijgt het eerstvolgende vrije nummer en wordt
   vastgelegd. Een duel dat alleen van tegenstandersnaam veranderde (alias), neemt het ID over van de
   vastgelegde regel die op die dag geen duel meer heeft.

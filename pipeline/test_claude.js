@@ -1,4 +1,4 @@
-// Test voor de frontend in site/claude/.
+// Test voor de site (site/; besluit Dave 20-12-2026: de enige site).
 // 1. Alle pagina's renderen zonder fouten.
 // 2. Geen tellingen in de html-site (besluit Dave 10-12-2026): de getallen komen uit stats.json en week.json.
 // 3. Steekproeven en de verzoeken uit docs/VERZOEKEN.md.
@@ -6,7 +6,7 @@
 const {JSDOM}=require('jsdom');const fs=require('fs');const path=require('path');
 const ROOT=path.resolve(__dirname,'..');
 const rd=f=>fs.readFileSync(path.join(ROOT,f),'utf8');
-const files={'stats.json':rd('site/stats.json'),'week.json':rd('site/week.json'),'clublogos.json':rd('site/clublogos.json'),'data.json':rd('site/data.json'),'beelden.json':rd('site/beelden.json'),'version.json':rd('site/version.json'),'media.json':rd('site/media.json'),'verhalen.json':rd('site/claude/verhalen/verhalen.json')};
+const files={'stats.json':rd('site/stats.json'),'week.json':rd('site/week.json'),'clublogos.json':rd('site/clublogos.json'),'data.json':rd('site/data.json'),'beelden.json':rd('site/beelden.json'),'version.json':rd('site/version.json'),'media.json':rd('site/media.json'),'verhalen.json':rd('site/verhalen/verhalen.json')};
 const fetchStub=u=>{const k=Object.keys(files).find(f=>u.includes(f));if(!k)return Promise.resolve({ok:false,json:()=>Promise.resolve(null),text:()=>Promise.resolve('')});
   return Promise.resolve({ok:true,text:()=>Promise.resolve(files[k]),json:()=>Promise.resolve(JSON.parse(files[k]))})};
 let fails=0,checks=0;const ok=(c,msg)=>{checks++;if(!c){fails++;console.log('  FOUT:',msg)}};
@@ -14,11 +14,11 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const norm=s=>String(s).replace(/\(overleden\)/g,'').replace(/\s+/g,' ').trim();
 const ST=JSON.parse(files['stats.json']),WK=JSON.parse(files['week.json']),DD=JSON.parse(files['data.json']);
 function loadNew(hash){
-  const html=rd('site/claude/index.html');
-  const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://x.test/VVV-Historie/claude/'+(hash||'')});
+  const html=rd('site/index.html');
+  const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://x.test/VVV-Historie/'+(hash||'')});
   const w=dom.window;w.scrollTo=()=>{};w.fetch=fetchStub;w.HTMLDialogElement&&(w.HTMLDialogElement.prototype.showModal=function(){this.open=true});
   const errs=[];w.addEventListener('error',e=>errs.push(e.message));
-  w.eval(rd('site/claude/assets/logic.js')+'\n'+rd('site/claude/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS};');
+  w.eval(rd('site/assets/logic.js')+'\n'+rd('site/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS};');
   return {w,errs};
 }
 const go=async(w,h)=>{w.location.hash=h;w.dispatchEvent(new w.HashChangeEvent('hashchange'));await sleep(5)};
@@ -43,7 +43,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   console.log('3. Geen tellingen: getallen uit stats.json en week.json');
   for(const f of ['prep','mins','aggP','squadFor','records','streak','nextMatch','notable','milestones','factPool','homeCalc','palmares','seasonTop','wgv','wgvA','amateurPrep','kaartMinuten','age'])
     if(f!=='prep'&&f!=='records'&&f!=='palmares')ok(nw.eval('typeof '+f)==='undefined','rekenfunctie '+f+' bestaat niet meer');
-  {const code=rd('site/claude/assets/logic.js')+rd('site/claude/assets/app.js');ok(!/\.apps\+\+|\[m\.res\]\+\+|\.gf\+=|\.min\+=/.test(code),'geen optellingen van uitslagen/minuten in de code')}
+  {const code=rd('site/assets/logic.js')+rd('site/assets/app.js');ok(!/\.apps\+\+|\[m\.res\]\+\+|\.gf\+=|\.min\+=/.test(code),'geen optellingen van uitslagen/minuten in de code')}
   const T=ST.totalen;await go(nw,'#/');const home=txt(nw,'#main');
   ok(home.includes(T.betaald.wedstrijden.toLocaleString('nl-NL'))&&home.includes(T.betaald.voor.toLocaleString('nl-NL')),'home: totalen uit stats.json');
   ok(nw.document.querySelectorAll('.seasonband a').length===Object.keys(ST.seizoenen).length,'home: seizoensband uit stats.json → seizoenen');
@@ -94,7 +94,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    sel.value='';sel.dispatchEvent(new nw.Event('change',{bubbles:true}));const q=nw.document.querySelector('#mf input[type=search]');for(const [s,n2] of [['LVB wisselbeker',DD.matches.filter(m=>m.toernooi==='LVB-wisselschild').length],['zilveren bal',DD.matches.filter(m=>m.toernooi==='Zilveren Bal').length]]){q.value=s;q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(10);ok(nw.document.querySelectorAll('#mf-res tbody tr').length===n2,'zoeken "'+s+'": '+nw.document.querySelectorAll('#mf-res tbody tr').length)}
    q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5)}
   // BUILD in index.html moet mee veranderen met assets/ (anders houden browsers een oude versie)
-  {const {execSync}=require('child_process');try{const last=s=>execSync('git -C "'+ROOT+'" log -1 --format=%ct -- '+s).toString().trim();const a=+last('site/claude/assets'),i=+execSync('git -C "'+ROOT+'" log -1 --format=%ct -G"var BUILD" -- site/claude/index.html').toString().trim();const dirty=execSync('git -C "'+ROOT+'" status --porcelain site/claude/assets').toString().trim();const bdirty=/var BUILD/.test(execSync('git -C "'+ROOT+'" diff site/claude/index.html').toString());ok((!dirty||bdirty)&&(a<=i||bdirty),'BUILD in site/claude/index.html verhogen na wijziging in assets/')}catch(e){}}
+  {const {execSync}=require('child_process');try{const last=s=>execSync('git -C "'+ROOT+'" log -1 --format=%ct -- '+s).toString().trim();const a=+last('site/assets'),i=+execSync('git -C "'+ROOT+'" log -1 --format=%ct -G"var BUILD" -- site/index.html').toString().trim();const dirty=execSync('git -C "'+ROOT+'" status --porcelain site/assets').toString().trim();const bdirty=/var BUILD/.test(execSync('git -C "'+ROOT+'" diff site/index.html').toString());ok((!dirty||bdirty)&&(a<=i||bdirty),'BUILD in site/index.html verhogen na wijziging in assets/')}catch(e){}}
   // seizoensoverzicht: VVV-logo per seizoen, rood-wit bij FC VVV
   await go(nw,'#/seizoenen');{const r=[...nw.document.querySelectorAll('#main tbody tr')];const r77=r.find(x=>/1976-1977/.test(x.textContent));ok(r77&&r77.classList.contains('k-rw')&&r77.querySelector('img.badge'),'1976-1977: rood-wit en logo');const r03=r.find(x=>/2003-2004/.test(x.textContent));ok(r03&&r03.classList.contains('k-gz'),'2003-2004 geel-zwart');
    const lg=r.find(x=>/1983-1984/.test(x.textContent)).querySelector('img.badge');ok(lg&&lg.src.endsWith(ST.logo_per_seizoen['1983-1984']['VVV-Venlo']),'logo 1983-1984 uit logo_per_seizoen')}
@@ -125,7 +125,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    const BBj=JSON.parse(files['beelden.json']);const bk=BBj.beelden.find(b=>(b.koppelingen||[]).some(k=>k.type==='persoon'&&k.positie));
    if(bk){const kk=bk.koppelingen.find(k=>k.type==='persoon'&&k.positie);await go(nw,'#/speler/'+kk.id);ok(txt(nw,'#main').includes('Op de foto: '+kk.positie),'positie op teamfoto bij '+kk.id)}}
   // verhaal met veel bronnen: voetnoten en een dichtgeklapte, gegroepeerde bronnenlijst
-  {const VJ=JSON.parse(files['verhalen.json']||rd('site/claude/verhalen/verhalen.json'));const vl=(VJ.verhalen||VJ).find(v=>(v.bronnen||[]).some(b=>/^\[\d+\]/.test(b)));
+  {const VJ=JSON.parse(files['verhalen.json']||rd('site/verhalen/verhalen.json'));const vl=(VJ.verhalen||VJ).find(v=>(v.bronnen||[]).some(b=>/^\[\d+\]/.test(b)));
    if(vl){await go(nw,'#/verhaal/'+vl.id);const d=nw.document.querySelector('details.vbron');ok(d&&!d.open,'verhaal: bronnen dichtgeklapt');
     ok(!/\[\d+\]/.test(txt(nw,'#main').replace(txt(nw,'details.vbron'),'')),'verhaal: geen losse [n] in de tekst');
     const s=nw.document.querySelector('[data-vb]');ok(s,'verhaal: voetnoot');if(s){s.click();ok(d.open,'verhaal: voetnoot opent de bronnen')}}}
@@ -133,7 +133,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   {const VJ=JSON.parse(files['verhalen.json']);const va=(VJ.verhalen||VJ).find(v=>v.audio&&v.audio.bestand);
    if(va){await go(nw,'#/verhaal/'+va.id);const au=nw.document.querySelector('.vh-tekst .vluister audio');ok(au&&au.getAttribute('src')===va.audio.bestand,'luisterverhaal: speler bij '+va.id);
     ok(nw.document.querySelectorAll('.vluister [data-vt]').length===(va.audio.hoofdstukken||[]).length,'luisterverhaal: knop per hoofdstuk');
-    ok(/^https?:/.test(va.audio.bestand)||fs.existsSync(path.join(ROOT,'site/claude',va.audio.bestand)),'luisterverhaal: bestand '+va.audio.bestand+' bestaat')}}
+    ok(/^https?:/.test(va.audio.bestand)||fs.existsSync(path.join(ROOT,'site',va.audio.bestand)),'luisterverhaal: bestand '+va.audio.bestand+' bestaat')}}
   // beelden uit een seizoen op datum (eigen datum of die van de wedstrijd), zonder datum achteraan
   {await go(nw,'#/seizoen/1975-1976');const S=[...nw.document.querySelectorAll('#main section')].find(s=>/Beelden uit dit seizoen/.test(s.textContent));
    const BBj=JSON.parse(files['beelden.json']);const bd=b=>{const d=String(b.datum||'');if(/^\d{4}/.test(d))return d;const w=(b.koppelingen||[]).find(k=>k.type==='wedstrijd'&&/^\d{4}-\d{2}-\d{2}/.test(k.id));return w?w.id:''};

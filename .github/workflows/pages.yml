@@ -46,7 +46,7 @@ jobs:
           git diff --exit-code site/stats.json || (echo "FOUT: data.json, stadions.json, tijdlijn.json of clublogos.json gewijzigd zonder build_stats.py te draaien" && exit 1)
       - name: Data en media controleren
         run: python3 scripts/check.py
-      - name: Tests (clubverslag, site/claude, site/index.html)
+      - name: Tests (pipeline en de site)
         # Faalt een test, dan wordt er niet gepubliceerd. Vaste aantallen in een test die door datagroei veranderen
         # (bijv. een telling van een toernooi) moeten dan in pipeline/test_claude.js worden bijgewerkt.
         run: |
