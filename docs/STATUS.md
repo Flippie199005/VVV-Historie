@@ -1527,6 +1527,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   wachtrij-item `stand` → `beheer_data.json` `standen` → `beheer_laag.standen()` over `tables[s]` zolang `standings_vb.txt` niet verder is
   (`src` "ESPN, Wikipedia", nieuw veld `bijgewerkt`). Droge run op de branch (50610579900): ESPN en Wikipedia gelijk na 20 duels, VVV 5e
   met 32 punten. Live na samenvoegen met `main` (eerste ochtendrun of een handmatige run zonder datum). Test: `pipeline/test_stand.py`.
+- **Grens NVB/KNVB (20-12-2026, besluit Dave):** de NVB kreeg op 8-12-1929 het predicaat Koninklijk; 1929-30 blijft het eerste
+  KNVB-seizoen (`EERSTE_KNVB_SEIZOEN`, commentaar in `build_stats.py` en DATAMODEL bijgewerkt).
+- **Voorzitter 1998-99:** opgelost door A (6222199: Van Knippenberg waarnemend tot 25-3-1999, daarna Geraeds).
 - **Eerste kampioenschap (19-12-2026, besluit Dave):** alleen 1906-07 is het eerste kampioenschap; de regel 1905-06 is weg (A, 7134b02,
   herbouwd). Geen wijziging in `build_stats.py` nodig.
 - **Opruiming (14-12-2026):** losse analyse- en oude testscripts uit `pipeline/` weg, `base_v1.xlsx` niet meer in git.
@@ -1545,9 +1548,6 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Aanvulling met Wikipedia** (fase 2): tot 3 pogingen per duel zolang toeschouwers of scheidsrechter ontbreken; blijft er daarna iets leeg, dan vult Dave
   of een datachat de rest aan (zie de `samenvatting` van het wachtrij-item).
 - **Wacht op Dave:** `een_bron_velden` zo laten of naar de beheerlaag (zie het punt voor C onder A *Klaar voor andere chat*).
-- **Vraag aan Dave: grens NVB/KNVB.** `seizoenen[s].bond` in `stats.json` geeft `NVB` tot en met 1928-29 en `KNVB` vanaf 1929-30
-  (predicaat Koninklijk in 1929). De repo heeft geen bron voor de datum binnen 1929; klopt 1929-30 als eerste KNVB-seizoen? Grens staat in
-  `EERSTE_KNVB_SEIZOEN` in `build_stats.py`.
 - **Zwakke plek in `pipeline/test_claude.js`:** na een paginawissel wacht de test maar 5 ms (`sleep(5)` in `go()`). Op een trage runner kan een
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 - **Twee frontends** (keuze van Dave): `site/index.html` (ChatGPT) rekent nog zelf (`unpack`; `applyUpdates` is dode code), toont geen

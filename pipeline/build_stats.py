@@ -134,8 +134,8 @@ def bond_amateur(comp):
     return 'NVB'
 
 
-# De NVB kreeg in 1929 het predicaat Koninklijk en heet sindsdien KNVB. De repo heeft geen bron voor de precieze datum binnen 1929;
-# daarom is 1929-30 het eerste KNVB-seizoen (vraag aan Dave in docs/STATUS.md, chat C). De namen van voetbalarchieven.nl
+# De NVB kreeg op 8-12-1929 het predicaat Koninklijk en heet sindsdien KNVB (besluit Dave 20-12-2026). Het seizoen 1929-30 liep
+# toen al; het staat onder de nieuwe naam, dus 1929-30 is het eerste KNVB-seizoen. De namen van voetbalarchieven.nl
 # ("KNVB-beker 1912-1913") gebruiken de huidige naam en zijn dus geen bron voor de grens.
 EERSTE_KNVB_SEIZOEN = '1929-1930'
 
