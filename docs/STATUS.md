@@ -972,6 +972,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
+- **Sjeng Backus (bidprentje Gemeentearchief Venlo, 20-12-2026): niet gekoppeld, wacht op Dave.** Het prentje: geb. Venlo
+  20-11-1916, † Venlo 13-1-1997, "heeft gevoetbald bij V.V.V.". `backus` (alleen achternaam) speelt in `amateur/wedstrijden.json`
+  13 duels van 24-1-1943 (Helmondia) t/m 23-11-1952 (Sparta, invaller); doelpunten 1949-1951 ook in `amateur/voetbalarchieven.json`.
+  De periode past bij iemand van 1916 (26 t/m 36 jaar). Maar de enige initiaal in de bronnen is **"K. Backus"** (aangekondigde
+  opstelling, Eindhovensch Dagblad 7-4-1951, FC Eindhoven–VVV 8-4-1951); Sjeng is Jean/Johannes (J.). Mogelijk OCR-fout, mogelijk
+  een tweede Backus (bv. 1943-47 Sjeng, 1949-52 K.). Delpher (jsru.kb.nl) was in deze sessie niet bereikbaar, dus niet nagekeken.
+  **Vraag aan Dave:** is "K." een leesfout, of zijn het twee spelers? Nodig: een opstelling met voornaam of initiaal uit 1943-1947
+  en de scan van 7-4-1951 (of Limburgsch Dagblad 9-4-1951). Daarna: naam "Sjeng Backus", geboorte- en sterfdatum, bron
+  "Gemeentearchief Venlo, bidprentje".
 - **Toeschouwers `a` invullen (B zelf):** A geeft `a` bij amateurduels nu door; het aantal staat nog alleen in de notitie bij o.a.
   De Valk–VVV 13-3-1938 (ca. 7500), VVV–De Valk 21-11-1937 (ca. 3000), GSC–VVV 10-5-1914 (ca. 1200), VVV–Alemannia 24-8-1913
   (ca. 1500), Tegelen–VVV 16-1-1927 (ca. 2000), Helmond–VVV 13-2-1927 (ca. 2500), Longa–VVV 10-4-1927 (bijna 3500),
