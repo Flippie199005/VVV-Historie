@@ -1654,6 +1654,7 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- `een_bron_velden` (besluit Dave 20-12-2026): het veld blijft in `data.json`; de site toont het niet.
 - **Eén site** (besluit Dave 20-12-2026): de inhoud van `site/claude/` staat nu in de hoofdmap van `site/` (`index.html`,
   `assets/`, `verhalen/`); de ChatGPT-versie (`site/index.html`) is verwijderd. Alle `../`-paden zijn weg (fetch van de json,
   het VVV-logo, beelden en clublogo's). `site/claude/index.html` is nu een doorverwijzing naar `../` die het `#/...`-deel
@@ -1777,7 +1778,7 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
     onder de tabel: "(A): amateurtijd, met de bond waarin VVV speelde".
 
 **Openstaand**
-- Wacht op Dave: `een_bron_velden` ("één bron" tonen bij het gegeven, of naar de beheerlaag).
+- Niets.
 
 **Klaar voor andere chat**
 - **A/B – functies van clubmensen (wens Dave 16-12-2026, schema klaar):** `staff[].rollen` = lijst `{rol, f, s}` (functie als vrije tekst in
