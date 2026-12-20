@@ -38,6 +38,36 @@
   }
  ],
  "bron_keuzes": [],
- "onbeslist": [],
+ "onbeslist": [
+  {
+   "sleutel": "2026-12-19|Jong FC Utrecht",
+   "veld": "cd (kaarten)",
+   "was": "6 kaart(en) op de site",
+   "nu": "een andere bron geeft andere kaarten",
+   "waarnemingen": [
+    {
+     "bron": "ESPN 2026-12-19",
+     "w": [
+      "0|geel|7|goes",
+      "0|geel|86|plantinga",
+      "1|geel|19|ismail-oulad-m-hand",
+      "1|geel|40|tristan-schenkhuizen",
+      "1|geel|8|alex-schalk",
+      "1|geel|90|gabin-blancquart"
+     ]
+    },
+    {
+     "bron": "Wikipedia – 27",
+     "w": [
+      "0|geel|7|goes",
+      "0|geel|86|plantinga",
+      "1|geel|40|tristan-schenkhuizen",
+      "1|geel|8|alex-schalk",
+      "1|geel|90|gabin-blancquart"
+     ]
+    }
+   ]
+  }
+ ],
  "zonder_effect": []
 }
