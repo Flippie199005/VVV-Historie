@@ -254,12 +254,19 @@ is (bijv. "teamfoto per seizoen per speler") lees je uit `beelden.json`, niet ui
 geen afgeleide waarden voor. Draaien en uitsnijden (`draai`, `uitsnede`, alleen in de catalogus): zie `docs/BEELDEN.md`.
 
 ## Clublogo's `site/clublogos.json` (gebouwd door `build_beelden.py`, inhoud chat E)
-`{club: {standaard?, periodes?: [{bestand, van?, tot?}]}}` voor VVV-Venlo én tegenstanders; clubnaam zoals in
+`{club: {standaard?, periodes?: [{bestand, van?, tot?}], naamsvermelding?}}` voor VVV-Venlo én tegenstanders; clubnaam zoals in
 `data.json`. `van`/`tot` zijn seizoenen `JJJJ-JJJJ`. **Regel:** bij een seizoen geldt het logo uit `periodes`
 waarvan `van` ≤ seizoen ≤ `tot` (een ontbrekende grens is open), anders `standaard`. Bronnen: VVV-logo's uit de
 beeldbank (rol clublogo), logo's van tegenstanders uit `pipeline/clublogos.json` (site-assets, niet in de
 beeldbank). De frontend hoeft deze regel niet zelf toe te passen: `stats.json` → `logo_per_seizoen` geeft het
 resultaat.
+
+`naamsvermelding` (optioneel, nieuw 20-12-2026): `{pad: {bron, licentie, auteur}}` per logobestand uit een vrije
+bron (nu Wikimedia Commons); `pad` is hetzelfde pad als in `standaard`/`periodes[].bestand` (bijv. `logos/agovv-apeldoorn.png`),
+`bron` = url van de bestandspagina, `licentie` en `auteur` = tekst zoals op die pagina. Een logo zonder vermelding
+ontbreekt hier. De site toont het veld niet (besluit Dave 20-12-2026); het legt alleen vast waar het logo vandaan komt.
+Bronveld: in `pipeline/clublogos.json` → `clubs[club][]` staan `bron`, `licentie` en `auteur` naast `bestand`; zodra één
+ervan er is, eist `build_beelden.py` alle drie.
 
 ## Media `site/media.json` (oud formaat, blijft bestaan voor de huidige pagina)
 `{ "persons": {naam: [item]}, "matches": {datum: [item]}, "seasons": {seizoen: [item]}, "clubs": {naam: {"logo": pad}} }`

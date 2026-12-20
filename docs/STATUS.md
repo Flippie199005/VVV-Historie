@@ -1419,6 +1419,11 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 20-12-2026 (naamsvermelding clublogo's; punt van E, 5c77d6e):** DATAMODEL, sectie *Clublogo's*: nieuw optioneel veld
+`naamsvermelding: {pad: {bron, licentie, auteur}}` in `site/clublogos.json`, en de bronvelden `bron`/`licentie`/`auteur` in
+`pipeline/clublogos.json`. Nieuw veld, dus `fmt` blijft gelijk. De site toont het veld niet
+(besluit Dave 20-12-2026); het punt voor D bij E is daarom ook weg.
+
 **Af 20-12-2026 (één site, besluit Dave 20-12-2026; punt van D, da8834d; 6d2246a en 6e72bb9):**
 - Tests en workflows volgen de ene site: `pipeline/test_claude.js` laadt `site/` (348/348), `pipeline/test.js` (oude ChatGPT-site) is weg
   uit git en `scripts/tests.sh`, de teststap in `pages.yml` heet "Tests (pipeline en de site)". `check.py` controleert al heel `site/`
@@ -2093,12 +2098,6 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
-- **C – DATAMODEL `site/clublogos.json`** (20-12-2026): nieuw optioneel veld per club `naamsvermelding: {pad: {bron, licentie, auteur}}`
-  (bron = Commons-bestandspagina) voor logo's uit een vrije bron. Graag opnemen in de sectie *Clublogo's*. Het veld is erbij gekomen, er
-  verandert niets aan bestaande velden.
-- **D – naamsvermelding logo's** (20-12-2026): 12 tegenstanderlogo's komen van Wikimedia Commons; `site/clublogos.json` →
-  `[club].naamsvermelding[pad]` geeft `bron`, `licentie`, `auteur`. Graag ergens tonen (bijv. op de clubpagina onder het logo, of een
-  verantwoordingspagina), zoals de caption bij foto's.
 - **C – volledige logolijst in `stats.json` (voorstel, 20-12-2026):** `dekking.logo.zonder_logo_meeste_duels` geeft alleen de top 25.
   Voorstel: de hele lijst opnemen (of `[:25]` weghalen), dan kan het beheerscherm of `docs/LOGOS-ONTBREKEND.md` die direct lezen.
   Nu rekent `pipeline/beelden/logos_ontbrekend.py` dezelfde telling na (importeert de regels uit `build_stats.py`, verandert niets).
