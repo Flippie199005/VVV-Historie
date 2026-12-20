@@ -1419,6 +1419,14 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 20-12-2026 (één site, besluit Dave 20-12-2026; punt van D, da8834d; 6d2246a en 6e72bb9):**
+- Tests en workflows volgen de ene site: `pipeline/test_claude.js` laadt `site/` (348/348), `pipeline/test.js` (oude ChatGPT-site) is weg
+  uit git en `scripts/tests.sh`, de teststap in `pages.yml` heet "Tests (pipeline en de site)". `check.py` controleert al heel `site/`
+  (0 FOUT, 3 waarschuwingen; de 4 links naar historie.vvv-venlo.nl zijn met de ChatGPT-versie verdwenen).
+- Regelbestanden: CLAUDE.md, AGENTS.md (alleen nog regels voor andere AI's op verzoek van Dave), README.md, AFSPRAKEN (structuur,
+  taak- en chatverdeling: D = de site), de kop van VERZOEKEN.md, de subagents D en C en de team-skill. DATAMODEL en UPDATE.md: "de site".
+- Het punt *Twee frontends* onder Openstaand is daarmee vervallen.
+
 **Af 19-12-2026 (kaarten uit één bron, besluit Dave 19-12-2026; 3706012):**
 - AFSPRAKEN (Bronnen, Profvoetbal): kaarten mogen, net als toeschouwers en scheidsrechter, uit één bron komen; latere bronnen controleren.
   UPDATE.md en DATAMODEL (`een_bron_velden`, `waarnemingen.cd`) bijgewerkt.
@@ -1605,9 +1613,6 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   (kan sinds 20-12-2026). Nog te doen door C.
 - **Zwakke plek in `pipeline/test_claude.js`:** na een paginawissel wacht de test maar 5 ms (`sleep(5)` in `go()`). Op een trage runner kan een
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
-- **Twee frontends** (keuze van Dave): `site/index.html` (ChatGPT) rekent nog zelf (`unpack`; `applyUpdates` is dode code), toont geen
-  `week.json` en linkt op 4 plekken naar historie.vvv-venlo.nl (`check.py` meldt dat); `site/claude/` doet dat allemaal wel. Zolang beide
-  bestaan moet elke nieuwe afgeleide waarde twee keer worden aangesloten.
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
 - **D – voorzitter per seizoen** lezen uit `stats.json` → `voorzitters[seizoen]` (`[{id, naam, rol}]`, ook Z-rollen uit `rollen`), niet uit
@@ -1636,6 +1641,9 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   volstaat) en in `beheer/LEESMIJ.md` opnemen; het beheerscherm hoeft zelf geen stand in te voeren.
 - **A – stand lopend seizoen:** `standings_vb.txt` per speelronde bijwerken is niet meer nodig (de automatische stand wint zolang hij verder is);
   een blok dat verder is, wint wel. Aan het eind van het seizoen de eindstand zoals gewoonlijk in `standings_vb.txt`.
+- **F – `beheer/LEESMIJ.md` r.161** noemt nog "De nieuwe site (`site/claude/`)"; sinds 20-12-2026 is dat `site/` (één site, besluit Dave).
+- **D – `een_bron_velden`:** het punt "Wacht op Dave" in je kopje is beslist (20-12-2026): het veld blijft in `data.json` en de site hoeft
+  het niet te tonen; kan van je lijst.
 - **Alle chats:** draai bij een volledige bouw eerst `build.py` en dan `build_data.py` (zoals UPDATE.md); commit `pipeline/wedstrijd_ids.json`
   mee als je lokaal bouwt. Voer gespeelde duels niet met de hand in (automatisch), tenzij `week.json` → `achterstand` ze na een paar dagen
   nog noemt. Daves invoer wint van alle bronnen; wijkt een bron af, meld het in `pipeline/beheer/overschreven.json`.
