@@ -1,4 +1,4 @@
-/* logic.js — basis van de historiesite in site/claude/: opmaak en het klaarzetten van data.json.
+/* logic.js — basis van de historiesite in site/: opmaak en het klaarzetten van data.json.
  * GEEN TELLINGEN (besluit Dave 10-12-2026, docs/AFSPRAKEN.md). Aantallen duels, W-G-V, doelpunten, minuten,
  * kaarten, gemiddelden, ranglijsten, records, reeksen, leeftijden, jubilea, mijlpalen en weetjes komen
  * kant-en-klaar uit site/stats.json en site/week.json (pipeline/build_stats.py en build_week.py, chat C).

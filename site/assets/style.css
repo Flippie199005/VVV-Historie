@@ -1,4 +1,4 @@
-/* Historie VVV-Venlo — nieuwe vormgeving (site/claude/) */
+/* Historie VVV-Venlo — nieuwe vormgeving (site/) */
 @font-face{font-family:"Barlow Condensed";font-weight:500;font-display:swap;src:url(fonts/barlow-condensed-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"Barlow Condensed";font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format("woff2")}
@@ -451,7 +451,7 @@ table.split tr.tot th,table.split tr.tot td{font-weight:800;border-top:2px solid
 .kader-tekst{border-left:4px solid var(--geel);padding:6px 10px;background:rgba(255,210,0,.12);border-radius:0 6px 6px 0}
 .boeklijst{list-style:none;margin:0;padding:0}.boeklijst li{padding:4px 0;border-bottom:1px solid var(--line)}
 
-/* ---------- startscherm: intro (opzet van het ontwerp in site/index.html) ---------- */
+/* ---------- startscherm: intro (opzet van het vroegere ChatGPT-ontwerp) ---------- */
 .hero.intro{background:var(--surface2);color:var(--text);border-top:6px solid var(--geel);padding:30px 0 26px}
 .hero.intro a{color:var(--text)}
 .introh{font-family:var(--head);font-size:clamp(38px,7vw,72px);line-height:1;margin:0 0 12px;font-weight:700;letter-spacing:-.01em}

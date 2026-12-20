@@ -1640,9 +1640,17 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   mee als je lokaal bouwt. Voer gespeelde duels niet met de hand in (automatisch), tenzij `week.json` → `achterstand` ze na een paar dagen
   nog noemt. Daves invoer wint van alle bronnen; wijkt een bron af, meld het in `pipeline/beheer/overschreven.json`.
 
-## D – Frontend site/claude
+## D – Frontend site/ (de enige site)
+
+Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude/index.html`), behalve de gegenereerde
+json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- **Eén site** (besluit Dave 20-12-2026): de inhoud van `site/claude/` staat nu in de hoofdmap van `site/` (`index.html`,
+  `assets/`, `verhalen/`); de ChatGPT-versie (`site/index.html`) is verwijderd. Alle `../`-paden zijn weg (fetch van de json,
+  het VVV-logo, beelden en clublogo's). `site/claude/index.html` is nu een doorverwijzing naar `../` die het `#/...`-deel
+  behoudt, zodat oude links blijven werken. Browsercontrole (Playwright): home, seizoenen, seizoen, wedstrijd, speler,
+  verhalen, verhaal met audio en beeldbank laden zonder lokale 404's of scriptfouten; `/claude/#/seizoenen` → `/#/seizoenen`.
 - Alternatieve frontend in `site/claude/` (`index.html`, `assets/app.js`, `logic.js`,
   `style.css`). De pagina "Vergelijk" blijft weg en er staan geen bronlabels (TM/VB).
 - **Geen tellingen meer in `site/claude/`** (verzoek 16, 10-12-2026). Alle rekenfuncties zijn weg
@@ -1769,6 +1777,13 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   "Ondersteunende staf" en een optionele 15e kolom `rollen` (`secretaris|B|1974-1975,1975-1976 ;; voorzitter|Z|1976-1977`); DATAMODEL, *Clubmens*.
   Nog te vullen: de rollen bij bestuursleden en de ondersteunende staf (assistent-trainer, keeperstrainer, masseur, verzorger, teammanager,
   arts), alleen met twee bronnen (`check.py` waarschuwt bij minder). `f` en `s` op de persoon blijven het totaal. `site/claude` pakt het op.
+- **C – tests na de verhuizing naar `site/` (20-12-2026):** `pipeline/test_claude.js`: `site/claude/verhalen/verhalen.json` →
+  `site/verhalen/verhalen.json` (r. 9 en 128), `site/claude/index.html` → `site/index.html` (r. 17 en de BUILD-controle r. 97),
+  `site/claude/assets/...` → `site/assets/...` (r. 21, 46, 97), de jsdom-url `.../VVV-Historie/claude/` → `.../VVV-Historie/` (r. 18)
+  en `path.join(ROOT,'site/claude',...)` → `'site'` (r. 136). Met die wijzigingen (proef in een kopie) slagen 348/348 controles.
+  `pipeline/test.js` toetste de ChatGPT-versie en kan weg (of uit `scripts/tests.sh`); `scripts/tests.sh` (kopjes r. 21/24),
+  `.github/workflows/pages.yml` (stapnaam r. 49) en de opmerking in `pipeline/wedstrijd_ids.py` (r. 13) noemen nog `site/claude`.
+  Ook `beheer/LEESMIJ.md` r. 161 (F) noemt `site/claude/`.
 
 
 ## E – Beeldbank

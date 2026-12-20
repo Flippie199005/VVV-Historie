@@ -1,4 +1,4 @@
-# Verhalen (site/claude)
+# Verhalen (site/verhalen)
 
 Artikelen over mooie momenten uit de VVV-historie. Elk verhaal staat in `verhalen.json` en krijgt een
 eigen pagina: `#/verhaal/<id>`. Het overzicht staat op `#/verhalen`; de eerste drie verhalen in de lijst
@@ -47,7 +47,7 @@ kaart in het overzicht staat dan "Lees of beluister het verhaal".
 
 | veld | verplicht | betekenis |
 |---|---|---|
-| `bestand` | ja | het mp3-bestand: een pad vanaf `site/claude/` (`verhalen/audio/<id>.mp3`) of een volledig adres (`https://…`) |
+| `bestand` | ja | het mp3-bestand: een pad vanaf `site/` (`verhalen/audio/<id>.mp3`) of een volledig adres (`https://…`) |
 | `duur` | nee | lengte in seconden, voor de regel "30 minuten" |
 | `hoofdstukken` | nee | begin van elk hoofdstuk in seconden; de speler toont een knop per hoofdstuk. Met een titel: `{"t": 90, "titel": "De voetballende zeeman"}` |
 

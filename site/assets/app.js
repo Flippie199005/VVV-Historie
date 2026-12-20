@@ -1,4 +1,4 @@
-/* app.js — weergave van de historiesite (site/claude/).
+/* app.js — weergave van de historiesite (site/).
  * Telt niets zelf (besluit Dave 10-12-2026): alle getallen komen uit site/stats.json (STATS) en site/week.json
  * (WEEK). Hier: vaste URL's, links, logo's, beelden uit beelden.json, filters en de pagina's.
  * Ontbreekt een veld, dan is het onbekend: de pagina laat het weg of toont "onbekend", nooit 0.
@@ -90,7 +90,7 @@ function wtekst(x){let t=esc(x.tekst||'');
   if(x.w&&MID[x.w]){const m=MID[x.w];if(!rep(m.n+' '+sc(m),U.match(m))&&!rep(m.n,U.match(m)))t+=` <a href="${U.match(m)}" class="small">(wedstrijd)</a>`}
   return pre+t}
 /* ---------- beelden ---------- */
-const bsrc=p=>!p?'':/^https?:/.test(p)?p:'../'+p;
+const bsrc=p=>p||'';  /* paden in beelden.json/clublogos.json zijn relatief aan site/ */
 function beeldenVan(type,id){const ids=(BB.index[type]||{})[id]||[];const h=((BB.hoofd||{})[type]||{})[id];
   const list=ids.map(x=>BMAP[x]).filter(Boolean);list.sort((a,b)=>(b.id===h)-(a.id===h));
   return list.map(b=>{const k=(b.koppelingen||[]).find(k=>k.type===type&&k.id===id)||{};return {...b,cap:k.bijschrift||b.bijschrift||'',kthumb:k.thumb,pos:k.positie}})}
@@ -236,7 +236,7 @@ function matchFilter(id,items,o={}){const facets=[...(o.season?[F.s(items)]:[]),
   return filterBlock(id,{key:o.key||id,label:'Wedstrijden filteren',items,preds:matchPreds,facets,search:{label:'Zoek tegenstander of speler',ph:o.ph||'bijv. Roda of Graef'},lim:o.lim||300,
     render:(rows,lim,fid)=>{const list=o.newest?[...rows].reverse():rows;return rijSom(rows)+matchTable(list,{lim,more:fid,tr:o.tr&&trainersOf(items).length>1})}})}
 
-/* ---------- HOME: intro (opzet van het ontwerp in site/index.html) + startscherm uit week.json ---------- */
+/* ---------- HOME: intro (opzet van het vroegere ChatGPT-ontwerp) + startscherm uit week.json ---------- */
 const HNIV={'Eredivisie':1,'Hoofdklasse A':.8,'Eerste Divisie':.62,'1e Klasse D':.62,'Tweede Divisie':.38};
 function seasonBand(){
   const ks=Object.keys(SS().seizoenen||{}).sort();if(!ks.length)return '';const cur=ks[ks.length-1];
@@ -918,7 +918,7 @@ function pStadion(id){const x=(SS().stadions||{})[id];if(!x)return notFound();
   ${x.notitie?`<p>${esc(x.notitie)}</p>`:''}${(x.bronnen||[]).length?`<p class="small muted">Bron: ${x.bronnen.map(esc).join('; ')}</p>`:''}${x.uit_wedstrijddata?'<p class="small muted">Alleen bekend uit de wedstrijdgegevens; nog niet in het stadionregister.</p>':''}
   ${ms.length?`<section class="sec"><h2>Wedstrijden in dit stadion</h2><p class="small muted">Bij een thuisduel van de thuisclub is het stadion vaak afgeleid uit de periode waarin de club er speelde (vermoedelijk).</p>${matchFilter('stf',ms,{key:'st'+id,newest:1,lim:300})}</section>`:''}${gallery(beeldenVan('stadion',id),'Beelden')}</div>`}
 
-/* ---------- ONTDEKKEN: startpagina (opzet van de ontdekpagina van het ChatGPT-ontwerp, stijl van site/claude) ---------- */
+/* ---------- ONTDEKKEN: startpagina (opzet van de ontdekpagina van het ChatGPT-ontwerp, stijl van site/) ---------- */
 const BV=id=>{const b=BMAP[id];return b?{...b,cap:b.bijschrift||''}:null};
 const kortCap=t=>{t=String(t||'').split('\n')[0];return t.length>110?t.slice(0,107).replace(/\s+\S*$/,'')+'…':t};
 /* beelden van de dag: wisselt per kalenderdag (keuze, geen telling) */
@@ -972,7 +972,7 @@ function pZoeken(q){q=String(q||'').trim();const ql=q.toLowerCase(),qn=NRM(q);
    ${sec('Wedstrijden',ms.length,matchTable(ms,{lim:30})+rijen(ms.length,'wedstrijd gevonden','wedstrijden gevonden')+(ms.length>30?`<p class="small"><a href="#/wedstrijden">Verder zoeken bij Wedstrijden</a> (zoekveld).</p>`:''))}
    ${sec('Beelden',bs.length,`<div class="gal">${bs.slice(0,12).map(b=>fig(b)).join('')}</div>${rijen(bs.length,'beeld gevonden','beelden gevonden')}${bs.length>12?'<p class="small"><a href="#/beeldbank">Verder zoeken in de beeldbank</a>.</p>':''}`)}</div>`}
 
-/* ---------- VERHALEN (site/claude/verhalen/verhalen.json; zie LEESMIJ.md daar) ---------- */
+/* ---------- VERHALEN (site/verhalen/verhalen.json; zie LEESMIJ.md daar) ---------- */
 let VERH=[];
 const verhaalHref=x=>'#/verhaal/'+encodeURIComponent(x.id);
 function verhaalKaart(x){const b=BV(x.beeld);return `<article class="ux-card"><a href="${verhaalHref(x)}">${b?`<img loading="lazy" src="${esc(bsrc(b.thumb||b.bestand))}" alt="">`:''}<div><p class="eyebrow">${esc(x.kop||'')}</p><h3>${esc(x.titel)}</h3><p>${esc(x.samenvatting||'')}</p><span class="ux-more">${x.audio&&x.audio.bestand?'♪ Lees of beluister het verhaal':'Lees het verhaal'} →</span></div></a>${b?`<p class="ux-credit">Foto: ${esc(b.bron||'onbekend')}</p>`:''}</article>`}
@@ -1121,9 +1121,9 @@ document.addEventListener('submit',e=>{const f=e.target.closest('[data-zoek]');i
 /* ---------- laden ---------- */
 (async()=>{
   try{
-    let v='';try{v=(await (await fetch('../version.json',{cache:'no-store'})).json()).v||''}catch(e){}
+    let v='';try{v=(await (await fetch('version.json',{cache:'no-store'})).json()).v||''}catch(e){}
     const q=v?'?v='+v:'';const opt=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
-    const [d,bb,cl,st,wk,vh]=await Promise.all([fetch('../data.json'+q).then(r=>r.json()),opt('../beelden.json'+q),opt('../clublogos.json'+q),opt('../stats.json'+q),opt('../week.json'+q),opt('verhalen/verhalen.json?t='+Date.now())]);
+    const [d,bb,cl,st,wk,vh]=await Promise.all([fetch('data.json'+q).then(r=>r.json()),opt('beelden.json'+q),opt('clublogos.json'+q),opt('stats.json'+q),opt('week.json'+q),opt('verhalen/verhalen.json?t='+Date.now())]);
     STATS=st||{};WEEK=wk||null;VERH=(vh&&vh.verhalen)||[];
     if(cl)CLOGO=cl;
     if(bb){BB=bb;for(const b of BB.beelden)BMAP[b.id]=b}
