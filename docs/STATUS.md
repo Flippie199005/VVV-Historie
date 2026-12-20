@@ -524,6 +524,17 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **C – kaart Oulad M'Hand bij VVV-Venlo – Jong FC Utrecht 19-12-2026 (besluit Dave 20-12-2026):** ESPN geeft 6 gele kaarten,
+  Wikipedia 5 (mist Oulad M'Hand 19'). Dave: kaart laten staan, De Stentor noemt deze kaart ook. A kan dit niet vastleggen: het duel
+  staat alleen in de beheerlaag (`pipeline/beheer/beheer_data.json` → `nieuwe_wedstrijden["2026-12-19|Jong FC Utrecht"]`), en
+  `build_data.py` weigert een sleutel in `wedstrijd_bronnen.json` zonder wedstrijd in de brondata ("geen wedstrijd voor …").
+  Nodig van C: (1) bron "De Stentor (verslag VVV-Venlo – Jong FC Utrecht, december 2026)" bij die wedstrijd, zonder URL, notitie
+  "De Stentor noemt de gele kaart van Oulad M'Hand (19'), die Wikipedia mist (besluit Dave 20-12-2026)"; (2) het verschil als beslist
+  markeren zodat `overschreven.json` → `onbeslist` en de check-waarschuwing "twee-bronnenregel onbeslist (1)" verdwijnen. Let op:
+  `gezag.besluit_cd` vergelijkt volledige kaartlijsten; De Stentor bevestigt alleen die ene kaart, dus geen volledige waarneming voor
+  De Stentor verzinnen. Een beoordeling/besluit-markering per wedstrijd (of een waarneming die alleen de ontbrekende kaart telt) is
+  een keuze voor C. Of `een_bron_velden: ["kaarten"]` blijft (de overige 5 kaarten hebben wel twee bronnen, die van Oulad M'Hand nu
+  ook ESPN + De Stentor), ook.
 - **C, D en ontwerp (16-12-2026): veld `een_bron_velden`** bij profduels in `data.json` (`["kaarten"]`, `["doelpunten"]`, `["opstelling"]`; zie DATAMODEL): gegevens die op besluit van Dave op één bron rusten. Graag bij dat gegeven "één bron" tonen. **C (met Dave):** mag dit zo blijven, of hoort het in de beheerlaag?
 - **E – logo's:** het VVV-logo voor 1982-83 t/m 1985-86 staat er (`b1486`, met periode). De andere periodes ontbreken nog; het bestaande logo
   `b0079` heeft nog geen periode.
