@@ -2131,21 +2131,24 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
     voor als bron en vult het niet in. De naam uit de instellingen (`CFG.naam`) komt alleen in `door` (wachtrij-item,
     logboek van de catalogus) en in het commitbericht; `door` is nodig voor het gezag (`pipeline/gezag.py`). Geen actie voor F.
 
+- **20-12-2026 – opruimen na besluiten Dave:** `beheer/LEESMIJ.md` noemt de site nu `site/` in plaats van `site/claude/`
+  (één site); `beheer/beheer.html` verwees niet naar `site/claude/`. `een_bron_velden` blijft in `data.json` en hoeft niet
+  via het beheerscherm (besluit Dave 20-12-2026); weggehaald uit Openstaand en Wacht op Dave. Het punt voor E over 104
+  beelden in `site/foto/` is achterhaald (alles staat op R2, `site/foto/` is leeg) en is weggehaald.
+
 **Openstaand**
 - Het starten van `beheer-bouwen.yml` vanuit het scherm is alleen tegen een nagebootste API getest; de workflow start
   volgens C ook vanzelf bij elke push van `wijzigingen.json`. Bij de eerste echte opslag nakijken.
-- Het scherm kan functies van clubmensen (`staff[].rollen`, soort Z/B/S met seizoenen) en `een_bron_velden` niet invoeren;
+- Het scherm kan functies van clubmensen (`staff[].rollen`, soort Z/B/S met seizoenen) niet invoeren;
   bij een nieuwe persoon kies je alleen één rol. Pas na besluit van Dave en afstemming met C over een itemsoort in de wachtrij.
 
 **Wacht op Dave**
 - Twee eerdere invoeren zonder bron (1982-05-20 FC Volendam, 1972-01-09 MVV Maastricht): openen in Wedstrijden, bron
   invullen, in de wachtrij zetten.
-- Moeten `rollen` en `een_bron_velden` via het beheerscherm ingevoerd worden? Dat kan pas na afstemming met C (wachtrijformaat).
+- Moeten `rollen` via het beheerscherm ingevoerd worden? Dat kan pas na afstemming met C (wachtrijformaat).
 
 **Klaar voor andere chat**
-
-- **E:** 104 beelden staan nog in `site/foto/` (niet op R2) en zijn daardoor niet te draaien of uit te snijden; ze wachten op
-  de R2-workflow van Dave.
+- Niets.
 
 ## Gemeld aan het ontwerp (ChatGPT, buiten de chats A–F)
 - `site/index.html` bevat nog 4 links naar historie.vvv-venlo.nl (melding van `scripts/check.py`), onder andere:

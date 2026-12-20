@@ -158,7 +158,7 @@ blijft het staan. Eén bron tegen één blijft onbeslist (`onbeslist`, een waars
 ## Tags bij beelden
 Nieuw veld in `catalogus.json`: `tags`, een lijst met vrije trefwoorden, bijvoorbeeld `["De Kraal", "supporters"]`.
 `build_beelden.py` neemt onbekende velden ongewijzigd over naar `site/beelden.json`.
-De nieuwe site (`site/claude/`) gebruikt ze in de beeldbank: zoeken, een filter Tag, en de tags in de vergrote weergave.
+De site (`site/`) gebruikt ze in de beeldbank: zoeken, een filter Tag, en de tags in de vergrote weergave.
 
 ## Verwijderde beelden (`pipeline/beheer/verwijderde_beelden.json`)
 `{"_uitleg": "…", "beelden": [{"id", "reden", "dubbel_van", "toelichting", "bestand", "thumb", "opslag", "sha256", "na_id", "gav_id", "url", "door", "op", "record"}]}`
