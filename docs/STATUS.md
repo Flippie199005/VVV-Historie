@@ -1651,6 +1651,9 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Beeldadres op één plek (20-12-2026, wens Dave): bronnen in `verhalen.json` verwijzen naar een eigen beeld met
+  `Vermelding | beeld:<id>`; `app.js` haalt het adres uit `beelden.json` (dus uit `pipeline/beelden/opslag.json` → `web_basis_url`).
+  De drie oude R2-adressen (b0974, b0972, b0977, verhaal Wageningen 1976) zijn zo vervangen; uitleg in `site/verhalen/LEESMIJ.md`. BUILD 2026-12-20-2.
 - `een_bron_velden` (besluit Dave 20-12-2026): het veld blijft in `data.json`; de site toont het niet.
 - **Eén site** (besluit Dave 20-12-2026): de inhoud van `site/claude/` staat nu in de hoofdmap van `site/` (`index.html`,
   `assets/`, `verhalen/`); de ChatGPT-versie (`site/index.html`) is verwijderd. Alle `../`-paden zijn weg (fetch van de json,

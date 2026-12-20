@@ -986,10 +986,11 @@ function vLink(t,id,lab){id=String(id).trim();
   return esc(lab||id)}
 function vInline(s){return esc(s).replace(/\s?\[(\d{1,2})\](?!\])/g,(a,n)=>`<sup class="vnoot"><button type="button" data-vb="${n}" aria-label="Bron ${n}">${n}</button></sup>`).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[\[(w|p|s|c|st):([^\]|]+)(?:\|([^\]]+))?\]\]/g,(a,t,id,lab)=>vLink(t,id.replace(/&#39;/g,"'").replace(/&amp;/g,'&'),lab&&lab.replace(/&#39;/g,"'").replace(/&amp;/g,'&')))}
 function vBeeld(x,id){const b=BV(id),cap=x&&x.beeldbijschriften&&x.beeldbijschriften[id];return b&&cap?{...b,cap}:b}
-/* bronnen bij een verhaal: "[n] Vermelding | https://…" wordt gegroepeerd per voetnoot n; de lijst staat standaard dicht */
+/* bronnen bij een verhaal: "[n] Vermelding | https://…" of "| beeld:<id>" (adres uit beelden.json) wordt gegroepeerd per voetnoot n; de lijst staat standaard dicht */
 function vBronnen(L){if(!(L||[]).length)return '';
-  const it=L.map(s=>{s=String(s);const n=(s.match(/^\[(\d+)\]\s*/)||[])[1];s=s.replace(/^\[\d+\]\s*/,'');const m=s.match(/^(.*?) \| (https?:\/\/\S+)$/);
-    const t=m?m[1]:s;const h=m&&!/historie\.vvv-venlo\.nl/.test(m[2])?m[2]:'';return {n,html:h?`<a href="${esc(h)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`:esc(t)}});
+  const it=L.map(s=>{s=String(s);const n=(s.match(/^\[(\d+)\]\s*/)||[])[1];s=s.replace(/^\[\d+\]\s*/,'');const m=s.match(/^(.*?) \| (https?:\/\/\S+|beeld:\w+)$/);
+    const bb=m&&m[2].startsWith('beeld:')?BMAP[m[2].slice(6)]:null;const u=bb?bsrc(bb.bestand):m&&!m[2].startsWith('beeld:')?m[2]:'';
+    const t=m?m[1]:s;const h=u&&!/historie\.vvv-venlo\.nl/.test(u)?u:'';return {n,html:h?`<a href="${esc(h)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`:esc(t)}});
   if(L.length<=3&&!it.some(x=>x.n))return `<p class="small muted">Bron${L.length>1?'nen':''}: ${it.map(x=>x.html).join('; ')}</p>`;
   const groepen=[];for(const x of it){const g=groepen.find(g=>g.n===x.n);if(g)g.l.push(x.html);else groepen.push({n:x.n,l:[x.html]})}
   groepen.sort((a,b)=>(+a.n||0)-(+b.n||0));
