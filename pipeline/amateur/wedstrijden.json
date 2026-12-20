@@ -5141,9 +5141,19 @@
     }
    ],
    "spelers": [
-    "v. Dijck"
+    "v. Dijck",
+    "L. van Gasselt",
+    "Faessen",
+    "H. van Gasselt",
+    "Veith",
+    "M. van Gasselt",
+    "v. Oeijen",
+    "Breuers",
+    "Vullinghs",
+    "Dielen",
+    "H. Paes"
    ],
-   "spelers_notitie": "Alleen doelman Van Dijck wordt in het verslag genoemd. Vooraf aangekondigde opstelling (NVC 23-8-1913): Van Dijck; L. v. Gasselt, Faessen; H. v. Gasselt, Veith, M. v. Gasselt; v. Oijen, Breuers, Vullings, Dielen, Paes.",
+   "spelers_notitie": "Alleen doelman Van Dijck wordt in het verslag genoemd. Vooraf aangekondigde opstelling (NVC 23-8-1913): Van Dijck; L. v. Gasselt, Faessen; H. v. Gasselt, Veith, M. v. Gasselt; v. Oijen, Breuers, Vullings, Dielen, Paes. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Paes is H. Paes (zoals in 1913-14).",
    "note": "Eerste ronde van het toernooi om de zilveren beker van de afdeling Venlo van de Bond voor Lichamelijke Opvoeding (NBLO), aan De Kraal, met ca. 1500 toeschouwers. Standard Luik won het toernooi (na loting tegen M.-Gladbach, 1-1 na verlenging; finale tegen Alemannia 2-1). Scheidsrechter Mekel (arts te Utrecht).",
    "bronnen": [
     {
@@ -6133,9 +6143,16 @@
    ],
    "spelers": [
     "Leenen",
-    "M. van Gasselt"
+    "L. van Gasselt",
+    "M. van Gasselt",
+    "Ebus",
+    "Berendsen",
+    "H. van Gasselt",
+    "Breuers",
+    "Dielen",
+    "H. Paes"
    ],
-   "spelers_notitie": "Onvolledig: alleen de spelers die het verslag noemt. VVV miste Van Dijck, C. van Gasselt en Vullinghs. Vooraf aangekondigd (NVC 4-4-1914): Van Dijck; L. v. Gasselt, M. v. Gasselt; Ebus, Vullinghs, Berendse; C. v. Gasselt, H. v. Gasselt, Breuers, Dielen, Paes.",
+   "spelers_notitie": "Onvolledig: alleen de spelers die het verslag noemt. VVV miste Van Dijck, C. van Gasselt en Vullinghs. Vooraf aangekondigd (NVC 4-4-1914): Van Dijck; L. v. Gasselt, M. v. Gasselt; Ebus, Vullinghs, Berendse; C. v. Gasselt, H. v. Gasselt, Breuers, Dielen, Paes. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Van Dijck, C. van Gasselt en Vullinghs ontbraken volgens het verslag en zijn weggelaten; Leenen stond in het doel.",
    "note": "Oefenduel aan De Kraal als voorbereiding op de degradatiewedstrijden; ook MVV had invallers. VVV was het grootste deel van de wedstrijd aanvallend; een doelpunt werd wegens buitenspel afgekeurd.",
    "bronnen": [
     {
@@ -6228,12 +6245,20 @@
    "gf": 1,
    "ga": 3,
    "spelers": [
-    "Vink"
+    "Vink",
+    "L. van Gasselt",
+    "M. van Gasselt",
+    "H. van Gasselt",
+    "Berendsen",
+    "Chr. van Gasselt",
+    "Breuers",
+    "Dielen"
    ],
-   "spelers_notitie": "Onvolledig. VVV verscheen zonder Paes, Vullinghs, Van Dijck en Ebus; het verslag noemt alleen Janssen en Vink. Vooraf aangekondigd (NVC 11-4-1914): J. Delsing; L. v. Gasselt, M. v. Gasselt; Ebus, H. v. Gasselt, Berendse; C. v. Gasselt, Vullinghs, Breuers, Dielen, Paes.",
+   "spelers_notitie": "Onvolledig. VVV verscheen zonder Paes, Vullinghs, Van Dijck en Ebus; het verslag noemt alleen Janssen en Vink. Vooraf aangekondigd (NVC 11-4-1914): J. Delsing; L. v. Gasselt, M. v. Gasselt; Ebus, H. v. Gasselt, Berendse; C. v. Gasselt, Vullinghs, Breuers, Dielen, Paes. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Paes, Vullinghs en Ebus ontbraken volgens het verslag en zijn weggelaten.",
    "genoemd": {
     "VVV": [
-     "Janssen (voorhoede; vermoedelijk J. Janssen van het reserve-elftal)"
+     "Janssen (voorhoede; vermoedelijk J. Janssen van het reserve-elftal)",
+     "J. Delsing"
     ]
    },
    "note": "Internationaal oefenduel op tweede paasdag aan De Kraal tegen de Duitse eersteklasser Preussen uit Duisburg, die de dag ervoor in Apeldoorn tegen Robur et Velocitas had gespeeld. Scheidsrechter vermoedelijk Verstappen (aankondiging). De Duitsers wonnen verdiend.",
@@ -29132,9 +29157,23 @@
    "een_bron": true,
    "note": "Eerste oefenduel van het seizoen en het eerste duel met een Duitse club sinds de sportbetrekkingen na de interland Nederland–Duitsland waren verbroken. Keeper Weber verving Niessen. De Duitse midvoor (volgens het verslag Otten) maakte zes van de zeven Krefeldse doelpunten, onder meer de 1-3 vijf minuten voor rust.",
    "spelers": [
-    "Gijs Nass"
+    "Weber",
+    "Simons",
+    "Van Oyen",
+    "v.d. Horst",
+    "Schreurs",
+    "Pierre Bouten",
+    "Gijs Nass",
+    "Tusveld",
+    "Jan Hofstede"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Verslag: 'zoowel Nass als Schreurs [hebben] een partijtje geblazen om van te watertanden'. Keeper was Weber, niet Niessen zoals aangekondigd. Aangekondigde opstelling: Aangekondigd: Niessen; Simons, Heger; Van Oyen, v.d. Horst, Schreurs; Bouten, Nass, Tusveld, Hofstede, Holthuysen. Verslag: Weber in doel. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Verslag: 'zoowel Nass als Schreurs [hebben] een partijtje geblazen om van te watertanden'. Keeper was Weber, niet Niessen zoals aangekondigd. Aangekondigde opstelling: Aangekondigd: Niessen; Simons, Heger; Van Oyen, v.d. Horst, Schreurs; Bouten, Nass, Tusveld, Hofstede, Holthuysen. Verslag: Weber in doel. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Weber stond in het doel in plaats van Niessen (verslag).",
+   "genoemd": {
+    "VVV": [
+     "Heger",
+     "Holthuysen"
+    ]
+   }
   },
   {
    "seizoen": "1939-1940",
@@ -29269,9 +29308,23 @@
    "status": "bevestigd",
    "note": "Eerste ronde van het Zilveren Vos-toernooi van Quick op het Quick-terrein in Nijmegen. In het programma staat MVV als eerste genoemd. De tweede ronde (3 september 1939) is niet teruggevonden; vermoedelijk ging die niet door vanwege de mobilisatie.",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Simons",
+    "Schreurs",
+    "Van Oyen",
+    "v.d. Horst",
+    "Pierre Bouten",
+    "Gijs Nass",
+    "Tusveld",
+    "Jan Hofstede"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Zilveren Vos-toernooi, 1e ronde, op het terrein van Quick in Nijmegen. Tusveld scoorde uit een pass van Nass. De volgende ronde (3 september) ging door de mobilisatie waarschijnlijk niet door. Aangekondigde opstelling: Niessen; Simons, Schreurs; Van Oyen, v.d. Horst, J. Heger; Bouten, Nass, Tusveld, Hofstede, Holthuysen. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Zilveren Vos-toernooi, 1e ronde, op het terrein van Quick in Nijmegen. Tusveld scoorde uit een pass van Nass. De volgende ronde (3 september) ging door de mobilisatie waarschijnlijk niet door. Aangekondigde opstelling: Niessen; Simons, Schreurs; Van Oyen, v.d. Horst, J. Heger; Bouten, Nass, Tusveld, Hofstede, Holthuysen. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "J. Heger",
+     "Holthuysen"
+    ]
+   }
   },
   {
    "seizoen": "1939-1940",
@@ -29987,9 +30040,16 @@
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Simons",
+    "Jan Heger",
+    "v.d. Horst",
+    "Schreurs",
+    "Pierre Bouten",
+    "Gijs Nass",
+    "Tusveld"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: NVC: 'nu Schreurs en Nass van de partij zijn' komt VVV compleet uit. Nass kopt de 3-0 in. Aangekondigde opstelling: Niessen; Simons, M. Holthuysen; Jan Heger, v.d. Horst, Schreurs; Bouten, Nass, Tusveld, Jos. Heger, T. Holthuysen. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Gijs Nass volgens de krant: NVC: 'nu Schreurs en Nass van de partij zijn' komt VVV compleet uit. Nass kopt de 3-0 in. Aangekondigde opstelling: Niessen; Simons, M. Holthuysen; Jan Heger, v.d. Horst, Schreurs; Bouten, Nass, Tusveld, Jos. Heger, T. Holthuysen. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
    "ev": [
     {
      "v": 1,
@@ -29999,7 +30059,14 @@
      ],
      "p": "Gijs Nass"
     }
-   ]
+   ],
+   "genoemd": {
+    "VVV": [
+     "M. Holthuysen",
+     "Jos. Heger",
+     "T. Holthuysen"
+    ]
+   }
   },
   {
    "seizoen": "1939-1940",
@@ -30538,10 +30605,24 @@
    ],
    "status": "bevestigd",
    "note": "Opening van het thuisseizoen aan De Kraal tegen de eersteklasser MVV. VVV miste Tusveld en beide backs (Simons en Holthuysen); Van Leersum, Gaal en Huskens vielen in.",
-   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass. Het verslag noemt alleen Tusveld, Simons en M. Holthuysen als afwezig (Van Leersum, Gaal en Huskens vielen in). Aangekondigd: Aangekondigd: Niessen; Simons, M. Holthuysen; Van Leersum, v.d. Horst, Schreurs; Bouten, Nass, Jan Heger, Jos. Heger, F. Holthuysen.",
+   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass. Het verslag noemt alleen Tusveld, Simons en M. Holthuysen als afwezig (Van Leersum, Gaal en Huskens vielen in). Aangekondigd: Aangekondigd: Niessen; Simons, M. Holthuysen; Van Leersum, v.d. Horst, Schreurs; Bouten, Nass, Jan Heger, Jos. Heger, F. Holthuysen. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Simons en M. Holthuysen ontbraken volgens het verslag; Gaal en Huskens vielen in (wie op welke plaats is niet bekend).",
    "spelers": [
-    "Gijs Nass"
-   ]
+    "Johan Niessen",
+    "Gaal",
+    "Huskens",
+    "Van Leersum",
+    "v.d. Horst",
+    "Schreurs",
+    "Pierre Bouten",
+    "Gijs Nass",
+    "Jan Heger"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Jos. Heger",
+     "F. Holthuysen"
+    ]
+   }
   },
   {
    "seizoen": "1940-1941",
@@ -30590,10 +30671,24 @@
    "status": "één bron",
    "een_bron": true,
    "note": "Oefenduel aan De Kraal tussen twee kampioenen, bij grote hitte. Bleijerheide was technisch beter; de VVV-verdediging hield lang stand.",
-   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass als midvoor; het verslag noemt hem niet. Aangekondigd: Niessen; Schreurs, Gaal; Huskens, v.d. Horst, Van Leersum; Holthuysen, Jan Heger, Nass, Jos Heger, Bouten.",
+   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass als midvoor; het verslag noemt hem niet. Aangekondigd: Niessen; Schreurs, Gaal; Huskens, v.d. Horst, Van Leersum; Holthuysen, Jan Heger, Nass, Jos Heger, Bouten. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
    "spelers": [
-    "Gijs Nass"
-   ]
+    "Johan Niessen",
+    "Schreurs",
+    "Gaal",
+    "Huskens",
+    "v.d. Horst",
+    "Van Leersum",
+    "Jan Heger",
+    "Gijs Nass",
+    "Pierre Bouten"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Holthuysen",
+     "Jos Heger"
+    ]
+   }
   },
   {
    "seizoen": "1940-1941",
@@ -30651,10 +30746,24 @@
    "status": "één bron",
    "een_bron": true,
    "note": "Oefenduel aan De Kraal tegen de eersteklasser Eindhoven; verdiende zege voor de gasten. Hofstede speelde midvoor.",
-   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass; het verslag noemt hem niet. Aangekondigd: Niessen; H. Holthuysen, Gaal; Jan Heger, v.d. Horst, Schreurs; Holthuysen, Jos. Heger, Hofstede, Nass, Bouten.",
+   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass; het verslag noemt hem niet. Aangekondigd: Niessen; H. Holthuysen, Gaal; Jan Heger, v.d. Horst, Schreurs; Holthuysen, Jos. Heger, Hofstede, Nass, Bouten. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
    "spelers": [
-    "Gijs Nass"
-   ]
+    "Johan Niessen",
+    "Gaal",
+    "Jan Heger",
+    "v.d. Horst",
+    "Schreurs",
+    "Jan Hofstede",
+    "Gijs Nass",
+    "Pierre Bouten"
+   ],
+   "genoemd": {
+    "VVV": [
+     "H. Holthuysen",
+     "Holthuysen",
+     "Jos. Heger"
+    ]
+   }
   },
   {
    "seizoen": "1940-1941",
@@ -30791,10 +30900,23 @@
    "status": "één bron",
    "een_bron": true,
    "note": "Return tegen PSV aan De Kraal; vooral voor rust een fraaie wedstrijd. Volgens de krant verloor VVV door een verkeerde opstelling.",
-   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Verheggen-trofee aan de Kraal. Aangekondigd met Nass; verslag noemt hem niet. Aangekondigd: M. Holthuysen; Gaal, Schreurs; v.d. Horst, Heger; F. Holthuysen, Hofstede, Munten, Nass, Bouten (volgorde onzeker; schema).",
+   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Verheggen-trofee aan de Kraal. Aangekondigd met Nass; verslag noemt hem niet. Aangekondigd: M. Holthuysen; Gaal, Schreurs; v.d. Horst, Heger; F. Holthuysen, Hofstede, Munten, Nass, Bouten (volgorde onzeker; schema). Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. De aankondiging noemt tien namen.",
    "spelers": [
-    "Gijs Nass"
-   ]
+    "Gaal",
+    "Schreurs",
+    "v.d. Horst",
+    "Jan Hofstede",
+    "Munten",
+    "Gijs Nass",
+    "Pierre Bouten"
+   ],
+   "genoemd": {
+    "VVV": [
+     "M. Holthuysen",
+     "Heger",
+     "F. Holthuysen"
+    ]
+   }
   },
   {
    "seizoen": "1940-1941",
@@ -30964,9 +31086,23 @@
    ],
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Johan Niessen",
+    "Gaal",
+    "v.d. Horst",
+    "Schreurs",
+    "Pierre Bouten",
+    "Gijs Nass",
+    "Jan Hofstede"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aangekondigde opstelling met Nass; verslag: 'Nass en Hofstede geven af en toe stevige schoten'. Aangekondigde opstelling: J. Niessen; M. Holthuysen, H. Gaal; J. Heger, R. v.d. Horst, L. Schreurs; P. Bouten, G. Nass, J. Hofstede, Jos. Heger, Th. Holthuysen. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aangekondigde opstelling met Nass; verslag: 'Nass en Hofstede geven af en toe stevige schoten'. Aangekondigde opstelling: J. Niessen; M. Holthuysen, H. Gaal; J. Heger, R. v.d. Horst, L. Schreurs; P. Bouten, G. Nass, J. Hofstede, Jos. Heger, Th. Holthuysen. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
+   "genoemd": {
+    "VVV": [
+     "M. Holthuysen",
+     "J. Heger",
+     "Jos. Heger",
+     "Th. Holthuysen"
+    ]
+   }
   },
   {
    "seizoen": "1940-1941",
@@ -34433,10 +34569,27 @@
      ]
     }
    ],
-   "spelers_notitie": "Alleen aangekondigd: Lamberights; M. Holthuysen, Schreurs; Van Rooij, Van Oijen, Huijs; Joosten, Nass, Van der Veen, Kliphuis, Verbruggen. Of Gijs Nass speelde is onbekend.",
+   "spelers_notitie": "Alleen aangekondigd: Lamberights; M. Holthuysen, Schreurs; Van Rooij, Van Oijen, Huijs; Joosten, Nass, Van der Veen, Kliphuis, Verbruggen. Of Gijs Nass speelde is onbekend. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Geen verslag met namen gevonden.",
    "status": "één bron",
    "een_bron": true,
-   "note": "KNVB-beker 1943, voorcompetitie."
+   "note": "KNVB-beker 1943, voorcompetitie.",
+   "spelers": [
+    "Lamberights",
+    "Schreurs",
+    "Van Oyen",
+    "Huys",
+    "Joosten",
+    "Gijs Nass",
+    "Van der Veen",
+    "Kliphuis",
+    "Nol Verbruggen"
+   ],
+   "genoemd": {
+    "VVV": [
+     "M. Holthuysen",
+     "Van Rooij"
+    ]
+   }
   },
   {
    "seizoen": "1942-1943",
@@ -36050,9 +36203,17 @@
    "tp": "A",
    "c": "P",
    "spelers": [
-    "Gijs Nass"
+    "Hay Brinkman",
+    "Van Leersum",
+    "Schreurs",
+    "Van Oyen",
+    "Gijs Nass",
+    "Joosten",
+    "Rouleaux",
+    "Kliphuis",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aangekondigde opstelling met Nass; hij maakt in de 37e minuut de 2-0. Aangekondigde opstelling: Brinkman; Van Leersum, Schreurs; Van Roij, Van Ooijen, Jos. Heger; Nass, Joosten, Rouleaux, Kliphuis, Carlier. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Gijs Nass volgens de krant: Aangekondigde opstelling met Nass; hij maakt in de 37e minuut de 2-0. Aangekondigde opstelling: Brinkman; Van Leersum, Schreurs; Van Roij, Van Ooijen, Jos. Heger; Nass, Joosten, Rouleaux, Kliphuis, Carlier. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
    "ev": [
     {
      "v": 1,
@@ -36063,7 +36224,13 @@
      ],
      "p": "Gijs Nass"
     }
-   ]
+   ],
+   "genoemd": {
+    "VVV": [
+     "Van Roij",
+     "Jos. Heger"
+    ]
+   }
   },
   {
    "d": "1944-05-06",
@@ -36284,11 +36451,25 @@
     }
    ],
    "spelers": [
-    "Gijs Nass"
+    "Kluitenberg",
+    "Grothausen",
+    "Schreurs",
+    "Kliphuis",
+    "Van Oyen",
+    "Gijs Nass",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: In Sevenum. Aangekondigd met Nass als spil; later: 'Van Oyen speelde midvoor en Nass was spil ... het werd 11-0'. Aangekondigde opstelling: Kluytenberg; M. Holthuysen, J. Grothausen; Van Roy, Nass, Schreurs; Kliphuis, Willems, Van Oyen, Jos. Heger, Carlier. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig.",
+   "spelers_notitie": "Gijs Nass volgens de krant: In Sevenum. Aangekondigd met Nass als spil; later: 'Van Oyen speelde midvoor en Nass was spil ... het werd 11-0'. Aangekondigde opstelling: Kluytenberg; M. Holthuysen, J. Grothausen; Van Roy, Nass, Schreurs; Kliphuis, Willems, Van Oyen, Jos. Heger, Carlier. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Kluytenberg is Kluitenberg, J. Grothausen is Grothausen.",
    "status": "bevestigd",
-   "note": "Oefenwedstrijd in Sevenum; Van Oyen speelde midvoor en Nass spil."
+   "note": "Oefenwedstrijd in Sevenum; Van Oyen speelde midvoor en Nass spil.",
+   "genoemd": {
+    "VVV": [
+     "M. Holthuysen",
+     "Van Roy",
+     "Willems",
+     "Jos. Heger"
+    ]
+   }
   },
   {
    "seizoen": "1944-1945",
@@ -36482,7 +36663,7 @@
       1,
       2
      ],
-     "p": "Verbruggen"
+     "p": "Nol Verbruggen"
     },
     {
      "v": 0,
@@ -36543,7 +36724,11 @@
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
-   }
+   },
+   "spelers": [
+    "Nol Verbruggen"
+   ],
+   "spelers_notitie": "Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Nol Verbruggen."
   },
   {
    "seizoen": "1945-1946",
@@ -36598,9 +36783,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Kliphuis"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Schoten van Verbruggen, Van der Velden, Nass en Kliphuis gaan naast en over. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Schoten van Verbruggen, Van der Velden, Nass en Kliphuis gaan naast en over. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Kliphuis."
   },
   {
    "seizoen": "1945-1946",
@@ -36731,7 +36917,7 @@
       1,
       1
      ],
-     "p": "v Veen",
+     "p": "Van der Veen",
      "f": "pen"
     },
     {
@@ -36788,7 +36974,7 @@
       6,
       3
      ],
-     "p": "Verbruggen"
+     "p": "Nol Verbruggen"
     },
     {
      "v": 0,
@@ -36809,7 +36995,13 @@
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
-   }
+   },
+   "spelers": [
+    "Van der Veen",
+    "Joosten",
+    "Nol Verbruggen"
+   ],
+   "spelers_notitie": "Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Van der Veen, Joosten, Nol Verbruggen."
   },
   {
    "seizoen": "1945-1946",
@@ -36869,7 +37061,7 @@
       2,
       0
      ],
-     "p": "Verbruggen"
+     "p": "Nol Verbruggen"
     },
     {
      "v": 0,
@@ -36885,7 +37077,7 @@
       3,
       1
      ],
-     "p": "Verbruggen"
+     "p": "Nol Verbruggen"
     },
     {
      "v": 1,
@@ -36900,9 +37092,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Nol Verbruggen",
+    "Joosten"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt na twintig minuten de 1-0 en geeft de bal aan voor de 3-1 van Verbruggen. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt na twintig minuten de 1-0 en geeft de bal aan voor de 3-1 van Verbruggen. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Nol Verbruggen, Joosten."
   },
   {
    "seizoen": "1945-1946",
@@ -36958,7 +37152,7 @@
       1,
       2
      ],
-     "p": "Verbruggen",
+     "p": "Nol Verbruggen",
      "f": "pen"
     },
     {
@@ -36974,9 +37168,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Nol Verbruggen"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass knalt keihard in; Jacobs redt. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass knalt keihard in; Jacobs redt. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Nol Verbruggen."
   },
   {
    "seizoen": "1945-1946",
@@ -37017,7 +37212,7 @@
       0,
       1
      ],
-     "p": "Verbruggen"
+     "p": "Nol Verbruggen"
     },
     {
      "v": 1,
@@ -37040,9 +37235,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Nol Verbruggen"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 0-2 en de 0-3. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 0-2 en de 0-3. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Nol Verbruggen."
   },
   {
    "seizoen": "1945-1946",
@@ -37077,7 +37273,7 @@
       1,
       2
      ],
-     "p": "v Veen"
+     "p": "Van der Veen"
     },
     {
      "v": 0,
@@ -37095,7 +37291,11 @@
      "url": "https://www.voetbalarchieven.nl/competitie/1e-klasse-zuid-ii-1945-1946/"
     }
    ],
-   "status": "één bron"
+   "status": "één bron",
+   "spelers": [
+    "Van der Veen"
+   ],
+   "spelers_notitie": "Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Van der Veen."
   },
   {
    "seizoen": "1945-1946",
@@ -37136,7 +37336,7 @@
       0,
       1
      ],
-     "p": "Verbruggen"
+     "p": "Nol Verbruggen"
     },
     {
      "v": 0,
@@ -37183,9 +37383,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Nol Verbruggen"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Middenvoor Nass maakt de 1-3 en vlak voor tijd de laatste. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Middenvoor Nass maakt de 1-3 en vlak voor tijd de laatste. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Nol Verbruggen."
   },
   {
    "seizoen": "1945-1946",
@@ -37240,9 +37441,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Kliphuis"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass in duel met de keeper; Kliphuis scoort in het lege doel. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass in duel met de keeper; Kliphuis scoort in het lege doel. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Kliphuis."
   },
   {
    "seizoen": "1945-1946",
@@ -37319,7 +37521,7 @@
       0,
       1
      ],
-     "p": "Verbruggen"
+     "p": "Nol Verbruggen"
     },
     {
      "v": 1,
@@ -37327,7 +37529,7 @@
       0,
       2
      ],
-     "p": "v Veen"
+     "p": "Van der Veen"
     },
     {
      "v": 1,
@@ -37335,7 +37537,7 @@
       0,
       3
      ],
-     "p": "Nass"
+     "p": "Gijs Nass"
     },
     {
      "v": 0,
@@ -37380,7 +37582,13 @@
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
-   }
+   },
+   "spelers": [
+    "Nol Verbruggen",
+    "Van der Veen",
+    "Gijs Nass"
+   ],
+   "spelers_notitie": "Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Nol Verbruggen, Van der Veen, Gijs Nass."
   },
   {
    "seizoen": "1945-1946",
@@ -37468,9 +37676,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Kliphuis"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt van grote afstand de 2-2; een eerder doelpunt van hem wordt afgekeurd. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt van grote afstand de 2-2; een eerder doelpunt van hem wordt afgekeurd. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Kliphuis."
   },
   {
    "seizoen": "1945-1946",
@@ -37592,9 +37801,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Joosten"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Tweede Paasdag. Nass maakt de 1-1, kopt de 3-1 in en maakt de 4-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Tweede Paasdag. Nass maakt de 1-1, kopt de 3-1 in en maakt de 4-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Joosten."
   },
   {
    "seizoen": "1945-1946",
@@ -37656,7 +37866,7 @@
       0,
       1
      ],
-     "p": "vd Veen"
+     "p": "Van der Veen"
     },
     {
      "v": 1,
@@ -37664,7 +37874,7 @@
       0,
       2
      ],
-     "p": "vd Veen"
+     "p": "Van der Veen"
     },
     {
      "v": 1,
@@ -37695,9 +37905,12 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Van der Veen",
+    "Joosten",
+    "Kliphuis"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Van der Veen breekt in combinatie met Nass en Joosten door: 0-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Van der Veen breekt in combinatie met Nass en Joosten door: 0-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Van der Veen, Joosten, Kliphuis."
   },
   {
    "seizoen": "1945-1946",
@@ -37754,7 +37967,7 @@
       2,
       1
      ],
-     "p": "Verbruggen"
+     "p": "Nol Verbruggen"
     },
     {
      "v": 1,
@@ -37777,9 +37990,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Nol Verbruggen",
+    "Joosten"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt twee minuten na rust uit een scrimmage de 1-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt twee minuten na rust uit een scrimmage de 1-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Nol Verbruggen, Joosten."
   },
   {
    "seizoen": "1945-1946",
@@ -39839,7 +40054,7 @@
       1,
       0
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 1,
@@ -39878,9 +40093,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt na een half uur de 2-0 (een andere krant geeft hem ook een tweede doelpunt). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt na een half uur de 2-0 (een andere krant geeft hem ook een tweede doelpunt). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers, Carlier."
   },
   {
    "seizoen": "1948-1949",
@@ -40254,9 +40471,10 @@
    },
    "spelers": [
     "Jeu Lommen",
-    "Gijs Nass"
+    "Gijs Nass",
+    "Carlier"
    ],
-   "spelers_notitie": "Doelpuntenmaker 'Lommen' is Jeu Lommen (besluit Dave 06-12-2026; foto Gemeentearchief Venlo 1951 als VVV-speler). Gijs Nass volgens de krant: Een doelpunt van Nass telt niet: het eindsignaal had al geklonken. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Doelpuntenmaker 'Lommen' is Jeu Lommen (besluit Dave 06-12-2026; foto Gemeentearchief Venlo 1951 als VVV-speler). Gijs Nass volgens de krant: Een doelpunt van Nass telt niet: het eindsignaal had al geklonken. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier."
   },
   {
    "seizoen": "1948-1949",
@@ -40404,7 +40622,7 @@
       1,
       0
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 1,
@@ -40420,9 +40638,10 @@
    },
    "spelers": [
     "Jan Klaassens",
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Eerste competitie Duel voor jan klaassen Gijs Nass volgens de krant: 'De intelligente Nass'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Eerste competitie Duel voor jan klaassen Gijs Nass volgens de krant: 'De intelligente Nass'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
   },
   {
    "seizoen": "1948-1949",
@@ -40527,10 +40746,24 @@
    "src": {
     "ev": "voetbalarchieven.nl"
    },
-   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass; de verslagen noemen hem niet. Aangekondigd: Aangekondigd: Brinkman; Schreurs, Holthuysen; Sampers, Deckers, Joosten; Carlier, Nass, Lommen, Heger, Sijbers.",
+   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass; de verslagen noemen hem niet. Aangekondigd: Aangekondigd: Brinkman; Schreurs, Holthuysen; Sampers, Deckers, Joosten; Carlier, Nass, Lommen, Heger, Sijbers. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
    "spelers": [
-    "Gijs Nass"
-   ]
+    "Hay Brinkman",
+    "Schreurs",
+    "Sampers",
+    "Joosten",
+    "Carlier",
+    "Gijs Nass",
+    "Jeu Lommen",
+    "Jeu Sijbers"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Holthuysen",
+     "Deckers",
+     "Heger"
+    ]
+   }
   },
   {
    "seizoen": "1948-1949",
@@ -40601,9 +40834,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Schreurs"
    ],
-   "spelers_notitie": "Gijs Nass volgens het Dagblad voor Noord-Limburg (17-1-1949): 'benutte Nas op meesterlijke wijze een vrije schop' (1-3). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens het Dagblad voor Noord-Limburg (17-1-1949): 'benutte Nas op meesterlijke wijze een vrije schop' (1-3). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Schreurs."
   },
   {
    "seizoen": "1948-1949",
@@ -40976,16 +41210,17 @@
       1,
       2
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass schiet een voorzet van Carlier in de 15e minuut in: 0-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass schiet een voorzet van Carlier in de 15e minuut in: 0-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
   },
   {
    "seizoen": "1948-1949",
@@ -41065,9 +41300,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 0-1 en later nog een doelpunt. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 0-1 en later nog een doelpunt. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier."
   },
   {
    "seizoen": "1948-1949",
@@ -41578,7 +41814,7 @@
       1,
       0
      ],
-     "p": "Klaassens"
+     "p": "Jan Klaassens"
     },
     {
      "v": 0,
@@ -41594,16 +41830,17 @@
       2,
       1
      ],
-     "p": "Klaassens"
+     "p": "Jan Klaassens"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Klaassens"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass geeft de pass voor de 1-0 van Klaassens. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass geeft de pass voor de 1-0 van Klaassens. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Klaassens."
   },
   {
    "seizoen": "1949-1950",
@@ -41750,7 +41987,7 @@
       2,
       0
      ],
-     "p": "Klaassens"
+     "p": "Jan Klaassens"
     },
     {
      "v": 0,
@@ -41789,9 +42026,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Klaassens",
+    "Backus"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Rechtsbinnen Nass maakt na tien minuten de 1-0 en vlak voor rust de 3-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Rechtsbinnen Nass maakt na tien minuten de 1-0 en vlak voor rust de 3-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Klaassens, Backus."
   },
   {
    "seizoen": "1949-1950",
@@ -41849,9 +42088,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Doelman Jacobs belet linksbinnen Nass twee minuten voor tijd de 2-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Doelman Jacobs belet linksbinnen Nass twee minuten voor tijd de 2-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier."
   },
   {
    "seizoen": "1949-1950",
@@ -42058,7 +42298,7 @@
       0,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -42089,9 +42329,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass maakt in de 7e minuut de 0-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass maakt in de 7e minuut de 0-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Carlier."
   },
   {
    "seizoen": "1949-1950",
@@ -42134,7 +42376,7 @@
       0,
       1
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -42157,9 +42399,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Backus"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass geeft de pass voor de 0-1 en de 0-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass geeft de pass voor de 0-1 en de 0-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Backus."
   },
   {
    "seizoen": "1949-1950",
@@ -42210,7 +42454,7 @@
       1,
       1
      ],
-     "p": "Klaassens"
+     "p": "Jan Klaassens"
     },
     {
      "v": 0,
@@ -42235,7 +42479,7 @@
       3,
       2
      ],
-     "p": "Klaassens"
+     "p": "Jan Klaassens"
     },
     {
      "v": 0,
@@ -42249,9 +42493,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Klaassens",
+    "Sampers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass en Carlier beuken voortdurend op het Sittardse doel. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass en Carlier beuken voortdurend op het Sittardse doel. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Klaassens, Sampers."
   },
   {
    "seizoen": "1949-1950",
@@ -42302,7 +42548,7 @@
       2,
       0
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -42317,9 +42563,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Een doelpunt van Carlier uit een voorzet van Nass wordt afgekeurd. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Een doelpunt van Carlier uit een voorzet van Nass wordt afgekeurd. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1949-1950",
@@ -42398,7 +42645,7 @@
       2,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -42414,7 +42661,7 @@
       4,
       2
      ],
-     "p": "Klaassens"
+     "p": "Jan Klaassens"
     },
     {
      "v": 0,
@@ -42446,7 +42693,7 @@
       7,
       3
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -42454,7 +42701,7 @@
       8,
       3
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -42469,9 +42716,12 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Sampers",
+    "Pierre van Rhee",
+    "Jan Klaassens"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt uit een scrimmage de 3-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt uit een scrimmage de 3-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Sampers, Pierre van Rhee, Jan Klaassens."
   },
   {
    "seizoen": "1949-1950",
@@ -42674,7 +42924,7 @@
       2,
       0
      ],
-     "p": "Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -42705,9 +42955,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Sampers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 1-0. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 1-0. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Sampers."
   },
   {
    "seizoen": "1949-1950",
@@ -42783,9 +43035,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass neemt een strafschop te zacht; Wouters houdt hem. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass neemt een strafschop te zacht; Wouters houdt hem. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier."
   },
   {
    "seizoen": "1949-1950",
@@ -42904,16 +43157,17 @@
       1,
       1
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Een kopbal van Gijs Nass stuit op Daniels af. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Een kopbal van Gijs Nass stuit op Daniels af. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1949-1950",
@@ -42995,7 +43249,7 @@
       0,
       1
      ],
-     "p": "Verbruggen"
+     "p": "Nol Verbruggen"
     },
     {
      "v": 1,
@@ -43003,7 +43257,7 @@
       0,
       2
      ],
-     "p": "Verbruggen"
+     "p": "Nol Verbruggen"
     },
     {
      "v": 1,
@@ -43018,9 +43272,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Nol Verbruggen",
+    "Backus"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass gaat zelf midvoor spelen. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass gaat zelf midvoor spelen. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Nol Verbruggen, Backus."
   },
   {
    "seizoen": "1949-1950",
@@ -43240,9 +43496,22 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Jeu Lommen",
+    "Schreurs",
+    "Jan Klaassens",
+    "Jeu Sijbers",
+    "Backus",
+    "Pierre van Rhee",
+    "Gijs Nass",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aangekondigd met Nass; 'de onvermoeibare zwoeger Gijs Nass' geeft de bal voor het doelpunt van Backus. Aangekondigde opstelling: Aangekondigd: ...; Lommen, Schreurs; Heger, Deckers, Klaassens; Sijbers, Backus, Van Rhee, Nass, Carlier. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aangekondigd met Nass; 'de onvermoeibare zwoeger Gijs Nass' geeft de bal voor het doelpunt van Backus. Aangekondigde opstelling: Aangekondigd: ...; Lommen, Schreurs; Heger, Deckers, Klaassens; Sijbers, Backus, Van Rhee, Nass, Carlier. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. De doelman staat niet in de aankondiging.",
+   "genoemd": {
+    "VVV": [
+     "Heger",
+     "Deckers"
+    ]
+   }
   },
   {
    "seizoen": "1950-1951",
@@ -43286,7 +43555,7 @@
       1,
       0
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 0,
@@ -43309,9 +43578,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'Nass is nog altijd de nuttige schakelspeler'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'Nass is nog altijd de nuttige schakelspeler'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
   },
   {
    "seizoen": "1950-1951",
@@ -43380,7 +43650,7 @@
       1,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -43388,7 +43658,7 @@
       1,
       3
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -43404,7 +43674,7 @@
       2,
       4
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -43427,9 +43697,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'Nass bleek nog steeds de grote strateeg'. De Telegraaf noemt hem bij de doelpuntenmakers, een andere krant geeft alle vier de VVV-doelpunten aan Van Rhee: niet meegeteld. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'Nass bleek nog steeds de grote strateeg'. De Telegraaf noemt hem bij de doelpuntenmakers, een andere krant geeft alle vier de VVV-doelpunten aan Van Rhee: niet meegeteld. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1950-1951",
@@ -43501,7 +43772,7 @@
       3,
       0
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -43509,7 +43780,7 @@
       4,
       0
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -43532,9 +43803,12 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Backus",
+    "Carlier",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass kopt een hoekschop van Sijbers in: 5-0. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass kopt een hoekschop van Sijbers in: 5-0. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Backus, Carlier, Pierre van Rhee."
   },
   {
    "seizoen": "1950-1951",
@@ -43586,7 +43860,7 @@
       1,
       1
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -43594,7 +43868,7 @@
       1,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -43609,9 +43883,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass kopt naast en schiet hard op doel. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass kopt naast en schiet hard op doel. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1950-1951",
@@ -43658,9 +43933,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Een lage schuiver van Nass gaat rakelings naast. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Een lage schuiver van Nass gaat rakelings naast. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier."
   },
   {
    "seizoen": "1950-1951",
@@ -43704,7 +43980,7 @@
       0,
       1
      ],
-     "p": "Klaassens"
+     "p": "Jan Klaassens"
     },
     {
      "v": 0,
@@ -43735,9 +44011,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Klaassens",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass en Heger hinken over het veld; Nass schiet van te grote afstand. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass en Heger hinken over het veld; Nass schiet van te grote afstand. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Klaassens, Carlier."
   },
   {
    "seizoen": "1950-1951",
@@ -43785,7 +44063,7 @@
       2,
       0
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -43793,7 +44071,7 @@
       3,
       0
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 0,
@@ -43808,9 +44086,12 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Carlier",
+    "Pierre van Rhee",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass geeft de pass voor het tweede doelpunt van Van Rhee. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass geeft de pass voor het tweede doelpunt van Van Rhee. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier, Pierre van Rhee, Jeu Sijbers."
   },
   {
    "seizoen": "1950-1951",
@@ -43893,9 +44174,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Carlier en Nass stellen doelman Schotanus op de proef. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Carlier en Nass stellen doelman Schotanus op de proef. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier."
   },
   {
    "seizoen": "1950-1951",
@@ -43947,7 +44229,7 @@
       2,
       0
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -43978,9 +44260,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Carlier",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: De kanthalves Klaassens en Gijs Nass zijn de uitblinkers. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: De kanthalves Klaassens en Gijs Nass zijn de uitblinkers. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier, Pierre van Rhee."
   },
   {
    "seizoen": "1950-1951",
@@ -44024,7 +44308,7 @@
       0,
       1
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -44079,9 +44363,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass kogelt in de uiterste hoek; de doelman redt. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass kogelt in de uiterste hoek; de doelman redt. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Carlier."
   },
   {
    "seizoen": "1950-1951",
@@ -44125,16 +44411,17 @@
       1,
       0
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass krijgt direct na het beginsignaal twee kansen. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass krijgt direct na het beginsignaal twee kansen. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1950-1951",
@@ -44186,7 +44473,7 @@
       1,
       1
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -44215,9 +44502,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass schiet rakelings naast. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass schiet rakelings naast. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1950-1951",
@@ -44273,7 +44561,7 @@
       1,
       0
      ],
-     "p": "Klaassens"
+     "p": "Jan Klaassens"
     },
     {
      "v": 0,
@@ -44296,9 +44584,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Klaassens"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass schiet een door Jacobs weggestompte bal in: 2-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass schiet een door Jacobs weggestompte bal in: 2-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Klaassens."
   },
   {
    "seizoen": "1950-1951",
@@ -44342,7 +44631,7 @@
       0,
       1
      ],
-     "p": "Klaassens"
+     "p": "Jan Klaassens"
     },
     {
      "v": 1,
@@ -44358,7 +44647,7 @@
       0,
       3
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 1,
@@ -44366,16 +44655,20 @@
       0,
       4
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Klaassens",
+    "Carlier",
+    "Jeu Sijbers",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Van Rhee benut een voorzet van Nass. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Van Rhee benut een voorzet van Nass. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Klaassens, Carlier, Jeu Sijbers, Pierre van Rhee."
   },
   {
    "seizoen": "1950-1951",
@@ -44435,16 +44728,17 @@
       1,
       2
      ],
-     "p": "Klaassens"
+     "p": "Jan Klaassens"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Klaassens"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass schiet een vrije trap tegen de paal. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass schiet een vrije trap tegen de paal. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Klaassens."
   },
   {
    "seizoen": "1950-1951",
@@ -44503,9 +44797,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Carlier",
+    "Backus"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'Nass als de grote strateeg'; hij geeft de pass voor de 0-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'Nass als de grote strateeg'; hij geeft de pass voor de 0-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier, Backus."
   },
   {
    "seizoen": "1950-1951",
@@ -44559,7 +44855,7 @@
       1,
       0
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -44575,7 +44871,7 @@
       2,
       1
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 1,
@@ -44590,9 +44886,12 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Jeu Sijbers",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Volgens het Dagblad voor Noord-Limburg viel Nass uit en werd hij vervangen door Teeuwen; De Zuid-Limburger geeft hem de 3-1. Niet meegeteld. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Volgens het Dagblad voor Noord-Limburg viel Nass uit en werd hij vervangen door Teeuwen; De Zuid-Limburger geeft hem de 3-1. Niet meegeteld. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jeu Sijbers, Carlier."
   },
   {
    "seizoen": "1950-1951",
@@ -44644,7 +44943,7 @@
       1,
       1
      ],
-     "p": "Sijbers",
+     "p": "Jeu Sijbers",
      "f": "pen"
     },
     {
@@ -44675,7 +44974,11 @@
    "src": {
     "ev": "voetbalarchieven.nl"
    },
-   "spelers_notitie": "Gijs Nass speelde niet mee: 'Gehandicapt door het gemis van hun strateeg Nass'."
+   "spelers_notitie": "Gijs Nass speelde niet mee: 'Gehandicapt door het gemis van hun strateeg Nass'. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers, Carlier.",
+   "spelers": [
+    "Jeu Sijbers",
+    "Carlier"
+   ]
   },
   {
    "seizoen": "1950-1951",
@@ -44727,7 +45030,7 @@
       1,
       1
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 1,
@@ -44751,7 +45054,7 @@
       3,
       2
      ],
-     "p": "Sijbers",
+     "p": "Jeu Sijbers",
      "f": "pen"
     },
     {
@@ -44767,9 +45070,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers",
+    "Backus"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Een harde kopbal van Nass wordt gestopt. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Een harde kopbal van Nass wordt gestopt. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers, Backus."
   },
   {
    "seizoen": "1950-1951",
@@ -44817,9 +45122,23 @@
    "rd": "21e speelronde",
    "status": "bevestigd",
    "spelers": [
-    "Gijs Nass"
+    "Sef Tilmans",
+    "Jeu Lommen",
+    "Schreurs",
+    "Leen Deckers",
+    "Jan Klaassens",
+    "Jeu Sijbers",
+    "Backus",
+    "Pierre van Rhee",
+    "Gijs Nass",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aangekondigde opstelling met Nass; 'Gijs Nass en Klaassens blonken uit'. Aangekondigde opstelling: J. Tilmans; M. Lommen, L. Schreurs; W. Heger, L. Deckers, J. Klaassens; M. Sijbers, K. Backus, P. van Rhee, G. Nass, B. Carlier. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aangekondigde opstelling met Nass; 'Gijs Nass en Klaassens blonken uit'. Aangekondigde opstelling: J. Tilmans; M. Lommen, L. Schreurs; W. Heger, L. Deckers, J. Klaassens; M. Sijbers, K. Backus, P. van Rhee, G. Nass, B. Carlier. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. J. Tilmans is Sef Tilmans, M. Lommen Jeu Lommen, M. Sijbers Jeu Sijbers, K. Backus Backus (voornaam onbekend).",
+   "genoemd": {
+    "VVV": [
+     "W. Heger"
+    ]
+   }
   },
   {
    "seizoen": "1950-1951",
@@ -44875,16 +45194,17 @@
       1,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass schiet in de laatste minuten alleen voor de doelman naast. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass schiet in de laatste minuten alleen voor de doelman naast. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1950-1951",
@@ -45315,7 +45635,7 @@
       2,
       0
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -45323,7 +45643,7 @@
       3,
       0
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -45338,9 +45658,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Carlier",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aangekondigd met Nass; Sijbers zet voor uit een pass van Nass (3-0). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aangekondigd met Nass; Sijbers zet voor uit een pass van Nass (3-0). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier, Pierre van Rhee."
   },
   {
    "seizoen": "1951-1952",
@@ -45399,9 +45721,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'Technicus Gijs Nass'; het binnentrio Verberk-Nass-Carlier. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'Technicus Gijs Nass'; het binnentrio Verberk-Nass-Carlier. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier."
   },
   {
    "seizoen": "1951-1952",
@@ -45460,10 +45783,24 @@
    "src": {
     "ev": "voetbalarchieven.nl"
    },
-   "spelers_notitie": "Aangekondigd met Nass (linkshalf); het verslag noemt hem niet. Aangekondigd: Aangekondigd: Tilmans; Lommen, H. Theeuwen; Heger, Gubbels, Nass; Sijbers, Verberk, Van Rhee, Klaassens, Carlier. Gijs Nass volgens de krant: Nass bracht weer vaart in de aanval en gaf de pass op Verberkt; 'strateeg Nass in de middenlinie' (Gazet van Limburg). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig.",
+   "spelers_notitie": "Aangekondigd met Nass (linkshalf); het verslag noemt hem niet. Aangekondigd: Aangekondigd: Tilmans; Lommen, H. Theeuwen; Heger, Gubbels, Nass; Sijbers, Verberk, Van Rhee, Klaassens, Carlier. Gijs Nass volgens de krant: Nass bracht weer vaart in de aanval en gaf de pass op Verberkt; 'strateeg Nass in de middenlinie' (Gazet van Limburg). Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. H. Theeuwen is Herman Teeuwen. Verberk (doelpunt als 'Verberkt') staat in genoemd: spelling onzeker.",
    "spelers": [
-    "Gijs Nass"
-   ]
+    "Sef Tilmans",
+    "Jeu Lommen",
+    "Herman Teeuwen",
+    "Gijs Nass",
+    "Jeu Sijbers",
+    "Pierre van Rhee",
+    "Jan Klaassens",
+    "Carlier"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Heger",
+     "Gubbels",
+     "Verberk"
+    ]
+   }
   },
   {
    "seizoen": "1951-1952",
@@ -45525,7 +45862,7 @@
       0,
       3
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 0,
@@ -45548,9 +45885,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Carlier",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'De oude strateeg Nass' maakt in de eerste minuut de 0-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'De oude strateeg Nass' maakt in de eerste minuut de 0-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier, Jeu Sijbers."
   },
   {
    "seizoen": "1951-1952",
@@ -45602,7 +45941,7 @@
       2,
       0
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -45610,7 +45949,7 @@
       3,
       0
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 0,
@@ -45626,7 +45965,7 @@
       4,
       1
      ],
-     "p": "Klaassens"
+     "p": "Jan Klaassens"
     },
     {
      "v": 1,
@@ -45641,9 +45980,13 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Jeu Sijbers",
+    "Jan Klaassens",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass schuift vallend de bal door naar Verberk: 1-0. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass schuift vallend de bal door naar Verberk: 1-0. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jeu Sijbers, Jan Klaassens, Carlier."
   },
   {
    "seizoen": "1951-1952",
@@ -45687,7 +46030,7 @@
       0,
       1
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 1,
@@ -45702,9 +46045,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Linksbinnen Nass als dirigent; hij schiet tegen de paal. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Linksbinnen Nass als dirigent; hij schiet tegen de paal. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
   },
   {
    "seizoen": "1951-1952",
@@ -45755,7 +46099,7 @@
       2,
       0
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -45763,16 +46107,17 @@
       3,
       0
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass bereidt het eerste doelpunt van Van Rhee voor. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass bereidt het eerste doelpunt van Van Rhee voor. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1951-1952",
@@ -45824,7 +46169,7 @@
       1,
       1
      ],
-     "p": "Klaassens"
+     "p": "Jan Klaassens"
     },
     {
      "v": 1,
@@ -45832,16 +46177,18 @@
       1,
       2
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Klaassens",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Carlier, Sijbers, Nass en Van Rhee vuren hun kogels af. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Carlier, Sijbers, Nass en Van Rhee vuren hun kogels af. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Klaassens, Jeu Sijbers."
   },
   {
    "seizoen": "1951-1952",
@@ -45885,7 +46232,7 @@
       1,
       0
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -45893,7 +46240,7 @@
       2,
       0
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 0,
@@ -45909,16 +46256,18 @@
       3,
       1
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: De scheidsrechter roept VVV-aanvoerder G. Nass bij zich. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: De scheidsrechter roept VVV-aanvoerder G. Nass bij zich. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jeu Sijbers."
   },
   {
    "seizoen": "1951-1952",
@@ -45967,7 +46316,7 @@
       1,
       1
      ],
-     "p": "v Rhee",
+     "p": "Pierre van Rhee",
      "notitie": "De Provinciale Noord-Brabantsche Courant (Het Huisgezin) van 5-11-1951 geeft de 1-1 aan Gijs Nass ('van dichtbij')."
     }
    ],
@@ -45975,9 +46324,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Rechtsbinnen Nass maakt van dichtbij de 1-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Rechtsbinnen Nass maakt van dichtbij de 1-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1951-1952",
@@ -46096,7 +46446,7 @@
       0,
       1
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -46127,9 +46477,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Een kopbal van Nass gaat net naast. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Een kopbal van Nass gaat net naast. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1951-1952",
@@ -46242,7 +46593,7 @@
       0,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -46258,7 +46609,7 @@
       1,
       3
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -46281,9 +46632,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'Captain Nass was weer de grote strateeg'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'Captain Nass was weer de grote strateeg'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1951-1952",
@@ -46344,7 +46696,7 @@
       2,
       1
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -46368,9 +46720,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Carlier"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass kopt een hoekschop van Carlier in: 3-1 (70e minuut). De 4-1 geeft één krant aan Nass, andere aan Carlier (strafschop). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass kopt een hoekschop van Carlier in: 3-1 (70e minuut). De 4-1 geeft één krant aan Nass, andere aan Carlier (strafschop). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Carlier."
   },
   {
    "seizoen": "1951-1952",
@@ -46438,16 +46792,18 @@
       2,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Carlier",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass ziet Carlier vrij staan. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass ziet Carlier vrij staan. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Carlier, Pierre van Rhee."
   },
   {
    "seizoen": "1951-1952",
@@ -46889,7 +47245,7 @@
       0,
       1
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -46913,16 +47269,17 @@
       1,
       3
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'Nass, de VVV-aanvoerder, deed weer voortreffelijk werk'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'Nass, de VVV-aanvoerder, deed weer voortreffelijk werk'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1951-1952",
@@ -47051,7 +47408,7 @@
       0,
       1
      ],
-     "p": "Klaassens"
+     "p": "Jan Klaassens"
     },
     {
      "v": 1,
@@ -47082,16 +47439,19 @@
       0,
       5
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Klaassens",
+    "Carlier",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass schept een kans voor Carlier. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass schept een kans voor Carlier. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Klaassens, Carlier, Pierre van Rhee."
   },
   {
    "seizoen": "1951-1952",
@@ -47135,7 +47495,7 @@
       1,
       0
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 0,
@@ -47174,9 +47534,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'Het uitstekende spel van Nass'; hij legt de grondslag voor het eerste doelpunt. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'Het uitstekende spel van Nass'; hij legt de grondslag voor het eerste doelpunt. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
   },
   {
    "seizoen": "1951-1952",
@@ -47269,7 +47630,7 @@
       1,
       0
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 0,
@@ -47293,16 +47654,17 @@
       2,
       2
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aangekondigd met Nass (linkshalf); 'Nass en Klaassens stuwden de aanval'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aangekondigd met Nass (linkshalf); 'Nass en Klaassens stuwden de aanval'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
   },
   {
    "seizoen": "1952-1953",
@@ -47346,7 +47708,7 @@
       1,
       0
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     },
     {
      "v": 0,
@@ -47362,16 +47724,17 @@
       2,
       1
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'Aanvoerder Gijs Nass opereerde als in zijn beste dagen'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'Aanvoerder Gijs Nass opereerde als in zijn beste dagen'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé."
   },
   {
    "seizoen": "1952-1953",
@@ -47628,7 +47991,7 @@
       1,
       1
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     },
     {
      "v": 1,
@@ -47651,9 +48014,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 2-1 (uit een voorzet van Van Rhee) en de 3-1 (volgens HBS buitenspel). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt de 2-1 (uit een voorzet van Van Rhee) en de 3-1 (volgens HBS buitenspel). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé."
   },
   {
    "seizoen": "1952-1953",
@@ -47693,7 +48057,7 @@
       0,
       1
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 0,
@@ -47710,16 +48074,17 @@
       1,
       2
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Een afgemeten voorzet van Nass leidt tot de 1-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Een afgemeten voorzet van Nass leidt tot de 1-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
   },
   {
    "seizoen": "1952-1953",
@@ -47763,16 +48128,17 @@
       1,
       0
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Schatorjé maakt de 1-0 uit een pass van Nass. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Schatorjé maakt de 1-0 uit een pass van Nass. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé."
   },
   {
    "seizoen": "1952-1953",
@@ -47885,7 +48251,7 @@
       0,
       1
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -47893,7 +48259,7 @@
       0,
       2
      ],
-     "p": "Sybers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 1,
@@ -47917,16 +48283,19 @@
       1,
       4
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Jeu Sijbers",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Opstelling in De Telegraaf met Nass; Verberk kopt een voorzet van Nass in. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Opstelling in De Telegraaf met Nass; Verberk kopt een voorzet van Nass in. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jeu Sijbers, Jan Schatorjé."
   },
   {
    "seizoen": "1952-1953",
@@ -48031,7 +48400,7 @@
       0,
       1
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 0,
@@ -48047,7 +48416,7 @@
       1,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -48063,9 +48432,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass geeft de verre passes voor beide doelpunten (Sijbers en Van Rhee). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass geeft de verre passes voor beide doelpunten (Sijbers en Van Rhee). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers, Pierre van Rhee."
   },
   {
    "seizoen": "1952-1953",
@@ -48165,7 +48536,7 @@
       1,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -48196,9 +48567,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'De hardwerkende Nass' op het middenveld. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'De hardwerkende Nass' op het middenveld. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1952-1953",
@@ -48251,16 +48623,17 @@
       0,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Linksbinnen Nass maakt in de 32e minuut de 0-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Linksbinnen Nass maakt in de 32e minuut de 0-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1952-1953",
@@ -48365,7 +48738,7 @@
       0,
       1
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 0,
@@ -48404,9 +48777,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Sijbers kopt een vrije trap van Nass in. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Sijbers kopt een vrije trap van Nass in. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
   },
   {
    "seizoen": "1952-1953",
@@ -48450,7 +48824,7 @@
       1,
       0
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 1,
@@ -48458,16 +48832,18 @@
       2,
       0
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Opstelling in De Telegraaf: Nass rechtshalf. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Opstelling in De Telegraaf: Nass rechtshalf. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers, Pierre van Rhee."
   },
   {
    "seizoen": "1952-1953",
@@ -48509,7 +48885,7 @@
       1,
       1
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -48517,7 +48893,7 @@
       1,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -48550,12 +48926,18 @@
       3,
       4
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
-   }
+   },
+   "spelers": [
+    "Pierre van Rhee",
+    "Jacobs",
+    "Jan Schatorjé"
+   ],
+   "spelers_notitie": "Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jacobs, Jan Schatorjé."
   },
   {
    "seizoen": "1952-1953",
@@ -48623,7 +49005,7 @@
       2,
       2
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 1,
@@ -48637,10 +49019,24 @@
    "src": {
     "ev": "voetbalarchieven.nl"
    },
-   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass; geen verslag met namen gevonden. Aangekondigd: Aangekondigd: Brinkman; Lommen, Teeuwen; Klaassens, Gubbels, Nass; Sijbers, De Meulemeester, Van Rhee, Schatorjé, Jacobs.",
+   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass; geen verslag met namen gevonden. Aangekondigd: Aangekondigd: Brinkman; Lommen, Teeuwen; Klaassens, Gubbels, Nass; Sijbers, De Meulemeester, Van Rhee, Schatorjé, Jacobs. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
    "spelers": [
-    "Gijs Nass"
-   ]
+    "Hay Brinkman",
+    "Jeu Lommen",
+    "Herman Teeuwen",
+    "Jan Klaassens",
+    "Gijs Nass",
+    "Jeu Sijbers",
+    "Pierre van Rhee",
+    "Jan Schatorjé",
+    "Jacobs"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Gubbels",
+     "De Meulemeester"
+    ]
+   }
   },
   {
    "seizoen": "1952-1953",
@@ -48685,7 +49081,7 @@
       0,
       1
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     },
     {
      "v": 1,
@@ -48708,9 +49104,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Rechtshalf G. Nass schiet van 25 meter de 0-2 in. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Rechtshalf G. Nass schiet van 25 meter de 0-2 in. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé."
   },
   {
    "seizoen": "1952-1953",
@@ -48770,16 +49167,17 @@
       1,
       2
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: De kanthalves Nass en Klaassens; Nass kogelt verrassend in de hoek. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: De kanthalves Nass en Klaassens; Nass kogelt verrassend in de hoek. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé."
   },
   {
    "seizoen": "1952-1953",
@@ -48832,16 +49230,30 @@
       1,
       1
      ],
-     "p": "Sybers"
+     "p": "Jeu Sijbers"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
-   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass; de verslagen noemen hem niet. Aangekondigd: Aangekondigd: Brinkman; Lommen, Teeuwen; Klaassens, Gubbels, Nass; Sijbers, Heger, Van Rhee, Schatorjé, Jacobs.",
+   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass; de verslagen noemen hem niet. Aangekondigd: Aangekondigd: Brinkman; Lommen, Teeuwen; Klaassens, Gubbels, Nass; Sijbers, Heger, Van Rhee, Schatorjé, Jacobs. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
    "spelers": [
-    "Gijs Nass"
-   ]
+    "Hay Brinkman",
+    "Jeu Lommen",
+    "Herman Teeuwen",
+    "Jan Klaassens",
+    "Gijs Nass",
+    "Jeu Sijbers",
+    "Pierre van Rhee",
+    "Jan Schatorjé",
+    "Jacobs"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Gubbels",
+     "Heger"
+    ]
+   }
   },
   {
    "seizoen": "1952-1953",
@@ -49143,12 +49555,26 @@
     }
    ],
    "spelers": [
-    "Gijs Nass"
+    "Van Alkemade",
+    "Herman Teeuwen",
+    "Vaessen",
+    "Gijs Nass",
+    "Jan Klaassens",
+    "Jeu Sijbers",
+    "Pierre van Rhee",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Finale Mgr. Simons-toernooi, zaterdagavond aan de Kraal (onbeslist). Aangekondigd met Nass; 'Klaassens en Nass stuwden telkens de voorhoede ten aanval'. Aangekondigde opstelling: Aangekondigd: Van Alkemade; Teeuwen, Vaessen; Nass, Gubbels, Klaassens; Sijbers, Heger, Van Rhee, Schatorjé, Delsing. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig.",
+   "spelers_notitie": "Gijs Nass volgens de krant: Finale Mgr. Simons-toernooi, zaterdagavond aan de Kraal (onbeslist). Aangekondigd met Nass; 'Klaassens en Nass stuwden telkens de voorhoede ten aanval'. Aangekondigde opstelling: Aangekondigd: Van Alkemade; Teeuwen, Vaessen; Nass, Gubbels, Klaassens; Sijbers, Heger, Van Rhee, Schatorjé, Delsing. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
    "status": "één bron",
    "een_bron": true,
-   "note": "Finale van het Mgr. Dr. Frans Simons-toernooi, zaterdagavond aan De Kraal; onbeslist, later opnieuw gespeeld."
+   "note": "Finale van het Mgr. Dr. Frans Simons-toernooi, zaterdagavond aan De Kraal; onbeslist, later opnieuw gespeeld.",
+   "genoemd": {
+    "VVV": [
+     "Gubbels",
+     "Heger",
+     "Delsing"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -49241,7 +49667,7 @@
       2,
       1
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 1,
@@ -49256,9 +49682,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Linkshalf Nass kopt een vrije trap van Klaassens in: 2-2 (85e minuut). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Linkshalf Nass kopt een vrije trap van Klaassens in: 2-2 (85e minuut). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
   },
   {
    "seizoen": "1953-1954",
@@ -49302,7 +49729,7 @@
       0,
       1
      ],
-     "p": "van Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -49317,7 +49744,7 @@
       0,
       3
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 1,
@@ -49325,7 +49752,7 @@
       0,
       4
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 0,
@@ -49349,7 +49776,7 @@
       2,
       5
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     },
     {
      "v": 1,
@@ -49357,7 +49784,7 @@
       2,
       6
      ],
-     "p": "v Rooy"
+     "p": "Janus van Rooij"
     },
     {
      "v": 1,
@@ -49365,16 +49792,20 @@
       2,
       7
      ],
-     "p": "v Rooy"
+     "p": "Janus van Rooij"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Jeu Sijbers",
+    "Jan Schatorjé",
+    "Janus van Rooij"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass beheerst met Klaassens het middenveld; hij geeft de pass voor de 0-4. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass beheerst met Klaassens het middenveld; hij geeft de pass voor de 0-4. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jeu Sijbers, Jan Schatorjé, Janus van Rooij."
   },
   {
    "seizoen": "1953-1954",
@@ -49434,7 +49865,7 @@
       1,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -49442,7 +49873,7 @@
       2,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -49450,16 +49881,18 @@
       3,
       2
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Klaassens en Nass met stuwend werk. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Klaassens en Nass met stuwend werk. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jan Schatorjé."
   },
   {
    "seizoen": "1953-1954",
@@ -49527,7 +49960,7 @@
       2,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -49535,16 +49968,17 @@
       2,
       3
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'De ex-binnenspeler Nass als linkshalf'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'De ex-binnenspeler Nass als linkshalf'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1953-1954",
@@ -49588,7 +50022,7 @@
       1,
       0
      ],
-     "p": "Sijbers",
+     "p": "Jeu Sijbers",
      "f": "pen"
     }
    ],
@@ -49596,9 +50030,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Opstelling in De Telegraaf met Nass; 'de intelligente 32-jarige Nass, de beste speler van het veld'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Opstelling in De Telegraaf met Nass; 'de intelligente 32-jarige Nass, de beste speler van het veld'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
   },
   {
    "seizoen": "1953-1954",
@@ -49642,7 +50077,7 @@
       0,
       1
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     },
     {
      "v": 0,
@@ -49666,16 +50101,17 @@
       2,
       2
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Klaassens en Nass als architecten van de aanval. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Klaassens en Nass als architecten van de aanval. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé."
   },
   {
    "seizoen": "1953-1954",
@@ -49761,7 +50197,7 @@
       1,
       1
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     },
     {
      "v": 1,
@@ -49769,7 +50205,7 @@
       2,
       1
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 1,
@@ -49777,7 +50213,7 @@
       3,
       1
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 0,
@@ -49800,9 +50236,12 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Schatorjé",
+    "Jeu Sijbers",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'De knappe strateeg Gijs Nass'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'De knappe strateeg Gijs Nass'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé, Jeu Sijbers, Pierre van Rhee."
   },
   {
    "seizoen": "1953-1954",
@@ -49846,7 +50285,7 @@
       0,
       1
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 0,
@@ -49861,9 +50300,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Klaassens en Nass beheersen het middenveld. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Klaassens en Nass beheersen het middenveld. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
   },
   {
    "seizoen": "1953-1954",
@@ -49924,7 +50364,7 @@
       1,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -49939,9 +50379,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt vijf minuten voor tijd de 2-2 uit een pass van Schatorjé. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass maakt vijf minuten voor tijd de 2-2 uit een pass van Schatorjé. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee."
   },
   {
    "seizoen": "1953-1954",
@@ -50049,7 +50490,7 @@
       2,
       2
      ],
-     "p": "Schatorjé",
+     "p": "Jan Schatorjé",
      "f": "pen"
     }
    ],
@@ -50057,9 +50498,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass dwingt een eigen doelpunt van Visser af. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass dwingt een eigen doelpunt van Visser af. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé."
   },
   {
    "seizoen": "1953-1954",
@@ -50103,7 +50545,7 @@
       1,
       0
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     },
     {
      "v": 1,
@@ -50111,16 +50553,30 @@
       2,
       0
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
-   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass; de verslagen noemen hem niet. Aangekondigd: Aangekondigd: Tilmans; Van Rooij, Teeuwen; Nass, Gubbels, Klaassens; Schatorjé, Steeghs, Van Rhee, Heger, Sijbers.",
+   "spelers_notitie": "Gijs Nass stond alleen in de aangekondigde opstelling; voorlopig als speler ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt). Aangekondigd met Nass; de verslagen noemen hem niet. Aangekondigd: Aangekondigd: Tilmans; Van Rooij, Teeuwen; Nass, Gubbels, Klaassens; Schatorjé, Steeghs, Van Rhee, Heger, Sijbers. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
    "spelers": [
-    "Gijs Nass"
-   ]
+    "Sef Tilmans",
+    "Janus van Rooij",
+    "Herman Teeuwen",
+    "Gijs Nass",
+    "Jan Klaassens",
+    "Jan Schatorjé",
+    "Steeghs",
+    "Pierre van Rhee",
+    "Jeu Sijbers"
+   ],
+   "genoemd": {
+    "VVV": [
+     "Gubbels",
+     "Heger"
+    ]
+   }
   },
   {
    "seizoen": "1953-1954",
@@ -50233,16 +50689,17 @@
       1,
       0
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass bereikt in een scrimmage Sijbers, die de 1-0 maakt. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass bereikt in een scrimmage Sijbers, die de 1-0 maakt. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
   },
   {
    "seizoen": "1953-1954",
@@ -50287,7 +50744,7 @@
       0,
       1
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     },
     {
      "v": 1,
@@ -50302,9 +50759,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass maakt in de 18e minuut met een omhaal de 0-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass maakt in de 18e minuut met een omhaal de 0-2. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé."
   },
   {
    "seizoen": "1953-1954",
@@ -50348,7 +50806,7 @@
       1,
       0
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 0,
@@ -50363,9 +50821,10 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass schiet; Gijs Nass en Van Rhee missen kansen. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Aanvoerder Nass schiet; Gijs Nass en Van Rhee missen kansen. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
   },
   {
    "seizoen": "1953-1954",
@@ -50409,16 +50868,17 @@
       1,
       0
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'Haar intelligente rechtsbinnen Nass (opbouwer van formaat)'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'Haar intelligente rechtsbinnen Nass (opbouwer van formaat)'. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers."
   },
   {
    "seizoen": "1953-1954",
@@ -50478,7 +50938,7 @@
       2,
       1
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -50486,16 +50946,18 @@
       2,
       2
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Een schot van Nass gaat via de rug van Brull in (niet als doelpunt van Nass geteld). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Een schot van Nass gaat via de rug van Brull in (niet als doelpunt van Nass geteld). Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jan Schatorjé."
   },
   {
    "seizoen": "1953-1954",
@@ -50555,7 +51017,7 @@
       1,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -50563,7 +51025,7 @@
       2,
       2
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 1,
@@ -50571,16 +51033,18 @@
       3,
       2
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Een kopbal van Nass op de lat leidt tot de 2-2 van Sijbers. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Een kopbal van Nass op de lat leidt tot de 2-2 van Sijbers. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jeu Sijbers."
   },
   {
    "seizoen": "1953-1954",
@@ -50632,7 +51096,7 @@
       1,
       1
      ],
-     "p": "Sijbers",
+     "p": "Jeu Sijbers",
      "f": "pen"
     },
     {
@@ -50666,7 +51130,7 @@
       3,
       3
      ],
-     "p": "Sijbers"
+     "p": "Jeu Sijbers"
     },
     {
      "v": 0,
@@ -50682,16 +51146,18 @@
       4,
       4
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jeu Sijbers",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: 'De ploeg van Gijs Nass'; rechtsbinnen Nass, de motor van de voorhoede. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: 'De ploeg van Gijs Nass'; rechtsbinnen Nass, de motor van de voorhoede. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jeu Sijbers, Jan Schatorjé."
   },
   {
    "seizoen": "1953-1954",
@@ -50734,16 +51200,17 @@
       1,
       0
      ],
-     "p": "Jacq Gubbels"
+     "p": "Jacques Gubbels"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jacques Gubbels"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: aanvoerder Nass bereidde het doelpunt voor met een pass op Sijbers en miste daarna een kans. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: aanvoerder Nass bereidde het doelpunt voor met een pass op Sijbers en miste daarna een kans. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jacques Gubbels."
   },
   {
    "seizoen": "1953-1954",
@@ -50802,9 +51269,19 @@
    "src": {
     "ev": "voetbalarchieven.nl"
    },
-   "spelers_notitie": "Aangekondigd met Nass (linksbinnen); de verslagen noemen hem niet. Aangekondigd: Aangekondigd: Sef Tilmans; Herman Teeuwen, Janus van Rooij; Jan Klaassens, Piet Gubbels, Willy Heger; Jan Schatorjé, Jacq. Gubbels, Pierre van Rhee, Gijs Nass, Jeu Sijbers. Gijs Nass volgens de Gazet van Limburg (26-4-1954): Voncken veranderde een schot van Nass van richting. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig.",
+   "spelers_notitie": "Aangekondigd met Nass (linksbinnen); de verslagen noemen hem niet. Aangekondigd: Aangekondigd: Sef Tilmans; Herman Teeuwen, Janus van Rooij; Jan Klaassens, Piet Gubbels, Willy Heger; Jan Schatorjé, Jacq. Gubbels, Pierre van Rhee, Gijs Nass, Jeu Sijbers. Gijs Nass volgens de Gazet van Limburg (26-4-1954): Voncken veranderde een schot van Nass van richting. Spelers uit de aangekondigde opstelling voorlopig ingevoerd (besluit Dave 16-12-2026: aangekondigd telt als gespeeld tot een bron iets anders zegt); namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Jacq. Gubbels is Jacques Gubbels.",
    "spelers": [
-    "Gijs Nass"
+    "Sef Tilmans",
+    "Herman Teeuwen",
+    "Janus van Rooij",
+    "Jan Klaassens",
+    "Piet Gubbels",
+    "Willy Heger",
+    "Jan Schatorjé",
+    "Jacques Gubbels",
+    "Pierre van Rhee",
+    "Gijs Nass",
+    "Jeu Sijbers"
    ]
   },
   {
@@ -50943,7 +51420,7 @@
       2,
       0
      ],
-     "p": "Schatorjé",
+     "p": "Jan Schatorjé",
      "f": "pen"
     },
     {
@@ -50952,7 +51429,7 @@
       3,
       0
      ],
-     "p": "Sijbers",
+     "p": "Jeu Sijbers",
      "f": "pen"
     },
     {
@@ -50977,16 +51454,18 @@
       5,
       1
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     }
    ],
    "src": {
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Schatorjé",
+    "Jeu Sijbers"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Rechtsbinnen en aanvoerder Nass maakt de 4-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Rechtsbinnen en aanvoerder Nass maakt de 4-1. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé, Jeu Sijbers."
   },
   {
    "seizoen": "1953-1954",
@@ -51063,7 +51542,7 @@
       2,
       3
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     },
     {
      "v": 1,
@@ -51079,7 +51558,7 @@
       2,
       5
      ],
-     "p": "v Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -51094,9 +51573,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Jan Schatorjé",
+    "Pierre van Rhee"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Rechtsbinnen Nass maakt vlak voor tijd de 2-6. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Rechtsbinnen Nass maakt vlak voor tijd de 2-6. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Jan Schatorjé, Pierre van Rhee."
   },
   {
    "seizoen": "1953-1954",
@@ -51140,7 +51621,7 @@
       1,
       0
      ],
-     "p": "van Rhee"
+     "p": "Pierre van Rhee"
     },
     {
      "v": 1,
@@ -51148,7 +51629,7 @@
       2,
       0
      ],
-     "p": "Schatorjé"
+     "p": "Jan Schatorjé"
     },
     {
      "v": 0,
@@ -51164,9 +51645,11 @@
     "ev": "voetbalarchieven.nl"
    },
    "spelers": [
-    "Gijs Nass"
+    "Gijs Nass",
+    "Pierre van Rhee",
+    "Jan Schatorjé"
    ],
-   "spelers_notitie": "Gijs Nass volgens de krant: Nass kan het doel niet vinden uit een afgemeten voorzet. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig."
+   "spelers_notitie": "Gijs Nass volgens de krant: Nass kan het doel niet vinden uit een afgemeten voorzet. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig. Doelpuntenmakers uit het scoreverloop van voetbalarchieven.nl als speler toegevoegd: Pierre van Rhee, Jan Schatorjé."
   },
   {
    "seizoen": "1916-1917",

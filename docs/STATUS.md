@@ -531,6 +531,31 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Sjeng Backus (bidprentje, geb. 1916) niet gekoppeld: de krant van 7-4-1951 noemt K. Backus (Dave, 20-12-2026).
+- Opstellingen amateurtijd aangevuld (20-12-2026, vraag Dave: "in de krant van Eindhoven staan meer namen dan in de selectie").
+  Oorzaak: bij het onderzoek naar Gijs Nass is per duel alleen Nass in `spelers` gezet; de aangekondigde opstellingen stonden
+  alleen als tekst in `spelers_notitie`, en de doelpuntenmakers van voetbalarchieven.nl alleen als naam in `ev`.
+  - **Aangekondigde opstellingen (23 duels)** omgezet naar `spelers` volgens AFSPRAKEN (aangekondigd telt voorlopig als gespeeld,
+    besluit 16-12-2026): 1913-08-24, 1914-04-05, 1914-04-13, 1939-08-13, 1939-08-27, 1940-03-17, 1940-07-28, 1940-08-04,
+    1940-08-11, 1940-08-25, 1940-09-29, 1943-03-14, 1944-04-23, 1944-06-11, 1949-01-02, 1950-09-10, 1951-04-08 (FC Eindhoven,
+    Eindhovensch Dagblad 7-4-1951: nu 10 spelers, W. Heger in `genoemd`), 1951-09-16, 1953-04-12, 1953-05-10, 1953-08-08,
+    1953-12-20, 1954-04-25. Wie volgens het verslag ontbrak, is weggelaten (bijv. Niessen 13-8-1939, Weber stond in doel).
+    Koppelingen zoals bij het blok Nass, plus: J. Tilmans (1951) = Sef Tilmans, H. Theeuwen/Teeuwen (1951-54) = Herman Teeuwen,
+    Schatorjé (1953) = Jan Schatorjé, Van Rooij (1953) = Janus van Rooij, Klaassens = Jan Klaassens, Van Rhee = Pierre van Rhee,
+    Jacq. Gubbels = Jacques Gubbels. In `genoemd` (niet eenduidig): Heger/W. Heger (Willy of Wiel), Gubbels (Piet of Jacques),
+    Deckers (Leen of H.), De Meulemeester, Delsing (1953), J. Delsing (1914), Verberk/Verberkt, alle Holthuysens.
+    Nieuwe personen (alleen achternaam): Jacobs, Rouleaux, Sampers, Steeghs, Vaessen, Van Alkemade.
+    Bij Weert'08–VVV 14-3-1943 staat Gijs Nass nu ook in `spelers` (alleen aangekondigd, geen verslag met namen).
+  - **Doelpuntenmakers als speler (103 duels, 164 spelers, 1945-46 t/m 1953-54):** wie volgens het scoreverloop van
+    voetbalarchieven.nl scoorde, staat nu in `spelers` en het doelpunt is aan hem gekoppeld (vermeld in `spelers_notitie`).
+    Alleen eenduidige namen (Van Rhee, Sijbers, Carlier, Schatorjé, Klaassens, Verbruggen, Backus, Kliphuis, Joosten, Sampers,
+    Van der Veen, Nass, Schreurs, Jacobs, Van Rooy 1953, Jacq Gubbels). Niet gekoppeld: Heger, Gubbels, J Gubbels, Deckers,
+    (De) Meulemeester, Klaassen (1949), Verberk(t), H Schreurs, Driessen, Nijhof, Penders, Lommers, Hermans, Willems, Jäger.
+  - Selectie (`stats.json`) nu o.a. 1950-51 10, 1951-52 8, 1952-53 9, 1953-54 12 spelers (was 1-2). Controlelijst: "doelpunten in
+    de opstelling kloppen niet met de uitslag" van 139 naar 64.
+  - **Werklijst voor Dave:** `docs/OPSTELLINGEN-AMATEUR.md`, per seizoen 1945-46 t/m 1953-54 de 242 duels zonder of met een
+    onvolledige opstelling, met de krant die al is gebruikt. Delpher (jsru.kb.nl) was in deze sessie geblokkeerd; knipsels van de
+    voorbeschouwingen (aangekondigde opstelling) vullen het snelst aan.
 - Ronde 1 (19-12-2026):
   - **Trainer Zilveren Bal 1954:** de vier duels (15-8, 22-8 twee keer, 29-8-1954) hebben in `knvb_najaar1954.json` nu
     `tr: "Arend Koolen"`, dezelfde als in de KNVB-competitie najaar 1954 (besluit Dave 10-12-2026). A geeft het veld door.
@@ -972,15 +997,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     Juliana 1953 (beslissende finale). Kolping 8-6-1941 in Venray: vermoedelijk Kolping SDW.
 
 **Openstaand**
-- **Sjeng Backus (bidprentje Gemeentearchief Venlo, 20-12-2026): niet gekoppeld, wacht op Dave.** Het prentje: geb. Venlo
-  20-11-1916, † Venlo 13-1-1997, "heeft gevoetbald bij V.V.V.". `backus` (alleen achternaam) speelt in `amateur/wedstrijden.json`
-  13 duels van 24-1-1943 (Helmondia) t/m 23-11-1952 (Sparta, invaller); doelpunten 1949-1951 ook in `amateur/voetbalarchieven.json`.
-  De periode past bij iemand van 1916 (26 t/m 36 jaar). Maar de enige initiaal in de bronnen is **"K. Backus"** (aangekondigde
-  opstelling, Eindhovensch Dagblad 7-4-1951, FC Eindhoven–VVV 8-4-1951); Sjeng is Jean/Johannes (J.). Mogelijk OCR-fout, mogelijk
-  een tweede Backus (bv. 1943-47 Sjeng, 1949-52 K.). Delpher (jsru.kb.nl) was in deze sessie niet bereikbaar, dus niet nagekeken.
-  **Vraag aan Dave:** is "K." een leesfout, of zijn het twee spelers? Nodig: een opstelling met voornaam of initiaal uit 1943-1947
-  en de scan van 7-4-1951 (of Limburgsch Dagblad 9-4-1951). Daarna: naam "Sjeng Backus", geboorte- en sterfdatum, bron
-  "Gemeentearchief Venlo, bidprentje".
 - **Toeschouwers `a` invullen (B zelf):** A geeft `a` bij amateurduels nu door; het aantal staat nog alleen in de notitie bij o.a.
   De Valk–VVV 13-3-1938 (ca. 7500), VVV–De Valk 21-11-1937 (ca. 3000), GSC–VVV 10-5-1914 (ca. 1200), VVV–Alemannia 24-8-1913
   (ca. 1500), Tegelen–VVV 16-1-1927 (ca. 2000), Helmond–VVV 13-2-1927 (ca. 2500), Longa–VVV 10-4-1927 (bijna 3500),
