@@ -1737,10 +1737,14 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 ## E – Beeldbank
 
 **Af**
+- **Controle R2 vóór de opruimrun** (20-12-2026, toestemming Dave): `pipeline/r2_controle.py`, in `beelden-naar-r2.yml` met
+  `controle = 1` (alleen lezen: geen upload, geen push, niets verwijderd). Vraagt elk R2-adres uit `beelden.json` en `media.json` op
+  (status 200, content-type image/video), kijkt of elk bestand van de opruimlijst (alle 208 bestanden in `site/foto/`) op R2 staat en even
+  groot is, en zoekt in de site naar verwijzingen naar een lokaal `foto/`-pad. Lokaal al nagegaan: geen verwijzingen naar `site/foto/`
+  in `beelden.json`, `media.json`, `data.json`, `site/claude/` en `index.html`; alle 208 bestanden horen bij een record op R2.
 - **Samenvatting VVV-Venlo – Jong FC Utrecht (2-3, 19-12-2026)** (link Dave, 20-12-2026): `b3270`, YouTube `bvLM8VPvI7A`, kanaal ESPN NL
   (Dave), aan de wedstrijd `2026-12-19` en seizoen 2026-27. Uploaddatum en duur niet ingevuld (YouTube is vanaf hier niet bereikbaar).
-  Of ESPN insluiten toestaat verschilt per video (b1262, b1725, b2659 niet); staat nu als insluitbaar. Werkt de speler niet, dan
-  `insluitbaar: false` erbij.
+  Insluitbaar: Dave bevestigt dat de video op de site afspeelt (20-12-2026).
 - **Namen op foto's uit de amateurtijd gekoppeld** (20-12-2026, vraag Dave): alle beelden van vóór 1955 nagelopen (274 met datum, plus
   het sigarettenplaatje 1930-31 `b1351`). Bij 16 beelden 40 personen erbij gekoppeld en 5 posities aangevuld (nu 1861 persoonskoppelingen).
   Alleen een eenduidige naam in `data.json`; een achternaam-ID (`schreurs`, `sampers`, `carlier`, `joosten`, `idink`) alleen als in die
@@ -1753,7 +1757,7 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
     `b1786` (Limburgs elftal 1948) Schreurs en Joosten, `b1351` (plaatje 1930-31) Ruisenaars (`ruijssenaars`), Holla, Haenen, v.d. Perre,
     Vijgeboom (`vijgenboom`) en Driessen.
   - `b1763`: "de aanvoerder van VVV" bij de Zilveren Bal 1954 is volgens `b0392` (zelfde uitreiking) Gijs Nass; gekoppeld, naam in het bijschrift.
-  - `b0385` (BVV – VVV 1952): posities 1e–5e van links bij de vijf al gekoppelde VVV'ers.
+  - `b0385` (BVV – VVV 1952): posities 1e–5e van links bij de vijf al gekoppelde VVV'ers. "Gubbels" blijft `piet-gubbels` (besluit Dave 20-12-2026).
   - `koppel_teamfoto.py` herkent nu ook "Staande van l.n.r." (`b0544`); `--alle` geeft verder hetzelfde resultaat.
   - Bewust niet gekoppeld (dubbelzinnig of geen ID): Heger zonder voornaam (`b0546`, 3x) en J. Heger (`b0556`, `b1351`: Jan of Jos),
     H. Heger (`b1351`), Holthuysen (`b0569` Jan, `b1527` "Holthuijzen scoort" 11-12-1938, `b1530` Th.), Leon Deckers (`b0567`/`b0570`:
@@ -1958,8 +1962,6 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
 - **Southall (A/B):** het duel VVV – Southall (10-6-1946) staat nog niet in `data.json` (status `uitslag ontbreekt`). Zodra de uitslag erin
   staat koppel ik de vijf foto's (`b0559`–`b0563`) aan `1946-06-10` en haal ik het punt uit
   `GEMEENTEARCHIEF.md`.
-- **Dave – `b0385` (BVV – VVV 12-10-1952):** het bijschrift zegt alleen "Gubbels"; de koppeling stond al op `piet-gubbels`, maar in
-  1952-53 kan het ook Jacques Gubbels zijn. Laten staan of weghalen?
 - **Teamfoto's zonder persoons-ID:** `b0567` deels (zie *Klaar voor andere chat*, B). Op `b0067` blijft "reserve-doelman Teeuwen" ongekoppeld:
   vermoedelijk Mat Teeuwen, maar er is geen selectielijst 1971-72 om dat te bevestigen.
 - **Dave – `b2122` (1977-78, tribune):** het bijschrift noemt "Achter", "2e rij van achteren" en drie zittende rijen ("Zittend, 1e rij

@@ -5,6 +5,8 @@ name: Beelden uit site/foto naar R2
 # Daarna zonder droog: uploaden en de catalogus aanpassen (de bestanden in site/foto/ blijven staan).
 # Is de site gecontroleerd, dan nog eens met verwijder = 1: de verhuisde bestanden gaan uit de repository.
 # Script: pipeline/foto_naar_r2.py.
+# controle = 1: alleen nakijken (pipeline/r2_controle.py): laden alle R2-adressen van de site, staat elk bestand van de
+# opruimlijst op R2, en verwijst de site nog naar site/foto/? Schrijft, uploadt en verwijdert niets (droog en verwijder tellen dan niet).
 on:
   workflow_dispatch:
     inputs:
@@ -13,6 +15,9 @@ on:
         default: "1"
       verwijder:
         description: "1 = verhuisde bestanden uit site/foto/ halen (pas na controle van de site)"
+        default: "0"
+      controle:
+        description: "1 = alleen nakijken of alle beelden op R2 laden (niets schrijven)"
         default: "0"
 
 permissions:
@@ -39,8 +44,12 @@ jobs:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: .github/workflows/beelden-naar-r2.yml
+      - name: Controle R2 (alleen lezen)
+        if: inputs.controle == '1'
+        run: python3 pipeline/r2_controle.py
       - name: Verhuizen
         id: run
+        if: inputs.controle != '1'
         run: |
           pip install -q boto3 pillow
           args=""
@@ -48,7 +57,7 @@ jobs:
           [ "${{ inputs.verwijder }}" = "1" ] && args="$args --verwijder"
           python3 pipeline/foto_naar_r2.py $args
       - name: Opslaan en publiceren
-        if: inputs.droog != '1'
+        if: inputs.droog != '1' && inputs.controle != '1'
         env:
           GH_TOKEN: ${{ github.token }}
           GIT_NAAM: beelden-naar-r2
