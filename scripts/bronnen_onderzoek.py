@@ -110,6 +110,30 @@ def kkd():
     toon('https://www.knvb.nl/', zoek=('wedstrijd', 'divisie'), regels=10, rond=0)
 
 
+def va_html():
+    """Ruwe html rond de duels van VVV op de competitiepagina: welke velden en links per duel."""
+    kop('voetbalarchieven.nl: html rond de duels van december')
+    st, h, dt, _ = haal('https://www.voetbalarchieven.nl/competitie/eerste-divisie-2026-2027/', 2000000)
+    print('status', st, len(h))
+    for d in ('19/12/2026', '12/12/2026', '07/08/2026'):
+        for m in list(re.finditer(re.escape(d), h))[:3]:
+            stuk = h[max(0, m.start() - 300): m.start() + 2500]
+            if 'VVV' not in stuk: continue
+            print(f'--- {d} @ {m.start()}')
+            print(re.sub(r'\s+', ' ', stuk)[:2800]); break
+    links = sorted(set(re.findall(r'href="(https://www\.voetbalarchieven\.nl/[^"]+)"', h)))
+    soorten = {}
+    for l in links:
+        k = l.split('/')[3]; soorten.setdefault(k, []).append(l)
+    for k, v in sorted(soorten.items()): print(f'linksoort /{k}/: {len(v)}  bv. {v[:3]}')
+    kand = [l for l in links if '2026' in l and ('vvv' in l.lower() or 'utrecht' in l.lower())]
+    print('kandidaten:', kand[:10])
+    for l in kand[:3]:
+        toon(l, zoek=('VVV', 'Scheids', 'Toeschouw', 'Opstelling', 'Wissel', 'Gele', 'Rode', 'kaart', 'Rust', "'"), regels=90, rond=1)
+        time.sleep(2)
+
+
 if __name__ == '__main__':
+    if '--va' in sys.argv: va_html(); sys.exit()
     voetbalarchieven()
     kkd()
