@@ -1798,6 +1798,18 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Logo's van tegenstanders opgezocht, stap 2** (20-12-2026, opdracht Dave; nl.wikipedia en Wikimedia Commons via de API, rustig
+  aan): alle 76 clubs van tabel 1 nagelopen (nl.wikipedia-artikel en infobox, Commons-categorieën met Nederlandse voetballogo's, voor
+  de top 40 ook bestandsnamen op Commons). **12 opgenomen** in `site/logos/` + `pipeline/clublogos.json`, als standaardlogo (periode
+  onbekend): AGOVV Apeldoorn, De Volewijckers, Elinkwijk, Blauw Wit, Velox, Rapid JC, DWS (logo jaren 60), ZFC, Roda Sport,
+  Borussia Neunkirchen (logo vanaf 1951), EBOH, FC Grenchen. Allemaal publiek domein (PD-textlogo) of CC0 volgens Commons. Nieuwe
+  velden `bron`/`licentie`/`auteur` in `pipeline/clublogos.json` (alle drie verplicht als er één is; gecontroleerd door
+  `build_beelden.py`), door naar `site/clublogos.json` → `naamsvermelding`. Een SVG van Commons staat als PNG van 500 px in
+  `site/logos/`: upload.wikimedia.org gaf steeds HTTP 429 (Retry-After 600), de Commons-weergave (`thumb.php`) werkte wel.
+  Niet opgenomen, met reden per club in `pipeline/beelden/logos_gevonden.json` (kolom *Gevonden* in `docs/LOGOS-ONTBREKEND.md`;
+  het script maakt die kolom niet meer leeg): 55 niet gevonden; DOVO, Oldenzaal en Ferencváros alleen met een veel later logo;
+  Rapid '54 (alleen het logo van de latere fusieclub Rapid JC); twijfel welke club bedoeld is bij Wilhelmina, Hilversum, Tubantia,
+  Oranje Nassau en Standaard. Nu 64 van de 127 profclubs zonder logo (was 76). Tabel 2 (amateur- en oefentegenstanders) niet doorzocht.
 - **Lijst clubs zonder logo** (20-12-2026, vraag Dave, stap 1 zonder internet): `docs/LOGOS-ONTBREKEND.md`, gemaakt door het nieuwe
   `pipeline/beelden/logos_ontbrekend.py` (leest `data.json` en `clublogos.json`; zelfde regel als `stats.json` → `dekking.logo`).
   Tabel 1: 76 van de 127 tegenstanders in officiële profduels zonder logo (491 duels); tabel 2: 431 andere tegenstanders zonder logo
@@ -2031,16 +2043,16 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
-- **Logo's van tegenstanders, stap 2** (`docs/LOGOS-ONTBREKEND.md`): opzoeken op Wikimedia Commons / nl.wikipedia zodra die sites
-  bereikbaar zijn (Dave regelt toegang); alleen vrije licentie, met naamsvermelding, anders aanleveren door Dave. **Dave:** bij
-  "naamovereenkomst met logo" (MVV, NAC, ADO, TOP, Helmond, Sparta, Wilhelmina, MSV, KFC, KVC) beslissen of het dezelfde club is;
-  zo ja, dan is een alias (rol A/B) of een logoperiode genoeg en hoeft er niets opgezocht te worden.
+- **Logo's van tegenstanders, rest** (`docs/LOGOS-ONTBREKEND.md`): 64 profclubs zonder logo, de meeste niet te vinden op
+  Commons/nl.wikipedia: aanleveren door Dave (of een vrije bron). Bestandsnamen op Commons voor nr. 41–76 niet doorzocht (de zoekfunctie
+  van Commons gaf steeds "too busy"); tabel 2 nog helemaal niet. **Dave:** welke club is bedoeld bij Wilhelmina (1965-67), Hilversum
+  en Tubantia (1966-67), Oranje Nassau (beker 1983), Standaard (beker 1962); en bij de naamovereenkomsten (MVV, NAC, ADO, TOP, Helmond,
+  Sparta, MSV, KFC, KVC) of het dezelfde club is (dan alias via A/B of logoperiode).
 - **Dave – opruimrun R2:** de controle is groen (zie *Af*, 20-12-2026). Workflow "Beelden uit site/foto naar R2" met `droog = 0`,
   `verwijder = 1` haalt de 208 verhuisde bestanden uit `site/foto/`. Eigen domein voor de bucket blijft open.
-- **Dave – logo's** (76 van de 127 profclubs hebben er geen (telling 19-12-2026); ik kan ze vanuit hier niet ophalen en clublogo's zijn niet vrij te gebruiken, dus
-  aanleveren als svg/png): met de meeste duels eerst SC Veendam (68), Haarlem (57), FC Wageningen (30), SVV (27), SC Amersfoort (26), FC
-  Vlaardingen (24), AGOVV Apeldoorn (21), De Volewijckers (20), Elinkwijk (20), NOAD (18), Fortuna '54 (17), Blauw Wit (16), SC Enschede (15),
-  DOS (14), Velox (14). Het volledige lijstje staat in `stats.json` → `dekking.logo`. Ook het VVV-logo per periode: nu één zonder periode
+- **Dave – logo's** (64 van de 127 profclubs hebben er geen, telling 20-12-2026 na het opzoeken op Commons): de lijst met reden per club staat
+  in `docs/LOGOS-ONTBREKEND.md`; wat niet vrij te vinden is, aanleveren als svg/png (met de meeste duels eerst FC Wageningen (30), SVV (27),
+  SC Amersfoort (26), FC Vlaardingen (24), NOAD (18), Fortuna '54 (17), SC Enschede (15), DOS (14)). Ook het VVV-logo per periode: nu één zonder periode
   (`b0079`, standaard) en `b1486` voor 1982-83 t/m 1985-86; ontbrekend zijn de andere periodes. Oude logo's van bestaande clubs
   komen als `periodes` in `pipeline/clublogos.json` (nu ADO Den Haag 5, MVV Maastricht 3, Ajax 1).
 - **Southall (A/B):** het duel VVV – Southall (10-6-1946) staat nog niet in `data.json` (status `uitslag ontbreekt`). Zodra de uitslag erin
@@ -2081,6 +2093,12 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
+- **C – DATAMODEL `site/clublogos.json`** (20-12-2026): nieuw optioneel veld per club `naamsvermelding: {pad: {bron, licentie, auteur}}`
+  (bron = Commons-bestandspagina) voor logo's uit een vrije bron. Graag opnemen in de sectie *Clublogo's*. Het veld is erbij gekomen, er
+  verandert niets aan bestaande velden.
+- **D – naamsvermelding logo's** (20-12-2026): 12 tegenstanderlogo's komen van Wikimedia Commons; `site/clublogos.json` →
+  `[club].naamsvermelding[pad]` geeft `bron`, `licentie`, `auteur`. Graag ergens tonen (bijv. op de clubpagina onder het logo, of een
+  verantwoordingspagina), zoals de caption bij foto's.
 - **C – volledige logolijst in `stats.json` (voorstel, 20-12-2026):** `dekking.logo.zonder_logo_meeste_duels` geeft alleen de top 25.
   Voorstel: de hele lijst opnemen (of `[:25]` weghalen), dan kan het beheerscherm of `docs/LOGOS-ONTBREKEND.md` die direct lezen.
   Nu rekent `pipeline/beelden/logos_ontbrekend.py` dezelfde telling na (importeert de regels uit `build_stats.py`, verandert niets).

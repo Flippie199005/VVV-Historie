@@ -26,6 +26,8 @@ Regels
 - Voetbal International: o.a. oude teamposters.
 Foto's van andere bronnen alleen met vrije licentie (bijv. Wikimedia Commons) en met
 naamsvermelding in de caption.
+Voor logo's van tegenstanders staat de naamsvermelding in `pipeline/clublogos.json` (`bron`, `licentie`, `auteur`) en gaat
+ze door naar `site/clublogos.json` → `naamsvermelding`.
 
 ## Nieuwe foto toevoegen
 Via de R2-inbox, zie `BEELDBANK-R2.md`. Alleen als R2 nog niet is ingesteld:

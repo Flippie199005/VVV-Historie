@@ -17,12 +17,18 @@ from build_stats import OFFICIEEL, seizoen_van, tijdperk  # noqa: E402  zelfde r
 
 SITE = os.path.join(ROOT, 'site')
 UIT = os.path.join(ROOT, 'docs', 'LOGOS-ONTBREKEND.md')
+# uitkomst van het opzoeken per club (stap 2): {club: tekst}; blijft bewaard, het script maakt de kolom niet leeg
+GEVONDEN = os.path.join(HIER, 'logos_gevonden.json')
+PIPE_LOGOS = os.path.join(ROOT, 'pipeline', 'clublogos.json')
 
 
 def main():
     d = json.load(open(os.path.join(SITE, 'data.json'), encoding='utf-8'))
     logos = json.load(open(os.path.join(SITE, 'clublogos.json'), encoding='utf-8'))
     meta = d.get('clubs', {})
+    gev = json.load(open(GEVONDEN, encoding='utf-8')) if os.path.exists(GEVONDEN) else {}
+    gev = {k: v for k, v in gev.items() if not k.startswith('_')}
+    def gevonden(c): return gev.get(c, '').replace('|', '/')
 
     def moederclub(club):  # gelijk aan build_stats.py
         kaal = club[5:] if club.startswith('Jong ') else club[:-2] if club.endswith(' 2') else None
@@ -71,7 +77,7 @@ def main():
     w('# Tegenstanders zonder logo')
     w('')
     w('Gegenereerd door `pipeline/beelden/logos_ontbrekend.py` (rol E) uit `site/data.json` en `site/clublogos.json`;')
-    w('niet met de hand bewerken, behalve de kolom *Gevonden (bron/licentie)* — die wordt bij een nieuwe run leeg.')
+    w('niet met de hand bewerken. De kolom *Gevonden (bron/licentie)* komt uit `pipeline/beelden/logos_gevonden.json`.')
     w('Zet een gevonden logo in `pipeline/clublogos.json` + `site/logos/`; daarna valt de club bij de volgende run van de lijst.')
     w('')
     w('**Hoe de lijst gemaakt is.** Tabel 1 telt precies zoals `build_stats.py` (`stats.json` → `dekking.logo.zonder_logo`,')
@@ -90,18 +96,36 @@ def main():
     w('(bijv. Wikimedia Commons, vaak `PD-textlogo` of public domain wegens ouderdom) en met naamsvermelding; anders levert')
     w('Dave het logo aan. Logo\'s van tegenstanders zijn site-assets (`site/logos/`, `pipeline/clublogos.json`), niet de beeldbank.')
     w('')
+    w('**Stap 2, opzoeken (20-12-2026).** Voor alle clubs van tabel 1: het nl.wikipedia-artikel en zijn infobox, de Commons-categorieën')
+    w('met Nederlandse voetballogo\'s en (voor de top 40) bestandsnamen op Commons. Opgenomen alleen bij een vrije licentie of publiek domein')
+    w('volgens Commons en als het logo bij de club en de tijd van de duels past; een veel later logo is niet opgenomen. Een SVG van Commons')
+    w('staat als PNG van 500 px in `site/logos/` (Commons-weergave; het originele bestand was niet te downloaden). Tabel 2 is nog niet doorzocht.')
+    w('')
     n1 = sum(t1.values()); n2 = sum(len(ms) for ms in t2.values())
     w(f'**Totalen.** Tegenstanders in de data: {len(alle_tg)}; met logo (of moederclub met logo): '
       f'{sum(1 for c in alle_tg if heeft_logo(c))}. Betaald voetbal officieel: {len(alle_B)} tegenstanders, '
       f'waarvan {len(t1)} zonder logo ({n1} duels). Overige tegenstanders zonder logo: {len(t2)} ({n2} duels).')
     w('')
+    pl = json.load(open(PIPE_LOGOS, encoding='utf-8'))['clubs']
+    ext = [(c, e) for c, l in sorted(pl.items()) for e in l if e.get('licentie')]
+    if ext:
+        w("## Opgenomen logo's uit een vrije bron")
+        w('')
+        w('Staan in `pipeline/clublogos.json` met `bron`, `licentie` en `auteur` (naamsvermelding) en vallen daarom niet meer onder de tabellen.')
+        w('')
+        w('| Club | Bestand | Periode | Licentie | Auteur | Bron |')
+        w('|---|---|---|---|---|---|')
+        for c, e in ext:
+            per = f"{e.get('van') or '…'} t/m {e.get('tot') or '…'}" if e.get('van') or e.get('tot') else 'standaard (periode onbekend)'
+            w(f"| {c} | `{e['bestand']}` | {per} | {e['licentie']} | {e['auteur']} | {e['bron']} |")
+        w('')
     w('## 1. Betaald voetbal, officiële duels')
     w('')
     w('| # | Club | Duels officieel | Alle duels | Eerste seizoen | Laatste seizoen | Plaats | Land en status | Naamovereenkomst met logo | Gevonden (bron/licentie) |')
     w('|---|---|---|---|---|---|---|---|---|---|')
     for i, (c, n) in enumerate(sorted(t1.items(), key=lambda x: (-x[1], x[0])), 1):
         e, l = seizoenen([m for m in offB if m['o'] == c])
-        w(f'| {i} | {c} | {n} | {len(per_club[c])} | {e} | {l} | {plaats(c, per_club[c])} | {status(c)} | {lijkt_op(c)} | |')
+        w(f'| {i} | {c} | {n} | {len(per_club[c])} | {e} | {l} | {plaats(c, per_club[c])} | {status(c)} | {lijkt_op(c)} | {gevonden(c)} |')
     w('')
     w('Seizoenen in tabel 1: eerste en laatste seizoen met een officieel duel in het betaald voetbal.')
     w('')
@@ -115,7 +139,7 @@ def main():
         a = sum(1 for m in ms if m['c'] in OFFICIEEL)
         v = sum(1 for m in ms if m['c'] == 'V')
         e, l = seizoenen(ms)
-        w(f'| {i} | {c.replace("|", "/")} | {len(ms)} | {a} | {v} | {len(ms) - a - v} | {e} | {l} | {plaats(c, ms)} | {status(c)} | {lijkt_op(c)} | |')
+        w(f'| {i} | {c.replace("|", "/")} | {len(ms)} | {a} | {v} | {len(ms) - a - v} | {e} | {l} | {plaats(c, ms)} | {status(c)} | {lijkt_op(c)} | {gevonden(c)} |')
     w('')
     open(UIT, 'w', encoding='utf-8').write('\n'.join(rijen))
     print(f'{UIT}: tabel 1 {len(t1)} clubs ({n1} duels), tabel 2 {len(t2)} clubs ({n2} duels)')

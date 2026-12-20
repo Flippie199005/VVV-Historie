@@ -141,6 +141,9 @@ def main():
         if club not in clubs: errors.append(f'clublogos.json: club {club} komt niet voor in data.json')
         for e in lijst:
             if not os.path.exists(os.path.join(SITE, e['bestand'])): errors.append(f"clublogos.json: {e['bestand']} bestaat niet")
+            # logo uit een andere bron (bijv. Wikimedia Commons): bron, licentie en auteur samen, voor de naamsvermelding
+            if any(e.get(k) for k in ('bron', 'licentie', 'auteur')) and not all(e.get(k) for k in ('bron', 'licentie', 'auteur')):
+                errors.append(f"clublogos.json: {e['bestand']} heeft bron, licentie en auteur nodig (alle drie)")
             if e.get('van') or e.get('tot'):
                 clublogo.setdefault(club, []).append({'bestand': e['bestand'], 'van': e.get('van'), 'tot': e.get('tot')})
     for club, lijst in clublogo.items():
@@ -229,6 +232,9 @@ def main():
     for c, l in cl['clubs'].items():
         std = [e['bestand'] for e in l if not e.get('van') and not e.get('tot')]
         if std: logos.setdefault(c, {})['standaard'] = std[0]
+    for c, l in cl['clubs'].items():
+        nv = {e['bestand']: {k: e[k] for k in ('bron', 'licentie', 'auteur')} for e in l if e.get('licentie')}
+        if nv: logos.setdefault(c, {})['naamsvermelding'] = nv
     for c, l in clublogo.items():
         logos.setdefault(c, {})['periodes'] = [
             {k: (f"{r2_url}/{v}" if k == 'bestand' and e.get('_r2') else v) for k, v in e.items() if v and k != '_r2'} for e in l]

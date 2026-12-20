@@ -191,9 +191,12 @@ draaien.
 
 ## Logo's van tegenstanders
 Die horen **niet** in de beeldbank: het zijn sitebestanden. Ze staan in `site/logos/` en worden
-beschreven in `pipeline/clublogos.json` (per club `{bestand, van?, tot?}`). De beeldbank bevat
+beschreven in `pipeline/clublogos.json` (per club `{bestand, van?, tot?, bron?, licentie?, auteur?}`; een logo uit
+een andere bron, bijv. Wikimedia Commons, heeft `bron` (bestandspagina), `licentie` en `auteur` samen, voor de naamsvermelding). De beeldbank bevat
 alleen logo's van VVV zelf. `build_beelden.py` maakt van beide samen `site/clublogos.json`:
-`{club: {standaard: pad, periodes: [{bestand, van, tot, beeld?}]}}`.
+`{club: {standaard: pad, periodes: [{bestand, van, tot, beeld?}], naamsvermelding?: {pad: {bron, licentie, auteur}}}}`.
+Ontbrekende logo's: `docs/LOGOS-ONTBREKEND.md` (`pipeline/beelden/logos_ontbrekend.py`, uitkomst van het opzoeken in
+`pipeline/beelden/logos_gevonden.json`).
 
 ## Uitvoer `site/beelden.json`
 

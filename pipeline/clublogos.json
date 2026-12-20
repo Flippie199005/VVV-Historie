@@ -1,5 +1,5 @@
 {
- "_uitleg": "Logo's van tegenstanders (sitebestanden, geen onderdeel van de beeldbank). Per club een lijst met periodes: {bestand, van?, tot?} met van/tot als seizoen JJJJ-JJJJ; zonder van/tot = altijd/standaard. VVV-Venlo-logo's staan in de beeldbank (rol clublogo).",
+ "_uitleg": "Logo's van tegenstanders (sitebestanden, geen onderdeel van de beeldbank). Per club een lijst met periodes: {bestand, van?, tot?} met van/tot als seizoen JJJJ-JJJJ; zonder van/tot = altijd/standaard. Logo uit een andere bron (bijv. Wikimedia Commons): ook bron (bestandspagina), licentie en auteur, voor de naamsvermelding (alle drie verplicht; gaan door naar site/clublogos.json → naamsvermelding). VVV-Venlo-logo's staan in de beeldbank (rol clublogo).",
  "clubs": {
   "Vitesse": [
    {
@@ -678,6 +678,102 @@
   "SC Veendam": [
    {
     "bestand": "logos/bv-veendam.png"
+   }
+  ],
+  "AGOVV Apeldoorn": [
+   {
+    "bestand": "logos/agovv-apeldoorn.png",
+    "bron": "https://commons.wikimedia.org/wiki/File:Agovv_logo.png",
+    "licentie": "Publiek domein (PD-textlogo; CC0)",
+    "auteur": "Dennis Terwel (uploader Wikimedia Commons)"
+   }
+  ],
+  "De Volewijckers": [
+   {
+    "bestand": "logos/de-volewijckers.png",
+    "bron": "https://commons.wikimedia.org/wiki/File:De_Volewijckers.svg",
+    "licentie": "Publiek domein (PD-textlogo)",
+    "auteur": "onbekend (gevectoriseerd door Wikimedia Commons-gebruiker)"
+   }
+  ],
+  "Elinkwijk": [
+   {
+    "bestand": "logos/elinkwijk.png",
+    "bron": "https://commons.wikimedia.org/wiki/File:USV_Elinkwijk.svg",
+    "licentie": "Publiek domein (PD-textlogo)",
+    "auteur": "onbekend, waarschijnlijk USV Elinkwijk"
+   }
+  ],
+  "Blauw Wit": [
+   {
+    "bestand": "logos/blauw-wit.png",
+    "bron": "https://commons.wikimedia.org/wiki/File:FC_Blauw-Wit_Amsterdam.svg",
+    "licentie": "Publiek domein (PD-textlogo)",
+    "auteur": "onbekend (gevectoriseerd door Wikimedia Commons-gebruiker)"
+   }
+  ],
+  "Velox": [
+   {
+    "bestand": "logos/velox.png",
+    "bron": "https://commons.wikimedia.org/wiki/File:Velox_Utrecht.svg",
+    "licentie": "Publiek domein (PD-textlogo)",
+    "auteur": "onbekend"
+   }
+  ],
+  "Rapid JC": [
+   {
+    "bestand": "logos/rapid-jc.png",
+    "bron": "https://commons.wikimedia.org/wiki/File:Rapid_JC.svg",
+    "licentie": "Publiek domein (PD-textlogo)",
+    "auteur": "onbekend"
+   }
+  ],
+  "DWS": [
+   {
+    "bestand": "logos/dws.png",
+    "bron": "https://commons.wikimedia.org/wiki/File:DWS_Amsterdam_%28logo%2C_60s%29.svg",
+    "licentie": "Publiek domein (PD-textlogo)",
+    "auteur": "DWS Amsterdam"
+   }
+  ],
+  "ZFC": [
+   {
+    "bestand": "logos/zfc.png",
+    "bron": "https://commons.wikimedia.org/wiki/File:ZFC_logo.jpg",
+    "licentie": "Publiek domein (PD-textlogo)",
+    "auteur": "Zaankantertje75 (uploader Wikimedia Commons)"
+   }
+  ],
+  "Roda Sport": [
+   {
+    "bestand": "logos/roda-sport.png",
+    "bron": "https://commons.wikimedia.org/wiki/File:Roda_Sport.svg",
+    "licentie": "Publiek domein (PD-textlogo)",
+    "auteur": "onbekend"
+   }
+  ],
+  "Borussia Neunkirchen": [
+   {
+    "bestand": "logos/borussia-neunkirchen.png",
+    "bron": "https://commons.wikimedia.org/wiki/File:Borussia_Neunkirchen_od_26.07.1951.gif",
+    "licentie": "Publiek domein (PD-textlogo)",
+    "auteur": "onbekend"
+   }
+  ],
+  "EBOH": [
+   {
+    "bestand": "logos/eboh.png",
+    "bron": "https://commons.wikimedia.org/wiki/File:EBOH_logo.png",
+    "licentie": "CC0",
+    "auteur": "Kai de Jong (uploader Wikimedia Commons)"
+   }
+  ],
+  "FC Grenchen": [
+   {
+    "bestand": "logos/fc-grenchen.png",
+    "bron": "https://commons.wikimedia.org/wiki/File:FC_Grenchen.svg",
+    "licentie": "Publiek domein",
+    "auteur": "onbekend"
    }
   ]
  }
