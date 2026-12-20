@@ -8,6 +8,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Geboorte en overlijden Sef Schreurs (aangeleverd door Dave 20-12-2026; één bron):** geboren 10-3-1927 te Maastricht, overleden
+  8-7-2023 te Venlo (bron "mensenlinq.nl, overlijdensbericht Sef Schreurs (2023)", zonder URL). De sleutel `Schreurs/Sef/01-01-1900`
+  bleef staan, zoals bij andere regels met een later gevonden datum (Van Aken, Bogers, Hendrix (I)); ID `sef-schreurs` ongewijzigd.
+  Het bericht noemt VVV niet; de koppeling aan het bestuurslid is een besluit van Dave (20-12-2026).
 - **Overlijden Wil Dusch (aangeleverd door Dave 20-12-2026; één bron):** overlijdensdatum 29-6-2015 uit een overlijdensbericht
   (bron "Overlijdensbericht Wil Dusch (2015)"). Belfeld staat niet als overlijdensplaats maar in de notitie ("woonde in Belfeld"):
   het is de plaats in de kop van het bericht. Geen geboortedatum; notitie: 90 jaar, dus geboren 1924 of 1925. Het bericht noemt
