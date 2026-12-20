@@ -8,6 +8,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Besluit Dave 20-12-2026 over `een_bron_velden`:** het veld blijft in `data.json` (niet naar de beheerlaag), en de site hoeft het
+  niet te tonen. Het punt voor C, D en ontwerp (16-12-2026) onder *Klaar voor andere chat* is daarmee afgehandeld.
 - **Geboorte Hai Berden (aangeleverd 20-12-2026; één bron):** geboren 21-1-1950 in Hout-Blerick (gemeente Venlo), bron
   "Wikipedia – Hai Berden" (nl.wikipedia.org/wiki/Hai_Berden). De VI-bronnen bij hem en Geraeds noemen geen geboortedatum; geen tweede bron
   in de repo. Sleutel `01-01-1900` en ID `hai-berden` ongewijzigd.
@@ -388,7 +390,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
-  - **Voorzitter 1998-99 onbekend** (na het verwijderen van Van Knippenberg als waarnemend voorzitter, 19-12-2026).
   - **Wacht op Dave: periodetitel 1982-83.** Het nummer (3e periode) en de datum (5-3-1983) rusten alleen op de Leeuwarder
     Courant van 7-3-1983; Wikipedia bevestigt alleen het periodekampioenschap. Een tweede krant zoeken in Delpher (was in de
     sessie van 19-12-2026 niet bereikbaar), of is dit genoeg?
@@ -540,7 +541,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   De Stentor verzinnen. Een beoordeling/besluit-markering per wedstrijd (of een waarneming die alleen de ontbrekende kaart telt) is
   een keuze voor C. Of `een_bron_velden: ["kaarten"]` blijft (de overige 5 kaarten hebben wel twee bronnen, die van Oulad M'Hand nu
   ook ESPN + De Stentor), ook.
-- **C, D en ontwerp (16-12-2026): veld `een_bron_velden`** bij profduels in `data.json` (`["kaarten"]`, `["doelpunten"]`, `["opstelling"]`; zie DATAMODEL): gegevens die op besluit van Dave op één bron rusten. Graag bij dat gegeven "één bron" tonen. **C (met Dave):** mag dit zo blijven, of hoort het in de beheerlaag?
 - **E – logo's:** het VVV-logo voor 1982-83 t/m 1985-86 staat er (`b1486`, met periode). De andere periodes ontbreken nog; het bestaande logo
   `b0079` heeft nog geen periode.
 
