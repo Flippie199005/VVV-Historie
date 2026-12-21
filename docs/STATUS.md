@@ -1803,6 +1803,16 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Drie logo's aangeleverd door Dave** (21-12-2026): in `site/logos/` + `pipeline/clublogos.json` (zoals de andere aangeleverde logo's,
+  zonder bron/licentie/auteur); witte achtergrond rond het logo transparant gemaakt, verder onveranderd.
+  - FC Vlaardingen: logo "F.C. Vlaardingen '74" met periode **vanaf 1974-75**. Volgens nl.wikipedia (Fortuna (Vlaardingen)) ging de
+    proflicentie in 1974 van Fortuna naar de nieuwe stichting FC Vlaardingen '74 (failliet 1981); in de data valt "Fortuna Vlaardingen"
+    onder FC Vlaardingen (alias). De seizoenen 1962-63 t/m 1973-74 (Fortuna) hebben nog geen logo.
+  - SC Amersfoort: logo "SC Amersfoort – kei van een club" met periode **vanaf 1973-74**: SC Amersfoort is op 30-7-1973 opgericht als
+    voortzetting van de proftak van HVC (nl.wikipedia); in de data valt HVC onder SC Amersfoort (alias). 1954-55 t/m 1972-73 (HVC) zonder logo.
+  - FC Wageningen: logo "WVV" als **standaardlogo zonder periode** (zie *Openstaand*, vraag aan Dave).
+  Nu 61 van de 127 profclubs zonder logo (`docs/LOGOS-ONTBREKEND.md`, met een blok *Aangeleverde logo's*). FC Vlaardingen en SC Amersfoort
+  hebben alleen een periode en dus geen standaardlogo: op een pagina zonder seizoen (bijv. de clubpagina) tonen ze geen logo.
 - **Logo's van tegenstanders opgezocht, stap 2** (20-12-2026, opdracht Dave; nl.wikipedia en Wikimedia Commons via de API, rustig
   aan): alle 76 clubs van tabel 1 nagelopen (nl.wikipedia-artikel en infobox, Commons-categorieën met Nederlandse voetballogo's, voor
   de top 40 ook bestandsnamen op Commons). **12 opgenomen** in `site/logos/` + `pipeline/clublogos.json`, als standaardlogo (periode
@@ -2048,6 +2058,10 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
+- **Dave – logo FC Wageningen (21-12-2026):** het logo zegt "WVV". Volgens nl.wikipedia is FC Wageningen pas in 1978 opgericht, toen de
+  proftak van WVV Wageningen een aparte stichting werd; daarvoor speelde VVV dus tegen WVV. Gold dit WVV-logo ook voor FC Wageningen
+  (1978-1992), of alleen tot 1977-78? Nu standaardlogo voor alle seizoenen (1966-67 t/m 1990-91). Heeft Dave ook een logo van FC Wageningen
+  zelf, dan worden het twee periodes. Ook welkom: logo's van Fortuna Vlaardingen (tot 1973-74) en HVC (tot 1972-73).
 - **Logo's van tegenstanders, rest** (`docs/LOGOS-ONTBREKEND.md`): 64 profclubs zonder logo, de meeste niet te vinden op
   Commons/nl.wikipedia: aanleveren door Dave (of een vrije bron). Bestandsnamen op Commons voor nr. 41–76 niet doorzocht (de zoekfunctie
   van Commons gaf steeds "too busy"); tabel 2 nog helemaal niet. **Dave:** welke club is bedoeld bij Wilhelmina (1965-67), Hilversum
@@ -2055,9 +2069,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   Sparta, MSV, KFC, KVC) of het dezelfde club is (dan alias via A/B of logoperiode).
 - **Dave – opruimrun R2:** de controle is groen (zie *Af*, 20-12-2026). Workflow "Beelden uit site/foto naar R2" met `droog = 0`,
   `verwijder = 1` haalt de 208 verhuisde bestanden uit `site/foto/`. Eigen domein voor de bucket blijft open.
-- **Dave – logo's** (64 van de 127 profclubs hebben er geen, telling 20-12-2026 na het opzoeken op Commons): de lijst met reden per club staat
-  in `docs/LOGOS-ONTBREKEND.md`; wat niet vrij te vinden is, aanleveren als svg/png (met de meeste duels eerst FC Wageningen (30), SVV (27),
-  SC Amersfoort (26), FC Vlaardingen (24), NOAD (18), Fortuna '54 (17), SC Enschede (15), DOS (14)). Ook het VVV-logo per periode: nu één zonder periode
+- **Dave – logo's** (61 van de 127 profclubs hebben er geen, telling 21-12-2026): de lijst met reden per club staat
+  in `docs/LOGOS-ONTBREKEND.md`; wat niet vrij te vinden is, aanleveren als svg/png (met de meeste duels eerst SVV (27),
+  NOAD (18), Fortuna '54 (17), SC Enschede (15), DOS (14)). Ook het VVV-logo per periode: nu één zonder periode
   (`b0079`, standaard) en `b1486` voor 1982-83 t/m 1985-86; ontbrekend zijn de andere periodes. Oude logo's van bestaande clubs
   komen als `periodes` in `pipeline/clublogos.json` (nu ADO Den Haag 5, MVV Maastricht 3, Ajax 1).
 - **Southall (A/B):** het duel VVV – Southall (10-6-1946) staat nog niet in `data.json` (status `uitslag ontbreekt`). Zodra de uitslag erin

@@ -119,6 +119,16 @@ def main():
             per = f"{e.get('van') or '…'} t/m {e.get('tot') or '…'}" if e.get('van') or e.get('tot') else 'standaard (periode onbekend)'
             w(f"| {c} | `{e['bestand']}` | {per} | {e['licentie']} | {e['auteur']} | {e['bron']} |")
         w('')
+    aan = [(c, t) for c, t in sorted(gev.items()) if t.startswith('aangeleverd')]
+    if aan:
+        w("## Aangeleverde logo's (na stap 2)")
+        w('')
+        w('Logo\'s die na het opzoeken zijn aangeleverd; ze staan in `pipeline/clublogos.json` en vallen daarom niet meer onder de tabellen.')
+        w('')
+        w('| Club | Gevonden (bron/licentie) |')
+        w('|---|---|')
+        for c, t in aan: w(f'| {c} | {t} |')
+        w('')
     w('## 1. Betaald voetbal, officiële duels')
     w('')
     w('| # | Club | Duels officieel | Alle duels | Eerste seizoen | Laatste seizoen | Plaats | Land en status | Naamovereenkomst met logo | Gevonden (bron/licentie) |')

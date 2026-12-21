@@ -775,6 +775,23 @@
     "licentie": "Publiek domein",
     "auteur": "onbekend"
    }
+  ],
+  "FC Wageningen": [
+   {
+    "bestand": "logos/fc-wageningen.png"
+   }
+  ],
+  "FC Vlaardingen": [
+   {
+    "bestand": "logos/fc-vlaardingen.png",
+    "van": "1974-1975"
+   }
+  ],
+  "SC Amersfoort": [
+   {
+    "bestand": "logos/sc-amersfoort.png",
+    "van": "1973-1974"
+   }
   ]
  }
 }
