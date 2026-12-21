@@ -29,5 +29,25 @@ pd = [(e['d'], e['soort']) for e in st['tijdlijn'] if e.get('tijdperk') == 'A' a
 eis('tijdlijn: geen degradatie bij de overstap naar de NVB (1911-12)', ('1911-1912', 'degradatie') not in pd, pd)
 eis('tijdlijn: geen promotie bij de overstap naar de LVB (1909-10)', ('1909-1910', 'promotie') not in pd, pd)
 
+# zonder publiek door coronamaatregelen (besluit Dave 21-12-2026; pipeline/zonder_publiek.py)
+import zonder_publiek as zp
+dd = json.load(open(os.path.join(HERE, '..', 'site', 'data.json'), encoding='utf-8'))
+zpm = [m for m in dd['matches'] if m.get('zonder_publiek')]
+eis('zonder publiek: 44 officiële coronaduels', len(zpm) == 44, len(zpm))
+eis('zonder publiek: allemaal a = 0, officieel, betaald voetbal, in de periodes',
+    all(m.get('a') == 0 and m['c'] != 'V' and m.get('tp') != 'A' and zp.in_periode(m['d']) for m in zpm))
+eis('zonder publiek: Sparta – VVV 24-4-2021 (2.000, proefevent) niet gemarkeerd',
+    not any(m['d'] == '2021-04-24' for m in zpm))
+def _nul_a(x):
+    if isinstance(x, dict): return x.get('a') == 0 or any(_nul_a(v) for v in x.values())
+    if isinstance(x, list): return any(_nul_a(v) for v in x)
+    return False
+eis('zonder publiek: geen 0 toeschouwers in de records', not _nul_a(st.get('records', {})))
+_t = {'matches': [{'d': '2021-01-10', 'c': 'C', 'a': 0}, {'d': '2021-01-11', 'c': 'V'}, {'d': '2021-01-12', 'c': 'C', 'a': 500},
+                              {'d': '2022-03-01', 'c': 'C'}]}
+zp.markeer(_t)
+eis('zonder publiek: regel (officieel ja, oefen nee, aantal wint, buiten periode nee)',
+    [m.get('zonder_publiek') for m in _t['matches']] == ['coronamaatregelen', None, None, None])
+
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)

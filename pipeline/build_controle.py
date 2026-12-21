@@ -152,7 +152,7 @@ secties.append(('Bronnen die afwijken van de site', 'Uit pipeline/wedstrijd_bron
 
 tellers = {
     'officiële duels (betaald voetbal)': len(offB),
-    'zonder toeschouwers': len(zonder(lambda m: m.get('a'))),
+    'zonder toeschouwers': len(zonder(lambda m: m.get('a') or m.get('zonder_publiek'))),   # zonder publiek (corona) is niet onbekend
     'zonder scheidsrechter': len(zonder(lambda m: m.get('rf'))),
     'zonder compleet scoreverloop': len(zonder(lambda m: (m['gf'] + m['ga'] == 0) or (m.get('ev') and len(m['ev']) == m['gf'] + m['ga']))),
     'zonder ruststand': len(zonder(lambda m: m.get('ht'))),

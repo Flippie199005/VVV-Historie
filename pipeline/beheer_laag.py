@@ -7,6 +7,7 @@ andere bronnen gaven (voor de datachats; die overschrijven dat niet, maar melden
 """
 import bisect, json, os, re
 import gezag as _gz
+import zonder_publiek as _zp
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LAAG = os.path.join(HERE, 'beheer', 'beheer_data.json')
@@ -195,6 +196,11 @@ def standen(_d, laag):
 
 
 def toepassen(_d):
+    _toepassen(_d)
+    _zp.markeer(_d)   # duels zonder publiek (coronamaatregelen, besluit Dave 21-12-2026), na Daves invoer
+
+
+def _toepassen(_d):
     if not os.path.exists(LAAG):
         return
     laag = _lees_laag()

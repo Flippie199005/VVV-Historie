@@ -1436,6 +1436,13 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 21-12-2026 (zonder publiek door corona, besluit Dave 21-12-2026):** `pipeline/zonder_publiek.py` (aangeroepen aan het eind van
+`beheer_laag.toepassen`): officiële profduels (c ≠ V) van 3-10-2020 t/m 16-5-2021 en 14-11-2021 t/m 21-1-2022 zonder aantal krijgen
+`a: 0` en het nieuwe veld `zonder_publiek: "coronamaatregelen"` (DATAMODEL; nieuw veld, `fmt` gelijk). Precies 44 duels; VVV – Sparta
+24-4-2021 (2.000, proefevent) houdt zijn aantal; de oefenduels in die periodes (NEC 12-11-2020, Fortuna Sittard 16-4-2021) blijven zonder
+aantal (geen bron). Geeft Dave of een bron later een aantal, dan vervalt de markering. `stats.json` en `week.json` bleven gelijk (0 telde al
+niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder toeschouwers" (51 → 7). Test in `test_stats.py`.
+
 **Af 20-12-2026 (naamsvermelding clublogo's; punt van E, 5c77d6e):** DATAMODEL, sectie *Clublogo's*: nieuw optioneel veld
 `naamsvermelding: {pad: {bron, licentie, auteur}}` in `site/clublogos.json`, en de bronvelden `bron`/`licentie`/`auteur` in
 `pipeline/clublogos.json`. Nieuw veld, dus `fmt` blijft gelijk. De site toont het veld niet
@@ -1663,6 +1670,13 @@ eerdere rondes staan in de git-geschiedenis van dit bestand.
   volstaat) en in `beheer/LEESMIJ.md` opnemen; het beheerscherm hoeft zelf geen stand in te voeren.
 - **A – stand lopend seizoen:** `standings_vb.txt` per speelronde bijwerken is niet meer nodig (de automatische stand wint zolang hij verder is);
   een blok dat verder is, wint wel. Aan het eind van het seizoen de eindstand zoals gewoonlijk in `standings_vb.txt`.
+- **D – zonder publiek (21-12-2026):** lees bij een wedstrijd `data.json` → `matches[].zonder_publiek` (nu altijd `"coronamaatregelen"`,
+  44 duels in 2020-22). Staat het veld er, toon dan bij toeschouwers "zonder publiek (coronamaatregelen)" in plaats van `0` of leeg
+  (`a` is dan `0`). Zonder het veld geldt `a` zoals altijd (ontbreekt = onbekend).
+- **A – bron toeschouwers SC Heerenveen 28-10-2025:** `build_data.py` r.~285 zet `rec['src']['a'] = 'TM'` ook als Transfermarkt geen aantal
+  heeft (`t['att']` leeg); daardoor staat Transfermarkt met `toeschouwers` in de bronnenlijst, terwijl 3.692 uit `match_fix.json` (Wikipedia)
+  komt. Voorstel: alleen `src.a = 'TM'` zetten als `t['att']` er is (net als r.~190), en bij een `a` uit `match_fix.json` de bron in `src.a`
+  zetten. Ligt in jouw bestand, daarom niet door C gedaan.
 - **Alle chats:** draai bij een volledige bouw eerst `build.py` en dan `build_data.py` (zoals UPDATE.md); commit `pipeline/wedstrijd_ids.json`
   mee als je lokaal bouwt. Voer gespeelde duels niet met de hand in (automatisch), tenzij `week.json` → `achterstand` ze na een paar dagen
   nog noemt. Daves invoer wint van alle bronnen; wijkt een bron af, meld het in `pipeline/beheer/overschreven.json`.

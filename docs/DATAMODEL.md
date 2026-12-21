@@ -98,6 +98,7 @@ Algemene afspraken
 | `s` | `"1960-1961"` | seizoen, alleen als het afwijkt van wat de datum zegt |
 | `rd` | `"1e ronde"` | ronde (beker, play-offs) |
 | `a` | `22000` | toeschouwers |
+| `zonder_publiek` | `"coronamaatregelen"` | alleen bij een officieel duel dat zonder publiek is gespeeld: de reden (nu alleen coronamaatregelen, 2020-21 en 14-11-2021 t/m 21-01-2022; besluit Dave 21-12-2026; `pipeline/zonder_publiek.py`). `a` is dan `0`. Toon "zonder publiek (coronamaatregelen)" in plaats van 0 of leeg. Telt niet als ontbrekend toeschouwersaantal en niet mee in toeschouwersrecords of -gemiddelden |
 | `tr` | `"Ferdi Silz"` | trainer VVV |
 | `rf` | `"Gert-Jan de Boer"` | scheidsrechter |
 | `lu` | zie onder | opstelling VVV |
