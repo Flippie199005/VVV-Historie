@@ -6431,5 +6431,15 @@
  "2002-12-03|AGOVV Apeldoorn": {
   "rf": "Rien Koopman",
   "_scheidsrechter_bron": "Wikipedia – VVV in het seizoen 2002/03 (wedstrijdtabel, \"Arbiter\", voornaam uit de link); opgave beheerder 21-12-2026 klopt hiermee. Eén bron volstaat voor de scheidsrechter."
+ },
+ "2026-08-07|Heracles Almelo": {
+  "a": 6309,
+  "src": {
+   "m": "toegevoegd",
+   "a": "voetbalarchieven",
+   "ev": "TM",
+   "lu": "VB"
+  },
+  "_toeschouwers_bron": "6.309 volgens voetbalarchieven.nl (eerste divisie 2026-2027) en Wikipedia – VVV-Venlo in het seizoen 2026/27; Transfermarkt gaf 6.500. Besluit Dave 21-12-2026: 6.309 (wachtrij-item w0023). src herhaalt de bronnen van de automatische invoer, alleen a is voetbalarchieven."
  }
 }

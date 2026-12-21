@@ -8,6 +8,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Toeschouwers VVV-Venlo – Heracles Almelo 7-8-2026: 6.309 (besluit Dave 21-12-2026):** via `match_fix.json` (`a` en `src` met
+  alleen `a: voetbalarchieven`; de rest van `src` gelijk aan de automatische invoer). Twee bronnen: voetbalarchieven.nl en Wikipedia
+  (seizoen 2026/27); Transfermarkt gaf 6.500. `match_fix` gaat in de bouw voor op Transfermarkt; de beheerlaag heeft voor dit duel
+  geen velden. Wachtrij-item w0023 stond al op `verwerkt` (automatisch, alleen bronnen); niet aangeraakt (beheerlaag, C/F).
 - **Scheidsrechters bekerduels 2000-03 en SV TOP (opgave beheerder 21-12-2026):** de 15 open duels hebben nu `rf` (`match_fix.json`).
   Bron: nl.wikipedia "VVV in het seizoen 2000/01", "2001/02" en "2002/03" (titel zonder "-Venlo"; wedstrijdtabellen met "Arbiter",
   voornaam uit de link). Alle 15 namen kloppen met de opgave. De drie artikelen staan nu ook in `pipeline/wikipedia/`, zodat de bouw
