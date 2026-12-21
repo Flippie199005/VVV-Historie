@@ -1883,6 +1883,11 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Logo SVV aangeleverd door Dave** (21-12-2026): `site/logos/svv.png` als standaardlogo (witte achtergrond buiten het schild transparant).
+  Duels tegen SVV in de data: 1952 t/m 1990 (laatste in 1989-90). "Dordrecht '90"/"Dordrecht'90" is in `club_aliassen.json` een alias van
+  FC Dordrecht en houdt dus het logo van FC Dordrecht; "SVVH" is een andere club.
+- **Logo NOAD aangeleverd door Dave** (21-12-2026): `site/logos/noad.png` als standaardlogo (was al transparant). Duels tegen NOAD in de
+  data: 1918 t/m 1971; enige alias "NOAD Tilburg" → NOAD. De latere fusieclub FC Tilburg (2017) komt in de data niet voor.
 - **Vijf logo's aangeleverd door Dave** (21-12-2026): in `site/logos/` + `pipeline/clublogos.json` (alleen `bestand`), witte achtergrond
   buiten het logo transparant, groot formaat verkleind naar 500 px, verder onveranderd.
   - Xerxes: logo "R.F.C. Xerxes" als standaardlogo, en het logo "Xerxes - DHC '66" als periode vanaf 1966-67 (keuze Dave). In de data is het
@@ -2157,7 +2162,7 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   Sparta, MSV, KFC, KVC) of het dezelfde club is (dan alias via A/B of logoperiode).
 - **Dave – opruimrun R2:** de controle is groen (zie *Af*, 20-12-2026). Workflow "Beelden uit site/foto naar R2" met `droog = 0`,
   `verwijder = 1` haalt de 208 verhuisde bestanden uit `site/foto/`. Eigen domein voor de bucket blijft open.
-- **Dave – logo's** (58 van de 127 profclubs hebben er geen, telling 21-12-2026 na de aangeleverde logo's): de lijst met reden per club staat
+- **Dave – logo's** (56 van de 127 profclubs hebben er geen, telling 21-12-2026 na de aangeleverde logo's): de lijst met reden per club staat
   in `docs/LOGOS-ONTBREKEND.md`; wat niet vrij te vinden is, aanleveren als svg/png (met de meeste duels eerst SVV (27),
   NOAD (18), Fortuna '54 (17), SC Enschede (15), DOS (14)). Ook het VVV-logo per periode: nu één zonder periode
   (`b0079`, standaard) en `b1486` voor 1982-83 t/m 1985-86; ontbrekend zijn de andere periodes. Oude logo's van bestaande clubs

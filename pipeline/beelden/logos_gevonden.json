@@ -1,9 +1,9 @@
 {
  "_uitleg": "Uitkomst van het opzoeken van logo's (stap 2, rol E, 20-12-2026): per club (naam zoals in data.json) wat gevonden is en waarom het niet is opgenomen. Opgenomen logo's staan in pipeline/clublogos.json (met bron, licentie, auteur). Gelezen door logos_ontbrekend.py; met de hand bijhouden.",
  "FC Wageningen": "aangeleverd (21-12-2026): logo WVV, als standaardlogo zonder periode (opgenomen)",
- "SVV": "niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's, ook niet via bestandsnamen op Commons",
+ "SVV": "aangeleverd (21-12-2026): logo SVV (Schiedam), als standaardlogo zonder periode (opgenomen); SVV/Dordrecht'90 valt in de data onder FC Dordrecht en krijgt dit logo niet",
  "SC Amersfoort": "aangeleverd (21-12-2026): logo SC Amersfoort, periode vanaf 1973-74 (opgenomen); daarvoor (HVC) nog geen logo",
- "NOAD": "niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's, ook niet via bestandsnamen op Commons",
+ "NOAD": "aangeleverd (21-12-2026): logo N.O.A.D. (Tilburg), als standaardlogo zonder periode (opgenomen); alleen alias 'NOAD Tilburg'",
  "Fortuna '54": "niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's, ook niet via bestandsnamen op Commons",
  "SC Enschede": "niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's, ook niet via bestandsnamen op Commons",
  "DOS": "niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's, ook niet via bestandsnamen op Commons",

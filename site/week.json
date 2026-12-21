@@ -1,6 +1,6 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-21",
+ "peildatum": "2026-12-22",
  "gebouwd_met": "2026-12-21",
  "club": {
   "oprichting": "1903-02-07",
@@ -177,7 +177,7 @@
    "jaren": 44,
    "rol": "speler",
    "wedstrijden": 34,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "travis-cooper",
@@ -186,7 +186,7 @@
    "jaren": 33,
    "rol": "speler",
    "wedstrijden": 15,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "mitchell-van-rooijen",
@@ -195,7 +195,7 @@
    "jaren": 28,
    "rol": "speler",
    "wedstrijden": 64,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "thomas-janssen",
@@ -205,7 +205,7 @@
    "rol": "speler",
    "huidige_selectie": true,
    "wedstrijden": 26,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "eric-de-krijger",
@@ -214,7 +214,7 @@
    "jaren": 60,
    "rol": "speler",
    "wedstrijden": 2,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "josef-horesj",
@@ -223,7 +223,7 @@
    "jaren": 103,
    "rol": "trainer",
    "overleden": true,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "wim-snijders",
@@ -232,7 +232,7 @@
    "jaren": 91,
    "rol": "bestuur",
    "overleden": true,
-   "dag": "morgen"
+   "dag": "vandaag"
   }
  ],
  "uitleg": "Startscherm van de week. Alleen officiële duels uit het betaald voetbal. Persoonlijke jubilea alleen voor de huidige selectie en de huidige trainer. Teksten zonder HTML; links via w, id, club, seizoen.",
@@ -265,7 +265,7 @@
    "voor": 67,
    "tegen": 123
   },
-  "dagen": 18,
+  "dagen": 17,
   "feiten": [
    {
     "kop": "Stand",

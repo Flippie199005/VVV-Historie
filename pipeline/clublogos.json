@@ -816,6 +816,16 @@
    {
     "bestand": "logos/sc-genemuiden.png"
    }
+  ],
+  "SVV": [
+   {
+    "bestand": "logos/svv.png"
+   }
+  ],
+  "NOAD": [
+   {
+    "bestand": "logos/noad.png"
+   }
   ]
  }
 }
