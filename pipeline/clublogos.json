@@ -792,6 +792,30 @@
     "bestand": "logos/sc-amersfoort.png",
     "van": "1973-1974"
    }
+  ],
+  "Xerxes": [
+   {
+    "bestand": "logos/xerxes.png"
+   },
+   {
+    "bestand": "logos/xerxes-dhc.png",
+    "van": "1966-1967"
+   }
+  ],
+  "Racing Club Heemstede": [
+   {
+    "bestand": "logos/racing-club-heemstede.png"
+   }
+  ],
+  "Ferencváros": [
+   {
+    "bestand": "logos/ferencvaros.png"
+   }
+  ],
+  "SC Genemuiden": [
+   {
+    "bestand": "logos/sc-genemuiden.png"
+   }
   ]
  }
 }

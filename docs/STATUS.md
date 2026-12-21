@@ -1883,6 +1883,14 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Vijf logo's aangeleverd door Dave** (21-12-2026): in `site/logos/` + `pipeline/clublogos.json` (alleen `bestand`), witte achtergrond
+  buiten het logo transparant, groot formaat verkleind naar 500 px, verder onveranderd.
+  - Xerxes: logo "R.F.C. Xerxes" als standaardlogo, en het logo "Xerxes - DHC '66" als periode vanaf 1966-67 (keuze Dave). In de data is het
+    laatste duel tegen Xerxes op 13-3-1966 (1965-66); Xerxes/DHC komt als tegenstander niet voor. Alias in `club_aliassen.json`: alleen
+    "Xerxes DZB" → Xerxes (geen duels). Let op: `clubs_meta.txt` noemt de fusie Xerxes/DHC 1967, het logo zegt '66 (rol A).
+    Een eerder gestuurd XerxesDZB-logo is op verzoek van Dave niet opgenomen.
+  - Racing Club Heemstede, SC Genemuiden: standaardlogo.
+  - Ferencváros: standaardlogo (keuze Dave); vermoedelijk het huidige logo, de duels waren in 1977-78.
 - **Drie logo's aangeleverd door Dave** (21-12-2026): in `site/logos/` + `pipeline/clublogos.json` (zoals de andere aangeleverde logo's,
   zonder bron/licentie/auteur); witte achtergrond rond het logo transparant gemaakt, verder onveranderd.
   - FC Vlaardingen: logo "F.C. Vlaardingen '74" met periode **vanaf 1974-75**. Volgens nl.wikipedia (Fortuna (Vlaardingen)) ging de
@@ -2149,7 +2157,7 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   Sparta, MSV, KFC, KVC) of het dezelfde club is (dan alias via A/B of logoperiode).
 - **Dave – opruimrun R2:** de controle is groen (zie *Af*, 20-12-2026). Workflow "Beelden uit site/foto naar R2" met `droog = 0`,
   `verwijder = 1` haalt de 208 verhuisde bestanden uit `site/foto/`. Eigen domein voor de bucket blijft open.
-- **Dave – logo's** (61 van de 127 profclubs hebben er geen, telling 21-12-2026): de lijst met reden per club staat
+- **Dave – logo's** (58 van de 127 profclubs hebben er geen, telling 21-12-2026 na de aangeleverde logo's): de lijst met reden per club staat
   in `docs/LOGOS-ONTBREKEND.md`; wat niet vrij te vinden is, aanleveren als svg/png (met de meeste duels eerst SVV (27),
   NOAD (18), Fortuna '54 (17), SC Enschede (15), DOS (14)). Ook het VVV-logo per periode: nu één zonder periode
   (`b0079`, standaard) en `b1486` voor 1982-83 t/m 1985-86; ontbrekend zijn de andere periodes. Oude logo's van bestaande clubs
