@@ -8,7 +8,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 |---|---|
 | officiële duels (betaald voetbal) | 2817 |
 | zonder toeschouwers | 7 |
-| zonder scheidsrechter | 69 |
+| zonder scheidsrechter | 54 |
 | zonder compleet scoreverloop | 34 |
 | zonder ruststand | 278 |
 | zonder kaarten-gegevens | 1316 |
@@ -709,9 +709,9 @@ Totaal 1403 spelers in 492 duels. reserve zonder wissel in de opstelling: 698. w
 - 1996-08-31 Bennekom - VVV 0-4: Winston Bakboord (rode kaart zonder minuut in de kaartgegevens)
 - 1997-10-10 ADO Den Haag - VVV 4-0: Benito Kemble (rode kaart zonder minuut in de kaartgegevens)
 - 2000-02-07 Telstar - VVV 5-0: Maurice Rayer (rode kaart zonder minuut in de kaartgegevens)
-- 2000-09-21 TOP Oss - VVV 0-0: Edwin Linssen (rode kaart zonder minuut in de kaartgegevens)
+- 2000-09-21 SV TOP - VVV 0-0: Edwin Linssen (rode kaart zonder minuut in de kaartgegevens)
 - 2001-08-11 TOP Oss - VVV 2-1: Nick Hoekstra (rode kaart zonder minuut in de kaartgegevens)
-- 2001-08-21 TOP Oss - VVV 1-1: Roy Grootaert (rode kaart zonder minuut in de kaartgegevens)
+- 2001-08-21 SV TOP - VVV 1-1: Roy Grootaert (rode kaart zonder minuut in de kaartgegevens)
 - 2001-10-25 FC Den Bosch - VVV 4-3: Remco Evers (rode kaart zonder minuut in de kaartgegevens)
 - 2002-02-15 VVV - Excelsior 1-6: Edwin Linssen (rode kaart zonder minuut in de kaartgegevens)
 - 2003-02-18 VVV - Telstar 2-1: Ken Leemans (rode kaart zonder minuut in de kaartgegevens)
@@ -819,7 +819,7 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Wim Wijnands (3): 1968-08-25 Baronie; 1968-09-08 Velox; 1969-03-09 Limburgia
 - Dick Hoogendorp (2): 1973-04-08 Helmond Sport; 1973-04-15 FC Eindhoven
 - Eddy Krieger (2): 1978-12-17 NEC; 1979-04-16 Sparta Rotterdam
-- Edwin Linssen (2): 2000-09-21 TOP Oss; 2002-02-15 Excelsior
+- Edwin Linssen (2): 2000-09-21 SV TOP; 2002-02-15 Excelsior
 - Frans Koppers (2): 1963-04-07 FC Vlaardingen; 1963-06-01 Elinkwijk
 - Ger Deenen (2): 1968-05-12 De Volewijckers; 1968-10-13 PEC Zwolle
 - Gijs Nass (2): 1956-09-16 TOP Oss; 1957-05-05 Ajax
@@ -874,7 +874,7 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Pierre Brueren (1): 1965-04-04 Excelsior
 - Pierre Driessen (1): 1954-10-02 Alkmaar '54
 - Remco Evers (1): 2001-10-25 FC Den Bosch
-- Roy Grootaert (1): 2001-08-21 TOP Oss
+- Roy Grootaert (1): 2001-08-21 SV TOP
 - Tiny van Elst (1): 1969-05-27 AGOVV Apeldoorn
 - Werner Linssen (1): 1963-05-26 Velox
 - Wiel Teeuwen (1): 1962-02-18 Rapid JC

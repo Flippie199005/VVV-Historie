@@ -1,0 +1,533 @@
+# bron: https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_2000/01
+{{Infobox voetbalclub
+| clubnaam            = VVV — Seizoen 2000/2001
+| volledigenaam       = {{nowrap|'''V'''enlose '''V'''oetbal '''V'''ereniging}}
+| afbeelding          = 
+| bijnaam             = ''The Good Old''
+| opgericht           = 7 februari 1903
+| plaatsnaam          = {{NL-vlag|Venlo|geenlink}} [[Venlo (stad)|Venlo]]
+| stadion             = [[Covebo Stadion - De Koel -|Stadion De Koel]]
+| capaciteit          = 5.100
+| begroting           = 4 miljoen gulden
+| voorzitter          = {{NL-VLAG}} [[Gerard Geraeds]]
+| algemeen directeur  = {{NL-VLAG}} [[Frans Nijssen]]
+| technisch directeur = {{NL-VLAG}} [[Frans Nijssen]]
+| trainer             = {{NL-VLAG}} [[Jan Versleijen]]
+| assistent-trainer   = {{NL-VLAG}} [[Eelco Schattorie]]
+| topscorer           = {{NL-VLAG}} [[Maurice Graef]], 7 goals
+| sponsor             = {{NL-VLAG}} [[Flamingo Casino|Flamingo]]
+| kledingmerk         = {{IT-VLAG}} [[Lotto Sport Italia|Lotto]]
+| competitie          = [[Eerste divisie (voetbal Nederland)|Eerste divisie]]
+| eindklassering      = 18e
+| pattern_la1=|pattern_b1=_collarblack|pattern_ra1=|pattern_s1=
+| leftarm1=000000|body1=FFFF00|rightarm1=000000|shorts1=000000|socks1=FFFF00
+| pattern_la2=|pattern_b2=_collarwhite|pattern_ra2=|pattern_s2=_bluehorizontal
+| leftarm2=FFFFFF|body2=2B51BE|rightarm2=FFFFFF|shorts2=FFFFFF|socks2=FFFFFF
+| geldig               = 
+| resultatenHuidig     = 
+| vorig_seizoen        = [[VVV in het seizoen 1999/00|1999/00]]
+| volg_seizoen         = [[VVV in het seizoen 2001/02|2001/02]]
+}}
+Dit artikel geeft een overzicht van '''[[VVV-Venlo|VVV]] in het seizoen 2000/2001'''.
+ 
+== Transfers ==
+=== Aangetrokken spelers ===
+{{Sticky header}}
+{| class="wikitable sticky-header" style="text-align:center; font-size:95%; width:65%"
+! style="width:30%"|Naam
+! style="width:30%"|Nationaliteit
+! style="width:40%"|Vorige club
+|-
+| colspan="3" style="text-align:center;width:65%;" | '''Zomer'''
+|-
+| [[Roy Grootaert]] || {{NL}} || {{NL-VLAG}} [[N.E.C.]]
+|-
+| [[Stephan 't Hart]] || {{NL}} || {{NL-VLAG}} [[Roda JC Kerkrade|Roda JC]] <small>(gehuurd)</small>
+|-
+| [[Bas Jacobs (voetballer)|Bas Jacobs]] || {{NL}} || {{NL-VLAG}} [[Roda JC Kerkrade|Roda JC]] <small>(gehuurd)</small>
+|-
+| [[Paul Jans]] || {{NL}} || {{NL-VLAG}} Eigen jeugd
+|-
+| [[Jeroen van Moorsel]] || {{NL}} || {{NL-VLAG}} [[VV Baronie|Baronie]]
+|-
+| [[Oswald Snip]] || {{NL}} || {{NL-VLAG}} [[TOP Oss]]
+|-
+| colspan="3" style="text-align:center;width:65%;" | '''Najaar'''
+|-
+| [[Theo Migchelsen]] || {{NL}} || {{NL-VLAG}} [[FC Emmen|Emmen]]
+|-
+| [[Chima Onyeike]] || {{NL}} || {{NL-VLAG}} [[SBV Excelsior|Excelsior]] <small>(gehuurd)</small>
+|-
+| [[Krist Porte]] || {{BE}} || {{IL-VLAG}} Hapoel Tzafririm Holon
+|-
+| colspan="3" style="text-align:center;width:65%;" | '''Winter'''
+|-
+| [[Nick Hoekstra]] || {{NL}} || {{NL-VLAG}} [[FC Twente]] <small>(gehuurd)</small>
+|-
+| [[Oualid Khemili]] || {{TN}} || {{NL-VLAG}} [[FC Den Bosch]]
+|}
+
+=== Vertrokken spelers ===
+{{Sticky header}}
+{| class="wikitable sticky-header" style="text-align:center; font-size:95%; width:65%"
+! style="width:30%"|Naam
+! style="width:30%"|Nationaliteit
+! style="width:40%"|Nieuwe club
+|-
+| colspan="3" style="text-align:center;width:65%;" | '''Zomer'''
+|-
+| [[Pol van Boekel]] || {{NL}} || {{NL-VLAG}} [[JVC Cuijk|JVC '31]]
+|-
+| [[Maurice Hofman]] || {{NL}} || {{NL-VLAG}} [[RKSV Heer]]
+|-
+| [[Jeroen Meijer]] || {{NL}} || {{NL-VLAG}} onbekend
+|-
+| [[Niermel Ramkhelawan]] || {{NL}} || {{NL-VLAG}} [[DESTO]]
+|-
+| [[Maurice Rayer]] || {{NL}} || {{DE-VLAG}} [[Rot-Weiss Essen]]
+|-
+| [[Gerrie Schaap]] || {{NL}} || {{NL-VLAG}} [[V.V. IJsselmeervogels|IJsselmeervogels]]
+|-
+| [[Werner Smits]] || {{NL}} || {{NL-VLAG}} [[VV Gemert]]
+|-
+| [[Fatih Sonkaya]] || {{TR}} || {{NL-VLAG}} [[Roda JC Kerkrade|Roda JC]] <small>(was gehuurd)</small>
+|}
+
+==Oefenwedstrijden==
+{{Sticky header}}
+{| class="wikitable sticky-header" style="text-align:center; font-size:100%; width:100%"
+! style="width:3%"|№
+! style="width:20%"|Datum
+! style="width:20%"|Thuis
+! style="width:20%"|Uit
+! style="width:10%"|Uitslag
+|-
+| '''1''' || 8 juli 2000 || [[SV Roggel]] || '''VVV''' || style="background:#ccffcc"| 0 – 9
+|-
+| '''2''' || 11 juli 2000 || [[RKVV Volharding|Volharding]] || '''VVV''' || style="background:#ccffcc"| 3 – 5
+|-
+| '''3''' || 13 juli 2000 || [[IVO Velden|IVO]] || '''VVV''' || style="background:#ccffcc"| 0 – 2
+|-
+| '''4''' || 15 juli 2000 || Selectie Walsberg || '''VVV''' || style="background:#ccffcc"| 1 – 12
+|-
+| '''5''' || 17 juli 2000 || '''VVV''' || {{IL-VLAG}} [[Hapoel Haifa]] || style="background:#FFD2D6"| 1 – 3
+|-
+| '''6''' || 19 juli 2000 || [[HRC '27]] || '''VVV''' || style="background:#ccffcc"| 0 – 13
+|-
+| '''7''' || 25 juli 2000 || '''VVV''' || {{DE-VLAG}} [[Borussia Mönchengladbach]] || style="background:#FFD2D6"| 1 – 2
+|-
+| '''8''' || 27 juli 2000 || [[MVC '19]] || '''VVV''' || style="background:#ccffcc"| 0 – 6
+|-
+| '''9''' || 29 juli 2000 || {{BE-VLAG}} [[Lommel SK (2554)|KVV Overpelt-Fabriek]] || '''VVV''' || style="background:#FFD2D6"| 3 – 2
+|-
+| '''10''' || 1 augustus 2000 || [[VV Reuver]] || '''VVV''' || style="background:#ccffcc"| 0 – 5
+|-
+| '''11''' || 4 augustus 2000 || '''VVV''' || [[N.E.C.]] || style="background:#FFD2D6"| 0 – 3
+|-
+| '''12''' || 8 augustus 2000 || [[SV Lottum]] || '''VVV''' || style="background:#ccffcc"| 1 – 11
+|-
+| '''13''' || 11 januari 2001 || [[SV Blerick]] || '''VVV''' || style="background:#ccffcc"| 0 – 7
+|-
+| '''14''' || 13 januari 2001 || '''VVV''' || [[FC Twente]] || style="background:#ccffcc"| 0 – 3
+|-
+| '''15''' || 16 januari 2001 || {{EG-VLAG}} [[Al-Masry|Al Masry SC]] || '''VVV''' || style="background:#FFECCE"| 2 – 2<ref name="Toernooi in Caïro, Egypte.">Toernooi in Caïro, Egypte.</ref>
+|-
+| '''16''' || 18 januari 2001 || {{RO-VLAG}} [[Foresta Fălticeni|NC Foresta Suceava]] || '''VVV''' || style="background:#FFECCE"| 0 – 0<ref name="Toernooi in Caïro, Egypte."/>
+|-
+| '''17''' || 20 januari 2001 || {{EG-VLAG}} [[Al-Zamalek|Zamalek SC]] || '''VVV''' || style="background:#FFD2D6"| 2 – 0<ref name="Toernooi in Caïro, Egypte."/>
+|}
+{{References}}
+ 
+==Eerste divisie==
+{{Zie hoofdartikel|Eerste divisie 2000/01}}
+{{Sticky header}}
+{| class="wikitable sticky-header" style="text-align:center; font-size:100%; width:100%"
+! style="width:3%"|№
+! style="width:20%"|Datum
+! style="width:20%"|Thuis
+! style="width:20%"|Uit
+! style="width:10%"|Uitslag
+|-
+| '''1''' || 19 augustus 2000 || '''VVV''' || FC Volendam || style="background:#FFD2D6"| 1 – 2
+|-
+| '''2''' || 26 augustus 2000 || Go Ahead Eagles || '''VVV''' || style="background:#FFD2D6"| 2 – 1
+|-
+| '''3''' || 4 september 2000 || '''VVV''' || Emmen || style="background:#FFD2D6"| 0 – 1
+|-
+| '''4''' || 9 september 2000 || Dordrecht '90 || '''VVV''' || style="background:#ccffcc"| 1 – 4
+|-
+| '''5''' || 16 september 2000 || '''VVV''' || Haarlem || style="background:#ccffcc"| 2 – 0
+|-
+| '''6''' || 25 september 2000 || Heracles Almelo || '''VVV''' || style="background:#FFD2D6"| 1 – 0
+|-
+| '''7''' || 30 september 2000 || '''VVV''' || Helmond Sport || style="background:#FFD2D6"| 0 – 2
+|-
+| '''8''' || 14 oktober 2000 || Cambuur Leeuwarden || '''VVV''' || style="background:#FFD2D6"| 3 – 1
+|-
+| '''9''' || 21 oktober 2000 || '''VVV''' || Eindhoven || style="background:#ccffcc"| 1 – 0
+|-
+| '''10''' || 28 oktober 2000 || FC Zwolle || '''VVV''' || style="background:#FFECCE"| 1 – 1
+|-
+| '''11''' || 4 november 2000 || '''VVV''' || BV Veendam || style="background:#ccffcc"| 3 – 2
+|-
+| '''12''' || 11 november 2000 || TOP Oss || '''VVV''' || style="background:#FFD2D6"| 3 – 0
+|-
+| '''13''' || 18 november 2000 || Telstar || '''VVV''' || style="background:#FFD2D6"| 1 – 0
+|-
+| '''14''' || 25 november 2000 || '''VVV''' || MVV || style="background:#ccffcc"| 2 – 0
+|-
+| '''15''' || 2 december 2000 || ADO Den Haag || '''VVV''' || style="background:#FFECCE"| 2 – 2
+|-
+| '''16''' || 9 december 2000 || '''VVV''' || Excelsior || style="background:#FFD2D6"| 1 – 2
+|-
+| '''17''' || 7 februari 2001 ||  '''VVV''' || Go Ahead Eagles || style="background:#FFD2D6"| 0 – 2
+|-
+| '''18''' || 10 februari 2001 || Emmen || '''VVV''' || style="background:#FFD2D6"| 1 – 0
+|-
+| '''19''' || 14 februari 2001 || FC Den Bosch || '''VVV''' || style="background:#FFD2D6"| 2 – 0
+|-
+| '''20''' || 17 februari 2001 || '''VVV''' || Cambuur Leeuwarden || style="background:#FFD2D6"| 2 – 3
+|-
+| '''21''' || 21 februari 2001 || FC Volendam || '''VVV''' || style="background:#FFD2D6"| 3 – 0
+|-
+| '''22''' || 24 februari 2001 || Haarlem || '''VVV''' || style="background:#FFD2D6"| 3 – 1
+|-
+| '''23''' || 3 maart 2001 || '''VVV''' || Dordrecht '90 || style="background:#FFD2D6"| 0 – 1
+|-
+| '''24''' || 10 maart 2001 || Helmond Sport || '''VVV''' || style="background:#FFD2D6"| 4 – 0
+|-
+| '''25''' || 17 maart 2001 || '''VVV''' || Heracles Almelo || style="background:#ccffcc"| 4 – 2
+|-
+| '''26''' || 31 maart 2001 || Excelsior || '''VVV''' || style="background:#FFECCE"| 3 – 3
+|-
+| '''27''' || 7 april 2001 || '''VVV''' || FC Den Bosch || style="background:#FFD2D6"| 1 – 2
+|-
+| '''28''' || 14 april 2001 || BV Veendam || '''VVV''' || style="background:#ccffcc"| 1 – 2
+|-
+| '''29''' || 21 april 2001 || '''VVV''' || TOP Oss || style="background:#FFD2D6"| 0 – 1
+|-
+| '''30''' || 28 april 2001 || '''VVV''' || Telstar || style="background:#FFD2D6"| 2 – 3
+|-
+| '''31''' || 5 mei 2001 || MVV || '''VVV''' || style="background:#FFD2D6"| 4 – 0
+|-
+| '''32''' || 11 mei 2001 || '''VVV''' || ADO Den Haag || style="background:#FFECCE"| 1 – 1
+|-
+| '''33''' || 19 mei 2001 || Eindhoven || '''VVV''' || style="background:#ccffcc"| 1 – 2
+|-
+| '''34''' || 26 mei 2001 || '''VVV''' || FC Zwolle || style="background:#FFD2D6"| 0 – 3
+|}
+
+==KNVB Beker==
+{{Zie hoofdartikel|KNVB Beker 2000/01}}
+
+Groepsfase, groep 20:
+{{Tabel voetbalwedstrijd
+| datum                =Vrijdag 11 augustus 2000, 20:00
+| thuisploeg           =[[VVV-Venlo|VVV]]
+| uitploeg             =[[EHC (voetbalclub)|EHC/Norad]]
+| ruststand            =1-0
+| eindstand            =2-0
+| stadion              =[[Covebo Stadion - De Koel -|Stadion De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =350
+| scheidsrechter       =Arbiter: [[Richard Liesveld|Liesveld]]
+| doelpuntenthuis      =[[Niki Leferink|Leferink]] {{Goal|20}}<br>[[Maurice Graef|Graef]] {{Goal|87}}
+| doelpuntenuit        =
+| bijzonderheden       =
+| thuisspeler1         =[[Rein Baart|Baart]]
+| thuisspeler2         =[[Ruud Verhappen|Verhappen]]
+| thuisspeler3         =[[Dave Joosten|Joosten]]
+| thuisspeler4         =[[Stephan 't Hart|'t Hart]]
+| thuisspeler5         =[[Jan Martens (voetballer)|Martens]]
+| thuisspeler6         =[[Edwin Linssen|Linssen]]
+| thuisspeler7         =[[Jan van Raalte|Van Raalte]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Niki Leferink|Leferink]] {{Wissel uit-in|75}} [[Rob Zegers|Zegers]])
+| thuisspeler9         =[[Bernard Hofstede|Hofstede]]
+| thuisspeler10        =[[Maurice Graef|Graef]]
+| thuisspeler11        =[[Oswald Snip|Snip]]
+| reservebankthuisploeg=
+| uitspeler1           =[[Ronald Snoeren|Snoeren]]
+| uitspeler2           =[[Maurice Ubags|Ubags]] {{Wissel uit-in|13}} [[Jeffrey van Vondel|Van Vondel]])
+| uitspeler3           =[[Maurice Frijns|Frijns]]
+| uitspeler4           =[[Gène Hanssen|Hanssen]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler5           =[[Sithri Steegs|Steegs]]
+| uitspeler6           =[[Rachid Sraizi|Sraizi]]
+| uitspeler7           =[[Ton Schütten|Schütten]]
+| uitspeler8           =[[Marcel Wijnen|Wijnen]] {{Gele kaart}}
+| uitspeler9           =[[Mike Preis|Preis]] {{Wissel uit-in|}} [[Patrick Aalmans|Aalmans]])
+| uitspeler10          =Lens
+| uitspeler11          =[[Herman Wehkamp (voetballer)|Wehkamp]] {{Wissel uit-in|}} Hahn)
+| reservebankuitploeg  =
+}}
+Groepsfase, groep 20:
+{{Tabel voetbalwedstrijd
+| datum                =Dinsdag 15 augustus 2000, 20:00
+| thuisploeg           =[[MVV Maastricht|MVV]]
+| uitploeg             =[[VVV-Venlo|VVV]]
+| ruststand            =0-0
+| eindstand            =0-1
+| stadion              =[[Stadion De Geusselt|De Geusselt]], [[Maastricht]]
+| toeschouwers         =1.250
+| scheidsrechter       =Arbiter: [[René Temmink|Temmink]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|75|pen.}} [[Niki Leferink|Leferink]]
+| bijzonderheden       =
+| thuisspeler1         =[[Theo Snelders|Snelders]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler2         =[[Dave van Bogaert|Van Bogaert]] {{Gele kaart}}
+| thuisspeler3         =[[Michel Vonk|Vonk]]
+| thuisspeler4         =[[Thomas Caers|Caers]]
+| thuisspeler5         =[[Jack Vaessen|Vaessen]]
+| thuisspeler6         =[[Roberto Blanquez|Blanquez]]
+| thuisspeler7         =[[Jerry de Jong|De Jong]] {{Gele kaart}}
+| thuisspeler8         =[[Davy Heymans|Heymans]] {{Wissel uit-in|78}} [[Pim Moonen|Moonen]])
+| thuisspeler9         =[[Wasiu Taiwo|Taiwo]]
+| thuisspeler10        =[[Dave Hollanders|Hollanders]]
+| thuisspeler11        =[[Bobby Kociski|Kociski]] {{Wissel uit-in|78}} [[Hüseyin Karapınar|Karapınar]])
+| reservebankthuisploeg=
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Dave Joosten|Joosten]]
+| uitspeler3           =[[Roy Grootaert|Grootaert]]
+| uitspeler4           =[[Stephan 't Hart|'t Hart]]
+| uitspeler5           =[[Jan Martens (voetballer)|Martens]]
+| uitspeler6           =[[Edwin Linssen|Linssen]]
+| uitspeler7           =[[Jan van Raalte|Van Raalte]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler8           =[[Rob Zegers|Zegers]] {{Wissel uit-in|72}} [[Niki Leferink|Leferink]])
+| uitspeler9           =[[Bernard Hofstede|Hofstede]]
+| uitspeler10          =[[Maurice Graef|Graef]]
+| uitspeler11          =[[Oswald Snip|Snip]]
+| reservebankuitploeg  =
+}}
+Groepsfase, groep 20:
+{{Tabel voetbalwedstrijd
+| datum                =Dinsdag 22 augustus 2000, 19:30
+| thuisploeg           =[[SV Panningen]]
+| uitploeg             =[[VVV-Venlo|VVV]]
+| ruststand            =0-1
+| eindstand            =0-2
+| stadion              =Sportpark De Dèl, [[Panningen]]
+| toeschouwers         =750
+| scheidsrechter       =Arbiter: [[Ger Buiting|Buiting]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|14}} [[Rob Zegers|Zegers]]<br>{{Goal|64}} [[Niki Leferink|Leferink]]
+| bijzonderheden       =VVV plaatst zich als winnaar van Groep 20 samen met MVV (nummer twee) voor de volgende bekerronde.
+| thuisspeler1         =[[Frank Peters (voetballer)|Peters]]
+| thuisspeler2         =[[Remco Heijnen|Heijnen]]
+| thuisspeler3         =[[Jack Weerts|Weerts]]
+| thuisspeler4         =[[Roland van der Linden|Van der Linden]]
+| thuisspeler5         =[[Marcel Peeters (voetballer)|Peeters]]
+| thuisspeler6         =[[Ger van der Sterren|Van der Sterren]] {{Wissel uit-in|46}} [[Jarno van Esseveldt|Van Esseveldt]])
+| thuisspeler7         =[[Pieter de Vries (voetballer)|P. de Vries]]
+| thuisspeler8         =[[Guus Klamerek|Klamerek]] {{Wissel uit-in|40}} [[Leon Honings|Honings]] {{Gele kaart}})
+| thuisspeler9         =[[David Koulengani|Koulengani]]
+| thuisspeler10        =[[Huub Joosten|Joosten]] {{Gele kaart}}
+| thuisspeler11        =[[Anton de Vries|A. de Vries]] {{Wissel uit-in|65}} [[Wilbert Gommans|Gommans]])
+| reservebankthuisploeg=
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Dave Joosten|Joosten]]
+| uitspeler3           =[[Roy Grootaert|Grootaert]] {{Wissel uit-in|68}} [[Sjors Verdellen|Verdellen]])
+| uitspeler4           =[[Stephan 't Hart|'t Hart]]
+| uitspeler5           =[[Jan Martens (voetballer)|Martens]]
+| uitspeler6           =[[Edwin Linssen|Linssen]]
+| uitspeler7           =[[Jan van Raalte|Van Raalte]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler8           =[[Rob Zegers|Zegers]] {{Wissel uit-in|57}} [[Michael Evans (voetballer)|Evans]])
+| uitspeler9           =[[Bernard Hofstede|Hofstede]] {{Wissel uit-in|81}} [[Dries Driessen|Driessen]])
+| uitspeler10          =[[Niki Leferink|Leferink]] {{Gele kaart}}
+| uitspeler11          =[[Oswald Snip|Snip]]
+| reservebankuitploeg  =
+}}
+Tweede ronde:
+{{Tabel voetbalwedstrijd
+| datum                =Donderdag 21 september 2000, 20:00
+| thuisploeg           =[[SV TOP]]
+| uitploeg             =[[VVV-Venlo|VVV]]
+| ruststand            =0-0
+| eindstand            =0-0 n.v.
+| stadion              =[[Frans Heesen Stadion|TOP-Stadion]], [[Oss]]
+| toeschouwers         =450
+| scheidsrechter       =Arbiter: [[Patrick Gerritsen (scheidsrechter)|Gerritsen]]
+| doelpuntenthuis      ={{pengoal}}<br>{{pengoal}}<br>{{pengoal}}<br>{{pengoal}}<br>{{pengoal}}<br>[[Dennis van Lent|Van Lent]] {{penmis}}
+| doelpuntenuit        ={{pengoal}} [[Niki Leferink|Leferink]]<br>{{pengoal}} [[Jan Martens (voetballer)|Martens]]<br>{{pengoal}} [[Stephan 't Hart|'t Hart]]<br>{{pengoal}} [[Jan van Raalte|Van Raalte]]<br>{{pengoal}} [[Bernard Hofstede|Hofstede]]<br>{{pengoal}} [[Sjors Verdellen|Verdellen]]
+| bijzonderheden       =VVV wint na strafschoppen met 5-6. VVV plaatst zich voor de volgende bekerronde.
+| thuisspeler1         =[[Tom Dominikus|Dominikus]]
+| thuisspeler2         =[[Dennis van Lent|Van Lent]] {{Gele kaart}}
+| thuisspeler3         =[[Şemsi Doğar|Doğar]]
+| thuisspeler4         =[[Peter van Orsouw|P. van Orsouw]]
+| thuisspeler5         =[[Patrick Suppers|Suppers]]
+| thuisspeler6         =[[Harold Duijs|Duijs]]
+| thuisspeler7         =[[Erik de Groot|De Groot]] {{Wissel uit-in|65}} [[Maikel van Orsouw|M. van Orsouw]])
+| thuisspeler8         =[[Johan van Osch (voetballer)|Van Osch]]
+| thuisspeler9         =[[Rob van de Wijst|Van de Wijst]] {{Wissel uit-in|84}} [[Jochem Husson|Husson]])
+| thuisspeler10        =[[Patrick van Zundert|Van Zundert]] {{Gele kaart}}
+| thuisspeler11        =[[Jeroen Beks|Beks]] {{Wissel uit-in|76}} [[Rick Feldkamp|Feldkamp]])
+| reservebankthuisploeg=
+| uitspeler1           =[[Rein Baart|Baart]]
+| uitspeler2           =[[Sjors Verdellen|Verdellen]] {{Gele kaart}}
+| uitspeler3           =[[Roy Grootaert|Grootaert]] {{Gele kaart}}
+| uitspeler4           =[[Stephan 't Hart|'t Hart]]
+| uitspeler5           =[[Jan Martens (voetballer)|Martens]]
+| uitspeler6           =[[Edwin Linssen|Linssen]] {{Rode kaart|0|12}}
+| uitspeler7           =[[Jan van Raalte|Van Raalte]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] {{Gele kaart}}
+| uitspeler8           =[[Rob Zegers|Zegers]] {{Wissel uit-in|90}} [[Dave Joosten|Joosten]])
+| uitspeler9           =[[Bernard Hofstede|Hofstede]]
+| uitspeler10          =[[Maurice Graef|Graef]] {{Gele kaart}} {{Wissel uit-in|96}} [[Niki Leferink|Leferink]])
+| uitspeler11          =[[Michael Evans (voetballer)|Evans]] {{Wissel uit-in|64}} [[Bas Jacobs (voetballer)|B. Jacobs]])
+| reservebankuitploeg  =
+}}
+Derde ronde:
+{{Tabel voetbalwedstrijd
+| datum                =Dinsdag 31 oktober 2000, 20:00
+| thuisploeg           =[[VVV-Venlo|VVV]]
+| uitploeg             =[[TOP Oss]]
+| ruststand            =1-0
+| eindstand            =3-2
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =1.000
+| scheidsrechter       =Arbiter: [[Hennie de Graaf|De Graaf]]
+| doelpuntenthuis      =[[Jan van Raalte|Van Raalte]] {{Goal|7}}<br>[[Chima Onyeike|Onyeike]] {{Goal|53}}<br>[[Chima Onyeike|Onyeike]] {{Goal|76|pen.}}
+| doelpuntenuit        ={{Goal|62}} [[Marc Peters|Peters]]<br>{{Goal|64}} [[Bas van Deinsen|Van Deinsen]]
+| bijzonderheden       =VVV plaatst zich voor de volgende bekerronde.
+| thuisspeler1         =[[Rein Baart|Baart]]
+| thuisspeler2         =[[Ruud Verhappen|Verhappen]]
+| thuisspeler3         =[[Roy Grootaert|Grootaert]] {{Gele kaart}}
+| thuisspeler4         =[[Stephan 't Hart|'t Hart]]
+| thuisspeler5         =[[Jan Martens (voetballer)|Martens]]
+| thuisspeler6         =[[Edwin Linssen|Linssen]]
+| thuisspeler7         =[[Jan van Raalte|Van Raalte]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler8         =[[Rob Zegers|Zegers]]
+| thuisspeler9         =[[Michael Evans (voetballer)|Evans]] {{Wissel uit-in|71}} [[Bernard Hofstede|Hofstede]])
+| thuisspeler10        =[[Chima Onyeike|Onyeike]] {{Wissel uit-in|82}} [[Maurice Graef|Graef]])
+| thuisspeler11        =[[Oswald Snip|Snip]]
+| reservebankthuisploeg=
+| uitspeler1           =[[Raymond Koopman|Koopman]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler2           =[[Henry Schaefer|Schaefer]]
+| uitspeler3           =[[Martin Cruijff|Cruijff]] {{Gele kaart}}
+| uitspeler4           =[[Dirk Heesen|Heesen]]
+| uitspeler5           =[[Frank van Roosmalen|Van Roosmalen]]
+| uitspeler6           =[[Marc Peters|Peters]]
+| uitspeler7           =[[Ruben Jordan|Jordan]]
+| uitspeler8           =[[Nico van der Meer|Van der Meer]] {{Gele kaart}} {{Wissel uit-in|80}} [[Dave Eveleens|D. Eveleens]])
+| uitspeler9           =[[Fachri Tuasamu|Tuasamu]] {{Wissel uit-in|58}} [[Bas van Deinsen|Van Deinsen]])
+| uitspeler10          =[[Edwin de Wijs|De Wijs]] {{Wissel uit-in|85}} [[Bas van Grunsven|Van Grunsven]])
+| uitspeler11          =[[Danny Guijt|Guijt]]
+| reservebankuitploeg  =
+}}
+Achtste finale:
+{{Tabel voetbalwedstrijd
+| datum                =Zaterdag 27 januari 2001, 19:00
+| thuisploeg           =[[VVV-Venlo|VVV]]
+| uitploeg             =[[sc Heerenveen]]
+| ruststand            =0-0
+| eindstand            =0-1
+| stadion              =[[Stadion De Koel|De Koel]], [[Venlo (stad)|Venlo]]
+| toeschouwers         =2.514
+| scheidsrechter       =Arbiter: [[Hennie de Graaf|De Graaf]]
+| doelpuntenthuis      =
+| doelpuntenuit        ={{Goal|78}} [[Mika Nurmela|Nurmela]]
+| bijzonderheden       =[[Roy Grootaert|Grootaert]] geschorst. VVV uitgeschakeld.
+| thuisspeler1         =[[Rein Baart|Baart]]
+| thuisspeler2         =[[Dave Joosten|Joosten]]
+| thuisspeler3         =[[Sjors Verdellen|Verdellen]] {{Gele kaart}}
+| thuisspeler4         =[[Krist Porte|Porte]]
+| thuisspeler5         =[[Jan Martens (voetballer)|Martens]]
+| thuisspeler6         =[[Edwin Linssen|Linssen]]
+| thuisspeler7         =[[Oswald Snip|Snip]]
+| thuisspeler8         =[[Jan van Raalte|Van Raalte]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| thuisspeler9         =[[Michael Evans (voetballer)|Evans]]
+| thuisspeler10        =[[Chima Onyeike|Onyeike]] {{Wissel uit-in|75}} [[Maurice Graef|Graef]])
+| thuisspeler11        =[[Bas Jacobs (voetballer)|B. Jacobs]] {{Gele kaart}}
+| reservebankthuisploeg=
+| uitspeler1           =[[Hans Vonk (voetballer)|Vonk]]
+| uitspeler2           =[[Ronny Venema|Venema]]
+| uitspeler3           =[[Johan Hansma|Hansma]] [[Bestand:Captain sports.svg|12px|Aanvoerder]]
+| uitspeler4           =[[Tieme Klompe|Klompe]]
+| uitspeler5           =[[Arjan Ebbinge|Ebbinge]]
+| uitspeler6           =[[Arkadiusz Radomski|Radomski]]
+| uitspeler7           =[[Anthony Lurling|Lurling]] {{Gele kaart}}
+| uitspeler8           =[[Mika Nurmela|Nurmela]]
+| uitspeler9           =[[Dennis de Nooijer|D. de Nooijer]] {{Wissel uit-in|88}} [[Santi Kolk|Kolk]])
+| uitspeler10          =[[Marcus Allbäck|Allbäck]] {{Wissel uit-in|58}} [[Romano Denneboom|Denneboom]])
+| uitspeler11          =[[Ignacio Tuhuteru|Tuhuteru]]
+| reservebankuitploeg  =
+}}
+
+==Statistieken==
+{{Sticky header}}
+{| class="wikitable sticky-header" style="text-align:center; font-size:95%; width:100%"
+|-
+!rowspan="2" width=5%|№ 
+!rowspan="2" width=22%|Naam
+!rowspan="2" width=12%|Geboren
+!colspan="2" width=18%|Competitie
+!colspan="2" width=18%|Beker
+|-
+!{{Afkorting|Duels|Aantal duels}}!! Goals
+! style="width:10%"|Duels
+! style="width:10%"|Goals
+|-
+! colspan="9" style="background:#FFDEAD; text-align:left" | [[Doelverdediger (voetbal)|Doel]]
+|- style="background:#FFECCE"
+| || style="text-align:left" | {{NL-VLAG}} [[Rein Baart]] || 13-04-1972 || 19 || 0 || 6 || 0
+|- style="background:#FFECCE"
+| || style="text-align:left" | {{NL-VLAG}} [[Maarten van Elst]] || 15-10-1980 || 4 || 0 || 0 || 0
+|- style="background:#FFECCE"
+| || style="text-align:left" | {{NL-VLAG}} [[Wim Jacobs (voetballer)|Wim Jacobs]] || 05-09-1964 || 3 || 0 || 0 || 0
+|- style="background:#FFECCE"
+| || style="text-align:left" | {{NL-VLAG}} [[Theo Migchelsen]] || 13-12-1969 || 9 || 0 || 0 || 0
+|-
+! colspan="9" style="background:#BBF0C9; text-align:left" | [[Verdediger (voetbal)|Verdediging]]
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{NL-VLAG}} [[Roy Grootaert]] || 27-12-1977 || 19 || 1 || 4 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{NL-VLAG}} [[Stephan 't Hart]] || 10-12-1970 || 21 || 0 || 5 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{NL-VLAG}} [[Nick Hoekstra]] || 12-08-1981 || 7 || 0 || 0 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{NL-VLAG}} [[Dave Joosten]] || 18-10-1980 || 12 || 0 || 5 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{TN-VLAG}} [[Oualid Khemili]] || 02-05-1980 || 0 || 0 || 0 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{NL-VLAG}} [[Jan Martens (voetballer)|Jan Martens]] || 18-09-1969 || 28 || 1 || 6 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{BE-VLAG}} [[Krist Porte]] || 07-09-1968 || 18 || 1 || 1 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{NL-VLAG}} [[Sjors Verdellen]] || 29-11-1981 || 28 || 0 || 3 || 0
+|- style="background:#E7FAEC"
+| || style="text-align:left" | {{NL-VLAG}} [[Ruud Verhappen]] || 18-10-1982 || 16 || 0 || 2 || 0
+|-
+! colspan="9" style="background:#B0D3FB; text-align:left" | [[Middenvelder|Middenveld]]
+|- style="background:#DFEDFD"
+| || style="text-align:left" | {{NL-VLAG}} [[Niki Leferink]] || 12-02-1976 || 12 || 0 || 4 || 3
+|- style="background:#DFEDFD"
+| || style="text-align:left" | {{NL-VLAG}} [[Edwin Linssen]] || 28-08-1980 || 26 || 0 || 6 || 0
+|- style="background:#DFEDFD"
+| || style="text-align:left" | {{NL-VLAG}} [[Jan van Raalte]] [[Bestand:Captain sports.svg|12px|Aanvoerder]] || 12-08-1968 || 31 || 0 || 6 || 1
+|- style="background:#DFEDFD"
+| || style="text-align:left" | {{NL-VLAG}} [[Boy Seijkens]] || 09-11-1981 || 13 || 0 || 0 || 0
+|- style="background:#DFEDFD"
+| || style="text-align:left" | {{NL-VLAG}} [[Rob Zegers]] || 27-09-1979 || 32 || 4 || 5 || 1
+|-
+! colspan="9" style="background:#FFACB3; text-align:left" | [[Aanvaller (voetbal)|Aanval]]
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{NL-VLAG}} [[Dries Driessen]] || 28-08-1981 || 2 || 0 || 2 || 0
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{NL-VLAG}} [[Michael Evans (voetballer)|Michael Evans]] || 21-07-1976 || 32 || 6 || 4 || 0
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{NL-VLAG}} [[Maurice Graef]] || 22-08-1969 || 23 || 7 || 5 || 1
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{NL-VLAG}} [[Bernard Hofstede]] || 22-09-1980 || 21 || 4 || 5 || 0
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{NL-VLAG}} [[Bas Jacobs (voetballer)|Bas Jacobs]] || 02-10-1979 || 14 || 0 || 2 || 0
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{NL-VLAG}} [[Paul Jans]] || 05-08-1981 || 2 || 0 || 0 || 0
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{NL-VLAG}} [[Jeroen van Moorsel]] || 16-12-1979 || 4 || 0 || 0 || 0
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{NL-VLAG}} [[Chima Onyeike]] || 21-06-1975 || 24 || 6 || 2 || 2
+|- style="background:#FFD2D6"
+| || style="text-align:left" | {{NL-VLAG}} [[Oswald Snip]] || 09-08-1971 || 30 || 6 || 5 || 0
+|}
+
+{{Navigatie VVV-Venlo (mannen)}}
+{{Navigatie Eerste divisie 2000/01}}
+
+[[Categorie:Nederlandse voetbalclub 2000/01|VVV]]
+[[Categorie:VVV-Venlo naar seizoen| 2000/01]]

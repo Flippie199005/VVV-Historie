@@ -115,7 +115,8 @@ def wedstrijden():
             g1 = _goals(p.get('goals1') or p.get('doelpuntenthuis') or '', True)
             g2 = _goals(p.get('goals2') or p.get('doelpuntenuit') or '', False)
             ts = re.sub(r'[^\d]', '', _ontlink(p.get('attendance') or p.get('toeschouwers') or '').split('(')[0])
-            sr = _ontlink(p.get('referee') or p.get('scheidsrechter') or '').replace('Arbiter:', '').strip()
+            sr = re.sub(r'\{\{\s*Wissel uit-in.*', '', p.get('referee') or p.get('scheidsrechter') or '')   # vervanger weglaten
+            sr = _ontlink(sr).replace('Arbiter:', '').strip()
             sr = re.sub(r'\s*\(.*?\)', '', sr).strip()
             w = {'datum': d, 'thuis': thuis, 'tegen': t2 if thuis else t1,
                  'gf': sc[0] if thuis else sc[1], 'ga': sc[1] if thuis else sc[0],

@@ -8,6 +8,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Scheidsrechters bekerduels 2000-03 en SV TOP (opgave beheerder 21-12-2026):** de 15 open duels hebben nu `rf` (`match_fix.json`).
+  Bron: nl.wikipedia "VVV in het seizoen 2000/01", "2001/02" en "2002/03" (titel zonder "-Venlo"; wedstrijdtabellen met "Arbiter",
+  voornaam uit de link). Alle 15 namen kloppen met de opgave. De drie artikelen staan nu ook in `pipeline/wikipedia/`, zodat de bouw
+  ze per veld vergelijkt (16 bekerduels kregen die bron in `bronnenlijst`; nieuwe verschillen alleen bij toeschouwers en
+  doelpuntminuten, zie CONTROLE). FC Den Bosch 25-10-2001: `rf` Harry van Beek, in de notitie dat Kevin Blom hem na 46 minuten verving;
+  `wikipedia.py` laat de vervanger ({{Wissel uit-in}}) nu weg uit de scheidsrechter. Zonder scheidsrechter: 69 → 54 profduels.
+  Tegenstander 21-9-2000 en 21-8-2001 van TOP Oss naar **SV TOP** (amateurclub uit Oss; via `o` in `match_fix.json`, nieuwe regel in
+  `clubs_meta.txt`, geen alias van TOP Oss). Bronnen: 21-9-2000 Wikipedia + voetbalarchieven.nl ("SV TOP"), 21-8-2001 Wikipedia +
+  clubarchief ("SV TOP - VVV"). 11-8-2001 blijft TOP Oss (Wikipedia). Wedstrijd-ID's zijn de datum, dus ongewijzigd.
 - **`src.a = 'TM'` alleen bij een aantal van Transfermarkt (melding C, 21-12-2026):** in `build_data.py` (duels uit het tabblad
   Toevoegen) werd `src.a` op `TM` gezet ook als Transfermarkt geen toeschouwers had. Nu alleen als `t['att']` er is, zoals al bij de
   andere tak. Gevolg in `data.json`: alleen VVV-Venlo – SC Heerenveen 28-10-2025 verandert (`src.a` weg, Transfermarkt niet meer met
@@ -552,6 +561,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **E – logo SV TOP:** nieuwe tegenstander in het betaald voetbal (bekerduels 21-9-2000 en 21-8-2001), amateurclub uit Oss; heeft
+  nog geen logo. Niet het logo van TOP Oss gebruiken.
 - **C – kaart Oulad M'Hand bij VVV-Venlo – Jong FC Utrecht 19-12-2026 (besluit Dave 20-12-2026):** ESPN geeft 6 gele kaarten,
   Wikipedia 5 (mist Oulad M'Hand 19'). Dave: kaart laten staan, De Stentor noemt deze kaart ook. A kan dit niet vastleggen: het duel
   staat alleen in de beheerlaag (`pipeline/beheer/beheer_data.json` → `nieuwe_wedstrijden["2026-12-19|Jong FC Utrecht"]`), en
