@@ -1522,6 +1522,8 @@ def _wp_naam(e):
         _pp = _d['players'][e['i']]
         return _pp['n'] + ('|' + ' '.join(_pp['fn'].split()[1:]) if _pp.get('fn') else '')   # volledige naam ook proberen
     return e.get('p') or ''
+import scheidsrechter_wp as _srwp   # chat C: scheidsrechter uit Wikipedia waar rf leeg is (besluit Dave 21-12-2026)
+_SRBEKEND = _srwp.bekende(_d['matches']); _nsrwp = 0
 _WP = {}
 for _m in _d['matches']:
     if _m.get('tp') == 'A' or _m.get('ploeg'): continue
@@ -1529,6 +1531,7 @@ for _m in _d['matches']:
     except Exception: continue
     _c = [w for k in (0, -1, 1) for w in _WPW.get(str(_dd + _td(k)), []) if _rsssf.score(w['tegen'], _m['o']) >= 2]
     if _c:
+        _nsrwp += _srwp.vul(_m, _c[0], _SRBEKEND)
         _vl, _vs = _wiki.vergelijk(_m, _c[0], _wp_naam)
         _WP[id(_m)] = (f"Wikipedia – {_c[0]['titel']}", _c[0]['url'], _vl, _vs)
     elif _m['c'] == 'C':
@@ -1540,6 +1543,7 @@ for _m in _d['matches']:
             _x = _r[0][1]
             _WP[id(_m)] = (f"Wikipedia – kruistabel {_seiz(_m['d'])[:4]}/{_seiz(_m['d'])[-2:]}", _t[_r[0][0]]['url'], ['uitslag'],
                            [] if _ok else [f"uitslag {_x[0] if _m['h'] else _x[1]}-{_x[1] if _m['h'] else _x[0]} (site: {_m['gf'] if _m['h'] else _m['ga']}-{_m['ga'] if _m['h'] else _m['gf']})"])
+print('scheidsrechter uit Wikipedia:', _nsrwp)
 for _m in _d['matches']:
     _bl = collections.OrderedDict()
     def _voeg(naam, link=None, veld=None, **x):

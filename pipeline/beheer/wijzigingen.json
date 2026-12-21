@@ -2196,7 +2196,7 @@
    "op": "2026-12-21T13:16",
    "status": "verwerkt",
    "gezag": "bron",
-   "reactie": "Automatisch verwerkt op 21-12-2026 13:16 (beheer_data.json); staat na de bouw op de site.",
+   "reactie": "Automatisch verwerkt op 21-12-2026 13:16 (beheer_data.json); staat na de bouw op de site. Besluit Dave 21-12-2026: 6.309 toeschouwers (voetbalarchieven.nl + Wikipedia), door A ingevoerd in match_fix.json (871c358).",
    "verwerkt_op": "2026-12-21T13:16"
   }
  ]

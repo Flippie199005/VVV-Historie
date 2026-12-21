@@ -1456,6 +1456,14 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 21-12-2026 (scheidsrechter uit Wikipedia, besluit Dave 21-12-2026):** `pipeline/scheidsrechter_wp.py`, aangeroepen in
+`build_data.py` bij het vergelijken met Wikipedia: officiële profduels zonder `rf` krijgen de scheidsrechter uit de wedstrijdtabel
+(volledige naam uit de link, `wikipedia.py` → `scheidsrechter_vol`; bij een wissel de hoofdscheidsrechter; zonder link alleen bij een
+eenduidige achternaam die al in de data staat), `src.rf = "Wikipedia"`, en de bron `Wikipedia – <titel>` met veld scheidsrechter. Een
+bestaande `rf` blijft. Nu 11 duels, allemaal 1954-55 (o.a. Leo Horn, Joop Dreimüller, Ton Formanoy 2×, Marinus Krens); daarna nog 45 zonder
+(1950-59: 22, 1960-69: 8, 1970-79: 1, 1980-89: 2, 1990-99: 12; geen Wikipedia-tabel). Wachtrij-item w0023: reactie noemt het besluit
+(6.309). Test in `test_stats.py`.
+
 **Af 21-12-2026 (zonder publiek door corona, besluit Dave 21-12-2026):** `pipeline/zonder_publiek.py` (aangeroepen aan het eind van
 `beheer_laag.toepassen`): officiële profduels (c ≠ V) van 3-10-2020 t/m 16-5-2021 en 14-11-2021 t/m 21-1-2022 zonder aantal krijgen
 `a: 0` en het nieuwe veld `zonder_publiek: "coronamaatregelen"` (DATAMODEL; nieuw veld, `fmt` gelijk). Precies 44 duels; VVV – Sparta
@@ -1694,6 +1702,9 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   heeft (`t['att']` leeg); daardoor staat Transfermarkt met `toeschouwers` in de bronnenlijst, terwijl 3.692 uit `match_fix.json` (Wikipedia)
   komt. Voorstel: alleen `src.a = 'TM'` zetten als `t['att']` er is (net als r.~190), en bij een `a` uit `match_fix.json` de bron in `src.a`
   zetten. Ligt in jouw bestand, daarom niet door C gedaan.
+- **A – `match_fix.json` en `src`** (melding, geen actie nodig): een `src` in `match_fix.json` vervangt het hele `src`-object
+  (`_m[k] = v`), daarom zette A bij Heracles 7-8-2026 alle velden. Dat gaat goed (rf, ev, lu bleven). Per veld samenvoegen
+  (`_m['src'].update(v)`) zou robuuster zijn; dat is een kleine wijziging in `build_data.py` als A dat wil.
 - **Alle chats:** draai bij een volledige bouw eerst `build.py` en dan `build_data.py` (zoals UPDATE.md); commit `pipeline/wedstrijd_ids.json`
   mee als je lokaal bouwt. Voer gespeelde duels niet met de hand in (automatisch), tenzij `week.json` → `achterstand` ze na een paar dagen
   nog noemt. Daves invoer wint van alle bronnen; wijkt een bron af, meld het in `pipeline/beheer/overschreven.json`.

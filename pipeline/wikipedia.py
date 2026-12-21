@@ -2,7 +2,7 @@
 ze veld voor veld met de wedstrijden in data.json.
 
 wedstrijden() -> lijst dicts per VVV-duel: {datum, thuis(bool, VVV thuis), tegen, gf, ga, ht?, goals_vvv[(naam, minuut, soort)],
-                 goals_tegen[...], toeschouwers?, scheidsrechter?, opstelling[namen basis], titel, url}
+                 goals_tegen[...], toeschouwers?, scheidsrechter?, scheidsrechter_vol? (volledige naam uit de link), opstelling[namen basis], titel, url}
                  (uit {{Footballbox2}}, {{Footballbox}} en {{Tabel voetbalwedstrijd}})
 kruistabellen() -> {seizoen: {tegenstander: {True: (gf, ga), False: (gf, ga)}}}  (uit de tabellen 'Uitslagen')
 vergelijk(m, w, spelersnamen) -> (velden, verschillen)
@@ -116,13 +116,16 @@ def wedstrijden():
             g2 = _goals(p.get('goals2') or p.get('doelpuntenuit') or '', False)
             ts = re.sub(r'[^\d]', '', _ontlink(p.get('attendance') or p.get('toeschouwers') or '').split('(')[0])
             sr = re.sub(r'\{\{\s*Wissel uit-in.*', '', p.get('referee') or p.get('scheidsrechter') or '')   # vervanger weglaten
+            srl = re.match(r'\s*(?:Arbiter:\s*)?\[\[([^|\]]+)(?:\|([^\]]*))?\]\]', sr)   # volledige naam uit de link (hoofdscheidsrechter)
+            srv = re.sub(r'\s*\(.*?\)', '', srl.group(1)).strip() if srl else None
+            if srv and achternaam(srv) != achternaam(srl.group(2) or srv): srv = None   # link en getoonde naam moeten dezelfde persoon zijn
             sr = _ontlink(sr).replace('Arbiter:', '').strip()
             sr = re.sub(r'\s*\(.*?\)', '', sr).strip()
             w = {'datum': d, 'thuis': thuis, 'tegen': t2 if thuis else t1,
                  'gf': sc[0] if thuis else sc[1], 'ga': sc[1] if thuis else sc[0],
                  'ht': (ht if thuis else (ht[1], ht[0])) if ht else None,
                  'goals_vvv': g1 if thuis else g2, 'goals_tegen': g2 if thuis else g1,
-                 'toeschouwers': int(ts) if ts and int(ts) > 0 else None, 'scheidsrechter': sr or None,
+                 'toeschouwers': int(ts) if ts and int(ts) > 0 else None, 'scheidsrechter': sr or None, 'scheidsrechter_vol': srv,
                  'opstelling': _basis(p, 'thuis' if thuis else 'uit'), 'titel': titel, 'url': url}
             k = (d, w['tegen'], w['gf'], w['ga'])
             if k in gezien:   # zelfde duel op twee pagina's: rijkste houden

@@ -49,5 +49,25 @@ zp.markeer(_t)
 eis('zonder publiek: regel (officieel ja, oefen nee, aantal wint, buiten periode nee)',
     [m.get('zonder_publiek') for m in _t['matches']] == ['coronamaatregelen', None, None, None])
 
+# scheidsrechter uit Wikipedia waar rf leeg is (besluit Dave 21-12-2026; pipeline/scheidsrechter_wp.py)
+import scheidsrechter_wp as srwp, wikipedia as wiki
+_ww = {(x['datum'], x['scheidsrechter']): x for x in wiki.wedstrijden()}
+eis('wikipedia: hoofdscheidsrechter uit de link bij een wissel (Van Beek, 46\' Blom)',
+    (_ww.get(('2001-10-25', 'Van Beek')) or {}).get('scheidsrechter_vol') == 'Harry van Beek')
+_bk = {'janssen': {'Wim Janssen'}, 'cox': {'Jan Cox', 'Piet Cox'}}
+_t = [({'c': 'C', 'rf': 'Jef Dorpmans'}, {'scheidsrechter': 'Horn', 'scheidsrechter_vol': 'Leo Horn'}),
+      ({'c': 'C'}, {'scheidsrechter': 'Horn', 'scheidsrechter_vol': 'Leo Horn'}),
+      ({'c': 'V'}, {'scheidsrechter': 'Horn', 'scheidsrechter_vol': 'Leo Horn'}),
+      ({'c': 'C', 'tp': 'A'}, {'scheidsrechter': 'Horn', 'scheidsrechter_vol': 'Leo Horn'}),
+      ({'c': 'B'}, {'scheidsrechter': 'W. Janssen', 'scheidsrechter_vol': None}),
+      ({'c': 'B'}, {'scheidsrechter': 'Cox', 'scheidsrechter_vol': None})]
+for _m, _w in _t: srwp.vul(_m, _w, _bk)
+eis('scheidsrechter_wp: bestaande rf blijft, oefen/amateur nee, link, eenduidige achternaam, dubbelzinnig nee',
+    [m.get('rf') for m, _ in _t] == ['Jef Dorpmans', 'Leo Horn', None, None, 'Wim Janssen', None]
+    and _t[1][0]['src']['rf'] == 'Wikipedia', [m.get('rf') for m, _ in _t])
+_wpm = [m for m in dd['matches'] if (m.get('src') or {}).get('rf') == 'Wikipedia']
+eis('scheidsrechter_wp: elk ingevuld duel heeft een Wikipedia-bron met veld scheidsrechter',
+    all(any(b['naam'].startswith('Wikipedia') and 'scheidsrechter' in b['velden'] for b in m.get('bronnenlijst', [])) for m in _wpm) and _wpm, len(_wpm))
+
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)
