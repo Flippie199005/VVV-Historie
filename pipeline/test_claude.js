@@ -257,6 +257,13 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   // zonder publiek (coronamaatregelen): tekst in plaats van 0, op de wedstrijdpagina en in de seizoenslijst
   {const zm=DD.matches.find(x=>x.zonder_publiek);if(zm){await go(nw,'#/wedstrijd/'+(zm.wid||zm.d));ok(/Toeschouwers\s*zonder publiek \(coronamaatregelen\)/.test(txt(nw,'dl.info')),'zonder publiek op wedstrijdpagina '+zm.d);
    await go(nw,'#/seizoen/'+(zm.s||((y,mo)=>mo>=7?y+'-'+(y+1):(y-1)+'-'+y)(+zm.d.slice(0,4),+zm.d.slice(5,7))));const zp=nw.document.querySelector('#main table.mt span.zp');ok(zp&&zp.textContent==='zonder publiek'&&/coronamaatregelen/.test(zp.title),'zonder publiek in seizoenslijst '+zm.d)}}
+  // trainers en staf: sorteren met de kolomkoppen (duels aflopend, dan oplopend; naam A-Z)
+  {await go(nw,'#/personen/staf');const doc=nw.document;const col=(i)=>[...doc.querySelectorAll('#tf-res tbody tr')].map(tr=>tr.children[i].textContent.trim());
+   const num=a=>a.filter(x=>x!=='').map(x=>+x.replace(/\D/g,''));const desc=a=>a.every((x,i)=>!i||a[i-1]>=x),asc=a=>a.every((x,i)=>!i||a[i-1]<=x);
+   ok(doc.querySelector('#tf-res th[aria-sort="descending"] [data-tsort="van"]'),'trainers: standaard op periode, nieuwste eerst');
+   doc.querySelector('[data-tsort="apps"]').click();await sleep(5);const d1=num(col(3));ok(d1.length>10&&desc(d1)&&doc.querySelector('#tf-res th[aria-sort="descending"] [data-tsort="apps"]'),'trainers: sorteren op duels aflopend');
+   doc.querySelector('[data-tsort="apps"]').click();await sleep(5);const d2=col(3);const i0=d2.findIndex(x=>x!=='');ok(asc(num(d2))&&i0>=0,'trainers: sorteren op duels oplopend');
+   doc.querySelector('[data-tsort="n"]').click();await sleep(5);const nm=col(0).map(x=>x.replace(/\s*amateur$/,''));{const bad=nm.findIndex((x,i)=>i&&nm[i-1].localeCompare(x)>0);ok(bad<0,'trainers: sorteren op naam A-Z'+(bad>0?': '+nm[bad-1]+' / '+nm[bad]:''))}}
   // oefenduelen in grijs
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));

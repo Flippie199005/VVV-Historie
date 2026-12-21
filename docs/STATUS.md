@@ -1715,6 +1715,10 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Trainers en staf sorteerbaar (21-12-2026, melding Dave): de trainerstabel op `#/personen/staf` sorteert met de kolomkoppen
+  (zelfde knoppen als bij spelers, `aria-sort`, pijltje, toetsenbord): Trainer (A-Z), Geboren, Periode (standaard, nieuwste eerst),
+  Duels, W-G-V (op zeges) en Winst %. Onbekend staat altijd achteraan; Doelsaldo blijft onsorteerbaar (zou een eigen verschil zijn).
+  Ondersteunende staf heeft nog geen data. Controle in `pipeline/test_claude.js`. BUILD 2026-12-21-2.
 - Zonder publiek (21-12-2026, besluit Dave; punt van C): bij `matches[].zonder_publiek` toont de wedstrijdpagina bij Toeschouwers
   "zonder publiek (coronamaatregelen)", de wedstrijdlijsten "zonder publiek" met de reden als tooltip, en de zijkant van een
   verhaal dezelfde tekst, in plaats van 0. Niets zelf berekend. Controle in `pipeline/test_claude.js`. BUILD 2026-12-21-1.
