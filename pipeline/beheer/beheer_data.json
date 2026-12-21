@@ -869,6 +869,25 @@
      }
     ]
    }
+  },
+  "2026-08-07|Heracles Almelo": {
+   "velden": {},
+   "bronnen": [
+    {
+     "naam": "voetbalarchieven.nl",
+     "url": "https://www.voetbalarchieven.nl/competitie/eerste-divisie-2026-2027/",
+     "velden": [
+      "doelpunten",
+      "scheidsrechter",
+      "uitslag"
+     ]
+    }
+   ],
+   "wijzigingen": [
+    "w0023"
+   ],
+   "op": "2026-12-21T13:16",
+   "gezag": {}
   }
  },
  "nieuwe_wedstrijden": {
