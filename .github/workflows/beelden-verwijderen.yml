@@ -1,0 +1,44 @@
+name: Beelden van R2 verwijderen
+
+# Verwijdert losse beelden van Cloudflare R2 (origineel, webversie en thumbnail), alleen voor een expliciete
+# lijst beeld-ID's die in pipeline/beelden/catalogus.json op `status: afgewezen` en `r2_verwijderen: true` staan.
+# Geen prefix of wildcard. Standaard droog (alleen tonen); echt verwijderen met droog = 0.
+# Schrijft niets in de repository: het record blijft als afgewezen in de catalogus staan. Script: pipeline/r2_verwijderen.py.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "beeld-ID's, komma-gescheiden (bijv. b0437,b0438)"
+        required: true
+      droog:
+        description: "1 = alleen tonen wat er weg zou gaan; 0 = echt verwijderen"
+        default: "1"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: beelden-inbox
+  cancel-in-progress: false
+
+jobs:
+  verwijderen:
+    runs-on: ubuntu-latest
+    env:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET_ORIGINELEN: ${{ vars.R2_BUCKET_ORIGINELEN || 'vvv-historie-orginelen' }}
+      R2_BUCKET_WEB: ${{ vars.R2_BUCKET_WEB || 'vvv-historie-beelden' }}
+      IDS: ${{ inputs.ids }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Verwijderen
+        run: |
+          pip install -q boto3 pillow
+          args=""
+          [ "${{ inputs.droog }}" = "0" ] && args="--echt"
+          python3 pipeline/r2_verwijderen.py --ids "$IDS" $args

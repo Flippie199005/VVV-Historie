@@ -175,3 +175,13 @@ bestand komt in `vervangen`. Stond het record al op R2, dan krijgen de nieuwe be
 (`web/<id>-v2.jpg`), omdat de oude in caches als onveranderlijk staan. Een onbekende ID blijft in de inbox staan en
 wordt gemeld. Een oud bestand in `site/foto/` dat nergens meer gebruikt wordt, mag daarna uit de repository.
 Eerste gebruik: `vervang-selectiefotos-2026-12-15.zip` (VI-posters 1983-84, 1984-85 en 1985-86, `b0071`, `b0057`, `b0058`).
+
+## Een beeld van R2 verwijderen (21-12-2026)
+Voor een beeld dat helemaal niet in de beeldbank hoort (bijv. geen VVV) en ook van R2 af moet:
+1. In `pipeline/beelden/catalogus.json`: `status: afgewezen`, een `reden`, `r2_verwijderen: true` en de koppelingen weg.
+   Het record blijft staan, zodat inbox (`sha256`) en NA-import (`na_id`) het niet opnieuw binnenhalen.
+2. Op main de workflow **Beelden van R2 verwijderen** (`beelden-verwijderen.yml`, script `pipeline/r2_verwijderen.py`)
+   starten met de beeld-ID's (komma-gescheiden). Eerst met `droog = 1`: toont per beeld welke sleutels weg zouden gaan
+   (origineel in de bucket met originelen, webversie en thumbnail in de webbucket). Daarna met `droog = 0`.
+   Alleen expliciete ID's, geen prefix of wildcard; een ID zonder `status: afgewezen` + `r2_verwijderen` wordt geweigerd.
+

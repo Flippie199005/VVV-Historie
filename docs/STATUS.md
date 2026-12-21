@@ -1883,6 +1883,10 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Hulpmiddel: losse beelden van R2 verwijderen** (21-12-2026, nodig voor de foto's die geen VVV zijn): workflow
+  `beelden-verwijderen.yml` + `pipeline/r2_verwijderen.py`. Expliciete lijst beeld-ID's, standaard droog, alleen voor records met
+  `status: afgewezen` en `r2_verwijderen: true`, alleen de sleutels uit het record (geen prefix of wildcard). Werkwijze in
+  `BEELDBANK-R2.md`, veld in `BEELDEN.md`. Nog niet gebruikt.
 - **Logo SVV aangeleverd door Dave** (21-12-2026): `site/logos/svv.png` als standaardlogo (witte achtergrond buiten het schild transparant).
   Duels tegen SVV in de data: 1952 t/m 1990 (laatste in 1989-90). "Dordrecht '90"/"Dordrecht'90" is in `club_aliassen.json` een alias van
   FC Dordrecht en houdt dus het logo van FC Dordrecht; "SVVH" is een andere club.
@@ -2151,6 +2155,13 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
+- **Dave – twee foto's "geen VVV" (21-12-2026), nog niet gevonden in de catalogus:** De Kuip in de zon, volle tribunes,
+  Feyenoord tegen een ploeg in wit met donkere band (borden "Algemeen Dagblad Sport", "Van Leeuwen Buizen Zwijndrecht",
+  "Paraat Brandblusapparaten", "König Autotransporten"). Via Wikimedia Commons vergeleken en het zijn **niet**: de reeks van
+  6-5-1962 (b0487–b0491, b0923–b0927; die is in Venlo), 10-12-1961 (b0478–b0486), 8-1-1961 (b0455) en 19-12-1976 (b0526–b0528,
+  b1032–b1034). Over: b0432 (Feyenoord – VVV 2-0, 20-4-1958, NA 909-4934) en b0437/b0438 (16-11-1958, NA 909-9772/9771): niet te
+  bekijken (beeld.goodoldvenlo.nl niet bereikbaar vanuit deze sessie, niet op Commons). Niets verwijderd. Bijvangst: b0924–b0927 zijn
+  dezelfde NA-foto's als b0487–b0490 (913-8747 t/m 8750) en b0923 dezelfde als b0491 (913-8806): dubbel, nog niet afgewezen.
 - **Dave – logo FC Wageningen (21-12-2026):** het logo zegt "WVV". Volgens nl.wikipedia is FC Wageningen pas in 1978 opgericht, toen de
   proftak van WVV Wageningen een aparte stichting werd; daarvoor speelde VVV dus tegen WVV. Gold dit WVV-logo ook voor FC Wageningen
   (1978-1992), of alleen tot 1977-78? Nu standaardlogo voor alle seizoenen (1966-67 t/m 1990-91). Heeft Dave ook een logo van FC Wageningen
