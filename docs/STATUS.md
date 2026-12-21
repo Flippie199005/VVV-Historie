@@ -1670,9 +1670,6 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   volstaat) en in `beheer/LEESMIJ.md` opnemen; het beheerscherm hoeft zelf geen stand in te voeren.
 - **A – stand lopend seizoen:** `standings_vb.txt` per speelronde bijwerken is niet meer nodig (de automatische stand wint zolang hij verder is);
   een blok dat verder is, wint wel. Aan het eind van het seizoen de eindstand zoals gewoonlijk in `standings_vb.txt`.
-- **D – zonder publiek (21-12-2026):** lees bij een wedstrijd `data.json` → `matches[].zonder_publiek` (nu altijd `"coronamaatregelen"`,
-  44 duels in 2020-22). Staat het veld er, toon dan bij toeschouwers "zonder publiek (coronamaatregelen)" in plaats van `0` of leeg
-  (`a` is dan `0`). Zonder het veld geldt `a` zoals altijd (ontbreekt = onbekend).
 - **A – bron toeschouwers SC Heerenveen 28-10-2025:** `build_data.py` r.~285 zet `rec['src']['a'] = 'TM'` ook als Transfermarkt geen aantal
   heeft (`t['att']` leeg); daardoor staat Transfermarkt met `toeschouwers` in de bronnenlijst, terwijl 3.692 uit `match_fix.json` (Wikipedia)
   komt. Voorstel: alleen `src.a = 'TM'` zetten als `t['att']` er is (net als r.~190), en bij een `a` uit `match_fix.json` de bron in `src.a`
@@ -1687,6 +1684,9 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Zonder publiek (21-12-2026, besluit Dave; punt van C): bij `matches[].zonder_publiek` toont de wedstrijdpagina bij Toeschouwers
+  "zonder publiek (coronamaatregelen)", de wedstrijdlijsten "zonder publiek" met de reden als tooltip, en de zijkant van een
+  verhaal dezelfde tekst, in plaats van 0. Niets zelf berekend. Controle in `pipeline/test_claude.js`. BUILD 2026-12-21-1.
 - Beeldadres op één plek (20-12-2026, wens Dave): bronnen in `verhalen.json` verwijzen naar een eigen beeld met
   `Vermelding | beeld:<id>`; `app.js` haalt het adres uit `beelden.json` (dus uit `pipeline/beelden/opslag.json` → `web_basis_url`).
   De drie oude R2-adressen (b0974, b0972, b0977, verhaal Wageningen 1976) zijn zo vervangen; uitleg in `site/verhalen/LEESMIJ.md`. BUILD 2026-12-20-2.
