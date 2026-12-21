@@ -1456,6 +1456,9 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 21-12-2026 (doelsaldo in stats.json, wens Dave "overal sorteren"):** `build_stats.met_doelsaldo` zet `doelsaldo` (voor − tegen)
+in elk blok met `voor` en `tegen` (DATAMODEL; nieuw veld, `fmt` gelijk). Alleen `stats.json` veranderde. Test in `test_stats.py`.
+
 **Af 21-12-2026 (scheidsrechter uit Wikipedia, besluit Dave 21-12-2026):** `pipeline/scheidsrechter_wp.py`, aangeroepen in
 `build_data.py` bij het vergelijken met Wikipedia: officiële profduels zonder `rf` krijgen de scheidsrechter uit de wedstrijdtabel
 (volledige naam uit de link, `wikipedia.py` → `scheidsrechter_vol`; bij een wissel de hoofdscheidsrechter; zonder link alleen bij een
@@ -1702,6 +1705,12 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   heeft (`t['att']` leeg); daardoor staat Transfermarkt met `toeschouwers` in de bronnenlijst, terwijl 3.692 uit `match_fix.json` (Wikipedia)
   komt. Voorstel: alleen `src.a = 'TM'` zetten als `t['att']` er is (net als r.~190), en bij een `a` uit `match_fix.json` de bron in `src.a`
   zetten. Ligt in jouw bestand, daarom niet door C gedaan.
+- **D – sorteren op doelsaldo (21-12-2026):** `stats.json` heeft nu `doelsaldo` (getal) naast elk `voor`/`tegen`. Paden:
+  `trainers[]` en `trainers_amateur[]` (ook `.per_seizoen[s]`, `.per_type[c]`, `.periodes[]`), `scheidsrechters[]`,
+  `tegenstanders[club].betaald` / `.amateur` (ook `.thuis` en `.uit`), `stadions[naam].betaald` / `.amateur`,
+  `seizoenen[s].betaald` / `.amateur` (ook `.competitie`), `seizoenen[s].delen[]`, `niveaus[].officieel` / `.competitie`,
+  `totalen.betaald` / `.amateur`, `doelpunten.per_kwartier[kwartier]`. Sorteer en toon daarop in plaats van `voor - tegen`
+  (ook de `dsl()`-weergave kan het veld lezen).
 - **A – `match_fix.json` en `src`** (melding, geen actie nodig): een `src` in `match_fix.json` vervangt het hele `src`-object
   (`_m[k] = v`), daarom zette A bij Heracles 7-8-2026 alle velden. Dat gaat goed (rf, ev, lu bleven). Per veld samenvoegen
   (`_m['src'].update(v)`) zou robuuster zijn; dat is een kleine wijziging in `build_data.py` als A dat wil.

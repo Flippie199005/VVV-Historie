@@ -140,6 +140,17 @@ def bond_amateur(comp):
 EERSTE_KNVB_SEIZOEN = '1929-1930'
 
 
+def met_doelsaldo(x):
+    """Zet `doelsaldo` (voor − tegen) in elk blok van stats.json dat `voor` en `tegen` heeft (zelfde telregels als die velden)."""
+    if isinstance(x, dict):
+        if isinstance(x.get('voor'), int) and isinstance(x.get('tegen'), int) and not isinstance(x.get('voor'), bool):
+            x['doelsaldo'] = x['voor'] - x['tegen']
+        for v in x.values(): met_doelsaldo(v)
+    elif isinstance(x, list):
+        for v in x: met_doelsaldo(v)
+    return x
+
+
 def bond_seizoen(sz, comp):
     """Bond voor het seizoensoverzicht van een amateurseizoen: 'LVB', 'NBVB', 'NVB' (tot en met 1928-29) of 'KNVB' (vanaf 1929-30)."""
     b = bond_amateur(comp)
@@ -1042,6 +1053,7 @@ def main():
            'spelers': dict(sorted(spelers.items())), 'trainers': trainers, 'trainers_amateur': trainers_amateur,
            'scheidsrechters': scheidsrechters, 'tijdlijn': tl, 'records': records, 'amateur_en_betaald': beide,
            'doelpunten': doelpunten, 'tegenstanders': tegenstanders, 'erelijst': erelijst, 'voorzitters': voorzitters}
+    met_doelsaldo(out)   # wens Dave 21-12-2026: overal sorteren, ook op doelsaldo (de site rekent het niet zelf uit)
     json.dump(out, open(os.path.join(SITE, 'stats.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f"stats: {len(spelers)} spelers, {len(trainers)} trainers, {len(scheidsrechters)} scheidsrechters, "
           f"{len(tl)} tijdlijnmomenten; officieel {len(off)}, zonder opstelling {len(zonder_lu)}")

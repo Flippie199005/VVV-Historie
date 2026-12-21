@@ -281,6 +281,12 @@ geteld; alleen bij spelers is er daarnaast een gecombineerd totaal. Trainers, sc
 records en jubilea gaan alleen over betaald voetbal. Een object met `zeker: false` betekent dat er rond die
 datum een officieel duel zonder opstelling is; toon dan bijv. "volgens bekende opstellingen".
 
+**`doelsaldo`** (nieuw 21-12-2026, wens Dave: overal sorteren): elk blok in `stats.json` met `voor` en `tegen` heeft ook
+`doelsaldo` = `voor` − `tegen` (getal, zelfde telregels), o.a. `trainers[]` (ook `per_seizoen`, `per_type`, `periodes[]`),
+`trainers_amateur[]`, `scheidsrechters[]`, `tegenstanders[club].betaald|amateur` (ook `.thuis`/`.uit`), `stadions[naam].betaald|amateur`,
+`seizoenen[s].betaald|amateur` (ook `.competitie`), `seizoenen[s].delen[]`, `niveaus[].officieel|competitie`, `totalen.betaald|amateur`
+en `doelpunten.per_kwartier`. De site rekent het niet zelf uit (`build_stats.met_doelsaldo`).
+
 | Veld | Inhoud |
 |---|---|
 | `dekking` | aantallen officiële duels (ook per tijdperk) en hoeveel daarvan geen opstelling, trainer of scheidsrechter hebben; `zonder_stadion` = `{officieel_betaald, officieel_amateur, afgeleid_officieel}`; `logo` = `{tegenstanders_betaald, zonder_logo, zonder_logo_meeste_duels[{club, duels}], vvv_periodes}` |

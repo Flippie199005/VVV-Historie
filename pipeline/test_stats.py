@@ -69,5 +69,19 @@ _wpm = [m for m in dd['matches'] if (m.get('src') or {}).get('rf') == 'Wikipedia
 eis('scheidsrechter_wp: elk ingevuld duel heeft een Wikipedia-bron met veld scheidsrechter',
     all(any(b['naam'].startswith('Wikipedia') and 'scheidsrechter' in b['velden'] for b in m.get('bronnenlijst', [])) for m in _wpm) and _wpm, len(_wpm))
 
+# doelsaldo overal naast voor/tegen (wens Dave 21-12-2026)
+_mis = []
+def _ds(x, p=''):
+    if isinstance(x, dict):
+        if isinstance(x.get('voor'), int) and isinstance(x.get('tegen'), int) and x.get('doelsaldo') != x['voor'] - x['tegen']: _mis.append(p)
+        for k, v in x.items(): _ds(v, p + '.' + str(k))
+    elif isinstance(x, list):
+        for i, v in enumerate(x): _ds(v, f'{p}[{i}]')
+_ds(st)
+eis('doelsaldo: elk blok met voor en tegen heeft doelsaldo = voor - tegen', not _mis, _mis[:5])
+eis('doelsaldo: trainers en tegenstanders hebben het veld',
+    all('doelsaldo' in t for t in st['trainers']) and all('doelsaldo' in v['betaald'] for v in st['tegenstanders'].values() if v.get('betaald')))
+eis('doelsaldo: met_doelsaldo rekent', b.met_doelsaldo({'a': [{'voor': 3, 'tegen': 5}]}) == {'a': [{'voor': 3, 'tegen': 5, 'doelsaldo': -2}]})
+
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)
