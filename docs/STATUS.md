@@ -8,6 +8,20 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Scheidsrechters profduels vanaf 2000 (opdracht Dave 21-12-2026; één bron volstaat):** van de 25 officiële duels zonder `rf` er 10
+  aangevuld in `match_fix.json` uit de wedstrijdtabellen ("Arbiter") van nl.wikipedia, VVV-Venlo in het seizoen …: Excelsior 23-9-2003
+  Dick van Egmond, Rijnsburgse Boys 7-8-2004 Richard Liesveld, Jong Feyenoord 21-9-2004 Hessel Steegstra, OJC Rosmalen 9-8-2005 Peter van
+  Dongen, Excelsior Maassluis 20-9-2005 Don Heins (nieuw als scheidsrechter), De Graafschap 19-9-2006 Dick van Egmond, Excelsior 26-9-2007
+  Kevin Blom, Achilles '29 13-12-2014 Allard Lindhout, Feyenoord 4-11-2018 (gestaakt, `X`) Bas Nijhuis, FC Eindhoven 22-3-2025 Clay Ruperti.
+  Volledige namen uit de link van Wikipedia. Bron: de Wikipedia-seizoensbron stond al in `bronnenlijst` (met `scheidsrechter`), behalve
+  bij Feyenoord 2018 (geen lokale kopie 2018/19): daar via `wedstrijd_bronnen.json`.
+  **Niet gevonden (15):** de bekerduels 2000-01 t/m 2002-03 (EHC, MVV, Panningen, TOP Oss ×4, SC Heerenveen, Bennekom, FC Den Bosch,
+  Gemert, Fortuna Sittard, Schijndel, FC Eindhoven, AGOVV). De Wikipedia-pagina's KNVB Beker 2000/01–2002/03 geven geen scheidsrechters
+  (alleen bij de finale), er zijn geen seizoensartikelen VVV-Venlo 2000/01–2002/03, de bekerrijen in `voetbalarchieven_prof.json` hebben
+  geen scheidsrechter, en voetbalarchieven.nl, Transfermarkt en voetbal.com waren vanuit deze sessie geblokkeerd. Delpher dekt die jaren
+  niet. Mogelijke bron: knipsels van Dave of de clubverslagen.
+  Opgemerkt: `build_data.py` vult `rf` niet uit Wikipedia, ook als de wedstrijdtabel een arbiter geeft (alleen vergelijken). Een
+  algemene aanvulling (met de volledige naam uit de link) zou ook oudere duels kunnen vullen; niet gedaan, eerst overleggen.
 - **Besluit Dave 20-12-2026 over `een_bron_velden`:** het veld blijft in `data.json` (niet naar de beheerlaag), en de site hoeft het
   niet te tonen. Het punt voor C, D en ontwerp (16-12-2026) onder *Klaar voor andere chat* is daarmee afgehandeld.
 - **Geboorte Hai Berden (aangeleverd 20-12-2026; één bron):** geboren 21-1-1950 in Hout-Blerick (gemeente Venlo), bron
