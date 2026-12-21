@@ -282,7 +282,8 @@ for r in wb['Toevoegen'].iter_rows(min_row=2, values_only=True):
            'a': None, 'tr': '', 'src': {'m': 'toegevoegd'}, 'note': ('Intertoto 1978, groep 10 (op de historiesite bij de oefenduels als internationale zomercompetitie)' if r[0] == '1977-1978' and r[2] == 'Europees voetbal' else (r[6] or '')), 'lu': [], 'ev': None}
     t = (TM_BY_DATE.get(d) or [None])[0]
     if t:
-        rec['a'] = t['att']; rec['src']['a'] = 'TM'
+        rec['a'] = t['att']
+        if t['att']: rec['src']['a'] = 'TM'   # alleen als Transfermarkt een aantal geeft
         rec['tr'] = t['trainer'] or ''
         if t['goals'] and t['score'] and len(t['goals']) == sum(t['score']):
             rec['ev'] = tm_events(t, vh); rec['src']['ev'] = 'TM'

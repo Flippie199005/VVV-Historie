@@ -8,6 +8,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **`src.a = 'TM'` alleen bij een aantal van Transfermarkt (melding C, 21-12-2026):** in `build_data.py` (duels uit het tabblad
+  Toevoegen) werd `src.a` op `TM` gezet ook als Transfermarkt geen toeschouwers had. Nu alleen als `t['att']` er is, zoals al bij de
+  andere tak. Gevolg in `data.json`: alleen VVV-Venlo – SC Heerenveen 28-10-2025 verandert (`src.a` weg, Transfermarkt niet meer met
+  "toeschouwers" in `bronnenlijst`; de 3.692 komt uit Wikipedia via `match_fix.json`). Geen aantallen veranderd. Bij een `a` uit
+  `match_fix.json` blijft `src.a` leeg (geen nieuwe waarde in het datamodel); de bron staat in `bronnenlijst`.
 - **Toeschouwers VVV-Venlo – SC Heerenveen 28-10-2025 (beker, 0-3; opdracht Dave 21-12-2026):** 3.692 in `match_fix.json`, uit de
   wedstrijdtabel van nl.wikipedia "VVV-Venlo in het seizoen 2025/26" (lokale kopie en de actuele pagina; één bron volstaat). De
   coronaduels zonder publiek zijn niet aangeraakt (wacht op Dave).
