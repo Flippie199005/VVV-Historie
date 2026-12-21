@@ -8,6 +8,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Toeschouwers VVV-Venlo – SC Heerenveen 28-10-2025 (beker, 0-3; opdracht Dave 21-12-2026):** 3.692 in `match_fix.json`, uit de
+  wedstrijdtabel van nl.wikipedia "VVV-Venlo in het seizoen 2025/26" (lokale kopie en de actuele pagina; één bron volstaat). De
+  coronaduels zonder publiek zijn niet aangeraakt (wacht op Dave).
 - **Scheidsrechters profduels vanaf 2000 (opdracht Dave 21-12-2026; één bron volstaat):** van de 25 officiële duels zonder `rf` er 10
   aangevuld in `match_fix.json` uit de wedstrijdtabellen ("Arbiter") van nl.wikipedia, VVV-Venlo in het seizoen …: Excelsior 23-9-2003
   Dick van Egmond, Rijnsburgse Boys 7-8-2004 Richard Liesveld, Jong Feyenoord 21-9-2004 Hessel Steegstra, OJC Rosmalen 9-8-2005 Peter van
