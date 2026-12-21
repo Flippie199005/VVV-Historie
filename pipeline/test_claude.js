@@ -260,10 +260,36 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   // trainers en staf: sorteren met de kolomkoppen (duels aflopend, dan oplopend; naam A-Z)
   {await go(nw,'#/personen/staf');const doc=nw.document;const col=(i)=>[...doc.querySelectorAll('#tf-res tbody tr')].map(tr=>tr.children[i].textContent.trim());
    const num=a=>a.filter(x=>x!=='').map(x=>+x.replace(/\D/g,''));const desc=a=>a.every((x,i)=>!i||a[i-1]>=x),asc=a=>a.every((x,i)=>!i||a[i-1]<=x);
-   ok(doc.querySelector('#tf-res th[aria-sort="descending"] [data-tsort="van"]'),'trainers: standaard op periode, nieuwste eerst');
-   doc.querySelector('[data-tsort="apps"]').click();await sleep(5);const d1=num(col(3));ok(d1.length>10&&desc(d1)&&doc.querySelector('#tf-res th[aria-sort="descending"] [data-tsort="apps"]'),'trainers: sorteren op duels aflopend');
-   doc.querySelector('[data-tsort="apps"]').click();await sleep(5);const d2=col(3);const i0=d2.findIndex(x=>x!=='');ok(asc(num(d2))&&i0>=0,'trainers: sorteren op duels oplopend');
-   doc.querySelector('[data-tsort="n"]').click();await sleep(5);const nm=col(0).map(x=>x.replace(/\s*amateur$/,''));{const bad=nm.findIndex((x,i)=>i&&nm[i-1].localeCompare(x)>0);ok(bad<0,'trainers: sorteren op naam A-Z'+(bad>0?': '+nm[bad-1]+' / '+nm[bad]:''))}}
+   ok(doc.querySelector('#tf-res th[aria-sort="descending"] [data-gsort="tf"][data-sk="van"]'),'trainers: standaard op periode, nieuwste eerst');
+   doc.querySelector('[data-gsort="tf"][data-sk="apps"]').click();await sleep(5);const d1=num(col(3));ok(d1.length>10&&desc(d1)&&doc.querySelector('#tf-res th[aria-sort="descending"] [data-gsort="tf"][data-sk="apps"]'),'trainers: sorteren op duels aflopend');
+   doc.querySelector('[data-gsort="tf"][data-sk="apps"]').click();await sleep(5);const d2=col(3);const i0=d2.findIndex(x=>x!=='');ok(asc(num(d2))&&i0>=0,'trainers: sorteren op duels oplopend');
+   doc.querySelector('[data-gsort="tf"][data-sk="n"]').click();await sleep(5);const nm=col(0).map(x=>x.replace(/\s*amateur$/,''));{const bad=nm.findIndex((x,i)=>i&&nm[i-1].localeCompare(x)>0);ok(bad<0,'trainers: sorteren op naam A-Z'+(bad>0?': '+nm[bad-1]+' / '+nm[bad]:''))}}
+  // gedeelde sorteerbare tabellen (besluit Dave 21-12-2026: overal dezelfde sortering): per tabelsoort één kolom twee keer klikken;
+  // bekende waarden in volgorde, onbekend (leeg, 'zonder publiek') altijd onderaan
+  {const MONS=['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec'];
+   const val=(td,tr,soort)=>{const t=norm(td.textContent);if(soort==='datum'){const h=(tr.getAttribute('data-href')||'').match(/(\d{4}-\d\d-\d\d)/);return h?h[1]:null}
+     if(soort==='num'){if(!t||/zonder publiek|onbekend|^–$/.test(t))return null;const m=t.replace(/\./g,'').match(/-?\d+/);return m?+m[0]:null}
+     if(soort==='periode'){const m=t.match(/\d{4}/);return m?+m[0]:null}return t||null};
+   const cmp=(a,b)=>typeof a==='number'?a-b:a.localeCompare(b,'nl');
+   const sortCheck=async(route,sel,soort,naam)=>{await go(nw,route);let doc=nw.document;for(const q of doc.querySelectorAll('#main input[type=search][data-f]'))if(q.value){q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5)}let btn=doc.querySelector(sel);if(!btn){ok(false,'sorteren '+naam+': knop '+sel+' ontbreekt op '+route);return}
+     const id=btn.dataset.gsort,k=btn.dataset.sk;const lees=()=>{const b=doc.querySelector(`[data-gsort="${id}"][data-sk="${k}"]`);const th=b.closest('th');const i=[...th.parentNode.children].indexOf(th);
+       return [...doc.querySelectorAll('#st-'+id+' tbody tr')].map(tr=>val(tr.children[i],tr,soort))};
+     for(const ronde of [1,2]){doc.querySelector(`[data-gsort="${id}"][data-sk="${k}"]`).click();await sleep(5);const v=lees();const kn=v.filter(x=>x!=null);const eerste=v.findIndex(x=>x==null);
+       const b=doc.querySelector(`[data-gsort="${id}"][data-sk="${k}"]`);const dir=b.closest('th').getAttribute('aria-sort');const sgn=dir==='descending'?-1:1;
+       const fout=kn.findIndex((x,j)=>j&&cmp(kn[j-1],x)*sgn>0);
+       ok(kn.length>1&&fout<0&&(eerste<0||v.slice(eerste).every(x=>x==null))&&dir!=='none'&&doc.activeElement===b,`sorteren ${naam} (${dir}): `+(fout>0?kn[fout-1]+' / '+kn[fout]:kn.length+' waarden'))}};
+   await sortCheck('#/wedstrijden','#main [data-gsort][data-sk="a"]','num','wedstrijdlijst op publiek');
+   await sortCheck('#/wedstrijden','#main [data-gsort][data-sk="d"]','datum','wedstrijdlijst op datum');
+   await sortCheck('#/personen/bestuur','[data-gsort="bf"][data-sk="n"]','txt','bestuur op naam');
+   await sortCheck('#/personen/bestuur','[data-gsort="bf"][data-sk="p"]','periode','bestuur op periode');
+   await sortCheck('#/personen/amateur-prof','[data-gsort="ap"][data-sk="ag"]','num','amateur-prof op amateurgoals');
+   await sortCheck('#/tegenstanders','[data-gsort][data-sk="n"]','num','tegenstanders op duels');
+   await sortCheck('#/speler/frans-swinkels','[data-gsort="pvt"][data-sk="n"]','num','speler per tegenstander op duels');
+   await sortCheck('#/speler/'+(ST.seizoenen['1976-1977'].topscorers[0].id),'[data-gsort="pgm"][data-sk="g"]','num','speler wedstrijden op goals');
+   await sortCheck('#/vvv/stadions','[data-gsort="sta"][data-sk="b"]','num','stadions op duels');
+   await sortCheck('#/vvv/stadions','[data-gsort="sta"][data-sk="pl"]','txt','stadions op plaats');
+   // zonder publiek staat onderaan bij sorteren op publiek
+   {await go(nw,'#/seizoen/2020-2021');const b=nw.document.querySelector('#main [data-gsort][data-sk="a"]');if(b){b.click();await sleep(5);const tr=[...nw.document.querySelectorAll('#main table.mt tbody tr')];const zi=tr.findIndex(x=>x.querySelector('span.zp'));ok(zi>0&&tr.slice(zi).every(x=>!/\d/.test(x.lastElementChild.textContent)),'zonder publiek onderaan bij sorteren op publiek')}else ok(false,'seizoen 2020-2021: sorteerknop publiek')}}
   // oefenduelen in grijs
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));

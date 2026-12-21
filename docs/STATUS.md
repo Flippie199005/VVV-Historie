@@ -1715,6 +1715,14 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Overal dezelfde sortering (21-12-2026, wens Dave): één gedeelde sorteerbare tabel in `app.js` (`sTable`/`sKlik`: knop in de kolomkop,
+  pijltje, `aria-sort`, Enter, focus blijft; onbekend en "zonder publiek" altijd onderaan; standaardvolgorde ongewijzigd tot de bezoeker
+  klikt). Nu op: wedstrijdlijsten (datum, wedstrijd/tegenstander, uitslag, soort, trainer, publiek), trainers (overgezet op de gedeelde
+  functie), bestuur/clubmensen (naam, functie, periode, geboren), van amateur naar prof (duels en goals per tijdperk, goals nu eigen kolom),
+  tegenstanders (club, land, duels, W-G-V op zeges, laatste duel), spelerspagina (per tegenstander; alle officiële wedstrijden: datum,
+  uitslag, rol, minuten, goals) en stadions (naam, plaats, thuishaven, duels, W-G-V, amateur). Niet sorteerbaar: Doelsaldo (zou een eigen
+  verschil zijn), Resultaat (kolom zonder zichtbare kop), Kaart. Spelerslijsten houden hun eigen sortering. Controles in `test_claude.js`.
+  BUILD 2026-12-21-3.
 - Trainers en staf sorteerbaar (21-12-2026, melding Dave): de trainerstabel op `#/personen/staf` sorteert met de kolomkoppen
   (zelfde knoppen als bij spelers, `aria-sort`, pijltje, toetsenbord): Trainer (A-Z), Geboren, Periode (standaard, nieuwste eerst),
   Duels, W-G-V (op zeges) en Winst %. Onbekend staat altijd achteraan; Doelsaldo blijft onsorteerbaar (zou een eigen verschil zijn).
