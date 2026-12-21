@@ -1705,12 +1705,6 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   heeft (`t['att']` leeg); daardoor staat Transfermarkt met `toeschouwers` in de bronnenlijst, terwijl 3.692 uit `match_fix.json` (Wikipedia)
   komt. Voorstel: alleen `src.a = 'TM'` zetten als `t['att']` er is (net als r.~190), en bij een `a` uit `match_fix.json` de bron in `src.a`
   zetten. Ligt in jouw bestand, daarom niet door C gedaan.
-- **D – sorteren op doelsaldo (21-12-2026):** `stats.json` heeft nu `doelsaldo` (getal) naast elk `voor`/`tegen`. Paden:
-  `trainers[]` en `trainers_amateur[]` (ook `.per_seizoen[s]`, `.per_type[c]`, `.periodes[]`), `scheidsrechters[]`,
-  `tegenstanders[club].betaald` / `.amateur` (ook `.thuis` en `.uit`), `stadions[naam].betaald` / `.amateur`,
-  `seizoenen[s].betaald` / `.amateur` (ook `.competitie`), `seizoenen[s].delen[]`, `niveaus[].officieel` / `.competitie`,
-  `totalen.betaald` / `.amateur`, `doelpunten.per_kwartier[kwartier]`. Sorteer en toon daarop in plaats van `voor - tegen`
-  (ook de `dsl()`-weergave kan het veld lezen).
 - **A – `match_fix.json` en `src`** (melding, geen actie nodig): een `src` in `match_fix.json` vervangt het hele `src`-object
   (`_m[k] = v`), daarom zette A bij Heracles 7-8-2026 alle velden. Dat gaat goed (rf, ev, lu bleven). Per veld samenvoegen
   (`_m['src'].update(v)`) zou robuuster zijn; dat is een kleine wijziging in `build_data.py` als A dat wil.
@@ -1724,6 +1718,9 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Doelsaldo sorteerbaar (21-12-2026, punt van C): de kolom Doelsaldo bij trainers en tegenstanders sorteert op `stats.json` →
+  `doelsaldo`. De weergave blijft voor-tegen (`dsl()` rekent geen verschil uit; nergens in de site werd voor − tegen berekend).
+  Controle in `test_claude.js` tegen `stats.json`. BUILD 2026-12-21-4.
 - Overal dezelfde sortering (21-12-2026, wens Dave): één gedeelde sorteerbare tabel in `app.js` (`sTable`/`sKlik`: knop in de kolomkop,
   pijltje, `aria-sort`, Enter, focus blijft; onbekend en "zonder publiek" altijd onderaan; standaardvolgorde ongewijzigd tot de bezoeker
   klikt). Nu op: wedstrijdlijsten (datum, wedstrijd/tegenstander, uitslag, soort, trainer, publiek), trainers (overgezet op de gedeelde

@@ -76,7 +76,7 @@ const penNaRef=r=>{const m=(r.w&&MID[r.w])||(r.d&&MID[r.d]);return !!(m&&penNa(m
 const wref=(r,t)=>{if(!r)return '';const m=MID[r.w];const tx=t??wtxt(r);return m?`<a href="${U.match(m)}">${esc(tx)}</a>`:esc(tx)};
 /* W-G-V-blok uit stats.json: {wedstrijden, W, G, V, W_ns?, V_ns?, voor, tegen} */
 const blk=b=>b?`${b.W}-${b.G}-${b.V}`:'';
-const dsl=b=>b?`${b.voor}-${b.tegen}`:'';
+const dsl=b=>b?`${b.voor}-${b.tegen}`:'';  /* weergave voor-tegen; sorteren op doelsaldo gebruikt stats.json → doelsaldo, de site rekent het verschil niet zelf */
 const nsNoot=b=>b&&(b.W_ns||b.V_ns)?` <span class="small muted">(gelijk: ${[b.W_ns?b.W_ns+' gewonnen':'',b.V_ns?b.V_ns+' verloren':''].filter(Boolean).join(', ')} na strafschoppen)</span>`:'';
 const lft=l=>l?`${l.jaren} jaar en ${l.dagen} dag${l.dagen===1?'':'en'}`:'';
 const lftK=l=>l?`${l.jaren} j ${l.dagen} d`:'';
@@ -586,10 +586,10 @@ function trainerLijst(){const L=new Map();
   for(const t of SS().trainers_amateur||[]){const id=t.id||slug(t.naam);const r=L.get(id)||{id,n:t.naam,info:(PERS[id]||{st:[]}).st.find(x=>x.f==='T')||((PERS[id]||{}).p)||{}};r.ta=t;L.set(id,r)}
   for(const x of ST.filter(x=>x.f==='T'))if(!L.has(x.id))L.set(x.id,{id:x.id,n:x.n,info:x});
   return [...L.values()].map(r=>({...r,van:((r.t&&r.t.eerste)||(r.ta&&r.ta.eerste)||{}).d||((r.info.s||[])[0])||''}))}
-/* trainers: sorteerbaar met de gedeelde tabel; standaard op periode, nieuwste eerst. Doelsaldo niet sorteerbaar (zou een eigen verschil zijn) */
+/* trainers: sorteerbaar met de gedeelde tabel; standaard op periode, nieuwste eerst. Doelsaldo sorteert op stats.json → doelsaldo */
 function renderTrainers(rows){const vt=(r,k)=>r.t&&r.t[k]!=null?r.t[k]:null;
   const cols=[{k:'n',l:'Trainer',key:r=>r.n},{k:'b',l:'Geboren',c:'hide-s',key:r=>{const b=r.info||{};return b.b||(b.by?String(b.by):null)}},{k:'van',l:'Periode',key:r=>r.van||null,d:-1},
-    {k:'apps',l:'Duels',c:'n',key:r=>vt(r,'wedstrijden'),d:-1},{k:'W',l:'W-G-V',c:'n',key:r=>vt(r,'W'),d:-1},{k:'pct',l:'Winst %',c:'n hide-s',key:r=>vt(r,'winst_pct'),d:-1},{k:'ds',l:'Doelsaldo',c:'n hide-s'}];
+    {k:'apps',l:'Duels',c:'n',key:r=>vt(r,'wedstrijden'),d:-1},{k:'W',l:'W-G-V',c:'n',key:r=>vt(r,'W'),d:-1},{k:'pct',l:'Winst %',c:'n hide-s',key:r=>vt(r,'winst_pct'),d:-1},{k:'ds',l:'Doelsaldo',c:'n hide-s',key:r=>vt(r,'doelsaldo'),d:-1}];
   return `${rijen(rows.length,'trainer','trainers')}<p class="small muted">Hoofdtrainers in officiële wedstrijden (inclusief interim), standaard nieuwste eerst. Duels en W-G-V: betaald voetbal; amateurduels staan op de pagina van de trainer. Sorteer met de kolomkoppen (W-G-V op het aantal zeges).</p>${sTable('tf',{rows,cols,def:{k:'van',d:-1},tie:(a,b)=>a.n.localeCompare(b.n),row:r=>{const b=r.info||{};const t=r.t;const ss=[...((t&&t.seizoenen)||[]),...((r.ta&&r.ta.seizoenen)||[])];
     return `<tr data-href="${U.person(r.id)}"><td>${idlink(r.id,r.n)}${!t&&r.ta?' <span class="tag k">amateur</span>':''}</td><td class="small hide-s nw">${b.b?fds(b.b):b.by?esc(String(b.by)):'<span class="muted">onbekend</span>'}</td><td class="small">${ss.length?rng(ss):(b.s&&b.s.length?rng(b.s):'')}</td><td class="n">${t?t.wedstrijden:''}</td><td class="n">${t?blk(t):''}</td><td class="n hide-s">${t&&t.winst_pct!=null?String(t.winst_pct).replace('.',',')+'%':''}</td><td class="n hide-s">${t?dsl(t):''}</td></tr>`}})}`}
 /* bestuur en ondersteunende staf: data.json → staff (f Z/B, en S voor ondersteunende staf), rol als die bekend is (veld rol) */
@@ -754,7 +754,7 @@ function pTegenstanders(){
     search:{label:'Zoek club',ph:'bijv. Fortuna'},
     render:(rows,lim,id)=>{const tp=FS[id].tp||'b';rows=[...rows].sort((a,b)=>(blkV(b,tp)||{}).wedstrijden-(blkV(a,tp)||{}).wedstrijden||a.o.localeCompare(b.o));
       const bv=(x,k)=>{const b=blkV(x,tp);return b&&b[k]!=null?b[k]:null};
-      return rows.length?`${sTable(id,{rows,tie:(a,b)=>a.o.localeCompare(b.o),cols:[{k:'o',l:'Club',key:x=>x.o},{k:'land',l:'Land',c:'hide-s',key:x=>x.land||null},{k:'n',l:'Duels',c:'n',key:x=>bv(x,'wedstrijden'),d:-1},{k:'W',l:'W-G-V',c:'n',key:x=>bv(x,'W'),d:-1},{k:'ds',l:'Doelsaldo',c:'n hide-s'},{k:'l',l:'Laatste duel',c:'hide-s',key:x=>{const b=blkV(x,tp);return b&&b.laatste?b.laatste.d:null},d:-1}],
+      return rows.length?`${sTable(id,{rows,tie:(a,b)=>a.o.localeCompare(b.o),cols:[{k:'o',l:'Club',key:x=>x.o},{k:'land',l:'Land',c:'hide-s',key:x=>x.land||null},{k:'n',l:'Duels',c:'n',key:x=>bv(x,'wedstrijden'),d:-1},{k:'W',l:'W-G-V',c:'n',key:x=>bv(x,'W'),d:-1},{k:'ds',l:'Doelsaldo',c:'n hide-s',key:x=>bv(x,'doelsaldo'),d:-1},{k:'l',l:'Laatste duel',c:'hide-s',key:x=>{const b=blkV(x,tp);return b&&b.laatste?b.laatste.d:null},d:-1}],
         row:x=>{const b=blkV(x,tp);return `<tr data-href="${U.club(x.o)}"><td><span class="clubcell">${badge(x.o)}${clink(x.o)}</span></td><td class="hide-s small">${esc(x.land)}</td><td class="n">${b.wedstrijden}</td><td class="n">${blk(b)}</td><td class="n hide-s">${dsl(b)}</td><td class="hide-s small">${b.laatste?fds(b.laatste.d):''}</td></tr>`}})}${rijen(rows.length,'club','clubs')}`:'<p class="empty">Geen clubs gevonden.</p>'}})}</section>`;
 }
 function clubBlok(name,b,am){if(!b)return '';const th=b.thuis,ui=b.uit;

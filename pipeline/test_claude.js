@@ -288,6 +288,14 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    await sortCheck('#/speler/'+(ST.seizoenen['1976-1977'].topscorers[0].id),'[data-gsort="pgm"][data-sk="g"]','num','speler wedstrijden op goals');
    await sortCheck('#/vvv/stadions','[data-gsort="sta"][data-sk="b"]','num','stadions op duels');
    await sortCheck('#/vvv/stadions','[data-gsort="sta"][data-sk="pl"]','txt','stadions op plaats');
+   // doelsaldo sorteert op stats.json → doelsaldo (de site toont voor-tegen en rekent zelf niets)
+   const dsCheck=async(route,id,ds,naam)=>{await go(nw,route);for(const q of nw.document.querySelectorAll('#main input[type=search][data-f]'))if(q.value){q.value='';q.dispatchEvent(new nw.Event('input',{bubbles:true}));await sleep(5)}
+     for(const ronde of [1,2]){const b=nw.document.querySelector(`[data-gsort="${id}"][data-sk="ds"]`);if(!b){ok(false,naam+': knop doelsaldo ontbreekt');return}b.click();await sleep(5);
+       const dir=nw.document.querySelector(`[data-gsort="${id}"][data-sk="ds"]`).closest('th').getAttribute('aria-sort');const sgn=dir==='descending'?-1:1;
+       const v=[...nw.document.querySelectorAll('#st-'+id+' tbody tr')].map(tr=>ds(decodeURIComponent((tr.getAttribute('data-href')||'').split('/').pop())));const kn=v.filter(x=>x!=null);const e=v.findIndex(x=>x==null);
+       const f=kn.findIndex((x,j)=>j&&(kn[j-1]-x)*sgn>0);ok(kn.length>5&&f<0&&(e<0||v.slice(e).every(x=>x==null)),`sorteren ${naam} op doelsaldo (${dir})`+(f>0?': '+kn[f-1]+' / '+kn[f]:''))}};
+   await dsCheck('#/personen/staf','tf',id=>{const t=(ST.trainers||[]).find(x=>x.id===id);return t&&t.doelsaldo!=null?t.doelsaldo:null},'trainers');
+   await dsCheck('#/tegenstanders','of',c=>{const b=((ST.tegenstanders||{})[c]||{}).betaald;return b&&b.doelsaldo!=null?b.doelsaldo:null},'tegenstanders');
    // zonder publiek staat onderaan bij sorteren op publiek
    {await go(nw,'#/seizoen/2020-2021');const b=nw.document.querySelector('#main [data-gsort][data-sk="a"]');if(b){b.click();await sleep(5);const tr=[...nw.document.querySelectorAll('#main table.mt tbody tr')];const zi=tr.findIndex(x=>x.querySelector('span.zp'));ok(zi>0&&tr.slice(zi).every(x=>!/\d/.test(x.lastElementChild.textContent)),'zonder publiek onderaan bij sorteren op publiek')}else ok(false,'seizoen 2020-2021: sorteerknop publiek')}}
   // oefenduelen in grijs
