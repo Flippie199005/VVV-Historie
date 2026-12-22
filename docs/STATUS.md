@@ -8,6 +8,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Landen die niet meer bestaan (besluit Dave 22-12-2026: het land ten tijde van de duels):** Inter Bratislava (1985) heeft nu
+  Tsjechoslowakije. Zagreb (1956) heeft Joegoslavië, met in de toelichting dat het een club uit Zagreb is maar dat niet vaststaat welke.
+  Verder geen tegenstanders uit Joegoslavië, de Sovjet-Unie, de DDR of Tsjechoslowakije; Dynamo Dresden speelde pas in 2012 tegen VVV.
+  West-Duitsland is niet doorgevoerd: 67 Duitse tegenstanders speelden vóór 3-10-1990 tegen VVV, en 8 daarvan ook daarna. Dave beslist.
 - **Land bij alle tegenstanders (opdracht 22-12-2026):** 446 clubs nieuw in `clubs_meta.txt`, allemaal met status "?" (geen bron in de
   repo voor opgegaan/opgeheven), zonder toelichting. Per land: Nederland 268, Duitsland 86, België 39, Engeland 10, Spanje 6, Griekenland 4, Israël 4, Bulgarije 3, Qatar 3, Wales 2, Portugal 2, Turkije 2, Oostenrijk 2, Zweden 2, Brazilië 2, Marokko 2, Egypte 1, Saoedi-Arabië 1, Verenigde Arabische Emiraten 1, Verenigde Staten 1, Frankrijk 1, Italië 1, Roemenië 1, Slowakije 1, Suriname 1.
   `build_data.py` sloeg regels over waarvan de naam in ONAME staat. Daardoor kregen MVV, NAC en TOP (namen uit de amateurtijd) geen
