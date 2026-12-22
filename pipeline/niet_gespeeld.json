@@ -1,0 +1,9 @@
+{
+  "_uitleg": "Duels waarvoor VVV zich terugtrok of niet kwam opdagen (besluit Dave 22-12-2026: beide heten 'teruggetrokken' en tellen als nederlaag). Chat C; toegepast door gestaakt.py. Sleutel: datum|tegenstander. teruggetrokken: true is alleen een label: het duel houdt zijn c uit de brondata en telt mee als nederlaag (reglementaire of toegewezen uitslag). Staat zo'n duel in de brondata nog als c \"X\", dan meldt de bouw dat (de soort zet chat B in de brondata).",
+  "teruggetrokken": {
+    "1907-04-14|Willem II 2 (Tilburg)": {"_bron": "notitie: finale om het kampioenschap van de 2e klasse; VVV kwam niet opdagen, de bond kende Willem II 2 de wedstrijd toe met 5-0", "_soort": "P (beslissingsduel om het kampioenschap, zoals 24-3-1907)"},
+    "1910-02-20|Patronaat (Maastricht)": {"_bron": "notitie: competitieduel LVB; Patronaat kreeg de wedstrijd toegewezen met 5-0 ('wegens niet opkomen')", "_soort": "C"},
+    "1918-04-14|Kinheim (oud)": {"_bron": "notitie: VVV trekt zich terug. Reglementaire uitslag (beker)."},
+    "1920-04-18|Purmersteijn": {"_bron": "notitie: VVV trekt zich terug. Reglementaire uitslag (beker)."}
+  }
+}

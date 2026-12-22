@@ -698,9 +698,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
-- **C – minuten bij gestaakte duels:** `minuten_per_wedstrijd` geeft voor de gestaakte duels 21-1-1968 en 18-11-1956 alle basisspelers 90
-  minuten. De tellingen veranderen niet (de duels zijn `c` "X"), maar de duels duurden korter: 21-1-1968 rond 65 minuten (De Tijd), 18-11-1956
-  ongeveer 80. Graag bekijken of daar geen 90 moet staan, of geen minuten.
 - ~~**D – clubkleuren per deel (22-12-2026):** 1954-55 heeft nu deelperiodes: NBVB rood-blauw en KNVB blauw-wit. In `app.js` zoekt
   `kleurP` de eerste periode van een seizoen (voor 1954-55 is dat geel-zwart), en de legenda in het seizoensoverzicht toont elke periode
   met "rood", dus ook rood-blauw, als rood-wit. Graag rekening houden met `deel`. In `test_claude.js` r.104 heeft A de rood-wit-test
@@ -1652,6 +1649,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), alle afgeleide waarden (`stats.json`,
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
+
+**Af 22-12-2026 (teruggetrokken; minuten bij gestaakte duels; besluiten Dave en punt van A):**
+- `pipeline/niet_gespeeld.json` (via `gestaakt.py`): `teruggetrokken: true` (label "VVV trok zich terug"; niet opgekomen heet ook zo,
+  besluit Dave) bij Willem II 2 14-4-1907, Patronaat 20-2-1910, Kinheim 14-4-1918 en Purmersteijn 18-4-1920. Alleen een label: `c` komt
+  uit de brondata en het duel telt als nederlaag. 1907 en 1910 staan in de brondata nog op `X`; de bouw meldt dat tot B de soort zet (zie
+  B). Na B's wijziging (proef): amateur 1906-07 6 duels (was 5), 1 V, 9→14 tegen; 1909-10 8 duels, 5 V, 23→28 tegen; amateurtotaal 818
+  (was 816), 290 V; verder `tegenstanders` en `dekking`; records, trainers en jubilea gelijk. DATAMODEL, test.
+- Gestaakte duels staan niet meer in `stats.json` → `minuten_per_wedstrijd` (18-11-1956, 21-1-1968; duurden korter dan 90 min). Verder
+  bleef `stats.json` gelijk.
 
 **Af 22-12-2026 (gestaakt duel 21-1-1968; punt van A, f0f6ad5):** `gestaakte_duels.json` → `1968-01-21|SC Amersfoort` (`c_orig` C,
 `overgespeeld` 1968-04-07): het duel heeft nu `gestaakt: true`; `stats.json` bleef gelijk. Nu vijf gestaakte duels. De site linkt alleen

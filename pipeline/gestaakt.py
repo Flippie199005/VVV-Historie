@@ -8,6 +8,25 @@ import json, os
 
 VASTE_NOTITIE = 'Gestaakt en later opnieuw (uit)gespeeld; telt niet mee'   # uit build_data.py; bij een gestaakt duel overbodig (besluit Dave 22-12-2026)
 BESTAND = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gestaakte_duels.json')
+NIET_GESPEELD = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'niet_gespeeld.json')
+
+
+def markeer_niet_gespeeld(_d, pad=NIET_GESPEELD):
+    """niet_gespeeld.json (besluit Dave 22-12-2026): teruggetrokken: true (VVV trok zich terug of kwam niet opdagen). Alleen een
+    label: c blijft zoals de brondata hem geeft en het duel telt mee als nederlaag. Staat het duel nog op c "X" of "V", dan een
+    melding (de soort hoort in de brondata); een duel dat niet bestaat geeft ook een melding."""
+    if not os.path.exists(pad): return 0
+    r = json.load(open(pad, encoding='utf-8'))
+    per = {f"{m['d']}|{m['o']}": m for m in _d['matches']}
+    n = 0
+    for sleutel, x in r.get('teruggetrokken', {}).items():
+        m = per.get(sleutel)
+        if not m: print(f'LET OP: niet_gespeeld.json: duel {sleutel} niet gevonden'); continue
+        if m.get('c') in ('X', 'V'):
+            print(f"LET OP: niet_gespeeld.json: teruggetrokken {sleutel} staat nog op c {m.get('c')!r}; telt pas als nederlaag als de brondata de soort geeft ({x.get('_soort', '?')})")
+        m['teruggetrokken'] = True; n += 1
+    print('teruggetrokken:', n)
+    return n
 
 
 def markeer(_d, pad=BESTAND):

@@ -155,5 +155,12 @@ eis('clubkleuren: geen overlap per seizoen en deel', all(v == 1 for v in _cnt.va
 eis('clubkleuren: elk deel bestaat in seizoen_delen', all(k['deel'] in {x['deel'] for x in dd['seizoen_delen'].get(s, [])}
     for k in _ck if k.get('deel') for s in k['seizoenen']))
 
+# teruggetrokken (besluit Dave 22-12-2026; pipeline/niet_gespeeld.json) en geen minuten bij gestaakte duels
+_tt = sorted(m['d'] for m in dd['matches'] if m.get('teruggetrokken'))
+eis('teruggetrokken: vier duels (1907 Willem II 2, 1910 Patronaat, 1918 Kinheim, 1920 Purmersteijn)',
+    _tt == ['1907-04-14', '1910-02-20', '1918-04-14', '1920-04-18'], _tt)
+eis('teruggetrokken: uitslag is een nederlaag', all(m['gf'] < m['ga'] for m in dd['matches'] if m.get('teruggetrokken')))
+eis('gestaakt: geen minuten in minuten_per_wedstrijd', not any((m.get('wid') or m['d']) in st['minuten_per_wedstrijd'] for m in _g))
+
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)

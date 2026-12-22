@@ -835,7 +835,8 @@ def main():
     def mref(i): return ref(M[i], wids[i])
 
     # minuten per wedstrijd: wedstrijd-ID -> lijst in de volgorde van lu (null = onbekend)
-    minuten_per_wedstrijd = {wids[i]: speelminuten(m) for i, m in enumerate(M) if m.get('lu')}
+    # gestaakte duels: geen minuten (het duel duurde korter dan 90 minuten en telt nergens mee; melding A 22-12-2026)
+    minuten_per_wedstrijd = {wids[i]: speelminuten(m) for i, m in enumerate(M) if m.get('lu') and not m.get('gestaakt')}
 
     # seizoenen
     tabellen = d.get('tables', {})
