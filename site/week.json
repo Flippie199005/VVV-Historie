@@ -1,6 +1,6 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-22",
+ "peildatum": "2026-12-23",
  "gebouwd_met": "2026-12-22",
  "club": {
   "oprichting": "1903-02-07",
@@ -171,31 +171,13 @@
  ],
  "jarigen_nu": [
   {
-   "id": "luizinho",
-   "naam": "Luizinho",
-   "d": "2026-12-21",
-   "jaren": 44,
-   "rol": "speler",
-   "wedstrijden": 34,
-   "dag": "gisteren"
-  },
-  {
-   "id": "travis-cooper",
-   "naam": "Travis Cooper",
-   "d": "2026-12-21",
-   "jaren": 33,
-   "rol": "speler",
-   "wedstrijden": 15,
-   "dag": "gisteren"
-  },
-  {
    "id": "mitchell-van-rooijen",
    "naam": "Mitchell van Rooijen",
    "d": "2026-12-22",
    "jaren": 28,
    "rol": "speler",
    "wedstrijden": 64,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "thomas-janssen",
@@ -205,7 +187,7 @@
    "rol": "speler",
    "huidige_selectie": true,
    "wedstrijden": 26,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "eric-de-krijger",
@@ -214,7 +196,7 @@
    "jaren": 60,
    "rol": "speler",
    "wedstrijden": 2,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "josef-horesj",
@@ -223,7 +205,7 @@
    "jaren": 103,
    "rol": "trainer",
    "overleden": true,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "wim-snijders",
@@ -232,7 +214,34 @@
    "jaren": 91,
    "rol": "bestuur",
    "overleden": true,
-   "dag": "vandaag"
+   "dag": "gisteren"
+  },
+  {
+   "id": "winston-bakboord",
+   "naam": "Winston Bakboord",
+   "d": "2026-12-24",
+   "jaren": 55,
+   "rol": "speler",
+   "wedstrijden": 118,
+   "dag": "morgen"
+  },
+  {
+   "id": "ed-derix",
+   "naam": "Ed Derix",
+   "d": "2026-12-24",
+   "jaren": 81,
+   "rol": "speler",
+   "wedstrijden": 12,
+   "dag": "morgen"
+  },
+  {
+   "id": "roy-heesen",
+   "naam": "Roy Heesen",
+   "d": "2026-12-24",
+   "jaren": 34,
+   "rol": "speler",
+   "wedstrijden": 2,
+   "dag": "morgen"
   }
  ],
  "uitleg": "Startscherm van de week. Alleen officiële duels uit het betaald voetbal. Persoonlijke jubilea alleen voor de huidige selectie en de huidige trainer. Teksten zonder HTML; links via w, id, club, seizoen.",
@@ -265,7 +274,7 @@
    "voor": 67,
    "tegen": 123
   },
-  "dagen": 17,
+  "dagen": 16,
   "feiten": [
    {
     "kop": "Stand",

@@ -1447,7 +1447,7 @@ if os.path.exists('sportclub_venlo54.json'):
          'selectie': [dict({'naam': _sp[0], 'officieel': _sp[1], 'goals': _sp[2]}, **({'notitie': _sp[3]} if len(_sp) > 3 else {}),
                            **({'i': _pi, 'id': _d['players'][_pi]['id'], 'pos': _d['players'][_pi].get('pos', '')} if _pi is not None else {}))
                       for _sp in _KN['selectie']['spelers'] for _pi in [next((j for j, q in enumerate(_d['players']) if q['n'] == _sp[0] or q['n'] == _sp[0].replace(' sr.', '')), None)]]} if _KN else None,
-        {'deel': 'KNVB', 'fase': 'na de fusie', 'ploeg': 'VVV', 'bond': 'KNVB', 'competitie': _d['levels'].get(_sz0, ''),
+        {'deel': 'KNVB', 'fase': 'na de fusie', 'ploeg': "Sportclub VVV '03", 'bond': 'KNVB', 'competitie': _d['levels'].get(_sz0, ''),
          'van': min(_off_vvv), 'tot': max(_off_vvv), 'stand': 'tables',
          'notitie': "Na de fusie van NBVB en KNVB (25-11-1954) en van Sportclub Venlo '54 met VVV (26-11-1954): nieuwe competitie vanaf 28-11-1954.",
          'wedstrijden': [_WID[id(m)] for m in _ms_vvv], 'selectie': _selectie(_ms_vvv)}]

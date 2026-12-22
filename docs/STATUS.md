@@ -8,6 +8,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Ploegnaam 1954-55 deel KNVB (besluit Dave 22-12-2026):** `seizoen_delen["1954-1955"]` deel KNVB heeft nu als ploeg "Sportclub VVV '03"
+  (`build_data.py`; bron: clubnamen.json SC VVV '03). Alleen dat veld veranderde, in data.json en stats.json; tellingen zijn gelijk. De
+  deelpagina toont nog 28 duels (test_claude.js). Legenda en kleurregel tonen de naam via `deelPloeg`.
 - **Clubkleuren 1954-55 per deel (besluit Dave 22-12-2026, veld `deel` van C):**
   - NBVB (Sportclub Venlo '54): rood-blauw. Bronnen: de opgave van het beheer, en als tweede bron het bijschrift bij een foto van het
     Nationaal Archief over de eerste profwedstrijd in Alkmaar (staat in `sportclub_venlo54.json`).
