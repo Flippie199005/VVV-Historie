@@ -95,5 +95,20 @@ _r = [bl.trainer_uit_staf(x, [_M[0]] + [x], _staf) for x in (_M[1], _M[2], _M[3]
 eis('trainer uit staf: regel (vorige trainer bij twee, enige trainer, bestaande tr blijft, geen vorige = leeg)',
     _r == ['B', 'C', None, None] and _M[3]['tr'] == 'Z' and 'tr' not in _M[4], _r)
 
+# trainer bij oefenduels uit de staf-seizoenen (besluit Dave 22-12-2026; beheer_laag.oefen_trainers)
+_od = {'staff': [{'n': 'A', 'f': 'T', 's': ['2000-2001']}, {'n': 'B', 'f': 'T', 's': ['2001-2002']}, {'n': 'C', 'f': 'T', 's': ['2001-2002']},
+                 {'n': 'S', 'f': 'Z', 's': ['2002-2003']}],
+       'matches': [{'d': '2000-07-10', 'c': 'V'}, {'d': '2000-08-01', 'c': 'V', 'tr': 'X'},
+                   {'d': '2001-07-05', 'c': 'V'}, {'d': '2001-08-10', 'c': 'C', 'tr': 'B'}, {'d': '2001-11-01', 'c': 'C', 'tr': 'C'},
+                   {'d': '2001-12-01', 'c': 'V'}, {'d': '2002-07-01', 'c': 'V'}, {'d': '1920-05-01', 'c': 'V', 'tp': 'A'}]}
+bl.oefen_trainers(_od)
+eis('oefentrainers: één trainer, bestaande tr blijft, zomer = eerste duel erna, winter = duel ervóór, geen staf = leeg',
+    [m.get('tr') for m in _od['matches'] if m['c'] == 'V'] == ['A', 'X', 'B', 'C', None, None], [m.get('tr') for m in _od['matches']])
+_vo = [m for m in dd['matches'] if m['c'] == 'V']
+eis('oefentrainers: elk oefenduel in het betaald voetbal heeft een trainer', all(m.get('tr') for m in _vo if m.get('tp') != 'A'),
+    sum(1 for m in _vo if m.get('tp') != 'A' and not m.get('tr')))
+eis('oefentrainers: geen trainer uit de staf bij amateuroefenduels zonder staf-trainer (geen gissingen)',
+    not any((m.get('src') or {}).get('tr') == 'staf' and m.get('tp') == 'A' for m in _vo))
+
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)

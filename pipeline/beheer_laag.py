@@ -220,6 +220,41 @@ def trainer_uit_staf(m, M, staf):
     return naam
 
 
+def oefen_trainers(_d):
+    """Trainer bij oefenduels (c "V") zonder `tr` uit de staf-seizoenen (besluit Dave 22-12-2026). build_data.py roept dit aan
+    ná het aanvullen van de trainerseizoenen uit de officiële duels. Eén hoofdtrainer (staf `f: "T"`) in het seizoen: die.
+    Meer: de trainer van het dichtstbijzijnde officiële duel ervóór in hetzelfde seizoen, anders (zomeroefenduels) die van het
+    eerste officiële duel erna, mits dat een van de hoofdtrainers van dat seizoen is. Geen hoofdtrainer in de staf: leeg.
+    De staf heeft geen datums, alleen seizoenen (juli hoort bij het nieuwe seizoen). `src.tr = "staf"`. Bestaande `tr` blijft."""
+    per_sz = {}
+    for s in _d['staff']:
+        if s.get('f') == 'T':
+            for sz in s.get('s') or []: per_sz.setdefault(sz, []).append(s['n'])
+    off = {}
+    for x in _d['matches']:
+        if x.get('c') != 'V' and x.get('tr') and not x.get('ploeg'): off.setdefault(_seizoen(x), []).append(x)
+    telling = {'ingevuld': 0, 'geen_trainer_in_staf': 0, 'niet_eenduidig': 0}
+    for m in _d['matches']:
+        if m.get('c') != 'V' or m.get('tr') or m.get('ploeg'): continue
+        sz = _seizoen(m)
+        namen = per_sz.get(sz, [])
+        naam = namen[0] if len(namen) == 1 else None
+        if len(namen) > 1:
+            L = off.get(sz, [])
+            voor = [x for x in L if x['d'] <= m['d']]
+            na = [x for x in L if x['d'] > m['d']]
+            kand = voor[-1] if voor else (na[0] if na else None)
+            if kand and kand['tr'] in namen: naam = kand['tr']
+        if not naam:
+            telling['geen_trainer_in_staf' if not namen else 'niet_eenduidig'] += 1
+            continue
+        m['tr'] = naam
+        m.setdefault('src', {})['tr'] = 'staf'
+        telling['ingevuld'] += 1
+    print('trainers bij oefenduels uit de staf:', telling)
+    return telling
+
+
 def toepassen(_d):
     _toepassen(_d)
     _zp.markeer(_d)   # duels zonder publiek (coronamaatregelen, besluit Dave 21-12-2026), na Daves invoer

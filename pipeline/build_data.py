@@ -1716,6 +1716,7 @@ for _st in _d['staff']:
         if _nieuw:
             _st['s'] = sorted(set(_st.get('s') or []) | _nieuw); _bij[_st['n']] = sorted(_nieuw)
 print('trainerseizoenen aangevuld uit wedstrijden:', _bij)
+beheer_laag.oefen_trainers(_d)   # chat C: trainer bij oefenduels uit de staf-seizoenen (besluit Dave 22-12-2026)
 # ---------- seizoensselecties aanvullen uit de opstellingen ----------
 # Telregel: wie in een seizoen voor VVV speelde, hoort bij de selectie van dat seizoen. Ontbreekt zo iemand
 # in een bestaande selectielijst, dan komt hij erbij met via='opstelling' (kopie; de huidige selectie blijft ongemoeid).

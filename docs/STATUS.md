@@ -1487,6 +1487,15 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 22-12-2026 (trainers bij oefenduels, besluit Dave 22-12-2026):** `beheer_laag.oefen_trainers` (in `build_data.py` ná het aanvullen
+van de trainerseizoenen): oefenduels zonder `tr` krijgen de hoofdtrainer uit de staf-seizoenen; bij meer hoofdtrainers in het seizoen die
+van het dichtstbijzijnde officiële duel ervóór, anders (zomer) het eerste erna. `src.tr = "staf"`, bestaande `tr` blijft. 1019 oefenduels
+ingevuld, alle uit het betaald voetbal (1950-59: 45, 1960-69: 76, 1970-79: 167, 1980-89: 209, 1990-99: 189, 2000-09: 128, 2010-19: 132,
+2020-29: 73); 251 daarvan in een seizoen met meer trainers. 159 amateuroefenduels blijven leeg: in die seizoenen (vóór 1930, 1931-47) heeft
+de staf geen trainer; de amateuroefenduels in seizoenen met een staf-trainer hadden er al een. `stats.json` en `week.json` bleven gelijk
+(oefenduels tellen niet mee). Let op: een oefenduel in juni hoort bij het oude seizoen; bij 3 duels is dat een andere trainer dan bij het
+eerste duel van het nieuwe seizoen (zie *Openstaand*). Test in `test_stats.py`.
+
 **Af 22-12-2026 (trainer bij automatisch ingevoerde duels; punt van A, 9f12b71):** `beheer_laag.trainer_uit_staf`: een duel uit
 `nieuwe_wedstrijden` zonder `tr` krijgt de hoofdtrainer uit de staf (`f: "T"`) van dat seizoen; bij meer hoofdtrainers de trainer van het
 vorige officiële duel in dat seizoen als dat een van hen is, anders leeg en een melding in de bouw. `src.tr = "staf"`, bestaande `tr`
@@ -1696,6 +1705,11 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
 - **Sponsors:** voorlopig niet registreren (besluit Dave 14-12-2026); `seizoensinfo` blijft "gepland" in DATAMODEL.
 
 **Openstaand**
+
+- **Juni-oefenduels (wacht op Dave):** volgens de seizoensindeling (juli = nieuw seizoen) krijgen ze de trainer van het oude seizoen. Bij drie
+  duels verschilt dat van de trainer van het nieuwe seizoen: Zagreb 27-6-1956 (Ferdi Silz; 1956-57 Willy Kment), VVV Oude Glorie 17-6-1964
+  (Fritz Kleinheuer; 1964-65 Josef Gesell), FCV 5-6-1981 (Jan Morsing; 1981-82 Sef Vergoossen). Dave beslist of zo'n duel bij het nieuwe
+  seizoen hoort; met de hand kan het via het beheerscherm (`tr`).
 
 - **Eerste echte run met het clubverslag** (`club()` / `club_parse()`): getest op nagemaakte verslagen, niet op de live pagina
   (vvv-venlo.nl is vanuit de werkruimte van Claude niet bereikbaar). Op de branch bewezen met een droge run (50546382897: verslag
