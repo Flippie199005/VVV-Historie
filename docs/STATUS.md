@@ -2052,6 +2052,7 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Logo's Heracles Almelo per periode** (22-12-2026, aangeleverd via de coördinator; bron Logopedia, logos.fandom.com/wiki/Heracles_Almelo, bestandspagina's File:AVC_Heracles_1903.png, File:AVC_Heracles_1960.svg, File:SC_Heracles_logo.svg, File:Heracles_Almelo_logo.svg, File:Heracles_Almelo.svg): in `pipeline/clublogos.json` bij "Heracles Almelo" `heracles-almelo-1903.png` (WebP omgezet naar PNG) t/m 1959-60, `-1960.svg` 1960-61 t/m 1973-74, `-1974.svg` (SC Heracles '74) 1974-75 t/m 1998-99, `-1999.svg` 1999-00 t/m 2014-15, het bestaande `heracles-almelo.svg` (zelfde schild als het Logopedia-logo 2015) blijft standaard en geldt vanaf 2015-16. Wissel 1999 volgens de club (leidend); Logopedia noemt 1998. SVG's gecontroleerd: geen script, href of externe verwijzingen (alleen de xmlns:xlink-declaratie). Aliassen Heracles en SC Heracles '74 volgen via `club_aliassen.json`.
 - **Logo's Limburgia en Baronie aangeleverd door Dave** (22-12-2026): `site/logos/limburgia.png` (was al transparant, bijgesneden tot het
   embleem) bij "Limburgia" (alle duels 1943-44 t/m 1989-90 staan onder die naam; alias "BSV Limburgia"), `site/logos/baronie.png` (witte
   achtergrond transparant) alleen bij "Baronie" (1963-64 t/m 1970-71). "De Baronie" (1936-37) en "Baronie-DNL" (1946-47) niet; of dat

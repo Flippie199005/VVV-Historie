@@ -59,6 +59,7 @@ Logo's die na het opzoeken zijn aangeleverd; ze staan in `pipeline/clublogos.jso
 | FC Vlaardingen | aangeleverd (21-12-2026): logo FC Vlaardingen '74, periode vanaf 1974-75 (opgenomen); daarvoor (Fortuna) nog geen logo |
 | FC Wageningen | aangeleverd (21-12-2026): logo WVV, als standaardlogo zonder periode (opgenomen) |
 | Ferencváros | aangeleverd (21-12-2026): logo Ferencvárosi Torna Club, standaardlogo (keuze Dave 21-12-2026; vermoedelijk het huidige logo, de duels waren in 1977-78) |
+| Heracles Almelo | aangeleverd (22-12-2026, bron Logopedia logos.fandom.com/wiki/Heracles_Almelo): AVC Heracles t/m 1959-60, AVC Heracles 1960-61 t/m 1973-74, SC Heracles '74 1974-75 t/m 1998-99, Heracles Almelo (hart) 1999-00 t/m 2014-15, bestaande SVG (schild) vanaf 2015-16; wissel 1999 volgens de club (Logopedia noemt 1998) (opgenomen) |
 | Limburgia | aangeleverd (22-12-2026): embleem Sportvereniging Limburgia, als standaardlogo zonder periode (opgenomen) |
 | NAC | aangeleverd (22-12-2026): schild N.A.C. (zelfde als NAC Breda tot 1968), voor de duels 1915-1944 (opgenomen) |
 | NAC Breda | aangeleverd (22-12-2026): overzicht van alle NAC-logo's; schild N.A.C. (bestaande SVG) t/m 1967-68 en vanaf 2012-13, 'nac' 1968-69 t/m 1973-74, ringen met kroon 1974-75 t/m 1978-79, ringen-variant 1979-80 t/m 1995-96, leeuwenschild 1996-97 t/m 2011-12 (opgenomen) |
