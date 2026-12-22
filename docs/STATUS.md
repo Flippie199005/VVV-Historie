@@ -2052,9 +2052,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   het schild), alleen bij "FC Amsterdam" (1976-77 t/m 1981-82), niet bij "Amsterdam" (BVC Amsterdam 1954-58).
 - **Portret Luc Joordens (clubfotograaf, Erima-shirt, De Koel)** (22-12-2026): `b3328`, gekoppeld aan 2003-04 (zijn enige VVV-seizoen in de
   data), eerste profielfoto van hem.
-- **VVV-logo rode periode** (22-12-2026, aangeleverd als SVG): `b3329`, `site/logos/vvv-venlo-1966-1982.svg` (viewBox strak om het logo),
-  clublogo van VVV-Venlo voor 1966-67 t/m 1981-82: vanaf de naam FC VVV (1-7-1966) tot het volgende logo `b1486` (1982-83). **Dave:**
-  periode bevestigen.
+- **VVV-logo rode periode** (22-12-2026, aangeleverd als SVG): `b3329`, `site/logos/vvv-venlo-1967-1982.svg` (viewBox strak om het logo),
+  clublogo van VVV-Venlo voor 1967-68 t/m 1981-82 (tot het volgende logo `b1486`). Periode bevestigd door Dave, met correctie: na de
+  splitsing (1-7-1966) ging VVV over op rood, maar 1966-67 werd nog in geel gespeeld (standaardlogo).
 - **Portret Robert Janssen (clubfotograaf)** (22-12-2026): `b3327`, nieuw hoofdbeeld (oud portret `b2355` blijft). Janssen staat in de
   data in 1985-86 en 1986-87 bij VVV, binnen de reeks dus alleen 1986-87. Daarmee past de reeks niet in één seizoen: Eijer (`b3322`) wijst
   op 1987-88, Janssen op 1986-87. Twee fotosessies, of een speler die in de data een seizoen mist; Dave beslist.
@@ -2426,7 +2426,7 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 - **Dave – logo's** (56 van de 127 profclubs hebben er geen, telling 21-12-2026 na de aangeleverde logo's): de lijst met reden per club staat
   in `docs/LOGOS-ONTBREKEND.md`; wat niet vrij te vinden is, aanleveren als svg/png (met de meeste duels eerst SVV (27),
   NOAD (18), Fortuna '54 (17), SC Enschede (15), DOS (14)). Ook het VVV-logo per periode: nu één zonder periode
-  (`b0079`, standaard), `b3329` voor 1966-67 t/m 1981-82 en `b1486` voor 1982-83 t/m 1985-86; ontbrekend zijn de andere periodes. Oude logo's van bestaande clubs
+  (`b0079`, standaard), `b3329` voor 1967-68 t/m 1981-82 en `b1486` voor 1982-83 t/m 1985-86; ontbrekend zijn de andere periodes. Oude logo's van bestaande clubs
   komen als `periodes` in `pipeline/clublogos.json` (nu ADO Den Haag 5, MVV Maastricht 3, Ajax 1).
 - **Southall (A/B):** het duel VVV – Southall (10-6-1946) staat nog niet in `data.json` (status `uitslag ontbreekt`). Zodra de uitslag erin
   staat koppel ik de vijf foto's (`b0559`–`b0563`) aan `1946-06-10` en haal ik het punt uit

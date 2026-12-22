@@ -97082,18 +97082,18 @@
   },
   {
    "id": "b3329",
-   "bestand": "logos/vvv-venlo-1966-1982.svg",
+   "bestand": "logos/vvv-venlo-1967-1982.svg",
    "soort": "logo",
-   "bijschrift": "Logo van FC VVV, seizoen 1966-67 t/m 1981-82 (rode periode; kleine variaties niet apart opgenomen)",
+   "bijschrift": "Logo van FC VVV, seizoen 1967-68 t/m 1981-82 (rode periode; kleine variaties niet apart opgenomen)",
    "bron": "VVV-Venlo",
    "toegevoegd": "2026-12-22",
-   "notitie": "Periode afgeleid uit de clubnaam FC VVV (vanaf 1-7-1966) en het volgende logo (b1486, vanaf 1982-83), besluit Dave 22-12-2026.",
+   "notitie": "VVV ging na de splitsing (1-7-1966) over op rood; 1966-67 werd nog in geel gespeeld, het rode logo geldt vanaf 1967-68 (aanwijzing Dave 22-12-2026). Einde bij het volgende logo (b1486, vanaf 1982-83).",
    "koppelingen": [
     {
      "type": "club",
      "id": "VVV-Venlo",
      "rol": "clublogo",
-     "van": "1966-1967",
+     "van": "1967-1968",
      "tot": "1981-1982"
     }
    ]
