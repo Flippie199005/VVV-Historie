@@ -8,6 +8,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Periodetitel 1983-84 (besluit Dave 22-12-2026):** vierde periode, beslist op 6-5-1984 (VVV – FC Twente 4-2), in `periodetitels.json`
+  met `een_bron: true`. Bron: de tv-beelden met de periodestand na afloop. nl.wikipedia (Eerste divisie 1983/84) noemt geen
+  periodekampioenen. Klopt met de data: in de vierde periode (31-3 t/m 12-5-1984) won VVV 6 duels en speelde het 1 keer gelijk, dus 13
+  punten na 7 duels. Het label "Periodetitel" en de erelijst gaan samen. DATAMODEL `periodetitels` aangevuld met `een_bron?`.
 - **Clubkleuren VVV en naamgeschiedenis Heracles (besluit Dave 22-12-2026):** `clubkleuren.json` heeft nu drie perioden zonder overlap:
   geel-zwart 1904-05 t/m 1966-67, rood-wit 1967-68 t/m 1981-82 en geel-zwart vanaf 1982-83. Geel-zwart is voorlopig ("opgave beheer
   22-12-2026"; er was ergens een periode blauw-wit, die nog niet gevonden is). De notitie bij rood-wit zegt nu dat 1966-67 nog geel was.

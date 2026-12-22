@@ -1,4 +1,25 @@
 {
- "_uitleg": "Welke periodetitel VVV won, als dat met twee bronnen bekend is. Gaat als 'periodetitels' mee in site/data.json (seizoen -> lijst). De seizoenen met een periodetitel staan ook in labels.",
- "1982-1983": [{"periode": 3, "beslist": "1983-03-05", "notitie": "Beslist met de 0-2-zege bij SC Cambuur op 5 maart 1983 (zes zeges in zes duels in de derde periode); de titel gaf recht op de nacompetitie.", "bronnen": ["Leeuwarder Courant 1983-03-07 ('Derde periodekampioenschap voor FC VVV', met de periodestand)", "nl.wikipedia – Eerste divisie 1982/83 (nacompetitie): VVV een van de vier periodekampioenen"]}]
+ "_uitleg": "Welke periodetitel VVV won: met twee bronnen, of met één bron op besluit van Dave (een_bron: true). Gaat als 'periodetitels' mee in site/data.json (seizoen -> lijst). De seizoenen met een periodetitel staan ook in labels.",
+ "1982-1983": [
+  {
+   "periode": 3,
+   "beslist": "1983-03-05",
+   "notitie": "Beslist met de 0-2-zege bij SC Cambuur op 5 maart 1983 (zes zeges in zes duels in de derde periode); de titel gaf recht op de nacompetitie.",
+   "bronnen": [
+    "Leeuwarder Courant 1983-03-07 ('Derde periodekampioenschap voor FC VVV', met de periodestand)",
+    "nl.wikipedia – Eerste divisie 1982/83 (nacompetitie): VVV een van de vier periodekampioenen"
+   ]
+  }
+ ],
+ "1983-1984": [
+  {
+   "periode": 4,
+   "beslist": "1984-05-06",
+   "notitie": "Beslist met de 4-2-zege op FC Twente op 6 mei 1984. Volgens de periodestand na afloop had VVV 13 punten uit 7 duels; FC Twente en NAC hadden er 12 uit 8 en waren klaar, en MVV kon met 10 uit 7 niet meer bij VVV komen. VVV won zes van de acht duels in de vierde periode en speelde er één gelijk (31-3 t/m 12-5-1984); de titel gaf recht op de nacompetitie. Eén bron (besluit Dave 22-12-2026): nl.wikipedia (Eerste divisie 1983/84) noemt de periodekampioenen niet.",
+   "bronnen": [
+    "tv-beelden VVV – FC Twente, 6 mei 1984 (periodestand na afloop)"
+   ],
+   "een_bron": true
+  }
+ ]
 }
