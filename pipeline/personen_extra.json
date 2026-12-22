@@ -463,6 +463,46 @@
    ],
    "een_bron": true,
    "notitie": "Voorletter uit het bijschrift van de teamfoto 1943-44 (beeld b0546, Gemeentearchief Venlo: 'P. van Ooyen') en de opstelling van NOAD–VVV 22-8-1943 ('P. van Oyen'); de kranten spellen ook Van Oijen/Van Ooijen. Voornaam onbekend."
+  },
+  "ramaekers": {
+   "naam": "P. Ramakers",
+   "bronnen": [
+    {
+     "naam": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Naam zoals op de kampioensplaat 1922-23 (gedrukt 'P. Ramakers'); de NVC schrijft Ramaekers (5-11-1922) en Ramakers (7-5-1923)."
+  },
+  "klarenbeek": {
+   "naam": "W. Klarenbeek",
+   "bronnen": [
+    {
+     "naam": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voorletter van de kampioensplaat 1922-23 (gedrukt en gesigneerd 'W. Klarenbeek')."
+  },
+  "mansvelders": {
+   "naam": "J. Mansvelder",
+   "bronnen": [
+    {
+     "naam": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Naam zoals op de kampioensplaat 1922-23: gedrukt 'J. Mansvelder' en zo door hemzelf gesigneerd; de kranten schrijven meestal Mansvelders."
+  },
+  "spreeuwenberg": {
+   "naam": "B. Spreeuwenberg",
+   "bronnen": [
+    {
+     "naam": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Voorletter van de kampioensplaat 1922-23 (gedrukt 'B. Spreeuwenberg')."
   }
  }
 }

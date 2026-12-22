@@ -9241,10 +9241,10 @@
    "status": "bevestigd",
    "spelers": [
     "Delsing",
-    "Paes",
+    "Karel Paes",
     "Spreeuwenberg"
    ],
-   "spelers_notitie": "Alleen de doelpuntenmakers worden in het verslag genoemd; opstelling verder onbekend.",
+   "spelers_notitie": "Alleen de doelpuntenmakers worden in het verslag genoemd; opstelling verder onbekend. Paes is K. (Karel) Paes: de Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie) noemt in het elftal van 1922-23 alleen K. Paes.",
    "ev": [
     {
      "v": 0,
@@ -9267,7 +9267,7 @@
       2,
       1
      ],
-     "p": "Paes"
+     "p": "Karel Paes"
     },
     {
      "v": 1,
@@ -9906,7 +9906,7 @@
       2,
       1
      ],
-     "p": "Ramakers"
+     "p": "Ramaekers"
     },
     {
      "v": 0,
@@ -9922,13 +9922,11 @@
       3,
       2
      ],
-     "p": "Ramakers"
+     "p": "Ramaekers"
     }
    ],
    "genoemd": {
     "VVV": [
-     "Klarenbeek",
-     "Ramakers",
      "Delsing (doel)"
     ]
    },
@@ -9951,7 +9949,12 @@
     }
    ],
    "status": "één bron",
-   "een_bron": true
+   "een_bron": true,
+   "spelers": [
+    "Klarenbeek",
+    "Ramaekers"
+   ],
+   "spelers_notitie": "Alleen de spelers die het verslag noemt. Ramakers is de Ramaekers van VVV–VOS 5-11-1922 (de Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie) schrijft P. Ramakers). Doelman Delsing staat in genoemd: de plaat noemt twee Delsings (J. en M.)."
   },
   {
    "seizoen": "1922-1923",
@@ -9977,9 +9980,9 @@
    ],
    "spelers": [
     "Delsing",
-    "Paes"
+    "Karel Paes"
    ],
-   "spelers_notitie": "Alleen de spelers die het verslag noemt.",
+   "spelers_notitie": "Alleen de spelers die het verslag noemt. Paes is K. (Karel) Paes: de Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie) noemt in het elftal van 1922-23 alleen K. Paes.",
    "ev": [
     {
      "v": 1,
@@ -53839,7 +53842,8 @@
    "bron": {
     "naam": "voetbalarchieven.nl – lagere-klassen-zuid-1922-1923 1922-1923",
     "url": "https://www.voetbalarchieven.nl/competitie/lagere-klassen-zuid-1922-1923/"
-   }
+   },
+   "notitie": "Het kampioenschap van de 2e klasse Zuid, afdeling B (NVB) staat ook op de Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie): 'Eerste elftal VVV kampioen 1922-'23 IIe klas Zuid NVB afd. B', met J. Tilmans, J. Delsing, A. Schmitz, J. Deltrap, P. Ramakers, S. Heger, K. Paes, W. Klarenbeek, J. Mansvelder, M. Delsing en B. Spreeuwenberg."
   },
   "1923-1924": {
    "competitie": "2e klasse B",

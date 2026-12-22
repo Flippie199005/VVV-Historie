@@ -623,6 +623,24 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Kampioensplaat 1922-23 (22-12-2026, opdracht Dave; bron: "Kampioensplaat Eerste elftal VVV 1922-'23", privécollectie): "Eerste elftal VVV
+  kampioen 1922-'23 IIe klas Zuid NVB afd. B", 11 portretten met gedrukte naam en handtekening.
+  - **Gekoppeld:** J. Tilmans = `j-tilmans` (gedrukt "J. Tilmans", handtekening "J. Tilmans"), S. Heger = `s-heger`, K. Paes = `karel-paes`
+    (handtekening "H. K. Paes"), W. Klarenbeek = `klarenbeek`, J. Mansvelder = `mansvelders`, B. Spreeuwenberg = `spreeuwenberg`,
+    P. Ramakers = `ramaekers`. Weergavenamen in `personen_extra.json` (één bron): W. Klarenbeek, J. Mansvelder (zo gesigneerd),
+    B. Spreeuwenberg, P. Ramakers.
+  - **"Paes" 1922-23 is Karel Paes** (de plaat noemt alleen K. Paes): BVV 2–VVV 3-12-1922 en VVV–Eindhoven 10-5-1923 staan nu op
+    `karel-paes`; `paes` is niet meer in gebruik. Daarmee is de vraag "Karel Paes los van Paes (1922-23)" (blok 1926-27) beantwoord; of
+    H. Paes (1913-14) dezelfde is ("H. K." in de handtekening), blijft open.
+  - VVV–MVV 6-5-1923: Klarenbeek en Ramakers (= Ramaekers) uit `genoemd` naar `spelers`; "Delsing (doel)" blijft in `genoemd`.
+  - **Niet gekoppeld:** J. Delsing en M. Delsing (de plaat bevestigt twee Delsings; welke de doelpuntenmaker `delsing` is, staat
+    nergens. Aanwijzing, geen bewijs: J. Delsing draagt als enige een effen shirt (keeper?) en een J. Delsing stond in 1914 in het doel;
+    dan is `delsing` M. Delsing. Vraag aan Dave). A. Schmitz en J. Deltrap komen in geen enkel duel voor en hebben geen persoons-ID.
+  - **Selectie:** J. Tilmans, S. Heger, A. Schmitz, J. Deltrap en J. Delsing staan niet in de selectie 1922-23: die komt alleen uit
+    gespeelde duels. Een selectie zonder duel kan alleen via het beheerscherm (selectie-actie "toevoegen", `pipeline/beheer/`), en daar
+    alleen voor bestaande persoons-ID's. Niets kunstmatigs toegevoegd.
+  - **Tijdlijn 1922-23:** de regel "Kampioen van de 2e klasse Zuid B" staat er al. De regel "Seizoen 1922-1923: VVV speelt in de 2e klasse
+    Zuid B (degradatie)" klopt inhoudelijk: VVV werd 11e van 11 in de 1e klasse Zuid 1921-22. Plaat als notitie bij de stand 1922-23.
 - Namen en opstellingen uit fotobijschriften (20-12-2026, opdracht Dave; klaargezet door E onder *Klaar voor andere chat*, daarmee afgehandeld):
   - **Weergavenamen** in `personen_extra.json` (ID ongewijzigd, `een_bron: true`, bron = bijschrift met beeld-id): `carlier` = Bart Carlier
     (b0567; kranten "B. Carlier" 1948 en 1951, verder geen andere voorletter in 1943-52), `sampers` = Jan Sampers (b0567), `joosten` = Boy
@@ -1449,6 +1467,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **E – kampioensplaat 1922-23, portretten (22-12-2026):** blad 1 boven l.n.r. J. Tilmans `j-tilmans`, J. Delsing (geen ID),
+  A. Schmitz (geen ID); onder J. Deltrap (geen ID), P. Ramakers `ramaekers`, S. Heger `s-heger`. Blad 2 boven K. Paes `karel-paes`,
+  B. Spreeuwenberg `spreeuwenberg`; onder W. Klarenbeek `klarenbeek`, J. Mansvelder `mansvelders`, M. Delsing (geen ID; mogelijk
+  `delsing`, wacht op Dave).
+- **C – tijdlijn 1922-23:** "Seizoen 1922-1923: VVV speelt in de 2e klasse Zuid B (degradatie)" naast "Kampioen" leest verwarrend.
+  Voorstel voor `build_stats.py`: "na degradatie" of de degradatie bij het eind van 1921-22 zetten. Inhoudelijk klopt het (11e van 11).
 - **E – koppelingen op foto's (20-12-2026):** nieuwe persoons-ID's `sjraar-brinkman` en `jan-holthuysen` (b0567, b0569 "Jan Holthuysen");
   "Albers" op b1351 = `alberts`; b1527 "Holthuijzen scoort" (VVV–Tegelen 11-12-1938) = `holthuysen`, die in de data de 1-0 en 2-0 maakt.
   `schreurs` heeft (nog) geen voornaam; "Bèr Schreurs" op b0567 blijft wel `schreurs`.
