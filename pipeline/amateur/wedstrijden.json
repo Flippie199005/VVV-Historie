@@ -34085,6 +34085,39 @@
    "status": "bevestigd"
   },
   {
+   "seizoen": "1947-1948",
+   "d": "1947-08-31",
+   "tp": "A",
+   "c": "V",
+   "h": 0,
+   "o": "HVV (Den Haag)",
+   "gf": 0,
+   "ga": 1,
+   "plaats": "Rotterdam",
+   "soort": "toernooi",
+   "toernooi": "Zilveren Bal",
+   "rd": "2e ronde",
+   "duur": 60,
+   "bronnen": [
+    {
+     "naam": "Het vrije volk",
+     "datum": "1947-09",
+     "rubriek": "Zilveren Bal: \"In de voorwedstrijden, die 's morgens gehouden werden, moest het dappere V.V.V. de eer aan 'n sterk verdedigend H.V.V. laten, hoewel het drie kwart van de wedstrijd in de aanval was geweest (0—1).\"",
+     "delpher": "ddd:010949785:mpeg21:a0033",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010949785:mpeg21:a0033",
+     "velden": [
+      "uitslag",
+      "verslag"
+     ]
+    }
+   ],
+   "status": "één bron",
+   "een_bron": true,
+   "datum_notitie": "Datum: de zondag na VVV–Feijenoord 24-8-1947 (Dave). Het nummer van Het vrije volk is van tussen 25-8 en 3-9-1947, vermoedelijk maandag 1-9-1947 (niet nagekeken: Delpher niet bereikbaar).",
+   "note": "Zilveren Bal 1947, volgende ronde na de zege op Feijenoord, in de voorwedstrijden 's morgens in Rotterdam. VVV was drie kwart van de wedstrijd in de aanval maar verloor van een sterk verdedigend H.V.V. (aangenomen: HVV uit Den Haag). Gespeeld over 2x30 minuten (regel Zilveren Bal, Dave 22-12-2026).",
+   "spelers_notitie": "Geen opstelling bekend."
+  },
+  {
    "seizoen": "1949-1950",
    "competitie": "KNVB-beker",
    "tp": "A",
@@ -38850,6 +38883,17 @@
       "opstelling",
       "doelpunten"
      ]
+    },
+    {
+     "naam": "Bredasche Courant",
+     "datum": "1947-08",
+     "rubriek": "verslag Zilveren Bal (VVV–Feijenoord)",
+     "delpher": "MMSAB03:000068161:mpeg21:a0051",
+     "url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAB03:000068161:mpeg21:a0051",
+     "velden": [
+      "doelpunten",
+      "ruststand"
+     ]
     }
    ],
    "spelers": [
@@ -38869,15 +38913,43 @@
      "H. Deckers"
     ]
    },
-   "spelers_notitie": "Opstelling volgens het krantenverslag: Brinkman; Holthuysen, Schreurs; Van Ooyen, L. Deckers, Joosten; Kliphuis, Backus, H. Deckers, Nass, Carlier. Namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd. Scoreverloop (ev) onvolledig: alleen de doelpunten van Gijs Nass zijn ingevoerd.",
+   "spelers_notitie": "Opstelling volgens het krantenverslag: Brinkman; Holthuysen, Schreurs; Van Ooyen, L. Deckers, Joosten; Kliphuis, Backus, H. Deckers, Nass, Carlier. Namen die niet eenduidig aan één speler te koppelen zijn, staan in genoemd.",
    "ev": [
     {
      "v": 1,
+     "s": [
+      1,
+      0
+     ],
      "p": "Gijs Nass"
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "v": 0,
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "v": 1,
+     "s": [
+      2,
+      2
+     ],
+     "p": "Backus"
     }
    ],
    "status": "bevestigd",
-   "note": "Zilveren Bal 1947 op het Sparta-terrein in Rotterdam. Na 2-2 won VVV na strafschoppen."
+   "note": "Zilveren Bal 1947 op het Sparta-terrein in Rotterdam. Na 2-2 won VVV na strafschoppen. Scoreverloop volgens de Bredasche Courant, de enige krant die beide VVV-doelpunten beschrijft: Nass 1-0, Feijenoord 1-1 en 1-2 (ruststand 1-2, makers niet genoemd), Backus 2-2. De verhalen in de kranten verschillen. In de strafschoppenserie benutte VVV drie strafschoppen; het aantal van Feijenoord is niet bekend. Gespeeld over 2x30 minuten (regel Zilveren Bal, Dave 22-12-2026).",
+   "ht": "1-2",
+   "duur": 60
   },
   {
    "seizoen": "1947-1948",
@@ -41714,7 +41786,8 @@
     }
    ],
    "status": "bevestigd",
-   "note": "Zilveren Bal 1949 in Rotterdam. Na 1-1 ging VVV door na strafschoppen."
+   "note": "Zilveren Bal 1949 in Rotterdam. Na 1-1 ging VVV door na strafschoppen. Gespeeld over 2x30 minuten (regel Zilveren Bal, Dave 22-12-2026).",
+   "duur": 60
   },
   {
    "seizoen": "1949-1950",
@@ -41750,7 +41823,8 @@
    "spelers_notitie": "Gijs Nass volgens de krant: Zilveren Bal, tweede ronde. Nass in een aanval met Carlier en Backus. Verder alleen de VVV-spelers die eerder al waren ingevoerd; opstelling onvolledig.",
    "status": "één bron",
    "een_bron": true,
-   "note": "Zilveren Bal 1949, tweede ronde."
+   "note": "Zilveren Bal 1949, tweede ronde. Gespeeld over 2x30 minuten (regel Zilveren Bal, Dave 22-12-2026).",
+   "duur": 60
   },
   {
    "seizoen": "1949-1950",
@@ -45565,7 +45639,8 @@
     }
    ],
    "status": "bevestigd",
-   "note": "Zilveren Bal 1951 in Rotterdam ('t Gooi–VVV 1-4)."
+   "note": "Zilveren Bal 1951 in Rotterdam ('t Gooi–VVV 1-4). Gespeeld over 2x30 minuten (regel Zilveren Bal, Dave 22-12-2026).",
+   "duur": 60
   },
   {
    "seizoen": "1951-1952",
@@ -45612,7 +45687,8 @@
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Zilveren Bal 1951, tweede ronde."
+   "note": "Zilveren Bal 1951, tweede ronde. Gespeeld over 2x30 minuten (regel Zilveren Bal, Dave 22-12-2026).",
+   "duur": 60
   },
   {
    "seizoen": "1951-1952",
@@ -49653,8 +49729,9 @@
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Zilveren Bal 1953 in Rotterdam: VVV verloor in de eerste ronde. Schatorjé maakte de 1-1; doelman Van Alkemade.",
-   "spelers_notitie": "Geen opstelling gevonden; of Gijs Nass meespeelde is onbekend."
+   "note": "Zilveren Bal 1953 in Rotterdam: VVV verloor in de eerste ronde. Schatorjé maakte de 1-1; doelman Van Alkemade. Gespeeld over 2x30 minuten (regel Zilveren Bal, Dave 22-12-2026).",
+   "spelers_notitie": "Geen opstelling gevonden; of Gijs Nass meespeelde is onbekend.",
+   "duur": 60
   },
   {
    "seizoen": "1953-1954",
