@@ -31,7 +31,7 @@ function unpack(d){
 function prep(d){
   D=d;M=d.matches;P=d.players.map((p,i)=>({...p,i}));
   M.forEach((m,i)=>{m.id=i;m.am=m.tp==='A';m.cnt=!m.am&&OFF.has(m.c);m.fr=m.c==='V';
-    m.res=m.gf==null?'':m.gf>m.ga?'W':m.gf<m.ga?'V':'G';m.y=+m.d.slice(0,4);m.md=m.d.slice(5);
+    m.res=m.gf==null||m.gestaakt?'':m.gf>m.ga?'W':m.gf<m.ga?'V':'G';m.y=+m.d.slice(0,4);m.md=m.d.slice(5);
     m.opp=m.n.split(' - ')[m.h?1:0]});
   ST=(d.staff||[]).map((x,i)=>({...x,i}));SP={};for(const x of ST)(SP[x.n]=SP[x.n]||[]).push(x);
 }

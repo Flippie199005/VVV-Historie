@@ -1832,6 +1832,11 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Gestaakte duels zonder W/G/V-bolletje (22-12-2026, besluit Dave: geen eindstand): `prep` zet geen resultaat bij `gestaakt`, dus geen
+  bolletje in lijsten, niet in het resultaatfilter en niet in de optelling van gefilterde rijen; uitslag/stand en de tag "gestaakt" blijven.
+- Spelers met `zonder_duel` (22-12-2026, punt van C): spelerspagina met label Speler, "Stond bij de selectie van <seizoen>; geen officieel
+  duel bekend" en de bron uit `stats.json` → `seizoenen[s].selectie[].bronnen`; in de selectie de kaart "geen duel bekend · volgens een
+  bron" (bron als tooltip) en onder de selectie een regel met die bronnen. Alleen weergave. Controles in `test_claude.js`. BUILD 2026-12-22-2.
 - Gestaakte duels (22-12-2026, besluit Dave; punt van C): bij `gestaakt` toont de site de soort uit `c_orig` met het oormerk
   "gestaakt" (bijv. "Competitie · Eredivisie · gestaakt"; amateurduel: "2e Klasse B Zuid · gestaakt"), in lijsten een tag "gestaakt"
   in plaats van "telt niet mee", op de wedstrijdpagina "gestaakt" in plaats van de uitslagregel en bij `overgespeeld` de regel
