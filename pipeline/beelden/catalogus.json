@@ -96483,8 +96483,8 @@
   },
   {
    "id": "b3311",
-   "bestand": "foto/ferencvaros-vvv-1978-05-28.jpg",
-   "thumb": "foto/ferencvaros-vvv-1978-05-28_t.jpg",
+   "bestand": "web/b3311.jpg",
+   "thumb": "thumb/b3311.jpg",
    "soort": "teamfoto",
    "datum": "1978-05-28",
    "bijschrift": "Het elftal van VVV in paarse shirts met witte V-hals voor het Intertoto-duel Ferencváros – VVV (2-1) in Boedapest, 28 mei 1978. Zeven spelers staand (de aanvoerder met band links, de keeper in groen rechts), vier gehurkt. Herkend: staand 2e van links Ger van Rosmalen, 3e van links Mikan Jovanovic, meest rechts Eddy Sobczak; gehurkt 2e van rechts Piet Pala.",
@@ -96520,7 +96520,15 @@
      "id": "piet-pala",
      "positie": "gehurkt, 3e van links"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3311.jpg",
+   "sha256": "500bf96433326a78f3a2e2e9a64684a47f55a88a34b00d6b7f5295e779d22ffa",
+   "formaat": {
+    "breed": 1673,
+    "hoog": 1080
+   },
+   "aangeleverd_als": "foto/ferencvaros-vvv-1978-05-28.jpg"
   }
  ]
 }
