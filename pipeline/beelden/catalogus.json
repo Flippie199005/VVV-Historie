@@ -749,8 +749,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "ger-van-rosmalen",
-     "hoofd": true
+     "id": "ger-van-rosmalen"
     }
    ],
    "opslag": "r2",
@@ -68479,8 +68478,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "chris-burhenne",
-     "hoofd": true
+     "id": "chris-burhenne"
     }
    ]
   },
@@ -72757,8 +72755,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "john-lammers",
-     "hoofd": true
+     "id": "john-lammers"
     }
    ]
   },
@@ -73108,8 +73105,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "raymond-libregts",
-     "hoofd": true
+     "id": "raymond-libregts"
     }
    ]
   },
@@ -73359,8 +73355,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "jos-luhukay",
-     "hoofd": true
+     "id": "jos-luhukay"
     }
    ]
   },
@@ -75658,8 +75653,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "jos-rutten",
-     "hoofd": true
+     "id": "jos-rutten"
     }
    ]
   },
@@ -96561,6 +96555,188 @@
     "hoog": 941
    },
    "aangeleverd_als": "foto/vvv-feijenoord-1947-08-24.jpg"
+  },
+  {
+   "id": "b3313",
+   "bestand": "foto/jos-luhukay-vvv-1986-88.jpg",
+   "thumb": "foto/jos-luhukay-vvv-1986-88_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Jos Luhukay in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+   "bron": "VVV-Venlo (clubfotograaf)",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Seizoen afgeleid, niet uit een bijschrift: de zeven spelers uit deze reeks (Luhukay, Rutten, Van Rosmalen, Burhenne, Van Berge Henegouwen, Lammers, Libregts) speelden alleen in 1986-87 en 1987-88 samen bij VVV (Eredivisie); welk van de twee is niet te zeggen.",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "jos-luhukay",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3314",
+   "bestand": "foto/jos-rutten-vvv-1986-88.jpg",
+   "thumb": "foto/jos-rutten-vvv-1986-88_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Jos Rutten in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+   "bron": "VVV-Venlo (clubfotograaf)",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Seizoen afgeleid, niet uit een bijschrift: de zeven spelers uit deze reeks (Luhukay, Rutten, Van Rosmalen, Burhenne, Van Berge Henegouwen, Lammers, Libregts) speelden alleen in 1986-87 en 1987-88 samen bij VVV (Eredivisie); welk van de twee is niet te zeggen.",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "jos-rutten",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3315",
+   "bestand": "foto/ger-van-rosmalen-vvv-1986-88.jpg",
+   "thumb": "foto/ger-van-rosmalen-vvv-1986-88_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Ger van Rosmalen in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+   "bron": "VVV-Venlo (clubfotograaf)",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Seizoen afgeleid, niet uit een bijschrift: de zeven spelers uit deze reeks (Luhukay, Rutten, Van Rosmalen, Burhenne, Van Berge Henegouwen, Lammers, Libregts) speelden alleen in 1986-87 en 1987-88 samen bij VVV (Eredivisie); welk van de twee is niet te zeggen.",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "ger-van-rosmalen",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3316",
+   "bestand": "foto/chris-burhenne-vvv-1986-88.jpg",
+   "thumb": "foto/chris-burhenne-vvv-1986-88_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Chris Burhenne in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+   "bron": "VVV-Venlo (clubfotograaf)",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Seizoen afgeleid, niet uit een bijschrift: de zeven spelers uit deze reeks (Luhukay, Rutten, Van Rosmalen, Burhenne, Van Berge Henegouwen, Lammers, Libregts) speelden alleen in 1986-87 en 1987-88 samen bij VVV (Eredivisie); welk van de twee is niet te zeggen.",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "chris-burhenne",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3317",
+   "bestand": "foto/edwin-van-berge-henegouwen-vvv-1986-88.jpg",
+   "thumb": "foto/edwin-van-berge-henegouwen-vvv-1986-88_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Edwin van Berge Henegouwen in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+   "bron": "VVV-Venlo (clubfotograaf)",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Seizoen afgeleid, niet uit een bijschrift: de zeven spelers uit deze reeks (Luhukay, Rutten, Van Rosmalen, Burhenne, Van Berge Henegouwen, Lammers, Libregts) speelden alleen in 1986-87 en 1987-88 samen bij VVV (Eredivisie); welk van de twee is niet te zeggen. Onderrand met een vaag watermerk weggesneden (onder de kin, gezicht onaangetast).",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "edwin-van-berge-henegouwen",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3318",
+   "bestand": "foto/john-lammers-vvv-1986-88.jpg",
+   "thumb": "foto/john-lammers-vvv-1986-88_t.jpg",
+   "soort": "portret",
+   "bijschrift": "John Lammers in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+   "bron": "VVV-Venlo (clubfotograaf)",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Seizoen afgeleid, niet uit een bijschrift: de zeven spelers uit deze reeks (Luhukay, Rutten, Van Rosmalen, Burhenne, Van Berge Henegouwen, Lammers, Libregts) speelden alleen in 1986-87 en 1987-88 samen bij VVV (Eredivisie); welk van de twee is niet te zeggen.",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "john-lammers",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3319",
+   "bestand": "foto/raymond-libregts-vvv-1986-88.jpg",
+   "thumb": "foto/raymond-libregts-vvv-1986-88_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Raymond Libregts in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+   "bron": "VVV-Venlo (clubfotograaf)",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Seizoen afgeleid, niet uit een bijschrift: de zeven spelers uit deze reeks (Luhukay, Rutten, Van Rosmalen, Burhenne, Van Berge Henegouwen, Lammers, Libregts) speelden alleen in 1986-87 en 1987-88 samen bij VVV (Eredivisie); welk van de twee is niet te zeggen.",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "raymond-libregts",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
   }
  ]
 }

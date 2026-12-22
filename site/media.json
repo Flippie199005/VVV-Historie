@@ -688,14 +688,6 @@
     "bron": "archief VVV-Venlo"
    }
   ],
-  "Ger van Rosmalen": [
-   {
-    "src": "https://beeld.goodoldvenlo.nl/web/b0033.jpg",
-    "thumb": "https://beeld.goodoldvenlo.nl/thumb/b0033.jpg",
-    "caption": "Ger van Rosmalen · Foto: archief VVV-Venlo",
-    "bron": "archief VVV-Venlo"
-   }
-  ],
   "Dick Advocaat": [
    {
     "src": "https://beeld.goodoldvenlo.nl/web/b0034.jpg",
@@ -1663,14 +1655,6 @@
     "src": "https://beeld.goodoldvenlo.nl/web/b2233.jpg",
     "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2233.jpg",
     "caption": "Roel Buikema · Foto: VVV-Venlo",
-    "bron": "VVV-Venlo"
-   }
-  ],
-  "Chris Burhenne": [
-   {
-    "src": "https://beeld.goodoldvenlo.nl/web/b2234.jpg",
-    "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2234.jpg",
-    "caption": "Chris Burhenne · Foto: VVV-Venlo",
     "bron": "VVV-Venlo"
    }
   ],
@@ -2986,14 +2970,6 @@
     "bron": "VVV-Venlo"
    }
   ],
-  "John Lammers": [
-   {
-    "src": "https://beeld.goodoldvenlo.nl/web/b2405.jpg",
-    "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2405.jpg",
-    "caption": "John Lammers · Foto: VVV-Venlo",
-    "bron": "VVV-Venlo"
-   }
-  ],
   "Michel Langerak": [
    {
     "src": "https://beeld.goodoldvenlo.nl/web/b2406.jpg",
@@ -3098,14 +3074,6 @@
     "bron": "VVV-Venlo"
    }
   ],
-  "Raymond Libregts": [
-   {
-    "src": "https://beeld.goodoldvenlo.nl/web/b2419.jpg",
-    "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2419.jpg",
-    "caption": "Raymond Libregts · Foto: VVV-Venlo",
-    "bron": "VVV-Venlo"
-   }
-  ],
   "Roël Liefden": [
    {
     "src": "https://beeld.goodoldvenlo.nl/web/b2420.jpg",
@@ -3175,14 +3143,6 @@
     "src": "https://beeld.goodoldvenlo.nl/web/b2428.jpg",
     "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2428.jpg",
     "caption": "Heinz Lowin · Foto: VVV-Venlo",
-    "bron": "VVV-Venlo"
-   }
-  ],
-  "Jos Luhukay": [
-   {
-    "src": "https://beeld.goodoldvenlo.nl/web/b2429.jpg",
-    "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2429.jpg",
-    "caption": "Jos Luhukay · Foto: VVV-Venlo",
     "bron": "VVV-Venlo"
    }
   ],
@@ -3855,14 +3815,6 @@
     "src": "https://beeld.goodoldvenlo.nl/web/b2520.jpg",
     "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2520.jpg",
     "caption": "Humphrey Rudge · Foto: VVV-Venlo",
-    "bron": "VVV-Venlo"
-   }
-  ],
-  "Jos Rutten": [
-   {
-    "src": "https://beeld.goodoldvenlo.nl/web/b2521.jpg",
-    "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2521.jpg",
-    "caption": "Jos Rutten · Foto: VVV-Venlo",
     "bron": "VVV-Venlo"
    }
   ],
@@ -5121,6 +5073,62 @@
     "caption": "Gerrit Schencke (Gerhard Schenke)",
     "bron": "SKV Regensburg, clubblad/PDF",
     "bron_url": "https://skv-regensburg.de/AZB%20Unbenannt.pdf"
+   }
+  ],
+  "Jos Luhukay": [
+   {
+    "src": "foto/jos-luhukay-vvv-1986-88.jpg",
+    "thumb": "foto/jos-luhukay-vvv-1986-88_t.jpg",
+    "caption": "Jos Luhukay in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+    "bron": "VVV-Venlo (clubfotograaf)"
+   }
+  ],
+  "Jos Rutten": [
+   {
+    "src": "foto/jos-rutten-vvv-1986-88.jpg",
+    "thumb": "foto/jos-rutten-vvv-1986-88_t.jpg",
+    "caption": "Jos Rutten in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+    "bron": "VVV-Venlo (clubfotograaf)"
+   }
+  ],
+  "Ger van Rosmalen": [
+   {
+    "src": "foto/ger-van-rosmalen-vvv-1986-88.jpg",
+    "thumb": "foto/ger-van-rosmalen-vvv-1986-88_t.jpg",
+    "caption": "Ger van Rosmalen in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+    "bron": "VVV-Venlo (clubfotograaf)"
+   }
+  ],
+  "Chris Burhenne": [
+   {
+    "src": "foto/chris-burhenne-vvv-1986-88.jpg",
+    "thumb": "foto/chris-burhenne-vvv-1986-88_t.jpg",
+    "caption": "Chris Burhenne in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+    "bron": "VVV-Venlo (clubfotograaf)"
+   }
+  ],
+  "Edwin van Berge Henegouwen": [
+   {
+    "src": "foto/edwin-van-berge-henegouwen-vvv-1986-88.jpg",
+    "thumb": "foto/edwin-van-berge-henegouwen-vvv-1986-88_t.jpg",
+    "caption": "Edwin van Berge Henegouwen in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+    "bron": "VVV-Venlo (clubfotograaf)"
+   }
+  ],
+  "John Lammers": [
+   {
+    "src": "foto/john-lammers-vvv-1986-88.jpg",
+    "thumb": "foto/john-lammers-vvv-1986-88_t.jpg",
+    "caption": "John Lammers in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+    "bron": "VVV-Venlo (clubfotograaf)"
+   }
+  ],
+  "Raymond Libregts": [
+   {
+    "src": "foto/raymond-libregts-vvv-1986-88.jpg",
+    "thumb": "foto/raymond-libregts-vvv-1986-88_t.jpg",
+    "caption": "Raymond Libregts in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+    "bron": "VVV-Venlo (clubfotograaf)"
    }
   ],
   "Fritz Kleinheuer": [

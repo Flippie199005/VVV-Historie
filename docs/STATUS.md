@@ -2046,6 +2046,12 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Zeven spelersportretten van de clubfotograaf** (22-12-2026, aangeleverd; bron "VVV-Venlo (clubfotograaf)", gepubliceerd): `b3313` Jos
+  Luhukay, `b3314` Jos Rutten, `b3315` Ger van Rosmalen, `b3316` Chris Burhenne, `b3317` Edwin van Berge Henegouwen, `b3318` John Lammers,
+  `b3319` Raymond Libregts; elk het nieuwe hoofdbeeld (bij de zes die er een hadden is `hoofd` van het oude portret gehaald: b2429, b2521,
+  b0033, b2234, b2405, b2419; die blijven in de beeldbank). Seizoen: de zeven speelden alleen in 1986-87 en 1987-88 samen bij VVV, dus gekoppeld aan beide seizoenen, zonder
+  datum. Bij Van Berge Henegouwen de onderrand met het vage watermerk weggesneden (onder de kin). Tag "Keuken Kampioen Divisie": blijft
+  zoals hij is (Dave 22-12-2026).
 - **Video-tags opgeschoond** (aanwijzing Dave 22-12-2026): `b2970` (NAC Breda – VVV-Venlo 8-4-2022) "sfeerbeelden" → "samenvatting" plus
   tag "Keuken Kampioen Divisie", bijschrift "Samenvatting (2 min. 03) …"; `b2664` (FC Omniworld – VVV-Venlo 2008) tag "RTL7" weg (blijft in
   de bron). Ook "highlights" (`b2697`) en "hoogtepunten" (`b2729`) → "samenvatting" (aanvulling Dave).
