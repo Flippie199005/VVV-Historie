@@ -1410,14 +1410,6 @@
     "bron": "VVV-Venlo"
    }
   ],
-  "Frank Berghuis": [
-   {
-    "src": "https://beeld.goodoldvenlo.nl/web/b2201.jpg",
-    "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2201.jpg",
-    "caption": "Frank Berghuis · Foto: VVV-Venlo",
-    "bron": "VVV-Venlo"
-   }
-  ],
   "Steven Berghuis": [
    {
     "src": "https://beeld.goodoldvenlo.nl/web/b2202.jpg",
@@ -1943,14 +1935,6 @@
     "src": "https://beeld.goodoldvenlo.nl/web/b2273.jpg",
     "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2273.jpg",
     "caption": "Marc Eberle · Foto: VVV-Venlo",
-    "bron": "VVV-Venlo"
-   }
-  ],
-  "René Eijer": [
-   {
-    "src": "https://beeld.goodoldvenlo.nl/web/b2274.jpg",
-    "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2274.jpg",
-    "caption": "René Eijer · Foto: VVV-Venlo",
     "bron": "VVV-Venlo"
    }
   ],
@@ -4418,14 +4402,6 @@
     "bron": "VVV-Venlo"
    }
   ],
-  "Bert Verhagen": [
-   {
-    "src": "https://beeld.goodoldvenlo.nl/web/b2605.jpg",
-    "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2605.jpg",
-    "caption": "Bert Verhagen · Foto: VVV-Venlo",
-    "bron": "VVV-Venlo"
-   }
-  ],
   "Ruud Verhappen": [
    {
     "src": "https://beeld.goodoldvenlo.nl/web/b2606.jpg",
@@ -5128,6 +5104,30 @@
     "src": "https://beeld.goodoldvenlo.nl/web/b3321.jpg",
     "thumb": "https://beeld.goodoldvenlo.nl/thumb/b3321.jpg",
     "caption": "Remy Reynierse in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+    "bron": "VVV-Venlo (clubfotograaf)"
+   }
+  ],
+  "René Eijer": [
+   {
+    "src": "foto/rene-eijer-vvv-1987-88.jpg",
+    "thumb": "foto/rene-eijer-vvv-1987-88_t.jpg",
+    "caption": "René Eijer in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+    "bron": "VVV-Venlo (clubfotograaf)"
+   }
+  ],
+  "Frank Berghuis": [
+   {
+    "src": "foto/frank-berghuis-vvv-1986-88.jpg",
+    "thumb": "foto/frank-berghuis-vvv-1986-88_t.jpg",
+    "caption": "Frank Berghuis in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+    "bron": "VVV-Venlo (clubfotograaf)"
+   }
+  ],
+  "Bert Verhagen": [
+   {
+    "src": "foto/bert-verhagen-vvv-1986-88.jpg",
+    "thumb": "foto/bert-verhagen-vvv-1986-88_t.jpg",
+    "caption": "Bert Verhagen in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
     "bron": "VVV-Venlo (clubfotograaf)"
    }
   ],

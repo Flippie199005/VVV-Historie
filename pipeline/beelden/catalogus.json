@@ -67653,8 +67653,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "frank-berghuis",
-     "hoofd": true
+     "id": "frank-berghuis"
     }
    ]
   },
@@ -69478,8 +69477,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "rene-eijer",
-     "hoofd": true
+     "id": "rene-eijer"
     }
    ]
   },
@@ -77750,8 +77748,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "bert-verhagen",
-     "hoofd": true
+     "id": "bert-verhagen"
     }
    ]
   },
@@ -96859,6 +96856,80 @@
     "hoog": 712
    },
    "aangeleverd_als": "foto/remy-reynierse-vvv-1986-88.jpg"
+  },
+  {
+   "id": "b3322",
+   "bestand": "foto/rene-eijer-vvv-1987-88.jpg",
+   "thumb": "foto/rene-eijer-vvv-1987-88_t.jpg",
+   "soort": "portret",
+   "bijschrift": "René Eijer in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+   "bron": "VVV-Venlo (clubfotograaf)",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Hoort bij de reeks van 1986-88 (zelfde achtergrond). René Eijer staat in de data in 1987-88 en 1988-89 bij VVV; binnen de reeks dus alleen 1987-88, daaraan gekoppeld.",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "rene-eijer",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3323",
+   "bestand": "foto/frank-berghuis-vvv-1986-88.jpg",
+   "thumb": "foto/frank-berghuis-vvv-1986-88_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Frank Berghuis in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+   "bron": "VVV-Venlo (clubfotograaf)",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Seizoen afgeleid, niet uit een bijschrift: de zeven spelers uit deze reeks (Luhukay, Rutten, Van Rosmalen, Burhenne, Van Berge Henegouwen, Lammers, Libregts) speelden alleen in 1986-87 en 1987-88 samen bij VVV (Eredivisie); welk van de twee is niet te zeggen. Frank Berghuis speelde in beide seizoenen bij VVV.",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "frank-berghuis",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3324",
+   "bestand": "foto/bert-verhagen-vvv-1986-88.jpg",
+   "thumb": "foto/bert-verhagen-vvv-1986-88_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Bert Verhagen in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+   "bron": "VVV-Venlo (clubfotograaf)",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Seizoen afgeleid, niet uit een bijschrift: de zeven spelers uit deze reeks (Luhukay, Rutten, Van Rosmalen, Burhenne, Van Berge Henegouwen, Lammers, Libregts) speelden alleen in 1986-87 en 1987-88 samen bij VVV (Eredivisie); welk van de twee is niet te zeggen. Bert Verhagen speelde in beide seizoenen bij VVV.",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "bert-verhagen",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
   }
  ]
 }

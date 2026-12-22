@@ -2048,6 +2048,10 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Portretten René Eijer, Frank Berghuis en Bert Verhagen (clubfotograaf)** (22-12-2026): `b3323` Frank Berghuis en `b3324` Bert
+  Verhagen (beiden 1986-87 en 1987-88 bij VVV, oude portretten `b2201` en `b2605` blijven), `b3322` René Eijer, geel shirt, nieuw hoofdbeeld (oud portret `b2274` blijft). Eijer staat in
+  de data in 1987-88 en 1988-89 bij VVV; binnen de reeks 1986-88 dus alleen 1987-88, daaraan gekoppeld. Als de hele reeks één fotosessie is,
+  wijst dat op 1987-88 (nu hangen de andere portretten aan 1986-87 en 1987-88); niet aangepast, Dave beslist.
 - **Nog twee portretten van de clubfotograaf** (22-12-2026): `b3321` Remy Reynierse (geel shirt, 1986-87 en 1987-88 zoals de reeks; oud
   portret `b2158` blijft) en `b3320` Rik Laurs (blauw keepersshirt; oud portret `b2409` blijft). Laurs staat in de data alleen in 1988-89 en
   1990-91 bij VVV, dus aan die seizoenen gekoppeld, niet aan 1986-88. Beide nieuw hoofdbeeld. De jarig-test (melding voor C) is door D
