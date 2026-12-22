@@ -57,3 +57,6 @@ T. Hol|V
 # 18-12-2026 (chat A): Marilia (Reginaldo de Santana), centrale verdediger volgens Transfermarkt, Wikipedia (nl/en) en BDFutbol;
 # de clubsite noemt hem "de Braziliaanse verdediger". Naam zoals in de bronbestanden (weergavenaam "Marilia" via personen_extra.json).
 -- Marilia|V
+# 22-12-2026 (chat A): Gerrit Schencke, "Halbstürmer" (binnenspeler) volgens SKV Regensburg (Wir stellen vor - Gerhard Schenke); besluit Dave 22-12-2026.
+# Wikipedia (nl) noemt hem middenvelder.
+Gerrit Schencke|A

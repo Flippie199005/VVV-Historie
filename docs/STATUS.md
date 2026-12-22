@@ -8,6 +8,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Gerrit Schencke, volledige naam en positie (besluit Dave 22-12-2026):** `fn` "Gerhard Schenke" en de SKV Regensburg-PDF als tweede
+  bronregel in `personen_extra.json`. Het blijft `een_bron`, want Wikipedia noemt die PDF zelf als bron. `pos` A ("Halbstürmer") via `pos_fix.txt`;
+  er stond geen positie, en Wikipedia zegt middenvelder. De PDF is vanaf hier niet bereikbaar en heb ik niet gelezen.
 - **Gerrit Schencke, geboorteplaats (besluit Dave 22-12-2026):** `gp` "Breslau (nu Wrocław, Polen)" in `personen_extra.json`, één bron
   (Wikipedia – Gerrit Schencke, dat de SKV Regensburg aanhaalt), `een_bron`. Geboortedatum 18-8-1926 klopt met Wikipedia. Eerste plaats in de
   vorm "oude naam (nu …)"; tot nu toe stond er alleen "Bandung (Indonesië)" e.d.
