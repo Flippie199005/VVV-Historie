@@ -97052,8 +97052,8 @@
   },
   {
    "id": "b3328",
-   "bestand": "foto/luc-joordens-vvv-2003-04.jpg",
-   "thumb": "foto/luc-joordens-vvv-2003-04_t.jpg",
+   "bestand": "web/b3328.jpg",
+   "thumb": "thumb/b3328.jpg",
    "soort": "portret",
    "bijschrift": "Luc Joordens in het gele Erima-shirt van VVV-Venlo, spelersportret van de clubfotograaf in De Koel.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -97070,7 +97070,15 @@
      "type": "seizoen",
      "id": "2003-2004"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3328.jpg",
+   "sha256": "b023e7a80d6ab995374ab067807fd7417c48ba0a47d5d5abfa9513f463221d3c",
+   "formaat": {
+    "breed": 427,
+    "hoog": 642
+   },
+   "aangeleverd_als": "foto/luc-joordens-vvv-2003-04.jpg"
   },
   {
    "id": "b3329",
