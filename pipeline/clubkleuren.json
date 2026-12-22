@@ -1,6 +1,15 @@
 {
- "_uitleg": "Clubkleuren (tenue) van VVV per periode, los van de clubnaam. van/tot = eerste en laatste seizoen (JJJJ-JJJJ, tot inclusief; tot ontbreekt = tot nu). Profvoetbal: twee bronnen; wat Dave via het beheer opgeeft mag op één bron rusten. Perioden zonder vastgestelde kleur staan er (nog) niet in.",
+ "_uitleg": "Clubkleuren (tenue) van VVV per periode, los van de clubnaam. van/tot = eerste en laatste seizoen (JJJJ-JJJJ, tot inclusief; tot ontbreekt = tot nu). Profvoetbal: twee bronnen; wat Dave via het beheer opgeeft mag op één bron rusten. Perioden zonder vastgestelde kleur staan er (nog) niet in. seizoenen (gegenereerd) loopt vanaf 1904-1905, het eerste seizoen in de data, ook in de amateurtijd.",
  "perioden": [
+  {
+   "van": "1904-1905",
+   "tot": "1966-1967",
+   "tekst": "geel-zwart",
+   "bronnen": [
+    "opgave beheer 22-12-2026 (geel-zwart voor alle seizoenen buiten de rode periode, voorlopig)"
+   ],
+   "notitie": "Voorlopig: geel-zwart voor alle seizoenen buiten de rode periode (opgave beheer 22-12-2026). Ergens was er een periode in blauw-wit; die is nog niet gevonden."
+  },
   {
    "van": "1967-1968",
    "tot": "1981-1982",
@@ -10,7 +19,15 @@
     "seizoensgids 1977-78 in een krant (clubkleuren FC VVV rood-wit)",
     "filmbeelden FC VVV – FC Barcelona, 7 augustus 1976 (FC VVV in het rode shirt; beeldbank b0806)"
    ],
-   "notitie": "FC VVV speelde in het rood van seizoen 1967-68 tot en met seizoen 1981-82. De kleuren in 1966-67 en van 1982-83 tot 1985 zijn nog niet vastgelegd."
+   "notitie": "FC VVV speelde in het rood van seizoen 1967-68 tot en met seizoen 1981-82. In 1966-67 speelde VVV nog in het geel; pas na de splitsing (1-7-1966) ging FC VVV over op rood, vanaf 1967-68 (aanwijzing beheer 22-12-2026)."
+  },
+  {
+   "van": "1982-1983",
+   "tekst": "geel-zwart",
+   "bronnen": [
+    "opgave beheer 22-12-2026 (geel-zwart voor alle seizoenen buiten de rode periode, voorlopig)"
+   ],
+   "notitie": "Voorlopig: geel-zwart voor alle seizoenen buiten de rode periode (opgave beheer 22-12-2026). Ergens was er een periode in blauw-wit; die is nog niet gevonden."
   }
  ]
 }

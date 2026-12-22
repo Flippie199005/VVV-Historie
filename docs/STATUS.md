@@ -8,6 +8,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Clubkleuren VVV en naamgeschiedenis Heracles (besluit Dave 22-12-2026):** `clubkleuren.json` heeft nu drie perioden zonder overlap:
+  geel-zwart 1904-05 t/m 1966-67, rood-wit 1967-68 t/m 1981-82 en geel-zwart vanaf 1982-83. Geel-zwart is voorlopig ("opgave beheer
+  22-12-2026"; er was ergens een periode blauw-wit, die nog niet gevonden is). De notitie bij rood-wit zegt nu dat 1966-67 nog geel was.
+  `build_data.py` vult `seizoenen` nu ook voor de amateurtijd (alle 123 seizoenen vanaf 1904-05, voorheen alleen de profseizoenen) en
+  stopt de bouw als perioden overlappen. Heracles Almelo kreeg in `clubs_meta.txt` een toelichting over de namen (Hercules 1903, Heracles
+  1906, SC Heracles '74 in 1974, Heracles Almelo in 1999). Bron: de clubsite. Wikipedia zegt hetzelfde, maar haalt het van de clubsite,
+  dus het telt als één bron.
 - **Doelpuntminuten deel 5 (49 profduels 1964-1981, krantenonderzoek aangeleverd 22-12-2026):** brondata in `pipeline/kranten_minuten_deel5.json`,
   verwerkt door `pipeline/kranten_minuten_invoer.py`. Dat script draait na `kranten_scoreverloop_invoer.py` en geeft bij opnieuw draaien
   hetzelfde resultaat. Gevuld zijn 153 lege minuten: 104 met twee bronnen, 49 met één bron of met kranten die elkaar tegenspreken
@@ -633,6 +640,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **D – clubkleuren (22-12-2026):** `clubkleuren` dekt nu alle seizoenen (geel-zwart voorlopig). In het kleurenblok op de VVV-pagina klopt de
+  zin "Andere periodes nog niet vastgelegd." niet meer, en ook "geel-zwart of nog niet vastgelegd" in de legenda van het seizoensoverzicht
+  niet. Blauw-wit volgt zodra die periode gevonden is.
 - **E – logo SV TOP:** nieuwe tegenstander in het betaald voetbal (bekerduels 21-9-2000 en 21-8-2001), amateurclub uit Oss; heeft
   nog geen logo. Niet het logo van TOP Oss gebruiken.
 - **C – kaart Oulad M'Hand bij VVV-Venlo – Jong FC Utrecht 19-12-2026 (besluit Dave 20-12-2026):** ESPN geeft 6 gele kaarten,

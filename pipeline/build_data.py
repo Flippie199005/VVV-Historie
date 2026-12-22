@@ -1008,10 +1008,14 @@ if os.path.exists('clubnamen.json'):
 # ---------- clubkleuren (clubkleuren.json): tenuekleur per periode, los van de clubnaam ----------
 CLUBKLEUREN = []
 if os.path.exists('clubkleuren.json'):
+    # alle seizoenen, ook de amateurtijd: vanaf het eerste seizoen in de data (1904-05) t/m het laatste profseizoen
+    _KSZ = [f'{_j}-{_j + 1}' for _j in range(1904, int(max(LEVEL)[:4]) + 1)]
     for _k in json.load(open('clubkleuren.json', encoding='utf-8'))['perioden']:
         _k = dict(_k)
-        _k['seizoenen'] = [s for s in sorted(LEVEL) if _k['van'] <= s and (not _k.get('tot') or s <= _k['tot'])]
+        _k['seizoenen'] = [s for s in _KSZ if _k['van'] <= s and (not _k.get('tot') or s <= _k['tot'])]
         CLUBKLEUREN.append(_k)
+    _dubbel = [s for s in _KSZ if sum(s in _k['seizoenen'] for _k in CLUBKLEUREN) > 1]
+    assert not _dubbel, f'clubkleuren.json: perioden overlappen in {_dubbel}'
 
 out = {
     'clubnamen': CLUBNAMEN,
