@@ -25,7 +25,7 @@ met Nederlandse voetballogo's en (voor de top 40) bestandsnamen op Commons. Opge
 volgens Commons en als het logo bij de club en de tijd van de duels past; een veel later logo is niet opgenomen. Een SVG van Commons
 staat als PNG van 500 px in `site/logos/` (Commons-weergave; het originele bestand was niet te downloaden). Tabel 2 is nog niet doorzocht.
 
-**Totalen.** Tegenstanders in de data: 642; met logo (of moederclub met logo): 164. Betaald voetbal officieel: 128 tegenstanders, waarvan 48 zonder logo (155 duels). Overige tegenstanders zonder logo: 430 (1136 duels).
+**Totalen.** Tegenstanders in de data: 642; met logo (of moederclub met logo): 165. Betaald voetbal officieel: 128 tegenstanders, waarvan 47 zonder logo (154 duels). Overige tegenstanders zonder logo: 430 (1136 duels).
 
 ## Opgenomen logo's uit een vrije bron
 
@@ -69,6 +69,7 @@ Logo's die na het opzoeken zijn aangeleverd; ze staan in `pipeline/clublogos.jso
 | SC Amersfoort | aangeleverd (21-12-2026): logo SC Amersfoort, periode vanaf 1973-74 (opgenomen); daarvoor (HVC) nog geen logo |
 | SC Genemuiden | aangeleverd (21-12-2026): logo Sportclub Genemuiden, als standaardlogo zonder periode (opgenomen) |
 | SC Gooiland | aangeleverd (22-12-2026): nagetekend logo, aangeleverd door de beheerder (22-12-2026); geen scan van het origineel. Standaardlogo zonder periode (opgenomen) |
+| SV Meerssen | aangeleverd (22-12-2026): schild SV Meerssen 1918, als standaardlogo zonder periode (opgenomen); achtergrond was al transparant, alleen bijgesneden |
 | SVV | aangeleverd (21-12-2026): logo SVV (Schiedam), als standaardlogo zonder periode (opgenomen); SVV/Dordrecht'90 valt in de data onder FC Dordrecht en krijgt dit logo niet |
 | Xerxes | aangeleverd (21-12-2026): logo R.F.C. Xerxes als standaardlogo (opgenomen); daarnaast logo Xerxes/DHC '66 als periode vanaf 1966-67 (opgenomen). In de data is het laatste duel tegen Xerxes op 13-3-1966 (1965-66); Xerxes/DHC komt als tegenstander niet voor |
 
@@ -149,12 +150,11 @@ duels van VVV; periodes zonder jaartal of met tegenstrijdige gegevens zijn niet 
 | 40 | Rheden | 1 | 2 | 1991-1992 | 1991-1992 |  | Nederland; bestaat |  | niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's (bestandsnamen op Commons niet doorzocht: zoekfunctie Commons overbelast) |
 | 41 | Rijnsburgse Boys | 1 | 1 | 2004-2005 | 2004-2005 |  | Nederland; bestaat |  | niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's (bestandsnamen op Commons niet doorzocht: zoekfunctie Commons overbelast) |
 | 42 | Rohda Raalte | 1 | 1 | 1982-1983 | 1982-1983 |  | Nederland; bestaat |  | niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's (bestandsnamen op Commons niet doorzocht: zoekfunctie Commons overbelast) |
-| 43 | SV Meerssen | 1 | 3 | 1994-1995 | 1994-1995 |  | Nederland; bestaat |  | niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's (bestandsnamen op Commons niet doorzocht: zoekfunctie Commons overbelast) |
-| 44 | Schijndel | 1 | 2 | 2002-2003 | 2002-2003 |  | Nederland; bestaat |  | niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's (bestandsnamen op Commons niet doorzocht: zoekfunctie Commons overbelast) |
-| 45 | Spijkenisse | 1 | 1 | 1990-1991 | 1990-1991 |  | Nederland; bestaat |  | niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's (bestandsnamen op Commons niet doorzocht: zoekfunctie Commons overbelast) |
-| 46 | Standaard | 1 | 3 | 1962-1963 | 1962-1963 |  | Nederland; onbekend |  | twijfel over de club: 'Standaard' is een doorverwijspagina; welke club speelde in 1962 (beker)? |
-| 47 | Twentse Profs | 1 | 1 | 1954-1955 | 1954-1955 |  |  |  | niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's (bestandsnamen op Commons niet doorzocht: zoekfunctie Commons overbelast) |
-| 48 | Westlandia | 1 | 1 | 2018-2019 | 2018-2019 |  | Nederland; bestaat |  | niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's (bestandsnamen op Commons niet doorzocht: zoekfunctie Commons overbelast) |
+| 43 | Schijndel | 1 | 2 | 2002-2003 | 2002-2003 |  | Nederland; bestaat |  | niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's (bestandsnamen op Commons niet doorzocht: zoekfunctie Commons overbelast) |
+| 44 | Spijkenisse | 1 | 1 | 1990-1991 | 1990-1991 |  | Nederland; bestaat |  | niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's (bestandsnamen op Commons niet doorzocht: zoekfunctie Commons overbelast) |
+| 45 | Standaard | 1 | 3 | 1962-1963 | 1962-1963 |  | Nederland; onbekend |  | twijfel over de club: 'Standaard' is een doorverwijspagina; welke club speelde in 1962 (beker)? |
+| 46 | Twentse Profs | 1 | 1 | 1954-1955 | 1954-1955 |  |  |  | niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's (bestandsnamen op Commons niet doorzocht: zoekfunctie Commons overbelast) |
+| 47 | Westlandia | 1 | 1 | 2018-2019 | 2018-2019 |  | Nederland; bestaat |  | niet gevonden: nl.wikipedia-infobox zonder logo, niet in de Commons-categorieën met Nederlandse voetballogo's (bestandsnamen op Commons niet doorzocht: zoekfunctie Commons overbelast) |
 
 Seizoenen in tabel 1: eerste en laatste seizoen met een officieel duel in het betaald voetbal.
 

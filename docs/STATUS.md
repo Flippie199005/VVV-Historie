@@ -2069,6 +2069,8 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Logo SV Meerssen aangeleverd door Dave** (22-12-2026): `site/logos/sv-meerssen.png` (schild "SV Meerssen 1918"; achtergrond was al
+  transparant, alleen bijgesneden tot het schild) als standaardlogo zonder periode bij "SV Meerssen" (1994-95).
 - **Logo's per periode van Logopedia** (22-12-2026, verzoek Dave "zoek op deze site alle overige clubs ook op"; via de API van
   logos.fandom.com, bestanden als WebP binnengekomen en omgezet naar PNG, SVG's gecontroleerd op script/href/externe verwijzingen/entiteiten;
   geen naamsvermelding op de site, wel per bestand de Logopedia-bestandspagina in `pipeline/beelden/logos_gevonden.json` en in de nieuwe
