@@ -426,6 +426,9 @@
   },
   "NOAD": {
    "logo": "logos/noad.png"
+  },
+  "NAC": {
+   "logo": "logos/nac-breda.svg"
   }
  },
  "persons": {

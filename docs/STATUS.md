@@ -1920,6 +1920,14 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **NAC-logo's per periode aangeleverd door Dave** (22-12-2026): uit Daves overzichtsafbeelding vier logo's uitgeknipt (zonder jaartallen,
+  witte achtergrond buiten het logo transparant, ca. 190-215 px; het overzicht was niet groter): `nac-breda-1968.png` ("nac"),
+  `-1974.png` (ringen met kroon), `-1979.png` (ringen-variant), `-1996.png` (leeuwenschild). Het bestaande `nac-breda.svg` is het
+  zwarte schild met gele band "N.A.C." (= het logo 1912-1968 en sinds 2012) en blijft standaardlogo. Jaartallen naar seizoenen (keuze E,
+  wisseling in de loop van het jaar telt vanaf het seizoen erna): schild t/m 1967-68 en vanaf 2012-13, "nac" 1968-69 t/m 1973-74,
+  ringen 1974-75 t/m 1978-79, ringen-variant 1979-80 t/m 1995-96, leeuwenschild 1996-97 t/m 2011-12. "NAC" (de naam in de data voor
+  de duels 1915-1944, geen alias in `club_aliassen.json`) kreeg het schild als standaardlogo. Precieze wisseldata niet nagezocht; een
+  wissel midden in een seizoen (bijv. 1996) kan dus een seizoen verschuiven.
 - **Twee foto's "geen VVV en geen Blauw Wit" afgewezen** (22-12-2026, melding Dave 21-12-2026): de Anefo-reeks "Blauw-Wit tegen VVV 4-2"
   (23-8-1964, NA 916-7979 t/m 7986) via de Commons-kopieën vergeleken. De foto's van Dave zijn **b0492** (916-7984) en **b0496** (916-7982):
   De Kuip, volle tribunes, een andere wedstrijd. Ze zijn nu `afgewezen` met `r2_verwijderen: true`, zonder koppelingen. Er zijn geen dubbele

@@ -39,6 +39,34 @@
   "NAC Breda": [
    {
     "bestand": "logos/nac-breda.svg"
+   },
+   {
+    "bestand": "logos/nac-breda.svg",
+    "tot": "1967-1968"
+   },
+   {
+    "bestand": "logos/nac-breda-1968.png",
+    "van": "1968-1969",
+    "tot": "1973-1974"
+   },
+   {
+    "bestand": "logos/nac-breda-1974.png",
+    "van": "1974-1975",
+    "tot": "1978-1979"
+   },
+   {
+    "bestand": "logos/nac-breda-1979.png",
+    "van": "1979-1980",
+    "tot": "1995-1996"
+   },
+   {
+    "bestand": "logos/nac-breda-1996.png",
+    "van": "1996-1997",
+    "tot": "2011-2012"
+   },
+   {
+    "bestand": "logos/nac-breda.svg",
+    "van": "2012-2013"
    }
   ],
   "RKC Waalwijk": [
@@ -825,6 +853,11 @@
   "NOAD": [
    {
     "bestand": "logos/noad.png"
+   }
+  ],
+  "NAC": [
+   {
+    "bestand": "logos/nac-breda.svg"
    }
   ]
  }
