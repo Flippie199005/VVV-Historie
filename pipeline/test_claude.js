@@ -298,6 +298,14 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    await dsCheck('#/tegenstanders','of',c=>{const b=((ST.tegenstanders||{})[c]||{}).betaald;return b&&b.doelsaldo!=null?b.doelsaldo:null},'tegenstanders');
    // zonder publiek staat onderaan bij sorteren op publiek
    {await go(nw,'#/seizoen/2020-2021');const b=nw.document.querySelector('#main [data-gsort][data-sk="a"]');if(b){b.click();await sleep(5);const tr=[...nw.document.querySelectorAll('#main table.mt tbody tr')];const zi=tr.findIndex(x=>x.querySelector('span.zp'));ok(zi>0&&tr.slice(zi).every(x=>!/\d/.test(x.lastElementChild.textContent)),'zonder publiek onderaan bij sorteren op publiek')}else ok(false,'seizoen 2020-2021: sorteerknop publiek')}}
+  // gestaakte duels (besluit Dave 22-12-2026): soort uit c_orig met het oormerk "gestaakt", link naar het overgespeelde duel
+  {const G=DD.matches.filter(x=>x.gestaakt);ok(G.length>=4,'gestaakte duels in data.json: '+G.length);
+   for(const g of G){const wid=g.wid||g.d;await go(nw,'#/wedstrijd/'+wid);const inf=txt(nw,'dl.info');
+     ok(/Soort\s*\S.*· gestaakt/.test(inf)&&!/Niet meegeteld/i.test(inf)&&/gestaakt/.test(txt(nw,'.rl.k')),'gestaakt '+wid+': soort en oormerk');
+     if(g.overgespeeld)ok(nw.document.querySelector(`dl.info a[href="#/wedstrijd/${g.overgespeeld}"]`)&&/overgespeeld op/.test(inf),'gestaakt '+wid+': link naar '+g.overgespeeld);
+     const sn=g.s||((y,mo)=>mo>=7?y+'-'+(y+1):(y-1)+'-'+y)(+g.d.slice(0,4),+g.d.slice(5,7));await go(nw,'#/seizoen/'+sn);
+     const tr=nw.document.querySelector(`#main tr[data-href="#/wedstrijd/${wid}"]`);ok(tr&&/gestaakt/.test(tr.textContent)&&!/telt niet mee/.test(tr.textContent.replace(/gestaakt; telt niet mee/,'')),'gestaakt '+wid+' in seizoenslijst')}
+   await go(nw,'#/wedstrijden');for(const se of nw.document.querySelectorAll('#main select[data-f]'))if(se.value&&se.dataset.k!=='c'){se.value='';se.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(5)}{const os=[...nw.document.querySelectorAll('#main select option')].map(o=>o.value+'='+o.textContent);ok(os.some(o=>/gestaakt/.test(o)),'filter: soort gestaakt: '+os.filter(o=>/^[A-Z]/.test(o)).join(', '))}}
   // oefenduelen in grijs
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));

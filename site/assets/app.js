@@ -172,7 +172,7 @@ const lvS=sn=>((SZN(sn)||{}).niveau)||D.levels[sn]||((D.tables||{})[sn]&&D.table
 const labS=sn=>((SZN(sn)||{}).label)||D.labels[sn]||'';
 const isAmS=sn=>{const z=SZN(sn);return !(z&&z.betaald)&&(!!(z&&z.amateur)||!!((D.tables||{})[sn]&&D.tables[sn].amateur)||M.some(m=>m.s===sn&&m.am))};
 const plekS=sn=>(SZN(sn)||{}).plek||null;
-const soortTxt=m=>m.am&&m.competitie?m.competitie:(m.soort==='toernooi'&&m.toernooi?m.toernooi:tname(m));
+const soortTxt=m=>m.am&&m.competitie?m.competitie+(m.gestaakt?' · gestaakt':''):(m.soort==='toernooi'&&m.toernooi?m.toernooi:tname(m));
 /* aantal rijen van de door de bezoeker gefilterde lijst (het enige wat de site zelf telt) */
 const rijen=(n,een,meer)=>`<p class="summary" role="status"><b>${nf(n)}</b> ${n===1?een:meer}</p>`;
 /* optelling van de zichtbare rijen van een door de bezoeker gefilterde wedstrijdlijst (AFSPRAKEN, besluit Dave 10-12-2026) */
@@ -202,7 +202,7 @@ function matchTable(ms,o={}){
   const lim=o.lim||ms.length;
   const cols=[{k:'d',l:'Datum',key:m=>m.d,d:-1},{k:'o',l:'Wedstrijd',key:m=>m.o},{k:'u',l:'Uitslag',c:'n',key:uitslagKey,d:-1},{k:'r',l:'<span class="sr">Resultaat</span>'},{k:'so',l:'Soort',c:'hide-s',key:m=>soortTxt(m)},
     ...(o.tr?[{k:'tr',l:'Trainer',c:'hide-s',key:m=>m.tr||null}]:[]),{k:'a',l:'Publiek',c:'n hide-s',key:m=>m.zonder_publiek?null:(m.a||null),d:-1}];
-  return `${sTable(o.more||o.id||'mt',{rows:ms,cols,lim,cls:'mt',row:m=>`<tr class="${m.fr?'fr':''}${m.am?' am':''}${m.c==='X'?' xx':''}" data-href="${U.match(m)}"><td class="nw">${fds(m.d)}</td><td><span class="clubcell">${badge(m.o,'',m.s)}${mlink(m)}</span>${m.c==='X'?' <span class="tag k">telt niet mee</span>':''}${m.am?' <span class="tag k">amateur</span>':''}${m.soort==='toernooi'?' <span class="tag k">toernooi</span>':''}</td><td class="n score">${m.gf==null?'–':sc(m)}${penTag(m)}</td><td>${m.res?resPill(m):''}</td><td class="hide-s small">${esc(soortTxt(m))}</td>${o.tr?`<td class="hide-s small">${m.tr?esc(m.tr):''}</td>`:''}<td class="n hide-s">${m.zonder_publiek?`<span class="zp" title="${esc(zpTxt(m))}">zonder publiek</span>`:m.a?nf(m.a):''}</td></tr>`})}${ms.length>lim?`<p><button type="button" class="btn" data-more="${o.more}">Toon alle wedstrijden</button></p>`:''}`;
+  return `${sTable(o.more||o.id||'mt',{rows:ms,cols,lim,cls:'mt',row:m=>`<tr class="${m.fr?'fr':''}${m.am?' am':''}${m.c==='X'?' xx':''}" data-href="${U.match(m)}"><td class="nw">${fds(m.d)}</td><td><span class="clubcell">${badge(m.o,'',m.s)}${mlink(m)}</span>${m.gestaakt?' <span class="tag k" title="gestaakt; telt niet mee">gestaakt</span>':m.c==='X'?' <span class="tag k">telt niet mee</span>':''}${m.am?' <span class="tag k">amateur</span>':''}${m.soort==='toernooi'?' <span class="tag k">toernooi</span>':''}</td><td class="n score">${m.gf==null?'–':sc(m)}${penTag(m)}</td><td>${m.res?resPill(m):''}</td><td class="hide-s small">${esc(soortTxt(m))}</td>${o.tr?`<td class="hide-s small">${m.tr?esc(m.tr):''}</td>`:''}<td class="n hide-s">${m.zonder_publiek?`<span class="zp" title="${esc(zpTxt(m))}">zonder publiek</span>`:m.a?nf(m.a):''}</td></tr>`})}${ms.length>lim?`<p><button type="button" class="btn" data-more="${o.more}">Toon alle wedstrijden</button></p>`:''}`;
 }
 /* strafschoppenserie (m.pen = [VVV, tegenstander]); uitslag gf/ga blijft de stand na 90/120 min */
 const penSc=m=>m.pen?(m.h?m.pen[0]+'-'+m.pen[1]:m.pen[1]+'-'+m.pen[0]):'';
@@ -241,12 +241,13 @@ function bronnenPanel(m){const L=m.bronnenlijst||[];if(!L.length)return '';const
   <p class="small muted">${am?'Amateurtijd: één bron is genoeg.':'Een gegeven telt als bevestigd bij twee onafhankelijke bronnen.'}</p></div>`}
 /* soortfilter: betaald voetbal per type, amateurtijd per type, en toernooien op naam */
 function soortPast(m,v){if(v==='O')return m.cnt;if(v==='A')return !!m.am;if(v==='AO')return !!m.am&&OFF.has(m.c);
-  if(v==='T')return !!m.toernooi;if(v.startsWith('a:'))return !!m.am&&m.c===v.slice(2)&&!m.toernooi;if(v.startsWith('t:'))return m.toernooi===v.slice(2);return m.c===v&&!m.am&&!m.toernooi}
+  if(v==='GS')return !!m.gestaakt&&!m.am;if(v==='a:GS')return !!m.gestaakt&&!!m.am;
+  if(v==='T')return !!m.toernooi;if(v.startsWith('a:'))return !!m.am&&m.c===v.slice(2)&&!m.toernooi&&!m.gestaakt;if(v.startsWith('t:'))return m.toernooi===v.slice(2);return m.c===v&&!m.am&&!m.toernooi&&!m.gestaakt}
 const matchPreds={bc:(m,v)=>v==='v'?bcV(m)>0:v==='1'?bcU(m)<2:v==='2'?bcU(m)>=2:true,s:(m,v)=>m.s===v,c:(m,v)=>soortPast(m,v),h:(m,v)=>String(m.h)===v,r:(m,v)=>m.res===v,o:(m,v)=>m.o===v,tr:(m,v)=>m.tr===v,q:(m,v)=>qMatch(v)(m)};
 const F={
   c:items=>({key:'c',label:'Soort',opts:()=>{const ks=['C','B','P','E','V','X','O'];const toer=[...new Set(items.filter(m=>m.toernooi).map(m=>m.toernooi))].sort();
-    return [['','Alle soorten'],['O','Betaald voetbal – alle officiële',m=>m.cnt],...ks.filter(k=>items.some(m=>m.c===k&&!m.am&&!m.toernooi)).map(k=>[k,'Betaald voetbal – '+D.types[k],m=>m.c===k&&!m.am&&!m.toernooi]),
-      ...(items.some(m=>m.am)?[['A','Amateurtijd – alle duels',m=>m.am],['AO','Amateurtijd – alle officiële',m=>m.am&&OFF.has(m.c)],...ks.filter(k=>items.some(m=>m.c===k&&m.am&&!m.toernooi)).map(k=>['a:'+k,'Amateurtijd – '+D.types[k],m=>m.c===k&&m.am&&!m.toernooi])]:[]),
+    return [['','Alle soorten'],['O','Betaald voetbal – alle officiële',m=>m.cnt],...ks.filter(k=>items.some(m=>m.c===k&&!m.am&&!m.toernooi&&!m.gestaakt)).map(k=>[k,'Betaald voetbal – '+D.types[k],m=>m.c===k&&!m.am&&!m.toernooi&&!m.gestaakt]),...(items.some(m=>m.gestaakt&&!m.am)?[['GS','Betaald voetbal – gestaakt (telt niet mee)',m=>m.gestaakt&&!m.am]]:[]),
+      ...(items.some(m=>m.am)?[['A','Amateurtijd – alle duels',m=>m.am],['AO','Amateurtijd – alle officiële',m=>m.am&&OFF.has(m.c)],...ks.filter(k=>items.some(m=>m.c===k&&m.am&&!m.toernooi&&!m.gestaakt)).map(k=>['a:'+k,'Amateurtijd – '+D.types[k],m=>m.c===k&&m.am&&!m.toernooi&&!m.gestaakt]),...(items.some(m=>m.gestaakt&&m.am)?[['a:GS','Amateurtijd – gestaakt (telt niet mee)',m=>m.gestaakt&&m.am]]:[])]:[]),
       ...(toer.length>1?[['T','Toernooien – alle',m=>!!m.toernooi]]:[]),
       ...toer.map(t=>['t:'+t,'Toernooi – '+t,m=>m.toernooi===t])]}}),
   h:()=>({key:'h',label:'Thuis/uit',opts:()=>[['','Thuis en uit'],['1','Thuis',m=>m.h],['0','Uit',m=>!m.h]]}),
@@ -510,7 +511,8 @@ function pWedstrijd(wid){
   const lut=lu.length?`${lutab('Basis',st)}${bn.length?lutab('Invallers',bn):''}${m.cnt&&!MN.length?'<p class="small muted">Speelminuten van dit duel onbekend.</p>':''}`:`<p class="muted">${m.fr?'Van oefenwedstrijden zijn geen opstellingen ingevoerd.':'Opstelling onbekend.'}</p>`;
   const bronL=m.bronnen&&m.bronnen.length?`<div class="panel"><h2>Bronnen</h2><ul class="small">${m.bronnen.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>${m.een_bron?'<p class="small muted">Eén bron (amateurtijd).</p>':''}</div>`:'';
   /* info */
-  const info=[['Datum',fd(m.d)+(m.t?' · '+esc(m.t):'')],['Seizoen',`<a href="${U.season(m.s)}">${esc(m.s)}</a>`],['Soort',m.am?esc(soortTxt(m))+' (amateurs)':esc(soortTxt(m))+(D.levels[m.s]&&m.c==='C'?' · '+esc(D.levels[m.s]):'')]];
+  const info=[['Datum',fd(m.d)+(m.t?' · '+esc(m.t):'')],['Seizoen',`<a href="${U.season(m.s)}">${esc(m.s)}</a>`],['Soort',m.am?esc(soortTxt(m))+' (amateurs)':m.gestaakt?esc(D.types[m.c_orig]||'')+(D.levels[m.s]&&m.c_orig==='C'?' · '+esc(D.levels[m.s]):'')+' · gestaakt':esc(soortTxt(m))+(D.levels[m.s]&&m.c==='C'?' · '+esc(D.levels[m.s]):'')]];
+  if(m.gestaakt&&m.overgespeeld){const og=M.find(x=>x.wid===m.overgespeeld);info.push(['Gestaakt',og?`overgespeeld op ${mlink(og,fd(og.d))}`:'overgespeeld op '+esc(fds(m.overgespeeld))])}
   if(m.prijs)info.push(['Prijs',`<b>${esc(m.prijs)}</b>`]);
   if((m.duur&&m.duur!==90)||m.verlenging)info.push(['Speelduur',[m.duur&&m.duur!==90?`${m.duur%2?m.duur+' minuten':'2x'+m.duur/2}`:'',m.verlenging?'na verlenging'+(m.verlenging!==30?` (${m.verlenging} min.)`:''):''].filter(Boolean).join(', ')]);
   const sd=stadionVan(m);if(sd)info.push(['Stadion',sd]);else if(m.plaats)info.push(['Plaats',esc(m.plaats)]);
@@ -521,7 +523,7 @@ function pWedstrijd(wid){
    <p class="crumb"><a href="${U.season(m.s)}">${esc(m.s)}</a> · ${esc(soortTxt(m))} · ${fd(m.d)}</p>
    <h1 tabindex="-1" class="sr">${esc(m.n)} ${m.gf==null?'':sc(m)}</h1>
    <div class="mh"><div class="side">${badge(m.h?home:m.o,'xl',cs)}${penDots(m,!!m.h)}<div class="tn">${m.h?esc(home):clink(home)}</div>${scorers('home')}</div>
-    <div class="mid">${ht?`<div class="ht">rust ${esc(ht)}</div>`:''}${m.pen&&!penNa(m)?`<div class="ht pens">(strafschoppen ${penSc(m)})</div>`:''}<div class="big" aria-hidden="true">${m.gf==null?'–':sc(m)}</div>${m.c==='X'&&m.res?`<div class="rl k">telt niet mee</div>`:m.res?`<div class="rl ${m.res}">${m.res==='W'?'VVV wint':m.res==='V'?'VVV verliest':m.pen&&!penNa(m)?(penWin(m)?'VVV wint na strafschoppen':'VVV verliest na strafschoppen'):'gelijkspel'}</div>${penNa(m)?`<div class="rl k">${esc(penNaTxt(m))}</div>`:m.pen&&m.res!=='G'?`<div class="rl k">serie ${penWin(m)?'gewonnen':'verloren'}</div>`:''}`:''}${m.fr?`<div class="rl fr">${m.soort==='toernooi'?esc(m.toernooi||'toernooi'):'oefenduel'} · telt niet mee</div>`:''}${m.am?'<div class="rl fr">amateurduel · telt apart</div>':''}</div>
+    <div class="mid">${ht?`<div class="ht">rust ${esc(ht)}</div>`:''}${m.pen&&!penNa(m)?`<div class="ht pens">(strafschoppen ${penSc(m)})</div>`:''}<div class="big" aria-hidden="true">${m.gf==null?'–':sc(m)}</div>${m.gestaakt?`<div class="rl k" title="telt niet mee">gestaakt</div>`:m.c==='X'&&m.res?`<div class="rl k">telt niet mee</div>`:m.res?`<div class="rl ${m.res}">${m.res==='W'?'VVV wint':m.res==='V'?'VVV verliest':m.pen&&!penNa(m)?(penWin(m)?'VVV wint na strafschoppen':'VVV verliest na strafschoppen'):'gelijkspel'}</div>${penNa(m)?`<div class="rl k">${esc(penNaTxt(m))}</div>`:m.pen&&m.res!=='G'?`<div class="rl k">serie ${penWin(m)?'gewonnen':'verloren'}</div>`:''}`:''}${m.fr?`<div class="rl fr">${m.soort==='toernooi'?esc(m.toernooi||'toernooi'):'oefenduel'} · telt niet mee</div>`:''}${m.am?'<div class="rl fr">amateurduel · telt apart</div>':''}</div>
     <div class="side">${badge(m.h?m.o:away,'xl',cs)}${penDots(m,!m.h)}<div class="tn">${m.h?clink(away):esc(away)}</div>${scorers('away')}</div></div>
    ${track}</div></section>
   <div class="wrap"><section class="sec grid2">

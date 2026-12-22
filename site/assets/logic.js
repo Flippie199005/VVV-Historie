@@ -35,7 +35,8 @@ function prep(d){
     m.opp=m.n.split(' - ')[m.h?1:0]});
   ST=(d.staff||[]).map((x,i)=>({...x,i}));SP={};for(const x of ST)(SP[x.n]=SP[x.n]||[]).push(x);
 }
-const tname=m=>(D.types[m.c]||'')+(m.rd?' · '+m.rd:'');
+/* gestaakt duel (besluit Dave 22-12-2026): de soort uit c_orig met het oormerk "gestaakt"; c blijft X en telt nergens mee */
+const tname=m=>(D.types[m.gestaakt&&m.c_orig?m.c_orig:m.c]||'')+(m.rd?' · '+m.rd:'')+(m.gestaakt?' · gestaakt':'');
 const sc=m=>`${m.h?m.gf:m.ga}-${m.h?m.ga:m.gf}`;
 /* wisselcode lu[5] lezen voor de weergave ("in 67'", "eruit 80'") */
 function wissel(l){const t=String((l&&l[5])||'');const a=t.match(/I\s*\*?(\d+(?:\+\d+)?)/),b=t.match(/U\s*\*?(\d+(?:\+\d+)?)/);return {in:a?a[1]:null,uit:b?b[1]:null,inZ:/I/.test(t),uitZ:/U/.test(t)}}

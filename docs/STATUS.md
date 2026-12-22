@@ -1772,8 +1772,8 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   zetten. Ligt in jouw bestand, daarom niet door C gedaan.
 - ~~**A – notities Heracles 1993 (besluit Dave 22-12-2026):** de notities bij 9-5-1993 en 12-5-1993 (Heracles Almelo) mogen weg; dat het
   duel gestaakt is en waar het restant staat, staat nu in `gestaakt` / `c_orig` / `overgespeeld`.~~ (gedaan door A, 22-12-2026)
-- **D – gestaakte duels (22-12-2026):** bij `matches[].gestaakt` de soort uit `c_orig` tonen (bijv. "Competitie") met het label
-  "gestaakt", in plaats van "niet meegeteld"/X; bij `overgespeeld` een link naar dat duel (wid). Het duel telt nog steeds nergens mee.
+- ~~**D – gestaakte duels (22-12-2026):** bij `matches[].gestaakt` de soort uit `c_orig` tonen (bijv. "Competitie") met het label
+  "gestaakt", in plaats van "niet meegeteld"/X; bij `overgespeeld` een link naar dat duel (wid). Het duel telt nog steeds nergens mee.~~ (gedaan door D, 22-12-2026)
 - **A – `match_fix.json` en `src`** (melding, geen actie nodig): een `src` in `match_fix.json` vervangt het hele `src`-object
   (`_m[k] = v`), daarom zette A bij Heracles 7-8-2026 alle velden. Dat gaat goed (rf, ev, lu bleven). Per veld samenvoegen
   (`_m['src'].update(v)`) zou robuuster zijn; dat is een kleine wijziging in `build_data.py` als A dat wil.
@@ -1787,6 +1787,11 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Gestaakte duels (22-12-2026, besluit Dave; punt van C): bij `gestaakt` toont de site de soort uit `c_orig` met het oormerk
+  "gestaakt" (bijv. "Competitie · Eredivisie · gestaakt"; amateurduel: "2e Klasse B Zuid · gestaakt"), in lijsten een tag "gestaakt"
+  in plaats van "telt niet mee", op de wedstrijdpagina "gestaakt" in plaats van de uitslagregel en bij `overgespeeld` de regel
+  "Gestaakt: overgespeeld op <datum>" met een link. Filter Soort: eigen keuze "gestaakt (telt niet mee)"; de keuze "Niet meegeteld" en
+  de gewone soorten bevatten geen gestaakte duels. Het duel telt nergens mee. Controles in `test_claude.js`. BUILD 2026-12-22-1.
 - Doelsaldo sorteerbaar (21-12-2026, punt van C): de kolom Doelsaldo bij trainers en tegenstanders sorteert op `stats.json` →
   `doelsaldo`. De weergave blijft voor-tegen (`dsl()` rekent geen verschil uit; nergens in de site werd voor − tegen berekend).
   Controle in `test_claude.js` tegen `stats.json`. BUILD 2026-12-21-4.
