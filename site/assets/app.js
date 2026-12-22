@@ -364,7 +364,8 @@ const maandJ=d=>d?MON[+d.slice(5,7)-1]+' '+d.slice(0,4):'';
 const snav=(sn,tab)=>{const ks=allSeasons(),i=ks.indexOf(sn);const L=k=>tab==='selectie'?U.sel(k):U.season(k);return `<p class="seanav">${i>0?`<a href="${L(ks[i-1])}" rel="prev">← ${ks[i-1]}</a>`:'<span></span>'}${i<ks.length-1?`<a href="${L(ks[i+1])}" rel="next">${ks[i+1]} →</a>`:''}</p>`};
 function pSeizoenDeel(sn,dk,tab){
   const dl=delenVan(sn);const x=dl.find(y=>y.deel===dk)||dl.find(y=>y.deel===DEFDEEL)||dl[0];dk=x.deel;
-  const ids=new Set(x.wedstrijden||[]);const vanDeel=m=>x.ploeg==='VVV'?!m.ploeg:m.ploeg===x.ploeg;const all=M.filter(m=>m.s===sn&&vanDeel(m)&&(ids.has(m.wid)||ids.has(m.d)));
+  /* duels van dit deel: de lijst wedstrijden (wid's) uit seizoen_delen, los van de getoonde ploegnaam */
+  const ids=new Set(x.wedstrijden||[]);const all=M.filter(m=>m.s===sn&&ids.has(m.wid));
   const isAm=!!x.amateur;const stand=x.stand==='tables'?(D.tables||{})[sn]:x.stand;const me=stand&&stand.rows&&stand.rows.find(r=>r[9]);
   const coaches=x.trainer?[x.trainer]:trainersOf(all.filter(m=>m.cnt||m.am));
   /* kerncijfers van een deel: de regel van VVV in de stand van dat deel (brongegevens, geen eigen telling) */

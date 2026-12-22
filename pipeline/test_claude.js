@@ -332,6 +332,11 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(h&&h.classList.contains('kband')&&(h.querySelector('.rwnoot')||{}).textContent.includes(x.tekst)&&(!dk||!dk.ploeg||h.querySelector('.rwnoot').textContent.includes(dk.ploeg)),'deelpagina '+x.deel+': kleur '+x.tekst)}
    await go(nw,'#/vvv');const tg=[...nw.document.querySelectorAll('#main .kleurtegel')].map(t=>t.textContent);const vans=tg.map(t=>(t.match(/\d{4}-\d{4}/)||[''])[0]);
    ok(KD.every(x=>tg.some(t=>t.includes(x.tekst)&&t.includes('('+x.deel+')')))&&vans.every((v,i)=>!i||vans[i-1]<=v),'#/vvv: deeltegels met ploeg, chronologisch')}}
+  // deelpagina's 1954-55: de duels komen uit seizoen_delen[].wedstrijden (los van de ploegnaam), de ploeg staat erbij zoals in de data
+  for(const y of (DD.seizoen_delen||{})['1954-1955']||[]){await go(nw,'#/seizoen/1954-1955/'+y.deel.toLowerCase());
+    const got=[...nw.document.querySelectorAll('#main tr[data-href^="#/wedstrijd/"]')].map(t=>t.getAttribute('data-href').split('/').pop()).sort();
+    const exp=DD.matches.filter(m=>(y.wedstrijden||[]).includes(m.wid)).map(m=>m.wid).sort();
+    ok(got.length>0&&got.join()===exp.join()&&txt(nw,'#main').includes(y.ploeg),'deel '+y.deel+': '+got.length+' duels uit wedstrijden, ploeg '+y.ploeg)}
   // oefenduelen in grijs
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));

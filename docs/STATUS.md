@@ -1934,6 +1934,10 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Deelpagina's 1954-55 los van de ploegnaam (22-12-2026, melding A, voorbereiding op "Sportclub VVV '03"): de duels van een deel komen
+  nu alleen uit `seizoen_delen[s][].wedstrijden` (wid's); de regel met `x.ploeg==='VVV'` is weg. Voor en na: NBVB 12, KNVB-najaar 13,
+  KNVB 28 duels, identiek, ook met de KNVB-ploeg in het geheugen hernoemd naar "Sportclub VVV '03". Test per deel in `test_claude.js`
+  (duels = `wedstrijden`, ploeg zoals in de data). A kan de naam omzetten. BUILD 2026-12-22-7.
 - Clubkleuren per seizoensdeel (22-12-2026, veld `deel` van C, data van A): `kleurP(seizoen, deel)` kiest de periode met dat deel,
   anders die zonder deel. Deelpagina's van 1954-55 tonen hun eigen kleurband en regel (NBVB: Sportclub Venlo '54 in rood-blauw; KNVB:
   blauw-wit; KNVB-najaar geel-zwart, zonder band). Seizoensoverzicht: bij 1954-55 kleine stalen per deel met tooltip; legenda noemt
