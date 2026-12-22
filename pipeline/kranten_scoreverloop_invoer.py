@@ -21,8 +21,12 @@ WB = os.path.join(HIER, 'wedstrijd_bronnen.json')
 DATA = os.path.join(HIER, '..', 'site', 'data.json')
 MERK = 'kranten_scoreverloop_1955_1993.json'
 
-# datum in de brondata wijkt af van de krant (zie opmerking); de sleutel volgt de data, de datum zelf blijft (Dave beslist)
+# datum in het clubarchief wijkt af van de kranten: match_fix (sleutel met de datum van het clubarchief) zet de goede datum
+# (besluit Dave 22-12-2026: AGOVV – VVV op tweede Pinksterdag 26-5-1969). wedstrijd_bronnen gebruikt de goede datum.
 DATUM = {'1969-05-26': '1969-05-27'}
+DATUM_BRON = {'1969-05-26': 'Gespeeld op maandag 26-5-1969 (tweede Pinksterdag) volgens de kranten (aankondiging Alg. Dagblad 24-5-1969; verslagen van 27-5-1969: '
+              '"gistermiddag"), Wikipedia (Tweede divisie 1968/69) en voetbalarchieven.nl; het clubarchief '
+              'had 27-5-1969. Besluit Dave 22-12-2026.'}
 
 # (datum, stand) → maker volgens het clubarchief blijft staan, met de reden (maker, soort, reden). Nu leeg: bij elk verschil
 # geven minstens twee onafhankelijke kranten én voetbalarchieven.nl de andere maker (zie voetbalarchieven_afwijkingen.txt
@@ -54,13 +58,13 @@ def main():
     wb_raw = open(WB, encoding='utf-8').read(); wb = json.loads(wb_raw)
     verslag = []
     for x in bron:
-        dt = DATUM.get(x['datum'], x['datum'])
-        m = [m for m in d['matches'] if m['d'] == dt and m.get('tp') != 'A']
+        dt = x['datum']; dt_arch = DATUM.get(dt, dt)
+        m = [m for m in d['matches'] if m['d'] in (dt, dt_arch) and m.get('tp') != 'A']
         assert len(m) == 1, dt
-        m = m[0]; sleutel = f"{dt}|{m['o']}"
+        m = m[0]; sleutel = f"{dt}|{m['o']}"; mf_sleutel = f"{dt_arch}|{m['o']}"
         # match_fix werkt op de tegenstander van vóór een correctie in match_fix zelf (bijv. AEK Athene → Geldrop)
-        mfk = next((k for k, v in mf.items() if k.startswith(dt + '|') and isinstance(v, dict) and v.get('o') == m['o']), sleutel)
-        if mfk != sleutel and mf.get(sleutel, {}).get('_scoreverloop_bron') == MERK: mf.pop(sleutel)
+        mfk = next((k for k, v in mf.items() if k.startswith(dt_arch + '|') and isinstance(v, dict) and v.get('o') == m['o']), mf_sleutel)
+        if mfk != mf_sleutel and mf.get(mf_sleutel, {}).get('_scoreverloop_bron') == MERK: mf.pop(mf_sleutel)
         namen = [P[l[0]]['n'] for l in m.get('lu', [])]
 
         def vvv_naam(sp):
@@ -89,6 +93,7 @@ def main():
         assert zonder_stand or len(ev) == m['gf'] + m['ga'], (sleutel, len(ev), m['gf'], m['ga'])
         f = mf.get(mfk, {})
         if ev: f['ev'] = ev
+        if dt != dt_arch: f['d'] = dt; f['_datum_bron'] = DATUM_BRON[dt]
         if x.get('ruststand') and not (m.get('ht') and (m.get('src') or {}).get('ht') not in (None, 'berekend')):
             f['ht'] = x['ruststand']
         if 'n.v.' in x['uitslag'] and not m.get('verlenging') and 'verlenging' not in f:   # na verlenging (kranten + notitie clubarchief)
@@ -113,6 +118,8 @@ def main():
         f['_scoreverloop_bron'] = MERK
         mf[mfk] = f
         # bronnen
+        for k in (f"{dt_arch}|{m['o']}", dt_arch):   # oude sleutel (vóór de datumcorrectie) opruimen
+            if dt != dt_arch and k in wb: wb.setdefault(sleutel, []).extend(wb.pop(k))
         wk = next((k for k in (sleutel, dt) if k in wb), sleutel)
         oud = [e for e in wb.get(wk, []) if e.get('_bron') != MERK]
         bestaand = {b['naam']: b for b in m.get('bronnenlijst', [])}

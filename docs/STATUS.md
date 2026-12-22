@@ -8,6 +8,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **AGOVV – VVV naar 26-5-1969 en Heracles – VVV 1993 (besluiten Dave 22-12-2026):** AGOVV via `d` in `match_fix.json` (sleutel blijft de
+  clubarchiefdatum 1969-05-27, met `_datum_bron`); de kranten staan nu onder `1969-05-26|AGOVV Apeldoorn` in `wedstrijd_bronnen.json`.
+  Wedstrijd-ID wordt `1969-05-26`; het duel stond niet in `wedstrijd_ids.json` (geen dag met twee duels), en verder verwees niets
+  (beelden, beheer, verhalen, aftrap) naar 1969-05-27. Heracles: het gestaakte deel van 9-5-1993 blijft `X` en het restant van
+  12-5-1993 blijft het officiële competitieduel (eindstand 0-2). Dat is net zo geregeld als Feyenoord 4-11-2018 / 6-12-2018 en voorkomt dat
+  het duel dubbel telt. Beide kregen een notitie die het competitieduel uitlegt; de 0-1 op 12-5 staat nu in minuut 23 (alle kranten).
+  1992-93 klopt met de stand: 34 duels, 24-2-8, 84-46.
 - **Scoreverloop 36 profduels 1955-1993 uit krantenonderzoek (aangeleverd 22-12-2026):** brondata in
   `pipeline/kranten_scoreverloop_1955_1993.json`, verwerkt door `pipeline/kranten_scoreverloop_invoer.py` (idempotent) in `match_fix.json`
   (`ev`, `ht`, `een_bron_velden`, zo nodig `lu`, `verlenging`) en `wedstrijd_bronnen.json` (de kranten met Delpher-link, velden doelpunten
@@ -446,14 +453,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
-  - **Wacht op Dave: datum AGOVV – VVV (nu 27-5-1969).** Volgens de kranten ('gistermiddag' op 27 mei; aankondiging AD 24 mei) en
-  Wikipedia gespeeld op maandag 26 mei 1969 (Tweede Pinksterdag). Niet gewijzigd: het wedstrijd-ID is de datum (`1969-05-27`). Dave beslist.
-- **Wacht op Dave: makers in de opstelling tegen het scoreverloop (22-12-2026).** Sparta 13-1-1957: scoreverloop Sleven (kranten,
-  voetbalarchieven.nl, clubarchief), opstelling Snijders (Transfermarkt + voetbal.com). NAC 19-5-1957: Janse tegen Sleven, idem.
-  Sparta 16-8-1970 (beker): Burhenne (clubarchief, 2 krantengroepen) tegen Verbong (opstelling, 6 kranten). Niet aangepast.
-- **Wacht op Dave: Heracles – VVV 9-5-1993** (gestaakt, nu `X`): volgens het krantenonderzoek een gewoon competitieduel (voorlaatste
-  ronde), geen nacompetitie; restant op 12-5 (0-1, Graef), eindstand 0-2. Classificatie niet aangepast.
-- **Wacht op Dave: periodetitel 1982-83.** Het nummer (3e periode) en de datum (5-3-1983) rusten alleen op de Leeuwarder
+  - **Wacht op Dave: makers in de opstelling tegen het scoreverloop (22-12-2026).** Sparta 13-1-1957: scoreverloop Sleven (kranten,
+    voetbalarchieven.nl, clubarchief), opstelling Snijders (Transfermarkt + voetbal.com). NAC 19-5-1957: Janse tegen Sleven, idem.
+    Sparta 16-8-1970 (beker): Burhenne (clubarchief, 2 krantengroepen) tegen Verbong (opstelling, 6 kranten). Niet aangepast.
+  - **Wacht op Dave: periodetitel 1982-83.** Het nummer (3e periode) en de datum (5-3-1983) rusten alleen op de Leeuwarder
     Courant van 7-3-1983; Wikipedia bevestigt alleen het periodekampioenschap. Een tweede krant zoeken in Delpher (was in de
     sessie van 19-12-2026 niet bereikbaar), of is dit genoeg?
   - **Persoonsnaam `remy-reynierse` (melding E, 19-12-2026):** de site schrijft "Reynierse", voetbalarchieven.nl,

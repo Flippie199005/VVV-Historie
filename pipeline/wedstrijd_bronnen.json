@@ -9291,66 +9291,6 @@
    "_bron": "kranten_scoreverloop_1955_1993.json"
   }
  ],
- "1969-05-27|AGOVV Apeldoorn": [
-  {
-   "naam": "De nieuwe Limburger",
-   "datum": "1969-05-27",
-   "delpher": "MMCC01:048159021:mpeg21:a00170",
-   "velden": [
-    "doelpunten",
-    "ruststand"
-   ],
-   "notitie": "p. 17; Krantenonderzoek scoreverloop: DATUM IN DE LIJST KLOPT NIET: gespeeld op 26 mei 1969 (Tweede Pinksterdag), niet op 27 mei. Het Algemeen Dagblad van 24 mei kondigt het duel voor die dag aan, het verslag staat al in de kranten van 27 mei ('gistermiddag'), en Wikipedia geeft ook 26 mei. OOK DE MAKERS WIJKEN AF: Kooiman (strafschop) en Weijs in De nieuwe Limburger, Volkskrant, Vrije Volk en Rotterdamsch Parool. Wikipedia volgt de database (Derix 6e uit strafschop, Van Elst 84e); De Tijd heeft Derix en 'Jansen', Alg. Dagblad tweemaal Kooiman. De nieuwe Limburger noemt Tiesselink voor de 1-0. 2-1: Wikipedia 80e minuut. Vrije Volk en De Waarheid geven 1-0 als ruststand. 4-2 in de laatste minuut. Minuut maar in één bron: 75 (Tiesselink). Doelpunten in de opstelling aangepast: Frans Derix 0, Tiny van Elst 0, Piet Kooiman 1, Wim Weijs 1.",
-   "_bron": "kranten_scoreverloop_1955_1993.json"
-  },
-  {
-   "naam": "De Volkskrant",
-   "datum": "1969-05-27",
-   "delpher": "ABCDDD:010848102:mpeg21:a0237",
-   "velden": [
-    "doelpunten",
-    "ruststand"
-   ],
-   "_bron": "kranten_scoreverloop_1955_1993.json"
-  },
-  {
-   "naam": "Het vrije volk",
-   "datum": "1969-05-27",
-   "delpher": "ddd:010956935:mpeg21:a0343",
-   "velden": [
-    "doelpunten",
-    "ruststand"
-   ],
-   "notitie": "p. 25",
-   "_bron": "kranten_scoreverloop_1955_1993.json"
-  },
-  {
-   "naam": "Het Rotterdamsch parool",
-   "datum": "1969-05-27",
-   "delpher": "MMSARO03:259062021:mpeg21:a00141",
-   "velden": [
-    "doelpunten",
-    "ruststand"
-   ],
-   "notitie": "p. 13",
-   "_bron": "kranten_scoreverloop_1955_1993.json"
-  },
-  {
-   "naam": "Algemeen Dagblad",
-   "datum": "1969-05-27",
-   "delpher": "KBPERS01:002842021:mpeg21:a00204",
-   "velden": [
-    "doelpunten",
-    "ruststand"
-   ],
-   "_bron": "kranten_scoreverloop_1955_1993.json"
-  },
-  {
-   "bron": "Wikipedia – Tweede divisie 1968/69/Wedstrijden",
-   "beoordeling": "Doelpuntenmakers: minstens twee onafhankelijke kranten en voetbalarchieven.nl geven de makers op de site; Wikipedia volgt het clubarchief (krantenonderzoek 22-12-2026). Minuten en toeschouwers volgens de vaste regel.",
-   "_bron": "kranten_scoreverloop_1955_1993.json"
-  }
- ],
  "1969-10-05|FC Wageningen": [
   {
    "naam": "Het Parool",
@@ -10220,6 +10160,66 @@
     "doelpunten",
     "ruststand"
    ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1969-05-26|AGOVV Apeldoorn": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1969-05-27",
+   "delpher": "MMCC01:048159021:mpeg21:a00170",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 17; Krantenonderzoek scoreverloop: DATUM IN DE LIJST KLOPT NIET: gespeeld op 26 mei 1969 (Tweede Pinksterdag), niet op 27 mei. Het Algemeen Dagblad van 24 mei kondigt het duel voor die dag aan, het verslag staat al in de kranten van 27 mei ('gistermiddag'), en Wikipedia geeft ook 26 mei. OOK DE MAKERS WIJKEN AF: Kooiman (strafschop) en Weijs in De nieuwe Limburger, Volkskrant, Vrije Volk en Rotterdamsch Parool. Wikipedia volgt de database (Derix 6e uit strafschop, Van Elst 84e); De Tijd heeft Derix en 'Jansen', Alg. Dagblad tweemaal Kooiman. De nieuwe Limburger noemt Tiesselink voor de 1-0. 2-1: Wikipedia 80e minuut. Vrije Volk en De Waarheid geven 1-0 als ruststand. 4-2 in de laatste minuut. Minuut maar in één bron: 75 (Tiesselink). Doelpunten in de opstelling aangepast: Frans Derix 0, Tiny van Elst 0, Piet Kooiman 1, Wim Weijs 1.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1969-05-27",
+   "delpher": "ABCDDD:010848102:mpeg21:a0237",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het vrije volk",
+   "datum": "1969-05-27",
+   "delpher": "ddd:010956935:mpeg21:a0343",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 25",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het Rotterdamsch parool",
+   "datum": "1969-05-27",
+   "delpher": "MMSARO03:259062021:mpeg21:a00141",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 13",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1969-05-27",
+   "delpher": "KBPERS01:002842021:mpeg21:a00204",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "bron": "Wikipedia – Tweede divisie 1968/69/Wedstrijden",
+   "beoordeling": "Doelpuntenmakers: minstens twee onafhankelijke kranten en voetbalarchieven.nl geven de makers op de site; Wikipedia volgt het clubarchief (krantenonderzoek 22-12-2026). Minuten en toeschouwers volgens de vaste regel.",
    "_bron": "kranten_scoreverloop_1955_1993.json"
   }
  ]

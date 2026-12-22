@@ -7783,7 +7783,9 @@
     0,
     "I"
    ]
-  ]
+  ],
+  "d": "1969-05-26",
+  "_datum_bron": "Gespeeld op maandag 26-5-1969 (tweede Pinksterdag) volgens de kranten (aankondiging Alg. Dagblad 24-5-1969; verslagen van 27-5-1969: \"gistermiddag\"), Wikipedia (Tweede divisie 1968/69) en voetbalarchieven.nl; het clubarchief had 27-5-1969. Besluit Dave 22-12-2026."
  },
  "1969-10-05|FC Wageningen": {
   "ev": [
@@ -8833,6 +8835,32 @@
   ],
   "ht": "0-1",
   "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Minuut 23 in alle kranten, de database heeft 22. GEEN NACOMPETITIE: het was een gewoon competitieduel in de eerste divisie (Alg. Dagblad: voorlaatste competitieronde). Na rust niet hervat omdat scheidsrechter Schaap ziek werd. Het restant op 12 mei eindigde in 0-1, opnieuw door Graef (87e); eindstand 0-2.",
-  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json",
+  "note": "Competitieduel eerste divisie 1992-93 (voorlaatste ronde), na rust niet hervat omdat scheidsrechter Schaap ziek werd (stand 0-1). Het restant op 12-5-1993 is het officiële duel (eindstand 0-2); dit gestaakte deel telt daarom niet mee. Besluit Dave 22-12-2026.",
+  "_note_bron": "Krantenonderzoek scoreverloop (Alg. Dagblad: voorlaatste competitieronde) en clubarchief; besluit Dave 22-12-2026."
+ },
+ "1993-05-12|Heracles Almelo": {
+  "note": "Restant van het op 9-5-1993 na rust gestaakte competitieduel (ruststand 0-1); eindstand 0-2.",
+  "ev": [
+   {
+    "m": "23",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "87",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   }
+  ],
+  "_ev_bron": "Minuut 23 voor de 0-1 (gemaakt op 9-5-1993) in alle kranten van het krantenonderzoek (kranten_scoreverloop_1955_1993.json); het clubarchief had 22. Besluit Dave 22-12-2026."
  }
 }

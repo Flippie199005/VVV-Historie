@@ -371,7 +371,7 @@ Totaal 1403 spelers in 492 duels. reserve zonder wissel in de opstelling: 698. w
 - 1969-04-07 VVV - NOAD 2-2: Ton van Elst (wisselminuut ontbreekt); Loek Huibers (reserve zonder wissel in de opstelling)
 - 1969-04-20 VVV - FC Vlaardingen 2-2: Don Burhenne (wisselminuut ontbreekt); Piet Kooiman (reserve zonder wissel in de opstelling)
 - 1969-04-27 Roda JC Kerkrade - VVV 6-2: Henk Speijcken (wisselminuut ontbreekt); Piet Kooiman (reserve zonder wissel in de opstelling)
-- 1969-05-27 AGOVV Apeldoorn - VVV 4-2: Piet Kooiman (wisselminuut ontbreekt); Tiny van Elst (reserve zonder wissel in de opstelling)
+- 1969-05-26 AGOVV Apeldoorn - VVV 4-2: Piet Kooiman (wisselminuut ontbreekt); Tiny van Elst (reserve zonder wissel in de opstelling)
 - 1969-06-01 VVV - Zwolsche Boys 0-3: Frans Swinkels (wisselminuut ontbreekt); Piet Kowcz (reserve zonder wissel in de opstelling)
 - 1969-08-31 VVV - Limburgia 0-1: Jac Weeres (wisselminuut ontbreekt); Henk Speijcken (reserve zonder wissel in de opstelling)
 - 1969-09-07 FC Eindhoven - VVV 3-0: Jacques Hermans (wisselminuut ontbreekt); Loek Huibers (reserve zonder wissel in de opstelling)
@@ -759,7 +759,7 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Stanley Bish (11): 1979-03-11 ADO Den Haag; 1979-03-18 Go Ahead Eagles; 1979-03-24 PSV; 1979-04-01 Ajax; 1979-04-14 Sparta Rotterdam; 1979-04-22 Roda JC Kerkrade; 1979-04-24 AZ; 1979-04-29 FC Volendam; 1979-05-06 Feyenoord; 1979-05-19 NAC Breda; 1979-05-27 PEC Zwolle
 - Wiel Rouleaux (11): 1967-11-12 RBC Roosendaal; 1967-11-19 Willem II; 1969-11-16 AGOVV Apeldoorn; 1969-12-28 ZFC; 1970-02-22 EDO; 1970-03-08 RBC Roosendaal; 1970-03-15 Baronie; 1970-04-26 Roda JC Kerkrade; 1970-05-10 PEC Zwolle; 1970-05-31 SC Gooiland; 1970-09-20 De Volewijckers
 - Harrie Steegh (10): 1955-06-08 FC Den Bosch; 1957-01-01 Oldenzaal; 1957-02-03 MVV Maastricht; 1959-03-15 Ajax; 1960-10-23 Sparta Rotterdam; 1961-12-17 NAC Breda; 1963-05-23 DWS; 1963-09-22 Sittardia; 1964-12-06 Roda JC Kerkrade; 1966-03-13 Xerxes
-- Piet Kooiman (10): 1968-08-25 Baronie; 1969-04-20 FC Vlaardingen; 1969-04-27 Roda JC Kerkrade; 1969-05-27 AGOVV Apeldoorn; 1969-10-19 ADO Den Haag; 1970-04-26 Roda JC Kerkrade; 1970-09-13 Limburgia; 1970-09-20 De Volewijckers; 1971-05-16 SC Drente; 1971-05-31 FC Vlaardingen
+- Piet Kooiman (10): 1968-08-25 Baronie; 1969-04-20 FC Vlaardingen; 1969-04-27 Roda JC Kerkrade; 1969-05-26 AGOVV Apeldoorn; 1969-10-19 ADO Den Haag; 1970-04-26 Roda JC Kerkrade; 1970-09-13 Limburgia; 1970-09-20 De Volewijckers; 1971-05-16 SC Drente; 1971-05-31 FC Vlaardingen
 - André Oostrom (9): 1977-09-25 PSV; 1978-04-09 Vitesse; 1978-04-16 NAC Breda; 1978-04-30 Roda JC Kerkrade; 1978-11-12 NAC Breda; 1979-04-01 Ajax; 1979-04-08 Vitesse; 1979-06-04 MVV Maastricht; 1979-06-09 NEC
 - Frans de Bruin (9): 1959-04-30 NOAD; 1959-05-03 Blauw Wit; 1959-05-10 OSS '20; 1959-05-18 DOS; 1959-11-01 Ajax; 1961-05-25 PSV; 1961-07-02 Borussia Neunkirchen; 1961-07-16 Örgryte IS; 1965-01-31 FC Volendam
 - Harald Stoter (9): 1970-05-31 SC Gooiland; 1970-08-30 FC Eindhoven; 1970-09-20 De Volewijckers; 1971-01-31 Limburgia; 1971-02-07 Hermes DVS; 1971-05-31 FC Vlaardingen; 1971-10-31 SVV; 1971-12-05 De Graafschap; 1971-12-12 Heracles Almelo
@@ -875,7 +875,7 @@ Spelers met een sterretje bij de minuten, met de duels die dat veroorzaken (mees
 - Pierre Driessen (1): 1954-10-02 Alkmaar '54
 - Remco Evers (1): 2001-10-25 FC Den Bosch
 - Roy Grootaert (1): 2001-08-21 SV TOP
-- Tiny van Elst (1): 1969-05-27 AGOVV Apeldoorn
+- Tiny van Elst (1): 1969-05-26 AGOVV Apeldoorn
 - Werner Linssen (1): 1963-05-26 Velox
 - Wiel Teeuwen (1): 1962-02-18 Rapid JC
 - Wim Nabben (1): 1965-03-28 SC Veendam
