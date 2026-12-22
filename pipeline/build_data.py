@@ -157,7 +157,10 @@ for h in H:
     mid = len(M)
     # known excluded matches
     if (h['date'], h['fix']) in {(date(1968, 1, 21), "Achilles '29 - FC VVV")}:
-        rec['c'] = 'X'; rec['note'] = "Stond als competitieduel, maar Achilles '29 speelde niet in de Eerste Divisie 1967-68; telt niet mee"
+        # besluit Dave 22-12-2026: het clubarchief koppelde dit duel aan Achilles '29, maar het was HVC - FC VVV
+        # (speelronde 21 van de eerste divisie); gestaakt bij 1-1 en op 7-4-1968 in zijn geheel overgespeeld
+        rec['c'] = 'X'; rec['o'] = 'SC Amersfoort'; rec['n'] = 'HVC - FC VVV'; rec['h'] = 0; rec['gf'], rec['ga'] = 1, 1
+        rec['note'] = 'Na 55 minuten bij 1-1 gestaakt wegens mist; op 7-4-1968 in zijn geheel overgespeeld. Het doelpunt van Don Burhenne telt niet mee.'
     if (h['date'], h['fix']) in {(date(1993, 5, 9), 'SC Heracles - VVV'), (date(2018, 11, 4), 'Feyenoord - VVV-Venlo')}:
         rec['c'] = 'X'; rec['note'] = 'Gestaakt en later opnieuw (uit)gespeeld; telt niet mee'
     # TM record

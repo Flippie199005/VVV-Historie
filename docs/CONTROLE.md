@@ -960,7 +960,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 1964-1965: 8 duels
 - 1965-1966: 5 duels
 - 1966-1967: 3 duels
-- 1967-1968: 3 duels
+- 1967-1968: 4 duels
 - 1968-1969: 3 duels
 - 1969-1970: 13 duels
 - 1970-1971: 10 duels

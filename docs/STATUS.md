@@ -8,12 +8,20 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Gestaakt duel 21-1-1968 (besluit Dave 22-12-2026):** het clubarchief zette dit duel bij Achilles '29 (0-0), maar het was HVC - FC VVV
+  (uit), speelronde 21 van de eerste divisie 1967-68. Volgens het clubarchief na 55 minuten bij 1-1 gestaakt wegens mist en op 7-4-1968 in
+  zijn geheel overgespeeld; Wikipedia (Eerste divisie 1967/68/Wedstrijden) zet de andere duels van ronde 21 op 21-1-1968 en HVC - FC VVV op
+  7-4-1968. Het record heeft nu `o` "SC Amersfoort" (zelfde naam als 7-4-1968), `n` "HVC - FC VVV", `h` 0, stand 1-1 bij de staking,
+  `c` "X", geen ruststand, en een korte notitie (ook: het doelpunt van Don Burhenne telt niet mee). wid blijft "1968-01-21". De oude
+  regel in `build_data.py` ("Achilles '29 speelde niet in de Eerste Divisie") is vervangen; bronnen in `wedstrijd_bronnen.json`. De
+  stand 1-1 komt alleen uit het clubarchief (staat in CONTROLE onder "Uitslag alleen uit het clubarchief"). Achilles '29 houdt 11 andere
+  duels (1984 V, 1986 B, 2013-2017 C en V). Zie Klaar voor andere chat (C).
 - **West-Duitsland (besluit Dave 22-12-2026, het land ten tijde van de duels):** 33 Duitse tegenstanders met alle duels tussen 23-5-1949 en
   2-10-1990 staan nu als West-Duitsland, met de toelichting "land ten tijde van de duels". Een daarvan is Borussia Neunkirchen
   (Intertoto 1961, het enige officiële duel), dus het landfilter van de tegenstanderslijst toont "West-Duitsland" als eigen keuze.
   Acht clubs speelden vóór én na 1990 en blijven Duitsland, met de toelichting "speelde vóór en na de Duitse eenwording (1990)":
   Alemannia Aachen, Borussia Mönchengladbach, Borussia Mönchengladbach U23, Fortuna Düsseldorf, MSV Duisburg, Rot-Weiss Essen,
-  SV Straelen en Wuppertaler SV. Niet omgezet, en daarom als vraag aan Dave:
+  SV Straelen en Wuppertaler SV. Niet omgezet; besluit Dave 22-12-2026: deze blijven Duitsland (afgehandeld):
   - de 25 clubs met alleen duels vóór 1949 (1906-1929), want toen bestond West-Duitsland nog niet;
   - Duisburger SpV, met duels in 1909 en 1956.
   20 clubs met alleen duels na 1990 blijven Duitsland.
@@ -685,6 +693,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **C – gestaakt duel 21-1-1968:** graag in `pipeline/gestaakte_duels.json` toevoegen: `"1968-01-21|SC Amersfoort"` met `c_orig` "C"
+  en `overgespeeld` "1968-04-07" (eerste divisie 1967-68, gestaakt bij 1-1 wegens mist). A heeft dat bestand niet aangeraakt.
 - ~~**D – clubkleuren per deel (22-12-2026):** 1954-55 heeft nu deelperiodes: NBVB rood-blauw en KNVB blauw-wit. In `app.js` zoekt
   `kleurP` de eerste periode van een seizoen (voor 1954-55 is dat geel-zwart), en de legenda in het seizoensoverzicht toont elke periode
   met "rood", dus ook rood-blauw, als rood-wit. Graag rekening houden met `deel`. In `test_claude.js` r.104 heeft A de rood-wit-test
