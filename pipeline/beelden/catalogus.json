@@ -97022,8 +97022,8 @@
   },
   {
    "id": "b3327",
-   "bestand": "foto/robert-janssen-vvv-1986-87.jpg",
-   "thumb": "foto/robert-janssen-vvv-1986-87_t.jpg",
+   "bestand": "web/b3327.jpg",
+   "thumb": "thumb/b3327.jpg",
    "soort": "portret",
    "bijschrift": "Robert Janssen in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -97040,7 +97040,15 @@
      "type": "seizoen",
      "id": "1986-1987"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3327.jpg",
+   "sha256": "1633fef77c5099b61bb53be24e67ecf0ab3cdcf334691717547611cd15d61b6c",
+   "formaat": {
+    "breed": 430,
+    "hoog": 644
+   },
+   "aangeleverd_als": "foto/robert-janssen-vvv-1986-87.jpg"
   }
  ]
 }
