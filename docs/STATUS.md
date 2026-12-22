@@ -9,13 +9,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Af**
 - **Gestaakt duel 21-1-1968 (besluit Dave 22-12-2026):** het clubarchief zette dit duel bij Achilles '29 (0-0), maar het was HVC - FC VVV
-  (uit), speelronde 21 van de eerste divisie 1967-68. Volgens het clubarchief na 55 minuten bij 1-1 gestaakt wegens mist en op 7-4-1968 in
-  zijn geheel overgespeeld; Wikipedia (Eerste divisie 1967/68/Wedstrijden) zet de andere duels van ronde 21 op 21-1-1968 en HVC - FC VVV op
-  7-4-1968. Het record heeft nu `o` "SC Amersfoort" (zelfde naam als 7-4-1968), `n` "HVC - FC VVV", `h` 0, stand 1-1 bij de staking,
-  `c` "X", geen ruststand, en een korte notitie (ook: het doelpunt van Don Burhenne telt niet mee). wid blijft "1968-01-21". De oude
-  regel in `build_data.py` ("Achilles '29 speelde niet in de Eerste Divisie") is vervangen; bronnen in `wedstrijd_bronnen.json`. De
-  stand 1-1 komt alleen uit het clubarchief (staat in CONTROLE onder "Uitslag alleen uit het clubarchief"). Achilles '29 houdt 11 andere
-  duels (1984 V, 1986 B, 2013-2017 C en V). Zie Klaar voor andere chat (C).
+  (uit), speelronde 21 van de eerste divisie 1967-68 (Wikipedia: andere duels van ronde 21 op 21-1-1968, HVC - FC VVV op 7-4-1968).
+  `o` "SC Amersfoort", `n` "HVC - FC VVV", `h` 0, stand 1-1 bij de staking, `c` "X"; wid blijft "1968-01-21". C zette `gestaakt`,
+  `c_orig` en `overgespeeld` (f9ff90f). Aanvulling uit voetbalarchieven.nl en Delpher (opgave beheer 22-12-2026), in `match_fix.json`:
+  38' Burhenne 0-1, 43' Temming 1-1 (De Tijd: "ongeveer"), 3.000 toeschouwers, scheidsrechter Klopper; ruststand 1-1 volgt daaruit
+  (berekend; De Tijd zet beide goals vóór rust). Notitie: gestaakt rond de 65e minuut volgens De Tijd, met de vermelding dat het
+  clubarchief 55 minuten geeft. Bronnen in `wedstrijd_bronnen.json`: clubarchief, Wikipedia, voetbalarchieven.nl, De Tijd (artikel
+  "22 jan.", Delpher dateert 31-1), Friese Koerier, Het Parool, De Telegraaf 22-1-1968. De Telegraaf lijkt "Nouta" als scheidsrechter
+  te geven (slecht gescand): beoordeeld, Klopper blijft. De opstelling (alleen clubarchief) is niet opgenomen. Het duel staat niet meer
+  in CONTROLE "Uitslag alleen uit het clubarchief". Achilles '29 houdt 11 andere duels.
+- **7-4-1968 HVC - FC VVV 3-1:** voetbalarchieven.nl (Wisse, Van Elst, Wisse, Temming; 2.500; Keizer) en De Tijd 8-4-1968 (3-1, 2.500)
+  bevestigen wat er stond; niets veranderd, alleen de twee bronnen toegevoegd. Ruststand 2-1 blijft berekend uit de minuten van
+  Transfermarkt; geen bron geeft de ruststand zelf.
 - **West-Duitsland (besluit Dave 22-12-2026, het land ten tijde van de duels):** 33 Duitse tegenstanders met alle duels tussen 23-5-1949 en
   2-10-1990 staan nu als West-Duitsland, met de toelichting "land ten tijde van de duels". Een daarvan is Borussia Neunkirchen
   (Intertoto 1961, het enige officiële duel), dus het landfilter van de tegenstanderslijst toont "West-Duitsland" als eigen keuze.
