@@ -2443,6 +2443,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
+- **C – test `jarig: alleen gisteren, vandaag en morgen` (`pipeline/test_claude.js` r. 66) faalt sinds `10506ff` (22-12-2026):** de test
+  eist dat geen jarige van buiten `jarigen_nu` op de pagina staat, maar het blok "Nieuw toegevoegd" toont het bijschrift van het nieuwe portret
+  `b3319` "Raymond Libregts …", en hij is jarig op 25-12. De data klopt; de test moet alleen naar het jarig-blok kijken (niet de hele `#main`).
 - **B – selectie 1922-23 (kampioensplaat, 22-12-2026):** de plaat `b3271`/`b3272` noemt elf spelers van het kampioenselftal. Zonder duel in
   1922-23 in de data: J. Tilmans (`j-tilmans`), A. Schmitz (`a-schmitz`), J. Deltrap (`j-deltrap`) en S. Heger (`s-heger`). Voorletters
   van de plaat voor personen zonder voornaam: P. Ramakers (`ramaekers`), B. Spreeuwenberg (`spreeuwenberg`), W. Klarenbeek
