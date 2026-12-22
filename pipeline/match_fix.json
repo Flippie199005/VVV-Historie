@@ -12321,8 +12321,58 @@
   "src": {
    "a": "voetbalarchieven",
    "rf": "voetbalarchieven",
-   "ev": "voetbalarchieven"
+   "ev": "voetbalarchieven",
+   "lu": "clubarchief"
   },
-  "_bron": "Gestaakt duel (telt niet mee). voetbalarchieven.nl en De Tijd 22-1-1968: 38' Burhenne 0-1, ca. 43' Temming 1-1 (kopbal), 3.000 toeschouwers, scheidsrechter Klopper (Amsterdam); Het Parool 22-1-1968 noemt ook Klopper. Opgave beheer 22-12-2026."
+  "_bron": "Gestaakt duel (telt niet mee). voetbalarchieven.nl en De Tijd 22-1-1968: 38' Burhenne 0-1, ca. 43' Temming 1-1 (kopbal), 3.000 toeschouwers, scheidsrechter Klopper (Amsterdam); Het Parool 22-1-1968 noemt ook Klopper. Opgave beheer 22-12-2026.",
+  "lu": [
+   [
+    "Frans Swinkels",
+    1
+   ],
+   [
+    "André Orval",
+    1
+   ],
+   [
+    "Jo Pepels",
+    1
+   ],
+   [
+    "Heinz Lowin",
+    1
+   ],
+   [
+    "Ger Deenen",
+    1
+   ],
+   [
+    "Leo Raats",
+    1
+   ],
+   [
+    "Jan van 't Hek",
+    1
+   ],
+   [
+    "Loek Huibers",
+    1
+   ],
+   [
+    "Frans Derix",
+    1
+   ],
+   [
+    "Ton van Elst",
+    1
+   ],
+   [
+    "Don Burhenne",
+    1
+   ]
+  ],
+  "een_bron_velden": [
+   "opstelling"
+  ]
  }
 }

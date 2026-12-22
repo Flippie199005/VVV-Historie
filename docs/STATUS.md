@@ -16,7 +16,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (berekend; De Tijd zet beide goals vóór rust). Notitie: gestaakt rond de 65e minuut volgens De Tijd, met de vermelding dat het
   clubarchief 55 minuten geeft. Bronnen in `wedstrijd_bronnen.json`: clubarchief, Wikipedia, voetbalarchieven.nl, De Tijd (artikel
   "22 jan.", Delpher dateert 31-1), Friese Koerier, Het Parool, De Telegraaf 22-1-1968. De Telegraaf lijkt "Nouta" als scheidsrechter
-  te geven (slecht gescand): beoordeeld, Klopper blijft. De opstelling (alleen clubarchief) is niet opgenomen. Het duel staat niet meer
+  te geven (slecht gescand): beoordeeld, Klopper blijft. De VVV-opstelling (11 spelers, alleen clubarchief) is op besluit Dave 22-12-2026 opgenomen met `een_bron_velden` ["opstelling"]; De Tijd bevestigt Swinkels op doel. Alle 11 hadden al een ID. In stats.json blijven wedstrijden, minuten en goals gelijk; er komt per speler alleen een regel "telt niet mee" bij, en `minuten_per_wedstrijd` krijgt 11× 90 (zoals bij 1956-11-18; zie Klaar voor andere chat, C). Het duel staat niet meer
   in CONTROLE "Uitslag alleen uit het clubarchief". Achilles '29 houdt 11 andere duels.
 - **7-4-1968 HVC - FC VVV 3-1:** voetbalarchieven.nl (Wisse, Van Elst, Wisse, Temming; 2.500; Keizer) en De Tijd 8-4-1968 (3-1, 2.500)
   bevestigen wat er stond; niets veranderd, alleen de twee bronnen toegevoegd. Ruststand 2-1 blijft berekend uit de minuten van
@@ -698,6 +698,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **C – minuten bij gestaakte duels:** `minuten_per_wedstrijd` geeft voor de gestaakte duels 21-1-1968 en 18-11-1956 alle basisspelers 90
+  minuten. De tellingen veranderen niet (de duels zijn `c` "X"), maar de duels duurden korter: 21-1-1968 rond 65 minuten (De Tijd), 18-11-1956
+  ongeveer 80. Graag bekijken of daar geen 90 moet staan, of geen minuten.
 - ~~**D – clubkleuren per deel (22-12-2026):** 1954-55 heeft nu deelperiodes: NBVB rood-blauw en KNVB blauw-wit. In `app.js` zoekt
   `kleurP` de eerste periode van een seizoen (voor 1954-55 is dat geel-zwart), en de legenda in het seizoensoverzicht toont elke periode
   met "rood", dus ook rood-blauw, als rood-wit. Graag rekening houden met `deel`. In `test_claude.js` r.104 heeft A de rood-wit-test
