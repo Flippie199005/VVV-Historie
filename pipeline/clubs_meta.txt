@@ -1,5 +1,6 @@
 # naam|land|status (b=bestaat nog, o=opgeheven/opgegaan in andere club, ?=onbekend)|toelichting
 AEK Athene|Griekenland|b|
+Bleijerheide|Nederland|?|SV Bleijerheide, opgericht 27-07-1914; ging op 10-11-1954 met SV Kerkrade Minor samen in Roda Sport, de voorloper van Roda JC (bron: Roda JC, De stamboom van Roda JC)
 Geldrop|Nederland|?|amateurclub uit Geldrop (VV Geldrop; in het clubarchief "Geldrop / AEK"); niet AEK Athene
 ADO Den Haag|Nederland|b|
 AGOVV Apeldoorn|Nederland|o|betaald voetbal failliet in 2013
@@ -63,6 +64,7 @@ Jong FC Twente|Nederland|b|
 Jong FC Utrecht|Nederland|b|
 Jong Feyenoord|Nederland|b|
 Jong PSV|Nederland|b|
+Juliana|Nederland|?|opgericht 20-07-1910; ging op 14-11-1954 met Rapid '54 samen in Rapid JC, de voorloper van Roda JC (bron: Roda JC, De stamboom van Roda JC); VVV speelde later nog tegen Juliana (oefenduels tot 1990), daarover zegt de stamboom niets
 Kozakken Boys|Nederland|b|
 Limburgia|Nederland|b|
 MVV Maastricht|Nederland|b|
@@ -78,17 +80,18 @@ PEC Zwolle|Nederland|b|
 PSV|Nederland|b|
 Panningen|Nederland|b|
 Quick '20|Nederland|b|
+Rapid '54|Nederland|o|opgericht 01-07-1954; ging op 14-11-1954 met Juliana samen in Rapid JC, de voorloper van Roda JC (bron: Roda JC, De stamboom van Roda JC)
 RBC Roosendaal|Nederland|o|betaald voetbal failliet in 2011
 RCH|Nederland|b|
 RKC Waalwijk|Nederland|b|
 RKSV Groene Ster|Nederland|b|
 Racing Club Heemstede|Nederland|b|
-Rapid JC|Nederland|o|opgegaan in Roda JC (1962)
+Rapid JC|Nederland|o|ontstaan op 14-11-1954 uit de fusie van Juliana (opgericht 20-07-1910) en Rapid '54 (opgericht 01-07-1954); opgegaan in Roda JC (1962), op 27-06-1962 (bron: Roda JC, De stamboom van Roda JC)
 Rheden|Nederland|b|
 Rigtersbleek|Nederland|b|
 Rijnsburgse Boys|Nederland|b|
-Roda JC Kerkrade|Nederland|b|
-Roda Sport|Nederland|o|opgegaan in Roda JC (1962)
+Roda JC Kerkrade|Nederland|b|ontstaan op 27-06-1962 uit Rapid JC en Roda Sport (bron: Roda JC, De stamboom van Roda JC)
+Roda Sport|Nederland|o|ontstaan op 10-11-1954 uit de fusie van SV Bleijerheide (opgericht 27-07-1914) en SV Kerkrade Minor (opgericht 01-08-1926); opgegaan in Roda JC (1962), op 27-06-1962 (bron: Roda JC, De stamboom van Roda JC)
 Rohda Raalte|Nederland|b|
 SC Amersfoort|Nederland|o|opgeheven in 1982
 SC Cambuur|Nederland|b|

@@ -8,6 +8,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Stamboom Roda JC (besluit Dave 22-12-2026, één bron: Roda JC, "De stamboom van Roda JC"):** `clubs_meta.txt` heeft nu de volgende
+  toelichtingen, met datums:
+  - Rapid JC: 14-11-1954, uit Juliana en Rapid '54.
+  - Roda Sport: 10-11-1954, uit SV Bleijerheide en SV Kerkrade Minor.
+  - Roda JC Kerkrade: 27-06-1962, uit Rapid JC en Roda Sport.
+  Nieuw toegevoegd: Juliana (opgericht 20-07-1910), Bleijerheide (27-07-1914) en Rapid '54 (01-07-1954). Juliana en Bleijerheide hebben
+  status "?", omdat de stamboom niets zegt over een voortgezette amateurclub. VVV speelde tot 1990 nog tegen Juliana; dat staat in de
+  notitie. "Kerkrade" (twee duels in de 1e Klasse Zuid I 1949-50) is niet gekoppeld: niet zeker of dat SV Kerkrade Minor is.
 - **Periodetitel 1983-84 (besluit Dave 22-12-2026):** vierde periode, beslist op 6-5-1984 (VVV – FC Twente 4-2), in `periodetitels.json`
   met `een_bron: true`. Bron: de tv-beelden met de periodestand na afloop. nl.wikipedia (Eerste divisie 1983/84) noemt geen
   periodekampioenen. Klopt met de data: in de vierde periode (31-3 t/m 12-5-1984) won VVV 6 duels en speelde het 1 keer gelijk, dus 13
