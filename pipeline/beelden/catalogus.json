@@ -96532,8 +96532,8 @@
   },
   {
    "id": "b3312",
-   "bestand": "foto/vvv-feijenoord-1947-08-24.jpg",
-   "thumb": "foto/vvv-feijenoord-1947-08-24_t.jpg",
+   "bestand": "web/b3312.jpg",
+   "thumb": "thumb/b3312.jpg",
    "soort": "wedstrijdfoto",
    "datum": "1947-08-24",
    "bijschrift": "VVV – Feijenoord, Zilveren Bal, 24 augustus 1947 (Sparta-terrein, Rotterdam). Bijschrift in de krant: \"Is die bal betoverd? Aan de gelaatsuitdrukking van de V.V.V.'er op de grond en de Feyenoordspeler op de achtergrond zou men het bijna wel zeggen....\"",
@@ -96552,7 +96552,15 @@
      "type": "seizoen",
      "id": "1947-1948"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3312.jpg",
+   "sha256": "f91d8f0373dc43a48bf3b4b5ae09002f1a4ebeca708f476e6a176adb648ab05d",
+   "formaat": {
+    "breed": 1038,
+    "hoog": 941
+   },
+   "aangeleverd_als": "foto/vvv-feijenoord-1947-08-24.jpg"
   }
  ]
 }
