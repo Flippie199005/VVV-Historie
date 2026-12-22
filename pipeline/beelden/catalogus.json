@@ -97049,6 +97049,46 @@
     "hoog": 644
    },
    "aangeleverd_als": "foto/robert-janssen-vvv-1986-87.jpg"
+  },
+  {
+   "id": "b3328",
+   "bestand": "foto/luc-joordens-vvv-2003-04.jpg",
+   "thumb": "foto/luc-joordens-vvv-2003-04_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Luc Joordens in het gele Erima-shirt van VVV-Venlo, spelersportret van de clubfotograaf in De Koel.",
+   "bron": "VVV-Venlo (clubfotograaf)",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Seizoen afgeleid, niet uit een bijschrift: Luc Joordens staat in de data alleen in 2003-04 bij VVV.",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "luc-joordens",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "2003-2004"
+    }
+   ]
+  },
+  {
+   "id": "b3329",
+   "bestand": "logos/vvv-venlo-1966-1982.svg",
+   "soort": "logo",
+   "bijschrift": "Logo van FC VVV, seizoen 1966-67 t/m 1981-82 (rode periode; kleine variaties niet apart opgenomen)",
+   "bron": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Periode afgeleid uit de clubnaam FC VVV (vanaf 1-7-1966) en het volgende logo (b1486, vanaf 1982-83), besluit Dave 22-12-2026.",
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo",
+     "rol": "clublogo",
+     "van": "1966-1967",
+     "tot": "1981-1982"
+    }
+   ]
   }
  ]
 }
