@@ -38915,6 +38915,14 @@
       "doelpunten",
       "ruststand"
      ]
+    },
+    {
+     "naam": "Het Rotterdamsch Parool",
+     "datum": "1947-08",
+     "rubriek": "verslag Zilveren Bal (VVV–Feijenoord)",
+     "velden": [
+      "doelpunten"
+     ]
     }
    ],
    "spelers": [
@@ -38949,14 +38957,16 @@
      "s": [
       1,
       1
-     ]
+     ],
+     "p": "Van Kilsdonk"
     },
     {
      "v": 0,
      "s": [
       1,
       2
-     ]
+     ],
+     "p": "Brandes"
     },
     {
      "v": 1,
@@ -38968,7 +38978,7 @@
     }
    ],
    "status": "bevestigd",
-   "note": "Zilveren Bal 1947 op het Sparta-terrein in Rotterdam. Na 2-2 won VVV na strafschoppen. Scoreverloop volgens de Bredasche Courant, de enige krant die beide VVV-doelpunten beschrijft: Nass 1-0, Feijenoord 1-1 en 1-2 (ruststand 1-2, makers niet genoemd), Backus 2-2. De verhalen in de kranten verschillen. In de strafschoppenserie benutte VVV drie strafschoppen; het aantal van Feijenoord is niet bekend. Gespeeld over 2x30 minuten (regel Zilveren Bal, besluit Dave 22-12-2026).",
+   "note": "Zilveren Bal 1947 op het Sparta-terrein in Rotterdam. Na 2-2 won VVV na strafschoppen. Scoreverloop volgens de Bredasche Courant, de enige krant die beide VVV-doelpunten beschrijft: Nass 1-0, Feijenoord 1-1 en 1-2 (ruststand 1-2), Backus 2-2. De verhalen in de kranten verschillen. In de strafschoppenserie benutte VVV drie strafschoppen; het aantal van Feijenoord is niet bekend. Gespeeld over 2x30 minuten (regel Zilveren Bal, besluit Dave 22-12-2026). De Feijenoord-doelpunten maakten Van Kilsdonk (1-1) en Brandes (1-2) volgens Het Rotterdamsch Parool (augustus 1947, vermoedelijk 25-8; besluit Dave 22-12-2026).",
    "ht": "1-2",
    "duur": 60
   },
