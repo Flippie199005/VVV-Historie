@@ -962,6 +962,15 @@ for _p in plist:
     _p['id'] = _person_id(_p['n'], _p.get('b', '')); _live.add(_p['id'])
 for _s in STAFF:
     _s['id'] = _person_id(_s['n'], _s.get('b', '')); _live.add(_s['id'])
+# spelers die alleen via pipeline/selectie_extra.json (bron, zonder duel) bij VVV horen: ook in players, achteraan (indexen
+# blijven gelijk), zodat er een spelerspagina is (chat C, 22-12-2026). Naam uit personen_ids.tsv; telt nergens mee (geen duels).
+if os.path.exists('selectie_extra.json'):
+    _naam_van = {_i: _nm for _nm, _i in _reg.items()}
+    for _sz, _L in json.load(open('selectie_extra.json', encoding='utf-8')).get('seizoenen', {}).items():
+        for _x in _L:
+            if _x.get('id') in _live: continue
+            assert _x.get('id') in _naam_van, f"selectie_extra.json: onbekende persoons-ID {_x.get('id')!r} (eerst in personen_ids.tsv)"
+            plist.append({'n': _naam_van[_x['id']], 'b': None, 'id': _x['id'], 'zonder_duel': True}); _live.add(_x['id'])
 # aanvullende persoonsgegevens (personen_extra.json, o.a. uit het beheerscherm)
 if os.path.exists('personen_extra.json'):
     _PX = json.load(open('personen_extra.json', encoding='utf-8'))['personen']

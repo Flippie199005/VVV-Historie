@@ -629,8 +629,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     RFC Roermond–VVV 3-6-1923. Niet gekoppeld: Alliance–VVV 27-5-1923 (alleen "de VVV-doelman", zonder naam). De J. Delsing die in april
     1914 als doelman werd aangekondigd (Preussen Duisburg, `genoemd`) is niet samengevoegd: geen bron die dat zegt.
   - Twijfel: bij VVV–Gudok 5-12-1926 staat "Delsing linksback"; die staat op `delsing` (M.), zoals de andere duels uit 1926-28.
-  - Nieuwe ID's `a-schmitz` (A. Schmitz) en `j-deltrap` (J. Deltrap) in `personen_ids.tsv`. Ze staan **niet** in `selectie_extra.json`:
-    `build_stats.py` neemt alleen ID's uit `data.json` → `players`, en wie in geen enkel duel staat, komt daar niet in (zie *Klaar voor C*).
+  - Nieuwe ID's `a-schmitz` (A. Schmitz) en `j-deltrap` (J. Deltrap) in `personen_ids.tsv`. **Gedaan door C (22-12-2026):** de bouw
+    neemt ID's uit `selectie_extra.json` nu ook op in `players` (`zonder_duel: true`), en C zette beide in "1922-1923" met de plaat als bron.
+    Ook de tijdlijnregel 1922-23 is aangepast door C ("na degradatie uit de 1e Klasse Zuid (1921-1922)").
   - `selectie_extra.json` "1922-1923": de plaat als bron bij j-tilmans en s-heger (nu `zonder_duel`) en bij de zeven die er al via een duel
     in stonden (j-delsing, ramaekers, karel-paes, klarenbeek, mansvelders, delsing, spreeuwenberg).
 - Kampioensplaat 1922-23 (22-12-2026, opdracht Dave; bron: "Kampioensplaat Eerste elftal VVV 1922-'23", privécollectie): "Eerste elftal VVV
@@ -1481,11 +1482,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   `j-delsing`, A. Schmitz `a-schmitz`; onder J. Deltrap `j-deltrap`, P. Ramakers `ramaekers`, S. Heger `s-heger`. Blad 2 boven K. Paes
   `karel-paes`, B. Spreeuwenberg `spreeuwenberg`; onder W. Klarenbeek `klarenbeek`, J. Mansvelder `mansvelders`, M. Delsing `delsing`.
   Let op: `a-schmitz` en `j-deltrap` staan nog niet in `data.json` → `players` (zie C hieronder); een koppeling op die twee kan pas daarna.
-- **C – spelers zonder duel (22-12-2026):** `a-schmitz` en `j-deltrap` (kampioensplaat 1922-23) staan in `personen_ids.tsv` maar in geen
-  enkel duel, dus niet in `players`; `selectie_extra.json` weigert ze daarom. Voorstel: `build_data.py` neemt de ID's uit `selectie_extra.json`
-  op in `players` (naam uit `personen_ids.tsv`), dan zet B ze in "1922-1923".
-- **C – tijdlijn 1922-23:** "Seizoen 1922-1923: VVV speelt in de 2e klasse Zuid B (degradatie)" naast "Kampioen" leest verwarrend.
-  Voorstel voor `build_stats.py`: "na degradatie" of de degradatie bij het eind van 1921-22 zetten. Inhoudelijk klopt het (11e van 11).
 - **E – koppelingen op foto's (20-12-2026):** nieuwe persoons-ID's `sjraar-brinkman` en `jan-holthuysen` (b0567, b0569 "Jan Holthuysen");
   "Albers" op b1351 = `alberts`; b1527 "Holthuijzen scoort" (VVV–Tegelen 11-12-1938) = `holthuysen`, die in de data de 1-0 en 2-0 maakt.
   `schreurs` heeft (nog) geen voornaam; "Bèr Schreurs" op b0567 blijft wel `schreurs`.
@@ -1531,6 +1527,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), alle afgeleide waarden (`stats.json`,
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
+
+**Af 22-12-2026 (spelers alleen via selectie_extra; punt van B):** `build_data.py` neemt ID's uit `selectie_extra.json` die in geen duel
+staan op in `players` (achteraan, naam uit `personen_ids.tsv`, `zonder_duel: true`), zodat ze een spelerspagina hebben en E een portret kan
+koppelen; ze tellen nergens mee. `a-schmitz` en `j-deltrap` staan nu in "1922-1923" (bron: de kampioensplaat). In `stats.json` → `spelers`
+hebben ze (zoals 36 anderen zonder duel) geen blok. DATAMODEL, test.
 
 **Af 22-12-2026 (selectie met bron; tijdlijn promotie/degradatie amateurtijd; meldingen B):**
 - `pipeline/selectie_extra.json` (seizoen → `[{id, bron, notitie?}]`, nu leeg): `build_stats.py` zet zo'n speler in

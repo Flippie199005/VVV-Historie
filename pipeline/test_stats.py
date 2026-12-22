@@ -141,5 +141,12 @@ _tl = [e['tekst'] for e in st['tijdlijn'] if e.get('tijdperk') == 'A' and e['soo
 eis('tijdlijn: degradatie/promotie met het vorige seizoen erbij (niet los "(degradatie)")',
     _tl and all(', na ' in x and ' uit de ' in x for x in _tl) and any(x.startswith('Seizoen 1922-1923') and 'degradatie uit de 1e klasse' in x.lower() for x in _tl), _tl[:3])
 
+# spelers alleen via selectie_extra.json staan in players (22-12-2026)
+_zd = {p['id'] for p in dd['players'] if p.get('zonder_duel')}
+eis('selectie_extra: a-schmitz en j-deltrap in players (zonder_duel) en in de selectie 1922-23',
+    {'a-schmitz', 'j-deltrap'} <= _zd and {'a-schmitz', 'j-deltrap'} <= {x['id'] for x in st['seizoenen']['1922-1923']['selectie'] if x.get('zonder_duel')})
+_pidx = {p['id']: i for i, p in enumerate(dd['players'])}
+eis('selectie_extra: spelers zonder duel staan in geen opstelling', not any(l[0] in {_pidx[i] for i in _zd} for m in dd['matches'] for l in (m.get('lu') or [])))
+
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)
