@@ -634,10 +634,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     opstelling van dit duel); ruststand `ht` "1-2" (thuis-uit, VVV thuis). Bron erbij: Bredasche Courant (Delpher MMSAB03:000068161:mpeg21:a0051),
     datum alleen "1947-08" (Delpher niet bereikbaar; graag de dag). VVV benutte 3 strafschoppen in de serie; dat staat in de `note`, want het
     aantal van Feijenoord is onbekend en het amateurblok geeft `pen` niet door. Maasbode en Volkskrant blijven staan.
-  - Nieuw duel HVV (Den Haag)–VVV 1-0 op 31-8-1947 (Zilveren Bal 2e ronde, voorwedstrijden 's morgens, Rotterdam; `een_bron`), bron Het vrije
-    volk (Delpher ddd:010949785:mpeg21:a0033), datum "1947-09" (vermoedelijk 1-9-1947). H.V.V. is aangenomen als HVV uit Den Haag.
+  - Nieuw duel HVV (Den Haag)–VVV 1-0 op 31-8-1947 (Zilveren Bal 2e ronde, voorwedstrijden 's morgens, Rotterdam), bron Het vrije
+    volk (Delpher ddd:010949785:mpeg21:a0033), datum "1947-09" (vermoedelijk 1-9-1947). Tweede bron De Volkskrant (ABCDDD:010936337:mpeg21:a0072, "1947-09"):
+    HVV is HVV uit Den Haag; doelpunt 1-0 Van Heeswijk, minuut onbekend (besluit Dave 22-12-2026). `een_bron` weg, status bevestigd.
   - `duur: 60` (2x30, zoals bij de Zilveren Bal 1954 t/m de halve finale) bij alle Zilveren Bal-duels van VVV 1947-1953: 24-8 en 31-8-1947,
-    21-8 en 28-8-1949, 19-8 en 26-8-1951, 16-8-1953. Dave schreef "een half uur": als hij 2x15 bedoelt, moet het 30 worden (vraag aan Dave).
+    21-8 en 28-8-1949, 19-8 en 26-8-1951, 16-8-1953. Bevestigd: een Zilveren Bal-duel duurde 2x30 minuten (besluit Dave 22-12-2026).
 - Delsings en selectie 1922-23 (22-12-2026, besluit Dave: "J Delsing is inderdaad de keeper en M Delsing de doelpunten maker"):
   - `delsing` (doelpuntenmaker 1922-28) heet nu **M. Delsing** (`personen_extra.json`, plaat als bron). Nieuwe ID **`j-delsing`** (J. Delsing,
     doelman) in de drie duels waar het verslag "doelman Delsing" noemt: VVV–Boxtel 8-4-1923, VVV–MVV 6-5-1923 (was `genoemd`) en
