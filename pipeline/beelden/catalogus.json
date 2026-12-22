@@ -96556,8 +96556,8 @@
   },
   {
    "id": "b3313",
-   "bestand": "foto/jos-luhukay-vvv-1986-88.jpg",
-   "thumb": "foto/jos-luhukay-vvv-1986-88_t.jpg",
+   "bestand": "web/b3313.jpg",
+   "thumb": "thumb/b3313.jpg",
    "soort": "portret",
    "bijschrift": "Jos Luhukay in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -96578,12 +96578,20 @@
      "type": "seizoen",
      "id": "1987-1988"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3313.jpg",
+   "sha256": "84783962a63d718c6ab0204f9f29921fe17a97bfa5d1117fb7be99d4cdaa6258",
+   "formaat": {
+    "breed": 339,
+    "hoog": 513
+   },
+   "aangeleverd_als": "foto/jos-luhukay-vvv-1986-88.jpg"
   },
   {
    "id": "b3314",
-   "bestand": "foto/jos-rutten-vvv-1986-88.jpg",
-   "thumb": "foto/jos-rutten-vvv-1986-88_t.jpg",
+   "bestand": "web/b3314.jpg",
+   "thumb": "thumb/b3314.jpg",
    "soort": "portret",
    "bijschrift": "Jos Rutten in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -96604,12 +96612,20 @@
      "type": "seizoen",
      "id": "1987-1988"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3314.jpg",
+   "sha256": "3235a0126bd3423f99cadea5e55b54c81c31eb07a719013c2be6145e7054d912",
+   "formaat": {
+    "breed": 342,
+    "hoog": 516
+   },
+   "aangeleverd_als": "foto/jos-rutten-vvv-1986-88.jpg"
   },
   {
    "id": "b3315",
-   "bestand": "foto/ger-van-rosmalen-vvv-1986-88.jpg",
-   "thumb": "foto/ger-van-rosmalen-vvv-1986-88_t.jpg",
+   "bestand": "web/b3315.jpg",
+   "thumb": "thumb/b3315.jpg",
    "soort": "portret",
    "bijschrift": "Ger van Rosmalen in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -96630,12 +96646,20 @@
      "type": "seizoen",
      "id": "1987-1988"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3315.jpg",
+   "sha256": "a4c245c768b13b0394070b1871d71a59b2631e8fbea5665021a20ea3673e9f59",
+   "formaat": {
+    "breed": 345,
+    "hoog": 515
+   },
+   "aangeleverd_als": "foto/ger-van-rosmalen-vvv-1986-88.jpg"
   },
   {
    "id": "b3316",
-   "bestand": "foto/chris-burhenne-vvv-1986-88.jpg",
-   "thumb": "foto/chris-burhenne-vvv-1986-88_t.jpg",
+   "bestand": "web/b3316.jpg",
+   "thumb": "thumb/b3316.jpg",
    "soort": "portret",
    "bijschrift": "Chris Burhenne in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -96656,12 +96680,20 @@
      "type": "seizoen",
      "id": "1987-1988"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3316.jpg",
+   "sha256": "f2102a8fbbfd5ab45f6ea3766140dd67f55dac3ff11e5527cac9a78d79c81ba7",
+   "formaat": {
+    "breed": 346,
+    "hoog": 518
+   },
+   "aangeleverd_als": "foto/chris-burhenne-vvv-1986-88.jpg"
   },
   {
    "id": "b3317",
-   "bestand": "foto/edwin-van-berge-henegouwen-vvv-1986-88.jpg",
-   "thumb": "foto/edwin-van-berge-henegouwen-vvv-1986-88_t.jpg",
+   "bestand": "web/b3317.jpg",
+   "thumb": "thumb/b3317.jpg",
    "soort": "portret",
    "bijschrift": "Edwin van Berge Henegouwen in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -96682,12 +96714,20 @@
      "type": "seizoen",
      "id": "1987-1988"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3317.jpg",
+   "sha256": "9a145a0709aca725378c8f61bf74eb953ec55c6d82cc0038d227ade4c76cbb45",
+   "formaat": {
+    "breed": 341,
+    "hoog": 440
+   },
+   "aangeleverd_als": "foto/edwin-van-berge-henegouwen-vvv-1986-88.jpg"
   },
   {
    "id": "b3318",
-   "bestand": "foto/john-lammers-vvv-1986-88.jpg",
-   "thumb": "foto/john-lammers-vvv-1986-88_t.jpg",
+   "bestand": "web/b3318.jpg",
+   "thumb": "thumb/b3318.jpg",
    "soort": "portret",
    "bijschrift": "John Lammers in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -96708,12 +96748,20 @@
      "type": "seizoen",
      "id": "1987-1988"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3318.jpg",
+   "sha256": "0cfacd33380a87294c917320cf769d04d8cb95fa17a13928701bce1bbbd6464b",
+   "formaat": {
+    "breed": 346,
+    "hoog": 520
+   },
+   "aangeleverd_als": "foto/john-lammers-vvv-1986-88.jpg"
   },
   {
    "id": "b3319",
-   "bestand": "foto/raymond-libregts-vvv-1986-88.jpg",
-   "thumb": "foto/raymond-libregts-vvv-1986-88_t.jpg",
+   "bestand": "web/b3319.jpg",
+   "thumb": "thumb/b3319.jpg",
    "soort": "portret",
    "bijschrift": "Raymond Libregts in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -96734,12 +96782,20 @@
      "type": "seizoen",
      "id": "1987-1988"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3319.jpg",
+   "sha256": "fb63faffdebcac216cba6ffab770b73ed456b4685d1e525ea49d9e79fad2fcf0",
+   "formaat": {
+    "breed": 342,
+    "hoog": 515
+   },
+   "aangeleverd_als": "foto/raymond-libregts-vvv-1986-88.jpg"
   },
   {
    "id": "b3320",
-   "bestand": "foto/rik-laurs-vvv.jpg",
-   "thumb": "foto/rik-laurs-vvv_t.jpg",
+   "bestand": "web/b3320.jpg",
+   "thumb": "thumb/b3320.jpg",
    "soort": "portret",
    "bijschrift": "Rik Laurs in het blauwe keepersshirt van VVV-Venlo, spelersportret van de clubfotograaf.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -96760,12 +96816,20 @@
      "type": "seizoen",
      "id": "1990-1991"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3320.jpg",
+   "sha256": "7f88391516bb03ea9b7d21c7e344d04d2c2bd61252f952d4bc05ffbf697ff74b",
+   "formaat": {
+    "breed": 472,
+    "hoog": 711
+   },
+   "aangeleverd_als": "foto/rik-laurs-vvv.jpg"
   },
   {
    "id": "b3321",
-   "bestand": "foto/remy-reynierse-vvv-1986-88.jpg",
-   "thumb": "foto/remy-reynierse-vvv-1986-88_t.jpg",
+   "bestand": "web/b3321.jpg",
+   "thumb": "thumb/b3321.jpg",
    "soort": "portret",
    "bijschrift": "Remy Reynierse in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -96786,7 +96850,15 @@
      "type": "seizoen",
      "id": "1987-1988"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3321.jpg",
+   "sha256": "79244707aee16ca8033a91ecf62da4be5ac66683ab0b9fd69363ec19ca85f8f2",
+   "formaat": {
+    "breed": 475,
+    "hoog": 712
+   },
+   "aangeleverd_als": "foto/remy-reynierse-vvv-1986-88.jpg"
   }
  ]
 }
