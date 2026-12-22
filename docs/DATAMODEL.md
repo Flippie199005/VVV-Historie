@@ -98,6 +98,9 @@ Algemene afspraken
 | `s` | `"1960-1961"` | seizoen, alleen als het afwijkt van wat de datum zegt |
 | `rd` | `"1e ronde"` | ronde (beker, play-offs) |
 | `a` | `22000` | toeschouwers |
+| `gestaakt` | `true` | het duel is gestaakt (besluit Dave 22-12-2026; `pipeline/gestaakte_duels.json`, `gestaakt.py`). `c` blijft `"X"`: het telt nergens mee |
+| `c_orig` | `"C"` | alleen bij `gestaakt`: de soort waarin het duel gespeeld werd (codes als `c`). Toon dit met het label "gestaakt" in plaats van "niet meegeteld" |
+| `overgespeeld` | `"1956-12-26"` | alleen bij `gestaakt`, optioneel: `wid` van het overgespeelde duel of het restant |
 | `zonder_publiek` | `"coronamaatregelen"` | alleen bij een officieel duel dat zonder publiek is gespeeld: de reden (nu alleen coronamaatregelen, 2020-21 en 14-11-2021 t/m 21-01-2022; besluit Dave 21-12-2026; `pipeline/zonder_publiek.py`). `a` is dan `0`. Toon "zonder publiek (coronamaatregelen)" in plaats van 0 of leeg. Telt niet als ontbrekend toeschouwersaantal en niet mee in toeschouwersrecords of -gemiddelden |
 | `tr` | `"Ferdi Silz"` | trainer VVV |
 | `rf` | `"Gert-Jan de Boer"` | scheidsrechter |

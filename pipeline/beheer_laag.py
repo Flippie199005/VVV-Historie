@@ -8,6 +8,7 @@ andere bronnen gaven (voor de datachats; die overschrijven dat niet, maar melden
 import bisect, json, os, re
 import gezag as _gz
 import zonder_publiek as _zp
+import gestaakt as _gst
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LAAG = os.path.join(HERE, 'beheer', 'beheer_data.json')
@@ -258,6 +259,7 @@ def oefen_trainers(_d):
 def toepassen(_d):
     _toepassen(_d)
     _zp.markeer(_d)   # duels zonder publiek (coronamaatregelen, besluit Dave 21-12-2026), na Daves invoer
+    _gst.markeer(_d)  # gestaakte duels: gestaakt, c_orig, overgespeeld (besluit Dave 22-12-2026)
 
 
 def _toepassen(_d):

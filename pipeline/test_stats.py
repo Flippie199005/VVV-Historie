@@ -110,5 +110,21 @@ eis('oefentrainers: elk oefenduel in het betaald voetbal heeft een trainer', all
 eis('oefentrainers: geen trainer uit de staf bij amateuroefenduels zonder staf-trainer (geen gissingen)',
     not any((m.get('src') or {}).get('tr') == 'staf' and m.get('tp') == 'A' for m in _vo))
 
+# gestaakte duels (besluit Dave 22-12-2026; pipeline/gestaakte_duels.json, gestaakt.py)
+import gestaakt as gst, tempfile
+_g = [m for m in dd['matches'] if m.get('gestaakt')]
+_w = {m.get('wid') or m['d']: m for m in dd['matches']}
+eis('gestaakt: vier duels (HEC 1929, SC Enschede 1956, Heracles 1993, Feyenoord 2018)',
+    sorted(m['d'] for m in _g) == ['1929-03-31', '1956-11-18', '1993-05-09', '2018-11-04'], [m['d'] for m in _g])
+eis('gestaakt: c blijft X, c_orig gezet, overgespeeld wijst naar een geteld duel',
+    all(m['c'] == 'X' and m.get('c_orig') for m in _g) and all(_w[m['overgespeeld']]['c'] != 'X' for m in _g if m.get('overgespeeld')))
+eis('gestaakt: andere X-duels niet gemarkeerd', not any(m.get('gestaakt') for m in dd['matches'] if m['d'] in ('1907-04-14', '1910-02-20', '1911-02-12', '1923-05-21', '1934-05-13', '1968-01-21')))
+with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False) as _f:
+    json.dump({'duels': {'2000-01-01|Q': {'c_orig': 'C'}}}, _f)
+try:
+    gst.markeer({'matches': [{'d': '2000-01-01', 'o': 'Q', 'c': 'C'}]}, _f.name); _stop = False
+except SystemExit: _stop = True
+eis('gestaakt: een duel dat geen X is stopt de bouw', _stop)
+
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)

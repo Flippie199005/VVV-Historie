@@ -1487,6 +1487,14 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 22-12-2026 (gestaakte duels, besluit Dave 22-12-2026):** `pipeline/gestaakte_duels.json` + `gestaakt.py` (aan het eind van
+`beheer_laag.toepassen`): gestaakte duels houden `c: "X"` (tellingen gelijk, `fmt` gelijk) en krijgen `gestaakt: true`, `c_orig` en
+eventueel `overgespeeld` (wid). Vier duels: HEC 31-3-1929 (C, 2e Klasse B Zuid, niet overgespeeld), SC Enschede 18-11-1956 (C, →
+26-12-1956), Heracles Almelo 9-5-1993 (C, restant 12-5-1993), Feyenoord 4-11-2018 (C: Eredivisie, lichtmasten uitgevallen, → 6-12-2018;
+Dave noemde het "beker", maar het overgespeelde duel is een competitieduel). Niet gemarkeerd (geen gestaakte duels): 1907 Willem II
+(kampioensfinale), 1910 Patronaat (niet opgekomen), 1911 Concordia (door de bond overgespeeld), 1923 Alliance, 1934 Picus, 1968 Achilles '29.
+DATAMODEL, test in `test_stats.py`. Alleen `data.json` veranderde.
+
 **Af 22-12-2026 (trainers bij oefenduels, besluit Dave 22-12-2026):** `beheer_laag.oefen_trainers` (in `build_data.py` ná het aanvullen
 van de trainerseizoenen): oefenduels zonder `tr` krijgen de hoofdtrainer uit de staf-seizoenen; bij meer hoofdtrainers in het seizoen die
 van het dichtstbijzijnde officiële duel ervóór, anders (zomer) het eerste erna. `src.tr = "staf"`, bestaande `tr` blijft. 1019 oefenduels
@@ -1494,7 +1502,7 @@ ingevuld, alle uit het betaald voetbal (1950-59: 45, 1960-69: 76, 1970-79: 167, 
 2020-29: 73); 251 daarvan in een seizoen met meer trainers. 159 amateuroefenduels blijven leeg: in die seizoenen (vóór 1930, 1931-47) heeft
 de staf geen trainer; de amateuroefenduels in seizoenen met een staf-trainer hadden er al een. `stats.json` en `week.json` bleven gelijk
 (oefenduels tellen niet mee). Let op: een oefenduel in juni hoort bij het oude seizoen; bij 3 duels is dat een andere trainer dan bij het
-eerste duel van het nieuwe seizoen (zie *Openstaand*). Test in `test_stats.py`.
+eerste duel van het nieuwe seizoen (Zagreb 1956, VVV Oude Glorie 1964, FCV 1981): akkoord Dave 22-12-2026. Test in `test_stats.py`.
 
 **Af 22-12-2026 (trainer bij automatisch ingevoerde duels; punt van A, 9f12b71):** `beheer_laag.trainer_uit_staf`: een duel uit
 `nieuwe_wedstrijden` zonder `tr` krijgt de hoofdtrainer uit de staf (`f: "T"`) van dat seizoen; bij meer hoofdtrainers de trainer van het
@@ -1706,10 +1714,6 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
 
 **Openstaand**
 
-- **Juni-oefenduels (wacht op Dave):** volgens de seizoensindeling (juli = nieuw seizoen) krijgen ze de trainer van het oude seizoen. Bij drie
-  duels verschilt dat van de trainer van het nieuwe seizoen: Zagreb 27-6-1956 (Ferdi Silz; 1956-57 Willy Kment), VVV Oude Glorie 17-6-1964
-  (Fritz Kleinheuer; 1964-65 Josef Gesell), FCV 5-6-1981 (Jan Morsing; 1981-82 Sef Vergoossen). Dave beslist of zo'n duel bij het nieuwe
-  seizoen hoort; met de hand kan het via het beheerscherm (`tr`).
 
 - **Eerste echte run met het clubverslag** (`club()` / `club_parse()`): getest op nagemaakte verslagen, niet op de live pagina
   (vvv-venlo.nl is vanuit de werkruimte van Claude niet bereikbaar). Op de branch bewezen met een droge run (50546382897: verslag
@@ -1756,6 +1760,10 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   heeft (`t['att']` leeg); daardoor staat Transfermarkt met `toeschouwers` in de bronnenlijst, terwijl 3.692 uit `match_fix.json` (Wikipedia)
   komt. Voorstel: alleen `src.a = 'TM'` zetten als `t['att']` er is (net als r.~190), en bij een `a` uit `match_fix.json` de bron in `src.a`
   zetten. Ligt in jouw bestand, daarom niet door C gedaan.
+- **A – notities Heracles 1993 (besluit Dave 22-12-2026):** de notities bij 9-5-1993 en 12-5-1993 (Heracles Almelo) mogen weg; dat het
+  duel gestaakt is en waar het restant staat, staat nu in `gestaakt` / `c_orig` / `overgespeeld`.
+- **D – gestaakte duels (22-12-2026):** bij `matches[].gestaakt` de soort uit `c_orig` tonen (bijv. "Competitie") met het label
+  "gestaakt", in plaats van "niet meegeteld"/X; bij `overgespeeld` een link naar dat duel (wid). Het duel telt nog steeds nergens mee.
 - **A – `match_fix.json` en `src`** (melding, geen actie nodig): een `src` in `match_fix.json` vervangt het hele `src`-object
   (`_m[k] = v`), daarom zette A bij Heracles 7-8-2026 alle velden. Dat gaat goed (rf, ev, lu bleven). Per veld samenvoegen
   (`_m['src'].update(v)`) zou robuuster zijn; dat is een kleine wijziging in `build_data.py` als A dat wil.
