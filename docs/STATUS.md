@@ -1501,7 +1501,9 @@ eventueel `overgespeeld` (wid). Vier duels: HEC 31-3-1929 (C, 2e Klasse B Zuid, 
 26-12-1956), Heracles Almelo 9-5-1993 (C, restant 12-5-1993), Feyenoord 4-11-2018 (C: Eredivisie, lichtmasten uitgevallen, → 6-12-2018;
 Dave noemde het "beker", maar het overgespeelde duel is een competitieduel). Niet gemarkeerd (geen gestaakte duels): 1907 Willem II
 (kampioensfinale), 1910 Patronaat (niet opgekomen), 1911 Concordia (door de bond overgespeeld), 1923 Alliance, 1934 Picus, 1968 Achilles '29.
-DATAMODEL, test in `test_stats.py`. Alleen `data.json` veranderde.
+DATAMODEL, test in `test_stats.py`. Alleen `data.json` veranderde. Daarna (besluit Dave 22-12-2026, melding A): de vaste notitie
+"Gestaakt en later opnieuw (uit)gespeeld; telt niet mee" uit `build_data.py` vervalt bij gestaakte duels (Heracles 1993, Feyenoord 2018);
+eigen notities (HEC 1929, SC Enschede 1956) blijven.
 
 **Af 22-12-2026 (trainers bij oefenduels, besluit Dave 22-12-2026):** `beheer_laag.oefen_trainers` (in `build_data.py` ná het aanvullen
 van de trainerseizoenen): oefenduels zonder `tr` krijgen de hoofdtrainer uit de staf-seizoenen; bij meer hoofdtrainers in het seizoen die

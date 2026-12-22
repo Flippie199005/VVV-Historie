@@ -118,6 +118,8 @@ eis('gestaakt: vier duels (HEC 1929, SC Enschede 1956, Heracles 1993, Feyenoord 
     sorted(m['d'] for m in _g) == ['1929-03-31', '1956-11-18', '1993-05-09', '2018-11-04'], [m['d'] for m in _g])
 eis('gestaakt: c blijft X, c_orig gezet, overgespeeld wijst naar een geteld duel',
     all(m['c'] == 'X' and m.get('c_orig') for m in _g) and all(_w[m['overgespeeld']]['c'] != 'X' for m in _g if m.get('overgespeeld')))
+eis('gestaakt: geen vaste notitie meer, eigen notities blijven', not any(m.get('note') == gst.VASTE_NOTITIE for m in _g)
+    and all(m.get('note') for m in _g if m['d'] in ('1929-03-31', '1956-11-18')))
 eis('gestaakt: andere X-duels niet gemarkeerd', not any(m.get('gestaakt') for m in dd['matches'] if m['d'] in ('1907-04-14', '1910-02-20', '1911-02-12', '1923-05-21', '1934-05-13', '1968-01-21')))
 with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False) as _f:
     json.dump({'duels': {'2000-01-01|Q': {'c_orig': 'C'}}}, _f)

@@ -6,6 +6,7 @@ beheer_laag.toepassen(). Een sleutel die niet bestaat geeft een melding; een due
 """
 import json, os
 
+VASTE_NOTITIE = 'Gestaakt en later opnieuw (uit)gespeeld; telt niet mee'   # uit build_data.py; bij een gestaakt duel overbodig (besluit Dave 22-12-2026)
 BESTAND = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gestaakte_duels.json')
 
 
@@ -20,6 +21,7 @@ def markeer(_d, pad=BESTAND):
         if m.get('c') != 'X': raise SystemExit(f'gestaakte_duels.json: {sleutel} heeft c {m.get("c")!r}, verwacht "X"')
         if r.get('overgespeeld') and r['overgespeeld'] not in wids:
             raise SystemExit(f"gestaakte_duels.json: overgespeeld {r['overgespeeld']} bij {sleutel} is geen wid")
+        if (m.get('note') or '').strip() == VASTE_NOTITIE: m['note'] = ''   # het oormerk is genoeg; eigen notities blijven
         m['gestaakt'] = True
         m['c_orig'] = r['c_orig']
         if r.get('overgespeeld'): m['overgespeeld'] = r['overgespeeld']
