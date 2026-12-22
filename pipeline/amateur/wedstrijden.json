@@ -821,13 +821,13 @@
    "d": "1907-04-14",
    "tp": "A",
    "competitie": "Kampioenschap 2e klasse Brabantsche Voetbalbond (finale)",
-   "c": "X",
+   "c": "P",
    "h": 0,
    "o": "Willem II 2 (Tilburg)",
    "plaats": "Helmond",
    "gf": 0,
    "ga": 5,
-   "note": "Finale om het kampioenschap van de 2e klasse, op het terrein van HVV Helmond (onzijdig terrein), aangekondigd voor half drie. VVV kwam niet opdagen; de bond kende Willem II 2 de wedstrijd toe met 5-0 (op papier) en daarmee het kampioenschap. Niet gespeeld, dus niet meegeteld (type X). De reden voor het wegblijven noemen de kranten niet.",
+   "note": "Finale om het kampioenschap van de 2e klasse, op het terrein van HVV Helmond (onzijdig terrein), aangekondigd voor half drie. VVV kwam niet opdagen; de bond kende Willem II 2 de wedstrijd toe met 5-0 (op papier) en daarmee het kampioenschap. Telt als nederlaag (besluit Dave 22-12-2026). De reden voor het wegblijven noemen de kranten niet.",
    "bronnen": [
     {
      "naam": "De Zuid-Willemsvaart",
@@ -1665,14 +1665,14 @@
    "seizoen": "1909-1910",
    "d": "1910-02-20",
    "tp": "A",
-   "c": "X",
+   "c": "C",
    "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
    "h": 0,
    "o": "Patronaat (Maastricht)",
    "plaats": "Maastricht",
    "gf": 0,
    "ga": 5,
-   "note": "VVV kwam niet opdagen; Patronaat kreeg de wedstrijd toegewezen met 5-0 (LVB: 'wegens niet opkomen'). Niet gespeeld, dus niet meegeteld (type X); in de bondsstand telt de 0-5 wel mee (VVV 6 gespeeld, 14-24 doelpunten). De reden voor het wegblijven noemen de kranten niet.",
+   "note": "VVV kwam niet opdagen; Patronaat kreeg de wedstrijd toegewezen met 5-0 (LVB: 'wegens niet opkomen'). Telt als nederlaag (besluit Dave 22-12-2026); ook in de bondsstand telt de 0-5 mee (VVV 6 gespeeld, 14-24 doelpunten). De reden voor het wegblijven noemen de kranten niet.",
    "bronnen": [
     {
      "naam": "Limburger Koerier",

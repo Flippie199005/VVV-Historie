@@ -724,6 +724,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Teruggetrokken duels tellen als nederlaag (22-12-2026, besluit Dave; punt van C): Willem II 2 – VVV 14-4-1907 `c` X → P en
+  Patronaat – VVV 20-2-1910 `c` X → C, beide 5-0 toegewezen. In de notities is "niet gespeeld, dus niet meegeteld (type X)" vervangen
+  door "telt als nederlaag (besluit Dave 22-12-2026)". De melding van de bouw is weg. Amateurcijfers zoals C voorspelde: 1906-07 6 duels,
+  1 V, 14 tegen; 1909-10 8 duels, 5 V, 28 tegen; totaal 818 duels, 290 V, 1554 tegen. De zin "(14-4-1907, niet gespeeld)" bij 24-3-1907
+  blijft staan: hij klopt.
+- RFC Roermond 1923, onderzocht en niet gewijzigd: de notitie bij VVV – Roermondia 3-6-1923 noemt een eerste duel op 13-5-1923 dat in de
+  rust werd gestaakt. Dat duel staat niet in `wedstrijden.json`, `voetbalarchieven.json`, `gestaakte_duels.json` of de nacompetitie, en in
+  de repository staat geen bron met de stand bij rust of de opstelling. Opnemen kan pas met een krant van 14/15-5-1923 (Limburger Koerier,
+  Nieuwe Venlosche Courant). Daarna wordt het duel gestaakt (C, `gestaakte_duels.json`, `overgespeeld` 1923-06-03). Wacht op een bron.
 - René Pijnenburg (22-12-2026, vraag Dave): staat in geen enkele opstelling van de Zilveren Bal 1954, de KNVB-competitie najaar 1954,
   Sportclub Venlo of na de fusie (ook niet als Pynenburg). Nieuwe ID `rene-pijnenburg`; geboren 10-10-1935 (`personen_extra.json`, één bron:
   Wikipedia "VVV-Venlo in het seizoen 1954/55", selectie, uit de VVV-jeugd, 0 duels); geen plaats, geen sterfdatum (leefde in 2024 nog).
