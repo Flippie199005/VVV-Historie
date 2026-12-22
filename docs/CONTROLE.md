@@ -31,7 +31,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Scoreverloop voetbalarchieven.nl wijkt af van de opstelling | 25 |
 | Meerdere voorzitters in één seizoen | 4 |
 | Seizoenen zonder voorzitter | 0 |
-| Officiële duels zonder trainer | 2 |
+| Officiële duels zonder trainer | 1 |
 | Uitslag alleen uit het clubarchief | 55 |
 | Bronnen die afwijken van de site | 49 |
 
@@ -964,11 +964,10 @@ Betaald voetbal. Aanvullen in pipeline/club.txt.
 
 Niets gevonden.
 
-## Officiële duels zonder trainer (2)
+## Officiële duels zonder trainer (1)
 
 Per kalenderjaar.
 
-- 1993: 1 duels
 - 2026: 1 duels
 
 ## Uitslag alleen uit het clubarchief (55)

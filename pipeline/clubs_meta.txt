@@ -1,5 +1,6 @@
 # naam|land|status (b=bestaat nog, o=opgeheven/opgegaan in andere club, ?=onbekend)|toelichting
 AEK Athene|Griekenland|b|
+Geldrop|Nederland|?|amateurclub uit Geldrop (VV Geldrop; in het clubarchief "Geldrop / AEK"); niet AEK Athene
 ADO Den Haag|Nederland|b|
 AGOVV Apeldoorn|Nederland|o|betaald voetbal failliet in 2013
 AZ|Nederland|b|

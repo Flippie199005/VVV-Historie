@@ -8,6 +8,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Trainer en tegenstander 9-10-1993 (opdracht Dave 22-12-2026):** het bekerduel (2e ronde, 5-3) was niet tegen AEK Athene maar tegen
+  de amateurclub **Geldrop** (clubarchief "VVV - Geldrop / AEK"; Transfermarkt, voetbalarchieven.nl en Wikipedia – KNVB beker 1993/94:
+  Geldrop). De fout kwam uit de link van het clubarchief (".../Geldrop / AEK" → " AEK" → `ONAME` AEK Athene). Via `match_fix.json`:
+  `o` Geldrop, `tr` Frans Körver (Transfermarkt + zijn staf-periode 1992-94; het clubarchief gaf geen trainer, daarom ontbrak hij).
+  Nieuwe regel `Geldrop` in `clubs_meta.txt`; Wikipedia en voetbalarchieven.nl in `wedstrijd_bronnen.json`. ID ongewijzigd (datum).
+  **SC Enschede 18-11-1956** (gestaakt, `X`): geen trainer ingevuld; de krantenbronnen noemen geen trainer. Willy Kment dekt het
+  seizoen (staf-periode, duels van 11-11 en 25-11), maar er is geen bron voor dit duel. Dave beslist of de staf-periode genoeg is.
 - **Toeschouwers VVV-Venlo – Heracles Almelo 7-8-2026: 6.309 (besluit Dave 21-12-2026):** via `match_fix.json` (`a` en `src` met
   alleen `a: voetbalarchieven`; de rest van `src` gelijk aan de automatische invoer). Twee bronnen: voetbalarchieven.nl en Wikipedia
   (seizoen 2026/27); Transfermarkt gaf 6.500. `match_fix` gaat in de bouw voor op Transfermarkt; de beheerlaag heeft voor dit duel
@@ -565,6 +572,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **C – trainer bij automatisch ingevoerde duels (22-12-2026):** VVV-Venlo – Jong FC Utrecht 19-12-2026 heeft geen `tr`. Oorzaak:
+  het duel bestaat alleen in de beheerlaag (`nieuwe_wedstrijden`); `beheer_laag.py` maakt het aan met `d/c/h/o` en de velden uit het
+  record, en `wedstrijd_invoeren.py` levert geen `tr`. De andere duels van 2026-27 kregen hun trainer uit het tabblad Toevoegen +
+  Transfermarkt (`build_data.py` r.~287, `t['trainer']`); Almere 11-12 staat daar ook in. Voorstel: bij een nieuwe wedstrijd zonder
+  `tr` de trainer nemen van de huidige staf (rol T met het seizoen van het duel, bijv. Marinus Dijkhuizen 2026-27) of van ESPN/het
+  clubverslag, en voor dit duel `tr` "Marinus Dijkhuizen" zetten. A kan het niet zelf: `match_fix.json` werkt alleen op duels uit de
+  brondata.
 - **E – logo SV TOP:** nieuwe tegenstander in het betaald voetbal (bekerduels 21-9-2000 en 21-8-2001), amateurclub uit Oss; heeft
   nog geen logo. Niet het logo van TOP Oss gebruiken.
 - **C – kaart Oulad M'Hand bij VVV-Venlo – Jong FC Utrecht 19-12-2026 (besluit Dave 20-12-2026):** ESPN geeft 6 gele kaarten,
