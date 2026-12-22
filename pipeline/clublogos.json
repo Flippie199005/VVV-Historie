@@ -82,6 +82,14 @@
   "Almere City FC": [
    {
     "bestand": "logos/almere-city-fc.svg"
+   },
+   {
+    "bestand": "logos/fc-omniworld.png",
+    "tot": "2009-2010"
+   },
+   {
+    "bestand": "logos/almere-city-fc.svg",
+    "van": "2010-2011"
    }
   ],
   "De Graafschap": [
@@ -166,6 +174,69 @@
   "PSV": [
    {
     "bestand": "logos/psv.svg"
+   },
+   {
+    "bestand": "logos/psv-1917.png",
+    "tot": "1932-1933"
+   },
+   {
+    "bestand": "logos/psv-1933.png",
+    "van": "1933-1934",
+    "tot": "1936-1937"
+   },
+   {
+    "bestand": "logos/psv-1937.png",
+    "van": "1937-1938",
+    "tot": "1947-1948"
+   },
+   {
+    "bestand": "logos/psv-1948.png",
+    "van": "1948-1949",
+    "tot": "1952-1953"
+   },
+   {
+    "bestand": "logos/psv-1953.png",
+    "van": "1953-1954",
+    "tot": "1959-1960"
+   },
+   {
+    "bestand": "logos/psv-1960.png",
+    "van": "1960-1961",
+    "tot": "1973-1974"
+   },
+   {
+    "bestand": "logos/psv-1974.png",
+    "van": "1974-1975",
+    "tot": "1981-1982"
+   },
+   {
+    "bestand": "logos/psv-1982.png",
+    "van": "1982-1983",
+    "tot": "1990-1991"
+   },
+   {
+    "bestand": "logos/psv-1991.png",
+    "van": "1991-1992",
+    "tot": "1995-1996"
+   },
+   {
+    "bestand": "logos/psv-1996.png",
+    "van": "1996-1997",
+    "tot": "2012-2013"
+   },
+   {
+    "bestand": "logos/psv-2013.png",
+    "van": "2013-2014",
+    "tot": "2013-2014"
+   },
+   {
+    "bestand": "logos/psv-2014.png",
+    "van": "2014-2015",
+    "tot": "2015-2016"
+   },
+   {
+    "bestand": "logos/psv.svg",
+    "van": "2016-2017"
    }
   ],
   "SC Cambuur": [
@@ -227,9 +298,22 @@
     "bestand": "logos/ajax.svg"
    },
    {
+    "bestand": "logos/ajax-1911.png",
+    "tot": "1927-1928"
+   },
+   {
+    "bestand": "logos/ajax.svg",
+    "van": "1928-1929",
+    "tot": "1990-1991"
+   },
+   {
     "bestand": "logos/ajax-1991-2025.png",
     "van": "1991-1992",
     "tot": "2024-2025"
+   },
+   {
+    "bestand": "logos/ajax.svg",
+    "van": "2025-2026"
    }
   ],
   "FC Utrecht": [

@@ -34894,7 +34894,7 @@
    "thumb": "thumb/b1357.jpg",
    "soort": "teamfoto",
    "datum": "1955",
-   "bijschrift": "Elftalfoto van V.V.V. uit 1955 (op de voorkant 'V.V.V.', op de achterkant alleen '1955'), in het witte shirt met de zwarte V en geringde kousen. Namen staan er niet bij.",
+   "bijschrift": "Elftalfoto van V.V.V. uit 1955 (op de voorkant 'V.V.V.', op de achterkant alleen '1955'), in het witte shirt met de zwarte V en geringde kousen. Namen staan er niet bij; herkend op de staande rij: Jan Klaassens (1e van links), Herman Teeuwen (3e van links) en Gijs Nass (2e van rechts).",
    "bron": "foto/kaart uit een privécollectie",
    "toegevoegd": "2026-12-07",
    "koppelingen": [
@@ -34905,6 +34905,21 @@
     {
      "type": "seizoen",
      "id": "1955-1956"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-klaassens",
+     "positie": "staand, 1e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "herman-teeuwen",
+     "positie": "staand, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "gijs-nass",
+     "positie": "staand, 6e van links"
     }
    ],
    "opslag": "r2",
@@ -34914,7 +34929,8 @@
     "breed": 1600,
     "hoog": 1050
    },
-   "aangeleverd_als": "foto/vvv-1955-elftal.jpg"
+   "aangeleverd_als": "foto/vvv-1955-elftal.jpg",
+   "notitie": "Jan Klaassens, Herman Teeuwen en Gijs Nass herkend, besluit Dave 22-12-2026. De staande rij telt zeven spelers (de blonde speler in het midden staat ervoor en telt niet mee), dus 2e van rechts = 6e van links."
   },
   {
    "id": "b1358",
@@ -95285,6 +95301,845 @@
     {
      "type": "seizoen",
      "id": "2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "b3271",
+   "bestand": "foto/kampioensplaat-1922-1923-blad1.jpg",
+   "thumb": "foto/kampioensplaat-1922-1923-blad1_t.jpg",
+   "soort": "teamfoto",
+   "datum": "1923",
+   "bijschrift": "Kampioensplaat \"Eerste elftal VVV kampioen 1922-'23 IIe klas Zuid NVB afd. B\", blad 1: ronde portretten met de gedrukte naam en de handtekening van elke speler. Boven: J. Tilmans, J. Delsing, A. Schmitz. Onder: J. Deltrap, P. Ramakers, S. Heger.",
+   "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1922-1923"
+    },
+    {
+     "type": "persoon",
+     "id": "j-tilmans",
+     "positie": "achter, 1e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "j-delsing",
+     "positie": "achter, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "a-schmitz",
+     "positie": "achter, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "j-deltrap",
+     "positie": "voor, 1e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "ramaekers",
+     "positie": "voor, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "s-heger",
+     "positie": "voor, 3e van links"
+    }
+   ]
+  },
+  {
+   "id": "b3272",
+   "bestand": "foto/kampioensplaat-1922-1923-blad2.jpg",
+   "thumb": "foto/kampioensplaat-1922-1923-blad2_t.jpg",
+   "soort": "teamfoto",
+   "datum": "1923",
+   "bijschrift": "Kampioensplaat \"Eerste elftal VVV kampioen 1922-'23 IIe klas Zuid NVB afd. B\", blad 2 met de titel: ronde portretten met de gedrukte naam en de handtekening van elke speler. Boven: K. Paes, B. Spreeuwenberg. Onder: W. Klarenbeek, J. Mansvelder, M. Delsing.",
+   "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1922-1923"
+    },
+    {
+     "type": "persoon",
+     "id": "karel-paes",
+     "positie": "achter, 1e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "spreeuwenberg",
+     "positie": "achter, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "klarenbeek",
+     "positie": "voor, 1e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "mansvelders",
+     "positie": "voor, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "delsing",
+     "positie": "voor, 3e van links"
+    }
+   ]
+  },
+  {
+   "id": "b3273",
+   "bestand": "foto/j-tilmans-1922-23.jpg",
+   "thumb": "foto/j-tilmans-1922-23_t.jpg",
+   "soort": "portret",
+   "datum": "1923",
+   "bijschrift": "J. Tilmans, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
+   "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "j-tilmans",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3274",
+   "bestand": "foto/j-delsing-1922-23.jpg",
+   "thumb": "foto/j-delsing-1922-23_t.jpg",
+   "soort": "portret",
+   "datum": "1923",
+   "bijschrift": "J. Delsing, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
+   "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "j-delsing",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3275",
+   "bestand": "foto/a-schmitz-1922-23.jpg",
+   "thumb": "foto/a-schmitz-1922-23_t.jpg",
+   "soort": "portret",
+   "datum": "1923",
+   "bijschrift": "A. Schmitz, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
+   "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "a-schmitz",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3276",
+   "bestand": "foto/j-deltrap-1922-23.jpg",
+   "thumb": "foto/j-deltrap-1922-23_t.jpg",
+   "soort": "portret",
+   "datum": "1923",
+   "bijschrift": "J. Deltrap, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
+   "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "j-deltrap",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3277",
+   "bestand": "foto/ramaekers-1922-23.jpg",
+   "thumb": "foto/ramaekers-1922-23_t.jpg",
+   "soort": "portret",
+   "datum": "1923",
+   "bijschrift": "P. Ramakers, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
+   "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "ramaekers",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3278",
+   "bestand": "foto/s-heger-1922-23.jpg",
+   "thumb": "foto/s-heger-1922-23_t.jpg",
+   "soort": "portret",
+   "datum": "1923",
+   "bijschrift": "S. Heger, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
+   "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "s-heger",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3279",
+   "bestand": "foto/karel-paes-1922-23.jpg",
+   "thumb": "foto/karel-paes-1922-23_t.jpg",
+   "soort": "portret",
+   "datum": "1923",
+   "bijschrift": "K. Paes, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
+   "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "karel-paes",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3280",
+   "bestand": "foto/spreeuwenberg-1922-23.jpg",
+   "thumb": "foto/spreeuwenberg-1922-23_t.jpg",
+   "soort": "portret",
+   "datum": "1923",
+   "bijschrift": "B. Spreeuwenberg, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
+   "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "spreeuwenberg",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3281",
+   "bestand": "foto/klarenbeek-1922-23.jpg",
+   "thumb": "foto/klarenbeek-1922-23_t.jpg",
+   "soort": "portret",
+   "datum": "1923",
+   "bijschrift": "W. Klarenbeek, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
+   "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "klarenbeek",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3282",
+   "bestand": "foto/mansvelders-1922-23.jpg",
+   "thumb": "foto/mansvelders-1922-23_t.jpg",
+   "soort": "portret",
+   "datum": "1923",
+   "bijschrift": "J. Mansvelder, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
+   "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "mansvelders",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3283",
+   "bestand": "foto/delsing-1922-23.jpg",
+   "thumb": "foto/delsing-1922-23_t.jpg",
+   "soort": "portret",
+   "datum": "1923",
+   "bijschrift": "M. Delsing, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
+   "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "delsing",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3284",
+   "bestand": "foto/opstelling-1954-08-14.jpg",
+   "thumb": "foto/opstelling-1954-08-14_t.jpg",
+   "soort": "document",
+   "datum": "1954-08",
+   "bijschrift": "\"Opstelling Profclub 'Venlo'\": voorbeschouwing van Alkmaar '54 – Sportclub Venlo '54 (14-8-1954), met een portret van elke speler. Bij Schenke staat \"foto niet beschikbaar\". Reserves: Schreurs, Hovens en Lamberts.",
+   "bron": "Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1954-08-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    },
+    {
+     "type": "persoon",
+     "id": "jan-van-den-heuvel",
+     "positie": "11 v.d. Heuvel"
+    },
+    {
+     "type": "persoon",
+     "id": "dick-snoek",
+     "positie": "10 Snoek"
+    },
+    {
+     "type": "persoon",
+     "id": "pierre-van-rhee",
+     "positie": "9 van Rhee"
+    },
+    {
+     "type": "persoon",
+     "id": "jeu-sijbers",
+     "positie": "7 Sijbers"
+    },
+    {
+     "type": "persoon",
+     "id": "geert-ten-berge",
+     "positie": "6 Ten Berge"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-gubbels",
+     "positie": "5 Gubbels"
+    },
+    {
+     "type": "persoon",
+     "id": "ton-van-den-hurk",
+     "positie": "4 v.d. Hurk"
+    },
+    {
+     "type": "persoon",
+     "id": "herman-teeuwen",
+     "positie": "3 Theeuwen"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels",
+     "positie": "2 Swinkels"
+    },
+    {
+     "type": "persoon",
+     "id": "pierre-driessen",
+     "positie": "Driessen"
+    },
+    {
+     "type": "persoon",
+     "id": "heini-schreurs",
+     "positie": "reserve Schreurs"
+    },
+    {
+     "type": "persoon",
+     "id": "jacques-hovens",
+     "positie": "reserve Hovens"
+    },
+    {
+     "type": "persoon",
+     "id": "hay-lamberts",
+     "positie": "reserve Lamberts"
+    },
+    {
+     "type": "persoon",
+     "id": "gerrit-schencke",
+     "positie": "8 Schenke, zonder foto"
+    }
+   ]
+  },
+  {
+   "id": "b3285",
+   "bestand": "foto/opstelling-1954-09-18.jpg",
+   "thumb": "foto/opstelling-1954-09-18_t.jpg",
+   "soort": "programmaboekje",
+   "datum": "1954-09-18",
+   "bijschrift": "Opstelling van Sport Club Venlo '54 in het programmablad voor Twentse Profs – Sportclub Venlo '54 (18-9-1954), scheidsrechter v. Rooyen. Bij Wildenberg en Schenke staat \"foto niet beschikbaar\". Reserves: Hovens, Lamberts en Verbruggen (zonder foto).",
+   "bron": "Programmablad, september 1954 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1954-09-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    },
+    {
+     "type": "persoon",
+     "id": "geert-ten-berge",
+     "positie": "10 Ten Berge"
+    },
+    {
+     "type": "persoon",
+     "id": "pierre-van-rhee",
+     "positie": "8 van Rhee"
+    },
+    {
+     "type": "persoon",
+     "id": "jeu-sijbers",
+     "positie": "7 Sijbers"
+    },
+    {
+     "type": "persoon",
+     "id": "heini-schreurs",
+     "positie": "6 Schreurs"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-gubbels",
+     "positie": "5 Gubbels"
+    },
+    {
+     "type": "persoon",
+     "id": "ton-van-den-hurk",
+     "positie": "4 v.d. Hurk"
+    },
+    {
+     "type": "persoon",
+     "id": "herman-teeuwen",
+     "positie": "3 Theeuwen"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels",
+     "positie": "1 Swinkels"
+    },
+    {
+     "type": "persoon",
+     "id": "pierre-driessen",
+     "positie": "2 Driessen"
+    },
+    {
+     "type": "persoon",
+     "id": "jacques-hovens",
+     "positie": "reserve Hovens"
+    },
+    {
+     "type": "persoon",
+     "id": "hay-lamberts",
+     "positie": "reserve Lamberts"
+    },
+    {
+     "type": "persoon",
+     "id": "jo-van-den-wildenberg",
+     "positie": "11 Wildenberg, zonder foto"
+    },
+    {
+     "type": "persoon",
+     "id": "gerrit-schencke",
+     "positie": "9 Schenke, zonder foto"
+    }
+   ]
+  },
+  {
+   "id": "b3286",
+   "bestand": "foto/jan-van-den-heuvel-1954-08-14.jpg",
+   "thumb": "foto/jan-van-den-heuvel-1954-08-14_t.jpg",
+   "soort": "portret",
+   "datum": "1954-08",
+   "bijschrift": "v.d. Heuvel, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
+   "bron": "Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "jan-van-den-heuvel"
+    }
+   ]
+  },
+  {
+   "id": "b3287",
+   "bestand": "foto/dick-snoek-1954-08-14.jpg",
+   "thumb": "foto/dick-snoek-1954-08-14_t.jpg",
+   "soort": "portret",
+   "datum": "1954-08",
+   "bijschrift": "Snoek, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
+   "bron": "Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "dick-snoek",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3288",
+   "bestand": "foto/pierre-van-rhee-1954-08-14.jpg",
+   "thumb": "foto/pierre-van-rhee-1954-08-14_t.jpg",
+   "soort": "portret",
+   "datum": "1954-08",
+   "bijschrift": "van Rhee, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
+   "bron": "Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "pierre-van-rhee"
+    }
+   ]
+  },
+  {
+   "id": "b3289",
+   "bestand": "foto/jeu-sijbers-1954-08-14.jpg",
+   "thumb": "foto/jeu-sijbers-1954-08-14_t.jpg",
+   "soort": "portret",
+   "datum": "1954-08",
+   "bijschrift": "Sijbers, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
+   "bron": "Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "jeu-sijbers"
+    }
+   ]
+  },
+  {
+   "id": "b3290",
+   "bestand": "foto/geert-ten-berge-1954-08-14.jpg",
+   "thumb": "foto/geert-ten-berge-1954-08-14_t.jpg",
+   "soort": "portret",
+   "datum": "1954-08",
+   "bijschrift": "Ten Berge, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
+   "bron": "Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "geert-ten-berge"
+    }
+   ]
+  },
+  {
+   "id": "b3291",
+   "bestand": "foto/piet-gubbels-1954-08-14.jpg",
+   "thumb": "foto/piet-gubbels-1954-08-14_t.jpg",
+   "soort": "portret",
+   "datum": "1954-08",
+   "bijschrift": "Gubbels, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
+   "bron": "Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "piet-gubbels"
+    }
+   ]
+  },
+  {
+   "id": "b3292",
+   "bestand": "foto/ton-van-den-hurk-1954-08-14.jpg",
+   "thumb": "foto/ton-van-den-hurk-1954-08-14_t.jpg",
+   "soort": "portret",
+   "datum": "1954-08",
+   "bijschrift": "v.d. Hurk, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
+   "bron": "Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "ton-van-den-hurk"
+    }
+   ]
+  },
+  {
+   "id": "b3293",
+   "bestand": "foto/herman-teeuwen-1954-08-14.jpg",
+   "thumb": "foto/herman-teeuwen-1954-08-14_t.jpg",
+   "soort": "portret",
+   "datum": "1954-08",
+   "bijschrift": "Theeuwen, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
+   "bron": "Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "herman-teeuwen"
+    }
+   ]
+  },
+  {
+   "id": "b3294",
+   "bestand": "foto/frans-swinkels-1954-08-14.jpg",
+   "thumb": "foto/frans-swinkels-1954-08-14_t.jpg",
+   "soort": "portret",
+   "datum": "1954-08",
+   "bijschrift": "Swinkels, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
+   "bron": "Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ]
+  },
+  {
+   "id": "b3295",
+   "bestand": "foto/pierre-driessen-1954-08-14.jpg",
+   "thumb": "foto/pierre-driessen-1954-08-14_t.jpg",
+   "soort": "portret",
+   "datum": "1954-08",
+   "bijschrift": "Driessen, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
+   "bron": "Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "pierre-driessen"
+    }
+   ]
+  },
+  {
+   "id": "b3296",
+   "bestand": "foto/heini-schreurs-1954-08-14.jpg",
+   "thumb": "foto/heini-schreurs-1954-08-14_t.jpg",
+   "soort": "portret",
+   "datum": "1954-08",
+   "bijschrift": "Schreurs, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
+   "bron": "Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "heini-schreurs"
+    }
+   ]
+  },
+  {
+   "id": "b3297",
+   "bestand": "foto/jacques-hovens-1954-08-14.jpg",
+   "thumb": "foto/jacques-hovens-1954-08-14_t.jpg",
+   "soort": "portret",
+   "datum": "1954-08",
+   "bijschrift": "Hovens, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
+   "bron": "Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "jacques-hovens"
+    }
+   ]
+  },
+  {
+   "id": "b3298",
+   "bestand": "foto/hay-lamberts-1954-08-14.jpg",
+   "thumb": "foto/hay-lamberts-1954-08-14_t.jpg",
+   "soort": "portret",
+   "datum": "1954-08",
+   "bijschrift": "Lamberts, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
+   "bron": "Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "hay-lamberts"
+    }
+   ]
+  },
+  {
+   "id": "b3299",
+   "bestand": "foto/geert-ten-berge-1954-09-18.jpg",
+   "thumb": "foto/geert-ten-berge-1954-09-18_t.jpg",
+   "soort": "portret",
+   "datum": "1954-09-18",
+   "bijschrift": "Ten Berge, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
+   "bron": "Programmablad, september 1954 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "geert-ten-berge",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3300",
+   "bestand": "foto/pierre-van-rhee-1954-09-18.jpg",
+   "thumb": "foto/pierre-van-rhee-1954-09-18_t.jpg",
+   "soort": "portret",
+   "datum": "1954-09-18",
+   "bijschrift": "van Rhee, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
+   "bron": "Programmablad, september 1954 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "pierre-van-rhee",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3301",
+   "bestand": "foto/jeu-sijbers-1954-09-18.jpg",
+   "thumb": "foto/jeu-sijbers-1954-09-18_t.jpg",
+   "soort": "portret",
+   "datum": "1954-09-18",
+   "bijschrift": "Sijbers, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
+   "bron": "Programmablad, september 1954 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "jeu-sijbers"
+    }
+   ]
+  },
+  {
+   "id": "b3302",
+   "bestand": "foto/heini-schreurs-1954-09-18.jpg",
+   "thumb": "foto/heini-schreurs-1954-09-18_t.jpg",
+   "soort": "portret",
+   "datum": "1954-09-18",
+   "bijschrift": "Schreurs, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
+   "bron": "Programmablad, september 1954 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "heini-schreurs",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3303",
+   "bestand": "foto/piet-gubbels-1954-09-18.jpg",
+   "thumb": "foto/piet-gubbels-1954-09-18_t.jpg",
+   "soort": "portret",
+   "datum": "1954-09-18",
+   "bijschrift": "Gubbels, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
+   "bron": "Programmablad, september 1954 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "piet-gubbels"
+    }
+   ]
+  },
+  {
+   "id": "b3304",
+   "bestand": "foto/ton-van-den-hurk-1954-09-18.jpg",
+   "thumb": "foto/ton-van-den-hurk-1954-09-18_t.jpg",
+   "soort": "portret",
+   "datum": "1954-09-18",
+   "bijschrift": "v.d. Hurk, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
+   "bron": "Programmablad, september 1954 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "ton-van-den-hurk"
+    }
+   ]
+  },
+  {
+   "id": "b3305",
+   "bestand": "foto/herman-teeuwen-1954-09-18.jpg",
+   "thumb": "foto/herman-teeuwen-1954-09-18_t.jpg",
+   "soort": "portret",
+   "datum": "1954-09-18",
+   "bijschrift": "Theeuwen, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
+   "bron": "Programmablad, september 1954 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "herman-teeuwen"
+    }
+   ]
+  },
+  {
+   "id": "b3306",
+   "bestand": "foto/frans-swinkels-1954-09-18.jpg",
+   "thumb": "foto/frans-swinkels-1954-09-18_t.jpg",
+   "soort": "portret",
+   "datum": "1954-09-18",
+   "bijschrift": "Swinkels, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
+   "bron": "Programmablad, september 1954 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
+    }
+   ]
+  },
+  {
+   "id": "b3307",
+   "bestand": "foto/pierre-driessen-1954-09-18.jpg",
+   "thumb": "foto/pierre-driessen-1954-09-18_t.jpg",
+   "soort": "portret",
+   "datum": "1954-09-18",
+   "bijschrift": "Driessen, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
+   "bron": "Programmablad, september 1954 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "pierre-driessen",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3308",
+   "bestand": "foto/jacques-hovens-1954-09-18.jpg",
+   "thumb": "foto/jacques-hovens-1954-09-18_t.jpg",
+   "soort": "portret",
+   "datum": "1954-09-18",
+   "bijschrift": "Hovens, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
+   "bron": "Programmablad, september 1954 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "jacques-hovens",
+     "hoofd": true
+    }
+   ]
+  },
+  {
+   "id": "b3309",
+   "bestand": "foto/hay-lamberts-1954-09-18.jpg",
+   "thumb": "foto/hay-lamberts-1954-09-18_t.jpg",
+   "soort": "portret",
+   "datum": "1954-09-18",
+   "bijschrift": "Lamberts, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
+   "bron": "Programmablad, september 1954 (privécollectie)",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "hay-lamberts"
     }
    ]
   }

@@ -2007,6 +2007,32 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Kampioensplaat 1922-23, profielfoto's, opstellingen Sportclub Venlo '54 en logo's Ajax/PSV/FC Omniworld** (22-12-2026, aangeleverd
+  uit een privécollectie). Nieuwe beelden staan als webversie in `site/foto/` (geen R2-sleutels hier); later kan de workflow "Beelden uit
+  site/foto naar R2" ze verhuizen.
+  - **Kampioensplaat** "Eerste elftal VVV kampioen 1922-'23 IIe klas Zuid NVB afd. B": twee bladen rechtgedraaid, `b3271` (blad 1) en `b3272`
+    (blad 2 met de titel), soort `teamfoto`, seizoen 1922-1923, alle elf spelers gekoppeld met positie (`achter`/`voor`). Elf ronde portretten
+    uitgesneden (`b3273`–`b3283`) en als hoofdbeeld gekoppeld (geen van hen had er een); de namen onder de portretten kloppen met de tabel van
+    B. Klein origineel (portret ca. 140 × 175 px), dus wat zacht.
+  - **`b1357`** (elftalfoto 1955): Jan Klaassens (`staand, 1e van links`), Herman Teeuwen (`staand, 3e van links`) en Gijs Nass
+    (`staand, 6e van links` = 2e van rechts; de staande rij telt zeven, de blonde speler in het midden staat ervoor) gekoppeld, met
+    notitie (herkend, besluit Dave 22-12-2026).
+  - **Opstellingen Sportclub Venlo '54:** `b3284` "Opstelling Profclub 'Venlo'" (Alkmaar '54 – Sportclub Venlo '54, 14-8-1954; krant of
+    programmablad, herkomst nog aan te vullen) en `b3285` programmablad Twentse Profs – Sportclub Venlo '54 (18-9-1954), gekoppeld aan
+    duel, seizoen en alle genoemde spelers met een ID (ook Schencke en Van den Wildenberg, "foto niet beschikbaar"). 24 portretten
+    uitgesneden (`b3286`–`b3309`). Nieuw hoofdbeeld: Dick Snoek (uit 14-8), Pierre van Rhee, Geert ten Berge, Heini Schreurs, Pierre
+    Driessen en Jacques Hovens (uit 18-9, scherper). Niet vervangen (hadden al een betere foto): Jan van den Heuvel, Jeu Sijbers, Piet
+    Gubbels, Ton van den Hurk, Herman Teeuwen, Frans Swinkels, Hay Lamberts; hun uitsneden hangen als extra beeld aan de speler.
+  - **Logo's** (`pipeline/clublogos.json`, jaartallen → seizoenen, wissel telt vanaf het seizoen erna):
+    - Ajax: `ajax-1911.png` t/m 1927-28; klassieke kop (bestaande `ajax.svg`, zelfde tekening als 1928, veel scherper dan de uitsnede)
+      1928-29 t/m 1990-91 en vanaf 2025-26; bestaand lijnlogo 1991-92 t/m 2024-25. Embleem 1900-1911 niet opgenomen (eerste duel 1912-13).
+    - PSV: twaalf periodelogo's `psv-1917.png` … `psv-2014.png` (Philips-sport t/m 1932-33, … 1982-1990 als 1982-83 t/m 1990-91 omdat het
+      volgende pas in 1991 begint, jubileumlogo 2013-14, EST 1913 2014-15 t/m 2015-16), daarna `psv.svg` (= het logo "2016-now").
+      PH-sport 1913-1917 niet opgenomen (eerste duel 1922-23).
+    - Almere City FC: `fc-omniworld.png` t/m 2009-10, daarna `almere-city-fc.svg`. Naamswijziging zomer 2010 niet nagekeken (Wikipedia
+      gaf 429); de grens raakt geen duel (duels 2005-09 als FC Omniworld, daarna pas 2013-14).
+    - Jong PSV, PSV 2 en Jong Ajax hebben zelf geen logo; `build_stats.py` geeft ze het periodelogo van de moederclub (besluit Dave
+      10-12-2026), dus bijv. Jong PSV 1972-73 het logo 1960-1974.
 - **NAC-logo's per periode aangeleverd door Dave** (22-12-2026): uit Daves overzichtsafbeelding vier logo's uitgeknipt (zonder jaartallen,
   witte achtergrond buiten het logo transparant, ca. 190-215 px; het overzicht was niet groter): `nac-breda-1968.png` ("nac"),
   `-1974.png` (ringen met kroon), `-1979.png` (ringen-variant), `-1996.png` (leeuwenschild). Het bestaande `nac-breda.svg` is het
@@ -2350,6 +2376,11 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
+- **B – selectie 1922-23 (kampioensplaat, 22-12-2026):** de plaat `b3271`/`b3272` noemt elf spelers van het kampioenselftal. Zonder duel in
+  1922-23 in de data: J. Tilmans (`j-tilmans`), A. Schmitz (`a-schmitz`), J. Deltrap (`j-deltrap`) en S. Heger (`s-heger`). Voorletters
+  van de plaat voor personen zonder voornaam: P. Ramakers (`ramaekers`), B. Spreeuwenberg (`spreeuwenberg`), W. Klarenbeek
+  (`klarenbeek`), J. Mansvelder (`mansvelders`), M. Delsing (`delsing`). Ook reserve "Verbruggen" op het programmablad van 18-9-1954 is
+  niet gekoppeld: of dat `nol-verbruggen` is, blijkt nergens uit.
 - **C – volledige logolijst in `stats.json` (voorstel, 20-12-2026):** `dekking.logo.zonder_logo_meeste_duels` geeft alleen de top 25.
   Voorstel: de hele lijst opnemen (of `[:25]` weghalen), dan kan het beheerscherm of `docs/LOGOS-ONTBREKEND.md` die direct lezen.
   Nu rekent `pipeline/beelden/logos_ontbrekend.py` dezelfde telling na (importeert de regels uit `build_stats.py`, verandert niets).

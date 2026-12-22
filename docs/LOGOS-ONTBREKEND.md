@@ -52,12 +52,15 @@ Logo's die na het opzoeken zijn aangeleverd; ze staan in `pipeline/clublogos.jso
 
 | Club | Gevonden (bron/licentie) |
 |---|---|
+| Ajax | aangeleverd (22-12-2026): logo-overzicht van Ajax; rode clubembleem met voetballer 1911-12 t/m 1927-28, klassieke kop (bestaande SVG) 1928-29 t/m 1990-91 en vanaf 2025-26, lijnlogo (bestaand) 1991-92 t/m 2024-25; het embleem 1900-1911 niet opgenomen (geen duels vóór 1912-13) (opgenomen) |
+| Almere City FC | aangeleverd (22-12-2026): logo FC Omniworld voor de seizoenen t/m 2009-10, daarna het logo van Almere City FC (opgenomen) |
 | FC Vlaardingen | aangeleverd (21-12-2026): logo FC Vlaardingen '74, periode vanaf 1974-75 (opgenomen); daarvoor (Fortuna) nog geen logo |
 | FC Wageningen | aangeleverd (21-12-2026): logo WVV, als standaardlogo zonder periode (opgenomen) |
 | Ferencváros | aangeleverd (21-12-2026): logo Ferencvárosi Torna Club, standaardlogo (keuze Dave 21-12-2026; vermoedelijk het huidige logo, de duels waren in 1977-78) |
 | NAC | aangeleverd (22-12-2026): schild N.A.C. (zelfde als NAC Breda tot 1968), voor de duels 1915-1944 (opgenomen) |
 | NAC Breda | aangeleverd (22-12-2026): overzicht van alle NAC-logo's; schild N.A.C. (bestaande SVG) t/m 1967-68 en vanaf 2012-13, 'nac' 1968-69 t/m 1973-74, ringen met kroon 1974-75 t/m 1978-79, ringen-variant 1979-80 t/m 1995-96, leeuwenschild 1996-97 t/m 2011-12 (opgenomen) |
 | NOAD | aangeleverd (21-12-2026): logo N.O.A.D. (Tilburg), als standaardlogo zonder periode (opgenomen); alleen alias 'NOAD Tilburg' |
+| PSV | aangeleverd (22-12-2026): logo-overzicht van PSV, twaalf periodelogo's van Philips-sport (t/m 1932-33) tot EST 1913 (2014-15 t/m 2015-16), daarna de bestaande SVG; PH-sport 1913-1917 niet opgenomen (geen duels vóór 1922-23) (opgenomen) |
 | Racing Club Heemstede | aangeleverd (21-12-2026): logo Racing-Club Heemstede, als standaardlogo zonder periode (opgenomen) |
 | SC Amersfoort | aangeleverd (21-12-2026): logo SC Amersfoort, periode vanaf 1973-74 (opgenomen); daarvoor (HVC) nog geen logo |
 | SC Genemuiden | aangeleverd (21-12-2026): logo Sportclub Genemuiden, als standaardlogo zonder periode (opgenomen) |
