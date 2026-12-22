@@ -140,6 +140,18 @@ def bond_amateur(comp):
 EERSTE_KNVB_SEIZOEN = '1929-1930'
 
 
+def selectie_extra(pid, pad=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'selectie_extra.json')):
+    """pipeline/selectie_extra.json: seizoen -> [{id, bron, notitie?}] (chat C, 22-12-2026). Spelers die volgens een bron (bijv. een
+    kampioensplaat) bij de selectie horen, ook zonder bekend duel. Onbekende persoons-ID of ontbrekende bron stopt de bouw."""
+    if not os.path.exists(pad): return {}
+    sz = json.load(open(pad, encoding='utf-8')).get('seizoenen', {})
+    for s, L in sz.items():
+        for x in L:
+            if x.get('id') not in pid: raise SystemExit(f"selectie_extra.json: onbekende persoons-ID {x.get('id')!r} ({s})")
+            if not x.get('bron'): raise SystemExit(f"selectie_extra.json: {x['id']} ({s}) zonder bron")
+    return sz
+
+
 def met_doelsaldo(x):
     """Zet `doelsaldo` (voor − tegen) in elk blok van stats.json dat `voor` en `tegen` heeft (zelfde telregels als die velden)."""
     if isinstance(x, dict):
@@ -703,7 +715,7 @@ def main():
     # meestal voetbalarchieven.nl, soms een krant), met voetbalarchieven.nl als terugval als src ontbreekt
     # Een wissel van bond (Brabantsche/Noord-Brabantsche Voetbalbond, Limburgsche Voetbalbond (LVB), NVB) is geen promotie of degradatie
     # (besluit Dave 19-12-2026): dan geen regel; de overstap zelf staat in de tijdlijn (tijdlijn.json/oprichting.json, bijv. 1911-12 naar de NVB).
-    vorige = vorige_bond = None
+    vorige = vorige_bond = vorige_comp = vorige_sz = None
     for sz in sorted(t for t in d['tables'] if d['tables'][t].get('amateur')):
         t = d['tables'][sz]; comp = t.get('competitie'); k = klasse_amateur(comp); bnd = bond_amateur(comp)
         rij = next((r for r in t['rows'] if r[9]), None)
@@ -712,11 +724,13 @@ def main():
         if vorige_bond and bnd != vorige_bond: vorige = None          # andere bond: niveaus niet te vergelijken
         vorige_bond = bnd
         if k and vorige and k != vorige:
+            # de promotie/degradatie volgt uit het vorige seizoen: zo formuleren (melding B 22-12-2026; 1922-23 kampioen na degradatie)
             ev2(sz, 'promotie' if k < vorige else 'degradatie',
-                f"Seizoen {sz}: VVV speelt in de {comp}" + (' (promotie)' if k < vorige else ' (degradatie)'), 'A',
+                f"Seizoen {sz}: VVV speelt in de {comp}, na {'promotie' if k < vorige else 'degradatie'} uit de {vorige_comp} ({vorige_sz})", 'A',
                 bron=tbron)
         if rij and str(rij[0]) == '1':
             ev2(sz, 'prijs', f"Kampioen van de {comp} ({sz})", 'A', bron=tbron)
+        if k: vorige_comp, vorige_sz = comp, sz
         vorige = k or vorige
 
     # stadions (pipeline/stadions.json): alleen wat bij de VVV-geschiedenis hoort. Een VVV-stadion (thuisstadions["VVV-Venlo"], of een
@@ -825,6 +839,8 @@ def main():
 
     # seizoenen
     tabellen = d.get('tables', {})
+    PID = {p['id']: i for i, p in enumerate(P)}
+    SELECTIE_EXTRA = selectie_extra(PID)
     squads_s = (d.get('squads') or {}).get('s', {}); cur_s = (d.get('squads') or {}).get('cur') or d['squad']['s']
     per_sz = collections.defaultdict(list)
     for i, m in enumerate(M): per_sz[seizoen_van(m)].append(i)
@@ -874,6 +890,13 @@ def main():
             rec['selectie_officieel'] = True
         else:
             sel = [{'id': P[pi]['id'], 'naam': P[pi]['n'], **a} for pi, a in sorted(agg.items(), key=lambda x: (-x[1]['wedstrijden'], -x[1]['goals'], P[x[0]]['n']))]
+        # aanvulling met bron (pipeline/selectie_extra.json): spelers zonder (bekend) duel, bijv. van een kampioensplaat
+        for x in SELECTIE_EXTRA.get(sz, []):
+            r = next((y for y in sel if y['id'] == x['id']), None)
+            if r: r.setdefault('bronnen', []).append(x['bron']); continue
+            pi = PID.get(x['id'])
+            sel.append({'id': x['id'], 'naam': P[pi]['n'], **({'pos': P[pi]['pos']} if P[pi].get('pos') else {}), **nul,
+                        'zonder_duel': True, 'bronnen': [x['bron']], **({'notitie': x['notitie']} if x.get('notitie') else {})})
         if sel: rec['selectie'] = sel
         top = sorted(((r['goals'], r['naam'], r['id']) for r in sel if r['goals']), key=lambda x: (-x[0], x[1]))[:5]
         if top: rec['topscorers'] = [{'id': i_, 'naam': n_, 'goals': g_} for g_, n_, i_ in top]

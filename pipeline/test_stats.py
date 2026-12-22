@@ -128,5 +128,18 @@ try:
 except SystemExit: _stop = True
 eis('gestaakt: een duel dat geen X is stopt de bouw', _stop)
 
+# selectie aanvullen met een bron (pipeline/selectie_extra.json, 22-12-2026)
+import tempfile as _tf
+def _se(inhoud):
+    with _tf.NamedTemporaryFile('w', suffix='.json', delete=False) as f: json.dump(inhoud, f)
+    try: return b.selectie_extra({'a-b': 0}, f.name)
+    except SystemExit: return 'stop'
+eis('selectie_extra: bekende ID met bron gaat door', _se({'seizoenen': {'1922-1923': [{'id': 'a-b', 'bron': 'plaat'}]}}) == {'1922-1923': [{'id': 'a-b', 'bron': 'plaat'}]})
+eis('selectie_extra: onbekende ID stopt de bouw', _se({'seizoenen': {'1922-1923': [{'id': 'x', 'bron': 'plaat'}]}}) == 'stop')
+eis('selectie_extra: zonder bron stopt de bouw', _se({'seizoenen': {'1922-1923': [{'id': 'a-b'}]}}) == 'stop')
+_tl = [e['tekst'] for e in st['tijdlijn'] if e.get('tijdperk') == 'A' and e['soort'] in ('promotie', 'degradatie')]
+eis('tijdlijn: degradatie/promotie met het vorige seizoen erbij (niet los "(degradatie)")',
+    _tl and all(', na ' in x and ' uit de ' in x for x in _tl) and any(x.startswith('Seizoen 1922-1923') and 'degradatie uit de 1e klasse' in x.lower() for x in _tl), _tl[:3])
+
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)

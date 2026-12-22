@@ -1519,6 +1519,13 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 22-12-2026 (selectie met bron; tijdlijn promotie/degradatie amateurtijd; meldingen B):**
+- `pipeline/selectie_extra.json` (seizoen → `[{id, bron, notitie?}]`, nu leeg): `build_stats.py` zet zo'n speler in
+  `seizoenen[s].selectie` met `zonder_duel: true`, nullen en `bronnen[]` (staat hij er al, dan alleen de bron erbij). Onbekende
+  persoons-ID of geen bron stopt de bouw. DATAMODEL, test in `test_stats.py`.
+- Tijdlijn amateurtijd: "Seizoen 1922-1923: VVV speelt in de 2e klasse Zuid B, na degradatie uit de 1e Klasse Zuid (1921-1922)" in plaats
+  van "(degradatie)"; zo ook 1913-14 en 1945-46 (na promotie). Alleen `stats.json` veranderde.
+
 **Af 22-12-2026 (gestaakte duels, besluit Dave 22-12-2026):** `pipeline/gestaakte_duels.json` + `gestaakt.py` (aan het eind van
 `beheer_laag.toepassen`): gestaakte duels houden `c: "X"` (tellingen gelijk, `fmt` gelijk) en krijgen `gestaakt: true`, `c_orig` en
 eventueel `overgespeeld` (wid). Vier duels: HEC 31-3-1929 (C, 2e Klasse B Zuid, niet overgespeeld), SC Enschede 18-11-1956 (C, →
