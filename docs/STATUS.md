@@ -2077,6 +2077,11 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **VVV-logo 1908** (22-12-2026, aangeleverd door Dave, uit de advertentie `b0813`, Wilhelmina – VVV 31-5-1908): `b3330`,
+  `site/logos/vvv-venlo-1908.png` met een effen witte cirkel achter het embleem (straal = buitenring + 6 px; tekening ongewijzigd), als
+  clublogo van VVV-Venlo voor alleen 1907-08 (bewezen gebruik; hoe lang het in gebruik was is niet bekend). VVV-logo's staan in de
+  beeldbank (rol `clublogo`), niet in `pipeline/clublogos.json`; `build_beelden.py` zet het als periode met `beeld: b3330` in
+  `site/clublogos.json`.
 - **Logo's Juliana en Bleijerheide uit de stamboom van Roda JC** (22-12-2026; uitgeknipt uit 'De stamboom van Roda JC' (clubafbeelding Roda JC),
   aangeleverd door de beheerder 22-12-2026): `site/logos/juliana.png` (wimpel, 70×69 px) bij "Juliana" en `site/logos/bleijerheide.png`
   (vlag met 'B', 80×53 px) bij "Bleijerheide", beide standaardlogo zonder periode, niet opgeschaald. Achtergrond transparant; bij
