@@ -83,5 +83,17 @@ eis('doelsaldo: trainers en tegenstanders hebben het veld',
     all('doelsaldo' in t for t in st['trainers']) and all('doelsaldo' in v['betaald'] for v in st['tegenstanders'].values() if v.get('betaald')))
 eis('doelsaldo: met_doelsaldo rekent', b.met_doelsaldo({'a': [{'voor': 3, 'tegen': 5}]}) == {'a': [{'voor': 3, 'tegen': 5, 'doelsaldo': -2}]})
 
+# trainer uit de staf bij een automatisch ingevoerd duel (22-12-2026; beheer_laag.trainer_uit_staf)
+import beheer_laag as bl
+_m19 = [m for m in dd['matches'] if m['d'] == '2026-12-19' and m['o'] == 'Jong FC Utrecht']
+eis('trainer uit staf: VVV – Jong FC Utrecht 19-12-2026 = Marinus Dijkhuizen',
+    _m19 and _m19[0].get('tr') == 'Marinus Dijkhuizen' and _m19[0]['src'].get('tr') == 'staf', _m19 and _m19[0].get('tr'))
+_staf = [{'n': 'A', 'f': 'T', 's': ['2025-2026']}, {'n': 'B', 'f': 'T', 's': ['2025-2026']}, {'n': 'C', 'f': 'T', 's': ['2024-2025']}]
+_M = [{'d': '2025-09-01', 'c': 'C', 'tr': 'B'}, {'d': '2025-09-08', 'c': 'C'}, {'d': '2024-09-08', 'c': 'C'},
+      {'d': '2024-09-09', 'c': 'C', 'tr': 'Z'}, {'d': '2025-08-01', 'c': 'C', 'o': 'X'}]
+_r = [bl.trainer_uit_staf(x, [_M[0]] + [x], _staf) for x in (_M[1], _M[2], _M[3], _M[4])]
+eis('trainer uit staf: regel (vorige trainer bij twee, enige trainer, bestaande tr blijft, geen vorige = leeg)',
+    _r == ['B', 'C', None, None] and _M[3]['tr'] == 'Z' and 'tr' not in _M[4], _r)
+
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)

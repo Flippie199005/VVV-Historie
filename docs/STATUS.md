@@ -572,13 +572,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
-- **C – trainer bij automatisch ingevoerde duels (22-12-2026):** VVV-Venlo – Jong FC Utrecht 19-12-2026 heeft geen `tr`. Oorzaak:
-  het duel bestaat alleen in de beheerlaag (`nieuwe_wedstrijden`); `beheer_laag.py` maakt het aan met `d/c/h/o` en de velden uit het
-  record, en `wedstrijd_invoeren.py` levert geen `tr`. De andere duels van 2026-27 kregen hun trainer uit het tabblad Toevoegen +
-  Transfermarkt (`build_data.py` r.~287, `t['trainer']`); Almere 11-12 staat daar ook in. Voorstel: bij een nieuwe wedstrijd zonder
-  `tr` de trainer nemen van de huidige staf (rol T met het seizoen van het duel, bijv. Marinus Dijkhuizen 2026-27) of van ESPN/het
-  clubverslag, en voor dit duel `tr` "Marinus Dijkhuizen" zetten. A kan het niet zelf: `match_fix.json` werkt alleen op duels uit de
-  brondata.
 - **E – logo SV TOP:** nieuwe tegenstander in het betaald voetbal (bekerduels 21-9-2000 en 21-8-2001), amateurclub uit Oss; heeft
   nog geen logo. Niet het logo van TOP Oss gebruiken.
 - **C – kaart Oulad M'Hand bij VVV-Venlo – Jong FC Utrecht 19-12-2026 (besluit Dave 20-12-2026):** ESPN geeft 6 gele kaarten,
@@ -1469,6 +1462,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), alle afgeleide waarden (`stats.json`,
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
+
+**Af 22-12-2026 (trainer bij automatisch ingevoerde duels; punt van A, 9f12b71):** `beheer_laag.trainer_uit_staf`: een duel uit
+`nieuwe_wedstrijden` zonder `tr` krijgt de hoofdtrainer uit de staf (`f: "T"`) van dat seizoen; bij meer hoofdtrainers de trainer van het
+vorige officiële duel in dat seizoen als dat een van hen is, anders leeg en een melding in de bouw. `src.tr = "staf"`, bestaande `tr`
+blijft (DATAMODEL). VVV – Jong FC Utrecht 19-12-2026 heeft nu Marinus Dijkhuizen. Alleen voor de beheerlaag/automatische invoer: SC
+Enschede 18-11-1956 (gestaakt) blijft zonder trainer, Dave beslist. Test in `test_stats.py`.
 
 **Af 21-12-2026 (doelsaldo in stats.json, wens Dave "overal sorteren"):** `build_stats.met_doelsaldo` zet `doelsaldo` (voor − tegen)
 in elk blok met `voor` en `tegen` (DATAMODEL; nieuw veld, `fmt` gelijk). Alleen `stats.json` veranderde. Test in `test_stats.py`.

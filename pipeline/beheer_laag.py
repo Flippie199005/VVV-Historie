@@ -195,6 +195,31 @@ def standen(_d, laag):
         _d['tables'][sz] = nieuw
 
 
+def _seizoen(m):
+    if m.get('s'): return m['s']
+    j, mnd = int(m['d'][:4]), int(m['d'][5:7])
+    return f'{j}-{j + 1}' if mnd >= 7 else f'{j - 1}-{j}'
+
+
+def trainer_uit_staf(m, M, staf):
+    """Trainer bij een via de beheerlaag/automatische invoer toegevoegd duel zonder `tr` (22-12-2026; Dave: "dat was toch
+    Marinus Dijkhuizen gewoon"). Eén hoofdtrainer (staf `f: "T"`) in het seizoen: die. Meer: de trainer van het vorige officiële
+    duel in hetzelfde seizoen als dat een van hen is. Anders leeg laten en melden. `src.tr = "staf"`. Bestaande `tr` blijft."""
+    if m.get('tr') or m.get('c') == 'V' or m.get('tp') == 'A': return None
+    sz = _seizoen(m)
+    namen = [s['n'] for s in staf if s.get('f') == 'T' and sz in (s.get('s') or [])]
+    naam = namen[0] if len(namen) == 1 else None
+    if len(namen) > 1:
+        vorige = [x for x in M if x is not m and x['d'] < m['d'] and x.get('c') != 'V' and x.get('tp') != 'A' and _seizoen(x) == sz and x.get('tr')]
+        if vorige and vorige[-1]['tr'] in namen: naam = vorige[-1]['tr']
+    if not naam:
+        print(f"LET OP: geen trainer voor {m['d']} {m['o']} uit de staf ({len(namen)} hoofdtrainers in {sz}); vul tr in via het beheerscherm")
+        return None
+    m['tr'] = naam
+    m.setdefault('src', {})['tr'] = 'staf'
+    return naam
+
+
 def toepassen(_d):
     _toepassen(_d)
     _zp.markeer(_d)   # duels zonder publiek (coronamaatregelen, besluit Dave 21-12-2026), na Daves invoer
@@ -325,6 +350,7 @@ def _toepassen(_d):
             m['src'] = {'beheer': 'nieuw'}
         zet_velden(m, {k: x for k, x in rec['velden'].items() if k not in ('d', 'o')}, sleutel, rec)
         _bronnenlijst(m, rec['bronnen'], rec['velden'])
+        trainer_uit_staf(m, M, _d['staff'])
 
     for sleutel, rec in laag.get('wedstrijden', {}).items():
         m = per_sleutel.get(sleutel)
