@@ -97118,8 +97118,8 @@
   },
   {
    "id": "b3331",
-   "bestand": "foto/wiel-heger-portret.jpg",
-   "thumb": "foto/wiel-heger-portret_t.jpg",
+   "bestand": "web/b3331.jpg",
+   "thumb": "thumb/b3331.jpg",
    "soort": "portret",
    "bijschrift": "Portret van Wiel Heger.",
    "bron": "Facebook (aangeleverd door de beheerder)",
@@ -97131,7 +97131,15 @@
      "id": "wiel-heger",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3331.jpg",
+   "sha256": "b0ff669c72d07ba6b181be9d4d9f173d2676bd898601c921546282fb2cdc1bde",
+   "formaat": {
+    "breed": 702,
+    "hoog": 797
+   },
+   "aangeleverd_als": "foto/wiel-heger-portret.jpg"
   }
  ]
 }
