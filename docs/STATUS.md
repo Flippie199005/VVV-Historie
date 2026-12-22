@@ -2025,7 +2025,7 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 **Af**
 - **Video-tags opgeschoond** (aanwijzing Dave 22-12-2026): `b2970` (NAC Breda – VVV-Venlo 8-4-2022) "sfeerbeelden" → "samenvatting" plus
   tag "Keuken Kampioen Divisie", bijschrift "Samenvatting (2 min. 03) …"; `b2664` (FC Omniworld – VVV-Venlo 2008) tag "RTL7" weg (blijft in
-  de bron). Nog los, niet aangepast: "highlights" (`b2697`) en "hoogtepunten" (`b2729`) komen elk één keer voor en zijn samenvattingen.
+  de bron). Ook "highlights" (`b2697`) en "hoogtepunten" (`b2729`) → "samenvatting" (aanvulling Dave).
   Tag "jaaroverzicht" → "seizoensoverzicht" (`b3260`–`b3263`, aanvulling Dave); de bijschriften ("Jaaroverzicht … over 2018" enz.)
   blijven, want ze beslaan een kalenderjaar en dus twee seizoenen.
 - **Krantenfoto VVV – Feijenoord, Zilveren Bal 24-8-1947** (22-12-2026): `b3312`, Het Rotterdamsch Parool via Delpher
