@@ -97115,6 +97115,23 @@
      "tot": "1932-1933"
     }
    ]
+  },
+  {
+   "id": "b3331",
+   "bestand": "foto/wiel-heger-portret.jpg",
+   "thumb": "foto/wiel-heger-portret_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Portret van Wiel Heger.",
+   "bron": "Facebook (aangeleverd door de beheerder)",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Datum onbekend (vermoedelijk jaren 70). Publicatie op besluit Dave 22-12-2026. Het portret uit 1955 (b0686) blijft in de beeldbank.",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "wiel-heger",
+     "hoofd": true
+    }
+   ]
   }
  ]
 }

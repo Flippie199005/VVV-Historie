@@ -2088,6 +2088,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Portret Wiel Heger** (22-12-2026): `b3331` (`site/foto/wiel-heger-portret.jpg`, gaat met de R2-workflow mee), nieuwe profielfoto
+  (hoofd) van `wiel-heger`; bron "Facebook (aangeleverd door de beheerder)", publicatie op besluit Dave 22-12-2026, datum onbekend
+  (vermoedelijk jaren 70). `b0686` (1955) blijft in de beeldbank. Het portret van Jan Heger niet (Dave: laat zitten).
 - **VVV-logo 1908** (22-12-2026, aangeleverd door Dave, uit de advertentie `b0813`, Wilhelmina – VVV 31-5-1908): `b3330`,
   `site/logos/vvv-venlo-1908.png` met een effen witte cirkel achter het embleem (straal = buitenring + 6 px; tekening ongewijzigd), als
   clublogo van VVV-Venlo voor 1907-08 t/m 1932-33 (bewezen gebruik 1908; doorgetrokken tot 1933 = einde seizoen 1932-33, voorlopig,
