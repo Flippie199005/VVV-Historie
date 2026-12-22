@@ -2,11 +2,11 @@
 't Gooi|Nederland|?|
 't Tweede|Nederland|?|
 't Zesde|Nederland|?|
-1. FC Köln|Duitsland|?|
+1. FC Köln|West-Duitsland|?|land ten tijde van de duels
 1. FC Köln (comb.)|Duitsland|?|
 1. FC Monheim|Duitsland|?|
 1. FC Mönchengladbach|Duitsland|?|
-1. FC Viersen 05|Duitsland|?|
+1. FC Viersen 05|West-Duitsland|?|land ten tijde van de duels
 Achilles 1894|Nederland|?|
 ADO|Nederland|?|
 AEK Athene|Griekenland|b|
@@ -14,7 +14,7 @@ AFC (Amsterdam)|Nederland|?|
 Al Jazira|Verenigde Arabische Emiraten|?|
 Al Rayyan|Qatar|?|
 Al Shabab (SAU)|Saoedi-Arabië|?|
-Alemannia Aachen|Duitsland|?|
+Alemannia Aachen|Duitsland|?|speelde vóór en na de Duitse eenwording (1990)
 Alexandria (Apeldoorn)|Nederland|?|
 Alliance|Nederland|?|
 Almania|Nederland|?|
@@ -30,7 +30,7 @@ Bahia|Brazilië|?|
 Barmer FK|Duitsland|?|
 Barmer FV|Duitsland|?|
 Baronie-DNL|Nederland|?|
-Bayer Leverkusen|Duitsland|?|
+Bayer Leverkusen|West-Duitsland|?|land ten tijde van de duels
 Be Quick (Zutphen)|Nederland|?|
 Beerschot|België|?|
 Belfeldia|Nederland|?|
@@ -44,17 +44,17 @@ Bleijerheide|Nederland|?|SV Bleijerheide, opgericht 27-07-1914; ging op 10-11-19
 Blerick|Nederland|?|
 Born|Nederland|?|
 Borussia (Mönchengladbach)|Duitsland|?|
-Borussia Mönchengladbach|Duitsland|?|
-Borussia Mönchengladbach U23|Duitsland|?|
+Borussia Mönchengladbach|Duitsland|?|speelde vóór en na de Duitse eenwording (1990)
+Borussia Mönchengladbach U23|Duitsland|?|speelde vóór en na de Duitse eenwording (1990)
 Botev Plodviv|Bulgarije|?|
 Boxtel|Nederland|?|
 Brabantia|Nederland|?|
-Braunfelds|Duitsland|?|
+Braunfelds|West-Duitsland|?|land ten tijde van de duels
 Breda|Nederland|?|
 Bredania|Nederland|?|
 Bristol Rovers|Engeland|?|
-BSV Südwest Nürnberg|Duitsland|?|
-Burgsolms|Duitsland|?|
+BSV Südwest Nürnberg|West-Duitsland|?|land ten tijde van de duels
+Burgsolms|West-Duitsland|?|land ten tijde van de duels
 BVC Den Haag|Nederland|?|
 BVC Rotterdam|Nederland|?|
 BVC Utrecht|Nederland|?|
@@ -95,15 +95,15 @@ ESV|Nederland|?|
 EVV|Nederland|?|
 Excelsior '18 (Broekhuizenvorst)|Nederland|?|
 Excelsior (Brussel)|België|?|
-FC Bad Neuenahr|Duitsland|?|
+FC Bad Neuenahr|West-Duitsland|?|land ten tijde van de duels
 FC Barcelona|Spanje|?|
-FC Bayer 05 Uerdingen|Duitsland|?|
-FC Dülken|Duitsland|?|
-FC Herzogenaurach|Duitsland|?|
-FC Müllheim|Duitsland|?|
+FC Bayer 05 Uerdingen|West-Duitsland|?|land ten tijde van de duels
+FC Dülken|West-Duitsland|?|land ten tijde van de duels
+FC Herzogenaurach|West-Duitsland|?|land ten tijde van de duels
+FC Müllheim|West-Duitsland|?|land ten tijde van de duels
 FC München-Gladbach|Duitsland|?|
 FC Neuss|Duitsland|?|
-FC Neuss 2|Duitsland|?|
+FC Neuss 2|West-Duitsland|?|land ten tijde van de duels
 FC Porto|Portugal|?|
 FC Steyl|Nederland|?|
 FC Vaslui|Roemenië|?|
@@ -111,7 +111,7 @@ FC VVV (C)|Nederland|?|
 Feijenoord|Nederland|?|
 FK. Slavia Sofia|Bulgarije|?|
 Fortuna (Vlaardingen)|Nederland|?|
-Fortuna Düsseldorf|Duitsland|?|
+Fortuna Düsseldorf|Duitsland|?|speelde vóór en na de Duitse eenwording (1990)
 Friesland|Nederland|?|
 Gazi Osman Pasa|Turkije|?|
 Geldrop|Nederland|?|amateurclub uit Geldrop (VV Geldrop; in het clubarchief "Geldrop / AEK"); niet AEK Athene
@@ -129,7 +129,7 @@ Be Quick|Nederland|b|
 Bennekom|Nederland|b|
 Blauw Geel '38|Nederland|b|
 Blauw Wit|Nederland|o|opgegaan in FC Amsterdam (1972)
-Borussia Neunkirchen|Duitsland|b|
+Borussia Neunkirchen|West-Duitsland|b|land ten tijde van de duels
 Caesar|Nederland|b|
 DHC|Nederland|b|
 DOS|Nederland|o|opgegaan in FC Utrecht (1970)
@@ -216,7 +216,7 @@ HRC '27|Nederland|?|
 HVV (Den Haag)|Nederland|?|
 HVV Te Werve|Nederland|?|
 IJsselmeervogels|Nederland|b|
-Ingolstadt|Duitsland|?|
+Ingolstadt|West-Duitsland|?|land ten tijde van de duels
 Inter Bratislava|Tsjechoslowakije|?|land ten tijde van het duel (1985)
 IVO|Nederland|?|
 Jong AZ|Nederland|b|
@@ -230,8 +230,8 @@ Jong PSV|Nederland|b|
 Juliana|Nederland|?|opgericht 20-07-1910; ging op 14-11-1954 met Rapid '54 samen in Rapid JC, de voorloper van Roda JC (bron: Roda JC, De stamboom van Roda JC); VVV speelde later nog tegen Juliana (oefenduels tot 1990), daarover zegt de stamboom niets
 JVC Cuijk|Nederland|?|
 KACM (Marrakech)|Marokko|?|
-Kaldenkirchen|Duitsland|?|
-Kaldenkirchen I|Duitsland|?|
+Kaldenkirchen|West-Duitsland|?|land ten tijde van de duels
+Kaldenkirchen I|West-Duitsland|?|land ten tijde van de duels
 KAS Eupen|België|?|
 Kerkrade|Nederland|?|
 KFC Turnhout|België|?|
@@ -265,7 +265,7 @@ Ludvika|Zweden|?|
 Maasbracht|Nederland|?|
 Maccabi Petah Tikva|Israël|?|
 Maccabi Tel Aviv|Israël|?|
-Marburg|Duitsland|?|
+Marburg|West-Duitsland|?|land ten tijde van de duels
 Maurits|Nederland|?|
 Meidericher SpV|Duitsland|?|
 Merefeldia|Nederland|?|
@@ -275,12 +275,12 @@ MGS|Nederland|?|
 Middelburg|Nederland|?|
 Montignies Olympic (Charleroi)|België|?|
 MSV|Nederland|?|
-MSV Duisburg|Duitsland|?|
+MSV Duisburg|Duitsland|?|speelde vóór en na de Duitse eenwording (1990)
 MVC '19|Nederland|?|
 MVV|Nederland|?|
 MVV 2|Nederland|?|
 MVV Maastricht|Nederland|b|
-Myhl|Duitsland|?|
+Myhl|West-Duitsland|?|land ten tijde van de duels
 NAC|Nederland|?|
 NAC Breda|Nederland|b|
 NEC|Nederland|b|
@@ -351,7 +351,7 @@ Reuver|Nederland|?|
 RFC Roermond|Nederland|?|
 Rhenania (Duisburg)|Duitsland|?|
 Rhenania (Krefeld)|Duitsland|?|
-Rheydter SV|Duitsland|?|
+Rheydter SV|West-Duitsland|?|land ten tijde van de duels
 RK DEV|Nederland|?|
 RK SVO|Nederland|?|
 RK Urmondia|Nederland|?|
@@ -382,7 +382,7 @@ Roggel|Nederland|?|
 Rohda Raalte|Nederland|b|
 Rood Wit (St. Willebrord)|Nederland|?|
 Roodborstjes|Nederland|?|
-Rot-Weiss Essen|Duitsland|?|
+Rot-Weiss Essen|Duitsland|?|speelde vóór en na de Duitse eenwording (1990)
 Royal Racing Heirnis Gent|België|?|
 RSCA Futures|België|?|
 RVV|Nederland|?|
@@ -404,7 +404,7 @@ SC Verl|Duitsland|?|
 SCH|Nederland|?|
 Schalke 04|Duitsland|?|
 Schalke 04 U23|Duitsland|?|
-Schwarz-Weiss Essen|Duitsland|?|
+Schwarz-Weiss Essen|West-Duitsland|?|land ten tijde van de duels
 Sevenum|Nederland|?|
 SHH|Nederland|?|
 SHH Herten|Nederland|?|
@@ -418,11 +418,11 @@ SK Tongeren|België|?|
 Sparta '18|Nederland|?|
 Sparta (Eindhoven)|Nederland|?|
 Sparta (Sevenum)|Nederland|?|
-Spfg. Jahn Forchheim|Duitsland|?|
+Spfg. Jahn Forchheim|West-Duitsland|?|land ten tijde van de duels
 Spiel und Sport (Bochum)|Duitsland|?|
 Sportclub Doesburg '65|Nederland|?|
 Sportclub Emma|Nederland|?|
-Sportfreunde Siegen|Duitsland|?|
+Sportfreunde Siegen|West-Duitsland|?|land ten tijde van de duels
 Sporting Lissabon|Portugal|?|
 Sportverein Gelsenkirchen|Duitsland|?|
 SSS '18|Nederland|?|
@@ -444,7 +444,7 @@ SV Lottum|Nederland|?|
 SV Meerssen|Nederland|b|
 SV Mönchengladbach|Duitsland|?|
 SV Roggel|Nederland|?|
-SV Straelen|Duitsland|?|
+SV Straelen|Duitsland|?|speelde vóór en na de Duitse eenwording (1990)
 SV VELO|Nederland|?|
 SV Venray|Nederland|?|
 SVB|Nederland|?|
@@ -478,15 +478,15 @@ Tottenham Hotspur|Engeland|?|
 TROS Elftal|Nederland|?|
 TSC|Nederland|?|
 TSV|Nederland|?|
-TSV Altenfurth|Duitsland|?|
-TSV Giesen|Duitsland|?|
+TSV Altenfurth|West-Duitsland|?|land ten tijde van de duels
+TSV Giesen|West-Duitsland|?|land ten tijde van de duels
 Tubantia|Nederland|?|
-TUS Grevenbroich|Duitsland|?|
+TUS Grevenbroich|West-Duitsland|?|land ten tijde van de duels
 Twentse Profs|Nederland|?|
 UDI '19|Nederland|?|
 Union Düsseldorf|Duitsland|?|
 Union Hamborn|Duitsland|?|
-Union Krefeld|Duitsland|?|
+Union Krefeld|West-Duitsland|?|land ten tijde van de duels
 Union Nettetal|Duitsland|?|
 Urk|Nederland|?|
 USC Bardolino|Italië|?|
@@ -494,7 +494,7 @@ UVV|Nederland|?|
 Valkenburg|Nederland|?|
 Valkenswaard|Nederland|?|
 VCV Zeeland|Nederland|b|nu VC Vlissingen
-Velbert|Duitsland|?|
+Velbert|West-Duitsland|?|land ten tijde van de duels
 Velocitas|Nederland|?|
 Venlosche Boys|Nederland|?|
 Venlosche Selectie|Nederland|?|
@@ -502,12 +502,12 @@ Venray|Nederland|?|
 Verbroedering Geel|België|?|
 VfB 1903 Kleve|Duitsland|?|
 VfB Stuttgart II|Duitsland|?|
-VfB Wissen|Duitsland|?|
+VfB Wissen|West-Duitsland|?|land ten tijde van de duels
 VfL Bochum U23|Duitsland|?|
 VfL Wolfsburg|Duitsland|?|
 Vianen Vooruit|Nederland|?|
-Viktoria Berlijn|Duitsland|?|
-Viktoria Goch|Duitsland|?|
+Viktoria Berlijn|West-Duitsland|?|land ten tijde van de duels
+Viktoria Goch|West-Duitsland|?|land ten tijde van de duels
 Viktoria Köln|Duitsland|?|
 VIOST|Nederland|?|
 Vitesse '08|Nederland|?|
@@ -542,7 +542,7 @@ West Bromwich Albion|Engeland|?|
 West Ham United Development Squad|Engeland|?|
 Westlandia|Nederland|b|
 Westlands Elftal|Nederland|?|
-Wetzlar|Duitsland|?|
+Wetzlar|West-Duitsland|?|land ten tijde van de duels
 Wiener Sportklub|Oostenrijk|?|
 Wilhelmina|Nederland|?|
 Wilhelmina '08|Nederland|?|
@@ -558,11 +558,11 @@ Winterslag|België|?|
 Winterswijk|Nederland|?|
 Wit Groen (Vaals)|Nederland|?|
 Wit-Zwart|Nederland|?|
-Witten 07|Duitsland|?|
+Witten 07|West-Duitsland|?|land ten tijde van de duels
 Wittenhorst|Nederland|b|
-Wormatia Worms|Duitsland|?|
+Wormatia Worms|West-Duitsland|?|land ten tijde van de duels
 WSC|Nederland|?|
-Wuppertaler SV|Duitsland|?|
+Wuppertaler SV|Duitsland|?|speelde vóór en na de Duitse eenwording (1990)
 Wuustwezel|België|?|
 Wylre|Nederland|?|
 Xerxes|Nederland|o|opgegaan in Xerxes/DHC (1967)

@@ -8,6 +8,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **West-Duitsland (besluit Dave 22-12-2026, het land ten tijde van de duels):** 33 Duitse tegenstanders met alle duels tussen 23-5-1949 en
+  2-10-1990 staan nu als West-Duitsland, met de toelichting "land ten tijde van de duels". Een daarvan is Borussia Neunkirchen
+  (Intertoto 1961, het enige officiële duel), dus het landfilter van de tegenstanderslijst toont "West-Duitsland" als eigen keuze.
+  Acht clubs speelden vóór én na 1990 en blijven Duitsland, met de toelichting "speelde vóór en na de Duitse eenwording (1990)":
+  Alemannia Aachen, Borussia Mönchengladbach, Borussia Mönchengladbach U23, Fortuna Düsseldorf, MSV Duisburg, Rot-Weiss Essen,
+  SV Straelen en Wuppertaler SV. Niet omgezet, en daarom als vraag aan Dave:
+  - de 25 clubs met alleen duels vóór 1949 (1906-1929), want toen bestond West-Duitsland nog niet;
+  - Duisburger SpV, met duels in 1909 en 1956.
+  20 clubs met alleen duels na 1990 blijven Duitsland.
 - **Ploegnaam 1954-55 deel KNVB (besluit Dave 22-12-2026):** `seizoen_delen["1954-1955"]` deel KNVB heeft nu als ploeg "Sportclub VVV '03"
   (`build_data.py`; bron: clubnamen.json SC VVV '03). Alleen dat veld veranderde, in data.json en stats.json; tellingen zijn gelijk. De
   deelpagina toont nog 28 duels (test_claude.js). Legenda en kleurregel tonen de naam via `deelPloeg`.
