@@ -12383,6 +12383,87 @@
    "naam": "Wikipedia – Eerste divisie 1967/68/Wedstrijden",
    "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1967/68/Wedstrijden",
    "notitie": "Speelronde 21: de andere duels op 21-1-1968, HVC - FC VVV (3-1) op 7-4-1968; bevestigt dat VVV in die ronde tegen HVC speelde, niet tegen Achilles '29."
+  },
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "notitie": "HVC - VVV 1-1, gestaakt: 0-1 Don Burhenne, 1-1 Mosje Temming; 3.000 toeschouwers; scheidsrechter Klopper."
+  },
+  {
+   "naam": "De Tijd",
+   "datum": "1968-01-22",
+   "delpher": "ddd:011237945:mpeg21:a0283",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "notitie": "\"HVC-VVV door mist gestaakt\". Het artikel is gedateerd 22 jan.; Delpher dateert het op 31-1-1968. 38e minuut Burhenne 0-1 (aanval via Van Elst en Derix), ca. 43e minuut Temming 1-1 (kopbal uit voorzet Ruitenbeek); na rust Van Elst op de paal; rond de 65e minuut door scheidsrechter Klopper (Amsterdam) gestaakt wegens mist; 3.000 toeschouwers; Swinkels op doel."
+  },
+  {
+   "naam": "Friese Koerier",
+   "datum": "1968-01-22",
+   "delpher": "ddd:010690603:mpeg21:a0066",
+   "velden": [
+    "uitslag"
+   ],
+   "notitie": "\"Stagnatie in voetbal door dichte mist\": vier duels in het betaald voetbal gestaakt, o.a. Ajax - Feijenoord; alle worden helemaal overgespeeld."
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1968-01-22",
+   "delpher": "ABCDDD:010835357:mpeg21:a0250",
+   "velden": [
+    "uitslag",
+    "scheidsrechter"
+   ],
+   "notitie": "\"Belangrijk winstpunt voor RCH en Velox\"."
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1968-01-22",
+   "delpher": "ddd:110590379:mpeg21:a0234",
+   "velden": [
+    "uitslag"
+   ],
+   "verschillen": [
+    "scheidsrechter mogelijk Nouta (tekst slecht gescand; site: Klopper)"
+   ],
+   "notitie": "\"Alkmaar pareerde aanval op troon\"."
+  },
+  {
+   "bron": "De Telegraaf 1968-01-22",
+   "beoordeling": "Scheidsrechter Klopper volgens De Tijd, Het Parool en voetbalarchieven.nl; de slecht gescande naam in De Telegraaf telt niet (besluit Dave 22-12-2026)."
+  }
+ ],
+ "1968-04-07": [
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl/",
+   "velden": [
+    "uitslag",
+    "doelpunten",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "notitie": "HVC - VVV 3-1: 1-0 Wim Wisse, 1-1 Ton van Elst, 2-1 Wim Wisse, 3-1 Mosje Temming; 2.500 toeschouwers; scheidsrechter Keizer."
+  },
+  {
+   "naam": "De Tijd",
+   "datum": "1968-04-08",
+   "delpher": "ddd:110611553:mpeg21:a0149",
+   "velden": [
+    "uitslag",
+    "toeschouwers"
+   ],
+   "notitie": "\"Duidelijke zege van HVC op VVV\": 3-1, 2.500 toeschouwers."
   }
  ]
 }
