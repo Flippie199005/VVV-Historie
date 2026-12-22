@@ -630,7 +630,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 
 **Af**
 - Zilveren Bal 1947 (22-12-2026, opgave Dave):
-  - VVV–Feijenoord 24-8-1947: scoreverloop Nass 1-0, Van Kilsdonk 1-1 en Brandes 1-2 (Feijenoord; Het Rotterdamsch Parool, aug. 1947, besluit Dave 22-12-2026; Delpher-ID nog niet bekend), Backus 2-2 (`backus`, dezelfde als in de
+  - VVV–Feijenoord 24-8-1947: scoreverloop Nass 1-0, Van Kilsdonk 1-1 en Brandes 1-2 (Feijenoord; Het Rotterdamsch Parool, Delpher MMSARO02:164869048:mpeg21:a00045, vermoedelijk 25-8-1947, besluit Dave 22-12-2026), Backus 2-2 (`backus`, dezelfde als in de
     opstelling van dit duel); ruststand `ht` "1-2" (thuis-uit, VVV thuis). Bron erbij: Bredasche Courant (Delpher MMSAB03:000068161:mpeg21:a0051),
     datum alleen "1947-08" (Delpher niet bereikbaar; graag de dag). VVV benutte 3 strafschoppen in de serie; dat staat in de `note`, want het
     aantal van Feijenoord is onbekend en het amateurblok geeft `pen` niet door. Maasbode en Volkskrant blijven staan.
