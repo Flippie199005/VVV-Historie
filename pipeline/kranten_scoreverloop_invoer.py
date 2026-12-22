@@ -43,6 +43,10 @@ LU = {   # doelpunten in de opstelling (absolute aantallen, zodat het script opn
     '1974-02-10': {'Mikan Jovanovic': 1, 'Joop de Klerk': 1},
     '1975-04-06': {'Joop de Klerk': 2},         # 5-0 eigen doelpunt De Keizer
     '1978-03-04': {'Albert van der Weide': 0},  # 1-1 eigen doelpunt Stevens
+    # opstelling volgde een andere bron dan het scoreverloop; makers uit de kranten aanhouden (besluit Dave 22-12-2026)
+    '1957-01-13': {'Leo Snijders': 0, 'Hans Sleven': 1},
+    '1957-05-19': {'Hans Sleven': 0, 'Pierre Janse': 1},
+    # Sparta 16-8-1970 niet: zes kranten noemen Verbong als maker van de 1-1, drie Burhenne
 }
 
 
@@ -54,6 +58,9 @@ def main():
     bron = json.load(open(BRON, encoding='utf-8'))['wedstrijden']
     d = json.load(open(DATA, encoding='utf-8'))
     P = d['players']
+    # match_fix verwijst naar personen met de naam waaronder de bouw ze kent (personen_ids.tsv), niet met de getoonde naam
+    REG = dict(l.rstrip('\n').split('\t')[:2] for l in open(os.path.join(HIER, 'personen_ids.tsv'), encoding='utf-8') if not l.startswith('#') and '\t' in l)
+    bouwnaam = lambda i: REG.get(P[i].get('id'), P[i]['n'])
     mf_raw = open(MF, encoding='utf-8').read(); mf = json.loads(mf_raw)
     wb_raw = open(WB, encoding='utf-8').read(); wb = json.loads(wb_raw)
     verslag = []
@@ -66,11 +73,13 @@ def main():
         mfk = next((k for k, v in mf.items() if k.startswith(dt_arch + '|') and isinstance(v, dict) and v.get('o') == m['o']), mf_sleutel)
         if mfk != mf_sleutel and mf.get(mf_sleutel, {}).get('_scoreverloop_bron') == MERK: mf.pop(mf_sleutel)
         namen = [P[l[0]]['n'] for l in m.get('lu', [])]
+        _idx = {P[l[0]]['n']: l[0] for l in m.get('lu', [])}
 
         def vvv_naam(sp):
             c = [n for n in namen if n == sp] or [n for n in namen if _asc(n.split()[-1]) == _asc(sp.split()[-1])]
-            if len(c) == 1: return c[0]
-            if any(p['n'] == sp for p in P): return sp
+            if len(c) == 1: return bouwnaam(_idx[c[0]])
+            k = [i for i, p in enumerate(P) if p['n'] == sp]
+            if len(k) == 1: return bouwnaam(k[0])
             raise SystemExit(f'{sleutel}: speler {sp} niet eenduidig ({c})')
 
         ev, gehouden = [], []
@@ -107,11 +116,12 @@ def main():
         if zonder_stand: uitleg += ' Volgorde van de doelpunten niet zeker: geen scoreverloop ingevuld, de doelpuntenmakers blijven zoals ze waren.'
         if gehouden: uitleg += ' Maker van het clubarchief behouden (geen twee bronnen tegen twee): ' + '; '.join(gehouden) + '.'
         if x['datum'] in LU:
-            lu = [[P[l[0]]['n']] + list(l[1:]) for l in m['lu']]
+            lu = [[P[l[0]]['n']] + list(l[1:]) for l in m['lu']]   # getoonde naam (LU), daarna de bouwnaam
             for l in lu:
                 while len(l) < 3: l.append(0)
             for naam, aantal in LU[x['datum']].items():
                 next(l for l in lu if l[0] == naam)[2] = aantal
+            for l, o in zip(lu, m['lu']): l[0] = bouwnaam(o[0])
             f['lu'] = [l[:2] if len(l) == 3 and l[2] == 0 else l for l in lu]
             uitleg += ' Doelpunten in de opstelling aangepast: ' + ', '.join(f"{k} {v}" for k, v in LU[x['datum']].items()) + '.'
         f['_ev_bron'] = uitleg

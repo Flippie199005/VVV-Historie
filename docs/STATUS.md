@@ -8,6 +8,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Makers in de opstelling naar de kranten en de notities bij Heracles 1993 weg (besluiten Dave 22-12-2026):** Sparta 13-1-1957: het
+  doelpunt staat nu bij Sleven, niet meer bij Snijders. NAC 19-5-1957: bij Janse, niet bij Sleven. Sparta 16-8-1970 (beker) blijft zoals het
+  was: zes kranten (Limb. Dagblad, Telegraaf, Vrije Volk, Handelsblad, De Waarheid, Leeuwarder Courant) noemen Verbong als maker van de 1-1,
+  drie (De nieuwe Limburger, Rotterdamsch Parool, Het Parool) Burhenne. Het scoreverloop blijft Burhenne, de opstelling Verbong; dat verschil
+  blijft staan tot Dave kiest. De notities die A bij Heracles 9-5 en 12-5-1993 had toegevoegd zijn weg. Bij 9-5 staat nog de oude
+  notitie uit `build_data.py` ("Gestaakt en later opnieuw (uit)gespeeld; telt niet mee"), net als bij Feyenoord 4-11-2018. Het
+  invoerscript gebruikt nu bij `lu`/`ev` de bouwnaam uit `personen_ids.tsv` (een getoonde naam zoals "Jos Theuws" maakte anders een
+  nieuwe persoon aan).
 - **AGOVV – VVV naar 26-5-1969 en Heracles – VVV 1993 (besluiten Dave 22-12-2026):** AGOVV via `d` in `match_fix.json` (sleutel blijft de
   clubarchiefdatum 1969-05-27, met `_datum_bron`); de kranten staan nu onder `1969-05-26|AGOVV Apeldoorn` in `wedstrijd_bronnen.json`.
   Wedstrijd-ID wordt `1969-05-26`; het duel stond niet in `wedstrijd_ids.json` (geen dag met twee duels), en verder verwees niets
@@ -453,9 +461,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
-  - **Wacht op Dave: makers in de opstelling tegen het scoreverloop (22-12-2026).** Sparta 13-1-1957: scoreverloop Sleven (kranten,
-    voetbalarchieven.nl, clubarchief), opstelling Snijders (Transfermarkt + voetbal.com). NAC 19-5-1957: Janse tegen Sleven, idem.
-    Sparta 16-8-1970 (beker): Burhenne (clubarchief, 2 krantengroepen) tegen Verbong (opstelling, 6 kranten). Niet aangepast.
+  - **Wacht op Dave: maker 1-1 Sparta – VVV 16-8-1970 (beker).** Zes kranten noemen Verbong, drie Burhenne (De nieuwe Limburger en het
+    Rotterdamsch Parool beschrijven de goal), en ook het clubarchief heeft Burhenne. De opstelling (Transfermarkt + voetbal.com) heeft
+    Verbong, het scoreverloop Burhenne. Niets veranderd. Welke maker wordt het?
   - **Wacht op Dave: periodetitel 1982-83.** Het nummer (3e periode) en de datum (5-3-1983) rusten alleen op de Leeuwarder
     Courant van 7-3-1983; Wikipedia bevestigt alleen het periodekampioenschap. Een tweede krant zoeken in Delpher (was in de
     sessie van 19-12-2026 niet bereikbaar), of is dit genoeg?
@@ -1760,8 +1768,8 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   heeft (`t['att']` leeg); daardoor staat Transfermarkt met `toeschouwers` in de bronnenlijst, terwijl 3.692 uit `match_fix.json` (Wikipedia)
   komt. Voorstel: alleen `src.a = 'TM'` zetten als `t['att']` er is (net als r.~190), en bij een `a` uit `match_fix.json` de bron in `src.a`
   zetten. Ligt in jouw bestand, daarom niet door C gedaan.
-- **A – notities Heracles 1993 (besluit Dave 22-12-2026):** de notities bij 9-5-1993 en 12-5-1993 (Heracles Almelo) mogen weg; dat het
-  duel gestaakt is en waar het restant staat, staat nu in `gestaakt` / `c_orig` / `overgespeeld`.
+- ~~**A – notities Heracles 1993 (besluit Dave 22-12-2026):** de notities bij 9-5-1993 en 12-5-1993 (Heracles Almelo) mogen weg; dat het
+  duel gestaakt is en waar het restant staat, staat nu in `gestaakt` / `c_orig` / `overgespeeld`.~~ (gedaan door A, 22-12-2026)
 - **D – gestaakte duels (22-12-2026):** bij `matches[].gestaakt` de soort uit `c_orig` tonen (bijv. "Competitie") met het label
   "gestaakt", in plaats van "niet meegeteld"/X; bij `overgespeeld` een link naar dat duel (wid). Het duel telt nog steeds nergens mee.
 - **A – `match_fix.json` en `src`** (melding, geen actie nodig): een `src` in `match_fix.json` vervangt het hele `src`-object

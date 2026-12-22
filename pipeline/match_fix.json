@@ -6776,8 +6776,55 @@
    }
   ],
   "ht": "0-1",
-  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. Dagblad voor Noord-Limburg noemt Van Ede voor de 1-1. 1-1 in de 6e (Limb. Dagblad, Handelsblad) of 7e minuut na rust (Alg. Dagblad, Nieuwe Limburger). Limb. Dagblad geeft voor de 0-1 de 22e minuut.",
-  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. Dagblad voor Noord-Limburg noemt Van Ede voor de 1-1. 1-1 in de 6e (Limb. Dagblad, Handelsblad) of 7e minuut na rust (Alg. Dagblad, Nieuwe Limburger). Limb. Dagblad geeft voor de 0-1 de 22e minuut. Doelpunten in de opstelling aangepast: Leo Snijders 0, Hans Sleven 1.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json",
+  "lu": [
+   [
+    "Frans Swinkels",
+    1
+   ],
+   [
+    "Piet Gubbels",
+    1
+   ],
+   [
+    "Hay Lamberts",
+    1
+   ],
+   [
+    "Herman Teeuwen",
+    1
+   ],
+   [
+    "Ton van den Hurk",
+    1
+   ],
+   [
+    "Jan Klaassens",
+    1
+   ],
+   [
+    "Jozef Theuws",
+    1
+   ],
+   [
+    "Faas Wilkes",
+    1
+   ],
+   [
+    "Hans Sleven",
+    1,
+    1
+   ],
+   [
+    "Gijs Nass",
+    1
+   ],
+   [
+    "Leo Snijders",
+    1
+   ]
+  ]
  },
  "1957-05-19|NAC Breda": {
   "ev": [
@@ -6819,8 +6866,55 @@
    }
   ],
   "ht": "1-1",
-  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. De meeste kranten schrijven 'Jansen' of 'Janssen'; Dagblad v. N.-L. 'invaller Janse'. Limb. Dagblad noemt Sleven (3e minuut), Ons Noorden Teeuws. 1-1: 22e (Limb. Dagblad, Telegraaf), 23e of 28e minuut (Alg. Dagblad). 3-1: 85e tot 87e minuut.",
-  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. De meeste kranten schrijven 'Jansen' of 'Janssen'; Dagblad v. N.-L. 'invaller Janse'. Limb. Dagblad noemt Sleven (3e minuut), Ons Noorden Teeuws. 1-1: 22e (Limb. Dagblad, Telegraaf), 23e of 28e minuut (Alg. Dagblad). 3-1: 85e tot 87e minuut. Doelpunten in de opstelling aangepast: Hans Sleven 0, Pierre Janse 1.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json",
+  "lu": [
+   [
+    "Frans Swinkels",
+    1
+   ],
+   [
+    "Hay Lamberts",
+    1
+   ],
+   [
+    "Harrie Steegh",
+    1
+   ],
+   [
+    "Gijs Nass",
+    1
+   ],
+   [
+    "Ton van den Hurk",
+    1
+   ],
+   [
+    "Jan Klaassens",
+    1
+   ],
+   [
+    "Jozef Theuws",
+    1
+   ],
+   [
+    "Faas Wilkes",
+    1
+   ],
+   [
+    "Hans Sleven",
+    1
+   ],
+   [
+    "Herman Teeuwen",
+    1
+   ],
+   [
+    "Pierre Janse",
+    1,
+    1
+   ]
+  ]
  },
  "1957-12-26|Tiglieja": {
   "ht": "1-1",
@@ -8835,12 +8929,9 @@
   ],
   "ht": "0-1",
   "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Minuut 23 in alle kranten, de database heeft 22. GEEN NACOMPETITIE: het was een gewoon competitieduel in de eerste divisie (Alg. Dagblad: voorlaatste competitieronde). Na rust niet hervat omdat scheidsrechter Schaap ziek werd. Het restant op 12 mei eindigde in 0-1, opnieuw door Graef (87e); eindstand 0-2.",
-  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json",
-  "note": "Competitieduel eerste divisie 1992-93 (voorlaatste ronde), na rust niet hervat omdat scheidsrechter Schaap ziek werd (stand 0-1). Het restant op 12-5-1993 is het officiële duel (eindstand 0-2); dit gestaakte deel telt daarom niet mee. Besluit Dave 22-12-2026.",
-  "_note_bron": "Krantenonderzoek scoreverloop (Alg. Dagblad: voorlaatste competitieronde) en clubarchief; besluit Dave 22-12-2026."
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
  },
  "1993-05-12|Heracles Almelo": {
-  "note": "Restant van het op 9-5-1993 na rust gestaakte competitieduel (ruststand 0-1); eindstand 0-2.",
   "ev": [
    {
     "m": "23",
