@@ -2077,6 +2077,11 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Logo's Juliana en Bleijerheide uit de stamboom van Roda JC** (22-12-2026; uitgeknipt uit 'De stamboom van Roda JC' (clubafbeelding Roda JC),
+  aangeleverd door de beheerder 22-12-2026): `site/logos/juliana.png` (wimpel, 70×69 px) bij "Juliana" en `site/logos/bleijerheide.png`
+  (vlag met 'B', 80×53 px) bij "Bleijerheide", beide standaardlogo zonder periode, niet opgeschaald. Achtergrond transparant; bij
+  Bleijerheide valt de zwarte vlag samen met de zwarte achtergrond, de omtrek is afgeleid van de witte delen (benadering). Niet: SV Kerkrade
+  en Rapid JC.
 - **Logo SV Meerssen aangeleverd door Dave** (22-12-2026): `site/logos/sv-meerssen.png` (schild "SV Meerssen 1918"; achtergrond was al
   transparant, alleen bijgesneden tot het schild) als standaardlogo zonder periode bij "SV Meerssen" (1994-95).
 - **Logo's per periode van Logopedia** (22-12-2026, verzoek Dave "zoek op deze site alle overige clubs ook op"; via de API van
