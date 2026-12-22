@@ -96480,6 +96480,27 @@
     "hoog": 476
    },
    "aangeleverd_als": "foto/gerrit-schencke.jpg"
+  },
+  {
+   "id": "b3311",
+   "bestand": "foto/ferencvaros-vvv-1978-05-28.jpg",
+   "thumb": "foto/ferencvaros-vvv-1978-05-28_t.jpg",
+   "soort": "teamfoto",
+   "datum": "1978-05-28",
+   "bijschrift": "Het elftal van VVV in paarse shirts met witte V-hals voor het Intertoto-duel Ferencváros – VVV (2-1) in Boedapest, 28 mei 1978. Zeven spelers staand (de aanvoerder met band links, de keeper in groen rechts), vier gehurkt.",
+   "bron": "privécollectie",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Wedstrijd afgeleid uit de omschrijving bij de aanlevering (Intertoto 1978, Hongarije) en de achtergrond (Boedapest, Üllői út: open tribunes en een gebouw met groene koepel, niet De Kraal), niet uit een bijschrift. Spelers nog niet gekoppeld: wacht op namen.",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1978-05-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ]
   }
  ]
 }

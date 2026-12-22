@@ -2013,6 +2013,10 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Teamfoto Intertoto 1978, Ferencváros – VVV** (22-12-2026, aangeleverd, privécollectie): `b3311`, soort `teamfoto`, 28-5-1978,
+  gekoppeld aan het duel `1978-05-28` en seizoen 1977-1978. De wedstrijd is afgeleid uit de omschrijving ("intertoto 78 hongarije") en de
+  achtergrond (Boedapest, Üllői út; niet De Kraal), niet uit een bijschrift; staat in de notitie. Spelers niet gekoppeld: wacht op namen
+  (zie *Openstaand*). Bestand in `site/foto/`.
 - **Portret Gerrit Schencke (Gerhard Schenke)** (22-12-2026, aangeleverd): `b3310`, soort `portret`, datum onbekend (leeg), bron
   "SKV Regensburg, clubblad/PDF" met `bron_url` naar de PDF, als hoofdbeeld gekoppeld aan `gerrit-schencke`. Eerst `wacht_op_rechten`
   (Duitse clubsite, buiten de toestemmingen in AFSPRAKEN); publicatie op besluit Dave 22-12-2026, nu zijn profielfoto. Bestand
@@ -2332,6 +2336,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
+- **Dave – namen op `b3311`** (Ferencváros – VVV, 28-5-1978): 7 staand (aanvoerder met band links, keeper in groen rechts), 4 gehurkt.
+  Opstelling van dat duel volgens de data: Sobczak, Pala, Franken, Hermans, Van Rosmalen, Nijssen, Van der Weide, Hilkes, De Jonge,
+  Jovanovic, Janssen, wissel Bothmer. Met namen van links naar rechts per rij koppel ik ze met positie.
 - **Dave – logo FC Wageningen (21-12-2026):** het logo zegt "WVV". Volgens nl.wikipedia is FC Wageningen pas in 1978 opgericht, toen de
   proftak van WVV Wageningen een aparte stichting werd; daarvoor speelde VVV dus tegen WVV. Gold dit WVV-logo ook voor FC Wageningen
   (1978-1992), of alleen tot 1977-78? Nu standaardlogo voor alle seizoenen (1966-67 t/m 1990-91). Heeft Dave ook een logo van FC Wageningen
