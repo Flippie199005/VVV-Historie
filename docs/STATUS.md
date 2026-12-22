@@ -640,9 +640,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
-- **D – clubkleuren (22-12-2026):** `clubkleuren` dekt nu alle seizoenen (geel-zwart voorlopig). In het kleurenblok op de VVV-pagina klopt de
+- ~~**D – clubkleuren (22-12-2026):** `clubkleuren` dekt nu alle seizoenen (geel-zwart voorlopig). In het kleurenblok op de VVV-pagina klopt de
   zin "Andere periodes nog niet vastgelegd." niet meer, en ook "geel-zwart of nog niet vastgelegd" in de legenda van het seizoensoverzicht
-  niet. Blauw-wit volgt zodra die periode gevonden is.
+  niet. Blauw-wit volgt zodra die periode gevonden is.~~ (gedaan door D, 22-12-2026)
 - **E – logo SV TOP:** nieuwe tegenstander in het betaald voetbal (bekerduels 21-9-2000 en 21-8-2001), amateurclub uit Oss; heeft
   nog geen logo. Niet het logo van TOP Oss gebruiken.
 - **C – kaart Oulad M'Hand bij VVV-Venlo – Jong FC Utrecht 19-12-2026 (besluit Dave 20-12-2026):** ESPN geeft 6 gele kaarten,
@@ -1881,6 +1881,9 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Clubkleuren dekken alle seizoenen (22-12-2026, punt van A): de regel "Andere periodes nog niet vastgelegd" op `#/vvv` en "nog niet
+  vastgelegd" in de legenda van het seizoensoverzicht verschijnen alleen nog als er seizoenen zonder periode in `clubkleuren` zijn (uit de
+  data afgeleid). De legenda noemt elke kleur met haar periodes (nu: geel-zwart 1904–1967, 1982–nu; rood-wit 1967–1982). BUILD 2026-12-22-5.
 - Logo's en clubkleuren op `#/vvv` (22-12-2026, wens Dave): onder "De naam van de club" het blok "Logo's door de jaren heen" (dezelfde
   `clubLogos()` als bij tegenstanders; de standaardtegel heet bij VVV "overige seizoenen · huidig logo", geen dubbel) en "Clubkleuren door
   de jaren heen" uit `data.json` → `clubkleuren`: per vastgelegde periode een kleurstaal uit de tekst (rood-wit), periode, notitie en bronnen,

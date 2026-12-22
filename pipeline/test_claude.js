@@ -316,7 +316,11 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   {await go(nw,'#/vvv');const doc=nw.document;const LV=(JSON.parse(files['clublogos.json'])['VVV-Venlo']||{});const fc=[...doc.querySelectorAll('#main .logohist figcaption')].map(x=>x.textContent);
    ok(fc.length>=3&&(LV.periodes||[]).length>=2&&LV.periodes.every(x=>fc.some(t=>t.includes(x.van)&&t.includes(x.tot)))&&fc.filter(t=>/huidig logo/.test(t)).length===1,'VVV-pagina: logo-blok met '+(LV.periodes||[]).length+' periodes en één huidig logo: '+fc.join(' | '));
    const K=DD.clubkleuren||[];const kt=[...doc.querySelectorAll('#main .kleurtegel')];
-   ok(kt.length===K.length&&K.every((x,i)=>kt[i].textContent.includes(x.tekst)&&kt[i].textContent.includes(x.van))&&kt.every(t=>t.querySelector('.kstaal span'))&&/Andere periodes nog niet vastgelegd/.test(txt(nw,'#main')),'VVV-pagina: clubkleuren ('+K.length+' periode) met kleurstaal')}
+   ok(kt.length===K.length&&K.every((x,i)=>kt[i].textContent.includes(x.tekst)&&kt[i].textContent.includes(x.van))&&kt.every(t=>t.querySelector('.kstaal span')),'VVV-pagina: clubkleuren ('+K.length+' periodes) met kleurstaal');
+   const SZ=Object.keys(ST.seizoenen||{});const open=SZ.filter(sn=>!K.some(x=>(x.seizoenen||[]).includes(sn)));
+   ok(/Andere periodes nog niet vastgelegd/.test(txt(nw,'#main'))===(open.length>0),'VVV-pagina: regel "andere periodes" alleen bij seizoenen zonder kleur ('+open.length+')');
+   await go(nw,'#/seizoenen');const lg=[...doc.querySelectorAll('#main p')].map(x=>x.textContent).find(t=>/Kleur van het shirt/.test(t))||'';
+   ok(K.every(x=>lg.includes(x.tekst))&&/nog niet vastgelegd/.test(lg)===(open.length>0)&&!/geel-zwart of nog niet vastgelegd/.test(lg),'seizoensoverzicht: legenda volgt clubkleuren: '+lg.slice(0,140))}
   // oefenduelen in grijs
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));
