@@ -8,6 +8,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Gerrit Schencke, geboorteplaats (besluit Dave 22-12-2026):** `gp` "Breslau (nu Wrocław, Polen)" in `personen_extra.json`, één bron
+  (Wikipedia – Gerrit Schencke, dat de SKV Regensburg aanhaalt), `een_bron`. Geboortedatum 18-8-1926 klopt met Wikipedia. Eerste plaats in de
+  vorm "oude naam (nu …)"; tot nu toe stond er alleen "Bandung (Indonesië)" e.d.
 - **Sparta – VVV 16-8-1970 (beker), 1-1 door Verbong (besluit Dave 22-12-2026):** scoreverloop op Verbong (48'), via `KEUZE` in
   `kranten_scoreverloop_invoer.py`. Zes kranten noemen Verbong, en de opstelling had hem al. De nieuwe Limburger, het Rotterdamsch Parool en
   Het Parool noemden Burhenne, net als het clubarchief. Uitslag ongewijzigd.
