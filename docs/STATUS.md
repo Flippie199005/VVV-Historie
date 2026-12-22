@@ -2023,6 +2023,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Krantenfoto VVV – Feijenoord, Zilveren Bal 24-8-1947** (22-12-2026): `b3312`, Het Rotterdamsch Parool via Delpher
+  (`MMSARO02:164869048:mpeg21:a00045`), alleen foto en bijschrift uitgesneden, gekoppeld aan het duel `1947-08-24` en seizoen 1947-1948;
+  geen personen (geen namen). Datum van het krantennummer niet nagekeken (vermoedelijk 25-8-1947). `b3311`: Ger van Rosmalen bevestigd.
 - **Teamfoto Intertoto 1978, Ferencváros – VVV** (22-12-2026, aangeleverd, privécollectie): `b3311`, soort `teamfoto`, 28-5-1978,
   gekoppeld aan het duel `1978-05-28` en seizoen 1977-1978. De wedstrijd is afgeleid uit de omschrijving ("intertoto 78 hongarije") en de
   achtergrond (Boedapest, Üllői út; niet De Kraal), niet uit een bijschrift; staat in de notitie. Spelers niet gekoppeld: wacht op namen
@@ -2351,7 +2354,7 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 **Openstaand**
 - **Dave – overige namen op `b3311`** (Ferencváros – VVV, 28-5-1978): gekoppeld zijn Ger van Rosmalen, Mikan Jovanovic, Eddy Sobczak en
   Piet Pala (zie *Af*). Nog zonder naam: staand 1e, 4e, 5e en 6e van links, gehurkt 1e, 2e en 4e van links (opstelling volgens de data verder:
-  Franken, Hermans, Nijssen, Van der Weide, Hilkes, De Jonge, Janssen, wissel Bothmer). Is "Ger" wel Ger van Rosmalen (niet Gerrie de Jonge), en staat hij staand?
+  Franken, Hermans, Nijssen, Van der Weide, Hilkes, De Jonge, Janssen, wissel Bothmer). Ger van Rosmalen is bevestigd (22-12-2026); alleen "staand" is aangenomen.
 - **Dave – logo FC Wageningen (21-12-2026):** het logo zegt "WVV". Volgens nl.wikipedia is FC Wageningen pas in 1978 opgericht, toen de
   proftak van WVV Wageningen een aparte stichting werd; daarvoor speelde VVV dus tegen WVV. Gold dit WVV-logo ook voor FC Wageningen
   (1978-1992), of alleen tot 1977-78? Nu standaardlogo voor alle seizoenen (1966-67 t/m 1990-91). Heeft Dave ook een logo van FC Wageningen

@@ -96490,7 +96490,7 @@
    "bijschrift": "Het elftal van VVV in paarse shirts met witte V-hals voor het Intertoto-duel Ferencváros – VVV (2-1) in Boedapest, 28 mei 1978. Zeven spelers staand (de aanvoerder met band links, de keeper in groen rechts), vier gehurkt. Herkend: staand 2e van links Ger van Rosmalen, 3e van links Mikan Jovanovic, meest rechts Eddy Sobczak; gehurkt 2e van rechts Piet Pala.",
    "bron": "privécollectie",
    "toegevoegd": "2026-12-22",
-   "notitie": "Wedstrijd afgeleid uit de omschrijving bij de aanlevering (Intertoto 1978, Hongarije) en de achtergrond (Boedapest, Üllői út: open tribunes en een gebouw met groene koepel, niet De Kraal), niet uit een bijschrift. Vier spelers herkend, besluit Dave 22-12-2026: Ger van Rosmalen (staand, 2e van links; \"Ger 2de van links\", staand aangenomen omdat het direct na een staande speler genoemd werd), Mikan Jovanovic (staand, 3e van links), Eddy Sobczak (staand, meest rechts = 7e van links, keeper in groen) en Piet Pala (gehurkt, 2e van rechts = 3e van links). De andere zeven nog niet gekoppeld.",
+   "notitie": "Wedstrijd afgeleid uit de omschrijving bij de aanlevering (Intertoto 1978, Hongarije) en de achtergrond (Boedapest, Üllői út: open tribunes en een gebouw met groene koepel, niet De Kraal), niet uit een bijschrift. Vier spelers herkend, besluit Dave 22-12-2026: Ger van Rosmalen (2e van links; de persoon bevestigd door Dave, \"staand\" aangenomen omdat hij direct na een staande speler genoemd werd), Mikan Jovanovic (staand, 3e van links), Eddy Sobczak (staand, meest rechts = 7e van links, keeper in groen) en Piet Pala (gehurkt, 2e van rechts = 3e van links). De andere zeven nog niet gekoppeld.",
    "koppelingen": [
     {
      "type": "wedstrijd",
@@ -96529,6 +96529,30 @@
     "hoog": 1080
    },
    "aangeleverd_als": "foto/ferencvaros-vvv-1978-05-28.jpg"
+  },
+  {
+   "id": "b3312",
+   "bestand": "foto/vvv-feijenoord-1947-08-24.jpg",
+   "thumb": "foto/vvv-feijenoord-1947-08-24_t.jpg",
+   "soort": "wedstrijdfoto",
+   "datum": "1947-08-24",
+   "bijschrift": "VVV – Feijenoord, Zilveren Bal, 24 augustus 1947 (Sparta-terrein, Rotterdam). Bijschrift in de krant: \"Is die bal betoverd? Aan de gelaatsuitdrukking van de V.V.V.'er op de grond en de Feyenoordspeler op de achtergrond zou men het bijna wel zeggen....\"",
+   "bron": "Het Rotterdamsch Parool (via Delpher)",
+   "toestemming": "toestemming via Delpher (KB), 11-12-2026",
+   "delpher_id": "MMSARO02:164869048:mpeg21:a00045",
+   "bron_url": "https://www.delpher.nl/nl/kranten/view?identifier=MMSARO02:164869048:mpeg21:a00045",
+   "notitie": "Datum van het krantennummer niet nagekeken (vermoedelijk 25-8-1947). Alleen de foto en het bijschrift uitgesneden.",
+   "toegevoegd": "2026-12-22",
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1947-08-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "1947-1948"
+    }
+   ]
   }
  ]
 }
