@@ -1082,14 +1082,6 @@
     "bron": "VVV-Venlo"
    }
   ],
-  "Remy Reynierse": [
-   {
-    "src": "https://beeld.goodoldvenlo.nl/web/b2158.jpg",
-    "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2158.jpg",
-    "caption": "Remy Reynierse · Foto: VVV-Venlo",
-    "bron": "VVV-Venlo"
-   }
-  ],
   "Eelco Schattorie": [
    {
     "src": "https://beeld.goodoldvenlo.nl/web/b2159.jpg",
@@ -2991,14 +2983,6 @@
     "src": "https://beeld.goodoldvenlo.nl/web/b2408.jpg",
     "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2408.jpg",
     "caption": "Robin Lathouwers · Foto: VVV-Venlo",
-    "bron": "VVV-Venlo"
-   }
-  ],
-  "Rik Laurs": [
-   {
-    "src": "https://beeld.goodoldvenlo.nl/web/b2409.jpg",
-    "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2409.jpg",
-    "caption": "Rik Laurs · Foto: VVV-Venlo",
     "bron": "VVV-Venlo"
    }
   ],
@@ -5128,6 +5112,22 @@
     "src": "foto/raymond-libregts-vvv-1986-88.jpg",
     "thumb": "foto/raymond-libregts-vvv-1986-88_t.jpg",
     "caption": "Raymond Libregts in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+    "bron": "VVV-Venlo (clubfotograaf)"
+   }
+  ],
+  "Rik Laurs": [
+   {
+    "src": "foto/rik-laurs-vvv.jpg",
+    "thumb": "foto/rik-laurs-vvv_t.jpg",
+    "caption": "Rik Laurs in het blauwe keepersshirt van VVV-Venlo, spelersportret van de clubfotograaf.",
+    "bron": "VVV-Venlo (clubfotograaf)"
+   }
+  ],
+  "Remy Reynierse": [
+   {
+    "src": "foto/remy-reynierse-vvv-1986-88.jpg",
+    "thumb": "foto/remy-reynierse-vvv-1986-88_t.jpg",
+    "caption": "Remy Reynierse in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
     "bron": "VVV-Venlo (clubfotograaf)"
    }
   ],

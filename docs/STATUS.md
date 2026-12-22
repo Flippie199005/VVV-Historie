@@ -2048,6 +2048,10 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Nog twee portretten van de clubfotograaf** (22-12-2026): `b3321` Remy Reynierse (geel shirt, 1986-87 en 1987-88 zoals de reeks; oud
+  portret `b2158` blijft) en `b3320` Rik Laurs (blauw keepersshirt; oud portret `b2409` blijft). Laurs staat in de data alleen in 1988-89 en
+  1990-91 bij VVV, dus aan die seizoenen gekoppeld, niet aan 1986-88. Beide nieuw hoofdbeeld. De jarig-test (melding voor C) is door D
+  gerepareerd.
 - **Zeven spelersportretten van de clubfotograaf** (22-12-2026, aangeleverd; bron "VVV-Venlo (clubfotograaf)", gepubliceerd): `b3313` Jos
   Luhukay, `b3314` Jos Rutten, `b3315` Ger van Rosmalen, `b3316` Chris Burhenne, `b3317` Edwin van Berge Henegouwen, `b3318` John Lammers,
   `b3319` Raymond Libregts; elk het nieuwe hoofdbeeld (bij de zes die er een hadden is `hoofd` van het oude portret gehaald: b2429, b2521,
@@ -2445,9 +2449,6 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
-- **C – test `jarig: alleen gisteren, vandaag en morgen` (`pipeline/test_claude.js` r. 66) faalt sinds `10506ff` (22-12-2026):** de test
-  eist dat geen jarige van buiten `jarigen_nu` op de pagina staat, maar het blok "Nieuw toegevoegd" toont het bijschrift van het nieuwe portret
-  `b3319` "Raymond Libregts …", en hij is jarig op 25-12. De data klopt; de test moet alleen naar het jarig-blok kijken (niet de hele `#main`).
 - **B – selectie 1922-23 (kampioensplaat, 22-12-2026):** de plaat `b3271`/`b3272` noemt elf spelers van het kampioenselftal. Zonder duel in
   1922-23 in de data: J. Tilmans (`j-tilmans`), A. Schmitz (`a-schmitz`), J. Deltrap (`j-deltrap`) en S. Heger (`s-heger`). Voorletters
   van de plaat voor personen zonder voornaam: P. Ramakers (`ramaekers`), B. Spreeuwenberg (`spreeuwenberg`), W. Klarenbeek

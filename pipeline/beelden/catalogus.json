@@ -66580,8 +66580,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "remy-reynierse",
-     "hoofd": true
+     "id": "remy-reynierse"
     }
    ]
   },
@@ -72854,8 +72853,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "rik-laurs",
-     "hoofd": true
+     "id": "rik-laurs"
     }
    ]
   },
@@ -96726,6 +96724,58 @@
     {
      "type": "persoon",
      "id": "raymond-libregts",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3320",
+   "bestand": "foto/rik-laurs-vvv.jpg",
+   "thumb": "foto/rik-laurs-vvv_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Rik Laurs in het blauwe keepersshirt van VVV-Venlo, spelersportret van de clubfotograaf.",
+   "bron": "VVV-Venlo (clubfotograaf)",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Aangeleverd met de portretten van 1986-88 (zelfde achtergrond), maar Rik Laurs staat in de data alleen in 1988-89 en 1990-91 bij VVV; daarom aan die seizoenen gekoppeld. Welk seizoen de foto is, is niet te zeggen.",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "rik-laurs",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1988-1989"
+    },
+    {
+     "type": "seizoen",
+     "id": "1990-1991"
+    }
+   ]
+  },
+  {
+   "id": "b3321",
+   "bestand": "foto/remy-reynierse-vvv-1986-88.jpg",
+   "thumb": "foto/remy-reynierse-vvv-1986-88_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Remy Reynierse in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+   "bron": "VVV-Venlo (clubfotograaf)",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Seizoen afgeleid, niet uit een bijschrift: de zeven spelers uit deze reeks (Luhukay, Rutten, Van Rosmalen, Burhenne, Van Berge Henegouwen, Lammers, Libregts) speelden alleen in 1986-87 en 1987-88 samen bij VVV (Eredivisie); welk van de twee is niet te zeggen. Reynierse speelde in beide seizoenen bij VVV (1983-84 t/m 1989-90).",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "remy-reynierse",
      "hoofd": true
     },
     {
