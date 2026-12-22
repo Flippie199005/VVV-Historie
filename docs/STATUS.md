@@ -8,6 +8,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Sparta – VVV 16-8-1970 (beker), 1-1 door Verbong (besluit Dave 22-12-2026):** scoreverloop op Verbong (48'), via `KEUZE` in
+  `kranten_scoreverloop_invoer.py`. Zes kranten noemen Verbong, en de opstelling had hem al. De nieuwe Limburger, het Rotterdamsch Parool en
+  Het Parool noemden Burhenne, net als het clubarchief. Uitslag ongewijzigd.
 - **Makers in de opstelling naar de kranten en de notities bij Heracles 1993 weg (besluiten Dave 22-12-2026):** Sparta 13-1-1957: het
   doelpunt staat nu bij Sleven, niet meer bij Snijders. NAC 19-5-1957: bij Janse, niet bij Sleven. Sparta 16-8-1970 (beker) blijft zoals het
   was: zes kranten (Limb. Dagblad, Telegraaf, Vrije Volk, Handelsblad, De Waarheid, Leeuwarder Courant) noemen Verbong als maker van de 1-1,
@@ -461,9 +464,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
-  - **Wacht op Dave: maker 1-1 Sparta – VVV 16-8-1970 (beker).** Zes kranten noemen Verbong, drie Burhenne (De nieuwe Limburger en het
-    Rotterdamsch Parool beschrijven de goal), en ook het clubarchief heeft Burhenne. De opstelling (Transfermarkt + voetbal.com) heeft
-    Verbong, het scoreverloop Burhenne. Niets veranderd. Welke maker wordt het?
   - **Wacht op Dave: periodetitel 1982-83.** Het nummer (3e periode) en de datum (5-3-1983) rusten alleen op de Leeuwarder
     Courant van 7-3-1983; Wikipedia bevestigt alleen het periodekampioenschap. Een tweede krant zoeken in Delpher (was in de
     sessie van 19-12-2026 niet bereikbaar), of is dit genoeg?

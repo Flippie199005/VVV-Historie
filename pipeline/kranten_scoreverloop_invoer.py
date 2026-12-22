@@ -32,6 +32,11 @@ DATUM_BRON = {'1969-05-26': 'Gespeeld op maandag 26-5-1969 (tweede Pinksterdag) 
 # geven minstens twee onafhankelijke kranten én voetbalarchieven.nl de andere maker (zie voetbalarchieven_afwijkingen.txt
 # vóór 22-12-2026); het clubarchief wordt alleen door Wikipedia gesteund.
 HOUDEN = {}
+# (datum, stand) → maker op besluit van Dave, anders dan in de aanlevering (maker, soort, reden)
+KEUZE = {
+    ('1970-08-16', '1-1'): ('Jan Verbong', 'gewoon', 'Verbong volgens Limburgsch Dagblad, Telegraaf, Vrije Volk, Handelsblad, De Waarheid en '
+                            'Leeuwarder Courant; De nieuwe Limburger, Rotterdamsch Parool en Het Parool noemden Burhenne (besluit Dave 22-12-2026)'),
+}
 # duels waarvan een maker verandert (twee of meer bronnen): (oude maker, nieuwe maker) in de opstelling
 LU = {   # doelpunten in de opstelling (absolute aantallen, zodat het script opnieuw kan draaien)
     '1955-09-18': {'Hay Lamberts': 0, 'Coy Koopal': 2},
@@ -82,13 +87,16 @@ def main():
             if len(k) == 1: return bouwnaam(k[0])
             raise SystemExit(f'{sleutel}: speler {sp} niet eenduidig ({c})')
 
-        ev, gehouden = [], []
+        ev, gehouden, gekozen = [], [], []
         zonder_stand = any(g['stand'] is None for g in x['doelpunten'])   # volgorde niet zeker: geen scoreverloop, wel de bronnen
         for g in ([] if zonder_stand else x['doelpunten']):
             sp, soort = g['speler'], g['soort']
             h = HOUDEN.get((x['datum'], g['stand']))
             if h:
                 sp, soort = h[0], h[1]; gehouden.append(f"{g['stand']}: {h[2]}")
+            kz = KEUZE.get((x['datum'], g['stand']))
+            if kz:
+                sp, soort = kz[0], kz[1]; gekozen.append(f"{g['stand']} {kz[0]}: {kz[2]}")
             th, ui = map(int, g['stand'].split('-'))
             e = {'m': None if g['minuut'] is None else str(g['minuut']), 's': [th, ui]}
             eigen = soort == 'eigen doelpunt'
@@ -114,6 +122,7 @@ def main():
         else: f.pop('een_bron_velden', None)
         uitleg = f"Krantenonderzoek scoreverloop ({MERK}): {x.get('opmerking') or ''}".strip()
         if zonder_stand: uitleg += ' Volgorde van de doelpunten niet zeker: geen scoreverloop ingevuld, de doelpuntenmakers blijven zoals ze waren.'
+        if gekozen: uitleg += ' Maker: ' + '; '.join(gekozen) + '.'
         if gehouden: uitleg += ' Maker van het clubarchief behouden (geen twee bronnen tegen twee): ' + '; '.join(gehouden) + '.'
         if x['datum'] in LU:
             lu = [[P[l[0]]['n']] + list(l[1:]) for l in m['lu']]   # getoonde naam (LU), daarna de bouwnaam
