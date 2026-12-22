@@ -682,7 +682,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 - Wiel Heger (`wiel-heger`, 22-12-2026, opgave Dave): overleden 14-09-2025, 90 jaar oud (`personen_extra.json`: `dd`, `ds` "Venlonaren,
   overlijdensbericht Wiel Heger (2025)"; tweede bron L1 Nieuws "Oud-VVV'er Wiel Heger overleden": "afgelopen weekend", 90 jaar, Zilveren Bal
   1954; de exacte dag staat alleen bij Venlonaren, daarom geen markering "één bron" meer). Het bericht noemt de Zilveren Bal 1954, dus Heger II van 1954, niet Willy Heger.
-  Geen geboortedatum (alleen de leeftijd: geboren tussen 15-9-1934 en 14-9-1935) en geen plaats: het bericht noemt Velden, maar niet of
+  Geen geboortedatum: 90 jaar bij overlijden en 19 jaar bij de Zilveren Bal 1954 (beheerder) geven geboren tussen 15-9-1934 en
+  29-8-1935 (uiterlijk 15-8-1935 als hij het hele toernooi al 19 was) en geen plaats: het bericht noemt Velden, maar niet of
   dat geboorte- of sterfplaats is (staat in de notitie).
 - Zilveren Bal 1947 (22-12-2026, opgave Dave):
   - VVV–Feijenoord 24-8-1947: scoreverloop Nass 1-0, Van Kilsdonk 1-1 en Brandes 1-2 (Feijenoord; Het Rotterdamsch Parool, Delpher MMSARO02:164869048:mpeg21:a00045, vermoedelijk 25-8-1947, besluit Dave 22-12-2026), Backus 2-2 (`backus`, dezelfde als in de
