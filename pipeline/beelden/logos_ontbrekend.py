@@ -129,6 +129,18 @@ def main():
         w('|---|---|')
         for c, t in aan: w(f'| {c} | {t} |')
         w('')
+    lp = [(c, t) for c, t in sorted(gev.items()) if t.startswith('Logopedia')]
+    if lp:
+        w("## Logo's per periode van Logopedia (22-12-2026)")
+        w('')
+        w('Op verzoek van Dave opgezocht op Logopedia (logos.fandom.com); geen naamsvermelding op de site (besluit Dave), wel per')
+        w('bestand de bestandspagina hieronder. Logopedia-jaar J (wissel) = nieuw logo vanaf seizoen J/J+1. Alleen periodes met')
+        w('duels van VVV; periodes zonder jaartal of met tegenstrijdige gegevens zijn niet opgenomen en staan in de toelichting.')
+        w('')
+        w('| Club | Gevonden (bron/periodes) |')
+        w('|---|---|')
+        for c, t in lp: w(f'| {c} | {t} |')
+        w('')
     w('## 1. Betaald voetbal, officiële duels')
     w('')
     w('| # | Club | Duels officieel | Alle duels | Eerste seizoen | Laatste seizoen | Plaats | Land en status | Naamovereenkomst met logo | Gevonden (bron/licentie) |')

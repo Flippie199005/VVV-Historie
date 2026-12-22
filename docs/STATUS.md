@@ -2069,12 +2069,30 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Logo's per periode van Logopedia** (22-12-2026, verzoek Dave "zoek op deze site alle overige clubs ook op"; via de API van
+  logos.fandom.com, bestanden als WebP binnengekomen en omgezet naar PNG, SVG's gecontroleerd op script/href/externe verwijzingen/entiteiten;
+  geen naamsvermelding op de site, wel per bestand de Logopedia-bestandspagina in `pipeline/beelden/logos_gevonden.json` en in de nieuwe
+  sectie van `docs/LOGOS-ONTBREKEND.md`). Wissel in jaar J = nieuw logo vanaf seizoen J/J+1; alleen periodes met duels van VVV; geen jaartal,
+  "?" of tegenstrijdige bestandsnaam/periode = niet opgenomen (genoteerd). **22 clubs, 53 nieuwe logobestanden** (`site/logos/<club>-<jaar>`):
+  - nieuw logo voor 4 clubs zonder logo: Fortuna '54 (1954 t/m 1957-58, daarna 1958), Alkmaar '54 (t/m 1961-62, daarna 1962), Foggia (logo
+    1974-1984) en Olympique Lyon (logo 1977-1980);
+  - periodes naast het bestaande standaardlogo (dat telkens gelijk is aan het huidige Logopedia-logo, nagekeken): RKC Waalwijk 2, PEC Zwolle 4,
+    Telstar 1, Excelsior 3, Willem II 4, Roda JC Kerkrade 2, SC Heerenveen 3, Sparta Rotterdam 4, FC Emmen 1, Vitesse 1, Fortuna Sittard 3,
+    FC Groningen 1, TOP Oss 2, Go Ahead Eagles 4, Feyenoord 4, FC Twente 2, FC Dordrecht 2, NEC 4 (samen 47 periodes, plus 2 bij
+    Fortuna '54 en Alkmaar '54).
+  - Niet opgenomen (twijfel, zie `logos_gevonden.json`): PEC 1950-1971, Willem II 1952-1983 en '50s', Feyenoord 1956-1973/'60s' en
+    1978-1980s, FC Twente 1974-1995 ('198?'), FC Groningen 1971-1996 (bestandsnaam en periode tegenstrijdig), NEC 1982-2001 (periode
+    1982-1998 naast 1990-2001; NEC 1910-1982 wel opgenomen), AZ 1967-1980 (twee logo's voor dezelfde periode), FC Utrecht (alle periodes met '198?'/'199?'), TOP Oss
+    ????-2009, SC Cambuur 2007-2014 (bestand volgens Logopedia beschadigd), Ferencváros (de periode van 1978 is '197?-1980'). Al gelijk aan
+    Logopedia of al per periode: ADO Den Haag, MVV Maastricht, Ajax, NAC Breda, PSV, Heracles Almelo, Almere City FC (niets veranderd).
+    Logopedia heeft maar ~50 Nederlandse clubs: van de 52 profclubs zonder logo stonden er alleen Fortuna '54 en Alkmaar '54 op (en Be Quick
+    1887, alleen een huidig logo zonder beginjaar, niet opgenomen); Örgryte en Standaard (Venlo, geen Standard Luik) niet.
 - **Logo SC Gooiland** (22-12-2026): `site/logos/sc-gooiland.svg` bij "SC Gooiland" (8 profduels 1966-71), standaardlogo zonder periode. Nagetekend logo, aangeleverd door de beheerder (22-12-2026); geen scan van het origineel. Het C2PA-metadatablok is verwijderd (tekening ongewijzigd); geen script, href of externe verwijzingen.
 - **Logo's Heracles Almelo per periode** (22-12-2026, aangeleverd via de coördinator; bron Logopedia, logos.fandom.com/wiki/Heracles_Almelo, bestandspagina's File:AVC_Heracles_1903.png, File:AVC_Heracles_1960.svg, File:SC_Heracles_logo.svg, File:Heracles_Almelo_logo.svg, File:Heracles_Almelo.svg): in `pipeline/clublogos.json` bij "Heracles Almelo" `heracles-almelo-1903.png` (WebP omgezet naar PNG) t/m 1959-60, `-1960.svg` 1960-61 t/m 1973-74, `-1974.svg` (SC Heracles '74) 1974-75 t/m 1998-99, `-1999.svg` 1999-00 t/m 2014-15, het bestaande `heracles-almelo.svg` (zelfde schild als het Logopedia-logo 2015) blijft standaard en geldt vanaf 2015-16. Wissel 1999 volgens de club (leidend); Logopedia noemt 1998. SVG's gecontroleerd: geen script, href of externe verwijzingen (alleen de xmlns:xlink-declaratie). Aliassen Heracles en SC Heracles '74 volgen via `club_aliassen.json`.
 - **Logo's Limburgia en Baronie aangeleverd door Dave** (22-12-2026): `site/logos/limburgia.png` (was al transparant, bijgesneden tot het
   embleem) bij "Limburgia" (alle duels 1943-44 t/m 1989-90 staan onder die naam; alias "BSV Limburgia"), `site/logos/baronie.png` (witte
-  achtergrond transparant) alleen bij "Baronie" (1963-64 t/m 1970-71). "De Baronie" (1936-37) en "Baronie-DNL" (1946-47) niet; of dat
-  dezelfde club is (het logo zegt opgericht 1926), is aan A/B en Dave.
+  achtergrond transparant) alleen bij "Baronie" (1963-64 t/m 1970-71). "De Baronie" (1936-37) en "Baronie-DNL" (1946-47) niet.
+  Afgehandeld: Dave besliste (22-12-2026) dat De Baronie en Baronie-DNL andere clubs zijn dan Baronie (Breda); zij krijgen dit logo niet.
 - **Logo FC Amsterdam aangeleverd door Dave** (22-12-2026): `site/logos/fc-amsterdam.png` als standaardlogo (was al transparant buiten
   het schild), alleen bij "FC Amsterdam" (1976-77 t/m 1981-82), niet bij "Amsterdam" (BVC Amsterdam 1954-58).
 - **Portret Luc Joordens (clubfotograaf, Erima-shirt, De Koel)** (22-12-2026): `b3328`, gekoppeld aan 2003-04 (zijn enige VVV-seizoen in de
@@ -2454,7 +2472,12 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   in `docs/LOGOS-ONTBREKEND.md`; wat niet vrij te vinden is, aanleveren als svg/png (met de meeste duels eerst SVV (27),
   NOAD (18), Fortuna '54 (17), SC Enschede (15), DOS (14)). Ook het VVV-logo per periode: nu één zonder periode
   (`b0079`, standaard), `b3329` voor 1967-68 t/m 1981-82 en `b1486` voor 1982-83 t/m 1985-86; ontbrekend zijn de andere periodes. Oude logo's van bestaande clubs
-  komen als `periodes` in `pipeline/clublogos.json` (nu ADO Den Haag 5, MVV Maastricht 3, Ajax 1).
+  komen als `periodes` in `pipeline/clublogos.json` (sinds 22-12-2026 ook van Logopedia, zie *Af*).
+- **Dave – logo's die Logopedia niet (zeker) heeft:** beter zelf aanleveren: de 50 profclubs zonder logo behalve Fortuna '54 en Alkmaar '54
+  (meeste duels: SC Enschede, DOS, Holland Sport, EDO, Sittardia, DHC, Hermes DVS, Amsterdam, Enschedese Boys, SC Drente); verder oude
+  logo's met twijfel op Logopedia: Feyenoord 1956-1990, Willem II 1952-1983, PEC Zwolle 1950-1971, FC Twente 1974-1995, FC Groningen
+  1956-1996 (ook GVAV vóór 1964), NEC 1982-2001, AZ 1967-1980, FC Utrecht 1970-2020, SC Cambuur vóór 2014, TOP Oss vóór 2009, Telstar
+  2001-2008, Roda JC vóór 1971, Vitesse vóór 1984, FC Dordrecht vóór 1992 (DS'79), en Ferencváros 1977-78.
 - **Southall (A/B):** het duel VVV – Southall (10-6-1946) staat nog niet in `data.json` (status `uitslag ontbreekt`). Zodra de uitslag erin
   staat koppel ik de vijf foto's (`b0559`–`b0563`) aan `1946-06-10` en haal ik het punt uit
   `GEMEENTEARCHIEF.md`.

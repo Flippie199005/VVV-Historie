@@ -4,6 +4,11 @@
   "Vitesse": [
    {
     "bestand": "logos/vitesse.svg"
+   },
+   {
+    "bestand": "logos/vitesse-1984.svg",
+    "van": "1984-1985",
+    "tot": "2011-2012"
    }
   ],
   "MVV Maastricht": [
@@ -29,6 +34,16 @@
   "Roda JC Kerkrade": [
    {
     "bestand": "logos/roda-jc-kerkrade.svg"
+   },
+   {
+    "bestand": "logos/roda-jc-kerkrade-1971.png",
+    "van": "1971-1972",
+    "tot": "1984-1985"
+   },
+   {
+    "bestand": "logos/roda-jc-kerkrade-1985.png",
+    "van": "1985-1986",
+    "tot": "2010-2011"
    }
   ],
   "Helmond Sport": [
@@ -72,11 +87,29 @@
   "RKC Waalwijk": [
    {
     "bestand": "logos/rkc-waalwijk.svg"
+   },
+   {
+    "bestand": "logos/rkc-waalwijk-1984.png",
+    "tot": "1999-2000"
+   },
+   {
+    "bestand": "logos/rkc-waalwijk-2000.svg",
+    "van": "2000-2001",
+    "tot": "2014-2015"
    }
   ],
   "TOP Oss": [
    {
     "bestand": "logos/top-oss.svg"
+   },
+   {
+    "bestand": "logos/top-oss-2009.png",
+    "van": "2009-2010",
+    "tot": "2017-2018"
+   },
+   {
+    "bestand": "logos/top-oss-2018.png",
+    "van": "2018-2019"
    }
   ],
   "Almere City FC": [
@@ -109,6 +142,16 @@
   "FC Dordrecht": [
    {
     "bestand": "logos/fc-dordrecht.svg"
+   },
+   {
+    "bestand": "logos/fc-dordrecht-1992.png",
+    "van": "1992-1993",
+    "tot": "1995-1996"
+   },
+   {
+    "bestand": "logos/fc-dordrecht-1996.svg",
+    "van": "1996-1997",
+    "tot": "2001-2002"
    }
   ],
   "FC Eindhoven": [
@@ -124,6 +167,10 @@
   "FC Emmen": [
    {
     "bestand": "logos/fc-emmen.svg"
+   },
+   {
+    "bestand": "logos/fc-emmen-1985.png",
+    "tot": "2005-2006"
    }
   ],
   "Heracles Almelo": [
@@ -157,16 +204,69 @@
   "Feyenoord": [
    {
     "bestand": "logos/feyenoord.svg"
+   },
+   {
+    "bestand": "logos/feyenoord-1930.png",
+    "tot": "1955-1956"
+   },
+   {
+    "bestand": "logos/feyenoord-1973.png",
+    "van": "1973-1974",
+    "tot": "1977-1978"
+   },
+   {
+    "bestand": "logos/feyenoord-1990.png",
+    "van": "1990-1991",
+    "tot": "1996-1997"
+   },
+   {
+    "bestand": "logos/feyenoord-1997.svg",
+    "van": "1997-1998",
+    "tot": "2007-2008"
    }
   ],
   "PEC Zwolle": [
    {
     "bestand": "logos/pec-zwolle.svg"
+   },
+   {
+    "bestand": "logos/pec-zwolle-1971.svg",
+    "van": "1971-1972",
+    "tot": "1981-1982"
+   },
+   {
+    "bestand": "logos/pec-zwolle-1982.png",
+    "van": "1982-1983",
+    "tot": "1989-1990"
+   },
+   {
+    "bestand": "logos/pec-zwolle-1990.png",
+    "van": "1990-1991",
+    "tot": "2004-2005"
+   },
+   {
+    "bestand": "logos/pec-zwolle-2005.png",
+    "van": "2005-2006",
+    "tot": "2011-2012"
    }
   ],
   "Excelsior": [
    {
     "bestand": "logos/excelsior.svg"
+   },
+   {
+    "bestand": "logos/excelsior-1902.svg",
+    "tot": "1984-1985"
+   },
+   {
+    "bestand": "logos/excelsior-1985.png",
+    "van": "1985-1986",
+    "tot": "2001-2002"
+   },
+   {
+    "bestand": "logos/excelsior-2002.svg",
+    "van": "2002-2003",
+    "tot": "2020-2021"
    }
   ],
   "AZ": [
@@ -177,21 +277,78 @@
   "FC Groningen": [
    {
     "bestand": "logos/fc-groningen.svg"
+   },
+   {
+    "bestand": "logos/fc-groningen-1996.png",
+    "van": "1996-1997",
+    "tot": "2004-2005"
    }
   ],
   "Fortuna Sittard": [
    {
     "bestand": "logos/fortuna-sittard.svg"
+   },
+   {
+    "bestand": "logos/fortuna-sittard-1968.svg",
+    "tot": "1978-1979"
+   },
+   {
+    "bestand": "logos/fortuna-sittard-1979.svg",
+    "van": "1979-1980",
+    "tot": "1989-1990"
+   },
+   {
+    "bestand": "logos/fortuna-sittard-1990.svg",
+    "van": "1990-1991",
+    "tot": "2013-2014"
    }
   ],
   "Go Ahead Eagles": [
    {
     "bestand": "logos/go-ahead-eagles.svg"
+   },
+   {
+    "bestand": "logos/go-ahead-eagles-1905.png",
+    "tot": "1964-1965"
+   },
+   {
+    "bestand": "logos/go-ahead-eagles-1973.png",
+    "van": "1973-1974",
+    "tot": "1987-1988"
+   },
+   {
+    "bestand": "logos/go-ahead-eagles-1988.png",
+    "van": "1988-1989",
+    "tot": "1993-1994"
+   },
+   {
+    "bestand": "logos/go-ahead-eagles-1994.png",
+    "van": "1994-1995",
+    "tot": "2001-2002"
    }
   ],
   "NEC": [
    {
     "bestand": "logos/nec.svg"
+   },
+   {
+    "bestand": "logos/nec-1910.png",
+    "tot": "1959-1960"
+   },
+   {
+    "bestand": "logos/nec-1960.png",
+    "van": "1960-1961",
+    "tot": "1964-1965"
+   },
+   {
+    "bestand": "logos/nec-1965.png",
+    "van": "1965-1966",
+    "tot": "1969-1970"
+   },
+   {
+    "bestand": "logos/nec-1970.png",
+    "van": "1970-1971",
+    "tot": "1981-1982"
    }
   ],
   "PSV": [
@@ -270,21 +427,78 @@
   "Sparta Rotterdam": [
    {
     "bestand": "logos/sparta-rotterdam.svg"
+   },
+   {
+    "bestand": "logos/sparta-rotterdam-1906.png",
+    "tot": "1975-1976"
+   },
+   {
+    "bestand": "logos/sparta-rotterdam-1976.png",
+    "van": "1976-1977",
+    "tot": "1990-1991"
+   },
+   {
+    "bestand": "logos/sparta-rotterdam-1991.png",
+    "van": "1991-1992",
+    "tot": "1996-1997"
+   },
+   {
+    "bestand": "logos/sparta-rotterdam-1997.svg",
+    "van": "1997-1998",
+    "tot": "2012-2013"
    }
   ],
   "Telstar": [
    {
     "bestand": "logos/telstar.svg"
+   },
+   {
+    "bestand": "logos/telstar-1963.svg",
+    "van": "1963-1964",
+    "tot": "2000-2001"
    }
   ],
   "SC Heerenveen": [
    {
     "bestand": "logos/sc-heerenveen.svg"
+   },
+   {
+    "bestand": "logos/sc-heerenveen-1920.png",
+    "tot": "1976-1977"
+   },
+   {
+    "bestand": "logos/sc-heerenveen-1977.svg",
+    "van": "1977-1978",
+    "tot": "1989-1990"
+   },
+   {
+    "bestand": "logos/sc-heerenveen-1990.svg",
+    "van": "1990-1991",
+    "tot": "2006-2007"
    }
   ],
   "Willem II": [
    {
     "bestand": "logos/willem-ii.svg"
+   },
+   {
+    "bestand": "logos/willem-ii-1896.png",
+    "tot": "1951-1952"
+   },
+   {
+    "bestand": "logos/willem-ii-1983.png",
+    "van": "1983-1984",
+    "tot": "1994-1995"
+   },
+   {
+    "bestand": "logos/willem-ii-1995.png",
+    "van": "1995-1996",
+    "tot": "2006-2007"
+   },
+   {
+    "bestand": "logos/willem-ii-2007.png",
+    "van": "2007-2008",
+    "tot": "2020-2021"
    }
   ],
   "ADO Den Haag": [
@@ -347,6 +561,15 @@
   "FC Twente": [
    {
     "bestand": "logos/fc-twente.svg"
+   },
+   {
+    "bestand": "logos/fc-twente-1965.png",
+    "tot": "1973-1974"
+   },
+   {
+    "bestand": "logos/fc-twente-1995.svg",
+    "van": "1995-1996",
+    "tot": "2005-2006"
    }
   ],
   "Borussia Mönchengladbach": [
@@ -985,6 +1208,34 @@
   "SC Gooiland": [
    {
     "bestand": "logos/sc-gooiland.svg"
+   }
+  ],
+  "Fortuna '54": [
+   {
+    "bestand": "logos/fortuna-54-1958.png"
+   },
+   {
+    "bestand": "logos/fortuna-54-1954.png",
+    "tot": "1957-1958"
+   }
+  ],
+  "Alkmaar '54": [
+   {
+    "bestand": "logos/alkmaar-54-1962.png"
+   },
+   {
+    "bestand": "logos/alkmaar-54-1954.png",
+    "tot": "1961-1962"
+   }
+  ],
+  "Foggia": [
+   {
+    "bestand": "logos/foggia-1974.png"
+   }
+  ],
+  "Olympique Lyon": [
+   {
+    "bestand": "logos/olympique-lyon-1977.svg"
    }
   ]
  }
