@@ -2017,6 +2017,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   gekoppeld aan het duel `1978-05-28` en seizoen 1977-1978. De wedstrijd is afgeleid uit de omschrijving ("intertoto 78 hongarije") en de
   achtergrond (Boedapest, Üllői út; niet De Kraal), niet uit een bijschrift; staat in de notitie. Spelers niet gekoppeld: wacht op namen
   (zie *Openstaand*). Bestand in `site/foto/`.
+- **Vier spelers op `b3311` herkend** (besluit Dave 22-12-2026): Ger van Rosmalen `staand, 2e van links` (staand aangenomen: Dave noemde
+  "Ger 2de van links" direct na een staande speler), Mikan Jovanovic `staand, 3e van links`, Eddy Sobczak `staand, 7e van links` (meest
+  rechts, keeper in groen), Piet Pala `gehurkt, 3e van links` (2e van rechts). Posities omgerekend naar "van links" (7 staand, 4 gehurkt).
 - **Portret Gerrit Schencke (Gerhard Schenke)** (22-12-2026, aangeleverd): `b3310`, soort `portret`, datum onbekend (leeg), bron
   "SKV Regensburg, clubblad/PDF" met `bron_url` naar de PDF, als hoofdbeeld gekoppeld aan `gerrit-schencke`. Eerst `wacht_op_rechten`
   (Duitse clubsite, buiten de toestemmingen in AFSPRAKEN); publicatie op besluit Dave 22-12-2026, nu zijn profielfoto. Bestand
@@ -2336,9 +2339,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
-- **Dave – namen op `b3311`** (Ferencváros – VVV, 28-5-1978): 7 staand (aanvoerder met band links, keeper in groen rechts), 4 gehurkt.
-  Opstelling van dat duel volgens de data: Sobczak, Pala, Franken, Hermans, Van Rosmalen, Nijssen, Van der Weide, Hilkes, De Jonge,
-  Jovanovic, Janssen, wissel Bothmer. Met namen van links naar rechts per rij koppel ik ze met positie.
+- **Dave – overige namen op `b3311`** (Ferencváros – VVV, 28-5-1978): gekoppeld zijn Ger van Rosmalen, Mikan Jovanovic, Eddy Sobczak en
+  Piet Pala (zie *Af*). Nog zonder naam: staand 1e, 4e, 5e en 6e van links, gehurkt 1e, 2e en 4e van links (opstelling volgens de data verder:
+  Franken, Hermans, Nijssen, Van der Weide, Hilkes, De Jonge, Janssen, wissel Bothmer). Is "Ger" wel Ger van Rosmalen (niet Gerrie de Jonge), en staat hij staand?
 - **Dave – logo FC Wageningen (21-12-2026):** het logo zegt "WVV". Volgens nl.wikipedia is FC Wageningen pas in 1978 opgericht, toen de
   proftak van WVV Wageningen een aparte stichting werd; daarvoor speelde VVV dus tegen WVV. Gold dit WVV-logo ook voor FC Wageningen
   (1978-1992), of alleen tot 1977-78? Nu standaardlogo voor alle seizoenen (1966-67 t/m 1990-91). Heeft Dave ook een logo van FC Wageningen

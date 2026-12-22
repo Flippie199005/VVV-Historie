@@ -96487,10 +96487,10 @@
    "thumb": "foto/ferencvaros-vvv-1978-05-28_t.jpg",
    "soort": "teamfoto",
    "datum": "1978-05-28",
-   "bijschrift": "Het elftal van VVV in paarse shirts met witte V-hals voor het Intertoto-duel Ferencváros – VVV (2-1) in Boedapest, 28 mei 1978. Zeven spelers staand (de aanvoerder met band links, de keeper in groen rechts), vier gehurkt.",
+   "bijschrift": "Het elftal van VVV in paarse shirts met witte V-hals voor het Intertoto-duel Ferencváros – VVV (2-1) in Boedapest, 28 mei 1978. Zeven spelers staand (de aanvoerder met band links, de keeper in groen rechts), vier gehurkt. Herkend: staand 2e van links Ger van Rosmalen, 3e van links Mikan Jovanovic, meest rechts Eddy Sobczak; gehurkt 2e van rechts Piet Pala.",
    "bron": "privécollectie",
    "toegevoegd": "2026-12-22",
-   "notitie": "Wedstrijd afgeleid uit de omschrijving bij de aanlevering (Intertoto 1978, Hongarije) en de achtergrond (Boedapest, Üllői út: open tribunes en een gebouw met groene koepel, niet De Kraal), niet uit een bijschrift. Spelers nog niet gekoppeld: wacht op namen.",
+   "notitie": "Wedstrijd afgeleid uit de omschrijving bij de aanlevering (Intertoto 1978, Hongarije) en de achtergrond (Boedapest, Üllői út: open tribunes en een gebouw met groene koepel, niet De Kraal), niet uit een bijschrift. Vier spelers herkend, besluit Dave 22-12-2026: Ger van Rosmalen (staand, 2e van links; \"Ger 2de van links\", staand aangenomen omdat het direct na een staande speler genoemd werd), Mikan Jovanovic (staand, 3e van links), Eddy Sobczak (staand, meest rechts = 7e van links, keeper in groen) en Piet Pala (gehurkt, 2e van rechts = 3e van links). De andere zeven nog niet gekoppeld.",
    "koppelingen": [
     {
      "type": "wedstrijd",
@@ -96499,6 +96499,26 @@
     {
      "type": "seizoen",
      "id": "1977-1978"
+    },
+    {
+     "type": "persoon",
+     "id": "ger-van-rosmalen",
+     "positie": "staand, 2e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "mikan-jovanovic",
+     "positie": "staand, 3e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "eddy-sobczak",
+     "positie": "staand, 7e van links"
+    },
+    {
+     "type": "persoon",
+     "id": "piet-pala",
+     "positie": "gehurkt, 3e van links"
     }
    ]
   }
