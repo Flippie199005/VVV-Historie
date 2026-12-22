@@ -623,6 +623,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Delsings en selectie 1922-23 (22-12-2026, besluit Dave: "J Delsing is inderdaad de keeper en M Delsing de doelpunten maker"):
+  - `delsing` (doelpuntenmaker 1922-28) heet nu **M. Delsing** (`personen_extra.json`, plaat als bron). Nieuwe ID **`j-delsing`** (J. Delsing,
+    doelman) in de drie duels waar het verslag "doelman Delsing" noemt: VVV–Boxtel 8-4-1923, VVV–MVV 6-5-1923 (was `genoemd`) en
+    RFC Roermond–VVV 3-6-1923. Niet gekoppeld: Alliance–VVV 27-5-1923 (alleen "de VVV-doelman", zonder naam). De J. Delsing die in april
+    1914 als doelman werd aangekondigd (Preussen Duisburg, `genoemd`) is niet samengevoegd: geen bron die dat zegt.
+  - Twijfel: bij VVV–Gudok 5-12-1926 staat "Delsing linksback"; die staat op `delsing` (M.), zoals de andere duels uit 1926-28.
+  - Nieuwe ID's `a-schmitz` (A. Schmitz) en `j-deltrap` (J. Deltrap) in `personen_ids.tsv`. Ze staan **niet** in `selectie_extra.json`:
+    `build_stats.py` neemt alleen ID's uit `data.json` → `players`, en wie in geen enkel duel staat, komt daar niet in (zie *Klaar voor C*).
+  - `selectie_extra.json` "1922-1923": de plaat als bron bij j-tilmans en s-heger (nu `zonder_duel`) en bij de zeven die er al via een duel
+    in stonden (j-delsing, ramaekers, karel-paes, klarenbeek, mansvelders, delsing, spreeuwenberg).
 - Kampioensplaat 1922-23 (22-12-2026, opdracht Dave; bron: "Kampioensplaat Eerste elftal VVV 1922-'23", privécollectie): "Eerste elftal VVV
   kampioen 1922-'23 IIe klas Zuid NVB afd. B", 11 portretten met gedrukte naam en handtekening.
   - **Gekoppeld:** J. Tilmans = `j-tilmans` (gedrukt "J. Tilmans", handtekening "J. Tilmans"), S. Heger = `s-heger`, K. Paes = `karel-paes`
@@ -1467,10 +1477,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
-- **E – kampioensplaat 1922-23, portretten (22-12-2026):** blad 1 boven l.n.r. J. Tilmans `j-tilmans`, J. Delsing (geen ID),
-  A. Schmitz (geen ID); onder J. Deltrap (geen ID), P. Ramakers `ramaekers`, S. Heger `s-heger`. Blad 2 boven K. Paes `karel-paes`,
-  B. Spreeuwenberg `spreeuwenberg`; onder W. Klarenbeek `klarenbeek`, J. Mansvelder `mansvelders`, M. Delsing (geen ID; mogelijk
-  `delsing`, wacht op Dave).
+- **E – kampioensplaat 1922-23, portretten (22-12-2026, definitief):** blad 1 boven l.n.r. J. Tilmans `j-tilmans`, J. Delsing
+  `j-delsing`, A. Schmitz `a-schmitz`; onder J. Deltrap `j-deltrap`, P. Ramakers `ramaekers`, S. Heger `s-heger`. Blad 2 boven K. Paes
+  `karel-paes`, B. Spreeuwenberg `spreeuwenberg`; onder W. Klarenbeek `klarenbeek`, J. Mansvelder `mansvelders`, M. Delsing `delsing`.
+  Let op: `a-schmitz` en `j-deltrap` staan nog niet in `data.json` → `players` (zie C hieronder); een koppeling op die twee kan pas daarna.
+- **C – spelers zonder duel (22-12-2026):** `a-schmitz` en `j-deltrap` (kampioensplaat 1922-23) staan in `personen_ids.tsv` maar in geen
+  enkel duel, dus niet in `players`; `selectie_extra.json` weigert ze daarom. Voorstel: `build_data.py` neemt de ID's uit `selectie_extra.json`
+  op in `players` (naam uit `personen_ids.tsv`), dan zet B ze in "1922-1923".
 - **C – tijdlijn 1922-23:** "Seizoen 1922-1923: VVV speelt in de 2e klasse Zuid B (degradatie)" naast "Kampioen" leest verwarrend.
   Voorstel voor `build_stats.py`: "na degradatie" of de degradatie bij het eind van 1921-22 zetten. Inhoudelijk klopt het (11e van 11).
 - **E – koppelingen op foto's (20-12-2026):** nieuwe persoons-ID's `sjraar-brinkman` en `jan-holthuysen` (b0567, b0569 "Jan Holthuysen");

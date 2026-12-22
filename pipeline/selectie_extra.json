@@ -1,4 +1,43 @@
 {
   "_uitleg": "Aanvulling van seizoensselecties met een bron (chat C, 22-12-2026; vullen: chat A/B). seizoen -> [{id, bron, notitie?}]. id = bestaande persoons-ID (personen_ids.tsv / data.json players); een onbekende ID of een ontbrekende bron stopt de bouw. Zo'n speler staat in stats.json seizoenen[s].selectie met zonder_duel: true en bronnen; staat hij er al (gespeeld), dan komt alleen de bron erbij. Voorbeeld: \"1922-1923\": [{\"id\": \"j-tilmans\", \"bron\": \"Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)\"}]",
-  "seizoenen": {}
+  "seizoenen": {
+    "1922-1923": [
+      {
+        "id": "j-tilmans",
+        "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+      },
+      {
+        "id": "j-delsing",
+        "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+      },
+      {
+        "id": "ramaekers",
+        "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+      },
+      {
+        "id": "s-heger",
+        "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+      },
+      {
+        "id": "karel-paes",
+        "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+      },
+      {
+        "id": "klarenbeek",
+        "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+      },
+      {
+        "id": "mansvelders",
+        "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+      },
+      {
+        "id": "delsing",
+        "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+      },
+      {
+        "id": "spreeuwenberg",
+        "bron": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+      }
+    ]
+  }
 }

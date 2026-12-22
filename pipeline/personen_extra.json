@@ -503,6 +503,25 @@
    ],
    "een_bron": true,
    "notitie": "Voorletter van de kampioensplaat 1922-23 (gedrukt 'B. Spreeuwenberg')."
+  },
+  "delsing": {
+   "naam": "M. Delsing",
+   "bronnen": [
+    {
+     "naam": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "De doelpuntenmaker Delsing (1922-1928) is M. Delsing (besluit Dave 22-12-2026, kampioensplaat 1922-23 met J. en M. Delsing); doelman J. Delsing heeft een eigen ID (j-delsing)."
+  },
+  "j-delsing": {
+   "bronnen": [
+    {
+     "naam": "Kampioensplaat Eerste elftal VVV 1922-'23 (privécollectie)"
+    }
+   ],
+   "een_bron": true,
+   "notitie": "Doelman van het kampioenselftal 1922-23 (besluit Dave 22-12-2026). Of hij de J. Delsing is die in april 1914 als doelman werd aangekondigd, is niet bekend."
   }
  }
 }
