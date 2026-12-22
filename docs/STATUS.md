@@ -674,6 +674,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- René Pijnenburg (22-12-2026, vraag Dave): staat in geen enkele opstelling van de Zilveren Bal 1954, de KNVB-competitie najaar 1954,
+  Sportclub Venlo of na de fusie (ook niet als Pynenburg). Nieuwe ID `rene-pijnenburg`; geboren 10-10-1935 (`personen_extra.json`, één bron:
+  Wikipedia "VVV-Venlo in het seizoen 1954/55", selectie, uit de VVV-jeugd, 0 duels); geen plaats, geen sterfdatum (leefde in 2024 nog).
+  Via `selectie_extra.json` in de selectie 1954-1955 (`zonder_duel`) met twee bronnen: de Wikipedia-selectie en L1 Nieuws (in 2023 met
+  Wiel Heger geëerd als lid van het Zilveren Bal-team 1954). 1954-55 is één seizoenslijst; de notitie zegt dat hij geen duel speelde.
 - Wiel Heger (`wiel-heger`, 22-12-2026, opgave Dave): overleden 14-09-2025, 90 jaar oud (`personen_extra.json`: `dd`, `ds` "Venlonaren,
   overlijdensbericht Wiel Heger (2025)"; tweede bron L1 Nieuws "Oud-VVV'er Wiel Heger overleden": "afgelopen weekend", 90 jaar, Zilveren Bal
   1954; de exacte dag staat alleen bij Venlonaren, daarom geen markering "één bron" meer). Het bericht noemt de Zilveren Bal 1954, dus Heger II van 1954, niet Willy Heger.
