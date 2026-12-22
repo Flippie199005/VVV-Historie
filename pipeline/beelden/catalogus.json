@@ -96457,8 +96457,8 @@
   },
   {
    "id": "b3310",
-   "bestand": "foto/gerrit-schencke.jpg",
-   "thumb": "foto/gerrit-schencke_t.jpg",
+   "bestand": "web/b3310.jpg",
+   "thumb": "thumb/b3310.jpg",
    "soort": "portret",
    "bijschrift": "Gerrit Schencke (Gerhard Schenke)",
    "bron": "SKV Regensburg, clubblad/PDF",
@@ -96471,7 +96471,15 @@
      "id": "gerrit-schencke",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3310.jpg",
+   "sha256": "db1be8b63e8610cacc6942d87a3de2fd541cb3e4aa3d2d163e2beb680e291a90",
+   "formaat": {
+    "breed": 352,
+    "hoog": 476
+   },
+   "aangeleverd_als": "foto/gerrit-schencke.jpg"
   }
  ]
 }
