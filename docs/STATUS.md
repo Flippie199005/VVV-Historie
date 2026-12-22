@@ -1883,6 +1883,15 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Twee foto's "geen VVV en geen Blauw Wit" afgewezen** (22-12-2026, melding Dave 21-12-2026): de Anefo-reeks "Blauw-Wit tegen VVV 4-2"
+  (23-8-1964, NA 916-7979 t/m 7986) via de Commons-kopieën vergeleken. De foto's van Dave zijn **b0492** (916-7984) en **b0496** (916-7982):
+  De Kuip, volle tribunes, een andere wedstrijd. Ze zijn nu `afgewezen` met `r2_verwijderen: true`, zonder koppelingen. Er zijn geen dubbele
+  kopieën van. De andere zes uit de reeks (916-7979/7980/7981/7983/7985/7986: b0498, b0499, b0497, b0494, b0493, b0495) tonen wel
+  Blauw-Wit (hoepels) tegen VVV (V-shirt) in het Olympisch Stadion en blijven staan. **Nog te doen (C/Dave):** de workflow *Beelden van
+  R2 verwijderen* op main met `b0492,b0496`, eerst droog. b0492 was het hoofdbeeld van 1964-08-23.
+- **Dubbele NA-foto's van 6-5-1962 afgewezen** (22-12-2026): b0924 = b0487 (913-8747), b0925 = b0489 (913-8748), b0926 = b0488 (913-8749),
+  b0927 = b0490 (913-8750), b0923 = b0491 (913-8806); `status: afgewezen` + `dubbel_van`, blijven op R2. Ook dubbel maar nog niet
+  afgewezen: b0929 = b0494, b0930 = b0493, b0931 = b0495, b0932 = b0498 (1964, kleinere kopie).
 - **Hulpmiddel: losse beelden van R2 verwijderen** (21-12-2026, nodig voor de foto's die geen VVV zijn): workflow
   `beelden-verwijderen.yml` + `pipeline/r2_verwijderen.py`. Expliciete lijst beeld-ID's, standaard droog, alleen voor records met
   `status: afgewezen` en `r2_verwijderen: true`, alleen de sleutels uit het record (geen prefix of wildcard). Werkwijze in
@@ -2155,13 +2164,6 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
-- **Dave – twee foto's "geen VVV" (21-12-2026), nog niet gevonden in de catalogus:** De Kuip in de zon, volle tribunes,
-  Feyenoord tegen een ploeg in wit met donkere band (borden "Algemeen Dagblad Sport", "Van Leeuwen Buizen Zwijndrecht",
-  "Paraat Brandblusapparaten", "König Autotransporten"). Via Wikimedia Commons vergeleken en het zijn **niet**: de reeks van
-  6-5-1962 (b0487–b0491, b0923–b0927; die is in Venlo), 10-12-1961 (b0478–b0486), 8-1-1961 (b0455) en 19-12-1976 (b0526–b0528,
-  b1032–b1034). Over: b0432 (Feyenoord – VVV 2-0, 20-4-1958, NA 909-4934) en b0437/b0438 (16-11-1958, NA 909-9772/9771): niet te
-  bekijken (beeld.goodoldvenlo.nl niet bereikbaar vanuit deze sessie, niet op Commons). Niets verwijderd. Bijvangst: b0924–b0927 zijn
-  dezelfde NA-foto's als b0487–b0490 (913-8747 t/m 8750) en b0923 dezelfde als b0491 (913-8806): dubbel, nog niet afgewezen.
 - **Dave – logo FC Wageningen (21-12-2026):** het logo zegt "WVV". Volgens nl.wikipedia is FC Wageningen pas in 1978 opgericht, toen de
   proftak van WVV Wageningen een aparte stichting werd; daarvoor speelde VVV dus tegen WVV. Gold dit WVV-logo ook voor FC Wageningen
   (1978-1992), of alleen tot 1977-78? Nu standaardlogo voor alle seizoenen (1966-67 t/m 1990-91). Heeft Dave ook een logo van FC Wageningen

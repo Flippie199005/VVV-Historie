@@ -11120,22 +11120,15 @@
    "na_id": "aa76462c-d0b4-102d-bcf8-003048976d84",
    "na_url": "http://hdl.handle.net/10648/aa76462c-d0b4-102d-bcf8-003048976d84",
    "toegevoegd": "2026-12-06",
-   "koppelingen": [
-    {
-     "type": "wedstrijd",
-     "id": "1964-08-23",
-     "hoofd": true
-    },
-    {
-     "type": "seizoen",
-     "id": "1964-1965"
-    }
-   ],
+   "koppelingen": [],
    "sha256": "ca098519c80358b70473babc9ea4d74cd6fcd6547906570427cb14346df0603a",
    "formaat": {
     "breed": 3648,
     "hoog": 2406
-   }
+   },
+   "status": "afgewezen",
+   "reden": "geen VVV en geen Blauw Wit: Nationaal Archief heeft dit beeld verkeerd beschreven (melding Dave 21-12-2026)",
+   "r2_verwijderen": true
   },
   {
    "id": "b0493",
@@ -11245,21 +11238,15 @@
    "na_id": "aa764460-d0b4-102d-bcf8-003048976d84",
    "na_url": "http://hdl.handle.net/10648/aa764460-d0b4-102d-bcf8-003048976d84",
    "toegevoegd": "2026-12-06",
-   "koppelingen": [
-    {
-     "type": "wedstrijd",
-     "id": "1964-08-23"
-    },
-    {
-     "type": "seizoen",
-     "id": "1964-1965"
-    }
-   ],
+   "koppelingen": [],
    "sha256": "6fd0f90199bd897e23779a7218a90e89d52755d3d1e3c6089b54f389e9948d75",
    "formaat": {
     "breed": 3648,
     "hoog": 2406
-   }
+   },
+   "status": "afgewezen",
+   "reden": "geen VVV en geen Blauw Wit: Nationaal Archief heeft dit beeld verkeerd beschreven (melding Dave 21-12-2026)",
+   "r2_verwijderen": true
   },
   {
    "id": "b0497",
@@ -23966,7 +23953,10 @@
    ],
    "datum": "1962-05-06",
    "bron": "Anefo / Nationaal Archief, 2.24.01.03, bestanddeel 913-8806-",
-   "bijschrift": "VVV – Feyenoord (1-0), 6 mei 1962."
+   "bijschrift": "VVV – Feyenoord (1-0), 6 mei 1962.",
+   "status": "afgewezen",
+   "dubbel_van": "b0491",
+   "reden": "dubbel: zelfde Nationaal Archief-foto als b0491 (andere download)"
   },
   {
    "id": "b0924",
@@ -23994,7 +23984,10 @@
    ],
    "datum": "1962-05-06",
    "bron": "Anefo / Nationaal Archief, 2.24.01.05, bestanddeel 913-8747-",
-   "bijschrift": "VVV – Feyenoord (1-0), 6 mei 1962."
+   "bijschrift": "VVV – Feyenoord (1-0), 6 mei 1962.",
+   "status": "afgewezen",
+   "dubbel_van": "b0487",
+   "reden": "dubbel: zelfde Nationaal Archief-foto als b0487 (andere download)"
   },
   {
    "id": "b0925",
@@ -24022,7 +24015,10 @@
    ],
    "datum": "1962-05-06",
    "bron": "Anefo / Nationaal Archief, 2.24.01.05, bestanddeel 913-8748-",
-   "bijschrift": "VVV – Feyenoord (1-0), 6 mei 1962."
+   "bijschrift": "VVV – Feyenoord (1-0), 6 mei 1962.",
+   "status": "afgewezen",
+   "dubbel_van": "b0489",
+   "reden": "dubbel: zelfde Nationaal Archief-foto als b0489 (andere download)"
   },
   {
    "id": "b0926",
@@ -24050,7 +24046,10 @@
    ],
    "datum": "1962-05-06",
    "bron": "Anefo / Nationaal Archief, 2.24.01.05, bestanddeel 913-8749-",
-   "bijschrift": "VVV – Feyenoord (1-0), 6 mei 1962."
+   "bijschrift": "VVV – Feyenoord (1-0), 6 mei 1962.",
+   "status": "afgewezen",
+   "dubbel_van": "b0488",
+   "reden": "dubbel: zelfde Nationaal Archief-foto als b0488 (andere download)"
   },
   {
    "id": "b0927",
@@ -24078,7 +24077,10 @@
    ],
    "datum": "1962-05-06",
    "bron": "Anefo / Nationaal Archief, 2.24.01.05, bestanddeel 913-8750-",
-   "bijschrift": "VVV – Feyenoord (1-0), 6 mei 1962."
+   "bijschrift": "VVV – Feyenoord (1-0), 6 mei 1962.",
+   "status": "afgewezen",
+   "dubbel_van": "b0490",
+   "reden": "dubbel: zelfde Nationaal Archief-foto als b0490 (andere download)"
   },
   {
    "id": "b0928",
