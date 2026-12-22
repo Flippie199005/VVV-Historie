@@ -8,6 +8,20 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Doelpuntminuten deel 5 (49 profduels 1964-1981, krantenonderzoek aangeleverd 22-12-2026):** brondata in `pipeline/kranten_minuten_deel5.json`,
+  verwerkt door `pipeline/kranten_minuten_invoer.py`. Dat script draait na `kranten_scoreverloop_invoer.py` en geeft bij opnieuw draaien
+  hetzelfde resultaat. Gevuld zijn 153 lege minuten: 104 met twee bronnen, 49 met één bron of met kranten die elkaar tegenspreken
+  (`een_bron_velden: ["doelpunten"]` bij 19 duels). De ruststand is gevuld bij 47 duels, waarvan 19 duels op één bron rusten; daar is
+  geen markering voor (`een_bron_velden` kent geen "ruststand").
+  Geen bestaande minuut overschreven, geen uitslag gewijzigd. Profduels met een lege doelpuntminuut: 253 → 211 (lege minuten 916 → 763);
+  zonder ruststand 244 → 197. Makers aangepast (meerderheid van de kranten):
+  - DHC 19-4-1964: 0-1 door Verhagen.
+  - Alkmaar '54 18-10-1964: 1-0 door Paul Amara.
+  - Den Bosch 17-9-1967: volgorde 0-1 Tinus (53), 0-2 Hoefs (78).
+  - AZ 3-6-1968: 0-1 door Dekker.
+  - RCH 12-4-1971: 2-0 door Verbong in plaats van een eigen doelpunt (lu: Verbong 1); de 4-2 was geen strafschop.
+  DFC 1972, Den Bosch 1974, Vlaardingen 1979 en Excelsior 1981 bleven ongewijzigd; de afwijkende krant staat in de notitie. NEC 16-1-1977:
+  notitie aangepast (de minuut van het eigen doelpunt is nu bekend).
 - **Gerrit Schencke, volledige naam en positie (besluit Dave 22-12-2026):** `fn` "Gerhard Schenke" en de SKV Regensburg-PDF als tweede
   bronregel in `personen_extra.json`. Het blijft `een_bron`, want Wikipedia noemt die PDF zelf als bron. `pos` A ("Halbstürmer") via `pos_fix.txt`;
   er stond geen positie, en Wikipedia zegt middenvelder. De PDF is vanaf hier niet bereikbaar en heb ik niet gelezen.
@@ -470,6 +484,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
+  - **Wacht op Dave: betwiste makers uit het minutenonderzoek deel 5 (22-12-2026); niets aangepast.**
+    - Volendam – VVV 26-9-1965, 2-1: Derix (De Nieuwe Limburger, Limburgsch Dagblad, Algemeen Handelsblad, Het Parool) of Orval (Nieuwe
+      Haarlemsche Courant, De Tijd, Het Vrije Volk; database); AD noemt Schenkel.
+    - VVV – Zwolsche Boys 23-4-1967, 1-0: Nijholt (De Nieuwe Limburger, De Waarheid) of Verbong (De Volkskrant, AD, Het Parool; database).
+      2-1: Henstra (De Nieuwe Limburger, De Waarheid) of Ras (De Volkskrant, AD, Het Parool; database).
+    - ZFC – VVV 1-12-1968, 1-1: Burhenne (De Nieuwe Limburger, De Volkskrant, Het Vrije Volk; database) of Wijnands (Limburgsch Dagblad, AD,
+      Trouw).
+    - VVV – Heerenveen 16-3-1975, 1-1: Visser (De Telegraaf, Trouw, Het Vrije Volk, Tubantia; database) of Zmiric (Leeuwarder Courant,
+      Nieuwsblad van het Noorden).
   - **Wacht op Dave: periodetitel 1982-83.** Het nummer (3e periode) en de datum (5-3-1983) rusten alleen op de Leeuwarder
     Courant van 7-3-1983; Wikipedia bevestigt alleen het periodekampioenschap. Een tweede krant zoeken in Delpher (was in de
     sessie van 19-12-2026 niet bereikbaar), of is dit genoeg?

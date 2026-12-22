@@ -1,0 +1,4371 @@
+{
+ "_uitleg": "Doelpuntminuten van 49 profduels (1964-02-02 t/m 1981-08-15), deel 5 van het krantenonderzoek via Delpher; aangeleverd door de beheerder op 22-12-2026. Per duel: datum, duel, uitslag, ruststand (thuis-uit), doelpunten [{stand (thuis-uit), stand_nu (schrijfwijze van de opdracht, VVV voorop), speler (naam zoals in de database), ploeg (bij een eigen doelpunt de ploeg die het punt kreeg), minuut (doorgeteld na rust; null = niet gevonden), soort, tekst, een_bron, minuten_per_bron, maker_volgens_bronnen?}], bronnen [{krant, datum, pagina, link}], een_bron, status, opmerking. Twee onafhankelijke kranten met dezelfde minuut (hoogstens 1 minuut verschil) = bevestigd; tegenspraak telt als één bron; Het Parool/Het Rotterdamsch Parool en persbureau-uitslagenlijsten tellen samen als één bron. Verwerkt door kranten_minuten_invoer.py in match_fix.json en wedstrijd_bronnen.json.",
+ "wedstrijden": [
+  {
+   "datum": "1964-02-02",
+   "duel": "VVV-Venlo – Holland Sport",
+   "uitslag": "0-1",
+   "ruststand": "0-0",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "0-1",
+     "speler": "Leen de Visser",
+     "ploeg": "Holland Sport",
+     "minuut": 85,
+     "soort": "gewoon",
+     "tekst": "vijf minuten voor het einde (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 85,
+      "Algemeen Handelsblad": 85,
+      "Limburgsch Dagblad": 84
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-02-03",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048096028:mpeg21:a00063"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1964-02-03",
+     "pagina": 5,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010525977:mpeg21:a0117"
+    },
+    {
+     "krant": "Algemeen Handelsblad",
+     "datum": "1964-02-03",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBNRC01:000033555:mpeg21:a0147"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "Holland Sport heet in de kranten SHS."
+  },
+  {
+   "datum": "1964-03-01",
+   "duel": "VVV-Venlo – FC Den Bosch",
+   "uitslag": "3-0",
+   "ruststand": "1-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Frans de Bruin",
+     "ploeg": "VVV",
+     "minuut": 44,
+     "soort": "gewoon",
+     "tekst": "in de 44e minuut (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 44,
+      "Algemeen Dagblad": 43
+     }
+    },
+    {
+     "stand": "2-0",
+     "stand_nu": "2-0",
+     "speler": "Arie de Oude",
+     "ploeg": "VVV",
+     "minuut": 53,
+     "soort": "gewoon",
+     "tekst": "in de achtste minuut na rust (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 52,
+      "Algemeen Dagblad": 53
+     }
+    },
+    {
+     "stand": "3-0",
+     "stand_nu": "3-0",
+     "speler": "Frans Derix",
+     "ploeg": "VVV",
+     "minuut": 60,
+     "soort": "gewoon",
+     "tekst": "in de vijftiende minuut na rust (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 60,
+      "Algemeen Dagblad": 60
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1964-03-02",
+     "pagina": 5,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526001:mpeg21:a0126"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1964-03-02",
+     "pagina": 13,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002822001:mpeg21:a00160"
+    },
+    {
+     "krant": "De Volkskrant",
+     "datum": "1964-03-02",
+     "pagina": 8,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010877479:mpeg21:a0171"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "FC Den Bosch heet hier nog BVV. LD laat in de tekst open wie de 3-0 maakte; AD, De Volkskrant en andere noemen Derix."
+  },
+  {
+   "datum": "1964-03-15",
+   "duel": "Excelsior – VVV-Venlo",
+   "uitslag": "0-2",
+   "ruststand": "0-1",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "1-0",
+     "speler": "Arie de Oude",
+     "ploeg": "VVV",
+     "minuut": 44,
+     "soort": "gewoon",
+     "tekst": "in de 44e en 89e minuut gescoord (Rotterdamsch Parool)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Het Rotterdamsch Parool": 44,
+      "Het Vrije Volk": 44,
+      "Limburgsch Dagblad": 45
+     }
+    },
+    {
+     "stand": "0-2",
+     "stand_nu": "2-0",
+     "speler": "Arie de Oude",
+     "ploeg": "VVV",
+     "minuut": 89,
+     "soort": "gewoon",
+     "tekst": "in de 44e en 89e minuut gescoord (Rotterdamsch Parool)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Het Rotterdamsch Parool": 89,
+      "Algemeen Dagblad": 88,
+      "Limburgsch Dagblad": 90
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Het Rotterdamsch Parool",
+     "datum": "1964-03-16",
+     "pagina": 7,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMSARO03:259029013:mpeg21:a00117"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1964-03-16",
+     "pagina": 7,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526013:mpeg21:a0146"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1964-03-16",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002822013:mpeg21:a00129"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1964-03-16",
+     "pagina": 14,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010954399:mpeg21:a0241"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": ""
+  },
+  {
+   "datum": "1964-03-30",
+   "duel": "VVV-Venlo – FC Vlaardingen",
+   "uitslag": "1-0",
+   "ruststand": "0-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Dick Schenkel",
+     "ploeg": "VVV",
+     "minuut": 55,
+     "soort": "gewoon",
+     "tekst": "tien minuten na de hervatting (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 55,
+      "De Tijd": 55,
+      "Algemeen Dagblad": 55,
+      "Het Vrije Volk": 55,
+      "Nieuwe Vlaardingsche Courant": 57
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1964-03-31",
+     "pagina": 5,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526025:mpeg21:a0132"
+    },
+    {
+     "krant": "De Tijd",
+     "datum": "1964-03-31",
+     "pagina": 8,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011233402:mpeg21:a0202"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1964-03-31",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002822026:mpeg21:a00149"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1964-03-31",
+     "pagina": 13,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010954412:mpeg21:a0256"
+    },
+    {
+     "krant": "Nieuwe Vlaardingsche Courant",
+     "datum": "1964-04-01",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMSAVL03:279820038:mpeg21:a00098"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "De tegenstander heet in de kranten Fortuna Vlaardingen."
+  },
+  {
+   "datum": "1964-04-05",
+   "duel": "De Volewijckers – VVV-Venlo",
+   "uitslag": "2-1",
+   "ruststand": "1-1",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "1-0",
+     "speler": "Dick Schenkel",
+     "ploeg": "VVV",
+     "minuut": 30,
+     "soort": "gewoon",
+     "tekst": "in de dertigste minuut (De Telegraaf)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Telegraaf": 30,
+      "De Tijd": 30
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Frits Kick",
+     "ploeg": "De Volewijckers",
+     "minuut": 35,
+     "soort": "gewoon",
+     "tekst": "vijf minuten later (De Telegraaf)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Telegraaf": 35
+     }
+    },
+    {
+     "stand": "2-1",
+     "stand_nu": "1-2",
+     "speler": "Wout Schaft",
+     "ploeg": "De Volewijckers",
+     "minuut": 51,
+     "soort": "gewoon",
+     "tekst": "in de zesde minuut na rust (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 51,
+      "De Nieuwe Limburger": 51,
+      "De Tijd": 50
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Telegraaf",
+     "datum": "1964-04-06",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110589839:mpeg21:a0221"
+    },
+    {
+     "krant": "De Tijd",
+     "datum": "1964-04-06",
+     "pagina": 8,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011233563:mpeg21:a0137"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1964-04-06",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002822031:mpeg21:a00130"
+    },
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-04-06",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048099001:mpeg21:a00060"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": "De Tijd zet de 1-1 \"enige minuten\" na de 0-1, wat past bij minuut 35 maar geen eigen minuut geeft."
+  },
+  {
+   "datum": "1964-04-19",
+   "duel": "VVV-Venlo – DHC",
+   "uitslag": "0-1",
+   "ruststand": "0-1",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "0-1",
+     "speler": "Carol Schuurman",
+     "ploeg": "DHC",
+     "minuut": 31,
+     "soort": "gewoon",
+     "tekst": "in de 31e minuut (DNL en AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 31,
+      "Algemeen Dagblad": 31
+     },
+     "maker_volgens_bronnen": "Verhagen (DNL, AD, De Waarheid, De Tijd); Schuurman alleen in De Telegraaf"
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-04-20",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048099013:mpeg21:a00068"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1964-04-20",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002822043:mpeg21:a00120"
+    },
+    {
+     "krant": "De Waarheid",
+     "datum": "1964-04-20",
+     "pagina": 5,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010372133:mpeg21:a0094"
+    },
+    {
+     "krant": "De Telegraaf",
+     "datum": "1964-04-20",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110589851:mpeg21:a0217"
+    },
+    {
+     "krant": "De Tijd",
+     "datum": "1964-04-20",
+     "pagina": 8,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011233575:mpeg21:a0171"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "MAKER WIJKT AF: vier kranten noemen invaller Verhagen. DNL: \"uit een dieptepass van Schuurman scoorde Verhagen\". Schuurman gaf dus de pass."
+  },
+  {
+   "datum": "1964-04-26",
+   "duel": "FC Eindhoven – VVV-Venlo",
+   "uitslag": "10-1",
+   "ruststand": "3-1",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "0-1",
+     "speler": "Toon Verhoeven",
+     "ploeg": "FC Eindhoven",
+     "minuut": 3,
+     "soort": "gewoon",
+     "tekst": "in de 3e en 8e minuut (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 3,
+      "Limburgsch Dagblad": 5
+     }
+    },
+    {
+     "stand": "2-0",
+     "stand_nu": "0-2",
+     "speler": "Toon Verhoeven",
+     "ploeg": "FC Eindhoven",
+     "minuut": 8,
+     "soort": "gewoon",
+     "tekst": "in de 3e en 8e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 8,
+      "Limburgsch Dagblad": 8,
+      "Algemeen Handelsblad": 8
+     }
+    },
+    {
+     "stand": "3-0",
+     "stand_nu": "0-3",
+     "speler": "Ad Vermeer",
+     "ploeg": "FC Eindhoven",
+     "minuut": 30,
+     "soort": "gewoon",
+     "tekst": "na een half uur (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 30,
+      "Limburgsch Dagblad": 30
+     }
+    },
+    {
+     "stand": "3-1",
+     "stand_nu": "1-3",
+     "speler": "Harrie Steegh",
+     "ploeg": "VVV",
+     "minuut": 43,
+     "soort": "gewoon",
+     "tekst": "twee minuten voor rust (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 43,
+      "Limburgsch Dagblad": 43
+     }
+    },
+    {
+     "stand": "4-1",
+     "stand_nu": "1-4",
+     "speler": "Thieu Soers",
+     "ploeg": "FC Eindhoven",
+     "minuut": null,
+     "soort": "gewoon",
+     "tekst": "DNL drukt \"in de 14e minuut\"; LD: 5-1 viel \"nauwelijks 3 minuten later\""
+    },
+    {
+     "stand": "5-1",
+     "stand_nu": "1-5",
+     "speler": "Toon Verhoeven",
+     "ploeg": "FC Eindhoven",
+     "minuut": 51,
+     "soort": "gewoon",
+     "tekst": "in de 6e minuut na rust (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 51
+     }
+    },
+    {
+     "stand": "6-1",
+     "stand_nu": "1-6",
+     "speler": "Ad Vermeer",
+     "ploeg": "FC Eindhoven",
+     "minuut": 53,
+     "soort": "gewoon",
+     "tekst": "in de 8e minuut na rust (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 53
+     }
+    },
+    {
+     "stand": "7-1",
+     "stand_nu": "1-7",
+     "speler": "Cor Bex",
+     "ploeg": "FC Eindhoven",
+     "minuut": 62,
+     "soort": "gewoon",
+     "tekst": "in de 17e minuut na rust (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 62
+     }
+    },
+    {
+     "stand": "8-1",
+     "stand_nu": "1-8",
+     "speler": "Toon Verhoeven",
+     "ploeg": "FC Eindhoven",
+     "minuut": 67,
+     "soort": "gewoon",
+     "tekst": "na 22 minuten in de tweede helft (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 67
+     }
+    },
+    {
+     "stand": "9-1",
+     "stand_nu": "1-9",
+     "speler": "Hendrik Schalks",
+     "ploeg": "FC Eindhoven",
+     "minuut": 86,
+     "soort": "gewoon",
+     "tekst": "in de 41ste minuut van de tweede helft (LD)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 86,
+      "De Nieuwe Limburger": 90
+     }
+    },
+    {
+     "stand": "10-1",
+     "stand_nu": "1-10",
+     "speler": "Nico van Diessen",
+     "ploeg": "FC Eindhoven",
+     "minuut": 88,
+     "soort": "gewoon",
+     "tekst": "twee minuten voor het eindsignaal (LD)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 88,
+      "De Nieuwe Limburger": 90
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-04-27",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048099019:mpeg21:a00062"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1964-04-27",
+     "pagina": 5,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526048:mpeg21:a0115"
+    },
+    {
+     "krant": "Algemeen Handelsblad",
+     "datum": "1964-04-27",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBNRC01:000033815:mpeg21:a0121"
+    }
+   ],
+   "een_bron": true,
+   "status": "deels",
+   "opmerking": "De 14e minuut voor de 4-1 kan niet kloppen, want DNL zet de 5-1 in de 6e minuut na rust. Vermoedelijk een drukfout voor de 4e (minuut 49); met LD erbij kom je op circa 48. Daarom leeg gelaten. DNL zet de 9-1 en 10-1 allebei \"in de laatste minuut\". LD nagelezen op de paginascan."
+  },
+  {
+   "datum": "1964-05-07",
+   "duel": "VVV-Venlo – Elinkwijk",
+   "uitslag": "6-2",
+   "ruststand": "2-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Bennie Slaats",
+     "ploeg": "VVV",
+     "minuut": 12,
+     "soort": "gewoon",
+     "tekst": "in de twaalfde minuut (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 12,
+      "Algemeen Dagblad": 12
+     }
+    },
+    {
+     "stand": "2-0",
+     "stand_nu": "2-0",
+     "speler": "Arie de Oude",
+     "ploeg": "VVV",
+     "minuut": 32,
+     "soort": "gewoon",
+     "tekst": "in de 32e minuut (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 32,
+      "Algemeen Dagblad": 24
+     }
+    },
+    {
+     "stand": "2-1",
+     "stand_nu": "2-1",
+     "speler": "Tonnie Nieuwenhuys",
+     "ploeg": "Elinkwijk",
+     "minuut": null,
+     "soort": "gewoon",
+     "tekst": "direct na rust (DNL)"
+    },
+    {
+     "stand": "3-1",
+     "stand_nu": "3-1",
+     "speler": "Frans Derix",
+     "ploeg": "VVV",
+     "minuut": 64,
+     "soort": "gewoon",
+     "tekst": "in de 19de minuut na rust (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 64,
+      "De Nieuwe Limburger": 65
+     }
+    },
+    {
+     "stand": "4-1",
+     "stand_nu": "4-1",
+     "speler": "Bennie Slaats",
+     "ploeg": "VVV",
+     "minuut": 72,
+     "soort": "gewoon",
+     "tekst": "in de 27ste minuut na rust (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 72,
+      "De Nieuwe Limburger": 72
+     }
+    },
+    {
+     "stand": "4-2",
+     "stand_nu": "4-2",
+     "speler": "Tonnie Nieuwenhuys",
+     "ploeg": "Elinkwijk",
+     "minuut": 76,
+     "soort": "gewoon",
+     "tekst": "in de 31e minuut na rust (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 76,
+      "Algemeen Dagblad": 75
+     }
+    },
+    {
+     "stand": "5-2",
+     "stand_nu": "5-2",
+     "speler": "Bennie Slaats",
+     "ploeg": "VVV",
+     "minuut": 77,
+     "soort": "gewoon",
+     "tekst": "in de volgende minuut (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 77
+     }
+    },
+    {
+     "stand": "6-2",
+     "stand_nu": "6-2",
+     "speler": "Frans de Bruin",
+     "ploeg": "VVV",
+     "minuut": 79,
+     "soort": "gewoon",
+     "tekst": "twee minuten later (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 79,
+      "Algemeen Dagblad": 81
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-05-08",
+     "pagina": 29,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048100006:mpeg21:a00271"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1964-05-08",
+     "pagina": 21,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002821005:mpeg21:a00269"
+    },
+    {
+     "krant": "De Telegraaf",
+     "datum": "1964-05-08",
+     "pagina": 21,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110588603:mpeg21:a0401"
+    }
+   ],
+   "een_bron": true,
+   "status": "deels",
+   "opmerking": "De 2-0 loopt uiteen: DNL 32, AD 24. De 6-2: DNL 79, AD 81."
+  },
+  {
+   "datum": "1964-05-10",
+   "duel": "Velox – VVV-Venlo",
+   "uitslag": "3-0",
+   "ruststand": "1-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "0-1",
+     "speler": "Freddy de Klein",
+     "ploeg": "Velox",
+     "minuut": 3,
+     "soort": "gewoon",
+     "tekst": "nog maar drie minuten oud (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 3,
+      "De Volkskrant": 1
+     }
+    },
+    {
+     "stand": "2-0",
+     "stand_nu": "0-2",
+     "speler": "Willem van Hanegem",
+     "ploeg": "Velox",
+     "minuut": 68,
+     "soort": "gewoon",
+     "tekst": "in de 23ste minuut van de tweede helft (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 68
+     }
+    },
+    {
+     "stand": "3-0",
+     "stand_nu": "0-3",
+     "speler": "Louis Lit",
+     "ploeg": "Velox",
+     "minuut": 87,
+     "soort": "gewoon",
+     "tekst": "drie minuten voor tijd (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 87
+     },
+     "maker_volgens_bronnen": "Lit (DNL, AD, De Volkskrant, De Telegraaf, De Waarheid); Het Parool noemt Morelissen"
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-05-11",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048100008:mpeg21:a00054"
+    },
+    {
+     "krant": "De Volkskrant",
+     "datum": "1964-05-11",
+     "pagina": 7,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010877206:mpeg21:a0138"
+    },
+    {
+     "krant": "Het Parool",
+     "datum": "1964-05-11",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010836559:mpeg21:a0222"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1964-05-11",
+     "pagina": 13,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002821007:mpeg21:a00162"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": "De Volkskrant zet de 1-0 na één minuut. DNL: Morelissen gaf de voorzet bij de 3-0."
+  },
+  {
+   "datum": "1964-05-18",
+   "duel": "VVV-Venlo – Willem II",
+   "uitslag": "3-6",
+   "ruststand": "2-1",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Jan van den Heuvel",
+     "ploeg": "VVV",
+     "minuut": 16,
+     "soort": "strafschop",
+     "tekst": "in de 16e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 16,
+      "Algemeen Dagblad": 16,
+      "Het Vrije Volk": 15
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Frits Louer",
+     "ploeg": "Willem II",
+     "minuut": 38,
+     "soort": "gewoon",
+     "tekst": "in de 38ste minuut (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 38,
+      "Algemeen Dagblad": 38,
+      "Het Vrije Volk": 40,
+      "Limburgsch Dagblad": 40
+     }
+    },
+    {
+     "stand": "2-1",
+     "stand_nu": "2-1",
+     "speler": "Arie de Oude",
+     "ploeg": "VVV",
+     "minuut": 43,
+     "soort": "gewoon",
+     "tekst": "twee minuten voor halftime (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 43,
+      "Het Vrije Volk": 43
+     }
+    },
+    {
+     "stand": "2-2",
+     "stand_nu": "2-2",
+     "speler": "Wim van Esch",
+     "ploeg": "Willem II",
+     "minuut": 75,
+     "soort": "gewoon",
+     "tekst": "in de 75e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 75,
+      "Het Vrije Volk": 75,
+      "Limburgsch Dagblad": 75
+     }
+    },
+    {
+     "stand": "2-3",
+     "stand_nu": "2-3",
+     "speler": "Willy Senders",
+     "ploeg": "Willem II",
+     "minuut": 76,
+     "soort": "gewoon",
+     "tekst": "een minuut later (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 76,
+      "Het Vrije Volk": 76
+     }
+    },
+    {
+     "stand": "2-4",
+     "stand_nu": "2-4",
+     "speler": "Willy Senders",
+     "ploeg": "Willem II",
+     "minuut": 81,
+     "soort": "gewoon",
+     "tekst": "in de 36ste minuut na rust (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 81,
+      "Algemeen Dagblad": 81,
+      "Het Vrije Volk": 80
+     }
+    },
+    {
+     "stand": "2-5",
+     "stand_nu": "2-5",
+     "speler": "Frie Nouwens",
+     "ploeg": "Willem II",
+     "minuut": 82,
+     "soort": "gewoon",
+     "tekst": "in de 82e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 82,
+      "Het Vrije Volk": 82,
+      "Limburgsch Dagblad": 82,
+      "Algemeen Dagblad": 82
+     }
+    },
+    {
+     "stand": "3-5",
+     "stand_nu": "3-5",
+     "speler": "Bennie Slaats",
+     "ploeg": "VVV",
+     "minuut": 85,
+     "soort": "gewoon",
+     "tekst": "na 40 minuten in de tweede helft (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 85,
+      "Het Vrije Volk": 85,
+      "Algemeen Dagblad": 86
+     }
+    },
+    {
+     "stand": "3-6",
+     "stand_nu": "3-6",
+     "speler": "Frie Nouwens",
+     "ploeg": "Willem II",
+     "minuut": 87,
+     "soort": "gewoon",
+     "tekst": "87ste minuut (Het Vrije Volk)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Het Vrije Volk": 87,
+      "De Nieuwe Limburger": 90
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-05-19",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048100014:mpeg21:a00066"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1964-05-19",
+     "pagina": 15,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002821013:mpeg21:a00236"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1964-05-19",
+     "pagina": 14,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010955150:mpeg21:a0293"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1964-05-19",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010525710:mpeg21:a0201"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": "De 1-1 verdeelt de bronnen: DNL en AD 38, HVV en LD 40. De 3-6: HVV 87, LD \"een paar minuten\" na de 85e, DNL \"in de laatste minuut\". LD zet beide goals van Senders binnen twee minuten na de 2-2. LD nagelezen op de paginascan."
+  },
+  {
+   "datum": "1964-09-20",
+   "duel": "RBC Roosendaal – VVV-Venlo",
+   "uitslag": "1-1",
+   "ruststand": "0-1",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "1-0",
+     "speler": "Bennie Slaats",
+     "ploeg": "VVV",
+     "minuut": 33,
+     "soort": "gewoon",
+     "tekst": "in de 33ste minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 33,
+      "Limburgsch Dagblad": 32
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Piet Bruijninckx",
+     "ploeg": "RBC Roosendaal",
+     "minuut": 65,
+     "soort": "gewoon",
+     "tekst": "in de 20ste minuut na rust (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 65,
+      "Limburgsch Dagblad": 65
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-09-21",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048104018:mpeg21:a00043"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1964-09-21",
+     "pagina": 7,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526121:mpeg21:a0146"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "LD schrijft bij de 1-1 \"ruim 20 minuten\" na rust."
+  },
+  {
+   "datum": "1964-09-27",
+   "duel": "VVV-Venlo – Willem II",
+   "uitslag": "0-2",
+   "ruststand": "0-0",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "0-1",
+     "speler": "Willy Senders",
+     "ploeg": "Willem II",
+     "minuut": 57,
+     "soort": "gewoon",
+     "tekst": "in de 57e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 57,
+      "Limburgsch Dagblad": 57
+     }
+    },
+    {
+     "stand": "0-2",
+     "stand_nu": "0-2",
+     "speler": "Frie Nouwens",
+     "ploeg": "Willem II",
+     "minuut": 89,
+     "soort": "gewoon",
+     "tekst": "een minuut voor het einde (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 89,
+      "Limburgsch Dagblad": 89
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-09-28",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048104024:mpeg21:a00041"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1964-09-28",
+     "pagina": 7,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526127:mpeg21:a0182"
+    },
+    {
+     "krant": "De Tijd",
+     "datum": "1964-09-28",
+     "pagina": 8,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011233684:mpeg21:a0130"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": ""
+  },
+  {
+   "datum": "1964-10-04",
+   "duel": "Zwolsche Boys – VVV-Venlo",
+   "uitslag": "0-2",
+   "ruststand": "0-2",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "1-0",
+     "speler": "Frans Derix",
+     "ploeg": "VVV",
+     "minuut": 15,
+     "soort": "gewoon",
+     "tekst": "na een kwartier (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 15,
+      "De Nieuwe Limburger": 15
+     }
+    },
+    {
+     "stand": "0-2",
+     "stand_nu": "2-0",
+     "speler": "Frans de Bruin",
+     "ploeg": "VVV",
+     "minuut": 42,
+     "soort": "gewoon",
+     "tekst": "drie minuten voor rust (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 42,
+      "Limburgsch Dagblad": 30
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1964-10-05",
+     "pagina": 7,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526133:mpeg21:a0145"
+    },
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-10-05",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048105004:mpeg21:a00053"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1964-10-05",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002824030:mpeg21:a00123"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": "De 0-2 loopt ver uiteen: DNL (speciale verslaggever) 42, LD \"na een half uur\"."
+  },
+  {
+   "datum": "1964-10-18",
+   "duel": "Alkmaar '54 – VVV-Venlo",
+   "uitslag": "4-0",
+   "ruststand": "3-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "0-1",
+     "speler": null,
+     "ploeg": "Alkmaar '54",
+     "minuut": 20,
+     "soort": "gewoon",
+     "tekst": "na twintig minuten (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 20,
+      "Het Rotterdamsch Parool": 20
+     },
+     "maker_volgens_bronnen": "Paul Amara (alle geraadpleegde kranten)"
+    },
+    {
+     "stand": "2-0",
+     "stand_nu": "0-2",
+     "speler": "Paul Amara",
+     "ploeg": "Alkmaar '54",
+     "minuut": 28,
+     "soort": "gewoon",
+     "tekst": "acht minuten later (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 28,
+      "De Telegraaf": 30
+     }
+    },
+    {
+     "stand": "3-0",
+     "stand_nu": "0-3",
+     "speler": "Paul Amara",
+     "ploeg": "Alkmaar '54",
+     "minuut": null,
+     "soort": "gewoon",
+     "tekst": "kort voor rust (De Telegraaf); hattrick binnen 35 minuten (Het Vrije Volk)"
+    },
+    {
+     "stand": "4-0",
+     "stand_nu": "0-4",
+     "speler": "Piet Buis",
+     "ploeg": "Alkmaar '54",
+     "minuut": 60,
+     "soort": "gewoon",
+     "tekst": "in de 15e minuut na rust (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 60,
+      "De Waarheid": 62
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-10-19",
+     "pagina": 7,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048105016:mpeg21:a00086"
+    },
+    {
+     "krant": "Het Rotterdamsch Parool",
+     "datum": "1964-10-19",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMSARO03:259032042:mpeg21:a00188"
+    },
+    {
+     "krant": "De Telegraaf",
+     "datum": "1964-10-19",
+     "pagina": 13,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110588689:mpeg21:a0296"
+    },
+    {
+     "krant": "De Waarheid",
+     "datum": "1964-10-19",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010372286:mpeg21:a0055"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1964-10-19",
+     "pagina": 17,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010955280:mpeg21:a0236"
+    }
+   ],
+   "een_bron": true,
+   "status": "deels",
+   "opmerking": "ONTBREKENDE MAKER: de 1-0 is van Paul Amara, die voor rust een hattrick maakte. De Telegraaf zet de 2-0 tien minuten na de 1-0 (=30). De Waarheid zet de 4-0 in de 62e minuut. Rotterdamsch Parool bij de 1-0: VVV hield \"20 minuten stand\". DNL nagelezen op de paginascan."
+  },
+  {
+   "datum": "1964-11-01",
+   "duel": "VVV-Venlo – De Volewijckers",
+   "uitslag": "0-2",
+   "ruststand": "0-1",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "0-1",
+     "speler": "Piet Boogaard",
+     "ploeg": "De Volewijckers",
+     "minuut": 43,
+     "soort": "gewoon",
+     "tekst": "in de 43e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 43,
+      "Nieuwe Haarlemsche Courant": 43,
+      "Algemeen Dagblad": 43,
+      "Het Vrije Volk": 40,
+      "Limburgsch Dagblad": 32
+     }
+    },
+    {
+     "stand": "0-2",
+     "stand_nu": "0-2",
+     "speler": "Piet Boogaard",
+     "ploeg": "De Volewijckers",
+     "minuut": 74,
+     "soort": "gewoon",
+     "tekst": "in de 29ste minuut van de tweede helft (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 73,
+      "Nieuwe Haarlemsche Courant": 73,
+      "Limburgsch Dagblad": 74,
+      "Algemeen Dagblad": 75,
+      "Het Vrije Volk": 75
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-11-02",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048106001:mpeg21:a00041"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1964-11-02",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002829001:mpeg21:a00126"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1964-11-02",
+     "pagina": 14,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010955292:mpeg21:a0226"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1964-11-02",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526258:mpeg21:a0187"
+    },
+    {
+     "krant": "Nieuwe Haarlemsche Courant",
+     "datum": "1964-11-02",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMNHA03:197612028:mpeg21:a00126"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "De Nieuwe Haarlemsche Courant drukt hetzelfde verslag af als DNL en telt dus niet als aparte bron. Voor de 0-1 heeft LD minuut 32, HVV 40."
+  },
+  {
+   "datum": "1964-11-08",
+   "duel": "SC Veendam – VVV-Venlo",
+   "uitslag": "5-2",
+   "ruststand": "3-1",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "0-1",
+     "speler": "Uittenbosch",
+     "ploeg": "SC Veendam",
+     "minuut": 8,
+     "soort": "gewoon",
+     "tekst": "na 8 minuten (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 8
+     }
+    },
+    {
+     "stand": "2-0",
+     "stand_nu": "0-2",
+     "speler": "Beuvink",
+     "ploeg": "SC Veendam",
+     "minuut": 13,
+     "soort": "gewoon",
+     "tekst": "vijf minuten later (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 13
+     }
+    },
+    {
+     "stand": "3-0",
+     "stand_nu": "0-3",
+     "speler": "Nienhuis",
+     "ploeg": "SC Veendam",
+     "minuut": 30,
+     "soort": "gewoon",
+     "tekst": "na een half uur (De Tijd)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Tijd": 30,
+      "De Nieuwe Limburger": 30
+     }
+    },
+    {
+     "stand": "3-1",
+     "stand_nu": "1-3",
+     "speler": "Dick Schenkel",
+     "ploeg": "VVV",
+     "minuut": 36,
+     "soort": "gewoon",
+     "tekst": "in de 36ste minuut (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 36
+     }
+    },
+    {
+     "stand": "4-1",
+     "stand_nu": "1-4",
+     "speler": "Nienhuis",
+     "ploeg": "SC Veendam",
+     "minuut": null,
+     "soort": "gewoon",
+     "tekst": "binnen tien minuten na rust (DNL)"
+    },
+    {
+     "stand": "5-1",
+     "stand_nu": "1-5",
+     "speler": "Bé Kuiper",
+     "ploeg": "SC Veendam",
+     "minuut": 85,
+     "soort": "gewoon",
+     "tekst": "na 40 minuten in de tweede helft (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 85
+     }
+    },
+    {
+     "stand": "5-2",
+     "stand_nu": "2-5",
+     "speler": "Dick Schenkel",
+     "ploeg": "VVV",
+     "minuut": 86,
+     "soort": "strafschop",
+     "tekst": "een minuut later (De Tijd)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Tijd": 86
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-11-09",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048106007:mpeg21:a00049"
+    },
+    {
+     "krant": "De Tijd",
+     "datum": "1964-11-09",
+     "pagina": 6,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011233720:mpeg21:a0128"
+    },
+    {
+     "krant": "Leeuwarder Courant",
+     "datum": "1964-11-09",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010616997:mpeg21:a0192"
+    },
+    {
+     "krant": "De Waarheid",
+     "datum": "1964-11-09",
+     "pagina": 5,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010372304:mpeg21:a0100"
+    }
+   ],
+   "een_bron": true,
+   "status": "deels",
+   "opmerking": "Bij de 4-1 staat geen precieze minuut: het moet tussen 46 en 55 zijn. DNL noemt de strafschop \"enkele minuten voor het einde\"; minuut 86 volgt uit De Tijd (een minuut na de 5-1). DNL zet de 3-0 \"voor er een half uur was gespeeld\"."
+  },
+  {
+   "datum": "1964-11-15",
+   "duel": "VVV-Venlo – Excelsior",
+   "uitslag": "2-1",
+   "ruststand": "1-1",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Jan Klaassens",
+     "ploeg": "VVV",
+     "minuut": 29,
+     "soort": "gewoon",
+     "tekst": "in de 29ste minuut (Het Vrije Volk)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Het Vrije Volk": 29,
+      "Het Rotterdamsch Parool": 29,
+      "De Nieuwe Limburger": 29
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Piet Slui",
+     "ploeg": "Excelsior",
+     "minuut": 35,
+     "soort": "gewoon",
+     "tekst": "in de 35e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 35,
+      "Het Rotterdamsch Parool": 34
+     }
+    },
+    {
+     "stand": "2-1",
+     "stand_nu": "2-1",
+     "speler": "Cor de Meulemeester",
+     "ploeg": "VVV",
+     "minuut": 85,
+     "soort": "gewoon",
+     "tekst": "in de 40e minuut van de tweede helft (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 85,
+      "Algemeen Dagblad": 85,
+      "Het Rotterdamsch Parool": 83
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-11-16",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048106013:mpeg21:a00044"
+    },
+    {
+     "krant": "Het Rotterdamsch Parool",
+     "datum": "1964-11-16",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMSARO03:259033013:mpeg21:a00145"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1964-11-16",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010955304:mpeg21:a0223"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1964-11-16",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002829013:mpeg21:a00172"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": ""
+  },
+  {
+   "datum": "1964-11-22",
+   "duel": "DHC – VVV-Venlo",
+   "uitslag": "0-2",
+   "ruststand": "0-1",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "1-0",
+     "speler": "Frans Derix",
+     "ploeg": "VVV",
+     "minuut": 5,
+     "soort": "gewoon",
+     "tekst": "in de vijfde minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 5,
+      "De Nieuwe Limburger": 5,
+      "De Tijd": 6,
+      "Het Rotterdamsch Parool": 6
+     }
+    },
+    {
+     "stand": "0-2",
+     "stand_nu": "2-0",
+     "speler": "Frans Derix",
+     "ploeg": "VVV",
+     "minuut": 60,
+     "soort": "gewoon",
+     "tekst": "na een kwartier in de tweede helft (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 60,
+      "De Nieuwe Limburger": 60,
+      "Het Rotterdamsch Parool": 60
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1964-11-23",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526276:mpeg21:a0206"
+    },
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-11-23",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048106019:mpeg21:a00030"
+    },
+    {
+     "krant": "De Tijd",
+     "datum": "1964-11-23",
+     "pagina": 8,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011233732:mpeg21:a0145"
+    },
+    {
+     "krant": "Het Rotterdamsch Parool",
+     "datum": "1964-11-23",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMSARO03:259033019:mpeg21:a00144"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "De 1-0 viel uit een directe vrije trap; Het Parool noemt het een strafschop, maar DNL, LD en De Tijd beschrijven een vrije trap langs het muurtje. De kop van DNL noemt \"Goals van Slaats en Derix\", maar in de tekst maakt Derix ze allebei."
+  },
+  {
+   "datum": "1964-12-06",
+   "duel": "VVV-Venlo – Roda JC Kerkrade",
+   "uitslag": "1-2",
+   "ruststand": "0-2",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "0-1",
+     "speler": "Piet Verbunt",
+     "ploeg": "Roda JC Kerkrade",
+     "minuut": 22,
+     "soort": "gewoon",
+     "tekst": "in de 22e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 22,
+      "Limburgsch Dagblad": 23,
+      "Het Vrije Volk": 21
+     }
+    },
+    {
+     "stand": "0-2",
+     "stand_nu": "0-2",
+     "speler": "Herbert Kriescher",
+     "ploeg": "Roda JC Kerkrade",
+     "minuut": 31,
+     "soort": "gewoon",
+     "tekst": "in de 31ste minuut (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 31,
+      "Limburgsch Dagblad": 31,
+      "Het Vrije Volk": 32
+     }
+    },
+    {
+     "stand": "1-2",
+     "stand_nu": "1-2",
+     "speler": "Cor de Meulemeester",
+     "ploeg": "VVV",
+     "minuut": 67,
+     "soort": "gewoon",
+     "tekst": "in de 22e minuut na rust (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 67,
+      "De Telegraaf": 67,
+      "Het Vrije Volk": 66
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-12-07",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048107006:mpeg21:a00037"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1964-12-07",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526288:mpeg21:a0185"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1964-12-07",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010955330:mpeg21:a0156"
+    },
+    {
+     "krant": "De Telegraaf",
+     "datum": "1964-12-07",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110589763:mpeg21:a0262"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": ""
+  },
+  {
+   "datum": "1964-12-20",
+   "duel": "VVV-Venlo – Holland Sport",
+   "uitslag": "3-1",
+   "ruststand": "1-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Cor de Meulemeester",
+     "ploeg": "VVV",
+     "minuut": 40,
+     "soort": "gewoon",
+     "tekst": "in de 40e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 40,
+      "Algemeen Dagblad": 40,
+      "Limburgsch Dagblad": 40
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Henk de Visser",
+     "ploeg": "Holland Sport",
+     "minuut": 60,
+     "soort": "gewoon",
+     "tekst": "na vijftien minuten in de tweede helft (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 60,
+      "Algemeen Dagblad": 60,
+      "Limburgsch Dagblad": 60,
+      "De Tijd": 60
+     }
+    },
+    {
+     "stand": "2-1",
+     "stand_nu": "2-1",
+     "speler": "Frans de Bruin",
+     "ploeg": "VVV",
+     "minuut": 69,
+     "soort": "gewoon",
+     "tekst": "69e min. De Bruin 2-1 (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 69,
+      "De Tijd": 68,
+      "Algemeen Dagblad": 70,
+      "Limburgsch Dagblad": 65
+     }
+    },
+    {
+     "stand": "3-1",
+     "stand_nu": "3-1",
+     "speler": "André Orval",
+     "ploeg": "VVV",
+     "minuut": 87,
+     "soort": "gewoon",
+     "tekst": "87e min. Orval 3-1 (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 87,
+      "Limburgsch Dagblad": 85
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1964-12-21",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048107018:mpeg21:a00045"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1964-12-21",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002829043:mpeg21:a00126"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1964-12-21",
+     "pagina": 7,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526300:mpeg21:a0178"
+    },
+    {
+     "krant": "De Tijd",
+     "datum": "1964-12-21",
+     "pagina": 12,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011233756:mpeg21:a0180"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": "De 3-1: DNL 87, LD vijf minuten voor het einde, AD en De Tijd \"vlak voor het einde\"."
+  },
+  {
+   "datum": "1965-01-10",
+   "duel": "Velox – VVV-Venlo",
+   "uitslag": "5-2",
+   "ruststand": "2-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "0-1",
+     "speler": "Willem van Hanegem",
+     "ploeg": "Velox",
+     "minuut": 23,
+     "soort": "gewoon",
+     "tekst": "na 23 minuten (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 23,
+      "Limburgsch Dagblad": 20
+     }
+    },
+    {
+     "stand": "2-0",
+     "stand_nu": "0-2",
+     "speler": "Joop van Maurik",
+     "ploeg": "Velox",
+     "minuut": 44,
+     "soort": "gewoon",
+     "tekst": "in de 44ste minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 44,
+      "Limburgsch Dagblad": 45
+     }
+    },
+    {
+     "stand": "3-0",
+     "stand_nu": "0-3",
+     "speler": "Willem van Hanegem",
+     "ploeg": "Velox",
+     "minuut": 62,
+     "soort": "gewoon",
+     "tekst": "in de 17de minuut van de tweede helft (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 62,
+      "Limburgsch Dagblad": 63
+     },
+     "maker_volgens_bronnen": "Hanegem (DNL, AD, Het Parool, De Volkskrant); LD noemt Van Mourik"
+    },
+    {
+     "stand": "3-1",
+     "stand_nu": "1-3",
+     "speler": "Frans Derix",
+     "ploeg": "VVV",
+     "minuut": 67,
+     "soort": "gewoon",
+     "tekst": "in de 22ste minuut na rust (LD)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 67
+     }
+    },
+    {
+     "stand": "4-1",
+     "stand_nu": "1-4",
+     "speler": "Wim Adelaar",
+     "ploeg": "Velox",
+     "minuut": 77,
+     "soort": "gewoon",
+     "tekst": "in de 32ste minuut na rust (LD)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 77
+     }
+    },
+    {
+     "stand": "5-1",
+     "stand_nu": "1-5",
+     "speler": "Wim Adelaar",
+     "ploeg": "Velox",
+     "minuut": 79,
+     "soort": "gewoon",
+     "tekst": "twee minuten later (LD)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 79
+     }
+    },
+    {
+     "stand": "5-2",
+     "stand_nu": "2-5",
+     "speler": "Jan Verbong",
+     "ploeg": "VVV",
+     "minuut": 90,
+     "soort": "gewoon",
+     "tekst": "in de laatste minuut (DNL, LD, De Volkskrant)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 90,
+      "Limburgsch Dagblad": 90,
+      "De Volkskrant": 90
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1965-01-11",
+     "pagina": 5,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048108008:mpeg21:a00074"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1965-01-11",
+     "pagina": 8,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526164:mpeg21:a0183"
+    },
+    {
+     "krant": "De Volkskrant",
+     "datum": "1965-01-11",
+     "pagina": 8,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010878249:mpeg21:a0174"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": ""
+  },
+  {
+   "datum": "1965-01-24",
+   "duel": "NEC – VVV-Venlo",
+   "uitslag": "3-3",
+   "ruststand": "0-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "0-1",
+     "speler": "Theo van Doorneveld",
+     "ploeg": "NEC",
+     "minuut": 47,
+     "soort": "strafschop",
+     "tekst": "twee minuten na rust (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 47,
+      "Limburgsch Dagblad": 46,
+      "De Tijd": 48
+     }
+    },
+    {
+     "stand": "2-0",
+     "stand_nu": "0-2",
+     "speler": "Ben Zweers",
+     "ploeg": "NEC",
+     "minuut": 55,
+     "soort": "gewoon",
+     "tekst": "in de tiende minuut na rust (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 55,
+      "Limburgsch Dagblad": 50
+     }
+    },
+    {
+     "stand": "3-0",
+     "stand_nu": "0-3",
+     "speler": "Ben Werts",
+     "ploeg": "NEC",
+     "minuut": 56,
+     "soort": "gewoon",
+     "tekst": "een minuut later (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 56,
+      "Limburgsch Dagblad": 51
+     }
+    },
+    {
+     "stand": "3-1",
+     "stand_nu": "1-3",
+     "speler": "Dick Schenkel",
+     "ploeg": "VVV",
+     "minuut": 70,
+     "soort": "strafschop",
+     "tekst": "in de 70ste minuut (De Tijd)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Tijd": 70,
+      "De Telegraaf": 70,
+      "De Nieuwe Limburger": 71
+     }
+    },
+    {
+     "stand": "3-2",
+     "stand_nu": "2-3",
+     "speler": "Frans Derix",
+     "ploeg": "VVV",
+     "minuut": 75,
+     "soort": "gewoon",
+     "tekst": "vijf minuten later (De Tijd)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Tijd": 75,
+      "De Nieuwe Limburger": 75,
+      "Limburgsch Dagblad": 69
+     }
+    },
+    {
+     "stand": "3-3",
+     "stand_nu": "3-3",
+     "speler": "Frans Derix",
+     "ploeg": "VVV",
+     "minuut": 80,
+     "soort": "gewoon",
+     "tekst": "in de 35e minuut na rust (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 80,
+      "De Tijd": 80,
+      "De Telegraaf": 80,
+      "Limburgsch Dagblad": 75
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1965-01-25",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048108020:mpeg21:a00099"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1965-01-25",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526176:mpeg21:a0200"
+    },
+    {
+     "krant": "De Tijd",
+     "datum": "1965-01-25",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011233783:mpeg21:a0165"
+    },
+    {
+     "krant": "De Telegraaf",
+     "datum": "1965-01-25",
+     "pagina": 8,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011140324:mpeg21:a0187"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": "LD zet alle goals 5 minuten eerder dan DNL en De Tijd (0-2 na 50, 3-3 na 75). De Telegraaf (\"10 minuten na de rust praktisch zeker\") past beter bij DNL. De Tijd nagelezen op de paginascan."
+  },
+  {
+   "datum": "1965-02-07",
+   "duel": "VVV-Venlo – RBC Roosendaal",
+   "uitslag": "3-0",
+   "ruststand": "1-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Dick Schenkel",
+     "ploeg": "VVV",
+     "minuut": 27,
+     "soort": "gewoon",
+     "tekst": "in de 27e minuut (DNL en De Telegraaf)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 27,
+      "De Telegraaf": 27,
+      "Het Vrije Volk": 27,
+      "Limburgsch Dagblad": 22,
+      "Algemeen Dagblad": 22
+     }
+    },
+    {
+     "stand": "2-0",
+     "stand_nu": "2-0",
+     "speler": "Jan Verbong",
+     "ploeg": "VVV",
+     "minuut": null,
+     "soort": "gewoon",
+     "tekst": "direct na de hervatting (DNL)"
+    },
+    {
+     "stand": "3-0",
+     "stand_nu": "3-0",
+     "speler": "Dick Schenkel",
+     "ploeg": "VVV",
+     "minuut": 77,
+     "soort": "gewoon",
+     "tekst": "in de 32e minuut na rust (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 77,
+      "De Telegraaf": 77,
+      "Limburgsch Dagblad": 77
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1965-02-08",
+     "pagina": 6,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048109007:mpeg21:a00060"
+    },
+    {
+     "krant": "De Telegraaf",
+     "datum": "1965-02-08",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110589102:mpeg21:a0263"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1965-02-08",
+     "pagina": 14,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010955381:mpeg21:a0199"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1965-02-08",
+     "pagina": 5,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526188:mpeg21:a0104"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1965-02-08",
+     "pagina": 7,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002826032:mpeg21:a00095"
+    }
+   ],
+   "een_bron": false,
+   "status": "deels",
+   "opmerking": "De 1-0: drie kranten 27, twee (LD, AD) 22. De 2-0 viel vlak na rust, zonder minuut. De verslagen in De Telegraaf en LD lijken van dezelfde correspondent."
+  },
+  {
+   "datum": "1965-03-07",
+   "duel": "VVV-Venlo – Alkmaar '54",
+   "uitslag": "1-3",
+   "ruststand": "0-1",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "0-1",
+     "speler": "Wim Visser",
+     "ploeg": "Alkmaar '54",
+     "minuut": 5,
+     "soort": "gewoon",
+     "tekst": "in de vijfde minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 5,
+      "Nieuwe Haarlemsche Courant": 5,
+      "Limburgsch Dagblad": 5
+     }
+    },
+    {
+     "stand": "0-2",
+     "stand_nu": "0-2",
+     "speler": "Piet Buis",
+     "ploeg": "Alkmaar '54",
+     "minuut": 70,
+     "soort": "gewoon",
+     "tekst": "in de 25e minuut na rust (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 70,
+      "Nieuwe Haarlemsche Courant": 70,
+      "Het Vrije Volk": 70
+     },
+     "maker_volgens_bronnen": "Buis (DNL, LD); Het Vrije Volk noemt Van Rijssel, die volgens DNL de voorzet gaf"
+    },
+    {
+     "stand": "0-3",
+     "stand_nu": "0-3",
+     "speler": "Piet Buis",
+     "ploeg": "Alkmaar '54",
+     "minuut": 80,
+     "soort": "gewoon",
+     "tekst": "tien minuten later (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 80,
+      "Nieuwe Haarlemsche Courant": 80,
+      "Het Vrije Volk": 78
+     }
+    },
+    {
+     "stand": "1-3",
+     "stand_nu": "1-3",
+     "speler": "Jan Verbong",
+     "ploeg": "VVV",
+     "minuut": 82,
+     "soort": "gewoon",
+     "tekst": "in de 37e minuut na rust (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 82,
+      "Nieuwe Haarlemsche Courant": 82,
+      "Het Vrije Volk": 80
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1965-03-08",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048110007:mpeg21:a00047"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1965-03-08",
+     "pagina": 7,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526212:mpeg21:a0176"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1965-03-08",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010955405:mpeg21:a0196"
+    },
+    {
+     "krant": "Nieuwe Haarlemsche Courant",
+     "datum": "1965-03-08",
+     "pagina": 15,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMNHA03:197613056:mpeg21:a00187"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": "LD geeft ook 25 en 35 minuten, maar zegt er niet bij dat het om de tweede helft gaat; HVV en DNL bevestigen dat de ruststand 0-1 was. De Nieuwe Haarlemsche Courant heeft hetzelfde verslag als DNL."
+  },
+  {
+   "datum": "1965-03-21",
+   "duel": "De Volewijckers – VVV-Venlo",
+   "uitslag": "1-1",
+   "ruststand": "0-0",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "1-0",
+     "speler": "André Orval",
+     "ploeg": "VVV",
+     "minuut": 85,
+     "soort": "gewoon",
+     "tekst": "na 40 minuten in de tweede helft (Het Parool)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Het Parool": 85,
+      "Limburgsch Dagblad": 85,
+      "De Telegraaf": 85,
+      "De Nieuwe Limburger": 83,
+      "Nieuwe Haarlemsche Courant": 83
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Wout Schaft",
+     "ploeg": "De Volewijckers",
+     "minuut": 87,
+     "soort": "gewoon",
+     "tekst": "twee minuten later (Het Parool en LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Het Parool": 87,
+      "Limburgsch Dagblad": 87,
+      "Nieuwe Haarlemsche Courant": 85
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Het Parool",
+     "datum": "1965-03-22",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010834180:mpeg21:a0217"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1965-03-22",
+     "pagina": 7,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526224:mpeg21:a0143"
+    },
+    {
+     "krant": "De Telegraaf",
+     "datum": "1965-03-22",
+     "pagina": 15,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110588769:mpeg21:a0380"
+    },
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1965-03-22",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048110019:mpeg21:a00041"
+    },
+    {
+     "krant": "Nieuwe Haarlemsche Courant",
+     "datum": "1965-03-22",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMNHA03:197613068:mpeg21:a00122"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "DNL en de Nieuwe Haarlemsche Courant zetten beide goals 2 minuten eerder. De 0-1 viel uit een vrije trap."
+  },
+  {
+   "datum": "1965-03-28",
+   "duel": "VVV-Venlo – SC Veendam",
+   "uitslag": "0-2",
+   "ruststand": "0-0",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "0-1",
+     "speler": "Jan Boelens",
+     "ploeg": "SC Veendam",
+     "minuut": 60,
+     "soort": "gewoon",
+     "tekst": "in de vijftiende minuut na rust (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 60,
+      "Nieuwsblad van het Noorden": 60,
+      "Algemeen Dagblad": 60,
+      "Het Vrije Volk": 58
+     }
+    },
+    {
+     "stand": "0-2",
+     "stand_nu": "0-2",
+     "speler": "Piet van Dam",
+     "ploeg": "SC Veendam",
+     "minuut": 69,
+     "soort": "gewoon",
+     "tekst": "in de 24ste minuut na rust (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 69,
+      "Het Vrije Volk": 69,
+      "De Nieuwe Limburger": 80,
+      "Nieuwsblad van het Noorden": 80
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1965-03-29",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048110025:mpeg21:a00051"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1965-03-29",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002816026:mpeg21:a00158"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1965-03-29",
+     "pagina": 14,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010955322:mpeg21:a0215"
+    },
+    {
+     "krant": "Nieuwsblad van het Noorden",
+     "datum": "1965-03-29",
+     "pagina": 14,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010869567:mpeg21:a0235"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "De 0-2: AD en HVV los van elkaar 69; DNL en Nieuwsblad van het Noorden (zelfde verslag) 80. De Telegraaf zet de rust ten onrechte na de 0-1."
+  },
+  {
+   "datum": "1965-04-11",
+   "duel": "VVV-Venlo – DHC",
+   "uitslag": "1-0",
+   "ruststand": "1-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Dick Schenkel",
+     "ploeg": "VVV",
+     "minuut": 42,
+     "soort": "gewoon",
+     "tekst": "Schenkel 42e min. 1-0 (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 42,
+      "Algemeen Dagblad": 41
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1965-04-12",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048111010:mpeg21:a00039"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1965-04-12",
+     "pagina": 13,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002816038:mpeg21:a00174"
+    },
+    {
+     "krant": "De Volkskrant",
+     "datum": "1965-04-12",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010878377:mpeg21:a0161"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "In de lopende tekst van DNL staat dat het publiek \"tot de 24e minuut\" moest wachten; de samenvatting eronder geeft 42. AD (41) en De Volkskrant (\"kort vóór rust\") steunen 42."
+  },
+  {
+   "datum": "1965-04-17",
+   "duel": "Enschedese Boys – VVV-Venlo",
+   "uitslag": "1-1",
+   "ruststand": "0-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "0-1",
+     "speler": "Hans Roordink",
+     "ploeg": "Enschedese Boys",
+     "minuut": 58,
+     "soort": "gewoon",
+     "tekst": "na dertien minuten in de tweede helft (Twentsch Dagblad Tubantia)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Tubantia": 58,
+      "De Nieuwe Limburger": 58,
+      "Limburgsch Dagblad": 60,
+      "Algemeen Dagblad": 55
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Frans Derix",
+     "ploeg": "VVV",
+     "minuut": 73,
+     "soort": "gewoon",
+     "tekst": "in de 28ste minuut na rust (Twentsch Dagblad Tubantia)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Tubantia": 73,
+      "De Nieuwe Limburger": 73,
+      "Limburgsch Dagblad": 70,
+      "Algemeen Dagblad": 75
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1965-04-20",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048111016:mpeg21:a00060"
+    },
+    {
+     "krant": "Tubantia",
+     "datum": "1965-04-20",
+     "pagina": 15,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMHCO02:163828016:mpeg21:a00134"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1965-04-20",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526248:mpeg21:a0187"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1965-04-20",
+     "pagina": 15,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002816044:mpeg21:a00167"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": ""
+  },
+  {
+   "datum": "1965-04-25",
+   "duel": "VVV-Venlo – FC Volendam",
+   "uitslag": "2-2",
+   "ruststand": "2-1",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "0-1",
+     "speler": "Wim Kras",
+     "ploeg": "FC Volendam",
+     "minuut": 2,
+     "soort": "gewoon",
+     "tekst": "na 2 min. spelen (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 2,
+      "Het Vrije Volk": 2,
+      "Nieuwe Haarlemsche Courant": 2
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Frans Derix",
+     "ploeg": "VVV",
+     "minuut": 16,
+     "soort": "gewoon",
+     "tekst": "in de 16e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 16,
+      "Limburgsch Dagblad": 16,
+      "Nieuwe Haarlemsche Courant": 15,
+      "Het Vrije Volk": 18
+     }
+    },
+    {
+     "stand": "2-1",
+     "stand_nu": "2-1",
+     "speler": "Frans Derix",
+     "ploeg": "VVV",
+     "minuut": 26,
+     "soort": "gewoon",
+     "tekst": "in de 26e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 26,
+      "Limburgsch Dagblad": 26,
+      "Het Vrije Volk": 28
+     }
+    },
+    {
+     "stand": "2-2",
+     "stand_nu": "2-2",
+     "speler": "Dick Sier",
+     "ploeg": "FC Volendam",
+     "minuut": 79,
+     "soort": "gewoon",
+     "tekst": "na 34 minuten in de tweede helft (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 79,
+      "Het Vrije Volk": 79,
+      "Limburgsch Dagblad": 71,
+      "Nieuwe Haarlemsche Courant": 75
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1965-04-26",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048111021:mpeg21:a00046"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1965-04-26",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526253:mpeg21:a0199"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1965-04-26",
+     "pagina": 18,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010955438:mpeg21:a0339"
+    },
+    {
+     "krant": "Nieuwe Haarlemsche Courant",
+     "datum": "1965-04-26",
+     "pagina": 12,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMNHA03:197614021:mpeg21:a00162"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "LD nagelezen op de paginascan."
+  },
+  {
+   "datum": "1965-05-02",
+   "duel": "Holland Sport – VVV-Venlo",
+   "uitslag": "0-2",
+   "ruststand": "0-1",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "1-0",
+     "speler": "Cor de Meulemeester",
+     "ploeg": "VVV",
+     "minuut": 30,
+     "soort": "gewoon",
+     "tekst": "na ruim een half uur (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 30
+     }
+    },
+    {
+     "stand": "0-2",
+     "stand_nu": "2-0",
+     "speler": "Jan Verbong",
+     "ploeg": "VVV",
+     "minuut": 75,
+     "soort": "gewoon",
+     "tekst": "na een half uur in de tweede helft (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 75
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1965-05-03",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048112002:mpeg21:a00059"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1965-05-03",
+     "pagina": 13,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002813002:mpeg21:a00140"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1965-05-03",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526309:mpeg21:a0172"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": "Beide minuten zijn bij benadering. AD zet de 0-1 \"vlak voor de rust\", dus later dan DNL."
+  },
+  {
+   "datum": "1965-09-26",
+   "duel": "FC Volendam – VVV-Venlo",
+   "uitslag": "3-1",
+   "ruststand": "0-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "0-1",
+     "speler": "Dick Tol",
+     "ploeg": "FC Volendam",
+     "minuut": 70,
+     "soort": "gewoon",
+     "tekst": "in de 25ste minuut van de tweede helft (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 70,
+      "Limburgsch Dagblad": 70,
+      "De Tijd": 69,
+      "Nieuwe Haarlemsche Courant": 69
+     }
+    },
+    {
+     "stand": "2-0",
+     "stand_nu": "0-2",
+     "speler": "Dick Sier",
+     "ploeg": "FC Volendam",
+     "minuut": 71,
+     "soort": "gewoon",
+     "tekst": "in de volgende minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 71,
+      "De Tijd": 71,
+      "Nieuwe Haarlemsche Courant": 71,
+      "Limburgsch Dagblad": 72
+     }
+    },
+    {
+     "stand": "2-1",
+     "stand_nu": "1-2",
+     "speler": "André Orval",
+     "ploeg": "VVV",
+     "minuut": 75,
+     "soort": "gewoon",
+     "tekst": "vier minuten later (Nieuwe Haarlemsche Courant)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Nieuwe Haarlemsche Courant": 75,
+      "Limburgsch Dagblad": 75
+     },
+     "maker_volgens_bronnen": "Derix (DNL, LD, Algemeen Handelsblad, Het Parool); Orval in Nieuwe Haarlemsche Courant, De Tijd en Het Vrije Volk; Schenkel in AD"
+    },
+    {
+     "stand": "3-1",
+     "stand_nu": "1-3",
+     "speler": "Johan Pelk",
+     "ploeg": "FC Volendam",
+     "minuut": 85,
+     "soort": "gewoon",
+     "tekst": "in de 40ste minuut na rust (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 85,
+      "Nieuwe Haarlemsche Courant": 84
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1965-09-27",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048116024:mpeg21:a00038"
+    },
+    {
+     "krant": "Nieuwe Haarlemsche Courant",
+     "datum": "1965-09-27",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMNHA03:197615076:mpeg21:a00119"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1965-09-27",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010526427:mpeg21:a0178"
+    },
+    {
+     "krant": "De Tijd",
+     "datum": "1965-09-27",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011233965:mpeg21:a0176"
+    },
+    {
+     "krant": "Het Rotterdamsch Parool",
+     "datum": "1965-09-27",
+     "pagina": 8,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMSARO03:259038023:mpeg21:a00127"
+    },
+    {
+     "krant": "Algemeen Handelsblad",
+     "datum": "1965-09-27",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBNRC01:000034626:mpeg21:a0136"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "MAKER VAN DE 2-1 ONZEKER: beide Limburgse kranten en twee landelijke noemen Derix, niet Orval (DNL: \"via een voorzet van Sleeven … een voltreffer van Derix\")."
+  },
+  {
+   "datum": "1967-04-23",
+   "duel": "VVV-Venlo – Zwolsche Boys",
+   "uitslag": "5-1",
+   "ruststand": "2-1",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Jan Verbong",
+     "ploeg": "VVV",
+     "minuut": 5,
+     "soort": "gewoon",
+     "tekst": "net vijf minuten oud (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 5
+     },
+     "maker_volgens_bronnen": "Nijholt (DNL, De Waarheid); Verbong in De Volkskrant, AD en Het Parool"
+    },
+    {
+     "stand": "2-0",
+     "stand_nu": "2-0",
+     "speler": "Rigter",
+     "ploeg": "VVV",
+     "minuut": null,
+     "soort": "eigen doelpunt",
+     "tekst": "uit een hoekschop in eigen doel (DNL)"
+    },
+    {
+     "stand": "2-1",
+     "stand_nu": "2-1",
+     "speler": "Henk Ras",
+     "ploeg": "Zwolsche Boys",
+     "minuut": null,
+     "soort": "gewoon",
+     "tekst": "nog geen halve minuut later (DNL)",
+     "maker_volgens_bronnen": "Henstra (DNL, De Waarheid); Ras in De Volkskrant, AD en Het Parool"
+    },
+    {
+     "stand": "3-1",
+     "stand_nu": "3-1",
+     "speler": "Frans Derix",
+     "ploeg": "VVV",
+     "minuut": null,
+     "soort": "gewoon",
+     "tekst": "na de rust (DNL)"
+    },
+    {
+     "stand": "4-1",
+     "stand_nu": "4-1",
+     "speler": "Jan Klaassens",
+     "ploeg": "VVV",
+     "minuut": null,
+     "soort": "gewoon",
+     "tekst": "uit een vrije trap (DNL)"
+    },
+    {
+     "stand": "5-1",
+     "stand_nu": "5-1",
+     "speler": "Frans Derix",
+     "ploeg": "VVV",
+     "minuut": 88,
+     "soort": "gewoon",
+     "tekst": "twee minuten voor tijd (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 88
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1967-04-24",
+     "pagina": 7,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048135020:mpeg21:a00078"
+    },
+    {
+     "krant": "De Waarheid",
+     "datum": "1967-04-24",
+     "pagina": 5,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010373214:mpeg21:a0093"
+    },
+    {
+     "krant": "De Volkskrant",
+     "datum": "1967-04-24",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010849201:mpeg21:a0166"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1967-04-24",
+     "pagina": 12,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002825046:mpeg21:a00131"
+    }
+   ],
+   "een_bron": true,
+   "status": "deels",
+   "opmerking": "MAKERS WIJKEN AF: volgens DNL gaf Verbong de pass en scoorde Nijholt de 1-0; de 2-1 kwam van Henstra. Het eigen doelpunt is van Rigter. De Waarheid zet de 3-1 nog voor rust, de andere kranten na rust. AD geeft een andere volgorde (3-1 Klaassens, 4-1 Verbong, 5-1 Derix)."
+  },
+  {
+   "datum": "1967-09-17",
+   "duel": "VVV-Venlo – FC Den Bosch",
+   "uitslag": "0-2",
+   "ruststand": "0-0",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "0-1",
+     "speler": "Ben Tinus",
+     "ploeg": "FC Den Bosch",
+     "minuut": 53,
+     "soort": "gewoon",
+     "tekst": "in de 53e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 53,
+      "Limburgsch Dagblad": 54
+     }
+    },
+    {
+     "stand": "0-2",
+     "stand_nu": "0-2",
+     "speler": "Jan Hoefs",
+     "ploeg": "FC Den Bosch",
+     "minuut": 78,
+     "soort": "gewoon",
+     "tekst": "in de 78e minuut (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 78,
+      "Limburgsch Dagblad": 75
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1967-09-18",
+     "pagina": 5,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048139015:mpeg21:a00053"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1967-09-18",
+     "pagina": 3,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010538662:mpeg21:a0205"
+    },
+    {
+     "krant": "Algemeen Handelsblad",
+     "datum": "1967-09-18",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBNRC01:000034051:mpeg21:a0118"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1967-09-18",
+     "pagina": 14,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010956418:mpeg21:a0251"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": "VOLGORDE WIJKT AF: alle geraadpleegde kranten hebben 0-1 Tinus en 0-2 Hoefs, dus andersom dan bij \"nu\". De 0-2: DNL 78, LD 75. LD nagelezen op de paginascan."
+  },
+  {
+   "datum": "1968-05-23",
+   "duel": "Velox – VVV-Venlo",
+   "uitslag": "0-3",
+   "ruststand": "0-1",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "1-0",
+     "speler": "Ton van Elst",
+     "ploeg": "VVV",
+     "minuut": 45,
+     "soort": "gewoon",
+     "tekst": "in de laatste minuut van de eerste helft (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 45
+     }
+    },
+    {
+     "stand": "0-2",
+     "stand_nu": "2-0",
+     "speler": "Sef Horsels",
+     "ploeg": "VVV",
+     "minuut": 80,
+     "soort": "strafschop",
+     "tekst": "tien minuten voor tijd (AD)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 80
+     }
+    },
+    {
+     "stand": "0-3",
+     "stand_nu": "3-0",
+     "speler": "Wim Pot",
+     "ploeg": "VVV",
+     "minuut": 83,
+     "soort": "eigen doelpunt",
+     "tekst": "drie minuten later (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 83
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1968-05-24",
+     "pagina": 17,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048147020:mpeg21:a00155"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1968-05-24",
+     "pagina": 19,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002831020:mpeg21:a00207"
+    },
+    {
+     "krant": "De Telegraaf",
+     "datum": "1968-05-24",
+     "pagina": 17,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011197669:mpeg21:a0333"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": "AD zet de 0-1 \"vlak voor rust\", zonder minuut. Minuut 83 is een optelsom: 80 uit AD plus drie minuten uit DNL. Eigen doelpunt van Wim Pot (Velox)."
+  },
+  {
+   "datum": "1968-06-03",
+   "duel": "VVV-Venlo – AZ",
+   "uitslag": "1-3",
+   "ruststand": "0-1",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "0-1",
+     "speler": "Siem Tijm",
+     "ploeg": "AZ",
+     "minuut": 10,
+     "soort": "gewoon",
+     "tekst": "in de 10e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 10,
+      "De Tijd": 10,
+      "Algemeen Dagblad": 10,
+      "De Telegraaf": 10
+     },
+     "maker_volgens_bronnen": "Dekker (DNL, De Tijd, AD, De Telegraaf); Tijm alleen in De Volkskrant"
+    },
+    {
+     "stand": "0-2",
+     "stand_nu": "0-2",
+     "speler": "Gerard Vredenburg",
+     "ploeg": "AZ",
+     "minuut": 52,
+     "soort": "gewoon",
+     "tekst": "in de 52e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 52,
+      "De Tijd": 52,
+      "Algemeen Dagblad": 52,
+      "De Telegraaf": 52
+     }
+    },
+    {
+     "stand": "0-3",
+     "stand_nu": "0-3",
+     "speler": "Piet Ouderland",
+     "ploeg": "AZ",
+     "minuut": 54,
+     "soort": "gewoon",
+     "tekst": "twee minuten later (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 54,
+      "De Tijd": 54,
+      "Algemeen Dagblad": 54,
+      "De Telegraaf": 53
+     }
+    },
+    {
+     "stand": "1-3",
+     "stand_nu": "1-3",
+     "speler": "Frans Derix",
+     "ploeg": "VVV",
+     "minuut": 90,
+     "soort": "gewoon",
+     "tekst": "in de laatste minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 90,
+      "Algemeen Dagblad": 90,
+      "De Telegraaf": 90,
+      "De Volkskrant": 90
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1968-06-04",
+     "pagina": 3,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048148002:mpeg21:a00022"
+    },
+    {
+     "krant": "De Tijd",
+     "datum": "1968-06-04",
+     "pagina": 2,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:110611498:mpeg21:a0176"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1968-06-04",
+     "pagina": 15,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002831029:mpeg21:a00208"
+    },
+    {
+     "krant": "De Telegraaf",
+     "datum": "1968-06-04",
+     "pagina": 12,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011196723:mpeg21:a0254"
+    },
+    {
+     "krant": "De Volkskrant",
+     "datum": "1968-06-04",
+     "pagina": 9,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010848438:mpeg21:a0176"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "MAKER WIJKT AF: vier kranten geven de 0-1 aan Dekker."
+  },
+  {
+   "datum": "1968-12-01",
+   "duel": "ZFC – VVV-Venlo",
+   "uitslag": "4-1",
+   "ruststand": "3-1",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "0-1",
+     "speler": "Abe van den Ban",
+     "ploeg": "ZFC",
+     "minuut": 3,
+     "soort": "gewoon",
+     "tekst": "3: Van der Ban 1-0 (Trouw)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Trouw": 3,
+      "De Nieuwe Limburger": 2
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Don Burhenne",
+     "ploeg": "VVV",
+     "minuut": 31,
+     "soort": "gewoon",
+     "tekst": "31: Wijnand 1-1 (Trouw); na een half uur (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Trouw": 31,
+      "De Nieuwe Limburger": 30
+     },
+     "maker_volgens_bronnen": "Burhenne (DNL, De Volkskrant, Het Vrije Volk); Wijnands in LD, AD en Trouw"
+    },
+    {
+     "stand": "2-1",
+     "stand_nu": "1-2",
+     "speler": "Jan Beelen",
+     "ploeg": "ZFC",
+     "minuut": 40,
+     "soort": "gewoon",
+     "tekst": "40: Beelen 2-1 (Trouw)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Trouw": 40
+     }
+    },
+    {
+     "stand": "3-1",
+     "stand_nu": "1-3",
+     "speler": "Jan Brouwer",
+     "ploeg": "ZFC",
+     "minuut": 43,
+     "soort": "strafschop",
+     "tekst": "43: Brouwer (strafschop) 3-1 (Trouw)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Trouw": 43
+     }
+    },
+    {
+     "stand": "4-1",
+     "stand_nu": "1-4",
+     "speler": "André Orval",
+     "ploeg": "ZFC",
+     "minuut": 64,
+     "soort": "eigen doelpunt",
+     "tekst": "64: Horvel (eigen doel) 4-1 (Trouw)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Trouw": 64,
+      "De Nieuwe Limburger": 60
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Trouw",
+     "datum": "1968-12-02",
+     "pagina": 8,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010814663:mpeg21:a0194"
+    },
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1968-12-02",
+     "pagina": 5,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048154001:mpeg21:a00049"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1968-12-02",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010538519:mpeg21:a0207"
+    },
+    {
+     "krant": "De Volkskrant",
+     "datum": "1968-12-02",
+     "pagina": 15,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010848058:mpeg21:a0214"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": "MAKER VAN DE 1-1 ONZEKER: Burhenne of Wijnands, drie tegen drie. LD zet de 2-1 na een half uur en de 4-1 \"kort voor het einde\"; DNL zet de 4-1 \"een half uur voor tijd\". AD geeft als ruststand 2-1, de rest 3-1. Trouw nagelezen op de paginascan."
+  },
+  {
+   "datum": "1969-05-26",
+   "duel": "AGOVV Apeldoorn – VVV-Venlo",
+   "uitslag": "4-2",
+   "ruststand": "1-1",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "0-1",
+     "speler": "Evers",
+     "ploeg": "AGOVV Apeldoorn",
+     "minuut": 2,
+     "soort": "gewoon",
+     "tekst": "na twee minuten (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 2
+     },
+     "maker_volgens_bronnen": "Evers (De Volkskrant, AD, Het Parool, De Tijd); DNL noemt Tiesselink"
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Piet Kooiman",
+     "ploeg": "VVV",
+     "minuut": 6,
+     "soort": "strafschop",
+     "tekst": "nauwelijks vier minuten later (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 6
+     },
+     "maker_volgens_bronnen": "Kooiman (DNL, De Volkskrant, AD, De Waarheid); De Tijd noemt Derix"
+    },
+    {
+     "stand": "2-1",
+     "stand_nu": "1-2",
+     "speler": "Tiesselink",
+     "ploeg": "AGOVV Apeldoorn",
+     "minuut": 75,
+     "soort": "gewoon",
+     "tekst": "in de 75e minuut (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 75
+     }
+    },
+    {
+     "stand": "3-1",
+     "stand_nu": "1-3",
+     "speler": "Tiesselink",
+     "ploeg": "AGOVV Apeldoorn",
+     "minuut": 81,
+     "soort": "gewoon",
+     "tekst": "zes minuten later (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 81
+     }
+    },
+    {
+     "stand": "3-2",
+     "stand_nu": "2-3",
+     "speler": "Wim Weijs",
+     "ploeg": "VVV",
+     "minuut": null,
+     "soort": "gewoon",
+     "tekst": "\"toen Weijs doel trof\", zonder minuut (DNL)",
+     "maker_volgens_bronnen": "Weijs (DNL, De Volkskrant, Het Parool); AD noemt Kooiman, De Tijd noemt Jansen"
+    },
+    {
+     "stand": "4-2",
+     "stand_nu": "2-4",
+     "speler": "Wentink",
+     "ploeg": "AGOVV Apeldoorn",
+     "minuut": 89,
+     "soort": "gewoon",
+     "tekst": "in de laatste minuut (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 89
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1969-05-27",
+     "pagina": 17,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048159021:mpeg21:a00170"
+    },
+    {
+     "krant": "De Volkskrant",
+     "datum": "1969-05-27",
+     "pagina": 23,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010848102:mpeg21:a0237"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1969-05-27",
+     "pagina": 16,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002842021:mpeg21:a00204"
+    },
+    {
+     "krant": "De Tijd",
+     "datum": "1969-05-27",
+     "pagina": 4,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011238657:mpeg21:a0180"
+    }
+   ],
+   "een_bron": true,
+   "status": "deels",
+   "opmerking": "De ontbrekende minuut van Weijs is niet te vinden; het moet tussen 81 en 89 zijn. De andere minuten staan alleen in DNL. \"In de laatste minuut\" kan ook 90 zijn; de bestaande 89 is gehandhaafd."
+  },
+  {
+   "datum": "1971-04-12",
+   "duel": "VVV-Venlo – Racing Club Heemstede",
+   "uitslag": "4-3",
+   "ruststand": "2-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Harrie Heijnen",
+     "ploeg": "VVV",
+     "minuut": 20,
+     "soort": "gewoon",
+     "tekst": "in de 20e minuut (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 20,
+      "Het Rotterdamsch Parool": 18
+     }
+    },
+    {
+     "stand": "2-0",
+     "stand_nu": "2-0",
+     "speler": "Eijden",
+     "ploeg": "VVV",
+     "minuut": 43,
+     "soort": "eigen doelpunt",
+     "tekst": "in de 43e minuut (DNL)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 43,
+      "Het Rotterdamsch Parool": 42
+     },
+     "maker_volgens_bronnen": "eigen doelpunt van Eijden, gehinderd door Verbong (alleen DNL); vijf andere kranten noemen Verbong"
+    },
+    {
+     "stand": "3-0",
+     "stand_nu": "3-0",
+     "speler": "Harrie Heijnen",
+     "ploeg": "VVV",
+     "minuut": 68,
+     "soort": "gewoon",
+     "tekst": "in de 68e minuut (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 68,
+      "Het Rotterdamsch Parool": 61
+     }
+    },
+    {
+     "stand": "3-1",
+     "stand_nu": "3-1",
+     "speler": "Ton Verschoor",
+     "ploeg": "Racing Club Heemstede",
+     "minuut": 70,
+     "soort": "gewoon",
+     "tekst": "twee minuten later (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 70,
+      "Het Rotterdamsch Parool": 65
+     }
+    },
+    {
+     "stand": "4-1",
+     "stand_nu": "4-1",
+     "speler": "Ves Jacobs",
+     "ploeg": "VVV",
+     "minuut": 75,
+     "soort": "gewoon",
+     "tekst": "in de 75e minuut (DNL)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "De Nieuwe Limburger": 75,
+      "Het Rotterdamsch Parool": 70
+     }
+    },
+    {
+     "stand": "4-2",
+     "stand_nu": "4-2",
+     "speler": "Ton Smit",
+     "ploeg": "Racing Club Heemstede",
+     "minuut": 76,
+     "soort": "gewoon",
+     "tekst": "76 en 79 min. Smit (Rotterdamsch Parool)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Het Rotterdamsch Parool": 76
+     }
+    },
+    {
+     "stand": "4-3",
+     "stand_nu": "4-3",
+     "speler": "Ton Smit",
+     "ploeg": "Racing Club Heemstede",
+     "minuut": 79,
+     "soort": "strafschop",
+     "tekst": "76 en 79 min. Smit (Rotterdamsch Parool)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Het Rotterdamsch Parool": 79
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Nieuwe Limburger",
+     "datum": "1971-04-13",
+     "pagina": 19,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMCC01:048182010:mpeg21:a00212"
+    },
+    {
+     "krant": "Het Rotterdamsch Parool",
+     "datum": "1971-04-13",
+     "pagina": 12,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMSARO03:259083037:mpeg21:a00167"
+    },
+    {
+     "krant": "De Volkskrant",
+     "datum": "1971-04-13",
+     "pagina": 13,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010848726:mpeg21:a0203"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1971-04-13",
+     "pagina": 15,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002869010:mpeg21:a00136"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": "SOORT WIJKT AF: de 4-2 was geen strafschop. DNL: Smit profiteerde van een foute terugspeelbal van Burhenne; De Volkskrant en HVV noemen maar één strafschop, de 4-3. (AD noemt juist de 3-1 een strafschop.) DNL en Rotterdamsch Parool lopen na rust 5 tot 7 minuten uiteen. Let op: de minuten van Smit komen uit het Parool-schema en de 4-1 uit DNL; in het Parool viel de 4-1 al in minuut 70."
+  },
+  {
+   "datum": "1971-09-19",
+   "duel": "FC Dordrecht – VVV-Venlo",
+   "uitslag": "1-1",
+   "ruststand": "0-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "0-1",
+     "speler": "Hennie Wijs",
+     "ploeg": "FC Dordrecht",
+     "minuut": 48,
+     "soort": "gewoon",
+     "tekst": "na drie minuten in de tweede helft (AD)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 48,
+      "Het Rotterdamsch Parool": 60
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Leber",
+     "ploeg": "VVV",
+     "minuut": 75,
+     "soort": "eigen doelpunt",
+     "tekst": "een kwartier voor tijd (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 75,
+      "Het Rotterdamsch Parool": 75
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1971-09-20",
+     "pagina": 17,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002868017:mpeg21:a00145"
+    },
+    {
+     "krant": "Het Rotterdamsch Parool",
+     "datum": "1971-09-20",
+     "pagina": 15,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=MMSARO03:259087017:mpeg21:a00207"
+    },
+    {
+     "krant": "De Volkskrant",
+     "datum": "1971-09-20",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010848886:mpeg21:a0142"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": "De 1-0 loopt uiteen: AD 48, Het (Rotterdamsch) Parool 60. Eigen doelpunt van Leber (DFC), uit een hoekschop van Van den Bergh."
+  },
+  {
+   "datum": "1972-04-03",
+   "duel": "VVV-Venlo – FC Dordrecht",
+   "uitslag": "1-1",
+   "ruststand": "0-1",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "0-1",
+     "speler": "Ton Vorstenbos",
+     "ploeg": "FC Dordrecht",
+     "minuut": 16,
+     "soort": "gewoon",
+     "tekst": "in de zestiende minuut (Het Vrije Volk)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Het Vrije Volk": 16,
+      "Trouw": 16,
+      "Het Parool": 16,
+      "Limburgsch Dagblad": 39
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Jan Verbong",
+     "ploeg": "VVV",
+     "minuut": 76,
+     "soort": "gewoon",
+     "tekst": "14 minuten voor tijd (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 76,
+      "Het Parool": 77,
+      "Trouw": 75
+     },
+     "maker_volgens_bronnen": "Verbong (LD, Het Parool, Leeuwarder Courant); Simons in Trouw, en Simons nam volgens HVV de hoekschop"
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1972-04-04",
+     "pagina": 20,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010957794:mpeg21:a0314"
+    },
+    {
+     "krant": "Het Parool",
+     "datum": "1972-04-04",
+     "pagina": 17,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010833441:mpeg21:a0291"
+    },
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1972-04-04",
+     "pagina": 15,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010555729:mpeg21:a0220"
+    },
+    {
+     "krant": "Trouw",
+     "datum": "1972-04-04",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010817982:mpeg21:a0222"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "LD zet de 0-1 pas in de 39ste minuut, drie andere kranten in de 16e. De verslagen in HVV en Trouw hebben dezelfde bron."
+  },
+  {
+   "datum": "1974-02-03",
+   "duel": "FC Den Bosch – VVV-Venlo",
+   "uitslag": "1-1",
+   "ruststand": "0-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "0-1",
+     "speler": "Ad Graaumans",
+     "ploeg": "FC Den Bosch",
+     "minuut": 65,
+     "soort": "strafschop",
+     "tekst": "65. Graaumans (strafschop) 1-0 (De Tijd)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Tijd": 65,
+      "De Waarheid": 65,
+      "Tubantia": 65,
+      "Trouw": 70
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Mikan Jovanovic",
+     "ploeg": "VVV",
+     "minuut": 80,
+     "soort": "gewoon",
+     "tekst": "tien minuten voor het einde (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 80,
+      "De Tijd": 80,
+      "De Waarheid": 80,
+      "Tubantia": 80,
+      "Trouw": 83
+     },
+     "maker_volgens_bronnen": "Jovanovic (AD, De Tijd, De Waarheid, De Volkskrant); Van der Weide in Tubantia en Trouw"
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "De Tijd",
+     "datum": "1974-02-04",
+     "pagina": 2,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011236404:mpeg21:a0150",
+     "groep": "persbureaulijst"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1974-02-04",
+     "pagina": 12,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002896003:mpeg21:a00119"
+    },
+    {
+     "krant": "De Waarheid",
+     "datum": "1974-02-04",
+     "pagina": 5,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010375157:mpeg21:a0084",
+     "groep": "persbureaulijst"
+    },
+    {
+     "krant": "Tubantia",
+     "datum": "1974-02-04",
+     "pagina": 16,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:003360003:mpeg21:a00153"
+    },
+    {
+     "krant": "Trouw",
+     "datum": "1974-02-04",
+     "pagina": 8,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010822878:mpeg21:a0150"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "Trouw heeft 70 en 83."
+  },
+  {
+   "datum": "1975-03-16",
+   "duel": "VVV-Venlo – SC Heerenveen",
+   "uitslag": "2-1",
+   "ruststand": "1-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Teun Kist",
+     "ploeg": "VVV",
+     "minuut": 31,
+     "soort": "eigen doelpunt",
+     "tekst": "31: Kist (eigen doel) 1-0 (De Telegraaf)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "De Telegraaf": 31,
+      "Trouw": 31,
+      "Nieuwsblad van het Noorden": 30
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Dirk Visser",
+     "ploeg": "SC Heerenveen",
+     "minuut": 49,
+     "soort": "gewoon",
+     "tekst": "in de 49ste minuut (Leeuwarder Courant)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Leeuwarder Courant": 49,
+      "Nieuwsblad van het Noorden": 49,
+      "De Telegraaf": 49,
+      "Trouw": 49
+     },
+     "maker_volgens_bronnen": "Visser (De Telegraaf, Trouw, Het Vrije Volk, Tubantia); beide noordelijke kranten noemen Zmiric"
+    },
+    {
+     "stand": "2-1",
+     "stand_nu": "2-1",
+     "speler": "Kees Jansen",
+     "ploeg": "VVV",
+     "minuut": 60,
+     "soort": "gewoon",
+     "tekst": "in de 60ste minuut (Nieuwsblad van het Noorden)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Nieuwsblad van het Noorden": 60,
+      "Leeuwarder Courant": 60,
+      "De Telegraaf": 60,
+      "Trouw": 60
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Nieuwsblad van het Noorden",
+     "datum": "1975-03-17",
+     "pagina": 13,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011017190:mpeg21:a0206"
+    },
+    {
+     "krant": "Leeuwarder Courant",
+     "datum": "1975-03-17",
+     "pagina": 13,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010619897:mpeg21:a0220"
+    },
+    {
+     "krant": "De Telegraaf",
+     "datum": "1975-03-17",
+     "pagina": "II",
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011198747:mpeg21:a0210",
+     "groep": "persbureaulijst"
+    },
+    {
+     "krant": "Trouw",
+     "datum": "1975-03-17",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010822703:mpeg21:a0198",
+     "groep": "persbureaulijst"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "MAKER VAN DE 1-1 ONZEKER: Leeuwarder Courant en Nieuwsblad van het Noorden beschrijven uitgebreid een goal van de Joegoslaaf Zmiric. De lijstjes met Visser lijken van een persbureau te komen. Eigen doelpunt van Teun Kist (Heerenveen)."
+  },
+  {
+   "datum": "1975-03-29",
+   "duel": "VVV-Venlo – NEC",
+   "uitslag": "1-1",
+   "ruststand": "0-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Jo Peters",
+     "ploeg": "VVV",
+     "minuut": 60,
+     "soort": "eigen doelpunt",
+     "tekst": "60. Jo Peeters (e.d.) 1-0 (Nieuwsblad van het Noorden)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Nieuwsblad van het Noorden": 60,
+      "Leeuwarder Courant": 60,
+      "Tubantia": 60,
+      "Algemeen Dagblad": 61
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Herman Gerdsen",
+     "ploeg": "NEC",
+     "minuut": 84,
+     "soort": "gewoon",
+     "tekst": "84. Gerdsen 1-1 (Nieuwsblad van het Noorden)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Nieuwsblad van het Noorden": 84,
+      "Leeuwarder Courant": 84,
+      "Tubantia": 84,
+      "Algemeen Dagblad": 84
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1975-04-01",
+     "pagina": 19,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002912001:mpeg21:a00128"
+    },
+    {
+     "krant": "Nieuwsblad van het Noorden",
+     "datum": "1975-04-01",
+     "pagina": 25,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011017259:mpeg21:a0294",
+     "groep": "persbureaulijst"
+    },
+    {
+     "krant": "Tubantia",
+     "datum": "1975-04-01",
+     "pagina": 18,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:003374001:mpeg21:a00151",
+     "groep": "persbureaulijst"
+    },
+    {
+     "krant": "Leeuwarder Courant",
+     "datum": "1975-04-01",
+     "pagina": 18,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010619909:mpeg21:a0285",
+     "groep": "persbureaulijst"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "Eigen doelpunt van Jo Peters (Peeters) van NEC. Let op: de return NEC-VVV van hetzelfde paasweekeinde werd ook 1-1, met Van Dinter en Priewe."
+  },
+  {
+   "datum": "1977-01-16",
+   "duel": "VVV-Venlo – NEC",
+   "uitslag": "1-1",
+   "ruststand": "0-1",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "0-1",
+     "speler": "Eugène Marijnissen",
+     "ploeg": "NEC",
+     "minuut": 35,
+     "soort": "gewoon",
+     "tekst": "in de 35e minuut (Trouw)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Trouw": 35,
+      "Limburgsch Dagblad": 36,
+      "Algemeen Dagblad": 36
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Jos Hendriks",
+     "ploeg": "VVV",
+     "minuut": 69,
+     "soort": "eigen doelpunt",
+     "tekst": "in de 69e minuut (Trouw)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Trouw": 69,
+      "Nieuwsblad van het Noorden": 69,
+      "Algemeen Dagblad": 69,
+      "Limburgsch Dagblad": 70
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1977-01-17",
+     "pagina": 13,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010563544:mpeg21:a0212"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1977-01-17",
+     "pagina": 15,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002928013:mpeg21:a00140"
+    },
+    {
+     "krant": "Trouw",
+     "datum": "1977-01-17",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010825724:mpeg21:a0152",
+     "groep": "persbureaulijst"
+    },
+    {
+     "krant": "Nieuwsblad van het Noorden",
+     "datum": "1977-01-17",
+     "pagina": 14,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011017755:mpeg21:a0229",
+     "groep": "persbureaulijst"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "Eigen doelpunt van Jos Hendriks (NEC). LD en AD hebben 36 voor de 0-1."
+  },
+  {
+   "datum": "1977-12-17",
+   "duel": "Go Ahead Eagles – VVV-Venlo",
+   "uitslag": "2-1",
+   "ruststand": "1-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "0-1",
+     "speler": "Cees van Kooten",
+     "ploeg": "Go Ahead Eagles",
+     "minuut": 45,
+     "soort": "gewoon",
+     "tekst": "in de extra speeltijd van de eerste helft (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 45,
+      "Leeuwarder Courant": 44
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Huib Janssen",
+     "ploeg": "VVV",
+     "minuut": 71,
+     "soort": "gewoon",
+     "tekst": "71. Janssen 1-1 (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 71,
+      "Leeuwarder Courant": 71,
+      "Het Parool": 71
+     }
+    },
+    {
+     "stand": "2-1",
+     "stand_nu": "1-2",
+     "speler": "Jan Groeneweg",
+     "ploeg": "Go Ahead Eagles",
+     "minuut": 76,
+     "soort": "gewoon",
+     "tekst": "veertien minuten voor tijd (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 76,
+      "Leeuwarder Courant": 76
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1977-12-19",
+     "pagina": 15,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002949016:mpeg21:a00159"
+    },
+    {
+     "krant": "Leeuwarder Courant",
+     "datum": "1977-12-19",
+     "pagina": 19,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010620701:mpeg21:a0257",
+     "groep": "persbureaulijst"
+    },
+    {
+     "krant": "Het Parool",
+     "datum": "1977-12-19",
+     "pagina": 13,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010839538:mpeg21:a0197"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1977-12-19",
+     "pagina": 16,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010959721:mpeg21:a0243"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "De 1-0 viel in blessuretijd (45+): volgens HVV duurde de eerste helft bijna vijf minuten langer. De persbureaulijst zegt 44."
+  },
+  {
+   "datum": "1979-08-19",
+   "duel": "VVV-Venlo – FC Vlaardingen",
+   "uitslag": "1-1",
+   "ruststand": "1-0",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Piet Pala",
+     "ploeg": "VVV",
+     "minuut": 31,
+     "soort": "gewoon",
+     "tekst": "in de 31ste minuut (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 31,
+      "Trouw": 31,
+      "Leeuwarder Courant": 31,
+      "Het Vrije Volk": 30
+     },
+     "maker_volgens_bronnen": "Pala (AD, Trouw, Leeuwarder Courant, De Volkskrant); HVV: eigen doelpunt van John Jansen, na een inzet van Pala"
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Peter Franken",
+     "ploeg": "FC Vlaardingen",
+     "minuut": 88,
+     "soort": "eigen doelpunt",
+     "tekst": "twee minuten voor het einde (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 88,
+      "Trouw": 88,
+      "Leeuwarder Courant": 88,
+      "Het Vrije Volk": 87
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1979-08-20",
+     "pagina": 16,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002958017:mpeg21:a00174"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1979-08-20",
+     "pagina": 17,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010960311:mpeg21:a0248"
+    },
+    {
+     "krant": "Trouw",
+     "datum": "1979-08-20",
+     "pagina": 8,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010825574:mpeg21:a0180",
+     "groep": "persbureaulijst"
+    },
+    {
+     "krant": "Leeuwarder Courant",
+     "datum": "1979-08-20",
+     "pagina": 18,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010621179:mpeg21:a0254",
+     "groep": "persbureaulijst"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "Eigen doelpunt van Peter Franken (VVV) bij de 1-1. HVV, met een eigen verslaggever, noemt ook de 1-0 een eigen doelpunt."
+  },
+  {
+   "datum": "1980-03-09",
+   "duel": "VVV-Venlo – FC Eindhoven",
+   "uitslag": "3-2",
+   "ruststand": "1-1",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Wagenaar",
+     "ploeg": "VVV",
+     "minuut": 21,
+     "soort": "eigen doelpunt",
+     "tekst": "21. Warnaar 1-0 (eigen doel) (Nieuwsblad van het Noorden)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Nieuwsblad van het Noorden": 21,
+      "De Volkskrant": 21,
+      "Leeuwarder Courant": 21,
+      "Limburgsch Dagblad": 22
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Martin Pepels",
+     "ploeg": "FC Eindhoven",
+     "minuut": 32,
+     "soort": "gewoon",
+     "tekst": "32. Pepels 1-1 (Nieuwsblad van het Noorden)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Nieuwsblad van het Noorden": 32,
+      "De Volkskrant": 32,
+      "Leeuwarder Courant": 32,
+      "Limburgsch Dagblad": 24
+     }
+    },
+    {
+     "stand": "2-1",
+     "stand_nu": "2-1",
+     "speler": "Ger van Rosmalen",
+     "ploeg": "VVV",
+     "minuut": 62,
+     "soort": "gewoon",
+     "tekst": "62. Rosmalen 2-1 (Nieuwsblad van het Noorden)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Nieuwsblad van het Noorden": 62,
+      "De Volkskrant": 62,
+      "Leeuwarder Courant": 62,
+      "Limburgsch Dagblad": 54
+     }
+    },
+    {
+     "stand": "2-2",
+     "stand_nu": "2-2",
+     "speler": "Jo Mulkens",
+     "ploeg": "FC Eindhoven",
+     "minuut": 70,
+     "soort": "gewoon",
+     "tekst": "70. Mulkens 2-2 (Nieuwsblad van het Noorden)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Nieuwsblad van het Noorden": 70,
+      "De Volkskrant": 70,
+      "Leeuwarder Courant": 70,
+      "Limburgsch Dagblad": 58
+     }
+    },
+    {
+     "stand": "3-2",
+     "stand_nu": "3-2",
+     "speler": "Henk Janssen",
+     "ploeg": "VVV",
+     "minuut": 73,
+     "soort": "gewoon",
+     "tekst": "73. Janssen 3-2 (Nieuwsblad van het Noorden)",
+     "een_bron": true,
+     "minuten_per_bron": {
+      "Nieuwsblad van het Noorden": 73,
+      "De Volkskrant": 73,
+      "Leeuwarder Courant": 73,
+      "Limburgsch Dagblad": 62
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1980-03-10",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010570838:mpeg21:a0185"
+    },
+    {
+     "krant": "Nieuwsblad van het Noorden",
+     "datum": "1980-03-10",
+     "pagina": 16,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011018977:mpeg21:a0277",
+     "groep": "persbureaulijst"
+    },
+    {
+     "krant": "De Volkskrant",
+     "datum": "1980-03-10",
+     "pagina": 14,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010879791:mpeg21:a0128",
+     "groep": "persbureaulijst"
+    },
+    {
+     "krant": "Leeuwarder Courant",
+     "datum": "1980-03-10",
+     "pagina": 17,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010621349:mpeg21:a0264",
+     "groep": "persbureaulijst"
+    }
+   ],
+   "een_bron": true,
+   "status": "gevonden (1 bron)",
+   "opmerking": "TWEE SCHEMA'S: minstens zes kranten drukken dezelfde persbureaulijst (21, 32, 62, 70, 73), wat als één bron telt. LD heeft 22, 24, 54, 58, 62 en beschrijft de 1-1 als \"precies twee minuten later\". Alleen de 1-0 is dus bevestigd. Eigen doelpunt van voorstopper Wagenaar (persbureau: \"Warnaar\"). LD noemt de maker van de 1-1 in de tekst Mario Pepels."
+  },
+  {
+   "datum": "1981-05-02",
+   "duel": "VVV-Venlo – Heracles Almelo",
+   "uitslag": "3-2",
+   "ruststand": "2-1",
+   "doelpunten": [
+    {
+     "stand": "0-1",
+     "stand_nu": "0-1",
+     "speler": "Cees van Ierssel",
+     "ploeg": "Heracles Almelo",
+     "minuut": 36,
+     "soort": "gewoon",
+     "tekst": "36. Van Iersel 0-1 (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 36,
+      "Nieuwsblad van het Noorden": 36,
+      "Trouw": 36,
+      "Leeuwarder Courant": 36
+     }
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Langhenkel",
+     "ploeg": "VVV",
+     "minuut": 37,
+     "soort": "eigen doelpunt",
+     "tekst": "37. Langhenkel 1-1 (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 37,
+      "Nieuwsblad van het Noorden": 37,
+      "Trouw": 37,
+      "Leeuwarder Courant": 37
+     }
+    },
+    {
+     "stand": "2-1",
+     "stand_nu": "2-1",
+     "speler": "Louis Burhenne",
+     "ploeg": "VVV",
+     "minuut": 39,
+     "soort": "gewoon",
+     "tekst": "39. Burhenne 2-1 (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 39,
+      "Nieuwsblad van het Noorden": 39,
+      "Trouw": 39,
+      "Leeuwarder Courant": 39
+     }
+    },
+    {
+     "stand": "2-2",
+     "stand_nu": "2-2",
+     "speler": "Hans Bossink",
+     "ploeg": "Heracles Almelo",
+     "minuut": 68,
+     "soort": "gewoon",
+     "tekst": "in de 68e minuut (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 68,
+      "Nieuwsblad van het Noorden": 68,
+      "Trouw": 68,
+      "Leeuwarder Courant": 68
+     }
+    },
+    {
+     "stand": "3-2",
+     "stand_nu": "3-2",
+     "speler": "Mario Verlijsdonk",
+     "ploeg": "VVV",
+     "minuut": 89,
+     "soort": "gewoon",
+     "tekst": "89. Verlijsdonk 3-2 (Nieuwsblad van het Noorden, Trouw)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Nieuwsblad van het Noorden": 89,
+      "Trouw": 89,
+      "Leeuwarder Courant": 90,
+      "Limburgsch Dagblad": 90
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1981-05-04",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010570911:mpeg21:a0187"
+    },
+    {
+     "krant": "Nieuwsblad van het Noorden",
+     "datum": "1981-05-04",
+     "pagina": 19,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:011008230:mpeg21:a0266",
+     "groep": "persbureaulijst"
+    },
+    {
+     "krant": "Trouw",
+     "datum": "1981-05-04",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010826233:mpeg21:a0201",
+     "groep": "persbureaulijst"
+    },
+    {
+     "krant": "Leeuwarder Courant",
+     "datum": "1981-05-04",
+     "pagina": 19,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010621698:mpeg21:a0309",
+     "groep": "persbureaulijst"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "De 3-2: 89 of 90. LD: het scorebord stond op 89 toen de aanval begon. Eigen doelpunt van Langhenkel (Heracles)."
+  },
+  {
+   "datum": "1981-08-15",
+   "duel": "VVV-Venlo – Excelsior",
+   "uitslag": "4-2",
+   "ruststand": "2-2",
+   "doelpunten": [
+    {
+     "stand": "1-0",
+     "stand_nu": "1-0",
+     "speler": "Peter Ressel",
+     "ploeg": "VVV",
+     "minuut": 15,
+     "soort": "gewoon",
+     "tekst": "15. 1-0 (Het Vrije Volk)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Het Vrije Volk": 15,
+      "Algemeen Dagblad": 14,
+      "Het Parool": 14,
+      "Limburgsch Dagblad": 16
+     },
+     "maker_volgens_bronnen": "Ressel (LD, AD, Het Parool); HVV noemt Mostert"
+    },
+    {
+     "stand": "1-1",
+     "stand_nu": "1-1",
+     "speler": "Frans Struis",
+     "ploeg": "Excelsior",
+     "minuut": 22,
+     "soort": "gewoon",
+     "tekst": "22. Struis 1-1 (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 22,
+      "Het Parool": 22,
+      "Het Vrije Volk": 22,
+      "Limburgsch Dagblad": 23
+     }
+    },
+    {
+     "stand": "1-2",
+     "stand_nu": "1-2",
+     "speler": "Graeme Rutjes",
+     "ploeg": "Excelsior",
+     "minuut": 39,
+     "soort": "gewoon",
+     "tekst": "39. Rutjes 1-2 (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 39,
+      "Het Parool": 39,
+      "Het Vrije Volk": 39,
+      "Limburgsch Dagblad": 40
+     }
+    },
+    {
+     "stand": "2-2",
+     "stand_nu": "2-2",
+     "speler": "Pattinama",
+     "ploeg": "VVV",
+     "minuut": 42,
+     "soort": "eigen doelpunt",
+     "tekst": "42. Pattinama 2-2 (eigen doel) (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 42,
+      "Het Parool": 42,
+      "Het Vrije Volk": 42,
+      "Limburgsch Dagblad": 43
+     }
+    },
+    {
+     "stand": "3-2",
+     "stand_nu": "3-2",
+     "speler": "Mario Verlijsdonk",
+     "ploeg": "VVV",
+     "minuut": 49,
+     "soort": "gewoon",
+     "tekst": "49. Verlijsdonk 3-2 (AD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Algemeen Dagblad": 49,
+      "Het Parool": 49,
+      "Het Vrije Volk": 49,
+      "Limburgsch Dagblad": 50
+     }
+    },
+    {
+     "stand": "4-2",
+     "stand_nu": "4-2",
+     "speler": "Bert Riether",
+     "ploeg": "VVV",
+     "minuut": 88,
+     "soort": "gewoon",
+     "tekst": "twee minuten voor tijd (LD)",
+     "een_bron": false,
+     "minuten_per_bron": {
+      "Limburgsch Dagblad": 88,
+      "Algemeen Dagblad": 88,
+      "Het Parool": 88,
+      "Het Vrije Volk": 87
+     }
+    }
+   ],
+   "bronnen": [
+    {
+     "krant": "Limburgsch Dagblad",
+     "datum": "1981-08-17",
+     "pagina": 11,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010570310:mpeg21:a0188"
+    },
+    {
+     "krant": "Algemeen Dagblad",
+     "datum": "1981-08-17",
+     "pagina": 15,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=KBPERS01:002973014:mpeg21:a00157",
+     "groep": "persbureaulijst"
+    },
+    {
+     "krant": "Het Vrije Volk",
+     "datum": "1981-08-17",
+     "pagina": 16,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ddd:010960923:mpeg21:a0513"
+    },
+    {
+     "krant": "Het Parool",
+     "datum": "1981-08-17",
+     "pagina": 10,
+     "link": "https://www.delpher.nl/nl/kranten/view?identifier=ABCDDD:010847236:mpeg21:a0135",
+     "groep": "persbureaulijst"
+    }
+   ],
+   "een_bron": false,
+   "status": "gevonden (2 bronnen)",
+   "opmerking": "De 1-0: AD en Het Parool 14, HVV 15, LD 16; 15 is het midden. Eigen doelpunt van Pattinama (Excelsior)."
+  }
+ ]
+}

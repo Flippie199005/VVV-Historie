@@ -1072,10 +1072,34 @@
      1
     ],
     "v": 1,
+    "f": "ed",
+    "m": "69"
+   }
+  ],
+  "note": "Marijnissen scoorde ongeveer tien minuten voor rust.",
+  "_minuten_ev_voor": [
+   {
+    "m": "35",
+    "p": "Eugène Marijnissen",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "p": "Hendriks",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
     "f": "ed"
    }
   ],
-  "note": "Marijnissen scoorde ongeveer tien minuten voor rust; de minuut van het eigen doelpunt van Hendriks is niet bekend."
+  "ht": "0-1",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): Eigen doelpunt van Jos Hendriks (NEC). LD en AD hebben 36 voor de 0-1."
  },
  "2026-12-04|Vitesse": {
   "ev": [
@@ -5142,7 +5166,36 @@
  "1977-12-17|Go Ahead Eagles": {
   "ev": [
    {
-    "m": null,
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Cees van Kooten",
+    "m": "45"
+   },
+   {
+    "m": "71",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Huib Janssen"
+   },
+   {
+    "m": "76",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Jan Groeneweg"
+   }
+  ],
+  "_ev_bron": "71 en 76: Algemeen Dagblad en Trouw; de 1-0 (45 of 44) verschilt en is niet ingevuld.",
+  "_minuten_ev_voor": [
+   {
     "s": [
      1,
      0
@@ -5169,7 +5222,9 @@
     "p": "Jan Groeneweg"
    }
   ],
-  "_ev_bron": "71 en 76: Algemeen Dagblad en Trouw; de 1-0 (45 of 44) verschilt en is niet ingevuld."
+  "ht": "1-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De 1-0 viel in blessuretijd (45+): volgens HVV duurde de eerste helft bijna vijf minuten langer. De persbureaulijst zegt 44."
  },
  "2012-05-13|SC Cambuur": {
   "ev": [
@@ -7469,7 +7524,6 @@
     "pn": "Dick Schenkel"
    },
    {
-    "m": null,
     "s": [
      4,
      1
@@ -7487,14 +7541,14 @@
     "p": "Bé Kuiper"
    },
    {
-    "m": null,
     "s": [
      5,
      2
     ],
     "v": 1,
+    "f": "pen",
     "pn": "Dick Schenkel",
-    "f": "pen"
+    "m": "86"
    }
   ],
   "ht": "3-1",
@@ -7502,7 +7556,72 @@
    "doelpunten"
   ],
   "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. De Telegraaf noemt als enige De Bruin voor de strafschop en verwisselt de makers van 2-0 en 3-0; Het Vrije Volk noemt Pascal voor de 2-0. 3-0 viel rond het halfuur, 4-1 binnen tien minuten na rust, 5-2 enkele minuten voor tijd. Minuut maar in één bron: 36 (Dick Schenkel), 85 (Bé Kuiper).",
-  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json",
+  "_minuten_ev_voor": [
+   {
+    "m": "8",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Uittenbosch"
+   },
+   {
+    "m": "13",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0,
+    "p": "Beuvink"
+   },
+   {
+    "m": "30",
+    "s": [
+     3,
+     0
+    ],
+    "v": 0,
+    "p": "Nienhuis"
+   },
+   {
+    "m": "36",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Dick Schenkel"
+   },
+   {
+    "s": [
+     4,
+     1
+    ],
+    "v": 0,
+    "p": "Nienhuis"
+   },
+   {
+    "m": "85",
+    "s": [
+     5,
+     1
+    ],
+    "v": 0,
+    "p": "Bé Kuiper"
+   },
+   {
+    "s": [
+     5,
+     2
+    ],
+    "v": 1,
+    "f": "pen",
+    "pn": "Dick Schenkel"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): Bij de 4-1 staat geen precieze minuut: het moet tussen 46 en 55 zijn. DNL noemt de strafschop \"enkele minuten voor het einde\"; minuut 86 volgt uit De Tijd (een minuut na de 5-1). DNL zet de 3-0 \"voor er een half uur was gespeeld\"."
  },
  "1964-11-29|Enschedese Boys": {
   "ev": [
@@ -7879,7 +7998,8 @@
    ]
   ],
   "d": "1969-05-26",
-  "_datum_bron": "Gespeeld op maandag 26-5-1969 (tweede Pinksterdag) volgens de kranten (aankondiging Alg. Dagblad 24-5-1969; verslagen van 27-5-1969: \"gistermiddag\"), Wikipedia (Tweede divisie 1968/69) en voetbalarchieven.nl; het clubarchief had 27-5-1969. Besluit Dave 22-12-2026."
+  "_datum_bron": "Gespeeld op maandag 26-5-1969 (tweede Pinksterdag) volgens de kranten (aankondiging Alg. Dagblad 24-5-1969; verslagen van 27-5-1969: \"gistermiddag\"), Wikipedia (Tweede divisie 1968/69) en voetbalarchieven.nl; het clubarchief had 27-5-1969. Besluit Dave 22-12-2026.",
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De ontbrekende minuut van Weijs is niet te vinden; het moet tussen 81 en 89 zijn. De andere minuten staan alleen in DNL. \"In de laatste minuut\" kan ook 90 zijn; de bestaande 89 is gehandhaafd. Makers volgens de kranten: 1-0: Evers (De Volkskrant, AD, Het Parool, De Tijd); DNL noemt Tiesselink; 1-1: Kooiman (DNL, De Volkskrant, AD, De Waarheid); De Tijd noemt Derix; 3-2: Weijs (DNL, De Volkskrant, Het Parool); AD noemt Kooiman, De Tijd noemt Jansen."
  },
  "1969-10-05|FC Wageningen": {
   "ev": [
@@ -8953,5 +9073,3226 @@
    }
   ],
   "_ev_bron": "Minuut 23 voor de 0-1 (gemaakt op 9-5-1993) in alle kranten van het krantenonderzoek (kranten_scoreverloop_1955_1993.json); het clubarchief had 22. Besluit Dave 22-12-2026."
+ },
+ "1964-02-02|Holland Sport": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Leen de Visser"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Leen de Visser",
+    "m": "85"
+   }
+  ],
+  "ht": "0-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): Holland Sport heet in de kranten SHS."
+ },
+ "1964-03-01|FC Den Bosch": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Frans de Bruin"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "pn": "Arie de Oude"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     0
+    ],
+    "pn": "Frans Derix"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Frans de Bruin",
+    "m": "44"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "pn": "Arie de Oude",
+    "m": "53"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     0
+    ],
+    "pn": "Frans Derix",
+    "m": "60"
+   }
+  ],
+  "ht": "1-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): FC Den Bosch heet hier nog BVV. LD laat in de tekst open wie de 3-0 maakte; AD, De Volkskrant en andere noemen Derix."
+ },
+ "1964-03-15|Excelsior": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Arie de Oude"
+   },
+   {
+    "v": 1,
+    "s": [
+     0,
+     2
+    ],
+    "pn": "Arie de Oude"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Arie de Oude",
+    "m": "44"
+   },
+   {
+    "v": 1,
+    "s": [
+     0,
+     2
+    ],
+    "pn": "Arie de Oude",
+    "m": "89"
+   }
+  ],
+  "ht": "0-1",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json):"
+ },
+ "1964-03-30|FC Vlaardingen": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Dick Schenkel"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Dick Schenkel",
+    "m": "55"
+   }
+  ],
+  "ht": "0-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De tegenstander heet in de kranten Fortuna Vlaardingen."
+ },
+ "1964-04-05|De Volewijckers": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Dick Schenkel"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Frits Kick"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     1
+    ],
+    "p": "Wout Schaft"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Dick Schenkel",
+    "m": "30"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Frits Kick",
+    "m": "35"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     1
+    ],
+    "p": "Wout Schaft",
+    "m": "51"
+   }
+  ],
+  "ht": "1-1",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De Tijd zet de 1-1 \"enige minuten\" na de 0-1, wat past bij minuut 35 maar geen eigen minuut geeft."
+ },
+ "1964-04-19|DHC": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Carol Schuurman"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Verhagen",
+    "m": "31"
+   }
+  ],
+  "ht": "0-1",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): MAKER WIJKT AF: vier kranten noemen invaller Verhagen. DNL: \"uit een dieptepass van Schuurman scoorde Verhagen\". Schuurman gaf dus de pass. Maker 0-1 Verhagen volgens De Nieuwe Limburger, AD, De Waarheid en De Tijd (alleen De Telegraaf: Schuurman). Makers volgens de kranten: 0-1: Verhagen (DNL, AD, De Waarheid, De Tijd); Schuurman alleen in De Telegraaf."
+ },
+ "1964-04-26|FC Eindhoven": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Toon Verhoeven"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     0
+    ],
+    "p": "Toon Verhoeven"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     0
+    ],
+    "p": "Ad Vermeer"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     1
+    ],
+    "pn": "Harrie Steegh"
+   },
+   {
+    "v": 0,
+    "s": [
+     4,
+     1
+    ],
+    "p": "Thieu Soers"
+   },
+   {
+    "v": 0,
+    "s": [
+     5,
+     1
+    ],
+    "p": "Toon Verhoeven"
+   },
+   {
+    "v": 0,
+    "s": [
+     6,
+     1
+    ],
+    "p": "Ad Vermeer"
+   },
+   {
+    "v": 0,
+    "s": [
+     7,
+     1
+    ],
+    "p": "Cor Bex"
+   },
+   {
+    "v": 0,
+    "s": [
+     8,
+     1
+    ],
+    "p": "Toon Verhoeven"
+   },
+   {
+    "v": 0,
+    "s": [
+     9,
+     1
+    ],
+    "p": "Hendrik Schalks"
+   },
+   {
+    "v": 0,
+    "s": [
+     10,
+     1
+    ],
+    "p": "Nico van Diessen"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Toon Verhoeven",
+    "m": "3"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     0
+    ],
+    "p": "Toon Verhoeven",
+    "m": "8"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     0
+    ],
+    "p": "Ad Vermeer",
+    "m": "30"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     1
+    ],
+    "pn": "Harrie Steegh",
+    "m": "43"
+   },
+   {
+    "v": 0,
+    "s": [
+     4,
+     1
+    ],
+    "p": "Thieu Soers"
+   },
+   {
+    "v": 0,
+    "s": [
+     5,
+     1
+    ],
+    "p": "Toon Verhoeven",
+    "m": "51"
+   },
+   {
+    "v": 0,
+    "s": [
+     6,
+     1
+    ],
+    "p": "Ad Vermeer",
+    "m": "53"
+   },
+   {
+    "v": 0,
+    "s": [
+     7,
+     1
+    ],
+    "p": "Cor Bex",
+    "m": "62"
+   },
+   {
+    "v": 0,
+    "s": [
+     8,
+     1
+    ],
+    "p": "Toon Verhoeven",
+    "m": "67"
+   },
+   {
+    "v": 0,
+    "s": [
+     9,
+     1
+    ],
+    "p": "Hendrik Schalks",
+    "m": "86"
+   },
+   {
+    "v": 0,
+    "s": [
+     10,
+     1
+    ],
+    "p": "Nico van Diessen",
+    "m": "88"
+   }
+  ],
+  "ht": "3-1",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De 14e minuut voor de 4-1 kan niet kloppen, want DNL zet de 5-1 in de 6e minuut na rust. Vermoedelijk een drukfout voor de 4e (minuut 49); met LD erbij kom je op circa 48. Daarom leeg gelaten. DNL zet de 9-1 en 10-1 allebei \"in de laatste minuut\". LD nagelezen op de paginascan."
+ },
+ "1964-05-07|Elinkwijk": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Bennie Slaats"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "pn": "Arie de Oude"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     1
+    ],
+    "p": "Tonnie Nieuwenhuys"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     1
+    ],
+    "pn": "Frans Derix"
+   },
+   {
+    "v": 1,
+    "s": [
+     4,
+     1
+    ],
+    "pn": "Bennie Slaats"
+   },
+   {
+    "v": 0,
+    "s": [
+     4,
+     2
+    ],
+    "p": "Tonnie Nieuwenhuys"
+   },
+   {
+    "v": 1,
+    "s": [
+     5,
+     2
+    ],
+    "pn": "Bennie Slaats"
+   },
+   {
+    "v": 1,
+    "s": [
+     6,
+     2
+    ],
+    "pn": "Frans de Bruin"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Bennie Slaats",
+    "m": "12"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "pn": "Arie de Oude",
+    "m": "32"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     1
+    ],
+    "p": "Tonnie Nieuwenhuys"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     1
+    ],
+    "pn": "Frans Derix",
+    "m": "64"
+   },
+   {
+    "v": 1,
+    "s": [
+     4,
+     1
+    ],
+    "pn": "Bennie Slaats",
+    "m": "72"
+   },
+   {
+    "v": 0,
+    "s": [
+     4,
+     2
+    ],
+    "p": "Tonnie Nieuwenhuys",
+    "m": "76"
+   },
+   {
+    "v": 1,
+    "s": [
+     5,
+     2
+    ],
+    "pn": "Bennie Slaats",
+    "m": "77"
+   },
+   {
+    "v": 1,
+    "s": [
+     6,
+     2
+    ],
+    "pn": "Frans de Bruin",
+    "m": "79"
+   }
+  ],
+  "ht": "2-0",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De 2-0 loopt uiteen: DNL 32, AD 24. De 6-2: DNL 79, AD 81."
+ },
+ "1964-05-10|Velox": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Freddy de Klein"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     0
+    ],
+    "p": "Willem van Hanegem"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     0
+    ],
+    "p": "Louis Lit"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Freddy de Klein",
+    "m": "3"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     0
+    ],
+    "p": "Willem van Hanegem",
+    "m": "68"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     0
+    ],
+    "p": "Louis Lit",
+    "m": "87"
+   }
+  ],
+  "ht": "1-0",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De Volkskrant zet de 1-0 na één minuut. DNL: Morelissen gaf de voorzet bij de 3-0. Makers volgens de kranten: 3-0: Lit (DNL, AD, De Volkskrant, De Telegraaf, De Waarheid); Het Parool noemt Morelissen."
+ },
+ "1964-05-18|Willem II": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "f": "pen",
+    "pn": "Jan van den Heuvel"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Frits Louer"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Arie de Oude"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     2
+    ],
+    "p": "Wim van Esch"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     3
+    ],
+    "p": "Willy Senders"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     4
+    ],
+    "p": "Willy Senders"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     5
+    ],
+    "p": "Frie Nouwens"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     5
+    ],
+    "pn": "Bennie Slaats"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     6
+    ],
+    "p": "Frie Nouwens"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "f": "pen",
+    "pn": "Jan van den Heuvel",
+    "m": "16"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Frits Louer",
+    "m": "38"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Arie de Oude",
+    "m": "43"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     2
+    ],
+    "p": "Wim van Esch",
+    "m": "75"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     3
+    ],
+    "p": "Willy Senders",
+    "m": "76"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     4
+    ],
+    "p": "Willy Senders",
+    "m": "81"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     5
+    ],
+    "p": "Frie Nouwens",
+    "m": "82"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     5
+    ],
+    "pn": "Bennie Slaats",
+    "m": "85"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     6
+    ],
+    "p": "Frie Nouwens",
+    "m": "87"
+   }
+  ],
+  "ht": "2-1",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De 1-1 verdeelt de bronnen: DNL en AD 38, HVV en LD 40. De 3-6: HVV 87, LD \"een paar minuten\" na de 85e, DNL \"in de laatste minuut\". LD zet beide goals van Senders binnen twee minuten na de 2-2. LD nagelezen op de paginascan."
+ },
+ "1964-09-20|RBC Roosendaal": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Bennie Slaats"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Piet Bruijninckx"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Bennie Slaats",
+    "m": "33"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Piet Bruijninckx",
+    "m": "65"
+   }
+  ],
+  "ht": "0-1",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): LD schrijft bij de 1-1 \"ruim 20 minuten\" na rust."
+ },
+ "1964-09-27|Willem II": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Willy Senders"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     2
+    ],
+    "p": "Frie Nouwens"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Willy Senders",
+    "m": "57"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     2
+    ],
+    "p": "Frie Nouwens",
+    "m": "89"
+   }
+  ],
+  "ht": "0-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json):"
+ },
+ "1964-10-04|Zwolsche Boys": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Frans Derix"
+   },
+   {
+    "v": 1,
+    "s": [
+     0,
+     2
+    ],
+    "pn": "Frans de Bruin"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Frans Derix",
+    "m": "15"
+   },
+   {
+    "v": 1,
+    "s": [
+     0,
+     2
+    ],
+    "pn": "Frans de Bruin",
+    "m": "42"
+   }
+  ],
+  "ht": "0-2",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De 0-2 loopt ver uiteen: DNL (speciale verslaggever) 42, LD \"na een half uur\"."
+ },
+ "1964-10-18|Alkmaar '54": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ]
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     0
+    ],
+    "p": "Paul Amara"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     0
+    ],
+    "p": "Paul Amara"
+   },
+   {
+    "v": 0,
+    "s": [
+     4,
+     0
+    ],
+    "p": "Piet Buis"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Paul Amara",
+    "m": "20"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     0
+    ],
+    "p": "Paul Amara",
+    "m": "28"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     0
+    ],
+    "p": "Paul Amara"
+   },
+   {
+    "v": 0,
+    "s": [
+     4,
+     0
+    ],
+    "p": "Piet Buis",
+    "m": "60"
+   }
+  ],
+  "ht": "3-0",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): ONTBREKENDE MAKER: de 1-0 is van Paul Amara, die voor rust een hattrick maakte. De Telegraaf zet de 2-0 tien minuten na de 1-0 (=30). De Waarheid zet de 4-0 in de 62e minuut. Rotterdamsch Parool bij de 1-0: VVV hield \"20 minuten stand\". DNL nagelezen op de paginascan. Maker 1-0 Paul Amara volgens alle geraadpleegde kranten. Makers volgens de kranten: 1-0: Paul Amara (alle geraadpleegde kranten)."
+ },
+ "1964-11-01|De Volewijckers": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Piet Boogaard"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     2
+    ],
+    "p": "Piet Boogaard"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Piet Boogaard",
+    "m": "43"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     2
+    ],
+    "p": "Piet Boogaard",
+    "m": "74"
+   }
+  ],
+  "ht": "0-1",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De Nieuwe Haarlemsche Courant drukt hetzelfde verslag af als DNL en telt dus niet als aparte bron. Voor de 0-1 heeft LD minuut 32, HVV 40."
+ },
+ "1964-11-15|Excelsior": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Jan Klaassens"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Piet Slui"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Cor de Meulemeester"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Jan Klaassens",
+    "m": "29"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Piet Slui",
+    "m": "35"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Cor de Meulemeester",
+    "m": "85"
+   }
+  ],
+  "ht": "1-1",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json):"
+ },
+ "1964-11-22|DHC": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Frans Derix"
+   },
+   {
+    "v": 1,
+    "s": [
+     0,
+     2
+    ],
+    "pn": "Frans Derix"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Frans Derix",
+    "m": "5"
+   },
+   {
+    "v": 1,
+    "s": [
+     0,
+     2
+    ],
+    "pn": "Frans Derix",
+    "m": "60"
+   }
+  ],
+  "ht": "0-1",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De 1-0 viel uit een directe vrije trap; Het Parool noemt het een strafschop, maar DNL, LD en De Tijd beschrijven een vrije trap langs het muurtje. De kop van DNL noemt \"Goals van Slaats en Derix\", maar in de tekst maakt Derix ze allebei."
+ },
+ "1964-12-06|Roda JC Kerkrade": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Piet Verbunt"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     2
+    ],
+    "p": "Herbert Kriescher"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     2
+    ],
+    "pn": "Cor de Meulemeester"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Piet Verbunt",
+    "m": "22"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     2
+    ],
+    "p": "Herbert Kriescher",
+    "m": "31"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     2
+    ],
+    "pn": "Cor de Meulemeester",
+    "m": "67"
+   }
+  ],
+  "ht": "0-2",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json):"
+ },
+ "1964-12-20|Holland Sport": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Henk de Visser"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Frans de Bruin"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     1
+    ],
+    "pn": "André Orval"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Cor de Meulemeester",
+    "m": "40"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Henk de Visser",
+    "m": "60"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Frans de Bruin",
+    "m": "69"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     1
+    ],
+    "pn": "André Orval",
+    "m": "87"
+   }
+  ],
+  "ht": "1-0",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De 3-1: DNL 87, LD vijf minuten voor het einde, AD en De Tijd \"vlak voor het einde\"."
+ },
+ "1965-01-10|Velox": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Willem van Hanegem"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     0
+    ],
+    "p": "Joop van Maurik"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     0
+    ],
+    "p": "Willem van Hanegem"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     1
+    ],
+    "pn": "Frans Derix"
+   },
+   {
+    "v": 0,
+    "s": [
+     4,
+     1
+    ],
+    "p": "Wim Adelaar"
+   },
+   {
+    "v": 0,
+    "s": [
+     5,
+     1
+    ],
+    "p": "Wim Adelaar"
+   },
+   {
+    "v": 1,
+    "s": [
+     5,
+     2
+    ],
+    "pn": "Jan Verbong"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Willem van Hanegem",
+    "m": "23"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     0
+    ],
+    "p": "Joop van Maurik",
+    "m": "44"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     0
+    ],
+    "p": "Willem van Hanegem",
+    "m": "62"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     1
+    ],
+    "pn": "Frans Derix",
+    "m": "67"
+   },
+   {
+    "v": 0,
+    "s": [
+     4,
+     1
+    ],
+    "p": "Wim Adelaar",
+    "m": "77"
+   },
+   {
+    "v": 0,
+    "s": [
+     5,
+     1
+    ],
+    "p": "Wim Adelaar",
+    "m": "79"
+   },
+   {
+    "v": 1,
+    "s": [
+     5,
+     2
+    ],
+    "pn": "Jan Verbong",
+    "m": "90"
+   }
+  ],
+  "ht": "2-0",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): Makers volgens de kranten: 3-0: Hanegem (DNL, AD, Het Parool, De Volkskrant); LD noemt Van Mourik."
+ },
+ "1965-01-24|NEC": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "f": "pen",
+    "p": "Theo van Doorneveld"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     0
+    ],
+    "p": "Ben Zweers"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     0
+    ],
+    "p": "Ben Werts"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     1
+    ],
+    "f": "pen",
+    "pn": "Dick Schenkel"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     2
+    ],
+    "pn": "Frans Derix"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     3
+    ],
+    "pn": "Frans Derix"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "f": "pen",
+    "p": "Theo van Doorneveld",
+    "m": "47"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     0
+    ],
+    "p": "Ben Zweers",
+    "m": "55"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     0
+    ],
+    "p": "Ben Werts",
+    "m": "56"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     1
+    ],
+    "f": "pen",
+    "pn": "Dick Schenkel",
+    "m": "70"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     2
+    ],
+    "pn": "Frans Derix",
+    "m": "75"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     3
+    ],
+    "pn": "Frans Derix",
+    "m": "80"
+   }
+  ],
+  "ht": "0-0",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): LD zet alle goals 5 minuten eerder dan DNL en De Tijd (0-2 na 50, 3-3 na 75). De Telegraaf (\"10 minuten na de rust praktisch zeker\") past beter bij DNL. De Tijd nagelezen op de paginascan."
+ },
+ "1965-02-07|RBC Roosendaal": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Dick Schenkel"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "pn": "Jan Verbong"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     0
+    ],
+    "pn": "Dick Schenkel"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Dick Schenkel",
+    "m": "27"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "pn": "Jan Verbong"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     0
+    ],
+    "pn": "Dick Schenkel",
+    "m": "77"
+   }
+  ],
+  "ht": "1-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De 1-0: drie kranten 27, twee (LD, AD) 22. De 2-0 viel vlak na rust, zonder minuut. De verslagen in De Telegraaf en LD lijken van dezelfde correspondent."
+ },
+ "1965-03-07|Alkmaar '54": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Wim Visser"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     2
+    ],
+    "p": "Piet Buis"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     3
+    ],
+    "p": "Piet Buis"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     3
+    ],
+    "pn": "Jan Verbong"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Wim Visser",
+    "m": "5"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     2
+    ],
+    "p": "Piet Buis",
+    "m": "70"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     3
+    ],
+    "p": "Piet Buis",
+    "m": "80"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     3
+    ],
+    "pn": "Jan Verbong",
+    "m": "82"
+   }
+  ],
+  "ht": "0-1",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): LD geeft ook 25 en 35 minuten, maar zegt er niet bij dat het om de tweede helft gaat; HVV en DNL bevestigen dat de ruststand 0-1 was. De Nieuwe Haarlemsche Courant heeft hetzelfde verslag als DNL. Makers volgens de kranten: 0-2: Buis (DNL, LD); Het Vrije Volk noemt Van Rijssel, die volgens DNL de voorzet gaf."
+ },
+ "1965-03-21|De Volewijckers": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "André Orval"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Wout Schaft"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "André Orval",
+    "m": "85"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Wout Schaft",
+    "m": "87"
+   }
+  ],
+  "ht": "0-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): DNL en de Nieuwe Haarlemsche Courant zetten beide goals 2 minuten eerder. De 0-1 viel uit een vrije trap."
+ },
+ "1965-03-28|SC Veendam": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Jan Boelens"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     2
+    ],
+    "p": "Piet van Dam"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Jan Boelens",
+    "m": "60"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     2
+    ],
+    "p": "Piet van Dam",
+    "m": "69"
+   }
+  ],
+  "ht": "0-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De 0-2: AD en HVV los van elkaar 69; DNL en Nieuwsblad van het Noorden (zelfde verslag) 80. De Telegraaf zet de rust ten onrechte na de 0-1."
+ },
+ "1965-04-11|DHC": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Dick Schenkel"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Dick Schenkel",
+    "m": "42"
+   }
+  ],
+  "ht": "1-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): In de lopende tekst van DNL staat dat het publiek \"tot de 24e minuut\" moest wachten; de samenvatting eronder geeft 42. AD (41) en De Volkskrant (\"kort vóór rust\") steunen 42."
+ },
+ "1965-04-17|Enschedese Boys": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Hans Roordink"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Frans Derix"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Hans Roordink",
+    "m": "58"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Frans Derix",
+    "m": "73"
+   }
+  ],
+  "ht": "0-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json):"
+ },
+ "1965-04-25|FC Volendam": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Wim Kras"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Frans Derix"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Frans Derix"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     2
+    ],
+    "p": "Dick Sier"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Wim Kras",
+    "m": "2"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Frans Derix",
+    "m": "16"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Frans Derix",
+    "m": "26"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     2
+    ],
+    "p": "Dick Sier",
+    "m": "79"
+   }
+  ],
+  "ht": "2-1",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): LD nagelezen op de paginascan."
+ },
+ "1965-05-02|Holland Sport": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "v": 1,
+    "s": [
+     0,
+     2
+    ],
+    "pn": "Jan Verbong"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Cor de Meulemeester",
+    "m": "30"
+   },
+   {
+    "v": 1,
+    "s": [
+     0,
+     2
+    ],
+    "pn": "Jan Verbong",
+    "m": "75"
+   }
+  ],
+  "ht": "0-1",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): Beide minuten zijn bij benadering. AD zet de 0-1 \"vlak voor de rust\", dus later dan DNL."
+ },
+ "1965-09-26|FC Volendam": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Dick Tol"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     0
+    ],
+    "p": "Dick Sier"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "André Orval"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     1
+    ],
+    "p": "Johan Pelk"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Dick Tol",
+    "m": "70"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     0
+    ],
+    "p": "Dick Sier",
+    "m": "71"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "André Orval",
+    "m": "75"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     1
+    ],
+    "p": "Johan Pelk",
+    "m": "85"
+   }
+  ],
+  "ht": "0-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): MAKER VAN DE 2-1 ONZEKER: beide Limburgse kranten en twee landelijke noemen Derix, niet Orval (DNL: \"via een voorzet van Sleeven … een voltreffer van Derix\"). Makers volgens de kranten: 2-1: Derix (DNL, LD, Algemeen Handelsblad, Het Parool); Orval in Nieuwe Haarlemsche Courant, De Tijd en Het Vrije Volk; Schenkel in AD."
+ },
+ "1967-04-23|Zwolsche Boys": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Jan Verbong"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "f": "ed"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     1
+    ],
+    "p": "Henk Ras"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     1
+    ],
+    "pn": "Frans Derix"
+   },
+   {
+    "v": 1,
+    "s": [
+     4,
+     1
+    ],
+    "pn": "Jan Klaassens"
+   },
+   {
+    "v": 1,
+    "s": [
+     5,
+     1
+    ],
+    "pn": "Frans Derix"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Jan Verbong",
+    "m": "5"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "f": "ed"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     1
+    ],
+    "p": "Henk Ras"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     1
+    ],
+    "pn": "Frans Derix"
+   },
+   {
+    "v": 1,
+    "s": [
+     4,
+     1
+    ],
+    "pn": "Jan Klaassens"
+   },
+   {
+    "v": 1,
+    "s": [
+     5,
+     1
+    ],
+    "pn": "Frans Derix",
+    "m": "88"
+   }
+  ],
+  "ht": "2-1",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): MAKERS WIJKEN AF: volgens DNL gaf Verbong de pass en scoorde Nijholt de 1-0; de 2-1 kwam van Henstra. Het eigen doelpunt is van Rigter. De Waarheid zet de 3-1 nog voor rust, de andere kranten na rust. AD geeft een andere volgorde (3-1 Klaassens, 4-1 Verbong, 5-1 Derix). Makers volgens de kranten: 1-0: Nijholt (DNL, De Waarheid); Verbong in De Volkskrant, AD en Het Parool; 2-1: Henstra (DNL, De Waarheid); Ras in De Volkskrant, AD en Het Parool."
+ },
+ "1967-09-17|FC Den Bosch": {
+  "_minuten_ev_voor": [
+   {
+    "p": "Jan Hoefs",
+    "v": 0,
+    "s": [
+     0,
+     1
+    ]
+   },
+   {
+    "m": "53",
+    "p": "Ben Tinus",
+    "v": 0,
+    "s": [
+     0,
+     2
+    ]
+   }
+  ],
+  "ev": [
+   {
+    "p": "Ben Tinus",
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "m": "53"
+   },
+   {
+    "m": "78",
+    "p": "Jan Hoefs",
+    "v": 0,
+    "s": [
+     0,
+     2
+    ]
+   }
+  ],
+  "ht": "0-0",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): VOLGORDE WIJKT AF: alle geraadpleegde kranten hebben 0-1 Tinus en 0-2 Hoefs, dus andersom dan bij \"nu\". De 0-2: DNL 78, LD 75. LD nagelezen op de paginascan. Volgorde volgens De Nieuwe Limburger en Limburgsch Dagblad: 0-1 Tinus (53), 0-2 Hoefs (78)."
+ },
+ "1968-05-23|Velox": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Ton van Elst"
+   },
+   {
+    "v": 1,
+    "s": [
+     0,
+     2
+    ],
+    "f": "pen",
+    "pn": "Sef Horsels"
+   },
+   {
+    "v": 1,
+    "s": [
+     0,
+     3
+    ],
+    "f": "ed"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     0,
+     1
+    ],
+    "pn": "Ton van Elst",
+    "m": "45"
+   },
+   {
+    "v": 1,
+    "s": [
+     0,
+     2
+    ],
+    "f": "pen",
+    "pn": "Sef Horsels",
+    "m": "80"
+   },
+   {
+    "v": 1,
+    "s": [
+     0,
+     3
+    ],
+    "f": "ed",
+    "m": "83"
+   }
+  ],
+  "ht": "0-1",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): AD zet de 0-1 \"vlak voor rust\", zonder minuut. Minuut 83 is een optelsom: 80 uit AD plus drie minuten uit DNL. Eigen doelpunt van Wim Pot (Velox)."
+ },
+ "1968-06-03|AZ": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Siem Tijm"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     2
+    ],
+    "p": "Gerard Vredenburg"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     3
+    ],
+    "p": "Piet Ouderland"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     3
+    ],
+    "pn": "Frans Derix"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Dekker",
+    "m": "10"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     2
+    ],
+    "p": "Gerard Vredenburg",
+    "m": "52"
+   },
+   {
+    "v": 0,
+    "s": [
+     0,
+     3
+    ],
+    "p": "Piet Ouderland",
+    "m": "54"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     3
+    ],
+    "pn": "Frans Derix",
+    "m": "90"
+   }
+  ],
+  "ht": "0-1",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): MAKER WIJKT AF: vier kranten geven de 0-1 aan Dekker. Maker 0-1 Dekker volgens De Nieuwe Limburger, De Tijd, AD en De Telegraaf (alleen De Volkskrant: Tijm). Makers volgens de kranten: 0-1: Dekker (DNL, De Tijd, AD, De Telegraaf); Tijm alleen in De Volkskrant."
+ },
+ "1968-12-01|ZFC": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Abe van den Ban"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Don Burhenne"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     1
+    ],
+    "p": "Jan Beelen"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     1
+    ],
+    "f": "pen",
+    "p": "Jan Brouwer"
+   },
+   {
+    "v": 0,
+    "s": [
+     4,
+     1
+    ],
+    "f": "ed"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Abe van den Ban",
+    "m": "3"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Don Burhenne",
+    "m": "31"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     1
+    ],
+    "p": "Jan Beelen",
+    "m": "40"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     1
+    ],
+    "f": "pen",
+    "p": "Jan Brouwer",
+    "m": "43"
+   },
+   {
+    "v": 0,
+    "s": [
+     4,
+     1
+    ],
+    "f": "ed",
+    "m": "64"
+   }
+  ],
+  "ht": "3-1",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): MAKER VAN DE 1-1 ONZEKER: Burhenne of Wijnands, drie tegen drie. LD zet de 2-1 na een half uur en de 4-1 \"kort voor het einde\"; DNL zet de 4-1 \"een half uur voor tijd\". AD geeft als ruststand 2-1, de rest 3-1. Trouw nagelezen op de paginascan. Makers volgens de kranten: 1-1: Burhenne (DNL, De Volkskrant, Het Vrije Volk); Wijnands in LD, AD en Trouw."
+ },
+ "1971-04-12|Racing Club Heemstede": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Harrie Heijnen"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "f": "ed"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     0
+    ],
+    "pn": "Harrie Heijnen"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     1
+    ],
+    "p": "Ton Verschoor"
+   },
+   {
+    "v": 1,
+    "s": [
+     4,
+     1
+    ],
+    "pn": "Ves Jacobs"
+   },
+   {
+    "v": 0,
+    "s": [
+     4,
+     2
+    ],
+    "f": "pen",
+    "p": "Ton Smit"
+   },
+   {
+    "v": 0,
+    "s": [
+     4,
+     3
+    ],
+    "f": "pen",
+    "p": "Ton Smit"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Harrie Heijnen",
+    "m": "20"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     0
+    ],
+    "pn": "Jan Verbong",
+    "m": "43"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     0
+    ],
+    "pn": "Harrie Heijnen",
+    "m": "68"
+   },
+   {
+    "v": 0,
+    "s": [
+     3,
+     1
+    ],
+    "p": "Ton Verschoor",
+    "m": "70"
+   },
+   {
+    "v": 1,
+    "s": [
+     4,
+     1
+    ],
+    "pn": "Ves Jacobs",
+    "m": "75"
+   },
+   {
+    "v": 0,
+    "s": [
+     4,
+     2
+    ],
+    "p": "Ton Smit",
+    "m": "76"
+   },
+   {
+    "v": 0,
+    "s": [
+     4,
+     3
+    ],
+    "f": "pen",
+    "p": "Ton Smit",
+    "m": "79"
+   }
+  ],
+  "ht": "2-0",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "lu": [
+   [
+    "Piet Schroemges",
+    1
+   ],
+   [
+    "Huub Vercoulen",
+    1
+   ],
+   [
+    "Jacques Hermans",
+    1
+   ],
+   [
+    "Huub Schuurs",
+    1
+   ],
+   [
+    "Harald Stoter",
+    1
+   ],
+   [
+    "André Orval",
+    1
+   ],
+   [
+    "Don Burhenne",
+    1
+   ],
+   [
+    "Jos Simons",
+    1
+   ],
+   [
+    "Harrie Heijnen",
+    1,
+    2
+   ],
+   [
+    "Ves Jacobs",
+    1,
+    1
+   ],
+   [
+    "Jan Verbong",
+    1,
+    1
+   ]
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): SOORT WIJKT AF: de 4-2 was geen strafschop. DNL: Smit profiteerde van een foute terugspeelbal van Burhenne; De Volkskrant en HVV noemen maar één strafschop, de 4-3. (AD noemt juist de 3-1 een strafschop.) DNL en Rotterdamsch Parool lopen na rust 5 tot 7 minuten uiteen. Let op: de minuten van Smit komen uit het Parool-schema en de 4-1 uit DNL; in het Parool viel de 4-1 al in minuut 70. Maker 2-0 Verbong volgens vijf kranten (alleen De Nieuwe Limburger: eigen doelpunt Van Eijden, gehinderd door Verbong); 4-2 geen strafschop, alleen de 4-3. Makers volgens de kranten: 2-0: eigen doelpunt van Eijden, gehinderd door Verbong (alleen DNL); vijf andere kranten noemen Verbong."
+ },
+ "1971-09-19|FC Dordrecht": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Hennie Wijs"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "f": "ed"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "p": "Hennie Wijs",
+    "m": "48"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "f": "ed",
+    "m": "75"
+   }
+  ],
+  "ht": "0-0",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De 1-0 loopt uiteen: AD 48, Het (Rotterdamsch) Parool 60. Eigen doelpunt van Leber (DFC), uit een hoekschop van Van den Bergh."
+ },
+ "1972-04-03|FC Dordrecht": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Ton Vorstenbos"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Jan Verbong"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Ton Vorstenbos",
+    "m": "16"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Jan Verbong",
+    "m": "76"
+   }
+  ],
+  "ht": "0-1",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): LD zet de 0-1 pas in de 39ste minuut, drie andere kranten in de 16e. De verslagen in HVV en Trouw hebben dezelfde bron. Makers volgens de kranten: 1-1: Verbong (LD, Het Parool, Leeuwarder Courant); Simons in Trouw, en Simons nam volgens HVV de hoekschop."
+ },
+ "1974-02-03|FC Den Bosch": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "f": "pen",
+    "p": "Ad Graaumans"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Mikan Jovanovic"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     1,
+     0
+    ],
+    "f": "pen",
+    "p": "Ad Graaumans",
+    "m": "65"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "pn": "Mikan Jovanovic",
+    "m": "80"
+   }
+  ],
+  "ht": "0-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): Trouw heeft 70 en 83. Makers volgens de kranten: 1-1: Jovanovic (AD, De Tijd, De Waarheid, De Volkskrant); Van der Weide in Tubantia en Trouw."
+ },
+ "1975-03-16|SC Heerenveen": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "f": "ed"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Dirk Visser"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Kees Jansen"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "f": "ed",
+    "m": "31"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Dirk Visser",
+    "m": "49"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Kees Jansen",
+    "m": "60"
+   }
+  ],
+  "ht": "1-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): MAKER VAN DE 1-1 ONZEKER: Leeuwarder Courant en Nieuwsblad van het Noorden beschrijven uitgebreid een goal van de Joegoslaaf Zmiric. De lijstjes met Visser lijken van een persbureau te komen. Eigen doelpunt van Teun Kist (Heerenveen). Makers volgens de kranten: 1-1: Visser (De Telegraaf, Trouw, Het Vrije Volk, Tubantia); beide noordelijke kranten noemen Zmiric."
+ },
+ "1975-03-29|NEC": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "f": "ed"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Herman Gerdsen"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "f": "ed",
+    "m": "60"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Herman Gerdsen",
+    "m": "84"
+   }
+  ],
+  "ht": "0-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): Eigen doelpunt van Jo Peters (Peeters) van NEC. Let op: de return NEC-VVV van hetzelfde paasweekeinde werd ook 1-1, met Van Dinter en Priewe."
+ },
+ "1979-08-19|FC Vlaardingen": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Piet Pala"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "f": "ed"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Piet Pala",
+    "m": "31"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "f": "ed",
+    "m": "88"
+   }
+  ],
+  "ht": "1-0",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): Eigen doelpunt van Peter Franken (VVV) bij de 1-1. HVV, met een eigen verslaggever, noemt ook de 1-0 een eigen doelpunt. Makers volgens de kranten: 1-0: Pala (AD, Trouw, Leeuwarder Courant, De Volkskrant); HVV: eigen doelpunt van John Jansen, na een inzet van Pala."
+ },
+ "1980-03-09|FC Eindhoven": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "f": "ed"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Martin Pepels"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Ger van Rosmalen"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     2
+    ],
+    "p": "Jo Mulkens"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     2
+    ],
+    "pn": "Henk Janssen"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "f": "ed",
+    "m": "21"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Martin Pepels",
+    "m": "32"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Ger van Rosmalen",
+    "m": "62"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     2
+    ],
+    "p": "Jo Mulkens",
+    "m": "70"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     2
+    ],
+    "pn": "Henk Janssen",
+    "m": "73"
+   }
+  ],
+  "ht": "1-1",
+  "_minuten_ht": 1,
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): TWEE SCHEMA'S: minstens zes kranten drukken dezelfde persbureaulijst (21, 32, 62, 70, 73), wat als één bron telt. LD heeft 22, 24, 54, 58, 62 en beschrijft de 1-1 als \"precies twee minuten later\". Alleen de 1-0 is dus bevestigd. Eigen doelpunt van voorstopper Wagenaar (persbureau: \"Warnaar\"). LD noemt de maker van de 1-1 in de tekst Mario Pepels."
+ },
+ "1981-05-02|Heracles Almelo": {
+  "_minuten_ev_voor": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Cees van Ierssel"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "f": "ed"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Louis Burhenne"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     2
+    ],
+    "p": "Hans Bossink"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     2
+    ],
+    "pn": "Mario Verlijsdonk"
+   }
+  ],
+  "ev": [
+   {
+    "v": 0,
+    "s": [
+     0,
+     1
+    ],
+    "p": "Cees van Ierssel",
+    "m": "36"
+   },
+   {
+    "v": 1,
+    "s": [
+     1,
+     1
+    ],
+    "f": "ed",
+    "m": "37"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     1
+    ],
+    "pn": "Louis Burhenne",
+    "m": "39"
+   },
+   {
+    "v": 0,
+    "s": [
+     2,
+     2
+    ],
+    "p": "Hans Bossink",
+    "m": "68"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     2
+    ],
+    "pn": "Mario Verlijsdonk",
+    "m": "89"
+   }
+  ],
+  "ht": "2-1",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De 3-2: 89 of 90. LD: het scorebord stond op 89 toen de aanval begon. Eigen doelpunt van Langhenkel (Heracles)."
+ },
+ "1981-08-15|Excelsior": {
+  "_minuten_ev_voor": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Peter Ressel"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Frans Struis"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     2
+    ],
+    "p": "Graeme Rutjes"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     2
+    ],
+    "f": "ed"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     2
+    ],
+    "pn": "Mario Verlijsdonk"
+   },
+   {
+    "v": 1,
+    "s": [
+     4,
+     2
+    ],
+    "pn": "Bert Riether"
+   }
+  ],
+  "ev": [
+   {
+    "v": 1,
+    "s": [
+     1,
+     0
+    ],
+    "pn": "Peter Ressel",
+    "m": "15"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     1
+    ],
+    "p": "Frans Struis",
+    "m": "22"
+   },
+   {
+    "v": 0,
+    "s": [
+     1,
+     2
+    ],
+    "p": "Graeme Rutjes",
+    "m": "39"
+   },
+   {
+    "v": 1,
+    "s": [
+     2,
+     2
+    ],
+    "f": "ed",
+    "m": "42"
+   },
+   {
+    "v": 1,
+    "s": [
+     3,
+     2
+    ],
+    "pn": "Mario Verlijsdonk",
+    "m": "49"
+   },
+   {
+    "v": 1,
+    "s": [
+     4,
+     2
+    ],
+    "pn": "Bert Riether",
+    "m": "88"
+   }
+  ],
+  "ht": "2-2",
+  "_minuten_ht": 1,
+  "_minuten_bron": "Doelpuntminuten uit het krantenonderzoek (kranten_minuten_deel5.json): De 1-0: AD en Het Parool 14, HVV 15, LD 16; 15 is het midden. Eigen doelpunt van Pattinama (Excelsior). Makers volgens de kranten: 1-0: Ressel (LD, AD, Het Parool); HVV noemt Mostert."
  }
 }
