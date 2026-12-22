@@ -2014,8 +2014,8 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 
 **Af**
 - **Portret Gerrit Schencke (Gerhard Schenke)** (22-12-2026, aangeleverd): `b3310`, soort `portret`, datum onbekend (leeg), bron
-  "SKV Regensburg, clubblad/PDF" met `bron_url` naar de PDF, als hoofdbeeld gekoppeld aan `gerrit-schencke`. Status `wacht_op_rechten`:
-  een beeld van een Duitse clubsite valt niet onder de toestemmingen in AFSPRAKEN (*Inhoud en media*), dus nog niet op de site. Bestand
+  "SKV Regensburg, clubblad/PDF" met `bron_url` naar de PDF, als hoofdbeeld gekoppeld aan `gerrit-schencke`. Eerst `wacht_op_rechten`
+  (Duitse clubsite, buiten de toestemmingen in AFSPRAKEN); publicatie op besluit Dave 22-12-2026, nu zijn profielfoto. Bestand
   in `site/foto/` (kan later met "Beelden uit site/foto naar R2").
 - **Kampioensplaat 1922-23, profielfoto's, opstellingen Sportclub Venlo '54 en logo's Ajax/PSV/FC Omniworld** (22-12-2026, aangeleverd
   uit een privécollectie). Nieuwe beelden staan als webversie in `site/foto/` (geen R2-sleutels hier); later kan de workflow "Beelden uit
@@ -2332,8 +2332,6 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
-- **Dave – rechten portret Gerrit Schencke (`b3310`):** komt uit een PDF van SKV Regensburg. Toestemming van SKV Regensburg vragen (of
-  besluiten dat het mag); daarna haal ik `wacht_op_rechten` weg en wordt het zijn profielfoto.
 - **Dave – logo FC Wageningen (21-12-2026):** het logo zegt "WVV". Volgens nl.wikipedia is FC Wageningen pas in 1978 opgericht, toen de
   proftak van WVV Wageningen een aparte stichting werd; daarvoor speelde VVV dus tegen WVV. Gold dit WVV-logo ook voor FC Wageningen
   (1978-1992), of alleen tot 1977-78? Nu standaardlogo voor alle seizoenen (1966-67 t/m 1990-91). Heeft Dave ook een logo van FC Wageningen
