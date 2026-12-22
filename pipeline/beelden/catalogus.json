@@ -96859,8 +96859,8 @@
   },
   {
    "id": "b3322",
-   "bestand": "foto/rene-eijer-vvv-1987-88.jpg",
-   "thumb": "foto/rene-eijer-vvv-1987-88_t.jpg",
+   "bestand": "web/b3322.jpg",
+   "thumb": "thumb/b3322.jpg",
    "soort": "portret",
    "bijschrift": "René Eijer in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -96877,12 +96877,20 @@
      "type": "seizoen",
      "id": "1987-1988"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3322.jpg",
+   "sha256": "7918e8ca9b89ccab38eeb8ffa92214442fc20f69a09aa0949a81d97a17a74630",
+   "formaat": {
+    "breed": 474,
+    "hoog": 708
+   },
+   "aangeleverd_als": "foto/rene-eijer-vvv-1987-88.jpg"
   },
   {
    "id": "b3323",
-   "bestand": "foto/frank-berghuis-vvv-1986-88.jpg",
-   "thumb": "foto/frank-berghuis-vvv-1986-88_t.jpg",
+   "bestand": "web/b3323.jpg",
+   "thumb": "thumb/b3323.jpg",
    "soort": "portret",
    "bijschrift": "Frank Berghuis in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -96903,12 +96911,20 @@
      "type": "seizoen",
      "id": "1987-1988"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3323.jpg",
+   "sha256": "18a5b670ec379207124051f11aec117428ec9d66f85f9cb87e79358c0ba32753",
+   "formaat": {
+    "breed": 472,
+    "hoog": 707
+   },
+   "aangeleverd_als": "foto/frank-berghuis-vvv-1986-88.jpg"
   },
   {
    "id": "b3324",
-   "bestand": "foto/bert-verhagen-vvv-1986-88.jpg",
-   "thumb": "foto/bert-verhagen-vvv-1986-88_t.jpg",
+   "bestand": "web/b3324.jpg",
+   "thumb": "thumb/b3324.jpg",
    "soort": "portret",
    "bijschrift": "Bert Verhagen in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -96929,7 +96945,15 @@
      "type": "seizoen",
      "id": "1987-1988"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3324.jpg",
+   "sha256": "046862abc0323dbfb01745f4bb34562047ba0dfb29adcdd9e1ba06dfbf5c5a94",
+   "formaat": {
+    "breed": 472,
+    "hoog": 704
+   },
+   "aangeleverd_als": "foto/bert-verhagen-vvv-1986-88.jpg"
   }
  ]
 }
