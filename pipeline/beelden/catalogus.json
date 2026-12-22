@@ -96955,8 +96955,8 @@
   },
   {
    "id": "b3325",
-   "bestand": "foto/jan-reker-vvv-1986-88.jpg",
-   "thumb": "foto/jan-reker-vvv-1986-88_t.jpg",
+   "bestand": "web/b3325.jpg",
+   "thumb": "thumb/b3325.jpg",
    "soort": "portret",
    "bijschrift": "Trainer Jan Reker in trainingsjack, portret uit een reeks van de clubfotograaf van VVV-Venlo.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -96977,12 +96977,20 @@
      "type": "seizoen",
      "id": "1987-1988"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3325.jpg",
+   "sha256": "76c5d01e53a238f15042d3272c83e9193dee52a538da4a26ae3b7945e7bc40b2",
+   "formaat": {
+    "breed": 471,
+    "hoog": 713
+   },
+   "aangeleverd_als": "foto/jan-reker-vvv-1986-88.jpg"
   },
   {
    "id": "b3326",
-   "bestand": "foto/marc-korsten-vvv-1986-88.jpg",
-   "thumb": "foto/marc-korsten-vvv-1986-88_t.jpg",
+   "bestand": "web/b3326.jpg",
+   "thumb": "thumb/b3326.jpg",
    "soort": "portret",
    "bijschrift": "Marc Korsten in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
    "bron": "VVV-Venlo (clubfotograaf)",
@@ -97003,7 +97011,15 @@
      "type": "seizoen",
      "id": "1987-1988"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3326.jpg",
+   "sha256": "a038787acec38edf4fccf9e1db10437c418448f6b552aa0b71fcd83aa0bb80eb",
+   "formaat": {
+    "breed": 432,
+    "hoog": 644
+   },
+   "aangeleverd_als": "foto/marc-korsten-vvv-1986-88.jpg"
   }
  ]
 }
