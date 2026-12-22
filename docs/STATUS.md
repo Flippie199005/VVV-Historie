@@ -1871,6 +1871,8 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Jarig-test (22-12-2026, melding E/coördinator): het jarig-paneel op de ontdekpagina heeft de klasse `jarig`; de jarig-controles in
+  `test_claude.js` kijken alleen nog in `.panel.jarig`, niet in heel `#main` (een naam in "Nieuw toegevoegd" gaf een valse fout). BUILD 2026-12-22-3.
 - Gestaakte duels zonder W/G/V-bolletje (22-12-2026, besluit Dave: geen eindstand): `prep` zet geen resultaat bij `gestaakt`, dus geen
   bolletje in lijsten, niet in het resultaatfilter en niet in de optelling van gefilterde rijen; uitslag/stand en de tag "gestaakt" blijven.
 - Spelers met `zonder_duel` (22-12-2026, punt van C): spelerspagina met label Speler, "Stond bij de selectie van <seizoen>; geen officieel
