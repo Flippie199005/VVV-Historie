@@ -95306,8 +95306,8 @@
   },
   {
    "id": "b3271",
-   "bestand": "foto/kampioensplaat-1922-1923-blad1.jpg",
-   "thumb": "foto/kampioensplaat-1922-1923-blad1_t.jpg",
+   "bestand": "web/b3271.jpg",
+   "thumb": "thumb/b3271.jpg",
    "soort": "teamfoto",
    "datum": "1923",
    "bijschrift": "Kampioensplaat \"Eerste elftal VVV kampioen 1922-'23 IIe klas Zuid NVB afd. B\", blad 1: ronde portretten met de gedrukte naam en de handtekening van elke speler. Boven: J. Tilmans, J. Delsing, A. Schmitz. Onder: J. Deltrap, P. Ramakers, S. Heger.",
@@ -95348,12 +95348,20 @@
      "id": "s-heger",
      "positie": "voor, 3e van links"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3271.jpg",
+   "sha256": "24075fbaf902006ac243b3b5f635e7402ee44bcc5e1e8890f909911b66a3fbdb",
+   "formaat": {
+    "breed": 1172,
+    "hoog": 720
+   },
+   "aangeleverd_als": "foto/kampioensplaat-1922-1923-blad1.jpg"
   },
   {
    "id": "b3272",
-   "bestand": "foto/kampioensplaat-1922-1923-blad2.jpg",
-   "thumb": "foto/kampioensplaat-1922-1923-blad2_t.jpg",
+   "bestand": "web/b3272.jpg",
+   "thumb": "thumb/b3272.jpg",
    "soort": "teamfoto",
    "datum": "1923",
    "bijschrift": "Kampioensplaat \"Eerste elftal VVV kampioen 1922-'23 IIe klas Zuid NVB afd. B\", blad 2 met de titel: ronde portretten met de gedrukte naam en de handtekening van elke speler. Boven: K. Paes, B. Spreeuwenberg. Onder: W. Klarenbeek, J. Mansvelder, M. Delsing.",
@@ -95389,12 +95397,20 @@
      "id": "delsing",
      "positie": "voor, 3e van links"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3272.jpg",
+   "sha256": "0f97913e2f04b5674ed8e91e5f5466616cf845b5da517e442603cb96cc09620c",
+   "formaat": {
+    "breed": 1260,
+    "hoog": 720
+   },
+   "aangeleverd_als": "foto/kampioensplaat-1922-1923-blad2.jpg"
   },
   {
    "id": "b3273",
-   "bestand": "foto/j-tilmans-1922-23.jpg",
-   "thumb": "foto/j-tilmans-1922-23_t.jpg",
+   "bestand": "web/b3273.jpg",
+   "thumb": "thumb/b3273.jpg",
    "soort": "portret",
    "datum": "1923",
    "bijschrift": "J. Tilmans, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
@@ -95406,12 +95422,20 @@
      "id": "j-tilmans",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3273.jpg",
+   "sha256": "ba07c0620eb4eaab1de21869b8d07b59c01095d667537b5fbb8928a129e03241",
+   "formaat": {
+    "breed": 390,
+    "hoog": 480
+   },
+   "aangeleverd_als": "foto/j-tilmans-1922-23.jpg"
   },
   {
    "id": "b3274",
-   "bestand": "foto/j-delsing-1922-23.jpg",
-   "thumb": "foto/j-delsing-1922-23_t.jpg",
+   "bestand": "web/b3274.jpg",
+   "thumb": "thumb/b3274.jpg",
    "soort": "portret",
    "datum": "1923",
    "bijschrift": "J. Delsing, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
@@ -95423,12 +95447,20 @@
      "id": "j-delsing",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3274.jpg",
+   "sha256": "6f91501125091dac66816b49816bb0f0388d827b277bd7e461b4b3ef3a779ccc",
+   "formaat": {
+    "breed": 390,
+    "hoog": 480
+   },
+   "aangeleverd_als": "foto/j-delsing-1922-23.jpg"
   },
   {
    "id": "b3275",
-   "bestand": "foto/a-schmitz-1922-23.jpg",
-   "thumb": "foto/a-schmitz-1922-23_t.jpg",
+   "bestand": "web/b3275.jpg",
+   "thumb": "thumb/b3275.jpg",
    "soort": "portret",
    "datum": "1923",
    "bijschrift": "A. Schmitz, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
@@ -95440,12 +95472,20 @@
      "id": "a-schmitz",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3275.jpg",
+   "sha256": "6bd63b5cc1710c0dc9db169597251373637595a6870361898c2a09b0f8d141dc",
+   "formaat": {
+    "breed": 390,
+    "hoog": 480
+   },
+   "aangeleverd_als": "foto/a-schmitz-1922-23.jpg"
   },
   {
    "id": "b3276",
-   "bestand": "foto/j-deltrap-1922-23.jpg",
-   "thumb": "foto/j-deltrap-1922-23_t.jpg",
+   "bestand": "web/b3276.jpg",
+   "thumb": "thumb/b3276.jpg",
    "soort": "portret",
    "datum": "1923",
    "bijschrift": "J. Deltrap, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
@@ -95457,12 +95497,20 @@
      "id": "j-deltrap",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3276.jpg",
+   "sha256": "1b71f5d59b92b7832ac536a17bd5900f1686b4fd26ff63fd2fe7405071661127",
+   "formaat": {
+    "breed": 387,
+    "hoog": 480
+   },
+   "aangeleverd_als": "foto/j-deltrap-1922-23.jpg"
   },
   {
    "id": "b3277",
-   "bestand": "foto/ramaekers-1922-23.jpg",
-   "thumb": "foto/ramaekers-1922-23_t.jpg",
+   "bestand": "web/b3277.jpg",
+   "thumb": "thumb/b3277.jpg",
    "soort": "portret",
    "datum": "1923",
    "bijschrift": "P. Ramakers, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
@@ -95474,12 +95522,20 @@
      "id": "ramaekers",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3277.jpg",
+   "sha256": "e404bb210a04c3ae55ee469bcfeda0ef6b26311c3ed39aaecf90b671ad5a52ae",
+   "formaat": {
+    "breed": 386,
+    "hoog": 480
+   },
+   "aangeleverd_als": "foto/ramaekers-1922-23.jpg"
   },
   {
    "id": "b3278",
-   "bestand": "foto/s-heger-1922-23.jpg",
-   "thumb": "foto/s-heger-1922-23_t.jpg",
+   "bestand": "web/b3278.jpg",
+   "thumb": "thumb/b3278.jpg",
    "soort": "portret",
    "datum": "1923",
    "bijschrift": "S. Heger, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
@@ -95491,12 +95547,20 @@
      "id": "s-heger",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3278.jpg",
+   "sha256": "a2c4dd3e0c953ff0b65de54e6c6097cd225aa24b31c8ccb8c44fcb661edaacf1",
+   "formaat": {
+    "breed": 388,
+    "hoog": 480
+   },
+   "aangeleverd_als": "foto/s-heger-1922-23.jpg"
   },
   {
    "id": "b3279",
-   "bestand": "foto/karel-paes-1922-23.jpg",
-   "thumb": "foto/karel-paes-1922-23_t.jpg",
+   "bestand": "web/b3279.jpg",
+   "thumb": "thumb/b3279.jpg",
    "soort": "portret",
    "datum": "1923",
    "bijschrift": "K. Paes, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
@@ -95508,12 +95572,20 @@
      "id": "karel-paes",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3279.jpg",
+   "sha256": "edee44f5897c559b56a16a7c7610349ac21b93787d9aa7ac394301b67958b187",
+   "formaat": {
+    "breed": 388,
+    "hoog": 480
+   },
+   "aangeleverd_als": "foto/karel-paes-1922-23.jpg"
   },
   {
    "id": "b3280",
-   "bestand": "foto/spreeuwenberg-1922-23.jpg",
-   "thumb": "foto/spreeuwenberg-1922-23_t.jpg",
+   "bestand": "web/b3280.jpg",
+   "thumb": "thumb/b3280.jpg",
    "soort": "portret",
    "datum": "1923",
    "bijschrift": "B. Spreeuwenberg, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
@@ -95525,12 +95597,20 @@
      "id": "spreeuwenberg",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3280.jpg",
+   "sha256": "761e76f9f812ec9fcffa1423bb1aab603e4af0442710360aed391cd20f0ff82a",
+   "formaat": {
+    "breed": 390,
+    "hoog": 480
+   },
+   "aangeleverd_als": "foto/spreeuwenberg-1922-23.jpg"
   },
   {
    "id": "b3281",
-   "bestand": "foto/klarenbeek-1922-23.jpg",
-   "thumb": "foto/klarenbeek-1922-23_t.jpg",
+   "bestand": "web/b3281.jpg",
+   "thumb": "thumb/b3281.jpg",
    "soort": "portret",
    "datum": "1923",
    "bijschrift": "W. Klarenbeek, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
@@ -95542,12 +95622,20 @@
      "id": "klarenbeek",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3281.jpg",
+   "sha256": "273160ff5c9275c7b3969b5bdfc1df0997c0541a789834db7af6ad5fa097bdb4",
+   "formaat": {
+    "breed": 390,
+    "hoog": 480
+   },
+   "aangeleverd_als": "foto/klarenbeek-1922-23.jpg"
   },
   {
    "id": "b3282",
-   "bestand": "foto/mansvelders-1922-23.jpg",
-   "thumb": "foto/mansvelders-1922-23_t.jpg",
+   "bestand": "web/b3282.jpg",
+   "thumb": "thumb/b3282.jpg",
    "soort": "portret",
    "datum": "1923",
    "bijschrift": "J. Mansvelder, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
@@ -95559,12 +95647,20 @@
      "id": "mansvelders",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3282.jpg",
+   "sha256": "3cde31a8a9ea1f773cae29eace3d8b5dda06e1fe6d14470673b6418d81473f84",
+   "formaat": {
+    "breed": 385,
+    "hoog": 480
+   },
+   "aangeleverd_als": "foto/mansvelders-1922-23.jpg"
   },
   {
    "id": "b3283",
-   "bestand": "foto/delsing-1922-23.jpg",
-   "thumb": "foto/delsing-1922-23_t.jpg",
+   "bestand": "web/b3283.jpg",
+   "thumb": "thumb/b3283.jpg",
    "soort": "portret",
    "datum": "1923",
    "bijschrift": "M. Delsing, uitsnede uit de kampioensplaat van het eerste elftal van VVV, seizoen 1922-'23",
@@ -95576,12 +95672,20 @@
      "id": "delsing",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3283.jpg",
+   "sha256": "977d0e789279a8da82a3a9443566c7779614df6dec5962dec0e179653e4495aa",
+   "formaat": {
+    "breed": 388,
+    "hoog": 480
+   },
+   "aangeleverd_als": "foto/delsing-1922-23.jpg"
   },
   {
    "id": "b3284",
-   "bestand": "foto/opstelling-1954-08-14.jpg",
-   "thumb": "foto/opstelling-1954-08-14_t.jpg",
+   "bestand": "web/b3284.jpg",
+   "thumb": "thumb/b3284.jpg",
    "soort": "document",
    "datum": "1954-08",
    "bijschrift": "\"Opstelling Profclub 'Venlo'\": voorbeschouwing van Alkmaar '54 – Sportclub Venlo '54 (14-8-1954), met een portret van elke speler. Bij Schenke staat \"foto niet beschikbaar\". Reserves: Schreurs, Hovens en Lamberts.",
@@ -95666,12 +95770,20 @@
      "id": "gerrit-schencke",
      "positie": "8 Schenke, zonder foto"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3284.jpg",
+   "sha256": "02717622f945aa628df7c0cf6fc3b2f92146a335cd56a069e3fd7382d6cabec7",
+   "formaat": {
+    "breed": 491,
+    "hoog": 328
+   },
+   "aangeleverd_als": "foto/opstelling-1954-08-14.jpg"
   },
   {
    "id": "b3285",
-   "bestand": "foto/opstelling-1954-09-18.jpg",
-   "thumb": "foto/opstelling-1954-09-18_t.jpg",
+   "bestand": "web/b3285.jpg",
+   "thumb": "thumb/b3285.jpg",
    "soort": "programmaboekje",
    "datum": "1954-09-18",
    "bijschrift": "Opstelling van Sport Club Venlo '54 in het programmablad voor Twentse Profs – Sportclub Venlo '54 (18-9-1954), scheidsrechter v. Rooyen. Bij Wildenberg en Schenke staat \"foto niet beschikbaar\". Reserves: Hovens, Lamberts en Verbruggen (zonder foto).",
@@ -95751,12 +95863,20 @@
      "id": "gerrit-schencke",
      "positie": "9 Schenke, zonder foto"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3285.jpg",
+   "sha256": "70d12ca559e6b9066571fe237889f7be9e2d62bbf4be1b35cc8be0b47f4f5b7d",
+   "formaat": {
+    "breed": 502,
+    "hoog": 374
+   },
+   "aangeleverd_als": "foto/opstelling-1954-09-18.jpg"
   },
   {
    "id": "b3286",
-   "bestand": "foto/jan-van-den-heuvel-1954-08-14.jpg",
-   "thumb": "foto/jan-van-den-heuvel-1954-08-14_t.jpg",
+   "bestand": "web/b3286.jpg",
+   "thumb": "thumb/b3286.jpg",
    "soort": "portret",
    "datum": "1954-08",
    "bijschrift": "v.d. Heuvel, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
@@ -95767,12 +95887,20 @@
      "type": "persoon",
      "id": "jan-van-den-heuvel"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3286.jpg",
+   "sha256": "16e15601c6a488e8b90a1797b5cf1f0c993668784875689a85318b4137b6b064",
+   "formaat": {
+    "breed": 256,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/jan-van-den-heuvel-1954-08-14.jpg"
   },
   {
    "id": "b3287",
-   "bestand": "foto/dick-snoek-1954-08-14.jpg",
-   "thumb": "foto/dick-snoek-1954-08-14_t.jpg",
+   "bestand": "web/b3287.jpg",
+   "thumb": "thumb/b3287.jpg",
    "soort": "portret",
    "datum": "1954-08",
    "bijschrift": "Snoek, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
@@ -95784,12 +95912,20 @@
      "id": "dick-snoek",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3287.jpg",
+   "sha256": "780498ec8f24ed632cc62c0fcd3279c0078e46d4a77a0ef83cdbe98a4e387b49",
+   "formaat": {
+    "breed": 249,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/dick-snoek-1954-08-14.jpg"
   },
   {
    "id": "b3288",
-   "bestand": "foto/pierre-van-rhee-1954-08-14.jpg",
-   "thumb": "foto/pierre-van-rhee-1954-08-14_t.jpg",
+   "bestand": "web/b3288.jpg",
+   "thumb": "thumb/b3288.jpg",
    "soort": "portret",
    "datum": "1954-08",
    "bijschrift": "van Rhee, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
@@ -95800,12 +95936,20 @@
      "type": "persoon",
      "id": "pierre-van-rhee"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3288.jpg",
+   "sha256": "237a40cd3ffb9537461a95dbfcd127817cfb9b92dd8294c198259832db321b84",
+   "formaat": {
+    "breed": 249,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/pierre-van-rhee-1954-08-14.jpg"
   },
   {
    "id": "b3289",
-   "bestand": "foto/jeu-sijbers-1954-08-14.jpg",
-   "thumb": "foto/jeu-sijbers-1954-08-14_t.jpg",
+   "bestand": "web/b3289.jpg",
+   "thumb": "thumb/b3289.jpg",
    "soort": "portret",
    "datum": "1954-08",
    "bijschrift": "Sijbers, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
@@ -95816,12 +95960,20 @@
      "type": "persoon",
      "id": "jeu-sijbers"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3289.jpg",
+   "sha256": "b3941911fec948729be6936444e54414a5c113f1d37830a180585cd8aefa52f2",
+   "formaat": {
+    "breed": 255,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/jeu-sijbers-1954-08-14.jpg"
   },
   {
    "id": "b3290",
-   "bestand": "foto/geert-ten-berge-1954-08-14.jpg",
-   "thumb": "foto/geert-ten-berge-1954-08-14_t.jpg",
+   "bestand": "web/b3290.jpg",
+   "thumb": "thumb/b3290.jpg",
    "soort": "portret",
    "datum": "1954-08",
    "bijschrift": "Ten Berge, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
@@ -95832,12 +95984,20 @@
      "type": "persoon",
      "id": "geert-ten-berge"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3290.jpg",
+   "sha256": "3ea4b2c85b22f3680c34a0c2801d4feef6336e69775acaa2ceed9e1f67cf3336",
+   "formaat": {
+    "breed": 249,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/geert-ten-berge-1954-08-14.jpg"
   },
   {
    "id": "b3291",
-   "bestand": "foto/piet-gubbels-1954-08-14.jpg",
-   "thumb": "foto/piet-gubbels-1954-08-14_t.jpg",
+   "bestand": "web/b3291.jpg",
+   "thumb": "thumb/b3291.jpg",
    "soort": "portret",
    "datum": "1954-08",
    "bijschrift": "Gubbels, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
@@ -95848,12 +96008,20 @@
      "type": "persoon",
      "id": "piet-gubbels"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3291.jpg",
+   "sha256": "3c5648370af829c186c1597d73974f38e8264cde0a07c76fec2111a69cd34b9d",
+   "formaat": {
+    "breed": 249,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/piet-gubbels-1954-08-14.jpg"
   },
   {
    "id": "b3292",
-   "bestand": "foto/ton-van-den-hurk-1954-08-14.jpg",
-   "thumb": "foto/ton-van-den-hurk-1954-08-14_t.jpg",
+   "bestand": "web/b3292.jpg",
+   "thumb": "thumb/b3292.jpg",
    "soort": "portret",
    "datum": "1954-08",
    "bijschrift": "v.d. Hurk, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
@@ -95864,12 +96032,20 @@
      "type": "persoon",
      "id": "ton-van-den-hurk"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3292.jpg",
+   "sha256": "e6eb23b67d77b8ae8a6b6e583e321b4e42cf13396b87918c9f68b773f1095110",
+   "formaat": {
+    "breed": 258,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/ton-van-den-hurk-1954-08-14.jpg"
   },
   {
    "id": "b3293",
-   "bestand": "foto/herman-teeuwen-1954-08-14.jpg",
-   "thumb": "foto/herman-teeuwen-1954-08-14_t.jpg",
+   "bestand": "web/b3293.jpg",
+   "thumb": "thumb/b3293.jpg",
    "soort": "portret",
    "datum": "1954-08",
    "bijschrift": "Theeuwen, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
@@ -95880,12 +96056,20 @@
      "type": "persoon",
      "id": "herman-teeuwen"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3293.jpg",
+   "sha256": "c95a7c6d06aa47c853eb7032adf9aa2a62907c826c20fa6f50c51841b24d709d",
+   "formaat": {
+    "breed": 256,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/herman-teeuwen-1954-08-14.jpg"
   },
   {
    "id": "b3294",
-   "bestand": "foto/frans-swinkels-1954-08-14.jpg",
-   "thumb": "foto/frans-swinkels-1954-08-14_t.jpg",
+   "bestand": "web/b3294.jpg",
+   "thumb": "thumb/b3294.jpg",
    "soort": "portret",
    "datum": "1954-08",
    "bijschrift": "Swinkels, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
@@ -95896,12 +96080,20 @@
      "type": "persoon",
      "id": "frans-swinkels"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3294.jpg",
+   "sha256": "24bd86b013664dac9e78b06c1b1d062e6a2beac8e0e2fd9bbbf130b07f41be73",
+   "formaat": {
+    "breed": 249,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/frans-swinkels-1954-08-14.jpg"
   },
   {
    "id": "b3295",
-   "bestand": "foto/pierre-driessen-1954-08-14.jpg",
-   "thumb": "foto/pierre-driessen-1954-08-14_t.jpg",
+   "bestand": "web/b3295.jpg",
+   "thumb": "thumb/b3295.jpg",
    "soort": "portret",
    "datum": "1954-08",
    "bijschrift": "Driessen, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
@@ -95912,12 +96104,20 @@
      "type": "persoon",
      "id": "pierre-driessen"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3295.jpg",
+   "sha256": "6b721b4ad8415f6be32f03a239e5000cd0b8fc93eac7cede6ced33143e5639b5",
+   "formaat": {
+    "breed": 256,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/pierre-driessen-1954-08-14.jpg"
   },
   {
    "id": "b3296",
-   "bestand": "foto/heini-schreurs-1954-08-14.jpg",
-   "thumb": "foto/heini-schreurs-1954-08-14_t.jpg",
+   "bestand": "web/b3296.jpg",
+   "thumb": "thumb/b3296.jpg",
    "soort": "portret",
    "datum": "1954-08",
    "bijschrift": "Schreurs, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
@@ -95928,12 +96128,20 @@
      "type": "persoon",
      "id": "heini-schreurs"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3296.jpg",
+   "sha256": "4efb019c6073bfb72cab00caaebc38f2b2a30538ab323a3b93b0e912c7942fce",
+   "formaat": {
+    "breed": 253,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/heini-schreurs-1954-08-14.jpg"
   },
   {
    "id": "b3297",
-   "bestand": "foto/jacques-hovens-1954-08-14.jpg",
-   "thumb": "foto/jacques-hovens-1954-08-14_t.jpg",
+   "bestand": "web/b3297.jpg",
+   "thumb": "thumb/b3297.jpg",
    "soort": "portret",
    "datum": "1954-08",
    "bijschrift": "Hovens, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
@@ -95944,12 +96152,20 @@
      "type": "persoon",
      "id": "jacques-hovens"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3297.jpg",
+   "sha256": "8c438a47b823e19555c0bcff641db93260a5aac8619a5e031021246345de5222",
+   "formaat": {
+    "breed": 253,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/jacques-hovens-1954-08-14.jpg"
   },
   {
    "id": "b3298",
-   "bestand": "foto/hay-lamberts-1954-08-14.jpg",
-   "thumb": "foto/hay-lamberts-1954-08-14_t.jpg",
+   "bestand": "web/b3298.jpg",
+   "thumb": "thumb/b3298.jpg",
    "soort": "portret",
    "datum": "1954-08",
    "bijschrift": "Lamberts, Sportclub Venlo '54, portret uit de opstelling voor Alkmaar '54 – Sportclub Venlo '54 (14-8-1954)",
@@ -95960,12 +96176,20 @@
      "type": "persoon",
      "id": "hay-lamberts"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3298.jpg",
+   "sha256": "48b06f8e2e200e5c0f05a8606ebfd8250d6166f123fc2bd5b2c4cf7f670a9b9b",
+   "formaat": {
+    "breed": 249,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/hay-lamberts-1954-08-14.jpg"
   },
   {
    "id": "b3299",
-   "bestand": "foto/geert-ten-berge-1954-09-18.jpg",
-   "thumb": "foto/geert-ten-berge-1954-09-18_t.jpg",
+   "bestand": "web/b3299.jpg",
+   "thumb": "thumb/b3299.jpg",
    "soort": "portret",
    "datum": "1954-09-18",
    "bijschrift": "Ten Berge, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
@@ -95977,12 +96201,20 @@
      "id": "geert-ten-berge",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3299.jpg",
+   "sha256": "13571558d88a10b4dfe37f82d8fa031d4711c1dab242b5ab91e90e0cae983d58",
+   "formaat": {
+    "breed": 252,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/geert-ten-berge-1954-09-18.jpg"
   },
   {
    "id": "b3300",
-   "bestand": "foto/pierre-van-rhee-1954-09-18.jpg",
-   "thumb": "foto/pierre-van-rhee-1954-09-18_t.jpg",
+   "bestand": "web/b3300.jpg",
+   "thumb": "thumb/b3300.jpg",
    "soort": "portret",
    "datum": "1954-09-18",
    "bijschrift": "van Rhee, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
@@ -95994,12 +96226,20 @@
      "id": "pierre-van-rhee",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3300.jpg",
+   "sha256": "399fb91c01f7371c59f0d63a18734d2dec095bb6501b7e42d42eb7d92591a5d4",
+   "formaat": {
+    "breed": 252,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/pierre-van-rhee-1954-09-18.jpg"
   },
   {
    "id": "b3301",
-   "bestand": "foto/jeu-sijbers-1954-09-18.jpg",
-   "thumb": "foto/jeu-sijbers-1954-09-18_t.jpg",
+   "bestand": "web/b3301.jpg",
+   "thumb": "thumb/b3301.jpg",
    "soort": "portret",
    "datum": "1954-09-18",
    "bijschrift": "Sijbers, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
@@ -96010,12 +96250,20 @@
      "type": "persoon",
      "id": "jeu-sijbers"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3301.jpg",
+   "sha256": "ec0d029fc36cc06d61a3208cc4577074487216edd2a9a0c2ecbfe994e12826b6",
+   "formaat": {
+    "breed": 258,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/jeu-sijbers-1954-09-18.jpg"
   },
   {
    "id": "b3302",
-   "bestand": "foto/heini-schreurs-1954-09-18.jpg",
-   "thumb": "foto/heini-schreurs-1954-09-18_t.jpg",
+   "bestand": "web/b3302.jpg",
+   "thumb": "thumb/b3302.jpg",
    "soort": "portret",
    "datum": "1954-09-18",
    "bijschrift": "Schreurs, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
@@ -96027,12 +96275,20 @@
      "id": "heini-schreurs",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3302.jpg",
+   "sha256": "55f1ed3ae99e1df6968bf1a3c980b93499bd7d6a3020a0faa26bee84cbbcea55",
+   "formaat": {
+    "breed": 252,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/heini-schreurs-1954-09-18.jpg"
   },
   {
    "id": "b3303",
-   "bestand": "foto/piet-gubbels-1954-09-18.jpg",
-   "thumb": "foto/piet-gubbels-1954-09-18_t.jpg",
+   "bestand": "web/b3303.jpg",
+   "thumb": "thumb/b3303.jpg",
    "soort": "portret",
    "datum": "1954-09-18",
    "bijschrift": "Gubbels, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
@@ -96043,12 +96299,20 @@
      "type": "persoon",
      "id": "piet-gubbels"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3303.jpg",
+   "sha256": "084284600f1e80873f3c861a4564c012a306a27696762886f6993dfd304ae899",
+   "formaat": {
+    "breed": 252,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/piet-gubbels-1954-09-18.jpg"
   },
   {
    "id": "b3304",
-   "bestand": "foto/ton-van-den-hurk-1954-09-18.jpg",
-   "thumb": "foto/ton-van-den-hurk-1954-09-18_t.jpg",
+   "bestand": "web/b3304.jpg",
+   "thumb": "thumb/b3304.jpg",
    "soort": "portret",
    "datum": "1954-09-18",
    "bijschrift": "v.d. Hurk, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
@@ -96059,12 +96323,20 @@
      "type": "persoon",
      "id": "ton-van-den-hurk"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3304.jpg",
+   "sha256": "5e5b5264e44d3615e3e6147cf0d23f668d545532c9421fcfbf53d559e0401afd",
+   "formaat": {
+    "breed": 249,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/ton-van-den-hurk-1954-09-18.jpg"
   },
   {
    "id": "b3305",
-   "bestand": "foto/herman-teeuwen-1954-09-18.jpg",
-   "thumb": "foto/herman-teeuwen-1954-09-18_t.jpg",
+   "bestand": "web/b3305.jpg",
+   "thumb": "thumb/b3305.jpg",
    "soort": "portret",
    "datum": "1954-09-18",
    "bijschrift": "Theeuwen, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
@@ -96075,12 +96347,20 @@
      "type": "persoon",
      "id": "herman-teeuwen"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3305.jpg",
+   "sha256": "60e81442b2fb90705e4271315ecaf208ba30c704c1b95905749db715f141197c",
+   "formaat": {
+    "breed": 252,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/herman-teeuwen-1954-09-18.jpg"
   },
   {
    "id": "b3306",
-   "bestand": "foto/frans-swinkels-1954-09-18.jpg",
-   "thumb": "foto/frans-swinkels-1954-09-18_t.jpg",
+   "bestand": "web/b3306.jpg",
+   "thumb": "thumb/b3306.jpg",
    "soort": "portret",
    "datum": "1954-09-18",
    "bijschrift": "Swinkels, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
@@ -96091,12 +96371,20 @@
      "type": "persoon",
      "id": "frans-swinkels"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3306.jpg",
+   "sha256": "103777bcc8bd1101b2b9a359fa2040284a169a9e3bacb3535b6a642af15f2414",
+   "formaat": {
+    "breed": 252,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/frans-swinkels-1954-09-18.jpg"
   },
   {
    "id": "b3307",
-   "bestand": "foto/pierre-driessen-1954-09-18.jpg",
-   "thumb": "foto/pierre-driessen-1954-09-18_t.jpg",
+   "bestand": "web/b3307.jpg",
+   "thumb": "thumb/b3307.jpg",
    "soort": "portret",
    "datum": "1954-09-18",
    "bijschrift": "Driessen, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
@@ -96108,12 +96396,20 @@
      "id": "pierre-driessen",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3307.jpg",
+   "sha256": "7709afbcc15e6f8943cdc06a5a370b49ba70aa642868ac3d271a7d5b89459a77",
+   "formaat": {
+    "breed": 251,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/pierre-driessen-1954-09-18.jpg"
   },
   {
    "id": "b3308",
-   "bestand": "foto/jacques-hovens-1954-09-18.jpg",
-   "thumb": "foto/jacques-hovens-1954-09-18_t.jpg",
+   "bestand": "web/b3308.jpg",
+   "thumb": "thumb/b3308.jpg",
    "soort": "portret",
    "datum": "1954-09-18",
    "bijschrift": "Hovens, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
@@ -96125,12 +96421,20 @@
      "id": "jacques-hovens",
      "hoofd": true
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3308.jpg",
+   "sha256": "4fc4031063ac012d5cf1330b129b51df05eabc7c10b1ad0799b7d9b89a5f37a4",
+   "formaat": {
+    "breed": 251,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/jacques-hovens-1954-09-18.jpg"
   },
   {
    "id": "b3309",
-   "bestand": "foto/hay-lamberts-1954-09-18.jpg",
-   "thumb": "foto/hay-lamberts-1954-09-18_t.jpg",
+   "bestand": "web/b3309.jpg",
+   "thumb": "thumb/b3309.jpg",
    "soort": "portret",
    "datum": "1954-09-18",
    "bijschrift": "Lamberts, Sportclub Venlo '54, portret uit het programmablad van Twentse Profs – Sportclub Venlo '54 (18-9-1954)",
@@ -96141,7 +96445,15 @@
      "type": "persoon",
      "id": "hay-lamberts"
     }
-   ]
+   ],
+   "opslag": "r2",
+   "origineel": "originelen/b3309.jpg",
+   "sha256": "014931775575c918f63378b1e30bbc2d9a5cb61ca78122f70842c3581b8fd88b",
+   "formaat": {
+    "breed": 249,
+    "hoog": 300
+   },
+   "aangeleverd_als": "foto/hay-lamberts-1954-09-18.jpg"
   }
  ]
 }
