@@ -8,6 +8,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Land bij alle tegenstanders (opdracht 22-12-2026):** 446 clubs nieuw in `clubs_meta.txt`, allemaal met status "?" (geen bron in de
+  repo voor opgegaan/opgeheven), zonder toelichting. Per land: Nederland 268, Duitsland 86, België 39, Engeland 10, Spanje 6, Griekenland 4, Israël 4, Bulgarije 3, Qatar 3, Wales 2, Portugal 2, Turkije 2, Oostenrijk 2, Zweden 2, Brazilië 2, Marokko 2, Egypte 1, Saoedi-Arabië 1, Verenigde Arabische Emiraten 1, Verenigde Staten 1, Frankrijk 1, Italië 1, Roemenië 1, Slowakije 1, Suriname 1.
+  `build_data.py` sloeg regels over waarvan de naam in ONAME staat. Daardoor kregen MVV, NAC en TOP (namen uit de amateurtijd) geen
+  clubgegevens; dat is opgelost. Nu hebben nog 70 tegenstanders geen land:
+  - afkorting of korte naam zonder plaats; geen bron in de repo die het land geeft: ADS, Al Massary, Bevo, BSC Unisson, DIS, EWC, Excellent, FC Oda, FCRIA, GSV, HBSV, HMS, Holland, Horn, HVV, Juventino, KEV, KFC, KSV Horn, KVC, Laar, Leonidas, LVVV, Megacles, Montagnards, MVC, Nord Club Foresta, ODC, Olympia, Resia, Reünie, RFC, RVC, SC Teutonia, Shendyan Dind, Sparta, Sporting ST, SV EMS, SVC 2000, SVEB, SVN, SVVH, VCH, Vesta, Victoria, Volharding, VSCO, VVOP.
+  - aanduiding met amateurklasse maar zonder plaats (Nederlands of Belgisch niet zeker): Blauw Geel (2e kl. am.), Essen (3e kl. am.), Excelsior (3e kl. am.), Excelsior (4e kl. am.), Sparta (4e kl. am.), Vitesse (3e kl. am.).
+  - selectie- of gelegenheidsteam zonder eenduidig land: (selectie) Walsberg, Duits Militair Elftal, Grenzland-Auswahl, Kempense Combinatie, Kreis Elftal Moers, Kreis Koblenz, Streekelftal, Streekelftal Breyell, UEFA Jeugd (16-18 jaar), Venlo.
+  - Zagreb (1956): club en land (Joegoslavië/Kroatië) niet eenduidig: Zagreb.
+  - korte naam zonder plaats; geen bron in de repo die het land geeft: Bieslo, Boekoel, Brevendia, FCV, Veritas.
 - **Stamboom Roda JC (besluit Dave 22-12-2026, één bron: Roda JC, "De stamboom van Roda JC"):** `clubs_meta.txt` heeft nu de volgende
   toelichtingen, met datums:
   - Rapid JC: 14-11-1954, uit Juliana en Rapid '54.

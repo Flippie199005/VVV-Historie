@@ -750,7 +750,8 @@ CLUBS = {}
 for line in open('clubs_meta.txt', encoding='utf-8').read().splitlines():
     if not line.strip() or line.startswith('#'): continue
     f = line.split('|')
-    if f[0] in ONAME: continue
+    # een naam die in het betaald voetbal via ONAME wordt gelijkgetrokken, kan in de amateurtijd als tegenstander blijven staan
+    # (MVV, NAC, TOP); daarom geen regel overslaan
     CLUBS[f[0]] = [f[1], f[2]] + ([f[3]] if len(f) > 3 and f[3] else [])
 CCOL = {}
 for line in open('club_colors.txt', encoding='utf-8').read().splitlines():

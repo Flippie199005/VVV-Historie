@@ -1,6 +1,119 @@
 # naam|land|status (b=bestaat nog, o=opgeheven/opgegaan in andere club, ?=onbekend)|toelichting
+'t Gooi|Nederland|?|
+'t Tweede|Nederland|?|
+'t Zesde|Nederland|?|
+1. FC Köln|Duitsland|?|
+1. FC Köln (comb.)|Duitsland|?|
+1. FC Monheim|Duitsland|?|
+1. FC Mönchengladbach|Duitsland|?|
+1. FC Viersen 05|Duitsland|?|
+Achilles 1894|Nederland|?|
+ADO|Nederland|?|
 AEK Athene|Griekenland|b|
+AFC (Amsterdam)|Nederland|?|
+Al Jazira|Verenigde Arabische Emiraten|?|
+Al Rayyan|Qatar|?|
+Al Shabab (SAU)|Saoedi-Arabië|?|
+Alemannia Aachen|Duitsland|?|
+Alexandria (Apeldoorn)|Nederland|?|
+Alliance|Nederland|?|
+Almania|Nederland|?|
+Anderlecht|België|?|
+Arminia Bielefeld|Duitsland|?|
+Arnhemse Boys|Nederland|?|
+Athletic de Bilbao|Spanje|?|
+Atromitos|Griekenland|?|
+Avenir (België)|België|?|
+Baarlo|Nederland|?|
+Baexem|Nederland|?|
+Bahia|Brazilië|?|
+Barmer FK|Duitsland|?|
+Barmer FV|Duitsland|?|
+Baronie-DNL|Nederland|?|
+Bayer Leverkusen|Duitsland|?|
+Be Quick (Zutphen)|Nederland|?|
+Beerschot|België|?|
+Belfeldia|Nederland|?|
+Benrath (Düsseldorf)|Duitsland|?|
+Berchem Sport|België|?|
+Besiktas|Turkije|?|
+Bismarck (Krefeld)|Duitsland|?|
+Blackburn Rovers|Engeland|?|
+Blackpool|Engeland|?|
 Bleijerheide|Nederland|?|SV Bleijerheide, opgericht 27-07-1914; ging op 10-11-1954 met SV Kerkrade Minor samen in Roda Sport, de voorloper van Roda JC (bron: Roda JC, De stamboom van Roda JC)
+Blerick|Nederland|?|
+Born|Nederland|?|
+Borussia (Mönchengladbach)|Duitsland|?|
+Borussia Mönchengladbach|Duitsland|?|
+Borussia Mönchengladbach U23|Duitsland|?|
+Botev Plodviv|Bulgarije|?|
+Boxtel|Nederland|?|
+Brabantia|Nederland|?|
+Braunfelds|Duitsland|?|
+Breda|Nederland|?|
+Bredania|Nederland|?|
+Bristol Rovers|Engeland|?|
+BSV Südwest Nürnberg|Duitsland|?|
+Burgsolms|Duitsland|?|
+BVC Den Haag|Nederland|?|
+BVC Rotterdam|Nederland|?|
+BVC Utrecht|Nederland|?|
+BVV 2|Nederland|?|
+Cadetten (garnizoen Venlo)|Nederland|?|
+Cercle Brugge|België|?|
+Charleroi|België|?|
+Chicago Sting|Verenigde Staten|?|
+Comb. Arnhem|Nederland|?|
+Comb. Venray - Wittenhorst|Nederland|?|
+Concordia (Maastricht)|Nederland|?|
+Cruzeiro|Brazilië|?|
+De Baronie|Nederland|?|
+De Spechten|Nederland|?|
+De Ster|Nederland|?|
+De Treffers|Nederland|?|
+Derby County|Engeland|?|
+DESM Weert|Nederland|?|
+Deurne|Nederland|?|
+DEVO|Nederland|?|
+DJCK Leuth|Nederland|?|
+DJK Giesenkirchen|Duitsland|?|
+Dongen|Nederland|?|
+DOSKO|Nederland|?|
+Duisburger SpV|Duitsland|?|
+Dynamo Dresden|Duitsland|?|
+Dülken|Duitsland|?|
+Düsseldorf SV|Duitsland|?|
+Egchel|Nederland|?|
+Eindse Boys|Nederland|?|
+EMM (oud)|Nederland|?|
+Emma (Dordrecht)|Nederland|?|
+Emma (Treebeek)|Nederland|?|
+Enschede|Nederland|?|
+Enter|Nederland|?|
+Essener TV|Duitsland|?|
+ESV|Nederland|?|
+EVV|Nederland|?|
+Excelsior '18 (Broekhuizenvorst)|Nederland|?|
+Excelsior (Brussel)|België|?|
+FC Bad Neuenahr|Duitsland|?|
+FC Barcelona|Spanje|?|
+FC Bayer 05 Uerdingen|Duitsland|?|
+FC Dülken|Duitsland|?|
+FC Herzogenaurach|Duitsland|?|
+FC Müllheim|Duitsland|?|
+FC München-Gladbach|Duitsland|?|
+FC Neuss|Duitsland|?|
+FC Neuss 2|Duitsland|?|
+FC Porto|Portugal|?|
+FC Steyl|Nederland|?|
+FC Vaslui|Roemenië|?|
+FC VVV (C)|Nederland|?|
+Feijenoord|Nederland|?|
+FK. Slavia Sofia|Bulgarije|?|
+Fortuna (Vlaardingen)|Nederland|?|
+Fortuna Düsseldorf|Duitsland|?|
+Friesland|Nederland|?|
+Gazi Osman Pasa|Turkije|?|
 Geldrop|Nederland|?|amateurclub uit Geldrop (VV Geldrop; in het clubarchief "Geldrop / AEK"); niet AEK Athene
 ADO Den Haag|Nederland|b|
 AGOVV Apeldoorn|Nederland|o|betaald voetbal failliet in 2013
@@ -50,80 +163,413 @@ Foggia|Italië|b|
 Fortuna '54|Nederland|o|opgegaan in Fortuna Sittard (1968)
 Fortuna Sittard|Nederland|b|
 Gemert|Nederland|b|
+Germania (Hilden)|Duitsland|?|
+Germania (Ratingen)|Duitsland|?|
+Germanicus (Roermond)|Nederland|?|
+Getafe|Spanje|?|
+GFC '33|Nederland|?|
+GFC Goor|Nederland|?|
 Go Ahead Eagles|Nederland|b|
+Goes|Nederland|?|
+Grashoek|Nederland|?|
+Grathem|Nederland|?|
+Groene Ster|Nederland|?|
+Groesbeekse Boys|Nederland|?|
+Groot Helden|Nederland|?|
+GRVC Rolduc|Nederland|?|
+GSC (Roermond)|Nederland|?|
+Gudok|Nederland|?|
 Haarlem|Nederland|o|betaald voetbal failliet in 2010
+Haelen|Nederland|?|
+Halmstads BK|Zweden|?|
+Hapert|Nederland|?|
+Hapoel Haifa|Israël|?|
+Hapoel Kfar Saba|Israël|?|
+HBS|Nederland|?|
+HBS (Maastricht)|Nederland|?|
+HEC|Nederland|?|
+Heel|Nederland|?|
+Heer|Nederland|?|
+Heerlen Sport|Nederland|?|
+Heerlen Sport (oud)|Nederland|?|
+Helden|Nederland|?|
+Helden Combinatie|Nederland|?|
+Helders Elftal|Nederland|?|
+Helderse Amateur Selectie|Nederland|?|
+Helmond|Nederland|?|
+Helmond (HVV Helmond)|Nederland|?|
+Helmond 2 (HVV Helmond)|Nederland|?|
 Helmond Sport|Nederland|b|
+Helmondia|Nederland|?|
 Heracles Almelo|Nederland|b|opgericht op 3 mei 1903 als Hercules (fusie van Hollandia en Inartie); in 1906, bij de toetreding tot de NVB, omgedoopt tot Heracles (er speelde al een Hercules uit Enschede); op 1 juli 1974 kwam het betaald voetbal in de stichting SC Heracles '74 (de amateurtak werd AVC Heracles); in 1999 omgedoopt tot Heracles Almelo (bron: clubsite heracles.nl, historie Heracles; Wikipedia volgt die)
+Hereford United|Engeland|?|
 Hermes DVS|Nederland|b|
+Hero|Nederland|?|
+Heythuysen|Nederland|?|
+Hildener FC 1908|Duitsland|?|
 Hilversum|Nederland|?|
+Hochfelder FC|Duitsland|?|
+Hochfelder SpV (Duisburg)|Duitsland|?|
+Hoensbroek|Nederland|?|
 Holland Sport|Nederland|o|opgegaan in FC Den Haag (1971)
+HRC '27|Nederland|?|
+HVV (Den Haag)|Nederland|?|
+HVV Te Werve|Nederland|?|
 IJsselmeervogels|Nederland|b|
+Ingolstadt|Duitsland|?|
+Inter Bratislava|Slowakije|?|
+IVO|Nederland|?|
 Jong AZ|Nederland|b|
 Jong Ajax|Nederland|b|
 Jong FC Twente|Nederland|b|
 Jong FC Utrecht|Nederland|b|
 Jong Feyenoord|Nederland|b|
+Jong Genk|België|?|
+Jong NEC|Nederland|?|
 Jong PSV|Nederland|b|
 Juliana|Nederland|?|opgericht 20-07-1910; ging op 14-11-1954 met Rapid '54 samen in Rapid JC, de voorloper van Roda JC (bron: Roda JC, De stamboom van Roda JC); VVV speelde later nog tegen Juliana (oefenduels tot 1990), daarover zegt de stamboom niets
+JVC Cuijk|Nederland|?|
+KACM (Marrakech)|Marokko|?|
+Kaldenkirchen|Duitsland|?|
+Kaldenkirchen I|Duitsland|?|
+KAS Eupen|België|?|
+Kerkrade|Nederland|?|
+KFC Turnhout|België|?|
+KFC Uerdingen 05|Duitsland|?|
+Kimbria|Nederland|?|
+Kinheim (oud)|Nederland|?|
+Kolping SDW|Nederland|?|
 Kozakken Boys|Nederland|b|
+Kring Horst|Nederland|?|
+KV Kortrijk|België|?|
+KV Mechelen|België|?|
+KVC Westerlo|België|?|
+Leeuwarden|Nederland|?|
+Leicester City|Engeland|?|
+Lierse SK|België|?|
 Limburgia|Nederland|b|
+Limburgs (Olympisch) Amateur Elftal|Nederland|?|
+Limburgs Amateur Elftal|Nederland|?|
+Limburgsch bondselftal|Nederland|?|
+Limburgsch elftal|Nederland|?|
+Limburgse amateurs|Nederland|?|
+Linne|Nederland|?|
+Llanelly|Wales|?|
+Loenermark|Nederland|?|
+Lokomotiv Plovdiv|Bulgarije|?|
+Lommel SK|België|?|
+Lommel United|België|?|
+LONGA|Nederland|?|
+Longa|Nederland|?|
+Ludvika|Zweden|?|
+Maasbracht|Nederland|?|
+Maccabi Petah Tikva|Israël|?|
+Maccabi Tel Aviv|Israël|?|
+Marburg|Duitsland|?|
+Maurits|Nederland|?|
+Meidericher SpV|Duitsland|?|
+Merefeldia|Nederland|?|
+Merselo|Nederland|?|
+Merthyr Tydfil|Wales|?|
+MGS|Nederland|?|
+Middelburg|Nederland|?|
+Montignies Olympic (Charleroi)|België|?|
+MSV|Nederland|?|
+MSV Duisburg|Duitsland|?|
+MVC '19|Nederland|?|
+MVV|Nederland|?|
+MVV 2|Nederland|?|
 MVV Maastricht|Nederland|b|
+Myhl|Duitsland|?|
+NAC|Nederland|?|
 NAC Breda|Nederland|b|
 NEC|Nederland|b|
+Nederlands Elftal|Nederland|?|
+Neeroeteren|België|?|
+Neptunus|Nederland|?|
+NES (Nijmegen)|Nederland|?|
+Nevelo|Nederland|?|
+Nieuw Weerdinge|Nederland|?|
+Nieuwenhoorn|Nederland|?|
+Nijmeegs elftal|Nederland|?|
+Nijmeegse combinatie|Nederland|?|
 NOAD|Nederland|o|opgegaan in FC Tilburg (2017)
+Noord-Limburgs Elftal|Nederland|?|
+Noord-Limburgse Selectie|Nederland|?|
+Norwich City|Engeland|?|
+Nuenen|Nederland|?|
+NVB (Hattem)|Nederland|?|
+OFI Kreta|Griekenland|?|
+OH Leuven U23|België|?|
 OJC Rosmalen|Nederland|b|
+Olympia (Boxmeer)|Nederland|?|
+ONS|Nederland|?|
+Osasuna|Spanje|?|
 OSS '20|Nederland|b|
 Oldenzaal|Nederland|b|
 Olympique Lyon|Frankrijk|b|
 Oranje Nassau|Nederland|?|
+OSV|Nederland|?|
+OVC '85|Nederland|?|
+Overpelt|België|?|
+Palemig|Nederland|?|
+Panathinaikos|Griekenland|?|
+PAOK Saloniki|Griekenland|?|
+Paris Saint-Germain|Frankrijk|?|
+Patro Eisden|België|?|
+Patronaat (Maastricht)|Nederland|?|
 PEC Zwolle|Nederland|b|
+Philips SV|Nederland|?|
+Picus|Nederland|?|
+Pope|Nederland|?|
+Preussen (Duisburg)|Duitsland|?|
+Preussen (Krefeld)|Duitsland|?|
 PSV|Nederland|b|
 Panningen|Nederland|b|
+PSV '35|Nederland|?|
+PSV (comb.)|Nederland|?|
+PSV 2|Nederland|?|
+Purmersteijn|Nederland|?|
+Qatar|Qatar|?|
+Qatar U23|Qatar|?|
 Quick '20|Nederland|b|
+Quick (Amersfoort)|Nederland|?|
+Quick (Nijmegen)|Nederland|?|
+Quick 2 (Nijmegen)|Nederland|?|
+Quick Boys|Nederland|?|
+Quick Boys (Katwijk)|Nederland|?|
+Racing Gent (3e nat. klasse)|België|?|
+Raja Casablanca|Marokko|?|
 Rapid '54|Nederland|o|opgericht 01-07-1954; ging op 14-11-1954 met Juliana samen in Rapid JC, de voorloper van Roda JC (bron: Roda JC, De stamboom van Roda JC)
 RBC Roosendaal|Nederland|o|betaald voetbal failliet in 2011
+RC Genk|België|?|
 RCH|Nederland|b|
+Real Madrid|Spanje|?|
+Real Sociedad|Spanje|?|
+Regioteam Garderen|Nederland|?|
+Reuver|Nederland|?|
+RFC Roermond|Nederland|?|
+Rhenania (Duisburg)|Duitsland|?|
+Rhenania (Krefeld)|Duitsland|?|
+Rheydter SV|Duitsland|?|
+RK DEV|Nederland|?|
+RK SVO|Nederland|?|
+RK Urmondia|Nederland|?|
 RKC Waalwijk|Nederland|b|
+RKC Waalwijk (comb.)|Nederland|?|
+RKDSO|Nederland|?|
+RKMSV|Nederland|?|
+RKMV|Nederland|?|
 RKSV Groene Ster|Nederland|b|
 Racing Club Heemstede|Nederland|b|
 Rapid JC|Nederland|o|ontstaan op 14-11-1954 uit de fusie van Juliana (opgericht 20-07-1910) en Rapid '54 (opgericht 01-07-1954); opgegaan in Roda JC (1962), op 27-06-1962 (bron: Roda JC, De stamboom van Roda JC)
 Rheden|Nederland|b|
 Rigtersbleek|Nederland|b|
 Rijnsburgse Boys|Nederland|b|
+RKSV Nuenen|Nederland|?|
+RKSV Wittenhorst|Nederland|?|
+RKTVV|Nederland|?|
+RKVB|Nederland|?|
+RKVV Haelen|Nederland|?|
+RKVV Sint Joost|Nederland|?|
+Robur et Velocitas|Nederland|?|
+Roda JC (comb.)|Nederland|?|
 Roda JC Kerkrade|Nederland|b|ontstaan op 27-06-1962 uit Rapid JC en Roda Sport (bron: Roda JC, De stamboom van Roda JC)
 Roda Sport|Nederland|o|ontstaan op 10-11-1954 uit de fusie van SV Bleijerheide (opgericht 27-07-1914) en SV Kerkrade Minor (opgericht 01-08-1926); opgegaan in Roda JC (1962), op 27-06-1962 (bron: Roda JC, De stamboom van Roda JC)
+Roermond|Nederland|?|
+Roermond (Germanicus-combinatie)|Nederland|?|
+Roggel|Nederland|?|
 Rohda Raalte|Nederland|b|
+Rood Wit (St. Willebrord)|Nederland|?|
+Roodborstjes|Nederland|?|
+Rot-Weiss Essen|Duitsland|?|
+Royal Racing Heirnis Gent|België|?|
+RSCA Futures|België|?|
+RVV|Nederland|?|
+RWD Molenbeek|België|?|
 SC Amersfoort|Nederland|o|opgeheven in 1982
 SC Cambuur|Nederland|b|
 SC Drente|Nederland|o|opgeheven in 1971
 SC Enschede|Nederland|b|betaald voetbal opgegaan in FC Twente (1965), amateurclub bestaat nog
+SC Fortuna Köln|Duitsland|?|
 SC Genemuiden|Nederland|b|
 SC Gooiland|Nederland|o|opgeheven in 1971
+SC Hasselt|België|?|
 SC Heerenveen|Nederland|b|
 SC Irene|Nederland|b|
+SC Lokeren|België|?|
+SC Union Nettetal|Duitsland|?|
 SC Veendam|Nederland|o|failliet in 2013
+SC Verl|Duitsland|?|
+SCH|Nederland|?|
+Schalke 04|Duitsland|?|
+Schalke 04 U23|Duitsland|?|
+Schwarz-Weiss Essen|Duitsland|?|
+Sevenum|Nederland|?|
+SHH|Nederland|?|
+SHH Herten|Nederland|?|
+Sint Niklaas SK|België|?|
+Sint-Truiden|België|?|
+Sittard|Nederland|?|
+Sittardsche Boys|Nederland|?|
+SK Beveren|België|?|
+SK Lommel|België|?|
+SK Tongeren|België|?|
+Sparta '18|Nederland|?|
+Sparta (Eindhoven)|Nederland|?|
+Sparta (Sevenum)|Nederland|?|
+Spfg. Jahn Forchheim|Duitsland|?|
+Spiel und Sport (Bochum)|Duitsland|?|
+Sportclub Doesburg '65|Nederland|?|
+Sportclub Emma|Nederland|?|
+Sportfreunde Siegen|Duitsland|?|
+Sporting Lissabon|Portugal|?|
+Sportverein Gelsenkirchen|Duitsland|?|
+SSS '18|Nederland|?|
+Staatsmijn Emma|Nederland|?|
+Staatsmijn Maurits|Nederland|?|
+Stein|Nederland|?|
+Stork (Boxmeer)|Nederland|?|
+Stormvogels|Nederland|?|
+Streekelftal Horst / Venray|Nederland|?|
+Streekelftal Meerlo|Nederland|?|
+Suriname|Suriname|?|
+Susteren|Nederland|?|
+SV 08 Rheydt|Duitsland|?|
+SV Blerick|Nederland|?|
+SV Herkenbosch|Nederland|?|
+SV Herkenbosch '39|Nederland|?|
+SV Heythuysen|Nederland|?|
+SV Lottum|Nederland|?|
 SV Meerssen|Nederland|b|
+SV Mönchengladbach|Duitsland|?|
+SV Roggel|Nederland|?|
+SV Straelen|Duitsland|?|
+SV VELO|Nederland|?|
+SV Venray|Nederland|?|
+SVB|Nederland|?|
+SVH '39|Nederland|?|
 SVV|Nederland|o|opgegaan in SVV/Dordrecht'90 (1990)
 Schijndel|Nederland|b|
 Sittardia|Nederland|o|opgegaan in Fortuna Sittard (1968)
 Sparta Rotterdam|Nederland|b|
 Spijkenisse|Nederland|b|
 Standaard|Nederland|?|
+Swalmen|Nederland|?|
+Swift|Nederland|?|
+Swift '36|Nederland|?|
+TAC|Nederland|?|
+TAC (Tegelen)|Nederland|?|
+Team VVCS|Nederland|?|
+Tegelen|Nederland|?|
+Tegels Elftal|Nederland|?|
+Theole|Nederland|?|
+THOR 2 (Venlo)|Nederland|?|
+THOR Waterschei|België|?|
+Tivoli|Nederland|?|
+Tongeren|België|?|
+TOP|Nederland|?|
+TOP '27|Nederland|?|
 TOP Oss|Nederland|b|
 SV TOP|Nederland|b|amateurclub uit Oss; niet hetzelfde als TOP Oss
 Telstar|Nederland|b|
 Tiglieja|Nederland|?|
+Tottenham Hotspur|Engeland|?|
+TROS Elftal|Nederland|?|
+TSC|Nederland|?|
+TSV|Nederland|?|
+TSV Altenfurth|Duitsland|?|
+TSV Giesen|Duitsland|?|
 Tubantia|Nederland|?|
+TUS Grevenbroich|Duitsland|?|
+Twentse Profs|Nederland|?|
+UDI '19|Nederland|?|
+Union Düsseldorf|Duitsland|?|
+Union Hamborn|Duitsland|?|
+Union Krefeld|Duitsland|?|
+Union Nettetal|Duitsland|?|
+Urk|Nederland|?|
+USC Bardolino|Italië|?|
+UVV|Nederland|?|
+Valkenburg|Nederland|?|
+Valkenswaard|Nederland|?|
 VCV Zeeland|Nederland|b|nu VC Vlissingen
+Velbert|Duitsland|?|
+Velocitas|Nederland|?|
+Venlosche Boys|Nederland|?|
+Venlosche Selectie|Nederland|?|
+Venray|Nederland|?|
+Verbroedering Geel|België|?|
+VfB 1903 Kleve|Duitsland|?|
+VfB Stuttgart II|Duitsland|?|
+VfB Wissen|Duitsland|?|
+VfL Bochum U23|Duitsland|?|
+VfL Wolfsburg|Duitsland|?|
+Vianen Vooruit|Nederland|?|
+Viktoria Berlijn|Duitsland|?|
+Viktoria Goch|Duitsland|?|
+Viktoria Köln|Duitsland|?|
+VIOST|Nederland|?|
+Vitesse '08|Nederland|?|
+Vitesse (Maastricht)|Nederland|?|
+Vlissingen|Nederland|?|
+VOS|Nederland|?|
+Vriendenschaar (Tiel)|Nederland|?|
+Vroomshoopse Boys|Nederland|?|
+VSC (Tilburg)|Nederland|?|
 VSV|Nederland|b|
+VV Boekel|Nederland|?|
+VV Chevremont|Nederland|?|
 VV Dongen|Nederland|b|
 Velox|Nederland|o|betaald voetbal opgegaan in FC Utrecht (1970)
 Vitesse|Nederland|b|
+VV Heerlen '16|Nederland|?|
+VV Reuver|Nederland|?|
+VV UNA|Nederland|?|
+VV Veritas|Nederland|?|
+VVA (Amsterdam)|Nederland|?|
+VVV '03|Nederland|?|
+VVV Oude Glorie|Nederland|?|
+VVV-Venlo (uitshirt)|Nederland|?|
+Waalwijk|Nederland|?|
+Wacker Wien|Oostenrijk|?|
+Wanssum|Nederland|?|
+Waregem|België|?|
+Waubachse Boys|Nederland|?|
+Weert'08|Nederland|?|
+Werder Bremen|Duitsland|?|
+West Bromwich Albion|Engeland|?|
+West Ham United Development Squad|Engeland|?|
 Westlandia|Nederland|b|
+Westlands Elftal|Nederland|?|
+Wetzlar|Duitsland|?|
+Wiener Sportklub|Oostenrijk|?|
 Wilhelmina|Nederland|?|
+Wilhelmina '08|Nederland|?|
+Wilhelmina ('s-Hertogenbosch)|Nederland|?|
+Wilhelmina (Maastricht)|Nederland|?|
+Wilhelmina (Roermond)|Nederland|?|
+Wilhelmina 2|Nederland|?|
+Wilhelmina'08|Nederland|?|
+Willem I|Nederland|?|
 Willem II|Nederland|b|
+Willem II 2 (Tilburg)|Nederland|?|
+Winterslag|België|?|
+Winterswijk|Nederland|?|
+Wit Groen (Vaals)|Nederland|?|
+Wit-Zwart|Nederland|?|
+Witten 07|Duitsland|?|
 Wittenhorst|Nederland|b|
+Wormatia Worms|Duitsland|?|
+WSC|Nederland|?|
+Wuppertaler SV|Duitsland|?|
+Wuustwezel|België|?|
+Wylre|Nederland|?|
 Xerxes|Nederland|o|opgegaan in Xerxes/DHC (1967)
+Zaltbommel|Nederland|?|
+Zamalek|Egypte|?|
+Zeelandia|Nederland|?|
 ZFC|Nederland|b|
+ZFC Zeilberg|Nederland|?|
 Zwolsche Boys|Nederland|o|opgegaan in PEC Zwolle (1971)
 Örgryte IS|Zweden|b|
