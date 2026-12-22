@@ -1074,14 +1074,6 @@
     "bron": "VVV-Venlo"
    }
   ],
-  "Jan Reker": [
-   {
-    "src": "https://beeld.goodoldvenlo.nl/web/b2157.jpg",
-    "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2157.jpg",
-    "caption": "Jan Reker · Foto: VVV-Venlo",
-    "bron": "VVV-Venlo"
-   }
-  ],
   "Eelco Schattorie": [
    {
     "src": "https://beeld.goodoldvenlo.nl/web/b2159.jpg",
@@ -2855,14 +2847,6 @@
     "src": "https://beeld.goodoldvenlo.nl/web/b2392-r90.jpg",
     "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2392-r90.jpg",
     "caption": "Evren Korkmaz · Foto: VVV-Venlo",
-    "bron": "VVV-Venlo"
-   }
-  ],
-  "Marc Korsten": [
-   {
-    "src": "https://beeld.goodoldvenlo.nl/web/b2393.jpg",
-    "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2393.jpg",
-    "caption": "Marc Korsten · Foto: VVV-Venlo",
     "bron": "VVV-Venlo"
    }
   ],
@@ -5128,6 +5112,22 @@
     "src": "https://beeld.goodoldvenlo.nl/web/b3324.jpg",
     "thumb": "https://beeld.goodoldvenlo.nl/thumb/b3324.jpg",
     "caption": "Bert Verhagen in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+    "bron": "VVV-Venlo (clubfotograaf)"
+   }
+  ],
+  "Jan Reker": [
+   {
+    "src": "foto/jan-reker-vvv-1986-88.jpg",
+    "thumb": "foto/jan-reker-vvv-1986-88_t.jpg",
+    "caption": "Trainer Jan Reker in trainingsjack, portret uit een reeks van de clubfotograaf van VVV-Venlo.",
+    "bron": "VVV-Venlo (clubfotograaf)"
+   }
+  ],
+  "Marc Korsten": [
+   {
+    "src": "foto/marc-korsten-vvv-1986-88.jpg",
+    "thumb": "foto/marc-korsten-vvv-1986-88_t.jpg",
+    "caption": "Marc Korsten in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
     "bron": "VVV-Venlo (clubfotograaf)"
    }
   ],

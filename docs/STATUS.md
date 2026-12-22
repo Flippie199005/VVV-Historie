@@ -2048,6 +2048,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Portret trainer Jan Reker (clubfotograaf)** (22-12-2026): `b3325`, trainingsjack, nieuw hoofdbeeld (oud portret `b2157` blijft);
+  trainer in 1986-87 en 1987-88, aan beide seizoenen gekoppeld. Ook `b3326` Marc Korsten (geel shirt, 1986-87 en 1987-88; oud portret `b2393` blijft), nieuw
+  hoofdbeeld.
 - **Portretten René Eijer, Frank Berghuis en Bert Verhagen (clubfotograaf)** (22-12-2026): `b3323` Frank Berghuis en `b3324` Bert
   Verhagen (beiden 1986-87 en 1987-88 bij VVV, oude portretten `b2201` en `b2605` blijven), `b3322` René Eijer, geel shirt, nieuw hoofdbeeld (oud portret `b2274` blijft). Eijer staat in
   de data in 1987-88 en 1988-89 bij VVV; binnen de reeks 1986-88 dus alleen 1987-88, daaraan gekoppeld. Als de hele reeks één fotosessie is,
