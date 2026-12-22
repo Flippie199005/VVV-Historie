@@ -1871,6 +1871,10 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Logo's en clubkleuren op `#/vvv` (22-12-2026, wens Dave): onder "De naam van de club" het blok "Logo's door de jaren heen" (dezelfde
+  `clubLogos()` als bij tegenstanders; de standaardtegel heet bij VVV "overige seizoenen · huidig logo", geen dubbel) en "Clubkleuren door
+  de jaren heen" uit `data.json` → `clubkleuren`: per vastgelegde periode een kleurstaal uit de tekst (rood-wit), periode, notitie en bronnen,
+  met de regel "Andere periodes nog niet vastgelegd". Niets aangevuld of geraden. Controles in `test_claude.js`. BUILD 2026-12-22-4.
 - Jarig-test (22-12-2026, melding E/coördinator): het jarig-paneel op de ontdekpagina heeft de klasse `jarig`; de jarig-controles in
   `test_claude.js` kijken alleen nog in `.panel.jarig`, niet in heel `#main` (een naam in "Nieuw toegevoegd" gaf een valse fout). BUILD 2026-12-22-3.
 - Gestaakte duels zonder W/G/V-bolletje (22-12-2026, besluit Dave: geen eindstand): `prep` zet geen resultaat bij `gestaakt`, dus geen

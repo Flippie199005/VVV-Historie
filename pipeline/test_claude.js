@@ -312,6 +312,11 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(/Speler/.test(m)&&/geen officieel duel bekend/.test(m)&&/Bron:/.test(m)&&!N.errs.length,'zonder duel: pagina '+zp.id);
      const sl=nw.document.querySelector('#main .sub a[href^="#/seizoen/"]');if(sl){await go(nw,sl.getAttribute('href'));const c=nw.document.querySelector(`#main a.sq[href="#/speler/${zp.id}"]`);ok(c&&/volgens een bron/.test(c.textContent)&&/Bron:/.test(c.title||''),'zonder duel: selectiekaart '+zp.id)}else ok(false,'zonder duel: link naar selectie '+zp.id)}
    await go(nw,'#/wedstrijden');for(const se of nw.document.querySelectorAll('#main select[data-f]'))if(se.value&&se.dataset.k!=='c'){se.value='';se.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(5)}{const os=[...nw.document.querySelectorAll('#main select option')].map(o=>o.value+'='+o.textContent);ok(os.some(o=>/gestaakt/.test(o)),'filter: soort gestaakt: '+os.filter(o=>/^[A-Z]/.test(o)).join(', '))}}
+  // VVV-pagina: logo's door de jaren (clublogos.json → VVV-Venlo) en clubkleuren (data.json → clubkleuren), alleen vastgelegde periodes
+  {await go(nw,'#/vvv');const doc=nw.document;const LV=(JSON.parse(files['clublogos.json'])['VVV-Venlo']||{});const fc=[...doc.querySelectorAll('#main .logohist figcaption')].map(x=>x.textContent);
+   ok(fc.length>=3&&(LV.periodes||[]).length>=2&&LV.periodes.every(x=>fc.some(t=>t.includes(x.van)&&t.includes(x.tot)))&&fc.filter(t=>/huidig logo/.test(t)).length===1,'VVV-pagina: logo-blok met '+(LV.periodes||[]).length+' periodes en één huidig logo: '+fc.join(' | '));
+   const K=DD.clubkleuren||[];const kt=[...doc.querySelectorAll('#main .kleurtegel')];
+   ok(kt.length===K.length&&K.every((x,i)=>kt[i].textContent.includes(x.tekst)&&kt[i].textContent.includes(x.van))&&kt.every(t=>t.querySelector('.kstaal span'))&&/Andere periodes nog niet vastgelegd/.test(txt(nw,'#main')),'VVV-pagina: clubkleuren ('+K.length+' periode) met kleurstaal')}
   // oefenduelen in grijs
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));

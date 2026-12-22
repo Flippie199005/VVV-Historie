@@ -626,6 +626,11 @@ tr.k-bw td:first-child{box-shadow:inset 5px 0 0 #1f4fa3}
 .logohist img{width:100%;height:90px;object-fit:contain;display:block}
 .logohist figcaption{font-size:13px;margin-top:8px;line-height:1.3}
 @media (max-width:520px){.logohist{grid-template-columns:repeat(2,1fr)}}
+/* clubkleuren van VVV (#/vvv) */
+.kleurhist{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.kleurtegel{display:flex;flex-direction:column;gap:4px;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.kstaal{display:flex;width:72px;height:40px;border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-bottom:4px}
+.kstaal span{flex:1}
 /* stand: lange bronregel (krantentitel) en notitie netjes laten afbreken */
 .standsrc,.standnoot{overflow-wrap:anywhere;max-width:75ch;line-height:1.45}
 .standnoot{margin-top:4px}
