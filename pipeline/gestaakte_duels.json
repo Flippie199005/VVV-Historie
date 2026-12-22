@@ -1,9 +1,29 @@
 {
   "_uitleg": "Gestaakte duels (besluit Dave 22-12-2026): ze houden c \"X\" (tellen niet mee), maar krijgen gestaakt: true en c_orig = de soort waarin ze gespeeld werden (C competitie, B beker, ...). overgespeeld = wid van het overgespeelde duel of het restant (optioneel). Sleutel: datum|tegenstander. Toegepast door gestaakt.py (beheer_laag.toepassen). Chat C.",
   "duels": {
-    "1929-03-31|HEC": {"c_orig": "C", "_bron": "uitslagenlijsten 2-4-1929 ('gest.'), 2e Klasse B Zuid; niet overgespeeld"},
-    "1956-11-18|SC Enschede": {"c_orig": "C", "overgespeeld": "1956-12-26", "_bron": "notitie: competitieduel, gestaakt wegens mist, overgespeeld 26-12-1956"},
-    "1993-05-09|Heracles Almelo": {"c_orig": "C", "overgespeeld": "1993-05-12", "_bron": "eerste divisie 1992-93, na rust niet hervat; restant 12-5-1993"},
-    "2018-11-04|Feyenoord": {"c_orig": "C", "overgespeeld": "2018-12-06", "_bron": "Eredivisie 2018-19, gestaakt na het uitvallen van de lichtmasten; overgespeeld 6-12-2018 (c C)"}
+    "1929-03-31|HEC": {
+      "c_orig": "C",
+      "_bron": "uitslagenlijsten 2-4-1929 ('gest.'), 2e Klasse B Zuid; niet overgespeeld"
+    },
+    "1956-11-18|SC Enschede": {
+      "c_orig": "C",
+      "overgespeeld": "1956-12-26",
+      "_bron": "notitie: competitieduel, gestaakt wegens mist, overgespeeld 26-12-1956"
+    },
+    "1968-01-21|SC Amersfoort": {
+      "c_orig": "C",
+      "overgespeeld": "1968-04-07",
+      "_bron": "clubarchief: na 55 min bij 1-1 gestaakt wegens mist, op 7-4-1968 in zijn geheel overgespeeld; Wikipedia Eerste divisie 1967/68 speelronde 21 (HVC – FC VVV op 7-4-1968)"
+    },
+    "1993-05-09|Heracles Almelo": {
+      "c_orig": "C",
+      "overgespeeld": "1993-05-12",
+      "_bron": "eerste divisie 1992-93, na rust niet hervat; restant 12-5-1993"
+    },
+    "2018-11-04|Feyenoord": {
+      "c_orig": "C",
+      "overgespeeld": "2018-12-06",
+      "_bron": "Eredivisie 2018-19, gestaakt na het uitvallen van de lichtmasten; overgespeeld 6-12-2018 (c C)"
+    }
   }
 }

@@ -693,8 +693,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
-- **C – gestaakt duel 21-1-1968:** graag in `pipeline/gestaakte_duels.json` toevoegen: `"1968-01-21|SC Amersfoort"` met `c_orig` "C"
-  en `overgespeeld` "1968-04-07" (eerste divisie 1967-68, gestaakt bij 1-1 wegens mist). A heeft dat bestand niet aangeraakt.
 - ~~**D – clubkleuren per deel (22-12-2026):** 1954-55 heeft nu deelperiodes: NBVB rood-blauw en KNVB blauw-wit. In `app.js` zoekt
   `kleurP` de eerste periode van een seizoen (voor 1954-55 is dat geel-zwart), en de legenda in het seizoensoverzicht toont elke periode
   met "rood", dus ook rood-blauw, als rood-wit. Graag rekening houden met `deel`. In `test_claude.js` r.104 heeft A de rood-wit-test
@@ -1646,6 +1644,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), alle afgeleide waarden (`stats.json`,
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
+
+**Af 22-12-2026 (gestaakt duel 21-1-1968; punt van A, f0f6ad5):** `gestaakte_duels.json` → `1968-01-21|SC Amersfoort` (`c_orig` C,
+`overgespeeld` 1968-04-07): het duel heeft nu `gestaakt: true`; `stats.json` bleef gelijk. Nu vijf gestaakte duels. De site linkt alleen
+van het gestaakte duel naar het overgespeelde, niet terug (zie D).
 
 **Af 22-12-2026 (clubkleuren per seizoensdeel, wens Dave):** `clubkleuren.json` → `data.json` `clubkleuren[]` heeft een optioneel veld
 `deel` (= `seizoen_delen[s][].deel`): de periode geldt dan alleen voor dat deel, een periode zonder `deel` voor de rest. `build_data.py`
