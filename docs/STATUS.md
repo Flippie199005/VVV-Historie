@@ -2048,6 +2048,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Portret Robert Janssen (clubfotograaf)** (22-12-2026): `b3327`, nieuw hoofdbeeld (oud portret `b2355` blijft). Janssen staat in de
+  data in 1985-86 en 1986-87 bij VVV, binnen de reeks dus alleen 1986-87. Daarmee past de reeks niet in één seizoen: Eijer (`b3322`) wijst
+  op 1987-88, Janssen op 1986-87. Twee fotosessies, of een speler die in de data een seizoen mist; Dave beslist.
 - **Portret trainer Jan Reker (clubfotograaf)** (22-12-2026): `b3325`, trainingsjack, nieuw hoofdbeeld (oud portret `b2157` blijft);
   trainer in 1986-87 en 1987-88, aan beide seizoenen gekoppeld. Ook `b3326` Marc Korsten (geel shirt, 1986-87 en 1987-88; oud portret `b2393` blijft), nieuw
   hoofdbeeld.

@@ -71502,8 +71502,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "robert-janssen",
-     "hoofd": true
+     "id": "robert-janssen"
     }
    ]
   },
@@ -97020,6 +97019,28 @@
     "hoog": 644
    },
    "aangeleverd_als": "foto/marc-korsten-vvv-1986-88.jpg"
+  },
+  {
+   "id": "b3327",
+   "bestand": "foto/robert-janssen-vvv-1986-87.jpg",
+   "thumb": "foto/robert-janssen-vvv-1986-87_t.jpg",
+   "soort": "portret",
+   "bijschrift": "Robert Janssen in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+   "bron": "VVV-Venlo (clubfotograaf)",
+   "toestemming": "VVV-Venlo",
+   "toegevoegd": "2026-12-22",
+   "notitie": "Hoort bij de reeks van 1986-88 (zelfde achtergrond). Robert Janssen staat in de data in 1985-86 en 1986-87 bij VVV; binnen de reeks dus alleen 1986-87, daaraan gekoppeld.",
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "robert-janssen",
+     "hoofd": true
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
   }
  ]
 }

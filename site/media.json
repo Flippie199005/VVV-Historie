@@ -2570,14 +2570,6 @@
     "bron": "VVV-Venlo"
    }
   ],
-  "Robert Janssen": [
-   {
-    "src": "https://beeld.goodoldvenlo.nl/web/b2355.jpg",
-    "thumb": "https://beeld.goodoldvenlo.nl/thumb/b2355.jpg",
-    "caption": "Robert Janssen · Foto: VVV-Venlo",
-    "bron": "VVV-Venlo"
-   }
-  ],
   "Robin Janssen": [
    {
     "src": "https://beeld.goodoldvenlo.nl/web/b2356.jpg",
@@ -5128,6 +5120,14 @@
     "src": "https://beeld.goodoldvenlo.nl/web/b3326.jpg",
     "thumb": "https://beeld.goodoldvenlo.nl/thumb/b3326.jpg",
     "caption": "Marc Korsten in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
+    "bron": "VVV-Venlo (clubfotograaf)"
+   }
+  ],
+  "Robert Janssen": [
+   {
+    "src": "foto/robert-janssen-vvv-1986-87.jpg",
+    "thumb": "foto/robert-janssen-vvv-1986-87_t.jpg",
+    "caption": "Robert Janssen in het gele shirt van VVV-Venlo, spelersportret uit een reeks van de clubfotograaf.",
     "bron": "VVV-Venlo (clubfotograaf)"
    }
   ],
