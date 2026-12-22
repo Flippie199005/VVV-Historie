@@ -100,7 +100,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    const lg=r.find(x=>/1983-1984/.test(x.textContent)).querySelector('img.badge');ok(lg&&lg.src.endsWith(ST.logo_per_seizoen['1983-1984']['VVV-Venlo']),'logo 1983-1984 uit logo_per_seizoen')}
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('section.hero.rw'),'seizoenspagina 1976-1977 in rood');
   // clubkleuren per periode en degradatiecompetitie 1914
-  await go(nw,'#/seizoenen');{const r=[...nw.document.querySelectorAll('#main tbody tr')];const kl=s=>(r.find(x=>new RegExp(s).test(x.textContent))||{classList:{contains:()=>false}}).classList;const RW=new Set((DD.clubkleuren||[]).filter(x=>/rood/.test(x.tekst)&&!x.deel).flatMap(x=>x.seizoenen));
+  await go(nw,'#/seizoenen');{const r=[...nw.document.querySelectorAll('#main tbody tr')];const kl=s=>(r.find(x=>new RegExp(s).test(x.textContent))||{classList:{contains:()=>false}}).classList;const RW=new Set((DD.clubkleuren||[]).filter(x=>/rood/.test(x.tekst)&&/wit/.test(x.tekst)&&!x.deel).flatMap(x=>x.seizoenen));/* periodes met deel (1954-55) gelden per deel; de rij volgt de periode zonder deel */
    ok([...RW].every(s=>kl(s).contains('k-rw')),'rood-wit volgens clubkleuren');ok(kl('1966-1967').contains('k-gz')&&kl('1982-1983').contains('k-gz'),'1966-67 en 1982-83 niet rood')}
   await go(nw,'#/seizoen/1913-1914');ok([...nw.document.querySelectorAll('.tabs a')].some(a=>/Degradatiecompetitie/.test(a.textContent)),'1913-1914: tab Degradatiecompetitie');
   await go(nw,'#/seizoen/1913-1914/nacompetitie');{const t=txt(nw,'#main');ok(/Degradatiecompetitie 1914/.test(t)&&!/Promotiecompetitie/.test(t)&&nw.document.querySelectorAll('#sfnc-res tbody tr').length===4,'1913-1914: degradatiecompetitie met 4 duels van VVV')}
@@ -321,6 +321,17 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    ok(/Andere periodes nog niet vastgelegd/.test(txt(nw,'#main'))===(open.length>0),'VVV-pagina: regel "andere periodes" alleen bij seizoenen zonder kleur ('+open.length+')');
    await go(nw,'#/seizoenen');const lg=[...doc.querySelectorAll('#main p')].map(x=>x.textContent).find(t=>/Kleur van het shirt/.test(t))||'';
    ok(K.every(x=>lg.includes(x.tekst))&&/nog niet vastgelegd/.test(lg)===(open.length>0)&&!/geel-zwart of nog niet vastgelegd/.test(lg),'seizoensoverzicht: legenda volgt clubkleuren: '+lg.slice(0,140))}
+  // clubkleuren per seizoensdeel (veld deel, 22-12-2026): eigen kleur per deel, stalen in het overzicht, legenda en tegels op #/vvv
+  {const KD=(DD.clubkleuren||[]).filter(x=>x.deel);if(KD.length){const sn=KD[0].van;
+   await go(nw,'#/seizoenen');const row=nw.document.querySelector(`#main tr[data-href="#/seizoen/${sn}"]`);const km=row&&row.querySelector('.kmulti');
+   const tek=[...new Set((DD.clubkleuren||[]).filter(x=>(x.seizoenen||[]).includes(sn)).map(x=>x.tekst))];
+   ok(km&&km.querySelectorAll('span').length===(DD.clubkleuren||[]).filter(x=>(x.seizoenen||[]).includes(sn)).length&&tek.every(t=>km.title.includes(t)),'seizoensoverzicht '+sn+': stalen per deel met tooltip');
+   const lg=[...nw.document.querySelectorAll('#main p')].map(x=>x.textContent).find(t=>/Kleur van het shirt/.test(t))||'';
+   ok(KD.every(x=>new RegExp(x.tekst+' \\(1954-55').test(lg)),'legenda: deelkleuren als eigen kleur: '+lg.slice(0,200));
+   for(const x of KD){const dk=(DD.seizoen_delen[sn]||[]).find(y=>y.deel===x.deel);await go(nw,'#/seizoen/'+sn+'/'+x.deel.toLowerCase());const h=nw.document.querySelector('section.hero');
+     ok(h&&h.classList.contains('kband')&&(h.querySelector('.rwnoot')||{}).textContent.includes(x.tekst)&&(!dk||!dk.ploeg||h.querySelector('.rwnoot').textContent.includes(dk.ploeg)),'deelpagina '+x.deel+': kleur '+x.tekst)}
+   await go(nw,'#/vvv');const tg=[...nw.document.querySelectorAll('#main .kleurtegel')].map(t=>t.textContent);const vans=tg.map(t=>(t.match(/\d{4}-\d{4}/)||[''])[0]);
+   ok(KD.every(x=>tg.some(t=>t.includes(x.tekst)&&t.includes('('+x.deel+')')))&&vans.every((v,i)=>!i||vans[i-1]<=v),'#/vvv: deeltegels met ploeg, chronologisch')}}
   // oefenduelen in grijs
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));

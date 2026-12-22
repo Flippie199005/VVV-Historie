@@ -568,9 +568,10 @@ a.trk:hover b{text-decoration:underline}
 /* rood-wit seizoenen (FC VVV 1966-1985) */
 :root{--rood:#E2231A}
 /* rood-wit seizoen (FC VVV): alleen een rood-wit balkje, geen rode tekst (verzoek 11, wens Dave) */
-.hero.rw{border-style:solid;border-width:10px 0 0;border-color:transparent;border-image:repeating-linear-gradient(90deg,var(--rood) 0 36px,#fff 36px 72px) 1}
+.hero.rw,.hero.kband{border-style:solid;border-width:10px 0 0;border-color:transparent;border-image:repeating-linear-gradient(90deg,var(--k1,var(--rood)) 0 36px,var(--k2,#fff) 36px 72px) 1}
+.hero.kband .rwnoot{margin:2px 0 0;display:flex;align-items:center;gap:8px}
 .hero.rw .rwnoot{margin:2px 0 0;display:flex;align-items:center;gap:8px}
-.rwblok{display:inline-block;width:28px;height:14px;background:linear-gradient(90deg,var(--rood) 50%,#fff 50%);border:1px solid #111;flex:none}
+.rwblok{display:inline-block;width:28px;height:14px;background:linear-gradient(90deg,var(--k1,var(--rood)) 50%,var(--k2,#fff) 50%);border:1px solid #111;flex:none}
 tr.rw td:first-child{box-shadow:inset 5px 0 0 var(--rood)}
 .rwkey{display:inline-block;width:5px;height:12px;background:var(--rood);vertical-align:middle;margin-left:6px}
 
@@ -580,6 +581,9 @@ tr.k-rw td:first-child{box-shadow:inset 5px 0 0 var(--rood)}
 tr.k-bw td:first-child{box-shadow:inset 5px 0 0 #1f4fa3}
 .kkey{display:inline-block;width:6px;height:13px;vertical-align:middle;margin:0 2px 0 8px}
 .kkey.k-gz{background:var(--geel)}.kkey.k-rw{background:var(--rood)}.kkey.k-bw{background:#1f4fa3}
+.kkey.k-rb{background:linear-gradient(180deg,var(--rood) 50%,#1f4fa3 50%)}
+tr.k-rb td:first-child{box-shadow:inset 5px 0 0 #1f4fa3}
+.kmulti{display:inline-flex;gap:2px;vertical-align:middle;margin-left:6px}.kmulti span{display:inline-block;width:14px;height:10px;border:1px solid #111}
 
 /* loopbaan bij VVV (persoonspagina): tijdpad als beschrijving */
 .tijdpad{list-style:none;margin:.5rem 0 1rem;padding:0 0 0 1rem;border-left:3px solid #ffd000}

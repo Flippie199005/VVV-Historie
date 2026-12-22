@@ -673,10 +673,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
-- **D – clubkleuren per deel (22-12-2026):** 1954-55 heeft nu deelperiodes: NBVB rood-blauw en KNVB blauw-wit. In `app.js` zoekt
+- ~~**D – clubkleuren per deel (22-12-2026):** 1954-55 heeft nu deelperiodes: NBVB rood-blauw en KNVB blauw-wit. In `app.js` zoekt
   `kleurP` de eerste periode van een seizoen (voor 1954-55 is dat geel-zwart), en de legenda in het seizoensoverzicht toont elke periode
   met "rood", dus ook rood-blauw, als rood-wit. Graag rekening houden met `deel`. In `test_claude.js` r.104 heeft A de rood-wit-test
-  beperkt tot periodes zonder `deel`.
+  beperkt tot periodes zonder `deel`.~~ (gedaan door D, 22-12-2026)
 - ~~**D – clubkleuren (22-12-2026):** `clubkleuren` dekt nu alle seizoenen (geel-zwart voorlopig). In het kleurenblok op de VVV-pagina klopt de
   zin "Andere periodes nog niet vastgelegd." niet meer, en ook "geel-zwart of nog niet vastgelegd" in de legenda van het seizoensoverzicht
   niet. Blauw-wit volgt zodra die periode gevonden is.~~ (gedaan door D, 22-12-2026)
@@ -1887,8 +1887,8 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – voorzitter per seizoen** lezen uit `stats.json` → `voorzitters[seizoen]` (`[{id, naam, rol}]`, ook Z-rollen uit `rollen`), niet uit
-  `staff[].f === 'Z'` (`app.js`, `pSeizoen`). Daarmee verschijnt Van Knippenberg als voorzitter RvC in 2026-27.
+- ~~**D – voorzitter per seizoen** lezen uit `stats.json` → `voorzitters[seizoen]` (`[{id, naam, rol}]`, ook Z-rollen uit `rollen`), niet uit
+  `staff[].f === 'Z'` (`app.js`, `pSeizoen`). Daarmee verschijnt Van Knippenberg als voorzitter RvC in 2026-27.~~ (was al gedaan door D, 19-12-2026)
 - **A – stadions betaald voetbal:** nog 130 officiële profduels zonder stadion (was 1401); zie A *Openstaand*.
 - **A – geboortedatums** van 10 profspelers (`stats.json` → `records.zonder_geboortedatum`); zonder datum tellen ze niet mee in de
   leeftijdsrecords.
@@ -1934,6 +1934,12 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Clubkleuren per seizoensdeel (22-12-2026, veld `deel` van C, data van A): `kleurP(seizoen, deel)` kiest de periode met dat deel,
+  anders die zonder deel. Deelpagina's van 1954-55 tonen hun eigen kleurband en regel (NBVB: Sportclub Venlo '54 in rood-blauw; KNVB:
+  blauw-wit; KNVB-najaar geel-zwart, zonder band). Seizoensoverzicht: bij 1954-55 kleine stalen per deel met tooltip; legenda noemt
+  rood-blauw en blauw-wit als eigen kleuren met "1954-55, <ploeg>". `#/vvv`: deeltegels chronologisch met ploeg en deel. Kleurstalen en
+  -banden uit de tekst (rood-blauw, blauw-wit). De rood-wit-test in `test_claude.js` (r.104, aanpassing van A) kijkt nu naar rood én wit
+  zonder deel; nieuwe controles per deel. BUILD 2026-12-22-6.
 - Clubkleuren dekken alle seizoenen (22-12-2026, punt van A): de regel "Andere periodes nog niet vastgelegd" op `#/vvv` en "nog niet
   vastgelegd" in de legenda van het seizoensoverzicht verschijnen alleen nog als er seizoenen zonder periode in `clubkleuren` zijn (uit de
   data afgeleid). De legenda noemt elke kleur met haar periodes (nu: geel-zwart 1904–1967, 1982–nu; rood-wit 1967–1982). BUILD 2026-12-22-5.
