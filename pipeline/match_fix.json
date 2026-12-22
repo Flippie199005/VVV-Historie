@@ -6446,11 +6446,2393 @@
   "o": "Geldrop",
   "tr": "Frans Körver",
   "_tegenstander_bron": "Tegenstander is de amateurclub Geldrop (clubarchief \"VVV - Geldrop / AEK\"), niet AEK Athene: Transfermarkt, voetbalarchieven.nl en Wikipedia – KNVB beker 1993/94 noemen Geldrop. De oude koppeling kwam uit de clubnaam \" AEK\" in de link van het clubarchief.",
-  "_trainer_bron": "Trainer Frans Körver volgens Transfermarkt; zijn staf-periode (1992-93 en 1993-94) en alle officiële duels eromheen dekken dit duel. Het clubarchief gaf bij dit duel geen trainer."
+  "_trainer_bron": "Trainer Frans Körver volgens Transfermarkt; zijn staf-periode (1992-93 en 1993-94) en alle officiële duels eromheen dekken dit duel. Het clubarchief gaf bij dit duel geen trainer.",
+  "ev": [
+   {
+    "m": "19",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Verbeek"
+   },
+   {
+    "m": "20",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Remco Torken"
+   },
+   {
+    "m": "26",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Juno Verberne"
+   },
+   {
+    "m": "40",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Louis Laros"
+   },
+   {
+    "m": "41",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Remco Torken"
+   },
+   {
+    "m": "44",
+    "s": [
+     5,
+     1
+    ],
+    "v": 1,
+    "pn": "Remco Torken"
+   },
+   {
+    "m": "50",
+    "s": [
+     5,
+     2
+    ],
+    "v": 0,
+    "p": "Notten"
+   },
+   {
+    "m": "67",
+    "s": [
+     5,
+     3
+    ],
+    "v": 0,
+    "p": "Marco Smits"
+   }
+  ],
+  "ht": "5-1",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): NIEUW: in de database stonden geen doelpuntenmakers. Limburgsch Dagblad geeft 27, 42 en 45 waar de andere kranten 26, 41 en 44 hebben. De 5-3 staat overal als 'Smits'; Marco Smits stond in de opstelling van Geldrop (Limb. Dagblad). VVV had ook een Werner Smits in het veld, maar geen krant meldt een eigen doelpunt.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
  },
  "1956-11-18|SC Enschede": {
   "tr": "Willy Kment",
   "_trainer_bron": "Op basis van zijn trainersperiode (1956-57) en de duels van 11-11 en 25-11-1956; geen bron voor dit duel zelf. Besluit Dave 22-12-2026.",
-  "note": "Competitieduel dat tien minuten voor het einde bij een 1-3 stand werd gestaakt wegens mist; het telt niet mee in de competitie en niet als wedstrijd van VVV. Het duel werd op 26 december 1956 opnieuw gespeeld (0-1). Doelpunten: Lenstra 0-1, Van der Wel 0-2, Lenstra 0-3, Sleven 1-3. Met 15.000 toeschouwers een publiekrecord voor Venlo. Trainer Willy Kment op basis van zijn trainersperiode en de duels van 11-11 en 25-11-1956; geen bron voor dit duel zelf (besluit Dave 22-12-2026)."
+  "note": "Competitieduel dat tien minuten voor het einde bij een 1-3 stand werd gestaakt wegens mist; het telt niet mee in de competitie en niet als wedstrijd van VVV. Het duel werd op 26 december 1956 opnieuw gespeeld (0-1). Doelpunten: Lenstra 0-1, Van der Wel 0-2, Lenstra 0-3, Sleven 1-3. Met 15.000 toeschouwers een publiekrecord voor Venlo. Trainer Willy Kment op basis van zijn trainersperiode en de duels van 11-11 en 25-11-1956; geen bron voor dit duel zelf (besluit Dave 22-12-2026).",
+  "ev": [
+   {
+    "m": "27",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Abe Lenstra"
+   },
+   {
+    "m": "39",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0,
+    "p": "Van der Wel"
+   },
+   {
+    "m": "63",
+    "s": [
+     0,
+     3
+    ],
+    "v": 0,
+    "p": "Abe Lenstra"
+   },
+   {
+    "m": "72",
+    "s": [
+     1,
+     3
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   }
+  ],
+  "ht": "0-2",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): NIEUW: in de database stonden geen doelpuntenmakers. Gestaakt wegens mist, 12 minuten voor tijd volgens Limburgsch Dagblad en Maasbode, 10 minuten volgens andere kranten. 0-2 is van Van der Wel (o.a. Dagblad v. N.-L., Alg. Dagblad, Limb. Dagblad); Maasbode en Prov. Overijsselsche noemen Voges. Alg. Dagblad zet de 0-2 in de 38e minuut. De Tijd noemt Snijders voor de 1-3, maar Snijders zelf wees volgens de Maasbode Sleven aan.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1955-09-18|Fortuna '54": {
+  "ev": [
+   {
+    "m": "9",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Coy Koopal"
+   },
+   {
+    "m": "16",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Angenent"
+   },
+   {
+    "m": "28",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Coy Koopal"
+   },
+   {
+    "m": "38",
+    "s": [
+     1,
+     3
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": "48",
+    "s": [
+     2,
+     3
+    ],
+    "v": 0,
+    "p": "Huis"
+   }
+  ],
+  "ht": "1-3",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "lu": [
+   [
+    "Frans Swinkels",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Piet Gubbels",
+    1
+   ],
+   [
+    "Harrie Steegh",
+    1
+   ],
+   [
+    "Willy Heger",
+    1
+   ],
+   [
+    "Ton van den Hurk",
+    1
+   ],
+   [
+    "Jan Klaassens",
+    1
+   ],
+   [
+    "Hay Lamberts",
+    1
+   ],
+   [
+    "Herman Teeuwen",
+    1,
+    1
+   ],
+   [
+    "Coy Koopal",
+    1,
+    2
+   ],
+   [
+    "Gijs Nass",
+    1
+   ],
+   [
+    "Jan Schatorjé",
+    1
+   ],
+   [
+    "Jacky Cordang",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ]
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): WIJKT AF VAN DATABASE: zes kranten (o.a. Limburgsch Dagblad, Gazet van Limburg, De Tijd) geven Koopal twee doelpunten; Hay Lamberts als maker van de 0-1 (na een kwartier) staat alleen in het Dagblad voor Noord-Limburg. 2-3: 3e minuut na rust (Gazet, De Tijd), 4e (Maasbode), 5e (Dagblad v. N.-L.), 9e (Handelsblad). Spelling ook Huijs/Huys. Minuut maar in één bron: 38 (Herman Teeuwen). Doelpunten in de opstelling aangepast: Hay Lamberts 0, Coy Koopal 2.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1955-10-30|NOAD": {
+  "ev": [
+   {
+    "m": "5",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jan Schatorjé"
+   },
+   {
+    "m": "35",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": "55",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Jan Schatorjé"
+   },
+   {
+    "m": "56",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Jan Schatorjé"
+   },
+   {
+    "m": "85",
+    "s": [
+     5,
+     0
+    ],
+    "v": 1,
+    "pn": "Jan Schatorjé"
+   }
+  ],
+  "ht": "2-0",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Doelpuntenmakers kloppen met de database. Limburgsch Dagblad schrijft de 4-0 en 5-0 als enige aan Teeuwen toe. 1-0: 5e (Volkskrant, Alg. Dagblad, Nieuwe Limburger), 6e (Dagblad v. N.-L.) of 7e minuut (Limb. Dagblad, Handelsblad). 2-0: 34e/35e of 40e minuut. 5-0: 84e of 85e minuut.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1956-03-18|FC Eindhoven": {
+  "ev": [
+   {
+    "m": "9",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Hay Lamberts"
+   }
+  ],
+  "ht": "0-1",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. De Maasbode, De Gooi- en Eemlander en het Algemeen Handelsblad noemen Jos Theuws als maker. Sommige kranten geven de 10e minuut.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1957-01-13|Sparta Rotterdam": {
+  "ev": [
+   {
+    "m": "21",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   },
+   {
+    "m": "52",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Verhoeven"
+   }
+  ],
+  "ht": "0-1",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. Dagblad voor Noord-Limburg noemt Van Ede voor de 1-1. 1-1 in de 6e (Limb. Dagblad, Handelsblad) of 7e minuut na rust (Alg. Dagblad, Nieuwe Limburger). Limb. Dagblad geeft voor de 0-1 de 22e minuut.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1957-05-19|NAC Breda": {
+  "ev": [
+   {
+    "m": "5",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Pierre Janse"
+   },
+   {
+    "m": "22",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Lambregts"
+   },
+   {
+    "m": "55",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Leo Canjels"
+   },
+   {
+    "m": "85",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0,
+    "p": "Leo Canjels"
+   }
+  ],
+  "ht": "1-1",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. De meeste kranten schrijven 'Jansen' of 'Janssen'; Dagblad v. N.-L. 'invaller Janse'. Limb. Dagblad noemt Sleven (3e minuut), Ons Noorden Teeuws. 1-1: 22e (Limb. Dagblad, Telegraaf), 23e of 28e minuut (Alg. Dagblad). 3-1: 85e tot 87e minuut.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1957-12-26|Tiglieja": {
+  "ht": "1-1",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Aantallen per speler kloppen met de database (Dagblad v. N.-L.). De volgorde na rust is NIET zeker, daarom daar geen tussenstand; ze volgt grotendeels De nieuwe Limburger: Nass, Wilkes (2), Sleven (2) en Theuws tot 1-7 binnen een kwartier na rust, strafschop Zorgvliet 1-8, Wilkes 1-9, Peters 2-9, en in de laatste vijf minuten Zorgvliet en Seelen. Die krant komt zo op Wilkes 3 en Zorgvliet 2. Limb. Dagblad geeft Seelen 2 en noemt voor de 1-0 Driessen (na een kwartier). 1-1 viel kort voor rust. Tiglieja miste een strafschop. De nieuwe Limburger drukt boven het verslag abusievelijk '2-12', en in de tekst '11-3'. Spelling ook Damen, Zorgvliedt en Tiglia. Minuut maar in één bron: 20 (Dahmen). Volgorde van de doelpunten niet zeker: geen scoreverloop ingevuld, de doelpuntenmakers blijven zoals ze waren.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1959-01-01|Tiglieja": {
+  "ev": [
+   {
+    "m": null,
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Karl-Heinz Spikofski"
+   },
+   {
+    "m": null,
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Willy Erkens"
+   },
+   {
+    "m": null,
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   },
+   {
+    "m": null,
+    "s": [
+     0,
+     4
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": null,
+    "s": [
+     0,
+     5
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   },
+   {
+    "m": null,
+    "s": [
+     0,
+     6
+    ],
+    "v": 1,
+    "pn": "Jan Schatorjé"
+   },
+   {
+    "m": "65",
+    "s": [
+     0,
+     7
+    ],
+    "v": 1,
+    "pn": "Karl-Heinz Spikofski"
+   },
+   {
+    "m": null,
+    "s": [
+     0,
+     8
+    ],
+    "v": 1,
+    "pn": "Willy Erkens"
+   },
+   {
+    "m": null,
+    "s": [
+     0,
+     9
+    ],
+    "v": 1,
+    "pn": "Jan Schatorjé"
+   },
+   {
+    "m": null,
+    "s": [
+     0,
+     10
+    ],
+    "v": 1,
+    "pn": "Karl-Heinz Spikofski"
+   },
+   {
+    "m": null,
+    "s": [
+     1,
+     10
+    ],
+    "v": 0,
+    "p": "Jacques Dielen"
+   },
+   {
+    "m": null,
+    "s": [
+     1,
+     11
+    ],
+    "v": 1,
+    "pn": "Karl-Heinz Spikofski"
+   },
+   {
+    "m": null,
+    "s": [
+     1,
+     12
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": null,
+    "s": [
+     1,
+     13
+    ],
+    "v": 1,
+    "pn": "Herman Teeuwen"
+   },
+   {
+    "m": null,
+    "s": [
+     1,
+     14
+    ],
+    "v": 1,
+    "pn": "Jan Klaassens"
+   },
+   {
+    "m": "90",
+    "s": [
+     2,
+     14
+    ],
+    "v": 0,
+    "p": "Damen"
+   }
+  ],
+  "ht": "0-5",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Eén bron voor het hele scoreverloop (Dagblad voor Noord-Limburg); klopt per speler met de database. Uitslag en ruststand staan ook bij worldfootball.net. Sleven miste na rust een strafschop. 2-14 viel vlak voor het eindsignaal. Minuut maar in één bron: 65 (Karl-Heinz Spikofski), 90 (Damen).",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1961-06-01|SC Amersfoort": {
+  "ev": [
+   {
+    "m": "23",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Houtveen"
+   },
+   {
+    "m": "31",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   },
+   {
+    "m": null,
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Jan Schatorjé"
+   },
+   {
+    "m": null,
+    "s": [
+     2,
+     2
+    ],
+    "v": 0,
+    "p": "Wery"
+   },
+   {
+    "m": null,
+    "s": [
+     3,
+     2
+    ],
+    "v": 0,
+    "p": "Wery"
+   }
+  ],
+  "ht": "1-2",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Doelpuntenmakers kloppen met de database; 2-2 na 90 minuten. De tegenstander speelde toen als HVC. 1-2 viel kort voor rust (Volkskrant), 2-2 kort na rust. 3-2 uit een vrije trap in de 2e (Parool, Nieuwe Haarlemsche Courant) of 3e minuut (Alg. Dagblad, Volkskrant) van de tweede verlenging. Minuut maar in één bron: 23 (Houtveen), 31 (Hans Sleven).",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json",
+  "verlenging": 30,
+  "_verlenging_bron": "Na verlenging volgens de kranten (kranten_scoreverloop_1955_1993.json) en de notitie van het clubarchief (stand na 90 minuten)."
+ },
+ "1962-04-29|Vitesse": {
+  "ev": [
+   {
+    "m": "32",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Ruiter"
+   },
+   {
+    "m": "68",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0,
+    "p": "Seelen"
+   },
+   {
+    "m": "85",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Victor Janssen"
+   }
+  ],
+  "ht": "1-0",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. Limb. Dagblad schrijft 'Ceelen' voor de 2-0, De nieuwe Limburger 'Selen'; Volkskrant, Vrije Volk en Parool 'Seelen'. Minuut maar in één bron: 68 (Seelen).",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1962-12-16|Standaard": {
+  "ev": [
+   {
+    "m": "4",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jan van den Heuvel"
+   },
+   {
+    "m": "12",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jan van den Heuvel"
+   },
+   {
+    "m": "23",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Jan van den Heuvel"
+   },
+   {
+    "m": "26",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   },
+   {
+    "m": "43",
+    "s": [
+     4,
+     1
+    ],
+    "v": 0,
+    "p": "Van Dijk"
+   },
+   {
+    "m": "48",
+    "s": [
+     5,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Koppers"
+   },
+   {
+    "m": "59",
+    "s": [
+     5,
+     2
+    ],
+    "v": 0,
+    "p": "Bongers"
+   },
+   {
+    "m": "82",
+    "s": [
+     6,
+     2
+    ],
+    "v": 1,
+    "pn": "Hans Sleven"
+   }
+  ],
+  "ht": "4-1",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. 6-2: Limb. Dagblad heeft tien minuten voor tijd (80e). De Tijd/De Maasbode geeft als enige 5-1 als ruststand. Minuut maar in één bron: 12 (Jan van den Heuvel), 59 (Bongers), 82 (Hans Sleven).",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1963-08-25|Telstar": {
+  "ev": [
+   {
+    "m": "10",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Allart"
+   },
+   {
+    "m": "65",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Jan van den Heuvel",
+    "f": "pen"
+   }
+  ],
+  "ht": "0-1",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. 0-1: Alg. Dagblad 9e minuut. 1-1: na 20 (Limb. Dagblad, Handelsblad), 21 (Alg. Dagblad, Nieuwe Limburger) of 22 minuten in de tweede helft (De Tijd).",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1964-01-05|Enschedese Boys": {
+  "ev": [
+   {
+    "m": null,
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Leusink"
+   },
+   {
+    "m": "25",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0,
+    "p": "Van Stuivenberg"
+   },
+   {
+    "m": "26",
+    "s": [
+     0,
+     3
+    ],
+    "v": 0,
+    "p": "Leusink"
+   },
+   {
+    "m": "32",
+    "s": [
+     0,
+     4
+    ],
+    "v": 0,
+    "p": "Leusink"
+   },
+   {
+    "m": "75",
+    "s": [
+     1,
+     4
+    ],
+    "v": 1,
+    "pn": "Dick Schenkel"
+   }
+  ],
+  "ht": "0-4",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. Limb. Dagblad noemt als enige De Oude voor de 1-4. Minuut 0-1 verschilt per krant: 7e (Tubantia), 8e (Vrije Volk) of 10e (Limb. Dagblad). Het Vrije Volk zet 0-2, 0-3 en 0-4 in de 27e, 28e en 33e minuut.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1964-02-16|Sittardia": {
+  "ev": [
+   {
+    "m": "15",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Derix"
+   },
+   {
+    "m": "51",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Arie de Oude"
+   },
+   {
+    "m": "80",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0,
+    "p": "Guns"
+   }
+  ],
+  "ht": "0-1",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. De Telegraaf geeft als enige beide VVV-doelpunten aan De Oude. Minuut maar in één bron: 15 (Frans Derix).",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1964-05-03|SC Veendam": {
+  "ev": [
+   {
+    "m": "5",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Arie de Oude"
+   },
+   {
+    "m": "33",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Arie de Oude"
+   },
+   {
+    "m": "45",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Arie de Oude"
+   },
+   {
+    "m": "51",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Bennie Slaats"
+   },
+   {
+    "m": "60",
+    "s": [
+     5,
+     0
+    ],
+    "v": 1,
+    "pn": "Bennie Slaats"
+   },
+   {
+    "m": "85",
+    "s": [
+     5,
+     1
+    ],
+    "v": 0,
+    "p": "Hemmo Kerkhof"
+   }
+  ],
+  "ht": "3-0",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. 2-0: 33e minuut (Nieuwsblad v.h. Noorden, Limb. Dagblad), De nieuwe Limburger 42e; die krant zet de 3-0 in de 44e minuut. 4-0: Limb. Dagblad ongeveer de 50e minuut. Minuut maar in één bron: 45 (Arie de Oude), 51 (Bennie Slaats).",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1964-11-08|SC Veendam": {
+  "ev": [
+   {
+    "m": "8",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Uittenbosch"
+   },
+   {
+    "m": "13",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0,
+    "p": "Beuvink"
+   },
+   {
+    "m": "30",
+    "s": [
+     3,
+     0
+    ],
+    "v": 0,
+    "p": "Nienhuis"
+   },
+   {
+    "m": "36",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Dick Schenkel"
+   },
+   {
+    "m": null,
+    "s": [
+     4,
+     1
+    ],
+    "v": 0,
+    "p": "Nienhuis"
+   },
+   {
+    "m": "85",
+    "s": [
+     5,
+     1
+    ],
+    "v": 0,
+    "p": "Bé Kuiper"
+   },
+   {
+    "m": null,
+    "s": [
+     5,
+     2
+    ],
+    "v": 1,
+    "pn": "Dick Schenkel",
+    "f": "pen"
+   }
+  ],
+  "ht": "3-1",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. De Telegraaf noemt als enige De Bruin voor de strafschop en verwisselt de makers van 2-0 en 3-0; Het Vrije Volk noemt Pascal voor de 2-0. 3-0 viel rond het halfuur, 4-1 binnen tien minuten na rust, 5-2 enkele minuten voor tijd. Minuut maar in één bron: 36 (Dick Schenkel), 85 (Bé Kuiper).",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1964-11-29|Enschedese Boys": {
+  "ev": [
+   {
+    "m": "2",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": "10",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Leusink"
+   },
+   {
+    "m": "37",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": "46",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Cor de Meulemeester"
+   },
+   {
+    "m": "49",
+    "s": [
+     3,
+     2
+    ],
+    "v": 0,
+    "p": "Buma"
+   },
+   {
+    "m": "85",
+    "s": [
+     4,
+     2
+    ],
+    "v": 1,
+    "pn": "Frans Derix"
+   },
+   {
+    "m": "88",
+    "s": [
+     4,
+     3
+    ],
+    "v": 0,
+    "p": "Roordink"
+   }
+  ],
+  "ht": "2-1",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. Minuten (Nieuwe Limburger / Tubantia / Vrije Volk): 1-1 11/10/8, 2-1 37/38/36, 3-2 49/49/53, 4-2 81/85/86, 4-3 88/88/89. Alg. Dagblad noemt als enige Hilgerink voor de 4-3. Minuut maar in één bron: 10 (Leusink), 37 (Cor de Meulemeester), 85 (Frans Derix).",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1965-02-21|FC Eindhoven": {
+  "ev": [
+   {
+    "m": "16",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Harrie Steegh"
+   },
+   {
+    "m": "30",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Brouns"
+   },
+   {
+    "m": "72",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Oomens"
+   }
+  ],
+  "ht": "1-1",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. Limb. Dagblad wijkt af: 0-1 na 20 minuten, 1-1 vijf minuten voor rust en 2-1 van Brouns na 25 minuten in de tweede helft; alle andere kranten geven Oomens.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1968-03-03|Heracles Almelo": {
+  "ev": [
+   {
+    "m": "15",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Frans Derix"
+   },
+   {
+    "m": "39",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Loek Huibers"
+   },
+   {
+    "m": "44",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Sef Horsels"
+   },
+   {
+    "m": "55",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Don Burhenne"
+   },
+   {
+    "m": "58",
+    "s": [
+     5,
+     0
+    ],
+    "v": 1,
+    "pn": "Loek Huibers"
+   },
+   {
+    "m": "61",
+    "s": [
+     6,
+     0
+    ],
+    "v": 1,
+    "pn": "Sef Horsels"
+   },
+   {
+    "m": "67",
+    "s": [
+     6,
+     1
+    ],
+    "v": 0,
+    "p": "Morsink"
+   },
+   {
+    "m": "89",
+    "s": [
+     7,
+     1
+    ],
+    "v": 1,
+    "pn": "Don Burhenne"
+   }
+  ],
+  "ht": "3-0",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "lu": [
+   [
+    "Frans Swinkels",
+    1
+   ],
+   [
+    "André Orval",
+    1
+   ],
+   [
+    "Huub Vercoulen",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Heinz Lowin",
+    1
+   ],
+   [
+    "Ger Deenen",
+    1
+   ],
+   [
+    "Leo Raats",
+    1
+   ],
+   [
+    "Loek Huibers",
+    1,
+    2
+   ],
+   [
+    "Frans Derix",
+    1,
+    1
+   ],
+   [
+    "Jan Verbong",
+    1
+   ],
+   [
+    "Sef Horsels",
+    1,
+    2
+   ],
+   [
+    "Don Burhenne",
+    1,
+    2
+   ],
+   [
+    "Jan van 't Hek",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ]
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): WIJKT AF VAN DATABASE bij de 1-0: de database heeft een eigen doelpunt van Wolfram Arnthof. De nieuwe Limburger, Tubantia en de Volkskrant geven het doelpunt aan Frans Derix; de eerste twee beschrijven dat zijn harde schot via stopper Arnthof ('Amthof') over de doelman ging. Geen van deze kranten noemt het een eigen doelpunt. Limb. Dagblad noemt Horsels ('Horzels'), 14e minuut. Verdere minuten in Limb. Dagblad: 2-0 38e, 3-0 43e. De nieuwe Limburger: 4-0 56e, 5-0 59e. Minuut maar in één bron: 39 (Loek Huibers), 44 (Sef Horsels), 58 (Loek Huibers), 67 (Morsink), 89 (Don Burhenne). Doelpunten in de opstelling aangepast: Frans Derix 1.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1969-05-27|AGOVV Apeldoorn": {
+  "ev": [
+   {
+    "m": "2",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Evers"
+   },
+   {
+    "m": "6",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Piet Kooiman",
+    "f": "pen"
+   },
+   {
+    "m": "75",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Tiesselink"
+   },
+   {
+    "m": "81",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0,
+    "p": "Tiesselink"
+   },
+   {
+    "m": null,
+    "s": [
+     3,
+     2
+    ],
+    "v": 1,
+    "pn": "Wim Weijs"
+   },
+   {
+    "m": "89",
+    "s": [
+     4,
+     2
+    ],
+    "v": 0,
+    "p": "Wentink"
+   }
+  ],
+  "ht": "1-1",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): DATUM IN DE LIJST KLOPT NIET: gespeeld op 26 mei 1969 (Tweede Pinksterdag), niet op 27 mei. Het Algemeen Dagblad van 24 mei kondigt het duel voor die dag aan, het verslag staat al in de kranten van 27 mei ('gistermiddag'), en Wikipedia geeft ook 26 mei. OOK DE MAKERS WIJKEN AF: Kooiman (strafschop) en Weijs in De nieuwe Limburger, Volkskrant, Vrije Volk en Rotterdamsch Parool. Wikipedia volgt de database (Derix 6e uit strafschop, Van Elst 84e); De Tijd heeft Derix en 'Jansen', Alg. Dagblad tweemaal Kooiman. De nieuwe Limburger noemt Tiesselink voor de 1-0. 2-1: Wikipedia 80e minuut. Vrije Volk en De Waarheid geven 1-0 als ruststand. 4-2 in de laatste minuut. Minuut maar in één bron: 75 (Tiesselink). Doelpunten in de opstelling aangepast: Frans Derix 0, Tiny van Elst 0, Piet Kooiman 1, Wim Weijs 1.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json",
+  "lu": [
+   [
+    "Piet Kowcz",
+    1
+   ],
+   [
+    "Jan van 't Hek",
+    1
+   ],
+   [
+    "Ger Deenen",
+    1
+   ],
+   [
+    "Huub Schuurs",
+    1
+   ],
+   [
+    "Huub Vercoulen",
+    1
+   ],
+   [
+    "Wiel Rouleaux",
+    1
+   ],
+   [
+    "Henk Speijcken",
+    1
+   ],
+   [
+    "Wim Weijs",
+    1,
+    1
+   ],
+   [
+    "Piet Kooiman",
+    1,
+    1,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Frans Derix",
+    1
+   ],
+   [
+    "Ton van Elst",
+    1
+   ],
+   [
+    "Tiny van Elst",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ]
+  ]
+ },
+ "1969-10-05|FC Wageningen": {
+  "ev": [
+   {
+    "m": "3",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Cas Janssens"
+   },
+   {
+    "m": "31",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0,
+    "p": "Cas Janssens"
+   },
+   {
+    "m": "48",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Peter Thonen"
+   },
+   {
+    "m": "55",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0,
+    "p": "Ton van de Weerd"
+   },
+   {
+    "m": "58",
+    "s": [
+     4,
+     1
+    ],
+    "v": 0,
+    "p": "Hans Posthumus"
+   },
+   {
+    "m": "62",
+    "s": [
+     5,
+     1
+    ],
+    "v": 0,
+    "p": "Cas Janssens"
+   }
+  ],
+  "ht": "2-0",
+  "lu": [
+   [
+    "Mat Teeuwen",
+    1
+   ],
+   [
+    "Piet Kooiman",
+    1
+   ],
+   [
+    "Henk Speijcken",
+    1
+   ],
+   [
+    "Jacques Hermans",
+    1
+   ],
+   [
+    "Harald Stoter",
+    1
+   ],
+   [
+    "Peter Thonen",
+    1,
+    1
+   ],
+   [
+    "Wiel Rouleaux",
+    1
+   ],
+   [
+    "Don Burhenne",
+    1
+   ],
+   [
+    "Jan Verbong",
+    1
+   ],
+   [
+    "Jac Weeres",
+    1
+   ],
+   [
+    "Ves Jacobs",
+    1
+   ]
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): WIJKT AF VAN DATABASE: Peter Thonen ('Toonen') maakte de 2-1 volgens o.a. Parool, Trouw, Volkskrant, Telegraaf, De Tijd, Limburgsch Dagblad en Wikipedia. Wiel Rouleaux staat alleen in De nieuwe Limburger. De Telegraaf en De Tijd geven 2-1 als ruststand en draaien 4-1 en 5-1 om. 5-1: Trouw 68e minuut (slecht leesbaar). De minuten komen uit Parool, Trouw en Wikipedia. Doelpunten in de opstelling aangepast: Wiel Rouleaux 0, Peter Thonen 1.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1970-03-15|Baronie": {
+  "ev": [
+   {
+    "m": "39",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "p": "Brouwers",
+    "f": "ed"
+   },
+   {
+    "m": "65",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Heyboer"
+   },
+   {
+    "m": "68",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Van Iersel",
+    "f": "pen"
+   }
+  ],
+  "ht": "0-1",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): WIJKT AF VAN DATABASE bij de 0-1: Parool, Alg. Dagblad, Telegraaf en De Tijd geven een eigen doelpunt van Brouwers. De nieuwe Limburger legt het uit: Jac Weeres kopte langs de doelman en Brouwers werkte de bal op de lijn verkeerd weg. Die krant en Wikipedia houden Weeres aan. 1-1: 60e (Nieuwe Limburger), 64e (Wikipedia) of 65e minuut (Parool). 2-1: Nieuwe Limburger 78e minuut. Minuut maar in één bron: 65 (Heyboer). Doelpunten in de opstelling aangepast: Jac Weeres 0.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json",
+  "lu": [
+   [
+    "Leo Vervoort",
+    1
+   ],
+   [
+    "Huub Vercoulen",
+    1
+   ],
+   [
+    "Jacques Hermans",
+    1
+   ],
+   [
+    "Huub Schuurs",
+    1
+   ],
+   [
+    "Harald Stoter",
+    1
+   ],
+   [
+    "André Orval",
+    1
+   ],
+   [
+    "Jos Simons",
+    1
+   ],
+   [
+    "Piet Kooiman",
+    1
+   ],
+   [
+    "Jac Weeres",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Don Burhenne",
+    1
+   ],
+   [
+    "Ves Jacobs",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Henk Speijcken",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ],
+   [
+    "Wiel Rouleaux",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ]
+  ]
+ },
+ "1970-08-16|Sparta Rotterdam": {
+  "ev": [
+   {
+    "m": "5",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Nol Heijerman"
+   },
+   {
+    "m": "48",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Don Burhenne"
+   },
+   {
+    "m": "58",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Aad Koudijzer"
+   }
+  ],
+  "ht": "1-0",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database, maar de kranten zijn verdeeld over de 1-1. Burhenne: De nieuwe Limburger, Rotterdamsch Parool en Het Parool, de eerste twee met een beschrijving van de goal. Jan Verbong: Limb. Dagblad, Telegraaf, Vrije Volk, Handelsblad, De Waarheid en Leeuwarder Courant.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1970-08-23|RBC Roosendaal": {
+  "ev": [
+   {
+    "m": "3",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jac Weeres"
+   },
+   {
+    "m": "8",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Van Hal",
+    "f": "pen"
+   },
+   {
+    "m": "17",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Gillissen"
+   },
+   {
+    "m": "19",
+    "s": [
+     2,
+     2
+    ],
+    "v": 1,
+    "pn": "Don Burhenne"
+   },
+   {
+    "m": "50",
+    "s": [
+     3,
+     2
+    ],
+    "v": 0,
+    "p": "Redel"
+   }
+  ],
+  "ht": "2-2",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "lu": [
+   [
+    "Piet Schroemges",
+    1
+   ],
+   [
+    "Wiel Smets",
+    1
+   ],
+   [
+    "Jacques Hermans",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Huub Vercoulen",
+    1
+   ],
+   [
+    "Harald Stoter",
+    1
+   ],
+   [
+    "André Orval",
+    1
+   ],
+   [
+    "Huub Schuurs",
+    1
+   ],
+   [
+    "Jos Simons",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Jan Verbong",
+    1
+   ],
+   [
+    "Jac Weeres",
+    1,
+    1
+   ],
+   [
+    "Don Burhenne",
+    1,
+    1
+   ],
+   [
+    "Ves Jacobs",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ],
+   [
+    "Hay Holthuijsen",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ]
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): WIJKT AF VAN DATABASE bij de 2-2: Don Burhenne volgens zeven kranten (o.a. Nieuwe Limburger, Trouw, Handelsblad, Telegraaf); alleen Wikipedia heeft, net als de database, Huub Schuurs (19e). Handelsblad en Alg. Dagblad geven de 2-1 aan Redel. Handelsblad heeft 0-1 in de 1e, 2-2 in de 20e en 3-2 in de 60e minuut. Alg. Dagblad geeft 2-1 als ruststand. Minuut maar in één bron: 19 (Don Burhenne). Doelpunten in de opstelling aangepast: Huub Schuurs 0, Don Burhenne 1.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1973-03-18|PEC Zwolle": {
+  "ev": [
+   {
+    "m": "40",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Gerrit Kramer"
+   },
+   {
+    "m": "70",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Schubert",
+    "f": "pen"
+   },
+   {
+    "m": "80",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Joop de Klerk"
+   }
+  ],
+  "ht": "1-0",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database, maar de 2-1 is omstreden. De Klerk: De Tijd, Volkskrant, Telegraaf en Alg. Dagblad. Joop Hendricks: Limburgsch Dagblad, dat beschrijft hoe hij de inzet van De Klerk bij de tweede paal binnenwerkte, en ook De Waarheid, Vrije Volk en Leeuwarder Courant. 1-0: 40e (De Waarheid, Vrije Volk, Leeuwarder Courant: zelfde persbericht) of 42e minuut (De Tijd). 2-1: 74e (Limb. Dagblad), 80e (De Tijd) of 85e minuut (persbericht). Minuut maar in één bron: 40 (Gerrit Kramer), 80 (Joop de Klerk).",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1974-02-10|FC Dordrecht": {
+  "ev": [
+   {
+    "m": "40",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Dubbeld"
+   },
+   {
+    "m": "44",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0,
+    "p": "Dubbeld"
+   },
+   {
+    "m": "58",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Lorenz Hilkes"
+   },
+   {
+    "m": "62",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0,
+    "p": "Naaktgeboren"
+   },
+   {
+    "m": "83",
+    "s": [
+     3,
+     2
+    ],
+    "v": 1,
+    "pn": "Mikan Jovanovic"
+   },
+   {
+    "m": "88",
+    "s": [
+     3,
+     3
+    ],
+    "v": 1,
+    "pn": "Joop de Klerk"
+   }
+  ],
+  "ht": "2-0",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): WIJKT AF VAN DATABASE bij de 3-3: Joop de Klerk volgens Telegraaf, De Tijd, Volkskrant, Alg. Dagblad en Vrije Volk (na een pass van Jovanovic). Limburgsch Dagblad, Parool en De Waarheid geven Jovanovic twee doelpunten, zoals de database. 2-0: 42e tot 44e minuut. 2-1: Limb. Dagblad 57e. Parool en De Waarheid zetten 2-1, 3-1 en 3-2 in de 65e, 70e en 75e minuut. Minuut maar in één bron: 44 (Dubbeld), 58 (Lorenz Hilkes). Doelpunten in de opstelling aangepast: Mikan Jovanovic 1, Joop de Klerk 1.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json",
+  "lu": [
+   [
+    "Piet Schroemges",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Piet Pala",
+    1
+   ],
+   [
+    "Jacques Hermans",
+    1
+   ],
+   [
+    "Huub Schuurs",
+    1
+   ],
+   [
+    "Marty van den Tillaar",
+    1
+   ],
+   [
+    "Joop Hendricks",
+    1
+   ],
+   [
+    "Gerrit van Tilburg",
+    1
+   ],
+   [
+    "Albert van der Weide",
+    1
+   ],
+   [
+    "Joop de Klerk",
+    1,
+    1
+   ],
+   [
+    "Lorenz Hilkes",
+    1,
+    1
+   ],
+   [
+    "Mikan Jovanovic",
+    1,
+    1
+   ],
+   [
+    "Jacques Ewalts",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ]
+  ]
+ },
+ "1974-03-03|PEC Zwolle": {
+  "ev": [
+   {
+    "m": "11",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Lorenz Hilkes",
+    "f": "pen"
+   },
+   {
+    "m": "12",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Heskamp"
+   },
+   {
+    "m": "18",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Lorenz Hilkes"
+   },
+   {
+    "m": "42",
+    "s": [
+     2,
+     2
+    ],
+    "v": 0,
+    "p": "Heskamp"
+   },
+   {
+    "m": "55",
+    "s": [
+     2,
+     3
+    ],
+    "v": 1,
+    "pn": "Albert van der Weide"
+   },
+   {
+    "m": "90",
+    "s": [
+     3,
+     3
+    ],
+    "v": 0,
+    "p": "Klaas Drost"
+   }
+  ],
+  "ht": "2-2",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. De eerste vier minuten volgen Trouw; de Volkskrant zet de 0-1 in de 10e minuut. Parool, De Waarheid en Leeuwarder Courant (zelfde persbericht) geven 15, 16, 20, 45, 50 en 89/90 en noemen Van Tilburg voor de 2-3. 3-3 viel in blessuretijd (Volkskrant), uit een vrije trap. 2-3: Trouw 54e minuut. Minuut maar in één bron: 11 (Lorenz Hilkes), 12 (Heskamp), 18 (Lorenz Hilkes), 42 (Heskamp).",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1974-08-21|FC Volendam": {
+  "ev": [
+   {
+    "m": "12",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Piet Pala"
+   },
+   {
+    "m": "31",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Mikan Jovanovic"
+   },
+   {
+    "m": "53",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0,
+    "p": "Wim Kwakman"
+   },
+   {
+    "m": "65",
+    "s": [
+     2,
+     2
+    ],
+    "v": 0,
+    "p": "Jac Jonk"
+   },
+   {
+    "m": "89",
+    "s": [
+     3,
+     2
+    ],
+    "v": 0,
+    "p": "Jan Karsten"
+   }
+  ],
+  "ht": "0-2",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database, maar de 0-2 is omstreden. De Tijd (kopbal van Jovanovic uit een voorzet van Vercoulen) en het verslag in Het Parool noemen Jovanovic. Volkskrant, Limb. Dagblad en Leeuwarder Courant noemen Vercoulen; Alg. Dagblad, De Waarheid en de uitslagenlijst van Het Parool 'Verhoelen'. De minuten komen uit het persbericht in de korte overzichten. 3-2: 88e of 89e minuut. De Tijd drukt abusievelijk 3-1 als uitslag.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1975-04-06|FC Dordrecht": {
+  "ev": [
+   {
+    "m": "10",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Joop de Klerk"
+   },
+   {
+    "m": "18",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Joop de Klerk"
+   },
+   {
+    "m": "38",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Mikan Jovanovic"
+   },
+   {
+    "m": "56",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Albert van der Weide"
+   },
+   {
+    "m": "74",
+    "s": [
+     5,
+     0
+    ],
+    "v": 1,
+    "p": "Gerrit de Keizer",
+    "f": "ed"
+   }
+  ],
+  "ht": "3-0",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): WIJKT AF VAN DATABASE bij de 5-0: eigen doelpunt van De Keizer volgens Alg. Dagblad, Telegraaf (75e), Limb. Dagblad, Parool, De Waarheid en Leeuwarder Courant. Vrije Volk en Volkskrant geven De Klerk zijn derde; Vrije Volk schrijft dat De Keizer het doel nog probeerde af te schermen. Jovanovic miste kort voor rust een strafschop. Doelpunten in de opstelling aangepast: Joop de Klerk 2.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json",
+  "lu": [
+   [
+    "Eddy Sobczak",
+    1
+   ],
+   [
+    "Huub Vercoulen",
+    1
+   ],
+   [
+    "Jacques Hermans",
+    1
+   ],
+   [
+    "Huub Schuurs",
+    1
+   ],
+   [
+    "Gerrit Kramer",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Piet Pala",
+    1
+   ],
+   [
+    "Marinus van Dinter",
+    1
+   ],
+   [
+    "Albert van der Weide",
+    1,
+    1,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Joop de Klerk",
+    1,
+    2
+   ],
+   [
+    "Mikan Jovanovic",
+    1,
+    1
+   ],
+   [
+    "Kees Jansen",
+    1
+   ],
+   [
+    "Huub Boots",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ],
+   [
+    "Eddy Beckers",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ]
+  ]
+ },
+ "1975-09-07|SC Cambuur": {
+  "ev": [
+   {
+    "m": "32",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Mikan Jovanovic"
+   },
+   {
+    "m": "41",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Roel Brinks",
+    "f": "pen"
+   },
+   {
+    "m": "48",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Rein Timmermans"
+   },
+   {
+    "m": "77",
+    "s": [
+     2,
+     2
+    ],
+    "v": 1,
+    "pn": "Albert van der Weide"
+   }
+  ],
+  "ht": "1-1",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. Na verlenging nog 2-2; VVV wint na strafschoppen (3-4). 0-1: 32e (Telegraaf, Vrije Volk) of vijf minuten voor rust (Limb. Dagblad). 2-2: 77e (Limb. Dagblad, Leeuwarder Courant) of 74e minuut (Telegraaf, Vrije Volk). 1-1 volgens de verslagen vlak voor rust.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1976-01-04|SVV": {
+  "ev": [
+   {
+    "m": "7",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Steenbergen"
+   },
+   {
+    "m": "44",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Mikan Jovanovic"
+   }
+  ],
+  "ht": "1-1",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database, maar de kranten zijn verdeeld. Jovanovic: Vrije Volk (vrije trap van Schuurs, daarna Jovanovic in tweede instantie), Alg. Dagblad en Volkskrant. Huub Schuurs: Limburgsch Dagblad, Telegraaf, Parool en De Waarheid.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1978-03-04|PSV": {
+  "ev": [
+   {
+    "m": "9",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Gerrie Deijkers"
+   },
+   {
+    "m": "60",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "p": "Huub Stevens",
+    "f": "ed"
+   }
+  ],
+  "ht": "1-0",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): WIJKT AF VAN DATABASE bij de 1-1: Volkskrant, Parool en Vrije Volk noemen het een eigen doelpunt van Huub Stevens. Alle verslagen beschrijven een schot van Albert van der Weide dat via het hoofd van Stevens binnenging. 1-0: Alg. Dagblad 8e minuut. Doelpunten in de opstelling aangepast: Albert van der Weide 0.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json",
+  "lu": [
+   [
+    "Eddy Sobczak",
+    1
+   ],
+   [
+    "Frans Nijssen",
+    1
+   ],
+   [
+    "Peter Franken",
+    1,
+    0,
+    1
+   ],
+   [
+    "Albert van der Weide",
+    1
+   ],
+   [
+    "Ger van Rosmalen",
+    1
+   ],
+   [
+    "Piet Pala",
+    1
+   ],
+   [
+    "Dick Advocaat",
+    1
+   ],
+   [
+    "André Oostrom",
+    1
+   ],
+   [
+    "Stefan Kurcinac",
+    1,
+    0,
+    0,
+    0,
+    "U"
+   ],
+   [
+    "Mikan Jovanovic",
+    1,
+    0,
+    1
+   ],
+   [
+    "Henk Janssen",
+    1
+   ],
+   [
+    "Lorenz Hilkes",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ]
+  ]
+ },
+ "1980-03-30|SC Veendam": {
+  "ev": [
+   {
+    "m": "8",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Jan Korte"
+   },
+   {
+    "m": "31",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Henk Janssen"
+   },
+   {
+    "m": "37",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Jurrie Koolhof"
+   },
+   {
+    "m": "43",
+    "s": [
+     2,
+     2
+    ],
+    "v": 1,
+    "p": "Jurrie Koolhof",
+    "f": "ed"
+   }
+  ],
+  "ht": "2-2",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database: Limburgsch Dagblad, Nieuwsblad van het Noorden en Alg. Dagblad geven bij de 2-2 een eigen doelpunt van Koolhof. Telegraaf, Volkskrant en De Waarheid hebben tweemaal Janssen, met de minuten 17, 23, 31 en 44. De gekozen minuten volgen het Limburgsch Dagblad; Nieuwsblad van het Noorden zit daar dichtbij (1-0 na negen minuten, 2-1 zeven minuten voor rust). Minuut maar in één bron: 8 (Jan Korte), 31 (Henk Janssen), 37 (Jurrie Koolhof), 43 (Jurrie Koolhof).",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
+ },
+ "1980-11-16|SC Amersfoort": {
+  "ev": [
+   {
+    "m": "6",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Jaap van Pelt"
+   },
+   {
+    "m": "45",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Stefan Kurcinac",
+    "f": "pen"
+   },
+   {
+    "m": "97",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Ruud Wetzel"
+   },
+   {
+    "m": "98",
+    "s": [
+     2,
+     2
+    ],
+    "v": 1,
+    "pn": "Willy Bothmer"
+   }
+  ],
+  "ht": "1-1",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Klopt met de database. 1-1 na 90 minuten; VVV wint na strafschoppen (2-4). Limb. Dagblad geeft voor de 1-0 de 8e minuut.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json",
+  "verlenging": 30,
+  "_verlenging_bron": "Na verlenging volgens de kranten (kranten_scoreverloop_1955_1993.json) en de notitie van het clubarchief (stand na 90 minuten)."
+ },
+ "1993-05-09|Heracles Almelo": {
+  "ev": [
+   {
+    "m": "23",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   }
+  ],
+  "ht": "0-1",
+  "_ev_bron": "Krantenonderzoek scoreverloop (kranten_scoreverloop_1955_1993.json): Minuut 23 in alle kranten, de database heeft 22. GEEN NACOMPETITIE: het was een gewoon competitieduel in de eerste divisie (Alg. Dagblad: voorlaatste competitieronde). Na rust niet hervat omdat scheidsrechter Schaap ziek werd. Het restant op 12 mei eindigde in 0-1, opnieuw door Graef (87e); eindstand 0-2.",
+  "_scoreverloop_bron": "kranten_scoreverloop_1955_1993.json"
  }
 }

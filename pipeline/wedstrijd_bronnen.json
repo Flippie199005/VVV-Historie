@@ -6930,6 +6930,78 @@
     "doelpunten"
    ],
    "notitie": "opstelling/Gijs Nass (ja)"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1956-11-19",
+   "delpher": "MMKB19:000340016:mpeg21:a00089",
+   "velden": [
+    "doelpunten",
+    "ruststand",
+    "opstelling"
+   ],
+   "notitie": "p. 5; Krantenonderzoek scoreverloop: NIEUW: in de database stonden geen doelpuntenmakers. Gestaakt wegens mist, 12 minuten voor tijd volgens Limburgsch Dagblad en Maasbode, 10 minuten volgens andere kranten. 0-2 is van Van der Wel (o.a. Dagblad v. N.-L., Alg. Dagblad, Limb. Dagblad); Maasbode en Prov. Overijsselsche noemen Voges. Alg. Dagblad zet de 0-2 in de 38e minuut. De Tijd noemt Snijders voor de 1-3, maar Snijders zelf wees volgens de Maasbode Sleven aan.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1956-11-19",
+   "delpher": "MMCC02:211176042:mpeg21:a00041",
+   "velden": [
+    "doelpunten",
+    "ruststand",
+    "uitslag",
+    "toeschouwers",
+    "scheidsrechter"
+   ],
+   "notitie": "p. 4",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Provinciale Overijsselsche en Zwolsche courant",
+   "datum": "1956-11-19",
+   "delpher": "MMHCO02:163871043:mpeg21:a00064",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Maasbode",
+   "datum": "1956-11-19",
+   "delpher": "MMKB15:000559067:mpeg21:a00048",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1956-11-19",
+   "delpher": "ddd:010418626:mpeg21:a0085",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 3",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1956-11-19",
+   "delpher": "MMCC01:048041015:mpeg21:a00055",
+   "velden": [
+    "doelpunten",
+    "ruststand",
+    "uitslag",
+    "toeschouwers"
+   ],
+   "notitie": "p. 4",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
   }
  ],
  "1957-04-10|Fortuna Düsseldorf": [
@@ -8256,6 +8328,1899 @@
     "uitslag"
    ],
    "notitie": "VVV Venlo – Geldrop 5-3; bevestigt de tegenstander."
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1993-10-11",
+   "delpher": "ddd:010637664:mpeg21:a0208",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 13; Krantenonderzoek scoreverloop: NIEUW: in de database stonden geen doelpuntenmakers. Limburgsch Dagblad geeft 27, 42 en 45 waar de andere kranten 26, 41 en 44 hebben. De 5-3 staat overal als 'Smits'; Marco Smits stond in de opstelling van Geldrop (Limb. Dagblad). VVV had ook een Werner Smits in het veld, maar geen krant meldt een eigen doelpunt.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1993-10-11",
+   "delpher": "KBPERS01:003111009:mpeg21:a00158",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1993-10-11",
+   "delpher": "ABCDDD:010842355:mpeg21:a0184",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1993-10-11",
+   "delpher": "ABCDDD:010866825:mpeg21:a0135",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1955-09-18|Fortuna '54": [
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1955-09-19",
+   "delpher": "ddd:011027619:mpeg21:a0098",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 3; Krantenonderzoek scoreverloop: WIJKT AF VAN DATABASE: zes kranten (o.a. Limburgsch Dagblad, Gazet van Limburg, De Tijd) geven Koopal twee doelpunten; Hay Lamberts als maker van de 0-1 (na een kwartier) staat alleen in het Dagblad voor Noord-Limburg. 2-3: 3e minuut na rust (Gazet, De Tijd), 4e (Maasbode), 5e (Dagblad v. N.-L.), 9e (Handelsblad). Spelling ook Huijs/Huys. Minuut maar in één bron: 38 (Herman Teeuwen). Doelpunten in de opstelling aangepast: Hay Lamberts 0, Coy Koopal 2.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Gazet van Limburg",
+   "datum": "1955-09-19",
+   "delpher": "MMCC01:047992068:mpeg21:a00049",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 3",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Tijd",
+   "datum": "1955-09-19",
+   "delpher": "ddd:011203096:mpeg21:a0169",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 7",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Maasbode",
+   "datum": "1955-09-19",
+   "delpher": "MMKB15:000570016:mpeg21:a00061",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 7",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Handelsblad",
+   "datum": "1955-09-19",
+   "delpher": "KBNRC01:000041480:mpeg21:a0091",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1955-09-19",
+   "delpher": "MMCC02:211171067:mpeg21:a00048",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1955-10-30|NOAD": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1955-10-31",
+   "delpher": "MMCC02:211172026:mpeg21:a00038",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4; Krantenonderzoek scoreverloop: Doelpuntenmakers kloppen met de database. Limburgsch Dagblad schrijft de 4-0 en 5-0 als enige aan Teeuwen toe. 1-0: 5e (Volkskrant, Alg. Dagblad, Nieuwe Limburger), 6e (Dagblad v. N.-L.) of 7e minuut (Limb. Dagblad, Handelsblad). 2-0: 34e/35e of 40e minuut. 5-0: 84e of 85e minuut.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1955-10-31",
+   "delpher": "MMCC01:048034026:mpeg21:a00074",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1955-10-31",
+   "delpher": "ABCDDD:010842728:mpeg21:a0136",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1955-10-31",
+   "delpher": "MMKB19:000331026:mpeg21:a00087",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1955-10-31",
+   "delpher": "ddd:011027426:mpeg21:a0104",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 3",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Handelsblad",
+   "datum": "1955-10-31",
+   "delpher": "KBNRC01:000041642:mpeg21:a0083",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1956-03-18|FC Eindhoven": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1956-03-19",
+   "delpher": "MMCC01:048037016:mpeg21:a00071",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4; Krantenonderzoek scoreverloop: Klopt met de database. De Maasbode, De Gooi- en Eemlander en het Algemeen Handelsblad noemen Jos Theuws als maker. Sommige kranten geven de 10e minuut.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1956-03-19",
+   "delpher": "ddd:010419180:mpeg21:a0106",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 3",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1956-03-19",
+   "delpher": "MMKB19:000330067:mpeg21:a00120",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 7",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1956-03-19",
+   "delpher": "MMCC02:211173067:mpeg21:a00049",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Maasbode",
+   "datum": "1956-03-19",
+   "delpher": "MMKB15:000576067:mpeg21:a00076",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 7",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Gooi- en Eemlander",
+   "datum": "1956-03-19",
+   "delpher": "MMGAGM01:234878067:mpeg21:a00066",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1957-01-13|Sparta Rotterdam": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1957-01-14",
+   "delpher": "MMKB19:000346011:mpeg21:a00091",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5; Krantenonderzoek scoreverloop: Klopt met de database. Dagblad voor Noord-Limburg noemt Van Ede voor de 1-1. 1-1 in de 6e (Limb. Dagblad, Handelsblad) of 7e minuut na rust (Alg. Dagblad, Nieuwe Limburger). Limb. Dagblad geeft voor de 0-1 de 22e minuut.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1957-01-14",
+   "delpher": "MMCC01:048042011:mpeg21:a00050",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 3",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1957-01-14",
+   "delpher": "MMKB23:001919011:mpeg21:a00053",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 3",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Handelsblad",
+   "datum": "1957-01-14",
+   "delpher": "KBNRC01:000037448:mpeg21:a0091",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-01-14",
+   "delpher": "MMCC02:211177011:mpeg21:a00036",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 3",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1957-05-19|NAC Breda": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-05-20",
+   "delpher": "MMCC02:211178042:mpeg21:a00050",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4; Krantenonderzoek scoreverloop: Klopt met de database. De meeste kranten schrijven 'Jansen' of 'Janssen'; Dagblad v. N.-L. 'invaller Janse'. Limb. Dagblad noemt Sleven (3e minuut), Ons Noorden Teeuws. 1-1: 22e (Limb. Dagblad, Telegraaf), 23e of 28e minuut (Alg. Dagblad). 3-1: 85e tot 87e minuut.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1957-05-20",
+   "delpher": "MMKB19:000347042:mpeg21:a00115",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 8",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1957-05-20",
+   "delpher": "ddd:110586935:mpeg21:a0170",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 7",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1957-05-20",
+   "delpher": "MMKB23:001917042:mpeg21:a00071",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1957-05-20",
+   "delpher": "MMCC01:048044017:mpeg21:a00055",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 3",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Nieuwsblad van het Zuiden",
+   "datum": "1957-05-20",
+   "delpher": "MMKB19:000640042:mpeg21:a00060",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1957-12-26|Tiglieja": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1957-12-27",
+   "delpher": "MMCC02:211180073:mpeg21:a00063",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5; Krantenonderzoek scoreverloop: Aantallen per speler kloppen met de database (Dagblad v. N.-L.). De volgorde na rust is NIET zeker, daarom daar geen tussenstand; ze volgt grotendeels De nieuwe Limburger: Nass, Wilkes (2), Sleven (2) en Theuws tot 1-7 binnen een kwartier na rust, strafschop Zorgvliet 1-8, Wilkes 1-9, Peters 2-9, en in de laatste vijf minuten Zorgvliet en Seelen. Die krant komt zo op Wilkes 3 en Zorgvliet 2. Limb. Dagblad geeft Seelen 2 en noemt voor de 1-0 Driessen (na een kwartier). 1-1 viel kort voor rust. Tiglieja miste een strafschop. De nieuwe Limburger drukt boven het verslag abusievelijk '2-12', en in de tekst '11-3'. Spelling ook Damen, Zorgvliedt en Tiglia. Minuut maar in één bron: 20 (Dahmen). Volgorde van de doelpunten niet zeker: geen scoreverloop ingevuld, de doelpuntenmakers blijven zoals ze waren.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1957-12-27",
+   "delpher": "MMCC01:048047046:mpeg21:a00074",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1957-12-27",
+   "delpher": "MMKB23:001916073:mpeg21:a00075",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1959-01-01|Tiglieja": [
+  {
+   "naam": "Dagblad voor Noord-Limburg",
+   "datum": "1959-01-02",
+   "delpher": "MMCC02:211185001:mpeg21:a00118",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 11; Krantenonderzoek scoreverloop: Eén bron voor het hele scoreverloop (Dagblad voor Noord-Limburg); klopt per speler met de database. Uitslag en ruststand staan ook bij worldfootball.net. Sleven miste na rust een strafschop. 2-14 viel vlak voor het eindsignaal. Minuut maar in één bron: 65 (Karl-Heinz Spikofski), 90 (Damen).",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "worldfootball.net (alleen uitslag en ruststand)",
+   "link": "https://www.worldfootball.net/teams/rkvv-tiglia/vvv-venlo/11",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1961-06-01|SC Amersfoort": [
+  {
+   "naam": "Nieuwe Haarlemsche courant",
+   "datum": "1961-06-02",
+   "delpher": "MMNHA03:179272049:mpeg21:a00124",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 9; Krantenonderzoek scoreverloop: Doelpuntenmakers kloppen met de database; 2-2 na 90 minuten. De tegenstander speelde toen als HVC. 1-2 viel kort voor rust (Volkskrant), 2-2 kort na rust. 3-2 uit een vrije trap in de 2e (Parool, Nieuwe Haarlemsche Courant) of 3e minuut (Alg. Dagblad, Volkskrant) van de tweede verlenging. Minuut maar in één bron: 23 (Houtveen), 31 (Hans Sleven).",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1961-06-02",
+   "delpher": "KBPERS01:002794027:mpeg21:a00136",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1961-06-02",
+   "delpher": "ABCDDD:010840703:mpeg21:a0275",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1961-06-02",
+   "delpher": "ABCDDD:010877402:mpeg21:a0278",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1962-04-29|Vitesse": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1962-04-30",
+   "delpher": "MMCC01:048078024:mpeg21:a00067",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4; Krantenonderzoek scoreverloop: Klopt met de database. Limb. Dagblad schrijft 'Ceelen' voor de 2-0, De nieuwe Limburger 'Selen'; Volkskrant, Vrije Volk en Parool 'Seelen'. Minuut maar in één bron: 68 (Seelen).",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1962-04-30",
+   "delpher": "ddd:010418684:mpeg21:a0104",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het vrije volk",
+   "datum": "1962-04-30",
+   "delpher": "ddd:010953826:mpeg21:a0191",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 10",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1962-04-30",
+   "delpher": "ABCDDD:010876870:mpeg21:a0147",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1962-12-16|Standaard": [
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1962-12-17",
+   "delpher": "ddd:010418953:mpeg21:a0113",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 3; Krantenonderzoek scoreverloop: Klopt met de database. 6-2: Limb. Dagblad heeft tien minuten voor tijd (80e). De Tijd/De Maasbode geeft als enige 5-1 als ruststand. Minuut maar in één bron: 12 (Jan van den Heuvel), 59 (Bongers), 82 (Hans Sleven).",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1962-12-17",
+   "delpher": "MMCC01:048084023:mpeg21:a00046",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 3",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1962-12-17",
+   "delpher": "KBPERS01:002801040:mpeg21:a00101",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1962-12-17",
+   "delpher": "ABCDDD:010876478:mpeg21:a0149",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1963-08-25|Telstar": [
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1963-08-26",
+   "delpher": "ddd:010525944:mpeg21:a0193",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 7; Krantenonderzoek scoreverloop: Klopt met de database. 0-1: Alg. Dagblad 9e minuut. 1-1: na 20 (Limb. Dagblad, Handelsblad), 21 (Alg. Dagblad, Nieuwe Limburger) of 22 minuten in de tweede helft (De Tijd).",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Handelsblad",
+   "datum": "1963-08-26",
+   "delpher": "KBNRC01:000033479:mpeg21:a0107",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1963-08-26",
+   "delpher": "MMCC01:048091026:mpeg21:a00056",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1963-08-26",
+   "delpher": "KBPERS01:002815049:mpeg21:a00105",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Tijd De Maasbode",
+   "datum": "1963-08-26",
+   "delpher": "ddd:011233553:mpeg21:a0111",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 6",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1964-01-05|Enschedese Boys": [
+  {
+   "naam": "Twentsch dagblad Tubantia",
+   "datum": "1964-01-06",
+   "delpher": "MMHCO02:163813004:mpeg21:a00151",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 9; Krantenonderzoek scoreverloop: Klopt met de database. Limb. Dagblad noemt als enige De Oude voor de 1-4. Minuut 0-1 verschilt per krant: 7e (Tubantia), 8e (Vrije Volk) of 10e (Limb. Dagblad). Het Vrije Volk zet 0-2, 0-3 en 0-4 in de 27e, 28e en 33e minuut.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1964-01-06",
+   "delpher": "MMCC01:048096004:mpeg21:a00052",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het vrije volk",
+   "datum": "1964-01-06",
+   "delpher": "ddd:010954340:mpeg21:a0199",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 12",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1964-01-06",
+   "delpher": "ddd:010525953:mpeg21:a0124",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 6",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1964-01-06",
+   "delpher": "KBPERS01:002823004:mpeg21:a00112",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1964-02-16|Sittardia": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1964-02-17",
+   "delpher": "MMCC01:048097006:mpeg21:a00043",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4; Krantenonderzoek scoreverloop: Klopt met de database. De Telegraaf geeft als enige beide VVV-doelpunten aan De Oude. Minuut maar in één bron: 15 (Frans Derix).",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1964-02-17",
+   "delpher": "ddd:010525989:mpeg21:a0097",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Nieuwe Tilburgsche courant",
+   "datum": "1964-02-17",
+   "delpher": "MMKB19:002068040:mpeg21:a00084",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 6",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De waarheid",
+   "datum": "1964-02-17",
+   "delpher": "ddd:010372080:mpeg21:a0098",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1964-02-17",
+   "delpher": "KBPERS01:002823040:mpeg21:a00113",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1964-05-03|SC Veendam": [
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1964-05-04",
+   "delpher": "ddd:010676136:mpeg21:a0207",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 15; Krantenonderzoek scoreverloop: Klopt met de database. 2-0: 33e minuut (Nieuwsblad v.h. Noorden, Limb. Dagblad), De nieuwe Limburger 42e; die krant zet de 3-0 in de 44e minuut. 4-0: Limb. Dagblad ongeveer de 50e minuut. Minuut maar in één bron: 45 (Arie de Oude), 51 (Bennie Slaats).",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1964-05-04",
+   "delpher": "MMCC01:048100003:mpeg21:a00067",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1964-05-04",
+   "delpher": "ddd:010525699:mpeg21:a0160",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 7",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1964-05-04",
+   "delpher": "ddd:110588600:mpeg21:a0227",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 9",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1964-11-08|SC Veendam": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1964-11-09",
+   "delpher": "MMCC01:048106007:mpeg21:a00049",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4; Krantenonderzoek scoreverloop: Klopt met de database. De Telegraaf noemt als enige De Bruin voor de strafschop en verwisselt de makers van 2-0 en 3-0; Het Vrije Volk noemt Pascal voor de 2-0. 3-0 viel rond het halfuur, 4-1 binnen tien minuten na rust, 5-2 enkele minuten voor tijd. Minuut maar in één bron: 36 (Dick Schenkel), 85 (Bé Kuiper).",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1964-11-09",
+   "delpher": "ddd:010678777:mpeg21:a0171",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 11",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1964-11-09",
+   "delpher": "ddd:010526264:mpeg21:a0208",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 9",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Tijd De Maasbode",
+   "datum": "1964-11-09",
+   "delpher": "ddd:011233720:mpeg21:a0128",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 6",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De waarheid",
+   "datum": "1964-11-09",
+   "delpher": "ddd:010372304:mpeg21:a0100",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1964-11-29|Enschedese Boys": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1964-11-30",
+   "delpher": "MMCC01:048106025:mpeg21:a00040",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4; Krantenonderzoek scoreverloop: Klopt met de database. Minuten (Nieuwe Limburger / Tubantia / Vrije Volk): 1-1 11/10/8, 2-1 37/38/36, 3-2 49/49/53, 4-2 81/85/86, 4-3 88/88/89. Alg. Dagblad noemt als enige Hilgerink voor de 4-3. Minuut maar in één bron: 10 (Leusink), 37 (Cor de Meulemeester), 85 (Frans Derix).",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Twentsch dagblad Tubantia",
+   "datum": "1964-11-30",
+   "delpher": "MMHCO02:163823037:mpeg21:a00162",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 12",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het vrije volk",
+   "datum": "1964-11-30",
+   "delpher": "ddd:010955316:mpeg21:a0231",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 14",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1964-11-30",
+   "delpher": "ddd:110588725:mpeg21:a0237",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 9",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1965-02-21|FC Eindhoven": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1965-02-22",
+   "delpher": "MMCC01:048109019:mpeg21:a00042",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 4; Krantenonderzoek scoreverloop: Klopt met de database. Limb. Dagblad wijkt af: 0-1 na 20 minuten, 1-1 vijf minuten voor rust en 2-1 van Brouns na 25 minuten in de tweede helft; alle andere kranten geven Oomens.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het vrije volk",
+   "datum": "1965-02-22",
+   "delpher": "ddd:010955393:mpeg21:a0226",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 14",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1965-02-22",
+   "delpher": "ddd:010526199:mpeg21:a0220",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 13",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1965-02-22",
+   "delpher": "ddd:110589114:mpeg21:a0244",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 8",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1968-03-03|Heracles Almelo": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1968-03-04",
+   "delpher": "MMCC01:048145003:mpeg21:a00047",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5; Krantenonderzoek scoreverloop: WIJKT AF VAN DATABASE bij de 1-0: de database heeft een eigen doelpunt van Wolfram Arnthof. De nieuwe Limburger, Tubantia en de Volkskrant geven het doelpunt aan Frans Derix; de eerste twee beschrijven dat zijn harde schot via stopper Arnthof ('Amthof') over de doelman ging. Geen van deze kranten noemt het een eigen doelpunt. Limb. Dagblad noemt Horsels ('Horzels'), 14e minuut. Verdere minuten in Limb. Dagblad: 2-0 38e, 3-0 43e. De nieuwe Limburger: 4-0 56e, 5-0 59e. Minuut maar in één bron: 39 (Loek Huibers), 44 (Sef Horsels), 58 (Loek Huibers), 67 (Morsink), 89 (Don Burhenne). Doelpunten in de opstelling aangepast: Frans Derix 1.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Tubantia",
+   "datum": "1968-03-04",
+   "delpher": "KBPERS01:003300003:mpeg21:a00212",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1968-03-04",
+   "delpher": "ddd:010539107:mpeg21:a0193",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 11",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1968-03-04",
+   "delpher": "ABCDDD:010880303:mpeg21:a0147",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1969-05-27|AGOVV Apeldoorn": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1969-05-27",
+   "delpher": "MMCC01:048159021:mpeg21:a00170",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 17; Krantenonderzoek scoreverloop: DATUM IN DE LIJST KLOPT NIET: gespeeld op 26 mei 1969 (Tweede Pinksterdag), niet op 27 mei. Het Algemeen Dagblad van 24 mei kondigt het duel voor die dag aan, het verslag staat al in de kranten van 27 mei ('gistermiddag'), en Wikipedia geeft ook 26 mei. OOK DE MAKERS WIJKEN AF: Kooiman (strafschop) en Weijs in De nieuwe Limburger, Volkskrant, Vrije Volk en Rotterdamsch Parool. Wikipedia volgt de database (Derix 6e uit strafschop, Van Elst 84e); De Tijd heeft Derix en 'Jansen', Alg. Dagblad tweemaal Kooiman. De nieuwe Limburger noemt Tiesselink voor de 1-0. 2-1: Wikipedia 80e minuut. Vrije Volk en De Waarheid geven 1-0 als ruststand. 4-2 in de laatste minuut. Minuut maar in één bron: 75 (Tiesselink). Doelpunten in de opstelling aangepast: Frans Derix 0, Tiny van Elst 0, Piet Kooiman 1, Wim Weijs 1.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1969-05-27",
+   "delpher": "ABCDDD:010848102:mpeg21:a0237",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het vrije volk",
+   "datum": "1969-05-27",
+   "delpher": "ddd:010956935:mpeg21:a0343",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 25",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het Rotterdamsch parool",
+   "datum": "1969-05-27",
+   "delpher": "MMSARO03:259062021:mpeg21:a00141",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 13",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1969-05-27",
+   "delpher": "KBPERS01:002842021:mpeg21:a00204",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "bron": "Wikipedia – Tweede divisie 1968/69/Wedstrijden",
+   "beoordeling": "Doelpuntenmakers: minstens twee onafhankelijke kranten en voetbalarchieven.nl geven de makers op de site; Wikipedia volgt het clubarchief (krantenonderzoek 22-12-2026). Minuten en toeschouwers volgens de vaste regel.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1969-10-05|FC Wageningen": [
+  {
+   "naam": "Het Parool",
+   "datum": "1969-10-06",
+   "delpher": "ABCDDD:010838057:mpeg21:a0186",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "Krantenonderzoek scoreverloop: WIJKT AF VAN DATABASE: Peter Thonen ('Toonen') maakte de 2-1 volgens o.a. Parool, Trouw, Volkskrant, Telegraaf, De Tijd, Limburgsch Dagblad en Wikipedia. Wiel Rouleaux staat alleen in De nieuwe Limburger. De Telegraaf en De Tijd geven 2-1 als ruststand en draaien 4-1 en 5-1 om. 5-1: Trouw 68e minuut (slecht leesbaar). De minuten komen uit Parool, Trouw en Wikipedia. Doelpunten in de opstelling aangepast: Wiel Rouleaux 0, Peter Thonen 1.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Trouw",
+   "datum": "1969-10-06",
+   "delpher": "ABCDDD:010818565:mpeg21:a0182",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1969-10-06",
+   "delpher": "ABCDDD:010848162:mpeg21:a0230",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1969-10-06",
+   "delpher": "ddd:011197909:mpeg21:a0241",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 15",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1969-10-06",
+   "delpher": "MMCC01:048164005:mpeg21:a00165",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 16",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1970-03-15|Baronie": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1970-03-16",
+   "delpher": "MMCC01:048169013:mpeg21:a00218",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 19; Krantenonderzoek scoreverloop: WIJKT AF VAN DATABASE bij de 0-1: Parool, Alg. Dagblad, Telegraaf en De Tijd geven een eigen doelpunt van Brouwers. De nieuwe Limburger legt het uit: Jac Weeres kopte langs de doelman en Brouwers werkte de bal op de lijn verkeerd weg. Die krant en Wikipedia houden Weeres aan. 1-1: 60e (Nieuwe Limburger), 64e (Wikipedia) of 65e minuut (Parool). 2-1: Nieuwe Limburger 78e minuut. Minuut maar in één bron: 65 (Heyboer). Doelpunten in de opstelling aangepast: Jac Weeres 0.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1970-03-16",
+   "delpher": "ABCDDD:010837603:mpeg21:a0216",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1970-03-16",
+   "delpher": "ddd:011197944:mpeg21:a0239",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 11",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1970-03-16",
+   "delpher": "KBPERS01:002845013:mpeg21:a00167",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De tijd",
+   "datum": "1970-03-16",
+   "delpher": "ddd:011235595:mpeg21:a0204",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 9",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "bron": "Wikipedia – Tweede divisie 1969/70/Wedstrijden",
+   "beoordeling": "Doelpuntenmakers: minstens twee onafhankelijke kranten en voetbalarchieven.nl geven de makers op de site; Wikipedia volgt het clubarchief (krantenonderzoek 22-12-2026). Minuten en toeschouwers volgens de vaste regel.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1970-08-16|Sparta Rotterdam": [
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1970-08-17",
+   "delpher": "MMCC01:048174014:mpeg21:a00106",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 11; Krantenonderzoek scoreverloop: Klopt met de database, maar de kranten zijn verdeeld over de 1-1. Burhenne: De nieuwe Limburger, Rotterdamsch Parool en Het Parool, de eerste twee met een beschrijving van de goal. Jan Verbong: Limb. Dagblad, Telegraaf, Vrije Volk, Handelsblad, De Waarheid en Leeuwarder Courant.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het Rotterdamsch parool",
+   "datum": "1970-08-17",
+   "delpher": "MMSARO03:259077014:mpeg21:a00089",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 7",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1970-08-17",
+   "delpher": "ABCDDD:010836313:mpeg21:a0242",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De waarheid",
+   "datum": "1970-08-17",
+   "delpher": "ddd:010374249:mpeg21:a0088",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 6",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1970-08-17",
+   "delpher": "ddd:010541091:mpeg21:a0204",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 10",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1970-08-23|RBC Roosendaal": [
+  {
+   "naam": "Trouw",
+   "datum": "1970-08-24",
+   "delpher": "ABCDDD:010818502:mpeg21:a0163",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "Krantenonderzoek scoreverloop: WIJKT AF VAN DATABASE bij de 2-2: Don Burhenne volgens zeven kranten (o.a. Nieuwe Limburger, Trouw, Handelsblad, Telegraaf); alleen Wikipedia heeft, net als de database, Huub Schuurs (19e). Handelsblad en Alg. Dagblad geven de 2-1 aan Redel. Handelsblad heeft 0-1 in de 1e, 2-2 in de 20e en 3-2 in de 60e minuut. Alg. Dagblad geeft 2-1 als ruststand. Minuut maar in één bron: 19 (Don Burhenne). Doelpunten in de opstelling aangepast: Huub Schuurs 0, Don Burhenne 1.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De nieuwe Limburger",
+   "datum": "1970-08-24",
+   "delpher": "MMCC01:048174021:mpeg21:a00151",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 15",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Handelsblad",
+   "datum": "1970-08-24",
+   "delpher": "KBNRC01:000033263:mpeg21:a0071",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1970-08-24",
+   "delpher": "ddd:010541097:mpeg21:a0203",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 10",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1970-08-24",
+   "delpher": "ddd:011198155:mpeg21:a0228",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 17",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "bron": "Wikipedia – Tweede divisie 1970/71/Wedstrijden",
+   "beoordeling": "Doelpuntenmakers: minstens twee onafhankelijke kranten en voetbalarchieven.nl geven de makers op de site; Wikipedia volgt het clubarchief (krantenonderzoek 22-12-2026). Minuten en toeschouwers volgens de vaste regel.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1973-03-18|PEC Zwolle": [
+  {
+   "naam": "De tijd",
+   "datum": "1973-03-19",
+   "delpher": "ddd:011236441:mpeg21:a0158",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 2; Krantenonderzoek scoreverloop: Klopt met de database, maar de 2-1 is omstreden. De Klerk: De Tijd, Volkskrant, Telegraaf en Alg. Dagblad. Joop Hendricks: Limburgsch Dagblad, dat beschrijft hoe hij de inzet van De Klerk bij de tweede paal binnenwerkte, en ook De Waarheid, Vrije Volk en Leeuwarder Courant. 1-0: 40e (De Waarheid, Vrije Volk, Leeuwarder Courant: zelfde persbericht) of 42e minuut (De Tijd). 2-1: 74e (Limb. Dagblad), 80e (De Tijd) of 85e minuut (persbericht). Minuut maar in één bron: 40 (Gerrit Kramer), 80 (Joop de Klerk).",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1973-03-19",
+   "delpher": "ddd:010556209:mpeg21:a0199",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 11",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1973-03-19",
+   "delpher": "ABCDDD:010849531:mpeg21:a0130",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1973-03-19",
+   "delpher": "ddd:011197005:mpeg21:a0267",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. IV",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De waarheid",
+   "datum": "1973-03-19",
+   "delpher": "ddd:010375043:mpeg21:a0087",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1974-02-10|FC Dordrecht": [
+  {
+   "naam": "De Telegraaf",
+   "datum": "1974-02-11",
+   "delpher": "ddd:011239205:mpeg21:a0245",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. V; Krantenonderzoek scoreverloop: WIJKT AF VAN DATABASE bij de 3-3: Joop de Klerk volgens Telegraaf, De Tijd, Volkskrant, Alg. Dagblad en Vrije Volk (na een pass van Jovanovic). Limburgsch Dagblad, Parool en De Waarheid geven Jovanovic twee doelpunten, zoals de database. 2-0: 42e tot 44e minuut. 2-1: Limb. Dagblad 57e. Parool en De Waarheid zetten 2-1, 3-1 en 3-2 in de 65e, 70e en 75e minuut. Minuut maar in één bron: 44 (Dubbeld), 58 (Lorenz Hilkes). Doelpunten in de opstelling aangepast: Mikan Jovanovic 1, Joop de Klerk 1.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De tijd",
+   "datum": "1974-02-11",
+   "delpher": "ddd:011236410:mpeg21:a0156",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 2",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1974-02-11",
+   "delpher": "ddd:010560507:mpeg21:a0179",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 11",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1974-02-11",
+   "delpher": "ABCDDD:010849781:mpeg21:a0128",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1974-02-11",
+   "delpher": "KBPERS01:002896009:mpeg21:a00157",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het vrije volk",
+   "datum": "1974-02-11",
+   "delpher": "ddd:010958351:mpeg21:a0285",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 16",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1974-03-03|PEC Zwolle": [
+  {
+   "naam": "Trouw",
+   "datum": "1974-03-04",
+   "delpher": "ABCDDD:010822775:mpeg21:a0161",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "Krantenonderzoek scoreverloop: Klopt met de database. De eerste vier minuten volgen Trouw; de Volkskrant zet de 0-1 in de 10e minuut. Parool, De Waarheid en Leeuwarder Courant (zelfde persbericht) geven 15, 16, 20, 45, 50 en 89/90 en noemen Van Tilburg voor de 2-3. 3-3 viel in blessuretijd (Volkskrant), uit een vrije trap. 2-3: Trouw 54e minuut. Minuut maar in één bron: 11 (Lorenz Hilkes), 12 (Heskamp), 18 (Lorenz Hilkes), 42 (Heskamp).",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1974-03-04",
+   "delpher": "ABCDDD:010849799:mpeg21:a0130",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1974-03-04",
+   "delpher": "ddd:010560912:mpeg21:a0140",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 11",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1974-03-04",
+   "delpher": "ddd:011198417:mpeg21:a0294",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. IV",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1974-03-04",
+   "delpher": "ABCDDD:010837543:mpeg21:a0191",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1974-08-21|FC Volendam": [
+  {
+   "naam": "De tijd",
+   "datum": "1974-08-22",
+   "delpher": "ddd:011236675:mpeg21:a0109",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 8; Krantenonderzoek scoreverloop: Klopt met de database, maar de 0-2 is omstreden. De Tijd (kopbal van Jovanovic uit een voorzet van Vercoulen) en het verslag in Het Parool noemen Jovanovic. Volkskrant, Limb. Dagblad en Leeuwarder Courant noemen Vercoulen; Alg. Dagblad, De Waarheid en de uitslagenlijst van Het Parool 'Verhoelen'. De minuten komen uit het persbericht in de korte overzichten. 3-2: 88e of 89e minuut. De Tijd drukt abusievelijk 3-1 als uitslag.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1974-08-22",
+   "delpher": "ABCDDD:010837350:mpeg21:a0226",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1974-08-22",
+   "delpher": "ddd:010560822:mpeg21:a0251",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 1",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Leeuwarder courant",
+   "datum": "1974-08-22",
+   "delpher": "ddd:010619723:mpeg21:a0287",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 17",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De waarheid",
+   "datum": "1974-08-22",
+   "delpher": "ddd:010375936:mpeg21:a0033",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 2",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1975-04-06|FC Dordrecht": [
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1975-04-07",
+   "delpher": "ddd:010560709:mpeg21:a0156",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 10; Krantenonderzoek scoreverloop: WIJKT AF VAN DATABASE bij de 5-0: eigen doelpunt van De Keizer volgens Alg. Dagblad, Telegraaf (75e), Limb. Dagblad, Parool, De Waarheid en Leeuwarder Courant. Vrije Volk en Volkskrant geven De Klerk zijn derde; Vrije Volk schrijft dat De Keizer het doel nog probeerde af te schermen. Jovanovic miste kort voor rust een strafschop. Doelpunten in de opstelling aangepast: Joop de Klerk 2.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1975-04-07",
+   "delpher": "ddd:011198789:mpeg21:a0223",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 2",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1975-04-07",
+   "delpher": "KBPERS01:002912006:mpeg21:a00150",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1975-04-07",
+   "delpher": "ABCDDD:010839962:mpeg21:a0199",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het vrije volk",
+   "datum": "1975-04-07",
+   "delpher": "ddd:010958735:mpeg21:a0282",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 17",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1975-04-07",
+   "delpher": "ABCDDD:010881783:mpeg21:a0137",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1975-09-07|SC Cambuur": [
+  {
+   "naam": "Leeuwarder courant",
+   "datum": "1975-09-08",
+   "delpher": "ddd:010620041:mpeg21:a0226",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 15; Krantenonderzoek scoreverloop: Klopt met de database. Na verlenging nog 2-2; VVV wint na strafschoppen (3-4). 0-1: 32e (Telegraaf, Vrije Volk) of vijf minuten voor rust (Limb. Dagblad). 2-2: 77e (Limb. Dagblad, Leeuwarder Courant) of 74e minuut (Telegraaf, Vrije Volk). 1-1 volgens de verslagen vlak voor rust.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1975-09-08",
+   "delpher": "ddd:010560275:mpeg21:a0218",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 15",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het vrije volk",
+   "datum": "1975-09-08",
+   "delpher": "ddd:010958865:mpeg21:a0240",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 15",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1975-09-08",
+   "delpher": "ddd:011198894:mpeg21:a0238",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. IV",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1975-09-08",
+   "delpher": "KBPERS01:002916007:mpeg21:a00094",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1976-01-04|SVV": [
+  {
+   "naam": "Het vrije volk",
+   "datum": "1976-01-05",
+   "delpher": "ddd:010959130:mpeg21:a0207",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 14; Krantenonderzoek scoreverloop: Klopt met de database, maar de kranten zijn verdeeld. Jovanovic: Vrije Volk (vrije trap van Schuurs, daarna Jovanovic in tweede instantie), Alg. Dagblad en Volkskrant. Huub Schuurs: Limburgsch Dagblad, Telegraaf, Parool en De Waarheid.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1976-01-05",
+   "delpher": "KBPERS01:002917003:mpeg21:a00118",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1976-01-05",
+   "delpher": "ABCDDD:010880831:mpeg21:a0110",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1976-01-05",
+   "delpher": "ddd:010560451:mpeg21:a0173",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 9",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1976-01-05",
+   "delpher": "ddd:011199923:mpeg21:a0174",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 2",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1978-03-04|PSV": [
+  {
+   "naam": "De Volkskrant",
+   "datum": "1978-03-06",
+   "delpher": "ABCDDD:010880935:mpeg21:a0114",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "Krantenonderzoek scoreverloop: WIJKT AF VAN DATABASE bij de 1-1: Volkskrant, Parool en Vrije Volk noemen het een eigen doelpunt van Huub Stevens. Alle verslagen beschrijven een schot van Albert van der Weide dat via het hoofd van Stevens binnenging. 1-0: Alg. Dagblad 8e minuut. Doelpunten in de opstelling aangepast: Albert van der Weide 0.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1978-03-06",
+   "delpher": "KBPERS01:002943005:mpeg21:a00112",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het Parool",
+   "datum": "1978-03-06",
+   "delpher": "ABCDDD:010839451:mpeg21:a0236",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het vrije volk",
+   "datum": "1978-03-06",
+   "delpher": "ddd:010959826:mpeg21:a0247",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 16",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De waarheid",
+   "datum": "1978-03-06",
+   "delpher": "ddd:010376487:mpeg21:a0089",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 5",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1980-03-30|SC Veendam": [
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1980-03-31",
+   "delpher": "ddd:010570856:mpeg21:a0204",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 11; Krantenonderzoek scoreverloop: Klopt met de database: Limburgsch Dagblad, Nieuwsblad van het Noorden en Alg. Dagblad geven bij de 2-2 een eigen doelpunt van Koolhof. Telegraaf, Volkskrant en De Waarheid hebben tweemaal Janssen, met de minuten 17, 23, 31 en 44. De gekozen minuten volgen het Limburgsch Dagblad; Nieuwsblad van het Noorden zit daar dichtbij (1-0 na negen minuten, 2-1 zeven minuten voor rust). Minuut maar in één bron: 8 (Jan Korte), 31 (Henk Janssen), 37 (Jurrie Koolhof), 43 (Jurrie Koolhof).",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Nieuwsblad van het Noorden",
+   "datum": "1980-03-31",
+   "delpher": "ddd:011018988:mpeg21:a0307",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 17",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1980-03-31",
+   "delpher": "KBPERS01:002963025:mpeg21:a00171",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1980-03-31",
+   "delpher": "ddd:011200762:mpeg21:a0219",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 16",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1980-03-31",
+   "delpher": "ABCDDD:010879809:mpeg21:a0182",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1980-11-16|SC Amersfoort": [
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1980-11-17",
+   "delpher": "KBPERS01:002971014:mpeg21:a00152",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "Krantenonderzoek scoreverloop: Klopt met de database. 1-1 na 90 minuten; VVV wint na strafschoppen (2-4). Limb. Dagblad geeft voor de 1-0 de 8e minuut.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1980-11-17",
+   "delpher": "ddd:011204806:mpeg21:a0259",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 15",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Volkskrant",
+   "datum": "1980-11-17",
+   "delpher": "ABCDDD:010880084:mpeg21:a0151",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Het vrije volk",
+   "datum": "1980-11-17",
+   "delpher": "ddd:010960690:mpeg21:a0259",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 17",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1980-11-17",
+   "delpher": "ddd:010570415:mpeg21:a0250",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 18",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  }
+ ],
+ "1993-05-09|Heracles Almelo": [
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1993-05-10",
+   "delpher": "ddd:010637944:mpeg21:a0223",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 13; Krantenonderzoek scoreverloop: Minuut 23 in alle kranten, de database heeft 22. GEEN NACOMPETITIE: het was een gewoon competitieduel in de eerste divisie (Alg. Dagblad: voorlaatste competitieronde). Na rust niet hervat omdat scheidsrechter Schaap ziek werd. Het restant op 12 mei eindigde in 0-1, opnieuw door Graef (87e); eindstand 0-2.",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1993-05-10",
+   "delpher": "KBPERS01:003112008:mpeg21:a00150",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "De Telegraaf",
+   "datum": "1993-05-10",
+   "delpher": "ddd:010691785:mpeg21:a0392",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 19",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "NRC Handelsblad",
+   "datum": "1993-05-10",
+   "delpher": "KBNRC01:000031166:mpeg21:a0169",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Limburgsch dagblad",
+   "datum": "1993-05-13",
+   "delpher": "ddd:010637947:mpeg21:a0259",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "notitie": "p. 15",
+   "_bron": "kranten_scoreverloop_1955_1993.json"
+  },
+  {
+   "naam": "Algemeen Dagblad",
+   "datum": "1993-05-13",
+   "delpher": "KBPERS01:003112011:mpeg21:a00150",
+   "velden": [
+    "doelpunten",
+    "ruststand"
+   ],
+   "_bron": "kranten_scoreverloop_1955_1993.json"
   }
  ]
 }

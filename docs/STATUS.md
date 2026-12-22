@@ -8,6 +8,20 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Scoreverloop 36 profduels 1955-1993 uit krantenonderzoek (aangeleverd 22-12-2026):** brondata in
+  `pipeline/kranten_scoreverloop_1955_1993.json`, verwerkt door `pipeline/kranten_scoreverloop_invoer.py` (idempotent) in `match_fix.json`
+  (`ev`, `ht`, `een_bron_velden`, zo nodig `lu`, `verlenging`) en `wedstrijd_bronnen.json` (de kranten met Delpher-link, velden doelpunten
+  en ruststand; de opmerking van het onderzoek in de notitie van de eerste krant). Delpher-links niet nagekeken (vanaf hier onbereikbaar).
+  Resultaat: 35 van de 36 hebben nu een compleet scoreverloop; 17 daarvan met `een_bron_velden: ["doelpunten"]` (minuten uit één bron of
+  `een_bron`), 5 met een of meer doelpunten zonder minuut. Ruststand bij 35 ingevuld (overal was hij leeg). Geen uitslag gewijzigd.
+  Zonder compleet scoreverloop (CONTROLE): 34 → 1 (Tiglieja 26-12-1957: volgorde na rust niet zeker, alleen bronnen); zonder ruststand
+  278 → 244. 1961-06-01 en 1980-11-16 kregen `verlenging: 30` (n.v. in de kranten en de notitie van het clubarchief).
+  **Andere makers** (twee of meer onafhankelijke kranten én voetbalarchieven.nl; het clubarchief alleen door Wikipedia gesteund), ook in
+  `lu`: Fortuna '54 18-9-1955 Koopal 2× (niet Lamberts); Heracles 3-3-1968 Derix (niet eigen doelpunt Arnthof); AGOVV 26/27-5-1969
+  Kooiman (strafschop) en Weijs (niet Derix en Tiny van Elst, die volgens de opstelling niet invalt); FC Wageningen 5-10-1969 Thonen
+  (niet Rouleaux); Baronie 15-3-1970 eigen doelpunt Brouwers (niet Weeres); RBC 23-8-1970 Burhenne (niet Schuurs); FC Dordrecht
+  10-2-1974 De Klerk de 3-3 (niet Jovanovic 2×); FC Dordrecht 6-4-1975 eigen doelpunt De Keizer de 5-0 (niet De Klerk 3×); PSV 4-3-1978
+  eigen doelpunt Stevens (niet Van der Weide). Wikipedia-verschillen bij AGOVV, Baronie en RBC beoordeeld.
 - **Trainer en tegenstander 9-10-1993 (opdracht Dave 22-12-2026):** het bekerduel (2e ronde, 5-3) was niet tegen AEK Athene maar tegen
   de amateurclub **Geldrop** (clubarchief "VVV - Geldrop / AEK"; Transfermarkt, voetbalarchieven.nl en Wikipedia – KNVB beker 1993/94:
   Geldrop). De fout kwam uit de link van het clubarchief (".../Geldrop / AEK" → " AEK" → `ONAME` AEK Athene). Via `match_fix.json`:
@@ -432,7 +446,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
-  - **Wacht op Dave: periodetitel 1982-83.** Het nummer (3e periode) en de datum (5-3-1983) rusten alleen op de Leeuwarder
+  - **Wacht op Dave: datum AGOVV – VVV (nu 27-5-1969).** Volgens de kranten ('gistermiddag' op 27 mei; aankondiging AD 24 mei) en
+  Wikipedia gespeeld op maandag 26 mei 1969 (Tweede Pinksterdag). Niet gewijzigd: het wedstrijd-ID is de datum (`1969-05-27`). Dave beslist.
+- **Wacht op Dave: makers in de opstelling tegen het scoreverloop (22-12-2026).** Sparta 13-1-1957: scoreverloop Sleven (kranten,
+  voetbalarchieven.nl, clubarchief), opstelling Snijders (Transfermarkt + voetbal.com). NAC 19-5-1957: Janse tegen Sleven, idem.
+  Sparta 16-8-1970 (beker): Burhenne (clubarchief, 2 krantengroepen) tegen Verbong (opstelling, 6 kranten). Niet aangepast.
+- **Wacht op Dave: Heracles – VVV 9-5-1993** (gestaakt, nu `X`): volgens het krantenonderzoek een gewoon competitieduel (voorlaatste
+  ronde), geen nacompetitie; restant op 12-5 (0-1, Graef), eindstand 0-2. Classificatie niet aangepast.
+- **Wacht op Dave: periodetitel 1982-83.** Het nummer (3e periode) en de datum (5-3-1983) rusten alleen op de Leeuwarder
     Courant van 7-3-1983; Wikipedia bevestigt alleen het periodekampioenschap. Een tweede krant zoeken in Delpher (was in de
     sessie van 19-12-2026 niet bereikbaar), of is dit genoeg?
   - **Persoonsnaam `remy-reynierse` (melding E, 19-12-2026):** de site schrijft "Reynierse", voetbalarchieven.nl,
