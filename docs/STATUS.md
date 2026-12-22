@@ -13,8 +13,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   Geldrop). De fout kwam uit de link van het clubarchief (".../Geldrop / AEK" → " AEK" → `ONAME` AEK Athene). Via `match_fix.json`:
   `o` Geldrop, `tr` Frans Körver (Transfermarkt + zijn staf-periode 1992-94; het clubarchief gaf geen trainer, daarom ontbrak hij).
   Nieuwe regel `Geldrop` in `clubs_meta.txt`; Wikipedia en voetbalarchieven.nl in `wedstrijd_bronnen.json`. ID ongewijzigd (datum).
-  **SC Enschede 18-11-1956** (gestaakt, `X`): geen trainer ingevuld; de krantenbronnen noemen geen trainer. Willy Kment dekt het
-  seizoen (staf-periode, duels van 11-11 en 25-11), maar er is geen bron voor dit duel. Dave beslist of de staf-periode genoeg is.
+  **SC Enschede 18-11-1956** (gestaakt, `X`): `tr` Willy Kment via `match_fix.json`, op basis van zijn trainersperiode en de duels van
+  11-11 en 25-11-1956; geen bron voor dit duel zelf (besluit Dave 22-12-2026).
 - **Toeschouwers VVV-Venlo – Heracles Almelo 7-8-2026: 6.309 (besluit Dave 21-12-2026):** via `match_fix.json` (`a` en `src` met
   alleen `a: voetbalarchieven`; de rest van `src` gelijk aan de automatische invoer). Twee bronnen: voetbalarchieven.nl en Wikipedia
   (seizoen 2026/27); Transfermarkt gaf 6.500. `match_fix` gaat in de bouw voor op Transfermarkt; de beheerlaag heeft voor dit duel
