@@ -1015,7 +1015,10 @@ if os.path.exists('clubkleuren.json'):
         _k = dict(_k)
         _k['seizoenen'] = [s for s in _KSZ if _k['van'] <= s and (not _k.get('tot') or s <= _k['tot'])]
         CLUBKLEUREN.append(_k)
-    _dubbel = [s for s in _KSZ if sum(s in _k['seizoenen'] for _k in CLUBKLEUREN) > 1]
+    # optioneel `deel` (= seizoen_delen[s][].deel): de periode geldt alleen voor dat deel van het seizoen; een periode zonder
+    # `deel` geldt voor de rest (chat C, 22-12-2026). Overlap telt per seizoen en deel.
+    _dubbel = sorted({f"{s}{'/' + _k['deel'] if _k.get('deel') else ''}" for s in _KSZ for _k in CLUBKLEUREN
+                      if s in _k['seizoenen'] and sum(s in _x['seizoenen'] and _x.get('deel') == _k.get('deel') for _x in CLUBKLEUREN) > 1})
     assert not _dubbel, f'clubkleuren.json: perioden overlappen in {_dubbel}'
 
 out = {
@@ -1450,6 +1453,11 @@ if os.path.exists('sportclub_venlo54.json'):
          'wedstrijden': [_WID[id(m)] for m in _ms_vvv], 'selectie': _selectie(_ms_vvv)}]
     _d['seizoen_delen'][_sz0] = [x for x in _d['seizoen_delen'][_sz0] if x]
     print('seizoensdelen:', {k: [x['deel'] + ':' + str(len(x['selectie'])) for x in v] for k, v in _d['seizoen_delen'].items()})
+# clubkleuren met `deel`: het deel moet in elk seizoen van die periode bestaan (chat C, 22-12-2026)
+for _k in _d.get('clubkleuren', []):
+    if _k.get('deel'):
+        _mis = [s for s in _k['seizoenen'] if _k['deel'] not in {x['deel'] for x in _d['seizoen_delen'].get(s, [])}]
+        assert not _mis, f"clubkleuren.json: deel {_k['deel']!r} bestaat niet in seizoen {_mis} (seizoen_delen)"
 # ---------- standen: punten altijd als los getal; verliespunten apart (tweepuntentijd t/m 1994-95) ----------
 # Bronnen schrijven in de tweepuntentijd soms "39:13" (punten:verliespunten). Kolom 8 wordt overal alleen
 # de punten (tekst, zoals al bij de andere seizoenen); kolom 10 = verliespunten (getal) tot en met 1994-95.

@@ -1,6 +1,6 @@
 """Test van afgeleide waarden in build_stats.py die geen frontend nodig hebben (geen netwerk).
 Draaien: python3 pipeline/test_stats.py"""
-import json, os, sys
+import collections, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import build_stats as b
@@ -147,6 +147,13 @@ eis('selectie_extra: a-schmitz en j-deltrap in players (zonder_duel) en in de se
     {'a-schmitz', 'j-deltrap'} <= _zd and {'a-schmitz', 'j-deltrap'} <= {x['id'] for x in st['seizoenen']['1922-1923']['selectie'] if x.get('zonder_duel')})
 _pidx = {p['id']: i for i, p in enumerate(dd['players'])}
 eis('selectie_extra: spelers zonder duel staan in geen opstelling', not any(l[0] in {_pidx[i] for i in _zd} for m in dd['matches'] for l in (m.get('lu') or [])))
+
+# clubkleuren per seizoensdeel (22-12-2026): per seizoen en deel hoogstens één periode, deel bestaat in seizoen_delen
+_ck = dd.get('clubkleuren', [])
+_cnt = collections.Counter((s, k.get('deel')) for k in _ck for s in k['seizoenen'])
+eis('clubkleuren: geen overlap per seizoen en deel', all(v == 1 for v in _cnt.values()), [k for k, v in _cnt.items() if v > 1][:3])
+eis('clubkleuren: elk deel bestaat in seizoen_delen', all(k['deel'] in {x['deel'] for x in dd['seizoen_delen'].get(s, [])}
+    for k in _ck if k.get('deel') for s in k['seizoenen']))
 
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)

@@ -1613,6 +1613,11 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 22-12-2026 (clubkleuren per seizoensdeel, wens Dave):** `clubkleuren.json` → `data.json` `clubkleuren[]` heeft een optioneel veld
+`deel` (= `seizoen_delen[s][].deel`): de periode geldt dan alleen voor dat deel, een periode zonder `deel` voor de rest. `build_data.py`
+controleert overlap per seizoen en deel en dat het deel in elk seizoen van de periode bestaat. DATAMODEL, test. Met de huidige data
+verandert er niets (gegenereerde bestanden gelijk).
+
 **Af 22-12-2026 (spelers alleen via selectie_extra; punt van B):** `build_data.py` neemt ID's uit `selectie_extra.json` die in geen duel
 staan op in `players` (achteraan, naam uit `personen_ids.tsv`, `zonder_duel: true`), zodat ze een spelerspagina hebben en E een portret kan
 koppelen; ze tellen nergens mee. `a-schmitz` en `j-deltrap` staan nu in "1922-1923" (bron: de kampioensplaat). In `stats.json` → `spelers`
