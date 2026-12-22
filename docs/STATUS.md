@@ -8,6 +8,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Clubkleuren 1954-55 per deel (besluit Dave 22-12-2026, veld `deel` van C):**
+  - NBVB (Sportclub Venlo '54): rood-blauw. Bronnen: de opgave van het beheer, en als tweede bron het bijschrift bij een foto van het
+    Nationaal Archief over de eerste profwedstrijd in Alkmaar (staat in `sportclub_venlo54.json`).
+  - KNVB (Sportclub VVV '03): blauw-wit. Bronnen: de opgave van het beheer en de bronnen bij de clubnaam SC VVV '03 (Dagblad voor
+    Noord-Limburg 1954-11-27, venlonaren.net). Welke van die twee de kleur noemt, kon ik niet nagaan.
+  - KNVB-najaar (de amateurs) valt onder de geel-zwarte periode zonder `deel`.
+  De geel-zwarte notities verwijzen nu naar deze periodes in plaats van naar een "nog niet gevonden" blauw-wit. `pipeline/test_claude.js`
+  (r.104, test van D) telde de rood-blauwe deelperiode mee als rood-wit seizoen; aangepast naar `!x.deel`.
 - **Landen die niet meer bestaan (besluit Dave 22-12-2026: het land ten tijde van de duels):** Inter Bratislava (1985) heeft nu
   Tsjechoslowakije. Zagreb (1956) heeft Joegoslavië, met in de toelichting dat het een club uit Zagreb is maar dat niet vaststaat welke.
   Verder geen tegenstanders uit Joegoslavië, de Sovjet-Unie, de DDR of Tsjechoslowakije; Dynamo Dresden speelde pas in 2012 tegen VVV.
@@ -665,6 +673,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **D – clubkleuren per deel (22-12-2026):** 1954-55 heeft nu deelperiodes: NBVB rood-blauw en KNVB blauw-wit. In `app.js` zoekt
+  `kleurP` de eerste periode van een seizoen (voor 1954-55 is dat geel-zwart), en de legenda in het seizoensoverzicht toont elke periode
+  met "rood", dus ook rood-blauw, als rood-wit. Graag rekening houden met `deel`. In `test_claude.js` r.104 heeft A de rood-wit-test
+  beperkt tot periodes zonder `deel`.
 - ~~**D – clubkleuren (22-12-2026):** `clubkleuren` dekt nu alle seizoenen (geel-zwart voorlopig). In het kleurenblok op de VVV-pagina klopt de
   zin "Andere periodes nog niet vastgelegd." niet meer, en ook "geel-zwart of nog niet vastgelegd" in de legenda van het seizoensoverzicht
   niet. Blauw-wit volgt zodra die periode gevonden is.~~ (gedaan door D, 22-12-2026)

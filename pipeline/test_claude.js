@@ -100,7 +100,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    const lg=r.find(x=>/1983-1984/.test(x.textContent)).querySelector('img.badge');ok(lg&&lg.src.endsWith(ST.logo_per_seizoen['1983-1984']['VVV-Venlo']),'logo 1983-1984 uit logo_per_seizoen')}
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('section.hero.rw'),'seizoenspagina 1976-1977 in rood');
   // clubkleuren per periode en degradatiecompetitie 1914
-  await go(nw,'#/seizoenen');{const r=[...nw.document.querySelectorAll('#main tbody tr')];const kl=s=>(r.find(x=>new RegExp(s).test(x.textContent))||{classList:{contains:()=>false}}).classList;const RW=new Set((DD.clubkleuren||[]).filter(x=>/rood/.test(x.tekst)).flatMap(x=>x.seizoenen));
+  await go(nw,'#/seizoenen');{const r=[...nw.document.querySelectorAll('#main tbody tr')];const kl=s=>(r.find(x=>new RegExp(s).test(x.textContent))||{classList:{contains:()=>false}}).classList;const RW=new Set((DD.clubkleuren||[]).filter(x=>/rood/.test(x.tekst)&&!x.deel).flatMap(x=>x.seizoenen));
    ok([...RW].every(s=>kl(s).contains('k-rw')),'rood-wit volgens clubkleuren');ok(kl('1966-1967').contains('k-gz')&&kl('1982-1983').contains('k-gz'),'1966-67 en 1982-83 niet rood')}
   await go(nw,'#/seizoen/1913-1914');ok([...nw.document.querySelectorAll('.tabs a')].some(a=>/Degradatiecompetitie/.test(a.textContent)),'1913-1914: tab Degradatiecompetitie');
   await go(nw,'#/seizoen/1913-1914/nacompetitie');{const t=txt(nw,'#main');ok(/Degradatiecompetitie 1914/.test(t)&&!/Promotiecompetitie/.test(t)&&nw.document.querySelectorAll('#sfnc-res tbody tr').length===4,'1913-1914: degradatiecompetitie met 4 duels van VVV')}
