@@ -2157,6 +2157,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **PSV-logo 1917 (Philips-sport) met witte cirkel** (22-12-2026, besluit Dave): `site/logos/psv-1917.png` (zelfde naam, nu 329×329) heeft
+  een effen witte cirkel achter het zwarte embleem (buitenrand + 5 px), transparant daarbuiten; tekening ongewijzigd. Notitie bij de periode
+  in `pipeline/clublogos.json`. `psv-1933.png` en `psv-1982.png` op donkere achtergrond bekeken: goed leesbaar, niets veranderd.
 - **Portret Wiel Heger** (22-12-2026): `b3331` (`site/foto/wiel-heger-portret.jpg`, gaat met de R2-workflow mee), nieuwe profielfoto
   (hoofd) van `wiel-heger`; bron "Facebook (aangeleverd door de beheerder)", publicatie op besluit Dave 22-12-2026, datum onbekend
   (vermoedelijk jaren 70). `b0686` (1955) blijft in de beeldbank. Het portret van Jan Heger niet (Dave: laat zitten).
