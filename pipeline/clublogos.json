@@ -948,6 +948,16 @@
    {
     "bestand": "logos/fc-amsterdam.png"
    }
+  ],
+  "Limburgia": [
+   {
+    "bestand": "logos/limburgia.png"
+   }
+  ],
+  "Baronie": [
+   {
+    "bestand": "logos/baronie.png"
+   }
   ]
  }
 }

@@ -2048,6 +2048,10 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Logo's Limburgia en Baronie aangeleverd door Dave** (22-12-2026): `site/logos/limburgia.png` (was al transparant, bijgesneden tot het
+  embleem) bij "Limburgia" (alle duels 1943-44 t/m 1989-90 staan onder die naam; alias "BSV Limburgia"), `site/logos/baronie.png` (witte
+  achtergrond transparant) alleen bij "Baronie" (1963-64 t/m 1970-71). "De Baronie" (1936-37) en "Baronie-DNL" (1946-47) niet; of dat
+  dezelfde club is (het logo zegt opgericht 1926), is aan A/B en Dave.
 - **Logo FC Amsterdam aangeleverd door Dave** (22-12-2026): `site/logos/fc-amsterdam.png` als standaardlogo (was al transparant buiten
   het schild), alleen bij "FC Amsterdam" (1976-77 t/m 1981-82), niet bij "Amsterdam" (BVC Amsterdam 1954-58).
 - **Portret Luc Joordens (clubfotograaf, Erima-shirt, De Koel)** (22-12-2026): `b3328`, gekoppeld aan 2003-04 (zijn enige VVV-seizoen in de
