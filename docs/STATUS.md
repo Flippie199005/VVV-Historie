@@ -674,8 +674,9 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
-- Wiel Heger (`wiel-heger`, 22-12-2026, opgave Dave): overleden 14-09-2025, 90 jaar oud (`personen_extra.json`: `dd`, `ds`, één bron
-  "Venlonaren, overlijdensbericht Wiel Heger (2025)"). Het bericht noemt de Zilveren Bal 1954, dus Heger II van 1954, niet Willy Heger.
+- Wiel Heger (`wiel-heger`, 22-12-2026, opgave Dave): overleden 14-09-2025, 90 jaar oud (`personen_extra.json`: `dd`, `ds` "Venlonaren,
+  overlijdensbericht Wiel Heger (2025)"; tweede bron L1 Nieuws "Oud-VVV'er Wiel Heger overleden": "afgelopen weekend", 90 jaar, Zilveren Bal
+  1954; de exacte dag staat alleen bij Venlonaren, daarom geen markering "één bron" meer). Het bericht noemt de Zilveren Bal 1954, dus Heger II van 1954, niet Willy Heger.
   Geen geboortedatum (alleen de leeftijd: geboren tussen 15-9-1934 en 14-9-1935) en geen plaats: het bericht noemt Velden, maar niet of
   dat geboorte- of sterfplaats is (staat in de notitie).
 - Zilveren Bal 1947 (22-12-2026, opgave Dave):
