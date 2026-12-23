@@ -2615,6 +2615,11 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   dit elftal (172866).
 - **Portretten van de oude historiesite** (14-12-2026, verzoek Dave): opgehaald en gekoppeld; op 16-12-2026 is de bron uit de
   automatisering gehaald (script, voortgangsbestand en workflow-optie weg; Dave: er komt niets meer bij).
+- **Dvd-video's op R2** (23-12-2026, opdracht Dave): 111 uitgesplitste video's (`b3332`–`b3442`, samen 19,7 GB) verwerkt; alle bestanden
+  op R2 nagekeken (laden, grootte klopt). `b0140`, `b1259` en `b1260` (zelfde beelden, lagere kwaliteit) zijn afgewezen. Beschreven in
+  `pipeline/beelden/videos_aanlevering.json`: wedstrijdbeelden 1954–2011, de volledige promotiewedstrijd 2-6-1985 en films.
+  `verwerk_inbox.py` zet ze heel en ongewijzigd op R2 (zie `BEELDBANK-R2.md`). Zes in hoge kwaliteit (twee doelpunten tegen PSV
+  12-9-1976 en vier van Stan Valckx, los en samen) staan op `wacht_op_rechten`: (vermoedelijk) van Beeld & Geluid. **Dave:** mag dat op de site?
 - 2588 beelden in `pipeline/beelden/catalogus.json` (2513 gepubliceerd, 75 afgewezen, 413 video's). Geen records meer met `te_beschrijven`.
 - Beeldbank op Cloudflare R2 met een inbox, logo's per periode (`clublogos.json`) en de inventaris
   van het Gemeentearchief.
@@ -2715,10 +2720,7 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   bron (poster, boek, krant) de namen noemt.
 - Rechten geregeld (11-12-2026, in AFSPRAKEN en `BEELDEN.md`): Delpher-krantenfoto's (toestemming via
   Delpher) en het jubileumboek "75 jaar V.V.V. '03" (goedgekeurd door VVV '03).
-- **Hele video's die al op R2 staan:** `b0140` (8:49 min), `b1258` (2:35), `b1259` (5:56) en `b1260` (6:36)
-  zijn hele filmbestanden, en in `archief/` kunnen nog hele video's staan uit eerdere OneDrive-runs (niet
-  vanuit hier te zien). Dave kiest per film de fragmenten; daarna knip ik ze opnieuw via de inbox en gaan de
-  hele bestanden weg.
+- **Hele video's op R2:** `b1258` (2:35, jaren 20) blijft heel staan (besluit Dave 23-12-2026: hele video's mogen).
 - De OneDrive-collectie per seizoensmap overzetten volgens het migratieplan (`BEELDBANK-R2.md`) en beschrijven.
 - YouTube-samenvattingen toevoegen bij duels zonder ESPN- of KKD-samenvatting:
   - van `@TheOfficialVVVVenlo` liggen 157 kandidaten klaar;

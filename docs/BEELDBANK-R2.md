@@ -38,6 +38,13 @@ wordt een eigen record; origineel en webversie bevatten alleen dat stuk (`fragme
 aangeleverde video). Een video zonder Fragment-regel blijft in de inbox staan en wordt gemeld.
 YouTube- en Beeld en Geluid-video's worden niet opgeslagen maar gelinkt (`url`, eventueel met `fragment`).
 
+**Hele video's, vooraf beschreven** (besluit Dave 23-12-2026). Staat de bestandsnaam in
+`pipeline/beelden/videos_aanlevering.json`, dan gaat de video zonder Fragment-regel heel en ongewijzigd naar
+`web/<id>.mp4` (niet opnieuw samengeperst; eis: H.264, yuv420p, max. 1440 px breed). Er komt geen kopie in
+`originelen/`, want dat zou hetzelfde bestand zijn. De beschrijving en koppelingen komen uit dat bestand, dus de
+video is na de verwerking meteen beschreven; met `status: wacht_op_rechten` komt hij nog niet op de site.
+Kopiëren vanaf OneDrive: workflow "OneDrive-link naar inbox" met `alleen = videos` en `pad = <map>`.
+
 ## Zo werkt het aanleveren
 1. Sleep foto's of scans in de map `inbox/` van de bucket `vvv-historie-orginelen`
    (via het Cloudflare-dashboard; voor grote aantallen de workflow "OneDrive-link naar inbox", zie het migratieplan hieronder).
