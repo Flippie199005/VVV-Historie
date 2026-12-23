@@ -9,7 +9,7 @@
 <link rel="icon" href="logos/vvv-venlo.svg">
 <link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <!-- BUILD verhogen bij elke wijziging in assets/, zodat browsers geen oude versie gebruiken -->
-<script>var BUILD="2026-12-23-12";document.write('<link rel="stylesheet" href="assets/style.css?b='+BUILD+'">')</script>
+<script>var BUILD="2026-12-23-13";document.write('<link rel="stylesheet" href="assets/style.css?b='+BUILD+'">')</script>
 <noscript><link rel="stylesheet" href="assets/style.css"></noscript>
 <script>try{var t=localStorage.getItem('vvv-thema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
@@ -30,6 +30,7 @@
    <a href="#/vvv" data-nav="vvv">Over VVV</a>
    <a href="#/contact" data-nav="contact">Contact</a>
   </nav>
+  <label class="taalkeuze" translate="no" title="Taal / Sprache / Language"><span class="sr">Taal / Sprache / Language</span><select id="taalkeuze"><option value="nl" lang="nl">NL</option><option value="de" lang="de">DE</option><option value="en" lang="en">EN</option></select></label>
   <button class="themebtn" id="themebtn" type="button" aria-label="Kleurmodus wisselen"><span aria-hidden="true">◐</span><span class="tl" id="themelabel">Automatisch</span></button>
  </div>
 </header>
@@ -56,6 +57,7 @@
  <a href="#/vvv" data-nav="vvv">Over VVV</a>
  <a href="#/vvv/tijdlijn" data-nav="vvv">Tijdlijn</a>
  <a href="#/contact" data-nav="contact">Contact en bijdragen</a>
+ <div class="mm-taal" role="group" aria-label="Taal / Sprache / Language" translate="no"><button type="button" data-taal="nl" lang="nl">Nederlands</button><button type="button" data-taal="de" lang="de">Deutsch</button><button type="button" data-taal="en" lang="en">English</button></div>
 </div>
 <dialog id="viewer" aria-label="Beeld"><button type="button" class="close" id="viewerclose" aria-label="Sluiten">✕</button><div id="viewerbody"></div></dialog>
 <script>document.write('<script src="assets/i18n.js?b='+BUILD+'"><\/script>')</script>

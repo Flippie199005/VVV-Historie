@@ -56,7 +56,7 @@ a:hover{text-decoration-thickness:3px}
 .mainnav a{color:#fff;text-decoration:none;font-family:var(--head);font-weight:600;font-size:18px;padding:6px 10px;border-radius:4px}
 .mainnav a:hover{background:#2a2a2a}
 .mainnav a[aria-current]{background:var(--geel);color:#111}
-.themebtn{margin-left:auto;background:transparent;color:#fff;border:1px solid #555;border-radius:20px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer;display:flex;gap:6px;align-items:center}
+.themebtn{background:transparent;color:#fff;border:1px solid #555;border-radius:20px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer;display:flex;gap:6px;align-items:center}
 .themebtn:hover{border-color:var(--geel)}
 @media (max-width:520px){.themebtn .tl{display:none}}
 @media (min-width:900px){.mainnav{display:flex}}
@@ -375,7 +375,6 @@ dialog#viewer .close{position:sticky;float:right;top:0;background:#111;color:#ff
 @media (min-width:900px) and (max-width:1400px){.mainnav{flex-wrap:nowrap}.mainnav a{font-size:16px;padding:6px 6px}.themebtn .tl{display:none}.brand span{font-size:19px}}
 @media (min-width:900px){.mainnav{flex-wrap:nowrap}.mainnav a{font-size:16px;padding:6px 6px;white-space:nowrap}.brand span{font-size:19px}}
 @media (min-width:900px) and (max-width:1060px){.mainnav a{font-size:15px;padding:5px 4px}.brand span{font-size:17px}.topbar{gap:10px}}
-@media (min-width:1300px){.themebtn .tl{display:inline}}
 /* video */
 .vtile{position:relative;display:block;aspect-ratio:4/3;background:#111;overflow:hidden}
 .vtile img{width:100%;height:100%;object-fit:cover;opacity:.75}
@@ -660,3 +659,18 @@ tr.k-rb td:first-child{box-shadow:inset 5px 0 0 #1f4fa3}
 @media (min-width:900px) and (max-width:1200px){.mainnav{gap:0}.mainnav a{font-size:15px;padding:5px 4px}}
 @media (min-width:900px) and (max-width:1040px){.mainnav a{font-size:14px;padding:4px 3px}.brand span{font-size:16px}.topbar{gap:8px}}
 @media (min-width:900px) and (max-width:960px){.mainnav a{font-size:13px;padding:4px 2px}.brand span{font-size:15px}}
+/* taalkeuze (besluit Dave 23-12-2026): NL / DE / EN rechtsboven, en in het Meer-menu op mobiel */
+.taalkeuze{margin-left:auto;display:flex;align-items:center}
+.taalkeuze select{background:transparent;color:#fff;border:1px solid #555;border-radius:20px;padding:5px 8px;font:inherit;font-size:14px;cursor:pointer}
+.taalkeuze select:hover{border-color:var(--geel)}
+.taalkeuze option{color:#111;background:#fff}
+.mm-taal{display:flex;gap:4px;border-top:1px solid #444;margin-top:4px;padding-top:6px}
+.mm-taal button{flex:1;background:none;border:1px solid #555;border-radius:4px;color:#fff;font:600 14px var(--body);padding:10px 4px;cursor:pointer}
+.mm-taal button[aria-pressed=true]{background:var(--geel);color:#111;border-color:var(--geel)}
+/* met de taalkeuze erbij: kleurknop op de computer alleen als symbool, menu iets compacter */
+@media (min-width:900px){.themebtn .tl{display:none}.topbar{gap:8px}}
+@media (min-width:1061px){.mainnav a{padding:6px 5px}}
+@media (min-width:900px) and (max-width:1060px){.mainnav a{padding:5px 3px}}
+@media (min-width:900px) and (max-width:1000px){.taalkeuze select{padding:3px 2px;font-size:13px}.topbar{gap:5px}.brand span{font-size:15px}.themebtn{padding:4px 8px}}
+/* langere Duitse/Engelse labels onder de uitslag: op mobiel laten afbreken in plaats van de logo's te verdringen */
+@media (max-width:520px){.mh .mid{min-width:0;max-width:46vw}.mh .mid .rl{white-space:normal}}

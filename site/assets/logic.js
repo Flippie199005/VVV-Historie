@@ -6,13 +6,21 @@
  * van een lijst die de bezoeker zelf gefilterd heeft.
  */
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const MON=['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec'];
-const DAY=['zo','ma','di','wo','do','vr','za'];
+/* datums en getallen in de gekozen taal (TAAL uit i18n.js). Nederlands: eigen vaste notatie (za 7 aug 1976, 1.234);
+ * Duits en Engels via Intl (Sa., 7. Aug. 1976 / Sat, Aug 7, 1976; 1.234 / 1,234) */
+const LOC={nl:'nl-NL',de:'de-DE',en:'en-US'}[TAAL]||'nl-NL';
+const MON=TAAL==='nl'?['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec']:[...Array(12)].map((_,i)=>new Date(2000,i,1).toLocaleDateString(LOC,{month:'short'}));
+const DAY=TAAL==='nl'?['zo','ma','di','wo','do','vr','za']:[...Array(7)].map((_,i)=>new Date(2000,0,2+i).toLocaleDateString(LOC,{weekday:'short'}));
 const pd=s=>{const [y,m,d]=String(s).split('-').map(Number);return new Date(y,(m||1)-1,d||1)};
-const fd=s=>{const d=pd(s);return `${DAY[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`};
-const fds=s=>{if(!s||s==='?')return $t('datum onbekend');const d=pd(s);return `${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`};
-const fdk=s=>{const d=pd(s);return `${d.getDate()} ${MON[d.getMonth()]}`};
-const nf=n=>n==null?'':Number(n).toLocaleString('nl-NL');
+const fdI=(s,o)=>pd(s).toLocaleDateString(LOC,o);
+const fd=s=>{if(TAAL!=='nl')return fdI(s,{weekday:'short',day:'numeric',month:'short',year:'numeric'});const d=pd(s);return `${DAY[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`};
+const fds=s=>{if(!s||s==='?')return $t('datum onbekend');if(TAAL!=='nl')return fdI(s,{day:'numeric',month:'short',year:'numeric'});const d=pd(s);return `${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`};
+const fdk=s=>{if(TAAL!=='nl')return fdI(s,{day:'numeric',month:'short'});const d=pd(s);return `${d.getDate()} ${MON[d.getMonth()]}`};
+/* maand en jaar (aug 1976 / Aug. 1976 / Aug 1976) */
+const fmj=(y,m)=>TAAL==='nl'?MON[m-1]+' '+y:new Date(+y,m-1,1).toLocaleDateString(LOC,{month:'short',year:'numeric'});
+const nf=n=>n==null?'':Number(n).toLocaleString(LOC);
+/* kommagetal uit de data (winstpercentage, gemiddelde): 61,5 / 61.5 */
+const kf=x=>TAAL==='en'?String(x):String(x).replace('.',',');
 const NRM=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
 function seasonOf(d){const y=+d.slice(0,4),m=+d.slice(5,7);return m>=7?y+'-'+(y+1):(y-1)+'-'+y}
 /* seizoenen als periode tonen (1972–1978, 1985–1987): opmaak van een lijst, geen telling */
