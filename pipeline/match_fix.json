@@ -12418,20 +12418,22 @@
     1
    ],
    [
-    "P. Sleven",
+    "Hans Sleven",
     1
    ]
   ],
   "een_bron_velden": [
    "opstelling"
   ],
-  "note": "Opstelling volgens het wedstrijdprogramma van Blackburn Rovers (aangekondigd; wissels onbekend). VVV speelde in old gold and black.",
+  "note": "Opstelling volgens het wedstrijdprogramma van Blackburn Rovers (aangekondigd; wissels onbekend). VVV speelde in old gold and black. Op het programma 'P. Sleven'; voorlopig gekoppeld aan Hans Sleven, nog na te gaan (besluit Dave 23-12-2026).",
   "src": {
    "m": "oefen",
    "b": "site",
    "tr": "staf",
-   "lu": "wedstrijdprogramma (aangekondigd)"
+   "lu": "wedstrijdprogramma (aangekondigd)",
+   "rf": "wedstrijdprogramma"
   },
-  "_bron": "Wedstrijdprogramma Blackburn Rovers - VVV 5-4-1960, rugnummers 1-11: J. Cordang, H. Lamberts, H. Steegh, H. Teeuwen, A. v.d. Hurk, G. Nass, J. Theuws, G. Edwards, C. de Meulemeester, J. Schatorje, P. Sleven. P. Sleven niet gekoppeld aan Hans Sleven (andere voorletter). Opgave beheer 23-12-2026."
+  "_bron": "Wedstrijdprogramma Blackburn Rovers - VVV 5-4-1960, rugnummers 1-11: J. Cordang, H. Lamberts, H. Steegh, H. Teeuwen, A. v.d. Hurk, G. Nass, J. Theuws, G. Edwards, C. de Meulemeester, J. Schatorje, P. Sleven. P. Sleven voorlopig gekoppeld aan Hans Sleven (besluit Dave 23-12-2026). Scheidsrechter J. Parkinson (Blackburn). Opgave beheer 23-12-2026.",
+  "rf": "J. Parkinson"
  }
 }

@@ -15,9 +15,13 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   H. Steegh → Harrie Steegh, H. Teeuwen → Herman Teeuwen, A. v.d. Hurk → Ton van den Hurk, G. Nass → Gijs Nass, J. Theuws → Jos (Jozef)
   Theuws, G. Edwards → Graham Edwards, C. de Meulemeester → Cor de Meulemeester (niet A. de Meulemeester), J. Schatorje → Jan Schatorjé;
   alle tien speelden in 1958-61 voor VVV. **Niet gekoppeld: P. Sleven** (nr. 11). Hans Sleven speelde toen bij VVV, maar de voorletter
-  wijkt af en Wikipedia geeft als volledige naam alleen "Hans Sleven". Daarom nieuw ID `p-sleven` (P. Sleven) in `personen_ids.tsv`.
-  **Vraag aan Dave:** is P. Sleven dezelfde als Hans Sleven? Officiële tellingen in stats.json zijn gelijk; er komt alleen per speler
-  een regel "oefenduel" bij.
+  wijkt af en Wikipedia geeft als volledige naam alleen "Hans Sleven". Besluit Dave 23-12-2026: voorlopig gekoppeld aan Hans Sleven,
+  met de notitie "Op het programma 'P. Sleven'; voorlopig gekoppeld aan Hans Sleven, nog na te gaan". Het ID `p-sleven` blijft in
+  `personen_ids.tsv` staan maar wordt nergens gebruikt; er is geen apart profiel meer. Scheidsrechter "J. Parkinson (Blackburn)" uit
+  hetzelfde programma: `rf` "J. Parkinson" (één bron, mag bij scheidsrechters). Officiële tellingen in stats.json zijn gelijk; er komt
+  alleen per speler een regel "oefenduel" bij.
+- **Open – P. Sleven of Hans Sleven?** Het programma van 5-4-1960 noemt "P. Sleven"; ook het bijschrift van de elftalfoto 1958-59 in
+  de beeldbank noemt "P. Sleven". Voorlopig gekoppeld aan Hans Sleven; nog na te gaan.
 - **Gestaakt duel 21-1-1968 (besluit Dave 22-12-2026):** het clubarchief zette dit duel bij Achilles '29 (0-0), maar het was HVC - FC VVV
   (uit), speelronde 21 van de eerste divisie 1967-68 (Wikipedia: andere duels van ronde 21 op 21-1-1968, HVC - FC VVV op 7-4-1968).
   `o` "SC Amersfoort", `n` "HVC - FC VVV", `h` 0, stand 1-1 bij de staking, `c` "X"; wid blijft "1968-01-21". C zette `gestaakt`,
