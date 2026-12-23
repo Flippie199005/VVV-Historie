@@ -2073,6 +2073,8 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Plaats van oprichting op #/vvv (23-12-2026, wens Dave): in Clubfeiten een eigen rij "Plaats van oprichting" onder "Opgericht", met naam en
+  adres uit `oprichting.plaats` en de bronnen (zelfde bronverwijzing als op de oprichtingspagina). Geen dataverandering. BUILD 2026-12-23-7.
 - Bijdragen uploadt in stukken (23-12-2026, punt van C, wens Dave): het formulier volgt de Worker: `POST /start` (JSON met velden,
   toestemming, honeypot, Turnstile-token en `bestanden: [{naam, grootte, type}]`), per stuk `PUT /deel` met `File.slice` van `deelgrootte`,
   één voor één, elk stuk tot 3x opnieuw (pauze 1,5 s, 3 s, 4,5 s; niet bij een 4xx-weigering), dan `POST /klaar` met de etags. Voortgangsbalk

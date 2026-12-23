@@ -951,6 +951,7 @@ function feitenBody(){
   const CJ=WEEK&&WEEK.club;const k=[kpi(fds(op),'opgericht in Venlo'),CJ&&CJ.jaren_sinds_oprichting!=null?kpi(CJ.jaren_sinds_oprichting,'jaar sinds de oprichting'):'',t.seizoenen_betaald!=null?kpi(t.seizoenen_betaald,'seizoenen betaald voetbal'):'',b?kpi(nf(b.wedstrijden),'officiële duels betaald voetbal'):'',b?kpi(`${nf(b.W)}-${nf(b.G)}-${nf(b.V)}`,'W-G-V'):'',b?kpi(nf(b.voor),'doelpunten'):'',a?kpi(nf(a.wedstrijden),'officiële amateurduels (tellen apart)'):'',t.oefenduels!=null?kpi(nf(t.oefenduels),'oefenduels (tellen niet mee)'):'',t.spelers_betaald!=null?kpi(nf(t.spelers_betaald),'spelers in het betaald voetbal'):''].filter(Boolean);
   const r=x=>x?`${wref(x)} (${fds(x.d)})`:'';const pl=(x,v,l)=>x?`${idlink(x.id,x.naam)} (${nf(x[v])}${l?' '+l:''})`:'';
   const rows=[['Opgericht',`${fd(op)} in Venlo, als Venlosche Voetbal Vereniging · <a href="#/vvv/oprichting">het verhaal</a>`],
+    ...(D.oprichting&&D.oprichting.plaats?[['Plaats van oprichting',`${esc(D.oprichting.plaats.naam.charAt(0).toUpperCase()+D.oprichting.plaats.naam.slice(1))}${D.oprichting.plaats.adres?', '+esc(D.oprichting.plaats.adres):''} ${bronRefs(D.oprichting.plaats.bronnen)}`]]:[]),
     ['Eerste bekende duel',r(t.eerste_bekende_wedstrijd)],['Eerste officiële duel betaald voetbal',r(t.eerste_officiele_betaald)],
     ['Niveau nu',esc(t.huidig_niveau||'')],
     ['Seizoenen per niveau',Object.entries(t.seizoenen_per_niveau||{}).map(([l,n])=>`${esc(l)}: ${n}`).join(' · ')],
