@@ -738,6 +738,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Clubnaam VVV 1903-1954, notitie (23-12-2026, besluit Dave): "De Gouden Leeuw" en "Valuas" zijn eruit. Geen bron in pipeline/ of docs/
+  noemt ze; alleen de notitie zelf deed dat. THOR en Vitos staan er nu in volgens de kranten van toen. THOR ging tussen juni en december
+  1905 op in VVV (VC 31-5-1905, LK 29-12-1905). Vitos speelde op 2-5-1906 nog als eigen club (LK 2-5-1906). Het jaar 1909 staat in geen
+  bron in de repo: de jubileumartikelen van 1953 zeggen "kort na de oprichting". Daarom noemt de notitie geen jaar voor Vitos. De drie
+  krantenbronnen staan in `bronnen`. In `oprichting.json` is de open vraag Vitos/THOR hierop aangepast. Quick (1910) is niet opgenomen
+  (nog geen bron).
 - LVB 1e klasse 1910-11, stand ingevoerd (23-12-2026, na C 993ffbd; het punt voor C/D is af en stond al niet meer bij *Klaar voor andere
   chat*): `standen["1910-1911"]` is de tussenstand van de Limburger Koerier van 14-2-1911 (zes clubs, VVV 3e na 9 duels, inclusief de later
   ongeldige 10-3), met `tussenstand: "1911-02-14"`. `eindplaats` is 2e van 6 (Het Sportblad 8-6-1911, dts:2322021:mpeg21:0009). De notitie
