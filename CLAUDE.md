@@ -45,6 +45,7 @@ beschreven en wachten alleen nog op toestemming voor publicatie; die komen niet 
 - Verandert `data.json`? Werk altijd eerst `docs/DATAMODEL.md` bij. Een nieuw veld erbij is
   toegestaan zonder meer; verdwijnt of verandert de betekenis van een veld, verhoog dan `fmt`
   en meld het in de commit.
+- Talen: de site is Nederlands, Duits en Engels; alles wat nieuw wordt toegevoegd komt in alle drie (besluit Dave 23-12-2026, zie `docs/AFSPRAKEN.md`, Talen).
 - Verzoeken van de site (rol D) voor nieuwe of andere waarden staan in `docs/VERZOEKEN.md`; handel ze af in de pipeline.
 - Geen links naar historie.vvv-venlo.nl in data of media.
 

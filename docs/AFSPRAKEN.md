@@ -232,7 +232,22 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
 - Krantenfoto's via Delpher mogen gebruikt worden (toestemming Delpher, contact Dave 11-12-2026), met
   krant en datum als bron. Het jubileumboek "75 jaar V.V.V. '03" (1978) mag gebruikt worden (goedgekeurd
   door VVV '03, 11-12-2026).
-- De site is in het Nederlands.
+- De site is in het Nederlands, Duits en Engels (zie Talen).
+
+### Talen
+
+Besluit Dave 23-12-2026: de site is Nederlands, Duits en Engels. Alles wat vanaf nu wordt toegevoegd, komt
+in alle drie de talen.
+- Vaste siteteksten (menu, knoppen, kopjes, labels, filters, meldingen): rol D zet ze direct in het
+  Nederlands, Duits en Engels (`$t()` in `site/assets/app.js`, vertalingen in `site/assets/i18n/de.js` en
+  `en.js`). `pipeline/test_claude.js` faalt als een tekst in het Duits of Engels ontbreekt.
+- Teksten uit de data (notities, verhalen, tijdlijn, bijschriften, weetjes en zinnen uit `week.json` en
+  `stats.json`) blijven voorlopig Nederlands. Ze krijgen een Duitse en Engelse versie zodra er
+  vertaalvelden voor zijn (laag 2, rollen C/A/B/E; het datamodel krijgt die velden eerst in `docs/DATAMODEL.md`).
+- Namen van personen, clubs, kranten en stadions en citaten worden niet vertaald. Namen van competities,
+  toernooien en bonden ook niet; waar nodig staat een korte uitleg tussen haakjes (`KNVB Beker (Pokal)`).
+- De taal staat niet in de adressen (`#/...`); de bezoeker kiest NL / DE / EN rechtsboven (bewaard in de
+  browser), anders geldt de browsertaal als die Duits of Engels is, anders Nederlands.
 
 ## Taakverdeling
 

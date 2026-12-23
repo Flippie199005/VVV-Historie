@@ -2097,16 +2097,29 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
 Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude/index.html`), behalve de gegenereerde
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
-**Bezig: meertalige site (besluit Dave 23-12-2026, nl/de/en), laag 1 = vaste siteteksten**
-- Ronde 1 (af): vaste teksten uit `app.js` en `logic.js` lopen door `$t('Nederlandse tekst',[waarden])` in het nieuwe
-  `site/assets/i18n.js`; de Nederlandse tekst is zelf de sleutel, `{0}`, `{1}` zijn plaatshouders. Meervouden zijn aparte zinnen
-  (`{0} goal` / `{0} goals`) in plaats van losse achtervoegsels. Vaste labels die uit de data komen (wedstrijdsoorten `D.types`,
-  posities, functies, prijssoorten, seizoenslabels, de velden die een bron bevestigt) gaan door `$tv()`: vertaling als die er is, anders
-  de tekst zelf. Teksten in `index.html` (menu, voettekst, knoppen) vertaalt `$tStatisch()` bij het laden. Nederlands blijft exact
-  hetzelfde: alle 1545 routes van de site gerenderd voor en na en vergeleken, 0 verschillen; test 6 in `test_claude.js`. Taal komt nu
-  alleen uit localStorage `vvv-taal` (de browsertaal pas als de vertalingen er zijn). BUILD 2026-12-23-12.
-
 **Af**
+- Meertalige site, laag 1 = vaste siteteksten (23-12-2026, besluit Dave: Nederlands, Duits en Engels; afspraak in AFSPRAKEN, *Talen*).
+  - Ronde 1: vaste teksten uit `app.js` en `logic.js` lopen door `$t('Nederlandse tekst',[waarden])` in `site/assets/i18n.js`; de
+    Nederlandse tekst is zelf de sleutel, `{0}`, `{1}` zijn plaatshouders, meervouden zijn aparte zinnen (`{0} goal` / `{0} goals`).
+    Vaste labels uit de data (wedstrijdsoorten `D.types`, posities, functies, prijssoorten, seizoenslabels, de velden die een bron
+    bevestigt) gaan door `$tv()`: vertaling als die er is, anders de tekst zelf. Teksten in `index.html` vertaalt `$tStatisch()`
+    (elementen met `translate="no"` niet). Nederlands exact gelijk: alle 1545 routes voor en na vergeleken, 0 verschillen. BUILD -12.
+  - Ronde 2: taalkeuze NL / DE / EN rechtsboven (keuzelijst) en onderin het Meer-menu (mobiel); bewaard in localStorage `vvv-taal`,
+    anders de browsertaal als die Duits of Engels is, anders Nederlands; `<html lang>` volgt; de taal staat niet in de routes.
+    Kiezen laadt de pagina opnieuw op hetzelfde adres. Datums en getallen in de gekozen taal via Intl (`Sa., 7. Aug. 1976`,
+    `Sat, Aug 7, 1976`; `12.345` / `12,345`; kommagetallen via `kf()`), Nederlands houdt de eigen notatie (`za 7 aug 1976`).
+    Menu op één regel zonder overloop van 900 tot 1600 px in alle drie de talen (kleurknop op de computer alleen als symbool).
+    Ook rechtgezet: in de prijzenkast amateurtijd stond bij toernooien "false" in de kolom Plek. BUILD -13.
+  - Ronde 3: `site/assets/i18n/de.js` en `en.js` met alle 1034 teksten (993 uit de code en `index.html`, plus vaste labels uit de
+    data). Worden alleen geladen bij Duits of Engels.
+  - Ronde 4: test 7 in `test_claude.js`: elke `$t()`-sleutel en elke vaste tekst in `index.html` moet in `de.js` en `en.js` staan
+    (met dezelfde plaatshouders); 31 pagina's (start, wedstrijden, prof- en amateurduel, gestaakt en teruggetrokken, seizoenen
+    incl. 1910-1911, levende en overleden speler, trainer, personen, tegenstanders en clubpagina, records, palmares, Over VVV met
+    alle tabbladen, beeldbank, contact, verhalen, zoeken) in het Duits en Engels gerenderd: geen ontbrekende vertaling en geen
+    Nederlandse woorden in kopjes, knoppen, labels, keuzes en menu's; datum- en getalnotatie; browsertaal.
+  - Niet vertaald (laag 2, data): notities, verhalen, tijdlijn, bijschriften, functies van clubmensen (vrije tekst), trefwoorden in
+    de beeldbank, de weetjes en kopjes uit `week.json` (bv. "Vorige keer", "Uit", "Huidige selectie") en zinnen uit `stats.json`.
+
 - Contactpagina in het menu (23-12-2026, wens Dave): "Contact" als laatste item in het hoofdmenu; route `#/contact` (alias, `#/bijdragen` blijft
   werken) toont "Contact en bijdragen" met bovenaan een contactblok (Info@Good-Old.nl) en daaronder het formulier en de uitleg; het menu-item
   licht op bij beide routes. Meer-menu (mobiel) en voettekst heten nu "Contact en bijdragen"; oproepen op ontdekpagina en beeldbank linken
@@ -2334,6 +2347,14 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 - Niets.
 
 **Klaar voor andere chat**
+- **C – meertalige site, laag 2 (besluit Dave 23-12-2026):** de site toont vaste teksten nu in het Duits en Engels, maar wat uit
+  `week.json` en `stats.json` komt blijft Nederlands: `kop` en de zinnen van de weetjes (`week.json`), de kop- en tekstvelden van
+  jubilea, mijlpalen en weetjes. Voorstel: velden `kop_de`/`kop_en`, `tekst_de`/`tekst_en` (of een object `{nl,de,en}`), eerst in
+  `docs/DATAMODEL.md`; de site kiest dan het veld van de gekozen taal. Vaste kopjes (Stand, Vorige keer, Laatste duels, Grootste zege,
+  Zwaarste nederlaag, Topscorer, Huidige selectie, Eerste keer, Reeks, Uit) kunnen ook zonder nieuw veld: dan vertaalt D ze via `$tv()`.
+  Ook `check.py`/`tests.sh` hoeven niets: test 7 in `test_claude.js` bewaakt de vertalingen.
+- **A/B/E – laag 2 later:** notities, tijdlijn, verhalen en bijschriften krijgen pas een Duitse/Engelse versie als er vertaalvelden
+  zijn; tot dan niets doen.
 - ~~**C – `cloudflare/bijdragen/README.md` na het inrichten (23-12-2026):** onder "Twee waarden voor de site" staan nog de opties ("of het
   workers.dev-adres", "uit stap 3"); kan worden: ingevuld in `site/assets/app.js` (`BIJDRAGEN`), Worker op `https://bijdragen.goodoldvenlo.nl`.
   Stap 4 ("Staat `bijdragen.goodoldvenlo.nl` nog niet klaar …") is niet meer nodig. Ook STATUS C r. ~1755 zegt nog "Nog niet uitgerold".
