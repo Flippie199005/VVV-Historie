@@ -18,9 +18,10 @@ function loadNew(hash,taal){
   const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://x.test/VVV-Historie/'+(hash||'')});
   const w=dom.window;w.scrollTo=()=>{};w.fetch=fetchStub;w.HTMLDialogElement&&(w.HTMLDialogElement.prototype.showModal=function(){this.open=true});
   const errs=[];w.addEventListener('error',e=>errs.push(e.message));
-  if(taal)w.localStorage.setItem('vvv-taal',taal);
+  if(taal&&taal.startsWith('browser:')){const l=taal.slice(8);Object.defineProperty(w.navigator,'languages',{value:[l]});Object.defineProperty(w.navigator,'language',{value:l});taal=null}
+  else w.localStorage.setItem('vvv-taal',taal||'nl'); // jsdom meldt zelf en-US als browsertaal
   const tf='site/assets/i18n/'+taal+'.js';
-  w.eval((taal&&taal!=='nl'&&fs.existsSync(path.join(ROOT,tf))?rd(tf)+'\n':'')+rd('site/assets/i18n.js')+'\n'+rd('site/assets/logic.js')+'\n'+rd('site/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS,BIJ:BIJDRAGEN,BIJ_MAX,TAAL,T_MIST};window.$t=$t;window.$tv=$tv;');
+  w.eval((taal&&taal!=='nl'&&fs.existsSync(path.join(ROOT,tf))?rd(tf)+'\n':'')+rd('site/assets/i18n.js')+'\n'+rd('site/assets/logic.js')+'\n'+rd('site/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS,BIJ:BIJDRAGEN,BIJ_MAX,TAAL,T_MIST,fds,fd,nf};window.$t=$t;window.$tv=$tv;');
   return {w,errs};
 }
 const go=async(w,h)=>{w.location.hash=h;w.dispatchEvent(new w.HashChangeEvent('hashchange'));await sleep(5)};
@@ -440,5 +441,47 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    // alle vaste teksten in de code gaan als letterlijke tekst door $t(): geen variabelen als sleutel
    const code=rd('site/assets/app.js')+rd('site/assets/logic.js');const calls=code.match(/\$t\(/g).length,lit=(code.match(/\$t\(("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*')/g)||[]).length;
    ok(calls>800&&calls===lit,'alle $t()-aanroepen hebben een letterlijke Nederlandse tekst als sleutel: '+lit+' van '+calls);}
+  console.log('7. Duits en Engels: elke vaste tekst vertaald, geen Nederlandse woorden in de bediening');
+  {// a. statisch: elke $t()-sleutel en elke vaste tekst in index.html staat in de.js en en.js
+   const vm=require('vm');const ctx={window:{}};vm.runInNewContext(rd('site/assets/i18n/de.js')+rd('site/assets/i18n/en.js'),ctx);const I=ctx.window.I18N;
+   const code=rd('site/assets/app.js')+rd('site/assets/logic.js');const keys=new Set();
+   for(const m of code.matchAll(/\$t\(("(?:[^"\\]|\\.)*")/g))keys.add(JSON.parse(m[1]));
+   for(const m of code.matchAll(/\$t\('((?:[^'\\]|\\.)*)'/g))keys.add(m[1].replace(/\\'/g,"'"));
+   const idx=new JSDOM(rd('site/index.html'));const d=idx.window.document;const tw=d.createTreeWalker(d.body,idx.window.NodeFilter.SHOW_TEXT);let tn;
+   while(tn=tw.nextNode()){const p=tn.parentNode;if(/^(SCRIPT|STYLE|NOSCRIPT)$/.test(p.nodeName)||p.closest('[translate=no]'))continue;const k=tn.nodeValue.trim();if(/[A-Za-zÀ-ÿ]{2}/.test(k)&&!/@|^VVV-Venlo$/.test(k))keys.add(k)}
+   for(const el of d.body.querySelectorAll('[aria-label],[title],[alt],[placeholder]'))if(!el.closest('[translate=no]'))for(const at of ['aria-label','title','alt','placeholder']){const v=el.getAttribute(at);if(v&&/[A-Za-zÀ-ÿ]{2}/.test(v))keys.add(v)}
+   keys.add(d.title);keys.add(d.querySelector('meta[name=description]').content);
+   // vaste labels uit de data die via $tv() gaan
+   for(const v of Object.values(DD.types||{}))keys.add(v);
+   const ph=x=>(x.match(/\{\d+\}/g)||[]).sort().join();
+   for(const l of ['de','en']){const T=I[l]||{};const mist=[...keys].filter(k=>!(k in T));const fout=[...keys].filter(k=>k in T&&ph(T[k])!==ph(k));
+     ok(mist.length===0,`${l}.js mist ${mist.length} teksten: `+JSON.stringify(mist.slice(0,30)));
+     ok(fout.length===0,`${l}.js: plaatshouders {0} kloppen niet bij: `+JSON.stringify(fout.slice(0,10)))}
+   ok(keys.size>900,'aantal vaste teksten: '+keys.size);
+  }
+  {// b. pagina's in het Duits en Engels: geen ontbrekende vertaling en geen Nederlandse woorden in kopjes, knoppen, labels en menu's
+   const Rt=['#/','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1938-09-18','#/wedstrijd/1956-11-18','#/wedstrijd/1929-03-31','#/wedstrijd/1907-04-14','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/1910-1911','#/speler/frans-swinkels','#/speler/jo-van-daalen','#/speler/rob-baan','#/personen','#/personen/staf','#/personen/bestuur','#/personen/amateur-prof','#/tegenstanders','#/club/Ajax','#/records','#/records/eredivisie','#/palmares','#/vvv','#/vvv/tijdlijn','#/vvv/stadions','#/vvv/oprichting','#/beeldbank','#/contact','#/verhalen','#/zoeken/Honda'];
+   const NLW=/\b(wedstrijd|wedstrijden|seizoen|seizoenen|doelpunten|doelpunt|tegenstanders?|uitslag|opstelling|toeschouwers|scheidsrechter|oefenduels?|gestaakt|teruggetrokken|telt|tellen|onbekend|amateurtijd|betaald|bekijk|toon|zoek|bijv|jarig|overleden|geboren|invallers?|gewisseld|strafschop|eindstand|selectie|bestuur|beelden|verhalen|verhaal|spelers|speler|thuis|gelijk|verlies|winst|bronnen|bron|niet|geen|zonder|nog|deze|wordt|naar|klik|kies|verstuur|versturen|annuleren|sluiten|vorige|volgende)\b/i;
+   const UI='h1,h2,h3,th,label,button,option,summary,dt,legend,nav a,.kpi>span,.crumb,.empty,.summary,.rl';
+   for(const l of ['de','en']){const L=loadNew('#/',l);await sleep(1500);const lw=L.w;
+     ok(lw.__n.TAAL===l&&lw.document.documentElement.lang===l,l+': taal gekozen en <html lang> gezet');
+     const fouten=[];
+     for(const r of Rt){await go(lw,r);const doc=lw.document;
+       const els=[...doc.querySelectorAll('#main '+UI.split(',').join(',#main ')),...doc.querySelectorAll('header '+UI.split(',').join(',header ')),...doc.querySelectorAll('.tabbar a,#moremenu a,footer p')];
+       for(const e of els){if(e.closest('article,.verhaal,.facts,.nm-facts,.weetjes,.tlijn,figure,.vtekst,.bronlijst,.bcverschil,.bcbeoordeeld'))continue;
+         // alleen eigen tekst van het element; links, namen en data (a, .muted met data) tellen niet
+         let t='';for(const n of e.childNodes)if(n.nodeType===3)t+=n.nodeValue+' ';else if(n.nodeType===1&&!/^(A|SMALL|SELECT)$/.test(n.nodeName)&&!n.classList.contains('nm'))t+=n.textContent+' ';
+         if(e.matches('option')&&/^(tag|p|rol|tr|land|c)$/.test((e.closest('select')||{dataset:{}}).dataset.k||''))continue; // keuzes met namen of trefwoorden uit de data
+         const m=t.match(NLW);if(m&&!(l==='de'&&/^geboren$/i.test(m[0])))fouten.push(`${r} <${e.nodeName.toLowerCase()}> '${m[0]}': ${t.trim().slice(0,80)}`)}
+       for(const e of doc.querySelectorAll('#main input[placeholder],#main [aria-label]:not(figure *):not(.gal *):not([data-beeld])')){const v=(e.getAttribute('placeholder')||'')+' '+(e.matches('input,button,nav,select,section,div[role]')?e.getAttribute('aria-label')||'':'');const m=v.match(NLW);if(m&&!/beker|De Koel/.test(v))fouten.push(`${r} @${e.nodeName.toLowerCase()} '${m[0]}': ${v.trim().slice(0,80)}`)}}
+     ok(lw.__n.T_MIST.size===0,l+': ontbrekende vertalingen tijdens het renderen: '+JSON.stringify([...lw.__n.T_MIST].slice(0,20)));
+     ok(fouten.length===0,l+`: Nederlandse woorden in de bediening (${fouten.length}):\n    `+fouten.slice(0,25).join('\n    '));
+     ok(!L.errs.length,l+': scriptfouten: '+L.errs.join('; '))}
+   // datum en getal in de gekozen taal
+   {const L=loadNew('#/','de');await sleep(300);ok(L.w.__n.fds('2026-12-23')==='23. Dez. 2026'&&L.w.__n.nf(12345)==='12.345','de: datum 23. Dez. 2026 en getal 12.345: '+L.w.__n.fds('2026-12-23'))}
+   {const L=loadNew('#/','en');await sleep(300);ok(L.w.__n.fds('2026-12-23')==='Dec 23, 2026'&&L.w.__n.nf(12345)==='12,345','en: datum Dec 23, 2026 en getal 12,345: '+L.w.__n.fds('2026-12-23'))}
+   {const L=loadNew('#/','browser:de-DE');await sleep(300);ok(L.w.__n.TAAL==='de','browsertaal Duits zonder eigen keuze: site in het Duits')}
+   {const L=loadNew('#/','browser:fr-FR');await sleep(300);ok(L.w.__n.TAAL==='nl','andere browsertaal: Nederlands')}
+   ok(n.fds('2026-12-23')==='23 dec 2026'&&n.fd('1976-08-07')==='za 7 aug 1976','nl: datum blijft 23 dec 2026 / za 7 aug 1976')}
   console.log(`\n${checks-fails}/${checks} controles geslaagd`);process.exit(fails?1:0);
 })().catch(e=>{console.error(e);process.exit(1)});
