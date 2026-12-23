@@ -8,6 +8,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Tijdlijn 1954-55 (opdracht 23-12-2026):** de `datum_notitie` over de terugkeer naar VVV (10-8-1955) stond bij de naam SC VVV '03 en
+  verscheen daardoor op 26-11-1954; ze staat nu bij de naam VVV vanaf 1955-08 ("Naamswijziging terug naar VVV aangenomen op de
+  buitengewone ledenvergadering van woensdag 10 augustus 1955, samen met de reorganisatie met Sportclub Venlo '54 (De Volkskrant 08-08 en
+  Limburgsch Dagblad 11-08-1955)."). SC VVV '03 heeft geen `datum_notitie` meer (`van` 1954-11-26 is al exact). De bestuursregel
+  10-8-1955 (`tijdlijn.json`) en de regel bij Jo van Daalen (`personen_tijdlijn.json`) noemen niet meer "volledige fusie" en "Sportclub
+  VVV '03": in de repo staat geen krantentekst van 11-8-1955 die dat letterlijk zegt, en Delpher is hier niet bereikbaar. Nieuwe
+  bron bij de bestuursregel: Limburgsch Dagblad 1955-08-11. Een regel "Naam wordt weer VVV" op 10-8-1955 vraagt een bouwwijziging van C
+  (zie Klaar voor andere chat).
 - **Opstelling Blackburn Rovers – VVV 5-4-1960 (oefenduel, opgave beheer 23-12-2026):** aangekondigde opstelling uit het wedstrijdprogramma
   van Blackburn Rovers (rugnummers 1-11; wissels onbekend) in `match_fix.json`, met `een_bron_velden` ["opstelling"], `src.lu`
   "wedstrijdprogramma (aangekondigd)" en de notitie over old gold and black; bron in `wedstrijd_bronnen.json`. Het beeld staat niet in de
@@ -712,6 +720,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **C – tijdlijn: "Naam wordt weer VVV" op 10-8-1955:** `build_stats.py` (r.~495) slaat clubnamen "VVV" vanaf 1954 over (behalve 1985),
+  dus de terugkeer naar VVV in 1955 verschijnt niet. Graag een regel "Naam wordt weer VVV" (soort naam) voor de naam VVV met `van`
+  "1955-08", gedateerd 10-8-1955 (staat in de `datum_notitie`; `van` blijft "1955-08" omdat maar één bron de vergadering na afloop meldt),
+  met de `datum_notitie` als subtekst. Bronnen: De Volkskrant 1955-08-08 en Limburgsch Dagblad 1955-08-11 (in `clubnamen.json`).
 - ~~**D – clubkleuren per deel (22-12-2026):** 1954-55 heeft nu deelperiodes: NBVB rood-blauw en KNVB blauw-wit. In `app.js` zoekt
   `kleurP` de eerste periode van een seizoen (voor 1954-55 is dat geel-zwart), en de legenda in het seizoensoverzicht toont elke periode
   met "rood", dus ook rood-blauw, als rood-wit. Graag rekening houden met `deel`. In `test_claude.js` r.104 heeft A de rood-wit-test
