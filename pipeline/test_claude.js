@@ -341,6 +341,17 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   for(const t of DD.matches.filter(x=>x.teruggetrokken)){const wid=t.wid||t.d;await go(nw,'#/wedstrijd/'+wid);ok(/Soort\s*\S.*· VVV trok zich terug/.test(txt(nw,'dl.info')),'teruggetrokken '+wid+': label bij de soort');
     const sn=t.s||((y,mo)=>mo>=7?y+'-'+(y+1):(y-1)+'-'+y)(+t.d.slice(0,4),+t.d.slice(5,7));await go(nw,'#/seizoen/'+sn);const tr=nw.document.querySelector(`#main tr[data-href="#/wedstrijd/${wid}"]`);
     ok(tr&&/teruggetrokken/.test(tr.textContent)&&(t.gf==null||t.gf>=t.ga||tr.querySelector('.res.V')),'teruggetrokken '+wid+': tag en verliesbolletje in de lijst')}
+  // soortfilter en vrij zoeken: teruggetrokken als eigen keuze, maar ook gewoon onder de eigen soort (telt mee)
+  {const TT=DD.matches.filter(x=>x.teruggetrokken);if(TT.length){await go(nw,'#/wedstrijden');const doc=nw.document;
+    const zet=async(k,v)=>{const el=doc.querySelector(`#main [data-f][data-k="${k}"]`);el.value=v;el.dispatchEvent(new nw.Event(el.tagName==='SELECT'?'change':'input',{bubbles:true}));await sleep(5)};
+    for(const se of doc.querySelectorAll('#main select[data-f]'))if(se.value){se.value='';se.dispatchEvent(new nw.Event('change',{bubbles:true}));await sleep(5)}
+    const q0=doc.querySelector('#main input[type=search][data-f]');if(q0&&q0.value)await zet('q','');
+    const rows=()=>[...doc.querySelectorAll('#main table.mt tbody tr')].map(t=>t.getAttribute('data-href').split('/').pop()).sort();
+    const am=TT.filter(x=>x.tp==='A'||x.d<'1954-08-01').map(x=>x.wid||x.d).sort();
+    ok([...doc.querySelectorAll('#main select[data-k="c"] option')].some(o=>o.value==='a:TT'),'soortfilter: optie teruggetrokken (amateurtijd)');
+    await zet('c','a:TT');ok(rows().join()===am.join(),'soortfilter teruggetrokken: '+rows().length+' duels');
+    const b=TT.find(x=>x.c==='B');if(b){await zet('c','a:B');ok(rows().includes(b.wid||b.d),'teruggetrokken bekerduel blijft onder KNVB-beker')}
+    await zet('c','');await zet('q','teruggetrokken');const r2=rows();ok(TT.every(x=>r2.includes(x.wid||x.d)),'vrij zoeken op teruggetrokken: '+r2.length);await zet('q','')}}
   // terugverwijzing van het overgespeelde duel (of restant) naar het gestaakte duel
   for(const g of DD.matches.filter(x=>x.gestaakt&&x.overgespeeld)){await go(nw,'#/wedstrijd/'+g.overgespeeld);const inf=txt(nw,'dl.info');
     ok(nw.document.querySelector(`dl.info a[href="#/wedstrijd/${g.wid||g.d}"]`)&&(g.restant?/restant van het gestaakte duel/:/overspeling van het gestaakte duel/).test(inf),'terugverwijzing '+g.overgespeeld+' → '+(g.wid||g.d))}

@@ -1991,6 +1991,9 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Teruggetrokken in filter en zoeken (23-12-2026, verzoek Dave): soortfilter heeft "Amateurtijd – VVV trok zich terug" (en "Betaald
+  voetbal – …" zodra er zulke duels zijn); de duels blijven ook onder hun eigen soort en "alle officiële" (ze tellen mee). Vrij zoeken op
+  "teruggetrokken" of "trok zich terug" vindt ze. Controles in `test_claude.js`. BUILD 2026-12-23-2.
 - Teruggetrokken en terugverwijzing (23-12-2026, besluit Dave 22-12-2026; Af-punten van C): bij `teruggetrokken` staat op de
   wedstrijdpagina " · VVV trok zich terug" achter de soort en in de wedstrijdlijsten een kleine tag "teruggetrokken"; het duel telt als
   nederlaag (verliesbolletje en filter blijven). Het overgespeelde duel linkt terug: "Overgespeeld: overspeling van het gestaakte duel van
