@@ -375,6 +375,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    ok(f&&f.querySelector('[name=toestemming]').value==='ja'&&f.textContent.includes('Ik geef toestemming dit materiaal met naamsvermelding op de site te gebruiken; ik heb de rechten of weet van wie ze zijn'),'bijdragen: toestemming met de vaste tekst');
    ok(f&&f.querySelector('.bij-hp [name=website]').tabIndex===-1&&/20 bestanden, 2 GB per bestand en 5 GB samen/.test(f.textContent),'bijdragen: honeypot en limieten');
    const sc=doc.getElementById('turnstile-js');ok(sc&&/challenges\.cloudflare\.com\/turnstile/.test(sc.src)&&doc.querySelector('#bij-ts'),'bijdragen: Turnstile geladen met instellingen');
+   ok(!/Bronnen\.|Oefenduels staan bij|Transfermarkt/.test(txt(nw,'footer'))&&nw.document.querySelector('footer #gen'),'voettekst zonder de lange uitleg over bronnen en telregels (wens Dave 23-12-2026)');
    ok(/Contact: Info@Good-Old\.nl/.test(txt(nw,'footer'))&&/Contact/.test(txt(nw,'#main')),'bijdragen: Info@Good-Old.nl als contactadres (pagina en voettekst)');
    if(f){const fe=nw.fetch;n.BIJ_MAX.pauze=1;const fs=f.querySelector('[name=bestanden]');
      const vul=(files)=>{f.querySelector('[name=naam]').value='Test';f.querySelector('[name=email]').value='test@example.nl';f.querySelector('[name=bericht]').value='Foto';f.querySelector('[name=toestemming]').checked=true;Object.defineProperty(fs,'files',{value:files,configurable:true})};
