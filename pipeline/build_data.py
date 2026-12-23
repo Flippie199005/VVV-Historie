@@ -1349,6 +1349,9 @@ if os.path.exists(_AM):
                             'competitie': _st['competitie'], 'amateur': True,
                             'rows': [[_r[0], _r[1] if _r[9] else clubnaam(_r[1], _s)] + _r[2:] for _r in _st['rows']]}
         if _st.get('notitie'): _d['tables'][_s]['notitie'] = _st['notitie']
+        # tussenstand (datum: de stand is geen eindstand) en eindplaats van VVV met bron, los van de stand (chat C, 23-12-2026)
+        for _k in ('tussenstand', 'eindplaats'):
+            if _st.get(_k): _d['tables'][_s][_k] = _st[_k]
         _bl_ = (_st.get('bron') or {}).get('url') or (f"https://resolver.kb.nl/resolve?urn={_st['bron']['delpher']}" if (_st.get('bron') or {}).get('delpher') else None)
         if _bl_: _d['tables'][_s]['link'] = _bl_
 # ---------- eigen doelpunten van VVV-spelers ----------

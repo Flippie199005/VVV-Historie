@@ -163,5 +163,12 @@ eis('teruggetrokken: vier duels (1907 Willem II 2, 1910 Patronaat, 1918 Kinheim,
 eis('teruggetrokken: uitslag is een nederlaag', all(m['gf'] < m['ga'] for m in dd['matches'] if m.get('teruggetrokken')))
 eis('gestaakt: geen minuten in minuten_per_wedstrijd', not any((m.get('wid') or m['d']) in st['minuten_per_wedstrijd'] for m in _g))
 
+# tussenstand en eindplaats (23-12-2026; build_stats.vvv_eindplaats)
+_rows = [['1', 'A', 8, 0, 0, 0, 0, 0, '0', 0], ['2', 'VVV', 8, 0, 0, 0, 0, 0, '0', 1], ['3', 'B', 8, 0, 0, 0, 0, 0, '0', 0]]
+eis('eindplaats: uit de VVV-regel van de stand', b.vvv_eindplaats({'rows': _rows}) == {'plaats': '2', 'van': 3})
+eis('eindplaats: bij een tussenstand geen afgeleide plaats', b.vvv_eindplaats({'rows': _rows, 'tussenstand': '1911-01-08'}) is None)
+eis('eindplaats: eindplaats met bron gaat voor', b.vvv_eindplaats({'rows': _rows, 'tussenstand': '1911-01-08', 'eindplaats': {'plaats': 1, 'clubs': 6, 'bron': 'krant'}})
+    == {'plaats': 1, 'van': 6, 'bron': 'krant'})
+
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)

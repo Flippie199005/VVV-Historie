@@ -152,6 +152,17 @@ def selectie_extra(pid, pad=os.path.join(os.path.dirname(os.path.abspath(__file_
     return sz
 
 
+def vvv_eindplaats(t):
+    """Eindplaats van VVV uit een stand (tables[s]): `eindplaats` {plaats, clubs, bron} gaat voor; bij `tussenstand` (datum: geen
+    eindstand) geen afgeleide plaats; anders de VVV-regel (r[9]). Geeft {plaats, van, bron?} of None (chat C, 23-12-2026)."""
+    if not t: return None
+    e = t.get('eindplaats')
+    if e: return {'plaats': e['plaats'], 'van': e.get('clubs'), **({'bron': e['bron']} if e.get('bron') else {})}
+    if t.get('tussenstand'): return None
+    r9 = next((r for r in t['rows'] if r[9]), None)
+    return {'plaats': r9[0], 'van': sum(1 for r in t['rows'] if r[0])} if r9 else None
+
+
 def met_doelsaldo(x):
     """Zet `doelsaldo` (voor − tegen) in elk blok van stats.json dat `voor` en `tegen` heeft (zelfde telregels als die velden)."""
     if isinstance(x, dict):
@@ -718,7 +729,7 @@ def main():
     vorige = vorige_bond = vorige_comp = vorige_sz = None
     for sz in sorted(t for t in d['tables'] if d['tables'][t].get('amateur')):
         t = d['tables'][sz]; comp = t.get('competitie'); k = klasse_amateur(comp); bnd = bond_amateur(comp)
-        rij = next((r for r in t['rows'] if r[9]), None)
+        ep = vvv_eindplaats(t)
         jaar = sz[:4]
         tbron = [t.get('src') or 'voetbalarchieven.nl']
         if vorige_bond and bnd != vorige_bond: vorige = None          # andere bond: niveaus niet te vergelijken
@@ -728,7 +739,7 @@ def main():
             ev2(sz, 'promotie' if k < vorige else 'degradatie',
                 f"Seizoen {sz}: VVV speelt in de {comp}, na {'promotie' if k < vorige else 'degradatie'} uit de {vorige_comp} ({vorige_sz})", 'A',
                 bron=tbron)
-        if rij and str(rij[0]) == '1':
+        if ep and str(ep['plaats']) == '1':
             ev2(sz, 'prijs', f"Kampioen van de {comp} ({sz})", 'A', bron=tbron)
         if k: vorige_comp, vorige_sz = comp, sz
         vorige = k or vorige
@@ -862,8 +873,8 @@ def main():
         if any(m['c'] == 'P' for _, m in offi): rec['nacompetitie'] = True
         t = tabellen.get(sz)
         if t:
-            r9 = next((r for r in t['rows'] if r[9]), None)
-            if r9: rec['plek'] = {'plaats': r9[0], 'van': sum(1 for r in t['rows'] if r[0])}
+            ep = vvv_eindplaats(t)
+            if ep: rec['plek'] = ep
             # bond van de amateurstand (1954-55 niet: daar staat de bond per deel in seizoen_delen)
             if sz < '1954-1955':
                 rec['bond'] = bond_seizoen(sz, t.get('competitie'))
@@ -1043,8 +1054,8 @@ def main():
             erelijst.append({'seizoen': seizoen_van(m), 'prijs': m['prijs'] + ' ' + m['d'][:4], 'soort': 'toernooi', 'wedstrijd': ref(M[i], wids[i]), 'tijdperk': tijdperk(m)})
     # kampioenschappen uit de amateurtijd: eindstand met VVV op plaats 1 (bron: die van de stand, tables[s].src; besluit 10-12-2026)
     for sz in sorted(t for t in d['tables'] if d['tables'][t].get('amateur')):
-        tab = d['tables'][sz]; rij = next((r for r in tab['rows'] if r[9]), None)
-        if rij and str(rij[0]) == '1':
+        tab = d['tables'][sz]; ep = vvv_eindplaats(tab)
+        if ep and str(ep['plaats']) == '1':
             erelijst.append({'seizoen': sz, 'prijs': f"Kampioen {tab.get('competitie') or ''}".strip(), 'soort': 'kampioen', 'tijdperk': 'A'})
     erelijst.sort(key=lambda x: (x['seizoen'], x.get('wedstrijd', {}).get('d', '')))
 

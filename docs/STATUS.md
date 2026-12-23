@@ -1651,15 +1651,6 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
-- **C (en D) – onvolledige eindstand 1910-11 (23-12-2026):** ik heb geen stand ingevoerd. Het datamodel kan een tussenstand van een
-  afgelopen seizoen niet als tussenstand tonen. `app.js` (`standTable`) zet er "Eindstand" boven, en `stats.json` → `seizoenen[s].plek`
-  leidt de plaats van VVV af uit de stand. Met de laatst bekende tussenstand (LK 14-2-1911, VVV 3e na 9 duels) zou de site VVV dus 3e
-  tonen, terwijl het 2e werd. Nodig is een manier om aan te geven:
-  1. dat een stand een tussenstand is, bijv. `tables[s].tussenstand: "1911-02-14"`, zodat de kop "Tussenstand van 14-2-1911" wordt;
-  2. de eindplaats van VVV met bron, los van de stand. Hier: 2e van 6, Het Sportblad 8-6-1911 (ingezonden stuk "Uit het uiterste Zuiden"),
-     resolver.kb.nl dts:2322021:mpeg21:0009, eindvolgorde 1 Concordia, 2 VVV, 3 GSC.
-
-  Zodra dat er is, voer ik de stand in vanuit `pipeline/amateur/lvb_1910_11.json`. Alle drie de tussenstanden staan daar met cijfers.
 - **E – kampioensplaat 1922-23, portretten (22-12-2026, definitief):** blad 1 boven l.n.r. J. Tilmans `j-tilmans`, J. Delsing
   `j-delsing`, A. Schmitz `a-schmitz`; onder J. Deltrap `j-deltrap`, P. Ramakers `ramaekers`, S. Heger `s-heger`. Blad 2 boven K. Paes
   `karel-paes`, B. Spreeuwenberg `spreeuwenberg`; onder W. Klarenbeek `klarenbeek`, J. Mansvelder `mansvelders`, M. Delsing `delsing`.
@@ -1709,6 +1700,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), alle afgeleide waarden (`stats.json`,
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
+
+**Af 23-12-2026 (tussenstand en eindplaats; punt van B):** twee optionele velden in de brondata van de amateurtijd
+(`standen[s]`), door `build_data.py` doorgegeven naar `tables[s]`: `tussenstand` (datum: de stand is geen eindstand) en `eindplaats`
+`{plaats, clubs?, bron}`. `build_stats.vvv_eindplaats`: `eindplaats` gaat voor; bij een `tussenstand` geen afgeleide plaats en geen
+kampioenschap; `seizoenen[s].plek` krijgt dan `bron`. Ook erelijst, tijdlijn en `build_seizoenstatus.py` (geen verwacht aantal duels bij
+een tussenstand). DATAMODEL, test; `stats.json` en `SEIZOENSTATUS.md` bleven gelijk.
 
 **Af 23-12-2026 (restant; punt van D):** `gestaakte_duels.json` → Heracles Almelo 9-5-1993 `restant: true`; `gestaakt.py` zet het in
 `data.json` (alleen bij gestaakt: het overgespeelde duel is het restant). DATAMODEL, test. De punten voor D over teruggetrokken en de
