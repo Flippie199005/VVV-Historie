@@ -2038,6 +2038,10 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Tussenstand en eindplaats (23-12-2026, velden van C, data van B): bij `tables[s].tussenstand` heet de kop "Tussenstand van <datum>"
+  (seizoenspagina en deelpagina's), anders blijft het "Eindstand"; bij `tables[s].eindplaats` staat onder de stand "Eindplaats VVV: 2e van 6
+  (bron: …)". In het seizoensoverzicht de plek zoals altijd, met de bron in de tooltip en een sterretje, uitgelegd onder de tabel. 1910-11
+  gecontroleerd; 1909-10, 1976-77 en 1954-55 ongewijzigd. Controles in `test_claude.js`. BUILD 2026-12-23-3.
 - Teruggetrokken in filter en zoeken (23-12-2026, verzoek Dave): soortfilter heeft "Amateurtijd – VVV trok zich terug" (en "Betaald
   voetbal – …" zodra er zulke duels zijn); de duels blijven ook onder hun eigen soort en "alle officiële" (ze tellen mee). Vrij zoeken op
   "teruggetrokken" of "trok zich terug" vindt ze. Controles in `test_claude.js`. BUILD 2026-12-23-2.

@@ -355,6 +355,13 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   // terugverwijzing van het overgespeelde duel (of restant) naar het gestaakte duel
   for(const g of DD.matches.filter(x=>x.gestaakt&&x.overgespeeld)){await go(nw,'#/wedstrijd/'+g.overgespeeld);const inf=txt(nw,'dl.info');
     ok(nw.document.querySelector(`dl.info a[href="#/wedstrijd/${g.wid||g.d}"]`)&&(g.restant?/restant van het gestaakte duel/:/overspeling van het gestaakte duel/).test(inf),'terugverwijzing '+g.overgespeeld+' → '+(g.wid||g.d))}
+  // tussenstand en eindplaats volgens een bron (tables[s].tussenstand / .eindplaats; stats.json → seizoenen[s].plek.bron)
+  {const TS2=Object.entries(DD.tables||{}).filter(([,t])=>t.tussenstand);for(const [sn,t] of TS2){await go(nw,'#/seizoen/'+sn);const h=[...nw.document.querySelectorAll('#main h2')].map(x=>x.textContent).join(' | ');
+     const MN=['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec'];const dt=(+t.tussenstand.slice(8,10))+' '+MN[+t.tussenstand.slice(5,7)-1]+' '+t.tussenstand.slice(0,4);
+     ok(h.includes('Tussenstand van '+dt)&&!/Eindstand/.test(h),sn+': kop tussenstand ('+dt+')');
+     if(t.eindplaats)ok(new RegExp('Eindplaats VVV: '+t.eindplaats.plaats+'e'+(t.eindplaats.clubs?' van '+t.eindplaats.clubs:'')).test(txt(nw,'#main .eindplaats'))&&txt(nw,'#main .eindplaats').includes(t.eindplaats.bron),sn+': eindplaats met bron')}
+   const gewoon=Object.keys(DD.tables||{}).find(sn=>!DD.tables[sn].tussenstand&&!DD.tables[sn].eindplaats&&sn<'2020');if(gewoon){await go(nw,'#/seizoen/'+gewoon);ok([...nw.document.querySelectorAll('#main h2')].some(x=>/^Eindstand/.test(x.textContent))&&!nw.document.querySelector('#main .eindplaats'),gewoon+': gewoon Eindstand')}
+   const PB=Object.entries(ST.seizoenen||{}).filter(([,z])=>z.plek&&z.plek.bron);if(PB.length){await go(nw,'#/seizoenen');const [sn,z]=PB[0];const b=nw.document.querySelector(`#main tr[data-href="#/seizoen/${sn}"] b[title]`);ok(b&&b.title.includes(z.plek.bron)&&b.textContent===String(z.plek.plaats),'seizoensoverzicht '+sn+': plek met bron in tooltip')}}
   // oefenduelen in grijs
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));
