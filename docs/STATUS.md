@@ -2052,6 +2052,9 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Jarig zonder "zou … jaar zijn geworden" (23-12-2026, wens Dave): overleden mensen blijven in het jarig-blok, met het † achter de naam
+  (zoals overal op de site) en zonder leeftijd; levenden houden de tag "X jaar". Een tweede † rechts is weggelaten, omdat de naam het al
+  heeft. De tekst kwam nergens anders op de site voor. Test aangepast. BUILD 2026-12-23-4.
 - Tussenstand en eindplaats (23-12-2026, velden van C, data van B): bij `tables[s].tussenstand` heet de kop "Tussenstand van <datum>"
   (seizoenspagina en deelpagina's), anders blijft het "Eindstand"; bij `tables[s].eindplaats` staat onder de stand "Eindplaats VVV: 2e van 6
   (bron: …)". In het seizoensoverzicht de plek zoals altijd, met de bron in de tooltip en een sterretje, uitgelegd onder de tabel. 1910-11
