@@ -12374,5 +12374,64 @@
   "een_bron_velden": [
    "opstelling"
   ]
+ },
+ "1960-04-05|Blackburn Rovers": {
+  "lu": [
+   [
+    "Jacky Cordang",
+    1
+   ],
+   [
+    "Hay Lamberts",
+    1
+   ],
+   [
+    "Harrie Steegh",
+    1
+   ],
+   [
+    "Herman Teeuwen",
+    1
+   ],
+   [
+    "Ton van den Hurk",
+    1
+   ],
+   [
+    "Gijs Nass",
+    1
+   ],
+   [
+    "Jozef Theuws",
+    1
+   ],
+   [
+    "Graham Edwards",
+    1
+   ],
+   [
+    "Cor de Meulemeester",
+    1
+   ],
+   [
+    "Jan Schatorjé",
+    1
+   ],
+   [
+    "P. Sleven",
+    1
+   ]
+  ],
+  "een_bron_velden": [
+   "opstelling"
+  ],
+  "note": "Opstelling volgens het wedstrijdprogramma van Blackburn Rovers (aangekondigd; wissels onbekend). VVV speelde in old gold and black.",
+  "src": {
+   "m": "oefen",
+   "b": "site",
+   "tr": "staf",
+   "lu": "wedstrijdprogramma (aangekondigd)"
+  },
+  "_bron": "Wedstrijdprogramma Blackburn Rovers - VVV 5-4-1960, rugnummers 1-11: J. Cordang, H. Lamberts, H. Steegh, H. Teeuwen, A. v.d. Hurk, G. Nass, J. Theuws, G. Edwards, C. de Meulemeester, J. Schatorje, P. Sleven. P. Sleven niet gekoppeld aan Hans Sleven (andere voorletter). Opgave beheer 23-12-2026."
  }
 }

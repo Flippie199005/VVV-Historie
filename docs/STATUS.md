@@ -8,6 +8,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Opstelling Blackburn Rovers – VVV 5-4-1960 (oefenduel, opgave beheer 23-12-2026):** aangekondigde opstelling uit het wedstrijdprogramma
+  van Blackburn Rovers (rugnummers 1-11; wissels onbekend) in `match_fix.json`, met `een_bron_velden` ["opstelling"], `src.lu`
+  "wedstrijdprogramma (aangekondigd)" en de notitie over old gold and black; bron in `wedstrijd_bronnen.json`. Het beeld staat niet in de
+  beeldbank. Gekoppeld: J. Cordang → Jacky Cordang (keeper 1955-1961; Jac Cordang speelde alleen in 1963), H. Lamberts → Hay Lamberts,
+  H. Steegh → Harrie Steegh, H. Teeuwen → Herman Teeuwen, A. v.d. Hurk → Ton van den Hurk, G. Nass → Gijs Nass, J. Theuws → Jos (Jozef)
+  Theuws, G. Edwards → Graham Edwards, C. de Meulemeester → Cor de Meulemeester (niet A. de Meulemeester), J. Schatorje → Jan Schatorjé;
+  alle tien speelden in 1958-61 voor VVV. **Niet gekoppeld: P. Sleven** (nr. 11). Hans Sleven speelde toen bij VVV, maar de voorletter
+  wijkt af en Wikipedia geeft als volledige naam alleen "Hans Sleven". Daarom nieuw ID `p-sleven` (P. Sleven) in `personen_ids.tsv`.
+  **Vraag aan Dave:** is P. Sleven dezelfde als Hans Sleven? Officiële tellingen in stats.json zijn gelijk; er komt alleen per speler
+  een regel "oefenduel" bij.
 - **Gestaakt duel 21-1-1968 (besluit Dave 22-12-2026):** het clubarchief zette dit duel bij Achilles '29 (0-0), maar het was HVC - FC VVV
   (uit), speelronde 21 van de eerste divisie 1967-68 (Wikipedia: andere duels van ronde 21 op 21-1-1968, HVC - FC VVV op 7-4-1968).
   `o` "SC Amersfoort", `n` "HVC - FC VVV", `h` 0, stand 1-1 bij de staking, `c` "X"; wid blijft "1968-01-21". C zette `gestaakt`,
