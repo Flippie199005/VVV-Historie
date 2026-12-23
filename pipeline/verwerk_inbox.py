@@ -17,6 +17,8 @@ Per beeld in inbox/:
   - video: alleen FRAGMENTEN worden opgeslagen, nooit een hele video (besluit Dave 11-12-2026).
     'Fragment: 1:23-2:10' (meerdere: '1:23-2:10; 5:00-5:40') knipt elk fragment los; origineel en webversie
     bevatten alleen dat stuk. Een video zonder Fragment-regel blijft in de inbox staan en wordt gemeld.
+    Uitzondering (besluit Dave 23-12-2026): staat de bestandsnaam in beelden/videos_aanlevering.json, dan gaat de
+    video heel en ongewijzigd naar web/<id>.mp4, met de beschrijving en koppelingen uit dat bestand.
   - machinevelden in het .txt-bestand (bijv. uit scripts/delpher_inbox_pakket.py): 'Koppelingen:
     wedstrijd:1937-04-18; seizoen:1936-1937; persoon:faas-wilkes', 'Bron:', 'Bron-url:', 'Datum:',
     'Rechten:', 'Delpher-id:' en 'Status:' worden direct in het record gezet. Alleen als elke koppeling
@@ -34,7 +36,7 @@ Daarna beschrijft Claude het beeld en legt de koppelingen.
 Omgevingsvariabelen: R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY,
                      R2_BUCKET_ORIGINELEN, R2_BUCKET_WEB  (R2_ENDPOINT alleen voor tests)
 """
-import hashlib, io, json, os, re, sys, tempfile, zipfile
+import hashlib, io, json, os, re, sys, tempfile, unicodedata, zipfile
 from datetime import date
 
 import boto3
@@ -46,6 +48,7 @@ except ImportError:
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CAT = os.path.join(HERE, 'beelden', 'catalogus.json')
+VIDEOS = os.path.join(HERE, 'beelden', 'videos_aanlevering.json')   # vooraf beschreven video's, die heel op de site mogen
 BEELD_EXT = {'.jpg', '.jpeg', '.png', '.tif', '.tiff', '.webp', '.heic', '.bmp', '.gif'}
 VIDEO_EXT = {'.mp4', '.mov', '.m4v', '.webm', '.avi', '.mkv', '.mpg', '.mpeg', '.wmv'}
 WEB_MAX, THUMB_MAX = 2000, 480
@@ -76,6 +79,32 @@ def video_fragment(raw, ext, van, tot):
                         '-frames:v', '1', frame], check=True)
         thumb, _ = verklein(Image.open(frame), THUMB_MAX)
         return open(org, 'rb').read(), open(web, 'rb').read(), thumb, w, h, round(tot - van, 1)
+
+
+def video_heel(pad):
+    """Een kant-en-klare webvideo (H.264, max. 1440 px breed) -> (thumbnail jpg, breed, hoog, duur in s).
+    Wordt niet opnieuw samengeperst: dat kost alleen kwaliteit. Niet geschikt: ValueError."""
+    import subprocess
+    info = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
+                                      'stream=codec_name,pix_fmt,width,height:format=duration', '-of', 'json', pad],
+                                     capture_output=True, check=True).stdout)
+    v, duur = info['streams'][0], float(info['format']['duration'])
+    if v['codec_name'] != 'h264' or v['pix_fmt'] != 'yuv420p' or v['width'] > 1440:
+        raise ValueError(f"geen webvideo: {v['codec_name']} {v['pix_fmt']} {v['width']} px breed")
+    with tempfile.TemporaryDirectory() as t:
+        frame = os.path.join(t, 'frame.jpg')
+        # het meest kenmerkende beeld uit een stukje vanaf 20% (geen zwart of titelbeeld)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{duur * 0.2:.2f}', '-t', '12', '-i', pad,
+                        '-vf', 'thumbnail=300', '-frames:v', '1', frame], check=True)
+        thumb, _ = verklein(Image.open(frame), THUMB_MAX)
+    return thumb, v['width'], v['height'], round(duur, 1)
+
+
+def hele_videos():
+    """{bestandsnaam: beschrijving} uit beelden/videos_aanlevering.json (namen in vaste Unicode-vorm)."""
+    if not os.path.exists(VIDEOS): return {}
+    lijst = json.load(open(VIDEOS, encoding='utf-8'))['videos']
+    return {unicodedata.normalize('NFC', v['bestandsnaam']): {k: w for k, w in v.items() if k != 'bestandsnaam'} for v in lijst}
 
 
 def client():
@@ -275,6 +304,7 @@ def main():
             mappen[os.path.dirname(k)] = lees_txt(s3.get_object(Bucket=b_org, Key=k)['Body'].read().decode('utf-8', 'replace'))
     nieuw, dubbel, overgeslagen, vervangen = 0, 0, [], 0
     per_id = {b['id']: b for b in cat['beelden']}
+    heel = hele_videos()
     def opslaan():
         json.dump(cat, open(CAT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
@@ -289,6 +319,33 @@ def main():
         if stam in teksten:
             v2, b2 = lees_txt(s3.get_object(Bucket=b_org, Key=teksten[stam])['Body'].read().decode('utf-8', 'replace'))
             velden.update(v2); bijschrift = b2 or bijschrift
+        vooraf = heel.get(unicodedata.normalize('NFC', os.path.basename(key))) if is_video else None
+        if vooraf:
+            # vooraf beschreven video: heel en ongewijzigd naar web/ (geen kopie in originelen/: het origineel is hetzelfde bestand)
+            with tempfile.TemporaryDirectory() as t:
+                lokaal = os.path.join(t, 'video' + ext.lower())
+                s3.download_file(b_org, key, lokaal)
+                h = hashlib.sha256()
+                with open(lokaal, 'rb') as f:
+                    for blok in iter(lambda: f.read(1 << 22), b''): h.update(blok)
+                sha = h.hexdigest()
+                if sha in bekend:
+                    s3.delete_object(Bucket=b_org, Key=key); dubbel += 1; continue
+                try:
+                    thumb, vb, vh, duur = video_heel(lokaal)
+                except Exception as e:  # noqa: BLE001
+                    overgeslagen.append(f'{key} ({e})'); continue
+                nr += 1; bid = f'b{nr:04d}'
+                s3.upload_file(lokaal, b_web, f'web/{bid}.mp4', ExtraArgs={
+                    'ContentType': 'video/mp4', 'CacheControl': 'public, max-age=31536000, immutable'})
+            s3.put_object(Bucket=b_web, Key=f'thumb/{bid}.jpg', Body=thumb, ContentType='image/jpeg',
+                          CacheControl='public, max-age=31536000, immutable')
+            rec = {'id': bid, 'opslag': 'r2', 'bestand': f'web/{bid}.mp4', 'thumb': f'thumb/{bid}.jpg', 'soort': 'video',
+                   'aangeleverd_als': key[len('inbox/'):], 'toegevoegd': date.today().isoformat(), 'sha256': sha,
+                   'formaat': {'breed': vb, 'hoog': vh, 'duur_s': duur}, **vooraf}
+            cat['beelden'].append(rec); bekend[sha] = rec; nieuw += 1; cat['_hoogste_id_ooit'] = nr
+            s3.delete_object(Bucket=b_org, Key=key); opslaan()
+            print(f'  heel  {bid}  {os.path.basename(key)}', flush=True); continue
         raw = s3.get_object(Bucket=b_org, Key=key)['Body'].read()
         sha_bestand = hashlib.sha256(raw).hexdigest()
 

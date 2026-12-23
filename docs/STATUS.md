@@ -2612,6 +2612,10 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   dit elftal (172866).
 - **Portretten van de oude historiesite** (14-12-2026, verzoek Dave): opgehaald en gekoppeld; op 16-12-2026 is de bron uit de
   automatisering gehaald (script, voortgangsbestand en workflow-optie weg; Dave: er komt niets meer bij).
+- **Dvd-video's op R2** (23-12-2026, opdracht Dave): 111 uitgesplitste video's (samen ± 20 GB) beschreven in
+  `pipeline/beelden/videos_aanlevering.json`: wedstrijdbeelden 1954–2011, de volledige promotiewedstrijd 2-6-1985 en films.
+  `verwerk_inbox.py` zet ze heel en ongewijzigd op R2 (zie `BEELDBANK-R2.md`). Zes in hoge kwaliteit (twee doelpunten tegen PSV
+  12-9-1976 en vier van Stan Valckx, los en samen) staan op `wacht_op_rechten`: (vermoedelijk) van Beeld & Geluid. **Dave:** mag dat op de site?
 - 2588 beelden in `pipeline/beelden/catalogus.json` (2513 gepubliceerd, 75 afgewezen, 413 video's). Geen records meer met `te_beschrijven`.
 - Beeldbank op Cloudflare R2 met een inbox, logo's per periode (`clublogos.json`) en de inventaris
   van het Gemeentearchief.

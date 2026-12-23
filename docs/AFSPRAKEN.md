@@ -215,7 +215,8 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
   fragment staat in `fragment: {van, tot?}` (besluit 10-12-2026).
 - Eigen video's (wedstrijdbeelden, dvd's) worden alleen als **fragment** opgeslagen, nooit heel: de inbox
   knipt elk fragment los en bewaart de rest niet. YouTube en Beeld en Geluid worden alleen gelinkt
-  (besluit Dave 11-12-2026).
+  (besluit Dave 11-12-2026). Uitzondering (besluit Dave 23-12-2026): de uitgesplitste dvd-video's in
+  `pipeline/beelden/videos_aanlevering.json` staan heel op de site, ook de volledige wedstrijden en films.
 - Interviews en reacties na een duel (tag `interview`), volledige wedstrijden (tag `volledige wedstrijd`) en
   losse doelpunten (tag `doelpunt`) worden altijd aan de wedstrijd gekoppeld, ook als
   die al een samenvatting heeft: meer beelden kan geen kwaad (besluit Dave 16-12-2026). Voor
