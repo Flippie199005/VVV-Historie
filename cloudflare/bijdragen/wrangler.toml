@@ -1,5 +1,5 @@
 # Cloudflare Worker voor het bijdragenformulier (zie README.md). Geen geheimen in dit bestand:
-# TURNSTILE_SECRET zet je met `npx wrangler secret put TURNSTILE_SECRET`.
+# TURNSTILE_SECRET en UPLOAD_SLEUTEL zet je met `npx wrangler secret put <naam>`.
 name = "vvv-historie-bijdragen"
 main = "worker.js"
 compatibility_date = "2026-12-01"

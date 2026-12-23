@@ -1720,14 +1720,16 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
-**Af 23-12-2026 (bijdragenformulier; besluit Dave 23-12-2026):** Cloudflare Worker in `cloudflare/bijdragen/` (`worker.js`, `lib.js`,
-`wrangler.toml`, `README.md`, tests `test.mjs` + `test_inbox.py` in `scripts/tests.sh`). POST multipart met naam, e-mail, bericht, optioneel
-wedstrijd/seizoen/persoon, 0–10 bestanden (jpg/png/webp/tif/pdf/mp4/mov, max. 25 MB per bestand, 90 MB samen) en verplicht vinkje
-`toestemming`; Turnstile (secret `TURNSTILE_SECRET`) + honeypot `website`; CORS via `TOEGESTANE_ORIGINS`. Opslag in `vvv-historie-orginelen`
-→ `inbox/inzending-<JJJJMMDD-HHMMSS>-<id>/`: bestanden, `map.txt` (Bron "inzending via bijdragenformulier, <naam>", Rechten "toestemming
-gekregen", Publiceren ja, bericht als Opmerking; geen e-mail, geen Status/Koppelingen) en `inzending.json` (alle velden). Melding via
-send_email-binding `MELDING` naar `MELDING_AAN` (Info@Good-Old.nl), afzender `MELDING_VAN`; mislukt de mail, dan blijft de inzending bewaard.
-Nog niet uitgerold: de stappen voor Dave staan in `cloudflare/bijdragen/README.md` (let op de MX-records bij Email Routing).
+**Af 23-12-2026 (bijdragenformulier; besluit Dave 23-12-2026, grote bestanden 23-12-2026):** Cloudflare Worker in
+`cloudflare/bijdragen/` (`worker.js`, `lib.js`, `wrangler.toml`, `README.md`, tests `test.mjs` + `test_inbox.py` in `scripts/tests.sh`).
+Bestanden gaan in stukken van 50 MB via de R2-multipart-API van de binding: `POST /start` (velden + bestandenlijst, Turnstile, map +
+multipart-uploads, upload-token HMAC met secret `UPLOAD_SLEUTEL`, 6 uur, gebonden aan de inzending), `PUT /deel` (één stuk → etag),
+`POST /klaar` (afronden, `inzending.json` op `klaar`, meldingsmail), `POST /afbreken`. Grenzen: 20 bestanden, 2 GB per bestand, 5 GB
+samen (jpg/png/webp/tif/pdf/mp4/mov). Het oude enkele POST is weg. Opslag in `vvv-historie-orginelen` → `inbox/inzending-<JJJJMMDD-HHMMSS>-<id>/`:
+bestanden, `map.txt` (al bij /start; Bron "inzending via bijdragenformulier, <naam>", Rechten "toestemming gekregen", Publiceren ja, bericht
+als Opmerking; geen e-mail, geen Status/Koppelingen) en `inzending.json` (alle velden). Melding via send_email-binding `MELDING` naar
+`MELDING_AAN` (Info@Good-Old.nl). Nog niet uitgerold: stappen voor Dave in `cloudflare/bijdragen/README.md` (MX-records bij Email Routing,
+twee secrets, lifecycle-regel "abort incomplete multipart uploads" na 1 dag op prefix `inbox/`).
 
 **Af 23-12-2026 (tussenstand en eindplaats; punt van B):** twee optionele velden in de brondata van de amateurtijd
 (`standen[s]`), door `build_data.py` doorgegeven naar `tables[s]`: `tussenstand` (datum: de stand is geen eindstand) en `eindplaats`
@@ -2014,11 +2016,12 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- ~~**D – pagina "Bijdragen"** (besluit Dave 23-12-2026): formulier dat met POST `multipart/form-data` naar de Worker stuurt, velden
-  `naam`, `email`, `bericht`, optioneel `wedstrijd`, `seizoen`, `persoon`, bestanden als `bestanden` (meerdere), vinkje `toestemming=ja`, verborgen
-  leeg veld `website` en de Turnstile-widget (`cf-turnstile-response`); `fout` uit het antwoord tonen, bij `ok` het `id` als ontvangstnummer.
-  Twee instelwaarden op één plek: Worker-URL (`https://bijdragen.goodoldvenlo.nl`) en Turnstile site key (krijgt Dave bij het inrichten).
-  Daarnaast `Info@Good-Old.nl` als terugvaloptie. Details: `cloudflare/bijdragen/README.md`, onderaan.~~ (gedaan door D, 23-12-2026; instelplek `BIJDRAGEN` bovenaan `site/assets/app.js`)
+- **D – formulier Bijdragen omzetten naar uploaden in stukken** (23-12-2026, video's > 90 MB): de Worker kent geen enkel POST meer.
+  Formulier volgt `POST /start` (JSON met velden, `cf-turnstile-response` en `bestanden: [{naam, grootte, type}]`) → per bestand
+  `PUT /deel?id=&bestand=&uploadId=&nr=&token=` met `bestand.slice((nr-1)*deelgrootte, nr*deelgrootte)` (voortgangsbalk over alle bytes;
+  een mislukt stuk een paar keer opnieuw proberen) → `POST /klaar` met `{id, token, delen: {<bestand>: [{nr, etag}]}}`; bij annuleren
+  `POST /afbreken`. `BIJDRAGEN.url` is de basis-URL (zonder pad). Grenzen voor de uitleg: 20 bestanden, 2 GB per bestand, 5 GB samen.
+  `Info@Good-Old.nl` blijft op de pagina staan als contactadres. Details: `cloudflare/bijdragen/README.md`, "Endpoints".
 - **E – inzendingen in de inbox:** mappen `inbox/inzending-…` komen binnen als `te_beschrijven` met Bron, Rechten, Publiceren en de
   Opmerking (het bericht) in `aanlevering`. Graag bij de eerste echte inzending nagaan dat de inboxronde ze goed verwerkt; een pdf en een
   video zonder `Fragment:` blijven in de inbox staan (met de hand afhandelen). Het e-mailadres staat alleen in `inzending.json` in de

@@ -3,25 +3,52 @@
 Besluit Dave 23-12-2026: bezoekers kunnen via de site informatie, foto's, documenten en beelden
 insturen. Deze Worker ontvangt het formulier, zet alles in de **privé**-bucket en stuurt een melding.
 
-Wat er gebeurt bij een inzending:
+Grote bestanden (video's) moeten kunnen, maar één Worker-verzoek is max. 100 MB. Daarom gaan
+bestanden **in stukken van 50 MB** via de R2-multipart-API van de binding (geen S3-sleutels, geen
+CORS op de bucket nodig). Er is één route; het oude enkele POST bestaat niet meer.
 
-1. Spamcontrole: Cloudflare Turnstile (server-side gecontroleerd) en een verborgen veld `website`
-   (honeypot). Alleen de sites in `TOEGESTANE_ORIGINS` mogen insturen (CORS).
-2. Controle: naam, e-mail, bericht en het vinkje `toestemming` zijn verplicht; 0–10 bestanden
-   (jpg, png, webp, tif, pdf, mp4, mov), **max. 25 MB per bestand en 90 MB samen**.
-3. Opslag in bucket `vvv-historie-orginelen` onder
-   `inbox/inzending-<JJJJMMDD-HHMMSS>-<kort-id>/` (tijd in UTC):
-   - de bestanden (veilige namen, dubbele namen krijgen `-2`);
-   - `map.txt` in het formaat van `pipeline/verwerk_inbox.py` (zie `docs/foto-sjabloon.txt`):
-     `Bron: inzending via bijdragenformulier, <naam>`, `Rechten: toestemming gekregen`,
-     `Publiceren: ja`, eventueel `Seizoen:`, `Wedstrijd:`, `Personen:`, en het bericht als één
-     regel `Opmerking:`. **Geen e-mailadres** (alle map.txt-velden gaan als `aanlevering` mee naar
-     de catalogus) en **geen** `Status:`/`Koppelingen:`: de beelden komen binnen als
-     `te_beschrijven` en Claude beschrijft en koppelt ze (CLAUDE.md, "Beelden uit de inbox");
-   - `inzending.json` met alle velden, ook het e-mailadres (blijft alleen in de privé-bucket).
-4. Melding per mail naar `MELDING_AAN` met naam, e-mail (als Reply-To), bericht, bestandsnamen en
-   de inboxmap. Lukt de mail niet, dan is de inzending toch bewaard (fout staat in de Worker-log).
-5. Antwoord: `{"ok": true, "id": "inzending-…"}` of `{"ok": false, "fout": "…"}` (Nederlands).
+**Grenzen:** max. 20 bestanden, max. 2 GB per bestand, max. 5 GB samen; jpg, png, webp, tif, pdf,
+mp4, mov. Naam, e-mail, bericht en het vinkje `toestemming` zijn verplicht.
+
+### Endpoints
+
+Alle antwoorden zijn JSON: `{"ok": true, …}` of `{"ok": false, "fout": "…"}` (Nederlands, te tonen aan
+de bezoeker). Alleen de sites in `TOEGESTANE_ORIGINS` mogen het adres aanroepen (CORS).
+
+1. **`POST /start`** (JSON): `naam`, `email`, `bericht`, optioneel `wedstrijd`, `seizoen`, `persoon`,
+   `toestemming: "ja"`, `website` (honeypot, leeg), `cf-turnstile-response` en
+   `bestanden: [{naam, grootte, type}]` (grootte in bytes). Controleert Turnstile (één keer, hier), de velden
+   en de grenzen, maakt de map `inbox/inzending-<JJJJMMDD-HHMMSS>-<id>/` (UTC) met `map.txt` en een
+   `inzending.json` met `status: "bezig"`, en per bestand een multipart-upload. Antwoord:
+   `{ok, id, token, deelgrootte, uploads: [{bestand, origineel, key, uploadId, delen}]}`. `bestand` is de veilige
+   naam in de map; `token` is een upload-token (HMAC-SHA256 met `UPLOAD_SLEUTEL`), 6 uur geldig en alleen
+   voor deze inzending.
+2. **`PUT /deel?id=&bestand=&uploadId=&nr=&token=`**: het ruwe stuk als body (`application/octet-stream`).
+   Stuk `nr` loopt van 1 t/m `delen`; elk stuk is precies `deelgrootte` bytes, het laatste de rest
+   (`bestand.slice((nr-1)*deelgrootte, nr*deelgrootte)`). Antwoord `{ok, nr, etag}`. Mislukt een stuk, stuur
+   dan alleen dat stuk opnieuw (zelfde `nr`).
+3. **`POST /klaar`** (JSON): `{id, token, delen: {<bestand>: [{nr, etag}, …]}}`. Rondt elke upload af,
+   zet `inzending.json` op `status: "klaar"` en stuurt de meldingsmail. **Pas na /klaar telt de inzending.**
+   Een tweede /klaar geeft gewoon `ok`. Zonder bestanden: `/start` met `bestanden: []` en meteen
+   `/klaar` met `delen: {}`.
+4. **`POST /afbreken`** (JSON): `{id, token}`. Breekt de uploads af en maakt de map leeg.
+
+### Wat er in de map komt
+
+- de bestanden (veilige namen, dubbele namen krijgen `-2`);
+- `map.txt` in het formaat van `pipeline/verwerk_inbox.py` (zie `docs/foto-sjabloon.txt`):
+  `Bron: inzending via bijdragenformulier, <naam>`, `Rechten: toestemming gekregen`, `Publiceren: ja`,
+  eventueel `Seizoen:`, `Wedstrijd:`, `Personen:`, en het bericht als één regel `Opmerking:`. **Geen
+  e-mailadres** (alle map.txt-velden gaan als `aanlevering` mee naar de catalogus) en **geen**
+  `Status:`/`Koppelingen:`: de beelden komen binnen als `te_beschrijven` en Claude beschrijft en koppelt
+  ze (CLAUDE.md, "Beelden uit de inbox"). `map.txt` staat er al vanaf /start, zodat een bestand dat al
+  klaar is als de nachtelijke inboxronde draait, toch bron en rechten heeft;
+- `inzending.json` met alle velden, ook het e-mailadres en de upload-ID's (blijft alleen in de privé-bucket).
+
+Na /klaar gaat er een mail naar `MELDING_AAN` met naam, e-mail (als Reply-To), bericht, bestandsnamen
+en groottes en de inboxmap. Lukt de mail niet, dan is de inzending toch bewaard (fout in de Worker-log).
+
+Onvoltooide uploads (bezoeker haakt af) ruimt de lifecycle-regel van stap 6 hieronder op.
 
 De inboxronde (`beelden-inbox.yml`) verwerkt de map daarna zoals elke andere inboxmap. Let op:
 een **pdf** wordt daar (nog) niet verwerkt en blijft in de inbox staan; een **video** zonder
@@ -31,10 +58,10 @@ een **pdf** wordt daar (nog) niet verwerkt en blijft in de inbox staan; een **vi
 
 | bestand | wat |
 |---|---|
-| `worker.js` | de Worker (verzoek, Turnstile, R2, mail) |
-| `lib.js` | validatie, map.txt, inzending.json, mail (zonder Cloudflare-afhankelijkheden) |
+| `worker.js` | de Worker (endpoints, Turnstile, R2-multipart, mail) |
+| `lib.js` | validatie, stukken, upload-token, map.txt, inzending.json, mail (zonder Cloudflare-afhankelijkheden) |
 | `wrangler.toml` | naam, variabelen, R2- en mailbinding; **geen geheimen** |
-| `test.mjs`, `test_inbox.py` | tests (in `scripts/tests.sh`); `test_inbox.py` leest de map.txt met `verwerk_inbox.py` |
+| `test.mjs`, `test_inbox.py` | tests (in `scripts/tests.sh`); `test.mjs` draait ook de hele route tegen een nagemaakte R2; `test_inbox.py` leest de map.txt met `verwerk_inbox.py` |
 
 Configuratie:
 
@@ -44,6 +71,7 @@ Configuratie:
 | `MELDING_AAN` | variabele | `Info@Good-Old.nl` |
 | `MELDING_VAN` | variabele | `bijdragen@goodoldvenlo.nl` |
 | `TURNSTILE_SECRET` | **secret** | geheime sleutel van de Turnstile-widget (nooit in de repo) |
+| `UPLOAD_SLEUTEL` | **secret** | willekeurige lange tekst om upload-tokens te ondertekenen (nooit in de repo) |
 | `ORIGINELEN` | R2-binding | bucket `vvv-historie-orginelen` |
 | `MELDING` | send_email-binding | bestemming `Info@Good-Old.nl` |
 
@@ -73,35 +101,39 @@ Nodig: een Cloudflare-account met `goodoldvenlo.nl` en de bucket `vvv-historie-o
    `wrangler.toml` legt de R2-binding (`ORIGINELEN`) en de mailbinding (`MELDING`) vast. Staat
    `bijdragen.goodoldvenlo.nl` nog niet klaar, haal dan eerst de regel `routes = …` weg; de
    Worker draait dan op `https://vvv-historie-bijdragen.<account>.workers.dev`.
-5. **Secret zetten**:
+5. **Secrets zetten**:
    ```
    npx wrangler secret put TURNSTILE_SECRET
+   npx wrangler secret put UPLOAD_SLEUTEL
    ```
-   en plak de secret key van stap 3.
-6. **Eigen adres**: met de regel `routes = [{ pattern = "bijdragen.goodoldvenlo.nl", custom_domain = true }]`
+   Bij de eerste: plak de secret key van stap 3. Bij de tweede: een nieuwe willekeurige tekst van
+   minstens 32 tekens (bijv. uit `openssl rand -base64 32`); die hoeft niemand te onthouden.
+6. **Lifecycle-regel op de bucket** (ruimt afgebroken uploads op): R2 → `vvv-historie-orginelen` →
+   Settings → Object lifecycle rules → Add rule: naam `afgebroken uploads`, prefix `inbox/`, actie
+   **"Abort incomplete multipart uploads" na 1 dag**. Geen andere actie (niets verwijderen).
+7. **Eigen adres**: met de regel `routes = [{ pattern = "bijdragen.goodoldvenlo.nl", custom_domain = true }]`
    maakt `wrangler deploy` het adres zelf aan (of: Worker → Settings → Domains & Routes → Add →
    Custom domain).
-7. **Testen** (zonder geldig Turnstile-token komt er een nette weigering terug):
+8. **Testen** (zonder geldig Turnstile-token komt er een nette weigering terug):
    ```
-   curl -i -X POST https://bijdragen.goodoldvenlo.nl \
-     -H "Origin: https://goodoldvenlo.nl" \
-     --form-string naam=Test --form-string email=test@example.nl \
-     --form-string bericht=test --form-string toestemming=ja \
-     --form-string cf-turnstile-response=x
+   curl -i -X POST https://bijdragen.goodoldvenlo.nl/start \
+     -H "Origin: https://goodoldvenlo.nl" -H "Content-Type: application/json" \
+     -d '{"naam":"Test","email":"test@example.nl","bericht":"test","toestemming":"ja","cf-turnstile-response":"x","bestanden":[]}'
    ```
    Verwacht: `{"ok":false,"fout":"De controle tegen spam is mislukt. …"}`. Een echte proef doe je
-   via het formulier op de site; daarna staat er een map `inbox/inzending-…` in de bucket en komt
-   er een mail op `Info@Good-Old.nl`. Verwijder die proefmap weer vóór de volgende inboxronde.
+   via het formulier op de site (ook met een video van meer dan 100 MB); daarna staat er een map
+   `inbox/inzending-…` in de bucket met `inzending.json` op `status: "klaar"`, en komt er een mail op
+   `Info@Good-Old.nl`. Verwijder die proefmap weer vóór de volgende inboxronde (elke nacht 03:17 UTC).
 
 ## Twee waarden voor de site (rol D)
 
 - **Worker-URL**: `https://bijdragen.goodoldvenlo.nl` (of het workers.dev-adres uit stap 4)
 - **Turnstile site key**: uit stap 3
 
-Het formulier stuurt `multipart/form-data` met POST naar de Worker-URL, met de velden `naam`,
-`email`, `bericht`, optioneel `wedstrijd`, `seizoen`, `persoon`, de bestanden als `bestanden`
-(meerdere), het vinkje `toestemming` (waarde `ja`) met de tekst *"Ik geef toestemming dit
-materiaal met naamsvermelding op de site te gebruiken; ik heb de rechten of weet van wie ze zijn"*,
-het verborgen veld `website` (leeg laten, buiten beeld) en het Turnstile-token
-`cf-turnstile-response` (zet de Turnstile-widget dat zelf in het formulier). Toon `fout` uit het
-antwoord aan de bezoeker; noem daarnaast `Info@Good-Old.nl` als terugvaloptie.
+Het formulier volgt de vier endpoints hierboven: `/start` met de velden en de bestandenlijst
+(Turnstile-token `cf-turnstile-response` uit de widget), dan per bestand de stukken met `PUT /deel`
+(voortgangsbalk; een mislukt stuk een paar keer opnieuw proberen), en tot slot `/klaar` met de
+`etag`s. Bij annuleren `/afbreken`. Toon `fout` uit het antwoord aan de bezoeker, bij `ok` het `id` als
+ontvangstnummer; noem daarnaast `Info@Good-Old.nl` als terugvaloptie. Het vinkje `toestemming` (waarde
+`ja`) heeft de tekst *"Ik geef toestemming dit materiaal met naamsvermelding op de site te gebruiken;
+ik heb de rechten of weet van wie ze zijn"*; het veld `website` blijft leeg en buiten beeld.
