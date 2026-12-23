@@ -656,3 +656,7 @@ tr.k-rb td:first-child{box-shadow:inset 5px 0 0 #1f4fa3}
 .bij-knoppen{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .bijform .verpl{color:#b00020;font-weight:700}:root[data-theme=donker] .bijform .verpl{color:#ff8a80}@media (prefers-color-scheme:dark){:root:not([data-theme=licht]) .bijform .verpl{color:#ff8a80}}
 .bijform [aria-invalid=true]{border-color:#b00020!important;outline:2px solid #b00020;outline-offset:1px}
+/* hoofdmenu met Contact: smallere schermen netjes op één regel */
+@media (min-width:900px) and (max-width:1200px){.mainnav{gap:0}.mainnav a{font-size:15px;padding:5px 4px}}
+@media (min-width:900px) and (max-width:1040px){.mainnav a{font-size:14px;padding:4px 3px}.brand span{font-size:16px}.topbar{gap:8px}}
+@media (min-width:900px) and (max-width:960px){.mainnav a{font-size:13px;padding:4px 2px}.brand span{font-size:15px}}

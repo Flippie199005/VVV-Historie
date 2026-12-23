@@ -2098,6 +2098,10 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Contactpagina in het menu (23-12-2026, wens Dave): "Contact" als laatste item in het hoofdmenu; route `#/contact` (alias, `#/bijdragen` blijft
+  werken) toont "Contact en bijdragen" met bovenaan een contactblok (Info@Good-Old.nl) en daaronder het formulier en de uitleg; het menu-item
+  licht op bij beide routes. Meer-menu (mobiel) en voettekst heten nu "Contact en bijdragen"; oproepen op ontdekpagina en beeldbank linken
+  naar `#/contact`. Hoofdmenu blijft op één regel zonder overloop van 900 tot 1440 px (kleinere letter tussen 900 en 1200 px). BUILD 2026-12-23-11.
 - Bijdragen: duidelijkere controle vooraf (23-12-2026, test Dave: "naam en e-mail ingevuld, toch niet ingevuld"): de verzamelmelding
   "Vul je naam, e-mailadres en bericht in." is vervangen door één melding per veld, in volgorde en woorden van `lib.js` ("Vul je naam in.",
   "Vul een geldig e-mailadres in.", "Schrijf een kort bericht: wat stuur je in?"); het veld krijgt focus, `aria-invalid` en een rode rand

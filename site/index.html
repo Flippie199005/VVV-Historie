@@ -9,7 +9,7 @@
 <link rel="icon" href="logos/vvv-venlo.svg">
 <link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <!-- BUILD verhogen bij elke wijziging in assets/, zodat browsers geen oude versie gebruiken -->
-<script>var BUILD="2026-12-23-10";document.write('<link rel="stylesheet" href="assets/style.css?b='+BUILD+'">')</script>
+<script>var BUILD="2026-12-23-11";document.write('<link rel="stylesheet" href="assets/style.css?b='+BUILD+'">')</script>
 <noscript><link rel="stylesheet" href="assets/style.css"></noscript>
 <script>try{var t=localStorage.getItem('vvv-thema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
@@ -28,6 +28,7 @@
    <a href="#/verhalen" data-nav="verhalen">Verhalen</a>
    <a href="#/beeldbank" data-nav="beeldbank">Beeldbank</a>
    <a href="#/vvv" data-nav="vvv">Over VVV</a>
+   <a href="#/contact" data-nav="contact">Contact</a>
   </nav>
   <button class="themebtn" id="themebtn" type="button" aria-label="Kleurmodus wisselen"><span aria-hidden="true">◐</span><span class="tl" id="themelabel">Automatisch</span></button>
  </div>
@@ -35,7 +36,7 @@
 <main id="main" tabindex="-1"><div class="wrap loading">Gegevens laden…</div></main>
 <footer class="foot">
  <div class="wrap">
-  <p><b>Bijdragen en contact.</b> Heb je foto's, programmaboekjes, knipsels, video's of een verhaal over VVV, of zie je een fout? <a href="#/bijdragen">Stuur het in</a>. Contact: <a href="mailto:Info@Good-Old.nl">Info@Good-Old.nl</a>.</p>
+  <p><b><a href="#/contact">Contact en bijdragen</a>.</b> Heb je foto's, programmaboekjes, knipsels, video's of een verhaal over VVV, of zie je een fout? <a href="#/contact">Stuur het in</a>. Contact: <a href="mailto:Info@Good-Old.nl">Info@Good-Old.nl</a>.</p>
   <p class="muted" id="gen"></p>
  </div>
 </footer>
@@ -54,7 +55,7 @@
  <a href="#/beeldbank" data-nav="beeldbank">Beeldbank</a>
  <a href="#/vvv" data-nav="vvv">Over VVV</a>
  <a href="#/vvv/tijdlijn" data-nav="vvv">Tijdlijn</a>
- <a href="#/bijdragen" data-nav="bijdragen">Bijdragen</a>
+ <a href="#/contact" data-nav="contact">Contact en bijdragen</a>
 </div>
 <dialog id="viewer" aria-label="Beeld"><button type="button" class="close" id="viewerclose" aria-label="Sluiten">✕</button><div id="viewerbody"></div></dialog>
 <script>document.write('<script src="assets/logic.js?b='+BUILD+'"><\/script><script src="assets/app.js?b='+BUILD+'"><\/script>')</script>

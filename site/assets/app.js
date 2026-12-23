@@ -9,7 +9,7 @@ const $=s=>document.querySelector(s);
  *          het formulier roept daarop /start, /deel, /klaar en /afbreken aan (uploaden in stukken)
  * sitekey: de openbare site key van de Turnstile-widget (niet de secret key)
  * Ingericht op 23-12-2026 (Worker vvv-historie-bijdragen, Turnstile-widget voor goodoldvenlo.nl). Beide waarden zijn openbaar.
- * Is een van beide leeg, dan toont #/bijdragen alleen de uitleg en het mailadres, zonder formulier. */
+ * Is een van beide leeg, dan toont #/contact (ook #/bijdragen) alleen de uitleg en het mailadres, zonder formulier. */
 const BIJDRAGEN={url:'https://bijdragen.goodoldvenlo.nl',sitekey:'0x4AAAAAAG-lBMWeSybmgAxR'};
 const BIJ_MAIL='Info@Good-Old.nl',BIJ_MAX={n:20,per:2048,tot:5120,pogingen:3,pauze:1500},BIJ_EXT=['jpg','jpeg','png','webp','tif','tiff','pdf','mp4','mov'];
 const BIJ_TOEST='Ik geef toestemming dit materiaal met naamsvermelding op de site te gebruiken; ik heb de rechten of weet van wie ze zijn';
@@ -894,7 +894,7 @@ function pBeeldbank(){
   const seasons=[...new Set(items.flatMap(b=>beeldMeta(b).ss))].sort().reverse();
   const persons=[...new Set(items.flatMap(b=>beeldMeta(b).ps))].filter(i=>PERS[i]).sort((a,b)=>PERS[a].n.localeCompare(PERS[b].n));
   const tags=[...new Set(items.flatMap(b=>b.tags||[]))].sort((a,b)=>a.localeCompare(b,'nl'));
-  return head('Beeldbank',`${items.length} beelden en fragmenten: ${['portret','teamfoto','wedstrijdfoto','video','audio'].map(k=>[k,items.filter(b=>b.soort===k).length]).filter(x=>x[1]).map(([k,n])=>`${n} ${({portret:'portretten',teamfoto:"teamfoto's",wedstrijdfoto:"wedstrijdfoto's",video:"video's",audio:'radiofragmenten'})[k]}`).join(', ')}. Bij elk beeld staat de bron.`)+`<section class="sec wrap"><p class="bij-oproep">Heb je zelf foto's, video's of programmaboekjes van VVV? <a href="#/bijdragen">Stuur ze in</a>.</p>${filterBlock('bf',{key:'bf',label:'Beelden filteren',items,lim:60,
+  return head('Beeldbank',`${items.length} beelden en fragmenten: ${['portret','teamfoto','wedstrijdfoto','video','audio'].map(k=>[k,items.filter(b=>b.soort===k).length]).filter(x=>x[1]).map(([k,n])=>`${n} ${({portret:'portretten',teamfoto:"teamfoto's",wedstrijdfoto:"wedstrijdfoto's",video:"video's",audio:'radiofragmenten'})[k]}`).join(', ')}. Bij elk beeld staat de bron.`)+`<section class="sec wrap"><p class="bij-oproep">Heb je zelf foto's, video's of programmaboekjes van VVV? <a href="#/contact">Stuur ze in</a>.</p>${filterBlock('bf',{key:'bf',label:'Beelden filteren',items,lim:60,
     preds:{soort:(b,v)=>b.soort===v,s:(b,v)=>beeldMeta(b).ss.includes(v),p:(b,v)=>beeldMeta(b).ps.includes(v),tag:(b,v)=>(b.tags||[]).includes(v),q:(b,v)=>beeldMeta(b).txt.includes(v.trim().toLowerCase())},
     facets:[{key:'soort',label:'Soort',opts:()=>[['','Alle soorten'],...SOORT.map(s=>[s,s,b=>b.soort===s])]},{key:'s',label:'Seizoen',opts:()=>[['','Alle seizoenen'],...seasons.map(s=>[s,s,b=>beeldMeta(b).ss.includes(s)])]},{key:'p',label:'Persoon',opts:()=>[['','Alle personen'],...persons.map(i=>[i,PERS[i].n,b=>beeldMeta(b).ps.includes(i)])]},...(tags.length?[{key:'tag',label:'Tag',opts:()=>[['','Alle tags'],...tags.map(t=>[t,t,b=>(b.tags||[]).includes(t)])]}]:[])],
     search:{label:'Zoek in bijschrift, bron of tag',ph:'bijv. beker of Cruijff'},
@@ -1034,7 +1034,7 @@ function pHome(){
   const week=`<section class="ux-band ux-light"><div class="wrap grid2"><div class="panel jarig">${W.jarigen_nu?(jarigenBlok(W.jarigen_nu,'Jarig')||'<h2>Jarig</h2><p class="muted">Gisteren, vandaag en morgen is niemand jarig.</p>'):(jarigenBlok(W.jarigen)||'<h2>Jarig deze week</h2><p class="muted">Deze week is er niemand jarig.</p>')}</div>
     <div class="ux-side"><div><p class="eyebrow">Ontdek een andere kant</p><h2>Hoe begon het allemaal?</h2><p>Ontmoet de oprichters, blader door de clubgeschiedenis en ontdek hoe VVV door de jaren veranderde.</p><a class="ux-button dark" href="#/vvv/oprichting">Het verhaal van VVV</a></div>
      <div><p class="eyebrow">Toeval bestaat</p><h2>Een duel dat je nog niet kende</h2><p>Laat je verrassen door een wedstrijd uit het archief.</p><button type="button" class="ux-button dark" data-verras>Verras me</button></div>
-     <div><p class="eyebrow">Help het archief</p><h2>Heb jij iets van VVV?</h2><p>Foto's, programmaboekjes, knipsels of een verhaal: stuur het in, dan zoeken we het uit.</p><a class="ux-button dark" href="#/bijdragen">Iets insturen</a></div>
+     <div><p class="eyebrow">Help het archief</p><h2>Heb jij iets van VVV?</h2><p>Foto's, programmaboekjes, knipsels of een verhaal: stuur het in, dan zoeken we het uit.</p><a class="ux-button dark" href="#/contact">Iets insturen</a></div>
      </div></div></section>`;
   const nw=nieuwsteBeelden(3);
   const nieuw=nw.length?`<section class="ux-band"><div class="wrap"><div class="ux-title"><h2>Onlangs toegevoegd</h2><a href="#/beeldbank">Alle beelden</a></div><div class="gal ux-gal">${nw.map(b=>fig(b)).join('')}</div></div></section>`:'';
@@ -1145,8 +1145,7 @@ function pBijdragen(){
     <li>Video's en geluidsopnamen</li><li>Namen bij mensen op foto's</li><li>Correcties en aanvullingen op uitslagen, opstellingen en persoonsgegevens</li>
     <li>Verhalen en herinneringen</li></ul></div>
    <div class="panel"><h2>Wat er met je inzending gebeurt</h2><p>Alles wordt eerst bekeken en nagezocht. Niets komt zonder controle op de site. Wat we gebruiken, krijgt jouw naam als bron.</p>
-    <p class="muted">Je naam en e-mailadres gebruiken we alleen om contact met je op te nemen en voor de naamsvermelding.</p></div>
-   <div class="panel"><h2>Contact</h2><p>Een vraag, een tip of liever mailen? Schrijf naar ${bijMail()}.</p></div>`;
+    <p class="muted">Je naam en e-mailadres gebruiken we alleen om contact met je op te nemen en voor de naamsvermelding.</p></div>`;
   const veld=(id,l,inp,hint,v)=>`<div class="bij-veld"><label for="${id}">${l}${v?' <span class="verpl" aria-hidden="true">*</span>':''}${hint?` <span class="muted">${hint}</span>`:''}</label>${inp}</div>`;
   const form=bijAan()?`<form class="panel bijform" id="bijform" novalidate>
     <h2>Stuur iets in</h2>
@@ -1167,7 +1166,8 @@ function pBijdragen(){
     <p id="bij-melding" role="status" aria-live="polite"></p>
     <p class="muted">Lukt het niet, of heb je een vraag? Mail naar ${bijMail()}.</p></form>`
    :`<div class="panel"><h2>Stuur iets in</h2><p>Mail je materiaal of informatie naar ${bijMail()}. Zet erbij wat het is, wanneer het gemaakt is en wie erop staan, als je dat weet.</p></div>`;
-  return head('Bijdragen','Heb je foto\'s, programmaboekjes, knipsels of verhalen over VVV? Help het archief aanvullen.')+`<section class="sec wrap grid2 bij">${form}<div class="stack">${uitleg}</div></section>`;
+  const contact=`<section class="sec wrap"><div class="panel bij-contact"><h2>Contact</h2><p>Een vraag, een tip, een correctie of liever mailen? Schrijf naar ${bijMail()}.</p></div></section>`;
+  return head('Contact en bijdragen','Neem contact op, of help het archief aanvullen met foto\'s, programmaboekjes, knipsels of verhalen over VVV.')+contact+`<section class="sec wrap grid2 bij">${form}<div class="stack">${uitleg}</div></section>`;
 }
 /* Turnstile alleen hier en alleen als de site key gevuld is */
 function bijInit(){if(!bijAan()||!$('#bij-ts'))return;
@@ -1239,10 +1239,10 @@ function bijAnnuleer(){const b=BIJ_UP;if(!b||b.stop)return;b.stop=true;b.ac.abor
   if(b.token&&!b.afgebroken){b.afgebroken=true;bijJson('/afbreken',{id:b.id,token:b.token}).catch(()=>{})}}
 
 /* ---------- router ---------- */
-const NAVOF={'':'home',seizoenen:'seizoenen',seizoen:'seizoenen',wedstrijden:'wedstrijden',wedstrijd:'wedstrijden',personen:'personen',speler:'personen',tegenstanders:'tegenstanders',club:'tegenstanders',records:'records',palmares:'palmares',beeldbank:'beeldbank',vvv:'vvv',stadion:'vvv',zoeken:'home',verhalen:'verhalen',verhaal:'verhalen',bijdragen:'bijdragen'};
+const NAVOF={'':'home',seizoenen:'seizoenen',seizoen:'seizoenen',wedstrijden:'wedstrijden',wedstrijd:'wedstrijden',personen:'personen',speler:'personen',tegenstanders:'tegenstanders',club:'tegenstanders',records:'records',palmares:'palmares',beeldbank:'beeldbank',vvv:'vvv',stadion:'vvv',zoeken:'home',verhalen:'verhalen',verhaal:'verhalen',bijdragen:'contact',contact:'contact'};
 function route(){
   const raw=location.hash||'#/';
-  if(BIJ_UP&&!raw.startsWith('#/bijdragen')){if(!confirm('Je upload loopt nog. Als je deze pagina verlaat, wordt de upload afgebroken. Toch verlaten?')){history.replaceState(null,'','#/bijdragen');return}bijAnnuleer()}
+  if(BIJ_UP&&!/^#\/(bijdragen|contact)/.test(raw)){if(!confirm('Je upload loopt nog. Als je deze pagina verlaat, wordt de upload afgebroken. Toch verlaten?')){history.replaceState(null,'','#/bijdragen');return}bijAnnuleer()}
   if(!raw.startsWith('#/')){const n=oldToNew(raw);if(n){location.replace(n);return}}
   const parts=raw.slice(2).split('/').map(x=>{try{return decodeURIComponent(x)}catch(e){return x}});const [v,a,b]=parts;
   let html;
@@ -1262,7 +1262,7 @@ function route(){
     case 'zoeken':html=pZoeken(a);break;
     case 'verhalen':html=pVerhalen();break;
     case 'verhaal':html=pVerhaal(a);break;
-    case 'bijdragen':html=pBijdragen();break;
+    case 'bijdragen':case 'contact':html=pBijdragen();break;
     case 'vvv':html=pOver(a);break;
     case 'tijdlijn':html=pOver('tijdlijn');break;
     case 'stadions':html=pOver('stadions');break;
@@ -1271,7 +1271,7 @@ function route(){
   }
   const main=$('#main');main.querySelectorAll('audio,video').forEach(m=>{if(!m.paused)m.pause()});main.innerHTML=fixLinks(html);LOGOSEASON='';
   for(const f of main.querySelectorAll('form.filters[id]'))runFilter(f.id);
-  if(v==='bijdragen')bijInit();
+  if(v==='bijdragen'||v==='contact')bijInit();
   const nv=NAVOF[v||'']||'';document.querySelectorAll('[data-nav]').forEach(x=>{if(x.dataset.nav===nv||(nv==='palmares'&&x.dataset.nav==='records'&&x.closest('.mainnav')))x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')});
   const h1=main.querySelector('h1');document.title=(h1&&v?h1.textContent.replace(/\s+/g,' ').trim()+' · ':'')+'Historie VVV-Venlo';
   closeMore();window.scrollTo(0,0);if(h1&&ROUTED){h1.setAttribute('tabindex','-1');h1.focus({preventScroll:true})}ROUTED=true;
