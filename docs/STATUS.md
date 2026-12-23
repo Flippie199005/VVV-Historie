@@ -724,6 +724,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- LVB 1e klasse 1910-11, stand ingevoerd (23-12-2026, na C 993ffbd; het punt voor C/D is af en stond al niet meer bij *Klaar voor andere
+  chat*): `standen["1910-1911"]` is de tussenstand van de Limburger Koerier van 14-2-1911 (zes clubs, VVV 3e na 9 duels, inclusief de later
+  ongeldige 10-3), met `tussenstand: "1911-02-14"`. `eindplaats` is 2e van 6 (Het Sportblad 8-6-1911, dts:2322021:mpeg21:0009). De notitie
+  zegt dat er geen volledige eindstand is, geeft de eindvolgorde Concordia, VVV, GSC en noemt MVV-HBS. In `stats.json` zijn alleen `niveau`,
+  `bond` en `plek` van 1910-11 nieuw (plek 2 van 6 met bron, geen kampioenschap); de rest bleef gelijk.
 - LVB 1e klasse 1910-11, krantenonderzoek verwerkt (23-12-2026, aangeleverd door Dave): een volledige eindstand is er niet. Het Sportblad
   8-6-1911 geeft alleen de volgorde 1 Concordia, 2 VVV, 3 GSC. Er zijn drie tussenstanden (Het Sportblad 1-12-1910, NVC 12-1-1911,
   LK 14-2-1911) en 26 uitslagen. Het hele onderzoek staat als bronbestand in `pipeline/amateur/lvb_1910_11.json` (nog niet gelezen door de
