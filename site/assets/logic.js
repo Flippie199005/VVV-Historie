@@ -10,7 +10,7 @@ const MON=['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','de
 const DAY=['zo','ma','di','wo','do','vr','za'];
 const pd=s=>{const [y,m,d]=String(s).split('-').map(Number);return new Date(y,(m||1)-1,d||1)};
 const fd=s=>{const d=pd(s);return `${DAY[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`};
-const fds=s=>{if(!s||s==='?')return 'datum onbekend';const d=pd(s);return `${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`};
+const fds=s=>{if(!s||s==='?')return $t('datum onbekend');const d=pd(s);return `${d.getDate()} ${MON[d.getMonth()]} ${d.getFullYear()}`};
 const fdk=s=>{const d=pd(s);return `${d.getDate()} ${MON[d.getMonth()]}`};
 const nf=n=>n==null?'':Number(n).toLocaleString('nl-NL');
 const NRM=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
@@ -36,11 +36,11 @@ function prep(d){
   ST=(d.staff||[]).map((x,i)=>({...x,i}));SP={};for(const x of ST)(SP[x.n]=SP[x.n]||[]).push(x);
 }
 /* gestaakt duel (besluit Dave 22-12-2026): de soort uit c_orig met het oormerk "gestaakt"; c blijft X en telt nergens mee */
-const tname=m=>(D.types[m.gestaakt&&m.c_orig?m.c_orig:m.c]||'')+(m.rd?' · '+m.rd:'')+(m.gestaakt?' · gestaakt':'');
+const tname=m=>($tv(D.types[m.gestaakt&&m.c_orig?m.c_orig:m.c])||'')+(m.rd?' · '+m.rd:'')+(m.gestaakt?$t(' · gestaakt'):'');
 const sc=m=>`${m.h?m.gf:m.ga}-${m.h?m.ga:m.gf}`;
 /* wisselcode lu[5] lezen voor de weergave ("in 67'", "eruit 80'") */
 function wissel(l){const t=String((l&&l[5])||'');const a=t.match(/I\s*\*?(\d+(?:\+\d+)?)/),b=t.match(/U\s*\*?(\d+(?:\+\d+)?)/);return {in:a?a[1]:null,uit:b?b[1]:null,inZ:/I/.test(t),uitZ:/U/.test(t)}}
-function rol(l){if(!l)return '';const w=wissel(l);const x=l[1]?'Basis':'Ingevallen'+(w.in?' '+w.in+"'":'');return x+(w.uit?', eruit '+w.uit+"'":(w.uitZ?', gewisseld':''))+((l[4]>0||l[3]>=2)?', rood':'')}
+function rol(l){if(!l)return '';const w=wissel(l);const x=l[1]?$t('Basis'):(w.in?$t('Ingevallen {0}',[w.in+"'"]):$t('Ingevallen'));return x+(w.uit?$t(', eruit {0}',[w.uit+"'"]):(w.uitZ?$t(', gewisseld'):''))+((l[4]>0||l[3]>=2)?$t(', rood'):'')}
 /* aantallen in de keuzelijsten van een filter: rijen van de door de bezoeker gefilterde lijst */
 function facetFill(id,base,pass,key,opts,cur){const el=document.getElementById(id);if(!el)return;const sub=base.filter(x=>pass(x,key));
   el.innerHTML=opts.map(([v,l,t])=>{const n=v===''?sub.length:sub.filter(t).length;if(!n&&v!==cur&&v!=='')return '';return `<option value="${esc(v)}"${v===cur?' selected':''}>${esc(l)} (${n})</option>`}).join('');}

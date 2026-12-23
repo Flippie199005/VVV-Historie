@@ -13,12 +13,14 @@ let fails=0,checks=0;const ok=(c,msg)=>{checks++;if(!c){fails++;console.log('  F
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const norm=s=>String(s).replace(/\(overleden\)/g,'').replace(/\s+/g,' ').trim();
 const ST=JSON.parse(files['stats.json']),WK=JSON.parse(files['week.json']),DD=JSON.parse(files['data.json']);
-function loadNew(hash){
+function loadNew(hash,taal){
   const html=rd('site/index.html');
   const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://x.test/VVV-Historie/'+(hash||'')});
   const w=dom.window;w.scrollTo=()=>{};w.fetch=fetchStub;w.HTMLDialogElement&&(w.HTMLDialogElement.prototype.showModal=function(){this.open=true});
   const errs=[];w.addEventListener('error',e=>errs.push(e.message));
-  w.eval(rd('site/assets/logic.js')+'\n'+rd('site/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS,BIJ:BIJDRAGEN,BIJ_MAX};');
+  if(taal)w.localStorage.setItem('vvv-taal',taal);
+  const tf='site/assets/i18n/'+taal+'.js';
+  w.eval((taal&&taal!=='nl'&&fs.existsSync(path.join(ROOT,tf))?rd(tf)+'\n':'')+rd('site/assets/i18n.js')+'\n'+rd('site/assets/logic.js')+'\n'+rd('site/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS,BIJ:BIJDRAGEN,BIJ_MAX,TAAL,T_MIST};window.$t=$t;window.$tv=$tv;');
   return {w,errs};
 }
 const go=async(w,h)=>{w.location.hash=h;w.dispatchEvent(new w.HashChangeEvent('hashchange'));await sleep(5)};
@@ -43,7 +45,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   console.log('3. Geen tellingen: getallen uit stats.json en week.json');
   for(const f of ['prep','mins','aggP','squadFor','records','streak','nextMatch','notable','milestones','factPool','homeCalc','palmares','seasonTop','wgv','wgvA','amateurPrep','kaartMinuten','age'])
     if(f!=='prep'&&f!=='records'&&f!=='palmares')ok(nw.eval('typeof '+f)==='undefined','rekenfunctie '+f+' bestaat niet meer');
-  {const code=rd('site/assets/logic.js')+rd('site/assets/app.js');ok(!/\.apps\+\+|\[m\.res\]\+\+|\.gf\+=|\.min\+=/.test(code),'geen optellingen van uitslagen/minuten in de code')}
+  {const code=rd('site/assets/i18n.js')+rd('site/assets/logic.js')+rd('site/assets/app.js');ok(!/\.apps\+\+|\[m\.res\]\+\+|\.gf\+=|\.min\+=/.test(code),'geen optellingen van uitslagen/minuten in de code')}
   const T=ST.totalen;await go(nw,'#/');const home=txt(nw,'#main');
   ok(home.includes(T.betaald.wedstrijden.toLocaleString('nl-NL'))&&home.includes(T.betaald.voor.toLocaleString('nl-NL')),'home: totalen uit stats.json');
   ok(nw.document.querySelectorAll('.seasonband a').length===Object.keys(ST.seizoenen).length,'home: seizoensband uit stats.json → seizoenen');
@@ -429,5 +431,14 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   // oefenduelen in grijs
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));
+
+  console.log('6. Talen (besluit Dave 23-12-2026: nl, de, en)');
+  {ok(n.TAAL==='nl'&&nw.document.documentElement.lang==='nl','standaardtaal is Nederlands');
+   ok(n.T_MIST.size===0,'in het Nederlands wordt geen vertaling opgezocht');
+   ok(nw.$t('{0} duels',[5])==='5 duels'&&nw.$t('Seizoenen')==='Seizoenen','$t() geeft in het Nederlands de tekst zelf, met waarden ingevuld');
+   ok(nw.$tv('Voorzitter')==='Voorzitter'&&nw.$tv(undefined)===undefined,'$tv() laat Nederlandse labels uit de data ongemoeid');
+   // alle vaste teksten in de code gaan als letterlijke tekst door $t(): geen variabelen als sleutel
+   const code=rd('site/assets/app.js')+rd('site/assets/logic.js');const calls=code.match(/\$t\(/g).length,lit=(code.match(/\$t\(("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*')/g)||[]).length;
+   ok(calls>800&&calls===lit,'alle $t()-aanroepen hebben een letterlijke Nederlandse tekst als sleutel: '+lit+' van '+calls);}
   console.log(`\n${checks-fails}/${checks} controles geslaagd`);process.exit(fails?1:0);
 })().catch(e=>{console.error(e);process.exit(1)});

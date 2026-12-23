@@ -2097,6 +2097,15 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
 Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude/index.html`), behalve de gegenereerde
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
+**Bezig: meertalige site (besluit Dave 23-12-2026, nl/de/en), laag 1 = vaste siteteksten**
+- Ronde 1 (af): vaste teksten uit `app.js` en `logic.js` lopen door `$t('Nederlandse tekst',[waarden])` in het nieuwe
+  `site/assets/i18n.js`; de Nederlandse tekst is zelf de sleutel, `{0}`, `{1}` zijn plaatshouders. Meervouden zijn aparte zinnen
+  (`{0} goal` / `{0} goals`) in plaats van losse achtervoegsels. Vaste labels die uit de data komen (wedstrijdsoorten `D.types`,
+  posities, functies, prijssoorten, seizoenslabels, de velden die een bron bevestigt) gaan door `$tv()`: vertaling als die er is, anders
+  de tekst zelf. Teksten in `index.html` (menu, voettekst, knoppen) vertaalt `$tStatisch()` bij het laden. Nederlands blijft exact
+  hetzelfde: alle 1545 routes van de site gerenderd voor en na en vergeleken, 0 verschillen; test 6 in `test_claude.js`. Taal komt nu
+  alleen uit localStorage `vvv-taal` (de browsertaal pas als de vertalingen er zijn). BUILD 2026-12-23-12.
+
 **Af**
 - Contactpagina in het menu (23-12-2026, wens Dave): "Contact" als laatste item in het hoofdmenu; route `#/contact` (alias, `#/bijdragen` blijft
   werken) toont "Contact en bijdragen" met bovenaan een contactblok (Info@Good-Old.nl) en daaronder het formulier en de uitleg; het menu-item
