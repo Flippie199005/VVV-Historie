@@ -58132,6 +58132,94 @@
    },
    "notitie": "Eindstand na 8 duels per club (dubbele competitie van vijf clubs). Alleen deze krant gevonden; de tussenstanden van 12-4 en 21-4-1910 in hetzelfde blad komen overeen."
   },
+  "1910-1911": {
+   "competitie": "1e klasse Limburgsche Voetbalbond (LVB)",
+   "rows": [
+    [
+     "1",
+     "Concordia (Maastricht)",
+     8,
+     6,
+     1,
+     1,
+     33,
+     16,
+     "13",
+     0
+    ],
+    [
+     "2",
+     "GSC (Roermond)",
+     8,
+     5,
+     1,
+     2,
+     28,
+     18,
+     "11",
+     0
+    ],
+    [
+     "3",
+     "VVV",
+     9,
+     5,
+     1,
+     3,
+     29,
+     27,
+     "11",
+     1
+    ],
+    [
+     "4",
+     "Patronaat (Maastricht)",
+     6,
+     1,
+     2,
+     3,
+     8,
+     12,
+     "4",
+     0
+    ],
+    [
+     "5",
+     "HBS (Maastricht)",
+     7,
+     1,
+     2,
+     4,
+     10,
+     18,
+     "4",
+     0
+    ],
+    [
+     "6",
+     "Wilhelmina (Maastricht)",
+     8,
+     1,
+     1,
+     6,
+     11,
+     28,
+     "3",
+     0
+    ]
+   ],
+   "bron": {
+    "naam": "Limburger Koerier 14-2-1911, stand Limburgsche Voetbalbond",
+    "delpher": "MMKB23:001182067:mpeg21:a00024"
+   },
+   "tussenstand": "1911-02-14",
+   "eindplaats": {
+    "plaats": 2,
+    "clubs": 6,
+    "bron": "Het Sportblad 8-6-1911, p. 9, 'Uit het uiterste Zuiden' (dts:2322021:mpeg21:0009)"
+   },
+   "notitie": "Volledige eindstand niet gevonden. Eindvolgorde volgens Het Sportblad 8-6-1911: 1 Concordia, 2 VVV, 3 GSC. MVV en HBS gingen eind december 1910 samen verder (als HBS). In deze tussenstand telt de later ongeldig verklaarde 10-3 van Concordia – VVV (12-2-1911) nog mee."
+  },
   "1906-1907": {
    "competitie": "afdeling 2e klasse Noord-Brabantsche Voetbalbond",
    "rows": [
