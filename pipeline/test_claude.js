@@ -18,7 +18,7 @@ function loadNew(hash){
   const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://x.test/VVV-Historie/'+(hash||'')});
   const w=dom.window;w.scrollTo=()=>{};w.fetch=fetchStub;w.HTMLDialogElement&&(w.HTMLDialogElement.prototype.showModal=function(){this.open=true});
   const errs=[];w.addEventListener('error',e=>errs.push(e.message));
-  w.eval(rd('site/assets/logic.js')+'\n'+rd('site/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS};');
+  w.eval(rd('site/assets/logic.js')+'\n'+rd('site/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS,BIJ:BIJDRAGEN};');
   return {w,errs};
 }
 const go=async(w,h)=>{w.location.hash=h;w.dispatchEvent(new w.HashChangeEvent('hashchange'));await sleep(5)};
@@ -29,7 +29,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   const nw=N.w,n=nw.__n;ok(n&&n.M&&n.M.length,'site geladen');
 
   console.log('1. Pagina\'s renderen');
-  const routes=['#/vvv','#/vvv/oprichting','#/','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/2026-2027','#/seizoen/2026-2027/selectie','#/seizoen/1958-1959','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1965-08-15-2','#/personen','#/personen/staf','#/personen/bestuur','#/speler/huub-vercoulen','#/speler/rob-baan','#/speler/jo-van-daalen','#/tegenstanders','#/club/RKC%20Waalwijk','#/club/Jong%20PSV','#/records','#/records/eredivisie','#/palmares','#/beeldbank','#/vvv/tijdlijn','#/vvv/stadions','#/stadion/de-koel','#/stadion/de-kraal','#/personen/amateur-prof','#/verhalen','#/verhaal/bekerjaar-1959','#/verhaal/barcelona-1976','#/verhaal/de-kraal','#/zoeken/Honda','#/speler/gijs-nass','#/speler/rob-baan','#/speler/toon-van-beek','#/bestaat-niet'];
+  const routes=['#/vvv','#/vvv/oprichting','#/','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/2026-2027','#/seizoen/2026-2027/selectie','#/seizoen/1958-1959','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1965-08-15-2','#/personen','#/personen/staf','#/personen/bestuur','#/speler/huub-vercoulen','#/speler/rob-baan','#/speler/jo-van-daalen','#/tegenstanders','#/club/RKC%20Waalwijk','#/club/Jong%20PSV','#/records','#/records/eredivisie','#/palmares','#/beeldbank','#/vvv/tijdlijn','#/vvv/stadions','#/stadion/de-koel','#/stadion/de-kraal','#/personen/amateur-prof','#/verhalen','#/verhaal/bekerjaar-1959','#/verhaal/barcelona-1976','#/verhaal/de-kraal','#/zoeken/Honda','#/bijdragen','#/speler/gijs-nass','#/speler/rob-baan','#/speler/toon-van-beek','#/bestaat-niet'];
   for(const r of routes){await go(nw,r);const t=txt(nw,'#main');ok(t.length>40&&!/undefined|NaN|\[object|null/.test(t),r+' geeft lege of foute inhoud: '+(t.match(/.{0,60}(undefined|NaN|\[object|null).{0,40}/)||[t.slice(0,120)])[0]);console.log('  ',r,t.length,'|',t.slice(0,90))}
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));
 
@@ -362,6 +362,30 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      if(t.eindplaats)ok(new RegExp('Eindplaats VVV: '+t.eindplaats.plaats+'e'+(t.eindplaats.clubs?' van '+t.eindplaats.clubs:'')).test(txt(nw,'#main .eindplaats'))&&txt(nw,'#main .eindplaats').includes(t.eindplaats.bron),sn+': eindplaats met bron')}
    const gewoon=Object.keys(DD.tables||{}).find(sn=>!DD.tables[sn].tussenstand&&!DD.tables[sn].eindplaats&&sn<'2020');if(gewoon){await go(nw,'#/seizoen/'+gewoon);ok([...nw.document.querySelectorAll('#main h2')].some(x=>/^Eindstand/.test(x.textContent))&&!nw.document.querySelector('#main .eindplaats'),gewoon+': gewoon Eindstand')}
    const PB=Object.entries(ST.seizoenen||{}).filter(([,z])=>z.plek&&z.plek.bron);if(PB.length){await go(nw,'#/seizoenen');const [sn,z]=PB[0];const b=nw.document.querySelector(`#main tr[data-href="#/seizoen/${sn}"] b[title]`);ok(b&&b.title.includes(z.plek.bron)&&b.textContent===String(z.plek.plaats),'seizoensoverzicht '+sn+': plek met bron in tooltip')}}
+  // bijdragen (besluit Dave 23-12-2026): zonder instellingen alleen uitleg + mailadres; met instellingen het formulier met alle velden
+  {const doc=nw.document;await go(nw,'#/bijdragen');const t=txt(nw,'#main');
+   ok(/Wat we zoeken/.test(t)&&/Niets komt zonder controle/.test(t)&&doc.querySelector('#main a[href="mailto:Info@Good-Old.nl"]'),'bijdragen: uitleg en mailadres');
+   ok(!doc.querySelector('#bijform')&&!doc.getElementById('turnstile-js'),'bijdragen: zonder instellingen geen formulier en geen Turnstile');
+   ok(doc.querySelector('.moremenu a[href="#/bijdragen"]')&&doc.querySelector('footer a[href="#/bijdragen"]'),'bijdragen: link in menu en voettekst');
+   await go(nw,'#/beeldbank');ok(doc.querySelector('#main .bij-oproep a[href="#/bijdragen"]'),'beeldbank: oproep naar bijdragen');
+   await go(nw,'#/');ok(doc.querySelector('#main a[href="#/bijdragen"]'),'ontdek: oproep naar bijdragen');ok(!doc.getElementById('turnstile-js'),'Turnstile niet op andere pagina\'s');
+   Object.assign(n.BIJ,{url:'https://worker.test/',sitekey:'1x00000000000000000000AA'});await go(nw,'#/bijdragen');const f=doc.querySelector('#bijform');
+   ok(f&&['naam','email','bericht','wedstrijd','seizoen','persoon','website','toestemming'].every(k=>f.querySelector(`[name="${k}"]`))&&f.querySelector('input[type=file][name=bestanden][multiple]'),'bijdragen: alle velden aanwezig');
+   ok(f&&f.querySelector('[name=toestemming]').value==='ja'&&f.textContent.includes('Ik geef toestemming dit materiaal met naamsvermelding op de site te gebruiken; ik heb de rechten of weet van wie ze zijn'),'bijdragen: toestemming met de vaste tekst');
+   ok(f&&f.querySelector('.bij-hp [name=website]').tabIndex===-1&&/10 bestanden, 25 MB per bestand en 90 MB samen/.test(f.textContent),'bijdragen: honeypot en limieten');
+   const sc=doc.getElementById('turnstile-js');ok(sc&&/challenges\.cloudflare\.com\/turnstile/.test(sc.src)&&doc.querySelector('#bij-ts'),'bijdragen: Turnstile geladen met instellingen');
+   if(f){const fe=nw.fetch;let gestuurd=null;
+     f.querySelector('[name=naam]').value='Test';f.querySelector('[name=email]').value='test@example.nl';f.querySelector('[name=bericht]').value='Foto';
+     f.dispatchEvent(new nw.Event('submit',{bubbles:true,cancelable:true}));await sleep(5);ok(/toestemming/i.test(txt(nw,'#bij-melding')),'bijdragen: zonder vinkje een melding');
+     f.querySelector('[name=toestemming]').checked=true;nw.fetch=(u,o)=>{gestuurd={u,o};return Promise.resolve({ok:true,json:()=>Promise.resolve({ok:true,id:'inzending-20261223-120000-abcd'})})};
+     f.dispatchEvent(new nw.Event('submit',{bubbles:true,cancelable:true}));await sleep(10);
+     ok(gestuurd&&gestuurd.u==='https://worker.test/'&&gestuurd.o.method==='POST'&&gestuurd.o.body instanceof nw.FormData,'bijdragen: POST multipart naar de Worker');
+     ok(/inzending-20261223-120000-abcd/.test(txt(nw,'#bij-melding'))&&!doc.querySelector('#bij-knop').disabled,'bijdragen: ontvangstnummer getoond, knop weer aan');
+     nw.fetch=()=>Promise.resolve({ok:false,json:()=>Promise.resolve({ok:false,fout:'De controle tegen spam is mislukt.'})});
+     f.querySelector('[name=naam]').value='Test';f.querySelector('[name=email]').value='test@example.nl';f.querySelector('[name=bericht]').value='Foto';f.querySelector('[name=toestemming]').checked=true;
+     f.dispatchEvent(new nw.Event('submit',{bubbles:true,cancelable:true}));await sleep(10);ok(/controle tegen spam is mislukt/.test(txt(nw,'#bij-melding'))&&/Info@Good-Old\.nl/.test(txt(nw,'#bij-melding')),'bijdragen: fout uit het antwoord en het mailadres');
+     nw.fetch=fe}
+   Object.assign(n.BIJ,{url:'',sitekey:''})}
   // oefenduelen in grijs
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));

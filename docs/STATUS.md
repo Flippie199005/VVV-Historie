@@ -2014,11 +2014,11 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – pagina "Bijdragen"** (besluit Dave 23-12-2026): formulier dat met POST `multipart/form-data` naar de Worker stuurt, velden
+- ~~**D – pagina "Bijdragen"** (besluit Dave 23-12-2026): formulier dat met POST `multipart/form-data` naar de Worker stuurt, velden
   `naam`, `email`, `bericht`, optioneel `wedstrijd`, `seizoen`, `persoon`, bestanden als `bestanden` (meerdere), vinkje `toestemming=ja`, verborgen
   leeg veld `website` en de Turnstile-widget (`cf-turnstile-response`); `fout` uit het antwoord tonen, bij `ok` het `id` als ontvangstnummer.
   Twee instelwaarden op één plek: Worker-URL (`https://bijdragen.goodoldvenlo.nl`) en Turnstile site key (krijgt Dave bij het inrichten).
-  Daarnaast `Info@Good-Old.nl` als terugvaloptie. Details: `cloudflare/bijdragen/README.md`, onderaan.
+  Daarnaast `Info@Good-Old.nl` als terugvaloptie. Details: `cloudflare/bijdragen/README.md`, onderaan.~~ (gedaan door D, 23-12-2026; instelplek `BIJDRAGEN` bovenaan `site/assets/app.js`)
 - **E – inzendingen in de inbox:** mappen `inbox/inzending-…` komen binnen als `te_beschrijven` met Bron, Rechten, Publiceren en de
   Opmerking (het bericht) in `aanlevering`. Graag bij de eerste echte inzending nagaan dat de inboxronde ze goed verwerkt; een pdf en een
   video zonder `Fragment:` blijven in de inbox staan (met de hand afhandelen). Het e-mailadres staat alleen in `inzending.json` in de
@@ -2070,6 +2070,13 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Pagina Bijdragen (23-12-2026, besluit Dave; punt van C): route `#/bijdragen`, te vinden via de voettekst, het Meer-menu (mobiel), een
+  oproep op de ontdekpagina en een regel boven de beeldbank. Uitleg (wat we zoeken, alles wordt eerst bekeken, naamsvermelding, privacy) en
+  het formulier volgens `cloudflare/bijdragen/README.md`: naam, e-mail, bericht, optioneel wedstrijd/seizoen/persoon, `bestanden` (meerdere),
+  vinkje `toestemming=ja` met de vaste tekst, verborgen honeypot `website`, Turnstile (expliciet gerenderd; script alleen op deze pagina en
+  alleen met een site key). Limieten getoond en vooraf gecontroleerd; POST `multipart/form-data`; bij `ok` het ontvangstnummer, anders `fout`
+  plus Info@Good-Old.nl; knop uit tijdens verzenden. **Instelplek: `BIJDRAGEN = {url, sitekey}` bovenaan `site/assets/app.js`.** Beide nu leeg:
+  de pagina toont dan alleen de uitleg en het mailadres. Controles in `test_claude.js`. BUILD 2026-12-23-5.
 - Jarig zonder "zou … jaar zijn geworden" (23-12-2026, wens Dave): overleden mensen blijven in het jarig-blok, met het † achter de naam
   (zoals overal op de site) en zonder leeftijd; levenden houden de tag "X jaar". Een tweede † rechts is weggelaten, omdat de naam het al
   heeft. De tekst kwam nergens anders op de site voor. Test aangepast. BUILD 2026-12-23-4.

@@ -638,3 +638,15 @@ tr.k-rb td:first-child{box-shadow:inset 5px 0 0 #1f4fa3}
 /* stand: lange bronregel (krantentitel) en notitie netjes laten afbreken */
 .standsrc,.standnoot{overflow-wrap:anywhere;max-width:75ch;line-height:1.45}
 .standnoot{margin-top:4px}
+/* bijdragen */
+.bijform label{display:block;font-weight:600;margin:12px 0 4px}
+.bijform input:not([type=checkbox]),.bijform textarea{width:100%;box-sizing:border-box;font:15px var(--body);padding:8px 10px;border:1px solid var(--muted);border-radius:6px;background:var(--surface);color:var(--text)}
+.bijform .bij-opt{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0 12px}
+.bijform .bij-vink{display:flex;gap:8px;align-items:flex-start;font-weight:400}
+.bijform .bij-vink input{margin-top:4px;flex:none}
+.bijform .bij-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.bijform button[disabled]{opacity:.6;cursor:wait}
+#bij-ts{margin:12px 0}
+.bij-ok{color:var(--text);font-weight:600}.bij-fout{color:#b00020;font-weight:600}
+[data-theme=donker] .bij-fout{color:#ff8a80}@media (prefers-color-scheme:dark){:root:not([data-theme=licht]) .bij-fout{color:#ff8a80}}
+.bij-lijst{margin:0;padding-left:20px}.bij-oproep{margin:0 0 12px}
