@@ -2098,6 +2098,12 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Bijdragen: duidelijkere controle vooraf (23-12-2026, test Dave: "naam en e-mail ingevuld, toch niet ingevuld"): de verzamelmelding
+  "Vul je naam, e-mailadres en bericht in." is vervangen door één melding per veld, in volgorde en woorden van `lib.js` ("Vul je naam in.",
+  "Vul een geldig e-mailadres in.", "Schrijf een kort bericht: wat stuur je in?"); het veld krijgt focus, `aria-invalid` en een rode rand
+  (weg zodra je typt). Naam, e-mail, bericht en het toestemmingsvinkje hebben een * met de uitleg "Velden met * zijn verplicht."
+  Autofill: de controle leest `.value` pas bij versturen, dus door de browser ingevulde velden tellen mee (getest zonder input-event, in
+  jsdom en Chromium). BUILD 2026-12-23-10.
 - Bijdragenformulier live (23-12-2026, Cloudflare ingericht door Dave): instelplek `BIJDRAGEN` in `site/assets/app.js` ingevuld met
   `https://bijdragen.goodoldvenlo.nl` en de openbare Turnstile site key; het formulier staat nu op #/bijdragen. Vergeleken met `worker.js`
   en `lib.js` (veldnamen, endpoints, `token`, `deelgrootte` uit /start, 20 bestanden / 2 GB / 5 GB, typen, CORS met Content-Type): klopt.

@@ -390,6 +390,14 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
        if(pad==='/afbreken'){log.afbreken=JSON.parse(o.body);return Promise.resolve(J({ok:true}))}
        return Promise.reject(new Error('onbekend '+u))};return log};
      vul([]);f.querySelector('[name=toestemming]').checked=false;await stuur(5);ok(/toestemming/i.test(mel()),'bijdragen: zonder vinkje een melding');
+     // per ontbrekend veld een eigen melding (woorden van lib.js), focus en aria-invalid; waarden zonder input-event (autofill) tellen mee
+     {const A=k=>f.querySelector(`[name=${k}]`);const proef=async(k,leeg,re,naam)=>{vul([]);A(k).value=leeg;await stuur(5);const el=A(k);
+        ok(re.test(mel())&&el.getAttribute('aria-invalid')==='true'&&nw.document.activeElement===el&&f.querySelectorAll('[aria-invalid]').length===1,'bijdragen: '+naam+': '+mel())};
+      await proef('naam','',/^Vul je naam in\./,'naam leeg');await proef('email','',/^Vul een geldig e-mailadres in\./,'e-mail leeg');
+      await proef('email','a@b',/^Vul een geldig e-mailadres in\./,'e-mail zonder extensie');await proef('bericht','  ',/^Schrijf een kort bericht: wat stuur je in\?/,'bericht leeg');
+      ok(!/Vul je naam, e-mailadres en bericht in/.test(rd('site/assets/app.js')),'bijdragen: geen verzamelmelding meer');
+      ok([...f.querySelectorAll('label')].filter(l=>l.querySelector('.verpl')).map(l=>l.getAttribute('for')||'vink').join()==='bij-naam,bij-email,bij-bericht,vink'&&/Velden met \* zijn verplicht/.test(norm(f.textContent)),'bijdragen: verplichte velden met * en uitleg');
+      A('bericht').dispatchEvent(new nw.Event('input',{bubbles:true}));ok(!A('bericht').hasAttribute('aria-invalid'),'bijdragen: markering weg na invullen')}
      // grenzen
      vul(Array.from({length:21},(_,i)=>({name:'f'+i+'.jpg',size:1})));await stuur(5);ok(/Maximaal 20 bestanden/.test(mel()),'bijdragen: max. 20 bestanden');
      vul([{name:'film.mp4',size:2049*1024*1024}]);await stuur(5);ok(/groter dan 2 GB/.test(mel()),'bijdragen: max. 2 GB per bestand');

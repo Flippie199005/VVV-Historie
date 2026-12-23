@@ -1147,19 +1147,20 @@ function pBijdragen(){
    <div class="panel"><h2>Wat er met je inzending gebeurt</h2><p>Alles wordt eerst bekeken en nagezocht. Niets komt zonder controle op de site. Wat we gebruiken, krijgt jouw naam als bron.</p>
     <p class="muted">Je naam en e-mailadres gebruiken we alleen om contact met je op te nemen en voor de naamsvermelding.</p></div>
    <div class="panel"><h2>Contact</h2><p>Een vraag, een tip of liever mailen? Schrijf naar ${bijMail()}.</p></div>`;
-  const veld=(id,l,inp,hint)=>`<div class="bij-veld"><label for="${id}">${l}${hint?` <span class="muted">${hint}</span>`:''}</label>${inp}</div>`;
+  const veld=(id,l,inp,hint,v)=>`<div class="bij-veld"><label for="${id}">${l}${v?' <span class="verpl" aria-hidden="true">*</span>':''}${hint?` <span class="muted">${hint}</span>`:''}</label>${inp}</div>`;
   const form=bijAan()?`<form class="panel bijform" id="bijform" novalidate>
     <h2>Stuur iets in</h2>
-    ${veld('bij-naam','Naam','<input id="bij-naam" name="naam" required maxlength="100" autocomplete="name">')}
-    ${veld('bij-email','E-mailadres','<input id="bij-email" name="email" type="email" required maxlength="200" autocomplete="email">')}
-    ${veld('bij-bericht','Bericht','<textarea id="bij-bericht" name="bericht" required maxlength="5000" rows="6"></textarea>','wat is het, en wat weet je erover?')}
+    <p class="muted small">Velden met <span class="verpl" aria-hidden="true">*</span> zijn verplicht.</p>
+    ${veld('bij-naam','Naam','<input id="bij-naam" name="naam" required maxlength="100" autocomplete="name">','',1)}
+    ${veld('bij-email','E-mailadres','<input id="bij-email" name="email" type="email" required maxlength="200" autocomplete="email">','',1)}
+    ${veld('bij-bericht','Bericht','<textarea id="bij-bericht" name="bericht" required maxlength="5000" rows="6"></textarea>','wat is het, en wat weet je erover?',1)}
     <div class="bij-opt">${veld('bij-wedstrijd','Wedstrijd','<input id="bij-wedstrijd" name="wedstrijd" maxlength="200" placeholder="bijv. VVV – PSV, 1959">','(optioneel)')}
     ${veld('bij-seizoen','Seizoen','<input id="bij-seizoen" name="seizoen" maxlength="50" placeholder="bijv. 1958-1959">','(optioneel)')}
     ${veld('bij-persoon','Persoon of personen','<input id="bij-persoon" name="persoon" maxlength="300">','(optioneel)')}</div>
     ${veld('bij-bestanden','Bestanden',`<input id="bij-bestanden" name="bestanden" type="file" multiple accept="${BIJ_EXT.map(e=>'.'+e).join(',')}" aria-describedby="bij-limiet">`,'(optioneel)')}
     <p class="muted" id="bij-limiet">Maximaal ${BIJ_MAX.n} bestanden, 2 GB per bestand en 5 GB samen; grote video's gaan in stukken. Toegestaan: jpg, png, webp, tif, pdf, mp4 en mov.</p>
     <div class="bij-hp" aria-hidden="true"><label for="bij-website">Website</label><input id="bij-website" name="website" tabindex="-1" autocomplete="off"></div>
-    <label class="bij-vink"><input type="checkbox" name="toestemming" value="ja" required> ${BIJ_TOEST}</label>
+    <label class="bij-vink"><input type="checkbox" name="toestemming" value="ja" required> <span>${BIJ_TOEST} <span class="verpl" aria-hidden="true">*</span></span></label>
     <div id="bij-ts"></div>
     <p class="bij-knoppen"><button type="submit" class="ux-button dark" id="bij-knop">Versturen</button> <button type="button" class="btn" id="bij-stop" hidden>Annuleren</button></p>
     <div id="bij-voortgang" hidden></div>
@@ -1174,14 +1175,17 @@ function bijInit(){if(!bijAan()||!$('#bij-ts'))return;
   if(window.turnstile)return r();window.vvvTsKlaar=r;
   if(!document.getElementById('turnstile-js')){const sc=document.createElement('script');sc.id='turnstile-js';sc.async=true;sc.defer=true;sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=vvvTsKlaar';document.head.appendChild(sc)}}
 const GB=1024*1024*1024,MBb=1024*1024;
-function bijControle(f){const E=k=>f.querySelector(`[name="${k}"]`);const fs=[...(E('bestanden').files||[])];
-  if(!E('naam').value.trim()||!E('email').value.trim()||!E('bericht').value.trim())return 'Vul je naam, e-mailadres en bericht in.';
-  if(!E('email').checkValidity()||!/^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[a-z]{2,}$/i.test(E('email').value.trim()))return 'Vul een geldig e-mailadres in.';
-  if(!E('toestemming').checked)return 'Geef toestemming voor gebruik op de site, anders kunnen we de inzending niet verwerken.';
-  if(fs.length>BIJ_MAX.n)return `Maximaal ${BIJ_MAX.n} bestanden per inzending.`;
-  for(const b of fs){const ext=(b.name.split('.').pop()||'').toLowerCase();if(!BIJ_EXT.includes(ext))return `Bestandstype niet toegestaan: ${b.name}. Toegestaan: jpg, png, webp, tif, pdf, mp4, mov.`;if(!(b.size>0))return `${b.name} is leeg.`;if(b.size>BIJ_MAX.per*MBb)return `${b.name} is groter dan 2 GB.`}
-  if(fs.reduce((a,b)=>a+b.size,0)>BIJ_MAX.tot*MBb)return 'De bestanden samen zijn groter dan 5 GB. Stuur ze in delen.';
-  return ''}
+/* controle vooraf, in dezelfde volgorde en woorden als lib.js; geeft {fout, veld} (veld krijgt focus en aria-invalid).
+   Leest .value pas bij versturen, dus ook door de browser automatisch ingevulde velden tellen mee. */
+function bijControle(f){const E=k=>f.querySelector(`[name="${k}"]`);const fs=[...(E('bestanden').files||[])];const F=(fout,k)=>({fout,veld:E(k)});
+  if(!E('naam').value.trim())return F('Vul je naam in.','naam');
+  const em=E('email').value.trim();if(!em||!E('email').checkValidity()||!/^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[a-z]{2,}$/i.test(em))return F('Vul een geldig e-mailadres in.','email');
+  if(!E('bericht').value.trim())return F('Schrijf een kort bericht: wat stuur je in?','bericht');
+  if(!E('toestemming').checked)return F('Geef toestemming voor gebruik op de site, anders kunnen we de inzending niet verwerken.','toestemming');
+  if(fs.length>BIJ_MAX.n)return F(`Maximaal ${BIJ_MAX.n} bestanden per inzending.`,'bestanden');
+  for(const b of fs){const ext=(b.name.split('.').pop()||'').toLowerCase();if(!BIJ_EXT.includes(ext))return F(`Bestandstype niet toegestaan: ${b.name}. Toegestaan: jpg, png, webp, tif, pdf, mp4, mov.`,'bestanden');if(!(b.size>0))return F(`${b.name} is leeg.`,'bestanden');if(b.size>BIJ_MAX.per*MBb)return F(`${b.name} is groter dan 2 GB.`,'bestanden')}
+  if(fs.reduce((a,b)=>a+b.size,0)>BIJ_MAX.tot*MBb)return F('De bestanden samen zijn groter dan 5 GB. Stuur ze in delen.','bestanden');
+  return null}
 /* uploaden in stukken (cloudflare/bijdragen/README.md): /start → per stuk PUT /deel → /klaar; annuleren → /afbreken */
 let BIJ_UP=null;   // lopende upload: {id, token, stop, ac}
 const bijMB=b=>(b/MBb).toLocaleString('nl-NL',{maximumFractionDigits:b<10*MBb?1:0})+' MB';
@@ -1205,7 +1209,8 @@ async function bijStuk(u,q,blob){let laatste;
 const bijWeg=e=>{if(BIJ_UP){e.preventDefault();e.returnValue=''}};
 async function bijVerstuur(f){const knop=$('#bij-knop'),stop=$('#bij-stop'),mel=$('#bij-melding');if(BIJ_UP)return;
   const zeg=(t,ok)=>{mel.innerHTML=t;mel.className=ok?'bij-ok':'bij-fout'};
-  const fout=bijControle(f);if(fout)return zeg(esc(fout)+` Lukt het niet? Mail naar ${bijMail()}.`);
+  f.querySelectorAll('[aria-invalid]').forEach(x=>x.removeAttribute('aria-invalid'));
+  const c=bijControle(f);if(c){zeg(esc(c.fout));if(c.veld){c.veld.setAttribute('aria-invalid','true');const db=(c.veld.getAttribute('aria-describedby')||'').split(' ').filter(Boolean);if(!db.includes('bij-melding'))c.veld.setAttribute('aria-describedby',[...db,'bij-melding'].join(' '));c.veld.focus()}return}
   const E=k=>f.querySelector(`[name="${k}"]`);const files=[...(E('bestanden').files||[])];
   const body={};for(const k of ['naam','email','bericht','wedstrijd','seizoen','persoon','website'])body[k]=E(k)?E(k).value:'';
   body.toestemming='ja';const ts=f.querySelector('[name="cf-turnstile-response"]');body['cf-turnstile-response']=ts?ts.value:'';
@@ -1275,7 +1280,7 @@ let ROUTED=false;
 function closeMore(){const m=$('#moremenu');if(m){m.hidden=true;$('#morebtn').setAttribute('aria-expanded','false')}}
 
 /* ---------- interactie ---------- */
-document.addEventListener('input',e=>{const t=e.target;if(t.dataset&&t.dataset.f){const id=t.dataset.f;FS[id][t.dataset.k]=t.value;FS[id]._lim=(REG[id].lim||300);runFilter(id)}});
+document.addEventListener('input',e=>{const t=e.target;if(t.getAttribute&&t.getAttribute('aria-invalid')&&t.closest('#bijform'))t.removeAttribute('aria-invalid');if(t.dataset&&t.dataset.f){const id=t.dataset.f;FS[id][t.dataset.k]=t.value;FS[id]._lim=(REG[id].lim||300);runFilter(id)}});
 document.addEventListener('change',e=>{const t=e.target;if(t.tagName==='SELECT'&&t.dataset.f){const id=t.dataset.f;FS[id][t.dataset.k]=t.value;runFilter(id)}});
 document.addEventListener('click',e=>{
   {const vr=e.target.closest('[data-verras]');if(vr){const L=M.filter(m=>m.cnt||m.am);const m=L[Math.floor(Math.random()*L.length)];if(m)location.hash=U.match(m);return}}
