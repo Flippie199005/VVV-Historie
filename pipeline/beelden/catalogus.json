@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 3269,
+ "_hoogste_id_ooit": 3334,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -97140,6 +97140,102 @@
     "hoog": 797
    },
    "aangeleverd_als": "foto/wiel-heger-portret.jpg"
+  },
+  {
+   "id": "b3332",
+   "opslag": "r2",
+   "bestand": "web/b3332.mp4",
+   "thumb": "thumb/b3332.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1960-61_Örgryte IS-VVV Intertoto_2-1_1961-07-16.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "c13e11981c3be67294ddc7917c4e55216a5cdce4f5e214a02442684900309a5f",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 43.0
+   },
+   "datum": "1961-07-16",
+   "bijschrift": "Wedstrijdbeelden (43 sec.) van Örgryte IS – VVV (2-1), Intertoto, 16 juli 1961.",
+   "bron": "Filmbeelden, van dvd; herkomst nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-07-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    }
+   ]
+  },
+  {
+   "id": "b3333",
+   "opslag": "r2",
+   "bestand": "web/b3333.mp4",
+   "thumb": "thumb/b3333.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1961-62_VVV-Feyenoord_1-0_1962-05-06.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "e23a78c36b1faaaef5468377beb5779a4f2a61c6e01ac1f3523bb7a3261cc942",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 3.6
+   },
+   "datum": "1962-05-06",
+   "bijschrift": "Fragment (4 sec.) van VVV – Feyenoord (1-0), competitie, 6 mei 1962.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1962-05-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "1961-1962"
+    }
+   ]
+  },
+  {
+   "id": "b3334",
+   "opslag": "r2",
+   "bestand": "web/b3334.mp4",
+   "thumb": "thumb/b3334.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1977-78_NEC-VVV_1-0_1977-09-03.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "c3e6fe161f522ab99d826752d2236e64e5e3b2b0d0592f330244b2e58fa3cd2c",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 480.0
+   },
+   "datum": "1977-09-03",
+   "bijschrift": "Wedstrijdbeelden (8 min. 00) van NEC – FC VVV (1-0), competitie, 3 september 1977.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-09-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ]
   }
  ]
 }
