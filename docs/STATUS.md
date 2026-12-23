@@ -724,6 +724,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- Blerick – VVV 25-4-1948 (3-1) is een bekerduel (23-12-2026, opgave Dave): `c` O → B, KNVB-beker 1948, voorcompetitie district 6.
+  Bewijs bij de bestaande bron Maas- en Roerbode 26-4-1948 (rubriek "De K.N.V.B.-resultaten waren", onder "Om de KNVB beker, District 6";
+  velden uitslag en competitie). Daar staan ook Veloc–De Valk 2-2 en Wilhelmina–Eindhoven 3-1. Die duels zonder VVV staan niet in onze data,
+  en voor deze bekergroep is er geen stand (ook niet in de nacompetitie of in voetbalarchieven). Er valt dus niets tegen te controleren of
+  bij te werken. VVV speelde in deze groep vijf duels (Wilhelmina 1-1, De Valk 1-2, Eindhoven 2-1, Blerick 1-3, Velocitas 2-1): 2 W, 1 G,
+  2 V. Amateur 1947-48 wordt 25 duels (was 24), 15 V, 40-50; amateurtotaal 819 duels, 291 V, 1767-1557.
 - Teruggetrokken duels tellen als nederlaag (22-12-2026, besluit Dave; punt van C): Willem II 2 – VVV 14-4-1907 `c` X → P en
   Patronaat – VVV 20-2-1910 `c` X → C, beide 5-0 toegewezen. In de notities is "niet gespeeld, dus niet meegeteld (type X)" vervangen
   door "telt als nederlaag (besluit Dave 22-12-2026)". De melding van de bouw is weg. Amateurcijfers zoals C voorspelde: 1906-07 6 duels,

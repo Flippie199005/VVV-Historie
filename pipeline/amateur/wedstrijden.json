@@ -52644,7 +52644,7 @@
   {
    "seizoen": "1947-1948",
    "tp": "A",
-   "c": "O",
+   "c": "B",
    "h": 0,
    "o": "Blerick",
    "d": "1948-04-25",
@@ -52654,17 +52654,20 @@
     {
      "naam": "Maas- en Roerbode",
      "datum": "1948-04-26",
-     "rubriek": "Uitslagenlijst",
+     "rubriek": "De K.N.V.B.-resultaten waren (Om de KNVB beker, District 6)",
      "url": "https://www.archieven.nl/mi/103/?mivast=103&mizig=91&miadt=103&miaet=14&micode=MAR_1948&minr=2130127&miview=ldt",
      "velden": [
-      "uitslag"
+      "uitslag",
+      "competitie"
      ]
     }
    ],
    "status": "één bron",
    "een_bron": true,
-   "note": "Alleen de uitslag is bekend, uit de uitslagenlijst van de krant (Gemeentearchief Roermond).",
-   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in Maas- en Roerbode van 26-04-1948 (pagina 4, maandag); de wedstrijd is gespeeld op zondag 25-04-1948."
+   "note": "KNVB-beker 1948, voorcompetitie district 6. Alleen de uitslag is gevonden. Stond eerst als oefenduel; de krant noemt Blerick—VVV 3—1 onder 'Om de KNVB beker', District 6, naast Veloc—de Valk 2—2 en Wilhelm.—Eindhoven 3—1 uit dezelfde bekergroep.",
+   "datum_notitie": "Datum afgeleid uit de krantendatum: de uitslag staat in Maas- en Roerbode van 26-04-1948 (pagina 4, maandag); de wedstrijd is gespeeld op zondag 25-04-1948.",
+   "competitie": "KNVB-beker",
+   "rd": "voorcompetitie"
   }
  ],
  "trainers": {
