@@ -3357,20 +3357,13 @@
     "hoog": 480,
     "duur_s": 529.3
    },
-   "koppelingen": [
-    {
-     "type": "wedstrijd",
-     "id": "1976-08-22",
-     "hoofd": true
-    },
-    {
-     "type": "seizoen",
-     "id": "1976-1977"
-    }
-   ],
+   "koppelingen": [],
    "datum": "1976-08-22",
    "bijschrift": "Filmbeelden van FC VVV – Roda JC (1-2), eredivisie, 22 augustus 1976 in De Koel (ruim 9 minuten). Doelpunten: Dick Nanninga 0-1, Stefan Kurcinac 1-1, Gerard van der Lem 1-2.",
-   "bron": "Filmbeelden, herkomst nog aan te vullen"
+   "bron": "Filmbeelden, herkomst nog aan te vullen",
+   "status": "afgewezen",
+   "dubbel_van": "b3351",
+   "reden": "Zelfde beelden in lagere kwaliteit; vervangen door de versie van de dvd (23-12-2026)."
   },
   {
    "id": "b0141",
@@ -32204,20 +32197,13 @@
     "hoog": 480,
     "duur_s": 355.9
    },
-   "koppelingen": [
-    {
-     "type": "wedstrijd",
-     "id": "1976-02-22",
-     "hoofd": true
-    },
-    {
-     "type": "seizoen",
-     "id": "1975-1976"
-    }
-   ],
+   "koppelingen": [],
    "datum": "1976-02-22",
    "bron": "Filmbeelden, herkomst nog aan te vullen",
-   "bijschrift": "Filmbeelden (bijna 6 minuten) van FC Groningen – FC VVV (0-2), 22 februari 1976."
+   "bijschrift": "Filmbeelden (bijna 6 minuten) van FC Groningen – FC VVV (0-2), 22 februari 1976.",
+   "status": "afgewezen",
+   "dubbel_van": "b3344",
+   "reden": "Zelfde beelden in lagere kwaliteit; vervangen door de versie van de dvd (23-12-2026)."
   },
   {
    "id": "b1260",
@@ -32234,20 +32220,13 @@
     "hoog": 480,
     "duur_s": 395.7
    },
-   "koppelingen": [
-    {
-     "type": "wedstrijd",
-     "id": "1976-03-21",
-     "hoofd": true
-    },
-    {
-     "type": "seizoen",
-     "id": "1975-1976"
-    }
-   ],
+   "koppelingen": [],
    "datum": "1976-03-21",
    "bron": "Filmbeelden, herkomst nog aan te vullen",
-   "bijschrift": "Filmbeelden (ruim 6,5 minuut) van FC VVV – SC Heerenveen (1-0), 21 maart 1976."
+   "bijschrift": "Filmbeelden (ruim 6,5 minuut) van FC VVV – SC Heerenveen (1-0), 21 maart 1976.",
+   "status": "afgewezen",
+   "dubbel_van": "b3346",
+   "reden": "Zelfde beelden in lagere kwaliteit; vervangen door de versie van de dvd (23-12-2026)."
   },
   {
    "id": "b1261",
@@ -97534,7 +97513,8 @@
    "koppelingen": [
     {
      "type": "wedstrijd",
-     "id": "1976-02-22"
+     "id": "1976-02-22",
+     "hoofd": true
     },
     {
      "type": "seizoen",
@@ -97598,7 +97578,8 @@
    "koppelingen": [
     {
      "type": "wedstrijd",
-     "id": "1976-03-21"
+     "id": "1976-03-21",
+     "hoofd": true
     },
     {
      "type": "seizoen",
@@ -97759,7 +97740,8 @@
    "koppelingen": [
     {
      "type": "wedstrijd",
-     "id": "1976-08-22"
+     "id": "1976-08-22",
+     "hoofd": true
     },
     {
      "type": "seizoen",
