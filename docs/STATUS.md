@@ -724,6 +724,27 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- LVB 1e klasse 1910-11, eindstand (23-12-2026, verzoek Dave): **niet ingevoerd, wacht op bron.** In de repository staan alleen
+  VVV's eigen duels (9 competitieduels, het ongeldige 10-3 van 12-2-1911 als X en het overgespeelde, beslissende duel van 21-5-1911).
+  Geen uitslag of stand van de andere clubs (Concordia, GSC, HBS, Patronaat, Wilhelmina) is overgenomen. Vanaf hier niet bereikbaar:
+  Delpher, resolver.kb.nl en voetbalarchieven.nl (proxy 403). Wikipedia wel, maar daar staat niets over 1910-11. Een stand uit alleen de
+  VVV-duels is niet genoeg, dus ik heb niets samengesteld. Gericht zoeken in Delpher:
+  - **Eindstand (het belangrijkst):** Limburger Koerier en Nieuwe Venlosche Courant van ongeveer 23-5 tot 10-6-1911 (na het beslissende
+    duel van 21-5) en Het Sportblad van 25-5 en 1-6-1911 (rubriek Limburgsche Voetbalbond, "stand der competitie"). Of Concordia en VVV na
+    10 duels gelijk stonden en 21-5 dus ook een beslissingsduel was, of dat het alleen het overgespeelde duel was, moet daaruit blijken.
+  - **Tussenstanden, al als bron genoemd, maar zonder de andere clubs overgenomen:** Het Sportblad 1-12-1910 (stand na 27-11),
+    Nieuwe Venlosche Courant 12-1-1911 (stand na 8-1: VVV 3e, 8 duels, 11 punten, 26-17), Limburger Koerier 14-2-1911 (stand na 12-2).
+  - **Ontbrekende uitslagen van de anderen:** de rubrieken "uitslagen LVB" in Het Sportblad van 13-10-1910 tot en met april 1911
+    (wekelijks, donderdag).
+  - **Open punt:** het protest van VVV tegen Wilhelmina – VVV 2-1 (13-11-1910) werd op 8-4-1911 toegewezen (Nieuwe Venlosche Courant
+    15-4-1911). Wat dat voor de uitslag betekende, staat nog niet vast. Een eindstand kan het laten zien (VVV 2-1 verloren, 2-2 of
+    overgespeeld).
+- 1908-09, LVB-kampioen Germanicus (23-12-2026, vraag Dave): **VVV zat in 1908-09 niet in de LVB-competitie.** Zo staat het in de bronnen
+  in de repo. VVV speelde dat seizoen alleen oefenduels, waaronder VVV – Germanicus 5-4 (15-11-1908, Nieuwe Venlosche Courant). Het eerste
+  competitieduel was 31-10-1909 bij Concordia ("eerste competitiewedstrijd van VVV in de 1e klasse"). De Limburger Koerier van 27-5-1911
+  noemt Germanicus kampioen 1908-09, MVV 1909-10 en Concordia 1910-11. Dat strookt met Dave. Een stand voor 1908-09 hoort niet bij VVV,
+  daarom heb ik niets gewijzigd.
+- Notitie bij de stand 1909-10 bijgewerkt: de toegewezen 0-5 tegen Patronaat telt nu ook op de site als nederlaag (was: "type X").
 - Blerick – VVV 25-4-1948 (3-1) is een bekerduel (23-12-2026, opgave Dave): `c` O → B, KNVB-beker 1948, voorcompetitie district 6.
   Bewijs bij de bestaande bron Maas- en Roerbode 26-4-1948 (rubriek "De K.N.V.B.-resultaten waren", onder "Om de KNVB beker, District 6";
   velden uitslag en competitie). Daar staan ook Veloc–De Valk 2-2 en Wilhelmina–Eindhoven 3-1. Die duels zonder VVV staan niet in onze data,
