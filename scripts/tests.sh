@@ -18,6 +18,9 @@ tail -1 /tmp/test_stand.log
 echo "== test_controle_va.py (controleronde voetbalarchieven.nl; geen netwerk)"
 python3 test_controle_va.py > /tmp/test_controle_va.log 2>&1 || { grep "^FOUT" /tmp/test_controle_va.log; fout=1; }
 tail -1 /tmp/test_controle_va.log
+echo "== cloudflare/bijdragen (bijdragenformulier: validatie, map.txt, mail; geen netwerk)"
+node ../cloudflare/bijdragen/test.mjs /tmp/bijdragen_map.txt || fout=1
+python3 ../cloudflare/bijdragen/test_inbox.py /tmp/bijdragen_map.txt || fout=1
 echo "== test_claude.js (de site: alle routes laden, telregels in de weergave)"
 node test_claude.js > /tmp/test_claude.log 2>&1 || { tail -25 /tmp/test_claude.log; fout=1; }
 tail -1 /tmp/test_claude.log

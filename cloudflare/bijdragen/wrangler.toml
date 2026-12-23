@@ -1,0 +1,24 @@
+# Cloudflare Worker voor het bijdragenformulier (zie README.md). Geen geheimen in dit bestand:
+# TURNSTILE_SECRET zet je met `npx wrangler secret put TURNSTILE_SECRET`.
+name = "vvv-historie-bijdragen"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Eigen adres (na stap 6 in README.md); weg laten = alleen het workers.dev-adres
+routes = [{ pattern = "bijdragen.goodoldvenlo.nl", custom_domain = true }]
+
+[vars]
+# Komma-gescheiden: alleen deze sites mogen het formulier insturen (zonder pad, zonder / aan het eind)
+TOEGESTANE_ORIGINS = "https://goodoldvenlo.nl,https://www.goodoldvenlo.nl,https://flippie199005.github.io"
+MELDING_AAN = "Info@Good-Old.nl"
+MELDING_VAN = "bijdragen@goodoldvenlo.nl"
+
+# Privé-bucket met originelen; de inbox daarvan verwerkt pipeline/verwerk_inbox.py
+[[r2_buckets]]
+binding = "ORIGINELEN"
+bucket_name = "vvv-historie-orginelen"
+
+# Meldingsmail via Cloudflare Email Routing (alleen naar een bevestigd bestemmingsadres)
+[[send_email]]
+name = "MELDING"
+destination_address = "Info@Good-Old.nl"
