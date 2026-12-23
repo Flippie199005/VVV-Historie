@@ -364,7 +364,8 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    const gewoon=Object.keys(DD.tables||{}).find(sn=>!DD.tables[sn].tussenstand&&!DD.tables[sn].eindplaats&&sn<'2020');if(gewoon){await go(nw,'#/seizoen/'+gewoon);ok([...nw.document.querySelectorAll('#main h2')].some(x=>/^Eindstand/.test(x.textContent))&&!nw.document.querySelector('#main .eindplaats'),gewoon+': gewoon Eindstand')}
    const PB=Object.entries(ST.seizoenen||{}).filter(([,z])=>z.plek&&z.plek.bron);if(PB.length){await go(nw,'#/seizoenen');const [sn,z]=PB[0];const b=nw.document.querySelector(`#main tr[data-href="#/seizoen/${sn}"] b[title]`);ok(b&&b.title.includes(z.plek.bron)&&b.textContent===String(z.plek.plaats),'seizoensoverzicht '+sn+': plek met bron in tooltip')}}
   // bijdragen (besluit Dave 23-12-2026): zonder instellingen alleen uitleg + mailadres; met instellingen het formulier met alle velden
-  {const doc=nw.document;await go(nw,'#/bijdragen');const t=txt(nw,'#main');
+  {const doc=nw.document;const echt={...n.BIJ};ok(echt.url==='https://bijdragen.goodoldvenlo.nl'&&/^0x[0-9A-Za-z_-]+$/.test(echt.sitekey),'bijdragen: instelplek ingevuld (Worker en Turnstile site key)');
+   Object.assign(n.BIJ,{url:'',sitekey:''});{const o=doc.getElementById('turnstile-js');if(o)o.remove()}await go(nw,'#/bijdragen');const t=txt(nw,'#main');
    ok(/Wat we zoeken/.test(t)&&/Niets komt zonder controle/.test(t)&&doc.querySelector('#main a[href="mailto:Info@Good-Old.nl"]'),'bijdragen: uitleg en mailadres');
    ok(!doc.querySelector('#bijform')&&!doc.getElementById('turnstile-js'),'bijdragen: zonder instellingen geen formulier en geen Turnstile');
    ok(doc.querySelector('.moremenu a[href="#/bijdragen"]')&&doc.querySelector('footer a[href="#/bijdragen"]'),'bijdragen: link in menu en voettekst');
@@ -393,6 +394,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      vul(Array.from({length:21},(_,i)=>({name:'f'+i+'.jpg',size:1})));await stuur(5);ok(/Maximaal 20 bestanden/.test(mel()),'bijdragen: max. 20 bestanden');
      vul([{name:'film.mp4',size:2049*1024*1024}]);await stuur(5);ok(/groter dan 2 GB/.test(mel()),'bijdragen: max. 2 GB per bestand');
      vul(Array.from({length:3},(_,i)=>({name:'f'+i+'.mov',size:1800*1024*1024})));await stuur(5);ok(/samen zijn groter dan 5 GB/.test(mel()),'bijdragen: max. 5 GB samen');
+     vul([{name:'leeg.jpg',size:0}]);await stuur(5);ok(/is leeg/.test(mel()),'bijdragen: lege bestanden geweigerd (zoals lib.js)');
      vul([{name:'tekst.docx',size:10}]);await stuur(5);ok(/Bestandstype niet toegestaan/.test(mel()),'bijdragen: alleen toegestane typen');
      // gewone upload in stukken, met één mislukt stuk dat opnieuw wordt geprobeerd
      {let fout1=true;const log=W({deel:(l,o)=>{const x=l.put[l.put.length-1];if(x.nr===2&&fout1){fout1=false;return Promise.reject(new TypeError('netwerk'))}return Promise.resolve(J({ok:true,nr:x.nr,etag:'e'+x.nr}))}});
@@ -412,7 +414,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
       ok(!nw.document.querySelector('#bij-stop').hidden&&nw.document.querySelector('#bij-knop').disabled,'bijdragen: tijdens uploaden knop uit en Annuleren zichtbaar');
       nw.document.querySelector('#bij-stop').click();await sleep(20);ok(log.afbreken&&log.afbreken.id==='inzending-20261223-120000-abcd'&&/geannuleerd/.test(mel())&&!log.klaar,'bijdragen: Annuleren roept /afbreken aan')}
      nw.fetch=fe;n.BIJ_MAX.pauze=1500}
-   Object.assign(n.BIJ,{url:'',sitekey:''})}
+   Object.assign(n.BIJ,echt)}
   // oefenduelen in grijs
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));

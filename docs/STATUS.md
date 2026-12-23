@@ -2097,6 +2097,12 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Bijdragenformulier live (23-12-2026, Cloudflare ingericht door Dave): instelplek `BIJDRAGEN` in `site/assets/app.js` ingevuld met
+  `https://bijdragen.goodoldvenlo.nl` en de openbare Turnstile site key; het formulier staat nu op #/bijdragen. Vergeleken met `worker.js`
+  en `lib.js` (veldnamen, endpoints, `token`, `deelgrootte` uit /start, 20 bestanden / 2 GB / 5 GB, typen, CORS met Content-Type): klopt.
+  Twee kleine verschillen aan de kant van de site rechtgezet: lege bestanden (0 bytes) worden nu vooraf geweigerd en de e-mailcontrole
+  gebruikt dezelfde regel als `lib.js` (een adres zonder domeinextensie werd anders pas door de Worker geweigerd). Tests draaien de
+  "zonder instellingen"-controles met een expliciet lege instelplek. BUILD 2026-12-23-9.
 - Voettekst ingekort (23-12-2026, wens Dave): de alinea's "Bronnen. …" en "Oefenduels staan bij … onbekend." zijn weg; "Bijdragen en contact"
   (met Info@Good-Old.nl) en de regel "Gegevens bijgewerkt tot …" blijven. De uitleg stond nergens anders als vaste tekst; niets verplaatst. BUILD 2026-12-23-8.
 - Plaats van oprichting op #/vvv (23-12-2026, wens Dave): in Clubfeiten een eigen rij "Plaats van oprichting" onder "Opgericht", met naam en
@@ -2113,8 +2119,8 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   het formulier volgens `cloudflare/bijdragen/README.md`: naam, e-mail, bericht, optioneel wedstrijd/seizoen/persoon, `bestanden` (meerdere),
   vinkje `toestemming=ja` met de vaste tekst, verborgen honeypot `website`, Turnstile (expliciet gerenderd; script alleen op deze pagina en
   alleen met een site key). Limieten getoond en vooraf gecontroleerd; POST `multipart/form-data`; bij `ok` het ontvangstnummer, anders `fout`
-  plus Info@Good-Old.nl; knop uit tijdens verzenden. **Instelplek: `BIJDRAGEN = {url, sitekey}` bovenaan `site/assets/app.js`.** Beide nu leeg:
-  de pagina toont dan alleen de uitleg en het mailadres. Controles in `test_claude.js`. BUILD 2026-12-23-5.
+  plus Info@Good-Old.nl; knop uit tijdens verzenden. **Instelplek: `BIJDRAGEN = {url, sitekey}` bovenaan `site/assets/app.js`.** Sinds 23-12-2026 ingevuld (zie hieronder);
+  is een van beide leeg, dan toont de pagina alleen de uitleg en het mailadres. Controles in `test_claude.js`. BUILD 2026-12-23-5.
 - Jarig zonder "zou … jaar zijn geworden" (23-12-2026, wens Dave): overleden mensen blijven in het jarig-blok, met het † achter de naam
   (zoals overal op de site) en zonder leeftijd; levenden houden de tag "X jaar". Een tweede † rechts is weggelaten, omdat de naam het al
   heeft. De tekst kwam nergens anders op de site voor. Test aangepast. BUILD 2026-12-23-4.
@@ -2308,6 +2314,10 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 - Niets.
 
 **Klaar voor andere chat**
+- **C – `cloudflare/bijdragen/README.md` na het inrichten (23-12-2026):** onder "Twee waarden voor de site" staan nog de opties ("of het
+  workers.dev-adres", "uit stap 3"); kan worden: ingevuld in `site/assets/app.js` (`BIJDRAGEN`), Worker op `https://bijdragen.goodoldvenlo.nl`.
+  Stap 4 ("Staat `bijdragen.goodoldvenlo.nl` nog niet klaar …") is niet meer nodig. Ook STATUS C r. ~1755 zegt nog "Nog niet uitgerold".
+  `worker.js`/`lib.js` hoeven niet te veranderen.
 - **A/B – functies van clubmensen (wens Dave 16-12-2026, schema klaar):** `staff[].rollen` = lijst `{rol, f, s}` (functie als vrije tekst in
   vaste schrijfwijze, soort Z/B/S, seizoenen in die functie) en soort `f: "S"` (ondersteunende staf) bestaan nu: `club.txt` heeft de functie
   "Ondersteunende staf" en een optionele 15e kolom `rollen` (`secretaris|B|1974-1975,1975-1976 ;; voorzitter|Z|1976-1977`); DATAMODEL, *Clubmens*.

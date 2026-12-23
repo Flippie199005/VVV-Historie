@@ -8,8 +8,9 @@ const $=s=>document.querySelector(s);
  * url:     basisadres van de Worker zonder pad, bijv. "https://bijdragen.goodoldvenlo.nl" (of het workers.dev-adres);
  *          het formulier roept daarop /start, /deel, /klaar en /afbreken aan (uploaden in stukken)
  * sitekey: de openbare site key van de Turnstile-widget (niet de secret key)
- * Zolang een van beide leeg is, toont #/bijdragen alleen de uitleg en het mailadres, zonder formulier. */
-const BIJDRAGEN={url:'',sitekey:''};
+ * Ingericht op 23-12-2026 (Worker vvv-historie-bijdragen, Turnstile-widget voor goodoldvenlo.nl). Beide waarden zijn openbaar.
+ * Is een van beide leeg, dan toont #/bijdragen alleen de uitleg en het mailadres, zonder formulier. */
+const BIJDRAGEN={url:'https://bijdragen.goodoldvenlo.nl',sitekey:'0x4AAAAAAG-lBMWeSybmgAxR'};
 const BIJ_MAIL='Info@Good-Old.nl',BIJ_MAX={n:20,per:2048,tot:5120,pogingen:3,pauze:1500},BIJ_EXT=['jpg','jpeg','png','webp','tif','tiff','pdf','mp4','mov'];
 const BIJ_TOEST='Ik geef toestemming dit materiaal met naamsvermelding op de site te gebruiken; ik heb de rechten of weet van wie ze zijn';
 let BB={beelden:[],index:{persoon:{},wedstrijd:{},seizoen:{},club:{}},hoofd:{}},BMAP={};
@@ -1175,10 +1176,10 @@ function bijInit(){if(!bijAan()||!$('#bij-ts'))return;
 const GB=1024*1024*1024,MBb=1024*1024;
 function bijControle(f){const E=k=>f.querySelector(`[name="${k}"]`);const fs=[...(E('bestanden').files||[])];
   if(!E('naam').value.trim()||!E('email').value.trim()||!E('bericht').value.trim())return 'Vul je naam, e-mailadres en bericht in.';
-  if(!E('email').checkValidity())return 'Controleer je e-mailadres.';
+  if(!E('email').checkValidity()||!/^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[a-z]{2,}$/i.test(E('email').value.trim()))return 'Vul een geldig e-mailadres in.';
   if(!E('toestemming').checked)return 'Geef toestemming voor gebruik op de site, anders kunnen we de inzending niet verwerken.';
   if(fs.length>BIJ_MAX.n)return `Maximaal ${BIJ_MAX.n} bestanden per inzending.`;
-  for(const b of fs){const ext=(b.name.split('.').pop()||'').toLowerCase();if(!BIJ_EXT.includes(ext))return `Bestandstype niet toegestaan: ${b.name}. Toegestaan: jpg, png, webp, tif, pdf, mp4, mov.`;if(b.size>BIJ_MAX.per*MBb)return `${b.name} is groter dan 2 GB.`}
+  for(const b of fs){const ext=(b.name.split('.').pop()||'').toLowerCase();if(!BIJ_EXT.includes(ext))return `Bestandstype niet toegestaan: ${b.name}. Toegestaan: jpg, png, webp, tif, pdf, mp4, mov.`;if(!(b.size>0))return `${b.name} is leeg.`;if(b.size>BIJ_MAX.per*MBb)return `${b.name} is groter dan 2 GB.`}
   if(fs.reduce((a,b)=>a+b.size,0)>BIJ_MAX.tot*MBb)return 'De bestanden samen zijn groter dan 5 GB. Stuur ze in delen.';
   return ''}
 /* uploaden in stukken (cloudflare/bijdragen/README.md): /start → per stuk PUT /deel → /klaar; annuleren → /afbreken */
