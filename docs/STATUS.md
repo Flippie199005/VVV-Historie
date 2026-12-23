@@ -744,7 +744,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   competitieduel was 31-10-1909 bij Concordia ("eerste competitiewedstrijd van VVV in de 1e klasse"). De Limburger Koerier van 27-5-1911
   noemt Germanicus kampioen 1908-09, MVV 1909-10 en Concordia 1910-11. Dat strookt met Dave. Een stand voor 1908-09 hoort niet bij VVV,
   daarom heb ik niets gewijzigd.
-- Notitie bij de stand 1909-10 bijgewerkt: de toegewezen 0-5 tegen Patronaat telt nu ook op de site als nederlaag (was: "type X").
+- Notities bij niet opgekomen duels vereenvoudigd (23-12-2026, opgave Dave): Willem II 2 14-4-1907 en Patronaat 20-2-1910 eindigen nu op
+  "VVV kwam niet opdagen; ... met 5-0 toegewezen ... Telt als nederlaag.", zonder type X, "niet meegeteld", de bondsstand of "besluit
+  Dave". Bij 24-3-1907 staat nu "(14-4-1907, VVV kwam niet opdagen)". De notitie bij de stand 1909-10 noemt de 0-5 niet meer: de eindstand
+  bevat hem gewoon. Het besluit (22-12-2026) staat in AFSPRAKEN en bij C (`niet_gespeeld.json`).
 - Blerick – VVV 25-4-1948 (3-1) is een bekerduel (23-12-2026, opgave Dave): `c` O → B, KNVB-beker 1948, voorcompetitie district 6.
   Bewijs bij de bestaande bron Maas- en Roerbode 26-4-1948 (rubriek "De K.N.V.B.-resultaten waren", onder "Om de KNVB beker, District 6";
   velden uitslag en competitie). Daar staan ook Veloc–De Valk 2-2 en Wilhelmina–Eindhoven 3-1. Die duels zonder VVV staan niet in onze data,

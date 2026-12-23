@@ -747,7 +747,7 @@
    "plaats": "Nijmegen",
    "gf": 4,
    "ga": 1,
-   "note": "Beslissingswedstrijd om het kampioenschap van een afdeling van de 2e klasse van de Brabantsche Voetbalbond, op onzijdig terrein (terrein van Quick, Nijmegen; aanvang kwart voor elf, entree 10 en 5 cent). VVV won en werd kampioen van zijn afdeling; de Venloosche Courant noemt het 'kampioen 2e klasse van Brabant en Limburg'. Daarna volgde de finale tegen Willem II 2 (14-4-1907, niet gespeeld).",
+   "note": "Beslissingswedstrijd om het kampioenschap van een afdeling van de 2e klasse van de Brabantsche Voetbalbond, op onzijdig terrein (terrein van Quick, Nijmegen; aanvang kwart voor elf, entree 10 en 5 cent). VVV won en werd kampioen van zijn afdeling; de Venloosche Courant noemt het 'kampioen 2e klasse van Brabant en Limburg'. Daarna volgde de finale tegen Willem II 2 (14-4-1907, VVV kwam niet opdagen).",
    "bronnen": [
     {
      "naam": "Provinciale Geldersche en Nijmeegsche Courant",
@@ -827,7 +827,7 @@
    "plaats": "Helmond",
    "gf": 0,
    "ga": 5,
-   "note": "Finale om het kampioenschap van de 2e klasse, op het terrein van HVV Helmond (onzijdig terrein), aangekondigd voor half drie. VVV kwam niet opdagen; de bond kende Willem II 2 de wedstrijd toe met 5-0 (op papier) en daarmee het kampioenschap. Telt als nederlaag (besluit Dave 22-12-2026). De reden voor het wegblijven noemen de kranten niet.",
+   "note": "Finale om het kampioenschap van de 2e klasse, op het terrein van HVV Helmond (onzijdig terrein), aangekondigd voor half drie. VVV kwam niet opdagen; de bond kende Willem II 2 de wedstrijd met 5-0 toe en daarmee het kampioenschap. Telt als nederlaag. De reden voor het wegblijven noemen de kranten niet.",
    "bronnen": [
     {
      "naam": "De Zuid-Willemsvaart",
@@ -1672,7 +1672,7 @@
    "plaats": "Maastricht",
    "gf": 0,
    "ga": 5,
-   "note": "VVV kwam niet opdagen; Patronaat kreeg de wedstrijd toegewezen met 5-0 (LVB: 'wegens niet opkomen'). Telt als nederlaag (besluit Dave 22-12-2026); ook in de bondsstand telt de 0-5 mee (VVV 6 gespeeld, 14-24 doelpunten). De reden voor het wegblijven noemen de kranten niet.",
+   "note": "VVV kwam niet opdagen; Patronaat kreeg de wedstrijd met 5-0 toegewezen (LVB: 'wegens niet opkomen'). Telt als nederlaag. De reden voor het wegblijven noemen de kranten niet.",
    "bronnen": [
     {
      "naam": "Limburger Koerier",
@@ -58122,7 +58122,7 @@
     "naam": "Limburger Koerier 7-5-1910, Stand der competities (Limburgsche Voetbalbond)",
     "delpher": "MMKB23:001170062:mpeg21:a00052"
    },
-   "notitie": "Eindstand na 8 duels per club (dubbele competitie van vijf clubs). Het cijfer van VVV bevat de toegewezen 0-5 tegen Patronaat (20-2-1910, niet opgekomen); die telt ook op de site als nederlaag (besluit Dave 22-12-2026). Alleen deze krant gevonden; de tussenstanden van 12-4 en 21-4-1910 in hetzelfde blad komen overeen."
+   "notitie": "Eindstand na 8 duels per club (dubbele competitie van vijf clubs). Alleen deze krant gevonden; de tussenstanden van 12-4 en 21-4-1910 in hetzelfde blad komen overeen."
   },
   "1906-1907": {
    "competitie": "afdeling 2e klasse Noord-Brabantsche Voetbalbond",
