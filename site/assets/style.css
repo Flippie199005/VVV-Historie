@@ -650,3 +650,7 @@ tr.k-rb td:first-child{box-shadow:inset 5px 0 0 #1f4fa3}
 .bij-ok{color:var(--text);font-weight:600}.bij-fout{color:#b00020;font-weight:600}
 [data-theme=donker] .bij-fout{color:#ff8a80}@media (prefers-color-scheme:dark){:root:not([data-theme=licht]) .bij-fout{color:#ff8a80}}
 .bij-lijst{margin:0;padding-left:20px}.bij-oproep{margin:0 0 12px}
+#bij-voortgang{margin:12px 0}#bij-voortgang progress{width:100%;height:12px;accent-color:var(--geel)}
+.bij-pt{display:flex;justify-content:space-between;margin:0 0 4px}.bij-pl{list-style:none;margin:10px 0 0;padding:0}
+.bij-pl li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px;font-size:14px;margin-bottom:8px}.bij-pl .bij-pn{overflow-wrap:anywhere}
+.bij-knoppen{display:flex;gap:10px;align-items:center;flex-wrap:wrap}

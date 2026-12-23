@@ -2016,12 +2016,12 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – formulier Bijdragen omzetten naar uploaden in stukken** (23-12-2026, video's > 90 MB): de Worker kent geen enkel POST meer.
+- ~~**D – formulier Bijdragen omzetten naar uploaden in stukken** (23-12-2026, video's > 90 MB): de Worker kent geen enkel POST meer.
   Formulier volgt `POST /start` (JSON met velden, `cf-turnstile-response` en `bestanden: [{naam, grootte, type}]`) → per bestand
   `PUT /deel?id=&bestand=&uploadId=&nr=&token=` met `bestand.slice((nr-1)*deelgrootte, nr*deelgrootte)` (voortgangsbalk over alle bytes;
   een mislukt stuk een paar keer opnieuw proberen) → `POST /klaar` met `{id, token, delen: {<bestand>: [{nr, etag}]}}`; bij annuleren
   `POST /afbreken`. `BIJDRAGEN.url` is de basis-URL (zonder pad). Grenzen voor de uitleg: 20 bestanden, 2 GB per bestand, 5 GB samen.
-  `Info@Good-Old.nl` blijft op de pagina staan als contactadres. Details: `cloudflare/bijdragen/README.md`, "Endpoints".
+  `Info@Good-Old.nl` blijft op de pagina staan als contactadres. Details: `cloudflare/bijdragen/README.md`, "Endpoints".~~ (gedaan door D, 23-12-2026)
 - **E – inzendingen in de inbox:** mappen `inbox/inzending-…` komen binnen als `te_beschrijven` met Bron, Rechten, Publiceren en de
   Opmerking (het bericht) in `aanlevering`. Graag bij de eerste echte inzending nagaan dat de inboxronde ze goed verwerkt; een pdf en een
   video zonder `Fragment:` blijven in de inbox staan (met de hand afhandelen). Het e-mailadres staat alleen in `inzending.json` in de
@@ -2073,6 +2073,13 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Bijdragen uploadt in stukken (23-12-2026, punt van C, wens Dave): het formulier volgt de Worker: `POST /start` (JSON met velden,
+  toestemming, honeypot, Turnstile-token en `bestanden: [{naam, grootte, type}]`), per stuk `PUT /deel` met `File.slice` van `deelgrootte`,
+  één voor één, elk stuk tot 3x opnieuw (pauze 1,5 s, 3 s, 4,5 s; niet bij een 4xx-weigering), dan `POST /klaar` met de etags. Voortgangsbalk
+  totaal en per bestand ("x MB van y MB"); knop "Annuleren" en mislukken roepen `/afbreken` aan; waarschuwing bij verlaten (beforeunload, en
+  een bevestiging bij navigeren binnen de site). Grenzen op de pagina en in de browsercontrole: 20 bestanden, 2 GB per bestand, 5 GB samen.
+  `Info@Good-Old.nl` staat nu ook als gewoon contactadres op de pagina (blok "Contact") en in de voettekst ("Contact: Info@Good-Old.nl").
+  `BIJDRAGEN.url` blijft de basis-URL zonder pad. Controles in `test_claude.js` met een nagebootste Worker. BUILD 2026-12-23-6.
 - Pagina Bijdragen (23-12-2026, besluit Dave; punt van C): route `#/bijdragen`, te vinden via de voettekst, het Meer-menu (mobiel), een
   oproep op de ontdekpagina en een regel boven de beeldbank. Uitleg (wat we zoeken, alles wordt eerst bekeken, naamsvermelding, privacy) en
   het formulier volgens `cloudflare/bijdragen/README.md`: naam, e-mail, bericht, optioneel wedstrijd/seizoen/persoon, `bestanden` (meerdere),

@@ -5,11 +5,12 @@
  */
 const $=s=>document.querySelector(s);
 /* ---------- instelplek bijdragenformulier (besluit Dave 23-12-2026; zie cloudflare/bijdragen/README.md, "Twee waarden voor de site") ----------
- * url:     adres van de Worker, bijv. "https://bijdragen.goodoldvenlo.nl" (of het workers.dev-adres)
+ * url:     basisadres van de Worker zonder pad, bijv. "https://bijdragen.goodoldvenlo.nl" (of het workers.dev-adres);
+ *          het formulier roept daarop /start, /deel, /klaar en /afbreken aan (uploaden in stukken)
  * sitekey: de openbare site key van de Turnstile-widget (niet de secret key)
  * Zolang een van beide leeg is, toont #/bijdragen alleen de uitleg en het mailadres, zonder formulier. */
 const BIJDRAGEN={url:'',sitekey:''};
-const BIJ_MAIL='Info@Good-Old.nl',BIJ_MAX={n:10,per:25,tot:90},BIJ_EXT=['jpg','jpeg','png','webp','tif','tiff','pdf','mp4','mov'];
+const BIJ_MAIL='Info@Good-Old.nl',BIJ_MAX={n:20,per:2048,tot:5120,pogingen:3,pauze:1500},BIJ_EXT=['jpg','jpeg','png','webp','tif','tiff','pdf','mp4','mov'];
 const BIJ_TOEST='Ik geef toestemming dit materiaal met naamsvermelding op de site te gebruiken; ik heb de rechten of weet van wie ze zijn';
 let BB={beelden:[],index:{persoon:{},wedstrijd:{},seizoen:{},club:{}},hoofd:{}},BMAP={};
 let MID={},PERS={},TID={};const REG={},FS={};
@@ -1142,7 +1143,8 @@ function pBijdragen(){
     <li>Video's en geluidsopnamen</li><li>Namen bij mensen op foto's</li><li>Correcties en aanvullingen op uitslagen, opstellingen en persoonsgegevens</li>
     <li>Verhalen en herinneringen</li></ul></div>
    <div class="panel"><h2>Wat er met je inzending gebeurt</h2><p>Alles wordt eerst bekeken en nagezocht. Niets komt zonder controle op de site. Wat we gebruiken, krijgt jouw naam als bron.</p>
-    <p class="muted">Je naam en e-mailadres gebruiken we alleen om contact met je op te nemen en voor de naamsvermelding.</p></div>`;
+    <p class="muted">Je naam en e-mailadres gebruiken we alleen om contact met je op te nemen en voor de naamsvermelding.</p></div>
+   <div class="panel"><h2>Contact</h2><p>Een vraag, een tip of liever mailen? Schrijf naar ${bijMail()}.</p></div>`;
   const veld=(id,l,inp,hint)=>`<div class="bij-veld"><label for="${id}">${l}${hint?` <span class="muted">${hint}</span>`:''}</label>${inp}</div>`;
   const form=bijAan()?`<form class="panel bijform" id="bijform" novalidate>
     <h2>Stuur iets in</h2>
@@ -1153,13 +1155,14 @@ function pBijdragen(){
     ${veld('bij-seizoen','Seizoen','<input id="bij-seizoen" name="seizoen" maxlength="50" placeholder="bijv. 1958-1959">','(optioneel)')}
     ${veld('bij-persoon','Persoon of personen','<input id="bij-persoon" name="persoon" maxlength="300">','(optioneel)')}</div>
     ${veld('bij-bestanden','Bestanden',`<input id="bij-bestanden" name="bestanden" type="file" multiple accept="${BIJ_EXT.map(e=>'.'+e).join(',')}" aria-describedby="bij-limiet">`,'(optioneel)')}
-    <p class="muted" id="bij-limiet">Maximaal ${BIJ_MAX.n} bestanden, ${BIJ_MAX.per} MB per bestand en ${BIJ_MAX.tot} MB samen. Toegestaan: jpg, png, webp, tif, pdf, mp4 en mov.</p>
+    <p class="muted" id="bij-limiet">Maximaal ${BIJ_MAX.n} bestanden, 2 GB per bestand en 5 GB samen; grote video's gaan in stukken. Toegestaan: jpg, png, webp, tif, pdf, mp4 en mov.</p>
     <div class="bij-hp" aria-hidden="true"><label for="bij-website">Website</label><input id="bij-website" name="website" tabindex="-1" autocomplete="off"></div>
     <label class="bij-vink"><input type="checkbox" name="toestemming" value="ja" required> ${BIJ_TOEST}</label>
     <div id="bij-ts"></div>
-    <p><button type="submit" class="ux-button dark" id="bij-knop">Versturen</button></p>
+    <p class="bij-knoppen"><button type="submit" class="ux-button dark" id="bij-knop">Versturen</button> <button type="button" class="btn" id="bij-stop" hidden>Annuleren</button></p>
+    <div id="bij-voortgang" hidden></div>
     <p id="bij-melding" role="status" aria-live="polite"></p>
-    <p class="muted">Lukt het niet? Mail naar ${bijMail()}.</p></form>`
+    <p class="muted">Lukt het niet, of heb je een vraag? Mail naar ${bijMail()}.</p></form>`
    :`<div class="panel"><h2>Stuur iets in</h2><p>Mail je materiaal of informatie naar ${bijMail()}. Zet erbij wat het is, wanneer het gemaakt is en wie erop staan, als je dat weet.</p></div>`;
   return head('Bijdragen','Heb je foto\'s, programmaboekjes, knipsels of verhalen over VVV? Help het archief aanvullen.')+`<section class="sec wrap grid2 bij">${form}<div class="stack">${uitleg}</div></section>`;
 }
@@ -1168,28 +1171,71 @@ function bijInit(){if(!bijAan()||!$('#bij-ts'))return;
   const r=()=>{const el=$('#bij-ts');if(el&&window.turnstile&&!el.childElementCount)window.turnstile.render(el,{sitekey:BIJDRAGEN.sitekey,language:'nl'})};
   if(window.turnstile)return r();window.vvvTsKlaar=r;
   if(!document.getElementById('turnstile-js')){const sc=document.createElement('script');sc.id='turnstile-js';sc.async=true;sc.defer=true;sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=vvvTsKlaar';document.head.appendChild(sc)}}
-function bijControle(f){const E=k=>f.querySelector(`[name="${k}"]`);const fs=[...(E('bestanden').files||[])];const MB=1024*1024;
+const GB=1024*1024*1024,MBb=1024*1024;
+function bijControle(f){const E=k=>f.querySelector(`[name="${k}"]`);const fs=[...(E('bestanden').files||[])];
   if(!E('naam').value.trim()||!E('email').value.trim()||!E('bericht').value.trim())return 'Vul je naam, e-mailadres en bericht in.';
   if(!E('email').checkValidity())return 'Controleer je e-mailadres.';
   if(!E('toestemming').checked)return 'Geef toestemming voor gebruik op de site, anders kunnen we de inzending niet verwerken.';
   if(fs.length>BIJ_MAX.n)return `Maximaal ${BIJ_MAX.n} bestanden per inzending.`;
-  for(const b of fs){const ext=(b.name.split('.').pop()||'').toLowerCase();if(!BIJ_EXT.includes(ext))return `Bestandstype niet toegestaan: ${b.name}. Toegestaan: jpg, png, webp, tif, pdf, mp4, mov.`;if(b.size>BIJ_MAX.per*MB)return `${b.name} is groter dan ${BIJ_MAX.per} MB.`}
-  if(fs.reduce((a,b)=>a+b.size,0)>BIJ_MAX.tot*MB)return `De bestanden samen zijn groter dan ${BIJ_MAX.tot} MB. Stuur ze in delen.`;
+  for(const b of fs){const ext=(b.name.split('.').pop()||'').toLowerCase();if(!BIJ_EXT.includes(ext))return `Bestandstype niet toegestaan: ${b.name}. Toegestaan: jpg, png, webp, tif, pdf, mp4, mov.`;if(b.size>BIJ_MAX.per*MBb)return `${b.name} is groter dan 2 GB.`}
+  if(fs.reduce((a,b)=>a+b.size,0)>BIJ_MAX.tot*MBb)return 'De bestanden samen zijn groter dan 5 GB. Stuur ze in delen.';
   return ''}
-async function bijVerstuur(f){const knop=$('#bij-knop'),mel=$('#bij-melding');
+/* uploaden in stukken (cloudflare/bijdragen/README.md): /start → per stuk PUT /deel → /klaar; annuleren → /afbreken */
+let BIJ_UP=null;   // lopende upload: {id, token, stop, ac}
+const bijMB=b=>(b/MBb).toLocaleString('nl-NL',{maximumFractionDigits:b<10*MBb?1:0})+' MB';
+const bijAdres=pad=>BIJDRAGEN.url.replace(/\/+$/,'')+pad;
+const bijFout=(t)=>{const e=new Error(t);e.bij=true;return e};
+async function bijJson(pad,body,sig){const r=await fetch(bijAdres(pad),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:sig});
+  let j=null;try{j=await r.json()}catch(e){}if(!j||!j.ok)throw bijFout((j&&j.fout)||'Er ging iets mis bij het versturen.');return j}
+function bijVoortgang(files,klaar){const el=$('#bij-voortgang');if(!el)return;const tot=files.reduce((a,f)=>a+f.size,0),k=klaar.reduce((a,b)=>a+b,0);
+  el.hidden=false;el.innerHTML=`<p class="bij-pt"><b>Totaal</b> <span>${bijMB(k)} van ${bijMB(tot)}</span></p><progress max="${tot||1}" value="${tot?k:1}" aria-label="Totaal geüpload"></progress>
+   <ul class="bij-pl">${files.map((f,i)=>`<li><span class="bij-pn">${esc(f.name)}</span> <span>${bijMB(klaar[i])} van ${bijMB(f.size)}</span><progress max="${f.size||1}" value="${f.size?klaar[i]:1}" aria-label="${esc(f.name)}"></progress></li>`).join('')}</ul>`}
+async function bijStuk(u,q,blob){let laatste;
+  for(let p=0;p<=BIJ_MAX.pogingen;p++){if(BIJ_UP.stop)throw bijFout('geannuleerd');
+    if(p)await new Promise(r=>setTimeout(r,BIJ_MAX.pauze*p));
+    try{const r=await fetch(bijAdres('/deel?'+new URLSearchParams(q)),{method:'PUT',headers:{'Content-Type':'application/octet-stream'},body:blob,signal:BIJ_UP.ac.signal});
+      let j=null;try{j=await r.json()}catch(e){}
+      if(j&&j.ok&&j.etag)return j.etag;
+      laatste=(j&&j.fout)||'Een stuk kon niet worden verstuurd.';
+      if(r.status>=400&&r.status<500&&r.status!==408&&r.status!==429)throw bijFout(laatste);   // zinloos om opnieuw te proberen
+    }catch(e){if(e.bij||BIJ_UP.stop)throw e;laatste='De verbinding viel weg tijdens het versturen.'}}
+  throw bijFout(laatste+' Het is na '+(BIJ_MAX.pogingen+1)+' pogingen niet gelukt.')}
+const bijWeg=e=>{if(BIJ_UP){e.preventDefault();e.returnValue=''}};
+async function bijVerstuur(f){const knop=$('#bij-knop'),stop=$('#bij-stop'),mel=$('#bij-melding');if(BIJ_UP)return;
   const zeg=(t,ok)=>{mel.innerHTML=t;mel.className=ok?'bij-ok':'bij-fout'};
   const fout=bijControle(f);if(fout)return zeg(esc(fout)+` Lukt het niet? Mail naar ${bijMail()}.`);
-  knop.disabled=true;knop.textContent='Bezig met versturen…';zeg('Bezig met versturen…',true);
-  try{const r=await fetch(BIJDRAGEN.url,{method:'POST',body:new FormData(f)});let j=null;try{j=await r.json()}catch(e){}
-    if(j&&j.ok){f.reset();zeg(`Dank je wel! Je inzending is ontvangen (nummer ${esc(j.id||'')}). We bekijken alles eerst; wat we gebruiken, komt met jouw naam op de site.`,true)}
-    else zeg(esc((j&&j.fout)||'Er ging iets mis bij het versturen.')+` Lukt het niet? Mail naar ${bijMail()}.`)}
-  catch(e){zeg(`Het versturen is niet gelukt. Probeer het later opnieuw of mail naar ${bijMail()}.`)}
-  finally{knop.disabled=false;knop.textContent='Versturen';if(window.turnstile){try{window.turnstile.reset($('#bij-ts'))}catch(e){}}}}
+  const E=k=>f.querySelector(`[name="${k}"]`);const files=[...(E('bestanden').files||[])];
+  const body={};for(const k of ['naam','email','bericht','wedstrijd','seizoen','persoon','website'])body[k]=E(k)?E(k).value:'';
+  body.toestemming='ja';const ts=f.querySelector('[name="cf-turnstile-response"]');body['cf-turnstile-response']=ts?ts.value:'';
+  body.bestanden=files.map(x=>({naam:x.name,grootte:x.size,type:x.type||''}));
+  BIJ_UP={stop:false,ac:new AbortController()};window.addEventListener('beforeunload',bijWeg);
+  knop.disabled=true;knop.textContent='Bezig met versturen…';stop.hidden=false;stop.disabled=false;zeg('Bezig met versturen…',true);
+  const klaar=files.map(()=>0);if(files.length)bijVoortgang(files,klaar);
+  try{const st=await bijJson('/start',body,BIJ_UP.ac.signal);BIJ_UP.id=st.id;BIJ_UP.token=st.token;
+    if(BIJ_UP.stop)throw bijFout('geannuleerd');
+    if(!st.token){f.reset();zeg('Dank je wel! Je inzending is ontvangen.',true);return}   // honeypot: niets te doen
+    const delen={},dg=st.deelgrootte;
+    for(let i=0;i<files.length;i++){const u=st.uploads[i],x=files[i];delen[u.bestand]=[];
+      for(let nr=1;nr<=u.delen;nr++){const blob=x.slice((nr-1)*dg,Math.min(nr*dg,x.size));
+        const etag=await bijStuk(u,{id:st.id,bestand:u.bestand,uploadId:u.uploadId,nr,token:st.token},blob);
+        delen[u.bestand].push({nr,etag});klaar[i]+=blob.size;bijVoortgang(files,klaar)}}
+    stop.hidden=true;const k=await bijJson('/klaar',{id:st.id,token:st.token,delen},BIJ_UP.ac.signal);
+    f.reset();zeg(`Dank je wel! Je inzending is ontvangen (nummer ${esc(k.id||st.id)}). We bekijken alles eerst; wat we gebruiken, komt met jouw naam op de site.`,true)}
+  catch(e){const b=BIJ_UP;
+    if(b.stop){zeg('Het versturen is geannuleerd. Er is niets bewaard.',true)}
+    else zeg(esc(e.bij?e.message:'Het versturen is niet gelukt.')+` Probeer het opnieuw of mail naar ${bijMail()}.`);
+    if(b.token&&!b.afgebroken){b.afgebroken=true;bijJson('/afbreken',{id:b.id,token:b.token}).catch(()=>{})}}
+  finally{BIJ_UP=null;window.removeEventListener('beforeunload',bijWeg);
+    const k2=$('#bij-knop'),s2=$('#bij-stop');if(k2){k2.disabled=false;k2.textContent='Versturen'}if(s2)s2.hidden=true;
+    if(window.turnstile){try{window.turnstile.reset($('#bij-ts'))}catch(e){}}}}
+function bijAnnuleer(){const b=BIJ_UP;if(!b||b.stop)return;b.stop=true;b.ac.abort();const s=$('#bij-stop');if(s)s.disabled=true;
+  if(b.token&&!b.afgebroken){b.afgebroken=true;bijJson('/afbreken',{id:b.id,token:b.token}).catch(()=>{})}}
 
 /* ---------- router ---------- */
 const NAVOF={'':'home',seizoenen:'seizoenen',seizoen:'seizoenen',wedstrijden:'wedstrijden',wedstrijd:'wedstrijden',personen:'personen',speler:'personen',tegenstanders:'tegenstanders',club:'tegenstanders',records:'records',palmares:'palmares',beeldbank:'beeldbank',vvv:'vvv',stadion:'vvv',zoeken:'home',verhalen:'verhalen',verhaal:'verhalen',bijdragen:'bijdragen'};
 function route(){
   const raw=location.hash||'#/';
+  if(BIJ_UP&&!raw.startsWith('#/bijdragen')){if(!confirm('Je upload loopt nog. Als je deze pagina verlaat, wordt de upload afgebroken. Toch verlaten?')){history.replaceState(null,'','#/bijdragen');return}bijAnnuleer()}
   if(!raw.startsWith('#/')){const n=oldToNew(raw);if(n){location.replace(n);return}}
   const parts=raw.slice(2).split('/').map(x=>{try{return decodeURIComponent(x)}catch(e){return x}});const [v,a,b]=parts;
   let html;
@@ -1237,6 +1283,7 @@ document.addEventListener('click',e=>{
   const gs=t.closest('[data-gsort]');if(gs){sKlik(gs);return}
   const so=t.closest('[data-sort]');if(so){const k=so.dataset.sort;PS.d=PS.k===k?-PS.d:(k==='n'||k==='first'?1:-1);PS.k=k;runFilter('pf');const nb=document.querySelector(`[data-sort="${k}"]`);if(nb)nb.focus();return}
   const tl=t.closest('[data-tl]');if(tl){const v=tl.dataset.tl;document.querySelectorAll('[data-tl]').forEach(b=>{const on=b===tl;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))});document.querySelectorAll('#tl li').forEach(li=>li.hidden=!!v&&li.dataset.soort!==v);return}
+  if(t.closest('#bij-stop')){bijAnnuleer();return}
   if(t.closest('#viewerprev')){viewerStap(-1);return}
   if(t.closest('#viewernext')){viewerStap(1);return}
   const im=t.closest('[data-beeld]');if(im&&!im.closest('#viewer')){VLIST=viewerLijst(im);openViewer(im.dataset.beeld);return}

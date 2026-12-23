@@ -18,7 +18,7 @@ function loadNew(hash){
   const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://x.test/VVV-Historie/'+(hash||'')});
   const w=dom.window;w.scrollTo=()=>{};w.fetch=fetchStub;w.HTMLDialogElement&&(w.HTMLDialogElement.prototype.showModal=function(){this.open=true});
   const errs=[];w.addEventListener('error',e=>errs.push(e.message));
-  w.eval(rd('site/assets/logic.js')+'\n'+rd('site/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS,BIJ:BIJDRAGEN};');
+  w.eval(rd('site/assets/logic.js')+'\n'+rd('site/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS,BIJ:BIJDRAGEN,BIJ_MAX};');
   return {w,errs};
 }
 const go=async(w,h)=>{w.location.hash=h;w.dispatchEvent(new w.HashChangeEvent('hashchange'));await sleep(5)};
@@ -372,19 +372,44 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    Object.assign(n.BIJ,{url:'https://worker.test/',sitekey:'1x00000000000000000000AA'});await go(nw,'#/bijdragen');const f=doc.querySelector('#bijform');
    ok(f&&['naam','email','bericht','wedstrijd','seizoen','persoon','website','toestemming'].every(k=>f.querySelector(`[name="${k}"]`))&&f.querySelector('input[type=file][name=bestanden][multiple]'),'bijdragen: alle velden aanwezig');
    ok(f&&f.querySelector('[name=toestemming]').value==='ja'&&f.textContent.includes('Ik geef toestemming dit materiaal met naamsvermelding op de site te gebruiken; ik heb de rechten of weet van wie ze zijn'),'bijdragen: toestemming met de vaste tekst');
-   ok(f&&f.querySelector('.bij-hp [name=website]').tabIndex===-1&&/10 bestanden, 25 MB per bestand en 90 MB samen/.test(f.textContent),'bijdragen: honeypot en limieten');
+   ok(f&&f.querySelector('.bij-hp [name=website]').tabIndex===-1&&/20 bestanden, 2 GB per bestand en 5 GB samen/.test(f.textContent),'bijdragen: honeypot en limieten');
    const sc=doc.getElementById('turnstile-js');ok(sc&&/challenges\.cloudflare\.com\/turnstile/.test(sc.src)&&doc.querySelector('#bij-ts'),'bijdragen: Turnstile geladen met instellingen');
-   if(f){const fe=nw.fetch;let gestuurd=null;
-     f.querySelector('[name=naam]').value='Test';f.querySelector('[name=email]').value='test@example.nl';f.querySelector('[name=bericht]').value='Foto';
-     f.dispatchEvent(new nw.Event('submit',{bubbles:true,cancelable:true}));await sleep(5);ok(/toestemming/i.test(txt(nw,'#bij-melding')),'bijdragen: zonder vinkje een melding');
-     f.querySelector('[name=toestemming]').checked=true;nw.fetch=(u,o)=>{gestuurd={u,o};return Promise.resolve({ok:true,json:()=>Promise.resolve({ok:true,id:'inzending-20261223-120000-abcd'})})};
-     f.dispatchEvent(new nw.Event('submit',{bubbles:true,cancelable:true}));await sleep(10);
-     ok(gestuurd&&gestuurd.u==='https://worker.test/'&&gestuurd.o.method==='POST'&&gestuurd.o.body instanceof nw.FormData,'bijdragen: POST multipart naar de Worker');
-     ok(/inzending-20261223-120000-abcd/.test(txt(nw,'#bij-melding'))&&!doc.querySelector('#bij-knop').disabled,'bijdragen: ontvangstnummer getoond, knop weer aan');
-     nw.fetch=()=>Promise.resolve({ok:false,json:()=>Promise.resolve({ok:false,fout:'De controle tegen spam is mislukt.'})});
-     f.querySelector('[name=naam]').value='Test';f.querySelector('[name=email]').value='test@example.nl';f.querySelector('[name=bericht]').value='Foto';f.querySelector('[name=toestemming]').checked=true;
-     f.dispatchEvent(new nw.Event('submit',{bubbles:true,cancelable:true}));await sleep(10);ok(/controle tegen spam is mislukt/.test(txt(nw,'#bij-melding'))&&/Info@Good-Old\.nl/.test(txt(nw,'#bij-melding')),'bijdragen: fout uit het antwoord en het mailadres');
-     nw.fetch=fe}
+   ok(/Contact: Info@Good-Old\.nl/.test(txt(nw,'footer'))&&/Contact/.test(txt(nw,'#main')),'bijdragen: Info@Good-Old.nl als contactadres (pagina en voettekst)');
+   if(f){const fe=nw.fetch;n.BIJ_MAX.pauze=1;const fs=f.querySelector('[name=bestanden]');
+     const vul=(files)=>{f.querySelector('[name=naam]').value='Test';f.querySelector('[name=email]').value='test@example.nl';f.querySelector('[name=bericht]').value='Foto';f.querySelector('[name=toestemming]').checked=true;Object.defineProperty(fs,'files',{value:files,configurable:true})};
+     const stuur=async(ms=30)=>{f.dispatchEvent(new nw.Event('submit',{bubbles:true,cancelable:true}));await sleep(ms)};
+     const mel=()=>txt(nw,'#bij-melding');const J=o=>({ok:!o||o.ok!==false,status:o&&o.ok===false?400:200,json:()=>Promise.resolve(o)});
+     // nagebootste Worker: deelgrootte 4 bytes
+     const W=(opt={})=>{const log={start:null,put:[],klaar:null,afbreken:null};nw.fetch=(u,o)=>{const pad=new URL(u).pathname;
+       if(pad==='/start'){log.start=JSON.parse(o.body);if(opt.start)return Promise.resolve(J(opt.start));const B=log.start.bestanden;return Promise.resolve(J({ok:true,id:'inzending-20261223-120000-abcd',token:'tok',deelgrootte:4,uploads:B.map((b,i)=>({bestand:'b'+i+'.jpg',origineel:b.naam,key:'k',uploadId:'u'+i,delen:Math.max(1,Math.ceil(b.grootte/4))}))}))}
+       if(pad==='/deel'){const q=new URL(u).searchParams;log.put.push({nr:+q.get('nr'),b:q.get('bestand'),n:o.body.size,tok:q.get('token')});if(opt.deel)return opt.deel(log,o);return Promise.resolve(J({ok:true,nr:+q.get('nr'),etag:'e'+q.get('nr')}))}
+       if(pad==='/klaar'){log.klaar=JSON.parse(o.body);return Promise.resolve(J({ok:true,id:log.klaar.id}))}
+       if(pad==='/afbreken'){log.afbreken=JSON.parse(o.body);return Promise.resolve(J({ok:true}))}
+       return Promise.reject(new Error('onbekend '+u))};return log};
+     vul([]);f.querySelector('[name=toestemming]').checked=false;await stuur(5);ok(/toestemming/i.test(mel()),'bijdragen: zonder vinkje een melding');
+     // grenzen
+     vul(Array.from({length:21},(_,i)=>({name:'f'+i+'.jpg',size:1})));await stuur(5);ok(/Maximaal 20 bestanden/.test(mel()),'bijdragen: max. 20 bestanden');
+     vul([{name:'film.mp4',size:2049*1024*1024}]);await stuur(5);ok(/groter dan 2 GB/.test(mel()),'bijdragen: max. 2 GB per bestand');
+     vul(Array.from({length:3},(_,i)=>({name:'f'+i+'.mov',size:1800*1024*1024})));await stuur(5);ok(/samen zijn groter dan 5 GB/.test(mel()),'bijdragen: max. 5 GB samen');
+     vul([{name:'tekst.docx',size:10}]);await stuur(5);ok(/Bestandstype niet toegestaan/.test(mel()),'bijdragen: alleen toegestane typen');
+     // gewone upload in stukken, met één mislukt stuk dat opnieuw wordt geprobeerd
+     {let fout1=true;const log=W({deel:(l,o)=>{const x=l.put[l.put.length-1];if(x.nr===2&&fout1){fout1=false;return Promise.reject(new TypeError('netwerk'))}return Promise.resolve(J({ok:true,nr:x.nr,etag:'e'+x.nr}))}});
+      vul([new nw.File(['0123456789'],'foto.jpg',{type:'image/jpeg'}),new nw.File(['abc'],'scan.pdf',{type:'application/pdf'})]);await stuur(80);
+      ok(log.start&&log.start.toestemming==='ja'&&log.start.naam==='Test'&&'cf-turnstile-response' in log.start&&log.start.website===''&&JSON.stringify(log.start.bestanden)===JSON.stringify([{naam:'foto.jpg',grootte:10,type:'image/jpeg'},{naam:'scan.pdf',grootte:3,type:'application/pdf'}]),'bijdragen: /start met velden en bestandenlijst');
+      ok(log.put.map(x=>x.b+':'+x.nr+':'+x.n).join(',')==='b0.jpg:1:4,b0.jpg:2:4,b0.jpg:2:4,b0.jpg:3:2,b1.jpg:1:3'&&log.put.every(x=>x.tok==='tok'),'bijdragen: stukken van deelgrootte, mislukt stuk opnieuw: '+log.put.map(x=>x.b+':'+x.nr+':'+x.n).join(','));
+      ok(log.klaar&&JSON.stringify(log.klaar.delen)===JSON.stringify({'b0.jpg':[{nr:1,etag:'e1'},{nr:2,etag:'e2'},{nr:3,etag:'e3'}],'b1.jpg':[{nr:1,etag:'e1'}]})&&log.klaar.token==='tok','bijdragen: /klaar met de etags');
+      ok(/inzending-20261223-120000-abcd/.test(mel())&&!nw.document.querySelector('#bij-knop').disabled&&nw.document.querySelector('#bij-stop').hidden&&!log.afbreken,'bijdragen: ontvangstnummer, knop weer aan');
+      ok(/13 B|0 MB van 0 MB/.test(txt(nw,'#bij-voortgang'))&&nw.document.querySelectorAll('#bij-voortgang progress').length===3,'bijdragen: voortgang totaal en per bestand')}
+     // een stuk blijft mislukken: na 3x opnieuw proberen een fout en /afbreken
+     {const log=W({deel:()=>Promise.resolve({ok:false,status:500,json:()=>Promise.resolve({ok:false,fout:'Er ging iets mis bij het opslaan.'})})});vul([new nw.File(['01234'],'a.jpg')]);await stuur(80);
+      ok(log.put.length===4&&/Er ging iets mis bij het opslaan/.test(mel())&&/Info@Good-Old\.nl/.test(mel())&&log.afbreken&&log.afbreken.token==='tok','bijdragen: 4 pogingen, dan fout met mailadres en /afbreken: '+log.put.length)}
+     // fout bij /start (bijv. Turnstile)
+     {const log=W({start:{ok:false,fout:'De controle tegen spam is mislukt.'}});vul([]);await stuur(20);ok(/controle tegen spam is mislukt/.test(mel())&&/Info@Good-Old\.nl/.test(mel())&&!log.put.length&&!log.afbreken,'bijdragen: fout uit /start en het mailadres')}
+     // annuleren tijdens een stuk
+     {const log=W({deel:(l,o)=>new Promise((_,rej)=>o.signal.addEventListener('abort',()=>rej(new Error('afgebroken'))))});vul([new nw.File(['01234567'],'v.mp4')]);await stuur(20);
+      ok(!nw.document.querySelector('#bij-stop').hidden&&nw.document.querySelector('#bij-knop').disabled,'bijdragen: tijdens uploaden knop uit en Annuleren zichtbaar');
+      nw.document.querySelector('#bij-stop').click();await sleep(20);ok(log.afbreken&&log.afbreken.id==='inzending-20261223-120000-abcd'&&/geannuleerd/.test(mel())&&!log.klaar,'bijdragen: Annuleren roept /afbreken aan')}
+     nw.fetch=fe;n.BIJ_MAX.pauze=1500}
    Object.assign(n.BIJ,{url:'',sitekey:''})}
   // oefenduelen in grijs
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
