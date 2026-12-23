@@ -170,5 +170,23 @@ eis('eindplaats: bij een tussenstand geen afgeleide plaats', b.vvv_eindplaats({'
 eis('eindplaats: eindplaats met bron gaat voor', b.vvv_eindplaats({'rows': _rows, 'tussenstand': '1911-01-08', 'eindplaats': {'plaats': 1, 'clubs': 6, 'bron': 'krant'}})
     == {'plaats': 1, 'van': 6, 'bron': 'krant'})
 
+# clubnamen op de tijdlijn: terug naar VVV in augustus 1955 (dag uit de datum_notitie), geen dubbele regels
+_cn = [{'naam': 'VVV', 'volledig': 'Venlosche Voetbal Vereniging', 'van': '1903-02-07'},
+       {'naam': "SC VVV '03", 'volledig': "Sportclub VVV '03", 'van': '1954-11-26', 'zeker': True},
+       {'naam': 'VVV', 'volledig': 'Venlosche Voetbal Vereniging', 'van': '1955-08',
+        'datum_notitie': 'aangenomen op de ledenvergadering van woensdag 10 augustus 1955 (De Volkskrant 08-08-1955)'},
+       {'naam': 'FC VVV', 'volledig': 'Football Club VVV', 'van': '1966-07-01'},
+       {'naam': 'VVV', 'volledig': 'Venlosche Voetbal Vereniging', 'van': '1985'},
+       {'naam': 'VVV-Venlo', 'volledig': 'Venlose Voetbal Vereniging Venlo', 'van': '2003', 'datum_notitie': '1 januari 2003 volgens venlonaren.net'}]
+_r = [(x['d'], x['tekst']) for x in b.clubnaam_regels(_cn, '1954-09-12')]
+eis('clubnamen: oprichting, SC VVV, weer VVV (10-8-1955), FC VVV, weer VVV (1985), VVV-Venlo', _r == [
+    ('1903-02-07', 'Oprichting als Venlosche Voetbal Vereniging (VVV)'), ('1954-11-26', "Naam wordt SC VVV '03 (Sportclub VVV '03)"),
+    ('1955-08-10', 'Naam wordt weer VVV'), ('1966-07-01', 'Naam wordt FC VVV (Football Club VVV)'), ('1985', 'Naam wordt weer VVV'),
+    ('2003', 'Naam wordt VVV-Venlo (Venlose Voetbal Vereniging Venlo)')], _r)
+eis('clubnamen: notitie als subtekst', b.clubnaam_regels(_cn, '1954-09-12')[2]['notitie'].startswith('aangenomen'))
+eis('clubnamen: geen dag als de notitie twee datums in die maand noemt', b.dag_uit_notitie('1955-08', '1 augustus 1955 of 10 augustus 1955') == '1955-08')
+_w = [x for x in st['tijdlijn'] if x['soort'] == 'naam' and x['tekst'] == 'Naam wordt weer VVV']
+eis('tijdlijn: "Naam wordt weer VVV" op 1955-08-10', any(x['d'] == '1955-08-10' and x.get('notitie') for x in _w), _w)
+
 print('\n' + ('alles ok' if not fouten else f'{len(fouten)} fout(en)'))
 sys.exit(1 if fouten else 0)

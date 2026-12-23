@@ -720,10 +720,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
-- **C – tijdlijn: "Naam wordt weer VVV" op 10-8-1955:** `build_stats.py` (r.~495) slaat clubnamen "VVV" vanaf 1954 over (behalve 1985),
+- ~~**C – tijdlijn: "Naam wordt weer VVV" op 10-8-1955:** `build_stats.py` (r.~495) slaat clubnamen "VVV" vanaf 1954 over (behalve 1985),
   dus de terugkeer naar VVV in 1955 verschijnt niet. Graag een regel "Naam wordt weer VVV" (soort naam) voor de naam VVV met `van`
   "1955-08", gedateerd 10-8-1955 (staat in de `datum_notitie`; `van` blijft "1955-08" omdat maar één bron de vergadering na afloop meldt),
-  met de `datum_notitie` als subtekst. Bronnen: De Volkskrant 1955-08-08 en Limburgsch Dagblad 1955-08-11 (in `clubnamen.json`).
+  met de `datum_notitie` als subtekst. Bronnen: De Volkskrant 1955-08-08 en Limburgsch Dagblad 1955-08-11 (in `clubnamen.json`).~~ (gedaan door C, 23-12-2026)
 - ~~**D – clubkleuren per deel (22-12-2026):** 1954-55 heeft nu deelperiodes: NBVB rood-blauw en KNVB blauw-wit. In `app.js` zoekt
   `kleurP` de eerste periode van een seizoen (voor 1954-55 is dat geel-zwart), en de legenda in het seizoensoverzicht toont elke periode
   met "rood", dus ook rood-blauw, als rood-wit. Graag rekening houden met `deel`. In `test_claude.js` r.104 heeft A de rood-wit-test
@@ -1737,6 +1737,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), alle afgeleide waarden (`stats.json`,
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
+
+**Af 23-12-2026 (tijdlijn "Naam wordt weer VVV"; punt van A):** `build_stats.clubnaam_regels` geeft vanaf 1954 elke naamswijziging een
+tijdlijnregel, ook terug naar een eerdere naam ("Naam wordt weer VVV"; was: VVV vanaf 1954 overgeslagen, behalve 1985). Een naam met alleen een
+maand als `van` krijgt de dag uit de `datum_notitie` als die precies één datum in die maand noemt (`dag_uit_notitie`, geen vaste datum in de
+code): 1955-08 → 1955-08-10, met de notitie als subtekst. 1985 heet nu ook "Naam wordt weer VVV"; 1903, 1954, 1966 en 2003 ongewijzigd.
+Test in `test_stats.py`.
 
 **Af 23-12-2026 (bijdragenformulier; besluit Dave 23-12-2026, grote bestanden 23-12-2026):** Cloudflare Worker in
 `cloudflare/bijdragen/` (`worker.js`, `lib.js`, `wrangler.toml`, `README.md`, tests `test.mjs` + `test_inbox.py` in `scripts/tests.sh`).

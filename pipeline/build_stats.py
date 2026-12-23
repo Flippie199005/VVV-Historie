@@ -140,6 +140,38 @@ def bond_amateur(comp):
 EERSTE_KNVB_SEIZOEN = '1929-1930'
 
 
+MAANDEN = ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober',
+           'november', 'december']
+
+
+def dag_uit_notitie(van, notitie):
+    """Een clubnaam met alleen een maand ('1955-08') krijgt de dag uit de datum_notitie als die precies één datum
+    in die maand noemt ('… woensdag 10 augustus 1955 …' -> '1955-08-10'); anders blijft `van` staan."""
+    if not re.fullmatch(r'\d{4}-\d{2}', van or '') or not notitie: return van
+    gevonden = {f"{j}-{MAANDEN.index(m.lower()) + 1:02d}-{int(dg):02d}"
+                for dg, m, j in re.findall(r'\b(\d{1,2})\s+(' + '|'.join(MAANDEN) + r')\s+(\d{4})\b', notitie, re.I)}
+    gevonden = {x for x in gevonden if x.startswith(van)}
+    return gevonden.pop() if len(gevonden) == 1 else van
+
+
+def clubnaam_regels(clubnamen, eerste_officieel):
+    """Tijdlijnregels voor de clubnamen (data.json → clubnamen). Vóór 1954 alleen de oprichting; vanaf 1954 elke
+    naamswijziging, ook terug naar een eerdere naam ('Naam wordt weer VVV', aug. 1955 en 1985)."""
+    uit, eerder = [], set()
+    for c in clubnamen:
+        if c['van'] < eerste_officieel[:len(c['van'])] and c['van'][:4] < '1954':
+            uit.append({'d': c['van'], 'soort': 'naam', 'tekst': f"Oprichting als {c['volledig']} ({c['naam']})"})
+        elif c['van'][:4] >= '1954':
+            if c['naam'] in eerder: tekst = f"Naam wordt weer {c['naam']}"
+            else: tekst = f"Naam wordt {c['naam']}" + (f" ({c['volledig']})" if c['volledig'] != c['naam'] else '')
+            x = {'d': dag_uit_notitie(c['van'], c.get('datum_notitie')), 'soort': 'naam', 'tekst': tekst}
+            if c.get('zeker') is False: x['zeker'] = False
+            if c.get('datum_notitie'): x['notitie'] = c['datum_notitie']
+            uit.append(x)
+        eerder.add(c['naam'])
+    return uit
+
+
 def selectie_extra(pid, pad=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'selectie_extra.json')):
     """pipeline/selectie_extra.json: seizoen -> [{id, bron, notitie?}] (chat C, 22-12-2026). Spelers die volgens een bron (bijv. een
     kampioensplaat) bij de selectie horen, ook zonder bekend duel. Onbekende persoons-ID of ontbrekende bron stopt de bouw."""
@@ -490,14 +522,7 @@ def main():
         tl.append(x)
     ev(m0['d'], 'begin', f"Eerste officiële duel in het betaald voetbal: {wedstrijd_naam(m0)} {stand(m0)}", wids[i0])
     # Clubnamen uit data.json/clubnamen (onderzocht), NIET uit het veld k (schrijfwijze per wedstrijd).
-    for c in d.get('clubnamen', []):
-        if c['van'] < m0['d'][:len(c['van'])] and c['van'][:4] < '1954':
-            ev(c['van'], 'naam', f"Oprichting als {c['volledig']} ({c['naam']})")
-        elif c['van'][:4] >= '1954' and c['naam'] != 'VVV' or c['van'][:4] == '1985':
-            x = {'d': c['van'], 'soort': 'naam', 'tekst': f"Naam wordt {c['naam']}" + (f" ({c['volledig']})" if c['volledig'] != c['naam'] else '')}
-            if c.get('zeker') is False: x['zeker'] = False
-            if c.get('datum_notitie'): x['notitie'] = c['datum_notitie']
-            tl.append(x)
+    tl += clubnaam_regels(d.get('clubnamen', []), m0['d'])
     # seizoenen: niveau en labels
     per_seizoen = collections.defaultdict(list)
     for i, m in off: per_seizoen[seizoen_van(m)].append(i)
