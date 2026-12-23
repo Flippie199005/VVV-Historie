@@ -1752,8 +1752,9 @@ multipart-uploads, upload-token HMAC met secret `UPLOAD_SLEUTEL`, 6 uur, gebonde
 samen (jpg/png/webp/tif/pdf/mp4/mov). Het oude enkele POST is weg. Opslag in `vvv-historie-orginelen` → `inbox/inzending-<JJJJMMDD-HHMMSS>-<id>/`:
 bestanden, `map.txt` (al bij /start; Bron "inzending via bijdragenformulier, <naam>", Rechten "toestemming gekregen", Publiceren ja, bericht
 als Opmerking; geen e-mail, geen Status/Koppelingen) en `inzending.json` (alle velden). Melding via send_email-binding `MELDING` naar
-`MELDING_AAN` (Info@Good-Old.nl). Nog niet uitgerold: stappen voor Dave in `cloudflare/bijdragen/README.md` (MX-records bij Email Routing,
-twee secrets, lifecycle-regel "abort incomplete multipart uploads" na 1 dag op prefix `inbox/`).
+`MELDING_AAN` (Info@Good-Old.nl). Ingericht en uitgerold op 23-12-2026 (Dave; vanaf 9f56471) op
+`https://bijdragen.goodoldvenlo.nl`, met beide secrets, Email Routing en de lifecycle-regel; de site gebruikt hem (`BIJDRAGEN` in `app.js`).
+`[observability] enabled = true` in `wrangler.toml` is later toegevoegd: **actief na een nieuwe uitrol** (`npx wrangler deploy`).
 
 **Af 23-12-2026 (tussenstand en eindplaats; punt van B):** twee optionele velden in de brondata van de amateurtijd
 (`standen[s]`), door `build_data.py` doorgegeven naar `tables[s]`: `tussenstand` (datum: de stand is geen eindstand) en `eindplaats`
@@ -2314,10 +2315,10 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 - Niets.
 
 **Klaar voor andere chat**
-- **C – `cloudflare/bijdragen/README.md` na het inrichten (23-12-2026):** onder "Twee waarden voor de site" staan nog de opties ("of het
+- ~~**C – `cloudflare/bijdragen/README.md` na het inrichten (23-12-2026):** onder "Twee waarden voor de site" staan nog de opties ("of het
   workers.dev-adres", "uit stap 3"); kan worden: ingevuld in `site/assets/app.js` (`BIJDRAGEN`), Worker op `https://bijdragen.goodoldvenlo.nl`.
   Stap 4 ("Staat `bijdragen.goodoldvenlo.nl` nog niet klaar …") is niet meer nodig. Ook STATUS C r. ~1755 zegt nog "Nog niet uitgerold".
-  `worker.js`/`lib.js` hoeven niet te veranderen.
+  `worker.js`/`lib.js` hoeven niet te veranderen.~~ (gedaan door C, 23-12-2026)
 - **A/B – functies van clubmensen (wens Dave 16-12-2026, schema klaar):** `staff[].rollen` = lijst `{rol, f, s}` (functie als vrije tekst in
   vaste schrijfwijze, soort Z/B/S, seizoenen in die functie) en soort `f: "S"` (ondersteunende staf) bestaan nu: `club.txt` heeft de functie
   "Ondersteunende staf" en een optionele 15e kolom `rollen` (`secretaris|B|1974-1975,1975-1976 ;; voorzitter|Z|1976-1977`); DATAMODEL, *Clubmens*.

@@ -22,3 +22,7 @@ bucket_name = "vvv-historie-orginelen"
 [[send_email]]
 name = "MELDING"
 destination_address = "Info@Good-Old.nl"
+
+# Logboek in het Cloudflare-dashboard (Workers Logs); werkt pas na een nieuwe uitrol (`npx wrangler deploy`)
+[observability]
+enabled = true

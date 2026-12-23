@@ -3,6 +3,14 @@
 Besluit Dave 23-12-2026: bezoekers kunnen via de site informatie, foto's, documenten en beelden
 insturen. Deze Worker ontvangt het formulier, zet alles in de **privé**-bucket en stuurt een melding.
 
+**Stand (23-12-2026):** ingericht en getest. De Worker `vvv-historie-bijdragen` draait op
+`https://bijdragen.goodoldvenlo.nl` (uitgerold vanaf commit 9f56471); beide secrets, Email Routing
+(`Info@Good-Old.nl` bevestigd) en de lifecycle-regel staan aan. De site (`https://goodoldvenlo.nl`)
+gebruikt hem via `BIJDRAGEN` in `site/assets/app.js`. `[observability]` in `wrangler.toml` (logboek in
+het dashboard) is daarna toegevoegd en wordt pas actief na een nieuwe uitrol (`npx wrangler deploy`).
+Let op: **elke wijziging in deze map vraagt een nieuwe uitrol**; een push naar GitHub doet dat niet.
+De inrichtstappen hieronder blijven staan als naslag.
+
 Grote bestanden (video's) moeten kunnen, maar één Worker-verzoek is max. 100 MB. Daarom gaan
 bestanden **in stukken van 50 MB** via de R2-multipart-API van de binding (geen S3-sleutels, geen
 CORS op de bucket nodig). Er is één route; het oude enkele POST bestaat niet meer.
@@ -75,7 +83,7 @@ Configuratie:
 | `ORIGINELEN` | R2-binding | bucket `vvv-historie-orginelen` |
 | `MELDING` | send_email-binding | bestemming `Info@Good-Old.nl` |
 
-## Inrichten in Cloudflare (in deze volgorde)
+## Inrichten in Cloudflare (naslag; gedaan op 23-12-2026)
 
 Nodig: een Cloudflare-account met `goodoldvenlo.nl` en de bucket `vvv-historie-orginelen`
 (bestaat al, zie `docs/BEELDBANK-R2.md`), en Node.js op de computer.
@@ -98,9 +106,8 @@ Nodig: een Cloudflare-account met `goodoldvenlo.nl` en de bucket `vvv-historie-o
    npx wrangler login
    npx wrangler deploy
    ```
-   `wrangler.toml` legt de R2-binding (`ORIGINELEN`) en de mailbinding (`MELDING`) vast. Staat
-   `bijdragen.goodoldvenlo.nl` nog niet klaar, haal dan eerst de regel `routes = …` weg; de
-   Worker draait dan op `https://vvv-historie-bijdragen.<account>.workers.dev`.
+   `wrangler.toml` legt de R2-binding (`ORIGINELEN`), de mailbinding (`MELDING`), het eigen adres en
+   `[observability]` vast. Dezelfde opdracht rolt ook elke latere wijziging uit.
 5. **Secrets zetten**:
    ```
    npx wrangler secret put TURNSTILE_SECRET
@@ -127,8 +134,10 @@ Nodig: een Cloudflare-account met `goodoldvenlo.nl` en de bucket `vvv-historie-o
 
 ## Twee waarden voor de site (rol D)
 
-- **Worker-URL**: `https://bijdragen.goodoldvenlo.nl` (of het workers.dev-adres uit stap 4)
-- **Turnstile site key**: uit stap 3
+Ingevuld op 23-12-2026 in `BIJDRAGEN` bovenaan `site/assets/app.js` (beide openbaar):
+
+- **Worker-URL**: `https://bijdragen.goodoldvenlo.nl`
+- **Turnstile site key**: staat in `BIJDRAGEN.sitekey` (de openbare sleutel van de widget, niet de secret)
 
 Het formulier volgt de vier endpoints hierboven: `/start` met de velden en de bestandenlijst
 (Turnstile-token `cf-turnstile-response` uit de widget), dan per bestand de stukken met `PUT /deel`
