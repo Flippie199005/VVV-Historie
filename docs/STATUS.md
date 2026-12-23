@@ -724,6 +724,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## B – Data-amateur
 
 **Af**
+- LVB 1e klasse 1910-11, krantenonderzoek verwerkt (23-12-2026, aangeleverd door Dave): een volledige eindstand is er niet. Het Sportblad
+  8-6-1911 geeft alleen de volgorde 1 Concordia, 2 VVV, 3 GSC. Er zijn drie tussenstanden (Het Sportblad 1-12-1910, NVC 12-1-1911,
+  LK 14-2-1911) en 26 uitslagen. Het hele onderzoek staat als bronbestand in `pipeline/amateur/lvb_1910_11.json` (nog niet gelezen door de
+  bouw). In `wedstrijden.json`:
+  - VVV – HBS 18-12-1910 krijgt als tweede bron de Limburger Koerier 20-12-1910 en is nu `bevestigd`.
+  - HBS – VVV 30-10-1910: de bondslijst in Het Sportblad (5-0 voor HBS) staat in de notitie; 0-5 blijft.
+  - Wilhelmina – VVV 13-11-1910: notitie over het afgekeurde VVV-doelpunt (buitenspel). Het protest werd op 8-4-1911 toegewezen (NVC
+    15-4-1911); het gevolg is niet gevonden.
+  - Concordia – VVV 12-2-1911: de bondslijst meldt 'niet gesp.'.
+  - Concordia – VVV 21-5-1911: geen bron noemt een extra beslissingswedstrijd; Concordia speelde daarna nog tegen MVV-HBS.
+  - Andere VVV-duels: de genoemde kranten stonden er al als bron bij.
+  - **Geen stand ingevoerd**, zie *Klaar voor andere chat* (C).
 - LVB 1e klasse 1910-11, eindstand (23-12-2026, verzoek Dave): **niet ingevoerd, wacht op bron.** In de repository staan alleen
   VVV's eigen duels (9 competitieduels, het ongeldige 10-3 van 12-2-1911 als X en het overgespeelde, beslissende duel van 21-5-1911).
   Geen uitslag of stand van de andere clubs (Concordia, GSC, HBS, Patronaat, Wilhelmina) is overgenomen. Vanaf hier niet bereikbaar:
@@ -1639,6 +1651,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     kunnen de gegevens van dit blok aanvullen of corrigeren.
 
 **Klaar voor andere chat**
+- **C (en D) – onvolledige eindstand 1910-11 (23-12-2026):** ik heb geen stand ingevoerd. Het datamodel kan een tussenstand van een
+  afgelopen seizoen niet als tussenstand tonen. `app.js` (`standTable`) zet er "Eindstand" boven, en `stats.json` → `seizoenen[s].plek`
+  leidt de plaats van VVV af uit de stand. Met de laatst bekende tussenstand (LK 14-2-1911, VVV 3e na 9 duels) zou de site VVV dus 3e
+  tonen, terwijl het 2e werd. Nodig is een manier om aan te geven:
+  1. dat een stand een tussenstand is, bijv. `tables[s].tussenstand: "1911-02-14"`, zodat de kop "Tussenstand van 14-2-1911" wordt;
+  2. de eindplaats van VVV met bron, los van de stand. Hier: 2e van 6, Het Sportblad 8-6-1911 (ingezonden stuk "Uit het uiterste Zuiden"),
+     resolver.kb.nl dts:2322021:mpeg21:0009, eindvolgorde 1 Concordia, 2 VVV, 3 GSC.
+
+  Zodra dat er is, voer ik de stand in vanuit `pipeline/amateur/lvb_1910_11.json`. Alle drie de tussenstanden staan daar met cijfers.
 - **E – kampioensplaat 1922-23, portretten (22-12-2026, definitief):** blad 1 boven l.n.r. J. Tilmans `j-tilmans`, J. Delsing
   `j-delsing`, A. Schmitz `a-schmitz`; onder J. Deltrap `j-deltrap`, P. Ramakers `ramaekers`, S. Heger `s-heger`. Blad 2 boven K. Paes
   `karel-paes`, B. Spreeuwenberg `spreeuwenberg`; onder W. Klarenbeek `klarenbeek`, J. Mansvelder `mansvelders`, M. Delsing `delsing`.

@@ -2240,7 +2240,7 @@
      ]
     }
    ],
-   "note": "Gespeeld op het Patronaatsveld in Maastricht, op een door een stortbui glibberig terrein; de scheidsrechter wachtte tot het ergste voorbij was. HBS (Houdt Braef Stand) was net ontstaan uit HBS en MSPV. VVV maakte vier doelpunten voor rust. Het laatste kwartier was het eigenlijk te donker om te spelen. VVV kreeg later een boete omdat het in dit duel een niet-gerechtigde speler had laten meespelen.",
+   "note": "Gespeeld op het Patronaatsveld in Maastricht, op een door een stortbui glibberig terrein; de scheidsrechter wachtte tot het ergste voorbij was. HBS (Houdt Braef Stand) was net ontstaan uit HBS en MSPV. VVV maakte vier doelpunten voor rust. Het laatste kwartier was het eigenlijk te donker om te spelen. VVV kreeg later een boete omdat het in dit duel een niet-gerechtigde speler had laten meespelen. De bondslijst in Het Sportblad van 3-11-1910 geeft 'HBS 1 – VVV 1 5-0'; het verslag in hetzelfde nummer en de latere standen laten VVV met 5-0 winnen. Hier staat 0-5.",
    "bronnen": [
     {
      "naam": "Het Sportblad",
@@ -2325,7 +2325,7 @@
    "ga": 2,
    "ht": "1-0",
    "rf": "Nederkoorn",
-   "note": "Uitduel tegen de Militaire Sportvereniging Wilhelmina (militairen uit Maastricht), gespeeld 'in de Kommen'. Wilhelmina leidde bij rust met 1-0. VVV protesteerde tegen een doelpunt van de linkshalf dat voor buitenspel was afgekeurd; de protestcommissie van de LVB wees het protest op 8 april 1911 toe (de bal kwam van een tegenstander). Wat dat voor de uitslag betekende (doelpunt alsnog toegekend of overspelen) is niet gevonden; de uitslag staat daarom nog als 2-1.",
+   "note": "Uitduel tegen de Militaire Sportvereniging Wilhelmina (militairen uit Maastricht), gespeeld 'in de Kommen'. Wilhelmina leidde bij rust met 1-0. VVV protesteerde omdat een doelpunt van VVV (van de linkshalf) voor buitenspel was afgekeurd; de protestcommissie van de LVB wees het protest op 8 april 1911 toe, omdat de bal van een tegenstander kwam (Nieuwe Venlosche Courant 15-4-1911). Het besluit noemt geen nieuwe uitslag, geen overspelen en geen punten; het gevolg is niet gevonden, dus de uitslag staat als 2-1.",
    "bronnen": [
     {
      "naam": "Het Sportblad",
@@ -2583,10 +2583,18 @@
      "velden": [
       "uitslag"
      ]
+    },
+    {
+     "naam": "Limburger Koerier",
+     "datum": "1910-12-20",
+     "rubriek": "Limburgsche Voetbalbond: uitslagen, V.V.V. – H.B.S. 2-0",
+     "delpher": "MMKB23:001172130:mpeg21:a00039",
+     "velden": [
+      "uitslag"
+     ]
     }
    ],
-   "status": "één bron",
-   "een_bron": true
+   "status": "bevestigd"
   },
   {
    "seizoen": "1910-1911",
@@ -2819,7 +2827,7 @@
    "plaats": "Maastricht",
    "gf": 3,
    "ga": 10,
-   "note": "Gespeeld in de modder. De bond liet dit duel later overspelen (besluit gemeld in april 1911); het overgespeelde duel op 21 mei 1911 (2-1) besliste het kampioenschap. Deze 10-3 telt daarom niet mee (type X). Concordia had drie invallers, VVV meerdere. Ruststand: volgens de Nieuwe Venlosche Courant 6-2, volgens de Limburger Koerier 5-1 (niet ingevuld).",
+   "note": "Gespeeld in de modder. De bond liet dit duel later overspelen (besluit gemeld in april 1911); het overgespeelde duel op 21 mei 1911 (2-1) besliste het kampioenschap. Deze 10-3 telt daarom niet mee. De bondslijst in Het Sportblad van 16-2-1911 meldt dit duel als 'niet gesp.', terwijl de kranten de 10-3 geven. Concordia had drie invallers, VVV meerdere. Ruststand: volgens de Nieuwe Venlosche Courant 6-2, volgens de Limburger Koerier 5-1 (niet ingevuld).",
    "bronnen": [
     {
      "naam": "Limburger Koerier",
@@ -3410,7 +3418,7 @@
      "v. Gasselt jr."
     ]
    },
-   "note": "Overgespeeld duel van 12 februari (10-3, ongeldig) en de beslissende wedstrijd om het Limburgse kampioenschap, op het terrein aan de Meerssenerweg. Concordia (Maastrichtsche Footballclub Concordia) won en werd kampioen van de LVB; volgens de Limburger Koerier na Germanicus (1908-09) en MVV (1909-10). Veel VVV-supporters reisden mee. Scheidsrechter luitenant Moons; VVV was het oneens met een afgekeurde strafschop en met het winnende doelpunt.",
+   "note": "Overgespeeld duel van 12 februari (10-3, ongeldig), door de Limburger Koerier 'de beslissende wedstrijd' genoemd; geen bron noemt een gelijke stand of een extra beslissingswedstrijd (Concordia speelde de zondag erna nog een laatste competitieduel tegen de combinatie MVV-HBS). Gespeeld op het terrein aan de Meerssenerweg. Concordia (Maastrichtsche Footballclub Concordia) won en werd kampioen van de LVB; volgens de Limburger Koerier na Germanicus (1908-09) en MVV (1909-10). Veel VVV-supporters reisden mee. Scheidsrechter luitenant Moons; VVV was het oneens met een afgekeurde strafschop en met het winnende doelpunt.",
    "bronnen": [
     {
      "naam": "Nieuwe Venlosche Courant",
