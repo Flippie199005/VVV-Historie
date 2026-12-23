@@ -1,6 +1,6 @@
 {
  "_uitleg": "Beeldendatabank. Eén record per beeld; koppelingen wijzen naar persoon (id uit personen_ids.tsv), wedstrijd (datum, tweede op dezelfde dag: datum-2), seizoen (JJJJ-JJJJ) of club (naam zoals in data.json; in de beeldbank alleen VVV-Venlo — logo's van tegenstanders staan in pipeline/clublogos.json). hoofd=true: dit beeld is het hoofdbeeld voor dat onderwerp. Zie docs/BEELDEN.md.",
- "_hoogste_id_ooit": 3334,
+ "_hoogste_id_ooit": 3442,
  "_media_uitleg": "persons: spelers/trainers op naam; matches: op datum JJJJ-MM-DD; clubs: logo per clubnaam. Elk item: {src, thumb?, caption?, date?}",
  "beelden": [
   {
@@ -97234,6 +97234,3431 @@
     {
      "type": "seizoen",
      "id": "1977-1978"
+    }
+   ]
+  },
+  {
+   "id": "b3335",
+   "opslag": "r2",
+   "bestand": "web/b3335.mp4",
+   "thumb": "thumb/b3335.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1928-29_Zuid-Nederland-Luxemburg in De Kraal_4-3_1928-10-21.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "941d971fb7e8e0e824b23cc0cae5db9b7162d300d56a766815833c6a80a31c0c",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 174.8
+   },
+   "bijschrift": "Filmbeelden (2 min. 55) van Zuid-Nederland – Luxemburg (4-3) op het terrein van VVV in De Kraal, 21 oktober 1928.",
+   "bron": "Stadsarchief Venlo",
+   "datum": "1928-10-21",
+   "tags": [
+    "historie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1928-1929"
+    }
+   ]
+  },
+  {
+   "id": "b3336",
+   "opslag": "r2",
+   "bestand": "web/b3336.mp4",
+   "thumb": "thumb/b3336.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1954-55_Sportclub Venlo 54-De Graafschap_1-1_1954-09-12.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "dd1ceb2351fa3001e42e1c1b66f1d83338d745048cc1fbb12ac52359b30d17c7",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 20.3
+   },
+   "datum": "1954-09-12",
+   "bijschrift": "Fragment (20 sec.) van Sportclub Venlo '54 – De Graafschap (1-1), competitie, 12 september 1954.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1954-09-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "1954-1955"
+    }
+   ]
+  },
+  {
+   "id": "b3337",
+   "opslag": "r2",
+   "bestand": "web/b3337.mp4",
+   "thumb": "thumb/b3337.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1958-59_Boerebroelof van VVV_carnaval 1959.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "fd660aa18cd82be82fb3615d9c59d94747458da3c36fb46846ad8ea7ebbc7523",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 527.6
+   },
+   "bijschrift": "De Boerebroelof van VVV, carnaval 1959: de stoet door de stad en het feest (8 min. 48).",
+   "bron": "Stadsarchief Venlo",
+   "datum": "1959",
+   "tags": [
+    "historie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1958-1959"
+    }
+   ]
+  },
+  {
+   "id": "b3338",
+   "opslag": "r2",
+   "bestand": "web/b3338.mp4",
+   "thumb": "thumb/b3338.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1959-60_Reis naar Engeland_1960-04-05_opgeknapt.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "eddaaac0edc972bf054aec9fc8e8ef3fae46505a7cc19b92830a649d5da1ffa8",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 591.0
+   },
+   "datum": "1960-04-05",
+   "bijschrift": "Reisfilm \"Reis naar Engeland\" (9 min. 51): VVV naar Blackburn Rovers, met beelden van de wedstrijd (6-2) van 5 april 1960. Donkere film, digitaal opgehelderd.",
+   "bron": "Privécollectie, smalfilm uit 1960; maker nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "historie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1960-04-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    }
+   ]
+  },
+  {
+   "id": "b3339",
+   "opslag": "r2",
+   "bestand": "web/b3339.mp4",
+   "thumb": "thumb/b3339.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1959-60_VVV naar de Engelse bekerfinale_Londen 1960.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "cd78e19aa456e1fe97926382bcad59dbcaaa91121d3b216ea0bac878ed5d10f6",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 1113.2
+   },
+   "bijschrift": "Reisfilm (18 min. 33) van VVV naar Londen voor de Engelse bekerfinale van 7 mei 1960.",
+   "bron": "Stadsarchief Venlo",
+   "datum": "1960-05-07",
+   "tags": [
+    "historie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1959-1960"
+    }
+   ]
+  },
+  {
+   "id": "b3340",
+   "opslag": "r2",
+   "bestand": "web/b3340.mp4",
+   "thumb": "thumb/b3340.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1960-61_FC Grenchen-VVV Intertoto_1-3_1961-06-17.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "d2c830105c1e3a0b21a311d4069f1907d3f1ee845f762ad2159036416a8ba053",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 228.4
+   },
+   "datum": "1961-06-17",
+   "bijschrift": "Wedstrijdbeelden (3 min. 48) van FC Grenchen – VVV (1-3), Intertoto, 17 juni 1961.",
+   "bron": "Filmbeelden, van dvd; herkomst nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1961-06-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "1960-1961"
+    }
+   ]
+  },
+  {
+   "id": "b3341",
+   "opslag": "r2",
+   "bestand": "web/b3341.mp4",
+   "thumb": "thumb/b3341.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1962-63_VVV in Engeland 1963.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "9363012b795012a4f7595046e6d407c4e8847801b66f04bb9156e7c2cbeef004",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 18.5
+   },
+   "bijschrift": "Beelden (18 sec.) van VVV in Engeland; volgens de titel in beeld uit 1963.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "datum": "1963",
+   "tags": [
+    "historie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1962-1963"
+    }
+   ]
+  },
+  {
+   "id": "b3342",
+   "opslag": "r2",
+   "bestand": "web/b3342.mp4",
+   "thumb": "thumb/b3342.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1966-67_Haarlem-VVV_0-0_1967-05-04.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "b6e5e3e04dbce8a2ff54f91f3640d7958bbb1358b0cd970ca276f6b96fdd0540",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 230.1
+   },
+   "datum": "1967-05-04",
+   "bijschrift": "Wedstrijdbeelden (3 min. 50) van Haarlem – FC VVV (0-0), competitie, 4 mei 1967. Vrijwel zeker dit duel.",
+   "bron": "Filmbeelden, van dvd; herkomst nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1967-05-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "1966-1967"
+    }
+   ]
+  },
+  {
+   "id": "b3343",
+   "opslag": "r2",
+   "bestand": "web/b3343.mp4",
+   "thumb": "thumb/b3343.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1966-67_Hilversum-VVV_0-2_1967-06-04.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "b878041c40fcc2abc81ebbcf20c3b083c08ce5942bd83da199cef76a41d97347",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 163.1
+   },
+   "datum": "1967-06-04",
+   "bijschrift": "Wedstrijdbeelden (2 min. 43) van Hilversum – FC VVV (0-2), competitie, 4 juni 1967.",
+   "bron": "Filmbeelden, van dvd; herkomst nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1967-06-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "1966-1967"
+    }
+   ]
+  },
+  {
+   "id": "b3344",
+   "opslag": "r2",
+   "bestand": "web/b3344.mp4",
+   "thumb": "thumb/b3344.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1975-76_FC Groningen-VVV_0-2_1976-02-22.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "132d6d4b68034ae60c87ae7d45fdd0714662d80ba254d0f8dcd5d53d91cffeba",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 374.6
+   },
+   "datum": "1976-02-22",
+   "bijschrift": "Wedstrijdbeelden (6 min. 15) van FC Groningen – FC VVV (0-2), competitie, 22 februari 1976.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-02-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ]
+  },
+  {
+   "id": "b3345",
+   "opslag": "r2",
+   "bestand": "web/b3345.mp4",
+   "thumb": "thumb/b3345.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1975-76_VVV-Fortuna Sittard nacompetitie_2-1_1976-06-10.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "fcd92bc8bc81dd4cbc546152da535e859ad7b174c1e5a55bfd2a4c3f6ae68889",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 386.2
+   },
+   "datum": "1976-06-10",
+   "bijschrift": "Wedstrijdbeelden (6 min. 26) van FC VVV – Fortuna Sittard (2-1), nacompetitie, 10 juni 1976. Vrijwel zeker dit duel.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-06-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ]
+  },
+  {
+   "id": "b3346",
+   "opslag": "r2",
+   "bestand": "web/b3346.mp4",
+   "thumb": "thumb/b3346.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1975-76_VVV-SC Heerenveen_1-0_1976-03-21.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "15799f583d266d46a8f5c687041ac7143168e6e1d4173a44484be2532107bc42",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 467.7
+   },
+   "datum": "1976-03-21",
+   "bijschrift": "Wedstrijdbeelden (7 min. 48) van FC VVV – SC Heerenveen (1-0), competitie, 21 maart 1976.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-03-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "1975-1976"
+    }
+   ]
+  },
+  {
+   "id": "b3347",
+   "opslag": "r2",
+   "bestand": "web/b3347.mp4",
+   "thumb": "thumb/b3347.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1976-77_Feyenoord-VVV_1-1_1976-12-19.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "fe087e98942c42508647bb95f959541cd705540fef77ed2d7584a2ad122dc012",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 790.0
+   },
+   "datum": "1976-12-19",
+   "bijschrift": "Wedstrijdbeelden (13 min. 10) van Feyenoord – FC VVV (1-1), competitie, 19 december 1976.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-12-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    }
+   ]
+  },
+  {
+   "id": "b3348",
+   "opslag": "r2",
+   "bestand": "web/b3348.mp4",
+   "thumb": "thumb/b3348.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1976-77_VVV-Feyenoord_2-0_1977-05-08.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "7e00c79fb5cfa3b4d830ab518c8937cc71fc701f7018272aed10882bc2c62112",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 549.8
+   },
+   "datum": "1977-05-08",
+   "bijschrift": "Wedstrijdbeelden (9 min. 10) van FC VVV – Feyenoord (2-0), competitie, 8 mei 1977.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-05-08"
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    }
+   ]
+  },
+  {
+   "id": "b3349",
+   "opslag": "r2",
+   "bestand": "web/b3349.mp4",
+   "thumb": "thumb/b3349.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1976-77_VVV-PSV_2-0_1976-09-12.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "a69430260b3bb21747470318e295bfa060ae2f346decbc956f62c27b25ad37fa",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 700.5
+   },
+   "datum": "1976-09-12",
+   "bijschrift": "Wedstrijdbeelden (11 min. 40) van FC VVV – PSV (2-0), competitie, 12 september 1976.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-09-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    }
+   ]
+  },
+  {
+   "id": "b3350",
+   "opslag": "r2",
+   "bestand": "web/b3350.mp4",
+   "thumb": "thumb/b3350.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1976-77_VVV-PSV_2-0_1976-09-12_goals in HD.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "9c836652569a3c0c45733b6e610630b6c8c5f954160f4a82b56728a68732a5f9",
+   "formaat": {
+    "breed": 1440,
+    "hoog": 1080,
+    "duur_s": 62.4
+   },
+   "datum": "1976-09-12",
+   "bijschrift": "De twee doelpunten (1 min. 02) van FC VVV – PSV (2-0), competitie, 12 september 1976, met herhalingen, in hoge kwaliteit.",
+   "bron": "Nederlands Instituut voor Beeld & Geluid",
+   "status": "wacht_op_rechten",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-09-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    }
+   ]
+  },
+  {
+   "id": "b3351",
+   "opslag": "r2",
+   "bestand": "web/b3351.mp4",
+   "thumb": "thumb/b3351.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1976-77_VVV-Roda JC_1-2_1976-08-22.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "5ca0f1b87756a9bf73d02645a8534a9c9ca2d7358c8fbe940ae8d42ee656580a",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 593.7
+   },
+   "datum": "1976-08-22",
+   "bijschrift": "Wedstrijdbeelden (9 min. 54) van FC VVV – Roda JC (1-2), competitie, 22 augustus 1976.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1976-08-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "1976-1977"
+    }
+   ]
+  },
+  {
+   "id": "b3352",
+   "opslag": "r2",
+   "bestand": "web/b3352.mp4",
+   "thumb": "thumb/b3352.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1977-78_FC Twente-VVV_2-0_1977-10-02.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "b8d6251a9c598ef78d8b317b5094243485d2e72570452f5363de5d05031ab9b9",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 401.6
+   },
+   "datum": "1977-10-02",
+   "bijschrift": "Wedstrijdbeelden (6 min. 42) van FC Twente – FC VVV (2-0), competitie, 2 oktober 1977.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-10-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ]
+  },
+  {
+   "id": "b3353",
+   "opslag": "r2",
+   "bestand": "web/b3353.mp4",
+   "thumb": "thumb/b3353.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1977-78_FC Wageningen-VVV beker_2-0_1977-11-20.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "e32a19de8921aabb4c7fa7540c7f3af119a82b6afaf4001c449bb47fce832911",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 413.5
+   },
+   "datum": "1977-11-20",
+   "bijschrift": "Wedstrijdbeelden (6 min. 54) van FC Wageningen – FC VVV (2-0), KNVB-beker, 20 november 1977.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-11-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ]
+  },
+  {
+   "id": "b3354",
+   "opslag": "r2",
+   "bestand": "web/b3354.mp4",
+   "thumb": "thumb/b3354.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1977-78_Sparta-VVV_2-1_1977-09-18.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "93425ae51468563bfee6033d6b847cb74cd39da2486094bc18ae778ae93cb408",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 393.6
+   },
+   "datum": "1977-09-18",
+   "bijschrift": "Wedstrijdbeelden (6 min. 34) van Sparta – FC VVV (2-1), competitie, 18 september 1977.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-09-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ]
+  },
+  {
+   "id": "b3355",
+   "opslag": "r2",
+   "bestand": "web/b3355.mp4",
+   "thumb": "thumb/b3355.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1977-78_VVV-AZ 67_2-2_1977-08-28.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "bd2abf5cb2bd438a4319ef91a9b7fe61e18c0c6e851deb7c331950bd4db05c04",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 540.4
+   },
+   "datum": "1977-08-28",
+   "bijschrift": "Wedstrijdbeelden (9 min. 00) van FC VVV – AZ '67 (2-2), competitie, 28 augustus 1977.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-08-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ]
+  },
+  {
+   "id": "b3356",
+   "opslag": "r2",
+   "bestand": "web/b3356.mp4",
+   "thumb": "thumb/b3356.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1977-78_VVV-Ajax_2-2_1978-03-27.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "fa157b8d98fa1f47a18ef07f6e751c617503ae8f43a11faf598cba47c2f40e34",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 462.1
+   },
+   "datum": "1978-03-27",
+   "bijschrift": "Wedstrijdbeelden (7 min. 42) van FC VVV – Ajax (2-2), competitie, 27 maart 1978.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1978-03-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ]
+  },
+  {
+   "id": "b3357",
+   "opslag": "r2",
+   "bestand": "web/b3357.mp4",
+   "thumb": "thumb/b3357.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1977-78_VVV-FC Twente_1-1_1978-03-12.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "e0c397086f0e709300bb1f27e5a0a02ab8264a1bfb855933bc8b33daad03d33e",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 469.7
+   },
+   "datum": "1978-03-12",
+   "bijschrift": "Wedstrijdbeelden (7 min. 50) van FC VVV – FC Twente (1-1), competitie, 12 maart 1978.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1978-03-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ]
+  },
+  {
+   "id": "b3358",
+   "opslag": "r2",
+   "bestand": "web/b3358.mp4",
+   "thumb": "thumb/b3358.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1977-78_VVV-Feyenoord_4-3_1978-04-23.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "4418b0ced359880cfee46d4d521adbac21f12efdd0de1e0fb137e2b3357cc0e6",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 682.9
+   },
+   "datum": "1978-04-23",
+   "bijschrift": "Wedstrijdbeelden (11 min. 23) van FC VVV – Feyenoord (4-3), competitie, 23 april 1978.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1978-04-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ]
+  },
+  {
+   "id": "b3359",
+   "opslag": "r2",
+   "bestand": "web/b3359.mp4",
+   "thumb": "thumb/b3359.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1977-78_VVV-Go Ahead Eagles_1-1_1977-08-14.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "51e71408fd818c488696796e00e1704dc8e0c4eac271735442873799aeddd9ee",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 356.4
+   },
+   "datum": "1977-08-14",
+   "bijschrift": "Wedstrijdbeelden (5 min. 56) van FC VVV – Go Ahead Eagles (1-1), competitie, 14 augustus 1977.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-08-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ]
+  },
+  {
+   "id": "b3360",
+   "opslag": "r2",
+   "bestand": "web/b3360.mp4",
+   "thumb": "thumb/b3360.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1977-78_VVV-PSV_0-4_1977-09-25.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "179ba92c6170f9d852690ef6f7cfd4661b92395d08ffa3c7d9be19dea83053a9",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 596.6
+   },
+   "datum": "1977-09-25",
+   "bijschrift": "Wedstrijdbeelden (9 min. 57) van FC VVV – PSV (0-4), competitie, 25 september 1977.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-09-25"
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ]
+  },
+  {
+   "id": "b3361",
+   "opslag": "r2",
+   "bestand": "web/b3361.mp4",
+   "thumb": "thumb/b3361.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1977-78_VVV-Vitesse_0-1_1978-04-09.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "15fb4f00bee37270ccae360216232fb764fbe70e6dfcc4b8121d2094f28050f3",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 550.3
+   },
+   "datum": "1978-04-09",
+   "bijschrift": "Wedstrijdbeelden (9 min. 10) van FC VVV – Vitesse (0-1), competitie, 9 april 1978.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1978-04-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ]
+  },
+  {
+   "id": "b3362",
+   "opslag": "r2",
+   "bestand": "web/b3362.mp4",
+   "thumb": "thumb/b3362.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1977-78_Vitesse-VVV_4-1_1977-11-13.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "ee37bd8a30248f3b3d676cb5a0147ff9acc3ef3df2d034f4cf112532e4af7799",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 494.0
+   },
+   "datum": "1977-11-13",
+   "bijschrift": "Wedstrijdbeelden (8 min. 14) van Vitesse – FC VVV (4-1), competitie, 13 november 1977.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1977-11-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1977-1978"
+    }
+   ]
+  },
+  {
+   "id": "b3363",
+   "opslag": "r2",
+   "bestand": "web/b3363.mp4",
+   "thumb": "thumb/b3363.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1978-79_VVV-Roda JC_1-0_1979-04-22.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "9818a3e1eaf35894b973cf45cc02e91782ddb62fcba5de22c8ce6aca567d55b1",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 18.5
+   },
+   "datum": "1979-04-22",
+   "bijschrift": "Fragment (18 sec.) van FC VVV – Roda JC (1-0), competitie, 22 april 1979.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1979-04-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "1978-1979"
+    }
+   ]
+  },
+  {
+   "id": "b3364",
+   "opslag": "r2",
+   "bestand": "web/b3364.mp4",
+   "thumb": "thumb/b3364.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1979-80_VVV-FC Den Bosch_2-0_1979-09-23.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "a0f4540f5519dcd57bd858a55d40b9fa15963aa9ec065e7eb4fe5e8b795c7779",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 446.5
+   },
+   "datum": "1979-09-23",
+   "bijschrift": "Wedstrijdbeelden (7 min. 26) van FC VVV – FC Den Bosch (2-0), competitie, 23 september 1979.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1979-09-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1979-1980"
+    }
+   ]
+  },
+  {
+   "id": "b3365",
+   "opslag": "r2",
+   "bestand": "web/b3365.mp4",
+   "thumb": "thumb/b3365.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1982-83_MVV-VVV nacompetitie_0-1_1983-05-23.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "8c81b58043acaac7be46264d05dbfb8f458395ca484a8f2d27cf056216ce2533",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 649.8
+   },
+   "datum": "1983-05-23",
+   "bijschrift": "Wedstrijdbeelden (10 min. 50) van MVV – FC VVV (0-1), nacompetitie, 23 mei 1983.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1983-05-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1982-1983"
+    }
+   ]
+  },
+  {
+   "id": "b3366",
+   "opslag": "r2",
+   "bestand": "web/b3366.mp4",
+   "thumb": "thumb/b3366.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1982-83_VVV-FC Den Bosch nacompetitie_0-3_1983-05-19.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "683676f0a7d38e73ae72396a53f187ad24410fcd17c05265c42e14a90443f39e",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 689.1
+   },
+   "datum": "1983-05-19",
+   "bijschrift": "Wedstrijdbeelden (11 min. 29) van FC VVV – FC Den Bosch (0-3), nacompetitie, 19 mei 1983.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1983-05-19"
+    },
+    {
+     "type": "seizoen",
+     "id": "1982-1983"
+    }
+   ]
+  },
+  {
+   "id": "b3367",
+   "opslag": "r2",
+   "bestand": "web/b3367.mp4",
+   "thumb": "thumb/b3367.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1982-83_VVV-PSV beker_0-3_1983-01-09.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "2a7db6d499879e9b26d33ced816f2410935fa5c78d8ea3b83bb5a5deb5711ff2",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 214.7
+   },
+   "datum": "1983-01-09",
+   "bijschrift": "Wedstrijdbeelden (3 min. 35) van FC VVV – PSV (0-3), KNVB-beker, 9 januari 1983.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1983-01-09"
+    },
+    {
+     "type": "seizoen",
+     "id": "1982-1983"
+    }
+   ]
+  },
+  {
+   "id": "b3368",
+   "opslag": "r2",
+   "bestand": "web/b3368.mp4",
+   "thumb": "thumb/b3368.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1983-84_VVV-FC Twente_4-2_1984-05-06.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "b603cf25c0d0215a1427332616a8f54fe266188269577da29b885a9815088999",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 482.2
+   },
+   "datum": "1984-05-06",
+   "bijschrift": "Wedstrijdbeelden (8 min. 02) van FC VVV – FC Twente (4-2), competitie, 6 mei 1984.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1984-05-06"
+    },
+    {
+     "type": "seizoen",
+     "id": "1983-1984"
+    }
+   ]
+  },
+  {
+   "id": "b3369",
+   "opslag": "r2",
+   "bestand": "web/b3369.mp4",
+   "thumb": "thumb/b3369.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1984-85_VVV-Eindhoven promotiewedstrijd_volledig_1985-06-02.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "11e26c5ab9516abbeb2b78d6362ba49fe8f8172237e1fc49954c84f45c9c95fe",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 8320.3
+   },
+   "datum": "1985-06-02",
+   "bijschrift": "Volledige wedstrijd (2 uur 18 min.) van FC VVV – Eindhoven (2-1), competitie, 2 juni 1985: FC VVV promoveert naar de eredivisie.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "volledige wedstrijd",
+    "promotie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1985-06-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1984-1985"
+    }
+   ]
+  },
+  {
+   "id": "b3370",
+   "opslag": "r2",
+   "bestand": "web/b3370.mp4",
+   "thumb": "thumb/b3370.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1984-85_VVV-RKC_4-1_1985-04-13.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "4b93c8aaad9985f91e5a3f6f26d1f489cd09b9757c3e3ff1884d4a1e97d64006",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 492.9
+   },
+   "datum": "1985-04-13",
+   "bijschrift": "Wedstrijdbeelden (8 min. 13) van FC VVV – RKC (4-1), competitie, 13 april 1985.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1985-04-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1984-1985"
+    }
+   ]
+  },
+  {
+   "id": "b3371",
+   "opslag": "r2",
+   "bestand": "web/b3371.mp4",
+   "thumb": "thumb/b3371.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1985-86_Fortuna Sittard-VVV_1-1_1986-03-22.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "7646f7cf7fb9f70fce580e5c8fe5185fe8ed0f8a575bf3702570dd879c5babea",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 259.4
+   },
+   "datum": "1986-03-22",
+   "bijschrift": "Wedstrijdbeelden (4 min. 19) van Fortuna Sittard – VVV (1-1), competitie, 22 maart 1986.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1986-03-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3372",
+   "opslag": "r2",
+   "bestand": "web/b3372.mp4",
+   "thumb": "thumb/b3372.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1985-86_Go Ahead Eagles-VVV_2-1_1985-12-07.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "f8bac0bd241d457fc6c626351f60650eb797b8a4fb9d7d7c703768d2e2077d25",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 413.9
+   },
+   "datum": "1985-12-07",
+   "bijschrift": "Wedstrijdbeelden (6 min. 54) van Go Ahead Eagles – VVV (2-1), competitie, 7 december 1985.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1985-12-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3373",
+   "opslag": "r2",
+   "bestand": "web/b3373.mp4",
+   "thumb": "thumb/b3373.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1985-86_MVV-VVV_3-1_1985-10-05.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "4a11e086e29dc30bf7bb61c85713db293aba7d0ea4d4fd03030ed99627d9421d",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 390.4
+   },
+   "datum": "1985-10-05",
+   "bijschrift": "Wedstrijdbeelden (6 min. 30) van MVV – VVV (3-1), competitie, 5 oktober 1985.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1985-10-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3374",
+   "opslag": "r2",
+   "bestand": "web/b3374.mp4",
+   "thumb": "thumb/b3374.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1985-86_PSV-VVV_3-0_1985-10-26.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "f0477f2ee3763971d46b5c03dae6ac697b716ffe811cc041bf48752bd05ff449",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 689.0
+   },
+   "datum": "1985-10-26",
+   "bijschrift": "Wedstrijdbeelden (11 min. 29) van PSV – VVV (3-0), competitie, 26 oktober 1985.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1985-10-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3375",
+   "opslag": "r2",
+   "bestand": "web/b3375.mp4",
+   "thumb": "thumb/b3375.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1985-86_Sparta-VVV_1-3_1985-09-22.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "86b91398ad6a4204cdb306c849884d687bba978566e06942384258cc57f7df8c",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 225.4
+   },
+   "datum": "1985-09-22",
+   "bijschrift": "Wedstrijdbeelden (3 min. 45) van Sparta – VVV (1-3), competitie, 22 september 1985.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1985-09-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3376",
+   "opslag": "r2",
+   "bestand": "web/b3376.mp4",
+   "thumb": "thumb/b3376.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1985-86_VVV-Ajax_1-4_1986-04-20.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "89a23845475d657f4fffcf2d599633afd672cff3757f576e48e51898d9769822",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 464.4
+   },
+   "datum": "1986-04-20",
+   "bijschrift": "Wedstrijdbeelden (7 min. 44) van VVV – Ajax (1-4), competitie, 20 april 1986.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1986-04-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3377",
+   "opslag": "r2",
+   "bestand": "web/b3377.mp4",
+   "thumb": "thumb/b3377.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1985-86_VVV-FC Den Bosch_3-1_1986-03-16.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "b1db6f65a41dab9c1a39133e1ed8fd8a8e12950778cf81a5c8600f20f24e9e2d",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 351.4
+   },
+   "datum": "1986-03-16",
+   "bijschrift": "Wedstrijdbeelden (5 min. 51) van VVV – FC Den Bosch (3-1), competitie, 16 maart 1986.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1986-03-16"
+    },
+    {
+     "type": "seizoen",
+     "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3378",
+   "opslag": "r2",
+   "bestand": "web/b3378.mp4",
+   "thumb": "thumb/b3378.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1985-86_VVV-FC Utrecht_1-0_1985-12-22.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "2e8f661861105cb4d066c418f290dc45e5a7fc47ac5e618cb43b88a217aca4bc",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 279.7
+   },
+   "datum": "1985-12-22",
+   "bijschrift": "Wedstrijdbeelden (4 min. 40) van VVV – FC Utrecht (1-0), competitie, 22 december 1985.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1985-12-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3379",
+   "opslag": "r2",
+   "bestand": "web/b3379.mp4",
+   "thumb": "thumb/b3379.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1985-86_VVV-Feyenoord_0-1_1985-08-18.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "83ee28bd41909bb4d55110dd897ced0f194c6ce50d63118ba095039d43fd7641",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 705.7
+   },
+   "datum": "1985-08-18",
+   "bijschrift": "Wedstrijdbeelden (11 min. 46) van VVV – Feyenoord (0-1), competitie, 18 augustus 1985.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1985-08-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3380",
+   "opslag": "r2",
+   "bestand": "web/b3380.mp4",
+   "thumb": "thumb/b3380.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1985-86_VVV-NEC_0-3_1986-05-03.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "1457b051bdd782002ab4e924549de0b99aefd1388f9be39c1fa176b1e61ad856",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 471.5
+   },
+   "datum": "1986-05-03",
+   "bijschrift": "Wedstrijdbeelden (7 min. 51) van VVV – NEC (0-3), competitie, 3 mei 1986.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1986-05-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3381",
+   "opslag": "r2",
+   "bestand": "web/b3381.mp4",
+   "thumb": "thumb/b3381.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1985-86_VVV-PSV_0-3_1986-04-12.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "01e6fd27b617b17decf9ca7245aeb2f309926bc6c4845f6e583267654f1e220e",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 484.8
+   },
+   "datum": "1986-04-12",
+   "bijschrift": "Wedstrijdbeelden (8 min. 05) van VVV – PSV (0-3), competitie, 12 april 1986.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1986-04-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3382",
+   "opslag": "r2",
+   "bestand": "web/b3382.mp4",
+   "thumb": "thumb/b3382.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1985-86_VVV-Roda JC_2-1_1985-11-30.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "859a0c0587bcf9603de376b8e13309197a7628e54c8c1f7cf2ff564fbec65c1f",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 469.4
+   },
+   "datum": "1985-11-30",
+   "bijschrift": "Wedstrijdbeelden (7 min. 49) van VVV – Roda JC (2-1), competitie, 30 november 1985.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1985-11-30"
+    },
+    {
+     "type": "seizoen",
+     "id": "1985-1986"
+    }
+   ]
+  },
+  {
+   "id": "b3383",
+   "opslag": "r2",
+   "bestand": "web/b3383.mp4",
+   "thumb": "thumb/b3383.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1986-87_FC Den Bosch-VVV_1-1_1986-12-14_goal Stan Valckx in HD.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "1066271ed91009b2cb9f3a3dfe5628a17eecb5e109bbb8692a63fa210ebd7330",
+   "formaat": {
+    "breed": 1440,
+    "hoog": 1080,
+    "duur_s": 42.2
+   },
+   "datum": "1986-12-14",
+   "bijschrift": "Het doelpunt van Stan Valckx (0-1) in FC Den Bosch – VVV (1-1), competitie, 14 december 1986; beelden in hoge kwaliteit (42 sec.).",
+   "bron": "Televisiebeelden, vermoedelijk Nederlands Instituut voor Beeld & Geluid",
+   "status": "wacht_op_rechten",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1986-12-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    },
+    {
+     "type": "persoon",
+     "id": "stan-valckx"
+    }
+   ]
+  },
+  {
+   "id": "b3384",
+   "opslag": "r2",
+   "bestand": "web/b3384.mp4",
+   "thumb": "thumb/b3384.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1986-87_FC Twente-VVV nacompetitie_1-2_1987-06-28.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "039b5cdf3f7cf23c9693c9b01d26a5f233d72b7473da6fd4f70744fcfb04083d",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 18.2
+   },
+   "datum": "1987-06-28",
+   "bijschrift": "Fragment (18 sec.) van FC Twente – VVV (1-2), nacompetitie, 28 juni 1987.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-06-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3385",
+   "opslag": "r2",
+   "bestand": "web/b3385.mp4",
+   "thumb": "thumb/b3385.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1986-87_Fortuna Sittard-VVV_0-0_1986-09-27.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "b0925cfc330345e06e7a7441a376d8f44c128f431534ecc4288093e5d36250fa",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 47.7
+   },
+   "datum": "1986-09-27",
+   "bijschrift": "Fragment (48 sec.) van Fortuna Sittard – VVV (0-0), competitie, 27 september 1986.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1986-09-27"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3386",
+   "opslag": "r2",
+   "bestand": "web/b3386.mp4",
+   "thumb": "thumb/b3386.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1986-87_KACM Marrakech-VVV oefen_1-2_1987-01-15.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "b228f425a2fe45f4ad353b01c12e4d7310b9f8c0b5990bd50954579d79e17057",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 803.2
+   },
+   "datum": "1987-01-15",
+   "bijschrift": "Wedstrijdbeelden (13 min. 23) van KACM Marrakech – VVV (1-2), oefenduel, 15 januari 1987.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-01-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3387",
+   "opslag": "r2",
+   "bestand": "web/b3387.mp4",
+   "thumb": "thumb/b3387.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1986-87_Raja Casablanca-VVV oefen_1-1_1987-01-20.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "b3910ed335eea2e8a38256bf1dab3302bea16c3985018b062907f2e05124e03b",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 783.3
+   },
+   "datum": "1987-01-20",
+   "bijschrift": "Wedstrijdbeelden (13 min. 03) van Raja Casablanca – VVV (1-1), oefenduel, 20 januari 1987.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-01-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3388",
+   "opslag": "r2",
+   "bestand": "web/b3388.mp4",
+   "thumb": "thumb/b3388.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1986-87_Trainingskamp Marokko 1987_hele film.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "50073dab2c633ec86aaa357833878229715df603b702aa70bb7f683b9ccdcd5d",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 7284.2
+   },
+   "bijschrift": "Trainingskamp van VVV in Marokko, januari 1987: de hele film (2 uur 1 min.), met de oefenduels in Marrakech en Casablanca.",
+   "bron": "Privécollectie, herkomst nog aan te vullen",
+   "datum": "1987-01",
+   "tags": [
+    "historie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3389",
+   "opslag": "r2",
+   "bestand": "web/b3389.mp4",
+   "thumb": "thumb/b3389.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1986-87_VVV-Ajax_3-0_1987-02-15.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "261f68eecd809be4da974491df340783275d1cda9a34320923b1649304f09e90",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 522.1
+   },
+   "datum": "1987-02-15",
+   "bijschrift": "Wedstrijdbeelden (8 min. 42) van VVV – Ajax (3-0), competitie, 15 februari 1987.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-02-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3390",
+   "opslag": "r2",
+   "bestand": "web/b3390.mp4",
+   "thumb": "thumb/b3390.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1986-87_VVV-Ajax_3-0_1987-02-15_alle drie de goals.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "ece13c96c0d27f67f4068a2e1cb9bb0c45b780801ef30dd82d983882187298e7",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 180.0
+   },
+   "datum": "1987-02-15",
+   "bijschrift": "De drie doelpunten (3 min. 00) van VVV – Ajax (3-0), competitie, 15 februari 1987, in de sneeuw.",
+   "bron": "Televisiebeelden; zender nog aan te vullen",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-02-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3391",
+   "opslag": "r2",
+   "bestand": "web/b3391.mp4",
+   "thumb": "thumb/b3391.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1986-87_VVV-Ajax_3-0_1987-02-15_goal Stan Valckx in HD.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "9b86ab130c25ed2f2008cdc603a8a9ca946c2b84677174521ee8c33328fe48e6",
+   "formaat": {
+    "breed": 1440,
+    "hoog": 1080,
+    "duur_s": 56.3
+   },
+   "datum": "1987-02-15",
+   "bijschrift": "Het doelpunt van Stan Valckx (1-0) in VVV – Ajax (3-0), competitie, 15 februari 1987; beelden in hoge kwaliteit (56 sec.).",
+   "bron": "Televisiebeelden, vermoedelijk Nederlands Instituut voor Beeld & Geluid",
+   "status": "wacht_op_rechten",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-02-15"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    },
+    {
+     "type": "persoon",
+     "id": "stan-valckx"
+    }
+   ]
+  },
+  {
+   "id": "b3392",
+   "opslag": "r2",
+   "bestand": "web/b3392.mp4",
+   "thumb": "thumb/b3392.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1986-87_VVV-FC Groningen_4-2_1986-09-20.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "1772f62a66a3f3bf604f6c87ef069be800fd832759bdc4ede340ac2d06409930",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 589.2
+   },
+   "datum": "1986-09-20",
+   "bijschrift": "Wedstrijdbeelden (9 min. 49) van VVV – FC Groningen (4-2), competitie, 20 september 1986.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1986-09-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3393",
+   "opslag": "r2",
+   "bestand": "web/b3393.mp4",
+   "thumb": "thumb/b3393.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1986-87_VVV-Fortuna Sittard_1-1_1987-04-11.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "c947d0d5d6524572bfc73d6864370003287ba63cb7b717718f02926dd7ce71b5",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 311.8
+   },
+   "datum": "1987-04-11",
+   "bijschrift": "Wedstrijdbeelden (5 min. 12) van VVV – Fortuna Sittard (1-1), competitie, 11 april 1987.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-04-11"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3394",
+   "opslag": "r2",
+   "bestand": "web/b3394.mp4",
+   "thumb": "thumb/b3394.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1986-87_VVV-PSV_0-0_1986-12-07.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "e3667b752d475a9660add7d193d109c03ae641c14cd337a488afbf1c23207a7c",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 442.3
+   },
+   "datum": "1986-12-07",
+   "bijschrift": "Wedstrijdbeelden (7 min. 22) van VVV – PSV (0-0), competitie, 7 december 1986.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1986-12-07"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3395",
+   "opslag": "r2",
+   "bestand": "web/b3395.mp4",
+   "thumb": "thumb/b3395.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1986-87_VVV-Roda JC_0-4_1986-10-04.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "377c668291ff29993f96cfef190e70586d3a0347d2687c49cd2f11afa828d35a",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 528.0
+   },
+   "datum": "1986-10-04",
+   "bijschrift": "Wedstrijdbeelden (8 min. 48) van VVV – Roda JC (0-4), competitie, 4 oktober 1986.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1986-10-04"
+    },
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    }
+   ]
+  },
+  {
+   "id": "b3396",
+   "opslag": "r2",
+   "bestand": "web/b3396.mp4",
+   "thumb": "thumb/b3396.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1986-88_Vier goals van Stan Valckx voor VVV in HD.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "14fc74b800bf8eb8ca85a48ed12e3de5cd562751da898cc14267036c3b11c0d6",
+   "formaat": {
+    "breed": 1440,
+    "hoog": 1080,
+    "duur_s": 175.0
+   },
+   "bijschrift": "Vier goals van Stan Valckx voor VVV (2 min. 55): tegen Ajax (15 februari 1987), FC Den Bosch (14 december 1986), FC Volendam (10 april 1988) en Sparta (5 september 1987).",
+   "bron": "Televisiebeelden, vermoedelijk Nederlands Instituut voor Beeld & Geluid",
+   "status": "wacht_op_rechten",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1986-1987"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    },
+    {
+     "type": "persoon",
+     "id": "stan-valckx"
+    }
+   ]
+  },
+  {
+   "id": "b3397",
+   "opslag": "r2",
+   "bestand": "web/b3397.mp4",
+   "thumb": "thumb/b3397.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_Afscheidsfeest VVV.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "704d076030da89b8dedced92e0729f444cff69dc65d9084bbf55802942e03761",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 2376.8
+   },
+   "bijschrift": "Het afscheidsfeest van VVV, seizoen 1987-88 (39 min. 37).",
+   "bron": "Privécollectie, herkomst nog aan te vullen",
+   "tags": [
+    "historie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3398",
+   "opslag": "r2",
+   "bestand": "web/b3398.mp4",
+   "thumb": "thumb/b3398.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_Ajax-VVV_1-0_1988-04-02.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "c120924b9ab8803d3cb5c45cb8ca1e91a8463ea52894ec7a436fce54f651fa04",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 421.7
+   },
+   "datum": "1988-04-02",
+   "bijschrift": "Wedstrijdbeelden (7 min. 02) van Ajax – VVV (1-0), competitie, 2 april 1988.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-04-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3399",
+   "opslag": "r2",
+   "bestand": "web/b3399.mp4",
+   "thumb": "thumb/b3399.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_FC Groningen-VVV nacompetitie_0-0_1988-05-20.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "ea0c9a9c082c3a0c27a35b4c361907357522a389a0c32b12893f64d2c549cc66",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 403.1
+   },
+   "datum": "1988-05-20",
+   "bijschrift": "Wedstrijdbeelden (6 min. 43) van FC Groningen – VVV (0-0), nacompetitie, 20 mei 1988.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-05-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3400",
+   "opslag": "r2",
+   "bestand": "web/b3400.mp4",
+   "thumb": "thumb/b3400.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_FC Twente-VVV nacompetitie_2-1_1988-05-17.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "73079f726c2e4d3144a9bc66c48f9007d91f223d8c8603e1956831777a2341de",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 714.9
+   },
+   "datum": "1988-05-17",
+   "bijschrift": "Wedstrijdbeelden (11 min. 55) van FC Twente – VVV (2-1), nacompetitie, 17 mei 1988.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-05-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3401",
+   "opslag": "r2",
+   "bestand": "web/b3401.mp4",
+   "thumb": "thumb/b3401.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_FC Volendam-VVV_3-3_1988-04-10.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "d04bfbd3ca8d85961c814aee5823666a3ba4fef3ba996e309fc395d917ccf01b",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 440.2
+   },
+   "datum": "1988-04-10",
+   "bijschrift": "Wedstrijdbeelden (7 min. 20) van FC Volendam – VVV (3-3), competitie, 10 april 1988.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-04-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3402",
+   "opslag": "r2",
+   "bestand": "web/b3402.mp4",
+   "thumb": "thumb/b3402.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_FC Volendam-VVV_3-3_1988-04-10_goal Stan Valckx in HD.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "2897f2d8f29e6423f1f059c5f2a1dcd8acae2e14a0241cd8351aad74e2640f69",
+   "formaat": {
+    "breed": 1440,
+    "hoog": 1080,
+    "duur_s": 40.5
+   },
+   "datum": "1988-04-10",
+   "bijschrift": "Het doelpunt van Stan Valckx (2-1) in FC Volendam – VVV (3-3), competitie, 10 april 1988; beelden in hoge kwaliteit (41 sec.).",
+   "bron": "Televisiebeelden, vermoedelijk Nederlands Instituut voor Beeld & Geluid",
+   "status": "wacht_op_rechten",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-04-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    },
+    {
+     "type": "persoon",
+     "id": "stan-valckx"
+    }
+   ]
+  },
+  {
+   "id": "b3403",
+   "opslag": "r2",
+   "bestand": "web/b3403.mp4",
+   "thumb": "thumb/b3403.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_Fortuna Sittard-VVV_1-1_1987-10-31.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "0327a8125e10444dbf4e9f99dcd6db533ff56b7a2189acbe864cc87a21b1121e",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 306.7
+   },
+   "datum": "1987-10-31",
+   "bijschrift": "Wedstrijdbeelden (5 min. 07) van Fortuna Sittard – VVV (1-1), competitie, 31 oktober 1987.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-10-31"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3404",
+   "opslag": "r2",
+   "bestand": "web/b3404.mp4",
+   "thumb": "thumb/b3404.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_Roda JC-VVV beker_3-1_1988-04-26.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "eac6431676fb9b046b42a8b9196f05c67ef1fbd5775c21193c5529716aa5ec2b",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 592.9
+   },
+   "datum": "1988-04-26",
+   "bijschrift": "Wedstrijdbeelden (9 min. 53) van Roda JC – VVV (3-1), KNVB-beker, 26 april 1988.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-04-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3405",
+   "opslag": "r2",
+   "bestand": "web/b3405.mp4",
+   "thumb": "thumb/b3405.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_VVV op Sky Sport.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "238684d293bf5c1eba35ff50403a48b2a62ca5396fdabc47e80f1166b0455d98",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 700.2
+   },
+   "bijschrift": "VVV op de Engelse zender Sky Sports, seizoen 1987-88 (11 min. 40).",
+   "bron": "Sky Sports, uitzending op dvd",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3406",
+   "opslag": "r2",
+   "bestand": "web/b3406.mp4",
+   "thumb": "thumb/b3406.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_VVV-Ajax_3-1_1987-12-13.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "cc0798d8ddcb499c038c68416b78e7cf45e2ff77fba4f6fada5ae8f3ec2a1339",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 157.9
+   },
+   "datum": "1987-12-13",
+   "bijschrift": "Wedstrijdbeelden (2 min. 38) van VVV – Ajax (3-1), competitie, 13 december 1987.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-12-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3407",
+   "opslag": "r2",
+   "bestand": "web/b3407.mp4",
+   "thumb": "thumb/b3407.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_VVV-Ajax_3-1_1987-12-13_lange samenvatting.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "fd1147e9e7f70d05b7502292e8d689b7bb5c51e07b00166afdc9467fda192948",
+   "formaat": {
+    "breed": 320,
+    "hoog": 240,
+    "duur_s": 667.6
+   },
+   "datum": "1987-12-13",
+   "bijschrift": "Uitgebreide samenvatting (11 min. 08) van VVV – Ajax (3-1), competitie, 13 december 1987, met presentatie vanuit de studio.",
+   "bron": "Televisiebeelden NOS",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-12-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3408",
+   "opslag": "r2",
+   "bestand": "web/b3408.mp4",
+   "thumb": "thumb/b3408.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_VVV-FC Groningen_1-0_1988-01-23.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "370e3cadb9f84d2b241897c0baa3550a1fbfedc06dd5cacfb0d80467f70a18bb",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 6.6
+   },
+   "datum": "1988-01-23",
+   "bijschrift": "Fragment (7 sec.) van VVV – FC Groningen (1-0), competitie, 23 januari 1988.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-01-23"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3409",
+   "opslag": "r2",
+   "bestand": "web/b3409.mp4",
+   "thumb": "thumb/b3409.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_VVV-FC Twente nacompetitie_4-1_1988-05-26.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "61fd9feba5c52f0293c986d07c6a732ba3dcf5df9a16d9bcdbb5e4e995b3aa84",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 660.6
+   },
+   "datum": "1988-05-26",
+   "bijschrift": "Wedstrijdbeelden (11 min. 01) van VVV – FC Twente (4-1), nacompetitie, 26 mei 1988.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-05-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3410",
+   "opslag": "r2",
+   "bestand": "web/b3410.mp4",
+   "thumb": "thumb/b3410.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_VVV-FC Twente_0-0_1988-03-12.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "5e337398136d26d6331634d2603bfeacce86927f476a5556402edff6517c7e95",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 400.9
+   },
+   "datum": "1988-03-12",
+   "bijschrift": "Wedstrijdbeelden (6 min. 41) van VVV – FC Twente (0-0), competitie, 12 maart 1988.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-03-12"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3411",
+   "opslag": "r2",
+   "bestand": "web/b3411.mp4",
+   "thumb": "thumb/b3411.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_VVV-Feyenoord beker_2-1_1988-04-13.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "cfd4842afbdce2d2246a81380384e398fe799bb7cec18f3b1cb8f1a66900d63b",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 470.7
+   },
+   "datum": "1988-04-13",
+   "bijschrift": "Wedstrijdbeelden (7 min. 51) van VVV – Feyenoord (2-1), KNVB-beker, 13 april 1988.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-04-13"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3412",
+   "opslag": "r2",
+   "bestand": "web/b3412.mp4",
+   "thumb": "thumb/b3412.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_VVV-Feyenoord_2-0_1988-05-01.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "9c841d3ff4cbd4764762623115c6a0c44213ffd279ce755d618c605b54d0bfe8",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 548.5
+   },
+   "datum": "1988-05-01",
+   "bijschrift": "Wedstrijdbeelden (9 min. 08) van VVV – Feyenoord (2-0), competitie, 1 mei 1988.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-05-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3413",
+   "opslag": "r2",
+   "bestand": "web/b3413.mp4",
+   "thumb": "thumb/b3413.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_VVV-PEC Zwolle_5-0_1987-12-18.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "e12d88cb351bb95c3d1a37ffadccb38ed301f905e44736ba935adcf589edb5fc",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 555.6
+   },
+   "datum": "1987-12-18",
+   "bijschrift": "Wedstrijdbeelden (9 min. 16) van VVV – PEC Zwolle (5-0), competitie, 18 december 1987.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-12-18"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3414",
+   "opslag": "r2",
+   "bestand": "web/b3414.mp4",
+   "thumb": "thumb/b3414.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_VVV-PSV_0-1_1987-09-20.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "8b1678e965f674f7aafef5a493f3bace23703399586060e258236e167e826d19",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 705.4
+   },
+   "datum": "1987-09-20",
+   "bijschrift": "Wedstrijdbeelden (11 min. 45) van VVV – PSV (0-1), competitie, 20 september 1987.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-09-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3415",
+   "opslag": "r2",
+   "bestand": "web/b3415.mp4",
+   "thumb": "thumb/b3415.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_VVV-Sparta_2-1_1987-09-05.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "49a37862a50b0be49f9360bb5c63483d71d4e359f7dbd94805bb3122b7b80913",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 505.2
+   },
+   "datum": "1987-09-05",
+   "bijschrift": "Wedstrijdbeelden (8 min. 25) van VVV – Sparta (2-1), competitie, 5 september 1987.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-09-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3416",
+   "opslag": "r2",
+   "bestand": "web/b3416.mp4",
+   "thumb": "thumb/b3416.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_VVV-Sparta_2-1_1987-09-05_goal Stan Valckx in HD.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "2db0697533ccacb393bcee8ddb70962f2e489671bd1b5f5369fabaa7fc342108",
+   "formaat": {
+    "breed": 1440,
+    "hoog": 1080,
+    "duur_s": 35.8
+   },
+   "datum": "1987-09-05",
+   "bijschrift": "Het doelpunt van Stan Valckx (1-1) in VVV – Sparta (2-1), competitie, 5 september 1987; beelden in hoge kwaliteit (36 sec.).",
+   "bron": "Televisiebeelden, vermoedelijk Nederlands Instituut voor Beeld & Geluid",
+   "status": "wacht_op_rechten",
+   "tags": [
+    "doelpunt",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1987-09-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    },
+    {
+     "type": "persoon",
+     "id": "stan-valckx"
+    }
+   ]
+  },
+  {
+   "id": "b3417",
+   "opslag": "r2",
+   "bestand": "web/b3417.mp4",
+   "thumb": "thumb/b3417.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1987-88_VVV-Willem II nacompetitie_1-0_1988-05-14.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "7f8664614b625d1a2bd0d0548388577e8300c1eb001abcf94999e38154f65843",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 584.5
+   },
+   "datum": "1988-05-14",
+   "bijschrift": "Wedstrijdbeelden (9 min. 45) van VVV – Willem II (1-0), nacompetitie, 14 mei 1988.",
+   "bron": "Televisiebeelden, van dvd; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-05-14"
+    },
+    {
+     "type": "seizoen",
+     "id": "1987-1988"
+    }
+   ]
+  },
+  {
+   "id": "b3418",
+   "opslag": "r2",
+   "bestand": "web/b3418.mp4",
+   "thumb": "thumb/b3418.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1988-89_Feyenoord-VVV_2-2_1988-11-02.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "fa56f9585ec0c3a4e3e333b6602d472444db2af7d0630c5d4e5261253cb70945",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 31.9
+   },
+   "datum": "1988-11-02",
+   "bijschrift": "Fragment (32 sec.) van Feyenoord – VVV (2-2), competitie, 2 november 1988.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-11-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "1988-1989"
+    }
+   ]
+  },
+  {
+   "id": "b3419",
+   "opslag": "r2",
+   "bestand": "web/b3419.mp4",
+   "thumb": "thumb/b3419.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1988-89_VVV-Roda JC_2-2_1988-08-20.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "23ba3d4f3f2211b0976769201ff71a649d512ad54dbce71ad172adf860dd45fe",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 20.8
+   },
+   "datum": "1988-08-20",
+   "bijschrift": "Fragment (21 sec.) van VVV – Roda JC (2-2), competitie, 20 augustus 1988.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1988-08-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "1988-1989"
+    }
+   ]
+  },
+  {
+   "id": "b3420",
+   "opslag": "r2",
+   "bestand": "web/b3420.mp4",
+   "thumb": "thumb/b3420.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1989-90_VVV-AZ_4-3_1989-08-26.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "f89347c0ea526270a784fe2922a1219736af63ba4fa2d396008f1c8f254c410e",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 9.3
+   },
+   "datum": "1989-08-26",
+   "bijschrift": "Fragment (9 sec.) van VVV – AZ (4-3), competitie, 26 augustus 1989.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1989-08-26"
+    },
+    {
+     "type": "seizoen",
+     "id": "1989-1990"
+    }
+   ]
+  },
+  {
+   "id": "b3421",
+   "opslag": "r2",
+   "bestand": "web/b3421.mp4",
+   "thumb": "thumb/b3421.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1989-90_VVV-FC Emmen_5-2_1989-10-21.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "0a7f45fc9db57b5e1fdb18895eb3c95d55055b7d741637446991775eac9b65cf",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 59.7
+   },
+   "datum": "1989-10-21",
+   "bijschrift": "Fragment (1 min. 00) van VVV – FC Emmen (5-2), competitie, 21 oktober 1989.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1989-10-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "1989-1990"
+    }
+   ]
+  },
+  {
+   "id": "b3422",
+   "opslag": "r2",
+   "bestand": "web/b3422.mp4",
+   "thumb": "thumb/b3422.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1989-90_VVV-SC Heerenveen_4-4_1990-04-21.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "4e6231c0c72da8f484faf0b449f48c67770dd6ee41fbf06b6a9f7a9d6c5a5d8a",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 44.0
+   },
+   "datum": "1990-04-21",
+   "bijschrift": "Fragment (44 sec.) van VVV – SC Heerenveen (4-4), competitie, 21 april 1990.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1990-04-21"
+    },
+    {
+     "type": "seizoen",
+     "id": "1989-1990"
+    }
+   ]
+  },
+  {
+   "id": "b3423",
+   "opslag": "r2",
+   "bestand": "web/b3423.mp4",
+   "thumb": "thumb/b3423.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1990-91_VVV-FC Wageningen_3-1_1990-09-22.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "15d9009386f128e837a3a832a982246c6057f129a31365d057acd34d14ce1ed0",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 38.8
+   },
+   "datum": "1990-09-22",
+   "bijschrift": "Fragment (39 sec.) van VVV – FC Wageningen (3-1), competitie, 22 september 1990.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1990-09-22"
+    },
+    {
+     "type": "seizoen",
+     "id": "1990-1991"
+    }
+   ]
+  },
+  {
+   "id": "b3424",
+   "opslag": "r2",
+   "bestand": "web/b3424.mp4",
+   "thumb": "thumb/b3424.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1990-91_VVV-PEC Zwolle_5-0_1991-05-01.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "6ce755ed1733ae37a2463d0d9f119f4946c2c2fb7ab94d0f2c3bb462052b0a84",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 43.8
+   },
+   "datum": "1991-05-01",
+   "bijschrift": "Fragment (44 sec.) van VVV – PEC Zwolle (5-0), competitie, 1 mei 1991.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-05-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "1990-1991"
+    }
+   ]
+  },
+  {
+   "id": "b3425",
+   "opslag": "r2",
+   "bestand": "web/b3425.mp4",
+   "thumb": "thumb/b3425.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1990-91_VVV-SC Veendam_6-1_1991-04-20.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "f5952ff053964b5934b3174b8f2a92e28b1ae78e774f70683193d550ccd68341",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 54.5
+   },
+   "datum": "1991-04-20",
+   "bijschrift": "Fragment (55 sec.) van VVV – SC Veendam (6-1), competitie, 20 april 1991.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-04-20"
+    },
+    {
+     "type": "seizoen",
+     "id": "1990-1991"
+    }
+   ]
+  },
+  {
+   "id": "b3426",
+   "opslag": "r2",
+   "bestand": "web/b3426.mp4",
+   "thumb": "thumb/b3426.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1991-92_FC Den Haag-VVV_2-2_1991-11-24.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "b3d3fec2793744594d7f58119306411a6f349e35351e9e112cd3405310335e63",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 16.2
+   },
+   "datum": "1991-11-24",
+   "bijschrift": "Fragment (16 sec.) van FC Den Haag – VVV (2-2), competitie, 24 november 1991.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1991-11-24"
+    },
+    {
+     "type": "seizoen",
+     "id": "1991-1992"
+    }
+   ]
+  },
+  {
+   "id": "b3427",
+   "opslag": "r2",
+   "bestand": "web/b3427.mp4",
+   "thumb": "thumb/b3427.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1991-92_VVV-FC Den Haag_2-1_1992-05-03.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "610ce0ec3b092bc5a3a36d939fb2bedb30ab110ef16c0338268013b732c00747",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 14.2
+   },
+   "datum": "1992-05-03",
+   "bijschrift": "Fragment (14 sec.) van VVV – FC Den Haag (2-1), competitie, 3 mei 1992.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1992-05-03"
+    },
+    {
+     "type": "seizoen",
+     "id": "1991-1992"
+    }
+   ]
+  },
+  {
+   "id": "b3428",
+   "opslag": "r2",
+   "bestand": "web/b3428.mp4",
+   "thumb": "thumb/b3428.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1992-93_Kampioensfeest 1993.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "6718edfb7d782a8740b776912bd80773a04792054adacf0c14a983e0b728fa07",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 86.6
+   },
+   "bijschrift": "Kampioensfeest 1993 (1 min. 27): supporters op het veld van De Koel en feest in de kleedkamer.",
+   "bron": "Televisiebeelden; zender nog aan te vullen",
+   "datum": "1993",
+   "tags": [
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "1992-1993"
+    }
+   ]
+  },
+  {
+   "id": "b3429",
+   "opslag": "r2",
+   "bestand": "web/b3429.mp4",
+   "thumb": "thumb/b3429.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1992-93_VVV-De Graafschap_6-3_1993-01-10.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "65098153ba63ff05933fce542601d533299d4b4bd8b2acfec598d0c77bd19c59",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 46.3
+   },
+   "datum": "1993-01-10",
+   "bijschrift": "Fragment (46 sec.) van VVV – De Graafschap (6-3), competitie, 10 januari 1993.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-01-10"
+    },
+    {
+     "type": "seizoen",
+     "id": "1992-1993"
+    }
+   ]
+  },
+  {
+   "id": "b3430",
+   "opslag": "r2",
+   "bestand": "web/b3430.mp4",
+   "thumb": "thumb/b3430.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1992-93_VVV-FC Emmen_6-0_1993-02-05.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "37272ac28640ed5d4a5d5741a96ca7de27bfa2ecfc6a9cba05a9bd58613a7c9c",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 44.2
+   },
+   "datum": "1993-02-05",
+   "bijschrift": "Fragment (44 sec.) van VVV – FC Emmen (6-0), competitie, 5 februari 1993.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-02-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1992-1993"
+    }
+   ]
+  },
+  {
+   "id": "b3431",
+   "opslag": "r2",
+   "bestand": "web/b3431.mp4",
+   "thumb": "thumb/b3431.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1993-94_FC Groningen-VVV_0-3_1993-09-05.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "83c26f214a5b2745d4b51135f3eb11b0d0fbc596de07c6f245d67d4510908a3a",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 21.8
+   },
+   "datum": "1993-09-05",
+   "bijschrift": "Fragment (22 sec.) van FC Groningen – VVV (0-3), competitie, 5 september 1993.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-09-05"
+    },
+    {
+     "type": "seizoen",
+     "id": "1993-1994"
+    }
+   ]
+  },
+  {
+   "id": "b3432",
+   "opslag": "r2",
+   "bestand": "web/b3432.mp4",
+   "thumb": "thumb/b3432.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1993-94_FC Utrecht-VVV_2-3_1994-04-17.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "b79ea30a732f0a8069b1a99e9af7eb9f96366fc40c9f71b5a7eae6a1c16f6497",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 23.8
+   },
+   "datum": "1994-04-17",
+   "bijschrift": "Fragment (24 sec.) van FC Utrecht – VVV (2-3), competitie, 17 april 1994.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1994-04-17"
+    },
+    {
+     "type": "seizoen",
+     "id": "1993-1994"
+    }
+   ]
+  },
+  {
+   "id": "b3433",
+   "opslag": "r2",
+   "bestand": "web/b3433.mp4",
+   "thumb": "thumb/b3433.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/1993-94_VVV-FC Volendam_2-0_1993-08-28.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "2eccdc2047d080b27ba816865ff2bf6c341606ecd583b434b216ab4f7869f933",
+   "formaat": {
+    "breed": 732,
+    "hoog": 576,
+    "duur_s": 25.2
+   },
+   "datum": "1993-08-28",
+   "bijschrift": "Fragment (25 sec.) van VVV – FC Volendam (2-0), competitie, 28 augustus 1993.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "1993-08-28"
+    },
+    {
+     "type": "seizoen",
+     "id": "1993-1994"
+    }
+   ]
+  },
+  {
+   "id": "b3434",
+   "opslag": "r2",
+   "bestand": "web/b3434.mp4",
+   "thumb": "thumb/b3434.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/2008-09_Keisuke Honda bij de promotie van 2009.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "3b7263049c3950ac540149919c889835ff9d3d3166c77c8d41e724f7dd341485",
+   "formaat": {
+    "breed": 1024,
+    "hoog": 576,
+    "duur_s": 155.5
+   },
+   "bijschrift": "Keisuke Honda in het kampioensjaar 2008-09 (2 min. 36): doelpunten en interviews.",
+   "bron": "Televisiebeelden Limburg Live, april 2009",
+   "datum": "2009",
+   "tags": [
+    "kampioenschap",
+    "interview",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    },
+    {
+     "type": "persoon",
+     "id": "keisuke-honda"
+    }
+   ]
+  },
+  {
+   "id": "b3435",
+   "opslag": "r2",
+   "bestand": "web/b3435.mp4",
+   "thumb": "thumb/b3435.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/2008-09_Seizoensoverzicht promotie 2009.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "51f7ecd1e18836b8c7bfb0a60cef650d2611e7b6a3ac5b43f3a42c059842df6d",
+   "formaat": {
+    "breed": 1024,
+    "hoog": 576,
+    "duur_s": 248.0
+   },
+   "bijschrift": "Terugblik op het kampioensseizoen 2008-09 (4 min. 08), met doelpunten en interviews.",
+   "bron": "Televisiebeelden Limburg Live, april 2009",
+   "datum": "2009",
+   "tags": [
+    "seizoensoverzicht",
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3436",
+   "opslag": "r2",
+   "bestand": "web/b3436.mp4",
+   "thumb": "thumb/b3436.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/2008-09_VVV kampioen 2009.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "d736262ed9b48f1e85b3e142b457af17ff4bb9cf2e0f0f6f0318673f648e37aa",
+   "formaat": {
+    "breed": 1024,
+    "hoog": 576,
+    "duur_s": 2722.2
+   },
+   "bijschrift": "VVV-Venlo kampioen 2009: film over het kampioenschap van de eerste divisie (45 min. 22).",
+   "bron": "Privécollectie, van dvd; maker nog aan te vullen",
+   "datum": "2009",
+   "tags": [
+    "documentaire",
+    "kampioenschap",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "seizoen",
+     "id": "2008-2009"
+    }
+   ]
+  },
+  {
+   "id": "b3437",
+   "opslag": "r2",
+   "bestand": "web/b3437.mp4",
+   "thumb": "thumb/b3437.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/2009-10_PSV-VVV_3-3_2009-08-02.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "116bbc73712b1500d74a635d9c433c43faca8c5b1d34f959847c1fb1c1e97b76",
+   "formaat": {
+    "breed": 1024,
+    "hoog": 576,
+    "duur_s": 372.5
+   },
+   "datum": "2009-08-02",
+   "bijschrift": "Wedstrijdbeelden (6 min. 13) van PSV – VVV-Venlo (3-3), competitie, 2 augustus 2009.",
+   "bron": "Televisiebeelden; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2009-08-02"
+    },
+    {
+     "type": "seizoen",
+     "id": "2009-2010"
+    }
+   ]
+  },
+  {
+   "id": "b3438",
+   "opslag": "r2",
+   "bestand": "web/b3438.mp4",
+   "thumb": "thumb/b3438.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/2010-11_VVV-Feyenoord_3-2_2011-05-01.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "563e681166ece4e85920d8b4763d85ece4846a6764d0eee908e071f366fb8acf",
+   "formaat": {
+    "breed": 1024,
+    "hoog": 576,
+    "duur_s": 299.8
+   },
+   "datum": "2011-05-01",
+   "bijschrift": "Wedstrijdbeelden (5 min. 00) van VVV-Venlo – Feyenoord (3-2), competitie, 1 mei 2011.",
+   "bron": "Televisiebeelden; zender nog aan te vullen",
+   "tags": [
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "wedstrijd",
+     "id": "2011-05-01"
+    },
+    {
+     "type": "seizoen",
+     "id": "2010-2011"
+    }
+   ]
+  },
+  {
+   "id": "b3439",
+   "opslag": "r2",
+   "bestand": "web/b3439.mp4",
+   "thumb": "thumb/b3439.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/Echte prof_Wouter en Koelie.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "d5afbd2850b837b0e8e128bed326930936155d029cc14ce2a80bd9091c531203",
+   "formaat": {
+    "breed": 1024,
+    "hoog": 576,
+    "duur_s": 354.5
+   },
+   "bijschrift": "Wouter en Koelie: \"Echte prof\" (5 min. 54).",
+   "bron": "Privécollectie, herkomst nog aan te vullen",
+   "tags": [
+    "clubtv",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
+  },
+  {
+   "id": "b3440",
+   "opslag": "r2",
+   "bestand": "web/b3440.mp4",
+   "thumb": "thumb/b3440.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/Historische beelden VVV 1954-1994.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "6cb541d2f237dec4a7e509e8c989d487d2229c6d83186e8956190683fcb6bd1f",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 892.4
+   },
+   "bijschrift": "Compilatie \"Historische beelden VVV 1954-1994\" (14 min. 52): fragmenten uit veertig jaar VVV.",
+   "bron": "Compilatie \"Historische beelden VVV 1954-1994\"",
+   "tags": [
+    "historie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
+  },
+  {
+   "id": "b3441",
+   "opslag": "r2",
+   "bestand": "web/b3441.mp4",
+   "thumb": "thumb/b3441.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/Jaren 20_VVV_wedstrijd onbekend (Stadsarchief).mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "5c611bf278298a7d2625ff021133b94b965ec4590559501eaa214b59ecb5f940",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 260.4
+   },
+   "bijschrift": "Filmbeelden (4 min. 20) van een wedstrijd van VVV in de jaren twintig; welke wedstrijd is nog niet bekend.",
+   "bron": "Stadsarchief Venlo",
+   "tags": [
+    "historie",
+    "wedstrijdbeelden",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "club",
+     "id": "VVV-Venlo"
+    }
+   ]
+  },
+  {
+   "id": "b3442",
+   "opslag": "r2",
+   "bestand": "web/b3442.mp4",
+   "thumb": "thumb/b3442.jpg",
+   "soort": "video",
+   "aangeleverd_als": "Video voor Cloudflare/Stan Valckx_Beeldwerk.mp4",
+   "toegevoegd": "2026-12-23",
+   "sha256": "c6b2a2b2f63a5b4ac4e70dfe019e0ca2f77302e9da043b73977e8ed928c6dfea",
+   "formaat": {
+    "breed": 768,
+    "hoog": 576,
+    "duur_s": 7106.1
+   },
+   "bijschrift": "Beeldverzameling over de loopbaan van Stan Valckx (1 uur 58 min.).",
+   "bron": "Privécollectie, herkomst nog aan te vullen",
+   "tags": [
+    "historie",
+    "VVV-Venlo"
+   ],
+   "koppelingen": [
+    {
+     "type": "persoon",
+     "id": "stan-valckx"
     }
    ]
   }
