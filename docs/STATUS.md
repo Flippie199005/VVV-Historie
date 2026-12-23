@@ -1981,6 +1981,12 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Teruggetrokken en terugverwijzing (23-12-2026, besluit Dave 22-12-2026; Af-punten van C): bij `teruggetrokken` staat op de
+  wedstrijdpagina " · VVV trok zich terug" achter de soort en in de wedstrijdlijsten een kleine tag "teruggetrokken"; het duel telt als
+  nederlaag (verliesbolletje en filter blijven). Het overgespeelde duel linkt terug: "Overgespeeld: overspeling van het gestaakte duel van
+  <datum>" (1956-12-26, 1968-04-07, 1993-05-12, 2018-12-06). Met een veld `restant: true` bij het gestaakte duel wordt dat "Restant:
+  restant van het gestaakte duel van …" (en op het gestaakte duel "restant gespeeld op"); dat veld bestaat nog niet, zie Klaar voor
+  andere chat. Controles in `test_claude.js`. BUILD 2026-12-23-1.
 - Deelpagina's 1954-55 los van de ploegnaam (22-12-2026, melding A, voorbereiding op "Sportclub VVV '03"): de duels van een deel komen
   nu alleen uit `seizoen_delen[s][].wedstrijden` (wid's); de regel met `x.ploeg==='VVV'` is weg. Voor en na: NBVB 12, KNVB-najaar 13,
   KNVB 28 duels, identiek, ook met de KNVB-ploeg in het geheugen hernoemd naar "Sportclub VVV '03". Test per deel in `test_claude.js`
@@ -2158,6 +2164,9 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 - Niets.
 
 **Klaar voor andere chat**
+- **C – restant 1993 (23-12-2026):** Heracles Almelo 9-5-1993 is na rust niet hervat; 12-5-1993 was het restant (`gestaakte_duels.json`
+  `_bron`). Graag een optioneel veld `restant: true` op het gestaakte duel in `data.json` (DATAMODEL). De site toont dan "restant van het
+  gestaakte duel" i.p.v. "overspeling"; de code staat er al.
 - **A/B – functies van clubmensen (wens Dave 16-12-2026, schema klaar):** `staff[].rollen` = lijst `{rol, f, s}` (functie als vrije tekst in
   vaste schrijfwijze, soort Z/B/S, seizoenen in die functie) en soort `f: "S"` (ondersteunende staf) bestaan nu: `club.txt` heeft de functie
   "Ondersteunende staf" en een optionele 15e kolom `rollen` (`secretaris|B|1974-1975,1975-1976 ;; voorzitter|Z|1976-1977`); DATAMODEL, *Clubmens*.

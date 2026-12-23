@@ -337,6 +337,13 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
     const got=[...nw.document.querySelectorAll('#main tr[data-href^="#/wedstrijd/"]')].map(t=>t.getAttribute('data-href').split('/').pop()).sort();
     const exp=DD.matches.filter(m=>(y.wedstrijden||[]).includes(m.wid)).map(m=>m.wid).sort();
     ok(got.length>0&&got.join()===exp.join()&&txt(nw,'#main').includes(y.ploeg),'deel '+y.deel+': '+got.length+' duels uit wedstrijden, ploeg '+y.ploeg)}
+  // teruggetrokken (besluit Dave 22-12-2026): label bij de soort en klein in de lijst; telt als nederlaag (bolletje blijft)
+  for(const t of DD.matches.filter(x=>x.teruggetrokken)){const wid=t.wid||t.d;await go(nw,'#/wedstrijd/'+wid);ok(/Soort\s*\S.*· VVV trok zich terug/.test(txt(nw,'dl.info')),'teruggetrokken '+wid+': label bij de soort');
+    const sn=t.s||((y,mo)=>mo>=7?y+'-'+(y+1):(y-1)+'-'+y)(+t.d.slice(0,4),+t.d.slice(5,7));await go(nw,'#/seizoen/'+sn);const tr=nw.document.querySelector(`#main tr[data-href="#/wedstrijd/${wid}"]`);
+    ok(tr&&/teruggetrokken/.test(tr.textContent)&&(t.gf==null||t.gf>=t.ga||tr.querySelector('.res.V')),'teruggetrokken '+wid+': tag en verliesbolletje in de lijst')}
+  // terugverwijzing van het overgespeelde duel (of restant) naar het gestaakte duel
+  for(const g of DD.matches.filter(x=>x.gestaakt&&x.overgespeeld)){await go(nw,'#/wedstrijd/'+g.overgespeeld);const inf=txt(nw,'dl.info');
+    ok(nw.document.querySelector(`dl.info a[href="#/wedstrijd/${g.wid||g.d}"]`)&&(g.restant?/restant van het gestaakte duel/:/overspeling van het gestaakte duel/).test(inf),'terugverwijzing '+g.overgespeeld+' → '+(g.wid||g.d))}
   // oefenduelen in grijs
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));
