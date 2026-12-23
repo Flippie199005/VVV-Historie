@@ -302,7 +302,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   {const G=DD.matches.filter(x=>x.gestaakt);ok(G.length>=4,'gestaakte duels in data.json: '+G.length);
    for(const g of G){const wid=g.wid||g.d;await go(nw,'#/wedstrijd/'+wid);const inf=txt(nw,'dl.info');
      ok(/Soort\s*\S.*· gestaakt/.test(inf)&&!/Niet meegeteld/i.test(inf)&&/gestaakt/.test(txt(nw,'.rl.k')),'gestaakt '+wid+': soort en oormerk');
-     if(g.overgespeeld)ok(nw.document.querySelector(`dl.info a[href="#/wedstrijd/${g.overgespeeld}"]`)&&/overgespeeld op/.test(inf),'gestaakt '+wid+': link naar '+g.overgespeeld);
+     if(g.overgespeeld)ok(nw.document.querySelector(`dl.info a[href="#/wedstrijd/${g.overgespeeld}"]`)&&(g.restant?/restant gespeeld op/:/overgespeeld op/).test(inf),'gestaakt '+wid+': link naar '+g.overgespeeld);
      const sn=g.s||((y,mo)=>mo>=7?y+'-'+(y+1):(y-1)+'-'+y)(+g.d.slice(0,4),+g.d.slice(5,7));await go(nw,'#/seizoen/'+sn);
      const tr=nw.document.querySelector(`#main tr[data-href="#/wedstrijd/${wid}"]`);ok(tr&&/gestaakt/.test(tr.textContent)&&!/telt niet mee/.test(tr.textContent.replace(/gestaakt; telt niet mee/,'')),'gestaakt '+wid+' in seizoenslijst')}
    // geen W/G/V-bolletje bij gestaakte duels (besluit Dave 22-12-2026: geen eindstand)

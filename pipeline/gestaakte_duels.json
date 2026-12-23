@@ -18,7 +18,8 @@
     "1993-05-09|Heracles Almelo": {
       "c_orig": "C",
       "overgespeeld": "1993-05-12",
-      "_bron": "eerste divisie 1992-93, na rust niet hervat; restant 12-5-1993"
+      "_bron": "eerste divisie 1992-93, na rust niet hervat; restant 12-5-1993",
+      "restant": true
     },
     "2018-11-04|Feyenoord": {
       "c_orig": "C",

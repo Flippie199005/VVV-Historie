@@ -44,5 +44,6 @@ def markeer(_d, pad=BESTAND):
         m['gestaakt'] = True
         m['c_orig'] = r['c_orig']
         if r.get('overgespeeld'): m['overgespeeld'] = r['overgespeeld']
+        if r.get('restant'): m['restant'] = True   # het overgespeelde duel is het restant, geen volledige overspeling
     print('gestaakte duels:', len(regels))
     return len(regels)

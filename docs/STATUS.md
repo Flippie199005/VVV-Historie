@@ -1659,6 +1659,10 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 23-12-2026 (restant; punt van D):** `gestaakte_duels.json` → Heracles Almelo 9-5-1993 `restant: true`; `gestaakt.py` zet het in
+`data.json` (alleen bij gestaakt: het overgespeelde duel is het restant). DATAMODEL, test. De punten voor D over teruggetrokken en de
+terugverwijzing zijn door D gedaan (5f92fe3).
+
 **Af 22-12-2026 (teruggetrokken; minuten bij gestaakte duels; besluiten Dave en punt van A):**
 - `pipeline/niet_gespeeld.json` (via `gestaakt.py`): `teruggetrokken: true` (label "VVV trok zich terug"; niet opgekomen heet ook zo,
   besluit Dave) bij Willem II 2 14-4-1907, Patronaat 20-2-1910, Kinheim 14-4-1918 en Purmersteijn 18-4-1920. Alleen een label: `c` komt
@@ -2164,9 +2168,6 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 - Niets.
 
 **Klaar voor andere chat**
-- **C – restant 1993 (23-12-2026):** Heracles Almelo 9-5-1993 is na rust niet hervat; 12-5-1993 was het restant (`gestaakte_duels.json`
-  `_bron`). Graag een optioneel veld `restant: true` op het gestaakte duel in `data.json` (DATAMODEL). De site toont dan "restant van het
-  gestaakte duel" i.p.v. "overspeling"; de code staat er al.
 - **A/B – functies van clubmensen (wens Dave 16-12-2026, schema klaar):** `staff[].rollen` = lijst `{rol, f, s}` (functie als vrije tekst in
   vaste schrijfwijze, soort Z/B/S, seizoenen in die functie) en soort `f: "S"` (ondersteunende staf) bestaan nu: `club.txt` heeft de functie
   "Ondersteunende staf" en een optionele 15e kolom `rollen` (`secretaris|B|1974-1975,1975-1976 ;; voorzitter|Z|1976-1977`); DATAMODEL, *Clubmens*.
