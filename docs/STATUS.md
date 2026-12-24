@@ -2211,6 +2211,15 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Verhalen zonder beelden en bronnen van de oude site (24-12-2026, besluit Dave): b2286 (hoofdbeeld 'Een schotje met links') vervangen door
+  b3533 (portret Niels Fleuren, uitsnede uit de VI-elftalposter 2007-2008, gekoppeld aan niels-fleuren); b2378 in de beeldenlijst van Jan
+  Klaassens vervangen door b0593 (portret Jan Klaassens, gekoppeld). Alle beeld-ID's in de tien verhalen staan nu in `beelden.json`.
+  Verhaal Jan Klaassens: bronregels "VVV-Venlo clubarchief, spelersbiografie" [12] en [13] en "VVV Historiesite, wedstrijdarchief en
+  beeldbank" [13] weg; bij [13] nu Transfermarkt (uitslag en doelpuntenmakers Hilversum – VVV 0-2), RSSSF 1966/67, Wikipedia Tweede divisie
+  1966/67 (uitslagen), Sportman (Van der Veen, 2019: afscheid 29 juli 1967 bij VVV – PSV) en De nieuwe Limburger en Limburgsch Dagblad van
+  31-7-1967 (VVV – PSV). Het citaat van Huub Vercoulen is ongewijzigd en heeft geen bron meer in de lijst (Dave beslist). Niet gedragen door
+  een overgebleven, gecontroleerde bron: "van grote afstand" (doelpunt 4-6-1967), en bij [12] alleen nog Feyenoord Historie voor terugkeer
+  1964, Tweede Divisie en bondsridder december 1964 (niet te controleren vanuit deze omgeving).
 - Geschrapt duel (24-12-2026, punt van C, besluit Dave): bij `geschrapt: true` toont de site de soort uit `c_orig` met "· geschrapt"
   (wedstrijdpagina: "Competitie · Eerste Divisie · geschrapt"), de gewone uitslag en onder de uitslag het label "geschrapt; telt niet mee";
   geen winst/verlies-label of uitslagbolletje (`m.res` leeg, dus ook niet in het resultaatfilter). In lijsten de tag "geschrapt" (in plaats
