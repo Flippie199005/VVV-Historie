@@ -3,7 +3,8 @@
   "Bronnen per persoonsgegeven buiten de oude historiesite (rol A, 24-12-2026). Sleutel = persoons-ID; per veld (b geboortedatum, gp geboorteplaats, dd overlijdensdatum, dp overlijdensplaats, fn volledige naam, l land) de bronnen die dezelfde waarde geven als data.json; bij clubmensen 'seizoenen' = bronnen die de functie in die seizoenen noemen.",
   "Herkomst: de Wikipedia-seizoenspagina's van VVV (selectie- en statistiektabellen met geboortedatum; infobox trainer/voorzitter/assistent-trainer per seizoen), pipeline/deaths_vb.txt (voetbal.com), deaths_wp.txt (Wikipedia), deaths_wd.txt (Wikidata), births_extra.txt, personen_extra.json (beheerscherm, bidprentjes), het boek Van Gijs tot Mikan (trainers 1954-1981) en nl.wikipedia-artikelen van trainers en bestuurders (alleen als het artikel VVV noemt en de geboortedatum gelijk is).",
   "Koppeling: een rij uit een seizoenspagina telt alleen als de naam hoort bij een speler die dat seizoen voor VVV speelde (volledige naam, of achternaam + voorletter en uniek in die selectie). Pagina's van dezelfde website (alle Wikipedia-pagina's) tellen samen als één herkomst.",
-  "Afwijkingen (een bron geeft een andere waarde) staan in 'afwijkingen' en zijn niet verwerkt: Dave beslist. Nog niet in data.json: verzoek aan rol C (STATUS A)."
+  "Bidprentjes (Gemeentearchief Venlo) uit personen_extra.json en club.txt: een geboorte- of sterfdatum telt als de notitie hem noemt of als het een veld is dat volgens de notitie van het bidprentje komt; de datum in de archiefnaam van het prentje is de sterfdatum.",
+  "Afwijkingen (een bron geeft een andere waarde) staan in 'afwijkingen'; zonder 'beoordeling' zijn ze niet verwerkt: Dave beslist. Correcties op besluit van Dave staan in persoon_correcties.json. Nog niet in data.json: verzoek aan rol C (STATUS A)."
  ],
  "personen": {
   "aad-de-jongh": {
@@ -712,6 +713,9 @@
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 1954/55",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_1954/55"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -720,6 +724,11 @@
     }
    ],
    "dp": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
+    }
+   ],
+   "dd": [
     {
      "naam": "Gemeentearchief Venlo, bidprentje"
     }
@@ -888,6 +897,9 @@
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 1954/55",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_1954/55"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -899,6 +911,9 @@
     {
      "naam": "Wikidata",
      "link": "https://www.wikidata.org"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "dp": [
@@ -1052,6 +1067,18 @@
     {
      "naam": "Wikipedia – VVV in het seizoen 1988/89",
      "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1988/89"
+    }
+   ]
+  },
+  "chris-wekking": {
+   "b": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ]
   },
@@ -2541,6 +2568,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -2556,6 +2586,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "dp": [
@@ -2802,6 +2835,9 @@
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 1954/55",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_1954/55"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -2813,6 +2849,9 @@
     {
      "naam": "Wikidata",
      "link": "https://www.wikidata.org"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "dp": [
@@ -3041,6 +3080,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -3052,6 +3094,9 @@
     {
      "naam": "Wikidata",
      "link": "https://www.wikidata.org"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "dp": [
@@ -3550,6 +3595,21 @@
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
     }
+   ],
+   "dd": [
+    {
+     "naam": "Wikipedia"
+    },
+    {
+     "naam": "Wikipedia – Harrie Heijnen",
+     "link": "https://nl.wikipedia.org/wiki/Harrie_Heijnen"
+    }
+   ],
+   "fn": [
+    {
+     "naam": "Wikipedia – Harrie Heijnen",
+     "link": "https://nl.wikipedia.org/wiki/Harrie_Heijnen"
+    }
    ]
   },
   "harrie-schreurs": {
@@ -3637,6 +3697,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -3652,6 +3715,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "dp": [
@@ -3817,6 +3883,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -3832,6 +3901,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "dp": [
@@ -3871,6 +3943,18 @@
       "1973-1974"
      ]
     }
+   ],
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
+    }
+   ]
+  },
+  "hein-wolters": {
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
+    }
    ]
   },
   "heini-schreurs": {
@@ -3878,6 +3962,9 @@
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 1954/55",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_1954/55"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -4022,6 +4109,13 @@
     {
      "naam": "Wikipedia – FC VVV in het seizoen 1969/70",
      "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1969/70"
+    }
+   ]
+  },
+  "henk-swinkels": {
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ]
   },
@@ -4176,11 +4270,19 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
     {
      "naam": "Gemeentearchief Venlo, bidprentje"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo (bidprentje)"
     }
    ],
    "dp": [
@@ -4282,6 +4384,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -4297,6 +4402,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "dp": [
@@ -4318,6 +4426,16 @@
       "1979-1980",
       "1980-1981"
      ]
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
+    }
+   ],
+   "b": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ]
   },
@@ -4689,6 +4807,11 @@
     {
      "naam": "Gemeentearchief Venlo, bidprentje"
     }
+   ],
+   "b": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
+    }
    ]
   },
   "jafar-arias": {
@@ -4943,6 +5066,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -4958,6 +5084,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "dp": [
@@ -5045,6 +5174,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -5060,6 +5192,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "dp": [
@@ -5246,6 +5381,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -5270,6 +5408,11 @@
     },
     {
      "naam": "bidprentje"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ]
   },
@@ -5399,12 +5542,24 @@
     {
      "naam": "Wikipedia – VVV in het seizoen 1965/66",
      "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1965/66"
+    },
+    {
+     "naam": "Heemkundevereniging Roerstreek (bidprentje, bestelcode T-08183, via Open Archieven)",
+     "notitie": "via onderzoek van de beheerder (24-12-2026); prentje en pagina niet door ons gezien"
     }
    ],
    "dd": [
     {
      "naam": "Wikidata",
      "link": "https://www.wikidata.org"
+    },
+    {
+     "naam": "Wikipedia – Jean Thans",
+     "link": "https://nl.wikipedia.org/wiki/Jean_Thans"
+    },
+    {
+     "naam": "Heemkundevereniging Roerstreek (bidprentje, bestelcode T-08183, via Open Archieven)",
+     "notitie": "via onderzoek van de beheerder (24-12-2026); prentje en pagina niet door ons gezien"
     }
    ]
   },
@@ -5878,12 +6033,20 @@
     {
      "naam": "Wikipedia – VVV in het seizoen 1985/86",
      "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1985/86"
+    },
+    {
+     "naam": "bidprentje (opgave beheerder 24-12-2026)",
+     "notitie": "Dag en maand opgegeven door de beheerder (geboren 8 november, overleden 18 januari); het jaar volgt uit onze waarde. Niet zelf gezien; archief en bestand nog onbekend."
     }
    ],
    "dd": [
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "bidprentje (opgave beheerder 24-12-2026)",
+     "notitie": "Dag en maand opgegeven door de beheerder (geboren 8 november, overleden 18 januari); het jaar volgt uit onze waarde. Niet zelf gezien; archief en bestand nog onbekend."
     }
    ]
   },
@@ -6357,6 +6520,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -6371,6 +6537,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "dp": [
@@ -6471,6 +6640,9 @@
     {
      "naam": "Wikipedia – VVV in het seizoen 1965/66",
      "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1965/66"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -6482,6 +6654,9 @@
     {
      "naam": "Wikidata",
      "link": "https://www.wikidata.org"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "dp": [
@@ -7520,6 +7695,13 @@
     {
      "naam": "Wikipedia – VVV in het seizoen 1992/93",
      "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1992/93"
+    }
+   ]
+  },
+  "martien-kessels": {
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ]
   },
@@ -8668,6 +8850,11 @@
       "1962-1963"
      ]
     }
+   ],
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
+    }
    ]
   },
   "pierre-brueren": {
@@ -8697,6 +8884,9 @@
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 1954/55",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_1954/55"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -8728,6 +8918,9 @@
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 1954/55",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_1954/55"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "dd": [
@@ -8803,6 +8996,11 @@
     {
      "naam": "Gemeentearchief Venlo, bidprentje"
     }
+   ],
+   "b": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
+    }
    ]
   },
   "piet-driessen": {
@@ -8838,6 +9036,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -8849,6 +9050,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "dp": [
@@ -10067,6 +10271,11 @@
       "1969-1970"
      ]
     }
+   ],
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
+    }
    ]
   },
   "sef-horsels": {
@@ -10535,10 +10744,74 @@
    ]
   },
   "theo-appeldoorn": {
+   "b": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1961/62",
+     "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1961/62"
+    },
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1962/63",
+     "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1962/63"
+    },
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1963/64",
+     "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1963/64"
+    },
+    {
+     "naam": "voetbal.com",
+     "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Wikipedia – Theo Appeldoorn",
+     "link": "https://nl.wikipedia.org/wiki/Theo_Appeldoorn"
+    },
+    {
+     "naam": "De Limburger, overlijdensbericht (via Mensenlinq)",
+     "notitie": "via onderzoek van de beheerder, door ons niet zelf gelezen"
+    }
+   ],
    "dd": [
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Wikipedia – Theo Appeldoorn",
+     "link": "https://nl.wikipedia.org/wiki/Theo_Appeldoorn"
+    },
+    {
+     "naam": "De Limburger, overlijdensbericht (via Mensenlinq)",
+     "notitie": "via onderzoek van de beheerder, door ons niet zelf gelezen"
+    },
+    {
+     "naam": "vvv-venlo.nl (overlijden oud-speler)",
+     "notitie": "via onderzoek van de beheerder, door ons niet zelf gelezen"
+    }
+   ],
+   "gp": [
+    {
+     "naam": "De Limburger, overlijdensbericht (via Mensenlinq)",
+     "notitie": "via onderzoek van de beheerder, door ons niet zelf gelezen"
+    },
+    {
+     "naam": "Wikipedia – Theo Appeldoorn",
+     "link": "https://nl.wikipedia.org/wiki/Theo_Appeldoorn"
+    }
+   ],
+   "dp": [
+    {
+     "naam": "De Limburger, overlijdensbericht (via Mensenlinq)",
+     "notitie": "via onderzoek van de beheerder, door ons niet zelf gelezen"
+    },
+    {
+     "naam": "Wikipedia – Theo Appeldoorn",
+     "link": "https://nl.wikipedia.org/wiki/Theo_Appeldoorn"
+    }
+   ],
+   "fn": [
+    {
+     "naam": "Wikipedia – Theo Appeldoorn",
+     "link": "https://nl.wikipedia.org/wiki/Theo_Appeldoorn"
     }
    ]
   },
@@ -10576,6 +10849,16 @@
       "1980-1981",
       "1981-1982"
      ]
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
+    }
+   ],
+   "b": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ]
   },
@@ -11004,6 +11287,18 @@
     }
    ]
   },
+  "twan-hendrix-i": {
+   "b": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
+    }
+   ]
+  },
   "uche-nwofor": {
    "b": [
     {
@@ -11424,6 +11719,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "gp": [
@@ -11439,6 +11737,9 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    },
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ],
    "dp": [
@@ -11563,6 +11864,13 @@
     {
      "naam": "Wikipedia – VVV in het seizoen 1964/65",
      "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1964/65"
+    }
+   ]
+  },
+  "wim-snijders": {
+   "dd": [
+    {
+     "naam": "Gemeentearchief Venlo, bidprentje"
     }
    ]
   },
@@ -11749,6 +12057,11 @@
    ]
   }
  },
+ "niet_geteld": {
+  "harrie-heijnen": {
+   "dd": "Via onderzoek van de beheerder (24-12-2026), niet zelf gelezen en niet geteld: ADOfans (overleden in de nacht van dinsdag, 17-3-2015: steun, geen bewijs), Omroep Venlo (74 jaar), en.wikipedia en Sport in Venlo (18-3-2015). VVV maakte het overlijden op 18-3 bekend. 17-3-2015 aangehouden; afwijking open tot een bidprentje of overlijdensbericht."
+  }
+ },
  "afwijkingen": [
   {
    "id": "andre-oostrom",
@@ -11828,7 +12141,8 @@
    "veld": "overlijdensdatum",
    "onze_waarde": "2003-10-09",
    "bron": "Wikidata",
-   "bronwaarde": "2003-10-10"
+   "bronwaarde": "2003-10-10",
+   "beoordeling": "Niet aangepast: het bidprentje (Gemeentearchief Venlo) noemt 2003-10-09, gelijk aan onze datum; het bidprentje gaat voor voetbal.com en Wikidata (rol A 24-12-2026, gemeld aan Dave)."
   },
   {
    "id": "herman-teeuwen",
@@ -11836,7 +12150,8 @@
    "veld": "overlijdensdatum",
    "onze_waarde": "2003-10-09",
    "bron": "voetbal.com",
-   "bronwaarde": "2003-10-10"
+   "bronwaarde": "2003-10-10",
+   "beoordeling": "Niet aangepast: het bidprentje (Gemeentearchief Venlo) noemt 2003-10-09, gelijk aan onze datum; het bidprentje gaat voor voetbal.com en Wikidata (rol A 24-12-2026, gemeld aan Dave)."
   },
   {
    "id": "jacob-van-den-belt",
@@ -11852,7 +12167,8 @@
    "veld": "geboortedatum",
    "onze_waarde": "1942-09-26",
    "bron": "Wikidata",
-   "bronwaarde": "1943-09-26"
+   "bronwaarde": "1943-09-26",
+   "beoordeling": "Niet aangepast (besluit Dave 24-12-2026): het bidprentje (Heemkundevereniging Roerstreek, T-08183, via Open Archieven) noemt volgens onderzoek van de beheerder 1942 en een overlijden op 63-jarige leeftijd; het bidprentje gaat voor voetbal.com en Wikidata (1943). nl.wikipedia noemt beide jaren."
   },
   {
    "id": "jean-thans",
@@ -11860,7 +12176,8 @@
    "veld": "geboortedatum",
    "onze_waarde": "1942-09-26",
    "bron": "voetbal.com",
-   "bronwaarde": "1943-09-26"
+   "bronwaarde": "1943-09-26",
+   "beoordeling": "Niet aangepast (besluit Dave 24-12-2026): het bidprentje (Heemkundevereniging Roerstreek, T-08183, via Open Archieven) noemt volgens onderzoek van de beheerder 1942 en een overlijden op 63-jarige leeftijd; het bidprentje gaat voor voetbal.com en Wikidata (1943). nl.wikipedia noemt beide jaren."
   },
   {
    "id": "john-taihuttu",
@@ -11868,7 +12185,8 @@
    "veld": "geboortedatum",
    "onze_waarde": "1954-11-08",
    "bron": "Wikidata",
-   "bronwaarde": "1954-11-18"
+   "bronwaarde": "1954-11-18",
+   "beoordeling": "Niet aangepast: volgens de beheerder (24-12-2026) noemt het bidprentje 8 november, gelijk aan onze datum; het bidprentje gaat voor voetbal.com en Wikidata. Wij hebben het prentje niet zelf gezien."
   },
   {
    "id": "john-taihuttu",
@@ -11876,7 +12194,8 @@
    "veld": "geboortedatum",
    "onze_waarde": "1954-11-08",
    "bron": "voetbal.com",
-   "bronwaarde": "1954-11-18"
+   "bronwaarde": "1954-11-18",
+   "beoordeling": "Niet aangepast: volgens de beheerder (24-12-2026) noemt het bidprentje 8 november, gelijk aan onze datum; het bidprentje gaat voor voetbal.com en Wikidata. Wij hebben het prentje niet zelf gezien."
   },
   {
    "id": "john-taihuttu",
@@ -11884,7 +12203,8 @@
    "veld": "overlijdensdatum",
    "onze_waarde": "2016-01-18",
    "bron": "Wikidata",
-   "bronwaarde": "2016-01-17"
+   "bronwaarde": "2016-01-17",
+   "beoordeling": "Niet aangepast: volgens de beheerder (24-12-2026) noemt het bidprentje 18 januari, gelijk aan onze datum; het bidprentje gaat voor Wikidata. Wij hebben het prentje niet zelf gezien."
   },
   {
    "id": "lasse-wehmeyer",
@@ -11999,22 +12319,6 @@
    "bronwaarde": "2005-08-20"
   },
   {
-   "id": "theo-appeldoorn",
-   "naam": "Theo Appeldoorn",
-   "veld": "geboortedatum",
-   "onze_waarde": "1943-03-04",
-   "bron": "Wikipedia",
-   "bronwaarde": "1943-09-04"
-  },
-  {
-   "id": "theo-appeldoorn",
-   "naam": "Theo Appeldoorn",
-   "veld": "geboortedatum",
-   "onze_waarde": "1943-03-04",
-   "bron": "voetbal.com",
-   "bronwaarde": "1943-09-04"
-  },
-  {
    "id": "willy-heesakkers",
    "naam": "Willy Heesakkers",
    "veld": "overlijdensdatum",
@@ -12053,6 +12357,24 @@
    "onze_waarde": "1961-12-17",
    "bron": "Wikipedia",
    "bronwaarde": "1961-07-26"
+  },
+  {
+   "id": "theo-appeldoorn",
+   "naam": "Theo Appeldoorn",
+   "veld": "geboortedatum",
+   "onze_waarde": "1943-09-04",
+   "bron": "Wikidata (via onderzoek van de beheerder)",
+   "bronwaarde": "1943-03-04",
+   "beoordeling": "Wikidata geeft volgens onderzoek van de beheerder (24-12-2026) 4-3-1943; het overlijdensbericht (De Limburger), Wikipedia en voetbal.com geven 4-9-1943. Het overlijdensbericht gaat voor."
+  },
+  {
+   "id": "theo-appeldoorn",
+   "naam": "Theo Appeldoorn",
+   "veld": "geboorteplaats",
+   "onze_waarde": "Arcen",
+   "bron": "Wikidata (via onderzoek van de beheerder)",
+   "bronwaarde": "Lomm",
+   "beoordeling": "Wikidata geeft volgens onderzoek van de beheerder (24-12-2026) Lomm; het overlijdensbericht (De Limburger) en Wikipedia geven Arcen. Het overlijdensbericht gaat voor."
   }
  ]
 }

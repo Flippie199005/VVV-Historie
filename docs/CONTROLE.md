@@ -17,7 +17,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 
 | controle | aantal |
 |---|---|
-| Geboortedatum verschilt per bron | 3 |
+| Geboortedatum verschilt per bron | 2 |
 | Overlijdensdatum verschilt per bron | 6 |
 | Mogelijk dubbele spelers | 1 |
 | Ruststand klopt niet met het scoreverloop | 1 |
@@ -35,13 +35,12 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Uitslag alleen uit het clubarchief | 31 |
 | Bronnen die afwijken van de site | 93 |
 
-## Geboortedatum verschilt per bron (3)
+## Geboortedatum verschilt per bron (2)
 
 Eerste datum staat nu in de data; de tweede komt uit een andere bron.
 
 - Jean Thans: 1942-09-26 of 1943-09-26
 - John Taihuttu: 1954-11-08 of 1954-11-18
-- Theo Appeldoorn: 1943-03-04 of 1943-09-04
 
 ## Overlijdensdatum verschilt per bron (6)
 

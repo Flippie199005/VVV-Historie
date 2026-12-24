@@ -1,0 +1,164 @@
+{
+ "_uitleg": [
+  "Correcties op persoonsgegevens die uit de oude historiesite kwamen (players_bd.txt, deaths.txt), op besluit van Dave. Is 'was' gelijk aan 'waarde', dan blijft de datum en verandert alleen de bron (ds). Sleutel = persoons-ID; per veld (b geboortedatum, dd overlijdensdatum, gp/dp geboorte- en overlijdensplaats, fn volledige naam): 'was' (de oude waarde, de bouw controleert die), 'waarde' (de nieuwe), 'bronnen' en 'besluit'.",
+  "build_data.py past ze toe vóór de koppeling met voetbal.com/Wikipedia/Wikidata (geboortedatum) en na de overlijdensdata (overlijdensdatum). Persoons-ID's veranderen niet (personen_ids.tsv gaat op naam).",
+  "Rol A beheert dit bestand; invoer uit het beheerscherm gaat altijd voor."
+ ],
+ "correcties": {
+  "theo-appeldoorn": {
+   "b": {
+    "was": "1943-03-04",
+    "waarde": "1943-09-04",
+    "bronnen": [
+     {
+      "naam": "De Limburger, overlijdensbericht (via Mensenlinq)",
+      "notitie": "via onderzoek van de beheerder, door ons niet zelf gelezen"
+     },
+     {
+      "naam": "voetbal.com",
+      "link": "https://www.voetbal.com"
+     },
+     {
+      "naam": "Wikipedia – Theo Appeldoorn",
+      "link": "https://nl.wikipedia.org/wiki/Theo_Appeldoorn"
+     }
+    ],
+    "besluit": "Dave 24-12-2026",
+    "notitie": "Overlijdensbericht en vvv-venlo.nl via onderzoek van de beheerder (24-12-2026), door ons niet zelf gelezen; het nl.wikipedia-artikel wel zelf gelezen. Wikidata geeft volgens dat onderzoek 4-3-1943 (Lomm); het overlijdensbericht gaat voor."
+   },
+   "gp": {
+    "was": "",
+    "waarde": "Arcen",
+    "bronnen": [
+     {
+      "naam": "De Limburger, overlijdensbericht (via Mensenlinq)",
+      "notitie": "via onderzoek van de beheerder, door ons niet zelf gelezen"
+     },
+     {
+      "naam": "Wikipedia – Theo Appeldoorn",
+      "link": "https://nl.wikipedia.org/wiki/Theo_Appeldoorn"
+     }
+    ],
+    "besluit": "Dave 24-12-2026",
+    "notitie": "Overlijdensbericht en vvv-venlo.nl via onderzoek van de beheerder (24-12-2026), door ons niet zelf gelezen; het nl.wikipedia-artikel wel zelf gelezen. Wikidata noemt volgens dat onderzoek Lomm."
+   },
+   "dp": {
+    "was": "",
+    "waarde": "Venlo",
+    "bronnen": [
+     {
+      "naam": "De Limburger, overlijdensbericht (via Mensenlinq)",
+      "notitie": "via onderzoek van de beheerder, door ons niet zelf gelezen"
+     },
+     {
+      "naam": "Wikipedia – Theo Appeldoorn",
+      "link": "https://nl.wikipedia.org/wiki/Theo_Appeldoorn"
+     }
+    ],
+    "besluit": "Dave 24-12-2026",
+    "notitie": "Overlijdensbericht en vvv-venlo.nl via onderzoek van de beheerder (24-12-2026), door ons niet zelf gelezen; het nl.wikipedia-artikel wel zelf gelezen."
+   },
+   "fn": {
+    "was": "",
+    "waarde": "Theodorus H. Appeldoorn",
+    "bronnen": [
+     {
+      "naam": "Wikipedia – Theo Appeldoorn",
+      "link": "https://nl.wikipedia.org/wiki/Theo_Appeldoorn"
+     }
+    ],
+    "besluit": "Dave 24-12-2026",
+    "notitie": "Zelf gelezen in de infobox van het nl.wikipedia-artikel (volledigenaam); één bron."
+   }
+  },
+  "jean-thans": {
+   "b": {
+    "was": "1942-09-26",
+    "waarde": "1942-09-26",
+    "bronnen": [
+     {
+      "naam": "Heemkundevereniging Roerstreek (bidprentje)",
+      "notitie": "bidprentjesverzameling, bestelcode T-08183, beschrijving op Open Archieven"
+     }
+    ],
+    "besluit": "Dave 24-12-2026",
+    "notitie": "Waarde niet gewijzigd. Via onderzoek van de beheerder (24-12-2026); prentje en pagina niet door ons gezien. Volgens de beschrijving overleed hij op 63-jarige leeftijd, wat past bij 1942 (1943 zou 62 geven). voetbal.com en Wikidata noemen 1943; nl.wikipedia noemt beide jaren. Het bidprentje gaat voor."
+   },
+   "dd": {
+    "was": "2006-07-04",
+    "waarde": "2006-07-04",
+    "bronnen": [
+     {
+      "naam": "Heemkundevereniging Roerstreek (bidprentje)",
+      "notitie": "bidprentjesverzameling, bestelcode T-08183, beschrijving op Open Archieven"
+     }
+    ],
+    "besluit": "Dave 24-12-2026",
+    "notitie": "Waarde niet gewijzigd. Via onderzoek van de beheerder (24-12-2026); prentje en pagina niet door ons gezien."
+   }
+  },
+  "john-taihuttu": {
+   "b": {
+    "was": "1954-11-08",
+    "waarde": "1954-11-08",
+    "bronnen": [
+     {
+      "naam": "bidprentje (opgave beheerder 24-12-2026)"
+     }
+    ],
+    "besluit": "Dave 24-12-2026",
+    "notitie": "Waarde niet gewijzigd. De beheerder meldt (24-12-2026) dat het bidprentje geboren op 8 november en overleden op 18 januari noemt; het jaar volgt uit onze waarde. Wij hebben het prentje niet zelf gezien; archief en bestand zijn nog onbekend. Het bidprentje gaat voor voetbal.com en Wikidata (geboren 18-11-1954; Wikidata overleden 17-1-2016)."
+   },
+   "dd": {
+    "was": "2016-01-18",
+    "waarde": "2016-01-18",
+    "bronnen": [
+     {
+      "naam": "bidprentje (opgave beheerder 24-12-2026)"
+     }
+    ],
+    "besluit": "Dave 24-12-2026",
+    "notitie": "Waarde niet gewijzigd. De beheerder meldt (24-12-2026) dat het bidprentje geboren op 8 november en overleden op 18 januari noemt; het jaar volgt uit onze waarde. Wij hebben het prentje niet zelf gezien; archief en bestand zijn nog onbekend. Het bidprentje gaat voor voetbal.com en Wikidata (geboren 18-11-1954; Wikidata overleden 17-1-2016)."
+   }
+  },
+  "herman-teeuwen": {
+   "dd": {
+    "was": "2003-10-09",
+    "waarde": "2003-10-09",
+    "bronnen": [
+     {
+      "naam": "Gemeentearchief Venlo (bidprentje)"
+     }
+    ],
+    "besluit": "rol A 24-12-2026, gemeld aan Dave",
+    "notitie": "Waarde niet gewijzigd: het bidprentje noemt 2003-10-09; voetbal.com en Wikidata noemen 2003-10-10. Het bidprentje gaat voor; alleen de bron (ds) verandert van de oude site naar het bidprentje."
+   }
+  },
+  "harrie-heijnen": {
+   "dd": {
+    "was": "2015-03-17",
+    "waarde": "2015-03-17",
+    "bronnen": [
+     {
+      "naam": "Wikipedia",
+      "link": "https://nl.wikipedia.org/wiki/Harrie_Heijnen"
+     }
+    ],
+    "besluit": "Dave 24-12-2026",
+    "notitie": "17-3-2015 aangehouden: het nl.wikipedia-artikel (zelf gelezen) noemt 17 maart 2015. Ook 18-3-2015 komt voor (voetbal.com, Wikidata; volgens onderzoek van de beheerder ook en.wikipedia en Sport in Venlo, niet zelf gelezen); VVV maakte het overlijden op 18-3 bekend, dus dat kan de berichtdatum zijn. ADOfans noemt de nacht van dinsdag (17-3), steun maar geen bewijs; Omroep Venlo noemt 74 jaar (past bij 17-10-1940); beide via onderzoek van de beheerder, niet zelf gelezen. De afwijking blijft open tot een bidprentje of overlijdensbericht."
+   },
+   "fn": {
+    "was": "",
+    "waarde": "Harrie L. L. Heijnen",
+    "bronnen": [
+     {
+      "naam": "Wikipedia – Harrie Heijnen",
+      "link": "https://nl.wikipedia.org/wiki/Harrie_Heijnen"
+     }
+    ],
+    "besluit": "Dave 24-12-2026",
+    "notitie": "Zelf gelezen in de infobox van het nl.wikipedia-artikel (volledigenaam); één bron."
+   }
+  }
+ }
+}

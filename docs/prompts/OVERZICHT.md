@@ -5,7 +5,7 @@ Overzicht van de prompts in deze map waarmee Dave (of zijn chats) bronnen kan la
 | Prompt | Onderwerp | Periode | Open |
 |---|---|---|---|
 | [bronnen_doelpunten_en_oefenduels.md](bronnen_doelpunten_en_oefenduels.md) | doelpuntenmakers van officiële duels (D001-D660) en oefenduels (O01-O49) die alleen uit het clubarchief komen; 198 D-duels zijn op 24-12-2026 bevestigd en vervallen (lijst bovenaan de prompt) | 1955-2024 | 462 duels + 49 oefenduels |
-| [personen_andere_bron.md](personen_andere_bron.md) | spelers (S001-S622), trainers (T001-T043) en bestuur, voorzitters en management (B001-B078): geboorte- en overlijdensgegevens, functie en seizoenen zonder of met maar één bron buiten de oude site; rondes van 40 | 1905-2027 | 743 personen |
+| [personen_andere_bron.md](personen_andere_bron.md) | spelers (S001-S622), trainers (T001-T043) en bestuur, voorzitters en management (B001-B078): geboorte- en overlijdensgegevens, functie en seizoenen zonder of met maar één bron buiten de oude site; rondes van 40; tweede uitgave 24-12-2026 (4 personen al gevonden, ID's ongewijzigd) | 1905-2027 | 739 personen |
 | [ontbrekende_oefenduels_deel1.md](ontbrekende_oefenduels_deel1.md) | oefenduels die alleen op Wikipedia staan, niet in onze data; beantwoord en verwerkt 24-12-2026, nog open: nrs 4, 8, 11-15, 17 en 18 | 1954-1966 | 9 |
 | [ontbrekende_oefenduels_deel2.md](ontbrekende_oefenduels_deel2.md) | idem; beantwoord en verwerkt 24-12-2026, nog open: nrs 9 en 12 | 1967-1999 | 2 |
 | [ontbrekende_oefenduels_deel3.md](ontbrekende_oefenduels_deel3.md) | idem; nr 14 (MVV, 23-11-2026) is ingevoerd; de rest wordt door een andere chat van Dave onderzocht (antwoord nog niet verwerkt) | 2000-2026 | 13 |

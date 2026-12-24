@@ -138,6 +138,10 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 - **Wikipedia-seizoenspagina's** (besluit Dave 24-12-2026): de tabellen met oefenwedstrijden op de seizoenspagina's van VVV
   ("VVV in het seizoen …", "FC VVV in het seizoen …", "VVV-Venlo in het seizoen …") tellen als tweede bron naast het clubarchief,
   ook al noemen ze zelf geen bron.
+- **Geboorte- en sterfdatums** (besluit Dave 24-12-2026): een bidprentje en een overlijdensbericht gaan boven voetbal.com en
+  Wikidata. Geven alleen voetbal.com en Wikidata samen een andere datum, dan is dat geen reden om onze datum te wijzigen: het
+  verschil wordt gemeld en eerst gezocht naar een bidprentje of overlijdensbericht. Aanleiding: bij 3 van de 5 onderzochte
+  gevallen gaf het bidprentje onze datum gelijk. Correcties en bronwissels staan in `pipeline/persoon_correcties.json`.
 
 ### Per wedstrijd
 - Elke wedstrijd krijgt een lijst van bronnen. Per bron staat erbij wat die bron bevestigt

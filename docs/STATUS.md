@@ -8,6 +8,67 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Persoonsgegevens: alleen Theo Appeldoorn gewijzigd; bidprentjes per gegeven vastgelegd (besluiten Dave 24-12-2026).**
+  - **Nieuw bestand `pipeline/persoon_correcties.json`.** Per persoons-ID en veld staan erin: was, waarde, bronnen, besluit en notitie.
+    `build_data.py` past het toe en controleert de oude waarde. Is was gelijk aan waarde, dan blijft de datum en verandert alleen de bron
+    (`ds`). Persoons-ID's en koppelingen blijven gelijk, want de ID's gaan op naam.
+  - **Werkregel in AFSPRAKEN (Bronnen):** bij geboorte- en sterfdatums gaan een bidprentje en een overlijdensbericht boven voetbal.com en
+    Wikidata. Die twee samen zijn geen reden om een datum te wijzigen.
+  - **Theo Appeldoorn, gewijzigd.**
+    - Geboren 4-9-1943 te Arcen (was 4-3-1943, zonder plaats). Overleden 23-4-2021 te Venlo (de plaats is nieuw). Volledige naam
+      Theodorus H. Appeldoorn.
+    - Bronnen: het overlijdensbericht in De Limburger (via Mensenlinq) en vvv-venlo.nl (koppeling aan de oud-speler). Die kennen we via
+      onderzoek van de beheerder; niet zelf gelezen, links onbekend.
+    - Verder voetbal.com en het nl.wikipedia-artikel. Dat artikel heb ik zelf gelezen: het noemt 4-9-1943, Arcen, 23-4-2021, Venlo en de
+      volledige naam. De volledige naam rust alleen op Wikipedia.
+    - Wikidata (4-3-1943, Lomm, volgens hetzelfde onderzoek) staat als beoordeelde afwijking: het overlijdensbericht gaat voor.
+  - **Jean Thans, niet gewijzigd:** blijft 26-9-1942 en 4-7-2006.
+    - Bron voor beide datums: het bidprentje uit de bidprentjesverzameling van Heemkundevereniging Roerstreek (bestelcode T-08183,
+      beschrijving op Open Archieven). Via onderzoek van de beheerder; prentje en pagina hebben wij niet gezien.
+    - Volgens die beschrijving overleed hij op 63-jarige leeftijd; dat past bij 1942.
+    - De afwijking van voetbal.com en Wikidata (1943) staat als beoordeeld. De naam van de echtgenote is niet opgenomen.
+  - **John Taihuttu, niet gewijzigd:** blijft 8-11-1954 en 18-1-2016.
+    - Bron: "bidprentje (opgave beheerder 24-12-2026)". Wij hebben het niet gezien; archief en bestand zijn onbekend.
+    - De afwijkingen (voetbal.com en Wikidata 18-11; Wikidata 17-1) staan als beoordeeld.
+    - **Nog open:** de vindplaats van het prentje.
+  - **Harrie Heijnen, niet gewijzigd:** blijft overleden 17-3-2015.
+    - Bron: het nl.wikipedia-artikel, zelf gelezen (17 maart 2015, in de infobox en in de inleiding); `ds` is nu Wikipedia.
+    - Volledige naam Harrie L. L. Heijnen, zelf gelezen in de infobox.
+    - 18-3-2015 komt ook voor: bij voetbal.com en Wikidata, en volgens onderzoek van de beheerder bij en.wikipedia en Sport in Venlo.
+      VVV maakte het nieuws op 18-3 bekend; dat kan dus de berichtdatum zijn.
+    - ADOfans (de nacht van dinsdag) en Omroep Venlo (74 jaar) zijn steun, geen bewijs. Beide kennen we via onderzoek van de beheerder,
+      niet zelf gelezen en niet geteld.
+    - De afwijking blijft open tot er een bidprentje of overlijdensbericht is. Hij blijft op de zoeklijst (S009, tweede bron).
+  - **Herman Teeuwen, niet gewijzigd:** het bidprentje (Gemeentearchief Venlo) noemt 9-10-2003, gelijk aan onze datum.
+    - `ds` is nu het bidprentje en de afwijking (10-10) staat als beoordeeld.
+    - Op de site blijft "Bronnen verschillen" staan bij Teeuwen, Taihuttu en Heijnen, want de bronnen verschillen echt.
+  - **Bidprentjes nagelopen:** in personen_extra.json (24 records) en club.txt (12).
+    - 52 geboorte- en sterfdata uit de notitie of de archiefnaam van het prentje zijn gelijk aan de onze. Ze staan nu als bron per
+      gegeven in persoonsbronnen.json. Er zijn geen afwijkingen.
+    - De datums van prentjes zonder eigen datumveld in personen_extra (zoals Teeuwen) hadden nog geen bron gekregen.
+  - **Tellingen** (persoonsgegevens zonder bron buiten de oude site):
+
+    | Gegeven | Voor | Na |
+    |---|---|---|
+    | Geboortedatum spelers | 32 | 29 |
+    | Overlijdensdatum spelers | 13 | 9 |
+    | Trainers (persoonsgegevens) | 5 | 5 |
+    | Bestuur (persoonsgegevens) | 52 | 52 |
+    | Bestuur (functie en seizoenen) | 50 | 50 |
+
+    - Afwijkingen in persoonsbronnen.json: 38, waarvan 9 beoordeeld.
+    - Spelers met `ds` = historiesite: 53 → 49.
+  - **Prompt `docs/prompts/personen_andere_bron.md`, tweede uitgave:** ID's ongewijzigd, 618 spelers open. Onder "Al gevonden" staan
+    S010 Appeldoorn, S048 Thans, S051 Taihuttu en S071 Jos Theuws.
+  - **Gevolgen op de site** (alleen door Appeldoorn):
+    - Zijn verjaardag verschuift van 4-3 naar 4-9.
+    - Zijn leeftijden bij debuut en afscheid en zijn overlijdensleeftijd veranderen (77 in plaats van 78).
+    - **Record:** met 18 jaar en 20 dagen bij zijn debuut op 24-9-1961 komt hij op plaats 10 van de jongste Eredivisie-debutanten;
+      Evert Linthorst valt uit die top-10.
+    - Verder zijn stats.json en week.json ongewijzigd.
+    - CONTROLE: "Geboortedatum verschilt per bron" gaat van 3 naar 2 (Thans en Taihuttu, beoordeeld); "Overlijdensdatum verschilt" blijft 6.
+  - **Mogelijk vervolg (niet gedaan):** bij andere spelers met een bidprentje dat dezelfde sterfdatum noemt `ds` van "historiesite" naar
+    het bidprentje zetten. Dat kan met dezelfde regel in persoon_correcties.json.
 - **Prompts: één per onderwerp (besluit Dave 24-12-2026).** `docs/prompts/bronnen_doelpunten_en_oefenduels.md` (D001-D660 en O01-O49,
   ID's vast; het adres van de oude site eruit) vervangt de 16 prompts `doelpunten_clubarchief_deel*.md` en de 3
   `oefenduels_clubarchief_deel*.md` (verwijderd); bovenaan staat de lijst van 198 D-ID's die vervallen en de 3 afwijkende (D114, D160,

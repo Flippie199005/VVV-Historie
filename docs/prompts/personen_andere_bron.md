@@ -4,11 +4,11 @@ Je helpt bij de historische database van voetbalclub VVV uit Venlo. Bij de perso
 of maar één bron buiten de oude historiesite van de club. Die oude site willen we niet meer als bron gebruiken. Zoek voor elk
 gegeven onder "Wat ontbreekt" een onafhankelijke bron.
 
-- **Spelers:** 622 personen (S001 t/m S622).
-- **Trainers:** 43 personen (T001 t/m T043).
-- **Bestuur, voorzitters en management:** 78 personen (B001 t/m B078).
+- **Spelers:** 618 personen open (ID's S001 t/m S622).
+- **Trainers:** 43 personen open (T001 t/m T043).
+- **Bestuur, voorzitters en management:** 78 personen open (B001 t/m B078).
 
-De ID's zijn vast en worden nooit hernummerd. Een persoon die later klaar is, valt uit de lijst; zijn ID blijft ongebruikt.
+De ID's zijn vast en worden nooit hernummerd. Een persoon die klaar is, valt uit de lijst en staat bij "Al gevonden"; zijn ID blijft ongebruikt. Nieuwe personen krijgen een nieuw nummer achteraan. Stand 24-12-2026 (tweede uitgave: bidprentjes en de correctie van Theo Appeldoorn op besluit van Dave verwerkt).
 
 ## Zo werk je
 1. Werk per ronde van ongeveer 40 personen, in de volgorde van de lijst (eerst de personen zonder enige bron). Lever na elke
@@ -57,22 +57,23 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 - `klopt`: `true` = gelijk aan onze waarde, `false` = de bron geeft iets anders (zet de bronwaarde in `waarde`), `null` = wij hebben geen waarde.
 - Lees je alleen de OCR-tekst of een samenvatting, zeg dat in `opmerking`.
 
-## Spelers (622)
+## Spelers (618)
 
-### Ronde S1: S001 t/m S040
+**Al gevonden, niet meer zoeken (4):** S010 Theo Appeldoorn, S048 Jean Thans, S051 John Taihuttu, S071 Jos Theuws.
+
+### Ronde S1: S001 t/m S041
 
 | ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
 |---|---|---|---|---|---|---|---|---|
-| S001 | Herman Teeuwen | herman-teeuwen | 1947–1962 | 4-6-1930 | Venlo | 9-10-2003 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: geen bron; overlijdensplaats: tweede bron (nu alleen bidprentje); afwijking: overlijdensdatum: Wikidata geeft 10-10-2003; overlijdensdatum: voetbal.com geeft 10-10-2003 |
-| S002 | Pierre van Rhee | pierre-van-rhee | 1949–1955 | 10-11-1923 | Tegelen | 16-11-1989 | Venlo | geboortedatum: geen bron; geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
-| S003 | Janus van Rooij | janus-van-rooij | 1953–1956 | 7-10-1930 | Venlo | 4-8-1996 | Venlo | overlijdensdatum: geen bron |
-| S004 | Bèr Brueren | ber-brueren | 1954-1955 | 7-3-1929 | Velden | 30-11-2000 | Venlo | geboortedatum: tweede bron (nu alleen Wikipedia); geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: geen bron; overlijdensplaats: tweede bron (nu alleen bidprentje) |
+| S001 | Herman Teeuwen | herman-teeuwen | 1947–1962 | 4-6-1930 | Venlo | 9-10-2003 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
+| S002 | Pierre van Rhee | pierre-van-rhee | 1949–1955 | 10-11-1923 | Tegelen | 16-11-1989 | Venlo | geboortedatum: tweede bron (nu alleen bidprentje); geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
+| S003 | Janus van Rooij | janus-van-rooij | 1953–1956 | 7-10-1930 | Venlo | 4-8-1996 | Venlo | overlijdensdatum: tweede bron (nu alleen bidprentje) |
+| S004 | Bèr Brueren | ber-brueren | 1954-1955 | 7-3-1929 | Velden | 30-11-2000 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
 | S005 | Dick Snoek | dick-snoek | 1954-1955 | 4-4-1926 | – | – | – | geboortedatum: geen bron |
 | S006 | Geert ten Berge | geert-ten-berge | 1954-1955 | 14-8-1916 | – | – | – | geboortedatum: geen bron |
-| S007 | Jacques Hovens | jacques-hovens | 1954-1955 | 8-3-1924 | – | 8-11-1989 | – | geboortedatum: geen bron; overlijdensdatum: tweede bron (nu alleen bidprentje) |
+| S007 | Jacques Hovens | jacques-hovens | 1954-1955 | 8-3-1924 | – | 8-11-1989 | – | geboortedatum: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen bidprentje) |
 | S008 | Jacky Cordang | jacky-cordang | 1955–1961 | 8-4-1932 | – | 22-9-2019 | – | geboortedatum: tweede bron (nu alleen Wikipedia); overlijdensdatum: geen bron |
-| S009 | Harrie Heijnen | harrie-heijnen | 1959–1973 | 17-10-1940 | – | 17-3-2015 | – | overlijdensdatum: geen bron; afwijking: overlijdensdatum: Wikidata geeft 18-3-2015; overlijdensdatum: voetbal.com geeft 18-3-2015 |
-| S010 | Theo Appeldoorn | theo-appeldoorn | 1961–1964 | 4-3-1943 | – | 23-4-2021 | – | geboortedatum: geen bron; overlijdensdatum: tweede bron (nu alleen voetbal.com); afwijking: geboortedatum: Wikipedia geeft 4-9-1943; geboortedatum: voetbal.com geeft 4-9-1943 |
+| S009 | Harrie Heijnen | harrie-heijnen | 1959–1973 | 17-10-1940 | – | 17-3-2015 | – | overlijdensdatum: tweede bron (nu alleen Wikipedia); afwijking: overlijdensdatum: Wikidata geeft 18-3-2015; overlijdensdatum: voetbal.com geeft 18-3-2015 |
 | S011 | Willy Heesakkers | willy-heesakkers | 1962-1963 | 1-2-1938 | – | 29-9-2006 | – | overlijdensdatum: geen bron; afwijking: overlijdensdatum: voetbal.com geeft 1-10-2006 |
 | S012 | Loek Huibers | loek-huibers | 1967–1970 | 12-3-1950 | – | 19-9-2018 | – | geboortedatum: tweede bron (nu alleen Wikipedia); overlijdensdatum: geen bron |
 | S013 | Tiny van Elst | tiny-van-elst | 1968-1969 | 6-3-1947 | – | 23-4-2012 | – | geboortedatum: tweede bron (nu alleen Wikipedia); overlijdensdatum: geen bron |
@@ -103,42 +104,39 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S038 | Sem Steijn | sem-steijn | 2018-2019 | 17-11-2001 | – | – | – | geboortedatum: geen bron; afwijking: geboortedatum: Wikipedia geeft 12-11-2001 |
 | S039 | Oussama Darfalou | oussama-darfalou | 2019-2020 | 29-9-1993 | – | – | – | geboortedatum: geen bron; afwijking: geboortedatum: Wikipedia geeft 23-9-1993 |
 | S040 | Levi Titulaer | levi-titulaer | 2021-2022 | 21-8-2002 | – | – | – | geboortedatum: geen bron; afwijking: geboortedatum: Wikipedia geeft 21-8-2003 |
+| S041 | Levi Smans | levi-smans | 2021–2024 | 25-3-2004 | – | – | – | geboortedatum: geen bron; afwijking: geboortedatum: Wikipedia geeft 25-3-2003 |
 
-### Ronde S2: S041 t/m S080
+### Ronde S2: S042 t/m S084
 
 | ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
 |---|---|---|---|---|---|---|---|---|
-| S041 | Levi Smans | levi-smans | 2021–2024 | 25-3-2004 | – | – | – | geboortedatum: geen bron; afwijking: geboortedatum: Wikipedia geeft 25-3-2003 |
 | S042 | Ennio van der Gouw | ennio-van-der-gouw | 2022-2023 | 1-1-2001 | – | – | – | geboortedatum: geen bron; afwijking: geboortedatum: Wikipedia geeft 14-2-2000 |
 | S043 | Lasse Wehmeyer | lasse-wehmeyer | 2024–2026 | 2-1-2002 | – | – | – | geboortedatum: geen bron; afwijking: geboortedatum: Wikipedia geeft 18-9-2002 |
 | S044 | Robert Bohme | robert-bohme | – | 28-3-1988 | – | – | – | geboortedatum: geen bron |
 | S045 | Stan Hendrikx | stan-hendrikx | – | 8-7-2003 | – | – | – | geboortedatum: geen bron |
 | S046 | Willy Heger | willy-heger | 1949–1957 | 26-8-1928 | Blerick | 21-6-2004 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje); afwijking: geboortedatum: Wikipedia geeft 24-8-1928 |
 | S047 | Frans Derix | frans-derix | 1963–1969 | 29-9-1942 | – | 4-7-2006 | – | overlijdensdatum: tweede bron (nu alleen Wikidata); afwijking: overlijdensdatum: voetbal.com geeft 1-7-2006 |
-| S048 | Jean Thans | jean-thans | 1965–1968 | 26-9-1942 | – | 4-7-2006 | – | geboortedatum: tweede bron (nu alleen Wikipedia); overlijdensdatum: tweede bron (nu alleen Wikidata); afwijking: geboortedatum: Wikidata geeft 26-9-1943; geboortedatum: voetbal.com geeft 26-9-1943 |
 | S049 | André Oostrom | andre-oostrom | 1977–1980 | 17-10-1952 | – | 23-8-2025 | – | geboortedatum: tweede bron (nu alleen voetbal.com); afwijking: geboortedatum: Wikidata geeft 17-10-1953; geboortedatum: Wikipedia geeft 17-10-1953 |
 | S050 | Eddy Krieger | eddy-krieger | 1978-1979 | 16-12-1946 | – | 17-12-2019 | – | overlijdensdatum: tweede bron (nu alleen voetbal.com); afwijking: overlijdensdatum: Wikidata geeft 20-12-2019 |
-| S051 | John Taihuttu | john-taihuttu | 1981–1986 | 8-11-1954 | – | 18-1-2016 | – | geboortedatum: tweede bron (nu alleen Wikipedia); overlijdensdatum: tweede bron (nu alleen voetbal.com); afwijking: geboortedatum: Wikidata geeft 18-11-1954; geboortedatum: voetbal.com geeft 18-11-1954; overlijdensdatum: Wikidata geeft 17-1-2016 |
 | S052 | Maiky Fecunda | maiky-fecunda | 2013-2014 | 4-8-1995 | – | – | – | geboortedatum: tweede bron (nu alleen voetbal.com); afwijking: geboortedatum: Wikipedia geeft 10-2-1995 |
 | S053 | Simon Janssen | simon-janssen | 2018–2025 | 25-9-2000 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia); afwijking: geboortedatum: Wikipedia geeft 20-8-2005 |
-| S054 | Gijs Nass | gijs-nass | 1936–1962 | 8-12-1920 | Venlo | 14-5-2008 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen Wikidata); overlijdensplaats: tweede bron (nu alleen bidprentje) |
+| S054 | Gijs Nass | gijs-nass | 1936–1962 | 8-12-1920 | Venlo | 14-5-2008 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
 | S055 | Jo Grothauzen | grothausen | 1940–1944 | 27-3-1919 | Venlo | 20-3-1996 | Venlo | geboortedatum: tweede bron (nu alleen bidprentje); geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
 | S056 | Jeu Sijbers | jeu-sijbers | 1948–1955 | 27-10-1929 | – | 21-5-1984 | – | overlijdensdatum: tweede bron (nu alleen voetbal.com) |
-| S057 | Piet Gubbels | piet-gubbels | 1952–1959 | 31-3-1921 | Tegelen | 17-4-1994 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen voetbal.com); overlijdensplaats: tweede bron (nu alleen bidprentje) |
+| S057 | Piet Gubbels | piet-gubbels | 1952–1959 | 31-3-1921 | Tegelen | 17-4-1994 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
 | S058 | Arend Koolen | arend-koolen | 1954-1955 | 25-5-1917 | – | 8-5-1996 | – | overlijdensdatum: tweede bron (nu alleen Wikidata) |
-| S059 | Gerard van Tankeren | gerard-van-tankeren | 1954-1955 | 6-7-1938 | Venlo | 24-12-2006 | Venray | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen Wikidata); overlijdensplaats: tweede bron (nu alleen bidprentje) |
+| S059 | Gerard van Tankeren | gerard-van-tankeren | 1954-1955 | 6-7-1938 | Venlo | 24-12-2006 | Venray | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
 | S060 | Gerrit Akkermans | gerrit-akkermans | 1954-1955 | 20-9-1930 | – | 6-11-1996 | – | overlijdensdatum: tweede bron (nu alleen Wikidata) |
 | S061 | Gerrit Schencke | gerrit-schencke | 1954-1955 | 18-8-1926 | Breslau (nu Wrocław, Polen) | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-| S062 | Heini Schreurs | heini-schreurs | 1954-1955 | 30-9-1929 | Venlo | 21-8-2012 | Venlo | geboortedatum: tweede bron (nu alleen Wikipedia); geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
-| S063 | Pierre Driessen | pierre-driessen | 1954-1955 | 24-1-1930 | Tegelen | 8-6-1996 | Venlo | geboortedatum: tweede bron (nu alleen Wikipedia); geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
-| S064 | Pierre Faessen | pierre-faessen | 1954-1955 | 22-11-1932 | – | 1-1-2012 | – | geboortedatum: tweede bron (nu alleen Wikipedia); overlijdensdatum: tweede bron (nu alleen bidprentje) |
+| S062 | Heini Schreurs | heini-schreurs | 1954-1955 | 30-9-1929 | Venlo | 21-8-2012 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
+| S063 | Pierre Driessen | pierre-driessen | 1954-1955 | 24-1-1930 | Tegelen | 8-6-1996 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
+| S064 | Pierre Faessen | pierre-faessen | 1954-1955 | 22-11-1932 | – | 1-1-2012 | – | overlijdensdatum: tweede bron (nu alleen bidprentje) |
 | S065 | Coy Koopal | coy-koopal | 1954–1956 | 22-7-1932 | – | 20-12-2003 | – | overlijdensdatum: tweede bron (nu alleen voetbal.com) |
 | S066 | Hay Nijholt | hay-nijholt | 1954–1956 | 5-11-1931 | – | 16-3-2020 | – | overlijdensdatum: tweede bron (nu alleen Wikidata) |
 | S067 | Hay Lamberts | hay-lamberts | 1954–1964 | 28-3-1934 | Venlo | 26-3-2001 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
 | S068 | Harrie Steegh | harrie-steegh | 1954–1966 | 26-2-1934 | Venlo | 4-8-1989 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
-| S069 | Boy Nijholt | boy-nijholt | 1954–1967 | 5-4-1934 | Venlo | 8-6-1999 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen Wikidata); overlijdensplaats: tweede bron (nu alleen bidprentje) |
+| S069 | Boy Nijholt | boy-nijholt | 1954–1967 | 5-4-1934 | Venlo | 8-6-1999 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
 | S070 | Frans Swinkels | frans-swinkels | 1954–1969 | 2-11-1931 | Tegelen | 3-5-1994 | Tegelen | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
-| S071 | Jos Theuws | jozef-theuws | 1955–1961 | 15-12-1934 | Blerick | 4-5-2006 | Venlo | overlijdensdatum: tweede bron (nu alleen voetbal.com) |
 | S072 | Hans Sleven | hans-sleven | 1955–1967 | 6-11-1936 | – | 1-2-2023 | – | overlijdensdatum: tweede bron (nu alleen Wikidata) |
 | S073 | Faas Wilkes | faas-wilkes | 1956–1958 | 13-10-1923 | – | 15-8-2006 | – | overlijdensdatum: tweede bron (nu alleen Wikidata) |
 | S074 | Leo Snijders | leo-snijders | 1956–1958 | 25-12-1936 | – | 26-7-2018 | – | overlijdensdatum: tweede bron (nu alleen voetbal.com) |
@@ -148,15 +146,15 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S078 | Sveinung Aarnseth | sveinung-aarnseth | 1957-1958 | 15-5-1933 | – | 9-3-2019 | – | overlijdensdatum: tweede bron (nu alleen voetbal.com) |
 | S079 | Ludwig Zorgvliet | ludwig-zorgvliet | 1957–1959 | 2-6-1938 | – | 12-2-1997 | – | overlijdensdatum: tweede bron (nu alleen voetbal.com) |
 | S080 | Willy Erkens | willy-erkens | 1957–1962 | 2-9-1935 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-
-### Ronde S3: S081 t/m S120
-
-| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
-|---|---|---|---|---|---|---|---|---|
 | S081 | Graham Edwards | graham-edwards | 1959–1961 | 21-7-1936 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S082 | Cor de Meulemeester | cor-de-meulemeester | 1959–1965 | 25-8-1936 | – | 7-3-2018 | – | geboortedatum: tweede bron (nu alleen Wikipedia); overlijdensdatum: tweede bron (nu alleen Wikipedia) |
 | S083 | André Orval | andre-orval | 1959–1972 | 4-8-1940 | – | 11-11-2021 | – | overlijdensdatum: tweede bron (nu alleen Wikidata) |
 | S084 | Victor Janssen | victor-janssen | 1960–1962 | 9-10-1938 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
+
+### Ronde S3: S085 t/m S124
+
+| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
+|---|---|---|---|---|---|---|---|---|
 | S085 | Dieter Janssen | dieter-janssen | 1961-1962 | 26-11-1938 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S086 | Harrij Duda | harrij-duda | 1961-1962 | 21-3-1938 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S087 | Jan Teeuwen | jan-teeuwen | 1961–1963 | 25-1-1937 | – | 17-4-2026 | – | geboortedatum: tweede bron (nu alleen Wikipedia); overlijdensdatum: tweede bron (nu alleen Wikipedia) |
@@ -176,7 +174,7 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S101 | Don Burhenne | don-burhenne | 1963–1973 | 20-3-1946 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S102 | Rudie Driessen | rudie-driessen | 1964-1965 | 27-11-1944 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S103 | Wim Nabben | wim-nabben | 1964-1965 | 12-6-1943 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-| S104 | Karel Faasen | karel-faasen | 1964–1966 | 13-11-1937 | Maasbree | 20-1-1997 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensdatum: tweede bron (nu alleen Wikidata); overlijdensplaats: tweede bron (nu alleen bidprentje) |
+| S104 | Karel Faasen | karel-faasen | 1964–1966 | 13-11-1937 | Maasbree | 20-1-1997 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
 | S105 | Huub Vercoulen | huub-vercoulen | 1964–1977 | 22-1-1944 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S106 | Jan Verbong | jan-verbong | 1964–1977 | 27-7-1946 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S107 | Jan Gitmans | jan-gitmans | 1965-1966 | 5-5-1940 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
@@ -193,15 +191,15 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S118 | Piet Kowcz | piet-kowcz | 1967–1969 | 6-11-1948 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S119 | Ton van Elst | ton-van-elst | 1967–1969 | 2-12-1939 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S120 | Wiel Rouleaux | wiel-rouleaux | 1967–1971 | 3-2-1950 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-
-### Ronde S4: S121 t/m S160
-
-| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
-|---|---|---|---|---|---|---|---|---|
 | S121 | Wim Weijs | wim-weijs | 1968-1969 | 2-2-1943 | – | 16-8-2013 | – | overlijdensdatum: tweede bron (nu alleen voetbal.com) |
 | S122 | Ed Derix | ed-derix | 1968–1970 | 24-12-1945 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S123 | Piet Kooiman | piet-kooiman | 1968–1971 | 24-8-1948 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S124 | Huub Schuurs | huub-schuurs | 1968–1976 | 15-1-1947 | Venlo | 31-7-1996 | Venlo | geboorteplaats: tweede bron (nu alleen bidprentje); overlijdensplaats: tweede bron (nu alleen bidprentje) |
+
+### Ronde S4: S125 t/m S164
+
+| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
+|---|---|---|---|---|---|---|---|---|
 | S125 | Leo Steegs | leo-steegs | 1969-1970 | 1-4-1950 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S126 | Leo Vervoort | leo-vervoort | 1969-1970 | 21-4-1950 | – | 21-12-2025 | – | overlijdensdatum: tweede bron (nu alleen voetbal.com) |
 | S127 | Harald Stoter | harald-stoter | 1969–1972 | 12-12-1940 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
@@ -238,15 +236,15 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S158 | Piet Driessen | piet-driessen | 1974-1975 | 1-6-1950 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S159 | Rob van Soest | rob-van-soest | 1974-1975 | 14-5-1957 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S160 | Eddy Beckers | eddy-beckers | 1974–1976 | 26-9-1954 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-
-### Ronde S5: S161 t/m S200
-
-| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
-|---|---|---|---|---|---|---|---|---|
 | S161 | Eddy Sobczak | eddy-sobczak | 1974–1981 | 19-5-1947 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S162 | Henk Verheezen | henk-verheezen | 1975-1976 | 26-8-1954 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S163 | Jos Klingen | jos-klingen | 1975–1977 | 24-5-1947 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S164 | Leo Cordang | leo-cordang | 1975–1977 | 6-4-1955 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
+
+### Ronde S5: S165 t/m S204
+
+| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
+|---|---|---|---|---|---|---|---|---|
 | S165 | Harrie Schreurs | harrie-schreurs | 1975–1981 | 31-12-1954 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S166 | Stefan Kurcinac | stefan-kurcinac | 1975–1981 | 4-4-1948 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S167 | Ger van Rosmalen | ger-van-rosmalen | 1975–1988 | 12-3-1955 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
@@ -283,15 +281,15 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S198 | Hans Mewiss | hans-mewiss | 1980–1982 | 8-9-1961 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S199 | Glenn Goulding | glenn-goulding | 1980–1983 | 27-3-1962 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S200 | Heinz Mostert | heinz-mostert | 1980–1983 | 29-8-1949 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-
-### Ronde S6: S201 t/m S240
-
-| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
-|---|---|---|---|---|---|---|---|---|
 | S201 | Peter Ressel | peter-ressel | 1980–1984 | 4-12-1945 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S202 | Jos Luhukay | jos-luhukay | 1980–1989 | 13-6-1963 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S203 | Gerrit Vooys | gerrit-vooys | 1981–1984 | 11-10-1947 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S204 | Gé de Renett | ge-de-renett | 1981–1984 | 4-7-1963 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
+
+### Ronde S6: S205 t/m S244
+
+| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
+|---|---|---|---|---|---|---|---|---|
 | S205 | Jos Rutten | jos-rutten | 1981–1993 | 11-11-1962 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S206 | Peter van den Bergh | peter-van-den-bergh | 1982–1984 | 30-8-1963 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S207 | John Versleeuwen | john-versleeuwen | 1982–1986 | 4-8-1963 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
@@ -328,15 +326,15 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S238 | Marcel Peters | marcel-peters | 1988–1990 | 24-7-1966 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S239 | Rob Rijnink | rob-rijnink | 1988–1990 | 2-10-1965 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S240 | Rik Laurs | rik-laurs | 1988–1991 | 2-11-1963 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-
-### Ronde S7: S241 t/m S280
-
-| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
-|---|---|---|---|---|---|---|---|---|
 | S241 | Jack Weerts | jack-weerts | 1988–1992 | 22-11-1969 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S242 | Harold Derix | harold-derix | 1988–1995 | 17-4-1970 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S243 | Jay Driessen | jay-driessen | 1988–1995 | 4-8-1969 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S244 | Maurice Graef | maurice-graef | 1988–2002 | 22-8-1969 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
+
+### Ronde S7: S245 t/m S284
+
+| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
+|---|---|---|---|---|---|---|---|---|
 | S245 | Earnest Stewart | earnest-stewart | 1988–2005 | 28-3-1969 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S246 | Frank van Straalen | frank-van-straalen | 1989-1990 | 23-1-1964 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S247 | Jean-Pierre Pas | jean-pierre-pas | 1989-1990 | 7-8-1968 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
@@ -373,15 +371,15 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S278 | Micky Oestreich | micky-oestreich | 1993-1994 | 21-8-1969 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S279 | Remco Torken | remco-torken | 1993-1994 | 3-1-1972 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S280 | Erwin Wolter | erwin-wolter | 1993–1995 | 12-4-1973 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-
-### Ronde S8: S281 t/m S320
-
-| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
-|---|---|---|---|---|---|---|---|---|
 | S281 | Jaap Geurtjens | jaap-geurtjens | 1993–1996 | 9-8-1974 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S282 | Nico van der Meer | nico-van-der-meer | 1993–1998 | 8-2-1972 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S283 | Alfred Knippenberg | alfred-knippenberg | 1994-1995 | 27-8-1969 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S284 | Cedric Ihalauw | cedric-ihalauw | 1994-1995 | 11-12-1971 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
+
+### Ronde S8: S285 t/m S324
+
+| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
+|---|---|---|---|---|---|---|---|---|
 | S285 | Dennis van der Zwan | dennis-van-der-zwan | 1994-1995 | 8-11-1975 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S286 | Ivo Cattenstart | ivo-cattenstart | 1994-1995 | 27-9-1973 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S287 | Marco de Laat | marco-de-laat | 1994-1995 | 28-10-1972 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
@@ -418,15 +416,15 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S318 | Lennart Nederkoorn | lennart-nederkoorn | 1997–2000 | 23-10-1975 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S319 | Ian Wimmer | ian-wimmer | 1998-1999 | 11-8-1977 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S320 | Rick van de Stelt | rick-van-de-stelt | 1998-1999 | 12-9-1979 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-
-### Ronde S9: S321 t/m S360
-
-| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
-|---|---|---|---|---|---|---|---|---|
 | S321 | Rob Zegers | rob-zegers | 1998–2003 | 27-9-1979 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S322 | Rein Baart | rein-baart | 1998–2007 | 13-4-1972 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S323 | Edwin Linssen | edwin-linssen | 1998–2008 | 28-8-1980 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S324 | Fatih Sonkaya | fatih-sonkaya | 1999-2000 | 1-7-1981 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
+
+### Ronde S9: S325 t/m S364
+
+| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
+|---|---|---|---|---|---|---|---|---|
 | S325 | Gerrie Schaap | gerrie-schaap | 1999-2000 | 9-11-1964 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S326 | Niermel Ramkhelawan | niermel-ramkhelawan | 1999-2000 | 6-8-1977 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S327 | Jan Martens | jan-martens | 1999–2001 | 18-9-1969 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
@@ -463,15 +461,15 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S358 | Marcel Meeuwis | marcel-meeuwis | 2002–2013 | 31-10-1980 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S359 | Dirk van Osch | dirk-van-osch | 2003-2004 | 16-1-1983 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S360 | Erik Stock | erik-stock | 2003-2004 | 10-5-1971 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-
-### Ronde S10: S361 t/m S400
-
-| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
-|---|---|---|---|---|---|---|---|---|
 | S361 | Gijs Cales | gijs-cales | 2003-2004 | 3-7-1977 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S362 | Humphrey Rudge | humphrey-rudge | 2003-2004 | 15-8-1977 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S363 | Luc Joordens | luc-joordens | 2003-2004 | 23-6-1983 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S364 | Arno Arts | arno-arts | 2003–2005 | 26-6-1969 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
+
+### Ronde S10: S365 t/m S404
+
+| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
+|---|---|---|---|---|---|---|---|---|
 | S365 | Bas Wijnen | bas-wijnen | 2003–2005 | 19-11-1980 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S366 | Djimmie van Putten | djimmie-van-putten | 2003–2005 | 18-5-1984 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S367 | John van Loenhout | john-van-loenhout | 2003–2005 | 24-4-1977 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
@@ -508,15 +506,15 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S398 | Michael Timisela | michael-timisela | 2007–2012 | 5-5-1986 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S399 | Danny Wintjens | danny-wintjens | 2007–2015 | 30-9-1983 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S400 | Kevin van Dessel | kevin-van-dessel | 2008–2010 | 9-4-1979 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-
-### Ronde S11: S401 t/m S440
-
-| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
-|---|---|---|---|---|---|---|---|---|
 | S401 | Ruben Schaken | ruben-schaken | 2008–2010 | 3-4-1982 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S402 | Rick Verbeek | rick-verbeek | 2008–2012 | 14-12-1988 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S403 | Soufiane Dadda | soufiane-dadda | 2008–2012 | 18-6-1990 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S404 | Quin Kruijsen | quin-kruijsen | 2008–2016 | 27-11-1990 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
+
+### Ronde S11: S405 t/m S444
+
+| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
+|---|---|---|---|---|---|---|---|---|
 | S405 | Gonzalo García | gonzalo-garcia | 2009-2010 | 13-10-1983 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S406 | Henrico Drost | henrico-drost | 2009-2010 | 21-1-1987 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S407 | Jasar Takak | jasar-takak | 2009-2010 | 4-3-1982 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
@@ -553,15 +551,15 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S438 | Niclas Heimann | niclas-heimann | 2012-2013 | 12-3-1991 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S439 | Ricky van Haaren | ricky-van-haaren | 2012-2013 | 21-6-1991 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S440 | Roland Bergkamp | roland-bergkamp | 2012-2013 | 3-4-1991 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-
-### Ronde S12: S441 t/m S480
-
-| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
-|---|---|---|---|---|---|---|---|---|
 | S441 | Jules Reimerink | jules-reimerink | 2012–2014 | 30-9-1989 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S442 | Oguzhan Türk | oguzhan-turk | 2012–2014 | 17-5-1986 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S443 | Guus Joppen | guus-joppen | 2012–2015 | 14-11-1989 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S444 | Jeffrey Altheer | jeffrey-altheer | 2012–2015 | 9-3-1987 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
+
+### Ronde S12: S445 t/m S484
+
+| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
+|---|---|---|---|---|---|---|---|---|
 | S445 | Niki Mäenpää | niki-maenpaa | 2012–2015 | 23-1-1985 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S446 | Yuki Otsu | yuki-otsu | 2012–2015 | 24-3-1990 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S447 | Nils Röseler | nils-roseler | 2012–2020 | 10-2-1992 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
@@ -598,15 +596,15 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S478 | Sam Westley | sam-westley | 2015-2016 | 4-2-1994 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S479 | Leandro Resida | leandro-resida | 2015–2017 | 11-10-1989 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S480 | Evren Korkmaz | evren-korkmaz | 2015–2019 | 27-4-1997 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-
-### Ronde S13: S481 t/m S520
-
-| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
-|---|---|---|---|---|---|---|---|---|
 | S481 | Ralf Seuntjens | ralf-seuntjens | 2015–2019 | 17-4-1989 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S482 | Johnatan Opoku | johnatan-opoku | 2015–2020 | 18-4-1990 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S483 | Torino Hunte | torino-hunte | 2015–2021 | 14-12-1990 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S484 | Moreno Rutten | moreno-rutten | 2015–2024 | 28-4-1993 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
+
+### Ronde S13: S485 t/m S524
+
+| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
+|---|---|---|---|---|---|---|---|---|
 | S485 | Delano van Crooij | delano-van-crooij | 2015–2025 | 5-6-1991 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S486 | Cendrino Misidjan | cendrino-misidjan | 2016-2017 | 29-8-1988 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S487 | Gedion Zelalem | gedion-zelalem | 2016-2017 | 26-1-1997 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
@@ -643,15 +641,15 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S518 | Yahcuroo Roemer | yahcuroo-roemer | 2018–2025 | 22-7-2001 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S519 | Elia Soriano | elia-soriano | 2019-2020 | 26-6-1989 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S520 | Haji Wright | haji-wright | 2019-2020 | 27-3-1998 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-
-### Ronde S14: S521 t/m S560
-
-| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
-|---|---|---|---|---|---|---|---|---|
 | S521 | Jerome Sinclair | jerome-sinclair | 2019-2020 | 20-9-1996 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S522 | John Yeboah | john-yeboah | 2019-2020 | 23-6-2000 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S523 | Lee Cattermole | lee-cattermole | 2019-2020 | 21-3-1988 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S524 | Richard Neudecker | richard-neudecker | 2019-2020 | 29-10-1996 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
+
+### Ronde S14: S525 t/m S564
+
+| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
+|---|---|---|---|---|---|---|---|---|
 | S525 | Samuel Scheimann | samuel-scheimann | 2019-2020 | 3-11-1987 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S526 | Thomas Bruns | thomas-bruns | 2019-2020 | 7-1-1992 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S527 | Roy Gelmi | roy-gelmi | 2019–2021 | 1-3-1995 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
@@ -688,15 +686,15 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S558 | Nick Venema | nick-venema | 2021–2023 | 9-4-1999 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S559 | Sem Dirks | sem-dirks | 2021–2023 | 14-3-2001 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S560 | Sven Braken | sven-braken | 2021–2023 | 12-6-1993 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-
-### Ronde S15: S561 t/m S600
-
-| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
-|---|---|---|---|---|---|---|---|---|
 | S561 | Richard Sedlacek | richard-sedlacek | 2021–2024 | 21-6-1999 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S562 | Thijme Verheijen | thijme-verheijen | 2021–2025 | 13-4-2003 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S563 | Joep Kluskens | joep-kluskens | 2021–2026 | 9-11-2002 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S564 | Daan Huisman | daan-huisman | 2022-2023 | 26-7-2002 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
+
+### Ronde S15: S565 t/m S604
+
+| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
+|---|---|---|---|---|---|---|---|---|
 | S565 | Jens Jacobs | jens-jacobs | 2022-2023 | 19-11-2003 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S566 | Kristófer Kristinsson | kristofer-kristinsson | 2022-2023 | 7-4-1999 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S567 | Özcan Yasar | ozcan-yasar | 2022-2023 | 13-1-2002 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
@@ -733,15 +731,15 @@ Lever per ronde één JSON-bestand `personen_andere_bron_<ronde>.json` (bijv. `p
 | S598 | Driess Saddiki | driess-saddiki | 2024–2026 | 9-8-1996 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S599 | Layee Kromah | layee-kromah | 2024–2026 | 7-6-2003 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S600 | Navarone Foor | navarone-foor | 2024–2026 | 4-2-1992 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
-
-### Ronde S16: S601 t/m S622
-
-| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
-|---|---|---|---|---|---|---|---|---|
 | S601 | Naïm Matoug | naim-matoug | 2024–2026 | 12-4-2003 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S602 | Sylian Mokono | sylian-mokono | 2024–2026 | 22-3-1999 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S603 | Tim Braem | tim-braem | 2024–2026 | 13-2-2006 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S604 | Dean Zandbergen | dean-zandbergen | 2024–2027 | 5-9-2001 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
+
+### Ronde S16: S605 t/m S622
+
+| ID | Naam | Persoons-ID | Bij VVV | Geboren | Geboorteplaats | Overleden | Overlijdensplaats | Wat ontbreekt |
+|---|---|---|---|---|---|---|---|---|
 | S605 | Gabin Blancquart | gabin-blancquart | 2024–2027 | 28-2-2004 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S606 | Tijn Joosten | tijn-joosten | 2024–2027 | 15-8-2006 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |
 | S607 | Trevor Doornbusch | trevor-doornbusch | 2024–2027 | 6-7-1999 | – | – | – | geboortedatum: tweede bron (nu alleen Wikipedia) |

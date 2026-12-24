@@ -540,6 +540,23 @@ for line in open('deaths_wd.txt', encoding='utf-8').read().splitlines():
     f = line.split('¦'); OTHER.append(('Wikidata', f[0], f[1], f[2]))
 def _surn(n): return re.sub(r'[^a-z]', '', unicodedata.normalize('NFKD', n.split()[-1].lower()).encode('ascii', 'ignore').decode())
 import unicodedata
+# correcties op gegevens van de oude site (pipeline/persoon_correcties.json, besluit Dave; rol A)
+_PCOR = {}
+if os.path.exists('persoon_correcties.json'):
+    _idnaam = {l.split('\t')[0]: l.rstrip('\n').split('\t')[1] for l in open('personen_ids.tsv', encoding='utf-8') if l.strip() and not l.startswith('#')}
+    for _k, _v in json.load(open('persoon_correcties.json', encoding='utf-8'))['correcties'].items():
+        assert _k in _idnaam, f'persoon_correcties.json: onbekende persoons-ID {_k}'
+        _PCOR[_idnaam[_k]] = _v
+for p in plist:
+    _c = _PCOR.get(p['n'], {}).get('b')
+    if _c:
+        assert p['b'] == _c['was'], f"persoon_correcties.json: {p['n']} geboortedatum is {p['b']}, verwacht {_c['was']}"
+        p['b'] = _c['waarde']
+    for _f in ('gp', 'dp', 'fn'):
+        _c = _PCOR.get(p['n'], {}).get(_f)
+        if _c:
+            assert (p.get(_f) or '') == _c['was'], f"persoon_correcties.json: {p['n']} {_f} is {p.get(_f)}, verwacht {_c['was']!r}"
+            p[_f] = _c['waarde']
 for p in plist:
     if not p['b'] and WPB.get(p['n']): p['b'] = WPB[p['n']]
 BX = {l.split('¦')[0]: l.split('¦')[1] for l in open('births_extra.txt', encoding='utf-8').read().splitlines() if l}
@@ -586,6 +603,16 @@ for p in plist:
         alld = ({d} if d else set()) | dates
         if len(alld) > 1: p['dn'] = 'Bronnen verschillen: ' + ', '.join(sorted(alld)); DCONF.append((p['n'], sorted(alld)))
         if not d: p['du'] = 1
+for p in plist:
+    _c = _PCOR.get(p['n'], {}).get('dd')
+    if _c:
+        assert p.get('dd') == _c['was'], f"persoon_correcties.json: {p['n']} overlijdensdatum is {p.get('dd')}, verwacht {_c['was']}"
+        p['ds'] = _c['bronnen'][0]['naam']; p.pop('du', None)
+        if _c['waarde'] == _c['was']: continue      # alleen de bron verandert; "Bronnen verschillen" blijft zoals het was
+        p['dd'] = _c['waarde']
+        _anders = sorted({o[3] for o in OTHER if o[3] and o[3] != _c['waarde'] and o[2] == p['b'] and _surn(o[1]) == _surn(p['n'])})
+        if _anders: p['dn'] = 'Bronnen verschillen: ' + ', '.join(sorted(set(_anders) | {_c['waarde']}))
+        else: p.pop('dn', None); DCONF[:] = [x for x in DCONF if x[0] != p['n']]
 print('deaths', sum(1 for p in plist if 'dd' in p), 'conflicts', DCONF, 'birth', BCONF)
 json.dump({'geboorte': [list(x) for x in BCONF if x[1] and x[2] and x[1] != x[2]], 'overlijden': [list(x) for x in DCONF]},
           open('controle_bronnen.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
