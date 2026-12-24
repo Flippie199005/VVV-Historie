@@ -46,4 +46,24 @@ def markeer(_d, pad=BESTAND):
         if r.get('overgespeeld'): m['overgespeeld'] = r['overgespeeld']
         if r.get('restant'): m['restant'] = True   # het overgespeelde duel is het restant, geen volledige overspeling
     print('gestaakte duels:', len(regels))
+    markeer_geschrapt(_d, pad)
     return len(regels)
+
+
+def markeer_geschrapt(_d, pad=BESTAND):
+    """Geschrapte duels (besluit Dave 24-12-2026, sectie `geschrapt` in gestaakte_duels.json): het duel is uitgespeeld en heeft
+    een eindstand, maar de uitslag werd achteraf geschrapt. Verschil met gestaakt: gestaakt = geen eindstand (afgebroken),
+    geschrapt = wel een eindstand die niet telt. Beide houden c "X" en krijgen c_orig."""
+    regels = json.load(open(pad, encoding='utf-8')).get('geschrapt', {})
+    per = {f"{m['d']}|{m['o']}": m for m in _d['matches']}
+    n = 0
+    for sleutel, r in regels.items():
+        m = per.get(sleutel)
+        if not m: print(f'LET OP: gestaakte_duels.json: geschrapt duel {sleutel} niet gevonden'); continue
+        if m.get('c') != 'X': raise SystemExit(f'gestaakte_duels.json: geschrapt {sleutel} heeft c {m.get("c")!r}, verwacht "X"')
+        if m.get('gestaakt'): raise SystemExit(f'gestaakte_duels.json: {sleutel} staat zowel bij gestaakt als bij geschrapt')
+        m['geschrapt'] = True
+        m['c_orig'] = r['c_orig']
+        n += 1
+    print('geschrapte duels:', n)
+    return n

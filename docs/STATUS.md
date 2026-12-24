@@ -759,10 +759,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
-- **C – kenmerk "geschrapt":** SC Amersfoort – FC VVV 2-0 (17-10-1982) is een competitieduel waarvan de uitslag is geschrapt
+- ~~**C – kenmerk "geschrapt":** SC Amersfoort – FC VVV 2-0 (17-10-1982) is een competitieduel waarvan de uitslag is geschrapt
   (faillissement SC Amersfoort, 15-12-1982); het staat nu als `c` "X" zonder label. Graag, net als bij gestaakte duels, een kenmerk
   `geschrapt: true` met `c_orig` "C" (bv. via een eigen lijst of `gestaakte_duels.json` uitgebreid), zodat de site "eerste divisie ·
-  geschrapt" kan tonen. Sleutel: `1982-10-17|SC Amersfoort`.
+  geschrapt" kan tonen. Sleutel: `1982-10-17|SC Amersfoort`.~~ (gedaan door C, 24-12-2026)
 - **C – automatische invoer mist oefenduels:** `wedstrijd_invoeren.py` verwerkt alleen duels uit `data.json → fixtures`, en dat
   programma komt van ESPN (`LIGA = ['ned.2', 'ned.1', 'ned.cup']`). Oefenduels staan daar niet in, dus ze worden nooit opgepakt; Wikipedia
   vult alleen bestaande duels aan. Voorbeeld: VVV – MVV Maastricht 2-0 (23-11-2026, achter gesloten deuren) staat op Wikipedia maar niet
@@ -1786,6 +1786,12 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 24-12-2026 (kenmerk geschrapt; besluit Dave 24-12-2026, punt van A):** sectie `geschrapt` in `pipeline/gestaakte_duels.json`,
+toegepast door `gestaakt.markeer_geschrapt`: SC Amersfoort – FC VVV 17-10-1982 krijgt `geschrapt: true` en `c_orig` "C"; `c` blijft "X".
+Verschil met gestaakt (DATAMODEL): gestaakt = afgebroken, geen eindstand; geschrapt = uitgespeeld met eindstand, die niet telt. De trainer
+wordt nu ook bij gestaakte en geschrapte duels zonder `tr` uit de staf ingevuld (`oefen_trainers`, zelfde regel): Sef Vergoossen. Test in
+`test_stats.py`; `stats.json` ongewijzigd.
+
 **Af 23-12-2026 (tijdlijn "Naam wordt weer VVV"; punt van A):** `build_stats.clubnaam_regels` geeft vanaf 1954 elke naamswijziging een
 tijdlijnregel, ook terug naar een eerdere naam ("Naam wordt weer VVV"; was: VVV vanaf 1954 overgeslagen, behalve 1985). Een naam met alleen een
 maand als `van` krijgt de dag uit de `datum_notitie` als die precies één datum in die maand noemt (`dag_uit_notitie`, geen vaste datum in de
@@ -2089,6 +2095,10 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – geschrapt (24-12-2026):** bij `matches[].geschrapt` de soort uit `c_orig` tonen met het label "· geschrapt" (bijv. "Eerste divisie ·
+  geschrapt"), net als bij gestaakt, maar mét de gewone uitslag (het duel is uitgespeeld) en zonder uitslagbolletje (telt niet mee). In het
+  soortfilter bij wedstrijden een keuze "geschrapt" (naast "gestaakt" en "teruggetrokken"), en zoeken op "geschrapt" laten vinden. In
+  de drie talen (nl "geschrapt", de "annulliert"/"gestrichen", en "annulled"/"expunged"; keuze aan D). Nu één duel: SC Amersfoort – FC VVV 17-10-1982.
 - ~~**D – formulier Bijdragen omzetten naar uploaden in stukken** (23-12-2026, video's > 90 MB): de Worker kent geen enkel POST meer.
   Formulier volgt `POST /start` (JSON met velden, `cf-turnstile-response` en `bestanden: [{naam, grootte, type}]`) → per bestand
   `PUT /deel?id=&bestand=&uploadId=&nr=&token=` met `bestand.slice((nr-1)*deelgrootte, nr*deelgrootte)` (voortgangsbalk over alle bytes;

@@ -226,17 +226,19 @@ def oefen_trainers(_d):
     ná het aanvullen van de trainerseizoenen uit de officiële duels. Eén hoofdtrainer (staf `f: "T"`) in het seizoen: die.
     Meer: de trainer van het dichtstbijzijnde officiële duel ervóór in hetzelfde seizoen, anders (zomeroefenduels) die van het
     eerste officiële duel erna, mits dat een van de hoofdtrainers van dat seizoen is. Geen hoofdtrainer in de staf: leeg.
-    De staf heeft geen datums, alleen seizoenen (juli hoort bij het nieuwe seizoen). `src.tr = "staf"`. Bestaande `tr` blijft."""
+    De staf heeft geen datums, alleen seizoenen (juli hoort bij het nieuwe seizoen). `src.tr = "staf"`. Bestaande `tr` blijft.
+    Ook bij gestaakte en geschrapte duels (c "X" met `c_orig`; besluit Dave 24-12-2026), met dezelfde regel."""
     per_sz = {}
     for s in _d['staff']:
         if s.get('f') == 'T':
             for sz in s.get('s') or []: per_sz.setdefault(sz, []).append(s['n'])
     off = {}
     for x in _d['matches']:
-        if x.get('c') != 'V' and x.get('tr') and not x.get('ploeg'): off.setdefault(_seizoen(x), []).append(x)
+        if x.get('c') not in ('V', 'X') and x.get('tr') and not x.get('ploeg'): off.setdefault(_seizoen(x), []).append(x)
     telling = {'ingevuld': 0, 'geen_trainer_in_staf': 0, 'niet_eenduidig': 0}
     for m in _d['matches']:
-        if m.get('c') != 'V' or m.get('tr') or m.get('ploeg'): continue
+        niet_tellend = m.get('c') == 'X' and m.get('c_orig')   # gestaakt of geschrapt
+        if (m.get('c') != 'V' and not niet_tellend) or m.get('tr') or m.get('ploeg'): continue
         sz = _seizoen(m)
         namen = per_sz.get(sz, [])
         naam = namen[0] if len(namen) == 1 else None
@@ -252,7 +254,7 @@ def oefen_trainers(_d):
         m['tr'] = naam
         m.setdefault('src', {})['tr'] = 'staf'
         telling['ingevuld'] += 1
-    print('trainers bij oefenduels uit de staf:', telling)
+    print('trainers bij oefenduels (en gestaakte/geschrapte duels) uit de staf:', telling)
     return telling
 
 

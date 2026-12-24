@@ -26,5 +26,12 @@
       "overgespeeld": "2018-12-06",
       "_bron": "Eredivisie 2018-19, gestaakt na het uitvallen van de lichtmasten; overgespeeld 6-12-2018 (c C)"
     }
+  },
+  "_uitleg_geschrapt": "Geschrapte duels (besluit Dave 24-12-2026): uitgespeeld, met een eindstand, maar de uitslag is achteraf geschrapt (bijv. faillissement van de tegenstander). c blijft \"X\" (telt niet mee); geschrapt: true en c_orig. Sleutel: datum|tegenstander. Chat C.",
+  "geschrapt": {
+    "1982-10-17|SC Amersfoort": {
+      "c_orig": "C",
+      "_bron": "Wikipedia FC VVV 1982/83 (doorgestreept, 'uitslag geschrapt') en Eerste divisie 1982/83/Wedstrijden; SC Amersfoort failliet 15-12-1982"
+    }
   }
 }

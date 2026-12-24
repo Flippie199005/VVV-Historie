@@ -129,6 +129,25 @@ try:
 except SystemExit: _stop = True
 eis('gestaakt: een duel dat geen X is stopt de bouw', _stop)
 
+# geschrapte duels (besluit Dave 24-12-2026; sectie geschrapt in gestaakte_duels.json)
+_gs = [m for m in dd['matches'] if m.get('geschrapt')]
+eis('geschrapt: SC Amersfoort - FC VVV 17-10-1982, c X, c_orig C, met eindstand, niet gestaakt',
+    [(m['d'], m['o'], m['c'], m.get('c_orig'), m['gf'], m['ga']) for m in _gs] == [('1982-10-17', 'SC Amersfoort', 'X', 'C', 0, 2)]
+    and not any(m.get('gestaakt') for m in _gs), _gs and {k: _gs[0].get(k) for k in ('d', 'c', 'c_orig', 'gestaakt')})
+eis('geschrapt: trainer van het seizoen ingevuld (uit de staf)', all(m.get('tr') for m in _gs), [m.get('tr') for m in _gs])
+eis('geschrapt: telt niet mee in seizoen 1982-1983', st['seizoenen']['1982-1983']['betaald']['wedstrijden']
+    == sum(1 for m in dd['matches'] if m['c'] in b.OFFICIEEL and b.seizoen_van(m) == '1982-1983'))
+with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False) as _f:
+    json.dump({'duels': {}, 'geschrapt': {'2000-01-01|Q': {'c_orig': 'C'}}}, _f)
+try:
+    gst.markeer({'matches': [{'d': '2000-01-01', 'o': 'Q', 'c': 'C'}]}, _f.name); _stop = False
+except SystemExit: _stop = True
+eis('geschrapt: een duel dat geen X is stopt de bouw', _stop)
+_xd = {'staff': [{'n': 'A', 'f': 'T', 's': ['1982-1983']}],
+       'matches': [{'d': '1982-10-17', 'c': 'X', 'c_orig': 'C'}, {'d': '1982-10-20', 'c': 'X'}]}
+bl.oefen_trainers(_xd)
+eis('trainer: gestaakt/geschrapt duel krijgt de trainer, een gewoon X-duel niet', [m.get('tr') for m in _xd['matches']] == ['A', None])
+
 # selectie aanvullen met een bron (pipeline/selectie_extra.json, 22-12-2026)
 import tempfile as _tf
 def _se(inhoud):
