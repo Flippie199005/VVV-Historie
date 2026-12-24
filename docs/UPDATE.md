@@ -82,6 +82,21 @@ vingerafdruk) in de wachtrij. Dat is zo bij een waarneming die de bouw gebruikt 
 geen twee gelijke bronnen of de bron geeft iets anders) of bij een melding. Hetzelfde item komt bij een volgende run niet opnieuw.
 Daves invoer wordt nooit geraakt. De bron komt in `bronnenlijst` met wat hij bevestigt. Getest in `pipeline/test_controle_va.py`.
 
+**Oefenduels (besluit Dave 24-12-2026):** ESPN heeft geen oefenduels, dus de invoer hierboven pakt ze niet op. Na de stand (in de
+invoer-job en 's ochtends in de job `stand`) leest `pipeline/oefenduels_invoeren.py` de sectie *Oefenwedstrijden* van de Wikipedia-pagina
+"VVV-Venlo in het seizoen …" van het lopende seizoen (`data.json` → `squad.s`; niet die van VVV-Venlo O21). Elk oefenduel met een eindstand,
+een uur na afloop (`aftrap.invoertijd`, aanvangstijd uit de datumregel, anders 20:00), dat nog niet in `data.json` staat en nooit eerder in de
+wachtrij stond (ook niet afgewezen), wordt:
+- **ingevoerd** (`nieuwe_wedstrijd`, `c` "V", status `nieuw`) als het **clubverslag** op vvv-venlo.nl dezelfde uitslag geeft (alleen gezocht
+  tot 3 dagen na het duel; ouder staat het niet meer in het nieuwsoverzicht). Samenvoegen met dezelfde veldregels als hierboven
+  (`samenvoegen`, eerste bron Wikipedia). Onbekende VVV-spelers (bijv. proefspelers) worden geen nieuwe persoon; dan blijven opstelling en
+  doelpunten leeg (melding in de `samenvatting`). ESPN-berichten over oefenduels zijn er niet, dus Wikipedia + ESPN komt niet voor;
+- anders een **voorstel**: zelfde item, maar status `voorstel`, met alleen uitslag, en waar Wikipedia ze geeft ruststand, toeschouwers,
+  scheidsrechter en aanvangstijd. `verwerk_wachtrij.py` verwerkt alleen status `nieuw`; Dave keurt het voorstel goed in het beheerscherm
+  (status `nieuw`, dan telt het als zijn invoer) of wijst het af.
+`door` is `automatisch (oefenduel)`. Met `droog = 1` alleen tonen. Getest zonder netwerk in `pipeline/test_oefenduels.py` (op de opgeslagen
+pagina `pipeline/wikipedia/VVV-Venlo in het seizoen 2026_27.txt`).
+
 De stappen hieronder zijn de **handmatige terugvaloptie** (bijv. een bekerduel dat ESPN niet heeft, of als
 een bron langer dan een paar dagen niets geeft).
 
@@ -172,7 +187,7 @@ andere bouwt of haalt op en start daarna `pages.yml`.
 | `onedrive-inbox.yml` – OneDrive-link naar inbox | met de hand (deellink) | kopieert naar de R2-inbox en start `beelden-inbox.yml` |
 | `archieffotos.yml` – Archieffoto's ophalen | met de hand (archief: Gemeentearchief Venlo of Nationaal Archief; proefrun met `droog` = 1) | foto's naar R2 en catalogus, slaat op en start `pages.yml` |
 | `beelden-draaien.yml` – Beelden draaien | vanzelf als `pipeline/beelden/catalogus.json` op `main` verandert (een push vanuit een andere workflow start hem niet), of met de hand | beelden met `"draai": 90/180/270` krijgen een gedraaide webversie en thumbnail op R2, slaat op en start `pages.yml` (`docs/BEELDEN.md`) |
-| `wedstrijd-invoeren.yml` – Wedstrijd automatisch invoeren | elk kwartier van 14:00/15:00 tot middernacht (Venlo-tijd; poort-job kijkt of een duel een uur na afloop aan de beurt is), 3x per dag 's ochtends voor achterstand en aanvangstijden, of met de hand (datum, proefrun) | gespeeld duel uit ESPN + clubverslag (daarna aangevuld met Wikipedia) in de wachtrij, aanvangstijden van komende duels uit ESPN; daarna `beheer-bouwen.yml` |
+| `wedstrijd-invoeren.yml` – Wedstrijd automatisch invoeren | elk kwartier van 14:00/15:00 tot middernacht (Venlo-tijd; poort-job kijkt of een duel een uur na afloop aan de beurt is), 3x per dag 's ochtends voor achterstand en aanvangstijden, of met de hand (datum, proefrun) | gespeeld duel uit ESPN + clubverslag (daarna aangevuld met Wikipedia) in de wachtrij, stand, oefenduels uit de Wikipedia-oefentabel (met clubverslag ingevoerd, anders als voorstel), aanvangstijden van komende duels uit ESPN; daarna `beheer-bouwen.yml` |
 | `bronnen-ophalen.yml` – Bronpagina's ophalen | maandag 03:47 UTC (Wikipedia, lopend seizoen) of met de hand (Wikipedia/RSSSF, seizoenen) | slaat de pagina's op en start `beheer-bouwen.yml` |
 
 Opslaan vanuit een workflow gaat via `scripts/opslaan.sh` (bij een gelijktijdige push tot 3 pogingen; botsen alleen gegenereerde `site/*.json`-bestanden, dan neemt het de versie van `main` en bouwt opnieuw (`OPNIEUW_BOUWEN`, aan in `archieffotos.yml` en `beelden-inbox.yml`); botst een bronbestand, dan stopt de poging zonder half samengevoegde staat).

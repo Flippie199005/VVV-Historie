@@ -16,6 +16,9 @@ name: Wedstrijd automatisch invoeren
 # dezelfde run opnieuw, tot 8 keer met 15 minuten pauze (getallen in pipeline/aftrap.py). Zonder twee bronnen wordt niets ingevoerd.
 # Stand (20-12-2026): na de invoer en 's ochtends haalt pipeline/stand_ophalen.py de stand van het lopende seizoen bij ESPN en
 # Wikipedia; alleen als beide voor elke club gelijk zijn, komt hij als item `stand` in de wachtrij (twee-bronnenregel).
+# Oefenduels (besluit Dave 24-12-2026): ESPN heeft ze niet; pipeline/oefenduels_invoeren.py leest de oefentabel van de
+# Wikipedia-seizoenspagina na de stand (zelfde jobs). Met het clubverslag als tweede bron: ingevoerd als c V; anders een
+# voorstel (status 'voorstel') dat Dave in het beheerscherm goedkeurt of afwijst.
 on:
   schedule:
     - cron: "*/15 13-23 * * *"      # UTC; elk kwartier van 14:00/15:00 tot middernacht in Venlo
@@ -121,12 +124,19 @@ jobs:
           ARGS=""
           [ "$DROOG" = "1" ] && ARGS="--droog"
           (cd pipeline && python3 stand_ophalen.py $ARGS) || echo "stand ophalen mislukt; de volgende run probeert het opnieuw"
+      - name: Oefenduels voorstellen of invoeren (Wikipedia + clubverslag)
+        env:
+          DROOG: ${{ github.event.inputs.droog }}
+        run: |
+          ARGS=""
+          [ "$DROOG" = "1" ] && ARGS="--droog"
+          (cd pipeline && python3 oefenduels_invoeren.py $ARGS) || echo "oefenduels mislukt; de volgende run probeert het opnieuw"
       - name: Opslaan en bouwen
         if: github.event.inputs.droog != '1'
         env:
           GH_TOKEN: ${{ github.token }}
           GIT_NAAM: wedstrijd-invoeren
-        run: bash scripts/opslaan.sh "Wedstrijd automatisch ingevoerd of aangevuld (ESPN, clubverslag, Wikipedia)" bouwen pipeline/beheer/wijzigingen.json pipeline/wikipedia
+        run: bash scripts/opslaan.sh "Wedstrijd automatisch ingevoerd of aangevuld (ESPN, clubverslag, Wikipedia; oefenduels)" bouwen pipeline/beheer/wijzigingen.json pipeline/wikipedia
 
   stand:
     # 's ochtends (en bij een handmatige run zonder datum), alleen als de invoer-job niet draaide: die werkt de stand zelf bij
@@ -146,12 +156,19 @@ jobs:
           [ "$DROOG" = "1" ] && ARGS="--droog"
           python3 scripts/wikipedia_ophalen.py || echo "Wikipedia ophalen mislukt; verder met de vorige versie"
           (cd pipeline && python3 stand_ophalen.py $ARGS)
+      - name: Oefenduels voorstellen of invoeren (Wikipedia + clubverslag)
+        env:
+          DROOG: ${{ github.event.inputs.droog }}
+        run: |
+          ARGS=""
+          [ "$DROOG" = "1" ] && ARGS="--droog"
+          (cd pipeline && python3 oefenduels_invoeren.py $ARGS) || echo "oefenduels mislukt; de volgende run probeert het opnieuw"
       - name: Opslaan en bouwen
         if: github.event.inputs.droog != '1'
         env:
           GH_TOKEN: ${{ github.token }}
           GIT_NAAM: wedstrijd-invoeren
-        run: bash scripts/opslaan.sh "Stand bijgewerkt (ESPN, Wikipedia)" bouwen pipeline/beheer/wijzigingen.json pipeline/wikipedia
+        run: bash scripts/opslaan.sh "Stand en oefenduels bijgewerkt (ESPN, Wikipedia, clubverslag)" bouwen pipeline/beheer/wijzigingen.json pipeline/wikipedia
 
   aanvangstijden:
     if: github.event.schedule == '7 5,8,11 * * *' || (github.event_name == 'workflow_dispatch' && github.event.inputs.datum == '' && github.event.inputs.controle != '1')

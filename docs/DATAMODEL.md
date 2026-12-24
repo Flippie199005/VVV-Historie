@@ -367,6 +367,8 @@ wachtrij (`pipeline/beheer/wijzigingen.json`, formaat in `beheer/LEESMIJ.md`). `
 zet items met status `nieuw` automatisch over naar deze laag; `build_data.py` past de laag als **laatste**
 toe (`pipeline/beheer_laag.py`), dus Daves invoer wint van alle andere bronnen. De workflow
 `beheer-bouwen.yml` doet beide bij elke opslag uit het beheerscherm.
+Status `voorstel` (24-12-2026): een automatisch voorgesteld item (nu oefenduels uit alleen Wikipedia, `pipeline/oefenduels_invoeren.py`)
+dat `verwerk_wachtrij.py` laat liggen tot Dave het in het beheerscherm goedkeurt (status `nieuw`, met `besluit_dave: true`) of afwijst.
 
 | Deel | Sleutel | Inhoud |
 |---|---|---|

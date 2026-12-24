@@ -763,11 +763,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   (faillissement SC Amersfoort, 15-12-1982); het staat nu als `c` "X" zonder label. Graag, net als bij gestaakte duels, een kenmerk
   `geschrapt: true` met `c_orig` "C" (bv. via een eigen lijst of `gestaakte_duels.json` uitgebreid), zodat de site "eerste divisie ·
   geschrapt" kan tonen. Sleutel: `1982-10-17|SC Amersfoort`.~~ (gedaan door C, 24-12-2026)
-- **C – automatische invoer mist oefenduels:** `wedstrijd_invoeren.py` verwerkt alleen duels uit `data.json → fixtures`, en dat
+- ~~**C – automatische invoer mist oefenduels:** `wedstrijd_invoeren.py` verwerkt alleen duels uit `data.json → fixtures`, en dat
   programma komt van ESPN (`LIGA = ['ned.2', 'ned.1', 'ned.cup']`). Oefenduels staan daar niet in, dus ze worden nooit opgepakt; Wikipedia
   vult alleen bestaande duels aan. Voorbeeld: VVV – MVV Maastricht 2-0 (23-11-2026, achter gesloten deuren) staat op Wikipedia maar niet
   bij ons. Graag bekijken of oefenduels uit de Wikipedia-seizoenspagina (sectie "Tijdens het seizoen"/"Voorbereiding") plus het
-  clubverslag als tweede bron automatisch kunnen worden voorgesteld.
+  clubverslag als tweede bron automatisch kunnen worden voorgesteld.~~ (gedaan door C, 24-12-2026; zie C *Af*)
 - ~~**C – tijdlijn: "Naam wordt weer VVV" op 10-8-1955:** `build_stats.py` (r.~495) slaat clubnamen "VVV" vanaf 1954 over (behalve 1985),
   dus de terugkeer naar VVV in 1955 verschijnt niet. Graag een regel "Naam wordt weer VVV" (soort naam) voor de naam VVV met `van`
   "1955-08", gedateerd 10-8-1955 (staat in de `datum_notitie`; `van` blijft "1955-08" omdat maar één bron de vergadering na afloop meldt),
@@ -1786,6 +1786,15 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 24-12-2026 (oefenduels automatisch; besluit Dave 24-12-2026, punt van A):** `pipeline/oefenduels_invoeren.py` leest de sectie
+Oefenwedstrijden van de Wikipedia-seizoenspagina van het lopende seizoen; gespeelde oefenduels die niet in `data.json` en nooit in de
+wachtrij stonden: met het clubverslag als tweede bron (tot 3 dagen na het duel) ingevoerd als `nieuwe_wedstrijd` c V (status `nieuw`,
+`samenvoegen` met eerste bron Wikipedia; proefspelers worden geen nieuwe persoon), anders een **voorstel** (status `voorstel`, alleen
+uitslag/rust/toeschouwers/scheidsrechter/tijd). Draait in `wedstrijd-invoeren.yml` na de stand (invoer-job en ochtendjob `stand`).
+`wedstrijd_invoeren.lees_tabel` (uit `wikipedia()` gehaald) en `samenvoegen` noemen de eerste bron nu bij naam. Test `test_oefenduels.py`
+(in `tests.sh`) op de opgeslagen pagina 2026/27. UPDATE en DATAMODEL (status `voorstel`) bijgewerkt. Eerste voorstel bij de volgende run:
+VVV – MVV Maastricht 2-0 (23-11-2026).
+
 **Af 24-12-2026 (kenmerk geschrapt; besluit Dave 24-12-2026, punt van A):** sectie `geschrapt` in `pipeline/gestaakte_duels.json`,
 toegepast door `gestaakt.markeer_geschrapt`: SC Amersfoort – FC VVV 17-10-1982 krijgt `geschrapt: true` en `c_orig` "C"; `c` blijft "X".
 Verschil met gestaakt (DATAMODEL): gestaakt = afgebroken, geen eindstand; geschrapt = uitgespeeld met eindstand, die niet telt. De trainer
@@ -2095,6 +2104,10 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **F – wachtrij-status `voorstel`** (24-12-2026): `oefenduels_invoeren.py` zet oefenduels die alleen Wikipedia geeft als
+  `nieuwe_wedstrijd` met `status: "voorstel"` (`door: "automatisch (oefenduel)"`). Graag in het tabblad Wachtrij een filter "Voorstellen" en
+  per voorstel **Goedkeuren** (status → `nieuw`, `besluit_dave: true`, eventueel velden aanvullen) en **Afwijzen** (status → `afgewezen`);
+  `verwerk_wachtrij.py` laat `voorstel` liggen. Een afgewezen voorstel komt niet terug. In `beheer/LEESMIJ.md` opnemen.
 - **D – geschrapt (24-12-2026):** bij `matches[].geschrapt` de soort uit `c_orig` tonen met het label "· geschrapt" (bijv. "Eerste divisie ·
   geschrapt"), net als bij gestaakt, maar mét de gewone uitslag (het duel is uitgespeeld) en zonder uitslagbolletje (telt niet mee). In het
   soortfilter bij wedstrijden een keuze "geschrapt" (naast "gestaakt" en "teruggetrokken"), en zoeken op "geschrapt" laten vinden. In

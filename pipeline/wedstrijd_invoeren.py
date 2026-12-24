@@ -134,39 +134,45 @@ def wikipedia(fix):
             if wp._datum(p.get('datum') or p.get('date') or '') != fix['d']: continue
             t1, t2 = wp._ontlink(p.get('thuisploeg') or p.get('team1') or ''), wp._ontlink(p.get('uitploeg') or p.get('team2') or '')
             if not (wp.VVV.search(t1) or wp.VVV.search(t2)): continue
-            sc = wp._stand(p.get('eindstand') or p.get('score') or '')
-            if not sc: return None
-            thuis = bool(wp.VVV.search(t1))
-            ht = wp._stand(p.get('ruststand') or p.get('half time score') or '')
-            ts = re.sub(r'[^\d]', '', wp._ontlink(p.get('toeschouwers') or p.get('attendance') or '').split('(')[0])
-            sr = re.sub(r'\s*\(.*?\)', '', _naam((p.get('scheidsrechter') or p.get('referee') or '').replace('Arbiter:', ''))).strip()
-            def goals(veld, vvv):
-                return [{'m': minuut(mi), 'naam': _naam_uit_regel(n, p.get(veld) or ''), 'vvv': vvv, 'f': so}
-                        for n, mi, so in wp._goals(p.get(veld) or '', True)]
-            uit = {'bron': 'Wikipedia', 'url': url, 'vvv_thuis': thuis, 'thuis': sc[0], 'uit': sc[1], 'ht': ht or (None, None),
-                   'a': int(ts) if ts and int(ts) > 0 else None, 'rf': sr or None,
-                   'goals': goals('doelpuntenthuis', thuis) + goals('doelpuntenuit', not thuis),
-                   'kaarten': [], 'wissels': [], 'basis': [], 'bank': []}
-            kant = 'thuis' if thuis else 'uit'
-            for k in range(1, 12):
-                v = p.get(f'{kant}speler{k}') or ''
-                if not v: continue
-                delen = re.split(r'\{\{\s*Wissel uit-in\s*\|\s*([^}|]*)[^}]*\}\}', v)
-                basis = _naam(delen[0])
-                uit['basis'].append({'naam': basis})
-                kaarten_van(delen[0], basis, uit)
-                if len(delen) >= 3:
-                    inv = _naam(delen[2]); m_ = minuut(delen[1])
-                    uit['wissels'].append({'m': m_, 'in': inv, 'uit': basis})
-                    uit['bank'].append({'naam': inv, 'in': True, 'uit': False})
-                    kaarten_van(delen[2], inv, uit)
-            # kaarten van de tegenstander
-            for k in range(1, 12):
-                v = p.get(f"{'uit' if thuis else 'thuis'}speler{k}") or ''
-                for deel in re.split(r'\{\{\s*Wissel uit-in[^}]*\}\}', v):
-                    if deel.strip(): kaarten_van(deel, _naam(deel), uit, vvv=False)
-            return uit
+            return lees_tabel(p, url)
     return None
+
+
+def lees_tabel(p, url):
+    """Eén {{Tabel voetbalwedstrijd}} met VVV → dezelfde vorm als espn()/club_parse(); None zonder eindstand."""
+    t1 = wp._ontlink(p.get('thuisploeg') or p.get('team1') or '')
+    sc = wp._stand(p.get('eindstand') or p.get('score') or '')
+    if not sc: return None
+    thuis = bool(wp.VVV.search(t1))
+    ht = wp._stand(p.get('ruststand') or p.get('half time score') or '')
+    ts = re.sub(r'[^\d]', '', wp._ontlink(p.get('toeschouwers') or p.get('attendance') or '').split('(')[0])
+    sr = re.sub(r'\s*\(.*?\)', '', _naam((p.get('scheidsrechter') or p.get('referee') or '').replace('Arbiter:', ''))).strip()
+    def goals(veld, vvv):
+        return [{'m': minuut(mi), 'naam': _naam_uit_regel(n, p.get(veld) or ''), 'vvv': vvv, 'f': so}
+                for n, mi, so in wp._goals(p.get(veld) or '', True)]
+    uit = {'bron': 'Wikipedia', 'url': url, 'vvv_thuis': thuis, 'thuis': sc[0], 'uit': sc[1], 'ht': ht or (None, None),
+           'a': int(ts) if ts and int(ts) > 0 else None, 'rf': sr or None,
+           'goals': goals('doelpuntenthuis', thuis) + goals('doelpuntenuit', not thuis),
+           'kaarten': [], 'wissels': [], 'basis': [], 'bank': []}
+    kant = 'thuis' if thuis else 'uit'
+    for k in range(1, 12):
+        v = p.get(f'{kant}speler{k}') or ''
+        if not v: continue
+        delen = re.split(r'\{\{\s*Wissel uit-in\s*\|\s*([^}|]*)[^}]*\}\}', v)
+        basis = _naam(delen[0])
+        uit['basis'].append({'naam': basis})
+        kaarten_van(delen[0], basis, uit)
+        if len(delen) >= 3:
+            inv = _naam(delen[2]); m_ = minuut(delen[1])
+            uit['wissels'].append({'m': m_, 'in': inv, 'uit': basis})
+            uit['bank'].append({'naam': inv, 'in': True, 'uit': False})
+            kaarten_van(delen[2], inv, uit)
+    # kaarten van de tegenstander
+    for k in range(1, 12):
+        v = p.get(f"{'uit' if thuis else 'thuis'}speler{k}") or ''
+        for deel in re.split(r'\{\{\s*Wissel uit-in[^}]*\}\}', v):
+            if deel.strip(): kaarten_van(deel, _naam(deel), uit, vvv=False)
+    return uit
 
 
 def _naam_uit_regel(korte, veld):
@@ -451,29 +457,31 @@ def gelijk_min(a, b, marge=1):
 
 
 def samenvoegen(fix, e, w, pers):
+    """e = eerste bron (ESPN; bij oefenduels Wikipedia, zie oefenduels_invoeren.py), w = tweede bron."""
     WAARN.clear()
+    ne = e.get('bron', 'ESPN')     # naam van de eerste bron in de meldingen
     h = 1 if e['vvv_thuis'] else 0
-    bron_e, bron_w = f"ESPN {fix['d']}", bron_van(w)['naam']
+    bron_e, bron_w = (f"ESPN {fix['d']}" if e.get('bron', 'ESPN') == 'ESPN' else bron_van(e)['naam']), bron_van(w)['naam']
     if (e['thuis'], e['uit']) != (w['thuis'], w['uit']) or e['vvv_thuis'] != w['vvv_thuis']:
-        meld(f"{fix['d']} {fix['o']}: uitslag verschilt (ESPN {e['thuis']}-{e['uit']}, {w['bron']} {w['thuis']}-{w['uit']}); niets ingevoerd")
+        meld(f"{fix['d']} {fix['o']}: uitslag verschilt ({ne} {e['thuis']}-{e['uit']}, {w['bron']} {w['thuis']}-{w['uit']}); niets ingevoerd")
         return None, []
     gf, ga = (e['thuis'], e['uit']) if h else (e['uit'], e['thuis'])
     v = {'d': fix['d'], 'c': fix['c'], 'h': h, 'o': fix['o'], 'gf': gf, 'ga': ga}
     if fix.get('t'): v['t'] = fix['t']
     if None not in e['ht'] and tuple(e['ht']) == tuple(w['ht']): v['ht'] = f"{e['ht'][0]}-{e['ht'][1]}"
-    elif None not in w['ht'] or None not in e['ht']: meld(f"{fix['d']}: ruststand alleen in één bron of verschillend (ESPN {e['ht']}, {w['bron']} {w['ht']})")
+    elif None not in w['ht'] or None not in e['ht']: meld(f"{fix['d']}: ruststand alleen in één bron of verschillend ({ne} {e['ht']}, {w['bron']} {w['ht']})")
     # toeschouwers: één bron is genoeg (besluit Dave 12-12-2026); bij verschil staat ESPN er voorlopig in en beslist de bouw
     # (twee bronnen met dezelfde waarde winnen, zie gezag.py), zodra er meer bronnen zijn
     if e['a'] or w['a']:
         v['a'] = e['a'] or w['a']
         WAARN['a'] = [{'bron': b, 'w': x} for b, x in ((bron_e, e['a']), (bron_w, w['a'])) if x]
-        if e['a'] and w['a'] and e['a'] != w['a']: meld(f"{fix['d']}: toeschouwers verschillen: ESPN {e['a']}, {w['bron']} {w['a']}; voorlopig ESPN, de bouw kiest de waarde die twee bronnen geven")
-        elif not (e['a'] and w['a']): meld(f"{fix['d']}: toeschouwers alleen bij {'ESPN' if e['a'] else w['bron']} ({v['a']}); ingevoerd (één bron is genoeg)")
+        if e['a'] and w['a'] and e['a'] != w['a']: meld(f"{fix['d']}: toeschouwers verschillen: {ne} {e['a']}, {w['bron']} {w['a']}; voorlopig {ne}, de bouw kiest de waarde die twee bronnen geven")
+        elif not (e['a'] and w['a']): meld(f"{fix['d']}: toeschouwers alleen bij {ne if e['a'] else w['bron']} ({v['a']}); ingevoerd (één bron is genoeg)")
     # scheidsrechter: één bron is genoeg (besluit Dave 14-12-2026); Wikipedia geeft meestal de volledige naam
     if e['rf'] or w['rf']:
         v['rf'] = w['rf'] or e['rf']
-        if e['rf'] and w['rf'] and kaal(e['rf']) != kaal(w['rf']): meld(f"{fix['d']}: scheidsrechter ESPN {e['rf']}, {w['bron']} {w['rf']}; {w['bron']} ingevoerd")
-        elif not (e['rf'] and w['rf']): meld(f"{fix['d']}: scheidsrechter alleen bij {w['bron'] if w['rf'] else 'ESPN'} ({v['rf']}); ingevoerd (één bron is genoeg)")
+        if e['rf'] and w['rf'] and kaal(e['rf']) != kaal(w['rf']): meld(f"{fix['d']}: scheidsrechter {ne} {e['rf']}, {w['bron']} {w['rf']}; {w['bron']} ingevoerd")
+        elif not (e['rf'] and w['rf']): meld(f"{fix['d']}: scheidsrechter alleen bij {w['bron'] if w['rf'] else ne} ({v['rf']}); ingevoerd (één bron is genoeg)")
     nieuwe = []
 
     def pid(naam_e, naam_w):
@@ -511,7 +519,7 @@ def samenvoegen(fix, e, w, pers):
         if not kand: ok = False; break
         x = kand[0]; wg.remove(x)
         paren.append((g['m'][1], x['m'][1]))
-        if voorlopig: meld(f"{fix['d']}: doelpunt {len(paren)} ({g['naam'] or x['naam']}): minuut verschilt, ESPN {g['m'][1]}', {w['bron']} {x['m'][1]}'; voorlopig ESPN, de bouw kiest de minuut die twee bronnen geven")
+        if voorlopig: meld(f"{fix['d']}: doelpunt {len(paren)} ({g['naam'] or x['naam']}): minuut verschilt, {ne} {g['m'][1]}', {w['bron']} {x['m'][1]}'; voorlopig {ne}, de bouw kiest de minuut die twee bronnen geven")
         item = {'m': (g['m'][0] or x['m'][0]) if voorlopig else (x['m'][0] or g['m'][0]), 'v': 1 if g['vvv'] else 0}
         if g['f'] or x['f']: item['f'] = g['f'] or x['f']
         if g['vvv'] and item.get('f') != 'ed':
@@ -530,7 +538,7 @@ def samenvoegen(fix, e, w, pers):
         v['ev'] = ev
         WAARN['ev'] = [{'bron': bron_e, 'w': [p[0] for p in paren]}, {'bron': bron_w, 'w': [p[1] for p in paren]}]
     else:
-        meld(f"{fix['d']}: doelpunten niet in beide bronnen gelijk (ESPN {[(g['m'][0], g['naam']) for g in e['goals']]}, "
+        meld(f"{fix['d']}: doelpunten niet in beide bronnen gelijk ({ne} {[(g['m'][0], g['naam']) for g in e['goals']]}, "
              f"{w['bron']} {[(g['m'][0], g['naam']) for g in w['goals']]}); niet ingevoerd")
 
     # opstelling
@@ -556,7 +564,7 @@ def samenvoegen(fix, e, w, pers):
             lu.setdefault(inn, {'id': inn, 'basis': 0, 'goals': 0, 'geel': 0, 'rood': 0, 'wissel': ''})
             lu[inn]['wissel'] = (f"I{mw}/" + lu[inn]['wissel']).rstrip('/') if lu[inn]['wissel'] else f"I{mw}"
         if len(e['wissels']) != len(w['wissels']): wissels_ok = False
-        if not wissels_ok: meld(f"{fix['d']}: wissels niet in beide bronnen gelijk (ESPN {[(x['m'][0], x['in'], x['uit']) for x in e['wissels']]}, "
+        if not wissels_ok: meld(f"{fix['d']}: wissels niet in beide bronnen gelijk ({ne} {[(x['m'][0], x['in'], x['uit']) for x in e['wissels']]}, "
                                 f"{w['bron']} {[(x['m'][0], x['in'], x['uit']) for x in w['wissels']]}); alleen de basis (zonder wissels) ingevoerd")
         if not wissels_ok:
             lu = {i: x for i, x in lu.items() if x['basis']}
