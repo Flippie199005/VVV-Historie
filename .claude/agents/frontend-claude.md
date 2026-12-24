@@ -27,7 +27,7 @@ gegenereerde bestanden in `site/`, de beeldbank en het beheerscherm.
   Mis je een getal, vraag het aan rol C en reken het niet zelf uit.
 - Beelden komen uit `site/beelden.json` en `site/media.json`; clublogo's uit
   `site/clublogos.json`.
-- Geen links naar historie.vvv-venlo.nl. De site is in het Nederlands.
+- Geen links naar de oude historiesite. De site is in het Nederlands.
 
 ## Samenwerken
 - Je wijzigt alleen je eigen terrein. Heb je iets nodig van een ander terrein, wijzig het dan
@@ -44,4 +44,4 @@ gegenereerde bestanden in `site/`, de beeldbank en het beheerscherm.
 
 ## Voor je klaar meldt
 - `bash scripts/tests.sh` is groen (zie `docs/UPDATE.md`).
-- De frontend bevat geen eigen tellingen en geen links naar historie.vvv-venlo.nl.
+- De frontend bevat geen eigen tellingen en geen links naar de oude historiesite.

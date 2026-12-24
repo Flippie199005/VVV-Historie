@@ -17,5 +17,5 @@ ook de rollen en terreinen. De belangrijkste regels:
   `docs/VERZOEKEN.md`.
 - `null`, een ontbrekend veld of een lege lijst betekent **onbekend**, niet nul.
 - Gebruik vaste ID's: `id` van een persoon, `wid` van een wedstrijd (`docs/DATAMODEL.md`).
-- **Geen links naar historie.vvv-venlo.nl** (deze site vervangt die).
+- **Geen links naar de oude historiesite** (deze site vervangt die).
 - Beelden staan op R2 (`docs/BEELDBANK-R2.md`); de beeldbank is van rol E.

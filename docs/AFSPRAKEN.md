@@ -1,7 +1,7 @@
 # Afspraken
 
 Vaste regels voor de historiesite van VVV-Venlo. De site wordt gemaakt in opdracht van
-VVV-Venlo en gaat historie.vvv-venlo.nl op termijn vervangen. Deze regels gelden voor elke chat
+VVV-Venlo en gaat de oude historiesite van de club op termijn vervangen. Deze regels gelden voor elke chat
 en elke AI die aan de repository werkt. Bij twijfel beslist Dave. Leg een nieuw besluit hier vast,
 met de datum.
 
@@ -132,7 +132,7 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
   één bron geldt als beoordeeld; `build_data.py` zet die beoordeling automatisch. Geven twee bronnen een andere
   waarde, dan volgt de site die twee (in `match_fix.json`, met de bronnen in `wedstrijd_bronnen.json`).
 - Elke bron die een wedstrijd met gegevens noemt, telt mee.
-- **Clubarchief** (historie.vvv-venlo.nl) telt alleen als bron voor wedstrijden die echt van de
+- **Clubarchief** (de oude historiesite) telt alleen als bron voor wedstrijden die echt van de
   historiesite komen. Op termijn verdwijnt het als bron, omdat deze site de historiesite opvolgt.
   Werklijst: "Uitslag alleen uit het clubarchief" in [`CONTROLE.md`](CONTROLE.md).
 - **Wikipedia-seizoenspagina's** (besluit Dave 24-12-2026): de tabellen met oefenwedstrijden op de seizoenspagina's van VVV
@@ -214,7 +214,7 @@ VVV AND (Tegelen OR Blerick) AND date within "10-10-1937 12-10-1937"
 
 ## Inhoud en media
 
-- Geen links naar historie.vvv-venlo.nl, niet in data, media en de site.
+- Geen links naar de oude historiesite, niet in data, media en de site, en het adres ook niet in scripts en documentatie; geen letterlijke tekst van die site in gepubliceerde velden (besluit Dave 24-12-2026).
 - Video's (YouTube, eigen wedstrijdbeelden, dvd's) mogen heel of als fragment op de site. Een
   fragment staat in `fragment: {van, tot?}` (besluit 10-12-2026).
 - Eigen video's (wedstrijdbeelden, dvd's) worden alleen als **fragment** opgeslagen, nooit heel: de inbox

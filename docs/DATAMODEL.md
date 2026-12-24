@@ -62,7 +62,7 @@ Algemene afspraken
 | Veld | Voorbeeld | Betekenis |
 |---|---|---|
 | `id` | `"frans-swinkels"` | vaste persoons-ID (dezelfde als bij `staff` als iemand ook clubmens was) |
-| `n` | `"Frans Swinkels"` | naam; een weergavenaam uit `pipeline/personen_extra.json` (veld `naam`) gaat voor de naam uit de bronnen (het `id` blijft gelijk, de doelpuntentekst `raw` gaat mee) |
+| `n` | `"Frans Swinkels"` | naam; een weergavenaam uit `pipeline/personen_extra.json` (veld `naam`) gaat voor de naam uit de bronnen (het `id` blijft gelijk) |
 | `b` | `"1931-11-02"` | geboortedatum (`""` = onbekend) |
 | `pos` | `"K"` | positie: `K` keeper, `V` verdediger, `M` middenvelder, `A` aanvaller |
 | `dd` | `"1994-05-03"` | overlijdensdatum |
@@ -114,7 +114,7 @@ Algemene afspraken
 | `mp` | zie onder | gemiste/gestopte strafschoppen |
 | `pen` | `[VVV, tegenstander]` | strafschoppenserie na de wedstrijd, bijv. `[4, 3]` = VVV wint na strafschoppen. De uitslag `gf`/`ga` blijft de stand na 90/120 minuten (officieel gelijk). Bij een tweeluik (bijv. play-offs 2008) kan de wedstrijd zelf gewonnen zijn en de serie verloren. In de extra competitie van 1983 (oefenduels, `c: "V"`: SC Cambuur – VVV 29-1-1983 en VVV – SVV 3-5-1983) werd na élk duel een strafschoppenserie genomen voor extra doelpunten in die competitie (correctie Dave 19-12-2026). De uitslag van het duel is de reguliere stand in `gf`/`ga`; de serie veranderde niets aan wie won (Cambuur won 2-0, VVV won 4-2). Zo'n `pen` is dus geen beslissing na strafschoppen. **Een gelijke stand** (`[4, 4]`) mag daarom alleen bij VVV – SVV 3-5-1983: de serie heeft dan geen winnaar, maar het duel wel ("geen winnaar van de serie" is niet hetzelfde als "duel zonder winnaar"). `stats.json` telt een serie alleen als gewonnen of verloren (`W_ns`/`V_ns`) bij een gelijke reguliere stand, dus nooit bij deze twee duels. Bij alle andere duels heeft de serie een winnaar; `scripts/check.py` geeft een FOUT bij een gelijke stand elders |
 | `pv` | zie onder | verloop van de strafschoppenserie, alleen als bekend |
-| `raw` | tekst | doelpuntenmakers zoals letterlijk in de oude bron (als er geen `ev` is) |
+| `doelpuntenmakers` | `[{"i":8,"n":3,"pen":1},{"p":"Valk","f":"ed"}]` | alleen bij een duel zonder `ev`: VVV-doelpuntenmakers zonder minuten en tussenstanden. `i` = speler (of `p` = naam), `n` = aantal doelpunten (weg = 1), `pen` = waarvan uit een strafschop, `f` = `pen` (strafschop) of `ed` (eigen doelpunt van de tegenstander). Afgeleid uit het clubarchief door `pipeline/doelpuntenmakers.py` (chat C). Vervangt `raw` (de letterlijke tekst van de oude historiesite, sinds 24-12-2026 niet meer gepubliceerd, besluit Dave; de site las `raw` alleen op de wedstrijdpagina en leest nu dit veld, dus geen `fmt`-verhoging) |
 | `note` | tekst | bijzonderheid |
 | `ploeg` | tekst | alleen als niet VVV zelf speelde maar een club die in VVV opging: `"Sportclub Venlo '54"` (NBVB, aug–nov 1954, fuseerde 26-11-1954 met VVV). Telt mee als betaald voetbal; `n` bevat dan de wedstrijdnaam met die clubnaam |
 | `t` | `"18:00"` | aanvangstijd (geplande aftrap, lokale tijd), als bekend. Bron: `pipeline/aftraptijden.json` (twee bronnen per tijd, ook voor `fixtures`), `match_fix.json` of het beheerscherm; de bronnen staan in `bronnenlijst` met het veld `aftrap`. Een vertraagde aftrap staat in `note` |

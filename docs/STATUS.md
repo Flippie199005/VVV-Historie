@@ -1832,6 +1832,17 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 24-12-2026 (geen letterlijke tekst en geen adres van de oude historiesite; besluit Dave 24-12-2026):** `matches[].raw` (171 duels,
+letterlijke doelpuntentekst) verdwijnt uit `data.json`. 161 van die duels hebben al een scoreverloop (`ev`, met dezelfde doelpunten); voor de
+2 zonder `ev` (1955-05-25, 1957-12-26) zet `pipeline/doelpuntenmakers.py` de tekst om in het nieuwe veld `doelpuntenmakers` (speler, aantal,
+strafschop, eigen doelpunt; test `pipeline/test_doelpuntenmakers.py`). De overige 8 waren alleen een strafschoppenzin (staat al in `pen`), de
+lichtmasten van 2018 (staat al in `gestaakt`) of leeg. Bijzonderheden uit het clubarchief in eigen woorden in `pipeline/hist_all.txt` (en de
+ongebruikte kopieën `pipeline/raw/h*.txt`): 15 notities herschreven (o.a. "Stand na 90 minuten…" → "Na verlenging; na 90 minuten …"; het
+woord "verlenging" blijft, zodat de minuten niet veranderen), notitie bronnenlijst 1968-01-21 in `wedstrijd_bronnen.json` herschreven.
+`stats.json` en `week.json` ongewijzigd. Het adres van de oude site staat nergens meer in de repo: regels en documentatie zeggen "de oude
+historiesite"; `scripts/check.py`, `pipeline/test_claude.js` en `site/assets/app.js` bouwen het zoekpatroon uit delen; `build.py`/`compare.py`
+maken geen links meer. Geen ophaalscript, koppellijst, scrape-json of xlsx in de repo (alleen het genegeerde `pipeline/base_v1.xlsx` lokaal).
+
 **Af 24-12-2026 (oefenduels automatisch; besluit Dave 24-12-2026, punt van A):** `pipeline/oefenduels_invoeren.py` leest de sectie
 Oefenwedstrijden van de Wikipedia-seizoenspagina van het lopende seizoen; gespeelde oefenduels die niet in `data.json` en nooit in de
 wachtrij stonden: met het clubverslag als tweede bron (tot 3 dagen na het duel) ingevoerd als `nieuwe_wedstrijd` c V (status `nieuw`,
@@ -1956,7 +1967,7 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
 **Af 20-12-2026 (één site, besluit Dave 20-12-2026; punt van D, da8834d; 6d2246a en 6e72bb9):**
 - Tests en workflows volgen de ene site: `pipeline/test_claude.js` laadt `site/` (348/348), `pipeline/test.js` (oude ChatGPT-site) is weg
   uit git en `scripts/tests.sh`, de teststap in `pages.yml` heet "Tests (pipeline en de site)". `check.py` controleert al heel `site/`
-  (0 FOUT, 3 waarschuwingen; de 4 links naar historie.vvv-venlo.nl zijn met de ChatGPT-versie verdwenen).
+  (0 FOUT, 3 waarschuwingen; de 4 links naar de oude historiesite zijn met de ChatGPT-versie verdwenen).
 - Regelbestanden: CLAUDE.md, AGENTS.md (alleen nog regels voor andere AI's op verzoek van Dave), README.md, AFSPRAKEN (structuur,
   taak- en chatverdeling: D = de site), de kop van VERZOEKEN.md, de subagents D en C en de team-skill. DATAMODEL en UPDATE.md: "de site".
 - Het punt *Twee frontends* onder Openstaand is daarmee vervallen.
@@ -2150,6 +2161,12 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – wedstrijdpagina zonder `raw` (24-12-2026, gedaan door C, graag nakijken):** in `site/assets/app.js` toont de wedstrijdpagina
+  nu `m.doelpuntenmakers` (naam met link, "(3×)", strafschop/eigen doelpunt met de bestaande teksten) in plaats van `m.raw`, met dezelfde regel
+  "Minuten en tussenstanden onbekend."; de drie filters op het oude adres gebruiken de constante `OUDE_SITE`; `BUILD` in `site/index.html`
+  is 2026-12-24-2. Geen nieuwe vertaalteksten.
+- **A / Dave – `pipeline/raw/*.txt`:** de losse ophaalbestanden (hA–hD, frs, luvb, tm, wf) worden door geen script gelezen; `hist_all.txt` is
+  de bron. Ze zijn bijgewerkt zoals `hist_all.txt`, maar kunnen weg als Dave dat wil (alleen uit de huidige stand, de geschiedenis blijft).
 - **F – wachtrij-status `voorstel`** (24-12-2026): `oefenduels_invoeren.py` zet oefenduels die alleen Wikipedia geeft als
   `nieuwe_wedstrijd` met `status: "voorstel"` (`door: "automatisch (oefenduel)"`). Graag in het tabblad Wachtrij een filter "Voorstellen" en
   per voorstel **Goedkeuren** (status → `nieuw`, `besluit_dave: true`, eventueel velden aanvullen) en **Afwijzen** (status → `afgewezen`);
@@ -2457,7 +2474,7 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
     (met periode in seizoenen) plus `standaard` als huidig logo; alleen bij clubs met periodes.
   - **Notitie bij de stand** (`tables[s].notitie`) onder de eindstand; een lange bronregel (krantentekst) breekt netjes af.
   - **Link bij de bron van de stand** (`tables[s].link`): de bronregel wordt een link als het veld er is (alleen http(s),
-    nooit historie.vvv-venlo.nl). Na de herbouw (e47223a) gecontroleerd bij 1906-1907.
+    nooit de oude historiesite). Na de herbouw (e47223a) gecontroleerd bij 1906-1907.
   - Controlepunten van A: het afgebroken duel VVV – SC Enschede 18-11-1956 (type X) stond al als "Niet meegeteld" met de
     notitie; de uitslagregel zei nog "VVV verliest" en zegt nu "telt niet mee". De nacompetitie 1986-87 en 1987-88: de tab
     heet "Nacompetitie", de kop op de pagina is de volledige naam ("Nacompetitie UEFA Cup 1987"); dat volstaat.

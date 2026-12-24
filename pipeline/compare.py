@@ -151,7 +151,7 @@ def fmt_goals(goals):
         out.append(f"{mn}. {g['who']} {sc}")
     return ' | '.join(out)
 
-HOST = 'https://historie.vvv-venlo.nl'
+HOST = ''   # geen adres van de oude historiesite (besluit Dave 24-12-2026); 'link' wordt alleen het pad
 afw, aan_tsch, aan_sv, aan_kaart, unmatched_h = [], [], [], [], []
 stats = collections.Counter()
 

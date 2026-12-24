@@ -230,15 +230,16 @@ for d in ("foto", "logos", "assets"):
             elif size > 1024 * 1024:
                 warnings.append(f"{rel} is {size // 1024} KB (richtlijn max. 1 MB, zie docs/MEDIA.md)")
 
-# Afspraak opdrachtgever: geen links naar de oude historiesite
+# Afspraak opdrachtgever: geen links naar de oude historiesite (het adres in delen, zodat het nergens letterlijk staat)
+OUDE_SITE = r"https?://" + r"\.".join(["historie", "vvv-venlo", "nl"])
 for root, _, files in os.walk(SITE):
     for fn in files:
         if fn.endswith((".html", ".js", ".css", ".json")):
             p = os.path.join(root, fn)
             with open(p, encoding="utf-8", errors="ignore") as f:
-                n = len(re.findall(r"https?://historie\.vvv-venlo\.nl", f.read()))
+                n = len(re.findall(OUDE_SITE, f.read()))
             if n:
-                warnings.append(f"{os.path.relpath(p, SITE)} bevat {n} link(s) naar historie.vvv-venlo.nl")
+                warnings.append(f"{os.path.relpath(p, SITE)} bevat {n} link(s) naar de oude historiesite")
 
 for w in warnings:
     print("LET OP:", w)

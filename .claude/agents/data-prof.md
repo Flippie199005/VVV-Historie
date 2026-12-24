@@ -31,7 +31,7 @@ Niet van jou: de amateurtijd (rol B), afgeleide waarden en automatisering (rol C
   materiaal van Dave (de boeken en zijn knipsels) gaat voor op Delpher.
 - Bronvermelding schoon houden: krant en datum, geen naam van Dave en geen bestandsnamen.
 - `pipeline/personen_ids.tsv` alleen aanvullen, nooit wijzigen. Geen links naar
-  historie.vvv-venlo.nl.
+  de oude historiesite.
 - Verandert `data.json` van vorm, dan loopt dat via rol C (`docs/DATAMODEL.md`, `fmt`).
 
 ## Samenwerken

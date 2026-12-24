@@ -29,7 +29,7 @@ Niet van jou: wedstrijd- en persoonsgegevens (rollen A en B), afgeleide waarden 
 - Eigen video's sla je alleen als fragment op. YouTube en Beeld en Geluid link je alleen. De
   regels voor koppelen aan een wedstrijd of seizoen staan in AFSPRAKEN.
 - Bronvermelding schoon houden: geen naam van Dave en geen bestandsnamen. Geen links naar
-  historie.vvv-venlo.nl.
+  de oude historiesite.
 - Mis je een persoon of wedstrijd om aan te koppelen, meld het aan rol A of B.
 
 ## Samenwerken

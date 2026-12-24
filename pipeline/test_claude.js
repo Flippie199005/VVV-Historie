@@ -256,8 +256,11 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    const mb=DD.matches.find(m=>(m.bronnenlijst||[]).some(b=>b.beoordeling));await go(nw,'#/wedstrijd/'+mb.d);ok(/Uitgezochte verschillen/.test(txt(nw,'#main'))&&nw.document.querySelector('.bcbeoordeeld s'),'#9 beoordeelde verschillen doorgestreept ('+mb.d+')');
    await go(nw,'#/seizoen/1982-1983');const c=txt(nw,'#main');ok(/VVV won de derde periode/.test(c)&&/staan onder Extra competitie/.test(c)&&!nw.document.querySelector('#main a[href="#/wedstrijd/1983-01-29"]'),'#10 periodetitel en verwijzing, duels niet dubbel');
    await go(nw,'#/seizoen/1982-1983/extra');const x=txt(nw,'#main');ok(/Telt niet mee/.test(x)&&/Veendam/.test(x)&&nw.document.querySelector('#main a[href="#/wedstrijd/1983-05-03"]')&&nw.document.querySelectorAll('#main table.ncuit tbody tr').length===DD.extra_competitie['1982-1983'].programma.length,'#10 tab extra competitie')}
+  // doelpuntenmakers zonder minuten (vervangt de letterlijke tekst raw)
+  {const m=DD.matches.find(x=>(x.doelpuntenmakers||[]).length&&!(x.ev||[]).length);if(m){await go(nw,'#/wedstrijd/'+(m.wid||m.d));const t=txt(nw,'#main');const x=m.doelpuntenmakers[0];ok(t.includes(x.i!=null?DD.players[x.i].n:x.p)&&/Minuten en tussenstanden onbekend/.test(t),'doelpuntenmakers op wedstrijdpagina '+m.d)}}
   // geen links naar de oude historiesite
-  for(const r of routes){await go(nw,r);ok(!/historie\.vvv-venlo\.nl/.test(nw.document.body.innerHTML),'link naar historie.vvv-venlo.nl op '+r)}
+  const OUDE=new RegExp(['historie','vvv-venlo','nl'].join('\\.'));
+  for(const r of routes){await go(nw,r);ok(!OUDE.test(nw.document.body.innerHTML),'link naar de oude historiesite op '+r)}
   // zonder publiek (coronamaatregelen): tekst in plaats van 0, op de wedstrijdpagina en in de seizoenslijst
   {const zm=DD.matches.find(x=>x.zonder_publiek);if(zm){await go(nw,'#/wedstrijd/'+(zm.wid||zm.d));ok(/Toeschouwers\s*zonder publiek \(coronamaatregelen\)/.test(txt(nw,'dl.info')),'zonder publiek op wedstrijdpagina '+zm.d);
    await go(nw,'#/seizoen/'+(zm.s||((y,mo)=>mo>=7?y+'-'+(y+1):(y-1)+'-'+y)(+zm.d.slice(0,4),+zm.d.slice(5,7))));const zp=nw.document.querySelector('#main table.mt span.zp');ok(zp&&zp.textContent==='zonder publiek'&&/coronamaatregelen/.test(zp.title),'zonder publiek in seizoenslijst '+zm.d)}}

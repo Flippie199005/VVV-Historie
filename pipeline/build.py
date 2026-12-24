@@ -4,7 +4,7 @@ from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.table import Table, TableStyleInfo
 V="VVV-Venlo"
-def link(d,opp): return f"https://historie.vvv-venlo.nl/nl/wedstrijden/{d.strftime('%d-%m-%Y')}/{opp}"
+def link(d,opp): return ''   # geen adres van de oude historiesite (besluit Dave 24-12-2026)
 rows=[]  # seizoen,date,type,home,away,score,opm,bron
 ESPN="ESPN team results 2025-26 (espn.com/soccer/team/results/_/id/3731/league/NED.2/season/2025), gecontroleerd met fcupdate.nl/keukenkampioendivisie.nl"
 # ESPN-weergave was omgedraaid (thuis/uit + score); hier gecorrigeerd
@@ -124,7 +124,7 @@ corr=[
 ("1967-1968",None,"–","–","Twee beslissingswedstrijden tegen degradatie vs Racing Club Heemstede ontbreken (23-6-1968 3-3 n.v. en replay 26-6-1968 3-4 n.v.).","Toevoegen (zie tabblad Toevoegen).","+2 nacompetitieduels","Wikipedia Eerste Divisie 1967-68"),
 ("2025-2026",None,"Seizoenspagina","–","Eindstand toont 'Het seizoen is nog niet ten einde'; slechts 9 van 38 competitieduels ingevoerd.","Overige 29 duels + beker toevoegen; eindstand invullen.","Eindbalans: 13W 6G 19V 50-58, 45 punten","ESPN eindstand 2025-26"),
 ("2026-2027",None,"Seizoenspagina","–","Seizoen 2026-2027 bestaat nog niet op de site.","Seizoenspagina aanmaken en 17 duels toevoegen.","Stand na 16 duels: 9W 2G 5V 38-25, 29 punten","365scores / hollandsevelden.nl"),
-("algemeen",None,"Homepage, link 'Huidige seizoen'","–","Verwijst naar 2020-2021.","Laten verwijzen naar het lopende seizoen (2026-2027).","–","historie.vvv-venlo.nl homepage"),
+("algemeen",None,"Homepage, link 'Huidige seizoen'","–","Verwijst naar 2020-2021.","Laten verwijzen naar het lopende seizoen (2026-2027).","–","oude historiesite, homepage"),
 ]
 for r in corr: ws2.append(list(r))
 for row in ws2.iter_rows(min_row=2):
@@ -230,7 +230,7 @@ for i,wd in enumerate([11,16,12,10,14,10,11,14,12,10,80],1): ws3.column_dimensio
 
 # Sheet 4
 ws4=wb.create_sheet("Toelichting")
-txt=[("Controle historie.vvv-venlo.nl – stand 30-11-2026",True),
+txt=[("Controle oude historiesite – stand 30-11-2026",True),
 ("",False),
 ("Wat is gecontroleerd",True),
 ("• Alle 72 seizoenspagina's (1954-1955 t/m 2025-2026) zijn uitgelezen: 2.747 officiële wedstrijden (oefenduels niet meegenomen).",False),

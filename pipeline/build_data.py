@@ -118,6 +118,7 @@ def wf_events(w, vvv_home_site):
     return [{'m': g['minstr'] if g['min'] is not None else None, 'p': g['who'], 'v': 1 if g['side'] == vs else 0,
              's': list(side_score(g['score'], flip)) if g['score'] else None} for g in w['goals']]
 
+from doelpuntenmakers import naam_deel as _dpm_naam   # chat C
 NOTE_RE = re.compile(r"(Stand na[^.]*\.|[\w\-' ]*wint na[^.]*\.?|[\w\-' ]*verliest na[^.]*\.?|Bijzonderheid:[^|]*|na verlenging[^.]*\.?)", re.I)
 
 def site_events(h):
@@ -222,8 +223,8 @@ for h in H:
     if ev is not None:
         for e in ev: e.setdefault('f', '')
     rec['ev'] = ev; rec['src']['ev'] = esrc
-    if ev is None and raw and raw != '--':
-        rec['raw'] = re.sub(r'\s+', ' ', raw)
+    if ev is None and _dpm_naam(h['sv']):   # alleen de doelpuntenmakers, niet de bijzonderheden erna
+        rec['raw'] = _dpm_naam(h['sv'])      # tijdelijk: wordt aan het eind `doelpuntenmakers` (doelpuntenmakers.py, chat C)
     # lineup
     def _lu_idx(lu, who):   # volledige naam eerst (twee Janssens in één opstelling), anders achternaam/overeenkomst
         _n = ' '.join(norm(who))
@@ -1784,6 +1785,9 @@ if os.path.exists('personen_extra.json'):
         for _m in _d['matches']:
             if _m.get('raw'): _m['raw'] = _pat.sub(lambda x: _oud[x.group(1)], _m['raw'])
     print('weergavenamen:', _oud)
+# ---------- doelpuntenmakers zonder minuten (chat C, besluit Dave 24-12-2026): de letterlijke tekst `raw` wordt een lijst feiten ----------
+import doelpuntenmakers as _dpm
+_dpm.zet(_d['matches'], _d['players'])
 # ---------- levensloop per persoon (pipeline/personen_tijdlijn.json): gebeurtenissen uit het leven, ook buiten VVV ----------
 # Schema: {d, tekst, bronnen[], een_bron?, notitie?} per persoons-ID; komt als `levensloop` bij `players` en `staff`, op datum gesorteerd.
 if os.path.exists('personen_tijdlijn.json'):

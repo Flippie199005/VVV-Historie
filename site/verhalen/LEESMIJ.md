@@ -58,4 +58,4 @@ browser van de luisteraar waar hij bleef. Bij het wisselen van pagina stopt het 
 
 - Alleen feiten die in de data of in de genoemde bronnen staan; geen tellingen of statistieken
   in de tekst die later verouderen. Die toont de pagina zelf, uit `stats.json`.
-- Geen links naar historie.vvv-venlo.nl. Fotobronnen staan altijd bij het beeld.
+- Geen links naar de oude historiesite. Fotobronnen staan altijd bij het beeld.
