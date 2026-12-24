@@ -2376,6 +2376,10 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Naamsvermelding bij 16 ANP-foto's** (24-12-2026, besluit Dave): b0935–b0937 en b0939–b0951 komen uit het ANP Historisch Archief van de
+  ANP Foundation (via Het Geheugen), niet uit het Nationaal Archief. Bron, maker en link naar het origineel ingevuld; b0937 is van André van
+  der Heuvel, bij de andere is de fotograaf nog niet nagekeken (`ANP`). Niet bijsnijden of bewerken. Er staat geen Creative Commons-label
+  bij: dat is voor deze foto's niet bevestigd. Open: bevestiging vragen aan ANP.
 - **Zeven Delpher-foto's vervangen door het negatief uit het Gemeentearchief** (24-12-2026, besluit Dave): b1538 = b0584, b1584 = b0705,
   b1616 = b0656, b1648 = b0669, b1678 = b0701, b1884 = b0675, b1898 = b0679 (op beeld vergeleken); de krantenversies zijn `afgewezen` +
   `dubbel_van` en blijven op R2. Koppelingen overgenomen: b0669 (wedstrijd 1957-03-17, Frans Swinkels), b0701 (wedstrijd 1957-11-10),
