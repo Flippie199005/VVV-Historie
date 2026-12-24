@@ -32,8 +32,8 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Meerdere voorzitters in één seizoen | 4 |
 | Seizoenen zonder voorzitter | 0 |
 | Officiële duels zonder trainer | 0 |
-| Uitslag alleen uit het clubarchief | 55 |
-| Bronnen die afwijken van de site | 49 |
+| Uitslag alleen uit het clubarchief | 31 |
+| Bronnen die afwijken van de site | 91 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -945,67 +945,43 @@ Per kalenderjaar.
 
 Niets gevonden.
 
-## Uitslag alleen uit het clubarchief (55)
+## Uitslag alleen uit het clubarchief (31)
 
 Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvolger. Per seizoen het aantal duels waarvan de uitslag nog door geen andere bron is bevestigd.
 
 - 1954-1955: 1 duels
-- 1956-1957: 2 duels
-- 1957-1958: 2 duels
-- 1959-1960: 2 duels
-- 1960-1961: 2 duels
-- 1961-1962: 1 duels
-- 1962-1963: 3 duels
-- 1963-1964: 2 duels
-- 1964-1965: 8 duels
-- 1965-1966: 5 duels
-- 1966-1967: 3 duels
-- 1967-1968: 3 duels
-- 1968-1969: 3 duels
-- 1969-1970: 13 duels
-- 1970-1971: 10 duels
-- 1971-1972: 5 duels
-- 1972-1973: 10 duels
-- 1973-1974: 18 duels
-- 1974-1975: 13 duels
-- 1975-1976: 7 duels
-- 1976-1977: 9 duels
-- 1977-1978: 11 duels
-- 1978-1979: 24 duels
-- 1979-1980: 17 duels
-- 1980-1981: 11 duels
-- 1981-1982: 16 duels
-- 1982-1983: 11 duels
-- 1983-1984: 19 duels
-- 1984-1985: 13 duels
-- 1985-1986: 14 duels
-- 1986-1987: 9 duels
-- 1987-1988: 3 duels
-- 1988-1989: 10 duels
-- 1989-1990: 19 duels
-- 1990-1991: 12 duels
-- 1991-1992: 18 duels
-- 1992-1993: 15 duels
-- 1993-1994: 6 duels
-- 1994-1995: 12 duels
-- 1995-1996: 13 duels
-- 1996-1997: 25 duels
-- 1997-1998: 17 duels
-- 1998-1999: 17 duels
-- 1999-2000: 14 duels
-- 2000-2001: 17 duels
-- 2001-2002: 13 duels
-- 2002-2003: 11 duels
-- 2003-2004: 12 duels
-- 2004-2005: 13 duels
-- 2005-2006: 11 duels
-- 2010-2011: 13 duels
-- 2011-2012: 13 duels
+- 1959-1960: 1 duels
+- 1960-1961: 1 duels
+- 1969-1970: 1 duels
+- 1972-1973: 2 duels
+- 1973-1974: 2 duels
+- 1974-1975: 4 duels
+- 1978-1979: 2 duels
+- 1979-1980: 4 duels
+- 1980-1981: 1 duels
+- 1981-1982: 1 duels
+- 1982-1983: 1 duels
+- 1983-1984: 4 duels
+- 1984-1985: 2 duels
+- 1985-1986: 1 duels
+- 1986-1987: 1 duels
+- 1988-1989: 1 duels
+- 1991-1992: 2 duels
+- 1992-1993: 1 duels
+- 1994-1995: 2 duels
+- 1995-1996: 1 duels
+- 1996-1997: 2 duels
+- 1997-1998: 2 duels
+- 1999-2000: 1 duels
+- 2000-2001: 1 duels
+- 2002-2003: 2 duels
+- 2003-2004: 1 duels
+- 2010-2011: 1 duels
+- 2011-2012: 1 duels
 - 2012-2013: 1 duels
-- 2014-2015: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (49)
+## Bronnen die afwijken van de site (91)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -1016,6 +992,8 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - AGOVV Apeldoorn - VVV: Wikipedia – VVV-Venlo in het seizoen 1954/55: doelpunten VVV: P. Gubbels, Sijbers, Lamberts (site: Piet Gubbels, Jan Schatorjé, Hay Lamberts); doelpunt Gabriël in minuut 43 (site: 25); 6.200 toeschouwers (site: 8.000)
 - De Graafschap - VVV: Wikipedia – VVV-Venlo in het seizoen 1954/55: 11.000 toeschouwers (site: 12.000); scheidsrechter Kiewiet (site: Keeweek (Winschoten))
 - Alkmaar '54 - VVV: Nieuwe provinciale Groninger courant 1958-06-16: noemt VVV als thuisploeg (VVV—Alkmaar 2-3) (site: uitduel)
+- VVV - Borussia Mönchengladbach: Wikipedia – VVV in het seizoen 1959/60: thuis/uit: VVV uit (site: VVV thuis)
+- VVV - SC Irene: Wikipedia – VVV in het seizoen 1960/61: thuis/uit: VVV uit (site: VVV thuis)
 - VVV - Feyenoord: Jubileumboek 75 jaar V.V.V. '03 1978: fotobijschrift noemt 1960 ('Cor de Meulemeester kopt VVV naar 1-0 overwinning'); de wedstrijd was op 6 mei 1962
 - VVV - PEC Zwolle: Wikipedia – Tweede divisie 1968/69/Wedstrijden: doelpunten PEC Zwolle: Theo Kok, Jan Fiechter, Benny Carelsz (site: Theo Kok, Jan Fiechter, Puck van der Horst)
 - VVV - PEC Zwolle: De Volkskrant 1968-10-14: 4-3 van Carelsz (site: Van der Horst)
@@ -1023,25 +1001,63 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - PEC Zwolle: Limburgsch Dagblad 1968-10-14: 4-3 van Carelsz (site: Van der Horst)
 - Excelsior - VVV: Wikipedia – Tweede divisie 1968/69/Wedstrijden: 2.500 toeschouwers (site: 4.000); scheidsrechter Jan Beck (site: Henk Weerink)
 - VVV - ZFC: Wikipedia – Tweede divisie 1968/69/Wedstrijden: scheidsrechter Bernard Verbeek (site: Joop Vervoort)
+- VVV - LVVV: Wikipedia – FC VVV in het seizoen 1969/70: tegenstander RKLVV (site: LVVV)
 - Baronie - VVV: Wikipedia – Tweede divisie 1970/71/Wedstrijden: doelpunt Dick Hoogmoed in minuut 40 (site: 50); 2.200 toeschouwers (site: 2.000); scheidsrechter Tjeerd Elsinga (site: Jo Barmentlo)
 - VVV - Roda JC Kerkrade: Wikipedia – Tweede divisie 1970/71/Wedstrijden: scheidsrechter Gerrit Schuurman (site: Chris Lenaers)
 - Fortuna Sittard - VVV: Wikipedia – Eerste divisie 1971/72/Wedstrijden: 4.000 toeschouwers (site: 3.000); scheidsrechter Henk Pijper (site: Jef Dorpmans)
 - VVV - Roda JC Kerkrade: Wikipedia – Eerste divisie 1971/72/Wedstrijden: scheidsrechter Henk Geurens (site: Arie van Gemert)
+- VVV - Reuver: Wikipedia – FC VVV in het seizoen 1972/73: thuis/uit: VVV uit (site: VVV thuis); uitslag VV Reuver – FC VVV 0-1 (site: VVV – Reuver 4-0)
+- RFC - VVV: Wikipedia – FC VVV in het seizoen 1972/73: uitslag RFC Roermond – FC VVV 3-6 (site: RFC – VVV 1-5)
+- RKMV - VVV: Wikipedia – FC VVV in het seizoen 1973/74: tegenstander RKMSV (site: RKMV)
+- VVV - VVV '03: Wikipedia – FC VVV in het seizoen 1974/75: datum 25-7-1974 (site: 20-7-1974)
+- VVV - Leicester City: Wikipedia – FC VVV in het seizoen 1974/75: datum 3-8-1974 (site: 4-8-1974)
+- Helden Combinatie - VVV: Wikipedia – FC VVV in het seizoen 1974/75: tegenstander Groot Helden (site: Helden Combinatie)
+- Belfeldia - VVV: Wikipedia – FC VVV in het seizoen 1974/75: datum 26-3-1975 (site: 25-3-1975)
 - VVV - FC Barcelona: Het Parool 1976-08-09: 0-1 van Cruijff in de 7e minuut (site: 6e); noemt bij VVV maar tien spelers: Jovanovic ontbreekt, en de wissel staat als 'Kurcinac (De Klerk)'
 - VVV - FC Barcelona: Krantenknipsel met opstellingen (krant onbekend): 0-1 van Cruijff in de 8e minuut (site: 6e); 1-2 van Hermans in de 60e minuut (site: 59e); 18.000 toeschouwers (site: 20.000)
 - VVV - Foggia: Nieuwsblad van het Noorden 1978-05-16: 2-0 in de 52e, 2-1 in de 58e en 2-2 in de 65e minuut (site: 47e, 78e en 80e); 3.000 toeschouwers (site: 3.300, zoals Limburgsch Dagblad)
 - Foggia - VVV: Wikipedia – FC VVV in het seizoen 1977/78: doelpunten Bordon 25' en 81', Genzano 89' (site, Transfermarkt: Bergamaschi 20' en 79', Delneri 89'); 7.000 toeschouwers (site: 3.000); scheidsrechter Affatato (site: Carlo Longhi)
+- MVV Maastricht - VVV: Wikipedia – FC VVV in het seizoen 1978/79: thuis/uit: VVV thuis (site: VVV uit)
+- TSV Giesen - VVV: Wikipedia – FC VVV in het seizoen 1978/79: tegenstander VfB Gießen (site: TSV Giesen)
+- Spfg. Jahn Forchheim - VVV: Wikipedia – FC VVV in het seizoen 1979/80: uitslag Jahn Forchheim – FC VVV 1-3 (site: Spfg. Jahn Forchheim – VVV 2-3)
+- Witten 07 - VVV: Wikipedia – FC VVV in het seizoen 1979/80: tegenstander VOS (site: Witten 07)
+- UEFA Jeugd (16-18 jaar) - VVV: Wikipedia – FC VVV in het seizoen 1979/80: datum 16-4-1980 (site: 15-4-1980)
+- VVV - Essen (3e kl. am.): Wikipedia – FC VVV in het seizoen 1979/80: tegenstander TuS 84/10 Essen (site: Essen (3e kl. am.))
+- VVV - RFC: Wikipedia – FC VVV in het seizoen 1981/82: thuis/uit: VVV uit (site: VVV thuis)
 - Caesar - VVV: Het Parool 1982-08-02: noemt de uitslag 6-3 (vermoedelijk een leesfout voor 0-3)
 - VVV - Roda JC Kerkrade: Leeuwarder Courant 1982-08-16: toeschouwers onleesbaar in de OCR; minuut van 0-2 ontbreekt
 - VVV - PSV: Leeuwarder Courant 1983-01-10: 0-1 door Koolhof in de 9e minuut (site: Poortvliet, 5e); 0-2 door Thoresen in de 16e minuut, terwijl de ruststand 0-1 is en het verslag zelf zegt dat Thoresen kort na rust scoorde (site: 46e)
 - FC Den Bosch - VVV: Limburgsch Dagblad 1983-06-06: wissel De Renett – Nijssen in de 70e minuut (site: 74e); bijna 10.000 toeschouwers (site: 9.500)
 - FC Den Bosch - VVV: nl.wikipedia – Eerste divisie 1982/83: VVV 4-8 in de eindstand van de nacompetitie (kranten: 4-9)
+- Alexandria (Apeldoorn) - VVV: Wikipedia – FC VVV in het seizoen 1983/84: uitslag Alexandria – FC VVV 0-11 (site: Alexandria (Apeldoorn) – VVV 0-10)
+- VVV - Comb. Arnhem: Wikipedia – FC VVV in het seizoen 1983/84: thuis/uit: VVV uit (site: VVV thuis); uitslag Groesbeeks Elftal – FC VVV 0-8 (site: VVV – Comb. Arnhem 7-3)
+- Streekelftal - VVV: Wikipedia – FC VVV in het seizoen 1983/84: tegenstander Weerter Selectie (site: Streekelftal)
+- VVV - Tiglieja: Wikipedia – FC VVV in het seizoen 1983/84: thuis/uit: VVV uit (site: VVV thuis)
+- EVV - VVV: Wikipedia – FC VVV in het seizoen 1984/85: datum 16-7-1984 (site: 18-7-1984)
+- ZFC Zeilberg - VVV: Wikipedia – VVV in het seizoen 1985/86: tegenstander ZSV (site: ZFC Zeilberg)
+- SVV - VVV: Wikipedia – VVV in het seizoen 1986/87: thuis/uit: VVV thuis (site: VVV uit)
 - VVV - PSV: De Volkskrant 1987-02-09: noemt PSV als thuisploeg (PSV - VVV 1-0) (site: thuisduel VVV)
 - FC Twente - VVV: Limburgsch Dagblad 1987-06-29: wissel Coort–De Krijger in de 55e minuut (site: 62e)
 - FC Twente - VVV: Algemeen Dagblad 1987-06-29: 0-1 en 1-1 in de 48e en 60e minuut (site: 49e en 61e); wissel Coort–De Krijger in de 58e minuut (site: 62e)
 - FK. Slavia Sofia - VVV: Limburgsch Dagblad 1988-08-01: noemt VVV als thuisploeg (VVV-Slavia Sofia 2-4) (site: uitduel)
+- Loenermark - VVV: Wikipedia – VVV in het seizoen 1988/89: uitslag VV Loenermark – VVV 2-7 (site: Loenermark – VVV 2-8)
 - Berchem Sport - VVV: NRC Handelsblad 1989-10-30: speelde in Venlo (VVV - Berchem Sport 3-1) (site: uitduel)
+- Go Ahead Eagles - VVV: Wikipedia – VVV in het seizoen 1991/92: thuis/uit: VVV thuis (site: VVV uit)
+- Heythuysen - VVV: Wikipedia – VVV in het seizoen 1991/92: uitslag SV Heythuysen – VVV 1-9 (site: Heythuysen – VVV 1-10)
 - VVV - Fortuna Sittard: Limburgsch Dagblad 1992-07-27: noemt Fortuna Sittard als thuisploeg (Fortuna Sittard-VVV 6-1, Limburg Cup) (site: thuisduel VVV)
+- VVV - Roda JC Kerkrade: Wikipedia – VVV in het seizoen 1992/93: thuis/uit: VVV uit (site: VVV thuis)
+- Wilhelmina '08 - VVV: Wikipedia – VVV in het seizoen 1994/95: datum 24-7-1994 (site: 23-7-1994)
+- VVV - MVV Maastricht: Wikipedia – VVV in het seizoen 1994/95: thuis/uit: VVV uit (site: VVV thuis)
+- FC Dordrecht - VVV: Wikipedia – VVV in het seizoen 1995/96: thuis/uit: VVV thuis (site: VVV uit)
+- RVV - VVV: Wikipedia – VVV in het seizoen 1996/97: tegenstander RVW (site: RVV)
+- VVV - NEC: Wikipedia – VVV in het seizoen 1996/97: thuis/uit: VVV uit (site: VVV thuis)
+- VVV - Patro Eisden: Wikipedia – VVV in het seizoen 1997/98: thuis/uit: VVV uit (site: VVV thuis)
+- Leonidas - VVV: Wikipedia – VVV in het seizoen 1997/98: uitslag Leonidas – VVV 1-1 (site: Leonidas – VVV 3-1)
+- VVV - Qatar: Wikipedia – VVV in het seizoen 1999/00: thuis/uit: VVV uit (site: VVV thuis)
+- NEC - VVV: Wikipedia – VVV in het seizoen 2000/01: thuis/uit: VVV thuis (site: VVV uit)
+- VVV - Alemannia Aachen: Wikipedia – VVV in het seizoen 2002/03: thuis/uit: VVV uit (site: VVV thuis)
+- VVV - SC Heerenveen: Wikipedia – VVV in het seizoen 2002/03: thuis/uit: VVV uit (site: VVV thuis)
+- Gazi Osman Pasa - VVV: Wikipedia – VVV-Venlo in het seizoen 2003/04: datum 18-1-2004 (site: 19-1-2004)
 - Telstar - VVV: Wikipedia – VVV-Venlo in het seizoen 2004/05: basis: Wikipedia noemt Van Loenhout, site Djimmie van Putten
 - VVV - Helmond Sport: Wikipedia – VVV-Venlo in het seizoen 2006/07: basis: Wikipedia noemt Broers, Platvoet, Hughes, site Niels Fleuren, Karim Soltani, Dirk-Jan Derksen
 - VVV - FC Dordrecht: Wikipedia – VVV-Venlo in het seizoen 2006/07: basis: Wikipedia noemt Soltani, site Leon Kantelberg
@@ -1050,6 +1066,8 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - NAC Breda: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Timisela, site Ferry de Regt
 - FC Groningen - VVV: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Van Kouwen, site Michael Timisela
 - VVV - NEC: Wikipedia – VVV-Venlo in het seizoen 2009/10: 7.220 toeschouwers (site: 7.500); basis: Wikipedia noemt Boffin, De Regt, site Kevin Begois, Sjors Verdellen
+- VVV - Go Ahead Eagles: Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen): thuis/uit: VVV uit (site: VVV thuis)
+- VVV - Fortuna Düsseldorf: Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen): thuis/uit: VVV uit (site: VVV thuis)
 - Fortuna Sittard - VVV: Wikipedia – VVV-Venlo in het seizoen 2012/13: uitslag 2-0 (VVV thuis) (site: 0-2)
 - Go Ahead Eagles - VVV: Wikipedia – VVV-Venlo in het seizoen 2012/13: uitslag 2-2 (site: 4-4); 2.251 toeschouwers (site: 3.000)
 - De Graafschap - VVV: Wikipedia – VVV-Venlo in het seizoen 2014/15: doelpunten De Graafschap: Van Ewijk (site: Jerry van Wolfgang); scheidsrechter Martens (site: Edwin van de Graaf)

@@ -8,6 +8,23 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Oefenduels met alleen het clubarchief als bron (opdracht 24-12-2026):** het waren er 554 (alle `c` "V", 1954-55 t/m 2024-25).
+  Tweede bron gezocht in de oefenwedstrijdtabellen van de Wikipedia-seizoenspagina's ("VVV in het seizoen …", "FC VVV in het seizoen
+  …", "VVV-Venlo in het seizoen …"): 28 stonden al in `pipeline/wikipedia/`, 47 zijn via nl.wikipedia.org opgehaald (werkmap buiten de
+  repo). Delpher (jsru.kb.nl) is vanuit deze omgeving geblokkeerd.
+  - **Bevestigd: 505**, uitslag en datum gelijk; bron in `wedstrijd_bronnen.json` (velden uitslag). Per paginareeks: VVV 253, FC VVV 192,
+    VVV-Venlo 60. Bij 24 daarvan noemt Wikipedia de tegenstander anders, maar duidelijk dezelfde club (bv. SHS/Holland Sport,
+    1. FC Mülheim, RKVB/Baexem); dat staat in de notitie.
+  - **Afwijkend: 42**, niets aangepast. De bron staat in `wedstrijd_bronnen.json` met `verschillen` (zonder velden), dus in CONTROLE onder
+    "Bronnen die afwijken van de site": thuis/uit 18, uitslag 8, datum 7, tegenstander 9 (bv. 6-8-1979 Witten 07 volgens het clubarchief,
+    VOS volgens Wikipedia).
+  - **Open: 7**, geen tweede bron: 27-2-1955 Fortuna '54, 16-5-1974 Duits Militair Elftal, 1-8-1980 Schwarz-Weiss Essen, 28-8-1982
+    Leonidas, 6-1-1985 SV Herkenbosch, 20-7-2012 RK DEV, 29-7-2024 VVV-Venlo (uitshirt) (intern duel).
+  - **Kanttekening voor Dave:** de oefentabellen op Wikipedia geven geen bron. Ze kunnen van de historiesite komen; dan zijn ze niet
+    onafhankelijk. AFSPRAKEN telt Wikipedia als bron, daarom zijn ze zo ingevoerd. Dave beslist of dat zo blijft.
+  - **Onderzoeksprompts** voor de 49 afwijkende en open duels (Delpher en andere bronnen, JSON-antwoordformaat):
+    `docs/prompts/oefenduels_clubarchief_deel1.md` (1954-1979, 16), `…deel2.md` (1980-1994, 18), `…deel3.md` (1995-2024, 15).
+  Oefenduels tellen niet mee; stats.json is ongewijzigd.
 - **Tijdlijn 1954-55 (opdracht 23-12-2026):** de `datum_notitie` over de terugkeer naar VVV (10-8-1955) stond bij de naam SC VVV '03 en
   verscheen daardoor op 26-11-1954; ze staat nu bij de naam VVV vanaf 1955-08 ("Naamswijziging terug naar VVV aangenomen op de
   buitengewone ledenvergadering van woensdag 10 augustus 1955, samen met de reorganisatie met Sportclub Venlo '54 (De Volkskrant 08-08 en
