@@ -13,7 +13,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   `match_fix.json` (`src` toegevoegd/wikipedia, zoals SC Amersfoort 1982). Bronnen: Wikipedia (VVV-Venlo in het seizoen 2026/27) en
   "Instagram-bericht over VVV – MVV" (instagram.com/p/DgGO3W_jEm1), als tweede bron opgegeven door de beheerder; door ons **niet
   gelezen** (Instagram is hier niet bereikbaar) en afzender onbekend, zo staat het ook in de notitie bij de bron. Geen opstelling of
-  makers: volgens de beheerder speelde er een jeugdspeler mee, naam nog onbekend. Nieuw stadion `sportpark-t-ven-kelpen-oler`.
+  makers: volgens de beheerder speelde er een jeugdspeler mee, naam nog onbekend. Samengevoegd met de invoer van een andere chat (één duel, stadion `t-ven-kelpen-oler`).
   `oefenduels_invoeren.py --droog` geeft nu "niets nieuws" (eerst: voorstel voor dit duel). stats.json: alleen oefenduels +1 en het
   stadion; officiële tellingen gelijk. ONTBREKENDE_DUELS_WIKIPEDIA, prompt deel 3 (nr 14) en OVERZICHT (734 open) bijgewerkt.
 - **Antwoorden ontbrekende oefenduels deel 1 en 2 verwerkt (opgave beheer 24-12-2026):** tien oefenduels (`c` V) ingevoerd met
@@ -51,6 +51,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   SC Amersfoort, met het besluit. Geen `c_orig` (dat veld hoort volgens DATAMODEL alleen bij `gestaakt`); zie verzoek aan C. Geen
   trainer gezet. stats.json: tellingen, stand 1982-83 en records gelijk; alleen `logo_per_seizoen` en `stadion_per_wedstrijd` (Birkhoven)
   kregen een regel. CONTROLE ongewijzigd.
+- **Ontbrekende oefenduels deel 3 (2000-2026), 14 duels nagezocht (24-12-2026):**
+  - Ingevoerd via `pipeline/oefen_kranten.json`: Odra Opole – VVV 1-0 (21-2-2008; WP SportoweFakty + Wikipedia) en VVV – MVV Maastricht
+    2-0 (23-11-2026; Instagram VVV-Venlo O17 + Wikipedia, bronkeuze Dave; het bericht zelf is niet ingezien).
+  - Vraagteken, geen tweede bron: 7 duels uit 2004-2007. Afgelast, niet invoeren: 5. Zie `docs/ONTBREKENDE_DUELS_WIKIPEDIA.md`.
 - **Uitgezocht uit de lijst ontbrekende duels (24-12-2026):**
   - SC Amersfoort – FC VVV 2-0 (17-10-1982): geschrapt duel. Wikipedia (FC VVV in het seizoen 1982/83: doorgestreept, "uitslag geschrapt
     na faillissement SC Amersfoort op 15 december 1982"; Eerste divisie 1982/83/Wedstrijden: "de gespeelde wedstrijden telden niet mee")

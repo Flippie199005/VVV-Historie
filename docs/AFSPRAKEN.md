@@ -73,6 +73,7 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 
 - Vriendschappelijke wedstrijden (`c: "V"`) worden getoond, maar tellen niet mee voor jubilea,
   mijlpalen en records.
+- Oefenduels die zijn afgelast of niet doorgingen komen niet op de site (besluit Dave 24-12-2026).
 - De KNVB-beker telt mee.
 - De Intertoto van 1961 en 1978 telt als officieel Europees (`c: "E"`).
 - De extra competitie van de Eerste divisie in 1983 blijft vriendschappelijk (`c: "V"`). Het gaat
