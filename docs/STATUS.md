@@ -8,6 +8,19 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Doelpunten alleen uit het clubarchief: 660 → 462 officiële duels (24-12-2026).** De VVV-makers van 198 duels (1983-84 t/m
+  2013-14) zijn bevestigd met bronnen die al in de repo stonden maar nog niet op makers waren vergeleken: voetbal.com (worldfootball.net,
+  `pipeline/raw/wf_*.txt`, 185 duels) en voetbalarchieven.nl (`voetbalarchieven_prof.json`, 13). Alleen bevestigd als de VVV-makers
+  gelijk zijn; een eigen doelpunt van de tegenstander staat bij voetbal.com onder de naam van de maker (11 keer, zelfde minuut, naam
+  niet in de VVV-opstelling: als notitie bij de bron). 10 minuutverschillen staan als `verschillen` en zijn volgens de regel automatisch
+  beoordeeld. Vastgelegd in `wedstrijd_bronnen.json` (veld doelpunten bij de bron). **Afwijkend: 3** — VVV – MVV 7-10-1988 (D114):
+  voetbal.com noemt Rob Delahaye als maker van de 1-1, wij Jos Rutten (nu in CONTROLE); Eindhoven – VVV 18-8-1990 (D160) en VVV – Emmen
+  5-2-1993 (D236): het scoreverloop van voetbalarchieven.nl mist een doelpunt (Driessen resp. Graef), dus geen bevestiging.
+  Geprobeerde routes zonder resultaat: Wikipedia-seizoenspagina's van de tegenstander (steekproef 1989-90 en 1990-91: 8 van 30 pagina's
+  bestaan; ze geven alleen een kruistabel en wedstrijdverslagen van nacompetitie en beker, geen VVV-competitieduels; gestopt), lu_vb.txt
+  (geen overlap), de bijschriften van wedstrijdvideo's (77 video's bij open duels, maar zonder makers; de beelden zelf kunnen wel
+  helpen). De bekerpagina's waren al gedaan; nacompetitie komt in de lijst niet voor. **Oefenduels (49): geen nieuwe bron** (voetbal.com
+  en Transfermarkt in de repo hebben die duels niet). Stats en officiële tellingen ongewijzigd.
 - **Personen: bronnen per gegeven buiten de oude site (opdracht Dave 24-12-2026).** Nieuw brondatabestand
   `pipeline/persoonsbronnen.json`: per persoons-ID en per veld (b, gp, dd, dp, fn, l; bij clubmensen `seizoenen`) de bronnen die
   dezelfde waarde geven als data.json, plus een lijst `afwijkingen`. Gevonden in: de Wikipedia-seizoenspagina's van VVV (selectie- en

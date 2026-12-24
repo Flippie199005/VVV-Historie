@@ -3289,6 +3289,13 @@
   {
    "bron": "Wikipedia – kruistabel 1998/99",
    "beoordeling": "Transfermarkt en RSSSF geven de uitslag van de site; de kruistabel op Wikipedia wijkt af."
+  },
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
   }
  ],
  "2000-04-15|RBC Roosendaal": [
@@ -3301,6 +3308,13 @@
   {
    "bron": "Wikipedia – VVV-Venlo in het seizoen 2013/14",
    "beoordeling": "Transfermarkt en RSSSF geven de eindstand van de site; Wikipedia heeft rust- en eindstand verwisseld."
+  },
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
   }
  ],
  "2014-03-21|TOP Oss": [
@@ -8353,7 +8367,8 @@
    "link": "https://www.voetbal.com",
    "velden": [
     "opstelling",
-    "wissels"
+    "wissels",
+    "doelpunten"
    ]
   }
  ],
@@ -8363,8 +8378,10 @@
    "link": "https://www.voetbal.com",
    "velden": [
     "opstelling",
-    "wissels"
-   ]
+    "wissels",
+    "doelpunten"
+   ],
+   "notitie": "Eigen doelpunt van de tegenstander bij voetbal.com onder de naam van de maker: 19' groot."
   }
  ],
  "2019-02-22|Heracles Almelo": [
@@ -18988,6 +19005,2023 @@
     "scheidsrechter",
     "opstelling",
     "doelpunten"
+   ]
+  }
+ ],
+ "1984-05-12|Heracles Almelo": [
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1985-02-02|FC Wageningen": [
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1985-10-05|MVV Maastricht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Guido Kopp in minuut 90 (site: 89)"
+   ]
+  }
+ ],
+ "1985-11-02|FC Groningen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1985-11-13|Heracles Almelo": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1985-11-30|Roda JC Kerkrade": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1986-02-02|Haarlem": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ],
+   "notitie": "Eigen doelpunt van de tegenstander bij voetbal.com onder de naam van de maker: 63' leysner."
+  }
+ ],
+ "1986-03-22|Fortuna Sittard": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1986-04-12|PSV": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1986-04-20|Ajax": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1986-04-27|FC Groningen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Frank Verbeek in minuut 52 (site: 51)"
+   ]
+  }
+ ],
+ "1986-05-19|Roda JC Kerkrade": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1986-09-06|SC Veendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1986-09-20|FC Groningen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ],
+   "notitie": "Eigen doelpunt van de tegenstander bij voetbal.com onder de naam van de maker: 12' bakker."
+  }
+ ],
+ "1986-11-09|FC Utrecht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1987-02-15|Ajax": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1987-03-21|SC Veendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1987-05-12|ADO Den Haag": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Chris Burhenne in minuut 61 (site: 62)"
+   ]
+  },
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1987-08-14|PEC Zwolle": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1987-08-23|FC Groningen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1987-09-05|Sparta Rotterdam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1987-11-21|FC Den Bosch": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ],
+   "notitie": "Eigen doelpunt van de tegenstander bij voetbal.com onder de naam van de maker: 7' adriaanse."
+  }
+ ],
+ "1987-12-13|Ajax": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Jos Luhukay in minuut 19 (site: 18)"
+   ]
+  }
+ ],
+ "1988-01-23|FC Groningen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1988-04-02|Ajax": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1988-04-10|FC Volendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ],
+   "notitie": "Eigen doelpunt van de tegenstander bij voetbal.com onder de naam van de maker: 41' bond."
+  }
+ ],
+ "1988-08-20|Roda JC Kerkrade": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1988-08-28|RKC Waalwijk": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1988-09-04|Haarlem": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1988-09-17|FC Groningen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1988-10-12|Ajax": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1988-10-22|FC Volendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1988-11-02|Feyenoord": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1988-11-06|FC Den Bosch": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1988-11-12|Willem II": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1988-12-09|PEC Zwolle": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1988-12-17|Sparta Rotterdam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1989-02-11|RKC Waalwijk": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1989-02-25|Haarlem": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1989-03-18|MVV Maastricht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1989-05-06|SC Veendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ],
+   "notitie": "Eigen doelpunt van de tegenstander bij voetbal.com onder de naam van de maker: 12' sollner."
+  }
+ ],
+ "1991-08-17|Roda JC Kerkrade": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1991-09-14|MVV Maastricht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1991-10-19|Fortuna Sittard": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1991-11-03|Sparta Rotterdam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ],
+   "notitie": "Eigen doelpunt van de tegenstander bij voetbal.com onder de naam van de maker: 89' faber."
+  }
+ ],
+ "1991-11-10|Ajax": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1991-12-14|Willem II": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1992-03-08|FC Groningen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1992-04-04|Fortuna Sittard": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1992-04-26|Ajax": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1992-05-03|ADO Den Haag": [
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1993-08-28|FC Volendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1993-10-16|MVV Maastricht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1993-10-24|Sparta Rotterdam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1993-11-06|PSV": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1993-11-19|FC Utrecht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1993-12-05|SC Cambuur": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "datum",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1994-01-21|NAC Breda": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1994-02-05|FC Groningen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1994-03-26|Sparta Rotterdam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1994-04-23|Roda JC Kerkrade": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1994-05-01|SC Cambuur": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ],
+   "notitie": "Eigen doelpunt van de tegenstander bij voetbal.com onder de naam van de maker: 85' elzinga."
+  }
+ ],
+ "1996-11-16|Helmond Sport": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1996-11-23|Heracles Almelo": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1996-12-21|SC Cambuur": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1997-02-14|FC Dordrecht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "datum",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1997-05-24|Haarlem": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1997-08-23|Heracles Almelo": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1997-09-10|Haarlem": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1997-09-27|FC Emmen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1997-10-24|Telstar": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1997-11-01|FC Eindhoven": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1997-11-08|Excelsior": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1997-11-15|TOP Oss": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1997-12-11|Heracles Almelo": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-02-07|Haarlem": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-02-28|FC Emmen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-03-07|AZ": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-03-14|RBC Roosendaal": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-03-20|FC Den Bosch": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-03-24|ADO Den Haag": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-04-04|Telstar": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-05-02|Helmond Sport": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-05-09|TOP Oss": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-08-29|RBC Roosendaal": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-09-05|Haarlem": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-09-12|SC Veendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-09-19|FC Den Bosch": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-09-25|PEC Zwolle": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-11-07|Heracles Almelo": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-12-12|ADO Den Haag": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-12-19|RBC Roosendaal": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1999-01-30|FC Emmen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1999-05-08|FC Volendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1999-05-17|Excelsior": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1999-05-22|Go Ahead Eagles": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1999-08-28|Telstar": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ],
+   "notitie": "Eigen doelpunt van de tegenstander bij voetbal.com onder de naam van de maker: 30' schenkel."
+  }
+ ],
+ "1999-09-18|FC Emmen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1999-09-27|Go Ahead Eagles": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1999-12-04|PEC Zwolle": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1999-12-11|SC Veendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-01-29|TOP Oss": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-02-11|NAC Breda": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-02-19|Heracles Almelo": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-02-26|FC Emmen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-03-04|Go Ahead Eagles": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "datum",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-03-18|FC Volendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-04-08|Excelsior": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-05-13|ADO Den Haag": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-08-19|FC Volendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-09-25|Heracles Almelo": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-11-04|SC Veendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-11-11|TOP Oss": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-11-18|Telstar": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-12-02|ADO Den Haag": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2000-12-09|Excelsior": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-02-07|Go Ahead Eagles": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-02-10|FC Emmen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-03-03|FC Dordrecht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-03-10|Helmond Sport": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-03-17|Heracles Almelo": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-04-07|FC Den Bosch": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-04-14|SC Veendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-05-19|FC Eindhoven": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-05-26|PEC Zwolle": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-08-24|RBC Roosendaal": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-09-14|PEC Zwolle": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-10-05|Telstar": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-10-12|MVV Maastricht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-10-20|Heracles Almelo": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ],
+   "notitie": "Eigen doelpunt van de tegenstander bij voetbal.com onder de naam van de maker: 28' jansen."
+  }
+ ],
+ "2001-10-29|FC Volendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-11-03|Helmond Sport": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-11-10|Go Ahead Eagles": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-11-23|SC Cambuur": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2001-11-30|Haarlem": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2002-01-25|TOP Oss": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2002-02-01|FC Emmen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2002-02-22|FC Eindhoven": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2002-03-24|FC Volendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2002-04-05|Go Ahead Eagles": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2002-08-16|Telstar": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2002-08-23|Heracles Almelo": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2002-08-30|SC Cambuur": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2002-09-13|TOP Oss": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2002-10-04|FC Volendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2002-11-29|FC Eindhoven": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2002-12-13|ADO Den Haag": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2003-02-07|Heracles Almelo": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2003-02-14|FC Emmen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2003-02-26|SC Cambuur": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2003-05-09|FC Eindhoven": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2003-05-16|Fortuna Sittard": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2003-05-23|ADO Den Haag": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2003-09-05|FC Eindhoven": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2003-09-26|FC Den Bosch": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2003-10-03|SC Cambuur": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2003-10-10|SC Veendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2003-11-21|FC Dordrecht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ],
+   "notitie": "Eigen doelpunt van de tegenstander bij voetbal.com onder de naam van de maker: 4' pennen."
+  }
+ ],
+ "2003-12-05|MVV Maastricht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2004-02-13|Excelsior": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2004-02-20|FC Eindhoven": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2004-03-05|De Graafschap": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2004-03-19|SC Cambuur": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2004-03-26|Fortuna Sittard": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2004-04-02|Helmond Sport": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2004-04-29|FC Emmen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2004-05-07|MVV Maastricht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2004-05-14|AGOVV Apeldoorn": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2004-08-20|Excelsior": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2004-09-01|Haarlem": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2004-10-15|MVV Maastricht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2004-10-22|SC Veendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2005-02-04|Excelsior": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "datum",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2005-03-11|FC Volendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2005-03-14|TOP Oss": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2005-03-18|PEC Zwolle": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2005-05-13|Go Ahead Eagles": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2005-08-22|Fortuna Sittard": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2005-09-23|MVV Maastricht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2005-09-30|De Graafschap": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2005-10-21|Haarlem": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2005-11-21|FC Den Bosch": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2005-12-16|AGOVV Apeldoorn": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Rik Platvoet in minuut 39 (site: 40)",
+    "doelpunt Luizinho in minuut 76 (site: 77)"
+   ]
+  }
+ ],
+ "2005-12-23|FC Emmen": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2006-01-13|Helmond Sport": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Luwamo Garcia in minuut 71 (site: 72)"
+   ]
+  }
+ ],
+ "2006-01-20|Almere City FC": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2006-02-10|Haarlem": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2006-02-13|PEC Zwolle": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  },
+  {
+   "naam": "voetbalarchieven.nl",
+   "link": "https://www.voetbalarchieven.nl",
+   "velden": [
+    "uitslag",
+    "scheidsrechter",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2006-03-20|FC Volendam": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2006-03-24|FC Den Bosch": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2006-03-31|Excelsior": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "kaarten in de opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2006-04-07|Go Ahead Eagles": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Willem Janssen in minuut 50 (site: 49)"
+   ]
+  }
+ ],
+ "2012-09-25|Go Ahead Eagles": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2014-04-21|Jong PSV": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag",
+    "toeschouwers",
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Joeri Schroijen in minuut 72 (site: 71)"
+   ]
+  }
+ ],
+ "1988-10-07|MVV Maastricht": [
+  {
+   "naam": "voetbal.com",
+   "link": "https://www.voetbal.com",
+   "velden": [
+    "uitslag"
+   ],
+   "verschillen": [
+    "doelpunt VVV in minuut 90: voetbal.com noemt Rob Delahaye (site: Jos Rutten)"
    ]
   }
  ]

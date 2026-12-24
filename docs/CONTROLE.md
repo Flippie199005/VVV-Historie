@@ -33,7 +33,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 0 |
 | Officiële duels zonder trainer | 0 |
 | Uitslag alleen uit het clubarchief | 31 |
-| Bronnen die afwijken van de site | 92 |
+| Bronnen die afwijken van de site | 93 |
 
 ## Geboortedatum verschilt per bron (3)
 
@@ -981,7 +981,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2012-2013: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (92)
+## Bronnen die afwijken van de site (93)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -1042,6 +1042,7 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - FK. Slavia Sofia - VVV: Limburgsch Dagblad 1988-08-01: noemt VVV als thuisploeg (VVV-Slavia Sofia 2-4) (site: uitduel)
 - Loenermark - VVV: Wikipedia – VVV in het seizoen 1988/89: uitslag VV Loenermark – VVV 2-7 (site: Loenermark – VVV 2-8)
 - DOVO - VVV: Wikipedia – VVV in het seizoen 1988/89: doelpuntenmakers VVV: Boere 3', Slagboom 21', Boere 30', Luhukay 45', Luhukay 79' (site: Jeroen Boere 2', Jeroen Boere 20', Jeroen Boere 29', Jos Luhukay 44', Jos Luhukay 77')
+- VVV - MVV Maastricht: voetbal.com: doelpunt VVV in minuut 90: voetbal.com noemt Rob Delahaye (site: Jos Rutten)
 - Berchem Sport - VVV: NRC Handelsblad 1989-10-30: speelde in Venlo (VVV - Berchem Sport 3-1) (site: uitduel)
 - Go Ahead Eagles - VVV: Wikipedia – VVV in het seizoen 1991/92: thuis/uit: VVV thuis (site: VVV uit)
 - Heythuysen - VVV: Wikipedia – VVV in het seizoen 1991/92: uitslag SV Heythuysen – VVV 1-9 (site: Heythuysen – VVV 1-10)
