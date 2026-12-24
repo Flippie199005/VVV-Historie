@@ -104,6 +104,8 @@ def voorstellen(d, rij, tekst, url, nu, club=None, pers=None, nr=None):
             status = 'voorstel'
             sam0 = (f"voorstel: oefenduel {fix['n']} {w['thuis']}-{w['uit']}, alleen Wikipedia (geen clubverslag gevonden); "
                     "goedkeuren in het beheerscherm (dan telt het als invoer van de beheerder) of afwijzen")
+        if re.match(r'\s*0\s*\((niet toegankelijk voor publiek|besloten)\)', wp._ontlink(p.get('toeschouwers') or ''), re.I):
+            wi.meld(f"{datum}: besloten volgens Wikipedia; de bouw zet besloten: true (pipeline/besloten.py)")
         nr += 1
         items.append({'id': f'w{nr:04d}', 'type': 'nieuwe_wedstrijd', 'doel': f'{datum}|{o}', 'label': fix['n'], 'velden': v,
                       'bronnen': bronnen, 'door': 'automatisch (oefenduel)', 'samenvatting': [sam0] + wi.MELDINGEN[:],

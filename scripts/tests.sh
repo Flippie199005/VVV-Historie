@@ -15,6 +15,9 @@ tail -1 /tmp/test_stats.log
 echo "== test_stand.py (stand uit ESPN + Wikipedia, beheerlaag; geen netwerk)"
 python3 test_stand.py > /tmp/test_stand.log 2>&1 || { grep "^FOUT" /tmp/test_stand.log; fout=1; }
 tail -1 /tmp/test_stand.log
+echo "== test_besloten.py (besloten oefenduels uit Wikipedia; geen netwerk)"
+python3 test_besloten.py > /tmp/test_besloten.log 2>&1 || { grep "^FOUT" /tmp/test_besloten.log; fout=1; }
+tail -1 /tmp/test_besloten.log
 echo "== test_doelpuntenmakers.py (doelpuntenmakers zonder minuten, geen letterlijke tekst)"
 python3 test_doelpuntenmakers.py > /tmp/test_doelpuntenmakers.log 2>&1 || { grep "^FOUT" /tmp/test_doelpuntenmakers.log; fout=1; }
 tail -1 /tmp/test_doelpuntenmakers.log

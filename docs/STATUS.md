@@ -1832,6 +1832,12 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 24-12-2026 (besloten oefenduels; verzoek Dave 24-12-2026):** nieuw veld `matches[].besloten: true` (+ `src.besloten`) via
+`pipeline/besloten.py` (aangeroepen in `beheer_laag.toepassen`, test `test_besloten.py`): oefenduels die de Wikipedia-seizoenspagina's
+"0 (niet toegankelijk voor publiek)" of "0 (besloten)" geven. 32 gemarkeerd (2009-10 t/m 2026-27, ook VVV – MVV 23-11-2026), 0 overgeslagen,
+0 met een toeschouwersaantal. `a` blijft leeg; stats.json ongewijzigd. Nieuwe seizoenspagina's gaan bij elke bouw mee;
+`oefenduels_invoeren.py` meldt het in de samenvatting van het wachtrij-item. `zonder_publiek` ongewijzigd.
+
 **Af 24-12-2026 (fmt 3):** omdat `matches[].raw` verdwenen is, is `data.json` nu `fmt` 3 (DATAMODEL, *Versies*). De site kent 2 en 3
 (`DATA_FMT` in `site/assets/logic.js`); bij een onbekende, nieuwere `fmt` laadt de site één keer opnieuw en toont daarna "Er is een nieuwe
 versie van de site…" (nl/de/en) in plaats van een kapotte pagina. `scripts/check.py`: FOUT bij een `fmt` buiten 2/3 of als `raw` terugkomt.
@@ -2165,6 +2171,8 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
+- **D – Besloten (24-12-2026):** bij `matches[].besloten` bij Toeschouwers "Besloten" tonen (de "nicht öffentlich", en "behind closed
+  doors") op de wedstrijdpagina, in het wedstrijdblok en in de lijstkolom Publiek, in plaats van leeg. Nu 32 oefenduels.
 - **D – wedstrijdpagina zonder `raw` (24-12-2026, gedaan door C, graag nakijken):** in `site/assets/app.js` toont de wedstrijdpagina
   nu `m.doelpuntenmakers` (naam met link, "(3×)", strafschop/eigen doelpunt met de bestaande teksten) in plaats van `m.raw`, met dezelfde regel
   "Minuten en tussenstanden onbekend."; de drie filters op het oude adres gebruiken de constante `OUDE_SITE`; `BUILD` in `site/index.html`
