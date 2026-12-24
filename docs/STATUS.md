@@ -1832,6 +1832,9 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 24-12-2026 (`pipeline/raw/` opgeruimd; akkoord Dave 24-12-2026):** verwijderd: hA–hD (32), frs (2), luvb (2); geen script, workflow
+of test las ze en al hun rijen staan in `hist_all.txt`, `fr_site.txt` en `lu_vb.txt`. tm_* en wf_* blijven staan (zie Klaar voor andere chat).
+
 **Af 24-12-2026 (besloten oefenduels; verzoek Dave 24-12-2026):** nieuw veld `matches[].besloten: true` (+ `src.besloten`) via
 `pipeline/besloten.py` (aangeroepen in `beheer_laag.toepassen`, test `test_besloten.py`): oefenduels die de Wikipedia-seizoenspagina's
 "0 (niet toegankelijk voor publiek)" of "0 (besloten)" geven. 32 gemarkeerd (2009-10 t/m 2026-27, ook VVV – MVV 23-11-2026), 0 overgeslagen,
@@ -1846,8 +1849,8 @@ versie van de site…" (nl/de/en) in plaats van een kapotte pagina. `scripts/che
 letterlijke doelpuntentekst) verdwijnt uit `data.json`. 161 van die duels hebben al een scoreverloop (`ev`, met dezelfde doelpunten); voor de
 2 zonder `ev` (1955-05-25, 1957-12-26) zet `pipeline/doelpuntenmakers.py` de tekst om in het nieuwe veld `doelpuntenmakers` (speler, aantal,
 strafschop, eigen doelpunt; test `pipeline/test_doelpuntenmakers.py`). De overige 8 waren alleen een strafschoppenzin (staat al in `pen`), de
-lichtmasten van 2018 (staat al in `gestaakt`) of leeg. Bijzonderheden uit het clubarchief in eigen woorden in `pipeline/hist_all.txt` (en de
-ongebruikte kopieën `pipeline/raw/h*.txt`): 15 notities herschreven (o.a. "Stand na 90 minuten…" → "Na verlenging; na 90 minuten …"; het
+lichtmasten van 2018 (staat al in `gestaakt`) of leeg. Bijzonderheden uit het clubarchief in eigen woorden in `pipeline/hist_all.txt` (de
+ongebruikte kopieën `pipeline/raw/h*.txt` zijn daarna verwijderd): 15 notities herschreven (o.a. "Stand na 90 minuten…" → "Na verlenging; na 90 minuten …"; het
 woord "verlenging" blijft, zodat de minuten niet veranderen), notitie bronnenlijst 1968-01-21 in `wedstrijd_bronnen.json` herschreven.
 `stats.json` en `week.json` ongewijzigd. Het adres van de oude site staat nergens meer in de repo: regels en documentatie zeggen "de oude
 historiesite"; `scripts/check.py`, `pipeline/test_claude.js` en `site/assets/app.js` bouwen het zoekpatroon uit delen; `build.py`/`compare.py`
@@ -2178,8 +2181,9 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   "Minuten en tussenstanden onbekend."; de drie filters op het oude adres gebruiken de constante `OUDE_SITE`; `BUILD` in `site/index.html`
   is 2026-12-24-3. Daarna (fmt 3): `unpack` in `logic.js` accepteert `DATA_FMT` [2,3] en gooit anders een fout met `fmt`; de
   laadroutine in `app.js` herlaadt dan één keer en toont een melding (nieuwe tekst in `i18n/de.js` en `en.js`).
-- **A / Dave – `pipeline/raw/*.txt`:** de losse ophaalbestanden (hA–hD, frs, luvb, tm, wf) worden door geen script gelezen; `hist_all.txt` is
-  de bron. Ze zijn bijgewerkt zoals `hist_all.txt`, maar kunnen weg als Dave dat wil (alleen uit de huidige stand, de geschiedenis blijft).
+- **Dave – rest van `pipeline/raw/` (tm_*, wf_*):** niet verwijderd. Geen script leest ze, maar elk bevat 3 rijen die nergens anders
+  staan: oude programmaversies van RKC (27-11, "verpl."), Vitesse en Almere City 2026-27 zonder uitslag; `tm.txt`/`wf.txt` hebben dezelfde
+  duels met uitslag. Weg als Dave dat goedvindt.
 - **F – wachtrij-status `voorstel`** (24-12-2026): `oefenduels_invoeren.py` zet oefenduels die alleen Wikipedia geeft als
   `nieuwe_wedstrijd` met `status: "voorstel"` (`door: "automatisch (oefenduel)"`). Graag in het tabblad Wachtrij een filter "Voorstellen" en
   per voorstel **Goedkeuren** (status → `nieuw`, `besluit_dave: true`, eventueel velden aanvullen) en **Afwijzen** (status → `afgewezen`);
