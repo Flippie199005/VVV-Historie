@@ -370,6 +370,45 @@
      ]
     }
    ]
+  },
+  {
+   "d": "1982-10-17",
+   "c": "X",
+   "h": 0,
+   "o": "SC Amersfoort",
+   "gf": 0,
+   "ga": 2,
+   "ht": "0-0",
+   "a": 750,
+   "rf": "Bouke Draaisma",
+   "note": "Uitslag geschrapt: SC Amersfoort ging op 15 december 1982 failliet en werd uit de competitie genomen; de gespeelde duels telden niet mee.",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – FC VVV in het seizoen 1982/83",
+     "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1982/83",
+     "velden": [
+      "uitslag"
+     ],
+     "notitie": "Doorgestreept in de competitielijst: SC Amersfoort – FC VVV 2-0, \"Uitslag geschrapt na faillissement SC Amersfoort op 15 december 1982\"."
+    },
+    {
+     "naam": "Wikipedia – Eerste divisie 1982/83/Wedstrijden",
+     "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1982/83/Wedstrijden",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "toeschouwers",
+      "scheidsrechter"
+     ],
+     "notitie": "Speelronde 10: SC Amersfoort – FC VVV 2-0 (rust 0-0), Wim van 't Land 53' en 81', 750 toeschouwers, scheidsrechter Bouke Draaisma, Birkhoven; \"de gespeelde wedstrijden telden niet mee in de competitie\"."
+    },
+    {
+     "naam": "Wikipedia – SC Amersfoort",
+     "link": "https://nl.wikipedia.org/wiki/SC_Amersfoort",
+     "notitie": "Na 15 duels in 1982-83 failliet (15-12-1982) en uit de eerste divisie gehaald. Opgenomen als niet-tellend duel op besluit Dave 24-12-2026."
+    }
+   ]
   }
  ],
  "corrigeren": [

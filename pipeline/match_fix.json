@@ -12435,5 +12435,32 @@
   },
   "_bron": "Wedstrijdprogramma Blackburn Rovers - VVV 5-4-1960, rugnummers 1-11: J. Cordang, H. Lamberts, H. Steegh, H. Teeuwen, A. v.d. Hurk, G. Nass, J. Theuws, G. Edwards, C. de Meulemeester, J. Schatorje, P. Sleven. P. Sleven voorlopig gekoppeld aan Hans Sleven (besluit Dave 23-12-2026). Scheidsrechter J. Parkinson (Blackburn). Opgave beheer 23-12-2026.",
   "rf": "J. Parkinson"
+ },
+ "1982-10-17|SC Amersfoort": {
+  "ev": [
+   {
+    "m": "53",
+    "p": "Wim van 't Land",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "81",
+    "p": "Wim van 't Land",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   }
+  ],
+  "src": {
+   "m": "toegevoegd",
+   "b": "wikipedia"
+  },
+  "_bron": "Geschrapt duel eerste divisie 1982-83 (faillissement SC Amersfoort); doelpunten uit Wikipedia Eerste divisie 1982/83/Wedstrijden. Besluit Dave 24-12-2026."
  }
 }

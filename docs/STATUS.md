@@ -8,11 +8,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **SC Amersfoort – FC VVV 2-0 (17-10-1982) als niet-tellend duel (besluit Dave 24-12-2026):** toegevoegd via `oefen_kranten.json`
+  (`toevoegen`, met `c` "X") en `match_fix.json`: rust 0-0, Wim van 't Land 53' en 81', 750 toeschouwers, scheidsrechter Bouke Draaisma,
+  notitie "Uitslag geschrapt: SC Amersfoort ging op 15 december 1982 failliet en werd uit de competitie genomen; de gespeelde duels telden
+  niet mee." Bronnen: Wikipedia FC VVV in het seizoen 1982/83, Eerste divisie 1982/83/Wedstrijden (doelpunten, toeschouwers, arbiter) en
+  SC Amersfoort, met het besluit. Geen `c_orig` (dat veld hoort volgens DATAMODEL alleen bij `gestaakt`); zie verzoek aan C. Geen
+  trainer gezet. stats.json: tellingen, stand 1982-83 en records gelijk; alleen `logo_per_seizoen` en `stadion_per_wedstrijd` (Birkhoven)
+  kregen een regel. CONTROLE ongewijzigd.
 - **Uitgezocht uit de lijst ontbrekende duels (24-12-2026):**
   - SC Amersfoort – FC VVV 2-0 (17-10-1982): geschrapt duel. Wikipedia (FC VVV in het seizoen 1982/83: doorgestreept, "uitslag geschrapt
     na faillissement SC Amersfoort op 15 december 1982"; Eerste divisie 1982/83/Wedstrijden: "de gespeelde wedstrijden telden niet mee")
     en de eindstand (VVV 30 duels, 16 clubs) zeggen hetzelfde; onze data heeft 30 competitieduels van VVV in 1982-83 en klopt met de
-    stand. Niet ingevoerd (telt niet mee; beide bronnen zijn Wikipedia). Kan desgewenst als niet-tellend duel (`c` "X") erbij; Dave beslist.
+    stand. Besluit Dave 24-12-2026: ingevoerd als niet-tellend duel, zie hieronder.
   - VVV – MVV Maastricht 2-0 (oefenduel, maandag 23-11-2026, Kelpen-Oler, zonder publiek, makers onbekend): alleen Wikipedia. ESPN en
     vvv-venlo.nl zijn vanuit deze omgeving niet bereikbaar; niet ingevoerd.
   - Prompts voor de overige 44 duels (39 waarschijnlijk ontbrekend + 5 zonder uitslag, inclusief MVV):
@@ -752,6 +759,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **C – kenmerk "geschrapt":** SC Amersfoort – FC VVV 2-0 (17-10-1982) is een competitieduel waarvan de uitslag is geschrapt
+  (faillissement SC Amersfoort, 15-12-1982); het staat nu als `c` "X" zonder label. Graag, net als bij gestaakte duels, een kenmerk
+  `geschrapt: true` met `c_orig` "C" (bv. via een eigen lijst of `gestaakte_duels.json` uitgebreid), zodat de site "eerste divisie ·
+  geschrapt" kan tonen. Sleutel: `1982-10-17|SC Amersfoort`.
 - **C – automatische invoer mist oefenduels:** `wedstrijd_invoeren.py` verwerkt alleen duels uit `data.json → fixtures`, en dat
   programma komt van ESPN (`LIGA = ['ned.2', 'ned.1', 'ned.cup']`). Oefenduels staan daar niet in, dus ze worden nooit opgepakt; Wikipedia
   vult alleen bestaande duels aan. Voorbeeld: VVV – MVV Maastricht 2-0 (23-11-2026, achter gesloten deuren) staat op Wikipedia maar niet
