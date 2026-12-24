@@ -8,6 +8,16 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Nog open met alleen het clubarchief (opdracht 24-12-2026):** telling klopte (doelpunten 805 officiële duels, 1983-84 t/m 2014-15;
+  uitslag 49 oefenduels; opstelling 1 duel, HVC – FC VVV 21-1-1968). Doelpuntenmakers vergeleken met Wikipedia (seizoenspagina's van VVV
+  en de wedstrijdpagina's per competitie, waarvan voor 1983-2015 alleen 1984/85, 1989/90, 1990/91, Eredivisie 1986/87, 1991/92, 1993/94,
+  2011/12 en 2012/13 bestaan; de beker-pagina's noemen geen makers bij VVV). **Bevestigd: 145** (120 via de seizoenspagina, 25 via een
+  wedstrijdpagina): makers van VVV gelijk, tegenstander gelijk of door Wikipedia niet genoemd. 38 daarvan hebben minuutverschillen; die
+  staan als `verschillen` en zijn volgens de regel van 15-12-2026 automatisch beoordeeld. **Afwijkend: 1** (DOVO – VVV 1-10-1988: Wikipedia
+  noemt Slagboom waar wij een derde goal van Boere hebben; in CONTROLE). Bij 113 duels geeft Wikipedia de doelpunten zonder namen, bij
+  546 helemaal niet. **Nu open: doelpunten 660**, uitslag 49, opstelling 1. Prompts: `docs/prompts/doelpunten_clubarchief_deel1.md` t/m
+  `deel16.md` (31-60 duels per deel, per seizoen), `docs/prompts/opstelling_clubarchief_1968.md`, en het overzicht van alle open prompts in
+  `docs/prompts/OVERZICHT.md` (23 prompts, 754 duels).
 - **SC Amersfoort – FC VVV 2-0 (17-10-1982) als niet-tellend duel (besluit Dave 24-12-2026):** toegevoegd via `oefen_kranten.json`
   (`toevoegen`, met `c` "X") en `match_fix.json`: rust 0-0, Wim van 't Land 53' en 81', 750 toeschouwers, scheidsrechter Bouke Draaisma,
   notitie "Uitslag geschrapt: SC Amersfoort ging op 15 december 1982 failliet en werd uit de competitie genomen; de gespeelde duels telden

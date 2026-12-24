@@ -3273,6 +3273,16 @@
   {
    "bron": "Wikipedia – Eerste divisie 1994/95 (nacompetitie)/Wedstrijden",
    "beoordeling": "Uitslag 1-1 (thuis-uit) bevestigd door Het Parool 7-6-1995 (Delpher); Wikipedia wijkt af."
+  },
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1994/95",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1994/95",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Cees Marbus in minuut 76 (site: 75)"
+   ]
   }
  ],
  "1998-12-16|Go Ahead Eagles": [
@@ -7220,6 +7230,18 @@
     "uitslag"
    ],
    "notitie": "noemt de verlenging (120 minuten)"
+  },
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1987/88",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1987/88",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Remy Reynierse in minuut 18 (site: 19)",
+    "doelpunt Michel Boerebach in minuut 56 (site: 54)",
+    "doelpunt Raymond Smeets in minuut 100 (site: 108)"
+   ]
   }
  ],
  "1988-11-19|FC Groningen": [
@@ -7240,6 +7262,16 @@
     "uitslag"
    ],
    "notitie": "noemt de verlenging (120 minuten)"
+  },
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1988/89",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1988/89",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Marco Koorman in minuut 62 (site: 63)"
+   ]
   }
  ],
  "1989-12-09|FC Den Bosch": [
@@ -7260,6 +7292,13 @@
     "uitslag"
    ],
    "notitie": "noemt de verlenging (120 minuten)"
+  },
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1989/90",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1989/90",
+   "velden": [
+    "doelpunten"
+   ]
   }
  ],
  "1992-01-05|Rheden": [
@@ -7277,6 +7316,16 @@
    "datum": "1992-02-27",
    "delpher": "ABCDDD:010846146:mpeg21:a0254",
    "notitie": "noemt in het verslag van VVV – Sparta dat dit duel na verlenging en strafschoppen werd gewonnen"
+  },
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1991/92",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1991/92",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Maurice Graef in minuut 99 (site: 95)"
+   ]
   }
  ],
  "1992-02-26|Sparta Rotterdam": [
@@ -7297,6 +7346,17 @@
     "uitslag"
    ],
    "notitie": "noemt de verlenging (120 minuten)"
+  },
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1991/92",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1991/92",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Gérard de Nooijer in minuut 118 (site: 119)",
+    "doelpunt Mitchell van der Gaag in minuut 33 (site: 34)"
+   ]
   }
  ],
  "1993-11-10|NAC Breda": [
@@ -7317,6 +7377,13 @@
     "uitslag"
    ],
    "notitie": "noemt de verlenging (120 minuten)"
+  },
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1993/94",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1993/94",
+   "velden": [
+    "doelpunten"
+   ]
   }
  ],
  "1991-08-21|Willem II": [
@@ -7528,6 +7595,18 @@
     "kaarten"
    ],
    "datum": "1999-08-18"
+  },
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1999/00",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1999/00",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Michael Evans in minuut 85 (site: 84)",
+    "doelpunt Jan Martens in minuut 29 (site: 28)",
+    "doelpunt Anthony Geurts in minuut 45 (site: 44)"
+   ]
   }
  ],
  "1999-11-27|FC Eindhoven": [
@@ -7563,6 +7642,14 @@
    "velden": [
     "kaarten"
    ]
+  },
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2005/06",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2005/06",
+   "velden": [
+    "kaarten",
+    "doelpunten"
+   ]
   }
  ],
  "2007-05-09|FC Den Bosch": [
@@ -7570,6 +7657,14 @@
    "naam": "Wikipedia – VVV-Venlo in het seizoen 2006/07",
    "velden": [
     "kaarten"
+   ]
+  },
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2006/07",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2006/07",
+   "velden": [
+    "kaarten",
+    "doelpunten"
    ]
   }
  ],
@@ -17463,6 +17558,1437 @@
     "thuis/uit: VVV uit (site: VVV thuis)"
    ],
    "notitie": "Wikipedia: Fortuna Düsseldorf – VVV-Venlo 4-0 op 7-10-2011."
+  }
+ ],
+ "1984-10-20|IJsselmeervogels": [
+  {
+   "naam": "Wikipedia – FC VVV in het seizoen 1984/85",
+   "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1984/85",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Adri Bettink in minuut 23 (site: 22)"
+   ]
+  }
+ ],
+ "1985-04-06|Willem II": [
+  {
+   "naam": "Wikipedia – Eerste divisie 1984/85/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1984/85/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1985-04-28|ADO Den Haag": [
+  {
+   "naam": "Wikipedia – Eerste divisie 1984/85/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1984/85/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1985-10-12|PEC Zwolle": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1985/86",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1985/86",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Martin Wiggemansen in minuut 43 (site: 44)"
+   ]
+  }
+ ],
+ "1986-08-24|Sparta Rotterdam": [
+  {
+   "naam": "Wikipedia – Eredivisie 1986/87/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1986/87/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1986-09-24|PSV": [
+  {
+   "naam": "Wikipedia – Eredivisie 1986/87/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1986/87/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1986-10-12|VCV Zeeland": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1986/87",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1986/87",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Remy Reynierse in minuut 78 (site: 80)",
+    "doelpunt Frank Verbeek in minuut 59 (site: 62)",
+    "doelpunt Frank Verbeek in minuut 85 (site: 82)",
+    "doelpunt Norbert Ringels in minuut 14 (site: 13)"
+   ]
+  }
+ ],
+ "1986-10-19|Ajax": [
+  {
+   "naam": "Wikipedia – Eredivisie 1986/87/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1986/87/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1987-03-11|Fortuna Sittard": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1986/87",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1986/87",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Remy Reynierse in minuut 7 (site: 8)",
+    "doelpunt Frans Thijssen in minuut 11 (site: 12)"
+   ]
+  }
+ ],
+ "1987-05-02|Haarlem": [
+  {
+   "naam": "Wikipedia – Eredivisie 1986/87/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1986/87/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1987-10-10|EDO": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1987/88",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1987/88",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Frank Berghuis in minuut 26 (site: 18)",
+    "doelpunt John Lammers in minuut 71 (site: 50)",
+    "doelpunt Jos Luhukay in minuut 6 (site: 13)",
+    "doelpunt Jos Luhukay in minuut 79 (site: 81)",
+    "doelpunt Van Berkel in minuut 72 (site: 78)"
+   ]
+  }
+ ],
+ "1987-11-14|Haarlem": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1987/88",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1987/88",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt John Lammers in minuut 69 (site: 53)"
+   ]
+  }
+ ],
+ "1988-03-22|FC Dordrecht": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1987/88",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1987/88",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1988-04-13|Feyenoord": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1987/88",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1987/88",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Jos Luhukay in minuut 60 (site: 59)",
+    "doelpunt Raymond Libregts in minuut 38 (site: 37)",
+    "doelpunt Jos van Herpen in minuut 70 (site: 69)"
+   ]
+  }
+ ],
+ "1988-10-01|DOVO": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1988/89",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1988/89",
+   "verschillen": [
+    "doelpuntenmakers VVV: Boere 3', Slagboom 21', Boere 30', Luhukay 45', Luhukay 79' (site: Jeroen Boere 2', Jeroen Boere 20', Jeroen Boere 29', Jos Luhukay 44', Jos Luhukay 77')"
+   ]
+  }
+ ],
+ "1989-08-16|SC Veendam": [
+  {
+   "naam": "Wikipedia – Eerste divisie 1989/90/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1989/90/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1989-08-23|SVV": [
+  {
+   "naam": "Wikipedia – Eerste divisie 1989/90/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1989/90/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1989-09-02|SC Genemuiden": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1989/90",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1989/90",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Roger Polman in minuut 23 (site: 22)"
+   ]
+  }
+ ],
+ "1989-09-23|Go Ahead Eagles": [
+  {
+   "naam": "Wikipedia – Eerste divisie 1989/90/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1989/90/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1989-10-15|FC Eindhoven": [
+  {
+   "naam": "Wikipedia – Eerste divisie 1989/90/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1989/90/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1990-03-03|AZ": [
+  {
+   "naam": "Wikipedia – Eerste divisie 1989/90/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1989/90/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1990-04-14|FC Emmen": [
+  {
+   "naam": "Wikipedia – Eerste divisie 1989/90/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1989/90/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1990-04-28|FC Wageningen": [
+  {
+   "naam": "Wikipedia – Eerste divisie 1989/90/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1989/90/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1990-09-01|AZ": [
+  {
+   "naam": "Wikipedia – Eerste divisie 1990/91/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1990/91/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1990-10-13|Spijkenisse": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1990/91",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1990/91",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Niels Gerestein in minuut 37 (site: 35)",
+    "doelpunt Jos Rutten in minuut 83 (site: 85)"
+   ]
+  }
+ ],
+ "1990-12-15|FC Utrecht": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1990/91",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1990/91",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Pieter Bijl in minuut 78 (site: 79)"
+   ]
+  }
+ ],
+ "1991-04-01|De Graafschap": [
+  {
+   "naam": "Wikipedia – Eerste divisie 1990/91/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1990/91/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1991-04-14|Excelsior": [
+  {
+   "naam": "Wikipedia – Eerste divisie 1990/91/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1990/91/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1991-04-27|Telstar": [
+  {
+   "naam": "Wikipedia – Eerste divisie 1990/91/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eerste_divisie_1990/91/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1991-10-12|Quick '20": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1991/92",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1991/92",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1991-11-16|FC Den Bosch": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1991/92",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1991/92",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1992-09-19|Kozakken Boys": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1992/93",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1992/93",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Tijjani Babangida in minuut 50 (site: 49)"
+   ]
+  }
+ ],
+ "1993-08-15|FC Twente": [
+  {
+   "naam": "Wikipedia – Eredivisie 1993/94/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1993/94/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1993-09-11|SC Heerenveen": [
+  {
+   "naam": "Wikipedia – Eredivisie 1993/94/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1993/94/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1993-10-03|Ajax": [
+  {
+   "naam": "Wikipedia – Eredivisie 1993/94/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1993/94/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1994-02-19|Go Ahead Eagles": [
+  {
+   "naam": "Wikipedia – Eredivisie 1993/94/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1993/94/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1994-03-05|Willem II": [
+  {
+   "naam": "Wikipedia – Eredivisie 1993/94/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1993/94/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1994-03-13|Ajax": [
+  {
+   "naam": "Wikipedia – Eredivisie 1993/94/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1993/94/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1994-04-08|PSV": [
+  {
+   "naam": "Wikipedia – Eredivisie 1993/94/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1993/94/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1994-05-08|RKC Waalwijk": [
+  {
+   "naam": "Wikipedia – Eredivisie 1993/94/Wedstrijden",
+   "link": "https://nl.wikipedia.org/wiki/Eredivisie_1993/94/Wedstrijden",
+   "velden": [
+    "uitslag",
+    "doelpunten"
+   ],
+   "notitie": "Wikipedia noemt alleen de doelpuntenmakers van VVV."
+  }
+ ],
+ "1994-08-20|Panningen": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1994/95",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1994/95",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Nico van der Meer in minuut 82 (site: 83)",
+    "doelpunt Jay Driessen in minuut 75 (site: 74)",
+    "doelpunt Thijs Doensen in minuut 48 (site: 47)",
+    "doelpunt Thijs Doensen in minuut 7 (site: 5)"
+   ]
+  }
+ ],
+ "1994-08-23|MVV Maastricht": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1994/95",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1994/95",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Dogan Corneille in minuut 35 (site: 36)"
+   ]
+  }
+ ],
+ "1994-09-03|SV Meerssen": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1994/95",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1994/95",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Gerald Sibon in minuut 12 (site: 10)",
+    "doelpunt Gerald Sibon in minuut 37 (site: 36)",
+    "doelpunt Dogan Corneille in minuut 16 (site: 15)",
+    "doelpunt Dogan Corneille in minuut 78 (site: 77)",
+    "doelpunt Ivo Dahlmans in minuut 68 (site: 72)"
+   ]
+  }
+ ],
+ "1995-08-12|Willem II": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1995/96",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1995/96",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1995-08-30|TOP Oss": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1995/96",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1995/96",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1995-11-29|RKC Waalwijk": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1995/96",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1995/96",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1996-02-28|Roda JC Kerkrade": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1995/96",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1995/96",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1996-08-17|NEC": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1996/97",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1996/97",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1996-08-31|Bennekom": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1996/97",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1996/97",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1996-11-27|PSV": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1996/97",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1996/97",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1997-08-12|Fortuna Sittard": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1997/98",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1997/98",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1997-08-16|BVV": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1997/98",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1997/98",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Winston Bakboord in minuut 51 (site: 68)",
+    "doelpunt Wagenaar in minuut 65 (site: 70)"
+   ]
+  }
+ ],
+ "1997-08-27|Jong PSV": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1997/98",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1997/98",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Claudio in minuut 60 (site: 56)",
+    "doelpunt Robbie Wielaert in minuut 19 (site: 18)",
+    "doelpunt Ismail Ayaz in minuut 16 (site: 14)"
+   ]
+  }
+ ],
+ "1998-08-11|MVV Maastricht": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1998/99",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1998/99",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-08-15|Panningen": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1998/99",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1998/99",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "1998-08-26|Gemert": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1998/99",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1998/99",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Maurice Graef in minuut 6 (site: 5)",
+    "doelpunt Rob Zegers in minuut 61 (site: 58)",
+    "doelpunt Lennart Nederkoorn in minuut 32 (site: 31)"
+   ]
+  }
+ ],
+ "1998-10-27|FC Twente": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1998/99",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1998/99",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Maurice Graef in minuut 23 (site: 22)",
+    "doelpunt John Bosman in minuut 68 (site: 67)",
+    "doelpunt Rico Steinmann in minuut 35 (site: 34)"
+   ]
+  }
+ ],
+ "1999-08-07|DOVO": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1999/00",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1999/00",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Maurice Graef in minuut 49 (site: 50)",
+    "doelpunt Maurice Graef in minuut 72 (site: 65)",
+    "doelpunt Barry Roestenburg in minuut 90 (site: 89)",
+    "doelpunt Teus Wenneker in minuut 61 (site: 60)"
+   ]
+  }
+ ],
+ "1999-08-10|Helmond Sport": [
+  {
+   "naam": "Wikipedia – VVV in het seizoen 1999/00",
+   "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1999/00",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2006-11-17|Haarlem": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2006/07",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2006/07",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "toeschouwers",
+    "scheidsrechter",
+    "opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2007-05-20|RKC Waalwijk": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2006/07",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2006/07",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "toeschouwers",
+    "scheidsrechter",
+    "opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-08-07|NEC": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-08-14|Heracles Almelo": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-08-22|ADO Den Haag": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-08-28|NAC Breda": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Donny Gorter in minuut 26 (site: 27)"
+   ]
+  }
+ ],
+ "2010-09-11|FC Twente": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-09-19|FC Utrecht": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-09-23|NAC Breda": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Matthew Amoah in minuut 66 (site: 67)",
+    "doelpunt Ali Boussaboun in minuut 81 (site: 82)"
+   ]
+  }
+ ],
+ "2010-09-26|De Graafschap": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-10-03|PSV": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-10-16|AZ": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-10-23|SC Heerenveen": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-10-27|Feyenoord": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-10-30|FC Groningen": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Ferry de Regt in minuut 55 (site: 56)"
+   ]
+  }
+ ],
+ "2010-11-05|Willem II": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-11-14|Vitesse": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-11-20|Excelsior": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Roland Bergkamp in minuut 74 (site: 75)"
+   ]
+  }
+ ],
+ "2010-11-28|Ajax": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-12-10|Heracles Almelo": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2010-12-14|Roda JC Kerkrade": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-01-19|FC Utrecht": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-01-23|PSV": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-01-29|AZ": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-02-05|NAC Breda": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-02-12|ADO Den Haag": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-02-20|Ajax": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-02-25|Excelsior": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-03-05|Vitesse": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-03-13|FC Twente": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-04-09|NEC": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-04-16|Roda JC Kerkrade": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-04-23|SC Heerenveen": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-05-01|Feyenoord": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Ahmed Musa in minuut 70 (site: 71)",
+    "doelpunt Luc Castaignos in minuut 74 (site: 75)"
+   ]
+  }
+ ],
+ "2011-05-15|De Graafschap": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-05-19|FC Volendam": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-05-22|FC Volendam": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-05-26|PEC Zwolle": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-05-29|PEC Zwolle": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2010/11_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-08-13|Vitesse": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-08-21|Ajax": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-08-27|FC Twente": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-09-11|PSV": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-09-17|SC Heerenveen": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-09-20|SC Heerenveen": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Bas Dost in minuut 20 (site: 21)"
+   ]
+  }
+ ],
+ "2011-09-24|ADO Den Haag": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-10-02|AZ": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-10-16|Feyenoord": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-10-22|RKC Waalwijk": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-10-28|NAC Breda": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Eric Botteghin in minuut 3 (site: 4)"
+   ]
+  }
+ ],
+ "2011-11-20|FC Groningen": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-11-26|De Graafschap": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-12-02|Heracles Almelo": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Glynor Plet in minuut 33 (site: 32)"
+   ]
+  }
+ ],
+ "2011-12-11|Roda JC Kerkrade": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2011-12-17|NEC": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-01-22|Feyenoord": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-01-29|RKC Waalwijk": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-02-04|Excelsior": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Darren Maatsen in minuut 73 (site: 74)"
+   ]
+  }
+ ],
+ "2012-02-11|FC Groningen": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Uche Nwofor in minuut 29 (site: 30)"
+   ]
+  }
+ ],
+ "2012-02-25|Heracles Almelo": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-03-03|NAC Breda": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-03-09|Roda JC Kerkrade": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-03-17|NEC": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-03-24|SC Heerenveen": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-03-31|PSV": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-04-12|Vitesse": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Yanic Wildschut in minuut 52 (site: 51)",
+    "doelpunt Alexander Büttner in minuut 11 (site: 12)"
+   ]
+  }
+ ],
+ "2012-04-15|FC Utrecht": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-04-22|AZ": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-04-28|ADO Den Haag": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-05-02|Ajax": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-05-06|FC Twente": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-05-17|Helmond Sport": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ]
+  }
+ ],
+ "2012-05-20|Helmond Sport": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen)",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2011/12_(mannen)",
+   "velden": [
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Danny Holla in minuut 6 (site: 5)"
+   ]
+  }
+ ],
+ "2013-09-07|FC Dordrecht": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2013/14",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2013/14",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "toeschouwers",
+    "scheidsrechter",
+    "opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2013-11-16|Excelsior": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2013/14",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2013/14",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "toeschouwers",
+    "scheidsrechter",
+    "opstelling",
+    "doelpunten"
+   ],
+   "verschillen": [
+    "doelpunt Jules Reimerink in minuut 46 (site: 47)"
+   ]
+  }
+ ],
+ "2013-12-15|MVV Maastricht": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2013/14",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2013/14",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "toeschouwers",
+    "scheidsrechter",
+    "opstelling",
+    "doelpunten"
+   ]
+  }
+ ],
+ "2014-03-09|Achilles '29": [
+  {
+   "naam": "Wikipedia – VVV-Venlo in het seizoen 2013/14",
+   "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2013/14",
+   "velden": [
+    "uitslag",
+    "ruststand",
+    "toeschouwers",
+    "scheidsrechter",
+    "opstelling",
+    "doelpunten"
+   ]
   }
  ]
 }
