@@ -8,6 +8,14 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **VVV-Venlo – MVV Maastricht 2-0 (23-11-2026) ingevoerd (opgave beheer 24-12-2026):** oefenduel (`c` V) op sportpark 't Ven in
+  Kelpen-Oler, achter gesloten deuren (in de notitie; `zonder_publiek` is alleen voor officiële duels), via `oefen_kranten.json` en
+  `match_fix.json` (`src` toegevoegd/wikipedia, zoals SC Amersfoort 1982). Bronnen: Wikipedia (VVV-Venlo in het seizoen 2026/27) en
+  "Instagram-bericht over VVV – MVV" (instagram.com/p/DgGO3W_jEm1), als tweede bron opgegeven door de beheerder; door ons **niet
+  gelezen** (Instagram is hier niet bereikbaar) en afzender onbekend, zo staat het ook in de notitie bij de bron. Geen opstelling of
+  makers: volgens de beheerder speelde er een jeugdspeler mee, naam nog onbekend. Nieuw stadion `sportpark-t-ven-kelpen-oler`.
+  `oefenduels_invoeren.py --droog` geeft nu "niets nieuws" (eerst: voorstel voor dit duel). stats.json: alleen oefenduels +1 en het
+  stadion; officiële tellingen gelijk. ONTBREKENDE_DUELS_WIKIPEDIA, prompt deel 3 (nr 14) en OVERZICHT (734 open) bijgewerkt.
 - **Antwoorden ontbrekende oefenduels deel 1 en 2 verwerkt (opgave beheer 24-12-2026):** tien oefenduels (`c` V) ingevoerd met
   Wikipedia (seizoenspagina) plus minstens één krant: PSV 25-5-1955 (2-4, Vitesse-terrein Gennep, neutraal, 3.000), Alemannia Aachen
   1-8-1956 (1-2, Kellen, neutraal, 5.000), GVAV 11-8-1956 (1-1, Be Quick-terrein Zutphen, neutraal; bij ons `FC Groningen` met naam
@@ -49,7 +57,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     en de eindstand (VVV 30 duels, 16 clubs) zeggen hetzelfde; onze data heeft 30 competitieduels van VVV in 1982-83 en klopt met de
     stand. Besluit Dave 24-12-2026: ingevoerd als niet-tellend duel, zie hieronder.
   - VVV – MVV Maastricht 2-0 (oefenduel, maandag 23-11-2026, Kelpen-Oler, zonder publiek, makers onbekend): alleen Wikipedia. ESPN en
-    vvv-venlo.nl zijn vanuit deze omgeving niet bereikbaar; niet ingevoerd.
+    vvv-venlo.nl zijn vanuit deze omgeving niet bereikbaar; niet ingevoerd. (Later op 24-12-2026 ingevoerd met een tweede bron van de beheerder, zie boven.)
   - Prompts voor de overige 44 duels (39 waarschijnlijk ontbrekend + 5 zonder uitslag, inclusief MVV):
     `docs/prompts/ontbrekende_oefenduels_deel1.md` (1954-1966, 18), `deel2.md` (1967-1999, 12), `deel3.md` (2000-2026, 14).
 - **Duels op Wikipedia die niet bij ons staan (vraag Dave 24-12-2026):** alle Wikipedia-seizoenspagina's (1954-55 t/m 2026-27)

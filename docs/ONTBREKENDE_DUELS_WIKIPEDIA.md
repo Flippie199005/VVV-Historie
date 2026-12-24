@@ -85,7 +85,7 @@ Oordeel: *waarschijnlijk echt ontbrekend* = geen duel bij ons binnen tien dagen 
 | 24-11-2024 | uit | Almere City | Almere City – VVV-Venlo 3-0 | competitie | VVV-Venlo in het seizoen 2025/26 | variant: datumfout op Wikipedia; Almere City – VVV 3-0 staat bij ons op 24-11-2025 |
 | 17-2-2025 | uit | Jong FC Utrecht | Jong FC Utrecht – VVV-Venlo (geen uitslag) | competitie | VVV-Venlo in het seizoen 2024/25 | geen uitslag; Jong FC Utrecht – VVV staat bij ons op 1-4-2025 (waarschijnlijk uitgesteld) |
 | 11-1-2026 | uit | Roda JC | Roda JC – VVV-Venlo (geen uitslag) | competitie | VVV-Venlo in het seizoen 2025/26 | geen uitslag; Roda JC – VVV staat bij ons op 26-1-2026 (waarschijnlijk uitgesteld) |
-| 23-11-2026 | thuis | MVV Maastricht | VVV-Venlo – MVV Maastricht 2-0 | oefen | VVV-Venlo in het seizoen 2026/27 | waarschijnlijk echt ontbrekend |
+| 23-11-2026 | thuis | MVV Maastricht | VVV-Venlo – MVV Maastricht 2-0 | oefen | VVV-Venlo in het seizoen 2026/27 | ingevoerd 24-12-2026 als oefenduel: Wikipedia + Instagram-bericht, opgegeven door de beheerder (niet door ons gelezen); geen opstelling of makers |
 | 27-11-2026 | thuis | RKC Waalwijk | VVV-Venlo – RKC Waalwijk (geen uitslag) | competitie | VVV-Venlo in het seizoen 2026/27 | geen uitslag; inhaalduel VVV – RKC Waalwijk staat bij ons op 8-12-2026 |
 
 Onderzoeksprompts voor de waarschijnlijk echt ontbrekende duels en de duels zonder uitslag: `docs/prompts/ontbrekende_oefenduels_deel1.md` (1954-1966), `deel2.md` (1967-1999) en `deel3.md` (2000-2026).

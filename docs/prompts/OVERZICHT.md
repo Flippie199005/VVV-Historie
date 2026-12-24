@@ -9,7 +9,7 @@ Overzicht van de prompts in deze map waarmee Dave (of zijn chats) bronnen kan la
 | [oefenduels_clubarchief_deel3.md](oefenduels_clubarchief_deel3.md) | oefenduels met alleen het clubarchief als bron (afwijkend of zonder tweede bron) | 1995-2024 | 15 |
 | [ontbrekende_oefenduels_deel1.md](ontbrekende_oefenduels_deel1.md) | oefenduels die alleen op Wikipedia staan, niet in onze data; beantwoord en verwerkt 24-12-2026, nog open: nrs 4, 8, 11-15, 17 en 18 | 1954-1966 | 9 |
 | [ontbrekende_oefenduels_deel2.md](ontbrekende_oefenduels_deel2.md) | oefenduels die alleen op Wikipedia staan, niet in onze data; beantwoord en verwerkt 24-12-2026, nog open: nrs 9 en 12 | 1967-1999 | 2 |
-| [ontbrekende_oefenduels_deel3.md](ontbrekende_oefenduels_deel3.md) | oefenduels die alleen op Wikipedia staan, niet in onze data | 2000-2026 | 14 |
+| [ontbrekende_oefenduels_deel3.md](ontbrekende_oefenduels_deel3.md) | oefenduels die alleen op Wikipedia staan, niet in onze data; nr 14 (MVV, 23-11-2026) is op 24-12-2026 ingevoerd | 2000-2026 | 13 |
 | [doelpunten_clubarchief_deel1.md](doelpunten_clubarchief_deel1.md) | doelpuntenmakers van officiële duels alleen uit het clubarchief | 1983-1984–1985-1986 | 58 |
 | [doelpunten_clubarchief_deel2.md](doelpunten_clubarchief_deel2.md) | doelpuntenmakers van officiële duels alleen uit het clubarchief | 1986-1987–1987-1988 | 48 |
 | [doelpunten_clubarchief_deel3.md](doelpunten_clubarchief_deel3.md) | doelpuntenmakers van officiële duels alleen uit het clubarchief | 1988-1989–1989-1990 | 53 |
@@ -28,4 +28,4 @@ Overzicht van de prompts in deze map waarmee Dave (of zijn chats) bronnen kan la
 | [doelpunten_clubarchief_deel16.md](doelpunten_clubarchief_deel16.md) | doelpuntenmakers van officiële duels alleen uit het clubarchief | 2005-2006–2014-2015 | 41 |
 | [opstelling_clubarchief_1968.md](opstelling_clubarchief_1968.md) | opstelling van het gestaakte duel HVC – FC VVV, alleen uit het clubarchief | 1967-1968 | 1 |
 
-Totaal: 23 prompts, 735 openstaande duels. De oefenduel-prompts van het clubarchief tellen 49 duels, de doelpunten-prompts 660 duels.
+Totaal: 23 prompts, 734 openstaande duels. De oefenduel-prompts van het clubarchief tellen 49 duels, de doelpunten-prompts 660 duels.

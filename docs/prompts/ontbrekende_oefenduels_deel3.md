@@ -31,7 +31,7 @@ bronnen; Wikipedia is er één. Zoek een tweede bron (geen Wikipedia, geen kopie
 | 11 | 7-1-2017 | thuis | FC Utrecht | VVV-Venlo – FC Utrecht (geen uitslag) | VVV-Venlo in het seizoen 2016/17 | geen uitslag op Wikipedia |
 | 12 | 22-1-2019 | thuis | SV Venray | VVV-Venlo – SV Venray (geen uitslag) | VVV-Venlo in het seizoen 2018/19 | geen uitslag op Wikipedia |
 | 13 | 13-7-2022 | thuis | Excelsior Virton | VVV-Venlo – Excelsior Virton (geen uitslag) | VVV-Venlo in het seizoen 2022/23 | geen uitslag op Wikipedia |
-| 14 | 23-11-2026 | thuis | MVV Maastricht | VVV-Venlo – MVV Maastricht 2-0 | VVV-Venlo in het seizoen 2026/27 |  |
+| 14 | 23-11-2026 | thuis | MVV Maastricht | VVV-Venlo – MVV Maastricht 2-0 | VVV-Venlo in het seizoen 2026/27 | al ingevoerd 24-12-2026 (tweede bron opgegeven door de beheerder); niet meer zoeken, behalve de naam van de jeugdspeler die meedeed |
 
 **Antwoordformaat.** Lever één JSON-bestand `ontbrekende_oefenduels_deel3.json` met één object per duel, in dezelfde volgorde:
 

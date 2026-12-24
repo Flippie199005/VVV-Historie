@@ -814,6 +814,35 @@
      "notitie": "Kort bericht."
     }
    ]
+  },
+  {
+   "d": "2026-11-23",
+   "h": 1,
+   "o": "MVV Maastricht",
+   "gf": 2,
+   "ga": 0,
+   "plaats": "Kelpen-Oler",
+   "stadion": "Sportpark 't Ven, Kelpen-Oler",
+   "note": "Oefenduel achter gesloten deuren (zonder publiek) op sportpark 't Ven in Kelpen-Oler. Makers en opstelling onbekend; volgens de beheerder speelde er een jeugdspeler mee, wiens naam nog niet bekend is.",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 2026/27",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2026/27",
+     "velden": [
+      "uitslag",
+      "thuis/uit"
+     ],
+     "notitie": "Oefenwedstrijden: maandag 23 november 2026, VVV-Venlo – MVV Maastricht 2-0, sportpark 't Ven in Kelpen-Oler, niet toegankelijk voor publiek, doelpunten onbekend."
+    },
+    {
+     "naam": "Instagram-bericht over VVV – MVV",
+     "link": "https://www.instagram.com/p/DgGO3W_jEm1/",
+     "velden": [
+      "uitslag"
+     ],
+     "notitie": "Als tweede bron opgegeven door de beheerder (24-12-2026). Door ons niet gelezen: Instagram is vanuit de bouwomgeving niet bereikbaar. Van welk account het bericht is, is niet bekend."
+    }
+   ]
   }
  ],
  "corrigeren": [
