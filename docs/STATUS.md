@@ -2174,13 +2174,13 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   controle daardoor toevallig falen; komt de trainertest of een andere paginatest terug, kijk dan eerst daar (eventueel wachten tot `#main` gevuld is).
 
 **Klaar voor andere chat** (alleen wat nog open is; afgehandelde punten zijn verwijderd)
-- **D – Besloten (24-12-2026):** bij `matches[].besloten` bij Toeschouwers "Besloten" tonen (de "nicht öffentlich", en "behind closed
-  doors") op de wedstrijdpagina, in het wedstrijdblok en in de lijstkolom Publiek, in plaats van leeg. Nu 32 oefenduels.
-- **D – wedstrijdpagina zonder `raw` (24-12-2026, gedaan door C, graag nakijken):** in `site/assets/app.js` toont de wedstrijdpagina
+- ~~**D – Besloten (24-12-2026):** bij `matches[].besloten` bij Toeschouwers "Besloten" tonen (de "nicht öffentlich", en "behind closed
+  doors") op de wedstrijdpagina, in het wedstrijdblok en in de lijstkolom Publiek, in plaats van leeg. Nu 32 oefenduels.~~ (gedaan door D, 24-12-2026)
+- ~~**D – wedstrijdpagina zonder `raw` (24-12-2026, gedaan door C, graag nakijken):** in `site/assets/app.js` toont de wedstrijdpagina
   nu `m.doelpuntenmakers` (naam met link, "(3×)", strafschop/eigen doelpunt met de bestaande teksten) in plaats van `m.raw`, met dezelfde regel
   "Minuten en tussenstanden onbekend."; de drie filters op het oude adres gebruiken de constante `OUDE_SITE`; `BUILD` in `site/index.html`
   is 2026-12-24-3. Daarna (fmt 3): `unpack` in `logic.js` accepteert `DATA_FMT` [2,3] en gooit anders een fout met `fmt`; de
-  laadroutine in `app.js` herlaadt dan één keer en toont een melding (nieuwe tekst in `i18n/de.js` en `en.js`).
+  laadroutine in `app.js` herlaadt dan één keer en toont een melding (nieuwe tekst in `i18n/de.js` en `en.js`).~~ (nagekeken door D, 24-12-2026: klopt)
 - **Dave – rest van `pipeline/raw/` (tm_*, wf_*):** niet verwijderd. Geen script leest ze, maar elk bevat 3 rijen die nergens anders
   staan: oude programmaversies van RKC (27-11, "verpl."), Vitesse en Almere City 2026-27 zonder uitslag; `tm.txt`/`wf.txt` hebben dezelfde
   duels met uitslag. Weg als Dave dat goedvindt.
@@ -2249,6 +2249,11 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Besloten oefenduels (24-12-2026, punt van C, verzoek Dave): bij `matches[].besloten` staat bij Toeschouwers "Besloten" (de "Nicht
+  öffentlich", en "Behind closed doors") op de wedstrijdpagina, "Besloten" in de kolom Publiek van wedstrijdlijsten en " · besloten" in het
+  wedstrijdblok van een verhaal. Sorteren op publiek: besloten blijft onderaan (geen aantal). `zonder_publiek` ongewijzigd. Tests (ook de/en,
+  route 2026-11-23 in de vertaaltest); BUILD 2026-12-24-4. Nagekeken: C's wijziging in `app.js`/`logic.js` (doelpuntenmakers, `OUDE_SITE`,
+  `DATA_FMT`, herlaadmelding) klopt.
 - Verhalen zonder beelden en bronnen van de oude site (24-12-2026, besluit Dave): b2286 (hoofdbeeld 'Een schotje met links') vervangen door
   b3533 (portret Niels Fleuren, uitsnede uit de VI-elftalposter 2007-2008, gekoppeld aan niels-fleuren); b2378 in de beeldenlijst van Jan
   Klaassens vervangen door b0593 (portret Jan Klaassens, gekoppeld). Alle beeld-ID's in de tien verhalen staan nu in `beelden.json`.

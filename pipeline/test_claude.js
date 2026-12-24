@@ -270,7 +270,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   for(const r of routes){await go(nw,r);ok(!OUDE.test(nw.document.body.innerHTML),'link naar de oude historiesite op '+r)}
   // zonder publiek (coronamaatregelen): tekst in plaats van 0, op de wedstrijdpagina en in de seizoenslijst
   {const zm=DD.matches.find(x=>x.zonder_publiek);if(zm){await go(nw,'#/wedstrijd/'+(zm.wid||zm.d));ok(/Toeschouwers\s*zonder publiek \(coronamaatregelen\)/.test(txt(nw,'dl.info')),'zonder publiek op wedstrijdpagina '+zm.d);
-   await go(nw,'#/seizoen/'+(zm.s||((y,mo)=>mo>=7?y+'-'+(y+1):(y-1)+'-'+y)(+zm.d.slice(0,4),+zm.d.slice(5,7))));const zp=nw.document.querySelector('#main table.mt span.zp');ok(zp&&zp.textContent==='zonder publiek'&&/coronamaatregelen/.test(zp.title),'zonder publiek in seizoenslijst '+zm.d)}}
+   await go(nw,'#/seizoen/'+(zm.s||((y,mo)=>mo>=7?y+'-'+(y+1):(y-1)+'-'+y)(+zm.d.slice(0,4),+zm.d.slice(5,7))));const zp=nw.document.querySelector('#main table.mt span.zp[title]');ok(zp&&zp.textContent==='zonder publiek'&&/coronamaatregelen/.test(zp.title),'zonder publiek in seizoenslijst '+zm.d)}}
   // trainers en staf: sorteren met de kolomkoppen (duels aflopend, dan oplopend; naam A-Z)
   {await go(nw,'#/personen/staf');const doc=nw.document;const col=(i)=>[...doc.querySelectorAll('#tf-res tbody tr')].map(tr=>tr.children[i].textContent.trim());
    const num=a=>a.filter(x=>x!=='').map(x=>+x.replace(/\D/g,''));const desc=a=>a.every((x,i)=>!i||a[i-1]>=x),asc=a=>a.every((x,i)=>!i||a[i-1]<=x);
@@ -452,6 +452,13 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
     ok(tr&&/geschrapt/.test(tr.textContent),'geschrapt: tag in de wedstrijdlijst van het seizoen: '+(tr?tr.textContent.slice(0,120):'geen rij'));
     await go(nw,'#/wedstrijden');const sel=nw.document.querySelector('select[data-k="c"]');ok(sel&&[...sel.options].some(o=>o.value==='GE'&&/geschrapt/.test(o.textContent)),'geschrapt: keuze in het soortfilter');
     await go(nw,'#/zoeken/geschrapt');ok(/Amersfoort/.test(txt(nw,'#main')),'geschrapt: vrij zoeken op "geschrapt" vindt het duel')}}
+  // besloten oefenduels (matches[].besloten, verzoek Dave 24-12-2026): "Besloten" bij Toeschouwers en in de kolom Publiek, onderaan bij sorteren
+  {const bm=n.M.find(m=>m.besloten&&m.d==='2026-11-23')||n.M.find(m=>m.besloten);ok(bm,'data bevat een besloten duel');
+   if(bm){await go(nw,'#/wedstrijd/'+(bm.wid||bm.d));ok(/Toeschouwers\s*Besloten/.test(txt(nw,'dl.info')),'besloten: "Besloten" bij Toeschouwers op de wedstrijdpagina '+bm.d);
+    await go(nw,'#/seizoen/'+bm.s);const tr=[...nw.document.querySelectorAll('#main table.mt tbody tr')].find(r=>(r.dataset.href||'').endsWith('/'+(bm.wid||bm.d)));
+    ok(tr&&tr.querySelector('span.zp')&&tr.querySelector('span.zp').textContent==='Besloten','besloten: "Besloten" in de kolom Publiek van de seizoenslijst');
+    const b=nw.document.querySelector('#main [data-gsort][data-sk="a"]');if(b){b.click();await sleep(5);const rs=[...nw.document.querySelectorAll('#main table.mt tbody tr')];const bi=rs.findIndex(r=>/Besloten/.test(r.textContent)),ni=rs.findIndex(r=>/^\d[\d.]*$/.test((r.lastElementChild||{}).textContent||''));
+     ok(bi>=0&&(ni<0||ni<bi),'besloten: staat onder de duels met een aantal bij sorteren op publiek')}}}
   console.log('6. Talen (besluit Dave 23-12-2026: nl, de, en)');
   {ok(n.TAAL==='nl'&&nw.document.documentElement.lang==='nl','standaardtaal is Nederlands');
    ok(n.T_MIST.size===0,'in het Nederlands wordt geen vertaling opgezocht');
@@ -479,7 +486,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    ok(keys.size>900,'aantal vaste teksten: '+keys.size);
   }
   {// b. pagina's in het Duits en Engels: geen ontbrekende vertaling en geen Nederlandse woorden in kopjes, knoppen, labels en menu's
-   const Rt=['#/','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1982-10-17','#/wedstrijd/1938-09-18','#/wedstrijd/1956-11-18','#/wedstrijd/1929-03-31','#/wedstrijd/1907-04-14','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/1910-1911','#/speler/frans-swinkels','#/speler/jo-van-daalen','#/speler/rob-baan','#/personen','#/personen/staf','#/personen/bestuur','#/personen/amateur-prof','#/tegenstanders','#/club/Ajax','#/records','#/records/eredivisie','#/palmares','#/vvv','#/vvv/tijdlijn','#/vvv/stadions','#/vvv/oprichting','#/beeldbank','#/contact','#/verhalen','#/zoeken/Honda'];
+   const Rt=['#/','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1982-10-17','#/wedstrijd/2026-11-23','#/wedstrijd/1938-09-18','#/wedstrijd/1956-11-18','#/wedstrijd/1929-03-31','#/wedstrijd/1907-04-14','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/1910-1911','#/speler/frans-swinkels','#/speler/jo-van-daalen','#/speler/rob-baan','#/personen','#/personen/staf','#/personen/bestuur','#/personen/amateur-prof','#/tegenstanders','#/club/Ajax','#/records','#/records/eredivisie','#/palmares','#/vvv','#/vvv/tijdlijn','#/vvv/stadions','#/vvv/oprichting','#/beeldbank','#/contact','#/verhalen','#/zoeken/Honda'];
    const NLW=/\b(wedstrijd|wedstrijden|seizoen|seizoenen|doelpunten|doelpunt|tegenstanders?|uitslag|opstelling|toeschouwers|scheidsrechter|oefenduels?|gestaakt|teruggetrokken|telt|tellen|onbekend|amateurtijd|betaald|bekijk|toon|zoek|bijv|jarig|overleden|geboren|invallers?|gewisseld|strafschop|eindstand|selectie|bestuur|beelden|verhalen|verhaal|spelers|speler|thuis|gelijk|verlies|winst|bronnen|bron|niet|geen|zonder|nog|deze|wordt|naar|klik|kies|verstuur|versturen|annuleren|sluiten|vorige|volgende)\b/i;
    const UI='h1,h2,h3,th,label,button,option,summary,dt,legend,nav a,.kpi>span,.crumb,.empty,.summary,.rl';
    for(const l of ['de','en']){const L=loadNew('#/',l);await sleep(1500);const lw=L.w;
@@ -496,6 +503,8 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
      ok(lw.__n.T_MIST.size===0,l+': ontbrekende vertalingen tijdens het renderen: '+JSON.stringify([...lw.__n.T_MIST].slice(0,20)));
      ok(fouten.length===0,l+`: Nederlandse woorden in de bediening (${fouten.length}):\n    `+fouten.slice(0,25).join('\n    '));
      ok(!L.errs.length,l+': scriptfouten: '+L.errs.join('; '))}
+   // besloten in de gekozen taal
+   for(const [l,w] of [['de','Nicht öffentlich'],['en','Behind closed doors']]){const L=loadNew('#/wedstrijd/2026-11-23',l);await sleep(1500);ok(txt(L.w,'dl.info').includes(w),l+': besloten duel toont "'+w+'"')}
    // datum en getal in de gekozen taal
    {const L=loadNew('#/','de');await sleep(300);ok(L.w.__n.fds('2026-12-23')==='23. Dez. 2026'&&L.w.__n.nf(12345)==='12.345','de: datum 23. Dez. 2026 en getal 12.345: '+L.w.__n.fds('2026-12-23'))}
    {const L=loadNew('#/','en');await sleep(300);ok(L.w.__n.fds('2026-12-23')==='Dec 23, 2026'&&L.w.__n.nf(12345)==='12,345','en: datum Dec 23, 2026 en getal 12,345: '+L.w.__n.fds('2026-12-23'))}
