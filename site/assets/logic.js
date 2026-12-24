@@ -28,8 +28,12 @@ function rng(ss){const ys=[...new Set((ss||[]).map(s=>+String(s).slice(0,4)))].s
 /* officiële wedstrijdtypes (telregels: C, B, P, E); amateurduels (tp A) tellen apart */
 const OFF=new Set(['C','B','P','E']);
 let D,M,P,ST=[],SP={},STATS=null,WEEK=null;
+/* formaatversies van data.json die deze frontend kent (3 = 2 zonder matches[].raw, 24-12-2026); een onbekende versie is nieuwer dan
+   deze frontend: dan geen half werkende pagina maar een melding (app.js, laden) */
+const DATA_FMT=[2,3];
 function unpack(d){
-  if(d.fmt!==2)return;const K=['VVV-Venlo','VVV','FC VVV'];
+  if(d.fmt===1)return;   // al uitgepakt
+  if(!DATA_FMT.includes(d.fmt)){const e=new Error('data.json fmt '+d.fmt+' onbekend');e.fmt=d.fmt;throw e}const K=['VVV-Venlo','VVV','FC VVV'];
   d.matches.forEach(m=>{if(!m.s)m.s=seasonOf(m.d);if(!m.n){const k=K[m.k||0];m.n=m.h?k+' - '+m.o:m.o+' - '+k}delete m.k;
     if(m.lu)for(const l of m.lu){while(l.length<5)l.push(0);if(l.length<6)l.push('')}
     if(m.ev)for(const e of m.ev)if(e.p==null&&e.i!=null)e.p=d.players[e.i].n});

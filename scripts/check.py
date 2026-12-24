@@ -30,8 +30,12 @@ if data:
     for key in ["players", "matches", "staff", "types", "squads", "tables", "fmt"]:
         if key not in data:
             errors.append(f"data.json mist veld '{key}'")
-    if data.get("fmt") != 2:
-        warnings.append(f"data.json fmt is {data.get('fmt')}; werk docs/DATAMODEL.md bij als het formaat veranderd is")
+    if data.get("fmt") not in (2, 3):
+        errors.append(f"data.json fmt is {data.get('fmt')}; de site (assets/logic.js, DATA_FMT) kent alleen 2 en 3")
+    elif data.get("fmt") != 3:
+        warnings.append(f"data.json fmt is {data.get('fmt')}, verwacht 3 (docs/DATAMODEL.md, Versies)")
+    if any("raw" in m for m in data.get("matches", [])):
+        errors.append("matches[].raw staat weer in data.json (letterlijke tekst van de oude historiesite, besluit Dave 24-12-2026)")
     np = len(data.get("players", []))
     for mi, m in enumerate(data.get("matches", [])):
         for l in m.get("lu", []):

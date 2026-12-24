@@ -1,4 +1,4 @@
-# Datamodel `site/data.json` (fmt 2)
+# Datamodel `site/data.json` (fmt 3)
 
 Dit is het contract tussen de data (pipeline) en de site (rol D; sinds 20-12-2026 is er één site, besluit Dave).
 `data.json` wordt gebouwd door `pipeline/build_data.py`; nooit met de hand bewerken.
@@ -26,7 +26,7 @@ Algemene afspraken
 | `clubnamen` | lijst | officiële namen van VVV door de jaren: `{naam, volledig, van, tot, seizoenen, bronnen, notitie?, datum_notitie?, zeker?, oprichting?}`. (Het veld `kleuren` is op 11-12-2026 vervallen; de tenuekleur staat in `clubkleuren`.) |
 | `clubkleuren` | lijst | clubkleuren (tenue) van VVV per periode, los van de clubnaam: `{van, tot?, deel?, tekst, bronnen[], notitie?, seizoenen}`. `deel` (optioneel, 22-12-2026) = een `seizoen_delen[s][].deel` (bijv. `NBVB`, `KNVB-najaar`, `KNVB` in 1954-55): de periode geldt dan alleen voor dat deel; een periode zonder `deel` geldt voor de rest van het seizoen. Per seizoen en deel hoogstens één periode; het deel moet in elk seizoen van de periode bestaan (anders stopt de bouw). `van`/`tot` = eerste en laatste seizoen (`JJJJ-JJJJ`, inclusief; zonder `tot` = tot nu). `seizoenen` = alle seizoenen in die periode (gegenereerd). Bron: `pipeline/clubkleuren.json`. Seizoen zonder periode = kleur niet vastgelegd |
 | `oprichting` | object | oprichting van VVV en de jubilea, voor een pagina/artikel (bron: `pipeline/oprichting.json`, Delpher): `{titel, datum, plaats{naam,adres,bronnen}, samenvatting, eerste_bestuur[{functie,naam}], oprichters[{naam, naam_1953?, woonplaats_1953?, in_leven_1953, koppeling_onzeker?, notitie?}], oprichters_notitie, verhaal[{kop,tekst,bronnen}], tijdlijn[{datum,tekst,bronnen}], jubilea[{jaar, bestaan, datum, tekst, wedstrijd{d,o,uitslag}, bronnen}], personen[{naam, rollen[{rol, periode, bronnen}], notitie?}], personen_notitie, onderscheiden_1953{tekst, namen[], bronnen}, eerste_nvb_elftal{seizoen, spelers[], notitie, bronnen}, open_vragen[], bronnen[{id,krant,datum,titel,urn,url}], boeken[{id,titel,jaar,notitie?}]}`. Ids in de `bronnen` van de onderdelen kunnen ook naar `boeken[].id` verwijzen (gedrukte bronnen, bijv. `jb-1978` = jubileumboek 75 jaar V.V.V. '03). `bronnen` in de onderdelen verwijzen naar `bronnen[].id`; `url` opent het artikel in Delpher. `wedstrijd.d` + `o` vindt de wedstrijd in `matches` |
-| `fmt` | getal | formaatversie van dit bestand (nu 2). Let op: de site ontleedt `data.json` alleen bij `fmt` 2. Verhoog `fmt` dus pas als D het nieuwe nummer accepteert. Een veld dat aantoonbaar niet door de site wordt gelezen, mag zonder verhoging verdwijnen (zo `clubnamen[].kleuren`, 11-12-2026) |
+| `fmt` | getal | formaatversie van dit bestand (nu 3; zie *Versies* hieronder). De site kent de versies in `DATA_FMT` (`site/assets/logic.js`, nu 2 en 3); bij een onbekende (nieuwere) versie laadt de site één keer opnieuw en toont daarna een melding, geen kapotte pagina. Verhoog `fmt` bij een verdwenen of anders betekenend veld, en zet het nieuwe nummer tegelijk in `DATA_FMT` en `scripts/check.py` |
 | `types` | object | wedstrijdtypes, zie *Wedstrijdtype* |
 | `levels` | object seizoen → tekst | competitieniveau, bijv. `"1955-1956": "Hoofdklasse A"` |
 | `labels` | object seizoen → tekst | bijzonderheid van het seizoen: `Kampioen`, `Promotie`, `Degradatie`, `Bekerwinnaar`, `Periodetitel`; meerdere gescheiden door `|` (bijv. `"Promotie|Periodetitel"`) |
@@ -44,6 +44,13 @@ Algemene afspraken
 | `clubaliassen` | object andere schrijfwijze → clubnaam | bijv. `"AFC Ajax": "Ajax"`. Alle clubnamen in `matches`, `tables`, `fixtures` en `clubs` zijn al gelijkgetrokken (bron: `pipeline/club_aliassen.json`), dus een clubnaam in een stand is altijd dezelfde als bij de wedstrijden. Dit veld is alleen nodig om zoekopdrachten op een oude schrijfwijze te laten werken |
 | `clubs` | object clubnaam → info | land en status van tegenstanders |
 | `ccol` | object clubnaam → [kleur1, kleur2] | clubkleuren (hex) voor badges |
+
+
+### Versies (`fmt`)
+| fmt | sinds | wijziging |
+|---|---|---|
+| 2 | – | compact formaat (`k`, korte opstellingsrijen; uitgepakt door `unpack` in `site/assets/logic.js`) |
+| 3 | 24-12-2026 | `matches[].raw` verdwenen (letterlijke doelpuntentekst van de oude historiesite, besluit Dave); in de plaats bij duels zonder `ev`: `matches[].doelpuntenmakers`. Verder gelijk aan 2 |
 
 ## Wedstrijdtype (`c`)
 
@@ -114,7 +121,7 @@ Algemene afspraken
 | `mp` | zie onder | gemiste/gestopte strafschoppen |
 | `pen` | `[VVV, tegenstander]` | strafschoppenserie na de wedstrijd, bijv. `[4, 3]` = VVV wint na strafschoppen. De uitslag `gf`/`ga` blijft de stand na 90/120 minuten (officieel gelijk). Bij een tweeluik (bijv. play-offs 2008) kan de wedstrijd zelf gewonnen zijn en de serie verloren. In de extra competitie van 1983 (oefenduels, `c: "V"`: SC Cambuur – VVV 29-1-1983 en VVV – SVV 3-5-1983) werd na élk duel een strafschoppenserie genomen voor extra doelpunten in die competitie (correctie Dave 19-12-2026). De uitslag van het duel is de reguliere stand in `gf`/`ga`; de serie veranderde niets aan wie won (Cambuur won 2-0, VVV won 4-2). Zo'n `pen` is dus geen beslissing na strafschoppen. **Een gelijke stand** (`[4, 4]`) mag daarom alleen bij VVV – SVV 3-5-1983: de serie heeft dan geen winnaar, maar het duel wel ("geen winnaar van de serie" is niet hetzelfde als "duel zonder winnaar"). `stats.json` telt een serie alleen als gewonnen of verloren (`W_ns`/`V_ns`) bij een gelijke reguliere stand, dus nooit bij deze twee duels. Bij alle andere duels heeft de serie een winnaar; `scripts/check.py` geeft een FOUT bij een gelijke stand elders |
 | `pv` | zie onder | verloop van de strafschoppenserie, alleen als bekend |
-| `doelpuntenmakers` | `[{"i":8,"n":3,"pen":1},{"p":"Valk","f":"ed"}]` | alleen bij een duel zonder `ev`: VVV-doelpuntenmakers zonder minuten en tussenstanden. `i` = speler (of `p` = naam), `n` = aantal doelpunten (weg = 1), `pen` = waarvan uit een strafschop, `f` = `pen` (strafschop) of `ed` (eigen doelpunt van de tegenstander). Afgeleid uit het clubarchief door `pipeline/doelpuntenmakers.py` (chat C). Vervangt `raw` (de letterlijke tekst van de oude historiesite, sinds 24-12-2026 niet meer gepubliceerd, besluit Dave; de site las `raw` alleen op de wedstrijdpagina en leest nu dit veld, dus geen `fmt`-verhoging) |
+| `doelpuntenmakers` | `[{"i":8,"n":3,"pen":1},{"p":"Valk","f":"ed"}]` | alleen bij een duel zonder `ev`: VVV-doelpuntenmakers zonder minuten en tussenstanden. `i` = speler (of `p` = naam), `n` = aantal doelpunten (weg = 1), `pen` = waarvan uit een strafschop, `f` = `pen` (strafschop) of `ed` (eigen doelpunt van de tegenstander). Afgeleid uit het clubarchief door `pipeline/doelpuntenmakers.py` (chat C). Vervangt `raw` (de letterlijke tekst van de oude historiesite, sinds 24-12-2026 niet meer gepubliceerd, besluit Dave; `fmt` 3) |
 | `note` | tekst | bijzonderheid |
 | `ploeg` | tekst | alleen als niet VVV zelf speelde maar een club die in VVV opging: `"Sportclub Venlo '54"` (NBVB, aug–nov 1954, fuseerde 26-11-1954 met VVV). Telt mee als betaald voetbal; `n` bevat dan de wedstrijdnaam met die clubnaam |
 | `t` | `"18:00"` | aanvangstijd (geplande aftrap, lokale tijd), als bekend. Bron: `pipeline/aftraptijden.json` (twee bronnen per tijd, ook voor `fixtures`), `match_fix.json` of het beheerscherm; de bronnen staan in `bronnenlijst` met het veld `aftrap`. Een vertraagde aftrap staat in `note` |

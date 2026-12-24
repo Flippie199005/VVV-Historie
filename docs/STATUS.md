@@ -1832,6 +1832,10 @@ Chat C beheert het schema van de brondata en `data.json` (`docs/DATAMODEL.md`), 
 `week.json`) en de automatische updatemechanismen (workflows). Dit blok is op 15-12-2026 samengevat: de uitgebreide logboeken van
 eerdere rondes staan in de git-geschiedenis van dit bestand.
 
+**Af 24-12-2026 (fmt 3):** omdat `matches[].raw` verdwenen is, is `data.json` nu `fmt` 3 (DATAMODEL, *Versies*). De site kent 2 en 3
+(`DATA_FMT` in `site/assets/logic.js`); bij een onbekende, nieuwere `fmt` laadt de site één keer opnieuw en toont daarna "Er is een nieuwe
+versie van de site…" (nl/de/en) in plaats van een kapotte pagina. `scripts/check.py`: FOUT bij een `fmt` buiten 2/3 of als `raw` terugkomt.
+
 **Af 24-12-2026 (geen letterlijke tekst en geen adres van de oude historiesite; besluit Dave 24-12-2026):** `matches[].raw` (171 duels,
 letterlijke doelpuntentekst) verdwijnt uit `data.json`. 161 van die duels hebben al een scoreverloop (`ev`, met dezelfde doelpunten); voor de
 2 zonder `ev` (1955-05-25, 1957-12-26) zet `pipeline/doelpuntenmakers.py` de tekst om in het nieuwe veld `doelpuntenmakers` (speler, aantal,
@@ -2164,7 +2168,8 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
 - **D – wedstrijdpagina zonder `raw` (24-12-2026, gedaan door C, graag nakijken):** in `site/assets/app.js` toont de wedstrijdpagina
   nu `m.doelpuntenmakers` (naam met link, "(3×)", strafschop/eigen doelpunt met de bestaande teksten) in plaats van `m.raw`, met dezelfde regel
   "Minuten en tussenstanden onbekend."; de drie filters op het oude adres gebruiken de constante `OUDE_SITE`; `BUILD` in `site/index.html`
-  is 2026-12-24-2. Geen nieuwe vertaalteksten.
+  is 2026-12-24-3. Daarna (fmt 3): `unpack` in `logic.js` accepteert `DATA_FMT` [2,3] en gooit anders een fout met `fmt`; de
+  laadroutine in `app.js` herlaadt dan één keer en toont een melding (nieuwe tekst in `i18n/de.js` en `en.js`).
 - **A / Dave – `pipeline/raw/*.txt`:** de losse ophaalbestanden (hA–hD, frs, luvb, tm, wf) worden door geen script gelezen; `hist_all.txt` is
   de bron. Ze zijn bijgewerkt zoals `hist_all.txt`, maar kunnen weg als Dave dat wil (alleen uit de huidige stand, de geschiedenis blijft).
 - **F – wachtrij-status `voorstel`** (24-12-2026): `oefenduels_invoeren.py` zet oefenduels die alleen Wikipedia geeft als

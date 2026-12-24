@@ -1331,7 +1331,12 @@ document.addEventListener('submit',e=>{const f=e.target.closest('[data-zoek]');i
     unpack(d);prep(d);buildIds();
     const g=$('#gen');if(g&&d.generated)g.textContent=$t("Gegevens bijgewerkt tot en met ")+fds(d.generated)+(STATS.generated?$t("; statistieken van ")+fds(String(STATS.generated).slice(0,10)):'')+'.';
     route();
-  }catch(err){console.error(err);$('#main').innerHTML=`<div class="wrap loading">${$t("De gegevens konden niet worden geladen. Probeer het later opnieuw.")}</div>`}
+  }catch(err){console.error(err);
+    /* data.json is nieuwer dan deze (gecachte) frontend: één keer opnieuw laden met verse bestanden, anders een melding */
+    if(err&&err.fmt!=null){let al=false;try{al=sessionStorage.getItem('fmt-herlaad')===String(err.fmt);sessionStorage.setItem('fmt-herlaad',String(err.fmt))}catch(e){al=true}
+      if(!al){location.reload();return}
+      $('#main').innerHTML=`<div class="wrap loading">${$t("Er is een nieuwe versie van de site. Ververs de pagina om verder te gaan.")}</div>`;return}
+    $('#main').innerHTML=`<div class="wrap loading">${$t("De gegevens konden niet worden geladen. Probeer het later opnieuw.")}</div>`}
 })();
 
 /* voetnoot in een verhaal: bronnenlijst openen en naar de bron springen */

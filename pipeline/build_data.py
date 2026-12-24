@@ -1128,7 +1128,7 @@ for i, m in enumerate(_d['matches']):
             while len(l) > 2 and not l[-1]: l.pop()
     for e in m.get('ev', []):
         if 'i' in e and _d['players'][e['i']]['n'] == e.get('p'): del e['p']
-_d['fmt'] = 2
+_d['fmt'] = 3   # 3 sinds 24-12-2026: matches[].raw verdwenen (docs/DATAMODEL.md, Versies)
 
 # ---------- oprichting en jubilea (pipeline/oprichting.json, Delpher) ----------
 if os.path.exists('oprichting.json'):
@@ -1780,10 +1780,6 @@ if os.path.exists('personen_extra.json'):
     for _p in list(_d['players']) + list(_d['staff']):
         if _p.get('id') in _WN and _p['n'] != _WN[_p['id']]:
             _oud[_p['n']] = _WN[_p['id']]; _p['n'] = _WN[_p['id']]
-    if _oud:
-        _pat = re.compile(r'\b(' + '|'.join(re.escape(_o) for _o in _oud) + r')\b')
-        for _m in _d['matches']:
-            if _m.get('raw'): _m['raw'] = _pat.sub(lambda x: _oud[x.group(1)], _m['raw'])
     print('weergavenamen:', _oud)
 # ---------- doelpuntenmakers zonder minuten (chat C, besluit Dave 24-12-2026): de letterlijke tekst `raw` wordt een lijst feiten ----------
 import doelpuntenmakers as _dpm

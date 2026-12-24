@@ -13,7 +13,7 @@ let fails=0,checks=0;const ok=(c,msg)=>{checks++;if(!c){fails++;console.log('  F
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const norm=s=>String(s).replace(/\(overleden\)/g,'').replace(/\s+/g,' ').trim();
 const ST=JSON.parse(files['stats.json']),WK=JSON.parse(files['week.json']),DD=JSON.parse(files['data.json']);
-function loadNew(hash,taal){
+function loadNew(hash,taal,voor){
   const html=rd('site/index.html');
   const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://x.test/VVV-Historie/'+(hash||'')});
   const w=dom.window;w.scrollTo=()=>{};w.fetch=fetchStub;w.HTMLDialogElement&&(w.HTMLDialogElement.prototype.showModal=function(){this.open=true});
@@ -21,6 +21,7 @@ function loadNew(hash,taal){
   if(taal&&taal.startsWith('browser:')){const l=taal.slice(8);Object.defineProperty(w.navigator,'languages',{value:[l]});Object.defineProperty(w.navigator,'language',{value:l});taal=null}
   else w.localStorage.setItem('vvv-taal',taal||'nl'); // jsdom meldt zelf en-US als browsertaal
   const tf='site/assets/i18n/'+taal+'.js';
+  if(voor)voor(w);
   w.eval((taal&&taal!=='nl'&&fs.existsSync(path.join(ROOT,tf))?rd(tf)+'\n':'')+rd('site/assets/i18n.js')+'\n'+rd('site/assets/logic.js')+'\n'+rd('site/assets/app.js')+'\n;window.__n={get BMAP(){return BMAP},openViewer,get D(){return D},get P(){return P},get M(){return M},oldToNew,fixLinks,route,MID:()=>MID,PERS:()=>PERS,BIJ:BIJDRAGEN,BIJ_MAX,TAAL,T_MIST,fds,fd,nf};window.$t=$t;window.$tv=$tv;');
   return {w,errs};
 }
@@ -258,6 +259,12 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    await go(nw,'#/seizoen/1982-1983/extra');const x=txt(nw,'#main');ok(/Telt niet mee/.test(x)&&/Veendam/.test(x)&&nw.document.querySelector('#main a[href="#/wedstrijd/1983-05-03"]')&&nw.document.querySelectorAll('#main table.ncuit tbody tr').length===DD.extra_competitie['1982-1983'].programma.length,'#10 tab extra competitie')}
   // doelpuntenmakers zonder minuten (vervangt de letterlijke tekst raw)
   {const m=DD.matches.find(x=>(x.doelpuntenmakers||[]).length&&!(x.ev||[]).length);if(m){await go(nw,'#/wedstrijd/'+(m.wid||m.d));const t=txt(nw,'#main');const x=m.doelpuntenmakers[0];ok(t.includes(x.i!=null?DD.players[x.i].n:x.p)&&/Minuten en tussenstanden onbekend/.test(t),'doelpuntenmakers op wedstrijdpagina '+m.d)}}
+  // data.json met een onbekende (nieuwere) fmt: melding, geen kapotte pagina en geen herlaadlus
+  {const org=files['data.json'];files['data.json']=JSON.stringify({...DD,fmt:99});
+   const X=loadNew('#/','nl',w=>{w.sessionStorage.setItem('fmt-herlaad','99')});
+   await sleep(800);files['data.json']=org;
+   ok(/nieuwe versie van de site/.test(X.w.document.querySelector('#main').textContent),'onbekende fmt geeft een melding (na één herlaadpoging)');X.w.close()}
+  ok(DD.fmt===3&&!DD.matches.some(m=>'raw' in m),'data.json fmt 3 zonder raw');
   // geen links naar de oude historiesite
   const OUDE=new RegExp(['historie','vvv-venlo','nl'].join('\\.'));
   for(const r of routes){await go(nw,r);ok(!OUDE.test(nw.document.body.innerHTML),'link naar de oude historiesite op '+r)}
