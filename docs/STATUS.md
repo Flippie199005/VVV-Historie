@@ -8,9 +8,18 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Prompts: één per onderwerp (besluit Dave 24-12-2026).** `docs/prompts/bronnen_doelpunten_en_oefenduels.md` (D001-D660 en O01-O49,
+  ID's vast; het adres van de oude site eruit) vervangt de 16 prompts `doelpunten_clubarchief_deel*.md` en de 3
+  `oefenduels_clubarchief_deel*.md` (verwijderd); bovenaan staat de lijst van 198 D-ID's die vervallen en de 3 afwijkende (D114, D160,
+  D236). Nieuw: `docs/prompts/personen_andere_bron.md` met vaste ID's: 622 spelers (S001-S622; eerst 45 zonder enige bron, dan 8 met een
+  afwijking, dan 569 met alleen één herkomst, meestal Wikipedia), 43 trainers (T001-T043) en 78 bestuurders, voorzitters en managers
+  (B001-B078), met onze waarde, wat precies ontbreekt, bronnen, regels (oude site en goodoldvenlo.nl tellen niet, niets gokken,
+  privacy: bij levenden alleen geboortedatum, geboorteplaats en functie) en een vast JSON-antwoord, in rondes van 40. Koppeling ID →
+  persoons-ID staat in de tabel (kolom Persoons-ID). `docs/prompts/OVERZICHT.md` bijgewerkt (ontbrekende_oefenduels_deel3 is bij een
+  andere chat). Spelers zonder geboortedatum (169) staan niet in de prompt: daar is geen gegeven van de oude site te vervangen.
 - **Doelpunten alleen uit het clubarchief: 660 → 462 officiële duels (24-12-2026).** De VVV-makers van 198 duels (1983-84 t/m
   2013-14) zijn bevestigd met bronnen die al in de repo stonden maar nog niet op makers waren vergeleken: voetbal.com (worldfootball.net,
-  `pipeline/raw/wf_*.txt`, 185 duels) en voetbalarchieven.nl (`voetbalarchieven_prof.json`, 13). Alleen bevestigd als de VVV-makers
+  `pipeline/raw/wf_*.txt`, 195 duels) en voetbalarchieven.nl (`voetbalarchieven_prof.json`, 13; 10 duels hebben beide). Alleen bevestigd als de VVV-makers
   gelijk zijn; een eigen doelpunt van de tegenstander staat bij voetbal.com onder de naam van de maker (11 keer, zelfde minuut, naam
   niet in de VVV-opstelling: als notitie bij de bron). 10 minuutverschillen staan als `verschillen` en zijn volgens de regel automatisch
   beoordeeld. Vastgelegd in `wedstrijd_bronnen.json` (veld doelpunten bij de bron). **Afwijkend: 3** — VVV – MVV 7-10-1988 (D114):
