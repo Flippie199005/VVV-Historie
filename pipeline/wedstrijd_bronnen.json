@@ -17599,10 +17599,7 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "gespeeld in Bracht (Duitsland), neutraal terrein (site: thuisduel VVV)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); speelplaats overgenomen in stadions.json (neutraal terrein, besluit Dave 24-12-2026)"
   },
   {
    "naam": "Dagblad voor Noord-Limburg",
@@ -17611,10 +17608,7 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "gespeeld in Bracht (Duitsland), neutraal terrein (site: thuisduel VVV)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); speelplaats overgenomen in stadions.json (neutraal terrein, besluit Dave 24-12-2026)"
   },
   {
    "naam": "Het Parool",
@@ -17623,10 +17617,7 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "gespeeld in Bracht (Duitsland), neutraal terrein (site: thuisduel VVV)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); speelplaats overgenomen in stadions.json (neutraal terrein, besluit Dave 24-12-2026)"
   }
  ],
  "1961-05-01|SC Irene": [
@@ -17653,31 +17644,28 @@
    "naam": "Limburgsch Dagblad",
    "datum": "1972-07-27",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010555673:mpeg21:a0259",
-   "velden": [],
-   "verschillen": [
-    "uitslag 1-0 (site: 4-0)"
+   "velden": [
+    "uitslag"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); uitslag 1-0 overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Leeuwarder Courant",
    "datum": "1972-07-27",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010619091:mpeg21:a0318",
-   "velden": [],
-   "verschillen": [
-    "uitslag 1-0 (site: 4-0)"
+   "velden": [
+    "uitslag"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); uitslag 1-0 overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "De Telegraaf",
    "datum": "1972-07-27",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:011197331:mpeg21:a0206",
-   "velden": [],
-   "verschillen": [
-    "uitslag 1-0 (site: 4-0)"
+   "velden": [
+    "uitslag"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); uitslag 1-0 overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1972-12-06|RFC": [
@@ -17886,10 +17874,7 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "gespeeld op het terrein van Kronenberg (gemeente Sevenum), neutraal terrein (site: uitduel)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); speelplaats overgenomen in stadions.json (neutraal terrein, besluit Dave 24-12-2026)"
   },
   {
    "naam": "Limburgsch Dagblad",
@@ -17898,10 +17883,7 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "gespeeld op het terrein van Kronenberg (gemeente Sevenum), neutraal terrein (site: uitduel)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); speelplaats overgenomen in stadions.json (neutraal terrein, besluit Dave 24-12-2026)"
   },
   {
    "naam": "Limburgsch Dagblad",
@@ -17910,10 +17892,7 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "gespeeld op het terrein van Kronenberg (gemeente Sevenum), neutraal terrein (site: uitduel)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); speelplaats overgenomen in stadions.json (neutraal terrein, besluit Dave 24-12-2026)"
   },
   {
    "naam": "NRC Handelsblad",
@@ -17922,10 +17901,7 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "gespeeld op het terrein van Kronenberg (gemeente Sevenum), neutraal terrein (site: uitduel)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); speelplaats overgenomen in stadions.json (neutraal terrein, besluit Dave 24-12-2026)"
   }
  ],
  "1988-08-07|Loenermark": [
@@ -18354,15 +18330,10 @@
    "datum": "1988-10-03",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010611810:mpeg21:a0268",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 21' Slagboom (wij: Jeroen Boere 29')",
-    "doelpunten: 57' Ritik (wij: Dragan Ristic 57')",
-    "doelpunten: 62' Selfhout (wij: Van Slishout 61')",
-    "strafschop: 81' Ronald Spelbos: geen strafschop (wij: strafschop)"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst gevolgd (besluit Dave 24-12-2026); minuten in de krant 3, 21, 29, 44, 57, 62, 78, 81 (site 2, 20, 29, 44, 57, 61, 77, 80, niet gewijzigd)"
   },
   {
    "naam": "De Volkskrant",
@@ -18371,7 +18342,10 @@
    "velden": [
     "uitslag"
    ],
-   "notitie": "pagina gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden)",
+   "verschillen": [
+    "doelpunten: 0-2 Boere (site: Gerrie Slagboom 20')"
+   ]
   },
   {
    "naam": "Het Vrije Volk",
@@ -18380,7 +18354,10 @@
    "velden": [
     "uitslag"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden)",
+   "verschillen": [
+    "doelpunten: 0-2 Boere (site: Gerrie Slagboom 20')"
+   ]
   },
   {
    "naam": "Leeuwarder Courant",
@@ -18389,7 +18366,10 @@
    "velden": [
     "uitslag"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden)",
+   "verschillen": [
+    "doelpunten: 0-2 Boere (site: Gerrie Slagboom 20')"
+   ]
   },
   {
    "naam": "Nieuwsblad van het Noorden",
@@ -18398,7 +18378,26 @@
    "velden": [
     "uitslag"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden)",
+   "verschillen": [
+    "doelpunten: 0-2 Boere (site: Gerrie Slagboom 20')"
+   ]
+  },
+  {
+   "bron": "De Volkskrant 1988-10-03",
+   "beoordeling": "Persbureau-lijstje geeft Boere voor de 0-2; de site volgt het Limburgsch Dagblad (lijstje en verslag) en Wikipedia (besluit Dave 24-12-2026). Ritik, Selfhout en Spelbos zonder strafschop zoals de site."
+  },
+  {
+   "bron": "Het Vrije Volk 1988-10-03",
+   "beoordeling": "Persbureau-lijstje geeft Boere voor de 0-2; de site volgt het Limburgsch Dagblad (lijstje en verslag) en Wikipedia (besluit Dave 24-12-2026). Ritik, Selfhout en Spelbos zonder strafschop zoals de site."
+  },
+  {
+   "bron": "Leeuwarder Courant 1988-10-03",
+   "beoordeling": "Persbureau-lijstje geeft Boere voor de 0-2; de site volgt het Limburgsch Dagblad (lijstje en verslag) en Wikipedia (besluit Dave 24-12-2026). Ritik, Selfhout en Spelbos zonder strafschop zoals de site."
+  },
+  {
+   "bron": "Nieuwsblad van het Noorden 1988-10-03",
+   "beoordeling": "Persbureau-lijstje geeft Boere voor de 0-2; de site volgt het Limburgsch Dagblad (lijstje en verslag) en Wikipedia (besluit Dave 24-12-2026). Ritik, Selfhout en Spelbos zonder strafschop zoals de site."
   }
  ],
  "1989-08-16|SC Veendam": [
@@ -19671,7 +19670,11 @@
    "velden": [
     "uitslag"
    ],
-   "notitie": "pagina gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden)",
+   "verschillen": [
+    "doelpunten: 3-1 Van Oostrom (site: Harrie Heine 74')",
+    "doelpunt Remy Reynierse in minuut 17 (site: 2)"
+   ]
   },
   {
    "naam": "Nieuwsblad van het Noorden",
@@ -19680,7 +19683,11 @@
    "velden": [
     "uitslag"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden)",
+   "verschillen": [
+    "doelpunten: 3-1 Van Oostrom (site: Harrie Heine 74')",
+    "doelpunt Remy Reynierse in minuut 17 (site: 2)"
+   ]
   },
   {
    "naam": "De Volkskrant",
@@ -19689,19 +19696,35 @@
    "velden": [
     "uitslag"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden)",
+   "verschillen": [
+    "doelpunten: 3-1 Van Oostrom (site: Harrie Heine 74')",
+    "doelpunt Remy Reynierse in minuut 17 (site: 2)",
+    "doelpunt Frank Verbeek in minuut 31 (site: 41)",
+    "doelpunt Frans Nijssen in minuut 38 (site: 44)"
+   ]
   },
   {
    "naam": "Limburgsch Dagblad",
    "datum": "1984-05-14",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010593375:mpeg21:a0212",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 74' Heine (wij: Ron van Oosterom 71')"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); het verslag beschrijft de strafschop na 55 seconden en het doelpunt van Heine; doelpuntenlijst gevolgd (besluit Dave 24-12-2026)"
+  },
+  {
+   "bron": "Leeuwarder Courant 1984-05-14",
+   "beoordeling": "Persbureau-lijstje (minuten 17, 41, 44, 71, Van Oostrom); de site volgt het verslag in het Limburgsch Dagblad (besluit Dave 24-12-2026)."
+  },
+  {
+   "bron": "Nieuwsblad van het Noorden 1984-05-14",
+   "beoordeling": "Persbureau-lijstje (minuten 17, 41, 44, 71, Van Oostrom); de site volgt het verslag in het Limburgsch Dagblad (besluit Dave 24-12-2026)."
+  },
+  {
+   "bron": "De Volkskrant 1984-05-14",
+   "beoordeling": "Persbureau-lijstje (minuten 17, 31, 38, 71, Van Oostrom); de site volgt het verslag in het Limburgsch Dagblad (besluit Dave 24-12-2026)."
   }
  ],
  "1985-02-02|FC Wageningen": [
@@ -19776,10 +19799,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 60' Arie van Staveren: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Leeuwarder Courant",
@@ -19789,10 +19809,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 60' Arie van Staveren: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "De Volkskrant",
@@ -19802,10 +19819,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 60' Arie van Staveren: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Algemeen Dagblad",
@@ -19815,10 +19829,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 60' Arie van Staveren: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1985-11-02|FC Groningen": [
@@ -20112,10 +20123,9 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 66' Frank Arnesen: strafschop (wij: geen)",
     "doelpunt Rob McDonald in minuut 58 (site: 59)"
    ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "De Volkskrant",
@@ -20126,10 +20136,9 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 66' Frank Arnesen: strafschop (wij: geen)",
     "doelpunt Rob McDonald in minuut 58 (site: 59)"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Algemeen Dagblad",
@@ -20140,10 +20149,9 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 66' Frank Arnesen: strafschop (wij: geen)",
     "doelpunt Rob McDonald in minuut 58 (site: 59)"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Limburgsch Dagblad",
@@ -20153,10 +20161,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 66' Frank Arnesen: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1986-04-20|Ajax": [
@@ -21125,10 +21130,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 33' Joop Böckling: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "De Volkskrant",
@@ -21138,10 +21140,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 33' Joop Böckling: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Leeuwarder Courant",
@@ -21151,10 +21150,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 33' Joop Böckling: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Algemeen Dagblad",
@@ -21164,10 +21160,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 33' Joop Böckling: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1988-08-20|Roda JC Kerkrade": [
@@ -21326,10 +21319,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 73' Rini van Roon: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Leeuwarder Courant",
@@ -21339,10 +21329,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 73' Rini van Roon: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Algemeen Dagblad",
@@ -21352,10 +21339,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 73' Rini van Roon: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Limburgsch Dagblad",
@@ -21365,10 +21349,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 73' Rini van Roon: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1988-09-17|FC Groningen": [
@@ -22011,36 +21992,30 @@
    "datum": "1989-05-08",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010624203:mpeg21:a0254",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 12' Luhukay (wij: Ernst Söllner (e.d.) 12')"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Nieuwsblad van het Noorden",
    "datum": "1989-05-08",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:011018451:mpeg21:a0281",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 12' Luhukay (wij: Ernst Söllner (e.d.) 12')"
-   ],
-   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Algemeen Dagblad",
    "datum": "1989-05-08",
    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003068006:mpeg21:a00160",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 12' Luhukay (wij: Ernst Söllner (e.d.) 12')"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
   },
   {
    "naam": "De Volkskrant",
@@ -22661,10 +22636,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 6' Stefan Petterson: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Nieuwsblad van het Noorden",
@@ -22674,10 +22646,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 6' Stefan Petterson: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Leeuwarder Courant",
@@ -22687,10 +22656,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 6' Stefan Petterson: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Trouw",
@@ -22700,10 +22666,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 6' Stefan Petterson: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Limburgsch Dagblad",
@@ -22713,10 +22676,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 6' Stefan Petterson: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "voetbalarchieven.nl",
@@ -22725,10 +22685,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 6' Stefan Petterson: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1992-05-03|ADO Den Haag": [
@@ -26609,10 +26566,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 58' Johan Groote: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "De Volkskrant",
@@ -26622,10 +26576,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 58' Johan Groote: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Het Vrije Volk",
@@ -26635,10 +26586,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 58' Johan Groote: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "NRC Handelsblad",
@@ -26648,10 +26596,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 58' Johan Groote: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1984-05-06|FC Twente": [
@@ -26744,20 +26689,24 @@
    "datum": "1984-08-27",
    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010820904:mpeg21:a0133",
    "velden": [
-    "uitslag",
-    "doelpunten"
+    "uitslag"
    ],
-   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)",
+   "verschillen": [
+    "doelpunt Jack Lenssen in minuut 72 (site: 46)"
+   ]
   },
   {
    "naam": "De Volkskrant",
    "datum": "1984-08-27",
    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010879426:mpeg21:a0148",
    "velden": [
-    "uitslag",
-    "doelpunten"
+    "uitslag"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)",
+   "verschillen": [
+    "doelpunt Jack Lenssen in minuut 72 (site: 46)"
+   ]
   },
   {
    "naam": "Limburgsch Dagblad",
@@ -26767,10 +26716,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "doelpunt Jack Lenssen in minuut 46 (site: 72)"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); minuut 46 gevolgd (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Nieuwsblad van het Noorden",
@@ -26780,10 +26726,15 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "doelpunt Jack Lenssen in minuut 46 (site: 72)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); minuut 46 gevolgd (besluit Dave 24-12-2026)"
+  },
+  {
+   "bron": "Trouw 1984-08-27",
+   "beoordeling": "Persbureau-lijstje geeft 72; de site volgt het verslag in het Limburgsch Dagblad (52 seconden na rust) (besluit Dave 24-12-2026)."
+  },
+  {
+   "bron": "De Volkskrant 1984-08-27",
+   "beoordeling": "Persbureau-lijstje geeft 72; de site volgt het verslag in het Limburgsch Dagblad (52 seconden na rust) (besluit Dave 24-12-2026)."
   }
  ],
  "1984-09-01|SC Cambuur": [
@@ -26886,65 +26837,50 @@
    "datum": "1984-09-24",
    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010879398:mpeg21:a0136",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 75' Leeuwerik (wij: Tony McNulty 28')",
-    "doelpunten: 78' Booy (wij: Ton Wildenbeest 59')"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Limburgsch Dagblad",
    "datum": "1984-09-24",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010593435:mpeg21:a0209",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 75' Leeuwerik (wij: Tony McNulty 28')",
-    "doelpunten: 78' Booy (wij: Ton Wildenbeest 59')"
-   ],
-   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Leeuwarder Courant",
    "datum": "1984-09-24",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010565537:mpeg21:a0214",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 75' Leeuwerik (wij: Tony McNulty 28')",
-    "doelpunten: 78' Booy (wij: Ton Wildenbeest 59')"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Nieuwsblad van het Noorden",
    "datum": "1984-09-24",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:011011106:mpeg21:a0252",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 75' Leeuwerik (wij: Tony McNulty 28')",
-    "doelpunten: 78' Booy (wij: Ton Wildenbeest 59')"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Trouw",
    "datum": "1984-09-24",
    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010820928:mpeg21:a0212",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 75' Leeuwerik (wij: Tony McNulty 28')",
-    "doelpunten: 78' Booy (wij: Ton Wildenbeest 59')"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
   }
  ],
  "1984-09-29|NEC": [
@@ -27907,60 +27843,50 @@
    "datum": "1985-04-18",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010593529:mpeg21:a0336",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 20' Reuvekamp (wij: Ben Haverkort 20')"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Leeuwarder Courant",
    "datum": "1985-04-18",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010565710:mpeg21:a0246",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 20' Reuvekamp (wij: Ben Haverkort 20')"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Nieuwsblad van het Noorden",
    "datum": "1985-04-18",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:011011304:mpeg21:a0313",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 20' Reuvekamp (wij: Ben Haverkort 20')"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
   },
   {
    "naam": "De Volkskrant",
    "datum": "1985-04-18",
    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010879062:mpeg21:a0214",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 20' Reuvekamp (wij: Ben Haverkort 20')"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Trouw",
    "datum": "1985-04-18",
    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010820259:mpeg21:a0363",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 20' Reuvekamp (wij: Ben Haverkort 20')"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
   }
  ],
  "1985-05-05|Heracles Almelo": [
@@ -28380,12 +28306,11 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 89' Marco van Basten: strafschop (wij: geen)",
     "doelpunt John van 't Schip in minuut 31 (site: 30)",
     "doelpunt Peter Corbijn in minuut 88 (site: 87)",
     "doelpunt Marco van Basten in minuut 89 (site: 90)"
    ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Nieuwsblad van het Noorden",
@@ -28396,12 +28321,11 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 89' Marco van Basten: strafschop (wij: geen)",
     "doelpunt John van 't Schip in minuut 31 (site: 30)",
     "doelpunt Peter Corbijn in minuut 88 (site: 87)",
     "doelpunt Marco van Basten in minuut 89 (site: 90)"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Leeuwarder Courant",
@@ -28412,12 +28336,11 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 89' Marco van Basten: strafschop (wij: geen)",
     "doelpunt John van 't Schip in minuut 31 (site: 30)",
     "doelpunt Peter Corbijn in minuut 88 (site: 87)",
     "doelpunt Marco van Basten in minuut 89 (site: 90)"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Limburgsch Dagblad",
@@ -28427,10 +28350,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 89' Marco van Basten: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Algemeen Dagblad",
@@ -28440,10 +28360,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 89' Marco van Basten: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1985-09-14|FC Twente": [
@@ -29035,10 +28952,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 86' Roelf-Jan Tiktak: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Algemeen Dagblad",
@@ -29048,10 +28962,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 86' Roelf-Jan Tiktak: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "De Volkskrant",
@@ -29132,10 +29043,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 75' Cees Schapendonk: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "De Volkskrant",
@@ -29145,10 +29053,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 75' Cees Schapendonk: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Leeuwarder Courant",
@@ -29158,10 +29063,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 75' Cees Schapendonk: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Limburgsch Dagblad",
@@ -29171,10 +29073,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 75' Cees Schapendonk: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1986-11-28|Feyenoord": [
@@ -29564,10 +29463,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 26' Remy Reynierse: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Nieuwsblad van het Noorden",
@@ -29577,10 +29473,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 26' Remy Reynierse: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "NRC Handelsblad",
@@ -29590,10 +29483,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 26' Remy Reynierse: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Limburgsch Dagblad",
@@ -29603,10 +29493,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 26' Remy Reynierse: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1987-08-19|Haarlem": [
@@ -30244,10 +30131,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 73' Ronald Koeman: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Leeuwarder Courant",
@@ -30257,10 +30141,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 73' Ronald Koeman: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Algemeen Dagblad",
@@ -30270,10 +30151,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 73' Ronald Koeman: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Limburgsch Dagblad",
@@ -30283,10 +30161,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 73' Ronald Koeman: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1988-03-09|Feyenoord": [
@@ -30975,10 +30850,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 68' Remy Reynierse: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Leeuwarder Courant",
@@ -30988,10 +30860,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 68' Remy Reynierse: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Algemeen Dagblad",
@@ -31001,10 +30870,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 68' Remy Reynierse: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Het Vrije Volk",
@@ -31014,10 +30880,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 68' Remy Reynierse: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1989-04-30|Willem II": [
@@ -31225,10 +31088,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 55' Raymond Libregts: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "De Volkskrant",
@@ -31238,10 +31098,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 55' Raymond Libregts: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Limburgsch Dagblad",
@@ -31251,10 +31108,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 55' Raymond Libregts: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Algemeen Dagblad",
@@ -31264,10 +31118,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 55' Raymond Libregts: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "De Telegraaf",
@@ -31277,10 +31128,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 55' Raymond Libregts: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1989-08-19|SC Cambuur": [
@@ -33697,11 +33545,10 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 46' Ries Fok: strafschop (wij: geen)",
     "doelpunt Jos Rutten in minuut 33 (site: 34)",
     "doelpunt Ries Fok in minuut 46 (site: 57)"
    ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Algemeen Dagblad",
@@ -33712,11 +33559,10 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 46' Ries Fok: strafschop (wij: geen)",
     "doelpunt Jos Rutten in minuut 33 (site: 34)",
     "doelpunt Ries Fok in minuut 46 (site: 57)"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Nieuwsblad van het Noorden",
@@ -33727,11 +33573,10 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 46' Ries Fok: strafschop (wij: geen)",
     "doelpunt Jos Rutten in minuut 33 (site: 34)",
     "doelpunt Ries Fok in minuut 46 (site: 57)"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "De Telegraaf",
@@ -33742,11 +33587,10 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 46' Ries Fok: strafschop (wij: geen)",
     "doelpunt Jos Rutten in minuut 33 (site: 34)",
     "doelpunt Ries Fok in minuut 46 (site: 57)"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Limburgsch Dagblad",
@@ -33756,10 +33600,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 46' Ries Fok: strafschop (wij: geen)"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "voetbalarchieven.nl",
@@ -33768,10 +33609,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 46' Ries Fok: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1990-12-22|Helmond Sport": [
@@ -36287,11 +36125,10 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 72' Maurice Graef: strafschop (wij: geen)",
     "doelpunt Maurice Graef in minuut 72 (site: 74)",
     "doelpunt Martin Drent in minuut 89 (site: 88)"
    ],
-   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Algemeen Dagblad",
@@ -36302,11 +36139,10 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 72' Maurice Graef: strafschop (wij: geen)",
     "doelpunt Maurice Graef in minuut 72 (site: 74)",
     "doelpunt Martin Drent in minuut 89 (site: 88)"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "Leeuwarder Courant",
@@ -36317,11 +36153,10 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 72' Maurice Graef: strafschop (wij: geen)",
     "doelpunt Maurice Graef in minuut 72 (site: 74)",
     "doelpunt Martin Drent in minuut 89 (site: 88)"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "De Telegraaf",
@@ -36332,11 +36167,10 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 72' Maurice Graef: strafschop (wij: geen)",
     "doelpunt Maurice Graef in minuut 72 (site: 74)",
     "doelpunt Martin Drent in minuut 89 (site: 88)"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   },
   {
    "naam": "voetbalarchieven.nl",
@@ -36345,10 +36179,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 72' Maurice Graef: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); strafschop overgenomen (besluit Dave 24-12-2026)"
   }
  ],
  "1992-11-21|Haarlem": [
@@ -37435,10 +37266,11 @@
    "datum": "1993-04-13",
    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003280010:mpeg21:a00201",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
    "verschillen": [
-    "doelpunten: 49' Linger (wij: Jerrel Hasselbaink 59')"
+    "doelpunt Linger in minuut 49 (site: 59)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
@@ -37456,10 +37288,11 @@
    "datum": "1993-04-13",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:011020239:mpeg21:a0238",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
    "verschillen": [
-    "doelpunten: 49' Linger (wij: Jerrel Hasselbaink 59')"
+    "doelpunt Linger in minuut 49 (site: 59)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
@@ -37468,10 +37301,11 @@
    "datum": "1993-04-13",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010622904:mpeg21:a0268",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
    "verschillen": [
-    "doelpunten: 49' Linger (wij: Jerrel Hasselbaink 59')"
+    "doelpunt Linger in minuut 49 (site: 59)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
@@ -37480,23 +37314,31 @@
    "datum": "1993-04-13",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010637921:mpeg21:a0222",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 49' Linger (wij: Jerrel Hasselbaink 59')"
-   ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "alleen de OCR-tekst gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
   },
   {
    "naam": "voetbalarchieven.nl",
    "link": "https://www.voetbalarchieven.nl/competitie/eerste-divisie-1992-1993/",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: 49' Linger (wij: Jerrel Hasselbaink 59')"
-   ],
-   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden); doelpuntenlijst bevestigd (besluit Dave 24-12-2026)"
+  },
+  {
+   "bron": "Algemeen Dagblad 1993-04-13",
+   "beoordeling": "Alleen het persbureau-lijstje geeft 49; het Limburgsch Dagblad geeft 59 zoals de site. Maker Linger overgenomen (besluit Dave 24-12-2026)."
+  },
+  {
+   "bron": "Nieuwsblad van het Noorden 1993-04-13",
+   "beoordeling": "Alleen het persbureau-lijstje geeft 49; het Limburgsch Dagblad geeft 59 zoals de site. Maker Linger overgenomen (besluit Dave 24-12-2026)."
+  },
+  {
+   "bron": "Leeuwarder Courant 1993-04-13",
+   "beoordeling": "Alleen het persbureau-lijstje geeft 49; het Limburgsch Dagblad geeft 59 zoals de site. Maker Linger overgenomen (besluit Dave 24-12-2026)."
   }
  ],
  "1993-04-17|SC Veendam": [

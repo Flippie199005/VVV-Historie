@@ -12881,7 +12881,8 @@
      3,
      0
     ],
-    "v": 0
+    "v": 0,
+    "f": "pen"
    },
    {
     "m": "90",
@@ -12931,7 +12932,46 @@
     "pn": "Guido Kopp"
    }
   ],
-  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, voetbal.com: Limburgsch Dagblad, voetbal.com), regel doelpuntminuten (AFSPRAKEN); was: Guido Kopp 89'; onderzoek 24-12-2026 (docs/antwoorden)"
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, voetbal.com: Limburgsch Dagblad, voetbal.com), regel doelpuntminuten (AFSPRAKEN); was: Guido Kopp 89'; onderzoek 24-12-2026 (docs/antwoorden)",
+  "_ev_besluit_voor": [
+   {
+    "m": "3",
+    "p": "Søren Busk",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "8",
+    "p": "Huub Smeets",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "60",
+    "p": "Arie van Staveren",
+    "s": [
+     3,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "90",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Guido Kopp"
+   }
+  ],
+  "_ev_besluit": "strafschop Arie van Staveren 60' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
  },
  "1985-12-22|FC Utrecht": {
   "ev": [
@@ -13380,7 +13420,8 @@
      5,
      0
     ],
-    "v": 0
+    "v": 0,
+    "f": "pen"
    }
   ],
   "_minuten_ev_voor": [
@@ -13430,7 +13471,55 @@
     "v": 0
    }
   ],
-  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Leeuwarder Courant, Algemeen Dagblad, Limburgsch Dagblad), regel doelpuntminuten (AFSPRAKEN); was: Eric Viscaal 31', Eric Viscaal 44', Ronald Koeman 72'; onderzoek 24-12-2026 (docs/antwoorden)"
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Leeuwarder Courant, Algemeen Dagblad, Limburgsch Dagblad), regel doelpuntminuten (AFSPRAKEN); was: Eric Viscaal 31', Eric Viscaal 44', Ronald Koeman 72'; onderzoek 24-12-2026 (docs/antwoorden)",
+  "_ev_besluit_voor": [
+   {
+    "m": "32",
+    "p": "Eric Viscaal",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "45",
+    "p": "Eric Viscaal",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "48",
+    "p": "Eric Viscaal",
+    "s": [
+     3,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "63",
+    "p": "Eric Viscaal",
+    "s": [
+     4,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "73",
+    "p": "Ronald Koeman",
+    "s": [
+     5,
+     0
+    ],
+    "v": 0
+   }
+  ],
+  "_ev_besluit": "strafschop Ronald Koeman 73' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
  },
  "1988-04-04|Fortuna Sittard": {
   "ev": [
@@ -16121,5 +16210,1738 @@
    }
   ],
   "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (RSSSF, voetbal.com: RSSSF, voetbal.com), regel doelpuntminuten (AFSPRAKEN); was: Willem Janssen 49'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1984-05-12|Heracles Almelo": {
+  "_ev_besluit_voor": [
+   {
+    "m": "17",
+    "s": [
+     1,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Remy Reynierse"
+   },
+   {
+    "m": "41",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   },
+   {
+    "m": "44",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   },
+   {
+    "m": "71",
+    "p": "Ron van Oosterom",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "2",
+    "s": [
+     1,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Remy Reynierse"
+   },
+   {
+    "m": "41",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   },
+   {
+    "m": "44",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   },
+   {
+    "m": "74",
+    "p": "Harrie Heine",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_ev_besluit": "D005: 1-0 Reynierse (strafschop) 2', 3-1 Harrie Heine 74', volgens het verslag in het Limburgsch Dagblad 14-5-1984 (besluit Dave 24-12-2026); was 17' en Ron van Oosterom 71'"
+ },
+ "1984-08-26|FC Wageningen": {
+  "_ev_besluit_voor": [
+   {
+    "m": "72",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jack Lenssen"
+   }
+  ],
+  "ev": [
+   {
+    "m": "46",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jack Lenssen"
+   }
+  ],
+  "_ev_besluit": "D007: Lenssen 46' (52 seconden na rust) volgens Limburgsch Dagblad en Nieuwsblad van het Noorden 27-8-1984 (besluit Dave 24-12-2026); was 72'"
+ },
+ "1984-09-23|De Graafschap": {
+  "_ev_besluit_voor": [
+   {
+    "m": "7",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "John Taihuttu"
+   },
+   {
+    "m": "12",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   },
+   {
+    "m": "28",
+    "p": "Tony McNulty",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "39",
+    "s": [
+     1,
+     3
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   },
+   {
+    "m": "59",
+    "p": "Ton Wildenbeest",
+    "s": [
+     2,
+     3
+    ],
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "7",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "John Taihuttu"
+   },
+   {
+    "m": "12",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   },
+   {
+    "m": "39",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   },
+   {
+    "m": "75",
+    "p": "Leeuwerik",
+    "v": 0,
+    "s": [
+     1,
+     3
+    ]
+   },
+   {
+    "m": "78",
+    "p": "Booy",
+    "v": 0,
+    "s": [
+     2,
+     3
+    ]
+   }
+  ],
+  "_ev_besluit": "D010: De Graafschap scoorde via Leeuwerik 75' en Booy 78' (ruststand 0-3), volgens Limburgsch Dagblad en de persbureau-kranten 24-9-1984 (besluit Dave 24-12-2026); was Tony McNulty 28' en Ton Wildenbeest 59'"
+ },
+ "1985-04-17|Telstar": {
+  "_ev_besluit_voor": [
+   {
+    "m": "20",
+    "p": "Ben Haverkort",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "83",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Guido Kopp"
+   }
+  ],
+  "ev": [
+   {
+    "m": "20",
+    "p": "Harry Reuvekamp",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "83",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Guido Kopp"
+   }
+  ],
+  "_ev_besluit": "D030: 0-1 Harry Reuvekamp volgens Limburgsch Dagblad en de persbureau-kranten 18-4-1985 (besluit Dave 24-12-2026); was Ben Haverkort"
+ },
+ "1988-10-01|DOVO": {
+  "_ev_besluit_voor": [
+   {
+    "m": "2",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "20",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "29",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "44",
+    "s": [
+     0,
+     4
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "57",
+    "p": "Dragan Ristic",
+    "s": [
+     1,
+     4
+    ],
+    "v": 0
+   },
+   {
+    "m": "61",
+    "p": "Van Slishout",
+    "s": [
+     2,
+     4
+    ],
+    "v": 0
+   },
+   {
+    "m": "77",
+    "s": [
+     2,
+     5
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "80",
+    "p": "Ronald Spelbos",
+    "s": [
+     3,
+     5
+    ],
+    "f": "pen",
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "2",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "20",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Gerrie Slagboom"
+   },
+   {
+    "m": "29",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "44",
+    "s": [
+     0,
+     4
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "57",
+    "p": "Ritik",
+    "s": [
+     1,
+     4
+    ],
+    "v": 0
+   },
+   {
+    "m": "61",
+    "p": "Selfhout",
+    "s": [
+     2,
+     4
+    ],
+    "v": 0
+   },
+   {
+    "m": "77",
+    "s": [
+     2,
+     5
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "80",
+    "p": "Ronald Spelbos",
+    "s": [
+     3,
+     5
+    ],
+    "v": 0
+   }
+  ],
+  "_ev_besluit": "D113: 0-2 Gerrie Slagboom volgens het Limburgsch Dagblad 3-10-1988 (lijstje en verslag) en Wikipedia (besluit Dave 24-12-2026; was Jeroen Boere); DOVO-makers Ritik en Selfhout en de 3-5 van Spelbos zonder strafschop volgens Limburgsch Dagblad en de persbureau-kranten 3-10-1988 (was Dragan Ristic, Van Slishout, strafschop)",
+  "lu": [
+   [
+    "John Roox",
+    1
+   ],
+   [
+    "Juno Verberne",
+    1
+   ],
+   [
+    "Bert Verhagen",
+    1
+   ],
+   [
+    "Edwin van Berge Henegouwen",
+    1
+   ],
+   [
+    "Jos Rutten",
+    1
+   ],
+   [
+    "Gerrie Slagboom",
+    1,
+    1
+   ],
+   [
+    "Remy Reynierse",
+    1
+   ],
+   [
+    "René Eijer",
+    1
+   ],
+   [
+    "Earnest Stewart",
+    1
+   ],
+   [
+    "Jeroen Boere",
+    1,
+    2
+   ],
+   [
+    "Jos Luhukay",
+    1,
+    2
+   ]
+  ],
+  "_lu_besluit": "Jeroen Boere -1 doelpunt (besluit Dave 24-12-2026); Gerrie Slagboom +1 doelpunt (besluit Dave 24-12-2026); "
+ },
+ "1989-05-06|SC Veendam": {
+  "_ev_besluit_voor": [
+   {
+    "m": "12",
+    "p": "Ernst Söllner",
+    "s": [
+     1,
+     0
+    ],
+    "f": "ed",
+    "v": 1
+   },
+   {
+    "m": "47",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   },
+   {
+    "m": "77",
+    "p": "Marcel van Buuren",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "12",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "47",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   },
+   {
+    "m": "77",
+    "p": "Marcel van Buuren",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_ev_besluit": "D133: 1-0 Jos Luhukay (schot via de knie van Söllner) volgens Limburgsch Dagblad, Nieuwsblad van het Noorden en Algemeen Dagblad 8-5-1989 (besluit Dave 24-12-2026); was eigen doelpunt Ernst Söllner",
+  "lu": [
+   [
+    "John Roox",
+    1
+   ],
+   [
+    "Frans Nijssen",
+    1,
+    0,
+    1
+   ],
+   [
+    "Edwin van Berge Henegouwen",
+    1,
+    0,
+    1
+   ],
+   [
+    "Jos Rutten",
+    1
+   ],
+   [
+    "Juno Verberne",
+    1,
+    0,
+    0,
+    0,
+    "U75"
+   ],
+   [
+    "Rob Rijnink",
+    1,
+    0,
+    1
+   ],
+   [
+    "Remy Reynierse",
+    1
+   ],
+   [
+    "Gerrie Slagboom",
+    1
+   ],
+   [
+    "Earnest Stewart",
+    1,
+    1
+   ],
+   [
+    "Jos Luhukay",
+    1,
+    1
+   ],
+   [
+    "René Eijer",
+    1
+   ],
+   [
+    "Jay Driessen",
+    0,
+    0,
+    0,
+    0,
+    "I75"
+   ]
+  ],
+  "_lu_besluit": "Jos Luhukay +1 doelpunt (besluit Dave 24-12-2026); "
+ },
+ "1993-04-12|AZ": {
+  "_ev_besluit_voor": [
+   {
+    "m": "15",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Tijjani Babangida"
+   },
+   {
+    "m": "45",
+    "s": [
+     2,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "46",
+    "s": [
+     3,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "59",
+    "p": "Jerrel Hasselbaink",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "78",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Geert Braem"
+   }
+  ],
+  "ev": [
+   {
+    "m": "15",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Tijjani Babangida"
+   },
+   {
+    "m": "45",
+    "s": [
+     2,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "46",
+    "s": [
+     3,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "59",
+    "p": "Linger",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "78",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Geert Braem"
+   }
+  ],
+  "_ev_besluit": "D243: 3-1 Linger volgens Limburgsch Dagblad, de persbureau-kranten en voetbalarchieven.nl (besluit Dave 24-12-2026); was Jerrel Hasselbaink; minuut 59 volgens het Limburgsch Dagblad"
+ },
+ "1984-04-28|SC Cambuur": {
+  "_ev_besluit_voor": [
+   {
+    "m": "13",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   },
+   {
+    "m": "52",
+    "p": "Johan Groote",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "56",
+    "p": "Johan Groote",
+    "s": [
+     1,
+     2
+    ],
+    "f": "ed",
+    "v": 1
+   },
+   {
+    "m": "58",
+    "p": "Johan Groote",
+    "s": [
+     2,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "76",
+    "s": [
+     2,
+     3
+    ],
+    "v": 1,
+    "pn": "Andreas Brandts"
+   },
+   {
+    "m": "87",
+    "p": "Johan Groote",
+    "s": [
+     3,
+     3
+    ],
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "13",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   },
+   {
+    "m": "52",
+    "p": "Johan Groote",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "56",
+    "p": "Johan Groote",
+    "s": [
+     1,
+     2
+    ],
+    "f": "ed",
+    "v": 1
+   },
+   {
+    "m": "58",
+    "p": "Johan Groote",
+    "s": [
+     2,
+     2
+    ],
+    "v": 0,
+    "f": "pen"
+   },
+   {
+    "m": "76",
+    "s": [
+     2,
+     3
+    ],
+    "v": 1,
+    "pn": "Andreas Brandts"
+   },
+   {
+    "m": "87",
+    "p": "Johan Groote",
+    "s": [
+     3,
+     3
+    ],
+    "v": 0
+   }
+  ],
+  "_ev_besluit": "strafschop Johan Groote 58' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
+ },
+ "1985-09-08|Ajax": {
+  "_ev_besluit_voor": [
+   {
+    "m": "23",
+    "p": "Marco van Basten",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "30",
+    "p": "Gerald Vanenburg",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "30",
+    "p": "John van 't Schip",
+    "s": [
+     3,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "51",
+    "p": "Stan Valckx",
+    "s": [
+     4,
+     0
+    ],
+    "f": "ed",
+    "v": 0
+   },
+   {
+    "m": "80",
+    "p": "John Bosman",
+    "s": [
+     5,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "87",
+    "p": "Rob Rijnink",
+    "s": [
+     6,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "87",
+    "s": [
+     6,
+     1
+    ],
+    "v": 1,
+    "pn": "Peter Corbijn"
+   },
+   {
+    "m": "90",
+    "p": "Marco van Basten",
+    "s": [
+     7,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "23",
+    "p": "Marco van Basten",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "30",
+    "p": "Gerald Vanenburg",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "30",
+    "p": "John van 't Schip",
+    "s": [
+     3,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "51",
+    "p": "Stan Valckx",
+    "s": [
+     4,
+     0
+    ],
+    "f": "ed",
+    "v": 0
+   },
+   {
+    "m": "80",
+    "p": "John Bosman",
+    "s": [
+     5,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "87",
+    "p": "Rob Rijnink",
+    "s": [
+     6,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "87",
+    "s": [
+     6,
+     1
+    ],
+    "v": 1,
+    "pn": "Peter Corbijn"
+   },
+   {
+    "m": "90",
+    "p": "Marco van Basten",
+    "s": [
+     7,
+     1
+    ],
+    "v": 0,
+    "f": "pen"
+   }
+  ],
+  "_ev_besluit": "strafschop Marco van Basten 90' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
+ },
+ "1986-04-12|PSV": {
+  "_ev_besluit_voor": [
+   {
+    "m": "59",
+    "p": "Rob McDonald",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "66",
+    "p": "Frank Arnesen",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "78",
+    "p": "Hallvar Thoresen",
+    "s": [
+     0,
+     3
+    ],
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "59",
+    "p": "Rob McDonald",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "66",
+    "p": "Frank Arnesen",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0,
+    "f": "pen"
+   },
+   {
+    "m": "78",
+    "p": "Hallvar Thoresen",
+    "s": [
+     0,
+     3
+    ],
+    "v": 0
+   }
+  ],
+  "_ev_besluit": "strafschop Frank Arnesen 66' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
+ },
+ "1986-10-29|AZ": {
+  "_ev_besluit_voor": [
+   {
+    "m": "1",
+    "p": "Hans Visser",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "78",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   },
+   {
+    "m": "86",
+    "p": "Roelf-Jan Tiktak",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "1",
+    "p": "Hans Visser",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "78",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   },
+   {
+    "m": "86",
+    "p": "Roelf-Jan Tiktak",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "f": "pen"
+   }
+  ],
+  "_ev_besluit": "strafschop Roelf-Jan Tiktak 86' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
+ },
+ "1986-11-23|Excelsior": {
+  "_ev_besluit_voor": [
+   {
+    "m": "23",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "53",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "75",
+    "p": "Cees Schapendonk",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "23",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "53",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "75",
+    "p": "Cees Schapendonk",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0,
+    "f": "pen"
+   }
+  ],
+  "_ev_besluit": "strafschop Cees Schapendonk 75' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
+ },
+ "1987-05-31|Excelsior": {
+  "_ev_besluit_voor": [
+   {
+    "m": "6",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Stan Valckx"
+   },
+   {
+    "m": "19",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "22",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "26",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Remy Reynierse"
+   },
+   {
+    "m": "41",
+    "s": [
+     5,
+     0
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "59",
+    "p": "Jan Sørensen",
+    "s": [
+     5,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "77",
+    "s": [
+     6,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   },
+   {
+    "m": "81",
+    "p": "Michel Beukers",
+    "s": [
+     6,
+     2
+    ],
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "6",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Stan Valckx"
+   },
+   {
+    "m": "19",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "22",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "26",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Remy Reynierse",
+    "f": "pen"
+   },
+   {
+    "m": "41",
+    "s": [
+     5,
+     0
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "59",
+    "p": "Jan Sørensen",
+    "s": [
+     5,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "77",
+    "s": [
+     6,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   },
+   {
+    "m": "81",
+    "p": "Michel Beukers",
+    "s": [
+     6,
+     2
+    ],
+    "v": 0
+   }
+  ],
+  "_ev_besluit": "strafschop Remy Reynierse 26' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
+ },
+ "1988-04-10|FC Volendam": {
+  "_ev_besluit_voor": [
+   {
+    "m": "5",
+    "p": "Joop Böckling",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "33",
+    "p": "Joop Böckling",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "36",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Stan Valckx"
+   },
+   {
+    "m": "41",
+    "p": "Theo Bond",
+    "s": [
+     2,
+     2
+    ],
+    "f": "ed",
+    "v": 1
+   },
+   {
+    "m": "52",
+    "p": "Joop Böckling",
+    "s": [
+     3,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "54",
+    "s": [
+     3,
+     3
+    ],
+    "v": 1,
+    "pn": "Bert Verhagen"
+   }
+  ],
+  "ev": [
+   {
+    "m": "5",
+    "p": "Joop Böckling",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "33",
+    "p": "Joop Böckling",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0,
+    "f": "pen"
+   },
+   {
+    "m": "36",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Stan Valckx"
+   },
+   {
+    "m": "41",
+    "p": "Theo Bond",
+    "s": [
+     2,
+     2
+    ],
+    "f": "ed",
+    "v": 1
+   },
+   {
+    "m": "52",
+    "p": "Joop Böckling",
+    "s": [
+     3,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "54",
+    "s": [
+     3,
+     3
+    ],
+    "v": 1,
+    "pn": "Bert Verhagen"
+   }
+  ],
+  "_ev_besluit": "strafschop Joop Böckling 33' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
+ },
+ "1988-09-04|Haarlem": {
+  "_ev_besluit_voor": [
+   {
+    "m": "14",
+    "p": "Peter van Velzen",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "73",
+    "p": "Rini van Roon",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "14",
+    "p": "Peter van Velzen",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "73",
+    "p": "Rini van Roon",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0,
+    "f": "pen"
+   }
+  ],
+  "_ev_besluit": "strafschop Rini van Roon 73' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
+ },
+ "1989-04-15|FC Den Bosch": {
+  "_ev_besluit_voor": [
+   {
+    "m": "68",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Remy Reynierse"
+   }
+  ],
+  "ev": [
+   {
+    "m": "68",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Remy Reynierse",
+    "f": "pen"
+   }
+  ],
+  "_ev_besluit": "strafschop Remy Reynierse 68' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
+ },
+ "1989-05-21|Sparta Rotterdam": {
+  "_ev_besluit_voor": [
+   {
+    "m": "20",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   },
+   {
+    "m": "55",
+    "p": "Raymond Libregts",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "20",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   },
+   {
+    "m": "55",
+    "p": "Raymond Libregts",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "f": "pen"
+   }
+  ],
+  "_ev_besluit": "strafschop Raymond Libregts 55' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
+ },
+ "1990-12-08|FC Dordrecht": {
+  "_ev_besluit_voor": [
+   {
+    "m": "34",
+    "s": [
+     1,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Jos Rutten"
+   },
+   {
+    "m": "40",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "57",
+    "p": "Ries Fok",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "34",
+    "s": [
+     1,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Jos Rutten"
+   },
+   {
+    "m": "40",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "57",
+    "p": "Ries Fok",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "f": "pen"
+   }
+  ],
+  "_ev_besluit": "strafschop Ries Fok 57' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
+ },
+ "1992-04-26|Ajax": {
+  "_ev_besluit_voor": [
+   {
+    "m": "6",
+    "p": "Stefan Petterson",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "53",
+    "p": "Alfons Groenendijk",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "65",
+    "s": [
+     2,
+     1
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Eric Orie"
+   },
+   {
+    "m": "73",
+    "p": "John van Loen",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "6",
+    "p": "Stefan Petterson",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "f": "pen"
+   },
+   {
+    "m": "53",
+    "p": "Alfons Groenendijk",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "65",
+    "s": [
+     2,
+     1
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Eric Orie"
+   },
+   {
+    "m": "73",
+    "p": "John van Loen",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_ev_besluit": "strafschop Stefan Petterson 6' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
+ },
+ "1992-11-14|SC Veendam": {
+  "_ev_besluit_voor": [
+   {
+    "m": "41",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "74",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "88",
+    "p": "Martin Drent",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "ev": [
+   {
+    "m": "41",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "74",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Maurice Graef",
+    "f": "pen"
+   },
+   {
+    "m": "88",
+    "p": "Martin Drent",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_ev_besluit": "strafschop Maurice Graef 74' volgens twee onafhankelijke herkomsten (krantenonderzoek 24-12-2026, docs/antwoorden; besluit Dave 24-12-2026)"
+ },
+ "1972-07-26|Reuver": {
+  "gf": 1,
+  "ga": 0,
+  "_uitslag_bron": "Uitslag 1-0 volgens Limburgsch Dagblad, Leeuwarder Courant en De Telegraaf 27-7-1972 en Wikipedia (besluit Dave 24-12-2026); was 4-0 (alleen clubarchief)"
  }
 }

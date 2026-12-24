@@ -7,6 +7,33 @@ onafhankelijke bron.
 - **Deel 1:** 660 officiële duels (D001 t/m D660), 1983-2015. Zoek de doelpuntenmakers en minuten. De uitslag is al bevestigd.
 - **Deel 2:** 49 oefenduels (O01 t/m O49), 1955-2024. Zoek datum, thuis of uit, tegenstander en uitslag.
 
+## Eerst zoeken (stand 24-12-2026)
+
+Zoek deze 20 duels eerst. De rest van de lijst komt daarna. Geef per duel de bron of bronnen die de vraag beantwoorden, in het antwoordformaat hieronder (deel 1 of deel 2). De nummers blijven gelijk.
+
+| ID | Datum | Duel | Vraag |
+|---|---|---|---|
+| D122 | 29-1-1989 | Roda JC – VVV 2-1 | Was de 0-1 van Reynierse (6') een strafschop? Tot nu toe zeggen alleen persbureau-kranten dat. Zoek vooral het Limburgsch Dagblad. |
+| D150 | 20-1-1990 | FC Dordrecht – VVV 1-2 | Wie maakte de 0-1: Polman of Peters? Is het Peters, welke Peters (voornaam)? Het Limburgsch Dagblad geeft Polman, de persbureau-kranten en voetbalarchieven.nl geven Peters. |
+| D241 | 26-3-1993 | VVV – ADO Den Haag 6-1 | Wie maakte de 3-0: Geert Braem of Harold Derix? Het Limburgsch Dagblad geeft Braem, De Telegraaf en voetbalarchieven.nl geven Derix. |
+| D261 | 5-2-1994 | VVV – FC Groningen 1-3 | Was de 0-2 van Roossien (41') een strafschop? De persbureau-kranten noemen geen strafschop, voetbalarchieven.nl wel. |
+| D270 | 17-9-1994 | VVV – FC Eindhoven 5-1 | Was de 3-1 van Corneille (60') een strafschop? Tot nu toe zeggen alleen persbureau-kranten dat. |
+| D290 | 11-3-1995 | VVV – AZ 0-4 | Was de 0-1 (16') een eigen doelpunt van Spee of een doelpunt van Kooyman? Tot nu toe noemen alleen persbureau-kranten Kooyman. |
+| D310 | 28-10-1995 | VVV – Heracles Almelo 3-2 | Wie maakte de 1-1 voor VVV (8')? Voetbalarchieven.nl geeft Gerald Sibon; bij ons staat Klaas Vink, maar die speelde voor Heracles. Was de 2-1 van Sibon een strafschop? |
+| D441 | 11-12-1999 | SC Veendam – VVV 1-5 | Was de 1-5 van Michael Evans (87') een strafschop? Alleen voetbalarchieven.nl zegt dat. |
+| D459 | 19-8-2000 | VVV – FC Volendam 1-2 | Was de 1-2 van Maurice Graef (90') een strafschop? Alleen voetbalarchieven.nl zegt dat. |
+| D491 | 26-5-2001 | VVV – PEC Zwolle 0-3 | Was de 0-1 van Wijnands (54') een strafschop? Alleen voetbalarchieven.nl zegt dat. |
+| D495 | 8-9-2001 | FC Emmen – VVV 3-1 | Was de 3-1 van Oosting (45') een strafschop? Alleen voetbalarchieven.nl zegt dat. |
+| D501 | 20-10-2001 | Heracles Almelo – VVV 4-1 | Was de 3-1 van Stroeve (58') een strafschop? Bij ons wel, volgens voetbalarchieven.nl niet. |
+| D509 | 21-12-2001 | VVV – RBC Roosendaal 2-0 | Waren de doelpunten van Bernard Hofstede (75' en 87') strafschoppen? Alleen voetbalarchieven.nl zegt dat. |
+| D529 | 25-10-2002 | SC Veendam – VVV 3-2 | Wie maakte de 1-1 voor VVV (16'): Christophe Geebelen of Ben Mbemba (Mangaka)? Alleen voetbalarchieven.nl geeft Mbemba. |
+| D654 | 31-3-2006 | Excelsior – VVV 3-1 | Was de 2-1 van Hertog (47') een strafschop? Alleen voetbalarchieven.nl zegt dat. |
+| O10 | 3 of 4-8-1974 | FC VVV – Leicester City 1-3 | Op welke dag werd gespeeld, zaterdag 3 of zondag 4 augustus? Zoek een aankondiging of een verslag dat de dag noemt. |
+| O13 | 29-7-1978 | MVV – FC VVV 1-1 | Waar werd gespeeld? Het Limburgsch Dagblad noemt Sevenum; een tweede bron is nodig. |
+| O20 | 8-9-1981 | FC VVV – RFC 2-3 | Waar werd gespeeld? Het Limburgsch Dagblad noemt Kessel; een tweede bron is nodig. |
+| O30 | 7-8-1988 | Loenermark – VVV | Was de uitslag 2-8 of 2-9? Persbureau-kranten geven 2-9, Wikipedia 2-8. Zoek vooral het Limburgsch Dagblad of de Stentor/Apeldoornse Courant. |
+| O36 | 1-8-1995 | FC Dordrecht – VVV 4-0 | Wat was de uitslag, en wie speelde thuis? Het Algemeen Dagblad kondigde VVV – Dordrecht '90 aan in Wanssum. |
+
 ## Zo werk je
 1. Dit is te veel voor één keer. Werk per seizoen, in de volgorde van de lijst, met ongeveer 30 duels per ronde. Lever na elke
    ronde het JSON-bestand op, meld waar je bent gebleven en ga verder als ik "verder" zeg. Noem ik een seizoen of een reeks
@@ -95,11 +122,11 @@ Het antwoord op deze prompt (`docs/antwoorden/`) is op 24-12-2026 verwerkt. De I
 
 - al aanwezig: Wikipedia (1): D660
 
-**Bij Dave, niet verder zoeken tot hij erom vraagt (50):** andere maker, eigen doelpunt of volgorde: D005, D010, D030, D113, D133, D150, D158, D241, D243, D290, D297, D310, D317, D324, D388, D399, D411, D427, D444, D445, D462, D528, D529, D538, D599; alleen een verschil in strafschop: D003, D039, D042, D052, D064, D067, D079, D099, D105, D111, D122, D131, D136, D174, D213, D227, D261, D270, D441, D459, D491, D495, D501, D509, D654.
+**Bij Dave voorgelegd (50); verwerkt of besloten op 24-12-2026, behalve de 15 D-duels onder *Eerst zoeken*:** andere maker, eigen doelpunt of volgorde: D005, D010, D030, D113, D133, D150, D158, D241, D243, D290, D297, D310, D317, D324, D388, D399, D411, D427, D444, D445, D462, D528, D529, D538, D599; alleen een verschil in strafschop: D003, D039, D042, D052, D064, D067, D079, D099, D105, D111, D122, D131, D136, D174, D213, D227, D261, D270, D441, D459, D491, D495, D501, D509, D654.
 
 **Niet meer zoeken (408 duels uit deel 1):** de makers hebben minstens twee onafhankelijke bronnen buiten het clubarchief: D001, D004, D006, D007, D008, D009, D011, D012, D014, D015, D016, D017, D018, D019, D020, D021, D022, D023, D024, D025, D026, D027, D028, D029, D031, D032, D034, D035, D036, D037, D038, D040, D041, D043, D044, D045, D046, D047, D048, D049, D050, D051, D053, D054, D055, D056, D057, D058, D059, D060, D061, D062, D063, D065, D066, D068, D069, D070, D071, D072, D073, D074, D075, D076, D077, D078, D080, D081, D082, D083, D084, D085, D086, D087, D088, D089, D090, D091, D092, D093, D094, D095, D096, D097, D098, D100, D101, D102, D103, D104, D106, D107, D108, D109, D110, D112, D114, D115, D116, D117, D118, D119, D120, D121, D123, D125, D126, D127, D128, D129, D130, D132, D135, D137, D138, D139, D140, D141, D142, D143, D144, D145, D146, D147, D148, D149, D151, D152, D153, D154, D155, D156, D157, D159, D160, D161, D162, D163, D164, D165, D166, D167, D168, D169, D170, D171, D172, D173, D175, D176, D177, D178, D179, D180, D181, D182, D183, D184, D185, D186, D187, D188, D189, D190, D191, D192, D193, D194, D195, D196, D197, D198, D199, D200, D201, D202, D203, D204, D205, D206, D207, D208, D209, D210, D211, D212, D214, D215, D216, D217, D218, D219, D220, D221, D222, D223, D224, D225, D226, D228, D229, D230, D231, D232, D233, D234, D235, D236, D237, D238, D239, D240, D242, D244, D245, D246, D247, D248, D249, D250, D251, D252, D253, D254, D255, D256, D257, D258, D259, D260, D262, D263, D264, D265, D266, D268, D269, D271, D272, D276, D278, D279, D280, D341, D342, D345, D346, D359, D362, D364, D368, D372, D373, D374, D375, D379, D381, D382, D383, D384, D385, D386, D392, D393, D395, D396, D397, D398, D405, D409, D410, D412, D425, D426, D430, D433, D434, D440, D446, D447, D448, D449, D451, D453, D458, D464, D469, D470, D471, D472, D473, D474, D475, D476, D480, D481, D482, D483, D484, D485, D490, D493, D496, D499, D500, D502, D503, D504, D505, D506, D510, D511, D514, D518, D519, D523, D524, D525, D526, D534, D536, D537, D541, D548, D549, D550, D552, D553, D554, D555, D556, D557, D558, D559, D560, D561, D562, D563, D564, D565, D566, D567, D568, D569, D570, D571, D572, D573, D574, D575, D576, D577, D578, D579, D580, D581, D582, D583, D584, D585, D586, D587, D588, D589, D590, D593, D594, D603, D607, D608, D609, D618, D620, D621, D622, D623, D624, D625, D626, D627, D628, D629, D630, D631, D632, D633, D634, D635, D636, D637, D638, D639, D640, D641, D642, D643, D644, D645, D646, D647, D648, D650, D651, D652, D653, D655, D658, D659.
 
-**Deel 2 (oefenduels).** Niet meer zoeken: O01, O26, O34 (gelijk). Bij Dave: O02, O05, O10, O13, O16, O20, O29, O30, O36 (andere uitslag, datum of plaats; zie `docs/antwoorden/VOORLEGGEN.md`). Nog zoeken: alle andere O-nummers, ook O31 en O33 (wel een vermelding, geen uitslag).
+**Deel 2 (oefenduels).** Niet meer zoeken: O01, O26 en O34 (gelijk), O02, O05 en O29 (verwerkt 24-12-2026), O16 (laten staan). Eerst zoeken: O10, O13, O20, O30 en O36 (zie hierboven). Daarna: alle andere O-nummers, ook O31 en O33 (wel een vermelding, geen uitslag).
 
 ## Deel 1: doelpuntenmakers van officiële duels (660)
 Zo lees je "Onze doelpunten": minuut, naam, stand met de thuisclub eerst. (VVV) betekent dat het doelpunt voor VVV telt, (str.) is een strafschop en

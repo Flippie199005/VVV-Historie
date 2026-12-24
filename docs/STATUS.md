@@ -8,6 +8,38 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Besluit Dave 24-12-2026 verwerkt ("Ja alles advies overnemen mag"), uit `docs/antwoorden/VOORLEGGEN.md`.** Bron en "besluit Dave
+  24-12-2026" staan bij elke wijziging. Het gaat om `match_fix.json` (`_ev_besluit`, `_ev_besluit_voor`, `_lu_besluit`, `_uitslag_bron`),
+  `wedstrijd_bronnen.json` (velden, verschillen en beoordelingen bijgewerkt) en `stadions.json`.
+  - **Al besloten:**
+    - D005: 1-0 Reynierse (strafschop) 2', 3-1 Harrie Heine 74', volgens het Limburgsch Dagblad. De ruststand blijft 3-0.
+    - D007: Lenssen 46'.
+    - D113: 0-2 Slagboom in plaats van Boere; de opstelling is aangepast. De DOVO-makers zijn nu Ritik en Selfhout, en de 3-5 van Spelbos
+      is geen strafschop: Limburgsch Dagblad en persbureau-kranten, twee herkomsten.
+  - **A:**
+    - D010: Leeuwerik 75' en Booy 78'; de ruststand wordt 0-3.
+    - D030: Harry Reuvekamp.
+    - D133: Luhukay in plaats van een eigen doelpunt van Söllner; de opstelling is aangepast.
+    - D243: Linger; minuut 59 blijft, volgens het Limburgsch Dagblad.
+  - **B, 15 strafschoppen:** D003, D039, D042, D052, D064, D067, D079, D099, D105, D111, D131, D136, D174, D213, D227.
+  - **C:**
+    - O05: uitslag 1-0 (was 4-0). Het duel had geen doelpunten of makers in de data, en Wikipedia geeft ook 0-1.
+    - O02: neutraal terrein, nieuw stadion `terrein-bracht`.
+    - O29: neutraal terrein, nieuw stadion `terrein-kronenberg`.
+    - Geen coördinaten. `h` blijft gelijk; in de weergave telt het duel nu als neutraal en niet meer bij De Kraal of Harga.
+  - **Gevolgen in `stats.json`** (vergeleken met de vorige versie):
+    - Boere 35→34 (1988-89: 4→3); hij valt in de topscorers van 1988-89 en van trainer [31] één plek terug.
+    - Slagboom 3→4, met een nieuw eerste doelpunt: DOVO – VVV, 20'.
+    - Luhukay 35→36 (1988-89: 11→12). Hij passeert Faas Wilkes in de eredivisie-topscorers (31 tegen 30).
+    - De topscorers van DOVO als tegenstander veranderen.
+    - Het eerste doelpunt van Lenssen valt nu in minuut 46; de doelpunten per kwartier verschuiven een beetje.
+    - Stadions: De Kraal en Harga elk één oefenduel minder.
+    - stats.json heeft geen hattrick- of strafschoppenlijst; er verandert dus niets aan, ook niet aan `snelste`.
+    - De ruststand van D010 verandert, maar de rust-statistieken niet: VVV stond bij rust al voor.
+  - CONTROLE, bronnen die afwijken van de site: 346 → 263.
+  - Open (eerst zoeken, met een vraag per duel bovenaan de prompt): D122, D150, D241, D261, D270, D290, D310, D441, D459, D491, D495,
+    D501, D509, D529, D654, en O10, O13, O20, O30, O36. Laten staan (ongewijzigd): D158, D297, D317, D324, D388, D399, D411, D427,
+    D444, D445, D462, D528, D538, D599 en O16.
 - **Antwoord op `docs/prompts/bronnen_doelpunten_en_oefenduels.md` verwerkt (opdracht Dave 24-12-2026).** Het antwoord komt van branch
   `claude/bronnen-doelpunten-oefenduels` (`docs/antwoorden/OVERDRACHT.md` en twee JSON-bestanden). Formaat, ID's en datums zijn gecontroleerd
   tegen de prompt en `data.json`. Er staan geen links naar de oude site of goodoldvenlo.nl in.

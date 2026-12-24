@@ -1249,6 +1249,27 @@
         "Wikipedia – VVV-Venlo in het seizoen 2026/27"
       ],
       "notitie": "Terrein van DFO'20."
+    },
+    "terrein-bracht": {
+      "naam": "Sportveld Bracht",
+      "plaats": "Bracht (Duitsland)",
+      "bronnen": [
+        "De Nieuwe Limburger 1960-06-13",
+        "Dagblad voor Noord-Limburg 1960-06-13",
+        "Het Parool 1960-06-13"
+      ],
+      "notitie": "Nieuw speelveld van de voetbalvereniging in Bracht, geopend met Borussia Mönchengladbach – VVV op 12-6-1960. De naam van het veld is niet bekend."
+    },
+    "terrein-kronenberg": {
+      "naam": "Terrein van Kronenberg",
+      "plaats": "Kronenberg (gemeente Sevenum)",
+      "bronnen": [
+        "Limburgsch Dagblad 1986-08-07",
+        "Limburgsch Dagblad 1986-08-08",
+        "Het Vrije Volk 1986-08-08",
+        "NRC Handelsblad 1986-08-08"
+      ],
+      "notitie": "Speelveld van de voetbalvereniging in Kronenberg; hier speelde VVV op 7-8-1986 een oefenduel tegen SVV."
     }
   },
   "thuisstadions": {
@@ -2298,6 +2319,18 @@
       "neutraal": true,
       "bron": "Wikipedia – VVV-Venlo in het seizoen 2026/27, Instagram VVV-Venlo O17",
       "notitie": "Besloten oefenduel op het terrein van DFO'20."
+    },
+    "1960-06-12": {
+      "st": "terrein-bracht",
+      "neutraal": true,
+      "bron": "De Nieuwe Limburger 1960-06-13, Dagblad voor Noord-Limburg 1960-06-13, Het Parool 1960-06-13",
+      "notitie": "Oefenduel bij de opening van het nieuwe veld in Bracht (besluit Dave 24-12-2026)."
+    },
+    "1986-08-07": {
+      "st": "terrein-kronenberg",
+      "neutraal": true,
+      "bron": "Het Vrije Volk 1986-08-08, Limburgsch Dagblad 1986-08-07 en 1986-08-08, NRC Handelsblad 1986-08-08",
+      "notitie": "Oefenduel tegen SVV op het terrein van Kronenberg (besluit Dave 24-12-2026)."
     }
   }
 }
