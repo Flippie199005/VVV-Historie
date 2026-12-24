@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Overzicht van de profielfoto's uit de oude historiesite → docs/PROFIELFOTOS.md (rol E, beeldbank).
 
-Besluit Dave 24-12-2026: minder profielfoto's van de oude historiesite (`aanlevering: clubarchief (oude historiesite)`).
-Per persoon met zo'n portret:
-  - vervangen: het hoofdbeeld is nu een ander los portret (Gemeentearchief, 1954-bladen, Delpher, VI, privécollectie);
-  - offline:   het historiesite-portret heeft `status: offline` (persoon had geen ander beeld) → zoeklijst;
-  - groepsfoto: de persoon staat ook op een groeps-, elftal- of wedstrijdfoto; het historiesite-portret blijft online
-    tot er een uitsnede is (alleen als bijschrift of bron de persoon bij positie aanwijst);
-  - overig:    alleen historiesite-portretten, of een ander beeld dat geen bruikbaar portret is.
+Besluit Dave 24-12-2026: de portretten van de oude historiesite (`aanlevering: clubarchief (oude historiesite)`) staan
+alle offline en alleen nog privé (`alleen_prive: true`, zie pipeline/r2_prive.py). Per persoon met zo'n portret:
+  - vervangen: het hoofdbeeld is nu een ander los portret (Gemeentearchief, 1954-bladen, Delpher, VI, uitsnede …);
+  - zoeklijst: de persoon heeft geen enkel ander gepubliceerd beeld meer;
+  - groepsfoto: de persoon staat wel op een groeps-, elftal- of wedstrijdfoto, maar heeft geen profielfoto
+    (uitsnede alleen als bijschrift of bron de persoon bij positie aanwijst);
+  - overig:    wel een ander beeld, maar geen bruikbaar portret.
 Alleen lezen uit pipeline/beelden/catalogus.json en site/data.json; geen netwerk.
 
     python3 pipeline/beelden/profielfotos_lijst.py
@@ -81,12 +81,12 @@ def main():
     vervangen, offline, groep, overig = [], [], [], []
     for pid in sorted(hist, key=lambda x: naam.get(x, x)):
         hb = hist[pid]
-        if all(b.get('status') == 'offline' for b in hb):
-            offline.append(pid); continue
         h = hoofd.get(pid)
         if h and h.get('aanlevering') != HIST:
             vervangen.append((pid, h)); continue
         anders = [b for b in per[pid] if b.get('aanlevering') != HIST]
+        if not anders:
+            offline.append(pid); continue
         if any(b.get('soort') != 'portret' or len(pers(b)) > 1 for b in anders): groep.append((pid, anders))
         else: overig.append((pid, anders))
 
@@ -95,34 +95,34 @@ def main():
     w('# Profielfoto\'s uit de oude historiesite')
     w('')
     w('Gegenereerd door `pipeline/beelden/profielfotos_lijst.py` (rol E) uit `pipeline/beelden/catalogus.json` en `site/data.json`;')
-    w('niet met de hand bewerken. Besluit Dave 24-12-2026: minder profielfoto\'s van de oude historiesite; personen zonder ander')
-    w('beeld gaan voorlopig offline (`status: offline`, zie `docs/BEELDEN.md`) en krijgen een zoeklijst; wie ook op een groeps- of')
-    w('wedstrijdfoto staat, krijgt waar mogelijk een uitsnede (alleen als bijschrift of bron hem bij positie aanwijst).')
+    w('niet met de hand bewerken. Besluit Dave 24-12-2026: alle portretten van de oude historiesite staan offline en alleen nog')
+    w('privé (`status: offline`, `alleen_prive: true`, zie `docs/BEELDEN.md`). Personen zonder ander beeld staan op de zoeklijst;')
+    w('wie op een groeps- of wedstrijdfoto staat, krijgt waar mogelijk een uitsnede (alleen als bijschrift of bron hem bij positie aanwijst).')
     w('')
     w(f'**Totalen.** Personen met een historiesite-portret: {len(hist)}. Vervangen door een ander portret: {len(vervangen)}. '
-      f'Offline (zoeklijst): {len(offline)}. Ook op een groeps-/wedstrijdfoto (historiesite-portret blijft voorlopig online): '
-      f'{len(groep)}. Overig (historiesite-portret blijft online): {len(overig)}.')
+      f'Zoeklijst (geen enkel ander beeld): {len(offline)}. Alleen op een groeps-/wedstrijdfoto: '
+      f'{len(groep)}. Overig (ander beeld, geen bruikbaar portret): {len(overig)}.')
     w('')
     w(f'## 1. Vervangen ({len(vervangen)})')
     w('')
-    w('Het hoofdbeeld is nu een ander los portret; het historiesite-portret blijft als extra beeld staan.')
+    w('Het hoofdbeeld is nu een ander los portret; het historiesite-portret staat offline (alleen privé).')
     w('')
     w('| Persoon | Nieuw hoofdbeeld | Bron |')
     w('|---|---|---|')
     for pid, h in vervangen: w(f"| {naam.get(pid, pid)} | `{h['id']}` | {h.get('bron', '')} |")
     w('')
-    w(f'## 2. Zoeklijst: offline, geen ander beeld ({len(offline)})')
+    w(f'## 2. Zoeklijst: geen ander beeld ({len(offline)})')
     w('')
     w('Gezocht: een portret (spelersfoto, persfoto, programmablad, krant) van deze personen, liefst uit hun VVV-tijd.')
     w('')
-    w('| Persoon | Rol | Seizoenen bij VVV | Beeld (offline) |')
+    w('| Persoon | Rol | Seizoenen bij VVV | Historiesite-portret (offline, privé) |')
     w('|---|---|---|---|')
     for pid in offline:
         w(f"| {naam.get(pid, pid)} | {', '.join(sorted(rol.get(pid, ()))) or '?'} | {sz_txt(pid)} | {', '.join('`' + b['id'] + '`' for b in hist[pid])} |")
     w('')
     w(f'## 3. Ook op een groeps- of wedstrijdfoto ({len(groep)})')
     w('')
-    w('Historiesite-portret blijft voorlopig online. Uitsnede alleen waar bijschrift of bron de persoon bij positie aanwijst')
+    w('Geen profielfoto meer. Uitsnede alleen waar bijschrift of bron de persoon bij positie aanwijst')
     w('en het gezicht herkenbaar is (liefst ≥ 150 px). *Positie* = er is een koppeling met `positie` (kandidaat voor een uitsnede).')
     w('')
     w('| Persoon | Seizoenen bij VVV | Andere beelden | Met positie | Waarom geen uitsnede |')
@@ -133,8 +133,8 @@ def main():
     w('')
     w(f'## 4. Overig ({len(overig)})')
     w('')
-    w('Alleen historiesite-portretten of een ander portret dat niet als profielfoto geschikt is (bijv. een huwelijks- of')
-    w('huldigingsfoto, interview, twee personen); het historiesite-portret blijft online.')
+    w('Een ander beeld, maar alleen een portret dat niet als profielfoto geschikt is (bijv. een huwelijks- of')
+    w('huldigingsfoto, interview, twee personen); geen profielfoto meer.')
     w('')
     w('| Persoon | Seizoenen bij VVV | Andere beelden |')
     w('|---|---|---|')

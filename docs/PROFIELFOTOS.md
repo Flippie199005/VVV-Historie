@@ -1,15 +1,15 @@
 # Profielfoto's uit de oude historiesite
 
 Gegenereerd door `pipeline/beelden/profielfotos_lijst.py` (rol E) uit `pipeline/beelden/catalogus.json` en `site/data.json`;
-niet met de hand bewerken. Besluit Dave 24-12-2026: minder profielfoto's van de oude historiesite; personen zonder ander
-beeld gaan voorlopig offline (`status: offline`, zie `docs/BEELDEN.md`) en krijgen een zoeklijst; wie ook op een groeps- of
-wedstrijdfoto staat, krijgt waar mogelijk een uitsnede (alleen als bijschrift of bron hem bij positie aanwijst).
+niet met de hand bewerken. Besluit Dave 24-12-2026: alle portretten van de oude historiesite staan offline en alleen nog
+privé (`status: offline`, `alleen_prive: true`, zie `docs/BEELDEN.md`). Personen zonder ander beeld staan op de zoeklijst;
+wie op een groeps- of wedstrijdfoto staat, krijgt waar mogelijk een uitsnede (alleen als bijschrift of bron hem bij positie aanwijst).
 
-**Totalen.** Personen met een historiesite-portret: 518. Vervangen door een ander portret: 193. Offline (zoeklijst): 297. Ook op een groeps-/wedstrijdfoto (historiesite-portret blijft voorlopig online): 26. Overig (historiesite-portret blijft online): 2.
+**Totalen.** Personen met een historiesite-portret: 518. Vervangen door een ander portret: 193. Zoeklijst (geen enkel ander beeld): 299. Alleen op een groeps-/wedstrijdfoto: 26. Overig (ander beeld, geen bruikbaar portret): 0.
 
 ## 1. Vervangen (193)
 
-Het hoofdbeeld is nu een ander los portret; het historiesite-portret blijft als extra beeld staan.
+Het hoofdbeeld is nu een ander los portret; het historiesite-portret staat offline (alleen privé).
 
 | Persoon | Nieuw hoofdbeeld | Bron |
 |---|---|---|
@@ -207,11 +207,11 @@ Het hoofdbeeld is nu een ander los portret; het historiesite-portret blijft als 
 | Wim Moorman | `b3573` | Voetbal International |
 | Yanic Wildschut | `b3574` | Voetbal International |
 
-## 2. Zoeklijst: offline, geen ander beeld (297)
+## 2. Zoeklijst: geen ander beeld (299)
 
 Gezocht: een portret (spelersfoto, persfoto, programmablad, krant) van deze personen, liefst uit hun VVV-tijd.
 
-| Persoon | Rol | Seizoenen bij VVV | Beeld (offline) |
+| Persoon | Rol | Seizoenen bij VVV | Historiesite-portret (offline, privé) |
 |---|---|---|---|
 | Aaron Bastiaans | speler | 2019-20 t/m 2021-22 | `b2192` |
 | Abdelaziz Khalouta | speler | 2014-15 | `b2376` |
@@ -298,6 +298,7 @@ Gezocht: een portret (spelersfoto, persfoto, programmablad, krant) van deze pers
 | Hay Nijholt | speler | 1954-55 t/m 1955-56 | `b2460` |
 | Hay Thissen | staf |  | `b2166` |
 | Heinz Lowin | speler | 1967-68 t/m 1968-69 | `b2428` |
+| Henk Rayer | speler, staf | 1971-72 t/m 1972-73, 1990-91 t/m 1992-93 | `b2156`, `b2498` |
 | Henk van Stee | staf | 1996-97 t/m 1997-98 | `b2164` |
 | Hennie Spijkerman | staf | 1998-99 t/m 1999-00 | `b2162` |
 | Henrico Drost | speler | 2009-10 | `b2272` |
@@ -431,6 +432,7 @@ Gezocht: een portret (spelersfoto, persfoto, programmablad, krant) van deze pers
 | Remco Schol | speler | 1996-97 t/m 1998-99 | `b2532` |
 | Remco Torken | speler | 1993-94 | `b2585` |
 | René Ponk | speler | 1995-96 | `b2489` |
+| René Trost | speler, staf | 1994-95, 2013-14 | `b2167`, `b2586` |
 | Richard Neudecker | speler | 2019-20 | `b2458` |
 | Richard Sedlacek | speler | 2021-22 t/m 2023-24 | `b2538` |
 | Rick Ketting | speler | 2022-23 t/m 2024-25 | `b2374` |
@@ -513,7 +515,7 @@ Gezocht: een portret (spelersfoto, persfoto, programmablad, krant) van deze pers
 
 ## 3. Ook op een groeps- of wedstrijdfoto (26)
 
-Historiesite-portret blijft voorlopig online. Uitsnede alleen waar bijschrift of bron de persoon bij positie aanwijst
+Geen profielfoto meer. Uitsnede alleen waar bijschrift of bron de persoon bij positie aanwijst
 en het gezicht herkenbaar is (liefst ≥ 150 px). *Positie* = er is een koppeling met `positie` (kandidaat voor een uitsnede).
 
 | Persoon | Seizoenen bij VVV | Andere beelden | Met positie | Waarom geen uitsnede |
@@ -545,12 +547,10 @@ en het gezicht herkenbaar is (liefst ≥ 150 px). *Positie* = er is een koppelin
 | Ruud Verhappen | 1999-00 t/m 2002-03 | `b2117` |  |  |
 | Wim Jacobs | 1994-95 t/m 2000-01 | `b0058` | `b0058` | b0058: middelste rij 12 gezichten, 11 namen |
 
-## 4. Overig (2)
+## 4. Overig (0)
 
-Alleen historiesite-portretten of een ander portret dat niet als profielfoto geschikt is (bijv. een huwelijks- of
-huldigingsfoto, interview, twee personen); het historiesite-portret blijft online.
+Een ander beeld, maar alleen een portret dat niet als profielfoto geschikt is (bijv. een huwelijks- of
+huldigingsfoto, interview, twee personen); geen profielfoto meer.
 
 | Persoon | Seizoenen bij VVV | Andere beelden |
 |---|---|---|
-| Henk Rayer | 1971-72 t/m 1972-73, 1990-91 t/m 1992-93 | – |
-| René Trost | 1994-95, 2013-14 | – |

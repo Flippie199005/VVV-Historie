@@ -1,0 +1,49 @@
+name: Beelden naar privé
+
+# Haalt de foto's van de oude historiesite uit de publieke R2-bucket en bewaart ze privé (besluit Dave 24-12-2026).
+# Selectie uitsluitend uit pipeline/beelden/catalogus.json: aanlevering "clubarchief (oude historiesite)", status offline,
+# alleen_prive: true. Per beeld: origineel controleren (bestaat, niet leeg, sha256), web en thumb kopiëren naar de
+# privébucket (prive-web/, prive-thumb/) en de kopie controleren, pas dan web en thumb uit de publieke bucket verwijderen.
+# Het origineel wordt nooit aangeraakt. Standaard droog; echt met droog = 0. Schrijft niets in de repository.
+# Script: pipeline/r2_prive.py (tests: pipeline/test_r2_prive.py).
+on:
+  workflow_dispatch:
+    inputs:
+      droog:
+        description: "1 = alleen controleren en tonen; 0 = echt kopiëren en uit de publieke bucket verwijderen"
+        default: "1"
+      ids:
+        description: "optioneel: beeld-ID's, komma-gescheiden (leeg = alle geselecteerde)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: beelden-inbox
+  cancel-in-progress: false
+
+jobs:
+  prive:
+    runs-on: ubuntu-latest
+    env:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET_ORIGINELEN: ${{ vars.R2_BUCKET_ORIGINELEN || 'vvv-historie-orginelen' }}
+      R2_BUCKET_WEB: ${{ vars.R2_BUCKET_WEB || 'vvv-historie-beelden' }}
+      IDS: ${{ inputs.ids }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test (nagebootste R2)
+        run: python3 pipeline/test_r2_prive.py
+      - name: Naar privé
+        run: |
+          pip install -q boto3 pillow
+          args=""
+          [ "${{ inputs.droog }}" = "0" ] && args="--echt"
+          python3 pipeline/r2_prive.py --ids "$IDS" $args

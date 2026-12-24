@@ -192,3 +192,17 @@ Voor een beeld dat helemaal niet in de beeldbank hoort (bijv. geen VVV) en ook v
    (origineel in de bucket met originelen, webversie en thumbnail in de webbucket). Daarna met `droog = 0`.
    Alleen expliciete ID's, geen prefix of wildcard; een ID zonder `status: afgewezen` + `r2_verwijderen` wordt geweigerd.
 
+
+## Een beeld privé maken (24-12-2026)
+Voor een beeld dat niet meer publiek mag, maar wel bewaard blijft (besluit Dave 24-12-2026: alle foto's van de oude
+historiesite). Gebruik hiervoor **niet** *Beelden van R2 verwijderen*: die verwijdert ook het origineel.
+1. In `pipeline/beelden/catalogus.json`: `status: offline` en `alleen_prive: true` (nu alleen toegestaan bij
+   `aanlevering: clubarchief (oude historiesite)`; de selectie staat in `pipeline/r2_prive.py`).
+2. Op main de workflow **Beelden naar privé** (`beelden-prive.yml`, script `pipeline/r2_prive.py`) starten, eerst met
+   `droog = 1` (standaard), daarna met `droog = 0`. Invoer `ids` is optioneel (leeg = alle geselecteerde records; een
+   ID buiten de selectie wordt geweigerd). Per beeld: (a) het origineel in de bucket met originelen bestaat, is niet
+   leeg en heeft de sha256 uit de catalogus; (b) web en thumb (ook gedraaide en eerdere versies) worden naar de bucket
+   met originelen gekopieerd onder `prive-web/` en `prive-thumb/` en teruggelezen (grootte en sha256); (c) pas dan gaan
+   ze uit de webbucket. Mislukt a of b, dan wordt dat beeld overgeslagen en gemeld en wordt er niets van verwijderd.
+   Het origineel wordt nooit aangeraakt. Een tweede run meldt "al privé". Andere publieke sleutels met een van deze
+   ID's in de naam worden alleen gemeld. De workflow schrijft niets in de repository.

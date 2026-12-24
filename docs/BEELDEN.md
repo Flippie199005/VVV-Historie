@@ -50,7 +50,8 @@ publiceert de site niet.
 |---|---|---|
 | `id` | ja | `b0001`, `b0002`, … oplopend; nooit hergebruiken |
 | `opslag` | nee | `r2` = bestand staat op Cloudflare R2 (`bestand`/`thumb` zijn dan sleutels als `web/b0201.jpg`); weggelaten = in `site/` |
-| `status` | nee | `te_beschrijven` = net uit de inbox, nog niet gecontroleerd: geen controles, niet gepubliceerd. `wacht_op_rechten` = beschreven en gecontroleerd (alle controles van `build_beelden.py`), maar de rechten zijn nog niet geregeld: niet gepubliceerd, niet in de index. `afgewezen` = hoort niet in de beeldbank (geen VVV, of dubbel); verplicht `reden`, bij een dubbel ook `dubbel_van` (het record dat blijft, zelf gepubliceerd). Blijft in de catalogus zodat de inbox hetzelfde bestand herkent en niet opnieuw opneemt; nooit gepubliceerd. `offline` = beschreven en eerder gepubliceerd, maar voorlopig van de site gehaald (besluit Dave 24-12-2026: 297 profielfoto's van de oude historiesite van personen zonder ander beeld, met notitie "Voorlopig offline … alternatief zoeken"); wel alle controles, niet gepubliceerd, niet in de index en geen hoofdbeeld; het bestand blijft op R2 en het record komt terug door `status` weg te halen. Overzicht en zoeklijst: `docs/PROFIELFOTOS.md` (`pipeline/beelden/profielfotos_lijst.py`). Geen status = gepubliceerd |
+| `status` | nee | `te_beschrijven` = net uit de inbox, nog niet gecontroleerd: geen controles, niet gepubliceerd. `wacht_op_rechten` = beschreven en gecontroleerd (alle controles van `build_beelden.py`), maar de rechten zijn nog niet geregeld: niet gepubliceerd, niet in de index. `afgewezen` = hoort niet in de beeldbank (geen VVV, of dubbel); verplicht `reden`, bij een dubbel ook `dubbel_van` (het record dat blijft, zelf gepubliceerd). Blijft in de catalogus zodat de inbox hetzelfde bestand herkent en niet opnieuw opneemt; nooit gepubliceerd. `offline` = beschreven en eerder gepubliceerd, maar voorlopig van de site gehaald (besluit Dave 24-12-2026: alle 523 foto's van de oude historiesite, met `alleen_prive: true`); wel alle controles, niet gepubliceerd, niet in de index en geen hoofdbeeld; het bestand blijft op R2 en het record komt terug door `status` weg te halen (niet bij `alleen_prive`: dan staan web en thumb niet meer in de publieke bucket). Overzicht en zoeklijst: `docs/PROFIELFOTOS.md` (`pipeline/beelden/profielfotos_lijst.py`). Geen status = gepubliceerd |
+| `alleen_prive` | nee | alleen bij `status: offline`: `true` = de bestanden van dit beeld staan niet (meer) in de publieke bucket. Het origineel blijft in de originelenbucket; web en thumb staan daar onder `prive-web/<sleutel>` en `prive-thumb/<sleutel>`. Verplaatsen met de workflow *Beelden naar privé* (`pipeline/r2_prive.py`, standaard droog). Nooit gepubliceerd. Besluit Dave 24-12-2026: alle foto's van de oude historiesite (`aanlevering: clubarchief (oude historiesite)`) |
 | `r2_verwijderen` | nee | alleen bij `status: afgewezen`: `true` = de bestanden van dit beeld mogen van R2 af (workflow *Beelden van R2 verwijderen*, zie `BEELDBANK-R2.md`). Het record blijft staan (reden, `sha256`, `na_id`), zodat inbox en NA-import het niet opnieuw binnenhalen; het ID wordt niet hergebruikt |
 | `vervangen` | automatisch | eerdere bestanden van dit record, nieuwste laatst: `[{datum, bestand, thumb?, opslag?, origineel?, sha256?}]`. Gezet door de inbox bij `Vervangt: <id>` (betere scan van hetzelfde beeld); niet gepubliceerd |
 | `datum_exif`, `formaat`, `sha256`, `aangeleverd_als`, `toegevoegd` | automatisch | ingevuld door de inbox-verwerking; `sha256` voorkomt dubbele beelden |
@@ -175,7 +176,7 @@ Schrijfwijze van `bron`: herkomst zonder persoonlijke namen of bestandsnamen (AF
 | VVV-Venlo | `VVV-Venlo` | toestemming VVV-Venlo | ja |
 | Voetbal International | `Voetbal International` | toestemming Voetbal International | ja |
 | Jubileumboek | `75 jaar V.V.V. '03 (jubileumboek, 1978)` | goedgekeurd door VVV '03 (11-12-2026) | ja |
-| Oude historiesite (clubarchief) | `VVV-Venlo` | `VVV-Venlo` | nee: portretten zijn opgehaald (14–16-12-2026), het script is verwijderd |
+| Oude historiesite (clubarchief) | `VVV-Venlo` | `VVV-Venlo` | nee: alle 523 offline en alleen privé (besluit Dave 24-12-2026) |
 | Krantenfoto via Delpher | `Dagblad voor Noord-Limburg 1955-12-05 (via Delpher)` + `bron_url` (`https://resolver.kb.nl/resolve?urn=<identifier>`) | toestemming via Delpher (KB), 11-12-2026 | ja; krant en datum horen in `bron` |
 | Gemeentearchief Venlo | `Gemeentearchief Venlo, …` + `gav_url` | niet-commercieel met bronvermelding | ja |
 | Nationaal Archief (Anefo e.a.) | `Nationaal Archief, Fotocollectie Anefo (inv. …)` + `na_url`; maker in `fotograaf` | CC0, publiek domein of rechtenvrij (per foto nagekeken) | ja; licentie niet vastgelegd = open (`docs/RECHTEN.md`) |
@@ -238,8 +239,13 @@ Herkennen op het oog is niet genoeg; zet een vermoeden hooguit in het bijschrift
 
 ## Portretten van de oude historiesite
 De portretten van spelers en clubmensen van de oude historiesite zijn in december 2026 opgehaald en staan in de
-catalogus met bron en toestemming `VVV-Venlo`. De site wordt niet meer bijgehouden en het ophaalscript is verwijderd
-(zie de git-geschiedenis, commit vóór 16-12-2026). Er komt geen link naar de oude site in de beeldbank.
+catalogus met `aanlevering: clubarchief (oude historiesite)`. Besluit Dave 24-12-2026: ze komen niet meer op de site.
+Alle 523 records hebben `status: offline` en `alleen_prive: true`; de records blijven bestaan (herkomst, sha256) zodat
+de inbox hetzelfde bestand herkent. De bestanden staan alleen nog in de privébucket: het origineel onder `originelen/`,
+web en thumb onder `prive-web/` en `prive-thumb/` (workflow *Beelden naar privé*, `.github/workflows/beelden-prive.yml`,
+script `pipeline/r2_prive.py`: controleert het origineel en de kopie vóór het verwijderen uit de publieke bucket, raakt
+het origineel nooit aan). Een openbaar bijschrift of notitie noemt de oude site niet. Zoeklijst voor vervangende
+profielfoto's: `docs/PROFIELFOTOS.md`.
 
 ## Beelden draaien en uitsnijden
 Staat een beeld op zijn kant of op zijn kop, zet dan in `pipeline/beelden/catalogus.json` bij dat beeld

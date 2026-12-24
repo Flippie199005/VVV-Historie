@@ -10,7 +10,7 @@ CC0 en publiek domein vragen niets (vermelding is netjes), CC BY / CC BY-SA vrag
 Beeld en Geluid worden alleen ingesloten of gelinkt. De site toont bij elk beeld `bron`, `fotograaf` ("foto: …") en de
 link naar het origineel (`bron_url`, `gav_url`, `na_url`).
 
-**Totaal** 3406 records (zonder `afgewezen`): in orde 2582, open 521, niet op de site 303.
+**Totaal** 3406 records (zonder `afgewezen`): in orde 2356, open 521, niet op de site 529.
 
 ## Per groep
 
@@ -18,13 +18,13 @@ link naar het origineel (`bron_url`, `gav_url`, `na_url`).
 |---|---|---|---|---|
 | YouTube (ingesloten of gelinkt) | 808 | 808 | 0 | alleen insluiten of linken; de video blijft bij de uploader (`insluitbaar: false` = link) |
 | Delpher (krant, toestemming KB 11-12-2026) | 592 | 592 | 0 | toestemming via Delpher (KB), 11-12-2026; krant en datum als bron, link naar de KB |
-| VVV-Venlo (club, archief, clubfotograaf) | 334 | 334 | 0 | toestemming VVV-Venlo (AFSPRAKEN) |
+| Niet op de site (`offline`) | 523 | 0 | 0 |  |
 | Privécollectie, herkomst onbekend | 327 | 0 | 327 | onbekend; tijdelijk gepubliceerd volgens `docs/BEELDEN.md` |
-| Niet op de site (`offline`) | 297 | 0 | 0 |  |
 | Gemeentearchief Venlo | 263 | 263 | 0 | niet-commercieel met bronvermelding (besluit Dave 06-12-2026), link naar de bron |
 | Beeld en Geluid (gelinkt) | 241 | 241 | 0 | alleen gelinkt; hergebruik vraagt een licentie van Beeld en Geluid |
 | Nationaal Archief (Anefo e.a.) | 164 | 164 | 0 | CC0, publiek domein of rechtenvrij; fotograaf vermeld, link naar de bron |
 | Voetbal International | 156 | 156 | 0 | toestemming Voetbal International (AFSPRAKEN) |
+| VVV-Venlo (club, archief, clubfotograaf) | 108 | 108 | 0 | toestemming VVV-Venlo (AFSPRAKEN) |
 | Televisie- en filmbeelden (eigen kopie) | 97 | 0 | 97 | besluit Dave 23-12-2026 (heel op de site); rechten omroep/maker niet geregeld |
 | Nationaal Archief, licentie niet vastgelegd | 55 | 0 | 55 | onbekend (Anefo meestal CC0, niet per foto nagekeken) |
 | ANP Historisch Archief (ANP Foundation) | 16 | 16 | 0 | niet-commercieel met naamsvermelding, ongewijzigd (besluit Dave 24-12-2026); bevestiging ANP open |

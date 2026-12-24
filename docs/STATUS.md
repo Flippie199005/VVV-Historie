@@ -2463,6 +2463,18 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Oude historiesite: alle 523 foto's privé** (24-12-2026, besluit Dave): de 226 gepubliceerde records staan nu ook op
+  `status: offline` (notitie met het besluit); alle 523 hebben het nieuwe veld `alleen_prive: true` (gedocumenteerd in
+  `docs/BEELDEN.md`, nooit gepubliceerd, `build_beelden.py` staat het alleen toe bij `offline`). Records blijven bestaan met herkomst
+  en sha256. Nieuw: `pipeline/r2_prive.py` + workflow **Beelden naar privé** (`.github/workflows/beelden-prive.yml`, invoer `droog`
+  standaard 1, `ids` optioneel) met tests `pipeline/test_r2_prive.py` (nagebootste R2: selectie, droog, echt, tweede run, origineel
+  ontbreekt/leeg/sha256 wijkt af, kopie mislukt/corrupt, onderbroken run); werkwijze in `docs/BEELDBANK-R2.md`. Het script raakt het
+  origineel nooit aan; web/thumb gaan pas uit de publieke bucket na een gecontroleerde kopie onder `prive-web/`/`prive-thumb/`.
+  Nog niet echt gedraaid. 325 hoofd-markeringen op die records weggehaald; 26 personen hebben nu geen profielfoto meer (zie
+  `docs/PROFIELFOTOS.md`, zoeklijst nu 299). Geen verwijzingen meer naar de 523 ID's in beelden.json, media.json, data.json, stats.json,
+  week.json; `site/verhalen/verhalen.json` noemt `b2378` en `b2286` (voor D). Notitie van de 132 uitsneden ingekort tot "Uitsnede uit
+  bXXXX (positie), gemaakt 24-12-2026."; geen gepubliceerd record noemt de oude site nog. Het adres van de oude site stond niet (meer) in
+  E's docs en scripts.
 - **Rechtentoets beeldbank** (24-12-2026, opdracht Dave): alle 3.406 records (zonder `afgewezen`) per herkomst getoetst tegen
   AFSPRAKEN (*Inhoud en media*) en de licentie. Nieuw: `pipeline/beelden/rechten_toets.py` → `docs/RECHTEN.md` (per groep aantal,
   licentie, wat aangepast, wat open; zorgvuldige toets, geen juridisch advies); tabel *Rechten en bronvermelding* in
@@ -2989,6 +3001,11 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   boek, fotograaf), aanvullen.
 
 **Klaar voor andere chat**
+- **D – verhalen met een historiesite-beeld (24-12-2026):** `site/verhalen/verhalen.json` verwijst naar `b2378` (in een beeldenlijst) en
+  `b2286` (`"beeld"` van het verhaal over de Maldini van De Koel). Die staan offline en alleen privé: graag een ander beeld kiezen of
+  weghalen.
+- **C – test in tests.sh (voorstel, 24-12-2026):** `python3 test_r2_prive.py` (vanuit `pipeline/`, geen netwerk) toevoegen aan
+  `scripts/tests.sh`. De workflow *Beelden naar privé* draait de test al vóór het script.
 - **B – selectie 1922-23 (kampioensplaat, 22-12-2026):** de plaat `b3271`/`b3272` noemt elf spelers van het kampioenselftal. Zonder duel in
   1922-23 in de data: J. Tilmans (`j-tilmans`), A. Schmitz (`a-schmitz`), J. Deltrap (`j-deltrap`) en S. Heger (`s-heger`). Voorletters
   van de plaat voor personen zonder voornaam: P. Ramakers (`ramaekers`), B. Spreeuwenberg (`spreeuwenberg`), W. Klarenbeek

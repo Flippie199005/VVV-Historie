@@ -16,14 +16,15 @@ SITE = os.path.join(HERE, '..', 'site')
 CAT = os.path.join(HERE, 'beelden', 'catalogus.json')
 OPSLAG = os.path.join(HERE, 'beelden', 'opslag.json')
 CLUBLOGOS = os.path.join(HERE, 'clublogos.json')
-NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag', 'aanlevering', 'fragment_uit', 'vervangen', 'draai', 'uitsnede'}
+NIET_PUBLICEREN = {'sha256', 'aangeleverd_als', 'origineel', 'status', 'opslag', 'aanlevering', 'fragment_uit', 'vervangen', 'draai', 'uitsnede', 'alleen_prive'}
 # status: 'te_beschrijven' = net uit de inbox, niet gecontroleerd, niet publiceren;
 #         'wacht_op_rechten' = beschreven en gecontroleerd, maar de rechten zijn nog niet geregeld: wel
 #         alle controles, niet publiceren (zie docs/BEELDEN.md, Rechten en bronvermelding);
 #         'afgewezen' = hoort niet in de beeldbank (geen VVV, of dubbel: `dubbel_van`); met `reden`. Blijft in de
 #         catalogus zodat de inbox hetzelfde bestand herkent en niet opnieuw opneemt; nooit gepubliceerd;
 #         'offline' = beschreven en eerder gepubliceerd, maar voorlopig van de site gehaald (bijv. profielfoto's van de oude
-#         historiesite, besluit Dave 24-12-2026); wel alle controles, niet publiceren; bestand blijft op R2
+#         historiesite, besluit Dave 24-12-2026); wel alle controles, niet publiceren; bestand blijft op R2 (met
+#         `alleen_prive: true` alleen in de privébucket, zie pipeline/r2_prive.py)
 STATUSSEN = {'te_beschrijven', 'wacht_op_rechten', 'afgewezen', 'offline'}
 PRIVENAAM = re.compile(r'\bDave\b', re.I)
 # vaste rijnamen in koppelingen[].positie "<rij>, <n>e van links" (docs/BEELDEN.md, Personen op teamfoto's)
@@ -76,6 +77,7 @@ def main():
             except Exception: errors.append(f"{bid}: uitsnede moet {{x, y, b, h}} zijn (fracties tussen 0 en 1, binnen het beeld)")
         st = b.get('status')
         if st and st not in STATUSSEN: errors.append(f'{bid}: onbekende status {st}')
+        if b.get('alleen_prive') and st != 'offline': errors.append(f'{bid}: alleen_prive kan alleen bij status offline (de bestanden staan niet meer in de publieke bucket)')
         if st == 'te_beschrijven':
             te_doen += 1; continue          # nog niet beschreven: niet controleren, niet publiceren
         if st == 'afgewezen':
