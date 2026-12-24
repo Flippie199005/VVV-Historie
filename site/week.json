@@ -1,7 +1,7 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-23",
- "gebouwd_met": "2026-12-23",
+ "peildatum": "2026-12-24",
+ "gebouwd_met": "2026-12-24",
  "club": {
   "oprichting": "1903-02-07",
   "jaren_sinds_oprichting": 123
@@ -171,59 +171,13 @@
  ],
  "jarigen_nu": [
   {
-   "id": "mitchell-van-rooijen",
-   "naam": "Mitchell van Rooijen",
-   "d": "2026-12-22",
-   "jaren": 28,
-   "rol": "speler",
-   "wedstrijden": 64,
-   "dag": "gisteren"
-  },
-  {
-   "id": "thomas-janssen",
-   "naam": "Thomas Janssen",
-   "d": "2026-12-22",
-   "jaren": 19,
-   "rol": "speler",
-   "huidige_selectie": true,
-   "wedstrijden": 26,
-   "dag": "gisteren"
-  },
-  {
-   "id": "eric-de-krijger",
-   "naam": "Eric de Krijger",
-   "d": "2026-12-22",
-   "jaren": 60,
-   "rol": "speler",
-   "wedstrijden": 2,
-   "dag": "gisteren"
-  },
-  {
-   "id": "josef-horesj",
-   "naam": "Josef Horesj",
-   "d": "2026-12-22",
-   "jaren": 103,
-   "rol": "trainer",
-   "overleden": true,
-   "dag": "gisteren"
-  },
-  {
-   "id": "wim-snijders",
-   "naam": "Wim Snijders",
-   "d": "2026-12-22",
-   "jaren": 91,
-   "rol": "bestuur",
-   "overleden": true,
-   "dag": "gisteren"
-  },
-  {
    "id": "winston-bakboord",
    "naam": "Winston Bakboord",
    "d": "2026-12-24",
    "jaren": 55,
    "rol": "speler",
    "wedstrijden": 118,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "ed-derix",
@@ -232,7 +186,7 @@
    "jaren": 81,
    "rol": "speler",
    "wedstrijden": 12,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "roy-heesen",
@@ -241,6 +195,43 @@
    "jaren": 34,
    "rol": "speler",
    "wedstrijden": 2,
+   "dag": "vandaag"
+  },
+  {
+   "id": "raymond-libregts",
+   "naam": "Raymond Libregts",
+   "d": "2026-12-25",
+   "jaren": 62,
+   "rol": "speler",
+   "wedstrijden": 83,
+   "dag": "morgen"
+  },
+  {
+   "id": "heinz-lowin",
+   "naam": "Heinz Lowin",
+   "d": "2026-12-25",
+   "jaren": 88,
+   "rol": "speler",
+   "overleden": true,
+   "wedstrijden": 50,
+   "dag": "morgen"
+  },
+  {
+   "id": "leo-snijders",
+   "naam": "Leo Snijders",
+   "d": "2026-12-25",
+   "jaren": 90,
+   "rol": "speler",
+   "overleden": true,
+   "wedstrijden": 33,
+   "dag": "morgen"
+  },
+  {
+   "id": "ton-lokhoff",
+   "naam": "Ton Lokhoff",
+   "d": "2026-12-25",
+   "jaren": 67,
+   "rol": "trainer",
    "dag": "morgen"
   }
  ],
@@ -274,7 +265,7 @@
    "voor": 67,
    "tegen": 123
   },
-  "dagen": 16,
+  "dagen": 15,
   "feiten": [
    {
     "kop": "Stand",

@@ -220,7 +220,7 @@ Duels: A = officieel in de amateurtijd, V = oefenduel, X/O = niet meegeteld of t
 | 52 | Leonidas | 4 | 0 | 4 | 0 | 1981-1982 | 1997-1998 |  |  |  |  |
 | 53 | Lierse SK | 4 | 0 | 4 | 0 | 1976-1977 | 2011-2012 |  | België; onbekend |  |  |
 | 54 | Montagnards | 4 | 0 | 4 | 0 | 1965-1966 | 1983-1984 |  |  |  |  |
-| 55 | Patronaat (Maastricht) | 4 | 3 | 0 | 1 | 1909-1910 | 1910-1911 | Maastricht | Nederland; onbekend |  |  |
+| 55 | Patronaat (Maastricht) | 4 | 4 | 0 | 0 | 1909-1910 | 1910-1911 | Maastricht | Nederland; onbekend |  |  |
 | 56 | Preussen (Krefeld) | 4 | 0 | 4 | 0 | 1911-1912 | 1939-1940 | Krefeld | Duitsland; onbekend |  |  |
 | 57 | RVV | 4 | 2 | 2 | 0 | 1915-1916 | 1996-1997 |  | Nederland; onbekend |  |  |
 | 58 | SV Lottum | 4 | 0 | 4 | 0 | 1988-1989 | 2000-2001 |  | Nederland; onbekend |  |  |
@@ -583,7 +583,7 @@ Duels: A = officieel in de amateurtijd, V = oefenduel, X/O = niet meegeteld of t
 | 415 | Wetzlar | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | West-Duitsland; onbekend (land ten tijde van de duels) |  |  |
 | 416 | Wiener Sportklub | 1 | 0 | 1 | 0 | 1954-1955 | 1954-1955 |  | Oostenrijk; onbekend |  |  |
 | 417 | Wilhelmina ('s-Hertogenbosch) | 1 | 0 | 1 | 0 | 1927-1928 | 1927-1928 |  | Nederland; onbekend |  |  |
-| 418 | Willem II 2 (Tilburg) | 1 | 0 | 0 | 1 | 1906-1907 | 1906-1907 | Tilburg | Nederland; onbekend |  |  |
+| 418 | Willem II 2 (Tilburg) | 1 | 1 | 0 | 0 | 1906-1907 | 1906-1907 | Tilburg | Nederland; onbekend |  |  |
 | 419 | Winterslag | 1 | 0 | 1 | 0 | 1978-1979 | 1978-1979 |  | België; onbekend |  |  |
 | 420 | Winterswijk | 1 | 0 | 1 | 0 | 1977-1978 | 1977-1978 |  | Nederland; onbekend |  |  |
 | 421 | Wit Groen (Vaals) | 1 | 0 | 1 | 0 | 1977-1978 | 1977-1978 | Vaals | Nederland; onbekend |  |  |

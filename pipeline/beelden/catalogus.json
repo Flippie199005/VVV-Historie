@@ -16672,7 +16672,8 @@
     },
     {
      "type": "persoon",
-     "id": "cor-de-meulemeester"
+     "id": "cor-de-meulemeester",
+     "hoofd": true
     }
    ]
   },
@@ -17105,7 +17106,8 @@
     },
     {
      "type": "persoon",
-     "id": "jenne-smit"
+     "id": "jenne-smit",
+     "hoofd": true
     }
    ]
   },
@@ -17307,7 +17309,8 @@
     },
     {
      "type": "persoon",
-     "id": "ton-van-den-hurk"
+     "id": "ton-van-den-hurk",
+     "hoofd": true
     }
    ]
   },
@@ -17367,7 +17370,8 @@
     },
     {
      "type": "persoon",
-     "id": "jozef-theuws"
+     "id": "jozef-theuws",
+     "hoofd": true
     }
    ]
   },
@@ -17397,7 +17401,8 @@
     },
     {
      "type": "persoon",
-     "id": "hay-lamberts"
+     "id": "hay-lamberts",
+     "hoofd": true
     }
    ]
   },
@@ -17487,7 +17492,8 @@
     },
     {
      "type": "persoon",
-     "id": "karl-heinz-spikofski"
+     "id": "karl-heinz-spikofski",
+     "hoofd": true
     }
    ]
   },
@@ -17517,7 +17523,8 @@
     },
     {
      "type": "persoon",
-     "id": "willy-erkens"
+     "id": "willy-erkens",
+     "hoofd": true
     }
    ]
   },
@@ -17547,7 +17554,8 @@
     },
     {
      "type": "persoon",
-     "id": "sveinung-aarnseth"
+     "id": "sveinung-aarnseth",
+     "hoofd": true
     }
    ]
   },
@@ -18654,7 +18662,8 @@
     },
     {
      "type": "persoon",
-     "id": "rob-baan"
+     "id": "rob-baan",
+     "hoofd": true
     }
    ]
   },
@@ -19039,7 +19048,8 @@
     },
     {
      "type": "persoon",
-     "id": "marinus-van-dinter"
+     "id": "marinus-van-dinter",
+     "hoofd": true
     }
    ]
   },
@@ -20213,7 +20223,8 @@
     },
     {
      "type": "persoon",
-     "id": "stanley-bish"
+     "id": "stanley-bish",
+     "hoofd": true
     }
    ]
   },
@@ -20442,7 +20453,8 @@
     },
     {
      "type": "persoon",
-     "id": "heinz-mostert"
+     "id": "heinz-mostert",
+     "hoofd": true
     }
    ]
   },
@@ -20679,7 +20691,8 @@
     },
     {
      "type": "persoon",
-     "id": "jeu-sprengers"
+     "id": "jeu-sprengers",
+     "hoofd": true
     }
    ]
   },
@@ -27361,7 +27374,8 @@
     },
     {
      "type": "persoon",
-     "id": "albert-van-der-weide"
+     "id": "albert-van-der-weide",
+     "hoofd": true
     }
    ],
    "datum": "1977",
@@ -29593,7 +29607,8 @@
     },
     {
      "type": "persoon",
-     "id": "stan-valckx"
+     "id": "stan-valckx",
+     "hoofd": true
     }
    ],
    "datum_exif": "2016-03-27",
@@ -30561,7 +30576,8 @@
     },
     {
      "type": "persoon",
-     "id": "frans-nijssen"
+     "id": "frans-nijssen",
+     "hoofd": true
     }
    ],
    "datum_exif": "2021-02-22",
@@ -53243,7 +53259,8 @@
     },
     {
      "type": "persoon",
-     "id": "dick-schenkel"
+     "id": "dick-schenkel",
+     "hoofd": true
     }
    ],
    "aanlevering": {
@@ -53783,7 +53800,8 @@
     },
     {
      "type": "persoon",
-     "id": "don-burhenne"
+     "id": "don-burhenne",
+     "hoofd": true
     }
    ],
    "aanlevering": {
@@ -64313,7 +64331,8 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "jan-verbong"
+     "id": "jan-verbong",
+     "hoofd": true
     }
    ],
    "aanlevering": {
@@ -65978,7 +65997,8 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "harrie-heijnen"
+     "id": "harrie-heijnen",
+     "hoofd": true
     }
    ],
    "aanlevering": {
@@ -66036,8 +66056,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "rob-baan",
-     "hoofd": true
+     "id": "rob-baan"
     }
    ]
   },
@@ -66064,7 +66083,9 @@
      "id": "hai-berden",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2139",
@@ -66089,7 +66110,9 @@
      "id": "glen-de-boeck",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2140",
@@ -66114,7 +66137,9 @@
      "id": "wil-boessen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2141",
@@ -66139,7 +66164,9 @@
      "id": "marco-bogers",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2142",
@@ -66188,7 +66215,9 @@
      "id": "mario-captein",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2144",
@@ -66238,7 +66267,9 @@
      "id": "ben-van-dael",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2146",
@@ -66288,7 +66319,9 @@
      "id": "wim-dusseldorp",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2148",
@@ -66313,7 +66346,9 @@
      "id": "jean-janssen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2149",
@@ -66362,7 +66397,9 @@
      "id": "adrie-koster",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2151",
@@ -66412,7 +66449,9 @@
      "id": "ton-lokhoff",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2153",
@@ -66437,7 +66476,9 @@
      "id": "herbert-neumann",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2154",
@@ -66459,8 +66500,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "frans-nijssen",
-     "hoofd": true
+     "id": "frans-nijssen"
     }
    ]
   },
@@ -66487,7 +66527,9 @@
      "id": "patrick-peulen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2156",
@@ -66585,7 +66627,9 @@
      "id": "eelco-schattorie",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2160",
@@ -66635,7 +66679,9 @@
      "id": "hans-soentjens",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2162",
@@ -66660,7 +66706,9 @@
      "id": "hennie-spijkerman",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2163",
@@ -66682,8 +66730,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "jeu-sprengers",
-     "hoofd": true
+     "id": "jeu-sprengers"
     }
    ]
   },
@@ -66710,7 +66757,9 @@
      "id": "henk-van-stee",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2165",
@@ -66735,7 +66784,9 @@
      "id": "maurice-steijn",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2166",
@@ -66760,7 +66811,9 @@
      "id": "hay-thissen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2167",
@@ -66885,7 +66938,9 @@
      "id": "andre-wetzel",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2172",
@@ -66910,7 +66965,9 @@
      "id": "roel-wienen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2173",
@@ -66932,8 +66989,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "sveinung-aarnseth",
-     "hoofd": true
+     "id": "sveinung-aarnseth"
     }
    ]
   },
@@ -67034,7 +67090,9 @@
      "id": "soulyman-allouch",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2178",
@@ -67059,7 +67117,9 @@
      "id": "jeffrey-altheer",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2179",
@@ -67084,7 +67144,9 @@
      "id": "samir-amari",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2180",
@@ -67159,7 +67221,9 @@
      "id": "menno-van-appelen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2183",
@@ -67184,7 +67248,9 @@
      "id": "jafar-arias",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2184",
@@ -67259,7 +67325,9 @@
      "id": "harry-ascroft",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2187",
@@ -67334,7 +67402,9 @@
      "id": "tijjani-babangida",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2190",
@@ -67359,7 +67429,9 @@
      "id": "winston-bakboord",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2191",
@@ -67384,7 +67456,9 @@
      "id": "pim-balkestein",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2192",
@@ -67409,7 +67483,9 @@
      "id": "aaron-bastiaans",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2193",
@@ -67459,7 +67535,9 @@
      "id": "willy-van-de-beek",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2195",
@@ -67484,7 +67562,9 @@
      "id": "kevin-begois",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2196",
@@ -67509,7 +67589,9 @@
      "id": "jacob-van-den-belt",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2197",
@@ -67534,7 +67616,9 @@
      "id": "martijn-berden",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2198",
@@ -67559,7 +67643,9 @@
      "id": "tom-van-bergen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2199",
@@ -67609,7 +67695,9 @@
      "id": "rini-van-den-bergh",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2201",
@@ -67658,7 +67746,9 @@
      "id": "steven-berghuis",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2203",
@@ -67708,7 +67798,9 @@
      "id": "koen-berkers",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2205",
@@ -67733,7 +67825,9 @@
      "id": "klaus-berkigt",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2206",
@@ -67759,7 +67853,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2207",
@@ -67806,8 +67902,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "stanley-bish",
-     "hoofd": true
+     "id": "stanley-bish"
     }
    ]
   },
@@ -67883,7 +67978,9 @@
      "id": "siebe-blondelle",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2212",
@@ -67908,7 +68005,9 @@
      "id": "pol-van-boekel",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2213",
@@ -67933,7 +68032,9 @@
      "id": "simon-janssen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2214",
@@ -67958,7 +68059,9 @@
      "id": "pascal-boer",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2215",
@@ -68008,7 +68111,9 @@
      "id": "ruud-boffin",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2217",
@@ -68033,7 +68138,9 @@
      "id": "huub-boots",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2218",
@@ -68058,7 +68165,9 @@
      "id": "axel-borgmann",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2219",
@@ -68107,7 +68216,9 @@
      "id": "jason-bourdouxhe",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2221",
@@ -68207,7 +68318,9 @@
      "id": "dennis-te-braak",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2225",
@@ -68232,7 +68345,9 @@
      "id": "geert-braem",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2226",
@@ -68306,7 +68421,9 @@
      "id": "frank-broers",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2229",
@@ -68331,7 +68448,9 @@
      "id": "pierre-brueren",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2230",
@@ -68357,7 +68476,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2231",
@@ -68407,7 +68528,9 @@
      "id": "thorsten-kirschbaum",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2233",
@@ -68432,7 +68555,9 @@
      "id": "roel-buikema",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2234",
@@ -68478,8 +68603,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "don-burhenne",
-     "hoofd": true
+     "id": "don-burhenne"
     }
    ]
   },
@@ -68506,7 +68630,9 @@
      "id": "robin-buwalda",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2237",
@@ -68531,7 +68657,9 @@
      "id": "robert-bohm",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2238",
@@ -68582,7 +68710,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2240",
@@ -68607,7 +68737,9 @@
      "id": "ivo-cattenstart",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2241",
@@ -68632,7 +68764,9 @@
      "id": "jorge-chula",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2242",
@@ -68657,7 +68791,9 @@
      "id": "travis-cooper",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2243",
@@ -68732,7 +68868,9 @@
      "id": "dogan-corneille",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2246",
@@ -68757,7 +68895,9 @@
      "id": "jens-craenmehr",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2247",
@@ -68806,7 +68946,9 @@
      "id": "vito-van-crooij",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2249",
@@ -68831,7 +68973,9 @@
      "id": "robert-cullen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2250",
@@ -68856,7 +69000,9 @@
      "id": "gert-custers",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2251",
@@ -68881,7 +69027,9 @@
      "id": "soufiane-dadda",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2252",
@@ -68932,7 +69080,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2254",
@@ -68957,7 +69107,9 @@
      "id": "ger-deenen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2255",
@@ -68983,7 +69135,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2256",
@@ -69083,7 +69237,9 @@
      "id": "kevin-van-dessel",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2260",
@@ -69108,7 +69264,9 @@
      "id": "stan-van-dijck",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2261",
@@ -69130,8 +69288,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "marinus-van-dinter",
-     "hoofd": true
+     "id": "marinus-van-dinter"
     }
    ]
   },
@@ -69158,7 +69315,9 @@
      "id": "sem-dirks",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2263",
@@ -69183,7 +69342,9 @@
      "id": "ludo-doensen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2264",
@@ -69232,7 +69393,9 @@
      "id": "anastasios-donis",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2266",
@@ -69257,7 +69420,9 @@
      "id": "christos-donis",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2267",
@@ -69282,7 +69447,9 @@
      "id": "dylan-donkers",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2268",
@@ -69307,7 +69474,9 @@
      "id": "raymond-van-driel",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2269",
@@ -69332,7 +69501,9 @@
      "id": "dries-driessen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2270",
@@ -69382,7 +69553,9 @@
      "id": "piet-driessen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2272",
@@ -69408,7 +69581,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2273",
@@ -69433,7 +69608,9 @@
      "id": "marc-eberle",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2274",
@@ -69482,7 +69659,9 @@
      "id": "youssef-el-akchaoui",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2276",
@@ -69532,7 +69711,9 @@
      "id": "medy-elito",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2278",
@@ -69557,7 +69738,9 @@
      "id": "maarten-van-elst",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2279",
@@ -69629,8 +69812,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "willy-erkens",
-     "hoofd": true
+     "id": "willy-erkens"
     }
    ]
   },
@@ -69657,7 +69839,9 @@
      "id": "wassim-essanoussi",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2283",
@@ -69682,7 +69866,9 @@
      "id": "michael-evans",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2284",
@@ -69707,7 +69893,9 @@
      "id": "remco-evers",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2285",
@@ -69732,7 +69920,9 @@
      "id": "jacques-ewalts",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2286",
@@ -69782,7 +69972,9 @@
      "id": "maarten-de-fockert",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2288",
@@ -69857,7 +70049,9 @@
      "id": "martijn-van-galen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2291",
@@ -69907,7 +70101,9 @@
      "id": "gonzalo-garcia",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2293",
@@ -69932,7 +70128,9 @@
      "id": "christophe-geebelen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2294",
@@ -69982,7 +70180,9 @@
      "id": "niels-gerestein",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2296",
@@ -70007,7 +70207,9 @@
      "id": "maico-gerritsen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2297",
@@ -70032,7 +70234,9 @@
      "id": "jaap-geurtjens",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2298",
@@ -70057,7 +70261,9 @@
      "id": "giorgos-giakoumakis",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2299",
@@ -70082,7 +70288,9 @@
      "id": "aron-gielen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2300",
@@ -70107,7 +70315,9 @@
      "id": "dyon-gijzen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2301",
@@ -70132,7 +70342,9 @@
      "id": "colin-van-gool",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2302",
@@ -70182,7 +70394,9 @@
      "id": "ennio-van-der-gouw",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2304",
@@ -70207,7 +70421,9 @@
      "id": "kristopher-da-graca",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2305",
@@ -70257,7 +70473,9 @@
      "id": "roy-grootaert",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2307",
@@ -70283,7 +70501,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2308",
@@ -70305,8 +70525,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "piet-gubbels",
-     "hoofd": true
+     "id": "piet-gubbels"
     }
    ]
   },
@@ -70333,7 +70552,9 @@
      "id": "leon-guwara",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2310",
@@ -70383,7 +70604,9 @@
      "id": "kristiaan-haagen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2312",
@@ -70433,7 +70656,9 @@
      "id": "eugene-hanssen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2314",
@@ -70458,7 +70683,9 @@
      "id": "stephan-t-hart",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2315",
@@ -70508,7 +70735,9 @@
      "id": "roy-heesen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2317",
@@ -70558,7 +70787,9 @@
      "id": "erwin-heijink",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2319",
@@ -70580,8 +70811,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "harrie-heijnen",
-     "hoofd": true
+     "id": "harrie-heijnen"
     }
    ]
   },
@@ -70633,7 +70863,9 @@
      "id": "jan-van-t-hek",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2322",
@@ -70658,7 +70890,9 @@
      "id": "marcel-van-t-hek",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2323",
@@ -70683,7 +70917,9 @@
      "id": "stan-henderikx",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2324",
@@ -70733,7 +70969,9 @@
      "id": "bas-hendriks",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2326",
@@ -70805,8 +71043,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "jan-van-den-heuvel",
-     "hoofd": true
+     "id": "jan-van-den-heuvel"
     }
    ]
   },
@@ -70883,7 +71120,9 @@
      "id": "nick-hoekstra",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2332",
@@ -70908,7 +71147,9 @@
      "id": "maurice-hofman",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2333",
@@ -70983,7 +71224,9 @@
      "id": "danny-holla",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2336",
@@ -71008,7 +71251,9 @@
      "id": "hay-holthuijsen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2337",
@@ -71058,7 +71303,9 @@
      "id": "dylan-hughes",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2339",
@@ -71083,7 +71330,9 @@
      "id": "loek-huibers",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2340",
@@ -71108,7 +71357,9 @@
      "id": "daan-huisman",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2341",
@@ -71133,7 +71384,9 @@
      "id": "torino-hunte",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2342",
@@ -71158,7 +71411,9 @@
      "id": "guus-hupperts",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2343",
@@ -71180,8 +71435,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "ton-van-den-hurk",
-     "hoofd": true
+     "id": "ton-van-den-hurk"
     }
    ]
   },
@@ -71233,7 +71487,9 @@
      "id": "jens-jacobs",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2346",
@@ -71308,7 +71564,9 @@
      "id": "saeed-janfada",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2349",
@@ -71333,7 +71591,9 @@
      "id": "paul-jans",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2350",
@@ -71359,7 +71619,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2351",
@@ -71409,7 +71671,9 @@
      "id": "bob-janssen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2353",
@@ -71459,7 +71723,9 @@
      "id": "paul-janssen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2355",
@@ -71508,7 +71774,9 @@
      "id": "robin-janssen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2357",
@@ -71533,7 +71801,9 @@
      "id": "roel-janssen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2358",
@@ -71608,7 +71878,9 @@
      "id": "rob-jilisen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2361",
@@ -71633,7 +71905,9 @@
      "id": "carl-johansson",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2362",
@@ -71658,7 +71932,9 @@
      "id": "joshua-john",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2363",
@@ -71708,7 +71984,9 @@
      "id": "dave-joosten",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2365",
@@ -71733,7 +72011,9 @@
      "id": "patrick-joosten",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2366",
@@ -71832,7 +72112,9 @@
      "id": "peter-jungschlager",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2370",
@@ -71857,7 +72139,9 @@
      "id": "rob-van-der-kaay",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2371",
@@ -71932,7 +72216,9 @@
      "id": "benito-kemble",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2374",
@@ -71957,7 +72243,9 @@
      "id": "rick-ketting",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2375",
@@ -71982,7 +72270,9 @@
      "id": "kevin-keunen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2376",
@@ -72007,7 +72297,9 @@
      "id": "abdelaziz-khalouta",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2377",
@@ -72032,7 +72324,9 @@
      "id": "robert-klaasen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2378",
@@ -72131,7 +72425,9 @@
      "id": "joep-kluskens",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2382",
@@ -72156,7 +72452,9 @@
      "id": "alfred-knippenberg",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2383",
@@ -72181,7 +72479,9 @@
      "id": "maurice-koenen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2384",
@@ -72206,7 +72506,9 @@
      "id": "leon-de-kogel",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2385",
@@ -72255,7 +72557,9 @@
      "id": "marnix-kolder",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2387",
@@ -72280,7 +72584,9 @@
      "id": "frank-kooiman",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2388",
@@ -72305,7 +72611,9 @@
      "id": "piet-kooiman",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2389",
@@ -72330,7 +72638,9 @@
      "id": "ruud-kool",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2390",
@@ -72406,7 +72716,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2393",
@@ -72455,7 +72767,9 @@
      "id": "michalis-kosidis",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2395",
@@ -72505,7 +72819,9 @@
      "id": "piet-kowcz",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2397",
@@ -72555,7 +72871,9 @@
      "id": "eddy-krieger",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2399",
@@ -72580,7 +72898,9 @@
      "id": "kristofer-kristinsson",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2400",
@@ -72605,7 +72925,9 @@
      "id": "quin-kruijsen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2401",
@@ -72631,7 +72953,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2402",
@@ -72681,7 +73005,9 @@
      "hoofd": true
     }
    ],
-   "draai": 270
+   "draai": 270,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2404",
@@ -72703,8 +73029,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "hay-lamberts",
-     "hoofd": true
+     "id": "hay-lamberts"
     }
    ]
   },
@@ -72755,7 +73080,9 @@
      "id": "michel-langerak",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2407",
@@ -72780,7 +73107,9 @@
      "id": "louis-laros",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2408",
@@ -72805,7 +73134,9 @@
      "id": "robin-lathouwers",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2409",
@@ -72855,7 +73186,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2411",
@@ -72905,7 +73238,9 @@
      "id": "pieter-van-leenders",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2413",
@@ -72930,7 +73265,9 @@
      "id": "niki-leferink",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2414",
@@ -72980,7 +73317,9 @@
      "id": "sander-lenders",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2416",
@@ -73005,7 +73344,9 @@
      "id": "hugo-lenkens",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2417",
@@ -73104,7 +73445,9 @@
      "id": "roel-liefden",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2421",
@@ -73129,7 +73472,9 @@
      "id": "josimar-lima",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2422",
@@ -73154,7 +73499,9 @@
      "id": "edward-linskens",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2423",
@@ -73230,7 +73577,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2426",
@@ -73255,7 +73604,9 @@
      "id": "john-van-loenhout",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2427",
@@ -73280,7 +73631,9 @@
      "id": "robert-loontjens",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2428",
@@ -73305,7 +73658,9 @@
      "id": "heinz-lowin",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2429",
@@ -73354,7 +73709,9 @@
      "id": "luizinho",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2431",
@@ -73379,7 +73736,9 @@
      "id": "zinedine-machach",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2432",
@@ -73404,7 +73763,9 @@
      "id": "barry-maguire",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2433",
@@ -73429,7 +73790,9 @@
      "id": "erik-makaay",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2434",
@@ -73454,7 +73817,9 @@
      "id": "vitalijs-maksimenko",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2435",
@@ -73504,7 +73869,9 @@
      "id": "marilia",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2437",
@@ -73529,7 +73896,9 @@
      "id": "jan-martens",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2438",
@@ -73554,7 +73923,9 @@
      "id": "ben-mbemba",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2439",
@@ -73676,8 +74047,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "cor-de-meulemeester",
-     "hoofd": true
+     "id": "cor-de-meulemeester"
     }
    ]
   },
@@ -73754,7 +74124,9 @@
      "id": "mart-minten",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2447",
@@ -73780,7 +74152,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2448",
@@ -73880,7 +74254,9 @@
      "id": "jeroen-van-moorsel",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2452",
@@ -73902,8 +74278,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "heinz-mostert",
-     "hoofd": true
+     "id": "heinz-mostert"
     }
    ]
   },
@@ -73930,7 +74305,9 @@
      "id": "hans-mulder",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2454",
@@ -73980,7 +74357,9 @@
      "id": "niki-maenpaa",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2456",
@@ -74029,7 +74408,9 @@
      "id": "lennart-nederkoorn",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2458",
@@ -74054,7 +74435,9 @@
      "id": "richard-neudecker",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2459",
@@ -74079,7 +74462,9 @@
      "id": "gianluca-nijholt",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2460",
@@ -74104,7 +74489,9 @@
      "id": "hay-nijholt",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2461",
@@ -74178,7 +74565,9 @@
      "id": "uche-nwofor",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2464",
@@ -74203,7 +74592,9 @@
      "id": "micky-oestreich",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2465",
@@ -74253,7 +74644,9 @@
      "id": "funso-ojo",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2467",
@@ -74278,7 +74671,9 @@
      "id": "chima-onyeike",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2468",
@@ -74304,7 +74699,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2469",
@@ -74380,7 +74777,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2472",
@@ -74405,7 +74804,9 @@
      "id": "eric-orie",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2473",
@@ -74455,7 +74856,9 @@
      "id": "dirk-van-osch",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2475",
@@ -74480,7 +74883,9 @@
      "id": "yuki-otsu",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2476",
@@ -74555,7 +74960,9 @@
      "id": "danny-post",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2479",
@@ -74629,7 +75036,9 @@
      "id": "willem-peeters",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2482",
@@ -74654,7 +75063,9 @@
      "id": "jo-pepels",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2483",
@@ -74704,7 +75115,9 @@
      "id": "milko-pieren",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2485",
@@ -74729,7 +75142,9 @@
      "id": "mario-pique",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2486",
@@ -74754,7 +75169,9 @@
      "id": "melvin-platje",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2487",
@@ -74779,7 +75196,9 @@
      "id": "rik-platvoet",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2488",
@@ -74829,7 +75248,9 @@
      "id": "rene-ponk",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2490",
@@ -74854,7 +75275,9 @@
      "id": "krist-porte",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2491",
@@ -74879,7 +75302,9 @@
      "id": "jerold-promes",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2492",
@@ -74904,7 +75329,9 @@
      "id": "djimmie-van-putten",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2493",
@@ -74929,7 +75356,9 @@
      "id": "jan-van-raalte",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2494",
@@ -74954,7 +75383,9 @@
      "id": "aleksandar-radosavljevic",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2495",
@@ -74979,7 +75410,9 @@
      "id": "prince-rajcomar",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2496",
@@ -75004,7 +75437,9 @@
      "id": "niermel-ramkhelawan",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2497",
@@ -75029,7 +75464,9 @@
      "id": "kaj-ramsteijn",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2498",
@@ -75078,7 +75515,9 @@
      "id": "maurice-rayer",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2500",
@@ -75104,7 +75543,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2501",
@@ -75179,7 +75620,9 @@
      "id": "jules-reimerink",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2504",
@@ -75230,7 +75673,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2506",
@@ -75280,7 +75725,9 @@
      "id": "stan-respen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2508",
@@ -75454,7 +75901,9 @@
      "id": "yahcuroo-roemer",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2515",
@@ -75479,7 +75928,9 @@
      "id": "edgar-van-der-roer",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2516",
@@ -75504,7 +75955,9 @@
      "id": "mitchell-van-rooijen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2517",
@@ -75578,7 +76031,9 @@
      "id": "wiel-rouleaux",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2520",
@@ -75603,7 +76058,9 @@
      "id": "humphrey-rudge",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2521",
@@ -75653,7 +76110,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2523",
@@ -75704,7 +76163,9 @@
      "id": "hamza-samari",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2525",
@@ -75730,7 +76191,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2526",
@@ -75755,7 +76218,9 @@
      "id": "gerrie-schaap",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2527",
@@ -75830,7 +76295,9 @@
      "id": "samuel-scheimann",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2530",
@@ -75852,8 +76319,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "dick-schenkel",
-     "hoofd": true
+     "id": "dick-schenkel"
     }
    ]
   },
@@ -75880,7 +76346,9 @@
      "id": "lukas-schmitz",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2532",
@@ -75905,7 +76373,9 @@
      "id": "remco-schol",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2533",
@@ -75980,7 +76450,9 @@
      "id": "joeri-schroijen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2536",
@@ -76030,7 +76502,9 @@
      "id": "steffen-schafer",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2538",
@@ -76055,7 +76529,9 @@
      "id": "richard-sedlacek",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2539",
@@ -76080,7 +76556,9 @@
      "id": "boy-seijkens",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2540",
@@ -76130,7 +76608,9 @@
      "id": "ralf-seuntjens",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2542",
@@ -76155,7 +76635,9 @@
      "id": "selman-sevinc",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2543",
@@ -76180,7 +76662,9 @@
      "id": "meritan-shabani",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2544",
@@ -76205,7 +76689,9 @@
      "id": "gerald-sibon",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2545",
@@ -76227,8 +76713,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "jeu-sijbers",
-     "hoofd": true
+     "id": "jeu-sijbers"
     }
    ]
   },
@@ -76255,7 +76740,9 @@
      "id": "shaquille-simmons",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2547",
@@ -76305,7 +76792,9 @@
      "id": "jerome-sinclair",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2549",
@@ -76451,8 +76940,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "jenne-smit",
-     "hoofd": true
+     "id": "jenne-smit"
     }
    ]
   },
@@ -76479,7 +76967,9 @@
      "id": "werner-smits",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2556",
@@ -76504,7 +76994,9 @@
      "id": "oswald-snip",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2557",
@@ -76578,7 +77070,9 @@
      "id": "elia-soriano",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2560",
@@ -76603,7 +77097,9 @@
      "id": "bert-spee",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2561",
@@ -76625,8 +77121,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "karl-heinz-spikofski",
-     "hoofd": true
+     "id": "karl-heinz-spikofski"
     }
    ]
   },
@@ -76678,7 +77173,9 @@
      "id": "sem-steijn",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2564",
@@ -76728,7 +77225,9 @@
      "id": "erik-stock",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2566",
@@ -76804,7 +77303,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2569",
@@ -76829,7 +77330,9 @@
      "id": "arjan-swinkels",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2570",
@@ -76903,7 +77406,9 @@
      "id": "jasar-takak",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2573",
@@ -76928,7 +77433,9 @@
      "id": "eric-teeuwen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2574",
@@ -76999,8 +77506,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "jozef-theuws",
-     "hoofd": true
+     "id": "jozef-theuws"
     }
    ]
   },
@@ -77027,7 +77533,9 @@
      "id": "peter-thonen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2578",
@@ -77128,7 +77636,9 @@
      "id": "dylan-timber",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2582",
@@ -77178,7 +77688,9 @@
      "id": "tom-timmermans",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2584",
@@ -77204,7 +77716,9 @@
      "hoofd": true
     }
    ],
-   "draai": 90
+   "draai": 90,
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2585",
@@ -77229,7 +77743,9 @@
      "id": "remco-torken",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2586",
@@ -77303,7 +77819,9 @@
      "id": "balazs-toth",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2589",
@@ -77378,7 +77896,9 @@
      "id": "robin-udegbe",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2592",
@@ -77403,7 +77923,9 @@
      "id": "lars-unnerstall",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2593",
@@ -77425,8 +77947,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "stan-valckx",
-     "hoofd": true
+     "id": "stan-valckx"
     }
    ]
   },
@@ -77453,7 +77974,9 @@
      "id": "marcos-vampeta",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2595",
@@ -77478,7 +78001,9 @@
      "id": "erwin-vanderbroeck",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2596",
@@ -77528,7 +78053,9 @@
      "id": "nick-venema",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2598",
@@ -77553,7 +78080,9 @@
      "id": "stefan-venetiaan",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2599",
@@ -77650,8 +78179,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "jan-verbong",
-     "hoofd": true
+     "id": "jan-verbong"
     }
    ]
   },
@@ -77776,7 +78304,9 @@
      "id": "jac-verheijden",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2608",
@@ -77801,7 +78331,9 @@
      "id": "thijme-verheijen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2609",
@@ -77826,7 +78358,9 @@
      "id": "wim-verhoeven",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2610",
@@ -77975,7 +78509,9 @@
      "id": "joost-volmer",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2616",
@@ -78000,7 +78536,9 @@
      "id": "ramon-voorn",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2617",
@@ -78100,7 +78638,9 @@
      "id": "dario-vujicevic",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2621",
@@ -78125,7 +78665,9 @@
      "id": "ardon-de-waard",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2622",
@@ -78150,7 +78692,9 @@
      "id": "jac-weeres",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2623",
@@ -78197,8 +78741,7 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "albert-van-der-weide",
-     "hoofd": true
+     "id": "albert-van-der-weide"
     }
    ]
   },
@@ -78225,7 +78768,9 @@
      "id": "wim-weijs",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2626",
@@ -78250,7 +78795,9 @@
      "id": "bas-wijnen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2627",
@@ -78324,7 +78871,9 @@
      "id": "robert-willemse",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2630",
@@ -78349,7 +78898,9 @@
      "id": "ian-wimmer",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2631",
@@ -78399,7 +78950,9 @@
      "id": "koen-wins",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2633",
@@ -78449,7 +79002,9 @@
      "id": "mendel-witzenhausen",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2635",
@@ -78474,7 +79029,9 @@
      "id": "john-de-wolf",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2636",
@@ -78499,7 +79056,9 @@
      "id": "erwin-wolter",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2637",
@@ -78549,7 +79108,9 @@
      "id": "randy-wolters",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2639",
@@ -78574,7 +79135,9 @@
      "id": "ozcan-yasar",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2640",
@@ -78673,7 +79236,9 @@
      "id": "rob-zegers",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2644",
@@ -78698,7 +79263,9 @@
      "id": "lukas-zima",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2645",
@@ -78723,7 +79290,9 @@
      "id": "ludwig-zorgvliet",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2646",
@@ -78748,7 +79317,9 @@
      "id": "dennis-van-der-zwan",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2647",
@@ -78773,7 +79344,9 @@
      "id": "hans-de-koning",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2648",
@@ -78798,7 +79371,9 @@
      "id": "robert-maaskant",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2649",
@@ -78871,7 +79446,9 @@
      "id": "thomas-bruns",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2652",
@@ -78896,7 +79473,9 @@
      "id": "lee-cattermole",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2653",
@@ -78921,7 +79500,9 @@
      "id": "oussama-darfalou",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2654",
@@ -78946,7 +79527,9 @@
      "id": "roy-gelmi",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2655",
@@ -78971,7 +79554,9 @@
      "id": "tobias-pachonik",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2656",
@@ -78996,7 +79581,9 @@
      "id": "elias-sierra",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2657",
@@ -79021,7 +79608,9 @@
      "id": "haji-wright",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2658",
@@ -79046,7 +79635,9 @@
      "id": "john-yeboah",
      "hoofd": true
     }
-   ]
+   ],
+   "status": "offline",
+   "notitie": "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken."
   },
   {
    "id": "b2659",
@@ -95850,7 +96441,8 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "jan-van-den-heuvel"
+     "id": "jan-van-den-heuvel",
+     "hoofd": true
     }
    ],
    "opslag": "r2",
@@ -95923,7 +96515,8 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "jeu-sijbers"
+     "id": "jeu-sijbers",
+     "hoofd": true
     }
    ],
    "opslag": "r2",
@@ -95971,7 +96564,8 @@
    "koppelingen": [
     {
      "type": "persoon",
-     "id": "piet-gubbels"
+     "id": "piet-gubbels",
+     "hoofd": true
     }
    ],
    "opslag": "r2",

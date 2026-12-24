@@ -2376,6 +2376,23 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Minder profielfoto's van de oude historiesite** (24-12-2026, besluit Dave, met correctie: niet de 153 maar de 297 offline). Telling
+  nagerekend op `site/beelden.json` → `hoofd.persoon`: 595 profielfoto's, 480 van de historiesite; daarvan 30 met een ander los portret,
+  153 alleen op groeps-/wedstrijdfoto's, 297 zonder ander beeld (klopt).
+  - **23 vervangen** (`hoofd` naar het andere portret, historiesite-portret blijft extra beeld): Gemeentearchief (Baan, Sprengers,
+    Aarnseth, Bish, Van Dinter, Erkens, Van den Hurk, Lamberts, De Meulemeester, Mostert, Smit, Spikofski, Theuws), 1954-bladen (Gubbels,
+    Van den Heuvel, Sijbers), Delpher (Don Burhenne, Schenkel), VI-poster (Heijnen, Verbong), privécollectie, al gepubliceerd (Nijssen,
+    Valckx, Van der Weide). Niet vervangen (7): Rayer en Trost (alleen nog een historiesite-portret), Vergoossen (twee personen),
+    Koopal (interview), Monnée (sfeerfoto in De Koel), Orval (huldiging), Vieten (indianendorp): hun historiesite-portret blijft online.
+  - **297 offline**: nieuwe status `offline` (vastgelegd in `docs/BEELDEN.md`; `build_beelden.py`: wel alle controles, niet publiceren,
+    niet in de index; aantal in de bouwregel). Notitie "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken." Niets van R2
+    verwijderd; terugzetten = `status` weghalen. Profielfoto's nu 298.
+  - **Uitsneden voor de 153: niet gedaan, geblokkeerd.** De beelden staan op R2 en `beeld.goodoldvenlo.nl` is vanuit deze sessie niet
+    bereikbaar (proxy: host niet toegestaan); zonder de groepsfoto's kan ik niet knippen of beoordelen. 146 van hen hebben een koppeling
+    met `positie` (kandidaat). Hun historiesite-portret blijft online (correctie Dave).
+  - **Lijst**: `docs/PROFIELFOTOS.md`, gegenereerd door `pipeline/beelden/profielfotos_lijst.py`: vervangen (61, incl. eerdere
+    vervangingen zoals de clubfotograaf-portretten), zoeklijst offline (297, naam/rol/seizoenen), groepsfoto (158, met beelden en
+    positie), overig (2).
 - **PSV-logo 1917 (Philips-sport) met witte cirkel** (22-12-2026, besluit Dave): `site/logos/psv-1917.png` (zelfde naam, nu 329×329) heeft
   een effen witte cirkel achter het zwarte embleem (buitenrand + 5 px), transparant daarbuiten; tekening ongewijzigd. Notitie bij de periode
   in `pipeline/clublogos.json`. `psv-1933.png` en `psv-1982.png` op donkere achtergrond bekeken: goed leesbaar, niets veranderd.
@@ -2785,6 +2802,8 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
+- **Uitsneden profielfoto's (153 personen op groeps-/wedstrijdfoto's):** wacht op toegang tot `beeld.goodoldvenlo.nl` (of de
+  bestanden lokaal); kandidaten met positie in `docs/PROFIELFOTOS.md`, deel 3.
 - **Dave – overige namen op `b3311`** (Ferencváros – VVV, 28-5-1978): gekoppeld zijn Ger van Rosmalen, Mikan Jovanovic, Eddy Sobczak en
   Piet Pala (zie *Af*). Nog zonder naam: staand 1e, 4e, 5e en 6e van links, gehurkt 1e, 2e en 4e van links (opstelling volgens de data verder:
   Franken, Hermans, Nijssen, Van der Weide, Hilkes, De Jonge, Janssen, wissel Bothmer). Ger van Rosmalen is bevestigd (22-12-2026); alleen "staand" is aangenomen.
