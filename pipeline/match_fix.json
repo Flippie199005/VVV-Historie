@@ -12810,5 +12810,3316 @@
    "tr": "staf"
   },
   "_bron": "Wikipedia (VVV-Venlo in het seizoen 2026/27) en een Instagram-bericht, opgegeven door de beheerder 24-12-2026 (niet gelezen). Geen opstelling of makers."
+ },
+ "1985-08-21|FC Utrecht": {
+  "ev": [
+   {
+    "m": "74",
+    "p": "Jan Wouters",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "78",
+    "p": "Gert Kruys",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "75",
+    "p": "Jan Wouters",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "78",
+    "p": "Gert Kruys",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: Limburgsch Dagblad, Leeuwarder Courant, De Volkskrant, Het Parool, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Jan Wouters 75'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1985-10-05|MVV Maastricht": {
+  "ev": [
+   {
+    "m": "3",
+    "p": "Søren Busk",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "8",
+    "p": "Huub Smeets",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "60",
+    "p": "Arie van Staveren",
+    "s": [
+     3,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "90",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Guido Kopp"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "3",
+    "p": "Søren Busk",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "8",
+    "p": "Huub Smeets",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "60",
+    "p": "Arie van Staveren",
+    "s": [
+     3,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "89",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Guido Kopp"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, voetbal.com: Limburgsch Dagblad, voetbal.com), regel doelpuntminuten (AFSPRAKEN); was: Guido Kopp 89'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1985-12-22|FC Utrecht": {
+  "ev": [
+   {
+    "m": "21",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Peter Corbijn"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "20",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Peter Corbijn"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: Limburgsch Dagblad, Leeuwarder Courant, De Volkskrant, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Peter Corbijn 20'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1986-04-27|FC Groningen": {
+  "ev": [
+   {
+    "m": "8",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   },
+   {
+    "m": "16",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Edwin van Berge Henegouwen"
+   },
+   {
+    "m": "32",
+    "p": "Paul Mason",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "36",
+    "p": "Ron van den Berg",
+    "s": [
+     2,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "51",
+    "p": "Johan de Kock",
+    "s": [
+     3,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "51",
+    "s": [
+     3,
+     3
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   },
+   {
+    "m": "64",
+    "s": [
+     3,
+     4
+    ],
+    "v": 1,
+    "pn": "Chris Burhenne"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "8",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   },
+   {
+    "m": "16",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Edwin van Berge Henegouwen"
+   },
+   {
+    "m": "33",
+    "p": "Paul Mason",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "35",
+    "p": "Ron van den Berg",
+    "s": [
+     2,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "51",
+    "p": "Johan de Kock",
+    "s": [
+     3,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "51",
+    "s": [
+     3,
+     3
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   },
+   {
+    "m": "64",
+    "s": [
+     3,
+     4
+    ],
+    "v": 1,
+    "pn": "Chris Burhenne"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau, voetbal.com: Limburgsch Dagblad, Leeuwarder Courant, De Volkskrant, NRC Handelsblad, voetbal.com), regel doelpuntminuten (AFSPRAKEN); was: Paul Mason 33', Ron van den Berg 35'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1986-11-28|Feyenoord": {
+  "ev": [
+   {
+    "m": "17",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Norbert Ringels"
+   },
+   {
+    "m": "21",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Ger van Rosmalen"
+   },
+   {
+    "m": "58",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "17",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Norbert Ringels"
+   },
+   {
+    "m": "21",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Ger van Rosmalen"
+   },
+   {
+    "m": "59",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: Limburgsch Dagblad, De Volkskrant, Algemeen Dagblad, Het Parool), regel doelpuntminuten (AFSPRAKEN); was: John Lammers 59'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1987-04-11|Fortuna Sittard": {
+  "ev": [
+   {
+    "m": "67",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "76",
+    "p": "Sigi Lens",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "66",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "75",
+    "p": "Sigi Lens",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: Limburgsch Dagblad, De Volkskrant, Leeuwarder Courant, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Jos Luhukay 66', Sigi Lens 75'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1987-10-31|Fortuna Sittard": {
+  "ev": [
+   {
+    "m": "40",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "85",
+    "p": "Anne Evers",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "41",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "85",
+    "p": "Anne Evers",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Leeuwarder Courant, Algemeen Dagblad), regel doelpuntminuten (AFSPRAKEN); was: John Lammers 41'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1987-12-18|PEC Zwolle": {
+  "ev": [
+   {
+    "m": "7",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "René Eijer"
+   },
+   {
+    "m": "47",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "53",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "65",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Frank Berghuis"
+   },
+   {
+    "m": "80",
+    "s": [
+     5,
+     0
+    ],
+    "v": 1,
+    "pn": "René Eijer"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "7",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "René Eijer"
+   },
+   {
+    "m": "46",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "53",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "65",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Frank Berghuis"
+   },
+   {
+    "m": "79",
+    "s": [
+     5,
+     0
+    ],
+    "v": 1,
+    "pn": "René Eijer"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Jos Luhukay 46', René Eijer 79'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1988-03-05|PSV": {
+  "ev": [
+   {
+    "m": "32",
+    "p": "Eric Viscaal",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "45",
+    "p": "Eric Viscaal",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "48",
+    "p": "Eric Viscaal",
+    "s": [
+     3,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "63",
+    "p": "Eric Viscaal",
+    "s": [
+     4,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "73",
+    "p": "Ronald Koeman",
+    "s": [
+     5,
+     0
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "31",
+    "p": "Eric Viscaal",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "44",
+    "p": "Eric Viscaal",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "48",
+    "p": "Eric Viscaal",
+    "s": [
+     3,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "63",
+    "p": "Eric Viscaal",
+    "s": [
+     4,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "72",
+    "p": "Ronald Koeman",
+    "s": [
+     5,
+     0
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Leeuwarder Courant, Algemeen Dagblad, Limburgsch Dagblad), regel doelpuntminuten (AFSPRAKEN); was: Eric Viscaal 31', Eric Viscaal 44', Ronald Koeman 72'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1988-04-04|Fortuna Sittard": {
+  "ev": [
+   {
+    "m": "1",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Raymond Libregts"
+   },
+   {
+    "m": "52",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "57",
+    "s": [
+     3,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Remy Reynierse"
+   },
+   {
+    "m": "78",
+    "p": "Wim Koevermans",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "1",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Raymond Libregts"
+   },
+   {
+    "m": "53",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "57",
+    "s": [
+     3,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Remy Reynierse"
+   },
+   {
+    "m": "78",
+    "p": "Wim Koevermans",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Leeuwarder Courant, Het Vrije Volk), regel doelpuntminuten (AFSPRAKEN); was: Jos Luhukay 53'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1988-05-01|Feyenoord": {
+  "ev": [
+   {
+    "m": "67",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Guy François"
+   },
+   {
+    "m": "85",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "65",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Guy François"
+   },
+   {
+    "m": "82",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Guy François 65', John Lammers 82'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1988-11-06|FC Den Bosch": {
+  "ev": [
+   {
+    "m": "24",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   },
+   {
+    "m": "32",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Bert Verhagen"
+   },
+   {
+    "m": "45",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Danny Hoekman"
+   },
+   {
+    "m": "50",
+    "s": [
+     0,
+     4
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "78",
+    "p": "Martin van Duren",
+    "s": [
+     1,
+     4
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "24",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   },
+   {
+    "m": "32",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Bert Verhagen"
+   },
+   {
+    "m": "45",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Danny Hoekman"
+   },
+   {
+    "m": "50",
+    "s": [
+     0,
+     4
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "77",
+    "p": "Martin van Duren",
+    "s": [
+     1,
+     4
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau, voetbal.com: De Volkskrant, Leeuwarder Courant, Algemeen Dagblad, Het Vrije Volk, voetbal.com), regel doelpuntminuten (AFSPRAKEN); was: Martin van Duren 77'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1989-05-15|PEC Zwolle": {
+  "ev": [
+   {
+    "m": "10",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "16",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Gerrie Slagboom"
+   },
+   {
+    "m": "29",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Edwin van Berge Henegouwen"
+   },
+   {
+    "m": "39",
+    "p": "Gert-Peter de Gunst",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "45",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "49",
+    "p": "Jerry Cooke",
+    "s": [
+     4,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "51",
+    "s": [
+     5,
+     2
+    ],
+    "v": 1,
+    "pn": "Harold Derix"
+   },
+   {
+    "m": "76",
+    "s": [
+     6,
+     2
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "10",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "16",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Gerrie Slagboom"
+   },
+   {
+    "m": "30",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Edwin van Berge Henegouwen"
+   },
+   {
+    "m": "39",
+    "p": "Gert-Peter de Gunst",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "45",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "49",
+    "p": "Jerry Cooke",
+    "s": [
+     4,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "51",
+    "s": [
+     5,
+     2
+    ],
+    "v": 1,
+    "pn": "Harold Derix"
+   },
+   {
+    "m": "80",
+    "s": [
+     6,
+     2
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Nieuwsblad van het Noorden, Het Vrije Volk, Algemeen Dagblad), regel doelpuntminuten (AFSPRAKEN); was: Edwin van Berge Henegouwen 30', Earnest Stewart 80'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1989-08-26|AZ": {
+  "ev": [
+   {
+    "m": "8",
+    "p": "Martin van Ophuizen",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "9",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   },
+   {
+    "m": "21",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "34",
+    "p": "Dennis den Turk",
+    "s": [
+     2,
+     2
+    ],
+    "f": "pen",
+    "v": 0
+   },
+   {
+    "m": "50",
+    "s": [
+     3,
+     2
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "57",
+    "p": "Phillip Cocu",
+    "s": [
+     3,
+     3
+    ],
+    "v": 0
+   },
+   {
+    "m": "73",
+    "s": [
+     4,
+     3
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "8",
+    "p": "Martin van Ophuizen",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "19",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   },
+   {
+    "m": "21",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "34",
+    "p": "Dennis den Turk",
+    "s": [
+     2,
+     2
+    ],
+    "f": "pen",
+    "v": 0
+   },
+   {
+    "m": "50",
+    "s": [
+     3,
+     2
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "57",
+    "p": "Phillip Cocu",
+    "s": [
+     3,
+     3
+    ],
+    "v": 0
+   },
+   {
+    "m": "73",
+    "s": [
+     4,
+     3
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Het Vrije Volk, Nieuwsblad van het Noorden, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Earnest Stewart 19'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1989-09-16|Heracles Almelo": {
+  "ev": [
+   {
+    "m": "34",
+    "p": "Evert Bleuming",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "55",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Jos Rutten"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "35",
+    "p": "Evert Bleuming",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "55",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Jos Rutten"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Het Vrije Volk, Nieuwsblad van het Noorden, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Evert Bleuming 35'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1989-09-30|Helmond Sport": {
+  "ev": [
+   {
+    "m": "6",
+    "p": "Ger Schuman",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "33",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Jos Rutten"
+   },
+   {
+    "m": "62",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   },
+   {
+    "m": "68",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   },
+   {
+    "m": "90",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "6",
+    "p": "Ger Schuman",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "34",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Jos Rutten"
+   },
+   {
+    "m": "62",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   },
+   {
+    "m": "69",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   },
+   {
+    "m": "90",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: Nieuwsblad van het Noorden, De Volkskrant, Het Vrije Volk, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Jos Rutten 34', Earnest Stewart 69'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1989-10-07|FC Dordrecht": {
+  "ev": [
+   {
+    "m": "71",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "76",
+    "p": "Wilco van Haren",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "79",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Marcel Peters"
+   },
+   {
+    "m": "90",
+    "p": "Johan van Bijsterveld",
+    "s": [
+     2,
+     2
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "70",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "76",
+    "p": "Wilco van Haren",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "80",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Marcel Peters"
+   },
+   {
+    "m": "89",
+    "p": "Johan van Bijsterveld",
+    "s": [
+     2,
+     2
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Nieuwsblad van het Noorden, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Jeroen Boere 70', Marcel Peters 80', Johan van Bijsterveld 89'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1989-12-02|RBC Roosendaal": {
+  "ev": [
+   {
+    "m": "20",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Marcel Peters"
+   },
+   {
+    "m": "49",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Toine van Mierlo"
+   },
+   {
+    "m": "66",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Marcel Peters"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "21",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Marcel Peters"
+   },
+   {
+    "m": "50",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Toine van Mierlo"
+   },
+   {
+    "m": "67",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Marcel Peters"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Algemeen Dagblad, Het Vrije Volk), regel doelpuntminuten (AFSPRAKEN); was: Marcel Peters 21', Toine van Mierlo 50', Marcel Peters 67'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1989-12-16|Telstar": {
+  "ev": [
+   {
+    "m": "64",
+    "p": "Walter Smak",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "75",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Harold Derix"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "64",
+    "p": "Walter Smak",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "74",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Harold Derix"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Algemeen Dagblad, Het Vrije Volk, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Harold Derix 74'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-01-13|Telstar": {
+  "ev": [
+   {
+    "m": "13",
+    "p": "Bert van Duijvenbode",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "18",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Jos Rutten"
+   },
+   {
+    "m": "23",
+    "p": "Walter Smak",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "30",
+    "s": [
+     2,
+     2
+    ],
+    "v": 1,
+    "pn": "Juno Verberne"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "13",
+    "p": "Bert van Duijvenbode",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "18",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Jos Rutten"
+   },
+   {
+    "m": "24",
+    "p": "Walter Smak",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "31",
+    "s": [
+     2,
+     2
+    ],
+    "v": 1,
+    "pn": "Juno Verberne"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Algemeen Dagblad, Het Vrije Volk, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Walter Smak 24', Juno Verberne 31'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-01-27|SC Veendam": {
+  "ev": [
+   {
+    "m": "35",
+    "p": "Joop Gall",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "68",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "33",
+    "p": "Joop Gall",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "68",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Algemeen Dagblad, Het Vrije Volk, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Joop Gall 33'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-03-17|Heracles Almelo": {
+  "ev": [
+   {
+    "m": "57",
+    "p": "Folkert Velten",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "66",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   },
+   {
+    "m": "85",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Frank van Straalen"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "57",
+    "p": "Folkert Velten",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "66",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   },
+   {
+    "m": "80",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Frank van Straalen"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Algemeen Dagblad, Het Vrije Volk, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Frank van Straalen 80'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-04-07|FC Eindhoven": {
+  "ev": [
+   {
+    "m": "53",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "70",
+    "p": "Peter Alkemade",
+    "s": [
+     1,
+     1
+    ],
+    "f": "pen",
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "54",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "72",
+    "p": "Peter Alkemade",
+    "s": [
+     1,
+     1
+    ],
+    "f": "pen",
+    "v": 0
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Algemeen Dagblad, Het Vrije Volk), regel doelpuntminuten (AFSPRAKEN); was: Jay Driessen 54', Peter Alkemade 72'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-05-05|De Graafschap": {
+  "ev": [
+   {
+    "m": "14",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   },
+   {
+    "m": "45",
+    "p": "Wim van Brenk",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "47",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Marc Korsten"
+   },
+   {
+    "m": "71",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Toine van Mierlo"
+   },
+   {
+    "m": "85",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "12",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   },
+   {
+    "m": "45",
+    "p": "Wim van Brenk",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "47",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Marc Korsten"
+   },
+   {
+    "m": "71",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Toine van Mierlo"
+   },
+   {
+    "m": "85",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Frans Nijssen"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Algemeen Dagblad, Het Vrije Volk, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Earnest Stewart 12'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-08-18|FC Eindhoven": {
+  "ev": [
+   {
+    "m": "37",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "46",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "85",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Niels Gerestein"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "36",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "47",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "86",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Niels Gerestein"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Algemeen Dagblad, Het Vrije Volk, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Jay Driessen 36', Jay Driessen 47', Niels Gerestein 86'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-08-22|SC Cambuur": {
+  "ev": [
+   {
+    "m": "9",
+    "s": [
+     1,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Jos Rutten"
+   },
+   {
+    "m": "60",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "61",
+    "p": "Marcel Keizer",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "89",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "9",
+    "s": [
+     1,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Jos Rutten"
+   },
+   {
+    "m": "60",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "61",
+    "p": "Marcel Keizer",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "90",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: Algemeen Dagblad, Het Vrije Volk, Nieuwsblad van het Noorden, De Telegraaf), regel doelpuntminuten (AFSPRAKEN); was: Jay Driessen 90'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-08-25|Haarlem": {
+  "ev": [
+   {
+    "m": "6",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "25",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "54",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Mart Minten"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "7",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "26",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "51",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Mart Minten"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Algemeen Dagblad, Het Vrije Volk, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Jeroen Boere 7', Jay Driessen 26', Mart Minten 51'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-09-22|FC Wageningen": {
+  "ev": [
+   {
+    "m": "32",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   },
+   {
+    "m": "47",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "60",
+    "p": "Jan Oosterhuis",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "89",
+    "s": [
+     3,
+     1
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Jos van Aerts"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "32",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   },
+   {
+    "m": "47",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "61",
+    "p": "Jan Oosterhuis",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "90",
+    "s": [
+     3,
+     1
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Jos van Aerts"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Algemeen Dagblad, Het Vrije Volk, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Jan Oosterhuis 61', Jos van Aerts 90'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-10-10|Helmond Sport": {
+  "ev": [
+   {
+    "m": "17",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Paul Janssen"
+   },
+   {
+    "m": "83",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   },
+   {
+    "m": "86",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Paul Janssen"
+   },
+   {
+    "m": "90",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Werner Smits"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "18",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Paul Janssen"
+   },
+   {
+    "m": "83",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   },
+   {
+    "m": "86",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Paul Janssen"
+   },
+   {
+    "m": "90",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Werner Smits"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: Algemeen Dagblad, Het Vrije Volk, Nieuwsblad van het Noorden, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Paul Janssen 18'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-10-20|SC Veendam": {
+  "ev": [
+   {
+    "m": "77",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "90",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Stefan Venetiaan"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "77",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "89",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Stefan Venetiaan"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Algemeen Dagblad, Het Vrije Volk, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Stefan Venetiaan 89'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-10-27|Telstar": {
+  "ev": [
+   {
+    "m": "18",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Stefan Venetiaan"
+   },
+   {
+    "m": "82",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "19",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Stefan Venetiaan"
+   },
+   {
+    "m": "82",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Algemeen Dagblad, Het Vrije Volk, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Stefan Venetiaan 19'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-11-11|FC Den Bosch": {
+  "ev": [
+   {
+    "m": "26",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Juno Verberne"
+   },
+   {
+    "m": "43",
+    "p": "Ad van de Wiel",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "80",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "26",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Juno Verberne"
+   },
+   {
+    "m": "41",
+    "p": "Ad van de Wiel",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "80",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Frank Verbeek"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, persbureau: De Volkskrant, Algemeen Dagblad, Het Vrije Volk, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Ad van de Wiel 41'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-12-04|FC Dordrecht": {
+  "ev": [
+   {
+    "m": "14",
+    "p": "Romeo Wouden",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "21",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Niels Gerestein"
+   },
+   {
+    "m": "24",
+    "p": "Michel Langerak",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "43",
+    "p": "Romeo Wouden",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "67",
+    "p": "Romeo Wouden",
+    "s": [
+     4,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "70",
+    "p": "Johan Molenaar",
+    "s": [
+     5,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "72",
+    "p": "Ries Fok",
+    "s": [
+     6,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "85",
+    "s": [
+     6,
+     2
+    ],
+    "v": 1,
+    "pn": "Jos van Aerts"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "12",
+    "p": "Romeo Wouden",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "19",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Niels Gerestein"
+   },
+   {
+    "m": "22",
+    "p": "Michel Langerak",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "41",
+    "p": "Romeo Wouden",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "66",
+    "p": "Romeo Wouden",
+    "s": [
+     4,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "69",
+    "p": "Johan Molenaar",
+    "s": [
+     5,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "71",
+    "p": "Ries Fok",
+    "s": [
+     6,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "85",
+    "s": [
+     6,
+     2
+    ],
+    "v": 1,
+    "pn": "Jos van Aerts"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Algemeen Dagblad, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Romeo Wouden 12', Niels Gerestein 19', Michel Langerak 22', Romeo Wouden 41', Romeo Wouden 66', Johan Molenaar 69', Ries Fok 71'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1990-12-22|Helmond Sport": {
+  "ev": [
+   {
+    "m": "13",
+    "p": "Geert Braem",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "25",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "67",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Mart Minten"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "16",
+    "p": "Geert Braem",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "26",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "67",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Mart Minten"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Het Vrije Volk, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Geert Braem 16', Maurice Graef 26'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1991-01-13|RBC Roosendaal": {
+  "ev": [
+   {
+    "m": "2",
+    "p": "Pierre van Hooijdonk",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "9",
+    "p": "Saeed Janfada",
+    "s": [
+     0,
+     2
+    ],
+    "f": "ed",
+    "v": 0
+   },
+   {
+    "m": "50",
+    "p": "Gerard Meijer",
+    "s": [
+     0,
+     3
+    ],
+    "v": 0
+   },
+   {
+    "m": "80",
+    "s": [
+     1,
+     3
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "85",
+    "s": [
+     2,
+     3
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "2",
+    "p": "Pierre van Hooijdonk",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "9",
+    "p": "Saeed Janfada",
+    "s": [
+     0,
+     2
+    ],
+    "f": "ed",
+    "v": 0
+   },
+   {
+    "m": "50",
+    "p": "Gerard Meijer",
+    "s": [
+     0,
+     3
+    ],
+    "v": 0
+   },
+   {
+    "m": "81",
+    "s": [
+     1,
+     3
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "86",
+    "s": [
+     2,
+     3
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Nieuwsblad van het Noorden, De Telegraaf), regel doelpuntminuten (AFSPRAKEN); was: Jeroen Boere 81', Jay Driessen 86'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1991-03-16|Go Ahead Eagles": {
+  "ev": [
+   {
+    "m": "25",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Erwin Vanderbroeck"
+   },
+   {
+    "m": "52",
+    "p": "Mario Piqué",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "73",
+    "p": "Harry Buisman",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "26",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Erwin Vanderbroeck"
+   },
+   {
+    "m": "53",
+    "p": "Mario Piqué",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "74",
+    "p": "Harry Buisman",
+    "s": [
+     1,
+     2
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Algemeen Dagblad, Het Vrije Volk), regel doelpuntminuten (AFSPRAKEN); was: Erwin Vanderbroeck 26', Mario Piqué 53', Harry Buisman 74'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1991-03-23|FC Wageningen": {
+  "ev": [
+   {
+    "m": "41",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Stefan Venetiaan"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "40",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Stefan Venetiaan"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Het Vrije Volk, Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Algemeen Dagblad, Het Vrije Volk), regel doelpuntminuten (AFSPRAKEN); was: Stefan Venetiaan 40'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1991-04-09|Haarlem": {
+  "ev": [
+   {
+    "m": "36",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "38",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "89",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Erwin Vanderbroeck"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "34",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "38",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "90",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Erwin Vanderbroeck"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Algemeen Dagblad, De Telegraaf), regel doelpuntminuten (AFSPRAKEN); was: Jay Driessen 34', Erwin Vanderbroeck 90'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1991-09-04|FC Volendam": {
+  "ev": [
+   {
+    "m": "35",
+    "p": "John Clayton",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "36",
+    "p": "John Clayton",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Algemeen Dagblad, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: John Clayton 36'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1991-09-28|FC Groningen": {
+  "ev": [
+   {
+    "m": "4",
+    "p": "Hennie Meijer",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "14",
+    "p": "Hennie Meijer",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "21",
+    "s": [
+     1,
+     2
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Jos Rutten"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "4",
+    "p": "Hennie Meijer",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "13",
+    "p": "Hennie Meijer",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "21",
+    "s": [
+     1,
+     2
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Jos Rutten"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Algemeen Dagblad, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Hennie Meijer 13'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1992-01-18|FC Volendam": {
+  "ev": [
+   {
+    "m": "46",
+    "p": "Johan Steur",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "47",
+    "p": "Johan Steur",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Algemeen Dagblad, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Johan Steur 47'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1992-09-12|Telstar": {
+  "ev": [
+   {
+    "m": "51",
+    "p": "Arjan de Zeeuw",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "63",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "73",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Louis Laros"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "51",
+    "p": "Arjan de Zeeuw",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "63",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "72",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Louis Laros"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Algemeen Dagblad, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Louis Laros 72'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1993-04-17|SC Veendam": {
+  "ev": [
+   {
+    "m": "18",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Tijjani Babangida"
+   },
+   {
+    "m": "50",
+    "p": "Willem Brouwer",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "81",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "19",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Tijjani Babangida"
+   },
+   {
+    "m": "50",
+    "p": "Willem Brouwer",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "83",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Algemeen Dagblad, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Tijjani Babangida 19', Maurice Graef 83'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1993-09-08|Go Ahead Eagles": {
+  "ev": [
+   {
+    "m": "29",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Remco Torken"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "39",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Remco Torken"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Algemeen Dagblad, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Remco Torken 39'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1993-12-12|RKC Waalwijk": {
+  "ev": [
+   {
+    "m": "5",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Juno Verberne"
+   },
+   {
+    "m": "13",
+    "p": "Marco Boogers",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "73",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Saeed Janfada"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "6",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Juno Verberne"
+   },
+   {
+    "m": "15",
+    "p": "Marco Boogers",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "73",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Saeed Janfada"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Algemeen Dagblad, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Juno Verberne 6', Marco Boogers 15'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1994-01-30|FC Volendam": {
+  "ev": [
+   {
+    "m": "64",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "69",
+    "p": "Alex Pastoor",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "63",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "66",
+    "p": "Alex Pastoor",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Nieuwsblad van het Noorden, Leeuwarder Courant), regel doelpuntminuten (AFSPRAKEN); was: Maurice Graef 63', Alex Pastoor 66'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "1994-04-17|FC Utrecht": {
+  "ev": [
+   {
+    "m": "4",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "43",
+    "p": "Robert Roest",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "45",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "50",
+    "s": [
+     1,
+     3
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "90",
+    "p": "Marcel van der Net",
+    "s": [
+     2,
+     3
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "8",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "41",
+    "p": "Robert Roest",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "45",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "53",
+    "s": [
+     1,
+     3
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "89",
+    "p": "Marcel van der Net",
+    "s": [
+     2,
+     3
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (Limburgsch Dagblad, persbureau: De Volkskrant, Limburgsch Dagblad, Algemeen Dagblad, Nieuwsblad van het Noorden), regel doelpuntminuten (AFSPRAKEN); was: Maurice Graef 8', Robert Roest 41', Maurice Graef 53', Marcel van der Net 89'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "2006-01-13|Helmond Sport": {
+  "ev": [
+   {
+    "m": "71",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Luwamo Garcia"
+   },
+   {
+    "m": "90",
+    "p": "Sandro Calabro",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "72",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Luwamo Garcia"
+   },
+   {
+    "m": "90",
+    "p": "Sandro Calabro",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (RSSSF, voetbal.com: RSSSF, voetbal.com), regel doelpuntminuten (AFSPRAKEN); was: Luwamo Garcia 72'; onderzoek 24-12-2026 (docs/antwoorden)"
+ },
+ "2006-04-07|Go Ahead Eagles": {
+  "ev": [
+   {
+    "m": "40",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Frank van Kouwen"
+   },
+   {
+    "m": "50",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Willem Janssen"
+   },
+   {
+    "m": "82",
+    "p": "Luizinho",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "-- Luizinho"
+   }
+  ],
+  "_minuten_ev_voor": [
+   {
+    "m": "40",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Frank van Kouwen"
+   },
+   {
+    "m": "49",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Willem Janssen"
+   },
+   {
+    "m": "82",
+    "p": "Luizinho",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "-- Luizinho"
+   }
+  ],
+  "_minuten_bron": "Doelpuntminuten volgens twee onafhankelijke herkomsten (RSSSF, voetbal.com: RSSSF, voetbal.com), regel doelpuntminuten (AFSPRAKEN); was: Willem Janssen 49'; onderzoek 24-12-2026 (docs/antwoorden)"
  }
 }

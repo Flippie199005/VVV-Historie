@@ -1,6 +1,6 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-24",
+ "peildatum": "2026-12-25",
  "gebouwd_met": "2026-12-24",
  "club": {
   "oprichting": "1903-02-07",
@@ -177,7 +177,7 @@
    "jaren": 55,
    "rol": "speler",
    "wedstrijden": 118,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "ed-derix",
@@ -186,7 +186,7 @@
    "jaren": 81,
    "rol": "speler",
    "wedstrijden": 12,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "roy-heesen",
@@ -195,7 +195,7 @@
    "jaren": 34,
    "rol": "speler",
    "wedstrijden": 2,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "raymond-libregts",
@@ -204,7 +204,7 @@
    "jaren": 62,
    "rol": "speler",
    "wedstrijden": 83,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "heinz-lowin",
@@ -214,7 +214,7 @@
    "rol": "speler",
    "overleden": true,
    "wedstrijden": 50,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "leo-snijders",
@@ -224,7 +224,7 @@
    "rol": "speler",
    "overleden": true,
    "wedstrijden": 33,
-   "dag": "morgen"
+   "dag": "vandaag"
   },
   {
    "id": "ton-lokhoff",
@@ -232,6 +232,16 @@
    "d": "2026-12-25",
    "jaren": 67,
    "rol": "trainer",
+   "dag": "vandaag"
+  },
+  {
+   "id": "piet-vossen",
+   "naam": "Piet Vossen",
+   "d": "2026-12-26",
+   "jaren": 79,
+   "rol": "speler",
+   "overleden": true,
+   "wedstrijden": 2,
    "dag": "morgen"
   }
  ],
@@ -265,7 +275,7 @@
    "voor": 67,
    "tegen": 123
   },
-  "dagen": 15,
+  "dagen": 14,
   "feiten": [
    {
     "kop": "Stand",

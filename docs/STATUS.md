@@ -8,6 +8,49 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Antwoord op `docs/prompts/bronnen_doelpunten_en_oefenduels.md` verwerkt (opdracht Dave 24-12-2026).** Het antwoord komt van branch
+  `claude/bronnen-doelpunten-oefenduels` (`docs/antwoorden/OVERDRACHT.md` en twee JSON-bestanden). Formaat, ID's en datums zijn gecontroleerd
+  tegen de prompt en `data.json`. Er staan geen links naar de oude site of goodoldvenlo.nl in.
+  - **Bronnen per duel** staan in `pipeline/wedstrijd_bronnen.json`: 1796 regels voor D001-D660 en 29 voor de oefenduels.
+    - Per bron heb ik zelf de makers en minuten vergeleken. Ik heb `klopt` niet overgenomen.
+    - `velden` krijgt "doelpunten" alleen als de makers, eigen doelpunten en volgorde gelijk zijn. Een afwijking komt in `verschillen`:
+      `doelpunten: …`, `strafschop: …` of een minuutverschil.
+    - In de `notitie` staat "pagina gelezen" of "alleen de OCR-tekst gelezen". D657 (Maxifoot, ESPN) is alleen in een zoekresultaat gezien
+      en telt niet als bevestiging.
+    - Kranten met een vrijwel gelijk lijstje tellen samen als één herkomst (vermoedelijk het persbureau): VK, Trouw, NRC, LC, NvhN, Parool,
+      Telegraaf en AD. Waar alleen zij een andere minuut geven, staat dat als beoordeeld verschil.
+  - **Makers en strafschoppen niet gewijzigd.** Ze staan als lijst bij Dave in `docs/antwoorden/VOORLEGGEN.md`:
+    - A: 25 duels met een andere maker, een eigen doelpunt of een andere volgorde;
+    - B: 25 strafschoppen;
+    - C: de oefenduels;
+    - apart, ter bevestiging: D005, D007 en D113, volgens de overdracht al besloten.
+    - Bij elk punt staat een advies.
+    - Het zijn verschillen in `wedstrijd_bronnen.json`; ze staan dus in CONTROLE (bronnen die afwijken: 93 → 346).
+  - **85 doelpuntminuten gewijzigd, in 49 duels** (`pipeline/match_fix.json`, met `_minuten_ev_voor` en `_minuten_bron`). Regel: twee
+    onafhankelijke herkomsten geven dezelfde andere minuut, en geen even sterke bron steunt de onze. Voetbal.com uit de repo telt mee als
+    herkomst, voor en tegen.
+    - Niet gewijzigd: lijst A en de besloten duels (10), één herkomst (123, waarvan 76 alleen persbureau-kranten), voetbal.com met onze
+      minuut (14 doelpunten), en onze minuut bij een andere bron genoemd (26 doelpunten).
+    - Nog een open minuutverschil met 2+ herkomsten in 26 duels: D007, D066, D082, D093, D094, D096, D107, D112, D114, D118, D129, D135,
+      D138, D141, D147, D149, D159, D161, D164, D165, D167, D169, D171, D188, D210, D262.
+    - Ruststanden, uitslagen, makers en opstellingen zijn ongewijzigd (gecontroleerd tegen de vorige data.json).
+    - Lijst: D037 (21-08-1985): Wouters 75->74; D042 (05-10-1985): Kopp 89->90; D047 (22-12-1985): Corbijn 20->21; D055 (27-04-1986): Mason 33->32, Berg 35->36; D068 (28-11-1986): Lammers 59->58; D074 (11-04-1987): Luhukay 66->67, Lens 75->76; D089 (31-10-1987): Lammers 41->40; D094 (18-12-1987): Luhukay 46->47, Eijer 79->80; D099 (05-03-1988): Viscaal 31->32, Viscaal 44->45, Koeman 72->73; D104 (04-04-1988): Luhukay 53->52; D106 (01-05-1988): François 65->67, Lammers 82->85; D118 (06-11-1988): Duren 77->78; D135 (15-05-1989): Henegouwen 30->29, Stewart 80->76; D138 (26-08-1989): Stewart 19->9; D140 (16-09-1989): Bleuming 35->34; D141 (30-09-1989): Rutten 34->33, Stewart 69->68; D142 (07-10-1989): Boere 70->71, Peters 80->79, Bijsterveld 89->90; D146 (02-12-1989): Peters 21->20, Mierlo 50->49, Peters 67->66; D147 (16-12-1989): Derix 74->75; D149 (13-01-1990): Smak 24->23, Verberne 31->30; D151 (27-01-1990): Gall 33->35; D155 (17-03-1990): Straalen 80->85; D157 (07-04-1990): Driessen 54->53, Alkemade 72->70; D159 (05-05-1990): Stewart 12->14; D160 (18-08-1990): Driessen 36->37, Driessen 47->46, Gerestein 86->85; D161 (22-08-1990): Driessen 90->89; D162 (25-08-1990): Boere 7->6, Driessen 26->25, Minten 51->54; D165 (22-09-1990): Oosterhuis 61->60, Aerts 90->89; D167 (10-10-1990): Janssen 18->17; D168 (20-10-1990): Venetiaan 89->90; D169 (27-10-1990): Venetiaan 19->18; D171 (11-11-1990): Wiel 41->43; D173 (04-12-1990): Wouden 12->14, Gerestein 19->21, Langerak 22->24, Wouden 41->43, Wouden 66->67, Molenaar 69->70, Fok 71->72; D175 (22-12-1990): Braem 16->13, Graef 26->25; D176 (13-01-1991): Boere 81->80, Driessen 86->85; D179 (16-03-1991): Vanderbroeck 26->25, Piqué 53->52, Buisman 74->73; D180 (23-03-1991): Venetiaan 40->41; D182 (09-04-1991): Driessen 34->36, Vanderbroeck 90->89; D190 (04-09-1991): Clayton 36->35; D194 (28-09-1991): Meijer 13->14; D204 (18-01-1992): Steur 47->46; D219 (12-09-1992): Laros 72->73; D244 (17-04-1993): Babangida 19->18, Graef 83->81; D252 (08-09-1993): Torken 39->29; D258 (12-12-1993): Verberne 6->5, Boogers 15->13; D260 (30-01-1994): Graef 63->64, Pastoor 66->69; D263 (17-04-1994): Graef 8->4, Roest 41->43, Graef 53->50, Net 89->90; D642 (13-01-2006): Garcia 72->71; D655 (07-04-2006): Janssen 49->50
+  - **Gevolgen in stats.json:**
+    - de minuut van het eerste doelpunt bij 7 spelers: Laros 72→73, Paul Janssen 18→17, Minten 51→54, Vanderbroeck 26→25,
+      Van Straalen 80→85, Torken 39→29, Gerestein 86→85;
+    - `late_beslissers` +1: Van Straalen 85', Heracles – VVV 1-2, 17-3-1990;
+    - kleine verschuivingen in `per_kwartier`.
+    - Hattricks, snelste doelpunt, topscorers en strafschoppen blijven gelijk.
+  - **Telling voor → na** (D001-D660):
+    - makers alleen uit het clubarchief: 462 → 16, en die 16 liggen allemaal bij Dave (lijst A);
+    - makers met 1 onafhankelijke herkomst buiten het clubarchief: 188 → 215; met 2 of meer: 10 → 429;
+    - minuten alleen uit het clubarchief, of door geen enkele bron gelijk gegeven: 473 → 306.
+    - Oefenduels: 3 bevestigd (O01, O26, O34); 9 bij Dave; 37 nog zoeken.
+  - **Prompt bijgewerkt:** bovenaan staat wat nog openstaat (202 D-duels, per al aanwezige herkomst), wat bij Dave ligt en wat niet meer
+    gezocht hoeft te worden. De nummering blijft gelijk. `docs/prompts/OVERZICHT.md` is bijgewerkt.
+  - **Kanttekening:** het antwoord geeft één doelpuntenlijst per duel, niet per bron. Aangenomen is dat een bron met "makers" ook de
+    strafschop of het eigen doelpunt uit die lijst noemt, en met "minuten" ook de minuten. Verschillen tussen bronnen onderling zijn alleen
+    uit de opmerking af te lezen.
 - **Persoonsgegevens: alleen Theo Appeldoorn gewijzigd; bidprentjes per gegeven vastgelegd (besluiten Dave 24-12-2026).**
   - **Nieuw bestand `pipeline/persoon_correcties.json`.** Per persoons-ID en veld staan erin: was, waarde, bronnen, besluit en notitie.
     `build_data.py` past het toe en controleert de oude waarde. Is was gelijk aan waarde, dan blijft de datum en verandert alleen de bron
