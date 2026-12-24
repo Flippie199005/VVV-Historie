@@ -194,6 +194,7 @@ const ST={persSz:{},geladen:false,cat:null,catSha:null,opslag:{},am:null,amSha:n
   wegB:new Map(),                    // te verwijderen beeld-ID → {reden, dubbel_van, toelichting}
   nieuwW:[],                         // nieuwe wachtrij-items
   intrekW:new Set(),                 // opgeslagen wachtrij-items die worden ingetrokken
+  besluitW:new Map(),                // voorstellen (status 'voorstel') → 'goed' (goedkeuren) of 'af' (afwijzen)
   filterWQ:'open',selSn:null,werkS:null,
   tab:'beelden',selB:null,keuzeB:new Set(),filterB:{q:'',soort:'',status:'',tag:'',zonder:false},pagB:0,
   selW:null,selP:null,selA:null,filterA:{q:'',status:'',s:''}};
@@ -232,7 +233,7 @@ async function laadAlles(){
   for(const s of ST.data.staff||[])for(const sn of s.s||[])zetSz(s.id,typeof sn==='string'?sn:'');
   ST.persSz=psz;
   ST.clubs=[...new Set(['VVV-Venlo',...Object.keys(ST.data.clubs||{}),...ST.wed.map(w=>w.m.o)])].sort((a,b)=>a.localeCompare(b,'nl'));
-  herberekenTags();ST.geladen=true;ST.vuilB.clear();ST.wegB.clear();ST.nieuwB.clear();ST.nieuwW=[];ST.werkA=null;ST.intrekW.clear();ST.werkS=null;
+  herberekenTags();ST.geladen=true;ST.vuilB.clear();ST.wegB.clear();ST.nieuwB.clear();ST.nieuwW=[];ST.werkA=null;ST.intrekW.clear();ST.besluitW.clear();ST.werkS=null;
   vulDatalists();teken();
 }
 function herberekenTags(){const t={};for(const b of ST.cat.beelden)for(const x of b.tags||[])t[x]=(t[x]||0)+1;ST.tags=Object.entries(t).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'nl'))}
@@ -256,7 +257,7 @@ function koppelLabel(k){
   return {t:'',ok:false}}
 
 /* ---------- telling en opslaan ---------- */
-function aantalWijzigingen(){return ST.intrekW.size+ST.vuilB.size+ST.wegB.size+ST.nieuwW.length}
+function aantalWijzigingen(){return ST.intrekW.size+ST.besluitW.size+ST.vuilB.size+ST.wegB.size+ST.nieuwW.length}
 function werkTellingBij(){const n=aantalWijzigingen();$('#telling').innerHTML=n?`<span class="pill">${n}</span> niet opgeslagen`:'';$('#opslaan').disabled=!n||!ST.geladen}
 window.addEventListener('beforeunload',e=>{if(aantalWijzigingen()){e.preventDefault();e.returnValue=''}});
 
@@ -281,16 +282,20 @@ async function opslaanAlles(){
           gedaan.push(delen.map(x=>x.replace(/ \(.*\)/,'')).join(', ').replace(/^/,'beelden '));break}
         catch(e){if(!e.conflict||poging===2)throw e}}
       herberekenTags()}
-    if(ST.nieuwW.length||ST.intrekW.size){
+    if(ST.nieuwW.length||ST.intrekW.size||ST.besluitW.size){
       const nn=ST.nieuwW.length,ni=ST.intrekW.size;for(let poging=0;poging<3;poging++){
         const v=await leesBestand(PAD.wq);const remote=v.tekst?JSON.parse(v.tekst):{_uitleg:WQ_UITLEG,wijzigingen:[]};
         const nietMeer=[...ST.intrekW].filter(id=>{const x=remote.wijzigingen.find(w=>w.id===id);return x&&x.status!=='nieuw'});if(nietMeer.length)throw new Error('al automatisch verwerkt, kan niet meer worden ingetrokken: '+nietMeer.join(', '));
+        const geenVoorstel=[...ST.besluitW.keys()].filter(id=>{const x=remote.wijzigingen.find(w=>w.id===id);return !x||x.status!=='voorstel'});if(geenVoorstel.length)throw new Error('geen voorstel meer (al beoordeeld of weg): '+geenVoorstel.join(', '));
+        const ng=[],na=[],tijd=nu();for(const w of remote.wijzigingen){const b=ST.besluitW.get(w.id);if(!b)continue;
+          if(b==='goed'){w.status='nieuw';w.besluit_dave=true;(w.samenvatting||(w.samenvatting=[])).push(`goedgekeurd in het beheerscherm op ${tijd}`);ng.push(w.id)}
+          else{w.status='afgewezen';w.reactie=`Voorstel afgewezen in het beheerscherm op ${tijd}; wordt niet opnieuw voorgesteld.`;w.verwerkt_op=tijd;na.push(w.id)}}
         remote.wijzigingen=remote.wijzigingen.filter(w=>!ST.intrekW.has(w.id));
         let max=Math.max(0,...remote.wijzigingen.map(w=>+String(w.id).slice(1)||0));
         const toe=ST.nieuwW.map(w=>({id:'w'+String(++max).padStart(4,'0'),...w}));remote.wijzigingen.push(...toe);
-        const msg=[nn?`${nn} wijziging${nn>1?'en':''} in de wachtrij (${toe.map(w=>w.type+' '+w.doel).slice(0,4).join('; ')})`:'',ni?`${ni} ingetrokken (${[...ST.intrekW].join(', ')})`:''].filter(Boolean).join(', ');
+        const msg=[nn?`${nn} wijziging${nn>1?'en':''} in de wachtrij (${toe.map(w=>w.type+' '+w.doel).slice(0,4).join('; ')})`:'',ni?`${ni} ingetrokken (${[...ST.intrekW].join(', ')})`:'',ng.length?`${ng.length} voorstel${ng.length>1?'len':''} goedgekeurd (${ng.join(', ')})`:'',na.length?`${na.length} voorstel${na.length>1?'len':''} afgewezen (${na.join(', ')})`:''].filter(Boolean).join(', ');
         try{const sha=await schrijfBestand(PAD.wq,naarJson(remote)+'\n',v.sha,`Beheer: ${msg}\n\nVia beheer.html door ${CFG.naam}. Verwerken volgens beheer/LEESMIJ.md.`);
-          ST.wq=remote;ST.wqSha=sha;ST.nieuwW=[];ST.intrekW.clear();gedaan.push([nn?`${nn} wijziging${nn>1?'en':''} in de wachtrij`:'',ni?`${ni} ingetrokken`:''].filter(Boolean).join(', '));break}
+          ST.wq=remote;ST.wqSha=sha;ST.nieuwW=[];ST.intrekW.clear();ST.besluitW.clear();gedaan.push([nn?`${nn} wijziging${nn>1?'en':''} in de wachtrij`:'',ni?`${ni} ingetrokken`:'',ng.length?`${ng.length} goedgekeurd`:'',na.length?`${na.length} afgewezen`:''].filter(Boolean).join(', '));break}
         catch(e){if(!e.conflict||poging===2)throw e}}}
     let bouw='';try{const r=await gh(`/actions/workflows/${BOUW_WORKFLOW}/dispatches`,{methode:'POST',body:{ref:CFG.branch}});bouw=r.ok||r.status===204?' De bouwstap is gestart; over een paar minuten staat het op de site.':' (De bouwstap kon niet vanuit het scherm worden gestart; hij start vanzelf na het opslaan.)'}catch(e){}
     meld('Opgeslagen: '+gedaan.join(', ')+'.'+bouw,'goed');
@@ -627,7 +632,7 @@ function koppelBeeldFormulier(){
     const z=$('#f-bijschrift');if(z)z.focus()}}
 /* =========================== WACHTRIJ-FORMULIEREN (betaald voetbal, personen) =========================== */
 const WEG_UITLEG="Beelden die via het beheerscherm uit pipeline/beelden/catalogus.json zijn gehaald. Per beeld: reden, dubbel_van (het beeld dat blijft), de bestandsgegevens (bestand, thumb, opslag, sha256, na_id, gav_id, url) en het volledige oude record (record), zodat het terug te zetten is. Importscripts (inbox, Nationaal Archief, Gemeentearchief) moeten deze sha256/na_id/gav_id overslaan; chat E (beeldbank) ruimt de bestanden in de opslag op.";
-const WQ_UITLEG="Wachtrij uit het beheerscherm (beheer/beheer.html). Elke wijziging: id, type (wedstrijd | nieuwe_wedstrijd | persoon | nieuwe_persoon | selectie), doel (wedstrijd-ID = datum[-2], persoons-ID of seizoen), velden (veldnamen zoals in data.json, zie docs/DATAMODEL.md), correctie (vrije tekst), bronnen [{naam, url}], door, op, status (nieuw | verwerkt | afgewezen), reactie. Items met status 'nieuw' worden automatisch verwerkt door pipeline/verwerk_wachtrij.py (workflow beheer-bouwen.yml) naar pipeline/beheer/beheer_data.json; die laag wint bij de bouw van alle andere bronnen (besluit Dave 10-12-2026). Het script zet status (verwerkt | afgewezen), reactie en verwerkt_op. Zie beheer/LEESMIJ.md.";
+const WQ_UITLEG="Wachtrij uit het beheerscherm (beheer/beheer.html). Elke wijziging: id, type (wedstrijd | nieuwe_wedstrijd | persoon | nieuwe_persoon | selectie), doel (wedstrijd-ID = datum[-2], persoons-ID of seizoen), velden (veldnamen zoals in data.json, zie docs/DATAMODEL.md), correctie (vrije tekst), bronnen [{naam, url}], door, op, status (nieuw | voorstel | verwerkt | afgewezen), reactie. Status 'voorstel' = automatisch voorgesteld (bijv. een oefenduel uit alleen Wikipedia); de beheerder keurt het goed (status nieuw, besluit_dave true) of wijst het af (status afgewezen; komt niet terug). Items met status 'nieuw' worden automatisch verwerkt door pipeline/verwerk_wachtrij.py (workflow beheer-bouwen.yml) naar pipeline/beheer/beheer_data.json; die laag wint bij de bouw van alle andere bronnen (besluit Dave 10-12-2026). Het script zet status (verwerkt | afgewezen), reactie en verwerkt_op. Zie beheer/LEESMIJ.md.";
 /* Bronnen: titel (krant, boek, De Sloef, website) + datum / uitgave / pagina + link. Opgeslagen als één schone naam,
    bijv. "Venlosche Courant 1954-09-06", "De Sloef 1982-83 nr. 5" of "Van Gijs tot Mikan (1980), p. 112" (AFSPRAKEN: Bronvermelding). */
 const KRANTEN=['Venlosche Courant','Nieuwe Venlosche courant','Noord-Limburgs Dagblad','Dagblad voor Noord-Limburg','Limburgs Dagblad','De Limburger','Limburger koerier','Dagblad De Limburger','De Telegraaf','De Tijd','De Volkskrant','Het Vrije Volk','Algemeen Handelsblad'];
@@ -961,16 +966,22 @@ function tWachtrij(){werkTellingBij();
   const st=w=>w.status==='nieuw'?'open':w.status;const f=ST.filterWQ;
   const alle=[...ST.nieuwW.map((w,i)=>({...w,_lokaal:true,_li:i})),...ST.wq.wijzigingen.slice().reverse()].filter(w=>f==='alle'||(w._lokaal?f==='open':st(w)===f));
   const tel=k=>ST.wq.wijzigingen.filter(w=>st(w)===k).length+(k==='open'?ST.nieuwW.length:0);
+  const nv=tel('voorstel'),ja=x=>x==null||x===''?'':x;
+  const voorstelCel=w=>{const v=w.velden||{};const thuis=v.h===1||v.h==='1';const uitsl=v.gf!=null&&v.ga!=null?(thuis?`${v.gf}-${v.ga}`:`${v.ga}-${v.gf}`):'?';
+    return `<b>${esc(v.d?fd(v.d):'?')}</b>${v.t?' '+esc(v.t):''} · ${esc(thuis?'thuis':'uit')} tegen <b>${esc(v.o||'?')}</b><br>${esc(thuis?'VVV-Venlo - '+(v.o||'?'):(v.o||'?')+' - VVV-Venlo')} <b>${esc(uitsl)}</b>${v.ht?` (rust ${esc(v.ht)})`:''}<br><span class="muted">${esc(v.c==='V'?'oefenduel':v.c||'')}${ja(v.a)!==''?' · toeschouwers '+esc(v.a):''}${v.rf?' · scheidsrechter '+esc(v.rf):''}</span>${(w.samenvatting||[]).slice(1).map(x=>'<br><i>'+esc(x)+'</i>').join('')}`};
+  const besluitKnop=w=>{const b=ST.besluitW.get(w.id);return b?`<span class="klein ${b==='goed'?'goed':'fout'}"><b>${b==='goed'?'wordt goedgekeurd':'wordt afgewezen'}</b></span><br><button class="btn klein licht" data-wbes="${esc(w.id)}" data-b="">Ongedaan maken</button>`:`<button class="btn klein geel" data-wbes="${esc(w.id)}" data-b="goed">Goedkeuren</button> <button class="btn klein licht" data-wbes="${esc(w.id)}" data-b="af">Afwijzen</button>`};
   const vt=v=>Object.entries(v||{}).map(([k,x])=>`<b>${esc(k)}</b>: ${esc(typeof x==='object'?JSON.stringify(x):x)}`).join('<br>');
-  $('#main').innerHTML=`<h2>Wachtrij</h2><p class="klein muted" style="max-width:900px">Wijzigingen aan wedstrijden uit het betaald voetbal, personen en selecties staan in <code>${PAD.wq}</code>. Na <b>Opslaan naar GitHub</b> verwerkt de workflow <i>beheer-bouwen</i> ze automatisch (een paar minuten) en zet de status op <i>verwerkt</i> of <i>afgewezen</i>, met een reactie. Laad opnieuw (Instellingen) om de uitkomst te zien. Een open wijziging die je niet meer wilt, kun je intrekken.</p>
-  <p class="rij" style="flex-wrap:wrap;gap:6px">${[['open','Open (wordt automatisch verwerkt)'],['verwerkt','Verwerkt'],['afgewezen','Afgewezen'],['alle','Alle']].map(([k,l])=>`<button class="btn klein ${f===k?'geel':'licht'}" data-wqf="${k}" style="flex:0 0 auto">${l} (${k==='alle'?ST.wq.wijzigingen.length+ST.nieuwW.length:tel(k)})</button>`).join('')}</p>
+  $('#main').innerHTML=`<h2>Wachtrij</h2><p class="klein muted" style="max-width:900px">Wijzigingen aan wedstrijden uit het betaald voetbal, personen en selecties staan in <code>${PAD.wq}</code>. Na <b>Opslaan naar GitHub</b> verwerkt de workflow <i>beheer-bouwen</i> ze automatisch (een paar minuten) en zet de status op <i>verwerkt</i> of <i>afgewezen</i>, met een reactie. Laad opnieuw (Instellingen) om de uitkomst te zien. Een open wijziging die je niet meer wilt, kun je intrekken. <b>Voorstellen</b> zijn automatisch voorgestelde items (oefenduels die alleen Wikipedia geeft): keur ze goed (dan tellen ze als jouw invoer en worden ze verwerkt) of wijs ze af (dan komen ze niet terug).</p>
+  ${nv&&f!=='voorstel'?`<div class="kader waarsch"><b>${nv} voorstel${nv>1?'len':''}</b> wacht${nv>1?'en':''} op jouw besluit. <button class="btn klein geel" data-wqf="voorstel">Bekijken</button></div>`:''}
+  <p class="rij" style="flex-wrap:wrap;gap:6px">${[['open','Open (wordt automatisch verwerkt)'],['voorstel','Voorstellen'],['verwerkt','Verwerkt'],['afgewezen','Afgewezen'],['alle','Alle']].map(([k,l])=>`<button class="btn klein ${f===k?'geel':'licht'}" data-wqf="${k}" style="flex:0 0 auto">${l} (${k==='alle'?ST.wq.wijzigingen.length+ST.nieuwW.length:tel(k)})</button>`).join('')}</p>
   ${alle.length?`<div class="lijst"><table><thead><tr><th>ID</th><th>Wat</th><th>Wijziging</th><th>Bronnen</th><th>Status</th><th></th></tr></thead><tbody>${alle.map(w=>{const ing=!w._lokaal&&ST.intrekW.has(w.id);
-    return `<tr${ing?' style="opacity:.5;text-decoration:line-through"':''}><td class="klein">${w._lokaal?'<i>nog niet opgeslagen</i>':esc(w.id)}<br><span class="muted">${esc(w.op||'')} · ${esc(w.door||'')}</span></td><td>${esc(w.type)}<br><b>${esc(w.label||w.doel)}</b><br><span class="klein muted">${esc(w.doel)}</span></td><td class="klein">${w.samenvatting&&w.samenvatting.length?w.samenvatting.map(esc).join('<br>'):vt(w.velden)}${w.correctie?`<br><i>${esc(w.correctie)}</i>`:''}</td><td class="klein">${(w.bronnen||[]).map(b=>b.url?`<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.naam||b.url)}</a>`:esc(b.naam)).join('<br>')}</td><td class="klein"><b class="${w.status==='verwerkt'?'goed':w.status==='afgewezen'?'fout':''}">${w.status==='nieuw'?'open · wordt automatisch verwerkt':esc(w.status)}</b>${w.reactie?`<br>${esc(w.reactie)}`:''}</td>
-    <td>${w._lokaal?`<button class="btn klein licht" data-wweg="${w._li}">Weghalen</button>`:w.status==='nieuw'?`<button class="btn klein licht" data-wint="${esc(w.id)}">${ing?'Toch houden':'Intrekken'}</button>`:''}</td></tr>`}).join('')}</tbody></table></div>`:'<div class="paneel muted">Niets in deze lijst.</div>'}
-  ${ST.intrekW.size?'<p class="klein">Intrekken gebeurt bij <b>Opslaan naar GitHub</b>.</p>':''}
+    return `<tr${ing?' style="opacity:.5;text-decoration:line-through"':''}><td class="klein">${w._lokaal?'<i>nog niet opgeslagen</i>':esc(w.id)}<br><span class="muted">${esc(w.op||'')} · ${esc(w.door||'')}</span></td><td>${esc(w.type)}<br><b>${esc(w.label||w.doel)}</b><br><span class="klein muted">${esc(w.doel)}</span></td><td class="klein">${w.status==='voorstel'?voorstelCel(w):w.samenvatting&&w.samenvatting.length?w.samenvatting.map(esc).join('<br>'):vt(w.velden)}${w.correctie?`<br><i>${esc(w.correctie)}</i>`:''}</td><td class="klein">${(w.bronnen||[]).map(b=>b.url?`<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.naam||b.url)}</a>`:esc(b.naam)).join('<br>')}</td><td class="klein"><b class="${w.status==='verwerkt'?'goed':w.status==='afgewezen'?'fout':''}">${w.status==='nieuw'?'open · wordt automatisch verwerkt':w.status==='voorstel'?'voorstel · wacht op jouw besluit':esc(w.status)}</b>${w.reactie?`<br>${esc(w.reactie)}`:''}</td>
+    <td>${w._lokaal?`<button class="btn klein licht" data-wweg="${w._li}">Weghalen</button>`:w.status==='nieuw'?`<button class="btn klein licht" data-wint="${esc(w.id)}">${ing?'Toch houden':'Intrekken'}</button>`:w.status==='voorstel'?besluitKnop(w):''}</td></tr>`}).join('')}</tbody></table></div>`:'<div class="paneel muted">Niets in deze lijst.</div>'}
+  ${ST.intrekW.size||ST.besluitW.size?'<p class="klein">Intrekken, goedkeuren en afwijzen gebeuren bij <b>Opslaan naar GitHub</b>.</p>':''}
   ${overschrevenKader()}`;
   document.querySelectorAll('[data-wqf]').forEach(b=>b.onclick=()=>{ST.filterWQ=b.dataset.wqf;tWachtrij()});
   document.querySelectorAll('[data-wweg]').forEach(b=>b.onclick=()=>{ST.nieuwW.splice(+b.dataset.wweg,1);tWachtrij()});
+  document.querySelectorAll('[data-wbes]').forEach(b=>b.onclick=()=>{const id=b.dataset.wbes;b.dataset.b?ST.besluitW.set(id,b.dataset.b):ST.besluitW.delete(id);tWachtrij()});
   document.querySelectorAll('[data-wint]').forEach(b=>b.onclick=()=>{const id=b.dataset.wint;ST.intrekW.has(id)?ST.intrekW.delete(id):ST.intrekW.add(id);tWachtrij()});
   document.querySelectorAll('[data-naarsel]').forEach(b=>b.onclick=()=>{ST.selSn=b.dataset.naarsel;ST.werkS=null;ST.tab='selectie';teken()})}
 

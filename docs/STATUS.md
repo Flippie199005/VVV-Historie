@@ -3067,6 +3067,16 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   via het beheerscherm (besluit Dave 20-12-2026); weggehaald uit Openstaand en Wacht op Dave. Het punt voor E over 104
   beelden in `site/foto/` is achterhaald (alles staat op R2, `site/foto/` is leeg) en is weggehaald.
 
+- **24-12-2026 – voorstellen in de wachtrij** (punt van C, commit e3eb6e3; uitleg in `beheer/LEESMIJ.md`): tabblad Wachtrij heeft een
+  filter **Voorstellen** en een melding als er voorstellen zijn; per voorstel datum, aanvangstijd, thuis/uit, tegenstander, uitslag
+  (ruststand, toeschouwers, scheidsrechter), meldingen en bron, met knoppen **Goedkeuren** (`status` → `nieuw`, `besluit_dave: true`,
+  regel in `samenvatting`) en **Afwijzen** (`status` → `afgewezen` met `reactie` en `verwerkt_op`, zoals `verwerk_wachtrij.py` afwijst;
+  het item blijft staan, zodat `oefenduels_invoeren.bekend()` het niet opnieuw voorstelt). Wachtrijformaat niet veranderd. Teksten
+  Nederlands: Talen in AFSPRAKEN geldt voor de site, het beheerscherm is niet publiek. Getest met een nagebootste GitHub-API in Chrome
+  (Playwright): twee voorstellen, één goedgekeurd en één afgewezen; daarna in een kopie `verwerk_wachtrij.py`: het goedgekeurde duel
+  verwerkt met gezag `dave` in `beheer_data.json`, het afgewezen duel herkend als bekend.
+  Het punt "F – wachtrij-status `voorstel`" bij C is hiermee klaar; C kan het daar weghalen.
+
 **Openstaand**
 - Het starten van `beheer-bouwen.yml` vanuit het scherm is alleen tegen een nagebootste API getest; de workflow start
   volgens C ook vanzelf bij elke push van `wijzigingen.json`. Bij de eerste echte opslag nakijken.

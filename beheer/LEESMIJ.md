@@ -42,7 +42,7 @@ zodat Git alleen de echte wijziging laat zien.
 Daarna start de workflow `beheer-bouwen.yml` (ook vanzelf bij elke opslag). Die verwerkt de wachtrij
 **automatisch** (`pipeline/verwerk_wachtrij.py`, besluit Dave 10-12-2026), bouwt de site opnieuw en publiceert.
 Na een paar minuten staat de wijziging op de site, met alle tellingen. Er komt geen datachat meer aan te pas.
-In het tabblad Wachtrij zie je per item `verwerkt` of `afgewezen`, met de reden. Daaronder staat wat de laatste bouw in
+In het tabblad Wachtrij zie je per item `verwerkt` of `afgewezen`, met de reden. Automatische **voorstellen** (oefenduels uit alleen Wikipedia) keur je daar goed of wijs je af (zie *Formaat van de wachtrij*, `status`). Daaronder staat wat de laatste bouw in
 `pipeline/beheer/overschreven.json` heeft gezet: **acties zonder effect** (een selectie-actie voor een speler die niet in
 die selectie staat; met een knop naar die selectie) en waar **jouw invoer afwijkt** van de andere bronnen (ter controle).
 
@@ -154,6 +154,17 @@ blijft het staan. Eén bron tegen één blijft onbeslist (`onbeslist`, een waars
   - nieuwe persoon: dezelfde velden plus `rol` (`speler`, `trainer`, `voorzitter`, `bestuur` of `overig`)
 - `status`: `nieuw` (door het scherm gezet), en daarna automatisch `verwerkt` of `afgewezen` (door `verwerk_wachtrij.py`), met een korte `reactie` en `verwerkt_op`.
   Het beheerscherm toont status en reactie in het tabblad Wachtrij. Een item met status `nieuw` kan de beheerder intrekken; het verdwijnt dan uit het bestand.
+- `status: "voorstel"` (24-12-2026): een automatisch voorgesteld item, nu alleen oefenduels die alleen Wikipedia geeft
+  (`nieuwe_wedstrijd`, `door: "automatisch (oefenduel)"`, van `pipeline/oefenduels_invoeren.py`). `verwerk_wachtrij.py` laat het liggen.
+  In het tabblad Wachtrij staat een melding als er voorstellen zijn en een filter **Voorstellen**; per voorstel zie je datum (en
+  aanvangstijd), thuis/uit, tegenstander, uitslag (met ruststand, toeschouwers en scheidsrechter als Wikipedia ze geeft), de meldingen
+  en de bron. Bij **Opslaan naar GitHub**:
+  - **Goedkeuren**: `status` → `nieuw`, `besluit_dave: true` en een regel "goedgekeurd in het beheerscherm op …" in `samenvatting`.
+    Het item telt dan als jouw invoer (gezag `dave`) en wordt bij de volgende bouw verwerkt. Wil je velden aanvullen, doe dat daarna
+    in het tabblad Wedstrijden (een gewoon item `wedstrijd`).
+  - **Afwijzen**: `status` → `afgewezen`, `reactie` "Voorstel afgewezen in het beheerscherm op …" en `verwerkt_op`. Het item blijft in
+    het bestand staan; daardoor stelt `oefenduels_invoeren.py` dat duel niet opnieuw voor.
+  Een voorstel kun je niet intrekken (dan zou het terugkomen). Is het voorstel intussen al beoordeeld of weg, dan weigert het opslaan.
 
 ## Tags bij beelden
 Nieuw veld in `catalogus.json`: `tags`, een lijst met vrije trefwoorden, bijvoorbeeld `["De Kraal", "supporters"]`.
