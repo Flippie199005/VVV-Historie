@@ -5,75 +5,207 @@ niet met de hand bewerken. Besluit Dave 24-12-2026: minder profielfoto's van de 
 beeld gaan voorlopig offline (`status: offline`, zie `docs/BEELDEN.md`) en krijgen een zoeklijst; wie ook op een groeps- of
 wedstrijdfoto staat, krijgt waar mogelijk een uitsnede (alleen als bijschrift of bron hem bij positie aanwijst).
 
-**Totalen.** Personen met een historiesite-portret: 518. Vervangen door een ander portret: 61. Offline (zoeklijst): 297. Ook op een groeps-/wedstrijdfoto (historiesite-portret blijft voorlopig online): 158. Overig (historiesite-portret blijft online): 2.
+**Totalen.** Personen met een historiesite-portret: 518. Vervangen door een ander portret: 193. Offline (zoeklijst): 297. Ook op een groeps-/wedstrijdfoto (historiesite-portret blijft voorlopig online): 26. Overig (historiesite-portret blijft online): 2.
 
-## 1. Vervangen (61)
+## 1. Vervangen (193)
 
 Het hoofdbeeld is nu een ander los portret; het historiesite-portret blijft als extra beeld staan.
 
 | Persoon | Nieuw hoofdbeeld | Bron |
 |---|---|---|
+| Achmed Ahahaoui | `b3443` | Voetbal International |
+| Adil Auassar | `b3444` | Voetbal International |
+| Ahmed Ammi | `b3445` | Voetbal International |
+| Ahmed Musa | `b3446` | Voetbal International |
 | Albert van der Weide | `b1046` | Privécollectie, herkomst nog aan te vullen |
+| Alexander Emenike | `b3447` | Voetbal International |
+| Andrea Mei | `b3450` | Voetbal International |
+| Andreas Brandts | `b3451` | Voetbal International |
+| André Oostrom | `b3448` | Voetbal International |
+| André Orval | `b3449` | Voetbal International |
+| Bennie Slaats | `b3452` | De nieuwe Limburger 1964-08-19 (via Delpher) |
+| Bert Riether | `b3453` | Piet van der Klooster / Voetbal International |
 | Bert Verhagen | `b3324` | VVV-Venlo (clubfotograaf) |
 | Brian Koglin | `b0050` | VVV-Venlo |
+| Bryan Linssen | `b3454` | Voetbal International |
 | Chris Burhenne | `b3316` | VVV-Venlo (clubfotograaf) |
+| Cor Varkevisser | `b3455` | Voetbal International |
 | Cor de Meulemeester | `b0672` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
+| Coy Koopal | `b3456` | Voetbal International |
+| Danny Hoekman | `b3457` | Voetbal International |
+| Danny Wintjens | `b3458` | Voetbal International |
 | Dean Zandbergen | `b0027` | VVV-Venlo |
 | Delano van Crooij | `b0044` | VVV-Venlo |
+| Dennis Gentenaar | `b3459` | Voetbal International |
 | Dick Advocaat | `b0034` | archief VVV-Venlo |
 | Dick Schenkel | `b1849` | De nieuwe Limburger 1965-09-16 (via Delpher) |
+| Diogo Viana | `b3460` | Voetbal International |
+| Dirk-Jan Derksen | `b3461` | Voetbal International |
 | Don Burhenne | `b1861` | De nieuwe Limburger 1968-08-14 (via Delpher) |
+| Earnest Stewart | `b3462` | Voetbal International |
 | Eddy Sobczak | `b0053` | archief VVV-Venlo |
+| Edwin Linssen | `b3463` | Voetbal International |
+| Ekrem Kahya | `b3464` | Voetbal International |
 | Faas Wilkes | `b0039` | Wikimedia Commons |
+| Ferry de Regt | `b3465` | Voetbal International |
 | Frank Berghuis | `b3323` | VVV-Venlo (clubfotograaf) |
+| Frank Verbeek | `b3467` | Voetbal International |
+| Frank van Kouwen | `b3466` | Voetbal International |
+| Frans Derix | `b3469` | De nieuwe Limburger 1964-08-19 (via Delpher) |
 | Frans Nijssen | `b1172` | Privécollectie, herkomst nog aan te vullen |
 | Frans Swinkels | `b0052` | archief VVV-Venlo |
+| Frans de Bruin | `b3468` | De nieuwe Limburger 1964-08-19 (via Delpher) |
 | Gabin Blancquart | `b0005` | VVV-Venlo |
 | Ger van Rosmalen | `b3315` | VVV-Venlo (clubfotograaf) |
+| Gerrie Slagboom | `b3472` | Voetbal International |
+| Gerrie de Jonge | `b3471` | Voetbal International |
+| Gerrit Kramer | `b3473` | Voetbal International |
+| Gerrit Vooys | `b3474` | Voetbal International |
 | Gijs Nass | `b0036` | archief VVV-Venlo |
+| Glenn Goulding | `b3475` | Piet van der Klooster / Voetbal International |
+| Guus Joppen | `b3476` | Voetbal International |
+| Gé de Renett | `b3470` | Voetbal International |
+| Hans Billekens | `b3477` | Piet van der Klooster / Voetbal International |
+| Hans Coort | `b3478` | Voetbal International |
+| Hans Mewiss | `b3479` | Piet van der Klooster / Voetbal International |
+| Hans Sleven | `b3480` | Voetbal International |
+| Harold Derix | `b3481` | Voetbal International |
 | Harrie Heijnen | `b2135` | Voetbal International |
+| Harrie Steegh | `b3482` | Voetbal International |
 | Hay Lamberts | `b0694` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
 | Heinz Mostert | `b0795` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
+| Henk Janssen | `b3483` | Voetbal International |
 | Herman Teeuwen | `b0038` | archief VVV-Venlo |
+| Huub Schuurs | `b3484` | archief VVV-Venlo |
 | Huub Vercoulen | `b0054` | archief VVV-Venlo |
+| Ismo Vorstermans | `b3485` | Voetbal International |
+| Ivo Dahlmans | `b3486` | Voetbal International |
+| Izac Nunumete | `b3487` | Piet van der Klooster / Voetbal International |
+| Jack Lenssen | `b3488` | Voetbal International |
+| Jack Weerts | `b3489` | Voetbal International |
+| Jacky Cordang | `b3490` | Voetbal International |
+| Jacques Hermans | `b3491` | archief VVV-Venlo |
+| Jan Artz | `b3492` | Voetbal International |
+| Jan Erdkamp | `b3493` | Voetbal International |
 | Jan Klaassens | `b0037` | Wikimedia Commons |
 | Jan Reker | `b3325` | VVV-Venlo (clubfotograaf) |
+| Jan Schatorjé | `b3494` | Voetbal International |
 | Jan Verbong | `b2113` | Voetbal International |
+| Jan Versleijen | `b3496` | Voetbal International |
 | Jan de Boer | `b0043` | VVV-Venlo |
 | Jan van den Heuvel | `b3286` | Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen) |
+| Jan van der Meij | `b3495` | De nieuwe Limburger 1964-08-19 (via Delpher) |
+| Jason Oost | `b3497` | Voetbal International |
+| Jay Driessen | `b3498` | Voetbal International |
+| Jean-Pierre Pas | `b3499` | Voetbal International |
+| Jeffrey Leiwakabessy | `b3500` | Voetbal International |
 | Jenne Smit | `b0685` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
+| Jeroen Boere | `b3501` | Voetbal International |
 | Jeu Sijbers | `b3289` | Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen) |
 | Jeu Sprengers | `b0803` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
+| Jo Levels | `b3502` | Piet van der Klooster / Voetbal International |
 | John Lammers | `b3318` | VVV-Venlo (clubfotograaf) |
+| John Roox | `b3503` | Voetbal International |
+| John Taihuttu | `b3504` | Voetbal International |
+| John Versleeuwen | `b3505` | Voetbal International |
+| John Wolter | `b3506` | Voetbal International |
+| Joop Hendricks | `b3508` | archief VVV-Venlo |
+| Joop de Klerk | `b3507` | Voetbal International (Goal) |
+| Jos Hermkes | `b3509` | Voetbal International |
+| Jos Klingen | `b3510` | Boekscan, titel van het boek nog aan te vullen |
 | Jos Luhukay | `b3313` | VVV-Venlo (clubfotograaf) |
 | Jos Rutten | `b3314` | VVV-Venlo (clubfotograaf) |
+| Jos Simons | `b3511` | archief VVV-Venlo |
+| Jos Strijkers | `b3512` | Piet van der Klooster / Voetbal International |
 | Jos Theuws | `b0693` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
+| Jos van Aerts | `b3513` | Voetbal International |
+| Juno Verberne | `b3514` | Voetbal International |
 | Juul Respen | `b0055` | VVV-Venlo |
+| Karim Soltani | `b3515` | Voetbal International |
 | Karl-Heinz Spikofski | `b0697` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
 | Kees de Boer | `b0804` | VVV-Venlo |
+| Keisuke Honda | `b3516` | Voetbal International |
+| Ken Leemans | `b3517` | Voetbal International |
+| Leo van Veen | `b3518` | Voetbal International |
+| Leon Kantelberg | `b3519` | Voetbal International |
 | Levi Smans | `b0046` | VVV-Venlo |
+| Luwamo Garcia | `b3520` | Voetbal International |
 | Marc Korsten | `b3326` | VVV-Venlo (clubfotograaf) |
+| Marcel Meeuwis | `b3521` | Voetbal International |
+| Marcel Peters | `b3522` | Voetbal International |
+| Marcel Seip | `b3523` | Voetbal International |
 | Marinus van Dinter | `b0751` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
 | Mario Verlijsdonk | `b1354` | voetbalplaatje "Mario Verlijsdonk – FC VVV"; privécollectie |
+| Marty van den Tillaar | `b3524` | Voetbal International |
+| Mat Bours | `b3525` | Voetbal International |
+| Maurice Graef | `b3526` | Voetbal International |
+| Maya Yoshida | `b3527` | Voetbal International |
+| Michael Timisela | `b3528` | Voetbal International |
+| Michael Uchebo | `b3529` | Voetbal International |
 | Mikan Jovanovic | `b1356` | voetbalplaatje "Mikan Jovanovic – FC VVV"; privécollectie |
+| Mike Mampuya | `b3530` | Voetbal International |
+| Mohammed Allach | `b3531` | Voetbal International |
+| Niclas Heimann | `b3532` | Voetbal International |
+| Niels Fleuren | `b3533` | Voetbal International |
+| Nils Röseler | `b3534` | Voetbal International |
+| Norbert Ringels | `b3535` | Voetbal International |
+| Nordin Amrabat | `b3536` | Voetbal International |
+| Oguzhan Türk | `b3537` | Voetbal International |
+| Patrick Paauwe | `b3538` | Voetbal International |
 | Pepijn Doesburg | `b0045` | VVV-Venlo |
+| Pesqueira Josué | `b3539` | Voetbal International |
+| Peter Corbijn | `b3540` | Voetbal International |
+| Peter Reekers | `b3541` | Voetbal International |
+| Peter Ressel | `b3542` | Voetbal International |
+| Peter van den Bergh | `b3543` | Voetbal International |
 | Piet Gubbels | `b3291` | Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen) |
+| Piet Hogenhout | `b3544` | Voetbal International |
 | Piet Pala | `b1353` | voetbalplaatje "Piet Pala – FC VVV"; privécollectie |
+| Piet Schroemges | `b3545` | archief VVV-Venlo |
+| Piet Vossen | `b3546` | Voetbal International |
+| Pleun Strik | `b3547` | Voetbal International |
+| Rachid Ofrany | `b3548` | Voetbal International |
 | Raymond Libregts | `b3319` | VVV-Venlo (clubfotograaf) |
+| Rein Baart | `b3549` | Voetbal International |
 | Remy Reynierse | `b3321` | VVV-Venlo (clubfotograaf) |
 | René Eijer | `b3322` | VVV-Venlo (clubfotograaf) |
+| Rick Verbeek | `b3550` | Voetbal International |
+| Ricky van Haaren | `b3551` | Voetbal International |
 | Rik Laurs | `b3320` | VVV-Venlo (clubfotograaf) |
 | Rob Baan | `b0737` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
+| Rob Rijnink | `b3552` | Voetbal International |
 | Robert Janssen | `b3327` | VVV-Venlo (clubfotograaf) |
+| Roger Polman | `b3553` | Voetbal International |
+| Rogier Molhoek | `b3554` | Voetbal International |
+| Roland Bergkamp | `b3555` | Voetbal International |
+| Ruben Schaken | `b3556` | Voetbal International |
+| Ruud Bovee | `b3557` | Voetbal International |
+| Ruud Boymans | `b3558` | Voetbal International |
+| Samir El Gaaouiri | `b3559` | Voetbal International |
+| Sandro Calabro | `b3560` | Voetbal International |
+| Sef Vergoossen | `b3561` | Voetbal International |
+| Sjef Blatter | `b3562` | Voetbal International (Goal) |
+| Sjors Verdellen | `b3563` | Voetbal International |
 | Stan Valckx | `b1133` | Privécollectie, herkomst nog aan te vullen |
 | Stanley Bish | `b0787` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
 | Stefan Kurcinac | `b0032` | archief VVV-Venlo |
 | Sveinung Aarnseth | `b0699` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
 | Sven Braken | `b0805` | VVV-Venlo |
 | Theo Breukers | `b0001` | Wikipedia (Wikimedia Commons) |
+| Toine van Mierlo | `b3564` | Voetbal International |
+| Tom Tullemans | `b3565` | Piet van der Klooster / Voetbal International |
 | Ton van den Hurk | `b0691` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
+| Ves Jacobs | `b3566` | archief VVV-Venlo |
+| Wiel Smets | `b3567` | archief VVV-Venlo |
+| Wiel van Elderen | `b3568` | De nieuwe Limburger 1964-08-19 (via Delpher) |
+| Wilko de Vogt | `b3569` | Voetbal International |
+| Willem Janssen | `b3570` | Voetbal International |
 | Willy Bothmer | `b1355` | voetbalplaatje "Willy Bothmer – FC VVV"; privécollectie |
 | Willy Erkens | `b0698` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
+| Willy Heger | `b3571` | Voetbal International |
+| Wim Janssen | `b3572` | archief VVV-Venlo |
+| Wim Moorman | `b3573` | Voetbal International |
+| Yanic Wildschut | `b3574` | Voetbal International |
 
 ## 2. Zoeklijst: offline, geen ander beeld (297)
 
@@ -379,171 +511,39 @@ Gezocht: een portret (spelersfoto, persfoto, programmablad, krant) van deze pers
 | Zinedine Machach | speler | 2020-21 | `b2431` |
 | Özcan Yasar | speler | 2022-23 | `b2639` |
 
-## 3. Ook op een groeps- of wedstrijdfoto (158)
+## 3. Ook op een groeps- of wedstrijdfoto (26)
 
 Historiesite-portret blijft voorlopig online. Uitsnede alleen waar bijschrift of bron de persoon bij positie aanwijst
 en het gezicht herkenbaar is (liefst ≥ 150 px). *Positie* = er is een koppeling met `positie` (kandidaat voor een uitsnede).
 
-| Persoon | Seizoenen bij VVV | Andere beelden | Met positie |
-|---|---|---|---|
-| Achmed Ahahaoui | 2009-10 t/m 2010-11 | `b2106`, `b2129` | `b2106`, `b2129` |
-| Adil Auassar | 2007-08 t/m 2009-10 | `b2105`, `b2106` | `b2105`, `b2106` |
-| Ahmed Ammi | 2001-02 t/m 2006-07, 2012-13 | `b2118`, `b2126`, `b2127` | `b2126`, `b2127` |
-| Ahmed Musa | 2010-11 t/m 2011-12 | `b2129`, `b2130` | `b2129`, `b2130` |
-| Alexander Emenike | 2009-10 t/m 2011-12 | `b2129` | `b2129` |
-| Andrea Mei | 2011-12 | `b2130` | `b2130` |
-| Andreas Brandts | 1983-84 | `b0071`, `b2039` | `b0071` |
-| André Oostrom | 1977-78 t/m 1979-80 | `b2077`, `b2079`, `b2122` | `b2122` |
-| André Orval | 1959-60 t/m 1971-72 | `b0067`, `b0117`, `b0466`, `b0723`, `b0724`, `b1358`, `b1840`, `b1850` … | `b0067`, `b1840`, `b2104`, `b2110` |
-| Arie de Oude | 1963-64 | `b0470`, `b1811`, `b1838`, `b2009` | `b1838` |
-| Arno Arts | 2003-04 t/m 2004-05 | `b2118` |  |
-| Bas Jacobs | 2000-01, 2002-03 t/m 2006-07 | `b2118` |  |
-| Bennie Slaats | 1960-61 t/m 1965-66 | `b1358`, `b1840` | `b1840` |
-| Bernard Hofstede | 1999-00 t/m 2004-05 | `b2118` |  |
-| Bert Riether | 1979-80 t/m 1982-83 | `b0073` | `b0073` |
-| Bryan Linssen | 2010-11 t/m 2012-13 | `b2130` | `b2130` |
-| Carlos Hasselbaink | 1993-94 | `b2047` |  |
-| Cor Varkevisser | 2005-06 t/m 2006-07 | `b2126` | `b2126` |
-| Coy Koopal | 1954-55 t/m 1955-56 | `b0400`, `b0402`, `b0654`, `b1587`, `b1594`, `b1604`, `b1608`, `b1609` … | `b2132` |
-| Danny Hoekman | 1988-89 | `b2124` | `b2124` |
-| Danny Wintjens | 2007-08 t/m 2008-09, 2013-14 t/m 2014-15 | `b2105`, `b2128` | `b2105`, `b2128` |
-| Dennis Gentenaar | 2009-10 t/m 2011-12 | `b2106`, `b2129` | `b2106`, `b2129` |
-| Diogo Viana | 2009-10 t/m 2010-11 | `b2129` | `b2129` |
-| Dirk-Jan Derksen | 2005-06 t/m 2006-07 | `b2126`, `b2127` | `b2126`, `b2127` |
-| Earnest Stewart | 1988-89 t/m 1989-90, 2004-05 t/m 2005-06 | `b1176`, `b2125` | `b2125` |
-| Eddy Beckers | 1974-75 t/m 1975-76 | `b0987` |  |
-| Edwin Linssen | 1998-99 t/m 2002-03, 2004-05 t/m 2007-08 | `b2105`, `b2126`, `b2127` | `b2105`, `b2126`, `b2127` |
-| Ekrem Kahya | 2006-07 t/m 2007-08 | `b2105`, `b2127` | `b2105`, `b2127` |
-| Ferry de Regt | 2006-07 t/m 2011-12 | `b2130` | `b2130` |
-| Frank Verbeek | 1982-83 t/m 1986-87, 1990-91 t/m 1991-92 | `b0057`, `b0058`, `b0071`, `b2039`, `b2040`, `b2123` | `b0057`, `b0058`, `b0071`, `b2123` |
-| Frank van Kouwen | 2004-05 t/m 2006-07, 2008-09 t/m 2010-11 | `b2106`, `b2126`, `b2127`, `b2128` | `b2106`, `b2126`, `b2127`, `b2128` |
-| Frans Derix | 1963-64 t/m 1968-69 | `b1840`, `b1842`, `b1843`, `b1857` | `b1840` |
-| Frans Körver | 1992-93 t/m 1993-94 | `b2047` |  |
-| Frans de Bruin | 1956-57 t/m 1961-62, 1963-64 t/m 1964-65 | `b0065`, `b1358`, `b1840`, `b1878` | `b1840` |
-| Gerrie Slagboom | 1988-89 | `b2124`, `b2125` | `b2124`, `b2125` |
-| Gerrie de Jonge | 1976-77 t/m 1977-78 | `b0549`, `b0771`, `b2122` | `b0549`, `b0771`, `b2122` |
-| Gerrit Kramer | 1972-73 t/m 1976-77 | `b0549`, `b0771`, `b0979`, `b2030`, `b2133` | `b0549`, `b0771`, `b0979`, `b2133` |
-| Gerrit Vooys | 1981-82 t/m 1983-84 | `b0071`, `b2085` | `b0071` |
-| Gerrit van Tilburg | 1972-73 t/m 1974-75 | `b2027` |  |
-| Glenn Goulding | 1980-81 t/m 1982-83 | `b0073` | `b0073` |
-| Guido Kopp | 1984-85 t/m 1985-86 | `b0057`, `b0058` | `b0057`, `b0058` |
-| Guus Joppen | 2012-13 t/m 2014-15 | `b2131` | `b2131` |
-| Gé de Renett | 1981-82 t/m 1983-84 | `b0071`, `b0073` | `b0071`, `b0073` |
-| Hans Billekens | 1980-81 t/m 1982-83 | `b0073`, `b0074` | `b0073`, `b0074` |
-| Hans Coort | 1978-79 t/m 1986-87 | `b0057`, `b0071`, `b0073`, `b0074`, `b2123` | `b0057`, `b0071`, `b0073`, `b0074`, `b2123` |
-| Hans Croon | 1978-79 | `b2031` |  |
-| Hans Göbbels | 1963-64 | `b1838` | `b1838` |
-| Hans Mewiss | 1980-81 t/m 1981-82 | `b0073` | `b0073` |
-| Hans Sleven | 1955-56 t/m 1962-63, 1965-66 t/m 1966-67 | `b0065`, `b0466`, `b0675`, `b0689`, `b0690`, `b1620`, `b1622`, `b1646` … | `b2108`, `b2110`, `b2134` |
-| Harold Derix | 1988-89 t/m 1994-95 | `b2125` | `b2125` |
-| Harrie Schreurs | 1975-76 t/m 1980-81 | `b0074`, `b2122` | `b0074`, `b2122` |
-| Harrie Steegh | 1954-55 t/m 1965-66 | `b0118`, `b0138`, `b0437`, `b0457`, `b0541`, `b1586`, `b1605`, `b1635` … | `b0138`, `b2108`, `b2134` |
-| Harrie Winkelmolen | 1984-85 | `b0058` | `b0058` |
-| Henk Janssen | 1976-77 t/m 1982-83, 1984-85 | `b0057`, `b0073`, `b0074` | `b0057`, `b0073`, `b0074` |
-| Huub Schuurs | 1968-69 t/m 1975-76 | `b0066`, `b0067`, `b0722`, `b0753`, `b0759`, `b2104` | `b0066`, `b0067`, `b2104` |
-| Ismo Vorstermans | 2011-12 t/m 2012-13 | `b2131` | `b2131` |
-| Ivo Dahlmans | 1983-84 t/m 1984-85 | `b0057`, `b0071` | `b0057`, `b0071` |
-| Izac Nunumete | 1978-79 t/m 1982-83 | `b0073`, `b0074` | `b0073`, `b0074` |
-| Jack Lenssen | 1984-85 | `b0057` | `b0057` |
-| Jack Weerts | 1988-89 t/m 1991-92 | `b2124`, `b2125` | `b2124`, `b2125` |
-| Jacky Cordang | 1955-56 t/m 1960-61 | `b0065`, `b0437`, `b0439`, `b0441`, `b0541`, `b0679`, `b1720`, `b1723` … | `b2108`, `b2134` |
-| Jacques Hermans | 1969-70 t/m 1978-79 | `b0066`, `b0067`, `b0549`, `b0771`, `b0778`, `b0979`, `b1014`, `b1808` … | `b0066`, `b0067`, `b0549`, `b0771`, `b0979`, `b2104`, `b2122` |
-| Jan Artz | 1983-84 | `b0071` | `b0071` |
-| Jan Erdkamp | 1970-71 | `b2104` | `b2104` |
-| Jan Schatorjé | 1952-53 t/m 1955-56, 1958-59 t/m 1962-63 | `b0065`, `b0474`, `b0679`, `b1358`, `b1611`, `b1613`, `b1620`, `b1877` … | `b2108`, `b2132`, `b2134` |
-| Jan Versleijen | 1995-96, 2000-01 | `b0057`, `b0058` | `b0057`, `b0058` |
-| Jan van Dijk | 2008-09 t/m 2010-11 | `b0549`, `b0766`, `b0771`, `b0979` | `b0549`, `b0771`, `b0979` |
-| Jan van der Meij | 1956-57, 1958-59, 1961-62, 1964-65 | `b1832`, `b1840` | `b1832`, `b1840` |
-| Jason Oost | 2007-08 | `b2105` | `b2105` |
-| Jay Driessen | 1988-89 t/m 1994-95, 2019-20 | `b2124`, `b2125` | `b2124`, `b2125` |
-| Jean-Pierre Pas | 1989-90 | `b2125` | `b2125` |
-| Jeffrey Leiwakabessy | 2011-12 t/m 2012-13 | `b2131` | `b2131` |
-| Jeroen Boere | 1988-89 t/m 1990-91 | `b2124`, `b2125` | `b2124`, `b2125` |
-| Jo Levels | 1978-79, 1981-82 t/m 1982-83 | `b0073` | `b0073` |
-| Jochen Vieten | 1976-77 t/m 1979-80 | `b0531`, `b0549`, `b0771`, `b0788`, `b0789`, `b2074`, `b2076`, `b2077` … | `b0549`, `b0771`, `b2122` |
-| John Roox | 1982-83 t/m 1995-96, 2001-02 | `b0058`, `b0071`, `b1117`, `b1137`, `b1176`, `b1188`, `b1189`, `b1190` … | `b0058`, `b0071`, `b2123`, `b2124`, `b2125` |
-| John Taihuttu | 1981-82 t/m 1985-86 | `b0057`, `b0058`, `b0071`, `b2036` | `b0057`, `b0058`, `b0071` |
-| John Versleeuwen | 1982-83 t/m 1985-86 | `b0057`, `b0058`, `b2123` | `b0057`, `b0058`, `b2123` |
-| John Wolter | 1989-90 | `b2124`, `b2125` | `b2124`, `b2125` |
-| Joop Hendricks | 1970-71, 1972-73 t/m 1973-74 | `b0066`, `b2104` | `b0066`, `b2104` |
-| Joop de Klerk | 1971-72 t/m 1976-77 | `b0067`, `b0549`, `b0771`, `b0979`, `b2030` | `b0067`, `b0549`, `b0771`, `b0979` |
-| Jos Hermkes | 1989-90 | `b0057`, `b2124`, `b2125` | `b0057`, `b2124`, `b2125` |
-| Jos Klingen | 1975-76 t/m 1977-78 | `b0771`, `b0979` | `b0771`, `b0979` |
-| Jos Simons | 1969-70 t/m 1972-73 | `b0066`, `b0067`, `b2104` | `b0066`, `b0067`, `b2104` |
-| Jos Strijkers | 1980-81 | `b0073`, `b0074` | `b0073`, `b0074` |
-| Jos van Aerts | 1984-85 t/m 1985-86, 1989-90 t/m 1990-91 | `b0057`, `b0058` | `b0057`, `b0058` |
-| Juno Verberne | 1987-88 t/m 1995-96 | `b2047`, `b2052`, `b2124`, `b2125` | `b2124`, `b2125` |
-| Karim Soltani | 2005-06 t/m 2007-08 | `b2127` | `b2127` |
-| Kees Jansen | 1973-74 t/m 1975-76 | `b0979` |  |
-| Keisuke Honda | 2007-08 t/m 2009-10 | `b2106`, `b2128`, `b3434` | `b2106`, `b2128` |
-| Ken Leemans | 2002-03 t/m 2004-05, 2007-08 t/m 2011-12 | `b2106`, `b2118`, `b2128`, `b2129` | `b2106`, `b2128`, `b2129` |
-| Klaus Zedler | 1979-80 t/m 1980-81 | `b0074` | `b0074` |
-| Kurt Rettkowski | 1976-77 t/m 1978-79 | `b0549`, `b0771`, `b2122` | `b0549`, `b0771`, `b2122` |
-| Lennart Thy | 2017-18 | `b3259` |  |
-| Leo van Veen | 1988-89 | `b2124` | `b2124` |
-| Leon Kantelberg | 2005-06 t/m 2008-09 | `b2126` | `b2126` |
-| Lorenz Hilkes | 1973-74, 1977-78 t/m 1978-79 | `b0781`, `b2032`, `b2122` | `b2122` |
-| Luwamo Garcia | 2004-05 t/m 2005-06 | `b2118`, `b2126` | `b2126` |
-| Marcel Meeuwis | 2002-03 t/m 2005-06, 2011-12 t/m 2012-13 | `b2130`, `b2131` | `b2130`, `b2131` |
-| Marcel Peters | 1988-89 t/m 1989-90 | `b2124`, `b2125` | `b2124`, `b2125` |
-| Marcel Seip | 2012-13 | `b2131` | `b2131` |
-| Marty van den Tillaar | 1973-74 t/m 1976-77 | `b0771`, `b0979`, `b2133` | `b0771`, `b0979`, `b2133` |
-| Mat Bours | 1977-78 t/m 1984-85 | `b0057`, `b0071`, `b0073`, `b0074` | `b0057`, `b0071`, `b0073`, `b0074` |
-| Mat Teeuwen | 1969-70 t/m 1970-71, 1972-73 | `b0066`, `b0722`, `b2026`, `b2104` | `b0066`, `b2104` |
-| Maurice Graef | 1988-89 t/m 1993-94, 1996-97 t/m 2001-02 | `b2125` | `b2125` |
-| Maya Yoshida | 2010-11 t/m 2012-13 | `b2129`, `b2130` | `b2129`, `b2130` |
-| Michael Timisela | 2007-08 t/m 2011-12 | `b2106`, `b2128`, `b2129` | `b2106`, `b2128`, `b2129` |
-| Michael Uchebo | 2009-10 t/m 2011-12 | `b2130` | `b2130` |
-| Mike Mampuya | 2007-08 t/m 2008-09 | `b2105` | `b2105` |
-| Mohammed Allach | 2004-05 t/m 2007-08 | `b2126` | `b2126` |
-| Niclas Heimann | 2012-13 | `b2131` | `b2131` |
-| Nico van der Meer | 1993-94 t/m 1997-98 | `b2047` |  |
-| Niels Fleuren | 2003-04 t/m 2015-16 | `b2105`, `b2106`, `b2126`, `b2127`, `b2128`, `b2130` | `b2105`, `b2106`, `b2126`, `b2127`, `b2128`, `b2130` |
-| Nils Röseler | 2012-13, 2016-17 t/m 2019-20 | `b2131` | `b2131` |
-| Norbert Ringels | 1985-86 t/m 1986-87 | `b0058`, `b2123`, `b2125` | `b0058`, `b2123`, `b2125` |
-| Nordin Amrabat | 2007-08 | `b2105` | `b2105` |
-| Oguzhan Türk | 2012-13 t/m 2013-14 | `b2131` | `b2131` |
-| Patrick Paauwe | 2009-10 t/m 2010-11 | `b2106`, `b2129` | `b2106`, `b2129` |
-| Pesqueira Josué | 2010-11 | `b2129` | `b2129` |
-| Peter Corbijn | 1985-86 t/m 1986-87 | `b0058`, `b2040`, `b2123` | `b0058`, `b2123` |
-| Peter Franken | 1977-78 t/m 1979-80 | `b2078`, `b2122` | `b2122` |
-| Peter Reekers | 2006-07 t/m 2008-09 | `b2105` | `b2105` |
-| Peter Ressel | 1980-81 t/m 1983-84 | `b0071`, `b0073` | `b0071`, `b0073` |
-| Peter van den Bergh | 1982-83 t/m 1983-84 | `b0071` | `b0071` |
-| Piet Hogenhout | 1983-84 | `b0057`, `b0071` | `b0057`, `b0071` |
-| Piet Schroemges | 1961-62 t/m 1967-68, 1970-71 t/m 1973-74 | `b0066`, `b0067`, `b0470`, `b0474`, `b0475`, `b0476`, `b0477`, `b1832` … | `b0066`, `b0067`, `b1832`, `b2104` |
-| Piet Vossen | 1970-71 | `b2104` | `b2104` |
-| Pleun Strik | 1982-83 t/m 1983-84 | `b0071` | `b0071` |
-| Rachid Ofrany | 2006-07 t/m 2008-09, 2010-11 | `b2105`, `b2127` | `b2105`, `b2127` |
-| Rein Baart | 1998-99 t/m 2000-01, 2005-06 t/m 2006-07 | `b2127` | `b2127` |
-| Rick Verbeek | 2008-09 t/m 2011-12 | `b2128` | `b2128` |
-| Ricky van Haaren | 2012-13 | `b2131` | `b2131` |
-| Rob Monnee | 1976-77 t/m 1977-78 | `b0549`, `b0768`, `b0771`, `b2122` | `b0549`, `b2122` |
-| Rob Rijnink | 1988-89 t/m 1989-90 | `b2125` | `b2125` |
-| Roger Polman | 1989-90 t/m 1995-96 | `b2125` | `b2125` |
-| Rogier Molhoek | 2011-12 | `b2130` | `b2130` |
-| Roland Bergkamp | 2012-13 | `b2131` | `b2131` |
-| Ruben Schaken | 2008-09 t/m 2009-10 | `b2106`, `b2128` | `b2106`, `b2128` |
-| Ruud Bovee | 1989-90 t/m 1990-91 | `b2125` | `b2125` |
-| Ruud Boymans | 2009-10 t/m 2010-11 | `b2129` | `b2129` |
-| Ruud Verhappen | 1999-00 t/m 2002-03 | `b2117` |  |
-| Samir El Gaaouiri | 2007-08 t/m 2008-09 | `b2128` | `b2128` |
-| Sandro Calabro | 2007-08 t/m 2009-10 | `b2106`, `b2128` | `b2106`, `b2128` |
-| Sef Vergoossen | 1978-79, 1981-82 t/m 1985-86, 1988-89 | `b0057`, `b0058`, `b0071`, `b0073`, `b0798`, `b1085`, `b1087` | `b0057`, `b0058`, `b0071`, `b0073` |
-| Sjef Blatter | 1971-72 | `b0067` | `b0067` |
-| Sjors Verdellen | 1999-00 t/m 2009-10 | `b2105`, `b2126`, `b2127`, `b2128` | `b2105`, `b2126`, `b2127`, `b2128` |
-| Toine van Mierlo | 1989-90 | `b2125` | `b2125` |
-| Tom Tullemans | 1976-77, 1979-80 t/m 1980-81 | `b0073`, `b0074` | `b0073`, `b0074` |
-| Ves Jacobs | 1969-70 t/m 1972-73 | `b0066`, `b0067`, `b2104` | `b0066`, `b0067`, `b2104` |
-| Wiel Smets | 1970-71 t/m 1973-74 | `b0066`, `b2104` | `b0066`, `b2104` |
-| Wiel van Elderen | 1962-63 t/m 1964-65 | `b1840` | `b1840` |
-| Wilko de Vogt | 2011-12 | `b2130` | `b2130` |
-| Willem Janssen | 2004-05 t/m 2006-07 | `b2118`, `b2126`, `b2127` | `b2126`, `b2127` |
-| Willy Heger | 1949-50, 1953-54 t/m 1956-57 | `b0567`, `b0568`, `b1635`, `b2132` | `b0567`, `b2132` |
-| Wim Jacobs | 1994-95 t/m 2000-01 | `b0058` | `b0058` |
-| Wim Janssen | 1970-71 t/m 1973-74 | `b0066`, `b0067` | `b0066`, `b0067` |
-| Wim Moorman | 1984-85 | `b0058` | `b0058` |
-| Yanic Wildschut | 2011-12 t/m 2012-13 | `b2130`, `b2131` | `b2130`, `b2131` |
+| Persoon | Seizoenen bij VVV | Andere beelden | Met positie | Waarom geen uitsnede |
+|---|---|---|---|---|
+| Arie de Oude | 1963-64 | `b0470`, `b1811`, `b1838`, `b2009` | `b1838` | b1838: krantenfoto te wazig |
+| Arno Arts | 2003-04 t/m 2004-05 | `b2118` |  |  |
+| Bas Jacobs | 2000-01, 2002-03 t/m 2006-07 | `b2118` |  |  |
+| Bernard Hofstede | 1999-00 t/m 2004-05 | `b2118` |  |  |
+| Carlos Hasselbaink | 1993-94 | `b2047` |  |  |
+| Eddy Beckers | 1974-75 t/m 1975-76 | `b0987` |  |  |
+| Frans Körver | 1992-93 t/m 1993-94 | `b2047` |  |  |
+| Gerrit van Tilburg | 1972-73 t/m 1974-75 | `b2027` |  |  |
+| Guido Kopp | 1984-85 t/m 1985-86 | `b0057`, `b0058` | `b0057`, `b0058` | b0057: zittende rij heeft 7 personen en 6 namen; b0058: middelste rij 12 gezichten, 11 namen |
+| Hans Croon | 1978-79 | `b2031` |  |  |
+| Hans Göbbels | 1963-64 | `b1838` | `b1838` | b1838: krantenfoto te wazig |
+| Harrie Schreurs | 1975-76 t/m 1980-81 | `b0074`, `b2122` | `b0074`, `b2122` | b0074: gezicht te klein (± 40 px); b2122: rijen op de tribune niet eenduidig |
+| Harrie Winkelmolen | 1984-85 | `b0058` | `b0058` | b0058: middelste rij 12 gezichten, 11 namen |
+| Jan van Dijk | 2008-09 t/m 2010-11 | `b0549`, `b0766`, `b0771`, `b0979` | `b0549`, `b0771`, `b0979` | koppeling twijfelachtig (masseur jaren 70 op een ID met seizoenen 2008-11); b0979 te klein |
+| Jochen Vieten | 1976-77 t/m 1979-80 | `b0531`, `b0549`, `b0771`, `b0788`, `b0789`, `b2074`, `b2076`, `b2077` … | `b0549`, `b0771`, `b2122` | b2122: rijen niet eenduidig; b0549/b0771: gezicht te klein |
+| Kees Jansen | 1973-74 t/m 1975-76 | `b0979` |  |  |
+| Klaus Zedler | 1979-80 t/m 1980-81 | `b0074` | `b0074` | b0074: gezicht te klein (± 40 px) |
+| Kurt Rettkowski | 1976-77 t/m 1978-79 | `b0549`, `b0771`, `b2122` | `b0549`, `b0771`, `b2122` | b2122: rijen niet eenduidig; b0549/b0771: gezicht te klein |
+| Lennart Thy | 2017-18 | `b3259` |  |  |
+| Lorenz Hilkes | 1973-74, 1977-78 t/m 1978-79 | `b0781`, `b2032`, `b2122` | `b2122` | b2122: rijen niet eenduidig |
+| Mat Teeuwen | 1969-70 t/m 1970-71, 1972-73 | `b0066`, `b0722`, `b2026`, `b2104` | `b0066`, `b2104` | b0066 en b2104 tonen op de aangewezen plek twee verschillende mensen |
+| Nico van der Meer | 1993-94 t/m 1997-98 | `b2047` |  |  |
+| Peter Franken | 1977-78 t/m 1979-80 | `b2078`, `b2122` | `b2122` | b2122: rijen niet eenduidig |
+| Rob Monnee | 1976-77 t/m 1977-78 | `b0549`, `b0768`, `b0771`, `b2122` | `b0549`, `b2122` | b2122: rijen niet eenduidig; b0549: gezicht te klein |
+| Ruud Verhappen | 1999-00 t/m 2002-03 | `b2117` |  |  |
+| Wim Jacobs | 1994-95 t/m 2000-01 | `b0058` | `b0058` | b0058: middelste rij 12 gezichten, 11 namen |
 
 ## 4. Overig (2)
 

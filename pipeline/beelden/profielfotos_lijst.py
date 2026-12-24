@@ -21,6 +21,25 @@ sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
 from build_stats import seizoen_van  # noqa: E402
 
 
+# Waarom een persoon met een positie op een groepsfoto (nog) geen uitsnede heeft (ronde 24-12-2026, zelf bekeken).
+GEEN_UITSNEDE = {
+    'arie-de-oude': 'b1838: krantenfoto te wazig',
+    'hans-gobbels': 'b1838: krantenfoto te wazig',
+    'guido-kopp': 'b0057: zittende rij heeft 7 personen en 6 namen; b0058: middelste rij 12 gezichten, 11 namen',
+    'harrie-winkelmolen': 'b0058: middelste rij 12 gezichten, 11 namen',
+    'wim-jacobs': 'b0058: middelste rij 12 gezichten, 11 namen',
+    'harrie-schreurs': 'b0074: gezicht te klein (± 40 px); b2122: rijen op de tribune niet eenduidig',
+    'klaus-zedler': 'b0074: gezicht te klein (± 40 px)',
+    'jochen-vieten': 'b2122: rijen niet eenduidig; b0549/b0771: gezicht te klein',
+    'kurt-rettkowski': 'b2122: rijen niet eenduidig; b0549/b0771: gezicht te klein',
+    'lorenz-hilkes': 'b2122: rijen niet eenduidig',
+    'peter-franken': 'b2122: rijen niet eenduidig',
+    'rob-monnee': 'b2122: rijen niet eenduidig; b0549: gezicht te klein',
+    'mat-teeuwen': 'b0066 en b2104 tonen op de aangewezen plek twee verschillende mensen',
+    'jan-van-dijk': 'koppeling twijfelachtig (masseur jaren 70 op een ID met seizoenen 2008-11); b0979 te klein',
+}
+
+
 def main():
     cat = json.load(open(os.path.join(HIER, 'catalogus.json'), encoding='utf-8'))['beelden']
     d = json.load(open(os.path.join(ROOT, 'site', 'data.json'), encoding='utf-8'))
@@ -106,11 +125,11 @@ def main():
     w('Historiesite-portret blijft voorlopig online. Uitsnede alleen waar bijschrift of bron de persoon bij positie aanwijst')
     w('en het gezicht herkenbaar is (liefst ≥ 150 px). *Positie* = er is een koppeling met `positie` (kandidaat voor een uitsnede).')
     w('')
-    w('| Persoon | Seizoenen bij VVV | Andere beelden | Met positie |')
-    w('|---|---|---|---|')
+    w('| Persoon | Seizoenen bij VVV | Andere beelden | Met positie | Waarom geen uitsnede |')
+    w('|---|---|---|---|---|')
     for pid, anders in groep:
         pos = [b['id'] for b in anders for k in pers(b) if k['id'] == pid and k.get('positie')]
-        w(f"| {naam.get(pid, pid)} | {sz_txt(pid)} | {', '.join('`' + b['id'] + '`' for b in anders[:8])}{' …' if len(anders) > 8 else ''} | {', '.join('`' + x + '`' for x in pos)} |")
+        w(f"| {naam.get(pid, pid)} | {sz_txt(pid)} | {', '.join('`' + b['id'] + '`' for b in anders[:8])}{' …' if len(anders) > 8 else ''} | {', '.join('`' + x + '`' for x in pos)} | {GEEN_UITSNEDE.get(pid, '')} |")
     w('')
     w(f'## 4. Overig ({len(overig)})')
     w('')

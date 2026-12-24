@@ -2387,12 +2387,23 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   - **297 offline**: nieuwe status `offline` (vastgelegd in `docs/BEELDEN.md`; `build_beelden.py`: wel alle controles, niet publiceren,
     niet in de index; aantal in de bouwregel). Notitie "Voorlopig offline, besluit Dave 24-12-2026: alternatief zoeken." Niets van R2
     verwijderd; terugzetten = `status` weghalen. Profielfoto's nu 298.
-  - **Uitsneden voor de 153: niet gedaan, geblokkeerd.** De beelden staan op R2 en `beeld.goodoldvenlo.nl` is vanuit deze sessie niet
-    bereikbaar (proxy: host niet toegestaan); zonder de groepsfoto's kan ik niet knippen of beoordelen. 146 van hen hebben een koppeling
-    met `positie` (kandidaat). Hun historiesite-portret blijft online (correctie Dave).
+  - **Uitsneden voor de 153** (24-12-2026, na toegang tot `beeld.goodoldvenlo.nl`): webversies van 33 groepsfoto's opgehaald,
+    gezichten gezocht (OpenCV) en per rij geteld tegen het bijschrift; alleen waar het aantal gezichten per rij klopt met de namen
+    (of na eigen controle) geknipt. Elke uitsnede zelf bekeken; wie op meer foto's staat, is naast elkaar vergeleken (zelfde persoon?).
+    **132 nieuwe portretten** (`b3443`–`b3574`, soort portret, bron en toestemming van de groepsfoto, bijschrift "<naam>, uitsnede uit
+    de teamfoto: …", notitie met bronbeeld en positie), `hoofd: true`; het historiesite-portret blijft als extra beeld. Bestanden
+    `site/foto/<persoon>-uitsnede.jpg` + `_t.jpg` (gaan met de R2-workflow mee). Meeste uit de VI-posters (gezicht 75–170 px); kleiner
+    maar scherp en bekeken: VI-poster 1981-82 (`b0073`, ± 50 px), boekscan 1975 (`b0979`, Klingen), Delpher 1964 (`b1840`), VI-artikelen
+    1954/1959/1976 (`b2108`, `b2132`, `b2133`), collage (`b2110`, namen op de shirts).
+  - **Niet geknipt (14 met positie, reden in `docs/PROFIELFOTOS.md` deel 3):** `b1838` te wazig (De Oude, Göbbels); `b0057`/`b0058`
+    rij telt niet (Köpp, Winkelmolen, Wim Jacobs); `b0074`, `b0549`, `b0771` te klein; `b2122` (tribune) rijen niet eenduidig (Schreurs,
+    Vieten, Rettkowski, Hilkes, Franken, Monnee; alleen de voorste rij wel); Mat Teeuwen (`b0066` en `b2104` tonen verschillende mensen);
+    Jan van Dijk (zie *Openstaand*). Hun historiesite-portret blijft online.
+  - **Gemeentearchief-portretten Aarnseth, Erkens, Spikofski** (`b0699`, `b0698`, `b0697`) bekeken: liggend formaat, maar één persoon,
+    gezicht groot en scherp: bruikbaar, keuze blijft.
   - **Lijst**: `docs/PROFIELFOTOS.md`, gegenereerd door `pipeline/beelden/profielfotos_lijst.py`: vervangen (61, incl. eerdere
-    vervangingen zoals de clubfotograaf-portretten), zoeklijst offline (297, naam/rol/seizoenen), groepsfoto (158, met beelden en
-    positie), overig (2).
+    vervangingen zoals de clubfotograaf-portretten; nu 193 met de uitsneden), zoeklijst offline (297, naam/rol/seizoenen), groepsfoto
+    (nu 26, met beelden, positie en waarom geen uitsnede), overig (2). Profielfoto's: 298 (aantal personen gelijk, 132 met een nieuw beeld).
 - **PSV-logo 1917 (Philips-sport) met witte cirkel** (22-12-2026, besluit Dave): `site/logos/psv-1917.png` (zelfde naam, nu 329×329) heeft
   een effen witte cirkel achter het zwarte embleem (buitenrand + 5 px), transparant daarbuiten; tekening ongewijzigd. Notitie bij de periode
   in `pipeline/clublogos.json`. `psv-1933.png` en `psv-1982.png` op donkere achtergrond bekeken: goed leesbaar, niets veranderd.
@@ -2802,8 +2813,12 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
-- **Uitsneden profielfoto's (153 personen op groeps-/wedstrijdfoto's):** wacht op toegang tot `beeld.goodoldvenlo.nl` (of de
-  bestanden lokaal); kandidaten met positie in `docs/PROFIELFOTOS.md`, deel 3.
+- **Dave – Jan van Dijk:** `jan-van-dijk` heeft volgens de data seizoenen 2008-11 (speler), maar op de teamfoto's `b0549`, `b0771` en
+  `b0979` is de masseur Jan van Dijk uit de jaren 70 aan dit ID gekoppeld. Is dat dezelfde persoon of moet de masseur een eigen ID (rol B)?
+  Ook: welke Jan van Dijk staat op het historiesite-portret? Geen uitsnede gemaakt.
+- **Scherpere uitsneden (voorstel):** de uitsneden komen uit de webversies (max. 2000 px). De VI-posters staan op R2 als origineel van
+  ± 5000 px; met `uitsnede` (zie `docs/BEELDEN.md`, Beelden draaien en uitsnijden) en `origineel` van het bronbeeld kan de workflow
+  scherpere versies maken. Niet gedaan (workflow start pas op main, en een gedeeld origineel is nieuw); Dave beslist.
 - **Dave – overige namen op `b3311`** (Ferencváros – VVV, 28-5-1978): gekoppeld zijn Ger van Rosmalen, Mikan Jovanovic, Eddy Sobczak en
   Piet Pala (zie *Af*). Nog zonder naam: staand 1e, 4e, 5e en 6e van links, gehurkt 1e, 2e en 4e van links (opstelling volgens de data verder:
   Franken, Hermans, Nijssen, Van der Weide, Hilkes, De Jonge, Janssen, wissel Bothmer). Ger van Rosmalen is bevestigd (22-12-2026); alleen "staand" is aangenomen.
