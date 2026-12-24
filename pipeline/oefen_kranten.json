@@ -1,5 +1,5 @@
 {
- "_uitleg": "Oefenduels 1955-1965 die uit Delpher-kranten komen (Dagblad voor Noord-Limburg, De nieuwe Limburger, Limburgsch dagblad, Nijmeegsch dagblad, Arnhemsche courant, Ons Noorden e.a.). 'toevoegen' = duels die niet op de clubsite of in Wikipedia staan (type V, of X voor een afgebroken duel dat niet meetelt); 'corrigeren' = oefenduels van de clubsite waarvan de krant een andere datum of plaats geeft (sleutel 'datum|tegenstander', zoals in data.json). 'bronnen' volgt het formaat van wedstrijd_bronnen.json. ht = ruststand thuis-uit. Toegepast in build_data.py (blok krantenverslagen oefenduels).",
+ "_uitleg": "Oefenduels 1955-1965 die uit Delpher-kranten komen (Dagblad voor Noord-Limburg, De nieuwe Limburger, Limburgsch dagblad, Nijmeegsch dagblad, Arnhemsche courant, Ons Noorden e.a.). 'toevoegen' = duels die niet op de clubsite of in Wikipedia staan (type V, of X voor een afgebroken duel dat niet meetelt); 'corrigeren' = oefenduels van de clubsite waarvan de krant een andere datum of plaats geeft (sleutel 'datum|tegenstander', zoals in data.json). 'bronnen' volgt het formaat van wedstrijd_bronnen.json. ht = ruststand thuis-uit. Toegepast in build_data.py (blok krantenverslagen oefenduels). Sinds 24-12-2026 ook twee oefenduels uit 2008 en 2026 met een website of Instagram als bron ('link' in plaats van 'delpher'); Wikipedia is daar de andere bron en wordt door de bouw zelf toegevoegd.",
  "toevoegen": [
   {
    "d": "1956-05-10",
@@ -368,6 +368,46 @@
       "uitslag",
       "ruststand"
      ]
+    }
+   ]
+  },
+  {
+   "d": "2008-02-21",
+   "h": 0,
+   "o": "Odra Opole",
+   "gf": 0,
+   "ga": 1,
+   "ht": "0-0",
+   "note": "Oefenduel tijdens een trainingskamp van Odra Opole in Nederland; volgens Wikipedia gespeeld op Sportpark De Wieën in Venray. Ugo Enyinnaya scoorde in de 81e minuut.",
+   "bronnen": [
+    {
+     "naam": "WP SportoweFakty",
+     "datum": "2008-02-21",
+     "link": "https://sportowefakty.wp.pl/pilka-nozna/8509/odra-opole-vvv-venlo-10-w-meczu-sparingowym",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten"
+     ]
+    }
+   ]
+  },
+  {
+   "d": "2026-11-23",
+   "h": 1,
+   "o": "MVV Maastricht",
+   "gf": 2,
+   "ga": 0,
+   "plaats": "Kelpen-Oler",
+   "note": "Besloten oefenduel op het terrein van DFO'20 in Kelpen-Oler. Rachid El Amri, aanvoerder van de O17, maakte zijn officieuze debuut in het eerste elftal.",
+   "bronnen": [
+    {
+     "naam": "Instagram VVV-Venlo O17",
+     "link": "https://www.instagram.com/o17_vvv_venlo/",
+     "velden": [
+      "uitslag"
+     ],
+     "notitie": "bericht zelf niet ingezien, inhoud via een nieuwsbericht van 25-11-2026"
     }
    ]
   }

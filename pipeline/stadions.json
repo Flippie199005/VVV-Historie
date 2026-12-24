@@ -1209,6 +1209,14 @@
         "Wikipedia – FC VVV in het seizoen 1977/78"
       ],
       "notitie": "Stadion van Ferencváros aan de Üllői út."
+    },
+    "t-ven-kelpen-oler": {
+      "naam": "Sportpark 't Ven",
+      "plaats": "Kelpen-Oler",
+      "bronnen": [
+        "Wikipedia – VVV-Venlo in het seizoen 2026/27"
+      ],
+      "notitie": "Terrein van DFO'20."
     }
   },
   "thuisstadions": {
@@ -2240,6 +2248,12 @@
     "1978-05-28": {
       "st": "ulloi-uti-stadion",
       "bron": "Népsport 1978-05-29 (Üllői út); Wikipedia – FC VVV in het seizoen 1977/78"
+    },
+    "2026-11-23": {
+      "st": "t-ven-kelpen-oler",
+      "neutraal": true,
+      "bron": "Wikipedia – VVV-Venlo in het seizoen 2026/27, Instagram VVV-Venlo O17",
+      "notitie": "Besloten oefenduel op het terrein van DFO'20."
     }
   }
 }
