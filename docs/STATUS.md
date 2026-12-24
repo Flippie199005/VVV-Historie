@@ -8,6 +8,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Uitgezocht uit de lijst ontbrekende duels (24-12-2026):**
+  - SC Amersfoort – FC VVV 2-0 (17-10-1982): geschrapt duel. Wikipedia (FC VVV in het seizoen 1982/83: doorgestreept, "uitslag geschrapt
+    na faillissement SC Amersfoort op 15 december 1982"; Eerste divisie 1982/83/Wedstrijden: "de gespeelde wedstrijden telden niet mee")
+    en de eindstand (VVV 30 duels, 16 clubs) zeggen hetzelfde; onze data heeft 30 competitieduels van VVV in 1982-83 en klopt met de
+    stand. Niet ingevoerd (telt niet mee; beide bronnen zijn Wikipedia). Kan desgewenst als niet-tellend duel (`c` "X") erbij; Dave beslist.
+  - VVV – MVV Maastricht 2-0 (oefenduel, maandag 23-11-2026, Kelpen-Oler, zonder publiek, makers onbekend): alleen Wikipedia. ESPN en
+    vvv-venlo.nl zijn vanuit deze omgeving niet bereikbaar; niet ingevoerd.
+  - Prompts voor de overige 44 duels (39 waarschijnlijk ontbrekend + 5 zonder uitslag, inclusief MVV):
+    `docs/prompts/ontbrekende_oefenduels_deel1.md` (1954-1966, 18), `deel2.md` (1967-1999, 12), `deel3.md` (2000-2026, 14).
 - **Duels op Wikipedia die niet bij ons staan (vraag Dave 24-12-2026):** alle Wikipedia-seizoenspagina's (1954-55 t/m 2026-27)
   vergeleken met data.json (zelfde dag ±1). Lijst in `docs/ONTBREKENDE_DUELS_WIKIPEDIA.md`; niets ingevoerd (een oefenduel uit de
   proftijd heeft twee bronnen nodig). Waarschijnlijk echt ontbrekend: 1954-1979 24, 1980-1999 7, 2000-2026 9 (bijna alle oefenduels;
@@ -743,6 +752,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **C – automatische invoer mist oefenduels:** `wedstrijd_invoeren.py` verwerkt alleen duels uit `data.json → fixtures`, en dat
+  programma komt van ESPN (`LIGA = ['ned.2', 'ned.1', 'ned.cup']`). Oefenduels staan daar niet in, dus ze worden nooit opgepakt; Wikipedia
+  vult alleen bestaande duels aan. Voorbeeld: VVV – MVV Maastricht 2-0 (23-11-2026, achter gesloten deuren) staat op Wikipedia maar niet
+  bij ons. Graag bekijken of oefenduels uit de Wikipedia-seizoenspagina (sectie "Tijdens het seizoen"/"Voorbereiding") plus het
+  clubverslag als tweede bron automatisch kunnen worden voorgesteld.
 - ~~**C – tijdlijn: "Naam wordt weer VVV" op 10-8-1955:** `build_stats.py` (r.~495) slaat clubnamen "VVV" vanaf 1954 over (behalve 1985),
   dus de terugkeer naar VVV in 1955 verschijnt niet. Graag een regel "Naam wordt weer VVV" (soort naam) voor de naam VVV met `van`
   "1955-08", gedateerd 10-8-1955 (staat in de `datum_notitie`; `van` blijft "1955-08" omdat maar één bron de vergadering na afloop meldt),

@@ -49,7 +49,7 @@ Oordeel: *waarschijnlijk echt ontbrekend* = geen duel bij ons binnen tien dagen 
 | 3-8-1980 | uit | Schwarz-Weiß Essen | Schwarz-Weiß Essen – FC VVV 4-0 | oefen | FC VVV in het seizoen 1980/81 | variant: Schwarz-Weiss Essen – VVV 4-0 staat bij ons op 1-8-1980 |
 | 27-12-1980 | thuis | Oost-Nederland | FC VVV – Oost-Nederland 5-6 | oefen | FC VVV in het seizoen 1980/81 | waarschijnlijk echt ontbrekend |
 | 27-12-1980 | thuis | Noord- en Midden-Limburgse amateurs | FC VVV – Noord- en Midden-Limburgse amateurs 7-7 | oefen | FC VVV in het seizoen 1980/81 | waarschijnlijk echt ontbrekend |
-| 17-10-1982 | uit | SC Amersfoort | SC Amersfoort – FC VVV 2-0 | competitie | FC VVV in het seizoen 1982/83 | competitieduel, niet bij ons; nagaan of het geschrapt is (SC Amersfoort speelde het seizoen 1982-83 niet uit?) |
+| 17-10-1982 | uit | SC Amersfoort | SC Amersfoort – FC VVV 2-0 | competitie | FC VVV in het seizoen 1982/83 | uitgezocht: geschrapt. SC Amersfoort ging op 15-12-1982 failliet; de gespeelde duels telden niet mee (Wikipedia-seizoenspagina en Eerste divisie 1982/83/Wedstrijden; eindstand: VVV 30 duels). Niet invoeren |
 | 30-11-1982 | uit | Volharding | Volharding – FC VVV 1-2 | oefen | FC VVV in het seizoen 1982/83 | waarschijnlijk echt ontbrekend |
 | 16-7-1984 | uit | EVV | EVV – FC VVV 0-21 | oefen | FC VVV in het seizoen 1984/85 | variant: EVV – VVV 0-21 staat bij ons op 18-7-1984 |
 | 31-10-1991 | thuis | Wilhelmina '08 | VVV – Wilhelmina '08 2-0 | oefen | VVV in het seizoen 1991/92 | waarschijnlijk echt ontbrekend |
@@ -87,3 +87,5 @@ Oordeel: *waarschijnlijk echt ontbrekend* = geen duel bij ons binnen tien dagen 
 | 11-1-2026 | uit | Roda JC | Roda JC – VVV-Venlo (geen uitslag) | competitie | VVV-Venlo in het seizoen 2025/26 | geen uitslag; Roda JC – VVV staat bij ons op 26-1-2026 (waarschijnlijk uitgesteld) |
 | 23-11-2026 | thuis | MVV Maastricht | VVV-Venlo – MVV Maastricht 2-0 | oefen | VVV-Venlo in het seizoen 2026/27 | waarschijnlijk echt ontbrekend |
 | 27-11-2026 | thuis | RKC Waalwijk | VVV-Venlo – RKC Waalwijk (geen uitslag) | competitie | VVV-Venlo in het seizoen 2026/27 | geen uitslag; inhaalduel VVV – RKC Waalwijk staat bij ons op 8-12-2026 |
+
+Onderzoeksprompts voor de waarschijnlijk echt ontbrekende duels en de duels zonder uitslag: `docs/prompts/ontbrekende_oefenduels_deel1.md` (1954-1966), `deel2.md` (1967-1999) en `deel3.md` (2000-2026).
