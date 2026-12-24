@@ -1,0 +1,807 @@
+[
+  {
+    "id": "O01",
+    "datum_lijst": "27-2-1955",
+    "tegenstander_lijst": "Fortuna '54",
+    "gevonden": true,
+    "datum": "27-2-1955",
+    "vvv": "thuis",
+    "tegenstander": "Fortuna '54",
+    "uitslag_vvv_eerst": "2-4",
+    "bronnen": [
+      {
+        "naam": "Limburgsch Dagblad",
+        "datum": "1955-02-28",
+        "titel": "Geleense ploeg won Goed sneeuwvoetbal bij VVV-Fortuna (2-4)",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:010418405:mpeg21:a0098",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "De Nieuwe Limburger",
+        "datum": "1955-02-28",
+        "titel": "Vriendschappelijk voetballesje VVV verloor aantrekkelijk duel van Fortuna in de sneeuw (2-4)",
+        "link": "https://resolver.kb.nl/resolve?urn=MMCC02:211169049:mpeg21:a00056",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "Het Vrije Volk",
+        "datum": "1955-02-28",
+        "titel": "Feijenoord scoort vijf doelpunten...",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:010952062:mpeg21:a0120",
+        "gelezen": "OCR"
+      }
+    ],
+    "opmerking": "Gelijk aan de lijst. Gespeeld op Sportpark De Berckt in Baarlo. Het Vrije Volk en een ander blad schrijven VVV '03 in plaats van VVV."
+  },
+  {
+    "id": "O02",
+    "datum_lijst": "12-6-1960",
+    "tegenstander_lijst": "Borussia Mönchengladbach",
+    "gevonden": true,
+    "datum": "12-6-1960",
+    "vvv": "neutraal",
+    "tegenstander": "Borussia Mönchengladbach",
+    "uitslag_vvv_eerst": "5-6",
+    "bronnen": [
+      {
+        "naam": "De Nieuwe Limburger",
+        "datum": "1960-06-13",
+        "titel": "6-5 nederlaag VVV verloor doelpuntrijeke wedstrijd tegen Borussia",
+        "link": "https://resolver.kb.nl/resolve?urn=MMCC02:211190059:mpeg21:a00057",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "Dagblad voor Noord-Limburg",
+        "datum": "1960-06-13",
+        "titel": "Borassia-VVV 6-5",
+        "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048062034:mpeg21:a00049",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "Het Parool",
+        "datum": "1960-06-13",
+        "titel": "Nederland op achtste plaats Russische damesploeg werd Europees kampioen basketball",
+        "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010838537:mpeg21:a0275",
+        "gelezen": "OCR"
+      }
+    ],
+    "opmerking": "Afwijking (thuis/uit): gespeeld in Bracht (Duitsland), bij de opening van het nieuwe veld van de voetbalvereniging daar. De kranten schrijven Borussia - VVV 6-5."
+  },
+  {
+    "id": "O03",
+    "datum_lijst": "1-5-1961",
+    "tegenstander_lijst": "SC Irene",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O04",
+    "datum_lijst": "5-3-1970",
+    "tegenstander_lijst": "LVVV",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O05",
+    "datum_lijst": "26-7-1972",
+    "tegenstander_lijst": "Reuver",
+    "gevonden": true,
+    "datum": "26-7-1972",
+    "vvv": "thuis",
+    "tegenstander": "Reuver",
+    "uitslag_vvv_eerst": "1-0",
+    "bronnen": [
+      {
+        "naam": "Limburgsch Dagblad",
+        "datum": "1972-07-27",
+        "titel": "HEER BOOD MVV GOED PARTIJ: 0-3",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:010555673:mpeg21:a0259",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "Leeuwarder Courant",
+        "datum": "1972-07-27",
+        "titel": "In duel tegen West Bromwich Feijenoorders Israël en Boskamp ernstig aan knieën gewond",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:010619091:mpeg21:a0318",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "De Telegraaf",
+        "datum": "1972-07-27",
+        "titel": "Dramatische start voor Feyenoord door ANNE GEELOF",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:011197331:mpeg21:a0206",
+        "gelezen": "OCR"
+      }
+    ],
+    "opmerking": "Afwijking (uitslag): alle gevonden kranten geven een zege van VVV met 1-0, niet 4-0. De Leeuwarder Courant schrijft VVV - Reuver. De datum volgt uit de kranten van 27 juli. De Telegraaf noemt de rust anders (0-0) dan het Limburgsch Dagblad (1-0)."
+  },
+  {
+    "id": "O06",
+    "datum_lijst": "6-12-1972",
+    "tegenstander_lijst": "RFC",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O07",
+    "datum_lijst": "24-1-1974",
+    "tegenstander_lijst": "RKMV",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O08",
+    "datum_lijst": "16-5-1974",
+    "tegenstander_lijst": "Duits Militair Elftal",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O09",
+    "datum_lijst": "20-7-1974",
+    "tegenstander_lijst": "VVV '03",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O10",
+    "datum_lijst": "4-8-1974",
+    "tegenstander_lijst": "Leicester City",
+    "gevonden": true,
+    "datum": "3-8-1974",
+    "vvv": "thuis",
+    "tegenstander": "Leicester City",
+    "uitslag_vvv_eerst": "1-3",
+    "bronnen": [
+      {
+        "naam": "Algemeen Dagblad",
+        "datum": "1974-08-05",
+        "titel": "Vriendschappelijk voetbal werd keiharde strijd",
+        "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:002906004:mpeg21:a00137",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "NRC Handelsblad",
+        "datum": "1974-08-05",
+        "titel": "van het scorebord Atletiek",
+        "link": "https://resolver.kb.nl/resolve?urn=KBNRC01:000032969:mpeg21:a0102",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "Nieuwsblad van het Noorden",
+        "datum": "1974-08-05",
+        "titel": "Niet vriendelijk",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:011017003:mpeg21:a0206",
+        "gelezen": "OCR"
+      }
+    ],
+    "opmerking": "Afwijking (datum): de kranten van maandag 5 augustus geven de uitslag. NRC Handelsblad zet bij zondagduels \"(zondag)\" en bij dit duel niet, dus het was zaterdag 3 augustus. De maker voor VVV was Jovanovic."
+  },
+  {
+    "id": "O11",
+    "datum_lijst": "9-10-1974",
+    "tegenstander_lijst": "Helden Combinatie",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O12",
+    "datum_lijst": "25-3-1975",
+    "tegenstander_lijst": "Belfeldia",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O13",
+    "datum_lijst": "29-7-1978",
+    "tegenstander_lijst": "MVV Maastricht",
+    "gevonden": true,
+    "datum": "29-7-1978",
+    "vvv": "neutraal",
+    "tegenstander": "MVV",
+    "uitslag_vvv_eerst": "1-1",
+    "bronnen": [
+      {
+        "naam": "Limburgsch Dagblad",
+        "datum": "1978-07-31",
+        "titel": "MVV laat winst glippen tegen VVV",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:010563223:mpeg21:a0145",
+        "gelezen": "OCR"
+      }
+    ],
+    "opmerking": "Afwijking (thuis/uit): gespeeld in Sevenum. De uitslag volgt uit het verslag: MVV kwam op voorsprong en VVV maakte in de laatste minuut gelijk. De krant van maandag 31 juli noemt de speeldag niet, 29 juli past daarbij."
+  },
+  {
+    "id": "O14",
+    "datum_lijst": "17-8-1978",
+    "tegenstander_lijst": "TSV Giesen",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O15",
+    "datum_lijst": "21-7-1979",
+    "tegenstander_lijst": "Spfg. Jahn Forchheim",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O16",
+    "datum_lijst": "6-8-1979",
+    "tegenstander_lijst": "Witten 07",
+    "gevonden": true,
+    "datum": "8-8-1979",
+    "vvv": "uit",
+    "tegenstander": "VOS",
+    "uitslag_vvv_eerst": "2-0",
+    "bronnen": [
+      {
+        "naam": "De Volkskrant",
+        "datum": "1979-08-09",
+        "titel": "Aztecs op schot tegen Seattle",
+        "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010881939:mpeg21:a0200",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "Nieuwsblad van het Noorden",
+        "datum": "1979-08-09",
+        "titel": "Cambuur simpel langs Leeuwarder Zwaluwen",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:011018796:mpeg21:a0285",
+        "gelezen": "OCR"
+      }
+    ],
+    "opmerking": "Afwijking (tegenstander en waarschijnlijk datum): de kranten van donderdag 9 augustus geven VOS - VVV 0-2, doelpunten Jovanovic en Pala. Dat wijst op woensdag 8 augustus, niet 6 augustus; de speeldag staat er niet bij. Een duel met Witten 07 is niet gevonden, dus het blijft mogelijk dat dit een ander duel is."
+  },
+  {
+    "id": "O17",
+    "datum_lijst": "15-4-1980",
+    "tegenstander_lijst": "UEFA Jeugd (16-18 jaar)",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O18",
+    "datum_lijst": "22-5-1980",
+    "tegenstander_lijst": "Essen (3e kl. am.)",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O19",
+    "datum_lijst": "1-8-1980",
+    "tegenstander_lijst": "Schwarz-Weiss Essen",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O20",
+    "datum_lijst": "8-9-1981",
+    "tegenstander_lijst": "RFC",
+    "gevonden": true,
+    "datum": "8-9-1981",
+    "vvv": "neutraal",
+    "tegenstander": "RFC",
+    "uitslag_vvv_eerst": "2-3",
+    "bronnen": [
+      {
+        "naam": "Limburgsch Dagblad",
+        "datum": "1981-09-09",
+        "titel": "VVV verliest",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:010570251:mpeg21:a0338",
+        "gelezen": "OCR"
+      }
+    ],
+    "opmerking": "Afwijking (thuis/uit): gespeeld in Kessel. De datum volgt uit de krant van 9 september."
+  },
+  {
+    "id": "O21",
+    "datum_lijst": "28-8-1982",
+    "tegenstander_lijst": "Leonidas",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O22",
+    "datum_lijst": "23-7-1983",
+    "tegenstander_lijst": "Alexandria (Apeldoorn)",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O23",
+    "datum_lijst": "24-7-1983",
+    "tegenstander_lijst": "Comb. Arnhem",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O24",
+    "datum_lijst": "21-9-1983",
+    "tegenstander_lijst": "Streekelftal",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O25",
+    "datum_lijst": "8-1-1984",
+    "tegenstander_lijst": "Tiglieja",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O26",
+    "datum_lijst": "18-7-1984",
+    "tegenstander_lijst": "EVV",
+    "gevonden": true,
+    "datum": "18-7-1984",
+    "vvv": "uit",
+    "tegenstander": "EVV",
+    "uitslag_vvv_eerst": "21-0",
+    "bronnen": [
+      {
+        "naam": "Limburgsch Dagblad",
+        "datum": "1984-07-19",
+        "titel": "FC VVV start oefencampagne: 21-0!",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:010593284:mpeg21:a0296",
+        "gelezen": "OCR"
+      }
+    ],
+    "opmerking": "Gelijk aan de lijst. De datum volgt uit de krant van donderdag 19 juli; Wikipedia geeft 16 juli. De krant noemt de speeldag niet met zoveel woorden."
+  },
+  {
+    "id": "O27",
+    "datum_lijst": "6-1-1985",
+    "tegenstander_lijst": "SV Herkenbosch",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O28",
+    "datum_lijst": "13-2-1986",
+    "tegenstander_lijst": "ZFC Zeilberg",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O29",
+    "datum_lijst": "7-8-1986",
+    "tegenstander_lijst": "SVV",
+    "gevonden": true,
+    "datum": "7-8-1986",
+    "vvv": "neutraal",
+    "tegenstander": "SVV",
+    "uitslag_vvv_eerst": "1-0",
+    "bronnen": [
+      {
+        "naam": "Het Vrije Volk",
+        "datum": "1986-08-08",
+        "titel": "Gewaagde tactiek SVV niet beloond",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:010948990:mpeg21:a0295",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "Limburgsch Dagblad",
+        "datum": "1986-08-08",
+        "titel": "Oefenvoetbal Al-Nahda naar Schuttersveld en Waubach",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:010611057:mpeg21:a0254",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "Limburgsch Dagblad",
+        "datum": "1986-08-07",
+        "titel": "Oefenvoetbal",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:010611056:mpeg21:a0282",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "NRC Handelsblad",
+        "datum": "1986-08-08",
+        "titel": "SCOREBORD Hockey",
+        "link": "https://resolver.kb.nl/resolve?urn=KBNRC01:000030090:mpeg21:a0095",
+        "gelezen": "OCR"
+      }
+    ],
+    "opmerking": "Afwijking (thuis/uit): gespeeld op het terrein van Kronenberg, gemeente Sevenum. De uitslag is gelijk. Het Limburgsch Dagblad van 7 augustus kondigt het duel voor die dag aan."
+  },
+  {
+    "id": "O30",
+    "datum_lijst": "7-8-1988",
+    "tegenstander_lijst": "Loenermark",
+    "gevonden": true,
+    "datum": "7-8-1988",
+    "vvv": "uit",
+    "tegenstander": "Loenermark",
+    "uitslag_vvv_eerst": "9-2",
+    "bronnen": [
+      {
+        "naam": "Trouw",
+        "datum": "1988-08-08",
+        "titel": "Oefenvoetbal",
+        "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010826719:mpeg21:a0212",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "De Telegraaf",
+        "datum": "1988-08-08",
+        "titel": "Milan",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:110610839:mpeg21:a0338",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "Nieuwsblad van het Noorden",
+        "datum": "1988-08-08",
+        "titel": "Vriendschappelijke wedstrijden:",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:011001234:mpeg21:a0249",
+        "gelezen": "OCR"
+      }
+    ],
+    "opmerking": "Afwijking (uitslag): alle gevonden kranten geven 2-9, niet 2-8. Makers voor VVV: Reynierse 3, Wolters, Hoekman, Eijer, Burhenne, Slagboom en Van Berge Henegouwen. De kranten van maandag 8 augustus noemen de speeldag niet."
+  },
+  {
+    "id": "O31",
+    "datum_lijst": "24-7-1991",
+    "tegenstander_lijst": "Go Ahead Eagles",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [
+      {
+        "naam": "Algemeen Dagblad",
+        "datum": "1991-07-27",
+        "titel": "SPORT KORT",
+        "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003093024:mpeg21:a00176",
+        "gelezen": "OCR"
+      }
+    ],
+    "opmerking": "Wel een vermelding van het duel (Algemeen Dagblad, 27-7-1991: Jeroen Boere raakte geblesseerd in het oefenduel tegen VVV), maar geen uitslag, datum of plaats."
+  },
+  {
+    "id": "O32",
+    "datum_lijst": "31-5-1992",
+    "tegenstander_lijst": "Heythuysen",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O33",
+    "datum_lijst": "26-7-1992",
+    "tegenstander_lijst": "Roda JC Kerkrade",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [
+      {
+        "naam": "Limburgsch Dagblad",
+        "datum": "1992-07-27",
+        "titel": "sport Weinig publiek en matig voetbal bij provinciaal onderonsje Limburg Cup start aarzelend DOOR IVO QP DEN CAMP",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:010637470:mpeg21:a0285",
+        "gelezen": "OCR"
+      }
+    ],
+    "opmerking": "Het Limburgsch Dagblad schrijft over de Limburg Cup op Kaalheide in Kerkrade (weekeinde van 25 en 26 juli 1992) met Roda JC, Fortuna, MVV en VVV. De uitslag van Roda JC - VVV staat niet in de gevonden tekst."
+  },
+  {
+    "id": "O34",
+    "datum_lijst": "23-7-1994",
+    "tegenstander_lijst": "Wilhelmina '08",
+    "gevonden": true,
+    "datum": "23-7-1994",
+    "vvv": "uit",
+    "tegenstander": "Wilhelmina '08",
+    "uitslag_vvv_eerst": "5-0",
+    "bronnen": [
+      {
+        "naam": "Limburgsch Dagblad",
+        "datum": "1994-07-25",
+        "titel": "VVV te sterk voor Wilhelmina",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:010638031:mpeg21:a0233",
+        "gelezen": "OCR"
+      },
+      {
+        "naam": "Limburgsch Dagblad",
+        "datum": "1994-07-22",
+        "titel": "oefenvoetbal MORGEN",
+        "link": "https://resolver.kb.nl/resolve?urn=ddd:010638029:mpeg21:a0289",
+        "gelezen": "OCR"
+      }
+    ],
+    "opmerking": "Gelijk aan de lijst. Het Limburgsch Dagblad van 22 juli kondigt het duel aan voor \"morgen\", dus 23 juli."
+  },
+  {
+    "id": "O35",
+    "datum_lijst": "28-1-1995",
+    "tegenstander_lijst": "MVV Maastricht",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen verslag of uitslag gevonden in Delpher."
+  },
+  {
+    "id": "O36",
+    "datum_lijst": "1-8-1995",
+    "tegenstander_lijst": "FC Dordrecht",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [
+      {
+        "naam": "Algemeen Dagblad",
+        "datum": "1995-08-01",
+        "titel": "Sportkalender",
+        "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003131025:mpeg21:a00125",
+        "gelezen": "OCR"
+      }
+    ],
+    "opmerking": "Wel een aankondiging: VVV - Dordrecht '90 op 1-8-1995 om 19.00 uur in Wanssum (Algemeen Dagblad van die dag). Dat steunt datum en VVV als thuisploeg, op neutraal terrein. De uitslag is niet gevonden."
+  },
+  {
+    "id": "O37",
+    "datum_lijst": "2-8-1996",
+    "tegenstander_lijst": "RVV",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen onafhankelijke bron gevonden; Delpher heeft voor deze jaren geen kranten met dit duel."
+  },
+  {
+    "id": "O38",
+    "datum_lijst": "25-1-1997",
+    "tegenstander_lijst": "NEC",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen onafhankelijke bron gevonden; Delpher heeft voor deze jaren geen kranten met dit duel."
+  },
+  {
+    "id": "O39",
+    "datum_lijst": "26-7-1997",
+    "tegenstander_lijst": "Patro Eisden",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen onafhankelijke bron gevonden; Delpher heeft voor deze jaren geen kranten met dit duel."
+  },
+  {
+    "id": "O40",
+    "datum_lijst": "16-9-1997",
+    "tegenstander_lijst": "Leonidas",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen onafhankelijke bron gevonden; Delpher heeft voor deze jaren geen kranten met dit duel."
+  },
+  {
+    "id": "O41",
+    "datum_lijst": "19-7-1999",
+    "tegenstander_lijst": "Qatar",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen onafhankelijke bron gevonden; Delpher heeft voor deze jaren geen kranten met dit duel."
+  },
+  {
+    "id": "O42",
+    "datum_lijst": "4-8-2000",
+    "tegenstander_lijst": "NEC",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen onafhankelijke bron gevonden; Delpher heeft voor deze jaren geen kranten met dit duel."
+  },
+  {
+    "id": "O43",
+    "datum_lijst": "14-1-2003",
+    "tegenstander_lijst": "Alemannia Aachen",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen onafhankelijke bron gevonden; Delpher heeft voor deze jaren geen kranten met dit duel."
+  },
+  {
+    "id": "O44",
+    "datum_lijst": "17-1-2003",
+    "tegenstander_lijst": "SC Heerenveen",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen onafhankelijke bron gevonden; Delpher heeft voor deze jaren geen kranten met dit duel."
+  },
+  {
+    "id": "O45",
+    "datum_lijst": "19-1-2004",
+    "tegenstander_lijst": "Gazi Osman Pasa",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen onafhankelijke bron gevonden; Delpher heeft voor deze jaren geen kranten met dit duel."
+  },
+  {
+    "id": "O46",
+    "datum_lijst": "7-7-2010",
+    "tegenstander_lijst": "Go Ahead Eagles",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen onafhankelijke bron gevonden."
+  },
+  {
+    "id": "O47",
+    "datum_lijst": "7-10-2011",
+    "tegenstander_lijst": "Fortuna Düsseldorf",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen onafhankelijke bron gevonden."
+  },
+  {
+    "id": "O48",
+    "datum_lijst": "20-7-2012",
+    "tegenstander_lijst": "RK DEV",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen onafhankelijke bron gevonden."
+  },
+  {
+    "id": "O49",
+    "datum_lijst": "29-7-2024",
+    "tegenstander_lijst": "VVV-Venlo (uitshirt)",
+    "gevonden": false,
+    "datum": null,
+    "vvv": null,
+    "tegenstander": null,
+    "uitslag_vvv_eerst": null,
+    "bronnen": [],
+    "opmerking": "Geen onafhankelijke bron gevonden."
+  }
+]
