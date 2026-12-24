@@ -2249,6 +2249,11 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Citaat Huub Vercoulen uit het verhaal Jan Klaassens (24-12-2026, akkoord Dave): de inleidende zin en het citaat ("Blij als een kind
+  was hij…") zijn weg uit `tekst`; de alinea loopt door van de promotie (4-6-1967) naar het afscheid tegen PSV. `huub-vercoulen` uit
+  `personen` (kwam verder niet in dit verhaal voor). Samenvatting, kop en bronnen bevatten het citaat niet; er is geen transcript of
+  ondertiteling. **Audio niet aangepast:** het citaat zit waarschijnlijk nog in `verhalen/audio/jan-klaassens.mp3` (voorgelezen versie
+  van het artikel volgens `LEESMIJ.md`; mp3 en citaat kwamen in dezelfde commit 25e0a3e). Nieuwe opname of knip nodig (Dave).
 - Besloten oefenduels (24-12-2026, punt van C, verzoek Dave): bij `matches[].besloten` staat bij Toeschouwers "Besloten" (de "Nicht
   öffentlich", en "Behind closed doors") op de wedstrijdpagina, "Besloten" in de kolom Publiek van wedstrijdlijsten en " · besloten" in het
   wedstrijdblok van een verhaal. Sorteren op publiek: besloten blijft onderaan (geen aantal). `zonder_publiek` ongewijzigd. Tests (ook de/en,
@@ -2260,7 +2265,7 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   Verhaal Jan Klaassens: bronregels "VVV-Venlo clubarchief, spelersbiografie" [12] en [13] en "VVV Historiesite, wedstrijdarchief en
   beeldbank" [13] weg; bij [13] nu Transfermarkt (uitslag en doelpuntenmakers Hilversum – VVV 0-2), RSSSF 1966/67, Wikipedia Tweede divisie
   1966/67 (uitslagen), Sportman (Van der Veen, 2019: afscheid 29 juli 1967 bij VVV – PSV) en De nieuwe Limburger en Limburgsch Dagblad van
-  31-7-1967 (VVV – PSV). Het citaat van Huub Vercoulen is ongewijzigd en heeft geen bron meer in de lijst (Dave beslist). Niet gedragen door
+  31-7-1967 (VVV – PSV). Het citaat van Huub Vercoulen heeft geen bron meer in de lijst (later weggehaald, zie hierboven). Niet gedragen door
   een overgebleven, gecontroleerde bron: "van grote afstand" (doelpunt 4-6-1967), en bij [12] alleen nog Feyenoord Historie voor terugkeer
   1964, Tweede Divisie en bondsridder december 1964 (niet te controleren vanuit deze omgeving).
 - Geschrapt duel (24-12-2026, punt van C, besluit Dave): bij `geschrapt: true` toont de site de soort uit `c_orig` met "· geschrapt"
