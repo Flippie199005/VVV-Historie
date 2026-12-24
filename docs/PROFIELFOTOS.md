@@ -24,7 +24,7 @@ Het hoofdbeeld is nu een ander los portret; het historiesite-portret blijft als 
 | André Oostrom | `b3448` | Voetbal International |
 | André Orval | `b3449` | Voetbal International |
 | Bennie Slaats | `b3452` | De nieuwe Limburger 1964-08-19 (via Delpher) |
-| Bert Riether | `b3453` | Piet van der Klooster / Voetbal International |
+| Bert Riether | `b3453` | Voetbal International |
 | Bert Verhagen | `b3324` | VVV-Venlo (clubfotograaf) |
 | Brian Koglin | `b0050` | VVV-Venlo |
 | Bryan Linssen | `b3454` | Voetbal International |
@@ -62,12 +62,12 @@ Het hoofdbeeld is nu een ander los portret; het historiesite-portret blijft als 
 | Gerrit Kramer | `b3473` | Voetbal International |
 | Gerrit Vooys | `b3474` | Voetbal International |
 | Gijs Nass | `b0036` | archief VVV-Venlo |
-| Glenn Goulding | `b3475` | Piet van der Klooster / Voetbal International |
+| Glenn Goulding | `b3475` | Voetbal International |
 | Guus Joppen | `b3476` | Voetbal International |
 | Gé de Renett | `b3470` | Voetbal International |
-| Hans Billekens | `b3477` | Piet van der Klooster / Voetbal International |
+| Hans Billekens | `b3477` | Voetbal International |
 | Hans Coort | `b3478` | Voetbal International |
-| Hans Mewiss | `b3479` | Piet van der Klooster / Voetbal International |
+| Hans Mewiss | `b3479` | Voetbal International |
 | Hans Sleven | `b3480` | Voetbal International |
 | Harold Derix | `b3481` | Voetbal International |
 | Harrie Heijnen | `b2135` | Voetbal International |
@@ -80,7 +80,7 @@ Het hoofdbeeld is nu een ander los portret; het historiesite-portret blijft als 
 | Huub Vercoulen | `b0054` | archief VVV-Venlo |
 | Ismo Vorstermans | `b3485` | Voetbal International |
 | Ivo Dahlmans | `b3486` | Voetbal International |
-| Izac Nunumete | `b3487` | Piet van der Klooster / Voetbal International |
+| Izac Nunumete | `b3487` | Voetbal International |
 | Jack Lenssen | `b3488` | Voetbal International |
 | Jack Weerts | `b3489` | Voetbal International |
 | Jacky Cordang | `b3490` | Voetbal International |
@@ -103,7 +103,7 @@ Het hoofdbeeld is nu een ander los portret; het historiesite-portret blijft als 
 | Jeroen Boere | `b3501` | Voetbal International |
 | Jeu Sijbers | `b3289` | Krant of programmablad, augustus 1954 (privécollectie; herkomst nog aan te vullen) |
 | Jeu Sprengers | `b0803` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
-| Jo Levels | `b3502` | Piet van der Klooster / Voetbal International |
+| Jo Levels | `b3502` | Voetbal International |
 | John Lammers | `b3318` | VVV-Venlo (clubfotograaf) |
 | John Roox | `b3503` | Voetbal International |
 | John Taihuttu | `b3504` | Voetbal International |
@@ -116,7 +116,7 @@ Het hoofdbeeld is nu een ander los portret; het historiesite-portret blijft als 
 | Jos Luhukay | `b3313` | VVV-Venlo (clubfotograaf) |
 | Jos Rutten | `b3314` | VVV-Venlo (clubfotograaf) |
 | Jos Simons | `b3511` | archief VVV-Venlo |
-| Jos Strijkers | `b3512` | Piet van der Klooster / Voetbal International |
+| Jos Strijkers | `b3512` | Voetbal International |
 | Jos Theuws | `b0693` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
 | Jos van Aerts | `b3513` | Voetbal International |
 | Juno Verberne | `b3514` | Voetbal International |
@@ -193,7 +193,7 @@ Het hoofdbeeld is nu een ander los portret; het historiesite-portret blijft als 
 | Sven Braken | `b0805` | VVV-Venlo |
 | Theo Breukers | `b0001` | Wikipedia (Wikimedia Commons) |
 | Toine van Mierlo | `b3564` | Voetbal International |
-| Tom Tullemans | `b3565` | Piet van der Klooster / Voetbal International |
+| Tom Tullemans | `b3565` | Voetbal International |
 | Ton van den Hurk | `b0691` | Gemeentearchief Venlo, Dagblad voor Noord-Limburg, negatievencollectie |
 | Ves Jacobs | `b3566` | archief VVV-Venlo |
 | Wiel Smets | `b3567` | archief VVV-Venlo |

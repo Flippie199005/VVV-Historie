@@ -176,9 +176,14 @@ Schrijfwijze van `bron`: herkomst zonder persoonlijke namen of bestandsnamen (AF
 | Voetbal International | `Voetbal International` | toestemming Voetbal International | ja |
 | Jubileumboek | `75 jaar V.V.V. '03 (jubileumboek, 1978)` | goedgekeurd door VVV '03 (11-12-2026) | ja |
 | Oude historiesite (clubarchief) | `VVV-Venlo` | `VVV-Venlo` | nee: portretten zijn opgehaald (14–16-12-2026), het script is verwijderd |
-| Krantenfoto via Delpher | `Dagblad voor Noord-Limburg 1955-12-05 (via Delpher)` + `bron_url` | toestemming via Delpher (KB), 11-12-2026 | ja |
+| Krantenfoto via Delpher | `Dagblad voor Noord-Limburg 1955-12-05 (via Delpher)` + `bron_url` (`https://resolver.kb.nl/resolve?urn=<identifier>`) | toestemming via Delpher (KB), 11-12-2026 | ja; krant en datum horen in `bron` |
 | Gemeentearchief Venlo | `Gemeentearchief Venlo, …` + `gav_url` | niet-commercieel met bronvermelding | ja |
-| Nationaal Archief (Anefo) | `Nationaal Archief …` + `na_url` | CC0 | ja |
+| Nationaal Archief (Anefo e.a.) | `Nationaal Archief, Fotocollectie Anefo (inv. …)` + `na_url`; maker in `fotograaf` | CC0, publiek domein of rechtenvrij (per foto nagekeken) | ja; licentie niet vastgelegd = open (`docs/RECHTEN.md`) |
+| ANP Historisch Archief (ANP Foundation) | `© ANP – ANP Foundation, ANP Historisch Archief, nr. … (via Het Geheugen)` + link; maker in `fotograaf` | niet-commercieel met naamsvermelding, ongewijzigd | ja (besluit Dave 24-12-2026); niet bijsnijden |
+| ANP (persbureau, overig) | `ANP` | geen licentie | open: licentie vragen of offline (Dave) |
+| Wikimedia Commons | `Wikimedia Commons, <licentie>` (bijv. `CC BY-SA 4.0`) + `bron_url` = bestandspagina; maker in `fotograaf` | de licentie van de bestandspagina | ja, als maker, licentie en link er staan; anders open |
+| Gemeentearchief Venlo, films van het Stadsarchief | `Stadsarchief Venlo` | nog niet vastgelegd | open: bevestigen dat de toestemming van het Gemeentearchief ook hiervoor geldt |
+| Televisie- en filmbeelden van dvd (eigen kopie) | `Televisiebeelden, van dvd; zender nog aan te vullen` | rechten bij omroep of maker, niet geregeld | ja (besluit Dave 23-12-2026, heel op de site); open voor toestemming |
 | YouTube, Beeld en Geluid | kanaal / programma + datum | alleen insluiten of linken | ja (gelinkt, niet opgeslagen) |
 | Privécollectie, herkomst onbekend | `Privécollectie, herkomst nog aan te vullen` | onbekend | tijdelijk ja; herkomst aanvullen |
 | Tijdschrift, titel nog onbekend (poster of artikel zonder VI-logo) | `Tijdschriftposter, titel nog aan te vullen` / `Tijdschriftartikel, titel en datum nog aan te vullen` | onbekend | nee: `wacht_op_rechten` tot de titel bekend is |
@@ -189,6 +194,12 @@ rol zonder komma ("Ton van Veggel (verzorger/masseur)"): `koppel_teamfoto.py` sp
 
 Zijn de rechten van een record geregeld, dan: `toestemming` invullen, `status` weghalen, `build_beelden.py`
 draaien.
+
+**Rechtentoets** (opdracht Dave 24-12-2026): `pipeline/beelden/rechten_toets.py` deelt elk record in een herkomstgroep
+in (in orde / open / niet op de site) en schrijft `docs/RECHTEN.md`, met per groep de licentie, wat er is aangepast en
+wat open staat voor Dave. Draai het na elke grote wijziging in de catalogus. Een licentie die naamsvermelding vraagt
+(CC BY, CC BY-SA): maker in `fotograaf` (de site toont "foto: …"), licentie in `bron`, link in `bron_url`; de site toont
+`toestemming` niet bij foto's. Zorgvuldige toets, geen juridisch advies.
 
 ## Logo's van tegenstanders
 Die horen **niet** in de beeldbank: het zijn sitebestanden. Ze staan in `site/logos/` en worden

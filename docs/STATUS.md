@@ -2376,6 +2376,17 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
 ## E – Beeldbank
 
 **Af**
+- **Rechtentoets beeldbank** (24-12-2026, opdracht Dave): alle 3.406 records (zonder `afgewezen`) per herkomst getoetst tegen
+  AFSPRAKEN (*Inhoud en media*) en de licentie. Nieuw: `pipeline/beelden/rechten_toets.py` → `docs/RECHTEN.md` (per groep aantal,
+  licentie, wat aangepast, wat open; zorgvuldige toets, geen juridisch advies); tabel *Rechten en bronvermelding* in
+  `docs/BEELDEN.md` aangevuld (NA, ANP Historisch Archief, ANP overig, Wikimedia Commons, Stadsarchief, dvd-beelden).
+  Uitkomst: in orde 2.582, open 521, niet op de site 303 (297 offline, 6 wacht op rechten).
+  - **Aangepast** (348 records, alleen beschrijving): NA 158 (fotograafnaam uit `bron`, staat in `fotograaf`), `b0136` (bron,
+    fotograaf, CC0 apart), VVV-Venlo/archief/clubfotograaf 79 en VI 34 (`toestemming` ontbrak; 10 VI-posters fotograaf uit `bron`),
+    Delpher 52 (`toestemming`) en 24 (`bron_url` naar de KB uit de identifier).
+  - **In orde**: YouTube 808, Delpher 592, VVV 334, Gemeentearchief 263, Beeld en Geluid 241, NA 164, VI 156, ANP Historisch
+    Archief 16, besluit Dave 5, krant 1905 2, overige link 1. Geen verzoek aan D nodig: de site toont `bron`, `fotograaf` en de
+    link naar het origineel; een CC BY-licentie gaat in `bron`.
 - **Naamsvermelding bij 16 ANP-foto's** (24-12-2026, besluit Dave): b0935–b0937 en b0939–b0951 komen uit het ANP Historisch Archief van de
   ANP Foundation (via Het Geheugen), niet uit het Nationaal Archief. Bron, maker en link naar het origineel ingevuld; b0937 is van André van
   der Heuvel, bij de andere is de fotograaf nog niet nagekeken (`ANP`). Niet bijsnijden of bewerken. Er staat geen Creative Commons-label
@@ -2821,6 +2832,11 @@ json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude
   ESPN-samenvattingen; lengte en uploaddatum nog aanvullen (de pagina was niet op te halen).
 
 **Openstaand**
+- **Dave – rechtentoets, 521 open** (niets offline gezet; lijsten en voorstellen in `docs/RECHTEN.md`): privécollectie/herkomst
+  onbekend 327, televisie- en filmbeelden van dvd 97 (besluit 23-12 staat, rechten omroep/maker niet geregeld), NA zonder vastgelegde
+  licentie 55 (nakijken op nationaalarchief.nl), boekscans zonder titel 12, herkomst onbekend 9, Wikimedia Commons zonder maker/licentie 5
+  (Commons gaf "too many requests"), krant zonder titel 5, Stadsarchief-films 4, ANP persbureau 3, kwartetspel Duyvensteijn 3,
+  PSV-portret 1. Ook: bij 31 Delpher-records ontbreekt krant of datum in `bron`.
 - **Dave – Jan van Dijk:** `jan-van-dijk` heeft volgens de data seizoenen 2008-11 (speler), maar op de teamfoto's `b0549`, `b0771` en
   `b0979` is de masseur Jan van Dijk uit de jaren 70 aan dit ID gekoppeld. Is dat dezelfde persoon of moet de masseur een eigen ID (rol B)?
   Ook: welke Jan van Dijk staat op het historiesite-portret? Geen uitsnede gemaakt.
