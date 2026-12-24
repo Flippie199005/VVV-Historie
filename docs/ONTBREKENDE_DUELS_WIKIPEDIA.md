@@ -1,6 +1,6 @@
 # Duels op Wikipedia die niet in onze data staan
 
-Vergelijking van de Wikipedia-seizoenspagina's ("VVV in het seizoen …", "FC VVV in het seizoen …", "VVV-Venlo in het seizoen …", 1954-55 tot en met 2026-27) met `site/data.json`, 24-12-2026 (rol A). Een duel telt als bekend als er bij ons op dezelfde dag of één dag ervoor of erna een duel staat. Er is **niets ingevoerd**: oefenduels uit de proftijd hebben twee bronnen nodig, en Wikipedia is er één.
+Vergelijking van de Wikipedia-seizoenspagina's ("VVV in het seizoen …", "FC VVV in het seizoen …", "VVV-Venlo in het seizoen …", 1954-55 tot en met 2026-27) met `site/data.json`, 24-12-2026 (rol A). Een duel telt als bekend als er bij ons op dezelfde dag of één dag ervoor of erna een duel staat. Oefenduels uit de proftijd hebben twee bronnen nodig, en Wikipedia is er één (besluit Dave 24-12-2026). Op 24-12-2026 zijn de antwoorden op de prompts `ontbrekende_oefenduels_deel1` en `deel2` verwerkt: tien duels met een krant als tweede bron zijn ingevoerd (kolom Oordeel). Voetbal-hockey (tegen VHC) en zaalvoetbal zijn bewust niet opgenomen (besluit Dave 24-12-2026: geen voetbal-hockey en zaalvoetbal); twee duels uit 1954 horen bij de amateurtijd en zijn aan rol B doorgegeven.
 
 Niet in de lijst: nog te spelen of afgelast (2019-20, 2026-27) (26), reservecompetitie (geen eerste elftal) (4). Eén rij met een ongeldige datum op Wikipedia ("74 maart 1976", FC VVV – Volendam 3-1, FC VVV in het seizoen 1975/76) is overgeslagen.
 
@@ -16,46 +16,46 @@ Oordeel: *waarschijnlijk echt ontbrekend* = geen duel bij ons binnen tien dagen 
 
 | Datum | VVV | Tegenstander | Uitslag (Wikipedia) | Soort | Seizoenspagina | Oordeel |
 |---|---|---|---|---|---|---|
-| 31-7-1954 | thuis | Wilhelmina '08 | VVV – Wilhelmina '08 7-1 | oefen | VVV-Venlo in het seizoen 1954/55 | waarschijnlijk echt ontbrekend |
-| 8-8-1954 | thuis | Borussia Mönchengladbach | VVV – Borussia Mönchengladbach 1-6 | oefen | VVV-Venlo in het seizoen 1954/55 | waarschijnlijk echt ontbrekend |
-| 25-5-1955 | thuis | PSV | VVV – PSV 2-4 | oefen | VVV-Venlo in het seizoen 1954/55 | waarschijnlijk echt ontbrekend |
-| 14-8-1955 | uit | Grenzauswahl | Grenzauswahl – VVV 3-2 | oefen | VVV in het seizoen 1955/56 | waarschijnlijk echt ontbrekend |
-| 1-8-1956 | uit | Alemannia Aachen | Alemannia Aachen – VVV 2-1 | oefen | VVV in het seizoen 1956/57 | waarschijnlijk echt ontbrekend |
-| 11-8-1956 | uit | GVAV | GVAV – VVV 1-1 | oefen | VVV in het seizoen 1956/57 | waarschijnlijk echt ontbrekend |
+| 31-7-1954 | thuis | Wilhelmina '08 | VVV – Wilhelmina '08 7-1 | oefen | VVV-Venlo in het seizoen 1954/55 | niet ingevoerd: amateurtijd, doorgegeven aan rol B (antwoord deel1 nr 1) |
+| 8-8-1954 | thuis | Borussia Mönchengladbach | VVV – Borussia Mönchengladbach 1-6 | oefen | VVV-Venlo in het seizoen 1954/55 | niet ingevoerd: amateurtijd (West-Duitse bokaal), doorgegeven aan rol B (antwoord deel1 nr 2) |
+| 25-5-1955 | thuis | PSV | VVV – PSV 2-4 | oefen | VVV-Venlo in het seizoen 1954/55 | ingevoerd 24-12-2026 als oefenduel (Wikipedia + krant, antwoord op ontbrekende_oefenduels_deel1); gespeeld in Gennep (neutraal) |
+| 14-8-1955 | uit | Grenzauswahl | Grenzauswahl – VVV 3-2 | oefen | VVV in het seizoen 1955/56 | open: geen tweede bron gevonden (ontbrekende_oefenduels_deel1 nr 4); alleen een aankondiging gevonden |
+| 1-8-1956 | uit | Alemannia Aachen | Alemannia Aachen – VVV 2-1 | oefen | VVV in het seizoen 1956/57 | ingevoerd 24-12-2026 als oefenduel (Wikipedia + krant, antwoord op ontbrekende_oefenduels_deel1); gespeeld in Kellen (neutraal) |
+| 11-8-1956 | uit | GVAV | GVAV – VVV 1-1 | oefen | VVV in het seizoen 1956/57 | ingevoerd 24-12-2026 als oefenduel (Wikipedia + krant, antwoord op ontbrekende_oefenduels_deel1); gespeeld in Zutphen (neutraal), bij ons FC Groningen |
 | 19-9-1956 | thuis | TOP | VVV – TOP 3-1 | beker | VVV in het seizoen 1956/57 | variant: KNVB-beker VVV – TOP Oss 3-1 staat bij ons op 16-9-1956 |
-| 24-8-1960 | uit | Patro Eisden | Patro Eisden – VVV 2-0 | oefen | VVV in het seizoen 1960/61 | waarschijnlijk echt ontbrekend |
-| 28-7-1962 | uit | Groot Helden | Groot Helden – VVV 0-5 | oefen | VVV in het seizoen 1962/63 | waarschijnlijk echt ontbrekend |
-| 1-11-1962 | uit | Stade Leuven | Stade Leuven – VVV 1-3 | oefen | VVV in het seizoen 1962/63 | waarschijnlijk echt ontbrekend |
-| 18-12-1963 | uit | Nederlands amateurvoetbalelftal | Nederlands amateurvoetbalelftal – VVV 0-0 | oefen | VVV in het seizoen 1963/64 | waarschijnlijk echt ontbrekend |
-| 28-1-1965 | thuis | VOS | VVV – VOS 3-0 | oefen | VVV in het seizoen 1964/65 | waarschijnlijk echt ontbrekend |
-| 11-2-1965 | thuis | Wittenhorst | VVV – Wittenhorst 5-0 | oefen | VVV in het seizoen 1964/65 | waarschijnlijk echt ontbrekend |
-| 25-2-1965 | thuis | Tiglieja | VVV – Tiglieja 2-3 | oefen | VVV in het seizoen 1964/65 | waarschijnlijk echt ontbrekend |
-| 11-3-1965 | thuis | Venlosche Boys | VVV – Venlosche Boys 3-1 | oefen | VVV in het seizoen 1964/65 | waarschijnlijk echt ontbrekend |
-| 18-3-1965 | thuis | RKGFC | VVV – RKGFC 6-2 | oefen | VVV in het seizoen 1964/65 | waarschijnlijk echt ontbrekend |
-| 8-5-1965 | uit | VfR Neuss | VfR Neuss – VVV 5-2 | oefen | VVV in het seizoen 1964/65 | waarschijnlijk echt ontbrekend |
-| 15-7-1965 | thuis | RKLVV | VVV – RKLVV 5-0 | oefen | VVV in het seizoen 1965/66 | waarschijnlijk echt ontbrekend |
-| 15-12-1966 | thuis | SV Blerick | FC VVV – SV Blerick 3-3 | oefen | FC VVV in het seizoen 1966/67 | waarschijnlijk echt ontbrekend |
-| 10-6-1967 | uit | VHC | VHC – FC VVV 3-4 | oefen | FC VVV in het seizoen 1966/67 | waarschijnlijk echt ontbrekend |
-| 15-10-1967 | thuis | FC VVV B | FC VVV – FC VVV B 4-2 | oefen | FC VVV in het seizoen 1967/68 | waarschijnlijk echt ontbrekend |
-| 9-9-1975 | uit | Blerickse Selectie | Blerickse Selectie – FC VVV 2-4 | oefen | FC VVV in het seizoen 1975/76 | waarschijnlijk echt ontbrekend |
-| 27-12-1978 | uit | Old Stars Den Haag | Old Stars Den Haag – FC VVV 4-6 | oefen | FC VVV in het seizoen 1978/79 | waarschijnlijk echt ontbrekend |
-| 27-12-1978 | uit | Mini Voetbal Team Limburg | Mini Voetbal Team Limburg – FC VVV 12-6 | oefen | FC VVV in het seizoen 1978/79 | waarschijnlijk echt ontbrekend |
-| 22-5-1979 | uit | KFC Turnhout | KFC Turnhout – FC VVV 3-3 | oefen | FC VVV in het seizoen 1978/79 | waarschijnlijk echt ontbrekend |
+| 24-8-1960 | uit | Patro Eisden | Patro Eisden – VVV 2-0 | oefen | VVV in het seizoen 1960/61 | ingevoerd 24-12-2026 als oefenduel (Wikipedia + krant, antwoord op ontbrekende_oefenduels_deel1) |
+| 28-7-1962 | uit | Groot Helden | Groot Helden – VVV 0-5 | oefen | VVV in het seizoen 1962/63 | open: geen tweede bron gevonden (ontbrekende_oefenduels_deel1 nr 8) |
+| 1-11-1962 | uit | Stade Leuven | Stade Leuven – VVV 1-3 | oefen | VVV in het seizoen 1962/63 | ingevoerd 24-12-2026 als oefenduel (Wikipedia + krant, antwoord op ontbrekende_oefenduels_deel1) |
+| 18-12-1963 | uit | Nederlands amateurvoetbalelftal | Nederlands amateurvoetbalelftal – VVV 0-0 | oefen | VVV in het seizoen 1963/64 | ingevoerd 24-12-2026 als oefenduel (Wikipedia + krant, antwoord op ontbrekende_oefenduels_deel1); bij ons Nederlands Amateur Elftal |
+| 28-1-1965 | thuis | VOS | VVV – VOS 3-0 | oefen | VVV in het seizoen 1964/65 | open: geen tweede bron gevonden (ontbrekende_oefenduels_deel1 nr 11) |
+| 11-2-1965 | thuis | Wittenhorst | VVV – Wittenhorst 5-0 | oefen | VVV in het seizoen 1964/65 | open: geen tweede bron gevonden (ontbrekende_oefenduels_deel1 nr 12) |
+| 25-2-1965 | thuis | Tiglieja | VVV – Tiglieja 2-3 | oefen | VVV in het seizoen 1964/65 | open: geen tweede bron gevonden (ontbrekende_oefenduels_deel1 nr 13) |
+| 11-3-1965 | thuis | Venlosche Boys | VVV – Venlosche Boys 3-1 | oefen | VVV in het seizoen 1964/65 | open: geen tweede bron gevonden (ontbrekende_oefenduels_deel1 nr 14) |
+| 18-3-1965 | thuis | RKGFC | VVV – RKGFC 6-2 | oefen | VVV in het seizoen 1964/65 | open: geen tweede bron gevonden (ontbrekende_oefenduels_deel1 nr 15) |
+| 8-5-1965 | uit | VfR Neuss | VfR Neuss – VVV 5-2 | oefen | VVV in het seizoen 1964/65 | ingevoerd 24-12-2026 als oefenduel (Wikipedia + krant, antwoord op ontbrekende_oefenduels_deel1); bij ons FC Neuss 2 (zoals de return van 23-5-1965), datum alleen volgens Wikipedia |
+| 15-7-1965 | thuis | RKLVV | VVV – RKLVV 5-0 | oefen | VVV in het seizoen 1965/66 | open: geen tweede bron gevonden (ontbrekende_oefenduels_deel1 nr 17) |
+| 15-12-1966 | thuis | SV Blerick | FC VVV – SV Blerick 3-3 | oefen | FC VVV in het seizoen 1966/67 | open: geen tweede bron gevonden (ontbrekende_oefenduels_deel1 nr 18) |
+| 10-6-1967 | uit | VHC | VHC – FC VVV 3-4 | oefen | FC VVV in het seizoen 1966/67 | bewust niet opgenomen: voetbal-hockey (besluit Dave 24-12-2026: geen voetbal-hockey en zaalvoetbal) |
+| 15-10-1967 | thuis | FC VVV B | FC VVV – FC VVV B 4-2 | oefen | FC VVV in het seizoen 1967/68 | ingevoerd 24-12-2026 als oefenduel (Wikipedia + krant, antwoord op ontbrekende_oefenduels_deel2); intern duel, bij ons FC VVV (B) |
+| 9-9-1975 | uit | Blerickse Selectie | Blerickse Selectie – FC VVV 2-4 | oefen | FC VVV in het seizoen 1975/76 | bewust niet opgenomen: zaalvoetbal (besluit Dave 24-12-2026: geen voetbal-hockey en zaalvoetbal) |
+| 27-12-1978 | uit | Old Stars Den Haag | Old Stars Den Haag – FC VVV 4-6 | oefen | FC VVV in het seizoen 1978/79 | bewust niet opgenomen: zaalvoetbal (besluit Dave 24-12-2026: geen voetbal-hockey en zaalvoetbal) |
+| 27-12-1978 | uit | Mini Voetbal Team Limburg | Mini Voetbal Team Limburg – FC VVV 12-6 | oefen | FC VVV in het seizoen 1978/79 | bewust niet opgenomen: zaalvoetbal (besluit Dave 24-12-2026: geen voetbal-hockey en zaalvoetbal) |
+| 22-5-1979 | uit | KFC Turnhout | KFC Turnhout – FC VVV 3-3 | oefen | FC VVV in het seizoen 1978/79 | ingevoerd 24-12-2026 als oefenduel (Wikipedia + krant, antwoord op ontbrekende_oefenduels_deel2); datum alleen volgens Wikipedia |
 
 ## 1980-1999
 
 | Datum | VVV | Tegenstander | Uitslag (Wikipedia) | Soort | Seizoenspagina | Oordeel |
 |---|---|---|---|---|---|---|
 | 3-8-1980 | uit | Schwarz-Weiß Essen | Schwarz-Weiß Essen – FC VVV 4-0 | oefen | FC VVV in het seizoen 1980/81 | variant: Schwarz-Weiss Essen – VVV 4-0 staat bij ons op 1-8-1980 |
-| 27-12-1980 | thuis | Oost-Nederland | FC VVV – Oost-Nederland 5-6 | oefen | FC VVV in het seizoen 1980/81 | waarschijnlijk echt ontbrekend |
-| 27-12-1980 | thuis | Noord- en Midden-Limburgse amateurs | FC VVV – Noord- en Midden-Limburgse amateurs 7-7 | oefen | FC VVV in het seizoen 1980/81 | waarschijnlijk echt ontbrekend |
+| 27-12-1980 | thuis | Oost-Nederland | FC VVV – Oost-Nederland 5-6 | oefen | FC VVV in het seizoen 1980/81 | bewust niet opgenomen: zaalvoetbal (besluit Dave 24-12-2026: geen voetbal-hockey en zaalvoetbal) |
+| 27-12-1980 | thuis | Noord- en Midden-Limburgse amateurs | FC VVV – Noord- en Midden-Limburgse amateurs 7-7 | oefen | FC VVV in het seizoen 1980/81 | bewust niet opgenomen: zaalvoetbal (besluit Dave 24-12-2026: geen voetbal-hockey en zaalvoetbal) |
 | 17-10-1982 | uit | SC Amersfoort | SC Amersfoort – FC VVV 2-0 | competitie | FC VVV in het seizoen 1982/83 | uitgezocht: geschrapt. SC Amersfoort ging op 15-12-1982 failliet; de gespeelde duels telden niet mee (Wikipedia-seizoenspagina en Eerste divisie 1982/83/Wedstrijden; eindstand: VVV 30 duels). Niet invoeren |
-| 30-11-1982 | uit | Volharding | Volharding – FC VVV 1-2 | oefen | FC VVV in het seizoen 1982/83 | waarschijnlijk echt ontbrekend |
+| 30-11-1982 | uit | Volharding | Volharding – FC VVV 1-2 | oefen | FC VVV in het seizoen 1982/83 | open: geen tweede bron gevonden (ontbrekende_oefenduels_deel2 nr 9); zoektip: weekblad Peel en Maas, begin december 1982 |
 | 16-7-1984 | uit | EVV | EVV – FC VVV 0-21 | oefen | FC VVV in het seizoen 1984/85 | variant: EVV – VVV 0-21 staat bij ons op 18-7-1984 |
-| 31-10-1991 | thuis | Wilhelmina '08 | VVV – Wilhelmina '08 2-0 | oefen | VVV in het seizoen 1991/92 | waarschijnlijk echt ontbrekend |
-| 3-1-1993 | uit | VHC | VHC – VVV 3-4 | oefen | VVV in het seizoen 1992/93 | waarschijnlijk echt ontbrekend |
+| 31-10-1991 | thuis | Wilhelmina '08 | VVV – Wilhelmina '08 2-0 | oefen | VVV in het seizoen 1991/92 | ingevoerd 24-12-2026 als oefenduel (Wikipedia + krant, antwoord op ontbrekende_oefenduels_deel2); datum en thuisduel alleen volgens Wikipedia |
+| 3-1-1993 | uit | VHC | VHC – VVV 3-4 | oefen | VVV in het seizoen 1992/93 | bewust niet opgenomen: voetbal-hockey (besluit Dave 24-12-2026: geen voetbal-hockey en zaalvoetbal) |
 | 11-3-1994 | thuis | Ajax | VVV – Ajax 0-1 | competitie | VVV in het seizoen 1993/94 | variant: VVV – Ajax 0-1 staat bij ons op 13-3-1994 |
-| 22-10-1996 | uit | Wilhelmina '08 | Wilhelmina '08 – VVV 2-0 | oefen | VVV in het seizoen 1996/97 | waarschijnlijk echt ontbrekend |
+| 22-10-1996 | uit | Wilhelmina '08 | Wilhelmina '08 – VVV 2-0 | oefen | VVV in het seizoen 1996/97 | open: geen tweede bron gevonden (ontbrekende_oefenduels_deel2 nr 12); zoektip: Dagblad De Limburger van 23-10-1996 |
 
 ## 2000-2026
 

@@ -409,6 +409,411 @@
      "notitie": "Na 15 duels in 1982-83 failliet (15-12-1982) en uit de eerste divisie gehaald. Opgenomen als niet-tellend duel op besluit Dave 24-12-2026."
     }
    ]
+  },
+  {
+   "d": "1955-05-25",
+   "h": 1,
+   "o": "PSV",
+   "gf": 2,
+   "ga": 4,
+   "ht": "2-2",
+   "a": 3000,
+   "plaats": "Gennep",
+   "stadion": "Vitesse-terrein, Gennep",
+   "note": "Op neutraal terrein: het Vitesse-terrein in Gennep, bij de feesten rond de opening van de nieuwe Maasbrug. VVV speelde met een 'zeer onvolledig' team en stond na twintig minuten met 2-0 voor. Doelpunten VVV: Schatorjé en Koopal; PSV: Brusselers, Coen Dillen en twee keer Wim Koelen (volgorde en minuten onbekend). De naam van de scheidsrechter is in de krant beschadigd (gelezen als Klaas Schipper) en daarom niet opgenomen.",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV-Venlo in het seizoen 1954/55",
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_1954/55",
+     "velden": [
+      "uitslag",
+      "thuis/uit"
+     ],
+     "notitie": "Oefenduel 3: VVV – PSV 2-4, zonder speelplaats."
+    },
+    {
+     "naam": "Eindhovensch Dagblad",
+     "datum": "1955-05-27",
+     "delpher": "MMRHCE02:163610046:mpeg21:a00114",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "toeschouwers"
+     ],
+     "notitie": "Verslag 'V.V.V - P.S.V. 2-4': gespeeld in Gennep; scheidsrechter onleesbaar (Klaas Schipper?). De OCR van Delpher geeft in de kop foutief 2-1."
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1955-05-26",
+     "delpher": "MMCC02:211170045:mpeg21:a00028",
+     "velden": [
+      "uitslag"
+     ],
+     "notitie": "Rubriek Venlo, Gisteravond."
+    }
+   ]
+  },
+  {
+   "d": "1956-08-01",
+   "h": 0,
+   "o": "Alemannia Aachen",
+   "gf": 1,
+   "ga": 2,
+   "ht": "0-0",
+   "a": 5000,
+   "plaats": "Kellen",
+   "note": "Op neutraal terrein in Kellen bij Kleef (Duitsland), niet in Aken. Opstelling onvolledig, deels uit de aankondiging: Klaassens (knie) en Schweinung stonden aangekondigd maar speelden niet; Janssen (maker van de 1-0, niet aan een speler gekoppeld) staat in het verslag maar niet in de opstelling. Cordang viel in als doelman. 85' = 'de veertigste minuut' van de tweede helft.",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1956/57",
+     "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1956/57",
+     "velden": [
+      "uitslag"
+     ],
+     "verschillen": [
+      "thuis/uit: Wikipedia noemt Alemannia Aachen als thuisclub; volgens De Nieuwe Limburger gespeeld in Kellen (neutraal)"
+     ]
+    },
+    {
+     "naam": "De Nieuwe Limburger",
+     "datum": "1956-08-02",
+     "delpher": "MMCC01:048039028:mpeg21:a00042",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "toeschouwers",
+      "opstelling"
+     ],
+     "notitie": "Verslag 'Alemannia sterker dan VVV': gespeeld in Kellen; bevestigt Van den Hurk, Theeuws, Snijders, Janssen en invaller-doelman Cordang."
+    },
+    {
+     "naam": "De Nieuwe Limburger",
+     "datum": "1956-07-30",
+     "delpher": "MMCC01:048039025:mpeg21:a00069",
+     "velden": [
+      "opstelling"
+     ],
+     "notitie": "Aankondiging met opstelling."
+    },
+    {
+     "bron": "Wikipedia – VVV in het seizoen 1956/57",
+     "beoordeling": "Geen echte afwijking: gespeeld op neutraal terrein in Kellen; de site volgt Wikipedia voor thuis/uit (Alemannia Aachen eerst genoemd) en vermeldt de speelplaats in de notitie."
+    }
+   ]
+  },
+  {
+   "d": "1956-08-11",
+   "h": 0,
+   "o": "FC Groningen",
+   "gf": 1,
+   "ga": 1,
+   "ht": "0-0",
+   "plaats": "Zutphen",
+   "stadion": "Be Quick-terrein, Zutphen",
+   "note": "Op neutraal terrein: het Be Quick-terrein in Zutphen, bij een jubileumfeest. De maker van het doelpunt van GVAV verschilt per krant (Lacroix, Kruger of Kroeze) en is daarom niet opgenomen. Opstelling grotendeels uit de aankondiging en onvolledig (een plaats bleef open voor Wilkes, die niet kwam; Jansen niet aan een speler gekoppeld); bevestigd in het verslag: Swinkels, Klaassens (viel na een uur uit), Sleven en Snijders. Scheidsrechter volgens het verslag Florin (geen voornaam; niet als scheidsrechter opgenomen om verwarring met naamgenoten te voorkomen), aangekondigd was C.F. Roodenburg.",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1956/57",
+     "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1956/57",
+     "velden": [
+      "uitslag"
+     ],
+     "verschillen": [
+      "thuis/uit: Wikipedia noemt GVAV als thuisclub; volgens de kranten gespeeld in Zutphen (neutraal)"
+     ]
+    },
+    {
+     "naam": "Zutphens Dagblad",
+     "datum": "1956-08-13",
+     "delpher": "MMRAZ03:179312037:mpeg21:a00039",
+     "velden": [
+      "uitslag",
+      "scheidsrechter"
+     ],
+     "notitie": "Noemt Kroeze als maker van het doelpunt van GVAV."
+    },
+    {
+     "naam": "De Nieuwe Limburger",
+     "datum": "1956-08-13",
+     "delpher": "MMCC01:048039037:mpeg21:a00051",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "opstelling"
+     ],
+     "notitie": "Minuten '10e' en '40e' minuut na rust; noemt Lacroix als maker van het doelpunt van GVAV."
+    },
+    {
+     "naam": "Nieuwsblad van het Noorden",
+     "datum": "1956-08-13",
+     "delpher": "ddd:010889520:mpeg21:a0150",
+     "velden": [
+      "uitslag"
+     ],
+     "notitie": "Noemt Kruger als maker van het doelpunt van GVAV."
+    },
+    {
+     "naam": "Zutphens Dagblad",
+     "datum": "1956-08-10",
+     "delpher": "MMRAZ03:179312035:mpeg21:a00031",
+     "velden": [
+      "opstelling"
+     ],
+     "notitie": "Aankondiging met opstellingen; scheidsrechter C.F. Roodenburg aangekondigd."
+    },
+    {
+     "bron": "Wikipedia – VVV in het seizoen 1956/57",
+     "beoordeling": "Geen echte afwijking: gespeeld op neutraal terrein in Zutphen; de site volgt Wikipedia voor thuis/uit (GVAV eerst genoemd) en vermeldt de speelplaats."
+    }
+   ]
+  },
+  {
+   "d": "1960-08-24",
+   "h": 0,
+   "o": "Patro Eisden",
+   "gf": 0,
+   "ga": 2,
+   "ht": "1-0",
+   "note": "In België; de speelplaats staat niet in de krant. Het eerste doelpunt viel even voor rust, het tweede een kwartier voor tijd; makers niet genoemd. Opstelling zeer onvolledig: alleen de spelers die de krant noemt. Na rust vervingen Vic Jansen, De Bruyn, Theuws en Edwards respectievelijk Teeuwen, Heinen, Erkens en De Meulemeester.",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1960/61",
+     "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1960/61",
+     "velden": [
+      "uitslag",
+      "thuis/uit"
+     ]
+    },
+    {
+     "naam": "Dagblad voor Noord-Limburg",
+     "datum": "1960-08-25",
+     "delpher": "MMCC02:211191047:mpeg21:a00025",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten",
+      "opstelling"
+     ],
+     "notitie": "'VVV verloor in België'."
+    }
+   ]
+  },
+  {
+   "d": "1962-11-01",
+   "h": 0,
+   "o": "Stade Leuven",
+   "gf": 3,
+   "ga": 1,
+   "ht": "1-1",
+   "plaats": "Leuven",
+   "note": "Het ANP-bericht noemt de tegenstander Stade Louvain en het woord oefenduel niet. Makers en opstelling niet gevonden.",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1962/63",
+     "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1962/63",
+     "velden": [
+      "uitslag",
+      "thuis/uit"
+     ]
+    },
+    {
+     "naam": "Het Rotterdamsch Parool",
+     "datum": "1962-11-02",
+     "delpher": "MMSARO03:259021002:mpeg21:a00104",
+     "velden": [
+      "uitslag",
+      "ruststand"
+     ],
+     "notitie": "ANP-bericht (rubriek Voetbal). Hetzelfde bericht staat in Het Parool van 3-11-1962 en telt niet als aparte bron."
+    }
+   ]
+  },
+  {
+   "d": "1963-12-18",
+   "h": 0,
+   "o": "Nederlands Amateur Elftal",
+   "gf": 0,
+   "ga": 0,
+   "ht": "0-0",
+   "plaats": "Zeist",
+   "stadion": "KNVB-sportcentrum, Zeist",
+   "note": "Lichtwedstrijd tegen het (voorlopige) Nederlands amateurelftal op een besneeuwd, hard bevroren veld, ter voorbereiding van de amateurs op duels tegen Oost-Duitsland.",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1963/64",
+     "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1963/64",
+     "velden": [
+      "uitslag",
+      "thuis/uit"
+     ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1963-12-19",
+     "delpher": "ddd:010526396:mpeg21:a0320",
+     "velden": [
+      "uitslag",
+      "thuis/uit"
+     ],
+     "notitie": "'Amateurs-VVV 0-0'; KNVB-sportcentrum in Zeist."
+    },
+    {
+     "naam": "Nieuwsblad van het Noorden",
+     "datum": "1963-12-19",
+     "delpher": "ddd:010679106:mpeg21:a0242",
+     "velden": [
+      "uitslag"
+     ]
+    }
+   ]
+  },
+  {
+   "d": "1965-05-08",
+   "h": 0,
+   "o": "FC Neuss 2",
+   "gf": 2,
+   "ga": 5,
+   "plaats": "Neuss",
+   "note": "De datum staat alleen op Wikipedia. Het Limburgsch Dagblad van 24-5-1965 noemt in het verslag van de return in Venlo (23-5-1965, 1-3) dat VVV 'ruim 14 dagen geleden' in Neuss met 5-2 verloor. De kranten noemen de tegenstander FC Neuss, Wikipedia VfR Neuss.",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1964/65",
+     "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1964/65",
+     "velden": [
+      "uitslag",
+      "datum",
+      "thuis/uit"
+     ],
+     "verschillen": [
+      "tegenstander: Wikipedia noemt VfR Neuss; de kranten FC Neuss"
+     ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1965-05-24",
+     "delpher": "ddd:010526325:mpeg21:a0165",
+     "velden": [
+      "uitslag",
+      "thuis/uit"
+     ],
+     "notitie": "In het verslag van de return: 'ruim 14 dagen geleden in Neuss met 5-2' verloren."
+    },
+    {
+     "naam": "De Nieuwe Limburger",
+     "datum": "1965-05-24",
+     "delpher": "MMCC01:048112019:mpeg21:a00055",
+     "velden": [
+      "thuis/uit"
+     ],
+     "notitie": "In het verslag van de return: nederlaag in Neuss 'ruim twee weken geleden', zonder cijfers."
+    },
+    {
+     "bron": "Wikipedia – VVV in het seizoen 1964/65",
+     "beoordeling": "De site volgt de kranten (FC Neuss) en de naam van de return van 23-5-1965 (FC Neuss 2); Wikipedia noemt VfR Neuss."
+    }
+   ]
+  },
+  {
+   "d": "1967-10-15",
+   "h": 1,
+   "o": "FC VVV (B)",
+   "gf": 4,
+   "ga": 2,
+   "ht": "1-2",
+   "plaats": "Venlo",
+   "stadion": "De Kraal, Venlo",
+   "note": "Intern duel: het eerste elftal tegen de eigen reserves (Jong VVV). Jong VVV stond na een kwartier met 0-2 voor; Van Elst scoorde vlak voor rust. De makers van de andere drie doelpunten van het eerste elftal staan er niet bij. Seegers en Derix ontbraken. Een handjevol toeschouwers.",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – FC VVV in het seizoen 1967/68",
+     "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1967/68",
+     "velden": [
+      "uitslag"
+     ],
+     "notitie": "Oefenduel 7: FC VVV – FC VVV B 4-2."
+    },
+    {
+     "naam": "De Nieuwe Limburger",
+     "datum": "1967-10-16",
+     "delpher": "MMCC01:048140013:mpeg21:a00051",
+     "velden": [
+      "uitslag",
+      "ruststand",
+      "doelpunten"
+     ],
+     "notitie": "'Appel keurt VVV-stal'."
+    },
+    {
+     "naam": "De Volkskrant",
+     "datum": "1967-10-16",
+     "delpher": "ABCDDD:010849350:mpeg21:a0157",
+     "velden": [
+      "datum"
+     ],
+     "notitie": "Bevestigt het duel (A-team tegen B-team), niet de uitslag."
+    }
+   ]
+  },
+  {
+   "d": "1979-05-22",
+   "h": 0,
+   "o": "KFC Turnhout",
+   "gf": 3,
+   "ga": 3,
+   "plaats": "Turnhout",
+   "note": "De datum staat alleen op Wikipedia; het Limburgsch Dagblad van 26-5-1979 noemt een 'midweekse oefenpartij in en tegen het Belgische Turnhout (3-3)'.",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – FC VVV in het seizoen 1978/79",
+     "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1978/79",
+     "velden": [
+      "uitslag",
+      "datum",
+      "thuis/uit"
+     ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1979-05-26",
+     "delpher": "ddd:010570239:mpeg21:a0588",
+     "velden": [
+      "uitslag",
+      "thuis/uit"
+     ],
+     "notitie": "Kort bericht uit Venlo."
+    }
+   ]
+  },
+  {
+   "d": "1991-10-31",
+   "h": 1,
+   "o": "Wilhelmina '08",
+   "gf": 2,
+   "ga": 0,
+   "note": "De datum en het thuisduel staan alleen op Wikipedia; het Limburgsch Dagblad van 2-11-1991 meldt '2-0 winst VVV', waarbij Frank Verbeek een liesblessure opliep.",
+   "bronnen": [
+    {
+     "naam": "Wikipedia – VVV in het seizoen 1991/92",
+     "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1991/92",
+     "velden": [
+      "uitslag",
+      "datum",
+      "thuis/uit"
+     ]
+    },
+    {
+     "naam": "Limburgsch Dagblad",
+     "datum": "1991-11-02",
+     "delpher": "ddd:010637324:mpeg21:a0523",
+     "velden": [
+      "uitslag"
+     ],
+     "notitie": "Kort bericht."
+    }
+   ]
   }
  ],
  "corrigeren": [

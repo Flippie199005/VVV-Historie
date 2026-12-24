@@ -205,7 +205,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   ok(nw.document.querySelectorAll('ol.tl.pen .pk').length===8,'Almere 2023: verloop serie met 8 nemers');
   await go(nw,'#/seizoen/1954-1955');ok(nw.document.querySelectorAll('.deelkeuze a').length===3&&/na de fusie/.test(txt(nw,'.deelkeuze a[aria-current]')),'1954-1955: drie delen, standaard KNVB na de fusie');
   const knvbN=nw.document.querySelectorAll('#sf-res tbody tr').length;
-  await go(nw,'#/seizoen/1954-1955/nbvb');const nb=nw.document.querySelectorAll('#sf-res tbody tr').length;ok(nb===12&&knvbN===28,'wedstrijden NBVB 12 / KNVB 28: '+nb+' / '+knvbN);
+  await go(nw,'#/seizoen/1954-1955/nbvb');const nb=nw.document.querySelectorAll('#sf-res tbody tr').length;ok(nb===12&&knvbN===29,'wedstrijden NBVB 12 / KNVB 29 (incl. oefenduel PSV 25-5-1955): '+nb+' / '+knvbN);
   await go(nw,'#/seizoen/1954-1955/knvb-najaar');ok(/2-0-7/.test(txt(nw,'.hero .kpis'))&&/12e/.test(txt(nw,'.hero .kpis'))&&/Coy Koopal/.test(txt(nw,'.hero .kpis'))&&/Stand bij het afbreken/.test(txt(nw,'#main')),'KNVB najaar: kerncijfers uit de stand: '+txt(nw,'.hero .kpis'));
   await go(nw,'#/seizoen/1954-1955/nbvb/selectie');ok(nw.document.querySelectorAll('.sq').length===20,'NBVB-selectie 20 spelers');
   await go(nw,'#/seizoen/1976-1977');ok(/Tweepuntensysteem/.test(txt(nw,'#main')),'1976-1977: tweepuntensysteem');
