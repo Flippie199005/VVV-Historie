@@ -8,6 +8,30 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Personen: bronnen per gegeven buiten de oude site (opdracht Dave 24-12-2026).** Nieuw brondatabestand
+  `pipeline/persoonsbronnen.json`: per persoons-ID en per veld (b, gp, dd, dp, fn, l; bij clubmensen `seizoenen`) de bronnen die
+  dezelfde waarde geven als data.json, plus een lijst `afwijkingen`. Gevonden in: de Wikipedia-seizoenspagina's van VVV (selectie- en
+  statistiektabellen met geboortedatum, 1954-55 t/m 2026-27; infobox trainer, voorzitter en assistent-trainer per seizoen), de al
+  aanwezige bestanden `deaths_vb.txt` (voetbal.com), `deaths_wp.txt`, `deaths_wd.txt`, `births_extra.txt`, `personen_extra.json`, het
+  boek Van Gijs tot Mikan (trainers 1954-1981) en nl.wikipedia-artikelen van 33 trainers en bestuurders (alleen als het artikel VVV
+  noemt en de geboortedatum gelijk is). Koppeling uit een seizoenspagina alleen als de speler dat seizoen voor VVV speelde (naam, of
+  achternaam + voorletter en uniek in die selectie); alle Wikipedia-pagina's samen tellen als één herkomst. wikidata.org is hier niet
+  geprobeerd. **Telling** (herkomsten buiten de oude site per gegeven):
+  - vóór: per gegeven was niets vastgelegd. Alleen `pbron` bij 46 spelers (per persoon, niet per gegeven); `ds` bij 98 overlijdensdata,
+    waarvan 53 "historiesite"; `src` bij 54 van de 140 clubmensen (86 zonder: 58 bestuur, 28 trainers).
+  - na, spelers: geboortedatum (664 bekend) 0 bronnen 32, 1 bron 542 (bijna alle alleen Wikipedia), 2+ 90; overlijdensdatum (94) 13 / 54 / 27;
+    geboorteplaats (29) 0 / 19 / 10; overlijdensplaats (23) 0 / 18 / 5.
+  - na, clubmensen (persoonsgegevens / functie en seizoenen): trainers (47) 0 bronnen 5 en 0, 1 bron 34 en 17, 2+ 8 en 30;
+    voorzitters (14) 1 bron 4 en 0, 2+ 10 en 14; bestuur & management (79) 0 bronnen 52 en 50, 1 bron 21 en 24, 2+ 6 en 5.
+  - **Afwijkingen voor Dave: 38 regels bij 32 personen** (niets gewijzigd), in `persoonsbronnen.json` → `afwijkingen`, o.a. geboortedatum
+    Willy Heger (wij 26-8-1928, Wikipedia 24-8), Theo Appeldoorn (4-3-1943; Wikipedia en voetbal.com 4-9), Mikan Jovanovic (20-10-1947;
+    Wikipedia 31-8-1950), Jean Thans (1942; voetbal.com en Wikidata 1943), André Oostrom (1952; Wikipedia en Wikidata 1953), John Taihuttu
+    (8-11-1954; voetbal.com en Wikidata 18-11), Levi Smans (2004; Wikipedia 2003), Levi Titulaer (2002; Wikipedia 2003), Marnix Kolder
+    (1981; Wikipedia 1983), Lasse Wehmeyer, Medy Elito, Maiky Fecunda, Ennio van der Gouw, Simon Janssen, Robert Janssen en Norbert Ringels
+    (Wikipedia geeft een heel andere datum: mogelijk een naamgenoot), Doeke Hulshuizen, Henk van Stee en Mario Captein (Wikipedia-artikel);
+    overlijdensdatum Herman Teeuwen (wij 9-10-2003; voetbal.com en Wikidata 10-10), Harrie Heijnen, Frans Derix, Willy Heesakkers, Eddy
+    Krieger, John Taihuttu.
+  - Wat overblijft staat in de prompt `docs/prompts/personen_andere_bron.md` (zie hieronder).
 - **VVV-Venlo – MVV Maastricht 2-0 (23-11-2026) ingevoerd (opgave beheer 24-12-2026):** oefenduel (`c` V) op sportpark 't Ven in
   Kelpen-Oler, achter gesloten deuren (in de notitie; `zonder_publiek` is alleen voor officiële duels), via `oefen_kranten.json` en
   `match_fix.json` (`src` toegevoegd/wikipedia, zoals SC Amersfoort 1982). Bronnen: Wikipedia (VVV-Venlo in het seizoen 2026/27) en
@@ -799,6 +823,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **C – bronnen per persoonsgegeven tonen:** `pipeline/persoonsbronnen.json` (rol A, 24-12-2026) geeft per persoons-ID en per veld
+  (`b`, `gp`, `dd`, `dp`, `fn`, `l`, bij clubmensen `seizoenen`) de bronnen buiten de oude site (`[{naam, link?}]`). Voorstel: een nieuw veld
+  `pbronnen` (`{veld: [bronnaam]}`) bij `players` en `staff` in data.json, en in CONTROLE/SEIZOENSTATUS een telling "persoonsgegevens met
+  minder dan twee bronnen". `ds` = "historiesite" zou dan kunnen vervallen waar een andere bron dezelfde datum geeft. DATAMODEL is van C.
 - **B – twee duels uit de zomer van 1954 (antwoord ontbrekende_oefenduels_deel1, nrs 1 en 2):** VVV – Wilhelmina '08 7-1 (31-7-1954) en
   VVV – Borussia Mönchengladbach 1-6 (8-8-1954, om de West-Duitse bokaal) staan op Wikipedia (VVV-Venlo in het seizoen 1954/55) en zijn
   door de beheerder in kranten teruggevonden, met aangekondigde opstellingen en minuten. Ze vallen vóór het betaald voetbal en zijn dus
