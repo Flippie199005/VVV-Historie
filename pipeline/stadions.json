@@ -1242,15 +1242,13 @@
         "Limburgsch Dagblad 1963-12-19"
       ]
     },
-    "sportpark-t-ven-kelpen-oler": {
+    "t-ven-kelpen-oler": {
       "naam": "Sportpark 't Ven",
       "plaats": "Kelpen-Oler",
-      "aliassen": [
-        "Sportpark 't Ven, Kelpen-Oler"
-      ],
       "bronnen": [
         "Wikipedia – VVV-Venlo in het seizoen 2026/27"
-      ]
+      ],
+      "notitie": "Terrein van DFO'20."
     }
   },
   "thuisstadions": {
@@ -2294,6 +2292,12 @@
       "neutraal": true,
       "bron": "Zutphens Dagblad 1956-08-13, De Nieuwe Limburger 1956-08-13",
       "notitie": "Oefenduel tegen GVAV bij een jubileumfeest in Zutphen."
+    },
+    "2026-11-23": {
+      "st": "t-ven-kelpen-oler",
+      "neutraal": true,
+      "bron": "Wikipedia – VVV-Venlo in het seizoen 2026/27, Instagram VVV-Venlo O17",
+      "notitie": "Besloten oefenduel op het terrein van DFO'20."
     }
   }
 }

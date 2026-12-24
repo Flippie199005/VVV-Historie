@@ -61,26 +61,26 @@ Oordeel: *waarschijnlijk echt ontbrekend* = geen duel bij ons binnen tien dagen 
 
 | Datum | VVV | Tegenstander | Uitslag (Wikipedia) | Soort | Seizoenspagina | Oordeel |
 |---|---|---|---|---|---|---|
-| 17-7-2004 | uit | SVC 2000 | SVC 2000 – VVV-Venlo 0-1 | oefen | VVV-Venlo in het seizoen 2004/05 | waarschijnlijk echt ontbrekend |
-| 8-1-2005 | uit | VHC | VHC – VVV-Venlo 6-8 | oefen | VVV-Venlo in het seizoen 2004/05 | waarschijnlijk echt ontbrekend |
-| 4-1-2007 | uit | HVV | HVV – VVV-Venlo 2-4 | oefen | VVV-Venlo in het seizoen 2006/07 | waarschijnlijk echt ontbrekend |
-| 6-1-2007 | uit | Voorschoten'97 | Voorschoten'97 – VVV-Venlo 1-4 | oefen | VVV-Venlo in het seizoen 2006/07 | waarschijnlijk echt ontbrekend |
-| 6-1-2007 | uit | ASWH | ASWH – VVV-Venlo 1-0 | oefen | VVV-Venlo in het seizoen 2006/07 | waarschijnlijk echt ontbrekend |
-| 6-2-2007 | uit | RKC Waalwijk | RKC Waalwijk – VVV-Venlo 0-1 | oefen | VVV-Venlo in het seizoen 2006/07 | waarschijnlijk echt ontbrekend |
-| 11-9-2007 | thuis | SV Straelen | VVV-Venlo – SV Straelen 2-1 | oefen | VVV-Venlo in het seizoen 2007/08 | waarschijnlijk echt ontbrekend |
-| 21-2-2008 | uit | Odra Opole | Odra Opole – VVV-Venlo 1-0 | oefen | VVV-Venlo in het seizoen 2007/08 | waarschijnlijk echt ontbrekend |
+| 17-7-2004 | uit | SVC 2000 | SVC 2000 – VVV-Venlo 0-1 | oefen | VVV-Venlo in het seizoen 2004/05 | **?** geen tweede bron gevonden (24-12-2026); volgens Wikipedia gestaakt vanwege noodweer |
+| 8-1-2005 | uit | VHC | VHC – VVV-Venlo 6-8 | oefen | VVV-Venlo in het seizoen 2004/05 | **?** geen tweede bron gevonden (24-12-2026); volgens Wikipedia 'voethockey' (helft hockey, helft voetbal) |
+| 4-1-2007 | uit | HVV | HVV – VVV-Venlo 2-4 | oefen | VVV-Venlo in het seizoen 2006/07 | **?** geen tweede bron gevonden (24-12-2026); volgens Wikipedia 2 x 30 minuten |
+| 6-1-2007 | uit | Voorschoten'97 | Voorschoten'97 – VVV-Venlo 1-4 | oefen | VVV-Venlo in het seizoen 2006/07 | **?** geen tweede bron gevonden (24-12-2026); minitoernooi bij ASWH, 1 x 45 minuten |
+| 6-1-2007 | uit | ASWH | ASWH – VVV-Venlo 1-0 | oefen | VVV-Venlo in het seizoen 2006/07 | **?** geen tweede bron gevonden (24-12-2026); minitoernooi bij ASWH, 1 x 45 minuten |
+| 6-2-2007 | uit | RKC Waalwijk | RKC Waalwijk – VVV-Venlo 0-1 | oefen | VVV-Venlo in het seizoen 2006/07 | **?** geen tweede bron gevonden (24-12-2026); ook niet op rkcwaalwijk.nl |
+| 11-9-2007 | thuis | SV Straelen | VVV-Venlo – SV Straelen 2-1 | oefen | VVV-Venlo in het seizoen 2007/08 | **?** geen tweede bron gevonden (24-12-2026); berichten op sv19straelen.de beginnen pas in 2017 |
+| 21-2-2008 | uit | Odra Opole | Odra Opole – VVV-Venlo 1-0 | oefen | VVV-Venlo in het seizoen 2007/08 | ingevoerd 24-12-2026 (WP SportoweFakty + Wikipedia) |
 | 21-12-2008 | uit | Excelsior | Excelsior – VVV-Venlo 1-2 | competitie | VVV-Venlo in het seizoen 2008/09 | variant: Excelsior – VVV 1-2 staat bij ons op 19-12-2008 |
-| 10-7-2010 | uit | Heracles Almelo | Heracles Almelo – VVV-Venlo (geen uitslag) | oefen | VVV-Venlo in het seizoen 2010/11 (mannen) | geen uitslag op Wikipedia; mogelijk afgelast, nagaan |
+| 10-7-2010 | uit | Heracles Almelo | Heracles Almelo – VVV-Venlo (geen uitslag) | oefen | VVV-Venlo in het seizoen 2010/11 (mannen) | afgelast, niet invoeren (Voetbalzone, waarschijnlijk lezersreactie; Wikipedia doorgestreept) |
 | 5-12-2010 | thuis | Roda JC | VVV-Venlo – Roda JC (geen uitslag) | competitie | VVV-Venlo in het seizoen 2010/11 (mannen) | oorspronkelijke datum; VVV – Roda JC (0-4) staat bij ons op 14-12-2010 |
 | 19-12-2010 | thuis | FC Utrecht | VVV-Venlo – FC Utrecht (geen uitslag) | competitie | VVV-Venlo in het seizoen 2010/11 (mannen) | geen uitslag op Wikipedia; VVV – FC Utrecht 1-2 staat bij ons op 19-1-2011 (waarschijnlijk uitgesteld) |
 | 24-7-2012 | uit | DEV-Arcen | DEV-Arcen – VVV-Venlo 0-16 | oefen | VVV-Venlo in het seizoen 2012/13 | variant: DEV-Arcen – VVV 0-16 staat bij ons op 20-7-2012 (RK DEV) |
-| 21-3-2013 | thuis | Waasland-Beveren | VVV-Venlo – Waasland-Beveren (geen uitslag) | oefen | VVV-Venlo in het seizoen 2012/13 | geen uitslag op Wikipedia; mogelijk afgelast, nagaan |
+| 21-3-2013 | thuis | Waasland-Beveren | VVV-Venlo – Waasland-Beveren (geen uitslag) | oefen | VVV-Venlo in het seizoen 2012/13 | afgelast door sneeuw, niet invoeren (SK Beveren, Venlonaren) |
 | 2-4-2014 | uit | Jong PSV | Jong PSV – VVV-Venlo 2-1 | competitie | VVV-Venlo in het seizoen 2013/14 | oorspronkelijke datum; Jong PSV – VVV 2-1 staat bij ons op 21-4-2014 (uitslag gelijk, waarschijnlijk verplaatst) |
 | 18-12-2014 | thuis | PEC Zwolle | VVV-Venlo – PEC Zwolle 0-1 | beker | VVV-Venlo in het seizoen 2014/15 | variant: bekerduel VVV – PEC Zwolle 0-1 staat bij ons op 16-12-2014 |
-| 7-1-2017 | thuis | FC Utrecht | VVV-Venlo – FC Utrecht (geen uitslag) | oefen | VVV-Venlo in het seizoen 2016/17 | geen uitslag op Wikipedia; mogelijk afgelast, nagaan |
-| 22-1-2019 | thuis | SV Venray | VVV-Venlo – SV Venray (geen uitslag) | oefen | VVV-Venlo in het seizoen 2018/19 | geen uitslag op Wikipedia; mogelijk afgelast, nagaan |
+| 7-1-2017 | thuis | FC Utrecht | VVV-Venlo – FC Utrecht (geen uitslag) | oefen | VVV-Venlo in het seizoen 2016/17 | afgelast door het weer, niet invoeren (Venlonaren) |
+| 22-1-2019 | thuis | SV Venray | VVV-Venlo – SV Venray (geen uitslag) | oefen | VVV-Venlo in het seizoen 2018/19 | afgelast door sneeuw en kou, niet invoeren (Venlonaren, FotMob) |
 | 18-2-2022 | uit | Helmond Sport | Helmond Sport – VVV-Venlo (geen uitslag) | competitie | VVV-Venlo in het seizoen 2021/22 | geen uitslag; Helmond Sport – VVV staat bij ons op 14-3-2022 (waarschijnlijk uitgesteld) |
-| 13-7-2022 | thuis | Excelsior Virton | VVV-Venlo – Excelsior Virton (geen uitslag) | oefen | VVV-Venlo in het seizoen 2022/23 | geen uitslag op Wikipedia; mogelijk afgelast, nagaan |
+| 13-7-2022 | thuis | Excelsior Virton | VVV-Venlo – Excelsior Virton (geen uitslag) | oefen | VVV-Venlo in het seizoen 2022/23 | geannuleerd, niet invoeren (Tribuna, Made in Foot) |
 | 16-1-2023 | uit | Jong PSV | Jong PSV – VVV-Venlo (geen uitslag) | competitie | VVV-Venlo in het seizoen 2022/23 | geen uitslag; Jong PSV – VVV staat bij ons op 23-1-2023 (waarschijnlijk verplaatst) |
 | 24-11-2024 | uit | Almere City | Almere City – VVV-Venlo 3-0 | competitie | VVV-Venlo in het seizoen 2025/26 | variant: datumfout op Wikipedia; Almere City – VVV 3-0 staat bij ons op 24-11-2025 |
 | 17-2-2025 | uit | Jong FC Utrecht | Jong FC Utrecht – VVV-Venlo (geen uitslag) | competitie | VVV-Venlo in het seizoen 2024/25 | geen uitslag; Jong FC Utrecht – VVV staat bij ons op 1-4-2025 (waarschijnlijk uitgesteld) |
