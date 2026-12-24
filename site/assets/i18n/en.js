@@ -1033,4 +1033,9 @@ window.I18N=window.I18N||{};window.I18N.en={"overleden":"deceased",
 "stadion":"stadium",
 "selectie":"squad",
 "aftrap":"kick-off",
-"type":"type"};
+"type":"type",
+"geschrapt":"annulled",
+" · geschrapt":" · annulled",
+"geschrapt; telt niet mee":"annulled; does not count",
+"Betaald voetbal – geschrapt (telt niet mee)":"Professional football – annulled (does not count)",
+"Amateurtijd – geschrapt (telt niet mee)":"Amateur era – annulled (does not count)"};

@@ -1033,4 +1033,9 @@ window.I18N=window.I18N||{};window.I18N.de={"overleden":"verstorben",
 "stadion":"Stadion",
 "selectie":"Kader",
 "aftrap":"Anstoß",
-"type":"Art"};
+"type":"Art",
+"geschrapt":"annulliert",
+" · geschrapt":" · annulliert",
+"geschrapt; telt niet mee":"annulliert; zählt nicht",
+"Betaald voetbal – geschrapt (telt niet mee)":"Profifußball – annulliert (zählt nicht)",
+"Amateurtijd – geschrapt (telt niet mee)":"Amateurzeit – annulliert (zählt nicht)"};

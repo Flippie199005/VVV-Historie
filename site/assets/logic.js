@@ -39,12 +39,13 @@ function unpack(d){
 function prep(d){
   D=d;M=d.matches;P=d.players.map((p,i)=>({...p,i}));
   M.forEach((m,i)=>{m.id=i;m.am=m.tp==='A';m.cnt=!m.am&&OFF.has(m.c);m.fr=m.c==='V';
-    m.res=m.gf==null||m.gestaakt?'':m.gf>m.ga?'W':m.gf<m.ga?'V':'G';m.y=+m.d.slice(0,4);m.md=m.d.slice(5);
+    m.res=m.gf==null||m.gestaakt||m.geschrapt?'':m.gf>m.ga?'W':m.gf<m.ga?'V':'G';m.y=+m.d.slice(0,4);m.md=m.d.slice(5);
     m.opp=m.n.split(' - ')[m.h?1:0]});
   ST=(d.staff||[]).map((x,i)=>({...x,i}));SP={};for(const x of ST)(SP[x.n]=SP[x.n]||[]).push(x);
 }
-/* gestaakt duel (besluit Dave 22-12-2026): de soort uit c_orig met het oormerk "gestaakt"; c blijft X en telt nergens mee */
-const tname=m=>($tv(D.types[m.gestaakt&&m.c_orig?m.c_orig:m.c])||'')+(m.rd?' · '+m.rd:'')+(m.gestaakt?$t(' · gestaakt'):'');
+/* gestaakt duel (besluit Dave 22-12-2026): de soort uit c_orig met het oormerk "gestaakt"; c blijft X en telt nergens mee.
+ * geschrapt duel (besluit Dave 24-12-2026): uitgespeeld, uitslag achteraf geschrapt; zelfde opbouw met "geschrapt", zonder uitslagbolletje (m.res leeg) */
+const tname=m=>($tv(D.types[(m.gestaakt||m.geschrapt)&&m.c_orig?m.c_orig:m.c])||'')+(m.rd?' · '+m.rd:'')+(m.gestaakt?$t(' · gestaakt'):'')+(m.geschrapt?$t(' · geschrapt'):'');
 const sc=m=>`${m.h?m.gf:m.ga}-${m.h?m.ga:m.gf}`;
 /* wisselcode lu[5] lezen voor de weergave ("in 67'", "eruit 80'") */
 function wissel(l){const t=String((l&&l[5])||'');const a=t.match(/I\s*\*?(\d+(?:\+\d+)?)/),b=t.match(/U\s*\*?(\d+(?:\+\d+)?)/);return {in:a?a[1]:null,uit:b?b[1]:null,inZ:/I/.test(t),uitZ:/U/.test(t)}}

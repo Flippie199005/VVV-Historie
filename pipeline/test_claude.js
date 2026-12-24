@@ -433,6 +433,15 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
   await go(nw,'#/seizoen/1976-1977');ok(nw.document.querySelector('tr.fr'),'oefenduels grijs in seizoenslijst');
   ok(!N.errs.length,'scriptfouten: '+N.errs.join('; '));
 
+  // geschrapt duel (besluit Dave 24-12-2026): gewone uitslag met label, geen uitslagbolletje, eigen keuze in het soortfilter, vindbaar
+  {const gm=n.M.find(m=>m.geschrapt);ok(gm,'data bevat een geschrapt duel');
+   if(gm){const wid=gm.wid||gm.d;await go(nw,'#/wedstrijd/'+wid);const t=txt(nw,'#main');
+    ok(/· geschrapt/.test(t)&&/Eerste Divisie/i.test(t),'geschrapt: soort uit c_orig met "· geschrapt": '+(t.match(/.{0,40}geschrapt.{0,20}/)||[''])[0]);
+    ok(txt(nw,'.mh .big')===(gm.h?gm.gf+'-'+gm.ga:gm.ga+'-'+gm.gf)&&!nw.document.querySelector('.mh .rl.W,.mh .rl.V,.mh .rl.G')&&/geschrapt/.test(txt(nw,'.mh .mid')),'geschrapt: gewone uitslag, label, geen winst/verlies-label');
+    await go(nw,'#/seizoen/'+gm.s);await sleep(30);const tr=[...nw.document.querySelectorAll('tr')].find(r=>r.dataset.href==='#/wedstrijd/'+wid);
+    ok(tr&&/geschrapt/.test(tr.textContent),'geschrapt: tag in de wedstrijdlijst van het seizoen: '+(tr?tr.textContent.slice(0,120):'geen rij'));
+    await go(nw,'#/wedstrijden');const sel=nw.document.querySelector('select[data-k="c"]');ok(sel&&[...sel.options].some(o=>o.value==='GE'&&/geschrapt/.test(o.textContent)),'geschrapt: keuze in het soortfilter');
+    await go(nw,'#/zoeken/geschrapt');ok(/Amersfoort/.test(txt(nw,'#main')),'geschrapt: vrij zoeken op "geschrapt" vindt het duel')}}
   console.log('6. Talen (besluit Dave 23-12-2026: nl, de, en)');
   {ok(n.TAAL==='nl'&&nw.document.documentElement.lang==='nl','standaardtaal is Nederlands');
    ok(n.T_MIST.size===0,'in het Nederlands wordt geen vertaling opgezocht');
@@ -460,7 +469,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    ok(keys.size>900,'aantal vaste teksten: '+keys.size);
   }
   {// b. pagina's in het Duits en Engels: geen ontbrekende vertaling en geen Nederlandse woorden in kopjes, knoppen, labels en menu's
-   const Rt=['#/','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1938-09-18','#/wedstrijd/1956-11-18','#/wedstrijd/1929-03-31','#/wedstrijd/1907-04-14','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/1910-1911','#/speler/frans-swinkels','#/speler/jo-van-daalen','#/speler/rob-baan','#/personen','#/personen/staf','#/personen/bestuur','#/personen/amateur-prof','#/tegenstanders','#/club/Ajax','#/records','#/records/eredivisie','#/palmares','#/vvv','#/vvv/tijdlijn','#/vvv/stadions','#/vvv/oprichting','#/beeldbank','#/contact','#/verhalen','#/zoeken/Honda'];
+   const Rt=['#/','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1982-10-17','#/wedstrijd/1938-09-18','#/wedstrijd/1956-11-18','#/wedstrijd/1929-03-31','#/wedstrijd/1907-04-14','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/1910-1911','#/speler/frans-swinkels','#/speler/jo-van-daalen','#/speler/rob-baan','#/personen','#/personen/staf','#/personen/bestuur','#/personen/amateur-prof','#/tegenstanders','#/club/Ajax','#/records','#/records/eredivisie','#/palmares','#/vvv','#/vvv/tijdlijn','#/vvv/stadions','#/vvv/oprichting','#/beeldbank','#/contact','#/verhalen','#/zoeken/Honda'];
    const NLW=/\b(wedstrijd|wedstrijden|seizoen|seizoenen|doelpunten|doelpunt|tegenstanders?|uitslag|opstelling|toeschouwers|scheidsrechter|oefenduels?|gestaakt|teruggetrokken|telt|tellen|onbekend|amateurtijd|betaald|bekijk|toon|zoek|bijv|jarig|overleden|geboren|invallers?|gewisseld|strafschop|eindstand|selectie|bestuur|beelden|verhalen|verhaal|spelers|speler|thuis|gelijk|verlies|winst|bronnen|bron|niet|geen|zonder|nog|deze|wordt|naar|klik|kies|verstuur|versturen|annuleren|sluiten|vorige|volgende)\b/i;
    const UI='h1,h2,h3,th,label,button,option,summary,dt,legend,nav a,.kpi>span,.crumb,.empty,.summary,.rl';
    for(const l of ['de','en']){const L=loadNew('#/',l);await sleep(1500);const lw=L.w;

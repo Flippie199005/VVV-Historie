@@ -2118,10 +2118,10 @@ niet mee in records en gemiddelden); `CONTROLE.md` telt ze niet meer als "zonder
   `nieuwe_wedstrijd` met `status: "voorstel"` (`door: "automatisch (oefenduel)"`). Graag in het tabblad Wachtrij een filter "Voorstellen" en
   per voorstel **Goedkeuren** (status → `nieuw`, `besluit_dave: true`, eventueel velden aanvullen) en **Afwijzen** (status → `afgewezen`);
   `verwerk_wachtrij.py` laat `voorstel` liggen. Een afgewezen voorstel komt niet terug. In `beheer/LEESMIJ.md` opnemen.
-- **D – geschrapt (24-12-2026):** bij `matches[].geschrapt` de soort uit `c_orig` tonen met het label "· geschrapt" (bijv. "Eerste divisie ·
+- ~~**D – geschrapt (24-12-2026):** bij `matches[].geschrapt` de soort uit `c_orig` tonen met het label "· geschrapt" (bijv. "Eerste divisie ·
   geschrapt"), net als bij gestaakt, maar mét de gewone uitslag (het duel is uitgespeeld) en zonder uitslagbolletje (telt niet mee). In het
   soortfilter bij wedstrijden een keuze "geschrapt" (naast "gestaakt" en "teruggetrokken"), en zoeken op "geschrapt" laten vinden. In
-  de drie talen (nl "geschrapt", de "annulliert"/"gestrichen", en "annulled"/"expunged"; keuze aan D). Nu één duel: SC Amersfoort – FC VVV 17-10-1982.
+  de drie talen (nl "geschrapt", de "annulliert"/"gestrichen", en "annulled"/"expunged"; keuze aan D). Nu één duel: SC Amersfoort – FC VVV 17-10-1982.~~ (gedaan door D, 24-12-2026)
 - ~~**D – formulier Bijdragen omzetten naar uploaden in stukken** (23-12-2026, video's > 90 MB): de Worker kent geen enkel POST meer.
   Formulier volgt `POST /start` (JSON met velden, `cf-turnstile-response` en `bestanden: [{naam, grootte, type}]`) → per bestand
   `PUT /deel?id=&bestand=&uploadId=&nr=&token=` met `bestand.slice((nr-1)*deelgrootte, nr*deelgrootte)` (voortgangsbalk over alle bytes;
@@ -2179,6 +2179,12 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Geschrapt duel (24-12-2026, punt van C, besluit Dave): bij `geschrapt: true` toont de site de soort uit `c_orig` met "· geschrapt"
+  (wedstrijdpagina: "Competitie · Eerste Divisie · geschrapt"), de gewone uitslag en onder de uitslag het label "geschrapt; telt niet mee";
+  geen winst/verlies-label of uitslagbolletje (`m.res` leeg, dus ook niet in het resultaatfilter). In lijsten de tag "geschrapt" (in plaats
+  van "telt niet mee"); in het soortfilter de keuze "Betaald voetbal – geschrapt (telt niet mee)" (en voor de amateurtijd, als het ooit
+  voorkomt); vrij zoeken op "geschrapt" (of de vertaling) vindt het duel. Vertaling: de "annulliert", en "annulled". Tests in
+  `test_claude.js` (ook in de vertaaltest). Nu één duel: SC Amersfoort – FC VVV 17-10-1982. BUILD 2026-12-24-1.
 - Meertalige site, laag 1 = vaste siteteksten (23-12-2026, besluit Dave: Nederlands, Duits en Engels; afspraak in AFSPRAKEN, *Talen*).
   - Ronde 1: vaste teksten uit `app.js` en `logic.js` lopen door `$t('Nederlandse tekst',[waarden])` in `site/assets/i18n.js`; de
     Nederlandse tekst is zelf de sleutel, `{0}`, `{1}` zijn plaatshouders, meervouden zijn aparte zinnen (`{0} goal` / `{0} goals`).
