@@ -16583,6 +16583,14 @@
     {
      "type": "seizoen",
      "id": "1956-1957"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1957-03-17"
+    },
+    {
+     "type": "persoon",
+     "id": "frans-swinkels"
     }
    ]
   },
@@ -16770,6 +16778,10 @@
     {
      "type": "persoon",
      "id": "hans-sleven"
+    },
+    {
+     "type": "persoon",
+     "id": "cor-de-meulemeester"
     }
    ]
   },
@@ -17612,6 +17624,10 @@
     {
      "type": "seizoen",
      "id": "1957-1958"
+    },
+    {
+     "type": "wedstrijd",
+     "id": "1957-11-10"
     }
    ]
   },
@@ -40589,7 +40605,10 @@
    "bron": "Dagblad voor Noord-Limburg 1951-10-15 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=MMCC02:211156013:mpeg21:a00012",
    "toestemming": "toestemming via Delpher (KB), 11-12-2026",
-   "delpher_id": "MMCC02:211156013:mpeg21:a00012"
+   "delpher_id": "MMCC02:211156013:mpeg21:a00012",
+   "status": "afgewezen",
+   "dubbel_van": "b0584",
+   "reden": "dubbel: zelfde foto als b0584 (negatief Gemeentearchief Venlo); krantenversie via Delpher van de site gehaald (besluit Dave 24-12-2026)"
   },
   {
    "id": "b1539",
@@ -42523,7 +42542,10 @@
    "bron": "Dagblad voor Noord-Limburg 1954-07-02 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=MMCC02:211167002:mpeg21:a00012",
    "toestemming": "toestemming via Delpher (KB), 11-12-2026",
-   "delpher_id": "MMCC02:211167002:mpeg21:a00012"
+   "delpher_id": "MMCC02:211167002:mpeg21:a00012",
+   "status": "afgewezen",
+   "dubbel_van": "b0705",
+   "reden": "dubbel: zelfde foto als b0705 (negatief Gemeentearchief Venlo); krantenversie via Delpher van de site gehaald (besluit Dave 24-12-2026)"
   },
   {
    "id": "b1585",
@@ -43943,7 +43965,10 @@
    "bron": "Dagblad voor Noord-Limburg 1956-01-07 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=MMCC02:211173006:mpeg21:a00023",
    "toestemming": "toestemming via Delpher (KB), 11-12-2026",
-   "delpher_id": "MMCC02:211173006:mpeg21:a00023"
+   "delpher_id": "MMCC02:211173006:mpeg21:a00023",
+   "status": "afgewezen",
+   "dubbel_van": "b0656",
+   "reden": "dubbel: zelfde foto als b0656 (negatief Gemeentearchief Venlo); krantenversie via Delpher van de site gehaald (besluit Dave 24-12-2026)"
   },
   {
    "id": "b1617",
@@ -45399,7 +45424,10 @@
    "bron": "Dagblad voor Noord-Limburg 1957-03-18 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=MMCC02:211177065:mpeg21:a00043",
    "toestemming": "toestemming via Delpher (KB), 11-12-2026",
-   "delpher_id": "MMCC02:211177065:mpeg21:a00043"
+   "delpher_id": "MMCC02:211177065:mpeg21:a00043",
+   "status": "afgewezen",
+   "dubbel_van": "b0669",
+   "reden": "dubbel: zelfde foto als b0669 (negatief Gemeentearchief Venlo); krantenversie via Delpher van de site gehaald (besluit Dave 24-12-2026)"
   },
   {
    "id": "b1649",
@@ -46745,7 +46773,10 @@
    "bron": "Dagblad voor Noord-Limburg 1957-11-11 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=MMCC02:211180035:mpeg21:a00063",
    "toestemming": "toestemming via Delpher (KB), 11-12-2026",
-   "delpher_id": "MMCC02:211180035:mpeg21:a00063"
+   "delpher_id": "MMCC02:211180035:mpeg21:a00063",
+   "status": "afgewezen",
+   "dubbel_van": "b0701",
+   "reden": "dubbel: zelfde foto als b0701 (negatief Gemeentearchief Venlo); krantenversie via Delpher van de site gehaald (besluit Dave 24-12-2026)"
   },
   {
    "id": "b1679",
@@ -54838,7 +54869,10 @@
    "bron": "Dagblad voor Noord-Limburg 1959-09-07 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=MMCC02:211187057:mpeg21:a00043",
    "toestemming": "toestemming via Delpher (KB), 11-12-2026",
-   "delpher_id": "MMCC02:211187057:mpeg21:a00043"
+   "delpher_id": "MMCC02:211187057:mpeg21:a00043",
+   "status": "afgewezen",
+   "dubbel_van": "b0675",
+   "reden": "dubbel: zelfde foto als b0675 (negatief Gemeentearchief Venlo); krantenversie via Delpher van de site gehaald (besluit Dave 24-12-2026)"
   },
   {
    "id": "b1885",
@@ -55464,7 +55498,10 @@
    "bron": "Dagblad voor Noord-Limburg 1960-04-04 (via Delpher)",
    "bron_url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=MMCC02:211190003:mpeg21:a00086",
    "toestemming": "toestemming via Delpher (KB), 11-12-2026",
-   "delpher_id": "MMCC02:211190003:mpeg21:a00086"
+   "delpher_id": "MMCC02:211190003:mpeg21:a00086",
+   "status": "afgewezen",
+   "dubbel_van": "b0679",
+   "reden": "dubbel: zelfde foto als b0679 (negatief Gemeentearchief Venlo); krantenversie via Delpher van de site gehaald (besluit Dave 24-12-2026)"
   },
   {
    "id": "b1899",
