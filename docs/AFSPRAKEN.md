@@ -134,6 +134,9 @@ Het **schema** staat in [`DATAMODEL.md`](DATAMODEL.md). Dat is het contract tuss
 - **Clubarchief** (historie.vvv-venlo.nl) telt alleen als bron voor wedstrijden die echt van de
   historiesite komen. Op termijn verdwijnt het als bron, omdat deze site de historiesite opvolgt.
   Werklijst: "Uitslag alleen uit het clubarchief" in [`CONTROLE.md`](CONTROLE.md).
+- **Wikipedia-seizoenspagina's** (besluit Dave 24-12-2026): de tabellen met oefenwedstrijden op de seizoenspagina's van VVV
+  ("VVV in het seizoen …", "FC VVV in het seizoen …", "VVV-Venlo in het seizoen …") tellen als tweede bron naast het clubarchief,
+  ook al noemen ze zelf geen bron.
 
 ### Per wedstrijd
 - Elke wedstrijd krijgt een lijst van bronnen. Per bron staat erbij wat die bron bevestigt

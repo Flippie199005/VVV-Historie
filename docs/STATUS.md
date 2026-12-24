@@ -8,6 +8,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Duels op Wikipedia die niet bij ons staan (vraag Dave 24-12-2026):** alle Wikipedia-seizoenspagina's (1954-55 t/m 2026-27)
+  vergeleken met data.json (zelfde dag ±1). Lijst in `docs/ONTBREKENDE_DUELS_WIKIPEDIA.md`; niets ingevoerd (een oefenduel uit de
+  proftijd heeft twee bronnen nodig). Waarschijnlijk echt ontbrekend: 1954-1979 24, 1980-1999 7, 2000-2026 9 (bijna alle oefenduels;
+  één competitieduel: SC Amersfoort – FC VVV 0-2 op 17-10-1982, mogelijk geschrapt). Daarnaast 16 varianten van een bestaand duel
+  (andere datum, vaak uitgesteld) en 5 zonder uitslag (nagaan). Niet meegeteld: 26 duels die nog gespeeld moeten worden of in 2019-20
+  zijn afgelast, en 4 van de reservecompetitie. Opvallend recent: VVV – MVV Maastricht 2-0 (oefenduel 23-11-2026) ontbreekt bij ons.
 - **Oefenduels met alleen het clubarchief als bron (opdracht 24-12-2026):** het waren er 554 (alle `c` "V", 1954-55 t/m 2024-25).
   Tweede bron gezocht in de oefenwedstrijdtabellen van de Wikipedia-seizoenspagina's ("VVV in het seizoen …", "FC VVV in het seizoen
   …", "VVV-Venlo in het seizoen …"): 28 stonden al in `pipeline/wikipedia/`, 47 zijn via nl.wikipedia.org opgehaald (werkmap buiten de
@@ -20,8 +26,8 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     VOS volgens Wikipedia).
   - **Open: 7**, geen tweede bron: 27-2-1955 Fortuna '54, 16-5-1974 Duits Militair Elftal, 1-8-1980 Schwarz-Weiss Essen, 28-8-1982
     Leonidas, 6-1-1985 SV Herkenbosch, 20-7-2012 RK DEV, 29-7-2024 VVV-Venlo (uitshirt) (intern duel).
-  - **Kanttekening voor Dave:** de oefentabellen op Wikipedia geven geen bron. Ze kunnen van de historiesite komen; dan zijn ze niet
-    onafhankelijk. AFSPRAKEN telt Wikipedia als bron, daarom zijn ze zo ingevoerd. Dave beslist of dat zo blijft.
+  - ~~**Kanttekening voor Dave:** de oefentabellen op Wikipedia geven geen bron.~~ Besluit Dave 24-12-2026: ze tellen als tweede bron
+    (vastgelegd in AFSPRAKEN, Bronnen).
   - **Onderzoeksprompts** voor de 49 afwijkende en open duels (Delpher en andere bronnen, JSON-antwoordformaat):
     `docs/prompts/oefenduels_clubarchief_deel1.md` (1954-1979, 16), `…deel2.md` (1980-1994, 18), `…deel3.md` (1995-2024, 15).
   Oefenduels tellen niet mee; stats.json is ongewijzigd.
