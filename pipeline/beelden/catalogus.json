@@ -101145,8 +101145,8 @@
   },
   {
    "id": "b3443",
-   "bestand": "foto/achmed-ahahaoui-uitsnede.jpg",
-   "thumb": "foto/achmed-ahahaoui-uitsnede_t.jpg",
+   "bestand": "web/b3443.jpg",
+   "thumb": "thumb/b3443.jpg",
    "soort": "portret",
    "bijschrift": "Achmed Ahahaoui, uitsnede uit de teamfoto: VVV-Venlo 2010-2011 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101163,12 +101163,16 @@
    "formaat": {
     "breed": 297,
     "hoog": 397
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3443.jpg",
+   "sha256": "30a70775bf6ee7a4d4d6a4b6e12103a2f59fe3a682512ba550d44a26259395eb",
+   "aangeleverd_als": "foto/achmed-ahahaoui-uitsnede.jpg"
   },
   {
    "id": "b3444",
-   "bestand": "foto/adil-auassar-uitsnede.jpg",
-   "thumb": "foto/adil-auassar-uitsnede_t.jpg",
+   "bestand": "web/b3444.jpg",
+   "thumb": "thumb/b3444.jpg",
    "soort": "portret",
    "bijschrift": "Adil Auassar, uitsnede uit de teamfoto: VVV-Venlo 2007-2008 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101185,12 +101189,16 @@
    "formaat": {
     "breed": 317,
     "hoog": 422
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3444.jpg",
+   "sha256": "99f4e483b07bb5bbdc3947d4bda4caebd617b4a24f2fc417f2879abdfceb368e",
+   "aangeleverd_als": "foto/adil-auassar-uitsnede.jpg"
   },
   {
    "id": "b3445",
-   "bestand": "foto/ahmed-ammi-uitsnede.jpg",
-   "thumb": "foto/ahmed-ammi-uitsnede_t.jpg",
+   "bestand": "web/b3445.jpg",
+   "thumb": "thumb/b3445.jpg",
    "soort": "portret",
    "bijschrift": "Ahmed Ammi, uitsnede uit de teamfoto: VVV-Venlo 2005-2006 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101207,12 +101215,16 @@
    "formaat": {
     "breed": 312,
     "hoog": 416
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3445.jpg",
+   "sha256": "e54296d6660d01854fc16bce1d281292c68597014c0e1bd6c7bdad4ac5eb8c88",
+   "aangeleverd_als": "foto/ahmed-ammi-uitsnede.jpg"
   },
   {
    "id": "b3446",
-   "bestand": "foto/ahmed-musa-uitsnede.jpg",
-   "thumb": "foto/ahmed-musa-uitsnede_t.jpg",
+   "bestand": "web/b3446.jpg",
+   "thumb": "thumb/b3446.jpg",
    "soort": "portret",
    "bijschrift": "Ahmed Musa, uitsnede uit de teamfoto: VVV-Venlo 2010-2011 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101229,12 +101241,16 @@
    "formaat": {
     "breed": 280,
     "hoog": 375
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3446.jpg",
+   "sha256": "31ddca0652010aa45363c14cf4c8edd45e8d171e76f3749bc21c40e2dc08afbb",
+   "aangeleverd_als": "foto/ahmed-musa-uitsnede.jpg"
   },
   {
    "id": "b3447",
-   "bestand": "foto/alexander-emenike-uitsnede.jpg",
-   "thumb": "foto/alexander-emenike-uitsnede_t.jpg",
+   "bestand": "web/b3447.jpg",
+   "thumb": "thumb/b3447.jpg",
    "soort": "portret",
    "bijschrift": "Alexander Emenike, uitsnede uit de teamfoto: VVV-Venlo 2010-2011 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101251,12 +101267,16 @@
    "formaat": {
     "breed": 256,
     "hoog": 342
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3447.jpg",
+   "sha256": "a324d680bc230df381e80a2ca11583dc78e5f9291d4e173bee9421bcd447eba6",
+   "aangeleverd_als": "foto/alexander-emenike-uitsnede.jpg"
   },
   {
    "id": "b3448",
-   "bestand": "foto/andre-oostrom-uitsnede.jpg",
-   "thumb": "foto/andre-oostrom-uitsnede_t.jpg",
+   "bestand": "web/b3448.jpg",
+   "thumb": "thumb/b3448.jpg",
    "soort": "portret",
    "bijschrift": "André Oostrom, uitsnede uit de teamfoto: FC VVV 1977-1978 op de tribune (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101273,12 +101293,16 @@
    "formaat": {
     "breed": 235,
     "hoog": 314
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3448.jpg",
+   "sha256": "5ef26eb99296aa7798e03cf11307f9fb902790406c31247171e150a750d29d26",
+   "aangeleverd_als": "foto/andre-oostrom-uitsnede.jpg"
   },
   {
    "id": "b3449",
-   "bestand": "foto/andre-orval-uitsnede.jpg",
-   "thumb": "foto/andre-orval-uitsnede_t.jpg",
+   "bestand": "web/b3449.jpg",
+   "thumb": "thumb/b3449.jpg",
    "soort": "portret",
    "bijschrift": "André Orval, uitsnede uit de teamfoto: VVV Venlo 1970-1971 (elftalfoto uit Voetbal International, p.",
    "bron": "Voetbal International",
@@ -101295,12 +101319,16 @@
    "formaat": {
     "breed": 183,
     "hoog": 243
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3449.jpg",
+   "sha256": "7f8522afc11531c34b891167dd34abc80bcd6d6c931790c6a921eb2a89ea2ace",
+   "aangeleverd_als": "foto/andre-orval-uitsnede.jpg"
   },
   {
    "id": "b3450",
-   "bestand": "foto/andrea-mei-uitsnede.jpg",
-   "thumb": "foto/andrea-mei-uitsnede_t.jpg",
+   "bestand": "web/b3450.jpg",
+   "thumb": "thumb/b3450.jpg",
    "soort": "portret",
    "bijschrift": "Andrea Mei, uitsnede uit de teamfoto: VVV-Venlo 2011-2012 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101317,12 +101345,16 @@
    "formaat": {
     "breed": 256,
     "hoog": 342
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3450.jpg",
+   "sha256": "a4696f91135633bd7faaf4dde546c98ab1b74b298eaef73218478a28c88c24dc",
+   "aangeleverd_als": "foto/andrea-mei-uitsnede.jpg"
   },
   {
    "id": "b3451",
-   "bestand": "foto/andreas-brandts-uitsnede.jpg",
-   "thumb": "foto/andreas-brandts-uitsnede_t.jpg",
+   "bestand": "web/b3451.jpg",
+   "thumb": "thumb/b3451.jpg",
    "soort": "portret",
    "bijschrift": "Andreas Brandts, uitsnede uit de teamfoto: Selectie FC VVV 1983-1984.",
    "bron": "Voetbal International",
@@ -101338,12 +101370,16 @@
    "formaat": {
     "breed": 187,
     "hoog": 249
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3451.jpg",
+   "sha256": "fdfbf8e5d835776aff1995c5e0a339029369ce49f5ada688410f6e56d6cee1de",
+   "aangeleverd_als": "foto/andreas-brandts-uitsnede.jpg"
   },
   {
    "id": "b3452",
-   "bestand": "foto/bennie-slaats-uitsnede.jpg",
-   "thumb": "foto/bennie-slaats-uitsnede_t.jpg",
+   "bestand": "web/b3452.jpg",
+   "thumb": "thumb/b3452.jpg",
    "soort": "portret",
    "datum": "1964-08-19",
    "bijschrift": "Bennie Slaats, uitsnede uit de teamfoto: Het elftal van VVV, augustus 1964.",
@@ -101361,12 +101397,16 @@
    "formaat": {
     "breed": 152,
     "hoog": 202
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3452.jpg",
+   "sha256": "787e85d0daa75a6a6e0ac562fd4e95454165e3a683b10abdb85a885f5423ad73",
+   "aangeleverd_als": "foto/bennie-slaats-uitsnede.jpg"
   },
   {
    "id": "b3453",
-   "bestand": "foto/bert-riether-uitsnede.jpg",
-   "thumb": "foto/bert-riether-uitsnede_t.jpg",
+   "bestand": "web/b3453.jpg",
+   "thumb": "thumb/b3453.jpg",
    "soort": "portret",
    "bijschrift": "Bert Riether, uitsnede uit de teamfoto: FC VVV 1981-1982.",
    "bron": "Piet van der Klooster / Voetbal International",
@@ -101382,12 +101422,16 @@
    "formaat": {
     "breed": 136,
     "hoog": 182
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3453.jpg",
+   "sha256": "fb2dabe6c374cce80f3003e820c68250f6e01e629f5445c70911c361030eceec",
+   "aangeleverd_als": "foto/bert-riether-uitsnede.jpg"
   },
   {
    "id": "b3454",
-   "bestand": "foto/bryan-linssen-uitsnede.jpg",
-   "thumb": "foto/bryan-linssen-uitsnede_t.jpg",
+   "bestand": "web/b3454.jpg",
+   "thumb": "thumb/b3454.jpg",
    "soort": "portret",
    "bijschrift": "Bryan Linssen, uitsnede uit de teamfoto: VVV-Venlo 2011-2012 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101404,12 +101448,16 @@
    "formaat": {
     "breed": 279,
     "hoog": 371
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3454.jpg",
+   "sha256": "93f18d88189172db5f56fa4e5cf824e5448849bb85d9ba01cb9e92c1c6306f41",
+   "aangeleverd_als": "foto/bryan-linssen-uitsnede.jpg"
   },
   {
    "id": "b3455",
-   "bestand": "foto/cor-varkevisser-uitsnede.jpg",
-   "thumb": "foto/cor-varkevisser-uitsnede_t.jpg",
+   "bestand": "web/b3455.jpg",
+   "thumb": "thumb/b3455.jpg",
    "soort": "portret",
    "bijschrift": "Cor Varkevisser, uitsnede uit de teamfoto: VVV-Venlo 2005-2006 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101426,12 +101474,16 @@
    "formaat": {
     "breed": 259,
     "hoog": 345
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3455.jpg",
+   "sha256": "bdcdcc3ea3b7bf12da583469a7e55809985512228d3db843fda66d5552cf1001",
+   "aangeleverd_als": "foto/cor-varkevisser-uitsnede.jpg"
   },
   {
    "id": "b3456",
-   "bestand": "foto/coy-koopal-uitsnede.jpg",
-   "thumb": "foto/coy-koopal-uitsnede_t.jpg",
+   "bestand": "web/b3456.jpg",
+   "thumb": "thumb/b3456.jpg",
    "soort": "portret",
    "bijschrift": "Coy Koopal, uitsnede uit de teamfoto: Artikel uit Voetbal International '40 jaar geleden (14)': 'Op de zaterdag voor de ouverture werd ik 's nachts ontvoerd' (tekst Frank Snoeks), over Sportclub Venlo '54 en VVV, met de elftalfoto van VVV bij Ajax – VVV (2-3).",
    "bron": "Voetbal International",
@@ -101448,12 +101500,16 @@
    "formaat": {
     "breed": 128,
     "hoog": 170
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3456.jpg",
+   "sha256": "c929b358bec816a659268fdc87e091b1e079c58f441c05862a62476e1c8b6303",
+   "aangeleverd_als": "foto/coy-koopal-uitsnede.jpg"
   },
   {
    "id": "b3457",
-   "bestand": "foto/danny-hoekman-uitsnede.jpg",
-   "thumb": "foto/danny-hoekman-uitsnede_t.jpg",
+   "bestand": "web/b3457.jpg",
+   "thumb": "thumb/b3457.jpg",
    "soort": "portret",
    "bijschrift": "Danny Hoekman, uitsnede uit de teamfoto: VVV 1988-1989 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101470,12 +101526,16 @@
    "formaat": {
     "breed": 177,
     "hoog": 237
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3457.jpg",
+   "sha256": "3b1adecf7421502be478a990e5932acbfb76684b4994ce0e9a290a33f183f2c1",
+   "aangeleverd_als": "foto/danny-hoekman-uitsnede.jpg"
   },
   {
    "id": "b3458",
-   "bestand": "foto/danny-wintjens-uitsnede.jpg",
-   "thumb": "foto/danny-wintjens-uitsnede_t.jpg",
+   "bestand": "web/b3458.jpg",
+   "thumb": "thumb/b3458.jpg",
    "soort": "portret",
    "bijschrift": "Danny Wintjens, uitsnede uit de teamfoto: VVV-Venlo 2007-2008 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101492,12 +101552,16 @@
    "formaat": {
     "breed": 297,
     "hoog": 397
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3458.jpg",
+   "sha256": "c2367415807613b98111b37f380ebf16992357a5c5c7505dbde6cc9266e90119",
+   "aangeleverd_als": "foto/danny-wintjens-uitsnede.jpg"
   },
   {
    "id": "b3459",
-   "bestand": "foto/dennis-gentenaar-uitsnede.jpg",
-   "thumb": "foto/dennis-gentenaar-uitsnede_t.jpg",
+   "bestand": "web/b3459.jpg",
+   "thumb": "thumb/b3459.jpg",
    "soort": "portret",
    "bijschrift": "Dennis Gentenaar, uitsnede uit de teamfoto: VVV-Venlo 2010-2011 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101514,12 +101578,16 @@
    "formaat": {
     "breed": 279,
     "hoog": 371
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3459.jpg",
+   "sha256": "79f2b0283621bc0139a750c4b35a5960522b2f40bad9ed94e9e4f45b5b87c611",
+   "aangeleverd_als": "foto/dennis-gentenaar-uitsnede.jpg"
   },
   {
    "id": "b3460",
-   "bestand": "foto/diogo-viana-uitsnede.jpg",
-   "thumb": "foto/diogo-viana-uitsnede_t.jpg",
+   "bestand": "web/b3460.jpg",
+   "thumb": "thumb/b3460.jpg",
    "soort": "portret",
    "bijschrift": "Diogo Viana, uitsnede uit de teamfoto: VVV-Venlo 2010-2011 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101536,12 +101604,16 @@
    "formaat": {
     "breed": 312,
     "hoog": 416
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3460.jpg",
+   "sha256": "6cd61fbc49442c70e283b8eca24373d59d66d2b73df37d3bd0f44265b192f917",
+   "aangeleverd_als": "foto/diogo-viana-uitsnede.jpg"
   },
   {
    "id": "b3461",
-   "bestand": "foto/dirk-jan-derksen-uitsnede.jpg",
-   "thumb": "foto/dirk-jan-derksen-uitsnede_t.jpg",
+   "bestand": "web/b3461.jpg",
+   "thumb": "thumb/b3461.jpg",
    "soort": "portret",
    "bijschrift": "Dirk-Jan Derksen, uitsnede uit de teamfoto: VVV-Venlo 2005-2006 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101558,12 +101630,16 @@
    "formaat": {
     "breed": 290,
     "hoog": 387
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3461.jpg",
+   "sha256": "0f1e45d8482b850c4f009d524bdf585be965cc88a7053a7f875c0984bbc4beaf",
+   "aangeleverd_als": "foto/dirk-jan-derksen-uitsnede.jpg"
   },
   {
    "id": "b3462",
-   "bestand": "foto/earnest-stewart-uitsnede.jpg",
-   "thumb": "foto/earnest-stewart-uitsnede_t.jpg",
+   "bestand": "web/b3462.jpg",
+   "thumb": "thumb/b3462.jpg",
    "soort": "portret",
    "bijschrift": "Earnest Stewart, uitsnede uit de teamfoto: VVV 1989-1990 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101580,12 +101656,16 @@
    "formaat": {
     "breed": 152,
     "hoog": 202
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3462.jpg",
+   "sha256": "df03232b68188d7a42eeb57b3a77ef3ee6bcf2c13dbc970bc1286b8f0452508b",
+   "aangeleverd_als": "foto/earnest-stewart-uitsnede.jpg"
   },
   {
    "id": "b3463",
-   "bestand": "foto/edwin-linssen-uitsnede.jpg",
-   "thumb": "foto/edwin-linssen-uitsnede_t.jpg",
+   "bestand": "web/b3463.jpg",
+   "thumb": "thumb/b3463.jpg",
    "soort": "portret",
    "bijschrift": "Edwin Linssen, uitsnede uit de teamfoto: VVV-Venlo 2007-2008 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101602,12 +101682,16 @@
    "formaat": {
     "breed": 341,
     "hoog": 454
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3463.jpg",
+   "sha256": "d7227fcc36c0d5cc4e451c9f3bf1d4ffffa64c324c07a7b0edf2b0c4284c8451",
+   "aangeleverd_als": "foto/edwin-linssen-uitsnede.jpg"
   },
   {
    "id": "b3464",
-   "bestand": "foto/ekrem-kahya-uitsnede.jpg",
-   "thumb": "foto/ekrem-kahya-uitsnede_t.jpg",
+   "bestand": "web/b3464.jpg",
+   "thumb": "thumb/b3464.jpg",
    "soort": "portret",
    "bijschrift": "Ekrem Kahya, uitsnede uit de teamfoto: VVV-Venlo 2007-2008 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101624,12 +101708,16 @@
    "formaat": {
     "breed": 320,
     "hoog": 425
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3464.jpg",
+   "sha256": "a6c8dffc4c3d773848ddb814ee47117418fdf660dc086c12788d39246f2dd403",
+   "aangeleverd_als": "foto/ekrem-kahya-uitsnede.jpg"
   },
   {
    "id": "b3465",
-   "bestand": "foto/ferry-de-regt-uitsnede.jpg",
-   "thumb": "foto/ferry-de-regt-uitsnede_t.jpg",
+   "bestand": "web/b3465.jpg",
+   "thumb": "thumb/b3465.jpg",
    "soort": "portret",
    "bijschrift": "Ferry de Regt, uitsnede uit de teamfoto: VVV-Venlo 2011-2012 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101646,12 +101734,16 @@
    "formaat": {
     "breed": 259,
     "hoog": 346
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3465.jpg",
+   "sha256": "92fc861672b655673bfac5baeae5b346229eef27769a868ae7e37c1c584a4f43",
+   "aangeleverd_als": "foto/ferry-de-regt-uitsnede.jpg"
   },
   {
    "id": "b3466",
-   "bestand": "foto/frank-van-kouwen-uitsnede.jpg",
-   "thumb": "foto/frank-van-kouwen-uitsnede_t.jpg",
+   "bestand": "web/b3466.jpg",
+   "thumb": "thumb/b3466.jpg",
    "soort": "portret",
    "bijschrift": "Frank van Kouwen, uitsnede uit de teamfoto: VVV-Venlo 2005-2006 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101668,12 +101760,16 @@
    "formaat": {
     "breed": 279,
     "hoog": 371
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3466.jpg",
+   "sha256": "f291a9f4352384d7d48bf3d82a0bfcb0e054bbba5ac934fe830e99211c3ddbcc",
+   "aangeleverd_als": "foto/frank-van-kouwen-uitsnede.jpg"
   },
   {
    "id": "b3467",
-   "bestand": "foto/frank-verbeek-uitsnede.jpg",
-   "thumb": "foto/frank-verbeek-uitsnede_t.jpg",
+   "bestand": "web/b3467.jpg",
+   "thumb": "thumb/b3467.jpg",
    "soort": "portret",
    "bijschrift": "Frank Verbeek, uitsnede uit de teamfoto: Selectie FC VVV 1984-1985.",
    "bron": "Voetbal International",
@@ -101689,12 +101785,16 @@
    "formaat": {
     "breed": 197,
     "hoog": 262
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3467.jpg",
+   "sha256": "e368a6f1cb03b21c94d9d7eff11bc01ba5ccf8bb7931c698be4fb236b01cf638",
+   "aangeleverd_als": "foto/frank-verbeek-uitsnede.jpg"
   },
   {
    "id": "b3468",
-   "bestand": "foto/frans-de-bruin-uitsnede.jpg",
-   "thumb": "foto/frans-de-bruin-uitsnede_t.jpg",
+   "bestand": "web/b3468.jpg",
+   "thumb": "thumb/b3468.jpg",
    "soort": "portret",
    "datum": "1964-08-19",
    "bijschrift": "Frans de Bruin, uitsnede uit de teamfoto: Het elftal van VVV, augustus 1964.",
@@ -101712,12 +101812,16 @@
    "formaat": {
     "breed": 149,
     "hoog": 199
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3468.jpg",
+   "sha256": "e6ebc55f4f30df491897879351ad610dada9f469219f20ca13cd0c3184452886",
+   "aangeleverd_als": "foto/frans-de-bruin-uitsnede.jpg"
   },
   {
    "id": "b3469",
-   "bestand": "foto/frans-derix-uitsnede.jpg",
-   "thumb": "foto/frans-derix-uitsnede_t.jpg",
+   "bestand": "web/b3469.jpg",
+   "thumb": "thumb/b3469.jpg",
    "soort": "portret",
    "datum": "1964-08-19",
    "bijschrift": "Frans Derix, uitsnede uit de teamfoto: Het elftal van VVV, augustus 1964.",
@@ -101735,12 +101839,16 @@
    "formaat": {
     "breed": 159,
     "hoog": 211
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3469.jpg",
+   "sha256": "f30d56f50d31c330dd85416b5112a90222ceca2f008108acd2cefe725280db3b",
+   "aangeleverd_als": "foto/frans-derix-uitsnede.jpg"
   },
   {
    "id": "b3470",
-   "bestand": "foto/ge-de-renett-uitsnede.jpg",
-   "thumb": "foto/ge-de-renett-uitsnede_t.jpg",
+   "bestand": "web/b3470.jpg",
+   "thumb": "thumb/b3470.jpg",
    "soort": "portret",
    "bijschrift": "Gé de Renett, uitsnede uit de teamfoto: Selectie FC VVV 1983-1984.",
    "bron": "Voetbal International",
@@ -101756,12 +101864,16 @@
    "formaat": {
     "breed": 166,
     "hoog": 220
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3470.jpg",
+   "sha256": "435873d3d2b3a92ccb2b09ab4f802ce0a84d572884b6247dc9408483444253a8",
+   "aangeleverd_als": "foto/ge-de-renett-uitsnede.jpg"
   },
   {
    "id": "b3471",
-   "bestand": "foto/gerrie-de-jonge-uitsnede.jpg",
-   "thumb": "foto/gerrie-de-jonge-uitsnede_t.jpg",
+   "bestand": "web/b3471.jpg",
+   "thumb": "thumb/b3471.jpg",
    "soort": "portret",
    "bijschrift": "Gerrie de Jonge, uitsnede uit de teamfoto: FC VVV 1977-1978 op de tribune (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101778,12 +101890,16 @@
    "formaat": {
     "breed": 252,
     "hoog": 336
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3471.jpg",
+   "sha256": "dfa37c1cb9ba1b2d22e646f256f02820049479cba8bd1d8bf3954aef51ee4d39",
+   "aangeleverd_als": "foto/gerrie-de-jonge-uitsnede.jpg"
   },
   {
    "id": "b3472",
-   "bestand": "foto/gerrie-slagboom-uitsnede.jpg",
-   "thumb": "foto/gerrie-slagboom-uitsnede_t.jpg",
+   "bestand": "web/b3472.jpg",
+   "thumb": "thumb/b3472.jpg",
    "soort": "portret",
    "bijschrift": "Gerrie Slagboom, uitsnede uit de teamfoto: VVV 1988-1989 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101800,12 +101916,16 @@
    "formaat": {
     "breed": 194,
     "hoog": 260
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3472.jpg",
+   "sha256": "9da35ea3fa1634ed0e1834c297bcb98838bd2d92aebbbc4a175553b9e02ebbb1",
+   "aangeleverd_als": "foto/gerrie-slagboom-uitsnede.jpg"
   },
   {
    "id": "b3473",
-   "bestand": "foto/gerrit-kramer-uitsnede.jpg",
-   "thumb": "foto/gerrit-kramer-uitsnede_t.jpg",
+   "bestand": "web/b3473.jpg",
+   "thumb": "thumb/b3473.jpg",
    "soort": "portret",
    "bijschrift": "Gerrit Kramer, uitsnede uit de teamfoto: Artikel uit Voetbal International 'Clubhelden (11)' over Huub Vercoulen: 'Voor elke wedstrijd móest ik op stap' (tekst Bert Nederlof), met een foto van Vercoulen (geheel rechts).",
    "bron": "Voetbal International",
@@ -101822,12 +101942,16 @@
    "formaat": {
     "breed": 142,
     "hoog": 189
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3473.jpg",
+   "sha256": "0dc8225d2d68f3d12d2b87a2ca800da4b1833def6cae084b1a0fa4e49f7ba6bb",
+   "aangeleverd_als": "foto/gerrit-kramer-uitsnede.jpg"
   },
   {
    "id": "b3474",
-   "bestand": "foto/gerrit-vooys-uitsnede.jpg",
-   "thumb": "foto/gerrit-vooys-uitsnede_t.jpg",
+   "bestand": "web/b3474.jpg",
+   "thumb": "thumb/b3474.jpg",
    "soort": "portret",
    "bijschrift": "Gerrit Vooys, uitsnede uit de teamfoto: Selectie FC VVV 1983-1984.",
    "bron": "Voetbal International",
@@ -101843,12 +101967,16 @@
    "formaat": {
     "breed": 177,
     "hoog": 237
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3474.jpg",
+   "sha256": "acad175d4222bde4e445b9f57d916adfcd4bf970b311d3554bb0128456ae770c",
+   "aangeleverd_als": "foto/gerrit-vooys-uitsnede.jpg"
   },
   {
    "id": "b3475",
-   "bestand": "foto/glenn-goulding-uitsnede.jpg",
-   "thumb": "foto/glenn-goulding-uitsnede_t.jpg",
+   "bestand": "web/b3475.jpg",
+   "thumb": "thumb/b3475.jpg",
    "soort": "portret",
    "bijschrift": "Glenn Goulding, uitsnede uit de teamfoto: FC VVV 1981-1982.",
    "bron": "Piet van der Klooster / Voetbal International",
@@ -101864,12 +101992,16 @@
    "formaat": {
     "breed": 122,
     "hoog": 163
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3475.jpg",
+   "sha256": "d634888a8f38bb2ad8bba3ff9745a068517385486e0a24bf7318e715897a6937",
+   "aangeleverd_als": "foto/glenn-goulding-uitsnede.jpg"
   },
   {
    "id": "b3476",
-   "bestand": "foto/guus-joppen-uitsnede.jpg",
-   "thumb": "foto/guus-joppen-uitsnede_t.jpg",
+   "bestand": "web/b3476.jpg",
+   "thumb": "thumb/b3476.jpg",
    "soort": "portret",
    "bijschrift": "Guus Joppen, uitsnede uit de teamfoto: VVV-Venlo 2012-2013 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101886,12 +102018,16 @@
    "formaat": {
     "breed": 249,
     "hoog": 333
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3476.jpg",
+   "sha256": "9488585cb9b00ea90cbff57e63c2b5642c25ff751f95ead9ac23d932c3b89b8c",
+   "aangeleverd_als": "foto/guus-joppen-uitsnede.jpg"
   },
   {
    "id": "b3477",
-   "bestand": "foto/hans-billekens-uitsnede.jpg",
-   "thumb": "foto/hans-billekens-uitsnede_t.jpg",
+   "bestand": "web/b3477.jpg",
+   "thumb": "thumb/b3477.jpg",
    "soort": "portret",
    "bijschrift": "Hans Billekens, uitsnede uit de teamfoto: FC VVV 1981-1982.",
    "bron": "Piet van der Klooster / Voetbal International",
@@ -101907,12 +102043,16 @@
    "formaat": {
     "breed": 112,
     "hoog": 150
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3477.jpg",
+   "sha256": "e6be989842dfa732d42a8122397a27d99b558d9400d2b2a12dca609742ad1fae",
+   "aangeleverd_als": "foto/hans-billekens-uitsnede.jpg"
   },
   {
    "id": "b3478",
-   "bestand": "foto/hans-coort-uitsnede.jpg",
-   "thumb": "foto/hans-coort-uitsnede_t.jpg",
+   "bestand": "web/b3478.jpg",
+   "thumb": "thumb/b3478.jpg",
    "soort": "portret",
    "bijschrift": "Hans Coort, uitsnede uit de teamfoto: VVV 1986-1987 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101929,12 +102069,16 @@
    "formaat": {
     "breed": 204,
     "hoog": 272
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3478.jpg",
+   "sha256": "bd42e2bbea7ce78ec26e56427c3423dbd0f2b7f5a77464779243ce1e88528480",
+   "aangeleverd_als": "foto/hans-coort-uitsnede.jpg"
   },
   {
    "id": "b3479",
-   "bestand": "foto/hans-mewiss-uitsnede.jpg",
-   "thumb": "foto/hans-mewiss-uitsnede_t.jpg",
+   "bestand": "web/b3479.jpg",
+   "thumb": "thumb/b3479.jpg",
    "soort": "portret",
    "bijschrift": "Hans Mewiss, uitsnede uit de teamfoto: FC VVV 1981-1982.",
    "bron": "Piet van der Klooster / Voetbal International",
@@ -101950,12 +102094,16 @@
    "formaat": {
     "breed": 118,
     "hoog": 157
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3479.jpg",
+   "sha256": "57b08a39615b5b1bce78c6326847a07e8cc698b6dc09c3ce9d2c8aad085de453",
+   "aangeleverd_als": "foto/hans-mewiss-uitsnede.jpg"
   },
   {
    "id": "b3480",
-   "bestand": "foto/hans-sleven-uitsnede.jpg",
-   "thumb": "foto/hans-sleven-uitsnede_t.jpg",
+   "bestand": "web/b3480.jpg",
+   "thumb": "thumb/b3480.jpg",
    "soort": "portret",
    "bijschrift": "Hans Sleven, uitsnede uit de teamfoto: Artikel uit Voetbal International 'We are the champions' (tekst Peter Wekking).",
    "bron": "Voetbal International",
@@ -101972,12 +102120,16 @@
    "formaat": {
     "breed": 139,
     "hoog": 186
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3480.jpg",
+   "sha256": "6fe0e1083f7c400f4f4bc1c68e62618caa32f7876bea947357069552af487620",
+   "aangeleverd_als": "foto/hans-sleven-uitsnede.jpg"
   },
   {
    "id": "b3481",
-   "bestand": "foto/harold-derix-uitsnede.jpg",
-   "thumb": "foto/harold-derix-uitsnede_t.jpg",
+   "bestand": "web/b3481.jpg",
+   "thumb": "thumb/b3481.jpg",
    "soort": "portret",
    "bijschrift": "Harold Derix, uitsnede uit de teamfoto: VVV 1989-1990 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -101994,12 +102146,16 @@
    "formaat": {
     "breed": 136,
     "hoog": 182
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3481.jpg",
+   "sha256": "4946463f3e9dbd49d2fc2809acb23f40868c6682db366a34b01597dd63f2f815",
+   "aangeleverd_als": "foto/harold-derix-uitsnede.jpg"
   },
   {
    "id": "b3482",
-   "bestand": "foto/harrie-steegh-uitsnede.jpg",
-   "thumb": "foto/harrie-steegh-uitsnede_t.jpg",
+   "bestand": "web/b3482.jpg",
+   "thumb": "thumb/b3482.jpg",
    "soort": "portret",
    "bijschrift": "Harrie Steegh, uitsnede uit de teamfoto: Artikel uit Voetbal International 'We are the champions' (tekst Peter Wekking).",
    "bron": "Voetbal International",
@@ -102016,12 +102172,16 @@
    "formaat": {
     "breed": 125,
     "hoog": 166
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3482.jpg",
+   "sha256": "6ddc6d709b97a61bb77649b0fde6335199460481c11fbdb8a290beec8959fb24",
+   "aangeleverd_als": "foto/harrie-steegh-uitsnede.jpg"
   },
   {
    "id": "b3483",
-   "bestand": "foto/henk-janssen-uitsnede.jpg",
-   "thumb": "foto/henk-janssen-uitsnede_t.jpg",
+   "bestand": "web/b3483.jpg",
+   "thumb": "thumb/b3483.jpg",
    "soort": "portret",
    "bijschrift": "Henk Janssen, uitsnede uit de teamfoto: Selectie FC VVV 1984-1985.",
    "bron": "Voetbal International",
@@ -102037,12 +102197,16 @@
    "formaat": {
     "breed": 204,
     "hoog": 272
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3483.jpg",
+   "sha256": "c2cf6a757b94b67523a9d9ff561343599991265cd0f7211564711d85ec7e309b",
+   "aangeleverd_als": "foto/henk-janssen-uitsnede.jpg"
   },
   {
    "id": "b3484",
-   "bestand": "foto/huub-schuurs-uitsnede.jpg",
-   "thumb": "foto/huub-schuurs-uitsnede_t.jpg",
+   "bestand": "web/b3484.jpg",
+   "thumb": "thumb/b3484.jpg",
    "soort": "portret",
    "bijschrift": "Huub Schuurs, uitsnede uit de teamfoto: FC VVV 1970-1971.",
    "bron": "archief VVV-Venlo",
@@ -102058,12 +102222,16 @@
    "formaat": {
     "breed": 249,
     "hoog": 333
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3484.jpg",
+   "sha256": "04a10d8abd5051ab7cd710c5e0ff580c872cfaa7494d0eca9f84d3526da74945",
+   "aangeleverd_als": "foto/huub-schuurs-uitsnede.jpg"
   },
   {
    "id": "b3485",
-   "bestand": "foto/ismo-vorstermans-uitsnede.jpg",
-   "thumb": "foto/ismo-vorstermans-uitsnede_t.jpg",
+   "bestand": "web/b3485.jpg",
+   "thumb": "thumb/b3485.jpg",
    "soort": "portret",
    "bijschrift": "Ismo Vorstermans, uitsnede uit de teamfoto: VVV-Venlo 2012-2013 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102080,12 +102248,16 @@
    "formaat": {
     "breed": 266,
     "hoog": 355
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3485.jpg",
+   "sha256": "7dd986d8cdd09353a48e1e283ce49a90865d39f5d9e3e2d6dd5421796063f8ce",
+   "aangeleverd_als": "foto/ismo-vorstermans-uitsnede.jpg"
   },
   {
    "id": "b3486",
-   "bestand": "foto/ivo-dahlmans-uitsnede.jpg",
-   "thumb": "foto/ivo-dahlmans-uitsnede_t.jpg",
+   "bestand": "web/b3486.jpg",
+   "thumb": "thumb/b3486.jpg",
    "soort": "portret",
    "bijschrift": "Ivo Dahlmans, uitsnede uit de teamfoto: Selectie FC VVV 1983-1984.",
    "bron": "Voetbal International",
@@ -102101,12 +102273,16 @@
    "formaat": {
     "breed": 180,
     "hoog": 240
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3486.jpg",
+   "sha256": "a0eab3e7e6016afbe6abffd8520e271fa43612b7dd9a827a14866113e1fb2a83",
+   "aangeleverd_als": "foto/ivo-dahlmans-uitsnede.jpg"
   },
   {
    "id": "b3487",
-   "bestand": "foto/izac-nunumete-uitsnede.jpg",
-   "thumb": "foto/izac-nunumete-uitsnede_t.jpg",
+   "bestand": "web/b3487.jpg",
+   "thumb": "thumb/b3487.jpg",
    "soort": "portret",
    "bijschrift": "Izac Nunumete, uitsnede uit de teamfoto: FC VVV 1981-1982.",
    "bron": "Piet van der Klooster / Voetbal International",
@@ -102122,12 +102298,16 @@
    "formaat": {
     "breed": 118,
     "hoog": 157
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3487.jpg",
+   "sha256": "c1aa14c4b2bd7211b2d68978f2a4d915dcd4c20144d6720d914156e844dd394e",
+   "aangeleverd_als": "foto/izac-nunumete-uitsnede.jpg"
   },
   {
    "id": "b3488",
-   "bestand": "foto/jack-lenssen-uitsnede.jpg",
-   "thumb": "foto/jack-lenssen-uitsnede_t.jpg",
+   "bestand": "web/b3488.jpg",
+   "thumb": "thumb/b3488.jpg",
    "soort": "portret",
    "bijschrift": "Jack Lenssen, uitsnede uit de teamfoto: Selectie FC VVV 1984-1985.",
    "bron": "Voetbal International",
@@ -102143,12 +102323,16 @@
    "formaat": {
     "breed": 180,
     "hoog": 240
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3488.jpg",
+   "sha256": "05b446bc76c2d87969e15a4b1a472365adc8c99f3e090e728457ca36996a1f66",
+   "aangeleverd_als": "foto/jack-lenssen-uitsnede.jpg"
   },
   {
    "id": "b3489",
-   "bestand": "foto/jack-weerts-uitsnede.jpg",
-   "thumb": "foto/jack-weerts-uitsnede_t.jpg",
+   "bestand": "web/b3489.jpg",
+   "thumb": "thumb/b3489.jpg",
    "soort": "portret",
    "bijschrift": "Jack Weerts, uitsnede uit de teamfoto: VVV 1988-1989 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102165,12 +102349,16 @@
    "formaat": {
     "breed": 194,
     "hoog": 260
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3489.jpg",
+   "sha256": "2e4d1e649ef488bb319f76e2d1951b0c5bf9f42a0a0d54c2688b4d4be27f16ac",
+   "aangeleverd_als": "foto/jack-weerts-uitsnede.jpg"
   },
   {
    "id": "b3490",
-   "bestand": "foto/jacky-cordang-uitsnede.jpg",
-   "thumb": "foto/jacky-cordang-uitsnede_t.jpg",
+   "bestand": "web/b3490.jpg",
+   "thumb": "thumb/b3490.jpg",
    "soort": "portret",
    "bijschrift": "Jacky Cordang, uitsnede uit de teamfoto: Artikel uit Voetbal International 'We are the champions' (tekst Peter Wekking).",
    "bron": "Voetbal International",
@@ -102187,12 +102375,16 @@
    "formaat": {
     "breed": 132,
     "hoog": 176
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3490.jpg",
+   "sha256": "cd2d3c8f0bedc869d2857f21ab0c48030e6c38fc59157ad95302d8541c88cf9a",
+   "aangeleverd_als": "foto/jacky-cordang-uitsnede.jpg"
   },
   {
    "id": "b3491",
-   "bestand": "foto/jacques-hermans-uitsnede.jpg",
-   "thumb": "foto/jacques-hermans-uitsnede_t.jpg",
+   "bestand": "web/b3491.jpg",
+   "thumb": "thumb/b3491.jpg",
    "soort": "portret",
    "bijschrift": "Jacques Hermans, uitsnede uit de teamfoto: FC VVV 1970-1971.",
    "bron": "archief VVV-Venlo",
@@ -102208,12 +102400,16 @@
    "formaat": {
     "breed": 238,
     "hoog": 317
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3491.jpg",
+   "sha256": "aa9dc159d173da22d19e58f396174d2cb7fb8ccc8003179727302896943193b8",
+   "aangeleverd_als": "foto/jacques-hermans-uitsnede.jpg"
   },
   {
    "id": "b3492",
-   "bestand": "foto/jan-artz-uitsnede.jpg",
-   "thumb": "foto/jan-artz-uitsnede_t.jpg",
+   "bestand": "web/b3492.jpg",
+   "thumb": "thumb/b3492.jpg",
    "soort": "portret",
    "bijschrift": "Jan Artz, uitsnede uit de teamfoto: Selectie FC VVV 1983-1984.",
    "bron": "Voetbal International",
@@ -102229,12 +102425,16 @@
    "formaat": {
     "breed": 192,
     "hoog": 256
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3492.jpg",
+   "sha256": "308cd308c119abe85bb5e29664b13e798eaa08b57a8eb696d42407ef7852b5b7",
+   "aangeleverd_als": "foto/jan-artz-uitsnede.jpg"
   },
   {
    "id": "b3493",
-   "bestand": "foto/jan-erdkamp-uitsnede.jpg",
-   "thumb": "foto/jan-erdkamp-uitsnede_t.jpg",
+   "bestand": "web/b3493.jpg",
+   "thumb": "thumb/b3493.jpg",
    "soort": "portret",
    "bijschrift": "Jan Erdkamp, uitsnede uit de teamfoto: VVV Venlo 1970-1971 (elftalfoto uit Voetbal International, p.",
    "bron": "Voetbal International",
@@ -102251,12 +102451,16 @@
    "formaat": {
     "breed": 184,
     "hoog": 247
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3493.jpg",
+   "sha256": "af53612b9e9406b2f88ff8e675298fb280939e26f65b0add24ab8bb9f8c525a1",
+   "aangeleverd_als": "foto/jan-erdkamp-uitsnede.jpg"
   },
   {
    "id": "b3494",
-   "bestand": "foto/jan-schatorje-uitsnede.jpg",
-   "thumb": "foto/jan-schatorje-uitsnede_t.jpg",
+   "bestand": "web/b3494.jpg",
+   "thumb": "thumb/b3494.jpg",
    "soort": "portret",
    "bijschrift": "Jan Schatorjé, uitsnede uit de teamfoto: Artikel uit Voetbal International 'We are the champions' (tekst Peter Wekking).",
    "bron": "Voetbal International",
@@ -102273,12 +102477,16 @@
    "formaat": {
     "breed": 132,
     "hoog": 176
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3494.jpg",
+   "sha256": "67218c539c49dd830e40dd9fc92671b5695818185040669846866b553c731fd8",
+   "aangeleverd_als": "foto/jan-schatorje-uitsnede.jpg"
   },
   {
    "id": "b3495",
-   "bestand": "foto/jan-van-der-meij-uitsnede.jpg",
-   "thumb": "foto/jan-van-der-meij-uitsnede_t.jpg",
+   "bestand": "web/b3495.jpg",
+   "thumb": "thumb/b3495.jpg",
    "soort": "portret",
    "datum": "1964-08-19",
    "bijschrift": "Jan van der Meij, uitsnede uit de teamfoto: Het elftal van VVV, augustus 1964.",
@@ -102296,12 +102504,16 @@
    "formaat": {
     "breed": 149,
     "hoog": 199
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3495.jpg",
+   "sha256": "9fc0e62874d43531e9a0faa3901f1ad76449691f9ca47791df74ce6d27d49dd6",
+   "aangeleverd_als": "foto/jan-van-der-meij-uitsnede.jpg"
   },
   {
    "id": "b3496",
-   "bestand": "foto/jan-versleijen-uitsnede.jpg",
-   "thumb": "foto/jan-versleijen-uitsnede_t.jpg",
+   "bestand": "web/b3496.jpg",
+   "thumb": "thumb/b3496.jpg",
    "soort": "portret",
    "bijschrift": "Jan Versleijen, uitsnede uit de teamfoto: Selectie FC VVV 1984-1985.",
    "bron": "Voetbal International",
@@ -102317,12 +102529,16 @@
    "formaat": {
     "breed": 180,
     "hoog": 240
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3496.jpg",
+   "sha256": "fbb084c5b4403aaa47fdf8789b59d12ca52a6b47384a67b29ba07befcd57ecdd",
+   "aangeleverd_als": "foto/jan-versleijen-uitsnede.jpg"
   },
   {
    "id": "b3497",
-   "bestand": "foto/jason-oost-uitsnede.jpg",
-   "thumb": "foto/jason-oost-uitsnede_t.jpg",
+   "bestand": "web/b3497.jpg",
+   "thumb": "thumb/b3497.jpg",
    "soort": "portret",
    "bijschrift": "Jason Oost, uitsnede uit de teamfoto: VVV-Venlo 2007-2008 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102339,12 +102555,16 @@
    "formaat": {
     "breed": 307,
     "hoog": 409
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3497.jpg",
+   "sha256": "7349f0d8654ca3e1ccb74efbe61d866bfd117944f372602a48b74b1e18b2eaec",
+   "aangeleverd_als": "foto/jason-oost-uitsnede.jpg"
   },
   {
    "id": "b3498",
-   "bestand": "foto/jay-driessen-uitsnede.jpg",
-   "thumb": "foto/jay-driessen-uitsnede_t.jpg",
+   "bestand": "web/b3498.jpg",
+   "thumb": "thumb/b3498.jpg",
    "soort": "portret",
    "bijschrift": "Jay Driessen, uitsnede uit de teamfoto: VVV 1988-1989 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102361,12 +102581,16 @@
    "formaat": {
     "breed": 200,
     "hoog": 265
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3498.jpg",
+   "sha256": "2cb6d85e01ac5dedf6ad0a7d23fbe16278400db0adc61eafe6f3a40eb18a6d89",
+   "aangeleverd_als": "foto/jay-driessen-uitsnede.jpg"
   },
   {
    "id": "b3499",
-   "bestand": "foto/jean-pierre-pas-uitsnede.jpg",
-   "thumb": "foto/jean-pierre-pas-uitsnede_t.jpg",
+   "bestand": "web/b3499.jpg",
+   "thumb": "thumb/b3499.jpg",
    "soort": "portret",
    "bijschrift": "Jean-Pierre Pas, uitsnede uit de teamfoto: VVV 1989-1990 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102383,12 +102607,16 @@
    "formaat": {
     "breed": 156,
     "hoog": 208
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3499.jpg",
+   "sha256": "4e08a4a110b2d546dc6755a82f15bbb0b0b3d98db0f1e421ecdc1780d763df41",
+   "aangeleverd_als": "foto/jean-pierre-pas-uitsnede.jpg"
   },
   {
    "id": "b3500",
-   "bestand": "foto/jeffrey-leiwakabessy-uitsnede.jpg",
-   "thumb": "foto/jeffrey-leiwakabessy-uitsnede_t.jpg",
+   "bestand": "web/b3500.jpg",
+   "thumb": "thumb/b3500.jpg",
    "soort": "portret",
    "bijschrift": "Jeffrey Leiwakabessy, uitsnede uit de teamfoto: VVV-Venlo 2012-2013 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102405,12 +102633,16 @@
    "formaat": {
     "breed": 228,
     "hoog": 304
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3500.jpg",
+   "sha256": "6ee6c216230b8a7dd2c6a8501a72775ecb08ca8e9ec6f88697ccdd853c4c5a22",
+   "aangeleverd_als": "foto/jeffrey-leiwakabessy-uitsnede.jpg"
   },
   {
    "id": "b3501",
-   "bestand": "foto/jeroen-boere-uitsnede.jpg",
-   "thumb": "foto/jeroen-boere-uitsnede_t.jpg",
+   "bestand": "web/b3501.jpg",
+   "thumb": "thumb/b3501.jpg",
    "soort": "portret",
    "bijschrift": "Jeroen Boere, uitsnede uit de teamfoto: VVV 1988-1989 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102427,12 +102659,16 @@
    "formaat": {
     "breed": 211,
     "hoog": 281
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3501.jpg",
+   "sha256": "d7131a34ca8417e6932ec23d1931a8060fa04fb1252bf4a12c8a684965024e19",
+   "aangeleverd_als": "foto/jeroen-boere-uitsnede.jpg"
   },
   {
    "id": "b3502",
-   "bestand": "foto/jo-levels-uitsnede.jpg",
-   "thumb": "foto/jo-levels-uitsnede_t.jpg",
+   "bestand": "web/b3502.jpg",
+   "thumb": "thumb/b3502.jpg",
    "soort": "portret",
    "bijschrift": "Jo Levels, uitsnede uit de teamfoto: FC VVV 1981-1982.",
    "bron": "Piet van der Klooster / Voetbal International",
@@ -102448,12 +102684,16 @@
    "formaat": {
     "breed": 128,
     "hoog": 170
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3502.jpg",
+   "sha256": "8b9f641f99dba8da9b4bc056343e3449619d713186088af042655b2964eafeb3",
+   "aangeleverd_als": "foto/jo-levels-uitsnede.jpg"
   },
   {
    "id": "b3503",
-   "bestand": "foto/john-roox-uitsnede.jpg",
-   "thumb": "foto/john-roox-uitsnede_t.jpg",
+   "bestand": "web/b3503.jpg",
+   "thumb": "thumb/b3503.jpg",
    "soort": "portret",
    "bijschrift": "John Roox, uitsnede uit de teamfoto: VVV 1988-1989 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102470,12 +102710,16 @@
    "formaat": {
     "breed": 228,
     "hoog": 304
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3503.jpg",
+   "sha256": "51df06656f8811920c2a293522b91371da20b341c6ba0025b1829fc40b06dc57",
+   "aangeleverd_als": "foto/john-roox-uitsnede.jpg"
   },
   {
    "id": "b3504",
-   "bestand": "foto/john-taihuttu-uitsnede.jpg",
-   "thumb": "foto/john-taihuttu-uitsnede_t.jpg",
+   "bestand": "web/b3504.jpg",
+   "thumb": "thumb/b3504.jpg",
    "soort": "portret",
    "bijschrift": "John Taihuttu, uitsnede uit de teamfoto: Selectie FC VVV 1983-1984.",
    "bron": "Voetbal International",
@@ -102491,12 +102735,16 @@
    "formaat": {
     "breed": 183,
     "hoog": 243
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3504.jpg",
+   "sha256": "d6febd636ff63e585baa718bd272ec6db7026b2b92e54f8dfb61c44d93412d9c",
+   "aangeleverd_als": "foto/john-taihuttu-uitsnede.jpg"
   },
   {
    "id": "b3505",
-   "bestand": "foto/john-versleeuwen-uitsnede.jpg",
-   "thumb": "foto/john-versleeuwen-uitsnede_t.jpg",
+   "bestand": "web/b3505.jpg",
+   "thumb": "thumb/b3505.jpg",
    "soort": "portret",
    "bijschrift": "John Versleeuwen, uitsnede uit de teamfoto: VVV 1986-1987 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102513,12 +102761,16 @@
    "formaat": {
     "breed": 200,
     "hoog": 265
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3505.jpg",
+   "sha256": "21b92570577135f261e2cb316241869b336844ad681da4ca1a88c56bed2e0269",
+   "aangeleverd_als": "foto/john-versleeuwen-uitsnede.jpg"
   },
   {
    "id": "b3506",
-   "bestand": "foto/john-wolter-uitsnede.jpg",
-   "thumb": "foto/john-wolter-uitsnede_t.jpg",
+   "bestand": "web/b3506.jpg",
+   "thumb": "thumb/b3506.jpg",
    "soort": "portret",
    "bijschrift": "John Wolter, uitsnede uit de teamfoto: VVV 1988-1989 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102535,12 +102787,16 @@
    "formaat": {
     "breed": 192,
     "hoog": 256
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3506.jpg",
+   "sha256": "349b6837cb0842faf9eee95351e2939ee5fd768c086367f222c7eeed485a6ccd",
+   "aangeleverd_als": "foto/john-wolter-uitsnede.jpg"
   },
   {
    "id": "b3507",
-   "bestand": "foto/joop-de-klerk-uitsnede.jpg",
-   "thumb": "foto/joop-de-klerk-uitsnede_t.jpg",
+   "bestand": "web/b3507.jpg",
+   "thumb": "thumb/b3507.jpg",
    "soort": "portret",
    "bijschrift": "Joop de Klerk, uitsnede uit de teamfoto: FC VVV 1971-1972.",
    "bron": "Voetbal International (Goal)",
@@ -102556,12 +102812,16 @@
    "formaat": {
     "breed": 187,
     "hoog": 249
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3507.jpg",
+   "sha256": "555e78aa0178f172968c669e19453e6e68576fe9dc57ca75ae37c68c480f92dc",
+   "aangeleverd_als": "foto/joop-de-klerk-uitsnede.jpg"
   },
   {
    "id": "b3508",
-   "bestand": "foto/joop-hendricks-uitsnede.jpg",
-   "thumb": "foto/joop-hendricks-uitsnede_t.jpg",
+   "bestand": "web/b3508.jpg",
+   "thumb": "thumb/b3508.jpg",
    "soort": "portret",
    "bijschrift": "Joop Hendricks, uitsnede uit de teamfoto: FC VVV 1970-1971.",
    "bron": "archief VVV-Venlo",
@@ -102577,12 +102837,16 @@
    "formaat": {
     "breed": 264,
     "hoog": 352
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3508.jpg",
+   "sha256": "e20fb1dc207715cb3a79e4abea2e29af1e79bee66be7cf2be90ab6d02c427e5e",
+   "aangeleverd_als": "foto/joop-hendricks-uitsnede.jpg"
   },
   {
    "id": "b3509",
-   "bestand": "foto/jos-hermkes-uitsnede.jpg",
-   "thumb": "foto/jos-hermkes-uitsnede_t.jpg",
+   "bestand": "web/b3509.jpg",
+   "thumb": "thumb/b3509.jpg",
    "soort": "portret",
    "bijschrift": "Jos Hermkes, uitsnede uit de teamfoto: VVV 1988-1989 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102599,12 +102863,16 @@
    "formaat": {
     "breed": 192,
     "hoog": 256
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3509.jpg",
+   "sha256": "43220bb31d15b202440f71d6a615b0a67b7d5593f42ff0956a497bc18961558a",
+   "aangeleverd_als": "foto/jos-hermkes-uitsnede.jpg"
   },
   {
    "id": "b3510",
-   "bestand": "foto/jos-klingen-uitsnede.jpg",
-   "thumb": "foto/jos-klingen-uitsnede_t.jpg",
+   "bestand": "web/b3510.jpg",
+   "thumb": "thumb/b3510.jpg",
    "soort": "portret",
    "datum": "1975",
    "bijschrift": "Jos Klingen, uitsnede uit de teamfoto: De selectie van 1975-76.",
@@ -102621,12 +102889,16 @@
    "formaat": {
     "breed": 128,
     "hoog": 170
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3510.jpg",
+   "sha256": "7ed06eeb8acde0568a6195742f82ddfaf022c76d581f753b080a5f530de0a295",
+   "aangeleverd_als": "foto/jos-klingen-uitsnede.jpg"
   },
   {
    "id": "b3511",
-   "bestand": "foto/jos-simons-uitsnede.jpg",
-   "thumb": "foto/jos-simons-uitsnede_t.jpg",
+   "bestand": "web/b3511.jpg",
+   "thumb": "thumb/b3511.jpg",
    "soort": "portret",
    "bijschrift": "Jos Simons, uitsnede uit de teamfoto: FC VVV 1970-1971.",
    "bron": "archief VVV-Venlo",
@@ -102642,12 +102914,16 @@
    "formaat": {
     "breed": 240,
     "hoog": 320
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3511.jpg",
+   "sha256": "c7192d153f402af1e707b41922da56f43beba20518eacabf2497d8d3764d0170",
+   "aangeleverd_als": "foto/jos-simons-uitsnede.jpg"
   },
   {
    "id": "b3512",
-   "bestand": "foto/jos-strijkers-uitsnede.jpg",
-   "thumb": "foto/jos-strijkers-uitsnede_t.jpg",
+   "bestand": "web/b3512.jpg",
+   "thumb": "thumb/b3512.jpg",
    "soort": "portret",
    "bijschrift": "Jos Strijkers, uitsnede uit de teamfoto: FC VVV 1981-1982.",
    "bron": "Piet van der Klooster / Voetbal International",
@@ -102663,12 +102939,16 @@
    "formaat": {
     "breed": 125,
     "hoog": 166
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3512.jpg",
+   "sha256": "1882e880d6a5c8e5dd376480879d4ebf5613f19a73cc60d55e651103f145606a",
+   "aangeleverd_als": "foto/jos-strijkers-uitsnede.jpg"
   },
   {
    "id": "b3513",
-   "bestand": "foto/jos-van-aerts-uitsnede.jpg",
-   "thumb": "foto/jos-van-aerts-uitsnede_t.jpg",
+   "bestand": "web/b3513.jpg",
+   "thumb": "thumb/b3513.jpg",
    "soort": "portret",
    "bijschrift": "Jos van Aerts, uitsnede uit de teamfoto: Selectie VVV 1985-1986.",
    "bron": "Voetbal International",
@@ -102684,12 +102964,16 @@
    "formaat": {
     "breed": 163,
     "hoog": 218
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3513.jpg",
+   "sha256": "14b677ddf1407cf73eb51fd806346e356838fd25cdc93ce28bd744e31c2436f2",
+   "aangeleverd_als": "foto/jos-van-aerts-uitsnede.jpg"
   },
   {
    "id": "b3514",
-   "bestand": "foto/juno-verberne-uitsnede.jpg",
-   "thumb": "foto/juno-verberne-uitsnede_t.jpg",
+   "bestand": "web/b3514.jpg",
+   "thumb": "thumb/b3514.jpg",
    "soort": "portret",
    "bijschrift": "Juno Verberne, uitsnede uit de teamfoto: VVV 1988-1989 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102706,12 +102990,16 @@
    "formaat": {
     "breed": 190,
     "hoog": 253
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3514.jpg",
+   "sha256": "3c258c83891054ce75ad31ea1291267e2dce651f1292e2bcac862db63df729dd",
+   "aangeleverd_als": "foto/juno-verberne-uitsnede.jpg"
   },
   {
    "id": "b3515",
-   "bestand": "foto/karim-soltani-uitsnede.jpg",
-   "thumb": "foto/karim-soltani-uitsnede_t.jpg",
+   "bestand": "web/b3515.jpg",
+   "thumb": "thumb/b3515.jpg",
    "soort": "portret",
    "bijschrift": "Karim Soltani, uitsnede uit de teamfoto: VVV-Venlo 2006-2007 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102728,12 +103016,16 @@
    "formaat": {
     "breed": 264,
     "hoog": 352
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3515.jpg",
+   "sha256": "accf780b98fced49786ea43a617f181bb8928e83a116f7600d34ba48e1032234",
+   "aangeleverd_als": "foto/karim-soltani-uitsnede.jpg"
   },
   {
    "id": "b3516",
-   "bestand": "foto/keisuke-honda-uitsnede.jpg",
-   "thumb": "foto/keisuke-honda-uitsnede_t.jpg",
+   "bestand": "web/b3516.jpg",
+   "thumb": "thumb/b3516.jpg",
    "soort": "portret",
    "bijschrift": "Keisuke Honda, uitsnede uit de teamfoto: VVV-Venlo 2008-2009 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102750,12 +103042,16 @@
    "formaat": {
     "breed": 286,
     "hoog": 380
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3516.jpg",
+   "sha256": "24f3516738a9e883c116bcb25339e64882e1a1d2b4f8b3d04415b05c9e633749",
+   "aangeleverd_als": "foto/keisuke-honda-uitsnede.jpg"
   },
   {
    "id": "b3517",
-   "bestand": "foto/ken-leemans-uitsnede.jpg",
-   "thumb": "foto/ken-leemans-uitsnede_t.jpg",
+   "bestand": "web/b3517.jpg",
+   "thumb": "thumb/b3517.jpg",
    "soort": "portret",
    "bijschrift": "Ken Leemans, uitsnede uit de teamfoto: VVV-Venlo 2010-2011 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102772,12 +103068,16 @@
    "formaat": {
     "breed": 288,
     "hoog": 384
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3517.jpg",
+   "sha256": "e70906392103a0c450174fc35f709bc063f21e715ba59ecb2f5a7c341b78e2bf",
+   "aangeleverd_als": "foto/ken-leemans-uitsnede.jpg"
   },
   {
    "id": "b3518",
-   "bestand": "foto/leo-van-veen-uitsnede.jpg",
-   "thumb": "foto/leo-van-veen-uitsnede_t.jpg",
+   "bestand": "web/b3518.jpg",
+   "thumb": "thumb/b3518.jpg",
    "soort": "portret",
    "bijschrift": "Leo van Veen, uitsnede uit de teamfoto: VVV 1988-1989 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102794,12 +103094,16 @@
    "formaat": {
     "breed": 211,
     "hoog": 281
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3518.jpg",
+   "sha256": "600c8a19e228f6c945b492805e518a9451ad188e638960c3edc001f96b3273d1",
+   "aangeleverd_als": "foto/leo-van-veen-uitsnede.jpg"
   },
   {
    "id": "b3519",
-   "bestand": "foto/leon-kantelberg-uitsnede.jpg",
-   "thumb": "foto/leon-kantelberg-uitsnede_t.jpg",
+   "bestand": "web/b3519.jpg",
+   "thumb": "thumb/b3519.jpg",
    "soort": "portret",
    "bijschrift": "Leon Kantelberg, uitsnede uit de teamfoto: VVV-Venlo 2005-2006 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102816,12 +103120,16 @@
    "formaat": {
     "breed": 262,
     "hoog": 349
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3519.jpg",
+   "sha256": "e4be20da7e2b62f9ece9a0c0f051f56bdae7b789f477a847c81c012adabb42f7",
+   "aangeleverd_als": "foto/leon-kantelberg-uitsnede.jpg"
   },
   {
    "id": "b3520",
-   "bestand": "foto/luwamo-garcia-uitsnede.jpg",
-   "thumb": "foto/luwamo-garcia-uitsnede_t.jpg",
+   "bestand": "web/b3520.jpg",
+   "thumb": "thumb/b3520.jpg",
    "soort": "portret",
    "bijschrift": "Luwamo Garcia, uitsnede uit de teamfoto: VVV-Venlo 2005-2006 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102838,12 +103146,16 @@
    "formaat": {
     "breed": 262,
     "hoog": 349
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3520.jpg",
+   "sha256": "391e8c18dae80d631469a55facddcd4dc2d62348505137207e063ac5a2677651",
+   "aangeleverd_als": "foto/luwamo-garcia-uitsnede.jpg"
   },
   {
    "id": "b3521",
-   "bestand": "foto/marcel-meeuwis-uitsnede.jpg",
-   "thumb": "foto/marcel-meeuwis-uitsnede_t.jpg",
+   "bestand": "web/b3521.jpg",
+   "thumb": "thumb/b3521.jpg",
    "soort": "portret",
    "bijschrift": "Marcel Meeuwis, uitsnede uit de teamfoto: VVV-Venlo 2012-2013 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102860,12 +103172,16 @@
    "formaat": {
     "breed": 259,
     "hoog": 346
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3521.jpg",
+   "sha256": "f0d31301edba59aee2666bf422df2d7c18d401233e5b82ac867b6f6bd1435413",
+   "aangeleverd_als": "foto/marcel-meeuwis-uitsnede.jpg"
   },
   {
    "id": "b3522",
-   "bestand": "foto/marcel-peters-uitsnede.jpg",
-   "thumb": "foto/marcel-peters-uitsnede_t.jpg",
+   "bestand": "web/b3522.jpg",
+   "thumb": "thumb/b3522.jpg",
    "soort": "portret",
    "bijschrift": "Marcel Peters, uitsnede uit de teamfoto: VVV 1988-1989 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102882,12 +103198,16 @@
    "formaat": {
     "breed": 180,
     "hoog": 240
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3522.jpg",
+   "sha256": "57343b457001cc563d84ed1c7fb5d4f7c195eba734718809f976563b8280b81e",
+   "aangeleverd_als": "foto/marcel-peters-uitsnede.jpg"
   },
   {
    "id": "b3523",
-   "bestand": "foto/marcel-seip-uitsnede.jpg",
-   "thumb": "foto/marcel-seip-uitsnede_t.jpg",
+   "bestand": "web/b3523.jpg",
+   "thumb": "thumb/b3523.jpg",
    "soort": "portret",
    "bijschrift": "Marcel Seip, uitsnede uit de teamfoto: VVV-Venlo 2012-2013 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102904,12 +103224,16 @@
    "formaat": {
     "breed": 242,
     "hoog": 323
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3523.jpg",
+   "sha256": "67110f2ab60597b37ae04077058607fc7b781a5460aa8a3dd9e21cd744e86d1b",
+   "aangeleverd_als": "foto/marcel-seip-uitsnede.jpg"
   },
   {
    "id": "b3524",
-   "bestand": "foto/marty-van-den-tillaar-uitsnede.jpg",
-   "thumb": "foto/marty-van-den-tillaar-uitsnede_t.jpg",
+   "bestand": "web/b3524.jpg",
+   "thumb": "thumb/b3524.jpg",
    "soort": "portret",
    "bijschrift": "Marty van den Tillaar, uitsnede uit de teamfoto: Artikel uit Voetbal International 'Clubhelden (11)' over Huub Vercoulen: 'Voor elke wedstrijd móest ik op stap' (tekst Bert Nederlof), met een foto van Vercoulen (geheel rechts).",
    "bron": "Voetbal International",
@@ -102926,12 +103250,16 @@
    "formaat": {
     "breed": 149,
     "hoog": 199
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3524.jpg",
+   "sha256": "2f1277546ee30e8a5b1d1ba43e55ea1c93e2d88165901de97ea6ba618ae78926",
+   "aangeleverd_als": "foto/marty-van-den-tillaar-uitsnede.jpg"
   },
   {
    "id": "b3525",
-   "bestand": "foto/mat-bours-uitsnede.jpg",
-   "thumb": "foto/mat-bours-uitsnede_t.jpg",
+   "bestand": "web/b3525.jpg",
+   "thumb": "thumb/b3525.jpg",
    "soort": "portret",
    "bijschrift": "Mat Bours, uitsnede uit de teamfoto: Selectie FC VVV 1984-1985.",
    "bron": "Voetbal International",
@@ -102947,12 +103275,16 @@
    "formaat": {
     "breed": 201,
     "hoog": 269
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3525.jpg",
+   "sha256": "eeacabd2e9a937d514f93955abb2f4610d6bf95571794f742b496085bd9576fa",
+   "aangeleverd_als": "foto/mat-bours-uitsnede.jpg"
   },
   {
    "id": "b3526",
-   "bestand": "foto/maurice-graef-uitsnede.jpg",
-   "thumb": "foto/maurice-graef-uitsnede_t.jpg",
+   "bestand": "web/b3526.jpg",
+   "thumb": "thumb/b3526.jpg",
    "soort": "portret",
    "bijschrift": "Maurice Graef, uitsnede uit de teamfoto: VVV 1989-1990 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102969,12 +103301,16 @@
    "formaat": {
     "breed": 152,
     "hoog": 202
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3526.jpg",
+   "sha256": "47c6c5885c933008589f07f9de122a581f438cb5a44f42a697333f729c13573a",
+   "aangeleverd_als": "foto/maurice-graef-uitsnede.jpg"
   },
   {
    "id": "b3527",
-   "bestand": "foto/maya-yoshida-uitsnede.jpg",
-   "thumb": "foto/maya-yoshida-uitsnede_t.jpg",
+   "bestand": "web/b3527.jpg",
+   "thumb": "thumb/b3527.jpg",
    "soort": "portret",
    "bijschrift": "Maya Yoshida, uitsnede uit de teamfoto: VVV-Venlo 2010-2011 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -102991,12 +103327,16 @@
    "formaat": {
     "breed": 272,
     "hoog": 361
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3527.jpg",
+   "sha256": "80b1b4026140dd07b0882118d2641981f79f0b2ac294619e4869fda23b9bfe5d",
+   "aangeleverd_als": "foto/maya-yoshida-uitsnede.jpg"
   },
   {
    "id": "b3528",
-   "bestand": "foto/michael-timisela-uitsnede.jpg",
-   "thumb": "foto/michael-timisela-uitsnede_t.jpg",
+   "bestand": "web/b3528.jpg",
+   "thumb": "thumb/b3528.jpg",
    "soort": "portret",
    "bijschrift": "Michael Timisela, uitsnede uit de teamfoto: VVV-Venlo 2010-2011 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103013,12 +103353,16 @@
    "formaat": {
     "breed": 304,
     "hoog": 407
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3528.jpg",
+   "sha256": "90f1854422d4b13a6ca929966e37468a50e9376508c9be71608082e8b69175ef",
+   "aangeleverd_als": "foto/michael-timisela-uitsnede.jpg"
   },
   {
    "id": "b3529",
-   "bestand": "foto/michael-uchebo-uitsnede.jpg",
-   "thumb": "foto/michael-uchebo-uitsnede_t.jpg",
+   "bestand": "web/b3529.jpg",
+   "thumb": "thumb/b3529.jpg",
    "soort": "portret",
    "bijschrift": "Michael Uchebo, uitsnede uit de teamfoto: VVV-Venlo 2011-2012 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103035,12 +103379,16 @@
    "formaat": {
     "breed": 252,
     "hoog": 336
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3529.jpg",
+   "sha256": "384a8d770d5cad668f4478bc7fa7761a23e9f9fe0b236b52b29ea5bf919aa4e7",
+   "aangeleverd_als": "foto/michael-uchebo-uitsnede.jpg"
   },
   {
    "id": "b3530",
-   "bestand": "foto/mike-mampuya-uitsnede.jpg",
-   "thumb": "foto/mike-mampuya-uitsnede_t.jpg",
+   "bestand": "web/b3530.jpg",
+   "thumb": "thumb/b3530.jpg",
    "soort": "portret",
    "bijschrift": "Mike Mampuya, uitsnede uit de teamfoto: VVV-Venlo 2007-2008 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103057,12 +103405,16 @@
    "formaat": {
     "breed": 307,
     "hoog": 409
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3530.jpg",
+   "sha256": "5fe854e5e3d2b0b1908d2c47d65b7f273cf465d81924614181216f363384961e",
+   "aangeleverd_als": "foto/mike-mampuya-uitsnede.jpg"
   },
   {
    "id": "b3531",
-   "bestand": "foto/mohammed-allach-uitsnede.jpg",
-   "thumb": "foto/mohammed-allach-uitsnede_t.jpg",
+   "bestand": "web/b3531.jpg",
+   "thumb": "thumb/b3531.jpg",
    "soort": "portret",
    "bijschrift": "Mohammed Allach, uitsnede uit de teamfoto: VVV-Venlo 2005-2006 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103079,12 +103431,16 @@
    "formaat": {
     "breed": 290,
     "hoog": 387
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3531.jpg",
+   "sha256": "21579fdbb70bbc963b78076e16c1bc477cd2f5fe053eeb87078498a765ddab69",
+   "aangeleverd_als": "foto/mohammed-allach-uitsnede.jpg"
   },
   {
    "id": "b3532",
-   "bestand": "foto/niclas-heimann-uitsnede.jpg",
-   "thumb": "foto/niclas-heimann-uitsnede_t.jpg",
+   "bestand": "web/b3532.jpg",
+   "thumb": "thumb/b3532.jpg",
    "soort": "portret",
    "bijschrift": "Niclas Heimann, uitsnede uit de teamfoto: VVV-Venlo 2012-2013 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103101,12 +103457,16 @@
    "formaat": {
     "breed": 283,
     "hoog": 378
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3532.jpg",
+   "sha256": "e5703c362714b2f228ef3177743edd908c0917aef130e12379f9e3311734072a",
+   "aangeleverd_als": "foto/niclas-heimann-uitsnede.jpg"
   },
   {
    "id": "b3533",
-   "bestand": "foto/niels-fleuren-uitsnede.jpg",
-   "thumb": "foto/niels-fleuren-uitsnede_t.jpg",
+   "bestand": "web/b3533.jpg",
+   "thumb": "thumb/b3533.jpg",
    "soort": "portret",
    "bijschrift": "Niels Fleuren, uitsnede uit de teamfoto: VVV-Venlo 2007-2008 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103123,12 +103483,16 @@
    "formaat": {
     "breed": 303,
     "hoog": 403
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3533.jpg",
+   "sha256": "4c9f175f6a46dba230c2ce2e694b4aa2d548c60013da0a01cb405137552ffa64",
+   "aangeleverd_als": "foto/niels-fleuren-uitsnede.jpg"
   },
   {
    "id": "b3534",
-   "bestand": "foto/nils-roseler-uitsnede.jpg",
-   "thumb": "foto/nils-roseler-uitsnede_t.jpg",
+   "bestand": "web/b3534.jpg",
+   "thumb": "thumb/b3534.jpg",
    "soort": "portret",
    "bijschrift": "Nils Röseler, uitsnede uit de teamfoto: VVV-Venlo 2012-2013 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103145,12 +103509,16 @@
    "formaat": {
     "breed": 276,
     "hoog": 368
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3534.jpg",
+   "sha256": "ec91db6c8865572d4946862293bf830911324eafa4a119e088128ca312e81f1d",
+   "aangeleverd_als": "foto/nils-roseler-uitsnede.jpg"
   },
   {
    "id": "b3535",
-   "bestand": "foto/norbert-ringels-uitsnede.jpg",
-   "thumb": "foto/norbert-ringels-uitsnede_t.jpg",
+   "bestand": "web/b3535.jpg",
+   "thumb": "thumb/b3535.jpg",
    "soort": "portret",
    "bijschrift": "Norbert Ringels, uitsnede uit de teamfoto: VVV 1986-1987 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103167,12 +103535,16 @@
    "formaat": {
     "breed": 184,
     "hoog": 247
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3535.jpg",
+   "sha256": "e1042bbe7d145d8a1c9a8afc5f5a6dc8d180e2e27c337c797f1ccbfd47f27933",
+   "aangeleverd_als": "foto/norbert-ringels-uitsnede.jpg"
   },
   {
    "id": "b3536",
-   "bestand": "foto/nordin-amrabat-uitsnede.jpg",
-   "thumb": "foto/nordin-amrabat-uitsnede_t.jpg",
+   "bestand": "web/b3536.jpg",
+   "thumb": "thumb/b3536.jpg",
    "soort": "portret",
    "bijschrift": "Nordin Amrabat, uitsnede uit de teamfoto: VVV-Venlo 2007-2008 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103189,12 +103561,16 @@
    "formaat": {
     "breed": 312,
     "hoog": 416
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3536.jpg",
+   "sha256": "f27e8f524b4abd2587b39105e5bed3a62114921e97583a2f4e7dfa944fdb4930",
+   "aangeleverd_als": "foto/nordin-amrabat-uitsnede.jpg"
   },
   {
    "id": "b3537",
-   "bestand": "foto/oguzhan-turk-uitsnede.jpg",
-   "thumb": "foto/oguzhan-turk-uitsnede_t.jpg",
+   "bestand": "web/b3537.jpg",
+   "thumb": "thumb/b3537.jpg",
    "soort": "portret",
    "bijschrift": "Oguzhan Türk, uitsnede uit de teamfoto: VVV-Venlo 2012-2013 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103211,12 +103587,16 @@
    "formaat": {
     "breed": 269,
     "hoog": 359
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3537.jpg",
+   "sha256": "8708fefb36f3d050cd64b6efe62a5aa062a2ea6f5ca8116c8f56059f381799fe",
+   "aangeleverd_als": "foto/oguzhan-turk-uitsnede.jpg"
   },
   {
    "id": "b3538",
-   "bestand": "foto/patrick-paauwe-uitsnede.jpg",
-   "thumb": "foto/patrick-paauwe-uitsnede_t.jpg",
+   "bestand": "web/b3538.jpg",
+   "thumb": "thumb/b3538.jpg",
    "soort": "portret",
    "bijschrift": "Patrick Paauwe, uitsnede uit de teamfoto: VVV-Venlo 2009-2010 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103233,12 +103613,16 @@
    "formaat": {
     "breed": 297,
     "hoog": 397
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3538.jpg",
+   "sha256": "619619670dfadd194c7c16adc37aef1bf608e5b5be2276de67488205dc7e43f0",
+   "aangeleverd_als": "foto/patrick-paauwe-uitsnede.jpg"
   },
   {
    "id": "b3539",
-   "bestand": "foto/pesqueira-josue-uitsnede.jpg",
-   "thumb": "foto/pesqueira-josue-uitsnede_t.jpg",
+   "bestand": "web/b3539.jpg",
+   "thumb": "thumb/b3539.jpg",
    "soort": "portret",
    "bijschrift": "Pesqueira Josué, uitsnede uit de teamfoto: VVV-Venlo 2010-2011 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103255,12 +103639,16 @@
    "formaat": {
     "breed": 328,
     "hoog": 438
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3539.jpg",
+   "sha256": "803b01986e9ae62e84b1bf54b127cc52b1cc35cfe5d6f9eacbc846107eff197c",
+   "aangeleverd_als": "foto/pesqueira-josue-uitsnede.jpg"
   },
   {
    "id": "b3540",
-   "bestand": "foto/peter-corbijn-uitsnede.jpg",
-   "thumb": "foto/peter-corbijn-uitsnede_t.jpg",
+   "bestand": "web/b3540.jpg",
+   "thumb": "thumb/b3540.jpg",
    "soort": "portret",
    "bijschrift": "Peter Corbijn, uitsnede uit de teamfoto: VVV 1986-1987 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103277,12 +103665,16 @@
    "formaat": {
     "breed": 194,
     "hoog": 260
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3540.jpg",
+   "sha256": "02cb5ede9d0941f49aee66d1572b6c848a806128ec83a735d3ca87264b6cafc0",
+   "aangeleverd_als": "foto/peter-corbijn-uitsnede.jpg"
   },
   {
    "id": "b3541",
-   "bestand": "foto/peter-reekers-uitsnede.jpg",
-   "thumb": "foto/peter-reekers-uitsnede_t.jpg",
+   "bestand": "web/b3541.jpg",
+   "thumb": "thumb/b3541.jpg",
    "soort": "portret",
    "bijschrift": "Peter Reekers, uitsnede uit de teamfoto: VVV-Venlo 2007-2008 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103299,12 +103691,16 @@
    "formaat": {
     "breed": 321,
     "hoog": 429
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3541.jpg",
+   "sha256": "fda21d91e89607631a3501623ded3cb89e76b019fe7ad63e948affebbc90f998",
+   "aangeleverd_als": "foto/peter-reekers-uitsnede.jpg"
   },
   {
    "id": "b3542",
-   "bestand": "foto/peter-ressel-uitsnede.jpg",
-   "thumb": "foto/peter-ressel-uitsnede_t.jpg",
+   "bestand": "web/b3542.jpg",
+   "thumb": "thumb/b3542.jpg",
    "soort": "portret",
    "bijschrift": "Peter Ressel, uitsnede uit de teamfoto: Selectie FC VVV 1983-1984.",
    "bron": "Voetbal International",
@@ -103320,12 +103716,16 @@
    "formaat": {
     "breed": 170,
     "hoog": 227
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3542.jpg",
+   "sha256": "0e3365a14e9d4ce7118fc2a222f8142744c3a2d11cad5feb55e951925c6fb298",
+   "aangeleverd_als": "foto/peter-ressel-uitsnede.jpg"
   },
   {
    "id": "b3543",
-   "bestand": "foto/peter-van-den-bergh-uitsnede.jpg",
-   "thumb": "foto/peter-van-den-bergh-uitsnede_t.jpg",
+   "bestand": "web/b3543.jpg",
+   "thumb": "thumb/b3543.jpg",
    "soort": "portret",
    "bijschrift": "Peter van den Bergh, uitsnede uit de teamfoto: Selectie FC VVV 1983-1984.",
    "bron": "Voetbal International",
@@ -103341,12 +103741,16 @@
    "formaat": {
     "breed": 180,
     "hoog": 240
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3543.jpg",
+   "sha256": "10a9b44039d3cdd10342c30af94dd2b131c5c2a0df0ac484442318abb8ade30e",
+   "aangeleverd_als": "foto/peter-van-den-bergh-uitsnede.jpg"
   },
   {
    "id": "b3544",
-   "bestand": "foto/piet-hogenhout-uitsnede.jpg",
-   "thumb": "foto/piet-hogenhout-uitsnede_t.jpg",
+   "bestand": "web/b3544.jpg",
+   "thumb": "thumb/b3544.jpg",
    "soort": "portret",
    "bijschrift": "Piet Hogenhout, uitsnede uit de teamfoto: Selectie FC VVV 1983-1984.",
    "bron": "Voetbal International",
@@ -103362,12 +103766,16 @@
    "formaat": {
     "breed": 180,
     "hoog": 240
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3544.jpg",
+   "sha256": "cbe9a808df0a531e55d8dc425fd97e68c5f3aefd0787f59927a351b211792616",
+   "aangeleverd_als": "foto/piet-hogenhout-uitsnede.jpg"
   },
   {
    "id": "b3545",
-   "bestand": "foto/piet-schroemges-uitsnede.jpg",
-   "thumb": "foto/piet-schroemges-uitsnede_t.jpg",
+   "bestand": "web/b3545.jpg",
+   "thumb": "thumb/b3545.jpg",
    "soort": "portret",
    "bijschrift": "Piet Schroemges, uitsnede uit de teamfoto: FC VVV 1970-1971.",
    "bron": "archief VVV-Venlo",
@@ -103383,12 +103791,16 @@
    "formaat": {
     "breed": 272,
     "hoog": 362
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3545.jpg",
+   "sha256": "bfb5d1c3f8230c24cc21f1263e909c7c1bb9b059571c9230d827ebe51ad732c5",
+   "aangeleverd_als": "foto/piet-schroemges-uitsnede.jpg"
   },
   {
    "id": "b3546",
-   "bestand": "foto/piet-vossen-uitsnede.jpg",
-   "thumb": "foto/piet-vossen-uitsnede_t.jpg",
+   "bestand": "web/b3546.jpg",
+   "thumb": "thumb/b3546.jpg",
    "soort": "portret",
    "bijschrift": "Piet Vossen, uitsnede uit de teamfoto: VVV Venlo 1970-1971 (elftalfoto uit Voetbal International, p.",
    "bron": "Voetbal International",
@@ -103405,12 +103817,16 @@
    "formaat": {
     "breed": 224,
     "hoog": 298
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3546.jpg",
+   "sha256": "bcb656088ddf2195633e151883d648f19d0390292a6df82ca4b8e2567ed82315",
+   "aangeleverd_als": "foto/piet-vossen-uitsnede.jpg"
   },
   {
    "id": "b3547",
-   "bestand": "foto/pleun-strik-uitsnede.jpg",
-   "thumb": "foto/pleun-strik-uitsnede_t.jpg",
+   "bestand": "web/b3547.jpg",
+   "thumb": "thumb/b3547.jpg",
    "soort": "portret",
    "bijschrift": "Pleun Strik, uitsnede uit de teamfoto: Selectie FC VVV 1983-1984.",
    "bron": "Voetbal International",
@@ -103426,12 +103842,16 @@
    "formaat": {
     "breed": 177,
     "hoog": 237
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3547.jpg",
+   "sha256": "a5a95ba176a711ec1a5ef109499d0fe2f7d83ce04d1de2095208710de3afb9a6",
+   "aangeleverd_als": "foto/pleun-strik-uitsnede.jpg"
   },
   {
    "id": "b3548",
-   "bestand": "foto/rachid-ofrany-uitsnede.jpg",
-   "thumb": "foto/rachid-ofrany-uitsnede_t.jpg",
+   "bestand": "web/b3548.jpg",
+   "thumb": "thumb/b3548.jpg",
    "soort": "portret",
    "bijschrift": "Rachid Ofrany, uitsnede uit de teamfoto: VVV-Venlo 2007-2008 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103448,12 +103868,16 @@
    "formaat": {
     "breed": 320,
     "hoog": 425
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3548.jpg",
+   "sha256": "86856b3339d4ed67a3bf9d9ef3ecd50bc841c110c671932cedf0e2afe6f62968",
+   "aangeleverd_als": "foto/rachid-ofrany-uitsnede.jpg"
   },
   {
    "id": "b3549",
-   "bestand": "foto/rein-baart-uitsnede.jpg",
-   "thumb": "foto/rein-baart-uitsnede_t.jpg",
+   "bestand": "web/b3549.jpg",
+   "thumb": "thumb/b3549.jpg",
    "soort": "portret",
    "bijschrift": "Rein Baart, uitsnede uit de teamfoto: VVV-Venlo 2006-2007 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103470,12 +103894,16 @@
    "formaat": {
     "breed": 262,
     "hoog": 349
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3549.jpg",
+   "sha256": "97b97b2f110efc1f63cbe509148aafd49cf3a5a782c948f0a97ec970543a08dc",
+   "aangeleverd_als": "foto/rein-baart-uitsnede.jpg"
   },
   {
    "id": "b3550",
-   "bestand": "foto/rick-verbeek-uitsnede.jpg",
-   "thumb": "foto/rick-verbeek-uitsnede_t.jpg",
+   "bestand": "web/b3550.jpg",
+   "thumb": "thumb/b3550.jpg",
    "soort": "portret",
    "bijschrift": "Rick Verbeek, uitsnede uit de teamfoto: VVV-Venlo 2008-2009 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103492,12 +103920,16 @@
    "formaat": {
     "breed": 262,
     "hoog": 349
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3550.jpg",
+   "sha256": "ea2d2b1421ed3c7f3b5f3bebc8bcfa3059daaaf571c970a6306059a15ed50cef",
+   "aangeleverd_als": "foto/rick-verbeek-uitsnede.jpg"
   },
   {
    "id": "b3551",
-   "bestand": "foto/ricky-van-haaren-uitsnede.jpg",
-   "thumb": "foto/ricky-van-haaren-uitsnede_t.jpg",
+   "bestand": "web/b3551.jpg",
+   "thumb": "thumb/b3551.jpg",
    "soort": "portret",
    "bijschrift": "Ricky van Haaren, uitsnede uit de teamfoto: VVV-Venlo 2012-2013 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103514,12 +103946,16 @@
    "formaat": {
     "breed": 252,
     "hoog": 336
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3551.jpg",
+   "sha256": "7d6f75e5127a56d2afabf086abac1f6914caf9a8af478bc42583d2bbabfd6916",
+   "aangeleverd_als": "foto/ricky-van-haaren-uitsnede.jpg"
   },
   {
    "id": "b3552",
-   "bestand": "foto/rob-rijnink-uitsnede.jpg",
-   "thumb": "foto/rob-rijnink-uitsnede_t.jpg",
+   "bestand": "web/b3552.jpg",
+   "thumb": "thumb/b3552.jpg",
    "soort": "portret",
    "bijschrift": "Rob Rijnink, uitsnede uit de teamfoto: VVV 1989-1990 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103536,12 +103972,16 @@
    "formaat": {
     "breed": 129,
     "hoog": 173
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3552.jpg",
+   "sha256": "bc00df801f3a412ab6fd5c5e1bae2666f57e2a250987c5be3fc2a09412d47466",
+   "aangeleverd_als": "foto/rob-rijnink-uitsnede.jpg"
   },
   {
    "id": "b3553",
-   "bestand": "foto/roger-polman-uitsnede.jpg",
-   "thumb": "foto/roger-polman-uitsnede_t.jpg",
+   "bestand": "web/b3553.jpg",
+   "thumb": "thumb/b3553.jpg",
    "soort": "portret",
    "bijschrift": "Roger Polman, uitsnede uit de teamfoto: VVV 1989-1990 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103558,12 +103998,16 @@
    "formaat": {
     "breed": 146,
     "hoog": 195
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3553.jpg",
+   "sha256": "1bb4a019a798f92dbb7e47bf508c3792d2804051140440bbb00a9b9a1ba13f35",
+   "aangeleverd_als": "foto/roger-polman-uitsnede.jpg"
   },
   {
    "id": "b3554",
-   "bestand": "foto/rogier-molhoek-uitsnede.jpg",
-   "thumb": "foto/rogier-molhoek-uitsnede_t.jpg",
+   "bestand": "web/b3554.jpg",
+   "thumb": "thumb/b3554.jpg",
    "soort": "portret",
    "bijschrift": "Rogier Molhoek, uitsnede uit de teamfoto: VVV-Venlo 2011-2012 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103580,12 +104024,16 @@
    "formaat": {
     "breed": 242,
     "hoog": 323
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3554.jpg",
+   "sha256": "2db86bfe2bcf2738a9e3ca5838e02ce5adecd60973ce9ee7cfd3ec9ec0edd507",
+   "aangeleverd_als": "foto/rogier-molhoek-uitsnede.jpg"
   },
   {
    "id": "b3555",
-   "bestand": "foto/roland-bergkamp-uitsnede.jpg",
-   "thumb": "foto/roland-bergkamp-uitsnede_t.jpg",
+   "bestand": "web/b3555.jpg",
+   "thumb": "thumb/b3555.jpg",
    "soort": "portret",
    "bijschrift": "Roland Bergkamp, uitsnede uit de teamfoto: VVV-Venlo 2012-2013 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103602,12 +104050,16 @@
    "formaat": {
     "breed": 255,
     "hoog": 339
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3555.jpg",
+   "sha256": "958b0464a75d4ab13bf58a98eb886dde48e8afc682e9b894e65f83b19c184c6a",
+   "aangeleverd_als": "foto/roland-bergkamp-uitsnede.jpg"
   },
   {
    "id": "b3556",
-   "bestand": "foto/ruben-schaken-uitsnede.jpg",
-   "thumb": "foto/ruben-schaken-uitsnede_t.jpg",
+   "bestand": "web/b3556.jpg",
+   "thumb": "thumb/b3556.jpg",
    "soort": "portret",
    "bijschrift": "Ruben Schaken, uitsnede uit de teamfoto: VVV-Venlo 2008-2009 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103624,12 +104076,16 @@
    "formaat": {
     "breed": 300,
     "hoog": 400
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3556.jpg",
+   "sha256": "fd35b9983debcd3c2b48fe66e2cc94757cf8e7f6e51a51268c603107415df260",
+   "aangeleverd_als": "foto/ruben-schaken-uitsnede.jpg"
   },
   {
    "id": "b3557",
-   "bestand": "foto/ruud-bovee-uitsnede.jpg",
-   "thumb": "foto/ruud-bovee-uitsnede_t.jpg",
+   "bestand": "web/b3557.jpg",
+   "thumb": "thumb/b3557.jpg",
    "soort": "portret",
    "bijschrift": "Ruud Bovee, uitsnede uit de teamfoto: VVV 1989-1990 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103646,12 +104102,16 @@
    "formaat": {
     "breed": 144,
     "hoog": 192
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3557.jpg",
+   "sha256": "9a2f0fdf8731941bc2c853cce5a708d854aaed84b833d354d9134d1fac23a57e",
+   "aangeleverd_als": "foto/ruud-bovee-uitsnede.jpg"
   },
   {
    "id": "b3558",
-   "bestand": "foto/ruud-boymans-uitsnede.jpg",
-   "thumb": "foto/ruud-boymans-uitsnede_t.jpg",
+   "bestand": "web/b3558.jpg",
+   "thumb": "thumb/b3558.jpg",
    "soort": "portret",
    "bijschrift": "Ruud Boymans, uitsnede uit de teamfoto: VVV-Venlo 2010-2011 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103668,12 +104128,16 @@
    "formaat": {
     "breed": 317,
     "hoog": 423
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3558.jpg",
+   "sha256": "b69e601d76765a247098bd5ee4774ab3051d1176b5da5871ab9c71b1780ad8fc",
+   "aangeleverd_als": "foto/ruud-boymans-uitsnede.jpg"
   },
   {
    "id": "b3559",
-   "bestand": "foto/samir-el-gaaouiri-uitsnede.jpg",
-   "thumb": "foto/samir-el-gaaouiri-uitsnede_t.jpg",
+   "bestand": "web/b3559.jpg",
+   "thumb": "thumb/b3559.jpg",
    "soort": "portret",
    "bijschrift": "Samir El Gaaouiri, uitsnede uit de teamfoto: VVV-Venlo 2008-2009 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103690,12 +104154,16 @@
    "formaat": {
     "breed": 262,
     "hoog": 349
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3559.jpg",
+   "sha256": "a59253eb572597854444f47906bf19044342657a610f9a36d6fab72fe0eca071",
+   "aangeleverd_als": "foto/samir-el-gaaouiri-uitsnede.jpg"
   },
   {
    "id": "b3560",
-   "bestand": "foto/sandro-calabro-uitsnede.jpg",
-   "thumb": "foto/sandro-calabro-uitsnede_t.jpg",
+   "bestand": "web/b3560.jpg",
+   "thumb": "thumb/b3560.jpg",
    "soort": "portret",
    "bijschrift": "Sandro Calabro, uitsnede uit de teamfoto: VVV-Venlo 2009-2010 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103712,12 +104180,16 @@
    "formaat": {
     "breed": 307,
     "hoog": 409
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3560.jpg",
+   "sha256": "324c639ae6cb9781053aca504dde5395d6ac4e4993c461733872e79fb74233ce",
+   "aangeleverd_als": "foto/sandro-calabro-uitsnede.jpg"
   },
   {
    "id": "b3561",
-   "bestand": "foto/sef-vergoossen-uitsnede.jpg",
-   "thumb": "foto/sef-vergoossen-uitsnede_t.jpg",
+   "bestand": "web/b3561.jpg",
+   "thumb": "thumb/b3561.jpg",
    "soort": "portret",
    "bijschrift": "Sef Vergoossen, uitsnede uit de teamfoto: Selectie FC VVV 1984-1985.",
    "bron": "Voetbal International",
@@ -103733,12 +104205,16 @@
    "formaat": {
     "breed": 209,
     "hoog": 278
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3561.jpg",
+   "sha256": "abdda8be9bd63da137188e8e007686fc9cd5aa3fb07302fef48c08b543883496",
+   "aangeleverd_als": "foto/sef-vergoossen-uitsnede.jpg"
   },
   {
    "id": "b3562",
-   "bestand": "foto/sjef-blatter-uitsnede.jpg",
-   "thumb": "foto/sjef-blatter-uitsnede_t.jpg",
+   "bestand": "web/b3562.jpg",
+   "thumb": "thumb/b3562.jpg",
    "soort": "portret",
    "bijschrift": "Sjef Blatter, uitsnede uit de teamfoto: FC VVV 1971-1972.",
    "bron": "Voetbal International (Goal)",
@@ -103754,12 +104230,16 @@
    "formaat": {
     "breed": 176,
     "hoog": 233
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3562.jpg",
+   "sha256": "af0dfa5c4337a68425504c9f385f57ab7e356ba36888382858b36f5db2f6c3bd",
+   "aangeleverd_als": "foto/sjef-blatter-uitsnede.jpg"
   },
   {
    "id": "b3563",
-   "bestand": "foto/sjors-verdellen-uitsnede.jpg",
-   "thumb": "foto/sjors-verdellen-uitsnede_t.jpg",
+   "bestand": "web/b3563.jpg",
+   "thumb": "thumb/b3563.jpg",
    "soort": "portret",
    "bijschrift": "Sjors Verdellen, uitsnede uit de teamfoto: VVV-Venlo 2005-2006 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103776,12 +104256,16 @@
    "formaat": {
     "breed": 303,
     "hoog": 403
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3563.jpg",
+   "sha256": "a0cdd905bbafe4761acd043e451b0104f643c38af8ca6f8622723bc86f7bcaf6",
+   "aangeleverd_als": "foto/sjors-verdellen-uitsnede.jpg"
   },
   {
    "id": "b3564",
-   "bestand": "foto/toine-van-mierlo-uitsnede.jpg",
-   "thumb": "foto/toine-van-mierlo-uitsnede_t.jpg",
+   "bestand": "web/b3564.jpg",
+   "thumb": "thumb/b3564.jpg",
    "soort": "portret",
    "bijschrift": "Toine van Mierlo, uitsnede uit de teamfoto: VVV 1989-1990 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103798,12 +104282,16 @@
    "formaat": {
     "breed": 149,
     "hoog": 199
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3564.jpg",
+   "sha256": "a4a62d54a3fb08570fec18f2fff182d1a6a97f5eddbeab0694a4e08e840aad0c",
+   "aangeleverd_als": "foto/toine-van-mierlo-uitsnede.jpg"
   },
   {
    "id": "b3565",
-   "bestand": "foto/tom-tullemans-uitsnede.jpg",
-   "thumb": "foto/tom-tullemans-uitsnede_t.jpg",
+   "bestand": "web/b3565.jpg",
+   "thumb": "thumb/b3565.jpg",
    "soort": "portret",
    "bijschrift": "Tom Tullemans, uitsnede uit de teamfoto: FC VVV 1981-1982.",
    "bron": "Piet van der Klooster / Voetbal International",
@@ -103819,12 +104307,16 @@
    "formaat": {
     "breed": 135,
     "hoog": 179
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3565.jpg",
+   "sha256": "afc347e1ff3c999dde7c836414ac021ed712430006e40bfebddedf872441b2c0",
+   "aangeleverd_als": "foto/tom-tullemans-uitsnede.jpg"
   },
   {
    "id": "b3566",
-   "bestand": "foto/ves-jacobs-uitsnede.jpg",
-   "thumb": "foto/ves-jacobs-uitsnede_t.jpg",
+   "bestand": "web/b3566.jpg",
+   "thumb": "thumb/b3566.jpg",
    "soort": "portret",
    "bijschrift": "Ves Jacobs, uitsnede uit de teamfoto: FC VVV 1970-1971.",
    "bron": "archief VVV-Venlo",
@@ -103840,12 +104332,16 @@
    "formaat": {
     "breed": 286,
     "hoog": 380
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3566.jpg",
+   "sha256": "3e955498fd49bc623e7feee0b6d85f21af3b51239f5bdd80d3d92242bdd66f56",
+   "aangeleverd_als": "foto/ves-jacobs-uitsnede.jpg"
   },
   {
    "id": "b3567",
-   "bestand": "foto/wiel-smets-uitsnede.jpg",
-   "thumb": "foto/wiel-smets-uitsnede_t.jpg",
+   "bestand": "web/b3567.jpg",
+   "thumb": "thumb/b3567.jpg",
    "soort": "portret",
    "bijschrift": "Wiel Smets, uitsnede uit de teamfoto: FC VVV 1970-1971.",
    "bron": "archief VVV-Venlo",
@@ -103861,12 +104357,16 @@
    "formaat": {
     "breed": 248,
     "hoog": 330
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3567.jpg",
+   "sha256": "f0807ab37515271960cbc7c513324dfd4adcf8fac23de7aea8877e88aac5cbe3",
+   "aangeleverd_als": "foto/wiel-smets-uitsnede.jpg"
   },
   {
    "id": "b3568",
-   "bestand": "foto/wiel-van-elderen-uitsnede.jpg",
-   "thumb": "foto/wiel-van-elderen-uitsnede_t.jpg",
+   "bestand": "web/b3568.jpg",
+   "thumb": "thumb/b3568.jpg",
    "soort": "portret",
    "datum": "1964-08-19",
    "bijschrift": "Wiel van Elderen, uitsnede uit de teamfoto: Het elftal van VVV, augustus 1964.",
@@ -103884,12 +104384,16 @@
    "formaat": {
     "breed": 149,
     "hoog": 199
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3568.jpg",
+   "sha256": "116daed7063575432f3e3ab90ffe9edfc8b44753c1a6278c6cc5ebd36a5a2c1b",
+   "aangeleverd_als": "foto/wiel-van-elderen-uitsnede.jpg"
   },
   {
    "id": "b3569",
-   "bestand": "foto/wilko-de-vogt-uitsnede.jpg",
-   "thumb": "foto/wilko-de-vogt-uitsnede_t.jpg",
+   "bestand": "web/b3569.jpg",
+   "thumb": "thumb/b3569.jpg",
    "soort": "portret",
    "bijschrift": "Wilko de Vogt, uitsnede uit de teamfoto: VVV-Venlo 2011-2012 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103906,12 +104410,16 @@
    "formaat": {
     "breed": 266,
     "hoog": 355
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3569.jpg",
+   "sha256": "40ab68f26650f9db97bb253a79a52312367107cfb5c52f73f26ab6f88aec5f5e",
+   "aangeleverd_als": "foto/wilko-de-vogt-uitsnede.jpg"
   },
   {
    "id": "b3570",
-   "bestand": "foto/willem-janssen-uitsnede.jpg",
-   "thumb": "foto/willem-janssen-uitsnede_t.jpg",
+   "bestand": "web/b3570.jpg",
+   "thumb": "thumb/b3570.jpg",
    "soort": "portret",
    "bijschrift": "Willem Janssen, uitsnede uit de teamfoto: VVV-Venlo 2006-2007 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -103928,12 +104436,16 @@
    "formaat": {
     "breed": 273,
     "hoog": 364
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3570.jpg",
+   "sha256": "f2920d9c2d260f5c0a406c9c6e170df2091281f8d789bb84188ca3fe4f2dd6d5",
+   "aangeleverd_als": "foto/willem-janssen-uitsnede.jpg"
   },
   {
    "id": "b3571",
-   "bestand": "foto/willy-heger-uitsnede.jpg",
-   "thumb": "foto/willy-heger-uitsnede_t.jpg",
+   "bestand": "web/b3571.jpg",
+   "thumb": "thumb/b3571.jpg",
    "soort": "portret",
    "bijschrift": "Willy Heger, uitsnede uit de teamfoto: Artikel uit Voetbal International '40 jaar geleden (14)': 'Op de zaterdag voor de ouverture werd ik 's nachts ontvoerd' (tekst Frank Snoeks), over Sportclub Venlo '54 en VVV, met de elftalfoto van VVV bij Ajax – VVV (2-3).",
    "bron": "Voetbal International",
@@ -103950,12 +104462,16 @@
    "formaat": {
     "breed": 129,
     "hoog": 173
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3571.jpg",
+   "sha256": "bb93239584f60ecdce99e0cc45b6f3536aeb9fd4e9ad3abab449243ac872e8f6",
+   "aangeleverd_als": "foto/willy-heger-uitsnede.jpg"
   },
   {
    "id": "b3572",
-   "bestand": "foto/wim-janssen-uitsnede.jpg",
-   "thumb": "foto/wim-janssen-uitsnede_t.jpg",
+   "bestand": "web/b3572.jpg",
+   "thumb": "thumb/b3572.jpg",
    "soort": "portret",
    "bijschrift": "Wim Janssen, uitsnede uit de teamfoto: FC VVV 1970-1971.",
    "bron": "archief VVV-Venlo",
@@ -103971,12 +104487,16 @@
    "formaat": {
     "breed": 257,
     "hoog": 342
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3572.jpg",
+   "sha256": "8964f9940297c195062eef44bf59f13b91f984c9a467e9056989b6fddea1bd76",
+   "aangeleverd_als": "foto/wim-janssen-uitsnede.jpg"
   },
   {
    "id": "b3573",
-   "bestand": "foto/wim-moorman-uitsnede.jpg",
-   "thumb": "foto/wim-moorman-uitsnede_t.jpg",
+   "bestand": "web/b3573.jpg",
+   "thumb": "thumb/b3573.jpg",
    "soort": "portret",
    "bijschrift": "Wim Moorman, uitsnede uit de teamfoto: Selectie VVV 1985-1986.",
    "bron": "Voetbal International",
@@ -103992,12 +104512,16 @@
    "formaat": {
     "breed": 168,
     "hoog": 224
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3573.jpg",
+   "sha256": "ff3a5867066bcd97b58209dd7e10f48ca676c7733da18b57af0adebccac5525b",
+   "aangeleverd_als": "foto/wim-moorman-uitsnede.jpg"
   },
   {
    "id": "b3574",
-   "bestand": "foto/yanic-wildschut-uitsnede.jpg",
-   "thumb": "foto/yanic-wildschut-uitsnede_t.jpg",
+   "bestand": "web/b3574.jpg",
+   "thumb": "thumb/b3574.jpg",
    "soort": "portret",
    "bijschrift": "Yanic Wildschut, uitsnede uit de teamfoto: VVV-Venlo 2011-2012 (elftalposter Voetbal International).",
    "bron": "Voetbal International",
@@ -104014,7 +104538,11 @@
    "formaat": {
     "breed": 280,
     "hoog": 375
-   }
+   },
+   "opslag": "r2",
+   "origineel": "originelen/b3574.jpg",
+   "sha256": "82370af6d39b5432c290566b47cf7e6ab5d73d80a4cca769f3cce69cd1e5960f",
+   "aangeleverd_als": "foto/yanic-wildschut-uitsnede.jpg"
   }
  ]
 }
