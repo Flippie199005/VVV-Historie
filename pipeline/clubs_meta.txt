@@ -107,6 +107,7 @@ FC Neuss 2|West-Duitsland|?|land ten tijde van de duels
 FC Porto|Portugal|?|
 FC Steyl|Nederland|?|
 FC Vaslui|Roemenië|?|
+FC VVV (B)|Nederland|?|reserves van FC VVV (Jong VVV), intern duel
 FC VVV (C)|Nederland|?|
 Feijenoord|Nederland|?|
 FK. Slavia Sofia|Bulgarije|?|
@@ -284,6 +285,7 @@ Myhl|West-Duitsland|?|land ten tijde van de duels
 NAC|Nederland|?|
 NAC Breda|Nederland|b|
 NEC|Nederland|b|
+Nederlands Amateur Elftal|Nederland|?|
 Nederlands Elftal|Nederland|?|
 Neeroeteren|België|?|
 Neptunus|Nederland|?|
@@ -426,6 +428,7 @@ Sportfreunde Siegen|West-Duitsland|?|land ten tijde van de duels
 Sporting Lissabon|Portugal|?|
 Sportverein Gelsenkirchen|Duitsland|?|
 SSS '18|Nederland|?|
+Stade Leuven|België|?|in de krant Stade Louvain
 Staatsmijn Emma|Nederland|?|
 Staatsmijn Maurits|Nederland|?|
 Stein|Nederland|?|

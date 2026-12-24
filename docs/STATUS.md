@@ -8,6 +8,32 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **VVV-Venlo – MVV Maastricht 2-0 (23-11-2026) ingevoerd (opgave beheer 24-12-2026):** oefenduel (`c` V) op sportpark 't Ven in
+  Kelpen-Oler, achter gesloten deuren (in de notitie; `zonder_publiek` is alleen voor officiële duels), via `oefen_kranten.json` en
+  `match_fix.json` (`src` toegevoegd/wikipedia, zoals SC Amersfoort 1982). Bronnen: Wikipedia (VVV-Venlo in het seizoen 2026/27) en
+  "Instagram-bericht over VVV – MVV" (instagram.com/p/DgGO3W_jEm1), als tweede bron opgegeven door de beheerder; door ons **niet
+  gelezen** (Instagram is hier niet bereikbaar) en afzender onbekend, zo staat het ook in de notitie bij de bron. Geen opstelling of
+  makers: volgens de beheerder speelde er een jeugdspeler mee, naam nog onbekend. Nieuw stadion `sportpark-t-ven-kelpen-oler`.
+  `oefenduels_invoeren.py --droog` geeft nu "niets nieuws" (eerst: voorstel voor dit duel). stats.json: alleen oefenduels +1 en het
+  stadion; officiële tellingen gelijk. ONTBREKENDE_DUELS_WIKIPEDIA, prompt deel 3 (nr 14) en OVERZICHT (734 open) bijgewerkt.
+- **Antwoorden ontbrekende oefenduels deel 1 en 2 verwerkt (opgave beheer 24-12-2026):** tien oefenduels (`c` V) ingevoerd met
+  Wikipedia (seizoenspagina) plus minstens één krant: PSV 25-5-1955 (2-4, Vitesse-terrein Gennep, neutraal, 3.000), Alemannia Aachen
+  1-8-1956 (1-2, Kellen, neutraal, 5.000), GVAV 11-8-1956 (1-1, Be Quick-terrein Zutphen, neutraal; bij ons `FC Groningen` met naam
+  "GVAV - VVV"), Patro Eisden 24-8-1960 (0-2), Stade Leuven 1-11-1962 (3-1; ANP-bericht in twee kranten = één bron), Nederlands Amateur
+  Elftal 18-12-1963 (0-0, KNVB-sportcentrum Zeist), FC Neuss 8-5-1965 (2-5; als `FC Neuss 2`, zoals de return van 23-5-1965; Wikipedia
+  zegt VfR Neuss; datum alleen Wikipedia, notitie "ruim 14 dagen"), FC VVV (A) – FC VVV (B) 15-10-1967 (4-2, intern, zoals FC VVV (C)
+  in 1977), KFC Turnhout 22-5-1979 (3-3) en Wilhelmina '08 31-10-1991 (2-0). Via `oefen_kranten.json` (`toevoegen`) en `match_fix.json`
+  (opstelling en makers met `een_bron_velden`, onvolledig en deels aangekondigd: `src.lu`); drie nieuwe stadions in `stadions.json`
+  (Vitesse-terrein Gennep, Be Quick-terrein Zutphen, KNVB-sportcentrum Zeist; Gennep en Zutphen als neutraal) en drie clubs in
+  `clubs_meta.txt`. Niet ingevuld bij twijfel: scheidsrechter PSV (beschadigd, "nog controleren"), maker GVAV (Lacroix/Kruger/Kroeze),
+  scheidsrechter Florin bij GVAV (alleen achternaam; een losse "Florin" maakte de koppeling van Gerard Florin in een competitieduel
+  onzeker, dus in de notitie), Janssen/Jansen in 1956 (niet aan een speler gekoppeld; Janssen staat als maker van de 1-0 zonder ID).
+  Koppelingen op achternaam binnen de selectie: Heger = Willy Heger, Sleven = Hans Sleven, Theeuws = Jozef Theuws, Vic Jansen = Victor
+  Janssen, De Bruyn = Frans de Bruin, Heinen = Harrie Heijnen. Geen nieuwe personen. stats.json: alleen oefenduels (+10) en "overig"-regels
+  bij spelers; officiële tellingen, scheidsrechters en records gelijk. `test_claude.js` r.208: KNVB-deel 1954-55 heeft nu 29 duels
+  (het oefenduel tegen PSV erbij), verwachting van 28 naar 29 gezet. Niet ingevoerd: deel 1 nrs 4, 8, 11-15, 17, 18 en deel 2 nrs 9, 12
+  (open, met zoektips); voetbal-hockey (VHC 1967, 1993) en zaalvoetbal (deel 2 nrs 3, 4, 5, 7, 8) bewust niet (besluit Dave 24-12-2026).
+  `docs/ONTBREKENDE_DUELS_WIKIPEDIA.md` en `docs/prompts/OVERZICHT.md` bijgewerkt (nu 735 openstaande duels).
 - **Nog open met alleen het clubarchief (opdracht 24-12-2026):** telling klopte (doelpunten 805 officiële duels, 1983-84 t/m 2014-15;
   uitslag 49 oefenduels; opstelling 1 duel, HVC – FC VVV 21-1-1968). Doelpuntenmakers vergeleken met Wikipedia (seizoenspagina's van VVV
   en de wedstrijdpagina's per competitie, waarvan voor 1983-2015 alleen 1984/85, 1989/90, 1990/91, Eredivisie 1986/87, 1991/92, 1993/94,
@@ -31,7 +57,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     en de eindstand (VVV 30 duels, 16 clubs) zeggen hetzelfde; onze data heeft 30 competitieduels van VVV in 1982-83 en klopt met de
     stand. Besluit Dave 24-12-2026: ingevoerd als niet-tellend duel, zie hieronder.
   - VVV – MVV Maastricht 2-0 (oefenduel, maandag 23-11-2026, Kelpen-Oler, zonder publiek, makers onbekend): alleen Wikipedia. ESPN en
-    vvv-venlo.nl zijn vanuit deze omgeving niet bereikbaar; niet ingevoerd.
+    vvv-venlo.nl zijn vanuit deze omgeving niet bereikbaar; niet ingevoerd. (Later op 24-12-2026 ingevoerd met een tweede bron van de beheerder, zie boven.)
   - Prompts voor de overige 44 duels (39 waarschijnlijk ontbrekend + 5 zonder uitslag, inclusief MVV):
     `docs/prompts/ontbrekende_oefenduels_deel1.md` (1954-1966, 18), `deel2.md` (1967-1999, 12), `deel3.md` (2000-2026, 14).
 - **Duels op Wikipedia die niet bij ons staan (vraag Dave 24-12-2026):** alle Wikipedia-seizoenspagina's (1954-55 t/m 2026-27)
@@ -769,6 +795,12 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **B – twee duels uit de zomer van 1954 (antwoord ontbrekende_oefenduels_deel1, nrs 1 en 2):** VVV – Wilhelmina '08 7-1 (31-7-1954) en
+  VVV – Borussia Mönchengladbach 1-6 (8-8-1954, om de West-Duitse bokaal) staan op Wikipedia (VVV-Venlo in het seizoen 1954/55) en zijn
+  door de beheerder in kranten teruggevonden, met aangekondigde opstellingen en minuten. Ze vallen vóór het betaald voetbal en zijn dus
+  door A niet ingevoerd. Het antwoord (met krantenlinks) staat in het aangeleverde bestand `ontbrekende_oefenduels_deel1.json` (nrs 1 en 2).
+- **D – ter info:** in `pipeline/test_claude.js` r.208 heeft A de verwachting voor het KNVB-deel van 1954-55 van 28 naar 29 duels gezet
+  (nieuw oefenduel VVV – PSV 25-5-1955). Graag controleren of dat zo bedoeld is.
 - ~~**C – kenmerk "geschrapt":** SC Amersfoort – FC VVV 2-0 (17-10-1982) is een competitieduel waarvan de uitslag is geschrapt
   (faillissement SC Amersfoort, 15-12-1982); het staat nu als `c` "X" zonder label. Graag, net als bij gestaakte duels, een kenmerk
   `geschrapt: true` met `c_orig` "C" (bv. via een eigen lijst of `gestaakte_duels.json` uitgebreid), zodat de site "eerste divisie ·

@@ -1209,6 +1209,48 @@
         "Wikipedia – FC VVV in het seizoen 1977/78"
       ],
       "notitie": "Stadion van Ferencváros aan de Üllői út."
+    },
+    "vitesse-terrein-gennep": {
+      "naam": "Vitesse-terrein",
+      "plaats": "Gennep",
+      "aliassen": [
+        "Vitesse-terrein, Gennep"
+      ],
+      "bronnen": [
+        "Eindhovensch Dagblad 1955-05-27"
+      ],
+      "notitie": "Terrein van Vitesse in Gennep."
+    },
+    "be-quick-terrein-zutphen": {
+      "naam": "Be Quick-terrein",
+      "plaats": "Zutphen",
+      "aliassen": [
+        "Be Quick-terrein, Zutphen"
+      ],
+      "bronnen": [
+        "Zutphens Dagblad 1956-08-13"
+      ],
+      "notitie": "Terrein van Be Quick in Zutphen."
+    },
+    "knvb-sportcentrum-zeist": {
+      "naam": "KNVB-sportcentrum",
+      "plaats": "Zeist",
+      "aliassen": [
+        "KNVB-sportcentrum, Zeist"
+      ],
+      "bronnen": [
+        "Limburgsch Dagblad 1963-12-19"
+      ]
+    },
+    "sportpark-t-ven-kelpen-oler": {
+      "naam": "Sportpark 't Ven",
+      "plaats": "Kelpen-Oler",
+      "aliassen": [
+        "Sportpark 't Ven, Kelpen-Oler"
+      ],
+      "bronnen": [
+        "Wikipedia – VVV-Venlo in het seizoen 2026/27"
+      ]
     }
   },
   "thuisstadions": {
@@ -2240,6 +2282,18 @@
     "1978-05-28": {
       "st": "ulloi-uti-stadion",
       "bron": "Népsport 1978-05-29 (Üllői út); Wikipedia – FC VVV in het seizoen 1977/78"
+    },
+    "1955-05-25": {
+      "st": "vitesse-terrein-gennep",
+      "neutraal": true,
+      "bron": "Eindhovensch Dagblad 1955-05-27",
+      "notitie": "Oefenduel tegen PSV bij de opening van de nieuwe Maasbrug in Gennep."
+    },
+    "1956-08-11": {
+      "st": "be-quick-terrein-zutphen",
+      "neutraal": true,
+      "bron": "Zutphens Dagblad 1956-08-13, De Nieuwe Limburger 1956-08-13",
+      "notitie": "Oefenduel tegen GVAV bij een jubileumfeest in Zutphen."
     }
   }
 }

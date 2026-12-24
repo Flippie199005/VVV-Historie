@@ -12462,5 +12462,353 @@
    "b": "wikipedia"
   },
   "_bron": "Geschrapt duel eerste divisie 1982-83 (faillissement SC Amersfoort); doelpunten uit Wikipedia Eerste divisie 1982/83/Wedstrijden. Besluit Dave 24-12-2026."
+ },
+ "1955-05-25|PSV": {
+  "raw": "Jan Schatorjé Coy Koopal",
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "src": {
+   "m": "oefen",
+   "b": "delpher",
+   "tr": "staf",
+   "raw": "krant"
+  },
+  "_bron": "Eindhovensch Dagblad 27-5-1955: makers VVV Schatorjé en Koopal, PSV Brusselers, Coen Dillen, Wim Koelen 2. Opgave beheer 24-12-2026."
+ },
+ "1956-08-01|Alemannia Aachen": {
+  "lu": [
+   [
+    "Frans Swinkels",
+    1
+   ],
+   [
+    "Piet Gubbels",
+    1
+   ],
+   [
+    "Hay Lamberts",
+    1
+   ],
+   [
+    "Willy Heger",
+    1
+   ],
+   [
+    "Ton van den Hurk",
+    1
+   ],
+   [
+    "Jozef Theuws",
+    1
+   ],
+   [
+    "Hans Sleven",
+    1
+   ],
+   [
+    "Gijs Nass",
+    1
+   ],
+   [
+    "Leo Snijders",
+    1
+   ],
+   [
+    "Jacky Cordang",
+    0,
+    0,
+    0,
+    0,
+    "I"
+   ]
+  ],
+  "ev": [
+   {
+    "m": "49",
+    "p": "Janssen",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1
+   },
+   {
+    "m": "85",
+    "p": "Pfeiffer",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "88",
+    "p": "Schmidt",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "een_bron_velden": [
+   "opstelling",
+   "doelpunten"
+  ],
+  "src": {
+   "m": "oefen",
+   "b": "delpher",
+   "tr": "staf",
+   "lu": "krantenverslag en aankondiging (onvolledig)",
+   "ev": "krant"
+  },
+  "_bron": "De Nieuwe Limburger 30-7 en 2-8-1956. Heger, Sleven en Theeuws gekoppeld aan de enige speler met die achternaam in de selectie 1956-57. Opgave beheer 24-12-2026."
+ },
+ "1956-08-11|FC Groningen": {
+  "n": "GVAV - VVV",
+  "lu": [
+   [
+    "Frans Swinkels",
+    1
+   ],
+   [
+    "Piet Gubbels",
+    1
+   ],
+   [
+    "Hay Lamberts",
+    1
+   ],
+   [
+    "Willy Heger",
+    1
+   ],
+   [
+    "Ton van den Hurk",
+    1
+   ],
+   [
+    "Jan Klaassens",
+    1,
+    0,
+    0,
+    0,
+    "U60"
+   ],
+   [
+    "Jozef Theuws",
+    1
+   ],
+   [
+    "Hans Sleven",
+    1,
+    1
+   ],
+   [
+    "Leo Snijders",
+    1
+   ]
+  ],
+  "ev": [
+   {
+    "m": "55",
+    "pn": "Hans Sleven",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1
+   },
+   {
+    "m": "85",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "een_bron_velden": [
+   "opstelling",
+   "doelpunten"
+  ],
+  "src": {
+   "m": "oefen",
+   "b": "delpher",
+   "tr": "staf",
+   "lu": "aankondiging en krantenverslag (onvolledig)",
+   "ev": "krant"
+  },
+  "_bron": "Zutphens Dagblad 10-8 en 13-8-1956, De Nieuwe Limburger 13-8-1956, Nieuwsblad van het Noorden 13-8-1956. Opgave beheer 24-12-2026."
+ },
+ "1960-08-24|Patro Eisden": {
+  "lu": [
+   [
+    "Frans Swinkels",
+    1
+   ],
+   [
+    "Herman Teeuwen",
+    1,
+    0,
+    0,
+    0,
+    "U46"
+   ],
+   [
+    "Harrie Heijnen",
+    1,
+    0,
+    0,
+    0,
+    "U46"
+   ],
+   [
+    "Willy Erkens",
+    1,
+    0,
+    0,
+    0,
+    "U46"
+   ],
+   [
+    "Cor de Meulemeester",
+    1,
+    0,
+    0,
+    0,
+    "U46"
+   ],
+   [
+    "Victor Janssen",
+    0,
+    0,
+    0,
+    0,
+    "I46"
+   ],
+   [
+    "Frans de Bruin",
+    0,
+    0,
+    0,
+    0,
+    "I46"
+   ],
+   [
+    "Jozef Theuws",
+    0,
+    0,
+    0,
+    0,
+    "I46"
+   ],
+   [
+    "Graham Edwards",
+    0,
+    0,
+    0,
+    0,
+    "I46"
+   ]
+  ],
+  "ev": [
+   {
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "75",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   }
+  ],
+  "een_bron_velden": [
+   "opstelling",
+   "doelpunten"
+  ],
+  "src": {
+   "m": "oefen",
+   "b": "delpher",
+   "tr": "staf",
+   "lu": "krantenverslag (onvolledig)",
+   "ev": "krant"
+  },
+  "_bron": "Dagblad voor Noord-Limburg 25-8-1960. Vic Jansen = Victor Janssen, De Bruyn = Frans de Bruin, Heinen = Harrie Heijnen. Opgave beheer 24-12-2026."
+ },
+ "1967-10-15|FC VVV (B)": {
+  "n": "FC VVV (A) - FC VVV (B)",
+  "ev": [
+   {
+    "p": "Heijnen",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "p": "Huibers",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "pn": "Ton van Elst",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1
+   },
+   {
+    "s": [
+     2,
+     2
+    ],
+    "v": 1
+   },
+   {
+    "s": [
+     3,
+     2
+    ],
+    "v": 1
+   },
+   {
+    "s": [
+     4,
+     2
+    ],
+    "v": 1
+   }
+  ],
+  "een_bron_velden": [
+   "doelpunten"
+  ],
+  "src": {
+   "m": "oefen",
+   "b": "delpher",
+   "tr": "staf",
+   "ev": "krant"
+  },
+  "_bron": "De Nieuwe Limburger 16-10-1967: Jong VVV 0-2 na een kwartier (Heijnen, Huibers), Van Elst 1-2 vlak voor rust. Opgave beheer 24-12-2026."
+ },
+ "2026-11-23|MVV Maastricht": {
+  "src": {
+   "m": "toegevoegd",
+   "b": "wikipedia",
+   "tr": "staf"
+  },
+  "_bron": "Wikipedia (VVV-Venlo in het seizoen 2026/27) en een Instagram-bericht, opgegeven door de beheerder 24-12-2026 (niet gelezen). Geen opstelling of makers."
  }
 }
