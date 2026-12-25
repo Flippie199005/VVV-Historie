@@ -8,6 +8,31 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **D310 verwerkt (besluit Dave 25-12-2026: "Neem Sibon over").** VVV – Heracles Almelo 3-2 (28-10-1995): de 1-1 in de 8e minuut is
+  nu van Gerald Sibon, niet van Klaas Vink. Bronnen zijn Transfermarkt en voetbalarchieven.nl; de wijziging staat in
+  `match_fix.json`, met `_ev_besluit` en `_ev_besluit_voor`.
+  - De 0-1 van Vink (3', Heracles) blijft staan. Vink stond niet in de VVV-opstelling en is geen VVV-speler.
+  - Sibon had in de opstelling al 2 doelpunten. Daardoor verandert `stats.json` niet: de tellingen per speler komen uit de
+    opstelling.
+  - **Hele lijst volgens Transfermarkt:** 3' Vink (Heracles), 8' Sibon, 43' Sibon, 60' Krüzen (Heracles), 90' Krüzen (voor VVV, dus
+    een eigen doelpunt). Makers en minuten zijn gelijk aan de site. Transfermarkt geeft geen strafschoppen aan.
+  - **Volgens voetbalarchieven.nl** (zonder minuten): 0-1 Vink, 1-1 Sibon, 2-1 Sibon uit een strafschop, 2-2 Krüzen, 3-2 eigen
+    doelpunt. Dat is ook gelijk.
+  - De twee "strafschop"-verschillen die eerder bij voetbalarchieven.nl stonden, kwamen uit een fout in mijn vergelijking van 24-12.
+    Ze zijn weg.
+  - Het clubarchief blijft voor de doelpunten van dit duel staan. Alleen het clubarchief geeft de minuten met de strafschop: de
+    strafschop staat ook bij voetbalarchieven.nl, maar die noemt geen minuten.
+- **Correctie op de schrapregel van 25-12:**
+  - Transfermarkt (`tm.txt`) geeft geen strafschoppen aan. `minuten: true` van Transfermarkt dekt de doelpunten dus niet meer bij
+    duels met een strafschop.
+  - Daardoor vervalt het clubarchief voor de doelpunten nu bij 1104 van de 1485 duels in plaats van 1223, en blijft het bij 381.
+  - Bij die extra 119 duels zijn de minuten wel bevestigd; alleen de strafschop rust nog op het clubarchief.
+- **Prompts:**
+  - `docs/prompts/restonderzoek.md` is de prompt om uit te zetten voor doelpunten en oefenduels. Die staat zo in OVERZICHT.
+  - `bronnen_doelpunten_en_oefenduels.md` blijft het register van de ID's. Nieuwe vaste ID's: M15 = FC Eindhoven – VVV 22-8-2008,
+    M16 = VVV – Helmond Sport 23-8-2013, M17 = VVV – TOP Oss 19-8-2016.
+  - D310 is uit *Eerst zoeken* gehaald; de minutentabel is nu 58 doelpunten in 22 duels.
+  - O30: Wikipedia geeft 2-7, niet 2-8. Dat is verbeterd in de prompt en in VOORLEGGEN.
 - **Doelpuntminuten vergeleken met Transfermarkt (Dave 25-12-2026: "zoek de doelpunt minuten").** `pipeline/tm.txt` is per
   doelpunt vergeleken: maker, ploeg en minuut, met beide datumvormen. Minuten als 121.27 zijn ongeldig en tellen niet.
   - **Vastgelegd:** Transfermarkt staat in `wedstrijd_bronnen.json` (met `aanvullen: true`, bij de Transfermarkt-regel die er al
@@ -34,7 +59,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     - **Makers anders bij Transfermarkt (12 duels):**
       - D055 (volgorde Groningen-makers);
       - M09 (TOP Oss 30-8-1995: Transfermarkt zonder Van de Heuvel);
-      - D310 (Sibon 8', ook bij voetbalarchieven.nl);
+      - D310 (Sibon 8', ook bij voetbalarchieven.nl; verwerkt 25-12-2026);
       - D317 (Sinkgraven, eigen doelpunt?, ook bij voetbalarchieven.nl);
       - D364 (Nico van der Meer 57');
       - D399 (eerst Pieren, ook bij voetbalarchieven.nl; voetbal.com steunt ons);
@@ -60,7 +85,7 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     - alleen OCR-kranten van dezelfde dag, waarschijnlijk één persbureauverslag: D161 en D167;
     - alleen RSSSF: D642 en D655 (1 minuut).
   - **Schrapregel opnieuw gedraaid:** het clubarchief vervalt nu voor de doelpunten van 1223 van de 1485 duels (was 756). Bij 262
-    blijft het staan.
+    blijft het staan (later bijgesteld naar 1104 en 381, zie hierboven).
   - **Wat er nog op de oude site rust:** van de doelpunten in die 262 duels hebben 794 een minuut die een andere bron bevestigt en
     168 een minuut die er hoogstens één afwijkt. 60 doelpunten in 23 duels hebben geen bron buiten het clubarchief: D025, D113,
     D236, D243, D248, D310, D317, D338, D407 en M01-M14 (bekerduels, nacompetitie en een paar competitieduels buiten de

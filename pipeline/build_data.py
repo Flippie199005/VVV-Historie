@@ -1642,7 +1642,8 @@ def _ca_gedekt(m, bl, veld):
         if veld == 'doelpunten':
             if any(_vs_veld(v) == 'doelpunten' and not v.startswith('doelpunt ') for x in bl.values() if not x.get('beoordeling')
                    for v in (x.get('verschillen') or [])): return False           # open verschil in makers of strafschoppen
-            if not (e.get('_minuten') or (e['naam'].startswith('Wikipedia – ') and id(m) in _WPSTRENG)
+            _pen = any(x.get('f') == 'pen' for x in m.get('ev') or [])   # Transfermarkt (tm.txt) en voetbal.com geven geen strafschoppen aan
+            if not ((e.get('_minuten') and not (e['naam'] == 'Transfermarkt' and _pen)) or (e['naam'].startswith('Wikipedia – ') and id(m) in _WPSTRENG)
                     or (e['naam'] == 'voetbal.com' and _wf_gelijk(m) and not any(x.get('f') for x in m.get('ev') or []))): continue
         return True
     return False

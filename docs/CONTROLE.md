@@ -33,7 +33,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 0 |
 | Officiële duels zonder trainer | 0 |
 | Uitslag alleen uit het clubarchief | 27 |
-| Bronnen die afwijken van de site | 290 |
+| Bronnen die afwijken van de site | 288 |
 
 ## Geboortedatum verschilt per bron (2)
 
@@ -976,7 +976,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2012-2013: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (290)
+## Bronnen die afwijken van de site (288)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -1206,8 +1206,6 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - FC Dordrecht - VVV: Wikipedia – VVV in het seizoen 1995/96: thuis/uit: VVV thuis (site: VVV uit)
 - FC Dordrecht - VVV: Algemeen Dagblad 1995-08-01: aangekondigd als VVV – Dordrecht '90 in Wanssum, neutraal terrein (site: FC Dordrecht – VVV)
 - TOP Oss - VVV: Transfermarkt: doelpuntenmakers: (geen) (site: Van de Heuvel 69')
-- VVV - Heracles Almelo: Transfermarkt: doelpuntenmakers: Gerald Sibon 8' (site: Klaas Vink 8')
-- VVV - Heracles Almelo: voetbalarchieven.nl: doelpunten: None' Gerald Sibon (wij: Klaas Vink 8'); strafschop: 43' Gerald Sibon: geen strafschop (wij: strafschop); strafschop: 8' Klaas Vink: strafschop (wij: geen)
 - VVV - PEC Zwolle: Transfermarkt: doelpuntenmakers: Harry Sinkgraven 41' (site: Roger Polman 41')
 - VVV - PEC Zwolle: voetbalarchieven.nl: doelpunten: None' None (e.d.) (wij: Roger Polman 41')
 - VVV - ADO Den Haag: voetbalarchieven.nl: doelpunten: None' Dennis te Braak (wij: Michael Evans 51')

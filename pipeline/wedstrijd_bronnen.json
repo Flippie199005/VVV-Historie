@@ -44651,14 +44651,10 @@
    "naam": "voetbalarchieven.nl",
    "link": "https://www.voetbalarchieven.nl/competitie/eerste-divisie-1995-1996/",
    "velden": [
-    "uitslag"
+    "uitslag",
+    "doelpunten"
    ],
-   "verschillen": [
-    "doelpunten: None' Gerald Sibon (wij: Klaas Vink 8')",
-    "strafschop: 43' Gerald Sibon: geen strafschop (wij: strafschop)",
-    "strafschop: 8' Klaas Vink: strafschop (wij: geen)"
-   ],
-   "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
+   "notitie": "pagina gelezen; noemt de makers (1-1 Sibon, 2-1 Sibon uit een strafschop, 3-2 eigen doelpunt), geen minuten; onderzoek 24-12-2026 (docs/antwoorden). De eerdere verschillen bij de strafschoppen waren een fout in de vergelijking; na het besluit van 25-12-2026 (Sibon) is de lijst gelijk aan de site."
   },
   {
    "naam": "Transfermarkt",
@@ -44668,9 +44664,7 @@
     "doelpunten"
    ],
    "aanvullen": true,
-   "verschillen": [
-    "doelpuntenmakers: Gerald Sibon 8' (site: Klaas Vink 8')"
-   ]
+   "minuten": true
   }
  ],
  "1995-11-04|Helmond Sport": [

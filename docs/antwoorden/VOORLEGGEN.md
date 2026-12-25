@@ -9,7 +9,7 @@ Rol A, 24-12-2026. Bij het antwoord op [`../prompts/bronnen_doelpunten_en_oefend
   - B: D003, D039, D042, D052, D064, D067, D079, D099, D105, D111, D131, D136, D174, D213, D227;
   - C: O05 (uitslag 1-0), O02 (neutraal terrein Bracht), O29 (neutraal terrein Kronenberg).
   - Bij D113 zijn ook de DOVO-makers aangepast: Ritik en Selfhout, en de 3-5 van Spelbos zonder strafschop. Het Limburgsch Dagblad en de persbureau-kranten geven dit samen, dus twee herkomsten. Dat de 3-5 geen strafschop was, volgt uit het ontbreken van de aanduiding in die lijstjes.
-- **Eerst zoeken (open, 20):** D122, D150, D241, D261, D270, D290, D310, D441, D459, D491, D495, D501, D509, D529, D654 en O10, O13, O20, O30, O36. De precieze vraag per duel staat bovenaan [`../prompts/bronnen_doelpunten_en_oefenduels.md`](../prompts/bronnen_doelpunten_en_oefenduels.md).
+- **Eerst zoeken (open, 19; D310 verwerkt 25-12-2026):** D122, D150, D241, D261, D270, D290, D441, D459, D491, D495, D501, D509, D529, D654 en O10, O13, O20, O30, O36. De precieze vraag per duel staat bovenaan [`../prompts/bronnen_doelpunten_en_oefenduels.md`](../prompts/bronnen_doelpunten_en_oefenduels.md).
 - **Laten staan (ongewijzigd):** D158, D297, D317, D324, D388, D399, D411, D427, D444, D445, D462, D528, D538, D599 en O16.
 - Correctie op de eerste versie: bij O05 gaf Wikipedia geen 4-0 maar VV Reuver – FC VVV 0-1. Ook Wikipedia steunt dus 1-0.
 
@@ -44,7 +44,7 @@ Rol A, 24-12-2026. Bij het antwoord op [`../prompts/bronnen_doelpunten_en_oefend
 | D243 (verwerkt) | 12-4-1993 | VVV – AZ 4-1 | 3-1 Hasselbaink (H) 59' | LD + PB (AD, NvhN, LC) + VA: Linger 49' | overnemen: drie herkomsten | geen VVV |
 | D290 | 11-3-1995 | VVV – AZ 0-4 | 0-1 eigen doelpunt Spee 16' | alleen PB (VK, AD, Parool): Kooyman 15' | laten staan, nader zoeken: één herkomst | geen VVV-maker; eigen doelpunt in het voordeel van de tegenstander |
 | D297 | 6-5-1995 | VVV – Veendam 1-2 | 30' Alberts (H), 30' Van Boekel | alleen PB (VK, Parool): Van Boekel 29', Alberts 45' | laten staan: één herkomst | geen (ruststand blijft 1-1) |
-| D310 | 28-10-1995 | VVV – Heracles 3-2 | 1-1 "Klaas Vink" 8' voor VVV; 2-1 Sibon (str.) | VA: 1-1 Sibon, 2-1 Sibon (str.); eigen doelpunt zonder naam | nader zoeken, waarschijnlijk overnemen: Vink speelde voor Heracles, en onze opstelling geeft Sibon het doelpunt | "Klaas Vink" −1 (geen VVV-speler), Sibon +1 |
+| D310 (verwerkt 25-12-2026: Sibon, Transfermarkt en voetbalarchieven.nl) | 28-10-1995 | VVV – Heracles 3-2 | 1-1 "Klaas Vink" 8' voor VVV; 2-1 Sibon (str.) | VA: 1-1 Sibon, 2-1 Sibon (str.); eigen doelpunt zonder naam | nader zoeken, waarschijnlijk overnemen: Vink speelde voor Heracles, en onze opstelling geeft Sibon het doelpunt | "Klaas Vink" −1 (geen VVV-speler), Sibon +1 |
 | D317 | 20-1-1996 | VVV – PEC Zwolle 1-1 | 1-0 Polman 41' | alleen VA: eigen doelpunt | laten staan: één herkomst | Polman −1 |
 | D324 | 22-3-1996 | VVV – ADO Den Haag 2-0 | Evans 10' en 51' | alleen VA: 2-0 Te Braak | laten staan: één herkomst | Evans −1, Te Braak +1 |
 | D388 | 4-4-1998 | Telstar – VVV 0-3 | Graef 54' en 60' | alleen VA: Pieren 2× (VB: Graef 2×, eerder bevestigd) | laten staan: VB steunt ons | Graef −2, Pieren +2 |
@@ -60,7 +60,7 @@ Rol A, 24-12-2026. Bij het antwoord op [`../prompts/bronnen_doelpunten_en_oefend
 | D599 | 26-11-2004 | Fortuna Sittard – VVV 2-5 | 2-2 Meeuwis 54' | alleen VA: Arno Arts | laten staan: één herkomst | Meeuwis −1, Arts +1 |
 
 Advies A, samengevat:
-- **Overnemen (5):** D010, D030, D133, D243, en D310 na nog één bron.
+- **Overnemen (5):** D010, D030, D133, D243, en D310 na nog één bron (gevonden: Transfermarkt; verwerkt op besluit Dave 25-12-2026).
 - **Nader zoeken (2):** D150, D241.
 - **Al besloten (2):** D005, D113.
 - **Laten staan (16):** de rest. Bij alle duels uit 1996-2004 rust het verschil alleen op voetbalarchieven.nl. Bij zes van de eerder bevestigde duels steunt voetbal.com onze makers (D388, D399, D411, D427, D444, D528) en ook D538; het zevende eerder bevestigde duel, D133, staat bij overnemen. Het lijkt erop dat voetbalarchieven.nl in die jaren soms afwijkt.
@@ -114,6 +114,6 @@ Advies B, samengevat:
 | O16 | 6-8-1979 | Witten 07 – FC VVV 0-2 | Witten 07, 6-8 | PB (VK, NvhN): VOS – VVV 0-2, vermoedelijk 8-8 | laten staan: mogelijk een ander duel |
 | O20 | 8-9-1981 | FC VVV – RFC 2-3 | thuis | alleen LD: in Kessel | nader zoeken: één herkomst |
 | O29 (verwerkt) | 7-8-1986 | SVV – VVV 0-1 | uit | HVV + LD + NRC (PB): op het terrein van Kronenberg | overnemen als neutraal terrein: twee herkomsten (`stadions.json`) |
-| O30 | 7-8-1988 | Loenermark – VVV 2-8 | 2-8 | alleen PB (Trouw, Telegraaf, NvhN): 2-9, met de VVV-makers. Wikipedia: 2-8 | nader zoeken: één herkomst (LD zoeken) |
+| O30 | 7-8-1988 | Loenermark – VVV 2-8 | 2-8 | alleen PB (Trouw, Telegraaf, NvhN): 2-9, met de VVV-makers. Wikipedia: 2-7 (correctie 25-12-2026; eerder stond hier 2-8) | nader zoeken: één herkomst (LD zoeken) |
 | O36 | 1-8-1995 | FC Dordrecht – VVV 4-0 | uit | AD (aankondiging): VVV – Dordrecht '90 in Wanssum, 19.00 uur; geen uitslag | nader zoeken: steunt de datum, niet uit/thuis |
 | O31, O33 | 1991, 1992 | Go Ahead Eagles – VVV; VVV – Roda JC | – | AD 27-7-1991 en LD 27-7-1992 noemen het duel, zonder uitslag | blijven op de zoeklijst |

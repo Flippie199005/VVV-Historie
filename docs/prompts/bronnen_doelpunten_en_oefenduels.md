@@ -9,7 +9,9 @@ onafhankelijke bron.
 
 ## Eerst zoeken (stand 24-12-2026)
 
-Zoek deze 20 duels eerst. De rest van de lijst komt daarna. Geef per duel de bron of bronnen die de vraag beantwoorden, in het antwoordformaat hieronder (deel 1 of deel 2). De nummers blijven gelijk.
+**Uitzetten gaat sinds 25-12-2026 met [`restonderzoek.md`](restonderzoek.md).** Deze prompt blijft het register van de vaste ID's (D001-D660, O01-O49, M01-M17); M15 = FC Eindhoven – VVV 22-8-2008, M16 = VVV – Helmond Sport 23-8-2013, M17 = VVV – TOP Oss 19-8-2016.
+
+Zoek deze 19 duels eerst (D310 is op 25-12-2026 besloten). De rest van de lijst komt daarna. Geef per duel de bron of bronnen die de vraag beantwoorden, in het antwoordformaat hieronder (deel 1 of deel 2). De nummers blijven gelijk.
 
 | ID | Datum | Duel | Vraag |
 |---|---|---|---|
@@ -19,7 +21,6 @@ Zoek deze 20 duels eerst. De rest van de lijst komt daarna. Geef per duel de bro
 | D261 | 5-2-1994 | VVV – FC Groningen 1-3 | Was de 0-2 van Roossien (41') een strafschop? De persbureau-kranten noemen geen strafschop, voetbalarchieven.nl wel. |
 | D270 | 17-9-1994 | VVV – FC Eindhoven 5-1 | Was de 3-1 van Corneille (60') een strafschop? Tot nu toe zeggen alleen persbureau-kranten dat. |
 | D290 | 11-3-1995 | VVV – AZ 0-4 | Was de 0-1 (16') een eigen doelpunt van Spee of een doelpunt van Kooyman? Tot nu toe noemen alleen persbureau-kranten Kooyman. |
-| D310 | 28-10-1995 | VVV – Heracles Almelo 3-2 | Wie maakte de 1-1 voor VVV (8')? Voetbalarchieven.nl geeft Gerald Sibon; bij ons staat Klaas Vink, maar die speelde voor Heracles. Was de 2-1 van Sibon een strafschop? |
 | D441 | 11-12-1999 | SC Veendam – VVV 1-5 | Was de 1-5 van Michael Evans (87') een strafschop? Alleen voetbalarchieven.nl zegt dat. |
 | D459 | 19-8-2000 | VVV – FC Volendam 1-2 | Was de 1-2 van Maurice Graef (90') een strafschop? Alleen voetbalarchieven.nl zegt dat. |
 | D491 | 26-5-2001 | VVV – PEC Zwolle 0-3 | Was de 0-1 van Wijnands (54') een strafschop? Alleen voetbalarchieven.nl zegt dat. |
@@ -31,12 +32,12 @@ Zoek deze 20 duels eerst. De rest van de lijst komt daarna. Geef per duel de bro
 | O10 | 3 of 4-8-1974 | FC VVV – Leicester City 1-3 | Op welke dag werd gespeeld, zaterdag 3 of zondag 4 augustus? Zoek een aankondiging of een verslag dat de dag noemt. |
 | O13 | 29-7-1978 | MVV – FC VVV 1-1 | Waar werd gespeeld? Het Limburgsch Dagblad noemt Sevenum; een tweede bron is nodig. |
 | O20 | 8-9-1981 | FC VVV – RFC 2-3 | Waar werd gespeeld? Het Limburgsch Dagblad noemt Kessel; een tweede bron is nodig. |
-| O30 | 7-8-1988 | Loenermark – VVV | Was de uitslag 2-8 of 2-9? Persbureau-kranten geven 2-9, Wikipedia 2-8. Zoek vooral het Limburgsch Dagblad of de Stentor/Apeldoornse Courant. |
+| O30 | 7-8-1988 | Loenermark – VVV | Was de uitslag 2-7, 2-8 of 2-9? Persbureau-kranten geven 2-9, Wikipedia 2-7 (correctie 25-12-2026: hier stond eerder 2-8). Zoek vooral het Limburgsch Dagblad of de Stentor/Apeldoornse Courant. |
 | O36 | 1-8-1995 | FC Dordrecht – VVV 4-0 | Wat was de uitslag, en wie speelde thuis? Het Algemeen Dagblad kondigde VVV – Dordrecht '90 aan in Wanssum. |
 
 ### Minuten zonder bron buiten het clubarchief (stand 25-12-2026)
 
-Bij deze 23 duels staat de minuut van 60 doelpunten alleen in het clubarchief. Geen andere bron (krant, Transfermarkt,
+Bij deze 22 duels staat de minuut van 58 doelpunten alleen in het clubarchief. Geen andere bron (krant, Transfermarkt,
 voetbal.com, Wikipedia of voetbalarchieven.nl) geeft dezelfde minuut of een minuut die er hoogstens één van afwijkt. Geeft een
 andere bron een andere minuut, dan staat die erachter. Zoek per doelpunt de minuut in een verslag. Duels die niet in de lijst
 D001-D660 staan, hebben een nummer M01-M14; geef die in het antwoord in hetzelfde formaat als deel 1.
@@ -57,7 +58,6 @@ D001-D660 staan, hebben een nummer M01-M14; geef die in het antwoord in hetzelfd
 | D243 | 12-4-1993 | VVV – AZ 4-1 (competitie) | Linger 59' (tegenstander) |
 | D248 | 16-5-1993 | VVV – RBC Roosendaal 4-1 (competitie) | Mike But 74' (tegenstander) (Transfermarkt: 72') |
 | M09 | 30-8-1995 | TOP Oss – VVV 1-5 (beker) | Van de Heuvel 69' (tegenstander) |
-| D310 | 28-10-1995 | VVV – Heracles Almelo 3-2 (competitie) | Klaas Vink 8'; Gerald Sibon 43' (Transfermarkt: 8') |
 | D317 | 20-1-1996 | VVV – PEC Zwolle 1-1 (competitie) | Roger Polman 41' |
 | M10 | 18-9-1996 | VVV – BVV 4-0 (beker) | Maurice Rayer 36'; Edgar van der Roer 62'; Milko Pieren 74'; Edgar van der Roer 82' |
 | D338 | 26-10-1996 | VVV – FC Eindhoven 2-1 (competitie) | Maurice Hofman 14' (Transfermarkt: 12'); Kurt Thysbaert 44' (tegenstander) (Transfermarkt: 41') |

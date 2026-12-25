@@ -17943,5 +17943,106 @@
   "gf": 1,
   "ga": 0,
   "_uitslag_bron": "Uitslag 1-0 volgens Limburgsch Dagblad, Leeuwarder Courant en De Telegraaf 27-7-1972 en Wikipedia (besluit Dave 24-12-2026); was 4-0 (alleen clubarchief)"
+ },
+ "1995-10-28|Heracles Almelo": {
+  "_ev_besluit_voor": [
+   {
+    "m": "3",
+    "p": "Klaas Vink",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "8",
+    "p": "Klaas Vink",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1
+   },
+   {
+    "m": "43",
+    "s": [
+     2,
+     1
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Gerald Sibon"
+   },
+   {
+    "m": "60",
+    "p": "Hendrie Krüzen",
+    "s": [
+     2,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "90",
+    "p": "Hendrie Krüzen",
+    "s": [
+     3,
+     2
+    ],
+    "f": "ed",
+    "v": 1
+   }
+  ],
+  "ev": [
+   {
+    "m": "3",
+    "p": "Klaas Vink",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "8",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Gerald Sibon"
+   },
+   {
+    "m": "43",
+    "s": [
+     2,
+     1
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Gerald Sibon"
+   },
+   {
+    "m": "60",
+    "p": "Hendrie Krüzen",
+    "s": [
+     2,
+     2
+    ],
+    "v": 0
+   },
+   {
+    "m": "90",
+    "p": "Hendrie Krüzen",
+    "s": [
+     3,
+     2
+    ],
+    "f": "ed",
+    "v": 1
+   }
+  ],
+  "_ev_besluit": "D310: 1-1 (8') Gerald Sibon volgens Transfermarkt en voetbalarchieven.nl (besluit Dave 25-12-2026); was Klaas Vink, die voor Heracles speelde"
  }
 }
