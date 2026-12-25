@@ -8,6 +8,45 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Clubarchief (oude historiesite) als bron per gegeven geschrapt waar een andere bron staat (besluit Dave 25-12-2026).** Dit is
+  een regel in `build_data.py` (`_ca_gedekt`). De bron "Clubarchief VVV-Venlo (historiesite)" vervalt voor een veld zodra een andere
+  vastgelegde bron precies dat gegeven bevestigt, zonder eigen verschil daarin. Wordt later een bron vastgelegd, dan vervalt het
+  clubarchief vanzelf. Amateurduels vallen hier buiten (rol B, één bron genoeg).
+  - **Wanneer telt een veld als gedekt:**
+    - uitslag: een bron met dezelfde uitslag, thuis/uit en datum. Wikipedia telt alleen als die op dezelfde datum is gekoppeld.
+    - doelpunten: de hele doelpuntenlijst van beide ploegen met minuten moet gelijk zijn. Dat kan op drie manieren:
+      - Wikipedia, strikt vergeleken op maker, minuut en strafschop/e.d.;
+      - voetbal.com (`wf.txt`), op maker en minuut, en alleen bij duels zonder strafschop of eigen doelpunt, omdat voetbal.com
+        die niet aangeeft;
+      - een bron in `wedstrijd_bronnen.json` met `minuten: true`. Die markering staat nu bij 567 krantenbronnen uit het antwoord
+        van 24-12, waarvan de lijst gelijk is aan de site.
+      - Daarnaast mag er geen open verschil zijn in makers of strafschoppen.
+  - **Resultaat per veld, profduels en oefenduels** (vóór de vergelijking met Transfermarkt):
+    - doelpunten: 1485 duels; bij 756 vervalt het clubarchief, bij 729 blijft het. Daarvan 699 omdat de minuten nergens anders
+      gelijk staan, en 30 met een open verschil in makers of strafschop.
+    - uitslag van oefenduels: 1003; vervalt bij 950, blijft bij 53.
+    - opstelling: 9; vervalt bij 7, blijft bij 2 (HVC – FC VVV 21-1-1968 en één nacompetitieduel).
+    - toeschouwers: vervalt bij alle 5. Uitslag van een officieel duel: vervalt bij 1.
+    - Per duel: bij 1707 is het clubarchief weg, bij 8 beperkt tot de niet-gedekte velden en bij 775 ongewijzigd.
+  - **Personen:** bij 41 van de 49 is de bron van de overlijdensdatum (`ds` "historiesite") vervangen door de eerste bron uit
+    `persoonsbronnen.json` met dezelfde datum. Bij 8 blijft "historiesite": er is geen andere bron. In `club.txt` staat het
+    clubarchief alleen nog bij de functies 1998-99 (bestuur & management); daarvoor is er geen andere bron, dus het blijft.
+  - **Clubnamen:** de drie regels "historiesite VVV-Venlo – door de jaren heen" zijn weg uit `clubnamen.json`; de andere bronnen
+    dekken naam en jaren.
+  - **Gecontroleerd:** in `data.json` veranderen alleen `bronnenlijst`, `broncontrole`, `ds` (41 spelers) en de bronnen bij
+    `clubnamen`. `stats.json` is gelijk op `generated` na, `week.json` op `gebouwd_met` na. CONTROLE.md en SEIZOENSTATUS.md zijn
+    ongewijzigd; die telden het clubarchief al niet mee.
+  - **Herkomst intern:** `hist_all.txt` (en `fr_site.txt`) blijven de bouwbasis van wedstrijden, opstellingen en doelpunten. Die
+    lijsten komen van de oude historiesite. Waar geen andere bron een gegeven bevestigt, rust het daar dus nog op.
+  - **Test:** in `pipeline/test_claude.js` verwacht de test voor 1976-08-07 nu "Uitslag: 4 bronnen" (was 5, met het clubarchief).
+  - **Gevolg voor de weergave (D):**
+    - De bronchips tellen het clubarchief niet meer mee. Bij 842 duels gaat "Uitslag" van 2 naar 1 bron ("!"), vooral oefenduels
+      met alleen Wikipedia.
+    - Bij 442 duels gaat "Doelpunten" van 2 of meer naar 1.
+    - Bij 843 duels staat nog maar één bron in het bronvak (704 oefenduels met alleen Wikipedia).
+    - Het bronvak wordt nergens leeg.
+    - De filter "Uitslag nog niet door twee bronnen bevestigd" vindt deze duels nu ook. Dat klopt met de regel (de oude site telt
+      niet), maar het is nieuw zichtbaar.
 - **Besluit Dave 24-12-2026 verwerkt ("Ja alles advies overnemen mag"), uit `docs/antwoorden/VOORLEGGEN.md`.** Bron en "besluit Dave
   24-12-2026" staan bij elke wijziging. Het gaat om `match_fix.json` (`_ev_besluit`, `_ev_besluit_voor`, `_lu_besluit`, `_uitslag_bron`),
   `wedstrijd_bronnen.json` (velden, verschillen en beoordelingen bijgewerkt) en `stadions.json`.
@@ -981,6 +1020,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **D – bronchips na het schrappen van het clubarchief (25-12-2026):** `broncontrole.uitslag` en `.doelpunten` tellen het clubarchief
+  niet meer mee. Bij 842 duels (vooral oefenduels met alleen Wikipedia) toont de chip nu "1 bron", en de filter "Uitslag nog niet door
+  twee bronnen bevestigd" vindt ze. Graag beslissen of oefenduels een eigen tekst krijgen. `app.js` en `logic.js` noemen nog
+  "historiesite" in commentaar en in het opbouwen van het oude adres (regel 359); dat is aan D.
 - **C – bronnen per persoonsgegeven tonen:** `pipeline/persoonsbronnen.json` (rol A, 24-12-2026) geeft per persoons-ID en per veld
   (`b`, `gp`, `dd`, `dp`, `fn`, `l`, bij clubmensen `seizoenen`) de bronnen buiten de oude site (`[{naam, link?}]`). Voorstel: een nieuw veld
   `pbronnen` (`{veld: [bronnaam]}`) bij `players` en `staff` in data.json, en in CONTROLE/SEIZOENSTATUS een telling "persoonsgegevens met

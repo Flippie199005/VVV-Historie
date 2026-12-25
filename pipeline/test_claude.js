@@ -239,7 +239,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    await go(nw,'#/seizoen/1988-1989/nacompetitie');ok(!/Nacompetitie/.test([...nw.document.querySelectorAll('nav.tabs a')].map(a=>a.textContent).join()),'seizoen zonder nacompetitie: geen tab')}
   // bronnen per wedstrijd (bronnenlijst / broncontrole)
   {const DM=JSON.parse(files['data.json']).matches;await go(nw,'#/wedstrijd/1976-08-07');const pn=nw.document.querySelector('.panel.bronnen');
-   ok(pn&&/Uitslag: 5 bronnen/.test(pn.textContent)&&/Verschillen tussen bronnen/.test(pn.textContent)&&/site: 20\.000/.test(pn.textContent),'wedstrijd 1976-08-07: bronnen, telling en verschillen');
+   ok(pn&&/Uitslag: 4 bronnen/.test(pn.textContent)&&/Verschillen tussen bronnen/.test(pn.textContent)&&/site: 20\.000/.test(pn.textContent),'wedstrijd 1976-08-07: bronnen, telling en verschillen');
    const kb=pn&&pn.querySelector('button[data-beeld="b1014"]');ok(!!kb,'krantenknipsel als bron opent het beeld');if(kb){kb.click();ok(/b1014|knipsel/i.test(nw.document.querySelector('#viewerbody').innerHTML),'viewer opent knipsel')}
    await go(nw,'#/wedstrijd/2026-12-04');ok(!/Nog alleen uit het clubarchief/.test(txt(nw,'#main'))&&/Transfermarkt/.test(txt(nw,'#main')),'recent duel: uitslag uit Transfermarkt, niet uit het clubarchief');
    const nv=DM.filter(m=>(m.broncontrole||{}).verschillen>0).length;await go(nw,'#/wedstrijden');const sel=[...nw.document.querySelectorAll('select')].find(x=>[...x.options].some(o=>o.value==='v'&&/verschillen/.test(o.textContent)));
