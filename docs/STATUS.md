@@ -8,6 +8,67 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Doelpuntminuten vergeleken met Transfermarkt (Dave 25-12-2026: "zoek de doelpunt minuten").** `pipeline/tm.txt` is per
+  doelpunt vergeleken: maker, ploeg en minuut, met beide datumvormen. Minuten als 121.27 zijn ongeldig en tellen niet.
+  - **Vastgelegd:** Transfermarkt staat in `wedstrijd_bronnen.json` (met `aanvullen: true`, bij de Transfermarkt-regel die er al
+    stond) bij 731 duels waar een doelpuntgegeven nog op het clubarchief rustte, of waar op 24-12 een minuut is gewijzigd.
+    - 495 duels: hele lijst gelijk (`minuten: true`);
+    - 223 duels: andere minuten;
+    - 13 duels: makers of volgorde anders.
+    - Niet vergeleken: 20 waar Transfermarkt geen doelpunten geeft, 12 zonder eenduidig duel bij Transfermarkt op die datum, en 6
+      waar uitslag of thuis/uit anders is.
+  - **Is Transfermarkt onafhankelijk?** Onze doelpunten bij deze duels komen uit de lijst van de oude site (`src.ev` "site"), niet
+    uit `tm.txt`. Alleen de duels met `src.ev` "TM" of "TM+VB" komen uit Transfermarkt; die vallen hier buiten. Over alle 1407 duels
+    met dezelfde makers is de hele lijst bij 1083 gelijk aan die van de oude site. Bij 322 doelpunten wijkt Transfermarkt één minuut
+    af, vaak in dezelfde richting. Dat wijst op een eigen telling, maar of de oude site Transfermarkt ooit heeft overgenomen (of
+    andersom), is niet te bewijzen.
+  - **Beoordeling:**
+    - 1 minuut verschil: beoordeeld volgens de regel doelpuntminuten. Dat geldt voor 166 duels; ook 8 andere bronnen met hetzelfde
+      verschil van 1 minuut zijn beoordeeld.
+    - Meer dan 1 minuut, alleen Transfermarkt wijkt af: beoordeeld als "site houdt voorlopig het clubarchief" (11 duels). Die staan
+      in de doelpuntenprompt onder Eerst zoeken.
+    - Op 24-12 gewijzigde minuut waar Transfermarkt de oude geeft: beoordeeld met die uitleg. Er is geen geval waar Transfermarkt
+      én voetbal.com de oude minuut geven.
+    - D243: Transfermarkt noemt Hasselbaink. Dat is beoordeeld met het besluit van 24-12 (Linger).
+  - **Open (CONTROLE, bronnen die afwijken 263 → 290), ligt bij Dave:**
+    - **Makers anders bij Transfermarkt (12 duels):**
+      - D055 (volgorde Groningen-makers);
+      - M09 (TOP Oss 30-8-1995: Transfermarkt zonder Van de Heuvel);
+      - D310 (Sibon 8', ook bij voetbalarchieven.nl);
+      - D317 (Sinkgraven, eigen doelpunt?, ook bij voetbalarchieven.nl);
+      - D364 (Nico van der Meer 57');
+      - D399 (eerst Pieren, ook bij voetbalarchieven.nl; voetbal.com steunt ons);
+      - D441 (Rorije 70');
+      - D444 (Leferink, ook bij voetbalarchieven.nl; voetbal.com steunt ons);
+      - D538 (eerst Cairo, ook bij voetbalarchieven.nl);
+      - FC Eindhoven 22-8-2008 (volgorde);
+      - Helmond Sport 23-8-2013 (Jannenga);
+      - TOP Oss 19-8-2016 (Opoku).
+    - **Twee bronnen met een andere minuut (Transfermarkt plus Wikipedia, RSSSF of voetbal.com), 7 duels:**
+      - Roda JC 26-4-1988;
+      - Spijkenisse 13-10-1990;
+      - FC Dordrecht 25-5-1991 (Graef 70');
+      - Panningen 20-8-1994;
+      - Haarlem 9-4-2004;
+      - TOP Oss 20-2-2009 (Calabro 65');
+      - De Graafschap 13-9-2013 (Parzyszek 7' en 66').
+      - Niet gewijzigd: de opdracht vraagt twee bronnen buiten Transfermarkt en het clubarchief, en Wikipedia kan Transfermarkt
+        volgen.
+  - **Zwak bewijs bij de wijzigingen van 24-12:**
+    - één krant: D005 (2 minuten) en D042;
+    - Limburgsch Dagblad plus één OCR-krant: D007;
+    - alleen OCR-kranten van dezelfde dag, waarschijnlijk één persbureauverslag: D161 en D167;
+    - alleen RSSSF: D642 en D655 (1 minuut).
+  - **Schrapregel opnieuw gedraaid:** het clubarchief vervalt nu voor de doelpunten van 1223 van de 1485 duels (was 756). Bij 262
+    blijft het staan.
+  - **Wat er nog op de oude site rust:** van de doelpunten in die 262 duels hebben 794 een minuut die een andere bron bevestigt en
+    168 een minuut die er hoogstens één afwijkt. 60 doelpunten in 23 duels hebben geen bron buiten het clubarchief: D025, D113,
+    D236, D243, D248, D310, D317, D338, D407 en M01-M14 (bekerduels, nacompetitie en een paar competitieduels buiten de
+    D-lijst). Die staan in de doelpuntenprompt onder Eerst zoeken.
+  - **Nieuwe prompt:** `docs/prompts/opstelling_en_personen.md` (OP1 en de personen zonder enige bron). Die staat in OVERZICHT als
+    eerste om uit te zetten; `personen_andere_bron.md` blijft voor de tweede bron.
+  - **Gecontroleerd:** de waarden in `data.json` zijn gelijk (alleen `bronnenlijst` en `broncontrole` veranderen), en `stats.json`
+    is gelijk op `generated` na.
 - **Clubarchief (oude historiesite) als bron per gegeven geschrapt waar een andere bron staat (besluit Dave 25-12-2026).** Dit is
   een regel in `build_data.py` (`_ca_gedekt`). De bron "Clubarchief VVV-Venlo (historiesite)" vervalt voor een veld zodra een andere
   vastgelegde bron precies dat gegeven bevestigt, zonder eigen verschil daarin. Wordt later een bron vastgelegd, dan vervalt het
@@ -98,8 +159,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     - Bij elk punt staat een advies.
     - Het zijn verschillen in `wedstrijd_bronnen.json`; ze staan dus in CONTROLE (bronnen die afwijken: 93 → 346).
   - **85 doelpuntminuten gewijzigd, in 49 duels** (`pipeline/match_fix.json`, met `_minuten_ev_voor` en `_minuten_bron`). Regel: twee
-    onafhankelijke herkomsten geven dezelfde andere minuut, en geen even sterke bron steunt de onze. Voetbal.com uit de repo telt mee als
-    herkomst, voor en tegen.
+    onafhankelijke herkomsten geven dezelfde andere minuut. Voetbal.com uit de repo telt mee als herkomst, voor en tegen.
+    **Correctie 25-12-2026:** eerder stond hier "en geen even sterke bron steunt de onze". Dat klopt niet. Transfermarkt (`tm.txt`)
+    was toen niet vergeleken. Van de 91 gewijzigde minuten (de 85, plus die van D005, D007 en D113) geeft Transfermarkt bij 70 de
+    oude minuut en bij 14 de nieuwe. De regel staat de wijziging toe, dus ze blijft staan; Transfermarkt staat erbij als beoordeeld
+    verschil.
     - Niet gewijzigd: lijst A en de besloten duels (10), één herkomst (123, waarvan 76 alleen persbureau-kranten), voetbal.com met onze
       minuut (14 doelpunten), en onze minuut bij een andere bron genoemd (26 doelpunten).
     - Nog een open minuutverschil met 2+ herkomsten in 26 duels: D007, D066, D082, D093, D094, D096, D107, D112, D114, D118, D129, D135,

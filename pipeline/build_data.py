@@ -1712,6 +1712,15 @@ for _m in _d['matches']:
             _wb_gebruikt.add(_sl[0]); continue
         _link = _e.get('link') or (f"https://resolver.kb.nl/resolve?urn={_e['delpher']}" if _e.get('delpher') else None)
         _nm = _e['naam'] + (f" {_e['datum']}" if _e.get('datum') else '')
+        if _e.get('aanvullen') and _nm in _bl:   # aanvullen: velden en verschillen bij de bron die er al staat (bijv. Transfermarkt)
+            _oud = _bl[_nm]
+            _bl[_nm] = {k: v for k, v in {'naam': _nm, 'link': _link or _oud.get('link'),
+                                           'velden': list(dict.fromkeys((_oud.get('velden') or []) + _e.get('velden', []))),
+                                           'verschillen': ((_oud.get('verschillen') or []) + (_e.get('verschillen') or [])) or None,
+                                           'notitie': ' '.join(x for x in (_oud.get('notitie'), _e.get('notitie')) if x) or None,
+                                           'beoordeling': _oud.get('beoordeling'),
+                                           '_minuten': _e.get('minuten')}.items() if v}
+            _wb_gebruikt.add(_sl[0]); continue
         _bl.pop(_nm, None)
         _bl[_nm] = {k: v for k, v in {'naam': _nm, 'link': _link, 'velden': _e.get('velden', []),
                                        'verschillen': _e.get('verschillen'), 'notitie': _e.get('notitie'),

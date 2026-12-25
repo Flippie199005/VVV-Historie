@@ -34,6 +34,39 @@ Zoek deze 20 duels eerst. De rest van de lijst komt daarna. Geef per duel de bro
 | O30 | 7-8-1988 | Loenermark – VVV | Was de uitslag 2-8 of 2-9? Persbureau-kranten geven 2-9, Wikipedia 2-8. Zoek vooral het Limburgsch Dagblad of de Stentor/Apeldoornse Courant. |
 | O36 | 1-8-1995 | FC Dordrecht – VVV 4-0 | Wat was de uitslag, en wie speelde thuis? Het Algemeen Dagblad kondigde VVV – Dordrecht '90 aan in Wanssum. |
 
+### Minuten zonder bron buiten het clubarchief (stand 25-12-2026)
+
+Bij deze 23 duels staat de minuut van 60 doelpunten alleen in het clubarchief. Geen andere bron (krant, Transfermarkt,
+voetbal.com, Wikipedia of voetbalarchieven.nl) geeft dezelfde minuut of een minuut die er hoogstens één van afwijkt. Geeft een
+andere bron een andere minuut, dan staat die erachter. Zoek per doelpunt de minuut in een verslag. Duels die niet in de lijst
+D001-D660 staan, hebben een nummer M01-M14; geef die in het antwoord in hetzelfde formaat als deel 1.
+
+| ID | Datum | Duel | Doelpunten (onze minuut) |
+|---|---|---|---|
+| D025 | 16-3-1985 | SC Veendam – VVV 0-5 (competitie) | Mario Verlijsdonk 76' (Transfermarkt: 80'); Frank Verbeek 79' (Transfermarkt: 88') |
+| M01 | 12-10-1986 | VCV Zeeland – VVV 1-4 (beker) | Norbert Ringels 13'; Ron van Dam 27' (tegenstander); Frank Verbeek 62'; Remy Reynierse 80'; Frank Verbeek 82' |
+| M02 | 28-6-1987 | FC Twente – VVV 1-2 (nacompetitie) | John Lammers 75' (Transfermarkt: 73') |
+| M03 | 10-10-1987 | EDO – VVV 1-4 (beker) | Jos Luhukay 13'; Frank Berghuis 18'; John Lammers 50'; Van Berkel 78' (tegenstander); Jos Luhukay 81' |
+| M04 | 26-4-1988 | Roda JC Kerkrade – VVV 3-1 (beker) | Raymond Smeets 108' (tegenstander) (Transfermarkt: 99', voetbal.com: 99') |
+| D113 | 1-10-1988 | DOVO – VVV 3-5 (beker) | Jeroen Boere 2'; Gerrie Slagboom 20'; Selfhout 61' (tegenstander); Jos Luhukay 77'; Ronald Spelbos 80' (tegenstander) |
+| M05 | 15-10-1989 | FC Eindhoven – VVV 2-0 (competitie) | Peter Coumans 41' (tegenstander); Marc Scheepers 89' (tegenstander) |
+| M06 | 1-5-1991 | VVV – PEC Zwolle 5-0 (competitie) | Jeroen Boere 3'; Jeroen Boere 38'; Jos van Aerts 48'; Stefan Venetiaan 60'; Jay Driessen 87' |
+| M07 | 25-5-1991 | FC Dordrecht – VVV 1-1 (nacompetitie) | Maurice Graef 68' (Transfermarkt: 70') |
+| M08 | 5-1-1992 | Rheden – VVV 1-1 (beker) | Maurice Graef 95' (Transfermarkt: 99') |
+| D236 | 5-2-1993 | VVV – FC Emmen 6-0 (competitie) | Maurice Graef 26'; Jay Driessen 64' |
+| D243 | 12-4-1993 | VVV – AZ 4-1 (competitie) | Linger 59' (tegenstander) |
+| D248 | 16-5-1993 | VVV – RBC Roosendaal 4-1 (competitie) | Mike But 74' (tegenstander) (Transfermarkt: 72') |
+| M09 | 30-8-1995 | TOP Oss – VVV 1-5 (beker) | Van de Heuvel 69' (tegenstander) |
+| D310 | 28-10-1995 | VVV – Heracles Almelo 3-2 (competitie) | Klaas Vink 8'; Gerald Sibon 43' (Transfermarkt: 8') |
+| D317 | 20-1-1996 | VVV – PEC Zwolle 1-1 (competitie) | Roger Polman 41' |
+| M10 | 18-9-1996 | VVV – BVV 4-0 (beker) | Maurice Rayer 36'; Edgar van der Roer 62'; Milko Pieren 74'; Edgar van der Roer 82' |
+| D338 | 26-10-1996 | VVV – FC Eindhoven 2-1 (competitie) | Maurice Hofman 14' (Transfermarkt: 12'); Kurt Thysbaert 44' (tegenstander) (Transfermarkt: 41') |
+| M11 | 26-8-1998 | VVV – Gemert 9-1 (beker) | Milko Pieren 4'; Maurice Graef 5'; Milko Pieren 15'; Lennart Nederkoorn 31'; Lennart Nederkoorn 41'; Milko Pieren 49'; Michael Evans 57'; Rob Zegers 58'; Milko Pieren 72'; Fred Donkers 77' (tegenstander) |
+| D407 | 21-11-1998 | FC Volendam – VVV 0-2 (competitie) | Maurice Hofman 18' (Transfermarkt: 46'); Maurice Koenen 42' (Transfermarkt: 65') |
+| M12 | 26-9-2007 | Excelsior – VVV 3-2 (beker) | Jeffrey Altheer 13' (tegenstander); Kees Luijckx 19' (tegenstander); Paul Jans 65'; Sebastián Pardo 90' (tegenstander) |
+| M13 | 13-9-2013 | VVV – De Graafschap 0-4 (competitie) | Piotr Parzyszek 60' (tegenstander) (Transfermarkt: 66', voetbal.com: 67') |
+| M14 | 30-10-2019 | RKSV Groene Ster – VVV 2-2 (beker) | Thom Vluggen 66' (tegenstander) (Transfermarkt: 62') |
+
 ## Zo werk je
 1. Dit is te veel voor één keer. Werk per seizoen, in de volgorde van de lijst, met ongeveer 30 duels per ronde. Lever na elke
    ronde het JSON-bestand op, meld waar je bent gebleven en ga verder als ik "verder" zeg. Noem ik een seizoen of een reeks
