@@ -432,7 +432,7 @@ function pSeizoen(sn,tab){
   if(a)k.push(kpi(a.wedstrijden,`${(a.wedstrijden>1?$t("amateurduels ({0}, {1}){2}",[blk(a),dsl(a),b?$t(" · tellen apart"):'']):$t("amateurduel ({0}, {1}){2}",[blk(a),dsl(a),b?$t(" · tellen apart"):'']))}`));
   if(z.thuispubliek&&z.thuispubliek.gemiddeld)k.push(kpi(nf(z.thuispubliek.gemiddeld),$t("gemiddeld thuispubliek (competitie)")));
   const cn=(D.clubnamen||[]).find(c=>(c.seizoenen||[]).includes(sn));
-  const sub=`${cn?$t("Clubnaam: ")+esc(cn.naam)+' · ':''}${isAmS(sn)?$t("Amateurtijd · "):''}${esc(lvS(sn))}${coaches.length?(coaches.length>1?$t(" · Trainers"):$t(" · Trainer"))+': '+coaches.map(tlink).join(', '):''}${zv.length?' · '+(zv.length>1?$t("Voorzitters"):$t("Voorzitter"))+': '+zv.map(x=>idlink(x.id,x.naam)+(x.rol&&x.rol!=='voorzitter'?` <span class="muted">(${esc(x.rol)})</span>`:'')).join(', '):''}${z.oefenduels?` ${z.oefenduels>1?$t("· {0} oefenduels (tellen niet mee)",[z.oefenduels]):$t("· {0} oefenduel (telt niet mee)",[z.oefenduels])}`:''}`;
+  const sub=`${cn?$t("Clubnaam: ")+esc(cn.naam)+' · ':''}${isAmS(sn)?$t("Amateurtijd · "):''}${esc(lvS(sn))}${coaches.length?(coaches.length>1?$t(" · Trainers"):$t(" · Trainer"))+': '+coaches.map(tlink).join(', '):''}${zv.length?' · '+(zv.length>1?$t("Voorzitters"):$t("Voorzitter"))+': '+zv.map(x=>idlink(x.id,x.naam)+(x.rol&&x.rol!=='voorzitter'?` <span class="muted">(${esc($tv(x.rol))})</span>`:'')).join(', '):''}${z.oefenduels?` ${z.oefenduels>1?$t("· {0} oefenduels (tellen niet mee)",[z.oefenduels]):$t("· {0} oefenduel (telt niet mee)",[z.oefenduels])}`:''}`;
   let body='';
   if(tab==='selectie')body=selectieBody(sn);
   else if(tab==='nacompetitie')body=nacompBody(sn,NC);
@@ -501,7 +501,7 @@ function extraBody(sn,X){const isV=c=>/VVV/.test(c);
   ${(X.bronnen||[]).length?`<p class="small muted">${$t("Bronnen: {0}.",[X.bronnen.map(esc).join('; ')])}</p>`:''}`}
 /* stadion per wedstrijd (stats.json → stadion_per_wedstrijd[wid] = {st, naam?, afgeleid?, neutraal?}) */
 function stadionVan(m){const x=(SS().stadion_per_wedstrijd||{})[m.wid];if(!x)return '';const st=(SS().stadions||{})[x.st]||{};
-  const nm=x.naam||st.naam||x.st;return `<a href="${U.stadion(x.st)}">${esc(nm)}</a>${st.plaats?', '+esc(st.plaats):''}${x.neutraal?` <span class="small muted">${$t("(neutraal terrein)")}</span>`:''}${x.afgeleid?` <span class="small muted" title="${$t("Niet per wedstrijd bevestigd; afgeleid uit het thuisstadion van de thuisclub in die periode")}">${$t("(vermoedelijk)")}</span>`:''}`}
+  const nm=x.naam||st.naam||x.st;return `<a href="${U.stadion(x.st)}">${esc($tv(nm))}</a>${st.plaats?', '+esc(st.plaats):''}${x.neutraal?` <span class="small muted">${$t("(neutraal terrein)")}</span>`:''}${x.afgeleid?` <span class="small muted" title="${$t("Niet per wedstrijd bevestigd; afgeleid uit het thuisstadion van de thuisclub in die periode")}">${$t("(vermoedelijk)")}</span>`:''}`}
 function pWedstrijd(wid){
   const m=MID[wid];if(!m)return notFound();const id=m.id;const cs=m.s;
   const vvvName=m.n.split(' - ')[m.h?0:1];const home=m.h?vvvName:m.opp,away=m.h?m.opp:vvvName;
@@ -690,13 +690,13 @@ function loopbaan(id,S,st,ta){
   if(sp.length)rows.push({rol:$t("Speler"),s:sp});
   const tr=[...st.filter(s=>s.f==='T').flatMap(s=>s.s||[]),...((ta&&ta.seizoenen)||[])];
   if(tr.length)rows.push({rol:$t("Trainer"),s:tr});
-  for(const s of st.filter(s=>s.f!=='T'))for(const r of rollenVan(s))if(r.s.length)rows.push({rol:r.rol,s:r.s});
+  for(const s of st.filter(s=>s.f!=='T'))for(const r of rollenVan(s))if(r.s.length)rows.push({rol:$tv(r.rol),s:r.s});
   if(!rows.length||(rows.length<2&&!st.some(s=>s.f!=='T')))return '';
   const sz=y=>`${y}-${y+1}`;const stap=[];
   for(const r of rows){const yy=[...new Set(r.s.map(s=>+String(s).slice(0,4)))].sort((x,y)=>x-y);let cur=null;
     for(const y of yy){if(cur&&cur.tot===y-1)cur.tot=y;else stap.push(cur={rol:r.rol,van:y,tot:y})}}
   stap.sort((x,y)=>x.van-y.van||x.tot-y.tot);
-  return `<section class="sec"><h2>${$t("Loopbaan bij VVV")}</h2><ol class="tijdpad">${stap.map(x=>`<li><span class="tp-j">${x.van===x.tot?`seizoen ${sz(x.van)}`:`${sz(x.van)} t/m ${sz(x.tot)}`}</span> <span class="tp-r">${esc(x.rol[0].toUpperCase()+x.rol.slice(1))}</span></li>`).join('')}</ol></section>`}
+  return `<section class="sec"><h2>${$t("Loopbaan bij VVV")}</h2><ol class="tijdpad">${stap.map(x=>`<li><span class="tp-j">${x.van===x.tot?$t("seizoen {0}",[sz(x.van)]):$t("{0} t/m {1}",[sz(x.van),sz(x.tot)])}</span> <span class="tp-r">${esc(x.rol[0].toUpperCase()+x.rol.slice(1))}</span></li>`).join('')}</ol></section>`}
 function pPersoon(id){
   const x=PERS[id];if(!x)return notFound();const p=x.p,st=x.st;const t=x.t,ta=x.ta;const info=st.find(s=>s.f==='T')||st[0]||{};
   const S=SPL(id)||{};const B=S.betaald,A=S.amateur;
@@ -937,7 +937,7 @@ function oprichtingBody(){const o=D.oprichting;if(!o)return `<p class="empty">${
   const opr=o.oprichters||[];
   return `<section class="sec grid2"><div><h2>${esc(o.titel||$t("De oprichting van VVV"))}</h2><p class="lead">${esc(o.samenvatting||'')}</p></div>
    <div class="panel"><dl class="info"><dt>${$t("Datum")}</dt><dd>${fd(o.datum)}</dd>${o.plaats?`<dt>${$t("Plaats")}</dt><dd>${esc(o.plaats.naam)}${o.plaats.adres?', '+esc(o.plaats.adres):''} ${bronRefs(o.plaats.bronnen)}</dd>`:''}
-   ${(o.eerste_bestuur||[]).length?`<dt>${$t("Eerste bestuur")}</dt><dd>${o.eerste_bestuur.map(b=>`${esc(b.naam)} <span class="muted">(${esc(b.functie)})</span>`).join('<br>')} ${bronRefs(o.eerste_bestuur_bronnen)}</dd>`:''}</dl></div></section>
+   ${(o.eerste_bestuur||[]).length?`<dt>${$t("Eerste bestuur")}</dt><dd>${o.eerste_bestuur.map(b=>`${esc(b.naam)} <span class="muted">(${esc($tv(b.functie))})</span>`).join('<br>')} ${bronRefs(o.eerste_bestuur_bronnen)}</dd>`:''}</dl></div></section>
   ${(o.verhaal||[]).length?`<section class="sec"><h2>${$t("Het verhaal")}</h2><div class="verhaal">${o.verhaal.map(v=>`<article><h3>${esc(v.kop)}</h3><p>${esc(v.tekst)}</p>${bronRefs(v.bronnen)}</article>`).join('')}</div></section>`:''}
   ${opr.length?`<section class="sec"><h2>${$t("De oprichters")} <small class="muted">(${opr.length})</small></h2><div class="scroll"><table><thead><tr><th scope="col">${$t("Naam")}</th><th scope="col" class="hide-s">${$t("Naam in 1953")}</th><th scope="col">${$t("Woonplaats 1953")}</th><th scope="col">${$t("In leven in 1953")}</th><th scope="col" class="hide-s">${$t("Toelichting")}</th></tr></thead><tbody>${opr.map(x=>{const id=!x.koppeling_onzeker&&persoonOpNaam(x.naam);return `<tr><td>${id?`<a href="${U.person(id)}">${esc(x.naam)}</a>`:esc(x.naam)}</td><td class="hide-s small">${esc(x.naam_1953||'')}</td><td class="small">${esc(x.woonplaats_1953||'')}</td><td class="small">${x.in_leven_1953===true?$t("ja"):x.in_leven_1953===false?$t("nee"):`<span class="muted">${$t("onbekend")}</span>`}</td><td class="hide-s small">${esc(x.notitie||'')}</td></tr>`}).join('')}</tbody></table></div>${o.oprichters_notitie?`<p class="small muted">${esc(o.oprichters_notitie)} ${bronRefs(o.oprichters_bronnen)}</p>`:''}</section>`:''}
   ${(o.tijdlijn||[]).length?`<section class="sec"><h2>${$t("Tijdlijn van de beginjaren")}</h2><ol class="tlijn">${o.tijdlijn.map(x=>`<li><span class="td">${datumVrij(x.datum)}</span><span>${esc(x.tekst)} ${bronRefs(x.bronnen)}</span></li>`).join('')}</ol></section>`:''}
@@ -979,7 +979,7 @@ function kleurenBlok(){const K0=D.clubkleuren||[];if(!K0.length)return '';const 
 /* tijdlijn (stats.json → tijdlijn, beide tijdperken): filter op tijdperk en soort, bronnen zichtbaar */
 const TLS={oprichting:$t("Oprichting"),naam:$t("Naam"),club:$t("Club"),begin:$t("Begin"),stadion:$t("Stadion"),niveau:$t("Niveau"),promotie:'Promotie',degradatie:'Degradatie',prijs:$t("Prijs"),europa:$t("Europa"),record:$t("Record"),trainer:$t("Trainer"),jubileum:$t("Jubileum"),spelers:$t("Spelers"),bestuur:$t("Bestuur"),overig:$t("Overig")};
 function tlItem(x){const w=x.w&&MID[x.w];const st=x.stadion&&(SS().stadions||{})[x.stadion];
-  const extra=[x.id?idlink(x.id):'',(x.ids||[]).length?x.ids.map(i=>idlink(i)).join(', '):'',st?`<a href="${U.stadion(x.stadion)}">${esc(st.naam)}</a>`:''].filter(Boolean).join(' · ');
+  const extra=[x.id?idlink(x.id):'',(x.ids||[]).length?x.ids.map(i=>idlink(i)).join(', '):'',st?`<a href="${U.stadion(x.stadion)}">${esc($tv(st.naam))}</a>`:''].filter(Boolean).join(' · ');
   return `<li data-soort="${esc(x.soort)}" data-tp="${esc(x.tijdperk||'')}"${x.tijdperk==='A'?' class="am"':''}><span class="td">${datumVrij(x.d)}</span><span><span class="tag k">${esc(TLS[x.soort]||x.soort)}</span>${x.tijdperk==='A'?` <span class="tag k">${$t("amateurtijd")}</span>`:''} ${w?`<a href="${U.match(w)}">${esc(x.tekst)}</a>`:esc(x.tekst)}${x.zeker===false?` <span class="small muted">${$t("(niet zeker)")}</span>`:''}${extra?`<br><span class="small">${extra}</span>`:''}${x.notitie?`<br><span class="small muted">${esc(x.notitie)}</span>`:''}${(x.bronnen||[]).length?`<br><span class="small muted">${$t("Bron: {0}",[x.bronnen.map(esc).join('; ')])}</span>`:''}</span></li>`}
 function tijdlijnBody(){const TL=SS().tijdlijn||[];if(!TL.length)return `<p class="empty">${$t("Geen tijdlijn beschikbaar.")}</p>`;
   const soorten=[...new Set(TL.map(x=>x.soort))];
@@ -992,7 +992,7 @@ function tijdlijnBody(){const TL=SS().tijdlijn||[];if(!TL.length)return `<p clas
 const dKort=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)?fds(d):datumVrij(d);const perTxt=(van,tot)=>`${van?dKort(van):'?'} – ${tot?dKort(tot):'nu'}`;
 function stadionsBody(){const S2=Object.entries(SS().stadions||{});if(!S2.length)return `<p class="empty">${$t("Geen stadions bekend.")}</p>`;
   const isV=([,x])=>!!(x.thuisstadion_vvv||[]).length;
-  const rij=([id,x])=>{const b=x.betaald,a=x.amateur;return `<tr data-href="${U.stadion(id)}"><td><a href="${U.stadion(id)}">${esc(x.naam)}</a></td><td class="small">${esc(x.plaats||'')}</td><td class="small hide-s">${(x.thuisstadion_vvv||[]).map(p=>perTxt(p.van,p.tot)).join(', ')||(x.clubs||[]).map(esc).join(', ')}</td><td class="n">${b?nf(b.wedstrijden):''}</td><td class="n">${b?blk(b):''}</td><td class="n hide-s">${a?nf(a.wedstrijden):''}</td></tr>`};
+  const rij=([id,x])=>{const b=x.betaald,a=x.amateur;return `<tr data-href="${U.stadion(id)}"><td><a href="${U.stadion(id)}">${esc($tv(x.naam))}</a></td><td class="small">${esc(x.plaats||'')}</td><td class="small hide-s">${(x.thuisstadion_vvv||[]).map(p=>perTxt(p.van,p.tot)).join(', ')||(x.clubs||[]).map(esc).join(', ')}</td><td class="n">${b?nf(b.wedstrijden):''}</td><td class="n">${b?blk(b):''}</td><td class="n hide-s">${a?nf(a.wedstrijden):''}</td></tr>`};
   const sv=(x,b,k)=>x[b]&&x[b][k]!=null?x[b][k]:null;
   const tb=(L,id)=>sTable(id,{rows:L,row:rij,tie:(p,q)=>p[1].naam.localeCompare(q[1].naam),cols:[{k:'n',l:$t("Stadion"),key:([,x])=>x.naam},{k:'pl',l:$t("Plaats"),key:([,x])=>x.plaats||null},
     {k:'th',l:$t("Thuishaven"),c:'hide-s',key:([,x])=>(x.thuisstadion_vvv||[]).length?(x.thuisstadion_vvv[0].van||null):((x.clubs||[]).join(', ')||null)},{k:'b',l:$t("Duels betaald"),c:'n',key:([,x])=>sv(x,'betaald','wedstrijden'),d:-1},{k:'W',l:$t("W-G-V"),c:'n',key:([,x])=>sv(x,'betaald','W'),d:-1},{k:'a',l:$t("Amateur"),c:'n hide-s',key:([,x])=>sv(x,'amateur','wedstrijden'),d:-1}]});
@@ -1002,7 +1002,7 @@ function pStadion(id){const x=(SS().stadions||{})[id];if(!x)return notFound();
   const SPW=SS().stadion_per_wedstrijd||{};const ms=M.filter(m=>SPW[m.wid]&&SPW[m.wid].st===id);
   const blok=(b,l)=>b?`<div class="panel"><h3>${l}</h3><div class="kpis light">${kpi(nf(b.wedstrijden),$t("officiële duels"))}${kpi(blk(b),$t("W-G-V"))}${kpi(dsl(b),$t("doelsaldo"))}${b.thuis!=null?kpi(`${b.thuis} / ${b.uit}`,$t("thuis / uit")):''}</div>${nsNoot(b)}<dl class="info">${b.eerste?`<dt>${$t("Eerste duel")}</dt><dd>${wref(b.eerste)} (${fds(b.eerste.d)})</dd>`:''}${b.laatste?`<dt>${$t("Laatste duel")}</dt><dd>${wref(b.laatste)} (${fds(b.laatste.d)})</dd>`:''}${b.meeste_publiek?`<dt>${$t("Meeste publiek")}</dt><dd>${$t("{0} · {1} toeschouwers ({2})",[wref(b.meeste_publiek),nf(b.meeste_publiek.a),fds(b.meeste_publiek.d)])}</dd>`:''}</dl></div>`:'';
   const sub=[x.plaats?esc(x.plaats):'',x.geopend?$t("geopend ")+fds(x.geopend):'',x.gesloten?$t("gesloten ")+fds(x.gesloten):''].filter(Boolean).join(' · ');
-  return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/vvv/stadions">${$t("Stadions")}</a></p><h1 tabindex="-1">${esc(x.naam)}</h1>${sub?`<p class="sub">${sub}</p>`:''}${(x.thuisstadion_vvv||[]).length?`<p class="labels"><span class="tag">${$t("Thuisstadion van VVV")}</span> ${x.thuisstadion_vvv.map(p=>esc(perTxt(p.van,p.tot))).join(', ')}</p>`:''}${(x.clubs||[]).length?`<p class="small">${$t("Thuishaven van {0}",[x.clubs.map(clink).join(', ')])}</p>`:''}</div></section>
+  return `<section class="hero"><div class="wrap"><p class="crumb"><a href="#/vvv/stadions">${$t("Stadions")}</a></p><h1 tabindex="-1">${esc($tv(x.naam))}</h1>${sub?`<p class="sub">${sub}</p>`:''}${(x.thuisstadion_vvv||[]).length?`<p class="labels"><span class="tag">${$t("Thuisstadion van VVV")}</span> ${x.thuisstadion_vvv.map(p=>esc(perTxt(p.van,p.tot))).join(', ')}</p>`:''}${(x.clubs||[]).length?`<p class="small">${$t("Thuishaven van {0}",[x.clubs.map(clink).join(', ')])}</p>`:''}</div></section>
   <div class="wrap">${(x.namen||[]).length?`<section class="sec"><h2>${$t("Namen door de jaren")}</h2><ul class="list dated">${x.namen.map(n=>`<li><span class="small nw">${esc(perTxt(n.van,n.tot))}</span><span>${esc(n.naam)}</span></li>`).join('')}</ul></section>`:''}
   <section class="sec grid2">${blok(x.betaald,$t("Betaald voetbal"))}${blok(x.amateur,$t("Amateurtijd"))}</section>${x.oefenduels?`<p class="small muted">${(x.oefenduels>1?$t("Daarnaast {0} oefenduels (tellen niet mee).",[x.oefenduels]):$t("Daarnaast {0} oefenduel (tellen niet mee).",[x.oefenduels]))}</p>`:''}
   ${x.notitie?`<p>${esc(x.notitie)}</p>`:''}${(x.bronnen||[]).length?`<p class="small muted">${$t("Bron: {0}",[x.bronnen.map(esc).join('; ')])}</p>`:''}${x.uit_wedstrijddata?`<p class="small muted">${$t("Alleen bekend uit de wedstrijdgegevens; nog niet in het stadionregister.")}</p>`:''}
@@ -1073,7 +1073,7 @@ function vLink(t,id,lab){id=String(id).trim();
   if(t==='p'){const x=PERS[id];return x?`<a href="${U.person(id)}">${esc(lab||x.n)}</a>`:esc(lab||id)}
   if(t==='s')return allSeasons().includes(id)?`<a href="${U.season(id)}">${esc(lab||id)}</a>`:esc(lab||id);
   if(t==='c')return TEG(id)?`<a href="${U.club(id)}">${esc(lab||id)}</a>`:esc(lab||id);
-  if(t==='st'){const s=(SS().stadions||{})[id];return s?`<a href="${U.stadion(id)}">${esc(lab||s.naam)}</a>`:esc(lab||id)}
+  if(t==='st'){const s=(SS().stadions||{})[id];return s?`<a href="${U.stadion(id)}">${esc(lab||$tv(s.naam))}</a>`:esc(lab||id)}
   return esc(lab||id)}
 function vInline(s){return esc(s).replace(/\s?\[(\d{1,2})\](?!\])/g,(a,n)=>`<sup class="vnoot"><button type="button" data-vb="${n}" aria-label="${$t("Bron {0}",[n])}">${n}</button></sup>`).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[\[(w|p|s|c|st):([^\]|]+)(?:\|([^\]]+))?\]\]/g,(a,t,id,lab)=>vLink(t,id.replace(/&#39;/g,"'").replace(/&amp;/g,'&'),lab&&lab.replace(/&#39;/g,"'").replace(/&amp;/g,'&')))}
 function vBeeld(x,id){const b=BV(id),cap=x&&x.beeldbijschriften&&x.beeldbijschriften[id];return b&&cap?{...b,cap}:b}
@@ -1123,7 +1123,7 @@ function pVerhaal(id){const x=VERH.find(v=>v.id===id);if(!x)return notFound();
   /* kantlijn: kerncijfers uit stats.json van de koppelingen */
   const side=[];
   for(const s of x.seizoenen||[]){const z=SZN(s);if(z&&z.betaald)side.push(`<div class="panel"><h3>${$t("Seizoen")} <a href="${U.season(s)}">${esc(s)}</a></h3><p>${esc(lvS(s))}${z.plek?` ${$t("· {0}e van {1}",[esc(z.plek.plaats),z.plek.van])}`:''}</p><p>${$t("{0} officiële duels · {1} · {2}",[z.betaald.wedstrijden,blk(z.betaald),dsl(z.betaald)])}</p>${labTags(labS(s))}</div>`)}
-  for(const s of x.stadions||[]){const st=(SS().stadions||{})[s];if(st)side.push(`<div class="panel"><h3><a href="${U.stadion(s)}">${esc(st.naam)}</a></h3><p>${esc(st.plaats||'')}${(st.thuisstadion_vvv||[]).length?$t(" · thuisstadion van VVV"):''}</p>${st.betaald?`<p>${$t("Betaald voetbal: {0} officiële duels ({1})",[nf(st.betaald.wedstrijden),blk(st.betaald)])}</p>`:''}${st.amateur?`<p>${$t("Amateurtijd: {0} officiële duels ({1})",[nf(st.amateur.wedstrijden),blk(st.amateur)])}</p>`:''}</div>`)}
+  for(const s of x.stadions||[]){const st=(SS().stadions||{})[s];if(st)side.push(`<div class="panel"><h3><a href="${U.stadion(s)}">${esc($tv(st.naam))}</a></h3><p>${esc(st.plaats||'')}${(st.thuisstadion_vvv||[]).length?$t(" · thuisstadion van VVV"):''}</p>${st.betaald?`<p>${$t("Betaald voetbal: {0} officiële duels ({1})",[nf(st.betaald.wedstrijden),blk(st.betaald)])}</p>`:''}${st.amateur?`<p>${$t("Amateurtijd: {0} officiële duels ({1})",[nf(st.amateur.wedstrijden),blk(st.amateur)])}</p>`:''}</div>`)}
   if(ms.length===1){const m=ms[0];side.push(`<div class="panel"><h3>${$t("De wedstrijd")}</h3><p>${mlink(m,m.n+' '+sc(m))}</p><p class="small">${fd(m.d)} · ${esc(soortTxt(m))}${m.zonder_publiek?' · '+esc(zpTxt(m)):m.besloten?' · '+$t("besloten"):m.a?' · '+nf(m.a)+$t(" toeschouwers"):''}${m.tr?$t(" · trainer ")+esc(m.tr):''}</p></div>`)}
   const meta=[x.auteur?$t("Door ")+esc(x.auteur):'',x.gepubliceerd?$t("geplaatst ")+fds(x.gepubliceerd):'',x.bijgewerkt?$t("bijgewerkt ")+fds(x.bijgewerkt):''].filter(Boolean).join(' · ');
   const ander=VERH.filter(v=>v.id!==x.id&&!v.concept).slice(0,3);

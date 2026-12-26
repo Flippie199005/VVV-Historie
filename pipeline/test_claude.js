@@ -479,6 +479,23 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    keys.add(d.title);keys.add(d.querySelector('meta[name=description]').content);
    // vaste labels uit de data die via $tv() gaan
    for(const v of Object.values(DD.types||{}))keys.add(v);
+   // functies van clubmensen (staff[].rol en rollen[].rol, voorzitters in stats.json, eerste bestuur) en omschrijvende terreinnamen gaan via $tv()
+   const rolK=new Set();for(const x of DD.staff||[]){if(x.rol)rolK.add(x.rol);for(const r of x.rollen||[])if(r.rol)rolK.add(r.rol)}
+   for(const L of Object.values(ST.voorzitters||{}))for(const x of L||[])if(x.rol)rolK.add(x.rol);
+   for(const b of (DD.oprichting||{}).eerste_bestuur||[])if(b.functie)rolK.add(b.functie);
+   for(const v of ['Voorzitter','Bestuur en management','Ondersteunende staf','Trainer'])rolK.add(v);
+   ok(rolK.size>20,'functies van clubmensen gevonden: '+rolK.size);
+   const TER=/^(Terrein|Sportterrein|Speelveld|Sportveld)\b|^Sportpark in /;const terK=Object.values(ST.stadions||{}).map(x=>x.naam).filter(n=>n&&TER.test(n));
+   ok(terK.length>=10,'omschrijvende terreinnamen gevonden: '+terK.length);
+   for(const l of ['de','en']){const T=I[l]||{};const mr=[...rolK].filter(k=>!(k in T)),mt=terK.filter(k=>!(k in T));
+     ok(mr.length===0,`${l}.js mist ${mr.length} functies van clubmensen: `+JSON.stringify(mr));ok(mt.length===0,`${l}.js mist ${mt.length} terreinnamen: `+JSON.stringify(mt))}
+   // en op de pagina: in de bestuurslijst en in de loopbaan van een bestuurder staat geen Nederlandse functie meer
+   for(const l of ['de','en']){const T=I[l]||{};const nl=new Set([...rolK].filter(k=>T[k]&&T[k].toLowerCase()!==k.toLowerCase()).map(k=>k.toLowerCase()));
+     const L=loadNew('#/personen/bestuur',l);await sleep(1500);const gevonden=new Set();
+     const kijk=()=>{for(const e of L.w.document.querySelectorAll('#main td,#main .tp-r,#main .sub,#main .roles,#main h1+p'))for(const n of [...e.childNodes].filter(n=>n.nodeType===3))for(const d of n.nodeValue.split(/,\s*|[()]/))if(nl.has(d.trim().toLowerCase()))gevonden.add(d.trim())};
+     kijk();const bp=(DD.staff||[]).find(x=>(x.rollen||[]).length>1&&x.id);if(bp){await go(L.w,'#/speler/'+bp.id);kijk()}
+     for(const r of ['#/seizoen/1955-1956','#/seizoen/2017-2018']){await go(L.w,r);kijk()}
+     ok(gevonden.size===0,l+': onvertaalde functies op de pagina: '+JSON.stringify([...gevonden]));ok(!L.errs.length,l+': scriptfouten bestuur: '+L.errs.join('; '))}
    const ph=x=>(x.match(/\{\d+\}/g)||[]).sort().join();
    for(const l of ['de','en']){const T=I[l]||{};const mist=[...keys].filter(k=>!(k in T));const fout=[...keys].filter(k=>k in T&&ph(T[k])!==ph(k));
      ok(mist.length===0,`${l}.js mist ${mist.length} teksten: `+JSON.stringify(mist.slice(0,30)));
@@ -486,7 +503,7 @@ const txt=(w,sel)=>{const e=w.document.querySelector(sel);return e?norm(e.textCo
    ok(keys.size>900,'aantal vaste teksten: '+keys.size);
   }
   {// b. pagina's in het Duits en Engels: geen ontbrekende vertaling en geen Nederlandse woorden in kopjes, knoppen, labels en menu's
-   const Rt=['#/','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1982-10-17','#/wedstrijd/2026-11-23','#/wedstrijd/1938-09-18','#/wedstrijd/1956-11-18','#/wedstrijd/1929-03-31','#/wedstrijd/1907-04-14','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/1910-1911','#/speler/frans-swinkels','#/speler/jo-van-daalen','#/speler/rob-baan','#/personen','#/personen/staf','#/personen/bestuur','#/personen/amateur-prof','#/tegenstanders','#/club/Ajax','#/records','#/records/eredivisie','#/palmares','#/vvv','#/vvv/tijdlijn','#/vvv/stadions','#/vvv/oprichting','#/beeldbank','#/contact','#/verhalen','#/zoeken/Honda'];
+   const Rt=['#/','#/wedstrijden','#/wedstrijd/1976-08-07','#/wedstrijd/1982-10-17','#/wedstrijd/2026-11-23','#/personen/bestuur','#/seizoen/1955-1956','#/seizoen/2017-2018','#/stadion/terrein-wanssum','#/wedstrijd/1938-09-18','#/wedstrijd/1956-11-18','#/wedstrijd/1929-03-31','#/wedstrijd/1907-04-14','#/seizoenen','#/seizoen/1976-1977','#/seizoen/1976-1977/selectie','#/seizoen/1910-1911','#/speler/frans-swinkels','#/speler/jo-van-daalen','#/speler/rob-baan','#/personen','#/personen/staf','#/personen/bestuur','#/personen/amateur-prof','#/tegenstanders','#/club/Ajax','#/records','#/records/eredivisie','#/palmares','#/vvv','#/vvv/tijdlijn','#/vvv/stadions','#/vvv/oprichting','#/beeldbank','#/contact','#/verhalen','#/zoeken/Honda'];
    const NLW=/\b(wedstrijd|wedstrijden|seizoen|seizoenen|doelpunten|doelpunt|tegenstanders?|uitslag|opstelling|toeschouwers|scheidsrechter|oefenduels?|gestaakt|teruggetrokken|telt|tellen|onbekend|amateurtijd|betaald|bekijk|toon|zoek|bijv|jarig|overleden|geboren|invallers?|gewisseld|strafschop|eindstand|selectie|bestuur|beelden|verhalen|verhaal|spelers|speler|thuis|gelijk|verlies|winst|bronnen|bron|niet|geen|zonder|nog|deze|wordt|naar|klik|kies|verstuur|versturen|annuleren|sluiten|vorige|volgende)\b/i;
    const UI='h1,h2,h3,th,label,button,option,summary,dt,legend,nav a,.kpi>span,.crumb,.empty,.summary,.rl';
    for(const l of ['de','en']){const L=loadNew('#/',l);await sleep(1500);const lw=L.w;

@@ -254,6 +254,26 @@ in alle drie de talen.
   vertaalvelden voor zijn (laag 2, rollen C/A/B/E; het datamodel krijgt die velden eerst in `docs/DATAMODEL.md`).
 - Namen van personen, clubs, kranten en stadions en citaten worden niet vertaald. Namen van competities,
   toernooien en bonden ook niet; waar nodig staat een korte uitleg tussen haakjes (`KNVB Beker (Pokal)`).
+- Vaste termen (akkoord Dave 23-12-2026; zo staan ze in menu en titels):
+
+  | Nederlands | Duits | Engels |
+  |---|---|---|
+  | W-G-V | S-U-N | W-D-L |
+  | Trainer | Trainer | Manager |
+  | Oefenduel | Freundschaftsspiel | Friendly |
+  | Nacompetitie | Nacompetitie (Play-offs) | Play-offs |
+  | KNVB Beker | KNVB Beker (Pokal) | KNVB Beker (cup) |
+  | Eerste / Tweede Divisie | naam blijft; alleen in de legenda van de seizoenen "(2. Liga)" / "(3. Liga)" | idem, "(second tier)" / "(third tier)" |
+  | Periodetitel | Periodentitel | Period title |
+  | Amateurtijd | Amateurzeit | Amateur era |
+  | Betaald voetbal | Profifußball | Professional football |
+  | Gestaakt / teruggetrokken | abgebrochen / zurückgezogen | abandoned / withdrawn |
+  | Palmares (menu: Records en palmares) | Titel (Rekorde und Titel) | Honours (Records and honours) |
+  | Spelers en clubmensen | Spieler und Vereinsleute | Players and club people |
+  | Historie VVV-Venlo (merknaam) | Geschichte VVV-Venlo | VVV-Venlo history |
+- Functies van clubmensen en omschrijvende terreinnamen ("Sportpark in Wanssum") uit de data gaan via `$tv()`: alleen de omschrijving
+  wordt vertaald, niet de plaatsnaam; echte stadionnamen blijven staan. `pipeline/test_claude.js` faalt als een functie of zo'n
+  terreinnaam in het Duits of Engels ontbreekt.
 - De taal staat niet in de adressen (`#/...`); de bezoeker kiest NL / DE / EN rechtsboven (bewaard in de
   browser), anders geldt de browsertaal als die Duits of Engels is, anders Nederlands.
 

@@ -2658,6 +2658,15 @@ Terrein sinds 20-12-2026: `site/` (`index.html`, `assets/`, `verhalen/`, `claude
 json-bestanden en `site/logos/`. Oudere regels hieronder noemen nog `site/claude/`: dat is nu `site/`.
 
 **Af**
+- Functies van clubmensen en terreinnamen in DE en EN (26-12-2026, regel Dave 23-12-2026): alle 22 functies uit `data.json`
+  (`staff[].rollen[].rol`), `stats.json` → `voorzitters[].rol` en het eerste bestuur staan in `i18n/de.js` en `en.js` (o.a. commissaris =
+  "Beisitzer im Vorstand" / "committee member", lid raad van commissarissen = "Mitglied des Aufsichtsrats" / "member of the supervisory
+  board"). Ook vertaald: 13 omschrijvende terreinnamen (stadionpagina, lijst, wedstrijdpagina, tijdlijn, verhalen), alleen de omschrijving,
+  niet de plaatsnaam. `$tv()` zoekt nu ook met een andere hoofdletter (Voorzitter/voorzitter). Onvertaald was nog: functie in de kop van
+  een seizoen, de loopbaan van een bestuurder ("seizoen …", "t/m") en de functies van het eerste bestuur. Taaltest: elke functie en
+  terreinnaam moet in de.js en en.js staan, en de bestuurslijst, een loopbaan en de seizoenen 1955-56 en 2017-18 mogen in DE/EN geen
+  Nederlandse functie tonen. AFSPRAKEN, Talen: de 12 vaste termen (akkoord Dave 23-12-2026). BUILD 2026-12-26-1. Niet vertaald (laag 2,
+  vrije tekst): de rollen bij de oprichting (`oprichting.personen[].rollen`, zoals "lid van verdienste") en het land bij personen ("Nederland").
 - Citaat Huub Vercoulen uit het verhaal Jan Klaassens (24-12-2026, akkoord Dave): de inleidende zin en het citaat ("Blij als een kind
   was hij…") zijn weg uit `tekst`; de alinea loopt door van de promotie (4-6-1967) naar het afscheid tegen PSV. `huub-vercoulen` uit
   `personen` (kwam verder niet in dit verhaal voor). Samenvatting, kop en bronnen bevatten het citaat niet; er is geen transcript of

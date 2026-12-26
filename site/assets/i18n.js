@@ -13,7 +13,10 @@ const tDict=()=>(typeof window!=='undefined'&&window.I18N&&window.I18N[TAAL])||n
 function $t(s,a){let r=s;if(TAAL!=='nl'){const D=tDict(),v=D&&D[s];if(v!=null)r=v;else T_MIST.add(s)}
   return a?r.replace(/\{(\d+)\}/g,(m,i)=>String(a[+i])):r}
 /* $tv: voor vaste labels die uit de data komen (wedstrijdsoorten, functies, prijzen): vertaling als die bestaat, anders de tekst zelf */
-function $tv(s){if(TAAL==='nl'||s==null)return s;const D=tDict(),v=D&&D[s];return v!=null?v:s}
+/* staat een label alleen met een kleine (of grote) beginletter in het woordenboek, dan die vertaling met de hoofdletter van het label */
+function $tv(s){if(TAAL==='nl'||s==null)return s;const D=tDict();if(!D)return s;let v=D[s];if(v!=null)return v;s=String(s);if(!s)return s;
+  const lo=s[0].toLowerCase()+s.slice(1),up=s[0].toUpperCase()+s.slice(1),alt=s===lo?up:lo;v=D[alt];
+  if(v==null||!v)return s;return s===up?v[0].toUpperCase()+v.slice(1):v[0].toLowerCase()===v[0]||TAAL==='de'?v:v[0].toLowerCase()+v.slice(1)}
 /* $tStatisch: vaste teksten in index.html (menu, voettekst, knoppen) vertalen; elk tekstdeel en de attributen
  * aria-label, title, alt en placeholder zijn een eigen sleutel. In het Nederlands verandert er niets. */
 function $tStatisch(root){if(TAAL==='nl'||!root)return;
