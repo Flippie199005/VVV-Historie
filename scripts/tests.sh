@@ -9,6 +9,9 @@ python3 test_club.py || fout=1
 echo "== test_bronnen.py (gezag, twee-bronnenregel, waarnemingen; geen netwerk)"
 python3 test_bronnen.py > /tmp/test_bronnen.log 2>&1 || { grep "^FOUT" /tmp/test_bronnen.log; fout=1; }
 tail -1 /tmp/test_bronnen.log
+echo "== test_dekking.py (doelpunten per doelpunt gedekt door een andere bron dan het clubarchief; geen netwerk)"
+python3 test_dekking.py > /tmp/test_dekking.log 2>&1 || { grep "^FOUT" /tmp/test_dekking.log; fout=1; }
+tail -1 /tmp/test_dekking.log
 echo "== test_stats.py (afgeleide waarden, geen netwerk)"
 python3 test_stats.py > /tmp/test_stats.log 2>&1 || { grep "^FOUT" /tmp/test_stats.log; fout=1; }
 tail -1 /tmp/test_stats.log

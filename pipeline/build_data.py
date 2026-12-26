@@ -1592,24 +1592,8 @@ def _wp_naam(e):
 import scheidsrechter_wp as _srwp   # chat C: scheidsrechter uit Wikipedia waar rf leeg is (besluit Dave 21-12-2026)
 _SRBEKEND = _srwp.bekende(_d['matches']); _nsrwp = 0
 # Clubarchief per gegeven schrappen (besluit Dave 25-12-2026): de bron 'Clubarchief VVV-Venlo (historiesite)' vervalt
-# voor een veld zodra een andere vastgelegde bron precies dat gegeven bevestigt. Voor 'doelpunten' betekent dat: de
-# volledige doelpuntenlijst (makers van beide ploegen én minuten) gelijk, en geen open verschil in makers of strafschoppen.
-def _mn(x): return str(x or '').replace('.', '').replace("'", '').replace(' ', '')
-def _dp_gelijk(m, gv, gt, met_soort):
-    """gv/gt: [(naam, minuut, soort)] van een bron voor VVV en de tegenstander; True als die precies het scoreverloop van m geven."""
-    ev = m.get('ev') or []
-    if not ev: return False
-    for kant, wl in ((1, gv), (0, gt)):
-        sl = [e for e in ev if e.get('v') == kant]
-        if len(wl) != len(sl): return False
-        rest = list(sl)
-        for g in wl:
-            if not g[0] or not g[1]: return False
-            k = next((e for e in rest if _mn(e.get('m')) == _mn(g[1]) and _wiki._zelfde_naam(_wp_naam(e) if kant else (e.get('p') or ''), g[0])), None)
-            if k is None: return False
-            if met_soort and (g[2] or None) != ({'pen': 'pen', 'ed': 'ed'}.get(k.get('f'))): return False
-            rest.remove(k)
-    return True
+# voor een veld zodra een andere vastgelegde bron precies dat gegeven bevestigt. Voor 'doelpunten': per doelpunt en per
+# eigenschap, zie hieronder en dekking_doelpunten.py.
 _WFG = collections.defaultdict(list)   # voetbal.com (wf.txt): datum -> [(tegenstander, VVV-doelpunten, tegendoelpunten)]
 if os.path.exists('wf.txt'):
     for _l in open('wf.txt', encoding='utf-8'):
@@ -1623,28 +1607,32 @@ if os.path.exists('wf.txt'):
             if len(_p) < 4: continue
             (_gv if _p[0] == _f[5] else _gt).append((_p[3], _p[1].rstrip('.').replace('.', ''), None))
         _WFG[f'{_mm.group(3)}-{_mm.group(2)}-{_mm.group(1)}'].append((_f[6], _gv, _gt))
-def _wf_gelijk(m):
-    _c = [x for x in _WFG.get(m['d'], []) if _rsssf.score(x[0], m['o']) >= 2]
-    return len(_c) == 1 and _dp_gelijk(m, _c[0][1], _c[0][2], met_soort=False)
 _WPSTRENG = {}
-_RVS = [(re.compile(r'^(uitslag|thuis/uit|datum|tegenstander)'), 'uitslag'), (re.compile(r'^[\d.]+ toeschouwers \(site'), 'toeschouwers'),
-        (re.compile(r'^scheidsrechter'), 'scheidsrechter'), (re.compile(r'^ruststand'), 'ruststand'),
-        (re.compile(r'^(doelpunt|strafschop)'), 'doelpunten'), (re.compile(r'^(basis|opstelling|wissel)'), 'opstelling')]
-def _vs_veld(v):
-    return next((n for r, n in _RVS if r.match(v)), None)   # None: onbekend, telt voor elk veld als verschil
+from dekking_doelpunten import vs_veld as _vs_veld   # None: onbekend, telt voor elk veld als verschil
+# Doelpunten: per doelpunt en per eigenschap (maker, minuut, soort) gedekt door een andere bron; regel en kenmerken in
+# dekking_doelpunten.py (besluit Dave 26-12-2026, "mag bron schrappen waar andere bron staat").
+import dekking_doelpunten as _dek
+_WPC = {}   # id(wedstrijd) -> gekoppelde Wikipedia-wedstrijd (zelfde datum)
+def _dp_open(m, bl):
+    _vb = [x for x in _WFG.get(m['d'], []) if _rsssf.score(x[0], m['o']) >= 2]
+    _w = _WPC.get(id(m))
+    r, per = _dek.dekking(m.get('ev') or [], m.get('gf'), m.get('ga'), list(bl.values()),
+                          lambda e: _wp_naam(e) if e.get('v') else (e.get('p') or ''), _wiki._zelfde_naam,
+                          wp=(_w['goals_vvv'], _w['goals_tegen']) if _w else None, wp_ander=id(m) in _WPSTRENG and not _w,
+                          vb=(_vb[0][1], _vb[0][2]) if len(_vb) == 1 else None)
+    for i, x in per.items(): _DP_DOELPUNT[(id(m), i)] = x
+    return r
+_DP_OPEN = {}
+_DP_DOELPUNT = {}   # (id(wedstrijd), index in ev) -> wat bij dat doelpunt alleen op het clubarchief rust
 def _ca_gedekt(m, bl, veld):
+    if veld == 'doelpunten':
+        _DP_OPEN[id(m)] = _dp_open(m, bl)
+        return not _DP_OPEN[id(m)]
     for e in bl.values():
         if e['naam'].startswith('Clubarchief') or veld not in (e.get('velden') or []): continue
         if any(_vs_veld(v) in (veld, None) for v in (e.get('verschillen') or [])): continue
         if e['naam'].startswith('Wikipedia – ') and id(m) in _WPSTRENG:
             if veld == 'uitslag' and not _WPSTRENG[id(m)][0]: continue          # Wikipedia op een andere datum gekoppeld
-            if veld == 'doelpunten' and not all(_WPSTRENG[id(m)]): continue
-        if veld == 'doelpunten':
-            if any(_vs_veld(v) == 'doelpunten' and not v.startswith('doelpunt ') for x in bl.values() if not x.get('beoordeling')
-                   for v in (x.get('verschillen') or [])): return False           # open verschil in makers of strafschoppen
-            _pen = any(x.get('f') == 'pen' for x in m.get('ev') or [])   # Transfermarkt (tm.txt) en voetbal.com geven geen strafschoppen aan
-            if not ((e.get('_minuten') and not (e['naam'] == 'Transfermarkt' and _pen)) or (e['naam'].startswith('Wikipedia – ') and id(m) in _WPSTRENG)
-                    or (e['naam'] == 'voetbal.com' and _wf_gelijk(m) and not any(x.get('f') for x in m.get('ev') or []))): continue
         return True
     return False
 _CA_TEL = collections.Counter()
@@ -1658,7 +1646,8 @@ for _m in _d['matches']:
         _nsrwp += _srwp.vul(_m, _c[0], _SRBEKEND)
         _vl, _vs = _wiki.vergelijk(_m, _c[0], _wp_naam)
         _WP[id(_m)] = (f"Wikipedia – {_c[0]['titel']}", _c[0]['url'], _vl, _vs)
-        _WPSTRENG[id(_m)] = (_c[0]['datum'] == _m['d'], _dp_gelijk(_m, _c[0]['goals_vvv'], _c[0]['goals_tegen'], met_soort=True))
+        _WPSTRENG[id(_m)] = (_c[0]['datum'] == _m['d'],)
+        if _c[0]['datum'] == _m['d']: _WPC[id(_m)] = _c[0]
     elif _m['c'] == 'C':
         _t = _WPK.get(_m.get('s') or _seiz(_m['d']), {})
         _nms = [n for n in _t if _rsssf.score(n, _m['o']) >= 8] or [n for n in _t if _rsssf.score(n, _m['o']) >= 2]
@@ -1720,12 +1709,15 @@ for _m in _d['matches']:
                                            'verschillen': ((_oud.get('verschillen') or []) + (_e.get('verschillen') or [])) or None,
                                            'notitie': ' '.join(x for x in (_oud.get('notitie'), _e.get('notitie')) if x) or None,
                                            'beoordeling': _oud.get('beoordeling'),
-                                           '_minuten': _e.get('minuten')}.items() if v}
+                                           '_minuten': _e.get('minuten') or _oud.get('_minuten'),
+                                           '_noemt_minuten': _e.get('noemt_minuten') or _oud.get('_noemt_minuten'),
+                                           '_soort': {True: 1, False: -1}.get(_e.get('soort')) or _oud.get('_soort')}.items() if v}
             _wb_gebruikt.add(_sl[0]); continue
         _bl.pop(_nm, None)
         _bl[_nm] = {k: v for k, v in {'naam': _nm, 'link': _link, 'velden': _e.get('velden', []),
                                        'verschillen': _e.get('verschillen'), 'notitie': _e.get('notitie'),
-                                       '_minuten': _e.get('minuten')}.items() if v}   # minuten: bron geeft de hele doelpuntenlijst met minuten
+                                       '_minuten': _e.get('minuten'), '_noemt_minuten': _e.get('noemt_minuten'),
+                                       '_soort': {True: 1, False: -1}.get(_e.get('soort'))}.items() if v}   # minuten: bron geeft de hele doelpuntenlijst met minuten
         _wb_gebruikt.add(_sl[0])
     for _bk in (_AFT.get(f"{_m['d']}|{_m['o']}") or {}).get('bronnen', []):   # bronnen van de aanvangstijd
         _bn = _AFT_BR[_bk]['naam']
@@ -1758,7 +1750,8 @@ for _m in _d['matches']:
             for v in _ca.get('velden') or []: _CA_TEL[(v, v in _blijft, _m['c'] == 'V')] += 1
             if _blijft: _bl[_k] = dict(_ca, velden=_blijft)
             elif _ca.get('velden'): _bl.pop(_k)
-    for _e in _bl.values(): _e.pop('_minuten', None)
+    for _e in _bl.values():
+        for _x in ('_minuten', '_noemt_minuten', '_soort'): _e.pop(_x, None)
     if _bl:
         _bc = collections.Counter(v for e in _bl.values() for v in e.get('velden', []))
         _m['broncontrole'] = {k: v for k, v in {'uitslag': _bc.get('uitslag', 0), 'opstelling': _bc.get('opstelling', 0),
@@ -1768,6 +1761,9 @@ for _m in _d['matches']:
                               'alleen_clubarchief': [k for k in dict.fromkeys(_VELD.values()) if _bc.get(k) and all(
                                   (k not in e.get('velden', [])) or e['naam'].startswith('Clubarchief') for e in _bl.values())]}.items() if v}
         _m['bronnenlijst'] = [dict(e, velden=e['velden']) if e.get('velden') else {k: v for k, v in e.items() if k != 'velden'} for e in _bl.values()]
+if os.environ.get('DP_DEBUG'):   # DP_DEBUG=<pad>: per duel wat er bij de doelpunten nog alleen op het clubarchief rust (voor docs/prompts/laatste_doelpunten.md)
+    json.dump({f"{m['d']}|{m['o']}": {'open': sorted(_DP_OPEN[id(m)]), 'doelpunten': {i: sorted(_DP_DOELPUNT[(id(m), i)]) for i in range(len(m.get('ev') or [])) if (id(m), i) in _DP_DOELPUNT}}
+               for m in _d['matches'] if _DP_OPEN.get(id(m))}, open(os.environ['DP_DEBUG'], 'w'), ensure_ascii=False, indent=0)
 print('clubarchief per gegeven (veld, blijft, oefenduel):', dict(sorted(_CA_TEL.items())))
 _wb_los = [k for k in _WB if not k.startswith('_') and k not in _wb_gebruikt]
 assert not _wb_los, f'wedstrijd_bronnen.json: geen wedstrijd voor {_wb_los}'

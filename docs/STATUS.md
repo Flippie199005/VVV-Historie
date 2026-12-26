@@ -8,6 +8,43 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Clubarchief bij doelpunten per doelpunt geschrapt (26-12-2026, volgt "mag bron schrappen waar andere bron staat").**
+  Geen waarden gewijzigd; alleen `bronnenlijst` en `broncontrole` veranderen (data.json: alleen die twee velden; stats.json,
+  CONTROLE.md en de verschillen blijven gelijk, CONTROLE "bronnen die afwijken" 275).
+  - **Regel:** `pipeline/dekking_doelpunten.py` (gebruikt door `build_data.py`). Maker, minuut en soort (strafschop, eigen doelpunt,
+    gewoon) moeten elk door een andere bron gesteund zijn; dat mogen verschillende bronnen zijn.
+    - Minuut: alleen Transfermarkt, bronnen met `minuten`/`noemt_minuten`, en Wikipedia en voetbal.com per doelpunt (precies
+      dezelfde minuut). Een minuutverschil, ook een beoordeeld verschil, is geen steun.
+    - Soort: alleen voetbalarchieven.nl, de wedstrijdlijsten van Wikipedia en bronnen met `soort: true`; Transfermarkt en
+      voetbal.com nooit. Is er bij het duel een strafschop- of eigen-doelpuntverschil, dan moet ook een gewoon doelpunt door zo'n
+      bron gesteund zijn.
+    - voetbalarchieven.nl: geen minuten en geen naam bij een eigen doelpunt; in 1997-98 geen strafschoppen (`soort: false`,
+      32 duels, uit de antwoorden D363-D392).
+    - Een open verschil in maker, volgorde of soort blokkeert het duel, zoals voorheen; een minuutverschil in vrije vorm
+      ("1-0 van X in de 11e minuut (site: 12e)") geldt nu per doelpunt.
+  - **Kenmerken in `wedstrijd_bronnen.json`** (uitleg in `_uitleg`), eenmalig afgeleid uit de antwoorden in `docs/antwoorden/`:
+    - `noemt_minuten: true` bij 438 krantenbronnen (`bevestigt: minuten` in het antwoord D001-D660, of een volledige lijst met
+      minuten in het restonderzoek); niet bij 2 bronnen met de notitie "minuten niet of anders";
+    - `soort: true` bij 181 bronnen: kranten bij de 18 D-duels waar het antwoord de ontbrekende strafschop meldde (D003 … D270),
+      en de bronnen uit het restonderzoek die een strafschop of eigen doelpunt noemen;
+    - Algemeen Dagblad bij D317 (1996-01-22) en D444 (2000-01-31): ook `doelpunten`, met `soort` (D317 ook `noemt_minuten`).
+  - **`wikipedia.py`:** "([[Strafschop (voetbal)|pen.]]) [[X]]" en "X (e.d.)" als tekst bij de naam gaven een lege naam en geen
+    soort. Nu herkend. Gevolg: Wikipedia steunt meer doelpunten; twee nieuwe verschillen: Almere – VVV 3-11-2006 (Derksen 23',
+    wij 29'; vanzelf beoordeeld) en Ajax – VVV 30-9-2007 (Wikipedia: eigen doelpunt Begois 32', wij Rommedahl 31'; Transfermarkt
+    en voetbal.com geven Rommedahl; staat open in CONTROLE).
+  - **Tellingen voor → na (officiële duels met het clubarchief bij de doelpunten):** 373 → 246; alle duels met het clubarchief
+    419 → 292. Weg: 147 duels; terug: 20 duels die eerder door een krant of Transfermarkt zonder aangegeven strafschop of eigen
+    doelpunt gedekt leken (19), en PSV – VVV 9-1-1983, waar een open makerverschil in vrije vorm (Leeuwarder Courant) nu blokkeert.
+  - **Wat bij de 246 overblijft:** 136 alleen een beoordeelde minuut (afgehandeld); 26 een open verschil (CONTROLE); 4 al onderzocht
+    (D025, D248, D338, M11); 80 naar de nieuwe prompt.
+  - **Steekproef:** 15 geschrapte duels met de hand nagelezen (1988-2022, 14 met een strafschop); alle 15 terecht. Daarna nog 4 van
+    de duels die door de verbetering in `wikipedia.py` vervallen; ook terecht.
+  - **Prompt:** `docs/prompts/laatste_doelpunten.md`: 76 strafschoppen en eigen doelpunten in 65 duels en 44 minuten of makers in
+    20 duels, 80 duels in 2 rondes; nieuwe ID's M18-M69 (register in `bronnen_doelpunten_en_oefenduels.md`).
+  - **Tests:** `pipeline/test_dekking.py` (26 gevallen, o.a. D310 Sibon), opgenomen in `scripts/tests.sh`.
+  - **FC Twente – VVV 17-6-1987 (opstelling):** het Limburgsch Dagblad van 18-6 geeft de opstelling en wissels, maar de wissel
+    Nijssen–Janssen in de 68e minuut (wij: 69e, beoordeeld). De andere kranten in de lijst noemen geen opstelling. Het clubarchief
+    blijft dus bron voor die wisselminuut.
 - **Lijst "Advies: overnemen" verwerkt (besluit Dave 26-12-2026, "Alles overnemen").**
   - Makers, in `match_fix.json` (`ev` en `lu`, met `_ev_besluit_2612`):
     - D150: Marcel Peters (Polman −1, Peters +1);
@@ -1042,6 +1079,10 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
   - **Nieuw veld `een_bron_velden`** bij profduels (DATAMODEL bijgewerkt); zie "Klaar voor andere chat".
 
 **Openstaand**
+  - **Uitzetten: `docs/prompts/laatste_doelpunten.md` (26-12-2026).** 80 duels in 2 rondes; het antwoord voert rol A in.
+  - **Wacht op Dave: Ajax – VVV 30-9-2007, de 4-1 (31').** Wikipedia (VVV-Venlo in het seizoen 2007/08) noemt een eigen doelpunt van
+    Begois in de 32e minuut; wij, Transfermarkt en voetbal.com noemen Rommedahl. Verschil kwam boven na de verbetering in
+    `wikipedia.py`; niets aangepast. Advies: Rommedahl laten staan (twee bronnen) en het verschil beoordelen, of eerst een verslag zoeken.
   - **Wacht op Dave: betwiste makers uit het minutenonderzoek deel 5 (22-12-2026); niets aangepast.**
     - Volendam – VVV 26-9-1965, 2-1: Derix (De Nieuwe Limburger, Limburgsch Dagblad, Algemeen Handelsblad, Het Parool) of Orval (Nieuwe
       Haarlemsche Courant, De Tijd, Het Vrije Volk; database); AD noemt Schenkel.
@@ -1191,6 +1232,11 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **C – `beheer_laag.py:95` (26-12-2026, ter info):** `_broncontrole` telt de bronnen opnieuw, maar schrapt het clubarchief niet,
+  en de beheerlaag draait in `build_data.py` ná het schrappen. Een bron die Dave in het beheerscherm bij een duel zet, telt dus
+  niet mee om het clubarchief bij de doelpunten te laten vervallen. Wil C dat wel, dan kan `_broncontrole` daarna
+  `dekking_doelpunten.dekking()` aanroepen (zelfde regel; de beheerbronnen hebben geen kenmerken `noemt_minuten`/`soort`, dus
+  alleen makers). Niet dringend: het gaat om enkele duels.
 - **D – vertaling van functienamen (26-12-2026):** rollen in `staff[].rollen[].rol` gaan door `$tv()`, maar alleen "voorzitter"
   staat in `site/assets/i18n/en.js` en `de.js`. Graag toevoegen:
   - nieuw: vicevoorzitter, technisch directeur, directeur voetbalzaken, commissaris betaald voetbal, tweede secretaris,

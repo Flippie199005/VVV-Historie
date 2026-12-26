@@ -9,7 +9,7 @@ onafhankelijke bron.
 
 ## Eerst zoeken (stand 24-12-2026)
 
-**Uitzetten gaat sinds 25-12-2026 met [`restonderzoek.md`](restonderzoek.md).** Die is op 26-12-2026 beantwoord en verwerkt, en de lijst is afgehandeld (besluit Dave 26-12-2026 ("Alles overnemen")); de rubriek hieronder is daarmee bijgewerkt in `VOORLEGGEN.md` (deel Rest 26-12-2026). Deze prompt blijft het register van de vaste ID's (D001-D660, O01-O49, M01-M17); M15 = FC Eindhoven – VVV 22-8-2008, M16 = VVV – Helmond Sport 23-8-2013, M17 = VVV – TOP Oss 19-8-2016.
+**Uitzetten gaat sinds 25-12-2026 met [`restonderzoek.md`](restonderzoek.md).** Die is op 26-12-2026 beantwoord en verwerkt, en de lijst is afgehandeld (besluit Dave 26-12-2026 ("Alles overnemen")); de rubriek hieronder is daarmee bijgewerkt in `VOORLEGGEN.md` (deel Rest 26-12-2026). Deze prompt blijft het register van de vaste ID's (D001-D660, O01-O49, M01-M17); M15 = FC Eindhoven – VVV 22-8-2008, M16 = VVV – Helmond Sport 23-8-2013, M17 = VVV – TOP Oss 19-8-2016. M18-M69 zijn vergeven in [`laatste_doelpunten.md`](laatste_doelpunten.md) (26-12-2026); die prompt noemt per ID datum en duel.
 
 Zoek deze 19 duels eerst (D310 is op 25-12-2026 besloten). De rest van de lijst komt daarna. Geef per duel de bron of bronnen die de vraag beantwoorden, in het antwoordformaat hieronder (deel 1 of deel 2). De nummers blijven gelijk.
 

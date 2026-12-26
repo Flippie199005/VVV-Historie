@@ -69,7 +69,11 @@ def _goals(s, thuis):
         sj = re.findall(r'\{\{\s*[Gg]oal\s*((?:\|[^{}]*)?)\}\}', regel)
         if not sj: continue
         naam = _ontlink(re.sub(r'\{\{[^{}]*\}\}', ' ', regel))
-        naam = re.sub(r'\s*\((pen|str|e\.?d|eigen).*$', '', naam, flags=re.I).strip(' ,;()')
+        # strafschop of eigen doelpunt als tekst bij de naam, ervoor of erna: '([[Strafschop (voetbal)|pen.]]) [[X]]', 'X (e.d.)'
+        tk = re.findall(r'\(\s*(pen|str|e\.?\s?d|e\.?\s?g|eigen)[^)]*\)', naam, flags=re.I)
+        naam = re.sub(r'\(\s*(pen|str|e\.?\s?d|e\.?\s?g|eigen)[^)]*\)', ' ', naam, flags=re.I)
+        naam = ' '.join(re.sub(r'\s*\((pen|str|e\.?d|eigen).*$', '', naam, flags=re.I).split()).strip(' ,;()')
+        tsoort = ({'pen': 'pen', 'str': 'pen'}.get(tk[0][:3].lower(), 'ed')) if len(tk) == 1 and len(sj) == 1 else None
         for g in sj:
             args = [a.strip() for a in g.split('|')[1:]]
             minuten = []
@@ -82,7 +86,7 @@ def _goals(s, thuis):
                     if minuten: minuten[-1][1] = 'ed'
                     else: minuten.append([None, 'ed'])
             if not minuten: minuten = [[None, None]] * max(1, sum(1 for a in args if a in ('–', '-')))
-            for mi, so in minuten: uit.append((naam, mi, so))
+            for mi, so in minuten: uit.append((naam, mi, so or tsoort))
     return uit
 
 
