@@ -3223,7 +3223,88 @@
  },
  "1988-04-26|Roda JC Kerkrade": {
   "verlenging": 30,
-  "_verlenging_bron": "Transfermarkt (3:1 n.v.); Limburgsch Dagblad en Trouw 1988-04-27"
+  "_verlenging_bron": "Transfermarkt (3:1 n.v.); Limburgsch Dagblad en Trouw 1988-04-27",
+  "ev": [
+   {
+    "m": "19",
+    "s": [
+     0,
+     1
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Remy Reynierse"
+   },
+   {
+    "m": "54",
+    "p": "Michel Boerebach",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "100",
+    "p": "Raymond Smeets",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "120",
+    "p": "Manuel Sanchez Torres",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor_2612": [
+   {
+    "m": "19",
+    "s": [
+     0,
+     1
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Remy Reynierse"
+   },
+   {
+    "m": "54",
+    "p": "Michel Boerebach",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "108",
+    "p": "Raymond Smeets",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "120",
+    "p": "Manuel Sanchez Torres",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron_2612": [
+   "Raymond Smeets 108' -> 100': Limburgsch Dagblad, Het Vrije Volk en De Telegraaf; regel doelpuntminuten (twee onafhankelijke herkomsten buiten Transfermarkt en het clubarchief); restonderzoek 26-12-2026 (docs/antwoorden)"
+  ]
  },
  "1988-11-19|FC Groningen": {
   "verlenging": 30,
@@ -16535,6 +16616,131 @@
   ],
   "ev": [
    {
+    "m": "3",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "21",
+    "s": [
+     0,
+     2
+    ],
+    "v": 1,
+    "pn": "Gerrie Slagboom"
+   },
+   {
+    "m": "29",
+    "s": [
+     0,
+     3
+    ],
+    "v": 1,
+    "pn": "Jeroen Boere"
+   },
+   {
+    "m": "44",
+    "s": [
+     0,
+     4
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "57",
+    "p": "Ritik",
+    "s": [
+     1,
+     4
+    ],
+    "v": 0
+   },
+   {
+    "m": "62",
+    "p": "Selfhout",
+    "s": [
+     2,
+     4
+    ],
+    "v": 0
+   },
+   {
+    "m": "77",
+    "s": [
+     2,
+     5
+    ],
+    "v": 1,
+    "pn": "Jos Luhukay"
+   },
+   {
+    "m": "81",
+    "p": "Ronald Spelbos",
+    "s": [
+     3,
+     5
+    ],
+    "v": 0
+   }
+  ],
+  "_ev_besluit": "D113: 0-2 Gerrie Slagboom volgens het Limburgsch Dagblad 3-10-1988 (lijstje en verslag) en Wikipedia (besluit Dave 24-12-2026; was Jeroen Boere); DOVO-makers Ritik en Selfhout en de 3-5 van Spelbos zonder strafschop volgens Limburgsch Dagblad en de persbureau-kranten 3-10-1988 (was Dragan Ristic, Van Slishout, strafschop)",
+  "lu": [
+   [
+    "John Roox",
+    1
+   ],
+   [
+    "Juno Verberne",
+    1
+   ],
+   [
+    "Bert Verhagen",
+    1
+   ],
+   [
+    "Edwin van Berge Henegouwen",
+    1
+   ],
+   [
+    "Jos Rutten",
+    1
+   ],
+   [
+    "Gerrie Slagboom",
+    1,
+    1
+   ],
+   [
+    "Remy Reynierse",
+    1
+   ],
+   [
+    "René Eijer",
+    1
+   ],
+   [
+    "Earnest Stewart",
+    1
+   ],
+   [
+    "Jeroen Boere",
+    1,
+    2
+   ],
+   [
+    "Jos Luhukay",
+    1,
+    2
+   ]
+  ],
+  "_lu_besluit": "Jeroen Boere -1 doelpunt (besluit Dave 24-12-2026); Gerrie Slagboom +1 doelpunt (besluit Dave 24-12-2026); ",
+  "_minuten_ev_voor_2612": [
+   {
     "m": "2",
     "s": [
      0,
@@ -16607,57 +16813,12 @@
     "v": 0
    }
   ],
-  "_ev_besluit": "D113: 0-2 Gerrie Slagboom volgens het Limburgsch Dagblad 3-10-1988 (lijstje en verslag) en Wikipedia (besluit Dave 24-12-2026; was Jeroen Boere); DOVO-makers Ritik en Selfhout en de 3-5 van Spelbos zonder strafschop volgens Limburgsch Dagblad en de persbureau-kranten 3-10-1988 (was Dragan Ristic, Van Slishout, strafschop)",
-  "lu": [
-   [
-    "John Roox",
-    1
-   ],
-   [
-    "Juno Verberne",
-    1
-   ],
-   [
-    "Bert Verhagen",
-    1
-   ],
-   [
-    "Edwin van Berge Henegouwen",
-    1
-   ],
-   [
-    "Jos Rutten",
-    1
-   ],
-   [
-    "Gerrie Slagboom",
-    1,
-    1
-   ],
-   [
-    "Remy Reynierse",
-    1
-   ],
-   [
-    "René Eijer",
-    1
-   ],
-   [
-    "Earnest Stewart",
-    1
-   ],
-   [
-    "Jeroen Boere",
-    1,
-    2
-   ],
-   [
-    "Jos Luhukay",
-    1,
-    2
-   ]
-  ],
-  "_lu_besluit": "Jeroen Boere -1 doelpunt (besluit Dave 24-12-2026); Gerrie Slagboom +1 doelpunt (besluit Dave 24-12-2026); "
+  "_minuten_bron_2612": [
+   "Jeroen Boere 2' -> 3': Limburgsch Dagblad en het persbureau (Leeuwarder Courant); regel doelpuntminuten (twee onafhankelijke herkomsten buiten Transfermarkt en het clubarchief); restonderzoek 26-12-2026 (docs/antwoorden)",
+   "Gerrie Slagboom 20' -> 21': Limburgsch Dagblad en het persbureau (Leeuwarder Courant, dat Boere als maker noemt); regel doelpuntminuten (twee onafhankelijke herkomsten buiten Transfermarkt en het clubarchief); restonderzoek 26-12-2026 (docs/antwoorden)",
+   "Selfhout 61' -> 62': Limburgsch Dagblad en het persbureau (Leeuwarder Courant); regel doelpuntminuten (twee onafhankelijke herkomsten buiten Transfermarkt en het clubarchief); restonderzoek 26-12-2026 (docs/antwoorden)",
+   "Ronald Spelbos 80' -> 81': Limburgsch Dagblad en het persbureau (Leeuwarder Courant); regel doelpuntminuten (twee onafhankelijke herkomsten buiten Transfermarkt en het clubarchief); restonderzoek 26-12-2026 (docs/antwoorden)"
+  ]
  },
  "1989-05-06|SC Veendam": {
   "_ev_besluit_voor": [
@@ -16878,6 +17039,56 @@
     "v": 0
    },
    {
+    "m": "77",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Geert Braem"
+   }
+  ],
+  "_ev_besluit": "D243: 3-1 Linger volgens Limburgsch Dagblad, de persbureau-kranten en voetbalarchieven.nl (besluit Dave 24-12-2026); was Jerrel Hasselbaink; minuut 59 volgens het Limburgsch Dagblad",
+  "_minuten_ev_voor_2612": [
+   {
+    "m": "15",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Tijjani Babangida"
+   },
+   {
+    "m": "45",
+    "s": [
+     2,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "46",
+    "s": [
+     3,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "59",
+    "p": "Linger",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   },
+   {
     "m": "78",
     "s": [
      4,
@@ -16887,7 +17098,9 @@
     "pn": "Geert Braem"
    }
   ],
-  "_ev_besluit": "D243: 3-1 Linger volgens Limburgsch Dagblad, de persbureau-kranten en voetbalarchieven.nl (besluit Dave 24-12-2026); was Jerrel Hasselbaink; minuut 59 volgens het Limburgsch Dagblad"
+  "_minuten_bron_2612": [
+   "Geert Braem 78' -> 77': Limburgsch Dagblad en het persbureau (Algemeen Dagblad); regel doelpuntminuten (twee onafhankelijke herkomsten buiten Transfermarkt en het clubarchief); restonderzoek 26-12-2026 (docs/antwoorden)"
+  ]
  },
  "1984-04-28|SC Cambuur": {
   "_ev_besluit_voor": [
@@ -18044,5 +18257,305 @@
    }
   ],
   "_ev_besluit": "D310: 1-1 (8') Gerald Sibon volgens Transfermarkt en voetbalarchieven.nl (besluit Dave 25-12-2026); was Klaas Vink, die voor Heracles speelde"
+ },
+ "1993-03-26|ADO Den Haag": {
+  "ev": [
+   {
+    "m": "17",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Tijjani Babangida"
+   },
+   {
+    "m": "24",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "38",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Geert Braem"
+   },
+   {
+    "m": "41",
+    "p": "Marco Meijer",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "55",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Juno Verberne"
+   },
+   {
+    "m": "71",
+    "s": [
+     5,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "79",
+    "s": [
+     6,
+     1
+    ],
+    "v": 1,
+    "pn": "Harold Derix"
+   }
+  ],
+  "_minuten_ev_voor_2612": [
+   {
+    "m": "17",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Tijjani Babangida"
+   },
+   {
+    "m": "24",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "38",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Geert Braem"
+   },
+   {
+    "m": "41",
+    "p": "Marco Meijer",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0
+   },
+   {
+    "m": "55",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Juno Verberne"
+   },
+   {
+    "m": "71",
+    "s": [
+     5,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "80",
+    "s": [
+     6,
+     1
+    ],
+    "v": 1,
+    "pn": "Harold Derix"
+   }
+  ],
+  "_minuten_bron_2612": [
+   "Harold Derix 80' -> 79': Limburgsch Dagblad en het persbureau (Algemeen Dagblad, De Telegraaf); regel doelpuntminuten (twee onafhankelijke herkomsten buiten Transfermarkt en het clubarchief); restonderzoek 26-12-2026 (docs/antwoorden)"
+  ]
+ },
+ "1989-10-15|FC Eindhoven": {
+  "ev": [
+   {
+    "m": "42",
+    "p": "Peter Coumans",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "89",
+    "p": "Marc Scheepers",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_ev_voor_2612": [
+   {
+    "m": "41",
+    "p": "Peter Coumans",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0
+   },
+   {
+    "m": "89",
+    "p": "Marc Scheepers",
+    "s": [
+     2,
+     0
+    ],
+    "v": 0
+   }
+  ],
+  "_minuten_bron_2612": [
+   "Peter Coumans 41' -> 42': Limburgsch Dagblad en het persbureau (De Volkskrant); regel doelpuntminuten (twee onafhankelijke herkomsten buiten Transfermarkt en het clubarchief); restonderzoek 26-12-2026 (docs/antwoorden)"
+  ]
+ },
+ "1993-02-05|FC Emmen": {
+  "ev": [
+   {
+    "m": "25",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "33",
+    "s": [
+     2,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "51",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Geert Braem"
+   },
+   {
+    "m": "63",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "70",
+    "s": [
+     5,
+     0
+    ],
+    "v": 1,
+    "pn": "Juno Verberne"
+   },
+   {
+    "m": "86",
+    "s": [
+     6,
+     0
+    ],
+    "v": 1,
+    "pn": "Werner Smits"
+   }
+  ],
+  "_minuten_ev_voor_2612": [
+   {
+    "m": "26",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "33",
+    "s": [
+     2,
+     0
+    ],
+    "f": "pen",
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "51",
+    "s": [
+     3,
+     0
+    ],
+    "v": 1,
+    "pn": "Geert Braem"
+   },
+   {
+    "m": "64",
+    "s": [
+     4,
+     0
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "70",
+    "s": [
+     5,
+     0
+    ],
+    "v": 1,
+    "pn": "Juno Verberne"
+   },
+   {
+    "m": "86",
+    "s": [
+     6,
+     0
+    ],
+    "v": 1,
+    "pn": "Werner Smits"
+   }
+  ],
+  "_minuten_bron_2612": [
+   "Maurice Graef 26' -> 25': Limburgsch Dagblad en het persbureau (Algemeen Dagblad); regel doelpuntminuten (twee onafhankelijke herkomsten buiten Transfermarkt en het clubarchief); restonderzoek 26-12-2026 (docs/antwoorden)",
+   "Jay Driessen 64' -> 63': Limburgsch Dagblad en het persbureau (Algemeen Dagblad); regel doelpuntminuten (twee onafhankelijke herkomsten buiten Transfermarkt en het clubarchief); restonderzoek 26-12-2026 (docs/antwoorden)"
+  ]
  }
 }

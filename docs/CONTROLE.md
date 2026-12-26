@@ -32,8 +32,8 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Meerdere voorzitters in één seizoen | 4 |
 | Seizoenen zonder voorzitter | 0 |
 | Officiële duels zonder trainer | 0 |
-| Uitslag alleen uit het clubarchief | 27 |
-| Bronnen die afwijken van de site | 288 |
+| Uitslag alleen uit het clubarchief | 24 |
+| Bronnen die afwijken van de site | 328 |
 
 ## Geboortedatum verschilt per bron (2)
 
@@ -944,7 +944,7 @@ Per kalenderjaar.
 
 Niets gevonden.
 
-## Uitslag alleen uit het clubarchief (27)
+## Uitslag alleen uit het clubarchief (24)
 
 Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvolger. Per seizoen het aantal duels waarvan de uitslag nog door geen andere bron is bevestigd.
 
@@ -961,22 +961,19 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 1984-1985: 1 duels
 - 1985-1986: 1 duels
 - 1988-1989: 1 duels
-- 1991-1992: 2 duels
-- 1992-1993: 1 duels
+- 1991-1992: 1 duels
 - 1994-1995: 1 duels
 - 1995-1996: 1 duels
-- 1996-1997: 2 duels
-- 1997-1998: 2 duels
-- 1999-2000: 1 duels
-- 2000-2001: 1 duels
-- 2002-2003: 2 duels
+- 1996-1997: 1 duels
+- 1997-1998: 1 duels
+- 2002-2003: 1 duels
 - 2003-2004: 1 duels
 - 2010-2011: 1 duels
 - 2011-2012: 1 duels
 - 2012-2013: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (288)
+## Bronnen die afwijken van de site (328)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -1006,9 +1003,6 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - RKMV - VVV: Wikipedia – FC VVV in het seizoen 1973/74: tegenstander RKMSV (site: RKMV)
 - VVV - VVV '03: Wikipedia – FC VVV in het seizoen 1974/75: datum 25-7-1974 (site: 20-7-1974)
 - VVV - Leicester City: Wikipedia – FC VVV in het seizoen 1974/75: datum 3-8-1974 (site: 4-8-1974)
-- VVV - Leicester City: Algemeen Dagblad 1974-08-05: datum zaterdag 3-8-1974 (site: 4-8-1974)
-- VVV - Leicester City: NRC Handelsblad 1974-08-05: datum zaterdag 3-8-1974 (site: 4-8-1974)
-- VVV - Leicester City: Nieuwsblad van het Noorden 1974-08-05: datum zaterdag 3-8-1974 (site: 4-8-1974)
 - Helden Combinatie - VVV: Wikipedia – FC VVV in het seizoen 1974/75: tegenstander Groot Helden (site: Helden Combinatie)
 - Belfeldia - VVV: Wikipedia – FC VVV in het seizoen 1974/75: datum 26-3-1975 (site: 25-3-1975)
 - VVV - FC Barcelona: Het Parool 1976-08-09: 0-1 van Cruijff in de 7e minuut (site: 6e); noemt bij VVV maar tien spelers: Jovanovic ontbreekt, en de wissel staat als 'Kurcinac (De Klerk)'
@@ -1016,7 +1010,7 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - Foggia: Nieuwsblad van het Noorden 1978-05-16: 2-0 in de 52e, 2-1 in de 58e en 2-2 in de 65e minuut (site: 47e, 78e en 80e); 3.000 toeschouwers (site: 3.300, zoals Limburgsch Dagblad)
 - Foggia - VVV: Wikipedia – FC VVV in het seizoen 1977/78: doelpunten Bordon 25' en 81', Genzano 89' (site, Transfermarkt: Bergamaschi 20' en 79', Delneri 89'); 7.000 toeschouwers (site: 3.000); scheidsrechter Affatato (site: Carlo Longhi)
 - MVV Maastricht - VVV: Wikipedia – FC VVV in het seizoen 1978/79: thuis/uit: VVV thuis (site: VVV uit)
-- MVV Maastricht - VVV: Limburgsch Dagblad 1978-07-31: gespeeld in Sevenum, neutraal terrein (site: uitduel)
+- MVV Maastricht - VVV: Limburgsch Dagblad 1978-07-31: thuis/uit: gespeeld in Sevenum, neutraal (site: MVV thuis)
 - TSV Giesen - VVV: Wikipedia – FC VVV in het seizoen 1978/79: tegenstander VfB Gießen (site: TSV Giesen)
 - Spfg. Jahn Forchheim - VVV: Wikipedia – FC VVV in het seizoen 1979/80: uitslag Jahn Forchheim – FC VVV 1-3 (site: Spfg. Jahn Forchheim – VVV 2-3)
 - Witten 07 - VVV: Wikipedia – FC VVV in het seizoen 1979/80: tegenstander VOS (site: Witten 07)
@@ -1025,7 +1019,7 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - UEFA Jeugd (16-18 jaar) - VVV: Wikipedia – FC VVV in het seizoen 1979/80: datum 16-4-1980 (site: 15-4-1980)
 - VVV - Essen (3e kl. am.): Wikipedia – FC VVV in het seizoen 1979/80: tegenstander TuS 84/10 Essen (site: Essen (3e kl. am.))
 - VVV - RFC: Wikipedia – FC VVV in het seizoen 1981/82: thuis/uit: VVV uit (site: VVV thuis)
-- VVV - RFC: Limburgsch Dagblad 1981-09-09: gespeeld in Kessel, neutraal terrein (site: thuisduel VVV)
+- VVV - RFC: Limburgsch Dagblad 1981-09-09: thuis/uit: gespeeld in Kessel, neutraal (site: VVV thuis)
 - Caesar - VVV: Het Parool 1982-08-02: noemt de uitslag 6-3 (vermoedelijk een leesfout voor 0-3)
 - VVV - Roda JC Kerkrade: Leeuwarder Courant 1982-08-16: toeschouwers onleesbaar in de OCR; minuut van 0-2 ontbreekt
 - VVV - PSV: Leeuwarder Courant 1983-01-10: 0-1 door Koolhof in de 9e minuut (site: Poortvliet, 5e); 0-2 door Thoresen in de 16e minuut, terwijl de ruststand 0-1 is en het verslag zelf zegt dat Thoresen kort na rust scoorde (site: 46e)
@@ -1036,6 +1030,7 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - Streekelftal - VVV: Wikipedia – FC VVV in het seizoen 1983/84: tegenstander Weerter Selectie (site: Streekelftal)
 - VVV - Tiglieja: Wikipedia – FC VVV in het seizoen 1983/84: thuis/uit: VVV uit (site: VVV thuis)
 - EVV - VVV: Wikipedia – FC VVV in het seizoen 1984/85: datum 16-7-1984 (site: 18-7-1984)
+- SC Veendam - VVV: Limburgsch Dagblad 1985-03-18: doelpunt Frank Verbeek in minuut 23 (site: 2); doelpunt Frank Verbeek in minuut 53 (site: 54); doelpunt Mario Verlijsdonk in minuut 78 (site: 76); doelpunt Frank Verbeek in minuut 82 (site: 79)
 - Ajax - VVV: De Volkskrant 1985-09-09: doelpunt John van 't Schip in minuut 31 (site: 30); doelpunt Peter Corbijn in minuut 88 (site: 87); doelpunt Marco van Basten in minuut 89 (site: 90)
 - Ajax - VVV: Nieuwsblad van het Noorden 1985-09-09: doelpunt John van 't Schip in minuut 31 (site: 30); doelpunt Peter Corbijn in minuut 88 (site: 87); doelpunt Marco van Basten in minuut 89 (site: 90)
 - Ajax - VVV: Leeuwarder Courant 1985-09-09: doelpunt John van 't Schip in minuut 31 (site: 30); doelpunt Peter Corbijn in minuut 88 (site: 87); doelpunt Marco van Basten in minuut 89 (site: 90)
@@ -1046,16 +1041,20 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - FC Groningen - VVV: Transfermarkt: doelpunten: volgorde bij Transfermarkt anders (site: Frans Nijssen 8', Edwin van Berge Henegouwen 16', Paul Mason 32', Ron van den Berg 36', Johan de Kock 51', Frank Verbeek 51', Chris Burhenne 64'); doelpunt Paul Mason in minuut 36 (site: 32); doelpunt Ron van den Berg in minuut 51 (site: 36); doelpunt Johan de Kock in minuut 32 (site: 51); doelpunt Frank Verbeek in minuut 52 (site: 51)
 - FC Groningen - VVV: voetbal.com: doelpunt Frank Verbeek in minuut 52 (site: 51)
 - SVV - VVV: Wikipedia – VVV in het seizoen 1986/87: thuis/uit: VVV thuis (site: VVV uit)
+- VCV Zeeland - VVV: Wikipedia – VVV in het seizoen 1986/87: doelpunt Remy Reynierse in minuut 78 (site: 80); doelpunt Frank Verbeek in minuut 59 (site: 62); doelpunt Frank Verbeek in minuut 85 (site: 82); doelpunt Norbert Ringels in minuut 14 (site: 13)
+- VCV Zeeland - VVV: Algemeen Dagblad 1986-10-13: doelpunt Frank Verbeek in minuut 59 (site: 62); doelpunt Remy Reynierse in minuut 77 (site: 80); doelpunt Frank Verbeek in minuut 84 (site: 82)
 - FC Utrecht - VVV: De Volkskrant 1986-11-10: doelpunt Remy Reynierse in minuut 68 (site: 75)
 - FC Utrecht - VVV: Leeuwarder Courant 1986-11-10: doelpunt Remy Reynierse in minuut 68 (site: 75)
 - FC Utrecht - VVV: Het Vrije Volk 1986-11-10: doelpunt Remy Reynierse in minuut 68 (site: 75)
 - VVV - PSV: De Volkskrant 1987-02-09: noemt PSV als thuisploeg (PSV - VVV 1-0) (site: thuisduel VVV)
-- FC Twente - VVV: Limburgsch Dagblad 1987-06-29: wissel Coort–De Krijger in de 55e minuut (site: 62e)
-- FC Twente - VVV: Algemeen Dagblad 1987-06-29: 0-1 en 1-1 in de 48e en 60e minuut (site: 49e en 61e); wissel Coort–De Krijger in de 58e minuut (site: 62e)
+- FC Twente - VVV: Limburgsch Dagblad 1987-06-29: doelpunt John Lammers in minuut 73 (site: 75)
+- FC Twente - VVV: Algemeen Dagblad 1987-06-29: doelpunt John Lammers in minuut 48 (site: 49); doelpunt Erik Groeleken in minuut 60 (site: 61); doelpunt John Lammers in minuut 73 (site: 75)
 - FC Groningen - VVV: Leeuwarder Courant 1987-08-24: doelpunt John Lammers in minuut 41 (site: 39); doelpunt Paul Mason in minuut 84 (site: 83)
 - FC Groningen - VVV: Trouw 1987-08-24: doelpunt John Lammers in minuut 41 (site: 39); doelpunt Paul Mason in minuut 84 (site: 83)
 - FC Groningen - VVV: Algemeen Dagblad 1987-08-24: doelpunt John Lammers in minuut 41 (site: 39); doelpunt Paul Mason in minuut 84 (site: 83)
 - FC Groningen - VVV: Limburgsch Dagblad 1987-08-24: doelpunt John Lammers in minuut 41 (site: 39); doelpunt Paul Mason in minuut 84 (site: 83)
+- EDO - VVV: Wikipedia – VVV in het seizoen 1987/88: doelpunt Frank Berghuis in minuut 26 (site: 18); doelpunt John Lammers in minuut 71 (site: 50); doelpunt Jos Luhukay in minuut 6 (site: 13); doelpunt Jos Luhukay in minuut 79 (site: 81); doelpunt Van Berkel in minuut 72 (site: 78)
+- EDO - VVV: Limburgsch Dagblad 1987-10-12: doelpunt Jos Luhukay in minuut 6 (site: 13)
 - VVV - Ajax: voetbal.com: doelpunt Jos Luhukay in minuut 19 (site: 18)
 - VVV - Ajax: De Volkskrant 1987-12-14: doelpunt Jos Luhukay in minuut 19 (site: 18); doelpunt Dennis Bergkamp in minuut 86 (site: 85)
 - VVV - Ajax: Leeuwarder Courant 1987-12-14: doelpunt Jos Luhukay in minuut 19 (site: 18); doelpunt Dennis Bergkamp in minuut 86 (site: 85)
@@ -1067,13 +1066,17 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - FC Groningen: Limburgsch Dagblad 1988-01-25: doelpunt Raymond Libregts in minuut 45 (site: 41)
 - VVV - FC Groningen: Leeuwarder Courant 1988-01-25: doelpunt Raymond Libregts in minuut 45 (site: 41)
 - VVV - FC Groningen: Algemeen Dagblad 1988-01-25: doelpunt Raymond Libregts in minuut 45 (site: 41)
-- Roda JC Kerkrade - VVV: Transfermarkt: doelpunt Remy Reynierse in minuut 18 (site: 19); doelpunt Raymond Smeets in minuut 99 (site: 108)
-- Roda JC Kerkrade - VVV: Wikipedia – VVV in het seizoen 1987/88: doelpunt Remy Reynierse in minuut 18 (site: 19); doelpunt Michel Boerebach in minuut 56 (site: 54); doelpunt Raymond Smeets in minuut 100 (site: 108)
+- Roda JC Kerkrade - VVV: Transfermarkt: doelpunt Remy Reynierse in minuut 18 (site: 19); doelpunt Raymond Smeets in minuut 99 (site: 100)
+- Roda JC Kerkrade - VVV: Limburgsch Dagblad 1988-04-27: doelpunt Michel Boerebach in minuut 55 (site: 54)
+- Roda JC Kerkrade - VVV: Wikipedia – VVV in het seizoen 1987/88: doelpunt Remy Reynierse in minuut 18 (site: 19); doelpunt Michel Boerebach in minuut 56 (site: 54)
+- Roda JC Kerkrade - VVV: Het Vrije Volk 1988-04-27: doelpunt Remy Reynierse in minuut 18 (site: 19); doelpunt Michel Boerebach in minuut 56 (site: 54)
 - FK. Slavia Sofia - VVV: Limburgsch Dagblad 1988-08-01: noemt VVV als thuisploeg (VVV-Slavia Sofia 2-4) (site: uitduel)
 - Loenermark - VVV: Wikipedia – VVV in het seizoen 1988/89: uitslag VV Loenermark – VVV 2-7 (site: Loenermark – VVV 2-8)
 - Loenermark - VVV: Trouw 1988-08-08: uitslag 2-9 (site: 2-8)
 - Loenermark - VVV: De Telegraaf 1988-08-08: uitslag 2-9 (site: 2-8)
 - Loenermark - VVV: Nieuwsblad van het Noorden 1988-08-08: uitslag 2-9 (site: 2-8)
+- Loenermark - VVV: Limburgsch Dagblad 1988-08-08: uitslag 2-9 (site: 2-8)
+- Loenermark - VVV: De Volkskrant 1988-08-08: uitslag 2-9 (site: 2-8)
 - VVV - Roda JC Kerkrade: De Volkskrant 1988-08-22: doelpunt Frits Nöllgen in minuut 34 (site: 33); doelpunt René Eijer in minuut 47 (site: 48)
 - VVV - Roda JC Kerkrade: Limburgsch Dagblad 1988-08-22: doelpunt Frits Nöllgen in minuut 34 (site: 33); doelpunt René Eijer in minuut 47 (site: 48)
 - VVV - Roda JC Kerkrade: Leeuwarder Courant 1988-08-22: doelpunt Frits Nöllgen in minuut 34 (site: 33); doelpunt René Eijer in minuut 47 (site: 48)
@@ -1082,6 +1085,7 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - FC Groningen: Algemeen Dagblad 1988-09-19: doelpunt Jos Luhukay in minuut 90 (site: 89)
 - VVV - FC Groningen: Leeuwarder Courant 1988-09-19: doelpunt Jos Luhukay in minuut 90 (site: 89)
 - DOVO - VVV: Wikipedia – VVV in het seizoen 1988/89: doelpuntenmakers VVV: Boere 3', Slagboom 21', Boere 30', Luhukay 45', Luhukay 79' (site: Jeroen Boere 2', Jeroen Boere 20', Jeroen Boere 29', Jos Luhukay 44', Jos Luhukay 77')
+- DOVO - VVV: Limburgsch Dagblad 1988-10-03: doelpunt Jos Luhukay in minuut 78 (site: 77)
 - VVV - MVV Maastricht: voetbal.com: doelpunt VVV in minuut 90: voetbal.com noemt Rob Delahaye (site: Jos Rutten)
 - VVV - MVV Maastricht: Limburgsch Dagblad 1988-10-08: doelpunt Hans Vincent in minuut 71 (site: 70)
 - VVV - MVV Maastricht: De Volkskrant 1988-10-08: doelpunt Hans Vincent in minuut 71 (site: 70)
@@ -1095,6 +1099,8 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - Roda JC Kerkrade - VVV: Algemeen Dagblad 1989-01-30: strafschop: 6' Remy Reynierse: strafschop (wij: geen)
 - Roda JC Kerkrade - VVV: Leeuwarder Courant 1989-01-30: strafschop: 6' Remy Reynierse: strafschop (wij: geen)
 - Roda JC Kerkrade - VVV: Nieuwsblad van het Noorden 1989-01-30: strafschop: 6' Remy Reynierse: strafschop (wij: geen)
+- Roda JC Kerkrade - VVV: Limburgsch Dagblad 1989-01-30: strafschop: 6' Remy Reynierse: strafschop (wij: geen)
+- Roda JC Kerkrade - VVV: Het Vrije Volk 1989-01-30: strafschop: 6' Remy Reynierse: strafschop (wij: geen)
 - FC Volendam - VVV: De Volkskrant 1989-04-03: doelpunt Rob Rijnink in minuut 27 (site: 26)
 - FC Volendam - VVV: Leeuwarder Courant 1989-04-03: doelpunt Rob Rijnink in minuut 27 (site: 26)
 - FC Volendam - VVV: Algemeen Dagblad 1989-04-03: doelpunt Rob Rijnink in minuut 27 (site: 26)
@@ -1124,7 +1130,9 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - FC Dordrecht - VVV: Algemeen Dagblad 1990-01-22: doelpunten: 2' Peters (wij: Roger Polman 2')
 - FC Dordrecht - VVV: Leeuwarder Courant 1990-01-22: doelpunten: 2' Peters (wij: Roger Polman 2')
 - FC Dordrecht - VVV: NRC Handelsblad 1990-01-22: doelpunten: 2' Peters (wij: Roger Polman 2')
+- FC Dordrecht - VVV: Limburgsch Dagblad 1990-01-22: doelpunt Roger Polman in minuut 4 (site: 2); doelpunt Frank van der Woude in minuut 25 (site: 28); doelpunt Earnest Stewart in minuut 84 (site: 81)
 - FC Dordrecht - VVV: voetbalarchieven.nl: doelpunten: 2' Peters (wij: Roger Polman 2')
+- FC Dordrecht - VVV: Het Vrije Volk 1990-01-22: doelpuntenmakers: 1' Peters (site: Roger Polman 2'); doelpunt Frank van der Woude in minuut 14 (site: 28); doelpunt Earnest Stewart in minuut 83 (site: 81)
 - VVV - SC Heerenveen: Algemeen Dagblad 1990-04-23: doelpunten: 63' Gertjan Verbeek (wij: Marten Dijk 35')
 - VVV - SC Heerenveen: voetbalarchieven.nl: doelpunten: 63' Gertjan Verbeek (wij: Marten Dijk 35')
 - VVV - De Graafschap: De Volkskrant 1990-05-07: doelpunt Wim van Brenk in minuut 44 (site: 45); doelpunt Marc Korsten in minuut 46 (site: 47); doelpunt Frans Nijssen in minuut 84 (site: 85)
@@ -1163,11 +1171,17 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - FC Dordrecht: De Telegraaf 1990-12-10: doelpunt Jos Rutten in minuut 33 (site: 34); doelpunt Ries Fok in minuut 46 (site: 57)
 - FC Dordrecht - VVV: Transfermarkt: doelpunt Michel Langerak in minuut 48 (site: 47); doelpunt Maurice Graef in minuut 70 (site: 68)
 - FC Dordrecht - VVV: Wikipedia – Eerste divisie 1990/91 (nacompetitie)/Wedstrijden: doelpunt Maurice Graef in minuut 70 (site: 68); 3.500 toeschouwers (site: 2.600)
+- FC Dordrecht - VVV: De Volkskrant 1991-05-27: doelpunt Michel Langerak in minuut 48 (site: 47); doelpunt Maurice Graef in minuut 70 (site: 68)
 - Go Ahead Eagles - VVV: Wikipedia – VVV in het seizoen 1991/92: thuis/uit: VVV thuis (site: VVV uit)
+- Go Ahead Eagles - VVV: Limburgsch Dagblad 1991-07-25: thuis/uit: gespeeld in Wanssum, neutraal (site: Go Ahead Eagles thuis)
+- Go Ahead Eagles - VVV: Limburgsch Dagblad 1991-07-22: thuis/uit: gespeeld in Wanssum, neutraal (site: Go Ahead Eagles thuis)
 - Willem II - VVV: Limburgsch Dagblad 1991-08-22: doelpunt John Feskens in minuut 47 (site: 48)
 - Willem II - VVV: De Volkskrant 1991-08-22: doelpunt John Feskens in minuut 47 (site: 48)
 - Willem II - VVV: Nieuwsblad van het Noorden 1991-08-22: doelpunt John Feskens in minuut 47 (site: 48)
 - Willem II - VVV: Trouw 1991-08-22: doelpunt John Feskens in minuut 47 (site: 48)
+- Rheden - VVV: Wikipedia – VVV in het seizoen 1991/92: doelpunt Maurice Graef in minuut 99 (site: 95)
+- Rheden - VVV: Limburgsch Dagblad 1992-01-06: doelpunt Maurice Graef in minuut 100 (site: 95); doelpunt Peter Tillmann in minuut 109 (site: 110)
+- Rheden - VVV: Algemeen Dagblad 1992-01-06: doelpunt Maurice Graef in minuut 99 (site: 95)
 - VVV - Fortuna Sittard: De Volkskrant 1992-04-06: doelpunt Anton Janssen in minuut 2 (site: 1); doelpunt Michel Haan in minuut 71 (site: 72); doelpunt Marco Boogers in minuut 90 (site: 89)
 - VVV - Fortuna Sittard: Limburgsch Dagblad 1992-04-06: doelpunt Anton Janssen in minuut 2 (site: 1); doelpunt Michel Haan in minuut 71 (site: 72); doelpunt Marco Boogers in minuut 90 (site: 89)
 - VVV - Fortuna Sittard: Algemeen Dagblad 1992-04-06: doelpunt Anton Janssen in minuut 2 (site: 1); doelpunt Michel Haan in minuut 71 (site: 72); doelpunt Marco Boogers in minuut 90 (site: 89)
@@ -1175,14 +1189,17 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - Heythuysen - VVV: Wikipedia – VVV in het seizoen 1991/92: uitslag SV Heythuysen – VVV 1-9 (site: Heythuysen – VVV 1-10)
 - VVV - Fortuna Sittard: Limburgsch Dagblad 1992-07-27: noemt Fortuna Sittard als thuisploeg (Fortuna Sittard-VVV 6-1, Limburg Cup) (site: thuisduel VVV)
 - VVV - Roda JC Kerkrade: Wikipedia – VVV in het seizoen 1992/93: thuis/uit: VVV uit (site: VVV thuis)
+- VVV - Roda JC Kerkrade: Limburgsch Dagblad 1992-07-27: thuis/uit: Roda JC – VVV 0-1 in Kerkrade (Limburg Cup), VVV uit (site: VVV thuis)
+- VVV - Roda JC Kerkrade: Limburgsch Dagblad 1992-07-25: thuis/uit: Roda JC – VVV 0-1 in Kerkrade (Limburg Cup), VVV uit (site: VVV thuis)
 - VVV - SC Veendam: De Volkskrant 1992-11-16: doelpunt Maurice Graef in minuut 72 (site: 74); doelpunt Martin Drent in minuut 89 (site: 88)
 - VVV - SC Veendam: Algemeen Dagblad 1992-11-16: doelpunt Maurice Graef in minuut 72 (site: 74); doelpunt Martin Drent in minuut 89 (site: 88)
 - VVV - SC Veendam: Leeuwarder Courant 1992-11-16: doelpunt Maurice Graef in minuut 72 (site: 74); doelpunt Martin Drent in minuut 89 (site: 88)
 - VVV - SC Veendam: De Telegraaf 1992-11-16: doelpunt Maurice Graef in minuut 72 (site: 74); doelpunt Martin Drent in minuut 89 (site: 88)
-- VVV - ADO Den Haag: De Telegraaf 1993-03-27: doelpunten: 79' Harold Derix (wij: Geert Braem 38')
+- VVV - ADO Den Haag: De Telegraaf 1993-03-27: doelpuntenmakers: 79' Derix (site: Geert Braem 38'); doelpunt Tijjani Babangida in minuut 16 (site: 17); doelpunt Maurice Graef in minuut 23 (site: 24); doelpunt Harold Derix in minuut 37 (site: 79); doelpunt Juno Verberne in minuut 54 (site: 55)
 - VVV - ADO Den Haag: voetbalarchieven.nl: doelpunten: 79' Harold Derix (wij: Geert Braem 38')
+- VVV - ADO Den Haag: Algemeen Dagblad 1993-03-27: doelpuntenmakers: 79' Derix (site: Geert Braem 38'); doelpunt Tijjani Babangida in minuut 16 (site: 17); doelpunt Maurice Graef in minuut 23 (site: 24); doelpunt Harold Derix in minuut 37 (site: 79); doelpunt Juno Verberne in minuut 54 (site: 55)
+- VVV - RBC Roosendaal: Limburgsch Dagblad 1993-05-17: doelpunt Mike But in minuut 76 (site: 74); doelpunt Maurice Graef in minuut 90 (site: 84)
 - VVV - FC Groningen: voetbalarchieven.nl: strafschop: 41' Jos Roossien: geen strafschop (wij: strafschop)
-- VVV - FC Groningen: De Volkskrant 1994-02-07: strafschop: 41' Jos Roossien: geen strafschop (wij: strafschop)
 - VVV - FC Groningen: Algemeen Dagblad 1994-02-07: strafschop: 41' Jos Roossien: geen strafschop (wij: strafschop)
 - VVV - FC Groningen: Leeuwarder Courant 1994-02-07: strafschop: 41' Jos Roossien: geen strafschop (wij: strafschop)
 - VVV - FC Groningen: De Telegraaf 1994-02-07: strafschop: 41' Jos Roossien: geen strafschop (wij: strafschop)
@@ -1194,24 +1211,28 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - Panningen - VVV: Transfermarkt: doelpunt Thijs Doensen in minuut 6 (site: 5); doelpunt Thijs Doensen in minuut 48 (site: 47); doelpunt Gerald Sibon in minuut 86 (site: 87)
 - Panningen - VVV: Wikipedia – VVV in het seizoen 1994/95: doelpunt Nico van der Meer in minuut 82 (site: 83); doelpunt Jay Driessen in minuut 75 (site: 74); doelpunt Thijs Doensen in minuut 48 (site: 47); doelpunt Thijs Doensen in minuut 7 (site: 5)
 - VVV - FC Eindhoven: Nieuwsblad van het Noorden 1994-09-19: strafschop: 60' Dogan Corneille: strafschop (wij: geen); doelpunt Gerald Sibon in minuut 17 (site: 18); doelpunt Elden de Getrouwe in minuut 28 (site: 23); doelpunt Bert Spee in minuut 56 (site: 57); doelpunt Dogan Corneille in minuut 60 (site: 61); doelpunt Jay Driessen in minuut 62 (site: 63); doelpunt Gerald Sibon in minuut 67 (site: 68)
-- VVV - FC Eindhoven: De Telegraaf 1994-09-19: strafschop: 60' Dogan Corneille: strafschop (wij: geen); doelpunt Gerald Sibon in minuut 17 (site: 18); doelpunt Elden de Getrouwe in minuut 28 (site: 23); doelpunt Bert Spee in minuut 56 (site: 57); doelpunt Dogan Corneille in minuut 60 (site: 61); doelpunt Jay Driessen in minuut 62 (site: 63); doelpunt Gerald Sibon in minuut 67 (site: 68)
+- VVV - FC Eindhoven: De Telegraaf 1994-09-19: doelpunt Gerald Sibon in minuut 17 (site: 18); doelpunt Elden de Getrouwe in minuut 28 (site: 23); doelpunt Bert Spee in minuut 56 (site: 57); doelpunt Dogan Corneille in minuut 60 (site: 61); strafschop: 61' Dogan Corneille: strafschop (wij: geen); doelpunt Jay Driessen in minuut 62 (site: 63); doelpunt Gerald Sibon in minuut 67 (site: 68)
 - VVV - FC Eindhoven: Trouw 1994-09-19: strafschop: 60' Dogan Corneille: strafschop (wij: geen); doelpunt Gerald Sibon in minuut 17 (site: 18); doelpunt Elden de Getrouwe in minuut 28 (site: 23); doelpunt Bert Spee in minuut 56 (site: 57); doelpunt Dogan Corneille in minuut 60 (site: 61); doelpunt Jay Driessen in minuut 62 (site: 63); doelpunt Gerald Sibon in minuut 67 (site: 68)
 - VVV - FC Eindhoven: Het Parool 1994-09-19: strafschop: 60' Dogan Corneille: strafschop (wij: geen); doelpunt Gerald Sibon in minuut 17 (site: 18); doelpunt Elden de Getrouwe in minuut 28 (site: 23); doelpunt Bert Spee in minuut 56 (site: 57); doelpunt Dogan Corneille in minuut 60 (site: 61); doelpunt Jay Driessen in minuut 62 (site: 63); doelpunt Gerald Sibon in minuut 67 (site: 68)
+- VVV - FC Eindhoven: Algemeen Dagblad 1994-09-19: strafschop: 61' Dogan Corneille: strafschop (wij: geen)
 - VVV - MVV Maastricht: Wikipedia – VVV in het seizoen 1994/95: thuis/uit: VVV uit (site: VVV thuis)
-- VVV - AZ: De Volkskrant 1995-03-13: doelpunten: 15' Kooyman (wij: Bert Spee (e.d.) 16')
+- VVV - AZ: De Volkskrant 1995-03-13: doelpuntenmakers: 15' Kooyman (site: Bert Spee 16'); doelpunt John Mutsaers in minuut 74 (site: 71)
 - VVV - AZ: Algemeen Dagblad 1995-03-13: doelpunten: 15' Kooyman (wij: Bert Spee (e.d.) 16')
 - VVV - AZ: Het Parool 1995-03-13: doelpunten: 15' Kooyman (wij: Bert Spee (e.d.) 16')
 - VVV - SC Veendam: De Volkskrant 1995-05-08: doelpunten: volgorde: Pol van Boekel, René Alberts, Pieter Wiersma (wij: Alberts, Boekel, Wiersma)
 - VVV - SC Veendam: Het Parool 1995-05-08: doelpunten: volgorde: Pol van Boekel, René Alberts, Pieter Wiersma (wij: Alberts, Boekel, Wiersma)
 - FC Dordrecht - VVV: Wikipedia – VVV in het seizoen 1995/96: thuis/uit: VVV thuis (site: VVV uit)
 - FC Dordrecht - VVV: Algemeen Dagblad 1995-08-01: aangekondigd als VVV – Dordrecht '90 in Wanssum, neutraal terrein (site: FC Dordrecht – VVV)
+- FC Dordrecht - VVV: De Volkskrant 1995-07-29: aangekondigd als VVV – Dordrecht '90 in Wanssum, neutraal terrein (site: FC Dordrecht – VVV)
 - TOP Oss - VVV: Transfermarkt: doelpuntenmakers: (geen) (site: Van de Heuvel 69')
 - VVV - PEC Zwolle: Transfermarkt: doelpuntenmakers: Harry Sinkgraven 41' (site: Roger Polman 41')
 - VVV - PEC Zwolle: voetbalarchieven.nl: doelpunten: None' None (e.d.) (wij: Roger Polman 41')
+- VVV - PEC Zwolle: Algemeen Dagblad 1996-01-22: doelpuntenmakers: 41' Sinkgraven (eigen doelpunt) (site: Roger Polman 41'); doelpunt Lucian Ilie in minuut 72 (site: 73)
 - VVV - ADO Den Haag: voetbalarchieven.nl: doelpunten: None' Dennis te Braak (wij: Michael Evans 51')
 - RVV - VVV: Wikipedia – VVV in het seizoen 1996/97: tegenstander RVW (site: RVV)
 - VVV - NEC: Wikipedia – VVV in het seizoen 1996/97: thuis/uit: VVV uit (site: VVV thuis)
 - VVV - Patro Eisden: Wikipedia – VVV in het seizoen 1997/98: thuis/uit: VVV uit (site: VVV thuis)
+- VVV - Patro Eisden: Algemeen Dagblad 1997-07-28: thuis/uit: gespeeld in Sittard, neutraal; Patro Eisden won na strafschoppen (site: VVV thuis)
 - Haarlem - VVV: Transfermarkt: doelpuntenmakers: Nico van der Meer 57' (site: René van den Brink 57'); doelpunt Michael Evans in minuut 19 (site: 20)
 - Leonidas - VVV: Wikipedia – VVV in het seizoen 1997/98: uitslag Leonidas – VVV 1-1 (site: Leonidas – VVV 3-1)
 - Telstar - VVV: voetbalarchieven.nl: doelpunten: None' Pieren (wij: Maurice Graef 54'); doelpunten: None' Pieren (wij: Maurice Graef 60')
@@ -1222,45 +1243,61 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - Qatar: Wikipedia – VVV in het seizoen 1999/00: thuis/uit: VVV uit (site: VVV thuis)
 - SC Veendam - VVV: Transfermarkt: doelpuntenmakers: Toine Rorije 70' (site: Marnix Kolder 69'); doelpunt Michael Evans in minuut 85 (site: 87)
 - SC Veendam - VVV: voetbalarchieven.nl: strafschop: 87' Michael Evans: strafschop (wij: geen)
+- SC Veendam - VVV: Algemeen Dagblad 1999-12-13: doelpunt Marnix Kolder in minuut 70 (site: 69); doelpunt Michael Evans in minuut 83 (site: 87)
 - TOP Oss - VVV: Transfermarkt: doelpuntenmakers: Niki Leferink 71' (site: Bernard Hofstede 71')
 - TOP Oss - VVV: voetbalarchieven.nl: doelpunten: None' Niki Leferink (wij: Bernard Hofstede 71')
+- TOP Oss - VVV: Algemeen Dagblad 2000-01-31: doelpuntenmakers: 71' Leferink (site: Bernard Hofstede 71'); doelpunt Maurice Graef in minuut 19 (site: 18); doelpunt Maurice Graef in minuut 30 (site: 29); doelpunt Maurice Hofman in minuut 57 (site: 56); doelpunt Dik Heesen in minuut 82 (site: 80)
 - Telstar - VVV: voetbalarchieven.nl: doelpunten: None' Marco Boogers (wij: Richard Stricker 73'); doelpunten: None' Marco Boogers (wij: Richard Stricker 84')
 - NEC - VVV: Wikipedia – VVV in het seizoen 2000/01: thuis/uit: VVV thuis (site: VVV uit)
+- NEC - VVV: Algemeen Dagblad 2000-08-04: thuis/uit: gespeeld in Zeeland (Noord-Brabant), neutraal, als VVV – NEC 0-3 (site: NEC thuis)
+- NEC - VVV: Algemeen Dagblad 2000-08-05: thuis/uit: gespeeld in Zeeland (Noord-Brabant), neutraal, als VVV – NEC 0-3 (site: NEC thuis)
 - VVV - FC Volendam: voetbalarchieven.nl: strafschop: 90' Maurice Graef: strafschop (wij: geen)
+- VVV - FC Volendam: Algemeen Dagblad 2000-08-21: doelpunt Yuri Rose in minuut 11 (site: 12); doelpunt Mathieu Boots in minuut 90 (site: 89); strafschop: 90' Maurice Graef: strafschop (wij: geen)
 - FC Dordrecht - VVV: voetbalarchieven.nl: doelpunten: None' Michael Evans (wij: Rob Zegers 68')
 - VVV - PEC Zwolle: voetbalarchieven.nl: strafschop: 54' Robert Wijnands: strafschop (wij: geen)
+- VVV - PEC Zwolle: Algemeen Dagblad 2001-05-28: doelpunt Robert Wijnands in minuut 55 (site: 54); strafschop: 54' Robert Wijnands: strafschop (wij: geen); doelpunt Súni Olsen in minuut 64 (site: 63); doelpunt Súni Olsen in minuut 72 (site: 70)
 - FC Emmen - VVV: voetbalarchieven.nl: strafschop: 45' Joseph Oosting: strafschop (wij: geen)
+- FC Emmen - VVV: Algemeen Dagblad 2001-09-10: strafschop: 45' Joseph Oosting: strafschop (wij: geen)
 - Heracles Almelo - VVV: voetbalarchieven.nl: strafschop: 58' Roy Stroeve: geen strafschop (wij: strafschop)
+- Heracles Almelo - VVV: Algemeen Dagblad 2001-10-22: doelpuntenmakers: 3' Kocks (site: Roy Stroeve 3')
 - VVV - RBC Roosendaal: voetbalarchieven.nl: strafschop: 75' Bernard Hofstede: strafschop (wij: geen); strafschop: 87' Bernard Hofstede: strafschop (wij: geen)
+- VVV - RBC Roosendaal: Algemeen Dagblad 2001-12-22: doelpunt Bernard Hofstede in minuut 74 (site: 75); strafschop: 87' Bernard Hofstede: strafschop (wij: geen)
 - FC Volendam - VVV: voetbalarchieven.nl: doelpunten: None' Marcel Meeuwis (wij: Christophe Geebelen 78')
 - SC Veendam - VVV: voetbalarchieven.nl: doelpunten: None' Ben Mbemba Mangaka (wij: Christophe Geebelen 16')
+- SC Veendam - VVV: Algemeen Dagblad 2002-10-26: doelpuntenmakers: 16' Mbemba (site: Christophe Geebelen 16')
 - VVV - Alemannia Aachen: Wikipedia – VVV in het seizoen 2002/03: thuis/uit: VVV uit (site: VVV thuis)
 - VVV - SC Heerenveen: Wikipedia – VVV in het seizoen 2002/03: thuis/uit: VVV uit (site: VVV thuis)
 - VVV - FC Emmen: Transfermarkt: doelpunten: volgorde bij Transfermarkt anders (site: Martijn van Galen 15', Rodney Cairo 90'); doelpunt Martijn van Galen in minuut 90 (site: 15); doelpunt Rodney Cairo in minuut 15 (site: 90)
 - VVV - FC Emmen: voetbalarchieven.nl: doelpunten: volgorde: Rodney Cairo, Martijn van Galen (wij: Galen, Cairo)
+- VVV - FC Emmen: statarea.com: doelpunt Martijn van Galen in minuut 14 (site: 15)
 - Gazi Osman Pasa - VVV: Wikipedia – VVV-Venlo in het seizoen 2003/04: datum 18-1-2004 (site: 19-1-2004)
 - Haarlem - VVV: Transfermarkt: doelpunt Geoffrey Verweij in minuut 44 (site: 45)
 - Haarlem - VVV: RSSSF – Netherlands 2003/04: doelpunt Geoffrey Verweij in minuut 47 (site: 45); doelpunt Jeroen Ketting in minuut 48 (site: 45)
 - Fortuna Sittard - VVV: voetbalarchieven.nl: doelpunten: None' Arno Arts (wij: Marcel Meeuwis 54')
 - Telstar - VVV: Wikipedia – VVV-Venlo in het seizoen 2004/05: basis: Wikipedia noemt Van Loenhout, site Djimmie van Putten
 - Excelsior - VVV: voetbalarchieven.nl: strafschop: 47' Damien Hertog: strafschop (wij: geen)
+- Excelsior - VVV: SupVer PSV (bericht van PSV.nl) 2006-04-01: strafschop: 47' Damien Hertog: strafschop (wij: geen)
 - VVV - Helmond Sport: Wikipedia – VVV-Venlo in het seizoen 2006/07: basis: Wikipedia noemt Broers, Platvoet, Hughes, site Niels Fleuren, Karim Soltani, Dirk-Jan Derksen
 - VVV - FC Dordrecht: Wikipedia – VVV-Venlo in het seizoen 2006/07: basis: Wikipedia noemt Soltani, site Leon Kantelberg
 - VVV - Heracles Almelo: voetbal.com: 5.860 toeschouwers (site: 6.000)
 - Maccabi Tel Aviv - VVV: Wikipedia – VVV-Venlo in het seizoen 2008/09: uitslag 2-2 (VVV thuis) (site: 2-2)
 - FC Eindhoven - VVV: Transfermarkt: doelpunten: volgorde bij Transfermarkt anders (site: Frank van Kouwen 45', Ruben Schaken 90', Sandro Calabro 90', Serhat Koç 90'); doelpunt Sandro Calabro in minuut 90+2 (site: 90)
+- FC Eindhoven - VVV: ESPN: doelpunt Frank van Kouwen in minuut 45+2 (site: 45); doelpunt Sandro Calabro in minuut 90+2 (site: 90); doelpunt Serhat Koç in minuut 90+2 (site: 90)
+- FC Eindhoven - VVV: statarea.com: doelpunten: volgorde anders (site: Frank van Kouwen 45', Ruben Schaken 90', Sandro Calabro 90', Serhat Koç 90'); doelpunt Ruben Schaken in minuut 89 (site: 90)
 - TOP Oss - VVV: Transfermarkt: doelpunt Karim Fachtali in minuut 37 (site: 36); doelpunt Sandro Calabro in minuut 65 (site: 67)
 - TOP Oss - VVV: Wikipedia – VVV-Venlo in het seizoen 2008/09: doelpunt Calabro in minuut 65 (site: 67)
 - VVV - NAC Breda: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Timisela, site Ferry de Regt
 - FC Groningen - VVV: Wikipedia – VVV-Venlo in het seizoen 2009/10: basis: Wikipedia noemt Van Kouwen, site Michael Timisela
 - VVV - NEC: Wikipedia – VVV-Venlo in het seizoen 2009/10: 7.220 toeschouwers (site: 7.500); basis: Wikipedia noemt Boffin, De Regt, site Kevin Begois, Sjors Verdellen
 - VVV - Go Ahead Eagles: Wikipedia – VVV-Venlo in het seizoen 2010/11 (mannen): thuis/uit: VVV uit (site: VVV thuis)
+- VVV - Go Ahead Eagles: ga-eaglesdeventer.nl (blog): thuis/uit: gespeeld in Terwolde, neutraal (site: VVV thuis)
 - VVV - Fortuna Düsseldorf: Wikipedia – VVV-Venlo in het seizoen 2011/12 (mannen): thuis/uit: VVV uit (site: VVV thuis)
 - Fortuna Sittard - VVV: Wikipedia – VVV-Venlo in het seizoen 2012/13: uitslag 2-0 (VVV thuis) (site: 0-2)
 - Go Ahead Eagles - VVV: Wikipedia – VVV-Venlo in het seizoen 2012/13: uitslag 2-2 (site: 4-4); 2.251 toeschouwers (site: 3.000)
 - VVV - Helmond Sport: Transfermarkt: doelpuntenmakers: Jannenga 47' (site: Nieskens 47', eigen doelpunt)
 - VVV - De Graafschap: Transfermarkt: doelpunt Piotr Parzyszek in minuut 7 (site: 9); doelpunt Piotr Parzyszek in minuut 29 (site: 28); doelpunt Piotr Parzyszek in minuut 66 (site: 60); doelpunt Rogier Meijer in minuut 90+4 (site: 90)
 - VVV - De Graafschap: Wikipedia – VVV-Venlo in het seizoen 2013/14: doelpunt Parzyszek in minuut 7 (site: 9); doelpunt Parzyszek in minuut 66 (site: 60)
+- VVV - De Graafschap: ESPN: doelpunt Piotr Parzyszek in minuut 66 (site: 60); doelpunt Rogier Meijer in minuut 90+3 (site: 90)
 - De Graafschap - VVV: Wikipedia – VVV-Venlo in het seizoen 2014/15: doelpunten De Graafschap: Van Ewijk (site: Jerry van Wolfgang); scheidsrechter Martens (site: Edwin van de Graaf)
 - RKC Waalwijk - VVV: Wikipedia – VVV-Venlo in het seizoen 2014/15: scheidsrechter Otto (site: Rob Dieperink)
 - KSV Horn - VVV: Wikipedia – VVV-Venlo in het seizoen 2016/17: uitslag 1-21 (site: 1-20)

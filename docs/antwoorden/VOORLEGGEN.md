@@ -117,3 +117,102 @@ Advies B, samengevat:
 | O30 | 7-8-1988 | Loenermark – VVV 2-8 | 2-8 | alleen PB (Trouw, Telegraaf, NvhN): 2-9, met de VVV-makers. Wikipedia: 2-7 (correctie 25-12-2026; eerder stond hier 2-8) | nader zoeken: één herkomst (LD zoeken) |
 | O36 | 1-8-1995 | FC Dordrecht – VVV 4-0 | uit | AD (aankondiging): VVV – Dordrecht '90 in Wanssum, 19.00 uur; geen uitslag | nader zoeken: steunt de datum, niet uit/thuis |
 | O31, O33 | 1991, 1992 | Go Ahead Eagles – VVV; VVV – Roda JC | – | AD 27-7-1991 en LD 27-7-1992 noemen het duel, zonder uitslag | blijven op de zoeklijst |
+
+# Rest 26-12-2026 (antwoord op `restonderzoek.md`)
+
+Antwoord: `bronnen_rest_ronde1.json` (deel 1 en 2, 44 duels) en `bronnen_rest_ronde2.json` (deel 3, 42 oefenduels). Elke bron is
+apart vergeleken; `klopt` uit het antwoord is niet overgenomen. Herkomst: De Volkskrant, Trouw, NRC, Leeuwarder Courant, Nieuwsblad van het Noorden, Het
+Parool, De Telegraaf en het Algemeen Dagblad tellen tot 1995 samen als één herkomst, het persbureau. Het AD telt apart als het aantoonbaar een eigen
+verslag heeft (D270). Na 1995 is het AD een eigen herkomst. Het Limburgsch Dagblad (LD), Het Vrije Volk (HVV) en ESPN zijn eigen
+herkomsten. statarea.com en het supportersblog zijn zwak en tellen alleen als steun. VA = voetbalarchieven.nl, TM = Transfermarkt.
+
+## Verwerkt: doelpuntminuten (twee herkomsten buiten Transfermarkt en het clubarchief geven dezelfde minuut)
+
+| ID | Duel | Was | Nu | Bronnen |
+|---|---|---|---|---|
+| D241 | VVV – ADO Den Haag 6-1 (26-3-1993) | Derix 80' | 79' | LD + persbureau (AD, Telegraaf) |
+| M04 | Roda JC – VVV 3-1 n.v. (beker, 26-4-1988) | Smeets 108' | 100' | LD + HVV + Telegraaf (TM en voetbal.com: 99') |
+| D113 | DOVO – VVV 3-5 (beker, 1-10-1988) | Boere 2', Slagboom 20', Selfhout 61', Spelbos 80' | 3', 21', 62', 81' | LD + persbureau (Leeuwarder Courant; die noemt Boere als maker van de 21') |
+| M05 | FC Eindhoven – VVV 2-0 (15-10-1989) | Coumans 41' | 42' | LD + persbureau (Volkskrant) |
+| D236 | VVV – FC Emmen 6-0 (5-2-1993) | Graef 26', Driessen 64' | 25', 63' | LD + persbureau (AD) |
+| D243 | VVV – AZ 4-1 (12-4-1993) | Braem 78' | 77' | LD + persbureau (AD) |
+
+Gevolg in `stats.json`: alleen de minuut van het eerste doelpunt van Jeroen Boere (2 → 3) en Gerrie Slagboom (20 → 21); beide eerste
+doelpunten vielen bij DOVO. Andere tellingen veranderen niet.
+
+## Voorleggen: makers, eigen doelpunten, strafschoppen en volgorde (niet gewijzigd)
+
+| ID | Duel | Wij | Bronnen | Advies | Gevolg statistiek |
+|---|---|---|---|---|---|
+| D055 | FC Groningen – VVV 3-4 (27-4-1986) | Mason 32', Van den Berg 36', De Kock 51' | LD en persbureau (NvhN, Mason 33'): zelfde volgorde; TM anders | laten staan: twee herkomsten steunen ons | geen |
+| D122 | Roda JC – VVV 2-1 (29-1-1989) | 0-1 Reynierse 6', gewoon | LD, HVV en persbureau: strafschop | overnemen: drie herkomsten | Reynierse strafschopdoelpunten +1 |
+| D150 | FC Dordrecht – VVV 1-2 (20-1-1990) | 0-1 Polman 2' | LD: Polman (4'). HVV, persbureau en VA: Peters. Volgens beide verslagen schoot Marcel Peters en ging de bal via Polman erin | overnemen: Marcel Peters (staat in onze opstelling); drie herkomsten | Polman −1, Marcel Peters +1 |
+| D241 | VVV – ADO Den Haag 6-1 (26-3-1993) | 3-0 Braem 38' | LD: Braem. Persbureau (AD, Telegraaf) en VA: Derix 37' | laten staan: blijft verdeeld | geen |
+| D261 | VVV – FC Groningen 1-3 (5-2-1994) | 0-2 Roossien 41', strafschop | LD, Volkskrant-verslag en VA: strafschop. De persbureaulijstjes noemen hem niet | laten staan: bevestigd | geen |
+| D270 | VVV – FC Eindhoven 5-1 (17-9-1994) | 3-1 Corneille 61', gewoon | Persbureau (Telegraaf e.a.) en een eigen AD-verslag: strafschop. LD (pagina gezien) noemt geen strafschop | overnemen: twee herkomsten | Corneille strafschopdoelpunten +1 |
+| D290 | VVV – AZ 0-4 (11-3-1995) | 0-1 eigen doelpunt Spee 16' | alleen persbureau (Volkskrant, AD, Parool): Kooyman 15' | laten staan: één herkomst | geen |
+| M09 | TOP Oss – VVV 1-5 (beker, 30-8-1995) | Van de Heuvel 69' | Parool (persbureau): Van de Heuvel 70' | maker bevestigd; minuut laten staan (één herkomst) | geen |
+| D317 | VVV – PEC Zwolle 1-1 (20-1-1996) | 1-0 Polman 41' | AD: eigen doelpunt Sinkgraven 41'. TM: Sinkgraven. VA: eigen doelpunt | overnemen: eigen doelpunt Sinkgraven (drie herkomsten) | Polman −1 |
+| D364 | Haarlem – VVV 3-2 (10-9-1997) | 1-2 Van den Brink 57', strafschop | AD: Van der Brink 57', strafschop | laten staan: AD steunt ons (TM: Van der Meer) | geen |
+| D399 | VVV – PEC Zwolle 1-1 (25-9-1998) | 0-1 Tuhuteru 45', 1-1 Pieren 66' | AD en voetbal.com: zelfde volgorde. TM en VA: Pieren eerst | laten staan: twee herkomsten steunen ons | geen |
+| D441 | SC Veendam – VVV 5-1 (11-12-1999) | 5-0 Kolder 69'; 5-1 Evans 87', gewoon | AD: Kolder 70'; Evans 83' zonder strafschop (AD geeft strafschoppen aan). TM: Rorije. VA: Evans strafschop | laten staan: maker en "geen strafschop" bevestigd door AD; de minuut van Evans blijft verdeeld (AD 83', TM 85', wij 87') | geen |
+| D444 | TOP Oss – VVV 2-4 (29-1-2000) | 1-4 Hofstede 71' | AD, TM en VA: Leferink 71', geen eigen doelpunt. voetbal.com: Hofstede. Leferink staat in onze VVV-opstelling, dus geen eigen doelpunt | overnemen: Leferink (drie herkomsten) | Hofstede −1, Leferink +1 |
+| D459 | VVV – FC Volendam 1-2 (19-8-2000) | 1-2 Graef 90', gewoon | AD en VA: strafschop | overnemen | Graef strafschopdoelpunten +1 |
+| D491 | VVV – PEC Zwolle 0-3 (26-5-2001) | 0-1 Wijnands 54', gewoon | AD en VA: strafschop | overnemen | strafschoppen tegen +1 |
+| D495 | FC Emmen – VVV 3-1 (8-9-2001) | 3-1 Oosting 45', gewoon | AD en VA: strafschop | overnemen | strafschoppen tegen +1 |
+| D501 | Heracles Almelo – VVV 4-1 (20-10-2001) | 1-0 Stroeve 3'; 3-1 Stroeve 58', strafschop | Strafschop: AD en heraclesstatistieken.nl (VA: geen). 1-0: heraclesstatistieken.nl Stroeve, AD Kocks | laten staan: strafschop bevestigd door twee herkomsten; voor de 1-0 steunt de Heracles-site ons | geen |
+| D509 | VVV – RBC Roosendaal 2-0 (21-12-2001) | Hofstede 75' en 87', geen strafschop | 87': AD en VA strafschop. 75' (AD 74'): AD geen strafschop, VA wel | 87' overnemen als strafschop; 75' laten staan | Hofstede strafschopdoelpunten +1 |
+| D529 | SC Veendam – VVV 3-2 (25-10-2002) | 1-1 Geebelen 16' | AD: Mbemba 16'. VA: Mbemba (Mangaka). Ben Mbemba staat in onze opstelling; Transfermarkt noemt hem Ben Mbemba Mangaka, dezelfde persoon | overnemen | Geebelen −1, Mbemba +1 |
+| D538 | VVV – FC Emmen 1-1 (14-2-2003) | Van Galen 15', Cairo 90' | voetbal.com en statarea (zwak, 14'): zelfde volgorde. TM en VA: Cairo eerst | laten staan | geen |
+| D654 | Excelsior – VVV 3-1 (31-3-2006) | 2-1 Hertog 47', gewoon | PSV-bericht en VA: strafschop | overnemen | strafschoppen tegen +1 |
+| M15 | FC Eindhoven – VVV 1-3 (22-8-2008) | Van Kouwen 45', Schaken 90', Calabro 90', Koç 90' | ESPN: 45+2', 90', 90+2', 90+2', in onze volgorde. statarea (zwak): Koç vóór Calabro. TM: Koç eerst | volgorde laten staan; minuten 45+2' en 90+2' alleen bij ESPN (TM ook 90+2' bij Calabro) | geen |
+| M16 | VVV – Helmond Sport 3-2 (23-8-2013) | 1-1 eigen doelpunt Nieskens 47' | ESPN: eigen doelpunt Nieskens (TM: Jannenga) | laten staan: steunt ons | geen |
+| M17 | VVV – TOP Oss 2-0 (19-8-2016) | 1-0 Seuntjens 17' | ESPN: Seuntjens (TM: Opoku) | laten staan: steunt ons | geen |
+| D113 | DOVO – VVV 3-5 (1-10-1988) | 0-2 Slagboom (besluit 24-12-2026) | LD: Slagboom; persbureau (LC): Boere | laten staan | geen |
+| D243 | VVV – AZ 4-1 (12-4-1993) | 3-1 Linger 59' (besluit 24-12-2026) | LD: 59'; AD (persbureau) en VA: 49' | laten staan | geen |
+
+Op het verzoek om na te gaan of D055, D364, D399, D538, M15, M16 en M17 ons steunen: dat klopt bij alle zeven. Bij D538 en M15 is de
+steun wel zwakker: statarea telt alleen als steun, en bij M15 bevestigt ESPN de volgorde maar niet onze minuten.
+
+## Voorleggen: doelpuntminuten die niet zijn gewijzigd
+
+| ID | Duel | Wij | Bronnen | Advies | Gevolg statistiek |
+|---|---|---|---|---|---|
+| D025 | SC Veendam – VVV 0-5 (16-3-1985) | Verbeek 2', 54', 79'; Verlijsdonk 76' | LD: 23', 53', 82'; 78'. Volkskrant: 2', 54', 88'; 80'. TM: 80', 88' | laten staan: herkomsten spreken elkaar tegen | geen |
+| M01 | VCV Zeeland – VVV 1-4 (beker, 12-10-1986) | Verbeek 62', Reynierse 80', Verbeek 82' | NvhN: gelijk aan ons. AD: 59', 77', 84'. Wikipedia: 59', 78', 85'. De kranten noemen de tegenstander VC Vlissingen | laten staan: NvhN steunt ons. Tegenstandersnaam nagaan (los punt) | geen |
+| M02 | FC Twente – VVV 1-2 (nacompetitie, 28-6-1987) | Lammers 75' | LD (pagina) 73', AD 73', TM 73'; NvhN 75' | 73' overnemen (LD + AD; de persbureaukranten zijn onderling verdeeld) | geen |
+| M03 | EDO – VVV 1-4 (beker, 10-10-1987) | Luhukay 13' | LD 6', Wikipedia 6'; NvhN 13'. Wikipedia geeft bij dit duel meer afwijkende minuten | laten staan: tegenspraak | geen |
+| M04 | Roda JC – VVV (beker, 26-4-1988) | Boerebach 54' | LD 55', HVV 56', Wikipedia 56' | laten staan: tegenspraak (of 56' met HVV + Wikipedia) | geen |
+| M07 | FC Dordrecht – VVV 1-1 (nacompetitie, 25-5-1991) | Graef 68' | LD 68' (gelijk aan ons); Volkskrant, TM en Wikipedia 70' | laten staan: LD steunt ons | geen |
+| M08 | Rheden – VVV 1-1 (beker, 5-1-1992) | Graef 95' | LD 100'; AD, TM en Wikipedia 99' | 99' overnemen (persbureau + Wikipedia); geen bron steunt 95' | geen |
+| D248 | VVV – RBC Roosendaal 4-1 (16-5-1993) | But 74', Driessen 82', Graef 84' | LD: 76', onleesbaar, 90'. Volkskrant: 83', 84', 90'. TM: But 72' | Graef 90' overnemen (LD + Volkskrant); But en Driessen laten staan | geen |
+| M13 | VVV – De Graafschap 0-4 (13-9-2013) | Parzyszek 60' | ESPN 66', Wikipedia 66', TM 66', voetbal.com 67' | 66' overnemen (ESPN + Wikipedia); Wikipedia kan wel Transfermarkt volgen | geen |
+| M14 | RKSV Groene Ster – VVV (beker, 30-10-2019) | Wright 90' | ESPN 90+4' | laten staan: één herkomst | geen |
+
+Niet gevonden: D338 (de AD-uitgave van 28-10-1996 ontbreekt in Delpher) en M11 (het AD geeft de makers in onze volgorde, zonder
+minuten). Bij M06 (alleen het LD) en bij M10, D364 en D407 (alleen het AD) wijkt de minuut één af; dat is beoordeeld volgens de regel
+doelpuntminuten. Bij D459, D491 en D509 wijkt het AD ook één minuut af, maar die bronnen blijven open vanwege de strafschop.
+
+## Voorleggen: oefenduels
+
+| ID | Duel (wij) | Bronnen | Advies | Gevolg statistiek |
+|---|---|---|---|---|
+| O10 | FC VVV – Leicester City 1-3 (4-8-1974) | AD, De Tijd, NvhN en NRC (5-8) en Wikipedia: uitslag bevestigd; geen krant noemt de dag. Wikipedia: 3-8 | datum laten staan, met de vermelding dat Wikipedia 3-8 geeft. De eerdere vermelding "zaterdag 3-8" bij de kranten was een afleiding en is weggehaald | geen (oefenduel) |
+| O13 | MVV – FC VVV 1-1 (29-7-1978) | LD (twee berichten, één bron): gespeeld in Sevenum, neutraal. Wikipedia: VVV thuis | laten staan: één bron voor de plaats | geen |
+| O20 | FC VVV – RFC 2-3 (8-9-1981) | LD: gespeeld in Kessel, neutraal. Wikipedia: VVV uit | laten staan: één bron voor de plaats | geen |
+| O30 | Loenermark – VVV 2-8 (7-8-1988) | LD (pagina) en persbureau (Volkskrant, Telegraaf, Trouw, NvhN): 2-9. Wikipedia: 2-7 | overnemen: 2-9 (twee herkomsten) | geen (oefenduel) |
+| O31 | Go Ahead Eagles – VVV 3-1 (24-7-1991) | LD: gespeeld in Wanssum, 1-3. Wikipedia: VVV thuis | neutraal in Wanssum (LD); geen bron steunt "Go Ahead thuis". Bij één bron: Dave beslist | geen |
+| O33 | VVV – Roda JC 1-0 (26-7-1992) | LD: Roda JC – VVV 0-1 in Kerkrade (Limburg Cup). Wikipedia: Roda JC – VVV | overnemen: uit bij Roda JC in Kerkrade (twee bronnen) | geen |
+| O36 | FC Dordrecht – VVV 4-0 (1-8-1995) | Volkskrant en AD: aangekondigd als VVV – Dordrecht '90 in Wanssum; uitslag niet gevonden | laten staan, met vermelding | geen |
+| O38 | VVV – NEC 0-1 (25-1-1997) | AD: VVV – NEC 0-1 (Sumiala). Wikipedia: NEC thuis | laten staan; uitslag bevestigd | geen |
+| O39 | VVV – Patro Eisden 2-2 (26-7-1997) | AD: gespeeld in Sittard, Patro won na strafschoppen. Wikipedia: Patro thuis | neutraal in Sittard (AD); geen bron steunt "VVV thuis". Bij één bron: Dave beslist | geen |
+| O41 | VVV – Qatar 1-0 (19-7-1999) | AD (pagina): VVV – Qatar 1-0 (Graef) | laten staan; bevestigd | geen |
+| O42 | NEC – VVV 3-0 (4-8-2000) | AD: gespeeld in Zeeland (Noord-Brabant), als VVV – NEC 0-3. Wikipedia: VVV – NEC | neutraal in Zeeland (AD; Wikipedia ook niet NEC thuis) | geen |
+| O43 | VVV – Alemannia Aachen 1-2 (14-1-2003) | archief van Alemannia Aachen: VVV thuis | laten staan; bevestigd | geen |
+| O46 | VVV – Go Ahead Eagles 3-1 (7-7-2010) | supportersblog (zwak): Terwolde. Wikipedia: Go Ahead thuis | laten staan; zwak | geen |
+| O47, O48 | VVV – Fortuna Düsseldorf (7-10-2011); RK DEV – VVV (20-7-2012) | niet gevonden; één zoekpoging op het web leverde niets op (een zoekresultaat is geen bron) | laten staan, met vermelding | geen |
+
+**Niet gevonden (29):** O03, O04, O06, O07, O08, O09, O11, O12, O14, O15, O17, O18, O19, O21, O22, O23, O24, O25, O27, O28, O32,
+O35, O37, O40, O44, O45, O47, O48 en O49. Hiervoor is twee keer in Delpher gezocht (24-12 en 26-12-2026); O44 tot en met O49 ook op het
+web. Advies: laten staan, met de vermelding dat er één bron is. Opnieuw zoeken heeft alleen zin met nieuw materiaal, zoals het
+Gemeentearchief Venlo, De Limburger na 1995 of een jubileumboek van de tegenstander.

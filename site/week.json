@@ -1,7 +1,7 @@
 {
  "fmt": 1,
- "peildatum": "2026-12-25",
- "gebouwd_met": "2026-12-25",
+ "peildatum": "2026-12-26",
+ "gebouwd_met": "2026-12-26",
  "club": {
   "oprichting": "1903-02-07",
   "jaren_sinds_oprichting": 123
@@ -171,40 +171,13 @@
  ],
  "jarigen_nu": [
   {
-   "id": "winston-bakboord",
-   "naam": "Winston Bakboord",
-   "d": "2026-12-24",
-   "jaren": 55,
-   "rol": "speler",
-   "wedstrijden": 118,
-   "dag": "gisteren"
-  },
-  {
-   "id": "ed-derix",
-   "naam": "Ed Derix",
-   "d": "2026-12-24",
-   "jaren": 81,
-   "rol": "speler",
-   "wedstrijden": 12,
-   "dag": "gisteren"
-  },
-  {
-   "id": "roy-heesen",
-   "naam": "Roy Heesen",
-   "d": "2026-12-24",
-   "jaren": 34,
-   "rol": "speler",
-   "wedstrijden": 2,
-   "dag": "gisteren"
-  },
-  {
    "id": "raymond-libregts",
    "naam": "Raymond Libregts",
    "d": "2026-12-25",
    "jaren": 62,
    "rol": "speler",
    "wedstrijden": 83,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "heinz-lowin",
@@ -214,7 +187,7 @@
    "rol": "speler",
    "overleden": true,
    "wedstrijden": 50,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "leo-snijders",
@@ -224,7 +197,7 @@
    "rol": "speler",
    "overleden": true,
    "wedstrijden": 33,
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "ton-lokhoff",
@@ -232,7 +205,7 @@
    "d": "2026-12-25",
    "jaren": 67,
    "rol": "trainer",
-   "dag": "vandaag"
+   "dag": "gisteren"
   },
   {
    "id": "piet-vossen",
@@ -242,6 +215,33 @@
    "rol": "speler",
    "overleden": true,
    "wedstrijden": 2,
+   "dag": "vandaag"
+  },
+  {
+   "id": "roy-grootaert",
+   "naam": "Roy Grootaert",
+   "d": "2026-12-27",
+   "jaren": 49,
+   "rol": "speler",
+   "wedstrijden": 72,
+   "dag": "morgen"
+  },
+  {
+   "id": "peter-franken",
+   "naam": "Peter Franken",
+   "d": "2026-12-27",
+   "jaren": 77,
+   "rol": "speler",
+   "wedstrijden": 71,
+   "dag": "morgen"
+  },
+  {
+   "id": "patrick-paauwe",
+   "naam": "Patrick Paauwe",
+   "d": "2026-12-27",
+   "jaren": 51,
+   "rol": "speler",
+   "wedstrijden": 52,
    "dag": "morgen"
   }
  ],
@@ -275,7 +275,7 @@
    "voor": 67,
    "tegen": 123
   },
-  "dagen": 14,
+  "dagen": 13,
   "feiten": [
    {
     "kop": "Stand",

@@ -1,0 +1,3003 @@
+[
+ {
+  "id": "D055",
+  "datum": "27-4-1986",
+  "gevonden": true,
+  "klopt": true,
+  "antwoord": "Volgorde Groningen: Mason 32', Van den Berg 36', De Kock 51'.",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1986-04-28",
+    "titel": "sport Via spectaculair spel tegen Groningen in veilige haven Huzarenstukje VVV",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010610943:mpeg21:a0211",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "8",
+      "speler": "Nijssen",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "16",
+      "speler": "Van Berge Henegouwen",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-2"
+     },
+     {
+      "minuut": "32",
+      "speler": "Mason",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-2"
+     },
+     {
+      "minuut": "36",
+      "speler": "Van den Berg",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-2"
+     },
+     {
+      "minuut": "51",
+      "speler": "De Koek",
+      "vvv": false,
+      "soort": null,
+      "stand": "3-2"
+     },
+     {
+      "minuut": "51",
+      "speler": "Verbeek",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-3"
+     },
+     {
+      "minuut": "64",
+      "speler": "Burhenne",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-4"
+     }
+    ]
+   },
+   {
+    "naam": "Nieuwsblad van het Noorden",
+    "datum": "1986-04-28",
+    "titel": "Opstellingen:",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:011011640:mpeg21:a0212",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "8",
+      "speler": "Nijssen",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "16",
+      "speler": "Van Berge Henegouwen",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-2"
+     },
+     {
+      "minuut": "33",
+      "speler": "Mason",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-2"
+     },
+     {
+      "minuut": "36",
+      "speler": "V.d.Berg",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-2"
+     },
+     {
+      "minuut": "51",
+      "speler": "De Koek",
+      "vvv": false,
+      "soort": null,
+      "stand": "3-3"
+     },
+     {
+      "minuut": "51",
+      "speler": "Verbeek",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-3"
+     },
+     {
+      "minuut": "64",
+      "speler": "Burhenne",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-4"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Het persbureaulijstje (o.a. Nieuwsblad) geeft Mason 33'. De stand 3-3 bij De Koek staat zo in de OCR."
+ },
+ {
+  "id": "D122",
+  "datum": "29-1-1989",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Ja, de 0-1 van Reynierse (6') was een strafschop.",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1989-01-30",
+    "titel": "Sancties Torres brengt Kaalheide toch nog in feeststemming Opluchting bij Roda JC door wiel verheesen",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010624403:mpeg21:a0215",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "6",
+      "speler": "Reynierse",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "0-1"
+     },
+     {
+      "minuut": "30",
+      "speler": "Van Loen",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "90",
+      "speler": "Sanchez Torres",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-1"
+     }
+    ]
+   },
+   {
+    "naam": "Het vrĳe volk : democratisch-socialistisch dagblad",
+    "datum": "1989-01-30",
+    "titel": "Roda JC-VVV",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010963133:mpeg21:a0209",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": null,
+      "speler": "Reynierse",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "0-1"
+     },
+     {
+      "minuut": "30",
+      "speler": "Van Loen",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "90",
+      "speler": "Sanchez Torres",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-1"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Niet-persbureaubron gevonden: Limburgsch Dagblad. Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D150",
+  "datum": "20-1-1990",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Het schot kwam van Marcel Peters en ging via zijn ploeggenoot Roger Polman erin; de bronnen kennen het doelpunt verschillend toe.",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1990-01-22",
+    "titel": "Bijgeloof VVV doet wonderen",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010624061:mpeg21:a0224",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "4",
+      "speler": "Polman",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "25",
+      "speler": "Van der Woude",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "84",
+      "speler": "Stewart",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-2"
+     }
+    ]
+   },
+   {
+    "naam": "Het vrĳe volk : democratisch-socialistisch dagblad",
+    "datum": "1990-01-22",
+    "titel": "Alles zit tegen bij DS'79 Door Peter de Roo",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010963429:mpeg21:a0275",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "1",
+      "speler": "Peters",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "14",
+      "speler": "Van der Woude",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "83",
+      "speler": "Stewart",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-2"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Voornaam Marcel en het van richting veranderen via Polman staan in de verslagen van beide kranten. Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D241",
+  "datum": "26-3-1993",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Bronnen spreken elkaar tegen over de 3-0: Limburgsch Dagblad Braem (38'), persbureau en Telegraaf Derix (37').",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1993-03-27",
+    "titel": "Körver: 'Beste wedstrijd onder mijn leiding VVV verplettert ADO",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010637908:mpeg21:a0532",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "17",
+      "speler": "Babangida",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "24",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "2-0"
+     },
+     {
+      "minuut": "38",
+      "speler": "Braem",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-0"
+     },
+     {
+      "minuut": "42",
+      "speler": "Meijer",
+      "vvv": false,
+      "soort": null,
+      "stand": "3-1"
+     },
+     {
+      "minuut": "55",
+      "speler": "Verberne",
+      "vvv": true,
+      "soort": null,
+      "stand": "4-1"
+     },
+     {
+      "minuut": "71",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "5-1"
+     },
+     {
+      "minuut": "79",
+      "speler": "Derix",
+      "vvv": true,
+      "soort": null,
+      "stand": "6-1"
+     }
+    ]
+   },
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "1993-03-27",
+    "titel": "TOPPERS LIEF VOOR ELKAAR",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003114024:mpeg21:a00171",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "16",
+      "speler": "Babangida",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "23",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "2-0"
+     },
+     {
+      "minuut": "37",
+      "speler": "Derix",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-0"
+     },
+     {
+      "minuut": "41",
+      "speler": "Meijer",
+      "vvv": false,
+      "soort": null,
+      "stand": "3-1"
+     },
+     {
+      "minuut": "54",
+      "speler": "Verberne",
+      "vvv": true,
+      "soort": null,
+      "stand": "4-1"
+     },
+     {
+      "minuut": "71",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "4-1"
+     },
+     {
+      "minuut": "79",
+      "speler": "Derix",
+      "vvv": true,
+      "soort": null,
+      "stand": "6-1"
+     }
+    ]
+   },
+   {
+    "naam": "De Telegraaf",
+    "datum": "1993-03-27",
+    "titel": "Puntendeling NAC en Heerenveen VVV laat niets heel van ADO Den Haag",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010691875:mpeg21:a1482",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "16",
+      "speler": "Babangida",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "23",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "2-0"
+     },
+     {
+      "minuut": "37",
+      "speler": "Derix",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-0"
+     },
+     {
+      "minuut": "41",
+      "speler": "Meijer",
+      "vvv": false,
+      "soort": null,
+      "stand": "3-1"
+     },
+     {
+      "minuut": "54",
+      "speler": "Verberne",
+      "vvv": true,
+      "soort": null,
+      "stand": "4-1"
+     },
+     {
+      "minuut": "71",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "5-1"
+     },
+     {
+      "minuut": "79",
+      "speler": "Derix",
+      "vvv": true,
+      "soort": null,
+      "stand": "6-1"
+     }
+    ]
+   }
+  ],
+  "opmerking": "AD drukt bij Graef 71' stand 4-1 (drukfout). AD en Telegraaf tellen samen als persbureaulijst. Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D261",
+  "datum": "5-2-1994",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Ja, de 0-2 van Roossien was een strafschop.",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1994-02-07",
+    "titel": "Groningen krijgt vleugels na misser thuisclub VVV afgetroefd",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010637966:mpeg21:a0204",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "25",
+      "speler": "Roossien",
+      "vvv": false,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "41",
+      "speler": "Roossien",
+      "vvv": false,
+      "soort": "strafschop",
+      "stand": "0-2"
+     },
+     {
+      "minuut": "57",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-2"
+     },
+     {
+      "minuut": "79",
+      "speler": "Reiziger",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-3"
+     }
+    ]
+   },
+   {
+    "naam": "de Volkskrant",
+    "datum": "1994-02-07",
+    "titel": "VVV heeft rust nodig",
+    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010866643:mpeg21:a0153",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": null,
+      "speler": "Roossien",
+      "vvv": false,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": null,
+      "speler": "Roossien",
+      "vvv": false,
+      "soort": "strafschop",
+      "stand": "0-2"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Limburgsch Dagblad en Volkskrant melden de penaltystip in het verslag (niet in het lijstje). Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D270",
+  "datum": "17-9-1994",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Ja, de 3-1 van Corneille was een strafschop.",
+  "bronnen": [
+   {
+    "naam": "De Telegraaf",
+    "datum": "1994-09-19",
+    "titel": "RBC drukt AZ verder weg",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010692126:mpeg21:a0389",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "17",
+      "speler": "Sibon",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "28",
+      "speler": "De Getrouwe",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "56",
+      "speler": "Spee",
+      "vvv": true,
+      "soort": null,
+      "stand": "2-1"
+     },
+     {
+      "minuut": "60",
+      "speler": "Corneille",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "3-1"
+     },
+     {
+      "minuut": "62",
+      "speler": "Driessen",
+      "vvv": true,
+      "soort": null,
+      "stand": "4-1"
+     },
+     {
+      "minuut": "67",
+      "speler": "Sibon",
+      "vvv": true,
+      "soort": null,
+      "stand": "5-1"
+     }
+    ]
+   },
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "1994-09-19",
+    "titel": "Enthousiasme het wapen van WV",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003119016:mpeg21:a00151",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "57",
+      "speler": "Bert Spee",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": null,
+      "speler": "Corneille",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": null
+     },
+     {
+      "minuut": "68",
+      "speler": "Sibon",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     }
+    ]
+   },
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1994-09-19",
+    "titel": "Eindhoven kan koploper eerste divisie niet bijbenen VVV blijft stunten",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010638079:mpeg21:a0190",
+    "gelezen": "pagina",
+    "doelpunten": []
+   }
+  ],
+  "opmerking": "Het AD heeft een eigen verslag dat de strafschop noemt. Limburgsch Dagblad (pagina gezien) noemt geen strafschop. Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D290",
+  "datum": "11-3-1995",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Kooyman (15') volgens het persbureau; geen bron gevonden die een eigen doelpunt van Spee noemt.",
+  "bronnen": [
+   {
+    "naam": "de Volkskrant",
+    "datum": "1995-03-13",
+    "titel": "EERSTE DIVISIE",
+    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010870786:mpeg21:a0154",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "15",
+      "speler": "Kooyman",
+      "vvv": false,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "45",
+      "speler": "Mutsaers",
+      "vvv": false,
+      "soort": null,
+      "stand": "0-2"
+     },
+     {
+      "minuut": "58",
+      "speler": "Holster",
+      "vvv": false,
+      "soort": null,
+      "stand": "0-3"
+     },
+     {
+      "minuut": "74",
+      "speler": "Mutsaers",
+      "vvv": false,
+      "soort": null,
+      "stand": "0-4"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Alleen persbureaubronnen gevonden; Limburgsch Dagblad staat voor 1995 niet in Delpher. Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "M09",
+  "datum": "30-8-1995",
+  "gevonden": true,
+  "klopt": false,
+  "antwoord": "Ja, Van de Heuvel maakte het doelpunt van TOP, maar in de 70e minuut (wij: 69').",
+  "bronnen": [
+   {
+    "naam": "Het Parool",
+    "datum": "1995-08-31",
+    "titel": "Amateurs laten het in bekertoernooi afweten",
+    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010842035:mpeg21:a0189",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "10",
+      "speler": "Corneille",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "28",
+      "speler": "Witzenhausen",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-2"
+     },
+     {
+      "minuut": "43",
+      "speler": "Te Braak",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-3"
+     },
+     {
+      "minuut": "70",
+      "speler": "Van de Heuvel",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-3"
+     },
+     {
+      "minuut": "80",
+      "speler": "Van der Meer",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-4"
+     },
+     {
+      "minuut": "89",
+      "speler": "Verberne",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-5"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Naam bevestigd, alleen de minuut wijkt af. Persbureaulijst."
+ },
+ {
+  "id": "D317",
+  "datum": "20-1-1996",
+  "gevonden": true,
+  "klopt": false,
+  "antwoord": "De 1-0 (41') was een eigen doelpunt van Sinkgraven, niet van Roger Polman.",
+  "bronnen": [
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "1996-01-22",
+    "titel": "Eerste divisie",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003133018:mpeg21:a00105",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "41",
+      "speler": "Sinkgraven",
+      "vvv": true,
+      "soort": "eigen doelpunt",
+      "stand": "1-0"
+     },
+     {
+      "minuut": "72",
+      "speler": "Ilie",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     }
+    ]
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "D364",
+  "datum": "10-9-1997",
+  "gevonden": true,
+  "klopt": true,
+  "antwoord": "Van der Brink maakte de 1-2 (57') uit een strafschop.",
+  "bronnen": [
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "1997-09-11",
+    "titel": "Ellende van Go Ahead duurt voort",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003146010:mpeg21:a00208",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "7",
+      "speler": "Linskens",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "0-1"
+     },
+     {
+      "minuut": "19",
+      "speler": "Evans",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-2"
+     },
+     {
+      "minuut": "57",
+      "speler": "Van der Brink",
+      "vvv": false,
+      "soort": "strafschop",
+      "stand": "1-2"
+     },
+     {
+      "minuut": "72",
+      "speler": "Oosterhuis",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-2"
+     },
+     {
+      "minuut": "88",
+      "speler": "Oosterhuis",
+      "vvv": false,
+      "soort": null,
+      "stand": "3-2"
+     }
+    ]
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "D399",
+  "datum": "25-9-1998",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Tuhuteru scoorde eerst (45', 0-1), Pieren maakte gelijk (66').",
+  "bronnen": [
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "1998-09-26",
+    "titel": "Den Bosch overklast Dordrecht",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003161023:mpeg21:a00256",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "45",
+      "speler": "Tuhuteru",
+      "vvv": false,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "66",
+      "speler": "Pieren",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-1"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D441",
+  "datum": "11-12-1999",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Kolder maakte de 5-0 (70'). Bij de 5-1 van Evans (83') staat geen strafschop.",
+  "bronnen": [
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "1999-12-13",
+    "titel": "Toto divisie/Eerste divisie",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003182011:mpeg21:a00141",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "17",
+      "speler": "Kolder",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "23",
+      "speler": "Ten Caat",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-0"
+     },
+     {
+      "minuut": "39",
+      "speler": "Rorije",
+      "vvv": false,
+      "soort": null,
+      "stand": "3-0"
+     },
+     {
+      "minuut": "66",
+      "speler": "Ilie",
+      "vvv": false,
+      "soort": null,
+      "stand": "4-0"
+     },
+     {
+      "minuut": "70",
+      "speler": "Kolder",
+      "vvv": false,
+      "soort": null,
+      "stand": "5-0"
+     },
+     {
+      "minuut": "83",
+      "speler": "Evans",
+      "vvv": true,
+      "soort": null,
+      "stand": "5-1"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Het AD markeert strafschoppen in deze lijsten; bij Evans niet. Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D444",
+  "datum": "29-1-2000",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Leferink (71') staat als maker van de 1-4, zonder vermelding van een eigen doelpunt.",
+  "bronnen": [
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "2000-01-31",
+    "titel": "Toto divisie/Eerste divisie",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003183025:mpeg21:a00113",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": null,
+      "speler": "Peters",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "19",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "30",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-2"
+     },
+     {
+      "minuut": "57",
+      "speler": "Hofman",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-3"
+     },
+     {
+      "minuut": "71",
+      "speler": "Leferink",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-4"
+     },
+     {
+      "minuut": "82",
+      "speler": "Heesen",
+      "vvv": false,
+      "soort": "strafschop",
+      "stand": "2-4"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Minuut van de eerste goal onleesbaar in de OCR. Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D459",
+  "datum": "19-8-2000",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Ja, de 1-2 van Graef (90') was een strafschop.",
+  "bronnen": [
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "2000-08-21",
+    "titel": "Toto divisie / Eerste divisie",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003213018:mpeg21:a00104",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "11",
+      "speler": "Rosé",
+      "vvv": false,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "90",
+      "speler": "Boots",
+      "vvv": false,
+      "soort": "strafschop",
+      "stand": "0-2"
+     },
+     {
+      "minuut": "90",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "1-2"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D491",
+  "datum": "26-5-2001",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Ja, de 0-1 van Wijnands (55') was een strafschop.",
+  "bronnen": [
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "2001-05-28",
+    "titel": "Toto divisie / eerste divisie",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003193023:mpeg21:a00113",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "55",
+      "speler": "Wijnands",
+      "vvv": false,
+      "soort": "strafschop",
+      "stand": "0-1"
+     },
+     {
+      "minuut": "64",
+      "speler": "Olsen",
+      "vvv": false,
+      "soort": null,
+      "stand": "0-2"
+     },
+     {
+      "minuut": "72",
+      "speler": "Olsen",
+      "vvv": false,
+      "soort": null,
+      "stand": "0-3"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D495",
+  "datum": "8-9-2001",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Ja, de 3-1 van Oosting (45') was een strafschop.",
+  "bronnen": [
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "2001-09-10",
+    "titel": "Eerste divisie",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003186008:mpeg21:a00096",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "17",
+      "speler": "Weerman",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "30",
+      "speler": "Hofstede",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "38",
+      "speler": "Weerman",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-1"
+     },
+     {
+      "minuut": "45",
+      "speler": "Oosting",
+      "vvv": false,
+      "soort": "strafschop",
+      "stand": "3-1"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D501",
+  "datum": "20-10-2001",
+  "gevonden": true,
+  "klopt": true,
+  "antwoord": "Ja, de 3-1 van Stroeve (58') was een strafschop.",
+  "bronnen": [
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "2001-10-22",
+    "titel": "EERSTE DIVISIE",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003188019:mpeg21:a00116",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "3",
+      "speler": "Kocks",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "20",
+      "speler": "Stroeve",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-0"
+     },
+     {
+      "minuut": "28",
+      "speler": "Jansen",
+      "vvv": true,
+      "soort": "eigen doelpunt",
+      "stand": "2-1"
+     },
+     {
+      "minuut": "58",
+      "speler": "Stroeve",
+      "vvv": false,
+      "soort": "strafschop",
+      "stand": "3-1"
+     },
+     {
+      "minuut": "90",
+      "speler": "Stroeve",
+      "vvv": false,
+      "soort": null,
+      "stand": "4-1"
+     }
+    ]
+   },
+   {
+    "naam": "heraclesstatistieken.nl",
+    "datum": null,
+    "titel": "Wedstrijd 20-10-2001 (tabblad spelverloop)",
+    "link": "https://www.heraclesstatistieken.nl/wedstrijd.asp?seiz=200102&dd=20-10-2001",
+    "gelezen": "pagina",
+    "doelpunten": [
+     {
+      "minuut": "3",
+      "speler": "Stroeve",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "20",
+      "speler": "Stroeve",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-0"
+     },
+     {
+      "minuut": "28",
+      "speler": "Rudy Jansen",
+      "vvv": true,
+      "soort": "eigen doelpunt",
+      "stand": "2-1"
+     },
+     {
+      "minuut": "58",
+      "speler": "Stroeve",
+      "vvv": false,
+      "soort": "strafschop",
+      "stand": "3-1"
+     },
+     {
+      "minuut": "90",
+      "speler": "Stroeve",
+      "vvv": false,
+      "soort": null,
+      "stand": "4-1"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Let op: de 1-0 (3') is volgens het AD van Kocks, volgens de Heracles-site van Stroeve."
+ },
+ {
+  "id": "D509",
+  "datum": "21-12-2001",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Alleen de 2-0 (87') was een strafschop; bij de 1-0 (74') staat er geen.",
+  "bronnen": [
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "2001-12-22",
+    "titel": "Excelsior winterkampioen",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003567019:mpeg21:a00215",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "74",
+      "speler": "Hofstede",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "87",
+      "speler": "Hofstede",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "2-0"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Het AD geeft 74' voor de eerste goal (in de vraag staat 75'). Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D529",
+  "datum": "25-10-2002",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Mbemba maakte de 1-1 (16').",
+  "bronnen": [
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "2002-10-26",
+    "titel": "Emmen nieuwe koploper",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003227023:mpeg21:a00198",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "9",
+      "speler": "Prinsen",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "16",
+      "speler": "Mbemba",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "34",
+      "speler": "Weerman",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-1"
+     },
+     {
+      "minuut": "51",
+      "speler": "Weerman",
+      "vvv": false,
+      "soort": null,
+      "stand": "3-1"
+     },
+     {
+      "minuut": "66",
+      "speler": "Jacobs",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-2"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D538",
+  "datum": "14-2-2003",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Van Galen scoorde eerst (14'), Cairo daarna (90').",
+  "bronnen": [
+   {
+    "naam": "statarea.com",
+    "datum": null,
+    "titel": "VVV Venlo vs Emmen (onderlinge duels)",
+    "link": "https://www.statarea.com/compare/teams/VVV%20Venlo%20(Netherlands)/Emmen%20(Netherlands)",
+    "gelezen": "pagina",
+    "doelpunten": [
+     {
+      "minuut": "14",
+      "speler": "Van Galen",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "90",
+      "speler": "Cairo",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     }
+    ]
+   }
+  ],
+  "opmerking": "Alleen een statistieksite, geen wedstrijdverslag. Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D654",
+  "datum": "31-3-2006",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Ja, de 2-1 van Hertog was een strafschop (overtreding op Slory).",
+  "bronnen": [
+   {
+    "naam": "SupVer PSV (bericht van PSV.nl)",
+    "datum": "2006-04-01",
+    "titel": "Nieuwsbericht Excelsior - VVV",
+    "link": "https://www.supver-psv.nl/en/news/1369.html",
+    "gelezen": "pagina",
+    "doelpunten": [
+     {
+      "minuut": null,
+      "speler": "Derksen",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": null,
+      "speler": "Slory",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": null,
+      "speler": "Damien Hertog",
+      "vvv": false,
+      "soort": "strafschop",
+      "stand": null
+     },
+     {
+      "minuut": null,
+      "speler": "Voskamp",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     }
+    ]
+   }
+  ],
+  "opmerking": "Geen minuten in dit bericht. Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "M15",
+  "datum": "22-8-2008",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Schaken scoorde eerst van de drie (89'/90'); Calabro en Koç vielen in blessuretijd en hun onderlinge volgorde is niet zeker.",
+  "bronnen": [
+   {
+    "naam": "ESPN",
+    "datum": null,
+    "titel": "Eindhoven 1-3 VVV (22 aug. 2008)",
+    "link": "https://www.espn.nl/voetbal/wedstrijd/_/wedstrijdId/248182/vvv-venlo-fc-eindhoven",
+    "gelezen": "pagina",
+    "doelpunten": [
+     {
+      "minuut": "45+2",
+      "speler": "Frank Van Kouwen",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "90",
+      "speler": "Ruben Schaken",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "90+2",
+      "speler": "Sandro Calabro",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "90+2",
+      "speler": "Serhat Koc",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     }
+    ]
+   },
+   {
+    "naam": "statarea.com",
+    "datum": null,
+    "titel": "VVV Venlo vs FC Eindhoven (onderlinge duels)",
+    "link": "https://www.statarea.com/compare/teams/VVV+Venlo%20(Netherlands)/FC+Eindhoven%20(Netherlands)",
+    "gelezen": "pagina",
+    "doelpunten": [
+     {
+      "minuut": "45",
+      "speler": "V.kouwen",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "89",
+      "speler": "Schaken",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "90",
+      "speler": "Koc",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "90",
+      "speler": "Calabro",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     }
+    ]
+   }
+  ],
+  "opmerking": "statarea zet Koç vóór Calabro (zoals ook het al vergeleken voetbalarchieven.nl). Een '85' Diaz' in beide bronnen is volgens ESPN een rode kaart, statarea toont hem tussen de goals. Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "M16",
+  "datum": "23-8-2013",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Eigen doelpunt van Dave Nieskens (47').",
+  "bronnen": [
+   {
+    "naam": "ESPN",
+    "datum": null,
+    "titel": "VVV-Venlo - Helmond Sport",
+    "link": "https://www.espn.com/soccer/match/_/gameId/372054/helmond-sport-vvv-venlo",
+    "gelezen": "pagina",
+    "doelpunten": [
+     {
+      "minuut": "4",
+      "speler": "Marc Koot",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "47",
+      "speler": "Dave Nieskens",
+      "vvv": true,
+      "soort": "eigen doelpunt",
+      "stand": null
+     },
+     {
+      "minuut": "74",
+      "speler": "Uche Nwofor",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "85",
+      "speler": "Travis Cooper",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "87",
+      "speler": "Karim Bridji",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     }
+    ]
+   }
+  ],
+  "opmerking": "Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "M17",
+  "datum": "19-8-2016",
+  "gevonden": true,
+  "klopt": null,
+  "antwoord": "Ralf Seuntjens maakte de 1-0 (17').",
+  "bronnen": [
+   {
+    "naam": "ESPN",
+    "datum": null,
+    "titel": "TOP Oss - VVV-Venlo",
+    "link": "https://africa.espn.com/football/match/_/gameId/451670/top-oss-vvv-venlo",
+    "gelezen": "pagina",
+    "doelpunten": [
+     {
+      "minuut": "17",
+      "speler": "Seuntjens",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "33",
+      "speler": "Hunte",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     }
+    ]
+   }
+  ],
+  "opmerking": "Geen eigen waarde in de opdracht, daarom klopt = null."
+ },
+ {
+  "id": "D025",
+  "datum": "16-3-1985",
+  "gevonden": true,
+  "klopt": false,
+  "antwoord": "Onze minuten kloppen niet met de gevonden bronnen: Verlijsdonk 78' (LD) of 80' (persbureau), Verbeek 82' of 88'.",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1985-03-18",
+    "titel": "Variatie",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010593630:mpeg21:a0212",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "23",
+      "speler": "Verbeek",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "38",
+      "speler": "De Haan",
+      "vvv": true,
+      "soort": "eigen doelpunt",
+      "stand": "0-2"
+     },
+     {
+      "minuut": "53",
+      "speler": "Verbeek",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-3"
+     },
+     {
+      "minuut": "78",
+      "speler": "Verlijsdonk",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-4"
+     },
+     {
+      "minuut": "82",
+      "speler": "Verbeek",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-5"
+     }
+    ]
+   },
+   {
+    "naam": "de Volkskrant",
+    "datum": "1985-03-18",
+    "titel": "Eerste divisie",
+    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010879073:mpeg21:a0155",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "2",
+      "speler": "Verbeek",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "38",
+      "speler": "De Haan",
+      "vvv": true,
+      "soort": "eigen doelpunt",
+      "stand": "0-2"
+     },
+     {
+      "minuut": "54",
+      "speler": "Verbeek",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-3"
+     },
+     {
+      "minuut": "80",
+      "speler": "Verlijsdonk",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-4"
+     },
+     {
+      "minuut": "88",
+      "speler": "Verbeek",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-5"
+     }
+    ]
+   }
+  ],
+  "opmerking": "De 2' bij de Volkskrant is zo in de OCR gelezen en mogelijk onvolledig."
+ },
+ {
+  "id": "M01",
+  "datum": "12-10-1986",
+  "gevonden": true,
+  "klopt": true,
+  "antwoord": "Ringels 13', Van Dam 27', Verbeek 62', Reynierse 80', Verbeek 82' staan zo in het Nieuwsblad; het AD wijkt af.",
+  "bronnen": [
+   {
+    "naam": "Nieuwsblad van het Noorden",
+    "datum": "1986-10-13",
+    "titel": "Reserves Sparta wippen Roda JC uit bekerstrijd",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:011000679:mpeg21:a0272",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "13",
+      "speler": "Ringels",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "27",
+      "speler": "Van Dam",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "62",
+      "speler": "Verbeek",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-2"
+     },
+     {
+      "minuut": "80",
+      "speler": "Reynierse",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-3"
+     },
+     {
+      "minuut": "82",
+      "speler": "Verbeek",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-4"
+     }
+    ]
+   },
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "1986-10-13",
+    "titel": "Vlissingen wil meer...",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003049011:mpeg21:a00146",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "13",
+      "speler": "Ringels",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "27",
+      "speler": "Van Dam",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "59",
+      "speler": "Verbeek",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-2"
+     },
+     {
+      "minuut": "77",
+      "speler": "Reijnierse",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-2"
+     },
+     {
+      "minuut": "84",
+      "speler": "Verbeek",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-4"
+     }
+    ]
+   }
+  ],
+  "opmerking": "De kranten noemen de tegenstander (VC) Vlissingen. Stand 1-2 bij Reijnierse is een fout in het AD."
+ },
+ {
+  "id": "M02",
+  "datum": "28-6-1987",
+  "gevonden": true,
+  "klopt": true,
+  "antwoord": "Lammers 75' staat in persbureaukranten; Limburgsch Dagblad en AD geven 73'.",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1987-06-29",
+    "titel": "FC Twente-VVV 1-2 (0-0) - 49 Lammers",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010611533:mpeg21:a0255",
+    "gelezen": "pagina",
+    "doelpunten": [
+     {
+      "minuut": "49",
+      "speler": "Lammers",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "61",
+      "speler": "Groeleken",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "73",
+      "speler": "Lammers",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-2"
+     }
+    ]
+   },
+   {
+    "naam": "Nieuwsblad van het Noorden",
+    "datum": "1987-06-29",
+    "titel": "FC Twente-VVV 1-2",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:011000892:mpeg21:a0233",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": null,
+      "speler": "Lammers",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "61",
+      "speler": "Groeleken",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "75",
+      "speler": "Lammers",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-2"
+     }
+    ]
+   },
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "1987-06-29",
+    "titel": "SUCCES KOMT TE LAAT",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003045024:mpeg21:a00085",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "48",
+      "speler": "Lammers",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "60",
+      "speler": "Groeleken",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "73",
+      "speler": "Lammers",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-2"
+     }
+    ]
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "M03",
+  "datum": "10-10-1987",
+  "gevonden": true,
+  "klopt": true,
+  "antwoord": "Luhukay 13', Berghuis 18', Lammers 50', Van Berkel 78', Luhukay 81' bevestigd door het persbureau.",
+  "bronnen": [
+   {
+    "naam": "Nieuwsblad van het Noorden",
+    "datum": "1987-10-12",
+    "titel": "EDO-VVV 1-4",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:011000982:mpeg21:a0249",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "13",
+      "speler": "Luhukay",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "18",
+      "speler": "Berghuis",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-2"
+     },
+     {
+      "minuut": "50",
+      "speler": "Lammers",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-3"
+     },
+     {
+      "minuut": "78",
+      "speler": "Van Berkel",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-3"
+     },
+     {
+      "minuut": "81",
+      "speler": "Luhukay",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-4"
+     }
+    ]
+   },
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1987-10-12",
+    "titel": "EDO HAPT NAAR ADEM VVV in ijltempo",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010611315:mpeg21:a0190",
+    "gelezen": "pagina",
+    "doelpunten": [
+     {
+      "minuut": "6",
+      "speler": "Jos Luhukay",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": null,
+      "speler": "Berghuis",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-2"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Conflict: het Limburgsch Dagblad zet de eerste goal in de 6e minuut."
+ },
+ {
+  "id": "M04",
+  "datum": "26-4-1988",
+  "gevonden": true,
+  "klopt": false,
+  "antwoord": "Raymond Smeets scoorde in de 100e minuut (niet 108').",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1988-04-27",
+    "titel": "Rob Jacobs: 'Feest tot diep in de nacht, daarna terug in realiteit' Hosanna op Kaalheide",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010611711:mpeg21:a0351",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "19",
+      "speler": "Reynierse",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "0-1"
+     },
+     {
+      "minuut": "55",
+      "speler": "Boerebach",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "100",
+      "speler": "Raymond Smeets",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-1"
+     },
+     {
+      "minuut": "120",
+      "speler": "Sanchez Torres",
+      "vvv": false,
+      "soort": null,
+      "stand": "3-1"
+     }
+    ]
+   },
+   {
+    "naam": "De Telegraaf",
+    "datum": "1988-04-27",
+    "titel": "Paniek",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:110610753:mpeg21:a0636",
+    "gelezen": "pagina",
+    "doelpunten": [
+     {
+      "minuut": "100",
+      "speler": "Smeets",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-1"
+     }
+    ]
+   },
+   {
+    "naam": "Het vrĳe volk : democratisch-socialistisch dagblad",
+    "datum": "1988-04-27",
+    "titel": "Nog drie 'finales' voor Jacobs' Roda JC Door Fred Sochacki",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010962804:mpeg21:a0221",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "18",
+      "speler": "Reynierse",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "0-1"
+     },
+     {
+      "minuut": "56",
+      "speler": "Boerebach",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     },
+     {
+      "minuut": "100",
+      "speler": "Raymond Smeets",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-1"
+     },
+     {
+      "minuut": "120",
+      "speler": "Sanchez Torres",
+      "vvv": false,
+      "soort": null,
+      "stand": "3-1"
+     }
+    ]
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "D113",
+  "datum": "1-10-1988",
+  "gevonden": true,
+  "klopt": false,
+  "antwoord": "Onze minuten wijken af: Boere 3', Slagboom 21', Selfhout 62', Luhukay 78', Spelbos 81' (LD).",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1988-10-03",
+    "titel": "VVV heeft genoeg aan één helft",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010611810:mpeg21:a0268",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "3",
+      "speler": "Boere",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "21",
+      "speler": "Slagboom",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-2"
+     },
+     {
+      "minuut": "29",
+      "speler": "Boere",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-3"
+     },
+     {
+      "minuut": "44",
+      "speler": "Luhukay",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-4"
+     },
+     {
+      "minuut": "57",
+      "speler": "Ritik",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-4"
+     },
+     {
+      "minuut": "62",
+      "speler": "Selfhout",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-4"
+     },
+     {
+      "minuut": "78",
+      "speler": "Luhukay",
+      "vvv": true,
+      "soort": null,
+      "stand": "2-5"
+     },
+     {
+      "minuut": "81",
+      "speler": "Spelbos",
+      "vvv": false,
+      "soort": null,
+      "stand": "3-5"
+     }
+    ]
+   },
+   {
+    "naam": "Leeuwarder courant : hoofdblad van Friesland",
+    "datum": "1988-10-03",
+    "titel": "Aanmodderend PSV erg moeizaam langs Rheden",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010566771:mpeg21:a0227",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "3",
+      "speler": "Boere",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "21",
+      "speler": "Boere",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-2"
+     },
+     {
+      "minuut": "29",
+      "speler": "Boere",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-3"
+     },
+     {
+      "minuut": "45",
+      "speler": "Luhukay",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-4"
+     },
+     {
+      "minuut": "57",
+      "speler": "Ritik",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-4"
+     },
+     {
+      "minuut": "62",
+      "speler": "Selfhout",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-4"
+     },
+     {
+      "minuut": "79",
+      "speler": "Luhukay",
+      "vvv": true,
+      "soort": null,
+      "stand": "2-5"
+     },
+     {
+      "minuut": "81",
+      "speler": "Spelbos",
+      "vvv": false,
+      "soort": null,
+      "stand": "3-5"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Persbureau geeft de 0-2 aan Boere, LD aan Slagboom."
+ },
+ {
+  "id": "M05",
+  "datum": "15-10-1989",
+  "gevonden": true,
+  "klopt": false,
+  "antwoord": "Coumans 42' (niet 41'), Scheepers 89' klopt.",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1989-10-16",
+    "titel": "Balverlies",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010623983:mpeg21:a0286",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "42",
+      "speler": "Coumans",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "89",
+      "speler": "Scheepers",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-0"
+     }
+    ]
+   },
+   {
+    "naam": "de Volkskrant",
+    "datum": "1989-10-16",
+    "titel": "EERSTE DIVISIE",
+    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010857315:mpeg21:a0144",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "42",
+      "speler": "Koumans",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "89",
+      "speler": "Scheepers",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-0"
+     }
+    ]
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "M06",
+  "datum": "1-5-1991",
+  "gevonden": true,
+  "klopt": false,
+  "antwoord": "LD: Boere 2' en 37', Van Aerts 47', Venetiaan 59', Driessen 88' (steeds 1 minuut verschil met ons).",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1991-05-01",
+    "titel": "Zwolle geen partij voor ontketend VVV",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010623587:mpeg21:a0245",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "2",
+      "speler": "Boere",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "37",
+      "speler": "Boere",
+      "vvv": true,
+      "soort": null,
+      "stand": "2-0"
+     },
+     {
+      "minuut": "47",
+      "speler": "Van Aerts",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-0"
+     },
+     {
+      "minuut": "59",
+      "speler": "Venetiaan",
+      "vvv": true,
+      "soort": null,
+      "stand": "4-0"
+     },
+     {
+      "minuut": "88",
+      "speler": "Driessen",
+      "vvv": true,
+      "soort": null,
+      "stand": "5-0"
+     }
+    ]
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "M07",
+  "datum": "25-5-1991",
+  "gevonden": true,
+  "klopt": true,
+  "antwoord": "Graef 68' (LD); persbureau geeft 70'.",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1991-05-27",
+    "titel": "sport Rayer: „Met deze strijdwijze dwing je geluk af” VVV gelooft weer in promotiekansen",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010623607:mpeg21:a0241",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "47",
+      "speler": "Langerak",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "68",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-1"
+     }
+    ]
+   },
+   {
+    "naam": "de Volkskrant",
+    "datum": "1991-05-27",
+    "titel": "NA-COMPETITIE",
+    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010867249:mpeg21:a0133",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "48",
+      "speler": "Langerak",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "70",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-1"
+     }
+    ]
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "M08",
+  "datum": "5-1-1992",
+  "gevonden": true,
+  "klopt": false,
+  "antwoord": "Graef 100' (LD) of 99' (persbureau), niet 95'.",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1992-01-06",
+    "titel": "Amateurs maken VVV leven zuur",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010637224:mpeg21:a0197",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "100",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "109",
+      "speler": "Tilman",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     }
+    ]
+   },
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "1992-01-06",
+    "titel": "BEKERVOETBAL",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003098004:mpeg21:a00167",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "99",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "110",
+      "speler": "Tillmann",
+      "vvv": false,
+      "soort": null,
+      "stand": "1-1"
+     }
+    ]
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "D236",
+  "datum": "5-2-1993",
+  "gevonden": true,
+  "klopt": false,
+  "antwoord": "Graef 25' en Driessen 63' (niet 26' en 64').",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1993-02-06",
+    "titel": "sport Koploper VVV vernedert Emmen: 6-0 Prijsschieten in Venlo",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010637866:mpeg21:a0466",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "25",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": null,
+      "speler": "Graef",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "2-0"
+     },
+     {
+      "minuut": "51",
+      "speler": "Braem",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-0"
+     },
+     {
+      "minuut": "63",
+      "speler": "Driessen",
+      "vvv": true,
+      "soort": null,
+      "stand": "4-0"
+     },
+     {
+      "minuut": "70",
+      "speler": "Verberne",
+      "vvv": true,
+      "soort": null,
+      "stand": "5-0"
+     },
+     {
+      "minuut": "86",
+      "speler": "Smits",
+      "vvv": true,
+      "soort": null,
+      "stand": "6-0"
+     }
+    ]
+   },
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "1993-02-06",
+    "titel": "UITSLAGEN",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003107006:mpeg21:a00125",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "25",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "33",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "2-0"
+     },
+     {
+      "minuut": "51",
+      "speler": "Braem",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-0"
+     },
+     {
+      "minuut": "63",
+      "speler": "Driessen",
+      "vvv": true,
+      "soort": null,
+      "stand": "4-0"
+     },
+     {
+      "minuut": "70",
+      "speler": "Verberne",
+      "vvv": true,
+      "soort": null,
+      "stand": "5-0"
+     },
+     {
+      "minuut": "86",
+      "speler": "Smits",
+      "vvv": true,
+      "soort": null,
+      "stand": "6-0"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Minuut van de 2-0 is in de LD-OCR onleesbaar."
+ },
+ {
+  "id": "D243",
+  "datum": "12-4-1993",
+  "gevonden": true,
+  "klopt": true,
+  "antwoord": "Linger 59' staat in het Limburgsch Dagblad; het AD (persbureau) geeft 49'.",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1993-04-13",
+    "titel": "Belangstelling",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010637921:mpeg21:a0222",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "15",
+      "speler": "Babangida",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "44",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "2-0"
+     },
+     {
+      "minuut": "46",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "3-0"
+     },
+     {
+      "minuut": "59",
+      "speler": "Linger",
+      "vvv": false,
+      "soort": null,
+      "stand": "3-1"
+     },
+     {
+      "minuut": "77",
+      "speler": "Braem",
+      "vvv": true,
+      "soort": null,
+      "stand": "4-1"
+     }
+    ]
+   },
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "1993-04-13",
+    "titel": "EERSTE DIVISIE",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003280010:mpeg21:a00201",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "14",
+      "speler": "Babangida",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "45",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "2-0"
+     },
+     {
+      "minuut": "46",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "3-0"
+     },
+     {
+      "minuut": "49",
+      "speler": "Linger",
+      "vvv": false,
+      "soort": null,
+      "stand": "3-1"
+     },
+     {
+      "minuut": "77",
+      "speler": "Braem",
+      "vvv": true,
+      "soort": null,
+      "stand": "4-1"
+     }
+    ]
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "D248",
+  "datum": "16-5-1993",
+  "gevonden": true,
+  "klopt": false,
+  "antwoord": "But 76' (LD) of 83' (persbureau), niet 74'.",
+  "bronnen": [
+   {
+    "naam": "Limburgsch dagblad",
+    "datum": "1993-05-17",
+    "titel": "Initiatief",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010637950:mpeg21:a0168",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "47",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "1-0"
+     },
+     {
+      "minuut": "64",
+      "speler": "Driessen",
+      "vvv": true,
+      "soort": null,
+      "stand": "2-0"
+     },
+     {
+      "minuut": "76",
+      "speler": "But",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-1"
+     },
+     {
+      "minuut": null,
+      "speler": "Driessen",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-1"
+     },
+     {
+      "minuut": "90",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "4-1"
+     }
+    ]
+   },
+   {
+    "naam": "de Volkskrant",
+    "datum": "1993-05-17",
+    "titel": "EERSTE DIVISIE",
+    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010866315:mpeg21:a0164",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "47",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": "1-0"
+     },
+     {
+      "minuut": "74",
+      "speler": "Driessen",
+      "vvv": true,
+      "soort": null,
+      "stand": "2-0"
+     },
+     {
+      "minuut": "83",
+      "speler": "But",
+      "vvv": false,
+      "soort": null,
+      "stand": "2-1"
+     },
+     {
+      "minuut": "84",
+      "speler": "Driessen",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-1"
+     },
+     {
+      "minuut": "90",
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "4-1"
+     }
+    ]
+   }
+  ],
+  "opmerking": "LD-OCR geeft '13' bij de 3-1, onbruikbaar en daarom null."
+ },
+ {
+  "id": "M10",
+  "datum": "18-9-1996",
+  "gevonden": true,
+  "klopt": false,
+  "antwoord": "AD: Rayer 35', Van der Roer 61', Pieren 73', Van der Roer 82'.",
+  "bronnen": [
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "1996-09-19",
+    "titel": "Katwijk zet Haarlem een hak",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003145016:mpeg21:a00156",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "35",
+      "speler": "Rayer",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": "61",
+      "speler": "Van der Roer",
+      "vvv": true,
+      "soort": null,
+      "stand": "2-0"
+     },
+     {
+      "minuut": "73",
+      "speler": "Pieren",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-0"
+     },
+     {
+      "minuut": "82",
+      "speler": "Van der Roer",
+      "vvv": true,
+      "soort": null,
+      "stand": "4-0"
+     }
+    ]
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "D338",
+  "datum": "26-10-1996",
+  "gevonden": false,
+  "klopt": false,
+  "antwoord": "Geen bron met minuten gevonden.",
+  "bronnen": [],
+  "opmerking": "De AD-uitgave van 28-10-1996 ontbreekt in Delpher."
+ },
+ {
+  "id": "M11",
+  "datum": "26-8-1998",
+  "gevonden": false,
+  "klopt": false,
+  "antwoord": "Geen minuten gevonden; het AD geeft alleen de volgorde van de makers.",
+  "bronnen": [
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "1998-08-27",
+    "titel": "Amstel Cup/ KNVB-beker",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003160023:mpeg21:a00182",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": null,
+      "speler": "Pieren",
+      "vvv": true,
+      "soort": null,
+      "stand": "1-0"
+     },
+     {
+      "minuut": null,
+      "speler": "Graef",
+      "vvv": true,
+      "soort": null,
+      "stand": "2-0"
+     },
+     {
+      "minuut": null,
+      "speler": "Pieren",
+      "vvv": true,
+      "soort": null,
+      "stand": "3-0"
+     },
+     {
+      "minuut": null,
+      "speler": "Nederkoorn",
+      "vvv": true,
+      "soort": null,
+      "stand": "4-0"
+     },
+     {
+      "minuut": null,
+      "speler": "Nederkoorn",
+      "vvv": true,
+      "soort": null,
+      "stand": "5-0"
+     },
+     {
+      "minuut": null,
+      "speler": "Pieren",
+      "vvv": true,
+      "soort": null,
+      "stand": "6-0"
+     },
+     {
+      "minuut": null,
+      "speler": "Evans",
+      "vvv": true,
+      "soort": null,
+      "stand": "7-0"
+     },
+     {
+      "minuut": null,
+      "speler": "Zegers",
+      "vvv": true,
+      "soort": null,
+      "stand": "8-0"
+     },
+     {
+      "minuut": null,
+      "speler": "Pieren",
+      "vvv": true,
+      "soort": null,
+      "stand": "9-0"
+     },
+     {
+      "minuut": null,
+      "speler": "Donkers",
+      "vvv": false,
+      "soort": null,
+      "stand": "9-1"
+     }
+    ]
+   }
+  ],
+  "opmerking": "Telt als niet gevonden, omdat de vraag over minuten gaat."
+ },
+ {
+  "id": "D407",
+  "datum": "21-11-1998",
+  "gevonden": true,
+  "klopt": false,
+  "antwoord": "Hofman 18' klopt, Koenen 41' (niet 42').",
+  "bronnen": [
+   {
+    "naam": "Algemeen Dagblad",
+    "datum": "1998-11-23",
+    "titel": "Toto divisie/Eerste divisie",
+    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003162019:mpeg21:a00123",
+    "gelezen": "OCR",
+    "doelpunten": [
+     {
+      "minuut": "18",
+      "speler": "Hofman",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-1"
+     },
+     {
+      "minuut": "41",
+      "speler": "Koenen",
+      "vvv": true,
+      "soort": null,
+      "stand": "0-2"
+     }
+    ]
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "M12",
+  "datum": "26-9-2007",
+  "gevonden": true,
+  "klopt": true,
+  "antwoord": "Altheer 13', Luyckx 19', Jans 65', Pardo 90' bevestigd.",
+  "bronnen": [
+   {
+    "naam": "ESPN",
+    "datum": null,
+    "titel": "VVV-Venlo - Excelsior",
+    "link": "https://www.espn.co.uk/football/match/_/gameId/229570/vvv-venlo-excelsior",
+    "gelezen": "pagina",
+    "doelpunten": [
+     {
+      "minuut": "13",
+      "speler": "Altheer",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "19",
+      "speler": "Kees Luyckx",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "65",
+      "speler": "Paul Jans",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "77",
+      "speler": "Paul Jans",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "90",
+      "speler": "Pardo",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     }
+    ]
+   }
+  ],
+  "opmerking": "De pagina toont niet bij welk team een maker hoort; 'vvv' is uit de opdracht overgenomen."
+ },
+ {
+  "id": "M13",
+  "datum": "13-9-2013",
+  "gevonden": true,
+  "klopt": false,
+  "antwoord": "ESPN geeft Parzyszek 66' (niet 60'); ook 9' en 28'.",
+  "bronnen": [
+   {
+    "naam": "ESPN",
+    "datum": null,
+    "titel": "VVV-Venlo 0-4 De Graafschap",
+    "link": "https://www.espn.com/soccer/match/_/gameId/372029",
+    "gelezen": "pagina",
+    "doelpunten": [
+     {
+      "minuut": "9",
+      "speler": "Parzyszek",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "28",
+      "speler": "Parzyszek",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "66",
+      "speler": "Parzyszek",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "90+3",
+      "speler": "Meijer",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     }
+    ]
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "M14",
+  "datum": "30-10-2019",
+  "gevonden": true,
+  "klopt": true,
+  "antwoord": "Vluiggen 66' (strafschop) bevestigd.",
+  "bronnen": [
+   {
+    "naam": "ESPN",
+    "datum": null,
+    "titel": "Groene Ster - VVV-Venlo",
+    "link": "https://africa.espn.com/football/match/_/gameId/557418",
+    "gelezen": "pagina",
+    "doelpunten": [
+     {
+      "minuut": "57",
+      "speler": "Johnatan Opoku",
+      "vvv": true,
+      "soort": "strafschop",
+      "stand": null
+     },
+     {
+      "minuut": "66",
+      "speler": "Thommie Vluiggen",
+      "vvv": false,
+      "soort": "strafschop",
+      "stand": null
+     },
+     {
+      "minuut": "84",
+      "speler": "Maikel Van Kesteren",
+      "vvv": false,
+      "soort": null,
+      "stand": null
+     },
+     {
+      "minuut": "90+4",
+      "speler": "Haji Wright",
+      "vvv": true,
+      "soort": null,
+      "stand": null
+     }
+    ]
+   }
+  ],
+  "opmerking": ""
+ }
+]

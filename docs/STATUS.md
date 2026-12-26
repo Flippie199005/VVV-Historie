@@ -8,6 +8,30 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Restonderzoek verwerkt (antwoord Dave 26-12-2026).** De antwoorden staan in `docs/antwoorden/bronnen_rest_ronde1.json` (44 duels)
+  en `bronnen_rest_ronde2.json` (42 oefenduels). Elke bron is apart vergeleken; `klopt` is niet overgenomen.
+  - **Vastgelegd in `wedstrijd_bronnen.json`:**
+    - deel 1+2: 67 bronregels (49 nieuw, 18 bijgewerkt), waarvan 13 met de hele lijst gelijk (`minuten: true`);
+    - oefenduels: 25 bronregels (15 nieuw, 10 bijgewerkt).
+    - statarea.com en het supportersblog zijn zonder velden opgenomen (zwak, alleen steun).
+    - De oude datumverschillen "zaterdag 3-8" bij O10 zijn weg: geen krant noemt de dag.
+  - **Minuten gewijzigd (`match_fix.json`, `_minuten_bron_2612`):** 10 doelpunten in 6 duels. Steeds geven twee herkomsten buiten
+    Transfermarkt en het clubarchief dezelfde minuut:
+    - D241 Derix 79';
+    - M04 Smeets 100';
+    - D113 Boere 3', Slagboom 21', Selfhout 62' en Spelbos 81';
+    - M05 Coumans 42';
+    - D236 Graef 25' en Driessen 63';
+    - D243 Braem 77'.
+    - Verouderde minuutverschillen in bestaande bronregels van die duels zijn bijgewerkt.
+  - **stats.json:** alleen de minuut van het eerste doelpunt van Boere (2 → 3) en Slagboom (20 → 21) verandert.
+  - **Voorgelegd aan Dave** (`VOORLEGGEN.md`, deel "Rest 26-12-2026"): makers, strafschoppen en volgorde (26 regels), minuten (10)
+    en oefenduels (14 regels plus 29 niet gevonden). Niets daarvan is gewijzigd.
+  - **Tellingen voor → na:**
+    - duels met het clubarchief in de bronnenlijst: 436 → 426 (officieel 383 → 377, oefenduels 53 → 49);
+    - doelpuntminuten zonder bron buiten het clubarchief: 58 in 22 duels → 18 in 7 duels (D025, M08, D248, D317, D338, M11, M13);
+    - CONTROLE "bronnen die afwijken": 288 → 328. De nieuwe open verschillen zijn de punten van de lijst.
+  - Bij O47 en O48 leverde één zoekpoging op het web niets op.
 - **D310 verwerkt (besluit Dave 25-12-2026: "Neem Sibon over").** VVV – Heracles Almelo 3-2 (28-10-1995): de 1-1 in de 8e minuut is
   nu van Gerald Sibon, niet van Klaas Vink. Bronnen zijn Transfermarkt en voetbalarchieven.nl; de wijziging staat in
   `match_fix.json`, met `_ev_besluit` en `_ev_besluit_voor`.
