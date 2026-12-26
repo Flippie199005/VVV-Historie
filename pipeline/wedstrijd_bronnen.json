@@ -1894,9 +1894,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "doelpunt John Lammers in minuut 73 (site: 75)"
-   ],
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010611533:mpeg21:a0255",
    "notitie": "pagina gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
   },
@@ -1910,8 +1907,7 @@
    ],
    "verschillen": [
     "doelpunt John Lammers in minuut 48 (site: 49)",
-    "doelpunt Erik Groeleken in minuut 60 (site: 61)",
-    "doelpunt John Lammers in minuut 73 (site: 75)"
+    "doelpunt Erik Groeleken in minuut 60 (site: 61)"
    ],
    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003045024:mpeg21:a00085",
    "notitie": "alleen de OCR-tekst gelezen; persbureau; restonderzoek 26-12-2026 (docs/antwoorden)"
@@ -1994,10 +1990,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpunt John Lammers in minuut 73 (site: 75)"
-   ]
+   "aanvullen": true
   },
   {
    "bron": "Transfermarkt",
@@ -7784,9 +7777,6 @@
    "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1991/92",
    "velden": [
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Maurice Graef in minuut 99 (site: 95)"
    ]
   },
   {
@@ -7798,7 +7788,7 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt Maurice Graef in minuut 100 (site: 95)",
+    "doelpunt Maurice Graef in minuut 100 (site: 99)",
     "doelpunt Peter Tillmann in minuut 109 (site: 110)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
@@ -7810,9 +7800,6 @@
    "velden": [
     "uitslag",
     "doelpunten"
-   ],
-   "verschillen": [
-    "doelpunt Maurice Graef in minuut 99 (site: 95)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; persbureau; restonderzoek 26-12-2026 (docs/antwoorden)"
   }
@@ -13532,6 +13519,10 @@
     "gestaakt na precies een uur (site: rond de 65e minuut volgens De Tijd)"
    ],
    "notitie": "\"Kort na rust bij 1-1 gestaakt\" (p. 10): het verslag noemt van VVV Lowin, Orval, Van Elst en Burhenne; geen wissels. Pepels, Deenen, Raats, Van 't Hek en Huibers zijn hier niet als gespeeld bevestigd. OCR-tekst gelezen; onderzoek personen 26-12-2026 (docs/antwoorden)."
+  },
+  {
+   "bron": "De Nieuwe Limburger 1968-01-22",
+   "beoordeling": "De site noemt nu \"na ongeveer een uur\" met de drie tijden van De Tijd, De Nieuwe Limburger en het clubarchief (besluit Dave 26-12-2026)."
   }
  ],
  "1968-04-07": [
@@ -18554,7 +18545,7 @@
    "naam": "Wikipedia – VVV in het seizoen 1988/89",
    "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1988/89",
    "verschillen": [
-    "uitslag VV Loenermark – VVV 2-7 (site: Loenermark – VVV 2-8)"
+    "uitslag VV Loenermark – VVV 2-7 (site: Loenermark – VVV 2-9)"
    ],
    "notitie": "Wikipedia: VV Loenermark – VVV 2-7 op 7-8-1988."
   },
@@ -18563,9 +18554,6 @@
    "datum": "1988-08-08",
    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010826719:mpeg21:a0212",
    "velden": [],
-   "verschillen": [
-    "uitslag 2-9 (site: 2-8)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
   {
@@ -18573,9 +18561,6 @@
    "datum": "1988-08-08",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:110610839:mpeg21:a0338",
    "velden": [],
-   "verschillen": [
-    "uitslag 2-9 (site: 2-8)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden); alleen de OCR-tekst gelezen; persbureau; restonderzoek 26-12-2026 (docs/antwoorden)"
   },
   {
@@ -18583,9 +18568,6 @@
    "datum": "1988-08-08",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:011001234:mpeg21:a0249",
    "velden": [],
-   "verschillen": [
-    "uitslag 2-9 (site: 2-8)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
   {
@@ -18593,9 +18575,6 @@
    "datum": "1988-08-08",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010611773:mpeg21:a0252",
    "velden": [],
-   "verschillen": [
-    "uitslag 2-9 (site: 2-8)"
-   ],
    "notitie": "pagina gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
   },
   {
@@ -18603,10 +18582,11 @@
    "datum": "1988-08-08",
    "link": "https://resolver.kb.nl/resolve?urn=ABCDDD:010856539:mpeg21:a0109",
    "velden": [],
-   "verschillen": [
-    "uitslag 2-9 (site: 2-8)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; persbureau; restonderzoek 26-12-2026 (docs/antwoorden)"
+  },
+  {
+   "bron": "Wikipedia – VVV in het seizoen 1988/89",
+   "beoordeling": "Uitslag 2-9 volgens het Limburgsch Dagblad en het persbureau; Wikipedia (2-7) is afgewogen (besluit Dave 26-12-2026)."
   }
  ],
  "1991-07-24|Go Ahead Eagles": [
@@ -18614,7 +18594,7 @@
    "naam": "Wikipedia – VVV in het seizoen 1991/92",
    "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1991/92",
    "verschillen": [
-    "thuis/uit: VVV thuis (site: VVV uit)"
+    "thuis/uit: VVV thuis (site: neutraal in Wanssum)"
    ],
    "notitie": "Wikipedia: VVV – Go Ahead Eagles 1-3 op 24-7-1991."
   },
@@ -18632,9 +18612,6 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "thuis/uit: gespeeld in Wanssum, neutraal (site: Go Ahead Eagles thuis)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; datum volgt uit het bericht van 22-7 (\"aanstaande woensdag\"); restonderzoek 26-12-2026 (docs/antwoorden)"
   },
   {
@@ -18642,10 +18619,11 @@
    "datum": "1991-07-22",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010623655:mpeg21:a0200",
    "velden": [],
-   "verschillen": [
-    "thuis/uit: gespeeld in Wanssum, neutraal (site: Go Ahead Eagles thuis)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; datum volgt uit het bericht van 22-7 (\"aanstaande woensdag\"); restonderzoek 26-12-2026 (docs/antwoorden)"
+  },
+  {
+   "bron": "Wikipedia – VVV in het seizoen 1991/92",
+   "beoordeling": "Neutraal terrein in Wanssum volgens het Limburgsch Dagblad; Wikipedia is afgewogen (besluit Dave 26-12-2026)."
   }
  ],
  "1992-05-31|Heythuysen": [
@@ -18662,9 +18640,6 @@
   {
    "naam": "Wikipedia – VVV in het seizoen 1992/93",
    "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1992/93",
-   "verschillen": [
-    "thuis/uit: VVV uit (site: VVV thuis)"
-   ],
    "notitie": "Wikipedia: Roda JC – VVV 0-1 op 26-7-1992."
   },
   {
@@ -18674,19 +18649,13 @@
    "velden": [
     "uitslag"
    ],
-   "notitie": "alleen de OCR-tekst gelezen; noemt het duel, zonder uitslag; onderzoek 24-12-2026 (docs/antwoorden); alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden); alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)",
-   "verschillen": [
-    "thuis/uit: Roda JC – VVV 0-1 in Kerkrade (Limburg Cup), VVV uit (site: VVV thuis)"
-   ]
+   "notitie": "alleen de OCR-tekst gelezen; noemt het duel, zonder uitslag; onderzoek 24-12-2026 (docs/antwoorden); alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden); alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
   },
   {
    "naam": "Limburgsch Dagblad",
    "datum": "1992-07-25",
    "link": "https://resolver.kb.nl/resolve?urn=ddd:010637469:mpeg21:a0011",
    "velden": [],
-   "verschillen": [
-    "thuis/uit: Roda JC – VVV 0-1 in Kerkrade (Limburg Cup), VVV uit (site: VVV thuis)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
   }
  ],
@@ -18789,7 +18758,7 @@
    "naam": "Wikipedia – VVV in het seizoen 1997/98",
    "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1997/98",
    "verschillen": [
-    "thuis/uit: VVV uit (site: VVV thuis)"
+    "thuis/uit: VVV uit (site: neutraal in Sittard)"
    ],
    "notitie": "Wikipedia: Patro Eisden – VVV 2-2 op 26-7-1997."
   },
@@ -18800,10 +18769,11 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "thuis/uit: gespeeld in Sittard, neutraal; Patro Eisden won na strafschoppen (site: VVV thuis)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; speeldag niet genoemd; restonderzoek 26-12-2026 (docs/antwoorden)"
+  },
+  {
+   "bron": "Wikipedia – VVV in het seizoen 1997/98",
+   "beoordeling": "Neutraal terrein in Sittard volgens het Algemeen Dagblad; Wikipedia is afgewogen (besluit Dave 26-12-2026)."
   }
  ],
  "1997-09-16|Leonidas": [
@@ -18840,7 +18810,7 @@
    "naam": "Wikipedia – VVV in het seizoen 2000/01",
    "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_2000/01",
    "verschillen": [
-    "thuis/uit: VVV thuis (site: VVV uit)"
+    "thuis/uit: VVV thuis (site: neutraal in Zeeland)"
    ],
    "notitie": "Wikipedia: VVV – N.E.C. 0-3 op 4-8-2000."
   },
@@ -18849,9 +18819,6 @@
    "datum": "2000-08-04",
    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003213004:mpeg21:a00141",
    "velden": [],
-   "verschillen": [
-    "thuis/uit: gespeeld in Zeeland (Noord-Brabant), neutraal, als VVV – NEC 0-3 (site: NEC thuis)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
   },
   {
@@ -18861,10 +18828,11 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "thuis/uit: gespeeld in Zeeland (Noord-Brabant), neutraal, als VVV – NEC 0-3 (site: NEC thuis)"
-   ],
    "notitie": "pagina gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
+  },
+  {
+   "bron": "Wikipedia – VVV in het seizoen 2000/01",
+   "beoordeling": "Neutraal terrein in Zeeland (Noord-Brabant) volgens het Algemeen Dagblad; Wikipedia is afgewogen (besluit Dave 26-12-2026)."
   }
  ],
  "2003-01-14|Alemannia Aachen": [
@@ -27047,9 +27015,6 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "doelpunten: None' Niki Leferink (wij: Bernard Hofstede 71')"
-   ],
    "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
   },
   {
@@ -27059,10 +27024,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpuntenmakers: Niki Leferink 71' (site: Bernard Hofstede 71')"
-   ]
+   "aanvullen": true
   },
   {
    "naam": "Algemeen Dagblad",
@@ -27072,7 +27034,6 @@
     "uitslag"
    ],
    "verschillen": [
-    "doelpuntenmakers: 71' Leferink (site: Bernard Hofstede 71')",
     "doelpunt Maurice Graef in minuut 19 (site: 18)",
     "doelpunt Maurice Graef in minuut 30 (site: 29)",
     "doelpunt Maurice Hofman in minuut 57 (site: 56)",
@@ -27253,9 +27214,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 90' Maurice Graef: strafschop (wij: geen)"
-   ],
    "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
   },
   {
@@ -27278,8 +27236,7 @@
    ],
    "verschillen": [
     "doelpunt Yuri Rose in minuut 11 (site: 12)",
-    "doelpunt Mathieu Boots in minuut 90 (site: 89)",
-    "strafschop: 90' Maurice Graef: strafschop (wij: geen)"
+    "doelpunt Mathieu Boots in minuut 90 (site: 89)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
   }
@@ -27567,9 +27524,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 54' Robert Wijnands: strafschop (wij: geen)"
-   ],
    "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
   },
   {
@@ -27592,7 +27546,6 @@
    ],
    "verschillen": [
     "doelpunt Robert Wijnands in minuut 55 (site: 54)",
-    "strafschop: 54' Robert Wijnands: strafschop (wij: geen)",
     "doelpunt Súni Olsen in minuut 64 (site: 63)",
     "doelpunt Súni Olsen in minuut 72 (site: 70)"
    ],
@@ -29395,9 +29348,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 47' Damien Hertog: strafschop (wij: geen)"
-   ],
    "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
   },
   {
@@ -29417,9 +29367,6 @@
    "velden": [
     "uitslag",
     "doelpunten"
-   ],
-   "verschillen": [
-    "strafschop: 47' Damien Hertog: strafschop (wij: geen)"
    ],
    "notitie": "pagina gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
   }
@@ -34189,9 +34136,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 6' Remy Reynierse: strafschop (wij: geen)"
-   ],
    "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
   {
@@ -34201,9 +34145,6 @@
    "velden": [
     "uitslag",
     "doelpunten"
-   ],
-   "verschillen": [
-    "strafschop: 6' Remy Reynierse: strafschop (wij: geen)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
@@ -34215,9 +34156,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 6' Remy Reynierse: strafschop (wij: geen)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
   {
@@ -34227,9 +34165,6 @@
    "velden": [
     "uitslag",
     "doelpunten"
-   ],
-   "verschillen": [
-    "strafschop: 6' Remy Reynierse: strafschop (wij: geen)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
@@ -34257,9 +34192,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 6' Remy Reynierse: strafschop (wij: geen)"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
   },
   {
@@ -34269,9 +34201,6 @@
    "velden": [
     "uitslag",
     "doelpunten"
-   ],
-   "verschillen": [
-    "strafschop: 6' Remy Reynierse: strafschop (wij: geen)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
   }
@@ -35961,9 +35890,6 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "doelpunten: 2' Peters (wij: Roger Polman 2')"
-   ],
    "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
   {
@@ -35972,9 +35898,6 @@
    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003075018:mpeg21:a00157",
    "velden": [
     "uitslag"
-   ],
-   "verschillen": [
-    "doelpunten: 2' Peters (wij: Roger Polman 2')"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
@@ -35985,9 +35908,6 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "doelpunten: 2' Peters (wij: Roger Polman 2')"
-   ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
   {
@@ -35996,9 +35916,6 @@
    "link": "https://resolver.kb.nl/resolve?urn=KBNRC01:000029598:mpeg21:a0164",
    "velden": [
     "uitslag"
-   ],
-   "verschillen": [
-    "doelpunten: 2' Peters (wij: Roger Polman 2')"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
@@ -36012,7 +35929,7 @@
    ],
    "notitie": "alleen de OCR-tekst gelezen; noemt de wedstrijd; bevestigt de doelpuntenlijst niet; onderzoek 24-12-2026 (docs/antwoorden); alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)",
    "verschillen": [
-    "doelpunt Roger Polman in minuut 4 (site: 2)",
+    "doelpuntenmakers: 4' Polman (site: Marcel Peters 2')",
     "doelpunt Frank van der Woude in minuut 25 (site: 28)",
     "doelpunt Earnest Stewart in minuut 84 (site: 81)"
    ]
@@ -36022,9 +35939,6 @@
    "link": "https://www.voetbalarchieven.nl/competitie/eerste-divisie-1989-1990/",
    "velden": [
     "uitslag"
-   ],
-   "verschillen": [
-    "doelpunten: 2' Peters (wij: Roger Polman 2')"
    ],
    "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
   },
@@ -36046,11 +35960,14 @@
     "uitslag"
    ],
    "verschillen": [
-    "doelpuntenmakers: 1' Peters (site: Roger Polman 2')",
     "doelpunt Frank van der Woude in minuut 14 (site: 28)",
     "doelpunt Earnest Stewart in minuut 83 (site: 81)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
+  },
+  {
+   "bron": "Limburgsch Dagblad 1990-01-22",
+   "beoordeling": "De 0-1 staat op naam van Marcel Peters volgens Het Vrije Volk, het persbureau en voetbalarchieven.nl; het schot ging via Polman, die het Limburgsch Dagblad noemt (besluit Dave 26-12-2026)."
   }
  ],
  "1990-01-27|SC Veendam": [
@@ -42511,8 +42428,7 @@
     "doelpunten: volgorde anders (site: Maurice Graef 47', Jay Driessen 64', Mike But 74', Jay Driessen 82', Maurice Graef 84')",
     "doelpunt Jay Driessen in minuut 74 (site: 82)",
     "doelpunt Mike But in minuut 83 (site: 74)",
-    "doelpunt Jay Driessen in minuut 84 (site: 64)",
-    "doelpunt Maurice Graef in minuut 90 (site: 84)"
+    "doelpunt Jay Driessen in minuut 84 (site: 64)"
    ],
    "notitie": "pagina gelezen; onderzoek 24-12-2026 (docs/antwoorden); alleen de OCR-tekst gelezen; persbureau; restonderzoek 26-12-2026 (docs/antwoorden)"
   },
@@ -42531,8 +42447,7 @@
    "verschillen": [
     "doelpunt Jay Driessen in minuut 74 (site: 64)",
     "doelpunt Mike But in minuut 83 (site: 74)",
-    "doelpunt Jay Driessen in minuut 84 (site: 82)",
-    "doelpunt Maurice Graef in minuut 90 (site: 84)"
+    "doelpunt Jay Driessen in minuut 84 (site: 82)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
@@ -42551,8 +42466,7 @@
    "verschillen": [
     "doelpunt Jay Driessen in minuut 74 (site: 64)",
     "doelpunt Mike But in minuut 83 (site: 74)",
-    "doelpunt Jay Driessen in minuut 84 (site: 82)",
-    "doelpunt Maurice Graef in minuut 90 (site: 84)"
+    "doelpunt Jay Driessen in minuut 84 (site: 82)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
@@ -42571,8 +42485,7 @@
    "verschillen": [
     "doelpunt Jay Driessen in minuut 74 (site: 64)",
     "doelpunt Mike But in minuut 83 (site: 74)",
-    "doelpunt Jay Driessen in minuut 84 (site: 82)",
-    "doelpunt Maurice Graef in minuut 90 (site: 84)"
+    "doelpunt Jay Driessen in minuut 84 (site: 82)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; onderzoek 24-12-2026 (docs/antwoorden)"
   },
@@ -42614,8 +42527,7 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt Mike But in minuut 76 (site: 74)",
-    "doelpunt Maurice Graef in minuut 90 (site: 84)"
+    "doelpunt Mike But in minuut 76 (site: 74)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
   }
@@ -43388,7 +43300,6 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 60' Dogan Corneille: strafschop (wij: geen)",
     "doelpunt Gerald Sibon in minuut 17 (site: 18)",
     "doelpunt Elden de Getrouwe in minuut 28 (site: 23)",
     "doelpunt Bert Spee in minuut 56 (site: 57)",
@@ -43411,7 +43322,6 @@
     "doelpunt Elden de Getrouwe in minuut 28 (site: 23)",
     "doelpunt Bert Spee in minuut 56 (site: 57)",
     "doelpunt Dogan Corneille in minuut 60 (site: 61)",
-    "strafschop: 61' Dogan Corneille: strafschop (wij: geen)",
     "doelpunt Jay Driessen in minuut 62 (site: 63)",
     "doelpunt Gerald Sibon in minuut 67 (site: 68)"
    ],
@@ -43426,7 +43336,6 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 60' Dogan Corneille: strafschop (wij: geen)",
     "doelpunt Gerald Sibon in minuut 17 (site: 18)",
     "doelpunt Elden de Getrouwe in minuut 28 (site: 23)",
     "doelpunt Bert Spee in minuut 56 (site: 57)",
@@ -43445,7 +43354,6 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 60' Dogan Corneille: strafschop (wij: geen)",
     "doelpunt Gerald Sibon in minuut 17 (site: 18)",
     "doelpunt Elden de Getrouwe in minuut 28 (site: 23)",
     "doelpunt Bert Spee in minuut 56 (site: 57)",
@@ -43471,9 +43379,6 @@
    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003119016:mpeg21:a00151",
    "velden": [
     "uitslag"
-   ],
-   "verschillen": [
-    "strafschop: 61' Dogan Corneille: strafschop (wij: geen)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; noemt 3 van de 6 doelpunten; persbureau; eigen verslag, niet het persbureaulijstje; restonderzoek 26-12-2026 (docs/antwoorden)"
   },
@@ -45417,9 +45322,6 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "doelpunten: None' None (e.d.) (wij: Roger Polman 41')"
-   ],
    "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
   },
   {
@@ -45429,10 +45331,7 @@
     "uitslag",
     "doelpunten"
    ],
-   "aanvullen": true,
-   "verschillen": [
-    "doelpuntenmakers: Harry Sinkgraven 41' (site: Roger Polman 41')"
-   ]
+   "aanvullen": true
   },
   {
    "naam": "Algemeen Dagblad",
@@ -45442,7 +45341,6 @@
     "uitslag"
    ],
    "verschillen": [
-    "doelpuntenmakers: 41' Sinkgraven (eigen doelpunt) (site: Roger Polman 41')",
     "doelpunt Lucian Ilie in minuut 72 (site: 73)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
@@ -47901,9 +47799,6 @@
     "uitslag",
     "doelpunten"
    ],
-   "verschillen": [
-    "strafschop: 45' Joseph Oosting: strafschop (wij: geen)"
-   ],
    "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
   },
   {
@@ -47923,9 +47818,6 @@
    "velden": [
     "uitslag",
     "doelpunten"
-   ],
-   "verschillen": [
-    "strafschop: 45' Joseph Oosting: strafschop (wij: geen)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
   }
@@ -48023,8 +47915,7 @@
     "doelpunten"
    ],
    "verschillen": [
-    "strafschop: 75' Bernard Hofstede: strafschop (wij: geen)",
-    "strafschop: 87' Bernard Hofstede: strafschop (wij: geen)"
+    "strafschop: 75' Bernard Hofstede: strafschop (wij: geen)"
    ],
    "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
   },
@@ -48047,10 +47938,13 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt Bernard Hofstede in minuut 74 (site: 75)",
-    "strafschop: 87' Bernard Hofstede: strafschop (wij: geen)"
+    "doelpunt Bernard Hofstede in minuut 74 (site: 75)"
    ],
    "notitie": "alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
+  },
+  {
+   "bron": "voetbalarchieven.nl",
+   "beoordeling": "De 1-0 (75') blijft zonder strafschop: alleen voetbalarchieven.nl noemt een strafschop, het AD niet (besluit Dave 26-12-2026)."
   }
  ],
  "2002-02-08|PEC Zwolle": [
@@ -48249,9 +48143,6 @@
    "velden": [
     "uitslag"
    ],
-   "verschillen": [
-    "doelpunten: None' Ben Mbemba Mangaka (wij: Christophe Geebelen 16')"
-   ],
    "notitie": "pagina gelezen; noemt de makers; minuten niet of anders; onderzoek 24-12-2026 (docs/antwoorden)"
   },
   {
@@ -48270,9 +48161,6 @@
    "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:003227023:mpeg21:a00198",
    "velden": [
     "uitslag"
-   ],
-   "verschillen": [
-    "doelpuntenmakers: 16' Mbemba (site: Christophe Geebelen 16')"
    ],
    "notitie": "alleen de OCR-tekst gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"
   }
@@ -51623,7 +51511,6 @@
    "verschillen": [
     "doelpunt Piotr Parzyszek in minuut 7 (site: 9)",
     "doelpunt Piotr Parzyszek in minuut 29 (site: 28)",
-    "doelpunt Piotr Parzyszek in minuut 66 (site: 60)",
     "doelpunt Rogier Meijer in minuut 90+4 (site: 90)"
    ]
   },
@@ -51635,7 +51522,6 @@
     "doelpunten"
    ],
    "verschillen": [
-    "doelpunt Piotr Parzyszek in minuut 66 (site: 60)",
     "doelpunt Rogier Meijer in minuut 90+3 (site: 90)"
    ],
    "notitie": "pagina gelezen; restonderzoek 26-12-2026 (docs/antwoorden)"

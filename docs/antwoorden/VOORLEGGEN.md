@@ -120,6 +120,14 @@ Advies B, samengevat:
 
 # Rest 26-12-2026 (antwoord op `restonderzoek.md`)
 
+> **Afgehandeld 26-12-2026** (besluit Dave 26-12-2026 ("Alles overnemen")). Overgenomen:
+> - makers: D150 (Marcel Peters), D317 (eigen doelpunt Sinkgraven), D444 (Leferink) en D529 (Ben Mbemba);
+> - strafschoppen: D122, D270, D459, D491, D495, D509 (alleen de 87') en D654;
+> - minuten: M02 Lammers 73', M08 Graef 99', D248 Graef 90' en M13 Parzyszek 66';
+> - oefenduels: O30 2-9, O33 uit bij Roda JC in Kerkrade, en O31, O39 en O42 neutraal in Wanssum, Sittard en Zeeland (Noord-Brabant).
+>
+> De regels met "laten staan", "nader zoeken" of "na een tweede bron" blijven zoals ze zijn.
+
 Antwoord: `bronnen_rest_ronde1.json` (deel 1 en 2, 44 duels) en `bronnen_rest_ronde2.json` (deel 3, 42 oefenduels). Elke bron is
 apart vergeleken; `klopt` uit het antwoord is niet overgenomen. Herkomst: De Volkskrant, Trouw, NRC, Leeuwarder Courant, Nieuwsblad van het Noorden, Het
 Parool, De Telegraaf en het Algemeen Dagblad tellen tot 1995 samen als één herkomst, het persbureau. Het AD telt apart als het aantoonbaar een eigen
@@ -218,6 +226,18 @@ web. Advies: laten staan, met de vermelding dat er één bron is. Opnieuw zoeken
 Gemeentearchief Venlo, De Limburger na 1995 of een jubileumboek van de tegenstander.
 
 # Personen 26-12-2026 (antwoord op `opstelling_en_personen.md`)
+
+> **Afgehandeld 26-12-2026** (besluit Dave 26-12-2026 ("Alles overnemen")). Overgenomen:
+> - personen:
+>   - Viana 22-2-1990;
+>   - bij Speijcken en Thonen gelden het overlijdensbericht en het in memoriam als bron;
+>   - Gruber: overleden in Wenen;
+>   - H. van Strien: overleden op 2-7-1968 in Venlo.
+> - bestuur, functies en seizoenen: B001, B002, B004, B006 tot en met B010, B018, B019, B026, B040, B044, B046, B047, B050 en B051;
+> - OP1: "na ongeveer een uur" staat nu in de notitie.
+>
+> Niet overgenomen: B003, B023, B024, B033, B034, B048 en B049, en alle punten met "na een tweede bron", "nader zoeken" of
+> "laten staan". Bij B044 en B047 zijn alleen seizoenen toegevoegd die een bron noemt; de tussenliggende seizoenen staan in de notitie.
 
 Antwoord: `personen_ronde1.json` (OP1, S005-S045, T001-T005) en `personen_ronde2.json` (B001-B051). `klopt` uit het antwoord is niet
 overgenomen. Bij afwijkingen en tegenspraak heeft rol A de artikelen op nl.wikipedia.org zelf gelezen. en.wikipedia.org is vanuit onze

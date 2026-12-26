@@ -1890,7 +1890,66 @@
   "_toelichting": "Nacompetitie om één plaats in de UEFA Cup 1987-88 (geen Intertoto): groep van vier met FC Utrecht, FC Twente, Roda JC en VVV, heen en terug. FC Utrecht won; VVV werd vierde. Type was E (Europees) omdat het clubarchief deze duels \"Nacompetitie Europees voetbal\" noemt; Wikipedia en RSSSF: nacompetitie; telregels in AFSPRAKEN noemen alleen de Intertoto van 1961 en 1978 als Europees.",
   "a": 15000,
   "_bron": "15.000 toeschouwers: Limburgsch Dagblad, Algemeen Dagblad, Het Parool (1987-06-29/30) en Transfermarkt (clubarchief 16.600)",
-  "note": "Nacompetitie om één plaats in de UEFA Cup 1987-88."
+  "note": "Nacompetitie om één plaats in de UEFA Cup 1987-88.",
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "49",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "61",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Erik Groeleken"
+   },
+   {
+    "m": "75",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   }
+  ],
+  "ev": [
+   {
+    "m": "49",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   },
+   {
+    "m": "61",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Erik Groeleken"
+   },
+   {
+    "m": "73",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "John Lammers"
+   }
+  ],
+  "_ev_besluit_2612": "M02: Lammers 75' -> 73' volgens het Limburgsch Dagblad en het AD; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
  },
  "1988-05-14|Willem II": {
   "c": "P",
@@ -3316,7 +3375,48 @@
  },
  "1992-01-05|Rheden": {
   "verlenging": 30,
-  "_verlenging_bron": "Transfermarkt (n.s., doelpunten 99' en 110'); Nieuwsblad van het Noorden 1992-01-06 (\"na twee uur voetbal\") en Het Parool 1992-02-27"
+  "_verlenging_bron": "Transfermarkt (n.s., doelpunten 99' en 110'); Nieuwsblad van het Noorden 1992-01-06 (\"na twee uur voetbal\") en Het Parool 1992-02-27",
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "95",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "110",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Peter Tillmann"
+   }
+  ],
+  "ev": [
+   {
+    "m": "99",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "110",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Peter Tillmann"
+   }
+  ],
+  "_ev_besluit_2612": "M08: Graef 95' -> 99' volgens het persbureau (AD) en Wikipedia; het Limburgsch Dagblad geeft 100'; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
  },
  "1992-02-26|Sparta Rotterdam": {
   "verlenging": 30,
@@ -18557,5 +18657,1311 @@
    "Maurice Graef 26' -> 25': Limburgsch Dagblad en het persbureau (Algemeen Dagblad); regel doelpuntminuten (twee onafhankelijke herkomsten buiten Transfermarkt en het clubarchief); restonderzoek 26-12-2026 (docs/antwoorden)",
    "Jay Driessen 64' -> 63': Limburgsch Dagblad en het persbureau (Algemeen Dagblad); regel doelpuntminuten (twee onafhankelijke herkomsten buiten Transfermarkt en het clubarchief); restonderzoek 26-12-2026 (docs/antwoorden)"
   ]
+ },
+ "1990-01-20|FC Dordrecht": {
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "2",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Roger Polman"
+   },
+   {
+    "m": "28",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Frank van der Woude"
+   },
+   {
+    "m": "81",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   }
+  ],
+  "ev": [
+   {
+    "m": "2",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Marcel Peters"
+   },
+   {
+    "m": "28",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Frank van der Woude"
+   },
+   {
+    "m": "81",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Earnest Stewart"
+   }
+  ],
+  "lu": [
+   [
+    "John Roox",
+    1
+   ],
+   [
+    "Frans Nijssen",
+    1
+   ],
+   [
+    "Jos Rutten",
+    1,
+    0,
+    1,
+    0,
+    "U75"
+   ],
+   [
+    "Roger Polman",
+    1
+   ],
+   [
+    "Juno Verberne",
+    1
+   ],
+   [
+    "Jay Driessen",
+    1,
+    0,
+    1
+   ],
+   [
+    "Marcel Peters",
+    1,
+    1
+   ],
+   [
+    "Toine van Mierlo",
+    1
+   ],
+   [
+    "Jeroen Boere",
+    1,
+    0,
+    0,
+    0,
+    "U46"
+   ],
+   [
+    "Remy Reynierse",
+    1
+   ],
+   [
+    "Earnest Stewart",
+    1,
+    1
+   ],
+   [
+    "Maurice Graef",
+    0,
+    0,
+    1,
+    0,
+    "I46"
+   ],
+   [
+    "Harold Derix",
+    0,
+    0,
+    0,
+    0,
+    "I75"
+   ]
+  ],
+  "_ev_besluit_2612": "D150: 0-1 (2') Marcel Peters (schot via Roger Polman) volgens Het Vrije Volk, het persbureau en voetbalarchieven.nl; was Roger Polman; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
+ },
+ "1996-01-20|PEC Zwolle": {
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "41",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Roger Polman"
+   },
+   {
+    "m": "73",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Lucian Ilie"
+   }
+  ],
+  "ev": [
+   {
+    "m": "41",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "p": "Sinkgraven",
+    "f": "ed"
+   },
+   {
+    "m": "73",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Lucian Ilie"
+   }
+  ],
+  "lu": [
+   [
+    "René Ponk",
+    1
+   ],
+   [
+    "Werner Smits",
+    1
+   ],
+   [
+    "Roger Polman",
+    1
+   ],
+   [
+    "Maurice Rayer",
+    1
+   ],
+   [
+    "Maurice Koenen",
+    1
+   ],
+   [
+    "Juno Verberne",
+    1
+   ],
+   [
+    "Mendel Witzenhausen",
+    1,
+    0,
+    0,
+    0,
+    "U82"
+   ],
+   [
+    "Nico van der Meer",
+    1
+   ],
+   [
+    "Michael Evans",
+    1
+   ],
+   [
+    "Dogan Corneille",
+    1
+   ],
+   [
+    "Winston Bakboord",
+    1
+   ],
+   [
+    "Dennis te Braak",
+    0,
+    0,
+    0,
+    0,
+    "I82"
+   ]
+  ],
+  "_ev_besluit_2612": "D317: 1-0 (41') eigen doelpunt Sinkgraven (PEC Zwolle) volgens het AD, Transfermarkt en voetbalarchieven.nl; was Roger Polman; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
+ },
+ "2000-01-29|TOP Oss": {
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "10",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Marc Peters"
+   },
+   {
+    "m": "18",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "29",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "56",
+    "s": [
+     1,
+     3
+    ],
+    "v": 1,
+    "pn": "Maurice Hofman"
+   },
+   {
+    "m": "71",
+    "s": [
+     1,
+     4
+    ],
+    "v": 1,
+    "pn": "Bernard Hofstede"
+   },
+   {
+    "m": "80",
+    "s": [
+     2,
+     4
+    ],
+    "v": 0,
+    "f": "pen",
+    "p": "Dik Heesen"
+   }
+  ],
+  "ev": [
+   {
+    "m": "10",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Marc Peters"
+   },
+   {
+    "m": "18",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "29",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "56",
+    "s": [
+     1,
+     3
+    ],
+    "v": 1,
+    "pn": "Maurice Hofman"
+   },
+   {
+    "m": "71",
+    "s": [
+     1,
+     4
+    ],
+    "v": 1,
+    "pn": "Niki Leferink"
+   },
+   {
+    "m": "80",
+    "s": [
+     2,
+     4
+    ],
+    "v": 0,
+    "f": "pen",
+    "p": "Dik Heesen"
+   }
+  ],
+  "lu": [
+   [
+    "Wim Jacobs",
+    1
+   ],
+   [
+    "Sjors Verdellen",
+    1
+   ],
+   [
+    "Maurice Rayer",
+    1
+   ],
+   [
+    "Jan van Raalte",
+    1
+   ],
+   [
+    "Jan Martens",
+    1
+   ],
+   [
+    "Werner Smits",
+    1
+   ],
+   [
+    "Edwin Linssen",
+    1
+   ],
+   [
+    "Niki Leferink",
+    1,
+    1
+   ],
+   [
+    "Maurice Hofman",
+    1,
+    1
+   ],
+   [
+    "Maurice Graef",
+    1,
+    2,
+    0,
+    0,
+    "U90"
+   ],
+   [
+    "Michael Evans",
+    1,
+    0,
+    0,
+    0,
+    "U70"
+   ],
+   [
+    "Bernard Hofstede",
+    0,
+    0,
+    0,
+    0,
+    "I70"
+   ],
+   [
+    "Dave Joosten",
+    0,
+    0,
+    0,
+    0,
+    "I90"
+   ]
+  ],
+  "_ev_besluit_2612": "D444: 1-4 (71') Niki Leferink (VVV, staat in de opstelling) volgens het AD, Transfermarkt en voetbalarchieven.nl; was Bernard Hofstede; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
+ },
+ "2002-10-25|SC Veendam": {
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "9",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Lesmond Prinsen"
+   },
+   {
+    "m": "16",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Christophe Geebelen"
+   },
+   {
+    "m": "34",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Paul Weerman"
+   },
+   {
+    "m": "51",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0,
+    "p": "Paul Weerman"
+   },
+   {
+    "m": "66",
+    "s": [
+     3,
+     2
+    ],
+    "v": 1,
+    "pn": "Bas Jacobs"
+   }
+  ],
+  "ev": [
+   {
+    "m": "9",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Lesmond Prinsen"
+   },
+   {
+    "m": "16",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Ben Mbemba"
+   },
+   {
+    "m": "34",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Paul Weerman"
+   },
+   {
+    "m": "51",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0,
+    "p": "Paul Weerman"
+   },
+   {
+    "m": "66",
+    "s": [
+     3,
+     2
+    ],
+    "v": 1,
+    "pn": "Bas Jacobs"
+   }
+  ],
+  "lu": [
+   [
+    "Jacob van den Belt",
+    1
+   ],
+   [
+    "Ruud Verhappen",
+    1,
+    0,
+    0,
+    0,
+    "U66"
+   ],
+   [
+    "Sjors Verdellen",
+    1
+   ],
+   [
+    "Roy Grootaert",
+    1
+   ],
+   [
+    "Marc Eberle",
+    1,
+    0,
+    0,
+    0,
+    "U62"
+   ],
+   [
+    "Marcel Meeuwis",
+    1
+   ],
+   [
+    "Rob Zegers",
+    1
+   ],
+   [
+    "Tom Timmermans",
+    1,
+    0,
+    0,
+    0,
+    "U72"
+   ],
+   [
+    "Christophe Geebelen",
+    1
+   ],
+   [
+    "Bas Jacobs",
+    1,
+    1
+   ],
+   [
+    "Ben Mbemba",
+    1,
+    1
+   ],
+   [
+    "Nico Leijsten",
+    0,
+    0,
+    0,
+    0,
+    "I62"
+   ],
+   [
+    "Ahmed Ammi",
+    0,
+    0,
+    0,
+    0,
+    "I66"
+   ],
+   [
+    "Paul Jans",
+    0,
+    0,
+    0,
+    0,
+    "I72"
+   ]
+  ],
+  "_ev_besluit_2612": "D529: 1-1 (16') Ben Mbemba (Mbemba Mangaka) volgens het AD en voetbalarchieven.nl; was Christophe Geebelen; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
+ },
+ "1989-01-29|Roda JC Kerkrade": {
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "6",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Remy Reynierse"
+   },
+   {
+    "m": "30",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "John van Loen"
+   },
+   {
+    "m": "90",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Manuel Sanchez Torres"
+   }
+  ],
+  "ev": [
+   {
+    "m": "6",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Remy Reynierse",
+    "f": "pen"
+   },
+   {
+    "m": "30",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "John van Loen"
+   },
+   {
+    "m": "90",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Manuel Sanchez Torres"
+   }
+  ],
+  "_ev_besluit_2612": "D122: 0-1 (6') Reynierse uit een strafschop volgens het Limburgsch Dagblad, Het Vrije Volk en het persbureau; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
+ },
+ "1994-09-17|FC Eindhoven": {
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "18",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Gerald Sibon"
+   },
+   {
+    "m": "23",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Elden de Getrouwe"
+   },
+   {
+    "m": "57",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Bert Spee"
+   },
+   {
+    "m": "61",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Dogan Corneille"
+   },
+   {
+    "m": "63",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "68",
+    "s": [
+     5,
+     1
+    ],
+    "v": 1,
+    "pn": "Gerald Sibon"
+   }
+  ],
+  "ev": [
+   {
+    "m": "18",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Gerald Sibon"
+   },
+   {
+    "m": "23",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Elden de Getrouwe"
+   },
+   {
+    "m": "57",
+    "s": [
+     2,
+     1
+    ],
+    "v": 1,
+    "pn": "Bert Spee"
+   },
+   {
+    "m": "61",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Dogan Corneille",
+    "f": "pen"
+   },
+   {
+    "m": "63",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "68",
+    "s": [
+     5,
+     1
+    ],
+    "v": 1,
+    "pn": "Gerald Sibon"
+   }
+  ],
+  "_ev_besluit_2612": "D270: 3-1 (61') Corneille uit een strafschop volgens het persbureau en een eigen AD-verslag; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
+ },
+ "2000-08-19|FC Volendam": {
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "12",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Yuri Rose"
+   },
+   {
+    "m": "89",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0,
+    "f": "pen",
+    "p": "Mathieu Boots"
+   },
+   {
+    "m": "90",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   }
+  ],
+  "ev": [
+   {
+    "m": "12",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Yuri Rose"
+   },
+   {
+    "m": "89",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0,
+    "f": "pen",
+    "p": "Mathieu Boots"
+   },
+   {
+    "m": "90",
+    "s": [
+     1,
+     2
+    ],
+    "v": 1,
+    "pn": "Maurice Graef",
+    "f": "pen"
+   }
+  ],
+  "_ev_besluit_2612": "D459: 1-2 (90') Graef uit een strafschop volgens het AD en voetbalarchieven.nl; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
+ },
+ "2001-12-21|RBC Roosendaal": {
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "75",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Bernard Hofstede"
+   },
+   {
+    "m": "87",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Bernard Hofstede"
+   }
+  ],
+  "ev": [
+   {
+    "m": "75",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "pn": "Bernard Hofstede"
+   },
+   {
+    "m": "87",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Bernard Hofstede",
+    "f": "pen"
+   }
+  ],
+  "_ev_besluit_2612": "D509: 2-0 (87') Hofstede uit een strafschop volgens het AD en voetbalarchieven.nl; de 1-0 (75') blijft zonder strafschop; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
+ },
+ "2001-05-26|PEC Zwolle": {
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "54",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Robert Wijnands"
+   },
+   {
+    "m": "63",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0,
+    "p": "Súni Olsen"
+   },
+   {
+    "m": "70",
+    "s": [
+     0,
+     3
+    ],
+    "v": 0,
+    "p": "Súni Olsen"
+   }
+  ],
+  "ev": [
+   {
+    "m": "54",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Robert Wijnands",
+    "f": "pen"
+   },
+   {
+    "m": "63",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0,
+    "p": "Súni Olsen"
+   },
+   {
+    "m": "70",
+    "s": [
+     0,
+     3
+    ],
+    "v": 0,
+    "p": "Súni Olsen"
+   }
+  ],
+  "_ev_besluit_2612": "D491: 0-1 (54') Wijnands uit een strafschop volgens het AD en voetbalarchieven.nl; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
+ },
+ "2001-09-08|FC Emmen": {
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "17",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Paul Weerman"
+   },
+   {
+    "m": "30",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Bernard Hofstede"
+   },
+   {
+    "m": "38",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Paul Weerman"
+   },
+   {
+    "m": "45",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0,
+    "p": "Joseph Oosting"
+   }
+  ],
+  "ev": [
+   {
+    "m": "17",
+    "s": [
+     1,
+     0
+    ],
+    "v": 0,
+    "p": "Paul Weerman"
+   },
+   {
+    "m": "30",
+    "s": [
+     1,
+     1
+    ],
+    "v": 1,
+    "pn": "Bernard Hofstede"
+   },
+   {
+    "m": "38",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Paul Weerman"
+   },
+   {
+    "m": "45",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0,
+    "p": "Joseph Oosting",
+    "f": "pen"
+   }
+  ],
+  "_ev_besluit_2612": "D495: 3-1 (45') Oosting uit een strafschop volgens het AD en voetbalarchieven.nl; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
+ },
+ "2006-03-31|Excelsior": {
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "24",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Dirk-Jan Derksen"
+   },
+   {
+    "m": "30",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Andwelé Slory"
+   },
+   {
+    "m": "47",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Damien Hertog"
+   },
+   {
+    "m": "80",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0,
+    "p": "Johan Voskamp"
+   }
+  ],
+  "ev": [
+   {
+    "m": "24",
+    "s": [
+     0,
+     1
+    ],
+    "v": 1,
+    "pn": "Dirk-Jan Derksen"
+   },
+   {
+    "m": "30",
+    "s": [
+     1,
+     1
+    ],
+    "v": 0,
+    "p": "Andwelé Slory"
+   },
+   {
+    "m": "47",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Damien Hertog",
+    "f": "pen"
+   },
+   {
+    "m": "80",
+    "s": [
+     3,
+     1
+    ],
+    "v": 0,
+    "p": "Johan Voskamp"
+   }
+  ],
+  "_ev_besluit_2612": "D654: 2-1 (47') Hertog uit een strafschop volgens het PSV-bericht en voetbalarchieven.nl; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
+ },
+ "1993-05-16|RBC Roosendaal": {
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "47",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "f": "pen",
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "64",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "74",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Mike But"
+   },
+   {
+    "m": "82",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "84",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   }
+  ],
+  "ev": [
+   {
+    "m": "47",
+    "s": [
+     1,
+     0
+    ],
+    "v": 1,
+    "f": "pen",
+    "pn": "Maurice Graef"
+   },
+   {
+    "m": "64",
+    "s": [
+     2,
+     0
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "74",
+    "s": [
+     2,
+     1
+    ],
+    "v": 0,
+    "p": "Mike But"
+   },
+   {
+    "m": "82",
+    "s": [
+     3,
+     1
+    ],
+    "v": 1,
+    "pn": "Jay Driessen"
+   },
+   {
+    "m": "90",
+    "s": [
+     4,
+     1
+    ],
+    "v": 1,
+    "pn": "Maurice Graef"
+   }
+  ],
+  "_ev_besluit_2612": "D248: Graef 84' -> 90' volgens het Limburgsch Dagblad en De Volkskrant; But 74' en Driessen 82' blijven; volgorde ongewijzigd; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
+ },
+ "2013-09-13|De Graafschap": {
+  "_ev_besluit_voor_2612": [
+   {
+    "m": "9",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Piotr Parzyszek"
+   },
+   {
+    "m": "28",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0,
+    "p": "Piotr Parzyszek"
+   },
+   {
+    "m": "60",
+    "s": [
+     0,
+     3
+    ],
+    "v": 0,
+    "p": "Piotr Parzyszek"
+   },
+   {
+    "m": "90",
+    "s": [
+     0,
+     4
+    ],
+    "v": 0,
+    "p": "Rogier Meijer"
+   }
+  ],
+  "ev": [
+   {
+    "m": "9",
+    "s": [
+     0,
+     1
+    ],
+    "v": 0,
+    "p": "Piotr Parzyszek"
+   },
+   {
+    "m": "28",
+    "s": [
+     0,
+     2
+    ],
+    "v": 0,
+    "p": "Piotr Parzyszek"
+   },
+   {
+    "m": "66",
+    "s": [
+     0,
+     3
+    ],
+    "v": 0,
+    "p": "Piotr Parzyszek"
+   },
+   {
+    "m": "90",
+    "s": [
+     0,
+     4
+    ],
+    "v": 0,
+    "p": "Rogier Meijer"
+   }
+  ],
+  "_ev_besluit_2612": "M13: Parzyszek 60' -> 66' volgens ESPN en Wikipedia; volgorde 9', 28', 66', 90' ongewijzigd; besluit Dave 26-12-2026 (\"Alles overnemen\"; docs/antwoorden/VOORLEGGEN.md, deel Rest 26-12-2026)"
+ },
+ "1988-08-07|Loenermark": {
+  "gf": 9,
+  "_gf_voor_2612": 8,
+  "note": "Uitslag 2-9 volgens het Limburgsch Dagblad en het persbureau (Volkskrant, Telegraaf, Trouw, Nieuwsblad van het Noorden); Wikipedia geeft 2-7 (besluit Dave 26-12-2026).",
+  "_besluit_2612": "O30: uitslag 2-8 -> 2-9; besluit Dave 26-12-2026"
+ },
+ "1992-07-26|Roda JC Kerkrade": {
+  "h": 0,
+  "n": "Roda JC Kerkrade - VVV",
+  "_h_voor_2612": 1,
+  "note": "Limburg Cup: Roda JC – VVV 0-1 in Kerkrade volgens het Limburgsch Dagblad en Wikipedia (besluit Dave 26-12-2026).",
+  "_besluit_2612": "O33: VVV uit bij Roda JC in Kerkrade (was VVV thuis); uitslag 0-1, VVV wint; besluit Dave 26-12-2026"
  }
 }

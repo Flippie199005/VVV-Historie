@@ -25,6 +25,14 @@
       "1956-1957"
      ],
      "notitie": "\"Drs. A. Hagenaars uit VVV-bestuur\": vertrek in augustus 1958, dus ook in 1957-1958 bestuurslid; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "De Nieuwe Limburger 1958-08-16 (vertrek)",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048051040:mpeg21:a00163",
+     "seizoenen": [
+      "1957-1958"
+     ],
+     "notitie": "vertrek uit het bestuur in augustus 1958 (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
     }
    ]
   },
@@ -1550,6 +1558,20 @@
     }
    ]
   },
+  "diogo-viana": {
+   "b": [
+    {
+     "naam": "Wikipedia – Diogo Viana",
+     "link": "https://nl.wikipedia.org/wiki/Diogo_Viana",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); waarde via persoon_correcties.json (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
+    },
+    {
+     "naam": "StatsCrew – 2009-10 VVV Roster",
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-2009",
+     "notitie": "alleen het zoekresultaat gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
+    }
+   ]
+  },
   "dirk-jan-derksen": {
    "b": [
     {
@@ -2737,6 +2759,14 @@
       "1963-1964"
      ],
      "notitie": "bestuur en bloc afgetreden; noemt A. Munten (De Telegraaf van 4-2-1963: O./G. Munten, commissaris); OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "De Telegraaf 1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214",
+     "seizoenen": [
+      "1962-1963"
+     ],
+     "notitie": "benoemd in februari 1963: commissaris (als O./G. Munten); OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
     }
    ]
   },
@@ -2857,6 +2887,30 @@
       "2013-2014"
      ],
      "notitie": "secretaris van het stichtingsbestuur per 1-1-2012; volgens het jaarrapport 2017/18 nog secretaris (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "Jaarrapport VVV-Venlo B.V. 2017/2018",
+     "link": "https://www.vvv-venlo.nl/site/assets/files/6985/vvv_jaarrekening-17-18.pdf",
+     "seizoenen": [
+      "2017-2018"
+     ],
+     "notitie": "secretaris van het stichtingsbestuur; zoekresultaat (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
+    },
+    {
+     "naam": "Venlonaren.net 2018-05-18",
+     "link": "https://www.venlonaren.net/ineke-gutterswijk-luiten-nieuwe-voorzitter-vvv-venlo/",
+     "seizoenen": [
+      "2018-2019"
+     ],
+     "notitie": "lid raad van commissarissen vanaf 1-7-2018 (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
+    },
+    {
+     "naam": "Venlonaren.net 2011-11-14 (begin)",
+     "link": "https://www.venlonaren.net/vvv-venlo-wijzigt-organisatiestructuur/",
+     "seizoenen": [
+      "2011-2012"
+     ],
+     "notitie": "secretaris van het stichtingsbestuur per 1-1-2012 (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
     }
    ]
   },
@@ -3387,6 +3441,18 @@
     }
    ]
   },
+  "h-hendrix": {
+   "seizoenen": [
+    {
+     "naam": "De Telegraaf 1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214",
+     "seizoenen": [
+      "1962-1963"
+     ],
+     "notitie": "benoemd in februari 1963: tweede secretaris; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
+    }
+   ]
+  },
   "h-laumen": {
    "seizoenen": [
     {
@@ -3396,6 +3462,25 @@
       "1955-1956"
      ],
      "notitie": "H. Laumen gekozen als penningmeester; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
+  "h-van-strien": {
+   "seizoenen": [
+    {
+     "naam": "De Nieuwe Limburger 1962-10-12",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048083002:mpeg21:a00010",
+     "seizoenen": [
+      "1962-1963"
+     ],
+     "notitie": "penningmeester; OCR (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "De Nieuwe Limburger 1968-07-04",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048149004:mpeg21:a00095",
+     "notitie": "overleden op \"dinsdagavond\" vóór donderdag 4-7-1968, dus 2-7-1968; één bron (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
     }
    ]
   },
@@ -4128,6 +4213,18 @@
     }
    ]
   },
+  "hay-thissen": {
+   "seizoenen": [
+    {
+     "naam": "Venlonaren.net 2015-01-12 en 2015-06-01",
+     "link": "https://www.venlonaren.net/hay-thissen-nieuw-bestuurslid-van-vvv-venlo/",
+     "seizoenen": [
+      "2014-2015"
+     ],
+     "notitie": "bestuurslid marketing van 1-1-2015 tot ongeveer 1-6-2015 (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
+    }
+   ]
+  },
   "hay-van-dreumel": {
    "seizoenen": [
     {
@@ -4303,6 +4400,13 @@
     {
      "naam": "Wikipedia – FC VVV in het seizoen 1969/70",
      "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1969/70"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "De Limburger, overlijdensbericht (via Mensenlinq)",
+     "link": "https://mensenlinq.nl/overlijdensberichten/henk-speijcken-229072",
+     "notitie": "alleen het zoekresultaat gelezen (volgens het antwoord): Swalmen, 2-12-2010, met een leeftijd die past bij 1946; noemt VVV niet (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
     }
    ]
   },
@@ -4839,6 +4943,14 @@
       "1963-1964"
      ],
      "notitie": "bestuur en bloc afgetreden; vicevoorzitter sinds februari 1963 (De Telegraaf 4-2-1963: J. van den Breemer); OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "De Telegraaf 1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214",
+     "seizoenen": [
+      "1962-1963"
+     ],
+     "notitie": "benoemd in februari 1963: vicevoorzitter (als J. van den Breemer); OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
     }
    ]
   },
@@ -4875,6 +4987,14 @@
       "1963-1964"
      ],
      "notitie": "bestuur en bloc afgetreden; secretaris sinds februari 1963 (De Telegraaf 4-2-1963); OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "De Telegraaf 1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214",
+     "seizoenen": [
+      "1962-1963"
+     ],
+     "notitie": "benoemd in februari 1963: secretaris; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
     }
    ]
   },
@@ -5376,6 +5496,26 @@
    "dp": [
     {
      "naam": "Gemeentearchief Venlo, bidprentje"
+    }
+   ]
+  },
+  "jan-simons": {
+   "seizoenen": [
+    {
+     "naam": "Limburgsch Dagblad 1970-02-23",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010541249:mpeg21:a0199",
+     "seizoenen": [
+      "1969-1970"
+     ],
+     "notitie": "secretaris-penningmeester; koppeling op achternaam; OCR (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
+    },
+    {
+     "naam": "Limburgsch Dagblad 1972-01-03",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010555855:mpeg21:a0193",
+     "seizoenen": [
+      "1971-1972"
+     ],
+     "notitie": "secretaris; koppeling op achternaam; OCR (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
     }
    ]
   },
@@ -7346,6 +7486,18 @@
     }
    ]
   },
+  "leo-brueren": {
+   "seizoenen": [
+    {
+     "naam": "De Telegraaf 1971-08-06",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011198520:mpeg21:a0302",
+     "seizoenen": [
+      "1971-1972"
+     ],
+     "notitie": "bestuurslid (\"kapelaan Brueren\"); koppeling op achternaam; OCR (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
+    }
+   ]
+  },
   "leo-cordang": {
    "b": [
     {
@@ -7757,6 +7909,18 @@
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 2005/06",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2005/06"
+    }
+   ]
+  },
+  "m-van-soest": {
+   "seizoenen": [
+    {
+     "naam": "De Telegraaf 1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214",
+     "seizoenen": [
+      "1962-1963"
+     ],
+     "notitie": "benoemd in februari 1963: commissaris; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
     }
    ]
   },
@@ -9183,6 +9347,13 @@
      ],
      "notitie": "infobox: manager bij VVV na Ajax (1962-1963); artikel zelf gelezen (rol A) (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
+   ],
+   "dp": [
+    {
+     "naam": "Wikipedia – Joseph Gruber",
+     "link": "https://nl.wikipedia.org/wiki/Joseph_Gruber",
+     "notitie": "artikel zelf gelezen (rol A); één bron (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
+    }
    ]
   },
   "pepijn-doesburg": {
@@ -9294,6 +9465,13 @@
     {
      "naam": "Wikipedia – FC VVV in het seizoen 1970/71",
      "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1970/71"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Belfeld.nu, in memoriam met advertentie (16-10-2025)",
+     "link": "https://belfeld.nu/nieuws/in-memoriam-peter-thonen/",
+     "notitie": "volgens het antwoord: Belfeld, 8-10-2025, 74 jaar; noemt VVV niet (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
     }
    ]
   },
@@ -10525,6 +10703,14 @@
       "2013-2014"
      ],
      "notitie": "penningmeester van het stichtingsbestuur per 1-1-2012; volgens het jaarrapport 2017/18 en Venlonaren.net (27-4-2018) nog penningmeester tot 2018 (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "Jaarrapport VVV-Venlo B.V. 2017/2018",
+     "link": "https://www.vvv-venlo.nl/site/assets/files/6985/vvv_jaarrekening-17-18.pdf",
+     "seizoenen": [
+      "2017-2018"
+     ],
+     "notitie": "penningmeester van het stichtingsbestuur; zoekresultaat (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden; besluit Dave 26-12-2026)"
     }
    ]
   },
@@ -12767,7 +12953,8 @@
    "veld": "geboortedatum",
    "onze_waarde": "1990-02-20",
    "bron": "Wikipedia",
-   "bronwaarde": "1990-02-22"
+   "bronwaarde": "1990-02-22",
+   "beoordeling": "Verwerkt: 22-2-1990 volgens Wikipedia en StatsCrew (besluit Dave 26-12-2026; persoon_correcties.json)."
   },
   {
    "id": "eddy-krieger",
@@ -13016,7 +13203,8 @@
    "veld": "geboortedatum",
    "onze_waarde": "1990-02-20",
    "bron": "StatsCrew",
-   "bronwaarde": "1990-02-22"
+   "bronwaarde": "1990-02-22",
+   "beoordeling": "Verwerkt: 22-2-1990 volgens Wikipedia en StatsCrew (besluit Dave 26-12-2026; persoon_correcties.json)."
   }
  ]
 }

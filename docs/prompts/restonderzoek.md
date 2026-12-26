@@ -1,8 +1,8 @@
 # Onderzoeksopdracht: laatste open vragen over doelpunten en oefenduels van VVV
 
-> **Beantwoord en verwerkt op 26-12-2026** (`docs/antwoorden/bronnen_rest_ronde1.json` en `bronnen_rest_ronde2.json`; de lijst voor Dave
+> **Beantwoord en verwerkt op 26-12-2026; de voorgelegde lijst is afgehandeld (besluit Dave 26-12-2026 ("Alles overnemen")).** (`docs/antwoorden/bronnen_rest_ronde1.json` en `bronnen_rest_ronde2.json`; de lijst voor Dave
 > staat in `docs/antwoorden/VOORLEGGEN.md`, deel "Rest 26-12-2026"). Niet opnieuw uitzetten. Nog zonder bron buiten het clubarchief zijn
-> 18 doelpuntminuten in 7 duels: D025, M08, D248, D317, D338, M11 en M13; de meeste wachten op het besluit over de voorgelegde lijst. Bij de 29
+> na het besluit van 26-12-2026 nog 15 doelpuntminuten in 4 duels: D025, D248 (But), D338 en M11. Bij de 29
 > niet gevonden oefenduels (O03-O09, O11, O12, O14, O15, O17-O19, O21-O25, O27, O28, O32, O35, O37, O40, O44, O45, O47-O49) is twee keer in
 > Delpher gezocht (24-12 en 26-12-2026); bij O44-O49 ook op het web.
 

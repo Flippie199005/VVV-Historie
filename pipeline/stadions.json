@@ -1270,6 +1270,32 @@
         "NRC Handelsblad 1986-08-08"
       ],
       "notitie": "Speelveld van de voetbalvereniging in Kronenberg; hier speelde VVV op 7-8-1986 een oefenduel tegen SVV."
+    },
+    "terrein-wanssum": {
+      "naam": "Sportpark in Wanssum",
+      "plaats": "Wanssum",
+      "bronnen": [
+        "Limburgsch Dagblad 1991-07-22",
+        "Limburgsch Dagblad 1991-07-25"
+      ],
+      "notitie": "Speelveld in Wanssum; hier speelde VVV op 24-7-1991 een oefenduel tegen Go Ahead Eagles. De naam van het veld is niet bekend."
+    },
+    "terrein-sittard-1997": {
+      "naam": "Speelveld in Sittard",
+      "plaats": "Sittard",
+      "bronnen": [
+        "Algemeen Dagblad 1997-07-28"
+      ],
+      "notitie": "Speelplaats van het oefenduel VVV – Patro Eisden op 26-7-1997; het veld wordt niet genoemd."
+    },
+    "terrein-zeeland-nb": {
+      "naam": "Sportpark in Zeeland",
+      "plaats": "Zeeland (Noord-Brabant)",
+      "bronnen": [
+        "Algemeen Dagblad 2000-08-04",
+        "Algemeen Dagblad 2000-08-05"
+      ],
+      "notitie": "Speelveld in het dorp Zeeland (gemeente Landerd, Noord-Brabant); hier speelde VVV op 4-8-2000 een oefenduel tegen NEC. De naam van het veld is niet bekend."
     }
   },
   "thuisstadions": {
@@ -2331,6 +2357,24 @@
       "neutraal": true,
       "bron": "Het Vrije Volk 1986-08-08, Limburgsch Dagblad 1986-08-07 en 1986-08-08, NRC Handelsblad 1986-08-08",
       "notitie": "Oefenduel tegen SVV op het terrein van Kronenberg (besluit Dave 24-12-2026)."
+    },
+    "1991-07-24": {
+      "st": "terrein-wanssum",
+      "neutraal": true,
+      "bron": "Limburgsch Dagblad 1991-07-22 en 1991-07-25",
+      "notitie": "Oefenduel tegen Go Ahead Eagles in Wanssum (besluit Dave 26-12-2026; één bron)."
+    },
+    "1997-07-26": {
+      "st": "terrein-sittard-1997",
+      "neutraal": true,
+      "bron": "Algemeen Dagblad 1997-07-28",
+      "notitie": "Oefenduel tegen Patro Eisden in Sittard; Patro won na strafschoppen (besluit Dave 26-12-2026; één bron)."
+    },
+    "2000-08-04": {
+      "st": "terrein-zeeland-nb",
+      "neutraal": true,
+      "bron": "Algemeen Dagblad 2000-08-04 en 2000-08-05",
+      "notitie": "Oefenduel tegen NEC in Zeeland (Noord-Brabant) (besluit Dave 26-12-2026; één bron)."
     }
   }
 }

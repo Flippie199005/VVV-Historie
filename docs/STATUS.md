@@ -8,6 +8,37 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Lijst "Advies: overnemen" verwerkt (besluit Dave 26-12-2026, "Alles overnemen").**
+  - Makers, in `match_fix.json` (`ev` en `lu`, met `_ev_besluit_2612`):
+    - D150: Marcel Peters (Polman −1, Peters +1);
+    - D317: eigen doelpunt Sinkgraven (Polman −1);
+    - D444: Leferink (Hofstede −1, Leferink +1);
+    - D529: Ben Mbemba (Geebelen −1, Mbemba +1).
+  - Strafschoppen: D122, D270, D459, D491, D495, D509 (87') en D654.
+  - Minuten: M02 73', M08 99', D248 Graef 90' en M13 66'; de volgorde blijft.
+  - Oefenduels:
+    - O30: 2-9;
+    - O33: Roda JC – VVV 0-1 in Kerkrade;
+    - O31, O39 en O42: neutraal in Wanssum, Sittard en Zeeland (Noord-Brabant), met nieuwe terreinen in `stadions.json`.
+  - Personen:
+    - Viana 22-2-1990 (`persoon_correcties.json`);
+    - Speijcken en Thonen: overlijdensbericht en in memoriam als bron. "historiesite" staat bij geen enkele speler meer als bron
+      van de overlijdensdatum.
+  - Bestuur: rollen en seizoenen in `club.txt` voor 17 personen, plus Gruber (overleden in Wenen) en Van Strien (overleden 2-7-1968
+    in Venlo, één bron). Wie al rollen heeft, krijgt voor de overige seizoenen de rol "bestuurslid", zodat er geen seizoen wegvalt.
+  - OP1: in de notitie staat nu "na ongeveer een uur" (in `build_data.py`).
+  - Verouderde verschillen in `wedstrijd_bronnen.json` zijn opgeruimd: 48 weg, 13 minuten kloppen nu, 4 beoordelingen.
+  - **Tellingen voor → na:**
+    - duels met het clubarchief: 426 → 419 (officieel 377 → 374, oefen 49 → 45);
+    - minuten zonder bron buiten het clubarchief: 18 in 7 duels → 15 in 4 duels;
+    - CONTROLE "bronnen die afwijken": 329 → 275.
+  - **stats.json:**
+    - Doelpunten: Polman 13 → 11, Hofstede 63 → 62, Geebelen 6 → 5, Peters 7 → 8, Leferink 6 → 7, Mbemba 2 → 3.
+    - Het eerste doelpunt van Hofstede is nu 11-3-2000 tegen FC Groningen.
+    - In 1989-1990 is Peters tweede topscorer, voor Boere.
+    - Viana is twee dagen jonger.
+    - Er zijn doelpunten in een ander kwartier terechtgekomen.
+    - Strafschoppen per speler staan niet in `stats.json`.
 - **Onderzoek personen verwerkt (antwoord Dave 26-12-2026).** De antwoorden staan in `docs/antwoorden/personen_ronde1.json` en
   `personen_ronde2.json`. `klopt` is niet overgenomen; bij afwijkingen heeft rol A de nl.wikipedia-artikelen zelf gelezen
   (en.wikipedia is niet bereikbaar).
@@ -1160,6 +1191,15 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
     vriendschappelijk), niet maand voor maand gelezen; volledige zekerheid voor oefenduels is er dus niet.
 
 **Klaar voor andere chat**
+- **D – vertaling van functienamen (26-12-2026):** rollen in `staff[].rollen[].rol` gaan door `$tv()`, maar alleen "voorzitter"
+  staat in `site/assets/i18n/en.js` en `de.js`. Graag toevoegen:
+  - nieuw: vicevoorzitter, technisch directeur, directeur voetbalzaken, commissaris betaald voetbal, tweede secretaris,
+    commissaris, secretaris-penningmeester, algemeen directeur, bestuurslid marketing;
+  - al in gebruik, nog zonder vertaling: secretaris, penningmeester, bestuurslid, lid raad van commissarissen, voorzitter raad van
+    commissarissen, waarnemend voorzitter, juridische zaken, commerciële zaken, commercieel manager, algemeen manager,
+    bestuursadviseur, sponsor en marketing support.
+  - De nieuwe terreinnamen in `stadions.json` zijn Nederlands: "Sportpark in Wanssum", "Speelveld in Sittard", "Sportpark in Zeeland".
+    Dat geldt ook voor de bestaande "Terrein van Kronenberg" en "Sportveld Bracht". Vertalen als ze op de site als tekst staan.
 - **D – bronchips na het schrappen van het clubarchief (25-12-2026):** `broncontrole.uitslag` en `.doelpunten` tellen het clubarchief
   niet meer mee. Bij 842 duels (vooral oefenduels met alleen Wikipedia) toont de chip nu "1 bron", en de filter "Uitslag nog niet door
   twee bronnen bevestigd" vindt ze. Graag beslissen of oefenduels een eigen tekst krijgen. `app.js` en `logic.js` noemen nog

@@ -1,6 +1,6 @@
 # Onderzoeksopdracht: opstelling HVC – VVV 1968 en personen van VVV zonder andere bron
 
-> **Beantwoord en verwerkt op 26-12-2026** (`docs/antwoorden/personen_ronde1.json` en `personen_ronde2.json`; lijst voor Dave in
+> **Beantwoord en verwerkt op 26-12-2026; de voorgelegde lijst is afgehandeld (besluit Dave 26-12-2026 ("Alles overnemen"); Viana, S015 en S016 verwerkt).** (`docs/antwoorden/personen_ronde1.json` en `personen_ronde2.json`; lijst voor Dave in
 > `docs/antwoorden/VOORLEGGEN.md`, deel "Personen 26-12-2026"). Niet opnieuw uitzetten. Nog zonder andere bron: de overlijdensdatum van
 > S015 en S016 (voorstel ligt bij Dave), de afwijkende geboortedata (S025, S034, S038, S040-S043, T003, T004, B046) en 20 bestuursleden
 > die niet gevonden zijn (B005, B016, B021, B022, B025, B027-B029, B031, B032, B035-B039, B041-B043, B045, B049). Voor die laatste
