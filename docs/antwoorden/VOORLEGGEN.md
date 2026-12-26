@@ -216,3 +216,106 @@ doelpuntminuten. Bij D459, D491 en D509 wijkt het AD ook één minuut af, maar d
 O35, O37, O40, O44, O45, O47, O48 en O49. Hiervoor is twee keer in Delpher gezocht (24-12 en 26-12-2026); O44 tot en met O49 ook op het
 web. Advies: laten staan, met de vermelding dat er één bron is. Opnieuw zoeken heeft alleen zin met nieuw materiaal, zoals het
 Gemeentearchief Venlo, De Limburger na 1995 of een jubileumboek van de tegenstander.
+
+# Personen 26-12-2026 (antwoord op `opstelling_en_personen.md`)
+
+Antwoord: `personen_ronde1.json` (OP1, S005-S045, T001-T005) en `personen_ronde2.json` (B001-B051). `klopt` uit het antwoord is niet
+overgenomen. Bij afwijkingen en tegenspraak heeft rol A de artikelen op nl.wikipedia.org zelf gelezen. en.wikipedia.org is vanuit onze
+omgeving niet bereikbaar; die opgaven komen alleen uit het antwoord. Alle Wikipedia-artikelen samen tellen als één herkomst. StatsCrew,
+11v11 en ESPN tellen elk als eigen herkomst, maar zijn alleen als zoekresultaat gelezen.
+
+## Verwerkt (bronnen vastgelegd in `persoonsbronnen.json`, bij bestuur ook in `club.txt`)
+
+- **Overlijdensdatum, de oude site vervalt als bron (7):** Cordang, Heesakkers, Huibers, Van Elst, Wijnands, Brunenberg en Van Berge
+  Henegouwen. Bron is steeds het Wikipedia-artikel; bij Huibers ook Mensenlinq. Let op:
+  - de artikelen over Wijnands, Brunenberg, Huibers en Van Elst noemen geen bron;
+  - het artikel over Van Berge Henegouwen verwijst ook naar de oude site.
+  - Ze zijn dus niet aantoonbaar onafhankelijk, maar tellen volgens de regels wel als bron (Wikipedia).
+- **Geboortedatum gelijk aan de onze (23):** Snoek, Ten Berge, Jovanovic, Ringels, Robert Janssen, Ajah, Hanssen, Vampeta, Van den Belt,
+  Van Galen, Gerritsen, Hughes, Marilia, Buikema, Lenders, Kolder, Josué, El Akchaoui, Elito, Steijn (alleen StatsCrew), Darfalou,
+  Böhm en Hendrikx. Hughes en Buikema: artikel zonder bronvermelding.
+- **Trainers:** Paauwe en Croon (geboorte en overlijden, Engelse Wikipedia volgens het antwoord), Van Dijk (geboorte) en Van Stee
+  (geboorte, alleen de Engelse Wikipedia). Het Nederlandse artikel over Paauwe verwijst naar de oude site. Pepi Gruber: geboorte, overlijden en
+  manager bij VVV in 1963-1964 (Wikipedia).
+- **Eerder vastgelegde afwijkingen die niet klopten (9, vervallen):**
+  - Jovanovic 31-8-1950;
+  - Ringels 25-12-1964;
+  - Robert Janssen 23-5-1957;
+  - Van den Belt 13-5-1982;
+  - Van Galen 18-12-1970;
+  - Gerritsen 21-4-1986;
+  - Kolder 31-1-1983;
+  - Elito 20-7-1990;
+  - Darfalou 23-9-1993.
+  - Het Wikipedia-artikel van elk van hen geeft onze datum.
+- **Bestuur, functie en seizoen uit een krant of artikel (21 personen):** Hagenaars, Laumen, J. Teunissen, Munten, Zeelen, Van de Breemer,
+  Jaspers, Meulenkamp, Van Hellemondt, Van Huykelom, Van de Ven, Gruber, Huibers, Braem, Leurs, Van der Voort, Soentjens, Wienen,
+  Bindels, Captein en Bongaerts.
+  - Alleen de seizoenen die wij al hebben, zijn als bevestigd vastgelegd.
+  - Bijna steeds is het één bron per seizoen. Bij Huibers zijn het er twee voor 1979-1980 (Wikipedia en het Limburgsch Dagblad).
+- **OP1 HVC – VVV 21-1-1968:**
+  - De Nieuwe Limburger van 20-1-1968 geeft als verwachte opstelling dezelfde elf als wij. Volgens het besluit van 16-12-2026 geldt een
+    aangekondigde opstelling voorlopig. Daardoor vervalt het clubarchief als bron voor de opstelling; de opstelling blijft "één bron".
+  - Het verslag van 22-1-1968 noemt van VVV alleen Lowin, Orval, Van Elst en Burhenne, zonder wissels.
+
+## Voorleggen: geboorte- en sterfdata (niet gewijzigd)
+
+| ID | Naam | Wij | Bronnen | Advies | Gevolg op de site |
+|---|---|---|---|---|---|
+| S015 | Henk Speijcken | † 2-12-2010 | overlijdensbericht in De Limburger via Mensenlinq: Swalmen, 2-12-2010, alleen een leeftijd, geen VVV. Het Wikipedia-artikel verwijst alleen naar de oude site | als bron aannemen: naam, plaats en datum kloppen, en de leeftijd past bij 1946 | de oude site vervalt bij de laatste speler |
+| S016 | Peter Thonen | † 8-10-2025 | in memoriam op belfeld.nu met een advertentie: Belfeld, 8-10-2025, 74 jaar, geen VVV. Wikipedia: geboren 2-3-1951 in Belfeld | als bron aannemen (zelfde overweging) | bron bij de overlijdensdatum |
+| S017 | Mikan Jovanovic | 20-10-1947 | Wikipedia (zelf gelezen): 20-10-1947. StatsCrew: 27-11-1947 | laten staan | geen |
+| S021 | Robert Janssen | 1-9-1967 | Wikipedia (zelf gelezen): 1-9-1967. StatsCrew: 1-12-1967 (dag en maand omgedraaid?) | laten staan | geen |
+| S022 | Ogechukwu Wilson Ajah | 20-3-1972 | Engelse Wikipedia: 20-3-1972. 11v11: 20-3-1971 | laten staan | geen |
+| S025 | Gunnar Einarsson | 7-7-1977 | Wikipedia nl (zelf gelezen, noemt VVV) en en: 7-7-1976 | 1976 overnemen zodra een tweede herkomst het bevestigt. Nu staat alleen de oude site tegenover Wikipedia | geboortejaar |
+| S034 | Diogo Viana | 20-2-1990 | Wikipedia (zelf gelezen) en StatsCrew: 22-2-1990 | overnemen: 22-2-1990 (twee herkomsten) | verjaardag |
+| S038 | Sem Steijn | 17-11-2001 | StatsCrew: 17-11. Wikipedia (zelf gelezen, met 16 verwijzingen): 12-11 | nader zoeken, bijv. bij de KNVB of FC Twente | geen |
+| S040 | Levi Titulaer | 21-8-2002 | Wikipedia (zelf gelezen, noemt VVV): 21-8-2003 | 2003 overnemen na een tweede bron | geboortejaar |
+| S041 | Levi Smans | 25-3-2004 | Wikipedia (zelf gelezen, noemt VVV): 25-3-2003 | 2003 overnemen na een tweede bron | geboortejaar |
+| S042 | Ennio van der Gouw | 1-1-2001 | Wikipedia (zelf gelezen, noemt VVV 2022-2023): 14-2-2000, Bramhall | 14-2-2000 overnemen na een tweede bron. 1-1 lijkt een opvulwaarde; geen naamgenoot | verjaardag |
+| S043 | Lasse Wehmeyer | 2-1-2002 | Wikipedia (zelf gelezen, noemt VVV 2024-2026): 18-9-2002, Münster | 18-9-2002 overnemen na een tweede bron; geen naamgenoot | verjaardag |
+| S044 | Robert Bohme | 28-3-1988 | Wikipedia en StatsCrew schrijven Robert Böhm | naam nagaan; in `personen_ids.tsv` staan zowel `robert-bohm` als `robert-bohme` | geen |
+| S045 | Stan Hendrikx | 8-7-2003 | StatsCrew: Henderikx; ESPN: Hendrikx | schrijfwijze laten staan | geen |
+| T003 | Doeke Hulshuizen | 19-5-1948 | Wikipedia (zelf gelezen, noemt VVV als trainer en assistent): 30-11-1947, Renkum | 30-11-1947 overnemen na een tweede bron; geen naamgenoot | verjaardag |
+| T004 | Henk van Stee | 17-12-1961 | Engelse Wikipedia: 17-12-1961. Nederlandse Wikipedia (zelf gelezen, noemt VVV): 26-7-1961, Maarheeze | nader zoeken: de Wikipedia's spreken elkaar tegen | geen |
+| B046 | Mario Captein | 10-3-1971 | Wikipedia (zelf gelezen): 3-10-1971 (dag en maand omgedraaid) | nader zoeken; vermoedelijk een notatieverschil | geen |
+| B011 | Pepi Gruber | 4-5-1912, † 30-9-1967 | Wikipedia: gelijk; overleden in Wenen | vastgelegd; de overlijdensplaats Wenen kan erbij (één bron) | geen |
+| B050 | H. van Strien | – | De Nieuwe Limburger 4-7-1968: overleden op "dinsdagavond" in Venlo; 4-7-1968 was een donderdag, dus 2-7-1968 | voorstel: overleden 2-7-1968 in Venlo (één bron) | overlijdensdatum bij het bestuurslid |
+
+## Voorleggen: bestuur, functie en jaren (niet gewijzigd)
+
+| ID | Naam | Wij | Bronnen | Advies | Gevolg op de site |
+|---|---|---|---|---|---|
+| B001 | A Hagenaars | 1955-1957 | Deventer Dagblad 11-8-1955: gekozen als commissaris (sectie betaald voetbal). De Nieuwe Limburger 16-8-1958: vertrekt uit het bestuur | 1957-1958 toevoegen; rol "commissaris betaald voetbal" | één seizoen extra |
+| B002 | H Laumen | 1955-1957 | gekozen als penningmeester in augustus 1955; in augustus 1957 is G. Smeets penningmeester | rol "penningmeester" in 1955-1956 | rol |
+| B003 | G Smeets | 1958-1962 | 1957: G. Smeets herkozen als penningmeester. Juni 1962: "de heer D. Smeets" treedt af als penningmeester | 1957-1958 toevoegen en rol penningmeester. De voorletter (G. of D.) nagaan; nu niet als bevestiging vastgelegd | één seizoen extra |
+| B004 | J Teunissen | 1958-1962 | De Nieuwe Limburger 29-9-1961: mr. J. Teunissen tijdelijk voorzitter. Past bij onze notitie bij Tjen Tjauw Min (vicevoorzitter mr. J. Theunissen nam vanaf 8-9-1961 waar) | vastgelegd voor 1961-1962; rol "vicevoorzitter". Spelling Teunissen of Theunissen nagaan | rol |
+| B006 | G Munten | 1963-1964 | De Telegraaf 4-2-1963 (O./G. Munten, commissaris); juni 1964 (A. Munten) | 1962-1963 toevoegen (benoemd in februari 1963); rol commissaris | één seizoen extra |
+| B007 | H Hendrix | 1963-1964 | De Telegraaf 4-2-1963: tweede secretaris | 1962-1963 toevoegen; voor 1963-1964 geen bron | één seizoen extra |
+| B008, B009 | J Zeelen, J van de Breemer | 1963-1964 | benoemd 4-2-1963 (secretaris, vicevoorzitter); in juni 1964 afgetreden | 1962-1963 toevoegen; rollen | één seizoen extra |
+| B010 | M van Soest | 1963-1964 | De Telegraaf 4-2-1963: commissaris | 1962-1963 toevoegen; voor 1963-1964 geen bron | één seizoen extra |
+| B018 | Jan Simons | 1966-1973 | Limburgsch Dagblad 23-2-1970 (secretaris-penningmeester) en 3-1-1972 (secretaris); koppeling op achternaam | als bevestiging aannemen voor 1969-1970 en 1971-1972; rol secretaris | bron |
+| B019 | Leo Brueren | 1966-1979 | De Telegraaf 6-8-1971: "kapelaan Brueren", bestuurslid | als bevestiging aannemen voor 1971-1972 | bron |
+| B023 | Piet Matthijs | 1973-1979 | AD 11-1-1975: leraar die voor de jeugdopleiding contact met de scholen hield | zwak: geen bestuursfunctie. Laten staan | geen |
+| B024 | Sjraar Braem | 1973-1979 | LD 1977: vicevoorzitter; LD 16-5-1979: voorzitter | nagaan of hij in 1978-1979 voorzitter was. Nu niet bij de voorzitters | eventueel een voorzitter erbij |
+| B026 | Theo Leurs | 1981-1989 | LD 1985 bestuurslid; LD 1986 secretaris | rol secretaris in 1985-1986 | rol |
+| B033, B034 | Pierre Oostdam, Huub van Liempd | 1991-1995, 1992-1996 | alleen de achternaam: "zocht sponsors" (NRC 1991) en "VVV-functionaris" (LD 1993) | zwak: laten staan | geen |
+| B040 | Hans Soentjens | 1999-2014 | Wikipedia, Venlonaren.net, Omroep Brabant, KvK-mutaties: interim-manager 2004, algemeen directeur, secretaris van het bestuur vanaf oktober 2006, statutair directeur 2012 tot 1-3-2014, "13 jaar bestuurslid" | rollen toevoegen; 2008-2009 ontbreekt bij ons, toevoegen (doorlopende functie) | rollen en één seizoen |
+| B044 | Roel Wienen | 2003-2014 | penningmeester van het stichtingsbestuur per 1-1-2012, nog in 2017/18, afscheid in 2018 na vijftien jaar | seizoenen tot en met 2017-2018 toevoegen, en 2008-2009 (gat); rol penningmeester | vier tot vijf seizoenen extra |
+| B047 | Ger Bindels | 2012-2014 | secretaris van het stichtingsbestuur per 1-1-2012, nog in 2017/18; vanaf 1-7-2018 lid van de raad van commissarissen | 2011-2012 en 2014-2018 toevoegen; rol secretaris, daarna RvC | seizoenen extra |
+| B048 | Roger Bongaerts | 2012-2014 | jeugdtrainer vanaf 1-7-2004, hoofd jeugdopleiding vanaf 2011, manager ontwikkeling en prestatie 2021-2024 | nagaan of hij als staf telt. Hoofd jeugdopleiding vanaf 2011-2012 toevoegen; jeugdtrainer niet | seizoenen extra |
+| B046 | Mario Captein | 2009-2012 | technisch directeur vanaf 2009, directeur voetbalzaken, vertrok in april 2012 | vastgelegd; rol technisch directeur | rol |
+| B049 | Ch. Theunissen | – | De Telegraaf (februari 1963): "C. Theunissen", tweede penningmeester van het voorlopige bestuur | niet zeker dezelfde persoon: nagaan | geen |
+| B050 | H. van Strien | – | De Nieuwe Limburger 12-10-1962: penningmeester. Overlijdensbericht 1968: enkele jaren bestuurslid, korte tijd voorzitter | seizoen 1962-1963 toevoegen, rol penningmeester (één bron) | één seizoen |
+| B051 | Hay Thissen | – | Venlonaren.net 12-1-2015 en 1-6-2015: bestuurslid marketing van 1-1-2015 tot ongeveer 1-6-2015 | seizoen 2014-2015 toevoegen (twee berichten, één herkomst) | één seizoen |
+
+**Niet gevonden (20):** B005, B016, B021, B022, B025, B027, B028, B029, B031, B032, B035, B036, B037, B038, B039, B041, B042,
+B043, B045 en B049. Er is gezocht in Delpher en op het web (Wikipedia, venlonaren.net). Na 1990 staan er weinig kranten in Delpher;
+bij B042 en B043 kwamen de treffers alleen van de oude site. Advies: niet opnieuw laten zoeken in Delpher, maar navragen bij Bart Maas
+of in de jaarverslagen en programmaboekjes van VVV. Lukt dat niet, dan laten staan met de vermelding dat er geen andere bron is.
+
+## Voorleggen: opstelling OP1
+
+| ID | Duel | Wij | Bronnen | Advies | Gevolg statistiek |
+|---|---|---|---|---|---|
+| OP1 | HVC – VVV 1-1, gestaakt (21-1-1968) | elf spelers; gestaakt rond 65' (De Tijd), het clubarchief geeft na 55' | De Nieuwe Limburger 20-1: verwachte opstelling, gelijk aan de onze. DNL 22-1: noemt Lowin, Orval, Van Elst en Burhenne; gestaakt "na precies een uur" | opstelling laten staan (voorlopig, besluit 16-12-2026). Staking: drie bronnen geven drie tijden. Advies: "na ongeveer een uur" in de notitie | geen (gestaakt duel telt niet mee) |

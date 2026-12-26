@@ -4,9 +4,30 @@
   "Herkomst: de Wikipedia-seizoenspagina's van VVV (selectie- en statistiektabellen met geboortedatum; infobox trainer/voorzitter/assistent-trainer per seizoen), pipeline/deaths_vb.txt (voetbal.com), deaths_wp.txt (Wikipedia), deaths_wd.txt (Wikidata), births_extra.txt, personen_extra.json (beheerscherm, bidprentjes), het boek Van Gijs tot Mikan (trainers 1954-1981) en nl.wikipedia-artikelen van trainers en bestuurders (alleen als het artikel VVV noemt en de geboortedatum gelijk is).",
   "Koppeling: een rij uit een seizoenspagina telt alleen als de naam hoort bij een speler die dat seizoen voor VVV speelde (volledige naam, of achternaam + voorletter en uniek in die selectie). Pagina's van dezelfde website (alle Wikipedia-pagina's) tellen samen als één herkomst.",
   "Bidprentjes (Gemeentearchief Venlo) uit personen_extra.json en club.txt: een geboorte- of sterfdatum telt als de notitie hem noemt of als het een veld is dat volgens de notitie van het bidprentje komt; de datum in de archiefnaam van het prentje is de sterfdatum.",
-  "Afwijkingen (een bron geeft een andere waarde) staan in 'afwijkingen'; zonder 'beoordeling' zijn ze niet verwerkt: Dave beslist. Correcties op besluit van Dave staan in persoon_correcties.json. Nog niet in data.json: verzoek aan rol C (STATUS A)."
+  "Afwijkingen (een bron geeft een andere waarde) staan in 'afwijkingen'; zonder 'beoordeling' zijn ze niet verwerkt: Dave beslist. Correcties op besluit van Dave staan in persoon_correcties.json. Nog niet in data.json: verzoek aan rol C (STATUS A).",
+  "Onderzoek personen 26-12-2026 (docs/antwoorden/personen_ronde1.json en personen_ronde2.json): bronnen toegevoegd waar ze onze waarde geven. Vervallen afwijkingen (eigen controle van het Wikipedia-artikel 26-12-2026; het artikel geeft onze datum, de eerder vastgelegde waarde kwam niet uit dat artikel): jacob-van-den-belt 1982-05-13, maico-gerritsen 1986-04-21, marnix-kolder 1983-01-31, martijn-van-galen 1970-12-18, medy-elito 1990-07-20, mikan-jovanovic 1950-08-31, norbert-ringels 1964-12-25, oussama-darfalou 1993-09-23, robert-janssen 1957-05-23. Afwijkingen en voorstellen staan in docs/antwoorden/VOORLEGGEN.md (deel Personen 26-12-2026)."
  ],
  "personen": {
+  "a-hagenaars": {
+   "seizoenen": [
+    {
+     "naam": "Deventer Dagblad 1955-08-11",
+     "link": "https://resolver.kb.nl/resolve?urn=MMHCO02:163918036:mpeg21:a00100",
+     "seizoenen": [
+      "1955-1956"
+     ],
+     "notitie": "drs. A. A. Hagenaars gekozen als commissaris (sectie betaald voetbal); OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "De Nieuwe Limburger 1958-08-16",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048051040:mpeg21:a00163",
+     "seizoenen": [
+      "1956-1957"
+     ],
+     "notitie": "\"Drs. A. Hagenaars uit VVV-bestuur\": vertrek in augustus 1958, dus ook in 1957-1958 bestuurslid; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "aad-de-jongh": {
    "seizoenen": [
     {
@@ -613,6 +634,20 @@
      "seizoenen": [
       "1968-1969"
      ]
+    }
+   ],
+   "b": [
+    {
+     "naam": "Wikipedia (en) – Bas Paauwe",
+     "link": "https://en.wikipedia.org/wiki/Bas_Paauwe",
+     "notitie": "volgens het antwoord; het Nederlandse artikel (zelf gelezen) geeft dezelfde data, maar verwijst naar de oude site; alle Wikipedia-artikelen zijn één herkomst (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Wikipedia (en) – Bas Paauwe",
+     "link": "https://en.wikipedia.org/wiki/Bas_Paauwe",
+     "notitie": "volgens het antwoord; het Nederlandse artikel (zelf gelezen) geeft dezelfde data, maar verwijst naar de oude site; alle Wikipedia-artikelen zijn één herkomst (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -1471,6 +1506,15 @@
     }
    ]
   },
+  "dick-snoek": {
+   "b": [
+    {
+     "naam": "Wikipedia – Dick Snoek",
+     "link": "https://nl.wikipedia.org/wiki/Dick_Snoek",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); het artikel noemt VVV niet; naam en geboortedatum kloppen (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "diego-van-oorschot": {
    "b": [
     {
@@ -1656,6 +1700,15 @@
     }
    ]
   },
+  "dylan-hughes": {
+   "b": [
+    {
+     "naam": "Wikipedia – Dylan Hughes",
+     "link": "https://nl.wikipedia.org/wiki/Dylan_Hughes",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); artikel zonder bronvermelding; niet aantoonbaar onafhankelijk van de oude site (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "dylan-timber": {
    "b": [
     {
@@ -1681,6 +1734,18 @@
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 2015/16",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2015/16"
+    }
+   ]
+  },
+  "e-jaspers": {
+   "seizoenen": [
+    {
+     "naam": "De Tijd 1964-06-30",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011233532:mpeg21:a0112",
+     "seizoenen": [
+      "1964-1965"
+     ],
+     "notitie": "\"Nieuw bestuur VVV in actie\": dr. E. Jaspers bestuurslid; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -1888,6 +1953,13 @@
      "naam": "Wikipedia – VVV in het seizoen 1988/89",
      "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1988/89"
     }
+   ],
+   "dd": [
+    {
+     "naam": "Wikipedia – Edwin van Berge Henegouwen",
+     "link": "https://nl.wikipedia.org/wiki/Edwin_van_Berge_Henegouwen",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); het artikel verwijst naar De Limburger (7-8-2020), maar ook naar de oude site (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
    ]
   },
   "eelco-schattorie": {
@@ -2072,6 +2144,20 @@
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 2017/18",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2017/18"
+    }
+   ]
+  },
+  "eugene-hanssen": {
+   "b": [
+    {
+     "naam": "Wikipedia – Gène Hanssen",
+     "link": "https://nl.wikipedia.org/wiki/Gène_Hanssen",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); artikel zonder bronvermelding (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "StatsCrew – 1993-94 VVV Roster",
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1993",
+     "notitie": "alleen het zoekresultaat gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -2642,6 +2728,30 @@
     }
    ]
   },
+  "g-munten": {
+   "seizoenen": [
+    {
+     "naam": "De Nieuwe Limburger 1964-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048101021:mpeg21:a00108",
+     "seizoenen": [
+      "1963-1964"
+     ],
+     "notitie": "bestuur en bloc afgetreden; noemt A. Munten (De Telegraaf van 4-2-1963: O./G. Munten, commissaris); OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
+  "g-van-hellemondt": {
+   "seizoenen": [
+    {
+     "naam": "De Nieuwe Limburger 1964-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048101021:mpeg21:a00108",
+     "seizoenen": [
+      "1964-1965"
+     ],
+     "notitie": "lid van het interim-bestuur: dr. G. van Hellemondt (een ander bericht: J. van Hellemondt); OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "gabin-blancquart": {
    "b": [
     {
@@ -2712,6 +2822,15 @@
     }
    ]
   },
+  "geert-ten-berge": {
+   "b": [
+    {
+     "naam": "Wikipedia – Geert ten Berge",
+     "link": "https://nl.wikipedia.org/wiki/Geert_ten_Berge",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "geert-valentijn": {
    "b": [
     {
@@ -2725,6 +2844,19 @@
     {
      "naam": "Wikipedia – FC VVV in het seizoen 1980/81",
      "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1980/81"
+    }
+   ]
+  },
+  "ger-bindels": {
+   "seizoenen": [
+    {
+     "naam": "Venlonaren.net 2011-11-14",
+     "link": "https://www.venlonaren.net/vvv-venlo-wijzigt-organisatiestructuur/",
+     "seizoenen": [
+      "2012-2013",
+      "2013-2014"
+     ],
+     "notitie": "secretaris van het stichtingsbestuur per 1-1-2012; volgens het jaarrapport 2017/18 nog secretaris (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -3255,6 +3387,18 @@
     }
    ]
   },
+  "h-laumen": {
+   "seizoenen": [
+    {
+     "naam": "Deventer Dagblad 1955-08-11",
+     "link": "https://resolver.kb.nl/resolve?urn=MMHCO02:163918036:mpeg21:a00100",
+     "seizoenen": [
+      "1955-1956"
+     ],
+     "notitie": "H. Laumen gekozen als penningmeester; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "hai-berden": {
    "seizoenen": [
     {
@@ -3358,6 +3502,20 @@
      "seizoenen": [
       "1978-1979"
      ]
+    }
+   ],
+   "b": [
+    {
+     "naam": "Wikipedia (en) – Hans Croon",
+     "link": "https://en.wikipedia.org/wiki/Hans_Croon",
+     "notitie": "volgens het antwoord; niet nagegaan of het artikel VVV noemt (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Wikipedia (en) – Hans Croon",
+     "link": "https://en.wikipedia.org/wiki/Hans_Croon",
+     "notitie": "volgens het antwoord; niet nagegaan of het artikel VVV noemt (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -3499,6 +3657,42 @@
     {
      "naam": "Wikipedia – FC VVV in het seizoen 1984/85",
      "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1984/85"
+    }
+   ]
+  },
+  "hans-soentjens": {
+   "seizoenen": [
+    {
+     "naam": "Wikipedia – Marco Bogers",
+     "link": "https://nl.wikipedia.org/wiki/Marco_Bogers",
+     "seizoenen": [
+      "2004-2005",
+      "2005-2006",
+      "2006-2007",
+      "2007-2008",
+      "2009-2010",
+      "2010-2011",
+      "2011-2012",
+      "2012-2013",
+      "2013-2014"
+     ],
+     "notitie": "interim-manager vanaf 2004 (artikel Frans Nijssen), algemeen directeur tot 1-10-2006 en daarna secretaris van het clubbestuur, van 1-1-2012 tot 1-3-2014 algemeen directeur van de B.V.; artikelen zelf gelezen (rol A) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "Venlonaren.net 2011-11-14",
+     "link": "https://www.venlonaren.net/vvv-venlo-wijzigt-organisatiestructuur/",
+     "seizoenen": [
+      "2011-2012"
+     ],
+     "notitie": "algemeen directeur van de B.V. per 1-1-2012 (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "Venlonaren.net 2014-02-27",
+     "link": "https://www.venlonaren.net/hans-soentjens-vertrekt-bij-vvv-venlo/",
+     "seizoenen": [
+      "2013-2014"
+     ],
+     "notitie": "vertrek; de laatste twee jaar statutair directeur, daarvoor 13 jaar bestuurslid (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -4128,6 +4322,13 @@
       "1997-1998"
      ]
     }
+   ],
+   "b": [
+    {
+     "naam": "Wikipedia (en) – Henk van Stee",
+     "link": "https://en.wikipedia.org/wiki/Henk_van_Stee",
+     "notitie": "volgens het antwoord; het Nederlandse artikel geeft 26-7-1961 (afwijking blijft staan) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
    ]
   },
   "henk-verheezen": {
@@ -4180,6 +4381,13 @@
     {
      "naam": "Wikipedia – FC VVV in het seizoen 1979/80",
      "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1979/80"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Wikipedia – Henri Brunenberg",
+     "link": "https://nl.wikipedia.org/wiki/Henri_Brunenberg",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); artikel zonder bronvermelding; niet aantoonbaar onafhankelijk van de oude site (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -4610,6 +4818,66 @@
     }
    ]
   },
+  "j-teunissen": {
+   "seizoenen": [
+    {
+     "naam": "De Nieuwe Limburger 1961-09-29",
+     "link": "https://resolver.kb.nl/resolve?urn=MMKB23:001932076:mpeg21:a00245",
+     "seizoenen": [
+      "1961-1962"
+     ],
+     "notitie": "mr. J. Teunissen tijdelijk voorzitter (vergelijk club.txt bij Tjen Tjauw Min: vicevoorzitter mr. J. Theunissen nam vanaf 8-9-1961 waar); OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
+  "j-van-de-breemer": {
+   "seizoenen": [
+    {
+     "naam": "De Nieuwe Limburger 1964-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048101021:mpeg21:a00108",
+     "seizoenen": [
+      "1963-1964"
+     ],
+     "notitie": "bestuur en bloc afgetreden; vicevoorzitter sinds februari 1963 (De Telegraaf 4-2-1963: J. van den Breemer); OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
+  "j-van-de-ven": {
+   "seizoenen": [
+    {
+     "naam": "De Telegraaf 1966-06-10",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011196420:mpeg21:a0435",
+     "seizoenen": [
+      "1965-1966"
+     ],
+     "notitie": "\"VVV zoekt naar geldelijke steun\": bestuurslid J. v. d. Ven; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
+  "j-van-huykelom": {
+   "seizoenen": [
+    {
+     "naam": "De Nieuwe Limburger 1964-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048101021:mpeg21:a00108",
+     "seizoenen": [
+      "1964-1965"
+     ],
+     "notitie": "lid van het interim-bestuur: drs. J. van Huikelom; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
+  "j-zeelen": {
+   "seizoenen": [
+    {
+     "naam": "De Nieuwe Limburger 1964-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048101021:mpeg21:a00108",
+     "seizoenen": [
+      "1963-1964"
+     ],
+     "notitie": "bestuur en bloc afgetreden; secretaris sinds februari 1963 (De Telegraaf 4-2-1963); OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "jaap-geurtjens": {
    "b": [
     {
@@ -4736,6 +5004,22 @@
     {
      "naam": "Wikipedia – VVV in het seizoen 1960/61",
      "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1960/61"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Wikipedia – Jacky Cordang",
+     "link": "https://nl.wikipedia.org/wiki/Jacky_Cordang",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); verwijst naar het bericht van VVV-Venlo van 24-9-2019 (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
+  "jacob-van-den-belt": {
+   "b": [
+    {
+     "naam": "Wikipedia – Jacob van den Belt",
+     "link": "https://nl.wikipedia.org/wiki/Jacob_van_den_Belt",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); artikel zonder bronvermelding (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -5212,6 +5496,13 @@
       "2009-2010",
       "2010-2011"
      ]
+    }
+   ],
+   "b": [
+    {
+     "naam": "Wikipedia – Jan van Dijk (voetballer)",
+     "link": "https://nl.wikipedia.org/wiki/Jan_van_Dijk_(voetballer)",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026) (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -5886,6 +6177,18 @@
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 2021/22",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2021/22"
+    }
+   ]
+  },
+  "joep-van-der-voort": {
+   "seizoenen": [
+    {
+     "naam": "Limburgsch Dagblad 1990-03-14",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010624084:mpeg21:a0382",
+     "seizoenen": [
+      "1989-1990"
+     ],
+     "notitie": "\"Jeu Sprengers stapt op als voorzitter VVV\": bestuurslid sponsorzaken; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -7230,6 +7533,45 @@
      "naam": "Wikipedia – FC VVV in het seizoen 1969/70",
      "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1969/70"
     }
+   ],
+   "dd": [
+    {
+     "naam": "Wikipedia – Loek Huibers",
+     "link": "https://nl.wikipedia.org/wiki/Loek_Huibers",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); artikel zonder bronvermelding (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "Mensenlinq, overlijdensbericht",
+     "link": "https://mensenlinq.nl/overlijdensberichten/loek-huibers-828659",
+     "notitie": "alleen het zoekresultaat gelezen (volgens het antwoord); naam, geboortedatum en Venlo kloppen (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ],
+   "seizoenen": [
+    {
+     "naam": "Wikipedia – Loek Huibers",
+     "link": "https://nl.wikipedia.org/wiki/Loek_Huibers",
+     "seizoenen": [
+      "1970-1971",
+      "1971-1972",
+      "1972-1973",
+      "1973-1974",
+      "1974-1975",
+      "1975-1976",
+      "1976-1977",
+      "1977-1978",
+      "1978-1979",
+      "1979-1980"
+     ],
+     "notitie": "na zijn spelersloopbaan secretaris tot 1980; artikel zonder bronvermelding, zelf gelezen (rol A) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "Limburgsch Dagblad 1980-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010570735:mpeg21:a0258",
+     "seizoenen": [
+      "1979-1980"
+     ],
+     "notitie": "\"FC VVV-top stapt op\": secretaris Huibers; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
    ]
   },
   "lorenz-hilkes": {
@@ -7458,6 +7800,15 @@
     }
    ]
   },
+  "maico-gerritsen": {
+   "b": [
+    {
+     "naam": "Wikipedia – Maico Gerritsen",
+     "link": "https://nl.wikipedia.org/wiki/Maico_Gerritsen",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "maiky-fecunda": {
    "b": [
     {
@@ -7562,6 +7913,15 @@
     }
    ]
   },
+  "marcos-vampeta": {
+   "b": [
+    {
+     "naam": "Wikipedia – Vampeta",
+     "link": "https://nl.wikipedia.org/wiki/Vampeta",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); artikel zonder bronvermelding (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "marilia": {
    "gp": [
     {
@@ -7597,6 +7957,18 @@
     {
      "naam": "Wikipedia – Reginaldo de Santana",
      "link": "https://nl.wikipedia.org/wiki/Reginaldo_de_Santana"
+    }
+   ],
+   "b": [
+    {
+     "naam": "Wikipedia (en) – Marilia (footballer)",
+     "link": "https://en.wikipedia.org/wiki/Marilia_(footballer)",
+     "notitie": "alleen het zoekresultaat gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "ESPN – Santana de Reginaldo Marilia",
+     "link": "https://www.espn.com.au/football/player/stats/_/id/14440/santana-de-reginaldo-marilia",
+     "notitie": "alleen het zoekresultaat gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -7639,6 +8011,30 @@
       "2010-2011",
       "2011-2012"
      ]
+    },
+    {
+     "naam": "FCUpdate 2009-03-31",
+     "link": "https://www.fcupdate.nl/voetbalnieuws/keuken-kampioen-divisie/p721",
+     "seizoenen": [
+      "2009-2010"
+     ],
+     "notitie": "\"VVV strikt Mario Captein als technisch directeur\"; alleen het zoekresultaat gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "FCUpdate 2011-06",
+     "link": "https://www.fcupdate.nl/voetbalnieuws/2011/06/vvv-twee-seizoenen-in-zee-met-trainer-de-boeck",
+     "seizoenen": [
+      "2010-2011"
+     ],
+     "notitie": "directeur voetbalzaken; alleen het zoekresultaat gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "Venlonaren.net 2011-11-14",
+     "link": "https://www.venlonaren.net/vvv-venlo-wijzigt-organisatiestructuur/",
+     "seizoenen": [
+      "2011-2012"
+     ],
+     "notitie": "zijn in 2012 aflopende contract werd niet verlengd (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -7682,6 +8078,15 @@
     }
    ]
   },
+  "marnix-kolder": {
+   "b": [
+    {
+     "naam": "Wikipedia – Marnix Kolder",
+     "link": "https://nl.wikipedia.org/wiki/Marnix_Kolder",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "mart-minten": {
    "b": [
     {
@@ -7718,6 +8123,15 @@
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 2024/25",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2024/25"
+    }
+   ]
+  },
+  "martijn-van-galen": {
+   "b": [
+    {
+     "naam": "Wikipedia – Martijn van Galen",
+     "link": "https://nl.wikipedia.org/wiki/Martijn_van_Galen",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); artikel zonder bronvermelding (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -8015,6 +8429,15 @@
     }
    ]
   },
+  "medy-elito": {
+   "b": [
+    {
+     "naam": "Wikipedia – Medy Elito",
+     "link": "https://nl.wikipedia.org/wiki/Medy_Elito",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "melvin-platje": {
    "b": [
     {
@@ -8176,6 +8599,15 @@
     {
      "naam": "Wikipedia – VVV in het seizoen 1993/94",
      "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1993/94"
+    }
+   ]
+  },
+  "mikan-jovanovic": {
+   "b": [
+    {
+     "naam": "Wikipedia – Mikan Jovanovic",
+     "link": "https://nl.wikipedia.org/wiki/Mikan_Jovanovic",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026) (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -8567,11 +8999,34 @@
     }
    ]
   },
+  "norbert-ringels": {
+   "b": [
+    {
+     "naam": "Wikipedia – Norbert Ringels",
+     "link": "https://nl.wikipedia.org/wiki/Norbert_Ringels",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); artikel zonder bronvermelding (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "StatsCrew – 1986-87 VVV Roster",
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1986",
+     "notitie": "alleen het zoekresultaat gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "nordin-amrabat": {
    "b": [
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 2007/08",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2007/08"
+    }
+   ]
+  },
+  "ogechukwu-wilson-ajah": {
+   "b": [
+    {
+     "naam": "Wikipedia (en) – Ajah Ogechukwu",
+     "link": "https://en.wikipedia.org/wiki/Ajah_Ogechukwu",
+     "notitie": "alleen het zoekresultaat gelezen (volgens het antwoord); en.wikipedia is vanuit onze omgeving niet te openen; 11v11 geeft 20-3-1971 (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -8596,6 +9051,15 @@
     {
      "naam": "Wikipedia – VVV in het seizoen 2001/02",
      "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_2001/02"
+    }
+   ]
+  },
+  "oussama-darfalou": {
+   "b": [
+    {
+     "naam": "Wikipedia – Oussama Darfalou",
+     "link": "https://nl.wikipedia.org/wiki/Oussama_Darfalou",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026) (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -8695,6 +9159,32 @@
     }
    ]
   },
+  "pepi-gruber": {
+   "b": [
+    {
+     "naam": "Wikipedia – Joseph Gruber",
+     "link": "https://nl.wikipedia.org/wiki/Joseph_Gruber",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); het artikel noemt VVV (manager) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Wikipedia – Joseph Gruber",
+     "link": "https://nl.wikipedia.org/wiki/Joseph_Gruber",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); het artikel noemt VVV (manager) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ],
+   "seizoenen": [
+    {
+     "naam": "Wikipedia – Joseph Gruber",
+     "link": "https://nl.wikipedia.org/wiki/Joseph_Gruber",
+     "seizoenen": [
+      "1963-1964"
+     ],
+     "notitie": "infobox: manager bij VVV na Ajax (1962-1963); artikel zelf gelezen (rol A) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "pepijn-doesburg": {
    "b": [
     {
@@ -8704,6 +9194,20 @@
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 2024/25",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2024/25"
+    }
+   ]
+  },
+  "pesqueira-josue": {
+   "b": [
+    {
+     "naam": "Wikipedia – Josué Pesqueira",
+     "link": "https://nl.wikipedia.org/wiki/Josué_Pesqueira",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "StatsCrew – 2010-11 VVV Roster",
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-2010",
+     "notitie": "alleen het zoekresultaat gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -9826,6 +10330,20 @@
     }
    ]
   },
+  "robert-bohme": {
+   "b": [
+    {
+     "naam": "Wikipedia – Robert Böhm",
+     "link": "https://nl.wikipedia.org/wiki/Robert_Böhm",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); het artikel schrijft de naam als Robert Böhm (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "StatsCrew – 2009-10 VVV Roster",
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-2009",
+     "notitie": "alleen het zoekresultaat gelezen (volgens het antwoord); schrijft Robert Böhm (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "robert-cox": {
    "b": [
     {
@@ -9847,6 +10365,15 @@
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 2012/13",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2012/13"
+    }
+   ]
+  },
+  "robert-janssen": {
+   "b": [
+    {
+     "naam": "Wikipedia – Robert Janssen (voetballer)",
+     "link": "https://nl.wikipedia.org/wiki/Robert_Janssen_(voetballer)",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); artikel zonder bronvermelding (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -9942,6 +10469,15 @@
     }
    ]
   },
+  "roel-buikema": {
+   "b": [
+    {
+     "naam": "Wikipedia – Roel Buikema",
+     "link": "https://nl.wikipedia.org/wiki/Roel_Buikema",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); artikel zonder bronvermelding; niet aantoonbaar onafhankelijk van de oude site (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "roel-janssen": {
    "b": [
     {
@@ -9975,6 +10511,33 @@
     {
      "naam": "Wikipedia – VVV in het seizoen 1997/98",
      "link": "https://nl.wikipedia.org/wiki/VVV_in_het_seizoen_1997/98"
+    }
+   ]
+  },
+  "roel-wienen": {
+   "seizoenen": [
+    {
+     "naam": "Venlonaren.net 2011-11-14",
+     "link": "https://www.venlonaren.net/vvv-venlo-wijzigt-organisatiestructuur/",
+     "seizoenen": [
+      "2011-2012",
+      "2012-2013",
+      "2013-2014"
+     ],
+     "notitie": "penningmeester van het stichtingsbestuur per 1-1-2012; volgens het jaarrapport 2017/18 en Venlonaren.net (27-4-2018) nog penningmeester tot 2018 (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
+  "roger-bongaerts": {
+   "seizoenen": [
+    {
+     "naam": "Venlonaren.net 2021-07-03",
+     "link": "https://www.venlonaren.net/roger-bongaerts-toegevoegd-aan-technisch-hart/",
+     "seizoenen": [
+      "2012-2013",
+      "2013-2014"
+     ],
+     "notitie": "jeugdtrainer vanaf 1-7-2004, hoofd jeugdopleiding vanaf 2011 (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -10237,6 +10800,15 @@
     }
    ]
   },
+  "sander-lenders": {
+   "b": [
+    {
+     "naam": "Wikipedia – Sander Lenders",
+     "link": "https://nl.wikipedia.org/wiki/Sander_Lenders",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "sandro-calabro": {
    "b": [
     {
@@ -10364,6 +10936,15 @@
     }
    ]
   },
+  "sem-steijn": {
+   "b": [
+    {
+     "naam": "StatsCrew – 2018-19 VVV Roster",
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-2018",
+     "notitie": "alleen het zoekresultaat gelezen (volgens het antwoord); Wikipedia geeft 12-11-2001 (afwijking blijft staan) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "serano-seymor": {
    "b": [
     {
@@ -10475,6 +11056,26 @@
     }
    ]
   },
+  "sjraar-braem": {
+   "seizoenen": [
+    {
+     "naam": "Limburgsch Dagblad 1977-08-09",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010563151:mpeg21:a0256",
+     "seizoenen": [
+      "1977-1978"
+     ],
+     "notitie": "\"Doorslaggevend\": vicevoorzitter; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "Limburgsch Dagblad 1979-05-16",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010570231:mpeg21:a0344",
+     "seizoenen": [
+      "1978-1979"
+     ],
+     "notitie": "\"FC VVV saneert\": voorzitter; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "soufiane-dadda": {
    "b": [
     {
@@ -10516,6 +11117,20 @@
     {
      "naam": "Wikipedia – VVV-Venlo in het seizoen 2023/24",
      "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2023/24"
+    }
+   ]
+  },
+  "stan-hendrikx": {
+   "b": [
+    {
+     "naam": "StatsCrew – Stan Henderikx",
+     "link": "https://www.statscrew.com/worldfootball/stats/p-hendrsta001",
+     "notitie": "alleen het zoekresultaat gelezen (volgens het antwoord); schrijft Henderikx (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "ESPN – Stan Hendrikx",
+     "link": "https://africa.espn.com/football/player/bio/_/id/324740/stan-hendrikx",
+     "notitie": "alleen het zoekresultaat gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -10862,6 +11477,26 @@
     }
    ]
   },
+  "theo-leurs": {
+   "seizoenen": [
+    {
+     "naam": "Limburgsch Dagblad 1985-06-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010593686:mpeg21:a0240",
+     "seizoenen": [
+      "1984-1985"
+     ],
+     "notitie": "bestuurslid; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "Limburgsch Dagblad 1986-01-21",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010610866:mpeg21:a0276",
+     "seizoenen": [
+      "1985-1986"
+     ],
+     "notitie": "fotobijschrift: secretaris; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "theo-migchelsen": {
    "b": [
     {
@@ -10995,6 +11630,13 @@
     {
      "naam": "Wikipedia – FC VVV in het seizoen 1968/69",
      "link": "https://nl.wikipedia.org/wiki/FC_VVV_in_het_seizoen_1968/69"
+    }
+   ],
+   "dd": [
+    {
+     "naam": "Wikipedia – Tiny van Elst",
+     "link": "https://nl.wikipedia.org/wiki/Tiny_van_Elst",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); artikel zonder bronvermelding; het antwoord noemt ook een overlijdensbericht in De Limburger (Tienray, 23-4-2012), zonder geboortedatum en zonder VVV (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -11395,6 +12037,18 @@
     }
    ]
   },
+  "w-meulenkamp": {
+   "seizoenen": [
+    {
+     "naam": "De Tijd 1964-06-30",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011233532:mpeg21:a0112",
+     "seizoenen": [
+      "1964-1965"
+     ],
+     "notitie": "\"Nieuw bestuur VVV in actie\": mr. W. J. Meulekamp bestuurslid; OCR-tekst uit Delpher gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
+   ]
+  },
   "wassim-essanoussi": {
    "b": [
     {
@@ -11708,6 +12362,13 @@
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
     }
+   ],
+   "dd": [
+    {
+     "naam": "Wikipedia – Willie Heesakkers",
+     "link": "https://nl.wikipedia.org/wiki/Willie_Heesakkers",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); voetbal.com geeft 1-10-2006 (afwijking blijft staan) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
    ]
   },
   "willy-heger": {
@@ -11914,6 +12575,13 @@
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
     }
+   ],
+   "dd": [
+    {
+     "naam": "Wikipedia – Wim Wijnands",
+     "link": "https://nl.wikipedia.org/wiki/Wim_Wijnands",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026); artikel zonder bronvermelding; niet aantoonbaar onafhankelijk van de oude site (onderzoek personen 26-12-2026, docs/antwoorden)"
+    }
    ]
   },
   "winston-bakboord": {
@@ -12013,6 +12681,20 @@
     {
      "naam": "voetbal.com",
      "link": "https://www.voetbal.com"
+    }
+   ]
+  },
+  "youssef-el-akchaoui": {
+   "b": [
+    {
+     "naam": "Wikipedia – Youssef El Akchaoui",
+     "link": "https://nl.wikipedia.org/wiki/Youssef_El_Akchaoui",
+     "notitie": "artikel zelf gelezen (rol A, 26-12-2026) (onderzoek personen 26-12-2026, docs/antwoorden)"
+    },
+    {
+     "naam": "StatsCrew – 2010-11 VVV Roster",
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-2010",
+     "notitie": "alleen het zoekresultaat gelezen (volgens het antwoord) (onderzoek personen 26-12-2026, docs/antwoorden)"
     }
    ]
   },
@@ -12154,14 +12836,6 @@
    "beoordeling": "Niet aangepast: het bidprentje (Gemeentearchief Venlo) noemt 2003-10-09, gelijk aan onze datum; het bidprentje gaat voor voetbal.com en Wikidata (rol A 24-12-2026, gemeld aan Dave)."
   },
   {
-   "id": "jacob-van-den-belt",
-   "naam": "Jacob van den Belt",
-   "veld": "geboortedatum",
-   "onze_waarde": "1981-09-30",
-   "bron": "Wikipedia",
-   "bronwaarde": "1982-05-13"
-  },
-  {
    "id": "jean-thans",
    "naam": "Jean Thans",
    "veld": "geboortedatum",
@@ -12231,76 +12905,12 @@
    "bronwaarde": "2003-08-21"
   },
   {
-   "id": "maico-gerritsen",
-   "naam": "Maico Gerritsen",
-   "veld": "geboortedatum",
-   "onze_waarde": "1986-03-21",
-   "bron": "Wikipedia",
-   "bronwaarde": "1986-04-21"
-  },
-  {
    "id": "maiky-fecunda",
    "naam": "Maiky Fecunda",
    "veld": "geboortedatum",
    "onze_waarde": "1995-08-04",
    "bron": "Wikipedia",
    "bronwaarde": "1995-02-10"
-  },
-  {
-   "id": "marnix-kolder",
-   "naam": "Marnix Kolder",
-   "veld": "geboortedatum",
-   "onze_waarde": "1981-01-31",
-   "bron": "Wikipedia",
-   "bronwaarde": "1983-01-31"
-  },
-  {
-   "id": "martijn-van-galen",
-   "naam": "Martijn van Galen",
-   "veld": "geboortedatum",
-   "onze_waarde": "1970-12-28",
-   "bron": "Wikipedia",
-   "bronwaarde": "1970-12-18"
-  },
-  {
-   "id": "medy-elito",
-   "naam": "Medy Elito",
-   "veld": "geboortedatum",
-   "onze_waarde": "1990-03-20",
-   "bron": "Wikipedia",
-   "bronwaarde": "1990-07-20"
-  },
-  {
-   "id": "mikan-jovanovic",
-   "naam": "Mikan Jovanovic",
-   "veld": "geboortedatum",
-   "onze_waarde": "1947-10-20",
-   "bron": "Wikipedia",
-   "bronwaarde": "1950-08-31"
-  },
-  {
-   "id": "norbert-ringels",
-   "naam": "Norbert Ringels",
-   "veld": "geboortedatum",
-   "onze_waarde": "1956-09-16",
-   "bron": "Wikipedia",
-   "bronwaarde": "1964-12-25"
-  },
-  {
-   "id": "oussama-darfalou",
-   "naam": "Oussama Darfalou",
-   "veld": "geboortedatum",
-   "onze_waarde": "1993-09-29",
-   "bron": "Wikipedia",
-   "bronwaarde": "1993-09-23"
-  },
-  {
-   "id": "robert-janssen",
-   "naam": "Robert Janssen",
-   "veld": "geboortedatum",
-   "onze_waarde": "1967-09-01",
-   "bron": "Wikipedia",
-   "bronwaarde": "1957-05-23"
   },
   {
    "id": "sem-steijn",
@@ -12375,6 +12985,38 @@
    "bron": "Wikidata (via onderzoek van de beheerder)",
    "bronwaarde": "Lomm",
    "beoordeling": "Wikidata geeft volgens onderzoek van de beheerder (24-12-2026) Lomm; het overlijdensbericht (De Limburger) en Wikipedia geven Arcen. Het overlijdensbericht gaat voor."
+  },
+  {
+   "id": "mikan-jovanovic",
+   "naam": "Mikan Jovanovic",
+   "veld": "geboortedatum",
+   "onze_waarde": "1947-10-20",
+   "bron": "StatsCrew",
+   "bronwaarde": "1947-11-27"
+  },
+  {
+   "id": "robert-janssen",
+   "naam": "Robert Janssen",
+   "veld": "geboortedatum",
+   "onze_waarde": "1967-09-01",
+   "bron": "StatsCrew",
+   "bronwaarde": "1967-12-01"
+  },
+  {
+   "id": "ogechukwu-wilson-ajah",
+   "naam": "Ogechukwu Wilson Ajah",
+   "veld": "geboortedatum",
+   "onze_waarde": "1972-03-20",
+   "bron": "11v11",
+   "bronwaarde": "1971-03-20"
+  },
+  {
+   "id": "diogo-viana",
+   "naam": "Diogo Viana",
+   "veld": "geboortedatum",
+   "onze_waarde": "1990-02-20",
+   "bron": "StatsCrew",
+   "bronwaarde": "1990-02-22"
   }
  ]
 }

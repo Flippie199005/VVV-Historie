@@ -33,7 +33,7 @@ _Gegenereerd door `pipeline/build_controle.py` – niet met de hand bewerken. Ee
 | Seizoenen zonder voorzitter | 0 |
 | Officiële duels zonder trainer | 0 |
 | Uitslag alleen uit het clubarchief | 24 |
-| Bronnen die afwijken van de site | 328 |
+| Bronnen die afwijken van de site | 329 |
 
 ## Geboortedatum verschilt per bron (2)
 
@@ -973,7 +973,7 @@ Het clubarchief (historiesite) verdwijnt als bron, want deze site wordt de opvol
 - 2012-2013: 1 duels
 - 2024-2025: 1 duels
 
-## Bronnen die afwijken van de site (328)
+## Bronnen die afwijken van de site (329)
 
 Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/betrouwbaarste bronnen; nazoeken waar dat nog niet vaststaat.
 
@@ -987,6 +987,7 @@ Uit pipeline/wedstrijd_bronnen.json. Ter informatie: de site volgt de meeste/bet
 - VVV - Borussia Mönchengladbach: Wikipedia – VVV in het seizoen 1959/60: thuis/uit: VVV uit (site: VVV thuis)
 - VVV - SC Irene: Wikipedia – VVV in het seizoen 1960/61: thuis/uit: VVV uit (site: VVV thuis)
 - VVV - Feyenoord: Jubileumboek 75 jaar V.V.V. '03 1978: fotobijschrift noemt 1960 ('Cor de Meulemeester kopt VVV naar 1-0 overwinning'); de wedstrijd was op 6 mei 1962
+- SC Amersfoort - VVV: De Nieuwe Limburger 1968-01-22: gestaakt na precies een uur (site: rond de 65e minuut volgens De Tijd)
 - VVV - PEC Zwolle: Wikipedia – Tweede divisie 1968/69/Wedstrijden: doelpunten PEC Zwolle: Theo Kok, Jan Fiechter, Benny Carelsz (site: Theo Kok, Jan Fiechter, Puck van der Horst)
 - VVV - PEC Zwolle: De Volkskrant 1968-10-14: 4-3 van Carelsz (site: Van der Horst)
 - VVV - PEC Zwolle: Het Parool 1968-10-14: 4-3 van Carelsz (site: Van der Horst)

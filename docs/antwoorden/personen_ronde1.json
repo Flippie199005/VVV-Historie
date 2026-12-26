@@ -1,0 +1,1368 @@
+[
+ {
+  "id": "OP1",
+  "gevonden": true,
+  "opstelling": [
+   "Swinkels",
+   "Orval",
+   "Pepels",
+   "Lowin",
+   "Deenen",
+   "Raats",
+   "Van 't Hek",
+   "Huibers",
+   "Derix",
+   "Van Elst",
+   "Burhenne"
+  ],
+  "wissels": [],
+  "klopt": null,
+  "bronnen": [
+   {
+    "naam": "De Nieuwe Limburger, p. 17, 'Zó spelen zij'",
+    "datum": "1968-01-20",
+    "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048143017:mpeg21:a00184",
+    "soort": "verwacht"
+   },
+   {
+    "naam": "De Nieuwe Limburger, p. 10, 'Kort na rust bij 1-1 gestaakt'",
+    "datum": "1968-01-22",
+    "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048143018:mpeg21:a00102",
+    "soort": "gespeeld"
+   }
+  ],
+  "opmerking": "Alleen de OCR-tekst gelezen. De volledige elf staan alleen in de verwachte opstelling van 20-1 en zijn gelijk aan jullie elftal. Het verslag van 22-1 noemt van de zeven gezochte spelers alleen Lowin en Orval (verder Van Elst en Burhenne). Pepels, Deenen, Raats, Van 't Hek en Huibers zijn dus niet als 'gespeeld' bevestigd. Geen wissels genoemd. Het verslag zegt dat er na precies een uur is gestaakt (jullie: rond de 65e minuut). Limburgsch Dagblad van 20 en 22-1 geeft geen opstelling. Utrechts Nieuwsblad en Amersfoortse Courant niet via Delpher gevonden en niet gecontroleerd."
+ },
+ {
+  "id": "S005",
+  "naam": "Dick Snoek",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1926-04-04",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl), o.a. met verwijzingen naar Delpher en voetbalstats.nl",
+     "titel": "Dick Snoek",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Dick_Snoek"
+    }
+   }
+  ],
+  "opmerking": "Ook gelezen, niet gevraagd: overleden 2002-11-16 in Eindhoven (jullie hebben geen overlijdensdatum). Geboren in Djokjakarta."
+ },
+ {
+  "id": "S006",
+  "naam": "Geert ten Berge",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1916-08-14",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl), met o.a. Delpher en Drentse krant als verwijzingen",
+     "titel": "Geert ten Berge",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Geert_ten_Berge"
+    }
+   }
+  ],
+  "opmerking": "Ook gelezen, niet gevraagd: overleden 2000-08-02 in Assen. Geboren in Emmen."
+ },
+ {
+  "id": "S008",
+  "naam": "Jacky Cordang",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "overlijdensdatum",
+    "waarde": "2019-09-22",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl), verwijst naar De Limburger, Omroep Venlo en SV Blerick; die niet zelf geopend",
+     "titel": "Jacky Cordang",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Jacky_Cordang"
+    }
+   },
+   {
+    "veld": "overlijdensplaats",
+    "waarde": "Venlo",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Jacky Cordang",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Jacky_Cordang"
+    }
+   }
+  ],
+  "opmerking": "Bij deze naam staat ook geboortedatum 1932-04-08 (Blerick). Niet gevonden op Mensenlinq of Open Archieven."
+ },
+ {
+  "id": "S011",
+  "naam": "Willy Heesakkers",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "overlijdensdatum",
+    "waarde": "2006-09-29",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Willie Heesakkers",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Willie_Heesakkers"
+    }
+   },
+   {
+    "veld": "overlijdensplaats",
+    "waarde": "Eindhoven",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Willie Heesakkers",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Willie_Heesakkers"
+    }
+   }
+  ],
+  "opmerking": "Naam en geboortedatum (1938-02-01) kloppen. Volgens jullie opgave geeft voetbal.com 2006-10-01; die bronnen spreken elkaar dus tegen. voetbal.com niet zelf gecontroleerd. De verwijzingen onder het artikel zijn krantenlinks, niet op overlijden gecontroleerd."
+ },
+ {
+  "id": "S012",
+  "naam": "Loek Huibers",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "overlijdensdatum",
+    "waarde": "2018-09-19",
+    "klopt": true,
+    "bron": {
+     "naam": "Mensenlinq, overlijdensbericht",
+     "titel": "Loek Huibers",
+     "datum": null,
+     "link": "https://mensenlinq.nl/overlijdensberichten/loek-huibers-828659"
+    }
+   },
+   {
+    "veld": "overlijdensplaats",
+    "waarde": "Venlo",
+    "klopt": null,
+    "bron": {
+     "naam": "Mensenlinq",
+     "titel": "Loek Huibers",
+     "datum": null,
+     "link": "https://mensenlinq.nl/overlijdensberichten/loek-huibers-828659"
+    }
+   }
+  ],
+  "opmerking": "Alleen de vermelding in het zoekresultaat van Mensenlinq gelezen; naam en geboortedatum (1950-03-12, Venlo) komen overeen. Wikipedia (nl) geeft dezelfde data."
+ },
+ {
+  "id": "S013",
+  "naam": "Tiny van Elst",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "overlijdensdatum",
+    "waarde": "2012-04-23",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Tiny van Elst",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Tiny_van_Elst"
+    }
+   },
+   {
+    "veld": "overlijdensplaats",
+    "waarde": "Tienray",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Tiny van Elst",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Tiny_van_Elst"
+    }
+   }
+  ],
+  "opmerking": "Geboortedatum in het artikel (1947-03-06) komt overeen. Ondersteunend: overlijdensbericht in De Limburger via Mensenlinq (https://mensenlinq.nl/overlijdensberichten/tiny-van-elst-77627) met Tienray, 23-4-2012 en alleen een leeftijd; dat bericht noemt VVV niet. Het artikel noemt als externe link alleen Transfermarkt. Niet verwarren met zijn broer Ton van Elst."
+ },
+ {
+  "id": "S014",
+  "naam": "Wim Wijnands",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "overlijdensdatum",
+    "waarde": "2000-02-23",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Wim Wijnands",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Wim_Wijnands"
+    }
+   }
+  ],
+  "opmerking": "Geboortedatum (1942-08-21, Koningslust) komt overeen. Het Wikipedia-artikel noemt geen bron; niet uit te sluiten dat de gegevens uit de oude historiesite komen."
+ },
+ {
+  "id": "S015",
+  "naam": "Henk Speijcken",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Sterke kandidaat, maar niet volgens uw regel bevestigd: overlijdensbericht in De Limburger via Mensenlinq (https://mensenlinq.nl/overlijdensberichten/henk-speijcken-229072), overleden in Swalmen op 2-12-2010 (uw datum). Geen geboortedatum (alleen een leeftijd) en geen VVV. U kunt zelf beslissen of u dit telt. Wikipedia geeft dezelfde datum maar verwijst alleen naar de oude historiesite en telt niet."
+ },
+ {
+  "id": "S016",
+  "naam": "Peter Thonen",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Sterke kandidaat, maar niet volgens uw regel bevestigd: in memoriam op belfeld.nu (https://belfeld.nu/nieuws/in-memoriam-peter-thonen/, 16-10-2025) met advertentie: Peter Thonen uit Belfeld, overleden op 8-10-2025 (uw datum), 74 jaar. Geen geboortedatum en geen VVV (advertentie als afbeelding gelezen). U kunt zelf beslissen of u dit telt. Wikipedia (nl) noemt geboren 1951-03-02 in Belfeld."
+ },
+ {
+  "id": "S017",
+  "naam": "Mikan Jovanovic",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1947-10-20",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl), verwijst o.a. naar Buun Venlo en Transfermarkt",
+     "titel": "Mikan Jovanovic",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Mikan_Jovanovic"
+    }
+   },
+   {
+    "veld": "geboortedatum",
+    "waarde": "1947-11-27",
+    "klopt": false,
+    "bron": {
+     "naam": "StatsCrew",
+     "titel": "1976-77 FC VVV Roster",
+     "datum": null,
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1976"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Zajača",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Mikan Jovanovic",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Mikan_Jovanovic"
+    }
+   }
+  ],
+  "opmerking": "De bronnen spreken elkaar tegen. Volgens jullie opgave geeft Wikipedia 1950-08-31; dat heb ik niet teruggezien."
+ },
+ {
+  "id": "S018",
+  "naam": "Henri Brunenberg",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "overlijdensdatum",
+    "waarde": "2004-09-12",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Henri Brunenberg",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Henri_Brunenberg"
+    }
+   }
+  ],
+  "opmerking": "Geboortedatum (1959-04-12, Weert) komt overeen. Het Wikipedia-artikel noemt geen bron; niet uit te sluiten dat de gegevens uit de oude historiesite komen."
+ },
+ {
+  "id": "S019",
+  "naam": "Edwin van Berge Henegouwen",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "overlijdensdatum",
+    "waarde": "2020-08-05",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Edwin van Berge Henegouwen",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Edwin_van_Berge_Henegouwen"
+    }
+   },
+   {
+    "veld": "overlijdensplaats",
+    "waarde": "Mierlo",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Edwin van Berge Henegouwen",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Edwin_van_Berge_Henegouwen"
+    }
+   }
+  ],
+  "opmerking": "Geboortedatum (1961-12-17) komt overeen. Het artikel verwijst naar een overlijdensartikel in De Limburger (7-8-2020) en een advertentie op familieberichtenarchief.nl, maar ook naar de oude historiesite. De advertentie gaf 403 en is niet gelezen."
+ },
+ {
+  "id": "S020",
+  "naam": "Norbert Ringels",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1956-09-16",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Norbert Ringels",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Norbert_Ringels"
+    }
+   },
+   {
+    "veld": "geboortedatum",
+    "waarde": "1956-09-16",
+    "klopt": true,
+    "bron": {
+     "naam": "StatsCrew",
+     "titel": "1986-87 VVV Roster",
+     "datum": null,
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1986"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Mönchengladbach",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Norbert Ringels",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Norbert_Ringels"
+    }
+   }
+  ],
+  "opmerking": "Wikipedia nl en en geven beide 16-9-1956, niet 25-12-1964 zoals in jullie opgave. StatsCrew alleen als zoekresultaat gelezen."
+ },
+ {
+  "id": "S021",
+  "naam": "Robert Janssen",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1967-12-01",
+    "klopt": false,
+    "bron": {
+     "naam": "StatsCrew",
+     "titel": "Robert Janssen",
+     "datum": null,
+     "link": "https://statscrew.com/worldfootball/stats/p-janssrob002"
+    }
+   }
+  ],
+  "opmerking": "Zoekresultaat gelezen; naam, VVV en periode 1985-1987 kloppen. Dag en maand lijken omgedraaid t.o.v. jullie 1967-09-01. De in jullie opgave genoemde 23-5-1957 heb ik niet teruggezien."
+ },
+ {
+  "id": "S022",
+  "naam": "Ogechukwu Wilson Ajah",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1972-03-20",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (en)",
+     "titel": "Ajah Ogechukwu",
+     "datum": null,
+     "link": "https://en.wikipedia.org/wiki/Ajah_Ogechukwu"
+    }
+   },
+   {
+    "veld": "geboortedatum",
+    "waarde": "1971-03-20",
+    "klopt": false,
+    "bron": {
+     "naam": "11v11",
+     "titel": "Ogechukwu Ajah",
+     "datum": null,
+     "link": "https://www.11v11.com/players/ogechukwu-ajah-74548/"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Lagos",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (en)",
+     "titel": "Ajah Ogechukwu",
+     "datum": null,
+     "link": "https://en.wikipedia.org/wiki/Ajah_Ogechukwu"
+    }
+   }
+  ],
+  "opmerking": "Alleen zoekresultaten gelezen. De bronnen verschillen in het jaar. 11v11 noemt VVV niet in het gelezen fragment."
+ },
+ {
+  "id": "S023",
+  "naam": "Eugène Hanssen",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1959-01-09",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Gène Hanssen",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/G%C3%A8ne_Hanssen"
+    }
+   },
+   {
+    "veld": "geboortedatum",
+    "waarde": "1959-01-09",
+    "klopt": true,
+    "bron": {
+     "naam": "StatsCrew",
+     "titel": "1993-94 VVV Roster",
+     "datum": null,
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-1993"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Ubach over Worms",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Gène Hanssen",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/G%C3%A8ne_Hanssen"
+    }
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "S024",
+  "naam": "Marcos Vampeta",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1974-03-13",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Vampeta",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Vampeta"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Nazaré das Farinhas",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Vampeta",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Vampeta"
+    }
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "S025",
+  "naam": "Gunnar Einarsson",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1976-07-07",
+    "klopt": false,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Gunnar Einarsson",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Gunnar_Einarsson"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Reykjavík",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Gunnar Einarsson",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Gunnar_Einarsson"
+    }
+   }
+  ],
+  "opmerking": "Wikipedia nl en en geven beide 1976. Niet gecontroleerd of het artikel zijn VVV-periode noemt."
+ },
+ {
+  "id": "S026",
+  "naam": "Jacob van den Belt",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1981-09-30",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Jacob van den Belt",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Jacob_van_den_Belt"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Rotterdam",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Jacob van den Belt",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Jacob_van_den_Belt"
+    }
+   }
+  ],
+  "opmerking": "De in jullie opgave genoemde 13-5-1982 heb ik niet teruggezien."
+ },
+ {
+  "id": "S027",
+  "naam": "Martijn van Galen",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1970-12-28",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Martijn van Galen",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Martijn_van_Galen"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Breda",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Martijn van Galen",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Martijn_van_Galen"
+    }
+   }
+  ],
+  "opmerking": "De in jullie opgave genoemde 18-12-1970 heb ik niet teruggezien."
+ },
+ {
+  "id": "S028",
+  "naam": "Maico Gerritsen",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1986-03-21",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Maico Gerritsen",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Maico_Gerritsen"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Venlo",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Maico Gerritsen",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Maico_Gerritsen"
+    }
+   }
+  ],
+  "opmerking": "Wikipedia nl en en geven beide 21-3-1986."
+ },
+ {
+  "id": "S029",
+  "naam": "Dylan Hughes",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1985-01-23",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Dylan Hughes",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Dylan_Hughes"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Vancouver",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Dylan Hughes",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Dylan_Hughes"
+    }
+   }
+  ],
+  "opmerking": "Artikel zonder externe verwijzing."
+ },
+ {
+  "id": "S030",
+  "naam": "Marilia",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1975-07-22",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (en)",
+     "titel": "Marilia (footballer)",
+     "datum": null,
+     "link": "https://en.wikipedia.org/wiki/Marilia_(footballer)"
+    }
+   },
+   {
+    "veld": "geboortedatum",
+    "waarde": "1975-07-22",
+    "klopt": true,
+    "bron": {
+     "naam": "ESPN",
+     "titel": "Santana de Reginaldo Marilia",
+     "datum": null,
+     "link": "https://www.espn.com.au/football/player/stats/_/id/14440/santana-de-reginaldo-marilia"
+    }
+   }
+  ],
+  "opmerking": "Volledige naam: Reginaldo de Santana. Alleen zoekresultaten gelezen."
+ },
+ {
+  "id": "S031",
+  "naam": "Roel Buikema",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1976-03-22",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Roel Buikema",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Roel_Buikema"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Amsterdam",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Roel Buikema",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Roel_Buikema"
+    }
+   }
+  ],
+  "opmerking": "Artikel zonder externe verwijzing."
+ },
+ {
+  "id": "S032",
+  "naam": "Sander Lenders",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1986-01-26",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Sander Lenders",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Sander_Lenders"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Venlo",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Sander Lenders",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Sander_Lenders"
+    }
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "S033",
+  "naam": "Marnix Kolder",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1981-01-31",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Marnix Kolder",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Marnix_Kolder"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Winschoten",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Marnix Kolder",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Marnix_Kolder"
+    }
+   }
+  ],
+  "opmerking": "Wikipedia nl en en geven beide 1981, niet 1983 zoals in jullie opgave."
+ },
+ {
+  "id": "S034",
+  "naam": "Diogo Viana",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1990-02-22",
+    "klopt": false,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Diogo Viana",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Diogo_Viana"
+    }
+   },
+   {
+    "veld": "geboortedatum",
+    "waarde": "1990-02-22",
+    "klopt": false,
+    "bron": {
+     "naam": "StatsCrew",
+     "titel": "2009-10 VVV Roster",
+     "datum": null,
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-2009"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Lagos (Portugal)",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Diogo Viana",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Diogo_Viana"
+    }
+   }
+  ],
+  "opmerking": "Alle gelezen bronnen geven 22-2."
+ },
+ {
+  "id": "S035",
+  "naam": "Pesqueira Josué",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1990-09-17",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Josué Pesqueira",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Josu%C3%A9_Pesqueira"
+    }
+   },
+   {
+    "veld": "geboortedatum",
+    "waarde": "1990-09-17",
+    "klopt": true,
+    "bron": {
+     "naam": "StatsCrew",
+     "titel": "2010-11 VVV Roster",
+     "datum": null,
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-2010"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Ermesinde",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Josué Pesqueira",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Josu%C3%A9_Pesqueira"
+    }
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "S036",
+  "naam": "Youssef El-Akchaoui",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1981-02-18",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Youssef El Akchaoui",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Youssef_El_Akchaoui"
+    }
+   },
+   {
+    "veld": "geboortedatum",
+    "waarde": "1981-02-18",
+    "klopt": true,
+    "bron": {
+     "naam": "StatsCrew",
+     "titel": "2010-11 VVV Roster",
+     "datum": null,
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-2010"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Dordrecht",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Youssef El Akchaoui",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Youssef_El_Akchaoui"
+    }
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "S037",
+  "naam": "Medy Elito",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1990-03-20",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Medy Elito",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Medy_Elito"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Kinshasa",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Medy Elito",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Medy_Elito"
+    }
+   }
+  ],
+  "opmerking": "Wikipedia nl en en geven beide 20-3-1990, niet 20-7-1990."
+ },
+ {
+  "id": "S038",
+  "naam": "Sem Steijn",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "2001-11-12",
+    "klopt": false,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Sem Steijn",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Sem_Steijn"
+    }
+   },
+   {
+    "veld": "geboortedatum",
+    "waarde": "2001-11-17",
+    "klopt": true,
+    "bron": {
+     "naam": "StatsCrew",
+     "titel": "2018-19 VVV Roster",
+     "datum": null,
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-2018"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Den Haag",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Sem Steijn",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Sem_Steijn"
+    }
+   }
+  ],
+  "opmerking": "De bronnen spreken elkaar tegen (Wikipedia nl en en: 12-11; StatsCrew: 17-11)."
+ },
+ {
+  "id": "S039",
+  "naam": "Oussama Darfalou",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1993-09-29",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Oussama Darfalou",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Oussama_Darfalou"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Menaâ",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Oussama Darfalou",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Oussama_Darfalou"
+    }
+   }
+  ],
+  "opmerking": "Wikipedia nl en en geven beide 29-9-1993."
+ },
+ {
+  "id": "S040",
+  "naam": "Levi Titulaer",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "2003-08-21",
+    "klopt": false,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Levi Titulaer",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Levi_Titulaer"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Venlo",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Levi Titulaer",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Levi_Titulaer"
+    }
+   }
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "S041",
+  "naam": "Levi Smans",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "2003-03-25",
+    "klopt": false,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Levi Smans",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Levi_Smans"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Herten",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Levi Smans",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Levi_Smans"
+    }
+   }
+  ],
+  "opmerking": "Wikipedia nl en en geven beide 2003."
+ },
+ {
+  "id": "S042",
+  "naam": "Ennio van der Gouw",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "2000-02-14",
+    "klopt": false,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Ennio Van der Gouw",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Ennio_Van_der_Gouw"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Bramhall",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Ennio Van der Gouw",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Ennio_Van_der_Gouw"
+    }
+   }
+  ],
+  "opmerking": "Wikipedia nl en en geven beide 14-2-2000. Niet gecontroleerd of het artikel zijn VVV-periode noemt."
+ },
+ {
+  "id": "S043",
+  "naam": "Lasse Wehmeyer",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "2002-09-18",
+    "klopt": false,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Lasse Wehmeyer",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Lasse_Wehmeyer"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Münster",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Lasse Wehmeyer",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Lasse_Wehmeyer"
+    }
+   }
+  ],
+  "opmerking": "Wikipedia nl en en geven beide 18-9-2002."
+ },
+ {
+  "id": "S044",
+  "naam": "Robert Bohme",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1988-03-28",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Robert Böhm",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Robert_B%C3%B6hm"
+    }
+   },
+   {
+    "veld": "geboortedatum",
+    "waarde": "1988-03-28",
+    "klopt": true,
+    "bron": {
+     "naam": "StatsCrew",
+     "titel": "2009-10 VVV Roster",
+     "datum": null,
+     "link": "https://www.statscrew.com/worldfootball/roster/t-VVVVE145/y-2009"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Lubliniec",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Robert Böhm",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Robert_B%C3%B6hm"
+    }
+   }
+  ],
+  "opmerking": "De bronnen schrijven de naam als Robert Böhm. StatsCrew noemt als woonplaats Kempen."
+ },
+ {
+  "id": "S045",
+  "naam": "Stan Hendrikx",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "2003-07-08",
+    "klopt": true,
+    "bron": {
+     "naam": "StatsCrew",
+     "titel": "Stan Henderikx",
+     "datum": null,
+     "link": "https://www.statscrew.com/worldfootball/stats/p-hendrsta001"
+    }
+   },
+   {
+    "veld": "geboortedatum",
+    "waarde": "2003-07-08",
+    "klopt": true,
+    "bron": {
+     "naam": "ESPN",
+     "titel": "Stan Hendrikx",
+     "datum": null,
+     "link": "https://africa.espn.com/football/player/bio/_/id/324740/stan-hendrikx"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Asten",
+    "klopt": null,
+    "bron": {
+     "naam": "StatsCrew",
+     "titel": "Stan Henderikx",
+     "datum": null,
+     "link": "https://www.statscrew.com/worldfootball/stats/p-hendrsta001"
+    }
+   }
+  ],
+  "opmerking": "Zoekresultaten gelezen. De meeste bronnen schrijven Henderikx (ESPN: Hendrikx); controleer de spelling."
+ },
+ {
+  "id": "T001",
+  "naam": "Bas Paauwe",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1911-10-04",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (en)",
+     "titel": "Bas Paauwe",
+     "datum": null,
+     "link": "https://en.wikipedia.org/wiki/Bas_Paauwe"
+    }
+   },
+   {
+    "veld": "overlijdensdatum",
+    "waarde": "1989-02-27",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (en)",
+     "titel": "Bas Paauwe",
+     "datum": null,
+     "link": "https://en.wikipedia.org/wiki/Bas_Paauwe"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Rotterdam",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Bas Paauwe (senior)",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Bas_Paauwe_(senior)"
+    }
+   },
+   {
+    "veld": "overlijdensplaats",
+    "waarde": "Hoogvliet",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Bas Paauwe (senior)",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Bas_Paauwe_(senior)"
+    }
+   }
+  ],
+  "opmerking": "Het Nederlandse artikel verwijst naar de oude historiesite; voor de datums daarom het Engelse gebruikt (dat ik niet op verwijzingen heb gecontroleerd). De plaatsen komen alleen uit het Nederlandse artikel en zijn daarom zwakker."
+ },
+ {
+  "id": "T002",
+  "naam": "Hans Croon",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1936-05-25",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (en)",
+     "titel": "Hans Croon",
+     "datum": null,
+     "link": "https://en.wikipedia.org/wiki/Hans_Croon"
+    }
+   },
+   {
+    "veld": "overlijdensdatum",
+    "waarde": "1985-02-05",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (en)",
+     "titel": "Hans Croon",
+     "datum": null,
+     "link": "https://en.wikipedia.org/wiki/Hans_Croon"
+    }
+   }
+  ],
+  "opmerking": "Naam en beide data komen overeen. Niet gecontroleerd of het artikel VVV noemt."
+ },
+ {
+  "id": "T003",
+  "naam": "Doeke Hulshuizen",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1947-11-30",
+    "klopt": false,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Doeke Hulshuizen",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Doeke_Hulshuizen"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Renkum",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Doeke Hulshuizen",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Doeke_Hulshuizen"
+    }
+   }
+  ],
+  "opmerking": "Alleen de inleiding gelezen; VVV-periode daarin niet genoemd."
+ },
+ {
+  "id": "T004",
+  "naam": "Henk van Stee",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1961-07-26",
+    "klopt": false,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Henk van Stee",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Henk_van_Stee"
+    }
+   },
+   {
+    "veld": "geboortedatum",
+    "waarde": "1961-12-17",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (en)",
+     "titel": "Henk van Stee",
+     "datum": null,
+     "link": "https://en.wikipedia.org/wiki/Henk_van_Stee"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Maarheeze",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Henk van Stee",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Henk_van_Stee"
+    }
+   }
+  ],
+  "opmerking": "Nederlandse en Engelse Wikipedia spreken elkaar tegen."
+ },
+ {
+  "id": "T005",
+  "naam": "Jan van Dijk",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1956-12-10",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Jan van Dijk (voetballer)",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Jan_van_Dijk_(voetballer)"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Schalkhaar",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Jan van Dijk (voetballer)",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Jan_van_Dijk_(voetballer)"
+    }
+   }
+  ],
+  "opmerking": ""
+ }
+]

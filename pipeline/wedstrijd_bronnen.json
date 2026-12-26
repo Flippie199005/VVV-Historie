@@ -13511,6 +13511,27 @@
   {
    "bron": "De Telegraaf 1968-01-22",
    "beoordeling": "Scheidsrechter Klopper volgens De Tijd, Het Parool en voetbalarchieven.nl; de slecht gescande naam in De Telegraaf telt niet (besluit Dave 22-12-2026)."
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1968-01-20",
+   "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048143017:mpeg21:a00184",
+   "velden": [
+    "opstelling"
+   ],
+   "notitie": "\"Zó spelen zij\" (p. 17): verwachte opstelling, gelijk aan onze elf (Swinkels; Orval, Pepels, Lowin, Deenen, Raats, Van 't Hek, Huibers, Derix, Van Elst, Burhenne). Een aangekondigde opstelling geldt voorlopig tot een bron iets anders zegt (besluit Dave 16-12-2026). OCR-tekst gelezen; onderzoek personen 26-12-2026 (docs/antwoorden)."
+  },
+  {
+   "naam": "De Nieuwe Limburger",
+   "datum": "1968-01-22",
+   "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048143018:mpeg21:a00102",
+   "velden": [
+    "uitslag"
+   ],
+   "verschillen": [
+    "gestaakt na precies een uur (site: rond de 65e minuut volgens De Tijd)"
+   ],
+   "notitie": "\"Kort na rust bij 1-1 gestaakt\" (p. 10): het verslag noemt van VVV Lowin, Orval, Van Elst en Burhenne; geen wissels. Pepels, Deenen, Raats, Van 't Hek en Huibers zijn hier niet als gespeeld bevestigd. OCR-tekst gelezen; onderzoek personen 26-12-2026 (docs/antwoorden)."
   }
  ],
  "1968-04-07": [

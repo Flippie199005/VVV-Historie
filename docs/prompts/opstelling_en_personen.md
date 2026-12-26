@@ -1,5 +1,11 @@
 # Onderzoeksopdracht: opstelling HVC – VVV 1968 en personen van VVV zonder andere bron
 
+> **Beantwoord en verwerkt op 26-12-2026** (`docs/antwoorden/personen_ronde1.json` en `personen_ronde2.json`; lijst voor Dave in
+> `docs/antwoorden/VOORLEGGEN.md`, deel "Personen 26-12-2026"). Niet opnieuw uitzetten. Nog zonder andere bron: de overlijdensdatum van
+> S015 en S016 (voorstel ligt bij Dave), de afwijkende geboortedata (S025, S034, S038, S040-S043, T003, T004, B046) en 20 bestuursleden
+> die niet gevonden zijn (B005, B016, B021, B022, B025, B027-B029, B031, B032, B035-B039, B041-B043, B045, B049). Voor die laatste
+> groep is in Delpher en op het web gezocht; navragen bij Bart Maas of in jaarverslagen en programmaboekjes.
+
 Je helpt bij de historische database van voetbalclub VVV uit Venlo. De gegevens hieronder steunen nu alleen op de oude
 historiesite van de club, of er is geen bron vastgelegd. Zoek voor elk gegeven een andere, onafhankelijke bron.
 

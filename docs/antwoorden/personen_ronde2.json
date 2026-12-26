@@ -1,0 +1,1556 @@
+[
+ {
+  "id": "B001",
+  "naam": "A Hagenaars",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "commissaris (sectie betaald voetbal)",
+    "klopt": null,
+    "bron": {
+     "naam": "Deventer Dagblad, Delpher",
+     "titel": "V.V.V.'03 heeft een nieuw bestuur",
+     "datum": "1955-08-11",
+     "link": "https://resolver.kb.nl/resolve?urn=MMHCO02:163918036:mpeg21:a00100"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1955-1958",
+    "klopt": false,
+    "bron": {
+     "naam": "Deventer Dagblad, Delpher",
+     "titel": "V.V.V.'03 heeft een nieuw bestuur",
+     "datum": "1955-08-11",
+     "link": "https://resolver.kb.nl/resolve?urn=MMHCO02:163918036:mpeg21:a00100"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1955-1958",
+    "klopt": false,
+    "bron": {
+     "naam": "NV Uitgeversmij Neerlandia, Delpher",
+     "titel": "Drs. A. Hagenaars Uit VVV-bestuur",
+     "datum": "1958-08-16",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048051040:mpeg21:a00163"
+    }
+   }
+  ],
+  "opmerking": "Bron noemt 'drs. A. A. Hagenaars'; volledige voornaam niet gevonden. Verkiezing augustus 1955 (eerste artikel), vertrek augustus 1958 (tweede artikel). Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B002",
+  "naam": "H Laumen",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "penningmeester",
+    "klopt": null,
+    "bron": {
+     "naam": "Deventer Dagblad, Delpher",
+     "titel": "V.V.V.'03 heeft een nieuw bestuur",
+     "datum": "1955-08-11",
+     "link": "https://resolver.kb.nl/resolve?urn=MMHCO02:163918036:mpeg21:a00100"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1955",
+    "klopt": null,
+    "bron": {
+     "naam": "Deventer Dagblad, Delpher",
+     "titel": "V.V.V.'03 heeft een nieuw bestuur",
+     "datum": "1955-08-11",
+     "link": "https://resolver.kb.nl/resolve?urn=MMHCO02:163918036:mpeg21:a00100"
+    }
+   }
+  ],
+  "opmerking": "Gekozen in augustus 1955; einde niet gevonden (in augustus 1957 was G. Smeets penningmeester). Volledige voornaam niet gevonden. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B003",
+  "naam": "G Smeets",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "penningmeester",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgia Pers, Delpher",
+     "titel": "Oud-bestuurders geëerd - VVV had financieel gunstig seizoen",
+     "datum": "1957-08-14",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC02:211179039:mpeg21:a00036"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1957-1962",
+    "klopt": false,
+    "bron": {
+     "naam": "Limburgia Pers, Delpher",
+     "titel": "Oud-bestuurders geëerd - VVV had financieel gunstig seizoen",
+     "datum": "1957-08-14",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC02:211179039:mpeg21:a00036"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1957-1962",
+    "klopt": false,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": "Wat zegt KNVB? Crisis bij VVV na transfer",
+     "datum": "1962-06-23",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204326:mpeg21:a0495"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "penningmeester (trad af in juni 1962)",
+    "klopt": null,
+    "bron": {
+     "naam": "Nieuwenhuis (krant), Delpher",
+     "titel": "Bestuurscrisis bij VVV-Venlo",
+     "datum": "1962-06-22",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010889782:mpeg21:a0227"
+    }
+   }
+  ],
+  "opmerking": "De bron van 1957 noemt 'G. Smeets', de berichten van juni 1962 'de heer D. Smeets'. Beide initialen staan hier; niet zelf gekozen. 1957 is de herverkiezing, dus hij begon mogelijk eerder. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B004",
+  "naam": "J Teunissen",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "tijdelijk voorzitter; gekozen als lid van de bondsvergadering",
+    "klopt": null,
+    "bron": {
+     "naam": "Nieuwe Limburger, Delpher",
+     "titel": "Zuidelijke profs vergaderden",
+     "datum": "1961-09-29",
+     "link": "https://resolver.kb.nl/resolve?urn=MMKB23:001932076:mpeg21:a00245"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1961",
+    "klopt": null,
+    "bron": {
+     "naam": "Nieuwe Limburger, Delpher",
+     "titel": "Zuidelijke profs vergaderden",
+     "datum": "1961-09-29",
+     "link": "https://resolver.kb.nl/resolve?urn=MMKB23:001932076:mpeg21:a00245"
+    }
+   }
+  ],
+  "opmerking": "Bron noemt 'mr. J. Teunissen' (OCR ook 'Tennissen'). Volledige voornaam niet gevonden. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B005",
+  "naam": "J van Gasselt",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Delpher geeft alleen Ch. van Gasselt (speler 1911), een naamgenoot."
+ },
+ {
+  "id": "B006",
+  "naam": "G Munten",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "commissaris",
+    "klopt": null,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": null,
+     "datum": "1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1963-1964",
+    "klopt": true,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": null,
+     "datum": "1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1963-1964",
+    "klopt": true,
+    "bron": {
+     "naam": "NV Uitgeversmij Neerlandia, Delpher",
+     "titel": "Bestuur van VVV en bloc afgetreden",
+     "datum": "1964-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048101021:mpeg21:a00108"
+    }
+   }
+  ],
+  "opmerking": "Initiaal wisselt per bron (O./G. Munten in 1963, A. Munten in 1964). Benoemd februari 1963, bestuur afgetreden juni 1964. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B007",
+  "naam": "H Hendrix",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "tweede secretaris",
+    "klopt": null,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": null,
+     "datum": "1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1963",
+    "klopt": null,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": null,
+     "datum": "1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214"
+    }
+   }
+  ],
+  "opmerking": "Benoemd februari 1963; einde niet gevonden. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B008",
+  "naam": "J Zeelen",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "secretaris",
+    "klopt": null,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": null,
+     "datum": "1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1963-1964",
+    "klopt": true,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": null,
+     "datum": "1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1963-1964",
+    "klopt": true,
+    "bron": {
+     "naam": "NV Uitgeversmij Neerlandia, Delpher",
+     "titel": "Bestuur van VVV en bloc afgetreden",
+     "datum": "1964-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048101021:mpeg21:a00108"
+    }
+   }
+  ],
+  "opmerking": "Volledige voornaam niet gevonden. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B009",
+  "naam": "J van de Breemer",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "vice-voorzitter",
+    "klopt": null,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": null,
+     "datum": "1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1963-1964",
+    "klopt": true,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": null,
+     "datum": "1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1963-1964",
+    "klopt": true,
+    "bron": {
+     "naam": "NV Uitgeversmij Neerlandia, Delpher",
+     "titel": "Bestuur van VVV en bloc afgetreden",
+     "datum": "1964-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048101021:mpeg21:a00108"
+    }
+   }
+  ],
+  "opmerking": "In 1963 'J. van den Breemer', luitenant-kolonel. Volledige voornaam niet gevonden. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B010",
+  "naam": "M van Soest",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "commissaris",
+    "klopt": null,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": null,
+     "datum": "1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1963",
+    "klopt": null,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": null,
+     "datum": "1963-02-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011204057:mpeg21:a0214"
+    }
+   }
+  ],
+  "opmerking": "Benoemd februari 1963; einde niet gevonden. Volledige voornaam niet gevonden. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B011",
+  "naam": "Pepi Gruber",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1912-05-04",
+    "klopt": true,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Joseph Gruber",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Joseph_Gruber"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Wenen",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Joseph Gruber",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Joseph_Gruber"
+    }
+   },
+   {
+    "veld": "overlijdensdatum",
+    "waarde": "1967-09-30",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Joseph Gruber",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Joseph_Gruber"
+    }
+   },
+   {
+    "veld": "overlijdensplaats",
+    "waarde": "Wenen",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Joseph Gruber",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Joseph_Gruber"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "manager",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Joseph Gruber",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Joseph_Gruber"
+    }
+   }
+  ],
+  "opmerking": "Volledige voornaam: Joseph (roepnaam Pepi). Oostenrijks trainer. De jaren bij VVV staan niet in het gelezen deel."
+ },
+ {
+  "id": "B012",
+  "naam": "E Jaspers",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "bestuurslid",
+    "klopt": null,
+    "bron": {
+     "naam": "De Tijd, Delpher",
+     "titel": "Nieuw bestuur VVV in actie",
+     "datum": "1964-06-30",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011233532:mpeg21:a0112"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1964",
+    "klopt": null,
+    "bron": {
+     "naam": "De Tijd, Delpher",
+     "titel": "Nieuw bestuur VVV in actie",
+     "datum": "1964-06-30",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011233532:mpeg21:a0112"
+    }
+   }
+  ],
+  "opmerking": "Bron noemt 'dr. E. Jaspers'. Aangetreden juni 1964; einde niet gevonden. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B013",
+  "naam": "G van Hellemondt",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "bestuurslid (interim-bestuur)",
+    "klopt": null,
+    "bron": {
+     "naam": "NV Uitgeversmij Neerlandia, Delpher",
+     "titel": "Bestuur van VVV en bloc afgetreden",
+     "datum": "1964-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048101021:mpeg21:a00108"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1964",
+    "klopt": null,
+    "bron": {
+     "naam": "NV Uitgeversmij Neerlandia, Delpher",
+     "titel": "Bestuur van VVV en bloc afgetreden",
+     "datum": "1964-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048101021:mpeg21:a00108"
+    }
+   }
+  ],
+  "opmerking": "Juni 1964 'dr. G. van Hellemondt'; een ander bericht geeft 'J. van Hellemondt'. Einde niet gevonden. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B014",
+  "naam": "J van Huykelom",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "bestuurslid (interim-bestuur)",
+    "klopt": null,
+    "bron": {
+     "naam": "NV Uitgeversmij Neerlandia, Delpher",
+     "titel": "Bestuur van VVV en bloc afgetreden",
+     "datum": "1964-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048101021:mpeg21:a00108"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1964",
+    "klopt": null,
+    "bron": {
+     "naam": "NV Uitgeversmij Neerlandia, Delpher",
+     "titel": "Bestuur van VVV en bloc afgetreden",
+     "datum": "1964-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048101021:mpeg21:a00108"
+    }
+   }
+  ],
+  "opmerking": "Bron noemt 'drs. J. van Huikelom' (elders Huykelom). Einde niet gevonden. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B015",
+  "naam": "J van de Ven",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "bestuurslid",
+    "klopt": null,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": "VVV zoekt naar geldelijke steun",
+     "datum": "1966-06-10",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011196420:mpeg21:a0435"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1966",
+    "klopt": null,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": "VVV zoekt naar geldelijke steun",
+     "datum": "1966-06-10",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011196420:mpeg21:a0435"
+    }
+   }
+  ],
+  "opmerking": "Bron noemt 'bestuurslid J. v. d. Ven'. 1966 valt binnen uw periode; begin niet bevestigd. Volledige voornaam niet gevonden. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B016",
+  "naam": "K Bellen",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Gezocht in Delpher."
+ },
+ {
+  "id": "B017",
+  "naam": "W Meulenkamp",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "bestuurslid",
+    "klopt": null,
+    "bron": {
+     "naam": "De Tijd, Delpher",
+     "titel": "Nieuw bestuur VVV in actie",
+     "datum": "1964-06-30",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011233532:mpeg21:a0112"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1964",
+    "klopt": null,
+    "bron": {
+     "naam": "De Tijd, Delpher",
+     "titel": "Nieuw bestuur VVV in actie",
+     "datum": "1964-06-30",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011233532:mpeg21:a0112"
+    }
+   }
+  ],
+  "opmerking": "Bron noemt 'mr. W. J. Meulekamp' (elders Meulenkamp). Aangetreden juni 1964; einde niet gevonden. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B018",
+  "naam": "Jan Simons",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "secretaris-penningmeester",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": "Spelersraad bij VVV",
+     "datum": "1970-02-23",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010541249:mpeg21:a0199"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "secretaris",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": null,
+     "datum": "1972-01-03",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010555855:mpeg21:a0193"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1970-1972",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": "Spelersraad bij VVV",
+     "datum": "1970-02-23",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010541249:mpeg21:a0199"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1970-1972",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": null,
+     "datum": "1972-01-03",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010555855:mpeg21:a0193"
+    }
+   }
+  ],
+  "opmerking": "Geboortedatum niet gevonden. Koppeling op achternaam, VVV en periode. De jaren vallen binnen uw periode, maar begin en einde zijn niet bevestigd. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B019",
+  "naam": "Leo Brueren",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "bestuurslid",
+    "klopt": null,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": null,
+     "datum": "1971-08-06",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011198520:mpeg21:a0302"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1971",
+    "klopt": null,
+    "bron": {
+     "naam": "De Telegraaf, Delpher",
+     "titel": null,
+     "datum": "1971-08-06",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:011198520:mpeg21:a0302"
+    }
+   }
+  ],
+  "opmerking": "Bron noemt kapelaan Brueren. Geboortedatum niet gevonden (de bron geeft alleen een leeftijd; niet omgerekend). Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B020",
+  "naam": "Loek Huibers",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "secretaris",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": "FC VVV-top stapt op",
+     "datum": "1980-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010570735:mpeg21:a0258"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1980",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": "FC VVV-top stapt op",
+     "datum": "1980-06-24",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010570735:mpeg21:a0258"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "secretaris (tot 1980)",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Loek Huibers",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Loek_Huibers"
+    }
+   }
+  ],
+  "opmerking": "Vertrek in 1980 komt overeen met uw eindjaar; het beginjaar 1970 is niet bevestigd. Het Wikipedia-artikel noemt zelf geen bron hiervoor. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B021",
+  "naam": "Jan Theuws",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Gezocht in Delpher."
+ },
+ {
+  "id": "B022",
+  "naam": "Ton Bonsel",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Gezocht in Delpher."
+ },
+ {
+  "id": "B023",
+  "naam": "Piet Matthijs",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "leraar die voor de jeugdopleiding de contacten met de scholen onderhield",
+    "klopt": null,
+    "bron": {
+     "naam": "Algemeen Dagblad, Delpher",
+     "titel": "Angst van amateurs verdwijnt",
+     "datum": "1975-01-11",
+     "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:002910009:mpeg21:a00372"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1975",
+    "klopt": null,
+    "bron": {
+     "naam": "Algemeen Dagblad, Delpher",
+     "titel": "Angst van amateurs verdwijnt",
+     "datum": "1975-01-11",
+     "link": "https://resolver.kb.nl/resolve?urn=KBPERS01:002910009:mpeg21:a00372"
+    }
+   }
+  ],
+  "opmerking": "Bron noemt 'leraar Piet Matthijs' bij FC VVV. Of hij ook in het bestuur zat, blijkt hier niet uit. 1975 valt binnen uw periode. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B024",
+  "naam": "Sjraar Braem",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "vice-voorzitter",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": "Doorslaggevend",
+     "datum": "1977-08-09",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010563151:mpeg21:a0256"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "voorzitter",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": "FC VVV saneert",
+     "datum": "1979-05-16",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010570231:mpeg21:a0344"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1977-1979",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": "Doorslaggevend",
+     "datum": "1977-08-09",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010563151:mpeg21:a0256"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1977-1979",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": "FC VVV saneert",
+     "datum": "1979-05-16",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010570231:mpeg21:a0344"
+    }
+   }
+  ],
+  "opmerking": "Volledige voornaam: Gerard (Sjraar is de Limburgse vorm). Jaren vallen binnen uw periode; begin niet bevestigd. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B025",
+  "naam": "Toine Geurts",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Gezocht in Delpher."
+ },
+ {
+  "id": "B026",
+  "naam": "Theo Leurs",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "bestuurslid",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": null,
+     "datum": "1985-06-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010593686:mpeg21:a0240"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "secretaris",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": null,
+     "datum": "1986-01-21",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010610866:mpeg21:a0276"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1985-1986",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": null,
+     "datum": "1985-06-04",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010593686:mpeg21:a0240"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1985-1986",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": null,
+     "datum": "1986-01-21",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010610866:mpeg21:a0276"
+    }
+   }
+  ],
+  "opmerking": "Geboortedatum niet gevonden. De tweede bron is een fotobijschrift. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B027",
+  "naam": "Geurt Snetselaar",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Gezocht in Delpher en Wikipedia."
+ },
+ {
+  "id": "B028",
+  "naam": "Jan van Erp",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Gezocht in Delpher."
+ },
+ {
+  "id": "B029",
+  "naam": "Loek van den Kroonenberg",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Gezocht in Delpher."
+ },
+ {
+  "id": "B030",
+  "naam": "Joep van der Voort",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "bestuurslid (sponsorzaken)",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": "Jeu Sprengers stapt op als voorzitter VVV",
+     "datum": "1990-03-14",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010624084:mpeg21:a0382"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1990",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": "Jeu Sprengers stapt op als voorzitter VVV",
+     "datum": "1990-03-14",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010624084:mpeg21:a0382"
+    }
+   }
+  ],
+  "opmerking": "1990 valt binnen uw periode; begin en einde niet bevestigd. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B031",
+  "naam": "Jan Peeters",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. De Belgische Jan Peeters op Wikipedia is een naamgenoot."
+ },
+ {
+  "id": "B032",
+  "naam": "Sten van de Walle",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Gezocht in Delpher (na 1990 weinig kranten beschikbaar)."
+ },
+ {
+  "id": "B033",
+  "naam": "Pierre Oostdam",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "zocht sponsors voor de club",
+    "klopt": null,
+    "bron": {
+     "naam": "NRC, Delpher",
+     "titel": "Tegenstander van Ajax doet schielijk een schietgebedje",
+     "datum": "1991-11-11",
+     "link": "https://resolver.kb.nl/resolve?urn=KBNRC01:000030205:mpeg21:a0166"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1991",
+    "klopt": null,
+    "bron": {
+     "naam": "NRC, Delpher",
+     "titel": "Tegenstander van Ajax doet schielijk een schietgebedje",
+     "datum": "1991-11-11",
+     "link": "https://resolver.kb.nl/resolve?urn=KBNRC01:000030205:mpeg21:a0166"
+    }
+   }
+  ],
+  "opmerking": "Bron noemt alleen de achternaam, samen met Sprengers en Vervoort. 1991 valt binnen uw periode. Voornaam niet bevestigd. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B034",
+  "naam": "Huub van Liempd",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "VVV-functionaris",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": "VVV",
+     "datum": "1993-02-13",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010637872:mpeg21:a0460"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1993",
+    "klopt": null,
+    "bron": {
+     "naam": "Limburgse dagbladpers, Delpher",
+     "titel": "VVV",
+     "datum": "1993-02-13",
+     "link": "https://resolver.kb.nl/resolve?urn=ddd:010637872:mpeg21:a0460"
+    }
+   }
+  ],
+  "opmerking": "Bron noemt alleen 'Van Liempd'; voornaam niet bevestigd. 1993 valt binnen uw periode. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B035",
+  "naam": "Peter Frolichs",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Gezocht in Delpher (na 1990 weinig kranten beschikbaar)."
+ },
+ {
+  "id": "B036",
+  "naam": "Thom Puyn",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Gezocht in Wikipedia en venlonaren.net; jubileumboeken en regionale kranten uit deze jaren zijn niet geraadpleegd."
+ },
+ {
+  "id": "B037",
+  "naam": "Jan Deckers",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Gezocht in Wikipedia en venlonaren.net; jubileumboeken en regionale kranten uit deze jaren zijn niet geraadpleegd."
+ },
+ {
+  "id": "B038",
+  "naam": "Geert Göbbels",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Gezocht in Wikipedia en venlonaren.net; jubileumboeken en regionale kranten uit deze jaren zijn niet geraadpleegd."
+ },
+ {
+  "id": "B039",
+  "naam": "Gerard Vestering",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Kort gezocht op het web en in Wikipedia."
+ },
+ {
+  "id": "B040",
+  "naam": "Hans Soentjens",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "interim-manager (2004)",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Frans Nijssen",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Frans_Nijssen"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "algemeen directeur; secretaris van het clubbestuur vanaf oktober 2006",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Marco Bogers",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Marco_Bogers"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "directeur",
+    "klopt": null,
+    "bron": {
+     "naam": "Omroep Brabant",
+     "titel": "Verdediger Guus Joppen van Helmond Sport naar VVV",
+     "datum": "2012-04-09",
+     "link": "https://www.omroepbrabant.nl/nieuws/1069864/verdediger-guus-joppen-van-helmond-sport-naar-vvv"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "2004-2014",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Marco Bogers",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Marco_Bogers"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "2004-2014",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Frans Nijssen",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Frans_Nijssen"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "statutair directeur (laatste twee jaar), daarvoor 13 jaar bestuurslid",
+    "klopt": null,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "Hans Soentjens vertrekt bij VVV-Venlo",
+     "datum": "2014-02-27",
+     "link": "https://www.venlonaren.net/hans-soentjens-vertrekt-bij-vvv-venlo/"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "algemeen directeur van de B.V. per 1 januari 2012",
+    "klopt": null,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "VVV-Venlo wijzigt organisatiestructuur",
+     "datum": "2011-11-14",
+     "link": "https://www.venlonaren.net/vvv-venlo-wijzigt-organisatiestructuur/"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "bestuurder V.V.V. Venlo B.V. (29-12-2011 tot 1-3-2014)",
+    "klopt": null,
+    "bron": {
+     "naam": "Drimble (KvK-mutaties)",
+     "titel": "VVV-Venlo B.V.",
+     "datum": null,
+     "link": "https://drimble.nl/bedrijf/venlo/24116386/vvv-venlo-bv.html"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "tot 2014",
+    "klopt": null,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "Hans Soentjens vertrekt bij VVV-Venlo",
+     "datum": "2014-02-27",
+     "link": "https://www.venlonaren.net/hans-soentjens-vertrekt-bij-vvv-venlo/"
+    }
+   }
+  ],
+  "opmerking": "Volledige voornamen volgens de KvK-mutaties: Johannes Hubertus Antonius. Geboortedatum niet gevonden. 13 plus 2 jaar vóór 2014 wijst op uw beginjaar 1999, maar dat jaartal staat niet letterlijk in een bron. Venlonaren.net is een onafhankelijke VVV-nieuwssite die ook persberichten van de club doorplaatst. Omroep Brabant als zoekresultaat gelezen."
+ },
+ {
+  "id": "B041",
+  "naam": "Hans van den Boom",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Gezocht op het web."
+ },
+ {
+  "id": "B042",
+  "naam": "Jan Zanders",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Treffers kwamen alleen van de oude historiesite, die niet telt."
+ },
+ {
+  "id": "B043",
+  "naam": "Martien Friesen",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Treffers kwamen alleen van de oude historiesite, die niet telt."
+ },
+ {
+  "id": "B044",
+  "naam": "Roel Wienen",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "penningmeester (stichtingsbestuur)",
+    "klopt": null,
+    "bron": {
+     "naam": "VVV-Venlo (huidige clubsite)",
+     "titel": "Jaarrapport 2017/2018 VVV-Venlo B.V.",
+     "datum": null,
+     "link": "https://www.vvv-venlo.nl/site/assets/files/6985/vvv_jaarrekening-17-18.pdf"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "2017-2018",
+    "klopt": false,
+    "bron": {
+     "naam": "VVV-Venlo (huidige clubsite)",
+     "titel": "Jaarrapport 2017/2018 VVV-Venlo B.V.",
+     "datum": null,
+     "link": "https://www.vvv-venlo.nl/site/assets/files/6985/vvv_jaarrekening-17-18.pdf"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "lid stichtingsbestuur (legde de functie neer)",
+    "klopt": null,
+    "bron": {
+     "naam": "Voetbal International",
+     "titel": "Gutterswijk-Luiten volgt Berden op als voorzitter VVV",
+     "datum": null,
+     "link": "https://www.vi.nl/nieuws/gutterswijk-luiten-volgt-berden-op-als-voorzitter-vvv"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "penningmeester (stichtingsbestuur per 1 januari 2012)",
+    "klopt": null,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "VVV-Venlo wijzigt organisatiestructuur",
+     "datum": "2011-11-14",
+     "link": "https://www.venlonaren.net/vvv-venlo-wijzigt-organisatiestructuur/"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "penningmeester, afscheid na vijftien jaar in het bestuur",
+    "klopt": null,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "Afscheid voorzitter Hai Berden tijdens derby",
+     "datum": "2018-04-27",
+     "link": "https://www.venlonaren.net/afscheid-voorzitter-hai-berden-tijdens-derby/"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "tot 2018",
+    "klopt": false,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "Ineke Gutterswijk-Luiten nieuwe voorzitter VVV-Venlo",
+     "datum": "2018-05-18",
+     "link": "https://www.venlonaren.net/ineke-gutterswijk-luiten-nieuwe-voorzitter-vvv-venlo/"
+    }
+   }
+  ],
+  "opmerking": "Vertrok per 1 juli 2018, later dan uw eindjaar 2014. Vijftien jaar vóór 2018 past bij uw beginjaar 2003, maar dat jaartal staat niet letterlijk in een bron. Venlonaren.net is een onafhankelijke VVV-nieuwssite die ook persberichten van de club doorplaatst. Jaarrapport en VI als zoekresultaat gelezen."
+ },
+ {
+  "id": "B045",
+  "naam": "Patrick Peulen",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Geen onafhankelijke bron gevonden. Een Patrick Peulen bij PSV is niet meegeteld (mogelijk naamgenoot)."
+ },
+ {
+  "id": "B046",
+  "naam": "Mario Captein",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "geboortedatum",
+    "waarde": "1971-10-03",
+    "klopt": false,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Mario Captein",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Mario_Captein"
+    }
+   },
+   {
+    "veld": "geboorteplaats",
+    "waarde": "Alphen aan den Rijn",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "Mario Captein",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/Mario_Captein"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "technisch directeur",
+    "klopt": null,
+    "bron": {
+     "naam": "FCUpdate",
+     "titel": "VVV strikt Mario Captein als technisch directeur",
+     "datum": "2009-03-31",
+     "link": "https://www.fcupdate.nl/voetbalnieuws/keuken-kampioen-divisie/p721"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "directeur voetbalzaken",
+    "klopt": null,
+    "bron": {
+     "naam": "FCUpdate",
+     "titel": "VVV twee seizoenen in zee met trainer De Boeck",
+     "datum": null,
+     "link": "https://www.fcupdate.nl/voetbalnieuws/2011/06/vvv-twee-seizoenen-in-zee-met-trainer-de-boeck"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "2009-2011",
+    "klopt": null,
+    "bron": {
+     "naam": "FCUpdate",
+     "titel": "VVV strikt Mario Captein als technisch directeur",
+     "datum": "2009-03-31",
+     "link": "https://www.fcupdate.nl/voetbalnieuws/keuken-kampioen-divisie/p721"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "2009-2011",
+    "klopt": null,
+    "bron": {
+     "naam": "FCUpdate",
+     "titel": "VVV twee seizoenen in zee met trainer De Boeck",
+     "datum": null,
+     "link": "https://www.fcupdate.nl/voetbalnieuws/2011/06/vvv-twee-seizoenen-in-zee-met-trainer-de-boeck"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "tot 2012",
+    "klopt": null,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "VVV-Venlo wijzigt organisatiestructuur",
+     "datum": "2011-11-14",
+     "link": "https://www.venlonaren.net/vvv-venlo-wijzigt-organisatiestructuur/"
+    }
+   }
+  ],
+  "opmerking": "Voor de geboortedatum is alleen Wikipedia gevonden, de afwijking die u al kende; geen tweede onafhankelijke bron. Het bericht van 2011 meldt dat zijn in 2012 aflopende contract niet werd verlengd. Venlonaren.net is een onafhankelijke VVV-nieuwssite die ook persberichten van de club doorplaatst. FCUpdate als zoekresultaat gelezen."
+ },
+ {
+  "id": "B047",
+  "naam": "Ger Bindels",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "secretaris (stichtingsbestuur)",
+    "klopt": null,
+    "bron": {
+     "naam": "VVV-Venlo (huidige clubsite)",
+     "titel": "Jaarrapport 2017/2018 VVV-Venlo B.V.",
+     "datum": null,
+     "link": "https://www.vvv-venlo.nl/site/assets/files/6985/vvv_jaarrekening-17-18.pdf"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "2017-2018",
+    "klopt": false,
+    "bron": {
+     "naam": "VVV-Venlo (huidige clubsite)",
+     "titel": "Jaarrapport 2017/2018 VVV-Venlo B.V.",
+     "datum": null,
+     "link": "https://www.vvv-venlo.nl/site/assets/files/6985/vvv_jaarrekening-17-18.pdf"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "lid raad van commissarissen",
+    "klopt": null,
+    "bron": {
+     "naam": "Voetbal International",
+     "titel": "Gutterswijk-Luiten volgt Berden op als voorzitter VVV",
+     "datum": null,
+     "link": "https://www.vi.nl/nieuws/gutterswijk-luiten-volgt-berden-op-als-voorzitter-vvv"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "secretaris (stichtingsbestuur per 1 januari 2012)",
+    "klopt": null,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "VVV-Venlo wijzigt organisatiestructuur",
+     "datum": "2011-11-14",
+     "link": "https://www.venlonaren.net/vvv-venlo-wijzigt-organisatiestructuur/"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "lid raad van commissarissen vanaf 1 juli 2018",
+    "klopt": null,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "Ineke Gutterswijk-Luiten nieuwe voorzitter VVV-Venlo",
+     "datum": "2018-05-18",
+     "link": "https://www.venlonaren.net/ineke-gutterswijk-luiten-nieuwe-voorzitter-vvv-venlo/"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "vanaf 2012",
+    "klopt": null,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "VVV-Venlo wijzigt organisatiestructuur",
+     "datum": "2011-11-14",
+     "link": "https://www.venlonaren.net/vvv-venlo-wijzigt-organisatiestructuur/"
+    }
+   }
+  ],
+  "opmerking": "Uw beginjaar 2012 klopt; hij bleef ook na uw eindjaar 2014 aan de club verbonden. Venlonaren.net is een onafhankelijke VVV-nieuwssite die ook persberichten van de club doorplaatst. Jaarrapport en VI als zoekresultaat gelezen."
+ },
+ {
+  "id": "B048",
+  "naam": "Roger Bongaerts",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "hoofd jeugdopleiding (Academy Director)",
+    "klopt": null,
+    "bron": {
+     "naam": "The Org",
+     "titel": "Roger Bongaerts",
+     "datum": null,
+     "link": "https://theorg.com/org/knvb/org-chart/roger-bongaerts"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "2004-2024",
+    "klopt": false,
+    "bron": {
+     "naam": "The Org",
+     "titel": "Roger Bongaerts",
+     "datum": null,
+     "link": "https://theorg.com/org/knvb/org-chart/roger-bongaerts"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "manager ontwikkeling & prestatie (seizoen 2021/22-2023/24)",
+    "klopt": null,
+    "bron": {
+     "naam": "Wikipedia (nl)",
+     "titel": "VVV-Venlo in het seizoen 2021/22",
+     "datum": null,
+     "link": "https://nl.wikipedia.org/wiki/VVV-Venlo_in_het_seizoen_2021/22"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "jeugdtrainer vanaf 1 juli 2004, hoofd jeugdopleiding vanaf 2011, manager ontwikkeling en prestatie vanaf 1 juli 2021",
+    "klopt": null,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "Roger Bongaerts toegevoegd aan technisch hart",
+     "datum": "2021-07-03",
+     "link": "https://www.venlonaren.net/roger-bongaerts-toegevoegd-aan-technisch-hart/"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "vanaf 2004",
+    "klopt": false,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "Roger Bongaerts toegevoegd aan technisch hart",
+     "datum": "2021-07-03",
+     "link": "https://www.venlonaren.net/roger-bongaerts-toegevoegd-aan-technisch-hart/"
+    }
+   }
+  ],
+  "opmerking": "Geboortedatum niet gevonden. In dienst sinds 2004, dus eerder dan uw 2012. The Org is geen officiële bron en is als zoekresultaat gelezen. Venlonaren.net is een onafhankelijke VVV-nieuwssite die ook persberichten van de club doorplaatst. "
+ },
+ {
+  "id": "B049",
+  "naam": "Ch. Theunissen",
+  "gevonden": false,
+  "gegevens": [],
+  "opmerking": "Niet bevestigd. Kandidaat: in februari 1963 werd 'C. Theunissen' tweede penningmeester van het voorlopige VVV-bestuur (https://resolver.kb.nl/resolve?urn=ddd:010616459:mpeg21:a0183). U heeft 'Ch.' en geen jaren, dus niet zeker dezelfde persoon. Een 'mr. J. Theunissen' in een ander bericht heeft een ander initiaal. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B050",
+  "naam": "H. van Strien",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "penningmeester",
+    "klopt": null,
+    "bron": {
+     "naam": "NV Uitgeversmij Neerlandia, Delpher",
+     "titel": "Terugkeer naar amateur-voetbal? V.V.V.-Venlo weer in geldmoeilijkheden",
+     "datum": "1962-10-12",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048083002:mpeg21:a00010"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "bestuurslid, korte tijd voorzitter",
+    "klopt": null,
+    "bron": {
+     "naam": "NV Uitgeversmij Neerlandia, Delpher",
+     "titel": "H. van Strien uit Venlo overleden",
+     "datum": "1968-07-04",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048149004:mpeg21:a00095"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "1962",
+    "klopt": null,
+    "bron": {
+     "naam": "NV Uitgeversmij Neerlandia, Delpher",
+     "titel": "Terugkeer naar amateur-voetbal? V.V.V.-Venlo weer in geldmoeilijkheden",
+     "datum": "1962-10-12",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048083002:mpeg21:a00010"
+    }
+   },
+   {
+    "veld": "overlijdensdatum",
+    "waarde": "1968",
+    "klopt": null,
+    "bron": {
+     "naam": "NV Uitgeversmij Neerlandia, Delpher",
+     "titel": "H. van Strien uit Venlo overleden",
+     "datum": "1968-07-04",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048149004:mpeg21:a00095"
+    }
+   },
+   {
+    "veld": "overlijdensplaats",
+    "waarde": "Venlo",
+    "klopt": null,
+    "bron": {
+     "naam": "NV Uitgeversmij Neerlandia, Delpher",
+     "titel": "H. van Strien uit Venlo overleden",
+     "datum": "1968-07-04",
+     "link": "https://resolver.kb.nl/resolve?urn=MMCC01:048149004:mpeg21:a00095"
+    }
+   }
+  ],
+  "opmerking": "Volledige voornaam niet gevonden. Het bericht van donderdag 4 juli 1968 meldt overlijden op 'dinsdagavond' (volgens de kalender 2 juli). Zat volgens dat bericht enkele jaren in het bestuur in de beginperiode van het betaald voetbal. Gelezen als OCR-tekst uit Delpher."
+ },
+ {
+  "id": "B051",
+  "naam": "Hay Thissen",
+  "gevonden": true,
+  "gegevens": [
+   {
+    "veld": "functie",
+    "waarde": "bestuurslid (marketing)",
+    "klopt": null,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "Hay Thissen nieuw bestuurslid van VVV-Venlo",
+     "datum": "2015-01-12",
+     "link": "https://www.venlonaren.net/hay-thissen-nieuw-bestuurslid-van-vvv-venlo/"
+    }
+   },
+   {
+    "veld": "functie",
+    "waarde": "bestuurslid, trad op eigen verzoek af",
+    "klopt": null,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "Bestuursleden Hay Thissen en Jan Snel treden af",
+     "datum": "2015-06-01",
+     "link": "https://www.venlonaren.net/bestuursleden-hay-thissen-en-jan-snel-treden-af/"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "2015",
+    "klopt": null,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "Hay Thissen nieuw bestuurslid van VVV-Venlo",
+     "datum": "2015-01-12",
+     "link": "https://www.venlonaren.net/hay-thissen-nieuw-bestuurslid-van-vvv-venlo/"
+    }
+   },
+   {
+    "veld": "seizoenen",
+    "waarde": "2015",
+    "klopt": null,
+    "bron": {
+     "naam": "Venlonaren.net",
+     "titel": "Bestuursleden Hay Thissen en Jan Snel treden af",
+     "datum": "2015-06-01",
+     "link": "https://www.venlonaren.net/bestuursleden-hay-thissen-en-jan-snel-treden-af/"
+    }
+   }
+  ],
+  "opmerking": "Aangetreden per 1 januari 2015, afgetreden rond 1 juni 2015. Geboortedatum niet gevonden. Venlonaren.net is een onafhankelijke VVV-nieuwssite die ook persberichten van de club doorplaatst. "
+ }
+]

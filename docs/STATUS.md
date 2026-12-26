@@ -8,6 +8,33 @@ _Beginstand 10-12-2026, opgemaakt uit de repository (commit `51a8c6d`)._
 ## A – Data-prof
 
 **Af**
+- **Onderzoek personen verwerkt (antwoord Dave 26-12-2026).** De antwoorden staan in `docs/antwoorden/personen_ronde1.json` en
+  `personen_ronde2.json`. `klopt` is niet overgenomen; bij afwijkingen heeft rol A de nl.wikipedia-artikelen zelf gelezen
+  (en.wikipedia is niet bereikbaar).
+  - **`persoonsbronnen.json`:**
+    - 35 bronnen bij geboortedata en 11 bij sterfdata, met leeswijze (artikel zelf gelezen, zoekresultaat of OCR);
+    - 29 bronnen bij functie en seizoenen voor 21 bestuursleden; die staan ook in de bronnenkolom van `club.txt`.
+    - 9 eerder vastgelegde Wikipedia-afwijkingen kloppen niet en zijn vervallen: Jovanovic, Ringels, R. Janssen, Van den Belt,
+      Van Galen, Gerritsen, Kolder, Elito en Darfalou. Het artikel geeft steeds onze datum.
+    - 4 nieuwe afwijkingen: StatsCrew bij Jovanovic, R. Janssen en Viana, 11v11 bij Ajah.
+  - **Gevolg in `data.json`:**
+    - bij 7 spelers is de bron van de overlijdensdatum nu Wikipedia in plaats van de oude site; "historiesite" staat nog bij 1 speler
+      (Speijcken, was 8);
+    - bij 21 clubmensen staan meer bronnen;
+    - bij HVC – VVV 21-1-1968 vervalt het clubarchief als bron voor de opstelling. De Nieuwe Limburger van 20-1 gaf dezelfde elf als
+      verwachte opstelling; volgens het besluit van 16-12-2026 geldt die voorlopig.
+    - `stats.json` verandert niet.
+  - **Tellingen voor → na:**
+    - geboortedata 29: 23 bevestigd, 6 wijken af;
+    - sterfdata 9: 7 bevestigd, 2 voorgesteld (S015, S016);
+    - trainers 5: 4 bevestigd (Van Stee alleen via de Engelse Wikipedia), 1 wijkt af (Hulshuizen);
+    - bestuur 51: 21 met bron vastgelegd, 10 gevonden maar zwak of in andere jaren, 20 niet gevonden;
+    - opstelling 1: verwerkt.
+  - **Voorgelegd aan Dave:** `VOORLEGGEN.md`, deel "Personen 26-12-2026". Niets daarvan is gewijzigd. Daarin staan ook de punten
+    hieronder.
+    - 2008-2009 ontbreekt bij Soentjens, Zanders en Wienen.
+    - Braem was volgens het Limburgsch Dagblad in 1979 voorzitter.
+    - In `personen_ids.tsv` staan zowel `robert-bohm` als `robert-bohme`.
 - **Restonderzoek verwerkt (antwoord Dave 26-12-2026).** De antwoorden staan in `docs/antwoorden/bronnen_rest_ronde1.json` (44 duels)
   en `bronnen_rest_ronde2.json` (42 oefenduels). Elke bron is apart vergeleken; `klopt` is niet overgenomen.
   - **Vastgelegd in `wedstrijd_bronnen.json`:**
